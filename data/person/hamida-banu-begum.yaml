@@ -11,13 +11,13 @@ names:
 roles: [royal-consort]
 gender: female
 summary:
-  ar: "بطاقة أولية لحميدة بانو بيكم، زوج همايون وأم أكبر الملقبة مريم مكاني، وردت في وصف مرجعي مفتوح ⁦(ويكي البيانات)⁩. لم تُراجع ترجمتها في تاريخ الإسلام لحسن إبراهيم على الصفحة بعد، لذلك لا تُذكر هنا تواريخ."
-  en: "Draft card for Hamida Banu Begum, wife of Humayun and mother of Akbar, titled Maryam Makani, named from an open reference description (Wikidata); her entry in Hasan Ibrahim's Tarikh al-Islam is not yet checked on the page, so no dates are given."
-  es: "Ficha preliminar de Hamida Banu Begum, esposa de Humayun y madre de Akbar, titulada Maryam Makani, nombre extraído de una descripción de referencia abierta (Wikidata); su entrada en el Tarikh al-Islam de Hasan Ibrahim aún no ha sido verificada en la página, por lo que no se proporcionan fechas."
-  fr: "Fiche de convocation pour Hamida Banu Begum, épouse d'Humayun et mère d'Akbar, intitulée Maryam Makani, nommée d'après une description de référence ouverte (Wikidata); son entrée dans le Tarikh al-Islam de Hasan Ibrahim n'est pas encore vérifiée sur la page, donc aucune date n'est donnée."
-  ur: "ہمایوں کی اہلیہ اور اکبر کی والدہ حمیدہ بانو بیگم کے لیے ڈرافٹ کارڈ، مریم مکانی کے عنوان سے، کھلے حوالہ کی تفصیل ⁦(وکی ڈیٹا)⁩ سے نامزد کیا گیا؛ حسن ابراہیم کی تاریخ الاسلام میں ان کا داخلہ ابھی تک صفحہ پر چیک نہیں کیا گیا ہے، اس لیے کوئی تاریخ نہیں دی گئی ہے۔"
-  tr: "Humayun'un eşi ve Akbar'ın annesi Maryam Makani lakaplı Hamida Banu Beykam'ın ön kartı açık bir referans açıklamasında (Wikidata) bahsedilmiştir. Hassan İbrahim'in İslam Tarihi kitabındaki çevirisi henüz sayfada incelenmemiştir, bu nedenle tarihler burada belirtilmemiştir."
-  id: "Kartu awal untuk Hamida Banu Beykam, suami Humayun dan ibu Akbar yang dijuluki Maryam Makani, disebutkan dalam deskripsi referensi terbuka (Wikidata). Terjemahannya dalam History of Islam oleh Hassan Ibrahim belum ditinjau di halaman tersebut, sehingga tanggalnya tidak disebutkan di sini."
+  ar: "حميدة بانو بيكم ⁦(نحو 1527–1604م)⁩، زوج الإمبراطور المغولي همايون وأم الإمبراطور أكبر، لقّبها ابنها «مريم مكاني»."
+  en: "Hamida Banu Begum (c. 1527-1604), wife of the Mughal emperor Humayun and mother of the emperor Akbar, given the title Mariam Makani by her son."
+  es: "Hamida Banu Begum (c. 1527-1604), esposa del emperador mogol Humayun y madre del emperador Akbar, a quien su hijo concedió el título de Mariam Makani."
+  fr: "Hamida Banu Begum (vers 1527-1604), épouse de l'empereur moghol Humayun et mère de l'empereur Akbar, à qui son fils donna le titre de Mariam Makani."
+  ur: "ہمایوں کی زوجہ اور اکبر کی والدہ حمیدہ بانو بیگم ⁦(تقریباً 1527–1604ء)⁩، جنہیں ان کے بیٹے نے «مریم مکانی» کا لقب دیا۔"
+  tr: "Babür İmparatoru Hümayun'un eşi ve İmparator Ekber'in annesi Hamide Banu Begüm (yaklaşık 1527-1604), oğlu tarafından «Meryem Mekânî» unvanıyla anıldı."
+  id: "Hamida Banu Begum (sekitar 1527-1604), istri Humayun dan ibu Akbar, yang diberi gelar Maryam Makani oleh putranya."
 wings: [people]
 regions: [south-asia]
 periods: [period/gunpowder-empires]
@@ -27,7 +27,7 @@ relations:
   - { type: died_in, target: place/agra, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: building/humayun-tomb, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: place/delhi, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/tarikh-islam-hasan-ibrahim]
+sources: [source/tarikh-islam-hasan-ibrahim, source/wikipedia-hamida-banu-begum-en, source/tdv-ekber-sah, source/britannica-12-extraordinary-women-mughal-empire, source/wise-muslim-women-hamida-banu-begum-2018]
 external_ids:
   wikidata: Q3299940
 provenance:
@@ -37,5 +37,5 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0009
 status:
-  review: draft
+  review: published
   completeness: 1

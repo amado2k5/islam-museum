@@ -9,17 +9,17 @@ label:
 roles: [military]
 gender: male
 summary:
-  ar: "بطاقة أولية لعرفجة بن هرثمة البارقي، صحابي وقائد فتوحات الفرس في القرن السابع الذي غزا المشرق نحو مكران، توفي سنة ٦٥٤م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Arfaja ibn Harthama al-Bariqi, the seventh-century companion and commander who campaigned eastward to Makran, d. 654; the biographical entry is not yet checked on the page."
-  es: "Ficha de reclutamiento para Arfaja ibn Harthama al-Bariqi, compañero y comandante del siglo VII que hizo campaña hacia el este, a Makrán, fallecido en 654; la entrada biográfica aún no se ha revisado en la página."
-  fr: "Fiche provisoire d'Arfaja ibn Harthama al-Bariqi, compagnon et commandant du VIIe siècle qui a mené campagne vers l'est jusqu'à Makran, mort en 654; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "ساتویں صدی کے ساتھی اور کمانڈر عرفجہ ابن حارثمہ الباریقی کے لیے ڈرافٹ کارڈ جس نے مشرق کی طرف مکران کی طرف مہم چلائی، ڈی۔ 654; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Yedinci yüzyılda Pers fetihlerinin yoldaşı ve komutanı olan Arfajah ibn Harthama al-Barqi'nin ön kartı 654 yılında ölmüştür; biyografik kitaplarda kendisi geçer ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu awal Arfajah ibn Harthama al-Barqi, seorang sahabat dan komandan penaklukan Persia pada abad ketujuh yang menyerbu Timur menuju Makran, meninggal pada tahun 654 M; buku biografi menyebutkannya dan biografinya belum ditinjau di halaman tersebut."
+  ar: "عرفجة بن هرثمة البارقي الأزدي، ترد ترجمته في كتب الصحابة، تولى خراج الموصل في خلافة عمر، وتوفي بعد سنة 34هـ ⁦(654م)⁩."
+  en: "Arfaja ibn Harthama al-Bariqi al-Azdi, who has an entry in the Companion dictionaries, was put in charge of the land tax of Mosul in Umar's caliphate and died after 34 AH (654)."
+  es: "Arfaja ibn Harthama al-Bariqi al-Azdi, que tiene una entrada en los diccionarios de compañeros, fue encargado del impuesto territorial de Mosul durante el califato de Umar y murió después del 34 AH (654)."
+  fr: "Arfaja ibn Harthama al-Bariqi al-Azdi, qui figure dans les dictionnaires des Compagnons, fut chargé de l'impôt foncier de Mossoul sous le califat d'Umar et mourut après 34 AH (654)."
+  ur: "عرفجہ بن ہرثمہ البارقی الازدی، جن کا ترجمہ صحابہ کی کتابوں میں آتا ہے، عمر کی خلافت میں موصل کے خراج پر مقرر ہوئے، اور 34 ہجری ⁦(654ء)⁩ کے بعد فوت ہوئے۔"
+  tr: "Ezdî Barikî Arfeca b. Harsame; biyografisi Sahabe kitaplarında geçen, Ömer'in halifeliğinde Musul'un haracına tayin edilen ve 34 hicriden (654) sonra ölen kişi."
+  id: "Arfajah bin Harthamah al-Bariqi al-Azdi, yang biografinya tercantum dalam kitab-kitab sahabat, diangkat mengurus pajak tanah Mosul pada masa khalifah Umar dan wafat setelah tahun 34 H (654)."
 wings: [people]
 regions: [arabia, persia-central-asia]
 periods: [period/prophetic-era, period/rashidun]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/usd-al-ghaba, source/ibn-hajar-isaba, source/kamil-ibn-al-athir, source/wikipedia-arfaja-ar, source/marefa-arfaja]
 external_ids:
   wikidata: Q332767
 provenance:
@@ -29,7 +29,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0027
 status:
-  review: draft
+  review: published
   completeness: 1
 occupations:
   - job: job/amil

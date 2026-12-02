@@ -2,8 +2,11 @@
 id: person/al-walid-ibn-utba-ibn-abi-sufyan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-walid-ibn-utba-ibn-abi-sufyan.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-mt-b, source: "content/ar/person/al-walid-ibn-utba-ibn-abi-sufyan.md"}
 ---
 ## Özet
-El-Velid bin Utbah ibn Ebi Sufyan, emrin kendisinden sonra kendisine ait olması [[person/muawiya-ibn-yazid|için Muaviye ibn Yezid]] üzerinde dua etti. İkinci kez büyüdüğünde, namaz tamamlanmadan bıçaklandı ve yere yığıldı. {cite:muruj-al-dhahab p.70}
+el-Velîd b. Utbe b. Ebî Süfyân, bu işin kendisine kalması için [[person/muawiya-ibn-yazid|Muâviye b. Yezîd]]'in cenaze namazını kıldırdı. İkinci tekbiri aldığında bıçaklandı ve namaz tamamlanmadan yere düşüp öldü. {cite:muruj-al-dhahab p.70}
+
+## Zirikli'nin Şezerât'ında
+İbnü'l-İmâd onu 64 H. yılının ölümleri arasında anar ve el-Velîd b. Utbe b. Ebî Süfyân b. Harb'ın veba ile öldüğünü söyler. {cite:shadharat-dhahab vol. 1 p. 287} Onu cömert ve halim biri olarak niteler; Yezîd'in ardından halifeliğe tayin edildiğini ve Medine emirliğini birkaç kez üstlendiğini belirtir. {cite:shadharat-dhahab vol. 1 p. 287}

@@ -22,14 +22,13 @@ died:
 roles:
 - explorer
 summary:
-  ar: أميرال مسلم صيني قاد أساطيل الكنوز السبع (1405–1433) إلى شرق أفريقيا والجزيرة العربية؛ من أعظم البحارة
-    في التاريخ.
-  en: Zheng He.
-  es: "Zheng He."
-  fr: "Zheng He."
-  ur: "زینگ ہی۔"
+  ar: "جنغ خه ⁦(نحو 1371–1433م)⁩، أميرال ودبلوماسي صيني مسلم من قومية الهوي في عهد أسرة مينغ، قاد سبع رحلات بحرية بين 1405 و1433م."
+  en: "Zheng He (c. 1371-1433), a Hui Muslim admiral and diplomat of the Ming dynasty who commanded seven maritime expeditions between 1405 and 1433."
+  es: "Almirante musulmán chino que dirigió los siete viajes de los tesoros (1405–1433) hacia África Oriental y la península arábiga; uno de los navegantes más grandes de la historia."
+  fr: "Amiral musulman chinois qui dirigea les sept expéditions des trésors (1405–1433) vers l'Afrique de l'Est et la péninsule Arabique ; l'un des plus grands navigateurs de l'histoire."
+  ur: "زینگ ہی ⁦(تقریباً 1371–1433ء)⁩، چینی مسلمان ایڈمرل جس نے ہوئی قومیت سے تعلق رکھتے ہوئے منگ خاندان کے عہد میں 1405 اور 1433ء کے درمیان سات بحری مہمات کی قیادت کی۔"
   tr: "Yedi Hazine Filosu'nu (1405–1433) Doğu Afrika ve Arap Yarımadası'na götüren Çinli Müslüman bir amiral; tarihin en büyük denizcilerinden biri."
-  id: "Seorang laksamana Muslim Tiongkok yang memimpin Tujuh Armada Harta Karun (1405–1433) ke Afrika Timur dan Semenanjung Arab; salah satu pelaut terbesar dalam sejarah."
+  id: "Laksamana Muslim Tiongkok yang memimpin tujuh pelayaran armada harta karun (1405–1433) ke Afrika Timur dan Semenanjung Arab; salah satu pelaut terbesar dalam sejarah."
 wings:
 - people
 themes:
@@ -46,11 +45,14 @@ relations:
   - { type: lived_in, target: place/southeast-asia, sources: [source/wikidata], confidence: low, note: "Wikidata P937 work location (Wikidata Q11708)" }
 sources:
 - source/wikidata
+- source/kure-zheng-he-sereflisan-2026
+- source/britannica-zheng-he-lo-2026
+- source/wikipedia-zheng-he-en
 external_ids:
   wikidata: Q7333
   viaf: "72199054"
 importance: 2
 status:
-  review: draft
+  review: published
   completeness: 1
   generated_by: Devin (SWE-2 High), questions lane; via Wikidata, 2026-10-16

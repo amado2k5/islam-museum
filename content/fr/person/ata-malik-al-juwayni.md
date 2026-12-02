@@ -2,8 +2,14 @@
 id: person/ata-malik-al-juwayni
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ata-malik-al-juwayni.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-mt-b, source: "content/en/person/ata-malik-al-juwayni.md"}
 ---
 ## Résumé
-'Ata Malik al-Juwayni, sahib al-Diwan, frère du grand vizir Shams al-Din ; lui et son frère atteignirent en richesse, en suite et en position qui dépassent toute description dans l'État d'Abaqa, et les affaires de l'Irak reposaient sur 'Ala' al-Din qui le gouvernait avec excellence. Il fut recherché en l'an 683, se cacha et mourut en secret ; son frère Shams al-Din fut tué. {cite:shadharat-dhahab p. 655}
+'Ata Malik al-Juwayni, sahib al-diwan, frère du grand vizir Shams al-Din ; lui et son frère acquirent sous l'État d'Abaqa une richesse, une suite et une position qui dépassent toute description, et les affaires de l'Irak revenaient à 'Ala' al-Din, qui le gouverna très habilement. Il fut recherché en l'année 683, se cacha et mourut dans la clandestinité ; son frère Shams al-Din fut tué. {cite:shadharat-dhahab p. 655}
+
+## Notice dans l'Encyclopédie de l'islam turque
+L'Encyclopédie de l'islam turque le nomme Abu al-Muzaffar Ala al-Din Ata Malik ibn Baha al-Din Muhammad al-Juwayni. {cite:tdv-cuveyni-ata-melik s.v. Cüveynî, Atâ Melik} Il naquit en 623 AH (1226) dans la ville d'Azadvar, dans la région de Juwayn. {cite:tdv-cuveyni-ata-melik s.v. Cüveynî, Atâ Melik} Il mourut le 4 Dhu al-Hijja 681 AH (5 mars 1283) à Mughan. {cite:tdv-cuveyni-ata-melik s.v. Cüveynî, Atâ Melik} Cela diffère du texte des Shadharat cité plus haut, qui dit qu'il fut recherché en 683 AH et mourut caché.
+
+## Sources
+- [[source/tdv-cuveyni-ata-melik|CÜVEYNÎ, Atâ Melik — TDV İslâm Ansiklopedisi]]

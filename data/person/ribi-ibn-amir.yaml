@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/prophetic-era]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/ibn-hajar-isaba, source/al-bidaya-wal-nihaya, source/kamil-ibn-al-athir]
 died: { edtf: "650", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Rusul wa-l-Muluk (al-Tabari)" }
 relations:
  - { type: member_of, target: group/sahaba, sources: [source/al-aalam]}

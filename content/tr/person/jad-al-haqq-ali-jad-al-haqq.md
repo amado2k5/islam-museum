@@ -2,10 +2,16 @@
 id: person/jad-al-haqq-ali-jad-al-haqq
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/jad-al-haqq-ali-jad-al-haqq.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-mt-b, source: "content/ar/person/jad-al-haqq-ali-jad-al-haqq.md"}
 ---
 ## Özet
-Jad Al-Haq bin Ali Jad Al-Haq, ilkeler hukukçusu ve yargıçtı; ayrıca El-Ezher Şerif'in kırk ikinci şeyhiydi. 1335 Hicri (1917 M) yılında Dakahlia Valiliği'nde doğdu ve 1416 Hicri (1995 M.S.) yılında öldü. {cite:mawsuat-a3lam-ulama-adaba}
+Cad el-Hak Ali Cad el-Hak; usûl-i fıkıh âlimi ve kadı, el-Ezher eş-Şerîf'in kırk ikinci şeyhi. Dakahliye muhafazasında 1335 hicri ⁦(1917)⁩ yılında doğdu ve 1416 hicri ⁦(1995)⁩ yılında vefat etti. {cite:mawsuat-a3lam-ulama-adaba}
 
-Müzenin verilerindeki her iki tarih de aynı kaynaktan alınmıştır ve ek bir kaynak gerektirirler.
+Müze verilerindeki bu iki tarih tek bir kaynaktan gelmektedir ve ek bir kaynağa ihtiyaç duymaktadır.
+
+## Doğum ve ölüm tarihleri
+Ezher dergisi, onun 5 Nisan 1917'de doğduğunu belirtir. {cite:azhar-magazine-jad-al-haqq-2016 s.v. الشيخ جاد الحق على جاد الحق.. صورة مضيئة للأزهر وشيوخه} Dergiye göre 15 Mart 1996 Cuma günü sabahın erken saatlerinde kendisine şiddetli bir kalp krizi geçmiştir. {cite:azhar-magazine-jad-al-haqq-2016 s.v. الشيخ جاد الحق على جاد الحق.. صورة مضيئة للأزهر وشيوخه} Bu son tarihin yılı, 1996, yukarıdaki sayfada verilen 1995 ile farklıdır.
+
+## Kaynaklar
+- [[source/azhar-magazine-jad-al-haqq-2016|الشيخ جاد الحق على جاد الحق.. صورة مضيئة للأزهر وشيوخه — Majallat al-Azhar (azhar.eg)]]

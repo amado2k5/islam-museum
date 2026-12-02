@@ -2,8 +2,26 @@
 id: person/al-adil-abdallah-almohad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-adil-abdallah-almohad.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-mt-b, source: "content/ar/person/al-adil-abdallah-almohad.md"}
 ---
 ## Özet
-Ebu Muhammed Abdullah bin Prens Yaqub el-Mansur el-Muvahdi, lakaplı el-Adil; Abd al-Wahid Marakeş'i ele geçirdiğinde el-Endülüs'teydi, ancak Murcia'yı kabul etmeyi reddetti, çünkü bu pozisyona daha layık olduğuna inanıyordu. Fas'a doğru yürüdü, yol boyunca zorluklara katlandı ve kardeşi Ebu el-Ala İdris ile savaştı; Ebu el-Alaa İdris işi devraldı ve el-Memun lakabını aldı. {cite:wafayat-ayan}
+Ebû Muhammed Abdullah b. Emîr Yakub el-Mansûr el-Muvahhidî, lakabı el-Âdil. Abdülvahid Marakeş'te hükümdar olduğunda o Endülüs'teydi; Mürsiye'de direndi ve iktidarın kendisine daha layık olduğunu düşündü. Ardından Mağrib'e yöneldi, yolda zorluklara katlandı ve tek başına hükmü ele geçirip «el-Me'mûn» lakabını alan kardeşi Ebü'l-Ala İdris ile savaştı. {cite:wafayat-ayan}
+
+## Adı ve nesebi
+Arapça Vikipedi onun adını «Ebû Muhammed Abdullah el-Âdil b. el-Halife Ebî Yusuf el-Mansûr» olarak verir. {cite:wikipedia-abdallah-al-adil-ar s.v. عبد الله العادل}
+
+## Mürsiye valiliği
+Halife Abdülvahid el-Mahlû' hakkında «Noonpost» sitesindeki bir yazıda, onun iktidara geldiği sırada Mürsiye'nin yeğeni Ebû Muhammed Abdullah b. el-Mansûr tarafından yönetildiği belirtilir. {cite:noonpost-abd-al-wahid-al-makhlu s.v. الخليفة عبد الواحد المخلوع}
+
+## Halifeliğe geçişi
+Arapça Vikipedi, Muvahhidlerin halifesi olarak kendini ilan ettiğini ve Safer 621 hicri yılında el-Âdil lakabını aldığını yazar. {cite:wikipedia-abdallah-al-adil-ar s.v. عبد الله العادل} Türk İslâm Ansiklopedisi'nin «Muvahhidler» maddesi, devletin hükümdarları listesinde adını 621 hicri (1224) tarihi altında verir. {cite:tdv-muvahhidler s.v. Muvahhidler}
+
+## Ölümü
+İngilizce Vikipedi, bir saray hamamının havuzunda 4 Ekim 1227'de boğularak öldüğünü belirtir. {cite:wikipedia-abdallah-al-adil-en s.v. Abdallah al-Adil}
+
+## Kaynaklar
+- [[source/wikipedia-abdallah-al-adil-ar|عبد الله العادل — Wikipedia (Arabic)]]
+- [[source/wikipedia-abdallah-al-adil-en|Abdallah al-Adil — Wikipedia (English)]]
+- [[source/noonpost-abd-al-wahid-al-makhlu|الخليفة عبد الواحد المخلوع.. أصعب حقبة زمانية عرفتها دولة الموحدين — Noonpost]]
+- [[source/tdv-muvahhidler|MUVAHHİDLER — TDV İslâm Ansiklopedisi]]

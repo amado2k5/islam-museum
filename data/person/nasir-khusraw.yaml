@@ -17,17 +17,17 @@ faith:
     note: "The record already identifies him as an Isma'ili missionary (da'i) and poet of the Safarnameh — a documented affiliation, not an inference."
     sources: [source/al-aalam, source/wikidata]
 summary:
-  ar: "بطاقة أولية لناصر خسرو، الشاعر الفارسي والداعي الإسماعيلي صاحب سفرنامه، ورد في وصف مرجعي مفتوح ⁦(ويكي البيانات)⁩. لم تُراجع ترجمته في معجم الأعلام على الصفحة بعد، لذلك لا تُذكر هنا تواريخ."
-  en: "Draft card for Nasir Khusraw, the Persian poet and Isma'ili missionary and author of the Safarnameh, named from an open reference description (Wikidata); his al-A'lam entry is not yet checked on the page, so no dates are given."
-  es: "Ficha preliminar de Nasir Khusraw, poeta persa, misionero ismaelita y autor del Safarnameh, cuyo nombre proviene de una descripción de referencia abierta (Wikidata); su entrada en al-A'lam aún no ha sido verificada en la página, por lo que no se proporcionan fechas."
-  fr: "Fiche provisoire de Nasir Khusraw, poète persan, missionnaire ismaélien et auteur du Safarnameh, nommé d'après une description de référence ouverte (Wikidata); son entrée al-A'lam n'est pas encore vérifiée sur la page, donc aucune date n'est indiquée."
-  ur: "فارسی شاعر اور اسماعیلی مشنری اور سفرنامے کے مصنف ناصر خسرو کے لیے ڈرافٹ کارڈ، جس کا نام ایک کھلے حوالہ سے بیان کیا گیا ⁦(وکی ڈیٹا)⁩؛ اس کے العالم اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے، اس لیے کوئی تاریخ نہیں دی گئی ہے۔"
-  tr: "Fars şair ve İsmaili çağrıcısı, gezi günlüğünün yazarı Nasir Hüsraw için açık referans tanımında (Wikidata) ön bir kart olarak bahsedilmiştir. Çevirisi henüz Önemli Sözlük'te incelenmemiştir, bu nedenle tarihler burada belirtilmemiştir."
-  id: "Kartu pendahuluan untuk Nasir Khusraw, penyair Persia dan penelepon Ismaili, penulis catatan perjalanannya, disebutkan dalam deskripsi referensi terbuka (Wikidata). Terjemahannya belum ditinjau di Kamus Terkenal di halaman tersebut, sehingga tanggalnya tidak disebutkan di sini."
+  ar: "ناصر خسرو القبادياني المروزي، شاعر وكاتب فارسي وُلد سنة 394هـ ⁦(1004م)⁩ قرب بلخ، وانتسب في القاهرة إلى المذهب الإسماعيلي؛ ولا يُعرف تاريخ وفاته بدقة."
+  en: "Nasir Khusraw al-Qubadiyani al-Marwazi, a Persian poet and author born in 394 AH (1004) near Balkh, who joined the Isma'ili school in Cairo; the date of his death is not known exactly."
+  es: "Nasir Khusraw al-Qubadiyani al-Marwazi, poeta y autor persa nacido en 394 AH (1004) cerca de Balj, que se unió a la escuela ismaelí en El Cairo; la fecha de su muerte no se conoce con exactitud."
+  fr: "Nasir Khusraw al-Qubadiyani al-Marwazi, poète et auteur persan né en 394 AH (1004) près de Balkh, qui rejoignit l'école ismaélienne au Caire ; la date de sa mort n'est pas connue avec précision."
+  ur: "ناصر خسرو قبادیانی مروزی، فارسی شاعر اور مصنف، جو 394ھ ⁦(1004ء)⁩ میں بلخ کے قریب پیدا ہوئے اور قاہرہ میں اسماعیلی مذہب سے وابستہ ہوئے؛ ان کی وفات کی تاریخ ٹھیک معلوم نہیں۔"
+  tr: "Ebû Muîn Nâsır b. Hüsrev el-Kubâdiyânî el-Merverzî, Farsça şair ve yazar; 394 H. (1004) yılında Belh yakınında doğdu ve Kahire'de İsmaili mezhebine bağlandı. Ölüm tarihi tam olarak bilinmiyor."
+  id: "Abu Mu'in Nasir Khusraw al-Qubadiyani al-Marwazi, penyair dan penulis Persia yang lahir pada tahun 394 H (1004) di dekat Balkh, dan bergabung dengan mazhab Ismaili di Kairo; tanggal wafatnya tidak diketahui dengan pasti."
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/tdv-nasir-i-husrev]
 external_ids:
   wikidata: Q328796
   viaf: "65282887"
@@ -39,7 +39,7 @@ provenance:
   run: wikidata-import-0004
 importance: 2
 status:
-  review: draft
+  review: published
   completeness: 1
 born: { edtf: "1004~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Nasir-i Khusraw); Encyclopaedia Iranica Agrees with Wikidata Q328796 (P569, a statement without a reference), item revision 2559102747, read on 13 November 2026.", sources: [source/wikidata] }
 relations:

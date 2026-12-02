@@ -9,18 +9,18 @@ label:
 roles: [scholar, writer]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي علي يحيى بن غالب الخياط، منجم القرن التاسع صاحب «كتاب المواليد»، توفي سنة ٨٤٤م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu Ali Yahya ibn Ghalib al-Khayyat, the ninth-century astrologer author of Kitab al-Mawalid, d. 844; the biographical entry is not yet checked on the page."
-  es: "Ficha preliminar de Abu Ali Yahya ibn Ghalib al-Khayyat, astrólogo del siglo IX y autor de Kitab al-Mawalid, fallecido en 844; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de candidature pour Abu Ali Yahya ibn Ghalib al-Khayyat, astrologue du IXe siècle et auteur du Kitab al-Mawalid, mort en 844; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "ابو علی یحییٰ ابن غالب الخیاط کے لیے ڈرافٹ کارڈ، نویں صدی کے نجومی مصنف کتاب الموالد، ڈی۔ 844; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Dokuzuncu yüzyıl astrologu ve \"Doğumlar Kitabı\"nın yazarı, 844 yılında vefat eden Ebu Ali Yahya bin Ghalib el-Hayyat için hazırlanmış ön bir kart; biyografik sözlüklerde adı geçmektedir ve biyografisi henüz bu sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Abu Ali Yahya bin Ghalib Al-Khayyat, ahli astrologi abad kesembilan dan penulis \"Kitab Kelahiran,\" yang meninggal pada tahun 844 M; ia disebutkan dalam kamus biografi, dan biografinya belum diulas di halaman ini."
+  ar: "أبو علي يحيى بن غالب الخياط، منجّم من بغداد في العهد العباسي، تلميذ ماشاء الله بن أثري، ويُظن أنه توفي نحو سنة 220هـ ⁦(835م)⁩."
+  en: "Abu Ali Yahya ibn Ghalib al-Khayyat, an astrologer of Abbasid Baghdad and a student of Mashallah ibn Athari, thought to have died around 220 AH (835)."
+  es: "Abu Ali Yahya ibn Ghalib al-Khayyat, astrólogo de Bagdad en la época abasí y discípulo de Mashallah ibn Athari, que se cree que murió hacia el 220 AH (835)."
+  fr: "Abu Ali Yahya ibn Ghalib al-Khayyat, astrologue de Bagdad à l'époque abbasside et élève de Mashallah ibn Athari, qui serait mort vers 220 AH (835)."
+  ur: "ابو علی یحییٰ بن غالب الخیاط، عباسی دور کے بغداد کے نجومی، ماشاء اللہ بن اثری کے شاگرد، جن کے بارے میں گمان ہے کہ ان کی وفات تقریباً 220 ہجری ⁦(835ء)⁩ کے قریب ہوئی۔"
+  tr: "Abbasi döneminde Bağdat'ta yaşamış bir astrolog, Maşallah b. Eşrî'nin öğrencisi Ebu Ali Yahya b. Galib el-Hayyât; ölümünün yaklaşık 220 hicri (835) civarında olduğu düşünülür."
+  id: "Abu Ali Yahya bin Ghalib al-Khayyat, seorang astrolog Baghdad pada masa Abbasiyah dan murid Mashallah bin Athari, diperkirakan wafat sekitar tahun 220 H (835)."
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-early]
 themes: [astronomy-and-timekeeping]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/tdv-hayyat-yahya-b-galib]
 external_ids:
   wikidata: Q3603837
 provenance:
@@ -30,7 +30,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0032
 status:
-  review: draft
+  review: published
   completeness: 1
 relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }

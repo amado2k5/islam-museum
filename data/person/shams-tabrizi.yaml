@@ -11,17 +11,17 @@ names:
 roles: [mystic, scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لشمس التبريزي، المتصوف الذي صاحبه جلال الدين الرومي فانقلبت به حاله، ورد في وصف مرجعي مفتوح ⁦(ويكي البيانات)⁩. لم تُراجع ترجمته في معجم الأعلام على الصفحة بعد، لذلك لا تُذكر هنا تواريخ."
-  en: "Draft card for Shams Tabrizi, the mystic whose companionship transformed Jalal al-Din Rumi, named from an open reference description (Wikidata); his al-A'lam entry is not yet checked on the page, so no dates are given."
-  es: "Ficha preliminar de Shams Tabrizi, el místico cuya compañía transformó a Jalal al-Din Rumi, cuyo nombre proviene de una descripción de referencia abierta (Wikidata); su entrada en al-A'lam aún no ha sido verificada en la página, por lo que no se proporcionan fechas."
-  fr: "Fiche provisoire de Shams Tabrizi, le mystique dont la compagnie a transformé Jalal al-Din Rumi, nommé d'après une description de référence ouverte (Wikidata); son entrée al-A'lam n'est pas encore vérifiée sur la page, donc aucune date n'est donnée."
-  ur: "شمس تبریزی کے لیے ڈرافٹ کارڈ، وہ صوفیانہ جس کی صحبت نے جلال الدین رومی کو تبدیل کر دیا، جس کا نام ایک کھلے حوالہ کی تفصیل ⁦(وکی ڈیٹا)⁩ سے رکھا گیا؛ اس کے العالم اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے، اس لیے کوئی تاریخ نہیں دی گئی ہے۔"
-  tr: "Celaleddin Rumi'ye eşlik eden Sufi Şems el-Tabrizi ve durumu iptal edildiği ön kart, açık bir referans açıklamasında (Wikidata) belirtilmiştir. Çevirisi henüz Sözlük Seçkinleri Sözlüğü'nde incelenmemiştir, bu nedenle tarihler burada belirtilmemiştir."
-  id: "Kartu pendahuluan Shams al-Tabrizi, seorang Sufi yang menemani Jalal al-Din Rumi, dan kondisinya dibatalkan, disebutkan dalam deskripsi referensi terbuka (Wikidata). Terjemahannya belum ditinjau dalam Kamus Tokoh di halaman tersebut, sehingga tanggalnya tidak disebutkan di sini."
+  ar: "شمس التبريزي ⁦(شمس الدين محمد بن علي بن ملكداد)⁩، متصوف من تبريز، وُلد نحو سنة 582هـ ⁦(1186م)⁩؛ وصل قونية سنة 642هـ بحسب الأفلاكي، وتذكر موسوعة الإسلام التركية أنه اختفى في 8 شعبان 645هـ ⁦(8 ديسمبر 1247م)⁩."
+  en: "Shams-i Tabrizi (Shams al-Din Muhammad ibn Ali ibn Malikdad), a Sufi from Tabriz born around 582 AH (1186); by Eflaki's account he reached Konya in 642 AH, and the Turkish Islamic Encyclopedia gives 8 Sha'ban 645 AH (8 December 1247) as the day he vanished."
+  es: "Shams-i Tabrizi (Shams al-Din Muhammad ibn Ali ibn Malikdad), místico sufí de Tabriz nacido hacia 582 AH (1186); según Eflaki llegó a Konya en 642 AH, y la Enciclopedia del Islam turca da el 8 de Sha'ban de 645 AH (8 de diciembre de 1247) como el día en que desapareció."
+  fr: "Shams-i Tabrizi (Shams al-Din Muhammad ibn Ali ibn Malikdad), soufi originaire de Tabriz, né vers 582 AH (1186) ; selon le récit d'Eflaki, il atteignit Konya en 642 AH, et l'Encyclopédie de l'Islam turc donne le 8 chaabane 645 AH (8 décembre 1247) comme le jour de sa disparition."
+  ur: "شمس التبریزی ⁦(شمس الدین محمد بن علی بن ملک داد)⁩، تبریز کے ایک صوفی، جو تقریباً 582هـ ⁦(1186م)⁩ میں پیدا ہوئے؛ افلاکی کے مطابق وہ 642هـ میں قونیہ پہنچے، اور ترکی اسلامی انسائیکلوپیڈیا بتاتا ہے کہ وہ 8 شعبان 645هـ ⁦(8 دسمبر 1247م)⁩ کو غائب ہو گئے۔"
+  tr: "Şems-i Tebrizî (Şemseddin Muhammed bin Ali bin Melikdad), Tebrizli bir sufi; yaklaşık 582 H. (1186 M.) yılında doğmuştur. Eflâkî'ye göre 642 H. yılında Konya'ya ulaşmıştır; Türk İslam Ansiklopedisi ise 8 Şaban 645 H. (8 Aralık 1247 M.) tarihinde kaybolduğunu kaydeder."
+  id: "Shams al-Tabrizi (Shams al-Din Muhammad bin Ali bin Malikdad), seorang sufi dari Tabriz yang lahir sekitar 582 H (1186); menurut Eflaki ia tiba di Konya pada 642 H, dan Ensiklopedia Islam Turki mencatat ia menghilang pada 8 Sya'ban 645 H (8 Desember 1247)."
 wings: [people]
 regions: [persia-central-asia, anatolia-balkans]
 periods: [period/crusades-ayyubid-mamluk]
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/tdv-sems-i-tebrizi]
 external_ids:
   wikidata: Q796587
   viaf: "53270365"
@@ -33,7 +33,7 @@ provenance:
   run: wikidata-import-0005
 importance: 2
 status:
-  review: draft
+  review: published
   completeness: 1
 died: { edtf: "1248~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 Agrees with Wikidata Q796587 (P570, a statement without a reference), item revision 2557347968, read on 13 November 2026.", sources: [source/wikidata] }
 relations:

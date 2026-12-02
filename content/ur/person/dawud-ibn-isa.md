@@ -2,11 +2,15 @@
 id: person/dawud-ibn-isa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-mt-b, source: "content/ar/person/dawud-ibn-isa.md"}
 ---
 
 ## خلاصہ
-داود بن عیسیٰ، امیر [[person/mukaththir-ibn-isa|مکثر]] کے بھائی ہیں، اور انہوں نے 571 ہجری میں مکہ کی امارت سنبھالی۔ {cite:kamil-ibn-al-athir p.77}
+داؤد بن عیسیٰ، شہزادے [[person/mukaththir-ibn-isa|مکثر]] کے بھائی تھے، اور انہوں نے 571ھ میں مکہ کی امارت سنبھالی۔ {cite:kamil-ibn-al-athir p.77}
 
 ## امارت
-ابن الاثیر بیان کرتے ہیں کہ جب مکثر نے ابو قبیس پہاڑ پر ایک قلعہ بنایا تو خلیفہ نے حکم دیا کہ داود ان کی جگہ مقرر ہوں۔ چنانچہ ذوالحجہ 571 ہجری کے فتنے اور مکثر کے مدینہ سے فرار کے بعد وہ امارت پر فائز ہوئے۔ {cite:kamil-ibn-al-athir p.77}
+ابن الاثیر ذکر کرتے ہیں کہ خلیفہ نے حکم دیا کہ وہ اپنے بھائی کی جگہ سنبھالیں، جب مکثر نے ابو قبیس کے پہاڑ پر ایک قلعہ بنایا۔ ذوالحجہ 571ھ کے فتنے اور مکثر کے شہر سے فرار کے بعد وہ امارت پر فائز ہوئے۔ {cite:kamil-ibn-al-athir p.77}
+
+## شذرات الذہب میں
+ابن العماد سنہ 589ھ کے واقعات میں مکہ کے حاکم داؤد بن عیسیٰ بن فلیتہ بن ابی ہاشم العلوی الحسنی کا ذکر کرتے ہیں۔ {cite:shadharat-dhahab vol. 6 p. 487} اور کہتے ہیں کہ مکہ کبھی ان کے پاس رہتا اور کبھی ان کے بھائی مکثر کے پاس۔ {cite:shadharat-dhahab vol. 6 p. 487}

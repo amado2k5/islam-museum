@@ -2,11 +2,22 @@
 id: person/abd-al-rahman-ibn-habib-al-fihri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abd-al-rahman-ibn-habib-al-fihri.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-g-mt-c, source: "content/ar/person/abd-al-rahman-ibn-habib-al-fihri.md" }
 ---
 ## Özet
-Abd al-Rahman ibn Habib ibn Abi Ubaydah ibn Uqbah ibn Nafi' al-Fihri. Al-Baladhuri'ye göre, Abdullah ibn al-Habhab el-Sus ve Sudan toprakları tarafından işgal edilmiştir. {cite:futuh-buldan-maarif-1407}
+Abdurrahman b. Habîb b. Ebî Ubeyde b. Ukbe b. Nâfi' el-Fihrî. Belâzürî'ye göre Abdullah b. el-Habhâb onu Sûs ve Sudan topraklarına gazaya göndermiştir. {cite:futuh-buldan-maarif-1407}
 
-## Sous Muharebesi
-Al-Baladhuri, daha önce hiç kimsenin görmediği bir zafer kazandığını ve Trajan'ın iki köle kızına vurduğunu belirtti. {cite:futuh-buldan-maarif-1407} [[event/abd-al-rahman-ibn-habib-sus-raid|Al-Sus için Abd al-Rahman ibn Habib'in savaşına]] bakınız.
+## Sûs gazvesi
+Belâzürî, onun daha önce kimsenin görmediği türden bir zafer kazandığını ve Terâcân kadınlarından iki cariye aldığını anlatır. {cite:futuh-buldan-maarif-1407} Bkz. [[event/abd-al-rahman-ibn-habib-sus-raid|Abdurrahman b. Habîb'in Sûs gazvesi]].
+
+## Ifrıkıye'deki yönetimi
+el-Kâmil fi't-Târîh, Abdurrahman'ın 127 H. yılında Kayravan'ı ve Ifrıkıye'nin geri kalanını ele geçirdiğini söyler. {cite:kamil-ibn-al-athir ج4 ص324}
+Onun 132 H. yılında Trablusgarp surunu yeniden inşa ettirdiğini de belirtir. {cite:kamil-ibn-al-athir ج4 ص324}
+
+## Öldürülmesi
+el-Kâmil fi't-Târîh, öldürülmesinin 137 H. yılının Zilhicce ayında gerçekleştiğini ve Ifrıkıye'deki emirliğinin on yıl yedi ay sürdüğünü söyler. {cite:kamil-ibn-al-athir ج4 ص325}
+Kardeşi İlyas'ın, kardeşi Abdülvâris ile birlikte kendisiyle vedalaşmak için içeri girerek onu öldürdüğünü aktarır. {cite:kamil-ibn-al-athir ج4 ص325}
+
+## Kaynaklar
+- [[source/kamil-ibn-al-athir|el-Kâmil fi't-Târîh — İbnü'l-Esîr]]

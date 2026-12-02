@@ -14,7 +14,7 @@ born: { edtf: "867", calendar: gregorian, precision: year, derived: true, note: 
 died: { edtf: "959", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh Baghdad / al-Khatib al-Baghdadi" }
 relations:
   - { type: lived_in, target: place/baghdad, confidence: low, note: "Early Sufi shaykh in the Baghdad chain of al-Junayd per the record's own summary.", sources: [source/fihrist-ibn-al-nadim] }
-sources: [source/fihrist-ibn-al-nadim]
+sources: [source/fihrist-ibn-al-nadim, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3

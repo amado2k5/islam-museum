@@ -9,17 +9,17 @@ label:
 roles: [ruler, caliph]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي الحسن السعيد المعتضد الموحدي، خليفة الدولة الموحدية الذي عزل بإشبيلية سنة ١٢٤٢م وخلع سنة ١٢٤٨م؛ تذكره معاجم الدول الإسلامية ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu al-Hasan al-Said al-Mu'tadid, the Almohad caliph raised in Seville in 1242 and deposed in 1248; the dynastic handbook entry is not yet checked on the page."
-  es: "Ficha de borrador para Abu al-Hasan al-Said al-Mu'tadid, el califa almohade erigido en Sevilla en 1242 y depuesto en 1248; la entrada del manual dinástico aún no se ha comprobado en la página."
-  fr: "Fiche de projet d'Abu al-Hasan al-Said al-Mu'tadid, le calife almohade intronisé à Séville en 1242 et déposé en 1248; l'entrée du manuel dynastique n'est pas encore vérifiée sur la page."
-  ur: "1242 میں سیویل میں اٹھائے گئے اور 1248 میں معزول ہونے والے المحدث خلیفہ ابو الحسن السید المتعد کے لیے ڈرافٹ کارڈ؛ خاندانی ہینڈ بک کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "1242'de Sevilla'da tahttan indirilen ve 1248'de tahttan indirilen Almohad devletinin halifesi Ebu el-Hasan el-Said el-Mu'tadid el-Muvadid el-Muvahhid'in ön kartı; İslam devletlerinin sözlüklerinde bahsedilir ve çevirisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan Abu al-Hasan al-Sa'id al-Mu'tadid al-Mu'tadid al-Muwahhid, khalifah negara Almohad yang digulingkan di Sevilla pada tahun 1242 M dan digulingkan pada tahun 1248 M; kartu ini disebutkan dalam kamus negara-negara Islam dan terjemahannya belum ditinjau di halaman tersebut."
+  ar: "أبو الحسن علي السعيد المعتضد، الخليفة الموحدي الحادي عشر، حكم بلقبي «المعتضد» و«السعيد»، وتسجّل وفاته في تلمسان في 30 صفر 646هـ ⁦(23 حزيران/يونيو 1248م)⁩."
+  en: "Abu al-Hasan Ali al-Sa'id al-Mu'tadid, the eleventh Almohad caliph, who ruled under the by-names al-Mu'tadid and al-Sa'id; his death is recorded at Tlemcen on 30 Safar 646 AH (23 June 1248)."
+  es: "Abu al-Hasan Ali al-Sa'id al-Mu'tadid, el undécimo califa almohade, que gobernó con los sobrenombres de al-Mu'tadid y al-Sa'id; su muerte consta en Tlemcen el 30 de safar de 646 AH (23 de junio de 1248)."
+  fr: "Abu al-Hasan Ali al-Sa'id al-Mu'tadid, le onzième calife almohade, qui régna sous les surnoms d'al-Mu'tadid et d'al-Sa'id ; sa mort est enregistrée à Tlemcen le 30 safar 646 AH (23 juin 1248)."
+  ur: "ابو الحسن علی السعید المعتضد، گیارہویں موحدی خلیفہ، جنہوں نے «المعتضد» اور «السعید» کے القاب کے ساتھ حکومت کی؛ ان کی وفات تلمسان میں 30 صفر 646ھ ⁦(23 جون 1248ء)⁩ کو درج ہے۔"
+  tr: "Ebü'l-Hasan Ali es-Saîd el-Mu'tadıd, on birinci Muvahhid halifesi; «el-Mu'tadıd» ve «es-Saîd» lakaplarıyla hüküm sürdü; ölümü Tilimsan'da 30 Safer 646 H. (23 Haziran 1248 M.) olarak kaydedilmiştir."
+  id: "Abu al-Hasan Ali al-Sa'id al-Mu'tadhid, khalifah Muwahhidun kesebelas, berkuasa dengan gelar al-Mu'tadhid dan al-Sa'id; wafatnya tercatat di Tlemcen pada 30 Safar 646 H (23 Juni 1248 M)."
 wings: [people]
 regions: [andalus-europe, maghreb]
 periods: [period/crusades-ayyubid-mamluk]
-sources: [source/bosworth-new-islamic-dynasties-1996]
+sources: [source/bosworth-new-islamic-dynasties-1996, source/rah-abu-l-hasan-ali-al-said, source/noonpost-abu-al-hasan-al-said-2024]
 external_ids:
   wikidata: Q1361266
 provenance:
@@ -29,7 +29,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0018
 status:
-  review: draft
+  review: published
   completeness: 1
 died: { edtf: "1248", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Kitab al-Ibar Agrees with Wikidata Q1361266 (P570, a statement without a reference), item revision 2555608544, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
