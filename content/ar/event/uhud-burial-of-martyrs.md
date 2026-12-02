@@ -1,14 +1,15 @@
 ---
 id: event/uhud-burial-of-martyrs
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/uhud-burial-of-martyrs.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-02q", source: "source/ibn-hisham-sira, pp. 384, 396, 398" }
 ---
-## نظرة عامة
-بعد انسحاب المشركين، [[person/muhammad|النبي]] تجاوزت شهداء [[place/uhud|الأحد]]. أمر بإعادة من نقل موتاهم إلى المدينة، ودفنوا في أماكن استراحتهم بملابسهم بعد إزالة الحديد والجلد، دون غسل. {cite:mubarakpuri-raheeq p.281}
+## موجز
+لما انصرف المشركون بعد [[event/battle-of-uhud|غزوة أحد]] أشرف رسول الله على القتلى فقال: «أنا شهيد على هؤلاء»، وأخبر أن كل جريح يُجرح في سبيل الله يُبعث يوم القيامة يدمي جرحه. {cite:ibn-hisham-sira p. 396}
 
-## الدفن
-كان يضع اثنين أو ثلاثة في قبر واحد، ويضع القبر الذي يحتوي على معظم القرآن. عبد الله بن عمرو بن حرام وعمرو بن الجماعة دفنا في قبر واحد لمحبتهما لبعضهما البعض. {cite:mubarakpuri-raheeq p.281}
+## دفن الشهداء
+وكان قد احتمل ناس من المسلمين قتلاهم إلى المدينة فدفنوهم بها، ثم نهاهم النبي عن ذلك وقال: «ادفنوهم حيث صرعوا». {cite:ibn-hisham-sira p. 396} وأمر أن يُسجّى [[person/hamza|حمزة بن عبد المطلب]] ببردة، ثم صلى عليه فكبر سبع تكبيرات، ثم أُتي بالقتلى يوضَعون إلى حمزة فصلى عليهم وعليه معهم، حتى صلى عليه اثنتين وسبعين صلاة. {cite:ibn-hisham-sira p. 396} وكانوا يدفنون الاثنين والثلاثة في القبر الواحد، وأمر أن يُجعل أكثرهم جمعًا للقرآن أمام أصحابه في القبر. {cite:ibn-hisham-sira p. 396} وأمر [[person/amr-ibn-al-jamuh|عمرو بن الجموح]] و[[person/abdullah-ibn-amr-ibn-haram|عبد الله بن عمرو بن حرام]] أن يُجعلا في قبر واحد، لأنهما كانا متصافيين في الدنيا. {cite:ibn-hisham-sira p. 396} وزعم آل [[person/abdullah-ibn-jahsh|عبد الله بن جحش]] أن النبي دفنه مع حمزة في قبره، وقال ابن إسحاق: لم أسمع ذلك إلا عن أهله. {cite:ibn-hisham-sira p. 396} وقال النبي في حنظلة: «إن صاحبكم لتغسله الملائكة، فاسألوا أهله ما شأنه»، فقالت صاحبته: خرج وهو جنب حين سمع الهاتفة. {cite:ibn-hisham-sira p. 384}
 
-وجدوا [[person/hanzala-ibn-abi-amir|هانزالا]] ماء يتساقط من الماء، وقال النبي إن الملائكة كانوا يغسله، فدعى "مغسول الملائكة". وجدوا [[person/musab-ibn-umayr|مصعب بن عمير]] ولم يجد له أي كفن سوى عباءة مخططة. {cite:mubarakpuri-raheeq p.281}
+## ما يقوله الخبر وما لا يقوله
+ليس في الخبر أمر بغسل الشهداء ولا بتركه، ولا نزع الحديد والجلود، ولا كفن [[person/musab-ibn-umayr|مصعب بن عمير]]. {cite:ibn-hisham-sira p. 396} ويسجل المتحف أن من نُقل إلى المدينة رُدّ، والخبر إنما يقول إن النبي نهى عن النقل. {cite:ibn-hisham-sira p. 396} ويجعل الخبر أحدًا يوم السبت للنصف من شوال، والغد الأحد لست عشرة ليلة مضت من شوال؛ وسجل المتحف يؤرخه بسبعة شوال. {cite:ibn-hisham-sira p. 398}
