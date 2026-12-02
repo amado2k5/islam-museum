@@ -9,7 +9,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 La anatomía es el conocimiento de la estructura, las formas y las funciones de los órganos del cuerpo. En el esquema de Ibn Sina es uno de los temas de [[concept/medicine|la medicina]]. [[person/ibn-al-nafis|Ibn al-Nafis]] presentó sus temas en su comentario sobre el "Canon" {cite:sharh-tashrih-qanun-print p.1}.
 
 ## Dependencia de autoridades anteriores
-Ibn al-Nafis afirma que él mismo no realizó disecciones, por razones religiosas y porque la compasión se lo impidió. Para las formas de los órganos internos se basó en lo que describieron autores anteriores, especialmente [[person/jalinus|Galeno]], y para sus funciones se basó en la observación {cite:sharh-tashrih-qanun-print p.1}.
+Ibn al-Nafis afirma que él mismo no realizó disecciones, por razones religiosas y porque la compasión se lo impidió. Para las formas de los órganos internos se basó en lo que describieron autores anteriores, especialmente [[person/galen|Galeno]], y para sus funciones se basó en la observación {cite:sharh-tashrih-qanun-print p.1}.
 
 ## En el Canon: la naturaleza del órgano y sus divisiones
 En la quinta enseñanza de la primera parte del Libro I del «Canon», [[person/ibn-sina|Ibn Sina]] define el órgano como un cuerpo generado a partir del primer temperamento de los humores, y lo divide en simple y compuesto: lo simple es lo que comparte el todo en nombre y definición en cualquier parte extraída de él, como carne, hueso y nervio — estos se llaman órganos de partes similares — mientras que el compuesto es lo que no lo hace, como la mano y el rostro, y se llama órgano instrumental porque es un instrumento del alma en movimientos y acciones {cite:canon-ibn-sina-print-v1 pp.36-37}.
