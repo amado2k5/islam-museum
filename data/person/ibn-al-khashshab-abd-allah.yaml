@@ -9,13 +9,13 @@ traditions: [sunni]
 born: { edtf: "1099", hijri: "0492", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 died: { edtf: "1171", hijri: "0567", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 summary:
-  ar: "نحوي من بغداد، لم تورد المصادر من أخباره إلا القليل."
-  en: "A Baghdad grammarian, about whom the sources record little."
-  es: "Un gramático de Bagdad, del que las fuentes apenas registran información."
-  fr: "Un grammairien de Bagdad, dont les sources disent peu de choses."
-  ur: "ایک بغداد گرامر، جس کے بارے میں ذرائع بہت کم درج کرتے ہیں۔"
-  tr: "Bağdatlı bir dilbilgicisi, kaynakların hakkında sadece az bilgi verdiği bir kişi."
-  id: "Seorang ahli tata bahasa dari Baghdad, yang hanya sedikit dilaporkan oleh sumber."
+  ar: "عبد الله بن أحمد ابن الخشاب، نحوي حنبلي من بغداد، وُلد سنة 492هـ وتوفي سنة 567هـ، وعُدّ أعلم أهل زمانه بالنحو. {cite:al-aalam vol. 4 p. 67} {cite:shadharat-dhahab vol. 6 p. 366}"
+  en: "Abd Allah ibn Ahmad Ibn al-Khashshab, a Hanbali grammarian of Baghdad, born in 492 AH and died in 567 AH, counted the most learned of his time in grammar. {cite:al-aalam vol. 4 p. 67} {cite:shadharat-dhahab vol. 6 p. 366}"
+  es: "Abd Allah ibn Ahmad Ibn al-Khashshab, gramático hanbalí de Bagdad, nacido en 492 AH y muerto en 567 AH, considerado el más sabio de su tiempo en gramática. {cite:al-aalam vol. 4 p. 67} {cite:shadharat-dhahab vol. 6 p. 366}"
+  fr: "Abd Allah ibn Ahmad Ibn al-Khashshab, grammairien hanbalite de Bagdad, né en 492 H. et mort en 567 H., réputé le plus savant de son temps en grammaire. {cite:al-aalam vol. 4 p. 67} {cite:shadharat-dhahab vol. 6 p. 366}"
+  ur: "عبد اللہ بن احمد ابن الخشاب، بغداد کے حنبلی نحوی، 492ھ میں پیدا ہوئے اور 567ھ میں فوت ہوئے، اور اپنے زمانے کے نحو کے سب سے بڑے عالم شمار کیے گئے۔ {cite:al-aalam vol. 4 p. 67} {cite:shadharat-dhahab vol. 6 p. 366}"
+  tr: "Abdullah bin Ahmed İbnü'l-Haşşâb, Bağdatlı Hanbelî nahivci; 492 H.'de doğdu, 567 H.'de öldü ve zamanının nahiv bakımından en bilgilisi sayıldı. {cite:al-aalam vol. 4 p. 67} {cite:shadharat-dhahab vol. 6 p. 366}"
+  id: "Abdullah ibn Ahmad Ibnu al-Khashshab, ahli nahwu Hanbali dari Baghdad; lahir pada tahun 492 H. dan wafat pada tahun 567 H., dan dianggap sebagai orang paling berilmu dalam nahwu di zamannya. {cite:al-aalam vol. 4 p. 67} {cite:shadharat-dhahab vol. 6 p. 366}"
 wings: [people]
 themes: [linguistics]
 periods: [period/crusades-ayyubid-mamluk]
@@ -24,7 +24,7 @@ story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
   - { type: lived_in, target: place/baghdad, confidence: low, note: "Associated with بغداد per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3

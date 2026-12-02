@@ -806,6 +806,8 @@ claims:
     class: person
     slugs: [qutb-al-din-al-rawandi, nuaymi, muhdhab-al-din-al-rumi, muhammad-ibn-najah, muhammad-ibn-ishaq-al-fakihi, muhammad-ibn-abd-allah-ibn-al-barqi, jamal-al-din-al-sakuni, ibrahim-ibn-hamdan-al-taghlibi, ibn-yunus-al-hanbali, ibn-wakil-al-aqlishi, ibn-malik-al-hamawi, ibn-faraj-historian]
     agent: "localmodel (Ollama local models)"
+    state: done
+    date: "2026-12-02"
   - id: c-20261202-prose-gaps-devin-place-6
     gap: prose
     class: place
@@ -813,6 +815,11 @@ claims:
     agent: "Devin subagent (prose-gaps place-6)"
     state: done
     date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-14
+    gap: prose
+    class: person
+    slugs: [ghaylan-al-dimashqi, muhammad-al-khidr-husayn, al-lului, al-hamdani, thabit-qutna, al-jassas, al-humaydi-abd-allah-ibn-al-zubayr, ibn-abi-usaybia-ahmad, najm-al-din-al-tufi, zayn-al-din-ibn-naja, jalal-al-din-al-bulqini, umar-ibn-husayn-al-khiraqi, harmala-ibn-yahya, ibn-al-wardi, asim-ibn-adi, fakhr-al-dawla, al-barbahari-al-hasan-ibn-ali, ibn-al-khashshab-abd-allah, ibn-abd-al-zahir, turanshah, kamal-al-din-ibn-al-adim, al-wathiq-umar-cairo]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
   - id: c-20261202-prose-gaps-devin-building-9
     gap: prose
     class: building

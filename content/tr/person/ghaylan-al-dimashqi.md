@@ -2,12 +2,19 @@
 id: person/ghaylan-al-dimashqi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ghaylan-al-dimashqi.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code subagent (prose-gaps person translator)", model: claude-haiku-5-5, run: claude-person-14-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
 ## Özet
-Ghaylan al-Dimashqi, el-Suyuti'nin anlattığı üzere, Levant'taki Qadriyya'nın başıydı. El-Dhahabi'den rivayete göre [[concept/qadar|, Ömer bin Abdülaziz]] halifeliği sırasında [[person/umar-ibn-abd-al-aziz|kader görüşünü ifade]] etmiş, bu yüzden Ömer onun tahtını istemiştir. Daha sonra Hişam bin Abdülmalik'in halifeliği sırasında görevi devraldı, dört uzvu kesildi ve Şam'da el-Kadr'da çarmıha gerildi. {cite:tarikh-khulafa-minhaj-1434 p. 394}
+Gaylan ed-Dımaşkî, Süyûtî'nin tarif ettiği üzere Suriye'deki Kaderiyye'nin başıydı. Zehebî'den aktarıldığına göre kaderi [[concept/qadar|kader]] konusunda, [[person/umar-ibn-abd-al-aziz|Ömer bin Abdülaziz]]'in hilafeti döneminde açıkça dile getirdi ve Ömer onu tövbe ettirdi. Daha sonra Hişam bin Abdülmelik'in hilafeti döneminde yakalandı; dört uzvu kesilerek Dımaşk'ta kader meselesi yüzünden asıldı. {cite:tarikh-khulafa-minhaj-1434 p. 394}
 
-Onun kunya'sı Ebu Mervan'dı. İbn el-Nadim, mektuplarının toplamda yaklaşık iki bin sayfa olduğunu belirtir. {cite:fihrist-ibn-al-nadim p. 171,178}
+Künyesi Ebu Mervan idi. İbnü'n-Nedîm, mektuplarının yaklaşık iki bin varaklık bir mecmua olduğunu belirtir. {cite:fihrist-ibn-al-nadim p. 171,178}
 
-Hisham halifeliği sırasında, yani 105 ile 125 Hicri yılları arasında öldü ve Gregoryen takvimine geçiş türetilmiştir. {cite:tarikh-khulafa-minhaj-1434 p. 394}
+Ölümü Hişam'ın hilafeti döneminde, yani 105 ile 125 H. yılları arasında gerçekleşti; miladi takvime çevirme türetilmiştir. {cite:tarikh-khulafa-minhaj-1434 p. 394}
+
+## Zirikli'de
+Zirikli, onu Gaylan bin Müslim ed-Dımaşkî, Ebu Mervan olarak tanıtır; bir kâtip ve belagat sahibi olarak anılır ve kendisine Kaderiyye'nin Gaylâniyye fırkası nispet edilir. {cite:al-aalam vol. 5 p. 124} Zirikli, onu kader hakkında konuşup bu görüşe davet eden ikinci kişi sayar; ondan önce yalnızca Ma'bed el-Cühenî vardır. {cite:al-aalam vol. 5 p. 124} Şehristânî'den aktarıldığına göre Gaylan, kaderin, hayrı ve şerriyle, kuldan geldiğini savunuyor ve imametin Kureyş dışında da olabileceğini söylüyordu. {cite:al-aalam vol. 5 p. 124} İbnü'n-Nedîm'in yaklaşık iki bin varak olduğunu söylediği mektupları vardır; {cite:al-aalam vol. 5 p. 124} Zirikli, gençliğinde «yalancı» diye bilinen Hâris bin Sa'îd'in takipçisi olduğu iddiasını da not eder. {cite:al-aalam vol. 5 p. 124}
+
+## Tövbesi ve öldürülmesi
+Ömer bin Abdülaziz'in elinde kader görüşünden tövbe ettiği rivayet edilir; Ömer'in ölümünden sonra mezhebini açıkça savundu. Hişam bin Abdülmelik onu aradı ve tartışması için Evzâî'yi çağırdı; Evzâî onun öldürülmesine fetva verdi ve Dımaşk'taki Keysân kapısında asıldı. {cite:al-aalam vol. 5 p. 124} Zirikli, eski kaynakların öldürülme tarihini kaydetmediğini ve ölümünü 105 H.'den sonraya koyduğunu söyler; çünkü onu astığı söylenen Hişam'ın hilafeti o yıl başlamıştır. {cite:al-aalam vol. 5 p. 124}

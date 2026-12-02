@@ -2,15 +2,18 @@
 id: person/al-jassas
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-jassas.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code subagent (prose-gaps person translator)", model: claude-haiku-5-5, run: claude-person-14-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
 ## Özet
-El-Casas El-Razi Hanefi olarak bilinen Ebu Bekir Ahmed bin Ali, Hacı Halife'yi Şeyh İmam olarak tanımlamıştır. 370 Hicri yılında, "Ahkam al-Kur'an" kitabının yazarı olarak öldü. {cite:kashf-zunun-furqan p.212}
+Ebu Bekir Ahmed bin Ali, Râzî el-Hanefî el-Cessâs olarak bilinir; Hacı Halife onu «eş-Şeyh el-İmâm» diye niteler. 370 H. yılında vefat etti ve «Ahkâmü'l-Kur'ân» kitabının yazarıdır. {cite:kashf-zunun-furqan p.212}
 
 ## Eserleri
-Adı Ahkam al-Kur'[[work/ahkam-al-quran-jassas|an kitabıyla ilişkilendirilir]]. {cite:kashf-zunun-furqan}
+Adı [[work/ahkam-al-quran-jassas|Ahkâmü'l-Kur'ân]] kitabıyla anılır. {cite:kashf-zunun-furqan}
 
-## Araştırmacılar İçin Notlar
-- Ölüm tarihi Gregoriyen'de (yaklaşık MS 980), Hicri'den dönüştürülmüş ve türemiştir.
-- Veriler yaşlılarını veya kökeni içermiyor. Ek bir kaynağa ihtiyacı var.
+## Araştırmacılar için notlar
+- Miladi ölüm tarihi ⁦(yaklaşık 980 M.)⁩ hicri tarihten çevrilmiştir ve türetilmiştir.
+
+## Zirikli'de
+Zirikli, Cessâs'ı ⁦(305–370 H., 917–980 M.)⁩ Ahmed bin Ali er-Râzî, Ebu Bekir olarak tanıtır; Rey'den, Bağdat'ta yaşayıp orada ölen bir ilim adamıdır. {cite:al-aalam vol. 1 p. 171} Hanefîlerin reisliği ona geçti; kadılık görevini üstlenmesi istendiğinde kabul etmedi. {cite:al-aalam vol. 1 p. 171} Basılmış olan «Ahkâmü'l-Kur'ân»ı ve usûlü'l-fıkha dair bir kitabı yazdı; bu kitabın fotokopisi Kahire'deki Mahtutlar Enstitüsü'nde bulunmaktadır. {cite:al-aalam vol. 1 p. 171}

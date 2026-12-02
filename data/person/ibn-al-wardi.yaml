@@ -9,13 +9,13 @@ label:
 roles: [scholar, writer]
 gender: male
 summary:
-  ar: "بطاقة أولية لزين الدين عمر بن المظفر المعروف بابن الوردي، فقيه شافعي معرة النعمان وجغرافيها صاحب «خريدة العجائب»، توفي سنة ١٣٤٩م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Zayn al-Din Umar ibn al-Muzaffar known as Ibn al-Wardi, the Shafi'i jurist and geographer of Ma'arra author of Kharidat al-Aja'ib, d. 1349; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Zayn al-Din Umar ibn al-Muzaffar conocido como Ibn al-Wardi, jurista y geógrafo shafi'í de Ma'arra, autor de Kharidat al-Aja'ib, fallecido en 1349; la entrada biográfica aún no ha sido verificada en la página."
-  fr: "Fiche provisoire de Zayn al-Din Umar ibn al-Muzaffar, dit Ibn al-Wardi, juriste et géographe chaféite de Ma'arra, auteur de Kharidat al-Aja'ib, mort en 1349; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "زین الدین عمر بن المظفر کے لیے ڈرافٹ کارڈ جسے ابن الوردی کے نام سے جانا جاتا ہے، شافعی فقیہ اور جغرافیہ دان معررہ کے مصنف خردات العجائب، d۔ 1349; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Zeyndin Ömer bin el-Muzaffar'ın, nam-ı diğer İbn el-Müffer'in ön kartı; kendisi Maarrat el-Nu'man'ın Şafii hukukçusu ve coğrafyacısı, 'Khuridat al-Aja'ib' adlı eserin yazarıdır ve 1349 yılında ölmüştür; biyografik kitaplarda kendisinden bahsedilir ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan Zain al-Din Umar ibn al-Muzaffar, yang dikenal sebagai Ibn al-Wardi, seorang ahli hukum dan ahli geografi Shafi'i dari Maarrat al-Nu'man, penulis 'Khuridat al-Aja'ib', yang meninggal pada tahun 1349 M; buku biografi menyebutkannya, dan biografinya belum pernah diulas di halaman tersebut."
+  ar: "زين الدين عمر بن مظفر ابن الوردي المعري الكندي، شاعر وأديب ومؤرخ وُلد في معرة النعمان وولي قضاء منبج وتوفي بحلب سنة 749هـ، وله «تتمة المختصر» في التاريخ. {cite:al-aalam vol. 5 p. 67}"
+  en: "Zayn al-Din Umar ibn Muzaffar Ibn al-Wardi al-Ma'arri al-Kindi, a poet, man of letters and historian, born at Ma'arrat al-Nu'man, judge of Manbij, who died at Aleppo in 749 AH; his Tatimmat al-Mukhtasar is a history. {cite:al-aalam vol. 5 p. 67}"
+  es: "Zayn al-Din Umar ibn Muzaffar Ibn al-Wardi al-Maarri al-Kindi, poeta, hombre de letras e historiador, nacido en Maarrat al-Nu'man, juez de Manbiy, que murió en Alepo en 749 AH; su Tatimmat al-Mujtasar es una historia. {cite:al-aalam vol. 5 p. 67}"
+  fr: "Zayn al-Din Umar ibn Muzaffar Ibn al-Wardi al-Ma'arri al-Kindi, poète, homme de lettres et historien, né à Ma'arrat al-Nu'man, juge de Manbij, mort à Alep en 749 H. ; son Tatimmat al-Mukhtasar est une histoire. {cite:al-aalam vol. 5 p. 67}"
+  ur: "زین الدین عمر بن مظفر ابن الوردی المعری الکندی، شاعر، ادیب اور مؤرخ، جو معرۃ النعمان میں پیدا ہوئے، منبج کے قاضی رہے اور 749ھ میں حلب میں وفات پائی؛ ان کی تاریخ «تتمۃ المختصر» ہے۔ {cite:al-aalam vol. 5 p. 67}"
+  tr: "Zeyneddin Ömer bin el-Müzaffer İbnü'l-Verdî el-Maarrî el-Kindî; şair, edip ve tarihçi, Maarratü'n-Numân'da doğdu, Menbic kadılığını yaptı ve 749 H.'de Halep'te öldü; «Tetimmetü'l-Muhtasar» adlı bir tarihi vardır. {cite:al-aalam vol. 5 p. 67}"
+  id: "Zain al-Din Umar ibn al-Muzaffar Ibnu al-Wardi al-Ma'arri al-Kindi, penyair, sastrawan dan sejarawan yang lahir di Ma'arrat al-Nu'man, pernah menjadi qadi Manbij, dan wafat di Halab pada tahun 749 H.; karyanya Tatimmat al-Mukhtasar adalah sebuah sejarah. {cite:al-aalam vol. 5 p. 67}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/mongol-post-mongol]
@@ -24,7 +24,7 @@ died: { edtf: "1349", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: born_in, target: place/maarrat-al-numan, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/aleppo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/shadharat-dhahab, source/durar-kamina-jil-1993, source/wikidata]
+sources: [source/shadharat-dhahab, source/durar-kamina-jil-1993, source/wikidata, source/al-aalam]
 external_ids:
   wikidata: Q5984176
   viaf: "81959174"
