@@ -2,8 +2,14 @@
 id: concept/ramal-fiqh
 lang: ur
 source_lang: ar
-translators: []
-status: draft
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-ur-2026-12-02, source: content/ar/concept/ramal-fiqh.md}
 ---
-## خلاصہ
-رمل تیز قدموں سے چلنے کو کہتے ہیں، جس میں کندھے ہلائے جاتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8995} جمہور فقہا کے نزدیک یہ طواف کی سنت ہے، جو ہر اس طواف میں پہلے تین چکروں میں مسنون ہے جس کے بعد سعی ہو، اور یہ صرف مردوں کے لیے ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8995}
+## مختصر
+ریت، حرف میم کے حرکت کے ساتھ، عربی میں دوڑنے کا مطلب ہے، اور اس کا فعل رَمَل یَرْمُل رَملا وَرَمَلانا ہے، جیسا کہ قاموس اور دیگر میں آیا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} مدخل نے اس کے معنی بیان کرنے میں سب سے بہتر جو کہا گیا منتخب کیا، اور وہ ماخذ صاحب النهاية سے لیا گیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} اور اس کی وضاحت یہ ہے کہ جو چلنے والا تیز چلتا ہے اور اپنے کندھوں کو ہلاتا ہے، وہ راملاً ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} پس دوڑنا چلنے میں تیز رفتاری ہے، اور کندھوں کا ہلانا اس کا ایک حال ہے، دونوں کو صاحب النهاية نے بیان میں یکجا کیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} لغوی ماخذ کو النهاية میں غریب الحديث میں 'رمل' کے ماخذ سے جوڑا گیا ہے [[person/ibn-al-athir-al-jazri|ابن اثیر الجزری]]، اور القاموس المحيط [[person/al-firuzabadi|الفروزآبادی]] اور مختار الصحاح للرازی کی طرف بھی رجوع کیا گیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995}
+
+## طواف میں اس کا حکم
+ریت میں داخلے کو [[practice/tawaf|طواف ⁦(کعبہ کا طواف)⁩]] سنت سنتوں میں شمار کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} یہ سنت ہے اور زیادہ تر فقہاء کے مطابق ہر اگلے طواف کے پہلے تین دوروں کے لیے مقرر ہے، جس کے بعد [[practice/sai|سعی ⁦(صفا اور مروہ کے درمیان چلنا)⁩]] آتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} لہٰذا، ریت میں داخلہ دو چیزوں سے محدود ہے جو مل کر ہیں: کہ یہ پہلے تین مراحل میں ہوتا ہے، اور اس کے بعد آنے والا طواف لازمی طور پر سائی ہونا چاہیے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} یہ داخلہ صرف مردوں کے لیے مخصوص ہے، خواتین کے لیے نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995}
+
+## حکم کا موضوع اور اس کے ذرائع
+اور حکم کو قاری کے متقسط طریقہ کار پر منسوب کیا گیا ہے، اور یہ سندی کے کتاب 'لباب المناسك' کی شرح ہے، اور اس نے ذکر کیا کہ یہ مصر میں مطبوع ہوا، صفحہ 108 پر۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} اور اس نے اس کی مراجعات میں 'مختصر خلیل' کو اپنی شرح 'منح الجلیل' [[person/muhammad-ibn-ahmad-ulaysh|محمد بن احمد الیش، ابو عبد اللہ]] کے مطابق ذکر کیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} پھر 'مغنی المحتاج' 'شرح المنهاج' لکھا شارِبینی الخطيب۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} اور إحالات کو 'المغني' [[person/ibn-qudama-al-maqdisi|ابن قدامہ المقدسی]] کے ساتھ ختم کیا، جو دار المنار میں 1367 ہجری میں شائع ہوا، جلد 3۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} تو یہ چار فقہی مراجع ہیں، مختصر اور شرح کے درمیان، جو مدخل نے اپنی مادہ کی حاشیہ میں مستند کیے اور حکم کی تخریج میں ان پر انحصار کیا، اس میں سے ایک میں مطبع کا مقام اور صفحہ اور دوسرے میں سالِ مطبع اور جلد ذکر کی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995} پھر قاری کو مسئلہ کے تکمیل میں اصطلاح 'طواف' کی طرف رجوع کرتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8995}
