@@ -2,8 +2,13 @@
 id: person/yahya-ibn-tamim
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/yahya-ibn-tamim.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent (Claude Code)", model: claude-haiku-5-5, run: claude-person-17-translate, source: "ابن العماد، شذرات الذهب ⁦(نص OpenITI)⁩" }
 ---
 ## Özet
-Ebu Tahir Yahya ibn Tamim ibn al-Mu'izz ibn Badis al-Himyari al-Sanhaji, İfrikiye ve çevresinin hükümdarı; Mahdiyye'deki valiliği, babası Tamim adına Cuma günü, Zulhice'nin dördüncüsü olarak dört yüz doksan yedi yaşında halef oldu ve bağımsızlık gününde kırk üç yıl, altı ay ve yirmi gündü. Yeğeni İzzeddin Abdülaziz ibn Shaddad'ın 'Al-Jam' wa al-Bayan fi Akhbar al-Kairouan' adlı kitabında, babasının 'İhanete Uğramış Kral'ı içeren destansı bir kitap yazdığını; otuz oğlu bıraktığını, saraya gömüldü ve ardından el-Muştiyya'daki Hanımefendi'nin sarayına nakledildiğini anlattı. {cite:wafayat-ayan}
+Ebu Tahir Yahya ibn Temim ibn el-Muizz ibn Badis el-Himyeri es-Sanhaci, İfrikiye ve bağlı bölgelerin hükümdarı. Mehdiye'deki yönetimi, babası Temim'in yerine geçerek, 497 hicri yılı Zilhicce ayının son dört gecesi kalmışken bir Cuma günü başladı. Bağımsızlığını ilan ettiği gün yaşı kırk üç yıl, altı ay ve yirmi gündü. Yeğeni İzzüddin Abdulaziz ibn Şeddad'ın «el-Cem' ve'l-Beyan fi Ahbari'l-Kayravan» adlı kitabında rivayet edildiğine göre babası ona «el-Melikü'l-Magdur» içeren bir kıyamet (melhame) kitabı getirmiştir; otuz erkek evlat bırakmış, önce sarayda gömülmüş, sonra el-Müşti'de Kasru's-Seyyide'ye nakledilmiştir. {cite:wafayat-ayan}
+
+## İbnu'l-İmad'da
+İbnu'l-İmad, 509 hicri yılının ölümleri arasında Yahya ibn Temim ibn el-Muizz ibn Badis'i, sultan Ebu Tahir el-Himyeri, İfrikiye sahibi olarak anar; adaleti yaydığını, babasının alamadığı birkaç kaleyi fethettiğini, cömert, övülen, âlim ve çok okuyan biri olduğunu; Kurban Bayramı günü ansızın vefat ettiğini ve otuz oğul bıraktığını söyler. {cite:shadharat-dhahab vol. 6 p. 43}
+
+Ayrıca, Yahya'nın oğlu Ali'nin ondan sonra altı yıl hükümdarlık yaptığını ve öldüğünü, ardından Ali'nin oğlu el-Hasan ibn Ali'nin, henüz ergenlik çağında iken hükümdar yapıldığını ekler; devleti, Franklar 541 hicri yılında Trablusgarb'ı kılıçla ele geçirinceye kadar sürmüştür. Metne göre devlet sahibi Mehdiye'den kaçıp Abdülmü'min'e sığınmıştır; İbnu'l-İmad bunu «el-İber» kitabına dayandırır. {cite:shadharat-dhahab vol. 6 p. 43} {cite:shadharat-dhahab vol. 6 p. 43}

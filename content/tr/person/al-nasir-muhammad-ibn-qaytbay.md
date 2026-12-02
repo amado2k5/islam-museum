@@ -2,12 +2,20 @@
 id: person/al-nasir-muhammad-ibn-qaytbay
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-nasir-muhammad-ibn-qaytbay.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent (prose-gaps packet claude-vast-1)", model: claude-haiku-5-5, run: claude-vast-1-translate, source: "translated from content/ar/person/al-nasir-muhammad-ibn-qaytbay.md" }
+status: { review: published }
 ---
+## Melik en-Nasır Muhammed bin Kayıtbay
+Melik en-Nasır Ebu's-Saadat Muhammed bin Kayıtbay'a, babası ölmeden bir gün önce, 901 H. yılında, ergenlik çağındayken saltanat biatı verildi. Altı ay iki gün hüküm sürdü, sonra Cemaziyelevvel'in on sekizinci gününde saltanatı yürütecek gücünün zayıflaması üzerine tahttan indirildi. {cite:shadharat-dhahab p. 425}. Ardından Melik el-Eşref Kansuh el-Gavri yaklaşık on bir gün hüküm sürdü; sonra askerler ona karşı harekete geçti, Gazze'ye kaçtı ve Han Yunus savaşında kayboldu; ölüp ölmediği de yaşayıp yaşamadığı da bilinmedi. {cite:shadharat-dhahab p. 439}.
 
-## Kral Al-Nasir Muhammed bin Kaitbay
+Melik en-Nasır, akıl sağlığı kanıtlandıktan sonra yeniden saltanata döndü ve bir yıl altı buçuk ay hüküm sürdü; sonra eğlenceye ve oyuna, anılmaya değmeyen işlere daldı. Kutbi, "Mekke Tarihi"nde ondan çirkin şeyler nakleder. Nihayet 904 H. Rebiülevvel'in on beşinci günü, Çarşamba günü güneş batmadan önce korkunç bir biçimde öldürüldü. {cite:shadharat-dhahab p. 439}.
 
-Kral Al-Nasir Abu al-Sa'adat Muhammad ibn Qaitbay, babasının ölümünden bir gün önce, 901 Hicri yılında, reşit olduğunda, Sultanlığa bağlılık yemini etti. Altı ay iki gün kaldı, ardından 18'inde Cuma el-Avval'de sultanlık görevini yetersiz bırakınca tahttan indirildi {cite:shadharat-dhahab p. 425}. Onun ardından, Kral el-Eşref Kansuh el-Guri yaklaşık on bir gün hüküm sürdü, ta ki ordu ona karşı hareket edene kadar ve Gazze'ye kaçtı; burada Han Yunis Savaşı'nda kayboldu, ölümü veya hayatı bilinmiyor {cite:shadharat-dhahab p. 439}.
+## Zirikli'ye göre: nesebi ve biatı
+Zirikli, Muhammed (Melik en-Nasır) bin Kayıtbay el-Mahmudi ez-Zahiri, Ebu's-Saadat, Nasırüddin'i anlatır; hayatını 887-904 H. (1482-1498 M.) olarak gösterir ve onu Mısır, Şam ve Hicaz'daki Çerkes devletinin hükümdarlarından sayar. {cite:al-aalam vol. 7 p. 9} Babası ölüm döşeğinde iken 901 H.'de Mısır'da kendisine biat edildiğini ve genç olduğunu; hükümetini Kartbay el-Ahmer'in yönettiğini, sonra yerine Atabeg Ozbek bin Tatah'ın getirildiğini söyler. {cite:al-aalam vol. 7 p. 9}
 
-Sonra Kral Al-Nasir olgunluğunu onayladıktan sonra Sultanlığa döndü, bir yıl, altı ay ve buçuk ay kaldı, ardından bahsetmeye değmeyecek eylemler yapmaya ve işlemeye başladı—ve Al-Qutti, Mekke Tarihi'nde onun hakkında çirkin şeyler anlatır—katillerini 904 {cite:shadharat-dhahab p. 439} yılının on beşinci günü Çarşamba günü gün batımından önce öldürdü.
+## Zirikli'ye göre: tutumu ve çağdaşlarının hükmü
+Tutumunun kötüye gittiğini ve bütün günlerinin fitne ve kötülüklerle geçtiğini yazar. {cite:al-aalam vol. 7 p. 9} Çağdaşı İbn İyas'tan naklen, aşırı cömert ve cesur olarak tanındığını; ancak cahil, zorba, kan döken, kötü yönetici ve serseri kimselerle sık görüşen biri olduğunu, ondan çirkin işler çıktığını ve krallığı en kötü biçimde yönettiğini aktarır. {cite:al-aalam vol. 7 p. 9}
+
+## Zirikli'ye göre: ölümü ve dipnot
+Zirikli, bazı memlüklerin Kahire'nin banliyölerinden Talibiyye arazisinde onu hile ile öldürdüğünü söyler. {cite:al-aalam vol. 7 p. 9} Dipnotunda "Şezeratü'z-Zeheb"e (kullandığı baskıya göre 8: 22) atıfla, babasının ölümünden bir gün sonra biat edildiğini, bülûğ çağında olduğunu, altı ay iki gün hüküm sürdüğünü ve sonra indirildiğini aktarır. {cite:al-aalam vol. 7 p. 9}
