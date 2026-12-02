@@ -2,11 +2,26 @@
 id: event/conquest-of-qarqisiya
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/conquest-of-qarqisiya.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-01, source: content/en/event/conquest-of-qarqisiya.md}
 ---
-## Résumé
-[[place/qarqisiya|Qarqisiya]], sur l'Euphrate, fut conquise en 16 H, à la suite de la chute de Masabadhan, lorsque Sa'd ibn Abi Waqqas envoya 'Umar ibn Malik ibn 'Utba avec une armée qui s'en empara par surprise et par la force ; ses habitants acceptèrent la jizya. Cette conquête s'inscrivait dans le cadre du mouvement de conquête d' [[place/jazira|al-Jazira]] et d'Irak mené par [[person/umar-ibn-al-khattab|'Umar ibn al-Khattab]]. {cite:kamil-ibn-al-athir p. 350}
+## Vue d'ensemble
+Lorsque Hashim revint de Jalula à al-Mada'in, les forces de la Jazira s'étaient rassemblées. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+Ils renforcèrent Héraclius contre le peuple de Hims, et ils envoyèrent une armée au peuple de Hit. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+Sa'd ibn Abi Waqqas a envoyé Umar ibn Malik ibn Utba ibn Nawfal ibn Abd Manaf avec une armée, et a mis al-Harith ibn Yazid al-Amiri à la tête de son avant-garde. {cite:kamil-ibn-al-athir vol. 2 p. 350}
 
-## Détails
-Ibn al-Athir rapporte que les troupes d'al-Jazira s'étaient rassemblées pour renforcer Héraclius contre Homs et envoyèrent une armée aux habitants de Hit. Sa'd dépêcha alors 'Umar ibn Malik ibn 'Utba ibn Nawfal ibn 'Abd Manaf avec une armée, plaçant al-Harith ibn Yazid al-'Amiri à son avant-garde {cite:kamil-ibn-al-athir p. 350}. Marchant sur [[place/hit|Hit]], 'Umar ibn Malik trouva ses habitants retranchés ; il laissa ses tentes en place, confia le siège à al-Harith et partit avec la moitié de ses hommes, arrivant par surprise à Qarqisiya et s'en emparant par la force, si bien que ses habitants acceptèrent la jizya {cite:kamil-ibn-al-athir p. 350}. Il écrivit à al-Harith : « S'ils se soumettent, qu'ils partent ; sinon, creusez un fossé face au leur. » Les adversaires d'Al-Harith choisirent de retourner dans leur pays ; il les laissa donc partir et rejoignit 'Umar ibn Malik {cite:kamil-ibn-al-athir p. 350}. Plus tôt dans l'année, Dirar ibn al-Khattab avait pris [[place/masabadhan|Masabadhan]] par la force et tué Adhin ibn al-Hurmuzan ; Sa'd en confia le commandement à Ibn al-Hudhayl al-Asadi, bien que certains affirment que sa conquête eut lieu après [[event/battle-of-nahawand|celle de Nahavand]] {cite:kamil-ibn-al-athir p. 350}.
+## La tranchée de Hit
+Umar ibn Malik est sorti avec ses hommes en direction de Hit, et a campé contre ses habitants, qui avaient creusé un fossé autour d'eux. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+Les voyant maintenir leur tranchée, il laissa les tentes telles qu’elles étaient, et laissa al-Harith ibn Yazid à leur tête pour les maintenir assiégés. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+
+## La chute de Qarqisiya
+Il est arrivé à [[place/qarqisiya|Qarqisiya (Circesium)]] avec la moitié des hommes, à l'improviste, et l'a prise de force. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+Ses habitants se sont soumis à la jizya. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+
+## La lettre à al-Harith
+Il écrivit à al-Harith ibn Yazid : s'ils répondent, relâchez-les et laissez-les sortir. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+S'ils ne le faisaient pas, il devait creuser une tranchée à l'extérieur de leur tranchée, à ses portes, sur le côté qui lui faisait face, jusqu'à ce qu'il voie son jugement. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+
+## L'accord
+Al-Harith leur a écrit, et ils ont accepté de revenir dans leur pays. {cite:kamil-ibn-al-athir vol. 2 p. 350}
+Il les a libérés, et al-Harith est allé voir Umar ibn Malik. {cite:kamil-ibn-al-athir vol. 2 p. 350}

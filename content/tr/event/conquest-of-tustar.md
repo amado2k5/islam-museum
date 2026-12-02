@@ -2,38 +2,20 @@
 id: event/conquest-of-tustar
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/conquest-of-tustar.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-01, source: content/ar/event/conquest-of-tustar.md}
 ---
-## Genel Bakış
-Tustar'ın fethi ve Hormuzan'ın ele geçirilmesi: Bunun sebebi, Yazdegerd'in Merv'deyken krallıklarının kaybından dolayı yas tutan Persleri sürekli kışkırtmasıydı. Bu yüzden harekete geçtiler ve Ahvaz halkıyla yazışarak destek sözü verdiler. Ömer, Sa'd'a, Nu'man ibn Mukarrin komutasında büyük bir orduyu Ahvaz'a göndererek Hormuzan'ın karşısına kamp kurmasını ve niyetlerini öğrenmesini emretti. Ayrıca Ebu Musa'ya da Sahl ibn Adi komutasında büyük bir ordu göndermesini ve onunla birlikte el-Bara' ibn Malik, Mujaz'ah ibn Thawr ve Arfajah ibn Harthamah'ı göndermesini emretti; böylece Ramhormoz ve Tustar'ın fethi ve Hormuzan'ın ele geçirilmesi gerçekleşti {cite:kamil-ibn-al-athir p. 367-368}.
+## Özet
+Denildi ki: [[place/ramhurmuz|Ramhormoz]], [[place/tustar|Örtbas et]] ve Suse’nin fethi on yediinci yılda oldu, denildi ona dokuzuncu yılda oldu, denildi yirminci yılda oldu. {cite:kamil-ibn-al-athir vol. 2 p. 367} Bunun sebebi, Yezdgerd'in Hürmüz'de iken Fars halkını krallıklarından çıkan şeylerden dolayı kışkırtmaya devam etmesiydi, onlar harekete geçtiler ve kendileri ile [[place/al-ahwaz|Ahvaz]] halkı haberleşti ve yardımlaşmak için anlaştılar. {cite:kamil-ibn-al-athir vol. 2 p. 367} Bunun üzerine [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], Saad’a yazdı ve Ahvaz’a yoğun bir ordu göndermesini [[person/al-numan-ibn-muqarrin|al-Nu'man ibn Muqarrin]] ile birlikte göndermesini ve derhal [[person/hormuzan|Hürmüz’ün]] karşısına konuşlanıp onun işini gerçekleştirmesini emretti. {cite:kamil-ibn-al-athir vol. 2 p. 367}
 
-## Al-Dinawari'de
-[[person/abu-hanifa-al-dinawari|El-Dinawari, Ammar'ın Kufa halkının yarısıyla birlikte yürüdüğünü, sağ kanatta el-Bara' ibn Malik, sol kanatta ise Mujza'ah ibn Thawr'ın bulunduğunu ve her ikisinin de öldürüldüğünü]] anlatır. {cite:akhbar-tiwal-amir p. 130} Ayrıca Medine'den bir adamın halkına ihanet ederek Müslümanlara Dujayl deresinde bir giriş gösterdiğini ve ardından iki yüz adamın kapıyı açtığını da belirtir. {cite:akhbar-tiwal-amir p. 131} {cite:akhbar-tiwal-amir p. 132} El-Hurmuzan, Müminlerin Emiri'nin otoritesine teslim oldu ve Ömer'e gönderildi. {cite:akhbar-tiwal-amir p. 132}
+## Nüman's Yolu
+Ve Ömer, [[person/abu-musa-al-ashari|Abu Musa al-Ashari]]'ye yazdı ki, Ahvaz'a yoğun asker göndersin ve Sahl bin Adi, Suhayl’in kardeşi, onların başına komut etsin, ve beraberinde [[person/al-bara-ibn-malik|al-Bara' ibn Malik]] ve [[person/majzaa-ibn-thawr|Majza'a ibn Thawr al-Sadusi]] ve Erfece bin Herteme ve diğerlerini de göndersin. {cite:kamil-ibn-al-athir vol. 2 p. 367} Nu'man bin Mukren, Kufe halkı arasında çıktı, eşeklerle Ahvaz’a doğru ilerledi, atlardan uzak durmuşlardı. {cite:kamil-ibn-al-athir vol. 2 p. 367} Nu'man ve Hermutzan, Arbık’ta karşılaştılar ve şiddetli bir savaş yaptılar; sonra Allah Hermutzan’ı yendi, böylece Ramhermez’i terk etti ve Testür’e katıldı. {cite:kamil-ibn-al-athir vol. 2 pp. 367–368}
 
-## El-Baladhuri'ye göre: Kuşatma
-[[person/abu-musa-al-ashari|Ebu Musa'nın]] [[place/tustar|Tustar'a]] yürüdüğünü ve Ömer'den takviye istediğini, Ömer'in de [[person/ammar-ibn-yasir|Ammar ibn Yasir]] aracılığıyla Kufa halkından takviyeler gönderdiğini anlatır. {cite:futuh-buldan-maarif-1407}
+## Testr kuşatması
+Müslümanlar toplanıp saklandılar ve burada Hürmüzan ve askerleri Farslılar, dağlılar ve Ahvazlılarla birlikte hendeklerdeydi. {cite:kamil-ibn-al-athir vol. 2 p. 368} Ömer, onlara Ebu Musa'yı destek olarak gönderdi ve onu Basra halkının üzerine atadı; herkesin üzerine ise Ebu Sıbra bin Ebu Rehm'i yerleştirdi. Onları aylarca kuşattılar ve öldürmede aşırıya gittiler. {cite:kamil-ibn-al-athir vol. 2 p. 368} Bu kuşatma sırasında, Burâ’ bin Mâlik öldü; o, [[person/anas-ibn-malik|Anas ibn Malik]]'in kardeşiydi ve yüz düelloya katılmıştı. {cite:kamil-ibn-al-athir vol. 2 p. 368} Çatışma şiddetlenince Müslümanlar Burâ’dan Allah'a yemin ederek onları yenmesini istedi; Burâ’, Allah’ın onları mağlup etmesini ve şehit olmasını diledi, duâsı kabul edildi ve onları yendiler, ta ki geri dönüp hendeklerine girene kadar. {cite:kamil-ibn-al-athir vol. 2 p. 368}
 
-## Hazırlık
-Ebu Musa, Ömer'den destek istemek için ona mektup yazdı; bunun üzerine Ömer, Ammar'a Kufa halkıyla birlikte yürümesini emretti. Ammar daha sonra [[person/jarir-ibn-abd-allah-al-bajali|Cerir ibn Abdullah el-Bajali'yi önden gönderdi]]. {cite:futuh-buldan-maarif-1407}
+## Şehir girişi
+Sonra bir adam, onları hangi kapıdan girileceğini haber vermesi için Nu'man'a çıktı ve su çıkışının yanından kalkmalarını işaret etti, çünkü oradan saldıracaklardı. {cite:kamil-ibn-al-athir vol. 2 p. 368} Böylece şehir halkından ayrı olarak kafileye girdiler. Şehre girdiklerinde içerideki Müslümanlar tekbir getirdi ve dışarıdaki Müslümanlar da tekbir getirdi ve kapılar açıldı. {cite:kamil-ibn-al-athir vol. 2 p. 368} Hurmuzan kaleye yöneldi ve oraya sığındı, içeri girenler etrafında dolandılar ve öylece Ömer'in hükmü doğrultusunda onlara indi. {cite:kamil-ibn-al-athir vol. 2 p. 368}
 
-Anlatıda, her iki ordudaki sağ ve sol kanat komutanları, süvari ve piyade komutanları arasında el-Bara' ibn Malik, Enes ibn Malik, el-Bara' ibn Azib, Hudeyfe ve el-Nu'man ibn Muqrin'in isimleri geçmektedir. {cite:futuh-buldan-maarif-1407}
-
-## Çatışma
-Tustar halkı onlarla şiddetli bir şekilde savaştı. Basra ve Kufa halkı şehir kapısına kadar hücum etti. [[person/al-bara-ibn-malik|El-Bara' ibn Malik]] kapıda savaştı ve öldürüldü, ardından [[person/hormuzan|El-Hurmuzan içeri girdi]]. {cite:futuh-buldan-maarif-1407}
-
-Tarih: Ek kaynak gereklidir.
-
-## El-Baladhuri'ye Göre: Fetih
-Müslümanlar, [[person/abu-musa-al-ashari|Ebu Musa el-Eş'ari]] önderliğinde [[place/tustar|Tustar'ı fethettiler]] ve [[person/hormuzan|Hormuzan ele geçirilerek]] Ömer'in yönetimine teslim edildi. {cite:futuh-buldan-maarif-1407}
-
-## Savaş
-Tustar'dan dokuz yüz kişi öldürüldü ve altı yüzü esir alınarak daha sonra başları kesildi. {cite:futuh-buldan-maarif-1407}
-
-## Giriş yapmak
-Müslümanların zayıf noktasını ortaya çıkarmakla görevlendirilen Arap olmayan bir adam, kendisine ve oğluna bir maaş verilmesi şartıyla İslam'ı kabul etti. Ebu Musa, Şeyban kabilesinden [[person/ashras-ibn-awf|Aşras ibn Avf'ı yanına gönderdi ve birlikte kayalık bir sırt üzerinden Dicle Nehri'ni geçtiler ve ona Medine'yi gösterdiler. {cite:futuh-buldan-maarif-1407}]]
-
-Ebu Musa, Mujaz'ah ibn Thawr'ın yanına kırk adam atadı ve geceleyin iki yüz adam da onları takip etti. Rehber onları şehre götürdü; orada muhafızları öldürdüler ve surda "Allahu Ekber" diye bağırdılar. {cite:futuh-buldan-maarif-1407}
-
-## Hormuzan
-Hormuzan kalesine kaçtı. Ebu Musa sabahleyin şehri geçerek kontrolü ele geçirdi. Hormuzan güvenli geçiş istedi, ancak Ebu Musa bunu yalnızca Ömer'in yönetmesi şartıyla kabul etti, bu yüzden Hormuzan teslim oldu. {cite:futuh-buldan-maarif-1407}
+## Hurmazan'ın Esirleri
+Ebu Sibra, Enes bin Malik ve [[person/al-ahnaf-ibn-qays|al-Ahnaf ibn Qays]] ile birlikte Hürmüzan'ı da içeren bir heyeti Ömer'in yanına gönderdi. {cite:kamil-ibn-al-athir vol. 2 p. 369} Onları Medine'ye getirdiklerinde Ömer ve Müslümanların görmesi için ona içinde altın işliğe sahip bir ipekten giysi giydirdiler ve üzerine yakutlarla süslenmiş bir taç koydular. {cite:kamil-ibn-al-athir vol. 2 p. 369} Ömer'i camide pelerini üzerine yaslanmış buldular; onu uyandırdıklarında pelerini üzerine yeniden yattı, onlar ise onun önünde oturdu, uyurken elinde inci vardı. {cite:kamil-ibn-al-athir vol. 2 p. 369} Hürmüzan, koruması ve hazinesi hakkında sordu, kendisinin ne koruması ne hamisi ne de yazmanı olduğu söylendi; Hürmüzan, peygamber olması gerektiğini söyledi, onlar da onun peygamberlerin işini yaptığını söylediler. {cite:kamil-ibn-al-athir vol. 2 p. 369} Ömer'in onu öldürmesinden korktuğu için güvenliği hakkında Ömer'den emin olduktan sonra, kalın bir kadehte ona su getirildi. {cite:kamil-ibn-al-athir vol. 2 p. 369} Ömer, Müczeatte Bin Thawr ve Berâ Bin Malik'in katilinin güvenliğinin sağlanamayacağını söyledi. {cite:kamil-ibn-al-athir vol. 2 p. 369} Hürmüzan ise Ömer'in kandırıldığını ve ancak İslam'ı kabul ederse aldatılacağını belirtti; bunun üzerine İslam'ı kabul etti ve Ömer ona iki bin miktarında zekât verdi ve Medine'ye yerleştirdi. {cite:kamil-ibn-al-athir vol. 2 p. 370}

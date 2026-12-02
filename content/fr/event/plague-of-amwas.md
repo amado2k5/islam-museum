@@ -2,31 +2,14 @@
 id: event/plague-of-amwas
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/plague-of-amwas.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-01, source: content/en/event/plague-of-amwas.md}
 ---
-## Résumé
-Al-Baladhuri, dans *Futuh al-Buldan*, rapporte que la peste d'Amwas eut lieu en 18 H et qu'elle causa la mort de nombreux musulmans. Elle se situe pendant la [[event/conquest-of-syria|conquête du Levant]] et à [[place/amwas|Amwas]]. {cite:futuh-buldan-maarif-1407}
+## Vue d'ensemble
+La peste de [[place/amwas|Amwas (Emmaüs)]] frappa [[place/al-sham|al-Sham (Grande Syrie)]] en 18 H ; [[person/abu-ubayda-ibn-al-jarrah|Abu Ubayda ibn al-Jarrah]], le commandant, en mourut, ainsi que [[person/muadh-ibn-jabal|Mu'adh ibn Jabal]]. {cite:kamil-ibn-al-athir vol. 2 p. 376} Parmi les morts se trouvaient Yazid ibn Abi Sufyan, al-Harith ibn Hisham, Suhayl ibn Amr, Utba ibn Suhayl et Amir ibn Ghaylan al-Thaqafi ; la population en fut décimée. {cite:kamil-ibn-al-athir vol. 2 p. 376}
 
-## Ceux qui sont morts dans ce
-Parmi eux se trouvait [[person/abu-ubayda-ibn-al-jarrah|Abu Ubayda ibn al-Jarrah]], commandant âgé de cinquante-huit ans. Parmi eux se trouvait également [[person/muadh-ibn-jabal|Muadh ibn Jabal]], de la tribu Banu Salima des Khazraj, connu sous le nom d'Abu Abd al-Rahman, décédé dans le district d'al-Uqhuwana en Jordanie à l'âge de trente-huit ans. {cite:futuh-buldan-maarif-1407}
+## La mort du commandant
+[[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] écrivit à Abu Ubayda pour le faire sortir de Syrie, le conjurant de ne pas poser la lettre avant qu'il ne vienne. {cite:kamil-ibn-al-athir vol. 2 p. 377} Abu Ubayda répondit qu'il se trouvait dans une armée de musulmans, n'avait aucun désir de les quitter, et ne se séparerait pas d'eux jusqu'à ce que Dieu le décrète. {cite:kamil-ibn-al-athir vol. 2 p. 377} Quand Umar l'a lu, il a pleuré, et lorsqu'on lui a demandé si Abu Ubayda était mort, il a dit non, mais c'était comme s'il l'était. {cite:kamil-ibn-al-athir vol. 2 p. 377} Umar lui écrivit alors de faire quitter cette terre aux musulmans, et Abu Ubayda appela Abu Musa pour leur trouver un endroit. {cite:kamil-ibn-al-athir vol. 2 p. 377} Abu Musa est retourné chez lui pour déménager et a trouvé sa femme frappée ; lorsque Abu Ubayda a mis son pied dans l'étrier, il a été frappé, et il a marché avec le peuple jusqu'à ce qu'il campe à [[place/al-jabiya|al-Jabiya]]. {cite:kamil-ibn-al-athir vol. 2 p. 377} Il avait dit aux gens que la maladie était une miséricorde de leur Seigneur, la prière de leur prophète et la mort des justes ; il demanda sa part à Dieu, fut frappé et mourut. {cite:kamil-ibn-al-athir vol. 2 p. 377} Mu'adh lui succéda, demanda à Dieu la part de sa famille, vit son fils Abd al-Rahman mourir, pria pour lui-même et fut frappé dans sa paume. {cite:kamil-ibn-al-athir vol. 2 p. 377} Lorsque Mu'adh est mort [[person/amr-ibn-al-as|Amr ibn al-As]] réussi ; il a conduit le peuple vers les montagnes, Dieu a levé la peste, et Umar n'a pas désapprouvé. {cite:kamil-ibn-al-athir vol. 2 p. 377}
 
-## La succession
-Al-Baladhuri rapporte qu'Abu Ubayda désigna un successeur sur son lit de mort, puis fait état d'une divergence d'opinions. Il est dit qu'il désigna [[person/iyyad-ibn-ghanm|Iyad ibn Ghanm]] al-Fihri ; il est également dit qu'il désigna Amr ibn al-As, et qu'Amr désigna ensuite son fils. {cite:futuh-buldan-maarif-1407}
-
-## Umar rencontre les habitants d'Adhri'at
-Il rapporte, citant Abdallah ibn Qays, qu'il faisait partie de ceux qui rencontrèrent [[person/umar-ibn-al-khattab|Umar]] avec Abu Ubayda lorsque ce dernier arriva au Levant. Les habitants d'Adhri'at, qui étaient les muqallisun, l'accueillirent armés d'épées et de basilic. Umar voulut les arrêter. Abu Ubayda expliqua que c'était leur coutume et que les arrêter pourrait être interprété comme une violation de leur pacte. Umar dit alors : « Laissez-les. » {cite:futuh-buldan-maarif-1407}
-
-La date est tirée de l'année hégirienne, et les données n'indiquent aucune page spécifique pour ce texte.
-
-## Extrait de la série de conférences Al Dinu Al Qayem de Cheikh Omar Abdelkafy
-
-L'orateur raconte qu'Umar, dans ses derniers jours comme il le dit, avait l'intention de passer deux mois en Syrie et deux en Égypte pour voir les conditions par lui-même plutôt que de se fier à des rapports (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 01:11:00}.
-
-Il raconte que lorsqu'Umar arriva en Syrie, la peste s'y était déjà propagée et les gens hésitaient à y entrer. Ibn Umar rapporta alors avoir entendu le Prophète dire : « Si la peste sévit dans un pays et que vous vous trouvez à l'extérieur, n'y entrez pas ; si elle sévit dans un pays et que vous vous y trouvez, n'en sortez pas. » Umar fit demi-tour {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 01:11:00}.
-
-## Dans Khalifa ibn Khayyat
-[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]], suivant Ibn Ishaq, mentionne la peste d'Amwas en Syrie parmi les événements de l'an 18, année où il situe également l'Année des Cendres (la famine du Ramadan). Parmi les victimes, il cite [[person/abu-ubayda-ibn-al-jarrah|Abu Ubayda ibn al-Jarrah]], Mu'adh ibn Jabal, Yazid ibn Abi Sufyan, Shurahbil ibn Hasana et al-Harith ibn Hisham ibn al-Mughira. {cite:tarikh-khalifa-umari-1985 p. 138}
-
-## Dans Ibn al-Athir
-La peste d'Amwas, en Syrie, en l'an 18 de l'Hégire, emporta les commandants de la conquête : Abou Oubayda ibn al-Jarrah, commandant du peuple ; Mu'adh ibn Jabal ; Yazid ibn Abi Sufyan ; al-Harith ibn Hisham ; et Suhayl ibn Amr. Omar écrivit à Abou Oubayda pour le convoquer d'urgence, dans l'intention de le faire sortir de l'épidémie. Abou Oubayda comprit les intentions d'Omar et répondit : « Je suis parmi les soldats des musulmans et je ne souhaite pas être séparé d'eux, alors dispense-moi de ton ordre. » À la lecture de la lettre, Omar pleura. On lui demanda : « Abou Oubayda est-il mort ? » Il répondit : « Non, mais c'est comme si c'était déjà arrivé. » Abou Moussa al-Ash'ari conseilla au peuple de quitter les villages pour se réfugier dans la campagne et respirer l'air pur jusqu'à la fin de l'épidémie. {cite:kamil-ibn-al-athir p. 376-377}
+## Oumar à Sargh
+On dit qu'Umar est venu en Syrie, et à Sargh les commandants lui parlèrent de la peste. {cite:kamil-ibn-al-athir vol. 2 p. 377} Les Muhajirun de la conquête conseillèrent de retourner en arrière ; Umar annonça qu'il partirait à l'aube, et quand Abu Ubayda demanda si c'était fuir le décret de Dieu, il répondit qu'ils fuyaient d'un décret de Dieu vers un décret de Dieu. {cite:kamil-ibn-al-athir vol. 2 p. 378} Il demanda si un homme avec des chameaux qui descendait dans une vallée à deux pentes n'irait pas faire paître celui de la fértilité par le décret de Dieu. {cite:kamil-ibn-al-athir vol. 2 p. 378} [[person/abd-al-rahman-ibn-awf|Abd al-Rahman ibn Awf]] rapporta que lorsqu'on apprend qu'il y a la peste dans une terre, ils ne doivent pas y entrer, et lorsqu'elle éclate parmi eux, ils ne doivent pas en sortir en fuyant. {cite:kamil-ibn-al-athir vol. 2 p. 378} L'auteur appelle ce rapport le plus fiable, puisque al-Bukhari et Muslim l'ont inclus. {cite:kamil-ibn-al-athir vol. 2 p. 378} La peste dura des mois, frappa [[place/basra|Bassorah]] de même, et vingt-cinq mille personnes moururent à Amwas. {cite:kamil-ibn-al-athir vol. 2 p. 379}

@@ -2,38 +2,17 @@
 id: event/conquest-of-tustar
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/conquest-of-tustar.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-fr-2026-12-01, source: content/en/event/conquest-of-tustar.md}
 ---
 ## Vue d'ensemble
-La conquête de Tustar et la prise d'Hormuzan : Yazdegerd, en sécurité à Marw, continua de harceler les Perses au sujet de leur royaume perdu jusqu'à ce que lui et les habitants d'Ahwaz s'engagent à s'entraider. 'Umar écrivit à Sa'd d'envoyer une importante armée sous le commandement d'al-Nu'man b. Muqarrin pour se positionner face à Hormuzan et évaluer la situation, et écrivit à Abu Musa d'en envoyer une autre sous le commandement de Sahl b. 'Adi avec al-Bara' b. Malik, Mujazzi'a b. Thawr et 'Arfaja b. Harthama — ainsi tombèrent Ramhurmuz, puis Tustar, et Hormuzan fut prise {cite:kamil-ibn-al-athir p. 367-368}.
+La source date la conquête de [[place/ramhurmuz|Ramhurmuz]], [[place/tustar|Tustar]] et de la Sus de 17 H, d'autres la plaçant en 19 ou 20. {cite:kamil-ibn-al-athir vol. 2 p. 367} Yazdegerd, encore à Marw, incita les Perses à se lamenter de leur royauté perdue, et eux ainsi que le peuple de [[place/al-ahwaz|al-Ahwaz]] se jurèrent mutuellement soutien. {cite:kamil-ibn-al-athir vol. 2 p. 367} [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] écrivit à Sa'd pour envoyer une armée dense à Ahwaz sous [[person/al-numan-ibn-muqarrin|al-Nu'man ibn Muqarrin]] et camper en face de [[person/hormuzan|Hurmuzan]], et à [[person/abu-musa-al-ashari|Abu Musa al-Ashari]] pour en envoyer une autre sous Sahl ibn Adi avec [[person/al-bara-ibn-malik|Al-Bara’ ibn Malik]], [[person/majzaa-ibn-thawr|Majza'a ibn Thawr al-Sadusi]] et Arfaja ibn Harthama. {cite:kamil-ibn-al-athir vol. 2 p. 367}
 
-## À al-Dinawari
-[[person/abu-hanifa-al-dinawari|Al-Dinawari]] rapporte qu'Ammar marcha avec la moitié des hommes de Koufa et qu'al-Bara' ibn Malik, à droite, et Majza'a ibn Thawr, à gauche, furent tous deux tués. {cite:akhbar-tiwal-amir p. 130} Il dit qu'un homme de la ville trahit les siens et indiqua aux musulmans un passage par le canal du Dujayl, après quoi deux cents hommes ouvrirent la porte. {cite:akhbar-tiwal-amir p. 131} {cite:akhbar-tiwal-amir p. 132} Al-Hurmuzan se rendit sur l'ordre du Commandeur des croyants et fut envoyé auprès d'Umar. {cite:akhbar-tiwal-amir p. 132}
+## D'Arbuk à Tustar
+Al-Nu'man marcha de Koufa à Ahwaz sur des mules, conduisant les chevaux, et rencontra Hurmuzan à Arbuk, où Dieu le vainquit et il quitta Ramhurmuz pour Tustar. {cite:kamil-ibn-al-athir vol. 2 pp. 367–368} Les forces se rassemblèrent à Tustar, où Hurmuzan était avec des troupes du Fars, du Jibal et d'Ahwaz dans les tranchées. {cite:kamil-ibn-al-athir vol. 2 p. 368} Umar les renforça avec Abu Musa sur les Basrans et Abu Sabra sur tous, et ils assiégèrent la ville pendant des mois. {cite:kamil-ibn-al-athir vol. 2 p. 368}
 
-## À al-Baladhuri : le siège
-Al-Baladhuri raconte que [[person/abu-musa-al-ashari|Abu Musa]] a marché vers [[place/tustar|Tustar]] et a demandé du renfort à Umar, et Umar a envoyé [[person/ammar-ibn-yasir|Ammar ibn Yasir]] avec les habitants de Kufa. {cite:futuh-buldan-maarif-1407}
+## Le chemin pour entrer
+Les musulmans demandèrent à al-Bara ibn Malik de jurer sur son Seigneur ; il pria pour la victoire et le martyr, sa prière fut exaucée, et ils chassèrent les Perses dans leurs tranchées. {cite:kamil-ibn-al-athir vol. 2 p. 368} Un homme sortit alors vers al-Nu'man en cherchant la sécurité en échange de leur montrer un chemin dans la ville, et leur dit d’avancer depuis la sortie de l’eau. {cite:kamil-ibn-al-athir vol. 2 p. 368} Ils entrèrent dans le conduit et, une fois à l’intérieur, crièrent le takbir ; les portes furent ouvertes et chaque combattant fut abattu. {cite:kamil-ibn-al-athir vol. 2 p. 368} Hurmuzan se dirigea vers la citadelle et se fortifia, et descendit vers eux selon le jugement d’Umar. {cite:kamil-ibn-al-athir vol. 2 p. 368}
 
-## Préparation
-Abou Moussa écrivit à Omar pour lui demander de l'aide, et Omar ordonna à Ammar de marcher avec les habitants de Koufa. Ammar plaça [[person/jarir-ibn-abd-allah-al-bajali|Jarir ibn Abd Allah al-Bajali]] en tête. {cite:futuh-buldan-maarif-1407}
-
-Le récit cite les commandants de l'aile droite, de l'aile gauche, de la cavalerie et de l'infanterie des deux armées, parmi lesquels al-Bara' ibn Malik, Anas ibn Malik, al-Bara' ibn Azib, Hudhayfa et al-Nu'man ibn Muqarrin. {cite:futuh-buldan-maarif-1407}
-
-## Les combats
-Les habitants de Tustar les combattirent avec acharnement. Les habitants de Bassora et de Koufa chargèrent jusqu'à atteindre la porte de la ville. [[person/al-bara-ibn-malik|Al-Bara' ibn Malik]] combattit à la porte jusqu'à sa mort, et [[person/hormuzan|Hormuzan]] entra. {cite:futuh-buldan-maarif-1407}
-
-La date nécessite une source supplémentaire.
-
-## Dans al-Baladhuri : la chute
-Les musulmans prirent [[place/tustar|Tustar]] sous le commandement d'[[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]], et [[person/hormuzan|Hormuzan]] fut fait prisonnier et soumis au jugement d'Umar. {cite:futuh-buldan-maarif-1407}
-
-## La bataille
-Neuf cents habitants de Tustar furent tués et six cents furent faits prisonniers, puis leurs cous furent tranchés. {cite:futuh-buldan-maarif-1407}
-
-## L'entrée
-Un homme non arabe demanda un sauf-conduit à condition de révéler aux musulmans leur point faible. Il se convertit à l'islam et exigea qu'une part lui soit attribuée, ainsi qu'à ses fils. Abou Moussa envoya avec lui [[person/ashras-ibn-awf|Ashras ibn Awf]], de la tribu des Shayban, qui traversa avec lui le Dujayl en franchissant un rebord de pierres et lui montra la ville. {cite:futuh-buldan-maarif-1407}
-
-Abou Moussa choisit quarante hommes avec Mujza'a ibn Thawr, et deux cents les suivirent de nuit. Le guide les conduisit dans la ville, où ils tuèrent les gardes et crièrent « Dieu est grand » sur le mur. {cite:futuh-buldan-maarif-1407}
-
-## Hormuzan
-Hormuzan s'enfuit dans sa forteresse. Abou Moussa traversa la frontière le matin et prit la ville. Hormuzan demanda un sauf-conduit, mais Abou Moussa ne l'accorda que sur le jugement d'Omar, ce qu'il accepta. {cite:futuh-buldan-maarif-1407}
+## Avant Umar
+Abu Sabra envoya une délégation à Umar comprenant [[person/anas-ibn-malik|Anas ibn Malik]], [[person/al-ahnaf-ibn-qays|Al-Ahnaf ibn Qays]] et Hurmuzan. {cite:kamil-ibn-al-athir vol. 2 p. 369} Ils le conduisirent à Médine vêtu de son brocart à fils d'or et de sa couronne sertie de rubis. {cite:kamil-ibn-al-athir vol. 2 p. 369} Ils trouvèrent Umar endormi dans la mosquée, son manteau sous lui et son fouet à la main, et lorsque Hurmuzan demanda où étaient son garde et son chambellan, on lui répondit qu'il n'en avait pas. {cite:kamil-ibn-al-athir vol. 2 p. 369} Il dit alors qu'il devrait être un prophète, et ils répondirent qu'il agissait comme le faisaient les prophètes. {cite:kamil-ibn-al-athir vol. 2 p. 369} Hurmuzan dit qu'il avait peur d'être tué avant de pouvoir parler, et quand il demanda de l'eau, on lui apporta dans une tasse grossière. {cite:kamil-ibn-al-athir vol. 2 p. 369} Umar dit qu'il ne garantirait pas la sécurité du meurtrier de Majza'a ibn Thawr et d’al-Bara ibn Malik. {cite:kamil-ibn-al-athir vol. 2 p. 369} Hurmuzan dit qu'Umar l'avait trompé et qu'il ne se laisserait tromper que s'il se soumettait ; il accepta l'islam, et Umar lui attribua deux mille et l'installa à Médine. {cite:kamil-ibn-al-athir vol. 2 p. 370}
