@@ -19,7 +19,7 @@ wings: [people]
 relations:
   - { type: died_in, target: place/tarsus, note: "From text: died at Tarsus", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: student_of, target: person/ahmad-ibn-umar-ibn-surayj, role: "صاحب أبي العباس بن سريج ⁦(PDF ص58)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
-sources: [source/tabaqat-fuqaha-abbas-1981]
+sources: [source/tabaqat-fuqaha-abbas-1981, source/wafayat-ayan]
 provenance:
   layer: "own-research"
   source: "طبقات الفقهاء ⁦(تحقيق إحسان عباس)⁩ PDF ص54–58"

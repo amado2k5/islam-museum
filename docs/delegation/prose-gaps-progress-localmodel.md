@@ -1,0 +1,1 @@
+- localmodel-person-1: 8 person records (ar, en) from al-A'lam entries, drafted by the local model and verified by a Claude verifier; 2 of the 10 drafts rejected as misidentified (shams-al-din-ibn-muhammad-adal, sheikh-mustafa-ceylon)
