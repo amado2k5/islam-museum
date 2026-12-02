@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.1.0 — 2026-11-30
 ### Added
+- Building packet 11 — 15 research-route buildings drafted from Gemini leads: Ahsan Manzil, Ali Qapu, Avicenna Mausoleum, Bibi-Khanym Mosque, Bourguiba Mausoleum, Castillo de Anzur, Castle of Alcala la Vieja, Chehel Sotun, Dimdim Castle, Raghadan Palace, Tomb of al-Mamun, Tomb of Balban, Umar ibn Abd al-Aziz Tomb, Azam Mosque of Qom, al-Jami al-Kabir Samarra.
 - Object packet 8 — 15 objects: three Iznik dishes, a Kütahya cup and saucer and a Mughal jade ewer at the V&A; an Akbarnama treaty folio, two tomb covers and an Iranian footed bowl at the V&A; a gold armlet, a lamp lantern and three manuscript folios (Shahnama, Khamsa of Nizami, Dioscorides materia medica) at the Met; and a Cleveland miniature in the style of Riza-yi Abbasi.
 - Object packet 9 companion — 22 new source records (museum pages, encyclopaedia articles, catalogues) backing the fifteen object-9 dossiers.
 - Object packet 7 — 15 objects: Iranian Gombroon-ware ceramics and a Safavid-style cup at the V&A, Mughal daggers and a mother-of-pearl mace, an Istanbul coffee pot, two Iznik dishes, the Met's Damascus Room period room and two illustrated folios (a Divan of Hafiz and a Dioscorides translation page), and two Cleveland Museum of Art Islamic works (an Ilkhanid balustrade fragment and a chained demon drawing).
