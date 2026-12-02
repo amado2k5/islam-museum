@@ -2,11 +2,17 @@
 id: event/masjid-haram-expansion-17
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/event/masjid-haram-expansion-17.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-01, source: content/ar/event/masjid-haram-expansion-17.md}
 ---
 ## Özet
-On yedinci yılda, [[person/umar-ibn-al-khattab|Ömer bin El-Hattab Umre]] ayini yaptı, Mekke'de Büyük Camii'yi inşa [[place/mecca|]] etti ve genişletti. Satmayı reddedenlerin evlerini yıktı, gelirlerini hazineye koydu, Mekke'de yirmi gece kaldı ve türbe sunaklarının yenilenmesini emretti. {cite:kamil-ibn-al-athir p. 360}
+İbnü'l-Esîr, on yedinci yılın olaylarında [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]]'ın o yıl umreye gittiğini, Mescid-i Haram'ı inşa ettiğini ve orayı genişlettiğini, [[place/mecca|Mekke]]'de yirmi gece kaldığını belirtir. {cite:kamil-ibn-al-athir vol. 2 p. 360} Ayrıca Ömer'in umresinin Receb ayında olduğunu ve umreye gittiği sırada [[place/medina|Medine]]'ye [[person/zayd-ibn-thabit|Zayd ibn Thabit]]'i vekil bıraktığını ekler. {cite:kamil-ibn-al-athir vol. 2 p. 360}
 
-## Detaylar
-İbn al-Athir, on yedinci yıldaki olaylarda, Ömer bin el-Hattab'ın Umre'yi gerçekleştirdiğini, Mescid'i inşa ettiğini, genişlettiğini ve Mekke'de yirmi gece {cite:kamil-ibn-al-athir p. 360} kaldığını anlatır. Genişletmek için, evlerini satmayı reddeden bazı kişileri yıktı, bu yüzden evlerinin gelirini hazinede sakladı, sonra evlerini aldılar. Umresi Rajab ayına {cite:kamil-ibn-al-athir p. 360} denirdi. [[place/medina|]] Yokluğunda Zeyd bin Tebit'i Medine'nin vekili olarak atadı {cite:kamil-ibn-al-athir p. 360}. Hiçbir yasakla aşılamayan sınırların işaretleri olan türbe anıtlarının yenilenmesini emretti. Muhramah ibn'i emretti Nevfal ve El-Ezher ibn Abd Awf {cite:kamil-ibn-al-athir p. 360}. Bu eserler, Umar'ın Haram'ın inşası ve halifeliği sırasında ritüellerini ve sınırlarını düzenlemesiyle ilgili çalışmaları arasındadır. Yılın olayları arasında yer alır; bu olaylar Kufa, Basra'nın inşası, yarımada ve İran'ın fetihleri de dahil edilmiştir {cite:kamil-ibn-al-athir p. 360}.
+## Genişletme ve yıkım
+Ve genişletme sırasında, Ömer, evlerini satmayı reddeden bir kavme karşı evlerini yıktı ve evlerinin bedelini Beytü'l-mal'a koydu. {cite:kamil-ibn-al-athir vol. 2 p. 360} Bedeller Beytü'l-mal'da kaldı ta ki ev sahipleri onları aldılar. {cite:kamil-ibn-al-athir vol. 2 p. 360}
+
+## Harem anıtları
+Ve Ömer, haramın taşlarını yenilemeye emir verdi, bunu [[person/makhrama-ibn-nawfal|Makhrama ibn Nawfal]] ve Ezhher bin Abd Auf'e verdi. {cite:kamil-ibn-al-athir vol. 2 p. 360} Onlara [[person/huwaytib-ibn-abd-al-uzza|Huwaytib ibn Abd al-Uzza]] ve Said bin Yerbu' da katıldı. {cite:kamil-ibn-al-athir vol. 2 p. 361}
+
+## Su halkı
+Omar'dan, su sahiplerinden evlerini aralarına inşa etmek için izin istediler [[place/mecca|Mekke]] ve [[place/medina|Medine]] Ona izin verdi. {cite:kamil-ibn-al-athir vol. 2 p. 361} Ancak onlar üzerinde bir şart vardır ki, bu şart yolcu ile ilgilidir. {cite:kamil-ibn-al-athir vol. 2 p. 361} Şart şuydu: Yolcu, gölge ve suyu almaya daha haklıydı. {cite:kamil-ibn-al-athir vol. 2 p. 361}

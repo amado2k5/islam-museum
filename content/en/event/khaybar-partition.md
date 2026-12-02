@@ -2,10 +2,11 @@
 id: event/khaybar-partition
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-01c", source: "source/kamil-ibn-al-athir, vol. 2 pp. 386–389 (Dar al-Kitab al-Arabi 2012 scan)" }
 ---
-## Summary
-In 20 AH [[person/umar-ibn-al-khattab|'Umar ibn al-Khattab]] divided [[place/khaybar|Khaybar]] among the Muslims and expelled its Jews, divided Wadi al-Qura, and removed the Jews of [[place/najran|Najran]] to Kufa; in the same year he dismissed Sa'd ibn Abi Waqqas from Kufa over its people's complaints. {cite:kamil-ibn-al-athir p. 387}
+## Overview
+The division of Khaybar and the removal of its Jews are recorded in the notices of the year twenty. {cite:kamil-ibn-al-athir vol. 2 p. 386} In that year [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] divided [[place/khaybar|Khaybar]] among the Muslims and expelled the Jews from it, and he divided [[place/wadi-al-qura|Wadi al-Qura]]. {cite:kamil-ibn-al-athir vol. 2 p. 387} In the same year he expelled the Jews of [[place/najran|Najran]] to [[place/kufa|Kufa]]. {cite:kamil-ibn-al-athir vol. 2 p. 387}
 
-## Details
-Ibn al-Athir records among the events of year twenty that 'Umar dismissed Sa'd ibn Abi Waqqas from the governorship of Kufa because its people complained of him, saying "he does not pray well" {cite:kamil-ibn-al-athir p. 387}. In that year 'Umar divided Khaybar among the Muslims and expelled the Jews from it, and he likewise divided Wadi al-Qura {cite:kamil-ibn-al-athir p. 387}. He also removed the Jews of Najran, who were resettled in Kufa {cite:kamil-ibn-al-athir p. 387}. In the same year 'Umar sent 'Alqama ibn Mujazziz al-Mudliji against Abyssinia, which had been raiding the lands of Islam; the Muslims suffered losses, and 'Umar bound himself never again to embark anyone by sea for a campaign — though some dated that expedition to year thirty-one {cite:kamil-ibn-al-athir p. 387}. Among the year's deaths he lists Usayd ibn Hudayr {cite:kamil-ibn-al-athir p. 387}. These measures belonged to 'Umar's management of fay' lands and Muslim interests in the Hijaz and Iraq.
+## The occasion at Khaybar
+A separate notice of the same year gives the occasion of the expulsion. {cite:kamil-ibn-al-athir vol. 2 p. 389} Al-Muzahhir ibn Rafi' al-Ansari was killed that year. {cite:kamil-ibn-al-athir vol. 2 p. 389} He had come from [[place/syria|Syria]] with some men of Syria. {cite:kamil-ibn-al-athir vol. 2 p. 389} When they were at Khaybar, a group of the Jews gave them orders. {cite:kamil-ibn-al-athir vol. 2 p. 389} A group of the Jews killed them, and Umar expelled them for it. {cite:kamil-ibn-al-athir vol. 2 p. 389}

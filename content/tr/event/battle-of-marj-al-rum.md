@@ -2,8 +2,17 @@
 id: event/battle-of-marj-al-rum
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/battle-of-marj-al-rum.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-01, source: content/ar/event/battle-of-marj-al-rum.md}
 ---
-## Genel Bakış
-Şam'ın batısındaki Marj al-Rum Savaşı: Fahal'den Ebu Ubeyde ve Halid Homs'a doğru yürüdü ve Dhu al-Kala'da kamp kurdular. Herakleios, penguen Tudhar'ı Marj al-Rum'da kamp kurmaya gönderdi ve Ebu Ubayde Şeneş el-Rumi, ona yardım etmek ve Hums halkını korumak için kamp kurdu. Tudhar Şam'ı aramak için yürüdü, ancak Halid onu bir gazetede takip etti. Yezid bin Ebi Sufyan onunla karşılaştı ve savaştılar. Halid onları takip etti, Halid arkadan aldı, ancak sadece gezgin kaçtı, Tuther öldürüldü ve Müslümanlar yağmalandı. Ebu Ubeyde Marj al-Rum'da Şanşa ile savaştı, bu da Romalılar tarafından büyük bir katliama yol açtı ve Şanas öldürüldü. Müslümanlar onları Homs'a kadar takip etti, böylece Herakleios Edessa'ya {cite:kamil-ibn-al-athir p. 321} yürüdü.
+## Özet
+İbnü'l-Esîr, Rum Ovası'ndaki çatışmanın Hicri on beşinci yılda meydana geldiğini ve bunun Müslümanlar ile Rumlar arasında, Şam'ın batısında bilinen Rum Ovası'nda gerçekleştiğini belirtmiştir. {cite:kamil-ibn-al-athir vol. 2 p. 321} Bununla birlikte, [[person/abu-ubayda-ibn-al-jarrah|Abu Ubayda ibn al-Jarrah]] ve [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]], yanlarındaki askerlerle Humus'a doğru yola çıktılar ve Zü'l-Kelaa'ya ulaştılar; haber Herakleios'a da ulaşmıştı. {cite:kamil-ibn-al-athir vol. 2 p. 321}
+
+## İki takımın inişi
+Herakles Müslümanların Zilkela'a (ذِی الكلاع) inmeleri haberi ulaşınca, onlara Tuğzedr (توذر) Batırık'nı gönderdi ve o Şam'ın batısında Marjü'r-Rum'a (مرج الروم) inmek üzere yola çıktı. {cite:kamil-ibn-al-athir vol. 2 p. 321} Ebu Ubeyde de Marjü'r-Rum'a indi. {cite:kamil-ibn-al-athir vol. 2 p. 321} Onun indiği gün Şenş el-Rumi (شنش الرومي) Tuğzedr'in atları gibi atlarıyla onu karşıladı; bu, Tuğzedr'e destek ve Humus halkı için bir savunma oldu. {cite:kamil-ibn-al-athir vol. 2 p. 321} Halid, Tuğzedr'in karşısında durdu, Ebu Ubeyde de Şenş'in karşısında durdu; her biri kendi rakibinin karşısında konumlandı. {cite:kamil-ibn-al-athir vol. 2 p. 321}
+
+## Tudor'un Şam'a Yolculuğu
+Sonra Tûzar Şam'ı talep etmek için yola çıktı, bu yüzden Halid onun peşinden bir grup atla gitti ve Yezid bin Ebi Süfyan Tûzar'ın yaptığını duydu, onu karşıladı ve çatıştılar. {cite:kamil-ibn-al-athir vol. 2 p. 321} Halid, onların kavga ettiğini görünce arkalarından geldi ve onları arkalarından yakaladı, sadece kaçak kurtuldu. {cite:kamil-ibn-al-athir vol. 2 p. 321} Müslümanlar yanlarında ne varsa ganimet olarak aldılar ve Yezid, bunu kendi ashabı ve Halid'in ashabı arasında paylaştırdı. {cite:kamil-ibn-al-athir vol. 2 p. 321} Yezid Şam'a döndü, Halid ise Abu Ubeyde'ye döndü ve savaşta Tûzar öldürülmüştü. {cite:kamil-ibn-al-athir vol. 2 p. 321}
+
+## Susam ve nohut
+Abu Ubeyde, Halid'in ardında Shinsh'e karşı savaştı, böylece Rumlar ile Marjü'r-Rum'da çatıştılar, Rumlar büyük bir yenilgiye uğradı ve Shinsh öldü. {cite:kamil-ibn-al-athir vol. 2 p. 321} Müslümanlar geride kalanlarıyla Humus'a takip ettiler, Herakle bunu duyunca Humus yolunda ilerlemeyi emretti ve kendisi Resul'a doğru yola çıktı. {cite:kamil-ibn-al-athir vol. 2 p. 321} Abu Ubeyde ise Humus'a hareket etti. {cite:kamil-ibn-al-athir vol. 2 p. 321}

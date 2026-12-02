@@ -2,10 +2,11 @@
 id: event/khaybar-partition
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-ur-2026-12-01, source: content/ar/event/khaybar-partition.md}
 ---
-## خلاصہ
-سن 20ھ میں [[person/umar-ibn-al-khattab|عمر بن خطاب]] نے [[place/khaybar|خیبر]] مسلمانوں میں تقسیم کیا اور وہاں کے یہود کو نکال دیا، وادی القریٰ بھی تقسیم کیا اور [[place/najran|نجران]] کے یہود کو کوفہ منتقل کیا؛ اسی سال اہل کوفہ کی شکایات پر سعد بن ابی وقاص کو معزل کر دیا گیا۔ {cite:kamil-ibn-al-athir p. 387}
+## مختصر
+خیبر کی تقسیم اور اس کے یہودیوں کو نکالنے کی خبر بیسویں سال میں آئی۔ {cite:kamil-ibn-al-athir vol. 2 p. 386} اور اس میں [[person/umar-ibn-al-khattab|عمر بن خطاب]] نے [[place/khaybar|خیبر]] مسلمانوں میں تقسیم کی، اور یہودیوں کو وہاں سے نکال دیا، اور [[place/wadi-al-qura|وادی القراء]] کی تقسیم کی۔ {cite:kamil-ibn-al-athir vol. 2 p. 387} اور همان سال میں [[place/najran|نجران]] کے یہودیوں کو [[place/kufa|کوفہ]] بھیج دیا گیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 387}
 
-## تفصیل
-ابن اثیر بیسویں سال کے واقعات میں لکھتے ہیں کہ عمر نے سعد بن ابی وقاص کو کوفہ سے اس لیے معزل کیا کہ وہاں کے لوگوں نے ان کی شکایت کی اور کہا کہ وہ اچھی نماز نہیں پڑھاتے {cite:kamil-ibn-al-athir p. 387}۔ اسی سال عمر نے خیبر مسلمانوں میں بانٹا اور یہود کو وہاں سے نکالا اور وادی القریٰ بھی اسی طرح تقسیم کیا {cite:kamil-ibn-al-athir p. 387}۔ اور اسی سال نجران کے یہود کو کوفہ منتقل کیا گیا جہاں وہ آباد ہوئے {cite:kamil-ibn-al-athir p. 387}۔ اسی سال عمر نے علقمہ بن مجزز مدلجی کو حبشہ کی طرف بھیجا، جس نے سرزمین اسلام پر حملے کیے تھے اور مسلمانوں کو نقصان اٹھایا، جس پر عمر نے اپنے آپ پر لازم کیا کہ اب کبھی کسی کو جہاد کے لیے سمندر میں نہ سوار کرے، اگرچہ بعض نے اس مہم کو سن 31ھ میں رکھا ہے {cite:kamil-ibn-al-athir p. 387}۔ وفات میں اس سال اسید بن حضیر کی وفات درج ہے {cite:kamil-ibn-al-athir p. 387}۔ یہ اقدامات حجاز اور عراق میں فیء کی زمینوں اور مسلمانوں کے مفادات کے نظم کا حصہ تھے۔
+## اخراج کا سبب
+اور خبر دوسرے مقام پر بھی ذکر کیا گیا ہے کہ سن بیس میں مظہر بن رافع الانصاری قتل ہوا۔ {cite:kamil-ibn-al-athir vol. 2 p. 389} اور پیش کیا گیا ہے [[place/syria|سوریہ]] اور اس کے ساتھ شام کے لوگ بھی تھے۔ {cite:kamil-ibn-al-athir vol. 2 p. 389} جب وہ خیبر میں تھا تو یہودیوں میں سے لوگوں نے ان سے حکم لیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 389} تو یہودیوں کے ایک گروہ نے انہیں قتل کیا، پس عمر نے انہیں جلا دیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 389}

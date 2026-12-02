@@ -2,12 +2,20 @@
 id: event/battle-of-ullays
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/battle-of-ullays.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-es-2026-12-01, source: content/en/event/battle-of-ullays.md}
 ---
+## Visión general
+En Safar del año doce se libró la batalla de Ullays en el Éufrates, después del día de al-Walaja. {cite:kamil-ibn-al-athir vol. 2 p. 237} La causa fue que en el día de al-Walaja [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] había atacado a los cristianos de Bakr ibn Wa'il que habían ayudado a los persas; sus propios cristianos se enojaron por ellos, escribieron a los persas y se reunieron en Ullays bajo Abd al-Aswad al-Ijli. {cite:kamil-ibn-al-athir vol. 2 p. 237} Entre ellos estaban musulmanes de los Banu Ijl, incluidos Utayba ibn al-Nihas y Sa'id ibn Murra. {cite:kamil-ibn-al-athir vol. 2 p. 237}
 
-## Resumen
-La batalla de Ullays, a orillas del Éufrates, en 12 H, fue la más encarnizada de todas las batallas libradas por Khalid ibn al-Walid durante la conquista de Irak. Los guerreros cristianos de las tribus Bani ‘Ijl y Bakr ibn Wa’il, enfurecidos por los caídos en la batalla de al-Walaja, se unieron a Jaban, el comandante persa, y desobedecieron sus órdenes. Prepararon alimentos para demostrar que no les importaba a los musulmanes. Khalid se encontró con ellos mientras los alimentos aún estaban dispuestos, y Malik ibn Qays murió en combate singular. La lucha fue feroz, y Khalid juró que haría correr su sangre. Durante un día y una noche, degolló a los cautivos, hasta que al-Qa’qa’ y otros le aconsejaron que les arrojara agua encima para que su juramento se cumpliera. Lo hizo, y el lugar pasó a llamarse el Río de Sangre. El número de muertos alcanzó los setenta mil. Luego marchó hacia Amghisiya y obtuvo un botín como nunca antes se había visto. Cuando la noticia llegó a Abu Bakr, dijo: “Las mujeres no han sabido dar a luz a alguien como Khalid”. {cite:kamil-ibn-al-athir p. 237-238}.
+## Los persas se mueven
+Ardashir escribió a Bahman Jadhawayh, entonces en Qushayyatha, ordenándole que se dirigiera a los cristianos de los árabes en Ullays. {cite:kamil-ibn-al-athir vol. 2 p. 237} Bahman envió a [[person/jaban|Jaban]] por adelantado a ellos y le ordenó que evitara luchar hasta que él llegara. {cite:kamil-ibn-al-athir vol. 2 p. 237} Luego regresó a Ardashir para consultarlo, lo encontró enfermo y se quedó con él. {cite:kamil-ibn-al-athir vol. 2 p. 237} Allí se reunieron con Jaban los cristianos de Ijl, Taym al-Lat, Dubay'a, Jabir ibn Bujayr y los árabes del distrito de [[place/al-hira|al-Hira]]. {cite:kamil-ibn-al-athir vol. 2 p. 237}
 
-## Según Khalifa ibn Khayyat
-[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] relata, basándose en testimonios de Ali ibn Muhammad, Abu Ubayda y Abu al-Yaqzan, que Ibn Saluba negoció la paz para Ullays y los pueblos de la región de Sawad en el mes de Safar del año 12, a cambio de mil dinares; según el relato de al-Sha’bi, esto ocurrió el sábado 3 de Rajab del año 12. {cite:tarikh-khalifa-umari-1985 p. 118}.
+## El encuentro
+Khalid había marchado contra los cristianos de Bakr y los demás cuando se enteró de su reunión, sin saber que Jaban estaba cerca. {cite:kamil-ibn-al-athir vol. 2 p. 237} Cuando Jaban llegó a Ullays, los persas preguntaron si debían luchar de inmediato o alimentar a los hombres primero, sin mostrar que les importara. {cite:kamil-ibn-al-athir vol. 2 p. 237} Jaban les dijo que si los dejaban solos deberían mostrar desprecio, pero lo desobedecieron y distribuyeron la comida. {cite:kamil-ibn-al-athir vol. 2 p. 237} Khalid se acercó a ellos y colocó las provisiones, y cuando estuvieron colocadas, avanzó contra ellos. {cite:kamil-ibn-al-athir vol. 2 p. 237}
+
+## Malik y la comida
+Khalid llamó a Abd al-Aswad, Ibn Abjar y Malik ibn Qays; Malik salió y Khalid lo mató, cortando a los persas de su comida. {cite:kamil-ibn-al-athir vol. 2 p. 237} Jaban les dijo: ¿no les dije que ningún destacamento me había causado inquietud excepto este? {cite:kamil-ibn-al-athir vol. 2 p. 237} Khalid luego se puso sobre la comida y les dijo a los musulmanes que se la había dado como un bono, y ellos comieron de ella. {cite:kamil-ibn-al-athir vol. 2 p. 238} Aquellos que no habían visto el pan delgado preguntaron qué eran estas láminas blancas. {cite:kamil-ibn-al-athir vol. 2 p. 238}
+
+## El río de sangre
+[[person/al-qaqa-ibn-amr|al-Qa'qa' ibn 'Amr]] y otros le dijeron que si mataba a toda la gente de la tierra, su sangre no fluiría. {cite:kamil-ibn-al-athir vol. 2 p. 238} Le dijeron que enviara el agua sobre ellos para cumplir su juramento; él lo hizo, y fue llamada el río de sangre. {cite:kamil-ibn-al-athir vol. 2 p. 238} Los muertos se contaron en setenta mil, y la batalla fue en Safar. {cite:kamil-ibn-al-athir vol. 2 p. 238}

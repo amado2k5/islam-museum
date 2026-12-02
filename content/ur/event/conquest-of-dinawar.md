@@ -2,10 +2,14 @@
 id: event/conquest-of-dinawar
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-ur-2026-12-01, source: content/ar/event/conquest-of-dinawar.md}
 ---
-## خلاصہ
-[[place/dinawar|دینور]]، صیمرہ اور ان کے مابعد کے علاقے سن 21ھ میں [[event/battle-of-nahawand|نھاوند کی لڑائی]] کے بعد فتح ہوئے، جب ابو موسیٰ اشعری نھاوند سے لوٹ کر دینور پر اترے اور اس کے باشندوں نے جزیہ اور خراج مان لیا — یہ [[person/umar-ibn-al-khattab|عمر بن خطاب]] کے حکم سے مسلمانوں کی اہل عجم میں پھیلنے والی پیش قدمی کا حصہ تھا۔ {cite:kamil-ibn-al-athir p. 399} {cite:futuh-buldan-maarif-1407 p. 314}
+## مختصر
+دنور اور سیمرة کی خبریں اکیسوی سال میں آئیں۔ {cite:kamil-ibn-al-athir vol. 2 p. 390} اور [[person/abu-musa-al-ashari|ابو موسیٰ اشعری]] [[place/nihawand|نہاوند]] سے روانہ ہو چکے تھے، اور وہ اہل بصرہ کو بھیجنے کے لیے امداد لے کر آئے تھے۔ {cite:kamil-ibn-al-athir vol. 2 p. 399}
 
-## تفصیل
-بلاذری بیان کرتے ہیں کہ ابو موسیٰ اشعری، جو نعمان بن مقرن کی مدد کے لیے خود نھاوند گئے تھے، وہاں سے لوٹ کر دینور کی طرف بڑھے اور پانچ دن وہاں رہے؛ ایک دن لڑائی ہوئی، پھر باشندوں نے اپنی جان، مال اور اولاد کے امان پر جزیہ اور خراج مان لیا جسے انہوں نے قبول کیا اور وہاں سواروں کے ساتھ ایک عامل چھوڑا {cite:futuh-buldan-maarif-1407 p. 314}۔ پھر وہ ماسبذان گئے جہاں کے لوگوں نے قتال نہیں کیا، اور اہل سیروان نے دینور جیسی صلح کر لی؛ اور انہوں نے عبداللہ بن قیس اشعری اور سائب بن اقرع ثقفی کو صیمرہ، جو مھرجانقذف کا شہر تھا، بھیجا اور انہوں نے اسے خون بچانے اور قیدی چھوڑنے کی شرط پر صلح سے لیا {cite:futuh-buldan-maarif-1407 p. 314}۔ یہ اسی پھیلاؤ کا حصہ تھا جس کے لیے اہل کوفہ نے نھاوند کے بعد عمر سے اجازت چاہی تھی اور امرا بصرہ اور کوفہ سے روانہ ہوئے {cite:kamil-ibn-al-athir p. 399}۔ بعد میں معاویہ کی خلافت میں جب اہل کوفہ بڑھ گئے تو دینور انہیں دیا گیا، چنانچہ نھاوند ماہ بصرہ اور دینور ماہ کوفہ کہلایا {cite:futuh-buldan-maarif-1407 p. 313}۔
+## ڈینر
+پھر وہ [[place/dinawar|الدنور]] سے گزرا اور وہاں پانچ دن قیام کیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 399} اور اس کے لوگ اسے جزیہ پر مطمئن ہوئے، پھر وہ روانہ ہو گیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 399}
+
+## بیروان اور صیمرة
+اور جب بیروان کے لوگوں نے دینور کے صلح کے مشابہ صلح کر لی۔ {cite:kamil-ibn-al-athir vol. 2 p. 399} اور ان کی صلح کے بعد [[person/al-saib-ibn-al-aqra|السائب ابن الاقراء]] کو [[place/saymara|الصیمارہ]] کی طرف بھیجا، تو اس نے اسے صلح کے ذریعے فتح کیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 399} اور کہا گیا کہ السائب کی طرف سے [[place/al-ahwaz|اہواز]] سے آیا، تو اس نے ریاست مهرجار قذق کو فتح کیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 399}

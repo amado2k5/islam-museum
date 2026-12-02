@@ -3,9 +3,10 @@ id: event/khaybar-partition
 lang: ar
 source_lang: ar
 translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-01c", source: "source/kamil-ibn-al-athir, vol. 2 pp. 386–389 (Dar al-Kitab al-Arabi 2012 scan)" }
 ---
 ## موجز
-في سنة عشرين قسّم [[person/umar-ibn-al-khattab|عمر بن الخطاب]] [[place/khaybar|خيبر]] بين المسلمين وأجلى يهودها، وقسّم وادي القرى، وأجلى يهود [[place/najran|نجران]] إلى الكوفة، وعزل سعد بن أبي وقاص عن الكوفة لشكاية أهلها إياه. {cite:kamil-ibn-al-athir p. 387}
+جاءت قسمة خيبر وإجلاء يهودها في أخبار سنة عشرين. {cite:kamil-ibn-al-athir vol. 2 p. 386} وفيها قسّم [[person/umar-ibn-al-khattab|عمر بن الخطاب]] [[place/khaybar|خيبر]] بين المسلمين، وأجلى اليهود عنها، وقسّم [[place/wadi-al-qura|وادي القرى]]. {cite:kamil-ibn-al-athir vol. 2 p. 387} وأجلى يهود [[place/najran|نجران]] إلى [[place/kufa|الكوفة]] في السنة نفسها. {cite:kamil-ibn-al-athir vol. 2 p. 387}
 
-## التفصيل
-يذكر ابن الأثير في أحداث سنة عشرين أن عمر عزل سعد بن أبي وقاص عن الكوفة لشكاية أهلها إياه، وقالوا لا يحسن يصلي {cite:kamil-ibn-al-athir p. 387}. وفيها قسّم عمر خيبر بين المسلمين وأجلى اليهود عنها، وقسّم وادي القرى كذلك {cite:kamil-ibn-al-athir p. 387}. وفيها أجلى يهود نجران إلى الكوفة فنزلوا فيها {cite:kamil-ibn-al-athir p. 387}. وفيها بعث عمر علقمة بن مجزّز المدلجي إلى الحبشة، وكانت قد تطرّقت بلادَ الإسلام فأصيب المسلمون، فجعل عمر على نفسه ألا يحمّل في البحر أحداً أبداً يعني للغزو، وقيل كان ذلك سنة إحدى وثلاثين {cite:kamil-ibn-al-athir p. 387}. وفي الوفيات يذكر أن أسيد بن حضير توفي في هذه السنة {cite:kamil-ibn-al-athir p. 387}. وهذه الأحداث وقعت في خلافة عمر ضمن تدبيره أرضَ الفيء ومصالحَ المسلمين في الحجاز والعراق.
+## سبب الإجلاء
+ويذكر الخبر في موضع آخر من سنة عشرين قتل المظهّر بن رافع الأنصاري. {cite:kamil-ibn-al-athir vol. 2 p. 389} وقد قدم من [[place/syria|سوريا]] ومعه رجال من الشام. {cite:kamil-ibn-al-athir vol. 2 p. 389} فلما كان بخيبر أمرهم قوم من اليهود. {cite:kamil-ibn-al-athir vol. 2 p. 389} فقتلهم قوم من اليهود، فأجلاهم عمر. {cite:kamil-ibn-al-athir vol. 2 p. 389}
