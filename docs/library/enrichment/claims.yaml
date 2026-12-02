@@ -766,3 +766,24 @@ claims:
     agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
     state: done
     date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-misc-7-group
+    gap: prose
+    class: group
+    slugs: [bani-abd-al-wad, banu-al-aghlab, barghawata, bektashiyya, ghumara, ghuzz, hawwara, kutama, mawlawiyya, shadhiliyya]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-misc-7-polity
+    gap: prose
+    class: polity
+    slugs: [samudra-pasai-sultanate, shaybanid-dynasty]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-localmodel-person-1b
+    gap: prose
+    class: person
+    slugs: [qutb-al-din-al-rawandi, nuaymi, muhdhab-al-din-al-rumi, muhammad-ibn-najah, muhammad-ibn-ishaq-al-fakihi, muhammad-ibn-abd-allah-ibn-al-barqi, jamal-al-din-al-sakuni, ibrahim-ibn-hamdan-al-taghlibi, ibn-yunus-al-hanbali, ibn-wakil-al-aqlishi, ibn-malik-al-hamawi, ibn-faraj-historian]
+    agent: "localmodel (Ollama local models)"
+    state: done
+    date: "2026-12-02"

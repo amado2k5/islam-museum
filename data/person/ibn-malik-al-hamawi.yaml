@@ -9,20 +9,20 @@ label:
 roles: [poet]
 gender: male
 summary:
-  ar: "بطاقة أولية لعلي بن محمد ابن مليك الحموي، شاعر القرن السادس عشر، توفي سنة ١٥١٢م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ali ibn Muhammad ibn Malik al-Hamawi, the sixteenth-century poet, d. 1512; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Ali ibn Muhammad ibn Malik al-Hamawi, poeta del siglo XVI, fallecido en 1512; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de candidature pour Ali ibn Muhammad ibn Malik al-Hamawi, poète du XVIe siècle, mort en 1512; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "سولہویں صدی کے شاعر علی بن محمد بن مالک الحماوی کے لیے ڈرافٹ کارڈ، ڈی۔ 1512; بائیوگرافیکل اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "1512'de ölen, on altıncı yüzyıl şairi Ali bin Muhammed bin Malik el-Hamavi için ön kart; önemli kişilerin sözlüklerinde anılmakta ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Ali bin Muhammad bin Malik al-Hamawi, seorang penyair abad keenam belas, yang meninggal pada tahun 1512 M; ia dikenang dalam kamus tokoh-tokoh terkenal dan biografinya belum pernah diulas di halaman tersebut."
+  ar: "هو علاء الدين علي بن محمد بن علي بن عبد الله بن مليك الحموي ثم الدمشقي، الفقاعي الحنفي الشاعر، ولد بحماة سنة 840 هـ وأخذ الأدب والنحو والعروض ثم فقه الحنفية، وتوفي بدمشق في شوال، وأورد ابن العماد ترجمته في وفيات سنة 917 هـ. {cite:shadharat-dhahab vol. 10 p. 115}"
+  en: "Ala al-Din Ali ibn Muhammad ibn Mulayk al-Hamawi, later of Damascus, called al-Faqqa'i, was a Hanafi poet born in Hama in 840 AH. He studied literature, grammar, prosody and then Hanafi jurisprudence, and died in Damascus in Shawwal; Ibn al-Imad lists him among the deaths of 917 AH. {cite:shadharat-dhahab vol. 10 p. 115}"
+  es: "Ala al-Din Ali ibn Muhammad ibn Ali ibn Abd Allah ibn Mulayk al-Hamawi, después de Damasco y llamado al-Faqqa'i, fue un poeta hanafí nacido en Hama en 840 AH; estudió literatura, gramática, métrica y luego jurisprudencia hanafí, y murió en Damasco en Shawwal. Ibn al-Imad lo incluye entre las muertes de 917 AH. {cite:shadharat-dhahab vol. 10 p. 115}"
+  fr: "Ala al-Din Ali ibn Muhammad ibn Ali ibn Abd Allah ibn Mulayk al-Hamawi, plus tard de Damas, dit al-Faqqa'i, poète hanafite né à Hama en 840 de l'hégire, a étudié la littérature, la grammaire et la prosodie puis le fiqh hanafite, et mourut à Damas au mois de Chawwal ; Ibn al-Imad le place parmi les décès de 917 de l'hégire. {cite:shadharat-dhahab vol. 10 p. 115}"
+  ur: "وہ علاء الدین علی بن محمد بن علی بن عبد اللہ بن مُلَیک الحموی، بعد میں دمشقی، فُقّاعی کے لقب سے معروف، حنفی شاعر تھے، جو 840 ہجری میں حماۃ میں پیدا ہوئے، ادب، نحو اور عروض پڑھی، پھر حنفی فقہ پڑھی، اور شوال میں دمشق میں فوت ہوئے؛ ابن العماد نے ان کا تذکرہ 917 ہجری کی وفیات میں درج کیا ہے۔ {cite:shadharat-dhahab vol. 10 p. 115}"
+  tr: "Ala ed-Din Ali bin Muhammed bin Ali bin Abdullah bin Mulayk el-Hamevî, sonradan Dımaşklı, el-Fukkâʿî lakabıyla anılan Hanefî bir şairdi; 840 Hicri'de Hama'da doğdu, edebiyat, nahiv ve aruz okudu, sonra Hanefî fıkhını öğrendi ve Şevval ayında Dımaşk'ta vefat etti. İbnü'l-İmâd onu 917 Hicri vefatları arasında zikretti. {cite:shadharat-dhahab vol. 10 p. 115}"
+  id: "Ala al-Din Ali bin Muhammad bin Ali bin Abdullah bin Mulayk al-Hamawi, kemudian al-Dimasyqi, dikenal sebagai al-Faqqa'i, adalah penyair bermazhab Hanafi yang lahir di Hama pada 840 H, belajar sastra, nahwu dan 'arudh, lalu fikih Hanafi, dan wafat di Damaskus pada bulan Syawal; Ibn al-Imad mencantumkannya dalam daftar wafat 917 H. {cite:shadharat-dhahab vol. 10 p. 115}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/mongol-post-mongol]
 died: { edtf: "1511", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Shaqa'iq al-Numaniyya Agrees with Wikidata Q28713184 (P570, a statement without a reference), item revision 2533288264, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/iraq, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/shadharat-dhahab]
 external_ids:
   wikidata: Q28713184
 provenance:
@@ -32,5 +32,5 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0061
 status:
-  review: draft
+  review: published
   completeness: 1

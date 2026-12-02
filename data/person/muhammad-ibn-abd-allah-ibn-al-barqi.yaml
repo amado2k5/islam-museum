@@ -9,17 +9,17 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لمحمد بن عبد الله بن البرقي؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Muhammad ibn Abd Allah ibn al-Barqi; the entry is not yet checked on the page."
-  es: "Ficha preliminar para Muhammad ibn Abd Allah ibn al-Barqi; la entrada aún no ha sido revisada en la página."
-  fr: "Fiche de candidature de Muhammad ibn Abd Allah ibn al-Barqi; l'entrée n'est pas encore vérifiée sur la page."
-  ur: "محمد بن عبد اللہ ابن البرقی کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "Muhammed bin Abdullah bin El-Barqi için ön kart; biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Muhammad bin Abdullah bin Al-Barqi; biografinya belum diulas di halaman tersebut."
+  ar: "هو محمد بن عبد الله بن عبد الرحيم بن سعيه بن أبي زرعة الزهري، مولاهم، المصري، أبو عبيد الله، المعروف بابن البرقي، حدث عنه أبو داود والنسائي وغيرهما، وهو صاحب «كتاب الضعفاء». {cite:shadharat-dhahab vol. 3 p. 228}"
+  en: "Muhammad ibn Abd Allah ibn Abd al-Rahim ibn Saya al-Zuhri, the Egyptian, Abu Ubayd Allah, known as Ibn al-Barqi, was a hadith transmitter from whom Abu Dawud and al-Nasai narrated, and the author of the Kitab al-Duafa. {cite:shadharat-dhahab vol. 3 p. 228}"
+  es: "Muhammad ibn Abd Allah ibn Abd al-Rahim ibn Saya al-Zuhri, el egipcio, Abu Ubayd Allah, conocido como Ibn al-Barqi, fue un transmisor de hadices del que narraron Abu Dawud y al-Nasa'i, y el autor del Kitab al-Du'afa. {cite:shadharat-dhahab vol. 3 p. 228}"
+  fr: "Muhammad ibn Abd Allah ibn Abd al-Rahim ibn Saya al-Zuhri, l'Égyptien, Abu Ubayd Allah, dit Ibn al-Barqi, fut un transmetteur de hadiths dont Abu Dawud et al-Nasai rapportèrent, et l'auteur du Kitab al-Duafa. {cite:shadharat-dhahab vol. 3 p. 228}"
+  ur: "وہ محمد بن عبد اللہ بن عبد الرحیم بن سعیہ الزہری، مصری، ابو عبید اللہ، جو ابن البرقی کے نام سے معروف ہیں؛ ابو داؤد اور نسائی نے ان سے حدیث روایت کی، اور وہ «کتاب الضعفاء» کے مصنف ہیں۔ {cite:shadharat-dhahab vol. 3 p. 228}"
+  tr: "Muhammed bin Abdullah bin Abdurrahim bin Sâye ez-Zührî, Mısırlı Ebû Ubeydullah, İbnü'l-Berkî diye bilinir; Ebû Dâvûd ve en-Nesâî ondan hadis rivayet etti ve «Kitâbü'd-Duafâ»'nın sahibidir. {cite:shadharat-dhahab vol. 3 p. 228}"
+  id: "Muhammad bin Abdullah bin Abd al-Rahim bin Saya al-Zuhri, orang Mesir, Abu Ubayd Allah, dikenal sebagai Ibn al-Barqi, adalah perawi hadis yang diriwayatkan oleh Abu Dawud dan al-Nasai, serta penulis Kitab al-Dhu'afa. {cite:shadharat-dhahab vol. 3 p. 228}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/shadharat-dhahab]
 died: { edtf: "863", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal Confirmed on 13 November 2026 against Wikidata Q22689685 (P570, a statement with a reference), item revision 2535303588.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/iraq, confidence: low, note: "Early-Abbasid figure (al-A'lam; regions: levant-iraq).", sources: [source/al-aalam] }
@@ -32,5 +32,5 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1

@@ -2,14 +2,18 @@
 id: group/bani-abd-al-wad
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/bani-abd-al-wad.md}
+translators: ['Claude Code translator subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-misc-7-translate, source: "machine translation of the English page of this record, which cites the Encyclopaedia of Islam, 2nd ed., article 'Abd al-Wadids'" }
+status: { review: published }
 ---
-## Vue d'ensemble
-Un État Zanata dans le Maghrib central, fondé par Yaghmurasan ibn Zayyan à Tlemcen. {cite:tarikh-ibn-khaldun-ibar p. 1707}
+## Aperçu
+Les Abd al-Wadides, ou Zayyanides, selon l'article « Abd al-Wadids » de l'Encyclopaedia of Islam, 2e édition, furent une dynastie berbère qui, de la première moitié du VIIe siècle de l'hégire (XIIIe siècle) au milieu du Xe siècle de l'hégire (XVIe siècle), eut sa capitale à Tlemcen et étendit son pouvoir sur le Maghreb central, depuis les frontières du Maroc actuel jusqu'au méridien de Bougie. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92}
 
-## Fondation
-Yaghmurasan assiégea Tlemcen pendant huit ans, puis y pénétra et prit le nom al-Mu'tadid. {cite:tarikh-ibn-khaldun-ibar p. 1707}
+## Origines et fondation
+Selon Ibn Khaldun, les Banu Abd al-Wad étaient des Zanata « de la deuxième race » ; comme les Banu Marin, ils appartenaient aux Banu Wasin et vivaient en nomades ; l'invasion hilalienne les poussa vers les hauts plateaux de la province d'Oran. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} La conquête almohade fit leur fortune : ils se montrèrent des alliés fidèles et utiles aux califes de Marrakech, en particulier pendant les ravages des Banu Ghaniya, almoravides, en Ifriqiya et au Maghreb central (581-600/1185-1203). {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} En 633/1235, Yaghmurasan b. Zayyan hérita de son frère le commandement de toutes les branches de la famille ; les tribus confirmèrent cette dignité, et un diplôme d'investiture délivré par le calife almohade al-Rashid la ratifia. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} Yaghmurasan, cheikh d'un vaste groupe nomade qui ne parlait que le dialecte berbère des Zanata, devint le souverain sédentaire d'un État puissant ; l'article lui attribue de l'énergie, un sens politique et le goût de la grandeur, et un règne de 48 ans (633-681/1236-1283). {cite:encyclopaedia-of-islam-2 vol. 1 p. 92}
 
-## Après Yaghmurasan
-Leur état se poursuivit après lui entre les Marinides du Maghrib et les Hafsides en Ifriqiya, jusqu'à ce que leur trace disparaisse. {cite:tarikh-ibn-khaldun-ibar p. 1707}
+## La lutte avec les Marinides
+Après la chute des Almohades en 646/1248, il se trouva face aux Marinides, maîtres de Fès ; l'article fait de ce long conflit entre les deux royaumes voisins et apparentés le motif principal de l'histoire de la dynastie. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} L'article rapporte que Yaghmurasan, sur son lit de mort, à ce que dit le récit, enjoignit à son fils Uthman d'adopter une attitude strictement défensive à l'égard du Maghreb mérinide et de chercher l'expansion aux dépens du royaume hafside de Tunis ; il ajoute qu'il avait conclu une triple alliance avec le sultan de Grenade et le roi de Castille contre les Marinides. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} Sous Uthman, le sultan mérinide Abu Ya'qub assiégea Tlemcen pendant huit ans (698-706/1298-1306) et commença à bâtir la ville-camp d'al-Mansura, mais Tlemcen ne tomba pas. {cite:encyclopaedia-of-islam-2 vol. 1 pp. 92-93} Le Mérinide Abu al-Hasan prit Tlemcen d'assaut le 30 ramadan 737/2 mai 1337 ; après dix ans de domination marocaine, la ville fut libérée en 749/1348 par les frères Abu Sa'id et Abu Thabit, reconquise par le Mérinide Abu Inan en 753/1352, et reprise par les Abd al-Wadides seulement en 760/1359. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids}
+
+## Déclin et fin
+Sous Abu Hammu II (760-791/1359-1389), le royaume retrouva une relative liberté de mouvement, mais l'article dit que, pendant le siècle et demi suivant, la dynastie ne fut plus jamais maîtresse de son destin ; l'hégémonie passa à Tunis, et les Hafsides Abu Faris (827/1424) et Uthman (871/1466) imposèrent des souverains vassaux. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids} L'article qualifie la première moitié du Xe siècle de l'hégire (XVIe siècle) d'époque de soumission et de décadence : Tlemcen passa sous la suzeraineté des Espagnols, puis des Turcs d'Alger en 923/1517, et enfin des Sa'diens de Marrakech, à qui les Turcs la arrachèrent en 957/1550. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids} L'article note que, comparé au royaume mérinide, le royaume abd al-wadide était plus pauvre en hommes, en terres et en villes, et que les tribus arabes hilaliennes, dont les Banu Amir et les Suwayd, lui imposèrent une collaboration épuisante et prirent part aux crises dynastiques. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids}

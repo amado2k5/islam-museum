@@ -10,9 +10,13 @@ label:
   tr: "Samudra Vasi Krallığı"
   id: "Kerajaan Samudra Vasi"
 summary:
-  ar: مملكة إسلامية في شمال سومطرة.
-  tr: "Kuzey Sumatra'da bir İslam krallığı."
-  id: "Sebuah kerajaan Islam di Sumatra utara."
+  ar: "مملكة إسلامية في الساحل الشمالي لسومطرة، كانت لها عاصمتان هما باسه وسمودرا، وزارها ابن بطوطة في القرن الثامن الهجري/الرابع عشر الميلادي، وصارت بعد سنة 1524م تابعة لآتشيه."
+  en: "An Islamic kingdom on the north coast of Sumatra with capitals at Pase and Samudra, visited by Ibn Battuta in the 8th/14th century; after 1524 it was a dependency of Aceh."
+  tr: "Sumatra'nın kuzey kıyısında, başkentleri Pase ve Samudra olan bir İslam krallığı; İbn Battuta sekizinci hicri/on dördüncü miladi yüzyılda ziyaret etti ve 1524'ten sonra Aceh'e bağlı hâle geldi."
+  id: "Kerajaan Islam di pesisir utara Sumatra dengan dua ibu kota, Pase dan Samudra; dikunjungi Ibnu Battuta pada abad kedelapan Hijriah/keempat belas Masehi dan sejak 1524 menjadi bawahan Aceh."
+  fr: "Royaume islamique de la côte nord de Sumatra, dont les capitales étaient Pase et Samudra, visité par Ibn Battuta au VIIIe siècle de l'hégire (XIVe siècle) ; après 1524, il dépendit d'Aceh."
+  es: "Reino islámico en la costa norte de Sumatra, con capitales en Pase y Samudra, visitado por Ibn Battuta en el siglo VIII de la hégira (XIV d. C.); tras 1524 fue dependencia de Aceh."
+  ur: "سماٹرا کے شمالی ساحل پر ایک اسلامی سلطنت، جس کے دو دارالحکومت باسہ اور سمودرا تھے؛ ابنِ بطوطہ نے آٹھویں صدی ہجری/چودہویں صدی عیسوی میں اس کا دورہ کیا، اور سنہ 1524ء کے بعد یہ آچے کے ماتحت ہو گئی۔"
 wings: []
 regions:
 - southeast-asia
@@ -20,6 +24,7 @@ external_ids:
   wikidata: Q3284315
 sources:
 - source/bosworth-new-islamic-dynasties-1996
+- source/encyclopaedia-of-islam-2
 provenance:
   layer: cc0
   source: Wikidata (CC0) subset; entity linked by P140 Islam; book source per source/bosworth-new-islamic-dynasties-1996
@@ -27,5 +32,5 @@ provenance:
   model: claude-haiku-5-5
   run: wikidata-insertion-S1
 status:
-  review: draft
+  review: published
   completeness: 1

@@ -9,13 +9,13 @@ label:
 roles: [politician]
 gender: male
 summary:
-  ar: "بطاقة أولية لابن يونس الحنبلي؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ibn Yunus al-Hanbali; the entry is not yet checked on the page."
-  es: "Ficha preliminar para Ibn Yunus al-Hanbali; la entrada aún no ha sido revisada."
-  fr: "Fiche de brouillon pour Ibn Yunus al-Hanbali; l'entrée n'est pas encore vérifiée."
-  ur: "ابن یونس الحنبلی کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "İbn Yunus el-Hanbali için ön hazırlık kartı; biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Ibn Yunus al-Hanbali; biografinya belum diulas di halaman tersebut."
+  ar: "هو الوزير جلال الدين عبيد الله بن يونس، الفقيه الحنبلي الفرضي الأصولي المتكلم، وزير الخليفة الناصر جلال الدين، وقد أورد ابن العماد ترجمته في وفيات سنة 593 هـ. {cite:shadharat-dhahab vol. 6 p. 513}"
+  en: "The vizier Jalal al-Din Ubayd Allah ibn Yunus was a Hanbali jurist and specialist in inheritance law, legal theory and theology who served as vizier to the caliph al-Nasir. Ibn al-Imad lists him among the deaths of 593 AH and reports differing assessments of his career. {cite:shadharat-dhahab vol. 6 p. 513}"
+  es: "El visir Jalal al-Din Ubayd Allah ibn Yunus fue un jurista hanbalí, especialista en derecho sucesorio, teoría del derecho y teología, que sirvió como visir del califa al-Nasir. Ibn al-Imad lo incluye entre las muertes de 593 AH y recoge valoraciones divergentes de su trayectoria. {cite:shadharat-dhahab vol. 6 p. 513}"
+  fr: "Le vizir Jalal al-Din Ubayd Allah ibn Yunus fut un juriste hanbalite, spécialiste du droit successoral, de la théorie du droit et de la théologie, qui servit comme vizir auprès du calife al-Nasir. Ibn al-Imad le place parmi les décès de 593 de l'hégire et rapporte des appréciations divergentes sur sa carrière. {cite:shadharat-dhahab vol. 6 p. 513}"
+  ur: "وہ وزیر جلال الدین عبید اللہ بن یونس، حنبلی فقیہ، فرائض، اصول اور کلام کے ماہر، اور خلیفہ الناصر کے وزیر تھے۔ ابن العماد نے ان کا تذکرہ 593 ہجری کی وفیات میں درج کیا ہے اور ان کی کارکردگی کے بارے میں مختلف آرا نقل کی ہیں۔ {cite:shadharat-dhahab vol. 6 p. 513}"
+  tr: "Vezir Celâleddin Ubeydullah bin Yunus, Hanbelî bir fakih, miras ilmi, usûl ve kelâm âlimi, Halife en-Nâsır'ın vezirliğini yapmış bir kişidir. İbnü'l-İmâd onu 593 Hicri vefatları arasında zikreder ve kariyeri hakkında farklı değerlendirmeleri aktarır. {cite:shadharat-dhahab vol. 6 p. 513}"
+  id: "Wazir Jalal al-Din Ubayd Allah bin Yunus adalah seorang fakih Hanbali, ahli ilmu waris, ushul, dan kalam, yang menjadi wazir khalifah al-Nasir. Ibn al-Imad mencantumkannya dalam daftar wafat tahun 593 H dan mencatat berbagai penilaian atas kariernya. {cite:shadharat-dhahab vol. 6 p. 513}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
@@ -23,7 +23,7 @@ born: { edtf: "1140", calendar: gregorian, precision: year, derived: true, note:
 died: { edtf: "1197", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Confirmed on 13 November 2026 against Wikidata Q25451819 (P570, a statement with a reference), item revision 2533523167.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/iraq, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/shadharat-dhahab]
 external_ids:
   wikidata: Q25451819
 provenance:
@@ -33,5 +33,5 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1
