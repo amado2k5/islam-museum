@@ -225,20 +225,20 @@ Average sources per entity: **1.39** · Women share of persons with a recorded g
 
 | Key | Count |
 |---|---|
-| draft | 60233 |
-| published | 29731 |
+| draft | 60210 |
+| published | 29754 |
 
 ### Prose by language
 
 | Key | Count |
 |---|---|
-| en | 36606 |
-| ar | 36606 |
-| ur | 36606 |
-| fr | 36605 |
-| es | 36605 |
-| tr | 36603 |
-| id | 36604 |
+| en | 36621 |
+| ar | 36621 |
+| ur | 36621 |
+| fr | 36620 |
+| es | 36620 |
+| tr | 36618 |
+| id | 36619 |
 
 ### Themes with no entries yet (4 of 132)
 

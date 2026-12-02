@@ -22,5 +22,5 @@ provenance:
 relations:
   - { type: lived_in, target: place/masisa, note: "Al-Masisi nisba, from Mopsuestia; flagged for review.", sources: [source/wafayat-ayan], confidence: low }
   - { type: lived_in, target: place/aleppo, note: "Foremost panegyrist of Sayf al-Dawla; gave dictation-sessions at Aleppo.", sources: [source/wafayat-ayan], confidence: medium }
-sources: [source/wafayat-ayan]
+sources: [source/wafayat-ayan, source/shadharat-dhahab]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

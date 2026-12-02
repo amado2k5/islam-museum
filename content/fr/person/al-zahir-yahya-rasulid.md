@@ -2,14 +2,14 @@
 id: person/al-zahir-yahya-rasulid
 lang: fr
 source_lang: en
-translation_of: ar@979f9b610c7b265b0ebc1e05229f92d0becab4cf
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-21
-  source: content/en/person/al-zahir-yahya-rasulid.md and localized fields from data/person/al-zahir-yahya-rasulid.yaml
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "al-Zirikli, al-A'lam (OpenITI text)" }
+status: { review: published }
 ---
 ## Résumé
-Al-Malik al-Zahir Hizbar al-Din 'Abdallah - certains disent Yahya - b. Isma'il al-Rasuli, roi du Yémen ; Il monta sur le trône en 830. Son royaume s'affaiblit et les royaumes du Yémen furent ruinés en son temps, ses revenus maigres à mesure que les bédouins s'emparaient des provinces ; Il est resté jusqu'à sa mort jeudi à la fin de Rajab 842. Son fils al-Malik al-Ashraf Isma'il, âgé d'une vingtaine d'années, a réussi – et sa conduite était pauvre. {cite:shadharat-dhahab p. 243}
+
+Al-Malik al-Zahir Hizbar al-Din Abd Allah, certains disent Yahya, fils d'Isma'il al-Rasuli, roi du Yémen ; il accéda au trône en rajab 830 AH. Son royaume s'affaiblit, et les États du Yémen furent ruinés de son temps, ses revenus étant maigres tandis que les bédouins s'emparaient des provinces ; il en fut ainsi jusqu'à sa mort, un jeudi de la fin de rajab 842 AH. Son fils al-Malik al-Ashraf Isma'il, âgé d'environ vingt ans, lui succéda, et sa conduite fut mauvaise. {cite:shadharat-dhahab p. 243}
+
+## Chez al-Zirikli
+
+Al-Zirikli (mort en 842 AH, 1438 CE) le nomme Yahya ibn Isma'il ibn al-Abbas ibn Ali, al-Malik al-Zahir, fils d'al-Ashraf al-Awwal al-Rasuli, l'un des rois rasulides du Yémen, connu sous le surnom de Hizbar al-Din. {cite:al-aalam vol. 8 p. 138} Il accéda au trône en 830 AH après la déposition de son neveu ; son règne se prolongea jusqu'à sa mort à Zabid, et il fut enterré à Ta'izz. Al-Zirikli le qualifie de sensé, de bon administrateur et de conduite louable. {cite:al-aalam vol. 8 p. 138} Il fit bâtir une madrasa à Ta'izz et une autre à Aden, et dota les deux de waqfs importants ; on dit qu'il prétendait au savoir dans les sciences et qu'il recherchait avec affectation la prose rimée fautive dans ses écrits. {cite:al-aalam vol. 8 p. 138}

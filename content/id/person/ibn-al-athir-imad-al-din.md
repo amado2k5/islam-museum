@@ -2,11 +2,14 @@
 id: person/ibn-al-athir-imad-al-din
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-al-athir-imad-al-din.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-person-19-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
-
 ## Ringkasan
-Imad al-Din Ismail ibn Ahmad ibn Sa'id al-Shaybani al-Jazari adalah seorang sejarawan dan penyair, dari keluarga Ibn al-Athir al-'Alami. Ensiklopedia tersebut menyebutkan bahwa ia lahir sekitar tahun 1245 M dan meninggal pada tahun 699 H (1299 M), serta bahwa ia adalah penulis 'Al-Bahir fi Tarikh Dawlat al-Atabeg bi Mosul,' yang menggabungkan narasi sejarah dan puisi. {cite:mawsuat-a3lam-ulama-adaba}
+Imaduddin Ismail bin Ahmad bin Sa'id asy-Syaibani al-Jazari, sejarawan dan penyair dari keluarga ilmuwan Ibnu al-Atsir. Menurut ensiklopedia, ia lahir sekitar tahun 1245 M dan wafat pada 699 H (1299 M), serta merupakan pengarang al-Bahir fi Tarikh Daulat al-Atabikah bi al-Mausil, yang memadukan riwayat sejarah dengan syair. {cite:mawsuat-a3lam-ulama-adaba}
 
-Ia tinggal di [[place/mosul|Mosul]]. Ensiklopedia mencatatnya dalam kerangka Sunni museum. {cite:mawsuat-a3lam-ulama-adaba}
+Ia tinggal di [[place/mosul|Mosul]]. Ensiklopedia mencatatnya dalam bingkai Sunni museum ini. {cite:mawsuat-a3lam-ulama-adaba}
+
+## Menurut al-Zirikli
+Al-Zirikli, yang mencatat 652-699 H (1254-1299 M), menyebutnya Ismail bin Ahmad bin Sa'id, Imaduddin, putra Tajuddin Ibnu al-Atsir, seorang penulis dan ulama sastra, bermazhab Syafi'i, berasal dari Aleppo. {cite:al-aalam vol. 1 p. 309} Setelah ayahnya, ia sempat memegang jabatan kitabah ad-darj di Mesir, lalu meninggalkannya karena sikap wara'. {cite:al-aalam vol. 1 p. 309} Ia terbunuh di luar Homs dalam sebuah pertempuran melawan bangsa Tatar. {cite:al-aalam vol. 1 p. 309} Karyanya antara lain khutbah-khutbah yang dihimpun, Ibrah uli al-absar fi muluk al-amsar yang tidak mencantumkan wafat para raja, dan Kanz al-bara'ah, yang namanya keliru tertulis sebagai Kanz al-balaghah dalam Kasyf azh-zhunun; kitab ini diringkas oleh putranya, Ahmad bin Ismail. {cite:al-aalam vol. 1 p. 309}

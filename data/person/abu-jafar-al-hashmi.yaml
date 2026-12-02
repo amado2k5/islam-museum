@@ -9,13 +9,13 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبو جعفر الهاشمي؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu Ja'far al-Hashmi; the entry is not yet checked on the page."
-  es: "Ficha preliminar para Abu Ja'far al-Hashmi; la entrada aún no ha sido revisada en la página."
-  fr: "Fiche de candidature d'Abu Ja'far al-Hashmi; l'entrée n'est pas encore cochée sur la page."
-  ur: "ابو جعفر الہاشمی کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "Ebu Cafer el-Haşimi'ye ait ön taslak kart; çevirisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Abu Ja`far al-Hashimi; terjemahannya belum ditinjau di halaman ini."
+  ar: "عبد الخالق بن عيسى بن أحمد، أبو جعفر، الشريف الهاشمي، إمام الحنابلة ببغداد في عصره، ثقة زاهد بحسب الزركلي، درس بجامع المنصور وجامع المهدي وصنف «رؤوس المسائل» و«أدب الفقه»، وتوفي سنة 470 هـ ودفن إلى جانب قبر الإمام أحمد. {cite:al-aalam vol. 3 p. 292}"
+  en: "Abd al-Khaliq ibn Isa ibn Ahmad, Abu Ja'far, al-Sharif al-Hashimi, imam of the Hanbalis in Baghdad in his time, called trustworthy and ascetic by al-Zirikli; he taught at the mosques of al-Mansur and al-Mahdi, wrote Ru'us al-Masa'il and Adab al-Fiqh, and died in 470 AH, buried beside the grave of Imam Ahmad. {cite:al-aalam vol. 3 p. 292}"
+  es: "Abd al-Khaliq ibn Isa ibn Ahmad, Abu Ja'far al-Sharif al-Hashimi, imán de los hanbalíes de Bagdad en su época, digno de confianza y asceta según az-Zirikli; enseñó en las mezquitas de al-Mansur y al-Mahdi, escribió Ru'us al-Masa'il y Adab al-Fiqh, y murió en 470 AH, enterrado junto a la tumba del imán Ahmad. {cite:al-aalam vol. 3 p. 292}"
+  fr: "Abd al-Khaliq ibn Isa ibn Ahmad, Abu Ja'far al-Sharif al-Hashimi, imam des hanbalites de Bagdad en son temps, digne de confiance et ascète selon az-Zirikli; il enseigna aux mosquées d'al-Mansur et d'al-Mahdi, écrivit Ru'us al-Masa'il et Adab al-Fiqh, et mourut en 470 de l'hégire, enterré près de la tombe de l'imam Ahmad. {cite:al-aalam vol. 3 p. 292}"
+  ur: "عبد الخالق بن عیسیٰ بن احمد، ابو جعفر الشریف الہاشمی، اپنے زمانے میں بغداد میں حنبلیوں کے امام، زرکلی کے مطابق ثقہ اور زاہد؛ جامع المنصور اور جامع المہدی میں درس دیا، «رؤوس المسائل» اور «ادب الفقہ» تصنیف کیں، اور سنہ 470 ہجری میں فوت ہو کر امام احمد کی قبر کے پہلو میں دفن ہوئے۔ {cite:al-aalam vol. 3 p. 292}"
+  tr: "Abdülhalık bin İsa bin Ahmed Ebu Cafer eş-Şerîf el-Hâşimî; zamanında Bağdat'ta Hanbelî imamı, Zirikli'ye göre güvenilir ve zâhid. Mansur ve Mehdi camilerinde ders verdi, «Rü'ûsü'l-mesâil» ve «Edebü'l-fıkh» adlı eserleri yazdı; 470 hicri yılında vefat edip İmam Ahmed'in kabrinin yanına defnedildi. {cite:al-aalam vol. 3 p. 292}"
+  id: "Abd al-Khaliq bin Isa bin Ahmad, Abu Ja'far al-Sharif al-Hashimi, imam mazhab Hanbali di Baghdad pada zamannya, menurut az-Zirikli tepercaya dan zahid; mengajar di Jami' al-Mansur dan Jami' al-Mahdi, menulis Ru'us al-Masa'il dan Adab al-Fiqh, dan wafat pada tahun 470 H lalu dimakamkan di samping makam Imam Ahmad. {cite:al-aalam vol. 3 p. 292}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
@@ -29,7 +29,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1
 died: { edtf: "1077", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Abi Ya'la, Tabaqat al-Hanabila; al-Dhahabi, Siyar Agrees with Wikidata Q28715662 (P570, a statement without a reference), item revision 2491856990, read on 13 November 2026.", sources: [source/wikidata] }
 relations:

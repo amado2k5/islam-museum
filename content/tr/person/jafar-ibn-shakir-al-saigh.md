@@ -2,8 +2,14 @@
 id: person/jafar-ibn-shakir-al-saigh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/jafar-ibn-shakir-al-saigh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "ابن العماد، شذرات الذهب، نص على القرص" }
+status: { review: published }
 ---
 ## Özet
-Ebu Muhammed el-Seyh Ca'fer bin Şakir; Affan, Kabise, Ebu Nu'eym ve diğerlerinden dinledi. İbn Said, İbn Mukhlad, Ebu el-Hüseyin bin Munadi, el-Najad ve Ebu Bekir el-Şafii ondan rivayet ettiler. O, dindar, münzevi, güvenilir, titiz ve disiplinli bir kişiydi ve birçok kişi onun güvenilirliği ve doğruluğu sayesinde ondan faydalandı. Doksan yaşındaydı, az sayıdaki ünlü değildi; Dhu al-Hijjah'da öldü ve Bağdat'taki Bab al-Tawbah mezarlığına defnedildi. {cite:muntazam-ibn-al-jawzi p. 180}
+
+Ebu Muhammed es-Sâîğ Ca'fer b. Şâkir; Affân, Kubeysa, Ebu Nuaym ve başkalarından dinledi. Ondan İbn Sâîd, İbn Mahled, Ebu'l-Hüseyn b. el-Münâdî, en-Neccâd ve Ebu Bekr eş-Şâfiî rivayette bulundu. İbadet eden ve zühdü olan, sika, sadûk, metin ve zabıt sahibi biriydi; pek çok kişi ondan faydalandı ve güvenilirliği ile iyiliği nedeniyle insanların çoğu ondan rivayet etti. Birkaç ay eksik doksan yaşına ulaştı; Zilhicce ayında vefat etti ve Bağdat'ta Bâbü't-Tevbe mezarlığına defnedildi. {cite:muntazam-ibn-al-jawzi p. 180}
+
+## İbnu'l-İmad'ın yanında
+
+İbnu'l-İmad, 279 H. yılının vefatları arasında Bağdat'ta doksan yaşındaki Ca'fer b. Muhammed b. Şâkir es-Sâîğ'ı anar; Ebu Nuaym ve tabakasından rivayet ettiğini, zâhid, ibadet eden ve güvenilir biri olduğunu, insanlara fayda sağladığını ve onlara hadis öğrettiğini belirtir. {cite:shadharat-dhahab vol. 3 p. 327}

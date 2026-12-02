@@ -36,6 +36,7 @@ import importlib.util
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -991,6 +992,16 @@ def process_record(rid, row):
             return skip(f"thin: {len(facts)} facts after quote_check.py")
     stats["facts_after_quote_check"] = len(facts)
     ledger_add(rid, "dossier", f"{len(facts)} facts")
+    if DOSSIER_ONLY:  # the dossier is the product: the rented server and the Claude assemblers draft from it
+        dst = os.path.join(PG, "claude", "dossiers", "person", slug_of(rid) + ".yaml")
+        if not os.path.exists(dst):
+            shutil.copy(dpath, dst)
+        stats["dossier_only"] = True
+        stats["seconds_total"] = round(time.time() - t_all, 1)
+        write_json(os.path.join(wd, "stats.json"), stats)
+        ledger_add(rid, "dossier-only", f"{len(facts)} facts, copied to claude/dossiers")
+        log(f"{rid}: dossier-only ok {len(facts)} facts, {stats['seconds_total']}s")
+        return "dossier-only"
     # draft (Arabic, then English)
     fl = [{"id": f"F{i}", "fact": f["fact"], "quote": f["quote"], "section": k["section"], "hedged": k["hedged"], "loc": f["loc"]}
           for i, (f, k) in enumerate(zip(facts, kept), 1)]
@@ -1098,7 +1109,22 @@ def skip_tokens():
     return toks
 
 
+DOSSIER_ONLY = bool(os.environ.get("LM_DOSSIER_ONLY"))
+
+
+def _taken_slugs():
+    """Slugs that already have a dossier or sit in any agent's packet: dossier-only mode never repeats them."""
+    taken = set()
+    for pat in (os.path.join(PG, "claude", "dossiers", "person", "*.yaml"), os.path.join(PG, "*", "packets", "*", "*", "files", "content", "en", "person", "*.md")):
+        for f in glob.glob(pat):
+            taken.add(os.path.splitext(os.path.basename(f))[0])
+    return taken
+
+
 def select_ids(n, groups=("D",)):
+    if DOSSIER_ONLY:
+        groups = ("C", "D")
+    taken = _taken_slugs() if DOSSIER_ONLY else set()
     rows = [l.rstrip("\n").split("\t") for l in open(os.path.join(PG, "claude", "triage", "person-located.tsv"), encoding="utf8")][1:]
     st, toks, led, out = load_state(), skip_tokens(), ledger_latest(), []
     prio = [r for rid in st["priority"] for r in rows if r[1] == rid]
@@ -1114,7 +1140,9 @@ def select_ids(n, groups=("D",)):
             continue
         if slug_of(rid) in toks and rid not in claims_list():
             continue
-        if has_prose(rid) or not os.path.exists(os.path.join(REPO, "data", rid + ".yaml")):
+        if (has_prose(rid) and not DOSSIER_ONLY) or not os.path.exists(os.path.join(REPO, "data", rid + ".yaml")):
+            continue
+        if DOSSIER_ONLY and slug_of(rid) in taken:
             continue
         out.append(r)
     return out
@@ -1319,6 +1347,40 @@ def run_packet(n, packet_id, groups=("D",)):
     return done, pdir
 
 
+def run_dossiers(n):
+    """Dossier-only mode (LM_DOSSIER_ONLY=1): extract and quote-check dossiers for thin pages, group C and D, until n are done."""
+    ensure_dirs()
+    handle_mail()
+    rows = select_ids(n * 4)
+    k = 0
+    for r in rows:
+        if k >= n:
+            break
+        handle_mail()
+        st = load_state()
+        if st["stop"]:
+            break
+        while st["paused"] and not st["stop"]:
+            write_status("paused (PAUSE command)", "waits for RESUME")
+            time.sleep(120)
+            handle_mail()
+            st = load_state()
+        rid = r[1]
+        claim_add(rid)
+        write_status(f"dossier {rid} ({k + 1} of {n})", "next thin page from person-located.tsv (groups C and D)")
+        try:
+            state = process_record(rid, r)
+        except Exception as ex:
+            log(f"{rid}: FAILED {type(ex).__name__}: {ex}")
+            ledger_add(rid, "failed", f"{type(ex).__name__}: {ex}"[:200])
+            state = "failed"
+        if state == "dossier-only":
+            k += 1
+        claim_release(rid)
+    write_status(f"idle after {k} dossiers", "waits for a mail command or the next run")
+    return k
+
+
 def daemon(n):
     ensure_dirs()
     log("daemon started")
@@ -1375,6 +1437,8 @@ if __name__ == "__main__":
     d.add_argument("--n", type=int, default=15)
     for name in ("mail", "report", "hello"):
         sub.add_parser(name)
+    dd = sub.add_parser("dossiers")  # dossier-only mode: run with LM_DOSSIER_ONLY=1
+    dd.add_argument("--n", type=int, default=200)
     sel = sub.add_parser("select")
     sel.add_argument("--n", type=int, default=10)
     one = sub.add_parser("one")
@@ -1385,6 +1449,10 @@ if __name__ == "__main__":
         run_packet(a.n, a.packet, tuple(a.groups.split(",")))
     elif a.cmd == "daemon":
         daemon(a.n)
+    elif a.cmd == "dossiers":
+        if not DOSSIER_ONLY:
+            sys.exit("run with LM_DOSSIER_ONLY=1")
+        print("dossiers done:", run_dossiers(a.n))
     elif a.cmd == "mail":
         print("handled", handle_mail())
     elif a.cmd == "report":

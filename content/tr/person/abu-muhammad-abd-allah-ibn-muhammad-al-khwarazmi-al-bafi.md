@@ -2,14 +2,22 @@
 id: person/abu-muhammad-abd-allah-ibn-muhammad-al-khwarazmi-al-bafi
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/abu-muhammad-abd-allah-ibn-muhammad-al-khwarazmi-al-bafi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "ابن العماد، شذرات الذهب، نص على القرص" }
+status: { review: published }
 ---
 ## Özet
-Ebu Muhammed Abdullah ibn Muhammed el-Harezmi el-Bafi, bir hukukçu, edebiyatçı, şair ve düzyazı yazarıydı ve cömert bir insandı. El-Daraki adlı eserin yazarıdır. [[person/abd-al-aziz-al-daraki|El-Daraki'den sonra Bağdat'ta öğretim üyesi olarak görev yapmıştır]]. {cite:tabaqat-fuqaha-abbas-1981 p. 64}
+
+Ebu Muhammed Abdullah b. Muhammed el-Harezmi el-Bafi; fakih, edip, şair, akıcı yazan ve cömert bir kişiydi; [[person/abd-al-aziz-al-daraki|ed-Darakî]]'nin ashabındandı. Darakî'den sonra Bağdat'ta ders verdi. {cite:tabaqat-fuqaha-abbas-1981 p. 64}
 
 ## Ölüm
-El-Şirazi, onun Hicri 398 yılında öldüğünü belirtir. Miladi tarih tahmini bir değerdir. Tarihin doğruluğunu teyit etmek için ikinci bir kaynağa ihtiyaç vardır. {cite:tabaqat-fuqaha-abbas-1981 p. 64}
 
-## Uyarı
-Müze kayıtlarına göre o, Ebu Bekir Muhammed ibn el-Abbas el-Harezmi değil; bunlar iki farklı kişi.
+Şirazî, 398 H. yılında vefat ettiğini söyler. Miladi tarih türetilmiştir. {cite:tabaqat-fuqaha-abbas-1981 p. 64}
+
+## Not
+
+Bu kişi, Ebu Bekir Muhammed b. el-Abbas el-Harezmi değildir; müze kayıtlarında ikisi farklı kişiler olarak yer alır.
+
+## İbnu'l-İmad'ın yanında
+
+İbnu'l-İmad onu 398 H. yılının vefatları arasında anar: el-Bafi (Harezm'de bir köy olan Baf'a nispetle), Ebu Muhammed Abdullah b. Muhammed el-Buhari el-Harezmi, Bağdat'ta ikamet eden, Şafii fakihi ve alim bir zat; Ebu Ali İbn Ebi Hureyre ve Ebu İshak el-Mervezi'den fıkıh öğrenmiş, Eshabu'l-Vücuh'tan biriydi. {cite:shadharat-dhahab vol. 4 p. 514} İbn Kadi Şuhbe'den naklen Arapça'da mahir olduğunu ve Ebu't-Tayyib ile el-Maverdi'nin de aralarında bulunduğu bir topluluğun ondan fıkıh okuduğunu; el-Hatib'den naklen mezhepte çağının en bilgili kişilerinden biri olduğunu, ifadesinin belagatli olduğunu, hutbeler hazırladığını ve düşünmeden uzun kitaplar yazdığını; Şeyh Ebu İshak'tan naklen ise fakih, edip, şair, akıcı yazan ve cömert bir kişi olduğunu, Darakî'den sonra Bağdat'ta ders verdiğini ve Muharrem ayında vefat ettiğini aktarır. {cite:shadharat-dhahab vol. 4 p. 515}

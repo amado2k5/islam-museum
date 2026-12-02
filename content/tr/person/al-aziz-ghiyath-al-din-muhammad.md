@@ -2,8 +2,12 @@
 id: person/al-aziz-ghiyath-al-din-muhammad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-aziz-ghiyath-al-din-muhammad.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-person-19-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
 ## Özet
-Sevgili Kral Ghiyath al-Din Abu al-Muzaffar Muhammed ibn al-Malik al-Zahir Ghazi ibn Salah al-Din, Halep'in hükümdarı; küçük kardeşi al-Salih'i devraldı çünkü annesi Safiya Khatun, el-Malik el-Adil bin Eyyub'un kızı, büyükbabası ve annesinin amcaları olan el-Adil'in oğulları için tahta atandı. Halep Kalesi'nde öldü ve orada defnedildi; yerine oğlu Kral el-Nasir Salah al-Din Yusuf geçti. {cite:wafayat-ayan}
+El-Melikü'l-Azîz Gıyâsüddîn Ebü'l-Muzaffer Muhammed b. el-Melikü'z-Zâhir Gâzî b. Salâhüddîn, Halep hükümdarı. Kardeşi es-Sâlih'ten küçük olmasına rağmen ona tercih edildi; çünkü annesi Safiyye Hatun, el-Melikü'l-Âdil b. Eyyûb'un kızıydı; bu yüzden dedesi ve Âdil'in oğulları olan dayılarının hatırı için krallıkta öne çıkarıldı. Halep kalesinde vefat etti ve orada defnedildi; yerine oğlu el-Melikü'n-Nâsır Salâhüddîn Yûsuf geçti. {cite:wafayat-ayan}
+
+## İbnü'l-İmâd'da
+İbnü'l-İmâd onu 634 H. yılının vefatları arasında, Halep hükümdarı ve el-Melikü'l-Âdil'in torunu olan el-Melikü'l-Azîz Gıyâsüddîn Muhammed b. el-Melikü'z-Zâhir Gâzî b. Salâhüddîn olarak anar; babasının ardından, annesi nedeniyle dört yaşında sultan ilan edildiğini belirtir. {cite:shadharat-dhahab vol. 7 p. 294} Onu yakışıklı ve iffetli olarak niteler; o yıl vefat ettiğini, kalede defnedildiğini ve yerine yine çocuk yaşta olan oğlu el-Melikü'n-Nâsır Yûsuf'un geçirildiğini aktarır. {cite:shadharat-dhahab vol. 7 p. 294}

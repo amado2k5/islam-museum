@@ -2,8 +2,14 @@
 id: person/ibn-zubada
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibn-zubada.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "al-Zirikli, al-A'lam (OpenITI text)" }
+status: { review: published }
 ---
 ## Resumen
-Qawam al-Din Ibn Zubada, Yahya ibn Sa'id ibn Hibatallah de Wasit y luego de Bagdad; jefe de la cancillería en Bagdad y la máxima autoridad en el arte epistolar, con conocimientos de fiqh, usul, kalam, gramática y poesía; tomó de Ibn al-Jawaliqi y transmitió de 'Ali ibn al-Sabbagh y del cadí al-Arjani; ostentó la supervisión de Wasit, luego el cargo de gran chambelán y otros puestos; murió en Dhu'l-Hijja 594. {cite:shadharat-dhahab p. 798}
+
+Qawam al-Din Ibn Zubada, Yahya ibn Sa'id ibn Hibat Allah de Wasit y luego de Bagdad; jefe de la cancillería de Bagdad y la última palabra en el arte epistolar, versado en fiqh, fundamentos, kalam, gramática y poesía; estudió con Ibn al-Yawaliqi y transmitió de Ali ibn al-Sabbag y del qadí al-Arŷani; tuvo a su cargo la supervisión de Wasit, luego la jefatura de chambelanes y otros cargos; murió en dhu'l-hiŷŷa de 594 AH. {cite:shadharat-dhahab p. 798}
+
+## En al-Zirikli
+
+Al-Zirikli (522-594 AH, 1128-1198 EC) lo recoge con el nombre de Yahya ibn Sa'id ibn Hibat Allah al-Shaybani, Abu Talib, Qawam al-Din, escriba de bello estilo poético y con buena parte en las ciencias religiosas, en quien culminaba el conocimiento de la escritura, el trabajo de cancillería y el cálculo de su época. {cite:al-aalam vol. 8 p. 147} Fue uno de los notables; Wasit era el origen de su familia, nació y murió en Bagdad, y sirvió en la cancillería de Bagdad toda su vida. {cite:al-aalam vol. 8 p. 147} Al-Zirikli añade que sus cartas favorecen los sentidos más que la búsqueda de la rima, que supervisó durante un tiempo los diwanes de Basora, Wasit e Hilla, que fue propuesto para el visirato sin que se le confiara, y que dejó un diwan de cartas. {cite:al-aalam vol. 8 p. 148}

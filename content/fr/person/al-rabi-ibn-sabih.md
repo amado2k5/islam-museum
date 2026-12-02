@@ -2,19 +2,15 @@
 id: person/al-rabi-ibn-sabih
 lang: fr
 source_lang: en
-translation_of: ar@a7b16116931c44c53db58afeb4c4dfd40cc83bcd
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-12
-  source: content/en/person/al-rabi-ibn-sabih.md and localized fields from data/person/al-rabi-ibn-sabih.yaml
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-person-19-translate, source: "al-Zirikli, al-A'lam (OpenITI text)" }
+status: { review: published }
 ---
-## Présentation
-Al-Rabi' ibn Sabih, un juriste, client des Banu Sa'd, qui a raconté d'al-Hasan al-Basri. {cite:futuh-buldan-maarif-1407}
+## Aperçu
+Al-Rabi' ibn Sabih, juriste, client des Banu Sa'd, qui transmit de al-Hasan al-Basri. {cite:futuh-buldan-maarif-1407}
 
-## Garnison et raids
-Al-Baladhuri dit qu'il a recueilli de l'argent auprès des habitants de Bassora et fortifié Abadan avec elle, et il y a garnison. Puis il est sorti comme un raider en Inde par la mer et est mort, et a été enterré sur une île d'al-Jara'ir en 160 de l’hégire. {cite:futuh-buldan-maarif-1407}
+## Garnison et expéditions
+Al-Baladhuri dit qu'il collecta de l'argent auprès des habitants de Bassora, et qu'avec cet argent il fortifia Abadan et y tint garnison. Il partit ensuite en expédition vers l'Inde par la mer, y mourut, et fut enterré sur une île d'al-Jara'ir en 160 AH. {cite:futuh-buldan-maarif-1407}
 
-La date grégorienne enregistrée (777 de notre ère) est une conversion qui a besoin de documentation, tout comme le reste de sa vie.
+## Chez al-Zirikli
+Al-Zirikli, qui donne sa mort en 160 AH (777 apr. J.-C.), le nomme al-Rabi' ibn Sabih al-Sa'di al-Basri, Abu Bakr, le premier à avoir composé des livres à Bassora, dévot et scrupuleux, mais faible dans la transmission du hadith. {cite:al-aalam vol. 3 p. 15} Il partit en expédition vers le Sind, mourut en mer et fut enterré sur l'une des îles ; al-Baladhuri, cité plus haut, parle d'une expédition vers l'Inde. {cite:al-aalam vol. 3 p. 15}

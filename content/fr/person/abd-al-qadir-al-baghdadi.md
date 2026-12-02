@@ -2,19 +2,15 @@
 id: person/abd-al-qadir-al-baghdadi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-al-qadir-al-baghdadi.md
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-person-19-translate, source: "al-Zirikli, al-A'lam (OpenITI text)" }
+status: { review: published }
 ---
-
-## Vue d'ensemble
-Abd al-Qadir ibn Umar ibn Bayazid ibn al-Hajj Ahmad al-Baghdadi, né à Bagdad en 1030 H (1621 ap. J.-C.) et mort en 1093 H (1682 ap. J.-C.). {cite:mawsuat-a3lam-ulama-adaba}
+## Aperçu
+Abd al-Qadir ibn Umar ibn Bayazid ibn al-Hajj Ahmad al-Baghdadi, né à Bagdad en 1030 AH (1621 apr. J.-C.) et mort en 1093 AH (1682 apr. J.-C.). {cite:mawsuat-a3lam-ulama-adaba}
 
 ## Littérature et langue
-Dès sa jeunesse, il eut la passion de la littérature et de la connaissance et de la maîtrise de la langue arabe, et il écrivit la « Khizanat al-adab ». {cite:mawsuat-a3lam-ulama-adaba}
+Dès sa jeunesse, il eut la passion de la littérature, de la connaissance de la langue arabe et de sa maîtrise, et il écrivit « Khizanat al-adab ». {cite:mawsuat-a3lam-ulama-adaba}
 
-## Notes pour la recherche
-- Les données ne vont pas plus loin ; une source supplémentaire est nécessaire.
+## Chez al-Zirikli
+Al-Zirikli, qui donne 1030-1093 AH (1620-1682 apr. J.-C.), le nomme Abd al-Qadir ibn Umar al-Baghdadi, grand savant en littérature, histoire et récits. {cite:al-aalam vol. 4 p. 41} Il naquit et fut formé à Bagdad ; passionné de voyages, il se rendit à Damas, en Égypte et à Edirne, rassembla une belle bibliothèque, et mourut au Caire. {cite:al-aalam vol. 4 p. 41}

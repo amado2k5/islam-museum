@@ -9,13 +9,13 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي طالب الزينبي، عالم القرن الثاني عشر، توفي سنة ١١١٨م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu Talib al-Zaynabi, the twelfth-century scholar, d. 1118; the biographical entry is not yet checked on the page."
-  es: "Ficha preliminar de Abu Talib al-Zaynabi, erudito del siglo XII, fallecido en 1118; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche provisoire d'Abu Talib al-Zaynabi, érudit du XIIe siècle, mort en 1118; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "بارہویں صدی کے عالم ابو طالب الزینبی کے لیے ڈرافٹ کارڈ، ڈی۔ 1118; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "12. yüzyılda yaşamış ve 1118 yılında vefat etmiş olan âlim Ebu Talib el-Zeynabi'nin ön profili; biyografik sözlüklerde adı geçmektedir ve biyografisi bu sayfada henüz incelenmemiştir."
-  id: "Profil pendahuluan Abu Talib al-Zainabi, seorang cendekiawan abad ke-12 yang meninggal pada tahun 1118 M; ia disebutkan dalam kamus biografi dan biografinya belum diulas di halaman ini."
+  ar: "الحسين بن محمد بن علي بن الحسن، أبو طالب الزينبي، نقيب النقباء ببغداد ويلقب بنور الهدى، كان عالما بفقه الحنفية انتهت إليه الرياسة فيه، وولي نقابة الطالبيين والعباسيين شهورا ثم نزل عنها إلى أخيه طراد، وتوفي ببغداد سنة 512 هـ بحسب الزركلي. {cite:al-aalam vol. 2 p. 255}"
+  en: "Al-Husayn ibn Muhammad ibn Ali ibn al-Hasan, Abu Talib al-Zaynabi, naqib al-nuqaba' of Baghdad, called Nur al-Huda; a scholar of Hanafi jurisprudence to whom its leadership passed, he held the naqaba of the Talibis and Abbasids for some months before giving it up to his brother Tirad, and died in Baghdad in 512 AH according to al-Zirikli. {cite:al-aalam vol. 2 p. 255}"
+  es: "Al-Husayn ibn Muhammad ibn Ali ibn al-Hasan, Abu Talib al-Zaynabi, naqib al-nuqaba' de Bagdad, con el título de Nur al-Huda, erudito del derecho hanafí; ocupó durante unos meses la naqaba de los talíbíes y los abasíes, la cedió a su hermano Tirad y murió en Bagdad en 512 AH según az-Zirikli. {cite:al-aalam vol. 2 p. 255}"
+  fr: "Al-Husayn ibn Muhammad ibn Ali ibn al-Hasan, Abu Talib al-Zaynabi, naqib al-nuqaba' de Bagdad, surnommé Nur al-Huda, savant du droit hanafite; il détint quelques mois la naqaba des Talibides et des Abbassides, la céda à son frère Tirad et mourut à Bagdad en 512 de l'hégire selon az-Zirikli. {cite:al-aalam vol. 2 p. 255}"
+  ur: "ابو طالب الزینبی، بغداد کے نقیب النقباء اور حنفی فقہ کے عالم، جن کا لقب نور الہدیٰ تھا؛ انہوں نے چند مہینے طالبیوں اور عباسیوں کی نقابت سنبھالی، پھر اپنے بھائی طراد کو دے دی، اور زرکلی کے مطابق سنہ 512 ہجری میں بغداد میں فوت ہوئے۔ {cite:al-aalam vol. 2 p. 255}"
+  tr: "Ebu Talib ez-Zeynebî; Bağdat'ın nakîbü'n-nukabâsı ve «Nûru'l-Hüdâ» lakabıyla anılan, Hanefi fıkhında âlim bir kişi. Birkaç ay Talibîler ve Abbâsîlerin naibliğini yürüttü, sonra kardeşi Tirad'a bıraktı ve Zirikli'ye göre 512 hicri yılında Bağdat'ta vefat etti. {cite:al-aalam vol. 2 p. 255}"
+  id: "al-Husain bin Muhammad bin Ali bin al-Hasan, Abu Thalib al-Zaynabi, naqib para naqib di Baghdad yang bergelar Nur al-Huda, seorang ahli fikih Hanafi; memegang naqabah Thalibiyin dan Abbasiyah beberapa bulan, lalu menyerahkannya kepada saudaranya Tirad, dan wafat di Baghdad pada tahun 512 H menurut az-Zirikli. {cite:al-aalam vol. 2 p. 255}"
 wings: [people]
 regions: [levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
@@ -31,7 +31,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0067
 status:
-  review: draft
+  review: published
   completeness: 1
 relations:
   - { type: died_in, target: place/baghdad, note: "Wikidata Q1530 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }

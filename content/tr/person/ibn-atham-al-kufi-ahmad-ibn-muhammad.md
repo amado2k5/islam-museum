@@ -2,10 +2,14 @@
 id: person/ibn-atham-al-kufi-ahmad-ibn-muhammad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-atham-al-kufi-ahmad-ibn-muhammad.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-person-19-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
 ## Özet
-Ahmad ibn Muhammed el-Kufi, İbn A'tham olarak bilinir, tarihçi ve 'Al-Futuh' kitabının yazarıdır. {cite:mawsuat-a3lam-ulama-adaba}
+Ahmed b. Muhammed el-Kûfî, İbnü A'serm adıyla bilinen tarihçi; «el-Fütûh» kitabının yazarı. {cite:mawsuat-a3lam-ulama-adaba}
 
-Kitabında, Peygamber ve Banu Sa'idah'ın Sekifah'ının ölümünden itibaren İslam tarihinin anlatımlarını düzenlemiş ve onların adamlarından bahsetmiştir. Ölümü bir rivayet olarak 314 Hicri (926 M.S.) olarak tarihlenmektedir. {cite:mawsuat-a3lam-ulama-adaba}
+Kitabında İslam tarihinin olaylarını Peygamber'in vefatı ve Benî Sâide Sakîfesi'nden başlatarak sıraladı ve bu olaylarda yer alan kişilere de değindi. Vefatı rivayete dayanarak 314 H. (926 M.) olarak tarihlendirilir. {cite:mawsuat-a3lam-ulama-adaba}
+
+## Ez-Ziriklî'de
+Ez-Ziriklî (vefatı yaklaşık 314 H., yaklaşık 926 M.) onun adını Ahmed b. Muhammed b. Ali b. A'serm el-Kûfî, Ebû Muhammed olarak verir; Kûfeli bir tarihçi olduğunu belirtir. {cite:al-aalam vol. 1 p. 206} Eserleri arasında Abbasî halifesi Harun er-Reşîd'in dönemine kadar uzanan «el-Fütûh» vardır; {cite:al-aalam vol. 1 p. 206} bir de Me'mûn'un dönemiden Muktedir'in dönemine kadar olan «et-Târîh» vardır; Ez-Ziriklî, Yâkût'un ikisini de gördüğünü söylediğini aktarır. {cite:al-aalam vol. 1 p. 206} «el-Fütûh»'un bir bölümünün Farsçaya «Fütûh-ı A'serm» adıyla çevrildiğini ve orada basıldığını, bu Farsça nüshanın da Urduca'ya çevrildiğini ekler. {cite:al-aalam vol. 1 p. 206}

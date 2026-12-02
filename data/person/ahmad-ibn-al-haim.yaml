@@ -10,17 +10,17 @@ roles: [scholar]
 gender: male
 themes: [astronomy-and-timekeeping]
 summary:
-  ar: "بطاقة أولية لأحمد بن محمد ابن الهائم، فقيه ورياضي مصري القرن الخامس عشر، توفي سنة ١٤١٢م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ahmad ibn Muhammad ibn al-Ha'im, the fifteenth-century Egyptian jurist and mathematician, d. 1412; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Ahmad ibn Muhammad ibn al-Ha'im, jurista y matemático egipcio del siglo XV, fallecido en 1412; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de candidature pour Ahmad ibn Muhammad ibn al-Ha'im, juriste et mathématicien égyptien du XVe siècle, mort en 1412; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "پندرہویں صدی کے مصری فقیہ اور ریاضی دان احمد بن محمد ابن الہیثم کے لیے ڈرافٹ کارڈ۔ 1412; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "15. yüzyılda yaşamış, 1412 yılında vefat etmiş Mısırlı hukukçu ve matematikçi Ahmed ibn Muhammed ibn el-Ha'im'in ön profili; biyografik sözlüklerde adı geçmektedir, ancak biyografisi bu sayfada henüz incelenmemiştir."
-  id: "Profil pendahuluan Ahmad ibn Muhammad ibn al-Ha'im, seorang ahli hukum dan matematikawan Mesir abad ke-15, yang meninggal pada tahun 1412 M; ia disebutkan dalam kamus biografi, tetapi biografinya belum diulas di halaman ini."
+  ar: "شهاب الدين أحمد بن محمد بن عماد بن علي المصري ثم المقدسي الشافعي الفرضي الحاسب، المعروف بابن الهائم؛ ولد سنة 753 هـ وعني بالفرائض والحساب حتى فاق الأقران وصنف فيهما، ودرس بالقدس وسمع منه ابن حجر، وتوفي في بيت المقدس سنة 815 هـ. {cite:shadharat-dhahab vol. 9 p. 163}"
+  en: "Shihab al-Din Ahmad ibn Muhammad ibn Imad ibn Ali al-Misri then al-Maqdisi, the Shafi'i specialist in inheritance shares and reckoning, known as Ibn al-Ha'im; born in 753 AH, he devoted himself to those two sciences and wrote on them, taught in Jerusalem, was heard by Ibn Hajar, and died in Jerusalem in 815 AH. {cite:shadharat-dhahab vol. 9 p. 163}"
+  es: "Shihab al-Din Ahmad ibn Muhammad ibn Imad ibn Ali al-Misri, luego al-Maqdisi, shafiíta especialista en repartos hereditarios y cálculo, conocido como Ibn al-Ha'im; nacido en 753 AH, enseñó en Jerusalén, fue oído por Ibn Hayar y murió en Jerusalén en 815 AH. {cite:shadharat-dhahab vol. 9 p. 163}"
+  fr: "Shihab al-Din Ahmad ibn Muhammad ibn Imad ibn Ali al-Misri puis al-Maqdisi, chaféite spécialiste des parts successorales et du calcul, dit Ibn al-Ha'im; né en 753 de l'hégire, il enseigna à Jérusalem et y mourut en 815 de l'hégire. {cite:shadharat-dhahab vol. 9 p. 163}"
+  ur: "شہاب الدین احمد بن محمد بن عماد المصری ثم المقدسی، ابن الہائم کے نام سے معروف فرائض اور حساب کے ماہر شافعی فقیہ؛ 753 ہجری میں پیدا ہوئے، فرائض اور حساب میں مفید کتابیں لکھیں، بیت المقدس میں تدریس کی، ابن حجر نے ان سے سماع کیا، اور 815 ہجری میں بیت المقدس میں وفات پائی۔ {cite:shadharat-dhahab vol. 9 p. 163}"
+  tr: "Şihâbüddîn Ahmed bin Muhammed bin İmâd el-Mısrî, sonra el-Makdisî; İbnü'l-Hâim olarak bilinen, miras hukuku ve hesap alanında uzmanlaşmış Şâfiî bir âlim. 753 yılında doğdu, bu iki alanda eserler yazdı, Kudüs'te ders verdi, İbn Hacer ondan dinledi ve 815 yılında Kudüs'te vefat etti. {cite:shadharat-dhahab vol. 9 p. 163}"
+  id: "Shihab al-Din Ahmad bin Muhammad bin Imad bin Ali al-Misri, kemudian al-Maqdisi, seorang Syafi'i pakar faraid dan hisab yang dikenal sebagai Ibn al-Ha'im; lahir pada tahun 753 H, menulis karya tentang kedua ilmu itu, mengajar di Yerusalem, pernah didengar oleh Ibn Hajar, dan wafat di Yerusalem pada tahun 815 H. {cite:shadharat-dhahab vol. 9 p. 163}"
 wings: [people]
 regions: [egypt-nile]
 periods: [period/mongol-post-mongol]
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/shadharat-dhahab]
 external_ids:
   wikidata: Q56250455
   viaf: "56587788"
@@ -31,7 +31,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0055
 status:
-  review: draft
+  review: published
   completeness: 1
 born: { edtf: "1352", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Sakhawi (al-Daw' al-Lami'); al-Zirikli Confirmed on 13 November 2026 against Wikidata Q56250455 (P569, a statement with a reference), item revision 2567993351.", sources: [source/wikidata] }
 died: { edtf: "1412", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Sakhawi (al-Daw' al-Lami'); al-Zirikli Confirmed on 13 November 2026 against Wikidata Q56250455 (P570, a statement with a reference), item revision 2567993351.", sources: [source/wikidata] }

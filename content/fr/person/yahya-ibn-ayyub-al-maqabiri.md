@@ -2,8 +2,14 @@
 id: person/yahya-ibn-ayyub-al-maqabiri
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/yahya-ibn-ayyub-al-maqabiri.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "Ibn al-Imad, Shadharat al-Dhahab (text on the drive)" }
+status: { review: published }
 ---
 ## Vue d'ensemble
-Yahya ibn Ayyub, l'imam, érudit, exemplaire et hafiz Abu Zakariya al-Baghdadi al-Maqabiri l'ascète ; il raconta Sharik le qadi, Isma'il ibn Ja'far, 'Abbad ibn 'Abbad, 'Abdallah ibn Wahb, Hushaym ibn Bashir, Khallaf ibn Khalifa et leurs pairs, tandis que Muslim, Abu Dawud, Abu Zur'a, Ibn Abi'l-Dunya, Abu Ya'la al-Mawsili, Abu'l-Qasim al-Baghawi et bien d'autres ont raconté de lui. Ahmad ibn Hanbal le qualifia d'« homme juste, calme et digne ». Il mourut le dimanche 12 Rabi' I, 234 H. {cite:siyar-alam-nubala-ideas-house p.4154}
+
+Yahya ibn Ayyub, l'imam, savant, modèle et hafiz Abu Zakariya al-Baghdadi al-Maqabiri, ascète ; il rapporta de Sharik le qadi, Isma'il ibn Ja'far, Abbad ibn Abbad, Abd Allah ibn Wahb, Hushaym ibn Bashir, Khallaf ibn Khalifa et leurs contemporains, tandis que Muslim, Abu Dawud, Abu Zur'a, Ibn Abi al-Dunya, Abu Ya'la al-Mawsili, Abu al-Qasim al-Baghawi et bien d'autres rapportèrent de lui. Ahmad ibn Hanbal dit de lui : « C'est un homme pieux, au calme et à la dignité. » Il mourut un dimanche, douze nuits après le début de Rabi' al-Awwal 234 AH. {cite:siyar-alam-nubala-ideas-house p.4154}
+
+## Chez Ibn al-Imad
+
+Ibn al-Imad range parmi les décès de 233 AH Yahya ibn Ayyub al-Maqabiri, Abu Zakariyya al-Baghdadi, le dévot, l'un des imams du hadith et de la sunna ; il rapporta d'Isma'il ibn Ja'far et de sa génération, et mourut en Rabi' al-Awwal à l'âge de soixante-seize ans. {cite:shadharat-dhahab vol. 3 p. 155}

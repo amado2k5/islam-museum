@@ -2,8 +2,14 @@
 id: person/al-mursi-lawraqi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-mursi-lawraqi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "al-Zirikli, al-A'lam (OpenITI text)" }
+status: { review: published }
 ---
 ## Visión general
-Al-Mursi al-Lawraqi, shaykh de los lectores en Siria; leyó las lecturas de tres compañeros de Ibn Hudhayl, luego las de Abu'l-Jud, luego las de al-Kindi, y escuchó en Bagdad a Ibn al-Akhdar; versado en kalam, los principios y el árabe, enseñó iqra', trabajó, escribió libros, enseñó como adjunto en la 'Aziziyya y fue mashyakha de iqra' y gramática en la 'Adiliyya; murió el 7 de Rajab después de haber comentado la Shatibiyya. {cite:shadharat-dhahab p. 532}
+
+Al-Mursi al-Lawraqi, šayj de los lectores del Corán en Siria; leyó las lecturas con tres compañeros de Ibn Hudhayl, luego con Abu'l-Ŷud, luego con al-Kindi, y oyó en Bagdad a Ibn al-Ajdar; versado en kalam, en los fundamentos y en árabe, enseñó la recitación, trabajó, escribió libros y enseñó por delegación en la Aziziyya; ocupó la jefatura de la enseñanza de la recitación y de la gramática en la Adiliyya; murió el 7 de rayab, tras haber comentado la Shatibiyya. {cite:shadharat-dhahab p. 532}
+
+## En al-Zirikli
+
+Al-Zirikli (575-661 AH, 1180-1263 EC) lo recoge con el nombre de al-Qasim ibn Ahmad ibn al-Muwaffaq al-Andalusi al-Mursi, estudioso del árabe de al-Andalus, cuya nisba remite a Lorca, en la provincia de Murcia; viajó a Irak y Siria y murió en Damasco. {cite:al-aalam vol. 5 p. 172} Entre sus libros figuran un Šarh al-Mufassal en cuatro volúmenes, un Šarh al-Shatibiyya, al-Mabahith al-Kamiliyya fi Šarh al-Ŷuzuliyya (gramática, dos volúmenes) y una qasida que describe su viaje desde al-Andalus hacia el Oriente. {cite:al-aalam vol. 5 p. 172}

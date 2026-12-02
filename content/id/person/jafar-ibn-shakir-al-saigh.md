@@ -2,8 +2,14 @@
 id: person/jafar-ibn-shakir-al-saigh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/jafar-ibn-shakir-al-saigh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "ابن العماد، شذرات الذهب، نص على القرص" }
+status: { review: published }
 ---
 ## Ringkasan
-Abu Muhammad al-Saigh Ja'far ibn Shakir; ia mendengar dari Affan, Qabisa, Abu Nu'aym, dan lainnya. Ibn Sa'id, Ibn Mukhlad, Abu al-Husayn ibn al-Munadi, al-Najad, dan Abu Bakr al-Shafi'i menceritakan darinya. Ia adalah orang yang taat, pertapa, dapat dipercaya, tepat, dan disiplin, dan banyak orang mendapat manfaat darinya karena kepercayaannya dan kebenarannya. Ia berusia sembilan puluh tahun, tidak sedikit terkenal; ia meninggal di Dhu al-Hijjah dan dimakamkan di pemakaman Bab al-Tawbah di Baghdad. {cite:muntazam-ibn-al-jawzi p. 180}
+
+Abu Muhammad as-Sha'igh Ja'far bin Syakir; ia mendengar dari 'Affan, Qubaishah, Abu Nu'aim, dan lainnya. Darinya meriwayatkan Ibnu Sha'id, Ibnu Makhlad, Abu al-Husain bin al-Munadi, an-Najjad, dan Abu Bakr asy-Syafi'i. Ia seorang ahli ibadah dan zuhud, tsiqah, sadûq, teliti, dan kuat hafalannya; banyak orang mengambil manfaat darinya, dan kebanyakan orang meriwayatkan darinya karena keteguhan dan kesalehannya. Ia mencapai usia sembilan puluh tahun kurang beberapa bulan; wafat pada bulan Dzulhijjah dan dimakamkan di pemakaman Bab at-Taubah di Baghdad. {cite:muntazam-ibn-al-jawzi p. 180}
+
+## Menurut Ibnu al-Imad
+
+Ibnu al-Imad mencantumkannya di antara wafat tahun 279 H: Ja'far bin Muhammad bin Syakir ash-Shaigh di Baghdad, berusia sembilan puluh tahun; ia meriwayatkan dari Abu Nu'aim dan generasinya, seorang zahid, ahli ibadah, dan tsiqah yang memberi manfaat kepada orang dan mengajarkan hadis. {cite:shadharat-dhahab vol. 3 p. 327}

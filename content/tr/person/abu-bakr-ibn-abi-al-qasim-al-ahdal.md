@@ -2,10 +2,14 @@
 id: person/abu-bakr-ibn-abi-al-qasim-al-ahdal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-bakr-ibn-abi-al-qasim-al-ahdal.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-person-19-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
 ## Özet
-Ebu Bekir ibn Ebi el-Kasım bin Ahmed ibn Muhammed el-Hüseyni, el-Ahdal el-Tihami, bir Sufi. 983 Hicri doğumlu ve 1035 Hicri'de ölmüştür. Hadis, tarih ve biyografi üzerine kitaplar yazmıştır. {cite:mawsuat-a3lam-ulama-adaba}
+Ebû Bekir b. Ebi'l-Kāsım b. Ahmed b. Muhammed el-Hüseynî el-Ehdel et-Tihâmî, sûfî. 983 H.'de doğdu, 1035 H.'de vefat etti ve hadis, tarih ve terâcim üzerine kitaplar yazdı. {cite:mawsuat-a3lam-ulama-adaba}
 
-Doğum ve ölüm tarihleri, kitaplarının isimleri ve eyaletin tanımı için ek bir kaynağa ihtiyacı var.
+Doğum ve ölüm tarihleri, kitaplarının adları ve kendisinin veli olarak nitelendirilmesi için ek bir kaynağa ihtiyaç vardır.
+
+## Ez-Ziriklî'de
+Ez-Ziriklî (984-1035 H., 1576-1626 M.) onun adını Ebû Bekir b. Ebi'l-Kāsım b. Ahmed b. Muhammed el-Ehdel el-Hüseynî el-Yemenî et-Tihâmî olarak verir; Yemen'in Tihâme bölgesinden bir fâzıldır ve el-Mahatt köyünde vefat etti. {cite:al-aalam vol. 2 p. 68} Ona göre doğum yılı 984 H.'dir; yukarıdaki özette ise 983 H. yazılıdır. {cite:al-aalam vol. 2 p. 68} Eserleri arasında Ehdeliler hakkında «Nefhatü'l-mendel bi-zikri Benî'l-Ehdel», «Istılâhâtü's-sûfiyye» ve fıkıhta «Nazmü't-tahrîr» vardır. {cite:al-aalam vol. 2 p. 68} Ayrıca «el-Ahsâbü'l-aliyye fi'l-ensâbi'l-Ehdeliyye» vardır. {cite:al-aalam vol. 2 p. 68}

@@ -2,12 +2,18 @@
 id: person/adi-ibn-adi-al-kindi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/adi-ibn-adi-al-kindi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "ابن العماد، شذرات الذهب، نص على القرص" }
+status: { review: published }
 ---
 ## Özet
-Uday ibn Uday ibn Umeyre ibn Umayrah al-Kindi, el-Baladhuri tarafından Ermenistan'ın fetihlerinde anılır. Süleyman bin Abdülmelik onu Ermenistan valisi olarak atadı; ardından Bilqan'daki Uday Nehri'nin sahibi Ömer bin Abdülaziz tarafından atandı. {cite:futuh-buldan-maarif-1407 p.289}
 
-Babası Adi ibn Umairah, Ali ibn Ebi Talib'den ayrılarak Rakka'ya yerleşenler arasındaydı, el-Baladhuri'ye göre. {cite:futuh-buldan-maarif-1407 p.289}
+Adiyy b. Adiyy b. Umeyre el-Kindi; el-Belazürî onu «Fütûhu Ermeniye»de anar. Süleyman b. Abdülmelik onu Ermenistan'a vali atadı, ardından Ömer b. Abdülaziz de aynı göreve yeniden getirdi; Beylakan'daki «Adiyy Nehri»nin sahibiydi. {cite:futuh-buldan-maarif-1407 p.289}
 
-Müzedeki adı, El-Cerrah'ın Adi [[event/jarrah-governorship-armenia|Nehri'nin eski valisi ve]] sahibi olarak Ermenistan üzerindeki valiliği olayıyla ilişkilendirilir.
+Belâzürî'ye göre babası Adiyy b. Umeyre, Ali b. Ebi Talib'den ayrılarak Rakka'ya yerleşenlerden biriydi. {cite:futuh-buldan-maarif-1407 p.289}
+
+Adı müzede, önceki vali ve Adiyy Nehri'nin sahibi olarak, [[event/jarrah-governorship-armenia|el-Cerrah'ın Ermenistan valiliği]] olayına bağlanır.
+
+## İbnu'l-İmad'ın yanında
+
+İbnu'l-İmad, 120 H. yılının vefatları arasında "el-Cezire'nin efendisi" olarak nitelenen emir Adiyy b. Adiyy b. Umeyre el-Kindi'nin vefatını kaydeder; büyük itibarlı bir fakih ve zahiddi, babası da sahabi sıfatını taşıyordu. {cite:shadharat-dhahab vol. 2 p. 90}

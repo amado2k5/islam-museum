@@ -2,12 +2,18 @@
 id: person/adi-ibn-adi-al-kindi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/adi-ibn-adi-al-kindi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "Claude Code translator subagent", model: claude-haiku-5-5, run: claude-person-18-translate, source: "Ibn al-Imad, Shadharat al-Dhahab (text on the drive)" }
+status: { review: published }
 ---
-## Visión general
-Adi ibn Adi ibn Umayra al-Kindi, a quien al-Baladhuri menciona en "Futuh Armenia". Sulayman ibn Abd al-Malik lo designó gobernador de Armenia, y posteriormente Umar ibn Abd al-Aziz lo designó nuevamente. Es el propietario del río Adi en al-Baylaqan. {cite:futuh-buldan-maarif-1407 p.289}
+## Resumen
 
-Según al-Baladhuri, su padre, Adi ibn Umayra, fue uno de los que se establecieron en al-Raqqa y rompieron con Ali ibn Abi Talib. {cite:futuh-buldan-maarif-1407 p.289}
+Adi ibn Adi ibn Umayra al-Kindi, a quien al-Baladhuri menciona en «Futuh Armenia». Sulayman ibn Abd al-Malik lo designó para Armenia, y Umar ibn Abd al-Aziz volvió a designarlo. Era el propietario del río Adi en al-Baylaqan. {cite:futuh-buldan-maarif-1407 p.289}
 
-En los registros del museo, su nombre está vinculado al acontecimiento del [[event/jarrah-governorship-armenia|gobierno de al-Jarrah sobre Armenia]], como anterior gobernador y propietario del río Adi.
+Según al-Baladhuri, su padre Adi ibn Umayra fue de los que se establecieron en al-Raqqa apartándose de Ali ibn Abi Talib. {cite:futuh-buldan-maarif-1407 p.289}
+
+En los registros del museo, su nombre se vincula con [[event/jarrah-governorship-armenia|el gobierno de al-Yarrah sobre Armenia]], como gobernador anterior y propietario del río Adi.
+
+## Según Ibn al-Imad
+
+Ibn al-Imad recoge entre las muertes del año 120 AH la del emir Adi ibn Adi ibn Umayra al-Kindi, «señor de los habitantes de al-Yazira»; era un jurista y asceta de gran prestigio, y su padre tenía la condición de compañero del Profeta. {cite:shadharat-dhahab vol. 2 p. 90}

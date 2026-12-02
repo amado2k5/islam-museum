@@ -17,9 +17,9 @@ died: { edtf: "0733~", hijri: "0115", calendar: julian, precision: year, status:
 wings: [people]
 periods: [period/umayyad]
 regions: [arabia, persia-central-asia]
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam]
 provenance: { layer: own-research, source: "الموسوعة الفقهية الكويتية، ملحق تراجم الفقهاء، ج11 ص5154", generated_by: "Claude Code", model: "claude-haiku-5-5", run: "mawsua-w03-41" }
-status: { review: draft, completeness: 1, generated_by: "Claude Code (claude-haiku-5-5); appendix p.5154; the date line is garbled in the OCR and needs the page image" }
+status: { review: published, completeness: 1, generated_by: "Claude Code (claude-haiku-5-5); appendix p.5154; the date line is garbled in the OCR and needs the page image" }
 occupations:
   - job: job/faqih
     kind: secondary

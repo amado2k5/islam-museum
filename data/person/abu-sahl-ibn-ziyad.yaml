@@ -9,17 +9,17 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبو سهل بن زياد؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu Sahl ibn Ziyad; the entry is not yet checked on the page."
-  es: "Ficha de borrador para Abu Sahl ibn Ziyad; la entrada aún no ha sido revisada en la página."
-  fr: "Fiche de recrutement d'Abu Sahl ibn Ziyad; l'entrée n'est pas encore cochée sur la page."
-  ur: "ابو سہل ابن زیاد کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "Ebu Sahl bin Ziyad'a ait ön tanıtım kartı; sayfadaki biyografisi henüz incelenmemiştir."
-  id: "Kartu pendahuluan untuk Abu Sahl bin Ziyad; biografinya di halaman tersebut belum ditinjau."
+  ar: "أبو سهل القطان، أحمد بن محمد بن عبد الله بن زياد البغدادي، المحدث الأخباري الأديب مسند وقته، روى عن العطاردي ومحمد بن عبيد الله المنادي وخلق، وكان يديم التهجد والتلاوة والتعبد، وقال البرقاني: كرهوه لمزاح فيه وهو صدوق؛ توفي في شعبان سنة 350 هـ وله إحدى وتسعون سنة. {cite:shadharat-dhahab vol. 4 p. 261}"
+  en: "Abu Sahl al-Qattan, Ahmad ibn Muhammad ibn Abd Allah ibn Ziyad al-Baghdadi, hadith transmitter, chronicler and man of letters, the leading musnid of his time; he transmitted from al-Utaridi and al-Munadi among many, kept up night prayer and worship, was called truthful by al-Barqani although people disliked his jesting, and died in Sha'ban 350 AH aged ninety-one. {cite:shadharat-dhahab vol. 4 p. 261}"
+  es: "Abu Sahl al-Qattan, Ahmad ibn Muhammad ibn Abd Allah ibn Ziyad al-Baghdadi, transmisor de hadices y hombre de letras, musnid de su tiempo; transmitió de al-Utaridi y al-Munadi, al-Barqani lo tuvo por veraz pese a que se le reprochaban sus bromas, y murió en Sha'ban de 350 AH a los noventa y un años. {cite:shadharat-dhahab vol. 4 p. 261}"
+  fr: "Abu Sahl al-Qattan, Ahmad ibn Muhammad ibn Abd Allah ibn Ziyad al-Baghdadi, transmetteur de hadiths et homme de lettres, musnid de son temps; il transmit d'al-Utaridi et d'al-Munadi, fut jugé véridique par al-Barqani malgré le goût de la plaisanterie qu'on lui reprochait, et mourut en Sha'ban 350 de l'hégire à quatre-vingt-onze ans. {cite:shadharat-dhahab vol. 4 p. 261}"
+  ur: "ابو سہل القطان، احمد بن محمد بن عبد اللہ بن زیاد البغدادی، محدث، اخباری اور ادیب، اپنے وقت کے مسند؛ العطاردی اور محمد بن عبید اللہ المنادی وغیرہ سے روایت کی، برقانی کے قول کے مطابق ان کے مزاح کی وجہ سے ناپسند کیا جاتا تھا مگر وہ صدوق تھے، اور سنہ 350 ہجری میں شعبان میں اکیانوے سال کی عمر میں فوت ہوئے۔ {cite:shadharat-dhahab vol. 4 p. 261}"
+  tr: "Ebu Sehl el-Kattân, Ahmed bin Muhammed bin Abdullah bin Ziyad el-Bağdâdî; muhaddis, haberci ve edip, zamanının müsnidi. El-Utâridî ve el-Münâdî'den rivayet etti; el-Bercânî, şakası yüzünden sevilmediğini ama doğru sözlü olduğunu söyledi; 350 hicri yılında Şaban ayında doksan bir yaşında vefat etti. {cite:shadharat-dhahab vol. 4 p. 261}"
+  id: "Abu Sahl al-Qattan, Ahmad bin Muhammad bin Abdullah bin Ziyad al-Baghdadi, ahli hadis, sejarawan dan sastrawan, musnid pada masanya; meriwayatkan dari al-Utaridi dan al-Munadi, dan wafat pada bulan Sya'ban tahun 350 H dalam usia sembilan puluh satu tahun. {cite:shadharat-dhahab vol. 4 p. 261}"
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-early]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/shadharat-dhahab]
 external_ids:
   wikidata: Q106611784
 provenance:
@@ -29,7 +29,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1
 died: { edtf: "961", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Agrees with Wikidata Q106611784 (P570, a statement without a reference), item revision 2171457959, read on 13 November 2026.", sources: [source/wikidata] }
 relations:

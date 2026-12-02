@@ -2,9 +2,12 @@
 id: person/ibn-al-jazzar-ahmad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-al-jazzar-ahmad.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-person-19-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
-
 ## Özet
-Kairouanlı bir hekim olan Abu Ja'far Ahmed ibn İbrahim ibn Abi Khalid Ahmed ibn al-Jazzar al-Qayrawani. Ansiklopedi onu zamanının önde gelen hekimlerinden biri olarak kabul eder ve tıp ile ilaçları üzerine yazarlar kaleme almıştır. 285 Hicri (898 M.S.) yılında doğmuş ve 369 Hicri (980 M.S.) yılında ölmüştür. {cite:mawsuat-a3lam-ulama-adaba}
+Ebû Ca'fer Ahmed b. İbrâhîm b. Ebî Hâlid Ahmed b. el-Cezzâr el-Kayrevânî, Kayravan'lı bir hekim. Ansiklopedi onu zamanının büyük hekimleri arasında sayar ve tıp ile ilaçları üzerine eserler yazdığını belirtir. 285 H. (898 M.) yılında doğdu, 369 H. (980 M.) yılında vefat etti. {cite:mawsuat-a3lam-ulama-adaba}
+
+## Ez-Ziriklî'de
+Ez-Ziriklî (vefatı 369 H., 980 M.) onun adını Ahmed b. İbrâhîm b. Ebî Hâlid, Ebû Ca'fer el-Kayrevânî olarak verir; Kayravan'lı bir hekim ve tarihçi olduğunu belirtir. {cite:al-aalam vol. 1 p. 85} Eserleri arasında tıp alanında iki ciltlik Zâdü'l-müsâfir ve kûtü'l-hâdır vardır; bu eser Latince, Yunanca ve İtalyanca'ya çevrilmiştir ve bu çevirilerin en eski yazmaları Vatikan'dadır. {cite:al-aalam vol. 1 p. 85} Afrika'da Fatımî hükümdarlarından biri için yazdığı, basit ilaçlar üzerine el-İ'timâd. {cite:al-aalam vol. 1 p. 85} Bileşik ilaçlar üzerine el-Bugye; büyük bir eser et-Ta'rîf bi-sahîhi't-târîh; kan aldırmaya karşı bir risale ve nefis üzerine bir risalesi de vardır. {cite:al-aalam vol. 1 p. 85}
