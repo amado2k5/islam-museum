@@ -1,0 +1,40 @@
+id: source/sis-egypt-state-info
+class: source
+kind: reference_data
+type: web
+label:
+  ar: جهاز الاتصال الحكومي ⁦(مصر)⁩
+  en: State Information Service (Egypt)
+  ur: ریاستی معلوماتی سروس ⁦(مصر)⁩
+  fr: Service d'information de l'État ⁦(Égypte)⁩
+  es: Servicio de Información del Estado ⁦(Egipto)⁩
+  tr: Devlet Bilgi Servisi ⁦(Mısır)⁩
+  id: Layanan Informasi Negara ⁦(Mesir)⁩
+summary:
+  ar: البوابة الإعلامية الرسمية للدولة المصرية؛ صفحة «مسجد السيد البدوي» تقدّم تاريخ المسجد من القرن الثالث عشر وتحول الزاوية إلى جامع.
+  en: Egypt's official state information portal; its Ahmad Al-Badawi Mosque page gives the mosque's 13th-century origin around the zawiya of Abd al-Mutaal.
+  ur: مصر کا سرکاری معلوماتی پورٹل؛ احمد البدوی مسجد صفحہ اس کی 13ویں صدی کی اصل، عبد المتعال کی زاویا سے universally چلنے والے مسجد تک کی کہانی دیتا ہے۔
+  fr: Portail officiel d'information de l'État égyptien ; sa page sur la mosquée Ahmad al-Badawi donne l'origine XIIIe siècle de la mosquée autour du zawiya d'Abd al-Mutaal.
+  es: Portal oficial de información del Estado egipcio; su página de la mezquita Ahmad al-Badawi da el origen del siglo XIII de la mezquita en torno al zawiya de Abd al-Mutaal.
+  tr: Mısır'ın resmî devlet bilgi portalı; Ahmed el-Bedevi Camii sayfası caminin Abdülmutal'ın zaviyesinden büyük bir camiye dönüşen 13. yüzyıl kökenini anlatır.
+  id: Portal informasi negara resmi Mesir; halaman Masjid Ahmad al-Badawi memuat asal-usul abad ke-13 masjid itu dari zawiyah Abd al-Mutaal.
+title: State Information Service — Your Gateway to Egypt
+author:
+- family: State Information Service
+  given: ''
+publisher: State Information Service, Cairo
+URL: https://sis.gov.eg
+language: en
+reliability_note: Egyptian government tourism portal. The page "Ahmad Al-Badawi Mosque" (updated 24 August 2024) states the 13th-century origin, the zawiya of Abd al-Mutaal, and al-Badawi's role against the Crusaders.
+open_access: true
+provenance:
+  layer: own-research
+  source: prose-gaps building lane lead; page fetched and text saved on 2026-12-02
+  generated_by: Devin subagent (prose-gaps building)
+  model: SWE-2
+  run: devin-building-5
+sources:
+- source/sis-egypt-state-info
+status:
+  review: draft
+  generated_by: Devin subagent (prose-gaps building)
