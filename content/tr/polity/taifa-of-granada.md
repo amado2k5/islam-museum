@@ -1,0 +1,15 @@
+---
+id: polity/taifa-of-granada
+lang: tr
+source_lang: ar
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-6-mt, source: "content/ar/polity/taifa-of-granada.md" }
+---
+## Özet
+Encyclopaedia of Islam'ın ikinci baskısındaki «Gırnata» ve «Zîrîler» maddelerine göre Gırnata taifesi, Âmirîlerin düşüşünden ve Endülüs'teki fitnenin patlamasından kısa süre sonra, Sanhâca Zîrîlerinin bir kolundan Zâvî b. Zîrî tarafından Gırnata'da kurulmuş bir Berber beyliğiydi; dört emir altında neredeyse seksen yıl (403-483/1013-1090) sürdü ve son emir Abdullah b. Bulukkîn tahttan indirilene kadar ayakta kaldı. {cite:encyclopaedia-of-islam-2 vol. 11 p. 515}
+
+## Zîrîlerin gelişi
+«Gırnata» maddesi, şehrin İspanya tarihinde ancak 5./11. yüzyılın başında öne çıktığını anlatır; o sırada Kal'atü Benî Hammâd'da, sonra Bicâye'de hüküm süren Sanhâca Zîrîlerinin yan bir kolu gücünün zayıfladığını fark edip hizmetlerini Hişâm II el-Müeyyed'in, yani el-Mansûr İbn Ebî Âmir'in oğlu ve halefi el-Muzaffer'in veziri Hişâm II'ye sundu. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata} Bu birliğin başında Zâvî b. Zîrî bulunuyordu; Âmirîlerin devşirdiği Berber askerlerinin en önemli ve en huzursuz komutanlarından biri oldu. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata} Endülüs'teki Berber partisinin lideri Süleyman el-Müstaîn'in yanında yer aldılar ve onun halifeliğe geçmesine katkıda bulundular; Süleyman en önemli taraftarlarını iktalarla ödüllendirince onlara İlbîre kurasını verdi; sonra, daha yeni bir kuruluş olan ve çoğunlukla Yahudilerin yaşadığı Gırnata, kura merkezinin yerini aldı. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata}
+
+## Zîrî Gırnatası
+Madde, son emir Abdullah'ın hatıralarından şunu nakleder: Zîrîler, dereler tarafından yarılmış ve ağaçlarla kaplı o güzel ovaya hayranlıkla baktılar ve orada bir şehir kurmaya karar verdiler. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata} Emirler Hubbûs (409-429/1019-1038) ve Bâdîs (429-465/1038-1073), başkentlerini bugünkü şehrin içinde, İlbîre kapısından Yeni Kapı'ya kadar hâlâ ayakta duran sağlam bir surla çevirdiler. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata} Zîrî sarayı eski Kasaba'nın üst kısmını kaplıyordu; bir sarnıç ve birkaç duvar parçasından başka bir şey kalmamıştır. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata} Madde ayrıca, Hubbûs ve Bâdîs döneminde hanedanlığın sağlamlaşmasından sonra, Samuel ve oğlu adındaki Yahudi vezirlerin etkin desteğiyle, Gırnata'da vezir Yûsuf ve Yahudi cemaatinden çok sayıda kişinin de içinde bulunduğu, meşhur bir katliamın yaşandığını söyler. Madde, bunun hemen ardından yaşlanmış ve iktidarına yönelen tehdidin farkında olan Bâdîs'in, eski kasabayı (el-Kasabatü'l-kadîme) stratejik olarak aşılmaz hâle getirmek için büyük paralar harcadığını aktarır. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata}

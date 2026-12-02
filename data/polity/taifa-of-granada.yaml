@@ -1,17 +1,17 @@
 id: polity/taifa-of-granada
 class: polity
 kind: emirate
-label: { ar: "طائفة غرناطة", en: "Taifa of Granada", es: "Taifa de Granada", fr: "Taïfa de Grenade", ur: "گریناڈا کا طائفہ", tr: "Granada Topluluğu", id: "Komunitas Granada" }
+label: { ar: "طائفة غرناطة", en: "Taifa of Granada", es: "Taifa de Granada", fr: "Taïfa de Grenade", ur: "گریناڈا کا طائفہ", tr: "Gırnata Taifesi", id: "Taifa Granada" }
 summary:
-  ar: "مملكة قديمة في الأندلس ⁦(١٠١٢–١٠٩٠)⁩."
-  en: "An ancient kingdom in al-Andalus (1012–1090)."
-  es: "Un antiguo reino en al-Ándalus (1012–1090)."
-  fr: "Un ancien royaume d'al-Andalus (1012–1090)."
-  ur: "الاندلس میں ایک قدیم سلطنت (1012-1090)۔"
-  tr: "Endülüs'te (1012–1090) eski bir krallık."
-  id: "Sebuah kerajaan kuno di al-Andalus (1012–1090)."
+  ar: "طائفة غرناطة إمارة بربرية في الأندلس أسّسها زاوي بن زيري من الزيريين الصنهاجيين، وبقيت في أربعة أمراء نحو ثمانين سنة ⁦(403-483هـ/1013-1090م)⁩."
+  en: "The taifa of Granada was a Berber principality of al-Andalus founded by Zawi b. Ziri of the Sanhaja Zirids; it lasted almost 80 years under four amirs (403-83/1013-90)."
+  es: "La taifa de Granada fue un principado bereber de al-Ándalus fundado por Zawi b. Ziri, de los zíries sanhaya; duró casi 80 años bajo cuatro emires (403-483/1013-1090)."
+  fr: "La taïfa de Grenade fut une principauté berbère d'al-Andalus fondée par Zawi b. Ziri, des Zirides sanhadja ; elle dura près de quatre-vingts ans sous quatre émirs (403-483/1013-1090)."
+  ur: "طائفہ غرناطہ اندلس میں ایک بربر امارت تھی، جسے زاوی بن زیری نے صنہاجی زیریوں میں سے قائم کیا؛ یہ چار امیروں کے تحت تقریباً اسی برس ⁦(403-483ھ/1013-1090ء)⁩ قائم رہی۔"
+  tr: "Gırnata taifesi, Sanhâca Zîrîlerinden Zâvî b. Zîrî'nin kurduğu, Endülüs'te bir Berber beyliğiydi; dört emir altında yaklaşık seksen yıl (403-483/1013-1090) varlığını sürdürdü."
+  id: "Taifa Granada adalah sebuah kerajaan kecil Berber di al-Andalus yang didirikan oleh Zawi bin Ziri dari dinasti Zirid Sanhaja; ia bertahan hampir delapan puluh tahun di bawah empat amir (403-483 H/1013-1090 M)."
 wings: []
-sources: [source/wikidata]
+sources: [source/wikidata, source/encyclopaedia-of-islam-2]
 external_ids: { wikidata: "Q205708" }
 provenance:
   layer: own-research
@@ -19,4 +19,4 @@ provenance:
   generated_by: "Devin (SWE-2 High)"
   model: "SWE-2 High"
   run: battles-sides-wave
-status: { review: draft, completeness: 1 }
+status: { review: published, completeness: 1 }

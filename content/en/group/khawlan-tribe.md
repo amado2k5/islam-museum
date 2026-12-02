@@ -1,0 +1,18 @@
+---
+id: group/khawlan-tribe
+lang: en
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps misc)", model: claude-sonnet-5-5, run: prose-gaps-misc-6, source: "Encyclopaedia of Islam, 2nd ed., article 'Khawlan' (vol. 4, section I, entry cited)" }
+---
+## Overview
+Khawlan, according to the article "Khawlan" in the Encyclopaedia of Islam, 2nd edition, is a tribe of great antiquity now divided into two branches: Khawlan al-Aliya, which dwells south-east of Sana'a on the upper reaches of the Wadi Dhana and now belongs to Bakil, and Khawlan al-Sham, which lives north-west of Sa'da just south of the Hijaz border. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan}
+
+## Land and people
+The article describes the larger Khawlan territory as very mountainous, noted for the cultivation of cereals and grapes, with Jahana as its chief town. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} It says the Khawlan consist of many independent clans and families, rarely under a single ruler, dispersed throughout innumerable fortified villages, and have always been loyal Zaydis. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} The other branch, variously known as Khawlan al-Sham, Khawlan b. Amir or Khawlan b. Quda'a, lives in the mountains north-west of Sa'da on the Sana'a-Mecca road. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} It too is Zaydi, has its own shaykh and maintains no contact with the southern Khawlan. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan}
+
+## Genealogy and early history
+The Arab genealogists give as eponymous ancestor Khawlan b. Amr b. Malik b. al-Harith b. Murra, the article tracing the line up to Kahlan b. Saba'. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} It notes that Nashwan states that Khawlan al-Aliya also belonged to Quda'a, so that the distinction between the two tribes may be taken as regional rather than genealogical. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} Von Wissmann has suggested that the tribe originally occupied the entire area between Sa'da and Sirwah, and was split into the two branches by the invasion of Hashid and Bakil. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} The earliest reference in the ancient inscriptions, probably to the southern branch and dated at the latest to the late 3rd century B.C., tells how Saba' and Khawlan attacked a Minaean caravan. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan}
+
+## Khawlan in the Prophet's time and the conquests
+In Sha'ban 10/November 631 envoys of Khawlan appeared before Muhammad in Medina and professed Islam on behalf of their tribe. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} They were instructed in the teaching of Islam by the Prophet himself, promised to destroy their idol Amm Anas, and received the usual gift of honour of 12 ounces of silver. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} After the Prophet's death they at first joined the general movement of apostasy, but Ya'la b. Munya, whom the caliph Abu Bakr sent against them with an expeditionary force, regained them for Islam in 11/632. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} They sheltered the two Persian princes Jushaysh and Fayruz, driven out of Sana'a by the Arab rebellion under Qays b. Abd Yaghuth, until help came from Medina. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan} After their lands were opened to Islam in 13/634 or 14/635, Khawlanis played an important part among the southern Arabs who took part in the conquest of Egypt and settled there. {cite:encyclopaedia-of-islam-2 vol. 4 s.v. Khawlan}

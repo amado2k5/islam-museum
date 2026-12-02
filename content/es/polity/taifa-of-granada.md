@@ -1,0 +1,15 @@
+---
+id: polity/taifa-of-granada
+lang: es
+source_lang: en
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-misc-6-mt, source: "content/en/polity/taifa-of-granada.md" }
+---
+## Resumen
+La taifa de Granada, según los artículos «Gharnata» y «Zirids» de la Encyclopaedia of Islam, segunda edición, fue un principado bereber de al-Ándalus fundado en Granada por Zawi b. Ziri, de una rama sanhaya de los zíries, poco después de la caída de los amiries y del estallido de las luchas civiles; bajo cuatro emires sucesivos duró casi ochenta años (403-83/1013-90), hasta que fue depuesto el último emir, Abd Allah b. Buluggin. {cite:encyclopaedia-of-islam-2 vol. 11 p. 515}
+
+## La llegada de los zíries
+El artículo «Gharnata» señala que Granada no cobró importancia en la historia de España hasta comienzos del siglo V de la hégira (XI d. C.), cuando una rama colateral de los zíries sanhaya, que gobernaba en la Qal'a de los Banu Hammad y después en Bugía, advirtió que su poder menguaba y ofreció sus servicios al visir de Hisham II, al-Muzaffar, hijo y sucesor de al-Mansur Ibn Abi Amir. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata} Zawi b. Ziri se puso al frente y llegó a ser uno de los más importantes, y más turbulentos, jefes del ejército bereber reclutado por los amiries. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata} Se pusieron del lado del jefe del partido bereber en España, Sulayman al-Musta'in, y contribuyeron a su sucesión en el califato; cuando Sulayman recompensó a sus principales seguidores con feudos, les asignó el distrito de Elvira, cuya capital pronto fue suplantada por su vecina Granada, una fundación más reciente, habitada sobre todo por judíos. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata}
+
+## La Granada zirí
+El artículo cita al último emir, Abd Allah, que dice en sus Memorias que los zíries contemplaron asombrados aquella hermosa llanura, surcada de arroyos y cubierta de árboles, y decidieron fundar allí una ciudad. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata} Los emires Habus (409-29/1019-38) y Badis (429-65/1038-73) dotaron a su capital de una sólida muralla, que todavía existe dentro de la ciudad actual, desde la puerta de Elvira hasta la Puerta Nueva. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata} El palacio de los zíries ocupaba la parte alta de la antigua al-Qasaba, de la que no queda más que un aljibe y algunos trozos de muro. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata} El artículo añade que, tras la consolidación de la dinastía bajo Habus y Badis, que según él contaron con el apoyo efectivo de los visires judíos Samuel y su hijo, Granada fue escenario de una famosa matanza, entre cuyas víctimas figuraron el visir Yusuf y un gran número de correligionarios suyos. Poco después, según el artículo, Badis, ya anciano y consciente de la amenaza para su gobierno, gastó grandes sumas para hacer estratégicamente inexpugnable la antigua alcazaba. {cite:encyclopaedia-of-islam-2 vol. 2 s.v. Gharnata}
