@@ -2,14 +2,18 @@
 id: group/bani-abd-al-wad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/bani-abd-al-wad.md}
+translators: ['Claude Code translator subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-misc-7-translate, source: "machine translation of the Arabic page of this record, which cites the Encyclopaedia of Islam, 2nd ed., article 'Abd al-Wadids'" }
+status: { review: published }
 ---
 ## Özet
-Merkezi Magrip'teki Zenatid devleti, Tlemcen'de Yaghmurasin ibn Ziyan tarafından kurulmuştur. {cite:tarikh-ibn-khaldun-ibar p. 1707}
+Bani Abdülvad, yani Zeyyaniler, Encyclopaedia of Islam'ın ikinci baskısındaki «بنو عبد الواد» (Bani Abdülvad) maddesine göre, yedinci hicri/on üçüncü miladi yüzyılın ilk yarısından onuncu hicri/on altıncı miladi yüzyılın ortasına kadar başkentleri Tilimsan olan ve etkisini Fas'ın bugünkü sınırlarından Bicaye meridyenine kadar Orta Mağrip üzerinde yayan bir Berber hanedanıydı. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92}
 
-## Devletin kuruluşu
-Yaghmurasan Tlemcen'i sekiz yıl kuşattı, ardından buraya girdi ve Al-Mu'tadid olarak adlandırıldı. {cite:tarikh-ibn-khaldun-ibar p. 1707}
+## Köken ve kuruluş
+İbn Haldun'a göre Bani Abdülvad, Zenâte'nin «ikinci tabakası»ndandı; Bani Merin gibi Bani Vâsin koluna mensuptular ve göçebe olarak yaşıyorlardı; Hilali akını onları Vehran ilinin yüksek platolarına sürdü. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} Muvahhid fethi onların talihinin başlangıcı oldu; Marakeş halifelerinin sadık ve yararlı müttefikleri oldular, özellikle İfriklıya ve Orta Mağrip'te Murabıt Bani Ğaniye'nin yıkımı sırasında ⁦(581-600/1185-1203)⁩. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} Hicri 633/miladi 1235 yılında Yağmurasan b. Zeyyan, kardeşinden aile şubelerinin tümünün önderliğini devraldı; kabileler bunu onayladı ve Muvahhid halifesi er-Reşid'in bir atama beratıyla bu durum teyit edildi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} Yağmurasan, yalnızca Zenâte'nin Berberice lehçesini konuşan büyük bir göçebe topluluğun şeyhiydi; sonra güçlü ve istikrarlı bir devletin hükümdarı oldu. Madde ona enerji, siyasi basiret ve büyüklük tutkusu atfeder ve 48 yıl hüküm sürdüğünü belirtir ⁦(633-681/1236-1283)⁩. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92}
 
-## Onları suya daldırdıktan sonra
-Sonrasında Fas'taki Marinidler ile Ifriqiya'daki Hafsidler arasında durumları devam etti, ta ki etkileri azalana kadar. {cite:tarikh-ibn-khaldun-ibar p. 1707}
+## Bani Merin ile mücadele
+Muvahhidler'in hicri 646/miladi 1248 yılında yıkılmasından sonra Fas'ın efendileri Bani Merinler ile yüz yüze geldi; madde, iki birbirine yakın ve soy bakımından akraba komşu krallık arasındaki bu uzun çatışmayı hanedanın tarihinin ana eksenine yerleştirir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} Madde, Yağmurasan'ın ölüm döşeğinde, rivayete göre, oğlu Osman'a Merini Mağribi'ne karşı tamamen savunmacı bir tutum benimsemesini ve Tunus'taki Hafsi krallığı pahasına genişleme aramasını vasiyet ettiğini anlatır; ayrıca Merinilere karşı Gırnata sultanı ve Kastilya kralıyla üçlü bir ittifak yaptığını kaydeder. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} Osman döneminde Merini sultanı Ebu Yakub, Tilimsan'ı sekiz yıl ⁦(698-706/1298-1306)⁩ kuşattı ve kamp kenti olarak el-Mansure'yi inşa etmeye başladı; ancak Tilimsan düşmedi. {cite:encyclopaedia-of-islam-2 vol. 1 pp. 92-93} Merini Ebu'l-Hasan, Tilimsan'ı 737 Ramazan 30/miladi 2 Mayıs 1337 tarihinde zorla ele geçirdi; on yıllık Fas yönetiminden sonra 749/1348'de Ebu Said ve Ebu Sabit kardeşler onu kurtardı, ardından Merini Ebu İnan onu 753/1352'de yeniden fethetti ve Bani Abdülvad onu ancak 760/1359'da geri aldı. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids}
+
+## Zayıflama ve son
+İkinci Ebu Hamu döneminde ⁦(760-791/1359-1389)⁩ krallık göreli bir hareket serbestisi kazandı; ancak madde, sonraki bir buçuk yüzyılda hanedanın artık kendi kaderinin efendisi olmadığını söyler; üstünlük Tunus'a geçti ve Hafsi hükümdarları Ebu Faris ⁦(827/1424)⁩ ile Osman ⁦(871/1466)⁩ onlara bağımlı hükümdarlar dayattı. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids} Madde, onuncu hicri/on altıncı miladi yüzyılın ilk yarısını boyun eğme ve gerileme dönemi olarak adlandırır: Tilimsan önce İspanyolların egemenliğine, sonra 923/1517'de Cezayir Türklerinin, nihayet Marakeş Sa'dilerinin egemenliğine geçti; Türkler de onu 957/1550'de onlardan aldı. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids} Madde, Bani Abdülvad krallığının Merini krallığına kıyasla insan, toprak ve şehir bakımından daha yoksul olduğunu ve Bani Amir ile Süveyd'i de içeren Hilali Arap kabilelerinin krallığa yıpratıcı bir iş birliği dayattığını ve hanedan krizlerine katıldıklarını söyler. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids}

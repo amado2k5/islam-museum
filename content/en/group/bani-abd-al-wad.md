@@ -2,13 +2,17 @@
 id: group/bani-abd-al-wad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps misc)", model: claude-sonnet-5-5, run: prose-gaps-misc-7, source: "Encyclopaedia of Islam, 2nd ed., article 'Abd al-Wadids', vol. 1 entry cited by headword (printed page not certain)" }
 ---
 ## Overview
-A Zanata state in the central Maghrib, founded by Yaghmurasan ibn Zayyan in Tlemcen. {cite:tarikh-ibn-khaldun-ibar p. 1707}
+The Abd al-Wadids, or Zayyanids, according to the article "Abd al-Wadids" in the Encyclopaedia of Islam, 2nd edition, were a Berber dynasty which, from the first half of the 7th/13th century to the middle of the 10th/16th century, had its capital at Tlemcen and extended its power over the central Maghrib, from the frontiers of Morocco to the meridian of Bougie. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92}
 
-## Founding
-Yaghmurasan besieged Tlemcen for eight years, then entered it and took the name al-Mu'tadid. {cite:tarikh-ibn-khaldun-ibar p. 1707}
+## Origins and foundation
+According to Ibn Khaldun the Banu Abd al-Wad were Zanata "of the second race"; like the Banu Marin they belonged to the Banu Wasin and lived as nomads, and the Hilali invasion drove them to the high plateaux of the province of Oran. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} The Almohad conquest made their fortune: they proved loyal and useful allies of the caliphs of Marrakesh, especially during the ravages of the Almoravid Banu Ghaniya in Ifriqiya and the central Maghrib (581-600/1185-1203). {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} In 633/1235 Yaghmurasan b. Zayyan inherited from his brother the command of all branches of the family, a dignity ratified by the tribes and confirmed by a diploma of investiture issued by the Almohad caliph al-Rashid. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} Yaghmurasan, shaykh of a large nomad group who spoke only the Berber dialect of the Zanata, became the sedentary sovereign of a powerful state; the article credits him with energy, political insight and a taste for grandeur, and a reign of 48 years (633-681/1236-1283). {cite:encyclopaedia-of-islam-2 vol. 1 p. 92}
 
-## After Yaghmurasan
-Their state continued after him between the Marinids in the Maghrib and the Hafsids in Ifriqiya, until their trace disappeared. {cite:tarikh-ibn-khaldun-ibar p. 1707}
+## The struggle with the Marinids
+After the fall of the Almohads in 646/1248 he faced the Marinids, masters of Fez; the article makes this long conflict between the two kindred neighbouring kingdoms the principal motif of the dynasty's history. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} The article reports that on his death-bed, so the story goes, Yaghmurasan told his son Uthman to adopt a strictly defensive attitude towards the Marinid Maghrib and to seek expansion at the expense of the Hafsid kingdom of Tunis; it adds that he had concluded a triple alliance with the sultan of Granada and the king of Castile against the Marinids. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} Under Uthman the Marinid sultan Abu Ya'qub besieged Tlemcen for eight years (698-706/1298-1306) and began to build the encampment-town of al-Mansura, but Tlemcen did not fall. {cite:encyclopaedia-of-islam-2 vol. 1 pp. 92-93} The Marinid Abu al-Hasan took Tlemcen by storm on 30 Ramadan 737/2 May 1337; after ten years of Moroccan rule it was freed in 749/1348 by the brothers Abu Sa'id and Abu Thabit, conquered again by the Marinid Abu Inan in 753/1352 and regained by the Abd al-Wadids only in 760/1359. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids}
+
+## Decline and end
+Under Abu Hammu II (760-791/1359-1389) the kingdom regained a relative freedom of movement, but the article says that in the following century and a half the dynasty never again became master of its own fate: the hegemony passed to Tunis, and the Hafsids Abu Faris (827/1424) and Uthman (871/1466) imposed vassal rulers. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids} The article calls the first half of the 10th/16th century an epoch of submission and decadence: Tlemcen passed under the suzerainty of the Spaniards, then of the Turks of Algiers in 923/1517, and finally of the Sa'dids of Marrakesh, from whom the Turks seized it in 957/1550. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids} The article says that compared with the Marinid kingdom the Abd al-Wadid kingdom was poorer in men, land and cities, and that the Hilali Arab tribes, including the Banu Amir and Suwayd, imposed a ruinous collaboration on it and took part in the dynastic crises. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids}

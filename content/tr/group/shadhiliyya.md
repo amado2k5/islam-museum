@@ -2,12 +2,18 @@
 id: group/shadhiliyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/shadhiliyya.md}
+translators: ['Claude Code translator subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-misc-7-translate, source: "machine translation of the Arabic page of this record, which cites the Encyclopaedia of Islam, 2nd ed., article 'Shadhiliyya'" }
+status: { review: published }
 ---
-
 ## Özet
-Şadhili tarikatı, Fas ve Mısır'daki en büyük Sufi tarikatlarından biridir; Ebu el-Hasan el-Şadili'ye atfedilir ve onun öğrencisi Ebu el-Abbas el-Mursi {cite:nafh-tib-maqqari} {cite:trimingham-sufi-orders-1998} tarafından takip edilmiştir.
+Şâzeliyye, Encyclopaedia of Islam'ın ikinci baskısındaki «الشاذلية» (Şâzeliyye) maddesine göre, tasavvufun en önemli akımlarından biridir; yedinci hicri/on üçüncü miladi yüzyılın büyük Fas'lı sûfisi Ebu'l-Hasan eş-Şâzelî'nin öğretisine ve manevi otoritesine dayanır. {cite:encyclopaedia-of-islam-2 vol. 9 p. 172}
 
-## Kaynaklarda
-El-Maqri, Ebu el-Abbas el-Ensari el-Mursi'yi 'tasavvuf öğretmeni el-Şadili'nin varisi, el-Eşari'nin mümin' olarak tanımlar' olarak belirtir ve ondan alıntı yapar. Akademik çalışma, tarikatın Fas ve İslam dünyasındaki yayılmasını anlatır {cite:nafh-tib-maqqari} {cite:trimingham-sufi-orders-1998}.
+## Başlangıç ve halefler
+Ebu'l-Hasan kuzey Fas'tan geliyordu ve Abdüsselâm b. Meşîş'in talebesiydi; İfrikiye'de ve daha çok Mısır'da yaşadı; orada vaaz ve manevi öğretileri büyük başarı kazandı. Madde, onun kendisinin bir tarikat kurmayı düşünmediği görünmektedir, diye yazar. {cite:encyclopaedia-of-islam-2 vol. 9 p. 172} Ancak, kendisini çağının kutbu sayan talebelerinin coşkusu, Endülüslü halefi Ebu'l-Abbas el-Mürsî'ye geçti; Mürsî 686/1287'de vefat etti; o, topluluğun bütünlüğünü korudu ve ona sürekli bir yayılma dinamizmi aşıladı. {cite:encyclopaedia-of-islam-2 vol. 9 p. 172} İşi, İskenderiyeli Mısırlı fakih Tâceddin İbn Ata'llah, 709/1309'da vefat ederek tamamladı. Ne Şâzelî ne de Mürsî yazılı bir eser bıraktı; İbn Ata'llah ise madde, gerçek bir Şâzelî manevîyatının oluşmasında belirleyici rol oynayan itikadî risaleler ve duaların mecmualarını yazdı. {cite:encyclopaedia-of-islam-2 vol. 9 p. 172} Sözlerinin derlemesi olan «el-Hikem» İslam dünyasına geniş biçimde yayıldı ve bunun üzerine İbn Abbâd er-Rendî, Ahmed Zerrûk ve İbn Acîbe'nin de aralarında bulunduğu birkaç şerh yazıldı. {cite:encyclopaedia-of-islam-2 vol. 9 p. 172}
+
+## Yayılma
+Tarikat, sekizinci hicri/on dördüncü miladi yüzyılda Mısır ve Mağrib'e yayıldı; dokuzuncu hicri/on beşinci miladi yüzyıldan itibaren Mağrib'de büyük başarı kazandı. Madde, onun sıkı bir teşkilattan çok bir maneviyat okulu olduğunu ve bu esnekliğin onu çok çeşitli bağlamlara uyum sağlamasına imkân verdiğini söyler. {cite:encyclopaedia-of-islam-2 vol. 9 p. 172} Şehir ortamında (İskenderiye, Kahire, Tunus) doğdu ve Süyûtî gibi tanınmış aydınları saflarında barındırdı; ancak kırsal alanlarda, özellikle Mağrib'de de bir kitle buldu. {cite:encyclopaedia-of-islam-2 vol. 9 p. 173} Mısır'da Şâzeliyye geleneğine, Afrika'dan gelen Şemseddin Muhammed Vefâ el-Bekrî'nin ve oğlunun kurduğu, 760/1359'da vefat eden Vefâiyye ile Muhammed el-Hanefî'nin kurduğu, 847/1443'te vefat eden Hanefiyye mensup oldu. {cite:encyclopaedia-of-islam-2 vol. 9 p. 173} Mağrib'de ise Zerrûkiyye, Fas'lı alim Ahmed el-Burnusî'nin, yani Zerrûk olarak bilinenin, 899/1494'te vefat eden ve «Kavâidü't-tasavvuf» da dâhil önemli yazılı eserler bırakan öğretisinden doğdu. {cite:encyclopaedia-of-islam-2 vol. 9 p. 173} Bir başka üstat ise güney Fas'tan gelen Ebû Abdullah Muhammed el-Cezûlî idi; öğretileri öylesine halk arasında yankı buldu ki zulme uğradı; yaklaşık 869/1465'te belki zehirlenerek öldü, Marakeş'e gömüldü ve şehrin yedi veli'sinden biri oldu. {cite:encyclopaedia-of-islam-2 vol. 9 p. 173} Cezûlî akımını izleyenlerin zikir pratiği, çok yaygınlaşan «Delâilü'l-hayrât» adlı bir virdler mecmuasını okumaya dayanıyordu. {cite:encyclopaedia-of-islam-2 vol. 9 p. 173}
+
+## Yayılmanın nedenleri
+Madde, Fas'taki Merinîlerin ve İfrikiye'deki Hafsîlerin topraklarında zaviyelerin kurulmasını sık sık teşvik ettiğini ve Dilâ zaviyesi gibi bazı zaviyelerin zaman zaman merkezî iktidara karşı muhalefet merkezleri hâline geldiğini belirtir. {cite:encyclopaedia-of-islam-2 vol. 9 p. 173} Madde, Şâzeliyye'nin başarısını kısmen kendine özgü sıkı Sünnîliğine ve gizliliğine, yani belirgin bir kıyafetin, gösterişli kamusal şenliklerin ve dilenmenin bulunmamasına bağlar. {cite:encyclopaedia-of-islam-2 vol. 9 p. 173}

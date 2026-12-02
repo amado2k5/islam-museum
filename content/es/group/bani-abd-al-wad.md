@@ -2,14 +2,18 @@
 id: group/bani-abd-al-wad
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/group/bani-abd-al-wad.md}
+translators: ['Claude Code translator subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-misc-7-translate, source: "machine translation of the English page of this record, which cites the Encyclopaedia of Islam, 2nd ed., article 'Abd al-Wadids'" }
+status: { review: published }
 ---
-## Visión general
-Un estado Zanata en el Magreb central, fundado por Yaghmurasan ibn Zayyan en Tlemcen. {cite:tarikh-ibn-khaldun-ibar p. 1707}
+## Resumen
+Los abd al-wadíes, o zayyaníes, según el artículo «Abd al-Wadids» de la Encyclopaedia of Islam, segunda edición, fueron una dinastía bereber que, desde la primera mitad del siglo VII de la hégira (XIII d. C.) hasta mediados del siglo X de la hégira (XVI d. C.), tuvo su capital en Tlemcén y extendió su poder sobre el Magreb central, desde las fronteras del Marruecos actual hasta el meridiano de Bugía. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92}
 
-## Fundación
-Yaghmurasan sitió Tlemcen durante ocho años, luego entró en ella y tomó el nombre al-Mu'tadid. {cite:tarikh-ibn-khaldun-ibar p. 1707}
+## Origen y fundación
+Según Ibn Jaldún, los Banu Abd al-Wad eran zanata «de la segunda raza»; como los Banu Marín, pertenecían a los Banu Wasín y vivían como nómadas; la invasión hilalí los empujó a las altiplanicies de la provincia de Orán. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} La conquista almohade fue el origen de su fortuna: se mostraron aliados leales y útiles de los califas de Marraquech, especialmente durante la devastación de los Banu Ganiya, almorávides, en Ifriqiya y el Magreb central (581-600/1185-1203). {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} En 633/1235, Yagmurasan b. Zayyan heredó de su hermano el mando de todas las ramas de la familia; las tribus lo aceptaron y un diploma de investidura del califa almohade al-Rashid lo confirmó. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} Yagmurasan, jeque de un gran grupo nómada que hablaba solo el dialecto bereber de los zanata, se convirtió en soberano sedentario de un Estado poderoso; el artículo le atribuye energía, perspicacia política y afición a la grandeza, y un reinado de 48 años (633-681/1236-1283). {cite:encyclopaedia-of-islam-2 vol. 1 p. 92}
 
-## Después de Yaghmurasan
-Su estado continuó tras él entre los meriníes en el Magrib y los hafsíes en Ifriqiya, hasta que su rastro desapareció. {cite:tarikh-ibn-khaldun-ibar p. 1707}
+## La lucha con los marínidas
+Tras la caída de los almohades en 646/1248, se enfrentó a los marínidas, señores de Fez; el artículo convierte este largo conflicto entre los dos reinos vecinos y emparentados en el motivo central de la historia de la dinastía. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} El artículo cuenta que Yagmurasan, en su lecho de muerte, según se cuenta, encargó a su hijo Utman una actitud estrictamente defensiva frente al Magreb marínida y la búsqueda de expansión a costa del reino hafsí de Túnez; añade que había concertado una alianza triple con el sultán de Granada y el rey de Castilla contra los marínidas. {cite:encyclopaedia-of-islam-2 vol. 1 p. 92} Bajo Utman, el sultán marínida Abu Ya'qub sitió Tlemcén durante ocho años (698-706/1298-1306) y comenzó a construir la ciudad campamento de al-Mansura, pero Tlemcén no cayó. {cite:encyclopaedia-of-islam-2 vol. 1 pp. 92-93} El marínida Abu al-Hasan tomó Tlemcén por asalto el 30 de ramadán de 737/2 de mayo de 1337; tras diez años de dominio marroquí, la ciudad fue liberada en 749/1348 por los hermanos Abu Sa'id y Abu Zabit, reconquistada por el marínida Abu Inan en 753/1352, y recuperada por los abd al-wadíes solo en 760/1359. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids}
+
+## Debilitamiento y fin
+Bajo Abu Hammu II (760-791/1359-1389) el reino recuperó una libertad de movimientos relativa, pero el artículo dice que, durante el siglo y medio siguiente, la dinastía ya no fue dueña de su destino; la hegemonía pasó a Túnez, y los hafsíes Abu Faris (827/1424) y Utman (871/1466) impusieron gobernantes vasallos. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids} El artículo llama a la primera mitad del siglo X de la hégira (XVI d. C.) una época de sumisión y decadencia: Tlemcén pasó bajo la soberanía de los españoles, luego de los turcos de Argel en 923/1517, y finalmente de los sa'díes de Marraquech, de quienes la arrebataron los turcos en 957/1550. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids} El artículo señala que, en comparación con el reino marínida, el reino abd al-wadí era más pobre en hombres, tierras y ciudades, y que las tribus árabes hilalíes, entre ellas los Banu Amir y los Suwayd, le impusieron una colaboración agotadora y participaron en las crisis dinásticas. {cite:encyclopaedia-of-islam-2 vol. 1 s.v. 'Abd al-Wadids}
