@@ -2,8 +2,18 @@
 id: building/western-wall
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/western-wall.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-9-i18n)', model: 'SWE-2', run: 'devin-building-9-mt', source: 'content/ar/building/western-wall.md'}
 ---
-## Genel Bakış
-Kudüs'teki Asil Kutsal Alan'ın Batı Duvarı, Müslümanlar tarafından Buraq Duvarı, Yahudiler tarafından Batı Duvarı olarak bilinir ve Tapınak Tepesi'nin ayrılmaz bir parçasıdır; yüz metreden uzun ve yaklaşık yirmi metre yüksekliğindedir. Çoğu arkeolog, bodrumunun 1930 Komitesi {cite:al-quds-bayn-al-yahudiyya-wal-islam-azhar p. 77} tarafından sunulan Hirodes Tapınağı zamanına kadar izler. Filistin yönetimi, 1925, 1928 ve 1929 yıllarında sınırlı önlemlerle Yahudi dualarını düzenlemeye devam etti; banklar, perdeler ve lambalar hakkında tekrar eden şikayetler oldu. 1928'de mevcut durumu ortaya koyan Beyaz Kitap yayımlandı.
+
+## Özet
+Buraq Duvarı ⁦(Batı Duvarı)⁩, [[place/jerusalem|Kudüs]]'ün Eski Şehir surlarının bir parçasıdır; Wikidata duvarı şu özelliklerle kaydeder: duvar, arkeolojik alan ve kutsal yer, Kudüs şehrinin Eski Şehri içinde yer alır {cite:wikidata Q134821}. Kayıtta, Buraq'ın adıyla adlandırıldığı ve Tapınak Tepesi'nin, Kudüs surlarının ve Mescid-i Aksa'nın bir parçası olduğu kayıtlıdır {cite:wikidata Q134821}.
+
+## Belgelenmiş Kayıtta
+Wikidata duvarın mimari tarzını «eski Roma mimarisi» olarak sınıflandırır, koordinatlarını ⁦(31.776947, 35.23425)⁩ olarak kaydeder ve Filistin ile İsrail'i ona bağlı ülkeler arasında sayar {cite:wikidata Q134821}. UNESCO, duvarın kapsamı içinde yer aldığı Kudüs Eski Şehri ve Surları'ı 1981'de ⁦(ii)(iii)(vi)⁩ kriterleriyle Dünya Miras Listesi'ne alınmış olarak, ve 1982'den beri Tehlikedeki Dünya Mirası Listesi'nde listeler {cite:unesco-whc-148-jerusalem}.
+
+## Araştırmacılar İçin Notlar
+- Okunan kaynaklar: Wikidata Q134821 ve UNESCO'nun 148 numaralı site için Dünya Mirası Listesi sayfası.
+- Müze kaydında kayıtlı kaynak ⁦(İmara'nın «al-Kuds bayn al-Yahudiyya wal-Islam»ı)⁩ için hasatta okunmuş metin yoktur; bu nedenle madde yalnızca Wikidata ve UNESCO olgularıyla sınırlı tutuldu ve kaydın özetindeki duvar ölçüleri ile Manda dönemi iddiaları otomatik olarak doğrulanamadığı için tekrarlanmadı.
+- Kaydın ilişkileri «located_in place/jerusalem» ifadesini ileri sürer; müze metninde adı geçen varlığa bağlantı eklenmedi.

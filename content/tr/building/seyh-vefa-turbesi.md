@@ -2,11 +2,21 @@
 id: building/seyh-vefa-turbesi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/seyh-vefa-turbesi.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-9-i18n)', model: 'SWE-2', run: 'devin-building-9-mt', source: 'content/ar/building/seyh-vefa-turbesi.md'}
 ---
 
-## Sonuç
-'Üçüncü tepedeki Wafaa mahallesi, adını Wafaa Camii adlı küçük bir camiden almıştır. Orijinal cami 1491 M.S. öncesinde inşa edilmiş, ardından tamamen yıkılmış ve 1970'lerde mevcut bina ile değiştirilmiştir. Kurucunun türbesi Şeyh Musleh al-Din Wafa'nın orijinal bağızı sadece 896 Hicri / 1491 M.S. tarihli orijinal vakıf kalmıştır; koleji, cami ve mezarın yanı sıra bir cami, çocuklar için bir ofis, bir kervan hanqahı ve bir hamam içeriyordu.' {cite:freely-ottoman-architecture-2011 p.214}
+## Özet
+[[place/istanbul|İstanbul]]'un üçüncü tepesindeki Vefa mahallesi, Şeyh Vefa Camii denen küçük caminin adını taşır {cite:freely-ottoman-architecture-2011 p. 199}. Orijinal kurulumdan geriye kalan tek şey, kurucusu Şeyh Müslüheddin Vefa'nın türbesidir; türbe 896 hicri ⁦(1491 m)⁩ tarihlidir {cite:freely-ottoman-architecture-2011 p. 199}.
 
-'Şeyh Wafaa, zamanının en ünlü alimlerinden biriydi ve yetmiş İslam ilmininde bilgili olduğu söylenir, ancak erken yaşta kendini yoksullara adamaya karar verdi ve mahalledeki yoksulların—hala Wafaa olarak adlandırılan—yiyecek ve barınak bulduğu bir koleji kurdu. Şeyh Wafaa, İstanbul'un en sevilen halk azizlerinden biri oldu ve insanlar hâlâ mezarına dua etmeye geliyor.' {cite:freely-ottoman-architecture-2011 p.214}
+## Türbe ve Külliye
+Asıl cami 1491'den önce inşa edilmişti ama tamamen yıkıldı ve yerine yirminci yüzyılın yetmişli yıllarında mevcut bina yapıldı; Freely'ye göre mimari açıdan değeri yoktur {cite:freely-ottoman-architecture-2011 p. 199}. Şeyh Vefa Külliyesi'nde cami ve türbenin yanı sıra bir imam, bir ilkokul, bir tekkeli medrese ve bir hamam da vardı; bunları vakıf olarak bırakmıştır {cite:freely-ottoman-architecture-2011 p. 199}.
+
+## Şeyh Vefa
+Şeyh Vefa, çağının en ünlü âlimlerindendi; yetmiş İslami bilimin tümünde usta olduğu söylenir, ama hayatının başında kendini yoksullara adamaya karar vermiştir {cite:freely-ottoman-architecture-2011 p. 199}. Külliyesinde mahallenin yoksulları — bugün de hâlâ Vefa adıyla tanınır — yiyecek ve barınak buluyordu {cite:freely-ottoman-architecture-2011 p. 199}. Şeyh Vefa İstanbul'un en popüler İslami velilerinden biri oldu ve yerel cemaat, dualarının bereketi için hâlâ türbesine gelmektedir {cite:freely-ottoman-architecture-2011 p. 199}.
+
+## Araştırmacılar İçin Notlar
+- Okunan kaynak: John Freely, «A History of Ottoman Architecture», madde 4.7; taranmış sayfa 214 ⁦(basılı 199)⁩.
+- Freely mevcut cami binasını «mimari değeri yok» diye tanımlar; müze maddesi yalnızca orijinal kurulumdan kalan türbeye odaklanır.
+- «Şeyh Müslüheddin Vefa» adı, Freely'nin türbe bağlamında verdiği addır; bu yol üzerinde bağımsız bir kaynakla doğrulanmadı.

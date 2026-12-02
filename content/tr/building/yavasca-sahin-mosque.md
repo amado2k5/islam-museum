@@ -2,11 +2,24 @@
 id: building/yavasca-sahin-mosque
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/yavasca-sahin-mosque.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-9-i18n)', model: 'SWE-2', run: 'devin-building-9-mt', source: 'content/ar/building/yavasca-sahin-mosque.md'}
 ---
 
-## Sonuç
-'Yuvaşğa Şahin Camii, Uzun Pazar Caddesi'nden Altın Boynuz'a kadar inen eski camilerin ilkidir. Yöşı Şahin Paşa, fetih sırasında Fatih filosunun komutanıydı ve bu camiyi kısa süre sonra inşa etti, ancak kesin tarihi bilinmemektedir. Cami 1908 yılında büyük ölçüde yandı ve 1950'de iyi restore edildi.' {cite:freely-ottoman-architecture-2011 p.145}
+## Özet
+Yavaşça Şahin Camii, [[place/istanbul|İstanbul]]'da Altın Boynuz sahil şeridine inen Uzunçarşı Caddesi üzerinde yer alır ve koy'a doğru inen bir yürüyüşte karşılaşılan ilk eski camidir {cite:freely-ottoman-architecture-2011 p. 129-130}.
 
-'Burası, cephe kemeri iki kubbeyi geçmeyen, girişi sağ kubbenin altından eksenden kaydırılmış ve kendine özgü bir tarza sahip erken cami grubunun bir parçasıdır. İçeride, sekizgen bir plaka üzerinde kör kubbesi olan kare bir oda vardır ve bu kaide, altıgen bir taban oluşturan bir dizi üçgen üzerinde durur; portikosu girişi nedeniyle restore edilmemiştir.' {cite:freely-ottoman-architecture-2011 p.145}
+## Kurucu ve Tarih
+Yavaşça Şahin Paşa, fetih günlerinde [[person/mehmed-ii|Sultan Mehmed Fatih]]'in donanmasında komutandı; camiyi kısa bir süre sonra inşa ettirdi, ancak kesin tarihi bilinmiyor {cite:freely-ottoman-architecture-2011 p. 129-130}. 1908 yangınında ağır hasar gördü ama 1950'de iyi biçimde restore edildi {cite:freely-ottoman-architecture-2011 p. 130}.
+
+## Mimari Tip
+Cami, kendine özgü bir tip oluşturan küçük bir erken dönem cami grubuna girer: ön revak iki kubbeden fazla değildir, bu yüzden giriş kapısı ortadan kaydırılarak sağ kubbenin altına yerleştirilmiştir {cite:freely-ottoman-architecture-2011 p. 130}. İçeride, kör kubbesi ⁦(blind dome)⁩ sekizgen bir silindir üzerinde duran kare bir mekân vardır; silindir, on altıgen bir taban oluşturan bir üçgen sırasına dayanır {cite:freely-ottoman-architecture-2011 p. 130}.
+
+## Revakın Akıbeti
+Freely'nin deyişiyle bu durumlarda ön revak, alandaki bir «dükkân istilası» yüzünden restore edilmemiştir {cite:freely-ottoman-architecture-2011 p. 130}.
+
+## Araştırmacılar İçin Notlar
+- Okunan kaynak: John Freely, «A History of Ottoman Architecture», madde 4.2; taranmış sayfalar 145-146 ⁦(basılı 129-130)⁩.
+- Müze kaydı camiyi «iki kubbeli revak ve kaydırılmış girişli camiler grubu» olarak tanımlar; bu, Freely'nin kendine özgü tip tanımıyla örtüşür.
+- Freely cami için «fetihten hemen sonra» ifadesinin ötesinde bir tarih vermemiştir; bu nedenle belirli bir kuruluş tarihi kanıtlanmaz.
