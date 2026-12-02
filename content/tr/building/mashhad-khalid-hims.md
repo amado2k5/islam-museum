@@ -2,16 +2,19 @@
 id: building/mashhad-khalid-hims
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/mashhad-khalid-hims.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-2 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/building/mashhad-khalid-hims.md}
 ---
-## Özet
-Hums [[place/homs|dışındaki bir sahne]] halk tarafından Halid bin el-Velid [[person/khalid-ibn-al-walid|'e atfedilmektedir]]. {cite:umari-masalik-1924 p. 219}
+
+## Sonuç
+Hums dışındaki bir sahne halk tarafından Halid bin el-Velid'e atfedilmektedir; İbn Fadlallah el-Omari bu atfederi kesin bir şekilde reddetmektedir {cite:umari-masalik-1924 p. 259}.
 
 ## Yaş düzeltmesi
-İbn Fadlallah el-Umari bu atfederi kesin olarak reddeder. Ömer ibn el-Hattab'ın Halid'i Homs'tan kovduğu ve onu Medine'ye atadığı, orada öldüğü ve Ömer öldükten sonra bulunduğu belirtilir. {cite:umari-masalik-1924 p. 219}
+Al-'Umari der ki: Bir mezar Homs'un dışında olduğu söylenir, ancak bu doğru değildir; aksine, belirli bir görüşe göre Halid ibn Yezid bin Muaviyah'dır. {cite:umari-masalik-1924 p. 259}. Ömer bin el-Hattab'ın Halid'i Homs'tan izole edip Medine'ye atadığını, burada öldüğünü ve Umar'ın ölümünden sonra bulunduğunu açıklar {cite:umari-masalik-1924 p. 259}.
 
-Al-Omari, mezarın Halid bin Yezid bin Muaviye'ye ait olduğuna inanır. {cite:umari-masalik-1924 p. 219}
+## Dizini onayla
+Kitabın dizininde şöyle deniyor: "Hums dışındaki Halid bin Yezid el-Emevi'nin mezarı (ve halk burayı Halid bin el-Velid'in mezarı olarak kabul eder, bu bir hatadır)." {cite:umari-masalik-1924 p. 27}.
 
-## Kaynağa ihtiyaç duyulan
-Burada mezarın sahibi hakkında başka bir görüş belirtilmemiştir ve ek bir kaynağa ihtiyaç vardır.
+## Araştırmacılar İçin Notlar
+- Kaynak: Masalik al-Absar fi Mamalik al-Amsar, Ahmad Zaki Paşa tarafından düzenlenmiş, cilt 1, 1924 baskısı, Survey s. 259 (basılı 231) ve Index of Survey s. 27.
+- Tarayıcı tarafından numaralandırılan sayfalar kaynak kaydına göre atıf yapılır.
