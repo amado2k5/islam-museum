@@ -2,8 +2,11 @@
 id: person/abbad-ibn-ziyad
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abbad-ibn-ziyad.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-mt-b, source: "content/en/person/abbad-ibn-ziyad.md"}
 ---
-## Visión general
-Abbad ibn Ziyad asaltó la frontera de la India desde Sistán. Llegó a Sinarud y Kush, cruzó el desierto y conquistó Kandahar tras la muerte de algunos musulmanes. Observó que los gorros de sus habitantes eran altos y mandó fabricarlos con el mismo diseño, por lo que se les llamó «al-Abbadiyya». {cite:futuh-buldan-maarif-1407}
+## Panorama
+Abbad ibn Ziyad lanzó una incursión desde Sistán contra la frontera de la India. Llegó a Sinarud y Kush, cruzó el desierto y conquistó Qandahar después de que algunos hombres musulmanes hubieran sido muertos. Vio que los gorros de sus habitantes eran altos y mandó confeccionar otros según el mismo modelo, por lo que fueron llamados «al-Abbadiyya». {cite:futuh-buldan-maarif-1407}
+
+## En al-A'lam de al-Zirikli
+Al-Zirikli lo nombra Abbad ibn Ziyad ibn Abihi, Abu Harb, un emir que vivió en Basora, y data su muerte en el año 100 de la Hégira (718 d. C.). {cite:al-aalam vol. 3 p. 257} Dice que Mu'awiya lo nombró gobernador de Sistán en el año 53 de la Hégira, desde donde atacó tierras de la India, y que estuvo en Siria en tiempos de Abd al-Malik ibn Marwan. {cite:al-aalam vol. 3 p. 257}

@@ -2,8 +2,11 @@
 id: person/al-walid-ibn-utba-ibn-abi-sufyan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-walid-ibn-utba-ibn-abi-sufyan.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-mt-b, source: "content/ar/person/al-walid-ibn-utba-ibn-abi-sufyan.md"}
 ---
 ## Ringkasan
-Al-Walid ibn Utbah ibn Abi Sufyan berdoa kepada [[person/muawiya-ibn-yazid|Muawiyah ibn Yazid]] agar perintah itu menjadi miliknya setelahnya. Ketika ia dewasa untuk kedua kalinya, ia ditikam dan jatuh mati sebelum solat selesai. {cite:muruj-al-dhahab p.70}
+Al-Walid bin Utbah bin Abi Sufyan menjadi imam shalat jenazah atas [[person/muawiya-ibn-yazid|Muawiyah bin Yazid]] agar urusan kekhalifahan jatuh kepadanya setelah itu. Ketika ia mengucapkan takbir kedua, ia ditikam dan jatuh meninggal sebelum shalat selesai. {cite:muruj-al-dhahab p.70}
+
+## Dalam Syadharat adz-Dzahab
+Ibnu al-Imad menyebutnya di antara mereka yang wafat pada tahun 64 H dan menyatakan bahwa al-Walid bin Utbah bin Abi Sufyan bin Harb meninggal karena wabah. {cite:shadharat-dhahab vol. 1 p. 287} Ia menggambarkannya sebagai seorang yang dermawan dan penyantun, menyebutkan bahwa ia ditunjuk untuk kekhalifahan setelah Yazid, dan bahwa ia pernah menjabat sebagai gubernur Madinah beberapa kali. {cite:shadharat-dhahab vol. 1 p. 287}

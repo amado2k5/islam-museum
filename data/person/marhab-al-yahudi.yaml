@@ -28,5 +28,5 @@ relations:
   - { type: born_in, target: place/khaybar }
   - { type: member_of, target: group/jews-of-khaybar }
   - { type: participated_in, target: event/battle-of-khaybar, role: "فارس خيبر المقتول في المبارزة أمام علي", sources: [source/mubarakpuri-raheeq, source/sahih-muslim] }
-sources: [source/mubarakpuri-raheeq, source/sahih-muslim, source/ibn-hisham-sira]
+sources: [source/mubarakpuri-raheeq, source/sahih-muslim, source/ibn-hisham-sira, source/islamweb-sira-marhab, source/tdv-amir-b-sinan]
 status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum p. 370" }

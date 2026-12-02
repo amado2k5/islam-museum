@@ -9,13 +9,13 @@ label:
 roles: [muhaddith]
 gender: male
 summary:
-  ar: "بطاقة أولية لنور الدين عتر، المحدث الشامي وأستاذ الحديث في دمشق؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Nur al-Din Itr, the Damascene hadith scholar and teacher; his entry is not yet checked on the page."
-  es: "Ficha preliminar para Nur al-Din Itr, el erudito y maestro de hadices de Damasco; su entrada aún no ha sido verificada en la página."
-  fr: "Fiche de brouillon pour Nur al-Din Itr, érudit et enseignant damascène du hadith; son entrée n'est pas encore cochée sur la page."
-  ur: "نورالدین عطر کے لیے ڈرافٹ کارڈ، دمشقی عالم حدیث اور استاد؛ اس کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Levantlı hadis âlimi ve Şam'daki hadis profesörü Nureddin Attar için ön hazırlık kartı; çevirisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Nour al-Din Attar, ulama hadis Levant dan profesor hadis di Damaskus; terjemahannya belum ditinjau di halaman tersebut."
+  ar: "نور الدين عتر الحلبي، عالم حديث ورئيس قسم علوم القرآن والسنة في كلية الشريعة حتى سنة 2002م، وُلد في حلب سنة 1937م وتوفي في 23 سبتمبر 2020م."
+  en: "Nur al-Din Itr al-Halabi, a hadith scholar and head of the Qur'an and Sunna sciences department in a Faculty of Sharia until 2002, born in Aleppo in 1937 and died on 23 September 2020."
+  es: "Nur al-Din Itr al-Halabi, erudito en hadiz y jefe del departamento de ciencias del Corán y la Sunna en una facultad de sharía hasta 2002, nacido en Alepo en 1937 y fallecido el 23 de septiembre de 2020."
+  fr: "Nur al-Din Itr al-Halabi, savant du hadith et chef du département des sciences du Coran et de la Sunna dans une faculté de charia jusqu'en 2002, né à Alep en 1937 et mort le 23 septembre 2020."
+  ur: "نور الدین عتر الحلبی، حلب کے محدث اور 2002ء تک شریعہ فیکلٹی میں قرآن و سنت علوم کے شعبے کے سربراہ؛ حلب میں 1937م میں پیدا ہوئے اور 23 ستمبر 2020م کو وفات پائی۔"
+  tr: "Halep doğumlu hadis âlimi Nureddin Itr el-Halebî; 2002 yılına kadar bir Şeriat Fakültesi'nde Kur'an ve Sünnet İlimleri Bölümü başkanlığı yaptı. 1937'de doğdu, 23 Eylül 2020'de vefat etti."
+  id: "Nur al-Din Itr al-Halabi, ulama hadis dan kepala Jurusan Ilmu Al-Qur'an dan Sunnah di Fakultas Syariah hingga 2002; lahir di Aleppo pada 1937 dan wafat pada 23 September 2020."
 wings: [people]
 regions: [levant-iraq]
 periods: [period/contemporary-era]
@@ -25,7 +25,7 @@ relations:
   - { type: born_in, target: place/aleppo, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q41183)" }
   - { type: died_in, target: place/damascus, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q3766)" }
   - { type: buried_in, target: place/shekh-rislan-cemetry, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q104706527)" }
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/islamsyria-nur-al-din-itr, source/islamonline-nur-al-din-itr-2020, source/naseemalsham-nur-al-din-itr]
 external_ids:
   wikidata: Q99540872
   viaf: "33315567"
@@ -36,7 +36,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1
 occupations:
   - job: job/muhaddith

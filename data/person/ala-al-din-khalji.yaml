@@ -11,17 +11,17 @@ names:
 roles: [sultan]
 gender: male
 summary:
-  ar: "بطاقة أولية لعلاء الدين الخلجي، سلطان دلهي الذي وسّع السلطنة إلى الدكن ورد المغول، ورد في وصف مرجعي مفتوح ⁦(ويكي البيانات)⁩. لم تُراجع ترجمته في تاريخ الإسلام لحسن إبراهيم على الصفحة بعد، لذلك لا تُذكر هنا تواريخ."
-  en: "Draft card for Alauddin Khalji, the Delhi sultan who extended the sultanate to the Deccan and repelled the Mongols, named from an open reference description (Wikidata); his entry in Hasan Ibrahim's Tarikh al-Islam is not yet checked on the page, so no dates are given."
-  es: "Ficha de borrador para Alauddin Khalji, el sultán de Delhi que extendió el sultanato hasta el Decán y repelió a los mongoles, cuyo nombre proviene de una descripción de referencia abierta (Wikidata); su entrada en el Tarikh al-Islam de Hasan Ibrahim aún no ha sido verificada en la página, por lo que no se proporcionan fechas."
-  fr: "Fiche d'identité d'Alauddin Khalji, sultan de Delhi qui étendit le sultanat jusqu'au Deccan et repoussa les Mongols, d'après une description de référence ouverte (Wikidata); son entrée dans le Tarikh al-Islam de Hasan Ibrahim n'est pas encore vérifiée sur la page, donc aucune date n'est indiquée."
-  ur: "دہلی کے سلطان علاؤالدین خلجی کے لیے ڈرافٹ کارڈ جس نے سلطنت کو دکن تک بڑھایا اور منگولوں کو پسپا کیا، جس کا نام کھلے حوالہ کی تفصیل ⁦(وکی ڈیٹا)⁩ سے رکھا گیا؛ حسن ابراہیم کی تاریخ الاسلام میں ان کا داخلہ ابھی تک صفحہ پر چیک نہیں کیا گیا ہے، اس لیے کوئی تاریخ نہیں دی گئی ہے۔"
-  tr: "Delhi Sultanı Alauddin al-Khalji'nin Dekkan ve Babürlere genişlettiği ön kart ve açık referans tanımında (Wikidata) yer almaktadır. Hasan İbrahim'in İslam Tarihi eserinin çevirisi henüz sayfada incelenmemiştir, bu yüzden tarihler burada belirtilmemiştir."
-  id: "Kartu awal Alauddin al-Khalji, Sultan Delhi yang memperluas Kesultanan ke Deccan dan Mughal, dan muncul dalam deskripsi referensi terbuka (Wikidata). Terjemahannya atas History of Islam karya Hasan Ibrahim belum ditinjau di halaman tersebut, sehingga tanggal-tanggal tidak disebutkan di sini."
+  ar: "علاء الدين الخلجي ⁦(ت 715هـ/1316م)⁩، سلطان دلهي من أواخر 1296م إلى 1316م، ردّ غزوات المغول وضمّ كجرات وراجستان وأخضع ممالك الجنوب."
+  en: "Ala al-Din Khalji (d. 715 AH, 1316 CE), sultan of Delhi from late 1296 to 1316, who repelled the Mongol invasions, conquered Gujarat and Rajasthan and reduced the southern kingdoms to vassalage."
+  es: "Ala al-Din Khalji (m. 715 AH, 1316 EC), sultán de Delhi desde finales de 1296 hasta 1316, que repelió las invasiones mongolas, conquistó Guyarat y Rayastán y redujo los reinos del sur a la condición de vasallos."
+  fr: "Ala al-Din Khalji (m. 715 AH, 1316 EC), sultan de Delhi de la fin de 1296 à 1316, qui repoussa les invasions mongoles, conquit le Gujarat et le Rajasthan et réduisit les royaumes du Sud au statut de vassaux."
+  ur: "علاؤالدین خلجی ⁦(ت 715ھ/1316م)⁩، 1296ء کے اواخر سے 1316ء تک دہلی کے سلطان، جنہوں نے منگول یلغاروں کو پسپا کیا، گجرات اور راجستھان فتح کیے اور جنوبی ریاستوں کو باج گزار بنایا۔"
+  tr: "Delhi Sultanı Alâeddin Halacî (ö. 715 H./1316), 1296'nın sonundan 1316'ya kadar hüküm sürdü; Moğol istilalarını püskürttü, Gucerat ve Racastan'ı fethetti ve güney krallıklarını vasal duruma getirdi."
+  id: "Ala Al-Din Khalji (w. 715 H, 1316 M), Sultan Delhi dari akhir 1296 hingga 1316, yang menghalau invasi Mongol, menaklukkan Gujarat dan Rajasthan, serta menjadikan kerajaan-kerajaan selatan bawahan."
 wings: [people]
 regions: [south-asia]
 periods: [period/crusades-ayyubid-mamluk]
-sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata]
+sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata, source/tdv-alaeddin-halaci, source/britannica-ala-al-din-khalji, source/wikipedia-alauddin-khalji-en]
 external_ids:
   wikidata: Q335362
   viaf: "38469568"
@@ -32,7 +32,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0007
 status:
-  review: draft
+  review: published
   completeness: 1
 born: { edtf: "1266", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Barani (Tarikh-i Firuz Shahi) Agrees with Wikidata Q335362 (P569, a statement without a reference), item revision 2563769216, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "1316", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Barani (Tarikh-i Firuz Shahi) Agrees with Wikidata Q335362 (P570, a statement without a reference), item revision 2563769216, read on 13 November 2026.", sources: [source/wikidata] }

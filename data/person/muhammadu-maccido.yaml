@@ -20,6 +20,6 @@ relations:
   - { type: ruled_over, target: polity/sokoto-caliphate, sources: [source/wikidata] }
   - { type: successor_of, target: person/ibrahim-dasuki, sources: [source/wikidata] }
 external_ids: { wikidata: Q224939 }
-sources: [source/wikidata, source/wikidata-muhammadu-maccido]
+sources: [source/wikidata, source/wikidata-muhammadu-maccido, source/guardian-sultan-of-sokoto-2006, source/wikipedia-en-muhammadu-maccido]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium); khulafa lane, plan 30" }
 provenance: { generated_by: "Devin (SWE-2 Medium)", run: "khulafa-roster-batch", note: "Roster record seeded from the cited sources; enrichment follows the lane." }

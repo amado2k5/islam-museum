@@ -2,10 +2,18 @@
 id: person/abu-al-hasan-al-marini
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-al-hasan-al-marini.md}
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-g-mt-c, source: "content/ar/person/abu-al-hasan-al-marini.md" }
 ---
 ## Özet
-Fas Sultanı Ebu el-Hasan Ali bin Osman el-Marini, kendisini Müslümanların Prensi, Toprakların Sultanı ve İki Düşmanın Koruyucusu olarak tanımlamıştır. El-Maqri, kendi el yazısıyla üç Kur'an yazdığını, bunları hacıların olduğu üç camiye gönderdiğini ve onlar için vakıflar bağışladığını belirtir. [[person/al-nasir-muhammad-ibn-qalawun|Kral el-Nasir bin Kalavun]]'a değerli taşlar hediye etti ve İbn Nabata el-Masri [[person/ibn-nubata-al-misri|'nin kuruluşundan bir imza]] aldı. {cite:nafh-tib-maqqari p.403-404}
+Ebü'l-Hasan Ali b. Osman el-Merînî, Fas sultanı; kendisine «Müslümanların emiri», «İki Kıyının Sultanı» ve «İki Sınırın Koruyucusu» lakaplarını vermiştir. Makkarî, onun kendi el yazısıyla üç Kur'an nüshası yazıp yolculuk yapılan üç mescide gönderdiğini ve bunlara vakıflar bağışladığını anlatır. Ayrıca [[person/al-nasir-muhammad-ibn-qalawun|Melik en-Nâsır b. Kalâvûn]]'a değerli taşlardan bir armağan göndermiş, ona [[person/ibn-nubata-al-misri|İbn Nübâte el-Mısrî]]'nin kaleme aldığı bir tevkî yazmıştır. {cite:nafh-tib-maqqari p.403-404}
 
-El-Makri bu Kur'anlardan birini, yani Kudüs'teki Kur'an'ı gördüğünü söyler. Krallıkta on yıl yedi gün kaldığını, sonra oğlu [[person/abu-inan-faris|Ebu İnan'a vefat]] ettiğini belirtir. {cite:nafh-tib-maqqari p.404}
+Makkarî, bu nüshalardan birini, Kudüs'te bulunanı gördüğünü söyler. Onun on yıl yedi gün hükümdarlık yaptığını, ardından oğlu [[person/abu-inan-faris|Ebû İnan]] lehine görevinden alındığını belirtir. {cite:nafh-tib-maqqari p.404}
+
+## Adı ve hayat tarihi
+Türk İslâm Ansiklopedisi adını şöyle verir: Ebü'l-Hasan el-Mansûr Billâh Ali b. Osman b. Yakub el-Merînî. {cite:tdv-ebul-hasan-el-merini s.v. EBÜ'l-HASAN el-MERÎNÎ}
+Doğum tarihinin 692 H. ⁦(1293 M.)⁩ veya 697 H. ⁦(1297-1298 M.)⁩ olduğunu söyler. {cite:tdv-ebul-hasan-el-merini s.v. EBÜ'l-HASAN el-MERÎNÎ}
+Ölümünü 23 Rebîü'l-Âhir 752 H. ⁦(19 Haziran 1351 M.)⁩ tarihine koyar. {cite:tdv-ebul-hasan-el-merini s.v. EBÜ'l-HASAN el-MERÎNÎ}
+
+## Kaynaklar
+- [[source/tdv-ebul-hasan-el-merini|EBÜ'l-HASAN el-MERÎNÎ — TDV İslâm Ansiklopedisi]]

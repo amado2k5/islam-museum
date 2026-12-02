@@ -9,13 +9,13 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لسونن أمبل ⁦(رضي رحمة الله علي)⁩، شيخ جاوة من التسعة الأولياء الذي علّم في أمبل دنتا قرب سورابايا في القرن الخامس عشر، توفي سنة ١٤٨١م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Sunan Ampel (Raden Rahmat Ali), the Javanese shaykh of the Nine Saints who taught at Ampel Denta near Surabaya in the fifteenth century, d. 1481; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Sunan Ampel (Raden Rahmat Ali), el shaykh javanés de los Nueve Santos que enseñó en Ampel Denta, cerca de Surabaya, en el siglo XV, fallecido en 1481; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de projet pour Sunan Ampel (Raden Rahmat Ali), le cheikh javanais des Neuf Saints qui enseigna à Ampel Denta près de Surabaya au XVe siècle, décédé en 1481; l'entrée biographique n'est pas encore vérifiée sur la page."
-  ur: "سنن امپل ⁦(رادن رحمت علی)⁩ کے لیے ڈرافٹ کارڈ، نو سنتوں کے جاوانی شیخ جنہوں نے پندرہویں صدی میں سورابایا کے قریب امپل ڈینٹا میں پڑھایا، ڈی۔ 1481; بائیوگرافیکل اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "On beşinci yüzyılda Surabaya yakınlarındaki Ambel Danta'da ders veren Dokuz Aziz arasında yer alan Java Şeyhi Sunen Ambel'in (Allah rahmet edelin) ön kartı 1481 yılında ölmüştür; önemli şahsiyetlerin sözlüklerinde adı geçmektedir ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan Sunen Ambel (semoga Allah mengasihani beliau), Sheikh Jawa di antara Sembilan Orang Suci yang mengajar di Ambel Danta dekat Surabaya pada abad kelima belas, wafat pada tahun 1481 M; ia disebutkan dalam kamus tokoh-tokoh terkenal dan biografinya belum pernah ditinjau di halaman tersebut."
+  ar: "سونن أمبل ⁦(رادين رحمة)⁩، من دعاة الإسلام في جاوة؛ تذكر الرواية الجاوية أنه وُلد سنة 1401م ودخل جاوة سنة 1443م وأقام معهداً دينياً في أمبل دنتا بسورابايا، ويُقدَّر أنه توفي سنة 1481م."
+  en: "Sunan Ampel (Raden Rahmat), a preacher of Islam in Java; Javanese tradition says he was born in 1401, entered Java in 1443 and founded a religious school at Ampel Denta in Surabaya, and he is estimated to have died in 1481."
+  es: "Sunan Ampel (Raden Rahmat), predicador del islam en Java; la tradición javanesa dice que nació en 1401, llegó a Java en 1443 y fundó una escuela religiosa en Ampel Denta, en Surabaya; se calcula que murió en 1481."
+  fr: "Sunan Ampel (Raden Rahmat), prédicateur de l'islam à Java ; la tradition javanaise dit qu'il naquit en 1401, arriva à Java en 1443 et fonda une école religieuse à Ampel Denta, près de Surabaya ; on estime qu'il mourut en 1481."
+  ur: "سونن امپل ⁦(رادن رحمت)⁩، جاوا میں اسلام کے داعی؛ جاوانی روایت کے مطابق وہ 1401م میں پیدا ہوئے، 1443م میں جاوا پہنچے اور سورابایا کے قریب امپل ڈینٹا میں ایک دینی مدرسہ قائم کیا، اور ان کی وفات کا تخمینہ 1481م ہے۔"
+  tr: "Java'da İslam davetçisi Sunen Ambel (Raden Rahmat); Cava geleneğine göre 1401'de doğdu, 1443'te Java'ya geldi, Surabaya'da Ampel Denta'da dinî bir okul kurdu ve 1481'de vefat ettiği tahmin edilmektedir."
+  id: "Sunan Ampel (Raden Rahmat), pendakwah Islam di Jawa; tradisi Jawa menyebut ia lahir pada 1401, masuk Jawa pada 1443 dan mendirikan lembaga pendidikan agama di Ampel Denta, Surabaya; wafatnya diperkirakan pada 1481."
 wings: [people]
 regions: [southeast-asia]
 periods: [period/crusades-ayyubid-mamluk]
@@ -24,7 +24,7 @@ died: { edtf: "1481", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: born_in, target: place/champa, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q216786)" }
   - { type: buried_in, target: place/sunan-ampel-cemetery, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q56229615)" }
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/islamic-center-sunan-ampel-2017, source/cogent-rofiq-muharram-2024]
 external_ids:
   wikidata: Q6684511
   viaf: "72988051"
@@ -35,5 +35,5 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0026
 status:
-  review: draft
+  review: published
   completeness: 1

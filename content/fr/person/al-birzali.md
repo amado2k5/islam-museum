@@ -2,12 +2,18 @@
 id: person/al-birzali
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-birzali.md
+translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-mt-b, source: "content/en/person/al-birzali.md"}
 ---
-## Dans al-Durar al-Kamina d’Ibn Hajar
-[[person/ibn-hajar-al-asqalani|Ibn Hajar]] consacre une notice à al-Qasim ibn Muhammad al-Birzali, Alam al-Din, hafiz de Damas : né en jumada al-ula 665 H, il voyagea à Alep, Baalbek, en Égypte et au Hedjaz, et les maîtres qu’il entendit étaient plus de deux mille. {cite:durar-kamina-jil-1993 3/237} Il écrivit une histoire poursuivant Abu Shama à partir de l’année de sa propre naissance. {cite:durar-kamina-jil-1993 3/238} Ibn Hajar cite al-Dhahabi le décrivant comme véridique, fiable, attaché à la sunna et comme l’homme qui lui fit aimer le hadith. {cite:durar-kamina-jil-1993 3/238} {cite:durar-kamina-jil-1993 3/239} Il mourut loin de chez lui sur la route de La Mecque le 4 dhu al-hijja 739 H. {cite:durar-kamina-jil-1993 3/239}
+## Chez Ibn Hajar, al-Durar al-Kamina
+[[person/ibn-hajar-al-asqalani|Ibn Hajar]] consacre une notice à al-Qasim ibn Muhammad al-Birzali, Alam al-Din, le hafiz de Damas : né en Jumada al-Ula 665 AH, il voyagea à Alep, Baalbek, en Égypte et au Hijaz, et ses maîtres dont il avait reçu l'enseignement par audition étaient plus de deux mille. {cite:durar-kamina-jil-1993 3/237} Il écrivit une histoire faisant suite à celle d'Abu Shama, à partir de l'année de sa propre naissance. {cite:durar-kamina-jil-1993 3/238} Ibn Hajar cite al-Dhahabi le qualifiant de véridique, de digne de confiance et de partisan de la Sunna, et d'homme qui lui fit aimer le hadith. {cite:durar-kamina-jil-1993 3/238} {cite:durar-kamina-jil-1993 3/239} Il mourut loin de chez lui, sur la route de La Mecque, le 4 Dhu al-Hijja 739 AH. {cite:durar-kamina-jil-1993 3/239}
+
+## Chez az-Zirikli, al-A'lam
+Az-Zirikli le nomme al-Qasim ibn Muhammad ibn Yusuf ibn Muhammad ibn Abi Yudas al-Birzali al-Ishbili puis al-Dimashqi, Abu Muhammad, Alam al-Din, savant en hadith et historien, et situe sa vie de 665 à 739 AH (1267 à 1339 apr. J.-C.). {cite:al-aalam vol. 5 p. 182} Il dit que sa famille venait de Séville, qu'il naquit à Damas et qu'il visita l'Égypte et le Hijaz. {cite:al-aalam vol. 5 p. 182} Il écrivit une histoire en continuation de celle d'Abu Shama, menée jusqu'à l'an 738 AH, et classa les noms de ceux dont il avait entendu et de ceux qui lui donnèrent une ijaza au cours de ses voyages, environ trois mille, en rassemblant leurs biographies en deux livres, l'un long et l'autre court. {cite:al-aalam vol. 5 p. 182} Parmi ses autres ouvrages figurent al-Wafayat, al-Shurut, les thulathiyyat du Musnad d'Ahmad, le Mukhtasar al-Mi'a al-Sabi'a et al-Awali al-Musnada. {cite:al-aalam vol. 5 p. 182}
+
+Az-Zirikli le décrit comme savant, de bon caractère et agréable en société ; il dirigea l'école al-Nuriyya et la Dar al-Hadith de Damas, légua ses livres et une bonne propriété en aumône, et mourut en état d'ihram à Khulays, entre les deux villes saintes. Sa nisba le rattache à Barzala, un clan berbère. {cite:al-aalam vol. 5 p. 182}
+
+## Chez Ibn al-Imad, Shadharat al-Dhahab
+Ibn al-Imad le mentionne parmi les morts de l'an 739 AH : le hafiz Alam al-Din al-Qasim ibn Muhammad ibn Yusuf ibn Muhammad al-Birzali al-Shafi'i. {cite:shadharat-dhahab vol. 8 p. 214} Il cite al-Dhahabi disant qu'il fut l'imam et hafiz, le muhaddith de Syrie et l'auteur du Tarikh et du Mu'jam al-Kabir ; sa première audition eut lieu en 673 AH, alors qu'il avait dix ans ; il légua tous ses livres, laissa un tiers de ses biens en testament et accomplit cinq pèlerinages. {cite:shadharat-dhahab vol. 8 p. 215}
+
+Il cite Ibn Qadi Shuhba disant qu'il naquit en 663 AH, tandis que l'éditeur note que, dans un manuscrit, Ibn Qadi Shuhba a biffé « trois » et écrit de sa main « cinq », soit 665 AH. {cite:shadharat-dhahab vol. 8 p. 215} Il étudia le fiqh auprès de Taj al-Din al-Fazari et fut son compagnon, dirigea les écoles de hadith al-Nuriyya et al-Nafisiyya, et écrivit son Tarikh en continuation de celui d'Abu Shama, en sept volumes. {cite:shadharat-dhahab vol. 8 p. 215} Il cite le Mu'jam d'al-Dhahabi le qualifiant d'imam, de hafiz précis, véridique et digne de foi, d'historien de son temps et de muhaddith de Syrie, dont les maîtres, par ijaza et par audition, dépassaient trois mille. {cite:shadharat-dhahab vol. 8 p. 215} Il mourut en état d'ihram à Khulays, en Dhu al-Hijja, à soixante-quatorze ans et quelques mois. {cite:shadharat-dhahab vol. 8 p. 216}

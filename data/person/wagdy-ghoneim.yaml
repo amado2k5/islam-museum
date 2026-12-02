@@ -20,7 +20,7 @@ summary:
   ur: "مصری واعظ اور امام، 1951 میں اسکندریہ میں پیدا ہوئے، مصر اور بیرونِ مصر اپنے دینی خطبات اور دروس کے لیے مشہور؛ وہ مصری اسلامی تحریک کے حلقوں میں سرگرم رہے۔ اسابیل آرکائیو میں ان کے آٹھ سلسلے محفوظ ہیں جن میں «الأخلاق الحميدہ»، «سلوک المسلم الملتزم» اور «مبادئ التوحید کی شرح» شامل ہیں۔"
   es: "Predicador e imán egipcio, nacido en Alejandría en 1951, conocido por sus conferencias y lecciones religiosas en Egipto y en el extranjero; fue miembro activo del movimiento islámico egipcio. El archivo Assabile conserva ocho series de sus lecciones grabadas, entre ellas «Al-Akhlaq al-Hamidah» (Ética noble), «Suluk al-Muslim al-Multazim» (La conducta del musulmán comprometido) y «Un comentario sobre los principios del tawhid»."
   fr: "Prédicateur et imam égyptien, né à Alexandrie en 1951, il était connu pour ses conférences et ses enseignements religieux en Égypte et à l'étranger; il était actif au sein du mouvement islamique égyptien. Les archives Assabile conservent huit séries de ses enseignements enregistrés, parmi lesquels « Al-Akhlaq al-Hamidah » (la noble éthique), « Suluk al-Muslim al-Multazim » (la conduite du musulman engagé) et un commentaire sur les principes du tawhid."
-  tr: "1951'de İskenderiye'de doğan Mısırlı vaiz ve imam olan Sabel, Mısır'da ve yurtdışında verdiği dersler ve dini derslerle ünlüydü. Mısır'daki İslami hareketin saflarında aktifti; Asabel arşivi \"İyi Ahlak\", \"Müslümanların Davranışları\" ve \"Tek Tanrıcılık İlkeleri Üzerine Yorumlar\" dahil olmak üzere sekiz ders serisini korur."
+  tr: "1951'de İskenderiye'de doğan Mısırlı vaiz ve imam Vecdi Gunaym, Mısır'da ve yurt dışında verdiği dini dersler ve konferanslarla tanınmaktadır; Mısır'daki İslami hareketin saflarında aktifti. Asabel arşivi onun sekiz ders serisini saklamaktadır; bunlar arasında \"İyi Ahlak\" (Al-Akhlaq al-Hamidah), \"Bağlı Müslümanın Davranışı\" ve \"Tevhid İlkelerine Şerhler\" yer alır."
   id: "Seorang pengkhotbah dan imam Mesir, lahir di Alexandria pada tahun 1951, ia terkenal karena kuliah dan pelajaran agamanya di Mesir dan luar negeri. Ia aktif dalam gerakan Islam di Mesir; arsip Asabel menyimpan delapan rangkaian pelajaran termasuk \"Moral Baik,\" \"Perilaku Muslim yang Berkomitmen,\" dan \"Komentar atas Prinsip Monoteisme.\""
 roles: [preacher, imam]
 wings: [people, today]
@@ -37,11 +37,11 @@ faith:
     note: "Neither the Arabic nor the English Wikipedia article names a school of law or creed, and Wikidata has no religion statement; his affiliation with the Muslim Brotherhood movement is a political affiliation, not a fiqh school. Recorded as unknown under the publication-standard faith rule."
     sources: [source/wikipedia-wagdy-ghoneim-ar, source/wikipedia-wagdy-ghoneim-en, source/wikidata-wagdy-ghoneim]
 external_ids: { wikidata: "Q7959185" }
-sources: [source/wikipedia-wagdy-ghoneim-ar, source/wikipedia-wagdy-ghoneim-en, source/wikidata-wagdy-ghoneim, source/assabile-wagdy-ghoneim]
+sources: [source/wikipedia-wagdy-ghoneim-ar, source/wikipedia-wagdy-ghoneim-en, source/wikidata-wagdy-ghoneim, source/assabile-wagdy-ghoneim, source/atlantic-council-constitution-party-complaint-2012, source/jadaliyya-morsi-criminal-court-referral-2013]
 provenance:
   layer: own-research
   source: "Arabic Wikipedia «وجدي غنيم» (revision 76268003), English Wikipedia 'Wagdy Abd el-Hamied Mohamed Ghoneim' (revision 1380658458) and Wikidata Q7959185 (revision 2537500251), each read through the MediaWiki/Wikidata APIs on 17 November 2026; the Assabile speaker page https://www.assabile.com/wagdy-ghoneim and the el-akhlaq-el-hameeda ep01-ep02 transcripts (pass5-qwen, engine Qwen3-ASR oddadmix/qwen3-asr-1.7b-arabic-dialectal-v2, 30-second windows, read through the loop-collapsing reader)."
   generated_by: "Devin (packet drafter)"
   model: claude-opus-4.6
   run: assabile-ghoneim-akhlaq-1
-status: { review: draft, generated_by: "Devin (packet drafter); run assabile-ghoneim-akhlaq-1" }
+status: { review: published, generated_by: "Devin (packet drafter); run assabile-ghoneim-akhlaq-1" }
