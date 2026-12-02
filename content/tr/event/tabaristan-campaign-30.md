@@ -2,20 +2,17 @@
 id: event/tabaristan-campaign-30
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/tabaristan-campaign-30.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-01, source: content/ar/event/tabaristan-campaign-30.md}
 ---
+## Özet
+Bu yıl [[person/said-ibn-al-as|Sa'id ibn al-As ibn Sa'id ibn al-As ibn Umayya]] [[place/tabaristan|Tabaristan]]'ı fethetti, zira bu güne kadar hiç kimse burayı fethetmemişti. {cite:kamil-ibn-al-athir vol. 2 p. 480} Bölümün başlığı «Said bin El-As'ın Taberistan'ı Fethi»dir ve otuzuncu yılın olaylarını anlatır. {cite:kamil-ibn-al-athir vol. 2 p. 480} Öne sürüldüğü gibi, Ömer'in halifeliği döneminde bu konuda daha önce bahsedilmiş ve İsbahd'ı Ömer zamanında malına sahip olan Salih Suveyd bin Mukren'in idare ettiği belirtilmiştir. {cite:kamil-ibn-al-athir vol. 2 p. 480} Bu görüşe göre, Said onu [[place/kufa|Kufa]]'den fethetti otuzuncu yılda. {cite:kamil-ibn-al-athir vol. 2 p. 480}
 
-## Sonuç
-30. yılda, Said ibn al-As, Kufe'den Tabaristan'a baskın düzenledi. İbn el-Athir, Tabaristan'ın o yıla kadar kovulmadığını ve Peygamber'in bazı sahabelerinin {cite:kamil-ibn-al-athir p.480} onunla birlikte olduğunu belirtti.
+## Marsiyesi ve yanındaki kişiler
+Onunla birlikte Hasan ve Hüseyin, İbn Abbas, İbn Ömer bin el-Hattab ve Abdullah bin Amr bin el-As vardı. {cite:kamil-ibn-al-athir vol. 2 p. 480} Ayrıca onunla birlikte Hz. Peygamber'in sahabelerinden Hudeyfe bin Yeman ve İbn Zebîr ve bazı kişiler de vardı. {cite:kamil-ibn-al-athir vol. 2 p. 480} Abdullah bin Amr, Basra'dan [[place/khurasan|Horasan]]'a gitmek üzere yola çıktı; ancak Saîd ondan önce davranarak [[place/nishapur|Nişapur]]'a indi. {cite:kamil-ibn-al-athir vol. 2 p. 480} Saîd [[place/qumis|Kumlar]]'a indi, ki bu hudeyfe'nin Nahavend’den sonra sulh yaptığı yerdir. {cite:kamil-ibn-al-athir vol. 2 p. 480}
 
-## Açılma anlaşmazlığı ve Tamisa'nın hikayesi
-İbn al-Athir, Tabaristan'ın fethi hakkındaki eski anlaşmazlığı anlar: İsbahbadh'ın, Ömer döneminde Suweyd bin Muqrin'i cömertçe verdiği servet yüzünden uzlaştırdığını ve Sa'id'in şimdi otuz {cite:kamil-ibn-al-athir p.480} yılında buraya saldırdığını belirtir. Bu savaşta Sa'id ile birlikte Hasan, Hüseyin, İbn Abbas, İbn Ömer, Hudhayfah ibn al-Yaman, İbn al-Zubeyr, Abdullah ibn Amr ibn al-As ve bazı yoldaşlar vardı; Sa'id Qumis'te yerleşti, orada barış yapıldı, sonra Jurcan'a geldi, iki yüz bin kişiyle barıştı, ardından Tabaristan'dan deniz kenarında Jurcan'a bitişik Tumaysa'ya geldi. Oradaki halkı onunla savaştı, o da onları korku duasında yönlendirdi ve Hudhayfah ona savaşırken bunu nasıl yapacağını öğretti {cite:kamil-ibn-al-athir p.480}. Onları kuşattı, onlar da güvenlik istedi, bu yüzden tek bir adamın bile öldürülmemesi şartıyla onları verdi. Sonra kaleyi ele geçirdi ve içindekileri kontrol altına aldı. Sa'id ayrıca 'Namiyya'yı ele geçirdi; burası bir şehir değil, bir çöldür {cite:kamil-ibn-al-athir p.481}. Yusuf ibn Umar'ın büyükbabası Muhammed ibn al-Hakam ibn Ebi Akil savaşta öldü, ardından Said geri döndü ve Ka'b bin Ceil {cite:kamil-ibn-al-athir p.481} onu övdü.
+## Gorgan ve Tamisah
+Sonra [[place/jurjan|Gorgan]]'a geldi ve onları iki yüz bin karşılığında barıştırdı. {cite:kamil-ibn-al-athir vol. 2 p. 480} Sonra Tamise'ye geldi, buralar tamamen Tebrestan'dan olup Gercan'a deniz üzerinden bitişiktir. {cite:kamil-ibn-al-athir vol. 2 p. 480} Halkı onunla savaştı, o ise korku namazı kıldı, Huzeyfe'ye namazın nasıl kılındığını bildirdi, onlar savaşırken. {cite:kamil-ibn-al-athir vol. 2 p. 480} O gün Said bir adamı kılıçla boynundan vurdu, kılıç dirseğinin altından çıktı. {cite:kamil-ibn-al-athir vol. 2 p. 480} Onları kuşattı, güvenlik istediler, o da onlara kimseyi öldürmeyeceği şartıyla izin verdi. {cite:kamil-ibn-al-athir vol. 2 p. 480} Başka bir rivayette ise kale fethedildi ve adamların hepsi öldürüldü, yalnız bir kişi hariç. {cite:kamil-ibn-al-athir vol. 2 p. 481}
 
-## Genç ziyaretçiler için
-Osman döneminde, Sa'id ibn al-As adında bir komutan, bir grup yoldaşıyla birlikte Kufa'dan Hazar Denizi'ndeki Tabaristan'a doğru yola çıktı. Jurjan halkıyla barıştı, Tumaysa yakınlarında savaştı ve ardından geri döndü.
-
-## Araştırmacılar İçin Notlar
-- Kaynak: İbn al-Athir'in El-Kamil, Hasat Araştırmaları (kamil-tarikh/02-163053), ss. 480-481, otuz yılın olayları bölümünde.
-- Ankette şöyle deniyor: "Bu yıla kadar kimse fethetmedi." Buna rağmen, İbn el-Athir, Ömer döneminde Suveyd bin Muqrin'in yaptığı El-İsbahbdh antlaşmasından bahseder; anlaşmazlık rapor edildiği gibi bildirilmiştir.
-- Tarih kartındaki not s. 484 gösteriyordu; metin s. 480-481 olarak okunuyordu.
+## Barıştan sonra
+Cürgen halkı bazen yüz bin, bazen iki yüz bin, bazen de üç yüz bin vergi alıyordu. {cite:kamil-ibn-al-athir vol. 2 p. 481} Ve derlerdi ki: Bu bizim sulhumuz, belki bunu engellerler, sonra da kaçınırlar ve kâfir olurlar. {cite:kamil-ibn-al-athir vol. 2 p. 481} Böylece Horasan yolu Kumis yönünden büyük bir korku dışında kapanmış oldu. {cite:kamil-ibn-al-athir vol. 2 p. 481} Kumis tarafından yolu ilk açan kişi, Horasan valisi olduğu zaman Kuteybe bin Müslim oldu. {cite:kamil-ibn-al-athir vol. 2 p. 481}

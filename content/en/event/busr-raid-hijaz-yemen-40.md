@@ -2,16 +2,22 @@
 id: event/busr-raid-hijaz-yemen-40
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-01d", source: "source/kamil-ibn-al-athir, vol. 2 pp. 732–735 (Dar al-Kitab al-Arabi 2012 scan)" }
 ---
 ## Overview
-In 40 AH [[person/muawiya-ibn-abi-sufyan|Mu'awiya]] sent [[person/busr-ibn-abi-artat|Busr ibn Abi Artat]] with three thousand men to the Hijaz and Yemen. {cite:kamil-ibn-al-athir p.732-733}
+Ibn al-Athir enters the year 40 with a section on Busr ibn Abi Artat's raid on the Hijaz and Yemen. {cite:kamil-ibn-al-athir vol. 2 p. 732} Mu'awiya sent Busr, of Amir ibn Lu'ayy, with three thousand men. {cite:kamil-ibn-al-athir vol. 2 p. 732} He reached [[place/medina|Medina]], where Ali's governor Abu Ayyub al-Ansari fled to Kufa, and entered unopposed. {cite:kamil-ibn-al-athir vol. 2 p. 732}
 
-## In Medina and Mecca
-Busr entered Medina, and the governor for Ali, Abu Ayyub al-Ansari, had left it. He mounted the pulpit and called out the clans of the Ansar by name. Ibn al-Athir quotes him as saying that had it not been for Mu'awiya's instruction to him, he would not have left a single adult male in it. The people were forced to give the oath, and Jabir ibn Abd Allah gave his allegiance out of fear, after consulting Umm Salama. He then marched to Mecca, and Abu Musa al-Ash'ari left it, and its people were coerced. {cite:kamil-ibn-al-athir p.732-733}
+## Medina
+On its minbar he called out Ya Dinar, Ya Najjar, Ya Zurayq, naming Ansar clans and saying he had known him the day before, then asking where he was, meaning Uthman. {cite:kamil-ibn-al-athir vol. 2 p. 732} He told the Banu Salima they had no safe conduct until they brought Jabir ibn Abdullah. {cite:kamil-ibn-al-athir vol. 2 p. 732} Jabir went to Umm Salama, calling the bay'a one of error and fearing death, then gave it. {cite:kamil-ibn-al-athir vol. 2 p. 732} He demolished houses, went to [[place/mecca|Mecca]] where Abu Musa fled, and compelled the bay'a. {cite:kamil-ibn-al-athir vol. 2 p. 732}
 
-## In Yemen
-Busr reached Yemen, from which its governor, Ubayd Allah ibn al-Abbas, had departed. He killed its governor Abd Allah ibn Abd al-Madan and his son, and killed the two young sons of Ubayd Allah. The report says that a man of Kinana fought to defend them until he was killed, and that a woman of Kinana addressed Busr, rejecting the killing of the two boys. {cite:kamil-ibn-al-athir p.732-733}
+## Yemen
+In [[place/yemen|Yemen]] Ali's governor Ubaydallah ibn Abbas fled to Kufa; Busr killed Ali's deputy Abdullah ibn Abd al-Madan al-Harithi and his son, and Ubaydallah's two small sons, Abd al-Rahman and Qatam. {cite:kamil-ibn-al-athir vol. 2 p. 732} A Kinani offered his life for the two and was killed; a Kinana woman asked why he killed them, saying such killing was not done in the Jahiliyya or in Islam. {cite:kamil-ibn-al-athir vol. 2 p. 733}
 
-## Ali's expedition
-Ali sent [[person/jariya-ibn-qudama|Jariya ibn Qudama al-Sa'di]] with two thousand men, and Wahb ibn Mas'ud with two thousand more. Busr and his companions left, and Jariya followed him to Mecca. Then Busr returned to Medina, while Abu Hurayra was leading the people in prayer, and he left it. Its people gave their allegiance to al-Hasan ibn Ali after the death of his father. The report says that the mother of the two boys lost her reason, and used to cry out at the pilgrimage seasons. {cite:kamil-ibn-al-athir p.732-733}
+## Ali's counter-raid
+Busr killed several of Ali's partisans in Yemen, and Ali sent Jariya ibn Qudama and Wahb ibn Mas'ud with two thousand each. {cite:kamil-ibn-al-athir vol. 2 p. 733} Jariya reached Najran, killed Uthman's partisans there, and Busr fled. {cite:kamil-ibn-al-athir vol. 2 p. 733} Jariya followed him to Mecca and demanded the bay'a for the commander of the faithful. {cite:kamil-ibn-al-athir vol. 2 p. 733} They asked whom to give it to now he had perished, and gave it to the one to whom Ali's partisans had given it, out of fear. {cite:kamil-ibn-al-athir vol. 2 p. 733}
+
+At Medina Abu Hurayra fled from him, and Jariya took the bay'a for al-Hasan ibn Ali before returning to Kufa. {cite:kamil-ibn-al-athir vol. 2 p. 733}
+
+## The mother and the other report
+Their mother lost her mind with grief and recited verses about them at the seasons. {cite:kamil-ibn-al-athir vol. 2 p. 733} Others say the march was in the year 42. {cite:kamil-ibn-al-athir vol. 2 p. 735}

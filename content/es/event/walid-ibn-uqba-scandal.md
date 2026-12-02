@@ -2,8 +2,20 @@
 id: event/walid-ibn-uqba-scandal
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/walid-ibn-uqba-scandal.md" }
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-es-2026-12-01, source: content/en/event/walid-ibn-uqba-scandal.md}
 ---
 ## Visión general
-'Uthman destituyó a al-Walid b. 'Uqba de Kufa y nombró a Sa'id b. al-'As. Al-Walid había sido querido durante cinco años, con su puerta sin portón, hasta que Ibn al-Haysaman al-Khuza'i fue muerto y el testimonio de Abu Shurayh hizo que los asesinos fueran ejecutados a la puerta del palacio, lo cual protegió a al-Walid. Entonces unos testigos juraron que bebía vino: algunos dijeron que dirigió la oración del alba ebrio, rezó cuatro y preguntó «¿os doy más?»; Ibn Mas'ud respondió «hoy no hemos tenido de ti nada sino aumento». Llevado ante 'Uthman, fue azotado cuarenta veces; 'Ali se contuvo diciendo que el Profeta y Abu Bakr habían azotado cuarenta y 'Uthman ochenta, y luego ordenó que le arrancaran la khamisa, y 'Abd Allah b. Ja'far dio los golpes {cite:kamil-ibn-al-athir p. 477-478}.
+En este año [[person/uthman-ibn-affan|Uthman ibn Affan]] destituyó a [[person/al-walid-ibn-uqba|al-Walid ibn Uqba ibn Abi Mu'ayt]] de [[place/kufa|Kufa]] y nombró a [[person/said-ibn-al-as|Sa'id ibn al-As ibn Sa'id ibn al-As ibn Umayya]] sobre ella. {cite:kamil-ibn-al-athir vol. 2 p. 477} El aviso está encabezado 'Mención de la destitución de al-Walid de Kufa y el nombramiento de Sa'id'. {cite:kamil-ibn-al-athir vol. 2 p. 477} Ibn al-Athir registra que al-Walid era querido por la gente y así permaneció durante cinco años, y su casa no tenía puerta. {cite:kamil-ibn-al-athir vol. 2 p. 477}
+
+## El camino al despido
+Los jóvenes de Kufa irrumpieron en la casa de Ibn al-Haysuman al-Khuza'i y se lanzaron sobre él en gran número. {cite:kamil-ibn-al-athir vol. 2 p. 477} Avisado de ellos, salió contra ellos con la espada y gritó, y Abu Shurayh al-Khuza'i los despreció. {cite:kamil-ibn-al-athir vol. 2 p. 477} Abu Shurayh les gritó, pero no le hicieron caso y mataron a Ibn al-Haysuman. {cite:kamil-ibn-al-athir vol. 2 p. 477} Abu Shurayh y su hijo testificaron contra ellos; al-Walid escribió a Uthman, y Uthman escribió que fueran ejecutados. {cite:kamil-ibn-al-athir vol. 2 p. 477} Los mató en la puerta del palacio, y por esta razón se entregó a la qasama. {cite:kamil-ibn-al-athir vol. 2 p. 477} Luego llegó la noticia a algunos hombres de Kufa de que al-Walid y Abu Zubayd estaban bebiendo vino. {cite:kamil-ibn-al-athir vol. 2 p. 477} Se levantaron, tomaron a hombres de Kufa con ellos, irrumpieron y no vieron nada. {cite:kamil-ibn-al-athir vol. 2 p. 477} Jundab y un grupo con él fueron a [[person/abdullah-ibn-masud|Abdullah ibn Mas'ud]] y dijeron que al-Walid se dedicaba al vino. {cite:kamil-ibn-al-athir vol. 2 p. 477} Ibn Mas'ud dijo que lo que se nos oculta no lo perseguimos. {cite:kamil-ibn-al-athir vol. 2 p. 478}
+
+## El testimonio y el azote
+Abu Zaynab, Abu Muwarri y otros hablaron con al-Walid, y cuando él durmió, tomaron su sello y se fueron a Medina. {cite:kamil-ibn-al-athir vol. 2 p. 478} Le dijeron a Uthman que había bebido vino; preguntaron si testificaban que lo habían visto beber, dijeron que no. {cite:kamil-ibn-al-athir vol. 2 p. 478} Dijeron: se lo exprimimos de la barba mientras vomitaba vino. {cite:kamil-ibn-al-athir vol. 2 p. 478} Uthman ordenó a Sa'id ibn al-As y él lo azotó, y eso generó enemistad entre sus dos casas. {cite:kamil-ibn-al-athir vol. 2 p. 478}
+
+## La corrección de la fuente
+La fuente luego se corrige a sí misma: la versión auténtica es que Abdallah ibn Ja'far ibn Abi Talib lo azotó cuarenta veces. {cite:kamil-ibn-al-athir vol. 2 p. 478} Porque Ali ordenó a su hijo al-Hasan que lo azotara; al-Hasan dijo: que quien tomó su lado frío tome su lado caliente. {cite:kamil-ibn-al-athir vol. 2 p. 478} Ali dijo: Uthman lo azotó ochenta, y cada uno es una sunna, y esto es más querido para mí. {cite:kamil-ibn-al-athir vol. 2 p. 478}
+
+## Otro relato de la causa
+Se dice que al-Walid se emborrachó y lideró a la gente de Kufa en la oración del amanecer con cuatro rakas, luego se volvió hacia ellos y dijo: ¿les doy más? {cite:kamil-ibn-al-athir vol. 2 p. 478} Cuando Uthman se enteró de que al-Walid había bebido vino, lo destituyó y nombró a Sa'id ibn al-As ibn Umayya. {cite:kamil-ibn-al-athir vol. 2 p. 479}
