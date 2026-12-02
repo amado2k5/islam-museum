@@ -2,8 +2,20 @@
 id: place/mankath-yemen
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/mankath-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/mankath-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## Ringkasan
-Mankath, juga ditulis sebagai Mankait, adalah tempat di mana [[person/al-hadi-yahya-al-rassi|Al-Hadi]] menetap setelah [[place/al-akhtut-yemen|naskah-naskah]], di mana berita syahid disampaikan oleh dua orang, dan ia tinggal di sana selama berhari-hari {cite:sira-hadi-ila-al-haqq p.213}. Kemudian Abu al-Ashira datang kepadanya dan menunjuk Abdullah [[person/abdullah-ibn-al-husayn-al-futayimi|ibn al-Husayn al-Futaimi]] {cite:sira-hadi-ila-al-haqq p.214}. Tidak ada koordinat untuknya dalam buku, dan Museum juga tidak dapat menebaknya. Lihat [[event/al-hadi-at-mankath-the-witnessed-case-and-the-man-put-to-death-288|Al-Hadi bersama Mankath]].
+Mankats adalah tempat di Yaman; al-Hadi berhenti di sana setelah al-Akhtut pada 288 H, tinggal beberapa hari, lalu berangkat ke Jayshan dan mengangkat Abdullah bin al-Husain al-Fatimi sebagai walinya di Mankats.
+
+## Lokasi dan latar
+Penyebutan Mankats muncul dalam Sîrah pada perjalanan al-Hadi dari Dhamâr melalui al-Akhtut menuju Sanaa, dalam rangkaian peristiwa tahun 288 H; teks menulisnya «Manakîth», «Mankats», dan «Manakat» dalam ejaan yang berbeda.
+
+## Dalam teks
+al-Hadi berjalan hingga singgah di al-Akhtut; penduduk negeri berkumpul kepadanya dan ia menasihati mereka, dan negeri itu fasik karena Ibrahim bin Khalaf tinggal di sana; ia tinggal di sana beberapa hari lalu berangkat ke Manakîth dan singgah di sana {cite:sira-hadi-ila-al-haqq printed pp. 212-213}. al-Hadi tinggal di Mankats beberapa hari {cite:sira-hadi-ila-al-haqq printed p. 213}. Lalu al-Hadi berangkat bersama Abu al-'Ashirah bin al-Rawiyyah; ia mengangkat Abdullah bin al-Husain al-Fatimi sebagai wali Mankats dan memerintahkannya bertakwa kepada Allah serta menyeru kebaikan dan mencegah kemungkaran; al-Hadi berjalan hingga singgah di Jayshan {cite:sira-hadi-ila-al-haqq printed p. 214}.
+
+## Catatan untuk verifier
+- Sumber yang dibaca: Sîrah al-Hâdî ilâ al-Haqq (tahkik Suhail Zakkâr), teks digital lokal.
+- Ejaan berbeda-beda di tempat-tempat antara Manakîth, Mankats, dan Manakat; judul entri «Mankats».

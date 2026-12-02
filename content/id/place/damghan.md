@@ -2,14 +2,20 @@
 id: place/damghan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/damghan.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/damghan.md", translation: "machine (unreviewed)" }
 ---
+
 ## Ringkasan
-Damgan adalah ibu kota Qumis dekat Julius. Yaqut dilaporkan memiliki banyak mata air yang mengairi sekitar seratus desa, dan tiga kotanya terkenal dengan apel. {cite:farghani-elements-astronomy p. 435}
+Damghan adalah ibu kota provinsi Qumis; Golius dalam catatan pinggirnya pada al-Farghani menggambarkannya sebagai kota terbesar dan terpadat provinsi itu, terletak di dataran yang dikelilingi gunung dan dialiri air dari gunung-gunung, serta terkenal dengan apelnya.
 
-Golius mengutip Saeed bin Ali Al-Jurjani yang mengatakan bahwa Damghan adalah ibu kota Qumis, dengan bujur 89 derajat 30 menit dan lintang 36 derajat 30 menit, angka yang perlu ditinjau dalam gambar halaman. {cite:farghani-elements-astronomy p. 435}
+## Lokasi dan latar
+Damghan muncul dalam catatan pinggir Latin pada edisi Golius atas Elementa al-Farghani dalam uraian provinsi Qumis (Comis), yang terletak antara Khurasan dan wilayah pegunungan Parthia, antara Semnan dan Bistam.
 
-Kota ini terletak di dataran yang dikelilingi pegunungan, dan Yaqut menyebutkan bahwa dari salah satu gunung tersebut, hampir seratus mata air muncul yang mengairi seratus desa. {cite:farghani-elements-astronomy p. 435}
+## Dalam teks
+Golius berkata bahwa di tengah provinsi Qumis terletak Damghan, kota terbesar dan terpadatnya; ia berada di dataran yang dikelilingi gunung dan dialiri airnya, serta ia menyebut dari satu gunung memancar sekitar seratus anak sungai menuju ladang-ladang {cite:farghani-elements-astronomy p. 435}. Ia menambahkan bahwa apel — yang dinisbahkan kepada Qumis itu sendiri serta Damghan dan Bistam — adalah salah satu buah terbaik di wilayah berair itu dan dibawa ke negeri Parthia {cite:farghani-elements-astronomy pp. 435-436}. Catatan Wikidata memperkenalkan Damghan dengan pengenal Q720053 {cite:wikidata Q720053}.
 
-Qumis terkenal dengan apelnya dan diangkut ke Parthia. Diketahui bahwa apel Qumis, Damghan, dan Baltam (Bastam) termasuk yang terbaik di wilayah tersebut. {cite:farghani-elements-astronomy p. 436}
+## Catatan untuk verifier
+- Sumber yang dibaca: edisi Latin Golius atas Elementa al-Farghani (Amsterdam 1669), teks digital lokal; catatan pinggir Latin diriwayatkan dari Yaqut.
+- Koordinat entri diambil dari Wikidata untuk kesesuaian nama dan belum diverifikasi lapangan.

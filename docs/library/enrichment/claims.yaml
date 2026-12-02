@@ -759,6 +759,27 @@ claims:
     agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
     state: done
     date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-building-7
+    gap: prose
+    class: building
+    slugs: [al-kadhimiya-mosque, itimad-ud-daulah-tomb, sidi-abderrahman-mosque-algiers, hagia-sophia-iznik, lusail-stadium, sandal-bedesten, uzunkopru-bridge, wadi-us-salaam, qasr-sindad, qasr-zaydan]
+    agent: "Devin subagent (prose-gaps building-7)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-place-5
+    gap: prose
+    class: place
+    slugs: [sawhan-najran, mihran, al-darb-banu-rabia-yemen, sabur, jazirat-ibn-umar, al-furat-city, sabal-sanaa-yemen, gao, marj-dabiq, kaskar, al-fur-medina, yarmuk, philippines, nakla-al-yamaniya, ghayman-sanaa-yemen]
+    agent: "Devin subagent (prose-gaps place-5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-object-5
+    gap: prose
+    class: object
+    slugs: [kaaba-key-nuhad-es-said-13th-century, kaaba-key-nuhad-es-said-740, kas-minai, tiraz-zahir, balata-turkiya-13, balata-zahra, balata-zawj-1266, balatat-izniq-1600, bayt-bijapur, beaker-va-829, bir-toledo, bottle-va-340297, bottle-va-624, bottle-va-77052, bowl-va-209609]
+    agent: "Devin subagent (prose-gaps object-5)"
+    state: done
+    date: "2026-12-02"
   - id: c-20261202-prose-gaps-claude-person-13
     gap: prose
     class: person
@@ -785,5 +806,10 @@ claims:
     class: person
     slugs: [qutb-al-din-al-rawandi, nuaymi, muhdhab-al-din-al-rumi, muhammad-ibn-najah, muhammad-ibn-ishaq-al-fakihi, muhammad-ibn-abd-allah-ibn-al-barqi, jamal-al-din-al-sakuni, ibrahim-ibn-hamdan-al-taghlibi, ibn-yunus-al-hanbali, ibn-wakil-al-aqlishi, ibn-malik-al-hamawi, ibn-faraj-historian]
     agent: "localmodel (Ollama local models)"
+  - id: c-20261202-prose-gaps-devin-place-6
+    gap: prose
+    class: place
+    slugs: [al-ghayl-al-bawn-yemen, alab-sanaa-yemen, afqayn-yemen, al-rahba-sanaa, damghan, mankath-yemen, tawwaj, zabwa-sanaa-yemen, al-akhtut-yemen, al-bawn-yemen, al-kudr, al-numays-allaf-yemen, atwa-yemen, balis, dabil]
+    agent: "Devin subagent (prose-gaps place-6)"
     state: done
     date: "2026-12-02"

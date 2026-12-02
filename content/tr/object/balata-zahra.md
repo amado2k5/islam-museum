@@ -2,9 +2,15 @@
 id: object/balata-zahra
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/object/balata-zahra.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-5-i18n)", model: "SWE-2", run: devin-object-5-mt, source: "content/ar/object/balata-zahra.md" }
 ---
+## Genel bakış
+New York Metropolitan Museum of Art'ta «Tile with Floral and Cloud-band Design» ⁦(çiçek ve bulut şeridi desenli fayans)⁩ başlıklı bir fayans, envanter numarası 02.5.91; müze onu yaklaşık 1578'e tarihler ve malzemesi «şeffaf sır altına çok renkli çizim yapılmış stonepaste ⁦(taş hamuru çamuru)⁩»dır {cite:met-open-access}.
 
-## Özet
-Çiçekler ve Çin bulutlarıyla kaplı boyalı bir Iznik seramik karo, yaklaşık 1578. Metropolitan Sanat Müzesi'nde korunmaktadır. {cite:met-open-access}
+## Sınıflandırma ve edinim
+Müze parçayı İslâm Sanatı bölümü altında «Ceramics-Tiles» olarak sınıflandırdı; kaydında 1902'de William B. Osgood Field'dan hediye olduğu ve kamu malı ⁦(public domain)⁩ olduğu işaretlenmiştir {cite:met-open-access}. Okunan kayıtta usta adı yoktur ve kültür alanı taşımaz, ancak coğrafi alanları onu [[place/iznik|İznik]], Türkiye'de yapılmış olarak işaretler {cite:met-open-access}.
+
+## Doğrulayıcılar için notlar
+- Okunan kaynak: 444897 numaralı parçanın Met açık kaydı ⁦(CC0)⁩; okunan alanlarda daha geniş bir sanat betimlemesi yoktur, bu yüzden kayıt yalnızca belirttiği metni taşır.

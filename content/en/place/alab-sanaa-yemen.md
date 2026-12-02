@@ -1,11 +1,21 @@
 ---
 id: place/alab-sanaa-yemen
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: en
+translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6)", model: "Devin", run: devin-place-6, source: "Sirat al-Hadi ila al-Haqq (ed. Suhayl Zakkar)" }
 ---
-## Overview
-A place called Alab where [[person/al-hadi-yahya-al-rassi|al-Hadi]] met the men in Sha'ban 288 AH ([[event/al-hadi-fights-at-alab-and-al-jud-under-bayt-bus-288]]) {cite:sira-hadi-ila-al-haqq p.228}; it has a fort in which [[person/abu-al-atahiya-ibn-bishr|Abu al-Atahiya]] spent the night before Tuesday in Shawwal ([[event/abu-al-atahiya-holds-the-fort-of-alab-and-the-fight-at-hidayn-288]]), and al-Hadi rode to it with his horse on the second Friday after the Fitr to face the people of [[place/bayt-bus-sanaa-yemen|Bayt Bus]] ([[event/the-raid-on-the-gate-of-sanaa-during-the-fitr-sermon-and-the-sortie-to-alab-288]]) {cite:sira-hadi-ila-al-haqq p.232}.
 
-## Detail
-The book gives neither its distance from Sana'a nor coordinates; it says that at the first fight al-Hadi met the men there without having drawn up his army.
+## Summary
+Alab is a place and fort near Sana'a to which al-Hadi marched in Sha'ban 288 AH and routed the enemy there; in Shawwal of the same year Abu al-Atahiya spent the night of Tuesday in its fort, and al-Hadi later marched his army to it.
+
+## Location and context
+The episode is told in the Sirat al-Hadi among the events of 288 AH, during al-Hadi's campaigns around Sana'a after entering the city; the place lay close enough to Sana'a to serve as a point of interception.
+
+## In the texts
+Al-Hadi set out on Saturday, six days into Sha'ban, until he reached a place called Alab, where he met the enemy and the battle was joined without any array on his part; God granted him victory and routed them {cite:sira-hadi-ila-al-haqq printed p. 228}. On Monday, five days into Shawwal, al-Hadi ordered Abu al-Atahiya to go out with an army to the fort of Alab, where he spent the night of Tuesday {cite:sira-hadi-ila-al-haqq printed p. 232}. Al-Hadi then went out with his whole army, taking his cavalry and most of his men to Alab, where they met the people of Bayt Baws and the two hosts descended on those at Nuqm {cite:sira-hadi-ila-al-haqq printed p. 232}.
+
+## Curatorial notes
+- Source read: Sirat al-Hadi ila al-Haqq (ed. Suhayl Zakkar), local OCR.
+- "Abu al-Atahiya" in the sira is Abdullah ibn Bishr, one of Yemen's kings and governor of Sana'a and its districts.

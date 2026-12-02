@@ -2,17 +2,20 @@
 id: building/sidi-abderrahman-mosque-algiers
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/newcomb-decorative-tiles-north-africa-1929, p. 27"
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-7-i18n)", model: "SWE-2", run: devin-building-7-mt, source: "content/ar/building/sidi-abderrahman-mosque-algiers.md" }
 ---
-## خلاصہ
-مسجد سیدی عبد الرحمن [[place/algiers|الجزائر]] میں ہے۔ [[person/rexford-newcomb|نیوکومب]] اس کے ساتھ 1108 اور 1697 کے اعداد دیتے ہیں، جن میں پہلا بظاہر ہجری سال ہے جو دوسرے کے مطابق ہے۔ {cite:newcomb-decorative-tiles-north-africa-1929 p.27}
 
-## ٹائلیں
-نیوکومب اسے شہر کی ان عمارتوں میں گنتے ہیں جو خزفی آرائش سے سب سے زیادہ مالا مال ہیں، اور کہتے ہیں کہ اس کی آرائش میں، حتیٰ کہ ملحقہ قبرستان میں بھی، ٹائلوں کا بکثرت استعمال ہے۔ {cite:newcomb-decorative-tiles-north-africa-1929 p.27}
+## خلاصہ
+[[place/algiers|الجزائر]] میں سیدی عبد الرحمٰن الثعالبی کا مسجد، جسے نیوکومب نے ١١٠٨-١٦٩٧ کی تاریخ کے ساتھ درج کیا جیسے وہ چھپی ہے، اس کی سجاوٹ اور اس کے ملحقہ قبرستان میں بھی سرامک ٹائلوں کا کثیر استعمال ہے {cite:newcomb-decorative-tiles-north-africa-1929 p. 27}۔
+
+## سرامک ٹائلیں
+نیوکومب الجزائر اور تلمسان کو الجزائر کے فنی سرامک فن کے دو اہم ترین مراکز قرار دیتا ہے اور کہتا ہے کہ الجزائر کی بہترین ٹائل سازی کا پیداوار ان دونوں میں پائی جاتی ہے {cite:newcomb-decorative-tiles-north-africa-1929 p. 26}۔ سیدی عبد الرحمٰن کے مسجد کے بارے میں وہ لکھتا ہے کہ «یہاں تک کہ اس کے ملحقہ قبرستان میں بھی» وہ سجاوٹ کے لیے ٹائلوں کا کثیر استعمال کرتا ہے {cite:newcomb-decorative-tiles-north-africa-1929 p. 27}۔
+
+## تاریخ پر نوٹ
+نیوکومب مسجد کی تاریخ «1108–1697» کے طور پر چھاپتا ہے {cite:newcomb-decorative-tiles-north-africa-1929 p. 27}؛ یہ غالباً ہجری سال کو عیسوی سال کے ساتھ جوڑتا ہے، اس لیے نہ تبدیل کیا جاتا ہے نہ درست؛ جیسا آیا ریکارڈ کیا جاتا ہے۔
+
+## محققین کے لیے نوٹس
+- پڑھا گیا ماخذ: نیوکومب، «The Decorative Tiles of North Africa» 1929، ص 26-27۔
+- کتاب شمالی افریقہ کی ٹائلوں پر ایک مختصر کتاب ہے، عمومی معماری کی تاریخ نہیں؛ مسجد کے بارے میں اس کی معلومات ٹائلوں کی سجاوٹ اور چھپی ہوئی تاریخ تک محدود ہے۔

@@ -2,8 +2,20 @@
 id: place/atwa-yemen
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/atwa-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/atwa-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## Ringkasan
-Atwa adalah tempat di mana orang-orang menyarankan [[person/al-hadi-yahya-al-rassi|al-Hadi]] untuk bangkit dari [[place/madar-yemen|Madar]], sehingga ia tinggal di sana dan tinggal berhari-hari, mengirimkan roket dari sana di Hamadan {cite:sira-hadi-ila-al-haqq p.247}. Pertemuan berlangsung pada hari Selasa, tanggal pertama Rajab {cite:sira-hadi-ila-al-haqq p.247}, {cite:sira-hadi-ila-al-haqq p.248}, [[event/the-fights-near-bayt-hadir-and-the-withdrawal-by-matara-and-madar-to-atwa-290]], [[event/al-tarif-attack-al-hadi-at-atwa-on-1-rajab-and-the-hamdani-wing-gives-way-290]]. Buku tersebut tidak menyebutkan jarak dari Madar atau koordinatnya, dan teks cetak serta gambar sesuai dengan namanya.
+ʿAtwah adalah tempat di negeri Khawlan; al-Hadi turun ke sana dari Madhr atas nasihat sahabatnya ketika pasukannya berkurang, dan tinggal beberapa hari; lalu Âl Tharif datang kepadanya pada hari pertama Rajab 290 H sehingga sayap kanannya dari kaum Hamdan kalah, dan al-Hadi kemudian gugur syahid dalam pertempuran Madhr.
+
+## Lokasi dan latar
+Berita ini muncul dalam Sîrah pada akhir tahun 290 H, ketika persediaan al-Hadi setelah peperangan-peperangan Khawlan menipis dan orang-orang memintanya pergi ke tempat yang lebih luas.
+
+## Dalam teks
+Ketika orang-orang yang bersama al-Hadi berkurang dan ia bermukim di Madhr dengan pasukan kecil, Âl Tharif bangkit dengan pasukan yang banyak hingga turun di dekatnya; orang-orang menasihatinya agar bangkit dari Madhr ke tempat yang disebut ʿAtwah; ia bangkit, turun ke sana, dan tinggal beberapa hari {cite:sira-hadi-ila-al-haqq printed p. 247}. Lalu mereka bergerak pada hari ketiga puluh — hari pertama Rajab — ke tempatnya; ia mengeluarkan pasukannya dan menyiapkannya, menjadikan kaum Hamdan di sisinya sebagai sayap kanan {cite:sira-hadi-ila-al-haqq printed p. 247}. Ketika kaum itu mendekat, ia menyerang sayap kanannya, mengusir mereka, dan membunuh sebagian {cite:sira-hadi-ila-al-haqq printed p. 248}.
+
+## Catatan untuk verifier
+- Sumber yang dibaca: Sîrah al-Hâdî ilâ al-Haqq (tahkik Suhail Zakkâr), teks digital lokal.
+- Koordinat penunjuk entri mengambil letak Madhr sebagai titik awal; letak ʿAtwah sendiri memerlukan verifikasi lapangan.

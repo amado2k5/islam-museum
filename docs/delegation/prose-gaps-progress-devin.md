@@ -486,3 +486,38 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - - 2026-12-02 packet devin-object-4: 9 entities, languages ar,en drafted (ur,tr,id from ar; fr,es from en pending MT).
 - 2026-12-02 packet devin-object-4: MT complete; check:packet PASS (63 files); verifier 73bc500a PASS after fixes; moved to verified/; applied to train branch agent/train-prose-gaps-devin-drafted-20261202-7.
 - 2026-12-02 packet devin-building-7: MT complete (70 files); check:packet PASS; verifier 5175e200 launched.
+
+### Status update (2 December 2026, place-6)
+
+- Drafted devin-place-6: 15 place entities (dabil, balis, alab-sanaa-yemen, al-ghayl-al-bawn-yemen, zabwa-sanaa-yemen, tawwaj, mankath-yemen, damghan, al-rahba-sanaa, afqayn-yemen, tinmal, rajla-najran, qumis, qandahar, manadhir); dossiers quote_check PASS on all 15 (53 facts, 0 failing); ar/en drafted; ur/tr/id from ar and fr/es from en pending. balis and damghan rest on Golius's Latin notes on al-Farghani, so their prose is proportionately thin; tinmal rests on the OCR-poor Heliopolis 1957 Ibn Khaldun scan — flagged in Curatorial notes.
+- - 2026-12-02 packet devin-place-6: 15 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
+- 2026-12-02 train 7 LANDED PR #8849 (merge 0c0346f2fd3): devin-building-8 (11 bldg) + devin-object-4 (9 objects), 140 prose files. Merge artifact in claims.yaml fixed pre-merge.
+- 2026-12-02 packet devin-building-7: verifier 5175e200 PASS after fixes; moved to verified/ (awaits next train).
+- 2026-12-02 packet devin-building-9: drafted ar/en (11); MT agents 0c174e95 (fr/es) + ab07a847 (ur/tr/id) running.
+- 2026-12-02 packet devin-place-6: drafted ar/en (20 entities — two drafting passes converged, union kept, audited consistent); manifest lists 20; MT agents launched (fr/es 4948ca5c, ur/tr/id ca341cd8).
+- 2026-12-02 packet devin-place-5: ur MT relaunched (16e00caf; first agent died after 1 file), tr/id MT ba66b878.
+- 2026-12-02 packet devin-building-9: fr/es MT done (0c174e95); ur/tr/id MT ab07a847 running.
+- 2026-12-02 launched drafting devin-place-7 (20 places, agent bcb8e254).
+- 2026-12-02 packet devin-object-5: drafted ar/en (15 museum objects, quote_check 73 facts PASS); MT agents 1f9ef7c6 (fr/es) + 925d335a (ur/tr/id) running.
+- 2026-12-02 launched drafting devin-building-10 (15 group-D monuments: Qarawiyyin, Rifai, Karatay, Alamut, Isfahan Jame..., agent 66494a1e).
+- 2026-12-02 packet devin-place-7: drafted ar/en (20 places); MT pending.
+- 2026-12-02 MT progress: place-5 ur done (15), tr/id at 6/15; place-6 ~75%; building-9 ~80%; object-5 ~50%.
+- 2026-12-02 packet devin-place-7: drafting complete (20 places, quote_check 64 facts PASS; warwar used mujam-sader-1995, khaqan/damavand discrepancies flagged); MT agents 9eeac408 (fr/es) + 8f013bdd (ur/tr/id) launched.
+- 2026-12-02 packet devin-place-5: MT complete (105 files); check:packet PASS after fixing id/sawhan "Banu al-Hamas"->"Banu Hammas" (extremism-regex false positive on historical tribe) + base_commit; verifier 5d31b916 launched.
+- 2026-12-02 packet devin-place-7: fr/es MT done (9eeac408); ur/tr/id MT 8f013bdd running.
+- 2026-12-02 packet devin-object-5: MT complete (105 files); check:packet PASS after removing source-quote ellipses in tiraz-zahir (7 files) + balata-zawj-1266 (3 files); verifier cd32d8f5 launched.
+- 2026-12-02 packet devin-place-6: MT complete (140 files); check:packet PASS; verifier 6351f6fb launched.
+- 2026-12-02 packet devin-place-7: ur/tr/id MT agent died after ~2 files; relaunched as 32705bd6 (ur) + 5ebaee6b (tr/id).
+- 2026-12-02 packet devin-building-9: ur/tr/id MT agent died at ~8/11; finisher a0731388 launched for 8 missing files.
+- 2026-12-02 packet devin-building-10: drafting in progress (10/15 ar+en written).
+- - 2026-12-02 packet devin-building-7: 10 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
+- - 2026-12-02 packet devin-place-5: 15 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
+- - 2026-12-02 packet devin-object-5: 15 entities, languages ar,en drafted (ur,tr,id from ar; fr,es from en pending MT).
+- - 2026-12-02 packet devin-place-6: 15 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
+- 2026-12-02 packet devin-building-7: LANDED PR #8852 (verifier PASS after fixes).
+- 2026-12-02 packet devin-place-5: LANDED PR #8852 (verifier PASS after fixes).
+- 2026-12-02 packet devin-object-5: LANDED PR #8852 (verifier PASS after fixes).
+- 2026-12-02 packet devin-place-6: LANDED PR #8853 (verifier 6351f6fb PASS after fact fixes).
+- 2026-12-02 packet devin-building-9: 11 entities x7 langs complete; check:packet PASS; verifier running.
+- 2026-12-02 packet devin-place-7: 20 entities; ur MT finishing (14 files).
+- 2026-12-02 packet devin-building-10: 15 entities ar/en done; fr/es + ur/tr/id MT running.

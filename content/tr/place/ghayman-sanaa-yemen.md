@@ -2,8 +2,20 @@
 id: place/ghayman-sanaa-yemen
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/ghayman-sanaa-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-5-i18n)", model: "SWE-2", run: "devin-place-5-mt", source: "content/ar/place/ghayman-sanaa-yemen.md" }
 ---
+
 ## Özet
-Ghayman adlı bir yer, halkın kampı {cite:sira-hadi-ila-al-haqq p.236} [[event/the-tabari-reinforcements-arrive-and-abdullah-and-ibn-al-ruwayya-camp-at-sabal-289]] [[place/sabal-sanaa-yemen|'in Sabl'ının karşısındaydı]], o zaman el-Hadi'nin ordusu {cite:sira-hadi-ila-al-haqq p.240} [[event/the-sortie-to-hadda-and-safa-and-abu-al-ushayra-razes-the-fort-of-ziyad-289]]) yanında kamp kurdu ve Abdullah bin el-Hüseyin ile Ebu el-Kasim, Cumada'l-Ahhirah {cite:sira-hadi-ila-al-haqq p.240} [[event/the-fight-near-ghayman-and-the-rout-of-ibn-al-ruwayya-289]] Salı akşamı savaş öncesinde Ghayman halkından malzemeyi kesmek için iki gün boyunca halkın karşısında kaldılar. Kitapta koordinatlar veya Sana'a'dan uzaklığı verilmemiştir.
+Ghaymân, [[place/sanaa|Sanaa]] yamağında bir mevzidir; Safar 289'da karşı tarafın ordusu, [[person/al-hadi-yahya-al-rassi|el-Hâdî]]'nin kardeşi ile Rebî' b. er-Ruveyyâ'nın Sabl'deki ordusunun karşısında durdu; sonra el-Hâdî'nin ordusu Ghaymân'ın yanında yerleşti ve kardeşiyle oğlu, halkının iaşesini kesmek için çıktı; Cemâziye'l-Âhir'de kavim pusu kurdu, sonra savaşa yürüdü.
+
+## Konum ve bağlam
+Sîre yazarı, el-Hâdî'nin kardeşi Abdullâh b. el-Hüseyn ile Rebî' b. er-Ruveyyâ'nın hicri 289 Safar'ında Sabl denen mevzide bulunup günlerce kaldıklarını, orada karşı tarafın Ghaymân denen mevzideki ordusuyla karşı karşıya durduklarını anlatır {cite:sira-hadi-ila-al-haqq printed p. 236}. Sonra el-Hâdî, kardeşi ve oğluyla Ehl-i Bâvûs'un karşısındaki halkı muhasara eden bir ordu çıkararak Ghaymân halkının erzakını kesmek için çıktı ve iki gün karşı tarafla karşı karşıya kaldı {cite:sira-hadi-ila-al-haqq printed p. 240}. Hicri 289 Cemâziye'l-Âhir'ünün salı akşamında kavim savaşa yürüdü ve onlar önceden pusu kurmuşlardı {cite:sira-hadi-ila-al-haqq printed p. 240}.
+
+## Metinlerde
+Yukarıdaki bütün olaylar Sîretü'l-Hâdî'nin Sabl ve Ghaymân bölümlerinden gelir; kitap bu iki mevziyi isimlerinden başka tanımaz {cite:sira-hadi-ila-al-haqq printed pp. 236, 240}.
+
+## Doğrulayıcı notları
+- Okunan kaynak: Sîretü'l-Hâdî ilâ'l-Haqq ⁦(Suhail Zekkâr tahkiki, yerel tarama)⁩.
+- Ghaymân, Sanaa'nın aşağısındaki Salih'tedir; yayından önce Mu'cemü'l-Büldân ile eşleştirme gerekir.

@@ -2,14 +2,19 @@
 id: building/lusail-stadium
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/building/lusail-stadium.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-7-i18n)", model: "SWE-2", run: devin-building-7-mt, source: "content/ar/building/lusail-stadium.md" }
 ---
+
 ## Ringkasan
-Stadion sepak bola di kota Lusail, utara Doha, dengan kapasitas tempat duduk 88.966, adalah stadion terbesar dalam kapasitas Piala Dunia 2022. {cite:qfa-lusail-stadium}
+Stadion Lusail di Lusail City, utara Doha; Asosiasi Sepak Bola Qatar menyebutnya sebagai venue Piala Dunia terbesar dari sisi kapasitas, dan desainnya terinspirasi dari perpaduan cahaya dan bayangan dalam lentera Arab tradisional {cite:qfa-lusail-stadium}.
 
-## Desain
-Dirancang terinspirasi dari perpaduan cahaya dan bayangan dalam lentera Arab tradisional. {cite:qfa-lusail-stadium}
+## Lokasi dan kapasitas
+Stadion ini terletak di Lusail City, dengan total kapasitas kursi 88,966 {cite:qfa-lusail-stadium}.
 
-## Pertandingan
-Tempat ini menjadi tuan rumah final Piala Dunia 2022 dan final Piala Arab 2025. {cite:qfa-lusail-stadium}
+## Desain dan pertandingan besar
+Asosiasi Sepak Bola Qatar menyatakan desain stadion terinspirasi dari perpaduan cahaya dan bayangan dalam lentera Arab tradisional {cite:qfa-lusail-stadium}. Stadion ini menjadi tuan rumah Final Piala Dunia FIFA 2022, Final Piala Arab 2025, dan pertandingan-pertandingan besar lainnya {cite:qfa-lusail-stadium}.
+
+## Catatan untuk Peneliti
+- Sumber yang dibaca: halaman stadion Asosiasi Sepak Bola Qatar, halaman resmi lembaga tersebut.

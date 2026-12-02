@@ -2,11 +2,20 @@
 id: place/alab-sanaa-yemen
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/alab-sanaa-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/alab-sanaa-yemen.md", translation: "machine (unreviewed)" }
 ---
-## Özet
-'Alab' adlı bir yer, [[person/al-hadi-yahya-al-rassi|el-Hadi'nin]] 288 Hicri [[event/al-hadi-fights-at-alab-and-al-jud-under-bayt-bus-288]] {cite:sira-hadi-ila-al-haqq p.228} yılında Şaban'da halkla buluştuğu bir yer, [[person/abu-al-atahiya-ibn-bishr|ayrıca Salı]] gecesini Şavval'da [[event/abu-al-atahiya-holds-the-fort-of-alab-and-the-fight-at-hidayn-288]] geçirdiği bir kale vardı. El-Hadi, Ramazan Bayramı'nın ikinci Cuma günü oraya yürüyerek [[place/bayt-bus-sanaa-yemen|Bayt al-Bus]] [[event/the-raid-on-the-gate-of-sanaa-during-the-fitr-sermon-and-the-sortie-to-alab-288]] {cite:sira-hadi-ila-al-haqq p.232} halkıyla buluştu.
 
-## Detaylar
-Kitap, Sana'a'ya olan mesafesinden veya koordinatlarından bahsetmez ve halkın ilk seferberlik olmadan orada Al-Hadi ile karşılaştığını belirtir.
+## Özet
+ʿAlab, San'â'ya yakın bir yer ve kaledir; el-Hâdî, Şa'bân 288'de oraya çıktı ve insanları orada yenilgiye uğrattı. Aynı yıl Şevval'de Ebû'l-Attâhiye salı gecesi kalesinde geceledi; sonra el-Hâdî ordusuyla oraya yürüdü.
+
+## Konum ve bağlam
+Haber, Sîre-i Hâdî'de San'â'ya girişinden sonra yolculuğu çerçevesinde geçer; 288 yılı olayları içindedir. Yer, San'â'ya o kadar yakındır ki oraya insanların akıncıları yol kesmek için yöneltildi.
+
+## Metinlerde
+el-Hâdî cumartesi günü, Şa'bân'ın altı günü geçmişken yürüyüp ʿAlab denen yere vardı; insanlarla orada karşılaştı ve aralarında ondan bir düzenleme olmadan savaş çıktı; Allah ona zafer verdi ve onları yenilgiye uğrattı {cite:sira-hadi-ila-al-haqq printed p. 228}. Pazartesi, Şevval'ın beş günü girmeye yaklaşırken el-Hâdî, Ebû'l-Attâhiye'ye bir orduyla ʿAlab kalesine gidip salı gecesi orada gecelemesini emretti {cite:sira-hadi-ila-al-haqq printed p. 232}. Sonra el-Hâdî bütün ordusuyla çıktı ve atlarıyla diğer adamlarıyla ʿAlab'a yürüdü; Bît Bûs ailesiyle karşılaştı ve iki ordu, eğimde bulunanlar üzerine tırmandı {cite:sira-hadi-ila-al-haqq printed p. 232}.
+
+## Doğrulayıcı notları
+- Okunan kaynak: Sîre-i Hâdî ilâ'l-Haqq (Süheyl Zekâr tahkiki), yerel dijital metin.
+- «Ebû'l-Attâhiye», Sîre'de Yemen krallarından Abdullâh b. Bişr'dir; San'â ve havlisinin valisiydi.

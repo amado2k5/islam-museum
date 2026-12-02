@@ -2,10 +2,20 @@
 id: place/alab-sanaa-yemen
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/alab-sanaa-yemen.md", translation: "machine (unreviewed)" }
 ---
-## خلاصہ
-علب نامی جگہ جہاں [[person/al-hadi-yahya-al-rassi|ہادی]] شعبان 288ھ میں مخالفوں سے ملے ([[event/al-hadi-fights-at-alab-and-al-jud-under-bayt-bus-288]]) {cite:sira-hadi-ila-al-haqq p.228}؛ اس میں ایک قلعہ ہے جس میں [[person/abu-al-atahiya-ibn-bishr|ابو العتاہیہ]] نے شوال میں منگل سے پہلے کی رات گزاری ([[event/abu-al-atahiya-holds-the-fort-of-alab-and-the-fight-at-hidayn-288]])، اور ہادی عید الفطر کے بعد دوسرے جمعے کو اپنے سواروں کے ساتھ [[place/bayt-bus-sanaa-yemen|بیت بوس]] والوں کا مقابلہ کرنے وہاں گئے ([[event/the-raid-on-the-gate-of-sanaa-during-the-fitr-sermon-and-the-sortie-to-alab-288]]) {cite:sira-hadi-ila-al-haqq p.232}۔
 
-## تفصیل
-کتاب نہ صنعاء سے اس کا فاصلہ بتاتی ہے نہ محدد، اور کہتی ہے کہ پہلی لڑائی میں ہادی وہاں مخالفوں سے صف بندی کے بغیر ملے۔
+## خلاصہ
+علب صنعاء کے قریب ایک مقام اور قلعہ ہے جہاں الہادی شعبان 288ھ میں نکلا اور وہاں لوگوں کو شکست دی؛ اسی سال شوال میں ابو العتاحیہ جمعہ کی رات اس کے قلعے میں ٹھہرا، پھر الہادی اپنی فوج کے ساتھ وہاں چلا۔
+
+## مقام اور پس منظر
+یہ خبر سیرت الہادی میں اس کے صنعاء میں داخل ہونے کے بعد اس کے سفر کے سلسلے میں آتی ہے، 288ھ کے واقعات میں؛ اور مقام صنعاء کے اتنا قریب ہے کہ وہاں لوگوں کی سرائے راستہ کاٹنے کے لیے بھیجی گئیں۔
+
+## متون میں
+الہادی ہفتہ کو چلا جب شعبان کے چھ دن گزر چکے تھے یہاں تک کہ علب کہلانے والے مقام پر پہنچا؛ وہاں لوگوں سے ملا اور ان کے درمیان بغیر اس کی طرف سے کسی ترتیب کے جنگ ہوئی، تو خدا نے اسے ان پر فتح دی اور انہیں شکست دی {cite:sira-hadi-ila-al-haqq printed p. 228}۔ جب پیر کو شوال کے پانچ دن ہونے والے تھے تو الہادی نے ابو العتاحیہ کو حکم دیا کہ وہ ایک فوج کے ساتھ علب کے قلعے تک جائے اور منگل کی رات وہاں ٹھہرے {cite:sira-hadi-ila-al-haqq printed p. 232}۔ پھر الہادی اپنی پوری فوج کے ساتھ نکلا اور اپنی گھوڑوں اور باقی آدمیوں کے ساتھ علب کی طرف چلا؛ گھر بوس کے اہل سے ملا اور دونوں فوجیں ان لوگوں پر چڑھ پڑیں جو نقم میں تھے {cite:sira-hadi-ila-al-haqq printed p. 232}۔
+
+## تصدیق نوٹس
+- پڑھا گیا ماخذ: سیرت الہادی الی الحق ⁦(تحقیق سہیل زکار)⁩، مقامی ڈیجیٹل متن۔
+- «ابو العتاحیہ» سیرت میں عبد الله بن بشر ہیں، جو یمن کے بادشاہوں میں سے تھے اور صنعاء اور اس کے اضلاع کے والی تھے۔

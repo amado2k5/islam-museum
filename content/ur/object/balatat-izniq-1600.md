@@ -2,7 +2,18 @@
 id: object/balatat-izniq-1600
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-5-i18n)", model: "SWE-2", run: devin-object-5-mt, source: "content/ar/object/balatat-izniq-1600.md" }
 ---
-## خلاصہ
-ازنیقی دیوار کی ٹائلیں؛ سترہویں صدی۔ کلیولینڈ میوزیم آف آرٹ میں۔ {cite:cleveland-open-access}
+## جائزہ
+کلیولینڈ میوزیم آف آرٹ میں «Wall Tiles» عنوان کی چار مربع ٹائلیں، انوینٹری نمبر 1915.651؛ میوزیم ان کی تاریخ سترہویں صدی ⁦(«1600s»)⁩ بتاتا ہے اور انہیں [[place/turkey|ترکی]] کے [[place/iznik|ازنیک]] سے عثمانی دور میں منسوب کرتا ہے، اور ان کی تکنیک تزئین شدہ مٹی کی ٹائل ہے جس پر گلیز کے نیچے ڈیزائن بنا ہے {cite:cleveland-open-access}.
+
+## ڈیزائن
+میوزیم کا ڈیٹا ہر ٹائل کو ٹولپس، کارنیشنز اور ایک بڑی ہائبرڈ کھجور کی پھولدار لکڑی سے مزین بتاتا ہے، جو بارہ جوڑوں والی دائرہ نما میڈیلین کے اندر رکھی گئی ہے، اور جس کے گرد جوڑ دار لہروں کے جوڑوں پر مشتمل آٹھ زاوئیہ ستارہ ہے؛ جہاں چار ٹائلیں ملتی ہیں وہاں ایک اور مکمل میڈیلین بنتی ہے جس میں پھولدار نقش اور کوبالٹ نیلا مرکز ہے {cite:cleveland-open-access}.
+
+## حصول
+ٹائلیں کلیولینڈ میوزیم تک ١٩١٥ء میں جان ہنٹنگٹن آرٹ اینڈ پولیٹیکنک فنڈ کے تحفے کے طور پر پہنچی {cite:cleveland-open-access}.
+
+## محققین کے لیے نوٹس
+- پڑھا گیا ماخذ: کلیولینڈ کا کھلا ریکارڈ ⁦(CC0)⁩ ٹکڑے 1915.651 کا؛ میوزیم نوٹ کرتا ہے کہ ازنیک وہ شہر تھا جو عثمانی سلاطین کی عمارتوں کے لیے ٹائلیں بناتا تھا.
