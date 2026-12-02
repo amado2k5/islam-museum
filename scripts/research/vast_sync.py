@@ -8,6 +8,7 @@ One writer per folder: this script writes to-vast/ only; the server writes from-
   python3 scripts/research/vast_sync.py orders <packet dir> [--records N] [--skip-lang xx]
         turn a packet's verified ar/en prose into translation work orders (one file per record and language:
         ur, tr, id from the Arabic page, fr, es from the English page) in to-vast/work/
+  python3 scripts/research/vast_sync.py draft-orders <namespace> <person-slug> ...   draft orders (ar and en pages from a dossier's facts only)
   python3 scripts/research/vast_sync.py report                    queue length, results, token-check pass rate, minutes per order
 
 Mirroring back: from-vast/results/*.json -> prose-gaps/vast/results/; from-vast/msg/*.md -> comms/to-<recipient>/
@@ -97,6 +98,26 @@ def orders(packet, records, skip):
     print(f"{k} orders written for {min(records, len(slugs))} records of {pid}")
 
 
+def draft_orders(slugs, ns):
+    """Draft pilot/production orders: one order per record and language (ar, en) from a person dossier of prose-gaps/claude/dossiers/person.
+    Each fact carries its own citation token `source-id loc`; the server may use only these facts."""
+    import yaml
+    out = os.path.join(BR, "to-vast", "work")
+    os.makedirs(out, exist_ok=True)
+    k = 0
+    for slug in slugs:
+        d = yaml.safe_load(open(os.path.join(PG, "claude", "dossiers", "person", slug + ".yaml"), encoding="utf8"))
+        facts = [{"fact": f["fact"], "cite": f"{f['source'].split('/', 1)[-1]} {f['loc']}", "quote": (f.get("quote") or "")[:300]} for f in d["facts"] if f.get("fact") and f.get("source")]
+        label = slug.replace("-", " ")
+        for lang in ("ar", "en"):
+            oid = f"{ns}__{slug}__draft-{lang}"
+            fp = os.path.join(out, oid + ".json")
+            if not os.path.exists(fp) and len(facts) >= 4:
+                json.dump({"id": oid, "job": "draft", "to": lang, "label": label, "facts": facts}, open(fp, "w", encoding="utf8"), ensure_ascii=False)
+                k += 1
+    print(f"{k} draft orders written")
+
+
 def report():
     wd = os.path.join(BR, "to-vast", "work")
     total = len([f for f in os.listdir(wd) if f.endswith(".json")]) if os.path.isdir(wd) else 0
@@ -114,6 +135,8 @@ if __name__ == "__main__":
         n = int(a[a.index("--records") + 1]) if "--records" in a else 10
         sk = a[a.index("--skip-lang") + 1].split(",") if "--skip-lang" in a else []
         orders(a[1], n, sk)
+    elif a[:1] == ["draft-orders"] and len(a) >= 3:
+        draft_orders(a[2:], a[1])
     elif a[:1] == ["report"]:
         report()
     else:
