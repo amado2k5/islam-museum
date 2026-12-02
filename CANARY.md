@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.1.0 — 2026-11-30
 ### Added
+- Building packet 6 — 12 buildings: the Nur al-Din madrasa of Damascus, the Isa Khan tomb of Delhi, the Alhambra palaces, and nine more mosques, mausoleums and minarets from Tus to Hebron.
 - Place packet 3 — 15 places: Sanaa-region villages of the Sira al-Hadi, Tarim, Herat, Jakarta, al-Nil, Constantine and Hyderabad.
 - Object packet 3 — 15 objects: tiles, balata panels, ceramics and manuscripts.
 - Object packet 2 — 15 museum objects: tiles, ceramics, metalwork and manuscripts.
