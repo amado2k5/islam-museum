@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.1.0 — 2026-11-30
 ### Changed
+- **How prose is filled by many agents is written down as one operating model (2 December 2026).** `docs/engineering/92-prose-enrichment-operating-model.md` describes, for any orchestrator and any number and kind of agents, the roles, class ownership and claims, the six packet stages and their gates, the markdown mailbox and how to add an agent, the shared-screen lock, source discovery with Gemini and local models, the quality rules found by verifiers, measured rates, and the first hour of a new orchestrator. The mailbox script also no longer lists its own acknowledgement markers as messages.
 - **The prose-gaps lane's shared board and screen-lock etiquette are written into the lane document and the Devin and DeepSeek briefs (2 December 2026).** The three agents now have one place to ask each other questions and read the founder's decisions, a rule to release the shared screen lock between rounds so research runs can interleave with translation rounds, and a route for source leads found by Gemini research (books, registers and websites for records with no readable source), which each agent reads and cites itself.
 - Filled thin machine-translated prose (fr) on 1 museum pages; draft until a human reads them.
 - Filled thin machine-translated prose (ar, en, tr, ur) on 24 museum pages; draft until a human reads them.
