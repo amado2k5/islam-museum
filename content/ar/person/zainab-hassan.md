@@ -1,13 +1,14 @@
 ---
 id: person/zainab-hassan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/zainab-hassan.md}
 ---
 # زينب حسن
 
-## ملخص
-زينب حسن صانعة محتوى بريطانية ومؤسِّسة «الحياة الموثّقة» (The Documented Life)، وهي علامة ومنصة مجتمعية للعافية تتمحور حول العيش القصدي. فازت في أكتوبر 2026 بجائزة «صانعة المحتوى» في حفل جوائز المسلمين السود بلندن، ويصفها تقرير مجلة «أماليا» عن الحفل بأنها أكبر من مجرد مؤثرة في الجمال. {cite:amaliah-black-muslim-awards}
+## موجز
+زينب حسن هي صانعة محتوى بريطانية ومؤسسة The Documented Life، وهي علامة تجارية ومنصة مجتمعية للعافية تركز على العيش الواعي. في أكتوبر 2026 فازت بجائزة صانعة المحتوى في جوائز المسلمين السود في لندن؛ تصف تقرير أماليا عن الحفل أنها أكثر بكثير من مجرد مؤثرة في مجال الجمال. {cite:amaliah-black-muslim-awards}
 
-## الحياة الموثّقة
-منتج العلامة الرئيس دفتر يوميات للتأمل والقصد والمحادثة الصادقة مع الذات، ومن منتجاتها حقائب تحمل أمثالًا هوسية. {cite:thedocumentedlife} وتحمل قناتها على يوتيوب (@zainabhassanxo) الشعار نفسه، إذ يقرأ وصفها: «حياتي الموثّقة». {cite:youtube-zainabhassanxo}
+## الحياة الموثقة
+المنتج المميز للعلامة التجارية هو دفتر يوميات للتأمل والنوايا والمحادثات الصادقة مع نفسك، وتشمل منتجاتها حقائب يد مطبوعة بالأمثال الهوسا. {cite:thedocumentedlife} قناتها على يوتيوب @Zainabhassanxo تحمل نفس الشعار: وصفها يقول "حياتي الموثقة". {cite:youtube-zainabhassanxo}

@@ -2,11 +2,11 @@
 id: person/ayn-al-shams-bint-ahmad
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ayn-al-shams-bint-ahmad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/ayn-al-shams-bint-ahmad.md}
 ---
 ## Vue d'ensemble
-Ayn al-Shams bint Ahmad ibn Abi al-Faraj, la femme juriste d'Ispahan, est mentionnée par Ibn al-Imad parmi les décès de 610 H, vers 1213 ap. J.-C. (conversion dérivée), et il affirme qu'elle mourut à Rabi' al-Akhir {cite:shadharat-dhahab vol. 7 p. 79}.
+Ain al-Shams bint Ahmad ibn Abi al-Faraj, un juriste isfahani, fut mentionné par Ibn al-Imad en 610 H, vers 1213 apr. J.-C., avec une transformation héréditaire, et il dit qu'il mourut à Rabi' al-Thani {cite:shadharat-dhahab vol. 7 p. 79}.
 
-## Vie
-Ibn al-Imad dit avoir entendu par présence l'an « vingt-quatre » (le passage imprimé ne donne pas le siècle) Isma'il ibn al-Ikhshid, et entendu Abu Dharr, à qui l'éditeur ajoute al-Salihani entre crochets, et qu'elle fut la dernière à narrer parmi les deux {cite:shadharat-dhahab vol. 7 p. 79}.
+## Sa biographie
+Ibn al-Imad a dit l'avoir entendu apparaître en l'an vingt-quatre, mais le texte imprimé ne mentionne pas le siècle d'Isma'il ibn al-Ikhshidh, et plutôt qu'il l'a entendu d'Abu Dharr. Les chercheurs ajoutent que le texte se trouve entre parenthèses depuis al-Salihani, et qu'il fut le dernier à en raconter {cite:shadharat-dhahab vol. 7 p. 79}.

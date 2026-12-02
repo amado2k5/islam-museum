@@ -2,11 +2,11 @@
 id: person/simak-ibn-takhrama
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/simak-ibn-takhrama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/simak-ibn-takhrama.md}
 ---
-## Ringkasan
-Samak ibn Takhramah ibn Humayn al-Asadi, dari Banu al-Halak ibn Amr ibn Asad. Al-Baladhuri menyebutkan bahwa Masjid Samak di Kufa dikaitkan dengannya. Dialah yang disindir Al-Akhtal karena membangun rumah untuk keluarganya, berkata kepadanya: Celakalah kamu, betapa lelahnya kamu! Kamu ingin memujiku, tapi kamu mengejekku. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Samak ibn Takhramah ibn Humayn al-Asadi, dari Banu al-Hulayq ibn Amr ibn al-Asad. Al-Baldhuri menceritakan bahwa Masjid Masak di Kufa dikaitkan dengannya. Al-Akhtal mengejeknya karena membangun rumah untuk keluarganya, berkata: "Celakalah kamu! Apa yang membuatmu tak berdaya? Kamu ingin memujiku tapi malah mengejekku." {cite:futuh-buldan-maarif-1407}.
 
-## Garis keturunan dan berita
-Al-Halak adalah yang pertama membuat besi, dan anak-anaknya mengejeknya karenanya. Samak melarikan diri dari [[person/ali-ibn-abi-talib|Kufa dari Ali ibn Abi Talib]] dan menetap di Raqqa. {cite:futuh-buldan-maarif-1407}
+## Garis keturunan dan hubungannya
+Al-Haliq adalah yang pertama bekerja dengan besi, dan cucu-cucunya mengejeknya karena itu. Ikan telah melarikan diri dari Ali [[person/ali-ibn-abi-talib|Ibn Abi]] Seorang pelajar dari Kufa dan menetap di Raqqa {cite:futuh-buldan-maarif-1407}.

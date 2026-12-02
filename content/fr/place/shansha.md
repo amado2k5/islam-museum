@@ -2,12 +2,15 @@
 id: place/shansha
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/shansha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/place/shansha.md}
 ---
-## Vue d'ensemble
-Al-Idrisi décrit Shansha comme une belle ville, riche en arbres et en fermes, abritant des pressoirs à canne à sucre et où règne une abondance générale. Le canal de Shansha y mène par l'est, et les voyageurs l'empruntent pour se rendre à la ville. {cite:nuzhat-al-mushtaq-2002 p.335}
+## Résumé
+Shaansha est une belle ville avec de nombreux arbres et fermes, avec des moulins à canne à sucre et une variété de produits.
 
-De Shansha, on descend vers l'est jusqu'à al-Buhat, à 38 kilomètres. Al-Buhat est une ville populeuse avec des marchés et de nombreux services, et elle possède une vieille muraille de pierre. De là se trouve Safnas, une petite ville civilisée, à 29 kilomètres. {cite:nuzhat-al-mushtaq-2002 p.335}
+## Détails
+Al-Idrisi décrit Shancha comme une belle ville avec de nombreux arbres et fermes, avec des presses à canne à sucre et des ressources abondantes. La baie de Shancha s'étend jusqu'à elle depuis l'est, et les voyageurs la traversent. De Damsis à Tenis, les voyageurs descendent sur le Nil jusqu'à Minyat Badr à environ deux miles, d'où ils sortent de la baie de Shancha. {cite:nuzhat-al-mushtaq-2002 p.335}
 
-De Safnas, le voyageur se dirige vers l'ouest, à l'intérieur des terres, jusqu'à Tanah, sur la rive orientale du golfe de Tinnis, à vingt-cinq milles de là. Vient ensuite le lac al-Zar, près d'al-Farama. {cite:nuzhat-al-mushtaq-2002 p.335}
+Elle descend vingt-quatre miles jusqu'à la ville d'Al-Buhat à l'est, une ville animée aux marchés et aux abondants avantages, avec un ancien mur de pierre. De là, dix-huit miles jusqu'à Sefnas, une petite ville civilisée. {cite:nuzhat-al-mushtaq-2002 p.335}
+
+Depuis Sefnas, le voyageur se dirige vers l'ouest par voie terrestre jusqu'à la ville de Tanah, située sur le golfe de Tenis sur sa rive est, à vingt-cinq miles de distance. Puis vers le lac Al-Zaar, qui se trouve près d'Al-Farma. {cite:nuzhat-al-mushtaq-2002 p.335}

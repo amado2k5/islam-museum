@@ -1,11 +1,12 @@
 ---
 id: place/hait-al-ajuz
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/hait-al-ajuz.md}
 ---
-## موجز
-حائط العجوز حائط يستدير بالديار المصرية ممتداً على جانب المزدرع، كأنه جُعل حاجزاً بين الرمل والزرع. مشى ابن فضل الله العمري معه حتى دندرة من الصعيد الأعلى، فرآه مبنياً بالطوب، وقد دثر غالبه، ومنقطعه أكثر من متصله. {cite:umari-masalik-1924 p.239}
+## نظرة عامة
+جدار المرأة العجوز هو جدار يحيط بأراضي مصر، ويمتد على حافة الأرض المزروعة، كما لو أنه صنع كحاجز بين الرمل والمحاصيل. سار ابن فضل الله العمري على طول الجدار حتى دندارا في صعيد مصر، ورأى أنه مبني من الطوب، وأن معظمه قد محى، وأن أجزائه المكسورة تفوق الأجزاء المتصلة بها. {cite:umari-masalik-1924 p.239}
 
 ## من بناه
-وجد العمري في كتب أخبار مصر أنه من بناء امرأة اسمها دلوك، وأنه يصل إلى ما بين العريش ورفح. لكنه قال إنه لا أثر له هناك ولا في أسافل مصر، ولم يُعرف بانيه على يقين. {cite:umari-masalik-1924 p.239}
+وجد العمري في كتب تقارير مصر أنه بناه امرأة تدعى دولك، وأنه يصل إلى المسافة بين العريش ورفاح. لكنه قال إنه لا يوجد أثر لها هناك أو في الأجزاء السفلى من مصر، وبنائه غير معروف على وجه اليقين. {cite:umari-masalik-1924 p.239}

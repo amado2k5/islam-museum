@@ -2,10 +2,11 @@
 id: person/al-husayn-al-tabari-faqih
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-husayn-al-tabari-faqih.md}
 ---
 ## خلاصہ
-حسین بن قاسم ابوعلی طبری، شافعی فقیہ ⁦(وفات 350ھ)⁩، وہ کتاب جو سب سے پہلے فقہِ اختلاف پر لکھی گئی، اس کے مصنف۔ {cite:muntazam-ibn-al-jawzi j.7 p.8-9}
+الحسین ابن القاسم ابو علی الطبری، ایک شافعی فقیہ ⁦(وفات 350 ہجری)⁩، جنہوں نے اختلاف کی فقہ پر پہلی تحریری کتاب لکھی۔ {cite:muntazam-ibn-al-jawzi j.7 p.8-9}
 
 ## المحرر
-ابوعلی بن ابی ہریرہ سے پڑھا، علم میں کمال حاصل کیا اور بغداد میں سکونت اختیار کی۔ انہوں نے «المحرر» تصنیف کی، جو فقہاء کے اختلافات پر لکھی جانے والی پہلی کتاب ہے۔ اسی طرح انہوں نے مذہب پر «الافصاح»، جدل پر ایک کتاب اور اصولِ فقہ پر ایک کتاب لکھی۔ ان کا انتقال بغداد میں سنہ 350ھ میں ہوا۔ {cite:muntazam-ibn-al-jawzi j.7 p.8-9}
+انہوں نے ابو علی ابن ابی حریرہ سے تعلیم حاصل کی، اپنے شعبے میں نمایاں ہوئے، اور بغداد میں آباد ہوئے۔ انہوں نے کتاب "المحرر" لکھی، جو فقہاء کے درمیان تنازعات پر پہلی کتاب ہے۔ انہوں نے "الافصاح" بھی لکھی جو فقہ، تنازعات کے حل پر ایک کتاب، اور فقہ کے اصولوں پر ایک اور کتاب لکھی۔ وہ سال 350 ہجری میں بغداد میں وفات پا گئے۔ {cite:muntazam-ibn-al-jawzi j.7 p.8-9}

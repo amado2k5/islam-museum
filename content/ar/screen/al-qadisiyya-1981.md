@@ -1,12 +1,12 @@
 ---
 id: screen/al-qadisiyya-1981
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/screen/al-qadisiyya-1981.md}
 ---
-
-## موجز
-«القادسية» فيلم درامي تاريخي صدر سنة 1981 من إنتاج مصر، من إخراج [[person/salah-abu-seif|صلاح أبو سيف]]. ومن أبرز ممثليه [[person/soad-hosny|سعاد حسني]]، و[[person/ezzat-el-alaili|عزت العلايلي]]، و[[person/mohammed-hassan-el-joundi|محمد حسن الجندي]]، و[[person/laila-taher|ليلى طاهر]]، و[[person/kanaan-wasfy|كنعان وصفي]]. فيلم مصري لصلاح أبو سيف عن معركة القادسية وسقوط الإمبراطورية الساسانية أمام جيوش الفتح؛ من كلاسيكيات الدراما التاريخية المصرية عن الفتوح. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"القادسية" هو فيلم درامي تاريخي صدر عام 1981، أنتج في مصر، وأخرجه [[person/salah-abu-seif|صلاح أبو سيف]]. من أبرز المؤدين فيها [[person/soad-hosny|سود حسني]], [[person/ezzat-el-alaili|عزة العليلي]], [[person/mohammed-hassan-el-joundi|محمد حسن الجندي]], [[person/laila-taher|ليلى طاهر]] و [[person/kanaan-wasfy|كنعان وصفي]]. فيلم مصري من إخراج صلاح أبو سيف عن معركة القادسية وسقوط الإمبراطورية الساسانية قبل جيوش الفتح؛ وهو أحد كلاسيكيات الدراما التاريخية المصرية حول الفتوحات. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-يتناول العمل [[event/battle-of-al-qadisiyya|وقعة القادسية]]، و[[period/rashidun|عصر الخلفاء الراشدين]]. ولا يُظهر النبي شخصيًا.
+يتناول هذا العمل [[event/battle-of-al-qadisiyya|معركة القادسية]] و [[period/rashidun|عصر الخلفاء الموجهين بحق]]. لا يظهر النبي شخصيا.

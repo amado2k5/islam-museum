@@ -2,12 +2,12 @@
 id: person/ali-ibn-uthman-al-awsi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ali-ibn-uthman-al-awsi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/ali-ibn-uthman-al-awsi.md}
 ---
 ## Özet
-Ali ibn Osman ibn Muhammed, Siraj al-Din, al-Awsi al-Farghani, bir alim, yazar ve şairdir. Dinin temelleri üzerine altmış altı dizeden oluşan ünlü şiiri yazmıştır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8203}
+Ali ibn Osman ibn Muhammed, Siraj al-Din al-Ausi al-Farghani, bir bilgin, edebi figür ve şairdi. Dinin ilkeleri üzerine altmış altı dizeden oluşan ünlü bir şiir yazdı. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8203}
 
 ## Eserleri
-Eserleri arasında El-Fetava El-Siraciyya, Mashariq El-Enver fi Şerh Nisab El-Akhbar, Mukhtal al-Riwaya, Şerh Ömer el-Nasafi'nin anlaşmazlık üzerine şiiri ve dinin temelleri üzerine Lamiyya şiiri yer almaktadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8203}
-Biyografinin başlığında 569 Hicri yılındaki ölümünden bahsedilir, ancak doğum yılı belirtilmez. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8203}
+Eserleri arasında Sarciyya Fetvaları, Nisab el-Akhbar ayında Muşrif el-Enver, Muhtalif el-Rawāyā, Ömer el-Nasfi'nin tartışmalı konulardaki şiir risalesine bir yorum ve Lam mektubunda dinin ilkeleri üzerine uyaklı bir şiir yer alır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8203}
+Unvan, 569 Hicri'deki ölümüne atıfta bulunur ve doğum yılını bilinmez bırakır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8203}

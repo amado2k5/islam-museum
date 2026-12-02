@@ -1,13 +1,14 @@
 ---
 id: person/abu-al-ushara-al-darimi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-al-ushara-al-darimi.md}
 ---
 ## موجز
-راوٍ يُنسب إلى دارم التميمي، روى عن أبيه، وعنه حماد بن سلمة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5142}
+وناقل سمي على اسم فرع الدريم من تميم، الذي روى من والده، ومن حوله حمد بن سلامة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5142}
 
-## أحكام النقاد عليه
-نُسب إليه خمسة عشر حديثا عن النبي، قال ابن حجر إن أسانيدها مظلمة، وذكره ابن حبان في الثقات، وقال ابن سعد إنه مجهول، وقال البخاري إن في اسمه وحديثه وسماعه من أبيه نظرا. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5142}
+## أحكام النقاد
+ينسب إليه خمسة عشر تقريرا من النبي. قال ابن حجر إن قيودهم مظلمة، وابن هبان اعتبره من الموثوقين، وابن سعد وصفه بالمجهول، وقال البخاري إن اسمه وتقريره وسمعه من والده محل شك. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5142}
 
-يُذكر هنا ضمن ملحق الفقهاء، وليس في ذلك حكم من المتحف على حاله.
+هو مذكور هنا في ملحق القانونيين؛ تسجل الأحكام كما صدرت وليست حكما من قبل المتحف.

@@ -2,13 +2,14 @@
 id: person/javidan-ibn-sahrak
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/javidan-ibn-sahrak.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/javidan-ibn-sahrak.md}
 ---
-## Özet
-Cavedan bin Sahrak, kapının öğretmeni ve El-Badh dağlarındaki El-Hurmiyye'nin adamlarından biriydi. {cite:fihrist-ibn-al-nadim p.480-481}
 
-## Deneyim
-İki bin koyunla Zancan'a gitti ve sattı, fakat kar onu yakaladı ve Bilal Abad köyüne döndü. Cazira onu Um Babak'ta yerleştirdi, Babak onu cesur buldu ve annesinden ayda elli dirhem istedi. {cite:fihrist-ibn-al-nadim p.480-481}
+## Genel Bakış
+Babak'ın efendisi ve Bad dağlarındaki el-Hurmiyye'nin adamlarından biri olan Jawidan ibn Sahrak. {cite:fihrist-ibn-al-nadim p.480-481}
 
-Sonra Ebu İmran ona karşı ayağa kalktı, onu yendi ve öldürdü. Dağına döndü ve üç gün sonra öldü. {cite:fihrist-ibn-al-nadim p.480-481}
+## Tarihi
+İki bin koyunla Zancan'a gitti ve sattı, ama kar onu örttü, bu yüzden Bilal Abbad köyüne döndü. Efendisi onu babanın annesinin evinde tuttu, onu enerjik buldu, bu yüzden annesinden ayda elli dirhem istedi. {cite:fihrist-ibn-al-nadim p.480-481}
+
+Sonra Ebu İmran ona karşı isyan etti, onunla savaştı, onu yendi ve öldürdü. Cebel'e döndü ve üç gün sonra öldü. {cite:fihrist-ibn-al-nadim p.480-481}

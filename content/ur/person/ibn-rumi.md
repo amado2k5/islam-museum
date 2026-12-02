@@ -2,13 +2,15 @@
 id: person/ibn-rumi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-rumi.md}
 ---
-## خلاصہ
-علی بن العباس بن الرومی، شاعر تھے۔ {cite:tarikh-khulafa-minhaj-1434 p.573}
 
-## معتضد کی مدح
-سیوطی ان کا ایک قصیدہ نقل کرتے ہیں جو انہوں نے معتضد کی مدح میں کہا، جس میں وہ کہتے ہیں کہ بنو عباس کی بادشاہت ابو العباس کے ذریعے قائم ہوئی اور اسی سے نئی ہوتی رہتی ہے۔ {cite:tarikh-khulafa-minhaj-1434 p.573}
+## جائزہ
+علی ابن عباس ابن الرومی، شاعر۔ {cite:tarikh-khulafa-minhaj-1434 p.573}
 
-## مسعودی کے ہاں
-مسعودی ان کا ایک شعر نقل کرتے ہیں جو قطر الندیٰ بنت خمارویہ کے معتضد کے پاس پہنچنے کے بارے میں ہے۔ {cite:muruj-al-dhahab p.631} وہ ذکر کرتے ہیں کہ قاسم بن عبید اللہ نے انہیں خشکنانجہ میں زہر دے کر ہلاک کر دیا، اور مسعودی کہتے ہیں: جیسا کہ کہا گیا ہے۔ وہ انہیں بہترین معانی ایجاد کرنے والے بدعت پسندوں میں شمار کرتے ہیں۔ {cite:muruj-al-dhahab p.640-641}
+## ٹھیکیدار کی تعریف
+السیوطی ایک نظم سے اقتباس کرتے ہیں جو سرکش خلیفہ کی تعریف کرتی ہے، جہاں وہ کہتے ہیں کہ عباسی بادشاہت ابو العباس ⁦(خلیفہ)⁩ کے ساتھ قائم ہوئی اور اس کے ذریعے دوبارہ قائم ہوئی۔ {cite:tarikh-khulafa-minhaj-1434 p.573}
+
+## المسعودی میں
+المسعودی اس میں سے ایک آیت نقل کرتے ہیں جس میں قطر النداء، ایک خماروی کی بیٹی، جارح کے دربار میں آمد کے بارے میں ہے۔ {cite:muruj-al-dhahab p.631} وہ کہتے ہیں کہ القاسم ابن عبیداللہ نے انہیں خسکنجہ میں زہر دیا، اور مزید کہا، "جیسا کہ کہا جاتا ہے۔" وہ انہیں معانی کے ماہر موجد کے طور پر بیان کرتے ہیں۔ {cite:muruj-al-dhahab p.640-641}

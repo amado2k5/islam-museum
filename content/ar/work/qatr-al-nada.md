@@ -1,19 +1,20 @@
 ---
 id: work/qatr-al-nada
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/qatr-al-nada.md}
 ---
 
 ## موجز
-قطر الندى وبل الصدى في النحو لعبد الله بن يوسف بن هشام الأنصاري ⁦(ت. 761هـ)⁩ نثرية جمعت أقسام الكلام والمبتدأ والخبر والنواسخ والأفعال والمفعولات والحال والتمييز والاستثناء وأسلوب الحال والمنادى والحروف والأسماء المبهمة والمرفوعات والمنصوبات والمجرورات والعطف؛ متن النحو بعد الآجرومية في الدروس {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+قصر النداء والبال السداء في القواعد لابن هشام الأنصاري ⁦(توفي 761 ه)⁩ — نثر يجمع أجزاء الكلام، والمعدية والخبر، والأفعال اللغوي، المفعول، حال، تميز، الاستثناء، النذع، الجسيمات، الصرفات والتنسيق؛ النص النحوي الذي يتبع الأجورمية في الدروس {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
 ## المؤلف
 المؤلف: ابن هشام الأنصاري نحوي مصر في قرنه وصاحب مغني اللبيب.
 
-## الشروح والدرس
+## التعليقات والتدريس
 عليه شرح المؤلف وشروح الشرواني والشبراملسي والشوبري {cite:al-mutun-al-ilmiyya-azhar}.
 
 ## للزوار الصغار
-قطر الندى كتاب النحو الذي يدرس بعد الآجرومية؛ فيه بقية أبواب النحو.
+قصر النداء هو كتاب قواعد يدرس بعد الأجورمية.
 

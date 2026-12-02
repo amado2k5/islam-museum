@@ -2,14 +2,16 @@
 id: person/jayrun-ibn-sad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/jayrun-ibn-sad.md}
 ---
-## خلاصہ
-جیرون بن سعد بن عاد، مسعودی کے نزدیک قبل از اسلام کی روایات میں سے ہیں۔ {cite:muruj-al-dhahab p.449}
+
+## جائزہ
+جیرون بن سعد بن عد، قبل از اسلام روایات المسعودی کے مطابق۔ {cite:muruj-al-dhahab p.449}
 
 ## دمشق میں
-مسعودی بیان کرتے ہیں کہ وہ دمشق پہنچے اور اسے شہر بنایا، اس میں سنگ مرمر کے ستون جمع کیے، اس کی عمارت کھڑی کی، اور اس کا نام «إرم ذات العماد» رکھا۔ {cite:muruj-al-dhahab p.449}
+المسعودی روایت کرتے ہیں کہ وہ دمشق آئے، اسے شہر بنایا، وہاں سنگ مرمر اور سنگ مرمر کے ستون جمع کیے، اس کی عمارتیں بلند کیں، اور اسے 'ارم آف دی ستونز' کا نام دیا۔ {cite:muruj-al-dhahab p.449}
 
-سنہ 332 ہجری میں یہ مقام دمشق کے بازاروں میں سے ایک بازار تھا، جامع مسجد کے دروازے کے پاس، جو جیرون کے نام سے معروف تھا۔ جیرون ایک عظیم عمارت تھی، جو اس بادشاہ کا محل تھی، اور اس پر پیتل کے عجیب دروازے تھے۔ {cite:muruj-al-dhahab p.449}
+332 ہجری میں، یہ جگہ عظیم مسجد کے دروازے کے قریب ان کے بازاروں میں سے ایک تھی، جسے جیرون کہا جاتا تھا۔ جیرون ایک بڑی عمارت تھی جو اس بادشاہ کے محل کی نمائندگی کرتی تھی، جس کے شاندار کانسی کے دروازے تھے۔ {cite:muruj-al-dhahab p.449}
 
-یہ مصنف کی نقل کردہ خبر ہے، اس کے لیے اضافی ماخذ درکار ہے۔
+یہ رپورٹ مصنف کی طرف سے جمع کرائی گئی ہے اور اس کے لیے اضافی ماخذ درکار ہے۔

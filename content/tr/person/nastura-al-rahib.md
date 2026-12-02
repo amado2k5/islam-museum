@@ -2,13 +2,14 @@
 id: person/nastura-al-rahib
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/nastura-al-rahib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/nastura-al-rahib.md}
 ---
-## Özet
-Nestora, El-Mes'udi'ye göre {cite:muruj-al-dhahab p.569-570} Hadijah'ın Şam'a ticaret yolculuğunda Peygamber'i görmüştür.
 
-## Roman
-Rahip, manastırındayken Peygamber'i gölgeleyen bir bulut gördü. Dedi ki: Bu bir peygamberdir ve bu peygamberlerin sonuncusudur. Bu, dördüncü kötü peygamberi tanık etmek ile Kabe'nin inşası arasında gerçekleşmiştir, El-Mes'udi'nin {cite:muruj-al-dhahab p.569-570} belirttiği gibi.
+## Genel Bakış
+El-Mes'udi'ye göre, keşiş, Hadica'nın hizmetkârı Maisara ile Suriye'ye yaptığı ticari yolculuk sırasında Peygamber'in Nestoru'nu gördü {cite:muruj-al-dhahab p.569-570}.
 
-Ek bir kaynak gerekir: roman için ikincil bir kaynak.
+## Rapor
+Rahip, inzivadayken Peygamber'i gölgeleyen bir bulut gördü. "O bir peygamberdir ve işte peygamberlerin sonuncusu burada." dedi. Bu, Peygamber'in dördüncü kötüler savaşı sırasında varlığı ile Kabe'nin inşası arasında gerçekleşti; El-Mes'udi'nin de belirttiği gibi, {cite:muruj-al-dhahab p.569-570}.
+
+Raporun ikinci kez iletilmesi için ek bir kaynak gereklidir.

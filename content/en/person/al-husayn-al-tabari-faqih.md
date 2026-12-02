@@ -1,11 +1,12 @@
 ---
 id: person/al-husayn-al-tabari-faqih
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-01, source: content/es/person/al-husayn-al-tabari-faqih.md}
 ---
 ## Summary
-Al-Husayn ibn al-Qasim Abu Ali al-Tabari, the Shafiʿi jurist (d. 350 AH), author of the first book written on the jurisprudence of disagreement. {cite:muntazam-ibn-al-jawzi j.7 p.8-9}
+Al-Husayn ibn al-Qasim Abu Ali al-Tabari, Shafi'i jurist (d. 350 H), author of the first written book on the jurisprudence of disagreement. {cite:muntazam-ibn-al-jawzi j.7 p.8-9}
 
 ## Al-Muharrar
-He studied under Abu Ali ibn Abi Hurayra, excelled in the field and settled in Baghdad. He wrote the book "al-Muharrar," which is the first book written on the disagreements between jurists. He also wrote "al-Ifsah" on the school, a book on disputation, and a book on the principles of jurisprudence. He died in Baghdad in the year 350 AH. {cite:muntazam-ibn-al-jawzi j.7 p.8-9}
+He studied with Abu Ali ibn Abi Hurayra, excelled in his field, and settled in Baghdad. He wrote the book "al-Muharrar," the first on disagreements among jurists. He also wrote "al-Ifsah" on the legal school, a book on dispute resolution, and another on the principles of jurisprudence. He died in Baghdad in the year 350 of the Hijra. {cite:muntazam-ibn-al-jawzi j.7 p.8-9}

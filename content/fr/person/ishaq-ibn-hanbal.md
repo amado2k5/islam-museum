@@ -2,11 +2,11 @@
 id: person/ishaq-ibn-hanbal
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ishaq-ibn-hanbal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/ishaq-ibn-hanbal.md}
 ---
 ## Vue d'ensemble
-Ishaq ibn Hanbal ibn Hilal ibn Asad al-Shaybani est inscrit par al-Safadi comme oncle de l'imam Ahmad. Il est né en 161 H et est décédé en 252 H {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}.
+Ishaq ibn Hanbal ibn Hilal ibn Asad al-Shaybani, qui est également biographié comme l'oncle de l'imam Ahmad. Il est né en 161 H et est décédé en 252 H {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}.
 
-## Transmission et étudiants
-Il entendit Yazid ibn Harun et sa génération, ainsi que son fils Hanbal ibn Ishaq et d'autres racontés de lui {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}. Al-Safadi dit qu'il était digne de confiance, que trois ans le séparaient de l'imam Ahmad, qu'il entendit la plupart des maîtres de l'imam Ahmad, et qu'Ibrahim al-Harbi et Abdallah, le fils de l'imam Ahmad, en racontèrent {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}.
+## Son récit et ses élèves
+Il entendit Yazid ibn Harun et ses camarades de classe, ainsi que son fils Hanbal ibn Ishaq et d'autres qui racontèrent des histoires de lui {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}. Al-Safadi a dit qu'il était digne de confiance, et il y avait un écart de trois ans entre lui et l'imam Ahmad, et il a entendu la plupart des cheikhs de l'imam Ahmad, ainsi qu'Ibrahim al-Harbi et Abdullah ibn Imam Ahmad, raconter de lui {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}.

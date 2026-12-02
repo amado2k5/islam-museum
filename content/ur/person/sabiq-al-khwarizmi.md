@@ -2,13 +2,14 @@
 id: person/sabiq-al-khwarizmi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sabiq-al-khwarizmi.md}
 ---
-## خلاصہ
-سابق الخوارزمی ابراہیم الامام کے آزاد کردہ غلام تھے، جنہیں ابراہیم نے اپنے بھائی ابو العباس کے نام وصیت پہنچانے کا کام سونپا، جیسا کہ مسعودی بیان کرتے ہیں {cite:muruj-al-dhahab p.239-241}.
+## جائزہ
+صبیق الخوارزمی کو ابراہیم امام سے آزاد کرایا گیا اور انہیں وہ وصیت دی گئی جو ابراہیم ابو العباس کے بھائی کے نام پر تھی، جیسا کہ المسعودی نے بتایا {cite:muruj-al-dhahab p.239-241}.
 
 ## وصیت
-ابراہیم نے انہیں حکم دیا تھا کہ اگر مروان کی طرف سے کوئی واقعہ پیش آئے تو وہ حمیمہ کی طرف جلدی روانہ ہوں۔ جب ابراہیم کا انتقال ہو گیا تو وہ تیزی سے گئے اور وصیت پہنچا دی {cite:muruj-al-dhahab p.239-241}.
+ابراہیم نے حکم دیا کہ اگر مروان کے ہاتھوں ابراہیم کو کچھ ہو جائے تو وہ جلدی سے قربت کی طرف بڑھے۔ جب ابراہیم کا انجام ہوا، تو سبیک جلدی سے وصیت نامہ حوالے کر دیا {cite:muruj-al-dhahab p.239-241}.
 
 ## کوفہ میں
-کوفہ کے کناسہ بازار میں ابو حمید الطوسی ان سے ملے، اور انہوں نے بنی اود کے علاقے میں ولید بن سعد کے گھر میں موجود ابو العباس اور ان کے ساتھیوں کا پتہ بتایا {cite:muruj-al-dhahab p.239-241}.
+ابو حمید الطوسی نے ان سے کوفہ کے کنیسہ بازار میں ملاقات کی اور انہیں ابو العباس اور اس کے ساتھیوں سے ولید بن سعد کے گھر میں بنو عود میں خطاب کیا {cite:muruj-al-dhahab p.239-241}.

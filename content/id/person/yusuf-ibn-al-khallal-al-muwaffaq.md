@@ -2,12 +2,14 @@
 id: person/yusuf-ibn-al-khallal-al-muwaffaq
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/yusuf-ibn-al-khallal-al-muwaffaq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/yusuf-ibn-al-khallal-al-muwaffaq.md}
 ---
-## Ringkasan
-Abu al-Hajjaj Yusuf ibn Muhammad al-Muwaffaq, yang dikenal sebagai Ibn al-Khallal, adalah penulis Diwan al-Insha di Mesir pada masa pemerintahan al-Hafiz al-Ubaydi dan setelahnya. Imad al-Din al-Isfahani menggambarkannya sebagai 'pengamat Mesir, seseorang yang mengamatinya, dan mengumpulkan kemuliaannya.' Ia memiliki keterampilan komunikasi yang kuat. {cite:wafayat-ayan p.219-220}
+## Ikhtisar
+Abu al-Hajjaj Yusuf ibn Muhammad al-Wifaq, yang dikenal sebagai Ibn al-Khallal, adalah kepala departemen di Mesir selama masa pemerintahan Hafiz al-Ubaydi dan setelahnya. Imad al-Din al-Isfahani menggambarkannya sebagai "pengawas Mesir, orang yang mengawasinya, dan pengumpul kemuliaannya." Ia memiliki kekuatan besar dalam menulis surat {cite:wafayat-ayan p.219-220}.
 
-Hakim yang berbudi luhur menceritakan bahwa ketika ia menyampaikan diwan korespondensi, ia menanyakan tentang seni menulis, dan ia berkata, 'Saya hanya menghafal Al-Qur'an dan kitab semangat.' Ibn al-Khallal menjawab, 'Ada pesan dalam hal ini.' Ibn Khallikan meragukan riwayat itu karena hakim yang berbudi luhur hanya masuk ke Mesir pada masa pemenang. {cite:wafayat-ayan p.219-220}
+## Hakim yang terhormat
+Hakim yang terhormat menceritakan bahwa ketika ia datang ke dewan korespondensi saat masih kecil, ia menanyakan apa yang telah disiapkan untuk seni menulis. Hakim menjawab bahwa ia hanya menghafal Al-Qur'an dan buku-buku para penjaga. Ibn al-Khallal mengatakan bahwa itu sudah cukup kefasihan. Ibn Khallikan meragukan narasi itu karena hakim yang terhormat hanya masuk ke Mesir pada masa Orang-Orang Terberkati {cite:wafayat-ayan p.219-220}.
 
-Ia hidup lama, mengalami kerugian di bagian akhir hidupnya, tinggal di rumah, dan meninggal di Jumada al-Akhirah pada tahun 566 H. {cite:wafayat-ayan p.219, 224}
+## Kematian
+Ia hidup lama, dan di akhir hayatnya, ia terluka dan tetap tinggal di rumahnya. Ia meninggal di Jumada al-Akhira pada tahun 566 H {cite:wafayat-ayan p.219, 224}.

@@ -2,11 +2,11 @@
 id: person/muhammad-ibn-husayn-al-zaghuli
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhammad-ibn-husayn-al-zaghuli.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/muhammad-ibn-husayn-al-zaghuli.md}
 ---
 ## Vue d'ensemble
-Muhammad ibn al-Husayn ibn Muhammad ibn al-Husayn ibn Ali al-Azdi al-Zaghuli était un hafiz de hadith et l'un des juristes shafi'is, érudit en langue et en exégèse. Sa nisba se trouve à Zaghul, un village de Panj Dih dans le Marw al-Rudh, où il est né ; il s'installa à Marw et y devint célèbre. L'entrée indique ses années de 472 à 559 H, de 1080 à 1164 ap. J.-C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 101}.
+Muhammad ibn al-Husayn ibn Muhammad ibn al-Husayn ibn Ali al-Azdi al-Zaghuli : érudit des hadiths, juriste shafi'i, érudit de la langue et tafsir. Sa lignée est liée à Zaghul, originaire du village de Banj Dih à Marw al-Rudh, où il est né, puis s'est installé à Marv et y est devenu célèbre. La biographie indique sa naissance et sa mort en 472 et 559 H, correspondant aux années 1080 et 1164 AD {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 101}.
 
 ## Ses œuvres
-Il écrivit « Qayd al-Awabide », en plus de quatre cents volumes, sur l'exégèse, les hadiths, la jurisprudence et la langue {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 101}.
+Il écrivit le livre « Le Registre des Vies » en plus de quatre cents volumes, couvrant le tafsir, le hadith, la jurisprudence et la langue {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 101}.

@@ -2,11 +2,12 @@
 id: person/hamdan-qarmat
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hamdan-qarmat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/hamdan-qarmat.md}
 ---
-## Özet
-Hamdan ibn al-Ash'ath, vücudunda ve bacağında bir saray için Karmatyalı bir lakaptır. İbn al-Nadim, Kufa'nın karanlığında {cite:fihrist-ibn-al-nadim p.265} yanıtladığı davet raporunda 'Al-Fihrist' adlı eserinde onu anmıştır.
 
-## Deneyim
-İbn el-Nadim, Ras Qarmati'deki Qas Bahram köyünde hayvancı olan ve kurnaz bir adam olan Abdullah ibn Maymun'un davetine cevap verdiğini anlatır. Klawadhi'ye yerleşti ve Abdullah bin Maymun, 261 Hicri {cite:fihrist-ibn-al-nadim p.265} yılında boşanmışlardan kendisiyle mektuplaşması için oğlundan bir adam atadı.
+## Genel Bakış
+Hamdan ibn al-Ash'ath, kısa boyu ve bacağı nedeniyle Al-Karmat lakabını almıştır. İbn el-Nadim, Kufe kırsalında yanıt verdiği daveti anlatırken "Al-Fihrist"te ondan bahseder. {cite:fihrist-ibn-al-nadim p.265}.
+
+## Onun Hikayesi
+İbn el-Nadim, Qasas Bahram köyünde çiftçi ve hayvancılıkçı olan, Karmatlıların lideri ve kurnaz bir adam olan Abdullah ibn Maimon'un davetine yanıt verdiğini anlatır. Kalwada'ya yerleşti ve Abdullah ibn Maimun, 261 Hicri yılında oğullarından bir adam atadı; bu adam onunla anlaşmayla yazıştı. {cite:fihrist-ibn-al-nadim p.265}.

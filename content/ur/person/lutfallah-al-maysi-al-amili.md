@@ -2,10 +2,11 @@
 id: person/lutfallah-al-maysi-al-amili
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/lutfallah-al-maysi-al-amili.md}
 ---
 ## جائزہ
-لطف اللہ بن عبد الکریم بن ابراہیم بن علی بن عبد العالی میسی، جبل عامل کے علاقے میس کے رہنے والے امامی فقیہ تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242}۔ زرکلی انہیں امامی بتاتے ہیں؛ یہ غیر سنی مسلک ہے اور یہاں اسے محض وضاحت کے طور پر بیان کیا گیا ہے، فیصلے کے طور پر نہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242}۔ ان کی وفات اصفہان میں ہوئی؛ زرکلی وفات 1032ھ بمطابق 1623ء بتاتے ہیں اور سالِ ولادت نہیں دیتے {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242}۔
+لطف اللہ بن عبد الکریم بن ابراہیم بن علی بن عبدالعلی المسیسی، جبل امل ⁦(جبل امیل)⁩ کے میس کمیونٹی کے امامی فقیہ {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242} (1) الزرقالی انہیں مذہبی قانون کے عالم کے طور پر بیان کرتے ہیں، اور امامیہ ایک غیر سنی مکتبہ فکر ہے، جسے یہاں حکم کے بجائے بیان کے طور پر بیان کیا گیا ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242}. وہ اصفہان میں وفات پا گئے، اور الزرکلی نے ان کی وفات 1032 ہجری ⁦(1623 عیسوی)⁩ کا ذکر کیا ہے لیکن ان کے سال پیدائش کا ذکر نہیں کیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242}.
 
-## تصانیف
-زرکلی «الاعتکافیۃ» کا ذکر کرتے ہیں جو فقہ میں مخطوط ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242}۔
+## ان کے کام
+انہوں نے قانون کے میدان میں ایک مسودہ "التکافیہ" لکھا۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 242}.

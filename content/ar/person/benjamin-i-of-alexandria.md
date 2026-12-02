@@ -1,11 +1,12 @@
 ---
 id: person/benjamin-i-of-alexandria
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/benjamin-i-of-alexandria.md}
 ---
-## موجز
-يروي ابن عبد الحكم عن غير سعيد بن عفير من مشايخ أهل مصر أنه كان بالإسكندرية أسقف للقبط يقال له أبو بنيامين. فلما بلغه قدوم [[person/amr-ibn-al-as|عمرو بن العاص]] إلى مصر كتب إلى القبط يعلمهم أنه لا تكون للروم دولة وأن ملكهم قد انقطع، ويأمرهم بتلقي عمرو. ويقال إن القبط الذين كانوا بـ[[place/al-farama|الفرما]] كانوا يومئذ لعمرو أعواناً. {cite:futuh-misr-amir-1999 p. 86}
+## نظرة عامة
+يذكر ابن عبد الحكام، من شيوخ مصر غير سعيد بن عفير، أن هناك في الإسكندرية أسقف الأقباط يدعى أبو بنيامين. عندما سمع ذلك [[person/amr-ibn-al-as|عمرو بن العاص]] وبعد أن وصل إلى مصر، كتب إلى الأقباط أن الرومان لن يكون لديهم حكم بعد الآن وأن مملكتهم انتهت وطلب منهم الخروج للقاء عمرو. ويقال إن الأقباط في [[place/al-farama|الفرامة]] كانوا مساعدي عمرو في ذلك اليوم. {cite:futuh-misr-amir-1999 p. 86}
 
-## في حاشية المحقق
-يعرّفه المحقق بأنه كبير أساقفة القبط بالإسكندرية، وينقل عن يوحنا النقيوسي أنه هرب من الإسكندرية ثم عاد بأمان كتبه له عمرو. وهذا من كلام المحقق لا من متن ابن عبد الحكم. {cite:futuh-misr-amir-1999 p. 86}
+## في ملاحظة المحرر
+يحدد المحرر أنه الأسقف الأعلى للأقباط في الإسكندرية ويستشهد بيوحنا النيكيو لهروبه من الإسكندرية وعودته بموجب تصريح آمن كتبه عمرو. هذه ملاحظة المحرر، وليست نص ابن عبد الحكام. {cite:futuh-misr-amir-1999 p. 86}

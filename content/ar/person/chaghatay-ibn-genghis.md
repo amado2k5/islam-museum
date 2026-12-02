@@ -1,18 +1,18 @@
 ---
 id: person/chaghatay-ibn-genghis
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/chaghatay-ibn-genghis.md}
 ---
-
-## موجز
-جفتاي بن جنكزخان، ويسميه ابن خلدون «كداي» عندهم، ابن [[person/genghis-khan|جنكزخان]] وأخو [[person/jochi-ibn-genghis|جوجي]]. {cite:tarikh-ibn-khaldun-ibar p.1536}
+## نظرة عامة
+شغتاي بن جنكيز خان، الذي يسميه ابن خلدون "كداي" بينهم، ابن [[person/genghis-khan|جنكيز خان]] وأخ [[person/jochi-ibn-genghis|جوتشي]]. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
 ## نصيبه من الممالك
-عيّن له أبوه ما بين بلاد الأيقور وسمرقند وبخارى وما وراء النهر. {cite:tarikh-ibn-khaldun-ibar p.1536}
+كلفه والده الأراضي بين بلاد الإيغور، وسامرقند، وبخارى، وجنوب النوقراء. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
 ## بعد وفاته
-ينقل ابن خلدون أنه مات دون استيفاء أمره، فولّى منكوقان أولاده على ما وراء النهر إمضاءً لوصية جنكزخان لأبيهم. واستقر الملك في أعقابه بسمرقند وأعمالها. {cite:tarikh-ibn-khaldun-ibar p.1536}
+يروي ابن خلدون أنه توفي دون تسوية علاقته، فعين منغو تيمور أبناءه على ما وراء النهرة، تنفيذا لوراثة جنكيز خان لوالدهم. وبقيت المملكة في ذريته في سمرقند ومناطقها. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
-## ملاحظة
-لا تتوفر في البيانات سنة ميلاده ووفاته؛ يحتاج إلى مصدر إضافي.
+## ملاحظات
+- البيانات لا تسجل سنوات ولادته ووفاته، مما يتطلب مصدرا إضافيا.

@@ -1,11 +1,12 @@
 ---
 id: person/al-abbas-ibn-abdallah-al-tarqafi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/person/al-abbas-ibn-abdallah-al-tarqafi.md}
 ---
 ## نظرة عامة
-العباس بن عبد الله بن أبي عيسى، أبو محمد الترقفي، من رواة الحديث. ضبط الصفدي نسبته فقال إنها بفتح التاء ثم راء بعدها قاف مضمومة ثم فاء، وأضاف نسبة الباكسائي {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 16 p. 375}.
+العباس بن عبد الله بن أبي عيسى، أبو محمد التركافي، هو أحد رواة الأحاديث. صحح الصفادي النسب وذكر أنه كان مصحوبا أولا بفتح على الطاع، ثم رع، ثم غاف مع دمة، ثم فاع، والبقسائي {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 16 p. 375} وذكر أنه أضاف الصفة الجديدة.
 
-## أخباره
-ينقل الصفدي عن الخطيب البغدادي قوله إنه كان ثقة صالحا عابدا، ويذكر أن ابن ماجه روى عنه. وتوفي سنة سبع وستين ومائتين للهجرة {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 16 p. 375}؛ وتحويلها إلى الميلادي مشتق، ويوافق 880 م تقريبا.
+## الأخبار
+يروي الصفادي أن الحاطبة البغدادي قال إنه كان موثوقا وصادقا وتقيا، ويذكر أيضا أن ابن ماجه روا عنه. 267 هجري {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 16 p. 375} توفي في سنة هجري؛ الانتقال إلى التقويم الغريغوري يتوافق تقريبا مع عام 880.

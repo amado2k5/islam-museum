@@ -2,11 +2,12 @@
 id: person/mansur-ibn-ismail-al-tamimi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/mansur-ibn-ismail-al-tamimi.md}
 ---
 ## خلاصہ
-ابو الحسن منصور بن اسماعیل تمیمی مصری شافعی فقیہ اور اہلِ سنت میں سے تھے۔ وہ نابینا تھے، اور انہوں نے فقہ شافعی کے شاگردوں اور ان کے شاگردوں کے شاگردوں سے پڑھی۔ {cite:tabaqat-fuqaha-abbas-1981 p.56}
+ابو الحسن منصور ابن اسماعیل التمیمی المصری سنی جماعت کے شافعی فقیہ تھے۔ وہ نابینا تھے اور الشافعی کے صحابہ اور ان کے ساتھیوں سے فقہ سیکھا۔ {cite:tabaqat-fuqaha-abbas-1981 p.56}
 
-مذہب میں ان کی تصانیف ہیں، جن میں «الواجب»، «المستعمل»، «المسافر» اور «الہدایہ» شامل ہیں۔ {cite:tabaqat-fuqaha-abbas-1981 p.56}
+انہوں نے اس مکتب میں تصانیف کی، جن میں 'الواجب'، 'المستقول'، 'المصفیر'، اور 'الہدایہ' شامل ہیں۔ {cite:tabaqat-fuqaha-abbas-1981 p.56}
 
-شیرازی کہتے ہیں کہ ان کی وفات تین سو بیس سے پہلے ہوئی۔ محقق کا حاشیہ سبکی اور ابن خلکان سے نقل کرتا ہے کہ ان کی وفات جمادی الاولیٰ سنہ 306ھ میں ہوئی۔ اس بات کے لیے دوسرے ماخذ کی ضرورت ہے۔ {cite:tabaqat-fuqaha-abbas-1981 p.56}
+الشیرازی کہتے ہیں کہ وہ سال 300 ہجری سے پہلے وفات پا گئے۔ محقق کے حاشیے کے نوٹس السبکی اور ابن خلکان کے مطابق وہ جمادہ الاول میں 306 ہجری میں وفات پا گئے۔ اس کے لیے دوسرا ماخذ درکار ہے۔ {cite:tabaqat-fuqaha-abbas-1981 p.56}

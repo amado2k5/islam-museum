@@ -2,13 +2,14 @@
 id: person/burhan-al-din-al-qirati
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/burhan-al-din-al-qirati.md}
 ---
 ## جائزہ
-ابراہیم بن عبد اللہ بن محمد بن عسکر طائی، برہان الدین قیراطی، شاعر تھے اور قاہرہ کے معزز لوگوں میں شمار ہوتے تھے۔ زرکلی ولادت 726ھ بمطابق 1326ء اور وفات 781ھ بمطابق 1379ء بتاتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}۔
+ابراہیم ابن عبداللہ ابن محمد بن اسقر التائی، جنہیں برہان الدین القراتی کے نام سے جانا جاتا ہے، ایک شاعر اور قاہرہ کے نمایاں شخصیات میں سے ایک تھے۔ الزرکلی ان کی پیدائش 726 عیسوی، 1326 عیسوی اور وفات 781 عیسوی، 1379 عیسوی میں بیان کرتے ہیں۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.
 
-## سیرت
-وہ فقہ اور ادب میں مشغول رہے، مکہ میں مجاور بن کر رہے اور وہیں وفات پائی {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}۔
+## زندگی
+انہوں نے خود کو قانون اور ادب میں لگا دیا اور مکہ کے حرام کے قریب رہائش اختیار کی، جہاں ان کا انتقال ہوا {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.
 
 ## تصانیف
-زرکلی ان کی کتابوں میں شعری دیوان «مطلع النیرین» کا ذکر کرتے ہیں اور ایک ادبی مجموعے «الوشاح المفصل» کا؛ دونوں مطبوع ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}۔
+الزرقیلی نے ایک اشعار کے مجموعے کا ذکر کیا ہے جسے وہ دو روشنیوں کے آغاز کے طور پر بیان کرتے ہیں، اس کے علاوہ ایک ادبی مجموعہ 'الوشع المفصاس' بھی ہے؛ دونوں چھپے ہوئے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.

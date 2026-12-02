@@ -1,17 +1,18 @@
 ---
 id: person/il-ghazi-of-mardin
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/il-ghazi-of-mardin.md}
 ---
 
-## موجز
-نجم الدين إيلغازي بن أرتق التركماني، صاحب ماردين، وليها بعد أخيه سقمان. وكان الأخوان من أمراء تتش صاحب الشام. توفي سنة 516هـ. {cite:shadharat-dhahab p.529}
+## نظرة عامة
+نجم الدين الغازي بن أرتوق تركماني، سيد مردين، الذي خلف شقيقه سكمان هناك. كان الأخوان من أمير توتوش، سيد سوريا. توفي في عام 516 ه. {cite:shadharat-dhahab p.529}
 
-## سيرته
-استولى على حلب بعد موت أولاد تتش، واستولى على ميافارقين. ويصفه ابن العماد بأنه كان فارساً شجاعاً، كثير الغزو، كثير العطاء. {cite:shadharat-dhahab p.529}
+## مسيرته المهنية
+استولى على حلب بعد وفاة أبناء توتوش وأخذ ميافاريقين. يصفه ابن العماد بأنه فارس شجاع وشجاع، يميل إلى النهب والكرم. {cite:shadharat-dhahab p.529}
 
 ## بعده
-وليَ بعده بماردين ابنه حسام الدين تمرتاش. {cite:shadharat-dhahab p.529}
+خلفه ابنه حسام الدين تومورتاش في ماردين. {cite:shadharat-dhahab p.529}
 
-سنة الوفاة محسوبة بالتقريب في البيانات ⁦(1122م)⁩. يحتاج إلى مصدر إضافي.
+تم ذكر سنة الوفاة تقريبا في البيانات ⁦(1122 ميلادي)⁩. هناك حاجة إلى مصدر إضافي.

@@ -2,10 +2,11 @@
 id: screen/biraat-al-muslimin-2012
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/biraat-al-muslimin-2012.md}
 ---
-## خلاصہ
-«مسلمانوں کی براءت» ایک مختصر متنازع فلم ہے جو 2012ء میں امریکہ میں بنی، جسے [[person/nakoula-basseley-nakoula|مارک باسیلی یوسف]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/q57452166|None]] اور [[person/q57452295|None]] شامل ہیں۔ نقولا باسیلی نقولا کی بنائی ہوئی ایک امریکی مختصر فلم جو نبی کی توہین کرتی ہے؛ اس نے 2012ء میں کئی ملکوں میں مظاہرے اور حملے بھڑکائے اور ایک قانونی اور سیاسی مسئلہ بن گئی۔ {cite:wikidata}
+## جائزہ
+"مسلم معصومیت" ایک متنازعہ امریکی مختصر فلم ہے جو 2012 میں ریلیز ہوئی، جس کی ہدایت کاری نے کی [[person/nakoula-basseley-nakoula|مارک باسیل یوسف]]. اس کے سب سے نمایاں کھلاڑیوں میں شامل ہے [[person/q57452166|کچھ نہیں]] و [[person/q57452295|کچھ نہیں]]. نکولا باسلی کی ہدایت کاری میں بننے والی ایک امریکی مختصر فلم، 'نکولا انسولٹس دی پروفٹ'؛ اس نے 2012 میں کئی ممالک میں احتجاج اور حملوں کو جنم دیا اور قانونی و سیاسی مسئلہ بن گئی۔ {cite:wikidata}
 
 ## سیاق اور استقبال
-اس پر دستاویزی احتجاج ہوئے۔ {cite:wikidata} مصر، بھارت، پاکستان، انڈونیشیا، ملائیشیا، روس اور SG میں اس کی نمائش پر پابندی لگی۔ {cite:wikidata}
+اس کے نتیجے میں دستاویزی احتجاج ہوئے ہیں۔ {cite:wikidata} اسے مصر، بھارت، پاکستان، انڈونیشیا، ملائیشیا، روس، اور سنگاپور میں ممنوع قرار دیا گیا ہے۔ {cite:wikidata}

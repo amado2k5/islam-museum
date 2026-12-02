@@ -2,10 +2,11 @@
 id: person/abu-ali-al-hijri
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-ali-al-hijri.md}
 ---
-## خلاصہ
-ابو محمد عبد اللہ بن محمد بن علی الحجری الاندلسی المرئی، حافظ زاہد قدوہ اور اعلام میں سے ایک؛ 505 میں پیدا ہوا، شریح پر صحیح بخاری پڑھی، ابو الحسن ابن مغیث، ابن العربی اور بڑوں سے کثرت سے سنا، علوم میں تفنن، حدیث میں برع، لمبی عمر اور پھیلی شہرت۔ {cite:shadharat-dhahab p. 787}
+## جائزہ
+ابو محمد عبداللہ ابن محمد بن علی الہاجری، جو اندلس اور مرسیہ سے تھے — ایک نیک حافظ، نمونہ، عظیم شخصیات میں سے ایک؛ 505 میں پیدا ہوئے، انہوں نے صحیح بخاری کو الشریعہ سے پڑھا، ابو الحسن ابن مغتی، ابن العربی اور قدیم علماء سے بہت کچھ سنا۔ انہوں نے کئی علوم میں مہارت حاصل کی، حدیث میں مہارت حاصل کی، طویل عمر پائی، اور وسیع پیمانے پر مشہور ہوئے۔ {cite:shadharat-dhahab p. 787}
 
-## سبتہ
-اس نے سبتہ مضبوط کیا تو سلطان نے اسے مراکش بلایا تاکہ اس سے سنے — اس معاملے میں عدالت کی انتہا تھا؛ صفر 591 کے آغاز میں فوت ہوا۔ {cite:shadharat-dhahab p. 787}
+## سیوٹا
+وہ سیوٹا میں تعینات رہا، اور سلطان نے اسے مراکش بلایا تاکہ وہ اس معاملے میں انتہائی دیانت داری سے بات کرے۔ وہ 591 کی جنگ کے آغاز پر مارا گیا۔ {cite:shadharat-dhahab p. 787}

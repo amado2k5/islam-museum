@@ -1,17 +1,18 @@
 ---
 id: person/abu-layla-abd-al-rahman-ibn-kab
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-layla-abd-al-rahman-ibn-kab.md}
 ---
 ## موجز
-ثالث البكائين، أخو بني مازن بن النجار؛ ذكره ابن إسحاق فيمن استحملوا النبي في غزوة تبوك فلم يجد ما يحملهم عليه. {cite:ibn-hisham-saqqa 4/161}
+الثالث من البكاء، إخو بني مازين بن النجار؛ يذكره ابن إسحاق من بين الذين طلبوا من النبي خيول في حملة التبوك عندما لم يجد شيئا ليحملها. {cite:ibn-hisham-saqqa 4/161}
 
 ## في غزوة تبوك
-ذكره ابن إسحاق ثالث البكائين، أخو بني مازن بن النجار، في الرجال السبعة الذين أتوا النبي يستحملونه فقال لا أجد ما أحملكم عليه فتولوا وأعينهم تفيض من الدمع. {cite:ibn-hisham-saqqa 4/161}
+ذكره ابن إسحاق بأنه ثالث البكاء، وأخ بني مازين بن النجار، من بين السبعة الذين جاءوا يطلبون من النبي الخيول — فقال إنه لم يجد شيئا ليحملهم، فالتفتوا وأعينهم تدمر الدموع. {cite:ibn-hisham-saqqa 4/161}
 
 ## القبيلة
-نسبه ابن إسحاق: أخو بني مازن بن النجار. {cite:ibn-hisham-saqqa 4/161}
+ابن إسحاق يعطي نسبه: أخ بني مزين بن النجار. {cite:ibn-hisham-saqqa 4/161}
 
 ## ملاحظات المصدر والتمريض
-- أشار المحققون إلى خلاف في تسمية بعض البكائين ⁦(حاشية ص161)⁩.
+- يشير المحررون إلى خلاف حول أسماء بعض البكاء ⁦(ملاحظة ص. 161)⁩.

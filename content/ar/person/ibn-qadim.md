@@ -1,16 +1,18 @@
 ---
 id: person/ibn-qadim
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-qadim.md}
 ---
-## موجز
-أبو جعفر محمد بن قادم، صاحب الفراء، وكان يعلّم المعتز قبل الخلافة. {cite:fihrist-ibn-al-nadim p.201-202}
 
-## خبره
-يروي ابن النديم أنه لما ولي المعتز الخلافة بعث إليه، فجاءه الرسول وهو شيخ كبير في منزله. وكان المعتز قد حقد عليه شدته في التأديب، فخشي بادرته، وودّع أهله وخرج فلم يرجع إليهم. وكان ذلك سنة 251هـ. {cite:fihrist-ibn-al-nadim p.201-202}
+## نظرة عامة
+أبو جعفر محمد بن قادم، أحد رفاق الفراء، الذي علم المعتز قبل أن يصبح خليفة. {cite:fihrist-ibn-al-nadim p.201-202}
 
-## مؤلفاته
-ينسب إليه ابن النديم «الكافي في النحو» و«غريب الحديث». {cite:fihrist-ibn-al-nadim p.201-202}
+## روايته
+يروي ابن النديم أنه عندما أصبح المعتز خليفة، أرسل إليه. وجده الرسول رجلا مسنا في المنزل. كان المعتز قد حمل ضغينة ضده بسبب شدة انضباطه، فخاف غضب الخليفة المفاجئ، وودع عائلته وخرج ولم يعد إليهم. كان ذلك في عام 251 ه. {cite:fihrist-ibn-al-nadim p.201-202}
 
-وللمعتز صفحة: [[person/al-mutazz|المعتز]].
+## أعماله
+ينسب إليه ابن النديم *الكافي في النهو* ⁦(الكاف في القواعد)⁩ و*غريب الحديث* ⁦(الحديث الغامض)⁩. {cite:fihrist-ibn-al-nadim p.201-202}
+
+لإدخال المعتز نفسه، انظر [[person/al-mutazz|المعتز]].

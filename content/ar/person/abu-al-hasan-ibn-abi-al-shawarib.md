@@ -1,11 +1,12 @@
 ---
 id: person/abu-al-hasan-ibn-abi-al-shawarib
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/abu-al-hasan-ibn-abi-al-shawarib.md}
 ---
 ## موجز
-أحمد بن محمد بن عبد الله بن العباس بن عبد الملك بن أبي الشوارب؛ قضى البصرة ثم قضاء القضاة ببغداد من ثالث شعبان سنة 405 إلى موته في شوال سنة 417، وكان عفيفاً. {cite:muntazam-ibn-al-jawzi j.8 p.367-369}
+أحمد بن محمد بن عبد الله بن العباس بن عبد الملك بن أبي الشوارب؛ كان قاضيا في البصرة ثم خدم كقاض في بغداد من اليوم الثالث من شعبان عام 405 حتى وفاته في شعوال عام 417. كان طاهرا. {cite:muntazam-ibn-al-jawzi j.8 p.367-369}
 
-## بيت القضاء
-وفي ترجمته خبر بيته في القضاء: عرض على جده عبد الملك القضاء في أيام المتوكل فاعتذر، وذُكر أن من أولادهم أربعة وعشرون قاضياً ثمانية منهم قضاة قضاة. {cite:muntazam-ibn-al-jawzi j.8 p.367-369}
+## المجلس القضائي
+في سيرته الذاتية، يذكر عن مسقط رأسه في القضاء: عرض على جده عبد الملك أن يصبح قاضيا في عهد المتوكل، لكنه سامحه. ذكر أن بين أبنائهم كان هناك أربعة وعشرون قاضيا، ثمانية منهم قضاة. {cite:muntazam-ibn-al-jawzi j.8 p.367-369}

@@ -1,14 +1,15 @@
 ---
 id: person/sidi-boushaki
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sidi-boushaki.md}
 ---
 ## نظرة عامة
-إبراهيم بن فائد بن موسى الزواوي القسنطيني، فقيه مالكي جزائري. يذكر الزركلي ولادته سنة 796 هـ الموافقة 1394 م ووفاته سنة 857 هـ الموافقة 1453 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 57}.
+كان إبراهيم بن فائد بن موسى الزواوي القسنطيني فقيها مالكيا من الجزائر. يعلن الزركلي أنه ولد عام 796 ه 1394 م، ووفاته في عام 857 ه 1453 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 57}.
 
-## سيرته
-ولد في جبل جرجر، وتعلم في بجاية وتونس، ثم استقر في قسنطينة {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 57}.
+## الحياة
+ولد في جبال الجرجورا ⁦(جبل جرجور)⁩، درس في بجاعة وتونس، واستقر في قسطنطين {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 57}.
 
-## مؤلفاته
-ذكر الزركلي من كتبه «تفسير القرآن»، و«تسهيل السبيل» في شرح مختصر خليل في فقه المالكية، وهو في ثماني مجلدات، و«فيض النيل» في شرح المختصر أيضا، وهو في مجلدين، و«شرح ألفية ابن مالك»، و«تلخيص المفتاح» الذي سماه «تلخيص التلخيص» {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 57}.
+## أعماله
+يذكر الزركلي تفسيرا قرآنيا؛ تشل الصابل، وهو شرح على مختصر خليل على الشريعة المالكية، في ثمانية مجلدات؛ وفيض النيل، وهو أيضا شرح على المختصر، في مجلدين؛ وشرح على ألفية ابن مالك؛ وتكهيس المفتاح، الذي أطلق عليه تكخيس اللحيح {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 57}.

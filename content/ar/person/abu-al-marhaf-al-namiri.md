@@ -1,11 +1,12 @@
 ---
 id: person/abu-al-marhaf-al-namiri
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/abu-al-marhaf-al-namiri.md}
 ---
-## موجز
-أبو المرهف نصر بن منصور بن الحسن بن جوشن النميري، الضرير الشاعر المشهور؛ قدم بغداد في صباه وسكنها إلى حين وفاته، وحفظ القرآن وتفقه على مذهب الإمام أحمد بن حنبل وسمع الحديث وقرأ الأدب على أبي منصور ابن الجواليقي؛ كُف بصره بالجدري وعمره أربع عشرة سنة. {cite:wafayat-ayan}
+## نظرة عامة
+أبو المرحف نصر بن منصور بن الحسن بن جوشان النمري، الشاعر الكفيف الشهير؛ جاء إلى بغداد في طفولته وبقي هناك حتى وفاته، حفظ القرآن، ودرس الفقه وفقا لمدرسة الإمام أحمد بن حنبل، ودرس الأحاديث، ودرس الأدب على يد أبو منصور بن الجوالقي — فقد كلفه الجدري بصره في سن الرابعة عشرة. {cite:wafayat-ayan}
 
-## شعره
-مدح الخلفاء والوزراء والأكابر وحدث، وكان زاهداً ورعاً حسن المقاصد في الشعر وله ديوان شعر؛ ذكره العماد الأصبهاني في الخريدة. {cite:wafayat-ayan}
+## أبياته
+كان يمدح الخلفاء والوزراء والنباء، وينقل الأحاديث، وكان زاهدا دقيقا ذو نوايا نبيلة في أبياته وله ديوان؛ ويذكره العماد الإصفهاني في الخردة. {cite:wafayat-ayan}

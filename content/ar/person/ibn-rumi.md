@@ -1,14 +1,16 @@
 ---
 id: person/ibn-rumi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-rumi.md}
 ---
-## موجز
+
+## نظرة عامة
 علي بن العباس بن الرومي، شاعر. {cite:tarikh-khulafa-minhaj-1434 p.573}
 
-## مدحه للمعتضد
-ينقل السيوطي من مدحه المعتضد بقصيدة، يقول فيها إن ملك بني العباس أُنشئ بأبي العباس وبه يتجدد. {cite:tarikh-khulafa-minhaj-1434 p.573}
+## مدحه للمتعاقد
+يقتبس السيوتي من قصيدة له في مدح الخليفة المعتد، حيث يقول إن ملكية العباسيين تأسست مع أبو العباس ⁦(الخليفة)⁩ وتجددت من خلاله. {cite:tarikh-khulafa-minhaj-1434 p.573}
 
-## عند المسعودي
-ينقل المسعودي بيتاً له في وصول قطر الندى بنت خمارويه إلى المعتضد. {cite:muruj-al-dhahab p.631} ويذكر أن القاسم بن عبيد الله أهلكه بسمّ في خشكنانجة، ويقول المسعودي: على ما قيل. ويصفه بأنه من مبتدعي المعاني المجيدين. {cite:muruj-al-dhahab p.640-641}
+## في المسعودي
+يقتبس المسعودي آية من منه عن وصول قطر الندى، ابنة خماروية، إلى بلاط المعتدي. {cite:muruj-al-dhahab p.631} ويقول إن القاسم بن عبيدالله دمره بالسم في خوشكنجا، مضيفا "كما يقال". ويصفه بأنه من المخترعين البارعين للمعاني. {cite:muruj-al-dhahab p.640-641}

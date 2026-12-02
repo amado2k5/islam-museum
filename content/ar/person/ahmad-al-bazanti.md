@@ -1,14 +1,15 @@
 ---
 id: person/ahmad-al-bazanti
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/person/ahmad-al-bazanti.md}
 ---
 ## نظرة عامة
-أحمد بن محمد بن زيد السكوني بالولاء، أبو جعفر البزنطي، فاضل من أهل الكوفة. ويذكر الزركلي وفاته سنة 221 هـ الموافقة 836 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}.
+يذكر أحمد بن محمد بن زيد السكوني بولائه لأبو جعفر البزانتي، عالم بارز من الكوفة. نسب الزركلي وفاته إلى عام 221 هجري، أي 836 ميلادي. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203} يتوافق مع السنة.
 
 ## سيرته
-يقول الزركلي إنه لقي الإمامين الرضا وأبا جعفر وكان عظيم المنزلة عندهما {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}. وتوضيح المتحف، وليس من نص الترجمة، أن لفظ الإمام هنا جار على اصطلاح الإمامية الاثني عشرية لا على اصطلاح أهل السنة.
+يقول الزركلي إنه التقى بإمامين اثنين، الرضا وأبو جعفر، وكان له مكانة كبيرة بينهما {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}. ليس من نص السيرة الذاتية للمطحة، بل يشرح هنا أن مصطلح 'الإمام' يستخدم لمصطلحات الأئمة الاثني عشر وليس على مصطلح اهل السنة.
 
-## مؤلفاته
-ذكر الزركلي من كتبه «الجامع» و«النوادر» {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}.
+## الأعمال
+الزركلي، "الكامي" و"النوادر" {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203} ذكر كتبه.

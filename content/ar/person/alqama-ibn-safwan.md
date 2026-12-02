@@ -1,15 +1,16 @@
 ---
 id: person/alqama-ibn-safwan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/alqama-ibn-safwan.md}
 ---
-## موجز
-علقمة بن صفوان بن أمية بن محرّب الكناني جد مروان بن الحكم لأمه. {cite:muruj-al-dhahab p.473-474}
+## نظرة عامة
+القامة بن صفوان بن أمية بن محريب الكناني، الجد من جهة الأم لمروان بن الحكم. {cite:muruj-al-dhahab p.473-474}
 
-## الخبر
-يروي المسعودي أنه خرج ليلة يريد مالاً له بمكة، فانتهى إلى حائط حرمان، فظهر له شق الجني. فتبادلا الشعر ثم الضرب، فخرّا ميتين. ومشهور عند العرب أن علقمة قتلته الجن. {cite:muruj-al-dhahab p.473-474}
+## التقرير
+يروي المسعودي أنه خرج ذات ليلة يبحث عن ماله في مكة، ووصل إلى سور حرمان، حيث ظهر له الجن ذو الوجه المنشق. تبادلا آيات ثم ضرب، وسقط كلاهما ميتا. من المعروف بين العرب أن الجن قتلوا القامة. {cite:muruj-al-dhahab p.473-474}
 
 ## ملاحظات للباحثين
-- الخبر من «مروج الذهب» وحده؛ يحتاج إلى مصدر إضافي.
-- في بيانات الكيان أنه من العصر الجاهلي، مع كونه جد مروان بن الحكم لأمه؛ يحتاج إلى مراجعة.
+- التقرير صادر عن "مروج الذهب" وحده ويحتاج إلى مصدر إضافي.
+- تشير بيانات المتحف إلى أنه في الفترة ما قبل الإسلام، رغم أنه كان الجد من جهة الأم لمروان بن الحكم؛ وهذا يحتاج إلى مراجعة.

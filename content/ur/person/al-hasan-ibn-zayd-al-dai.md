@@ -2,12 +2,13 @@
 id: person/al-hasan-ibn-zayd-al-dai
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-hasan-ibn-zayd-al-dai.md}
 ---
-## خلاصہ
-الحسن بن زید الداعی الی الحق، طبرستان میں علوی دعوت کے قائم کرنے والے۔ انھوں نے سنہ 250ھ میں ری اور دیلم میں دعوت کا آغاز کیا، اور طبرستانی ریاست میں بنی الحسن میں سے وہ پہلے تین افراد میں سے ایک تھے۔ {cite:tarikh-khulafa-minhaj-1434 p.795}
+## جائزہ
+الحسن ابن زید، جو حقیقت کا اعلان کرنے والا تھا، طبریستان میں العلاء کے رہنما تھے۔ انہوں نے یہ رجحان سن 250 ہجری میں الرعی اور دیلم کے درمیان جاری رکھا، اور ریاست طبرستان میں الحسن کے تین بیٹوں میں سے پہلے تھے۔ {cite:tarikh-khulafa-minhaj-1434 p.795}
 
-## ان کا حال
-ان کے بعد ان کے بھائی القائم بالحق محمد کھڑے ہوئے، جو سنہ 288ھ میں قتل ہوئے، پھر ان کے پوتے المہدی الحسن بن زید بن القائم کھڑے ہوئے۔ {cite:tarikh-khulafa-minhaj-1434 p.795}
+## تاریخ
+ان کے بعد ان کے بھائی القائم الحق محمد نے تخت سنبھالا، جنہیں 288 ہجری میں قتل کر دیا گیا، اور ان کے پوتے المہدی الحسن ابن زید بن القائم نے تخت سنبھالا۔ {cite:tarikh-khulafa-minhaj-1434 p.795}
 
-مسعودی کے ہاں ہے کہ انھوں نے سنہ 253ھ میں سلیمان بن عبداللہ بن طاہر کو شکست دی اور انھیں طبرستان سے نکال دیا۔ {cite:muruj-al-dhahab p.552}
+المسعودی کہتے ہیں کہ 253 ہجری میں انہوں نے سلیمان بن عبداللہ بن طاہر کو شکست دی اور انہیں تبرستان سے نکال دیا۔ {cite:muruj-al-dhahab p.552}

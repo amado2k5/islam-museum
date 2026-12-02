@@ -1,13 +1,15 @@
 ---
 id: person/ibrahim-al-dasuqi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibrahim-al-dasuqi.md}
 ---
-## موجز
-إبراهيم الدسوقي الهاشمي الشافعي القرشي، شيخ الخرقة البرهامية، وصاحب «المحاضرات القدسية» عند أهله. توفي سنة 676هـ. {cite:shadharat-dhahab p.359}
 
-## ما يُذكر عنه
-يورد ابن العماد في «شذرات الذهب» أنه انتهت إليه رياسة الكلام على خواطر الأنام. ويذكر ما نُقل عنه من كرامات الشيوخ، ومنها أنه كان يتكلم بجميع اللغات، ويعرف لغات الوحش والطير، وأنه صام في المهد. {cite:shadharat-dhahab p.359}
+## نظرة عامة
+إبراهيم الدسقي الهاشيمي الشافعي القرشي، شيخ الطريقة البرهامية، وفي دائرة شعبه مؤلف *المحضرة القدسيا*. توفي عام 676 ه. {cite:shadharat-dhahab p.359}
 
-هذه الأخبار منقولة بصيغة «ذُكر عنه». ويحتاج التحقق منها إلى مصدر إضافي.
+## ما ورد عنه
+يقول ابن العماد في *شظهرة الذهب* إن قيادة الكلام على أفكار الناس جاءت إليه. ويذكر العجائب التي رويت عنه كشيخ: أنه كان يتحدث كل اللغات، ويعرف لغات الوحوش والطيور، وأنه يصوم وهو لا يزال في المهد. {cite:shadharat-dhahab p.359}
+
+تقدم هذه التقارير بعبارة "ذكر عنه"، والتحقق منها يحتاج إلى مصدر إضافي.

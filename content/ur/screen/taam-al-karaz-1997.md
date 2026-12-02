@@ -2,10 +2,12 @@
 id: screen/taam-al-karaz-1997
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/taam-al-karaz-1997.md}
 ---
+
 ## خلاصہ
-«چیری کا ذائقہ» ایک فلم ہے جو 1997ء میں ایران میں بنی، جسے [[person/abbas-kiarostami|عباس کیارستمی]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/homayoun-ershadi|ہمایون ارشادی]] شامل ہیں۔ عباس کیارستمی کی کان میں پام ڈی اور جیتنے والی فلم جو ایک ایسے آدمی کے بارے میں ہے جو تہران میں گاڑی چلاتا ہے اور ایسے شخص کی تلاش میں ہے جو اس کی خودکشی کے بعد اسے دفنائے؛ زندگی اور موت پر دینی مباحث اس میں آپس میں ملتی ہیں۔ {cite:wikidata} {cite:imdb}
+"چیریز کا ذائقہ" ایک فلم ہے جو معاصر اسلامی زندگی کے بارے میں ہے، جو 1997 میں ریلیز ہوئی، ایران نے تیار اور ہدایت کاری کی [[person/abbas-kiarostami|عباس کیارستمی]]. اس کے سب سے نمایاں نمائندوں میں سے ایک [[person/homayoun-ershadi|وہ ہمایوں ارچاردی ہیں]]. عباس کیارستمی کی فلم، جس نے پام ڈی اور جیتا، تہران میں ایک آدمی کی کہانی بیان کرتی ہے جو خودکشی کی صورت میں کسی کی مدد کی تلاش میں ہے؛ فلم زندگی اور موت کے مذہبی مباحثوں سے جڑتی ہے۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-اس کے ریکارڈ شدہ انعامات اور اعزازات میں شامل ہیں: Palme d'Or۔ {cite:wikidata}
+انہیں ملنے والے ایوارڈز اور اعزازات میں پام ڈی اور۔ {cite:wikidata}

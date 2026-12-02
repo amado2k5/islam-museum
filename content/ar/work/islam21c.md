@@ -1,20 +1,21 @@
 ---
 id: work/islam21c
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/work/islam21c.md}
 ---
 
-# إسلام 21سي
+# الإسلام 21C
 
 ## موجز
 
-«Islam21c» موقع إسلامي بريطاني بالإنجليزية، أقدم لقطة له في أرشيف الإنترنت في 28 أبريل 2007، وشعاره فيها «عالم متغير، إسلام ثابت». {cite:wayback-islam21c-2007}
-
-## المصادر
-
-لا مقالة لهذا الموقع في ويكيبيديا، ولم يُقرأ عنه بعدُ مصدر صحفي؛ فهذا السجل مبني على أقدم لقطة له في أرشيف الإنترنت، ويُستكمل حين يُقرأ مصدر آخر. {cite:wayback-islam21c-2007}
+"إسلام21c" هو موقع إسلامي بريطاني منشور باللغة الإنجليزية. أقدم لقطة في أرشيف الإنترنت تم تسجيلها في 28 أبريل 2007، تحت شعار "عالم متغير، الإسلام المحدد". {cite:wayback-islam21c-2007}
 
 ## المراجع
 
-- لقطة أرشيف الإنترنت لموقع islam21c.com، 2007-04-28. {cite:wayback-islam21c-2007}
+لا يوجد مقال على ويكيبيديا لهذا الموقع ولم يتم إبلاغ أي مصادر صحفية حتى الآن؛ هذا السجل مستند إلى أقدم لقطة في أرشيف الإنترنت وتم إكمالها عند قراءته من قبل مصدر آخر. {cite:wayback-islam21c-2007}
+
+## المراجع
+
+- لقطة من أرشيف الإنترنت مؤرخة islam21c.com، 2007-04-28. {cite:wayback-islam21c-2007}

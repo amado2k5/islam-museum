@@ -1,18 +1,13 @@
 ---
 id: person/ahmad-al-kawm-al-rishi
 lang: ar
-source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/bibalex-azhar-astronomy-manuscripts-2006 scan pp. 30"
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ahmad-al-kawm-al-rishi.md}
 ---
 ## موجز
-شهاب الدين أحمد بن غلام الله بن أحمد الحاسب الكوم الريشي ⁦(786–836هـ/1384–1432م)⁩ نسبة إلى «كوم الريش» من ضواحي القاهرة ⁦(الزاوية الحمراء اليوم)⁩، تولى وظيفة الميقاتي بجامع المؤيد شيخ قرب باب زويلة. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 30}
+شهاب الدين أحمد بن غلام الله بن أحمد الحسيب الكوم الرشي (786–836/1384–1432) أخذ اسمه من كوم الرش، إحدى ضواحي القاهرة ⁦(اليوم الزوية الحمراء)⁩، وكان يعمل كمراقب وقت في مسجد المؤيد الشيخ بالقرب من باب زويلة. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 30}
 
-## ما ينقله الكتاب عنه
-ينقل الكتاب عن ابن حجر أنه اشتغل بفن النجوم وعرف كثيرًا من الأحكام، وصار يحل الزيج ويكتب التقاويم، وكان من المشهورين في ذلك، وأنه جاوز الخمسين عند وفاته سنة 836هـ. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 30} ومن مؤلفاته «نزهة الناظر في تلخيص زيج ابن الشاطر» و«كفاية التعليم في وضع التقويم». {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 30}
+## ما يذكره الكتاب
+يستشهد الكتاب بابن حجر: عمل في علم الفلك، وكان يعرف الكثير من علم التنجيم القضائي، وحل جداول *zij* وكتب التقاويم، وكان معروفا بذلك؛ كان قد تجاوز الخمسين عندما توفي في 836 ه. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 30} تشمل أعماله *نزهة النذير في التكسير عن ابن الشاطير* و*كفاية الجواب في وعد التكويم*. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 30}

@@ -2,10 +2,11 @@
 id: person/abu-al-hasan-ibn-abi-al-shawarib
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-al-hasan-ibn-abi-al-shawarib.md}
 ---
 ## خلاصہ
-احمد بن محمد بن عبد اللہ بن العباس بن عبد الملک بن ابی الشوارب؛ بصرہ کا قاضی پھر بغداد کا قاضی القضاۃ 3 شعبان 405 سے شوال 417 میں اپنی موت تک — اور عفیف تھا۔ {cite:muntazam-ibn-al-jawzi j.8 p.367-369}
+احمد ابن محمد بن عبداللہ بن عبداللہ ابن عبدالعباس ابن عبد الملك بن ابی الشوارب؛ وہ بصرہ میں قاضی تھے اور پھر شام کے تیسرے دن 405 سے اپنی وفات 417ء میں شاول تک بغداد میں قاضی کے طور پر خدمات انجام دیتے رہے۔ وہ پاک تھے۔ {cite:muntazam-ibn-al-jawzi j.8 p.367-369}
 
-## قضا کا گھر
-اس کی ترجمہ میں قضا کے گھر کا واقعہ ہے: متوکل کے ایام میں اس کے دادا عبد الملک کو قضا کی پیشکش ہوئی تو انکار کیا؛ بیان کیا گیا کہ ان کی اولاد میں سے چوبیس قاضی ہوئے جن میں سے آٹھ قاضی القضاۃ تھے۔ {cite:muntazam-ibn-al-jawzi j.8 p.367-369}
+## عدالتی کونسل
+اپنی خودنوشت میں، وہ عدلیہ میں اپنے آبائی شہر کا ذکر کرتے ہیں: انہوں نے اپنے دادا عبدالملک کو المتوکل کے دور میں جج کی پیشکش کی، لیکن انہوں نے معاف کر دیا۔ انہوں نے ذکر کیا کہ ان کے بچوں میں چوبیس جج تھے، جن میں سے آٹھ جج تھے۔ {cite:muntazam-ibn-al-jawzi j.8 p.367-369}

@@ -2,13 +2,17 @@
 id: person/al-wathiq-hafsi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-wathiq-hafsi.md}
 ---
-## خلاصہ
-الواثق یحییٰ بن المستنصر الحفصی [[person/al-mustansir-hafsi|مستنصر]] کے بیٹے اور [[polity/hafsid-dynasty|حفصی سلطنت]] میں اقتدار کے مالک تھے۔ وہ «المخلوع» کے لقب سے مشہور ہوئے {cite:tarikh-ibn-khaldun-ibar}۔
+## جائزہ
+الواثق یحییٰ ابن المستنصر الحفصی، بیٹے [[person/al-mustansir-hafsi|المستنصر]] اور اختیار رکھنے والے کو [[polity/hafsid-dynasty|حفصید ریاست]]. انہیں "دی ڈیپوزڈ" کے عرفی نام سے جانا جانے لگا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-وہ 675ھ میں اپنے والد کی وفات کی رات بیعت کیے گئے۔ ان کے آغازِ کار میں مظالم کا خاتمہ ہوا، قید خانوں کے قیدیوں کو رہا کیا گیا، کھلے ہاتھ سے عطیات دیے گئے اور مساجد کی مرمت ہوئی {cite:tarikh-ibn-khaldun-ibar}۔
+## ان کے دور حکومت کا آغاز
+انہوں نے 675 ہجری میں اپنے والد کی وفات کی رات وفاداری حاصل کی۔ ان کی حکومت کا آغاز ناانصافی کے خاتمے، قیدیوں کی رہائی، سخاوت سے دینے اور مساجد کی اصلاح سے ہوا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-پھر ان کے اندلسی وزیر ابن الحبر نے اقتدار پر قبضہ کر لیا۔ ابن خلدون بتاتے ہیں کہ اس وزیر نے وزیر ابن ابی الحسین کو مال کا خزانہ حاصل کرنے کے لیے اذیت دی یہاں تک کہ وہ مر گئے {cite:tarikh-ibn-khaldun-ibar}۔
+## ان کے وزیر کا کنٹرول
+پھر ان کے اندلسی وزیر ابن الحبر نے حکومت سنبھالی۔ ابن خلدون کہتے ہیں کہ اس وزیر نے وزیر ابن ابی الحسین کو اس کی موت تک اذیت دی، اس کی دولت کا ذخیرہ تلاش کرنے کے لیے۔ {cite:tarikh-ibn-khaldun-ibar}
 
-ان کے چچا ابو اسحاق بجایہ میں داخل ہوئے اور لشکر نے ان کے لیے بیعت کی، تو الواثق پر ظاہر ہو گیا کہ ان کی حکومت جا چکی ہے۔ انہوں نے 678ھ کے ربیع الاول کے آغاز میں امر اپنے چچا کے حوالے کر دیا، اور قصبہ کے محلات سے دار الاقوری منتقل ہو گئے {cite:tarikh-ibn-khaldun-ibar}۔
+## دستبرداری
+اس کے چچا ابو اسحاق الباجیہ آئے اور خلافت کے لیے فوجیوں کو مدعو کیا، اور الواثق کو احساس ہوا کہ ان کی سلطنت ختم ہو چکی ہے۔ انہوں نے یہ معاملہ اپنے چچا کو یکم ربیع الاول 678 ہجری کو سونپ دیا اور قصبہ کے محلات سے العقواری کے گھر منتقل ہو گئے۔ {cite:tarikh-ibn-khaldun-ibar}

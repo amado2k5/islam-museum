@@ -1,15 +1,15 @@
 ---
 id: work/les-croisades-vues-par-les-arabes
 lang: ar
-source_lang: ar
-translators: []
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art3a", source: "Catalogue records and scanned books listed in sources, read 18 and 24 November 2026" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/les-croisades-vues-par-les-arabes.md}
 ---
 ## موجز
 
-«الحروب الصليبية كما رآها العرب» كتاب بالفرنسية لأمين معلوف صدر سنة 1983، وترجمه جون روتشيلد إلى الإنجليزية فصدر في لندن عن دار الساقي سنة 1984 وفي نيويورك عن دار شوكن سنة 1985، وصدرت له طبعة عربية عن دار الفارابي في بيروت سنة 1993. {cite:openlibrary-croisades-vues-par-les-arabes} {cite:encyclopedia-com-amin-maalouf}
+*الكروازاد الفضول للعرب* هو كتاب بالفرنسية من تأليف أمين معلوف، نشر عام 1983. ترجمة جون روتشيلد الإنجليزية *الحملات الصليبية عبر العيون العربية*، صدرت في لندن من دار الساقي عام 1984 وفي نيويورك من شوكن عام 1985، وصدرت طبعة عربية من دار الفارابي في بيروت عام 1993. {cite:openlibrary-croisades-vues-par-les-arabes} {cite:encyclopedia-com-amin-maalouf}
 
 ## النشر والطبعات
 
-ويقول وصف الناشر للترجمة الإنجليزية إن معلوف رجع إلى مؤلفات نحو عشرين من المؤرخين العرب المعاصرين للحروب الصليبية، وكثير منهم شهود عيان شاركوا في الأحداث، فأعاد رواية أخبارهم بأسلوبهم، وتتبّع قرنين حاسمين من تاريخ المشرق. {cite:archive-org-crusades-through-arab-eyes}
+يقول وصف الناشر للترجمة الإنجليزية إن معلوف استند إلى أعمال عشرين من المؤرخين العرب المعاصرين للحروب الصليبية، وهم شهود عيان وغالبا مشاركون في الأحداث، وأعاد سرد رواياتهم بأسلوبهم الخاص وتتبع قرنين حاسمين من تاريخ الشرق الأوسط. {cite:archive-org-crusades-through-arab-eyes}

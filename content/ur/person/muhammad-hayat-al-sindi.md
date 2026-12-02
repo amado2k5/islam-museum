@@ -2,10 +2,11 @@
 id: person/muhammad-hayat-al-sindi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-hayat-al-sindi.md}
 ---
 ## جائزہ
-محمد حیات بن ابراہیم سندی مدنی علمِ حدیث کے عالم تھے۔ ان کی ولادت سندھ میں ہوئی، اور قیام اور وفات مدینہ منورہ میں ہوئی۔ زرکلی ان کی وفات 1163ھ بمطابق 1750ء بتاتے ہیں اور سالِ ولادت نہیں دیتے {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 111}۔
+محمد حیات ابن ابراہیم السندی المدانی حدیث کے عالم تھے۔ وہ سندھ میں پیدا ہوئے، مدینہ میں رہے اور وہیں وفات پائی۔ الزرکلی ان کی وفات 1163 ہجری، 1750 عیسوی میں ذکر کرتے ہیں، بغیر سال پیدائش کے {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 111}.
 
 ## تصانیف
-زرکلی ان کی کتابوں میں یہ گنواتے ہیں: منذری کی الترغیب والترہیب کی شرح؛ عقائد پر ایک مقدمہ، مخطوط؛ تحفۃ المحبین، مخطوط، جو اربعین نوویہ کی شرح ہے؛ اور الحکم العطائیہ کی شرح، مخطوط؛ اور لکھتے ہیں کہ ان کے علاوہ بھی ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 111}۔
+الزرکلی اپنی تصانیف میں شامل ہیں: المنذری کی طرف سے الترکیہ و الترجمی پر تفسیر؛ عقیدہ کا تعارف، مخطوطہ؛ فتح المحب ⁦(مخطوطے میں)⁩ النواوی کے چالیس احادیثوں پر تفسیر؛ الحکم العطیہ پر تفسیر، ایک مخطوطے میں؛ اور وہ مزید تشریحات کا حوالہ دیتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 111}.

@@ -2,12 +2,14 @@
 id: person/yusuf-ibn-al-khallal-al-muwaffaq
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/yusuf-ibn-al-khallal-al-muwaffaq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/yusuf-ibn-al-khallal-al-muwaffaq.md}
 ---
-## Özet
-Ebu el-Haccac Yusuf bin Muwaffaq, İbn el-Khallal olarak bilinir, el-Hafız el-Ubeydi döneminde ve ondan sonra Mısır'da Diwan al-Insha'nın yazarıydı. İmaddin el-İsfahani onu 'Mısır'ın gözlemcisi, onu gözlemleyen ve görkemlerini toplayan kişi' olarak tanımlamıştır. Güçlü iletişim becerilerine sahipti. {cite:wafayat-ayan p.219-220}
+## Genel Bakış
+Ebu el-Hacı Yusuf bin Muhammed el-Vifaq, İbn el-Hallal olarak bilinir, Hafız el-Ubeydi döneminde ve sonrasında Mısır'daki dairenin başkanıydı. İmaddin el-İsfahani onu "Mısır'ın gözetmeni, onu denetleyen ve görkeminin toplayıcısı" olarak tanımlamıştır. Mektup yazmada büyük güce sahipti {cite:wafayat-ayan p.219-220}.
 
-Erdemli hakim, mektup divanını sunduğunda ona yazma sanatı hakkında soru sorduğunu ve onun da 'Sadece Kur'an'ı ve coşku kitabını ezberledim' dediğini anlattı. İbn el-Hallal ise, 'Bunda bir mesaj var.' diye yanıtladı. İbn Hallikan, erdemli hakimin sadece galipin günlerinde Mısır'a girdiği için rivayetten şüphe etti. {cite:wafayat-ayan p.219-220}
+## Saygıdeğer yargıç
+Saygıdeğer yargıç, çocukken yazışma konseyine geldiğinde ona yazma sanatı için ne hazırladığını sorduğunu anlatır. O da sadece Kur'an'ı ve koruyucuların kitaplarını ezberlediğini söylemiştir. İbn el-Hallal bunun yeterli hitabet olduğunu söylemiştir. İbn Hallikan ise rivayete şüpheyle yaklaşmıştır çünkü saygıdeğer yargıç yalnızca Kutsanmışların günlerinde Mısır'a girmiştir {cite:wafayat-ayan p.219-220}.
 
-Uzun bir ömür yaşadı, hayatının ilerleyen dönemlerinde zarar gördü, evde kaldı ve 566 Hicri yılında Cumada'l-Ahira'da öldü. {cite:wafayat-ayan p.219, 224}
+## Ölüm
+Uzun bir ömür yaşadı ve hayatının sonunda zarar gördü, evinde kaldı. 566 Hicri'de Cumada'l-Akhira'da öldü {cite:wafayat-ayan p.219, 224}.

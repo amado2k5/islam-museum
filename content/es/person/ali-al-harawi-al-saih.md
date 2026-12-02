@@ -2,11 +2,11 @@
 id: person/ali-al-harawi-al-saih
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ali-al-harawi-al-saih.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/ali-al-harawi-al-saih.md}
 ---
 ## Resumen
-Abu'l-Hasan 'Ali b. Abi Bakr b. 'Ali, de origen marwazi y nacido en Mosuli, fue un famoso viajero residente en Alepo. Recorrió las tierras y realizó innumerables visitas, casi dando la vuelta al mundo: no hubo tierra ni mar, ni camino ni montaña que se buscara y viera que él no viera. {cite:wafayat-ayan}
+Abu'l-Hasan 'Ali b. Abi Bakr b. 'Ali, de origen marwazi, Mosul de origen – el famoso residente de viajeros en Alepo; Recorrió las tierras e hizo innumerables visitas, casi alrededor de la tierra: no había tierra ni mar, ni camino ni montaña que pudiera buscarse y ver, pero él lo veía. {cite:wafayat-ayan}
 
 ## Su marca
-Dondequiera que llegaba, dejaba su huella en la pared. Ibn Khallikan dice: «Lo he visto en las muchas tierras que yo mismo visité; en Sicilia presenció la erupción del Etna y conoció a Ibn Hajar». {cite:wafayat-ayan}
+Dondequiera que fuera, escribía su mano en la pared—Ibn Khallikan dijo: He visto esto en los muchos países que he visitado personalmente; en Sicilia, presenció la erupción del Etna y conoció a Ibn Hajar. {cite:wafayat-ayan}

@@ -1,11 +1,12 @@
 ---
 id: place/rayo
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/rayo.md}
 ---
-## موجز
-ريو مدينة صغيرة من بلاد قلورية على ضفة البحر، بحسب الإدريسي. فيها فواكه كثيرة وبقول. وتبعد عن [[place/messina|مسينى]] من جزيرة صقلية سبعة أميال. {cite:nuzhat-al-mushtaq-2002 p.627}
+## نظرة عامة
+رايو مدينة صغيرة تقع في أرض كالابريا على شاطئ البحر، وفقا للإدريسي. تحتوي على العديد من الفواكه والخضروات. تقع على بعد سبعة أميال من [[place/messina|ميسينا]] في جزيرة صقلية. {cite:nuzhat-al-mushtaq-2002 p.627}
 
 ## في معجم البلدان لياقوت
-يورد ياقوت «ريو» بفتح الأول وضم الثاني وواو ساكنة، ويقول إنها مدينة للروم مقابل جزيرة صقلية من ناحية الشرق على بر قسطنطينية. {cite:mujam-al-buldan-sader-1995 3 p.116} ولا يزيد في هذا الموضع على ذلك. ويسبقه في الصفحة نفسها عنوان «رِيْو» بكسر الأول، وهو محلة في بخارى، وهي موضع آخر.
+يعطي ياقوت الاسم رايو، مع فتح في الحرف الأول، والدمة في الثاني، وكلمة واو صامتة، ويقول إنها مدينة الروم ⁦(البيزنطيون)⁩ تواجه جزيرة صقلية من الشرق، على البر الرئيسي للقسطنطينية. {cite:mujam-al-buldan-sader-1995 3 p.116} لا يقول المزيد عن ذلك هناك. الكلمة الرئيسية التي قبلها مباشرة، مع قصرة، هي ربع من بخارى، مكان مختلف.

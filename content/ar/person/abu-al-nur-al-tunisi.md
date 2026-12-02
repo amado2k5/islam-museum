@@ -1,14 +1,14 @@
 ---
 id: person/abu-al-nur-al-tunisi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/abu-al-nur-al-tunisi.md}
 ---
-
 ## موجز
 
-الشيخ أبو النور التونسي المكي نزيل مكة. أقام من طفولته إلى خمس وثلاثين سنة وهو في وجد وشوق ووجل وهيبة من الله حتى كاد الهلع يقتله، وضرب لذلك سياطاً وطال له العقل {cite:shadharat-dhahab p. 573}.
+الشيخ أبو النور التونسي المكي، المقيم في مكة. عاش من طفولته وحتى سن الخامسة والثلاثين في حالة من النشوة والحنين والخوف والتبجيل لله، شديدا لدرجة أن الرعب كاد أن يقتله، وتم اختبار عقله {cite:shadharat-dhahab p. 573}.
 
-## ختمة في كل خمسة عشر يوماً
+## تلاوة للقرآن كل أسبوعين
 
-كان في كل خمسة عشر يوماً يختم القرآن في الثلثين ويصوم إلى الأبد، وكان طاهراً حتى قيل ما يمشي في الشمس ولا يقف على ظله. توفي في رمضان سنة إحدى وثلاثين وتسعمائة {cite:shadharat-dhahab p. 573-574}.
+كل خمسة عشر يوما، كان يكمل تلاوة ثلثي القرآن، وكان يصوم باستمرار. كان نقيا لدرجة أنه قيل إنه لا يمشي تحت الشمس ولا يوجد له ظل. توفي في رمضان عام 931 {cite:shadharat-dhahab p. 573-574}.

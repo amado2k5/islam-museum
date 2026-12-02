@@ -1,14 +1,16 @@
 ---
 id: person/isa-ibn-umar-al-thaqafi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/isa-ibn-umar-al-thaqafi.md}
 ---
-## موجز
-عيسى بن عمر الثقفي البصري من متقدمي نحاة البصرة، وليس هو عيسى بن عمر الهمداني الكوفي. {cite:fihrist-ibn-al-nadim p. 110-111}
 
-## شيوخه وتلاميذه
-أخذ عن عبد الله بن أبي إسحاق الحضرمي، وأخذ عنه الخليل بن أحمد. وكان ضريراً، وعدّه ابن النديم من قراء البصريين. توفي سنة 149هـ. {cite:fihrist-ibn-al-nadim p. 110-111}
+## نظرة عامة
+عيسى بن عمر الثقفي البصري، أحد أوائل علماء القواعد في البصرة. ليس عيسى بن عمر الحمداني الكوفي. {cite:fihrist-ibn-al-nadim p. 110-111}
+
+## المعلمون والطلاب
+تعلم من عبد الله بن أبي إسحاق الحضرمي، وتعلم الخلیل بن أحمد منه. كان أعمى، ويشبه ابن النديم من قراء البصرة. توفي في سنة 149 هجري. {cite:fihrist-ibn-al-nadim p. 110-111}
 
 ## كتبه
-له «الجامع» و«المكمل». ينقل ابن النديم أنهما فُقدا منذ مدة طويلة، ولم يصل إلى أحد من رآهما. {cite:fihrist-ibn-al-nadim p. 110-111}
+كتب *الجامعي* ⁦(الملخص)⁩ و*المكتمل* ⁦(الأعمال الكاملة)⁩. يذكر ابن النديم أن كلا العملين فقدا منذ زمن بعيد وأنه لم يتمكن أحد من رآهما من التواصل مع أحد. {cite:fihrist-ibn-al-nadim p. 110-111}

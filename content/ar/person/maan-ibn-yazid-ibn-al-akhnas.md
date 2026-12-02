@@ -1,14 +1,15 @@
 ---
 id: person/maan-ibn-yazid-ibn-al-akhnas
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/maan-ibn-yazid-ibn-al-akhnas.md}
 ---
 ## موجز
-معن بن يزيد بن الأخنس السلمي، أبو يزيد، صحابي من بني مالك بن خفاف. روى عن النبي، وروى عنه أبو الجويرية الجرمي وسهيل بن ذراع وعتبة بن رافع. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
+معن بن يزيد بن الأخناس السلامي، أبو يزيد، رفيق بني مالك بن الخفاف. روى من النبي، وروى عنه أبو الجويرية الجرمي، وصحيل بن ضيرة، وعطبة بن رفيع. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
 
-## أخباره
-كانت له مكانة عند عمر بن الخطاب، وشهد بدراً وفتح دمشق. نزل الكوفة، ثم دخل مصر وسكن الشام، وشهد صفين مع معاوية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
+## الأخبار
+شغل مواقع إلى جانب عمر بن الخطاب، وشاهد بدر، وفتح دمشق. استقر في الكوفة، ثم دخل مصر، واستقر في بلاد الشام، وقاتل في صفين إلى جانب معاوية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
 
 ## تاريخ الوفاة
-ذكرت الموسوعة أن وفاته سنة 54هـ، وأثبتت ذلك بعلامة استفهام. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
+تذكر الموسوعة أنه توفي في عام 54 ه، وتؤكد ذلك بعلامة استفهام. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}

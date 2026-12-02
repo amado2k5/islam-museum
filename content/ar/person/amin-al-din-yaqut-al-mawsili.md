@@ -1,19 +1,20 @@
 ---
 id: person/amin-al-din-yaqut-al-mawsili
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/amin-al-din-yaqut-al-mawsili.md}
 ---
-## موجز
-أمين الدين ياقوت الكاتب الموصلي صديق ابن الأثير وخطاط زمانه. {cite:kamil-ibn-al-athir p.426}
+## نظرة عامة
+أمين الدين يعقوب، الكاتب الموصل وصديق ابن الأثير والخطاط في عصره. {cite:kamil-ibn-al-athir p.426}
 
-## ثناء ابن الأثير
-يقول ابن الأثير: لم يكن في زمانه من يكتب ما يقاربه، ولا من يؤدي طريقة ابن البواب مثله. {cite:kamil-ibn-al-athir p.426}
+## مجيد ابن الأثير
+يقول ابن الأثير إنه في زمنه لم يكتب أحد شيئا قريبا منه، ولم يعيد أحد أن يعيد طريقة ابن البواب كما فعل هو. {cite:kamil-ibn-al-athir p.426}
 
-ويصفه بأنه ذو فضائل جمة من علم الأدب وغيره، كثير الخير، مشهور في الدنيا، والناس متفقون على الثناء عليه. {cite:kamil-ibn-al-athir p.426}
+يصفه بأنه يمتلك العديد من التميزات الأدبية والعلمية الأخرى، وفرة بالخير، ومعروفة في العالم، وأن الناس يتفقون على مدحه. {cite:kamil-ibn-al-athir p.426}
 
 ## وفاته
-توفي سنة 618هـ ⁦(نحو 1221م)⁩. {cite:kamil-ibn-al-athir p.426}
+توفي في عام 618 ه ⁦(حوالي 1221 ميلادي)⁩. {cite:kamil-ibn-al-athir p.426}
 
 ## ملاحظات للباحثين
-- المعلومات من ابن الأثير وحده، وهو صديقه؛ يحتاج إلى مصدر إضافي.
+- المعلومات من ابن الأثير وحده، الذي كان صديقه، وتحتاج إلى مصدر إضافي.

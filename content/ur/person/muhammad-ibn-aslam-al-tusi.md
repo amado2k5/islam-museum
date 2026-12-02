@@ -2,13 +2,14 @@
 id: person/muhammad-ibn-aslam-al-tusi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-ibn-aslam-al-tusi.md}
 ---
 ## جائزہ
-محمد بن اسلم بن سالم بن یزید، ابو الحسن الکندی بطور مولیٰ، الطوسی، حفاظِ حدیث میں سے تھے۔ زرکلی ان کی وفات 242ھ بمطابق 856ء بتاتے ہیں اور سالِ ولادت کی جگہ صفر لکھتے ہیں، یعنی انھیں اس کا علم نہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 34}۔
+محمد ابن اسلم بن سلیم بن یزید ابو الحسن الکندی سے وصیت کے لحاظ سے، وہ حدیث کے حفظ کرنے والوں میں سے تھے۔ الزرکلی نے اپنی وفات 242 ہجری، 856 عیسوی میں بیان کی اور ان کے سال پیدائش کے لیے صفر چھاپے، یعنی ان کا کوئی نام معلوم نہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 34}.
 
-## سوانح
-وہ نیکی میں مشہور تھے، اور زرکلی لکھتے ہیں کہ ذہبی نے انھیں شیخ المشرق کہا {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 34}۔
+## زندگی
+وہ اپنی تقویٰ کے لیے مشہور تھے، اور الزرکالی ذکر کرتے ہیں کہ الذاہبی نے انہیں مشرق کا شیخ قرار دیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 34}.
 
 ## تصانیف
-زرکلی ان کی کتابوں میں المسند، الرد علی الجہمیہ، الایمان والاعمال جو کرامیہ کے رد میں ہے اور دو جزؤں سے زیادہ ہے، اور اربعون حدیثا گنواتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 34}۔
+الزرقیلی اپنی صنعتی کتاب کا ذکر کرتے ہیں: الرعد علاء الجهمیہ؛ الایمان و العمل، جو کرمیہ کی تردید کرتی ہے جو دو سے زیادہ حصوں پر مشتمل ہے؛ اور حدیث اربعان۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 34}.

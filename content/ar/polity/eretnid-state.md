@@ -1,16 +1,17 @@
 ---
 id: polity/eretnid-state
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/polity/eretnid-state.md}
 ---
-## موجز
-دولة بني ارتنا ملوك بلاد الروم من المغل بعد بني هلاكو. كان ارتنا أميراً من أمراء المغل، ولي الشحنة على بلاد الروم في آخر دولة الإيلخانات. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+دولة إرتنيد، ملوك روم بين المغول بعد نسل هولاغو. كان إرتينا أميرا بين أمراء المغول، وعين حاكما لروم في نهاية دولة الإلخان. {cite:tarikh-ibn-khaldun-ibar}
 
-## الاستقلال والامتداد
-لما انقرض أمر الإيلخانات استقل هو وولده بكرسيها في قيصرية وسيواس وأعمالهما، من أقصر إلى ملطية وسميساط، وما استضافوه من بلاد الأرمن. وبداية استقلالهم تقريباً نحو سنة 736هـ ⁦(1335م)⁩. {cite:tarikh-ibn-khaldun-ibar}
+## الاستقلال والتوسع
+عندما انقرض سلطة الإلخانيين، أصبح هو وابنه مستقلين بمقرهم في قيصرية وسيفاس ومناطقهم، حتى مالاتيا وساموساتا، وما استولوا عليه من أراضي أرمينيا. بدأ استقلالهم حوالي عام 736 ه ⁦(1335 ميلادي)⁩. {cite:tarikh-ibn-khaldun-ibar}
 
 ## النهاية
-دام ملكهم إلى أن ظهرت عليهم دول التركمان والعثمانيين وذهب ملكهم. {cite:tarikh-ibn-khaldun-ibar}
+استمر حكمهم حتى انتصرت الدول التركمانية والعثمانيون عليهم، وفقدت مملكتهم. {cite:tarikh-ibn-khaldun-ibar}
 
-يحتاج إلى مصدر إضافي: سنة النهاية غير مسجلة في البيانات.
+هناك حاجة إلى مصدر ثان: سنة النهاية غير مسجلة في البيانات.

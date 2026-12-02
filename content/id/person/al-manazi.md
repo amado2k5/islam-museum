@@ -2,11 +2,11 @@
 id: person/al-manazi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-manazi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/al-manazi.md}
 ---
-## Ringkasan
-Abu Nasr Ahmad ibn Yusuf al-Sulayki al-Munazi al-Katib adalah salah satu tokoh penyair yang berbudi luhur dan terkemuka, serta pengunjung Abu Nasr Ahmad ibn Marwan al-Kurdi, penguasa Miyyafariqin dan Diyarbakr, dan sering dikirim ke Konstantinopel. {cite:wafayat-ayan}
+## Ikhtisar
+Abu Nasr Ahmad ibn Yusuf al-Sulaymi al-Munazi, seorang penulis; di antara penyair terkemuka dan teladan – menteri Abu Nasr Ahmad ibn Marwan al-Kurdi, penguasa Miafariqin dan Diyarbakr – dan ia pernah dikirim ke Konstantinopel lebih dari sekali. {cite:wafayat-ayan}
 
-## Perpustakaannya dan bersama Al-Maarri
-Ia mengumpulkan banyak buku dan kemudian mengendanakannya di Masjid Miafariqin dan Masjid Amid, yang tetap berada di kas koleksi yang dikenal karena buku-buku Al-Manazi. Ia bertemu dengan Abu Al-Ala' Al-Ma'arri di Ma'arrat al-Nu'man. {cite:wafayat-ayan}
+## Perpustakaannya; bersama Al-Ma'arri
+Ia mengumpulkan banyak buku dan kemudian mempersembahkannya tentang masjid-masjid komunitas di Miafariqin dan Amed—yang masih ada di harta dua masjid yang dikenal sebagai Kutub al-Manzi; ia bertemu Abu al-Ala al-Ma'arri di Ma'arrat al-Numan. {cite:wafayat-ayan}

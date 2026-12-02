@@ -2,14 +2,14 @@
 id: work/the-quran-a-historical-critical-introduction
 lang: ur
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art1c"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art1c", source: "content/ar/work/the-quran-a-historical-critical-introduction.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/the-quran-a-historical-critical-introduction.md}
 ---
-## موجز
+## خلاصہ
 
-«قرآن: ایک تاریخی و تنقیدی تعارف» نکولائی سینائی کی انگریزی کتاب ہے جو ایڈنبرا یونیورسٹی پریس نے 2017 میں 224 صفحات میں شائع کی۔ {cite:openlibrary-quran-historical-critical-introduction-2017} فہرستی ریکارڈ اسے قرآن کے تاریخی و تنقیدی مطالعے کے بنیادی طریقوں اور موجودہ صورتِ حال کا جامع تعارف کہتا ہے۔ {cite:openlibrary-quran-historical-critical-introduction-2017}
+*قرآن: ایک تاریخی-تنقیدی تعارف* نکولائی سینائی کی کتاب ہے، جو یونیورسٹی آف ایڈنبرا پریس نے 2017 میں شائع کی، اور اس میں 224 صفحات شامل ہیں۔ {cite:openlibrary-quran-historical-critical-introduction-2017} کیٹلاگ اسے بنیادی طریقوں اور تنقیدی تاریخی قرآنی تحقیق کی موجودہ حالت کا جامع تعارف قرار دیتا ہے۔ {cite:openlibrary-quran-historical-critical-introduction-2017}
 
 ## اشاعت اور ایڈیشن
 
-ریکارڈ کے مطابق یہ جن سوالات سے بحث کرتی ہے ان میں یہ شامل ہیں: قرآن کہاں اور کب ظاہر ہوا، اس کی سورتیں ادبی تصنیف کے طور پر کیسے کام کرتی ہیں، اور اس کے بنیادی موضوعات و افکار سابقہ یہودی و مسیحی روایات سے کیسے جڑتے اور انہیں کیسے بدلتے ہیں۔ {cite:openlibrary-quran-historical-critical-introduction-2017}
+ریکارڈ کے مطابق جن سوالات کا ذکر ہے ان میں قرآن کہاں اور کب نمودار ہوا، اس کے سورات ادبی کاموں کے طور پر کیسے کام کرتے ہیں، اور اس کے بنیادی موضوعات اور خیالات قدیم یہودی اور عیسائی روایات کی تبدیلی سے کیسے جڑے ہوئے ہیں۔ {cite:openlibrary-quran-historical-critical-introduction-2017}

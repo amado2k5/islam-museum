@@ -1,20 +1,21 @@
 ---
 id: work/muslimmatters
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/muslimmatters.md}
 ---
 
-# مسلم ماترز (MuslimMatters)
+# مسلمز ماتس (muslimmatters.org)
 
 ## موجز
 
-«مسلم ماترز» (MuslimMatters) مدونة جماعية إسلامية بالإنجليزية. أقدم لقطة لها في أرشيف الإنترنت مؤرخة في 13 مارس 2007، تصف فيها نفسها بأنها «خطابات في التقاليد الفكرية والوضع السياسي والأخلاق الاجتماعية للمسلمين»، وفيها أبواب «عن الموقع» و«سجلات» و«إعلام» و«تواصل». {cite:wayback-muslimmatters-2007}
+مسلمات هي مدونة جماعية إسلامية باللغة الإنجليزية. أول تسجيل لها في أرشيف الإنترنت مؤرخة في 13 مارس 2007، حيث تصف نفسها بأنها "خطابات في التقاليد الفكرية، والوضع السياسي، والأخلاقيات الاجتماعية للمسلمين"، مع أقسام لمجلات About، Chronicles، M-Media وConnect. {cite:wayback-muslimmatters-2007}
 
 ## اليوم
 
-المدونة نشطة على muslimmatters.org. ولا تفتح اليوم صفحتاها عن نشأتها (2012) وعن اختيارها بين أكثر المدونات الدينية تأثيرًا (2007)، فلم تُقرآ. {cite:wayback-muslimmatters-2007}
+المدونة نشطة في muslimmatters.org. صفحاتها الخاصة عن أصولها (2012) وعلى إدراجها في 2007 ضمن المدونات الدينية المؤثرة لم تعد مفتوحة ولم تقرأ. {cite:wayback-muslimmatters-2007}
 
 ## المراجع
 
-- لقطة أرشيف الإنترنت لموقع muslimmatters.org، 13 مارس 2007. {cite:wayback-muslimmatters-2007}
+- أرشيف الإنترنت لتاريخ muslimmatters.org، 13 مارس 2007. {cite:wayback-muslimmatters-2007}

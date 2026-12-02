@@ -1,11 +1,12 @@
 ---
 id: person/abu-ali-al-hijri
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/abu-ali-al-hijri.md}
 ---
-## موجز
-أبو محمد عبد الله بن محمد بن علي الحجري الأندلسي المري الحافظ الزاهد القدوة أحد الأعلام؛ ولد سنة خمس وخمسمائة وقرأ صحيح البخاري على شريح، وسمع فأكثر عن أبي الحسن ابن مغيث وابن العربي والكبار، وتفنن في العلوم وبرع في الحديث وطال عمره وشاع ذكره. {cite:shadharat-dhahab p. 787}
+## نظرة عامة
+أبو محمد عبد الله بن محمد بن علي الهجري، من الأندلس والمرسية — حافظ زاهد، نموذج، أحد الشخصيات العظيمة؛ ولد عام 505، قرأ صحيح البخاري من الشراية، وسمع الكثير من أبو الحسن بن مغثي، وابن العربي والقدماء، وأتقن العديد من العلوم، وتفوق في الأحاديث، وعاش طويلا، وانتشرت شهرته. {cite:shadharat-dhahab p. 787}
 
 ## سبتة
-وكان قد تمكن سبتة فدعاه السلطان إلى مراكش ليسمع منه، وكان غاية في العدالة في هذا الشأن؛ توفي في أول صفر سنة إحدى وتسعين وخمسمائة. {cite:shadharat-dhahab p. 787}
+ظل ثابتا في سبتة، واستدعاه السلطان إلى مراكش لسماعه—بأعلى درجات النزاهة في هذا الشأن. توفي في بداية سفر عام 591. {cite:shadharat-dhahab p. 787}

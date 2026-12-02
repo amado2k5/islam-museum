@@ -1,11 +1,12 @@
 ---
 id: person/ibn-al-saadat-al-masudi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-al-saadat-al-masudi.md}
 ---
 ## موجز
-أبو عبد الله محمد بن أبي السعادات عبد الرحمن بن محمد بن مسعود تاج الدين ابن السعادات المعروف بالمهذبي؛ الفقيه الشافعي الصوفي الأديب الخراساني المروذي؛ اعتنى بالمقامات الحريرية فشرحها وأطال فيها شرحاً استوعب قصده ما لم يستوعبه غيره فجاء في خمس مجلدات كبار لم يبلغ أحد من شراح هذا الكتاب إلى هذا القدر ولا إلى نصفه وهو كتاب مشهور كثير الوجود. {cite:wafayat-ayan}
+أبو عبد الله محمد بن أبي السعدة عبد الرحمن بن محمد بن مسعود، تاج الدين بن الصعادات المعروف بالمحدثذبي؛ الفقهي الشافعي، الصوفي، أدب خراسان ومرو الروض — كرس نفسه لكتاب الحرير وشرح عليهم مطولا، شاملا نيتهم كما لم يفعل أحد، حتى وصل إلى خمسة مجلدات عظيمة لم يصل إليها أي مفسر لذلك الكتاب ولا نصفه منها، وهو عمل مشهور ووفير. {cite:wafayat-ayan}
 
-## مجاورته
-كان مقيماً بدمشق في الخانقاه السميساطية والناس يأخذون عنه؛ وحين دخل صلاح الدين حلب سنة تسع وسبعين وخمسمائة أخذ من خزانة كتبها. {cite:wafayat-ayan}
+## إقامته
+كان يقيم في دمشق في خانقاة سومستية مع الناس الذين أخذوا منه؛ وعندما دخل صلاح الدين حلب عام 579، أخذ من مكتبتها. {cite:wafayat-ayan}

@@ -1,18 +1,19 @@
 ---
 id: person/muhammad-al-bakri-siddiqi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-al-bakri-siddiqi.md}
 ---
 
 ## موجز
 
-الشيخ محمد بن عبد الله البكري الصديقي الشافعي، الإمام الأستاذ الأعظم شيخ زمانه بلا مدافعة؛ حذا فيه حذاء أبيه وبقي بعده على طريقته العلية ومدرسته السنية، وانتفع الناس في أيامه بالسلف الصالح {cite:shadharat-dhahab p. 431-432}.
+الشيخ محمد بن عبد الله البكري الصديقي الشافعي، المعلم العظيم والإمام البارز في عصره بلا جدال فيه. اتبع مثال والده وبعده التزم بطريقته السامية ومدرسته الممتازة، وفي أيامه استفاد الناس من الأسلاف الصالحين. {cite:shadharat-dhahab p. 431-432}.
 
-## شيخ الطريقة
+## شيخ الطريق
 
-كان من جلست في صحبته يوماً واحداً نال علوماً وبركات، وكان علمه بالأحوال والمكاشفات والتجلي والحقائق، كما نص عليه ابن حجر الهيتمي بأنه كان كامل الشيخية محققاً في صفاتها وخواصها، وسمع منه ابن حجر فوائد تفوق بيت فوائد {cite:shadharat-dhahab p. 432}.
+من جلس في صحبته ليوم واحد كان يكسب المعرفة والبركات. كان معرفته بالحالات الروحية والكشف والتظاهر والحقائق كبيرة لدرجة أن ابن حجر الهيتامي قال إنه شيخ كامل، يتحقق من صفاته وخصائصها، وسمع ابن حجر منه فوائد تتجاوز بيت الفائدة بأكمله. {cite:shadharat-dhahab p. 432}.
 
 ## الوفاة
 
-مات في ربيع الآخر سنة ثلاث وتسعين وتسعمائة {cite:shadharat-dhahab p. 432}.
+توفي في ربيع الخير 993 ه. {cite:shadharat-dhahab p. 432}.

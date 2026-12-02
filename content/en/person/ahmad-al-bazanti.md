@@ -1,14 +1,15 @@
 ---
 id: person/ahmad-al-bazanti
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/ahmad-al-bazanti.md}
 ---
 ## Overview
-Ahmad ibn Muhammad ibn Zayd al-Sakuni by clientage (bi-l-wala'), Abu Ja'far al-Bazanti, was a man of learning from Kufa. Al-Zirikli gives his death as 221 AH, 836 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}.
+Ahmed ibn Muhammad ibn Zayd al-Sakuni is remembered for his loyalty to Abu Ja'far al-Bazanti, a distinguished scholar from Kufa. Al-Zerkali attributed his death to the year 221 Hijri, that is, 836 AD. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203} corresponds to the year.
 
-## Life
-Al-Zirikli says he met the two Imams al-Rida and Abu Ja'far and held a great standing with them {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}. The museum notes, outside the text of the entry, that the word imam here follows the Imami (Twelver Shi'i) usage and not the Sunni usage.
+## Biography
+Al-Zarkali says he met two Imams, al-Ridha and Abu Ja'far, and that he held a great status among them {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}. Not from Al-Mutahah's biographical text, but here it is explained that the term 'Imam' is applied to the terminology of the Twelve Imams and not for the Ahl al-Sunnah term.
 
-## His works
-Al-Zirikli lists among his books al-Jami' and al-Nawadir {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}.
+## Works
+Al-Zarkali, "Al-Cami" and "Al-Nawadir" {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203} He mentioned his books.

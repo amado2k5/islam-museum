@@ -1,11 +1,12 @@
 ---
 id: person/ibn-bukayr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-bukayr.md}
 ---
 ## موجز
-الحسين بن أحمد بن عبد الله بن عبد الرحمن بن بكير أبو عبد الله الصيرفي؛ ولد سنة سبع وعشرين وثلاثمائة، وسمع إسماعيل الصفار وأبا عمر وابن السماك والنجاد والخلدي وأبا بكر الشافعي، وروى عنه ابن شاهين والأزهري والتنوخي وكتب عنه الدارقطني. {cite:muntazam-ibn-al-jawzi}
+الحسين بن أحمد بن عبد الله بن عبد الرحمن بن بكير، أبو عبد الله الصراف؛ ولد 327؛ سمع عن إسماعيل الصفار، أبو عمر، ابن السمك، النجاد، الخلدي وأبو بكر الشافعي؛ ابن شاهين، الأزهري والتنوخي نقلوا منه، وسمع الدرقوني عنه. {cite:muntazam-ibn-al-jawzi}
 
-## حفظه
-قال الأزهري: كنت أحضر عنده وبين يديه أجزاء كبار فيقول: أيكما أحب إليك تذكر لي متن ما تريد من هذه الأحاديث حتى أخبرك بإسناده أو تذكر لي إسناده حتى أخبرك بمتنه؟ فكنت أذكر له المتون فيخبرني بالأسانيد من حفظه؛ وتكلم فيه ابن أبي الفوارس بأنه كان... {cite:muntazam-ibn-al-jawzi}
+## ذكراه
+قال الأزهري: كنت أحضره بأجزاة عظيمة أمامه وكان يقول: أيهما تفضل — اذكر لي متنا من هذه الأحاديث وأقول لك إنه سناد، أم اذكرني إسناد وأقول لك إنه ماتن؟ كنت سأسميه النصوص ويعطي الإسنادات من الذاكرة؛ ابن أبي الفواريس تحدث عنه. {cite:muntazam-ibn-al-jawzi}

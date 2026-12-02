@@ -4,7 +4,7 @@ lang: en
 source_lang: ar
 translators: ["Claude Code, claude-fable-5-2, translation"]
 status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b57, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/142" }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b57, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/142" }
 ---
 ## Summary
 Abu Khalid Sulayman ibn Hayyan al-Ahmar was a transmitter who advised his chosen companions with the greatest share of counsel. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 500, sequence 501, on page 142. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/142}

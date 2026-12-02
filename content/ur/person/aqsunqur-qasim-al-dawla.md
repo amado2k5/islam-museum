@@ -2,11 +2,13 @@
 id: person/aqsunqur-qasim-al-dawla
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/aqsunqur-qasim-al-dawla.md}
 ---
-## خلاصہ
-قسیم الدولہ اقسنقر سلطان ملک شاہ کی طرف سے حلب کے امیر تھے، اور نور الدین عادل کے دادا تھے۔ ملک شاہ کی وفات کے بعد، ان کے چھوٹے بیٹوں کی کم عمری کے سبب، انہوں نے اطاعت کی۔ پھر تتش حلب کا حاکم بنا اور اس کے لشکر مضبوط ہوئے، تو [[person/tutush|تتش]] حلب سے کئی فرسخ دور ان سے ملا۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+اکسنقر، قاسم الدولہ، سلطان ملک شاہ کے حلب پر شہزادہ، نور الدین العادل کے دادا تھے۔ ملک شاہ کی وفات کے بعد ان کی اطاعت کی گئی کیونکہ ان کے بچے چھوٹے تھے۔ تب [[person/tutush|ٹوتوش]] اس نے حلب پر قبضہ کر لیا، اس کے سپاہی مضبوط ہو گئے، اور توتوش اس سے حلب سے چند لیگ دور ملا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-اقسنقر کو شکست ہوئی اور وہ قیدی بنا کر لائے گئے، تو تتش نے انہیں صبر کے ساتھ قتل کر دیا۔ ان کے ساتھیوں نے 488ھ میں ری کے مقام پر تتش کو قتل کرکے بدلہ لیا۔ {cite:tarikh-ibn-khaldun-ibar}
+اکسنکور کو شکست ہوئی اور قیدی بنا لیا گیا، اور توتوش نے اسے بے رحمی سے قتل کر دیا۔ اس کے ساتھیوں نے 488 ہجری میں رائے میں اس کا بدلہ لے کر قتل کر دیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-اضافی ماخذ کی ضرورت ہے: ان کے قتل کا سال تقریبی ہے، تقریباً 480ھ، اور اس میں اختلاف ہے۔
+## محققین کے لیے نوٹس
+- ان کی وفات کا سال تقریبا 480 ہجری ہے، جو متنازعہ ہے اور اس کے لیے اضافی ماخذ درکار ہے۔

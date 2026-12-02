@@ -2,10 +2,11 @@
 id: person/ayn-al-shams-bint-ahmad
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ayn-al-shams-bint-ahmad.md}
 ---
 ## جائزہ
-عین الشمس بنت احمد بن ابی الفرج، اصفہان کی فقیہہ، کا ذکر ابن العماد نے 610ھ کی وفیات میں کیا ہے جو تقریباً 1213ء بنتا ہے ⁦(اخذ کردہ تبدیلی)⁩، اور وہ لکھتے ہیں کہ ان کا انتقال ربیع الآخر میں ہوا {cite:shadharat-dhahab vol. 7 p. 79}۔
+ابن العماد، اصفہانی فقہ، نے عین الشمس بنت احمد ابن ابی الفراج کو سال 610 ہجری، تقریبا 1213 عیسوی میں، جینیاتی تبدیلی کے ساتھ ذکر کیا اور کہا کہ وہ ربیع الثانی میں وفات پا گئے۔ {cite:shadharat-dhahab vol. 7 p. 79}.
 
-## سیرت
-ابن العماد کے بقول انہوں نے «چوبیس» کے سال میں ⁦(مطبوعہ عبارت میں صدی مذکور نہیں)⁩ حاضر ہو کر اسماعیل بن الاخشید سے سنا، اور ابو ذر سے سنا جن کے ساتھ محقق نے چوکور قوسین میں صالحانی کا اضافہ کیا ہے، اور وہ ان دونوں سے روایت کرنے والوں میں آخری تھیں {cite:shadharat-dhahab vol. 7 p. 79}۔
+## ان کی سوانح حیات
+ابن عماد نے کہا کہ انہوں نے اسے چوبیسویں سال میں سنا، لیکن چھپے ہوئے متن میں اسماعیل ابن الاخشید کی صدی کا ذکر نہیں ہے؛ بلکہ انہوں نے یہ ابو ظهر سے سنا۔ محققین مزید کہتے ہیں کہ یہ متن قوسین میں الصالحانی کا ہے، جو آخری شخص تھے جنہوں نے یہ بیان کیا {cite:shadharat-dhahab vol. 7 p. 79}.

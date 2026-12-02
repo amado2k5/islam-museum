@@ -1,13 +1,13 @@
 ---
 id: question/what-is-hadith
 lang: es
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/question/what-is-hadith.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-es-2026-12-01, source: content/ar/question/what-is-hadith.md}
 ---
-## Respuesta corta
-El hadiz profético es lo que se transmitía del Profeta como decir, actuar o aprobar. Para los musulmanes es la segunda fuente de legislación después del Corán.
+## La respuesta corta
+El hadiz profético es lo que el Profeta transmitió como palabra, acción o acuerdo. Para los musulmanes, es la segunda fuente de legislación después del Corán.
 
 ## Respuesta detallada
-Los hadices se reunieron en grandes colecciones como el [[work/sahih-al-bukhari|Sahih de al-Bukhari]] y el Sahih Muslim, y surgió la ciencia de [[concept/mustalah-al-hadith|la terminología de los hadices]] para servirlo.
-La entrada sobre [[concept/al-hadith-al-nabawi|el hadiz profético]] expone su significado y sus colecciones, y está vinculada al [[work/quran|Corán]] entre las raíces de la legislación.
+Los hadices se recogieron en grandes grupos como [[work/sahih-al-bukhari|Sahih al-Bukhari]] Y lo correcto es el musulmán, y el conocimiento [[concept/mustalah-al-hadith|Terminología de los hadices]] Parecía servirle.
+Aportación sobre [[concept/al-hadith-al-nabawi|El Hadiz Profético]] Define su significado y sus grupos, y está relacionada con [[work/quran|El Sagrado Corán]] Entre las raíces de la legislación.

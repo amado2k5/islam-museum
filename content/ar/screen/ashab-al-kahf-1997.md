@@ -1,12 +1,12 @@
 ---
 id: screen/ashab-al-kahf-1997
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/screen/ashab-al-kahf-1997.md}
 ---
-
-## موجز
-«أصحاب الكهف» مسلسل إيماني صدر سنة 1997 من إنتاج إيران، من إخراج [[person/farajullah-salahshur|فرج الله سلحشور]]. ومن أبرز ممثليه [[person/jafar-dehghan|جعفر دهقان]]، و[[person/jahanbakhsh-soltani|جهانبخش سلطاني]]، و[[person/homa-khakpash|None]]، و[[person/majid-abdol-azizi|None]]. مسلسل إيراني لفرج الله سلحشور عن فتية أصحاب الكهف الذين آمنوا بربهم في مدينة وثنية؛ من أوائل الدراما القرآنية الإيرانية انتشاراً في العالم العربي. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"شعب الكهف" هو مسلسل ديني صدر عام 1997، أنتج في إيران وأخرجه [[person/farajullah-salahshur|فرج الله صلاح شور]]. من بين أبرز اللاعبين فيها [[person/jafar-dehghan|جعفر دهغان]], [[person/jahanbakhsh-soltani|جهانبخش سلطاني]], [[person/homa-khakpash|لا شيء]] و [[person/majid-abdol-azizi|لا شيء]]. سلسلة إيرانية من تأليف فرج الله صلاح شور عن شباب الكهف الذين آمنوا بربهم في مدينة وثنامية؛ ومن أوائل الدراما القرآنية الإيرانية التي وصلت إلى جمهور واسع في العالم العربي. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-العمل مسجّل في فهرس قاعة العرض مع بياناته وروابطه الخارجية.
+يدرج العمل في فهرس غرفة الإسقاط مع بياناته وروابطه الخارجية.

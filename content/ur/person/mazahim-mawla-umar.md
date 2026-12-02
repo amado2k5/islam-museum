@@ -2,13 +2,15 @@
 id: person/mazahim-mawla-umar
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/mazahim-mawla-umar.md}
 ---
-## خلاصہ
-مزاحم [[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]] کے خادم اور آزاد کردہ غلام تھے۔ {cite:salabi-umayyad-state-2020 p.175-177}
+
+## جائزہ
+مازاہیم، خادم اور کلائنٹ [[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]]. {cite:salabi-umayyad-state-2020 p.175-177}
 
 ## عمر کے ساتھ
-صلابی بیان کرتے ہیں کہ عمر نے مدینہ میں ایک شخص کو قید کیا اور اسے طویل عرصہ قید رکھا۔ مزاحم نے ان سے اس کی رہائی کی بات کی اور قیامت کے دن کی یاد دلا کر نصیحت کی۔ وہ پہلے شخص تھے جنہوں نے عمر کو اس معاملے میں بیدار کیا، اور جب عمر مدینہ سے نکلے تو روتے ہوئے ان کے ساتھ گئے۔ {cite:salabi-umayyad-state-2020 p.175-177}
+الپاسابی کہتا ہے کہ عمر نے شہر میں ایک آدمی کو قید کیا اور اسے طویل عرصے تک قید میں رکھا۔ مزاہیم نے اس سے اس کی رہائی کے بارے میں بات کی اور قیامت کے دن کی وارننگ دی۔ وہ سب سے پہلے اسے جگایا اور روتے ہوئے شہر سے نکلتے ہوئے اس کے ساتھ گیا۔ {cite:salabi-umayyad-state-2020 p.175-177}
 
-## بیت المال
-عمر نے مزاحم کو حکم دیا کہ جو مال ہر سال بحرین سے آتا تھا وہ بیت المال میں واپس کیا جائے۔ مزاحم ان کے سامنے مظالم کی واپس کی گئی رقموں کے رجسٹر پڑھتے تھے۔ {cite:salabi-umayyad-state-2020 p.194-195}
+## خزانہ
+عمر مازاہیم نے بحرین سے آنے والے فنڈز کی واپسی کا حکم دیا جو ہر سال خزانے میں آ رہے تھے۔ مزاہیم انہیں وہ ناانصافی کے ریکارڈ پڑھ کر سناتے جو انہیں واپس کیے گئے تھے۔ {cite:salabi-umayyad-state-2020 p.194-195}

@@ -2,10 +2,11 @@
 id: work/akhbar-ubayd-ibn-shariya
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/akhbar-ubayd-ibn-shariya.md}
 ---
-## موجز
-[[person/ubayd-ibn-shariya|عبید بن شریہ جرہمی]] کی کتاب، گزشتہ لوگوں کی خبروں اور نسبوں کی شاخوں کے بارے میں۔ مسعودی بیان کرتے ہیں کہ یہ اپنے زمانے میں مشہور اور رائج تھی۔ {cite:muruj-al-dhahab p.549-550}
+## جائزہ
+یہ کتاب تحریر کی ہے [[person/ubayd-ibn-shariya|عبید بن الشریعۃ الجارحمی]] ماضی کی رپورٹس اور نسب نامہ کی شاخوں کے بارے میں۔ المسعودی کہتے ہیں کہ وہ اپنے دور میں وسیع پیمانے پر گردش کرتے اور معروف تھے۔ {cite:muruj-al-dhahab p.549-550}
 
-## اہلِ علم کا فیصلہ
-مسعودی نقل کرتے ہیں کہ خبروں کے بہت سے ماہرین کے نزدیک یہ اخبار گھڑے ہوئے ہیں، یعنی من گھڑت قصے ہیں جنہیں وہ لوگ نظم میں لائے جو بادشاہوں کا قرب حاصل کرنے کے لیے ان کی خبریں روایت کرتے تھے، اور ان کی راہ وہی ہے جو فارسی، ہندی اور رومی سے ترجمہ شدہ کتابوں کی ہے۔ {cite:muruj-al-dhahab p.549-550} یہ فیصلہ «مروج الذہب» میں انہی اہلِ علم کی طرف منسوب ہے، یہ عجائب گھر کی اپنی رائے نہیں۔
+## علماء کا حکم
+المسعودی بیان کرتے ہیں کہ بہت سے لوگ جو ان رپورٹس سے واقف تھے، ان کہانیوں کو من گھڑت سمجھتے تھے، جو بادشاہوں کو خوش کرنے کے لیے بنائے گئے تھے، اور یہ کہانیاں فارسی، ہندی اور یونانی سے ترجمہ شدہ کتابوں سے تعلق رکھتی ہیں۔ یہ فیصلہ "مروج الذهب" میں ان پر منسوب کیا گیا ہے؛ لیکن یہ میوزیم کی رائے نہیں ہے۔ {cite:muruj-al-dhahab p.549-550}

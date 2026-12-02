@@ -2,11 +2,14 @@
 id: person/mansur-al-daylami
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/mansur-al-daylami.md}
 ---
-## خلاصہ
-منصور الدیلمی سنہ 317ھ میں حاجیوں کے امیر تھے۔ وہ حاجیوں کو بغداد سے مکہ لے کر گئے۔ {cite:kamil-ibn-al-athir p.154}
 
-ابن اثیر روایت کرتے ہیں کہ [[person/abu-tahir-al-qarmati|ابو طاہر قرمطی]] یوم الترویہ کو مکہ میں ان کے پاس پہنچا، تو وہ اور اس کے ساتھیوں نے حاجیوں کے مال لوٹ لیے اور انہیں قتل کیا، یہاں تک کہ مسجد حرام میں اور خود بیت اللہ کے اندر بھی، اور انہوں نے حجر اسود کو اکھاڑ لیا۔ {cite:kamil-ibn-al-athir p.154}
+## جائزہ
+منصور الدیلمی، شہزادہ حج کے سال 317 ہجری میں۔ انہوں نے بغداد سے مکہ تک زائرین کی قیادت کی۔ {cite:kamil-ibn-al-athir p.154}
 
-منصور کے بارے میں ان بیانات میں اس خبر کے سوا کچھ نہیں، اور ان کی سیرت کے لیے اضافی ماخذ کی ضرورت ہے۔
+## سن 317 میں حج
+ابن الاثیر روایت کرتے ہیں کہ ابو طاہر القرمتی نے انہیں ترویے کے دن مکہ میں پایا۔ انہوں نے اور ان کے ساتھیوں نے زائرین کی دولت لوٹی اور انہیں قتل کیا، حتیٰ کہ حریف مسجد اور خود گھر میں بھی، اور بلیک اسٹون کو پھاڑ دیا۔ {cite:kamil-ibn-al-athir p.154} دیکھیں [[person/abu-tahir-al-qarmati|ابو طاہر القرمتی]].
+
+ڈیٹا میں منصور کے بارے میں کوئی اور رپورٹ شامل نہیں ہے، اور ان کی سوانح حیات کے لیے اضافی ذرائع درکار ہیں۔

@@ -1,11 +1,12 @@
 ---
 id: person/badr-al-mutadidi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/badr-al-mutadidi.md}
 ---
 ## نظرة عامة
-الأمير بدر المعتضدي، مولى الخليفة المعتضد ومقدم جيوشه، قتل سنة 289 هـ، أي نحو 902 م بتحويل مشتق، كما يذكر الصفدي {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}.
+قتل الأمير بدر المعتدي، محرر الخليفة المعتدي وقائد جيوشه، في عام 289 ه، حوالي عام 902 ميلادي ⁦(التحول المشتق)⁩، وفقا للصفدي {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}.
 
-## سيرته
-يقول الصفدي إن المكتفي طلبه فخاف، فأرسل إليه أمانا ثم غدر به وقتل صبرا {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}. وولي لمولاه إمرة دمشق وأصبهان، وكان عادلا حسن السيرة {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}. وينقل الصفدي عن أبي نعيم أنه كان صالحا مجاب الدعوة {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}. ويحيل خبر مقتله على ترجمة المكتفي بالله علي بن أحمد، ويقول إن البدرية وباب بدر تنسبان إليه {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}.
+## الحياة
+يقول الصفدي إن المقتطفي استدعاه، فأصبح خائفا، وأرسل له المقتطفي وعدا بالأمان، ثم خانه وقتل بدم بارد {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}. حكم دمشق وإسباهان لصالح سيده، وكان عادلا وحسن السلوك {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}. يذكر الصفادي أبو نعم الذي وصفه بأنه رجل صالح استجابت صلواته {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}. يحول رواية قتله إلى مدخل المقتفي بالله علي بن أحمد، ويقول إن البدرية وباب بدر سميت باسمه {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}.

@@ -1,11 +1,12 @@
 ---
 id: person/ibrahim-ibn-issa-al-muradi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibrahim-ibn-issa-al-muradi.md}
 ---
-## موجز
-إبراهيم بن عيسى بن يوسف، الإمام العابد المحدث المتقن، ضياء الدين أبو إسحاق المرادي الأندلسي؛ قدم مصر وسمع من أصحاب السلفي، وكتب بخطه المليح كثيراً، وأمّ بالبادرائية ووقف كتبه، ودخل في التصوف. {cite:siyar-alam-nubala-ideas-house p.685}
+## نظرة عامة
+إبراهيم بن عيسى بن يوسف، الإمام والعابد وعالم الحديث الدقيق ضية الدين أبو إسحاق المراد الأندلسي؛ جاء إلى مصر، واستمع إلى صحابة السلافي، ونسخ الكثير بيده الجميلة، وقاد الصلاة في البدرية، ووقف كتبه وتوجه إلى التصوف. {cite:siyar-alam-nubala-ideas-house p.685}
 
-## ثناء النووي
-قال الشيخ محيي الدين النووي: كان بارعاً في الحديث وعلومه وتحرير متونه لا سيما الصحيحين، لم أر مثله؛ وكان ذا عناية باللغة والعربية والفقه ومعارف الصوفية من كبار المسلكين، وذا شهامة وشفقة ونصح يقل نظيره. مات في أربع ذي الحجة سنة سبع وستين وستمئة. {cite:siyar-alam-nubala-ideas-house p.686}
+## مدح النواوي
+قال الشيخ محي الدين النواوي إنه كان بارعا في الحديث وعلومه وفي التحرير النقدي لنصوصه، وخاصة الصحيحين — "لم أر مثله أبدا"؛ وأضاف أنه كان مخلصا للغة والعربية والفقه وطرق الصوفيين، رجل السخاء والرحمة والنصيحة التي نادرا ما تضاهى. توفي في 4 ذوالحجة 667 ه. {cite:siyar-alam-nubala-ideas-house p.686}

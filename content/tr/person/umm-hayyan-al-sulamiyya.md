@@ -2,17 +2,17 @@
 id: person/umm-hayyan-al-sulamiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/umm-hayyan-al-sulamiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/umm-hayyan-al-sulamiyya.md}
 ---
 ## Özet
-أم حيان السلمية عابدة من أهل [[place/basra|البصرة]]، يترجم لها ابن الجوزي في [[work/sifat-al-safwa|صفة الصفوة]] ⁦(الترجمة 599)⁩. {cite:sifat-al-safwa-tartusi-2012 p.714}
+um Hayyan, barışçıl kadın, dindar bir kadındı [[place/basra|Basra]]; İbn el-Cavazi, onun [[work/sifat-al-safwa|Elitin özellikleri]] (No. 599). {cite:sifat-al-safwa-tartusi-2012 p.714}
 
-## طول القيام
-يروي عن أبي خلدة قوله: ما رأيت رجلاً قط ولا امرأة أقوى ولا أصبر على طول القيام من أم حيان السلمية؛ كانت تقوم في مسجد الحي كأنها نخلة تصفقها الرياح يميناً وشمالاً. {cite:sifat-al-safwa-tartusi-2012 p.714}
+## uzun vadeli
+Abu Khaldeh'in şu sözlerini aktarıyor: "Uzun namazlarda daha sabırlı ya da sabırlı bir erkek ya da kadın görmedim; mahalledeki camide rüzgarda sağa sola sallanan bir palmiye ağacı gibi dururdu." {cite:sifat-al-safwa-tartusi-2012 p.714}
 
-## صمتها
-ويروي عن سوادة السلمية أنها كانت تقرأ القرآن في كل يوم وليلة، ولا تتكلم إلا بعد العصر، فتأمر حينئذ بالحاجة والشيء تريده. {cite:sifat-al-safwa-tartusi-2012 p.714}
+## Onun sessizliği
+El-Savada El-Selmiyye'den: Her gün ve gece Kur'an okur, sadece Asr namazından sonra konuşur, ihtiyaçları ve istediği her şey hakkında talimat verirdi. {cite:sifat-al-safwa-tartusi-2012 p.714}
 
 ## Genç ziyaretçiler için
-أم حيان امرأة من البصرة كانت تقف طويلاً في الصلاة كأنها نخلة تهزها الريح، وكانت قليلة الكلام.
+um Hayyan, Basra'dan bir kadındı; uzun süre dua ederken rüzgarda sallanan bir palmiye ağacı gibi göründü ve çok konuşmadı.

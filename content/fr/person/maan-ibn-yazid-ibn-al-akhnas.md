@@ -2,14 +2,14 @@
 id: person/maan-ibn-yazid-ibn-al-akhnas
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/maan-ibn-yazid-ibn-al-akhnas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/maan-ibn-yazid-ibn-al-akhnas.md}
 ---
 ## Résumé
-Ma'n ibn Yazid ibn al-Akhnas al-Sulami, Abu Yazid, était un compagnon du clan des Banu Malik ibn Khafaf. Il narrait à partir du Prophète, et Abu al-Juwayriya al-Jarmi, Suhayl ibn Dharr et Utba ibn Rafi' étaient narrés de lui. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
+Ma'n ibn Yazid ibn al-Akhnas al-Sulami, Abu Yazid, compagnon de Banu Malik ibn Khafaf. Il narra à partir du Prophète, et Abu al-Juwayriyah al-Jurmi, Suhayl ibn Dhira' et Utbah ibn Rafi' ont raconté de lui. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
 
-## Carrière
-Il avait un statut avec Umar ibn al-Khattab, combattit à Badr et lors de la conquête de Damas. Il vécut à Koufa, puis entra en Égypte et s'installa en Syrie, et combattit à Siffin avec Mu'awiya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
+## The News
+Il occupa des positions aux côtés d'Umar ibn al-Khattab, assista à Badr et conquit Damas. Il s'installa à Koufa, puis entra en Égypte, s'installa au Levant et combattit à Siffin aux côtés de Muawiyah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
 
 ## Date de décès
-L'encyclopédie indique sa mort en 54 H, marquée d'un point d'interrogation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
+L'encyclopédie mentionne qu'il est mort en 54 H, et le confirme par un point d'interrogation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}

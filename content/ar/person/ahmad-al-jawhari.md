@@ -1,11 +1,12 @@
 ---
 id: person/ahmad-al-jawhari
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/person/ahmad-al-jawhari.md}
 ---
 ## نظرة عامة
-أحمد بن الحسن بن عبد الكريم الخالدي الجوهري، فاضل مصري أزهري. ولد سنة 1096 هـ الموافقة 1685 م، وتوفي سنة 1182 هـ الموافقة 1768 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 112}. كان أبوه يبيع الجوهر فنسب إليه {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 112}.
+أحمد بن الحسن بن عبد الكريم الخالدي الجوهري هو عالم مصري من الأزهر. ولد في عام 1096 هجري، أي عام 1685، وفي عام 1182 هجري، أي عام 1768 {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 112} توفي. كان والده يبيع المجوهرات، لذا نسبت إليه {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 112}.
 
-## كتبه
-ذكر الزركلي من كتبه «منقذة العبيد من ربقة التقليد» في التوحيد، ورسالة في «الغرانيق»، وثبتاً مخطوطاً في أسماء شيوخه {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 112}. والترجمة في الأعلام قصيرة، فلا يذكر فيها غير ذلك.
+## الكتب
+ذكر الزركلي كتبه التوحيدية بعنوان 'منصب العبيد من ربقة التقدم' ورسالة بعنوان 'الغرانق' مسجلة في المخطوطات تحت أسماء معلميه {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 112}. سير شخصيات مهمة مختصرة، لذلك لا يذكر شيء آخر.

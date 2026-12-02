@@ -1,14 +1,15 @@
 ---
 id: person/muayyid-al-din-ibn-al-qassab
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muayyid-al-din-ibn-al-qassab.md}
 ---
 
-## موجز
-مؤيد الدين أبو عبد الله محمد بن علي، المعروف بابن القصاب، نائب الوزارة للخليفة الناصر لدين الله. خلع عليه الخليفة خلع الوزارة في شعبان سنة 590هـ. {cite:kamil-ibn-al-athir p.233-234}
+## نظرة عامة
+معيد الدين أبو عبد الله محمد بن علي، المعروف باسم ابن القصب، نائب وزير الخليفة الناصر الدين الله. منحه الخليفة رداء الوزير الشرفي في شعبان 590 ه. {cite:kamil-ibn-al-athir p.233-234}
 
 ## فتح خوزستان
-كان قد تولى الأعمال بخوزستان قبل ذلك فعرفها. فأشار على الخليفة بأن يرسله في عسكر ليملكها. فوصلها سنة 591هـ، وملك مدينة تستر في المحرم، ثم قلعة الناظر وقلعة كاكرد وقلعة الأموج وغيرها. {cite:kamil-ibn-al-athir p.233-234}
+كان قد شغل مناصب سابقة في خوزستان وكان يعلم ذلك. نصح الخليفة بإرسال جيش له للاستيلاء عليها. وصل إليها في عام 591 ه، وفي محرم استولى على مدينة تستار، ثم قلعة النذير، وقلعة كاكرد، وحصن العموج وغيرها. {cite:kamil-ibn-al-athir p.233-234}
 
-وكان قد راسل بعض بني شملة حين اختلفوا بعد موت أبيهم، وأرسلهم بعد الملك إلى بغداد. {cite:kamil-ibn-al-athir p.233-234}
+كان قد تواصل مع بعض من بني الشمال عندما اختلفوا بعد وفاة والدهم، وأرسلهم إلى بغداد بعد توليه السلطة. {cite:kamil-ibn-al-athir p.233-234}

@@ -1,18 +1,19 @@
 ---
 id: person/dhu-al-bijadayn
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/dhu-al-bijadayn.md}
 ---
 ## موجز
-عبد الله ذو البجادين المزني؛ توفي في غزوة تبوك فدفنه النبي بنفسه في حفرته ليلاً بحضور أبي بكر وعمر، بحسب رواية ابن مسعود. {cite:ibn-hisham-saqqa 4/171}
+عبد الله ذو البيجدين الموزني؛ توفي في حملة التبوك ودفنه النبي بيديه في قبره ليلا، بحضور أبو بكر وعمر، حسب رواية ابن مسعود. {cite:ibn-hisham-saqqa 4/171}
 
 ## في غزوة تبوك
-ذكره ابن إسحاق «عبد الله ذو البجادين المزني» وقال إنه مات في غزوة تبوك فحُفر له ونزل النبي في حفرته. {cite:ibn-hisham-saqqa 4/171} وشرح ابن هشام سبب تسميته ذا البجادين. {cite:ibn-hisham-saqqa 4/172}
+يسميه ابن إسحاق "عبد الله ذو البيجدين الموزني"، قائلا إنه توفي في حملة التبوك، وحفر له قبر ونزل إليه النبي وسلم. {cite:ibn-hisham-saqqa 4/171} يشرح ابن هشام سبب تسميته ذو البيجدين ⁦("الذي يرتدي الثوبين الممزقين")⁩. {cite:ibn-hisham-saqqa 4/172}
 
 ## القبيلة
-نسبه ابن إسحاق: من مزينة. {cite:ibn-hisham-saqqa 4/171}
+ابن إسحاق يروي نسبه: من مزينة. {cite:ibn-hisham-saqqa 4/171}
 
 ## ملاحظات المصدر والتمريض
-- شرح التسمية من ابن هشام لا من ابن إسحاق ⁦(ص172)⁩.
-- لا يعيّن النص نسبه كاملاً.
+- تفسير التسمية يأتي من ابن هشام، وليس من ابن إسحاق ⁦(ص. 172)⁩.
+- النص لا يذكر نسبه الكامل.

@@ -2,13 +2,14 @@
 id: person/ibn-mishad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-mishad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/ibn-mishad.md}
 ---
-## Özet
-Dinur halkından bir şeyh, halkı arasında gizlenme, tasavvuf ve münzeviyle tanınır. {cite:muruj-al-dhahab p.726}
+
+## Genel Bakış
+Denver halkından bir şeyh, aralarında alçakgönüllülüğü, mistisizmi ve münzeviyle tanınır. {cite:muruj-al-dhahab p.726}
 
 ## Olay
-El-Mes'udi, elinde yayımlanmış bir Kur'anla İbn Allan el-Qazvini'ye gidip ona şöyle dediğini anlatır: Allah'tan kork ve bu Müslümanların kılıcı kaldır, çünkü onlar günah taşımazlar. İbn 'Allan Kur'an'ı elinden almasını emretti, yüzüne vurdu ve sonra katledilmesini emretti. {cite:muruj-al-dhahab p.726}
+El-Mes'udi, elinde açık bir Kur'an nüshasıyla İbn Allan el-Qazvini'ye gidip şöyle dediğini anlatır: "Allah'tan saklan ve kılıcı bu Müslümanlardan kaldır, çünkü onlar günah işlemediler." İbn al-Alan nüshanın elinden alınmasını emretti, yüzüne vurdu ve ardından katledilmesini emretti. {cite:muruj-al-dhahab p.726}
 
-Ek kaynak gereklidir: olay tarihi, tam adı ve ölüm yılı.
+Olayın tarihi, tam adı ve ölüm yılı ek kaynaklar gerektirir.

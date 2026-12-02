@@ -1,14 +1,15 @@
 ---
 id: person/jawad-ibn-sad-al-kazimi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/jawad-ibn-sad-al-kazimi.md}
 ---
 ## نظرة عامة
-جواد بن سعد، أو سعيد، بن جواد البغدادي الكاظمي، فقيه من أهل الكاظمين ببغداد {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 142}. وتذكر الترجمة وفاته سنة 1065 هـ الموافقة 1655 م، ولا تذكر سنة مولده {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 142}.
+جواد بن سعد ⁦(أو سعيد)⁩ بن جواد البغدادي الكاظمي، بحسب كلمات الزركلي، كان فقها في شعب الكاظمين في بغداد {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 142}. تذكر المدخل وفاته في عام 1065 ه ⁦(1655 م)⁩ ولا يوجد سنة ميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 142}.
 
 ## في إيران
-رحل إلى إيران وبلغ مرتبة شيخ الإسلام في أستراباد، فقام عليه أهلها وطردوه بتحريض منافس له من علمائها {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 142}.
+ذهب إلى إيران ووصل إلى رتبة شيخ الإسلام في أسترآباد؛ فقام شعبها بالتمرد عليه وطرده، بناء على تحريض منافس من علمائهم {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 142}.
 
-## مؤلفاته
-من كتبه «مسالك الأفهام إلى آيات الأحكام»، ويذكر الزركلي له نسخة مخطوطة بخطه في قرية بهار التابعة لهمذان {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 142}. والترجمة قصيرة ولا تذكر غير ذلك.
+## أعماله
+من بين كتبه "مساليك الأفهام إلا آية الأحكام"، حيث يسجل الزركلي مخطوطة بخط يد المؤلف في قرية بهار التابعة لهمدان {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 142}. المدخل قصير ولا يقول شيئا أكثر.

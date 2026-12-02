@@ -1,14 +1,14 @@
 ---
 id: person/yahya-ibn-zakrawayh
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/yahya-ibn-zakrawayh.md}
 ---
-## موجز
-خرج يحيى بن زكرويه بالشام في أيام الخليفة المكتفي، فاستمر القتال بينه وبين عسكر الخليفة إلى أن قُتل سنة 290هـ. {cite:tarikh-khulafa-minhaj-1434 p. 582}
+## نظرة عامة
+قام يحيى بن الزكراويه في سوريا في أيام الخليفة المكتافي، واستمر القتال بينه وبين جيش الخليفة حتى قتل في عام 290 ه {cite:tarikh-khulafa-minhaj-1434 p. 582}.
 
-## بعد مقتله
-قام مكانه أخوه الحسين، وأظهر شامة في وجهه زعم أنها آيته. وجاءه ابن عمه عيسى بن مهرويه، وزعم أن لقبه «المدثر». {cite:tarikh-khulafa-minhaj-1434 p. 582}
+## بعد وفاته
+حل محله أخوه الحسين، وأظهر بقعة جميلة على وجهه، ادعى أنها علامته. جاء إليه ابن عمه من جهة الأب عيسى بن مهروية، وادعى أن لقبه هو "المدذر" {cite:tarikh-khulafa-minhaj-1434 p. 582}.
 
-يذكر السيوطي أن الحسين تسمى «أمير المؤمنين المهدي» ودُعي له على المنابر، وأن الثلاثة قُتلوا سنة 291هـ. {cite:tarikh-khulafa-minhaj-1434 p. 582}
-
+يروي السيوتي أن الحسين كان يدعى "قائد المؤمنين، المهدي"، وأن الخطبة ألقيت له على المنابر، وأن الثلاثة قتلوا في عام 291 ه {cite:tarikh-khulafa-minhaj-1434 p. 582}.

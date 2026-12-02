@@ -1,22 +1,23 @@
 ---
 id: work/fatwa-aliftaa-jo-wudu-and-ghusl-with-zamzam-water
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/fatwa-aliftaa-jo-wudu-and-ghusl-with-zamzam-water.md}
 ---
 
 ## موجز
 
-سؤال عن الوضوء والاغتسال من ماء زمزم، أجابت فيه [[group/general-iftaa-department-jordan|دائرة الإفتاء العام الأردنية]] بأنهما جائزان، وبأن العلماء إنما كرهوا الاستنجاء به. {cite:aliftaa-jo fatwa 4035}
+سؤال عن أداء الوضو والغزل بماء الزمزم، حيث [[group/general-iftaa-department-jordan|إدارة الإفتاع العامة في الأردن]] أجاب بأن كلاهما مسموح به، وأن العلماء لا يحبون استخدامه فقط لتطهير النفس بعد التبول. {cite:aliftaa-jo fatwa 4035}
 
 ## السؤال
 
-سأل السائل عن حكم الوضوء والاغتسال من ماء زمزم. {cite:aliftaa-jo fatwa 4035}
+سأل السائل عن حكم الوضو والغزل بماء الزمزم. {cite:aliftaa-jo fatwa 4035}
 
 ## الجواب
 
-أجابت الدائرة بأنه يجوز الوضوء والاغتسال بماء زمزم. {cite:aliftaa-jo fatwa 4035} وقالت إن العلماء إنما كرهوا الاستنجاء به. {cite:aliftaa-jo fatwa 4035}
+أجابت الإدارة بأن الوضو والغزل مع مياه الزمزم مسموح به. {cite:aliftaa-jo fatwa 4035} وقالت إن العلماء لم يحبوا استخدامه إلا للإستنجة، أي تطهير النفس بعد التبول. {cite:aliftaa-jo fatwa 4035}
 
 ## عن هذا السجل
 
-نشرت دائرة الإفتاء العام الأردنية هذه الفتوى على موقعها aliftaa.jo برقم 4035 بتاريخ 15 يناير 2026. {cite:aliftaa-jo fatwa 4035} يسجّل المتحف هذا النص وثيقةً تاريخية منسوبة إلى من أصدرها، ولا يُصدر فتوى.
+نشر القسم العام للإفتاء في الأردن هذه الفتوى في aliftaa.jo برقم 4035، بتاريخ 15 يناير 2026. {cite:aliftaa-jo fatwa 4035} يسجل المتحف هذا النص كوثيقة تاريخية منسوبة إلى الهيئة أو العالم الذي أصدره؛ ولا يصدر أي حكم خاص به.

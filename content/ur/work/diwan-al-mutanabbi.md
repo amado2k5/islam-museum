@@ -2,10 +2,11 @@
 id: work/diwan-al-mutanabbi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/diwan-al-mutanabbi.md}
 ---
-## موجز
-ابو الطیب متنبی کے دیوان کا ایڈیشن، دار بیروت للطباعۃ والنشر ⁦(1983ء)⁩۔ اس کے آغاز میں شاعر کا تعارفی مقدمہ ہے، جس میں ان کی ولادت کوفہ میں، شام میں قیام، پھر مصر، پھر بغداد و فارس کا ذکر ہے، اور یہ کہ ان کی وفات 354ھ میں ہوئی۔ {cite:diwan-mutanabbi-dar-beirut-1983 p.5} {cite:diwan-mutanabbi-dar-beirut-1983 p.6}.
+## خلاصہ
+ابو الطیب المتنبی کا صوفہ، بیروت پرنٹنگ اینڈ پبلشنگ ہاؤس (1983) کی طرف سے شائع ہوا۔ یہ ایک تعارف سے شروع ہوتا ہے جس میں شاعر کی پیدائش کوفہ میں ہوگی، پھر ان کی رہائش شام، پھر مصر، پھر بغداد اور فارس میں ہوئی، اور ذکر کیا گیا ہے کہ وہ سال 354 ہجری میں وفات پا گئے {cite:diwan-mutanabbi-dar-beirut-1983 p.5} {cite:diwan-mutanabbi-dar-beirut-1983 p.6}.
 
-## ایڈیشن پر نوٹ
-یہ ایک مقامی ایڈیشن ہے اور مسح شدہ ہے؛ اس کے محقق کی تصدیق نہیں ہوئی، اور نہ کسی حوالہ نسخے سے موازنہ ہوا ہے۔ مذکورہ اعداد مسح شدہ فائل کے صفحات کے نمبر ہیں۔
+## ایڈیشن کے بارے میں نوٹ
+یہ ایڈیشن ایک اسکین شدہ مقامی کاپی ہے۔ کوئی ایڈیٹر یا کوئی حوالہ کاپی چیک نہیں کی گئی۔ حوالہ دیے گئے صفحہ نمبر اسکین کیے گئے فائل نمبرز کے مطابق ہیں۔

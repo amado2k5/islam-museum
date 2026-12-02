@@ -2,12 +2,12 @@
 id: person/ibrahim-ibn-shammas
 lang: ur
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b44, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/128" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibrahim-ibn-shammas.md}
 ---
 ## خلاصہ
-ابراہیم بن شماس سمرقندی بغداد میں رہے، دائمی عبادت میں مشہور اور اللہ کی محبت میں نمایاں تھے، اور حدیث روایت کرتے تھے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو نعیم]] نے «[[work/hilyat-al-awliya|حلیۃ الاولیاء]]» کی دسویں جلد میں ⁦(نمبر 470)⁩ ان کا ترجمہ صفحہ 128 پر لکھا ہے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/128}
+ابراہیم بن شمس السمرقندی، جو بغداد میں آباد ہوئے، اپنی مسلسل عبادت کے لیے جانے جاتے ہیں اور اللہ کے عاشقوں میں شمار ہوتے ہیں؛ انہوں نے حدیث نازل کی ہے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو ہاں]] وہ اسے والیم دس میں نوٹس دیتا ہے [[work/hilyat-al-awliya|حائلیا الولیہ میں]]، اور یہ صرف صفحہ 128 پر ملتا ہے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/128}
 
-## سلیمان کی حدیث
-ابو نعیم ان سے ابو ہریرہ کی ایک حدیث نبی سے نقل کرتے ہیں: کیا تم نے دیکھا کہ سلیمان کو اپنی بادشاہی میں سے کیا دیا گیا؟ وہ اسے صرف عاجزی میں بڑھاتا تھا، اور اپنے رب کے خوف سے عاجزی کی وجہ سے آسمان کی طرف نگاہ نہ اٹھاتا تھا۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/128}
+## سلیمان کے بارے میں بات کریں
+ابو نعم ان سے ابو ہریرہ کی نبی سے ایک حدیث سناتے ہیں: "کیا تم نے سلیمان کو اس کے بادشاہت سے دی گئی چیز پر غور کیا ہے؟ اس سے اس کی عاجزی بڑھ گئی، اور اس نے اپنے رب کے سامنے عاجزی سے آسمان کی طرف نظریں نہیں اٹھائیں۔ » {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/128}

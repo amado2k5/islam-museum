@@ -2,11 +2,11 @@
 id: person/al-manazi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-manazi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-manazi.md}
 ---
-## Özet
-Ebu Nasr Ahmed ibn Yusuf el-Süleyki el-Munazi el-Katib, erdemli ve seçkin şairler arasındaydı; Miyyafariqin ve Diyarbakr hükümdarı Ebu Nasr Ahmed ibn Mervan el-Kurdi'nin ziyaretçisi olmuş ve defalarca Konstantinopolis'e gönderilmiştir. {cite:wafayat-ayan}
+## Genel Bakış
+Ebu Nasr Ahmed bin Yusuf el-Süleymi el-Munazi, yazar; önde gelen ve örnek şairlerden biri – Ebu Nasr Ahmad bin Mervan el-Kurdi'nin bakanı, Miafariqin ve Diyarbekir ustası – ve birden fazla kez İstanbul'a gönderildi. {cite:wafayat-ayan}
 
-## Kütüphanesi ve Al-Maarri ile
-Birçok kitap topladı ve ardından bunları Miafariqin Camii ve Amid Camii'nde bağışladı; bu kitaplar, Al-Manazi kitaplarıyla bilinen koleksiyon hazinesinde kalmıştır. Ma'arrat al-Nu'man'da Abu Al-Al'Al'Al-Ma'arri ile görüştü. {cite:wafayat-ayan}
+## Kütüphanesi; Al-Ma'arri ile birlikte
+Birçok kitap topladı ve ardından Miafariqin ve Amed'deki cemaatin camileri hakkında sundu—bu camiler hâlâ Kutub al-Manzi olarak bilinen iki caminin hazinelerinde bulunmaktadır; Ma'arrat al-Numan'da Abu al-Ala al-Ma'arri ile tanıştı. {cite:wafayat-ayan}

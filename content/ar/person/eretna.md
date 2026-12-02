@@ -1,15 +1,17 @@
 ---
 id: person/eretna
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/eretna.md}
 ---
-## موجز
-ارتنا أمير مغولي، مؤسس دولة بني ارتنا في بلاد الروم، كما يذكر ابن خلدون في «العبر». {cite:tarikh-ibn-khaldun-ibar}
 
-## قيام الدولة
-ولي الشحنة على بلاد الروم في أواخر دولة بني هلاكو. فلما اضطرب أمرهم بعد هلاك أبي سعيد، استقل بملكه في قيصرية وسيواس. {cite:tarikh-ibn-khaldun-ibar}
+## نظرة عامة
+إريتنا، قائد مغولي ومؤسس دولة إريتنيد في أراضي الروم، كما يذكر ابن خلدون في "الإبار". {cite:tarikh-ibn-khaldun-ibar}
 
-ضم إليها أعمالاً من أقصر وملطية وسميساط، وما استضافه من بلاد الأرمن. {cite:tarikh-ibn-khaldun-ibar}
+## تأسيس الدولة
+عين شيهنا ⁦(الحاكم العسكري)⁩ على أراضي الروم في نهاية دولة الهولاغويد. عندما دخلت الفوضى في شؤونهم بعد وفاة أبو سعيد، أصبح مستقلا في حكمه في قيصرية وسيواس. {cite:tarikh-ibn-khaldun-ibar}
 
-ورث عنه ولده علاء الدين أرتنا، ثم أحفاده، حتى انقرض ملكهم في دول التركمان. {cite:tarikh-ibn-khaldun-ibar}
+وأضاف إليها أراض من أكساراي ومالاطيا وساموساتا، وما أخذه من أراضي أرمينيا. {cite:tarikh-ibn-khaldun-ibar}
+
+ورث ابنه علاء الدين أرتانا الحكم منه، وتبعه أحفاده، حتى انقرض حكمهم بين الدول التركمانية. {cite:tarikh-ibn-khaldun-ibar}

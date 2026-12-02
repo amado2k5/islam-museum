@@ -1,11 +1,12 @@
 ---
 id: person/hamza-ibn-ahmad-al-husayni
 lang: en
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/hamza-ibn-ahmad-al-husayni.md}
 ---
-## Overview
-Hamza ibn Ahmad ibn 'Ali ibn Muhammad ibn al-'Abbas al-Husayni of Damascus, a Shafi'i jurist, historian and memoriser. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}
+## Definition
+Hamza ibn Ahmad ibn Ali ibn Muhammad ibn al-Abbas, al-Husayni, al-Dimashqi, al-Shafi'i, jurists, historians, and memorizers. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}
 
-## Study and works
-He learned the Quran and al-Tanbih by heart and studied law under Ibn Qadi Shuhba; he was a modest and well-read man. His works include a commentary on al-Nawawi's edition of al-Tanbih, Baqaya al-Khabaya, a supplement to al-Zarkashi's Khabaya al-Zawaya on Shafi'i law, and a book on the merits of Jerusalem. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}
+## Order and Classification
+He memorized the Qur'an and al-Tanbih al-Tanbih, and studied its fiqh under the guidance of Ibn Qadi Shuhba. He was a humble scholar. Among his works: Al-Idah 'ala Tahrir al-Tanbih by al-Nawawi, and Baqaya' al-Khabaya, which complement the hidden aspects of Zawiya by al-Zarkashi in the branches of Shafi'i fiqhdensi and the virtues of Bayt al-Maqdi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}

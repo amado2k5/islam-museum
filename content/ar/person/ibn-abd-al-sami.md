@@ -1,14 +1,15 @@
 ---
 id: person/ibn-abd-al-sami
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-abd-al-sami.md}
 ---
 ## نظرة عامة
-أبو طالب بن عبد السميع، واسمه عبد الرحمن بن محمد بن عبد السميع بن أبي تمام الواسطي، المقرئ المعدل. ذكره ابن العماد في وفيات سنة 621 هـ {cite:shadharat-dhahab vol. 7 p. 167}.
+أبو طالب بن عبد السامي، الذي كان اسمه عبد الرحمن بن محمد بن عبد السامي بن أبي تامام الوسيطي، كان قارئ للقرآن وشاهد موثق معتمد ⁦(معادل)⁩. يذكره ابن العماد بين الذين توفوا عام 621 ه {cite:shadharat-dhahab vol. 7 p. 167}.
 
-## طلبه للعلم ومصنفاته
-قرأ القراءات على عبد العزيز السماتي وغيره، وسمع ببغداد من هبة الله بن الشبلي وطائفة، وصنف أشياء حسنة، وعني بالحديث والعلم {cite:shadharat-dhahab vol. 7 p. 167}.
+## الدراسات والكتابات
+قرأ قراءات القرآن تحت إشراف عبد العزيز السماتي وآخرين، واستمع في بغداد من هبت الله بن الشبلي ومجموعة من المعلمين، وكتب عدة أعمال جميلة، وركز اهتمامه على الحديث والتعلم {cite:shadharat-dhahab vol. 7 p. 167}.
 
-## وفاته
-توفي في المحرم من تلك السنة عن ثلاث وثمانين سنة {cite:shadharat-dhahab vol. 7 p. 167}. ومحرم سنة 621 هـ يوافق مطلع سنة 1224 م، وتقدير مولده بنحو سنة 538 هـ حساب مشتق من العمر المذكور.
+## الوفاة
+توفي في محرم ذلك العام عن عمر يناهز ثلاثة وثمانين عاما {cite:shadharat-dhahab vol. 7 p. 167}. يقع محرم 621 ه في بداية عام 1224 ميلادي، والولادة حوالي 538 ه هي حساب مشتق من العمر المذكور.

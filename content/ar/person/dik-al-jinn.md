@@ -1,11 +1,12 @@
 ---
 id: person/dik-al-jinn
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/dik-al-jinn.md}
 ---
 ## موجز
-أبو محمد عبد السلام بن رغبانة بن عبد السلام بن حبيب الملقب ديك الجن الشاعر المشهور؛ مولى لطيء أصله من أهل سلمية ومولده بحمص وتم أول من أسلم من أجداده. {cite:wafayat-ayan}
+أبو محمد عبد السلام بن راغبانا بن عبد السلام بن حبيب، المعروف بديك الجن، الشاعر الشهير؛ مولى طيي، شعبه في السلامية، ولد في حمص — تميم أول أسلافه الذين اعتلموا. {cite:wafayat-ayan}
 
 ## شعره
-من شعراء الدولة العباسية لم يفارق الشام ولم يرحل إلى العراق ولا متصدياً لأحد؛ كان يتشيع تشيعاً حسناً وله مراث في الحسين؛ كان ماجناً خليعاً وشعره في غاية الجودة وله أخبار في مصارع العشاق. {cite:wafayat-ayan}
+ومن بين شعراء الدولة العباسية لم يغادر سوريا ولم يسافر إلى العراق ولا يبحث عن راعي؛ كان يميل إلى تشايع اللائق وله مراثي عن الحسين؛ كان فاسدا وفاسدا، ومع ذلك فإن شعره متميز للغاية، وله قصص بين العشاق المقتولين. {cite:wafayat-ayan}

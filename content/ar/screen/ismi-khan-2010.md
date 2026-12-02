@@ -1,12 +1,12 @@
 ---
 id: screen/ismi-khan-2010
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/screen/ismi-khan-2010.md}
 ---
-
-## موجز
-«اسمي خان» فيلم عن حياة المسلمين المعاصرة صدر سنة 2010 من إنتاج الهند والولايات المتحدة، من إخراج [[person/karan-johar|كاران جوهر]]. ومن أبرز ممثليه [[person/shah-rukh-khan|شاه روخ خان]]، و[[person/kajol|كاجول]]، و[[person/jennifer-echols|None]]، و[[person/jimmy-shergill|None]]، و[[person/tanay-chheda|None]]. فيلم كاران جوهر بطولة شاه رخ خان عن مسلم هندي مصاب بمتلازمة أسبرغر يقطع أمريكا ليقول للرئيس «اسمي خان ولست إرهابياً» بعد أحداث 11 سبتمبر. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"اسمي خان" هو فيلم عن الحياة الإسلامية المعاصرة، صدر عام 2010، وأنتج في الهند والولايات المتحدة، وأخرجه [[person/karan-johar|كاران جوهر]]. من بين أبرز اللاعبين فيها [[person/shah-rukh-khan|شاروخان]], [[person/kajol|كاجول]], [[person/jennifer-echols|لا شيء]], [[person/jimmy-shergill|لا شيء]] و [[person/tanay-chheda|لا شيء]]. فيلم من إخراج كاران جوهر وبطولة شاروخان يروي قصة مسلم هندي مصاب بمتلازمة أسبرجر يعبر أمريكا ليخبر الرئيس بعد 11 سبتمبر: "اسمي خان ولست إرهابيا." {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-العمل مسجّل في فهرس قاعة العرض مع بياناته وروابطه الخارجية.
+يدرج العمل في فهرس غرفة الإسقاط مع بياناته وروابطه الخارجية.

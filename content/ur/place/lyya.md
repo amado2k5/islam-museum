@@ -2,12 +2,13 @@
 id: place/lyya
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/lyya.md}
 ---
-## خلاصہ
-لیّہ وادی، جسے اہلِ علاقہ لام کی زیر اور یا کی تخفیف کے ساتھ ادا کرتے ہیں، ہمدانی کے مطابق ان وادیوں میں سے ہے جو حکم کے علاقے سے سمندر میں گرتی ہیں۔ {cite:hamdani-akwa-hawali}
+## جائزہ
+وادی لیا، جس کے باشندے اسے چھوٹے l اور ہلکے Y کے ساتھ بولتے ہیں، جیسا کہ الحمدانی نے ذکر کیا ہے۔ اپنے ناول میں، وہ حکیم کی زمین سے سمندر میں بہنے والی وادیوں کے درمیان ظاہر ہوتا ہے۔ {cite:hamdani-akwa-hawali}
 
-## محقق کا تبصرہ
-محقق کے تبصرے میں کہا گیا ہے کہ «لیّہ» یاء پر تشدید کے ساتھ طائف کے مشرق میں ایک وادی ہے۔ اعداد و شمار سے معلوم ہوتا ہے کہ یہ نام دو مختلف وادیوں کو ظاہر کر سکتا ہے، جن کے درمیان ابھی فرق نہیں کیا گیا۔ {cite:hamdani-akwa-hawali}
+## ایڈیٹر کا نوٹ
+مدیر کے نوٹ کے مطابق، "لیا" جس میں دوہری y ہے، طائف کے مشرق میں واقع وادی کی طرف اشارہ کرتا ہے۔ ڈیٹا سے پتہ چلتا ہے کہ یہ نام دو الگ وادیوں کی طرف اشارہ کر سکتا ہے جو ابھی تک الگ نہیں ہوئیں۔ {cite:hamdani-akwa-hawali}
 
-اس لیے یہاں کوئی محدد درج نہیں کیے گئے۔ مزید ماخذ کی ضرورت ہے۔
+اسی وجہ سے کوئی رابطہ تفصیلات ریکارڈ نہیں کی گئیں۔ ایک اضافی ماخذ کی ضرورت ہے۔

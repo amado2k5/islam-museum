@@ -4,7 +4,7 @@ lang: en
 source_lang: ar
 translators: ["Claude Code, claude-fable-5-2, translation"]
 status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b58, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/142-143" }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b58, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/142-143" }
 ---
 ## Summary
 Muhammad ibn Mu'awiya al-Sufi kept to the call of the wise and was cleansed and made whole. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 501, sequence 502, on pages 142 and 143. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/142}

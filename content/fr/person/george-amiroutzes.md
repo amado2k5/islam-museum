@@ -2,11 +2,11 @@
 id: person/george-amiroutzes
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/george-amiroutzes.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/george-amiroutzes.md}
 ---
 ## Résumé
-George Amiroutzes, « le savant grec » du texte d'al-Salabi, géographe au service de [[person/mehmed-ii|Mehmed]] II {cite:dawlat-uthmaniyya-salabi p. 141-142}.
+Dans le texte d'Al-Sallabi, George Amirutzus, le « savant romain », [[person/mehmed-ii|Muhammad Fatih]]'in {cite:dawlat-uthmaniyya-salabi p. 141-142} Il était géographe et avait travaillé sous cette direction.
 
 ## Traduction de Ptolémée
-Al-Salabi rapporte que lorsque Mehmed tomba sur la Géographie de Ptolémée et sa carte, il l'étudia avec avidité avec Amiroutz, puis chargea lui et son fils — versé en grec et en arabe — de traduire le livre en arabe et de redessiner la carte avec des noms de lieux vérifiés dans les deux langues, récompensant généreusement les deux {cite:dawlat-uthmaniyya-salabi p. 141-142}.
+Al-Sallabi rapporta que le conquérant avait trouvé le livre de géographie et la carte de Ptolémée, et qu'il était impatient de les lire et de les étudier avec lui. Puis il lui demanda, ainsi qu'à son fils—qui parlait romain et arabe—de traduire le livre en arabe, de redessiner la carte, de vérifier les noms des pays, de les écrire en arabe et en romain, et de les récompenser par de généreux cadeaux {cite:dawlat-uthmaniyya-salabi p. 141-142}.

@@ -4,7 +4,7 @@ lang: en
 source_lang: ar
 translators: ["Claude Code, claude-fable-5-2, translation"]
 status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b45, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/130" }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b45, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/130" }
 ---
 ## Summary
 Bishr al-Tabari lived in Syria, one of God's lovers who were tested and submitted to what was tried upon them. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 472 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], on page 130. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/130}

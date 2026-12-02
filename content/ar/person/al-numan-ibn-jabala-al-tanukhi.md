@@ -1,14 +1,15 @@
 ---
 id: person/al-numan-ibn-jabala-al-tanukhi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-numan-ibn-jabala-al-tanukhi.md}
 ---
-## موجز
-النعمان بن جبلة التنوخي حامل راية تنوخ وبهراء في جيش معاوية بصفين. {cite:muruj-al-dhahab p. 676}
+## نظرة عامة
+النعمان بن جبالا التنوخي، حامل راية تنوخ وبحراء في جيش معاوية في صفين. {cite:muruj-al-dhahab p. 676}
 
-## جوابه لمعاوية
-يروي المسعودي أن القتل لما طال في أهل الشام، أجاب معاوية بقول مشهور. قال فيه إنه نصحه على نفسه، وآثر ملكه على دينه، وترك لهواه الرشد وهو يعرفه. وقال إنهم سيقاتلون عن تين الغوطة وزيتونها، إذ حُرموا ثمار الجنة وأنهارها. ثم صمد إلى الحرب. {cite:muruj-al-dhahab p. 676}
+## جوابه على معاوية
+يروي المسعودي أنه عندما طال القتل بين شعب سوريا، أجاب معاوية بقول معروف. قال فيه إنه نصحه عن نفسه، ويفضل ملكية على دينه، ويترك الهداية اليمنى لرغبته رغم علمه بذلك. قال إنهم سيقاتلون من أجل التين والزيتون في غوطة، فقد حرموا من ثمار وأنهار الجنة. ثم واصل الحرب. {cite:muruj-al-dhahab p. 676}
 
 ## ملاحظات للباحثين
-- الخبر مروي عند المسعودي وحده في البيانات، ولا نصوص أخرى تؤيده: يحتاج إلى مصدر إضافي.
+- التقرير مقدم من قبل المسعودي وحده في البيانات، ولا يوجد نص آخر يدعمه؛ فهو يحتاج إلى مصدر إضافي.

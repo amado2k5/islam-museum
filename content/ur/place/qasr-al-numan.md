@@ -2,12 +2,13 @@
 id: place/qasr-al-numan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/qasr-al-numan.md}
 ---
-## خلاصہ
-قصرِ نعمان [[place/basra|بصرہ]] میں ایک محل ہے، جو نعمان بن صہبان الراسبی کا تھا۔ وہ اس وقت مضر اور ربیعہ کے درمیان فیصلہ کرتے تھے جب [[person/yazid-ibn-muawiya|یزید بن معاویہ]] کی وفات ہوئی۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+قصر النعمان ایک محل ہے جو [[place/basra|بصرہ]]، جو النعمان بن صاحبان الرسبیبی کی ملکیت تھی، جو المدر اور ربیعہ کے درمیان حکمرانی کرتے تھے [[person/yazid-ibn-muawiya|یزید ابن معاویہ]]. {cite:futuh-buldan-maarif-1407}
 
-## اضافہ اور واقعہ
-اس میں [[person/ubayd-allah-ibn-ziyad|عبیداللہ بن زیاد]] نے اضافہ کیا۔ ماخذ نعمان کا یہ قول نقل کرتا ہے کہ یہ بری دولت ہے: اگر پانی زیادہ ہو تو اس کا مالک ڈوب جاتا ہے، اور کم ہو تو پیاسا رہ جاتا ہے۔ پھر پانی کم ہو گیا اور روایت کے مطابق وہاں موجود سب لوگ مر گئے۔ {cite:futuh-buldan-maarif-1407}
+## ایڈ آن اور رپورٹس
+[[person/ubayd-allah-ibn-ziyad|عبید اللہ بن زیاد]] ایک ضمیمہ بھی شامل کیا گیا۔ النابو النعمان کے الفاظ کو بدقسمتی کے طور پر بیان کرتے ہیں: اگر پانی وافر ہو تو اس کا مالک ڈوب جاتا ہے؛ اگر پانی کم ہو تو پیاسا ہو جاتا ہے۔ پھر پانی ختم ہو گیا، اور وہاں موجود سب مر گئے، جیسا کہ روایت میں بیان ہے۔ {cite:futuh-buldan-maarif-1407}
 
-اس کے لیے مزید ماخذ درکار ہے۔
+ایک اضافی وسائل کی ضرورت ہے۔

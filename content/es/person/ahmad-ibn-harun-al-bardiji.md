@@ -2,14 +2,14 @@
 id: person/ahmad-ibn-harun-al-bardiji
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ahmad-ibn-harun-al-bardiji.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/ahmad-ibn-harun-al-bardiji.md}
 ---
 ## Visión general
-Ahmad ibn Harun ibn Ruh, Abu Bakr al-Bardiji, fue contado entre los hombres de hadices dignos de confianza {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}. Al-Zirikli registra su muerte en el año 301 H, 914 d. C., y no proporciona el año de su nacimiento {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}.
+Ahmad ibn Harun ibn Ruh, Abu Bakr al-Bardiji, es uno de los narradores de hadiz más fiables. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}. Al-Zarkali menciona su muerte en el año 301 H, que corresponde al 914 d.C., pero no menciona su año de nacimiento {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}.
 
-## Vida
-Su familia provenía de Bardij, en los confines de Azerbaiyán; se estableció en Bagdad y murió allí {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}.
+## Su biografía
+Sus orígenes procedían de Berdij, en el extremo de Azerbaiyán, y vivió en Bagdad y murió allí {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}.
 
-## Obras
-Dejó varios libros, entre ellos al-Asma' al-Mufrada, en manuscrito, sobre los nombres de algunos Compañeros, Sucesores y hombres de hadices, sus países y aquellos que narraron de ellos {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}.
+## Sus obras
+Escribió libros, incluyendo nombres individuales, en forma de manuscrito, sobre los nombres de varios Compañeros, Seguidores, Compañeros de Hadiz, sus tierras y lo que se contaba de ellos {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}.

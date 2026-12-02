@@ -1,18 +1,19 @@
 ---
 id: question/what-is-hajj
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/question/what-is-hajj.md}
 ---
 
-## الجواب المختصر
-الحج قصد البيت الحرام بمكة لأداء مناسك مخصوصة، وهو من [[concept/five-pillars|أركان الإسلام الخمسة]] {cite:sahih-al-bukhari 8}. وهو حق لله على من استطاع إليه سبيلاً، كما في [[passage/quran-3-97|آل عمران 97]].
+## الإجابة المختصرة
+الحج هو نية زيارة البيت الحرام في مكة لأداء طقوس معينة. وهو أحد [[concept/five-pillars|خمسة أعمدة للإسلام]] {cite:sahih-al-bukhari 8}. إنه واجب واجب لله من يستطيع القيام بالرحلة، كما في [[passage/quran-3-97|العمران 97]].
 
-## الجواب المفصل
-تأمر [[passage/quran-22-27|سورة الحج 27]] بالأذان بالحج في الناس. والمناسك تُؤدى في أيام محددة، ويُفرّق بينه وبين العمرة، وتفاصيلها في مدخل [[practice/hajj|الحج]].
+## إجابة مفصلة
+[[passage/quran-22-27|سورة الحج 27]] يدعو إلى إعلان الحج بين الناس. تقام الطقوس في أيام محددة، ويختلف الحج عن العمراء. تفاصيله موجودة في المدخل على [[practice/hajj|الحج]].
 
-## ما قد يُسأل عنه
-- الحج واجب مرة في العمر على من استطاع، والاستطاعة تشمل القدرة الجسدية والمالية.
+## أسئلة متابعة
+- الحج واجب مرة واحدة في العمر لمن يستطيع. تشمل القدرة القدرة البدنية والقدرة المالية.
 
 ## ما لم يُذكر هنا
-مناسك الحج وأركانه وواجباته، واختلاف المذاهب فيها، تُضاف لاحقاً من كتب الفقه والسيرة.
+سيتم إضافة طقوس الحج، وأخاذه وواجباته، واختلافات المدارس حولها لاحقا من كتب الفقه والسير الذاتية.

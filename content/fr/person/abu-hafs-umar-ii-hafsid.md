@@ -2,15 +2,11 @@
 id: person/abu-hafs-umar-ii-hafsid
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b16
-  source: content/en/person/abu-hafs-umar-ii-hafsid.md
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/abu-hafs-umar-ii-hafsid.md}
 ---
 ## Vue d'ensemble
-Umar ibn Abi Bakr al-Mutawakkil ala Allah ibn Yahya ibn Ibrahim al-Hafsi, Abu Hafs, fut l'un des rois des Muwahhidun à Tunis, selon les termes d'al-Zirikli. Al-Zirikli donne ses années de 723 à 748 H, 1323 à 1347 ap. J.-C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 43}.
+Umar ibn Abi Bakr al-Mutawakkil à la manière d'Allah ibn Yahya ibn Ibrahim al-Hafsi, Abu Hafs, fut l'un des rois des Mouwahides en Tunisie, selon la terminologie d'al-Zirikli. Al-Zirikli situe ses années entre 723 et 748 H, c'est-à-dire entre 1323 et 1347 apr. J.-C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 43}.
 
 ## Carrière
-On lui prêta allégeance après la mort de son père en 747 H, et ses frères Abu al-Abbas, Khalid et Azzuz se soulevèrent contre lui ; il les tua tous {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 43}. Son temps fut bref : des soldats le tuèrent près de Gabès, et al-Zirikli fixe son règne à dix mois et 13 jours {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 43}.
+Après la mort de son père en 747 H, il prêta serment d'allégeance. Ses frères Abu al-Abbas, Khalid et Azzuz se révoltèrent contre lui, mais il les tua tous {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 43}. Son règne fut bref : quelques soldats le tuèrent près de Gabes, et al-Zirikli fixa son règne à dix mois et treize jours {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 43}.

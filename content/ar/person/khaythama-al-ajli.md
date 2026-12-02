@@ -1,13 +1,13 @@
 ---
 id: person/khaythama-al-ajli
 lang: ar
-source_lang: ar
-translators: []
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b54, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/139" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/khaythama-al-ajli.md}
 ---
 ## موجز
-خيثم بن جحشة العجلي العابد، نبذ الدنيا حين تبين له خداعها، وبادر إلى الآجلة حين تجلّت له حقيقتها. يترجم له [[person/abu-nuaym-al-asbahani-ahmad|أبو نعيم]] في الجزء العاشر من «[[work/hilyat-al-awliya|حلية الأولياء]]» ⁦(الترجمة 493)⁩ في الصفحة 139. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/139}
+كان خيثمة بن جهشة العجلي من العابدين الذين أدار الوراء عن العالم بمجرد أن رأى خداعه، وأسرع نحو الآخرة عندما اتضح له واقعه. [[person/abu-nuaym-al-asbahani-ahmad|أبو نعم]] يعطيه إشعارا 493 في المجلد العاشر من [[work/hilyat-al-awliya|هليات العولية]]، في الصفحة 139. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/139}
 
-## أبيات الموعظة
-يروي شريح العابد أنه سمع خيثم بن جحشة العجلي يقول أبياتًا يخاطب فيها من يخطب الدنيا، ويبين أنها تقتل خطابها، وأن لها في كل يوم زوجًا وعشيقًا، وأن البلاء يعمل في الجسم قليلًا قليلًا، ويدعو إلى التزود للموت لأن منادي الرحيل قد نادى. وقد ورد في الأبيات كلمات غير واضحة في المسح الضوئي، فلم تُثبت هنا. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/139}
+## آيات التحذير
+يروي شريح العابد أنه سمع خيثمة بن جهشا العجلي تتلو آيات موجهة لمن يغازلون العالم. يقولون إن العالم يقتل خاطبيه، وأنه يأخذ زوجا جديدا كل يوم، وأن العذاب يؤثر على الجسد شيئا فشيئا. يدعون إلى توفير الطعام للموت، لأن من يدعو للرحيل قد دعا بالفعل. بعض الكلمات في الآيات غير واضحة في المسح الواضح ولم تذكر هنا. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/139}

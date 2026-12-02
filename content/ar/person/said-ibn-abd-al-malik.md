@@ -1,14 +1,15 @@
 ---
 id: person/said-ibn-abd-al-malik
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/said-ibn-abd-al-malik.md}
 ---
-## موجز
-سعيد بن عبد الملك بن مروان، الملقب «سعيد الخير». ابن الخليفة [[person/abd-al-malik-ibn-marwan|عبد الملك بن مروان]] من [[group/banu-umayya|بني أمية]]، وكان يظهر نسكاً. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+سعيد بن عبد الملك بن مروان، الملقب ب "سعيد الخير". ابن الخليفة [[person/abd-al-malik-ibn-marwan|عبد الملك بن مروان]] من [[group/banu-umayya|بني أمية]]، الذي أظهر الزهد {cite:futuh-buldan-maarif-1407}.
 
 ## النهر المنسوب إليه
-يذكر البلاذري أن موضع نهره كان غيضة ذات سباع، فأقطعه إياها الوليد، وقيل الذي أقطعه عمر بن عبد العزيز. فحفر النهر المعروف به وعمّر ما هناك. {cite:futuh-buldan-maarif-1407}
+يذكر البلذوري أن موقع نهره كان شجيرا مليئا بالمفترسات، وأن الوليد منحه إياه. يقول البعض إن عمر بن عبد العزيز هو من منحه. حفر النهر المعروف باسمه وطور الأرض هناك {cite:futuh-buldan-maarif-1407}.
 
 ## ملاحظات للباحثين
-- الرواية فيمن أقطعه مختلفة في المصدر. لا صفحة محددة، ويحتاج إلى مصدر إضافي.
+- تختلف المصادر حول من منح الأرض. لا توجد صفحة محددة، ويحتاج المدخل إلى مصدر إضافي.

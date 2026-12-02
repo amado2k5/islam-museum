@@ -1,14 +1,15 @@
 ---
 id: person/ibrahim-ibn-musa-ibn-jafar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibrahim-ibn-musa-ibn-jafar.md}
 ---
 
-## موجز
-إبراهيم بن موسى بن جعفر طالبي حجّ بالناس سنة 202هـ غلبةً، لا تولية من خليفة. ويذكر المسعودي أنه أول طالبي أقام الحج للناس في الإسلام. {cite:muruj-al-dhahab p.746}
+## نظرة عامة
+إبراهيم بن موسى بن جعفر، أحد العلاء الذي قاد الحج مع الشعب في عام 202 ه بالاستيلاء وليس بتعيين من خلفاء. يقول المسعودي إنه كان أول علي يقيم الحج للشعب في الإسلام. {cite:muruj-al-dhahab p.746}
 
-## ما يرويه المسعودي
-يقول المسعودي إنه كان ممن سعى في الأرض بالفساد، وإنه قتل أصحاب إبراهيم بن عبيد الله الحجبي ويزيد بن محمد بن حنظلة المخزومي وغيرهم من أهل العبادة في المسجد الحرام. هذا وصف المسعودي، وليس حكم المتحف. {cite:muruj-al-dhahab p.746}
+## ما يروي المسعودي
+يقول المسعودي إنه كان من الذين نشروا الفساد في الأرض، وأنه قتل أصحابه إبراهيم بن عبيد الله الحجبي، يزيد بن محمد بن حنزلة المخزومي، وغيرهم من أهل العبادة في المسجد الكريم. هذا هو وصف المسعودي، وليس حكم المتحف. {cite:muruj-al-dhahab p.746}
 
-وجهة نظر أخرى في الحادثة لم تُسجل بعد. يحتاج إلى مصدر إضافي.
+لم يتم تسجيل عرض آخر للحدث بعد. يحتاج إلى مصدر إضافي.

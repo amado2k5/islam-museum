@@ -1,11 +1,12 @@
 ---
 id: person/ayn-al-shams-bint-ahmad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/ayn-al-shams-bint-ahmad.md}
 ---
 ## نظرة عامة
-عين الشمس بنت أحمد بن أبي الفرج، الفقيهة الأصبهانية، ذكرها ابن العماد في وفيات سنة 610 هـ، أي نحو 1213 م بتحويل مشتق، وقال إنها توفيت في ربيع الآخر {cite:shadharat-dhahab vol. 7 p. 79}.
+ذكر ابن العماد فقيه الإصفهاني عين الشمس بنت أحمد بن أبي الفراج، في عام 610 ه، حوالي عام 1213 ميلادي، مع تحول وراثي، وقال إنه توفي في ربيع الثاني {cite:shadharat-dhahab vol. 7 p. 79}.
 
-## سيرتها
-قال ابن العماد إنها سمعت حضورا في سنة أربع وعشرين، ولم يذكر النص المطبوع القرن، من إسماعيل بن الإخشيذ، وسمعت من أبي ذر، وزاد المحقق بين معقوفين الصالحاني، وكانت آخر من حدث عنهما {cite:shadharat-dhahab vol. 7 p. 79}.
+## سيرته
+قال ابن العماد إنه سمعها تظهر في السنة الرابعة والعشرين، لكن النص المطبوع لا يذكر القرن من إسماعيل بن الإخشيد، بل سمعه من أبو ظهر. ويضيف الباحثون أن النص بين قوسين من الصالحاني، وكان آخر من روى منهم {cite:shadharat-dhahab vol. 7 p. 79}.

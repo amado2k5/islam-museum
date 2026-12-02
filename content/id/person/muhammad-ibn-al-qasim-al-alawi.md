@@ -2,10 +2,15 @@
 id: person/muhammad-ibn-al-qasim-al-alawi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/muhammad-ibn-al-qasim-al-alawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/muhammad-ibn-al-qasim-al-alawi.md}
 ---
-## Ringkasan
-Muhammad ibn al-Qasim ibn Ali ibn Umar ibn Ali ibn al-Husayn. Cerita menggambarkan dia sebagai orang yang taat dan saleh di Kufa. Al-Mu'tasim menakutinya pada tahun 219 H, sehingga dia melarikan diri ke Khorasan, berpindah antara Marw, Sarakhs, Taliqan, dan Nas, dan banyak orang menyerah kepadanya. Kemudian Abdullah ibn Tahir membawanya kepada al-Mu'tasim, yang memenjarakannya di sebuah taman di tempat rahasia siapa pun yang dilihatnya. {cite:muruj-al-dhahab p.443-444}
 
-Ada pendapat yang bertentangan tentang nasibnya: dikatakan ia diracun, yang lain mengatakan pengikut terkuatnya menggali dan mengusirnya, sehingga beritanya terputus. Al-Mas'udi menyebutkan bahwa banyak Zaydi mengklaim ia tidak mati dan bahwa ia adalah Mahdi bangsa ini. {cite:muruj-al-dhahab p.443-444}
+## Ikhtisar
+Muhammad ibn al-Qasim ibn Ali ibn Umar ibn Ali ibn Ali ibn al-Husayn. Laporan menggambarkannya sebagai pria yang religius dan cerdas di Kufa.
+
+## Melarikan diri dan penahanan
+Al-Mu'tasim menakutinya pada tahun 219 H, sehingga ia melarikan diri ke Khorasan dan berpindah antara Marw, Sarakh, Taliqan, dan Nasa, diikuti oleh banyak orang. Kemudian Abdullah ibn Tahir membawanya ke Al-Mu'tasim, yang memenjarakannya di ruang bawah tanah di taman Samarra. {cite:muruj-al-dhahab p.443-444}
+
+## Nasibnya
+Cerita berbeda mengenai nasibnya: dikatakan ia dibunuh dengan racun, dan konon para pengikutnya membobol brankas dan mengusirnya, setelah itu ia hilang. Al-Mas'udi mengatakan banyak Zaydi mengklaim ia tidak meninggal dan bahwa ia adalah Mahdi komunitas ini. {cite:muruj-al-dhahab p.443-444}

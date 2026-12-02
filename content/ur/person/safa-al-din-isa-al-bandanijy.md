@@ -2,13 +2,14 @@
 id: person/safa-al-din-isa-al-bandanijy
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/safa-al-din-isa-al-bandanijy.md}
 ---
-## خلاصہ
-ابو الہدیٰ صفاء الدین عیسیٰ بن جلال الدین موسیٰ البندنیجی القادری النقشبندی البغدادی بغداد کے صوفی عالم تھے۔ وہ قادری اور نقشبندی دونوں طریقوں سے وابستہ تھے، اور ان کی نسبت بندنیجین کی طرف کی جاتی ہے۔ {cite:mawsuat-a3lam-ulama-adaba}
+## جائزہ
+ابو الہدا صفہ الدین عیسیٰ ابن جلال الدین موسیٰ البندنجی القادری النقشبندی البغدادی۔ بغداد کے صوفی عالم، قادری اور نقشبندی دونوں سلسلوں سے، اور ان کا نام بندنیجن کے نام پر رکھا گیا {cite:mawsuat-a3lam-ulama-adaba}.
 
 ## تاریخیں
-«موسوعۂ اعلام العلماء والادباء» کے مطابق ان کی پیدائش 1203ھ ⁦(1788ء)⁩ اور وفات 1283ھ ⁦(1866ء)⁩ میں ہوئی۔ یہ کتاب انہیں روایت کے طور پر ولی شمار کرتی ہے۔ {cite:mawsuat-a3lam-ulama-adaba}
+انسائیکلوپیڈیا میں ان کی پیدائش 1203 ہجری ⁦(1788 عیسوی)⁩ اور وفات 1283 ہجری ⁦(1866 عیسوی)⁩ درج ہے۔ یہ انہیں منتقل شدہ رپورٹ کی بنیاد پر ولی قرار دیتا ہے۔ {cite:mawsuat-a3lam-ulama-adaba}.
 
-## محققین کے نوٹس
-- یہ مواد صرف «موسوعۂ اعلام العلماء والادباء» سے لیا گیا ہے، صفحات کے نمبروں کے بغیر۔ اس کے لیے اضافی مصدر درکار ہے۔
+## محققین کے لیے نوٹس
+- یہ اندراج صرف انسائیکلوپیڈیا آف پیرامیٹر اینڈ لٹریچر پر منحصر ہے، بغیر صفحہ نمبر کے۔ ایک اضافی ماخذ درکار ہے۔

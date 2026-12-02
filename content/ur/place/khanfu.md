@@ -2,10 +2,11 @@
 id: place/khanfu
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/khanfu.md}
 ---
-## خلاصہ
-خانفو چین کی دور ترین سرزمین میں ایک شہر ہے، جو خانکو سے آٹھ دن کی مسافت پر ہے۔ ادریسی بیان کرتے ہیں کہ وہ اس کی تفصیل اپنی کتاب کے دسویں حصے میں بیان کریں گے۔ {cite:nuzhat-al-mushtaq-2002 p.85}
+## جائزہ
+خانفو چین کے سرے پر واقع ایک شہر ہے، خانکو سے آٹھ دن کے فاصلے پر۔ الادریسی کہتے ہیں کہ وہ اسے دسویں حصے میں بیان کریں گے۔ {cite:nuzhat-al-mushtaq-2002 p.85}
 
-## ابن خردادبہ کے نزدیک
-ابن خردادبہ کے مطابق خانفو چین کے جہازوں کی سب سے بڑی بندرگاہ ہے۔ یہاں پھل، ترکاریاں، گندم، جَو، چاول اور گنے کی پیداوار ہے۔ چین کی ہر بندرگاہ پر ایک بڑا دریا ہے جس میں مد و جزر کے ساتھ کشتیاں داخل ہوتی ہیں۔ ان کے بیان کے مطابق چین میں تین سو آباد شہر ہیں، جن میں سے نوے مشہور ہیں۔ {cite:masalik-mamalik-ibn-khurdadhbih p.77}
+## ابن خردبہ کے مطابق
+ابن خردادبیہ ذکر کرتے ہیں کہ خانفو چینی جہازوں کے لیے سب سے بڑا بندرگاہ تھا۔ یہاں پھل، سبزیاں، گندم، جو، چاول اور گنا تھا۔ چین کی ہر بندرگاہ کے کنارے ایک بڑے دریا سے گھرا ہوا ہے جسے جہاز لہروں کے مطابق استعمال کرتے ہیں۔ چین میں تین سو خوشحال شہر ہیں، جن میں سے نوے مشہور ہیں۔ {cite:masalik-mamalik-ibn-khurdadhbih p.77}

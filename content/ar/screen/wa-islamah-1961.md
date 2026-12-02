@@ -1,12 +1,12 @@
 ---
 id: screen/wa-islamah-1961
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/screen/wa-islamah-1961.md}
 ---
-
-## موجز
-«واإسلاماه» فيلم درامي تاريخي صدر سنة 1961 من إنتاج مصر، من إخراج [[person/enrico-bomba|إنريكو بومبا]] و[[person/andrew-marton|أندرو مارتون]]. ومن أبرز ممثليه [[person/ahmad-mazhar|أحمد مظهر]]، و[[person/lobna-abdelaziz|لبنى عبد العزيز]]، و[[person/rushdy-abaza|رشدي أباظة]]، و[[person/mahmoud-el-meliguy|محمود المليجي]]، و[[person/farid-shawqi|فريد شوقي]]. فيلم مصري لصلاح أبو سيف بطولة لبنى عبد العزيز عن مقاومة مصر المماليك للغزو المغولي بعد سقوط بغداد؛ من كلاسيكيات السينما التاريخية العربية. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"والإسلامة" هو فيلم درامي تاريخي صدر عام 1961، أنتج في مصر، وأخرجه [[person/enrico-bomba|إنريكو بومبا]] و [[person/andrew-marton|أندرو مارتون]]. من أبرز المؤدين فيها [[person/ahmad-mazhar|أحمد مظهر]], [[person/lobna-abdelaziz|لبنا عبد العزيز]], [[person/rushdy-abaza|رشدي أبازة]], [[person/mahmoud-el-meliguy|محمود الميليغي]] و [[person/farid-shawqi|فريد شوقي]]. فيلم مصري من إخراج صلاح أبو سيف من بطولة لبنا عبد العزيز عن مقاومة مصر للغزو المغولي بعد سقوط بغداد؛ وهو أحد كلاسيكيات السينما العربية التاريخية. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-يتناول العمل [[polity/mongol-empire|دولة التتر ⁦(الإمبراطورية المغولية)⁩]]، و[[place/cairo|القاهرة]]، و[[period/mongol-post-mongol|العصر المغولي وما بعده]].
+يتناول هذا العمل [[polity/mongol-empire|الدولة التتارية ⁦(الإمبراطورية المغولية)⁩]], [[place/cairo|القاهرة]]، و [[period/mongol-post-mongol|عصر المغول وما بعده]].

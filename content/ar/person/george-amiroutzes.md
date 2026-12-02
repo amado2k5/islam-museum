@@ -1,11 +1,12 @@
 ---
 id: person/george-amiroutzes
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/person/george-amiroutzes.md}
 ---
 ## موجز
-جورج أميروتزوس، «العالم الرومي» في نص الصلابي، عالم بالجغرافيا عمل عند [[person/mehmed-ii|محمد الفاتح]] {cite:dawlat-uthmaniyya-salabi p. 141-142}.
+في نص السلبي، جورج أميروتسوس، 'العالم الروماني'، [[person/mehmed-ii|محمد فاتح]]'في {cite:dawlat-uthmaniyya-salabi p. 141-142} كان جغرافيا عمل تحت إشراف المجلس.
 
 ## ترجمة بطليموس
-ينقل الصلابي أن الفاتح وجد كتاب بطليموس في الجغرافيا وخريطته فشغف بمطالعتها ودراستها معه، ثم طلب إليه وإلى ابنه — الذي كان يجيد الرومية والعربية — ترجمة الكتاب إلى العربية وإعادة رسم الخريطة مع تحقيق أسماء البلدان وكتابتها بالعربية والرومية، وكافأهما على ذلك بعطايا واسعة {cite:dawlat-uthmaniyya-salabi p. 141-142}.
+ذكر السلبي أن الفاتح وجد كتاب جغرافيا بطليموس وخريطته، وكان متحمسا لقراءته ودراسته معه. ثم طلب منه ومن ابنه — الذي كان يتحدث الرومانية والعربية — أن يترجما الكتاب إلى العربية، ويعيدان رسم الخريطة، ويتحقق من أسماء البلدان، ويكتبانها بالعربية والرومانية، ويكافآهم بهدايا سخية {cite:dawlat-uthmaniyya-salabi p. 141-142}.

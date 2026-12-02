@@ -2,11 +2,12 @@
 id: person/hamdan-qarmat
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/hamdan-qarmat.md}
 ---
 
-## خلاصہ
-حمدان بن اشعث، جنہیں ان کی پنڈلی اور ساق میں نقص کی وجہ سے قرمط کا لقب دیا گیا۔ ابن ندیم انہیں «الفہرست» میں اس دعوت کے ذکر میں لاتے ہیں جسے انہوں نے سواد کوفہ میں قبول کیا {cite:fihrist-ibn-al-nadim p.265}۔
+## جائزہ
+حمدان ابن الاشعث، جنہیں ان کے چھوٹے قد اور ٹانگ کی وجہ سے القرمت کہا جاتا ہے۔ ابن الندیم نے ان کا ذکر "الفہرست" میں اس دعوت کے بیان میں کیا ہے جو انہوں نے کوفہ کے دیہی علاقے میں قبول کی تھی۔ {cite:fihrist-ibn-al-nadim p.265}.
 
-## ان کا واقعہ
-ابن ندیم روایت کرتے ہیں کہ انہوں نے عبداللہ بن میمون کی دعوت قبول کی، جو قس بہرام گاؤں میں کسان اور بیلوں والے تھے، اور قرمط کے سربراہ اور ایک ہوشیار شخص تھے۔ وہ کلواذی میں رہے، اور عبداللہ بن میمون نے ان کے مقابلے میں اپنی اولاد میں سے ایک شخص کو طالقان سے ان سے خط و کتابت کے لیے مقرر کیا، اور یہ 261 ہجری کا واقعہ ہے {cite:fihrist-ibn-al-nadim p.265}۔
+## ان کی کہانی
+ابن الندیم روایت کرتے ہیں کہ انہوں نے عبداللہ ابن میمون کی دعوت پر عمل کیا، جو قصاس بہرام گاؤں میں کسان اور مویشی پالنے والے تھے، قرمتیوں کے سردار اور چالاک انسان تھے۔ وہ کلوادہ میں آباد ہوئے، اور عبداللہ ابن میمون نے اپنے بیٹوں میں سے ایک شخص مقرر کیا جو 261 ہجری میں معاہدے کے تحت ان سے خط و کتابت کرتا تھا۔ {cite:fihrist-ibn-al-nadim p.265}.

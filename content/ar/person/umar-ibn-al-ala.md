@@ -1,13 +1,14 @@
 ---
 id: person/umar-ibn-al-ala
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/umar-ibn-al-ala.md}
 ---
-## موجز
-عمر بن العلاء جزار من أهل الري، قاتل سنباذ حين خرج بها، وولي طبرستان في خلافة المهدي. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+عمر بن العلاء، جزار الري، الذي حارب السنبض عندما انتهى هناك، وعين رئيسا لطبارستان في خلافة المهدي {cite:futuh-buldan-maarif-1407}.
 
-## سيرته
-جمع جمعاً وقاتل سنباذ فأبلى. فأوفده جهور بن مرار المجلي على [[person/al-mansur|المنصور]]، فقربه وجعل له مرتبة. ثم ولي طبرستان فاستشهد بها في خلافة [[person/al-mahdi|المهدي]]. {cite:futuh-buldan-maarif-1407}
+## سلوكه
+جمع جيشا وقاتل ضد السنبد، حيث خرج منتصرا. أرسله جوار بن مرر الإجلي قبل [[person/al-mansur|المنصور]]، الذي رحب به ومنحه رتبة. لاحقا، عين حاكما لطبرستان، حيث توفي شهيدا خلال خلافة [[person/al-mahdi|المهدي]] {cite:futuh-buldan-maarif-1407}.
 
-يحتاج إلى مصدر إضافي: لا تذكر البيانات سنة استشهاده.
+يتطلب المدخل مصدرا إضافيا: البيانات لا تسجل سنة وفاته.

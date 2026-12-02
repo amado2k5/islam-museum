@@ -2,12 +2,12 @@
 id: person/istifan-al-rahib
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/istifan-al-rahib.md}
 ---
-
 ## خلاصہ
-اصطفن الراہب موصل میں ایک راہب کے زمانے میں تھے جنہیں میخائیل کہا جاتا تھا، اور ان کے بارے میں روایت ہے کہ انہوں نے کیمیا کا کام کیا۔ ابن النديم کے ہاں ان کی کتابیں موصل میں ان کی وفات کے بعد ظاہر ہوئیں۔ {cite:fihrist-ibn-al-nadim p.505-506}
+راہب ستافان موصل میں ایک راہب مائیکل کے دور میں تھا، جس کے بارے میں کہا جاتا ہے کہ وہ کیمیاگر کے طور پر کام کرتا تھا۔ ابن الندیم کی وفات کے بعد اس کی کتابیں موصل میں شائع ہوئیں۔ {cite:fihrist-ibn-al-nadim p.505-506}
 
-ابن النديم نے ان کتابوں میں سے «الرشد»، «الباب الأعظم»، وہ کتاب جس میں کیمیا کے کام سے پہلے استعمال ہونے والی دعائیں اور قربانیاں مذکور ہیں، «الاختيار النجومي للصناعة»، «التعليقات» اور «الأوقات والأزمنة» دیکھیں۔ {cite:fihrist-ibn-al-nadim p.505-506}
+ابن الندیم نے ان کتابوں میں کتاب رہنمائی ⁦(کتاب الرشد)⁩، کتاب دروازے کی کتاب، کتاب التجسس اور قربانیاں جو کیمیا کی تیاری سے پہلے استعمال ہوئیں، کتاب ستاروں کی پسند برائے صنعت، کتاب تشریحات، اور کتاب زمانہ و اوقات شامل ہیں۔ {cite:fihrist-ibn-al-nadim p.505-506}
 
-ان کا زمانہ بالتحدید اضافی ماخذ کا محتاج ہے۔
+اس کے عین وقت کے لیے ایک اضافی ماخذ درکار ہے۔

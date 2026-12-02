@@ -1,14 +1,15 @@
 ---
 id: person/bahmanyar
 lang: ar
-source_lang: ar
-translators: []
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/person/bahmanyar.md}
 ---
 ## نظرة عامة
-بهمنيار بن المرزبان الأذربيجاني، أبو الحسن، حكيم من تلاميذ [[person/ibn-sina|ابن سينا]]؛ ويذكر الزركلي وفاته سنة 458 هـ الموافقة 1066 م ولا يذكر سنة ولادته {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 77}.
+بهمنيار بن المرزبون الأذربيجاني، أبو الحسن، كان فيلسوفا وأحد تلاميذ [[person/ibn-sina|ابن سنة]]. يشير الزركلي إلى أنه توفي في سنة 458 هجري ⁦(1066 م)⁩ ولم يذكر سنة ميلاده {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 77}.
 
-## سيرته
-كان مجوسيا ثم أسلم {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 77}.
+## الحياة
+كان زرادشتيا واعتنق الإسلام {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 77}.
 
-## مؤلفاته
-ذكر الزركلي من تآليفه «ما بعد الطبيعة» مطبوعا، و«مراتب الموجودات» مطبوعا، و«التحصيل» مخطوطا في الفلسفة والمنطق {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 77}. وأشار إلى نسخة خزائنية من «التحصيل» في دمشق في 340 ورقة، وجزء منه في الفاتيكان برقم 1414 عربي {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 77}.
+## الأعمال
+يذكر الزركلي ما بعاد الطبعة ⁦(مطبوع)⁩، ومراتيب الموجدة ⁦(مطبوع)⁩، والتحصیل ⁦(مخطوطة)⁩ في الفلسفة والمنطق {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 77}. يشير إلى نسخة من التحصیل تحتوي على 340 ورقة في مكتبة دمشق وجزء منها في الفاتيكان ⁦(بالعربية، 1414)⁩ {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 77}.

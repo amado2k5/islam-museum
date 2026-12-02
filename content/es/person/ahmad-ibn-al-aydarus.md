@@ -2,11 +2,11 @@
 id: person/ahmad-ibn-al-aydarus
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ahmad-ibn-al-aydarus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/ahmad-ibn-al-aydarus.md}
 ---
 ## Visión general
-El qutb, conocedor de Dios, Ahmad b. al-Shaykh Husayn b. al-Shaykh 'Abdallah al-'Aydarus; al-Nur dice que estuvo entre los maestros de los shaykhs del Camino, revelados por las luces de la Realidad: perfección de carácter y creación, amplitud de gnosis, intención sana y trato veraz; muchas virtudes, estados famosos. {cite:shadharat-dhahab p. 352}
+Ahmad b. al-Shaykh Husayn b. al-Shaykh 'Abdallah al-'Aydarus es descrito como un qutb y conocedor de Dios; al-Nur lo sitúa entre los maestros de los jeques del Camino, revelados por las luces del Real, dotado de perfección moral y física, amplia gnosis, intención recta y sinceridad en sus relaciones, con muchas virtudes y estados célmicos. {cite:shadharat-dhahab p. 352}
 
 ## Su muerte
-Murió el 7 de Jumada I en Tarim, y mi padre lo lloró con una gran oda que comenzaba así: "El destino lo consumió y siguió adelante; tras las aguas claras llega la turbia". {cite:shadharat-dhahab p. 352}
+Murió el 7 de Jumada I en Tarim; el narrador dice que su padre lo lloró en una gran oda que comienza con: «El destino lo consumió y continuó su camino; tras el agua clara viene el agua turbia. » {cite:shadharat-dhahab p. 352}

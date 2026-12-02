@@ -1,12 +1,13 @@
 ---
 id: person/sabri-pasha
 lang: ur
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sabri-pasha.md}
 ---
 
 ## کیریئر
-صبری پاشا ایک عثمانی بحری افسر اور مصنف تھے۔ بحری کالج کے فارغ التحصیل تھے، مختلف عہدوں پر رہے، اور کچھ عرصہ حجاز اور یمن دونوں میں خدمات انجام دیں۔ وہ استنبول میں 1308ھ ⁦(1890ء)⁩ میں فوت ہوئے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 845}
+صبری پاشا ایک عثمانی بحری افسر اور مصنف تھے۔ انہوں نے نیول کالج سے گریجویشن کیا، مختلف عہدے سنبھالے، اور کچھ عرصہ حجاز اور یمن میں خدمات انجام دیں۔ وہ 1308 ہجری (1890) میں استنبول میں وفات پا گئے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 845}
 
-## جزیرۂ عرب پر تصانیف
-انہوں نے جزیرۂ عرب پر تاریخی اور تفصیلی کتابیں لکھیں، جن میں مکہ اور مدینہ کا بیان "مرآۃ الحرمین" ⁦(تین جلدیں، استنبول 1301-1306ھ)⁩، اور وہابیوں کی تاریخ "تاریخِ وہابیان" ⁦(استنبول 1296ھ)⁩ شامل ہیں۔ انہوں نے نبی کی سیرت "محمود السیر" ⁦(ادرنہ 1287ھ)⁩ بھی لکھی۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 845}
+## عربی جزیرہ نما کے بارے میں کام
+انہوں نے جزیرہ نما عرب کے بارے میں کئی تاریخی اور وضاحتی تصانیف تحریریں لکھیں۔ ان میں 'مکہ اور مدینہ کی داستان'، 'دو الحرمین کی زیارت' ⁦(3 جلدیں، استنبول 1301-1306 ہجری)⁩، اور 'وہابیوں کی تاریخ، وہابیت کی تاریخ' ⁦(استنبول 1296 ہجری)⁩ شامل ہیں۔ انہوں نے نبی محمود السیر کی سوانح حیات بھی لکھی ⁦(ادیرنہ 1287 ہجری)⁩۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 845}

@@ -2,12 +2,13 @@
 id: person/umar-ibn-al-ala
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/umar-ibn-al-ala.md}
 ---
-## خلاصہ
-عمر بن العلاء ری کے رہنے والے ایک قصاب تھے، جنہوں نے سنباذ کے نکلنے پر اس کے خلاف جنگ کی، اور مہدی کی خلافت میں طبرستان کے حاکم بنے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+عمر ابن العلاء، جو رے کا قصاب، جس نے سندباد سے لڑائی کی جب وہ وہاں ختم ہوا، اور خلافت مہدی کے دوران طبارستان کا سربراہ مقرر ہوا۔ {cite:futuh-buldan-maarif-1407}.
 
-## سیرت
-انہوں نے لشکر جمع کیا، سنباذ سے جنگ کی اور نمایاں کارنامہ دکھایا۔ جہور بن مرار مجلی نے انہیں [[person/al-mansur|منصور]] کے پاس بھیجا، منصور نے انہیں قریب کیا اور ایک مقام عطا کیا۔ پھر وہ طبرستان کے حاکم بنے اور [[person/al-mahdi|مہدی]] کی خلافت میں وہیں شہید ہوئے۔ {cite:futuh-buldan-maarif-1407}
+## اس کا رویہ
+اس نے فوج جمع کی اور السنباد کے خلاف لڑائی کی، جہاں وہ فاتح نکلا۔ اسے پہلے جاور بن مرار العجلی نے بھیجا تھا [[person/al-mansur|ال، منصور]]، جنہیں انہوں نے خوش آمدید کہا اور ان کا عہدہ دیا گیا۔ بعد میں، انہیں تبرستان کا گورنر مقرر کیا گیا، جہاں وہ اپنی خلافت کے دوران شہید کے طور پر وفات پا گئے [[person/al-mahdi|مہدی]] {cite:futuh-buldan-maarif-1407}.
 
-مزید ماخذ درکار ہے: ڈیٹا میں ان کی شہادت کا سال درج نہیں۔
+پورٹل کے لیے ایک اضافی ذریعہ درکار ہے: ڈیٹا موت کے سال کو ریکارڈ نہیں کرتا۔

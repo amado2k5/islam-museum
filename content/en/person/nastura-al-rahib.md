@@ -1,14 +1,15 @@
 ---
 id: person/nastura-al-rahib
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/nastura-al-rahib.md}
 ---
 
 ## Overview
-Nastura the monk saw the Prophet on Khadija's trading journey to Syria with her servant Maysara, according to al-Mas'udi {cite:muruj-al-dhahab p.569-570}.
+Nastura, the monk, saw the Prophet during Khadija's trade journey to Syria with his servant Maysara, according to al-Mas'udi {cite:muruj-al-dhahab p.569-570}.
 
 ## The report
-The monk was in his hermitage when he saw a cloud shading the Prophet. He said: "This is a prophet, and this is the last of the prophets." This happened between the Prophet's presence in the fourth war of al-Fijar and the building of the Ka'ba, as al-Mas'udi mentions {cite:muruj-al-dhahab p.569-570}.
+The monk was in his hermitage when he saw a cloud shading the Prophet. He said: "He is a prophet, and here is the last of the prophets." This happened between the presence of the Prophet during the fourth war of al-Fijar and the construction of the Ka'ba, as al-Mas'udi mentions {cite:muruj-al-dhahab p.569-570}.
 
-An additional source is needed for a second transmission of the report.
+An additional source is required for a second transmission of the report.

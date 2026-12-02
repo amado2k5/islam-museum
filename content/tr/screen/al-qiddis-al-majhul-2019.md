@@ -2,12 +2,11 @@
 id: screen/al-qiddis-al-majhul-2019
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/screen/al-qiddis-al-majhul-2019.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/screen/al-qiddis-al-majhul-2019.md}
 ---
-
-## Özet
-"Bilinmeyen Aziz", [[person/alaa-eddine-aljem|Alaa Eddine Aljem'in yönettiği, Fas-Fransa ortak yapımı 2019 yapımı bir komedi filmidir]]. Oyuncu kadrosunda [[person/younes-bouab|Younes Bouab]], [[person/anas-el-baz|Anas El Baz]] ve [[person/salah-bensalah|Saleh Ben Saleh yer almaktadır]]. Alaa Eddine Aljem'in bu Fas komedisi, çaldığı malları sahte bir mezara gömen ve bu yeri popüler bir türbeye dönüştüren bir hırsızın hikayesini anlatır; saygı ve halk dindarlığı üzerine mizahi bir ağıttır. {cite:wikidata} {cite:imdb}
+## Genel Bakış
+"Bilinmeyen Aziz", 2019 yılında vizyona giren, Fas ve Fransa'da üretilen ve yönetimini yapan bir komedi filmidir [[person/alaa-eddine-aljem|Aladdin Al-Jim]]. En önde gelen oyuncular arasında [[person/younes-bouab|Younes Bawab]], [[person/anas-el-baz|Anas Al-Baz]] و [[person/salah-bensalah|Salah bin Salah]]. Alaa Eddine Jem'in yönettiği Fas komedisi, ganimetlerini kurgusal bir mezara gömen bir hırsızı konu alır ve burası popüler bir sığınak haline gelir; kutsama ve halk dindarlığı üzerine neşeli bir ağıt. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
-Eser, sergi salonu kataloğunda verileri ve harici bağlantılarıyla birlikte kayıtlıdır.
+Çalışma, verileri ve dış bağlantılarıyla birlikte projeksiyon odası dizininde listelenmiştir.

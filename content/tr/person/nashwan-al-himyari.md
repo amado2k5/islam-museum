@@ -2,16 +2,17 @@
 id: person/nashwan-al-himyari
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/nashwan-al-himyari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/nashwan-al-himyari.md}
 ---
-## Özet
-Ebu Said Nashwan bin Saeed Al-Himyari, Dhi Maraid'den Yemenli bir alim, Yemen krallarından biri ve kendi döneminde dilbilimci {cite:mawsuat-a3lam-ulama-adaba p.294} idi.
+
+## Genel Bakış
+Abu Saeed Nashwan bin Saeed Al-Himyari, Dhu Muraid'den Yemenli bir alim, Yemen krallarından biri ve döneminin dilbilimcilerinden biriydi. {cite:mawsuat-a3lam-ulama-adaba p.294}
 
 ## Bildiklerimiz
-Ansiklopedi, onun 573 Hicri yılında (yaklaşık 1178 AD) ölümünden bahseder ve bu anlatı yalnızca kaynağa (kaynak kaynak) dayanmaktadır. {cite:mawsuat-a3lam-ulama-adaba p.294}
+Ansiklopedi, onun 573 Hicri (yaklaşık 1178 M.S.) yılında öldüğünü belirtir. Bu rapor yalnızca o kaynağa dayanmaktadır. {cite:mawsuat-a3lam-ulama-adaba p.294}
 
-Ek bir kaynak gerekir: yazıları, öğretmenleri ve doğum tarihi.
+Eserleri, profesörleri ve doğum tarihi hakkında bilgi edinmek için ek bir kaynak gereklidir.
 
 ## OpenITI blogunda çalışır
-Bu yazarın OpenITI blogu, 0573NashwanHimyari ID altında 3 eseri kaydeder; bunlar arasında: The Houris, The Sun of Sciences ve The Medicine of Arab Speech from the Words. {cite:openiti-corpus 0573NashwanHimyari}
+OpenITI koleksiyonu, yazar ID 0573NashwanHimyari altında 3 eser içermektedir, bunlar arasında: Hur Cin; Shams Kollum. {cite:openiti-corpus 0573NashwanHimyari}

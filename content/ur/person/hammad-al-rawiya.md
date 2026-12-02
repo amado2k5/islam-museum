@@ -2,13 +2,14 @@
 id: person/hammad-al-rawiya
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/hammad-al-rawiya.md}
 ---
 
-## خلاصہ
-حماد الراویہ، شعر کے راوی۔ مسعودی ان کی روایت بیان کرتے ہیں کہ انہوں نے لیلیٰ اخیلیہ اور توبہ بن حمیر کا واقعہ سنایا {cite:muruj-al-dhahab p.131-132}۔
+## جائزہ
+حماد الراویہ، شاعری کا منتقل۔ المسعودی اپنی روایت لیلیٰ الاخلیہ اور طبہ بن ہمیر کی توبہ سے بیان کرتے ہیں۔ {cite:muruj-al-dhahab p.131-132}.
 
-## واقعہ
-روایت ہے کہ لیلیٰ کے شوہر نے ان پر قسم دی کہ وہ توبہ کی قبر میں اتریں، تو وہ روتی ہوئی اتریں اور انہوں نے اسے سلام کیا۔ پھر قبر سے سفید کبوتر جیسا ایک پرندہ نکلا، تو انہوں نے اپنا سینہ پیٹا اور مردہ ہو کر گر گئیں، اور انہیں اس کی قبر کے پہلو میں دفن کیا گیا {cite:muruj-al-dhahab p.131-132}۔
+## اکاؤنٹ
+کہا جاتا ہے کہ لیلا کے شوہر نے اس سے قسم لی کہ وہ توبہ کی قبر پر جائے گی۔ وہ روتی ہوئی نیچے آئی اور اس کا استقبال کیا۔ پھر قبر کھولی گئی اور ایک پرندہ سفید کبوتر کی طرح نظر آیا؛ وہ اس کے سینے پر مارا، مر گیا، اور اپنی قبر کے پاس دفن کر دیا گیا۔ {cite:muruj-al-dhahab p.131-132}.
 
-یہ خبر ان کی روایت کے طور پر نقل ہوئی ہے، اور مسعودی اسے قطعی واقعہ کے طور پر پیش نہیں کرتے۔
+یہ ناول اپنے بھیجنے والے کی اتھارٹی کی بنیاد پر پیش کیا گیا ہے، اور المسعودی اسے ایک مخصوص رپورٹ کے طور پر پیش نہیں کرتے۔

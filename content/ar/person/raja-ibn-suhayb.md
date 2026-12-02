@@ -1,13 +1,13 @@
 ---
 id: person/raja-ibn-suhayb
 lang: ar
-source_lang: ar
-translators: []
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b92, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/392" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/raja-ibn-suhayb.md}
 ---
 ## موجز
-أبو غسان رجاء بن صهيب الجروانى، أحد المعرضين عن الدنية الراحلين عنها. يترجم له [[person/abu-nuaym-al-asbahani-ahmad|أبو نعيم]] في الجزء العاشر من «[[work/hilyat-al-awliya|حلية الأولياء]]» ⁦(الترجمة المطبوعة 670)⁩ في الصفحة 392، وتسلسله 671. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}
+أبو غسان رجاء بن سهيب الجرواني، أحد الذين ابتعدوا عن العالم الدنيه وتركوه. [[person/abu-nuaym-al-asbahani-ahmad|أبو نعم]] يعطيه إشعارا في المجلد العاشر من [[work/hilyat-al-awliya|هليات العولية]]، الرقم المطبوع 670، التسلسل 671، في الصفحة 392. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}
 
-## الدنيا طريق الأكياس
-كان يقول: نعم الدار الدنيا طريقًا إلى الجنة، ومن اتخذ الدنيا طريقًا لم يمرج على ما فيها، فالدنيا طريق الأكياس، غنموا فيها النفوس ورحلوا بها عنها. وفي الاسم: عُرف في المسح الضوئي بصورة «حسيب» في المتن، وبصورة «صهيب» في العنوان، فأُثبت الثاني. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}
+## العالم كطريق
+كان يقول: كم هو بيت جميل للعالم كطريق إلى الجنة؛ من يأخذ العالم كطريق لا يتوقف عند ما فيه. العالم هو طريق الحكماء الذين استولوا فيه وابتعدوا عنه. العنوان يذكر اسم والده كصحيب؛ ويظهر في نص الإشعار اسم حسيب في الصورة، وتستخدم قراءة العنوان هنا. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}

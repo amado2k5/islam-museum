@@ -1,14 +1,15 @@
 ---
 id: person/burhan-al-din-al-qirati
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/burhan-al-din-al-qirati.md}
 ---
 ## Overview
-Ibrahim ibn Abdallah ibn Muhammad ibn Askar al-Ta'i, known as Burhan al-Din al-Qirati, was a poet and one of the notables of Cairo. Al-Zirikli gives his birth as 726 AH, 1326 CE, and his death as 781 AH, 1379 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.
+Ibrahim ibn Abdallah ibn Muhammad ibn Askar al-Ta'i, known as Burhan al-Din al-Qirati, was a poet and one of the notable figures of Cairo. Al-Zirikli indicates his birth in 726 AD, 1326 AD, and his death in 781 AD, 1379 AD. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.
 
 ## Life
-He occupied himself with law and letters, and lived beside the sanctuary at Mecca, where he died {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.
+He devoted himself to law and literature, and lived near the sanctuary of Mecca, where he died {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.
 
 ## Works
-Al-Zirikli names a diwan of verse he called Matla' al-Nayyirayn, and a literary collection named al-Washah al-Mufassal; both are printed {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.
+Al-Zirikli names a diwan of verses which he calls Matla' al-Nayyirayn, as well as a literary collection called al-Washah al-Mufasal; both are printed {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.

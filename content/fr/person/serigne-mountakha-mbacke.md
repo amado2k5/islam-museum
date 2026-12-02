@@ -2,15 +2,15 @@
 id: person/serigne-mountakha-mbacke
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/serigne-mountakha-mbacke.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/serigne-mountakha-mbacke.md}
 ---
-# Serigne Mountakha Mbacké
+# Cyrine Montaja Mbaki
 
-Serigne Mountakha Bassirou Mbacké est un érudit sénégalais vivant, fils de Serigne Mouhamadou Bassirou Mbacké et petit-fils du cheikh Ahmadou Bamba, fondateur des Mourides, huitième et actuel calife général des Mourides. Son année de naissance est contestée : le début de l'article français et Wikidata indiquent le 11 juillet 1932, le corps de l'article français indique 1933, né à Darou Kayel près de Mboul, et l'article anglais indique 1930. {cite:wikipedia-mountakha-mbacke-fr} {cite:wikidata-mountakha-mbacke} {cite:wikipedia-mountakha-mbacke-en}
+Cyrine Montaja Basiro Mbaki est une érudit sénégalaise contemporaine, fils de Sirine Mohamedou Bsiro Mbaki et petit-fils du cheikh Ahmadou Bemba, fondateur de Muridiya, ainsi que huitième et actuel successeur de Muridiya. Quant à son année de naissance, il y a débat : l'article français et la liste Wikidata du 11 juillet 1932, tandis que l'article français lui-même a été rédigé en 1933 à Daro Kael près de M'Bol, et l'article en anglais a été publié en 1930. {cite:wikipedia-mountakha-mbacke-fr} {cite:wikidata-mountakha-mbacke} {cite:wikipedia-mountakha-mbacke-en}
 
-## Califat
+## Son calife
 
-Mountakha est devenu calife général des Mourides en janvier 2018, à la mort du septième calife, Serigne Sidy Mokhtar Mbacké, et reste en fonction. En janvier 2022, il a déclaré son encouragement à toute action légale contre l'homosexualité au Sénégal. En août 2023, il a reçu une délégation de la coalition d'opposition et a appelé Ousmane Sonko, alors en grève de la faim en signe de protestation contre ses convictions, à mettre fin à la grève ; Sonko l'a suspendue en septembre à la demande du calife. À l'approche de l'élection présidentielle de 2024, il a interdit à tout candidat de faire campagne à Touba et a annoncé qu'il n'en recevrait aucun. {cite:wikipedia-mountakha-mbacke-fr} {cite:wikipedia-mountakha-mbacke-en}
+Montaja est devenu calife général de la méridia en janvier 2018 après le décès du septième calife, Cyrine Sidi Mokhtar Mbaki, qui l'a remplacé comme dirigeante de l'ordre et est toujours en fonction. En janvier 2022, il a fait pression pour toutes les mesures légales contre l'homosexualité au Sénégal. En août 2023, il a reçu des délégués de la coalition d'opposition et a appelé Ousmane Sonko, en grève pour protester contre son verdict, à mettre fin à la grève qu'il avait annulée en septembre en réponse à son appel. Avant l'élection présidentielle de 2024, il a interdit à tout candidat de faire campagne à Touba et a annoncé qu'il n'accepterait aucun candidat. {cite:wikipedia-mountakha-mbacke-fr} {cite:wikipedia-mountakha-mbacke-en}
 
-Les deux articles le décrivent par fonction et descendance : l'article anglais le nomme huitième et actuel calife ainsi que petit-fils aîné du fondateur, l'article français le nomme khalifa-général, fils de Bassirou Mbacké et petit-fils d'Ahmadou Bamba, et Wikidata ne lui accorde aucune valeur religieuse ; aucune source n'indique sa propre initiation ou affiliation. {cite:wikipedia-mountakha-mbacke-en} {cite:wikipedia-mountakha-mbacke-fr} {cite:wikidata-mountakha-mbacke}
+Ces deux sources le décrivent en fonction de sa position et de sa lignée : l'article anglais le qualifie de huitième et actuel calife de Muridiyya et de petit-fils aîné de son fondateur, l'article français le qualifie de calife général, fils de Basiru Mbaki et petit-fils d'Ahmadu Bemba. Wikidata n'a aucune signification religieuse pour lui ; aucune source ne mentionne sa loyauté ou son affiliation personnelle à l'ordre. {cite:wikipedia-mountakha-mbacke-en} {cite:wikipedia-mountakha-mbacke-fr} {cite:wikidata-mountakha-mbacke}

@@ -1,14 +1,14 @@
 ---
 id: person/al-aawar-ibn-qutba
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-aawar-ibn-qutba.md}
 ---
-
-## موجز
-الأعور بن قطبة مذكور عند المسعودي في «مروج الذهب» في سياق يوم أغواث من معارك القادسية. بارز في ذلك اليوم شهريار سجستان، فقتل كل منهما صاحبه. {cite:muruj-al-dhahab p.610-613}
+## نظرة عامة
+ذكر العوار بن قطبه في "مروج الذهب" في سياق يوم أغوث في معارك القادسية. في ذلك اليوم خاض شهريار السيستان معركة واحدة، وقتل كل منهما الآخر. {cite:muruj-al-dhahab p.610-613}
 
 ## بعد المبارزة
-أُثخن الأعور بالجراح فحُمل من المعركة وأُريح تحت النخلة الوحيدة بين موضع الوقعة وحصن العذيب، وقال فيها بيتاً ينسبه المسعودي إليه. {cite:muruj-al-dhahab p.610-613}
+أصيب العوار بجروح بالغة وحمل من المعركة واستراح تحت شجرة النخيل الوحيدة بين ساحة المعركة وحصن العذيب. قال هناك آية نسبها له المسعدي. {cite:muruj-al-dhahab p.610-613}
 
-يحتاج إلى مصدر إضافي: نسبه وسيرته خارج هذا الخبر غير مسجلين بعد.
+نسبه وحياته خارج هذا التقرير بحاجة إلى مصدر إضافي؛ فهي غير مسجلة بعد.

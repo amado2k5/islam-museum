@@ -2,10 +2,12 @@
 id: person/khazrun-ibn-fulful
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/khazrun-ibn-fulful.md}
 ---
-## خلاصہ
-خزرون بن فلفول المغراوی مغراوہ کے بادشاہوں میں سے تھے۔ جب مغرب میں زناتہ کا معاملہ زور پکڑ گیا اور وہ اندلس کے حکم المستنصر کی اطاعت میں آ گئے، تو انہوں نے سنہ 366 ہجری میں سجلماسہ کی طرف پیش قدمی کی۔ {cite:tarikh-ibn-khaldun-ibar}.
 
-## سجلماسہ
-بنو واسول کے امیر ابو محمد المعتز باللہ ان کے مقابلے کو نکلے، تو خزرون نے انہیں شکست دے کر قتل کر دیا، اور ان کے شہر اور ذخیرے پر قبضہ کر لیا۔ انہوں نے ان کا سر فتح کے خط کے ساتھ قرطبہ بھیجا، اور یوں بنو واسول کی سلطنت سجلماسہ میں ختم ہو گئی۔ {cite:tarikh-ibn-khaldun-ibar}.
+## جائزہ
+خزرون ابن فلفل المغریبی، مغرب کے بادشاہوں میں سے ایک۔ جب مراکش میں زاناتہ کے معاملات شدت اختیار کر گئے اور وہ الاندلس میں خلیفہ الحکم المستنصر کے زیر کمان آ گئے، تو وہ 366 ہجری میں سجلماسہ کی طرف بڑھے۔ {cite:tarikh-ibn-khaldun-ibar}
+
+## سیگیلماسا
+ابو محمد المعتز بللہ، بنو وسط کے شہزادے، اس کا مقابلہ کرنے نکلے، خزرویوں کو شکست دے کر قتل کیا، اور ان کی زمین اور ذخائر پر قبضہ کر لیا۔ انہوں نے فتح کا پیغام لے کر قرطبہ بھیجا، یوں بنو الوصل کی سیجلماسہ میں صورتحال کا خاتمہ کیا۔ {cite:tarikh-ibn-khaldun-ibar}

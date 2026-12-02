@@ -1,12 +1,12 @@
 ---
 id: screen/biraat-al-muslimin-2012
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/screen/biraat-al-muslimin-2012.md}
 ---
-
-## موجز
-«براءة المسلمين» فيلم قصير سجالي صدر سنة 2012 من إنتاج الولايات المتحدة، من إخراج [[person/nakoula-basseley-nakoula|مارك باسيلي يوسف]]. ومن أبرز ممثليه [[person/q57452166|None]]، و[[person/q57452295|None]]. فيلم قصير أمريكي من إنتاج نقولا باسيلي نقولا يهين النبي؛ أشعل تظاهرات وهجمات في عدة دول سنة 2012 وأصبح قضية قانونية وسياسية. {cite:wikidata}
+## نظرة عامة
+"براءة المسلمين" هو فيلم قصير أمريكي مثير للجدل صدر عام 2012، وأخرجه [[person/nakoula-basseley-nakoula|مارك باسيلي يوسف]]. من بين أبرز اللاعبين فيها [[person/q57452166|لا شيء]] و [[person/q57452295|لا شيء]]. فيلم قصير أمريكي من إخراج ناكولا باسلي ناكولا يهين النبي؛ أثار احتجاجات وهجمات في عدة دول عام 2012 وأصبح قضية قانونية وسياسية. {cite:wikidata}
 
 ## السياق والاستقبال
-أثار احتجاجات موثقة. {cite:wikidata} مُنع عرضه في مصر والهند وباكستان وإندونيسيا وماليزيا وروسيا وSG. {cite:wikidata}
+وقد أدى ذلك إلى احتجاجات موثقة. {cite:wikidata} تم حظره في مصر والهند وباكستان وإندونيسيا وماليزيا وروسيا، وSG. {cite:wikidata}

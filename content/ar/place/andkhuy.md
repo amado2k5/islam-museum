@@ -2,10 +2,11 @@
 id: place/andkhuy
 lang: ar
 source_lang: en
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/andkhuy.md}
 ---
 ## نظرة عامة
-أندخوي بلدة يقارب سكانها 25,000 نسمة في شمال غرب أفغانستان، في ولاية مزار شريف، على سهوب تنحدر نحو الشمال نحو 50 كيلومترًا إلى نهر آمو داريا. وتقع على نهر أندخوي الدائم وعلى الطريق البري الذي يصل هراة ومزار شريف وكابل. {cite:encyclopaedia-of-islam-2 vol. 1 p. 530}
+أندخوي هي مدينة يبلغ عدد سكانها حوالي 25,000 نسمة في شمال غرب أفغانستان، في محافظة مزار الشريف، على السهوب التي تنحدر شمالا لمسافة حوالي 50 كيلومترا حتى نهر أوكسوس. تقع على نهر أندخوي الدائم وعلى الطريق السريع الذي يربط بين هرات ومزار شريف وكابول. {cite:encyclopaedia-of-islam-2 vol. 1 p. 530}
 
-## التجارة والضريح
-شهرتها الحديثة مركز رئيس لتجارة جلود الكركول ⁦(جلود الحملان)⁩. وأهم بنائها المعماري، وهو قديم، ضريح مقبب للولي المسلم بابا ولي صاحب، واسمه الحقيقي ربما بابا شكر الله. {cite:encyclopaedia-of-islam-2 vol. 1 p. 530}
+## التجارة والمزار
+وشهرتها الحديثة كمركز رائد لتجارة الكاراكول ⁦(جلد الحملان)⁩. وأحد مبناها المعماري المهم وعمره الكبير هو ضريح القبة لبابا ولي صاحب، وهو قديس مسلم محلي قد يكون اسمه الصحيح بابا شكر الله. {cite:encyclopaedia-of-islam-2 vol. 1 p. 530}

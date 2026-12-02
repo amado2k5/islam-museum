@@ -1,14 +1,15 @@
 ---
 id: person/muhammad-al-burtuqali
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-al-burtuqali.md}
 ---
 ## نظرة عامة
-محمد بن محمد الشيخ بن أبي زكرياء الوطاسي، المعروف بأبي عبد الله البرتقالي، وصفه الزركلي بأنه ثاني ملوك الدولة الوطاسية بفاس. يذكر الأعلام وفاته سنة 932هـ الموافق 1525م، ولا يذكر ولادته {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 56}.
+محمد بن محمد الشيخ بن أبي زكرية الوتسي، المعروف بأبو عبد الله البرتوقلي، وصفه الزركلي بأنه الملك الثاني لدولة الوتاسيين في فاس. تذكر المدخل وفاته في عام 932ه 1525 م، ولا يذكر سنة الميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 56}.
 
-## ملكه
-بويع بعد وفاة أبيه سنة 910هـ، ونشط لاسترداد آصيلا من أيدي البرتغال فقاتلهم وخربها {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 56}. واستولى البرتغاليون على ثغري آزمور والمعمورة، وشرعوا في تجديد بناء مدينة آنفي وسميت الدار البيضاء {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 56}. وفي أيامه ظهرت الدولة السعدية ببلاد السوس ثم بمراكش، وهاجم مراكش فعجز عن فتحها {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 56}.
+## فترة حكمه
+تم التعهد به بعد وفاة والده في عام 910 ه، وكان نشطا في محاولة استعادة أسيلا من البرتغاليين؛ قاتلهم ودمرها {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 56}. استولى البرتغاليون على موانئ عظمور والممورة وبدؤوا في إعادة بناء مدينة أنفى، التي أصبحت تعرف باسم دار البيدة {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 56}. في أيامه ظهرت الدولة السعدية في بلاد سوس ثم في مراكش؛ هاجم مراكش ولم يستطع الاستيلاء عليها {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 56}.
 
 ## وفاته
-استمر في الملك إلى أن توفي بفاس {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 56}.
+ظل في السلطة حتى وفاته في فاس {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 56}.

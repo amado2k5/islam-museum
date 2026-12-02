@@ -2,14 +2,14 @@
 id: person/makan-ibn-kaki
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/makan-ibn-kaki.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/makan-ibn-kaki.md}
 ---
 
-## Özet
-Makan ibn Kaki al-Daylami, Tabaristan'da bir Daylamlı komutanıydı. İbn al-Athir, Asfar ibn Shiruwayh'in yoldaşlarından biri olduğunu belirtir, ancak Makan onu ordusundan çıkarmıştır. {cite:kamil-ibn-al-athir p.129-130}
+## Genel Bakış
+İbn Kaki el-Daylami, Tabaristan'daki Daylamlıların lideriydi. İbn el-Athir, İsfir bin Şiruya'nın yoldaşlarından biri olduğunu ve daha sonra kovulduğu yerin ordusundan olduğunu belirtir. {cite:kamil-ibn-al-athir p.129-130}
 
-## Kaynakların bahsettiği bilgiler
-İbn el-Athir, kardeşi Ebu el-Hasan ibn Kaki'nin Rayy'de kendisiyle birlikte esir tutulan Aleviler tarafından öldürüldüğünü anlatır. Sonra Makan Asfar'a döndü ve onunla savaştı, Asfar yenildi. {cite:kamil-ibn-al-athir p.129-130}
+## Kaynakların raporları
+İbn el-Athir, kardeşi Ebu el-Hasan ibn Kaki'nin Ray'da el-Alid'in esiri tarafından öldürüldüğünü anlatır; el-Alid'in onu koruyordu. Sonra Makan İsfir'e döndü ve ona karşı savaştı, ancak İsfir yenildi. {cite:kamil-ibn-al-athir p.129-130}
 
-Veriler doğum veya ölüm tarihini göstermiyor ve ek bir kaynağa ihtiyaç var.
+Veriler doğum veya ölüm tarihlerini belirtmemekte olup, ek bir kaynağa ihtiyaç vardır.

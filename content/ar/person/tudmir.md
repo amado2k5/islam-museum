@@ -1,14 +1,14 @@
 ---
 id: person/tudmir
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/tudmir.md}
 ---
+## نظرة عامة
+تودمير، سيد منطقة تودمير في الأندلس، والتي سميت المنطقة باسمها. كانت عاصمتها أوريهويلا. يروي المقاري أنه قاتل طارق وضحى بنفسه، وأن السيف دمر معظم شعبه {cite:nafh-tib-maqqari p.300}.
 
-## موجز
-تدمير صاحب كورة تدمير في الأندلس، وبه سميت الكورة، وقصبتها أربولة. يذكر المقري أنه قاتل طارقاً مضحياً فأفنى السيف أكثر أهله. {cite:nafh-tib-maqqari p.300}
+## السلام
+يروي المقري أنه انسحب إلى أوريهويلا مع عدد قليل من رفاقه. أمر النساء بترك شعرهن وحمل القصب على الجدار متنكرا في هيئة رجال مقاتلين. ثم غير ملابسه ونزل إلى المسلمين بأمان كمبعوث {cite:nafh-tib-maqqari p.300}.
 
-## الصلح
-يروي المقري أنه لجأ إلى أربولة في يسير من أصحابه، فأمر النساء بنشر شعورهن وحمل القصب على السور في زي القتال. ثم نكّر زيه ونزل إلى المسلمين بأمان على أنه رسول. {cite:nafh-tib-maqqari p.300}
-
-فصالحهم على أهل بلده ثم على نفسه وتوثق منهم، ثم عرفهم بنفسه وأخذهم بالوفاء بعهده، فسلمت كورة تدمير كلها صلحاً. {cite:nafh-tib-maqqari p.300}
+عقد السلام نيابة عن شعب أرضه، ثم لنفسه، وأمنهم. ثم أعلن عن نفسه وجعلهم ينفذون عهده، واستسلمت منطقة تودمير بأكملها بموجب معاهدة {cite:nafh-tib-maqqari p.300}.

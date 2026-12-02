@@ -1,12 +1,13 @@
 ---
 id: person/asad-allah-isfahani
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/asad-allah-isfahani.md}
 ---
 
-## Overview
-Asad Allah Isfahani was a celebrated Persian sword-maker, a shamshirsaz, of the time of Shah Abbas I. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734}
+## Islamic Encyclopedia: An Overview
+Asadollah al-Isfahani was a famous Persian swordsman, one of the swordsmen during the reign of Shah Abbas I. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734}
 
-## The helmet
-The story goes that the Ottoman sultan presented a helmet to Shah Abbas and offered a sum of money to anyone who could cut it in two with a sword. Asad made a sword that achieved this, and as a reward Shah Abbas remitted the tax on the sword-makers, who continued to be exempt until Qajar times (A. K. S. Lambton, Islamic Society in Persia, 1954). {cite:encyclopaedia-of-islam-2 vol. 1 p. 734}
+## helmet
+It is told that the Ottoman Sultan sent a helmet to Shah Abbas and offered a sum of money to anyone who could split it in two with a sword. Asad made the sword and succeeded in doing so, so Shah Abbas exempted the swordsmiths from their taxes, and they remained free until the Qajar era (Lambton, The Islamic Society in Persia, 1954). {cite:encyclopaedia-of-islam-2 vol. 1 p. 734}

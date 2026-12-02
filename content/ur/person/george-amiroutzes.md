@@ -2,10 +2,11 @@
 id: person/george-amiroutzes
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/george-amiroutzes.md}
 ---
 ## خلاصہ
-جارج امیروتزس، صلابی کے متن کا «رومی عالم»، [[person/mehmed-ii|محمد فاتح]] کے ہاں کام کرنے والا جغرافیہ دان {cite:dawlat-uthmaniyya-salabi p. 141-142}۔
+منفی متن میں، جارج امیروٹسوس، 'رومی دنیا'، [[person/mehmed-ii|محمد فتح]]'اندر {cite:dawlat-uthmaniyya-salabi p. 141-142} وہ ایک جغرافیہ دان تھے جو کونسل کی نگرانی میں کام کرتے تھے۔
 
-## بطلمیوس کا ترجمہ
-صلابی نقل کرتا ہے کہ فاتح کو بطلمیوس کی جغرافیہ اور اس کا نقشہ ملا تو اس نے اس کے ساتھ اس کا مطالعہ کیا، پھر اسے اور اس کے بیٹے کو — جو رومی اور عربی جانتا تھا — عربی ترجمہ کرنے اور نقشہ دوبارہ بنانے کا حکم دیا جس میں ممالک کے نام عربی اور رومی دونوں میں درج ہوں، اور دونوں کو وافر انعام دیا {cite:dawlat-uthmaniyya-salabi p. 141-142}۔
+## بطلیموس کا ترجمہ
+السلبی نے ذکر کیا کہ فاتح نے بطلمیوس کی جغرافیہ کی کتاب اور اس کا نقشہ پایا، اور وہ اسے پڑھنے اور اس کے ساتھ پڑھنے اور مطالعہ کرنے کے لیے بے تاب تھا۔ پھر اس نے خود سے اور اپنے بیٹے سے—جو رومانوی اور عربی بولتا تھا—سے کہا کہ وہ کتاب کا عربی ترجمہ کریں، نقشہ دوبارہ بنائیں، ممالک کے نام تصدیق کریں، انہیں عربی اور رومانوی میں لکھیں، اور انہیں فراخدلانہ تحائف دیں {cite:dawlat-uthmaniyya-salabi p. 141-142}.

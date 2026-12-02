@@ -2,11 +2,11 @@
 id: person/hamza-ibn-ahmad-al-husayni
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/hamza-ibn-ahmad-al-husayni.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/hamza-ibn-ahmad-al-husayni.md}
 ---
-## Visión general
-Hamza ibn Ahmad ibn 'Ali ibn Muhammad ibn al-'Abbas al-Husayni de Damasco, jurista shafi'í, historiador y memorizador. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}
+## Definición
+Hamza ibn Ahmad ibn Ali ibn Muhammad ibn al-Abbas, al-Husayni, al-Dimashqi, al-Shafi'i, juristas, historiadores y memorizadores. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}
 
-## Estudio y trabajo
-Aprendió de memoria el Corán y el Tanbih, y estudió derecho con Ibn Qadi Shuhba; era un hombre modesto y culto. Entre sus obras se incluyen un comentario sobre la edición del Tanbih de al-Nawawi, Baqaya al-Khabaya, un suplemento a la Khabaya al-Zawaya de al-Zarkashi sobre derecho shafi'í, y un libro sobre los méritos de Jerusalén. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}
+## Orden y clasificación
+Memorizó el Corán y al-Tanbih al-Tanbih, y estudió su fiqh bajo la guía de Ibn Qadi Shuhba. Fue un erudito humilde. Entre sus obras: Al-Idah 'ala Tahrir al-Tanbih de al-Nawawi, y Baqaya' al-Khabaya, que complementan los aspectos ocultos de Zawiya de al-Zarkashi en las ramas del fiqhdensi shafi'i y las virtudes de Bayt al-Maqdi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}

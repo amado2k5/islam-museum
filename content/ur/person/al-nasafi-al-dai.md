@@ -2,13 +2,14 @@
 id: person/al-nasafi-al-dai
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-nasafi-al-dai.md}
 ---
-## خلاصہ
-ابو عبد اللہ محمد بن احمد النسفی النخشبی اسماعیلی مصنفین میں سے ایک ہیں۔ {cite:fihrist-ibn-al-nadim p. 673}
+## جائزہ
+ابو عبداللہ محمد ابن احمد النسفی النخشابی، اسماعیلیوں کے مصنفین میں سے ایک۔ {cite:fihrist-ibn-al-nadim p. 673}
 
-## ان کی تصانیف
-ابن النديم ان کی طرف «عنوان الدین»، «اصول الشرع» اور «الدعوۃ المتجبۃ» نامی کتب منسوب کرتے ہیں۔ {cite:fihrist-ibn-al-nadim p. 673}
+## ان کے کام
+ابن الندیم نے انہیں کتاب "عروان الدین"، کتاب "شریعہ کی ابتدا"، اور کتاب "متججبہ دعوہ" کا منسوب قرار دیا ہے۔ {cite:fihrist-ibn-al-nadim p. 673}
 
 ## خراسان میں
-ابن النديم روایت کرتے ہیں کہ وہ خراسان میں المروزی کے جانشین ہوئے اور نصر بن احمد کو دعوت میں داخل کیا۔ انہوں نے نصر پر المروزی کی دیت بھی لازم کی اور دعویٰ کیا کہ وہ اسے مغرب کے صاحبِ امر تک پہنچا دیں گے۔ پھر نصر کو بیماری نے آ لیا تو وہ النسفی کو جواب دینے پر پشیمان ہوئے، یہ پشیمانی ظاہر بھی کی، اور پھر وفات پا گئے۔ {cite:fihrist-ibn-al-nadim p. 266}
+ابن الندیم روایت کرتے ہیں کہ انہوں نے خراسان میں المروزی کی جگہ لی اور نصر ابن احمد کو مشن میں شامل کیا۔ نصر کو المروازی کا خون ادا کرنے کا کام سونپا گیا اور اس نے دعویٰ کیا کہ وہ اسے مراکش کے اس حکمران کو بھیجے گا جو امامت کا مالک تھا۔ پھر وہ نصر کے ساتھ شامل ہو گیا اور بیمار ہو گیا؛ اس نے النصرفی کے انکار پر افسوس کیا، اعلان کیا اور وفات پا گیا۔ {cite:fihrist-ibn-al-nadim p. 266}

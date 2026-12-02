@@ -2,13 +2,14 @@
 id: person/dukhtanus-bint-al-numan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/dukhtanus-bint-al-numan.md}
 ---
 
-## خلاصہ
-دختنوس، حیرہ کے حاکم نعمان بن المنذر کی بیٹی اور لقیط بن زرارہ تمیمی کی زوجہ تھیں۔ {cite:ansab-al-ashraf p.30-31}
+## جائزہ
+دختنوس، النعمان ابن المنذر کی بیٹی، جو الحیرہ کے گورنر تھے، اور لقیت ابن زرارة آف تمیم کی بیوی تھیں۔ {cite:ansab-al-ashraf p.30-31}
 
-## شعب جبلہ کا دن
-جب شعب جبلہ کے دن [[person/laqit-ibn-zurara|لقیط]] قتل ہوئے اور بنو عبس نے ان کی لاش پر وار کیے، تو دختنوس نے کہا کہ انہوں نے ایک ایسے چہرے پر وار کیا جس پر رعب تھا، اور اگر وہ لقیط کو زندہ پاتے تو نیزوں کے سامنے نہ ٹھہر سکتے۔ {cite:ansab-al-ashraf p.30-31}
+## شیخ جبالا ڈے
+جب [[person/laqit-ibn-zurara|ہڑتال]] وہ شیخ جبالا کے دن قتل ہوئے، اور ان کی موت کے بعد عباس قبیلے نے انہیں مارا۔ کہا جاتا ہے کہ انہوں نے تعریف سے بھرپور چہرے پر حملہ کیا، اور اگر وہ ان سے ملتے تو وہ زندہ ہوتے، وہ نیزوں کے سروں کا مقابلہ نہ کرتے۔ {cite:ansab-al-ashraf p.30-31}
 
-بلاذری ذکر کرتے ہیں کہ لقیط نے اپنی موت کے وقت ان کا مرثیہ کہا، جس میں ایک شعر میں اس خواہش کا اظہار تھا کہ کاش معلوم ہوتا کہ ان کی خبر پہنچنے پر وہ کیا کہیں گی۔ {cite:ansab-al-ashraf p.30-31}
+البلدھوری بیان کرتی ہیں کہ ان کی وفات کے بعد انہوں نے ان کے بارے میں ایک آیت پڑھی ہوئی دیکھی، اور وہ جاننا چاہتی تھیں کہ جب انہیں ان کے بارے میں خبر ملے گی تو وہ کیا کہیں گی۔ {cite:ansab-al-ashraf p.30-31}

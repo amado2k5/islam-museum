@@ -2,13 +2,14 @@
 id: person/ibn-abdus-al-jahshiyari
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-abdus-al-jahshiyari.md}
 ---
 
-## خلاصہ
-ابو عبد اللہ ابن عبدوس الجہشیاری نے المقتدر باللہ کی اخبار ہزاروں اوراق میں تصنیف کیں۔ مسعودی بیان کرتے ہیں کہ اس کے کچھ چھوٹے حصے ان تک پہنچے تھے۔ {cite:muruj-al-dhahab p.649-650}
+## جائزہ
+ابو عبداللہ بن عبدالجہشیاری نے مقتدر باللہ کی رپورٹس ہزاروں صفحات میں لکھی۔ المسعودی کہتے ہیں کہ ان میں سے کچھ چھوٹے حصے ان کے ہاتھ تک پہنچے۔ {cite:muruj-al-dhahab p.649-650}
 
-## تصنیف کا طریقہ
-اہل علم نے مسعودی کو بتایا کہ انہوں نے ہر خلیفہ کی اخبار الگ الگ جمع کی تھیں۔ {cite:muruj-al-dhahab p.649-650}
+## کمپائلیشن
+علما نے المسعودی کو بتایا کہ اس نے ہر خلیفہ کا الگ مختصر بیان لکھا۔ {cite:muruj-al-dhahab p.649-650}
 
-الفہرست بتاتی ہے کہ انہوں نے ایک کتاب شروع کی جس میں عرب، عجم اور روم کی ایک ہزار کہانیاں جمع کرنا چاہیں۔ چار سو اسی راتوں کی کہانیاں جمع ہوئیں، ہر رات تقریباً پچاس اوراق کی۔ پھر ایک ہزار مکمل ہونے سے پہلے ہی ان کی موت آ گئی۔ {cite:fihrist-ibn-al-nadim p.423}
+فہرسٹ کہتے ہیں کہ انہوں نے ایک کتاب شروع کی جس میں انہوں نے عربوں، فارسیوں، اور رومیوں کی ہزار راتوں کی کہانیاں منتخب کیں۔ ان کے لیے چار سو اسی راتیں جمع کی گئیں، جن میں ہر رات تقریبا پچاس صفحات شامل تھے۔ موت نے اسے مکمل کرنے سے پہلے ہی مغلوب کر لیا۔ {cite:fihrist-ibn-al-nadim p.423}

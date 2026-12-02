@@ -1,11 +1,12 @@
 ---
 id: person/al-abbas-ibn-abdallah-al-tarqafi
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/al-abbas-ibn-abdallah-al-tarqafi.md}
 ---
 ## Overview
-Al-Abbas ibn Abdallah ibn Abi Isa, Abu Muhammad al-Tarqafi, was a narrator of hadith. Al-Safadi fixes the spelling of his nisba: a ta with fatha, then ra, then a qaf with damma, then fa; he adds the further nisba al-Baksa'i {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 16 p. 375}.
+Al-Abbas ibn Abdullah ibn Abi Isa, Abu Muhammad al-Tarqafi, is one of the narrators of hadiths. Al-Safadi corrected the attribution and stated that it was first accompanied by a fatha on the tā, then a ra, then a ghaf with a damma, then faʾ, and al-Baksa'i {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 16 p. 375} He stated that he added the adjective.
 
-## His reputation and death
-Al-Safadi quotes al-Khatib al-Baghdadi as saying he was reliable, righteous and devout, and notes that Ibn Majah narrated from him. He died in 267 AH {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 16 p. 375}; the Gregorian equivalent is derived, about 880 CE.
+## News
+Al-Safadi reports that Al-Hatib al-Baghdadi said he was reliable, truthful, and pious, and it is also mentioned that Ibn Majah narrated from him. 267 Hijri {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 16 p. 375} He died in the year Hijri; The transition to the Gregorian calendar corresponds to approximately the year 880.

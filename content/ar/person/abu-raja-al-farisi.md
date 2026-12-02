@@ -1,14 +1,15 @@
 ---
 id: person/abu-raja-al-farisi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-raja-al-farisi.md}
 ---
-## موجز
-أبو رجاء الفارسي راوٍ يروي عن أبيه عن جدّه خبراً عن وقعة القادسية، في «فتوح البلدان» للبلاذري. {cite:futuh-buldan-maarif-1407 p.362}
+## نظرة عامة
+أبو رجاء الفارسي، راوي يروي من والده وجده رواية لمعركة القادسية في "فتوح البلدان" للبلادري. {cite:futuh-buldan-maarif-1407 p.362}
 
-## الخبر الذي يرويه
-ينقل عن جدّه أنه حضر القادسية وهو مجوسي، وأن الفرس لما رماهم العرب بالنبل كانوا يقولون «دوك دوك» يعنون المغازل، ثم أزالت تلك المغازل أمرهم. وفي الخبر وصف لقوة نبال المسلمين وضعف السهام الفارسية. {cite:futuh-buldan-maarif-1407 p.362}
+## التقرير
+يروي أن جده كان حاضرا في القادسية وهو لا يزال مجوسا، وأنه عندما أطلق العرب السهام على الفرس، صرخ الفرس "دوك دوك" أي المغازل، ثم فتحت تلك المغازل علاقتهم. يصف التقرير قوة الرماة المسلمين وضعف السهام الفارسية. {cite:futuh-buldan-maarif-1407 p.362}
 
-## ملاحظة
-لا تذكر البيانات اسم أبي رجاء ولا اسم جدّه؛ يحتاج إلى مصدر إضافي.
+## ملاحظات للباحثين
+- البيانات لا تذكر اسم أبو راجا أو اسم جده؛ هناك حاجة إلى مصدر ثان.

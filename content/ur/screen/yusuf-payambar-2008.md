@@ -2,10 +2,11 @@
 id: screen/yusuf-payambar-2008
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/yusuf-payambar-2008.md}
 ---
-## خلاصہ
-«یوسف صدیق» ایک ایمانی سیریز ہے جو 2008ء میں ایران میں بنی، جسے [[person/farajullah-salahshur|فرج اللہ سلحشور]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/mostafa-zamani|سلام ہیوری]]، [[person/mahmoud-pak-niat|محمود پاک نیت]]، [[person/katayoun-riahi|کتایون ریاحی]]، [[person/jafar-dehghan|جعفر دہقان]] اور [[person/abbas-amiri-moghaddam|عباس امیری]] شامل ہیں۔ پینتالیس قسطوں کی ایک ایرانی سیریز جو نبی یوسف کی مکمل کہانی ان کے خواب سے لے کر والد یعقوب کے ساتھ ان کے دوبارہ ملاپ تک بیان کرتی ہے؛ درجنوں زبانوں میں ڈب ہو کر دکھائی گئی اور ایرانی پروڈکشن میں سب سے کامیاب دینی ڈراموں میں سے۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"یوسف النبی" ایک مذہبی ٹی وی سیریز ہے جو 2008 میں ریلیز ہوئی، ایران میں تیار اور ہدایت کاری کی گئی [[person/farajullah-salahshur|فرج اللہ صلاح شور]]. اس کے سب سے نمایاں کھلاڑیوں میں شامل ہے [[person/mostafa-zamani|سلامی محلہ]], [[person/mahmoud-pak-niat|محمود پاک نیت]], [[person/katayoun-riahi|کاتایون ریاحی]], [[person/jafar-dehghan|جعفر دہغان]] و [[person/abbas-amiri-moghaddam|فادر امیری]]. پینتالیس اقساط پر مشتمل ایک ایرانی سیریز جو پیغمبر یوسف کی مکمل کہانی بیان کرتی ہے، ان کے خواب سے لے کر اپنے والد یعقوب سے ملاقات تک؛ درجنوں زبانوں میں ڈب کی گئی، یہ ایران میں تیار ہونے والے سب سے کامیاب مذہبی ڈراموں میں سے ایک ہے۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام [[person/yusuf|یوسف]] کو پیش کرتا ہے۔
+یہ کام اس بات کا موضوع ہے [[person/yusuf|یوسف]].

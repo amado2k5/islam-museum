@@ -1,11 +1,12 @@
 ---
 id: person/abu-al-hasan-ibn-abi-al-shawarib
 lang: en
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/abu-al-hasan-ibn-abi-al-shawarib.md}
 ---
-## Overview
-Ahmad b. Muhammad b. 'Abdallah b. al-'Abbas b. 'Abd al-Malik Ibn Abi'l-Shawarib; he judged Basra then the chief judgeship of Baghdad from 3 Sha'ban 405 until his death in Shawwal 417 — and he was chaste. {cite:muntazam-ibn-al-jawzi j.8 p.367-369}
+## Summary
+Ahmad ibn Muhammad ibn Abdullah ibn al-Abbas ibn Abd al-Malik ibn Abi al-Shawarib; he was a judge in Basra and then served as a judge in Baghdad from the third day of Sha'ban in 405 until his death in Sha'wal in 417. He was pure. {cite:muntazam-ibn-al-jawzi j.8 p.367-369}
 
-## A house of judges
-In his tarjama is the tale of his house in the judgeship: the judgeship was offered to his grandfather 'Abd al-Malik in al-Mutawakkil's days and he declined; it is said that of their descendants twenty-four were judges, eight of them chief qadis. {cite:muntazam-ibn-al-jawzi j.8 p.367-369}
+## Judicial Council
+In his biography, reports about his home in the judiciary: He offered his grandfather Abd al-Malik to become a judge during al-Mutawakkil's time, but he forgave him. He mentioned that among their children there were twenty-four judges, eight of whom were judges. {cite:muntazam-ibn-al-jawzi j.8 p.367-369}

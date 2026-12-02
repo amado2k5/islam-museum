@@ -2,10 +2,11 @@
 id: screen/su-ud-al-imbaraturiyat-uthman-2020
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/su-ud-al-imbaraturiyat-uthman-2020.md}
 ---
-## خلاصہ
-«سلطنتوں کا عروج: عثمانی» ایک دستاویزی-ڈرامائی سیریز ہے جو 2020ء میں ترکی اور امریکہ کی پروڈکشن میں بنی۔ اس کے نمایاں کرداروں میں [[person/cem-yigit-uzumoglu|جم یگیت اوزوموغلو]]، [[person/tuba-buyukustun|توبا بیوک آستون]]، [[person/damla-sonmez|دامла سونمز]]، [[person/osman-sonant|None]] اور [[person/tolga-tekin|تولگا تکین]] شامل ہیں۔ نیٹ فلکس کی دستاویزی-ڈرامائی سیریز جو محمد الفاتح کی قسطنطنیہ کی فتح اور اس کے بعد کے واقعات کے بارے میں ہے، جس میں ترک اداکاری مورخین کے انٹرویوز کے ساتھ جمع کی گئی ہے۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"رائز آف ایمپائرز: دی عثمانی" ایک دستاویزی ڈرامہ سیریز ہے جو 2020 میں ریلیز ہوئی، جو ترکی اور امریکہ میں تیار کی گئی۔ اس میں سب سے نمایاں اداکاروں میں شامل [[person/cem-yigit-uzumoglu|جم یگت اوزومغلو]], [[person/tuba-buyukustun|ٹیوبا بایوکوسٹن]], [[person/damla-sonmez|داملہ سونمیز]], [[person/osman-sonant|کچھ نہیں]] و [[person/tolga-tekin|ٹولگا ٹیکن]]. نیٹ فلکس پر محمد فاتح کی قسطنطنیہ کی فتح اور اس کے بعد کے واقعات پر مبنی ایک دستاویزی ڈرامہ سیریز، جس میں ترک اداکاروں اور مورخین کے انٹرویوز شامل ہیں۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام [[event/conquest-constantinople-857|محمد الفاتح کے ہاتھوں قسطنطنیہ کی فتح]]، [[person/mehmed-ii|سلطان محمد الفاتح]] اور [[place/istanbul|استنبول]] کو پیش کرتا ہے۔
+یہ کام اس بات کا موضوع ہے [[event/conquest-constantinople-857|محمد دوم کی طرف سے قسطنطنیہ پر عثمانی فتح]], [[person/mehmed-ii|سلطان محمد دوم]] و [[place/istanbul|استنبول]].

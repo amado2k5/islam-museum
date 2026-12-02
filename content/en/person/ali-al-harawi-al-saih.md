@@ -1,11 +1,12 @@
 ---
 id: person/ali-al-harawi-al-saih
 lang: en
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/ali-al-harawi-al-saih.md}
 ---
 ## Summary
-Abu'l-Hasan 'Ali b. Abi Bakr b. 'Ali, Marwazi by origin, Mosuli by birth — the famous wayfarer resident at Aleppo; he roamed the lands and made countless visitations, nearly compassing the earth: no land or sea, no path or mountain that could be sought and seen but he saw it. {cite:wafayat-ayan}
+Abu'l-Hasan 'Ali b. Abi Bakr b. 'Ali, by Marwazi origin, Mosul by origin – the famous traveler's resident in Aleppo; He traveled the lands and made countless visits, almost around the land: no land or sea, no road or mountain that could be sought and seen, but he saw it. {cite:wafayat-ayan}
 
-## His mark
-Wherever he reached, he wrote his hand upon its wall — Ibn Khallikan says: I have seen that in the many lands I myself visited; in Sicily he witnessed Etna's eruption and met Ibn Hajar. {cite:wafayat-ayan}
+## His brand
+Wherever he went, he wrote his hand on his wall—Ibn Khallikan said: I have seen this in the many countries I have visited myself; in Sicily, he witnessed the eruption of Etna and met Ibn Hajar. {cite:wafayat-ayan}

@@ -1,14 +1,15 @@
 ---
 id: person/muadh-al-harra
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muadh-al-harra.md}
 ---
 ## نظرة عامة
-معاذ بن مسلم الهراء، أبو مسلم، أديب معمر له شعر، من أهل الكوفة. يذكر الزركلي وفاته سنة 187 هـ الموافقة 803 م ولا يذكر سنة مولده {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.
+معاذ بن مسلم الحرة، أبو مسلم، كان رجل أداب طويل العمر كتب أيضا أشعار من أهل الكوفة. يذكر الزركلي وفاته عام 187 ه 803 م، ولا سنة ميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.
 
-## نسبته وآثاره
-عرف بالهراء لبيعه الثياب الهروية الواردة من مدينة هراة. وله كتب في النحو ضاعت، وله أخبار كثيرة مع معاصريه {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.
+## اسمه وكتاباته
+كان يدعى الحراء لأنه باع أقمشة الحراويين التي جاءت من مدينة هرات. كتب كتبا عن القواعد اللغوية التي فقدت، وتسجل العديد من التقارير عنه مع معاصريه {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.
 
-## ما قيل فيه
-يذكر الزركلي أن سهل بن أبي غالب الخزرجي قال فيه أبياتا، منها بيت يخاطب فيه من يمر بمعاذ أن يبلغه أن الأمد قد ضج من طول عمره، أي أن مدة حياته طالت حتى ملها الزمن {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.
+## ما قيل عنه
+يذكر الزركيلي أن ساحل بن أبي غالب الخزرجي ألف أبيات عنه، منها سطر يخبر من يمر بمعاذ أن يقول إن الزمن نفسه قد تعب من طول حياته {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.

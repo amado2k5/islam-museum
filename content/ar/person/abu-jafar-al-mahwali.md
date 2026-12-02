@@ -1,13 +1,13 @@
 ---
 id: person/abu-jafar-al-mahwali
 lang: ar
-source_lang: ar
-translators: []
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b59, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/144" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-jafar-al-mahwali.md}
 ---
 ## موجز
-أبو جعفر المحولي، الباكي الشاكي المعولي، كان من قدماء العارفين من أهل بغداد، سكن باب الحول فنُسب إليه، وكان له الحال الرفيع والقول الصحيح. يترجم له [[person/abu-nuaym-al-asbahani-ahmad|أبو نعيم]] في الجزء العاشر من «[[work/hilyat-al-awliya|حلية الأولياء]]» ⁦(الترجمة المطبوعة 506)⁩ في الصفحة 144، وتسلسله 507. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}
+بكى أبو جعفر المحولي واشتكى إلى الله. كان من أوائل العلماء بالله من بغداد، عاش في باب الهول، وأخذ نصبه منه. [[person/abu-nuaym-al-asbahani-ahmad|أبو نعم]] يعطيه إشعارا في المجلد العاشر من [[work/hilyat-al-awliya|هليات العولية]]، الطباعة رقم 506، التسلسل 507، في الصفحة 144. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}
 
-## الشكوى إلى الله
-يروي علي بن أبي مريم، عن عبد الله بن أبي حبيب، قال: سمعت أبا جعفر المحولي يقول: إليك أشكو بدنًا غذّيتُه بنعمتك ثم توثّب على معاصيك. وقد وردت أسماء في السند غير واضحة في المسح الضوئي، فلم تُثبت هنا. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}
+## شكوى إلى الله
+يروي علي بن أبي مريم عن عبد الله بن أبي حبيب: سمعت أبو جعفر المحولي يقول: أشتكي لك من جسد غذيته ببركتك ثم قفز على عصيانك. بعض الأسماء في السلسلة غير واضحة في الرسم ولا تذكر هنا. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}

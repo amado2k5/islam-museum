@@ -1,22 +1,23 @@
 ---
 id: person/ali-ibn-sahl-al-tabari
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ali-ibn-sahl-al-tabari.md}
 ---
-## موجز
-أبو الحسن علي بن سهل الطبري، كان يكتب للهزيار بن قارن. فلما أسلم على يد المعتصم قرّبه، وظهر بالحضرة فضله. {cite:fihrist-ibn-al-nadim p.412}
+## نظرة عامة
+أبو الحسن علي بن سهل الطبري، الذي كتب للحزيار بن القرين. عندما أصبح مسلما على يد المعتصم، اقترب منه، وظهر تفوقه في البلاط. {cite:fihrist-ibn-al-nadim p.412}
 
-## سيرته
-أدخله المتوكل في جملة ندمائه، وكان بموضع من الأدب. {cite:fihrist-ibn-al-nadim p.412}
+## حياته
+أضمه المتوكل من بين رفاقه الطيبين، وكان ذا مكانة في الأدب. {cite:fihrist-ibn-al-nadim p.412}
 
-## مؤلفاته
-- «فردوس الحكمة»: سبعة أنواع، تحوي ثلاثين مقالة، وفيها ثلاثمائة وستون باباً.
-- «تحفة الملوك».
-- «كناش الحضرة».
-- «منافع الأطعمة والأشربة والمقاقير».
+## كتبه
+- "فردوس الحكمة": سبعة أنواع، تحتوي على ثلاثين رسالة، وفيها ثلاثمائة وستين فصلا.
+- "حفط الملوك".
+- "كونش الحضرة".
+- "منافع العطمة والأشربة والمقامر" ⁦(عن فوائد الأطعمة والمشروبات والأدوية)⁩.
 
 {cite:fihrist-ibn-al-nadim p.412}
 
 ## ملاحظات للباحثين
-- المعلومات من «الفهرست» وحده؛ يحتاج إلى مصدر إضافي.
+- المعلومات مأخوذة من "المهر" وحده وتحتاج إلى مصدر إضافي.

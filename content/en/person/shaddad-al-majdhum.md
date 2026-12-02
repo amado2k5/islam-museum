@@ -4,7 +4,7 @@ lang: en
 source_lang: ar
 translators: ["Claude Code, claude-fable-5-2, translation"]
 status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b61, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/145-146" }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b61, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/145-146" }
 ---
 ## Summary
 Shaddad al-Majdhum was a famous worshipper named among those content with God. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 509, sequence 510, on pages 145 and 146. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/145} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}

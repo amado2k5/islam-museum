@@ -2,16 +2,17 @@
 id: person/isa-ibn-maskin
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/isa-ibn-maskin.md}
 ---
 ## جائزہ
-عیسیٰ بن مسکین افریقی، ابو محمد؛ ذہبی انہیں مغرب میں مالکیہ کے شیخ اور سحنون کے ساتھی کہتے ہیں {cite:siyar-alam-nubala-ideas-house ص2994}۔
+الذاہبی انہیں مراکش کے مالکی مکتب کے شیخ اور صحنون کے ساتھی کے طور پر بیان کرتے ہیں {cite:siyar-alam-nubala-ideas-house ص2994}.
 
-## اساتذہ اور تلامذہ
-ذہبی ان لوگوں میں جنہوں نے ان سے علم لیا تمیم بن محمد، حمدون بن مجاہد، لقمان فقیہ اور عبداللہ بن مسرور بن حجام کے نام لیتے ہیں {cite:siyar-alam-nubala-ideas-house ص2994}۔
+## ان کے اساتذہ اور طلبہ
+الذاہبی میں تمیم ابن محمد، حمدون بن مجاہد، لقمان الفقیہ، اور عبداللہ بن مسرور ابن الحاج کا ذکر ہے جنہوں نے ان سے علم حاصل کیا {cite:siyar-alam-nubala-ideas-house ص2994}.
 
-## سیرت اور کام
-ذہبی کہتے ہیں کہ وہ ثقہ، پرہیزگار اور عبادت گزار تھے اور ان کی دعا قبول ہوتی تھی؛ انہوں نے قضاء ناخواستہ قبول کی، خود مٹکے سے پانی بھرتے اور تکلف چھوڑے رکھتے، اور ان کی تصانیف ہیں {cite:siyar-alam-nubala-ideas-house ص2994}۔
+## شخصیت اور کام
+الذاہبی کہتے ہیں کہ وہ قابل اعتماد، باریک بین اور مذہبی تھے، اور ان کی دعائیں قبول ہوئیں؛ انہوں نے ہچکچاتے ہوئے قاضی کا عہدہ سنبھالا، خود مرتبان سے پانی پیا، رسومات سے گریز کیا، اور تحریریں چھوڑیں {cite:siyar-alam-nubala-ideas-house ص2994}.
 
 ## وفات
-ان کی وفات 295ھ میں ہوئی {cite:siyar-alam-nubala-ideas-house ص2994}۔
+وہ 295 ہجری میں وفات پا گئے {cite:siyar-alam-nubala-ideas-house ص2994}.

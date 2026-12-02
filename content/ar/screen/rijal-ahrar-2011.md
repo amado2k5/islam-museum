@@ -1,12 +1,12 @@
 ---
 id: screen/rijal-ahrar-2011
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/screen/rijal-ahrar-2011.md}
 ---
-
-## موجز
-«رجال أحرار» فيلم درامي تاريخي صدر سنة 2011 من إنتاج فرنسا، من إخراج [[person/isma-l-ferroukhi|إسماعيل فروخي]]. ومن أبرز ممثليه [[person/tahar-rahim|طاهر رحيم]]، و[[person/michael-lonsdale|مايكل لونسديل]]، و[[person/lubna-azabal|لبنى أزابال]]، و[[person/stephane-rideau|None]]، و[[person/blandine-pelissier|None]]. فيلم فرنسي لإسماعيل فروخي عن جامع باريس الكبير وإمامه سي كدور بن غبريل اللذين أنقذا يهوداً خلال الاحتلال النازي — قصة حقيقية لموقف مسلم. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"الرجال الأحرار" هو فيلم درامي تاريخي صدر عام 2011، أنتج في فرنسا، وأخرجه [[person/isma-l-ferroukhi|إسماعيل فروخي]]. من بين أبرز اللاعبين فيها [[person/tahar-rahim|طاهر رحيم]], [[person/michael-lonsdale|مايكل لونزديل]], [[person/lubna-azabal|لبنا أزابال]], [[person/stephane-rideau|لا شيء]] و [[person/blandine-pelissier|لا شيء]]. فيلم فرنسي من إخراج إسماعيل فيروخي عن المسجد الأكبر في باريس وإمامه سي قدور بن غبريت، الذي أنقذ اليهود خلال الاحتلال النازي؛ قصة حقيقية عن موقف إسلامي. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-ومن الجوائز والتكريمات المسجلة له: Abu Dhabi Film Festival، Santa Barbara International Film Festival. {cite:wikidata}
+من بين الجوائز والتكريمات التي سجلت هناك: مهرجان أبوظبي السينمائي، ومهرجان سانتا باربرا السينمائي الدولي. {cite:wikidata}

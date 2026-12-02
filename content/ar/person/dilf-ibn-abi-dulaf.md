@@ -1,15 +1,17 @@
 ---
 id: person/dilf-ibn-abi-dulaf
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/dilf-ibn-abi-dulaf.md}
 ---
-## موجز
-دلف بن أبي دلف ابن القاسم بن عيسى العجلي، ورد خبره في «مروج الذهب» للمسعودي. {cite:muruj-al-dhahab p.452-453}
 
-## ما ذكره المسعودي
-ذكر المسعودي أنه كان ينتقص [[person/ali-ibn-abi-talib|علي بن أبي طالب]]، وأن أباه كان متشيعاً. وذكر أن أبا دلف ادعى أن دلفاً ولدته جارية وقع عليها وهي حائض. {cite:muruj-al-dhahab p.452-453}
+## نظرة عامة
+دلف بن أبي دولف بن القاسم بن عيسى الإجلي، الذي تظهر قصته في "مروج الذهب" للمسعودی. {cite:muruj-al-dhahab p.452-453}
 
-وبعد وفاة أبيه حُدّث بأنه رآه في المنام عرياناً في غرفة فيها أثر نار ورماد، يقول إننا إذا متنا بعثنا وسئلنا بعد ذلك عن كل شيء. {cite:muruj-al-dhahab p.452-453}
+## ما يذكره المسعودي
+يبلغ المسعودي أنه كان ينتقد [[person/ali-ibn-abi-talib|علي بن أبي طالب]]، وأن والده كان شيعيا. كما ذكر أن أبو دلاف ادعى أن الدلف ولد لعبدة كان له علاقة معها أثناء فترة الحيض. {cite:muruj-al-dhahab p.452-453}
 
-هذه رواية المسعودي وحده في البيانات؛ يحتاج إلى مصدر إضافي.
+بعد وفاة والده، قيل له إنه رآه في حلم، عاريا في غرفة بها آثار من النار والرماد، قائلا إنه عندما نموت نثنى ونسأل بعد ذلك عن كل شيء. {cite:muruj-al-dhahab p.452-453}
+
+هذا الحساب موجود في البيانات فقط في المسعودي؛ هناك حاجة إلى مصدر إضافي.

@@ -2,10 +2,11 @@
 id: person/ali-al-harawi-al-saih
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ali-al-harawi-al-saih.md}
 ---
 ## خلاصہ
-ابو الحسن علی بن ابی بکر بن علی، مروزی الاصل موصلی المولد — مشہور سیاح، حلب کا مقیم؛ ملکوں کا طواف اور بے شمار زیارات کیں اور تقریباً زمین کا چکر لگایا: کوئی بر یا بحر، راہ یا پہاڑ جو دیکھا جا سکتا تھا بغیر نہ چھوڑا۔ {cite:wafayat-ayan}
+ابو الحسن علی ابن ابی بکر ابن علی، جو مروزی نسل سے تعلق رکھتے تھے، موصل سے تھے—حلب کے مشہور سیاح؛ انہوں نے زمینوں میں سفر کیا اور بے شمار دورے کیے، تقریبا پورے ملک میں: نہ زمین اور نہ سمندر، نہ کوئی راستہ یا پہاڑ تلاش کرنے یا دیکھنے کے لیے، لیکن انہوں نے اسے دیکھا۔ {cite:wafayat-ayan}
 
-## نشانی
-جہاں پہنچا اپنی دستخط دیوار پر لکھی — ابن خلکان کہتے ہیں: میں نے خود دیکھے جانے والے ملکوں میں یہ دیکھا؛ صقلہ میں اتنا آتش فشاں دیکھا اور ابن حجر سے ملا۔ {cite:wafayat-ayan}
+## برانڈ
+جہاں بھی گئے، انہوں نے اپنی دیوار پر ہاتھ لکھا—ابن خلیکن نے کہا: میں نے یہ کئی ممالک میں دیکھا ہے جہاں میں خود گیا تھا؛ سسلی میں انہوں نے اتنا کے پھٹنے کا مشاہدہ کیا اور ابن حجر سے ملاقات کی۔ {cite:wafayat-ayan}

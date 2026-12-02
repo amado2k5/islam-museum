@@ -1,9 +1,13 @@
 ---
 id: person/musaddad-ibn-musarhad
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/musaddad-ibn-musarhad.md}
 ---
 
-## موجز  
-كتب مسدد بن مسرهد إلى الإمام أحمد بن حنبل يطلب منه أن يكتب إليه سنة رسول الله، حين أشكل عليه أمر الفتنة في القول بخلق القرآن وما اختلف فيه الناس {cite:madkhal-ibn-badran-turki p.52}. قال أحمد حين وصل الكتاب إنه بكى، وأن صاحبه يزعم أنه أنفق مالاً عظيماً على العلم وهو لا يهتدي إلى سنة رسول الله {cite:madkhal-ibn-badran-turki p.52}. كتب إليه أحمد رسالة يوصيه فيها بتقوى الله ولزوم السنة والجماعة، ويأمره ألا يؤثر على القرآن شيئاً {cite:madkhal-ibn-badran-turki p.53}.
+## نظرة عامة
+كتب مسعد بن مسرهاد إلى الإمام أحمد بن حنبل يطلب منه أن يكتب له سنة رسول الله، وذلك عندما أصبح موضوع المحاكمة حول القول إن القرآن خلق وما يختلف عليه الناس غير واضح. {cite:madkhal-ibn-badran-turki p.52}
+
+## رد أحمد
+عندما وصلت الرسالة، قال أحمد إنه بكى، وأن حاملها ادعى أنه أنفق ثروة عظيمة على المعرفة ومع ذلك لم يجد طريقه إلى سنت رسول الله. {cite:madkhal-ibn-badran-turki p.52} كتب له أحمد رسالة ينصحه فيها بتقاوى الله، وأن يلتزم بالسنة والجماعة، ويأمره بعدم تفضيل أي شيء عن القرآن. {cite:madkhal-ibn-badran-turki p.53}

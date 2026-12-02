@@ -1,12 +1,12 @@
 ---
 id: screen/mamlakat-sulayman-2010
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/screen/mamlakat-sulayman-2010.md}
 ---
-
-## موجز
-«ملك سليمان» فيلم إيماني صدر سنة 2010 من إنتاج إيران، من إخراج [[person/shahriar-bahrani|شهريار بحراني]]. ومن أبرز ممثليه [[person/amin-zendegani|أمين زندكاني]]، و[[person/elham-hamidi|إلهام حميدي]]، و[[person/mahmoud-pak-niat|محمود باك نيت]]، و[[person/mohammad-yaromtaghloo|محمد یارمطاقلو]]، و[[person/najmeddin-shariati|نجم الدين شريعتي]]. فيلم إيراني لشهريار بحراني عن النبي سليمان بن داود ومملكته كما وردت في المصادر الإسلامية؛ يظهر سليمان على الشاشة وفق التقليد السينمائي الإيراني. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"مملكة سليمان" هو فيلم عن الإيمان صدر عام 2010، أنتج في إيران وأخرجه [[person/shahriar-bahrani|شهريار بحراني]]. من بين أبرز اللاعبين فيها [[person/amin-zendegani|أمين زندغاني]], [[person/elham-hamidi|إلهام حميدي]], [[person/mahmoud-pak-niat|محمود باك نيات]], [[person/mohammad-yaromtaghloo|محمد يارمتاغلو]] و [[person/najmeddin-shariati|نجم الدين الشريعتي]]. فيلم إيراني من إخراج شهريار بحراني عن النبي سليمان بن داود ومملكته كما هو موضح في المصادر الإسلامية؛ يظهر سليمان على الشاشة وفقا للتقاليد السينمائية الإيرانية. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-يتناول العمل [[person/sulayman|سليمان بن داود]].
+يتناول هذا العمل [[person/sulayman|سليمان بن داود]].

@@ -2,11 +2,11 @@
 id: person/al-kutubi-abu-masud
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/al-kutubi-abu-masud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/al-kutubi-abu-masud.md}
 ---
-## Vue d'ensemble
-Le hafiz Abu Mas'ud 'Abd al-Jalil b. Muhammad al-Kutubi d'Ispahan ; il mourut en Sha'ban 553 à quatre-vingt-sept ans, en transmettant depuis Rizqallah al-Tamimi, Abu Bakr Ibn Maja al-Ibhari et une armée. {cite:shadharat-dhahab p. 647}
+## Résumé
+Mémorisé par Abu Mas'ud Abdul Jalil ibn Muhammad al-Qutbi al-Isfahani ; Il mourut à Sha'ban à l'âge de quatre-vingt-sept ans en l'an 553 H. Rizq Allah al-Tamimi a raconté des extraits d'Abu Bakr bin Majah al-Ibakhri et d'autres. {cite:shadharat-dhahab p. 647}
 
 ## Louange
-Abu Musa al-Madini déclara : un prodige en savoir, en manières et en humilité — un mouhaddith dans sa formulation et sa mémoire sur sa chaire de prédication ; Ibn Nasir al-Din disait qu'il était un imam-hafiz des fils de muhaddithin ; Ibn 'Asakir l'a amplifié et Ibn al-Sam'ani l'a loué. {cite:shadharat-dhahab p. 647}
+Abu Musa al-Madini déclara : Il est un narrateur en termes de connaissance, de méthode et d'humilité ; il narre par discours et mémorise ses sermons depuis la chaire ; Ibn Nasirdin déclara : Il était imam et mémoriseur parmi les enfants de deux hadiths et était très respecté et loué par Ibn Asakir Ibn al-Sam'ani. {cite:shadharat-dhahab p. 647}

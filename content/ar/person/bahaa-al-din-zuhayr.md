@@ -1,11 +1,12 @@
 ---
 id: person/bahaa-al-din-zuhayr
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/bahaa-al-din-zuhayr.md}
 ---
 ## موجز
-أبو الفضل زهير بن محمد بن علي بن يحيى الملقب بهاء الدين؛ الشاعر الكاتب، كان متمكناً من مخدومه كثير القدر عنده لا يتوسط إلا بالخير ونفع خلقاً كثيراً بحسن وساطته؛ أول ما قاله من المدح بثغر دمياط سنة خمس وستمائة، وتوجه إلى الموصل رسولاً من جهة مخدومه الملك الصالح. {cite:wafayat-ayan}
+أبو الفضل زهير بن محمد بن علي بن يحيى، الملقب ببهاء الدين؛ الشاعر الكاتب، الذي كان يحظى بتقدير كبير من معلمه، يتدخل فقط للخير ويستفيد كثيرا من وساطة كريمة؛ كانت أول مديح له في ميناء دمياط عام 605، وذهب إلى الموصل كمبعوث لسده الملك الصالح. {cite:wafayat-ayan}
 
-## عند ابن خلكان
-وصفه ابن خلكان الذي اجتمع به بالقاهرة بمكارم الأخلاق وكثرة العفة ودماثة السجايا، وأجازه رواية ديوانه وهو كثير الوجود بأيدي الناس. {cite:wafayat-ayan}
+## شيز بن خاليكن
+وصف ابن خليقان، الذي قابله في القاهرة، بشخصيته النبيلة، وحشره الكبير، وطبيعته اللطيفة، وسمح له بنقل ديوانه—الذي كان وفيرا في أيدي الناس. {cite:wafayat-ayan}

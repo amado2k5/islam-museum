@@ -2,11 +2,11 @@
 id: person/aisha-al-makkiyya
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/aisha-al-makkiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/aisha-al-makkiyya.md}
 ---
 ## Özet
-[[person/ibn-al-jawzi|İbn el-Cevzi'nin]] [[work/sifat-al-safwa|Sifat el-Safva'da]] bahsettiği üzere, Aişe el-Mekkiye [[person/al-fudayl-ibn-iyad|, el-Fudeyl ibn İyad'a]] eşlik edenler arasında bulunan, [[place/mecca|Mekkeli]] dindar bir kadındı. {cite:sifat-al-safwa-tartusi-2012 p.402}
+Aisha al-Makkiya, dindar bir kadındı [[place/mecca|Mekke]] Sık sık ziyaret edenler [[person/al-fudayl-ibn-iyad|El-Fadail bin İyad]], ayrıca [[person/ibn-al-jawzi|İbn el-Cavazi şöyle belirtir ki]] Dans [[work/sifat-al-safwa|Elitin özellikleri]]. {cite:sifat-al-safwa-tartusi-2012 p.402}
 
-## Elitlerin özelliği olarak
-Rivayet edildiğine göre, [[person/abu-ubayd-al-qasim-ibn-sallam|Ebu Ubeyd el-Kâsim ibn Sallam]] Mekke'ye girmiş ve bazen Kâbe'nin karşısına oturmuş, bazen de uzanıp bacağını uzatmıştır. Aişe el-Mekkiye yanına gelmiş ve şöyle demiştir: "Senin bir âlim olduğun söyleniyor. Şunu kabul et: 'Onunla ancak edepli bir şekilde otur, yoksa adın yakınlık defterinden silinir.'" {cite:sifat-al-safwa-tartusi-2012 p.402}
+## Safevilerin tanımında
+raporlar [[person/abu-ubayd-al-qasim-ibn-sallam|Ebu Übeyd el-Kasım bin Salam]] Ve Mekke'ye girdiğinde bazen Kabe'ye dönük oturur, bazen bacaklarını uzatarak uzanır; Mekke'den Aişe onu görmeye geldi ve dedi ki: Senin bir âlimsin—sözümü kabul et: "Onunla sadece iyi davranışla otur ki adın yakınlık kaydından silinmesin." {cite:sifat-al-safwa-tartusi-2012 p.402}

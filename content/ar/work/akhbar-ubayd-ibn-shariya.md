@@ -1,11 +1,12 @@
 ---
 id: work/akhbar-ubayd-ibn-shariya
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/akhbar-ubayd-ibn-shariya.md}
 ---
-## موجز
-كتاب [[person/ubayd-ibn-shariya|عبيد بن شرية]] الجرهمي في أخبار الماضين وتشعب الأنساب. يذكر المسعودي أنه كان متداولاً مشهوراً في زمنه. {cite:muruj-al-dhahab p.549-550}
+## نظرة عامة
+الكتاب بقلم [[person/ubayd-ibn-shariya|عبيد بن الشريعة الجرهومي]] عن تقارير الماضي وتفرع الأنساب. يقول المسعودي إنه كان متداولا على نطاق واسع ومعروف جيدا في عصره. {cite:muruj-al-dhahab p.549-550}
 
-## حكم أهل المعرفة
-ينقل المسعودي أن كثيراً من ذوي المعرفة بالأخبار رأوا أن هذه الأخبار موضوعة، وأنها خرافات مصنوعة نظمها من تقرب إلى الملوك برواية أخبارها، وأن سبيلها سبيل الكتب المترجمة من الفارسية والهندية والرومية. {cite:muruj-al-dhahab p.549-550} هذا الحكم منسوب إليهم في «مروج الذهب»، وليس رأي المتحف.
+## حكم العلماء
+يروي المسعودي أن العديد من الأشخاص المطلعين على التقارير اعتبروا هذه الروايات ملفقة، اختراعات اخترعها من سعى لرضا الملوك من خلال سردها، وأنها تنتمي إلى كتب مترجمة من الفارسية والهندية واليونانية. ينسب إليهم هذا الحكم في "مروج الذهب"؛ لكن هذا ليس رأي المتحف. {cite:muruj-al-dhahab p.549-550}

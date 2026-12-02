@@ -1,14 +1,15 @@
 ---
 id: person/abu-said-ismail-ibn-ahmad-al-ismaili
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/abu-said-ismail-ibn-ahmad-al-ismaili.md}
 ---
-## موجز
-أبو سعد إسماعيل بن أحمد بن إبراهيم الإسماعيلي، فقيه أديب، جمع بين رياسة الدين والدنيا بجرجان. أخذ العلم عن أبيه [[person/al-ismaili-abu-bakr-ahmad|أبي بكر الإسماعيلي]]، ومات سنة ست وتسعين وثلاثمائة. {cite:tabaqat-fuqaha-abbas-1981 p.63}
+## نظرة عامة
+أبو سعيد إسماعيل بن أحمد بن إبراهيم الإسماعيلي كان فقها ورجل أدب جمع بين السلطة الدينية والدنيا في جورجان. درس على يد والده [[person/al-ismaili-abu-bakr-ahmad|أبو بكر الإسماعيلي]] وتوفي في عام 396 ه. {cite:tabaqat-fuqaha-abbas-1981 p.63}
 
-## ما يذكره الشيرازي
-يصفه بأنه جواد، ويذكر أن الصاحب بن عباد كتب رسالة في مدحه ومدح أخيه أبي نصر وأبيهما. {cite:tabaqat-fuqaha-abbas-1981 p.63}
+## ما يقوله الشيرازي
+يصفه بالسخي ويشير إلى أن صاحب بن عباد كتب رسالة يمدحه ومدحه وأخيه أبو نصر ووالدهم. {cite:tabaqat-fuqaha-abbas-1981 p.63}
 
-## ملاحظة
-في النص المطبوع «أبو سعيد»، وتذكر حاشية المحقق أن الصواب «أبو سعد». سنة الوفاة من مصدر واحد، ويحتاج إلى مصدر ثانٍ.
+## ملاحظات
+النص المطبوع يحمل "أبو سعيد"، وتحدد ملاحظة المحرر أن الشكل الصحيح هو "أبو سعد". سنة الوفاة تأتي من مصدر واحد وتتطلب مصدرا ثانيا.

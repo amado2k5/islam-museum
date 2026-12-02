@@ -2,10 +2,12 @@
 id: person/yaqub-ibn-al-sukayt
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/yaqub-ibn-al-sukayt.md}
 ---
 ## خلاصہ
-یعقوب بن سکیت عربی زبان کے امام تھے، اور متوکل نے انہیں اپنے بیٹوں کو پڑھانے پر مقرر کیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 541}
+یعقوب ابن السکیت عربی زبان میں امام تھے، اور المتوکل نے انہیں اپنے بیٹوں کی تعلیم سونپی تھی۔ {cite:tarikh-khulafa-minhaj-1434 p. 541}
 
 ## وفات
-سیوطی بیان کرتے ہیں کہ [[person/al-mutawakkil|متوکل]] نے 244 ہجری میں ان سے پوچھا: تمہیں کون زیادہ محبوب ہے، معتز اور مؤید یا حسن اور حسین؟ انہوں نے کہا: علی کے غلام قنبر ان دونوں سے بہتر ہیں۔ تو متوکل نے ترک سپاہیوں کو حکم دیا اور انہوں نے ان کا پیٹ روند ڈالا یہاں تک کہ وہ مر گئے۔ کہا گیا ہے کہ اس نے ان کی زبان کاٹنے کا حکم دیا تو وہ مر گئے، اور اس نے ان کے بیٹے کو ان کی دیت بھیجی۔ {cite:tarikh-khulafa-minhaj-1434 p. 541}
+السیوتی نے ذکر کیا کہ [[person/al-mutawakkil|المتوکل]] 244 ہجری میں انہوں نے پوچھا: آپ کون پسند کریں گے، المعتز اور المعید، یا الحسن اور الحسین؟ انہوں نے کہا: قنبر، علی الصابق ان سے بہتر ہے۔ انہوں نے ترکوں کو حکم دیا کہ وہ ان کے پیٹ پر روند جائیں جب تک کہ وہ مر نہ جائیں۔ کہا جاتا ہے کہ انہوں نے اپنی زبان کاٹنے کا حکم دیا، تو وہ مر گئے، اور ان کا خون ان کے بیٹے کو بھیجا گیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 541}
+

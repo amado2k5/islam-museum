@@ -1,10 +1,16 @@
 ---
 id: person/muhammad-ibn-al-qasim-al-alawi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-ibn-al-qasim-al-alawi.md}
 ---
-## موجز
-محمد بن القاسم بن علي بن عمر بن علي بن الحسين. وصفته الرواية بالعبادة والورع بالكوفة. أخافه المعتصم سنة 219هـ، فهرب إلى خراسان وتنقل بين مرو وسرخس والطالقان ونسا، وانقاد إليه خلق كثير. ثم حمله عبد الله بن طاهر إلى المعتصم فحبسه في أزج ببستان بسر من رأى. {cite:muruj-al-dhahab p.443-444}
 
-وتضاربت الأقوال في مصيره: قيل قُتل بالسم، وقيل نقب أتباعه الأزج وأخرجوه فانقطع خبره. ويذكر المسعودي أن كثيراً من الزيدية يزعمون أنه لم يمت وأنه مهدي هذه الأمة. {cite:muruj-al-dhahab p.443-444}
+## نظرة عامة
+محمد بن القاسم بن علي بن عمر بن علي بن علي بن الحسين. تصفه التقارير بأنه متدين ورقي في الكوفة.
+
+## الهروب والسجن
+أخافه المعتصم في عام 219 ه، ففر إلى خراسان وتحرك بين مرو وسرخس وطالبان وناسا، وتبعه الكثير من الناس. ثم حمله عبد الله بن طاهر إلى المعتصم، الذي سجنه في قبو في حديقة سامراء. {cite:muruj-al-dhahab p.443-444}
+
+## مصيره
+تختلف الروايات حول مصيره: يقال إنه قتل بالسم، ويقال إن أتباعه اخترقوا القبو وأخرجوه، وبعدها فقدت أثره. يقول المسعودي إن العديد من الزيديين يدعون أنه لم يمت وأنه المهدي لهذا المجتمع. {cite:muruj-al-dhahab p.443-444}

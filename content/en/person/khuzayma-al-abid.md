@@ -4,7 +4,7 @@ lang: en
 source_lang: ar
 translators: ["Claude Code, claude-fable-5-2, translation"]
 status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b45, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/130-131" }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b45, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/130-131" }
 ---
 ## Summary
 Khuzayma Abu Muhammad al-Abid. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 473 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], on pages 130–131; the state that prevailed on him was leaving off his own choice and constant helplessness and need. The nisba in the heading is garbled in the scan and is not recorded. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/130-131}

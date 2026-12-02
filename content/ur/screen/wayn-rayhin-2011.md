@@ -2,10 +2,11 @@
 id: screen/wayn-rayhin-2011
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/wayn-rayhin-2011.md}
 ---
-## خلاصہ
-«کہاں جا رہے ہو» ایک مزاحیہ فلم ہے جو 2011ء میں لبنان اور فرانس کی پروڈکشن میں بنی، جسے [[person/nadine-labaki|نادین لبکی]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/nadine-labaki|نادین لبکی]]، [[person/adel-karam|عادل کرم]]، [[person/karin-dor|کارین ڈور]] اور [[person/frederick-stafford|فریڈرک اسٹافورڈ]] شامل ہیں۔ نادین لبکی کی فلم جو ایک لبنانی گاؤں کے بارے میں ہے جہاں مسلمان اور عیسائی ایک ساتھ رہتے ہیں اور اس کی عورتیں فرقہ وارانہ فتنے کو ناکام بنانے کے لیے متحد ہو جاتی ہیں؛ ٹورنٹو فیسٹیول میں بڑا انعام۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"ہم اب کہاں جا رہے ہیں؟" ایک کامیڈی ہے جو 2011 میں ریلیز ہوئی، لبنان اور فرانس میں تیار کی گئی، اور ہدایت کاری کی [[person/nadine-labaki|نادین لبکی]]. اس کے سب سے نمایاں کھلاڑیوں میں شامل ہے [[person/nadine-labaki|نادین لبکی]], [[person/adel-karam|عادل کرم]], [[person/karin-dor|کیرن ڈور]] و [[person/frederick-stafford|فریڈرک اسٹافورڈ]]. نادین لبکی کی فلم جو ایک لبنانی گاؤں کے بارے میں ہے جہاں مسلمان اور عیسائی ایک ساتھ رہتے ہیں، جہاں خواتین فرقہ وارانہ تنازعہ ختم کرنے کے لیے متحد ہوتی ہیں؛ ٹورنٹو فیسٹیول میں ایک عظیم انعام۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-اس کے ریکارڈ شدہ انعامات اور اعزازات میں شامل ہیں: François Chalais Prize۔ {cite:wikidata}
+وہاں درج ایوارڈز اور اعزازات میں فرانسوا شیلے ایوارڈ بھی شامل ہے۔ {cite:wikidata}

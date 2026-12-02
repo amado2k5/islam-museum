@@ -2,15 +2,16 @@
 id: work/the-day-the-night-the-dawn-the-dusk-nusrat
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/the-day-the-night-the-dawn-the-dusk-nusrat.md}
 ---
 
 ## خلاصہ
-یہ [[person/nusrat-fatih-ali-khan|نصرت فتح علی خان]] کا قوالی البم ہے، جو شاناشی سے ان کے تین طویل کلاموں کے ساتھ جاری ہوا؛ مضمون اسے 1991 اور ویکی ڈیٹا 1990 کا بتاتا ہے۔ {cite:wikipedia-the-day-the-night-the-dawn-the-dusk-en} {cite:wikidata-the-day-the-night-the-dawn-the-dusk}
+"دن، رات، صبح، شام" پاکستانی گلوکارہ کا قوالی البم ہے [[person/nusrat-fatih-ali-khan|نصرت فتح علی خان]]، شاناشی کمپنی نے تین طویل ٹکڑوں میں شائع کیا جو انہوں نے کمپوز کیے تھے، ہر ایک پچپن منٹ پر محیط تھا۔ {cite:wikipedia-the-day-the-night-the-dawn-the-dusk-en} {cite:wikidata-the-day-the-night-the-dawn-the-dusk} مضمون میں اسے 1991 کی تاریخ دی گئی ہے، اسے 1990 میں وکی ڈیٹا میں رکھا گیا ہے، اور میوزیم دونوں تاریخوں کو ریکارڈ کرتا ہے۔ {cite:wikipedia-the-day-the-night-the-dawn-the-dusk-en} {cite:wikidata-the-day-the-night-the-dawn-the-dusk}
 
-## کلام
-«ہلکا ہلکا سرور»، «میرا پیا گھر آیا» اور «میں جانا جوگی دے نال»؛ واشنگٹن پوسٹ کے مطابق ان میں تصوف اور دل کے معاملات دونوں ہیں۔ {cite:wikipedia-the-day-the-night-the-dawn-the-dusk-en}
+## نظمیں
+"حلکہ حلکہ سورور" اٹھارہ منٹ میں، "میرا پیا گھر آیا" آٹھ منٹ میں، اور "میں جنا جوگی دے نال" ستائیس منٹ میں۔ {cite:wikipedia-the-day-the-night-the-dawn-the-dusk-en} واشنگٹن پوسٹ نے 1991 میں لکھا کہ اس کے بول صوفی ازم اور دل کے معاملات کو یکجا کرتے ہیں، گاتے ہیں، ورد کرتے ہیں اور دہراتے ہیں، جو قوالی کے جادو کو مسحور کن اور پاک کرنے والے جادو میں اضافہ کرتے ہیں اور زبان کی رکاوٹ کو ختم کرتے ہیں۔ {cite:wikipedia-the-day-the-night-the-dawn-the-dusk-en}
 
-## مراجع
-- انگریزی ویکیپیڈیا، نظرِ ثانی 1369394024۔ {cite:wikipedia-the-day-the-night-the-dawn-the-dusk-en}
-- ویکی ڈیٹا Q16247643۔ {cite:wikidata-the-day-the-night-the-dawn-the-dusk}
+## حوالہ جات
+- انگریزی ویکیپیڈیا مضمون، نظرثانی 1369394024 14 اگست 2026 کو۔ {cite:wikipedia-the-day-the-night-the-dawn-the-dusk-en}
+- وکی ڈیٹا آئٹم Q16247643۔ {cite:wikidata-the-day-the-night-the-dawn-the-dusk}

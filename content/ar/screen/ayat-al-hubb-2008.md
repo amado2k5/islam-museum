@@ -1,12 +1,12 @@
 ---
 id: screen/ayat-al-hubb-2008
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/screen/ayat-al-hubb-2008.md}
 ---
-
-## موجز
-«آيات الحب» فيلم عن حياة المسلمين المعاصرة صدر سنة 2008 من إنتاج إندونيسيا، من إخراج [[person/hanung-bramantyo|هانونغ برامانتيو]]. ومن أبرز ممثليه [[person/fedi-nuril|None]]، و[[person/carissa-putri|None]]، و[[person/rianti-cartwright|ريانتي كارترايت]]، و[[person/zaskia-adya-mecca|None]]، و[[person/melanie-putria-dewita-sari|None]]. فيلم إندونيسي مبني على رواية حبيب الرحمن الشيرازي عن طالب إندونيسي متدين في الأزهر وحبه؛ ظاهرة سينمائية غيّرت الدراما الإندونيسية نحو الرومانسية الدينية. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"آيات-آيات سينتا" هو فيلم عن الحياة الإسلامية المعاصرة، صدر عام 2008، وأنتج في إندونيسيا وإخراج [[person/hanung-bramantyo|هانونغ برامانتيو]]. من بين أبرز اللاعبين فيها [[person/fedi-nuril|لا شيء]], [[person/carissa-putri|لا شيء]], [[person/rianti-cartwright|ريانتي كارترايت]], [[person/zaskia-adya-mecca|لا شيء]] و [[person/melanie-putria-dewita-sari|لا شيء]]. فيلم إندونيسي مبني على رواية حبيب الرحمن الشيرازي يروي قصة طالب إندونيسي مكرس للأزهر وحبه؛ ظاهرة سينمائية حولت الدراما الإندونيسية إلى قصة حب دينية. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-العمل مسجّل في فهرس قاعة العرض مع بياناته وروابطه الخارجية.
+يدرج العمل في فهرس غرفة الإسقاط مع بياناته وروابطه الخارجية.

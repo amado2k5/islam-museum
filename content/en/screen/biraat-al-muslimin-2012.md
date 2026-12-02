@@ -1,11 +1,12 @@
 ---
 id: screen/biraat-al-muslimin-2012
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/screen/biraat-al-muslimin-2012.md}
 ---
 ## Overview
-"Innocence of Muslims" is a short polemical American film released in 2012, directed by [[person/nakoula-basseley-nakoula|Mark Basseley Youssef]]. Its leading performers include [[person/q57452166|None]] and [[person/q57452295|None]]. An American short film made by Nakoula Basseley Nakoula that insults the Prophet; it sparked protests and attacks in several countries in 2012 and became a legal and political case. {cite:wikidata}
+"The Innocence of Muslims" is a controversial American short film released in 2012, directed by [[person/nakoula-basseley-nakoula|Mark Basseley Youssef]]. Among its main players are [[person/q57452166|None]] and [[person/q57452295|None]]. An American short film directed by Nakoula Basseley Nakoula that insults the Prophet; it triggered protests and attacks in several countries in 2012 and became a legal and political issue. {cite:wikidata}
 
 ## Context and reception
-It provoked documented protests. {cite:wikidata} It was banned in Egypt, India, Pakistan, Indonesia, Malaysia, Russia and SG. {cite:wikidata}
+This has led to documented protests. {cite:wikidata} It has been banned in Egypt, India, Pakistan, Indonesia, Malaysia, Russia, and SG. {cite:wikidata}

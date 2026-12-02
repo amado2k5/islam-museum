@@ -2,12 +2,11 @@
 id: person/abu-said-al-baraqai
 lang: ur
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b61, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/146" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-said-al-baraqai.md}
 ---
 ## خلاصہ
-ابو سعید براقعی شام کے بڑے عارفین میں سے تھے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو نعیم]] نے «[[work/hilyat-al-awliya|حلیۃ الاولیاء]]» کی دسویں جلد میں ⁦(نمبر 510)⁩ صفحہ 146 پر ان کا ترجمہ لکھا ہے؛ چھپا ہوا نمبر 510 ہے، تسلسل میں 511۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}
+ابو سعید البرکی شام میں اللہ کے ممتاز ماہرین میں سے ایک تھے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو ہاں]] ان کے نام ایک نوٹس جلد دس میں وقف کیا گیا ہے [[work/hilyat-al-awliya|العولیہ حلیات]]، پرنٹ شدہ شمارہ 510، سیریل 511، صفحہ 146 پر۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}
 
-## عبادت میں مٹھاس
-احمد بن ابی الحواری ابو سعید براقعی سے نقل کرتے ہیں، جنہوں نے عبید اللہ بن زحر حداد سے، انہوں نے صالح مری سے، انہوں نے حوشب سے، اور انہوں نے حسن سے یہ قول روایت کیا: نماز، قرآن اور ذکر میں مٹھاس تلاش کرو؛ اگر پا لو تو آگے بڑھو اور خوش ہو جاؤ، اور اگر نہ پاؤ تو جان لو کہ دروازہ بند ہے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}
+## عبادت میں مہربانی
+احمد ابن ابی الحواری ابو سعید البرقاعی، عبید اللہ ابن زہر الحداد، صالح الموری، حوشاب، الحسن سے روایت کرتے ہیں: دعا، قرآن اور یاد دہانیوں میں مہربانی طلب کرو؛ اگر ملے تو جاری رکھو اور آزاد ہو جاؤ، اور اگر نہ ملے تو جان لو کہ دروازہ بند ہے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}

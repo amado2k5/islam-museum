@@ -2,11 +2,12 @@
 id: screen/qiyamat-uthman-2019
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/screen/qiyamat-uthman-2019.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/screen/qiyamat-uthman-2019.md}
 ---
-## Vue d'ensemble
-« Kuruluş : Osman » est une série dramatique historique sortie en 2019, produite en Turquie et réalisée par [[person/metin-gunay|Metin Günay]]. Parmi ses principaux acteurs figurent [[person/nurettin-sonmez|Nurettin Sönmez]], [[person/ragip-savas|Ragıp Savaş]], [[person/burak-ozcivit|Burak Özçivit]], [[person/saruhan-hunel|Saruhan Hünel]] et [[person/yurdaer-okur|Yurdaer Okur]]. Une série turque suivant Ertuğrul, Osman Ier et la fondation de l'État ottoman ; l'une des séries historiques les plus regardées au monde. {cite:wikidata} {cite:imdb}
+
+## Résumé
+« Osman the Founder » est une série dramatique historique sortie en 2019, produite par la Turquie et réalisée [[person/metin-gunay|par Metin Junay]]. Les acteurs les plus en vue ici [[person/nurettin-sonmez|parmi eux Nureddin Sonmez]], [[person/ragip-savas|Rağp Savaş]], [[person/burak-ozcivit|Burak Özcüyçüt]], Sürkhan Hünil [[person/saruhan-hunel|, et]] Yürdier Ökür. [[person/yurdaer-okur|]] Série turque affiliée à Ertugrul après Osman Ier et l'établissement de l'État ottoman ; c'est l'une des séries historiques turques les plus regardées au monde. {cite:wikidata} {cite:imdb}
 
 ## Contexte et réception
-Cette œuvre traite d'[[person/uthman-i-uthmani|Osman ibn Ertuğrul]], [[place/anatolia|de l'Anatolie]] et [[polity/ottoman-empire|de l'Empire ottoman]].
+Cet ouvrage traite [[person/uthman-i-uthmani|Osman ibn Ertugrul]], [[place/anatolia|Anatolie]], et [[polity/ottoman-empire|Ottoman Empire]].

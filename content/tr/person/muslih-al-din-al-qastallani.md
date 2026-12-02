@@ -2,14 +2,14 @@
 id: person/muslih-al-din-al-qastallani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muslih-al-din-al-qastallani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/muslih-al-din-al-qastallani.md}
 ---
 
-## Muslih al-Din al-Qastalani al-Rumi
+## Müslüman el-Din el-Kala'ani el-Rumi
 
-Muslih al-Din Mustafa al-Qastalani, el-Rumi el-Hanafi, Romalıların sadık hizmetkarlarından biriydi; Mele Hidr Bey'e hizmet etti ve bazı okullarda ders verdi. Sultan Muhammed Han Konstantinopolis'te sekiz okulu inşa ettiğinde, ona bunlardan birini verdi. Çalışmayı ve öğretmeyi hiç bırakmadı; öyle ki, sekiz okulun tamamı verilirse her gün üç ders verebileceğini iddia etti {cite:shadharat-dhahab p. 427}.
+Muslih al-Din Mustafa al-Qala'ani al-Rumi al-Hanafi, Anadolu mollalarından biriydi. Mele Khadir Beg bazı dini okullarda görev yaptı ve ders verdi. Sultan Muhammed Han Konstantinopolis'te sekiz okulu inşa ettiğinde ona bunlardan birini verdi. Hiç çalışmayı ve öğretmeyi bırakmadı ve sekiz okulun tamamını verirse her birinde günde üç ders verebileceğini iddia etti {cite:shadharat-dhahab p. 427}.
 
-Daha sonra üç kez Prusya'nın yargıcı, ardından Edirne'nin ve ardından Konstantinopolis'in yargıcı olarak görev yaptı ve ardından Sultan Mehmed onu askeri yargıç olarak atadı. İnsanları gizlemedi ve her durumda gerçeği söyledi, bu yüzden vezir Muhammed Paşa el-Karmani için durum o kadar zorlaştı ki, askeri yargıyı Rum ve Anadolu yargıcı arasında paylaştırmayı önerdi; Bayezid II'nin döneminde görevden alındı ve ona yüz dirhem {cite:shadharat-dhahab p. 427-428} atandı.
+Daha sonra Bursa'da üç kez yargıç, ardından aynı sayıda kez Edirne'de ve ardından Konstantinopolis'te yargıç olarak atandı. Sultan Mehmed daha sonra onu askeri yargıç olarak atadı. İnsanların yanında parmak uçlarında hareket etmedi ve her zaman doğruyu söyledi. Bu durum, ordudaki yargıç pozisyonunun Rumli ve Anadolu yargıcı arasında bölünmesini öneren vezir Muhammed Paşa el-Karmani'nin hayatını zorlaştırdı. Bayezid II'nin saltanatı sırasında görevinden alındı ve günlük yüz dirhem ödenek tahsis edildi {cite:shadharat-dhahab p. 427-428}.
 
-El-Kâkib el-Seyre'de şöyle der: El-Kastalani düzenli olarak haşiş ve keif tüketirdi, ancak bilgi konusunda son derece zekiydi, hatta ders verecek kadar zekiydi. İbn Sina'nın geceleri ders çalıştığını bildirdi. Çalışma ve yargı takıntısı nedeniyle derlemeye önem vermedi, ancak inanç açıklaması üzerine kenar notlar yazdı, yedi konuyu anlattı ve bunları açıkladı, ayrıca Sadr al-Şeri'nin geliştirdiği ve Mela Ali el-Arabi'nin kenar notlarını çürüttüğü dört giriş üzerine kenar notları yazdı. O yıl İstanbul'da öldü ve Ebu Eyyub el-Ensari'nin yanına defnedildi {cite:shadharat-dhahab p. 428}.
+'Yürüyen Yıldızlar' kitabının yazarı, el-Kstallani'nin zekasına, bilim bilgisine ve hızlı tartışmasına rağmen haşiş ve afyon kullandığını söyler. İbn Sina'nın "El-Şifa" kitabını birkaç gecede okuduğunu belirtir. Kitap yazmakla ilgilenmiyordu çünkü öğretmek ve bilgelikle meşguldü, ancak inanç açıklaması üzerine yorumlar, yedi problemi listeleyen ve açıklayan bir risale ile Mela Ali el-Arabi'nin slaytlarına yanıt verdiği Sadr al-Şeria'nın dört girişine dair bir yorum yazdı. O yıl İstanbul'da öldü ve Ebu Eyyub el-Ensari'nin yanına defnedildi {cite:shadharat-dhahab p. 428}.

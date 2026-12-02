@@ -2,10 +2,11 @@
 id: screen/usama-2003
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/usama-2003.md}
 ---
-## خلاصہ
-«اسامہ» ایک فلم ہے جو 2003ء میں افغانستان اور ایران کی پروڈکشن میں بنی، جسے [[person/siddiq-barmak|صدیق برمک]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/marina-golbahari|مارینا گولبہاری]] شامل ہیں۔ صدیق برمک کی افغان فلم، طالبان کے بعد پہلی افغان فلم، جو ایک لڑکی کے بارے میں ہے جو طالبان کے دور میں اپنے خاندان کو پالنے کے لیے اسامہ کا نام اختیار کرتی ہے؛ اس نے گولڈن گلوب جیتا۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"اسامہ" ایک فلم ہے جو معاصر اسلامی زندگی کے بارے میں ہے، جو 2003 میں ریلیز ہوئی۔ یہ فلم افغانستان اور ایران میں مشترکہ طور پر تیار کی گئی اور ہدایت کاری میں [[person/siddiq-barmak|برمک کا دوست]]. [[person/marina-golbahari|مارینا گلبہاری]] وہ مرکزی کردار ادا کرتے ہیں۔ طالبان کے اقتدار سنبھالنے کے بعد صادق برمک کی ہدایت کاری میں بننے والی پہلی افغان فلم، ایک نوجوان لڑکی کی کہانی بیان کرتی ہے جو اپنے خاندان کی کفالت کے لیے لڑکے کا روپ دھارے ہوئے ہے۔ اس فلم نے گولڈن گلوب ایوارڈ جیتا۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام اپنی تفصیلات اور بیرونی روابط کے ساتھ اسکریننگ ہال کی فہرست میں درج ہے۔
+یہ کام شو روم گائیڈ میں اس کے ڈیٹا اور بیرونی روابط کے ساتھ درج ہے۔

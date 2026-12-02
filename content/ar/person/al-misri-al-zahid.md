@@ -1,17 +1,18 @@
 ---
 id: person/al-misri-al-zahid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-misri-al-zahid.md}
 ---
-## موجز
-أبو الحسن علي بن محمد بن أحمد، المعروف بالمصري الزاهد. أصله من سامراء، وانتقل إلى مصر ثم عاد إلى بغداد {cite:fihrist-ibn-al-nadim p. 263}.
+## نظرة عامة
+أبو الحسن علي بن محمد بن أحمد، المعروف بالمصري الزاهد. كان أصلا من سامراء، انتقل إلى مصر، ثم عاد إلى بغداد. {cite:fihrist-ibn-al-nadim p. 263}
 
-## سيرته
-ولد بسامراء سنة 257هـ وتوفي سنة 330هـ. ويصفه ابن النديم بأنه ورع زاهد فقيه عارف بالحديث {cite:fihrist-ibn-al-nadim p. 263}.
+## حياته
+ولد في سامراء عام 257 ه وتوفي في 330 ه. يصفه ابن النديم بأنه تقي وزاهد وفقيه ويعرف الأحاديث. {cite:fihrist-ibn-al-nadim p. 263}
 
 ## كتبه
-في الزهد «الكتاب الكبير» ويحتوي على أربعين كتاباً، منها قيام الليل والمراقبة والصمت والخوف والتوبة والصبر والإخلاص. وفي الفقه كتب في المناسك والطهارة والصلاة والفرائض والزكاة والصيام، وكتاب في فضل الفقر على الغنى {cite:fihrist-ibn-al-nadim p. 263}.
+كتب عن الزهد "الكتاب العظيم"، الذي يحتوي على أربعين كتابا، من بينها الصلاة الليلية، اليقظة، الصمت، الخوف، التوبة، الصبر والصدق. في الفقه كتب عن طقوس الحج، الطهارة، الصلاة، حصص الميراث، الصدقة والصيام، وكتابا عن تفوق الفقر على الثروة. {cite:fihrist-ibn-al-nadim p. 263}
 
 ## ملاحظات للباحثين
-- مصدر واحد هو الفهرست؛ والتواريخ تحتاج إلى مصدر ثان.
+- المصدر الوحيد هو "الفريست"؛ التواريخ تحتاج إلى مصدر ثان.

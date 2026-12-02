@@ -1,11 +1,13 @@
 ---
 id: screen/tukang-bubur-naik-haji-2012
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/screen/tukang-bubur-naik-haji-2012.md}
 ---
-## Overview
-"Tukang Bubur Naik Haji" is a series about contemporary Muslim life, released in 2012, produced in Indonesia, directed by [[person/ucik-supra|None]]. Its leading performers include [[person/mat-solar|None]], [[person/uci-bing-slamet|None]], [[person/nani-widjaja|None]], [[person/citra-kirana|None]] and [[person/andi-arsyil-rahman|None]]. A long Indonesian series about a poor porridge seller who saves up for the hajj; one of the longest-running and most popular Indonesian religious dramas during Ramadan. {cite:wikidata}
+
+## Summary
+"Seller of Porridge Goes on Hajj" is a 2012 Indonesian television series about contemporary Muslim life, directed by [[person/ucik-supra|None]]. The main cast includes [[person/mat-solar|None]], [[person/uci-bing-slamet|None]], [[person/nani-widjaja|None]], [[person/citra-kirana|None]], and [[person/andi-arsyil-rahman|None]]. This long-running Indonesian drama tells the story of a poor porridge seller who saves up to perform the Hajj pilgrimage; it is one of the longest-running and most popular Indonesian religious dramas, especially during Ramadan. {cite:wikidata}
 
 ## Context and reception
-The work is listed in the screening room index with its data and external links.
+These works are listed in the exhibition space catalog along with their data and external links.

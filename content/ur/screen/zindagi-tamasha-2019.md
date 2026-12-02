@@ -2,10 +2,11 @@
 id: screen/zindagi-tamasha-2019
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/zindagi-tamasha-2019.md}
 ---
-## خلاصہ
-«زندگی تماشا» ایک فلم ہے جو 2019ء میں پاکستان میں بنی، جسے [[person/sarmad-sultan-khoosat|None]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/samiya-mumtaz|سمعیہ ممتاز]]، [[person/eman-suleman|None]]، [[person/adeel-afzal|None]]، [[person/nadia-afghan|None]] اور [[person/mehar-bano|None]] شامل ہیں۔ ایک پاکستانی فلم جو ایک مذہبی عالم کے بارے میں ہے جسے شادی کی تقریب میں ناچتے ہوئے ریکارڈ کیا جاتا ہے اور معاشرہ اسے بدنام کر دیتا ہے؛ مذہبی اعتراضات کی وجہ سے اس کی نمائش ملتوی ہوئی، پھر یہ آسکر کے لیے پاکستانی فلم بنی۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"زندقی تماشہ" ایک فلم ہے جو معاصر اسلامی زندگی کے بارے میں ہے، جو 2019 میں ریلیز ہوئی، پاکستان میں تیار کی گئی، اور ہدایت کاری میں [[person/sarmad-sultan-khoosat|کچھ نہیں]]. اس کے سب سے نمایاں کھلاڑیوں میں شامل ہے [[person/samiya-mumtaz|سامیہ ممتاز]], [[person/eman-suleman|کچھ نہیں]], [[person/adeel-afzal|کچھ نہیں]], [[person/nadia-afghan|کچھ نہیں]] و [[person/mehar-bano|کچھ نہیں]]. ایک پاکستانی فلم جو ایک مذہبی شخص کے گانے کے بارے میں ہے، ایک شادی میں رقص کرتے ہوئے فلمائی گئی ہے، جسے معاشرہ بدنام کرتا ہے؛ اس نے مذہبی اعتراضات کو جنم دیا جس کی وجہ سے اس کی نمائش میں تاخیر ہوئی، اور بعد میں یہ پاکستان کی آسکر کی درخواست بن گئی۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-اس پر تحریکِ لبیک پاکستان نے اعتراض کیا؛ جنوری 2020ء سے ریلیز میں تاخیر ہوئی۔ {cite:wikidata}
+رجسٹرڈ اعتراضات میں: تحریک لبک پاکستان؛ اشاعت جنوری 2020 سے تاخیر کا شکار۔ {cite:wikidata}

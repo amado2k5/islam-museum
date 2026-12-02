@@ -2,10 +2,11 @@
 id: person/yazid-al-raqqashi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/yazid-al-raqqashi.md}
 ---
-## خلاصہ
-ایک راوی اور ہم نشین جن کا ذکر مسعودی کے ہاں آتا ہے۔ ایک رات ابو العباس کی محفل میں انھیں حکم ملا کہ جو سب سے دلچسپ بات سنی ہو وہ بیان کریں، تو انھوں نے بنو ہاشم کے بارے میں ایک واقعہ چنا۔ {cite:muruj-al-dhahab p. 257-261}
+## جائزہ
+یزید الرقاشی، رسول اور برکتوں کے ساتھ، ان کا نام المسعودی میں ہے۔ ایک رات، انہوں نے ابو العباس سے بات کی، جس نے ان سے کہا کہ وہ سب سے خوبصورت باتیں بیان کریں جو انہوں نے سنی ہیں، اور انہوں نے بنی ہاشم کے بارے میں ایک رپورٹ منتخب کی۔ {cite:muruj-al-dhahab p. 257-261}.
 
-## حکایت
-وہ ایک تنوخی شخص کا قصہ سناتے ہیں جو بنو عامر بن صعصعہ کے ہاں ٹھہرا تھا۔ قبیلے کی ایک لڑکی نے اس کی ہجو کی، ہر اس قبیلے کی ہجو کے ساتھ جس سے وہ نسبت رکھتا تھا، یہاں تک کہ وہ تنوخی ہونے کا اقرار کر بیٹھا۔ اس روایت کو بہلول بن عباس نے ہیثم بن عدی سے نقل کیا ہے۔ {cite:muruj-al-dhahab p. 257-261}
+## کہانی
+انہوں نے تانوخ کے ایک شخص کی کہانی سنائی جو بنی امیر ابن سعد کے درمیان رہتا تھا۔ قبیلے کے عبدا نے ہر قبیلے کا مذاق اڑایا جسے وہ کمزور ہونے کا دعویٰ کرتا تھا، یہاں تک کہ اس نے اعتراف کیا کہ وہ تنوخ سے ہے۔ بہلول ابن عباس نے یہ کہانی الہیثم ابن عدی سے منتقل کی {cite:muruj-al-dhahab p. 257-261}.

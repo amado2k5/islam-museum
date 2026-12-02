@@ -2,11 +2,13 @@
 id: person/al-balkhi-al-faylasuf
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-balkhi-al-faylasuf.md}
 ---
-## خلاصہ
-البلخی الفیلسوف وہ شخصیت ہیں جن سے رازی نے فلسفہ پڑھا۔ وہ بلخ کے رہنے والے تھے، ملکوں ملکوں گھومے، اور فلسفے اور قدیم علوم کا اچھا علم رکھتے تھے۔ {cite:fihrist-ibn-al-nadim p.416}
+## جائزہ
+البلخی فلسفی، وہ شخص جس سے الرازی نے فلسفہ سیکھا۔ وہ بلخ سے تھا، ملک بھر میں وسیع سفر کیا، اور فلسفہ اور قدیم علوم کا اچھا علم رکھتا تھا۔ {cite:fihrist-ibn-al-nadim p.416}
 
-«الفہرست» کے مطابق کہا جاتا ہے کہ رازی نے ان کی کتابوں کا دعویٰ کیا۔ ابن الندیم نے ان کے ہاتھ کی تحریر میں کئی علوم پر بہت سا مواد دیکھا، جو مسودات اور ضابطوں کی شکل میں تھا، اور ان میں سے کوئی مکمل کتاب عام لوگوں تک نہیں پہنچی۔ کہا گیا ہے کہ ان کی کتابیں خراسان میں موجود ہیں، اور وہ رازی کے زمانے میں تھے۔ {cite:fihrist-ibn-al-nadim p.416}
+## ابن الندیم کیا کہتے ہیں
+"الفہرست" میں لکھا ہے کہ الرازی نے اس موضوع پر لکھنے کا دعویٰ کیا۔ ابن الندیم نے اپنے ہاتھوں میں کئی علوم، مسودے اور عمومی خاکے دیکھے، جن کے لیے کوئی مکمل کتاب شائع نہیں ہوئی۔ کہا جاتا ہے کہ ان کی کتابیں خراسان میں تھیں، اور وہ الرازی کے زمانے میں زندہ تھے۔ {cite:fihrist-ibn-al-nadim p.416}
 
-ان کا ذاتی نام اور ولادت و وفات کے سال درج نہیں، اس لیے ایک اضافی ماخذ درکار ہے۔
+ان کا ذاتی نام، پیدائش کے سال، اور وفات کے سال درج نہیں ہیں، اور ایک اضافی ماخذ کی ضرورت ہے۔

@@ -1,14 +1,15 @@
 ---
 id: person/mansur-al-daylami
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-01, source: content/es/person/mansur-al-daylami.md}
 ---
 
 ## Overview
-Mansur al-Daylami, amir of the pilgrimage in 317 AH. He led the pilgrims from Baghdad to Mecca. {cite:kamil-ibn-al-athir p.154}
+Mansur al-Daylami, emir of the pilgrimage in the year 317 of the Hijra. He led the pilgrims from Baghdad to Mecca. {cite:kamil-ibn-al-athir p.154}
 
 ## The pilgrimage of 317
-Ibn al-Athir relates that Abu Tahir al-Qarmati met them at Mecca on the day of Tarwiya. He and his companions plundered the wealth of the pilgrims and killed them, even in the Sacred Mosque and in the House itself, and they tore out the Black Stone. {cite:kamil-ibn-al-athir p.154} See [[person/abu-tahir-al-qarmati|Abu Tahir al-Qarmati]].
+Ibn al-Athir recounts that Abu Tahir al-Qarmati found them in Mecca on the day of Tarwiya. He and his companions looted the pilgrims' riches and killed them, even in the Holy Mosque and the House itself, and tore off the Black Stone. {cite:kamil-ibn-al-athir p.154} See [[person/abu-tahir-al-qarmati|Abu Tahir al-Qarmati]].
 
-The data hold no other report about Mansur, and his biography needs an additional source.
+The data contains no other report about Mansur, and his biography needs an additional source.

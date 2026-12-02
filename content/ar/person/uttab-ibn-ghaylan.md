@@ -1,14 +1,14 @@
 ---
 id: person/uttab-ibn-ghaylan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/uttab-ibn-ghaylan.md}
 ---
+## نظرة عامة
+عطاب بن غيلان الثكافي، الذي ذكره المسعودي في تقرير الوليد بن عقبة {cite:muruj-al-dhahab p.630}.
 
-## موجز
-عتاب بن غيلان الثقفي ذكره المسعودي في خبر الوليد بن عقبة. {cite:muruj-al-dhahab p.630}
+## ما يقال عنه
+يروي المسعودي أن الوليد بن عقبة كان قد قاد الناس في صلاة الفجر بأربع وحدات وهو مخمورا، ثم قال لهم: "هل تريدون أن أضيف المزيد لكم؟" رد عتاب بكلمات قاسية، قائلا إنه لم يتفاجأ إلا بمن أرسله إليهم كحاكم {cite:muruj-al-dhahab p.630}.
 
-## ما يروى عنه
-يروي المسعودي أن الوليد بن عقبة صلى بالناس الصبح أربع ركعات وهو ثمل، ثم قال لهم: أتريدون أن أزيدكم؟ فرد عليه عتاب بكلام قاس، وقال إنه لا يعجب إلا ممن بعثه إليهم والياً. {cite:muruj-al-dhahab p.630}
-
-نسبه وتاريخ حياته ودوره يحتاج إلى مصدر إضافي.
+نسبه، وتواريخ حياته، ودوره يتطلب مصدرا إضافيا.

@@ -1,16 +1,17 @@
 ---
 id: person/al-akhmimi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-akhmimi.md}
 ---
-## موجز
-عثمان بن سويد أبو ثري الأخميمي، من أخميم، قرية من قرى مصر. كان مقدماً في صناعة الكيمياء ورأساً فيها. {cite:fihrist-ibn-al-nadim p. 505}
+## نظرة عامة
+عثمان بن سويد أبو ثاري الأخميمي، من قرية أخميم في مصر. كان من كبار المعلمين ورئيسا في فن الكيمياء. {cite:fihrist-ibn-al-nadim p. 505}
 
-## صلته بابن وحشية
-كانت له مع ابن وحشية مناظرات ومكاتبات. {cite:fihrist-ibn-al-nadim p. 505}
+## علاقته بابن وحيشية
+كان له نقاشات ورسائل مع ابن وحيشية. {cite:fihrist-ibn-al-nadim p. 505}
 
-## كتبه
-يعدّ ابن النديم من كتبه: الكبريت الأحمر، والإبانة، والتصحيحات، وصرف التوهم عن ذي النون المصري، والتعليقات، وآلات القدماء، والحل والعقد، والتدبير، والتصعيد والتقطير، والجحيم الأعظم، ومناظرات العلماء ومفاوضاتهم. {cite:fihrist-ibn-al-nadim p. 505}
+## أعماله
+من بين كتبه يذكر ابن الندم: "الكبريت الأحمر"، "التوضيح"، "التصحيحات"، "طرد الشك من ذو النون المصري"، "التفسيرات"، "أدوات القدماء"، "الحل والتقييد"، "الإدارة"، "التماثل والتقطير"، "الجحيم العظيم"، و"نقاشات ونقاشات العلماء". {cite:fihrist-ibn-al-nadim p. 505}
 
-يحتاج إلى مصدر إضافي: لا تحدد البيانات زمانه.
+البيانات لا تحدد دورته، مما يتطلب مصدرا إضافيا.

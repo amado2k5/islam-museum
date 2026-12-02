@@ -2,10 +2,11 @@
 id: person/muhammad-ibn-husayn-al-zaghuli
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-ibn-husayn-al-zaghuli.md}
 ---
 ## جائزہ
-محمد بن الحسین بن محمد بن الحسین بن علی ازدی زاغولی حدیث کے حافظ، شافعی فقہا میں سے اور لغت و تفسیر کے عالم تھے۔ ان کی نسبت زاغول سے ہے جو مرو الروذ میں پنج دیہ کا ایک گاؤں ہے، وہیں پیدا ہوئے، پھر مرو میں مقیم رہے اور وہیں مشہور ہوئے۔ مدخل ان کے سال 472ھ سے 559ھ بمطابق 1080ء سے 1164ء بتاتا ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 101}۔
+محمد ابن الحسین ابن محمد بن الحسین ابن علی الازدی الزغولی: حدیث کے عالم، فقہ، شافعی عالم، لسانیات دان اور مفسر۔ ان کی نسل الزغول سے جڑی ہوئی ہے، جو مارو الراود کے گاؤں بنج دیح سے تعلق رکھتے ہیں، جہاں وہ پیدا ہوئے، پھر مارو میں آباد ہوئے اور وہاں مشہور ہوئے۔ ان کی سوانح حیات میں ان کی پیدائش اور وفات 472 اور 559 ہجری، یعنی 1080 اور 1164 عیسوی میں ذکر ہے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 101}.
 
-## تصانیف
-ان کی کتاب «قید الاوابد» چار سو سے زائد جلدوں میں ہے اور تفسیر، حدیث، فقہ اور لغت پر مشتمل ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 101}۔
+## ان کے کام
+انہوں نے چار سو سے زائد جلدوں پر مشتمل کتاب "دی رجسٹر آف سولز" لکھی، جس میں تفسیر، حدیث، فقہ اور زبان شامل ہے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 101}.

@@ -1,12 +1,13 @@
 ---
 id: person/mutarrif-ibn-abdallah
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/mutarrif-ibn-abdallah.md}
 ---
 
 ## Overview
-Mutarrif ibn Abdallah, a secretary who wrote a sermon-like letter to Umar ibn Abd al-Aziz, which al-Mas'udi includes. The data give nothing else about him; a second source is needed. {cite:muruj-al-dhahab p.175}
+Mutarrif ibn Abdallah, a secretary who wrote a sermon-type letter to Umar ibn Abd al-Aziz, contained in al-Mas'udi. The data provide nothing else about him; a second source is necessary. {cite:muruj-al-dhahab p.175}
 
 ## His letter
-He wrote to the caliph that this world is a house of punishment, in which whoever has no reason gathers wealth, and whoever has no knowledge is deceived. He advised him to be in it like one who treats a wound, and bears the harshness of the medicine out of fear of the consequence of the disease. {cite:muruj-al-dhahab p.175}
+He wrote to the caliph that this world is a house of punishment, where he who has no reason accumulates wealth, and where he who has no knowledge is deceived. He advised him to be there as one who heals a wound and endures the severity of medicine for fear of the consequences of illness. {cite:muruj-al-dhahab p.175}

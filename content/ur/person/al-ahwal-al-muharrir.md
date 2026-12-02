@@ -2,14 +2,15 @@
 id: person/al-ahwal-al-muharrir
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-ahwal-al-muharrir.md}
 ---
-## خلاصہ
-برامکہ کے موالی میں سے ایک شخص جو ان کے زمانے میں نمایاں ہوا، خط کے معانی اور اس کی شکلوں کا ماہر تھا۔ {cite:fihrist-ibn-al-nadim p. 21}
+## جائزہ
+ایک شخص جو برماکید خاندان کا ایجنٹ تھا، جو ان کے زمانے میں آیا اور خطاطی کے معانی اور شکلوں کو جانتا ہے۔ {cite:fihrist-ibn-al-nadim p. 21}
 
-## ان کے بارے میں مذکور
-انہوں نے خط کے رسوم اور قواعد پر کلام کیا اور اسے اقسام میں تقسیم کیا، اور سلطان کی طرف سے سرحدی بادشاہوں کو جانے والے نافذ خطوط طوماروں پر لکھا کرتے تھے۔ {cite:fihrist-ibn-al-nadim p. 21}
+## اس کے بارے میں کیا کہا جاتا ہے
+انہوں نے رسم و رواج اور تحریری قواعد کے بارے میں بات کی، انہیں اقسام میں تقسیم کیا، اور سلطان کی طرف سے سرحدوں کے بادشاہوں کو طویل طوماروں پر پابند خطوط لکھے۔ {cite:fihrist-ibn-al-nadim p. 21}
 
-ابن الندیم انہیں پیشے کی انتہا پر مگر میلے کچیلے بیان کرتے ہیں، اور اس کے باوجود نرم دل اور فیاض، جو کسی چیز سے بخل نہ کرتے۔ {cite:fihrist-ibn-al-nadim p. 21}
+ابن الندیم اسے دستکاری اور گندگی کی چوٹی پر پہنچنے والا بیان کرتے ہیں، لیکن وہ فیاض ہے اور کسی بھی طرح ہال کی طرف مائل نہیں ہوتا۔ {cite:fihrist-ibn-al-nadim p. 21}
 
-اضافی ماخذ درکار ہے: ڈیٹا میں ان کا نام اور وفات کی تاریخ درج نہیں۔
+میوزیم کے ڈیٹا میں ان کا نام یا سال وفات درج نہیں ہے، جس کے لیے اضافی ماخذ کی ضرورت ہے۔

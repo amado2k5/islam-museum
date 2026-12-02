@@ -2,10 +2,11 @@
 id: person/ishaq-ibn-hanbal
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ishaq-ibn-hanbal.md}
 ---
 ## جائزہ
-اسحاق بن حنبل بن ہلال بن اسد شیبانی کو صفدی امام احمد کے چچا کے طور پر درج کرتے ہیں۔ ان کی ولادت 161ھ میں اور وفات 252ھ میں ہوئی {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}۔
+اسحاق ابن حنبل بن ہلال بن اسد الشیبانی نے اپنی سوانح عمری امام احمد کے چچا کے طور پر بھی ذکر کیا ہے۔ وہ 161 ہجری میں پیدا ہوئے اور 252 ہجری میں وفات پا گئے {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}.
 
-## روایت اور شاگرد
-انہوں نے یزید بن ہارون اور ان کے طبقے سے سنا، اور ان سے ان کے بیٹے حنبل بن اسحاق اور دوسروں نے روایت کی {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}۔ صفدی کہتے ہیں کہ وہ ثقہ تھے، ان میں اور امام احمد میں تین سال کا فرق تھا، انہوں نے امام احمد کے اکثر مشائخ سے سنا، اور ابراہیم حربی اور امام احمد کے بیٹے عبداللہ نے ان سے روایت کی {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}۔
+## نسل اور اس کے طلبہ
+انہوں نے یزید ابن ہارون اور اپنے ہم جماعتوں کے ساتھیوں کے ساتھ ساتھ اپنے بیٹے حنبل ابن اسحاق اور دیگر لوگوں سے سنا جنہوں نے ان کی کہانیاں سنائیں {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}. الصفادی نے کہا کہ وہ قابل اعتماد ہیں، اور ان کے اور امام احمد کے درمیان تین سال کا وقفہ تھا۔ امام احمد کے زیادہ تر اساتذہ، نیز ابراہیم الحربی اور عبداللہ ابن امام احمد نے ان سے رابطہ کیا {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 267}.

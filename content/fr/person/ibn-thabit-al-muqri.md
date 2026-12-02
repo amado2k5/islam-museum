@@ -2,8 +2,8 @@
 id: person/ibn-thabit-al-muqri
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-thabit-al-muqri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/ibn-thabit-al-muqri.md}
 ---
 ## Résumé
 Al-Husayn ibn Ali ibn Thabit, Abu Abd Allah al-Muqri (m. 378 H), récitateur aveugle et auteur du poème sur les lectures des sept. {cite:muntazam-ibn-al-jawzi j.7 p.146}

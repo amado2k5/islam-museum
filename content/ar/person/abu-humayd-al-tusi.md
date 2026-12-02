@@ -1,17 +1,18 @@
 ---
 id: person/abu-humayd-al-tusi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-humayd-al-tusi.md}
 ---
-## موجز
-أبو حميد الطوسي من قادة أهل خراسان، يذكره المسعودي في خبر البيعة لأبي العباس. {cite:muruj-al-dhahab p. 241-242}
+## نظرة عامة
+أبو حمويض الطوسي، أحد قادة شعب خراسان، الذي ذكره المسعودي في تقرير الولاء لأبو العباس. {cite:muruj-al-dhahab p. 241-242}
 
-## لقاؤه بسابق الخوارزمي
-لقي أبو حميد سابقاً الخوارزمي في سوق الكناسة، فعلم منه مقتل إبراهيم الإمام، وأن الوصية لأخيه أبي العباس، وأنه في الكوفة. {cite:muruj-al-dhahab p. 241-242}
+## لقائه مع صبق الخوارزمي
+التقى أبو حميض بصبك الخوارزمي في سوق الكنساء، وعلم منه عن قتل إبراهيم الإمام، وأن الوصية كانت لأخيه أبو العباس، وأنه كان في الكوفة. {cite:muruj-al-dhahab p. 241-242}
 
-## البيعة
-أخبر أبو حميد أبا الجهم وموسى بن كعب، فمضوا مع سابق إلى أبي العباس، فبايعه أبو حميد وأكبّ يقبّل أطرافه، وأبو سلمة لا يعلم بذلك. {cite:muruj-al-dhahab p. 241-242}
+## الولاء
+أخبر أبو حميض أبو الجاحم وموسى بن كعب، فذهبا مع صبق إلى أبو العباس، فأبيعه أبو حميض وانحنى ليقبل أطراف ثوبه، بينما لم يكن أبو سلامة يعلم بذلك. {cite:muruj-al-dhahab p. 241-242}
 
-## ما يحتاج إلى مصدر
-اسمه الكامل وتاريخ ولادته ووفاته يحتاج إلى مصدر إضافي.
+## ملاحظات للباحثين
+- اسمه الكامل وتواريخ ميلاده ووفاته بحاجة إلى مصدر إضافي.

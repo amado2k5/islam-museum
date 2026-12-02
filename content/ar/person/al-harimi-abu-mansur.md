@@ -1,11 +1,12 @@
 ---
 id: person/al-harimi-abu-mansur
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-harimi-abu-mansur.md}
 ---
-## موجز
-أبو منصور الهارمي الحافظ المحدث الحنبلي؛ سمع الكثير ببغداد من ابن الأخضر وغيره وبحران من الرهاوي الحافظ وبحلب وبدمشق من أبي اليمن الكندي؛ قال ابن نقطة: سمع بالشام وبلاد الجزيرة وقرأ الكثير؛ وقال ابن رجب: له تاريخ كبير وفوائد وأجزاء ورسائل إلى السامري صاحب المستوعب ينكر عليه. {cite:shadharat-dhahab p. 227}
+## نظرة عامة
+أبو منصور الحريمي، حافظ المحدثين للحنبلي؛ سمع الكثير في بغداد من ابن الأخضر وآخرين، وفي حران من حافظ الروحوي، وفي حلب ودمشق من أبو اليمن الكيندي؛ قال ابن نقشة إنه سمع في سوريا والجزيرة وقرأ كثيرا؛ قال ابن رجب إن له تاريخ طويل وفويض وعجضة ورسائل إلى الساميري، مؤلف المستواب، تتوبخه. {cite:shadharat-dhahab p. 227}
 
 ## المستنصرية
-وذكر ابن الساعي أن المستنصر بالله لما بنى مدرسته رتب بدار الحديث بها شيخين: أحدهما أبو منصور هذا والثاني ابن النجار الشافعي صاحب التاريخ. {cite:shadharat-dhahab p. 227}
+يذكر ابن السعي أنه عندما بنى المستنصر مدرسته عين شيخين في دار الحديث: أحدهما هذا أبو منصور، والآخر ابن النجار الشافعي، مؤلف التاريخ. {cite:shadharat-dhahab p. 227}

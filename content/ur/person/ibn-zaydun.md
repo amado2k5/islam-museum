@@ -2,13 +2,15 @@
 id: person/ibn-zaydun
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-zaydun.md}
 ---
-## خلاصہ
-ابو الولید احمد بن عبد اللہ ابن زیدون الاندلسی المخزومی، شاعر اور قرطبہ کے معززین میں سے ایک تھے۔ {cite:nafh-tib-maqqari p.209-210}
 
-## ولادہ بنت المستکفی
-مقری ذکر کرتے ہیں کہ وہ [[person/wallada-bint-al-mustakfi|ولادہ بنت المستکفی]] سے محبت کرتے تھے اور ان کے بارے میں قصیدے اور مختصر نظمیں کہتے تھے۔ جب ولادہ کو معلوم ہوا کہ وہ اپنی سیاہ فام باندی کی طرف مائل ہو گئے ہیں تو اس نے انہیں لکھا: «اگر تم ہمارے درمیان محبت میں انصاف کرتے تو میری باندی سے محبت نہ کرتے»۔ اور اس نے انہیں "المسدس" کا لقب دیا۔ {cite:nafh-tib-maqqari p.209-210}
+## جائزہ
+ابو الولید احمد ابن عبداللہ ابن زیدون الاندلسی المخزومی ایک شاعر اور قرطبہ کے نمایاں شخصیات میں سے ایک تھے۔ {cite:nafh-tib-maqqari p.209-210}
 
-## آلِ عباد کے ہاں
-انہوں نے معتضد کو، جو معتمد کے والد تھے، سیب کا پہلا پھل تحفے میں بھیجا۔ {cite:nafh-tib-maqqari p.209-210}
+## پیدائش: المستکفی کی بیٹی
+المقری کہتے ہیں کہ وہ پہلے محبت کرتے تھے [[person/wallada-bint-al-mustakfi|پیدائش: المستکفی کی بیٹی]]، اور ان سے اپنی نظمیں اور اقتباسات لکھے۔ جب اسے احساس ہوا کہ وہ اس کے سیاہ فام غلام کی طرف مائل ہے، تو اس نے اسے لکھا: "اگر میں ہمارے درمیان محبت میں خوبصورت ہوتی، تو میں اپنے غلام کی خواہش نہ کرتی۔" اس نے اسے 'سکس گن' کا لقب دیا۔ {cite:nafh-tib-maqqari p.209-210}
+
+## خاندان عباد کے درمیان
+اس نے موسم کا پہلا سیب المعتاد کو دیا، جو اس کے زیر کفالت والے کے والد تھے۔ {cite:nafh-tib-maqqari p.209-210}

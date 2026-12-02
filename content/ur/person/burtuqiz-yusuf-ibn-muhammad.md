@@ -2,14 +2,14 @@
 id: person/burtuqiz-yusuf-ibn-muhammad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/burtuqiz-yusuf-ibn-muhammad.md}
 ---
-
-## خلاصہ
-برتقیز، جن کا نام یوسف بن محمد بن سلیمان بن عبداللہ تھا، کنیت ابو المحاسن اور نسبت زغوانی، تیونس کے زغوان کے حنفی فقیہ۔ موسوعہ بتاتی ہے کہ وہ اصولِ فقہ کے عالم تھے، تقیید ⁦(حواشی)⁩ میں خاص دلچسپی رکھتے تھے، اور انہوں نے شعر بھی کہے {cite:mawsuat-a3lam-ulama-adaba p.289}.
+## جائزہ
+برتقیز، جس کا نام یوسف بن محمد بن سلیمان بن عبداللہ تھا، ابو المحسن اور نساء الزغوانی کے بیٹے تھے، جو تیونس کے زغوان کے ایک حنفی فقیہ تھے۔ انسائیکلوپیڈیا میں ذکر ہے کہ وہ فقہ کے اصولوں کے عالم تھے، تحریر کی حدود پر توجہ دیتے تھے اور ماہر تصانیف لکھتے تھے۔ {cite:mawsuat-a3lam-ulama-adaba p.289}
 
 ## زندگی
-موسوعہ کے مطابق وہ تقریباً سنہ 1092ھ ⁦(1681ء)⁩ میں پیدا ہوئے اور سنہ 1148ھ ⁦(1735ء)⁩ میں وفات پائی {cite:mawsuat-a3lam-ulama-adaba p.289}.
+انسائیکلوپیڈیا کے مطابق، وہ تقریبا 1092 ہجری ⁦(1681 عیسوی)⁩ میں پیدا ہوئے اور 1148 ہجری ⁦(1735 عیسوی)⁩ میں وفات پا گئے۔ {cite:mawsuat-a3lam-ulama-adaba p.289}
 
-## نوٹ
-صفحے کے ڈیٹا میں ان کے اساتذہ، شاگردوں اور تصانیف کی تفصیلات دستیاب نہیں؛ اس کے لیے ایک اضافی ماخذ درکار ہے۔
+## نوٹس
+- صفحہ اس کے اساتذہ، طلبہ یا کام کے بارے میں کوئی تفصیل فراہم نہیں کرتا، جس کے لیے اضافی ذرائع درکار ہیں۔

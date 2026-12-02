@@ -2,12 +2,11 @@
 id: person/abu-karima-al-abdi
 lang: ur
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b57, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/141-142" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-karima-al-abdi.md}
 ---
 ## خلاصہ
-ابو کریمہ عبدی اپنے اوقات کی حفاظت کرتے اور ان کے ضائع ہونے پر افسوس کرتے تھے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو نعیم]] نے «[[work/hilyat-al-awliya|حلیۃ الاولیاء]]» کی دسویں جلد میں صفحات 141 اور 142 پر ان کا ترجمہ لکھا ہے؛ چھپا ہوا نمبر 498 ہے، تسلسل میں 499۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/141}
+ابو کریمہ العابدی نے ان کے کام کے اوقات کو قریب سے مانیٹر کیا اور ان کے نقصان پر افسوس کیا۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو ہاں]] ان کے نام ایک نوٹس جلد دس میں وقف کیا گیا ہے [[work/hilyat-al-awliya|العولیہ حلیات]]، پرنٹ نمبر 498، قطار 499، صفحات 141 اور 142 پر۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/141}
 
-## آدم کے بیٹے سے ان کا کلام
-عیسیٰ بن ہذیل ابو کریمہ سے نقل کرتے ہیں کہ وہ شام کے عبادت گزاروں میں سے تھے، اور کہا کرتے تھے: اے آدم کے بیٹے، تیری عمر کے باقی حصے کی کوئی قیمت نہیں۔ عیسیٰ بن ہذیل سے روایت کرنے والے راوی کا نام اسکین میں واضح نہیں، اس لیے سیاق کے مطابق درج کیا گیا ہے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/141} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/142}
+## اس نے آدم کے بیٹے سے کیا کہا
+عیسیٰ ابن الحضیل ابو کریمہ سے ذکر کرتے ہیں کہ وہ شام کے پیروکار تھے اور فرمائے: اے آدم کے بیٹے، تمہاری زندگی کا جو کچھ بچا ہے وہ انمول ہے۔ وہ مرسال جو عیسیٰ ابن الحدیل سے رپورٹ کرتا ہے، اس کا نام ڈیجیٹلائزیشن میں بمشکل پڑھا جا سکتا ہے؛ یہ یہاں ظاہر ہوتا ہے جیسا کہ سیاق و سباق میں واضح ہے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/141} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/142}

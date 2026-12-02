@@ -2,12 +2,14 @@
 id: work/hazar-afsan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/work/hazar-afsan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/work/hazar-afsan.md}
 ---
-## Ringkasan
-Sebuah buku Persia yang berarti 'seribu mitos,' dan menurut Ibn al-Nadim, itu adalah buku pertama yang membahas makna 'asmar'. {cite:fihrist-ibn-al-nadim p. 422-423}
+## Ikhtisar
+Sebuah buku berbahasa Persia berjudul "Seribu Kisah." Menurut Ibn al-Nadim, ini adalah buku pertama yang ditulis dengan gaya cerita (Asmar). {cite:fihrist-ibn-al-nadim p. 422-423}
 
-Ibn al-Nadim menceritakan bahwa seorang raja Persia biasa membunuh istrinya keesokan harinya setelah malam Sheherazade, sehingga ia menikahi Scheherazade. Ia mulai berbicara dengannya dan menceritakan kisah saat malam, sehingga Sherman terus menunggu hingga istrinya memiliki seorang putra darinya. Ia menunjukkan triknya, dan Shämman menoleh padanya. Disebutkan bahwa buku itu ditulis oleh Lahmani, putri Bahman. {cite:fihrist-ibn-al-nadim p. 422-423}
+## Cerita Bingkai
+Ibn al-Nadim menyebutkan bahwa seorang raja Persia membunuh istrinya keesokan harinya bersamanya. Kemudian ia menikah dengan Scheherazade. Dia mulai berbicara dengannya dan mengakhiri cerita itu di akhir malam, sehingga ia menjaga Scheherazade tetap hidup sampai ia melahirkan seorang putra; kemudian ia menceritakan rencananya, dan ia condong ke arah itu. Ibn al-Nadim juga menceritakan kisah lain bahwa buku itu ditulis untuk Humanay, putri Bahman. {cite:fihrist-ibn-al-nadim p. 422-423}
 
-Ibn al-Nadim mengatakan ia melihatnya secara keseluruhan dalam beberapa bagian, dan penilaiannya adalah bahwa itu adalah sebuah buku berjudul 'Ghath Barid al-Hadith.' Ini adalah penilaian Ibn al-Nadim, bukan keputusan museum. {cite:fihrist-ibn-al-nadim p. 422-423}
+## Pemerintahan Ibn al-Nadim
+Ibn al-Nadim mengatakan ia telah melihat semua ini beberapa kali, dan penilaiannya adalah bahwa itu adalah sebuah kitab "hadits dingin dan samar." Ini adalah penilaian Ibn al-Nadim, bukan pendapat museum. {cite:fihrist-ibn-al-nadim p. 422-423}

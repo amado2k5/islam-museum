@@ -1,13 +1,14 @@
 ---
 id: person/umar-ibn-al-ala
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-01, source: content/es/person/umar-ibn-al-ala.md}
 ---
 ## Overview
-Umar ibn al-Ala', a butcher of Rayy, who fought Sanbadh when he rose there, and who was appointed over Tabaristan in the caliphate of al-Mahdi {cite:futuh-buldan-maarif-1407}.
+Umar ibn al-Ala', a butcher of Rayy, who fought against Sanbadh when he rose up there, and who was appointed chief of Tabaristan in the caliphate of al-Mahdi {cite:futuh-buldan-maarif-1407}.
 
 ## His conduct
-He gathered a force and fought Sanbadh and acquitted himself. Jahwar ibn Marrar al-Ijli sent him to [[person/al-mansur|al-Mansur]], who drew him near and gave him a rank. Then he was appointed over Tabaristan, and was martyred there in the caliphate of [[person/al-mahdi|al-Mahdi]] {cite:futuh-buldan-maarif-1407}.
+He gathered an army and fought against Sanbadh, where he emerged victorious. Jahwar ibn Marrar al-Ijli sent him before [[person/al-mansur|al-Mansur]], who welcomed him and granted him a rank. Later, he was appointed governor of Tabaristan, where he died as a martyr during the caliphate of [[person/al-mahdi|al-Mahdi]] {cite:futuh-buldan-maarif-1407}.
 
-The entry needs an additional source: the data does not record the year of his death.
+The entry requires an additional source: the data does not record the year of his death.

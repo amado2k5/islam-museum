@@ -1,16 +1,17 @@
 ---
 id: person/abu-zayd-al-marwazi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abu-zayd-al-marwazi.md}
 ---
-## موجز
-أبو زيد محمد بن أحمد بن عبد الله المروزي فقيه من مرو، وهو صاحب [[person/abu-ishaq-ibrahim-al-marwazi|أبي إسحاق المروزي]]. مات بمرو في رجب سنة 371هـ. يصفه الشيرازي بأنه حافظ للمذهب حسن النظر، ويذكر شهرته بالزهد. {cite:tabaqat-fuqaha-abbas-1981 p.60}
+## نظرة عامة
+أبو زيد محمد بن أحمد بن عبد الله المروزي، فقيه مرو ورفيق [[person/abu-ishaq-ibrahim-al-marwazi|أبو إسحاق المرووازي]]. توفي في مرو في رجب عام 371 ه. يصفه الشيرازي بأنه حارس المدرسة بحكمة حسنة، ويذكر شهرته بالزهد. {cite:tabaqat-fuqaha-abbas-1981 p.60}
 
 ## شهادة معاصر
-ينقل الشيرازي عن أبي بكر البزار قوله إنه رافق الفقيه أبا زيد من نيسابور إلى مكة، وإنه لا يعلم أن الملائكة كتبت عليه خطيئة. {cite:tabaqat-fuqaha-abbas-1981 p.60}
+يقتبس الشيرازي من أبو بكر البازر الذي يقول إنه سافر مع الفقيه أبو زيد من نيشابور إلى مكة، وأنه لا يعلم بأي خطيئة سجلت الملائكة ضده. {cite:tabaqat-fuqaha-abbas-1981 p.60}
 
-## تلاميذه
-أخذ عنه أبو بكر القفال المروزي وفقهاء مرو. {cite:tabaqat-fuqaha-abbas-1981 p.60}
+## طلابه
+أخذ منه أبو بكر القفل المروازي وفقهاء مرو. {cite:tabaqat-fuqaha-abbas-1981 p.60}
 
-يشير محقق الكتاب في الحاشية إلى اختلاف في ضبط لقبه بين «البزاز» في الطبعة و«البزار» عند ابن خلكان. تاريخ الوفاة بالميلادي مشتق، ويحتاج إلى مصدر إضافي.
+يشير المحرر إلى اختلاف في طريقة نطق لقبه: "البازاز" في الطبعة و"البازر" في ابن خليقان. التاريخ الغريغوري مشتق ويحتاج إلى مصدر إضافي.

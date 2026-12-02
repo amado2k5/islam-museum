@@ -2,15 +2,15 @@
 id: person/al-ahwal-al-muharrir
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-ahwal-al-muharrir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/al-ahwal-al-muharrir.md}
 ---
-## Ringkasan
-Seorang pria dari Barmakid, para pengrajin yang muncul pada zamannya dan memahami makna serta bentuk kaligrafi. {cite:fihrist-ibn-al-nadim p. 21}
+## Ikhtisar
+Seorang pria yang merupakan agen keluarga Barmakid, yang muncul pada zamannya dan mengetahui makna serta bentuk kaligrafi. {cite:fihrist-ibn-al-nadim p. 21}
 
-## Apa yang disebutkan tentang dirinya
-Ia berbicara tentang gambar kaligrafi dan hukumnya serta mengkategorikannya, serta mengedit buku-buku yang dikeluarkan sultan kepada raja-raja wilayah di Tamir. {cite:fihrist-ibn-al-nadim p. 21}
+## Apa yang dikatakan tentang dia
+Ia berbicara tentang adat dan aturan penulisan, membaginya ke dalam beberapa jenis, dan menulis surat-surat terikat dari sultan kepada raja-raja perbatasan dalam gulungan panjang. {cite:fihrist-ibn-al-nadim p. 21}
 
-Ibn al-Nadim menggambarkannya sebagai seseorang yang berada di ujung keahlian dan kotoran, namun ia murah hati dan tidak layak untuk apa pun. {cite:fihrist-ibn-al-nadim p. 21}
+Ibn al-Nadim menggambarkan dia telah mencapai puncak kerajinan dan kotoran, namun dia murah hati dan tidak condong ke aula dalam bentuk apapun. {cite:fihrist-ibn-al-nadim p. 21}
 
-Perlu sumber tambahan: File data tidak menyebutkan nama atau tanggal kematiannya.
+Data museum tidak mencatat nama atau tahun kematiannya, sehingga memerlukan sumber tambahan.

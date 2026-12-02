@@ -1,12 +1,12 @@
 ---
 id: screen/brick-lane-2007
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/screen/brick-lane-2007.md}
 ---
-
-## موجز
-«بريك لين» فيلم عن حياة المسلمين المعاصرة صدر سنة 2007 من إنتاج بريطانيا، من إخراج [[person/sarah-gavron|None]]. ومن أبرز ممثليه [[person/tannishtha-chatterjee|تانيسهثا شاترجي]]، و[[person/satish-kaushik|ساتيش كاوشيك]]، و[[person/bernard-holley|برنارد هولي]]، و[[person/christopher-simpson|كريستوفر سيمبسون]]. فيلم بريطاني لسارة غافرون عن الرواية الشهيرة لمونيكا علي — زوجة بنغالية مسلمة في لندن تتنازعها الواجب والرغبة؛ أثار اعتراضات في مجتمع بريك لين عند تصويره. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"بريك لين" هو فيلم عن الحياة الإسلامية المعاصرة، صدر عام 2007، وأنتج في بريطانيا، وأخرجه [[person/sarah-gavron|سارة جافرون]]. من أبرز المؤدين فيها [[person/tannishtha-chatterjee|تانيشثا شاتيرجي]], [[person/satish-kaushik|ساتيش كوشيك]], [[person/bernard-holley|برنارد هولي]] و [[person/christopher-simpson|كريستوفر سيمبسون]]. فيلم بريطاني من إخراج سارة جافرون مقتبس من رواية مونيكا علي الشهيرة: زوجة مسلمة بنغلاديشية في لندن ممزقة بين الواجب والرغبة؛ أثار الفيلم اعتراضات في مجتمع بريك لين أثناء التصوير. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-العمل مسجّل في فهرس قاعة العرض مع بياناته وروابطه الخارجية.
+يدرج العمل في فهرس غرفة الفحص مع بياناته والروابط الخارجية.

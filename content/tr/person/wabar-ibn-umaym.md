@@ -2,14 +2,13 @@
 id: person/wabar-ibn-umaym
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/wabar-ibn-umaym.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/wabar-ibn-umaym.md}
 ---
+## Genel Bakış
+ve Al-Mas'udi'nin Muruj al-Dhahab'da bahsettiği gibi, soyu tükenmiş orijinal Araplardan biri olan Barr ibn Umaym {cite:muruj-al-dhahab p.456}.
 
-## Özet
-Barr ibn Umem, Muruj al-Dhahab'da Al-Mas'udi'nin bahsettiği gibi, kaybolduğu bilinen Araplar arasındaydı. {cite:muruj-al-dhahab p.456}
+## Rapor
+Mısırlı, soyunu Nuh'un oğlu Şem'in oğlu İram'ın oğlu Ludh'a kadar izler. Oğlu ve onu takip edenlerle birlikte ayrıldığını ve Acam kumları olarak bilinen Wabar adlı bir diyara yerleştiğini söyler. Onları intikam için vurduğu ve yeryüzündeki küstahlıkları yüzünden öldükleri belirtilir {cite:muruj-al-dhahab p.456}.
 
-## Haberler
-Al-Mas'udi onu Lawadh ibn Iram ibn Shem ibn Nuh'a kadar takip eder. Oğlu ve onu takip edenlerle birlikte seyahat ettiğini, bu yüzden 'Aal kumları olarak bilinen bir toprak ve çorak bir toprakta yerleştiğini söyler. Bir felaket yaşandığını ve topraktaki isyanları nedeniyle öldüklerini bildirir. {cite:muruj-al-dhahab p.456}
-
-Bu rapor sadece Al-Mas'udi'den ve ek bir kaynak gerektiriyor.
+Bu rapor yalnızca bu yayında yer alan Al-Masoudi'den ve ek bir kaynak gerektirmektedir.

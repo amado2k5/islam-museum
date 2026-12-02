@@ -1,15 +1,17 @@
 ---
 id: person/imran-ibn-hittan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/imran-ibn-hittan.md}
 ---
-## موجز
-عمران بن حطان الرقاشي شاعر خارجي. يذكره المسعودي في خبر الضربة التي أصابت علياً على يد ابن ملجم. {cite:muruj-al-dhahab p. 704-705}
 
-## الأبيات وردّها
-مدح عمران ضربة ابن ملجم ببيت معناه أنها ضربة رجل تقي لم يُرد بها إلا بلوغ رضوان الله. فعارضه القاضي أبو الطيب طاهر بن عبد الله الشافعي ببيت معناه أنها ضربة شقي أراد بها هدم أركان الإسلام. {cite:muruj-al-dhahab p. 704-705}
+## نظرة عامة
+عمران بن حيطان الرقاشي، شاعر خوارج. يذكره المسعودي في رواية الضربة التي أصابت علي على يد ابن الملجام. {cite:muruj-al-dhahab p. 704-705}
 
-عدّ المسعودي هذين البيتين من أشهر ما قيل في تلك الواقعة. {cite:muruj-al-dhahab p. 704-705}
+## الآيات وردها
+أشاد بضربة ابن الملجم في آية تعني أنها ضربة رجل تقي لا يقصد سوى الوصول إلى رضا الله. أجاب القاضي أبو الطيب طاهر بن عبد الله الشفي بآية تعني أنها ضربة من شخص حقير كان يهدف إلى تدمير أعمدة الإسلام. {cite:muruj-al-dhahab p. 704-705}
 
-تاريخ حياته غير مذكور في البيانات؛ يحتاج إلى مصدر إضافي.
+يعتبر المسعودي هاتين الآيتين من أشهر الأمور التي قيلت عن ذلك الحدث. {cite:muruj-al-dhahab p. 704-705}
+
+تواريخ حياته غير مسجلة في البيانات. يحتاجون إلى مصدر إضافي.

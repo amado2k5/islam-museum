@@ -1,11 +1,12 @@
 ---
 id: person/ibrahim-beg-basagic
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/ibrahim-beg-basagic.md}
 ---
 ## موجز
 
-إبراهيم بك باشاغيتش ⁦(تُوفي في 8 نوفمبر 1902)⁩ موظف وسياسي بوسني من نيفيسيني، من أسرة رضاباغيتش التي اتخذ فرعها في سراييفو اسمه من أبيه لطف الله بك الملقّب باشاغا.{cite:wikipedia-ibrahim-beg-basagic-cs} تلقّى علومه الإسلامية في مدرسة ترافنيك، ودخل الخدمة العثمانية موظفاً صغيراً ثم ترقّى إلى قائمقام، فخدم في ترافنيك ونيفيسيني وبيفا وفوتشا، وجلس مدة قصيرة في البرلمان العثماني في إسطنبول حيث نال وسام العثمانية.{cite:wikipedia-ibrahim-beg-basagic-cs} وسنة ميلاده متنازع عليها حتى داخل ترجمته الوحيدة: فصندوق معلوماتها وويكي بيانات يعطيان 25 مايو 1830، بينما تؤرخه فقرة أسرته فيها بسنة 1841.{cite:wikipedia-ibrahim-beg-basagic-cs}{cite:wikidata-ibrahim-beg-basagic}
+إبراهيم-بيك باشاغيتش ⁦(توفي في 8 نوفمبر 1902)⁩ كان موظفا حكوميا وسياسيا بوسنيا من نيفيسينيه، من عائلة ريدجيباغيتش، التي أخذ فرعها في سراييفو اسمه من والده لطف الله بيغ، المعروف باسم باشاغا. {cite:wikipedia-ibrahim-beg-basagic-cs} تلقى تدريبه في العلوم الإسلامية في مدرسة ترافنيك، ثم التحق بالخدمة العثمانية كموظف صغير وارتقى إلى منصب حاكم المنطقة ⁦(كيماكم)⁩، حيث جلس في ترافنيك، نيفيسينجي، بيفا، وفوجا، وجلس لفترة وجيزة في البرلمان العثماني في إسطنبول، حيث حصل على وسام عثمانية. {cite:wikipedia-ibrahim-beg-basagic-cs} سنة ميلاده محل جدل حتى في سيرته الذاتية فقط: حيث تشير معلوماته وويكيداتا إلى 25 مايو 1830، بينما تؤرخ فقرة العائلة من 1841 إلى 1902. {cite:wikipedia-ibrahim-beg-basagic-cs} {cite:wikidata-ibrahim-beg-basagic}
 
-وبعد الاحتلال النمساوي المجري سنة 1878 أعلن ولاءه للنظام الجديد وخدم قائمقاماً في ستولاتس وكونيتس، واستقر نهائياً في سراييفو سنة 1882.{cite:wikipedia-ibrahim-beg-basagic-cs} ومنذ 1883 عمل مفتش حسابات في لجنة الأوقاف الإقليمية التي أشرفت على الأوقاف الإسلامية الكثيرة في البوسنة، وفي 1893 صار رئيساً لها، وقلّدته الإمبراطورية وسام التاج الحديدي (1890) ووسام فرانتس يوزف (1898).{cite:wikipedia-ibrahim-beg-basagic-cs} ونظم أيضاً الشعر التركي باسم أدهم، وهو من زوجته ألماسة، حفيدة إسماعيل آغا تشنغيتش، والد صفوت بك باشاغيتش، مؤرخ النهضة البوسنية.{cite:wikipedia-safvet-beg-basagic-hr}{cite:wikipedia-ibrahim-beg-basagic-cs} مات في سراييفو ودُفن في مقبرة باكيي بعد صلاة الجنازة في جامع غازي خسرو بك.{cite:wikipedia-ibrahim-beg-basagic-cs}
+بعد الاحتلال النمساوي المجري عام 1878، أعلن ولائه للنظام الجديد وشغل منصب حاكم منطقة في ستولاتس وكونجيتش، واستقر بشكل دائم في سراييفو عام 1882. {cite:wikipedia-ibrahim-beg-basagic-cs} منذ عام 1883، كان مفتشا محاسبيا في لجنة الوقف الإقليمية، التي كانت تشرف على العديد من المؤسسات الإسلامية في البوسنة، وفي عام 1893 أصبح رئيسها؛ منحته الإمبراطورية وسام التاج الحديدي (1890) ووسام فرانز جوزيف (1898). {cite:wikipedia-ibrahim-beg-basagic-cs} كما كتب الشعر التركي تحت اسم إدم، ومن خلال زوجته ألمسا، حفيدة سمايل آغا تشينغيتش، كان والد صفيت-بيغ باشاغيتش، مؤرخ عصر النهضة البوسنية. {cite:wikipedia-safvet-beg-basagic-hr} {cite:wikipedia-ibrahim-beg-basagic-cs} توفي في سراييفو ودفن في مقبرة باكيجي بعد صلاة جنازة في مسجد غازي حسريف بيغ. {cite:wikipedia-ibrahim-beg-basagic-cs}

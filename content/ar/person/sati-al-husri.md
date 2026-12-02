@@ -1,13 +1,14 @@
 ---
 id: person/sati-al-husri
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/sati-al-husri.md}
 ---
-## موجز
-ساطع بن محمد هلال بن السيد مصطفى الحصري، من أسرة عربية من تجار حلب. عدّته موسوعة أعلام العلماء والأدباء من أبرز منظّري القومية العربية، وقد كتب في التربية والسياسة. {cite:mawsuat-a3lam-ulama-adaba}
+## نظرة عامة
+ساتي بن محمد هلال بن السيد مصطفى الحسري، من عائلة عربية من التجار في حلب. تعتبر موسوعة "موسوعة عالمة العلماء والأدبة" من أبرز المنظرين في القومية العربية، وكتب عن التعليم والسياسة {cite:mawsuat-a3lam-ulama-adaba}.
 
-## سنوات حياته
-تذكر الموسوعة مولده سنة 1880م ⁦(1298هـ)⁩ ووفاته سنة 1968م ⁦(1388هـ)⁩. {cite:mawsuat-a3lam-ulama-adaba}
+## تواريخها
+تشير الموسوعة إلى ولادته في عام 1880 ميلادي. ⁦(1298 ميلادي)⁩ ووفاته في عام 1968 ميلادي. ⁦(1388 ميلادي)⁩ {cite:mawsuat-a3lam-ulama-adaba}.
 
-تفاصيل حياته ومؤلفاته غير مدوّنة في بيانات المتحف بعد، وتحتاج إلى مصدر إضافي.
+لم يتم تسجيل حياته وأعماله بعد في بيانات المتحف، ويتطلب الاعتراف مصدرا إضافيا.

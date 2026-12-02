@@ -2,13 +2,14 @@
 id: work/malik-ibn-awf-jirana-praise
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/malik-ibn-awf-jirana-praise.md}
 ---
-## موجز
-[[person/malik-ibn-awf|مالک بن عوف نصری]] کے اشعار، جو انہوں نے اس وقت کہے جب نبی جعرانہ میں مسلمان ہو کر تشریف لائے؛ نبی نے ان کے اہل اور مال واپس کر دیے اور انہیں سو اونٹ دیے۔ {cite:ibn-hisham-saqqa}
+## جائزہ
+وہ اشعار جو انہوں نے تخلیق کیے [[person/malik-ibn-awf|ملک بن عوف النصری]] جب وہ باغ میں مسلمان بن کر نبی کے پاس آئے۔ نبی نے ان کے خاندان اور مال واپس کیے اور انہیں سو اونٹ دیے۔ {cite:ibn-hisham-saqqa}
 
-## سیاق
-یہ ذوالقعدہ 8ھ میں جعرانہ میں کہے گئے ⁦(یہ اخذ شدہ تاریخ ہے، اور ڈیٹا میں اس کی حیثیت روایت کی ہے)⁩۔ یہ [[event/distribution-of-hunayn-spoils|حنین کے غنائم کی تقسیم]] کا حصہ ہے، اور اس میں [[person/muhammad|نبی]] کا ذکر ہے۔ {cite:ibn-hisham-saqqa}
+## سیاق و سباق
+یہ آٹھویں صدی ہجری میں جارنا ⁦(اخذ شدہ تاریخ؛ ڈیٹا میں اس کی جگہ نقل و حمل کے لیے منتقلی ہے)⁩ میں مرتب کی گئی تھی۔ یہ [[event/distribution-of-hunayn-spoils|حنین کے مال غنیمت کی تقسیم]]، اور وہ ذکر کرتے ہیں [[person/muhammad|نبی]]. {cite:ibn-hisham-saqqa}
 
-## مطلع
-ڈیٹا کے مطابق مطلع کا مفہوم یہ ہے کہ شاعر نے لوگوں میں محمد جیسا کوئی نہ دیکھا اور نہ سنا۔ {cite:ibn-hisham-saqqa}
+## افتتاح
+ابتدائی جملہ، ریکارڈ کے مطابق، کہتا ہے: "میں نے کبھی کسی ایسے شخص کو تمام لوگوں میں نہیں دیکھا اور نہ سنا ہے، جیسے محمد۔" {cite:ibn-hisham-saqqa}

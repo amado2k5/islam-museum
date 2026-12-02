@@ -2,13 +2,13 @@
 id: person/yazdanbakht
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/yazdanbakht.md}
 ---
+## جائزہ
+یزدانبخت، عباسی خلافت میں مانیویوں کے رہنماؤں میں سے ایک {cite:fihrist-ibn-al-nadim p. 473}.
 
-## خلاصہ
-یزدانبخت عباسی دور میں مانوی مذہب کے نمایاں رہنماؤں میں سے تھے۔ {cite:fihrist-ibn-al-nadim p. 473}
+## المأمون کے ساتھ
+ابن الندیم نے ذکر کیا کہ المأمون نے اسے راے سے بلایا جب اس نے اسے محفوظ راستہ دیا، اور علماء نے اس پر غالب آ گئے۔ المأمون نے کہا: "مسلمان بنو، یزدانبخت۔" انہوں نے جواب دیا کہ المأمون ان میں سے ہے جو لوگوں کو اپنے عقائد ترک کرنے پر مجبور نہیں کرتے۔ المأمون نے کہا: "یقینا۔" {cite:fihrist-ibn-al-nadim p. 473}.
 
-## مامون کے ساتھ
-ابن ندیم روایت کرتے ہیں کہ مامون نے انھیں امان دے کر ری سے بلایا، تو متکلمین نے مناظرے میں انھیں لاجواب کر دیا۔ مامون نے کہا کہ اسلام قبول کر لو۔ یزدانبخت نے جواب دیا کہ آپ ان لوگوں میں سے ہیں جو لوگوں کو ان کا مذہب چھوڑنے پر مجبور نہیں کرتے۔ مامون نے اس کا اعتراف کیا۔ {cite:fihrist-ibn-al-nadim p. 473}
-
-مامون نے انھیں مخرم کے علاقے میں ٹھہرایا اور عوام کے ہجوم سے ان کی حفاظت کے لیے پہرے دار مقرر کیے۔ ابن ندیم انھیں فصیح زبان اور روانی سے بولنے والا بتاتے ہیں۔ {cite:fihrist-ibn-al-nadim p. 473}
+المأمون نے انہیں مخرم کے علاقے میں تعینات کیا اور ہجوم کے خوف سے ان پر محافظ تعینات کیے۔ ابن الندیم انہیں فصیح اور گفتگو میں فصیح قرار دیتے ہیں {cite:fihrist-ibn-al-nadim p. 473}.

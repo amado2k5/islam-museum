@@ -2,16 +2,17 @@
 id: person/ali-ibn-muhammad-al-ashmuni
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ali-ibn-muhammad-al-ashmuni.md}
 ---
-## خلاصہ
-علی بن محمد بن عیسیٰ بن یوسف الاشمونی القاہری قاہرہ کے شافعی فقیہ تھے۔ {cite:mawsuat-a3lam-ulama-adaba}
+## جائزہ
+علی ابن محمد ابن عیسیٰ ابن یوسف الاشمونی القاہری قاہرہ میں ایک شافعی فقیہ تھے۔ {cite:mawsuat-a3lam-ulama-adaba}
 
-## تعلیم
-موسوعہ اعلامِ علماء و ادباء بتاتی ہے کہ انہوں نے نووی کی «المنہاج»، سبکی کی «جمع الجوامع» اور ابن مالک کی «الخلاصہ الالفیہ» حفظ کی، اور اپنے زمانے کے کئی شیوخ سے علم حاصل کیا۔ {cite:mawsuat-a3lam-ulama-adaba}
+## اسے سکھاؤ
+"انسائیکلوپیڈیا آف پرواسٹینڈ اسکالرز اینڈ مین آف اسکالرز" میں کہا گیا ہے کہ انہوں نے "المنحاج" النواوی کی تحریر، "جامع الجوامی" السبکی کی اور "الخلصہ العلیہ" ابن ملک کی تحریر حفظ کی۔ وہ اپنے دور کے کئی شیخوں سے متاثر تھے۔ {cite:mawsuat-a3lam-ulama-adaba}
 
-## تاریخ
-موسوعہ ان کی پیدائش تقریباً سنہ 1435ء اور وفات تقریباً سنہ 1524ء بتاتی ہے۔ {cite:mawsuat-a3lam-ulama-adaba}
+## ان کی تقرریاں
+انسائیکلوپیڈیا ان کی پیدائش کا اندازہ تقریبا 1435 عیسوی اور وفات کو تقریبا 1524 عیسوی میں بتاتی ہے۔ {cite:mawsuat-a3lam-ulama-adaba}
 
 ## محققین کے لیے نوٹس
-- موسوعہ ثانوی مرجع ہے، اور دونوں تاریخیں تقریبی ہیں؛ اضافی مصدر درکار ہے۔
+- انسائیکلوپیڈیا ایک ثانوی حوالہ ہے اور تاریخیں تقریبی ہیں؛ اضافی ذرائع کی ضرورت ہے۔

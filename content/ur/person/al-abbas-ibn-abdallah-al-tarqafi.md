@@ -2,10 +2,11 @@
 id: person/al-abbas-ibn-abdallah-al-tarqafi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-abbas-ibn-abdallah-al-tarqafi.md}
 ---
 ## جائزہ
-عباس بن عبداللہ بن ابی عیسیٰ، ابو محمد ترقفی، حدیث کے راوی تھے۔ صفدی ان کی نسبت کا ضبط بتاتے ہیں: تا پر زبر، پھر را، پھر قاف پر پیش، پھر فا؛ اور وہ باکسائی کی نسبت کا بھی اضافہ کرتے ہیں {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 16 p. 375}۔
+عباس بن عبداللہ ابن ابی عیسیٰ، ابو محمد الترکافی، حدیث کے راویوں میں سے ایک ہیں۔ صفدی نے نسب کی تصدیق کی اور ذکر کیا کہ پہلے ان کے ساتھ فرمان بردار پر فتح کی گئی، پھر رع، پھر غاف کے ساتھ دمہ، پھر فع، اور بقاصی {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 16 p. 375} اس نے ذکر کیا کہ اس نے نیا صفت شامل کیا ہے۔
 
-## شہرت اور وفات
-صفدی خطیب بغدادی کا قول نقل کرتے ہیں کہ وہ ثقہ، نیک اور عبادت گزار تھے، اور یہ بھی کہ ان سے ابن ماجہ نے روایت کی۔ ان کی وفات 267ھ میں ہوئی {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 16 p. 375}؛ عیسوی تاریخ اخذ شدہ ہے، تقریباً 880ء۔
+## خبریں
+الصفدی روایت کرتے ہیں کہ الحتیبہ البغدادی نے کہا کہ وہ قابل اعتماد، سچے اور پرہیزگار تھے، اور وہ یہ بھی ذکر کرتے ہیں کہ ابن مجاح نے ان سے روایت کی۔ 267 ہجری {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 16 p. 375} وہ ہجری سال میں وفات پا گئے؛ گریگورین کیلنڈر میں منتقلی تقریبا سال 880 کے برابر ہے۔

@@ -2,7 +2,12 @@
 id: person/musaddad-ibn-musarhad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/musaddad-ibn-musarhad.md}
 ---
-## خلاصہ
-مسدد بن مسرہد نے امام احمد بن حنبل کو خط لکھا اور ان سے درخواست کی کہ وہ انہیں رسول اللہ کی سنت لکھ بھیجیں، جب خلقِ قرآن کے قول اور لوگوں کے اس میں اختلاف کی وجہ سے فتنے کا معاملہ ان پر مشکل ہو گیا۔ {cite:madkhal-ibn-badran-turki p.52} امام احمد نے خط پہنچنے پر کہا کہ وہ روئے، اور یہ کہ ان کا ساتھی گمان کرتا ہے کہ اس نے علم پر بہت سا مال خرچ کیا، حالانکہ وہ رسول اللہ کی سنت تک رہنمائی نہیں پا سکا۔ {cite:madkhal-ibn-badran-turki p.52} امام احمد نے انہیں ایک خط لکھا جس میں انہیں اللہ کے تقویٰ، سنت اور جماعت کی پابندی کی وصیت کی، اور حکم دیا کہ وہ قرآن پر کسی چیز کو ترجیح نہ دیں۔ {cite:madkhal-ibn-badran-turki p.53}
+
+## جائزہ
+مسعد ابن مصرحد نے امام احمد ابن حنبل کو خط لکھا کہ وہ رسول اللہ کی سنت ان کے لیے لکھیں، اس وقت جب مقدمے کا موضوع یہ دعویٰ بن گیا کہ قرآن تخلیق ہوا اور لوگ اس پر اختلاف رکھتے ہیں اور واضح نہیں تھا۔ {cite:madkhal-ibn-badran-turki p.52}
+
+## احمد نے جواب دیا
+جب پیغام پہنچا، احمد نے کہا کہ وہ رو پڑا، اور اس کے حامل نے دعویٰ کیا کہ اس نے علم پر بہت دولت خرچ کی، پھر بھی وہ رسول اللہ کی سنت تک نہیں پہنچ سکا۔ {cite:madkhal-ibn-badran-turki p.52} احمد نے انہیں ایک خط لکھا جس میں اللہ سے خوفزدہ رہنا، سنت اور جماعت کی پابندی کرنے اور قرآن پر فوقیت نہ رکھنے کی ہدایت دی۔ {cite:madkhal-ibn-badran-turki p.53}

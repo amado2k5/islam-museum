@@ -1,14 +1,16 @@
 ---
 id: person/al-malik-al-mansur-ali-ibn-aybak
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-malik-al-mansur-ali-ibn-aybak.md}
 ---
-## موجز
-الملك المنصور نور الدين علي بن المعز عز الدين أيبك. قتلت شجرة الدر أباه في الحمام ليلة الأربعاء رابع عشر ربيع الأول سنة 655هـ، فجلس المنصور على العرش يوم الخميس خامس عشر ربيع الأول، وعمره خمس عشرة سنة. {cite:khitat-maqrizi-1998 p.1916}
+## نظرة عامة
+الملك المنصور نور الدين علي بن المعز عز الدين أيبك. قتل شجر الدور والده في الحمام ليلة الأربعاء 14 ربيع الأول 655 ه. جلس المنصور على العرش يوم الخميس 15 ربيع الأول، وكان عمره خمسة عشر عاما {cite:khitat-maqrizi-1998 p.1916}.
 
-ويذكر المقريزي أن خاله الأمير سيف الدين الدود الجاشنكيري كان من أمراء أبيه، وأن قطز قبض عليه في ذي الحجة سنة 657هـ حين وثب على المنصور. {cite:khitat-maqrizi-1998 p.1530}
+## وفقا للمقريزي
+يقول المقريزي إن عمه من جهة الأم، الأمير سيف الدين دود الجشناكيري، كان أحد أمراء والده. عندما انتفض قطز على المنصور، اعتقل الدود في ذو الهجرة 657 ه {cite:khitat-maqrizi-1998 p.1530}.
 
-ويذكر أن مدة ولايته سنتان وثمانية أشهر وثلاثة أيام، وأن قطز خلعه يوم السبت رابع عشر ذي القعدة سنة 657هـ. {cite:khitat-maqrizi-1998 p.1916}
+ويقول إن حكم المنصور استمر سنتين وثمانية أشهر وثلاثة أيام، وأن قطز عزله يوم السبت 14 ذو القاعدة 657 ه {cite:khitat-maqrizi-1998 p.1916}.
 
-ويضيف ابن العماد أنه سُلطن بعد مقتل أبيه وله خمس عشرة سنة. {cite:shadharat-dhahab p.275-276}
+يضيف ابن العماد أنه تولى العرش بعد مقتل والده، وهو في الخامسة عشرة من عمره {cite:shadharat-dhahab p.275-276}.

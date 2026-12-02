@@ -1,17 +1,18 @@
 ---
 id: person/ali-ibn-muhammad-al-tanukhi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ali-ibn-muhammad-al-tanukhi.md}
 ---
-## موجز
-علي بن محمد بن أبي الفهم أبو القاسم التنوخي، من قبيلة تنوخ، ووالد أبي علي المحسن بن علي التنوخي. واسم أبيه داود بن إبراهيم بن تميم. {cite:mawsuat-a3lam-ulama-adaba}
+## نظرة عامة
+أبو القاسم علي بن محمد أبي الفحم التنوخي، من قبيلة تنوخ، ووالد أبو علي المحسن بن علي التنوخي. كان اسم والده داود بن إبراهيم بن تميم. {cite:mawsuat-a3lam-ulama-adaba}
 
-## عند المسعودي
-يسمّيه المسعودي أبا القاسم علي بن محمد بن داود بن فهم التنوخي الأنطاكي. وكان سنة 332هـ بالبصرة في جملة البريديين، وعارض ابن دريد في قصيدته المقصورة. {cite:muruj-al-dhahab p.674}
+## في المسعودي
+يسميه المسعودي أبو القاسم علي بن محمد بن داود بن فحم التنوخي الأنطاكي. في عام 332 ه كان في البصرة بين البحيرين، وعارض ابن درايد في قصيدة "المقصورة". {cite:muruj-al-dhahab p.674}
 
-## تاريخه
-تذكر موسوعة أعلام العلماء والأدباء ولادته سنة 278هـ ووفاته سنة 342هـ ⁦(نحو 891 و953م)⁩. {cite:mawsuat-a3lam-ulama-adaba}
+## التواريخ
+تذكر "موسوعة العلماء البارزين ورجال الأدب" ولادته عام 278 ه ووفاته في عام 342 ه ⁦(حوالي 891 و953 ميلادي)⁩. {cite:mawsuat-a3lam-ulama-adaba}
 
 ## ملاحظات للباحثين
-- الاسم يختلف بين المصدرين في نسب الجد؛ يحتاج إلى مصدر إضافي للترجيح.
+- يختلف المصدران حول اسم جده، ويتطلب الاختيار مصدرا إضافيا.

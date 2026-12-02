@@ -1,11 +1,12 @@
 ---
 id: person/al-sadidi-physician
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/al-sadidi-physician.md}
 ---
 ## موجز
-الشيخ السديد شيخ الطب بالديار المصرية شرف الدين عبد الله بن علي؛ أخذ الصناعة عن الموفق ابن المطين وخدم العاضد صاحب مصر ونال الحرمة والجاه العريض وعمر دهراً، وأخذ عنه نفيس الدين ابن الزبير. {cite:shadharat-dhahab p. 789}
+الشيخ الحقيقي، شيخ الطب في مصر، شرف الدين عبد الله بن علي؛ تعلم المهارات من المفاق بن المتين، وخدم العديد، حاكم مصر، وحقق قداسة ومكانة عظيمة، وعاش حياة طويلة، ودرس على يد نفيس الدين بن الزبير. {cite:shadharat-dhahab p. 789}
 
 ## ثروته
-حكى بعضهم أن الشيخ السديد حصل له في يوم ثلاثون ألف دينار، وحكى عنه ابن الزبير تلميذه أنه طهر ولد الحافظ لدين الله فحصل له من الذهب نحو خمسين ألف دينار؛ توفي سنة اثنتين وتسعين وخمسمائة. {cite:shadharat-dhahab p. 789}
+يروي بعض الناس أن الشيخ الصادق تلقى ثلاثين ألف دينار في يوم واحد، وابن الزبير، تلميذه، روى أنه طهر ابن حافظ الدين الله وحصل على حوالي خمسين ألف دينار من الذهب؛ توفي في عام خمسمائة واثنين وتسعين. {cite:shadharat-dhahab p. 789}

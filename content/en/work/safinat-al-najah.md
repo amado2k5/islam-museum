@@ -1,19 +1,20 @@
 ---
 id: work/safinat-al-najah
 lang: en
-source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/work/safinat-al-najah.md}
 ---
 
 ## Summary
-Safinat al-Najah in Shafi'i fiqh by Salim ibn Abdullah ibn Sumayr al-Hadrami (d. 1271 AH) — a prose primer gathering the first chapters of worship and dealings on the school; the beginner's text in the Hadramawt and Javanese schools {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+Safinat al-Najat fi Fiqh al-Shafi'iyyah by Salim ibn Abdullah ibn Samir al-Hadrami (died 1271 H) is a prose work that compiles the earliest acts of worship and transactions according to this school; a beginner text in the Hadramaut and Javanese schools {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## The author
-المؤلف: ابن سمير الحضرمي شافعي من مشايخ حضرموت وجاوة.
+## Author
+Author: Ibn Samir al-Hadrami al-Shafi'i, one of the sheikhs of Hadramaut and Java.
 
-## Commentaries and teaching
-عليها شروح منها كفاية المستفيد ونواهل العطار وكاشفة السجا {cite:al-mutun-al-ilmiyya-azhar}.
+## Explanation and Lessons
+This book contains commentaries such as Kifayat al-Mustafid, Nawahil al-Attar, and Shashifat al-Saja {cite:al-mutun-al-ilmiyya-azhar}.
 
-## For younger visitors
-Safinat al-Najah is the first Shafi'i fiqh book in the Hadramawt and Indonesian schools.
+## For young visitors
+The Ship of Salvation, the first Shafi'i fi'i book in Hadhramaut schools and Indonesia.
 

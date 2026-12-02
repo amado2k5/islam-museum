@@ -1,14 +1,15 @@
 ---
 id: person/al-hasan-ibn-ali-al-jawhari
 lang: en
-source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/al-hasan-ibn-ali-al-jawhari.md}
 ---
 ## Overview
-Al-Hasan ibn Ali ibn Muhammad, Abu Muhammad al-Jawhari, was a hadith scholar. Al-Zirikli reports that they said the height of the chain of transmission in the world came to him. His family was from Shiraz; he lived and died in Baghdad {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 202}.
+Al-Hasan ibn Ali ibn Muhammad, Abu Muhammad al-Jawhari, was a scholar of hadiths. Al-Zirikli reports that they said the top of the chain of transmission in the world reached him. His family was originally from Shiraz; he lived and died in Baghdad {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 202}.
 
-## Dictation and his compilation
-He dictated many sessions. Among the Chester Beatty manuscripts, number 3524, is al-Muntaqa min Hadith al-Jawhari, a manuscript {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 202}.
+## Dictation and its compilation
+He dictated numerous sessions. Among Chester Beatty's manuscripts, number 3524, is al-Muntaqa min Hadith al-Jawhari, a manuscript {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 202}.
 
 ## His years
-Al-A'lam gives his birth as 362 AH, marked with a question mark, which is 972 CE, and his death as 454 AH, 1062 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 202}.
+Al-A'lam indicates his birth in 362 H, marked by a question mark, that is, 972 AD, and his death in 454 H, 1062 AD {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 202}.

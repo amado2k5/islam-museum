@@ -1,11 +1,12 @@
 ---
 id: place/jazirat-al-arabiyya
 lang: ur
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/jazirat-al-arabiyya.md}
 ---
 ## جائزہ
-جزیرہ العربیہ خلیجِ فارس میں ایک چھوٹا جزیرہ ہے جس کا رقبہ ایک میل مربع سے کم ہے۔ یہ تقریباً 27 درجے 46 دقیقے شمالی عرض البلد اور 50 درجے 10 دقیقے مشرقی طول البلد پر واقع ہے، سعودی عرب کی سرزمین سے تقریباً 50 میل اور ایران کے ساحل سے تقریباً 60 میل دور۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 628}
+عربی جزیرہ نما عربی خلیج میں ایک چھوٹا سا جزیرہ ہے، جو تقریبا 27 ڈگری 46 منٹ شمال اور 50 ڈگری 10 منٹ مشرق میں واقع ہے۔ اس کا رقبہ ایک مربع میل سے بھی کم ہے اور یہ سعودی ساحل سے تقریبا 50 میل اور ایرانی ساحل سے تقریبا 60 میل دور ہے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 628}
 
-## محل وقوع اور دعوے
-یہ خلیج کے عرب کنارے پر پانچ جزیروں کے گروہ کُرین کا ایک جزیرہ ہے۔ یہ عام طور پر غیر آباد ہے، اور خلیج کی تین ریاستیں، سعودی عرب، کویت اور ایران، اس پر دعویٰ کرتی ہیں۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 628}
+## عہدہ اور ضروریات
+یہ جزیرہ پانچ جزیروں کے ایک گروپ کا حصہ ہے، کورین جزیرہ نما، جو عرب خلیج کے عرب جانب واقع ہے۔ یہ عام طور پر غیر آباد ہے، اور ہر ایک تین خلیجی ممالک—سعودی عرب، کویت، اور ایران—کا دعویٰ کرتا ہے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 628}

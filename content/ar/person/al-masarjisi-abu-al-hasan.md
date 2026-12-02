@@ -1,14 +1,15 @@
 ---
 id: person/al-masarjisi-abu-al-hasan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/al-masarjisi-abu-al-hasan.md}
 ---
 ## موجز
-أبو الحسن محمد بن علي بن سهل الماسرجسي فقيه شافعي، توفي سنة 383هـ {cite:tabaqat-fuqaha-abbas-1981 p. 61}.
+توفي أبو الحسن محمد بن علي بن سهل المسرجيسي، وهو فقيه شافي، في عام 383 ه {cite:tabaqat-fuqaha-abbas-1981 p. 61}.
 
-## التفقه والتدريس
-تفقه على [[person/abu-ishaq-ibrahim-al-marwazi|أبي إسحاق المروزي]] وخرج معه إلى مصر، وكان متقناً للمذهب {cite:tabaqat-fuqaha-abbas-1981 p. 61}. ودرّس بنيسابور وأخذ عنه فقهاؤها. وعليه تفقه القاضي أبو الطيب الطبري، شيخ الشيرازي {cite:tabaqat-fuqaha-abbas-1981 p. 61}.
+## الفقه والتعليم
+درس القانون تحت إشراف [[person/abu-ishaq-ibrahim-al-marwazi|أبو إسحاق المرووازي]] وسافر إلى مصر. كان ملما جدا بالمدرسة الفكرية {cite:tabaqat-fuqaha-abbas-1981 p. 61}. درس في نيشابور ودرس فقاهيه منه. لذلك، كان حكيم أبو الطيب الطبري، معلم الشيرازي {cite:tabaqat-fuqaha-abbas-1981 p. 61}، دراسة القانون.
 
 ## ملاحظات للباحثين
-- سنة الوفاة 383هـ عند الشيرازي، وفي حاشية المحقق أن ابن خلكان يذكر 384هـ {cite:tabaqat-fuqaha-abbas-1981 p. 61}.
+- وبحسب الشيرازي، كان عام الوفاة 383 ه، وفي حاشية المحرر ذكر ابن خليكن 384 ه. {cite:tabaqat-fuqaha-abbas-1981 p. 61}.

@@ -1,11 +1,12 @@
 ---
 id: person/muhammad-hayat-al-sindi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/muhammad-hayat-al-sindi.md}
 ---
 ## نظرة عامة
-محمد حياة بن إبراهيم السندي المدني، عالم بالحديث. مولده في السند، وإقامته ووفاته في المدينة المنورة. يذكر الزركلي وفاته سنة 1163 هـ الموافقة 1750 م ولا يذكر سنة مولده {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 111}.
+محمد حياة بن إبراهيم السندي المدني كان عالم الأحاديث. ولد في السند، وعاش وتوفي في المدينة. يذكر الزركلي وفاته عام 1163 ه، 1750 ميلادي، دون سنة ميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 111}.
 
-## مؤلفاته
-ذكر الزركلي من كتبه شرح الترغيب والترهيب للمنذري؛ ومقدمة في العقائد، مخطوطة؛ وتحفة المحبين، مخطوطة، في شرح الأربعين النووية؛ وشرح الحكم العطائية، مخطوط؛ ثم قال وغير ذلك {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 111}.
+## الأعمال
+يستشهد الزركلي من بين أعماله: شرحا على الترقية والطرب للمنذري؛ مقدمة على العقيدة، مخطوطة؛ فتح المحبين، في المخطوطة، تفسيرا على الأربعين حديثا للنواوي؛ وشرحا على الحكم العطية، بمخطوطة؛ ويضيف أن هناك تفسيرات أخرى {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 111}.

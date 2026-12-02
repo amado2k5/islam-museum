@@ -2,10 +2,12 @@
 id: screen/qiyamat-uthman-2019
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/qiyamat-uthman-2019.md}
 ---
+
 ## خلاصہ
-«بانی عثمان» ایک تاریخی ڈرامائی سیریز ہے جو 2019ء میں ترکی میں بنی، جسے [[person/metin-gunay|متین گوناے]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/nurettin-sonmez|نور الدین سونمز]]، [[person/ragip-savas|راغب صواش]]، [[person/burak-ozcivit|براق اوزجیوید]]، [[person/saruhan-hunel|صاروخان ہونل]] اور [[person/yurdaer-okur|یورداییر اوکور]] شامل ہیں۔ ارطغرل کی سیریز کا تسلسل جو عثمان اول اور سلطنت عثمانیہ کے قیام کی پیروی کرتی ہے؛ دنیا میں سب سے زیادہ دیکھی جانے والی ترک تاریخی سیریز میں سے۔ {cite:wikidata} {cite:imdb}
+"عثمان بانی" ایک تاریخی ڈرامہ سیریز ہے جو 2019 میں ریلیز ہوئی، جسے ترکی نے پروڈیوس اور ڈائریکٹ کیا [[person/metin-gunay|از ماتن جونے]]. یہاں کے بہترین اداکار [[person/nurettin-sonmez|ان میں نور الدین سنیز شامل ہیں]], [[person/ragip-savas|راغیب ساوش]], [[person/burak-ozcivit|براک اوزوچوت]]، سورخان ہونل [[person/saruhan-hunel|، و]] یوردیر اوکور۔ [[person/yurdaer-okur|]] عثمان اول کے بعد ارتغرل اور عثمانی سلطنت کے قیام سے متعلق ایک ترکی سیریز ہے؛ یہ دنیا کی سب سے زیادہ دیکھی جانے والی ترک تاریخی سیریز میں سے ایک ہے۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام [[person/uthman-i-uthmani|عثمان بن ارطغرل]]، [[place/anatolia|اناطولیہ]] اور [[polity/ottoman-empire|سلطنت عثمانیہ]] کو پیش کرتا ہے۔
+اس کام پر گفتگو کرتا ہے [[person/uthman-i-uthmani|عثمان بن ارتغرل]], [[place/anatolia|انادولو ایجنسی]]، و [[polity/ottoman-empire|سلطنت عثمانیہ]].

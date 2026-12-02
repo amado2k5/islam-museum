@@ -2,11 +2,11 @@
 id: place/khanfu
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/khanfu.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/khanfu.md}
 ---
 ## Visión general
-Khanfu es una ciudad en el extremo de la tierra de China, a ocho días de viaje de Khanku. Al-Idrisi dice que la describirá en la décima parte. {cite:nuzhat-al-mushtaq-2002 p.85}
+Khanfou es una ciudad situada en el extremo de China, a ocho días de viaje desde Khanku. Al-Idrisi dice que la describirá en la décima parte. {cite:nuzhat-al-mushtaq-2002 p.85}
 
 ## Según Ibn Khurradadhbih
-Ibn Khurradadhbih dice que Khanfu era el mayor puerto para los barcos chinos. Tiene fruta, verduras, trigo, cebada, arroz y caña de azúcar. En cada puerto de China hay un gran río por el que entran los barcos con la marea. China tiene trescientas ciudades florecientes, de las cuales noventa son famosas. {cite:masalik-mamalik-ibn-khurdadhbih p.77}
+Ibn Khurradadhbih afirma que Khanfu era el mayor puerto para los barcos chinos. Había frutas, verduras, trigo, cebada, arroz y caña de azúcar. Cada puerto de China está bordeado por un gran río que los barcos utilizan según las mareas. China cuenta con trescientas ciudades prósperas, noventa de ellas famosas. {cite:masalik-mamalik-ibn-khurdadhbih p.77}

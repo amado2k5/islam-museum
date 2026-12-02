@@ -1,14 +1,14 @@
 ---
 id: person/al-rawwad-al-azdi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/al-rawwad-al-azdi.md}
 ---
-
-## موجز
-الرواد الأزدي نزل تبريز، ثم نزلها ابنه الوجناء بن الرواد. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+الرواد الأزدي، الذي استقر في تبريز، واستقر ابنه الوجنة بن الرواد هناك بعده. {cite:futuh-buldan-maarif-1407}
 
 ## تبريز
-يذكر البلاذري أن الوجناء بنى فيها وإخوته بناءً وحصنها بسور، فغزا الناس معه. ثم عاث الوجناء وصدقة بن علي مولى الأزد وأفسدا بأذربيجان. هذا حكم البلاذري على فعلهما كما نقل. {cite:futuh-buldan-maarif-1407}
+يقول البلذوري إن الوجنة وإخوته بنوا وتحصينها بسور، وشن الناس غارات به. ثم قام الوجنة وصدقة بن علي، أحد عملاء الأزد، بقمع وإثارة الفساد في أذربيجان. هذا هو حكم البلدوري على أفعالهم، كما يرويه. {cite:futuh-buldan-maarif-1407}
 
-يحتاج إلى مصدر إضافي: تواريخ هذه الأحداث وسيرة الرواد نفسه.
+تتطلب تواريخ هذه الأحداث وحياة الرواد نفسه مصدرا إضافيا.

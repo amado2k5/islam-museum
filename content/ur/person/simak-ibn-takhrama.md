@@ -2,10 +2,11 @@
 id: person/simak-ibn-takhrama
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/simak-ibn-takhrama.md}
 ---
-## خلاصہ
-سماک بن تخرمہ بن حمین اسدی، بنو الہالک بن عمرو بن اسد میں سے تھے۔ بلاذری ذکر کرتے ہیں کہ کوفہ کی سماک مسجد انہی کی طرف منسوب ہے۔ اخطل نے ان کے خاندان کے لیے گھر بنانے پر ان کی ہجو کی تو سماک نے اس سے کہا کہ تم پر افسوس، کیا تم سے یہ بھی نہ ہو سکا؟ تم نے مدح کا ارادہ کیا تھا مگر تم نے ہجو کر دی۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+سمک بن تخرمہ بن ہمین الاسدی، بنو الحلیک بن عمرو ابن الاسد سے۔ البلدھوری روایت کرتے ہیں کہ کوفہ میں مسجد مساق ان سے منسوب ہے۔ الاختال نے ان کا مذاق اڑایا کہ انہوں نے اپنے خاندان کے لیے گھر بنایا اور کہا: "تم پر افسوس ہے! تم بے بس کیوں ہو؟ تم میری تعریف کرنا چاہتے تھے لیکن میرا مذاق اڑاتے تھے۔" {cite:futuh-buldan-maarif-1407}.
 
-## نسب اور واقعات
-الہالک پہلے شخص تھے جنہوں نے لوہے کا کام کیا، اور ان کی اولاد کو اس پر طعنے دیے جاتے تھے۔ سماک کوفہ سے [[person/ali-ibn-abi-talib|علی بن ابی طالب]] کے ہاتھوں سے بچ کر بھاگ گئے تھے اور رقہ میں جا ٹھہرے۔ {cite:futuh-buldan-maarif-1407}
+## ان کی نسل اور تعلقات
+الحلیق سب سے پہلے لوہے کے ساتھ کام کرنے والا تھا، اور اس کے پوتے پوتیاں اس کا مذاق اڑاتے تھے۔ مچھلی علی سے فرار ہو گئی تھی [[person/ali-ibn-abi-talib|ابن ابی]] کوفہ کا طالب علم اور رقہ میں آباد ہوا {cite:futuh-buldan-maarif-1407}.

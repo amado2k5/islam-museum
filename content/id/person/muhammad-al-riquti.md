@@ -2,16 +2,19 @@
 id: person/muhammad-al-riquti
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/muhammad-al-riquti.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/muhammad-al-riquti.md}
 ---
-## Ringkasan
-Muhammad ibn Ahmad ibn Abi Bakr al-Raqooti al-Mursi, yang garis keturunannya tercatat dalam manuskrip 'Qarmouti'. {cite:nafh-tib-maqqari p.130}
 
-Al-Maqri menggambarkannya sebagai salah satu orang paling berpengetahuan tentang ilmu pengetahuan kuno al-Andalus: logika, geometri, numerologi, musik, dan kedokteran. Ia adalah filsuf dan dokter yang terampil yang membaca bahasa bangsa-bangsa. {cite:nafh-tib-maqqari p.130}
+## Ikhtisar
+Muhammad ibn Ahmad ibn Abi Bakr al-Rukuti al-Mursi, yang prasasti tercantum dalam teks, dibaca sebagai 'al-Qarmati'. {cite:nafh-tib-maqqari p.130}
 
-Ketika raja Romawi menaklukkan Murcia, ia mengakui haknya, sehingga ia membangun sekolah untuk Muslim, Kristen, dan Yahudi untuk belajar. Ketika ia mengundangnya ke agama Kristen dan mendorongnya untuk menerima jabatan tersebut, ia menolak. {cite:nafh-tib-maqqari p.130}
+## Pembelajaran
+Al-Maqri menggambarkannya sebagai salah satu orang paling berpengetahuan di al-Andalus tentang ilmu kuno: logika, geometri, aritmatika, musik, dan kedokteran. Ia adalah filsuf dan dokter yang terampil yang mengajarkan bahasa kepada orang-orang. {cite:nafh-tib-maqqari p.130}
 
-Narasi darinya disampaikan oleh teman-temannya bahwa dia tidak mampu melakukan apa yang diminta dari satu dewa pun, jadi bagaimana mungkin dia bisa jika dia menyembah tiga hal? {cite:nafh-tib-maqqari p.130}
+## Penolakan
+Ketika raja Romawi mengambil alih kendali Murcia, ia mengakui haknya dan membangun sekolah untuknya di mana ia mengajar Muslim, Kristen, dan Yahudi. Ketika raja mengundangnya ke agama Kristen dan menggoda dengan pangkat, ia menolak. {cite:nafh-tib-maqqari p.130}
 
-Menentukan riwayat hidupnya membutuhkan sumber tambahan.
+Laporan itu menceritakan pernyataan dari teman-temannya bahwa dia tidak bisa memberikan apa yang pantas diterima satu dewa, jadi bagaimana jika dia menyembah tiga dewa? {cite:nafh-tib-maqqari p.130}
+
+Tanggal hidupnya membutuhkan sumber tambahan.

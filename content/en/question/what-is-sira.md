@@ -1,12 +1,13 @@
 ---
 id: question/what-is-sira
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/question/what-is-sira.md}
 ---
 ## Short answer
-The Prophetic biography is the science of the events of the Prophet's life from his birth to his death. One of the earliest books of it is the biography by Ibn Hisham, transmitted from Ibn Ishaq.
+The prophetic biography is the science of the events of the Prophet's life from his birth to his death. One of the earliest works of this history is the biography of Ibn Hisham, transmitted from Ibn Ishaq.
 
 ## Detailed answer
-Scholars have written on the biography since the second century AH. One of the best-known works is the [[work/sira-ibn-ishaq-ibn-hisham|Prophetic biography of Ibn Hisham]].
-The biography is connected with the life of [[person/muhammad|Muhammad]] and its events from the revelation to the conquest, and the entry sets out its sections.
+Researchers have been writing about this biography since the 2nd century of the H.A. One of the best-known works is the [[work/sira-ibn-ishaq-ibn-hisham|prophetic biography of Ibn Hisham]].
+The biography is linked to the life of [[person/muhammad|Muhammad]] and to its events from revelation to conquest, and the introduction presents its sections.

@@ -1,11 +1,12 @@
 ---
 id: person/al-fath-ibn-sulaym-al-razi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-fath-ibn-sulaym-al-razi.md}
 ---
-## موجز
-أبو الفتح سليم بن أيوب بن سليم الرازي الشافعي المفسر، صاحب التصانيف والتفسير؛ تلميذ أبي حامد الإسفراييني علق عنه التعليق وجلس مكانه، ثم سافر إلى الشام فأقام بثغر صور مرابطاً ينشر العلم وتخرج عليه الشيخ نصر المقدسي. {cite:shadharat-dhahab p. 276-277}
+## نظرة عامة
+أبو الفتح سليم بن أيوب بن سليم الرازي الشافعي، مفسر ورجل أعمال وتفسر؛ تلميذ أبو حامد الإسفرايني، أخذ التعليق منه وجلس مكانه، ثم سافر إلى سوريا وعاش عند حدود صور كمرابيت ينشر المعرفة — حيث تدرب الشيخ نصر المقدسي على يشبه. {cite:shadharat-dhahab p. 276-277}
 
-## ورعه ووفاته
-كان ورعاً زاهداً يحاسب نفسه على الأونات، تفقه بعد أن جاوز الأربعين؛ من تصانيفه تفسيره «عماد ضياء القلوب»؛ غرق في بحر القلزم عند ساحل جدة بعد الحج في صفر سنة سبع وأربعين وأربعمائة. {cite:shadharat-dhahab p. 276-277}
+## الضمير والموت
+كان دقيقا ومتحفظا، وأخذ نفسه يحسب على مجرد أوهام، إذ لم يقرأ الفقه إلا بعد أن تجاوز الأربعين؛ ومن بين أعماله كتابه "عماد الضياع القلب". غرق في البحر الأحمر قبالة ساحل جدة بعد الحج في السفر عام 447. {cite:shadharat-dhahab p. 276-277}

@@ -1,15 +1,16 @@
 ---
 id: person/al-fadl-ibn-abd-al-rahman-ra-id-al-bighal
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/al-fadl-ibn-abd-al-rahman-ra-id-al-bighal.md}
 ---
-## Overview
-Al-Fadl ibn Abd al-Rahman ibn al-Abbas ibn Rabi'a ibn al-Harith ibn Abd al-Muttalib, titled "Breaker of Mules" for his skill at riding them. {cite:futuh-buldan-maarif-1407}
+## Summary
+Al-Fadl bin Abdul Rahman bin Al-Abbas bin Rabi'ah bin Al-Harith bin Abdul Muttalib was nicknamed the 'Donkey Rider' because of his skill in horseback riding. {cite:futuh-buldan-maarif-1407}
 
-## What al-Baladhuri relates
-After Ibn al-Ash'ath fled to Sistan, people followed him, and al-Fadl fled from [[person/al-hajjaj-ibn-yusuf|al-Hajjaj]]. {cite:futuh-buldan-maarif-1407}
+## What Al-Baladhuri mentioned
+After Ibn al-Ash'ath fled to Sijistan, the people followed him, and al-Fadl fled from [[person/al-hajjaj-ibn-yusuf|al-Hajjaj]]. {cite:futuh-buldan-maarif-1407}
 
-The estate of the river Nafidh was returned to him; Uthman had granted it to al-Abbas ibn Rabi'a together with a hundred thousand dirhams. {cite:futuh-buldan-maarif-1407}
+A river cut by Nafidh was returned to him, and Uthman cut it for one hundred thousand dirhams by Abbas ibn Rabi'ah. {cite:futuh-buldan-maarif-1407}
 
-His birth and death dates, and the details of his story after his flight, need an additional source.
+Additional sources are needed: his birth and death dates, as well as details of his escape after the escape.

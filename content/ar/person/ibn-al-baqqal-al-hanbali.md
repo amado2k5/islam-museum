@@ -1,11 +1,12 @@
 ---
 id: person/ibn-al-baqqal-al-hanbali
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-al-baqqal-al-hanbali.md}
 ---
 ## موجز
-أبو طالب أحمد بن عبد الله بن سهل المعروف بابن البقال الحنبلي صاحب الفتيا والنظر والمعرفة والبيان والإفصاح واللسان؛ درس الفقه على أبي عبد الله بن حامد وكانت له حلقة بجامع المنصور وله المقامات المشهودة بدار الخلافة. {cite:shadharat-dhahab p. 264-265}
+أبو طالب أحمد بن عبد الله بن سهل، المعروف باسم ابن الباقل الحنبلي — سيد الفتوى والتخمين والمعرفة والبلاغة واللسان؛ درس الفقه على يد أبو عبد الله بن حامد، وكان يقيم دائرة في مسجد المنصور، وله مواقف مشهورة في قصر الخلافة. {cite:shadharat-dhahab p. 264-265}
 
 ## قوله
-ومن ذلك قوله بالديوان والوزير يأتذن حاجب النعمان: «الخلافة بيضة والحنبليون حضانتها، ولئن انفقأت البيضة عن فاسد — الخلافة خيمة والحنبليون طنابها، ولئن سقطت الطناب لهوت الخيمة»؛ توفي في شهر ربيع الأول ودفن بمقبرة أئمتنا. {cite:shadharat-dhahab p. 264-265}
+من بينهم، في الدیوان مع حضور الوزير وخادم النعمان يستمع: 'الخلافة بيضة والحنبلي دجاجة حضنة — فلتفقس البيضة كفسد؛ الخلافة خيمة والحنبلي حبلها — فليسقط الحبل وينزل الخيمة.' توفي في ربيع الأول ودفن في مقبرة أئمتنا. {cite:shadharat-dhahab p. 264-265}

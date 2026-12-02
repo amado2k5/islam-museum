@@ -1,14 +1,16 @@
 ---
 id: person/nazuk
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/nazuk.md}
 ---
-## موجز
-نازوك صاحب شرطة بغداد أيام المقتدر {cite:kamil-ibn-al-athir p.113}.
 
-## مقتل ابن الفرات
-أمره المقتدر بإحضار المحسن بن ابن الفرات من مخبئه فأخذه. وأشار مع مؤنس وهارون بن غريب بقتل ابن الفرات وولده، فقُتلا سنة 312هـ {cite:kamil-ibn-al-athir p.113}.
+## نظرة عامة
+نازوق، رئيس شرطة بغداد في أيام المقتدر {cite:kamil-ibn-al-athir p.113}.
 
-## حجابة الخليفة
-يذكر ابن الأثير أنه تولى مع الشرطة حجابة الخليفة في خلافة القاهر. أمر الرجّالة المصافية بقلع خيامهم من دار الخليفة، فعظم ذلك عليهم، وكانوا سبباً في ردّ المقتدر سنة 317هـ {cite:kamil-ibn-al-athir p.150}.
+## قتل ابن الفرات
+أمره المقتدر بإخراج المحسن، ابن ابن الفرات، من مخبئه، فقبض عليه. مع معينيس وهارون بن غريب، نصح بقتل ابن الفرات وابنه، فقتل كلاهما في عام 312 ه {cite:kamil-ibn-al-athir p.113}.
+
+## حراسة الخليفة
+يذكر ابن الأثير أنه مع الشرطة تولى مسؤولية حراسة الخليفة خلال خلافة القاهر. أمر جنود المسافية بإزالة خيامهم من قصر الخليفة. كان هذا يثقل كاهلهم، وكانوا سببا في عودة المقتدر في عام 317 ه {cite:kamil-ibn-al-athir p.150}.

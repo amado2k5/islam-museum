@@ -1,11 +1,12 @@
 ---
 id: person/ali-ibn-yahya-al-zayri
 lang: ar
-source_lang: ar
-translators: []
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/person/ali-ibn-yahya-al-zayri.md}
 ---
 ## موجز
-علي بن يحيى بن تميم الصنهاجي الزيري صاحب إفريقية؛ ولاه أبوه سفاقس فلما مات أبوه اجتمع أعيان دولته على كتاب كتبوه إليه يأمرونه بالوصول مسرعاً فوصل الظهر ثاني يوم العيد وجلس للناس صبيحة الجمعة ثالث عشر ذي الحجة فسلموا بالإمارة. {cite:wafayat-ayan}
+علي بن يحيى بن تميم السنهاجي الزيري، حاكم إفريقية؛ عينه والده حاكما له. عندما توفي والده، اجتمع نبلاء بلاده حول رسالة كتبوها له يأمره بالحضور فورا. وصل عند الظهر في اليوم الثاني من عيد الفطر وجلس أمام الناس صباح الجمعة، 13 ذو الحجة، وقبلوا الإمارة. {cite:wafayat-ayan}
 
 ## سيرته
-ولم تزل أموره جارية على السداد إلى أن توفي يوم الثلاثاء بعد أن فوض الأمر من بعده إلى ولده الحسن بن علي. {cite:wafayat-ayan}
+استمرت شؤونه حتى وفاته يوم الثلاثاء، وبعدها أوكل إلى ابنه الحسن بن علي. {cite:wafayat-ayan}

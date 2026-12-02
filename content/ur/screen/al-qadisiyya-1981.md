@@ -2,10 +2,11 @@
 id: screen/al-qadisiyya-1981
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/al-qadisiyya-1981.md}
 ---
-## خلاصہ
-«القادسیہ» ایک تاریخی ڈرامائی فلم ہے جو 1981ء میں مصر میں بنی، جسے [[person/salah-abu-seif|صلاح ابو سیف]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/soad-hosny|سعاد حسنی]]، [[person/ezzat-el-alaili|عزت العلایلی]]، [[person/mohammed-hassan-el-joundi|محمد حسن الجندی]]، [[person/laila-taher|لیلیٰ طاہر]] اور [[person/kanaan-wasfy|کنعان وصفی]] شامل ہیں۔ صلاح ابو سیف کی مصری فلم جو جنگ قادسیہ اور فتح کی فوجوں کے سامنے ساسانی سلطنت کے زوال کے بارے میں ہے؛ فتوحات پر مصری تاریخی ڈرامے کی کلاسیک فلموں میں سے۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"القادسیہ" ایک تاریخی ڈرامہ فلم ہے جو 1981 میں ریلیز ہوئی، مصر میں تیار کی گئی، اور اس کی ہدایت کاری میں [[person/salah-abu-seif|صلاح ابو سیف]]. اس میں سب سے نمایاں فنکاروں میں سے ایک [[person/soad-hosny|سعود حسنی]], [[person/ezzat-el-alaili|عزہ العلیلی]], [[person/mohammed-hassan-el-joundi|محمد حسن الجندی]], [[person/laila-taher|لیلا طاہر]] و [[person/kanaan-wasfy|کنعان وصی]]. یہ ایک مصری فلم ہے جس کی ہدایت کاری صلاح ابو سیف نے کی ہے، جو القادسیہ کی جنگ اور ساسانی سلطنت کے زوال کے بارے میں ہے، جو فتح کرنے والی فوجوں سے پہلے تھا؛ یہ فتوحات کے بارے میں مصری تاریخی ڈرامے کی کلاسیکی فلموں میں سے ایک ہے۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام [[event/battle-of-al-qadisiyya|جنگ قادسیہ]] اور [[period/rashidun|خلفائے راشدین کے دور]] کو پیش کرتا ہے۔ اور نبی خود کردار کے طور پر نہیں دکھائے گئے۔
+یہ کام اس بات کا موضوع ہے [[event/battle-of-al-qadisiyya|القادسیہ کی جنگ]] و [[period/rashidun|درست رہنمائی یافتہ خلیفوں کا دور]]. نبی ذاتی طور پر ظاہر نہیں ہوتا۔

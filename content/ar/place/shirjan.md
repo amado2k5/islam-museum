@@ -1,11 +1,12 @@
 ---
 id: place/shirjan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/shirjan.md}
 ---
-## موجز
-الشيرجان مدينة بكرمان. يذكر البلاذري أن مجاشع بن مسعود السلمي فتحها عنوة بعد أيام من الحصار وخروج خيل أهلها. خلّف بها رجلاً، ثم جلا عنها كثير من أهلها. {cite:futuh-buldan-maarif-1407} وكرمان في [[place/kirman|صفحتها]].
+## نظرة عامة
+شيرجان هي مدينة في كرمان. يذكر البلذوري أن مجشي بن مسعود السلامي غزاها بالقوة بعد أيام من الحصار وهجوم خيول شعبها. ترك رجلا فيها، ثم غادر العديد من أهلها. {cite:futuh-buldan-maarif-1407} كيرمان مغطى في [[place/kirman|صفحته الخاصة]].
 
 ## في معجم البلدان لياقوت
-يورد ياقوت «شيرجان» بكسر الأول وجيم بعد الراء وآخره نون، ولا يعرّف به موضعًا بيقين، إذ يقول إنه لا يظنها إلا «سيرجان» قصبة كرمان، وإن كانت غيرها فقد أُبهم عليه أمرها. {cite:mujam-al-buldan-sader-1995 3 p.381} وينقل عن العمراني قوله إن «شيرجان» موضع ولم يزد، ويشرح أن «شير» في الفارسية تأتي بمعنى اللبن الحليب وبمعنى الأسد. {cite:mujam-al-buldan-sader-1995 3 p.381}
+يعطي ياقوت كلمة رئيسية شيرجان، مع كسرا في الحرف الأول وجيم بعد الرع، لكنه يحدد الكلمة بشكل مبدئي فقط: يقول إنه يأخذها ليست سوى سيرجان، المدينة الرئيسية في كيرمان، وأنه إذا كانت مكانا آخر، فإن هويتها مخفية عنه. {cite:mujam-al-buldan-sader-1995 3 p.381} يقتبس من عمراني قوله فقط إن شيرجان مكان، ويشرح أن كلمة "شير" بالفارسية تعني الحليب الطازج والأسد. {cite:mujam-al-buldan-sader-1995 3 p.381}

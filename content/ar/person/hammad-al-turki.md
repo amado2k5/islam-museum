@@ -1,11 +1,13 @@
 ---
 id: person/hammad-al-turki
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/hammad-al-turki.md}
 ---
-## موجز
-حماد التركي حاجب الخليفة المنصور، ويروي المسعودي عنه خبراً عن ليلة وصل فيها كتاب بخروج محمد بن عبد الله {cite:muruj-al-dhahab p.286}.
 
-## الخبر
-يروي حماد عن نفسه أن الربيع أتاه بالخريطة بخروج محمد بن عبد الله، والمنصور نائم في دير على شاطئ دجلة في موضع يُسمى اليوم الخلد بمدينة السلام. فسمع المنصور كلامه فنهض يفتح الباب بيده، وقرأ الكتب، ثم أمر بإسراج الخيل والتقدم {cite:muruj-al-dhahab p.286}.
+## نظرة عامة
+حماد التركي، خادم الخليفة المنصور. يروي المسعودي منه قصة عن الليلة التي وصلت فيها رسالة تعلن عن انتفاضة محمد بن عبد الله. {cite:muruj-al-dhahab p.286}.
+
+## الحساب
+يروي حماد عن نفسه أن الربيع أحضر له الحزمة التي تعلن فيها بصعود محمد بن عبد الله، بينما كان المنصور نائما في دير على ضفة دجلة، في مكان يسمى الآن الخالد في مدينة السلام. سمع المنصور كلماته، فنهض وفتح الباب بيده، قرأ الرسائل، ثم أمر بتجهيز الخيول والتقدم. {cite:muruj-al-dhahab p.286}.

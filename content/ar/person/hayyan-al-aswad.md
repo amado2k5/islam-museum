@@ -1,13 +1,13 @@
 ---
 id: person/hayyan-al-aswad
 lang: ar
-source_lang: ar
-translators: []
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b73, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/164" }
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/hayyan-al-aswad.md}
 ---
 ## موجز
-حيان الأسود. يترجم له [[person/abu-nuaym-al-asbahani-ahmad|أبو نعيم]] في الجزء العاشر من «[[work/hilyat-al-awliya|حلية الأولياء]]» ⁦(الترجمة المطبوعة 536)⁩ في الصفحة 164، وتسلسله 537. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/164}
+حيان الأسود. [[person/abu-nuaym-al-asbahani-ahmad|أبو نعم]] يعطيه إشعارا في المجلد العاشر من [[work/hilyat-al-awliya|هليات العولية]]، الرقم المطبوع 536، التسلسل 537، في الصفحة 164. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/164}
 
-## ألف ركعة كل يوم
-يروي جعفر بن محمد عن حيان الأسود: كان عندنا رجل مكث ثلاث عشرة سنة يصلي في كل يوم وليلة ألف ركعة، حتى ضعفت رجلاه. فإذا صلّى العصر احتبى واستقبل القبلة، ثم قال: عجبت للخليقة كيف أرادت بك بدلًا، بل عجبت للخليقة كيف استنارت قلوبها بذكر سواك، بل عجبت للخليقة كيف أنست بسواك. ثم يسكت إلى المغرب. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/164}
+## ألف وحدة في كل يوم وليلا
+يروي جعفر بن محمد من حيان الأسود: كان بيننا رجل بقي ثلاثة عشر عاما يصلي ألف وحدة صلاة كل يوم وليلة، حتى ضعفت ساقاه. عندما صلى صلاة المساء جلس وذراعيه حول ركبتيه مواجها للقبلة، وقال: أنا مندهش من الخلق، كيف بحث عن بديل لك؛ وأتعجب كيف أضاءت قلوبه بتذكر غيرك؛ وأتعجب كيف وجد الراحة في غيرك. ثم صمت حتى غروب الشمس. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/164}

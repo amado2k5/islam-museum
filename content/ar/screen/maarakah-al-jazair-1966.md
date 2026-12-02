@@ -1,12 +1,12 @@
 ---
 id: screen/maarakah-al-jazair-1966
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/screen/maarakah-al-jazair-1966.md}
 ---
-
-## موجز
-«معركة الجزائر» فيلم درامي تاريخي صدر سنة 1966 من إنتاج الجزائر وإيطاليا، من إخراج [[person/gillo-pontecorvo|جيلو بونتيكورفو]]. ومن أبرز ممثليه [[person/jean-martin|جيان مارتن]]، و[[person/saadi-yacef|ياسف سعدي]]، و[[person/brahim-hadjadj|إبراهيم حجاج]]، و[[person/larbi-zekkal|العربي زكال]]، و[[person/fusia-el-kader|None]]. فيلم جيلو بونتيكورفو عن معركة الجزائر 1956–1957 بين جبهة التحرير والاستعمار الفرنسي؛ من أشهر أفلام حركات التحرر، ويرصد بدايات الحي العربي وصراعه. {cite:wikidata} {cite:imdb}
+## نظرة عامة
+"معركة الجزائر" هو فيلم درامي تاريخي صدر عام 1966، أنتج في الجزائر وإيطاليا، وأخرجه [[person/gillo-pontecorvo|جيلو بونتيكورفو]]. من أبرز المؤدين فيها [[person/jean-martin|جان مارتن]], [[person/saadi-yacef|يسيف سعدي]], [[person/brahim-hadjadj|إبراهيم حجاج]], [[person/larbi-zekkal|لاربي زكال]] و [[person/fusia-el-kader|لا شيء]]. فيلم جيلو بونتيكورفو عن معركة الجزائر في 1956–1957 بين الجبهة الوطنية للتحرير والاستعمار الفرنسي؛ واحد من أشهر الأفلام عن حركات التحرير، يتتبع بدايات ونضال الحي العربي. {cite:wikidata} {cite:imdb}
 
 ## السياق والاستقبال
-يتناول العمل [[place/algiers|الجزائر]]، و[[period/colonial-era|العصر الاستعماري]]. ومن الجوائز والتكريمات المسجلة له: Golden Lion. {cite:wikidata}
+يتناول هذا العمل [[place/algiers|الجزائر]] و [[period/colonial-era|العصر الاستعماري]]. من بين الجوائز والتكريمات المسجلة له: الأسد الذهبي. {cite:wikidata}

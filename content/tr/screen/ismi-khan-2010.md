@@ -2,12 +2,11 @@
 id: screen/ismi-khan-2010
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/screen/ismi-khan-2010.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/screen/ismi-khan-2010.md}
 ---
-
-## Özet
-, [[person/jimmy-shergill|Karan]] [[person/karan-johar|Johar'ın]] yönettiği, çağdaş Müslüman yaşamını konu alan 2010 yapımı bir Hint-Amerikan ortak yapımıdır. Oyuncu kadrosunda [[person/shah-rukh-khan|Shah Rukh Khan]], [[person/kajol|Kajol]] ve [[person/jennifer-echols|diğerleri yer almaktadır. Film]], 11 Eylül olaylarından sonra Amerika'yı dolaşarak başkana "Benim adım Khan ve ben terörist değilim" demek [[person/tanay-chheda|isteyen Asperger sendromlu bir Hintli Müslümanın hikayesini anlatır]]. {cite:wikidata} {cite:imdb}
+## Genel Bakış
+"Benim Adım Han", 2010 yılında vizyona giren, Hindistan ve Amerika Birleşik Devletleri'nde üretilen ve yönetimini yapan çağdaş İslam yaşamı üzerine bir filmdir [[person/karan-johar|Karan Johar]]. En önde gelen oyuncular arasında [[person/shah-rukh-khan|Şah Rukh Han]], [[person/kajol|Kajol]], [[person/jennifer-echols|Hiçbir şey]], [[person/jimmy-shergill|Hiçbir şey]] و [[person/tanay-chheda|Hiçbir şey]]. Karan Johar'ın yönettiği ve başrolünde Shah Rukh Khan'ın oynadığı film, Asperger sendromlu bir Hintli Müslüman'ın 11 Eylül'den sonra Amerika'yı geçerek başkana şöyle demesinin hikayesini anlatıyor: "Benim adım Khan, ben terörist değilim." {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
-Eser, sergi salonu kataloğunda verileri ve harici bağlantılarıyla birlikte kayıtlıdır.
+Çalışma, verileri ve dış bağlantılarıyla birlikte projeksiyon odası dizininde listelenmiştir.

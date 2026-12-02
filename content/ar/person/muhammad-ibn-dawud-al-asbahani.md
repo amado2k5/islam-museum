@@ -1,11 +1,12 @@
 ---
 id: person/muhammad-ibn-dawud-al-asbahani
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muhammad-ibn-dawud-al-asbahani.md}
 ---
 ## موجز
-أبو بكر محمد بن داود الأصبهاني صاحب كتاب الزهرة؛ روى عن أبيه، وكان عالماً أديباً وفقيهاً مناظراً وشاعراً فصيحاً. {cite:muntazam-ibn-al-jawzi}
+أبو بكر محمد بن داود العسبهاني، مؤلف كتاب الزهرة، نقل من والده وكان عالما وأدبيا وفقها جدليا وشاعرا بليغا. {cite:muntazam-ibn-al-jawzi}
 
-## عصفور الشوك
-وحكى جعفر الخلدي أن رويماً قال: كنا عند داود بن علي الأصبهاني إذ دخل عليه ابنه محمد وهو يبكي فضمه إليه وقال: ما يبكيك؟ قال: الصبيان يلقبونني يقولون لي يا عصفور الشوك؛ فضحك داود فقال له ابنه: أنت أشد علي من الصبيان! فقال داود: لا إله إلا الله! ما الألقاب إلا من السماء! ما أنت يا بني إلا عصفور الشوك. {cite:muntazam-ibn-al-jawzi}
+## العصفور الشوكي
+روى جعفر الخالدي أن رويم قال: كنا مع داود بن علي العسبهاني عندما دخل ابنه محمد وهو يبكي. ضمه والده إليه وسأل عما يزعجه؛ قال: الأولاد لقبوني ب "عصفور الأشواك". ضحك داود، فقال ابنه: أنت أسوأ علي من الأولاد! قال داود: لا إله إلا الله — الألقاب تأتي من السماء فقط؛ أنت يا بني، لا شيء سوى عصفور شوك. {cite:muntazam-ibn-al-jawzi}

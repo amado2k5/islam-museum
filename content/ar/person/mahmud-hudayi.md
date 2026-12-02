@@ -1,11 +1,12 @@
 ---
 id: person/mahmud-hudayi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/mahmud-hudayi.md}
 ---
 ## نظرة عامة
-محمود، ويقال عزيز محمود، بن فضل الله بن محمود الرومي القسطنطيني الهدائي الأسكداري، واعظ رومي حنفي من مشايخ الجلوتية {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}. يذكر الزركلي وفاته سنة 1038 هـ الموافقة 1628 م، ولا يذكر سنة ولادته {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}. وله تصانيف بالعربية والتركية، وتُنسب إليه زاوية الجلوتية في أسكدار {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}.
+المحمود، المعروف أيضا باسم عزيز محمود، ابن فضل الله بن محمود الرومي القسطنطيني الهدائي الأصكداري، كان واعظا حنفيا في الأناضول وأحد شيوخ الجلوتية {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}. يذكر الزركلي وفاته عام 1038 ه، 1628 م، ولا يطبع سنة ميلاده {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}. كتب بالعربية والتركية، وينسب إليه محفل جالوتية في أوسكودار {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}.
 
-## مؤلفاته
-من كتبه «خلاصة الأخبار في أحوال النبي المختار» مخطوطا، مختصر، في شستربتي {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}. و«حياة الأرواح ونجاة الأشباح» مخطوطا {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}. و«جامع الفضائل وقامع الرذائل» مخطوطا {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}. و«كشف القناع عن وجه السماع» مخطوطا {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}.
+## الأعمال
+من بين كتبه يذكر الزركيلي "خلصة الأخبار في أهوال النبي المختار"، وهو اختصار مخطوطة في مجموعة تشيستر بيتي {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}. يذكر حياة العروة ونجة الأشباح في مخطوطة {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}. يذكر جامع الفضاء والقائم الرضائيل في مخطوطة {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}. يذكر كشف القينا 'وجھ السماء' في مخطوطة {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}.

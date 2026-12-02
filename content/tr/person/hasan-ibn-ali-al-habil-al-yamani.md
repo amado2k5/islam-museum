@@ -2,14 +2,14 @@
 id: person/hasan-ibn-ali-al-habil-al-yamani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hasan-ibn-ali-al-habil-al-yamani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/hasan-ibn-ali-al-habil-al-yamani.md}
 ---
 ## Genel Bakış
-Hasan bin Ali bin Cabir El-Habl El-Yamani, Sana'a'dan doğmuş ve vefat etmiş bir şairdi. El-Zerkali onu bir Zeydi şairi olarak tanımlar ve Zeydilik, Ehl-sünnet'ten bağımsız bir mezheptir; 1048 Hicri yılında, yani 1638 M.S. doğumundan ve 1079 H yılında, yani 1668 {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205} yılında öldüğünden bahseder.
+Hasan bin Ali bin Cabir El-Hubayl El-Yamani, doğduğu ve öldüğü Sana'a'dan bir şairdi. El-Zerqali onu bir Zeydi şairi olarak tanımlar; çünkü Zeydi okulu Sünni çoğunluktan farklıdır ve 1048, 1638 yılında doğduğuna ve 1079 yılında, 1668 yılında öldüğüne atıfta bulunur. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}.
 
-## Biyografisi
-Kökeni, Hajr Khawlan {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205} kökenli Bani al-Habal köyündendir.
+## Hayatı
+Ailesi, Khawlan kabilesine ait korunan bir yerleşim olan Bani al-Habil köyünden geliyordu {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}.
 
-## Şiirleri
-Al-Zarkali, şiirlerinin kalitesi ve inceliğiyle şiddetli bir şair olduğunu ve bir el yazması şiir koleksiyonu {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205} olduğunu söyledi.
+## Saç
+Al-Zarkali onu, bir kağıt kalitesine sahip tutkulu bir şair olarak tanımlar ve Diwan'ının el yazması kopyasına sahip olduğunu iddia eder {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}.

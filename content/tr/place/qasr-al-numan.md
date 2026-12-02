@@ -2,13 +2,13 @@
 id: place/qasr-al-numan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/qasr-al-numan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/qasr-al-numan.md}
 ---
-## Özet
-Basra [[place/basra|'daki el-Nu'man Sarayı]], Yezid bin Muaviye [[person/yazid-ibn-muawiya|öldüğünde Mudar ile Rebi'ye hüküm süren el-Nu'man bin Suhban el-Rasbi'ye aitti]]. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Qasr Al-Numan, içinde bulunan bir saraydır [[place/basra|Basra]], bu hüküm, ölümünden sonra Al-Madar ile Rabi'a arasında hüküm süren Al-Nu'man bin Sahban Al-Rasbibi'ye aitti. [[person/yazid-ibn-muawiya|Yezid bin Muaviye]]. {cite:futuh-buldan-maarif-1407}
 
-## Artış ve haberler
-Ubeyd Allah ibn Ziyad [[person/ubayd-allah-ibn-ziyad|buna ekledi]]. Kaynak, Al-Nu'man'ın şöyle dediğini aktarıyor: Su bol olursa sahibi boğulur, az susuzluk varsa su azalır ve orada olan herkes ölür. {cite:futuh-buldan-maarif-1407}
+## Eklenti ve Raporlar
+[[person/ubayd-allah-ibn-ziyad|Ubeyd Allah bin Ziyad]] Bir ek eklendi. Al-Nabo', Al-Numan'ın sözlerini kötü bir talih olarak anlatır: su bol olursa sahibi boğulur; kıt ise susamıştır. Sonra su bitti ve oradaki herkes öldü, anlatıma göre. {cite:futuh-buldan-maarif-1407}
 
-Ek bir kaynağa ihtiyacı var.
+Ek bir kaynağa ihtiyaç var.

@@ -1,13 +1,14 @@
 ---
 id: person/amr-ibn-al-aswad-abu-iyad-al-anasi
 lang: ar
-source_lang: ar
-translators: []
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/person/amr-ibn-al-aswad-abu-iyad-al-anasi.md}
 ---
 ## موجز
-عمرو بن الأسود أبو عياض العنسي، ويقال الهمداني، الدمشقي، تابعي. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
-روى عن عمرو بن مسعود ومعاذ بن جبل وعبادة بن الصامت وعبد الله بن عمرو بن العاص وأبي هريرة وعائشة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
-وعنه مجاهد وخالد بن معدان وشريح بن عبيد. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
+عمرو بن الأسود أبو إياد الأنسي، المعروف أيضا باسم الحمداني، من دمشق، وخلفه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
+واستعرض مقتطفات من عمرو بن مسعود، معاذ بن جبل، عبادة بن السميت، عبد الله بن عمرو بن العس، أبو هريرة، وعائشة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
+روى منه مجاهد، خالد بن معادن، وشريف بن عبيد. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
 
-## أقوال العلماء فيه
-قال ابن حبان كان من عباد أهل الشام وزهادهم، وقال ابن سعد كان ثقة قليل الحديث، وقال ابن عبد البر أجمعوا على أنه كان من العلماء الثقات. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8520}
+## ما قاله عنه العلماء
+وصفه ابن هبان بأنه مزارع وزاهد في سوريا، ووصفه ابن سعد بأنه جدير بالثقة وقليل الصلة، وصرح ابن عبد البر أن العلماء يتفقون على أنه كان من بين العلماء الموثوقين. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8520}

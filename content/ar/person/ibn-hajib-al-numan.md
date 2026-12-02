@@ -1,11 +1,12 @@
 ---
 id: person/ibn-hajib-al-numan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/person/ibn-hajib-al-numan.md}
 ---
 ## موجز
-علي بن عبد العزيز بن إبراهيم بن بيان أبو الحسن؛ ولد سنة أربعين وثلاثمائة، وكتب للطائع ثم للقادر بالله من شوال سنة ست وثمانين وثلاثمائة فكتب لخليفتين أربعين سنة، وكان أبوه قد خدم في وزارة أبي عمر المحلة؛ وكان بليغاً. {cite:muntazam-ibn-al-jawzi j.8 p.393-394}
+علي بن عبد العزيز بن إبراهيم بن بيان أبو الحسن؛ ولد في عام 340 هجري، أولا في 386 هجري في شوال، ثم في القادر بالله لمدة أربعين عاما يكتب إلى خلفاءين. كان والده قد خدم في خدمة أبو عمر المحلة؛ كان متحدثا. {cite:muntazam-ibn-al-jawzi j.8 p.393-394}
 
-## وفاته وخلفه
-مات في رجب سنة إحدى وعشرين وأربعمائة ودفن ببركة زلزل ثم نقل إلى مقابر قريش سنة خمس وعشرين؛ وخلفه ابنه أبو الفضل في الكتابة ثمانية أشهر ثم عزل لعدم بضاعته. {cite:muntazam-ibn-al-jawzi j.8 p.393-394}
+## الوفاة والخليفة
+توفي في رجب عام 421 هجري، ودفن في صلاة زلزال، ثم نقل إلى مقابر قريش في 25 ه. تولى ابنه أبو الفضل مكانه في الكتابة لمدة ثمانية أشهر حتى تم فصله بسبب نقص البضائع. {cite:muntazam-ibn-al-jawzi j.8 p.393-394}

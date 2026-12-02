@@ -2,10 +2,11 @@
 id: person/ibn-thabit-al-muqri
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-thabit-al-muqri.md}
 ---
 ## خلاصہ
-حسین بن علی بن ثابت ابوعبداللہ مقری ⁦(وفات 378ھ)⁩، نابینا قاری، جنہوں نے قراءاتِ سبعہ پر ایک مشہور قصیدہ لکھا۔ {cite:muntazam-ibn-al-jawzi j.7 p.146}
+الحسین ابن علی بن ثابیت، ابو عبداللہ المقری ⁦(وفات 378 ہجری)⁩، نابینا قاری اور نظم 'سات قراءتیں' کے مصنف۔ {cite:muntazam-ibn-al-jawzi j.7 p.146}
 
-## نابینا حافظ
-وہ نابینا پیدا ہوئے اور حافظ تھے۔ ابن الانباری کی مجلس میں حاضر ہوتے اور جو کچھ وہاں املا کرایا جاتا اسے یاد کر لیتے۔ قراءاتِ سبعہ پر ان کا قصیدہ انہوں نے نقاش کی زندگی میں کہا، اور نقاش اور ان کے زمانے کے شیوخ اس سے متاثر ہوئے۔ وہ خوش مذاق اور خوش لباس تھے۔ ان کا انتقال رمضان سنہ 378ھ میں ہوا۔ {cite:muntazam-ibn-al-jawzi j.7 p.146}
+## حافظ العام
+وہ نابینا پیدا ہوئے اور یادیں حفظ کیں۔ انہوں نے ابن الانباری کی محفل میں شرکت کی اور وہاں لکھی گئی تحریریں یاد کیں۔ وہ سات قرائتوں کے بارے میں نظم کے مصنف ہیں، جو انہوں نے النقاش کی زندگی کے دوران لکھی؛ یہ نظم النقاش اور اپنے دور کے شیوخ کی طرف سے بہت پسند کی گئی۔ وہ ذہین اور اپنے لباس میں نفیس تھے۔ وہ رمضان میں سال 378 ہجری میں وفات پا گئے۔ {cite:muntazam-ibn-al-jawzi j.7 p.146}

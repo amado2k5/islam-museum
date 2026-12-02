@@ -1,14 +1,15 @@
 ---
 id: person/yahya-al-ubaydili
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/yahya-al-ubaydili.md}
 ---
 ## نظرة عامة
-يحيى بن الحسن بن جعفر الحجة ابن عبيد الله الأعرج ابن الحسين الأصغر ابن زين العابدين السجاد، أبو الحسين العبيدلي العقيقي، نسابة مؤرخ كما يصفه الزركلي {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}. ويطبع الزركلي سنتي ميلاده ووفاته 214 هـ و277 هـ، الموافقتين 829 م و890 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}.
+يحيى بن الحسن بن جعفر الحجة بن عبيد الله العراج بن الحسين الأصغر بن زين العابدين السجاد، أبو الحسين العبيديلي العقيقي، وصفه الزركلي بأنه عالم نسب ومؤرخ {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}. يطبع الزركلي سنواته من 214 ه ⁦(829 م)⁩ إلى 277 ه ⁦(890 م)⁩ {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}.
 
-## سيرته
-يذكر الزركلي أنه من أهل المدينة، ولد بها وتوفي بمكة {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}. ويقول إنه قيل: هو أول من صنف أنساب الطالبيين {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}.
+## الحياة
+يقول الزركلي إنه من أهل المدينة المنورة، ولد هناك، وأنه توفي في مكة {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}. ويضيف أنه قيل إنه كان أول من كتب أنساب الطالبييين {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}.
 
-## مصنفاته
-من كتبه عند الزركلي «أخبار المدينة» و«أنساب آل أبي طالب» {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}.
+## الأعمال
+من بين كتبه أسماء الزركلي أخبار المدينة وأنسب أبي طالب {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}.

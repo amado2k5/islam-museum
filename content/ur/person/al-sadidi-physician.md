@@ -2,10 +2,11 @@
 id: person/al-sadidi-physician
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-sadidi-physician.md}
 ---
 ## خلاصہ
-شیخ السدید شیخ الطب بالدیار المصریہ شرف الدین عبد اللہ بن علی؛ الموفق ابن المطین سے طب سیکھی اور العاضد صاحب مصر کی خدمت کی، حرمت اور وسیع جاہ پایا اور دیر تک جیا؛ نفیث الدین ابن الزبیر نے اس سے پڑھا۔ {cite:shadharat-dhahab p. 789}
+حقیقی شیخ، مصر کے شیخ طب، شرف الدین عبداللہ بن علی؛ انہوں نے المفق ابن المتین سے مہارتیں سیکھی، مصر کے کئی حکمرانوں کی خدمت کی، تقدس اور اعلیٰ مقام حاصل کیا، طویل زندگی گزاری، اور نفیس الدین ابن الزبیر کے تحت تعلیم حاصل کی۔ {cite:shadharat-dhahab p. 789}
 
-## دولت
-حکایت ہے کہ شیخ السدید کو ایک ہی دن میں تیس ہزار دینار ملے؛ اس کے شاگرد ابن الزبیر نے بیان کیا کہ اس نے الحافظ لدین اللہ کے بیٹے کا ختنہ کیا تو تقریباً پچاس ہزار دینار سونا ملا؛ 592 میں فوت ہوا۔ {cite:shadharat-dhahab p. 789}
+## ان کی دولت
+کچھ کہتے ہیں کہ شیخ الصادق کو ایک دن میں تیس ہزار دینار ملے، اور ان کے شاگرد ابن الزبیر نے روایت کی کہ انہوں نے ابن حافظ الدین اللہ کو پاک کیا اور تقریبا پچاس ہزار دینار سونا حاصل کیا؛ وہ سال 592 میں وفات پا گئے۔ {cite:shadharat-dhahab p. 789}

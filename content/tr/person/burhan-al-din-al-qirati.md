@@ -2,14 +2,14 @@
 id: person/burhan-al-din-al-qirati
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/burhan-al-din-al-qirati.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/burhan-al-din-al-qirati.md}
 ---
 ## Genel Bakış
-İbrahim ibn Abdullah ibn Muhammed ibn Askar al-Tai, Burhan al-Din al-Qirati, Kahire'nin önemli şahsiyetleri arasında şairdi; al-Zarkali, onun doğumunu 726 Hicri yılında, yani 1326 M.S. ve ölümünü 781 Hicri'de, yani 1379 yılında {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49} belirtir.
+İbrahim ibn Abdullah ibn Muhammed ibn Asqar al-Tai, Burhan al-Din al-Qarati olarak bilinen, bir şair ve Kahire'nin önde gelen figürlerinden biriydi. Al-Zarkali, onun 726 MS, 1326 yılında doğduğunu ve 781 yılında, 1379 yılında öldüğünü belirtir. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.
 
-## Biyografisi
-Hukuk ve edebiyat alanında çalıştı, Mekke yakınlarında yaşadı ve orada vefat etti {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.
+## Hayatı
+Hukuk ve edebiyata kendini adadı, Mekke'nin Haramı yakınlarında yaşadı ve orada öldü {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.
 
 ## Eserleri
-Al-Zarkali kitapları arasında yayımlanan 'İki Gecenin Başlangıcı' adlı şiir koleksiyonundan ve ayrıca yayımlanan 'Detaylı Perde' adlı edebi bir derlemeden bahsetti {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.
+Al-Zarkili, iki ışığın açılışı olarak adlandırdığı bir şiir koleksiyonundan ve Al-Wushah Al-Mufassas adlı bir edebi koleksiyondan bahseder; her ikisi de basılı {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.

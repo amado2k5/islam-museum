@@ -2,15 +2,14 @@
 id: question/what-were-the-crusades
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/question/what-were-the-crusades.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/question/what-were-the-crusades.md}
 ---
+## Genel Bakış
+Haçlı Seferleri, Latinlerin Levant ve Kudüs'e karşı yürüttüğü askeri seferlerdi. Haçlılar 1098'de Antakya'yı, ardından Haziran 1099'da Kudüs'ü zorla ele geçirdi ve burada büyük bir katliam gerçekleşti {cite:tarikh-islam-hasan-ibrahim p.238}.
 
-## Özet
-Haçlı Seferleri Levant ve Kudüs'te Latince askeri seferler. Haçlılar 1098'de Antakya'ya, ardından Haziran 1099'da Kudüs'e zorla girdi ve burada büyük bir katliam gerçekleşti. {cite:tarikh-islam-hasan-ibrahim p.238}
+## Müslümanların Dönüşü
+Salah al-Din, 1187'de Haçlıları Hattin'de yendi ve Haçlıların şart talep etmesi üzerine 27 Recep 583 Hicri'de Kudüs'e girdi {cite:tarikh-islam-hasan-ibrahim p.110} {cite:tarikh-islam-hasan-ibrahim p.111}.
 
-## İslami Yanıt
-Salah al-Din, 1187 yılında Hattin'de Haçlıları yendi ve Haçlıların barış talebinin ardından 27 Recep 583 H.Y.'de Kudüs'e girdi. {cite:tarikh-islam-hasan-ibrahim p.110} {cite:tarikh-islam-hasan-ibrahim p.111}
-
-## Tamamlanma
-Haçlı Seferleri, Haçlıların kişisel hırsları ve milliyetçi eğilimleriyle çatıştıktan sonra Doğu'dan çıkarılmasıyla sona erdi. {cite:tarikh-islam-hasan-ibrahim p.243}
+## Son
+Haçlı Seferleri, Haçlıların Doğu'dan sürülmesiyle sona erdi; aralarındaki rekabetler ve ulusal çıkarların yükselişi birliklerini zayıflattı {cite:tarikh-islam-hasan-ibrahim p.243}.

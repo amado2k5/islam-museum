@@ -1,14 +1,16 @@
 ---
 id: person/kuchli-khan
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/kuchli-khan.md}
 ---
-## موجز
-ملك أمة من التتر نزلوا في حدود الصين بينها وبين تركستان. كانت بينهم وبين الخطا عداوة وحروب. {cite:tarikh-ibn-khaldun-ibar p.1530}
 
-## مع الخطا وخوارزم شاه
-زحف في أممه إلى الخطا لينتهز الفرصة فيهم، وبعث إلى خوارزم شاه يسأله النصر عليهم. وتجهز خوارزم شاه يوهم كل فريق أنه له، وأقام منتبذاً عنهما. فلما تواقعوا انهزم الخطا ومال معه عليهم. {cite:tarikh-ibn-khaldun-ibar p.1530}
+## نظرة عامة
+ملك أمة من التتار استقروا على حدود الصين، بينها وبين تركستان. كان هناك عداوة وحرب بينهم وبين الخيتاي. {cite:tarikh-ibn-khaldun-ibar p.1530}
+
+## مع الخيتاي والخوارزم شاه
+سار مع شعبه ضد الخيتاي ليغتنم الفرصة ضدهم، وأرسل إلى خوارزم شاه طالبا النصر عليهم. استعد خوارزمشاه ليجعل كل طرف يظن أنه في صفه، وبقي بعيدا عن الطرفين. عندما تصادموا، هزم الخيتاي وانقلب مع خوارزم شاه ضدهم. {cite:tarikh-ibn-khaldun-ibar p.1530}
 
 ## بعد ذلك
-استولى على كاشغر وبلاد تركستان وساغون. ثم خرجت عليه طائفة المغل وملكهم [[person/genghis-khan|جنكزخان]]، فشغله بحربهم. {cite:tarikh-ibn-khaldun-ibar p.1530}
+استولى على كاشغر، وأراضي تركستان وساغون. ثم انتفضت مجموعة من المغول ضده بقيادة ملكهم [[person/genghis-khan|جنكيز خان]]، وكان مشغولا بمحاربتهم. {cite:tarikh-ibn-khaldun-ibar p.1530}

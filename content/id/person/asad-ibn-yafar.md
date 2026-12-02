@@ -2,14 +2,14 @@
 id: person/asad-ibn-yafar
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/asad-ibn-yafar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/asad-ibn-yafar.md}
 ---
-## Ringkasan
-As'ad ibn Ya'far, pemilik Kastil Kahlan yang menetap di sana, dan penguasa Makhaliyah Yaman pada tahun 332 H, adalah yang paling menonjol di sana. {cite:muruj-al-dhahab p.540}
+## Ikhtisar
+As'ad bin Yasaad, penguasa Benteng Kahlan tempat ia tinggal, dan gubernur wilayah Yaman pada tahun 332 H, tinggal di sana sebagai bentuk penghormatan dan rasa hormat. {cite:muruj-al-dhahab p.540}
 
-## Sadan
-Ia ingin membuat sarung, tetapi Yahya ibn al-Husayn al-Hasani menyarankan agar tidak melakukannya, karena akan dibangun oleh seorang pemuda yang berasal dari tanah Saba dan Marib. {cite:muruj-al-dhahab p.540}
+## Ghomdan
+Ia ingin membangun Qamdan, dan Yahya ibn al-Husayn menasihatinya agar tidak ikut campur, karena pembangunannya akan dilakukan oleh seorang anak laki-laki yang telah meninggalkan tanah Saba dan Arab. {cite:muruj-al-dhahab p.540}
 
 ## Catatan
-- Satu-satunya sumber Mas'udi, Muruj al-Dhahab; sumber tambahan diperlukan. Pengenal 'asad-ibn-yafar' dan nama 'As'ad ibn Yafar' muncul; nama tersebut perlu diverifikasi.
+- Satu-satunya sumber adalah "Muruj al-Dhahab" oleh Al-Masoudi dan membutuhkan sumber tambahan. Pengenal "Asad bin Yafour" dan nama "As'ad bin Yafur" digunakan; nama tersebut perlu diverifikasi.

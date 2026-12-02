@@ -2,8 +2,8 @@
 id: person/mansur-ibn-ismail-al-tamimi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/mansur-ibn-ismail-al-tamimi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/mansur-ibn-ismail-al-tamimi.md}
 ---
 ## Özet
 Ebu el-Hasan Mansur bin İsmail el-Tamimi el-Masri, Sünni cemaatinden bir Şafii hukukçusuydu. Kördü ve fıkıhi el-Şafi'i ve sahabelerinden öğrendi. {cite:tabaqat-fuqaha-abbas-1981 p.56}

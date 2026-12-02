@@ -1,13 +1,14 @@
 ---
 id: person/ahmad-ibn-abdallah-ibn-salam
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ahmad-ibn-abdallah-ibn-salam.md}
 ---
-## موجز
-أحمد بن عبد الله بن سلام مولى الخليفة [[person/harun-al-rashid|هارون الرشيد]]، ذكره ابن النديم في الفهرست مترجماً. {cite:fihrist-ibn-al-nadim p. 51-53}
+## نظرة عامة
+أحمد بن عبد الله بن سلام، أحد عملاء الخليفة [[person/harun-al-rashid|هارون الرشيد]]. يذكره ابن النديم في "الفريست" كمترجم. {cite:fihrist-ibn-al-nadim p. 51-53}
 
-## الترجمة
-يذكر ابن النديم أنه ترجم «كتاب الحنفاء» عن الصابئين الإبراهيمية، وترجم صدره والصحف والتوراة والإنجيل وكتب الأنبياء والتلاميذ من العبرانية واليونانية والصابئية إلى العربية. ويصف ترجمته بأنها حرفاً حرفاً، لم يتبع فيها تحسين اللفظ ولا تزيينه مخافة التحريف. {cite:fihrist-ibn-al-nadim p. 51-53}
+## الترجمات
+يقول ابن النديم إنه ترجم "كتاب الحنيف" من صابئون إبراهيم، وترجم افتتاحه، واللفائف، والتوراة، والإنجيل، وكتب الأنبياء والتلاميذ من العبرية واليونانية والصابية إلى العربية. يصف ترجمته بأنها كلمة بكلمة، دون أي تلميع أو تزيين، خوفا من التشوه. {cite:fihrist-ibn-al-nadim p. 51-53}
 
-ما لم يُذكر هنا: سنتا ميلاده ووفاته، وتحتاجان إلى مصدر إضافي.
+سنوات ولادته ووفاته غير محددة هنا وتحتاج إلى مصدر إضافي.

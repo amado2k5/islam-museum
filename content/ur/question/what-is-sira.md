@@ -2,11 +2,12 @@
 id: question/what-is-sira
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/question/what-is-sira.md}
 ---
 ## مختصر جواب
-سیرتِ نبوی نبی کی زندگی کے واقعات کا علم ہے، ولادت سے وفات تک؛ ان کی قدیم ترین کتابوں میں ابنِ ہشام کی سیرت ہے جو ابنِ اسحاق سے روایت ہے۔
+نبی کی سوانح حیات نبی کی پیدائش سے لے کر وفات تک کے واقعات کا علم ہے۔ اس تاریخ کی قدیم ترین تصنیف میں سے ایک ابن ہشام کی سوانح حیات ہے، جو ابن اسحاق سے منتقل ہوئی۔
 
 ## تفصیلی جواب
-علماء نے ہجری دوسری صدی سے سیرت پر لکھا ہے، اور اس کی مشہور ترین تدوینوں میں [[work/sira-ibn-ishaq-ibn-hisham|ابنِ ہشام کی سیرتِ نبوی]] ہے۔
-سیرت [[person/muhammad|محمد]] کی زندگی اور ان کے وحی سے فتح تک کے واقعات سے جڑی ہے، اور یہ اندراج اس کے ابواب بیان کرتا ہے۔
+اس سوانح حیات کے محققین ان کے دور حکومت کے دوسرے صدی سے لکھ رہے ہیں۔ ان میں سے ایک سب سے مشہور کام ہے [[work/sira-ibn-ishaq-ibn-hisham|ابن ہشام کی نبوتی سوانح حیات]].
+سی وی زندگی سے جڑا ہوا ہے [[person/muhammad|محمد]] اور اس کے واقعات وحی سے فتح تک، اور تعارف میں اس کے حصے پیش کیے گئے ہیں۔

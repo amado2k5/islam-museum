@@ -2,11 +2,11 @@
 id: work/mudun-al-milh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/work/mudun-al-milh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/work/mudun-al-milh.md}
 ---
-## Ringkasan
-Quintet (1984–1989) karya Abdul Rahman Munif yang mengikuti Semenanjung Arab dari nomadisme hingga minyak: lima novel yang menceritakan pendirian kota-kota di pasir suku dan transformasi negara serta nilai-nilainya dengan uang dan kekuasaan. {cite:wikidata}
+## Ikhtisar
+Kuintet yang ditulis oleh Abdul Rahman Munif (1984-1989), yang menelusuri sejarah Semenanjung Arab dari bangsa Badui hingga Zaman Minyak: Lima Novel yang Menceritakan Pendirian Kota di Tanah Suku dan Transformasi Tanah serta Nilai-nilainya di bawah Pengaruh Uang dan Kekuasaan. {cite:wikidata}
 
-## Dampak
-Karya ini dianggap sebagai epik Arab terbesar tentang minyak dan transformasi negara serta masyarakat; karya ini lama ditahan di negara-negara Teluk, dan yang pertama diterjemahkan ke dalam bahasa Inggris sebagai 'Cities of Salt.' {cite:wikidata}
+## Warisan
+Novel ini dianggap sebagai epik Arab terbesar tentang minyak dan transformasi negara serta masyarakat. Novel ini dilarang lama di negara-negara Teluk, dan bagian pertamanya diterjemahkan ke dalam bahasa Inggris dengan judul "Cities of Salt." {cite:wikidata}

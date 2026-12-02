@@ -1,11 +1,12 @@
 ---
 id: person/muammar-ibn-rashid
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/muammar-ibn-rashid.md}
 ---
 ## موجز
-معمر بن راشد، الإمام الحجة أبو عروة الأزدي مولاهم البصري، سيد الأعلام عالم اليمن؛ حدَّث عن الزهري وقتادة وعمرو بن دينار وزياد بن علاقة ويحيى بن أبي كثير ومحمد بن زياد الجمحي وطبقتهم، وحدَّث عنه السفيانان وابن المبارك وغندر وابن علية ويزيد بن زريع وعبد الأعلى وهشام بن يوسف وعبد الرزاق وخلق، وقد حدَّث عنه من شيوخه أيوب وأبو إسحاق. {cite:tazkirat-al-huffaz j.1 p.182-183}
+معمر بن رشيد، الإمام والدليل أبو عروة الأزدي عميلهم للبصرة، رئيس الشخصيات العظيمة والعلماء في اليمن؛ روى من الزهري، القتادة، عمرو بن دينار، زياد بن إلقاء، يحيى بن أبي كثير، محمد بن زياد الجمهي، وطبقتهم، بينما روى الصوفيان، ابن المبارك، جندار، ابن أولية، يزيد بن زراي، عبد العلاء، هشام بن يوسف، عبد الرزاق، وآخرون — وحتى شيوخه أيوب وأبو إسحاق رواوا منه. {cite:tazkirat-al-huffaz j.1 p.182-183}
 
 ## مكانته
-قال أحمد «ليس تقدم معمراً إلى أحد إلا وجدته فوقه»، وقال يحيى بن معين إنه من أثبت الناس في الزهري. {cite:tazkirat-al-huffaz j.1 p.182-183}
+قال أحمد: "ضع معمر أمام أي شخص وستجده فوقهم"، ويحيى بن معين اعتبره من أكثر رواة الزهري موثوقة. {cite:tazkirat-al-huffaz j.1 p.182-183}

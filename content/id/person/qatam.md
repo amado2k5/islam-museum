@@ -2,10 +2,12 @@
 id: person/qatam
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/qatam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/qatam.md}
 ---
-## Ringkasan
-Qatam adalah seorang wanita dari Kharijit, yang dicintai dan dinikahi Abd al-Rahman ibn Muljam. Ia memberinya tiga ribu dirham, seorang budak, dan satu kina, dan Ali dibunuh, menurut al-Suyuti. Al-Farazdaq mengucapkan bait-bait terkenalnya tentang hal ini. {cite:tarikh-khulafa-minhaj-1434 p.296}
 
-Al-Mas'udi menyebutkan bahwa dia adalah yang tercantik pada zamannya, dan bahwa Ali membunuh ayah dan saudaranya pada hari Nahrawan. Jadi dia menetapkan mas kawin yang disebutkan kepada Ibn Muljam saat melamarnya. Dia dikurung dalam pengasingan di Masjid Agung. {cite:muruj-al-dhahab p.701-702}
+## Ikhtisar
+Quttum, seorang wanita dari Kharijit, dicintai oleh Abd al-Rahman ibn Muljam dan menikahinya. Menurut al-Suyuti, mas kawinnya adalah tiga ribu dirham, seorang budak, seorang gadis penyanyi, dan Ali dibunuh. Al-Farazdaq menulis bait-bait terkenalnya tentang hal ini. {cite:tarikh-khulafa-minhaj-1434 p.296}
+
+## Al-Mas'udi Novel
+Al-Mas'udi mengatakan bahwa ia adalah wanita tercantik pada zamannya, dan bahwa Ali membunuh ayah dan saudaranya di Nahrawan. Ketika Al-Mas'udi melamarnya, ia menetapkan syarat untuk mahar yang disebutkan pada Ibn al-Muljam. Ia mendirikan tenda di Masjid Agung dan mengasingkan diri di sana. {cite:muruj-al-dhahab p.701-702}

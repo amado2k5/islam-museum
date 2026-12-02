@@ -2,11 +2,15 @@
 id: place/shansha
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-en-2026-12-01, source: content/ar/place/shansha.md}
 ---
-## Overview
-Al-Idrisi describes Shansha as a handsome city with many trees and farms, containing presses for sugar cane and general abundance. The Shansha canal reaches it from the east, and travellers pass along it to the town. {cite:nuzhat-al-mushtaq-2002 p.335}
+## Summary
+Shaansha is a beautiful city with many trees and farms, with sugarcane mills and a variety of goods.
 
-From Shansha one descends eastward to al-Buhat, twenty-four miles away. Al-Buhat is a populous town with markets and many benefits, and it has an old wall built of stone. From there Safnas lies eighteen miles off, a small civilized town. {cite:nuzhat-al-mushtaq-2002 p.335}
+## Details
+Al-Idrisi describes Shancha as a beautiful city with many trees and farms, with sugarcane presses and abundant resources. The Shancha Bay extends to it from the east, and travelers pass through it. From Damsis to Tenis, travelers descend on the Nile to Minyat Badr about two miles, from where they exit the Shancha Bay. {cite:nuzhat-al-mushtaq-2002 p.335}
 
-From Safnas the traveller turns west inland to Tanah, on the east bank of the Tinnis gulf, twenty-five miles from it. Then comes Lake al-Zar, close to al-Farama. {cite:nuzhat-al-mushtaq-2002 p.335}
+It descends twenty-four miles to the city of Al-Buhat in the east, a bustling city with markets and abundant benefits, with an ancient stone wall. From there, eighteen miles to Sefnas, a small civilized city. {cite:nuzhat-al-mushtaq-2002 p.335}
+
+From Sefnas, the traveler heads west by land to the city of Tanah, located on the Gulf of Tenis on its eastern shore, twenty-five miles away. Then to Lake Al-Zaar, which is near Al-Farma. {cite:nuzhat-al-mushtaq-2002 p.335}

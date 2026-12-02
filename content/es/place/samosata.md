@@ -2,8 +2,17 @@
 id: place/samosata
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/samosata.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/samosata.md}
 ---
-## En el Mu'jam al-Buldan de Yaqut
-Yaqut vocaliza el nombre con una damma y una fatha, y dice que es una ciudad en la orilla del Éufrates en el límite del territorio bizantino en el lado occidental del Éufrates, con una ciudadela en un flanco donde viven armenios; en su época su poseedor era al-Malik al-Afdal Ali, hijo de al-Malik al-Nasir Yusuf ibn Ayyub (Saladin), y al-Mutanabbi la menciona en su verso. {cite:mujam-al-buldan-sader-1995 3 p.258} Da dos conjuntos de coordenadas: longitud 54 grados 40 minutos y latitud 36 grados 20 minutos, y, de las tablas astronómicas de Abu Awn, el cuarto clima con longitud 32 grados 40 minutos y latitud 36 grados 20 minutos. {cite:mujam-al-buldan-sader-1995 3 p.258} Entre los nombrados por ello, menciona a Abu al-Qasim Ali ibn Muhammad al-Sumaysati al-Sulami, conocido como al-Jumaysh, quien murió en Damasco en Rabi II 453 y fue enterrado en su casa en Bab al-Natifaniyyin; había convertido la casa en un waqf para musulmanes y sufíes pobres, su parte superior en una mezquita, y dijo que nació en Ramadán 377. {cite:mujam-al-buldan-sader-1995 3 p.258}
+## Resumen
+Smeesat, la capital de Comagene en el Éufrates, era el cuartel general de una legión romana, y Heraclio cruzó el Éufrates a su regreso de Persia, según Teófanes. {cite:farghani-elements-astronomy p. 504}
+
+Julio menciona que Semesat fue la capital de Komagena (Kamach entre los árabes), y que era una de las provincias romanas, y que Estrabón mencionó que había una legión romana allí durante la época de Tiberio. {cite:farghani-elements-astronomy p. 503} {cite:farghani-elements-astronomy p. 504}
+
+Julio cita a Teófanes diciendo que Heraclio regresó de su campaña contra Persia, cruzó el Éufrates en Semisata y luego cruzó los montes del Tauro hasta Germanicia. {cite:farghani-elements-astronomy p. 504}
+
+Entre sus hijos estaba el conocido escritor Luciano, y el comentarista menciona que Pablo el Samosático dio su nombre a la herejía de los Politécnicos. {cite:farghani-elements-astronomy p. 505}
+
+## En Mu'jam al-Buldan de Yaqut
+Yaqut corrige el nombre con una damma en la 's' y una fatha en el meem, y dice que es una ciudad a orillas del Éufrates, en el límite de las tierras romanas en el Éufrates occidental, con una fortaleza en una parte habitada por armenios. Su propietario en su época fue el rey Al-Afdal Ali ibn al-Malik al-Nasir Yusuf ibn Ayyub Salah al-Din. Se menciona que al-Mutanabbi la mencionó en su poesía. {cite:mujam-al-buldan-sader-1995 3 p.258} Se menciona en dos lugares en las tablas: su longitud es de cincuenta y cuatro grados y dos tercios y su anchura de treinta y seis grados y un tercio. En el Zij de Abu Awn se encuentra en la cuarta región, su longitud es de treinta y dos tercios de longitud, y su anchura es de treinta y seis grados y un tercio. {cite:mujam-al-buldan-sader-1995 3 p.258} Entre sus afiliados está Abu al-Qasim Ali ibn Muhammad al-Samisati al-Sulami, conocido como al-Jumaish. Murió en Damasco, en Rabi' al-Thani, en el año 453 H, y fue enterrado en su casa en Bab al-Natfaniyan. Dotó su casa para los musulmanes pobres y sufíes y los elevó por encima de la mezquita. Se menciona que nació en el Ramadán en el año 377. {cite:mujam-al-buldan-sader-1995 3 p.258}

@@ -2,10 +2,12 @@
 id: screen/muluk-al-tawaif-2005
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/screen/muluk-al-tawaif-2005.md}
 ---
+
 ## خلاصہ
-«ملوک الطوائف» ایک تاریخی ڈرامائی سیریز ہے جو 2005ء میں شام میں بنی، جسے [[person/hatem-ali|حاتم علی]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/jamal-suliman|جمال سلیمان]]، [[person/ayman-zeidan|ایمن زیدان]]، [[person/taim-hasan|تیم حسن]]، [[person/sulaf-fawakherji|سلاف فواخرجی]] اور [[person/suzan-najm-aldeeen|سوزان نجم الدین]] شامل ہیں۔ حاتم علی کی شامی سیریز جو قرطبہ کے سقوط کے بعد اسپین کے ملوک الطوائف کے دور کے بارے میں ہے، یعنی معتمد بن عباد، ابن زیدون اور ولادہ، اور شہروں کی مرابطین کے ساتھ کشمکش۔ {cite:wikidata} {cite:imdb}
+"طائف کے بادشاہ" ایک تاریخی ڈرامہ سیریز ہے جو 2005 میں شام نے تیار کی، جس کی ہدایت کاری حاتم نے کی [[person/hatem-ali|علی]] یہ ایک پروڈکشن ہے جو انہوں نے کی۔ اس میں نمایاں اداکار شامل ہیں [[person/jamal-suliman|جمال سلیمان کے درمیان]], [[person/ayman-zeidan|ایمن]] زیدان، [[person/taim-hasan|ٹیم]] اچھا، [[person/sulaf-fawakherji|سولاف فواخرجی]] و [[person/suzan-najm-aldeeen|سوزین نجم الدین]] مجموعے میں شامل ہے۔ حاتم علی کی لکھی ہوئی ایک شامی سیریز جو قرطبہ کے سقوط کے بعد الاندلس میں طائفہ بادشاہوں کے دور — المعتمد ابن عباد، ابن زیدون، اور فیدون — اور شہروں کی المرابطین کے خلاف جدوجہد کو بیان کرتی ہے۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام [[place/al-andalus|اندلس]] کو پیش کرتا ہے۔
+کام، [[place/al-andalus|اندلسی]] یہ اس بات کو کور کرتا ہے۔

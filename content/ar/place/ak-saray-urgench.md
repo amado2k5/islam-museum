@@ -1,11 +1,12 @@
 ---
 id: place/ak-saray-urgench
 lang: ar
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-01, source: content/id/place/ak-saray-urgench.md}
 ---
 ## موجز
-آق سراي، أي «القصر الأبيض»، قصر قرب جرجانج ⁦(أورجنج)⁩ في خوارزم، ما زال يُذكر في «الشيبانيات». {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}
+أق سراي، والذي يعني "القصر الأبيض"، هو قصر بالقرب من جيرجانج ⁦(أرزانغ)⁩ في خوارزم، ولا يزال يذكر في "شيبانية". {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}
 
 ## حساب موسوعة الإسلام
-تذكر مادة «آق سراي» في موسوعة الإسلام ⁦(الطبعة الثانية)⁩، وهي غير موقعة، قصرًا قرب جرجانج، وهي البلدة التي تُسمى اليوم أورجنج، ويُذكر في «الشيبانيات»، وهو ما كُتب بالتركية عن الشيبانيين. وتحيل المادة إلى مادة «كاش» في شأن القصر الذي بُني لتيمور في شهر سبز باسم مماثل. {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}
+يذكر المدخل "آق سراي" في الموسوعة الإسلامية ⁦(الطبعة الثانية)⁩، وهو غير موقع، قصرا بالقرب من جورجانج، المدينة التي تسمى الآن أورجانج، ويذكر في "شيبانية" المكتوبة بالتركية عن الشيباني. تشير المدخل إلى مدخل "كاش" المتعلق بقصر بني لتيمور في شهر سبز يحمل اسما مشابها. {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}

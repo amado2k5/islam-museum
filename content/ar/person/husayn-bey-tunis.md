@@ -1,12 +1,13 @@
 ---
 id: person/husayn-bey-tunis
 lang: ar
-source_lang: ar
-translators: []
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/husayn-bey-tunis.md}
 ---
 
-## موجز
-أبو محمد حسين بن محمود بن محمد الرشيد بن حسين بن علي تركي ⁦(1778–1835م)⁩ أمير تونس. وُلد فيها. {cite:al-aalam}
+## نظرة عامة
+أبو محمد حسين بن محمود بن محمد الرشيد بن حسين بن علي تركي ⁦(1778–1835 م)⁩، بكي تونس. ولد هناك. {cite:al-aalam}
 
-## إمارته
-يذكر الزركلي أن أباه تخلى له عن أمورها فحسنت سيرته. ولما توفي والده استقل بالأمر سنة 1239هـ. أنشأ أسطولاً، واتخذ جيشاً من أهل المملكة. وحُملت إليه الخلعة من الدولة العثمانية سنة 1247هـ. ويصفه الزركلي بأنه محب للخير فيه حزم وشجاعة وحلم. توفي في إمارته. {cite:al-aalam}
+## حكمه
+يروي الزركلي أن والده ترك له إدارة شؤونها، وكان سلوكه جيدا. عندما توفي والده، تولى الحكم وحده في عام 1239 ه. بنى أسطولا وجمع جيشا من شعب المملكة. أرسل له رداء الشرف من الدولة العثمانية في عام 1247 ه. يصفه الزركلي بأنه محب للخير، بثبات وشجاعة وتحمل. توفي أثناء توليه المنصب. {cite:al-aalam}
