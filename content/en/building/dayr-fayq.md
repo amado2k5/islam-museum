@@ -2,10 +2,18 @@
 id: building/dayr-fayq
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: []
+provenance: { generated_by: "Devin subagent (prose-gaps building-3)", model: "Devin", run: devin-building-3, source: "Masalik al-Absar, al-Umari, 1924 printing, printed pp. 336-337" }
 ---
-## Overview
-The Monastery of Fayq is said to be the first monastery of the Christians. Abu Nuwas mentions it in a poem in which he describes a Christian youth he loved. {cite:umari-masalik-1924 p. 336-337}
 
-## What is not covered here
-The data does not give the monastery's location or its date. An additional source is needed.
+## Summary
+Dayr Fayq lies on the slope of Fayq between it and the Lake of Tiberias, in the lee of a mountain connected to the Aqaba, hewn in stone; al-Shabashiti claims it is the first monastery ever built and that Jesus used to resort to the place where this monastery was made {cite:umari-masalik-1924}.
+
+## Site
+Al-Umari describes Dayr Fayq as lying on the slope of Fayq, between it and the Lake of Tiberias, in the lee of a mountain connected to the Aqaba, hewn in stone, peopled and frequented, and the Christians visit it and venerate it {cite:umari-masalik-1924}. Al-Shabashiti says it is claimed to be the first monastery ever built, that Jesus used to resort to the place where this monastery was made and sit by that stone, and that whoever of the Christians enters that place breaks off a piece of the stone there as a blessing {cite:umari-masalik-1924}.
+
+## Abu Nuwas in it
+Al-Umari records that Abu Nuwas composed a poem mentioning this monastery in which he addresses a Christian youth he loved, quoting its lines including "Dayr al-Nubahhar, then Dayr Fayq" {cite:umari-masalik-1924}.
+
+## Curatorial notes
+- Source read: Ibn Fadl Allah al-Umari, Masalik al-Absar fi Mamalik al-Amsar, 1924 printing, printed pp. 336-337 (scan 374-375).

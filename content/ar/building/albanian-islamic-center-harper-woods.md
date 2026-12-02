@@ -1,15 +1,19 @@
 ---
 id: building/albanian-islamic-center-harper-woods
 lang: ar
-source_lang: ar
+source_lang: en
 translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/khalidi-donnellon-mosques-usa-canada-catalogue, printed pp. 12"
+provenance: { generated_by: "Devin subagent (prose-gaps building-3)", model: "Devin", run: devin-building-3, source: "Khalidi & Donnellon, Mosques in the United States of America and Canada (catalogue, pp. 12-13)" }
 ---
-## نظرة عامة
-أسس المركزَ الإسلامي الألباني في هارپر وودز بولاية ميشيغان مهاجرون مسلمون من ألبانيا، وبناه فرانك بايمر سنة 1962. {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 12-13} ويضعه الكتالوج في «التصميم المنقول»، إذ تعلن واجهته العثمانية وعقوده الأنيقة وقبته وألوانه طابعه القومي بوضوح. {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 12-13}
+
+## الخلاصة
+المركز الإسلامي الألباني في هاربر وودز بولاية ميشيغان أسسه مهاجرون مسلمون ألبان، وبناه فرانك بايمر سنة 1962، فكانت واجهته العثمانية وأقواسه وقبته وألوانه إعلاناً واضحاً عن الطابع الوطني للمسجد {cite:khalidi-donnellon-mosques-usa-canada-catalogue}.
+
+## البناء والمؤسسون
+يصف الكتالوج البناء بأنه «المركز الإسلامي الألباني، هاربر وودز، ميشيغان، بُني سنة 1962 على يد فرانك بايمر»، ثم يضيف أنه أسسه مهاجرون مسلمون ألبان، وإن واجهته العثمانية وأقواسه الرشيقة وقبته وألوانه تقدّم تعبيراً واضحاً عن الطابع الوطني للمسجد {cite:khalidi-donnellon-mosques-usa-canada-catalogue}.
+
+## موضعه في تصنيف الكتالوج
+يرد المركز في قسم «التصميم المنقول» من الكتالوج، وهو نمط المساجد التي تجسّد تصميماً تقليدياً منقولاً كلياً من البلاد الإسلامية {cite:khalidi-donnellon-mosques-usa-canada-catalogue}. ويلاحظ المقال المرافق أن في الولايات المتحدة أكثر من ألفي مسجد، معظمها في مبانٍ أُنشئت أصلاً لغير غرضه، وأنه من نحو ألف مسجد ومركز إسلامي جرى مسحها في منتصف التسعينيات لم يكن منها سوى أقل من مئة قد صُممت مساجدَ من أولها، ثم صنّف المقال عمارة المساجد الأمريكية في ثلاث فئات أساسية {cite:khalidi-donnellon-mosques-usa-canada-catalogue}.
+
+## ملاحظات للمحققين
+- المصدر المقروء: كتالوج معرض صور «مساجد في الولايات المتحدة الأمريكية وكندا» لعمر خالدي وديفيد دونيلون، المطبوعة ص 12-13 والمقال ص 4-7.

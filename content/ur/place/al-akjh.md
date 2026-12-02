@@ -2,12 +2,18 @@
 id: place/al-akjh
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-place-2 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/place/al-akjh.md}
 ---
-## موجز
-الاخج زابلستان کے راستے پر ایک علاقہ ہے، بلاذری کے مطابق۔ {cite:futuh-buldan-maarif-1407}
+
+## خلاصہ
+الاخاج ایک قصبہ ہے جو سیجستان پر حملہ کرنے جا رہا ہے؛ اس نے اس کے لوگوں عبد الرحمن ابن سامورا سے لڑائی کی، انہیں شکست دی، فتح کیا، اور پھر ضایولیستان اور کابل کی طرف پیش قدمی کی۔
 
 ## فتح
-اس کے باشندوں سے [[person/abd-al-rahman-ibn-samura|عبدالرحمن بن سمرہ]] نے جنگ کی، انہیں شکست دی اور اسے فتح کر لیا۔ {cite:futuh-buldan-maarif-1407}
+معاویہ عبد الرحمن ابن سامورا نے فتح کی فوج کی قیادت کی، وادی ناسال عبور کی، پھر خوش اور قوزان بست پہنچے اور انہیں زبردستی فتح کیا، پھر وازان کی طرف مارچ کیا، جہاں اس کے لوگ فرار ہو گئے اور فتح حاصل کی {cite:futuh-buldan-maarif-1407 p.558}. پھر الاخاج آیا اور اس سے لڑا، تو اس نے انہیں شکست دی اور اسے فتح کر لیا {cite:futuh-buldan-maarif-1407 p.558}. پھر وہ دھیوستان کی طرف بڑھا، اور جب وہ اسے توڑ چکے تھے تو انہوں نے اس سے لڑائی کی، تو اس نے قبضہ کر لیا اور قبضہ کر لیا۔ وہ کابل پہنچا، جس کے لوگ اسے توڑ چکے تھے اور قبضہ کر چکے تھے۔ {cite:futuh-buldan-maarif-1407 p.558}.
 
-مزید ماخذ درکار ہے: تاریخ۔
+## اس کے بعد
+پھر معاویہ نے عبد الرحمن ابن سامورا کو سجیستان کا گورنر مقرر کیا اور ان کی حکومت بھیجی، اور وہ وہاں اس وقت تک رہے جب تک زیاد بصرہ پہنچے، جہاں وہ مہینوں تک تعینات رہے {cite:futuh-buldan-maarif-1407 p.558}.
+
+## تفتیش کاروں کے لیے نوٹس
+- شائع شدہ ماخذ: فتوح البلدان ⁦(بنیاد المععارف 1407 ہجری / 1987 عیسوی)⁩۔
