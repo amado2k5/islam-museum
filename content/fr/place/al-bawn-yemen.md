@@ -2,8 +2,20 @@
 id: place/al-bawn-yemen
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/al-bawn-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: "devin-place-6-mt", source: "content/en/place/al-bawn-yemen.md" }
 ---
-## Vue d'ensemble
-Il s'agit d'al-Bawn, dont les habitants furent lésés par Sa'sa'a ibn Ja'far, selon le récit du narrateur {cite:sira-hadi-ila-al-haqq p.216}. Lorsqu'elle passa sous la domination d' [[person/al-hadi-yahya-al-rassi|al-Hadi]], celui-ci la prit à Sa'sa'a et en confia le contrôle à [[person/muhammad-ibn-isa-al-tamimi|Muhammad ibn Isa al-Tamimi]] {cite:sira-hadi-ila-al-haqq p.216} {cite:sira-hadi-ila-al-haqq p.217}. On y trouve un lieu-dit appelé Najr, où Ali ibn al-Abbas al-Alawi fut envoyé avec une armée {cite:sira-hadi-ila-al-haqq p.217}, ainsi que le village d'al-Ghayl, une forteresse imposante {cite:sira-hadi-ila-al-haqq p.224}. Les habitants d'al-Bawn barrèrent le passage à al-Hadi, et son fils Abu al-Qasim les chargea {cite:sira-hadi-ila-al-haqq p.222}. Le livre ne donne ni distance ni coordonnées, et le musée n'en fournit aucune. Voir [[event/al-yafur-and-al-tarif-send-two-men-to-qudum-and-sasaa-seizes-the-horses-at-al-bawn-288]] et [[place/al-ghayl-al-bawn-yemen]].
+
+## Résumé
+Al-Bawn est une région et un pays du Yémen sur lesquels al-Hadi plaça Muhammad ibn Isa al-Tamimi, et dans lesquels Sa'sa'a ibn Ja'far se souleva en 288 AH ; il contient un lieu appelé Najr et le village d'al-Ghayl, et al-Hadi proclama qu'Abu al-Atahiya lui avait remis al-Bawn et l'est.
+
+## Localisation et contexte
+Al-Bawn revient souvent dans la sira, dans les guerres d'al-Hadi contre Al Tarif et d'autres, dans les terres de Khawlan et Hamdan ; le gazetteer al-Thurayya le compte parmi les régions du Yémen, vers 43,949 E, 15,781 N.
+
+## Dans les textes
+Al-Hadi proclama qu'Abu al-Atahiya lui avait remis al-Bawn et l'est, et ce qu'al-Da'am tenait pour la victoire d'Abu al-Atahiya {cite:sira-hadi-ila-al-haqq printed p. 203}. Sa'sa'a se souleva à al-Bawn, s'empara des chameaux pacagés pour al-Hadi, les distribua à ses partisans jusqu'à ce que la sédition éclatât, et prit les provisions qui y étaient entreposées {cite:sira-hadi-ila-al-haqq printed p. 216}. Al-Hadi envoya Ali ibn al-Abbas al-Alawi avec une armée à un lieu d'al-Bawn appelé Najr, où il demeura {cite:sira-hadi-ila-al-haqq printed p. 217}. Al-Da'am écrivit aux deux fils de Ya'fur de le rejoindre à al-Bawn ; ils en sortirent à sa rencontre et les deux parties se réunirent à al-Ghayl {cite:sira-hadi-ila-al-haqq printed p. 246}. Le gazetteer al-Thurayya cite al-Bawn comme une région du Yémen {cite:althurayya-gazetteer places/BAWN_439E157N_R.geojson}.
+
+## Notes pour les vérificateurs
+- Sources lues : Sirat al-Hadi ila al-Haqq (éd. Suhayl Zakkar) ; le fichier al-Bawn du gazetteer al-Thurayya (données du projet sous CC BY 4.0).
+- Les coordonnées du gazetteer sont approximatives pour la région ; le village d'al-Ghayl et le lieu de Najr du dossier relèvent de son périmètre.

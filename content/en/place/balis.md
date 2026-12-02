@@ -1,15 +1,21 @@
 ---
 id: place/balis
 lang: en
-source_lang: ar
-translators: ['Google Gemini (gemini.google.com, Task mode, model shown as Hydrogen, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Gemini in the browser, managed by Claude Code)', model: gemini (Hydrogen), run: gemini-en-2026-11-19, source: content/ar/place/balis.md}
+source_lang: en
+translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6)", model: "Devin", run: devin-place-6, source: "Alfraganus, Elementa astronomica (Golius ed., Amsterdam 1669); al-Ṯurayyā Gazetteer" }
 ---
+
 ## Summary
-Balis is a small Syrian town on the western bank of the Euphrates opposite al-Raqqah; Yaqut mentions that the Euphrates shifted away from it to the east, and Sulayman Shah, grandfather of Osman, drowned near it. {cite:farghani-elements-astronomy p. 500}
+Balis is a town on the eastern bank of the Euphrates between Raqqa and Aleppo in the Levant; Golius's notes on al-Farghani record that the Euphrates receded eastward from it, and that Suleiman Shah, grandfather of Uthman, was drowned there while crossing the Euphrates.
 
-Golius states that Balis is a small Syrian town on the western bank of the Euphrates, opposite al-Raqqah to the east, and that it is the first place encountered on the road from Iraq toward Syria. {cite:farghani-elements-astronomy p. 500}
+## Location and context
+Balis appears in the Latin notes of Golius's edition of al-Farghani's Elements, in the description of Syria, transmitted from Abulfeda; the al-Thurayya Gazetteer places it in the Sham region at about 36.028 N, 38.090 E.
 
-Golius quotes Yaqut, who lived in the sixth century AH, that the Euphrates gradually moved away from Balis toward the east until it was about four miles distant from it in his time. {cite:farghani-elements-astronomy p. 500}
+## In the texts
+Golius writes that Balis lies on the eastern bank of the Euphrates and that, according to Abulfeda, the river gradually receded eastward from the town of Balis; he names Suleiman Shah, grandfather of Uthman — who gave his name to the Ottoman house — drowned while crossing the Euphrates with his men {cite:farghani-elements-astronomy pp. 500-501}. He places it between Raqqa and Aleppo and notes, five parasangs below Balis on the Euphrates margin, a wadi and castle the note calls Dauxar which was later named Qasr Jabbar after its lord {cite:farghani-elements-astronomy p. 500}. The al-Thurayya Gazetteer counts Balis a town of the Sham region {cite:althurayya-gazetteer places/BALIS_380E360N_S.geojson}.
 
-At this site, according to Abu al-Fida', Sulayman Shah, grandfather of Osman who gave the Ottoman dynasty its name, drowned while attempting to cross the Euphrates. {cite:farghani-elements-astronomy p. 501}
+## Curatorial notes
+- Sources read: Golius's Latin edition of al-Farghani's Elements (Amsterdam 1669), local OCR; the Balis file in the al-Thurayya Gazetteer (project data under CC BY 4.0).
+- The modern counterpart is usually Maskanah on the Euphrates; the record's coordinates sit on that modern point.

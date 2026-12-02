@@ -2,7 +2,20 @@
 id: place/zabwa-sanaa-yemen
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/zabwa-sanaa-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## خلاصہ
-ظبوہ ⁦(ظبوہ یا ظبوۃ دونوں طرح چھپا ہے)⁩ ایسی جگہ ہے جہاں مخالفوں کا پڑاؤ تھا اور ہادی کے لشکر نے جمعے کی رات اس پر حملہ کر کے غنیمت لی {cite:sira-hadi-ila-al-haqq p.236} ⁦([[event/the-night-raid-on-zabwa-and-the-death-of-abu-al-qasim-al-jafari-289]])⁩؛ یہی «جبل ظبوہ» ہے جہاں [[person/abdullah-ibn-al-husayn-al-rassi|عبداللہ بن الحسین]] اور ابو القاسم مخالفوں سے ملے، لڑائی ہوئی اور مخالف ہار گئے {cite:sira-hadi-ila-al-haqq p.239} ⁦([[event/the-keeper-of-the-fort-at-adudan-feigns-surrender-and-the-ambush-is-found-289]])⁩۔ کتاب نہ صنعاء سے فاصلہ دیتی ہے نہ محل وقوع، اور صفحے کی تصویر اس قرأت کی تصدیق کرتی ہے۔
+ظبوہ ایک پہاڑ اور مقام ہے جہاں قوم کی ایک فوج موجود تھی؛ الہادی الی الحق نے صفر 289ھ کے جمعہ کی رات اس پر حملہ کیا تو وہاں ایک گروہ مارا اور مال لیا، اور اس موقع پر بیت بوس کی گھوڑوں کے ساتھ سخت لڑائی ہوئی۔
+
+## مقام اور پس منظر
+یہ خبر سیرت الہادی میں 289ھ کے آخر اور 290ھ کے آغاز کے واقعات میں آتی ہے، جب قوم صنعاء کے قریب صنما پر جمع ہو چکے تھے۔
+
+## متون میں
+جب جمعہ کی رات ہوئی تو الہادی الی الحق ایک فوج کے ساتھ ظبوہ کی طرف نکلا اور وہاں قوم کی فوج تھی تو ان پر حملہ کیا، وہاں ایک گروہ مارا اور وہاں سے مال لیا {cite:sira-hadi-ila-al-haqq printed p. 236}۔ جب جمعہ کا دن ہوا — 17 صفر — وہ اپنی فوج کے مقابلہ کے لیے نکلا اور بیت بوس کی گھوڑوں اور ان کی عورتوں نے مقابلہ کیا جن میں سے کچھ ظبوہ میں داخل ہوئے تھے الہادی کی فوج میں سے تو انہوں نے سخت لڑائی کی {cite:sira-hadi-ila-al-haqq printed p. 236}۔ اس لڑائی میں ابو القاسم الجمفری جعفر بن ابی طالب کے اولاد میں سے مارا گیا {cite:sira-hadi-ila-al-haqq printed p. 236}۔
+
+## تصدیق نوٹس
+- پڑھا گیا ماخذ: سیرت الہادی الی الحق ⁦(تحقیق سہیل زکار)⁩، مقامی ڈیجیٹل متن.
+- ریکارڈ کی ہدایت کار کوآرڈینیٹس مقام کو خولان کے صنعاء کے مشرق میں ایک حصے میں رکھتی ہیں۔

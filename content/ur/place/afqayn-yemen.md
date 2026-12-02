@@ -2,7 +2,20 @@
 id: place/afqayn-yemen
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/afqayn-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## خلاصہ
-افقین اکیلیوں اور ان کے چچازاد [[group/al-mahadhir-saada|مہاذر]] کا ایک مقام ہے جہاں ان کے انگور کے باغ تھے۔ {cite:sira-hadi-ila-al-haqq p.190} [[person/al-hadi-yahya-al-rassi|ہادی]] وہاں گئے اور [[group/al-akiliyyun-saada|اکیلیوں]] کی بیلیں کاٹنے کا حکم دیا اور مہاذر کی بیلیں چھوڑ دیں۔ {cite:sira-hadi-ila-al-haqq p.190} کچھ دن بعد انہیں خبر ملی کہ مہاذر کے جانور ان کی ایک جماعت کے ساتھ وہاں چھوڑے گئے ہیں تو انہوں نے چھاپے کے لیے آدمی بھیجے۔ {cite:sira-hadi-ila-al-haqq p.193} {cite:sira-hadi-ila-al-haqq p.194} اس کے نقاط نہیں ہیں اور کتاب اس کی سمت نہیں بتاتی۔ دیکھیے [[event/al-hadi-razes-akili-houses-and-cuts-vines-at-saada-and-afqayn-287]] اور [[event/raid-on-afqayn-and-the-return-of-the-fifth-to-the-mahadhir-287]]۔
+افقین صعدہ کے قریب خولان کے ملک میں ایک مقام ہے جہاں اکلیین اور ان کے چچا زاد بھائی مہاذر کی انگور کی بیلیں تھیں؛ الہادی الی الحق نے اکلیین کی بیلیں کاٹ دیں اور مہاذر کی بچا چھوڑیں، پھر اس پر سرائے بھیجیں جنہوں نے وہاں موجود اونٹ، گھوڑے، غلام، بھیڑ اور گدھے وصول لیے۔
+
+## مقام اور پس منظر
+حمذانی افقین کو خولان کے علاقے کی خصوصیات میں صعدہ کے قریب زروع، انگور کی بیلوں اور جبل ابدر کے ساتھ گنتا ہے {cite:sifat-jazirat-al-arab p. 97}۔ یہ خبر سیرت میں الہادی کے اکلیین اور ربیعہ سے جنگوں کے حوالے میں آتی ہے جو صعدہ اور علاف میں ہوئے۔
+
+## متون میں
+حمذانی خولان کے ظاہری حصے کے بیان میں کہتا ہے: «اور اس میں قرق اور زروع اور انگور کی بیلیں ہیں، اور افقین اور جبل ابدر» {cite:sifat-jazirat-al-arab p. 97}۔ اور سیرت میں: «اکلیین اور ان کے چچا زاد بھائی مہاذر کے پاس انگور کی بیلیں ایک ایسے مقام پر تھیں جسے افقین کہتے ہیں» {cite:sira-hadi-ila-al-haqq printed p. 189}۔ الہادی اس مقام پر گیا اور اکلیین کی بیلیں کاٹنے کا حکم دیا، تو کاٹ دی گئیں اور مہاذر کی بیلیں نہیں کاٹی گئیں {cite:sira-hadi-ila-al-haqq printed pp. 189-190}۔ پھر علی بن محمد اور محمد بن القاسم علوی کو بھیجا اور انہوں نے افقین پر چھاپہ مارا اور وہاں کے اونٹ، گھوڑے، غلام، بھیڑ اور گدھے لے لیے اور لوٹے ہوئے مال کے ساتھ الہادی کے پاس لوٹ آئے {cite:sira-hadi-ila-al-haqq printed p. 190}۔
+
+## تصدیق نوٹس
+- پڑھے گئے ذرائع: سیرت الہادی الی الحق ⁦(تحقیق سہیل زکار)⁩؛ صفۃ جزیرہ العرب ⁦(حمذانی، طبعہ مولر 1884)⁩ مقامی ڈیجیٹل متن کے ساتھ۔
+- متن میں نام ایک بار «افقین» اور دوسری بار «افقین» لکھا گیا ہے؛ اور عنوان «افقین» ہے۔

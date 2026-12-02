@@ -1,12 +1,21 @@
 ---
 id: place/qandahar
 lang: en
-source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+source_lang: en
+translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6)", model: "Devin", run: devin-place-6, source: "content/ar/place/qandahar.md" }
 ---
-## Overview
-Qandahar is a city on the road from Sijistan to India. [[person/abbad-ibn-ziyad|Abbad ibn Ziyad]] conquered it after fighting, and some Muslim men were wounded there. {cite:futuh-buldan-maarif-1407}
 
-The report says that he modelled it on the tall caps (qalansiyy) of its people, and so it was called "al-Ibadiyya". It also transmits the saying of Ibn Mufarragh about it: "In Qandahar, and whoever's death is written in Qandahar, news of him is kept from reaching him." {cite:futuh-buldan-maarif-1407}
+## Summary
+Qandahar is a city on the Sind frontier, conquered twice in the Futuh al-Buldan: once by Abbad ibn Ziyad from Sijistan, and once under Hisham ibn Amr al-Taghlibi's governorship, where a budd was demolished and a mosque built in its place.
 
-An additional source is needed: the page number and the date are not established in the museum's data.
+## Location and context
+Qandahar is one of the principal cities of the Sind frontier and its conquest was among the major early eastern conquests. Al-Baladhuri records it first under Abbad ibn Ziyad's advance from Sijistan, then under Hisham ibn Amr al-Taghlibi's governorship of the frontier, where he came to Qandahar in ships.
+
+## In the texts
+Al-Baladhuri reports that Abbad ibn Ziyad campaigned the India frontier from Sijistan, came to al-Qandahar, fought its people, routed and conquered it after men of the Muslims were wounded {cite:futuh-buldan-maarif-1407 p. 610}. He adds that Abbad saw the people's tall qulan caps and made the like, so it was called al-'Abbadiyya {cite:futuh-buldan-maarif-1407 p. 610}. He quotes Ibn Mufarrigh's verse placing the slain at Qandahar {cite:futuh-buldan-maarif-1407 p. 610}. In Hisham ibn Amr al-Taghlibi's governorship of the Sind frontier he came to al-Qandahar in ships, conquered it, demolished the budd and built a mosque in its place; the land prospered in his rule and they blessed him {cite:futuh-buldan-maarif-1407 p. 624}.
+
+## Curatorial notes
+- "Al-budd" in the source may be the name of the temple or church; the interpretation needs checking in the conquest context.
+- "Qulan" caps in the source are headgear; the term should be fixed at translation.

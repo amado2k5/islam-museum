@@ -2,8 +2,20 @@
 id: place/al-akhtut-yemen
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/al-akhtut-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/al-akhtut-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## Özet
-Al-Akhut, [[person/al-hadi-yahya-al-rassi|Dhamar]]'dan sonra [[place/dhamar|al-Hadi'nin]] yerleştiği, ailesinin toplandığı ve onlara vaaz verdiği bir yerdir. Anlatıcı, İbrahim ibn Khalaf'ın orada yaşaması nedeniyle yozlaşmış olduğunu söylemiştir. Al-Hadi geldiğinde birçok kişi oradan ayrılmış, ardından Mankat'a {cite:sira-hadi-ila-al-haqq p.213} seyahat etmiştir. İki gün sonra, bazı ahlaksızların kendisiyle birlikte çıktığı bildirilmiştir ve {cite:sira-hadi-ila-al-haqq p.213} göndermiştir. Kitapta onun için koordinatlar yoktur ve müze bunları tahmin etmez. [[event/al-hadi-at-dhamar-hilan-and-al-akhtut-288|Dhamar ve Al-Akhtut'taki al-Hadi]]'ye bakınız.
+el-Ahṭût, Yemen'de bir yerdir; el-Hâdî ilâ'l-Haqq, Zimâr'dan sonra 288'de oraya indi, birkaç gün kaldı, sonra Menkış'a yola çıktı.
+
+## Konum ve bağlam
+el-Ahṭût'un adı, Sîre'de el-Hâdî'nin San'â'dan Zimâr üzerinden doğuya yolculuğu çerçevesinde geçer; 288 yılı olayları içindedir. Anlatıcı bu beldeyi, İbrâhim b. Ḫalef'in orada ikamet etmesi nedeniyle fâsid sayar.
+
+## Metinlerde
+el-Hâdî Zimâr'dan yola çıkıp yürüyerek el-Ahṭût'a indi; belde halkı ona toplanınca onlara nasihat etti ve üzerlerine ve kendilerine düşenleri bildirdi. Belde fâsiddü çünkü İbrâhim b. Ḫalef orada ikamet ediyordu ve fuhşanlık orada görünüyordu {cite:sira-hadi-ila-al-haqq printed pp. 212-213}. el-Hâdî el-Ahṭût'tan çıkınca İbrâhim b. Ḫalef ile birlikte yaşayan fâsık kadınlar ve fâsık kişilerden oluşan bir grup dışarı çıktı; el-Hâdî orada birkaç gün kaldı sonra Menkış'a yola çıktı {cite:sira-hadi-ila-al-haqq printed p. 213}.
+
+## Doğrulayıcı notları
+- Okunan kaynak: Sîre-i Hâdî ilâ'l-Haqq (Süheyl Zekâr tahkiki), yerel dijital metin.
+- Metnin başka bir yerinde haberde müstehcen bir sıfat geçiyor; burada yalnızca bağlam için gereken kadar aktarıldı.

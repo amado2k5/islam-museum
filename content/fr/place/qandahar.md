@@ -2,12 +2,20 @@
 id: place/qandahar
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/qandahar.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: "devin-place-6-mt", source: "content/en/place/qandahar.md" }
 ---
-## Vue d'ensemble
-Qandahar est une ville située sur la route du Sijistan vers l'Inde. [[person/abbad-ibn-ziyad|Abbad ibn Ziyad]] la conquit après des combats, et des musulmans y furent blessés. {cite:futuh-buldan-maarif-1407}
 
-Le rapport indique qu'il s'en est inspiré des hauts chapeaux (qalansiyy) de ses habitants, d'où son nom « al-Ibadiyya ». Il rapporte également ce hadith d'Ibn Mufarragh : « À Qandahar, quiconque est déclaré mort à Qandahar n'en est jamais informé. » {cite:futuh-buldan-maarif-1407}
+## Résumé
+Qandahar est une ville de la frontière du Sind, conquise deux fois dans le Futuh al-Buldan : une fois par 'Abbad ibn Ziyad depuis le Sijistan, et une fois sous le gouvernement de Hisham ibn 'Amr al-Taghlibi, où un budd fut démoli et une mosquée construite à sa place.
 
-Une source supplémentaire est nécessaire : le numéro de page et la date ne figurent pas dans les données du musée.
+## Localisation et contexte
+Qandahar est l'une des principales villes de la frontière du Sind et sa conquête compta parmi les grandes conquêtes orientales anciennes. Al-Baladhuri la consigne d'abord dans l'avance de 'Abbad ibn Ziyad depuis le Sijistan, puis sous le gouvernement de Hisham ibn 'Amr al-Taghlibi sur la frontière, où il vint à Qandahar en navires.
+
+## Dans les textes
+Al-Baladhuri rapporte que 'Abbad ibn Ziyad fit campagne sur la frontière de l'Inde depuis le Sijistan, vint à al-Qandahar, combattit ses gens, les mit en déroute et la conquit après que des hommes des musulmans eurent été blessés {cite:futuh-buldan-maarif-1407 p. 610}. Il ajoute que 'Abbad vit les hauts bonnets qulan de ce peuple et en fit à l'identique, si bien qu'ils furent appelés al-'Abbadiyya {cite:futuh-buldan-maarif-1407 p. 610}. Il cite le vers d'Ibn Mufarrigh plaçant les tués à Qandahar {cite:futuh-buldan-maarif-1407 p. 610}. Sous le gouvernement de Hisham ibn 'Amr al-Taghlibi sur la frontière du Sind, il vint à al-Qandahar en navires, la conquit, démolit le budd et construisit une mosquée à sa place ; le pays prospéra sous son règne et ils le bénirent {cite:futuh-buldan-maarif-1407 p. 624}.
+
+## Notes pour les vérificateurs
+- « Al-budd » dans la source peut être le nom du temple ou de l'église ; l'interprétation doit être vérifiée dans le contexte de la conquête.
+- Les bonnets « qulan » de la source sont des couvre-chefs ; le terme doit être fixé à la traduction.

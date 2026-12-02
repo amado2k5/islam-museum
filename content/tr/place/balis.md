@@ -2,14 +2,20 @@
 id: place/balis
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/balis.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/balis.md", translation: "machine (unreviewed)" }
 ---
+
 ## Özet
-Bals, Fırat'ın batı kıyısında Rakka'nın karşısında yer alan küçük bir Suriye kasabasıdır. Yaqut, Fırat'ın doğuya doğru hareket ettiğini ve Osman'ın dedesi Süleyman Şah'ın orada boğulduğunu belirtir. {cite:farghani-elements-astronomy p. 500}
+Bâlis, Şam ülkelerinde Reqqa ile Halep arasında Fırat'ın doğu kıyısında bir kasabadır; Golius, Fergânî üzerine yazdığı şerhlerde Fırat'ın ondan doğuya doğru uzaklaştığını ve Osman'ın dedesi Süleyman Şah'ın Fırat'ı geçerken onun yakınında boğulduğunu anar.
 
-Julius, Bals'ın Fırat Nehri'nin batı kıyısında, doğuda Rakka'ya bakan küçük bir Suriye kasabası olduğunu ve Irak'tan Levant'a giden yolda karşılaşılan ilk şehir olduğunu belirtir. {cite:farghani-elements-astronomy p. 500}
+## Konum ve bağlam
+Bâlis, Golius'un Fergânî'nin Elementa'sının Latince baskısı üzerine yazdığı Latince şerhlerde Şam anlatımı içinde, Ebû'l-Fidâ'dan naklen geçer. es-Surayyâ sözlüğü onu Şam eyaletinde yaklaşık 36,028 kuzey ve 38,090 doğuda konumlandırır.
 
-Jülüus, altıncı yüzyıl Hicri döneminde yaşamış Yaqut'tan alıntı yapar; Fırat, Bals'tan doğuya doğru yavaş yavaş hareket ederek onun zamanında yaklaşık dört mil uzaklığa ulaşmıştır. {cite:farghani-elements-astronomy p. 500}
+## Metinlerde
+Golius der ki: Bâlis, Fırat'ın doğu kıyısında yer alır; Fırat'ın Bâlis kasabasından doğuya doğru kademeli uzaklaştığını ve adını Osman devleti verdiği Osman'ın dedesi Süleyman Şah'ın Fırat'ı geçerken boğulduğunu Ebû'l-Fidâ'dan nakleder {cite:farghani-elements-astronomy pp. 500-501}. Bâlis'i Reqqa ile Halep arasında sayar; Fırat kıyısında Bâlis'in beş fersah aşağısında bir vadi ve bir kale anar, şerhte Dauxar sonra sahibinin adından Qasr Cebbâr diye adlandırıldığını yazar {cite:farghani-elements-astronomy p. 500}. es-Surayyâ sözlüğü Bâlis'i Şam ülkelerinden bir kasaba sayar {cite:althurayya-gazetteer places/BALIS_380E360N_S.geojson}.
 
-Ebu el-Fida'ya göre, Osmanlı ailesine adını veren Osman'ın dedesi Süleyman Şah, Fırat Nehri'ni geçmeye çalışırken boğulmuştur. {cite:farghani-elements-astronomy p. 501}
+## Doğrulayıcı notları
+- Okunan kaynaklar: Golius'un Fergânî Elementa'sının Latince baskısı (Amsterdam 1669), yerel dijital metinle; es-Surayyâ sözlüğündeki Bâlis dosyası (proje verisi, CC BY 4.0 lisansı).
+- Ona tekabül eden modern kasaba büyük olasılıkla Fırat'taki Maskane'dir (Maskanah); kayıt koordinatları o modern nokta üzerindedir.

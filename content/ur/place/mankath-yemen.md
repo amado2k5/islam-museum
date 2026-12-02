@@ -2,7 +2,20 @@
 id: place/mankath-yemen
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/mankath-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## خلاصہ
-منکث، جسے کتاب منکیت بھی لکھتی ہے، وہ جگہ ہے جہاں [[person/al-hadi-yahya-al-rassi|ہادی]] [[place/al-akhtut-yemen|الاخطوط]] کے بعد اترے، جہاں دو آدمیوں کا معاملہ گواہی پر چلا اور جہاں وہ چند دن رہے {cite:sira-hadi-ila-al-haqq p.213}؛ پھر ابو العشیرہ ان کے پاس آئے اور انہوں نے منکث پر [[person/abdullah-ibn-al-husayn-al-futayimi|عبد اللہ بن حسین فطیمی]] کو والی بنایا {cite:sira-hadi-ila-al-haqq p.214}۔ کتاب اس کے محل وقوع کے عدد نہیں دیتی اور عجائب گھر ان کا اندازہ نہیں لگاتا۔ دیکھیے [[event/al-hadi-at-mankath-the-witnessed-case-and-the-man-put-to-death-288|ہادی منکث میں]]۔
+منکث یمن میں ایک مقام ہے جہاں الہادی سال 288ھ میں اخطوط کے بعد اترا اور کئی دن رہا، پھر جیشان کی طرف روانہ ہوا اور منکث پر عبد الله بن الحسین الفطیمی کو والی بنایا۔
+
+## مقام اور پس منظر
+منکث کا ذکر سیرت میں الہادی کے ذمار سے اخطوط ہوتا ہوا صنعاء کے سفر میں آتا ہے، 288ھ کے واقعات میں؛ اور متن اسے «منکَیث» «منکث» اور «منکَت» مختلف رسموں میں لکھتا ہے۔
+
+## متون میں
+الہادی چلتا رہا یہاں تک کہ اخطوط میں اترا تو وہاں کے باشندے اس کے پاس جمع ہوئے تو ان کو وعظ کیا، اور ملک فاسد تھا کیونکہ ابراہیم بن خلف وہاں مقیم تھا، تو وہ وہاں کئی دن رہا پھر منکَیث کی طرف روانہ ہوا اور وہاں اترا {cite:sira-hadi-ila-al-haqq printed pp. 212-213}۔ الہادی منکث میں کئی دن رہا {cite:sira-hadi-ila-al-haqq printed p. 213}۔ پھر الہادی ابو العشیرہ بن الرویہ کے ساتھ روانہ ہوا، اور منکث پر عبد الله بن الحسین الفطیمی کو والی بنایا اور اسے اللہ کی تقویٰ، امر بالمعروف اور نہی عن المنکر کا حکم دیا، اور الہادی چلتا رہا یہاں تک کہ جیشان میں اترا {cite:sira-hadi-ila-al-haqq printed p. 214}۔
+
+## تصدیق نوٹس
+- پڑھا گیا ماخذ: سیرت الہادی الی الحق ⁦(تحقیق سہیل زکار)⁩، مقامی ڈیجیٹل متن۔
+- رسم مقامات میں منکَیث، منکث اور منکَت کے درمیان مختلف ہے؛ اور ریکارڈ کا عنوان «منکث» ہے۔

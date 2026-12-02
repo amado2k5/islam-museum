@@ -2,12 +2,22 @@
 id: place/qandahar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/qandahar.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/qandahar.md", translation: "machine (unreviewed)" }
 ---
+
 ## Özet
-Kandahar, Sijistan'dan Hindistan'a giden güzergah üzerinde bir şehirdir. [[person/abbad-ibn-ziyad|Bir savaştan sonra Abbad bin Ziyad]] tarafından ele geçirilmiş ve Müslüman erkekler yaralanmıştır. {cite:futuh-buldan-maarif-1407}
+Ḳandehâr, Sind sınırında bir şehirdir; Fetûḥu'l-Büldân'da iki kez fethedildi: bir kez ʿAbbâd b. Ziyâd tarafından Sicistân tarafından, bir kez de Hišâm b. ʿAmr et-Taġlibî'nin Sind sınırı valiliğinde. Orada yıkılıp yerine mescit yapılan ev/mabet hikâyesi vardır.
 
-Anlatımda, 'Al-Abadiyyah' adlı uzun şapka örneği üzerinde çalıştığı belirtilir. Ayrıca İbn Mufragh'tan da alıntı yapar: 'Kandahar'da ölümünü yazan kişi onsuz taşlanarak öldürülür.' {cite:futuh-buldan-maarif-1407}
+## Konum ve bağlam
+Ḳandehâr, Sind sınırının önde gelen şehirlerindendir ve fethi erken dönem doğu fetihlerinin en önemlilerindendir. el-Belâzürî ilk anışında ʿAbbâd b. Ziyâd'ın onu Sicistân'dan bastığını; ikincisinde ise Hišâm b. ʿAmr et-Taġlibî'nin gemilerle gelip fethettiğini, el-Bedd'i yıkıp yerine mescit yaptığını anar.
 
-Ek bir kaynak gereklidir: sayfa numarası ve tarih müze verilerine dahil edilmemiştir.
+## Metinlerde
+el-Belâzürî, ʿAbbâd b. Ziyâd'ın Sind sınırından Sicistân'a yürüyüp Ḳandehâr'a ulaştığını; halkıyla savaştığını, onları yenilgiye uğrattığını, kırdığını ve fethettiğini anar — Müslümanlardan yaralılar çıktıktan sonra {cite:futuh-buldan-maarif-1407 p. 610}. ʿAbbâd'ın halkının çok uzun qalansuvalarını (başlıklarını) gördüğünü ve ona el-ʿAbbâdiyye adının verildiğini rivayet eder {cite:futuh-buldan-maarif-1407 p. 610}. el-Belâzürî, İbn Mufarric'ten naklen şunu anar: «Ḳinduhâr — ölümü Ḳunduhâr'a yazılan kişi, haber onun önünde tercüme edilir» — {cite:futuh-buldan-maarif-1407 p. 610}
+
+Ve Hišâm b. ʿAmr et-Taġlibî'nin Sind sınırı valiliğinde, gemilerle Ḳandehâr'a gelip fethetti; el-Bedd'i yıktı ve yerine mescit yaptı. Ülkesi onun valiliğinde bereketli oldu, ona bereket okudular {cite:futuh-buldan-maarif-1407 p. 624}.
+
+## Doğrulayıcı notları
+- «el-Bedd», kaynakta mabet/kilise adı olabilir; yorumu fetih bağlamında incelenmelidir.
+- Kaynaktaki «Ḳalâns» qalansuva — başlık —dır; el-Belâzürî'nin belirttiği gibi, terim çeviride sabitlenmelidir.

@@ -1,15 +1,21 @@
 ---
 id: place/damghan
 lang: ur
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-ur-2026-11-19, source: content/en/place/damghan.md}
+source_lang: ar
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-6-i18n)", model: "SWE-2", run: devin-place-6-mt, source: "content/ar/place/damghan.md", translation: "machine (unreviewed)" }
 ---
+
 ## خلاصہ
-گولیوس کے مطابق دامغان قمس کا دارالحکومت ہے، جو یاقوت کا حوالہ دیتے ہیں کہ یہاں کئی چشمے ہیں جو تقریبا سو دیہاتوں کو سیراب کرتے ہیں، اور اس کے تین شہر سیبوں کے لیے مشہور تھے۔ {cite:farghani-elements-astronomy p. 435}
+دامغان قومس صوبے کا دارالحکومت ہے؛ غولیس فرجانی پر حواشی میں اسے صوبے کا سب سے بڑا اور آباد شہر بتاتا ہے، جو پہاڑوں سے گھرا میدان میں واقع ہے اور ان پہاڑوں سے پانی بہتا ہے، اور سیب کے لیے مشہور ہے۔
 
-گولیوس سعید ابن علی الجرانی کا حوالہ دیتے ہیں کہ دمغان قمس کا دارالحکومت ہے اور اس کی طول بلد 89 ڈگری 30 منٹ اور عرض بلد 36 ڈگری 30 منٹ ہے، جو اعداد و شمار صفحہ کی تصویر کے مطابق تصدیق کے متقاضی ہیں۔ {cite:farghani-elements-astronomy p. 435}
+## مقام اور پس منظر
+دامغان غولیس کی فرجانی کے عناصر کی لاطینی طباعت کے لاطینی حواشیوں میں قومس ⁦(Comis)⁩ صوبے کے بیان میں آتی ہے، جو خوراساں اور پارتیائی پہاڑی علاقوں کے درمیان واقع تھا، سمنان اور بیستم کے درمیان۔
 
-شہر پہاڑوں سے گھرا ہوا میدان میں واقع ہے، اور یاقوت ذکر کرتا ہے کہ ان پہاڑوں میں سے ایک سے تقریبا سو چشمے نکلتے ہیں جو سو دیہات کو سیراب کرتے ہیں۔ {cite:farghani-elements-astronomy p. 435}
+## متون میں
+غولیس کہتا ہے کہ قومس صوبے کے وسط میں دامغان واقع ہے، جو اس کا سب سے بڑا اور آباد شہر ہے، اور ایک ایسے میدان میں واقع ہے جس کے گرد پہاڑ ہیں اور جس سے پانی بہتا ہے؛ اور ایک پہاڑ سے تقریباً سو نالے کھیتوں تک نکلتے ہیں {cite:farghani-elements-astronomy p. 435}۔ وہ مزید بتاتا ہے کہ سیب — جو خود قومس سے منسوب ہے اور دامغان اور بیستم سے بھی — اس آبی خطے کے بہترین پھلوں میں سے تھا اور فرث کے ملک تک پہنچایا جاتا تھا {cite:farghani-elements-astronomy pp. 435-436}۔ Wikidata ریکارڈ دامغان کو شناخت کنندہ Q720053 کے ساتھ متعارف کراتا ہے {cite:wikidata Q720053}۔
 
-قمس اپنے سیبوں کے لیے مشہور تھا، جو پارتھیا کو برآمد کیے جاتے تھے، اور یہ نوٹ کیا جاتا ہے کہ قمس، دامغان، اور بلتم ⁦(بستم)⁩ کے سیب اس خطے کے بہترین سیب میں شمار ہوتے ہیں۔ {cite:farghani-elements-astronomy p. 436}
+## تصدیق نوٹس
+- پڑھا گیا ماخذ: غولیس کی فرجانی کے عناصر کی لاطینی طباعت ⁦(امسٹرڈم 1669)⁩ مقامی ڈیجیٹل متن کے ساتھ؛ لاطینی حواشی یاقوت سے منقول ہیں۔
+- ریکارڈ کے کوآرڈینیٹس نام کی مطابقت کے لیے Wikidata سے لیے گئے ہیں اور ابھی تک میدان کی تصدیق نہیں ہوئے۔
