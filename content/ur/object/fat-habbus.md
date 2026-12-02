@@ -2,7 +2,15 @@
 id: object/fat-habbus
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-8)", model: "SWE-2", run: devin-object-8-mt, source: "content/ar/object/fat-habbus.md" }
 ---
-## خلاصہ
-دیسقوریدس کی مادۃ الطبیہ کا ایک صفحہ جو 621 ہجری / 1224ء کی تاریخ کا ہے: انگور نچوڑتے ہوئے مرد، عراق یا شمالی جزیرہ؛ بغداد کا نسخہ۔ میٹروپولیٹن میوزیم آف آرٹ میں محفوظ۔ {cite:met-open-access}
+## جائزہ
+نئی یارک کے میٹروپولیٹن میوزیم آف آرٹ میں ایک مصور مخطوطہ کا صفحہ، انوینٹری نمبر 56.20؛ اس کا عنوان «انگور نچوڑتے ہوئے مرد» ہے اور یہ دیسقوریدس کی «مادہ طبیہ» (Materia Medica) کا صفحہ ہے {cite:met-open-access}. اس کی درج شدہ تاریخ: 621ھ ⁦/1224ء⁩ مورخ {cite:met-open-access}.
+
+## تفصیل
+درج شدہ فنکار عبد اللہ بن الفضل ہے {cite:met-open-access}. درج شدہ مواد: کاغذ پر سیاہی، اوپیک واٹر کلر اور سونا {cite:met-open-access}.
+
+## حصول
+درج شدہ عطیہ خانے کی سطر: خرید، نامعلوم تحفہ، 1956 {cite:met-open-access}.

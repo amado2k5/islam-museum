@@ -2,8 +2,15 @@
 id: object/eid-sada
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 7)", model: "claude-sonnet-5-5", run: "spanish-w7-2026-11-18", source: "content/en/object/eid-sada.md" }
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-8)", model: "SWE-2", run: devin-object-8-mt, source: "content/en/object/eid-sada.md" }
 ---
 ## Visión general
-Una página del Shahnameh de Tahmasp: la fiesta de Sada; hacia 1525, Tabriz safávida. Conservada en el Metropolitan Museum of Art, Nueva York. {cite:met-open-access}
+Un folio de un manuscrito ilustrado en el Metropolitan Museum of Art, Nueva York, número de acceso 1970.301.2; su título es «The Feast of Sada», folio 22v del Shahnama (Libro de los reyes) de Shah Tahmasp {cite:met-open-access}. La fecha del objeto registrada es ca. 1525 {cite:met-open-access}.
+
+## Descripción
+El nombre de artista del registro es Abu'l Qasim Firdausi {cite:met-open-access}. El medio registrado es aguada opaca, tinta, plata y oro sobre papel {cite:met-open-access}.
+
+## Propiedad
+La línea de crédito registrada es el regalo de Arthur A. Houghton Jr., 1970 {cite:met-open-access}.
