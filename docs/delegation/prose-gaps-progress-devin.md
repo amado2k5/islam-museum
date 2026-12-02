@@ -467,3 +467,7 @@ Written by Devin only. Lane document: [`../agents/lanes/prose-gaps.md`](../agent
 - Drafted devin-building-6: 12 building entities; dossiers quote_check PASS on all 12 (74 facts); ar/en hand-drafted, five languages by subagents (machine translation, unreviewed); check:packet PASS (84 files); verifier running.
 - Drafted devin-building-5: 13 building entities from Gemini leads; dossiers quote_check PASS on all 13 (93 facts); ar/en hand-drafted; all 13 entities carry all 7 languages (9 via subagent MT, 4 thin-stub entities via Google gtx draft MT); 25 new source records split into companion packet devin-building-5-sources (25-entity packet cap). Verifier pending.
 - - 2026-12-02 packet devin-building-6: 12 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + machine translation).
+- - 2026-12-02 packet devin-place-4-sources: 23 source records for packet devin-place-4.
+- - 2026-12-02 packet devin-place-4: 10 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + machine translation).
+- - 2026-12-02 packet devin-building-5-sources: 25 source records for packet devin-building-5.
+- - 2026-12-02 packet devin-building-5: 13 entities, languages ar,en,ur,fr,es,tr,id (drafted ar/en + machine translation).

@@ -1,0 +1,40 @@
+id: source/masrtimes
+class: source
+kind: reference_data
+type: web
+label:
+  ar: مصر تايمز
+  en: Masr Times
+  ur: مصر ٹائمز
+  fr: Masr Times
+  es: Masr Times
+  tr: Masr Times
+  id: Masr Times
+summary:
+  ar: موقع إخباري مصري؛ نشر مقالة «قصة بناء مسجد السيد البدوي في طنطا وتاريخ المقام الشهير» تستعرض محطات البناء من قايتباي إلى علي بك الكبير.
+  en: Egyptian news site; published "The story of building the al-Sayyid al-Badawi Mosque in Tanta and the history of the famous shrine", tracing the building's phases from Qaytbay to Ali Bey al-Kabir.
+  ur: مصری خبروں کی ویب سائٹ؛ «مسجد سید البدوی کی تعمیر کی کہانی اور مشہور مزار کی تاریخ» شائع کی جس میں قیتبے سے علی بیگ کبیر تک عمارت کے مراحل بیان ہیں۔
+  fr: Site d'information égyptien ; a publié « L'histoire de la construction de la mosquée al-Sayyid al-Badawi à Tanta et l'histoire du célèbre sanctuaire », retraçant les phases de la construction de Qaytbay à Ali Bey al-Kabir.
+  es: Sitio de noticias egipcio; publicó «La historia de la construcción de la mezquita al-Sayyid al-Badawi en Tanta y la historia del famoso santuario», trazando las fases de la construcción de Qaytbay a Ali Bey al-Kabir.
+  tr: Mısırlı haber sitesi; Tanta'daki es-Seyyid el-Bedevî Camii'nin inşa öyküsünü ve meşhur türbenin tarihini Qaytbay'dan Ali Bey el-Kebir'e kadar anlatan makaleyi yayımladı.
+  id: Situs berita Mesir; menerbitkan "Kisah pembangunan Masjid al-Sayyid al-Badawi di Tanta dan sejarah makam termasyhur", menelusuri tahapan pembangunan dari Qaytbay hingga Ali Bey al-Kabir.
+title: Masr Times — Egypt
+author:
+- family: Masr Times
+  given: ''
+publisher: masrtimes.com, Egypt
+URL: https://www.masrtimes.com
+language: ar
+reliability_note: "Egyptian digital news outlet. The cited article recounts the mosque's phases: Qaytbay's 901 AH renewal with a dome over the shrine, Ali Bey al-Kabir's twelfth-century Hijri rebuilding with three domes and a copper maqsura, and the 1320 AH door inscription; it draws on the Awqaf Ministry's description."
+open_access: true
+provenance:
+  layer: own-research
+  source: prose-gaps building lane web search; page fetched and text saved on 2026-12-02
+  generated_by: Devin subagent (prose-gaps building)
+  model: SWE-2
+  run: devin-building-5
+sources:
+- source/masrtimes
+status:
+  review: draft
+  generated_by: Devin subagent (prose-gaps building)
