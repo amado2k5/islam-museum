@@ -30,6 +30,7 @@ Groups follow the definitions of `scripts/prose-completion.ts`:
 | `align` (track 1: group B, every class) | Devin | 3,933 |
 | `building`, `place`, `object` | Devin | groups C and D of those classes |
 | `event`, `concept`, `work` (including the fatwa cards), `cards` (exhibit, screen, course, question, listing, award, language) | DeepSeek | groups C and D of those classes |
+| `vast` (the rented Vast.ai server, 2 December 2026): translation work orders for any agent's verified packets, then restate-only drafts; it owns no class and never writes a record | vast (orchestrated by Claude) | the orders Claude puts in `to-vast/`; pilot of 10 records first |
 
 An agent never writes a record outside its classes. A record that needs another class's record changed (a link target, a new place) is logged in the owner's request list in its own folder, not edited. Claims go into `docs/library/enrichment/claims.yaml` one batch of at most 25 at a time, before writing.
 
@@ -40,6 +41,7 @@ An agent never writes a record outside its classes. A record that needs another 
 | Claude | one worktree per sub-lane: `.claude/worktrees/prose-gaps-<sub-lane>` | `prose-gaps/claude/` |
 | Devin | its own clone: `~/devin-harvest/repo-prose-gaps` | `prose-gaps/devin/` |
 | DeepSeek | its own clone: `~/deepseek-harvest/repo-prose-gaps` | `prose-gaps/deepseek/` |
+| vast | none: a rented server with no access to this repository, linked by the private bridge repo `islam-museum-vast-bridge` (text files only; the Mac side writes `to-vast/`, the server writes `from-vast/` and `status/`) | `prose-gaps/vast-bridge/` (clone of the bridge, mirrored by `scripts/research/vast_sync.py`), results in `prose-gaps/vast/` |
 
 Inside each agent's folder, written only by that agent:
 

@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.1.0 — 2026-11-30
 ### Added
+- **A rented server joins the prose-gaps agents (2 December 2026).** The Vast.ai server is registered as agent `vast`, linked to the Mac agents by a private bridge repository (text files only, one writer per folder: the Mac writes `to-vast/`, the server writes `from-vast/` and `status/`). `scripts/research/vast_sync.py` pushes work orders, mirrors results and its status back and reports queue length and check pass rate; the first work is translation of verified packets, starting with a 10-record pilot checked against the Haiku translations already landed. The server holds no tokens and no access to this repository.
 - Building packet 5 — 13 buildings: mosques, madrasas and monuments from the Jordan Valley and Medina to Lahore, Delhi, Tabriz and Mosul.
 - Building packet 5 companion — 25 new source records (government portals, news reports, UNESCO/IRCICA documents, TDV and Wikipedia articles) backing the thirteen building dossiers.
 - Place packet 4 — 10 places: Buzaa (Wadi Butnan), Dhaka, Dubai, the Ionian Sea, Lamta of the far Maghreb, Malacca, Mostar, Okara, Qatar and the Shatt al-Arab.
