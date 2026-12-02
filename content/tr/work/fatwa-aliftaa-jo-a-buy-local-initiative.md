@@ -2,22 +2,19 @@
 id: work/fatwa-aliftaa-jo-a-buy-local-initiative
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/fatwa-aliftaa-jo-a-buy-local-initiative.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-01, source: content/ar/work/fatwa-aliftaa-jo-a-buy-local-initiative.md}
 ---
-
 ## Özet
-
-Yerel ürünlerin satın alınmasını teşvik eden bir girişim başlatılacağı ve bunun Müslümanlar arasında ayrımcılık yapıp yabancı ürünleri engelleyip engellemeyeceği sorulduğunda, [[group/general-iftaa-department-jordan|Ürdün Genel Fetva Dairesi]], bunun iyi işbirliği nedeniyle kabul edilebilir olduğunu, bunun ne bölünmeye davet ne de diğer ürünlere yasak olduğunu söyledi. {cite:aliftaa-jo fatwa 4004}
+Ürdün Genel Fetva Dairesi, yerli ürünün satın alınmasını teşvik eden bir girişimi başlatmanın hükmünü ve bunun Müslümanlar arasında ayrımcılık olup olmadığını ve ulusal olmayan ürünleri engelleyip engellemediğini sorduğunda, ekonomi gücünün bağımsızlık ve bağımlılıktan kaçınma ile toplumsal barış için bir gereklilik olduğunu ve Peygamber'in Medine'ye geldiğinde yaptığı ilk işlerden birinin Müslümanların alışveriş yapabileceği bir pazar kurmak olduğunu söyledi ve bu tür girişimlerin helal olduğunu çünkü iyiliğe katkıda bulunduğunu sonucuna vardı. {cite:aliftaa-jo fatwa 4004}
 
 ## Soru
-
-Soru soran kişi, yerel ürünlerin satın alınmasını teşvik eden bir girişimin başlatılmasına ilişkin kararı ve bu girişimin Müslümanlar arasında bölünme yaratıp yaratmadığını ve yabancı uyruklu ürünleri engelleyip engellemediğini sordu. {cite:aliftaa-jo fatwa 4004}
+Yerel ürünü satın almayı teşvik eden bir girişimi başlatmanın hükmü nedir ve bu girişim Müslümanlar arasında ayrımcılık yapmak ve ulusal olmayan ürünleri engellemek anlamına gelir mi? {cite:aliftaa-jo fatwa 4004}
 
 ## Cevap
+Daire, ekonomi gücünün gerçek bağımsızlığa ve bağımlılıktan kurtulmaya ulaşmanın temel dayanağı olduğunu ve toplumsal barış ve güvenliği sağlamak için temel bir gereklilik olduğunu söyledi. {cite:aliftaa-jo fatwa 4004} Ayrıca Peygamber'in Medine'ye geldiğinde yaptığı ilk işlerden birinin, Müslümanların Yahudilerin pazarına alternatif olarak alışveriş yapabileceği bir pazar kurmak olduğunu belirtti; bu, onların ticaretteki hakimiyetinden ve tekelinden kurtulmak amacıyla yapıldı. Daha sonra tarımı teşvik etti ve el emeğiyle kazandıklarından yemeye yönelik tavsiyede bulundu; birlikte çalışmanın iyilik için birlikte çalışmak anlamına geldiğine işaret etti ve dayanışma ayeti [[passage/quran-5-2|Mâide 2]]'den örnek verdi. {cite:aliftaa-jo fatwa 4004}
 
-Bakanlık, ekonomik gücün bağımsızlık ve bağımlılık olmamanın bir dayanağı olduğunu, sosyal barış ve güvenliğin sağlanması talebi olduğunu belirtti. Peygamber'in Medine'ye varışından sonra attığı ilk adımlardan birinin, başkalarının egemen olduğu bir pazara güvenmek yerine Müslümanlar için bir pazar kurmak olduğunu, ardından onu tarım yapmaya ve el emeğinden beslenmeye teşvik ettiğini, bu işbirliğini iyi iş birliği olarak değerlendirdiğini belirtti. {cite:aliftaa-jo fatwa 4004} Ulusal ürünlerin ve ülkenin ekonomisini besleyen yerel sanayilerin desteklenmesi gerektiği, çünkü bunun ulusal ekonominin ilerlemesi ve tüccar ile zanaatkârların ürünlerini geliştirmeleri için daha önemli olduğu belirtildi. {cite:aliftaa-jo fatwa 4004} Bu girişimlerin bölünme çağrısı ya da satılıp pazarlanan yabancı ürünlerin kesintisi olmadığı, yerel ürünlerin tanıtılmasının başkalarını suçlamak anlamına gelmediği, rekabetin temel olarak kaldığı açıklığa kavuşturuldu. {cite:aliftaa-jo fatwa 4004} Yerel üretimi teşvik eden girişimlerin başlatılmasının kabul edilebilir olduğu sonucuna varıldı. {cite:aliftaa-jo fatwa 4004}
+Ve ulusal ürünlerin ve ülke ekonomisine katkıda bulunan yerel endüstrilerin desteklenmesi gerektiğini ekledi, çünkü bu ulusal ekonomiyi geliştirmeye ve tüccarları ile üreticileri ürünlerini iyileştirmeye teşvik etmeye daha uygun. {cite:aliftaa-jo fatwa 4004} Yerel ürünü teşvik eden girişimlerin başlatılmasının hiçbir şekilde fitne çağrısı olmadığını ve ulusal olmayan ürünleri engellemek anlamına gelmediğini belirtti; ulusal olmayan ürünler satılır ve pazarlanır, engellenmez ve yerel ürünü tanıtmak diğer ürünleri kötülemek anlamına gelmez; rekabet temeldir. {cite:aliftaa-jo fatwa 4004} Yerel ürünü teşvik eden girişimleri başlatmanın iyi işler yapmak için iş birliği içerdiğini ve hiçbir şekilde fitne çağrısı ya da ulusal olmayan ürünleri engelleme anlamına gelmediğini sonucuna vardı. {cite:aliftaa-jo fatwa 4004}
 
-## Bu albüm hakkında
-
-Ürdün Genel Fetva Dairesi, bu fetvayı 15 Eylül 2025 tarihli 4004 numaralı web sitesinde aliftaa.jo yayımlamıştır. {cite:aliftaa-jo fatwa 4004} Müze, bu metni yayıncısına atfedilen tarihî bir belge olarak kaydetmekte ve herhangi bir fetva verilmemektedir.
+## Bu fetva hakkında
+Ürdün Genel Fetva Dairesi bu fetvayı 15 Eylül 2025 tarihinde aliftaa.jo sitesinde 4004 numara ile yayımladı ve Fetva Komitesi buna yanıt verdi. {cite:aliftaa-jo fatwa 4004} Müze bu metni, yayımlayan kuruma atfedilen bir belge olarak sunar ve kendisi herhangi bir hüküm vermez.

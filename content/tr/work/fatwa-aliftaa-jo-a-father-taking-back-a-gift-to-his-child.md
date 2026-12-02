@@ -2,22 +2,21 @@
 id: work/fatwa-aliftaa-jo-a-father-taking-back-a-gift-to-his-child
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/fatwa-aliftaa-jo-a-father-taking-back-a-gift-to-his-child.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Bing Translator)', model: microsoft-translator, run: bing-web-tr-2026-12-01, source: content/ar/work/fatwa-aliftaa-jo-a-father-taking-back-a-gift-to-his-child.md}
 ---
-
 ## Özet
-
-Babanın oğluna verdiği hediyeyi geri çekmesi sorusuna ise, [[group/general-iftaa-department-jordan|Ürdün Genel Fetva Dairesi, babanın bağdaşına]] verdiği hediyeyi geri çekmesinin, ancak yasanın kabul ettiği haksız bir tercihle sonuçlanmadıkça izin verilmediğini, Şafi'lerin belirli koşullarla izin vermesine rağmen bunu kabul ettiğini yanıtladı. {cite:aliftaa-jo fatwa 3867}
+Ürdün Genel Fetva Dairesi'ne, bir ebeveynin çocuğuna yaptığı hediyeden geri dönmesinin hükmü sorulduğunda, hediye teslim edildikten sonra geri dönülemeyeceğini belirtti. Şafii fıkıhçileri, bir ebeveynin çocuğuna yaptığı hediyeden geri dönmesine izin verirken; Hanefiler, yakın akraba olduğu durumda geri dönmeyi yasaklamıştır. Ürdün medeni hukuku da, haksız bir tercihe yol açmadığı sürece, yakın akraba bulunan kimseye yapılan hediyelerde geri dönmeyi yasaklamıştır. {cite:aliftaa-jo fatwa 3867}
 
 ## Soru
-
-Soru soran kişi, bir babanın oğluna verdiği hediyeyi geri çekme kararını sordu. {cite:aliftaa-jo fatwa 3867}
+Bir ebeveynin çocuğuna yaptığı bağışı geri almasının hükmü nedir? {cite:aliftaa-jo fatwa 3867}
 
 ## Cevap
+Daire, bağışın teslim edilmekle bağlandığını ve teslim edildikten sonra geri alınamayacağını söyledi ve Buhari’nin rivayet ettiği «Bağışta geri dönen, kusmuğunu tekrar yiyen köpek gibidir» hadisini delil gösterdi. {cite:aliftaa-jo fatwa 3867} [[person/al-nawawi|Imam al-Nawawi]]'nin Sahih Müslim şerhinde aktardığına göre, Şafii alimleri, bu prensibin istisnası olarak babanın çocuğuna yaptığı bağışı geri alabileceğini, çocuk alt seviyedeyse dahi, ancak kardeşler, amcalar ve diğer akrabalar için geri dönüş olmadığını belirtmişlerdir. {cite:aliftaa-jo fatwa 3867} Fıkıhçılar, babanın bağışı geri alabilmesi için bağışlanan malın bağışlanan kişinin tasarrufu altında kalmasını şart koşmuştur; eğer bağışlanan mal satılır veya vakfedilirse, geri almak mümkün olmaz. {cite:aliftaa-jo fatwa 3867}
 
-Panel, hediyenin zorunlu olduğunu ve sonrasında geri alınamayacağını belirterek, geri dönen kişinin kusmukla dönen köpeğe benzetildiğini belirtti. {cite:aliftaa-jo fatwa 3867} Şafiilerin babanın çocuğuna verdiği hediyede geri dönüşünü hariç tuttuğunu, [[person/al-nawawi|Al-Nawawi]]'nin Sahih Muslim ve Minhaj al-Talibin yorumunda ise hediye edilen kişinin çocuğun gözetiminde kalması şartını aktardığını belirtti. {cite:aliftaa-jo fatwa 3867} Hanefi görüşü, akraba ve karışık durumda olan kişiye, babanın çocuğuna hediye ettiği hediyenin geri alınmasını yasaklamaktır. Bu, Al-Mabsut'taki [[person/shams-al-aimma-al-sarakhsi|Al-Sarakhsi]]'den ve Durar Al-Hukkam tarafından açıklanan Yargı Kuralları Günlüğü'nün 866. maddesinden ve Ürdün Medeni Kanunu'nun bunu 579. maddede kabul ettiğinden haber edilmiştir. {cite:aliftaa-jo fatwa 3867} Babanın mahram olmayan bir akrabaya verdiği hediyeyi geri çekmesinin, ancak bunun arasında haksız bir tercih oluşmasına yol açmadığı sonucuna varıldı; bu durum kanunun belirlediği, Şafi'lerin ise ilkeler ve dallar arasında koşullar altında başvuruya izin verdiği sonucuna varıldı. {cite:aliftaa-jo fatwa 3867}
+Hanefilere göre, geri dönüşün engellendiği durumlar şunlardır: Hediye veren ile hediye edilen arasında mahrem bir hısımlık bulunması ve ebeveynin çocuğuna yaptığı hediyede geri dönüş yapılmasının mümkün olmaması. [[person/shams-al-aimma-al-sarakhsi|Shams al-A'imma al-Sarakhsi]]'den aktarıldığına göre, ebeveyn çocuğuna yaptığı bir hediyeyi geri alamaz, çünkü geri almak hısımlığın kopmasına ve aile arasında anlaşmazlık tohumlarının ekilmesine neden olur. {cite:aliftaa-jo fatwa 3867} Ayrıca, Adli Hükümler Kanunu’nun 866. maddesi, bir kişinin bir şeyi kendi atalarına ve soyundan olanlara ya da kardeşi veya kardeşi ve onların çocuklarına hediye etmesi durumunda, hediyeden sonra geri dönüşün mümkün olmadığını hükme bağlamaktadır ve Derar el-Hakâm’da yapılan açıklamada, soy bağı olmasının doğru bir hediyede geri dönüşü engellediği, hatta din ve yer farklılığı olsa dahi geçerli olduğu belirtilmiştir. {cite:aliftaa-jo fatwa 3867} Ayrıca, Ürdün Medeni Kanunu’nun 579. maddesi, eşlerden birinin diğerine veya haram bir hısıma yaptığı hediyelerde geri dönüşü, akıl ve gerekçesiz bir tercih yapılmadığı sürece engellemiştir. {cite:aliftaa-jo fatwa 3867}
 
-## Bu albüm hakkında
+Daire, bazı Hanefi kitaplarında babanın küçük çocuğuna yaptığı bağış üzerinde geri alma hakkı bulunduğuna dair olanla, bağışın kendisinde geri alma izni verilmesine dair olanı ayırdı; birincisini, babanın ihtiyaç halinde, çocuğuna ait olan ve nafaka olarak kullanılabilecek maldan kendi nafakasını karşılamak için alabileceği biçiminde yorumladı, bu mal çocuk için verilmiş olsa bile. {cite:aliftaa-jo fatwa 3867} Ve, baba, eğer verilen bağış, yakın akrabaya yapıldıysa ve bunun sonucunda bu kişiler arasında haklı bir gerekçe olmaksızın tercih yapılmamışsa, bağışı geri alamaz sonucuna vardı; bu, kanunun seçtiği görüştür. Halbuki Şafii fakihleri, şartlar altında ebeveynler ve çocuklar arasında bağışı geri almayı caiz görmüşlerdir. {cite:aliftaa-jo fatwa 3867}
 
-Ürdün Genel Fetva Dairesi, bu fetvayı 21 Nisan 2024 tarihli web sitesinde 3867 numaralı aliftaa.jo yayımlamıştır. {cite:aliftaa-jo fatwa 3867} Müze, bu metni yayıncısına atfedilen tarihî bir belge olarak kaydetmekte ve fetva vermemektedir.
+## Bu fetva hakkında
+Ürdün Genel Fetva Dairesi bu fetvayı 21 Nisan 2024 tarihinde numara 3867 ile aliftaa.jo sitesinde yayımladı ve Fetva Komitesi buna yanıt verdi. {cite:aliftaa-jo fatwa 3867} Müze bu metni, yayımlayan kuruma atfedilen bir belge olarak sunar ve kendisi herhangi bir hüküm vermez.
