@@ -2,9 +2,15 @@
 id: object/fanus-9
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/object/fanus-9.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-8)", model: "SWE-2", run: devin-object-8-mt, source: "content/ar/object/fanus-9.md" }
 ---
+## Genel bakış
+New York Metropolitan Museum of Art'ta bir fener, envanter numarası 39.40.87; başlığı « kandil feneri» (Lantern for a Lamp), türü «Lantern» ve sınıfı «Ceramics» {cite:met-open-access}. Parçanın kayıtlı tarihi: 9.-10. yüzyıl {cite:met-open-access}.
 
-## Özet
-İran'da feneri çevreleyen sırsız oyma bir çömlek feneri; 9. ila 10. yüzyıllar, Mısır. Metropolitan Sanat Müzesi'nde korunmaktadır. {cite:met-open-access}
+## Tanım
+Kayıtlı malzeme: kazınmış süslemeli, sırsız toprak çanak çömlek {cite:met-open-access}. Kayıtlı ölçüleri: toplam yükseklik 9 5/8 inç (24,5 cm), çap 5 7/8 inç (15 cm) ve taban çapı 4 1/2 inç (11,5 cm) {cite:met-open-access}.
+
+## Elde etme
+Kayıtlı bağış satırı: Rogers box, 1939 {cite:met-open-access}.
