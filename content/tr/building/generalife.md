@@ -2,16 +2,17 @@
 id: building/generalife
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-2 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/building/generalife.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-10-i18n)', model: 'SWE-2', run: 'devin-building-10-mt', source: 'content/ar/building/generalife.md'}
 ---
 
-## Sonuç
-Bani Nasr hükümdarının kırsal zevk sarayı olan Gentalifa Sarayı, topraklarıyla birlikte Bani Nasr'ın kalan tek bahçelerini korumaktadır {cite:encyclopaedia-of-islam-2 cilt 7 s. 1084}.
+## Özet
+[[place/granada|Granada]]'daki Generalife, Benî Nezr dönemine ait bir yazlık saray ve kraliyet bahçesidir; Wikidata onu Nasrid mimarisinde Granada'da hem bir saray hem de tarihi bir bahçe ⁦(Historic Garden)⁩ olarak kaydeder ve UNESCO Dünya Mirası alanı «Elhamra, Generalife ve Albayzín, Granada»nın parçasıdır {cite:wikidata Q525811}.
 
-## Bani Nasr Bahçeleri
-Gentlelife bahçeleri arasında Asikia adı verilen güneşli kapalı bir avlu ve gölgeli bir su merdiveni bahçesi bulunmaktadır. {cite:encyclopaedia-of-islam-2 cilt 7 s. 1084}.
+## Saray ve bahçe
+Wikidata, Generalife'yi İspanya'nın Granada şehrinde, Nasrid mimarisinde tarihî bir saray ve bahçe olarak kaydeder ve UNESCO Dünya Mirası alanı «Elhamra, Generalife ve Albayzín, Granada»nın parçası olarak sayar {cite:wikidata Q525811}. Siteyi Granada şehrine yerleştirir, İspanyol kültürel miras tasarımları ⁦(bien de interés cultural)⁩ arasında listeler ve «Escalera del Agua»yı ⁦(Su Merdiveni)⁩ onun parçası olarak kaydeder {cite:wikidata Q525811}. Müze kaydının özeti, Generalife'yi Elhamra'nın üzerindeki kraliyet yazlık sarayı olarak tanımlar; kayıtlı kaynakta tarihine dair bağımsız bir kaynak bulunamadığından metin kayıt ve Wikidata düzeyinde kalır.
 
 ## Araştırmacılar İçin Notlar
-- Kaynak okundu: İslami Ansiklopedi, İkinci Baskı, "NAŠRIDS," cilt 7, s. 1084, Arkeoloji Bölümü (B. Gardens).
-- Güvenilir ve güvenilir kaynak İbn Haldun'un Tarihi'dir; buradaki belgelenmiş kapsam Banu Nasr sözlüğündeki maddeden alınmıştır.
+- Kayıttaki kitap kaynağı İbn Haldun'un «Kitapü'l-İber»idir ⁦(Baytü'l-Efkâr 1957 baskısı, 2208 s.)⁩. İbn Haldun 764-765 H'de Granada'ya gitti ve sultanı hakkında yazdı, ancak OCR tam metin aramasında Generalife, «Cennetü'l-Ârif» ya da Benî Nezr saray bahçelerinden söz edilmez; İber'deki Benî Nezr anlatımı siyasi-askeridir ve on beşinci yüzyıldan önce biter, dolayısıyla ondan hiçbir olgu alınamadı.
+- Wikidata Q525811, Generalife için kuruluş tarihi kaydetmez; herhangi bir mimari ya da tarihî ayrıntı ⁦(genişleme evreleri gibi)⁩ eklenmeden önce başka bir kaynak gerektirir.

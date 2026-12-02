@@ -2,18 +2,17 @@
 id: building/shah-chiragh-shiraz
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-2 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/building/shah-chiragh-shiraz.md}
+translators: ['Devin subagent (prose-gaps building-10-i18n), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-10-i18n)', model: 'Devin', run: 'devin-building-10-mt', source: 'content/ar/building/shah-chiragh-shiraz.md'}
 ---
 
-## Sonuç
-Şiraz'daki Ahmed ibn Musa'nın türbesi, yerel olarak Şah Cheragh olarak bilinir, Medine halkı tarafından büyük saygı görmüş ve İbn Battuta tarafından da anılmıştır {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}.
+## Özet
+Şah Çerağ kompleksi [[place/shiraz|Şiraz]], Şii mezhebinde imamların en önde gelen mezarlarından biridir; müze dosyasında kayıtlı olduğu üzere kompleks, Musa el-Kazım'ın oğulları Ahmed ve Muhammed'in mezarını barındırır ve bu, Şiraz'ın ana mezarıdır {cite:wikidata Q1957722}.
 
-## Büyütme ve bağışlar
-İbn Battuta özellikle Şiraz halkının büyük saygı duyduğu Ahmed ibn Musa'nın mezarından bahseder {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}. 1.400'den fazla şerif, genç ve yaşlı, maaş alır ve her gece yargıçlar, alimler ve soylular burada toplanırdı {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}.
-
-## Sonraki yeniden yapılanma
-Ahmad bin Musa'nın türbesi yerel olarak Şah Cheragh olarak biliniyordu ve 1506 yılında yeniden inşa edildi, ancak o dönemde okul ve ev artık mevcut değildi {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}.
+## Mezar ve Şehir
+Wikidata, Şah Çerağ'ı İran'ın Şiraz eyaletinde bir makam, imamzade ve mimari kompleks olarak kaydeder; onu Şiraz şehrine yerleştirir ve İran ulusal kültür varlıkları arasında listeler {cite:wikidata Q1957722}. Müze dosyasının özeti, kompleksi Musa el-Kazım'ın oğulları Ahmed ve Muhammed'in mezarı olarak tanımlar ve onu Şiraz için "ana mezar" olarak nitelendirir — bu tanım müze kayıtlarında yer almaktadır ancak kayıtlı kaynaklarda bağımsız bir kaynak tarafından doğrulanmamıştır.
 
 ## Araştırmacılar İçin Notlar
-- Yayınlanmış kaynak: İslami Ansiklopedi, İkinci Baskı, "SHĪRĀZ" girişi, cilt 9, s. 488.
+- Müze dosyasında kayıtlı kaynak, Ahmed Amin'in "Zuhâ-yi İslam" adlı eseridir (Hindavi baskısı 2012). Kitap tarihsel ve felsefi bir incelemedir; metnin taranmış hali Şiraz, Şah Çerağ veya onun kutsallarına dair bir giriş içermemektedir, bu nedenle buradan hiçbir olay alınmamıştır.
+- Wikidata Q1957722, kompleksin inşa tarihini vermemektedir; mimari aşamalarla ilgili herhangi bir detay (örneğin Safavi genişleme kanadı) eklenmeden önce başka bir kaynağa ihtiyaç duyar.

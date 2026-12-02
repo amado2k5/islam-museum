@@ -2,18 +2,17 @@
 id: building/shah-chiragh-shiraz
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-2 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/building/shah-chiragh-shiraz.md}
+translators: ['Devin subagent (prose-gaps building-10-i18n), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-10-i18n)', model: 'Devin', run: 'devin-building-10-mt', source: 'content/en/building/shah-chiragh-shiraz.md'}
 ---
 
 ## Resumen
-La mezquita tumba de Ahmad ibn Musa en Shiraz, conocida localmente como Shah Chiragh, fue muy venerada por la gente de la ciudad y es mencionada por Ibn Battuta {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}.
+El complejo de Shah Chirāgh en [[place/shiraz|Shiraz]] es uno de los principales santuarios de imanes chiíes; como lo expresa el registro del museo, el complejo alberga las tumbas de Aḥmad y Muḥammad, hijos de Mūsā al-Kāẓim, y es el santuario principal de Shiraz {cite:wikidata Q1957722}.
 
-## Veneración y dotaciones
-Ibn Battuta menciona especialmente la tumba de Ahmad ibn Musa, que fue muy venerada por los shirazíes {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}. Más de 1.400 sharifs, niños y adultos, recibían estipendios, y cada noche los kadis, los médicos de la ley y los sharifs se reunían allí {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}.
-
-## Reconstrucción posterior
-La mezquita tumba de Ahmad ibn Musa era conocida localmente como Shah Chiragh; fue reconstruida en 1506 y de nuevo más tarde, pero para entonces la madrasa y el hospicio ya no existían {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}.
+## El santuario y la ciudad
+Wikidata registra Shah Cheragh como un imamzadeh, un mausoleo y un conjunto arquitectónico en la provincia de Shiraz, Irán, situado en la ciudad de Shiraz, y lo incluye entre los sitios del Patrimonio Nacional iraní {cite:wikidata Q1957722}. El resumen del registro del museo describe el complejo como el santuario de Aḥmad y Muḥammad, hijos de Mūsā al-Kāẓim, y el santuario principal de Shiraz — una identificación recogida en el registro del museo que no está atestiguada de forma independiente por las fuentes consultadas.
 
 ## Notas curatoriales
-- Fuente: Enciclopedia del Islam, 2ª edición, artículo "SHĪRĀZ", vol. 9 p. 488.
+- La fuente bibliográfica del registro es Aḥmad Amīn, *Ḍuḥā al-Islām* (Hindawi 2012). Es un estudio de la historia intelectual y religiosa; una búsqueda en texto completo de su OCR no encuentra ninguna entrada sobre Shiraz, Shah Cheragh ni los santos del santuario, por lo que no se tomó ningún dato de ella.
+- Wikidata Q1957722 no registra fecha de construcción para el complejo; cualquier detalle sobre sus fases arquitectónicas (como las ampliaciones safávidas) necesitará otra fuente antes de ser añadido.

@@ -2,18 +2,17 @@
 id: building/shah-chiragh-shiraz
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-2 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/building/shah-chiragh-shiraz.md}
+translators: ['Devin subagent (prose-gaps building-10-i18n), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-10-i18n)', model: 'Devin', run: 'devin-building-10-mt', source: 'content/en/building/shah-chiragh-shiraz.md'}
 ---
 
 ## Résumé
-La mosquée-tombeau d'Ahmad ibn Musa à Shiraz, connue localement sous le nom de Shah Chiragh, était très vénérée par les habitants de la ville et est mentionnée par Ibn Battuta {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}.
+Le complexe de Shah Chirāgh à [[place/shiraz|Chiraz]] est l'un des principaux sanctuaires d'imams chiites ; comme le dit la fiche du musée, le complexe abrite les tombes d'Aḥmad et de Muḥammad, fils de Mūsā al-Kāẓim, et est le sanctuaire principal de Chiraz {cite:wikidata Q1957722}.
 
-## Vénération et dotations
-Ibn Battuta mentionne en particulier la tombe d'Ahmad ibn Musa, qui était très vénérée par les Shirazis {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}. Plus de 1 400 sharifs, enfants et adultes, recevaient des allocations, et chaque nuit les kadis, les médecins de la loi et les sharifs s'y rassemblaient {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}.
+## Le sanctuaire et la ville
+Wikidata enregistre Shah Cheragh comme un imamzadeh, un mausolée et un ensemble architectural dans la préfecture de Shiraz, en Iran, situé dans la ville de Chiraz, et le répertorie parmi les sites du patrimoine national iranien {cite:wikidata Q1957722}. Le résumé de la fiche du musée décrit le complexe comme le sanctuaire d'Aḥmad et de Muḥammad, fils de Mūsā al-Kāẓim, et le sanctuaire principal de Chiraz — une identification portée par la fiche du musée qui n'est pas attestée de façon indépendante par les sources consultées.
 
-## Reconstruction ultérieure
-La mosquée-tombeau d'Ahmad ibn Musa était connue localement sous le nom de Shah Chiragh ; elle fut reconstruite en 1506 puis de nouveau plus tard, mais à cette époque, la madrasa et l'hospice n'existaient plus {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}.
-
-## Notes de conservation
-- Source : Encyclopaedia of Islam, 2e édition, article « SHĪRĀZ », vol. 9, p. 488.
+## Notes curatoriales
+- La source livre de la fiche est Aḥmad Amīn, *Ḍuḥā al-Islām* (Hindawi 2012). Il s'agit d'une synthèse de l'histoire intellectuelle et religieuse ; une recherche en texte intégral de son OCR ne trouve aucune entrée sur Chiraz, Shah Cheragh ni les saints du sanctuaire, de sorte qu'aucun fait n'en a été tiré.
+- Wikidata Q1957722 n'enregistre aucune date de construction pour le complexe ; tout détail sur ses phases architecturales (comme les agrandissements safavides) nécessitera une autre source avant d'être ajouté.

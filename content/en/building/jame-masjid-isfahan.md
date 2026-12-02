@@ -2,25 +2,24 @@
 id: building/jame-masjid-isfahan
 lang: en
 source_lang: ar
-translators: []
-provenance: { generated_by: "Devin subagent (prose-gaps building)", model: "Devin", run: devin-building-1, source: "Archnet site 1621 via Wayback Machine snapshot" }
+translators: ["Devin subagent (prose-gaps building-10), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-10)", model: "Devin", run: devin-building-10, source: "Archnet site 1621; TEI-Épigraphie Islamicum fiches 905, 906, 1075, 1099; Wikidata Q1256501" }
 ---
 
 ## Summary
-The Friday Mosque of [[place/isfahan|Isfahan]], 340 km south of [[place/tehran|Tehran]], is described as a prominent architectural expression of Seljuk rule in Persia (1038-1118); its plan evolved over the centuries until architectural historians counted it a masterpiece of brick architecture {cite:archnet site/1621}.
+The Friday Mosque (Masjid-i Jāmiʿ) of [[place/isfahan|Isfahan]] is a prominent architectural expression of Seljuk rule in Persia (1038-1118); in 1051 Isfahan became the Seljuk capital under Tughril Beg, and the Friday mosque was among the first rich architectural projects of their empire {cite:archnet site 1621}. Wikidata records it as the Jāmiʿ Mosque of Isfahan, a UNESCO World Heritage site with architectural-style claims spanning Abbasid, Seljuk, Ilkhanid, Timurid and Safavid periods, and patrons Nizam al-Mulk and Taj al-Mulk {cite:wikidata Q1256501}.
 
-## Founding and context
-Isfahan became the Seljuk capital in 1051 when it was conquered by Tughril Beg; the Seljuks, defenders of Sunnism who aimed at restoring the Abbasid Caliphate, made the Friday mosque the first of their major architectural projects {cite:archnet site/1621}. They planned their city center and square beside the existing mosque, a center later superseded by Shah Abbas's maydan built in 1602 {cite:archnet site/1621}. Historical accounts differ on the mosque's Seljuk-era condition: the geographer Yaqut al-Hamawi says its people were forced to demolish it "for the lack of wood" in 1051, while Nasir-i-Khusrau recounts that it was "great and magnificent" around 1052 {cite:archnet site/1621}. What is certain is that a tenth-century hypostyle Friday mosque already stood on the site before the conquest {cite:archnet site/1621}.
+## From hypostyle to four-iwān plan
+Archnet records that prior to the Seljuk conquest a Friday mosque of hypostyle plan dating to the tenth century already existed on the site; the plan evolved from a hypostyle court (65 × 55 m) to a four-iwān plan established in the twelfth century with the addition of the four iwans, the southern and northern domed chambers and two minarets {cite:archnet site 1621}.
 
-## Plan and courtyard
-The plan evolved from a hypostyle arrangement with a rectangular inner court (65 by 55 meters) surrounded by prayer halls of round columns carrying a wooden roof, to a four-iwan plan established in the twelfth century with the addition of the four iwans and the two domed chambers and their minarets {cite:archnet site/1621}. A double-story arcade around the court, added around 1447, supplanted the original one-story arcade and unified its elements {cite:archnet site/1621}. The mosque is woven into the city's fabric through many gates and entrances; it is impossible to circumnavigate it because of the blurred boundaries and the absence of defining outer walls {cite:archnet site/1621}. The recently restored courtyard is a two-story screen-like arcade decorated with glazed brick in floral and geometric patterns in dark and light blue, white and yellow {cite:archnet site/1621}.
-
-## The two domes and the iwans
-In 1086-1087, [[person/nizam-al-mulk|Nizam al-Mulk]], vizier of Abu al-Fath Malik Shah, ordered a domed chamber (maqsura) on the southwest, about 15 meters per side and 30 meters high, with a ribbed dome on a muqarnas zone carried by eight massive piers of the old mosque; inscriptions on its drum name Abu Malik Shah and Nizam al-Mulk {cite:archnet site/1621}. Taj al-Mulk built a smaller northeastern dome in 1088-1089 for Terkan Khatun, Malik Shah's wife; many historians see in it mathematical perfection through the Golden Section and an evocation of later French High Gothic architecture {cite:archnet site/1621}. The four iwans are unequal: the most prominent is the southwestern iwan before the mihrab chamber, flanked by two towers and called "the high space of the master" (suffa-i sahib); the northwestern "suffa of the ustaz" was fully restored between the 1940s and 1950s, while the southeastern "suffa of the student" (shagird) displays Safavid tile motifs {cite:archnet site/1621}. The prayer areas between the iwans are hypostyle halls with small domes mostly of the twelfth century, including closed brick vaults — a structural innovation with rib vaults like those of the Great Mosque of Cordoba {cite:archnet site/1621}.
+## The Seljuk domes
+In 1086-1087 Nizam al-Mulk, vizier of Sultan Malikshāh Abū al-Fatḥ, ordered a domed chamber (15 m per side, ~30 m high) built on the southwest as part of the reconstruction; its ribbed dome rests on a muqarnas transitional zone carried by eight massive piers belonging to the old mosque, and it became a prototype for later mosques at Ardestān, Qazvīn and Zavāra {cite:archnet site 1621}. Commissioned by Taj al-Mulk, the northeast dome was built in 1088-1089 for Terkan Khātūn, Malikshāh's wife; it is smaller than the southwestern dome and rests on a square base of massive piers with an octagonal transitional zone {cite:archnet site 1621}.
 
 ## Later additions
-Three additions outside the original rectangular perimeter are incorporated into the mosque: the Muzaffarid madrasa to the southeast (22 by 26 meters), a Timurid prayer hall to the southwest (32 by 32 meters), and a large Safavid hall to the west (32 by 48 meters) with wide pointed barrel vaults {cite:archnet site/1621}.
+The Muẓaffarid madrasa added on the southeast side in the fourteenth century is locally known as the iwan of ʿUmar (Ṣuffa-yi ʿUmar), remarkable for its mosaic faience decoration; a ceramic inscription inside the iwan records works dated 768 AH / 1366-1367 CE by Murtadā b. al-Ḥasan al-ʿAbbāsī al-Zaynabī "in the days of the sultanate of Sultan Maḥmūd" {cite:archnet site 1621} {cite:tei-epigraphie 905} {cite:tei-epigraphie 906}. Wikidata names the Muẓaffarid Sultan Maḥmūd (ruled 1358-1374) as the madrasa's patron, and a ceramic inscription on the madrasa's south door, dated 776 AH / 1374-1375 CE, is attributed to Quṭb al-Dīn Shāh Maḥmūd {cite:tei-epigraphie 1075}. A miḥrāb inscription in the same iwan, dated 778 AH / 1376-1377 CE, is "sealed" by Kūhyār al-Abrquhī {cite:tei-epigraphie 1099}. The double-story arcade surrounding the court, added around 1447, supplanted the original one-story arcade {cite:archnet site 1621}.
 
 ## Curatorial notes
-- Source read: Archnet, site record 1621 (Wayback Machine snapshot).
-- Archnet's entry cites: Blair and Bloom, Byron, Galdieri, Golombek and Wilber, Grabar, Haji-Qasimi and Yeomans.
+- Sources read: Archnet record 1621; TEI fiches 905, 906, 1075, 1099 (iwan of ʿUmar and Muẓaffarid madrasa inscriptions); Wikidata item Q1256501.
+- The record also cites Yāqūt's Muʿjam al-Buldān; neither the 1907 scan OCR nor the OpenITI extraction yields a readable Isfahan entry, so the Muʿjam is not directly cited in the prose — Archnet quotes Yāqūt second-hand on the 1051 rebuilding.
+- Inscription texts are copied from the TEI fiches as printed.

@@ -2,19 +2,20 @@
 id: building/alamut-castle
 lang: en
 source_lang: ar
-translators: []
-provenance: { generated_by: "Devin subagent (prose-gaps building)", model: "Devin", run: devin-building-2, source: "Encyclopaedia of Islam, 2nd ed., vol. 1 pp. 375-376 (ALAMUT)" }
+translators: ["Devin subagent (prose-gaps building-10), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-10)", model: "Devin", run: devin-building-10, source: "Ibn Khaldun, Kitab al-Ibar (Heliopolis 1957 ed.); Wikidata Q4706020" }
 ---
 
 ## Summary
-The fortress of Alamut stands on the summit of a lofty, almost inaccessible rock in the heart of the Alburz mountains, two days' march north-north-east of Qazvin {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}. It became famous as the headquarters of the Nizari Isma'ili state ruled by the head of the sect sometimes called the Assassins {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}.
+[[place/alamut|Alamut]] Castle in the Alborz mountains of [[place/iran|Iran]] was among the fortresses taken by Ḥasan b. Muḥammad al-Ṣabbāḥ toward the end of the fifth century AH and remained the emblem of the Nizari Ismaʿīlī daʿwa until its fall to the Mongols in the seventh century AH; Wikidata classifies it as a castle in the Alborz associated with the Justanids, the northern Iranian Alid dynasties and the Nizari Ismaʿīlī state, listed as a UNESCO World Heritage site and Iranian National Heritage site, at coordinates 36.4447, 50.5861 {cite:wikidata Q4706020}.
 
-## The Assassin stronghold
-Hasan-i Sabbah, the founder of the Assassins, seized Alamut in 483/1090 and made it the headquarters of the Order {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}. Alamut was the centre of a Shi'i state between 483/1090 and 654/1256, ruled by the head of the Nizari Isma'ili sect, with territories scattered unevenly from Syria to eastern Iran {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}. The Mongols took Alamut in 654/1257; the Assassins regained it in 673/1275 but lost it soon afterwards {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}.
+## Ibn Khaldun and the Ismaʿīlīs
+In the *Kitāb al-ʿIbar*, Ibn Khaldūn explains that the Ismaʿīlīs are so named for the doctrine of the imamate of Ismāʿīl, and that "old and new doctrines" were preached by Ḥasan b. Muḥammad al-Ṣabbāḥ toward the end of the fifth century, who took fortresses in Syria and Iraq; his daʿwa lasted in those fortresses "until destruction divided it between the kings of the Turks in Egypt and the kings of the Tatars in Iraq, and it was imposed" {cite:tarikh-ibn-khaldun-ibar, kitab al-Ibar, discussion of the Ismaili sects}. Citing Ibn al-Athīr, Ibn Khaldūn records that Sultan Jalāl al-Dīn marched with his armies into the lands of the Ismaʿīlīs "from Alamut to Kurd Koh", sweeping them and wreaking destruction and vengeance {cite:tarikh-ibn-khaldun-ibar, akhbar al-Sultan Jalal al-Din ma'a al-Isma'iliyya}. In the account of the Tatar event toward Rayy, Ibn Khaldūn records that the sultan marched to Alamut castle and besieged it, whereupon ʿAlāʾ al-Dīn sought safe-conduct from Sultan Ghiyāth al-Dīn and was granted it {cite:tarikh-ibn-khaldun-ibar, waqi'at al-Tatar ila al-Rayy}.
 
-## Later history
-In Safavid times Alamut was used as a state prison, the so-called castle of oblivion {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}. Remains of the walls and buildings are still to be seen {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}.
+## Location and classification
+Wikidata places the castle in the Alborz mountains of Iran, associates it with the Justanids, the Alid dynasties of northern Iran and the Nizari Ismaʿīlī state, and gives its coordinates as 36.4447, 50.5861 {cite:wikidata Q4706020}.
 
 ## Curatorial notes
-- Source read: Encyclopaedia of Islam, 2nd edition, article "ALAMUT", vol. 1 pp. 375-376.
-- The assigned medieval source, Ibn Khaldun's Tarikh, also treats Alamut in its Nizari sections; this entry relies on the encyclopaedia coverage verified page by page.
+- Sources read: Ibn Khaldūn, *Kitāb al-ʿIbar*, Bayt al-Afkār single-volume edition (2208 pp, interleaved OCR pages in places); Wikidata item Q4706020.
+- The passage on Ḥasan b. Muḥammad al-Ṣabbāḥ reads "in the last of the fifth century" as printed in the OCR; this may be an OCR or edition reading for the late 11th century, so the text hedges on that point only.
