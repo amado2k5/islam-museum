@@ -2,19 +2,20 @@
 id: building/alamut-castle
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-2 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/building/alamut-castle.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-10-i18n)', model: 'SWE-2', run: 'devin-building-10-mt', source: 'content/ar/building/alamut-castle.md'}
 ---
 
-## Sonuç
-Alamut Kalesi, Alborz Dağları'nın kalbinde, Qazvin'in sadece iki gün kuzeydoğusunda, yarı kırık yüksek bir kayanın üzerinde yer alır ve mezhebin lideri tarafından yönetilen Nizari İsmaili devletinin merkezi olarak ün kazanmıştır; bu devlet, bazen Hahashin olarak da bilinir {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}.
+## Özet
+[[place/iran|İran]]'daki Elburz Dağları'ndaki [[place/alamut|Alamut]] Kalesi, beşinci Hicrî yüzyılın sonlarında Hasan bin Muhammed es-Sabbah tarafından ele geçirilen tarihî kalelerden biridir ve yedinci Hicrî yüzyılda Moğollara yenilene dek Nizari İsmailî davetinin simgesi olarak kaldı; Wikidata onu Elburz'da bir kale olarak sınıflandırır, Âlî hanedanlara ve Nizari İsmailî devletine bağlar ve UNESCO Dünya Mirası Listesi ile İran ulusal miras eserleri listesinde sayar {cite:wikidata Q4706020}.
 
-## Stonerların Kalesi
-Haşaşin grubunun kurucusu Hasan el-Sabah, 483 Hicri / 1090 yılında Alamut'u ele geçirerek grubun merkezi yaptı {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}. Alamut, 483 Hicri/1090 ile 654 H / 1256 M.S. arasında Nizari İsmaili tarikatının lideri tarafından yönetilen bir Şii devletinin merkeziydi; bu mezhebin toprakları Levant'tan doğu İran'a kadar düzensiz yayılıyordu {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}. Moğollar, 654 Hicri/1257 M.S.'de Alamut'u ilhak etti, 673 H / 1275 yılında Haşaş tarafından geri aldı, ancak kısa süre sonra kaybetti {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}.
+## İbn Haldun ve İsmailîler
+İbn Haldun, «Kitapü'l-İber»de İsmailîlerin, İsma'il'in imamlığı iddiasına nispetle adlandırıldığını; «eski ve yeni görüşlerin» beşinci yüzyılın sonunda Şam ve Irak'ta kaleler ele geçiren Hasan bin Muhammed es-Sabbah tarafından savunulduğunu; ve davetinin bu kalelerde «yıkım onu Mısır'daki Türk kralları ile Irak'taki Tatar kralları arasında paylaştırana dek» sürdüğünü açıklar {cite:tarikh-ibn-khaldun-ibar, kitab al-Ibar, discussion of the Ismaili sects}. Sultan Celaleddin hakkında — İbnü'l-Esir'den naklen — İbn Haldun, ordularıyla İsmailî topraklarına «Alamut'tan Kürdkuh'a» yürüdüğünü, onları süpürdüğünü, tahrip ettiğini ve intikam aldığını kaydeder {cite:tarikh-ibn-khaldun-ibar, akhbar al-Sultan Jalal al-Din ma'a al-Isma'iliyya}. Rey'e doğru Tatar olayının haberinde İbn Haldun, sultanın Alamut kalesine gidip kuşattığını; bunun üzerine Alâeddin'in Sultan Gıyaseddin'den emân dilediğini ve ona emân verildiğini kaydeder {cite:tarikh-ibn-khaldun-ibar, waqi'at al-Tatar ila al-Rayy}.
 
-## Sonraki Tarihi
-Safevi döneminde Alamut devlet hapishanesi olarak kullanıldığı için Buraya Unutulma Kalesi adı verildi {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}. Duvarlarının ve binalarının kalıntıları bugün hâlâ ayakta {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}.
+## Konum ve sınıflandırma
+Wikidata kaleyi İran'ın Elburz Dağları'ndaki Elburz dağlarında konumlandırır, onu Cüstanilere, kuzey İran'ın Âlî hanedanlarına ve Nizari İsmailî devletine bağlar ve koordinatlarını 36.4447, 50.5861 olarak verir {cite:wikidata Q4706020}.
 
 ## Araştırmacılar İçin Notlar
-- Basılı kaynak: İslami Ansiklopedi, İkinci Baskı, "ALAMUT" girişi (Cilt 1, ss. 375-376).
-- Ara ve belirlenmiş kaynak olan İbn Haldun'un Tarihi, Nizari bölümlerinde Alamut'a da değinmektedir; bu giriş, sözlüğün belgelenmiş sayfa sayfa kapsamına dayanmaktadır.
+- İncelenen kaynaklar: İbn Haldun'un «Kitapü'l-İber»i, Baytü'l-Efkâr baskısı ⁦(tek cilt, 2208 sayfa, yer yer iç içe sayfa sırasına sahip OCR metni)⁩; Wikidata öğesi Q4706020.
+- Hasan bin Muhammed es-Sabbah'a dair pasaj, taramada basıldığı gibi «beşinci yüzyılın sonunda» okunur; bu, «beşinci yüzyılın sonu» ifadesinin bir OCR ya da baskı okuması olabilir; metin bu noktada çekinceyle ifade edilmiştir.

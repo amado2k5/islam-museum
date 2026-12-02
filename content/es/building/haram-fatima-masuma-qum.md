@@ -2,16 +2,17 @@
 id: building/haram-fatima-masuma-qum
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-2 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/building/haram-fatima-masuma-qum.md}
+translators: ['Devin subagent (prose-gaps building-10-i18n), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-10-i18n)', model: 'Devin', run: 'devin-building-10-mt', source: 'content/en/building/haram-fatima-masuma-qum.md'}
 ---
 
 ## Resumen
-El santuario de Fátima Masumeh en Qom está registrado en Wikidata como imamzadeh (un santuario) y como un sitio de patrimonio nacional iraní {cite:wikidata Q212110}; Un registro fotográfico de Wikimedia Commons documenta el techo muqarnas de un iwan en el Atabaki sahn del santuario {cite:commons-qom-muqarnas}.
+El santuario de Sayyida Fāṭima al-Maʿṣūma en la ciudad de Qom es uno de los principales lugares de peregrinación chiíes en Irán; Wikidata lo clasifica como un imamzadeh, un mausoleo, un bien cultural y un lugar religioso {cite:wikidata Q212110}. Su homónima es Fāṭima bint Mūsā al-Kāẓim — al-Maʿṣūma — cuya tumba convirtió a Qom en una ciudad santa para los musulmanes chiíes {cite:wikidata Q212110}.
 
-## Lo que registran las fuentes
-El registro del archivo de los Comunes sitúa el Santuario de Fátima Masumeh en Qom, Irán, y muestra el techo decorado de un iwan en el patio de Atabaki {cite:commons-qom-muqarnas}. Wikidata lo registra como un imamzadeh (un santuario) en Qom y como un sitio de patrimonio nacional iraní {cite:wikidata Q212110}.
+## La ciudad y el santuario
+Wikidata sitúa el santuario en Qom, nombra a Fāṭima bint Mūsā como su patrona y dedicataria, registra una afirmación religiosa de islam chií y lo incluye entre los sitios del Patrimonio Nacional iraní {cite:wikidata Q212110}. Las fuentes adjuntas a este registro no proporcionan una historia detallada del santuario mismo; el texto se mantiene al nivel de la entrada de Wikidata y del resumen del registro del museo.
 
 ## Notas curatoriales
-- Fuentes: página de archivo en Wikimedia Commons para la fotografía del Atabaki sahn iwan; Elemento de Wikidata Q212110.
-- La fuente medieval asignada, al-Duha al-Islam, no cubre este monumento; esta entrada es intencionadamente breve y espera una fuente arquitectónica o histórica dedicada.
+- La fuente bibliográfica del registro es Aḥmad Amīn, *Ḍuḥā al-Islām* (Hindawi 2012). Es un estudio de la historia intelectual y religiosa; una búsqueda en texto completo de su OCR no encuentra ninguna entrada sobre Qom, Fāṭima al-Maʿṣūma ni su santuario, por lo que no se tomó ningún dato de él.
+- Wikidata Q212110 no registra fecha de construcción para el santuario; la prosa afirma solo lo que está atestiguado. Detalles como las fases de ampliación necesitarán otra fuente antes de ser añadidos.

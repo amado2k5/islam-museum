@@ -2,25 +2,24 @@
 id: building/jame-masjid-isfahan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-1 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/building/jame-masjid-isfahan.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-10-i18n)', model: 'SWE-2', run: 'devin-building-10-mt', source: 'content/ar/building/jame-masjid-isfahan.md'}
 ---
 
-## Sonuç
-İsfahan Camii, 340 kilometre güneyde [[place/tehran|Tahran]], Pers'teki Selçuklu yönetiminin (1038-1118) en güzel mimari ifadesi olup, yüzyıllar boyunca mimarlık tarihçileri tarafından tuğla mimaride bir başyapıt olarak görülecek kadar gelişmiştir {cite:archnet site/1621}.
+## Özet
+[[place/isfahan|İsfahan]]'daki Cuma Camisi ⁦(Cam-i Cami)⁩, Fars'ta Selçuklu yönetiminin ⁦(1038-1118)⁩ göze çarpan bir mimari ifadesidir; 1051'de İsfahan, Tuğrul Bey döneminde Selçuklu başkenti oldu ve Cuma Camisi, imparatorluğunun ilk zengin mimari projeleri arasındaydı {cite:archnet site 1621}. Wikidata onu İsfahan Cam-i Cami Camii olarak kaydeder, UNESCO Dünya Mirası alanları arasında sayar ve mimari tarz iddialarını Abbasî'den Safevî dönemine uzanan bir yelpazede verir {cite:wikidata Q1256501}.
 
-## Kuruluş ve Bağlam
-İsfahan, Tuğril Beg'in fethinden sonra 1051 yılında Selçukluların başkenti oldu; Selçuklular Sünni Müslümanların savunucusuydu ve Abbasi Halifeliği'ni yeniden kurmayı hedeflediler; cami onların ilk büyük mimari projesiydi {cite:archnet site/1621}. Selçuklular şehir merkezlerini ve meydanlarını El-Kaim Camii yakınında planladılar ve Şah Abbas daha sonra 1602 yılında inşa ettiği meydanlarla bu merkezin önüne geçti {cite:archnet site/1621}. Tarihçiler, Selçuklu dönemindeki caminin durumu konusunda farklı görüşlere sahiptir: Yaqut al-Hamawi, İsfahan halkının 1051 yılında odun eksikliği nedeniyle camiyi yıkmak zorunda kaldığını bildirirken, Nasir Khusraw ise 1052 civarında caminin "büyük ve görkemli" olduğunu anlatır {cite:archnet site/1621}. Fetihten önce sitede onuncu yüzyıla tarihlenen sütunlara sahip eski bir caminin bulunduğu kesindir {cite:archnet site/1621}.
+## Hypostyle'dan dört eyvanlı plana
+Archnet, Selçuklu fethinden önce arazide onuncu yüzyıldan kalma hypostyle planlı bir Cuma Camisi bulunduğunu kaydeder; plan, 65 × 55 m'lik hypostyle bir avludan, dört eyvanın, güney ve kuzeydeki kubbeli odaların ve iki minarenin eklenmesiyle on ikinci yüzyılda yerleşen dört eyvanlı plana evrildi {cite:archnet site 1621}.
 
-## Plan ve plaka
-Plan, Maskat'tan, ahşap çatılarla desteklenen dairesel sütunlardan oluşan duma salonlarıyla çevrili dikdörtgen iç avluya (65x55 metre) sahip Muskat'tan, on ikinci yüzyılda dört iwan, iki kubbe ve minareleri eklenerek oluşturulan dört iwanlık plana evrildi. {cite:archnet site/1621}. Avlunun çevresindeki iki katlı portiko, yaklaşık 1447 m yükseklikte eklenerek tek katlı portikonun yerini almış ve avlunun unsurlarını birleştirmiştir. {cite:archnet site/1621}. Cami, çok sayıda kapısı aracılığıyla şehrin dokusuna bütünleşmesiyle ayırt edilir; öyle ki, sınırların bulanıklığı ve belirgin duvarların olmaması nedeniyle etrafından dolaşmak imkansızdır {cite:archnet site/1621}. İki katlı bir portikoya sahip tabak, koyu mavi, açık, beyaz ve sarı renklerde çiçek ve geometrik motiflerle süslenmiş sırlı tuğlalarla süslenmiş bir perde şeklindedir {cite:archnet site/1621}.
-
-## Kubbeler ve iwanlar
-Dört iwan eşit değildir: en ünlüsü, 1940'lar ile 1950'ler arasında tamamen yeniden inşa edilen güneybatı ivanı 'Mastaba al-Sayyid' olarak adlandırılan marqabinle boyanmış iwandır; güneydoğu ivanı (Mastaba al-Talmid) ise Safevi süslemeleri taşır {cite:archnet site/1621}. İwanlar arasındaki ibadet salonları, çoğunlukla on ikinci yüzyıldan kalma sütunlarla Maskat'ta çatılı alanları kaplar ve kaburgalı tonozlara benzeyen yenilikçi kapalı tuğla tonozlara sahiptir. [[place/cordoba|Cordoba Büyük Camii]] {cite:archnet site/1621}.
+## Selçuklu kubbeleri
+1086-1087'de Sultan Melikşah Ebu'l-Feth'in veziri Nizamülmülk, yeniden inşanın parçası olarak güneybatıda kubbeli bir oda ⁦(15 m kenar, ~30 m yükseklik)⁩ inşa ettirdi; kaburgalı kubbesi, eski caminin sekiz büyük ayağı tarafından taşınan bir mukarnas geçiş bölgesine dayanır ve Ardistan, Kazvin ve Zavara'daki sonraki camilerin örneği oldu {cite:archnet site 1621}. Tacü'l-Mülk tarafından sipariş edilen kuzeydoğu kubbesi 1088-1089'da Melikşah'ın eşi Terkan Hatun için yapıldı; güneybatı kubbesinden küçüktür ve sekizgen geçiş bölgesine sahip dev ayaklardan oluşan kare bir tabana dayanır {cite:archnet site 1621}.
 
 ## Sonraki eklemeler
-Orijinal çevresinin dışından yapılan eklemeler camiye dahil edilmiştir: güneydoğusunda Muzaffariyya Okulu (22x26 metre), güneybatısında (32x32 metre) bir Timuri namaz salonu ve batısında (32x48 metre) geniş tonozlu büyük bir Safevi salonu (32x48 metre) neredeyse yerden yükselen geniş tonozlara sahip {cite:archnet site/1621}.
+On dördüncü yüzyılda güneydoğu tarafına eklenen Muzafferî medresesi yerel olarak Ömer eyvanı ⁦(Suffa-i Ömer)⁩ olarak bilinir ve mozaik çini süslemesiyle dikkat çeker; eyvanın içindeki bir seramik yazıt, Sultan Mahmud'un hükümdarlığı günlerinde Murtaza b. el-Hasan el-Abbasi ez-Zeynebi'nin 768 H ⁦(1366-1367)⁩ tarihli işlerini kaydeder {cite:archnet site 1621} {cite:tei-epigraphie 905} {cite:tei-epigraphie 906}. Wikidata, Muzafferî Sultan Mahmud'u ⁦(hükümdarlık 1358-1374)⁩ medresenin hamisi olarak adlandırır; medresenin güney kapısındaki 776 H ⁦(1374-1375)⁩ tarihli bir seramik yazıt, Kutbüddin Şah Mahmud'a atfedilir {cite:tei-epigraphie 1075}. Aynı eyvandaki mihrap yazıtı 778 H ⁦(1376-1377)⁩ tarihli olup «Kohyar el-Ebruki» mührünü taşır {cite:tei-epigraphie 1099}. Avluyu çevreleyen, yaklaşık 1447'de eklenen iki katlı revak, özgün tek katlı revakın yerini aldı {cite:archnet site 1621}.
 
 ## Araştırmacılar İçin Notlar
-- Okunabilir kaynak: Archnet, site günlüğü 1621 (Wayback Machine anlık görüntüsü).
-- Archnet açıklamasında şu isimlere atıfta bulunacak: Blair, Bloom, Byron, Galdieri, Golombek, Wilber, Grabar, Haji-Qasami ve Yeomans.
+- İncelenen kaynaklar: Archnet kaydı 1621; TEI fişleri 905, 906, 1075, 1099 ⁦(Ömer eyvanı ve Muzafferî medresesi yazıtları)⁩; Wikidata öğesi Q1256501.
+- Kayıt ayrıca Yâkût'un «Mu'cemü'l-Büldân»ını kaynak gösterir; ne 1907 taraması OCR'ında ne de OpenITI çıkarımında okunabilir bir İsfahan maddesi bulunamadığından metinde Mu'cem doğrudan alıntılanmamıştır — Archnet, Yâkût'tan 1051'deki yeniden inşanın haberini aktarır.
+- Yazıt metinleri, TEI fişlerinde basıldığı gibi aktarılmıştır.

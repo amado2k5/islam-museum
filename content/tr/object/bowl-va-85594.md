@@ -2,9 +2,15 @@
 id: object/bowl-va-85594
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/object/bowl-va-85594.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-6-i18n)", model: "SWE-2", run: devin-object-6-mt, source: "content/ar/object/bowl-va-85594.md" }
 ---
+## Genel bakış
+Londra Victoria and Albert Müzesi'nde bir Minai kase, envanter numarası C.81-1918; üslubu Kaşan ve Selçuklu, İran'da yapılmıştır ve üretimi 13. yüzyıl (1200–1300) olarak tarihlenmiştir {cite:vam-collection}.
 
-## Özet
-Iran Bowl; 13. yüzyıl. Victoria ve Albert Müzesi, Londra'da. {cite:vam-collection}
+## Tanım ve süsleme
+Turkuaz mavisi şeffaf camla kaplanmış fritware, cam üstü renkler ve altınla mine süslemesiyle dekore edilmiştir {cite:vam-collection}. Tahtta oturan bir hükümdar ile etrafındaki hizmetkârların tasvirini taşır; iç duvarlar iç içe geçmiş hurma desenlerinden (palmet) oluşan geniş bir şeritle kaplıdır {cite:vam-collection}. İç kenar içinde Kûfî, dışarıda 640 h. / 1242 m. tarihini içeren nesih yazıt vardır {cite:vam-collection}.
+
+## Doğrulayıcılar için notlar
+- Kayıt, 640 h. / 1242 m. tarihinin alçı dolgu üzerine yazıldığını ve bu yüzden özgün olmadığını belirtir {cite:vam-collection}; metin, üretim alanındaki 13. yüzyıl tarihini esas almıştır.
