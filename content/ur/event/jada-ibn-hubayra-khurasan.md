@@ -2,7 +2,14 @@
 id: event/jada-ibn-hubayra-khurasan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (bing.com/translator paste loop, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-ur-2026-12-01, source: content/ar/event/jada-ibn-hubayra-khurasan.md}
 ---
-## خلاصہ
-علی نے صفین سے واپسی کے بعد سنہ 37ھ میں جعدہ بن ہبیرہ مخزومی کو خراسان بھیجا۔ وہ نیشاپور پہنچے، جہاں کے لوگ سرکشی کر چکے تھے اور اطاعت سے انکار کر چکے تھے، چنانچہ وہ واپس لوٹ آئے۔ پھر علی نے خلید بن قرہ یربوعی کو بھیجا، جنہوں نے وہاں کے لوگوں کا محاصرہ کیا یہاں تک کہ انہوں نے صلح کر لی، اور مرو والوں نے بھی ان سے صلح کر لی۔ {cite:kamil-ibn-al-athir p. 678}.
+## مختصر
+سنہ ستتیس میں بھیجا [[person/ali-ibn-abi-talib|علی بن ابی طالب]] [[person/jada-ibn-hubayra|جعدہ بن ہبیرہ المخزومی]] کو [[place/khurasan|خراسان]] اور وہ اپنے واپسی کے بعد بھیجا گیا تھا [[event/battle-of-siffin|صفین کی جنگ]]. {cite:kamil-ibn-al-athir vol. 2 p. 641} {cite:kamil-ibn-al-athir vol. 2 p. 678}
+
+## امتناع نيسابور
+فانتهى جعدة إلى [[place/nishapur|نیشاپور]]، اور اس کے لوگ کافر ہوئے اور منع کر دیا، تو وہ علی کے پاس واپس آ گیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 678}
+
+## خالد بن قرة
+پھر علی نے خالِد بن قرة یرموئی کو بھیجا، جس نے نیشاپور کے لوگوں کا محاصرہ کیا یہاں تک کہ انہوں نے صلح کر لی۔ {cite:kamil-ibn-al-athir vol. 2 p. 678} اور اس کے اہل کو صالح قرار دیا [[place/marw|مرو]] بھی۔ {cite:kamil-ibn-al-athir vol. 2 p. 678}
