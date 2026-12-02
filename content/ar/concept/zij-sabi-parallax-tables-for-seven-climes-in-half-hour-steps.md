@@ -1,9 +1,9 @@
 ---
 id: concept/zij-sabi-parallax-tables-for-seven-climes-in-half-hour-steps
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/zij-sabi-parallax-tables-for-seven-climes-in-half-hour-steps.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/zij-sabi-parallax-tables-for-seven-climes-in-half-hour-steps.md}
 ---
 ## موجز
 يدعي البطاني أن جداول اختلاف النظر في خطي الطول والعرض تم تحديدها بواسطة عالم فلك من الإسكندرية، حيث أعطى اختلاف نظر القمر لسبع ذروات في مراحل نصف ساعة من أطول يوم، مرسوما للقمر في مقدمة الإشارات بعد طرح اختلاف النظر للشمس. {cite:zij-sabi-nallino-byblion p.124}.

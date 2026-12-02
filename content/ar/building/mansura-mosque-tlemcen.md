@@ -2,9 +2,9 @@
 id: building/mansura-mosque-tlemcen
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/mansura-mosque-tlemcen.md}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/building/mansura-mosque-tlemcen.md}
 ---
 ## نظرة عامة
 في [[place/mansura-tlemcen|المنصورة]]، على بعد حوالي ميل ونصف غرب [[place/tlemcen|تلمسان]]، تقف أطلال مسجد يعتبره الكثيرون من أنبل المسجدات التي أنجبها المغرب العربي. {cite:newcomb-decorative-tiles-north-africa-1929 p.28} {cite:newcomb-decorative-tiles-north-africa-1929 p.30}

@@ -1,9 +1,9 @@
 ---
 id: event/sieges-of-oran-mers-el-kebir-1563
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/sieges-of-oran-mers-el-kebir-1563.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/sieges-of-oran-mers-el-kebir-1563.md}
 ---
 ## موجز
 حصار وهران ومرس الكبير على يد حسن بن خير الدين، 971/1563 {cite:dawlat-uthmaniyya-salabi p. 250-251}.

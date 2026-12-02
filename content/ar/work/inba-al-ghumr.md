@@ -2,8 +2,8 @@
 id: work/inba-al-ghumr
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/work/inba-al-ghumr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/work/inba-al-ghumr.md}
 ---
 ## نظرة عامة
 كتاب تاريخ من تأليف عالم الحديث شهاب الدين أبو الفضل أحمد بن علي بن حجر الأسقلاني. يذكر الحاجي خليفة أن ابن حجر جمع فيه الأحداث التي شهدها منذ ولادته عام 773 ه. {cite:kashf-zunun-furqan p.642}

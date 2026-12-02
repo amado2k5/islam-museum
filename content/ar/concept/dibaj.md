@@ -2,8 +2,8 @@
 id: concept/dibaj
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/dibaj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/concept/dibaj.md}
 ---
 ## موجز
 ديباج هو نوع من الأقمشة التي يصنع السدى واللحمة من الحرير، أي الحرير الطبيعي. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8309}

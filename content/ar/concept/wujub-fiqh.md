@@ -2,8 +2,8 @@
 id: concept/wujub-fiqh
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/wujub-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/wujub-fiqh.md}
 ---
 ## موجز
 الوجوب بالمعنى المعجمي هو تأكيد وإلزام؛ أما بالنسبة للفقهاء، فهو شغل واجب حامل الواجب من خلال الواجب، وبالنسبة للعلماء الأوسولي هو ارتباط الأمر بأفعال الشخص المسؤول. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623}

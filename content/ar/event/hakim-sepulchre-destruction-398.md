@@ -2,8 +2,8 @@
 id: event/hakim-sepulchre-destruction-398
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/hakim-sepulchre-destruction-398.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/hakim-sepulchre-destruction-398.md}
 ---
 ## نظرة عامة
 في عام 398 ه [[person/al-hakim-bi-amr-allah|الحكيم]] وهدم كنيسة القيامة في القدس وجميع الكنائس في مصر، وفقا للسويتي. {cite:tarikh-khulafa-minhaj-1434 p.637-638}

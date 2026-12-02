@@ -2,8 +2,8 @@
 id: place/vila
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/vila.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/vila.md}
 ---
 ## نظرة عامة
 تحفظ أفيلا في المتحف كموقع استيطان معروف في مذكرة الثريا، مما يضعها عند حوالي 40.66° شمالا، 4.70° غربا. {cite:pleiades 236361}

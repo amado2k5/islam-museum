@@ -2,8 +2,8 @@
 id: person/mustawrid-al-ijli
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/mustawrid-al-ijli.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/mustawrid-al-ijli.md}
 ---
 ## نظرة عامة
 اعتنق المستوْرد الإجلي ثم ارتد. قتل علي الإسلام ثم أحرق جثته {cite:sallabi-ali-vol1 p.303}.

@@ -2,8 +2,8 @@
 id: event/aqsa-earthquake-rebuild
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/aqsa-earthquake-rebuild.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/aqsa-earthquake-rebuild.md}
 ---
 ## نظرة عامة
 يروي المقدسي في "أحسن التقاسم" أن زلزالا في الدولة العباسية أسقط الجزء المغطى بسقف المسجد الأقصى، باستثناء ما كان حول المحراب. {cite:ahsan-al-taqasim p.143}

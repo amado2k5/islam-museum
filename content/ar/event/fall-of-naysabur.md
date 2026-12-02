@@ -2,8 +2,8 @@
 id: event/fall-of-naysabur
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/fall-of-naysabur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/fall-of-naysabur.md}
 ---
 ## نظرة عامة
 [[person/abd-allah-ibn-amir|عبد الله بن أمير]] محاصرة أبارشهر، وهي مدينة [[place/nishapur|نيشابور]]، لأشهر. ثم دخل المسلمون الشارع ليلا، وأبرم حاكمه السلام معهم من أجل المال. {cite:futuh-buldan-maarif-1407}

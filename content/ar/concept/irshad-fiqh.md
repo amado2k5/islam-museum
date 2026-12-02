@@ -2,8 +2,8 @@
 id: concept/irshad-fiqh
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/irshad-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/irshad-fiqh.md}
 ---
 ## إرشاد ⁦(الإرشاد)⁩
 الإرشاد في المعجم يعني الهداية والدلالة: يقول إنه أرشاد إلى شيء أو إليه. يعامل المستخدمون الإرشاد كأحد المعاني المجازية التي قد يحملها الأمر، ويعرفونه كتعليم دنيوي، ويعطون مثالا الأمر باستدعاء رجلين كشهود في سورة البقرة (282). وهو قريب من الندب ⁦(التوصية)⁩، لأن كلاهما يسعى للفائدة، لكن النضب للمنفعة في الآخرة والإرشاد للمنفعة في هذا العالم. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2187}

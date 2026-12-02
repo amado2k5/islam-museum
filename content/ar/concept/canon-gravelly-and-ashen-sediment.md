@@ -2,8 +2,8 @@
 id: concept/canon-gravelly-and-ashen-sediment
 lang: ar
 source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/concept/canon-gravelly-and-ashen-sediment.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-02, source: content/es/concept/canon-gravelly-and-ashen-sediment.md}
 ---
 ## موجز
 يقول ابن سينا إن الرواسب الثقيلة تظهر دائما حجرا متشكل أو في طور التكوين أو التحلل، بينما تظهر الرواسب الرمادية بشكل رئيسي بلغم أو صديد متبق، يتغير لونه ويتكسر إلى قطع. {cite:canon-ibn-sina-print-v1 p.195}.

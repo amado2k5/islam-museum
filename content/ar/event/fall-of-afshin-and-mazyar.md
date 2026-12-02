@@ -2,8 +2,8 @@
 id: event/fall-of-afshin-and-mazyar
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/fall-of-afshin-and-mazyar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/fall-of-afshin-and-mazyar.md}
 ---
 ## نظرة عامة
 في عام 225 ه، أحضر مزار بن قارن، سيد طبرستان، كأسير إلى سامراء، وتوفي الأفشين في السجن، كما يروي المسعودي. {cite:muruj-al-dhahab p. 450-451}

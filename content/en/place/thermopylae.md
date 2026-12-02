@@ -2,8 +2,8 @@
 id: place/thermopylae
 lang: en
 source_lang: ur
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-en-2026-12-01, source: content/ur/place/thermopylae.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-en-2026-12-02, source: content/ur/place/thermopylae.md}
 ---
 ## Synopsis
 The Pleiades describes Thermopylae as a narrow pass leading from Thessaly to Lucerys, and where a decisive battle of the Greco-Persian Wars took place in 480 BC. {cite:pleiades 541140}

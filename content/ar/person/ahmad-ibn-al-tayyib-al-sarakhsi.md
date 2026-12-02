@@ -2,8 +2,8 @@
 id: person/ahmad-ibn-al-tayyib-al-sarakhsi
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ahmad-ibn-al-tayyib-al-sarakhsi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ahmad-ibn-al-tayyib-al-sarakhsi.md}
 ---
 ## نظرة عامة
 أحمد بن الطيب السرخسي، الفيلسوف اللامع والمؤلف الغزير الإنتاج أبو العباس، تلميذ الفيلسوف يعقوب بن إسحاق الكيندي. {cite:siyar-alam-nubala-ideas-house p.805}

@@ -2,8 +2,8 @@
 id: event/mecca-flood-867
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/mecca-flood-867.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/event/mecca-flood-867.md}
 ---
 ## Overview
 In Rabi al-Akhir 867 H, a great flood struck [[place/mecca|Mecca]] and entered the sacred Mosque, the water level reaching about the height of the Kaaba door lock, according to the "Shadharat al-Dhahab." {cite:shadharat-dhahab p. 314}

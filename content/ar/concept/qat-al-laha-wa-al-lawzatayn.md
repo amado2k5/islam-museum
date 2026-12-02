@@ -2,8 +2,8 @@
 id: concept/qat-al-laha-wa-al-lawzatayn
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/qat-al-laha-wa-al-lawzatayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/concept/qat-al-laha-wa-al-lawzatayn.md}
 ---
 ## أسلوبه وحدوده
 هذا هو القطع: يضغط اللسان، ويقبض العلب على العبلة ويسحب للأسفل، ولا يقطع حتى الجذر — يبقى شيء ما، لأنه إذا اقتربت من الحنك، يكاد الدم لا يتوقف أبدا؛ لكن لا يقطع القليل جدا أيضا، حتى لا تبقى الآفة كما كانت — ما يتجاوز الطبيعي يقطع. إذا كان أحمر ومتورم، فإن قطعه خطير ويمكن أن يتدفق الدم دون أن يخنق بأي اختناق. من بين الأدوية التي تسبب سقوطه عن طريق الكوي، وصف: يتم القبض على العبلة بالأداة الموصوفة وتحتفظ بها لمدة ساعة دون قطع حتى تعمل داخلها، ثم تتجدد حتى تتحول إلى السواد — بمجرد أن تسود الماء، تسقط في ثلاثة أيام كحد أقصى، حيث يميل الرجل المعالج إلى الأمام، وفمه مفتوح، بحيث يخرج لعابه ولا يحتجز في فمه. أما بالنسبة للوزتين: فتعلق على خطاف وتسحب للخارج قدر الإمكان دون سحب الأغشية معها، ثم تقطع فوق الجذر إلى ربع الطول باستخدام أداة القطع، واحدة تلو الأخرى، بعد مراعاة الظروف المعلنة من حيث اللون والحجم؛ بمجرد سقوط قطعة المقطوعة، يترك الدم يتدفق بكمية صحية، ويستلقي صاحبه على وجهه ليمنع دخوله حلقه، ثم يشطف بالماء البارد والخل، ويتقيأ، ويسعل لتنظيف أحشاءه، ثم يوضع الجرح الدموي عليها كما هو موضح ⁦(جميعها موضحة في الوصف الكتابي، وليس في الإجراءات؛ تترك أسماء هذا النوع منها)⁩ {cite:canon-ibn-sina-print-v2 p.299}

@@ -2,8 +2,8 @@
 id: event/fall-of-raqqada-296
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/fall-of-raqqada-296.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/fall-of-raqqada-296.md}
 ---
 ## نظرة عامة
 في رجب 296 ه [[person/abu-abd-allah-al-shii|أبو عبد الله الشيعي]] هزم جيش إبراهيم بن أبي الأغلب. [[person/ziyadat-allah-iii|زيادة الله]] فروا إلى مصر، ودخل الشيعة الرقادة. وبهذا، انتهى حكم الأغلابيين. {cite:tarikh-ibn-khaldun-ibar p.803-804}

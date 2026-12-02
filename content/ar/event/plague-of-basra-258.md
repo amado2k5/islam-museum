@@ -1,9 +1,9 @@
 ---
 id: event/plague-of-basra-258
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/plague-of-basra-258.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/plague-of-basra-258.md}
 ---
 ## موجز
 في عام 258 ه، ظهر وباء الطاعون في الأهواز والعراق، وانتشر إلى حدود فيد، كما ورد ابن الجوزي في *المنتضم*. {cite:muntazam-ibn-al-jawzi p. 100}

@@ -2,8 +2,8 @@
 id: building/dhu-al-khalasa
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/dhu-al-khalasa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/building/dhu-al-khalasa.md}
 ---
 ## نظرة عامة
 ذو الخلاصة كانت بيت أصنام، كان يبجل من قبل خاثام والباجيلا وأهل تيهاما المقربين منهم، الذين ذهبوا في الحج إليه. كان يسمى "الكعبة اليمنية" و"الكعبة السورية" لتمييزه عن بيت مكة. {cite:sahih-al-bukhari 3823}

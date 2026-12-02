@@ -1,9 +1,9 @@
 ---
 id: concept/jumada-months
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/jumada-months.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/jumada-months.md}
 ---
 ## الاسم
 جمادا العلا وجمادة الأخيرة هما الشهران الخامس والسادس، وسميت نسبة إلى تجمد الماء خلال موسم البرد عندما أعطيت هذه الأسماء؛ ويطلق عليهما أيضا الجزاء. {cite:athar-baqiya-thaqafa-2008}

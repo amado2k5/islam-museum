@@ -2,8 +2,8 @@
 id: concept/khazz-fiqh
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/khazz-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/concept/khazz-fiqh.md}
 ---
 ## موجز
 الخاز هو قماش منسوج من الصوف والحرير، أو ببساطة الحرير؛ الكلمة مشتقة من فراء الأرنب بسبب نعومته، ويستخدمها الفقهاء للدلالة على قماش يكون سحبه من الحرير ولحمه مختلف، أو العكس. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7638} القاز هو الحرير الخام، مصدر الحرير؛ الخاز هو حرير ممزوج بألياف أخرى مثل الصوف أو القطن؛ الدباج هو قماش من لحمة حريرية وحمامة، لا يمكن للرجال ارتداؤها دون الحاجة وباتفاق على ذلك. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7638} الحرير النقي محظور على الرجال خارج الحرب دون الحاجة بالاتفاق، ويسمح به للنساء، وفقا لتقرير هديفة "لا يرتدين الحرير ولا الدباج"، الذي ينص على أن الذهب والحرير جائزان لنساء مجتمعي ومحظورا على رجاله. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7638} بالنسبة للقماش المنسوج من الحرير والألياف الأخرى، يسمح معظم الحنفيين والشافيين والحنبلي بارتدائه كما يعتقد المالكي؛ يذكر أحمد أن الصحابة كانوا يرتدون الخزاز؛ لكن المالكيين لا يحبونه كإجراء احترازي. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7639} الشافيون، حسب وجهة نظر صحية، يميزون بالكمية: إذا غلب الحرير، فهو ممنوع؛ وإذا كان الألياف الأخرى أكبر أو متساوية، فهذا مقبول؛ والحنفيون، حسب الرأي الصحي، يقبلونه عندما لا يكون اللحمة حريرا، لأن القماش مصنوع بالنسيج؛ ابن عقيل من الحنبليون يحرمه عندما يكونان متساويين. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7639} توجد قواعد الخاز في كتب الحظر والتلبيس، وفي أقسام فترة الانتظار، والحداد، والكفن؛ راجع مقال الحرير لمزيد من المعلومات. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7639}

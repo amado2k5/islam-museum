@@ -2,8 +2,8 @@
 id: person/ibn-al-salus
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibn-al-salus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ibn-al-salus.md}
 ---
 ## نظرة عامة
 ابن السلوس التاجر الكاتب؛ كان يحمل الحصة في دمشق وتصرف بشكل جيد، رغم أن الناس كانوا يشغلون المنصب تحته — وسرعان ما تولى الوزير، ودخل دمشق في موكب لم يكن معروفا مثله. {cite:shadharat-dhahab p. 740}

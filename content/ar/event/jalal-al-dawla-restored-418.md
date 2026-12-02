@@ -1,9 +1,9 @@
 ---
 id: event/jalal-al-dawla-restored-418
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/jalal-al-dawla-restored-418.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/jalal-al-dawla-restored-418.md}
 ---
 ## موجز
 في عام 418 ه، اجتمع مسؤولو المحكمة العليا في بغداد وخططوا ضد الخليفة حتى أطاح بأبو كليجار، وأعيد قراءة اسم جلال الدولة أبو طاهر خلال الخطبة {cite:shadharat-dhahab p. 209}.

@@ -2,8 +2,8 @@
 id: event/kairanawi-pfander-debate-1854
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/kairanawi-pfander-debate-1854.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/event/kairanawi-pfander-debate-1854.md}
 ---
 ## المناظرة – ماذا قال كل طرف
 - **بفاندر**: بدأ بتقديم حجة "توازن الحقيقة" – الكتاب المقدس كدليل بحد ذاته: تحقيق النبوات عبر العهد المختلف، والإسلام متأخر جدا للتشكيك في أقدم الرسائل المسيحية؛ وانتقد القيمة الإثباتية للقرآن.

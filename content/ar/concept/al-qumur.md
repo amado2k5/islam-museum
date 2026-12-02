@@ -1,10 +1,10 @@
 ---
 id: concept/al-qumur
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/al-qumur.md}
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/al-qumur.md}
 ---
 ## كيف يحدث ذلك
 وفقا للقانون، يمكن أن ينشأ القمور من ضوء سائد وبيض، كما عندما يحدق المرء في الثلج لفترة طويلة. لم يعد المرء يرى الأشياء، أو يراها عن قرب وليس من بعيد، بسبب ضعف العقل؛ الألوان تبدو مغطاة بالأبيض. {cite:canon-ibn-sina-print-v2 p.216}

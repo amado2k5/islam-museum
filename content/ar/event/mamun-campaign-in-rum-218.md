@@ -2,8 +2,8 @@
 id: event/mamun-campaign-in-rum-218
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/mamun-campaign-in-rum-218.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/mamun-campaign-in-rum-218.md}
 ---
 ## نظرة عامة
 يروي المسعودي أن [[person/abd-allah-al-mamun|المأمون]] غزا أرض البيزنطيين في عام 218 ه، بعد أن بدأ بناء حصن التوانة عند مصب الممر على الجانب المتجه نحو طرسوس. {cite:muruj-al-dhahab p.434-435}

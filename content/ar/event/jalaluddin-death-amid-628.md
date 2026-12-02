@@ -2,8 +2,8 @@
 id: event/jalaluddin-death-amid-628
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/jalaluddin-death-amid-628.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/jalaluddin-death-amid-628.md}
 ---
 ## نظرة عامة
 يسجل ابن العماد في عام 628 ه ضعف جلال الدين خوارزمشاه وتقدم التتار نحو أذربيجان والجزيرة. {cite:shadharat-dhahab p.126}

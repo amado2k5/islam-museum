@@ -2,8 +2,8 @@
 id: concept/bashariyyat-al-rasul
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/bashariyyat-al-rasul.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/bashariyyat-al-rasul.md}
 ---
 ## موجز
 يرى الشعروي أن إنسانية الرسول ضرورية لاكتمال الرسالة: يجب أن يكون من نوع شعبه ليكون نموذجا يطبق الطريقة أمامهم. {cite:tafsir-sharawi-khawatir-scan p.196} {cite:tafsir-sharawi-khawatir-scan p.197}

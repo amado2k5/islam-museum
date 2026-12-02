@@ -2,8 +2,8 @@
 id: person/al-hasan-ibn-salih-ibn-hayy
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-hasan-ibn-salih-ibn-hayy.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-hasan-ibn-salih-ibn-hayy.md}
 ---
 ## نظرة عامة
 الحسن بن صالح بن حي، فقيه ولاهوتي، يعتبره ابن النديم من كبار الشيعة الزيدية وعلمائهم. {cite:fihrist-ibn-al-nadim p.253}

@@ -2,8 +2,8 @@
 id: event/expedition-of-buhran
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/expedition-of-buhran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/expedition-of-buhran.md}
 ---
 ## موجز
 كانت حملة البهران دورية قتالية كبيرة مكونة من ثلاثمائة مقاتل قادها النبي في ربيع الخير 3 ه ⁦(أكتوبر 624 م)⁩ إلى أرض تسمى [[place/buhran|بوهران]] — موقع تعدين في الحجاز، في منطقة الفرع بين مكة والمدينة. {cite:mubarakpuri-raheeq p. 245}

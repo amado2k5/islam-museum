@@ -2,8 +2,8 @@
 id: place/pre-ov
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/pre-ov.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/pre-ov.md}
 ---
 ## نظرة عامة
 بريشوف هي مدينة في سلوفاكيا. لم تظهر في أول مجلدين من كتاب "جامع البلدان" لياقت، لذا تحافظ هذه الصفحة على ما يسجله كتاب الثريا. {cite:pleiades 128495}

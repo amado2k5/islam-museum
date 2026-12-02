@@ -2,8 +2,8 @@
 id: concept/umariyya
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/umariyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/umariyya.md}
 ---
 ## موجز
 العمرية هو اسم حالتين في الميراث: زوج مع كلا الوالدين، أو زوجة بكلا الوالدين، سميت على اسم عمر بن الخطاب، الذي كان أول من قرر بينهما {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11836}.

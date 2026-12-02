@@ -2,8 +2,8 @@
 id: concept/canon-abdominal-veins-and-the-times-of-venesection
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/canon-abdominal-veins-and-the-times-of-venesection.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/canon-abdominal-veins-and-the-times-of-venesection.md}
 ---
 ## موجز
 ابن سينا يذكر وعاءين على البطن، واحد فوق الكبد والآخر فوق الطحال، ثم يقسم أوقات الاستئصال إلى اثنين، وقت الاختيار ووقت الضرورة {cite:canon-ibn-sina-print-v1 pp.298-299}.

@@ -1,9 +1,9 @@
 ---
 id: concept/asma-al-tawwab
 lang: ar
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-ar-2026-12-01, source: content/tr/concept/asma-al-tawwab.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/asma-al-tawwab.md}
 ---
 
 ## موجز
@@ -12,5 +12,5 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ## في القرآن
 يظهر الاسم في السطور التالية: [[passage/quran-2-128|2:128]], [[passage/quran-2-160|2:160]], [[passage/quran-2-37|2:37]], [[passage/quran-2-54|2:54]], [[passage/quran-9-104|9:104]], [[passage/quran-9-118|9:118]].
 
-## في السنة
+## السنوي
 ويروي في حديث أبو حريرة: "الله له تسعة وتسعون اسما إلا اسم واحد، مئات الاسم؛ ومن يعد يدخل الجنة." {cite:sahih-muslim}.

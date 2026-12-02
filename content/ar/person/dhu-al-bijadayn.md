@@ -2,8 +2,8 @@
 id: person/dhu-al-bijadayn
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/dhu-al-bijadayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/dhu-al-bijadayn.md}
 ---
 ## موجز
 عبد الله ذو البيجدين الموزني؛ توفي في حملة التبوك ودفنه النبي بيديه في قبره ليلا، بحضور أبو بكر وعمر، حسب رواية ابن مسعود. {cite:ibn-hisham-saqqa 4/171}

@@ -2,8 +2,8 @@
 id: place/pisidia
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/pisidia.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/pisidia.md}
 ---
 ## نظرة عامة
 بيسيديا هي منطقة تاريخية في آسيا الصغرى؛ يسجل المتحف نقطة تمثيلية لها عند حوالي 38.3 درجة شمالا و31.02 درجة شرقا. {cite:wikidata} هذه الصفحة لا تحتوي بعد على سرد للمنطقة نفسها من مصدر قرأ لهذه الجولة.

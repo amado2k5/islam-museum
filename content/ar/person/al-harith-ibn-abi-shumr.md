@@ -2,8 +2,8 @@
 id: person/al-harith-ibn-abi-shumr
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-harith-ibn-abi-shumr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-harith-ibn-abi-shumr.md}
 ---
 ## نظرة عامة
 الحارث بن أبي شمر الغساني، الذي كان حكمه على سوريا في ذلك الوقت [[person/muhammad|محمد بن عبد الله]] أرسل عندما دعاه النبي إلى الإسلام، حسب "مروج الذهب". {cite:muruj-al-dhahab p.426-427}

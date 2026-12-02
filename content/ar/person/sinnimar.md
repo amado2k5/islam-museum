@@ -2,8 +2,8 @@
 id: person/sinnimar
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/sinnimar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/sinnimar.md}
 ---
 ## نظرة عامة
 سنيمار، البناء الذي ذكره العمري في "مساليق الأبصار". هو من بنى [[place/al-khawarnaq|الخورناق]] والصدر للنعمان بن عمري القيس، وأكملهما في عشرين سنة {cite:umari-masalik-1924 p.230}.

@@ -2,8 +2,8 @@
 id: building/qasr-al-mushatta
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/building/qasr-al-mushatta.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/building/qasr-al-mushatta.md}
 ---
 ## نظرة عامة
 قصر صحراوي غير مكتمل، ينسب إلى الخليفة الوليد بن يزيد بن عبد الملك ⁦(125–126 ه)⁩. معظم منه انهار. {cite:umayyad-birth-to-fall-2006 p. 160}

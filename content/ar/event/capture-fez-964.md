@@ -2,8 +2,8 @@
 id: event/capture-fez-964
 lang: ar
 source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-01, source: content/es/event/capture-fez-964.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-ar-2026-12-02, source: content/es/event/capture-fez-964.md}
 ---
 ## موجز
 دخول العثمانيين إلى فاس في 3 صفار بتاريخ 961/8 يناير 1554 ⁦(النص المطبوع يقول «964»)⁩ {cite:dawlat-uthmaniyya-salabi p. 238-239}.

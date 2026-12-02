@@ -2,8 +2,8 @@
 id: concept/zij-sabi-tangent-figure-for-the-moons-combined-inequality
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-tangent-figure-for-the-moons-combined-inequality.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/zij-sabi-tangent-figure-for-the-moons-combined-inequality.md}
 ---
 ## موجز
 يرسم البطاني شكلا بخطوط مماسية إلى الدائرة الخلفية والكرة اللامركزية، ومثلثات قائمة القائمة، للوصول إلى المتباين المجمع بالهندسة. فيها تصل المسافة بين المركزين إلى حوالي عشرة أجزاء وتسعة عشر دقيقة. {cite:zij-sabi-nallino-byblion p.79}.

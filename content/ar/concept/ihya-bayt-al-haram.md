@@ -2,8 +2,8 @@
 id: concept/ihya-bayt-al-haram
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/ihya-bayt-al-haram.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/ihya-bayt-al-haram.md}
 ---
 ## التعريف
 إهيا البيت المقدس. كلمة إهيا تعني إحياء الشيء؛ بالنسبة للفقهاء، إحياء بيت الله يعني إبقائه مأهولا بالحج، وبعضهم يشمل عمرة، يشبه المكان الممتلئ بالكائن الحي والمهمل بالأموات. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1879}

@@ -2,8 +2,8 @@
 id: event/ahwaz-shubha-ruling
 lang: en
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/ahwaz-shubha-ruling.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/event/ahwaz-shubha-ruling.md}
 ---
 ## Summary
 Al-Rashid had granted Ubayd Allah ibn al-Mahdi a land concession in sharecropping at al-Ahwaz. A doubt about it then arose, and al-Ma'mun ordered it to be examined. {cite:futuh-buldan-maarif-1407}

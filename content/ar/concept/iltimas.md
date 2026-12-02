@@ -2,8 +2,8 @@
 id: concept/iltimas
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/iltimas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/iltimas.md}
 ---
 ## التعريف
 إلتيماس هو البحث بالمعنى المعجمي؛ صيغته المتكررة تعني البحث مرارا وتكرارا. بالمعنى التقني هو طلب بين متساوين، حيث يكون من يطلب ومن طلب في نفس المكان. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3314}

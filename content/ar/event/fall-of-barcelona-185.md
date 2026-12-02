@@ -1,9 +1,9 @@
 ---
 id: event/fall-of-barcelona-185
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/fall-of-barcelona-185.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/fall-of-barcelona-185.md}
 ---
 ## نظرة عامة
 يذكر المقري أنه خلال الاضطرابات بين الحكم بن هشام وأعمامه، استهدف الفرنجة برشلونة واحتلوها في عام 185 ه. {cite:nafh-tib-maqqari p. 375}

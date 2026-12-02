@@ -2,8 +2,8 @@
 id: person/ibrahim-ibn-muflih
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/ibrahim-ibn-muflih.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ibrahim-ibn-muflih.md}
 ---
 ## نظرة عامة
 إبراهيم بن مفلىح، شيخ الحنبليين، رئيسهم وقائدهم القاضي في دمشق؛ من بين أعماله كتاب فضل الصلاة على النبي، كتاب الملكة، تفسير على المقني، وكتابة العبادة الإمام أحمد — معظمها ضاع في فتنة تيمور. {cite:shadharat-dhahab p. 30-31}

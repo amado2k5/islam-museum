@@ -2,8 +2,8 @@
 id: event/harun-ransoms-and-conquests
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/harun-ransoms-and-conquests.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/harun-ransoms-and-conquests.md}
 ---
 ## نظرة عامة
 ذكر السيوتي أن [[person/harun-al-rashid|الرشيد]] فدى الرومان في عام 189 ه، حتى لم يبق أي أسير مسلم في أراضيهم. {cite:tarikh-khulafa-minhaj-1434 p.463}

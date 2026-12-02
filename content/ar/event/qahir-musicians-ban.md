@@ -2,8 +2,8 @@
 id: event/qahir-musicians-ban
 lang: ar
 source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/event/qahir-musicians-ban.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/event/qahir-musicians-ban.md}
 ---
 ## موجز
 يذكر السويوطي في *تاريخ الخلفة*، أنه في عام 321 ه، الخليفة [[person/al-qahir-billah|القاهر بالله]] أمر بحظر المغنين واستهلاك النبيذ. {cite:tarikh-khulafa-minhaj-1434 p. 597-598}

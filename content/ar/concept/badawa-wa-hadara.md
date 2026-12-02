@@ -2,8 +2,8 @@
 id: concept/badawa-wa-hadara
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/badawa-wa-hadara.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/badawa-wa-hadara.md}
 ---
 ## نظرة عامة
 قرر ابن خلدون أن أجيال الصحراء ⁦(*بادو*)⁩ والأجيال المستقرة ⁦(*حضر*)⁩ طبيعية ولا مفر منها، لأن طرق كسب رزقهم تختلف. كان يرى أن الصحراء هي أصل الحضارة وأن المدن تتغذى بها، لأن الضروري يأتي قبل المرغوب والرفاهية. كان يرى أن الجيل العربي طبيعي في تركيبته، وأنهم الأكثر وحشية بين الناس، لأنهم مكرسون للجمال أكثر من الأغنام والماشية، ولذلك ذهبوا عميقا إلى الصحارى. كان يرى أن أهل الصحراء أقرب إلى الخير من السكان المستقرين، لأن الروح في طبيعتها الأولى مستعدة لتلقي ما يفرض عليه، بينما أرواح المستقرين ملونة بعادات جديرة باللوم بسبب وفرة الملذات التي يعانون منها. كان يرى أنهم أقرب إلى الشجاعة، لأن السكان المستقرين يثقون مهمة الدفاع إلى حكامهم، والحامية، والجدران، وبالتالي ينزلون إلى مستوى النساء والأطفال. {cite:muqaddima-ibn-khaldun p.114-122}.

@@ -1,9 +1,9 @@
 ---
 id: concept/halif-judicial-oath
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-01, source: content/fr/concept/halif-judicial-oath.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/halif-judicial-oath.md}
 ---
 ## موجز
 كلمة حليف تعني حرفيا القسم، وتعتمد أصل الكلمة على جذر يعني "العزم الثابت"؛ من الناحية التقنية، هو تأكيد قرار من خلال تسمية عنصر يبجل بشكل ثابت. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7245} أداء القسم أمام المحكمة يعني أن طرفا ما يتعهد بحل النزاع؛ وتستند هذه الممارسة إلى تعليمات النبي للمدعى عليه أن يقسم بالله، وعلى كلماته للأشعث بن قيس: "برهلك أو قسمه." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7245} يقسم الله أو صفاته اليمين الملزم، ويقسم من الآخرين أن الله محرم. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7245} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7246} القسم لا جدال فيه في مسائل الحقوق المالية؛ الطلب للحصول على الموافقة القانونية الإلهية لا يخضع للقسم، بينما الحقوق الخاصة غير المالية، مثل التشهير، الانتقام، الزواج، الطلاق، الإلغاء، والتحرير، تخضع للجدل بين المدارس الفكرية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7246} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7247} ترى الأغلبية أن القسم ينهي النزاع فورا لكنه لا يلغي الحق؛ ويرى المالكيون أنه يمنع أي دليل إضافي، إلا في حالة الاعتذار الصحيح. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7247} القسم يتعلق بالفعل نفسه، أو فعل الآخر بإنكار المعرفة؛ الحنفيون يميزون بين القسم المتعلق بالسبب وتلك المتعلقة بالنتيجة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7248} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7249} يتلقى القاضي القسم فقط إذا طلب المدعي ذلك، ويسرد الحنفيون خمس حالات ينطبق فيها دون طلب مسبق. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7249} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7250} أما بالنسبة للنية، فالقسم يتوافق مع نية المحلف عندما يكون الطرف المصاب، ومع نية الفاحص عندما يكون هو من ارتكب الضرر. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7250} تشير المقالة إلى مدخل "العهود" ⁦(أيمن)⁩ لمزيد من التفاصيل وينتهي عند المدخل التالي، حِلْف، في الصفحة 7251.

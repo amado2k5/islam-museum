@@ -2,8 +2,8 @@
 id: concept/zij-sabi-true-conjunction-from-the-lead-of-the-moon
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/concept/zij-sabi-true-conjunction-from-the-lead-of-the-moon.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/zij-sabi-true-conjunction-from-the-lead-of-the-moon.md}
 ---
 ## موجز
 يشرح البطاني كيف يتم إيجاد الاقتران الحقيقي من المتوسط: حيث ينظر المرء إلى الفرق بين موقعي الشمس والقمر. إذا تزامنا مع دقيقة واحدة، فهذا هو الوقت الحقيقي للاقتران؛ إذا اختلفتا، يؤخذ الفرق في الدرجات والدقائق، مع الفرق السادس والثامن، حسب أيهما أكبر. {cite:zij-sabi-nallino-byblion p.141}.

@@ -2,8 +2,8 @@
 id: person/azam-jan-khan
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/azam-jan-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/azam-jan-khan.md}
 ---
 
 مير أعظم جان خان ⁦(حوالي 1870 – 10 سبتمبر 1933)⁩ كان خان كلات من ديسمبر 1931 حتى وفاته. ولد لخداداد خان — وكانت والدته من قبيلة جيتشكي — وخدم في عهد والده كقائد لفوج المدفعية في كلات. عندما أطاح البريطانيون بوالده في 1893 وعرضوا عليه العرش الشاغر، رفض ذلك بكلمات لا تزال تحملها المصادر: "أب في السجن وفي المنفى، وابنه على العرش الشاغر؟" شارك والده في المنفى، واحتجز لفترة في لورالاي، وبعد إطلاق سراحه عمل كمساعد للوكيل السياسي في زوب. في 1922 أرسله أخوه محمود خان الثاني لحكم مكران كناظم، وعندما مرض محمود بشدة في 1920، كان قد جلب، بموافقة بريطانيا، لإدارة الدولة، وهو ما قام به لمدة حوالي سبعة عشر شهرا. {cite:wikipedia-azam-jan-khan-en} {cite:wikipedia-azam-jan-khan-ur} {cite:wikidata-azam-jan-khan}

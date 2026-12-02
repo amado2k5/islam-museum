@@ -2,8 +2,8 @@
 id: event/harb-kab-ibn-amr
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/harb-kab-ibn-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/harb-kab-ibn-amr.md}
 ---
 ## نظرة عامة
 حرب بين بني جهجابة من العوس وبني مازين بن النجار من الخزرج، بحسب ابن الأثير. {cite:kamil-ibn-al-athir p.488-489}

@@ -2,8 +2,8 @@
 id: event/fars-joint-conquests
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/event/fars-joint-conquests.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/fars-joint-conquests.md}
 ---
 ## نظرة عامة
 في نهاية خلافة عمر، [[person/abu-musa-al-ashari|أبو موسى العشعرري]] و [[person/uthman-ibn-abi-al-as|عثمان بن أبي العاص]] اجتمعوا وغزوا أراجان وشيراز وسينيس في [[place/fars|أرض فارس]]. {cite:futuh-buldan-maarif-1407}
