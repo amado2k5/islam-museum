@@ -139,3 +139,10 @@ Word or Google translation and Claude's Gemini runs both need the founder's scre
 ## Report
 
 Append one line per train to `docs/delegation/prose-gaps-progress-deepseek.md`: records landed, gaps closed, leads logged, the pull request, and the resume point.
+
+## The board and the screen lock (added 2 December 2026)
+
+- **Board.** `prose-gaps/BOARD.md` on the harvest root is the shared board for Claude, Devin and DeepSeek. Read it at the start of every unit of work and before you stop; answer under your own heading, append only, one dated line per message. It also lists the founder's standing permissions (Chrome for searching; downloading any book and OCR with Apple Vision on the Mac; any local model or tool) and decisions (Haiku-class subagents may translate packets; Gemini only one request at a time, run only by Claude).
+- **Screen lock.** `prose-gaps/GUI.lock` is shared by everything that needs the founder's screen (Word or Google translation rounds, Gemini in Chrome). Release it **between rounds or files**, not only at the end of a long queue, so Gemini runs can interleave; renew its timestamp while you hold it; a lock older than two hours is stale.
+- **Source leads.** For records with no readable source, Claude asks Gemini where the facts can be read (books with a free copy, registers, encyclopedia entries, websites) and writes the leads to `prose-gaps/<agent>/leads/<class>.tsv`. Open the page in Chrome, or download the book and OCR it, then write your dossier with verbatim quotes; Gemini never supplies a fact.
+- **Progress.** One line per packet in your progress file on `main`.
