@@ -2,19 +2,20 @@
 id: building/alamut-castle
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-2 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/building/alamut-castle.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-10-i18n)', model: 'SWE-2', run: 'devin-building-10-mt', source: 'content/ar/building/alamut-castle.md'}
 ---
 
-## Kesimpulan
-Benteng Alamut terletak di atas batu tinggi yang setengah pecah di jantung Pegunungan Alborz, hanya dua hari di timur laut Qazvin, dan menjadi terkenal sebagai pusat negara Nizari Ismaili, yang diperintah oleh kepala sekte, kadang dikenal sebagai Hashashin {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}.
+## Ringkasan
+Kastil [[place/alamut|Alamut]] di [[place/iran|Iran]], di Pegunungan Alborz, termasuk benteng-benteng historis yang diduduki Hasan bin Muhammad al-Shabih pada akhir abad kelima Hijriah, dan tetap menjadi lambang dakwah Isma'iliyah Nizarriyah hingga jatuhnya kepada Mongol pada abad ketujuh Hijriah; Wikidata mengklasifikasikannya sebagai kastil di Alborz, terkait dengan negara-negara Alawi dan negara Isma'iliyah Nizarriyah, serta tercantum dalam Daftar Warisan Dunia UNESCO dan monumen Warisan Nasional Iran {cite:wikidata Q4706020}.
 
-## Benteng Para Stoner
-Hassan al-Sabah, pendiri kelompok Hashashin, merebut Alamut pada tahun 483 H / 1090 M dan menjadikannya markas kelompok tersebut {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}. Alamut adalah pusat negara Syiah antara tahun 483 H/1090 M dan 654 H/1256 M, yang diperintah oleh kepala sekte Nizari Ismaili, yang wilayahnya tersebar tidak merata dari Levant hingga Iran timur {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}. Mongol menganeksasi Alamut pada tahun 654 H/1257 M, merebutnya kembali oleh Hashash pada tahun 673 H/1275 M, namun segera kehilangan Alamut {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}.
+## Ibnu Khaldun dan kaum Isma'iliyah
+Ibnu Khaldun dalam «Kitab al-Ibar» menjelaskan bahwa kaum Isma'iliyah dinamai karena paham imamah Isma'il, bahwa «pendapat-pendapat lama dan pendapat-pendapat baru» diserukan Hasan bin Muhammad al-Shabih pada akhir abad kelima dan ia merebut benteng-benteng di Syam dan Irak, dan dakwahnya tetap di benteng-benteng hingga kehancuran membaginya antara raja-raja Turki di Mesir dan raja-raja Tatar di Irak sehingga ia berkuasa {cite:tarikh-ibn-khaldun-ibar, kitab al-Ibar, discussion of the Ismaili sects}. Mengenai Sultan Jalaluddin — mengutip Ibnu al-Atsir — Ibnu Khaldun mencatat bahwa ia berangkat bersama pasukan ke negeri kaum Isma'iliyah «dari Alamut hingga Kurdkuh», menyapu mereka, menghancurkan dan membalas dendam {cite:tarikh-ibn-khaldun-ibar, akhbar al-Sultan Jalal al-Din ma'a al-Isma'iliyya}. Dalam berita peristiwa Tatar menuju Rayy, Ibnu Khaldun mencatat bahwa sultan pergi ke kastil Alamut dan mengepungnya; lalu Alaudin memohon perlindungan kepada Sultan Ghiyatsuddin dan ia mengabulkannya {cite:tarikh-ibn-khaldun-ibar, waqi'at al-Tatar ila al-Rayy}.
 
-## Sejarah selanjutnya
-Pada era Safawi, Alamut digunakan sebagai penjara negara, sehingga dinamai Benteng Oblivion {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}. Sisa-sisa dinding dan bangunannya masih berdiri hingga hari ini {cite:encyclopaedia-of-islam-2 cilt 1 s. 375}.
+## Lokasi dan klasifikasi
+Wikidata menempatkan kastil di Pegunungan Alborz di Iran, mengaitkannya dengan kaum Justani, dinasti-dinasti Alawi di Iran utara dan negara Isma'iliyah Nizarriyah, dan menentukan koordinatnya pada 36,4447 dan 50,5861 {cite:wikidata Q4706020}.
 
-## Catatan untuk Penyidik
-- Sumber cetak: Ensiklopedia Islam, Edisi Kedua, entri "ALAMUT" (Vol. 1, hlm. 375-376).
-- Sumber antara dan yang ditunjuk, Sejarah Ibn Khaldun, juga membahas Alamut dalam bab-bab Nizari-nya; entri ini mengandalkan cakupan kamus yang didokumentasikan halaman demi halaman.
+## Catatan untuk Peneliti
+- Sumber yang dibaca: «Kitab al-Ibar» karya Ibnu Khaldun, edisi Bayt al-Afkar ⁦(satu jilid, 2208 halaman, teks OCR tertulis rapat dengan urutan halaman yang saling bertumpuk di beberapa tempat)⁩; elemen Wikidata Q4706020.
+- Bagian tentang Hasan bin Muhammad al-Shabih terbaca dalam teks pindaian sebagai «pada akhir abad kelima» sesuai cetakan; ini mungkin merupakan bacaan OCR atau edisi untuk «akhir abad kelima»; teks menuliskannya dengan kehati-hatian khusus pada bagian ini.

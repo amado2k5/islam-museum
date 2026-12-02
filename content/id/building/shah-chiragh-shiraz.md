@@ -2,18 +2,17 @@
 id: building/shah-chiragh-shiraz
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-2 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/building/shah-chiragh-shiraz.md}
+translators: ['Devin subagent (prose-gaps building-10-i18n), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-10-i18n)', model: 'Devin', run: 'devin-building-10-mt', source: 'content/ar/building/shah-chiragh-shiraz.md'}
 ---
 
-## Kesimpulan
-Makam Ahmad ibn Musa di Shiraz, yang secara lokal dikenal sebagai Shah Cheragh, sangat dihormati oleh masyarakat Madinah dan disebutkan oleh Ibn Battuta {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}.
+## Ringkasan
+Kompleks Shah Cheragh di [[place/shiraz|Shiraz]] merupakan salah satu makam imam paling penting bagi kaum Syiah; dan sesuai dengan yang dicatat dalam arsip museum, kompleks ini mencakup makam Ahmad dan Muhammad, putra-putra Musa al-Kazim, yang merupakan makam utama Shiraz {cite:wikidata Q1957722}.
 
-## Pembesaran dan endowment
-Ibn Battuta secara khusus menyebut makam Ahmad ibn Musa, yang sangat dihormati oleh masyarakat Shiraz {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}. Lebih dari 1.400 Sharif, muda dan tua, menerima gaji, dan hakim, cendekiawan, serta bangsawan berkumpul di sana setiap malam {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}.
+## Makam dan Kota
+Wikidata mencatat Shah Cheragh sebagai tempat ziarah, Imamzadeh, dan kompleks arsitektural di Provinsi Shiraz, Iran, menempatkannya di kota Shiraz, serta memasukkannya ke dalam daftar situs budaya nasional Iran {cite:wikidata Q1957722}. Ringkasan arsip museum menggambarkan kompleks ini sebagai makam Ahmad dan Muhammad, putra-putra Musa al-Kazim, dan menyebutnya sebagai "makam utama" Shiraz — sebuah definisi yang tercatat dalam register museum namun tidak dikonfirmasi oleh sumber independen dalam sumber-sumber yang terdaftar.
 
-## Rekonstruksi selanjutnya
-Makam Ahmad bin Musa dikenal secara lokal sebagai Shah Cheragh dan dibangun kembali pada tahun 1506 M dan setelahnya, namun sekolah dan rumah tersebut sudah tidak ada lagi pada waktu itu {cite:encyclopaedia-of-islam-2 cilt 9 s. 488}.
-
-## Catatan untuk Penyidik
-- Sumber yang diterbitkan: Ensiklopedia Islam, Edisi Kedua, entri "SHĪRĀZ," vol. 9, hlm. 488.
+## Catatan untuk Peneliti
+- Sumber yang dicatat dalam arsip museum adalah "Zuhha al-Islam" karya Ahmad Amin ⁦(edisi Hindawi 2012)⁩. Buku ini merupakan studi sejarah intelektual; dan pencarian teksnya tidak menemukan entri mengenai Shiraz, Shah Cheragh, atau para kudusinya, sehingga tidak ada fakta yang diambil darinya.
+- Wikidata Q1957722 tidak mencantumkan tahun pembangunan kompleks; setiap detail mengenai fase arsitektur ⁦(seperti sayap perluasan Safawi)⁩ memerlukan sumber lain sebelum ditambahkan.

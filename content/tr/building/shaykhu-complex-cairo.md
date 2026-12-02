@@ -2,20 +2,21 @@
 id: building/shaykhu-complex-cairo
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-1 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/building/shaykhu-complex-cairo.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-10-i18n)', model: 'SWE-2', run: 'devin-building-10-mt', source: 'content/ar/building/shaykhu-complex-cairo.md'}
 ---
 
-## Sonuç
-Prens Şeyho Al-Omari El-Nasiri Camii [[place/cairo|Kahire]] Memlük dönemine ait ve Sultan Hasan döneminde üst düzey bir yetkili tarafından inşa edilen bir mimari kompleks olan cami, sütunlu çatılı salonların özelliklerini haç biçimli planla birleştirir {cite:archnet site/1508}.
+## Özet
+[[place/cairo|Kahire]]'deki Şeyhu Kompleksi — cami ve hankah birlikte — erken Memlük mimarisinin büyük eserlerinden biridir; Sultan Hasan döneminde önde gelen bir emir için 1349'da ⁦(750 H.)⁩ inşa edildi ve hypostyle ile haç planı özelliklerini birleştirir {cite:archnet site 1508} {cite:wikidata Q12780117}.
 
-## Kuruluş ve İnşaatçı
-Prens Şeyh Şeyh el-Umari el-Nasiri'nin Camii, Sultan Hasan döneminde yüksek rütbeli bir yetkili için 750 Hicri / 1349 yılında inşa edilmiştir ve Memlük mimarisinde (1250-1517) Arcanit olarak sınıflandırılmıştır. {cite:archnet site/1508}.
+## Plan ve mimari
+Kahire'de Şeriatu's-Salibe'de yükselen kompleksin dikdörtgen avlusu, kıble tarafında kemerli bir ibadet salonuna açılır; avlunun karşısında ise kemerli başka bir salon yer alır. Her iki yan taraf, tek bir sütunla desteklenen çift kemerli bir açıklık içeren bir niş taşır {cite:archnet site 1508} {cite:wikidata Q12780117}. Minare giriş revakının üzerinde yükselir ve kare tabandan sekizgen gövdeye geçişte prizmatik üçgenler kullanır {cite:archnet site 1508}. Archnet, sit alanını Memlük tarzı ⁦(1250-1517)⁩ kapsamında 1349 tarihli ⁦(750 H.)⁩ bir olayla tarihlendirir {cite:archnet site 1508}.
 
-## Grafik
-Cami, sütun çatılı salonların özelliklerini haç planıyla birleştirir: dikdörtgen avlunun Kible tarafında, sütunlarla kemerli bir kutsal alan bulunur ve avlunun karşısında başka bir sütunlu kemerli portiko bulunur {cite:archnet site/1508}. Plakanın her iki tarafı, sadece bir kolon tarafından desteklenen çift kemerli bir boşlukla doldurulmuştur {cite:archnet site/1508}. Minare, giriş kemerinin üzerinde yer alır ve kare tabandan sekizgen sapa geçmek için prizmatik üçgenler kullanılır {cite:archnet site/1508}.
+## Tamamlama yazıtı
+Giriş kapısındaki Memlük nesih yazıtı, «o caminin tamamlanması»nın yedi yüz elli yılın Ramazan ayında gerçekleştiğini kaydeder — yani caminin Ramazan 750 ⁦(1349)⁩ yılında tamamlandığını belirtir {cite:tei-epigraphie 1518}. Wikidata, kompleksin Memlük mimarisinde hem cami hem de hankah ⁦(eğitim kurumu)⁩ olduğunu, hamisini Şeyhu'nun üstlendiğini ve Eski İslam Şehri sınırları içinde yer alarak UNESCO mirası listesine girdiğini doğrular {cite:wikidata Q12780117}.
 
 ## Araştırmacılar İçin Notlar
-- Okunabilir kaynak: Archnet, site günlüğü 1508 (Wayback Machine anlık görüntüsü).
-- Arkenit, alanı cami, türbe ve dini alan olarak sınıflandırır; 'Prens Şeyho Cenaze Kompleksi' ve 'Prens Şeyho Camii' gibi alternatif isimlerden bahseder ve Kahire'deki ilgili bir mekâna olan 'Prens Şeyho Hanqah ve Kubbe' ile bağlantı verir.
-- Archnet, açıklamasında şu kişilere atıfta bulunacaktır: Behrens-Abouseif (1985, 1989), Ibrahim (1975), Jarrar ve ark. (1994) ve Kessler (1969).
+- İncelenen kaynaklar: Archnet kaydı 1508; TEI fişi 1518 ⁦(kompleks kapısı yazıtı)⁩; Wikidata öğesi Q12780117.
+- Kayıt ayrıca Hasan İbrahim Hasan'ın «Târîhü'l-İslâm»ını kaynak gösterir; dört OCR cildinde Emîr Şeyhu hakkında bir madde bulunamadığından ondan olgu alınmamıştır.
+- Yazıt metinleri, TEI fişinde basıldığı gibi aktarılmıştır.

@@ -2,16 +2,17 @@
 id: building/haram-fatima-masuma-qum
 lang: en
 source_lang: ar
-translators: []
-provenance: { generated_by: "Devin subagent (prose-gaps building)", model: "Devin", run: devin-building-2, source: "Wikimedia Commons file record; Wikidata item Q212110" }
+translators: ["Devin subagent (prose-gaps building-10), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-10)", model: "Devin", run: devin-building-10, source: "Wikidata Q212110; repo record summary.ar" }
 ---
 
 ## Summary
-The shrine of Fatima Masumeh in Qom is recorded in Wikidata as an imamzadeh (a shrine) and an Iranian national heritage site {cite:wikidata Q212110}; a Wikimedia Commons photograph record documents the muqarnas ceiling of an iwan in the Atabaki sahn of the shrine {cite:commons-qom-muqarnas}.
+The shrine of Sayyida Fāṭima al-Maʿṣūma in the city of Qom is one of the foremost Shia pilgrimage sites in Iran; Wikidata classifies it as an imamzadeh, a mausoleum, a cultural property and a religious site {cite:wikidata Q212110}. Its namesake is Fāṭima bint Mūsā al-Kāẓim — al-Maʿṣūma — whose grave is what made Qom a holy city for Shia Muslims {cite:wikidata Q212110}.
 
-## What the sources record
-The Commons file record places the Fatima Masumeh Shrine in Qom, Iran, and shows the decorated ceiling of an iwan in the Atabaki courtyard {cite:commons-qom-muqarnas}. Wikidata records it as an imamzadeh (a shrine) in Qom and an Iranian national heritage site {cite:wikidata Q212110}.
+## The city and the shrine
+Wikidata locates the shrine in Qom, names Fāṭima bint Mūsā as its patron and dedicatee, records a religion claim of Shia Islam, and lists it among Iranian National Heritage sites {cite:wikidata Q212110}. The sources attached to this record supply no detailed history of the shrine itself; the text stays at the level of the Wikidata entry and the museum record's summary.
 
 ## Curatorial notes
-- Sources: Wikimedia Commons file page for the Atabaki sahn iwan photograph; Wikidata item Q212110.
-- The assigned medieval source, al-Duha al-Islam, does not cover this monument; this entry is intentionally thin and awaits a dedicated architectural or historical source.
+- The book source on the record is Aḥmad Amīn, *Ḍuḥā al-Islām* (Hindawi 2012). It is an intellectual and religious-history survey; a full-text search of its OCR finds no entry on Qom, Fāṭima al-Maʿṣūma or her shrine, so no fact was taken from it.
+- Wikidata Q212110 records no construction date for the shrine; the prose asserts only what is attested. Details such as phases of expansion need another source before being added.

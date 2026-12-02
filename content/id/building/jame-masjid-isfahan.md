@@ -2,25 +2,24 @@
 id: building/jame-masjid-isfahan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (devin-building-1 lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/building/jame-masjid-isfahan.md}
+translators: ['Devin subagent (SWE-2), machine translation, not read by a human']
+status: { review: draft }
+provenance: {generated_by: 'Devin subagent (prose-gaps building-10-i18n)', model: 'SWE-2', run: 'devin-building-10-mt', source: 'content/ar/building/jame-masjid-isfahan.md'}
 ---
 
-## Kesimpulan
-Masjid Isfahan, 340 kilometer ke selatan [[place/tehran|Teheran]], ekspresi arsitektur terbaik dari pemerintahan Seljuk di Persia (1038-1118 M), dan tata letaknya berkembang selama berabad-abad sehingga para sejarawan arsitektur menganggapnya sebagai mahakarya arsitektur bata {cite:archnet site/1621}.
+## Ringkasan
+Masjid Jami' di [[place/isfahan|Isfahan]] adalah ungkapan arsitektur menonjol atas pemerintahan Seljuk di Persia ⁦(1038-1118)⁩; pada 1051 Isfahan menjadi ibu kota Seljuk pada masa Tughril Beg, dan Masjid Jami' termasuk proyek arsitektur pertama yang megah dalam kekaisaran mereka {cite:archnet site 1621}. Wikidata mencatatnya sebagai Masjid Jami' Isfahan, situs Warisan Dunia UNESCO, dengan klaim gaya arsitektur yang membentang dari periode Abbasiyah hingga Safawiyah {cite:wikidata Q1256501}.
 
-## Pendirian dan Konteks
-Isfahan menjadi ibu kota Seljuk pada tahun 1051 M setelah Tughril Beg menaklukkannya; Seljuk adalah pembela Muslim Sunni dan bertujuan memulihkan Kekhalifahan Abbasiyah, dengan masjid ini menjadi proyek arsitektur besar pertama mereka {cite:archnet site/1621}. Seljuk merencanakan pusat kota dan alun-alun mereka dekat Masjid Al-Qa'im, dan Shah Abbas kemudian melampaui pusat tersebut dengan alun-alun yang dibangunnya pada tahun 1602 M {cite:archnet site/1621}. Para sejarawan berbeda pendapat mengenai kondisi masjid pada era Seljuk: Yaqut al-Hamawi melaporkan bahwa masyarakat Isfahan terpaksa merobohkannya pada tahun 1051 M karena kekurangan kayu, sementara Nasir Khusraw menceritakan bahwa masjid ini "besar dan megah" sekitar tahun 1052 M {cite:archnet site/1621}. Sudah pasti bahwa masjid yang lebih tua dengan kolom-kolom yang berasal dari abad ke-10 sudah ada di lokasi ini sebelum penaklukan {cite:archnet site/1621}.
+## Dari denah hypostyle ke denah empat iwan
+Archnet mencatat bahwa sebelum penaklukan Seljuk, sebuah masjid Jumat berdenah hypostyle dari abad kesepuluh sudah berdiri di lokasi tersebut; denah berkembang dari halaman hypostyle ⁦(65 × 55 m)⁩ menjadi denah empat iwan yang mapan pada abad kedua belas dengan penambahan empat iwan, dua ruang berkubah di selatan dan utara, serta dua menara {cite:archnet site 1621}.
 
-## Rencana dan piringnya
-Rencana ini berkembang dari Muscat dengan kolom dan halaman dalam berbentuk persegi panjang (65 x 55 meter) yang dikelilingi oleh aula doa yang terdiri dari kolom melingkar yang didukung oleh atap kayu, menjadi rencana empat iwan yang didirikan pada abad kedua belas setelah menambahkan empat iwan, dua kubah, dan menaranya {cite:archnet site/1621}. Portiko dua lantai yang mengelilingi halaman ditambahkan sekitar 1447 m, menggantikan portiko satu lantai dan menyatukan elemen-elemen halaman. {cite:archnet site/1621}. Masjid ini dikenal karena penyatuan ke dalam struktur kota melalui banyak gerbangnya, sehingga mustahil untuk mengelilinginya karena batas-batas yang kabur dan tidak adanya tembok yang jelas {cite:archnet site/1621}. Piring dengan portiko dua tingkat berbentuk layar yang dihiasi dengan bata berlapis kaca bermotif bunga dan geometris berwarna biru tua, terang, putih, dan kuning {cite:archnet site/1621}.
+## Kubah-kubah Seljuk
+Pada 1086-1087, Nizam al-Mulk, wazir Sultan Maliksyah Abu al-Fath, memerintahkan pembangunan ruang berkubah ⁦(sisi 15 m, tinggi sekitar 30 m)⁩ di sisi barat daya sebagai bagian dari rekonstruksi; kubah poligonnya bertumpu pada zona transisi muqarnas yang ditopang delapan pilar masif milik masjid lama, sehingga menjadi teladan bagi masjid-masjid kemudian di Ardistani, Qazvin, dan Zavara {cite:archnet site 1621}. Atas perintah Taj al-Mulk, kubah timur laut dibangun pada 1088-1089 untuk Terkan Khatun, istri Maliksyah; ia lebih kecil dari kubah barat daya dan bertumpu pada dasar persegi dari pilar-pilar masif dengan zona transisi segi delapan {cite:archnet site 1621}.
 
-## Kubah dan iwans
-Keempat iwan tersebut tidak setara: yang paling terkenal adalah iwan barat daya yang dicat dengan marqabin, disebut 'Mastaba al-Sayyid,' yang dibangun ulang sepenuhnya antara tahun 1940-an dan 1950-an, sementara iwan tenggara (Mastaba al-Talmid) memiliki dekorasi Safavid {cite:archnet site/1621}. Aula doa di antara para iwan menutupi area beratap di Muscat dengan kolom-kolom yang sebagian besar berasal dari abad kedua belas, dan menampilkan kubah bata tertutup inovatif yang mencakup kubah beralur yang menyerupai yang terdapat di [[place/cordoba|Masjid Agung Cordoba]] {cite:archnet site/1621}.
+## Penambahan kemudian
+Madrasa Muzaffariyah ditambahkan di sisi tenggara pada abad keempat belas, dikenal secara lokal sebagai iwan Umar ⁦(Suffa-i Umar)⁩, dan menonjol karena hiasan faience mosaiknya; sebuah prasasti keramik di dalam iwan mencatat pekerjaan bertanggal 768 H ⁦(1366-1367)⁩ oleh Murtadla bin al-Hasan al-Abbasi az-Zainabi «pada masa pemerintahan Sultan Mahmud» {cite:archnet site 1621} {cite:tei-epigraphie 905} {cite:tei-epigraphie 906}. Wikidata menyebut Sultan Mahmud Muzaffari ⁦(memerintah 1358-1374)⁩ sebagai pelindung madrasa, dan prasasti keramik di pintu selatan madrasa bertanggal 776 H ⁦(1374-1375)⁩ diatributkan kepada Qutbuddin Syah Mahmud {cite:tei-epigraphie 1075}. Prasasti mihrab di iwan yang sama bertanggal 778 H ⁦(1376-1377)⁩ dengan segel «Kuhyar al-Abrquhi» {cite:tei-epigraphie 1099}. Deretan lengkung ganda ⁦(sekitar 1447)⁩ di sekitar halaman menggantikan deretan lengkung tunggal aslinya {cite:archnet site 1621}.
 
-## Penambahan selanjutnya
-Tambahan dari luar lingkungan aslinya dimasukkan ke dalam masjid: Sekolah Muzaffariyya di tenggara (22 x 26 meter), aula salat Timurid di barat daya (32 x 32 meter), dan aula Safavid besar di baratnya (32 x 48 meter) dengan kubah tong lebar yang hampir menjulang dari tanah {cite:archnet site/1621}.
-
-## Catatan untuk Penyidik
-- Sumber yang dapat dibaca: Archnet, log situs 1621 (snapshot Wayback Machine).
-- Archnet akan merujuk dalam pernyataannya pada: Blair, Bloom, Byron, Galdieri, Golombek, Wilber, Grabar, Haji-Qasami, dan Yeomans.
+## Catatan untuk Peneliti
+- Sumber yang dibaca: catatan Archnet nomor 1621; kartu TEI 905, 906, 1075, 1099 ⁦(prasasti iwan Umar dan madrasa Muzaffariyah)⁩; item Wikidata Q1256501.
+- Arsip juga mencatat sumber «Mu'jam al-Buldan» karya Yaqut; baik OCR pindaian 1907 maupun ekstraksi OpenITI tidak menghasilkan entri Isfahan yang dapat dibaca, sehingga Mu'jam tidak dikutip langsung dalam prosa — Archnet mengutip Yaqut secara tidak langsung tentang peristiwa pembangunan ulang 1051.
+- Teks prasasti disalin dari kartu TEI sebagaimana tercetak.
