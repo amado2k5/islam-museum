@@ -2,11 +2,18 @@
 id: person/ali-al-rimawi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ali-al-rimawi.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Haiku 5.5 translator subagent", model: claude-haiku-5-5, run: claude-person-15-translate, source: "al-Zirikli, al-A'lam (OpenITI text)" }
+status: { review: published }
 ---
 ## Resumen
 
-Ali al-Rimawi (1860–1919) fue un poeta, periodista y jurista palestino, nacido en Jerusalén en una familia cuya nisba deriva de Bayt Rima, al noroeste de la ciudad.{cite:wikipedia-ali-al-rimawi-ar}{cite:wikidata-ali-al-rimawi} Formado en al-Azhar en El Cairo, enseñó jurisprudencia y árabe en la escuela Ma'arif de Jerusalén y editó la sección árabe del periódico al-Quds y luego la revista al-Najah durante dos años.{cite:wikipedia-ali-al-rimawi-ar}
+Ali al-Rimawi (1860–1919) fue un poeta, periodista y jurista palestino, nacido en Jerusalén en una familia cuya nisba deriva de Bayt Rima, al noroeste de la ciudad.{cite:wikipedia-ali-al-rimawi-ar}{cite:wikidata-ali-al-rimawi} Formado en al-Azhar de El Cairo, enseñó derecho y árabe en la escuela al-Ma'arif de Jerusalén, dirigió la sección árabe del diario al-Quds y, durante dos años, fue redactor del diario al-Najah.{cite:wikipedia-ali-al-rimawi-ar}
 
-Su poesía, en un estilo clásico, trataba temas religiosos, nacionales y sociales, y fue miembro de la misión académica levantina en Estambul.{cite:wikipedia-ali-al-rimawi-ar} Murió en Jerusalén en 1919.{cite:wikipedia-ali-al-rimawi-ar}{cite:wikidata-ali-al-rimawi}
+Su poesía, en un lenguaje clásico influido por la tradición, trató temas religiosos, nacionales y sociales; fue miembro de la misión científica levantina a Estambul.{cite:wikipedia-ali-al-rimawi-ar} Murió en Jerusalén en 1919.{cite:wikipedia-ali-al-rimawi-ar}{cite:wikidata-ali-al-rimawi}
+
+## En al-Zirikli: orígenes y familia
+Ali ibn Mahmud al-Rimawi; al-Zirikli sitúa su vida entre 1277 y 1337 AH, equivalentes a 1860-1919 d. C. {cite:al-aalam vol. 5 p. 20} Al-Zirikli lo describe como un excelente poeta palestino cuya fama creció poco antes y durante la Primera Guerra Mundial; nació y murió en Jerusalén. {cite:al-aalam vol. 5 p. 20} Su familia procedía de Alepo; sus antepasados se trasladaron desde allí a Palestina en tiempos de Saladino el Ayubí y fueron conocidos como los halabiyyun (los alepinos). {cite:al-aalam vol. 5 p. 20} Algunos de ellos se establecieron en Bayt Rima, al noroeste de Jerusalén, en la comarca de Bani Zayd, y tomaron de allí su nisba. {cite:al-aalam vol. 5 p. 20}
+
+## Su labor
+Estudió en al-Azhar, en Egipto, y fue nombrado profesor de derecho y árabe en la escuela al-Ma'arif de Jerusalén. {cite:al-aalam vol. 5 p. 20} Fue redactor de la sección árabe del periódico oficial al-Quds al-Sharif y dirigió durante dos años el diario al-Najah. {cite:al-aalam vol. 5 p. 20} Al-Zirikli dice que le escribió diciendo que trabajaba en reunir su diván, y añade: quizá lo completó. {cite:al-aalam vol. 5 p. 20}

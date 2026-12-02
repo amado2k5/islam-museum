@@ -2,13 +2,19 @@
 id: person/ibn-al-kharrat
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-al-kharrat.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Haiku 5.5 translator subagent", model: claude-haiku-5-5, run: claude-person-15-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
-
 ## Ringkasan
-Abu Muhammad Abd al-Haqq ibn Abd al-Rahman ibn Abd Allah al-Azdi al-Ishbili, dikenal sebagai Ibn al-Kharrat. Shadharat al-Dhahab menggambarkannya sebagai seorang penghafal dan salah satu tokoh terkemuka. {cite:shadharat-dhahab p. 751}
+Abu Muhammad Abd al-Haqq bin Abd al-Rahman bin Abdullah al-Azdi al-Isybili, dikenal sebagai Ibnu al-Kharrat. Syadharat al-Dhahab menggambarkannya sebagai seorang penghafal (hafiz) dan salah satu ulama terkemuka. {cite:shadharat-dhahab p. 751}
 
-Di antara karya-karyanya adalah: Al-Ahkam Al-Kubra wa al-Sughra, Al-Jamma' bayn al-Sahihayn, Kitab al-Gharibin fi al-Lugha, dan Kitab al-Jama' bayn al-Sunnah. Ia menetap di Bejaia dan menjadi pengkhotbahnya. {cite:shadharat-dhahab p. 751}
+Di antara karyanya adalah *al-Ahkam al-Kubra* dan *al-Ahkam al-Sughra*, *al-Jam' bayna al-Sahihayn* (Penggabungan Dua Sahih), *Kitab al-Gharibayn* tentang bahasa, dan *Kitab al-Jam' bayna al-Sunnah*. Ia menetap di Bejaia dan memegang jabatan khatib di sana. {cite:shadharat-dhahab p. 751}
 
-Ia meninggal di sana di Rabi' al-Thani pada tahun 582 H pada usia tujuh puluh satu tahun, setelah mengalami kesulitan dari negara. Sumber menggambarkannya sebagai sosok yang puas, rendah hati, dan ditandai dengan kebenaran, kesalehan, dan ketaatan pada Sunnah. {cite:shadharat-dhahab p. 751}
+Ia wafat di sana pada Rabi' al-Akhir 582 H dalam usia tujuh puluh satu tahun, setelah mengalami ujian dari penguasa. Sumber itu menggambarkannya sebagai orang yang qana'ah dan menjaga diri, dikenal atas kesalehan, kehati-hatian, dan keteguhannya pada sunnah. {cite:shadharat-dhahab p. 751}
+
+## Menurut az-Zirikli: keilmuannya
+Abd al-Haqq bin Abd al-Rahman bin Abd Allah al-Azdi al-Isybili, Abu Muhammad; az-Zirikli menanggalkan hidupnya 510–581 H, yang setara dengan 1116–1185 M. {cite:al-aalam vol. 3 p. 281} Az-Zirikli memasukkannya ke dalam ulama Andalusia: seorang fakih dan hafiz yang alim tentang hadis, cacat-cacatnya dan para perawinya, yang juga ikut dalam sastra dan menggubah syair. {cite:al-aalam vol. 3 p. 281}
+
+## Karya dan wafat
+Di antara kitabnya adalah *al-Mu'tall min al-Hadith* dan *al-Ahkam asy-Syar'iyyah* dalam tiga kitab: besar, kecil, dan sedang. {cite:al-aalam vol. 3 p. 281} Termasuk pula *al-Jami' al-Kabir* dan sebuah kitab besar tentang kata-kata langka dalam Al-Qur'an dan hadis, serta banyak lainnya. {cite:al-aalam vol. 3 p. 281} Az-Zirikli menyebutkan bahwa ia ditimpa suatu ujian dan wafat di Bijaya setelahnya. {cite:al-aalam vol. 3 p. 281}

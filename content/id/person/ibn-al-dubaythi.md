@@ -2,8 +2,15 @@
 id: person/ibn-al-dubaythi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-al-dubaythi.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Haiku 5.5 translator subagent", model: claude-haiku-5-5, run: claude-person-15-translate, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
 ## Ringkasan
-Abu Abdullah Muhammad ibn Sa'id ibn Abi Talib Yahya ibn Abi al-Hasan Ali ibn al-Musa'id al-Sa'di, yang dikenal sebagai Ibn al-Dubaythi, seorang ahli hukum Shafi'i, adalah seorang sejarawan Wasit, yang dinamai menurut Dubaythi, sebuah desa dekat Wasit, yang berasal dari Kanja. Ia mendengarkan hadits secara mendalam, mengomentari komentar yang berguna, dan memiliki cerita-cerita bagus yang ia ceritakan dan gunakan dalam percakapannya. Ia termasuk di antara para penghafal hadis yang terkenal dan mulia dalam hadis, nama-nama naratornya, dan sejarahnya. Ia menulis sebuah buku yang ia jadikan sebagai pelengkap sejarah Baghdad. {cite:wafayat-ayan}
+Abu Abdullah Muhammad bin Sa'id bin Abi Talib Yahya bin Abi al-Hasan Ali bin al-Musa'id as-Sa'di, dikenal sebagai Ibnu ad-Dubaythi; seorang fakih Syafi'i dan sejarawan Wasit. Namanya merujuk pada desa Dubaytsa di sekitar Wasit, dan asalnya dari Kanja. Ia banyak mendengar hadis, menulis catatan-catatan yang berguna, dan memiliki kisah-kisah menarik yang ia sampaikan dalam percakapannya. Dalam bidang hadis, nama-nama perawinya, dan sejarah, ia termasuk para hafiz yang masyhur dan tokoh-tokoh terkemuka. Ia menyusun sebuah kitab yang menjadi lanjutan (dzayl) atas *Tarikh Baghdad*. {cite:wafayat-ayan}
+
+## Menurut az-Zirikli: nama dan kehidupannya
+Muhammad bin Sa'id bin Yahya, Abu Abd Allah, dikenal sebagai Ibnu ad-Dubaythi; az-Zirikli menanggalkan hidupnya 558–637 H, yang setara dengan 1163–1239 M, dan menyebutnya sejarawan dan salah seorang penghafal hadis. {cite:al-aalam vol. 6 p. 139} Ia berasal dari Wasit, nisbahnya merujuk kepada Dubaytha di wilayah itu, dan ia wafat di Baghdad. {cite:al-aalam vol. 6 p. 139}
+
+## Karya
+Ia menulis lanjutan (dzayl) atas sejarah as-Sam'ani, sebagai pelengkap *Tarikh Baghdad* karya al-Khatib, dalam empat jilid; az-Zirikli menyebutkan bahwa ia melihat jilid pertamanya dalam bentuk naskah. {cite:al-aalam vol. 6 p. 139} Ad-Dzahabi meringkasnya dalam *al-Mukhtasar al-Muhtaj Ilayhi*, yang jilid pertamanya telah tercetak; Ibnu ad-Dubaythi juga menulis sejarah Wasit yang besar (*Tarikh Wasit*). {cite:al-aalam vol. 6 p. 139}
