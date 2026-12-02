@@ -6,8 +6,8 @@ names:
 gender: male
 roles: [jurist, scholar]
 traditions: [sunni]
-born: { edtf: "1310", hijri: "0710", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1380", hijri: "0782", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1302", hijri: "0701", calendar: julian, precision: year, status: tradition, note: "al-Zirikli: 701-782 AH = 1302-1381 CE {cite:al-aalam vol. 5 p. 140}; the encyclopaedia first cited on this record gives 710 AH, stated on the page.", sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1380", hijri: "0782", calendar: julian, precision: year, status: tradition, note: "Also al-Zirikli {cite:al-aalam vol. 5 p. 140}; Ibn al-Imad lists the death under 783 AH {cite:shadharat-dhahab vol. 8 p. 483}, stated on the page.", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam, source/shadharat-dhahab] }
 summary:
   ar: "عالم غرناطي من علماء الأندلس في القرن الثامن الهجري."
   en: "A scholar of Granada and of al-Andalus in the eighth century AH."
@@ -24,7 +24,7 @@ story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
   - { type: lived_in, target: place/al-andalus, confidence: low, note: "Associated with الأندلس per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3

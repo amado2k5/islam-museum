@@ -23,7 +23,7 @@ relations:
   - { type: sibling_of, target: person/ahmad-al-mansur-al-sadi, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: allied_with, target: polity/ottoman-empire, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: opposed, target: person/sebastian-i-portugal, sources: [source/dawlat-uthmaniyya-salabi] }
-sources: [source/dawlat-uthmaniyya-salabi, source/wikidata]
+sources: [source/dawlat-uthmaniyya-salabi, source/wikidata, source/al-aalam]
 external_ids: { wikidata: "Q288713", viaf: "165636264" }
 provenance:
   layer: own-research

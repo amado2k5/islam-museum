@@ -15,3 +15,6 @@ Abu al-Ma'ali gathered Bedouins of the Banu Kilab and sent them after him with Q
 
 ## Notes for researchers
 - The page is based on Ibn al-Athir's account alone; a second source is needed. His poetry is not covered here.
+
+## The year of his death
+His death year is given two ways. Ibn al-Athir puts the killing in Rabi al-Akhir 361 AH {cite:kamil-ibn-al-athir p.433}; al-Zirikli gives his years as 320-357 AH (932-968 CE) {cite:al-aalam vol. 2 p. 155}. The museum's data record follows 357 AH, where al-Zirikli and Wikidata agree, and this page reports Ibn al-Athir's 361 as his account.

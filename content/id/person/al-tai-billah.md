@@ -19,3 +19,6 @@ Al-Dhahabi berkata dalam apa yang diceritakan oleh Al-Suyuti: Al-Muti' dan putra
 Al-Suyuti mengatakan bahwa kekhalifahan tidak melemah pada zaman siapa pun sebanyak pada zamannya, dan masalah seorang sultan tidak sekuat komando 'Adud al-Dawla {cite:tarikh-khulafa-minhaj-1434 p.626-630}.
 
 Ada perbedaan antara kedua sumber tersebut mengenai nama keluarga ibunya dan garis keturunannya dengan Al-Muti' atau Al-Mustakfi, dan diperlukan sumber tambahan.
+
+## Kunyahnya
+Kunyahnya disebutkan dengan dua cara. Al-Suyuti menyebut Abu Bakr {cite:tarikh-khulafa-minhaj-1434 p.624}; al-Zirikli menyebutnya Abu al-Fadl, menuliskan namanya Abd al-Karim ibn al-Fadl al-Muti' li-Llah ibn al-Muqtadir, dan tahun hidupnya 317-393 H (929-1003 M) {cite:al-aalam vol. 4 p. 53-54}. Halaman ini mempertahankan Abu Bakr sebagai bentuk al-Suyuti dan melaporkan bentuk al-Zirikli sebagai milik al-Zirikli.
