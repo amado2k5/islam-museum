@@ -2,11 +2,17 @@
 id: event/ali-muawiya-truce-40
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (bing.com/translator paste loop, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-ur-2026-12-01, source: content/ar/event/ali-muawiya-truce-40.md}
+translators: ['Microsoft Translator (bing.com text endpoint, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Bing Translator)', model: microsoft-translator, run: bing-web-ur-2026-12-02, source: content/ar/event/ali-muawiya-truce-40.md}
 ---
 ## مختصر
-سن 40 ہجری میں [[person/ali-ibn-abi-talib|علی بن ابی طالب]] اور [[person/muawiya-ibn-abi-sufyan|معاویہ بن ابی سفیان]] کے درمیان جنگ کی صورتحال پر طویل مکاتبات کے بعد صلح ہوئی۔ {cite:kamil-ibn-al-athir vol. 2 p. 735}
+سن 40 میں [[person/ali-ibn-abi-talib|علی بن ابی طالب]] اور [[person/muawiya-ibn-abi-sufyan|معاویہ بن ابی سفیان]] کے درمیان طویل خطوط و کتابت کے بعد جنگ کے معاملے میں مفاہمت ہوئی۔ {cite:kamil-ibn-al-athir vol. 2 p. 735} اس کے شرائط میں یہ تھا کہ علی کے پاس [[place/iraq|عراق]] ہو اور معاویہ کے پاس [[place/al-sham|الشام ⁦(عظیم تر شام)⁩]]۔ {cite:kamil-ibn-al-athir vol. 2 p. 735} اور یہ کہ کوئی بھی ایک دوسرے کے ملک میں چھاپہ مارنے نہ جائے۔ {cite:kamil-ibn-al-athir vol. 2 p. 735}
 
-## شرائط
-اورعلی کے پاس عراق تھا، اورمعاویہ کے پاس شام، اوران دونوں میں سے کوئی بھی دوسرے کے علاقے میں غارت کاری کے لیے داخل نہیں ہوتا تھا۔ {cite:kamil-ibn-al-athir vol. 2 p. 735}
+## اسی سال میں خفیہ فوجی مہم
+اور اسی سال معاویہ نے [[person/busr-ibn-abi-artat|بسر بن ابی ارتاطہ]] کو بھیجا، جو عامر بن لؤی سے تھا، تین ہزار کے ساتھ، اور وہ روانہ ہوا حتیٰ کہ پہنچا [[place/medina|مدینہ]]، جہاں [[person/abu-ayyub-al-ansari|ابو ایوب انصاری]] علی کا عامل تھا، تو وہ بھاگا اور علی کے پاس [[place/kufa|کوفہ]] آیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 732} بسر شہر میں داخل ہوا اور کسی نے اس سے لڑائی نہیں کی۔ {cite:kamil-ibn-al-athir vol. 2 p. 732} پھر بسر یمن کی طرف روانہ ہوا، اور وہاں عبید اللہ بن العباس علی کا عامل تھا، اس سے بھاگ کر علی کے پاس کوفہ پہنچا، اور اس کے اس سفر میں یمن میں علی کے کچھ شیعہ نے بسر کو قتل کر دیا۔ {cite:kamil-ibn-al-athir vol. 2 p. 732} {cite:kamil-ibn-al-athir vol. 2 p. 733} خبر علی تک پہنچی، تو اس نے [[person/jariya-ibn-qudama|جریہ ابن قدامہ السعدی]] کو دو ہزار افراد کے ساتھ بھیجا، اور وہیب بن مسعود کو دو ہزار کے ساتھ بھیجا۔ {cite:kamil-ibn-al-athir vol. 2 p. 733} جاریہ روانہ ہوا حتیٰ کہ پہنچا [[place/najran|نجران]]، وہاں عثمان کے کچھ شیعہ کو قتل کیا، اور بسر اور اس کے ساتھی اس سے بھاگ گئے۔ {cite:kamil-ibn-al-athir vol. 2 p. 733} اور کہا گیا کہ بسر کی حجاز کی طرف روانگی سنہ 42 ہجری میں ہوئی، وہ مدینہ میں ایک ماہ رکا تاکہ لوگوں کا جائزہ لے، اور اسے کسی سے یہ نہ کہا جائے کہ اس نے عثمان کے خون میں شریک ہونے کے علاوہ کسی کو نہیں مارا۔ {cite:kamil-ibn-al-athir vol. 2 p. 735}
+
+## شرائط اور جو چیز خبر میں ذکر نہ کی گئی
+خبر نہ اس نے سنایا جس نے صلح کی درخواست کی تھی اور نہ اس نے جس نے اس کا عقد کیا تھا، نہ اس میں کوئی مدت، نہ کوئی کتابت، نہ کوئی گواہ ذکر کیا گیا، اور نہ اس شرط کے علاوہ کوئی شرط تھی: عراق علی کے لیے، شام معاویہ کے لیے، اور دونوں ملکوں کے درمیان غارتگری بند کی جائے۔ {cite:kamil-ibn-al-athir vol. 2 p. 735}
+
+## اس خبر کے بارے میں
+متن جلد دوم، صفحہ 732-733 اور صفحہ 735 میں دار الکتاب العربی 2012 کے ایڈیشن میں ہے، اور اس میں مفاہمت کی خبر ایک ہی جملے میں ہے جو سنت کی خبروں میں شامل ہے، اور یہ سال چالیس کی سنت کی خبر میں مختصر انداز میں موجود ہے، ساتھ ہی کہا گیا ہے کہ یہ سال 42 تھا۔ {cite:kamil-ibn-al-athir vol. 2 p. 735} اس میں مفاہمت کے بارے میں کوئی کتاب نہیں ہے اور نہ ہی اس پر دستخط کرنے والوں کا نام ہے، اور خبر کی تفصیل میوزیم کے ریکارڈ میں اس کی شرائط کے مطابق ہے۔ {cite:kamil-ibn-al-athir vol. 2 p. 735}
