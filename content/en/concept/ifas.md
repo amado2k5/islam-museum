@@ -2,19 +2,20 @@
 id: concept/ifas
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ifas.md}
 ---
-## Summary
-In the lexicon, ifas is the container in which money is kept, of leather or cloth, and it is also the cap of a bottle. As a term it is the container in which found property is kept {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11668}.
+## Ringkasan
+Dalam kamus, IFAS adalah wadah tempat uang disimpan dalam kulit atau kain, dan juga merupakan tutup botol. Sebagai istilah, ini adalah wadah tempat properti yang ditemukan disimpan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11668}.
 
-## The ifas as a mark
-The ifas is one of the marks by which found property is recognised, on the basis of a prophetic instruction to know the tie and the container, announce the find for a year, and then keep it or let it go {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11669}.
+## IFAS sebagai merek
+Ephas adalah salah satu tanda yang mengenali properti yang ada, berdasarkan instruksi ramalan untuk mengetahui ikatan dan wadah, mengumumkan penemuan selama setahun, lalu menyimpan atau meninggalkannya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11669}.
 
-## Knowing the marks
-Most jurists hold that knowing the ifas alone does not suffice; it must be joined with the other marks, such as the tie, the weight, the number and the kind, or most of them {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11669} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11670}.
+## Mengetahui tanda-tandanya
+Sebagian besar ahli hukum percaya bahwa mengetahui Ephas saja tidak cukup; harus dikaitkan dengan tanda-tanda lain, seperti afinitas, berat, jumlah, dan spesies, atau sebagian besar {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11669} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11670}.
 
-## The Maliki view
-A claimant who knows the ifas and the tie is given the find without oath, on the prevailing view; one who knows only the ifas is not given it at once, and Asbagh requires an oath from one who knows the count and weight {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11670}.
+## Sudut Pandang Maliki
+Penggugat yang mengetahui EVAS dan seri diberikan penemuan tanpa pembagian, menurut pendapat yang berlaku; sedangkan bagi mereka yang hanya mengetahui EVAS mereka tidak langsung diberikan sumpah, dan agen meminta sebagian dari mereka yang tahu penghitungan dan berat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11670}.
 
-## Where to look further
-Found property is treated under «luqta» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11670}.
+## Lokasi Pencarian
+Properti yang ditemukan sedang diproses di bawah klasifikasi 'Snapshot' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11670}.

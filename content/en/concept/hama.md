@@ -2,14 +2,15 @@
 id: concept/hama
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hama.md}
 ---
 
-## Summary
-The hama is one of the beliefs of the Jahiliyya that The Sealed Nectar lists together with [[concept/tiyara|omen-taking (tiyara)]] and contagion. They believed that a slain man would not be at rest until his blood was avenged, and that his soul would become a hama, an owl, which flies over the wilderness crying "Sada, sada" or "Give me to drink, give me to drink". Once he was avenged, it would settle and rest {cite:mubarakpuri-raheeq p.38} {cite:sahih-al-bukhari 2/851-857}.
+## Ringkasan
+Hamah adalah salah satu kepercayaan pra-Islam yang disebutkan dalam nektar tersegel dengan [[concept/tiyara|Mengambil Warner (Tiara)]] Dan infeksi. Mereka percaya bahwa pria yang dibunuh itu tidak akan merasa tenang sampai dia membalas darahnya, dan jiwanya akan menjadi penting, seekor burung hantu yang terbang di atas hutan sambil berteriak "Sadah, Sadah" atau "Biarkan aku minum, biarkan aku minum." Setelah membalas dendam untuknya, masalah itu akan tenang dan berhenti {cite:mubarakpuri-raheeq p.38} {cite:sahih-al-bukhari 2/851-857}.
 
-## Not covered here
-The hadith "There is no contagion, no omen-taking, and no hama" and its commentaries will be presented under their own entries.
+## Apa yang tidak disebutkan di sini
+Ia akan menyajikan hadits "Tidak ada wabah, tidak ada fedhir, tidak ada pelindung" dan penafsirannya di bawah catatan pribadinya.
 
 ## For young visitors
-They thought the soul of the slain became a bird that demands revenge. Islam abolished this belief.
+Mereka percaya bahwa jiwa korban telah menjadi burung yang menuntut balas dendam. Islam menghapus kepercayaan ini.

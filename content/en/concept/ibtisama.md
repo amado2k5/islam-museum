@@ -2,14 +2,15 @@
 id: concept/ibtisama
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ibtisama.md}
 ---
-## Overview
-In Sheikh Omar Abdelkafy's lessons the smile is a doorway to good dealing: he urges a person to begin a meeting with a smile, a greeting of peace and a kind enquiry {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:33:00}. He relates that the Prophet smiled at a man who came in while he was angry {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:34:00}.
+## Ringkasan
+Smiling in Sheikh Omar Abdul Kafi adalah bab tentang perlakuan baik, di mana Sheikh mendorong seseorang untuk memulai pertemuan dengan senyuman, salam, dan pertanyaan yang ramah. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:33:00}. Diceritakan bahwa Nabi tersenyum kepada seorang pria yang masuk ke arahnya saat dia marah {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:34:00}.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 2)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 2)
 
-The Sheikh urges beginning with a smile, a greeting of peace and a kind enquiry after the other person's state, since souls are disposed by nature to love goodness {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:33:00}. He relates an occasion when the Prophet was angry: Abu Bakr was gentle, Umar said the man should be let in, and when the Prophet saw him he smiled despite his state of mind {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:34:00}. The Sheikh holds that if a person meets an enemy and smiles at him, the enemy knows that he is strong {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:50:30}.
+Sheikh mendesak dengan senyuman, salam, dan bertanya dengan ramah tentang kondisi seseorang, karena jiwa cenderung mencintai kebaikan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:33:00}. Ia menceritakan sebuah situasi di mana Nabi marah, sehingga Abu Bakr bersikap lembut dan lembut, dan Umar menyuruh pria itu masuk. Ketika Nabi melihatnya, ia tersenyum meski dalam kondisi psikologisnya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:34:00}. Sheikh percaya bahwa jika seseorang menemukan musuh di depannya dan tersenyum padanya, musuh itu tahu bahwa dia kuat {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:50:30}.
 
 ## From Omar Abdelkafy's programme Bustan al-Amal
-The Sheikh holds that a person loses nothing by smiling, recites humorous lines by a 'not optimistic' poet whose wife is alarmed to see him smile and is told he was exercising his mouth, and says he has travelled and found many Muslims who seem to treat their teeth as something to hide and never smile; he wants the smile to be in the heart before the lips, not a yellow smile over a heart full of rancour, and recites a line about smiling even when the sky is gloomy; this is his view. {cite:assabile-omar-abdelkafy bustan-el-amal/ep21 00:08:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep21 00:09:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep21 00:09:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep21 00:10:00}
+Sang Sheikh percaya bahwa seseorang tidak kehilangan apa pun dengan senyumnya, dan ia menceritakan bait-bait satir dari seorang penyair yang "tidak optimis" yang mengejutkan istrinya ketika melihatnya tersenyum, mengatakan bahwa ia dulu suka melatih mulutnya. Ia mengatakan ia telah menjelajahi dunia dan menemukan banyak Muslim seolah-olah mereka menganggap gigi mereka 'awrah' dan tidak tersenyum. Ia ingin senyum itu ada di hati di depan bibir, bukan senyum kuning, sementara hati penuh kebencian. Ia membacakan bait tentang tersenyum meski langit suram. Itulah pendapatnya. {cite:assabile-omar-abdelkafy bustan-el-amal/ep21 00:08:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep21 00:09:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep21 00:09:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep21 00:10:00}

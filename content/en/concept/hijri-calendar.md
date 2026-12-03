@@ -2,22 +2,30 @@
 id: concept/hijri-calendar
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hijri-calendar.md}
 ---
-## Overview
-The Hijri calendar is a lunar calendar whose years are counted from the Prophet's migration from Mecca to Medina. It fixes the dates of Ramadan, the hajj and the two festivals. {cite:tarikh-khulafa-minhaj-1434}
+## Ringkasan
+Kalender Hijriyah adalah kalender lunar yang tahun-tahunnya dihitung dari migrasi Nabi dari Mekah ke Madinah, dan menentukan tanggal Ramadan, Haji, dan hari raya. {cite:tarikh-khulafa-minhaj-1434}
 
-## Dating from the Hijra
-Reports say that Umar ibn al-Khattab adopted the Hijra as the starting point for dating. They differ over whether this followed a consultation with the Companions, and over which year it was. This disagreement needs a second source before it can be treated as established (needs_source).
+## Adopsi Penanggalan Migrasi
+Narasi menyebutkan bahwa Umar ibn al-Khattab mengadopsi Hijrah sebagai prinsip kronologi, dan berbeda pendapat apakah hal ini dilakukan setelah berkonsultasi dengan Para Sahabat serta tahun berapa. Perbedaan ini memerlukan tinjauan sumber kedua sebelum dapat dianggap sebagai informasi yang dikonfirmasi (needs_source).
+
+## Dari halaman 201 hingga 388: Penanggalan Migrasi oleh Julius
+Julius menyebutkan bahwa Umar ibn al-Khattab adalah orang pertama yang menulis sejarah Hijrah dalam buku dan korespondensi, pada tahun keenam belas Hijrah di Jumada al-Akhirah {cite:farghani-elements-astronomy p. 297}{cite:farghani-elements-astronomy p. 298}. Hari pertama tahun Hijriyah adalah bulan sabit Muharram, dan Hijrah terjadi pada hari pertama Rabi' al-Awwal. Menurut Ibn Umayd dan Ibn Rahib, itu adalah Kamis, 15 Juli 622 M, dan tahun 933 H (dipublikasikan). {cite:farghani-elements-astronomy p. 299}.
+
+Julius mengatakan bahwa astronom Eropa menetapkan awal tanggal pada 16 Juli karena bulan sabit tidak terlihat pada tanggal tersebut, dan seorang astronom Arab, yang dinamai dalam teks 'Ibn Kathir al-Dimashqi' (yang identitasnya telah menurun), percaya bahwa bulan sabit Muharram diambil dari kemunculan pertama bulan sabit {cite:farghani-elements-astronomy p. 300}.
+
+Julius menyebutkan bahwa tanggal naik takhta Yazdegerd, raja terakhir bangsa Persia, adalah 22 Rabi' al-Awwal pada tahun 11 H, yang setara dengan 16 Juni dalam kalender Julian, dan 943 dalam kalender Alexander, dan bahwa Al-Farghani mengikuti jejak beliau dalam hal ini {cite:farghani-elements-astronomy p. 274}{cite:farghani-elements-astronomy p. 275}.
 
 ## For Sprouts
-The Hijri calendar is a lunar calendar that starts from the Prophet's migration to Medina, and it fixes the dates of Ramadan, the Hajj and the feasts.
+Kalender Hijri adalah kalender lunar yang dimulai dari migrasi Nabi ke Madinah, dan digunakan untuk menentukan tanggal Ramadan, Haji, dan hari libur.
 
 ## For Explorers
-The Hijri calendar is counted by the moon and begins in the year the Prophet migrated from Mecca to Medina. It tells us when Ramadan, the Hajj and the feasts fall, and people say things like the year 1447 AH.
+Kalender Hijriyah dihitung dengan kalender lunar dan dimulai dari tahun Nabi berpindah dari Mekah ke Madinah. Inilah cara kita mengetahui tanggal Ramadan, Haji, dan festival, dan orang-orang mengatakan "tahun 1447 Hijriah," misalnya.
 
 ## For Scholars
-A lunar calendar whose years are counted from the Prophet's migration from Mecca to Medina, and which sets the dates of the acts of worship such as Ramadan, the Hajj and the feasts. The reports say that Umar ibn al-Khattab adopted the Hijra as the starting point of dating, but they differ on why he chose it and on its date, so that needs a second source. The lunar year is about eleven days shorter than the solar year, which is why the seasons of the calendar move through the year. The conversion of dates from Hijri to Gregorian is a derived calculation in the museum, not taken from a source.
+Kalender lunar yang tahunnya dihitung dari migrasi Nabi dari Mekah ke Madinah, yang menentukan tanggal ibadah seperti Ramadan, Haji, dan festival. Narasi menyebutkan bahwa Umar ibn Al-Khattab mengadopsi Hijrah sebagai dasar kronologi, tetapi riwayat berbeda mengenai alasan pengadopsiannya dan tanggalnya, sehingga diperlukan sumber kedua. Kalender lunar sekitar sebelas hari lebih pendek daripada kalender matahari dalam setahun, sehingga musim bergerak sesuai musim. Mengonversi tanggal dari Hijriyah ke Gregorian adalah perhitungan yang diperhitungkan di museum, bukan diambil dari sumber langsung.
 
-## In Zaghloul El-Naggar's series 'al-Hadara al-Nabawiyya'
-In [[work/el-hadara-el-nabaouia|al-Hadara al-Nabawiyya]], [[person/zaghloul-el-naggar|Zaghloul El-Naggar]] says the lunar month is more exact than the solar month because the moon is the nearest heavenly body to us, and that the Muslim year is lunar-solar: the moon's circuit of the earth sets the month, and the circuit of the earth and moon around the sun sets the year. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep12 00:04:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep12 00:11:00} The difference between the lunar and solar years, he says, is eleven days, so the lunar months move through the seasons and neither fasting nor the Hajj always falls in one season. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep12 00:11:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep12 00:11:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep12 00:12:00}
+## Dalam seri "Peradaban Nabi" karya Zaghloul Al-Najjar
+mengatakan [[person/zaghloul-el-naggar|Zaghloul Al-Najjar]] dalam [[work/el-hadara-el-nabaouia|Peradaban Nabi]] Bulan lunar lebih tepat daripada bulan matahari karena bulan adalah benda langit terdekat dengan kita. Sunnah Muslim adalah bulan-matahari: bulan menentukan orbit bulan mengelilingi bumi, dan tahun menentukan orbit bumi dan bulan mengelilingi matahari. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep12 00:04:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep12 00:11:00} Ia mengatakan bahwa perbedaan antara tahun bulan dan matahari adalah sebelas hari, sehingga bulan-bulan lunar bergerak melalui musim, dan puasa atau ziarah tidak selalu terjadi di musim yang sama. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep12 00:11:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep12 00:11:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep12 00:12:00}

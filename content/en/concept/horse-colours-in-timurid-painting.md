@@ -2,37 +2,30 @@
 id: concept/horse-colours-in-timurid-painting
 lang: en
 source_lang: ar
-translators: []
-provenance:
-  layer: translation
-  generated_by: "Claude Haiku 5.5 (book-5 harvest)"
-  model: claude-haiku-5-5
-  run: book-5-horse-colours
-  source: "content/ar/concept/horse-colours-in-timurid-painting.md"
-status:
-  review: draft
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/horse-colours-in-timurid-painting.md}
 ---
 
-## Summary
-Timurid manuscripts show horses in many colours and markings. Ghada Abd al-Salam Naji Fayed reads this variety as a reflection of real horses in the places where the pictures were made, and uses it to place painting centres in Samarkand, Herat and Shiraz {cite:fayed-horse-colours-timurid-painting 246}.
+## Ringkasan
+Naskah Timurid menggambarkan kuda dalam berbagai warna dan bentuk. Ghada Abdulsalam Naji Fayed membaca keragaman ini sebagai cerminan kuda nyata yang hidup di lingkungan tempat gambar diproduksi, menggunakannya sebagai alat untuk menunjuk pusat fotografi di Samarkand, Herat, dan Shiraz {cite:fayed-horse-colours-timurid-painting 246}.
 
-## Why horses matter in painting
-Horses were the main means of movement in peace and war. Horsemanship marked rulers and commanders, and was practised as sport, pleasure, hunting and a source of livelihood {cite:fayed-horse-colours-timurid-painting 246}. Because painters were shaped by their surroundings, the horses in the pictures carry the mark of the horses they saw {cite:fayed-horse-colours-timurid-painting 246}.
+## Mengapa Kuda Penting dalam Fotografi
+Kuda adalah sarana utama untuk bergerak dalam masa damai dan perang, dan keterampilan berkuda adalah ciri khas penguasa dan sultan, dipraktikkan sebagai olahraga, kesenangan, berburu, dan sumber penghidupan {cite:fayed-horse-colours-timurid-painting 246}. Karena sang seniman dipengaruhi oleh lingkungannya, kuda-kuda dalam lukisan tersebut menunjukkan kesan kuda yang ia lihat {cite:fayed-horse-colours-timurid-painting 246}.
 
-## Colour groups
-The author divides the colours into four groups: white (al-ashhab), which comes first {cite:fayed-horse-colours-timurid-painting 247}; red, including al-kumayt and al-ashqar {cite:fayed-horse-colours-timurid-painting 248}; yellow {cite:fayed-horse-colours-timurid-painting 249}; and black, including al-adham {cite:fayed-horse-colours-timurid-painting 249}. See [[concept/al-ashhab|al-ashhab]], [[concept/al-kumayt|al-kumayt]], [[concept/al-asfar|al-asfar]] and [[concept/al-adham|al-adham]].
+## Kelompok Warna
+Peneliti membagi warna menjadi empat kelompok: yang pertama adalah abu-abu (putih) {cite:fayed-horse-colours-timurid-painting 247}, kemudian Al-Ahmar (termasuk Al-Kumayt dan Al-Ashqar) {cite:fayed-horse-colours-timurid-painting 248}, lalu kuning {cite:fayed-horse-colours-timurid-painting 249}, lalu hitam (dari mana Adham) {cite:fayed-horse-colours-timurid-painting 249}. lihat [[concept/al-ashhab|Ashhab]] و [[concept/al-kumayt|Al-Kumit]] و [[concept/al-asfar|Kuning]] و [[concept/al-adham|Al Adham]].
 
-## Markings
-A marking (al-shiya) is any colour that differs from the horse's main colour; a horse with none is called bahim musmat {cite:fayed-horse-colours-timurid-painting 250}. The author argues that horses in Samarkand and Herat were imported from Khutlan and carried markings, so blazes and white legs appear in the pictures of those cities {cite:fayed-horse-colours-timurid-painting 250}. See [[concept/al-shiya|marking]], [[concept/al-ghurra|blaze]] and [[concept/al-tahjil|white on the legs]].
+## Lembaran
+Domba adalah warna apa pun yang berbeda dari warna dominan pada kuda, dan kuda yang tidak memiliki apa-apa adalah binatang yang keras kepala {cite:fayed-horse-colours-timurid-painting 250}. Peneliti menyebutkan bahwa kuda-kuda Samarkand dan Herat diimpor dari Khatlan, dan mereka membawa domba, sehingga gharar dan hajil muncul dalam gambar kedua kota tersebut {cite:fayed-horse-colours-timurid-painting 250}. lihat [[concept/al-shiya|Teh]] و [[concept/al-ghurra|gelang]] و [[concept/al-tahjil|Waktu]].
 
 ## Shiraz
-The author argues that Shiraz horses were plain, without markings, and that a hunting scene in a manuscript of 801 AH does not belong to the Shiraz school because its horses have blazes {cite:fayed-horse-colours-timurid-painting 254}. This is her view on attribution and may be contested by other scholars.
+Peneliti percaya bahwa kuda-kuda Shiraz adalah binatang padat yang tidak memiliki apa-apa, dan bahwa sebuah gambar berburu dalam naskah tahun 801 AH tidak berasal dari aliran Shiraz karena kuda-kuda mereka adalah gharar. {cite:fayed-horse-colours-timurid-painting 254}. Ini adalah pendapat penulis dan ia menjelaskan proporsi gambar, dan mungkin perlu ditinjau oleh peneliti lain.
 
-## Bihzad
-The author ties the variety of markings in Bihzad's paintings to his access to a book on horses, the Farsnama, which belonged to Shah Quli, head of the stables of Sultan Husayn Mirza Bayqara {cite:fayed-horse-colours-timurid-painting 255}. She draws this from the historical sources; it has not been checked here.
+## Behzad
+Peneliti mengaitkan keragaman kuda dalam gambar Behzad dengan pembacaannya terhadap buku 'Fars Nama,' yang ditulis oleh Shah Quli, kepala kandang Sultan Husayn Mirza Bayqara. Ini adalah buku tentang kuda, warnanya, dan sarungnya {cite:fayed-horse-colours-timurid-painting 255}. Ini adalah interpretasi yang diadopsi oleh penulis berdasarkan sumber sejarah, dan belum diverifikasi di sini.
 
-## Limits of the argument
-The author notes that many of the coloured reproductions in her study come from museum websites, and that she cannot be sure they have not been published before {cite:fayed-horse-colours-timurid-painting 247}. The readings on this page are the author's, not final judgements.
+## Batas inferensi
+Penulis menunjukkan bahwa banyak gambar berwarna dalam studinya diambil dari situs web museum internasional, dan ia tidak dapat mengonfirmasi bahwa gambar tersebut pertama kali diterbitkan di sini {cite:fayed-horse-colours-timurid-painting 247}. Bacaan di halaman ini adalah pendapat penulis, bukan penilaian akhir.
 
 ## Sources
 - {cite:fayed-horse-colours-timurid-painting 246-255}
