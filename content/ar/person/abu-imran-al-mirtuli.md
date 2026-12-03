@@ -1,15 +1,18 @@
 ---
 id: person/abu-imran-al-mirtuli
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-imran-al-mirtuli.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-34, source: "الزركلي، الأعلام، ج7 ص322، النص المستخرج" }
 ---
 ## نظرة عامة
-موسى بن حسين بن موسى بن عمران القيسي، أبو عمران، الزاهد المعروف باسم المرطولي، كان شاعرا أندلسيا لديه معرفة بالتفسير القرآني والفقه والحديث. يعطي العلام سنواته من 522 ه، 1128 م، إلى 604 ه، 1207 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 322}.
+موسى بن حسين بن موسى بن عمران القيسي، أبو عمران، الزاهد المعروف بالميرتلي، شاعر أندلسي له علم بالتفسير والفقه والحديث. يذكر الزركلي سنتي ولادته ووفاته ⁦(522 - 604هـ = 1128 - 1207م)⁩ {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 322}.
 
 ## الأصل والإقامة
-جاءت عائلته من بلدة ميرتولا الحدودية في منطقة بيجا، وكان يعيش في إشبيلية. توفي في مدينة فاس ودفن خارج باب الفتوح {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 322}.
+أصله من ثغر ميرتلة (Mertola) من أعمال باجة، وأقام بإشبيلية، وتوفي بمدينة فاس ودُفن خارج باب الفتوح {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 322}.
 
 ## الشعر والنثر
-ترك ديوان شعري، معظمها عن الزهد والتحذير من الآخرة. يقتبس الزركلي مقولتين من نثره: من يكسب لك شيئا يكسب قلبك، ومن هو خفيف اللسان والقدم يثقل بالندم لاحقا {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 322}. المدخل قصير ولا يقول المزيد.
+ترك ديوان شعر أكثره في الزهد والتخويف. ويورد الزركلي من نثره قوله: «ملك فؤادك من أفادك» وقوله: «من خفّ لسانه وقدمه، كثر ندمه» {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 322}.
+
+## تحقيق سنة الوفاة
+يذكر الزركلي في هامش ترجمته أن ابن الأبار أورد وفاته سنة 604 في «تحفة القادم» و«التكملة»، وأن صاحب «الذخيرة السنية» سمّاه موسى بن عمران المرتالي وأرّخ وفاته في صفر سنة 603، ويميل الزركلي إلى ترجيح هذا التاريخ لانفراده بتعيين مكان الوفاة والدفن. ويضيف أن «صفة جزيرة الأندلس»، المنتخب من «الروض المعطار»، يؤرخ وفاته سنة 591 {cite:al-aalam vol. 7 p. 322}.

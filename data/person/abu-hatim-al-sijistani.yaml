@@ -25,8 +25,9 @@ died:
   precision: year
   status: historical
   derived: false
-  note: "EI gives Rajab 255/869. The article gives no day."
-sources: [source/encyclopaedia-of-islam-2]
+  note: "EI gives Rajab 255/869. The article gives no day. Ibn Khallikan, Wafayat al-A'yan vol. 2 p. 433: Muharram (or, it is said, Rajab) of 248 AH, or 250, 254 or 255 AH, at Basra."
+  sources: [source/encyclopaedia-of-islam-2, source/wafayat-ayan]
+sources: [source/encyclopaedia-of-islam-2, source/wafayat-ayan]
 provenance:
   layer: own-research
   source: "Encyclopaedia of Islam, 2nd ed. (Brill), vol. 1, PDF p. 144 (unsigned). The printed heading reads 'AL-DIUSHAMI', which is clipped or garbled in OCR; the identification with Abu Hatim al-Sijistani rests on the works and pupils named in the text (al-Addad, al-Mu'ammarun, Ibn Duraid, al-Mubarrad) and should be checked on the page image."
@@ -40,4 +41,6 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/encyclopaedia-of-islam-2]
 relations:
+  - { type: lived_in, target: place/basra, note: "Ibn Khallikan, Wafayat al-A'yan vol. 2 p. 430: resident and scholar of Basra.", sources: [source/wafayat-ayan], confidence: high }
+  - { type: died_in, target: place/basra, note: "Ibn Khallikan, Wafayat al-A'yan vol. 2 p. 433: died at Basra.", sources: [source/wafayat-ayan], confidence: high }
   - { type: lived_in, target: place/sijistan, note: "Place association from the person's nisba/name ⁦(السجستاني)⁩; denotes association, not proven residence.", sources: [source/encyclopaedia-of-islam-2], confidence: low }

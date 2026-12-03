@@ -13,7 +13,9 @@ summary:
   id: "Seorang hakim pada masa pemerintahan Abd al-Malik ibn Marwan, buku tersebut menyatakan bahwa ia menduduki posisi hakim pada tahun 74 H {cite:salabi-umayyad-state-2020 p.26}. Ia juga memiliki yurisdiksi atas pengaduan, tetapi Abd al-Malik membebaskannya dari tanggung jawab ini atas permintaannya. Ia terus mengawasi kasus-kasus ini atas perintah Khalifah, yang secara pribadi memimpin sidang pengaduan {cite:salabi-umayyad-state-2020 p.28}. Buku tersebut juga menyebutkan bahwa ia adalah ulama paling terpelajar di Damaskus setelah Abu al-Darda', dan pembaca Al-Quran yang paling fasih. Pada masa Abd al-Malik, orang-orang akan membaca Al-Quran secara melingkar di masjid Damaskus sementara ia duduk. Abd al-Malik mencopotnya dari posisinya sebagai pembaca Al-Quran tetapi tetap mempertahankannya sebagai hakim. {cite:salabi-umayyad-state-2020 pp.276-277}"
 wings: [people]
 periods: [period/umayyad]
-sources: [source/salabi-umayyad-state-2020]
+sources: [source/salabi-umayyad-state-2020, source/al-aalam, source/shadharat-dhahab]
+names:
+  - { kind: full, lang: ar, value: "عائذ الله بن عبد الله بن عمرو الخولاني العوذي الدمشقي" }
 provenance:
   layer: own-research
   source: "salabi-umayyad-state-2020 pp. 26, 28"
@@ -25,7 +27,7 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/salabi-umayyad-state-2020]
-born: { edtf: "630", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi, Siyar; al-Mizzi, Tahdhib al-Kamal" }
-died: { edtf: "699", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi, Siyar; al-Mizzi, Tahdhib al-Kamal" }
+born: { edtf: "630", hijri: "0008", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 3 p. 239: 8 - 80 AH = 630 - 700 CE; the CE years are the author's conversion. {cite:al-aalam vol. 3 p. 239}", sources: [source/al-aalam] }
+died: { edtf: "699", hijri: "0080", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 3 p. 239 gives 80 AH (700 CE as the author converts it); Ibn al-Imad lists his death among the events of 80 AH. {cite:shadharat-dhahab vol. 1 p. 327}", sources: [source/al-aalam, source/shadharat-dhahab] }
 relations:
   - { type: lived_in, target: place/al-sham, note: "From text: of Syria", sources: [source/salabi-umayyad-state-2020], confidence: low }

@@ -16,6 +16,16 @@ summary:
   id: "Abu Hammu Musa ibn Uthman ibn Yaghmurasen, Sultan Tlemcen, memilih sepupunya Masoud ibn Abi Amer dan membawanya dekat dengan tempat tinggal pribadinya. Ia memberikan putranya, Abd al-Rahman Abu Tashfin, teman-teman dari Maalouj untuk membantunya dalam pendidikannya. Ia sering menegur putranya dan memarahinya karena terlalu bersemangat dalam memperoleh kebajikan dan mengejeknya tentang kedudukan bangsawan sepupunya. Maalouj merasakan kecemburuannya dan menghasutnya untuk merebut kekuasaan. Mereka menunggu tengah hari ketika Sultan meninggalkan dewan, kemudian mereka menyerang elit istana dengan rombongan mereka dan menyerang Sultan dengan pedang mereka, membunuhnya. Mereka juga membunuh Masoud ibn Abi Amer dan Abu Sarhan, dan para menteri, Banu al-Mallah, para pengawal istana dari orang-orang Cordoba, tewas. Utusan itu berkeliling di jalan-jalan Tlemcen dan mengumumkan bahwa Abu Sarhan telah mengkhianati Sultan dan bahwa putranya, Abu Tashfin, telah bangkit untuk membelanya."
 gender: male
 roles: [ruler]
+born:
+  edtf: "1267"
+  hijri: "0665"
+  calendar: gregorian
+  precision: year
+  status: tradition
+  derived: true
+  note: "al-Zirikli, al-A'lam vol. 7 p. 325: 665 AH = 1267 CE (the author's conversion). {cite:al-aalam vol. 7 p. 325}"
+  sources:
+  - source/al-aalam
 died:
   edtf: "1318~"
   hijri: "0718~"
@@ -23,9 +33,10 @@ died:
   precision: year
   status: tradition
   derived: true
-  note: قتل غدراً في قصره على يد بطانة ابنه أبي تاشفين؛ السنة تقديرية على مشهور الروايات.
+  note: قتل غدراً في قصره على يد بطانة ابنه أبي تاشفين؛ السنة تقديرية على مشهور الروايات؛ وعند الزركلي توفي سنة 718 هـ ⁦(1318 م بتحويل المؤلف)⁩ {cite:al-aalam vol. 7 p. 325}.
   sources:
   - source/tarikh-ibn-khaldun-ibar
+  - source/al-aalam
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [maghreb]
@@ -35,6 +46,7 @@ relations:
 - { type: "successor_of", target: "person/abu-ziyan-muhammad-ibn-uthman", sources: [source/tarikh-ibn-khaldun-ibar] }
 sources:
 - source/tarikh-ibn-khaldun-ibar
+- source/al-aalam
 provenance:
   layer: own-research
   source: ابن خلدون، العبر — مقتل السلطان أبي حمو وولاية ابنه أبي تاشفين، ص1863-1864 ⁦(طبعة هيليوبوليس)⁩

@@ -3,7 +3,7 @@ class: person
 label: { ar: "أبو دبوس الواثق بالله", en: "Abu Dabbous al-Wathiq bi-Allah", fr: "Abu Dabbus al-Wathiq bi-Allah", es: "Abu Dabbous al-Wathiq bi-Allah", ur: "ابو دبوس الوثیق باللہ" }
 names:
   - { value: "أبو دبوس صاحب المغرب الواثق بالله أبو العلاء إدريس بن عبد الله المؤمني آخر ملوك بني عبد المؤمن", kind: full }
-died: { edtf: "1269~", hijri: "0668~", calendar: julian, precision: year, status: debated, derived: true, note: "ترجمته في أموات سنة ثمان وستين وستمائة؛ توثب على مراكش وقتل ابن عمه صاحبها أبا حفص {cite:shadharat-dhahab p. 569}." }
+died: { edtf: "1269~", hijri: "0668~", calendar: julian, precision: year, status: debated, derived: true, note: "ترجمته في أموات سنة ثمان وستين وستمائة؛ توثب على مراكش وقتل ابن عمه صاحبها أبا حفص {cite:shadharat-dhahab p. 569}؛ وعند الزركلي توفي سنة 667 هـ ⁦(1269 م بتحويل المؤلف)⁩ قتله المرينيون في معركة بظاهر مراكش {cite:al-aalam vol. 1 p. 280}." }
 summary:
   ar: "صاحب المغرب، آخر ملوك بني عبد المؤمن؛ جمع الجيوش وتوثب على مراكش وقتل ابن عمه صاحبها أبا حفص، وكان بطلاً شجاعاً مقداماً {cite:shadharat-dhahab p. 569}."
   en: "The last Almohad king — rallied the armies, leapt on Marrakesh and killed his cousin its lord Abu Hafs; 'a champion, brave and daring' {cite:shadharat-dhahab p. 569}."
@@ -21,8 +21,9 @@ faith:
   - value: sunni
     basis: tradition
 relations:
+  - { type: died_in, target: place/marrakesh, note: "al-Zirikli, al-A'lam vol. 1 p. 280: killed by the Marinids in a battle outside Marrakesh.", sources: [source/al-aalam], confidence: medium }
   - { type: ruler_of, target: place/morocco, note: "From text: صاحب المغرب", sources: [source/shadharat-dhahab], confidence: low }
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3

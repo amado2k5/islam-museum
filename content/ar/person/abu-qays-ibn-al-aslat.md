@@ -1,14 +1,15 @@
 ---
 id: person/abu-qays-ibn-al-aslat
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-qays-ibn-al-aslat.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-34, source: "السمهودي، وفاء الوفا ص239-240؛ الزركلي، الأعلام، ج3 ص211، النص المستخرج" }
 ---
 ## نظرة عامة
-أبو قيس بن سيفي بن الأسلات، شاعر وقائد الاوس قبل الإسلام. كان زعيم "عوس الله"، وهم بني أمية بن زيد، خاتمة، ووائل وواقف، من [[group/al-aws|AWS]]. {cite:samhudi-wafa-al-wafa p.239-240}
+أبو قيس صيفي بن الأسلت، شاعر الأوس وقائدهم قبل الإسلام، وكان سيد «أوس الله»، وهم بنو أمية بن زيد وخطمة ووائل وواقف، من [[group/al-aws|الأوس]] {cite:samhudi-wafa-al-wafa p.239-240}.
 
 ## موقفه من الإسلام
-يروي الصمودي أنه منع شعبه من الإسلام في وقت مهمة [[person/musab-ibn-umayr|مصعب بن عمير]]. استمروا على هذا النحو حتى هجر النبي وتوفيت بدر وأحد والخندق، ثم اعتنقوا جميعا الإسلام. {cite:samhudi-wafa-al-wafa p.239-240}
+يروي السمهودي أنه وقف بقومه عن الإسلام زمن بعثة [[person/musab-ibn-umayr|مصعب بن عمير]]، فاستمروا على ذلك حتى هاجر النبي ومضت بدر وأحد والخندق، ثم أسلموا كلهم {cite:samhudi-wafa-al-wafa p.239-240}.
 
-تصنفه البيانات كشاعر ورفيق بالطريقة السنية. سنة وفاته وتفاصيل تحوله الشخصي تحتاج إلى مصدر إضافي.
+## عند الزركلي: «الأعلام»
+يترجم له الزركلي باسم صيفي بن عامر الأسلت بن جشم بن وائل الأوسي الأنصاري، أبو قيس، ويذكر وفاته سنة 1هـ ⁦(622م)⁩، ويصفه بأنه شاعر جاهلي من حكمائهم، كان رأس الأوس وشاعرهم وخطيبهم وقائدهم في حروبهم {cite:al-aalam vol. 3 p. 211}. ويقول إنه كان يكره الأوثان ويبحث عن دين يطمئن إليه، فلقي علماء من اليهود ورهباناً وأحباراً، ووُصف له دين إبراهيم فقال: «أنا على هذا» {cite:al-aalam vol. 3 p. 211}. ولما ظهر الإسلام اجتمع برسول الله وتريّث في قبول الدعوة، فمات بالمدينة قبل أن يسلم {cite:al-aalam vol. 3 p. 211}. وينقل الزركلي عن «الإصابة» أن اسمه مختلف فيه، فقيل صيفي، وقيل الحارث، وقيل عبد الله {cite:al-aalam vol. 3 p. 211}.

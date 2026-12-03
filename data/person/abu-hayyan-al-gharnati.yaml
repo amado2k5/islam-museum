@@ -13,9 +13,11 @@ gender: male
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [andalus-europe]
-born: { edtf: "1256", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Suyuti, Bughyat al-Wu'at; al-Dhahabi, al-Mu'jam Confirmed on 13 November 2026 against Wikidata Q1640082 (P569, a statement with a reference), item revision 2568356870.", sources: [source/wikidata] }
-died: { edtf: "1344", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Suyuti, Bughyat al-Wu'at; al-Dhahabi, al-Mu'jam Confirmed on 13 November 2026 against Wikidata Q1640082 (P570, a statement with a reference), item revision 2568356870.", sources: [source/wikidata] }
+born: { edtf: "1256", hijri: "0654", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 7 p. 152: 654 AH = 1256 CE (the author's conversion); Ibn al-Imad, Shadharat al-Dhahab vol. 8 p. 251: born at the end of Shawwal 654 AH at Matkhashrash, a town of the Granada district. Date-enrichment pass; source: al-Suyuti, Bughyat al-Wu'at; al-Dhahabi, al-Mu'jam Confirmed on 13 November 2026 against Wikidata Q1640082 (P569, a statement with a reference), item revision 2568356870.", sources: [source/wikidata] }
+died: { edtf: "1344", hijri: "0745", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 7 p. 152: 745 AH = 1344 CE (the author's conversion); he died at Cairo after losing his sight. Date-enrichment pass; source: al-Suyuti, Bughyat al-Wu'at; al-Dhahabi, al-Mu'jam Confirmed on 13 November 2026 against Wikidata Q1640082 (P570, a statement with a reference), item revision 2568356870.", sources: [source/wikidata] }
 relations:
+  - { type: born_in, target: place/granada, note: "al-Zirikli, al-A'lam vol. 7 p. 152: born in a district of Granada; Ibn al-Imad, Shadharat al-Dhahab vol. 8 p. 251: at Matkhashrash, a town of the Granada district.", sources: [source/al-aalam, source/shadharat-dhahab], confidence: high }
+  - { type: died_in, target: place/cairo, note: "al-Zirikli, al-A'lam vol. 7 p. 152: settled in Cairo and died there after losing his sight.", sources: [source/al-aalam], confidence: high }
   - { type: lived_in, target: place/granada, note: "Place association from the person's nisba/name ⁦(الغرناطي)⁩; denotes association, not proven residence.", sources: [source/kashf-zunun-furqan, source/durar-kamina-jil-1993], confidence: low }
   - { type: authored, target: work/irtishaf-al-darab, sources: [source/kashf-zunun-furqan] }
 provenance:
@@ -24,5 +26,5 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-kashf-batch-15, lib-durar-kamina-batch-1-2-2026-10-31
 external_ids: { wikidata: "Q1640082", viaf: "73946648", openiti: "0745AbuHayyanGharnati" }
-sources: [source/kashf-zunun-furqan, source/durar-kamina-jil-1993, source/wikidata, source/openiti-corpus]
+sources: [source/kashf-zunun-furqan, source/durar-kamina-jil-1993, source/wikidata, source/openiti-corpus, source/al-aalam, source/shadharat-dhahab]
 status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)" }

@@ -10,7 +10,7 @@ summary:
   tr: "Ebu Hudeyl'e göre adalet ve tevhid zincirinde Ebu Haşim Abdullah bin Muhammed bin el-Hanafiyye'nin, Vasil bin Ata'nın ondan, onun da babası Muhammed bin el-Hanafiyye'den aldığı rivayet edilmektedir. {cite:fihrist-ibn-al-nadim p. 558}"
   id: "Abu Hashim Abdullah bin Muhammad bin al-Hanafiyya, dalam sanad keadilan dan monoteisme menurut Abu Hudhayl, bahwa Wasil bin Ata mengambilnya darinya dan bahwa ia mengambilnya dari ayahnya Muhammad bin al-Hanafiyya {cite:fihrist-ibn-al-nadim p. 558}."
 wings: [people]
-sources: [source/fihrist-ibn-al-nadim]
+sources: [source/fihrist-ibn-al-nadim, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -20,6 +20,7 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch22
-died: { edtf: "716", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari, Tarikh; al-Dhahabi, Siyar" }
+died: { edtf: "717", hijri: "0099", calendar: gregorian, precision: year, derived: true, status: tradition, note: "al-Zirikli, al-A'lam vol. 4 p. 116: died 99 AH = 717 CE (the author's conversion), after being poisoned in Syria and going to al-Humayma; some historians give 98 AH. The earlier entry of 716 CE (date-enrichment pass; source: al-Tabari, Tarikh; al-Dhahabi, Siyar) corresponds to 98 AH.", sources: [source/al-aalam] }
 relations:
+  - { type: died_in, target: place/humayma, note: "al-Zirikli, al-A'lam vol. 4 p. 116: he went to Muhammad ibn Ali ibn Abd Allah ibn Abbas at al-Humayma and died with him.", sources: [source/al-aalam], confidence: medium }
   - { type: lived_in, target: place/medina, note: "Son of Muhammad ibn al-Hanafiyya; the Alid family seat was Medina. Inferred.", sources: [source/fihrist-ibn-al-nadim], confidence: low }

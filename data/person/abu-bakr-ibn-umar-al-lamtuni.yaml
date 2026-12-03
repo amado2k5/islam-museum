@@ -21,8 +21,8 @@ provenance:
   model: "SWE-2 Flash High"
   run: prose-fill-persons-batch50
 external_ids: { wikidata: "Q334882", nomisma: "abu_bakr_ibn_'umar" }
-sources: [source/wafayat-ayan, source/nomisma]
+sources: [source/wafayat-ayan, source/nomisma, source/al-aalam]
 status: { review: published, completeness: 3 }
-died: { edtf: "1087", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Abi Zar', Rawd al-Qirtas; al-Dhahabi, Siyar Confirmed on 13 November 2026 against Wikidata Q334882 (P570, a statement with a reference), item revision 2533201719.", sources: [source/wikidata] }
+died: { edtf: "1087", hijri: "0480", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 2 p. 68: died 480 AH = 1087 CE (the author's conversion). Date-enrichment pass; source: Ibn Abi Zar', Rawd al-Qirtas; al-Dhahabi, Siyar Confirmed on 13 November 2026 against Wikidata Q334882 (P570, a statement with a reference), item revision 2533201719.", sources: [source/wikidata, source/al-aalam] }
 relations:
   - { type: lived_in, target: place/maghreb, note: "Only the record-level region (maghreb) is attested; broad-region edge flagged for review.", sources: [source/wafayat-ayan], confidence: low }

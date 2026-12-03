@@ -17,8 +17,8 @@ provenance:
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 352"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-futuh-buldan-batch-29
-sources: [source/futuh-buldan-maarif-1407]
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
-died: { edtf: "650~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam" }
+died: { edtf: "650", hijri: "0030", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 5 p. 76: 30 AH = 650 CE (the CE year is the author's conversion), in the entry of the poet Abu Mihjan al-Thaqafi, Amr ibn Habib, who may be the same man; he is said to have died in Azerbaijan or Jurjan. {cite:al-aalam vol. 5 p. 76}", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/taif, note: "Place association from the person's nisba/name ⁦(الثقفي)⁩; denotes association, not proven residence.", sources: [source/futuh-buldan-maarif-1407], confidence: low }

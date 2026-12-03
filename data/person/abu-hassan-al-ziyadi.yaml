@@ -13,14 +13,15 @@ gender: male
 wings: [people]
 periods: [period/abbasid-early]
 born: { edtf: "775", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Khatib al-Baghdadi, Tarikh Baghdad; al-Dhahabi, Siyar" }
-died: { edtf: "856", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Khatib al-Baghdadi, Tarikh Baghdad; al-Dhahabi, Siyar" }
+died: { edtf: "856", hijri: "0242", calendar: gregorian, precision: year, derived: true, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 3 p. 192: died at Baghdad in Rajab 242 AH. Date-enrichment pass; source: al-Khatib al-Baghdadi, Tarikh Baghdad; al-Dhahabi, Siyar", sources: [source/shadharat-dhahab] }
 relations:
-  - { type: lived_in, target: place/baghdad, note: "Mihna jurist examined under al-Ma'mun; the inquisition milieu was Baghdad. Inferred.", sources: [source/tarikh-khulafa-minhaj-1434], confidence: low }
+  - { type: died_in, target: place/baghdad, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 3 p. 192: died at Baghdad in Rajab 242 AH.", sources: [source/shadharat-dhahab], confidence: high }
+  - { type: lived_in, target: place/baghdad, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 3 p. 192: al-Shafi'i is said to have lodged with him in Baghdad.", sources: [source/shadharat-dhahab], confidence: medium }
   - { type: participated_in, target: event/mihna-of-the-quran, role: "الممتحَن", sources: [source/tarikh-khulafa-minhaj-1434] }
 provenance:
   layer: own-research
   source: "تاريخ الخلفاء للسيوطي ⁦(ط المنهاج 1434هـ/2013م)⁩ ص 490–493"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-tarikh-khulafa-batch-24
-sources: [source/tarikh-khulafa-minhaj-1434]
+sources: [source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

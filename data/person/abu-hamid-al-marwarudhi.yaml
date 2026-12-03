@@ -17,9 +17,11 @@ summary:
   id: "Hakim Abu Hamid Ahmad ibn 'Amir ibn Bishr al-Marwazi, sahabat Abu Ishaq al-Marwazi, wafat pada tahun 362 H. Beliau menetap di Basra, mengajar di sana, dan menulis kitab \"Al-Jami'\" tentang mazhab Maliki, sebuah komentar atas karya al-Muzani, dan sebuah buku tentang prinsip-prinsip yurisprudensi. Beliau adalah seorang imam yang tak tertandingi, dan para ahli hukum Basra belajar darinya. Catatan kaki dalam buku tersebut menyebutkan bahwa Ibn Khallikan dan al-Subki berbeda pendapat tentang silsilahnya, sebagian menyebutnya \"Ibn 'Amir ibn Bishr\" dan sebagian lainnya \"Ibn Bishr ibn 'Amir.\""
 wings: [people]
 relations:
+  - { type: born_in, target: place/marw-al-rudh, note: "al-Zirikli, al-A'lam vol. 1 p. 142: born at Marw al-Rudh.", sources: [source/al-aalam], confidence: high }
+  - { type: died_in, target: place/marw-al-rudh, note: "al-Zirikli, al-A'lam vol. 1 p. 142: died in his home town, to which his nisba refers.", sources: [source/al-aalam], confidence: medium }
   - { type: lived_in, target: place/basra, note: "From text: settled in Basra", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: student_of, target: person/abu-ishaq-ibrahim-al-marwazi, role: "صاحب أبي إسحاق المروزي ⁦(PDF ص60)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
-sources: [source/tabaqat-fuqaha-abbas-1981]
+sources: [source/tabaqat-fuqaha-abbas-1981, source/wafayat-ayan, source/al-aalam, source/shadharat-dhahab]
 provenance:
   layer: "own-research"
   source: "طبقات الفقهاء ⁦(تحقيق إحسان عباس)⁩ PDF ص59–61"

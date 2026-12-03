@@ -38,7 +38,8 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/al-aalam]
-born: { edtf: "1289", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Rajab, Dhayl Tabaqat al-Hanabila; al-Dhahabi, al-Mu'jam Confirmed on 13 November 2026 against Wikidata Q35367928 (P569, a statement with a reference), item revision 2504052833.", sources: [source/wikidata] }
-died: { edtf: "1349", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Rajab, Dhayl Tabaqat al-Hanabila; al-Dhahabi, al-Mu'jam Confirmed on 13 November 2026 against Wikidata Q35367928 (P570, a statement with a reference), item revision 2504052833.", sources: [source/wikidata] }
+born: { edtf: "1289", hijri: "0688~", calendar: gregorian, precision: year, derived: true, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 8 p. 278: born about 688 AH. Date-enrichment pass; source: Ibn Rajab, Dhayl Tabaqat al-Hanabila; al-Dhahabi, al-Mu'jam Confirmed on 13 November 2026 against Wikidata Q35367928 (P569, a statement with a reference), item revision 2504052833.", sources: [source/wikidata] }
+died: { edtf: "1349", hijri: "0749", calendar: gregorian, precision: year, derived: true, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 8 p. 278: he died in 749 AH at the stage of Hajir on the way to the pilgrimage, of the plague. Date-enrichment pass; source: Ibn Rajab, Dhayl Tabaqat al-Hanabila; al-Dhahabi, al-Mu'jam Confirmed on 13 November 2026 against Wikidata Q35367928 (P570, a statement with a reference), item revision 2504052833.", sources: [source/wikidata] }
 relations:
-  - { type: lived_in, target: place/maghreb, note: "Only the record-level region (maghreb) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
+  - { type: lived_in, target: place/damascus, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 8 p. 278: after several pilgrimages he settled in Damascus.", sources: [source/shadharat-dhahab], confidence: high }
+  - { type: lived_in, target: place/baghdad, note: "Place association from the nisba al-Baghdadi al-Azaji in Ibn al-Imad, Shadharat al-Dhahab vol. 8 p. 278; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }

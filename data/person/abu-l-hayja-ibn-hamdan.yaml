@@ -2,8 +2,8 @@ id: person/abu-l-hayja-ibn-hamdan
 class: person
 label: { ar: "أبو الهيجاء عبد الله بن حمدان", en: "Abu l-Hayja Abd Allah ibn Hamdan", fr: "Abu l-Hayja Abd Allah ibn Hamdan", es: "Abu l-Hayja Abd Allah ibn Hamdan", ur: "ابو الحیا عبد اللہ بن حمدان" }
 summary:
-  ar: "ابن حمدان بن حمدون؛ حصر عنده مؤنس المظفر في عسكره من أهل الجبل حين استيحش من المقتدر سنة 317هـ وكان معه في خلع المقتدر وأقطعه القاهر مصاف إلى ما بيده من أعمال طريق خراسان وحلوان والدينور وهذان وكنكور وكرمان وشاهان والرافقات ودقوقا وخاني جار ونهاوند والصيمرة والسيروان وماسبذان، ثم خرج بعد إلى الموصل فاستولى عليها {cite:kamil-ibn-al-athir p. 148-150}. وعند ابن الجوزي خُلع عليه سنة تسع وثلاثمائة وقُلّد أعمال الحرب وطريق مكة {cite:muntazam-ibn-al-jawzi p. 449}."
-  en: "Ibn Hamdan ibn Hamdun, founder of Hamdanid power; Mu'nis quartered with him in the 317 estrangement, al-Qahir confirmed his iqta's across the Khurasan road towns, and he later seized Mosul {cite:kamil-ibn-al-athir p. 148-150}."
+  ar: "أبو الهيجاء عبد الله بن حمدان بن حمدون التغلبي، أمير من القادة المقدمين في العصر العباسي؛ ولاه المكتفي الموصل سنة 293هـ، وقلده المقتدر طريق خراسان والدينور؛ وفي المحرم سنة 317هـ حضر عند مؤنس المظفر في عسكره من بلد الجبل، وأقطعه القاهر إلى ما بيده من أعمال طريق خراسان حلوان والدينور وهمذان وغيرها، ثم قتل في دار الخلافة في فتنة خلع المقتدر والبيعة للقاهر {cite:al-aalam vol. 4 pp. 83-84} {cite:kamil-ibn-al-athir vol. 7 pp. 49-52}. وعند ابن الجوزي خُلع عليه سنة تسع وثلاثمائة وقُلّد أعمال الحرب وطريق مكة {cite:muntazam-ibn-al-jawzi p. 449}."
+  en: "An emir and leading Abbasid commander: appointed over Mosul by al-Muktafi in 293 AH and given the Khurasan road and al-Dinawar by al-Muqtadir; in Muharram 317 he joined Mu'nis al-Muzaffar with his army from the Jibal, was granted further districts on the Khurasan road by al-Qahir, and was killed in the palace in the disturbance over al-Muqtadir's deposition {cite:al-aalam vol. 4 pp. 83-84} {cite:kamil-ibn-al-athir vol. 7 pp. 49-52}."
   fr: "Ibn Hamdan ibn Hamdun, fondateur de la puissance hamdanide ; Mu'nis logea chez lui lors de la brouille de 317, al-Qahir confirma ses iqta' dans les villes de la route du Khurasan, et il s'empara plus tard de Mossoul {cite:kamil-ibn-al-athir p. 148-150}."
   es: "Ibn Hamdan ibn Hamdun, fundador del poder hamdaní; Mu'nis se alojó con él en el distanciamiento de 317, al-Qahir confirmó sus iqta en las ciudades de la ruta de Jorasán, y más tarde se apoderó de Mosul {cite:kamil-ibn-al-athir p. 148-150}."
   ur: "ابن حمدان ابن حمدون، ہمدانی طاقت کا بانی؛ معنیس نے 317 میں اس کے ساتھ ملاقات کی، القاہر نے خراسان روڈ کے قصبوں کے اس پار اپنے اکتا کی تصدیق کی، اور بعد میں اس نے موصل پر قبضہ کر لیا۔ 148-150}۔"
@@ -17,8 +17,10 @@ provenance:
   source: "الكامل في التاريخ لابن الأثير ⁦(ط تورنبرغ، ليدن)⁩"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-kamil-batch-5
-sources: [source/kamil-ibn-al-athir, source/muntazam-ibn-al-jawzi]
+sources: [source/kamil-ibn-al-athir, source/muntazam-ibn-al-jawzi, source/al-aalam]
+names:
+  - { kind: full, lang: ar, value: "عبد الله بن حمدان بن حمدون التغلبي" }
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
-died: { edtf: "929", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn al-Athir, al-Kamil; al-Dhahabi, Siyar" }
+died: { edtf: "929", hijri: "0317", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 83: died 317 AH = 929 CE, killed by one of al-Muqtadir's men in the disturbance over his deposition and the oath to al-Qahir (Ibn al-Athir, al-Kamil vol. 7 pp. 49-52, places the killing in the caliph's palace in Muharram 317). {cite:al-aalam vol. 4 p. 84}", sources: [source/al-aalam, source/kamil-ibn-al-athir] }
 relations:
-  - { type: traveled_to, target: place/mosul, note: "From text: خرج بعد إلى الموصل فاستولى علي", sources: [source/kamil-ibn-al-athir, source/muntazam-ibn-al-jawzi], confidence: low }
+  - { type: ruler_of, target: place/mosul, note: "al-Zirikli, al-A'lam vol. 4 p. 83: appointed over Mosul and its districts by al-Muktafi in 293 AH, dismissed by al-Muqtadir in 301 AH and later farmed the revenues of Mosul in 315 AH.", sources: [source/al-aalam], confidence: medium }

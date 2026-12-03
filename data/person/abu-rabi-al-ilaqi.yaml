@@ -17,9 +17,9 @@ summary:
   tr: "Tahir bin Abdullah, Ebu'r-Rebî el-Eylâkî et-Türkî; Şâş bölgesinin Eylâk'ına nisbetli bir Şâfiî fakih. Merv'de el-Kaffâl'dan, Buhârâ'da el-Halîmî'den, Nişabur'da ez-Zeyyâdî'den fıkıh okudu, usûlü Ebû İshâk el-İsfeyrâînî'den aldı ve ülkesinin imamıydı. İbnü'l-İmâd vefatını 466 hicri yılında veya ondan önceki yılda kaydetmiştir. {cite:shadharat-dhahab vol. 5 p. 283}"
   id: "Tahir bin Abdullah, Abu al-Rabi' al-Ilaqi al-Turki, seorang fakih Syafi'i dari Ilaq di wilayah al-Shash; belajar fikih di Marw, Bukhara dan Naisabur, mengambil ushul dari Abu Ishaq al-Isfaraini, dan menjadi imam negerinya; Ibn al-Imad mencatat wafatnya pada tahun 466 H atau tahun sebelumnya. {cite:shadharat-dhahab vol. 5 p. 283}"
 wings: [people]
-regions: [levant-iraq]
+regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
-died: { edtf: "1073", precision: year, status: tradition, derived: true }
+died: { edtf: "1073", hijri: "0466", calendar: gregorian, precision: year, status: tradition, derived: true, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 5 p. 283, lists him among the deaths of 466 AH, or the year before as Ibn Qadi Shuhba asserted. {cite:shadharat-dhahab vol. 5 p. 283}", sources: [source/shadharat-dhahab] }
 sources: [source/al-aalam, source/shadharat-dhahab]
 external_ids:
   wikidata: Q107092249
@@ -33,4 +33,6 @@ status:
   review: published
   completeness: 1
 relations:
-  - { type: lived_in, target: place/iraq, note: "Buyid-era jurist; the al-Ilaqi nisba gives only a broad Iraqi association. Region-level edge, flagged for review.", sources: [source/al-aalam], confidence: low }
+  - { type: student_of, target: person/al-qaffal-al-marwazi, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 5 p. 283, quoting Ibn Qadi Shuhba: he studied jurisprudence at Marw under al-Qaffal.", sources: [source/shadharat-dhahab], confidence: medium }
+  - { type: student_of, target: person/al-halimi-abu-abd-allah-al-husayn-ibn-al-hasan, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 5 p. 283: he studied jurisprudence at Bukhara under al-Halimi.", sources: [source/shadharat-dhahab], confidence: medium }
+  - { type: student_of, target: person/al-isfarayini-abu-ishaq-ibrahim, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 5 p. 283: he took the principles (usul) from Abu Ishaq al-Isfarayini.", sources: [source/shadharat-dhahab], confidence: medium }

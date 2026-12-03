@@ -17,14 +17,16 @@ wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq, persia-central-asia]
 born: { edtf: "0897", hijri: "0284", calendar: julian, precision: year, note: "From Wikidata Q335599 (P569, a statement with a reference: P248=Q113504685, P248=Q4239850, P248=Q28960636, P248=Q26236389, P248=Q84635000), item revision 2564816564, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
-died: { edtf: "0967~", hijri: "0356~", calendar: julian, precision: year, status: tradition, derived: true, note: "356هـ {cite:kashf-zunun-furqan p. 527}", sources: [source/kashf-zunun-furqan] }
+died: { edtf: "0967", hijri: "0356", calendar: julian, precision: year, derived: true, note: "356هـ {cite:kashf-zunun-furqan p. 527}; Ibn Khallikan: Wednesday 14 Dhu al-Hijja 356 at Baghdad, some say 357, the first being sounder {cite:wafayat-ayan vol. 3 p. 309}; al-Zirikli, al-A'lam vol. 4 p. 278: 356 AH = 967 CE.", sources: [source/kashf-zunun-furqan, source/wafayat-ayan, source/al-aalam] }
 provenance:
   layer: own-research
   source: "كشف الظنون عن أسامي الكتب والفنون ⁦(ط. الفرقان 2004)⁩ ج1"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-kashf-zunun-batch-5
 external_ids: { wikidata: "Q335599" }
-sources: [source/kashf-zunun-furqan, source/encyclopaedia-of-islam-2, source/wikidata]
+sources: [source/kashf-zunun-furqan, source/encyclopaedia-of-islam-2, source/wikidata, source/wafayat-ayan, source/al-aalam, source/shadharat-dhahab]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 relations:
   - { type: lived_in, target: place/isfahan, note: "Place association from the person's nisba/name (isfahani); denotes association, not proven residence.", sources: [source/kashf-zunun-furqan, source/encyclopaedia-of-islam-2], confidence: low }
+  - { type: born_in, target: place/isfahan, note: "al-Zirikli, al-A'lam vol. 4 p. 278: born in Isfahan; Ibn Khallikan: Isfahani by origin, Baghdadi by upbringing.", sources: [source/al-aalam, source/wafayat-ayan], confidence: medium }
+  - { type: died_in, target: place/baghdad, note: "al-Zirikli, al-A'lam vol. 4 p. 278: grew up and died in Baghdad; Ibn Khallikan vol. 3 p. 309.", sources: [source/al-aalam, source/wafayat-ayan], confidence: medium }

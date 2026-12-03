@@ -32,8 +32,8 @@ provenance:
 status:
   review: draft
   completeness: 3
-born: { edtf: "1128", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 7 p. 322: 522 AH = 1128 CE.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
-died: { edtf: "1207", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 7 p. 322: 604 AH = 1207 CE.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+born: { edtf: "1128", hijri: "0522", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 7 p. 322: 522 AH = 1128 CE.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+died: { edtf: "1207", hijri: "0604", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 7 p. 322: 604 AH = 1207 CE; Ibn al-Abbar gives 604, while al-Dhakhira al-Saniyya dates the death in Safar 603, which al-Zirikli inclines to prefer. {cite:al-aalam vol. 7 p. 322}", sources: [source/alam-zirikli-dar-al-ilm-2002, source/al-aalam] }
 relations:
   - { type: lived_in, target: place/al-andalus, note: "Place association from the person's nisba/name ⁦(أندلسي)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
   - { type: lived_in, target: place/seville, note: "Al-Zirikli, al-A'lam vol. 7 p. 322: lived in Seville.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
