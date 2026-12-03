@@ -2,33 +2,33 @@
 id: person/kurmanjan-datka
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/kurmanjan-datka.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/kurmanjan-datka.md}
 ---
 
-# Kurmanjan Datka
+# Qarmanjan Datqa
 
-Kurmanjan Datka (22 mai 1811 – 1er février 1907), née Kurmanjan Mamatbay kyzy, était une femme d'État kirghize qui gouverna le Kirghiz Alai et est rappelée comme la « Reine d'Alai », la « Reine du Sud » et la « Mère de la Nation » {cite:wikipedia-kurmanjan-datka-en}.
+Qarmanjan Datka (22 mai 1811 – 1er février 1907) est née Qarmanjan Mamatbay Qizi, une femme d'État kirghize qui dirigea l'Alaï kirghize, connue sous les noms de « Reine Alay », « Reine du Sud » et « Mère de la Nation ». {cite:wikipedia-kurmanjan-datka-en}.
 
-## Jeunesse et mariage
+## Son enfance et son mariage
 
-Elle naquit dans une famille aisée du clan Mungush dans la région d'Osh du Khanat de Kokand {cite:wikipedia-kurmanjan-datka-en}. À dix-huit ans, elle devait épouser un homme qu'elle n'avait jamais vu ; en le rencontrant lors du mariage, elle rompit avec la tradition, s'enfuit d'abord vers la Chine, puis séjourna finalement chez son père Mamatbay {cite:wikipedia-kurmanjan-datka-en}. En 1832, Alimbek, le seigneur féodal qui avait pris le titre de Datka et régné sur tous les Kirghizes de l'Alai, l'épousa {cite:wikipedia-kurmanjan-datka-en}.
+Il est né dans une famille aisée du clan Mongosh de la région d'Osh, dans le khanat de Khokent. {cite:wikipedia-kurmanjan-datka-en}. À dix-huit ans, elle devait épouser un homme qu'elle n'avait jamais vu auparavant ; lorsqu'ils se rencontrèrent le jour du mariage, elle brisa la tradition et s'enfuit d'abord en Chine, puis décida de vivre avec son père, Mamatbay. {cite:wikipedia-kurmanjan-datka-en}. En 1832, Alimbek l'épousa, une souveraine féodale qui prit le titre de « Datka » et gouverna tout le Kirghiz Alai {cite:wikipedia-kurmanjan-datka-en}.
 
-## Règne des Alai
+## Son règne pour les dieux
 
-Alimbek, homme politique clé dans le déclin du khanat de Kokand, fut assassiné lors d'un coup d'État palatial en 1862. Sa veuve fut reconnue par les khans de Boukhara et de Kokand comme souveraine des Alai et reçut elle-même le titre de Datka {cite:wikipedia-kurmanjan-datka-en}. Elle conserva les Alai jusqu'en 1876, lorsque la région fut annexée par l'Empire russe ; consciente de l'inutilité de la résistance, elle persuada son peuple d'accepter la suzeraineté russe {cite:wikipedia-kurmanjan-datka-en} {cite:wikipedia-kurmanjan-datka-ky}.
+Alimbek était un homme politique influent dans le khanat effondré de Khokand qui mourut lors d'un coup d'État palatial en 1862. Le khan de Boukhara et de Khokand reconnut sa veuve comme souveraine d'Alai et lui donna son propre titre « Datqa » {cite:wikipedia-kurmanjan-datka-en}. Ce territoire resta sous la bannière jusqu'en 1876, lorsque l'Empire russe annexa le territoire ; conscients de la futilité de la résistance, ils convainquirent leur peuple d'accepter la souveraineté russe {cite:wikipedia-kurmanjan-datka-en} {cite:wikipedia-kurmanjan-datka-ky}.
 
-En 1893, deux de ses fils et deux petits-fils furent accusés de commerce de contrebande et d'assassinat d'agents des douanes. Lorsque son fils préféré Kamchibek fut condamné à mort, elle refusa l'incitation de ses partisans à tenter un sauvetage, disant qu'elle ne laisserait pas ses espoirs privés causer de souffrance à son peuple, et assista à son exécution publique en 1895 ; les autres furent exilés en Sibérie, et elle se retira de la vie publique {cite:wikipedia-kurmanjan-datka-en}.
+En 1893, deux de ses fils et deux petits-enfants furent accusés de contrebande et de meurtre des agents des douanes. Lorsque son fils, feu Kamchepek, fut condamné à mort, il rejeta les demandes de ses partisans de le sauver, déclarant qu'il ne laisserait pas ses propres espoirs causer la souffrance de son peuple. Il assista à l'exécution publique de Kamtchepek en 1895 ; d'autres l'exilèrent en Sibérie, et il se retira de la vie publique {cite:wikipedia-kurmanjan-datka-en}.
 
-## Dernières années et héritage
+## Ses dernières années et son héritage de vie
 
-À la retraite à Mady, elle reçut une montre en or de l'empereur Nicolas II, et en 1906 l'officier finlandais Carl Gustaf Emil Mannerheim, alors colonel au service de la Russie, lui rendit visite et la photographia {cite:wikipedia-kurmanjan-datka-en}. Elle mourut à Mady le 1er février 1907, à plus de quatre-vingt-quinze ans, et fut enterrée à Osh aux côtés de son fils Kamchibek {cite:wikipedia-kurmanjan-datka-en} {cite:wikipedia-kurmanjan-datka-ru}. Son portrait figure sur le billet kirghiz de 50 som ; des monuments et rues à Bichkek et Osh portent son nom, l'année 2011 lui fut déclarée au Kirghizistan, et le film épique de 2014 Kurmanjan Datka : La Reine des montagnes raconte sa vie {cite:wikipedia-kurmanjan-datka-en}.
+Pendant son isolement à Maddy, il reçut une montre en or de l'empereur Nicolas II, et en 1906, il reçut la visite de l'officier finlandais Carl Gustav Emil Mannerheim, colonel au service russe, et la photographia {cite:wikipedia-kurmanjan-datka-en}. Il mourut à Madi le 1er février 1907, à l'âge de quatre-vingt-quinze ans, et fut enterré à Osh aux côtés de son fils Kamčibek {cite:wikipedia-kurmanjan-datka-en} {cite:wikipedia-kurmanjan-datka-ru}. Son image figure sur cinquante feuilles de Suma kirghize ; elle présente des monuments et des rues de Bichkek et d'Osh portant son nom. Elle a déclaré son année au Kirghizistan en 2011, et le film épique de 2014 « Qarmangan Datka : Reine des montagnes » raconte son histoire de vie {cite:wikipedia-kurmanjan-datka-en}.
 
-## Foi
+## Sa foi
 
-La seule mention scolaire pour Kurmanjan dans n'importe quelle édition lue se trouve dans la boîte d'information de l'article russe — l'islam sunnite — un champ d'infobox sans aucun texte ; le texte russe lui-même ne la désigne qu'une femme musulmane, l'infobox de l'article ouzbek indique l'islam en général, l'article anglais ne mentionne aucune religion dans son texte, et l'article kirghize ainsi que Wikidata n'ont aucune valeur religieuse {cite:wikipedia-kurmanjan-datka-ru} {cite:wikipedia-kurmanjan-datka-uz} {cite:wikipedia-kurmanjan-datka-en} {cite:wikidata-kurmanjan-datka}. Son règne, sa diplomatie et l'histoire de sa famille sont des actes et des milieux, pas des attestations. Son segment de foi est donc enregistré comme inconnu, signalé, la mention sunnite étant conservée dans la note du dossier.
+Le seul endroit mentionné par la secte kurmanjan dans l'édition facile à lire est la boîte d'information de l'article russe — l'islam sunnite — qui est une colonne encadrée non basée sur le texte ; l'article russe lui-même la décrit comme généralement musulmane, l'infobox de l'article ouzbek mentionne l'islam en général, le texte anglais ne mentionne aucune religion, et il n'y a aucune valeur religieuse dans l'article kirghiz ni sur Wikidata {cite:wikipedia-kurmanjan-datka-ru} {cite:wikipedia-kurmanjan-datka-uz} {cite:wikipedia-kurmanjan-datka-en} {cite:wikidata-kurmanjan-datka}. Quant à son jugement, sa diplomatie et ses histoires familiales, il s'agissait d'actions et d'environnement, pas de témoignages. Il consigna donc ses croyances comme « inconnues » avec des avertissements, et mémorisa la lecture de la boîte d'information sunnite dans ses notes.
 
 ## Sources
 
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Entités issues de la source définie ci-dessus, listées dans `data/source/`.
+- Cette révision de l'article doit être datée et citer la source qui a modifié chaque incident.

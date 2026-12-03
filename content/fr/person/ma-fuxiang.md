@@ -2,32 +2,29 @@
 id: person/ma-fuxiang
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ma-fuxiang.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ma-fuxiang.md}
 ---
 
-# Ma Fuxiang
+# Mon Fuxian
 
 ## Résumé
-Ma Fuxiang (4 février 1876 – 19 août 1932) était un érudit musulman hui, général et homme politique originaire de Linxia dans le Gansu : fils de Ma Qianling, frère cadet de Ma Fulu et père de Ma Hongkui. Il gouverna Ningxia de 1912 à 1920 puis Suiyuan de 1921 à 1925, puis présida la Commission des affaires mongoles et tibétaines. Il fonda l'Association islamique chinoise, finança des écoles et des publications musulmanes, et prit une position publique contre le système menhuan et le sectarisme religieux. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh} {cite:wikipedia-ma-fuxiang-ur}
+Ma Fuxiang (4 février 1876 – 19 août 1932) était un érudit, général et homme politique musulman originaire de Hui dans le Linxia, Gansu : fils de Ma Qianling, frère cadet de Lama Fuluo et père de Ma Hongkui. Il gouverna Ningxia de 1912 à 1920 puis Suyuan de 1921 à 1925, puis dirigea le Comité des affaires mongoles et tibétaines. Il fonda l'Association islamique chinoise, finança des écoles et publications islamiques, et adopta une position ouverte contre le système Munhuan et le sectarisme religieux. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh} {cite:wikipedia-ma-fuxiang-ur}
 
-Il existe un article en ourdou à son sujet mais pas en arabe ; cette page repose sur les articles en anglais, chinois et ourdou, tels qu'indiqués dans ses sources. L'article en ourdou est une traduction de l'anglais et fait partie de cette famille de sources.
+Il n'existe aucun article arabe à ce sujet, bien qu'il y ait un article en ourdou ; cette page est basée sur des articles en anglais, chinois et ourdou listés dans les sources. Les articles en ourdou sont des traductions de l'anglais et comportent une seule famille de sources.
 
-## Jeunesse et famille
-Il naquit à Linxia (Hezhou) le 4 février 1876, date sur laquelle les articles anglais et chinois ainsi que Wikidata s'accordent. Il étudia le Coran enfant — l'article chinois indique dans une mosquée — et grandit dans le monde militaire que son père et ses frères avaient construit dans le nord-ouest. L'article anglais, citant Lipman, désigne ses frères aînés comme étant Ma Fushou, Ma Fulu et Ma Fucai ; les deux articles ne diffèrent que sur le fait qu'il fût le troisième ou le quatrième fils de Ma Qianling. Lorsque Ma Fulu fut tué à Pékin en 1900, Ma Fuxiang succéda au commandement de son frère et hérita de son armée. Son fils Ma Hongkui hérita ensuite de cette armée à son tour et gouverna la Ningxia. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh}
+## Enfance et famille
+Il est né à Linxia (Hezhou) le 4 février 1876, date convenue par les articles en anglais, en chinois et sur Wikidata. Il étudia le Coran dès son plus jeune âge — le mot chinois pour « dans la mosquée » — et gravit les échelons dans le monde militaire construit par son père et ses frères dans le nord-ouest. L'article anglais basé sur Lippmann mentionne ses frères aînés : Ma Fuxu, Ma Fulu et Ma Futsai ; les deux articles diffèrent uniquement parce qu'il était le troisième fils de Ma Qianling, la quatrième mère. Lorsque Ma Fuluo mourut à Pékin en 1900, Ma Fuxiang lui succéda comme commandant et hérita de ses troupes. Son fils Ma Hongkui hérita également de l'armée et gouverna la Ningxia. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh}
 
-## Gouverneur et personnalité nationale
-Sous la République, il gouverna Ningxia de 1912 à 1920 puis Suiyuan de 1921 à 1925, et dans ses dernières années présida la Commission des affaires mongoles et tibétaines. Parallèlement à sa fonction, il travailla comme rédacteur en chef et mécène de l'apprentissage : il dirigea la gazette Shuofang Daozhi et soutenit les écoles musulmanes, les imams et l'édition. Il fonda l'Association islamique chinoise ainsi que d'autres organisations islamiques parrainées par le Kuomintang, les présentant comme des instruments d'éducation et d'unité nationale pour les musulmans chinois. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh}
+## Dirigeants et personnalités nationales
+Il gouverna sous la République de Ningxia de 1912 à 1920 puis sous Suyuan de 1921 à 1925, et dirigea dans ses dernières années le Comité des affaires mongoles et tibétaines. En plus de sa fonction, il travailla comme rédacteur et protecteur du savoir : il édita le dictionnaire géographique « Shuofang Daoqi » et soutenit les écoles islamiques, les imams et les publications. Il fonda l'Association islamique chinoise et d'autres organisations islamiques parrainées par le Kuomintang, fournissant des outils d'éducation et d'unité nationale aux musulmans chinois. Sa position publique le distingua du monde mukhwan du Nord-Ouest : il s'opposa au sectarisme religieux et au système Muhanyuan, qu'il considérait comme la cause de la violence, et réclama l'éducation et l'unité entre les sectes islamiques en Chine plutôt que de soutenir une secte ou un imam particulier ; La Chine est également reconnue pour son expertise dans la médiation entre groupes ethniques et confessions religieuses. Il était un ennemi du chef Jahri, Ma Yuanchang. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh}
 
-## Au-dessus des ordres
-Sa position publique le distinguait du monde menhuan du nord-ouest. Il s'opposait au sectarisme religieux et au système menhuan lui-même, qu'il considérait comme une cause de violence, et prônait l'éducation et l'unité entre les sectes de l'islam en Chine plutôt que de soutenir une seule secte ou imam ; l'article chinois souligne également son habileté à médier entre groupes ethniques et entre sectes religieuses. Il était un ennemi du chef Jahriyya Ma Yuanzhang. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh}
-
-## Décès
-Il mourut le 19 août 1932, à l'âge de 56 ans. Les sources présentent l'endroit dans trois lectures connexes, enregistrées ici ensemble plutôt que harmonisées : l'article chinois et les deux infoboxes situent le décès à Beiping (Pékin) ; le texte de l'article en anglais indique qu'il est mort près de Liangxiang alors qu'il se rendait à Pékin pour un traitement médical ; et l'article chinois sur son fils Ma Hongkui indique qu'il tomba malade lors d'un voyage entrepris pour son fils et mourut à Liulihe, Zhuozhou, en chemin. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh} {cite:wikipedia-ma-hongkui-zh}
+## Sa mort
+Il mourut le 19 août 1932, à l'âge de 56 ans. Des sources mentionnent le lieu du décès dans trois lectures consécutives enregistrées ici sans réconciliation artificielle : l'article chinois et la boîte d'information situent le décès à Beibin (Beijing) ; l'article anglais indique qu'il est mort près de Liangxiang alors qu'il se rendait à Pékin pour se soigner ; et l'article chinois sur son fils Ma Hongkui mentionne qu'il tomba malade en voyageant pour son fils et mourut à Liuelhe, Chuzhou, en chemin. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh} {cite:wikipedia-ma-hongkui-zh}
 
 ## Foi
-Sa foi est enregistrée comme inconnue. Les sources présentent une figure publique musulmane — éduquée au Coran lorsqu'elle était enfant, fondatrice d'organisations islamiques, mécène d'écoles et d'imams — qui s'est délibérément placée au-dessus des ordres, s'opposant au système menhuan et à la division sectaire ; aucune source ne cite une école ou un ordre comme appartenant à sa propre appartenance, et Wikidata n'a aucune valeur religieuse pour lui. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh} {cite:wikipedia-ma-fuxiang-ur} {cite:wikidata-ma-fuxiang}
+Son parcours religieux est « inconnu ». Les sources mentionnent une figure musulmane publique — qui a enseigné le Coran depuis l'enfance, fondé des organisations islamiques et parrainé des écoles et des imams — s'étant délibérément mise sur le chemin du désir, s'opposant au système sectaire et à la division sectaire ; il n'existe aucune source lisible mentionnant une secte ou une affiliation particulière, et Wikidata n'a pas de valeur religieuse. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh} {cite:wikipedia-ma-fuxiang-ur} {cite:wikidata-ma-fuxiang}
 
 ## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les sources mentionnées ci-dessus, qui sont enregistrées dans `data/source/`.
+- Les traductions et corrections ultérieures des articles nécessitent une révision périodique avec des dates de mise à jour claires.

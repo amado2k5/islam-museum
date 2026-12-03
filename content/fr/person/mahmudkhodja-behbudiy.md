@@ -2,33 +2,33 @@
 id: person/mahmudkhodja-behbudiy
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/mahmudkhodja-behbudiy.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/mahmudkhodja-behbudiy.md}
 ---
 
-# Mahmudkhodja Behbudiy
+# Mahmoud Khajeh Behboudi
 
-Mahmudkhodja Behbudiy (1875–1919) était un écrivain, éditeur ouzbek et dirigeant jadid dans le Turkestan russe, fondateur du magazine Ayina et du journal Samarcande, et auteur de la première pièce moderne d'Asie centrale {cite:wikipedia-behbudiy-en}.
+Mahmoud Khawaja Behboudi (1875–1919) était un écrivain et éditeur ouzbékistan, l'un des dirigeants du mouvement turkestan jadidi russe, fondateur du magazine « Ayineh » et du journal « Samarcande », ainsi que le premier dramaturge moderne d'Asie centrale {cite:wikipedia-behbudiy-en}.
 
-## Vie et fonction
+## Vie et position
 
-Il naquit le 20 janvier 1875 dans le village de Bakhshitepa, en périphérie de Samarcande, dans une famille d'érudits islamiques ; la boîte d'information de l'article russe indique le 30 janvier contre son propre plomb et toutes les autres éditions {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru} {cite:wikidata-behbudiy}. Il étudia dans une madrasa à Samarcande, travailla comme scribe et secrétaire auprès des tribunaux de qadi, et devint lui-même qadi et, selon les comptes russes et ouzbek, mufti de Samarcande {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru} {cite:wikipedia-behbudiy-uz}.
+Il est né le 20 janvier 1875 dans le village de Bakhshi Tepe, en périphérie de Samarcande, au sein d'une famille d'érudits islamiques ; la boîte d'information de l'article russe indique le 30 janvier, contrairement au texte lui-même et à toutes les autres éditions {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru} {cite:wikidata-behbudiy}. Il étudia dans une école à Samarcande, travailla comme greffier et greffier au tribunal du juge, puis devint juge — et mufti de Samarcande dans les récits russes et ouzbèks {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru} {cite:wikipedia-behbudiy-uz}.
 
 ## Édition et théâtre
 
-En 1903–1904, il ouvrit l'une des premières écoles de nouvelle méthode à Samarcande, publia des manuels scolaires tels que Mukhtasar-i jugrofiya-yi Rusi, et en 1911 mit en scène sa pièce Padarkush (Le meurtrier du père), le premier drame moderne d'Asie centrale {cite:wikipedia-behbudiy-en}. En 1913, il lança le journal Samarcande et la revue Ayina, qui portait les débats du mouvement jadid jusqu'aux fermetures en temps de guerre {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-uz}.
+En 1903–1904, il ouvrit l'une des premières écoles du nouvel ordre à Samarcande, écrivit des manuels dont « Brève géographie de la Russie », et en 1911 présenta sa pièce « Padrakush » (Le meurtrier du père), le premier drame moderne d'Asie centrale {cite:wikipedia-behbudiy-en}. En 1913, il publia le journal « Samarcande » et le magazine « Ayineh », qui couvraient les débats sur le mouvement Jadida et sa fermeture pendant la guerre {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-uz}. Il n'existe pas d'édition arabe de son article, c'est pourquoi il a écrit ce texte arabe à partir de sources disponibles.
 
-## Voyages et hajj
+## Son voyage et son pèlerinage
 
-Il voyagea beaucoup : un premier voyage en 1899 le mena à Istanbul, Le Caire, La Mecque et Médine pour le hajj, puis il revint via le Caucase et l'Iran ; un second voyage en 1914 à Istanbul et Edirne alimenta des rapports à Ayina, et à Syunik en Arménie, il fonda une école {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru}.
+Il voyagea beaucoup : son premier voyage en 1899 le mena en pèlerinages à Istanbul, Le Caire, La Mecque et Médine, revenant via le Caucase et l'Iran ; et le second voyage en 1914 à Istanbul et Edirne déclencha des rumeurs sur « Ayne ». À Syunik, en Arménie, il fonda une école {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru}.
 
-## Décès
+## Sa mort
 
-Après la Révolution de février, il siégea au conseil municipal de Samarcande et, en avril 1917, dirigea l'élection du comité exécutif musulman de la ville ; durant les années de la guerre civile, il fut arrêté lors d'un voyage vers le sud, détenu et torturé à Qarshi, puis exécuté là-bas le 25 mars 1919 sur ordre du dernier émir de Boukhara {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru}.
+Après la Révolution de février, il siégea au conseil municipal de Samarcande et dirigea l'élection du Comité exécutif islamique dans la ville en avril 1917 ; pendant les années de guerre civile, il fut capturé alors qu'il voyageait vers le sud, arrêté et torturé à Qurashi, puis exécuté là-bas le 25 mars 1919, sur ordre d'autres princes de Boukhara {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru}.
 
 ## Foi
 
-La seule mention scolaire pour Behbudiy dans l'une des six éditions lues figure dans l'infobox de l'article russe — Islam (Hanafi madhhab) — une famille d'infobox sans aucun texte ; les textes attestent de sa famille érudite, de son éducation à la madrasa et de ses bureaux de qadi et mufti, qui ne mentionnent pas d'école, et la valeur religieuse de Wikidata est l'islam en général {cite:wikipedia-behbudiy-ru} {cite:wikipedia-behbudiy-en} {cite:wikidata-behbudiy}. Son segment de foi est donc enregistré comme inconnu, signalé, avec l'inscription de la boîte d'information hanafite conservée dans la note du dossier.
+La seule mention concernant l'école de Behboudi en six éditions lisibles apparaît dans la boîte d'information de l'article russe — l'islam (école hanafite) — qui est une famille de cases non liées au texte ; les textes mentionnent sa famille de savants, ses études à l'école, ainsi que sa position de juge et de mufti, qui ne prouvent pas l'existence de l'école, et les valeurs religieuses sur Wikidata sont l'islam en général {cite:wikipedia-behbudiy-ru} {cite:wikipedia-behbudiy-en} {cite:wikidata-behbudiy}. Ainsi, ses croyances sont consignées comme inconnues, marquées par un érudit, avec des lectures hanafites consignées dans des carnets.
 
 ## Sources
 

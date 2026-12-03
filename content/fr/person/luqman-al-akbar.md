@@ -2,14 +2,14 @@
 id: person/luqman-al-akbar
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/luqman-al-akbar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/luqman-al-akbar.md}
 ---
 
 ## Vue d'ensemble
-Luqman ibn Ad, que al-Mas'udi appelle Luqman le Grand. Les rapports lui attribuent la construction du barrage de Saba, une chaussée qu'il aurait fait farsakh par un farsakh. {cite:muruj-al-dhahab p.489}
+Luqman ibn 'Ad, que al-Mas'udi appelait Luqman le Grand. Les rapports mentionnent la construction du barrage de Saba, un pont qui aurait été construit par un farsakh. {cite:muruj-al-dhahab p.489}
 
-## Longévité
-Al-Mas'udi dit, dans *Akhbar al-Zaman*, lorsqu'il parle de longue vie, qu'il vécut parmi son peuple la durée de vie des vautours. Il ajoute que les Arabes furent généreux dans la description de la longue vie de l'aigle et l'utilisèrent comme proverbe, et de même la santé du corps du corbeau. {cite:muruj-al-dhahab p.492}
+## Longue durée de vie
+Al-Mas'udi a déclaré dans *Akhbar al-Zaman*, en parlant de longévité, qu'il vivait parmi son peuple à l'époque de l'aigle. Il ajouta que les Arabes étaient doux dans leur description de la longue vie des aigles et les utilisaient comme métaphores, tout comme la santé des corbeaux. {cite:muruj-al-dhahab p.492}
 
-Le rapport provient uniquement d'al-Mas'udi et il nécessite une source supplémentaire.
+Ce rapport a été publié uniquement par Al-Masoudi et nécessite des sources supplémentaires.

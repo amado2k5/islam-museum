@@ -2,15 +2,15 @@
 id: person/malik-ibn-abbad-al-hadrami
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/malik-ibn-abbad-al-hadrami.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/malik-ibn-abbad-al-hadrami.md}
 ---
 
 ## Résumé
-Un marchand des Banu al-Hadrami dont le pacte s'étendait à Banu al-Aswad ibn Razn ; Les Khuza'a se jetèrent sur lui dans leur propre terre, le tuèrent et prirent ses biens — son assassinat fut le premier lien de la querelle qui se termina par l' [[event/khuzaa-bakr-clash-al-watir|attaque nocturne d'al-Watir]] {cite:ibn-hisham-saqqa 4/31}.
+Un marchand originaire de Banu Hadrami dont le règne dura jusqu'à Banu Al-Aswad bin Al-Razan ; Al-Khaza'a l'a attaqué sur leurs terres, l'a tué et s'est emparé de ses biens — son meurtre fut le premier épisode du conflit qui s'est terminé par [[event/khuzaa-bakr-clash-al-watir|Attaque nocturne à Al-Watir]] {cite:ibn-hisham-saqqa 4/31}.
 
-## Ce qu'Ibn Ishaq relate
-Malik ibn Abbad al-Hadrami partit comme marchand jusqu'à ce qu'il atteigne profondément les terres de Khuza'a, où ils se jetèrent sur lui, le tuèrent et prirent ses biens {cite:ibn-hisham-saqqa 4/31}. Le pacte des Hadrami à cette époque s'étendait à al-Aswad ibn Razn — c'est-à-dire aux Banu al-Aswad, les nobles de Banu al-Dayl — si bien que la vengeance pour l'homme tué et ses biens réapparut ensemble sur les Banu Bakr {cite:ibn-hisham-saqqa 4/31}.
+## Ce qu'Ibn Ishaq a raconté
+Malik ibn Abbad al-Hadrami commença son voyage comme commerçant jusqu'à atteindre le pays de Khaza'a, où ils l'attaquèrent, le tuèrent et s'emparèrent de ses marchandises {cite:ibn-hisham-saqqa 4/31}. À cette époque, l'ère Hadrami s'étendit à Al-Aswad ibn Al-Razan — c'est-à-dire Banu Al-Aswad, les nobles de Banu Al-Dail — si bien que la vengeance tomba de travers sur Banu Bakr et sa richesse. {cite:ibn-hisham-saqqa 4/31}.
 
 ## Pour les jeunes visiteurs
-C'était un marchand itinérant qui traversa les terres de Khuza'a ; ils le tuèrent et prirent sa marchandise. Il avait des liens de sang chez les Banu Bakr, si bien que son assassinat fut la cause d'une grande guerre ultérieure.
+Il était un marchand itinérant passant par le pays de Khuza'a ; ils l'ont tué et ont pris ses biens. Il avait des parents de sang parmi les Bani Bakr, si bien que son meurtre fut la cause de la grande guerre suivante.

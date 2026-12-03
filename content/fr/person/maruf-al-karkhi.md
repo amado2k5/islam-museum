@@ -2,14 +2,17 @@
 id: person/maruf-al-karkhi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/maruf-al-karkhi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/maruf-al-karkhi.md}
 ---
-## Vue d'ensemble
-Ma'ruf ibn Fayruz al-Karkhi de Bagdad, Abu Mahfuz, fut l'un des principaux ascètes et des premiers soufis de Bagdad au IIIe siècle, un client des Banu Hashim. Il entendit de la part 'Ali ibn Musa al-Rida et de ses compagnons, de Dawud al-Ta'i et d'autres, et mourut en 200 H ; sa tombe à Bagdad demeure un sanctuaire célèbre. {cite:siyar-alam-nubala-ideas-house p.3903}
+## Résumé
+Ma'ruf bin Fayruz al-Karkhi al-Baghdadi, Abu Mahfuz, fut l'un des principaux soufis et ascètes de Bagdad au IIIe siècle de l'État de l'A-H-Hé-Christ ; il était un ancien Banu Hashim, entendu de la part d'Ali ibn Musa al-Ridha et de ses compagnons, ainsi que de Dawud al-dan, d'autres. Il mourut en 200 de l'Hégrie, et sa tombe à Bagdad est un lieu saint célèbre. {cite:siyar-alam-nubala-ideas-house p.3903}
 
-## Debout
-Il était considéré comme le porte-étendard des ascètes de son époque. Lorsque Ahmad ibn Hanbal fut interrogé sur la « connaissance des réalités », il répondit : « Malheur à vous ! Faut-il quelque chose de savoir au-delà de ce que Ma'ruf a acquis ? » Sufyan ibn 'Uyayna dit à ses compagnons que Bagdad comptait parmi eux son sage — c'est-à-dire Ma'ruf. {cite:siyar-alam-nubala-ideas-house p.3903-3904}
+## Sa position
+Il était considéré comme la bannière des soufis et des ascètes de son époque ; Ahmad ibn Hanbal répondit à ce sujet lorsqu'on lui demanda la connaissance de la vérité : « Malheur à vous ! Et la connaissance signifie-t-elle seulement ce qu'il sait ? » Sufyan ibn Uyaynah dit à ses compagnons qu'à Bagdad il y avait parmi eux un homme sage, un homme bon. {cite:siyar-alam-nubala-ideas-house p.3903-3904}
 
-## Dictons
-Al-Dhahabi transmet plusieurs de ses paroles sur la charité et le soin des pauvres, parmi lesquelles : « Trois choses sont le réconfort des croyants : retenir le mal, bonne joie envers quiconque fait le bien, ouvertement ou intérieurement, et un souvenir abondant de Dieu. » {cite:siyar-alam-nubala-ideas-house p.3904}
+## D'après ses mots
+Al-Dhahabi cite plusieurs de ses propos sur la charité et le soin des pauvres, notamment ses mots : « Trois qualités de réconfort pour le croyant : éviter le danger, donner de bonnes nouvelles de la part de bienfaiteurs extérieurs ou cachés, et se souvenir fréquemment d'Allah. » {cite:siyar-alam-nubala-ideas-house p.3904}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte identifie Ma'ruf al-Karkhi comme Abu Mahfouz al-Baghdadi, un érudit ascète, et le nom de son père est Fairuz, et l'on dit que c'est al-Furzan qui l'a rédigée. Il est rapporté qu'Ahmad ibn Hanbal répondit à ceux qui disaient qu'il manquait de connaissances en disant que ce qu'il avait acquis était déjà connu, et que Sufyan ibn Uyaynah affirmait que les habitants de Bagdad restaient dans le meilleur état parmi eux. Sa mort est estimée à 200, et certains disent 204. {cite:islamenc 108/10422}.

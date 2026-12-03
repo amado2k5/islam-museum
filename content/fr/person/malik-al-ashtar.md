@@ -2,24 +2,38 @@
 id: person/malik-al-ashtar
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/malik-al-ashtar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/malik-al-ashtar.md}
 ---
 
-## Vue d'ensemble
-Malik ibn al-Harith al-Ashtar al-Nakha'i, l'un des compagnons et commandants d'Ali. {cite:muruj-al-dhahab p.637}
+## Résumé
+Malik ibn al-Harith al-Ashtar al-Nakha'i fut parmi les compagnons et chefs d'Ali. {cite:muruj-al-dhahab p.637}
 
 ## À al-Baladhuri
-Dans le récit d'al-Baladhuri sur le premier passage de la route, Abu Ubayda envoya Maysara ibn Masruq al-Absi, qui frappa les Romains et ceux qui les accompagnaient des Ghassan, Tanukh et Iyad arabisés. Puis Malik al-Ashtar vint le rejoindre en renfort depuis Abu Ubayda alors qu'il était à Antioche. La source affirme que les rapports divergent à ce sujet. {cite:futuh-buldan-maarif-1407} Voir [[event/first-crossing-of-darb-baghras|la première traversée de Darb Baghras]].
+Dans le récit d'Al-Baladhuri sur le premier passage routier, Abu Ubaidah Maysarah ibn Masruq al-Absi fut envoyé et vainquit les Romains et leurs compagnons arabisés venus de Ghassan, Nukh et Iyad. Puis Malik al-Ashtar le rejoignit avec des renforts d'Abu Ubaidah alors qu'il était à Antioche. La source mentionna que les récits divergent quant à ce rapport. {cite:futuh-buldan-maarif-1407} voir [[event/first-crossing-of-darb-baghras|Le premier franchissement de la ligne Begras]].
 
-## In al-Mas'udi
-Al-Mas'udi affirme qu'il s'agit de Malik ibn al-Harith al-Nakha'i, qui partit de Koufa avec deux cents hommes dans l'armée des rebelles contre Uthman. {cite:muruj-al-dhahab p.637}
+## Par Al-Masoudi
+Al-Mas'udi affirma qu'il s'agissait de Malik ibn al-Harith al-Nakha'i, qui marcha depuis Koufa avec deux cents hommes au sein des forces rebelles contre Uthman. {cite:muruj-al-dhahab p.637}
 
-## Encyclopédie de l'islam : Malik al-Ashtar et les guerres civiles
-Malik ibn al-Harith al-Nakha'i, surnommé al-Ashtar, « l'homme aux paupières inversées », d'une blessure reçue à la bataille de Yarmuk (15/636), fut un guerrier et agitateur politique à l'époque du calife Uthman, puis un partisan d'Ali. Il se distingua lors de la campagne contre les Byzantins et s'aventura même au-delà de Darb en territoire ennemi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 753}
+## Ali confia Al-Ashtar à son usage et à sa consultation (p. 226)
+Al-Sallabi mentionna qu'Ali avait envoyé Al-Ashtar en Égypte et l'avait conseillé sur son usage et ses conseils. Il lui a dit : « N'entre pas dans vos consultations comme un avare qui détournera votre attention de la confiance et promettra la pauvreté, ni comme un lâche qui vous affaiblit dans de grandes affaires, ou comme un homme avide qui vous orne d'injustice dans le mal. » {cite:sallabi-ali-vol1 p. 226}.
 
-Il fut l'un des agitateurs les plus persistants contre Uthman et la classe dirigeante de l'époque, et défendit les revendications des guerriers envers les fées (butin constitué de biens terriens). Après une scène violente devant le gouverneur d'Uthman à Koufa, Sa'id ibn al-As (33/653-4), il fut banni en Syrie avec dix autres agitateurs. Mu'awiya le renvoya en Irak, mais Sa'id le renvoya à Homs ; il retourna rapidement à Koufa et attira de nouveau les masses. Il dirigea le groupe séditieux qui empêcha le retour de Sa'id et obtint la nomination d'Abu Musa al-Ash'ari comme gouverneur (34/654-5). Lors de la révolte de Médine qui se termina par le meurtre d'Uthman (35/656), il amena deux cents hommes de Koufa et se joignit au siège de la maison ; certaines sources le nomment parmi les meurtriers. {cite:encyclopaedia-of-islam-2 vol. 1 p. 753}
+Parmi les conseils qu'il a donnés figuraient : « Qu'on l'utilise par choix, pas par favoritisme ou altruisme », car le favoritisme et le favoritisme dans les actes sont des branches de l'injustice et de la trahison {cite:sallabi-ali-vol1 p. 226}. Il lui conseillait de choisir des personnes justes, pures, instruites et expérimentées parmi celles qui ont la bonne famille {cite:sallabi-ali-vol1 p. 226}.
 
-Sous Ali, il menaça les récalcitrants jusqu'à ce qu'ils prêtent serment d'allégeance, et il fut envoyé à Koufa avec d'autres notables pour rallier son peuple à Ali lors de la campagne contre Aïcha, Talha et al-Zubayr. Il combattit à la bataille du Chameau (36/656), où un duel avec Abdallah ibn al-Zubayr est rapporté. À la tête de l'avant-garde d'Ali contre Mu'awiya, il fit construire par le peuple de Raqqa un pont de bateaux sur l'Euphrate, et à Siffin il commanda l'aile droite. {cite:encyclopaedia-of-islam-2 vol. 1 p. 753}
+Le livre mentionne qu'Ali savait que les dirigeants non consultés ne connaissaient ni les forces ni les faiblesses de sa situation, et que le Conseil de la Choura savait ce qu'il ignorait {cite:sallabi-ali-vol1 p. 226}, et ceci est un commentaire d'Al-Sallabi, pas un remake explicite d'Ali.
 
-Lorsque l'arbitrage fut proposé, Ali souhaita le nommer arbitre, mais ses partisans refusèrent, sachant que cela prolongerait la guerre. Lorsqu'une trêve fut convenue, il voulut continuer à se battre et tenta d'éviter de la signer. Ali le nomma alors gouverneur de Mawsil et d'autres villes, où il rencontra l'opposition d'al-Dahhak ibn Qays al-Fihri, que Mu'awiya avait nommé, et se retira à Mawsil ; il fut alors nommé gouverneur d'Égypte. Il n'atteignit jamais l'Égypte : à al-Kulzum, en 37 H (658) ou peut-être 38, il fut empoisonné par le logistarius local selon les sources. Mu'awiya est soupçonné d'avoir instigé l'empoisonnement ; il considérait al-Ashtar, avec Ammar ibn Yasir, comme l'une des « armes » d'Ali. Physiquement, al-Ashtar était un géant, et son épée portait le nom d'al-Ludidi, « l'éclat de l'eau courante ». {cite:encyclopaedia-of-islam-2 vol. 1 p. 753}
+### Notes
+- L'ère al-Ashtar apparaît dans le livre sous une forme concise, et le texte est confus sur plusieurs lignes, ce qui l'explique non complètement.
+- Se fier au texte du traité nécessite de se référer aux sources originales citées dans le livre.
+
+## Son leadership sur l'île, puis l'Égypte, et Ali lui confia (tiré du livre Al-Sallabi)
+Le livre le mentionne dans la liste des gouverneurs comme gouverneurs de l'île puis de l'Égypte {cite:sallabi-ali-vol1 p. 358}. Ce livre est considéré comme celui qu'Ali a confié comme source des concepts administratifs dans la province : ministériel, conseil, militaire, fiscalité, supervision et sélection {cite:sallabi-ali-vol1 p. 361}{cite:sallabi-ali-vol1 p. 366}. voir [[concept/ali-administrative-thought|Concepts administratifs selon Ali]]. Le livre mentionne qu'Ali l'a envoyé en Égypte, et parmi ses mots : « Alors tu as une affaire à gérer. » {cite:sallabi-ali-vol1 p. 372}.
+
+## Encyclopédie islamique : Malik al-Ashtar et la guerre de Fitnah
+Malik ibn al-Harith al-Nakha'i, connu sous le nom d'al-Ashtar (qui avait deux paupières inversées), fut blessé lors de la bataille de Yarmouk (15 H/636 AD), et fut combattant et prédicateur politique durant le califat ouchman, devenant plus tard partisan d'Ali. Il se distingua lors de la campagne contre les Romains jusqu'à ce qu'il franchisse finalement le territoire ennemi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 753}
+
+Il fut l'un des provocateurs les plus farouches contre Ooutman et la classe dirigeante de son époque, défendant les droits du calife à l'armée. Après un violent différend avec le gouverneur d'Oouthman à Koufa, Sa'id ibn al-As (33 H/653-654 AD), il fut expulsé avec dix autres instigateurs vers le Levant. Muawiya le renvoya en Irak, mais Sa'id le renvoya à Homs, qui retourna bientôt à Koufa et incita de nouveau la population. Il dirigea le groupe qui empêcha le retour de Sa'id et obtint la nomination d'Abou Musa al-Ash'ari comme gouverneur (34 H/654-655 AD). Lors de la rébellion de Médine, qui se termina par l'assassinat d'Uthman (35 H/656 AD), il amena deux cents hommes de Koufa et prit part au siège de la ville. Certaines sources mentionnent son nom parmi les assassins du calife. {cite:encyclopaedia-of-islam-2 vol. 1 p. 753}
+
+Sous le règne d'Ali, il menaça ceux qui refusaient de prêter allégeance et les envoya à Koufa avec d'autres personnages pour gagner son peuple aux côtés d'Ali dans ses campagnes contre Aïsha, Talha et al-Zubayr. Il assista à la bataille du Chameau (36 H / 656 AD), et des sources mentionnent son duel avec Abdallah ibn al-Zubayr. Il fut à l'avant-garde de forces ressemblant à Muawiya, forçant les habitants de Raqqa à construire un pont naval sur l'Euphrate, et à Siffin, il dirigea l'aile droite. {cite:encyclopaedia-of-islam-2 vol. 1 p. 753}
+
+Lorsque l'arbitrage fut proposé, Ali voulut médier, mais ses partisans refusèrent, sachant que cela prolongerait la guerre. Lorsque l'accord de cessez-le-feu fut annoncé, il voulut continuer à combattre et tenta de ne pas signer la paix. Ali prit alors le contrôle de Mossoul et d'autres territoires, confronté à l'opposition d'al-Dahhak ibn Qays al-Fihri, gouverneur de Muawiya, alors il se retira à Mossoul et le nomma ensuite en Égypte. Cependant, il n'y parvint pas, car il fut tué à al-Kalzum en 37 H (658 apr. J.-C.) ou possiblement 38 H par le gouverneur local, comme le mentionne la source. On pense que Muawiya fut l'instigateur du poison, car il considérait al-Ashtar aux côtés d'Ammar ibn Yasir d''Adhra (Ali 'Adhra' Ali). Al-Ashtar était de grand corps, et son épée s'appelait « al-Ladidi », ce qui signifie le scintillement de l'eau qui coule. {cite:encyclopaedia-of-islam-2 vol. 1 p. 753}
