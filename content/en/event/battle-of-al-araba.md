@@ -2,12 +2,13 @@
 id: event/battle-of-al-araba
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/battle-of-al-araba.md}
 ---
 ## Overview
-al-Baladhuri relates that [[person/yazid-ibn-abi-sufyan|Yazid ibn Abi Sufyan]] heard that a Byzantine force had gathered at al-Araba in the land of Palestine. He sent against them [[person/abu-umama-al-sudayy|Abu Umama al-Sudayy ibn Ajlan al-Bahili]]. He inflicted a defeat on them, killed their leader, and withdrew. {cite:futuh-buldan-maarif-1407 p.151-152}
+Al-Baldhouri menceritakan bahwa [[person/yazid-ibn-abi-sufyan|Yazid ibn Abi Sufyan]] Dia mendengar bahwa pasukan Bizantium telah berkumpul di kereta di tanah Palestina. Dia mengirim pasukan melawan mereka [[person/abu-umama-al-sudayy|Abu Umamah Al-Sadai bin Ajlan Al-Buhaili]]. Mereka mengalami kekalahan telak, membunuh pemimpin mereka, lalu mundur. {cite:futuh-buldan-maarif-1407 p.151-152}
 
-## Abu Mikhnaf's account
-al-Baladhuri, quoting Abu Mikhnaf, relates that six Byzantine commanders camped at al-Araba with three thousand men. Abu Umama defeated them and killed one of the commanders. He then pursued them to al-Dabiya, defeated them there, and the Muslims took fine booty. {cite:futuh-buldan-maarif-1407 p.151-152}
+## The novel of Abu Makhnaf
+Al-Balduri, mengutip Abu Mikhnaf, menceritakan bahwa enam komandan Bizantium berkemah di kereta dengan tiga ribu orang. Abu Amma mengalahkan mereka dan membunuh salah satu komandan. Kemudian ia mengejar mereka hingga ke Al-Dabiyya, mengalahkan mereka di sana, dan Muslim mengambil rampasan perang. {cite:futuh-buldan-maarif-1407 p.151-152}
 
-He adds that elders of the people of Syria counted it the first battle of the Muslims. It belongs to the [[event/conquest-of-syria|conquest of Syria]], and its approximate date of 13 AH is derived. {cite:futuh-buldan-maarif-1407 p.151-152}
+Ia menambahkan bahwa para sheikh rakyat Suriah menganggap ini sebagai pertempuran pertama bagi Muslim. Pertempuran ini sudah ada sejak [[event/conquest-of-syria|Invasi Suriah]], dan perkiraannya berasal dari tahun 13 H. {cite:futuh-buldan-maarif-1407 p.151-152}

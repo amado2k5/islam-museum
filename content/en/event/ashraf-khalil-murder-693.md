@@ -2,10 +2,11 @@
 id: event/ashraf-khalil-murder-693
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ashraf-khalil-murder-693.md}
 ---
 ## Overview
-In 693 AH al-Malik al-Ashraf Salah al-Din Khalil ibn al-Mansur was killed by Amir Baydara, according to Ibn al-Imad. {cite:shadharat-dhahab p. 422}
+Pada tahun 693 H, raja bangsawan Salah al-Din Khalil ibn al-Mansur dibunuh oleh Pangeran Baydara, menurut Ibn al-Imad. {cite:shadharat-dhahab p. 422}
 
 ## The account
-al-Ashraf sent the army with his vizier to Cairo and went out for hunting with his close companions. In the afternoon Amir Bindar came with a group of emirs and they killed the sultan, and they made Bindar sultan, with the title al-Malik al-Qahir. Then the Khassakiyya, led by Katbugha, met them, and Bindar was routed and killed, and al-Malik al-Nasir was installed. al-Shujai was confirmed as vizier. Then al-Shujai resolved to kill Katbugha, and he besieged him in the citadel, but some of the sultan's mamluks killed him, and people rejoiced at his death. {cite:shadharat-dhahab p. 422}
+Al-Ashraf mengirim pasukan bersama menterinya ke Kairo dan pergi berburu bersama rekan-rekan dekatnya. Pada sore hari, Pangeran Bandar datang bersama sekelompok pangeran dan membunuh sultan, memberinya gelar Sultan Bandar al-Qahir. Kemudian al-Khasqi, dipimpin oleh Katbuga, bertemu mereka, mengalahkan Bandar, membunuhnya, dan Raja al-Nasir diangkat menjadi wazir. Al-Shuja'i dikonfirmasi sebagai wazir. Kemudian al-Shuja'i memutuskan untuk membunuh Katbugha dan mengepungnya di benteng, tetapi beberapa Mamluk membunuh sultan, dan rakyat merayakan kematiannya. {cite:shadharat-dhahab p. 422}

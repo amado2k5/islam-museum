@@ -2,15 +2,16 @@
 id: event/battle-of-the-strait-740
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/battle-of-the-strait-740.md}
 ---
-## Overview
-A naval battle in the Strait (the Straits of Gibraltar) around 740 AH, shortly before the crossing of the sultan [[person/abu-al-hasan-al-marini|Abu al-Hasan al-Marini]]. Ibn Khaldun calls it "the battle of the naval Strait, and the taking of the fleet of the Muslims". {cite:tarikh-ibn-khaldun-ibar p.1964-1965}
+## Ringkasan
+Sebuah insiden angkatan laut di gang (Selat Gibraltar) sekitar tahun 740 H, tepat sebelum penyeberangan Sultan [[person/abu-al-hasan-al-marini|Abu al-Hasan al-Marini]]. Ibn Khaldun menyebutnya 'Insiden Gang Maritim dan Kekuasaan Armada Muslim.' {cite:tarikh-ibn-khaldun-ibar p.1964-1965}
 
-## Preparations
-Abu al-Hasan equipped fleets on the coasts, mobilised the people of the Maghrib and marched to Ceuta. The Christian side sent out its fleet into the Strait to stop him crossing. Zayd ibn Farhun, commander of the fleet of Bejaia, reached Ceuta with sixteen ships, and the fleets of the Maghrib gathered at the port of Ceuta and reached about a hundred. {cite:tarikh-ibn-khaldun-ibar p.1964-1965}
+## Persiapan
+Abu al-Hasan menyiapkan armada di pesisir, memobilisasi rakyat Maroko, dan melakukan perjalanan ke Ceuta. Pihak Kristen mengirim armadanya ke gang untuk mencegah penyeberangan. Ia tiba di Ceuta, Zaid ibn Farhoun, komandan armada Bejaia, dengan enam belas kapal, dan armada Maroko tiba di pelabuhan Ceuta, berjumlah sekitar seratus orang. {cite:tarikh-ibn-khaldun-ibar p.1964-1965}
 
 ## The battle
-The sultan placed the command of the fleet under [[person/muhammad-ibn-ali-al-azafi|Muhammad ibn Ali al-Azafi]], lord of Ceuta, and ordered him to engage the Christian fleet. Ibn Khaldun says that the Muslims were victorious, killed the enemy fleet's commander, "Almand", and drove his fleet to the port of Ceuta. {cite:tarikh-ibn-khaldun-ibar p.1964-1965}
+Sultan memegang komando armada selama [[person/muhammad-ibn-ali-al-azafi|Mohammed bin Ali Al-Azfi]] Gubernur Ceuta memerintahkannya untuk menghadapi armada Kristen. Ibn Khaldun menyebutkan bahwa Muslim menang, membunuh komandan armada musuh, 'Al-Maland,' dan memimpin armadanya ke pelabuhan Ceuta. {cite:tarikh-ibn-khaldun-ibar p.1964-1965}
 
-The Gregorian date is derived from the Hijri year.
+Kalender Gregorian berasal dari kalender Hijriah.

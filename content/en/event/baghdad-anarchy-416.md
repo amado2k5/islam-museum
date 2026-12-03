@@ -2,13 +2,14 @@
 id: event/baghdad-anarchy-416
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/baghdad-anarchy-416.md}
 ---
-## Summary
-In 416 AH the sultan Sharaf al-Dawla died, his treasuries were plundered, and Jalal al-Dawla Abu Tahir, son of Baha al-Dawla, took power while still in Basra {cite:shadharat-dhahab p. 204}.
+## Ringkasan
+Pada tahun 416 H, Sultan Sharaf al-Dawla meninggal dan harta bendanya dijarah, dan Jalal al-Dawla Abu Tahir, putra Baha al-Dawla, mengambil alih kekuasaan saat masih di Basra {cite:shadharat-dhahab p. 204}.
 
-## Troops change sides
-Jalal al-Dawla bestowed a robe on his vizier, Sharaf al-Mulk Abu Sa'id ibn Makula. The troops then turned to King Abu Kalijar, who had been the heir of his father Sultan al-Dawla, and his name was proclaimed in Baghdad {cite:shadharat-dhahab p. 204}.
+## Pasukan mengubah kesetiaan mereka
+Jalal al-Dawla memberikan jubah kehormatan kepada menterinya kepada Raja Abu Sa'id ibn Makula. Kemudian pasukan beralih ke Raja Abu Kalijar, yang merupakan ahli waris ayahnya Sultan al-Dawla, dan menyatakan namanya di Baghdad {cite:shadharat-dhahab p. 204}.
 
-## Chaos of the rogues
-People were thrown into confusion. Armed gangs seized people openly, walked the streets at night with candles and torches, raided houses, and tortured owners until they revealed their valuables. They burned the house of al-Sharif al-Murtada, and no caravan left Baghdad {cite:shadharat-dhahab p. 204}.
+## Kekacauan Pencuri
+Orang-orang masuk dalam keadaan bingung. Geng bersenjata secara terbuka menangkap orang, berkeliaran di jalanan pada malam hari membawa lilin dan obor, menggerebek rumah, dan menyiksa pemilik rumah sampai mereka mengungkapkan harta berharga mereka. Mereka membakar rumah Sharif al-Murtada, dan tidak ada karavan yang meninggalkan Baghdad {cite:shadharat-dhahab p. 204}.

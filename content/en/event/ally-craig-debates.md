@@ -2,17 +2,18 @@
 id: event/ally-craig-debates
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ally-craig-debates.md}
 ---
-## Summary
-The Shabir Ally–William Lane Craig debates of 2002 and 2013 on the resurrection of Christ and the concept of God. {cite:reasonablefaith-concept-of-god-debate}
+## Ringkasan
+Perdebatan antara Shabir Ali dan William Lynn Craig 2002 dan 2013 tentang kebangkitan Kristus dan konsep Tuhan. {cite:reasonablefaith-concept-of-god-debate}
 
-## The line of the debates
-A disciplined historical-doctrinal contest: Christ's resurrection and crucifixion and the concept of God, argued with source-criticism and history on both sides.
+## Garis Debat
+Debat historis-doktrinal yang disiplin: kebangkitan Kristus, penyaliban-Nya, dan konsep Tuhan, yang didasarkan pada argumen yang mengkritik sumber dan sejarah di kedua belah pihak.
 
 ## The exchange — what each side said
-- **Ally (the resurrection, 2002)**: attacked the solidity of the Gospel evidence for a bodily rising — divergent accounts, no early independent witnesses, and the Qur'anic reading of Jesus' fate.
-- **Craig**: ran his known method — four facts agreed by most historians (the burial, the empty tomb, the appearances, the disciples' faith) and resurrection as their only sufficient explanation.
-- **Ally (the concept of God, 2013)**: only Tawhid preserves the essence's greatness — any division of the divine essence yields plurality; reason and revelation stand on pure unicity.
-- **Craig**: re-ran the personal-creator and ontological arguments, holding the Trinity enriches rather than contradicts unity.
-- **The verdict**: a sober historical-philosophical exchange; each side held its method and the question stayed between the two scriptures. {cite:reasonablefaith-concept-of-god-debate} {cite:aomin-pretoria-debate-2013}
+- **Ali (Kebangkitan Kristus, 2002)**: Tantangan terhadap kekakuan bukti alkitabiah untuk kebangkitan daging—narasi yang berbeda, ketiadaan saksi independen awal, dan pembacaan "kematian sejati" dalam konteks Al-Qur'an tentang nasib Yesus.
+- **Craig**: Memaparkan metodologi terkenalnya — empat fakta yang disepakati oleh sebagian besar sejarawan (pemakaman, makam kosong, penampakan manusia, iman murid) dan bahwa kebangkitan adalah satu-satunya penjelasan yang cukup.
+- **Ali (Konsep Tuhan, 2013)**: Hanya monoteisme yang mempertahankan kebesaran diri: yaitu, pembagian esensi ilahi yang mengarah pada pluralitas, dan akal serta wahyu didasarkan pada monoteisme murni.
+- **Craig**: Ia mengembalikan argumen pencipta pribadi dan argumen ontologis, dan bahwa trinitas tidak bertentangan dengan kesatuan tetapi memperkayanya.
+- **Bab**: Pertukaran sejarah–filosofis yang solid; masing-masing pihak mempertahankan metodologinya sendiri, dan pertanyaan tetap berada di antara dua wahyu. {cite:reasonablefaith-concept-of-god-debate} {cite:aomin-pretoria-debate-2013}

@@ -2,11 +2,12 @@
 id: event/al-hadi-frees-the-prisoners-at-the-plea-of-two-men-of-his-circle-294
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-frees-the-prisoners-at-the-plea-of-two-men-of-his-circle-294.md}
 ---
 
 ## Overview
-Muhammad ibn al-Haytham and Ahmad ibn al-Arbad al-Masrabani, who had shown loyalty to al-Hadi, pleaded for Abdallah ibn Musa al-Dahhaf al-Amri, his companions and the men of the Jasiyin. Al-Hadi freed them. The men of trouble then gathered in Wadi Najran and grew more resentful.
+Muhammad ibn al-Haytham dan Ahmad ibn al-Arbad al-Misriani, yang telah menunjukkan kesetiaan mereka kepada al-Hadi, memohon kepada Abdullah ibn Musa al-Dahf al-Amiri, para sahabatnya, dan para pria Jasin. al-Hadi membebaskan mereka. Kemudian para pengikut bermasalah berkumpul di lembah Najran dan semakin dendam.
 
 ## Detail
-The book says that Muhammad ibn al-Haytham and Ahmad ibn al-Arbad al-Masrabani, who showed al-Hadi goodwill and sincere counsel, spoke for Abdallah ibn Musa al-Dahhaf al-Amri, his companions and the men of the Jasiyin. Al-Hadi granted their plea and released them. The narrator notes that the men of trouble did not thank the ruler for this favour; they all gathered in Wadi Najran, and their resentment of the ruler grew.
+Kitab tersebut menyatakan bahwa Muhammad ibn al-Haytham dan Ahmad ibn al-Arbad al-Misriani, yang menunjukkan niat baik dan nasihat tulus, berbicara atas nama Abdullah ibn Musa al-Duhf al-Amiri, para sahabatnya, dan orang-orang Jasi. Al-Hadi menyetujui permintaan mereka dan membebaskan mereka. Narator mencatat bahwa orang-orang yang bermasalah tidak berterima kasih kepada penguasa atas berkat ini; sebaliknya, mereka semua berkumpul di lembah Najran, dan ketidakpuasan mereka terhadap penguasa semakin meningkat.

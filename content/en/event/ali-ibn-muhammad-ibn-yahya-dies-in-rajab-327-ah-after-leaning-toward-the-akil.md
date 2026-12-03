@@ -1,13 +1,13 @@
 ---
 id: event/ali-ibn-muhammad-ibn-yahya-dies-in-rajab-327-ah-after-leaning-toward-the-akil
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/ali-ibn-muhammad-ibn-yahya-dies-in-rajab-327-ah-after-leaning-toward-the-akil.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ali-ibn-muhammad-ibn-yahya-dies-in-rajab-327-ah-after-leaning-toward-the-akil.md}
 ---
 
 ## Overview
-Ali ibn Muhammad ibn Yahya ibn al-Husayn died of illness on Wednesday, six nights before the end of the month of Rajab 327 H. He had shown some sympathy towards the Akil, to the detriment of his cousin.
+Ali ibn Muhammad ibn Yahya ibn al-Husayn meninggal karena sakit pada hari Rabu, enam malam sebelum akhir Rajab 327 H. Ia menunjukkan sedikit simpati kepada al-Aqil, yang memengaruhi sepupunya.
 
 ## Detail
-The book states that Ali ibn Muhammad ibn Yahya ibn al-Husayn had shown some sympathy towards the Akil, to the detriment of his cousin, with the intention of betraying him. An illness struck him, and he died on Wednesday, six nights before the end of the month of Rajab of the same year. The book mentions his cousin only by his family ties.
+Buku tersebut menyebutkan bahwa Ali ibn Muhammad ibn Yahya ibn al-Husayn menunjukkan sedikit simpati kepada al-Aqil dengan mengorbankan sepupunya, dengan niat mengkhianatinya. Ia jatuh sakit dan meninggal pada hari Rabu, enam malam sebelum akhir Rajab tahun yang sama. Buku ini hanya menyebutkan sepupunya melalui doa keluarganya.

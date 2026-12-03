@@ -2,16 +2,17 @@
 id: event/aqtay-murder-652
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/aqtay-murder-652.md}
 ---
 ## Overview
-In Sha'ban 652 AH the amir Fares al-Din Aqtay, a Turkish Salihi Najmi, was killed. {cite:shadharat-dhahab p.263}
+Dalam Sha'ban 652 H, Pangeran Faris al-Din al-Aqtay, seorang Salih Najmi Turki, tewas. {cite:shadharat-dhahab p.263}
 
-## His career as the Shadharat tells it
-Ibn al-Imad describes him as brave and generous. al-Salih bought him for a thousand dinars. When power passed to his comrade al-Malik al-Mu'izz, Aqtay, as Ibn al-Imad says, went to great lengths in humiliating others and in tyranny, and used to ride as a king rides. He married the daughter of the lord of Hama, and asked al-Mu'izz for the Citadel of the Mountain (the Cairo citadel) to hold his wedding in it. {cite:shadharat-dhahab p.263}
+## Kariernya sebagai penyair menunjukkan bahwa
+Ibn al-Imad menggambarkannya sebagai pemberani dan murah hati. Al-Salih membelinya dengan harga seribu dinar. Ketika kekuasaan berpindah ke rekannya Raja al-Mu'izz, al-Aqtay, seperti kata Ibn al-Imadd, melakukan batas ekstrem dengan mempermalukan orang lain dan menindas orang lain, menunggang kuda seperti yang dilakukan raja. Ia menikahi putri penguasa Hama dan meminta al-Mu'izz untuk mengadakan pernikahannya di kastil gunung (Benteng Kairo). {cite:shadharat-dhahab p.263}
 
-## His killing
-al-Mu'izz and his wife Shajar al-Durr agreed on his killing and arranged it, and the gates of the citadel were closed. His mamluks, who numbered seven hundred, rode out and surrounded the citadel. His head was thrown down to them, and they dispersed. {cite:shadharat-dhahab p.263}
+## Pembunuhan
+Al-Mu'izz dan istrinya Shajar al-Daur sepakat untuk membunuhnya, mengatur urusan itu, dan menutup gerbang benteng. Orang-orang Mamluk, berjumlah tujuh ratus orang, keluar dan mengepung benteng. Ia melemparkan kepalanya ke arah mereka, dan mereka pun bubar. {cite:shadharat-dhahab p.263}
 
-## Note
-The report rests on a single source. It needs an additional source.
+## Catatan
+Laporan ini didasarkan pada satu sumber tunggal. Sumber tambahan diperlukan.

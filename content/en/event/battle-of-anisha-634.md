@@ -2,12 +2,13 @@
 id: event/battle-of-anisha-634
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/battle-of-anisha-634.md}
 ---
 ## Overview
-al-Maqqari describes the battle of Anisha, in which the hafiz [[person/abu-al-rabi-al-kilai|Abu al-Rabi' al-Kilai]] was killed on Thursday, ten days before the end of Dhu al-Hijja 634 AH. {cite:nafh-tib-maqqari p.477}
+Al-Maqri menggambarkan Pertempuran Anisha, di mana ia [[person/abu-al-rabi-al-kilai|Abu al-Rabee' al-Kilai]] Ia dibunuh pada hari Kamis, sepuluh hari sebelum berakhirnya Dhu al-Hijjah 634 H. {cite:nafh-tib-maqqari p.477}
 
-## The death of al-Kilai
-He kept always at the front of the lines, facing the enemy, calling to those who had fled: "Do you flee from Paradise?" He used to say that the end of his life would be seventy years, on account of a dream he had seen as a child. His student Ibn al-Abbar mourned him in an elegy rhyming in mim. {cite:nafh-tib-maqqari p.477}
+## Kematian Al-Kalayi
+Ia selalu berada di garis depan, menghadapi musuh, memanggil mereka yang melarikan diri: "Apakah kalian akan meninggalkan surga?" Ia biasa berkata bahwa akhir hidupnya akan tujuh puluh tahun, karena mimpi yang ia alami di masa kecilnya. Muridnya, Ibn al-Abbar, biasa berduka atas dirinya dalam elegi yang berima dengan 'm'im' (huruf m). {cite:nafh-tib-maqqari p.477}
 
-This page matches the battle of Anija in the same source and on the same page. It needs review for merging.
+Halaman ini cocok dengan Pertempuran Anija di sumber yang sama dan di halaman yang sama. Perlu tinjauan untuk digabungkan.
