@@ -2,13 +2,14 @@
 id: concept/urud
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/urud.md}
 ---
-## Summary
-Urud is the plural of ard, one sense of which is goods. Abu Ubayd defined urud as merchandise that is not measured by volume or weight and is neither an animal nor real estate {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11573}.
+## Ringkasan
+Al-'Arud adalah jamak dari Arab, dan salah satu maknanya adalah barang. Abu Ubaid mendefinisikan Al-Arud sebagai barang yang tidak diukur dengan ukuran atau berat, maupun dengan hewan, maupun dengan properti {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11573}.
 
-## Zakat on goods of trade
-As a technical term, ard is all property other than the currencies, of every kind {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11573}. Zakat is due on goods of trade when its conditions are met, on the basis of the Qur'anic call to spend from the good things one has earned and a prophetic report to pay alms from what is prepared for sale {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11574}. Goods held for gain are, like livestock and the two precious metals, prepared for growth {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11574}.
+## Zakat atas Barang Komersial
+Sebagai istilah teknis, ARD adalah semua aset kecuali mata uang, dari semua jenis {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11573}. Zakat diberikan pada barang komersial ketika syaratnya terpenuhi, berdasarkan seruan Al-Qur'an untuk membelanjakan dari kebaikan yang diperoleh manusia dan ketetapan kemahan untuk memberi amal dari apa yang dimaksudkan untuk dijual {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11574}. Komoditas yang disimpan untuk keuntungan, seperti ternak dan logam mulia, dirancang untuk pertumbuhan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11574}.
 
-## Where to look further
-The detailed rules are treated under «zakat» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11574}.
+## Lokasi Pencarian
+Aturan rinci diatur dalam 'Zakat' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11574}.

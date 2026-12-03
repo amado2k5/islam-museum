@@ -2,79 +2,80 @@
 id: concept/ummat-wasat
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ummat-wasat.md}
 ---
-## Summary
-The community is described in al-Baqara 143 as a middle community. [[person/rashid-rida|Muhammad Rashid Rida]] notes that the exegetes explain "middle" as justice and excellence, and then reads the description as moderation between spirit and body and between extremism and neglect. {cite:tafsir-manar-v02 p.4} {cite:tafsir-manar-v02 p.5}
+## Ringkasan
+Deskripsi bangsa dalam ayat 143 Al-Baqarah sebagai "bangsa moderat." Ia disebutkan [[person/rashid-rida|Mohammad Rashid Reda]] Para komentator menafsirkan bagian tengah sebagai keadilan dan pilihan, lalu membaca deskripsi itu sebagai keseimbangan antara jiwa dan tubuh, serta antara ekstremisme dan kelalaian. {cite:tafsir-manar-v02 p.4} {cite:tafsir-manar-v02 p.5}
 
-## The meaning of "middle" among the exegetes
-The middle is justice and excellence, because going beyond what is required is excess and falling short of it is neglect, and both are a deviation from the right path. Rida reports from the Imam Ustadh two reasons for choosing the word "middle" rather than "excellent": that the one in the middle sees both extremes, and that the word carries an implication of causation, so the community is excellent because it is middle. {cite:tafsir-manar-v02 p.4}
+## Makna tengah menurut para komentator
+Tengah adalah keadilan dan pilihan, karena kelebihan atas apa yang diperlukan adalah kelebihan dan kekurangan adalah kelalaian, dan keduanya adalah penyimpangan dari yang serius. Ridha dari Imam menyebutkan dua aspek dalam memilih istilah tengah daripada pilihan: bahwa tengah melihat kedua sisi, dan bahwa kata-kata itu menyiratkan kausalitas, sehingga bangsa adalah pilihan karena itu adalah jalan tengah. {cite:tafsir-manar-v02 p.4}
 
-## Rida's reading
-Rida says that before Islam people were of two kinds: one dominated by materialism, and another dominated by pure spirituality that renounced the world. The Islamic community, however, combined the right of the spirit and the right of the body, and was given all the rights of the human being: the right of God, the right of the self, the right of the body and the right of people. {cite:tafsir-manar-v02 p.5}
+## Baca Reda
+Ridha mengatakan bahwa sebelum Islam, manusia terdiri dari dua jenis: satu didominasi materialistis, dan satu lagi didominasi oleh spiritualitas murni dan penolakan dunia. Adapun bangsa Islam, mereka menggabungkan hak jiwa dan hak tubuh, serta memberikan semua hak asasi manusia: hak Tuhan, hak jiwa, hak tubuh, dan hak manusia. {cite:tafsir-manar-v02 p.5}
 
-## Bearing witness over people
-Rida holds that the community bears witness over people through its conduct, and that the Messenger bears witness for it to the extent that it conformed to his sunna. If it deviates from this path and falls to one of the extremes, the Messenger becomes a proof against it. {cite:tafsir-manar-v02 p.5} [[passage/quran-2-143|Al-Baqara 2:143]]
+## Kesaksian terhadap orang-orang
+Ridha percaya bahwa bangsa bersaksi kepada manusia melalui perilakunya, dan Rasul bersaksi sesuai dengan Sunnah-nya. Jika ia menyimpang dari jalan ini, maka ia jatuh ke satu sisi, dan Rasul adalah bukti yang melawannya. {cite:tafsir-manar-v02 p.5} [[passage/quran-2-143|Al-Qur'an 2:143]]
 
-## Moderation in Sheikh Omar Abdelkafy's lessons (episode 1)
-The Sheikh says that the Prophet's mission came at the middle point of the world, sharing day and night, with moderation in everything, even in trade, and that the law is moderate in everything (his view). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:12:00}
+## Moderasi dalam Pelajaran Sheikh Omar Abdul Kafi (Episode Pertama)
+Sheikh berkata bahwa pesan Nabi datang di tengah dunia, membagi siang dan malam dengan moderasi dalam segala hal, bahkan di toko, dan bahwa Syariah adalah tengah dalam segala hal (pendapatnya). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:12:00}
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 1)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 1)
 
-The Sheikh mentions that in some parts of the earth there are days with no night and days with no day, and that God sent the Prophet in the middle region of the world where night and day share the time, and he sees in this moderation in everything {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 01:12:00}.
+Sheikh menyebutkan bahwa di beberapa bagian bumi ada hari tanpa malam dan hari tanpa siang, dan bahwa Allah mengirim Nabi ke wilayah tengah dunia di mana malam dan siang membagi waktu, dan ia melihat ini sebagai moderasi dalam segala hal {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 01:12:00}.
 
-## Al Naba Al Safi: the middle between excess and neglect
-The Sheikh explains the word wasat through the image of a necklace: the central jewel is the most precious piece, the one that holds the other beads together. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:04:00}
+## Mata Air Bersih: Keseimbangan Antara Kelebihan dan Pengabaian
+Sheikh tengah mendefinisikannya dengan metafora dari kalung: permata tengah adalah esensi dari isi isinya, dan ia menyimpan semua butiran lainnya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:04:00}
 
-The Sheikh says the religion is firm and is to be approached gently, and cites a hadith on moderation. He places the middle between excess and neglect, and describes Ahl al-Sunna as the people of the straight path. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:00:30}
-
-:::perspectives
-- **Sunni view (not yet sourced)**: The Sunni position on this question has not yet been sourced.
-- **The speaker's view (personal opinion)**: The Sheikh holds that the religion is firm and is to be approached gently, that the middle lies between excess and neglect, and he describes Ahl al-Sunna as the people of the straight path. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:00:30}
-- **Academic or other views (not yet sourced)**: Academic and other views have not yet been sourced.
-:::
-
-He says a Muslim should be moderate in every matter, avoiding both dryness and excess, and that the community is a community of moderation. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:36:00}
-
-He lists the traits of the moderate community as excellence, justice, ease, the lifting of hardship, wisdom and uprightness. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:37:00}
-
-He holds that courage is the middle between recklessness and cowardice; he names a warrior from the early history of the Arabs, and cites a hadith on moderation in eating. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:32:00}
-
-He says Islam opposes both miserliness and extravagance, and tells of a miser who refused to lend a needle to a prophet; he says the generous are near God, near Paradise and near people (needs_source: the story). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:34:00}
-
-He holds that a person should balance serious work with rest, dividing his time between worship, family, relatives, funerals and celebrations. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep07 00:35:30}
-
-## Excess and neglect: examples
-He tells a hadith about a rope tied between two pillars in the mosque for a woman who prayed until she was exhausted, and says the Prophet told her to pray within her capacity. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:09:00}
-
-He holds that excess leads to neglect. He cites a Qur'anic passage against obeying one whose heart is heedless of God, and uses scattered grapes to describe a life lost to neglect. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:14:30}
-
-He defines neglect as the opposite of righteousness, and says that deeds not grounded in knowledge and revelation have no value, and that speech about God must rest on revelation. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:15:30}
-
-He distinguishes two kinds of sin: neglecting commanded acts, such as prayer, zakat and enjoining good, and committing forbidden acts, such as backbiting, gossip, lying and killing. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:08:30}
-
-He tells a hadith in which the angels ask about a servant's voluntary acts to make up for what was lacking in his obligatory ones, and gives a warning to the person who habitually neglects the sunna. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:15:30}
-
-He distinguishes an orphan who lost his father in childhood from a neglected child whose parents are alive but absent. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:44:00}
-
-He tells a hadith on two extremes in the hereafter: a man who had every comfort of the world but no piety is dipped once in the fire and asked whether he ever saw comfort; a man who had hardship with piety is dipped once in Paradise and forgets his hardship. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:26:00}
-
-## The speaker's view: moderation in daily life
-He criticises those who judge the final state of people, assigning some to Paradise and others to the Fire or labelling them hypocrites and innovators; he counts this as excess and says that judging hearts belongs to God. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:13:30}
+Sheikh mengatakan bahwa agama itu teguh dan diterima dengan lembut, mengutip hadits tentang moderasi, menetapkan jalan tengah antara kelebihan dan kelalaian, serta menggambarkan Ahl al-Sunnah sebagai umat yang berada di jalan yang lurus. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:00:30}
 
 :::perspectives
-- **Sunni view (not yet sourced)**: The Sunni position on this question has not yet been sourced.
-- **The speaker's view (personal opinion)**: The Sheikh holds that judging the final state of particular people is excess, and that judging hearts belongs to God alone. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:13:30}
-- **Academic or other views (not yet sourced)**: Academic and other views have not yet been sourced.
+- **Ahl al-Sunnah (belum disumberkan)**: Posisi Ahl al-Sunnah dalam isu ini belum dijelaskan.
+- **Pendapat Sheikh Omar Abdul Kafi (pendapat pribadi)**: Sheikh percaya bahwa agama itu teguh dan dianggap lembut, dan bahwa jalan tengahnya adalah antara kelebihan dan kelalaian, serta menggambarkan Ahl al-Sunnah sebagai umat yang berada di jalan yang lurus. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:00:30}
+- **Opini akademik atau pendapat lain (belum diatribusikan)**: Pendapat akademik dan lainnya belum diatribusikan.
 :::
 
-He criticises those who do not honour scholars or elders and those who cut ties of kinship, and calls these forms of both neglect and harshness. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:22:00}
+Ia mengatakan bahwa seorang Muslim moderat dalam segala hal, menghindari kekeringan dan kelebihan, dan bahwa bangsa adalah bangsa yang moderat. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:36:00}
 
-He criticises Muslims who do not observe time as Westerners do, and calls for keeping appointments tied to prayer times. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep07 00:10:30}
+Di antara karakteristik bangsa moderat adalah: kebaikan, keadilan, fasilitasi, penghilangan kesulitan, kebijaksanaan, dan kejujuran. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:37:00}
 
-He holds that excessive sleep wastes a life, and works it out as eight hours a day, so that a person sleeps twenty years of sixty (needs_source: the figures). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:31:00}
+Ia percaya bahwa keberanian berada di antara kelalaian dan pengecut, menyebut seorang pejuang dari sejarah Arab kuno, dan mengutip hadits tentang ekonomi pangan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:32:00}
 
-He criticises people who neglect the Qur'an and the sunna, meddle in others' lives and interfere in what does not concern them. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep19 00:38:30}
+Ia mengatakan bahwa Islam menentang kepelitan dan kemewahan, menceritakan kisah tentang seorang pelit yang menolak meminjamkan jarum kepada nabi, dan mengatakan bahwa orang dermawan lebih dekat kepada Tuhan, Surga, dan manusia ⁦(needs_source: الحكاية)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:34:00}
 
-## In Ragheb El-Sergani's programme What Did Muslims Bring to the World
-Asked in the second episode what it means for the community to be a witness over people, [[person/ragheb-al-sergani|Ragheb El-Sergani]] says that witnessing means the community evaluating the civilizations around it by the method of the Qur'an and the Sunna: this one is glorious, this one is right (in the sense of having hit the mark), this one is mistaken, this one is criminal, this one was right in one respect and wrong in another. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:24:00} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:24:30} Every civilization, he says, claims to be civilized, and because the community is the best community it can testify over those around it, truthful in one respect and false in another. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:25:00} He counts in this the witness over the civilization of the Persians and the Romans, over the English and the French, over the Americans and the Russians, and over all who come after them until the Day of Judgement. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:27:00} This is his reading of the verse within his talk on civilization.
+Ia percaya bahwa seseorang menyeimbangkan kerja keras dengan kenyamanan, membagi waktunya antara ibadah, keluarga, rahim, pemakaman, dan sukacita. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep07 00:35:30}
+
+## Kelebihan dan Pengabaian: Gambar dan Contoh
+Ia menceritakan hadits tentang seorang wanita yang berdoa hingga kelelahan, sehingga Nabi memerintahkan agar ia berdoa sebanyak mungkin. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:09:00}
+
+Ia mengatakan bahwa kelebihan menyebabkan kelalaian, mengutip sebuah ayat yang melarang ketaatan kepada mereka yang hatinya tidak peduli akan ingatan Allah, dan menggambarkan kehidupan yang hilang dalam ketidakpedulian dengan anggur yang tersebar. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:14:30}
+
+Ia mendefinisikan kelalaian sebagai kebalikan dari kebenaran, dan mengatakan bahwa tindakan yang tidak didasarkan pada pengetahuan dan wahyu tidak memiliki nilai, dan bahwa berbicara tentang Tuhan harus didasarkan pada wahyu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:15:30}
+
+Ia membedakan antara dua jenis dosa: mengabaikan apa yang diperintahkan, seperti doa, zakat, dan memerintahkan kebaikan, serta melakukan tindakan terlarang seperti mengumpat, bergosip, berbohong, dan membunuh. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:08:30}
+
+Ia menceritakan sebuah hadits di mana para malaikat ditanya tentang doa sukarela hamba untuk menyelesaikan apa yang ia lewatkan dari tugas wajibnya, dan ia memperingatkan mereka yang secara rutin meninggalkan Sunnah. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:15:30}
+
+Ia membedakan antara anak yatim yang kehilangan ayahnya saat kecil dan anak yang terabaikan yang orang tuanya masih hidup namun tidak ada darinya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:44:00}
+
+Ia menceritakan hadits tentang dua pihak di akhirat: seorang pria yang meraih semua kenikmatan dunia ini tetapi tidak memiliki kesalehan, lalu sekali mencelupkan diri ke dalam Api dan ditanya apakah ia pernah melihat kebahagiaan; dan seorang pria yang diuji dengan kesulitan meski taat, dan ia pernah tenggelam di Surga dan melupakan kesulitannya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:26:00}
+
+## Pendapat Sheikh: Moderasi dalam Kehidupan Sehari-hari
+Sheikh mengkritik mereka yang menilai nasib manusia, menempatkan sebagian di Surga dan yang lain di Neraka, atau menggambarkan mereka sebagai kemunafikan dan inovasi, menganggap ini berlebihan, dan mengatakan bahwa penghakiman atas hati adalah milik Tuhan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:13:30}
+
+:::perspectives
+- **Ahl al-Sunnah (belum disumberkan)**: Posisi Ahl al-Sunnah dalam isu ini belum dijelaskan.
+- **Pendapat Sheikh Omar Abdul Kafi (pendapat pribadi)**: Sheikh percaya bahwa menilai nasib seseorang di akhirat adalah berlebihan, dan bahwa penghakiman atas hati hanya milik Tuhan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:13:30}
+- **Opini akademik atau pendapat lain (belum diatribusikan)**: Pendapat akademik dan lainnya belum diatribusikan.
+:::
+
+Ia mengkritik mereka yang tidak menghormati cendekiawan dan tetua, serta mereka yang memutuskan ikatan keluarga, menganggap hal ini sebagai pengabaian sekaligus kekejaman. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:22:00}
+
+Ia mengkritik Muslim yang tidak menghormati waktu seperti orang Barat, dan menyerukan pengaturan waktu shalat. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep07 00:10:30}
+
+Ia percaya bahwa tidur berlebihan membuang-buang hidup, menghitungnya delapan jam sehari, mengatakan bahwa seseorang tidur dua puluh dari enam puluh tahun ⁦(needs_source: الأرقام في الحساب)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:31:00}
+
+Ia mengkritik mereka yang mengabaikan Al-Qur'an dan Sunnah, ikut campur dalam urusan orang lain, dan terlibat dalam urusan yang bukan urusan mereka. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep19 00:38:30}
+
+## Dalam program "Apa yang Telah Sumbangkan Muslim kepada Dunia" oleh Ragheb El-Serjani
+dia bertanya [[person/ragheb-al-sergani|Ragheb Al, Sergani]] Pada episode kedua, tentang makna bangsa sebagai saksi atas manusia, ia mengatakan bahwa syahid berarti bangsa menilai peradaban di sekitarnya sesuai dengan metodologi Al-Qur'an dan Sunnah: Ini adalah peradaban yang mulia, ini bencana, ini salah, ini kriminal, yang ini benar di satu sisi dan salah di sisi lain. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:24:00} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:24:30} Dia mengatakan bahwa setiap peradaban mengklaim beradab, dan bahwa bangsa, karena itu adalah bangsa terbaik, dapat bersaksi kepada orang-orang di sekitarnya dengan kebenaran di satu sisi dan kebohongan di sisi lain. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:25:00} Hal ini dianggap sebagai bukti peradaban bangsa Persia dan Romawi, Inggris dan Prancis, Amerika dan Rusia, serta semua yang datang setelah mereka hingga Hari Penghakiman. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:27:00} Ini adalah pembacaan baitnya dalam konteks diskusinya tentang peradaban.

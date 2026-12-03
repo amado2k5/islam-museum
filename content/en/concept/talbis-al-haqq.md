@@ -2,17 +2,18 @@
 id: concept/talbis-al-haqq
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/talbis-al-haqq.md}
 ---
 
-## Summary
-Sha'rawi explains talbis as putting one thing into another so that the appearance changes, as a person dresses in a garment. He reads the verse ([[passage/quran-3-71|Al Imran 71]]) as addressing some People of the Book who mixed truth with falsehood and concealed it knowingly {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1537}.
+## Ringkasan
+Al-Shaarawi menjelaskan makna 'penyamaran' sebagai penyisipan sesuatu ke dalam sesuatu, sama seperti seseorang mengenakan pakaiannya dan mengubah penampilannya, serta mengucapkan ayat tersebut ([[passage/quran-3-71|Al Imran 71]]) yang berbicara kepada Orang-orang dalam Kitab bahwa mereka membingungkan kebenaran dengan kebohongan dan menyembunyikannya selama mereka tahu {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1537}.
 
-## Forms of talbis
-Sha'rawi counts among these the alteration of the Torah and the Gospel by adding what neither Moses nor Jesus brought. His chief example is the denial of the tidings of the Prophet, which he says were present in their books. They professed faith in Moses and Jesus and then denied the final prophet, though they knew Islam to be the true religion {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1537}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1538}.
+## Foto-foto berdandan yang dia miliki
+Al-Shaarawi percaya bahwa salah tafsir jika memutarbalikkan Taurat dan Injil dengan memperkenalkan apa yang tidak dibawa oleh Musa maupun Yesus. Bentuk terbesarnya adalah menyangkal kabar bahagia nabi meskipun itu ditemukan dalam kitab-kitab mereka, sehingga mereka menyatakan iman kepada Musa dan Yesus tetapi kemudian menolak iman pada Segel Para Nabi, mengetahui bahwa Islam adalah agama yang benar {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1537}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1538}.
 
-## The verse in context
-Sha'rawi reports that some of the People of the Book told their companions to believe in what was sent down to the believers at the start of the day and to disbelieve at its end. He reads this as a ruse to spread doubt among the unlettered believers. He treats the following verse as the reply, stating that guidance is God's guidance and that bounty is in his hand {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1538}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1539}.
+## Ayat dan konteksnya
+Al-Shaarawi menyebutkan bahwa beberapa Umat Kitab berkata kepada sahabatnya: Percayalah pada apa yang telah diwahyukan kepada mereka yang percaya di awal hari dan tidak percaya di akhirnya, dan ia melihat ini sebagai tipu muslihat untuk menyebarkan keraguan di antara orang yang tidak berilmu. Ia menganggap ayat berikut sebagai tanggapan terhadap trik ini, mengklaim bahwa petunjuk adalah pedoman Tuhan, dan rahmat ada di tangan-Nya {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1538}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1539}.
 
-## Note on this entry
-This is Sha'rawi's reading alone, taken from a scanned copy whose edition is not yet verified, and it is presented under his name. No history of the textual transmission of these scriptures from scholarly sources has been added, and no other commentary on the meaning of talbis is set out (needs_source). See also [[concept/idlal-al-ghayr|Misleading others and bearing their burden]] and [[concept/ahl-al-kitab|People of the Book]].
+## Catatan di pintu masuk
+Ini adalah pembacaan Al-Shaarawi saja, dari fotokopi yang edisinya belum diverifikasi, dan disajikan dengan mengatributkan kehadirannya. Belum ada presentasi tentang tanggal distorsi teks dari referensi ilmiah, maupun penjelasan lain tentang makna kebingungan tersebut (needs_source). Lihat juga [[concept/idlal-al-ghayr|Menipu orang lain dan memikul beban]]، و [[concept/ahl-al-kitab|Orang-Orang Kitab]].

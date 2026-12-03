@@ -1,28 +1,28 @@
 ---
 id: concept/sus
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/sus.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/sus.md}
 ---
 
 ## Temperament
-Its root is moderate, and if it leans toward something, it leans toward warmth and humidity {cite:canon-ibn-sina-print-v1 p.593}.
+Akarnya sedang saja, dan jika condong ke sesuatu, cenderung mengarah ke kehangatan dan kelembapan {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## Swellings and pustules
-Its juice is deposited on the whitlow, as well as its root {cite:canon-ibn-sina-print-v1 p.593}.
+Getahnya mengendap pada tanaman Vitlo, serta akarnya {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## Wounds and ulcers
-Its juice is intended for wounds {cite:canon-ibn-sina-print-v1 p.593}.
+Jus khusus untuk luka {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## Organs of the chest
-It softens and cleanses the trachea, helps the lungs and throat, and clarifies the voice {cite:canon-ibn-sina-print-v1 p.593}.
+Obat ini melembutkan dan membersihkan trakea, membantu paru-paru dan tenggorokan, serta memurnikan suara. {cite:canon-ibn-sina-print-v1 p.593}.
 
-## Digestion and the organs of nourishment
-It quenches thirst thanks to its moisture and also helps with stomach inflammation {cite:canon-ibn-sina-print-v1 p.593}.
+## Organ makanan
+Obat ini menghilangkan dahaga berkat kelembapannya dan juga membantu meredakan gastritis. {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## Excretory organs
-The book lists the root of pterygium, whose juice is stronger, as well as for urine combustion and for ulcers and crusts of the kidneys and bladder {cite:canon-ibn-sina-print-v1 p.593}.
+Buku ini menyebutkan akar permafrost pleura, yang memiliki cairan lebih kuat, serta untuk terbakar urin, tukak lambung, dan kerak ginjal serta kandung kemih {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## Fevers
-It helps with old fevers {cite:canon-ibn-sina-print-v1 p.593}.
+Membantu demam lama {cite:canon-ibn-sina-print-v1 p.593}.

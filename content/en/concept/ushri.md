@@ -2,14 +2,15 @@
 id: concept/ushri
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ushri.md}
 ---
 ## Overview
-*Ushri* (tithe land) describes land whose people pay the tithe (*'ushr*) rather than the land tax (*kharaj*). It is the counterpart of [[concept/kharaj|the kharaj]]. {cite:futuh-buldan-maarif-1407 p.419}
+*Ushri* (tanah persepuluhan) menggambarkan tanah di mana penduduknya membayar persepuluhan (*'usher*) sebagai pengganti pajak tanah (*kharaj*). Ini adalah padanan dari [[concept/kharaj|abses]]. {cite:futuh-buldan-maarif-1407 p.419}
 
-## In Futuh al-buldan
-Al-Baladhuri mentions that what the Arabs cultivated of the lands of the springs of al-Taff after Dhu Qar and the conquest became tithe land. Likewise what was granted from the lands of those springs whose people left them after al-Qadisiyya and al-Mada'in. {cite:futuh-buldan-maarif-1407 p.419}
+## Dalam penaklukan negara-negara
+Al-Baldhuri menyebutkan bahwa tanah mata air Al-Taf yang ditanam oleh orang Arab setelah Dhuqar dan penaklukan menjadi tanah persepuluhan. Demikian pula, tanah mata air tersebut diberikan oleh rakyatnya setelah Al-Qadisiyyah dan Al-Mada'in. {cite:futuh-buldan-maarif-1407 p.419}
 
-He then mentions that the springs of al-Taff were made into Sawad lands in the governorship of Ishaq ibn Ibrahim ibn Mus'ab under al-Mutawakkil. {cite:futuh-buldan-maarif-1407 p.419}
+Juga disebutkan bahwa mata air Al-Taf berubah menjadi tanah Al-Sawad selama pemerintahan Ishaq ibn Ibrahim ibn Mus'ab di bawah al-Mutawakkil. {cite:futuh-buldan-maarif-1407 p.419}
 
-What is not recorded here: the detail of the rulings on the tithe among the jurists. It needs a further source.
+Kecuali tercatat di sini: Rincian putusan terkait persepuluhan di antara para ahli hukum. Anda membutuhkan sumber tambahan.

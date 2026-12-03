@@ -2,28 +2,29 @@
 id: concept/tacrid-allusion
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tacrid-allusion.md}
 ---
-## Overview
-Ta'rid is allusion, the opposite of plain statement: speech that may carry the intended sense or another. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5412}
+## Ringkasan
+Eksplisit, yaitu ucapan yang mungkin memiliki makna yang dimaksudkan dan lainnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5412}
 
-## A veiled proposal to a widow
-A veiled proposal to a woman in the waiting period for her husband's death is lawful by agreement, on the verse in the Surah of the Cow about alluding to a proposal to women (verse 235). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5413}
+## Menjadikan 'Iftar Tunangan Wanita yang Menunggu untuk Kematian
+Diperbolehkan untuk melibatkan seorang wanita yang menunggu ('iddah) agar wanita yang menunggu masa tunggu meninggal secara konsensus, seperti yang Allah katakan dalam Surah Al-Baqarah (ayat 235) tentang menyapa wanita. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5413}
 
-## A veiled proposal to a divorced woman
-Most jurists allow it to a woman divorced irrevocably in her waiting period; the Malikis, the more known Shafii view and one Hanbali view allow it, while the less known Shafii view and one of Ahmad's views forbid it. The Hanafis forbid it for any woman under a divorce, and link its lawfulness to whether she may leave her house. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5413}
+## Paparan terhadap khotbah 'Iddah yang tidak berlaku mundur
+Mayoritas ahli hukum mengizinkannya untuk pendapat yang paling jelas atau terkenal, menurut Malikis dan Shafi'i dalam opini yang paling jelas dan Hanbali, sementara Shafi'i dan salah satu pendapat Ahmad melarangnya, sementara Hanafi melarangnya untuk setiap wanita yang menunggu perceraian, mengaitkan diperbolehkannya dengan kelayakan keluar dari masa tunggu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5413}
 
-## Examples
-Such as «you are beautiful; who would find one like you?» and similar phrases. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5413}
+## Kata-kata Paparan dalam Khotbah
+Seperti berkata: Kamu cantik, dan siapa yang bisa menemukan seseorang sepertimu? Dan seterusnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5413}
 
-## Allusion to slander
-For the Malikis, one who alludes to slander is punished by the hadd if the context shows it, while a father is not so punished for his child; one view of Ahmad agrees. The Hanafis discipline without the hadd, for doubt. The Shafiis hold it is slander only if he meant it and the wording can bear it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5414}
+## Eksposur melalui keanggunan
+Menurut Malik, seseorang dibatasi oleh pencemaran nama baik jika dipahami oleh bukti, dan seorang ayah tidak membatasi anaknya, yang merupakan salah satu pendapat Ahmad. Hanafi tidak membatasinya karena keraguan. Syafi'i tidak menganggapnya sebagai fitnah kecuali ia bermaksud dan kata-katanya mentolerirnya, dan beberapa orang mengatakan itu adalah metafora. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5414}
 
-## Allusion to a Muslim's pursuer
-It is lawful to allude to a Muslim to kill one who comes to take him back to the abode of unbelief, like Umar's word to Abu Jandal: «the blood of one of them is the blood of a dog». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5414}
+## Membunuh seorang mahasiswa oleh seorang Muslim
+Diperbolehkan untuk mengekspos seorang Muslim pada pembunuhan siapa pun yang datang menuntut agar dia mengembalikannya ke tanah ketidakpercayaan, seperti yang dikatakan Umar kepada Abu Jandal: "Darah salah satu dari mereka hanyalah darah anjing." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5414}
 
-## Allusion to a confessor to retract
-In the sounder Shafii view the judge may allude to a confessing man to retract, as in theft «perhaps you took it without a keeper»; the Hanafis and Hanbalis recommend it, on the story of Ma'iz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5414} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5415}
+## Paparan ke markas setelah kembali
+Menurut syafi'i dalam mazhab Sahih, hakim diperbolehkan menarik pengakuan dosa, seperti mengatakan dalam pencurian: 'Mungkin Anda mengambilnya tanpa perlindungan.' Menurut Hanafi dan Hanbali, pengakuan ini direkomendasikan berdasarkan hadits kambing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5414} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5415}
 
-## Reference
-Allusion is treated in marriage, waiting periods, penalties, truces and oaths. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5415}
+## Rujukan
+Eksposur disebutkan dalam pernikahan, masa tunggu, hudud, gencatan senjata, dan sumpah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5415}

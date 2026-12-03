@@ -2,14 +2,15 @@
 id: concept/talaiyun
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/talaiyun.md}
 ---
 
 ## Nature
-The book says this plant is also called wild abrun and wild purslane. Its stalk and leaves resemble those of purslane. From the base of each leaf grow branches with six or seven small shoots, and when rubbed a sticky moisture appears. It has a white flower and grows between vines. The editor's note calls it the herb of leprosy. {cite:canon-ibn-sina-print-v1 p.507}
+Buku tersebut mengatakan tanaman ini juga disebut buah berry liar dan purslune liar. Batang dan daunnya menyerupai bunga kartouche. Dari pangkal setiap daun, cabang-cabang tumbuh dengan enam atau tujuh kuncup kecil, dan ketika digosok, kelembapan lengket muncul. Tanaman ini memiliki bunga putih dan tumbuh di antara sulur-sulur. Catatan editor menyebutnya gulma kusta. {cite:canon-ibn-sina-print-v1 p.507}
 
 ## Temperament
-Cold and moist. {cite:canon-ibn-sina-print-v1 p.507}
+Dingin dan lembap. {cite:canon-ibn-sina-print-v1 p.507}
 
-## Adornment and leprosy
-A leaf poultice on leprosy, left on for a time and followed by barley flour, is said to be a good treatment. Ground and applied to vitiligo, then left in the sun to dry and wiped off, it heals greatly, the book says. {cite:canon-ibn-sina-print-v1 p.507}
+## Ornamen dan kusta
+Dikatakan bahwa kompres daun untuk kusta dibiarkan untuk sementara, diikuti tepung jelai, yang merupakan obat yang baik. Giling dan aplikasikan pada vitiligo, lalu biarkan di bawah sinar matahari untuk dikeringkan dan lap sedikit; ini menyembuhkan dengan sangat baik, seperti yang dikatakan buku tersebut. {cite:canon-ibn-sina-print-v1 p.507}

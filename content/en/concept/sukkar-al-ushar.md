@@ -2,23 +2,24 @@
 id: concept/sukkar-al-ushar
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/sukkar-al-ushar.md}
 ---
 
 ## Nature
-It is a manna that falls on the ushar, like pieces of salt, with a little astringency and bitterness along with sweetness; one kind is Yemeni and white, another Hijazi and tending to black {cite:canon-ibn-sina-print-v1 p.601}.
+Itu adalah yang jatuh di atas Hashar, seperti potongan garam, dengan sedikit kepahitan dan manis; tipe Yaman dan putih, Hijazi lain, cenderung ke hitam {cite:canon-ibn-sina-print-v1 p.601}.
 
-## Actions and properties
-Cleansing, with astringency in it {cite:canon-ibn-sina-print-v1 p.601}.
+## Kata kerja dan Properti
+Purifier, dengan kopling {cite:canon-ibn-sina-print-v1 p.601}.
 
-## Organs of the eye
-Sukkar al-ushar sharpens sight {cite:canon-ibn-sina-print-v1 p.601}.
+## Organ mata
+Scar the Collector menyempurnakan bidikan {cite:canon-ibn-sina-print-v1 p.601}.
 
 ## Organs of the chest
-It is useful for the lung {cite:canon-ibn-sina-print-v1 p.602}.
+Manfaat Paru-paru {cite:canon-ibn-sina-print-v1 p.602}.
 
-## Digestion and the organs of nourishment
-It is useful for dropsy with the milk of she-camels, and does not cause thirst like the other kinds of sugar because its sweetness is slight; it is good for the stomach and liver {cite:canon-ibn-sina-print-v1 p.602}.
+## Organ makanan
+Vitamin ini bermanfaat untuk menghilangkan cairan dengan susu kecantikan wanita dan tidak menyebabkan haus seperti jenis gula lain karena manisnya ringan; ini bermanfaat untuk lambung dan hati. {cite:canon-ibn-sina-print-v1 p.602}.
 
 ## Excretory organs
-It helps the kidneys and bladder {cite:canon-ibn-sina-print-v1 p.602}.
+Membantu ginjal dan kandung kemih {cite:canon-ibn-sina-print-v1 p.602}.

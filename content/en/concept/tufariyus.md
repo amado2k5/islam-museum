@@ -2,14 +2,15 @@
 id: concept/tufariyus
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tufariyus.md}
 ---
 
 ## Nature
-Dioscorides describes a herb with many rod-like stems, shaped like the plant called kamadryus, with thin leaves like chickpea leaves. It grows much in Cilicia. Taken fresh, it is drunk with vinegar and water; when dry, its decoction is drunk. The editor's note calls it the spleen herb. {cite:canon-ibn-sina-print-v1 p.508}
+Dioscorides menggambarkan sebuah herbal dengan banyak batang seperti batang, berbentuk seperti tanaman bernama Camadarius, dengan daun tipis yang menyerupai daun kacang arab. Tumbuh melimpah di Kilikia. Tanaman ini dikonsumsi segar dan diminum dengan cuka dan air; ketika kering, ia direbus. Catatan editor menyebutnya sebagai herbal limpa. {cite:canon-ibn-sina-print-v1 p.508}
 
-## Spleen
-Its decoction strongly dissolves swellings of the spleen. A poultice of it with fig and vinegar, applied to those who suffer in the spleen, helps them clearly. {cite:canon-ibn-sina-print-v1 p.508}
+## limpa
+Ia melarutkan limpa yang mendidih dengan kuat. Membantu mereka sebagai zat dengan buah ara dan cuka, yang diaplikasikan pada penderita limpa untuk kejernihan. {cite:canon-ibn-sina-print-v1 p.508}
 
-## Poisons
-A poultice with vinegar alone helps the bites of venomous creatures. {cite:canon-ibn-sina-print-v1 p.508}
+## toksin
+Kompres cuka saja membantu mengatasi gigitan organisme beracun. {cite:canon-ibn-sina-print-v1 p.508}
