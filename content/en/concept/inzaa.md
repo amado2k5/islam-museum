@@ -2,14 +2,15 @@
 id: concept/inzaa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/inzaa.md}
 ---
-## Definition
-Inzaa' is causing an animal to mount another for breeding; the word is used of sheep, beasts and cows. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}
-Asb al-fahl (the stallion's fee) is the hire paid for covering, or the covering itself, or its seed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}
+## Definisi
+Perpindahan berarti membuat satu hewan menunggang hewan lain untuk reproduksi; kata ini digunakan untuk domba, binatang, dan sapi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}
+Adapun pejantan (biaya induk betina), itu adalah sewa yang dibayarkan untuk perlindungan, perlindungan itu sendiri, atau benihnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}
 
-## Ruling
-- Covering that does no harm, such as a horse with a mare or a donkey, is lawful. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}
-- Covering mares by donkeys is disliked by some jurists, following the hadith of Ali that "only those who do not know do that"; the reason is that it weakens and reduces the horses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3470}
-- The Hanafis allow donkeys to cover mares and the reverse. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3470}
-- Covering a pledged animal is refused by the Shafi'is if the animal is expected to give birth before the debt falls due. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3470}
+## Putusan
+- Perlindungan yang tidak merugikan, seperti kuda dengan kuda betina atau keledai, adalah legal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}
+- Menutupi kuda dengan keledai tidak disukai oleh beberapa ahli hukum, yang mendapat manfaat dari hadits Ali yang mengatakan, "Hanya yang tidak tahu yang melakukannya"; alasannya adalah karena itu melemahkan dan melemahkan kuda. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3469}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3470}
+- Keran memungkinkan keledai menutupi kuda betina dan sebaliknya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3470}
+- Syafi'i menolak menutupi hewan yang digadaikan jika diharapkan lahir sebelum utang jatuh tempo. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3470}

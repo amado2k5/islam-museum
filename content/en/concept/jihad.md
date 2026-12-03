@@ -2,25 +2,29 @@
 id: concept/jihad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/jihad.md}
 ---
 
-## Overview
+## Ringkasan
 
-In fiqh, jihad is fighting the enemy. It is obligatory in general and personally obligatory in certain situations. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6583} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6588}
+Jihad dalam yurisprudensi adalah melawan musuh, dan umumnya wajib serta wajib dalam kasus tertentu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6583} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6588}
 
-## Calling to Islam before fighting
+## Panggilan sebelum pertempuran dan kondisi
 
-When Muslims enter enemy territory they call the unbelievers to Islam first; the schools differ on whether the call is obligatory. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6602} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6603}
+Kafir dipanggil ke Islam sebelum melawan mereka jika Muslim masuk ke rumah mereka, dan aliran pemikiran berbeda mengenai kewajiban ini. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6602} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6603}
 
-## Who goes out
+## Siapa yang keluar dalam jihad
 
-When the two lines meet, those present must stand firm. A son needs his parents' leave unless the jihad has become personally obligatory, and women are discouraged from going out except for need. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6590} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6592} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6597}
+Ketika dua baris bertemu, hal ini membantu masa kini tetap teguh. Seorang anak tidak boleh keluar tanpa izin orang tuanya kecuali jihad diperlukan, dan wanita tidak suka keluar kecuali karena kebutuhan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6590} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6592} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6597}
 
-## Rules in war
+## Putusan dalam Perang
 
-Treachery, embezzling booty and mutilation are forbidden. The jurists allow killing animals and destroying property when needed, and differ on killing the elderly. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6608} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6610} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6615}
+Pengkhianatan, pencurian, dan mutilasi dilarang, dan para ahli hukum mengizinkan pembunuhan hewan serta penghancuran properti jika diperlukan, dan mereka berbeda pendapat mengenai pembunuhan sheikh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6608} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6610} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6615}
 
-## Sieges and truces
+## Pengepungan dan Gencatan Senjata
 
-When the imam besieges a fortress he must persist until its people accept Islam, pay a sum, or accept an agreed judge. A truce is allowed only for a fixed period. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6612} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6613} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6623}
+Jika Imam mengepung sebuah benteng, ia harus mempertahankannya sampai keluarganya menyerah, atau mereka memberikan uang atau menerima perintah yang benar. Rekonsiliasi tidak diperbolehkan kecuali untuk jangka waktu tertentu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6612} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6613} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6623}
+
+## In the Encyclopedia of Islamic Content
+Kartu ini mendefinisikan jihad sebagai usaha penuh untuk melawan kaum kafir, baik untuk memasuki agama Allah dan menjadikan firman Allah sebagai yang utama, atau untuk mengusir mereka agar tidak melanggar Muslim dan tanah mereka, serta menghitung mereka sebagai salah satu umat beriman. {cite:islamenc 114/22401}

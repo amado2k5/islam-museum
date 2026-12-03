@@ -2,17 +2,18 @@
 id: concept/ilm-al-idara
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 High)"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ilm-al-idara.md}
 ---
-## Summary
-In the first episode of his Practical Administration course, Tareq al-Suwaidan presents management as a human science as old as humanity, and holds that the community's second problem after identity is management — the problems of health, education and armies are, to him, management problems {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:06:30} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:07:30}.
+## Ringkasan
+Dalam episode pertama kursus "Manajemen Praktis," Tariq Al-Suwaidan menyajikan ilmu administrasi sebagai ilmu manusia yang kuno dengan umat manusia, dan bahwa masalah bangsa kedua setelah identitas baginya adalah masalah administrasi. Bagi dia, masalah kesehatan, pendidikan, dan tentara adalah masalah manajemen {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:06:30} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:07:30}.
 
-## His division of the science
-Al-Suwaidan divides management into four parts: administrative operations, administrative functions, administrative skills, and a fourth part he added himself, the modern trends in management {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:44:30}.
-The agreed operations are four: planning, organising, directing and controlling; the disputed ones he judges too small to count as primary — coordination falls under planning, staff selection under organising, and implementation under planning or controlling {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:48:00} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:49:00}.
-The administrative functions are six: personnel, purchasing, financing (including accounting), production or service, and marketing {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:53:30}.
-The five chief skills: decision-making, presentation, negotiation, running meetings by the nominal-group method, and active listening {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:56:00} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:58:00}.
-Among the modern trends he names: teamwork and organisational behaviour, change (of individuals and of organisations), the learning organisation (on which he has a book and an album), ethics or religion in management, and the skill of delegation {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:59:30} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 01:01:30}.
+## Divisinya menurut Al-Suwaidan
+Al-Suwaidan membagi ilmu administrasi menjadi empat bagian: proses administratif, fungsi administratif, dan keterampilan administratif. Bagian keempat ia tambahkan berjudul Tren Modern dalam Ilmu Manajemen {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:44:30}.
+Proses administratif yang disepakati adalah empat: perencanaan, organisasi, bimbingan, dan pengawasan. Ada proses yang dianggap terlalu kecil untuk menjadi utama, seperti koordinasi dalam perencanaan, pemilihan staf di bawah organisasi, dan pelaksanaan di bawah perencanaan atau pengawasan {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:48:00} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:49:00}.
+Fungsi administratifnya meliputi enam tugas: urusan personalia, pengadaan, keuangan dan akuntansi serta tanggung jawab terkait, produksi atau layanan, dan pemasaran {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:53:30}.
+Lima keterampilan terpenting adalah: pengambilan keputusan, keterampilan presentasi, negosiasi, mengelola rapat dalam format kelompok formal, dan seni mendengarkan secara positif {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:56:00} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:58:00}.
+Di antara tren modern yang ia sebutkan: kerja tim dan perilaku organisasi, perubahan (mengubah individu dan organisasi), organisasi pembelajaran (di mana ia memiliki buku dan album), etika atau agama dalam manajemen, dan keterampilan delegasi {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:59:30} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 01:01:30}.
 
-## Who needs what
-Everyone who manages people needs the operations, whatever their position; the functions are needed by the organisation, not by every manager; and the more skills a manager gains, the better his performance {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:45:00} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:47:30}.
+## Siapa butuh apa?
+Al-Suwaidan percaya bahwa operasi dibutuhkan oleh semua orang yang mengelola NASA tanpa memandang lokasi mereka, bahwa pekerjaan dibutuhkan oleh organisasi, bukan sembarang manajer, dan bahwa semakin banyak keterampilan yang meningkat, semakin baik kinerja manajer {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:45:00} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:47:30}.

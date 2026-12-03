@@ -2,15 +2,16 @@
 id: concept/jadhwar
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/jadhwar.md}
 ---
 
 ## Nature and selection
-Pieces like zarawand, finer than it and of the same strength, better than it; it grows with bish and weakens the bish beside it {cite:canon-ibn-sina-print-v1 p.429}. The editor's footnote gives a Sanskrit origin and a Latin name, which are not used here.
+Potongan seperti zaravand, lebih lembut dan dengan kekuatan yang sama, lebih baik dari mereka; mereka tumbuh bersama bish dan melemahkan bish di sampingnya. {cite:canon-ibn-sina-print-v1 p.429}. Catatan kaki editor merujuk pada asal-usul Sanskerta dan nama Latin, yang tidak digunakan di sini.
 
-## Actions
-Ibn Masarjawayh is cited as saying it acts like daronj but is weaker. The author disputes this: if it means that jadhwar is weaker, the claim is wrong; if it means daronj is weaker, that is possible; and no transmitted report from Ibn Masarjawayh supports the comparison {cite:canon-ibn-sina-print-v1 p.429}.
+## Kata kerja dan Properti
+Ibn Masrajuya menyebutkan bahwa jadwar bekerja seperti drang tetapi lebih lemah. Penulis membantah ini: jika itu berarti jadwar lebih lemah, maka klaim itu salah; dan jika berarti drang lebih lemah, maka hal ini mungkin; dan tidak ada laporan dari Ibn Masrajuyeh yang mendukung analogi ini {cite:canon-ibn-sina-print-v1 p.429}.
 
 ## Uses by organ
-Poisons: it is a part of the theriac against all poisons, including those of the viper and bish {cite:canon-ibn-sina-print-v1 p.429}.
-Substitutes: zarnabad is the book's substitute in the theriac {cite:canon-ibn-sina-print-v1 p.429}.
+Racun: merupakan bagian dari theriac melawan semua racun, termasuk ular dan belah {cite:canon-ibn-sina-print-v1 p.429}.
+Pengganti: Zarnabad adalah alternatif dalam buku di Theriac {cite:canon-ibn-sina-print-v1 p.429}.

@@ -1,13 +1,13 @@
 ---
 id: concept/imtihan
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/imtihan.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/imtihan.md}
 ---
-## Definition
-Imtihan, derived from the root "work" or "service," refers to the use of a thing or its wear. Jurists use it in two senses: commerce (ihtiraf) and usury (ibtidhal), the latter meaning not preventing the use of a thing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3380}
-This differs from contempt, which considers something worthless. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3380}
+## Definisi
+Imtihan, yang berasal dari akar kata "kerja" atau "layanan," merujuk pada penggunaan atau erosi sesuatu. Para ahli hukum menggunakannya dalam dua arti: perdagangan (profesionalisme) dan riba (ibtidhal), yang terakhir berarti bukan untuk mencegah penggunaan sesuatu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3380}
+Ini berbeda dengan penghinaan, yang dianggap tidak berharga. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3380}
 
-## Ruling
-On Friday, a day of festivals and gatherings, he is asked to wear clothing other than his work clothes, in accordance with the hadith which recommends buying two pieces of clothing for Friday in addition to his work clothes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3380}
+## Putusan
+Pada hari Jumat, yang merupakan hari libur dan pertemuan, ia diminta mengenakan pakaian selain pakaian kerja, menurut hadits yang menyarankan membeli dua pakaian pada hari Jumat selain pakaian kerjanya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3380}

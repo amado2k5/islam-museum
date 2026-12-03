@@ -1,17 +1,17 @@
 ---
 id: concept/jawz-mail
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/jawz-mail.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/jawz-mail.md}
 ---
 
 ## Nature and selection
-A narcotic poison like the nut, with short, thick spines; it looks like the vomiting nut, and its seed looks like a lemon seed {cite:canon-ibn-sina-print-v1 p.431}. The editor's footnote describes a plant with a large white flower below a height of field {cite:canon-ibn-sina-print-v1 p.431}. The identity is not established and is being held for external research.
+Racun kacang, dengan duri pendek dan tebal; bentuknya seperti kacang muntah, dan bijinya mirip biji lemon {cite:canon-ibn-sina-print-v1 p.431}. Catatan kaki editor menggambarkan sebuah tanaman dengan bunga putih besar di bawah ketinggian ladang {cite:canon-ibn-sina-print-v1 p.431}. Identitas tidak diverifikasi dan disimpan untuk pencarian eksternal.
 
-## Actions
-Narcotics {cite:canon-ibn-sina-print-v1 p.431}.
+## Kata kerja dan Properti
+Narkoba {cite:canon-ibn-sina-print-v1 p.431}.
 
 ## Uses by organ
-Head: it makes you dizzy and is bad for the brain {cite:canon-ibn-sina-print-v1 p.431}. The book states a measure that makes a person drunk; this measure is omitted.
-Poisons: they are an enemy of the heart, and a small amount is deadly for that day {cite:canon-ibn-sina-print-v1 p.431}.
+Kepala: Menyebabkan pusing dan berbahaya bagi otak {cite:canon-ibn-sina-print-v1 p.431}. Buku ini secara metaforis menyebutkan sesuatu yang membuat seseorang mabuk; analogi ini tidak ada.
+Racun: Mereka adalah musuh hati, dan sedikit dari mereka mematikan pada hari itu {cite:canon-ibn-sina-print-v1 p.431}.

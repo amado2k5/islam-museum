@@ -2,21 +2,22 @@
 id: concept/karam
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/karam.md}
 ---
-## Summary
-For Sheikh Omar Abdelkafy, generosity (karam) is to give without asking to whom one gives or how much {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:13:00}. He holds that this meaning truly applies only to God {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:14:00}, who provides for everyone and leaves the sun, the rain and the air for them {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:15:00}.
+## Ringkasan
+Kemurahan hati menurut Sheikh Omar Abdul Kafi adalah memberi dan tidak bertanya kepada siapa dia memberi atau berapa banyak yang dia berikan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:13:00}. Ia percaya bahwa makna ini hanya berlaku untuk kebenaran bagi Tuhan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:14:00}, yang menyediakan untuk semua orang dan menjaga matahari, hujan, serta udara untuk mereka {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:15:00}.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 08)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 08)
 
-The Sheikh defines the truly generous person as one who, when he gives, does not ask to whom he is giving or how much {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:13:00}.
+Sheikh mulia sejati didefinisikan sebagai orang yang, saat memberi, tidak ditanya: Kepada siapa ia memberi atau berapa banyak yang ia berikan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:13:00}.
 
-He gives the example of a brother who asks his brother for something the other can afford: delaying it, or giving less than was asked, is in his view not generosity {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:13:30}.
+Dia bertindak seperti saudara yang meminta sesuatu yang mampu dia lakukan, tetapi menunda memenuhkannya atau memberinya kurang dari yang dibutuhkan, percaya bahwa itu bukan kemurahan hati {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:13:30}.
 
-He says that the generous one asks neither whom he gave nor how much, and that this meaning truly applies only to God {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:14:00}.
+Ia mengatakan bahwa Yang Dermawan tidak bertanya siapa yang memberi atau berapa banyak yang Ia berikan, dan makna ini hanya berlaku untuk kebenaran kepada Allah {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:14:00}.
 
-He mentions that the population of the earth is about seven billion (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:14:00}.
+Perlu disebutkan bahwa populasi bumi sekitar tujuh miliar (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:14:00}.
 
-He estimates that about one and a half billion of them are monotheists and about five and a half billion are not, yet God provides for all of them (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:14:30}.
+Diperkirakan sekitar satu setengah miliar dari mereka bersatu, dan sekitar lima setengah miliar tidak bersatu, namun Tuhan menyediakan untuk semua (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:14:30}.
 
-He says that God has not withheld the sun, the rain or the air from the people of a country that denies Him, that He left oxygen in the air for everyone, and that floods and diseases come from time to time as a wake-up call to people {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:15:00}.
+Ia mengatakan bahwa Allah tidak menahan matahari, hujan, atau udara dari rakyat negara yang menyangkal keberadaan-Nya, dan bahwa Ia menyimpan oksigen di udara untuk semua orang, dan banjir serta penyakit datang dari waktu ke waktu sebagai peringatan bagi orang-orang {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:15:00}.

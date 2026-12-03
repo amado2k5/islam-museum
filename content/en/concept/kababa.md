@@ -2,21 +2,22 @@
 id: concept/kababa
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/kababa.md}
 ---
 
-## Nature and temperament
-Its strength is like that of the fuwa spice, but finer; it is brought from China. Some say that, with its heat, it has a cooling force, but in truth it is hot and dry in the second degree. {cite:canon-ibn-sina-print-v1 p.519} {cite:canon-ibn-sina-print-v1 p.520}
+## Alam dan Temperamen
+Kekuatannya mirip dengan foie gras, tetapi lebih lembut; ia berasal dari China. Beberapa orang mengatakan meskipun panas, foie gras memiliki daya pendingin, tetapi kenyataannya, ia panas dan kering tingkat dua. {cite:canon-ibn-sina-print-v1 p.519} {cite:canon-ibn-sina-print-v1 p.520}
 
-## Actions and properties
-It opens gently, but not to the point of standing in for cinnamon. {cite:canon-ibn-sina-print-v1 p.520}
+## Kata kerja dan Properti
+Buka dengan lembut, tapi tidak sampai berdiri menggantikan kayu manis. {cite:canon-ibn-sina-print-v1 p.520}
 
-## Wounds, ulcers and mouth
-Good for septic ulcers in the soft organs, and good for foul thrush in the mouth. {cite:canon-ibn-sina-print-v1 p.520}
+## Luka, tukak lambung, dan mulut
+Bermanfaat untuk tukak septik di organ lunak dan baik untuk sariawan kotor di mulut. {cite:canon-ibn-sina-print-v1 p.520}
 
-## Chest and digestion
-Held in the mouth, the book says, it clears the voice. It is strong in opening obstructions of the liver. {cite:canon-ibn-sina-print-v1 p.520}
+## Dada dan pencernaan
+Buku mengatakan bahwa ini menahan di mulut dan menyaring suara. Alat ini sangat kuat dalam membuka penyumbatan di hati. {cite:canon-ibn-sina-print-v1 p.520}
 
 ## Excretory organs (labelled book listing, held for the founder's ruling)
-Excretory organs (labelled book listing, held for the founder's ruling): it cleans the urinary passages, brings out gravel, and expels stone of the kidney and the bladder. The book says that the saliva of one who chews it pleases a sexual partner. {cite:canon-ibn-sina-print-v1 p.520}
+Organ ekskretasi (berjudul daftar buku, disimpan untuk penilaian pendiri): Mereka membersihkan saluran kemih, mengeluarkan batu, dan mengeluarkan batu dari ginjal serta kandung kemih. Buku ini mengatakan bahwa air liur orang yang mengunyahnya memuaskan pasangan seksual. {cite:canon-ibn-sina-print-v1 p.520}
 
