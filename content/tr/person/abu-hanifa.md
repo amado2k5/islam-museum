@@ -2,8 +2,8 @@
 id: person/abu-hanifa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/abu-hanifa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-hanifa.md}
 ---
 ## Özet
 El-Nu'man bin Tebit el-Kufi, Ebu Hanifa, Iraklı bir Sünni hukukçu ve alimdi. 80 Hicri (699 M) yılında doğdu ve 150 Hicri (767 M.S.) yılında öldü. Kurucusudur [[group/hanafi-madhhab|Hanefi Okulu]]. {cite:mawsuat-a3lam-ulama-adaba} {cite:duha-islam}
@@ -110,3 +110,6 @@ Hicaz'daki gelenek okulunu tanımlar; bu okul sadece zorunluluktan görüşü al
 ## Şeyh Ömer Abdul Kafi'nin dersinden: Faydalar Kitabı'nın Açıklaması (Bölüm 10)
 
 Şeyh, Mekke'de Kabe yakınlarında yaşayan Ebu Hanife'den bir haberden bahseder. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep10 00:08:30} ⁦(needs_source: تفاصيل الخبر مضطربة في التسجيل)⁩
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta onu imam, inancın hukukçusu Ebu Hanife el-Nu'man ibn Tebit ibn Zuti el-Kufi olarak tanımlar, dindar ve dindar olarak tanımlanır ve dünyanın ona sunulduğunu belirtir, bu yüzden reddeder, hatta yargıç veya kamu hazinesi pozisyonunu kabul etmek için kırbaçlanır. {cite:islamenc 108/10275}.

@@ -2,11 +2,17 @@
 id: person/abu-al-khayr-al-alai
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-al-khayr-al-alai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-al-khayr-al-alai.md}
 ---
-## Özet
-Ebu el-Khair el-'Alai el-Musnad el-Makdisi; babasının rehberliğinden al-Hiccar ve al-Mizzi gibi önde gelen kişilerden faydalandı ve onunla birlikte Kahire'ye gitti; burada Ebu Hayyan ve el-Necib'in birkaç arkadaşından haber aldı. Kudüs'te yerleşti ve önde gelen figürlerinden biri oldu; yolculuk, Kudüs'te ona hadis dinlemek için yapıldı. {cite:shadharat-dhahab p. 23}
+## Genel Bakış
+Ebu el-Hayr Ahmed ibn Halil ibn Kikildi al-'Alai al-Maqdisi, Kudüs'te yaşayan bir Musnadiydi ve hadis öğrencileri ondan haber almak için ona gelirlerdi. İbn al-İmad, onu 802 Hicri yılında şehit olarak anar. {cite:shadharat-dhahab vol. 9 pp. 28-29}
 
-## İbn Hacer'in haberi
-İbn Hajar şöyle dedi: İlerleyen yıllarında İbn Majah'ı el-Hiccer'den duydu, bu yüzden o yıl onun yüzünden Kahire'den ona gittim. Ramla'dayken ölümünü öğrendim, bu yüzden Kudüs'ten Levant'a gittim ve bana birden fazla kez izin verdi. {cite:shadharat-dhahab p. 23}
+## Öğretmenleri ve Yolculuğu
+İbn al-İmad, İbn Hajar'dan babasından al-Hijjar ve diğer Musnadlar gibi önde gelen isimlerden, ayrıca Şam'daki el-Mizzi ve diğer ezbercilerden haber aldığını ve babasının onunla birlikte Kahire'ye gittiğini, burada Ebu Hayyan ve el-Necib'in birkaç arkadaşından haber aldığını, ardından Kudüs'te yerleştiğini ve oranın önemli figürlerinden biri haline geldiğini anlatır. {cite:shadharat-dhahab vol. 9 pp. 28-29}
+
+## Ona Yolculuk
+Yolculuk, Kudüs'ten ona hadis dinlemek içindi ve birçok hikaye anlattı. Hayatının sonlarına doğru, el-Haccer'dan İbn Majah'ı dinledi. İbn Hajar, o yıl o duruşma nedeniyle Kahire'den ona geldiğini ve ölüm haberini Ramla'da duyduğunu, bu yüzden Kudüs'ten Levant'a gittiğini ve Al-'Alai ona birkaç kez izin verdiğini söyler. {cite:shadharat-dhahab vol. 9 p. 29}
+
+## Ölümü
+Yetmiş altı yaşında Rabi'al-Awwal'da öldü. {cite:shadharat-dhahab vol. 9 p. 29}
