@@ -2,11 +2,10 @@
 id: person/ali-ibn-sulayman-ibn-al-qasim
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-sulayman-ibn-al-qasim.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Ali bin Suleiman bin Al-Qasim bin Ibrahim adalah sepupunya. [[person/al-hadi-yahya-al-rassi|Al-Hadi]], yang meninggalkannya sebagai deputi pada [[place/sanaa|Sana'a]] Saat dia pergi ke Shipam. {cite:sira-hadi-ila-al-haqq p.18} Kemudian sekelompok orang dari Sana'a, dipimpin oleh Ahmad bin Mahfouz, menyerbu penjara, mengusir Ali bin Suleiman dari Madinah, dan Abdul Qahir bin Ahmed bin Nu'aym merebutnya. {cite:sira-hadi-ila-al-haqq p.19} lihat [[event/sanaa-rising-ahmad-ibn-mahfuz-288]]. Dia tidak. [[person/ali-ibn-sulayman-ibn-ali|Ali bin Suleiman bin Ali]] Al-Abbasi.
+Ali ibn Sulayman ibn al-Qasim ibn Ibrahim was a cousin of [[person/al-hadi-yahya-al-rassi|al-Hadi]], who left him as deputy at [[place/sanaa|Sana'a]] when he went to Shibam. {cite:sira-hadi-ila-al-haqq p.18} A crowd from Sana'a under Ahmad ibn Mahfuz then broke the prison and drove Ali ibn Sulayman out of the city, and Abd al-Qahir ibn Ahmad ibn Na'im took it. {cite:sira-hadi-ila-al-haqq p.19} See [[event/sanaa-rising-ahmad-ibn-mahfuz-288]]. He is not [[person/ali-ibn-sulayman-ibn-ali|Ali ibn Sulayman ibn Ali]] the Abbasid.
 
-## Setelah Kembalinya Al-Hadi ke Sana'a, halaman 232 sampai 233
-Narator mengatakan ia mengikuti Al-Mahluth hingga ke dua perbatasan hingga berada di tengah kuda mereka, di mana mereka memukulnya dengan tombak dan pedang sehingga ia jatuh dari kudanya; Abu Al-Atahiya menyelamatkannya dan membawanya ke Sana'a di mana ia meninggal {cite:sira-hadi-ila-al-haqq p.232} {cite:sira-hadi-ila-al-haqq p.233} ([[event/the-deaths-of-ali-ibn-sulayman-and-abu-al-atahiya-at-hidayn-288|Kematian Ali bin Suleiman dan Abu Al-Atahiya]]). [eos]The narrator adds a formula for mercy for him, but it is not written by the museum.
+## After al-Hadi's return to Sana'a, pp. 232 to 233
+The narrator says that he followed the routed to Hidayn until he was in the midst of their horse, where they struck him with spear and sword and he fell from his mount; Abu al-Atahiya rescued him and took him to Sana'a, where he died {cite:sira-hadi-ila-al-haqq p.232} {cite:sira-hadi-ila-al-haqq p.233} ([[event/the-deaths-of-ali-ibn-sulayman-and-abu-al-atahiya-at-hidayn-288|the deaths of Ali ibn Sulayman and Abu al-Atahiya]]). The narrator adds a formula of mercy for him, which the museum does not write.

@@ -2,20 +2,19 @@
 id: concept/al-lamma
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-lamma.md}
+translators: []
 ---
-## Ringkasan
-Sheikh Omar Abdelkafi mengatakan bahwa baik malaikat maupun iblis masing-masing memiliki inspirasi, tetapi mereka datang ke hati. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00} Ia menggambarkan inspirasi malaikat sebagai janji kebaikan yang mengonfirmasi kebenaran. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
+## Summary
+Sheikh Omar Abdelkafy says that the angel and the devil each have an inspiration, a lamma, that comes to the heart. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00} He describes the angel's inspiration as a promise of good that affirms the truth. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
 
-## Bangsa malaikat dan iblis
-Sheikh berkata bahwa malaikat memiliki inspirasi dan iblis memiliki inspirasi, dan masing-masing memiliki perannya. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
+## The lamma of the angel and of the devil
+The Sheikh says that the angel has an inspiration and the devil has an inspiration, and that each gets a turn. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
 
-## Inspirasi Malaikat
-Sheikh mengatakan bahwa inspirasi malaikat menjanjikan kebaikan dan mengonfirmasi kebenaran. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
+## The angel's inspiration
+The Sheikh says that the angel's inspiration promises good and affirms the truth. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
 
-## Inspirasi Setan
-Sheikh menyebutkan inspirasi iblis sebagai kontras, tetapi bagian yang ia jelaskan membingungkan dalam teks, sehingga isinya tidak disebutkan di sini (needs_source). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
+## The devil's inspiration
+The Sheikh mentions the devil's inspiration in contrast, but the passage that describes it is garbled in the transcript, so its content is not stated here (needs_source). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:12:00}
 
-## Tanda bimbingan yang benar: kata dan tindakan
-Sheikh mengatakan bahwa siapa pun yang setuju dengan pekerjaannya telah mencapai target (needs_source: the statement is partly garbled in the transcript, and the reverse case is not clear). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:13:00}
+## A sign of right guidance: word and deed
+The Sheikh says that whoever's word agrees with his deed has hit the mark (needs_source: the statement is partly garbled in the transcript, and the reverse case is not clear). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:13:00}

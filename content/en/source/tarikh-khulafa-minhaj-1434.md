@@ -2,12 +2,10 @@
 id: source/tarikh-khulafa-minhaj-1434
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/tarikh-khulafa-minhaj-1434.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Sejarah Khalifah" — Al-Suyuti, Al-Suyuti, Dar Al-Minhaj, Jeddah. Sumber primer — Buku — dalam bahasa Arab. Buku Jalal al-Din al-Suyuti (wafat 911 H) tentang biografi para khalifah dari Al-Siddiq hingga zamannya, diatur secara kronologis sesuai dengan peristiwa pada masa mereka: Edisi Kedua yang Dikoreksi dan Direvisi, Dar Al-Minhaj Jeddah bekerja sama dengan House of Endowments for Islamic Publications, Departemen Urusan Islam, didanai oleh General Authority for Endowments in the State of Qatar, 1434 H/2013 M, diawasi oleh Muhammad Othman Nasuh Al-Husseini, enam manuskrip, dua di antaranya diadopsi dengan tulisan tangan murid-murid penulis, satu volume 864 halaman.
+## Overview
+Tarikh al-Khulafa' by al-Suyuti (d. 911 AH), a biography of the caliphs from al-Siddiq to his own time, arranged chronologically with the events of their days. Second corrected and revised edition, Dar al-Minhaj, Jeddah, in cooperation with Dar al-Awqaf for Islamic Publishing, under the supervision of the Ministry of Islamic Affairs, funded by the General Endowments Authority of the State of Qatar, 1434 AH / 2013 CE, supervised by Muhammad Uthman Nusuh al-Husayni. Six manuscripts were used, two of them in the hand of the author's pupils. One volume of 864 pages. Primary source, book, in Arabic.
 
 ## Reliance on it
-Sumber ini dikutip dalam 971 catatan museum.
+This source is cited in 971 museum records.
