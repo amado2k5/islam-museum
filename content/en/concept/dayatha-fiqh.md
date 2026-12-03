@@ -2,16 +2,20 @@
 id: concept/dayatha-fiqh
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/dayatha-fiqh.md}
 ---
-## Summary
-In the lexicon dayatha is a lack of jealousy over one's household and kin. The dayyuth is the man without such jealousy; jurists add the qurtuban and the qarnan as equivalents. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8304}
-Dayatha is a grave sin, and a report counts the dayyuth among those who will not enter Paradise. When it is widespread it may be counted as corruption in the land. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8304} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
+## Ringkasan
+Dalam linguistik, 'diyath' berarti tidak iri pada keluarga dan kerabat dekat, dan 'diyath' adalah seseorang yang tidak iri hati pada keluarganya. Demikian pula, di antara para ahli hukum Al-Qurtaban dan Al-Qarnan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8304}
+Diyat adalah salah satu dosa utama, dan ada hadits tentang menghitung orang yang dikhianati sebagai orang yang tidak masuk Surga. Jika diyathah umum, maka dapat dianggap sebagai sumber korupsi di bumi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8304} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
 
 ## Related terms
-Qiyada is the procuring of illicit relations between a man and a woman; it is the act of the procurer, as dayatha is the act of the dayyuth, and the two are close in meaning. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8304}
+Kepemimpinan adalah tindakan tidak bermoral antara pria dan wanita, yang merupakan tindakan seorang mucikari, dan tindakan seorang cuckold juga merupakan tindakan seorang cuckold, dan keduanya memiliki makna yang mirip. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8304}
 
-## Rules that depend on it
-The jurists hold that dayatha is among the things that bring about or accompany divorce, with a difference over whether it makes divorce obligatory or recommended. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
-One who insults another by calling him dayyuth is discretionarily punished and not hadd-punished, because he has harmed him by attaching a stain to him, and analogy has no place in the hadd penalties. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
-The Shafi'is and Hanbalis count dayatha among the things that remove a witness's probity. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
+## Ketentuan terkait cuckoo
+Para ahli hukum berpendapat bahwa uang darah adalah salah satu persyaratan dan alasan perceraian, dengan perbedaan pendapat apakah itu wajib atau direkomendasikan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
+Siapa pun yang menghina orang lain dengan mengatakan, 'Wahai cuckold,' ia dihukum dan tidak dihukum, karena ia menyakitinya dengan menempelkan 'shīn' padanya. Tidak ada pengantar analogi dalam bab hudud. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
+Syafi'i dan Hanbal menganggap diyah sebagai salah satu hal yang mengecualikan keadilan dalam kesaksian. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
+
+## In the Encyclopedia of Islamic Content
+Kartu 'didah' dianggap sebagai salah satu dosa besar, yang didefinisikan sebagai seseorang yang mengakui keluarganya melakukan ketidakmoralan atau pendahuluannya, sehingga ia menyetujui dan merasa senang dengan hal itu. Seorang cuckold adalah seseorang yang tidak memiliki rasa iri terhadap keluarganya. {cite:islamenc 114/22541}

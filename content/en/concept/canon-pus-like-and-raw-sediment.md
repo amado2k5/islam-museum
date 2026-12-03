@@ -2,13 +2,14 @@
 id: concept/canon-pus-like-and-raw-sediment
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-pus-like-and-raw-sediment.md}
 ---
-## Summary
-Ibn Sina says pus-like sediment shows a burst ulcer, especially in the urinary organs, and he tells it from raw sediment by stench, a preceding swelling, and parts that gather and scatter easily. {cite:canon-ibn-sina-print-v1 p.195}.
+## Ringkasan
+Ibn Sunnah mengatakan bahwa endapan seperti nanah menunjukkan erupsi, terutama di organ kemih, dan ini ditunjukkan oleh endapan mentah melalui bau, pembengkakan sebelumnya, dan bagian yang mudah larut. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Pus-like
-Pus-like sediment shows a burst ulcer, especially in the urinary organs, particularly when a praiseworthy settled residue accompanies it. Some of it mixes thoroughly with the watery part and some separates. {cite:canon-ibn-sina-print-v1 p.195}.
+## seperti nanah
+Endapan mirip nanah menunjukkan tukak yang eksplosif, terutama di organ kemih, terutama jika disertai residu stabil yang patut diapresiasi. Beberapa bercampur baik dengan bagian air, sementara yang lain terpisah. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## How it differs from raw matter
-Pus-like sediment comes with stench and a prior sign of swelling, and its parts gather and scatter easily; raw sediment is turbid and thick and neither gathers nor scatters easily. {cite:canon-ibn-sina-print-v1 p.195}.
+## Bagaimana ia berbeda dari bahan baku
+Endapan seperti nanah datang dengan bau busuk dan bekas pembengkakan sebelumnya, dan bagian-bagiannya mudah menumpuk dan tersebar; endapan mentah bersifat keruh dan tebal serta tidak mudah menumpuk atau menyebar. {cite:canon-ibn-sina-print-v1 p.195}.

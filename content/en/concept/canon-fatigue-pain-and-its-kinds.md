@@ -2,13 +2,14 @@
 id: concept/canon-fatigue-pain-and-its-kinds
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-fatigue-pain-and-its-kinds.md}
 ---
-## Summary
-Ibn Sina divides fatigue pain by its cause into exertional fatigue, tensive fatigue from a stretching humour, inflative fatigue from wind and ulcerative fatigue from an irritating humour, and notes compounds such as the boric kind, a mix of tensive and ulcerative {cite:canon-ibn-sina-print-v1 p.150}.
+## Ringkasan
+Ibn Sunnah membagi rasa sakit kelelahan berdasarkan penyebabnya menjadi kelelahan usaha, kelelahan berat akibat campuran peregangan, kelelahan akibat angin, dan kelelahan ulseratif akibat campuran yang mengganggu. Ia mengamati senaya-senyawa seperti tipe borik, yang merupakan kombinasi peregangan dan tukak {cite:canon-ibn-sina-print-v1 p.150}.
 
-## The kinds
-The cause of fatigue pain is either exertion, and that pain is called exertional fatigue; or a stretching humour, and what it brings about is called tensive fatigue; or wind, called inflative fatigue; or an irritating humour, called ulcerative fatigue {cite:canon-ibn-sina-print-v1 p.150}.
+## Jenis-jenis
+Penyebab nyeri akibat kelelahan adalah usaha, yang disebut kelelahan regangan; atau campuran peregangan, yang menyebabkannya disebut kelelahan berat; atau angin, yang disebut kelelahan kembung; atau campuran mengganggu yang disebut kelelahan ulseratif {cite:canon-ibn-sina-print-v1 p.150}.
 
-## Compounds
-Compounds are formed from these, which he says he will explain in the place proper to them. Among them is the fatigue known as the boric, compounded of tensive and ulcerative {cite:canon-ibn-sina-print-v1 p.150}.
+## Kendaraan
+Senjawat-senyawa tersebut terdiri dari senyawa-senyawa ini, dan ia mengatakan akan menjelaskannya di tempat yang tepat. Salah satunya adalah kelelahan yang dikenal sebagai burik, yaitu senyawa peregangan dan tukak {cite:canon-ibn-sina-print-v1 p.150}.

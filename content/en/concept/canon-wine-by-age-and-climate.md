@@ -2,13 +2,14 @@
 id: concept/canon-wine-by-age-and-climate
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-wine-by-age-and-climate.md}
 ---
-## Summary
-Ibn Sina compares boys' drinking of wine to adding fire to fire in weak wood, says the old man bears what he bears, advises the young to take old wine mixed with pomegranate juice or cold water, and says a cold country tolerates drinking while a hot one does not {cite:canon-ibn-sina-print-v1 p.238}.
+## Ringkasan
+Ibn Sina menyamakan anak-anak minum anggur dengan menambahkan api ke api di kayu yang lemah, mengatakan bahwa orang tua membawa apa yang dibawanya, dan menyarankan anak-anak untuk minum anggur tua yang dicampur dengan jus delima atau air dingin, dengan mengatakan bahwa negara dingin dapat mentolerir minum sementara tanah air yang panas tidak bisa {cite:canon-ibn-sina-print-v1 p.238}.
 
-## Boys, old men and the young
-For boys, Ibn Sina says, drinking wine is like adding fire to fire in feeble wood; what the old man can bear he may be given, and the young are to be treated with moderation in it. It is better for the young to drink old wine mixed with pomegranate juice or with cold water, so that harm is kept away and their temper is not scorched {cite:canon-ibn-sina-print-v1 p.238}.
+## Anak laki-laki, pria tua, dan pria muda
+Ibn Sina mengatakan bahwa minum anggur seperti menambahkan api ke api di kayu lemah untuk anak-anak; apa yang bisa ditanggung orang tua bisa diberikan, dan anak-anak harus diperlakukan dengan sederapa. Lebih baik anak-anak minum khom tua yang dicampur dengan jus delima atau air dingin agar tidak terluka dan tidak membakar amarah mereka {cite:canon-ibn-sina-print-v1 p.238}.
 
-## The country
-A cold country can bear drinking, a hot one cannot {cite:canon-ibn-sina-print-v1 p.238}.
+## Negara
+Negara dingin bisa menerima minum, tapi negara panas tidak bisa {cite:canon-ibn-sina-print-v1 p.238}.

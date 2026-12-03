@@ -2,13 +2,14 @@
 id: concept/canon-signs-of-excess-of-phlegm
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-signs-of-excess-of-phlegm.md}
 ---
-## Summary
-Ibn Sina lists the signs of a dominant phlegm from colour, touch, saliva, urine, sleep, pulse and dreams {cite:canon-ibn-sina-print-v1 p.165}.
+## Ringkasan
+Ibn Sina mencantumkan tanda-tanda dahak dominan seperti warna, sentuhan, air liur, urine, tidur, denyut nadi, dan mimpi {cite:canon-ibn-sina-print-v1 p.165}.
 
-## The signs
-Excess whiteness of colour, puffiness, softness to the touch, coldness, much sticky saliva and little thirst unless the phlegm is salty, especially in old age, weak digestion, sour belching, white urine, much sleep and laziness, slackness of the nerves, dullness, and a soft pulse tending to slowness and irregular spacing {cite:canon-ibn-sina-print-v1 p.165}.
+## Tag
+Kulit pucat, bengkak, lembut saat disentuh, dingin, lengket berlebihan, dan sedikit haus kecuali dahak asin, terutama di usia tua, pencernaan yang buruk, sendawa asam, urine putih, tidur berlebihan dan malas, saraf kendur, lesu, dan denyut nadi lembut yang cenderung melambat serta jarak yang tidak teratur {cite:canon-ibn-sina-print-v1 p.165}.
 
-## Indications and dreams
-Age, habit, earlier regimen, trade and country also count, and dreams in which waters, rivers, snow, rain and cold with shivering are seen {cite:canon-ibn-sina-print-v1 p.165}.
+## Indikator dan Mimpi
+Usia, kebiasaan, tata tertib awal, perdagangan, dan tanah air juga berpengaruh, dan mimpi di mana air, sungai, salju, hujan, dan dingin muncul dengan getaran {cite:canon-ibn-sina-print-v1 p.165}.

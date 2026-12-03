@@ -2,13 +2,14 @@
 id: concept/canon-frightening-dreams-in-infants
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-frightening-dreams-in-infants.md}
 ---
-## Summary
-Ibn Sina explains a child's frightening dreams as coming from its fullness through greed: when food spoils and the stomach feels it, the harm passes to the moulding and imaginative powers, which show terrible dreams; he advises not putting it to sleep on a full stomach and giving honey to lick {cite:canon-ibn-sina-print-v1 p.219}.
+## Ringkasan
+Ibn Sina menjelaskan mimpi menakutkan anak itu berasal dari kenyangnya melalui keserakahan: ketika makanan membusuk dan perut merasakannya, kerusakan dialihkan ke kekuatan imajiner dan generatif yang menghasilkan mimpi menakutkan; ia menyarankan agar tidak membuatnya tertidur dengan perut kenyang dan memberikan madu untuk dijilat {cite:canon-ibn-sina-print-v1 p.219}.
 
-## The cause
-A child may have dreams that frighten it in its sleep, mostly from its fullness through its great greed. When the food spoils and the stomach feels it, that harm passes from the sensing power to the moulding power and the imagination, which present bad, terrible dreams {cite:canon-ibn-sina-print-v1 p.219}.
+## Alasannya
+Seorang anak mungkin bermimpi mimpi menakutkan saat tidur, sering kali karena kenyang dan bahkan karena keserakahan yang besar. Ketika makanan membusuk dan perut merasakannya, kerusakan itu berpindah dari kekuatan sensasi ke kekuatan pembentukan dan imajinasi, yang menghadirkan mimpi buruk dan menakutkan {cite:canon-ibn-sina-print-v1 p.219}.
 
-## The regimen
-So it must not be put to sleep on a full stomach, and it should lick honey so that what is in its stomach is digested and sent down {cite:canon-ibn-sina-print-v1 p.219}.
+## Sistem
+Oleh karena itu, dia tidak boleh tidur dengan perut kenyang, dan dia harus menjilat madu sampai mencerna isi perutnya dan mengirimkannya. {cite:canon-ibn-sina-print-v1 p.219}.

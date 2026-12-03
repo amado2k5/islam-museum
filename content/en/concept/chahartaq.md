@@ -2,20 +2,15 @@
 id: concept/chahartaq
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/rezavi-iranian-influence-indian-architecture-2002, pp. 132-134, 136"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/chahartaq.md}
 ---
-## Definition
-The chahartaq is a square domed chamber rising on four crossing arches; from it came stellate vaults built over cruciform domed chambers. [[person/syed-ali-nadeem-rezavi|Rezavi]] names it, with the arch-and-panel system, among the Iranian innovations that found wide acceptance under the Mughals. {cite:rezavi-iranian-influence-indian-architecture-2002 p.132}
+## Definisi
+Al-Jahartaq adalah sebuah ruangan berkubah persegi yang terletak di persimpangan empat lengkungan, dari mana kubah bintang yang dibangun di atas ruang-ruang berkubah para Tentara Salib berasal. Ruang ini dianggap [[person/syed-ali-nadeem-rezavi|Radavi]] Dengan sistem 'Kalung dan Tablet', salah satu inovasi Iran yang diterima luas oleh bangsa Mongol. {cite:rezavi-iranian-influence-indian-architecture-2002 p.132}
 
-## In Mughal architecture
-His earliest Mughal example is the [[building/kabuli-bagh-mosque|Kabuli Bagh Mosque]] built by Babur at Panipat (c. 1527), where the chahartaq covers the central nave. The western liwans of the Jami' Masjids of Fathpur Sikri and Shahjahanabad (Delhi) and the Badshahi Masjid of Lahore were built on the same pattern, as were the central rooms of Muqarrab Khan's baradari at Kairana and square tombs such as those of the Khusrau Bagh at Allahabad. {cite:rezavi-iranian-influence-indian-architecture-2002 p.134}
+## Dalam arsitektur Mughal
+Contoh tertua adalah bahasa Mongolia untuknya. [[building/kabuli-bagh-mosque|Masjid Kabuli Bagh]] yang dibangun Babur di Panipet (sekitar tahun 1527 M), menggunakan Jahartaq di lengkungan tengahnya. Kemudian iwan-iwan barat dibangun di atasnya di dua masjid utama Fatehpur Sikri dan Shah Jahanabad (Delhi), Masjid Badshahi di Lahore, halaman Paradri Muqarrab Khan di Kirana, dan makam persegi seperti makam Khusro Bagh di Allahabad. {cite:rezavi-iranian-influence-indian-architecture-2002 p.134}
 
-## Babur's and Humayun's mosques
-Rezavi finds in the mosques of Babur and Humayun, such as the Kabuli Bagh Mosque and the Kachhpura Mosque at Agra, the scheme of the Namazgah Mosque at Qarshi, southwest of Samarqand: a high pishtaq, a chahartaq nave and lower side wings with four domed bays each. {cite:rezavi-iranian-influence-indian-architecture-2002 p.136}
+## Hubungannya dengan masjid-masjid Babur dan Humayun
+Di masjid-masjid Babur dan Humayun, seperti Masjid Kabuli Bagh dan Masjid Kachhpura di Accra, Radavi menemukan apa yang ditemukan di Masjid Namazgah di Qurashi, barat daya Samarkand: sebuah gerbang tinggi, portiko tengah berbentuk jahartaq, dan dua sayap samping, masing-masing dengan empat ruang berkubah bawah. {cite:rezavi-iranian-influence-indian-architecture-2002 p.136}

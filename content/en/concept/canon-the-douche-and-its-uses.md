@@ -2,13 +2,14 @@
 id: concept/canon-the-douche-and-its-uses
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-the-douche-and-its-uses.md}
 ---
-## Summary
-Ibn Sina counts douches good treatments for what must be dissolved from the head and other organs and for what needs its temperament changed, and orders their use hot first and then cold water to firm the part when no superfluities are flowing down, and the reverse when the case is the opposite {cite:canon-ibn-sina-print-v1 p.289}.
+## Ringkasan
+Ibn Sina menganggap doshat sebagai pengobatan yang baik untuk apa yang perlu dilarutkan di kepala dan organ lain serta yang perlu mengubah sifatnya. Ia merekomendasikan penggunaan doshat terlebih dahulu dengan air panas, lalu air dingin untuk memperkuat bagian ketika kelebihan tidak mengalir ke bawah, dan sebaliknya jika sebaliknya {cite:canon-ibn-sina-print-v1 p.289}.
 
-## Its benefits
-Douches are good treatments for what needs to be dissolved from the head and other organs, and for what needs its temperament changed, and for organs needing a hot or a cold douche {cite:canon-ibn-sina-print-v1 p.289}.
+## Manfaatnya
+Mandi adalah pengobatan yang baik bagi mereka yang perlu dilarutkan dari kepala dan organ lain, bagi mereka yang perlu mengubah kebiasaan, serta bagi organ yang membutuhkan mandi air panas atau dingin {cite:canon-ibn-sina-print-v1 p.289}.
 
-## The order of use
-If there are no superfluities flowing down, the warmed douche is used first and then cold water so that the part firms; if the matter is the opposite, he begins with the cold {cite:canon-ibn-sina-print-v1 p.289}.
+## Urutan penggunaan
+Jika tidak ada limpahan, gunakan air air hangat terlebih dahulu, lalu air dingin sampai bagian mengeras; Jika sebaliknya, mulai dengan air dingin {cite:canon-ibn-sina-print-v1 p.289}.
