@@ -2,14 +2,20 @@
 id: person/al-urjani
 lang: fr
 source_lang: en
-translation_of: ar@1ab897a53f7b7f357105f302581a30cd0167f4d9
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-19
-  source: content/en/person/al-urjani.md and localized fields from data/person/al-urjani.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-urjani.md}
 ---
 ## Résumé
-Nasih al-Din Abu Bakr Ahmad b. Muhammad b. al-Husayn al-Urjani ; un juriste-poète et qadi adjoint à Tustar et 'Askar Mukram. Al-'Imad al-Katib al-Isfahani le mentionne dans la *Kharrida*, notant que dans la fleur de sa jeunesse, il était à Nizamiyya d'Ispahan de l'époque de Nizam al-Mulk jusqu'à sa fin en 544 ; Il a dit  : « Je suis le plus poétique des juristes, aucun ne conteste, et sûrement le plus savant des poètes.  » {cite:wafayat-ayan}
+Nasih al-Din Abu Bakr Ahmad b. Muhammad b. al-Husayn al-Urjani ; un juriste-poète et adjoint qadi à Tustar et 'Askar Mukram. Al-'Imad al-Katib al-Isfahani le mentionne dans le *Kharida*, notant qu'à l'apogée de sa jeunesse il était à la Nizamiyya d'Ispahan, et que sa poésie date des dernières années de l'ère du Nizam al-Mulk, des années 480 H, jusqu'en 544 ; de lui-même, il déclara : « Je suis le juriste le plus poétique, aucun autre en compétition à cette époque, sinon je suis le poète le plus érudit des poètes. » {cite:wafayat-ayan}
+
+## Chez Ibn Khallikan : Wafayat al-A'yan
+
+Ibn Khallikan le nomme Abu Bakr Ahmad ibn Muhammad ibn al-Husayn al-Urjani, titré Nasih al-Din, juge de Tustar et d'Askar Mukram, avec une poésie fine d'une beauté remarquable. {cite:wafayat-ayan vol. 1 p. 151} Il cite Imad al-Din al-Katib al-Isfahani dans al-Kharida, qui affirme qu'al-Urjani a passé la vigueur de sa jeunesse à la madrasa Nizamiyya à Ispahan, et que sa poésie date des dernières années de l'ère de Nizam al-Mulk, des années 480 H jusqu'en 544. {cite:wafayat-ayan vol. 1 pp. 151-152} Al-Imad ajoute qu'il resta juge adjoint à Askar Mukram, honoré et respecté ; que ses vers sont abondants et que ce qui a été recueilli n'en est pas un dixième ; et que lorsqu'il atteignit Askar Mukram en 549 H, il y rencontra son fils Muhammad Ra'is al-Din, qui lui prêta un gros paquet de poésie de son père. {cite:wafayat-ayan vol. 1 p. 152}
+
+Al-Imad affirme que son arbre généalogique provient de l'Arrajan et que sa demeure familiale était Tustar et Askar Mukram au Khuzistan ; bien qu'il soit né parmi les Perses, sa lignée était arabe, issue des Ansar, des Aws et des Khazraj. {cite:wafayat-ayan vol. 1 p. 152} Ibn Khallikan ajoute qu'il a constaté dans son diwan qu'il a servi comme juge adjoint au Khuzistan, parfois à Tustar et parfois à Askar Mukram, d'abord pour le juge Nasir al-Din Abu Muhammad Abd al-Qahir ibn Muhammad, puis pour Imad al-Din Abu al-Ala' Raja'. {cite:wafayat-ayan vol. 1 p. 152} Dans ses vers, il joue sur les mots pour « adjoint » et « malheurs » : parmi les malheurs, dit-il, il est qu'il est député dans ce type de travail. {cite:wafayat-ayan vol. 1 p. 152}
+
+Il était juriste et poète, et possède un diwan de vers contenant chaque sens doux et délicat. {cite:wafayat-ayan vol. 1 p. 154} Il est né en 460 H et est mort à Rabi' al-Awwal 544 H dans la ville de Tustar, ou, selon un autre rapport, à Askar Mukram. {cite:wafayat-ayan vol. 1 p. 154}
+
+La nisba al-Urjani, avec une fatha sur la hamza, une shadda sur la ra, une fatha sur le jim et une nonne d'après l'alif, fait référence à Arrajan, dans les districts d'al-Ahwaz au Khuzistan. {cite:wafayat-ayan vol. 1 p. 154} Ibn Khallikan note que la plupart des gens disent que ra est non accentuée et qu'al-Mutanabbi l'utilisait ainsi dans un vers de vers, tandis qu'al-Jawhari dans al-Sihah et al-Hazimi dans son livre sur les noms qui concordent dans leur forme et diffèrent en signification le donnent avec le shadda. {cite:wafayat-ayan vol. 1 pp. 154-155} Tustar, dit-il, est une ville bien connue du Khuzistan que le peuple appelle Shushtar, et le Khuzistan est une vaste province située entre Bassorah et Fars. {cite:wafayat-ayan vol. 1 p. 155} Pour le Mukram d'Askar Mukram, il donne trois points de vue : la plupart des érudits le considèrent comme Mukram, frère de Mutarrif ibn Saydan, connu sous le nom de Mukram al-Bahili al-Hawi ; certains disent qu'il était Mukram des Banu Ja'una al-Amiri ; et d'autres disent qu'il était Mukram, un affranchi d'al-Hajjaj ibn Yusuf al-Thaqafi, qui campa là pour combattre Khurzad ibn Baris, d'où le nom. {cite:wafayat-ayan vol. 1 p. 155}
+
+Les dates qu'al-Imad indique, comme les cite Ibn Khallikan, appartiennent à la poésie (des années 480 H à 544) ; Ibn Khallikan situe la mort en 544 même, et la rencontre d'al-Imad avec le fils du poète en 549 H n'est pas la preuve d'une mort ultérieure.
