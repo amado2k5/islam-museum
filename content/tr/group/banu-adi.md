@@ -2,24 +2,24 @@
 id: group/banu-adi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/banu-adi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/group/banu-adi.md}
 ---
+
 ## Özet
-İbn İshaq, bu kabileyi Habeşistanlı göçmenlerin soy listelerinde 'Adi ibn Ka'b ibn Lu'ayy' olarak listeler. {cite:ibn-hisham-saqqa 4/5} {cite:ibn-hisham-saqqa 4/9}
+İbn İshaq, bu klanı Habeşistan'a göç edenlerin soyundaki listelerinde "Adi ibn Ka'b ibn Lu'ayy" olarak listeler. {cite:ibn-hisham-saqqa 4/5} {cite:ibn-hisham-saqqa 4/9}.
 
-## Bu karından, Habeşli göçmen bölümü
-**Her iki gemiyi de taşıyan:**
-- [[person/mamar-ibn-abdullah|Muammer bin Abdullah bin Nadhlah]] {cite:ibn-hisham-saqqa 4/5}
+## Bu klanın üyeleri, Habeşistan'a göçmenlerin ayrılmasında
+**İki gemi tarafından taşınanlar:**
+- [[person/mamar-ibn-abdullah|Muammer bin Abdullah bin El-Nadalah]] {cite:ibn-hisham-saqqa 4/5}
 
-**Tüm Habeşistanlı göçmenlerden:**
-- [[person/urwa-ibn-abd-al-uzza|Urva bin Abdüluzza]] {cite:ibn-hisham-saqqa 4/9}
-- [[person/adi-ibn-nadla|Adi ibn Nadhla]] {cite:ibn-hisham-saqqa 4/9}
-- [[person/al-numan-ibn-adi|Al-Nu'man ibn 'Adi]] {cite:ibn-hisham-saqqa 4/9}
+**Habeşistan'a kalan göçmenler arasında:**
+- [[person/urwa-ibn-abd-al-uzza|Urva bin Abdülezza]] {cite:ibn-hisham-saqqa 4/9}
+- [[person/adi-ibn-nadla|Uday bin El-Nadala]] {cite:ibn-hisham-saqqa 4/9}
+- [[person/al-numan-ibn-adi|Al-Nu'man ibn al-'Adi]] {cite:ibn-hisham-saqqa 4/9}
 
-**Habeşli Göçmenler:**
-- [[person/layla-bint-abi-hathma|Layla bint Abi Hathmah]] {cite:ibn-hisham-saqqa 4/11}
+**Habeşistan'a Göç Eden Kadın:**
+- [[person/layla-bint-abi-hathma|Laila bint Abi Hathama]] {cite:ibn-hisham-saqqa 4/11}
 
-
-## Seçilmiş Günlerin Antlaşması Üzerine (Al-Raheeq Al-Mukhtum, s. 60)
-Bu mühürlü nektar, al-As ibn Wa'il'in haklarını reddettiğinde [[person/al-as-ibn-wail|el-Zabidi'nin baskı yaptığı 'ittifaklar' arasında kabul edilir]]. Bunlar Abd al-Dar, Makhzum, Juh, Sahm Uday idi ve ona hiç dikkat etmediler. Bu [[event/hilf-al-fudul|, Banu Haşim, Banu el-Muttalib, Asad, Zehra ve Teym'in {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}]]) erdem anlaşmasının sebebiydi.
+## İttifaklar ve azınlıkların ittifakı üzerine (The Sealed Nectar, s. 60)
+Mühürlü nektar, bu klanı ezilen Zubaidi'nin dayandığı "ittifaklar" arasında sayar. [[person/al-as-ibn-wail|Al-As bin Wael]] Haklarından mahrum bırakıldı. Bunlar Abdüldar, El-Muhazam, Cuma, Sahm ve Adiydi ve ona hiç dikkat etmediler. Bu yüzden [[event/hilf-al-fudul|Fedool İttifakı]], Banu Haşim, Banu Muttalib, Asad, Zahra ve Taym tarafından kurulan {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}.

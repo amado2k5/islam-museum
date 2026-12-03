@@ -2,12 +2,12 @@
 id: building/yatagan-mosque
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/building/yatagan-mosque.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/building/yatagan-mosque.md}
 ---
 
-## Özet
-Yatagan Camii, antik Bizans toprak surlarının altıncı tepesinde doğrudan İstanbul'da yer almaktadır; Fatih Mehmed'in saltanatı sırasında, topçu komutanlarından Hacı İlyas Ağa {cite:freely-ottoman-architecture-2011 p.137} tarafından inşa edilmiştir.
+## Genel Bakış
+Yatagan Kami, İstanbul'un antik surları içindeki altıncı höyük üzerinde yer almaktadır; Mehmed Fatih döneminde, topçu generallerinden Hacı İlyas Ağa tarafından inşa edilmiştir. {cite:freely-ottoman-architecture-2011 p.137}.
 
 ## Mimari
-Ahşap kemer, tavanı ve ahşap platformu olan basit dikdörtgen tiptedir. Türk mimarlık tarihçisi Akram Haki Ayverdi, marangozluğunu camiyle çağdaş ve büyük değerli bulur, ancak Freili mahalledeki birçok yangın nedeniyle bunu büyük ölçüde reddeder ve marangozluğu kötü işlenmiş modern {cite:freely-ottoman-architecture-2011 p.137} olarak tanımlar.
+Ahşap kemer, ahşap tavanı ve sergisi olan basit dikdörtgen bir tiptir. Türk mimarlık tarihçisi İkrem Haki Ayverdi, ahşap işçiliğini camiyle çağdaş olarak görür ve bu nedenle büyük öneme sahiptir; Frey, bölgedeki sık sık çıkan yangınlar göz önüne alındığında bunun pek olası olmadığını düşünüyor ve ahşap işçiliğinin çok modern tarihe göre daha düşük kalitede bir ürünü olduğunu düşünüyor {cite:freely-ottoman-architecture-2011 p.137}.
