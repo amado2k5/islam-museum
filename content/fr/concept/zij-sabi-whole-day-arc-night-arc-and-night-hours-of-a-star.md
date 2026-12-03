@@ -2,11 +2,11 @@
 id: concept/zij-sabi-whole-day-arc-night-arc-and-night-hours-of-a-star
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/zij-sabi-whole-day-arc-night-arc-and-night-hours-of-a-star.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/zij-sabi-whole-day-arc-night-arc-and-night-hours-of-a-star.md}
 ---
 ## Résumé
-Le demi-arc est doublé pour donner l'arc complet de l'étoile au-dessus de la Terre, et ce arc est pris de trois cent soixante pour laisser tout son arc nocturne sous la terre. Les heures de son jour sont prises de trente, laissant les heures de sa nuit sous la terre. Une étoile qui n'a pas de latitude a l'arc diurne du degré auquel elle se trouve. {cite:zij-sabi-nallino-byblion p.53}.
+La moitié d'un arc est multipliée pour obtenir un arc complet de jour d'étoiles au-dessus de la Terre, et est pris à partir de trois cent soixante afin que l'arc nocturne entier soit sous terre. Les heures de lumière sont prises à partir de trente, donc la nuit est sous terre. Les étoiles sans étoiles ont un arc diurne jusqu'à leur degré d'arrêt. {cite:zij-sabi-nallino-byblion p.53}.
 
-## Pourquoi l'arc narratif du diplôme
-Le texte donne comme raison qu'une étoile sans latitude court exactement comme le Soleil, sur l'écliptique elle-même, de sorte que son lever et son coucher ne diffèrent pas de ceux de son degré. {cite:zij-sabi-nallino-byblion p.53}.
+## Pourquoi le parcours du diplôme lui-même
+Le texte explique pourquoi les étoiles sans étoiles se déplacent exactement comme le soleil, dans le même zodiaque, afin que le lever et le coucher du soleil ne diffèrent pas en degré. {cite:zij-sabi-nallino-byblion p.53}.

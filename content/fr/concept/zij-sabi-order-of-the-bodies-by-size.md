@@ -2,11 +2,11 @@
 id: concept/zij-sabi-order-of-the-bodies-by-size
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/zij-sabi-order-of-the-bodies-by-size.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/zij-sabi-order-of-the-bodies-by-size.md}
 ---
-## L'ordre de taille
-Le texte donne l'ordre des corps du monde par taille : d'abord le Soleil, puis les quinze étoiles nommées dans la première magnitude, puis Jupiter, puis Saturne, puis les autres étoiles fixes de deuxième magnitude, puis Mars, puis la Terre, puis la Lune, puis Vénus, et enfin Mercure, le plus petit des corps du monde. {cite:zij-sabi-nallino-byblion p.189}
+## Ordre des tailles
+Le texte donne l'ordre des objets dans le monde en fonction de la taille : le Soleil d'abord, puis quinze étoiles nommées d'après la première magnitude, puis Jupiter, puis Saturne, ensuite d'autres étoiles fixes de seconde magnitude, puis Mars, puis la Terre, ensuite la Lune, puis Vénus, et enfin Mercure, le plus petit objet du monde. {cite:zij-sabi-nallino-byblion p.189}
 
-## Les six magnitudes
-Le texte divise les étoiles fixes dans les figures en six magnitudes ; chaque classe située en dessous des quinze étoiles diminue de taille jusqu'à la sixième magnitude, où une étoile est seize fois plus grande que la Terre. {cite:zij-sabi-nallino-byblion pp.189-190}
+## Six degrés
+Le texte divise les étoiles fixes de l'image en six magnitudes ; chaque catégorie en dessous de quinze étoiles réduit en taille jusqu'aux six grands, où la taille de l'étoile est seize fois la taille de la Terre. {cite:zij-sabi-nallino-byblion pp.189-190}

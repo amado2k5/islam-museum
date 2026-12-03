@@ -2,27 +2,24 @@
 id: event/abyssinian-occupation-of-yemen
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-01
-  source: content/en/event/abyssinian-occupation-of-yemen.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/abyssinian-occupation-of-yemen.md}
 ---
+
 ## Résumé
-La seconde occupation abyssine du [[place/yemen|Yémen]] : soixante-dix mille soldats d’Abyssinie débarquèrent en 525 de l’ère commune sous le commandement d’[[person/aryat|Aryat]], avec une flotte préparée pour eux par les empereurs romains, indignés par les actes de Dhu Nuwas contre les chrétiens de Najran. Puis [[person/abraha|Abraha]] s’empara du pouvoir {cite:mubarakpuri-raheeq p.24} {cite:mubarakpuri-raheeq p.25} {cite:tafhim-al-quran 4/195-198}.
+Seconde occupation éthiopienne [[place/yemen|Yémen]]: Soixante-dix mille soldats d'Abyssinie sous commandement [[person/aryat|Ariat]] En 525 apr. J.-C., avec une flotte préparée par l'empereur romain comme punition pour ce que Dhu Nuwas avait fait aux chrétiens de Najran, une lutte d'auto-guerre n'était alors qu'une lutte d'auto-justice [[person/abraha|Abraha]] Verdict {cite:mubarakpuri-raheeq p.24} {cite:mubarakpuri-raheeq p.25} {cite:tafhim-al-quran 4/195-198}.
 
-## La cause
-Le [[event/massacre-of-najran|massacre de la fosse de Najran]] provoqua la colère d’un christianisme actif visant la conquête et l’expansion sous les empereurs romains sur les terres arabes. Ils incitèrent les Abyssins et préparèrent pour eux la flotte navale {cite:mubarakpuri-raheeq p.24} {cite:mubarakpuri-raheeq p.25}.
+## La raison
+C'est parce que [[event/massacre-of-najran|Ngarai Najran]] La haine des chrétiens, actifs dans la conquête et l'expansion sous la direction de l'empereur romain sur les terres arabes, provoqua les Abyssiniens et prépara une flotte navale pour eux {cite:mubarakpuri-raheeq p.24} {cite:mubarakpuri-raheeq p.25}.
 
-## L’occupation
-Soixante-dix mille soldats d’Abyssinie débarquèrent et occupèrent une seconde fois le Yémen, sous Aryat, en 525 de l’ère commune. Aryat resta gouverneur au nom du roi d’[[polity/aksumite-kingdom|Abyssinie]] jusqu’à son assassinat par Abraha, l’un de ses commandants, qui régna à sa place après avoir obtenu l’approbation du roi d’Abyssinie {cite:mubarakpuri-raheeq p.25}. C’est cet Abraha qui recruta des soldats pour démolir la Kaaba ; lui et ses soldats furent connus comme les Gens de l’Éléphant {cite:mubarakpuri-raheeq p.25}. Voir [[event/year-of-the-elephant-and-birth|l’Année de l’Éléphant]].
+## Occupation
+Soixante-dix mille soldats venus d'Abyssinie arrivèrent et réoccupèrent le Yémen sous la direction d'Ariat en 525 apr. J.-C., et Ariat resta souverain sous un roi [[polity/aksumite-kingdom|Abyssinie]] jusqu'à ce qu'Abraham, l'un de ses commandants d'armée, le tue et ordonne son remplacement après avoir apaisé le roi abyssin {cite:mubarakpuri-raheeq p.25}. Et c'est Abraha qui recruta des soldats pour détruire la Ka'bah, et lui et ses troupes étaient connus comme les propriétaires d'éléphants {cite:mubarakpuri-raheeq p.25}. voir [[event/year-of-the-elephant-and-birth|Année de l'éléphant]].
 
-## Le christianisme sous Abraha
-Une fois son pouvoir consolidé au Yémen, Abraha se mit à diffuser le christianisme avec la plus grande énergie. Il construisit au Yémen une église appelée la Kaaba yéménite ([[building/al-qullays|al-Qullays]]) ; il voulait y détourner le pèlerinage des Arabes et démolir la Maison de Dieu à La Mecque {cite:mubarakpuri-raheeq p.41}.
+## Le christianisme sous le règne d'Abraham
+Lorsque Abraha a réussi à prendre le contrôle du gouvernement yéménite, il a commencé à répandre le christianisme très activement, allant même jusqu'à construire une église au Yémen appelée la Ka'bah yéménite ([[building/al-qullays|Pasteur]]), et il voulait détourner le pèlerinage arabe là-bas et détruire la Maison d'Allah à La Mecque {cite:mubarakpuri-raheeq p.41}.
 
 ## La fin
-Après la bataille de l’Éléphant, les Yéménites firent appel aux Perses et résistèrent aux Abyssins jusqu’à les chasser du pays. Ils obtinrent leur indépendance en 575 de l’ère commune sous Ma'd Yakrib ibn Sayf Dhi Yazan {cite:mubarakpuri-raheeq p.25}. Voir [[event/persian-rule-of-yemen|la libération du Yémen et la domination perse]].
+Après la bataille de l'éléphant, les Yéménites cherchèrent de l'aide auprès de la Perse et combattirent l'Abyssinie jusqu'à ce qu'ils les expulsent du pays et obtiennent leur indépendance en 575 apr. J.-C. sous la direction de Ma'ad Yakarb ibn Saif Dhi Yazan {cite:mubarakpuri-raheeq p.25}. voir [[event/persian-rule-of-yemen|Libération du Yémen et des provinces perses]].
 
 ## Pour les jeunes visiteurs
-L’Abyssinie punit le roi du Yémen pour avoir brûlé des chrétiens et occupa le pays. Puis le commandant Abraha se retourna contre leur dirigeant et prit sa place.
+L'Abyssinie a puni le roi du Yémen pour avoir brûlé des chrétiens et occupé le pays, puis son chef Abraha a renversé son souverain et a régné à sa place.

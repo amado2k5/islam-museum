@@ -2,17 +2,20 @@
 id: concept/zina
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/zina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/zina.md}
 ---
 ## Résumé
-Zina — fornication — est, pour les juristes, un rapport sexuel hors propriété et sa ressemblance, sous la forme qui engendre le hadd une fois ses conditions remplies ; les écoles diffèrent quant à savoir si le terme couvre ce qui n'entraîne pas le hadd ou seulement ce qui engage le hadd. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9222}
+Dans le langage de l'infidélité, il s'agit de la dépravation, qui, en terminologie jurisprudentielle, désigne des relations sexuelles avec quelqu'un sans possession ni ressemblance d'une manière qui justifie le hadd une fois terminé ; les écoles de pensée diffèrent en la définissant entre des définitions plus larges qui ne contiennent pas de punitions prédéterminées et des définitions spécifiques limitées à ce qu'elles font. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9222}
 
-## Définitions à travers les écoles
-La définition plus large des hanafites : l'interaction d'un homme avec une femme à l'avant de la propriété extérieure et sa ressemblance ; la plus étroite n'étant que ce qui provoque le hadd. Pour les Malikis : l'échange d'un musulman responsable avec un organe humain sur lequel il n'a aucune propriété, sciemment et sans ressemblance. Pour les Shafi'is : insertion du gland ou de son équivalent dans un organe définitivement interdit, naturellement désirée, sans ressemblance. Pour les Hanbali : l'acte obscène devant ou derrière. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9222}
+## Définitions selon les écoles de pensée
+La définition la plus courante chez les hanafites : un homme ayant des relations sexuelles avec une femme sur le front en dehors de la possession et du doute, et la plus précise est ce qui nécessite une punition en raison de son état complet ; selon Maliki : relations avec la partie privée d'un musulman responsable, sans possession, sans possession, sans doute, sans doute, intentionnellement ; selon les Shafi'i : pénétrer la tête ou la taille dans la partie privée d'une personne interdite dont les yeux désirent naturellement sans doute ; et selon Hanbali : commettre une immoralité sur le front ou l'anus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9222}
 
-## Termes connexes
-Wat' et « jima » sont plus larges — ils peuvent constituer un mariage légal. Liwat est une insertion dans le dos d'un homme et prend la décision de zina pour la majorité. Sihaq — ce que les femmes font entre elles — n'implique aucune pénétration et est inférieur à la zina. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9222} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9223}
+## Mots apparentés
+Les relations sexuelles et les relations sexuelles sont plus larges que l'infidélité, puisqu'elles peuvent constituer un mariage légitime ; la sodomie est l'insertion de la tête dans l'anus, et la décision est la même que l'infidélité selon la majorité des experts juridiques ; le lesbianisme est l'acte où les femmes sont ensemble sans pénétration, ce qui relève de l'infidélité. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9222} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9223}
 
-## Sa domination et sa gravité
-La zina est interdite et l'un des péchés les plus graves après le shirk et le meurtre — « ceux qui n'invoquent pas un autre dieu auprès de Dieu, ni ne tuent l'âme que Dieu a interdite sauf par droit, ni ne commettent pas la zina », et « ne s'approchent pas de la zina ; c'est une obscénité et une voie maléfique ». Toutes les communautés religieuses s'accordèrent sur son interdiction — elle n'était licite en aucun cas — et son hadd est parmi les plus sévères, constituant une attaque contre l'honneur et la lignée au sein des cinq universels : religion, vie, raison, lignée et propriété. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9223} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9224}
+## La sagesse et sa position sont l'un des grands péchés
+La fornication est interdite et constitue l'un des plus grands péchés après le polythéisme et le meurtre, comme Dieu le dit : « Et ceux qui ne demandent rien d'autre que Dieu aux autres dieux et tuent l'âme que Dieu a interdite sauf par droit, et ne commettent pas d'adultère », et Ses paroles : « Et ne s'approchent pas de l'adultère ; en effet, c'est un acte immoral et maléfique. » Les sectaires s'accordent sur cette interdiction, et elle n'est jamais autorisée dans aucune religion. La punition est la plus sévère car elle constitue un crime contre l'honneur et la lignée, et fait partie des cinq principes généraux. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9223} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9224}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte de l'infidélité est considérée comme un péché grave, révélant une corruption religieuse et morale, et nous rappelant que le danger atteint la nation et la société par la faiblesse et la corruption. {cite:islamenc 114/22479}

@@ -2,12 +2,12 @@
 id: event/al-hadi-frees-the-prisoners-at-the-plea-of-two-men-of-his-circle-294
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/al-hadi-frees-the-prisoners-at-the-plea-of-two-men-of-his-circle-294.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/al-hadi-frees-the-prisoners-at-the-plea-of-two-men-of-his-circle-294.md}
 ---
 
 ## Vue d'ensemble
-Muhammad ibn al-Haytham et Ahmad ibn al-Arbad al-Masrabani, qui avaient fait preuve de loyauté envers al-Hadi, intercédèrent en faveur d’Abdallah ibn Musa al-Dahhaf al-Amri, de ses compagnons et des membres de la tribu des Jasiyin. Al-Hadi les libéra. Les éléments perturbateurs se rassemblèrent alors dans le Wadi Najran et leur ressentiment s’accentua.
+Muhammad ibn al-Haytham et Ahmad ibn al-Arbad al-Misriani, qui avaient montré leur loyauté à al-Hadi, firent appel à Abdullah ibn Musa al-Dahf al-Amiri, à ses compagnons et aux hommes de Jasin. al-Hadi les libéra. Puis les partisans troublés se rassemblèrent dans la vallée de Najran et devinrent de plus en plus rancuniers.
 
-## Détail
-Le récit indique que Muhammad ibn al-Haytham et Ahmad ibn al-Arbad al-Masrabani, qui avaient témoigné de bonnes intentions et prodigué de sincères conseils à al-Hadi, plaidèrent en faveur d’Abdallah ibn Musa al-Dahhaf al-Amri, de ses compagnons et des membres de la tribu des Jasiyin. Al-Hadi accéda à leur requête et les libéra. Le narrateur note que ces éléments perturbateurs ne firent preuve d’aucune gratitude envers le souverain pour cet acte de faveur ; ils se rassemblèrent tous dans le Wadi Najran, et leur ressentiment envers le souverain s’accentua.
+## Détails
+Le livre indique que Muhammad ibn al-Haytham et Ahmad ibn al-Arbad al-Misriani, qui ont fait preuve de bonnes intentions et de conseils sincères, ont parlé au nom d'Abdullah ibn Musa al-Duhf al-Amiri, de ses compagnons et du peuple de Jasi. Al-Hadi a accepté leur demande et les a libérés. Le narrateur note que les gens troublés ne remercièrent pas le souverain pour cette bénédiction ; ils se rassemblèrent tous dans la vallée de Najran, et leur mécontentement envers le souverain grandit.

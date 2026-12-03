@@ -2,26 +2,22 @@
 id: event/abu-khaythama-joins-the-army
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-01
-  source: content/en/event/abu-khaythama-joins-the-army.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/abu-khaythama-joins-the-army.md}
 ---
 ## Résumé
-Quelques jours après le départ du Prophète, Abu Khaythama revint auprès des siens par une journée chaude et trouva ses deux épouses dans deux tonnelles qu’elles lui avaient préparées dans son jardin, avec de l’eau fraîche et de la nourriture. Il refusa d’entrer, disant qu’il ne resterait pas à l’ombre fraîche tandis que le Prophète était dehors, dans le vent et la chaleur de midi ; il prit ses provisions et son chameau et partit à sa suite jusqu’à le rejoindre à Tabuk. {cite:ibn-hisham-saqqa 4/163-164}
+Après plusieurs jours de voyage, le Prophète revint auprès de sa famille un jour chaud, où il trouva deux de ses femmes dans deux tentes qui avaient préparé de l'eau froide et de la nourriture. Il refusa d'entrer dans la tente, disant qu'il n'accepterait pas d'être sous l'ombre froide alors que le Prophète serait dans la chaleur, le vent et la chaleur. Il prit des provisions, les nettoya, puis alla chercher le Prophète jusqu'à ce qu'il le rencontre à Tabuk. {cite:ibn-hisham-saqqa 4/163-164}
 
-## Le récit
-Quelques jours après le départ du Prophète, Abu Khaythama revint auprès des siens par une journée chaude et trouva ses deux épouses dans deux tonnelles de son jardin : chacune avait arrosé sa tonnelle, y avait rafraîchi de l’eau pour lui et lui avait préparé à manger. {cite:ibn-hisham-saqqa 4/163}
+## Le roman
+Abu Khaythama revint après que le Prophète eut voyagé plusieurs jours chez sa famille par une journée chaude, et trouva deux de ses femmes dans deux tentes accrochées à son mur, chacune étendant sa propre tente, refroidissant l'eau pour lui et préparant de la nourriture pour lui. {cite:ibn-hisham-saqqa 4/163}
 
-En entrant, il s’arrêta à la porte de la tonnelle, regarda ses épouses et leurs préparatifs et dit, en substance : le Prophète est au soleil de midi, dans le vent et la chaleur, tandis qu’Abu Khaythama est à l’ombre fraîche avec un repas préparé et une belle épouse ; ce n’est pas un partage équitable. {cite:ibn-hisham-saqqa 4/163}
+Lorsqu'il entra, il se tenait à la porte d'Al-Arish et regarda ses deux épouses et ce qu'elles avaient fait pour lui. Il dit : « Qu'est-ce que cela signifie ? Le Prophète était en chaleur, vent et chaleur, tandis qu'Abou Khaythama était sous l'ombre froide, avec la nourriture prête, et une belle femme. Qu'est-ce que c'est d'être divisé en deux ? » {cite:ibn-hisham-saqqa 4/163}
 
-Il jura de n’entrer dans la tonnelle d’aucune des deux avant d’avoir rejoint le Prophète. Elles lui préparèrent donc des provisions ; il fit avancer son chameau, le monta et partit à la suite du Prophète jusqu’à le rejoindre lors de sa halte à Tabuk. {cite:ibn-hisham-saqqa 4/163-164}
+Il jura de ne pas entrer dans aucun d'eux avant d'avoir rejoint le Prophète, alors ils lui préparèrent des provisions. Il amena rapidement son compagnon, voyagea pour lui et partit à la recherche du Prophète jusqu'à ce qu'il parvienne à le rattraper à son arrivée à Tabuk. {cite:ibn-hisham-saqqa 4/163-164}
 
-Sur la route, Umayr ibn Wahb al-Jumahi, qui cherchait lui aussi le Prophète, l’avait rejoint et ils avaient voyagé ensemble. En approchant de Tabuk, Abu Khaythama dit à Umayr : j’ai un péché à mon compte ; voudrais-tu rester en arrière pour que j’arrive le premier auprès du Prophète ? Il le fit. {cite:ibn-hisham-saqqa 4/164}
+En chemin, Umair ibn Wahb al-Jumahi le rencontra également, cherchant le Prophète, et ils s'unirent. Lorsqu'ils s'approchèrent de Tabuk, Abu Khaythama dit à Umair : J'ai péché, donc tu ne dois pas rester jusqu'à ce que j'atteigne le Prophète ; il le fit ainsi. {cite:ibn-hisham-saqqa 4/164}
 
-Lorsque les gens virent un cavalier approcher, le Prophète dit : que ce soit Abu Khaythama ; c’était bien lui. Lorsqu’il le salua, le Prophète lui dit « tu as choisi le meilleur parti, Abu Khaythama » ; il lui raconta ensuite son histoire et le Prophète parla de lui en bien et pria pour lui. {cite:ibn-hisham-saqqa 4/164}
+Quand il vit les gens approcher, le Prophète dit : Sois Abu Khaythamah ; c'est ainsi qu'il est. Lorsqu'il le salua, le Prophète lui dit : « Plus approprié pour toi, Abu Khaythamah. » Puis il l'informa de la nouvelle, et le Prophète parla avec bienveillance et pria pour lui. {cite:ibn-hisham-saqqa 4/164}
 
-## Marques de faiblesse et de doute
-- Ibn Hisham dit qu’Abu Khaythama s’appelait Malik ibn Qays et qu’il composa des vers à ce sujet (p. 164).
+## Marqueurs de faiblesse et de doute
+- Ibn Hisham a dit que le nom d'Abu Khaythama était Malik ibn Qays, et il a écrit un poème à ce sujet (p. 164).

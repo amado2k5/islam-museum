@@ -2,11 +2,11 @@
 id: concept/zij-sabi-the-suns-apparent-diameter-varies-with-distance
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/zij-sabi-the-suns-apparent-diameter-varies-with-distance.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/zij-sabi-the-suns-apparent-diameter-varies-with-distance.md}
 ---
 ## Résumé
-Al-Battani reproche à Ptolémée d'avoir traité le diamètre du Soleil comme fixe lors des deux éclipses qu'il a utilisées, et soutient que ses propres observations ont montré une variation nette du diamètre du Soleil entre ses distances les plus éloignées et les plus proches, bien que faible en soi. {cite:zij-sabi-nallino-byblion p.84}.
+Al-Battani a blâmé Ptolémée d'avoir considéré le diamètre du soleil comme constant lors des deux éclipses qu'il a utilisées, arguant que ses propres observations montraient des variations nettes du diamètre du soleil entre les plus éloignées et les plus proches, même si leur taille était petite. {cite:zij-sabi-nallino-byblion p.84}.
 
-## Le montant du changement
-Il dit que le diamètre du Soleil varie entre ses deux distances d'environ deux minutes et un tiers, et qu'avec cela, les mesures de l'éclipse apparaissent parfaitement à son champ de vision ; sans cela, dit-il, le résultat serait bien trop grand. {cite:zij-sabi-nallino-byblion p.88}.
+## Nombre de changements
+Il a dit que le diamètre du soleil varie d'environ deux à un tiers de minute entre deux distances, et que ces mesures semblent précises dans son champ de vision ; sans cela, a-t-il dit, les résultats seraient très importants. {cite:zij-sabi-nallino-byblion p.88}.

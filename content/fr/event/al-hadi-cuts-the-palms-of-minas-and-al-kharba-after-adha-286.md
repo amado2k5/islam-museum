@@ -2,11 +2,11 @@
 id: event/al-hadi-cuts-the-palms-of-minas-and-al-kharba-after-adha-286
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/al-hadi-cuts-the-palms-of-minas-and-al-kharba-after-adha-286.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/al-hadi-cuts-the-palms-of-minas-and-al-kharba-after-adha-286.md}
 ---
 ## Vue d'ensemble
-Quelques jours après la fête, [[person/al-hadi-yahya-al-rassi|al-Hadi]] se rendit à [[place/minas-najran|Minas]] pour la détruire, mais aucun habitant ne vint à sa rencontre. {cite:sira-hadi-ila-al-haqq p.177} Lorsque la nouvelle d'al-Hadi parvint aux [[group/banu-al-harith-ibn-kab|Banu al-Harith]], ses menaces proférées en vers et ce qui s'était passé à Minas lorsqu'il était tombé de cheval, ils furent profondément affligés, leurs cœurs emplis de peur, et ils se retranchèrent dans leurs forteresses. {cite:sira-hadi-ila-al-haqq p.177} Il continua d'aller à leurs mains et de les frapper, mais aucun d'eux ne vint à sa rencontre. {cite:sira-hadi-ila-al-haqq p.177} {cite:sira-hadi-ila-al-haqq p.178}
+Quelques jours après la fête [[person/al-hadi-yahya-al-rassi|Al-Hadi]] Il est allé à [[place/minas-najran|Mines]] pour battre en retraite, et aucun de ses hommes ne lui est venu parler. {cite:sira-hadi-ila-al-haqq p.177} Quand la nouvelle d'Al-Hadi est arrivée [[group/banu-al-harith-ibn-kab|Bani Al-Harith]], ses menaces à leur adresser dans la poésie et ce qui s'est passé à Minas lorsqu'il est tombé de son cheval les ont profondément troublé, rempli leur cœur de peur, et ils se sont enfermés dans leur forteresse. {cite:sira-hadi-ila-al-haqq p.177} Il n'arrêtait pas de se mettre dans leur zone de confort et de les couper de la route, mais rien ne sortait pour lui. {cite:sira-hadi-ila-al-haqq p.177} {cite:sira-hadi-ila-al-haqq p.178}
 
-## Al-Kharba
-Un jour, il se rendit à un endroit appelé [[place/al-kharba-najran|al-Kharba]] et ordonna qu'on y coupe les palmiers, puis retourna à son camp. {cite:sira-hadi-ila-al-haqq p.178} Le livre ne situe pas al-Kharba et l'éditeur n'en fait aucune mention ; ses coordonnées sont donc absentes.
+## Al-Kharabaa
+Un jour, il est allé dans un endroit appelé [[place/al-kharba-najran|Al-Kharabaa]] Il ordonna que les palmiers soient abattus là-bas, puis retourna à son camp. {cite:sira-hadi-ila-al-haqq p.178} Ce livre ne mentionne pas l'emplacement des ruines, ni l'éditeur ne mentionne aucune note à leur sujet, donc il n'y a pas de coordonnées ici.

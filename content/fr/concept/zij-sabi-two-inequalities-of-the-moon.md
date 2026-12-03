@@ -2,11 +2,11 @@
 id: concept/zij-sabi-two-inequalities-of-the-moon
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/zij-sabi-two-inequalities-of-the-moon.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/zij-sabi-two-inequalities-of-the-moon.md}
 ---
 ## Résumé
-Al-Battani soutient que le mouvement de la Lune comporte deux inégalités. La première n'apparaît qu'à la conjonction et à l'opposition avec le Soleil ; la seconde provient de la distance de la Lune par rapport au Soleil. Les deux se combinent en un seul effet dans le calcul. {cite:zij-sabi-nallino-byblion p.76}.
+Al-Battani a soutenu que le mouvement de la lune implique deux invariants. Le premier n'apparaît qu'en appariant et opposé au soleil ; le second provient de la distance de la lune par rapport au soleil. Les deux coïncident dans un seul effet de calcul. {cite:zij-sabi-nallino-byblion p.76}.
 
-## Séparer les deux
-Il sépare l'unique inégalité, visible uniquement aux conjonctions et oppositions et liée à la place de la Lune sur son épicycle, de la seconde inégalité, qui suit la distance de la Lune par rapport au Soleil et provient de la sphère excentrique. {cite:zij-sabi-nallino-byblion p.76}.
+## Chapitre lundi
+Il a séparé les inégalités uniques, qui n'apparaissent que par convergence et contraste et qui concernent la position de la lune dans son cycle d'épiscride, des secondes inégalités, qui retracent la distance de la lune au soleil et proviennent de la sphère excentrique. {cite:zij-sabi-nallino-byblion p.76}.
