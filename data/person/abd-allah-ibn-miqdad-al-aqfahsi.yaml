@@ -6,10 +6,10 @@ names:
   - { kind: laqab, lang: ar, value: "جمال الدين" }
   - { kind: nisba, lang: ar, value: "الأقفهسي القاهري المالكي" }
 gender: male
-roles: [jurist, scholar]
+roles: [jurist, scholar, qadi]
 traditions: [sunni]
 born: { edtf: "1344", hijri: "0745", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1420", hijri: "0823", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1420-05-27~", hijri: "0823-05-14", calendar: julian, precision: day, status: tradition, derived: true, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 9 p. 234: died in office on the fourteenth of Jumada al-Ula, in the entries for 823 AH; the Julian date is a tabular conversion and approximate.", sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab] }
 summary:
   ar: "الفقيه المالكي جمال الدين عبد الله بن مقداد الأقفهسي القاهري، انتهت إليه رئاسة المذهب المالكي والفتوى بمصر في عصره، وولي القضاء."
   en: "The Maliki jurist Jamal al-Din Abd Allah ibn Miqdad al-Aqfahsi of Cairo, to whom the leadership of the Maliki school and fatwa in Egypt passed in his time; he also held the judgeship."
@@ -24,7 +24,7 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3

@@ -11,10 +11,10 @@ summary:
   tr: "Abdullah bin Amer Al-Yahsubi, Ebu İmran olarak da bilinir, yedi kişiden biriydi. Rivayetlere göre Kur'an'ı Osman bin Affan'dan öğrenmiş ve ona okumuştur. Şam halkının ilk sınıfından olup, 118 yılında orada vefat etmiştir. Aralarında Vatila bin Al-Asqa', Fadala bin Ubaid ve Muaviye bin Ebu Sufyan'ın da bulunduğu bir grup Sahabeden rivayet etmiştir. Yahya bin Al-Harith Al-Dhamari, İsmail bin Abdullah bin Ebu Al-Muhacir, Hişam bin Al-Gaz ve Sevr bin Yazid de ondan rivayet etmişlerdir. {cite:fihrist-ibn-al-nadim s. 75}"
   id: "Abdullah bin Amer Al-Yahsubi, yang dikenal sebagai Abu Imran, adalah salah satu dari tujuh orang tersebut. Dikatakan bahwa ia belajar Al-Qur'an dari Uthman bin Affan dan membacakannya kepadanya. Ia termasuk dalam golongan pertama pengikut dari penduduk Damaskus dan meninggal di sana pada tahun 118. Ia meriwayatkan dari sekelompok Sahabat, termasuk Wathila bin Al-Asqa', Fadala bin Ubaid, dan Muawiya bin Abi Sufyan. Yahya bin Al-Harith Al-Dhamari, Ismail bin Abdullah bin Abi Al-Muhajir, Hisham bin Al-Ghaz, dan Thawr bin Yazid juga meriwayatkan darinya. {cite:fihrist-ibn-al-nadim p. 75}."
 wings: [people]
-sources: [source/fihrist-ibn-al-nadim, source/nashr-dahman-damascus-1345-v1]
+sources: [source/fihrist-ibn-al-nadim, source/nashr-dahman-damascus-1345-v1, source/shadharat-dhahab]
 status: { review: published, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "629", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn al-Jazari (Ghayat al-Nihaya)" }
-died: { edtf: "736", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn al-Jazari (Ghayat al-Nihaya)" }
+died: { edtf: "736", hijri: "0118", calendar: gregorian, precision: year, status: tradition, derived: true, note: "Ibn al-Jazari (al-Nashr, vol. 1 p. 154): died at Damascus on Ashura 118 AH; Ibn al-Imad lists the death in Muharram 118 AH, at ninety-seven. {cite:shadharat-dhahab vol. 2 p. 85}", sources: [source/nashr-dahman-damascus-1345-v1, source/shadharat-dhahab] }
 relations:
   - { type: student_of, target: person/abu-al-darda, confidence: medium, note: "Ibn al-Jazari, al-Nashr, p. 154: he read on Abu al-Darda, as al-Dani asserted and Ibn al-Jazari finds sound.", sources: [source/nashr-dahman-damascus-1345-v1] }
   - { type: lived_in, target: place/damascus, note: "Place association from the person's nisba/name (dimashqi); denotes association, not proven residence.", sources: [source/fihrist-ibn-al-nadim], confidence: low }

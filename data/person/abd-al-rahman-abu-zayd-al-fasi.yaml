@@ -22,9 +22,9 @@ roles:
 wings:
 - people
 periods:
-- period/abbasid-early
+- period/gunpowder-empires
 regions:
-- global
+- maghreb
 provenance:
   layer: own-research
   source: الموسوعة الفقهية الكويتية، نسخة نور بوك، ملحق تراجم الفقهاء، ص 7834 من المسح
@@ -33,6 +33,7 @@ provenance:
   run: mawsua-w04-batch101
 sources:
 - source/fiqh-mawsua-kuwaitiyya-noor-v3
+- source/al-aalam
 status:
   review: draft
   completeness: 1
@@ -53,7 +54,7 @@ occupations:
     status: historical
     note: "merge-map link from role 'man of letters', Job Browser linking wave"
     sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
-born: { edtf: "1631", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Nashr al-Mathani (al-Qadiri: 1040–1096 AH)" }
-died: { edtf: "1685", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Nashr al-Mathani (al-Qadiri: 1040–1096 AH)" }
+born: { edtf: "1631", hijri: "1040", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Nashr al-Mathani (al-Qadiri: 1040–1096 AH); al-Zirikli, al-A'lam, vol. 3 p. 310, prints 1040 AH = 1631 CE.", sources: [source/al-aalam] }
+died: { edtf: "1685", hijri: "1096", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Nashr al-Mathani (al-Qadiri: 1040–1096 AH); al-Zirikli, al-A'lam, vol. 3 p. 310, prints 1096 AH = 1685 CE.", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/fez, note: "Place association from the person's nisba/name ⁦(الفاسي)⁩; denotes association, not proven residence.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: low }

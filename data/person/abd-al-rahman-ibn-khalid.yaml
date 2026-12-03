@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/umayyad]
-sources: [source/al-aalam, source/alam-zirikli-1927-v2]
+sources: [source/al-aalam, source/alam-zirikli-1927-v2, source/shadharat-dhahab]
 external_ids:
   wikidata: Q3399546
 provenance:
@@ -35,3 +35,5 @@ born: { edtf: "616", calendar: gregorian, precision: year, derived: true, note: 
 died: { edtf: "666", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal (al-Mizzi: d. 46 AH in Hims) Agrees with Wikidata Q3399546 (P570, a statement without a reference), item revision 2524140860, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
   - { type: ruler_of, target: place/homs, note: "From text: amir of Homs", sources: [source/al-aalam] }
+  - { type: child_of, target: person/khalid-ibn-al-walid, confidence: high, note: "Named as the son of Khalid ibn al-Walid in Ibn al-Imad, Shadharat al-Dhahab vol. 1 p. 239.", sources: [source/shadharat-dhahab] }
+  - { type: died_in, target: place/homs, confidence: medium, note: "Died at Homs, poisoned according to al-Zirikli, al-A'lam (1927 ed., pdf p. 93); Ibn al-Imad records the death under 46 AH and adds 'as it is said'.", sources: [source/alam-zirikli-1927-v2, source/shadharat-dhahab] }
