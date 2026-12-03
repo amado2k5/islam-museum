@@ -2,14 +2,24 @@
 id: person/al-babbagha
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-babbagha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-babbagha.md}
 ---
 ## Ringkasan
-Abd al-Wahid ibn Nasr ibn Ali Abu al-Faraj al-Makhzumi, penyair yang dijuluki 'Burung Beo,' adalah seorang penulis yang berbudi luhur dan penulis produktif. Ia meninggal di Sha'ban pada tahun 398 H. {cite:muntazam-ibn-al-jawzi j.7 p.241-243}
+عبد الواحد بن نصر بن محمد أبو الفرج المخزومي الشاعر الملقب بالببغاء، كان أديباً فاضلاً وكاتباً مترسلاً، توفي في شعبان سنة ثمان وتسعين وثلثمائة. {cite:muntazam-ibn-al-jawzi j.7 p.241-243}
 
-## Meminta tekanan dari katup
-Di antara puisinya yang terkenal adalah kata-katanya kepada komandan pasukan saat ia dipenjara: "Saya meminta waktu saya untuk bantuan dari komandan pasukan," dan ia berkata, "Saya mencari bantuan dari komandan pasukan," di mana ia berkata, "Rumah saya sudah mapan dan para budak melarikan diri, pakaian saya dijual dan barang-barang saya dijual. Saya dijuluki burung kakak tua di masa lalu, karena waktu telah merobek nadiku, dan makanan saya hanyalah nasi murni. Di sini saya, puas dengan air shish." {cite:muntazam-ibn-al-jawzi j.7 p.242}
+## الاستغاثة من المحبس
+من مشهور شعره قوله إلى عميد الجيوش لما حبس: «سألت زماني بمن أستغيث فقال استغث بعميد الجيوش»، وفيها «ثبت بي داري وفر العبيد، وأودت ثيابي وبعت فروشي، وكنت ألقب بالببغاء قديماً، فقد مزق الدهر وشيّي، وكان غذائي نقي الأرز، فها أنا مقتفع بسال الشيش». {cite:muntazam-ibn-al-jawzi j.7 p.242}
 
-## Surat Ibn Hilal al-Sabi
-Abu Ishaq [[person/ibrahim-ibn-hilal-al-sabi|Ibrahim ibn Hilal al-Sabi menulis]] kepadanya dari penjara dan mengunjunginya di penjara, mengeluh tentang kandangnya. Burung beo itu menjawab dengan ayat: "Jika kamu burung beo dengan julukan, berapa kali kamu disebut tidak adil, bukan keadilan?" {cite:muntazam-ibn-al-jawzi j.7 p.242-243}
+## رسالة ابن هلال الصابي
+كتب إليه أبو إسحاق [[person/ibrahim-ibn-hilal-al-sabi|إبراهيم بن هلال الصابي]] من السجن وقد زاره في محبسه يشكو له قفصه، فأجابه الببغاء بأبيات فيها «وإن كنت بالببغاء قدماً ملقباً، فكم لُقِّب بالجور لا العدل مُلقَّب». {cite:muntazam-ibn-al-jawzi j.7 p.242-243}
+
+## عند ابن خلكان والزركلي وابن العماد
+يترجم ابن خلكان له باسم أبي الفرج عبد الواحد بن نصر بن محمد المخزومي الشاعر المعروف بالببغاء، وينقل عن الثعالبي في «يتيمة الدهر» أنه من أهل نصيبين. {cite:wafayat-ayan vol. 3 p. 199} ويقول الزركلي، وهو يجعل وفاته سنة 398هـ ⁦(1008م)⁩ دون مولد، إنه شاعر مشهور وكاتب مترسل من أهل نصيبين، اتصل بسيف الدولة ودخل الموصل وبغداد، ونادم الملوك والرؤساء، وترك ديوان شعر. {cite:al-aalam vol. 4 p. 177} ويضيف ابن العماد أنه خدم سيف الدولة بن حمدان مدة، وتنقل في البلاد بعد وفاته. {cite:shadharat-dhahab vol. 4 p. 516}
+
+أما لقبه فيقول ابن العماد إنهم لقبوه بالببغاء لفصاحته، وقيل: للثغة في لسانه. {cite:shadharat-dhahab vol. 4 p. 515} ويورد ابن خلكان القولين، ويضيف أنه وجد بخط أبي الفتح ابن جني النحوي الففغاء بفاءين، ويترك الصواب إلى الله. {cite:wafayat-ayan vol. 3 p. 202}
+
+وفي خبره مع أبي إسحاق الصابي أن الببغاء قدم مرة بغداد وأبو إسحاق معتقل مدة طويلة، فزاره في مجلسه ثم انصرف ولم يعاوده، فكتب إليه أبو إسحاق أبياتاً، فأجابه الببغاء في الحال بأبيات، وانتهى الابتداء والجواب إلى عضد الدولة فأعجب بهما واستظرفهما، وكان ذلك أحد أسباب إطلاق أبي إسحاق من اعتقاله، ثم اتصلت بينهما المودة والكتابة. {cite:wafayat-ayan vol. 3 p. 200} {cite:wafayat-ayan vol. 3 p. 201}
+
+## وفاته
+يقول ابن خلكان إنه توفي يوم السبت سلخ شعبان سنة 398هـ، وينقل عن الخطيب في تاريخه أنه توفي ليلة السبت لثلاث بقين من شعبان. {cite:wafayat-ayan vol. 3 p. 202} وينقل ابن العماد عن الخطيب أنه ليلة السبت سابع عشري شعبان. {cite:shadharat-dhahab vol. 4 p. 516} ويروي الثعالبي عن الأمير أبي الفضل الميكالي أنه رأى الببغاء ببغداد سنة 390هـ شيخاً عالي السن، قد أخذت الأيام من جسمه وقوته ولم تأخذ من ظرفه وأدبه. {cite:wafayat-ayan vol. 3 p. 202}

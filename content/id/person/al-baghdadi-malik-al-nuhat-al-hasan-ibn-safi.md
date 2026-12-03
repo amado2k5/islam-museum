@@ -2,8 +2,16 @@
 id: person/al-baghdadi-malik-al-nuhat-al-hasan-ibn-safi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-baghdadi-malik-al-nuhat-al-hasan-ibn-safi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-baghdadi-malik-al-nuhat-al-hasan-ibn-safi.md}
 ---
 ## Ringkasan
-Abu Nizar al-Hasan ibn Safi ibn Abdullah al-Baghdadi adalah seorang ahli tata bahasa, ahli hukum, dan tokoh sastra dari Baghdad, yang dijuluki Raja Para Ahli Tata Bahasa. Ia lahir dari seorang ayah yang merupakan mantan pedagang. Ensiklopedia menyebutkan bahwa ia hidup antara tahun 489 H dan 568 H (1096-1173 M). {cite:mawsuat-a3lam-ulama-adaba p.632-633}
+أبو نزار الحسن بن صافي بن عبد الله البغدادي نحوي وفقيه وأديب من أهل بغداد، لقب بملك النحاة. ولد لأب كان مولى تاجر. تذكر الموسوعة أنه عاش بين سنتي 489هـ و568هـ ⁦(1096-1173م)⁩. {cite:mawsuat-a3lam-ulama-adaba p.632-633}
+
+## عند ابن خلكان: «وفيات الأعيان»
+
+يسميه ابن خلكان أبا نزار الحسن بن أبي الحسن صافي بن عبد الله بن نزار بن أبي الحسن النحوي، المعروف بملك النحاة. {cite:wafayat-ayan vol. 2 p. 92} ويذكر أن العماد الكاتب ذكره في «الخريدة» فقال إنه كان من الفضلاء المبرزين، وحكى ما جرى بينهما من المكاتبات بدمشق. {cite:wafayat-ayan vol. 2 p. 92} ويقول العماد إنه برع في النحو حتى صار أنحى أهل طبقته، وكان فهماً فصيحاً ذكياً إلا أنه كان عنده عجب بنفسه وتيه، وقد لقّب نفسه ملك النحاة وكان يسخط على من يخاطبه بغير ذلك. {cite:wafayat-ayan vol. 2 p. 93}
+
+وخرج عن بغداد بعد العشرين وخمسمائة وسكن واسط مدة، وأخذ عنه جماعة من أهلها أدباً كثيراً واتفقوا على فضله ومعرفته. {cite:wafayat-ayan vol. 2 p. 93} وينقل ابن خلكان عن ابن المستوفي في «تاريخ إربل» أنه قرأ مذهب الشافعي وأصول الدين على أبي عبد الله القيرواني، والخلاف على أسعد الميهني، وأصول الفقه على أبي الفتح ابن برهان صاحب «الوجيز» و«الوسيط» في أصول الفقه، وقرأ النحو على الفصيحي، وكان الفصيحي قد قرأ على عبد القاهر الجرجاني صاحب «الجمل الصغرى»؛ ثم سافر إلى خراسان وكرمان وغزنة، ثم رحل إلى الشام واستوطن دمشق. {cite:wafayat-ayan vol. 2 p. 93}
+
+وتوفي بدمشق يوم الثلاثاء ثامن شوال، ودفن يوم الأربعاء تاسعه، سنة ثمان وستين وخمسمائة، وقد ناهز الثمانين، ودفن بمقبرة باب الصغير. {cite:wafayat-ayan vol. 2 p. 93} ويقول ابن خلكان إنه ظفر بعد ذلك بمولده في سنة تسع وثمانين وأربعمائة بالجانب الغربي من بغداد. {cite:wafayat-ayan vol. 2 p. 93} وله مصنفات كثيرة في الفقه والأصلين والنحو، وله ديوان شعر، ومدح النبي بقصيدة، ومن شعره أبيات يقول فيها إنه سلا عن محبوبته، وإنه لا يشمت إن أصابها بلاء ولا يرضى بواشٍ يعيبها. {cite:wafayat-ayan vol. 2 p. 93} ويختم بقوله إنه كان مجموع فضائل. {cite:wafayat-ayan vol. 2 p. 93}
