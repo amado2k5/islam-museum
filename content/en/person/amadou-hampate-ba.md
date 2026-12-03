@@ -2,65 +2,66 @@
 id: person/amadou-hampate-ba
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amadou-hampate-ba.md}
 ---
 ## Summary
-Amadou Hampâté Bâ (1901 – 15 May 1991) was a Malian writer, historian and ethnographer of the Fula people, born at Bandiagara in what was then French Sudan. {cite:wikipedia-amadou-hampate-ba-en} {cite:wikidata-amadou-hampate-ba}
+Amadou Hambati Ba (1901 – May 15, 1991) was a Malian writer, historian, and ethnographer from the Fulani people, born in Bandiagara in what was then known as French Sudan. {cite:wikipedia-amadou-hampate-ba-en} {cite:wikidata-amadou-hampate-ba}
 
-As a boy he was formed by two schools at once: the Qur'anic school of Tierno Bokar, a dignitary of the Tijaniyyah Sufi brotherhood whose disciple he remained for life, and the French colonial classroom. {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
+His awareness was shaped in his youth between two schools: the Quranic school, managed by Tierno Pocar, one of the prominent figures of the Tijaniyya Sufi order who remained his disciple throughout his life, and the French colonial school. {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
 
-He devoted his career to collecting, transcribing and defending the oral traditions of West Africa, first at the French Institute of Black Africa in Dakar and then in independent Mali, and he carried that cause into UNESCO, where his saying that the death of an old man is the burning of a library became famous around the world. {cite:wikipedia-amadou-hampate-ba-en}
+He spent his life collecting, recording, and defending the oral heritage of West Africa, first at the French Institute for Black Africa in Dakar, then in independent Mali, and he took his case to UNESCO, where his saying became famous that the death of a sheikh in Africa is like a library burning. {cite:wikipedia-amadou-hampate-ba-en}
 
-## Early life and education
-Bâ was born into an aristocratic Fula family at Bandiagara, the largest town of the Dogon country and the former capital of the precolonial Masina Empire, at a time when the area formed part of French Sudan within French West Africa. {cite:wikipedia-amadou-hampate-ba-en}
+## Early Life and Education
+Ba was born into a Fulani aristocratic family in Bandiagara, the largest city of the Dogon country and the capital of the Masina Empire before colonization, when the region was part of French Sudan within French West Africa. {cite:wikipedia-amadou-hampate-ba-en}
 
-After his father's death he was adopted by his mother's second husband, Tidjani Amadou Ali Thiam, of the Toucouleur people. {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
+After his father's death, he was adopted by his second stepfather, Tijani Amadou Ali Tiam, who was from the Tokolor people. {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
 
-He first attended the Qur'anic school run by Tierno Bokar, a dignitary of the Tijaniyyah brotherhood, then transferred to a French school at Bandiagara and then to one at Djenné. {cite:wikipedia-amadou-hampate-ba-en}
+He first joined the Quranic school managed by Tyrno Pocar, one of the prominent figures of the Tijaniyya order, then moved to a French school in Pandiagara and then another in Genet. {cite:wikipedia-amadou-hampate-ba-en}
 
-In 1915 he ran away from school and rejoined his mother at Kati, where he resumed his studies. {cite:wikipedia-amadou-hampate-ba-en}
+In 1915, he ran away from school and joined his mother in Katy, where he resumed his studies. {cite:wikipedia-amadou-hampate-ba-en}
 
-In 1921 he refused entry to the école normale at Gorée, and as a punishment the colonial governor posted him to Ouagadougou in a clerk's role he later described as that of an "essentially precarious and revocable temporary writer". {cite:wikipedia-amadou-hampate-ba-en}
+In 1921, he refused to enroll in the Higher School of Teachers in Gore, so the colonial ruler punished him by transferring him to Ouagadougou in a clerical position that he later described as a "temporary and essentially revocable" position. {cite:wikipedia-amadou-hampate-ba-en}
 
-## Colonial service and the call of research
-From 1922 to 1932 Bâ held a series of posts in the colonial administration in Upper Volta, and from 1932 to 1942 he served in Bamako. {cite:wikipedia-amadou-hampate-ba-en}
+## In colonial administration and then research
+Between 1922 and 1932, Ba held successive positions in the colonial administration of the Upper Volta, then served in Bamako from 1932 to 1942. {cite:wikipedia-amadou-hampate-ba-en}
 
-In 1933 he took six months' leave to visit Tierno Bokar, his spiritual leader — the teacher of his childhood, to whom he returned across his life. {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
+In 1933, he took a six-month leave to visit Tyrnu Pocar, his 'spiritual guide' and childhood mentor, to whom he returned throughout his life. {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
 
-In 1942, thanks to the director Théodore Monod, he was appointed to the Institut Français d'Afrique Noire (IFAN) in Dakar, where for fifteen years he made ethnological surveys and collected the traditions of the region; that research later produced his historical study L'Empire peul du Macina (1955). {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
+In 1942, thanks to the institute's director, Theodore Mono, he was appointed to the French Institute for Black Africa in Dakar, where he conducted ethnological surveys over fifteen years and collected the region's traditions, resulting in his historical study "The Fulani Empire in Masina" (1955). {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
 
-In 1951 a UNESCO grant took him to Paris, where he moved in the Africanist circles around Marcel Griaule. {cite:wikipedia-amadou-hampate-ba-en}
+In 1951, a UNESCO grant allowed him to travel to Paris, where he mingled with circles of African affairs researchers around Marcel Greol. {cite:wikipedia-amadou-hampate-ba-en}
 
-## Mali, UNESCO and the defence of oral tradition
-When Mali became independent in 1960, Bâ founded the Institute of Human Sciences in Bamako and represented his country at UNESCO's general conferences. {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
+## Mali, UNESCO, and the Defense of Oral Heritage
+Upon Mali's independence in 1960, he founded the Institute of Humanities in Bamako and represented his country at UNESCO general conferences. {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
 
-In 1962 he was elected to UNESCO's Executive Board, on which he served until 1970, and in 1966 he helped establish a unified system for the transcription of African languages. {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
+In 1962, he was elected as a member of the UNESCO Executive Board and remained there until 1970, and in 1966 he participated in establishing a unified system for writing African languages. {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
 
-His most famous words belong to this campaign: in his 1960 address to the UNESCO General Conference he declared that he considered the death of each traditionalist "the burning of an unexploited cultural fund", and the better-known formulation — that in Africa, when an old man dies, a library burns — emerged in a 1962 exchange at the Executive Board. {cite:wikipedia-amadou-hampate-ba-en}
+His most famous statements from this struggle: he declared in his speech before the UNESCO General Conference in 1960 that the death of every heritage bearer is "the burning of an untapped cultural heritage." The most famous phrase — "The death of an elder in Africa is like a burning library" — originated in the deliberations of the Executive Council in 1962. {cite:wikipedia-amadou-hampate-ba-en}
 
-In 1971 he moved to Marcory, in Abidjan, to classify the archives of oral tradition he had accumulated over a lifetime and to write his memoirs, Amkoullel, l'enfant peul (1991) and Oui mon commandant! (1994), both published after his death. {cite:wikipedia-amadou-hampate-ba-en}
+In 1971, he moved to the Mercure neighborhood in Abidjan to compile the oral heritage archive he had collected throughout his life, and to write his memoirs "Amkolile, the Fulani Child" (1991) and "Yes, Leader!" (1994), both published posthumously. {cite:wikipedia-amadou-hampate-ba-en}
 
 ## Works
-His historical and ethnographic works include L'Empire peul du Macina (1955), on the Fula empire of Macina, and Vie et enseignement de Tierno Bokar, le sage de Bandiagara (1957, rewritten 1980), the life and teaching of his master, published in English as A Spirit of Tolerance. {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
+Among his historical and ethnographic works are "The Fulani Empire in Masina" (1955), and "The Life and Education of Tyrno Pocar, Hakim Bandiagara" (1957, rewritten in 1980), which are biographies of his teacher and teaching, published in English under the title "The Spirit of Tolerance." {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
 
-His tales and literary works include Kaïdara, récit initiatique peul (1969), a Fula initiatory tale; L'étrange destin du Wangrin (1973), the picaresque story of a colonial interpreter, which the English article records as winner of the Grand prix littéraire d'Afrique noire in 1974; L'Éclat de la grande étoile (1974); Jésus vu par un musulman (1976), presenting Jesus as seen by a Muslim; Petit Bodiel (1977); Njeddo Dewal, mère de la calamité (1985); and La poignée de poussière (1987). {cite:wikipedia-amadou-hampate-ba-en}
+Among his stories and literary works: "Kaidara" (1969), a Fulani tale of secrets and indoctrination; "The Strange Fate of Wangren" (1973), the story of a cunning colonial translator. The English essay records her winning the Grand Literary Prize for Black Africa in 1974; "The Great Star's Shine" (1974); "Jesus Through Muslim Eyes" (1976); "Little Bodill" (1977); "Ngido Diwal, Mother of Disaster" (1985); and "A Fist of Dust" (1987). {cite:wikipedia-amadou-hampate-ba-en}
 
-The Arabic article records his membership of the Académie des sciences d'outre-mer. {cite:wikipedia-amadou-hampate-ba-ar}
+The Arabic article mentions his membership in the Academy of Overseas Sciences. {cite:wikipedia-amadou-hampate-ba-ar}
 
-## Belief and affiliation
-This section reports what the sources record of Bâ's belief and affiliation, without a verdict from the museum.
+## Religion and Belonging
+This section presents what sources record about the Ba religion and its affiliation, without a judgment from the museum.
 
-Bâ's first schooling was at the Qur'anic school of Tierno Bokar, whom the English article describes as a dignitary of the Tijaniyyah brotherhood; in 1933 he took leave from his administrative post to visit Bokar, described there as "his spiritual leader", and he later wrote Bokar's biography. {cite:wikipedia-amadou-hampate-ba-en}
+The first schools of Ba were the Quranic school of Terno Pocar, whom the English article describes as one of the prominent figures of the Tijaniyya order; in 1933, he took a leave from his administrative position to visit Pocar, whom the article calls his "spiritual guide," and then wrote his biography and teaching. {cite:wikipedia-amadou-hampate-ba-en}
 
-World Wisdom, the publisher of the English translation of that biography, states independently of Wikipedia that "from the time of his youth, Mr. Bâ was a student and disciple of an extraordinary Malian Sufi master, Tierno Bokar". {cite:world-wisdom-amadou-hampate-ba}
+World Wisdom, the publisher of the English translation of this biography, independently of Wikipedia, states: "Since his youth, Mr. Ba was a student and disciple of an exceptional Malian Sufi sheikh, Tyrnaud Pocar." {cite:world-wisdom-amadou-hampate-ba}
 
-The Arabic article presents the same relationship from the other side, calling Bokar a master of Sufism in Mali and Bâ his pupil from his youth. {cite:wikipedia-amadou-hampate-ba-ar}
+The Arabic article presents the same relationship from its other perspective, calling Boukar the master of Sufism in Mali and Ba, his disciple since childhood. {cite:wikipedia-amadou-hampate-ba-ar}
 
-On these attestations the museum records his affiliation as Sufi, in the Tijani line of his teacher. No source consulted names a legal school (madhhab) for him, so none is recorded; his own writing includes a book presenting Jesus "seen by a Muslim", and his later years were spent, in the words of the school in Mali that bears his name, working for dialogue between his Muslim faith and other religions. {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
+Based on these testimonies, the museum records his Sufi affiliation in the script of his teacher Tijani. No source referred to his jurisprudential school of thought, nor did any school of thought be recorded; among his writings is a book presenting Jesus "Through the Eyes of a Muslim." {cite:wikipedia-amadou-hampate-ba-en} {cite:world-wisdom-amadou-hampate-ba}
 
 ## Death
-Bâ died at Abidjan on 15 May 1991, the date given by the English article's lead, by Wikidata and by his publisher's page; the variants found in the sources are recorded in the museum's data record. {cite:wikipedia-amadou-hampate-ba-en} {cite:wikidata-amadou-hampate-ba}
+Ba died in Abidjan on May 15, 1991, a date mentioned in the English article's introduction, Wikidata, and publisher's page; the various images in the sources are recorded in the data log. {cite:wikipedia-amadou-hampate-ba-en} {cite:wikidata-amadou-hampate-ba}
 
 ## References
-- English Wikipedia article "Amadou Hampâté Bâ" (revision 1347089651); Arabic Wikipedia article «أمادو همباطي با» (revision 76542242); Wikidata item Q452299; World Wisdom author page for Amadou Hampâté Bâ.
-- The sources conflict on his birth year (1900 in the English article's lead and the Arabic lead; 1901 in the Arabic infobox and the BEROSE encyclopaedia; 1899 in a second Wikidata claim) — the record follows 1901 at year precision. They also conflict on his death day (15 May in the English lead, Wikidata and World Wisdom; 13 May in the English infobox; "15 March" in the Arabic infobox) and on the year of Wangrin's Grand prix littéraire d'Afrique noire (1974 in the English article; the Arabic infobox lists the prize under 1991). Each conflict is recorded in the data record rather than silently resolved.
+- English Wikipedia article "Amadou Hampâté Bâ" (1347089651 review); Arabic Wikipedia article "Amadou Hampâté Bâ" (76542242 review); Wikidata element Q452299; author page at World Wisdom House.
+- Sources differ in his year of birth (1900 in the introduction of the English article and the Arabic article; 1901 in the Arabic article infobox and the Peroz encyclopedia; 1899 in a second claim in Wikidata) — and 1901 is followed exactly by year. They also differ in the day of his death (May 15 in the English introduction, Wikidata, and World Wisdom; May 13 in the English box; March 15 in the Arabic box) and in the year Wangren won the Grand Literary Prize for Black Africa (1974 in the English article; the Arabic article lists the prize under 1991). He recorded every difference in the data register instead of deciding it silently.

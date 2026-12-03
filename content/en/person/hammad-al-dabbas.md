@@ -2,10 +2,11 @@
 id: person/hammad-al-dabbas
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hammad-al-dabbas.md}
 ---
 ## Summary
-Hammad b. Muslim al-Dabbas the ascetic, shaykh of Shaykh 'Abd al-Qadir al-Jilani; raised at Baghdad with a date-syrup workshop, illiterate — yet he had companions, followers, states and graces, and his utterances were recorded in volumes; shaykh of the gnostics of his time, Ibn 'Aqil used to slight and harass him. {cite:shadharat-dhahab}
+Hammad ibn Muslim al-Dibs al-Zahid, the sheikh of Sheikh Abdul Qadir al-Jilani; he grew up in Baghdad in a date syrup workshop, my mother—but he had companions, followers, states, and blessings. His sayings were recorded in volumes; the sheikh of the Gnostics of his time, Ibn Aqil, used to insult and annoy him. {cite:shadharat-dhahab}
 
-## His way
-Al-Sakhawi records that he travelled abroad, met the shaykhs, strove against his self and plied trades seeking the lawful, then dictated on conduct and works; he ate nothing but what was gifted him on account of dreams; he died the night of Saturday the fifth of Ramadan 525 and was buried at the Shuniziyya. {cite:shadharat-dhahab}
+## His Method
+Al-Sakhawi mentions that he traveled abroad, met with sheikhs, struggled against himself, and engaged in trade in search of sails, then imposed his behavior and actions; he only ate what was gifted to him because of dreams. He died on the night of Saturday, the fifth of Ramadan, 525 AH, and was buried in Al-Shunziyya. {cite:shadharat-dhahab}

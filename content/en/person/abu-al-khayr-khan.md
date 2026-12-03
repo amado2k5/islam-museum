@@ -1,14 +1,15 @@
 ---
 id: person/abu-al-khayr-khan
 lang: en
-source_lang: en
-translators: []
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-al-khayr-khan.md}
 ---
-## Overview
-Abu l-Khayr Khan was ruler of the Uzbeks and founder of the power of this descendant of Shayban, a branch of the house of Juchi. The unsigned Encyclopaedia of Islam (2nd ed.) entry gives his birth in the year of the dragon (1412) and says that the Hijri year 816/1413-4 given elsewhere is an error. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
+## Summary
+Abu al-Khair Khan, the ruler of Uzbek and founder of this branch's authority, was descended from Shaiban. The encyclopedia material (unsigned) states that he was born in the Year of the Dragon (1412 AD), and that the Hijri date 816 AH / 1413-1414 AD mentioned elsewhere is incorrect. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
 
-## Rise to power
-At first he served another descendant of Shayban, Jamaduk Khan. When Jamaduk died in a revolt, Abu l-Khayr was taken prisoner, but was released and soon proclaimed khan in the territory of Tura (Siberia) at the age of seventeen, in the year of the ape (1428). After a victory over another khan of the house of Juchi, most of the Qipchaq submitted to him. In 834/1430-1 he conquered Khwarazm and its capital Urgandi, which he plundered, but soon gave back. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
+## His rise to power
+He first served another grandson of Shayban, Jamaduk Khan. When Jamaduk was killed in a revolt, Abu al-Khair was captured and then released. He was declared Khan in Turan (Siberia) at the age of seventeen, in the Year of the Ape (1428 AD). After his victory over another Khan of the Jochi lineage, most of the Kibchaks were subjected to him. In 834 AH / 1430-1431 AD, he conquered Khwarezm with its capital Urganj as its capital, plundered it, and then regained it. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
 
-## The Syr Darya towns
-His biographers say that he later defeated two more princes, Mahmud Khan and Ahmad Khan, took Urdu-Bazar, and held the throne of Sayin Khan (Batu) for a short time. Shortly before the death of Shahrukh (850/1447) he established himself by taking the fortresses of Sighnak, Arkuk, Suzak, Ak-Kurghan and Uzkand on the Syr Darya, which the article calls the most significant event of his reign for the later history of the Uzbeks. Sighnak became his capital from then on. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
+## Cities of Seihun
+Sources of his biography mention that he later defeated two other princes, Mahmud Khan and Ahmad Khan, captured Ordu Bazar, and briefly ascended the throne of Sain Khan (Batu). Before Shah Rukh's death (850 AH/1447 AD), his rule was established by subjugating the fortresses of Sighnak, Arkuk, Suzak, Ak Qorgan, and Uzkent to Seyhun, which the encyclopedia considers the most important event of his reign in later Uzbek history. Sighnak became his capital from that time. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}

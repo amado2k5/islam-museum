@@ -2,23 +2,24 @@
 id: person/fayez-al-sarraj
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fayez-al-sarraj.md}
 ---
 # Fayez al-Sarraj
 
-Fayez Mustafa al-Sarraj (born 20 February 1960) is a Libyan architect and politician who chaired the Presidential Council of Libya and headed the Government of National Accord (GNA) from 2016 to 2021, as head of both state and government of the internationally recognised Libyan administration. {cite:wikipedia-fayez-al-sarraj-en} {cite:wikipedia-fayez-al-sarraj-ar}
+Fayez Mustafa al-Sarraj (born February 20, 1960) is a Libyan architect and politician who chaired the Libyan Presidential Council and the Government of National Accord from 2016 to 2021, combining the presidencies of state and government into the internationally recognized Libyan administration. {cite:wikipedia-fayez-al-sarraj-ar} {cite:wikipedia-fayez-al-sarraj-en}
 
-## Early life and career
-He was born on 20 February 1960 in Tripoli. He comes from a wealthy family of Kouloughli descent that owned shops and large amounts of land; his father, Mostafa al-Sarraj, was a minister during the Libyan monarchy. He took a bachelor's degree in architecture and urban planning from Al Fateh University (now the University of Tripoli) in 1982 and an MBA in 1999. He began his career as an engineer in the projects administration of the Social Security Fund, worked as an engineering consultant on specialised project committees, and co-founded the Tripolis engineering consultancy office. During the Gaddafi era he was employed at the Housing Ministry, and in 2014 he briefly served as minister of housing and utilities in the Maiteeq cabinet. {cite:wikipedia-fayez-al-sarraj-en} {cite:wikipedia-fayez-al-sarraj-ar} {cite:wikidata-fayez-al-sarraj}
+## Early Life and Career
+He was born on February 20, 1960, in Tripoli. He comes from a wealthy family of Kurgali origin that owned shops and vast lands; his father, Mustafa al-Sarraj, was a minister during the Kingdom of Libya. He earned a Bachelor's degree in Architecture and Urban Planning from Al-Fateh University (now University of Tripoli) in 1982, and an MBA in 1999. He began his professional career as an engineer in the project management department at the Social Security Fund, worked as an engineering consultant in specialized committees studying and designing projects, and was a founding member of the Tripolis Engineering Consulting Office. During Gaddafi's era, he worked at the Ministry of Housing, and in 2014, he briefly served as Minister of Housing and Utilities in Ahmed Maitiq's government. {cite:wikipedia-fayez-al-sarraj-ar} {cite:wikipedia-fayez-al-sarraj-en} {cite:wikidata-fayez-al-sarraj}
 
 ## Government of National Accord
-After Libya's 2014 elections the country split between the General National Congress in Tripoli and the House of Representatives in Tobruk. Under the UN-brokered Libyan Political Agreement, signed on 17 December 2015, al-Sarraj was named chairman of a new Presidential Council and head of the Government of National Accord. He and the council arrived in Tripoli on 30 March 2016 and took over the prime ministerial offices; his authority remained disputed by the rival authorities in Tripoli and the east throughout his tenure, and fighting broke out between his loyalists and forces of the rival Ghawil government. He also held the defence portfolio from September 2018 to August 2020. {cite:wikipedia-fayez-al-sarraj-en}
+After the 2014 elections, Libya was divided between the General National Congress in Tripoli and the House of Representatives in Tobruk. Under the Libyan Political Agreement signed on December 17, 2015, under UN auspices, al-Sarraj was named head of a new presidential council and head of the Government of National Accord. He and the council arrived in Tripoli on March 30, 2016, and took over the prime minister's offices; his authority remained disputed by rival authorities in Tripoli and the east throughout his term, and fighting ensued between his forces and rival Khalifa al-Ghweil's government. He also held the defense portfolio from September 2018 to August 2020. {cite:wikipedia-fayez-al-sarraj-en}
 
-In September 2020, after a month of protests in Tripoli, he announced that he would step down by the end of October, then rescinded the decision on 31 October 2020. Following the Libyan Political Dialogue Forum, he transferred power on 15 March 2021 to the Government of National Unity under Abdul Hamid Dbeibeh. {cite:wikipedia-fayez-al-sarraj-en}
+In September 2020, after a month of protests in Tripoli, he announced he would step down by the end of October, then reversed his decision on October 31, 2020. After the Libyan Political Dialogue Forum, he handed over power on March 15, 2021, to the Government of National Unity led by Abdul Hamid Dbeibeh. {cite:wikipedia-fayez-al-sarraj-en}
 
 ## Religion
-The sources used here state no religion and no school of thought for al-Sarraj personally. Wikidata records Islam in general, without a branch. His family's descent and his father's office under the monarchy are family background, not affiliation. The museum therefore records his faith as unknown. {cite:wikidata-fayez-al-sarraj} {cite:wikipedia-fayez-al-sarraj-en}
+The sources used here do not mention any religion or sect of Fayez al-Sarraj personally. Wikidata records Islam in general without a branch. His family origin and father's position during the monarchy are family background, not affiliation. Therefore, the museum records his religion as "unknown." {cite:wikidata-fayez-al-sarraj} {cite:wikipedia-fayez-al-sarraj-en}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Defined source entities cited above, registered in `data/source/`.
+- The reviews of this article should be dated and named the source that changed each incident.

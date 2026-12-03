@@ -2,10 +2,11 @@
 id: person/al-qasim-ibn-muhammad-ibn-abi-bakr
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-qasim-ibn-muhammad-ibn-abi-bakr.md}
 ---
 ## Overview
-Al-Qasim ibn Muhammad ibn Abi Bakr al-Siddiq, jurist of Medina and among the best men of his age; he kept close to his aunt 'A'isha in fatwa and sat with Ibn 'Abbas, Abu Hurayra and Ibn 'Umar. Ibn Shawdhab reported Yahya ibn Sa'id saying: we knew no one in Medina we would prefer over al-Qasim. {cite:siyar-alam-nubala-ideas-house p.3072}
+Al-Qasim ibn Muhammad ibn Abi Bakr al-Siddiq, the jurist of Medina and one of the best men of his era; he was close to his aunt Aisha in issuing fatwas and sat with Ibn Abbas, Abu Huraira, and Ibn Umar. Ibn Shudab mentioned Yahya ibn Sa'id, saying: We did not know anyone in Medina whom he preferred over al-Qasim. {cite:siyar-alam-nubala-ideas-house p.3072}
 
-## Standing
-Contemporaries held him the most learned of men in the Sunna, so much that it was said a man was not counted a man until he knew the Sunna; Ibn 'Uyayna named the three most learned in 'A'isha's hadith as al-Qasim, 'Urwa and 'Umra. He was among those who transmitted hadith letter for letter, with Ibn Sirin and Raja' ibn Haywa. He died around 110 AH leaving a hundred thousand, lawful wealth, as Ayyub noted. {cite:siyar-alam-nubala-ideas-house p.3072}
+## The situation
+Contemporaries considered him the most knowledgeable man in the Sunnah, to the extent that it was said that a person is not considered a man until he knows the Sunnah; Ibn al-Uyaynah mentioned the three most knowledgeable men in the hadith of Aisha: Al-Qasim, Al-'Urwah, and Al-'Umrah. Among those who transmitted the hadiths letter by letter, along with Ibn Sirin and Raja ibn Haywa. He died around the year 110 AH, leaving behind one hundred thousand legitimate wealth, as Ayyub pointed out. {cite:siyar-alam-nubala-ideas-house p.3072}

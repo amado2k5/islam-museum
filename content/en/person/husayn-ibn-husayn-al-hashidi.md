@@ -2,11 +2,12 @@
 id: person/husayn-ibn-husayn-al-hashidi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/husayn-ibn-husayn-al-hashidi.md}
 ---
 
 ## Overview
-In the book's account, the Qarmatian missionary in Najran: a man of Hashid and a client of Banu Umayya, who lodged at the village of Rijla in Najran. He was not found at home when his house was surrounded in 294 AH.
+In the book's account, Al-Mubashir al-Qarmati in Najran: a man from Hashd and an agent of the Umayyads, residing in the village of Rajlah in Najran. He was not found in his house when it was surrounded in 294 AH.
 
 ## Detail
-The book names the Qarmatian missionary as Husayn ibn Husayn, of Hashid and a client of Banu Umayya, lodged in the village of Rijla in Najran. Al-Qasim surrounded his house and did not find him there. The footnote dates the Qarmatian movement in Yemen from 291 AH. The book gives no dates of birth or death.
+The book mentions the name of the Qarmatian missionary named Hussein ibn Husayn, a Hashid and agent of the Umayyads, residing in the village of Rajlah in Najran. Al-Qasim besieged his house but did not find him there. The footnote refers to the history of the Qarmatian movement in Yemen as the year 291 AH. The book does not mention the dates of birth or death.
