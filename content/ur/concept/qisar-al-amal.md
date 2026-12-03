@@ -2,12 +2,13 @@
 id: concept/qisar-al-amal
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/qisar-al-amal.md}
 ---
-## خلاصہ
-امید کو مختصر رکھنا چالیس میں سے چالیسویں حدیث کا موضوع ہے: «دنیا میں یوں رہو گویا تم اجنبی ہو یا راہ گیر»۔ اجنبی غربت کے گھر پر مطمئن نہیں ہوتا، اور راہ گیر اس سے کم وابستہ ہوتا ہے۔ {cite:ibn-rajab-jami-ulum-hikam p.810-811}
+## جائزہ
+امید کا مختصر جملہ چالیسویں گفتگو کا موضوع ہے: "اس دنیا میں ایسے رہو جیسے تم اجنبی ہو یا گزرنے والا راہگیر۔" اجنبی اجنبی کے گھر میں نہیں ٹھہرتا، اور گزرنے والے اس سے کم لگاؤ رکھتے ہیں۔ {cite:ibn-rajab-jami-ulum-hikam p.810-811}
 
 ## ابن عمر کا قول
-ابن عمر نے اس حدیث پر اپنا قول بنایا: «جب شام ہو تو صبح کا انتظار نہ کرو، اور جب صبح ہو تو شام کا انتظار نہ کرو، اور اپنی صحت سے اپنی بیماری کے لیے لو، اور اپنی زندگی سے اپنی موت کے لیے»۔ {cite:ibn-rajab-jami-ulum-hikam p.810-811}
+ابن عمر نے حدیث کو یوں بیان کیا: "جب تم شام میں ہوتے ہو تو صبح کی توقع نہیں کرتے، اور جب تم صبح ہوتے ہو تو شام کی توقع نہیں کرتے؛ اپنی صحت سے اپنی بیماری اور اپنی زندگی کو اپنی موت سے لے لو۔" {cite:ibn-rajab-jami-ulum-hikam p.810-811}
 
-[[person/ibn-rajab|ابن رجب]] کہتے ہیں کہ یہ حدیث دنیا میں امید کو مختصر رکھنے کی اصل ہے، اور مومن کے لیے مناسب نہیں کہ دنیا کو گھر اور وطن بنا لے اور اس پر مطمئن ہو جائے۔ یہ [[concept/zuhd|زہد]] کا حصہ ہے۔ {cite:ibn-rajab-jami-ulum-hikam p.810-811}
+[[person/ibn-rajab|ابن رجب]] وہ کہتے ہیں کہ یہ حدیث اس دنیا میں امید کے زوال کی جڑ ہے، اور مومن کو اس دنیا کو وطن اور استحکام کے لیے وطن نہیں سمجھنا چاہیے۔ یہ [[concept/zuhd|ریاضت]]. {cite:ibn-rajab-jami-ulum-hikam p.810-811}

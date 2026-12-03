@@ -2,8 +2,8 @@
 id: concept/mawaqit
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/mawaqit.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/mawaqit.md}
 ---
 ## تعریف
 زبان میں، 'میقات' سے مراد وقت یا جگہ میں محدود وقت ہے، اور 'موقات' کا مطلب ہے کوئی ایسی چیز جو وقت یا جگہ میں محدود ہو۔ اسی سے سورۃ النسیٰ میں ذکر ہے کہ نماز مخصوص اوقات میں واجب ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15202}
@@ -25,3 +25,11 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## حج کے مکانی اوقات
 احرام کے لیے تین مکانی میقات کے اوقات ہیں: عفاقیوں کا مقام، دونوں میقاتوں کا مقام، اور مکہ کا مقام۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15205}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+میقات کارڈ ان جگہوں کے طور پر تعریف کیا گیا ہے جہاں سے کوئی بھی حج یا عمرہ کرنے کی اجازت نہیں رکھتا اور جو انہیں کرنا چاہتا ہے وہ صرف احرام کی حالت میں ان سے تجاوز کر سکتا ہے۔ یہ مختلف ہیں: مدینہ کے لوگوں کے لیے ذو الحلیفہ، عراق کے لوگوں کے لیے ذو عریق، شام کے لوگوں کے لیے الجہفہ، نجد کے لوگوں کے لیے کرن المنازیل، اور یمن کے لوگوں کے لیے 'یلاملام'۔ کہا جاتا ہے کہ میقات ان کے قیام کی جگہ سے کم ہے۔ زبان میں ذکر ہے کہ میقات اس عمل کے لیے مخصوص وقت یا جگہ ہے {cite:islamenc 105/1689}.
+
+ایک اور ٹیب میں، اوقات وسیع تر معنی میں بیان کیے گئے ہیں: یہ عبادت کا وقت اور جگہ، مخصوص اوقات جیسے نماز کے اوقات، یا مخصوص مقامات جیسے حج اور عمرہ کے لیے احرام، مخصوص عبادات جیسے نماز، روزہ، حج وغیرہ کے لیے {cite:islamenc 105/1690}.
+
+## اسلامی مواد انسائیکلوپیڈیا میں: ایک اور کارڈ
+ایک اور کارڈ میں ذکر ہے کہ زبان میں میقات حدود ہے اور شریعت میں عبادت کا مقام یا وقت ہے، اور حج کے وقتی اوقات شوال، ذو القعدہ اور ذالحجہ کے پہلے دس دن ہیں۔ {cite:islamenc 114/20807}

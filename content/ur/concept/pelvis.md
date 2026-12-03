@@ -2,8 +2,8 @@
 id: concept/pelvis
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/pelvis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/pelvis.md}
 ---
 ## خلاصہ
 سیکرم پر دو ہڈیاں ہیں، دائیں اور بائیں، جو درمیان میں ایک مقررہ جوڑ سے جڑی ہوئی ہیں؛ یہ تمام اوپری ہڈیوں کی بنیاد بناتی ہیں اور نیچے کی ہڈیوں تک جاتی ہیں {cite:canon-ibn-sina-print-v1 p.57}.

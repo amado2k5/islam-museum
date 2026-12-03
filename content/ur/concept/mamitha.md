@@ -2,20 +2,21 @@
 id: concept/mamitha
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/mamitha.md}
 ---
 
 ## ماہیت اور انتخاب
-ڈلیاں جن کا رنگ زرد سے سیاہ تک ہے، آسانی سے ٹوٹتی ہیں، اور ان میں کڑواہٹ اور پانی اور مٹی کا جوہر ہے؛ اس کے پانی کی ٹھنڈک شدید نہیں بلکہ تالابوں کے پانی جیسی ہے؛ اس کی اصل منبج میں پایا جانے والا ایک گھاس ہے جس کی خوشبو تیز، ذائقہ کڑوا اور رس زعفرانی ہے {cite:canon-ibn-sina-print-v1 p.567}۔
+گچھے پیلے سے سیاہ تک، آسانی سے ٹوٹنے والے، تلخی اور پانی اور زمینی مادہ کے ساتھ؛ اس کا پانی زیادہ سرد نہیں بلکہ تالاب کے پانی کی طرح ہے؛ اصل میں منبج کی ایک جڑی بوٹی سے ہے جس کی خوشبو تیز ہے، ذائقہ کڑوا ہے، اور رس زعفرانی رنگ کا ہے۔ {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## مزاج
-پہلے درجے میں ٹھنڈی خشک {cite:canon-ibn-sina-print-v1 p.567}۔
+سرد اور خشک فرسٹ کلاس {cite:canon-ibn-sina-print-v1 p.567}.
 
-## افعال اور خواص
-اچھی طرح قابض {cite:canon-ibn-sina-print-v1 p.567}۔
+## افعال اور خصوصیات
+والیوم کلچ {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## ورم اور پھنسیاں
-موٹے گرم ورموں میں مفید ہے، اور سخت بدنوں میں اس سرخ ہوا کو جو بہت شدید نہ ہو ٹھیک کرتی ہے مگر چھوٹی اور نرم بدنوں میں نہیں کیونکہ ان پر حد سے زیادہ خشکی ڈالتی ہے {cite:canon-ibn-sina-print-v1 p.567}۔
+گھنے گرم سوجن کے لیے مفید، اور ان اسکارلیٹس کا علاج کرتا ہے جو سخت جسموں میں مضبوط یا اچھے نہیں ہوتے، لیکن چھوٹے یا نرم جسم میں بھی نہیں، کیونکہ یہ انہیں بہت زیادہ خشک کر دیتے ہیں {cite:canon-ibn-sina-print-v1 p.567}.
 
-## آنکھ
-آشوبِ چشم کی ابتدا کی دواؤں میں مفید ہے {cite:canon-ibn-sina-print-v1 p.567}۔
+## آنکھوں کے اعضاء
+آنکھوں کی سوزش کے آغاز میں علاج میں مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.567}.
