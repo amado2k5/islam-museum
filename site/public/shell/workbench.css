@@ -77,7 +77,7 @@
 .wb-pt { cursor: pointer; }
 .wb-pt text { fill: var(--fg); paint-order: stroke; stroke: var(--bg); stroke-width: .25em; }
 .wb-pt:focus-visible circle { stroke: var(--gold); stroke-width: 2; }
-.wb-menu { position: fixed; z-index: 40; min-width: 200px; max-width: 280px; padding: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 28px rgba(0, 0, 0, .3); }
+.wb-menu { position: fixed; z-index: 70; min-width: 200px; max-width: 280px; padding: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 28px rgba(0, 0, 0, .3); }
 .wb-menu-title { margin: 0 0 8px; font-weight: 600; }
 .wb-menu .wb-actions { display: grid; }
 .wb-menu .wb-act { text-align: start; }
@@ -93,7 +93,8 @@ html:not(.wb-on) .wb-needs-service { display: none; }
 @media (max-width: 900px) {
   .wb-body { grid-template-columns: minmax(0, 1fr); }
   .wb-drawer-toggles { display: flex; }
-  .wb-left, .wb-right { display: none; position: fixed; z-index: 30; inset-block: 0; width: min(88vw, 340px); max-height: none; border-radius: 0; box-shadow: 0 0 40px rgba(0, 0, 0, .4); }
+  /* above the site's sticky header (z-index 50), so a drawer's first controls are never under it */
+  .wb-left, .wb-right { display: none; position: fixed; z-index: 60; inset-block: 0; width: min(88vw, 340px); max-height: none; border-radius: 0; box-shadow: 0 0 40px rgba(0, 0, 0, .4); }
   .wb-left { inset-inline-start: 0; }
   .wb-right { inset-inline-end: 0; }
   .wb.show-left .wb-left, .wb.show-right .wb-right { display: block; }
