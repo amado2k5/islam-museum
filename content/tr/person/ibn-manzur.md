@@ -2,44 +2,42 @@
 id: person/ibn-manzur
 lang: tr
 source_lang: ar
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code subagent (prose-gaps translation)"
-  model: claude-haiku-5-5
-  run: prose-gaps-person-web-mt
-  source: "content/ar/person/ibn-manzur.md"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-manzur.md}
 ---
 ## Özet
 
-Ebü'l-Fazl Cemâleddîn Muhammed b. Mükerrem b. Ali b. Ahmed el-Ensârî er-Rüveyfi‘î, İbn Manzûr adıyla bilinen, ansiklopedik sözlüğü [[work/lisan-al-arab|«Lisânü'l-Arab»]] ile tanınan bir dilbilimci, edip ve Şâfiî fakihtir. Türk İslâm Ansiklopedisi'ndeki maddesine göre 22 Muharrem 630 ⁦(8 Kasım 1232)⁩ tarihinde Kahire'de doğmuş, Şaban 711 ⁦(Aralık 1311)⁩ tarihinde yine Kahire'de vefat etmiştir. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+Ebu el-Fadl Cemalddin Muhammed bin Makram bin Ali ibn Ahmed al-Ansari el-Ruveyi, İbn Manzur olarak bilinir, ansiklopedik sözlüğüyle tanınan bir dilbilimci, yazar ve Şafii hukukçusuydu. [[work/lisan-al-arab|'Lisan al-Arab']]. Türk İslam Ansiklopedisi'ndeki kaydına göre, 22 Muharrem 630 Hicri'de (8 Kasım 1232) Kahire'de doğdu ve orada Şa'ban 711 Hicri'de (Aralık 1311) öldü. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
-## Adı ve Nisbeleri
+## İsim ve Soy Ağacı
 
-Yedinci dedesi Manzûr'a nispetle İbn Manzûr, babası Mükerrem'e nispetle de İbn Mükerrem denilmiştir. «el-Ensârî» ve «er-Rüveyfi‘î» nisbeleri, Muaviye tarafından Trablusgarb'a emir olarak gönderilen sahâbî Rüveyfi‘ b. Sâbit'e dayanır. Bazı dedeleri İfrîkıye'ye yerleştiği için «el-İfrîkī», Mısır'da doğup orada öldüğü için de «el-Mısrî» olarak anılır. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+Yedinci büyükbabası Manzur'a atfedilir ve İbn Manzur olarak adlandırılır, babası Makram olarak da anılmıştır, ayrıca İbn Makram olarak da anılmıştır. El-Ensari ve El-Ruveyfi'i, Muaviy'nin batıdaki Trablus'a vali olarak gönderdiği yoldaş Ruwaifa' ibn Thabit'e atfedilir. Atalarından bazıları İfrikiye'ye yerleştiği için Al-İfriki, Mısır'da doğup öldüğü için El-Masri olarak bilinir. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
-## Öğrenimi ve Görevleri
+## Bilgi ve iş arayışı
 
-İlk bilgilerini babasından almış, çocukluğundan itibaren dil, edebiyat, inşa, hadis ve fıkıh öğrenimini Yûsuf b. el-Muhayyelî, İbnü'l-Afîf, Abdürrahîm b. Tufeyl ve İbnü'l-Mukayyir gibi hocalardan görmüştür; İbnü'l-Mukayyir, Ali b. el-Hüseyin el-Bağdâdî el-Hanbelî'dir. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+İlk bilgilerini babasından aldı; daha sonra küçük yaşlardan itibaren dil, edebiyat, kompozisyon, hadis ve fıkıh eğitimi aldı; bunlar arasında Yusuf ibn el-Mukhaili, İbn el-Afif, Abd al-Rahim ibn Tufail ve İbn el-Muqir (Ali ibn al-Hüseyin el-Bağdadi el-Hanbali) gibi öğretmenler vardı. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
-Öğrenimini tamamladıktan sonra ölümüne kadar Kahire'de Dîvânü'l-İnşâ'da çalışmış, bir süre Trablusgarb kadılığı yapmıştır. Nahiv, tarih, dil, yazı ve yüksek isnatla hadis rivayetinde öne çıkmış, Dımaşk ve Kahire'de hadis okutmuştur. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+Eğitimini tamamladıktan sonra ölümüne kadar Kahire'deki Diwan al-Insha'da çalıştı ve bir süre Trablus'ta yargıç olarak görev yaptı. Dilbilgisi, tarih, dil, yazı ve hadis anlatımında daha yüksek bir aktarım zinciriyle üstün başarı gösterdi ve Şam ile Kahire'de hadis çalıştı. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
-## Mühtasarları ve Talebeleri
+## Kısaltmaları ve Öğrencileri
 
-Büyük kitapları özetlemesiyle tanınmıştır; «el-Agânî», «el-İkdü'l-ferîd», «ez-Zehîre», «Târîhu Dımaşk», «Târîhu Bağdâd», «Yetîmetü'd-dehr», «et-Tabakâtü'l-kübrâ» ve «Zehrü'l-âdâb» bunlar arasındadır. Madde, Safedî'den naklen, neredeyse hiçbir büyük kitabı özetlemeden bırakmadığını; oğlu Kutbüddin'den naklen de çok okuduğu için ömrünün sonlarında görmesini kaybettiğini ve ölümünde kendi el yazısıyla beş yüz cilt özetlenmiş kitap bıraktığını aktarır. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+"Al-Aghani," "Al-'Aqd Al-Farid," "Al-Dhakhira," "Tarikh Dimashq," "Tarikh Baghdad," "Yatimat al-Dahr," "Al-Tabaqat al-Kubra" ve "Zahr al-Adab" gibi önemli kitapları kısaltmasıyla ün kazandı. Al-Madkhal, Al-Safadi'den büyük bir kitabı neredeyse hiç kısaltmadığını ve oğlu Qutb al-Din'den bildirir ki, ölümünden sonra uzun okumalar yaptıktan sonra kendi el yazısıyla yazılmış beş yüz cilt kitap bıraktı ve sonra ilerleyen yaşlarında görme yetisini kaybetti. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
-Talebeleri arasında oğlu Kutbüddin, ez-Zehebî, Takiyyüddin es-Sübkî ve Alemüddin el-Birzâlî sayılmıştır. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+Öğrencileri arasında oğulları Kutbeddin, el-Dahabi, Taqi al-Din el-Subki ve Ilm al-Din el-Barzali vardı. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
-## Vefatı ve Mezhebi Hakkında Söylenenler
+## Ölümü ve okulu hakkında söylenenler
 
-Şaban 711'de Kahire'de vefat etmiş, Karâfe kabristanına defnedilmiştir. Maddeye göre hakkında, ez-Zehebî, es-Safedî ve es-Suyûtî'ye dayanılarak, ılımlı bir Şiî olduğu rivayet edilir; Tâceddin es-Sübkî'nin onu «Tabakâtü'ş-Şâfi‘iyye»ye almamasının, Şiîliğe meyli nedeniyle olabileceği ileri sürülür, oysa kendisi babasının hocalarındandı. Nükteli şiirleri iyi bir şair olduğunu gösterir. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+711 Hicri yılında Şaban ayında Kahire'de öldü ve Karafa mezarlığına defnedildi. Girişte, onun ılımlı bir Şii olduğu, el-Dhahabi, el-Safadi ve el-Suyuti'ye dayandığı anlatılır. Taceddin el-Subki'nin onu 'Tebakat el-Şafi'iyye'ye dahil etmediğine inanılır; muhtemelen Şiiliğe eğilimi nedeniyle, oysa babasının öğretmenlerinden biriydi. Zeki şiirlerinden iyi bir şair olduğu anlaşılmaktadır. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
 ## Eserleri
 
-- «Lisânü'l-Arab»: Madde, bu eserin kelime sayısı ve bilgi ayrıntısı bakımından Arap sözlükleri arasında birinci sırada yer aldığını belirtir. Müellif mukaddimesinde, önceki sözlüklerin ihtiyacı karşılamadığını, bu yüzden Kur'an ve Sünnet'in dili olan Arapçayı, Arapça konuşup yazmanın ayıp sayıldığı bir çağda korumak için âyet, hadis ve şiirlerle desteklenmiş yeni bir sözlük yazdığını söyler. Madde, eserin ilk baskısının 1299-1308 ⁦(1881-1890)⁩ yılları arasında Bulak'ta on beş cilt olarak yapıldığını ve Ahmed Fâris eş-Şidyâk tarafından neşredildiğini kaydeder. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
-- «Nisârü'l-ezhâr fi'l-leyl ve'n-nehâr»: Babasının dostu Ahmed b. Yusuf et-Tîfâşî'nin «Faslü'l-hitâb fî medârikı'l-havâssı'l-hams li-ulii'l-elbâb» adlı eserinin birinci kısmının özeti. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
-- «Muhtasarü Târîhi Dımaşk»: İbn Asâkir'in eserinin özeti; Dımaşk ile ilgili başlıca kişilerin biyografilerini içerir. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+- "Lisan al-Arab": Girişte, kelime sayısı ve ayrıntılı bilgi açısından Arapça sözlükler arasında birinci sırada yer aldığı belirtilir. Yazar, girişinde önceki sözlüklerin bu ihtiyacı karşılamadığını belirtir; bu yüzden Klasik Arapça'da konuşma ve yazının kusur olarak görüldüğü bir dönemde, Kur'an ve Sünnet dili olan Arapça'yı korumak için ayetler, hadisler ve şiirlerle desteklenen bir sözlük yazmıştır. Girişte, ilk olarak 1299 ile 1308 Hicri (1881-1890 yılları arasında) Bulak'ta on beş cilt halinde basıldığı ve Ahmad Faris al-Shidyaq tarafından yayımlandığı belirtilmektedir. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+- "Gece ve Gündüz Çiçeklerin Yayılması": Babası Ahmad ibn Yusuf el-Tifashi'nin "Fasl al-Khitab fi Madarik al-Haws al-Khams lil-Awli al-Ilbab" adlı eserinin ilk bölümünün özeti. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+- "Mukhtasar Tarikh Dimashq": İbn Asakir'in kitabının özetlenmiş bir versiyonu, Şam ile bağlantılı en önemli kişilerin biyografilerini içerir. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
-## İbn Hacer'in ed-Dürerü'l-kâmine'sinde
-[[person/ibn-hajar-al-asqalani|İbn Hacer]], Muhammed b. Mükerrem el-Ensârî el-İfrîkî, sonra el-Mısrî, Cemâleddin İbn Manzûr'a bir tercüme-i hal ayırmış ve Muharrem 630'da doğduğunu belirtmiştir. {cite:durar-kamina-jil-1993 4/262} Ayrıca «Lisânü'l-Arab»ı «et-Tehzîb», «el-Muhkem», «es-Sıhâh» ve «el-Cemhere»den, «es-Sıhâh» düzenine göre derlediğini, edebiyatta birçok kitabı özetlediğini, ömrü boyunca İnşâ Dairesi'nde çalıştığını ve Trablusgarb kadılığına atandığını yazmıştır. {cite:durar-kamina-jil-1993 4/263}
+## İbn Hajar'a göre Al-Durar Al-Kamina'da
+çeviriyor [[person/ibn-hajar-al-asqalani|İbn Hajar]] Muhammed ibn Makram el-Ensari el-İfriqi, o zamanlar el-Masri, Cemaleddin İbn Manzur tarafından yazılmış ve 630 yılında Muharrem'de doğduğu belirtilmiştir. {cite:durar-kamina-jil-1993 4/262} 'Lisan al-Arab'ı el-Tahdhib, el-Muhkam, el-Sihah ve el-Cemhara'dan Sihah sırasına göre derledi, birçok edebiyat kitabı kısalttı, hayatını yazı diwanında geçirdi ve Trablus yargıcı olarak atandı. {cite:durar-kamina-jil-1993 4/263}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, kendisinin Mısır'da yaşayan ve 630 Hicri doğumlu bir dil edebi figürü olan Muhammed bin Makram Abu el-Fadl, İbn Manzur olarak bilinir. Uzun süre Diwan al-Isha'da çalıştı, Trablus'ta yargıçlık yaptı ve birçok eser yazdı {cite:islamenc 108/10400}.

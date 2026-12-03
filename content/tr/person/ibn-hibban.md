@@ -2,9 +2,9 @@
 id: person/ibn-hibban
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/ibn-hibban.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-hibban.md}
 ---
 
 ## Özet
@@ -36,3 +36,6 @@ Ve doğru kitabının vaazı, içindeki durumu ve düzeni için mucit bkz. [[wor
 
 ## OpenITI blogunda çalışır
 Bu yazarın OpenITI blogu, 0354IbnHibbanBusti ID altında 6 eser depolamaktadır; bunlar arasında: Kitab al-Majruhin, Mashahir Ulama al-Amsar, Rawdat al-Aqlaa wa Nuzhat al-Fudala, Ibn Hibban'ın Kitab al-Salat adlı eserleri bulunmaktadır. {cite:openiti-corpus 0354IbnHibbanBusti}
+
+## İslami İçerik Ansiklopedisi'nde
+El-Bekarah İbn Hibban, Ebu Hatim Muhammed bin Hibban el-Busti el-Tamimi el-Darimi'yi bir hadis âlimi, ezberci, hukukçu ve fıkıh, dil, hadis ve vaaz konusunda bilgi kaynağı olarak tanımlar. Kendisinden iki binden fazla şeyhten yazmış olabileceği bildirilir. Eserleri arasında Sahih İbn Hibban'da ünlü olan "El-Enwa' ve el-Taqasim", "El-Thiqat", "El-Mecruhin" ve "Rövdat el-Akla" yer alır. {cite:islamenc 108/10381}.

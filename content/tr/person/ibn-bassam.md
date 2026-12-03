@@ -2,11 +2,11 @@
 id: person/ibn-bassam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-bassam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-bassam.md}
 ---
 ## Genel Bakış
-Ali ibn Bassam al-Chantarini al-Andalusi, Abu al-Hasan, bakanlar arasında edebi bir figürdür {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266}. Soyu, günümüzde Portekiz'de Santarem olarak adlandırılan Chantrin'den {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266} gelmektedir. 542 Hicri'de, yani 1147 M.S.'de öldü ve al-Zarkali doğum yılını {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266} belirtmemiştir.
+Ali bin Bassam el-Şantarini el-Endülüs, Ebu el-Hasan, edebiyat adamı ve bakan olan yazarlardan biriydi {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266}. Chantarín'dendir, burası günümüzde Portekiz'de Santarém olarak bilinir {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266}. 542 Hicri (1147 M.S.) yılında öldü; el-Zerkali doğum yılını belirtmez {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266}.
 
-## Mühimmat
-'Al-Dhakhira fi Mahasin Ahl al-Jazira' adlı kitabıyla ünlendi. Üç cilt basıldı ve geri kalanlar yayımlanmaya hazırdır. Eser, çağdaşı veya biraz öncüsü olduğu edebi ve siyasi önde gelenlerin 154 kapsamlı biyografisini içeren sekiz ciltten oluşmaktadır {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266}.
+## Stoklar
+"Al-Dhakhira fi Al-Mahasin, Yarımada Halkı" adlı kitabıyla ünlendi; bu kitabın üç cildi basıldı ve geri kalanları baskıya hazırlandı; bu kitap sekiz ciltten oluşmakta olup, edebiyat ve siyasetin önde gelen isimlerinin yanı sıra çağdaşı olan veya kendisinden kısa süre önce yaşamış kişilerin 154 ayrıntılı biyografisini içermektedir. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266}.

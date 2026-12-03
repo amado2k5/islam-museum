@@ -2,35 +2,38 @@
 id: person/ibn-al-athir-al-jazri
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/ibn-al-athir-al-jazri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-al-athir-al-jazri.md}
 ---
 
 ## Özet
-[[person/ibn-al-athir-al-jazri|İbnü'l-Esîr el-Cezerî]], Ebu's-Sa'âdet el-Mübarek ibn Muhammed, hadis ve dil alimi olup, en önemli eseri olan "El-Nihaya fi Garib el-Hadis ve'l-Eshar" {cite:mawsuat-a3lam-ulama-adaba ص268} ve "Cami' el-Usul fi Ahadis el-Resul" {cite:mawsuat-a3lam-ulama-adaba ص269} kitaplarının yazarıdır.
+[[person/ibn-al-athir-al-jazri|İbn el-Athir el-Cezeri]], Hadisler ve dilbilim alimi, en önemli eseri olan 'Al-Nihaya fi Gharib al-Hadis wa al-Athar' adlı eserin yazarı Ebu el-Said el-Mübarek bin Muhammed {cite:mawsuat-a3lam-ulama-adaba ص268}, ve "Jami'al-Usul fi Hadis al-Rasul" {cite:mawsuat-a3lam-ulama-adaba ص269}.
 
-## Kardeşi
-Kardeşi, tarihçi ve “Al-Kamil fi al-Tarikh” {cite:mawsuat-a3lam-ulama-adaba ص268} adlı eserin yazarı İzz al-Din İbn al-Athir idi. Kitapta İbn al-Athir al-Jazari'nin kendisinin de Şafiî mezhebine mensup olduğu belirtilmektedir {cite:mawsuat-a3lam-ulama-adaba ص268}.
+## kardeşi
+Kardeşi, tarihçi ve 'El-Kamil el-Tarikh' adlı eserin yazarı İzzeddin İbn el-Athir'di {cite:mawsuat-a3lam-ulama-adaba ص268}, ve kitapta İbn al-Athir al-Jazari'nin kendisinin bir Şafii olduğu belirtilir {cite:mawsuat-a3lam-ulama-adaba ص268}.
 
-## Onun çalışmaları ve hastalığı
-Cezire Divanı'nın başına geçti, daha sonra Musul'da İzzüldin Mesud ibn Mevdud'un arkadaşı oldu ve o da onu Haberleşme Divanı'na atadı. Mesud'un ölümünden sonra, oğlu Nurüldin Arslan Şah için Divan'ın başına geçti. Gut hastalığına yakalandı ve bu da yazmasını engelledi, bu yüzden evde kaldı ve âlimler ile öğrenciler onu ziyaret ederdi. Rivayetlere göre, eserlerinin çoğunu hasta iken, öğrencilerine dikte ettirerek tamamladı {cite:mawsuat-a3lam-ulama-adaba ص268}.
+## Çalışmaları ve Hastalığı
+El-Cezire'nin Divanı'nı devraldı, ardından Musul'da İzzeddin Mes'ud bin Mevdud'un yoldaşlarından biri oldu ve onu Yazı Diwanı olarak atadı. Mas'ud'un ölümünden sonra, oğlu Nureddin Arslan Şah için Divan'ı devraldı. Gut hastalığına yakalandı, bu yüzden evinde alimler ve öğrencilerle çevrili kaldı. Eserlerinin çoğunu hastayken tamamladığı ve öğrencilerine dikte ettiği söylenir {cite:mawsuat-a3lam-ulama-adaba ص268}.
 
 ## Araştırmacılar İçin Notlar
-- Bu materyal, yalnızca olguları aktarmak amacıyla burada kullanılan modern bir kaynak olan "Biyografiler Ansiklopedisi"nin (1. Cilt) ilgili maddesine dayanmaktadır.
-- Okunabilir sayfalarda doğum ve ölüm tarihleri belirtilmediğinden, burada da bu tarihler tespit edilmemiştir.
-- Onaylanmadan önce, yayın sayısı (kayıtlara göre yaklaşık on altı kitap) ve kitap dizini birlikte incelenmelidir.
+- Materyal, burada yalnızca gerçekler için kullanılan modern bir referans olan "Encyclopedia of Notables" (Birinci Cilt) girişine dayanmaktadır.
+- Doğum ve ölüm tarihleri okunan sayfalarda belirtilmemiştir, bu yüzden burada kaydedilmemiştir.
+- Yayın sayısı (başvuruya göre yaklaşık on altı kitap) onaylanmadan önce kitap dizini ile birlikte gözden geçirilmelidir.
 
-## Cami' el-Usul editörü tarafından çevrilmiştir
-Abdülkadir el-Arna'ut [[work/jami-al-usul|, Cami'ü'l-Usul'un girişinde]] onun soyunu listeler: Mecdü'd-Din Ebu el-Sa'adat el-Mübarek ibn Muhammed ibn Muhammed ibn Abd el-Karim ibn Abd el-Vahid el-Şeybani el-Cezeri, daha sonra İbnü'l-Esir olarak bilinen el-Mevsili. {cite:jami-al-usul-arnaut-2016 p. 17}
+## Jami' al-Usul editörünün çevirisinden
+Abdelkader Al-Arnaout öncülük ediyor [[work/jami-al-usul|İlke Toplayıcısı]] Soyu: Majd al-Din Ebu el-Said el-Mübarek ibn Muhammed ibn Muhammed ibn Abd al-Kerim ibn Abd al-Wahid al-Shaybani al-Jazari, o zamanlar el-Mawsili, İbn al-Athir olarak bilinir. {cite:jami-al-usul-arnaut-2016 p. 17}
 
-**Doğumu ve Erken Yaşamı:** Yaqut'un belirttiğine göre, 544 Hicri yılının iki baharından birinde, Musul'un yukarısında, üç günlük yolculuk mesafesinde bulunan [[place/jazirat-ibn-umar|Ceziret İbn Ömer kasabasında doğdu]]. Orada büyüdü ve tefsir, hadis, dilbilgisi, dil ve fıkıh konularında oradaki âlimlerden eğitim aldı. Daha sonra, 565 Hicri yılında Musul'a taşındı [[place/mosul|ve]] ölümüne kadar orada ikamet etti. {cite:jami-al-usul-arnaut-2016 p. 17}
+**Doğum ve Yetiştirilme:** Beş yüz kırk dört yılında, iki kaynaktan birinde doğdu [[place/jazirat-ibn-umar|İbn Ömer Adası]], ve Yaqut'un dediği gibi, Musul'un yukarısında üç gün arayla bir kasabadır. Orada büyüdü ve alimlerinden tefsir, hadis, dilbilgisi, dil ve fıkıh çalıştı, sonra 565 Hicri yılında değişti [[place/mosul|Musul]] Ölümüne kadar orada kaldı. {cite:jami-al-usul-arnaut-2016 p. 17}
 
-**Öğretmenleri:** Nasih al-Din Sa'id ibn al-Mubarak ibn al-Dahhan al-Baghdadi, [[person/al-azdi-yahya-ibn-sadun|Abu Bakr Yahya ibn Sa'dun al-Qurtubi]] ve Abu al-Hazm Makki ibn al-Rayyan al-Nahwi al-Darir'den edebiyat eğitimi aldı. Musul'da hadisleri vaiz Abu al-Fadl Abdullah ibn Ahmad al-Tusi ve diğerlerinden öğrendi. Hac amacıyla Bağdat'a geldi ve orada Abd al-Wahhab ibn Sakina ve diğerlerinden hadis öğrendi. Daha sonra Musul'a döndü ve orada hadis rivayet etti. {cite:jami-al-usul-arnaut-2016 p. 17}
+**Öğretmenleri:** Nasih al-Din Sa'id ibn al-Mubarak ibn al-Dahhan al-Baghdadi'den edebiyat okudu ve [[person/al-azdi-yahya-ibn-sadun|Ebu Bekir Yahya bin Saadan el-Kurtubi]], ve kör dilbilgici Ebu el-Hazm Makki bin el-Rayyan; Musul'da hadisleri vaizi Ebu el-Fadl Abdullah ibn Ahmed el-Tusi ve diğerlerinden duydu. Hac için Bağdat'a gitti ve Abdülvehhab bin Sükayna ile diğerlerinden haber aldı, ardından Musul'a döndü ve orada rivayet etti. {cite:jami-al-usul-arnaut-2016 p. 17}
 
-**Divanlardaki Hizmeti:** Yaqut, kardeşi Abu al-Hasan'dan rivayet ettiğine göre, önce Sayf al-Din Ghazi ibn Mawdud'un hazinesinden sorumluydu, sonra Jazirat Ibn Umar'ın divanında görev aldı, ardından Musul'da vezir Celal al-Din al-Isfahani'nin divanında vekil olarak çalıştı, daha sonra krallığın valisi [[person/mujahid-al-din-qaymaz|Mujahid al-Din Qaymaz ile ilişki kurdu]]. Hicri 589 yılında tutuklandığında, Atabeg [[person/izz-al-din-masud|Izz al-Din Mas'ud ibn Mawdud'un hizmetine girdi]], daha sonra oğlu [[person/nur-al-din-arslan-shah|Nur al-Din Arslan Şah'ın yanında]] görev yaptı ve sonunda onun yetkililerinden biri oldu. Sultan, sağlık sorunları yaşadığı zamanlarda onu evinde ziyaret ederdi. {cite:jami-al-usul-arnaut-2016 p. 18}
+**Diwanlarda Hizmet:** Yaqut, kardeşi Ebu el-Hasan'dan, o zamanlar Cazire Diwanı olan Seyfeddin Gazi ibn Mevdud'un hazinesi olduğunu, ardından Musul Divanı'nda vezir Celaleddin el-İsfahani'nin yanında vekil olarak atandığını ve ardından [[person/mujahid-al-din-qaymaz|Mücahiddin Kaymez]] krallığın vekili. 589 Hicri'de tutuklandığında, Atabeg'in hizmetini istedi [[person/izz-al-din-masud|İzzeddin Mesud bin Mevdud]], sonra oğlu [[person/nur-al-din-arslan-shah|Nuruddin Arslan Şah]] Ta ki biri onun devleti olana kadar, sultan oturduğunda evine onu ziyaret edene kadar. {cite:jami-al-usul-arnaut-2016 p. 18}
 
-**Bakanlığı Reddetmesi:** Kendisine bakanlık görevi birden fazla kez teklif edildi, ancak yaşlı bir adam olduğunu, hayatını bilgiye adadığını ve adil olmaya çalışsa bile görevini yerine getiremeyeceğini açıklayarak reddetti. Sultanın egemenliğinin en ücra köşelerindeki bir çiftçiye haksızlık yapılırsa, bu haksızlığın kendisine atfedileceğini ve krallığın, ona yakışmayan bir baskı olmadan sürdürülemeyeceğini ekledi. Sultan onu mazur gördü ve affetti. {cite:jami-al-usul-arnaut-2016 p. 18-19}
+**Bakan olmayı reddetmesi:** Bakanlık birkaç kez teklif edildi, ancak hayatı boyunca bilgiye hizmet eden büyük bir adam olduğu için özür dileyerek reddetti. Adalet için çaba gösterseydi görevini yerine getiremeyeceğini söyledi. Eğer sultanın en ağır görevlerinde Har'a haksızlık etmiş olsaydı, hatasını ona atfederdi ve kralın ancak kendisine yakışmayan bir baskı ile dürüst olabileceğini söylerdi. Sultan onu affetti ve affetti. {cite:jami-al-usul-arnaut-2016 p. 18-19}
 
-**Hastalık ve Tecrit:** Hayatının sonlarında yatağa bağımlı hale geldiğinde, Faslı bir adam ona hazırladığı bir merhemle tedavi uyguladı ve etkisi açıkça görüldü. Bunun üzerine kardeşi [[person/ibn-al-athir-izz-al-din|İzzüldin Ali'den]] kendisini tatmin edecek bir şey vermesini ve onu göndermesini istedi; artık kendisini aramadan evine gelen prens ve sultanların arkadaşlığından kurtulduğunu söyledi. Hayatının geri kalanını özgür ve aşağılanmadan uzak bir şekilde yaşamak istediği için evinde kaldı ve 606 Hicri yılında Musul'da vefat edene kadar alimler ve prensler onu ziyaret etti. {cite:jami-al-usul-arnaut-2016 p. 19}
+**Hastalık ve izolasyon:** Hayatının son evrelerinde, Faslı bir adam ona etkisini gösteren ev yapımı bir yağ ile tedavi etti, bu yüzden kardeşine sordu [[person/ibn-al-athir-izz-al-din|Ezzedine Ali]] Ona hoşuna gittiklerini vermek ve harcamak istedi. Artık evine gelip onları aramayacakları prensler ve sultanların yanında rahat olduğunu söyledi. Hayatının geri kalanını özgür ve aşağılanmadan uzak geçirmek istedi; bu yüzden Musul'da 606 Hicri yılında ölene kadar evde alimler ve prenslerle kaldı. {cite:jami-al-usul-arnaut-2016 p. 19}
 
-**Eserleri:** Nadir hadisleri konu alan “Nihâye”, alfabetik sıraya göre sıralanmış “Eş-Şafi'i fi Şerh Müsned el-Şafi'i”, “El-İnsaf beyne'l-Keşf ve'l-Keşşaf” (Sâlebi ve ez-Zemahşerî'nin şerhlerinin birleşimi), “El-Bâdi'” ve gramer üzerine “El-Bahir fi'l-Furuk”, "Tahzib Fusul İbnü'd-Dahhan", aritmetik üzerine risaleler ve "Cami'u'l-Usul fi Ahadis el-Resul." {cite:jami-al-usul-arnaut-2016 p. 17-18}
+**Eserleri:** Bunlar arasında sözlük harflerinde nadir bulunan hadisler üzerine "El-Nihaya", "El-Şafi fi Şerh Musnad El-Şafi'i", "El-Insaf bayn El-Kaşf ve El-Kaşşaf" (El-Telebi ve El-Zemakşeri'nin tefsirlerini birleştirdiği), "El-Badi' ve "El-Bahir fi el-Furuq" dilbilgisi, "Tahdhib Fusul İbn el-Dahan", "Aritmetik İncelemeleri" ve "Cemi'l-Usul ve Hadis el-Resül" yer alır. {cite:jami-al-usul-arnaut-2016 p. 17-18}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, görkemli Ebu el-Sedat el-Mübarek bin Muhammed el-Şeybani el-Cezari, yani hadis âlimi İbn el-Athir'i 544 doğumlu Şafi hadis âlimlerinden biri olarak tanımlar. Eserleri arasında "Cami'li-Usul fi Hadis el-Resül", "El-Nihaya fi Garib el-Hadis" ve "El-Mustafa ve el-Muhtar fi el-Supa'iyya ve el-Adhkar" yer alır. Kardeşleri, 630'da ölen "Esed el-Gabah" ve "El-Kamil fi Tarikh" kitaplarının yazarı tarihçi el-İzz Ali ile 637'de ölen ve ölümünü 606 yılına tarihleyen "Methal el-Sa'ir"in yazarı yazar El-Diya Nasrallah yer alır. {cite:islamenc 108/10349}.

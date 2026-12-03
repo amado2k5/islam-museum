@@ -2,19 +2,18 @@
 id: person/ibn-wakil-al-aqlishi
 lang: tr
 source_lang: ar
-translators: ["Claude Haiku 5.5 (translator subagent), machine translation, not read by a human"]
-provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: localmodel-person-1b-translate, source: "content/ar/person/ibn-wakil-al-aqlishi.md" }
-status: { review: published }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-wakil-al-aqlishi.md}
 ---
 
 ## Özet
 
-Adı Ahmed bin Ma'add bin İsa bin Vekîl et-Tucîbî, Ebü'l-Abbas'tır; İbnü'l-Akleşî diye bilinir. {cite:al-aalam vol. 1 p. 259} Zirikli, onun hadis âlimi olduğunu, ailesinin Endülüs'teki Akleş (Uclés) kökenli olduğunu ve Dâniye'de doğup büyüdüğünü söyler. {cite:al-aalam vol. 1 p. 259} Doğuya seyahat etti, Mekke'de birkaç yıl kaldı; sonra Mağrib'e dönmek isterken Yukarı Mısır'da Kus'ta vefat etti. {cite:al-aalam vol. 1 p. 259}
+O, Ahmed ibn Ma'ad ibn İsa ibn Wakil al-Tujibi, Ebu el-Abbas, İbn al-Aqlish olarak bilinir. {cite:al-aalam vol. 1 p. 259} Al-Zarkali, kendisinin hadis alimi olduğunu, aslen Endülüs'teki İklish'ten olduğunu, Dania'da doğup büyüdüğünü söyledi. {cite:al-aalam vol. 1 p. 259} Doğu'ya seyahat etti, yıllarca Mekke yakınlarında kaldı ve Fas'a dönerek Yukarı Mısır'daki Qos'ta öldü. {cite:al-aalam vol. 1 p. 259}
 
 ## Eserleri
 
-Kitapları arasında basılmış olan «en-Necm min kelâmi seyyidi'l-Arab ve'l-Acem», «el-Gurûr min kelâmi seyyidi'l-beşer», birkaç cilt olan «Ziyâü'l-Evliyâ» ve hadis üzerine «el-Kevkebü'd-Dürrî» vardır. {cite:al-aalam vol. 1 p. 259} Ayrıca Fatiha suresi üzerine «Tefsîrü'l-Ulûm ve'l-Me'ânî» (el-Ezher'de yazma), ve Rabat kütüphanesinde Mağrib hattıyla küçük bir ciltte bulunan «el-Hakâık'ı'l-Vâdıha» adlı yazma eser vardır; mukaddimesinde bu eseri «el-Hakâık'ı'l-Vâdıha fî Şerhi'l-Bâkıyâti's-Sâlihât» diye adlandırdığını söyler. Ayrıca şiiri de vardır. {cite:al-aalam vol. 1 p. 259}
+Kitapları arasında "Al-Najm min Kalam Sayyid al-Arab wal-Ajam" (basılmış), "Al-Ghurur min Kalam Sid al-Bashar", "Diya al-Awliya" birkaç ciltte ve hadis üzerine "Al-Kawkab al-Durri" bulunmaktadır. {cite:al-aalam vol. 1 p. 259} El-Azhariyya dilinde yazılmış "Tafsir al-'Ulum wa al-Ma'ani" adlı Fatiha Suresi'nin el yazmasını ve Rabat kütüphanesinde Fas alfabesiyle düzenli bir ciltte yazılmış "Al-Haqaiq al-Wadihat" adlı bir el yazmasını kaleme aldı. Girişinde ona "Al-Haqaiq al-Wadihat fi Sharh al-Baqiyat al-Salihat" adını verdiğini söyledi. Ayrıca şiirler de yazdı. {cite:al-aalam vol. 1 p. 259}
 
-## Vefatı
+## Ölümü
 
-Zirikli vefatını 550 Hicri (1155 M.) olarak verir. {cite:al-aalam vol. 1 p. 259}
+El-Zerkali, 550 Hicri (1155) yılında öldüğünü belirtmiştir {cite:al-aalam vol. 1 p. 259}, ve Al-Shafrat tarafından 550 Hicri yılında ölenler arasında anılır {cite:shadharat-dhahab v.6 p.255}. Bu kaydın ayrıca 3 Ramazan 549 Hicri tarihli başka bir tarihi vardı; bu tarih Wikidata'dan aktarılmış ve basılı bir kaynakla desteklenmemektedir.

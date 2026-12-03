@@ -2,8 +2,8 @@
 id: person/ibn-hazm
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/ibn-hazm.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-hazm.md}
 ---
 
 ## Özet
@@ -100,3 +100,6 @@ Yaşadığı sıkıntılar arasında: Banu Hammud'un Kordoba'yı ele geçirmesiy
 
 ## "Al-Fasl" baskısının önsözünde biyografisi yer alıyor
 Abdulrahman Halife'nin çevirisi, Al-Salam Kütüphanesi'nin ilk baskısında yayımlanmıştır.[[work/al-fisal-ibn-hazm|Bölüm]]"Babası Ebu Amr Ahmed bin Sa'id ibn Hazm'ın, el-Mansur bin Ebi Amir ve oğlu el-Muzaffar'ın bakanları arasında olduğunu, İbn Hazm'ın 384 Hicri yılının son Ramazan günü şafak namazından sonra Kordoba'da doğduğunu, vezirliği önce Abd al-Rahman al-Mustadhhir'e, ardından Hişam el-Mu'ta'id'e atadığını. {cite:fisal-ibn-hazm-salam-v1 p.7} Yirmi altı yaşına geldiğinde namaz kılmayı bilmediği ve fıkıh almasının sebebinin cenazeye katılıp camiyi selamlarken eğilmeden camide oturması olduğu anlatılır. Sonra, yasak döneminde eğildi, bu da onu utandırdı ve fahhih Ebu Abdullah bin Dahun'a gitti; Dahun onun üzerine Muwatta'yı okumaya başladı. {cite:fisal-ibn-hazm-salam-v1 p.7} Hizmet yolunu terk edip kendini bilgiye adadığı, mantık öğretmeni Muhammed bin el-Hasan el-Medzaci'nin (İbn el-Kattani olarak bilinen) yanında "El-Taqrib li Hudud al-Mantiq" adlı eserini yazdığı ve benzetme ve akıl yürütmeyi reddeden Davud bin Ali'nin doktrinini benimsediği belirtilir. Oğlu Ebu Rafi' el-Fadl, eserlerinin yaklaşık dört yüz cilt olduğunu belirtmiştir. {cite:fisal-ibn-hazm-salam-v1 p.8} Kitapta bahsettiği kitaplar arasında: yirmi dört ciltlik 'Al-Issal ila Fahm al-Khisal', 'Al-Ihkam li Usul al-Ahkam', uzlaşma üzerine bir kitap 'Al-Muhalla', 'İmalık ve Siyaset', 'Etik ve Biyografiler' ve 'Kashf al-Iltibbas bayn Ashab al-Zahir wa Ahb al-Qiyas' yer alır. {cite:fisal-ibn-hazm-salam-v1 p.8} {cite:fisal-ibn-hazm-salam-v1 p.9} Ebu el-Abbas bin al-Arif'in şöyle dediği rivayet edilir: İbn Hazm'ın dili ile el-Hacac'ın kılıcı kardeşti ve rakipleri kralları ona karşı uyardı, ta ki Unba yakınlarındaki köyüne yerleşene kadar ve bazı kitapları Sevilla'da yakıldı. Şiirlerinde şöyle demiştir: 'Kağıdı yakarsan, içindekini yakma, göğsümde.' {cite:fisal-ibn-hazm-salam-v1 p.9} {cite:fisal-ibn-hazm-salam-v1 p.10} Sa'id'in 'Akhbar al-Hukama' adlı eserinde belirttiği üzere, 456 Hicri yılında Şa'ban'ın Skulk'unda öldüğü belirtilir. {cite:fisal-ibn-hazm-salam-v1 p.11}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta onun Fars kökenli, Endülüslü Kurtubi ve Prens Yezid bin Ebi Sufyan'ın özgür adamı Ebu Muhammed Ali ibn Ahmed ibn Ahmad ibn Sa'id ibn Hazm olduğu belirtilir ve onu etkileyici imam, bakan ve sanat ile bilgi ustası olarak tanımlar {cite:islamenc 108/10367}. Kartta ayrıca inancının eleştirisi, hadis anlatımı ve kitaplarında imamlara hitap etme biçimi hakkında bir eleştiri yer alıyor; burada bu eleştiri onlara herhangi bir yargı olmaksızın atfediliyor {cite:islamenc 108/10367}.
