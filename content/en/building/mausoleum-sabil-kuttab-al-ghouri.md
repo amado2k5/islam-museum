@@ -2,23 +2,18 @@
 id: building/mausoleum-sabil-kuttab-al-ghouri
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yeomans-islamic-cairo-2006, pp. 227-229"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/mausoleum-sabil-kuttab-al-ghouri.md}
 ---
-## Overview
-The khanqah, mausoleum and sabil-kuttab of Sultan [[person/qansuh-al-ghawri|Qansuh al-Ghuri]] (1503-1505) stand on the east side of al-Mu'izz street where it crosses Sharia al-Azhar, facing [[building/madrasa-of-sultan-al-ghuri|his madrasa and mosque]]; together they form a visual climax to this stretch of the street, painted by David Roberts and John Frederick Lewis. {cite:yeomans-islamic-cairo-2006 p.227} {cite:yeomans-islamic-cairo-2006 p.229}
+## Ringkasan
+Khanqah Sultan [[person/qansuh-al-ghawri|Qansuwa al-Ghuri]] dan kubahnya, jalurnya, dan bukunya (1503-1505 M) di sisi timur Jalan Al-Mu'izz di persimpangan dengan Jalan Al-Azhar, menghadap [[building/madrasa-of-sultan-al-ghuri|Sekolah dan universitasnya]], menciptakan klimaks visual untuk bagian jalan ini, digambar oleh David Roberts dan John Frederick Lewis. {cite:yeomans-islamic-cairo-2006 p.227} {cite:yeomans-islamic-cairo-2006 p.229}
 
-## The building
-At its northern corner a [[concept/sabil-kuttab|sabil-kuttab]] projects into the street on three sides; beside it steps lead to a trilobed portal and a square vestibule lit by a wooden lantern, with the mausoleum to the right and the khanqah to the left. {cite:yeomans-islamic-cairo-2006 p.229} The mausoleum once had a huge dome faced with green tiles, too ambitious to stand; it was rebuilt twice, and the last, of brick, fell early in the twentieth century, as Behrens-Abouseif notes, so the tomb now has a wooden roof. {cite:yeomans-islamic-cairo-2006 p.229}
+## Konstruksi
+Di sudut utara [[concept/sabil-kuttab|Sebuah Jalan dan Sebuah Buku]] Gerbang ini menghadap jalan dari tiga sisi, dengan tangga menuju gerbang tiga yang mengarah ke koridor persegi dengan lentera kayu, kubah di kanan, dan khanqah di kiri. {cite:yeomans-islamic-cairo-2006 p.229} Kubah tersebut ditutupi oleh kubah besar yang dilapisi ubin hijau di luar, sehingga terlalu ambisius untuk diperbaiki dan dibangun ulang dua kali. Kubah bata terakhir jatuh pada awal abad kedua puluh, seperti yang diingat oleh Bahrenz Abu Saif, dan saat ini memiliki atap kayu. {cite:yeomans-islamic-cairo-2006 p.229}
 
-## Burials
-The tomb holds al-Ghuri's son, daughters and concubine and his successor [[person/tuman-bay-ii|Tuman Bay II]], but not al-Ghuri, who died on the battlefield in Syria; Yeomans quotes Ibn Iyas marvelling that al-Ghuri spent 100,000 dinars on his madrasa expecting a magnificent tomb and ended in the wilderness. {cite:yeomans-islamic-cairo-2006 p.229}
+## Yang Dikubur
+Di dalam kubah terdapat Ibn al-Ghuri, putri-putrinya, rahasianya, dan penerusnya [[person/tuman-bay-ii|Teluk Tuman II]] Adapun al-Ghuri, ia meninggal di medan perang di Levant dan tidak dimakamkan di sana. Buku harian Ibn Iyas menceritakan bahwa al-Ghuri menghabiskan seratus ribu dinar untuk sekolahnya, percaya ia akan dimakamkan di makam besar, sehingga nasibnya terungkap. {cite:yeomans-islamic-cairo-2006 p.229}
 
-## The khanqah
-The khanqah is a large assembly hall with a mihrab for Sufi meetings, without lodgings; it now hosts cultural events of "Sufi" music and dance. {cite:yeomans-islamic-cairo-2006 p.229}
+## Khanqah
+Khanqah adalah aula pertemuan besar dengan mihrab untuk dewan Sufi tanpa kediaman, dan saat ini digunakan untuk pertunjukan budaya musik dan tari Sufi. {cite:yeomans-islamic-cairo-2006 p.229}

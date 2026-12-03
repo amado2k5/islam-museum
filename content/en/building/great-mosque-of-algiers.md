@@ -2,17 +2,12 @@
 id: building/great-mosque-of-algiers
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/newcomb-decorative-tiles-north-africa-1929, p. 27"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/great-mosque-of-algiers.md}
 ---
 ## Overview
-The Great Mosque (Jamaa el-Kebir) of [[place/algiers|Algiers]] is traditionally said to be the oldest mosque in the city. Its minbar bears a date showing that it existed in 1018, and its minaret was built by [[person/abu-tashfin-i-zayyanid|Abu Tashfin]], sultan of Tlemcen, in 1324. {cite:newcomb-decorative-tiles-north-africa-1929 p.27}
+Masjid Agung (Komunitas Al-Kabir) [[place/algiers|Algeria]] Secara tradisional dikatakan sebagai masjid tertua di kota tersebut. Minbar-nya memiliki tanggal yang menunjukkan keberadaannya pada tahun 1018, dan menara masjidnya dibangun oleh [[person/abu-tashfin-i-zayyanid|Abu Tashfin]], Sultan Tlemcen pada tahun 1324. {cite:newcomb-decorative-tiles-north-africa-1929 p.27}
 
-## Among the mosques of Algiers
-[[person/rexford-newcomb|Newcomb]] names with it the New Mosque (Jamaa el-Jedid) of the seventeenth century, and judges neither as interesting for its tilework as the old Moorish houses of the city, such as the Kasbah and the palaces of the governor-general and the archbishop, or the [[building/sidi-abderrahman-mosque-algiers|mosque of Sidi Abd al-Rahman]] with its abundant tiles. {cite:newcomb-decorative-tiles-north-africa-1929 p.27}
+## Di antara masjid-masjid di Aljazair
+[[person/rexford-newcomb|Newcombe]] Masjid Baru (Komunitas Baru) disebut masjid abad ketujuh belas, dan keduanya tidak dianggap menarik karena adanya pekerjaan ubin sendiri, seperti rumah-rumah Morrison lama di kota, seperti kasbah dan istana gubernur jenderal serta uskup agung, atau [[building/sidi-abderrahman-mosque-algiers|Masjid Sidi Abdel Rahman]] Dengan ubin-ubin yang melimpah. {cite:newcomb-decorative-tiles-north-africa-1929 p.27}

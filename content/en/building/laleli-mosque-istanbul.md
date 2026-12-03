@@ -2,14 +2,15 @@
 id: building/laleli-mosque-istanbul
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/laleli-mosque-istanbul.md}
 ---
 
-## Overview
-Laleli Cami, the "Lily Mosque", stands on the western side of the Third Hill in Istanbul; the second of the city's larger baroque buildings, it was founded by Mustafa III and built between 1759 and 1763 by Mehmet Tahir Ağa, whom Freely calls the greatest and most original of the Turkish baroque architects {cite:freely-ottoman-architecture-2011 pp.371-372}.
+## Ringkasan
+Masjid Laleli, yang disebut 'Masjid Zanbaq,' terletak di sisi barat Bukit Ketiga Istanbul; bangunan Barok terbesar kedua di kota ini. Masjid ini didirikan oleh Mustafa III dan dibangun oleh Mehmet Tahir Agha antara tahun 1759 dan 1763 M. Freili menganggapnya sebagai arsitek Barok Turki terbesar dan paling inovatif {cite:freely-ottoman-architecture-2011 pp.371-372}.
 
-## Architecture
-The mosque rises on a high terrace above a labyrinth of winding passages and vaulted shops; at the centre of the substructure, directly under the mosque, a great hall is roofed on eight enormous piers with a fountain ringed by shops and cafés — a tour de force, Freely says, by which Mehmet Tahir showed he could support his mosque virtually on nothing {cite:freely-ottoman-architecture-2011 p.372}. The mosque is of brick and stone below and stone only in the superstructure {cite:freely-ottoman-architecture-2011 p.372}.
+## Arsitektur
+Masjid ini berdiri di balkon tinggi di bawahnya terdapat labirin koridor berkelok dan toko-toko berkubah, dan di tengah infrastruktur terdapat aula besar dengan langit-langit yang ditopang oleh delapan pilar besar yang dikelilingi air mancur dan dikelilingi toko serta kafe. Freilly melihatnya sebagai tantangan arsitektur yang ingin dibuktikan Mohamed Taher bahwa ia memegang masjid hampir tanpa apa-apa {cite:freely-ottoman-architecture-2011 p.372}. Dan masjid terbuat dari bata dan batu di bagian bawah serta satu batu di bagian atas {cite:freely-ottoman-architecture-2011 p.372}.
 
 ## Interior
-The plan is an octagon inscribed in a rectangle, all but the north pair of supporting columns engaged in the walls; the walls are heavily revetted in variegated yellow, red and blue marbles, the north gallery wall carries opus sectile medallions of rare marbles and semi-precious stones — onyx, jasper, lapis lazuli — while a rectangular apse holds a sumptuous marble mihrab, a mimber of the same materials, and a Kuran kürsü of wood inlaid with mother-of-pearl {cite:freely-ottoman-architecture-2011 pp.372-373}.
+Denah aula berbentuk segi delapan di dalam persegi panjang, dan kolom-kolom yang menopang kecuali pasangan utara terintegrasi ke dalam dinding; dindingnya dilapisi marmer berbintik kuning, merah, dan biru yang memberikan efek menawan dan agak bising. Di dinding utara, terdapat mozaik batu yang berputar (Opus Siktileh) yang mengumpulkan marmer langka dan batu semi-mulia seperti oniks, giok, dan lapis lazuli, mihrab marmer mewah berbentuk persegi panjang dan mimbar serupa, serta kursi Al-Qur'an yang terbuat dari kayu yang dihiasi um al-Lu'lu'. {cite:freely-ottoman-architecture-2011 pp.372-373}.

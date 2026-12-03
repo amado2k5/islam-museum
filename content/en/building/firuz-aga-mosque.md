@@ -2,17 +2,18 @@
 id: building/firuz-aga-mosque
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/firuz-aga-mosque.md}
 ---
 
 ## Summary
-Firuz Ağa Camii is a tiny but elegant mosque on the south side of the start of Divan Yolu near the site of the ancient Hippodrome, on the road that follows the course of the Mese — Byzantine Constantinople's main thoroughfare {cite:freely-ottoman-architecture-2011 p.214-215}.
+Masjid Fairuz Agha adalah masjid kecil dan elegan di sisi selatan Yolo Diwan dekat lokasi Hippodrom kuno, yang merupakan jalan yang mengikuti monumen Messi — jalan utama Bizantium di Konstantinopel {cite:freely-ottoman-architecture-2011 p.214-215}.
 
-## The building
-Its interest outweighs its size, for it belongs to the pre-1500 'preclassical' or Bursa style: built in 1491 for Firuz Ağa, Lord High Treasurer (Hazinedarbaşı) of Beyazit II, it is of the simplest type — a square room under a windowless dome on honeycomb pendentives, with a little three-bayed porch and, unusually, the minaret on the left {cite:freely-ottoman-architecture-2011 p.215}. Firuz Ağa's tomb, a marble sarcophagus, lies on the terrace beside the mosque {cite:freely-ottoman-architecture-2011 p.215}.
+## Konstruksinya
+Pentingnya lebih besar daripada ukurannya karena merupakan salah satu masjid sebelum tahun 1500 M, yaitu bergaya 'pra-klasik' atau bursa saham: dibangun pada tahun 1491 M untuk Firuz Agha, Bendahara Agung (Perbendaharaan Darbashi), selama masa pemerintahan Bayezid II, dan tipe ini adalah yang paling sederhana — sebuah ruang persegi yang ditutupi kubah tanpa jendela pada ceruk yang saling terkait, didahului oleh portiko tiga dan menara—yang tidak biasa—di sisi kiri. {cite:freely-ottoman-architecture-2011 p.215}. Dan makam Firouz Agha berupa peti mati marmer di balkon sebelah masjid {cite:freely-ottoman-architecture-2011 p.215}.
 
 ## For young visitors
-Beside Istanbul's oldest street stands a small mosque built in 1491 by the sultan's treasurer — small, but among the city's oldest mosques.
+Di sebelah jalan tertua di Istanbul terdapat sebuah masjid kecil yang dibangun oleh Khazin Sultan pada tahun 1491 M—kecil namun salah satu masjid tertua di seluruh kota.
 
 ## Curatorial notes
-- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 214–215 (Firuz Ağa Camii).
+- المصدر المقروء: Freely, A History of Ottoman Architecture (2011)، ص214-215 (Firuz Ağa Camii).

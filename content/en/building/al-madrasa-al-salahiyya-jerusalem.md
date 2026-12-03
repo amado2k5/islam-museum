@@ -2,10 +2,11 @@
 id: building/al-madrasa-al-salahiyya-jerusalem
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/al-madrasa-al-salahiyya-jerusalem.md}
 ---
-## Summary
-The Salahiyya Madrasa in [[place/jerusalem|Jerusalem]] was founded in 588 AH (1192) by Sultan Salah al-Din in the Crusader convent and annexed Church of Saint Anne, after he recovered the city, converting the complex into a college for Shafi'i scholars. {cite:archnet} {cite:tarikh-islam-hasan-ibrahim}
+## Ringkasan
+Sekolah Al-Salihiyah di [[place/jerusalem|Yerusalem]] Gereja ini didirikan pada tahun 588 H (1192) oleh Sultan Salah al-Din di Biara Tentara Salib dan menggabungkan Gereja Santo Hana setelah ia merebut kembali kota tersebut, mengubah kompleks tersebut menjadi perguruan tinggi untuk ulama Syafi (Syafi). {cite:archnet} {cite:tarikh-islam-hasan-ibrahim}
 
-## History
-The Crusaders built the site as a church and convent in the twelfth century; Salah al-Din made it a teaching endowment, appointed masters and students, and endowed it with property. It kept its religious and teaching role for centuries — one of the first Ayyubid endowments in Jerusalem after its recovery. {cite:tarikh-islam-hasan-ibrahim} {cite:tei-epigraphie}
+## Sejarah
+Para Tentara Salib membangun situs ini sebagai gereja dan biara pada abad kedua belas; Salah al-Din menjadikannya dana abadi pendidikan, menunjuk guru dan murid, serta memberinya properti. Ia mempertahankan peran keagamaan dan pendidikannya selama berabad-abad—dan menjadi salah satu dana Ayyubiyah paling awal di Yerusalem setelah restorasi. {cite:tarikh-islam-hasan-ibrahim} {cite:tei-epigraphie}

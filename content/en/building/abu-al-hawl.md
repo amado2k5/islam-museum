@@ -2,18 +2,19 @@
 id: building/abu-al-hawl
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/abu-al-hawl.md}
 ---
 ## Overview
-The Sphinx is a huge statue near the Great Pyramid at [[place/al-ahram-giza|the Pyramids of Giza]], in a low area to the east. Ibn Fadl Allah al-Umari describes it as an eyewitness. {cite:umari-masalik-1924 p.238}
+Sphinx adalah patung besar di dekat Piramida Besar pada [[place/al-ahram-giza|Piramida Giza]], di daerah rendah di sebelah timur. Ibn Fadlallah al-Omari menggambarkannya sebagai saksi mata. {cite:umari-masalik-1924 p.238}
 
-## Al-Umari's description
-Only its head and neck show above the ground; it looks like the head of an Abyssinian monk wearing a hood. Its face has a red colouring that has lasted through the ages. {cite:umari-masalik-1924 p.238}
+## Deskripsi Al-Omari
+Hanya kepala dan lehernya yang tampak di atas tanah; ia tampak seperti kepala seorang biksu Ethiopia yang mengenakan jilbab. Wajahnya berwarna merah yang bertahan sepanjang zaman. {cite:umari-masalik-1924 p.238}
 
-Al-Umari says that if it stood up, its height would not be less than twenty cubits. {cite:umari-masalik-1924 p.238}
+Al-Omari mengatakan bahwa jika ia berdiri, tingginya tidak akan turun di bawah dua puluh hasta. {cite:umari-masalik-1924 p.238}
 
-## What is said about it
-It is said to be a talisman that keeps sand from the cultivated land, since it stands at the edge of the sand on the side of the farmland. This is a report attributed to al-Umari with the words "it is said". {cite:umari-masalik-1924 p.238}
+## Apa yang dikatakan tentang dia
+Dikatakan sebagai jimat yang melindungi pasir dari lahan pertanian, karena berdiri di tepi pasir di sisi lahan pertanian. Ini adalah laporan yang dikaitkan dengan Al-Omari dengan frasa "Telah diucapkan." {cite:umari-masalik-1924 p.238}
 
-## What is not covered here
-An additional source is needed for the statue's history and its builder, and for what scholars have argued about it.
+## Apa yang tidak disebutkan di sini
+Sumber tambahan diperlukan untuk sejarah dan konstruksi patung tersebut, serta apa yang telah diperdebatkan oleh para sarjana tentangnya.

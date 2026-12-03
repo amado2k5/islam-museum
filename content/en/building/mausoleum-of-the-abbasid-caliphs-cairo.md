@@ -2,22 +2,17 @@
 id: building/mausoleum-of-the-abbasid-caliphs-cairo
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yeomans-islamic-cairo-2006, pp. 121-123"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/mausoleum-of-the-abbasid-caliphs-cairo.md}
 ---
-## Overview
-The Mausoleum of the Abbasid Caliphs, in the precincts of the [[building/sayyida-nafisa-mosque|Sayyida Nafisa]] mosque, is attributed to the Ayyubid period; its oldest inscribed cenotaph is that of Abu Nadla, the caliph's envoy, who died in 1242, which may be the building's date. {cite:yeomans-islamic-cairo-2006 p.121} Creswell suggested it was built for him, which is uncertain; its scale suggests a royal tomb, and it has been proposed that it was meant for al-Adil II, deposed by al-Salih in 1240; Yeomans thinks it reasonably certain that it was not built for the Abbasid caliphs. {cite:yeomans-islamic-cairo-2006 p.121}
+## Ringkasan
+Kubah Khalifah Abbasiyah di Rehab Mashhad [[building/sayyida-nafisa-mosque|Nona Nafisa]] Sebuah monumen yang dikaitkan dengan era Ayyubid, kronik tertua di dalamnya adalah tentang Abu Nadhla, utusan khalifah, yang meninggal pada tahun 1242 M, dan ini mungkin tanggal kubah tersebut. {cite:yeomans-islamic-cairo-2006 p.121} Cresswell menyarankan bahwa kubah itu dibangun untuknya, yang tidak pasti; ukurannya menunjukkan kubah kerajaan, dan dikatakan mungkin disiapkan untuk Al-Adil II, yang digulingkan oleh al-Salih Ayyub pada tahun 1240 M; menurut Youmans, lebih mungkin bahwa kubah itu tidak dibangun untuk khalifah Abbasiyah. {cite:yeomans-islamic-cairo-2006 p.121}
 
-## Who lies there
-After the Mongol sack of Baghdad in 1258, [[person/baybars|Baybars]] revived a nominal caliphate in Cairo by installing al-Mustansir in 1261; he and his successors lent the Mamluk regime religious prestige without political power. {cite:yeomans-islamic-cairo-2006 p.121} {cite:yeomans-islamic-cairo-2006 p.122} The earliest datable caliphal burial is al-Wathiq's in 1341; earlier, the most significant are Baybars's sons Anas Bay (d. 1266) and Umar (d. 1269). {cite:yeomans-islamic-cairo-2006 p.122}
+## Siapa yang terkubur di dalamnya
+Setelah Baghdad jatuh ke tangan Mongol pada tahun 1258 M, ia bangkit kembali [[person/baybars|Baybars]] Sebuah kekhalifahan nominal di Kairo dengan kedatangan al-Mustansir pada tahun 1261 M, dan ia serta penerusnya menjadi simbol yang memberikan status keagamaan kepada negara Mamluk tanpa otoritas politik. {cite:yeomans-islamic-cairo-2006 p.121} {cite:yeomans-islamic-cairo-2006 p.122} Pemakaman paling awal seorang khalifah adalah pemakaman al-Wathiq pada tahun 1341 M. Pemakaman terpenting sebelum beliau adalah putra-putra Baybars Anas Bey (wafat 1266 M) dan Umar (wafat 1269 M). {cite:yeomans-islamic-cairo-2006 p.122}
 
-## Building and decoration
-The composition closely resembles the tomb of [[building/shajarat-al-durr-tomb|Shajar al-Durr]]: a cube under a keel-profiled dome with a stepped zone of transition pierced on each side by three windows; each outer wall has three keel-arched recesses with rosettes and strapwork, with doors in the centre except on the qibla side, marked by the mihrab salient. {cite:yeomans-islamic-cairo-2006 p.122} Inside are fluted keel-arched panels in the Fatimid sunrise manner, lined with muqarnas and set in lace-like stucco arabesque framed by Kufic, with stucco and stained-glass windows above, and a dome and zone of transition painted with medallions, inscriptions and scrolls in red, yellow, dark blue and white. {cite:yeomans-islamic-cairo-2006 p.123}
+## Konstruksi dan dekorasi
+Strukturnya menyerupai kubah [[building/shajarat-al-durr-tomb|Shajar al-Durr]]: Sebuah kubus yang di atasnya terdapat kubah dengan bagian yang pecah dan area transisi bertingkat, di setiap sisinya terdapat tiga jendela, setiap dinding luar dengan tiga lengkungan dengan lengkungan pecah, roset, dan kepang, serta di tengahnya pintu kecuali dinding qibla tempat mihrab menonjol. {cite:yeomans-islamic-cairo-2006 p.122} Di dalamnya, terdapat panel dengan lengkungan bertulang patah seperti sinar matahari terbit bergaya Fatimiyah, dilapisi muqarna, dibingkai dengan arabesque plester seperti renda, dan pita kufik, di atasnya terdapat jendela kaca patri plester. Kubah dan area transisi dicat dengan cangkir, prasasti, dan cabang berwarna merah, kuning, biru tua, dan putih. {cite:yeomans-islamic-cairo-2006 p.123}
 
-The decoration is thought to be Baybars's work, though its delicacy is unlike the severity of his Cairo mosque; it may honour his sons or, as Hillenbrand suggests, be "an act of piety on behalf of the resuscitated caliphate", making the tomb, like al-Shafi'i's, an endorsement of Sunni orthodoxy by the new Mamluk regime. {cite:yeomans-islamic-cairo-2006 p.123} Yeomans calls it a transitional building, built under the Ayyubids and given new meaning under the Mamluks. {cite:yeomans-islamic-cairo-2006 p.123}
+Dipercaya bahwa dekorasi ini adalah karya Baybars, meskipun kehalusannya tidak menyerupai ketegasan Masjid Kairo; mungkin untuk menghormati kedua putranya, atau seperti yang disarankan Hillebrand, "sebuah tindakan saleh atas nama Khalifah yang masih hidup," sehingga kubah ini, seperti mausoleum Shafi'i, merupakan tanda dukungan negara Mamluk baru terhadap sekte Sunni. {cite:yeomans-islamic-cairo-2006 p.123} Yumanz menganggapnya sebagai struktur transisi yang dibangun selama era Ayyubiyah dan memperoleh makna baru selama era Mamluk. {cite:yeomans-islamic-cairo-2006 p.123}

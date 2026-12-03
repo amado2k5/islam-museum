@@ -2,20 +2,15 @@
 id: building/qadam-sharif-mosque-delhi
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/seema-khan-mosque-architecture-firuzshah-tughlaq-2011, printed pp. 75, 95, 111"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/qadam-sharif-mosque-delhi.md}
 ---
 ## Overview
-The Qadam Sharif shrine lies between Paharganj and the Qutb road in Delhi, in the locality known as Nabi Karim. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 introduction} {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 75} Its large square tomb is believed to have been built by [[person/firuz-shah-tughluq|Firuz Shah Tughluq]] for himself, and used instead for his son Prince Fath Khan, who died before him. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 75} Tradition says that his spiritual guide [[person/jahaniyan-jahangasht|Makhdum Jahaniyan Jahangasht]] brought from Mecca at his order a stone bearing the Prophet's footprint (*qadam*), which was placed at Fath Khan's grave; the sultan then built a mosque and a school and enclosed the tomb within high battlemented walls. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 75} The author dates the tomb, mosque, madrasa and tank to 1374. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 introduction}
+Makam Holy Foot terletak di antara Pahar Ganj dan Jalan Qutb di Delhi, di lingkungan yang dikenal sebagai Nabi Karim. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 introduction} {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 75} Dipercaya bahwa makam persegi besar di dalamnya dibangun olehnya [[person/firuz-shah-tughluq|Feroz Shah menutup]] untuk dirinya sendiri. Ketika putranya Pangeran Fath Khan meninggal, ia menguburkannya di sana. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 75} Dan novel itu mengatakan bahwa pemandunya [[person/jahaniyan-jahangasht|Al-Makhdoom Jahaniyan Jahangasht]] Ia membawa sebuah batu yang memuat jejak kaki Nabi atas perintahnya dari Mekah, yang diletakkan di dekat makam Fath Khan. Kemudian Sultan membangun sebuah masjid dan sekolah serta mengelilingi makam dengan tembok tinggi dengan balkon. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 75} Penulis memperkirakan pembangunan mausoleum, masjid, sekolah, dan kolam pada tahun 1374. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 introduction}
 
-## Architecture
-The mosque is in the Firuzian style, counted among Khan-i Jahan's mosques, and stands some fifteen yards from the shrine inside the enclosure. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 75} It is strongly built of rubble and mortar, three bays wide on the façade and two bays deep, the compartments covered by vaults. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 75} North of the central mihrab is a pulpit, and next to it a small space about a yard square fenced by a wall four feet high; on the centre of the roof stands a red-stone *chhatri* from which the call to prayer was given. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 75}
+## Bangunannya
+Masjid ini bergaya turkis, salah satu masjid milik Khan Jahan, dan berdiri sekitar lima belas yard dari makam di dalam tembok. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 75} Ini adalah struktur kokoh yang terbuat dari reruntuhan dan semen, dengan tiga bagian dan dua bagian dalam, beratap dengan kubah. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 75} Di utara mihrab tengah terdapat sebuah minbar, dan di sebelahnya terdapat area kecil sekitar satu yard persegi yang dikelilingi oleh penghalang setinggi empat kaki. Di atap masjid di tengah terdapat payung batu merah (chatri) yang digunakan untuk berdoa. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 75}
 
-## Its state
-The mosque is now in ruins; the author photographed its gateway, which has no arch but two pillars carrying a straight stone beam, and the good stone of its fabric lying scattered about. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 95} {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 111}
+## Situasi saat ini
+Masjid saat ini berada dalam reruntuhan, dan penulis menggambarkan gerbangnya, yang tidak memiliki lengkungan melainkan dua kolom yang di atasnya terdapat ambang batu lurus, dengan batu-batu halus tersebar di sekitarnya. {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 95} {cite:seema-khan-mosque-architecture-firuzshah-tughlaq-2011 p. 111}

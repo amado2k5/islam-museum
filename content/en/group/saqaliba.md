@@ -2,14 +2,15 @@
 id: group/saqaliba
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/saqaliba.md}
 ---
 ## Overview
-The Saqaliba are peoples whom al-Mas'udi says those who know the lore make descendants of Mar ibn Yafith ibn Nuh. Their dwellings lie in the north until they reach the Maghrib. {cite:muruj-al-dhahab p.355-356}
+Orang Slavia adalah sebuah bangsa yang dikatakan Al-Mas'udi bahwa mereka yang mengetahui legenda dianggap sebagai keturunan Mar, putra Yefet dan Nuh. Tempat tinggal mereka terletak di utara hingga mencapai Maghreb. {cite:muruj-al-dhahab p.355-356}
 
-## Their kinds and kings
-They are different kinds with wars between them, and they have kings. Some of them follow Christianity according to the Jacobite view, and some are pagans who know nothing of the laws. Among their kinds he names Walinana, Istabrana, Dalawna, Namjin, Manabin, Sartin and others. {cite:muruj-al-dhahab p.355-356}
+## Jenis dan Raja Mereka
+Mereka adalah tipe yang berbeda dengan perang di antara mereka, dan mereka memiliki raja. Beberapa mengikuti Kekristenan menurut pandangan Jacobite, sementara yang lain adalah kaum pagan yang tidak tahu tentang hukum. Di antara jenisnya adalah Walenana, Estabrana, Dalawna, Namjin, Manapin, Sartin, dan lainnya. {cite:muruj-al-dhahab p.355-356}
 
-Among their kings he names the king of al-Dayr, whose cities are visited by Muslim merchants, and the king of the Awanij, who fights the Romans, the Franks and [[group/nukaburd|the Nukaburd]]. {cite:muruj-al-dhahab p.355-356}
+Di antara raja-raja mereka adalah raja biara, yang kotanya dikunjungi oleh pedagang Muslim, dan raja Awanij, yang berperang melawan Romawi dan Franka, dan [[group/nukaburd|Nukaboard]]. {cite:muruj-al-dhahab p.355-356}
 
-He describes houses they revered in their lands and what was in them of idols. {cite:muruj-al-dhahab p.543}
+Buku ini menggambarkan rumah-rumah yang mereka hormati di tanah mereka dan berhala di dalamnya. {cite:muruj-al-dhahab p.543}

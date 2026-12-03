@@ -2,23 +2,24 @@
 id: group/yufid-tv
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/yufid-tv.md}
 ---
-## Summary
-Yufid.TV is the flagship channel of the Yufid Network, an Indonesian dawah media network formed in Yogyakarta in 2009 and run by the Yufid Network foundation (Yayasan Yufid Network), legally registered on 27 October 2014. The network produces Islamic teaching videos at scale — more than a hundred a month, according to a 2025 study — across its Yufid.TV, Yufid EDU and Yufid Kids channels, whose subscribers together pass 6.7 million; the flagship channel alone counted about 4.24 million subscribers by vidIQ's count read on 3 November 2026, a dated platform figure. {cite:islam-futura-yufid-2025} {cite:unisba-yufid-tv-proceedings} {cite:youtube-yufid}
+## Ringkasan
+UVID TV adalah saluran utama jaringan UVID, sebuah jaringan media advokasi Indonesia yang didirikan di Yogyakarta pada tahun 2009 dan dikelola oleh Yayasan Jaringan UVID (Yayasan UVID Network), yang secara resmi terdaftar pada 27 Oktober 2014. Jaringan ini memproduksi klip edukasi Islam secara luas—lebih dari seratus klip per bulan, menurut sebuah studi yang diterbitkan pada 2025—melalui UVID TV, UVID Edu, dan UVID Kids, yang memiliki total basis pelanggan lebih dari 6,7 juta; saluran utama saja memiliki sekitar 4,24 juta pelanggan menurut penghitung vidIQ yang dibaca pada 3 November 2026, angka dari platform sejarawan. {cite:islam-futura-yufid-2025} {cite:unisba-yufid-tv-proceedings} {cite:youtube-yufid}
 
-## Origins
-The network grew out of the Salafi student movement at Gadjah Mada University in Yogyakarta: its founders were IT-department alumni who had met at Salafi campus lectures run by the al-Atsari Islamic Education Foundation (YPIA), and their first project, in 2009, was the yufid.com search engine, which restricted its results to approved Salafi sources, run from a modest office north of central Yogyakarta. {cite:inside-indonesia-yufid} The channel project dates to June 2009, and the foundation that now runs the network, based in Sleman in the Special Region of Yogyakarta, was legally registered in 2014 with the stated mission of spreading Islamic teaching according to the understanding of the Prophet and his companions. {cite:unisba-yufid-tv-proceedings}
+## Asal Usul
+Jaringan ini berasal dari gerakan mahasiswa Salafi di Universitas Gaja Mada di Byogyakarta: para pendirinya adalah lulusan Departemen Teknologi Informasi yang bertemu dalam kuliah universitas Salafi yang diselenggarakan oleh Yayasan Arkeologi untuk Pendidikan Islam (YPIA). Proyek pertama mereka pada tahun 2009 adalah mesin pencari yufid.com, yang mengumpulkan hasilnya dari sumber Salafi yang dapat diandalkan, dikelola dari sebuah kantor kecil di utara-tengah Yogyakarta. {cite:inside-indonesia-yufid} Proyek kanal ini berasal dari Juni 2009, dan institusi yang mengelola jaringan saat ini, yang berbasis di Suleiman, Distrik Khusus Yogyakarta, terdaftar secara resmi pada tahun 2014 dengan misi yang dinyatakan untuk menyebarkan pendidikan Islam guna memahami Nabi dan para sahabatnya. {cite:unisba-yufid-tv-proceedings}
 
-## Channels and platforms
-Beside the main Yufid.TV channel, the network runs the Yufid EDU education channel and the Yufid Kids children's channel, and consultation platforms such as KonsultasiSyariah.com, where written fatwa-style answers accompany the video output. {cite:islam-futura-yufid-2025} {cite:inside-indonesia-yufid} A 2016 academic study of Indonesian Salafi media also records that Yufid TV, like Rodja TV, operated under the management umbrella of KPMI, the Indonesian Muslim Entrepreneurs Community. {cite:archipel-salafi-dakwah-radio}
+## Saluran dan Platform
+Selain saluran utama YouFeed TV, jaringan ini mengoperasikan saluran edukasi YouFeed Edu dan saluran YouFeed Kids untuk anak-anak, serta platform konsultasi seperti KonsultasiSyariah.com, di mana jawaban tertulis dalam format fatwa disertai dengan produksi visual. {cite:islam-futura-yufid-2025} {cite:inside-indonesia-yufid} Sebuah studi akademik yang diterbitkan pada tahun 2016 oleh media Salafi Indonesia menyatakan bahwa UFID TV, seperti Rodja TV, beroperasi di bawah payung KPMI, komunitas bisnis Muslim di Indonesia. {cite:archipel-salafi-dakwah-radio}
 
-## Orientation
-Scholars describe Yufid as a media platform affiliated with the Salafi movement in Indonesia, and its output presents hadith and Qur'an teaching in that frame; the museum records this as the network's documented orientation, stated factually, and not as a ruling on any individual associated with it. {cite:islam-futura-yufid-2025} {cite:inside-indonesia-yufid}
+## Orientasi
+Para peneliti menggambarkan Yufid sebagai platform media yang berafiliasi dengan gerakan Salafi di Indonesia, menawarkan pendidikan Hadis dan Al-Qur'an dalam kerangka tersebut; museum mencatat ini sebagai orientasi jaringan yang terdokumentasi, dinyatakan secara objektif, bukan sebagai penilaian terhadap individu yang terkait dengannya. {cite:islam-futura-yufid-2025} {cite:inside-indonesia-yufid}
 
-## References
-- Chris Chaplin, "Islamic cyber-activism: Salafi media in Indonesia", Inside Indonesia, as read on 4 November 2026. {cite:inside-indonesia-yufid}
-- Jurnal Ilmiah Islam Futura 25(1), February 2025, study of Yufid's hadith dawah, as read on 4 November 2026. {cite:islam-futura-yufid-2025}
-- Universitas Islam Bandung conference proceedings, study of Yufid TV Shorts viewers, as read on 4 November 2026. {cite:unisba-yufid-tv-proceedings}
-- Sunny Lie, "Salafi Dakwah Radio: A Contest for Religious Authority", Archipel 91 (2016), as read on 4 November 2026. {cite:archipel-salafi-dakwah-radio}
-- Yufid.TV, YouTube channel (@yufid), checked 4 November 2026. {cite:youtube-yufid}
+## Referensi
+- Chris Chaplin, "Aktivisme Islam di Internet: Media Salafi di Indonesia," Inside Indonesia, sebagaimana dibaca pada 4 November 2026. {cite:inside-indonesia-yufid}
+- Journal of Islamic Sciences "Futura" 25(1), Februari 2025, Studi tentang Panggilan Hadis Ilahi, sebagaimana dibacakan pada 4 November 2026. {cite:islam-futura-yufid-2025}
+- Prosiding konferensi Universitas Islam Bandung, sebuah studi tentang penonton UVTV Shorts, seperti yang dibacakan pada 4 November 2026. {cite:unisba-yufid-tv-proceedings}
+- Sani Lee, "Radio Da'wah Salafi: Perjuangan untuk Otoritas Agama," Archipelago 91 (2016), sebagaimana dibacakan pada 4 November 2026. {cite:archipel-salafi-dakwah-radio}
+- UFC TV, saluran YouTube (@yufid), dicek pada 4 November 2026. {cite:youtube-yufid}

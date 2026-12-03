@@ -2,10 +2,11 @@
 id: building/dar-al-baida-fustat
 lang: en
 source_lang: ar
-translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/dar-al-baida-fustat.md}
 ---
 ## Overview
-Ibn Abd al-Hakam says that Abd al-Rahman ibn Udays al-Balawi laid out the White House; others say it was an open court in front of the mosque and the house of [[person/amr-ibn-al-as|Amr ibn al-As]], where the Muslims' horses stood at the mosque door. {cite:futuh-misr-amir-1999 p. 152}
+Ibn Abd al-Hakam mengatakan bahwa Abd al-Rahman ibn al-'Adis al-Balawi mengatur Gedung Putih; yang lain mengatakan itu adalah lapangan terbuka di depan masjid dan sebuah rumah [[person/amr-ibn-al-as|Amr ibn al-As]], di mana kuda-kuda Muslim berdiri di gerbang masjid. {cite:futuh-misr-amir-1999 p. 152}
 
-## Marwan's house
-When [[person/marwan-ibn-al-hakam|Marwan ibn al-Hakam]] came to Egypt in the year 65 he built it as his own house, saying a caliph should not be in a land where he had no house, and it was built for him in two months. {cite:futuh-misr-amir-1999 p. 152} An addition in one manuscript says it was built in forty days and that it collapsed all at once in the days of al-Mahdi, a full hundred years later. {cite:futuh-misr-amir-1999 p. 152}
+## Rumah Marwan
+Ketika [[person/marwan-ibn-al-hakam|Marwan bin Al-Hakam]] Ia datang ke Mesir pada tahun 65 H dan membangunnya sebagai rumahnya sendiri, dengan mengatakan bahwa khalifah tidak boleh berada di tanah yang tidak memiliki rumah, dan ia membangun rumah itu dalam dua bulan. {cite:futuh-misr-amir-1999 p. 152} Sebuah naskah menambahkan bahwa bangunan ini dibangun dalam empat puluh hari dan runtuh sekaligus pada masa Mahdi, setelah seratus tahun penuh. {cite:futuh-misr-amir-1999 p. 152}

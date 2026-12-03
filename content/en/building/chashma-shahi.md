@@ -2,17 +2,12 @@
 id: building/chashma-shahi
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/brookes-gardens-of-paradise-1987, pp. 146-147"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/chashma-shahi.md}
 ---
 ## Overview
-The Chashma Shahi ("Royal Spring") is a small garden on the mountainside above Lake Dal, built round a renowned spring; [[person/john-brookes|Brookes]]'s plan dates it to 1632 and attributes it to [[person/shah-jahan-mughal|Shah Jahan]]. {cite:brookes-gardens-of-paradise-1987 p.146} {cite:brookes-gardens-of-paradise-1987 p.147}
+Shashma Shahi ("Mata Air Kerajaan") adalah taman kecil di lereng gunung di atas Danau Dal, dibangun mengelilingi sebuah mata air terkenal; [[person/john-brookes|Brooks]] Rencana gereja ini berasal dari tahun 1632 dan dikaitkan dengan [[person/shah-jahan-mughal|Shah Jahan]]. {cite:brookes-gardens-of-paradise-1987 p.146} {cite:brookes-gardens-of-paradise-1987 p.147}
 
-## Water and terraces
-The spring rose through a marble lotus basin in a pavilion at the top of the garden, the private zenana garden, flowed to a regular tank with a single jet, then into a central pavilion (now removed) to drop at once down a steep narrow chadar into a fountained pool in the lowest garden, the water descending over three levels in all. Brookes judges that without the central pavilion the garden has lost its point. {cite:brookes-gardens-of-paradise-1987 p.146} {cite:brookes-gardens-of-paradise-1987 p.147} Above it on the mountain stands the [[building/pari-mahal-srinagar|Pari Mahal]]. {cite:brookes-gardens-of-paradise-1987 p.157}
+## Air dan teras
+Mata air naik melalui baskom teratai marmer di sayap atas taman, taman pribadi Zenana, mengalir ke kolam biasa dengan satu jet, lalu ke sayap tengah (sekarang dihapus), yang langsung jatuh dari gudang sempit dan curam ke kolam air mancur di taman paling bawah, di mana air mengalir di tiga tingkat. Brooks berargumen bahwa tanpa sayap tengah, taman telah kehilangan tempatnya. {cite:brookes-gardens-of-paradise-1987 p.146} {cite:brookes-gardens-of-paradise-1987 p.147} Di atasnya berdiri di atas gunung [[building/pari-mahal-srinagar|Bari Mahal]]. {cite:brookes-gardens-of-paradise-1987 p.157}

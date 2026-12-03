@@ -2,16 +2,17 @@
 id: building/kahf-jibril-qasyun
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/kahf-jibril-qasyun.md}
 ---
 ## Overview
-A mosque in a cave on Mount Qasyun in [[place/damascus|Damascus]], called the Cave of Gabriel. {cite:umari-masalik-1924 p. 209}
+Sebuah masjid di sebuah gua di Gunung Qasioun [[place/damascus|Damaskus]], disebut Gua Gabriel. {cite:umari-masalik-1924 p. 209}
 
-## Its construction
-Abu al-Faraj Muhammad ibn Abd Allah ibn al-Mu'allim began building it in 370 AH. The report says that he saw Gabriel in a dream, ordering him to build a mosque in which God would be prayed to and remembered. {cite:umari-masalik-1924 p. 209}
+## Konstruksi
+Abu al-Faraj Muhammad ibn Abdullah ibn al-Mu'allim mulai membangunnya pada tahun 370 H. Narasi mengatakan ia melihat Gabriel dalam mimpi dan memerintahkannya membangun masjid di mana Tuhan akan berdoa dan mengenang. {cite:umari-masalik-1924 p. 209}
 
-## Its description
-Al-Umari describes it as a spacious mosque, paved with white marble, with all its columns of marble. He adds that it is never without the presence of the righteous, and is kept full of remembrance. {cite:umari-masalik-1924 p. 209}
+## Deskripsi
+Al-Omari menggambarkannya sebagai masjid luas yang dilapisi marmer putih, dengan semua kolom marmer. Ia menambahkan bahwa masjid ini tidak pernah kosong dari orang-orang benar dan tetap penuh kenangan. {cite:umari-masalik-1924 p. 209}
 
-## What needs a source
-The dream is a report transmitted by al-Umari alone, and it needs an additional source.
+## Apa yang membutuhkan sumber
+Mimpi itu adalah laporan yang disampaikan oleh Al-Omari sendiri dan memerlukan sumber tambahan.
