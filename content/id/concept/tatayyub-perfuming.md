@@ -2,8 +2,8 @@
 id: concept/tatayyub-perfuming
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/tatayyub-perfuming.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/tatayyub-perfuming.md}
 ---
 ## Ringkasan
 Parfum adalah parfum, sedangkan parfum adalah aroma yang menyenangkan, seperti musk, kamper, atau mawar. Makna aslinya adalah 'saniyyah'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5337}
@@ -39,3 +39,6 @@ Wanita yang bercerai dilarang tiga kali menurut Hanafi karena ihdad adalah kewaj
 
 ## Rujukan
 Kemudian dimulai entri "Terbang" (hlm.5346). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5346}
+
+## Dalam Ensiklopedia Konten Islam
+'Tabqa' mendefinisikan 'tayib' sebagai parfum dan apa pun yang memiliki aroma yang menyenangkan dan menyenangkan. Ia membaginya menjadi maskulin adalah yang menyembunyikan efeknya dan aromanya terlihat, seperti angin, mawar, dan melati, dan feminin adalah yang menunjukkan warna dan efeknya serta sangat terkait dengan apa yang sangat melekat padanya, seperti musk, kamper, dan saffron. Dan ingat bahwa asal-usul kata ini menunjukkan kebalikan dari 'jahat' {cite:islamenc 105/1677}.

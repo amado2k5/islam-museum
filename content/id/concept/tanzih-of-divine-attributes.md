@@ -2,20 +2,20 @@
 id: concept/tanzih-of-divine-attributes
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/tanzih-of-divine-attributes.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/tanzih-of-divine-attributes.md}
 ---
 ## Ringkasan
-Al-Shaarawi menyatakan bahwa sifat-sifat Tuhan diambil sebagaimana mereka tampak tentang Dia, sambil menyangkal kesamaan {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1074}.
+Al-Sharawi percaya bahwa sifat-sifat yang diceritakan Tuhan tentang diri-Nya diambil sebagaimana disebutkan, sambil menyangkal kesamaan apapun {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1074}.
 
-## Kehidupan dan Pembicaraan
-Dia berkata bahwa Allah memiliki kehidupan dan kita memiliki hidup, karena hidup-Nya adalah inheren dan hidup kita dianugerahi dengan hidup, sehingga tidak dapat diukur berdasarkan hidup. Demikian pula, firman-Nya, kemuliaan bagi-Nya, tidak seperti kita, dan Dia mengajarkan Rasul-Nya dengan cara {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1074} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1075}.
+## Kehidupan dan Wacana
+Dia berkata bahwa Allah memiliki hidup dan kita memiliki hidup, tetapi Dia diperlukan dan diberikan kepada kita, jadi firman kita bukan ukuran bagi-Nya. Demikian pula, firman-Nya tidak seperti kita, dan Dia dapat memberitahu Rasul-Nya dengan cara apa pun {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1074} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1075}.
 
-## Leveling
-Ia seperti makanan yang bervariasi sesuai dengan status tuan rumah di meja makan. Jika deskripsi di antara manusia berbeda-beda, maka Tuhan lebih layak untuk transendensi, dan pengangkatan-Nya tidak seperti manusia {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1074}.
+## Esteva
+Ia memberikan gambaran sebuah makanan, yang kualitasnya bervariasi sesuai dengan pangkat tuan rumah. Jika deskripsi berbeda di antara manusia, maka Tuhan lebih pantas dinyatakan bebas dari kesamaan, sehingga keteguhannya tidak seperti duduk manusia {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1074}.
 
 ## Waktu dan Tempat
-Ia percaya bahwa 'kapan' dan 'di mana' termasuk dalam deskripsi peristiwa, sehingga tidak disebutkan tentang Tuhan, karena itu bukan peristiwa {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1103}.
+Ia percaya bahwa "kapan" dan "di mana" adalah bagian dari peristiwa dan tidak berlaku bagi Tuhan, yang bukanlah sebuah peristiwa {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1103}.
 
 ## Apa yang belum ditinjau
-Ini adalah pembacaan Al-Shaarawi tentang transendensi. Dia tidak mengulas kitab-kitab kredo, opini akademis, atau siapa pun selain Ahl al-Sunnah.
+Ini adalah kisah Al-Sha'rawi tentang transendensi. Tidak ada teks doktrinal, pendapat akademis, atau sudut pandang non-Sunni yang pernah diperiksa.

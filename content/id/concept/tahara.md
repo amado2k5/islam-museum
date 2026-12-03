@@ -2,8 +2,8 @@
 id: concept/tahara
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/concept/tahara.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/tahara.md}
 ---
 ## Ringkasan
 Kemurnian, dalam istilah yurisprudensi, adalah menghilangkan kotoran dan menghilangkan kotoran dengan air atau dengan wudhu kering. {cite:ibn-rajab-jami-ulum-hikam p.489} Dalam edisi keduanya, Ensiklopedia Islam menggambarkan kata ini sebagai sumber verbal yang menunjukkan kebersihan atau bebas dari kotoran, dan judul ini digunakan untuk membahas isu-isu sistem ritual. {cite:encyclopaedia-of-islam-2 vol. 10 p. 114} Artikel tersebut menegaskan bahwa kebersihan dimaksudkan dalam arti simbolis dan ritualistik, bukan dalam arti kesehatan, tidak peduli apa yang diklaim beberapa pembela. {cite:encyclopaedia-of-islam-2 vol. 10 p. 114}
@@ -36,3 +36,6 @@ Pemurnian dalam hadits yang sama disertai dengan skala pujian, cahaya doa, bukti
 
 ## Dalam seri "Peradaban Nabi" karya Zaghloul Al-Najjar
 membuat [[person/zaghloul-el-naggar|Zaghloul Al-Najjar]] dalam [[work/el-hadara-el-nabaouia|Peradaban Nabi]] Perintah untuk menggunakan miswak adalah perpanjangan dari kemurnian fisik dan spiritual. Ia mengatakan bahwa kemurnian fisik tubuh, pakaian, sandal, dan tempat—baik di masjid, tempat tinggal, maupun kantor—adalah pintu masuk menuju kemurnian spiritual dan membantu dalam kerendahan hati dalam shalat, dan bahwa doa, pembacaan Al-Qur'an, dan perjalanan mengelilingi memerlukan penyucian dalam kedua dimensinya. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep25 00:05:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep25 00:06:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep25 00:08:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep25 00:09:00} Ia menyebutkan lima sifat alami dari sifat manusia: sunat, shahdad, mencabut ketiak, memotong kuku, dan memangkas kumis, dan melihatnya sebagai bantuan kemurnian fisik. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep25 00:09:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep25 00:10:00}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu ini menampilkan Islam sebagai agama kesucian, menyebutkan bahwa Islam memurnikan diri batin dengan iman, kesalehan, dan semua karakter baik, serta menyucikan sisi luar dengan wudhu, mandi ritual, dan menghindari ketidakmurnian. {cite:islamenc 114/22403}

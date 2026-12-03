@@ -2,12 +2,12 @@
 id: concept/umm-al-furukh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/umm-al-furukh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/umm-al-furukh.md}
 ---
 ## Definisi
-um al-Farukh adalah gelar untuk warisan yang melibatkan seorang suami, ibu, dua saudara perempuan atau seorang ayah, dan dua atau lebih anak dari sang ibu. Nama ini diambil karena banyaknya anak panah yang dimiliki keluarga ini, yang disamakan dengan burung yang dikelilingi anak-anaknya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
-Disebut Al-Baljaa karena kejelasannya, dan Al-Shurayhiyyah karena terjadi pada masa Hakim Shurayh. Dikatakan bahwa ini adalah gelar untuk setiap urusan keluarga. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
+Induk anak burung adalah kondisi yang dinamai dalam warisan dengan suami, ibu, dua saudara perempuan di sebelah penuh atau ayah, dan dua atau lebih saudara kandung. Nama anak ayam diambil dari banyak saham yang dibesarkannya, seperti burung yang dikelilingi oleh anak-anaknya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
+Nama ini juga disebut 'balja' karena kejelasannya, dan 'al-sharayhiya', dinamai menurut hakim al-shil'ah yang muncul pada zamannya; beberapa mengatakan nama ini berlaku untuk setiap kasus yang mencapai sepuluh kasus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
 
 ## Saham
-Suami menerima setengah, dua saudari menerima dua pertiga untuk ibu, ibu menerima seperempat, dan anak-anak ibu menerima sepertiga, total sepuluh. Menurut pendapat mayoritas, yang asli adalah enam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3403}
+Suami menerima setengah, saudara perempuan kandung atau saudara perempuan dari pihak ayah menerima dua pertiga, ibu menerima sadd, dan saudara tiri mengambil sepertiga; total sepuluh, dan aturannya enam menurut pendapat mayoritas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3403}

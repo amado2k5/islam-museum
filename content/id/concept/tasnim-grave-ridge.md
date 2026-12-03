@@ -2,14 +2,14 @@
 id: concept/tasnim-grave-ridge
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/tasnim-grave-ridge.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/tasnim-grave-ridge.md}
 ---
 ## Ringkasan
-Tasneem berarti mengangkat makam dari tanah dengan bentang atau sedikit lebih, yang setara dengan meratakan makam, yaitu membuat makam menjadi lebar tanpa harus diangkat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5113} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5114}
+Tasneem mengangkat makam sekitar satu perpanjangan atau sedikit lebih tinggi dari tanah; sebaliknya adalah al-Tastah, yang membuat makam menjadi datar dan rata. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5113} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5114}
 
 ## Kesimpulan Keseluruhan
-Tidak ada perbedaan pendapat tentang rekomendasi untuk mengangkat debu di atas makam dengan rentang tertentu agar tahu itu makam, jadi ia berhati-hati dan berdoa belas kasihan kepada pemiliknya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5113} Hanafi, Maliki, dan Hanbal merekomendasikan tasneem dan tidak suka meratakan, sementara Shafi'i menyarankan meratakan dan menganggap meratakan lebih baik. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5114}
+Semua orang sepakat bahwa mengangkat tanah di atas makam direkomendasikan untuk batas tertentu, agar makam itu diketahui, dihindari, dan didoakan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5113} Hanafi, Maliki, dan Hanbal merekomendasikan edge dan tidak suka leveling lama; Shafi'i menyarankan menaikkan level dan mempertahankannya dengan lebih baik. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5114}
 
 ## Lokasi Pencarian
-Jika seorang Muslim dikubur di luar tanah Islam dan mustahil untuk memindahkannya, lebih baik meratakan dan menyembunyikan makam karena takut akan penggalian tanah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5115}
+Jika seorang Muslim meninggal di tanah di luar tanah air Islam dan tidak dapat dipindahkan, pilihan terbaik adalah menetap dan menyembunyikan makam karena takut digali ulang. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5115}
