@@ -2,24 +2,28 @@
 id: concept/nasi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/nasi.md}
 ---
-## Overview
-Al-nasi': the people of the Jahiliyya moved forward and postponed the sacred months to suit the needs of war and trade, until the Hajj coincided with its true time in the tenth year, and then the practice was abrogated by the Qur'an.
+## Ikhtisar
+Al-Nasi': Orang-orang di zaman pra-Islam memprioritaskan dan menunda bulan-bulan suci untuk memenuhi kebutuhan perang dan perdagangan, hingga Haji menyamai kenyataannya pada tahun sepuluh, kemudian Haji itu dibatalkan oleh Al-Qur'an.
 
 ## The story
-The people of the Jahiliyya would move one month forward and postpone another. They would swap the status of one of the sacred months for another month when the need of war or business called for it. When they wished to perform the nasi', their people stood up at the Hajj season, making Muharram lawful and making Safar forbidden {cite:mubarakpuri-raheeq}.
+Orang-orang sebelum Islam biasa maju satu bulan dan menunda bulan lain; mereka akan mengganti deskripsi satu bulan suci dengan bulan suci jika perlu perang atau bertindak. Jika mereka ingin melakukan salat ritual, umat mereka menetapkan musim Haji dan memperbolehkan Muharram serta memasuki Safar {cite:mubarakpuri-raheeq}.
 
-This manipulation continued until the Hajj of the tenth year matched its true time. The Prophet then performed the Farewell Pilgrimage with the months in their original order {cite:mubarakpuri-raheeq}.
+Manipulasi ini berlanjut hingga Haji tahun kesepuluh Hijrah sesuai dengan kenyataannya, karena Nabi melaksanakan Ibadah Suci Perpisahan dan bulan-bulan sesuai dengan sistem aslinya {cite:mubarakpuri-raheeq}.
 
 ## In the Qur'an
-The Qur'an addresses this practice directly in [[passage/quran-9-37|al-Tawba 37]] {cite:mubarakpuri-raheeq}.
+Allah Yang Maha Kuasa berfirman: Tentang menunda bulan-bulan suci, yang merupakan penyesatan yang ditambah dengan ketidakpercayaan mereka, sehingga mereka mengizinkan apa yang dilarang ([[passage/quran-9-37|Pertobatan 37]]) {cite:mubarakpuri-raheeq}.
 
-## For young visitors
-People would change the order of the sacred months whenever they wished. The Qur'an fixed the months at their set number, which does not change.
+## Untuk pengunjung muda
+Orang-orang akan mengubah urutan bulan-bulan suci kapan pun mereka mau, sehingga Al-Qur'an menetapkan bulan-bulan sesuai dengan jumlah tetap yang tidak pernah berubah.
 
-## In Ibn Hisham's Sira
-Ibn Ishaq gives the interpretation of the verse on nasi' in Surat al-Tawba. The Arabs would make lawful one of the sacred months and forbid another in its place, to match the count of what God had forbidden. The verse was revealed condemning the practice, and it is not permitted to make lawful what God has forbidden or to forbid what He has made lawful {cite:ibn-hisham-saqqa 4/193}. See [[event/hajj-led-by-abu-bakr|Abu Bakr leads the pilgrimage, 9 AH]].
+## Dalam biografi Ibn Hisham
+Ibn Ishaq memberikan penafsiran ayat tentang Nasi' dalam Surah Bara'ah: Orang Arab dulu mengizinkan salah satu bulan suci dan melarang bulan lain menggantikannya agar sesuai dengan jumlah kali Allah melarang. Terungkap: 'Dosa' hanyalah peningkatan ketidakpercayaan,' dan bahwa diperbolehkannya yang terlarang serta melarang apa yang sah tidak diperbolehkan. {cite:ibn-hisham-saqqa 4/193} lihat [[event/hajj-led-by-abu-bakr|Ziarah Abu Bakr kepada masyarakat pada tahun 9 H]].
 
-## Nasi' in al-Biruni
-In [[work/al-athar-al-baqiya|al-Athar al-Baqiya]], [[person/al-biruni-muhammad-ibn-ahmad|al-Biruni]] says the pre-Islamic Arabs tracked the surplus of the solar year over their lunar year and added a month whenever it amounted to one; this was done by the intercalators of Kinana known as the Qalamis (singular Qalammas), the first of them Hudhayfa ibn Abd ibn Fuqaym, and they took the practice from the Jews about two hundred years before Islam. {cite:athar-baqiya-thaqafa-2008 p.13} {cite:athar-baqiya-thaqafa-2008 p.14} He describes how the intercalator would rise after the pilgrimage, address the assembly, postpone the month and give the next month its name, until the postponement had passed through all twelve months. {cite:athar-baqiya-thaqafa-2008 p.75} He says that when the Prophet emigrated the turn of intercalation had reached Sha'ban, which was called Muharram; then at the Farewell Pilgrimage he declared that time had come round to its form on the day God created the heavens and the earth and recited the verse forbidding nasi' ([[passage/quran-9-37|al-Tawba 37]]), after which intercalation was abandoned and the months moved away from their seasons. {cite:athar-baqiya-thaqafa-2008 p.14} {cite:athar-baqiya-thaqafa-2008 p.75}
+## Dari halaman 201 hingga 388: Kemalangan Julius
+Julius menyebutkan bahwa sebelum Islam, orang Arab menambahkan satu bulan setiap dua tahun untuk menyelaraskan tahun lunar dengan tahun matahari, dan bahwa bulan tambahan tersebut terkait dengan Dhu al-Hijjah dan jatuh pada musim gugur {cite:farghani-elements-astronomy p. 256}. Pembawa acara biasa mengumumkan penambahan tersebut dalam bentuk yang sudah dikenal, dan bulan ini berubah selama bertahun-tahun sampai masyarakat Mekah mengonfirmasinya selama musim Haji {cite:farghani-elements-astronomy p. 256}. Islam meniadakan itu melalui teks wahyu, sehingga Julius menyebutnya dalam ayat tanpa menyebutkannya di sini {cite:farghani-elements-astronomy p. 257}.
+
+## Al-Nasei' menurut Al-Biruni
+Sebutan [[person/al-biruni-muhammad-ibn-ahmad|Al-Biruni]] Dalam "[[work/al-athar-al-baqiya|Efek yang Tersisa]]» Bahwa orang Arab pada era pra-Islam mereka melihat kebajikan antara tahun lunar mereka dan tahun matahari, mengaitkannya setiap bulan setiap kali terjadi. Yang mengambil alih ini adalah wanita dari Kinana, yang dikenal sebagai Al-Qalamis, dan salah satunya adalah Qalamis. Yang pertama melakukan ini adalah Hudhayfah ibn Abd ibn Faqim, dan mereka mengadopsi ini dari orang Yahudi sekitar dua ratus tahun sebelum datangnya Islam. {cite:athar-baqiya-thaqafa-2008 p.13} {cite:athar-baqiya-thaqafa-2008 p.14} Ia menggambarkan bagaimana NASA biasa berdiri setelah Haji berakhir, menyampaikan khutbah, melupakan bulan, dan menamai bulan berikutnya dengan namanya hingga NASA berputar di sekitar dua belas bulan. {cite:athar-baqiya-thaqafa-2008 p.75} Disebutkan bahwa ketika Nabi bermigrasi, episode Nas'i telah sampai ke Sha'ban, sehingga ia disebut Muharram. Kemudian ia menyampaikan Ziarah Perpisahan: 'Waktu telah berubah seperti ketika Allah menciptakan langit dan bumi.' Ia melafalkan ayat yang melarang Nasi' ([[passage/quran-9-37|Pertobatan 37]]), sehingga yang terabaikan dari dosa dan bulan-bulan kehilangan tempatnya dalam musim. {cite:athar-baqiya-thaqafa-2008 p.14} {cite:athar-baqiya-thaqafa-2008 p.75}

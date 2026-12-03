@@ -2,16 +2,17 @@
 id: concept/rajab-month
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/rajab-month.md}
 ---
-## Definition and excellence
-Rajab is the seventh month, called al-Asabb and the Solitary, a sacred month standing alone among non-sacred months; the Arabs honoured it and named it God's deaf month, for no clashing of weapons was heard in it. {cite:athar-baqiya-thaqafa-2008}
+## Definisi dan Pembedaan
+Rajab adalah bulan ketujuh, disebut Al-Assab dan Al-Izlah. Ini adalah bulan suci yang berdiri sendiri di antara bulan-bulan non-suci; orang Arab menghormatinya dan menamainya Bulan Ilahi Orang Tuli, karena tidak terdengar bentrokan senjata di dalamnya. {cite:athar-baqiya-thaqafa-2008}
 
-## Its sanctity
-It is one of the sacred months by the text of sura al-Tawba; fighting is forbidden in it except to repel an attacker, on the majority view, and sin is graver in it for the aggressor. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Suci
+Ini adalah salah satu bulan suci menurut teks Surah At-Tawbah; pertarungan dilarang selama periode ini kecuali untuk mengusir pelaku kejahatan. Dari sudut pandang mayoritas, dosa lebih berat bagi pelaku kejahatan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## What happened in it
-The Prophet performed 'umra in Rajab in year seven, the 'umra of qada' in place of the one he was turned back from; the night journey is also reported in Rajab but no reliable text fixes it. {cite:mubarakpuri-raheeq}
+## Apa yang terjadi padanya
+Nabi melaksanakan Umrah di Rajab pada tahun ketujuh, dan melaksanakan "Umrah Quddah" menggantikan Umrah yang ia kembalikan; ia juga menyebutkan bahwa perjalanan malam dilakukan di Rajab, tetapi tidak ada teks yang dapat dipercaya yang membuktikannya. {cite:mubarakpuri-raheeq}
 
-## What is not established
-No sound merit is established for the night of mid-Rajab or the Ragha'ib prayer among the hadith scholars; many reports on Rajab's excellence are weak or fabricated. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Apa yang belum terbukti
+Tidak ada kebajikan yang sah yang ditetapkan untuk malam pertengahan Rajab atau shalat Raghib di antara para ulama hadits; banyak laporan tentang perbedaan Rajab lemah atau dibuat-buat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

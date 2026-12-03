@@ -1,17 +1,17 @@
 ---
 id: concept/naqia
 lang: en
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/concept/naqia.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/naqia.md}
 ---
-## Abstract
-In the language, infusion refers to food prepared for travelers returning from a trip and food prepared at the property and cut for hospitality. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16029}
+## Ringkasan
+Secara linguistik, istilah injeksi merujuk pada makanan yang disiapkan untuk pelancong yang kembali dari perjalanan, makanan yang disiapkan di properti, dan potongan untuk keramahan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16029}
 
-## Related terms
-Feast, 'akikah, 'idira, wakirah, dazaq, mute, and feast—all are foods prepared for the joy of the event. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16029} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16031}
+## Istilah terkait
+Pesta Raya, Al-Akima, Al-Udaidra, Al-Wakira, Al-Dazzaq, Al-Samt, dan Al-Fiyamah—semuanya adalah makanan yang disiapkan untuk kegembiraan acara. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16029} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16031}
 
-## Mandatory Decision and Response to the Invitation
-Decision: According to the Hanafis and Hanbali, it is permitted, recommended according to Maliki and Shafi'is, and the travel time is not ineffective according to the majority. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16032}
-Accepting the invitation: Recommended according to circumcision or the majority, obligatory by some early generations, and not loved only for wedding feasts according to Maliki. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16033}
+## Keputusan wajib dan tanggapan terhadap undangan
+Keputusan: Menurut Hanafi dan Hanbali, hal ini diizinkan dan direkomendasikan menurut mazhab Maliki dan Shafi'i, dan durasi perjalanan tidak kalah menurut mayoritas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16032}
+Penerimaan undangan: direkomendasikan sesuai sunat atau mayoritas, wajib dari beberapa generasi sebelumnya, dan tidak hanya disukai saat hari pernikahan menurut Maliki. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16033}
 

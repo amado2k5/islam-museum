@@ -2,16 +2,17 @@
 id: concept/shakwa-ila-allah
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/shakwa-ila-allah.md}
 ---
-## Summary
-The Sheikh says that the ignorant complain about God to people, and whoever knows his Lord does not complain of Him to creatures. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:17:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:17:30}
+## Ringkasan
+Sheikh mengatakan bahwa orang yang tidak tahu mengeluh tentang Tuhan kepada manusia, dan siapa pun yang mengenal Tuhannya tidak mengeluh tentang Dia kepada makhluk-makhluk itu. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:17:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:17:30}
 
-## One person complaining to another
-The Sheikh relates that one of the early generations saw a man complaining to another man, and told him that he was complaining from one who shows him mercy to one who shows him none, and that one who complains to a human complains from the merciful to the one who has no mercy. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:18:00}
+## Seseorang mengeluh ke orang lain
+Sheikh menceritakan bahwa salah satu generasi awal melihat seorang pria mengeluh tentang pria lain dan mengatakan bahwa dia mengeluh tentang mereka yang menunjukkan belas kasihan kepada yang tidak, dan bahwa siapa pun yang mengeluh tentang seseorang mengeluh tentang ikatan kekerabatan dengan mereka yang tidak menunjukkan belas kasihan. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:18:00}
 
-## A verse on complaining to God
-The Sheikh quotes a verse saying that the one who complains complains only to God, and does not name the verse in the recording. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:18:30}
+## Sebuah ayat tentang mengeluh kepada Tuhan
+Sheikh mengutip ayat yang mengatakan siapa pun yang mengeluh hanya kepada Allah, dan tidak menyebutkan ayat dalam rekaman tersebut. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:18:30}
 
-## Do not complain to every small or great person
-The Sheikh says that we should not complain to every small or great person, nor to everyone who has wronged us (needs_source: the Sheikh's wording at this point is garbled in the transcript), and that complaint should be made to the Lord of the worlds. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 00:56:00}
+## Jangan mengeluh ke semua orang, sedikit atau tidak sama sekali
+Sheikh berkata bahwa kita tidak boleh mengeluh kepada setiap orang kecil atau besar, maupun kepada siapa pun yang telah menyakiti kita (needs_source: the Sheikh's wording at this point is garbled in the transcript), dan keluhan itu harus ditujukan kepada Penguasa Dunia. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 00:56:00}

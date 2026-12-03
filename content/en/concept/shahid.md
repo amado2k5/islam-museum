@@ -2,25 +2,26 @@
 id: concept/shahid
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/shahid.md}
 ---
 
-## Overview
-The shahid in Sunni tradition is one killed defending religion, life or property; Bukhari reports: "whoever is killed defending his property is a martyr" {cite:sahih-al-bukhari}.
+## Ringkasan
+Menurut Ahl al-Sunnah, seorang syuhada adalah orang yang dibunuh demi agama, darah, atau kekayaannya; dan dalam hadits Al-Bukhari: "Siapa pun yang dibunuh demi kekayaannya adalah syahid." {cite:sahih-al-bukhari}.
 
-## Who counts as a martyr
-Bukhari reports that the martyrs are five: the plague-stricken, the one who dies of abdominal disease, the drowned, the one killed under a collapsed building, and the martyr in God's path {cite:sahih-al-bukhari}; and that "the one who dies of abdominal disease and the stabbed are martyrs" {cite:sahih-al-bukhari} — the jurists extended the rank to those who die by epidemic, drowning or falling buildings {cite:sabiq-fiqh-al-sunnah}.
+## Siapa yang dianggap sebagai martir?
+Al-Bukhari menceritakan bahwa para syuhada berjumlah lima: yang ditusuk, yang bersembunyi, yang tenggelam, yang menghancurkan, dan yang menghalangi jalan Allah. {cite:sahih-al-bukhari}; dan bahwa "yang dituduh adalah martir dan yang diminta adalah martir" {cite:sahih-al-bukhari}, para ahli hukum memperluas tingkat ini kepada mereka yang meninggal akibat epidemi, tenggelam, atau di bawah runtuhan struktur {cite:sabiq-fiqh-al-sunnah}.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 2)
-The Sheikh says that the killer is only a means, and that the martyr is forgiven what lies behind him at the first drop of blood; on the Day of Resurrection he comes with his wound flowing, its colour the colour of blood and its scent the scent of musk, and he intercedes for seventy of his family (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:52:00}.
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 2)
+Sang Sheikh mengatakan bahwa pembunuh hanyalah sarana, dan martir diampuni pada tetesan darah pertama atas dosa-dosanya di masa lalu. Hari Penghakiman akan datang dengan lukanya yang tertutup darah berwarna darah dan aroma musk, dan ia akan menjadi perantara untuk tujuh puluh keluarganya (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:52:00}.
 
-He tells of a grieving mother who asked him whether her son, who died of an overdose of drugs after going astray and being left by his father, counts as a martyr, and he says he felt awkward at her question {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:52:30}.
+Ia menceritakan bahwa seorang ibu yang berduka menanyakan tentang putranya, yang meninggal karena overdosis narkoba setelah ayahnya tersesat dan meninggalkannya. Apakah ia dianggap sebagai martir? Ia mengatakan ia merasa malu untuk bertanya padanya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:52:30}.
 
-The Sheikh holds that telling her the plain truth would not ease her sorrow at all, and that true martyrdom belongs to one who defended his land, homeland and holy places and was killed by the enemy; he adds that part of the truth does not satisfy the asker {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:53:00}.
+Sheikh percaya bahwa mengatakan kebenaran kepadanya tidak akan mengurangi kesedihannya sama sekali, dan bahwa martir sejati adalah bagi mereka yang membela tanah, tanah air, dan tempat suci mereka serta dibunuh oleh musuh, dan bahwa sebagian kebenaran tidak memuaskan penanya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:53:00}.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 9)
-The Sheikh relates a hadith that God has forbidden the earth to consume the bodies of the prophets and the martyrs, so that whoever of them is buried in it keeps his body intact, indeed the earth itself preserves it {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:04:00}.
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 9)
+Sheikh menceritakan sebuah hadis bahwa Allah melarang bumi memakan jasad para nabi dan syahid; siapa pun yang dikubur di antara mereka tubuhnya tetap terjaga; melainkan, bumi itu sendiri yang menjaganya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:04:00}.
 
-He says that if a martyr is buried beside an ordinary person on the same day after, say, an accident, worms creep after some days onto one of the two bodies and do not approach the other beside it; he asks who taught the worm this (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:04:30}.
+Dia mengatakan bahwa jika seorang martir dikuburkan di samping orang biasa pada hari yang sama setelah kejadian, misalnya, cacing merayap di atas satu tubuh setelah beberapa hari dan tidak mendekati mayat lain saat berada di dekatnya, bertanya-tanya siapa yang mengajarkan cacing itu (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:04:30}.
 
-He says that God promised the martyrs that they are alive with their Lord and provided for, and explains that the word provision here is a lesson in creed, because provision is not only in dirhams and dinars {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:06:00}.
+Ia mengatakan bahwa Tuhan berjanji kepada para martir bahwa mereka hidup bersama Tuhan mereka, menerima perkelahian, dan menjelaskan bahwa kata 'penghidupan' di sini adalah pelajaran dalam pengakuan, karena penyediaan tidak hanya dalam dirham dan dinar {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:06:00}.

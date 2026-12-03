@@ -2,14 +2,14 @@
 id: concept/restricted-ownership
 lang: en
 source_lang: ar
-translators: ['Google Gemini (gemini.google.com, Task mode, model shown as Hydrogen, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Gemini in the browser, managed by Claude Code)', model: gemini (Hydrogen), run: gemini-en-2026-11-19, source: content/ar/concept/restricted-ownership.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/restricted-ownership.md}
 ---
 ## Overview
-The author bases the chapter on ownership on the principle that the true owner is God, that human beings are stewards, and that private ownership is recognized but restricted by public rights {cite:usul-iqtisad-islami-0660 p. 50} {cite:usul-iqtisad-islami-0660 p. 56}.
+Penulis membangun bab ini tentang properti berdasarkan prinsip bahwa pemilik sejati adalah Tuhan, bahwa manusia adalah agennya, dan bahwa properti pribadi diakui tetapi dibatasi oleh hak publik {cite:usul-iqtisad-islami-0660 p. 50} {cite:usul-iqtisad-islami-0660 p. 56}.
 
-## Public Ownership and Reserves
-The author explains that a public reserve (hima) is not the private property of the state and may not be disposed of at will, because Umar said that wealth belongs to God and servants belong to God {cite:usul-iqtisad-islami-0660 p. 59} {cite:usul-iqtisad-islami-0660 p. 60}.
+## Kepemilikan Publik dan Cadangan
+Penulis menjelaskan bahwa cadangan publik (Hema) bukanlah milik pribadi negara dan tidak dapat dialihkan dengan kehendaknya sendiri, karena Umar berkata bahwa kekayaan milik Tuhan dan hamba milik Tuhan {cite:usul-iqtisad-islami-0660 p. 59} {cite:usul-iqtisad-islami-0660 p. 60}.
 
-## International Ownership
-The author extends the concept to the high seas and international waters, viewing them as the common property of humanity {cite:usul-iqtisad-islami-0660 p. 61} {cite:usul-iqtisad-islami-0660 p. 62}.
+## Properti Internasional
+Penulis memperluas konsep ini untuk mencakup laut terbuka dan perairan internasional, menganggapnya sebagai properti bersama umat manusia {cite:usul-iqtisad-islami-0660 p. 61} {cite:usul-iqtisad-islami-0660 p. 62}.
