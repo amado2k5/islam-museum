@@ -2,8 +2,8 @@
 id: source/sallabi-ali-vol2
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/source/sallabi-ali-vol2.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/source/sallabi-ali-vol2.md}
 ---
 ## Vue d'ensemble
-Le deuxième volume de la biographie du Dr 'Ali Muhammad al-Sallabi sur 'Ali b. Abi Talib (Maktabat al-Iman, Mansura), couvrant la fitna après la mort d''Uthman, les batailles du chameau et de Siffin, l'arbitrage, les Khawarij et le Nahrawan, ainsi que les derniers jours et la mort d''Ali. L'auteur écrit d'un point de vue sunnite, s'appuyant principalement sur al-Tabari, Ibn Kathir et al-Dhahabi, répond à ce qu'il considère comme un biais dans les récits chiites et orientalistes, et statue sur la faiblesse ou la solidité de chaque isnad.
+La seconde partie de la biographie d'Ali ibn Abi Talib écrite par le Dr Ali Muhammad Al-Sallabi (Bibliothèque Al-Iman, Mansoura) ; traite de l'incitation après l'assassinat d'Uthman, des batailles de Camel et de Siffin, des questions d'arbitrage, de Kharijit, de Nahrawan, des derniers jours et de l'assassinat d'Ali. L'auteur écrit du point de vue d'Ahl al-Sunnah, s'appuyant sur Al-Tabari, Ibn Kathir et Al-Dhahabi comme références principales, réfute ce qu'il considère comme biaisé dans les récits chiites et orientalistes, et évalue la chaîne de transmission comme faible ou authentique dans chaque cas.

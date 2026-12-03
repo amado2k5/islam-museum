@@ -2,17 +2,17 @@
 id: sport/sibaq-al-adyam
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/sport/sibaq-al-adyam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/sport/sibaq-al-adyam.md}
 ---
 ## Vue d'ensemble
 
-La course à pied — la course à pied — est le sport le plus simple et le plus célèbre de la seerah : les deux courses d'Aïcha dans lesquelles le Prophète a dit « celle-ci pour celle-ci » {cite:sunan-abi-dawud}.
+La course de la première étape — l'un des sports les plus simples et célèbres de la biographie : la course d'Aisha, où l'on dit : « Donc elle est devant toi, elle me dépasse. » {cite:sunan-abi-dawud}.
 
-## Les deux races d'Aisha
+## Aisha Race
 
-Dans le récit d'Aïcha : Je suis sorti avec le Prophète lors d'un de ses voyages alors que j'étais une jeune fille qui n'avait pas encore pris de chair, et il a dit au peuple : allez-y ; ils sont partis devant, puis il m'a dit : viens, laisse-moi courir contre toi — alors je l'ai couru et l'ai battu à pied. Elle a dit : Je l'ai oublié jusqu'à ce que je me soit mis en chair et dans un voyage ultérieur il a dit : viens, laisse-moi courir contre toi — alors je l'ai couru et il m'a battu, puis il a ri en disant : celle-ci est pour celle-là {cite:sunan-abi-dawud} {cite:musnad-ahmad}. Un récit portant amour, jeu et sport ensemble, parmi les plus chers à elle : deux courses entre mari et femme sur la route, la première à la fille maigre et la seconde à la femme adulte, et le Prophète s'en souvenait en riant.
+Dans le hadith d'Aïcha : Je suis allé avec le Prophète lors d'un de ses voyages alors que j'étais encore une esclave qui n'apportait pas de viande. Il a dit au peuple : Allez-y, alors allez-y, puis il m'a dit : Laissez-moi courir avec vous. J'ai couru avec lui et je l'ai suivi à pied. Il a dit : Je l'ai oublié jusqu'à ce que j'apporte la viande et que je revienne. Il m'a dit : Viens pour que je puisse courir avec toi. J'ai couru avec lui, et il m'a vaincu. Il a ri et a dit : Ça avec ça {cite:sunan-abi-dawud} {cite:musnad-ahmad}. Un hadith rempli d'amour, de joie et de sport, ce qui en fait l'un des hadiths les plus appréciés : deux conversations entre couples en voyage, la première pour une femme mince et la seconde pour une femme lourde, et le Prophète en fait référence et rit.
 
-## Dans le fiqh et l'histoire
+## En jurisprudence et en histoire
 
-Une course à pied n'est pas un concours parié comme le tir à l'arc ou les courses de chevaux, mais elle fait partie des jeux qui rafraîchissent la personne et entraînent le corps. Les courses de garçons et de jeunes étaient connues à La Mecque, à Médine et dans tous les pays ; les gens de la littérature mentionnent les courses à pied des garçons dans les villes musulmanes. Aujourd'hui, la course à pied est le sport le plus pratiqué au monde, et elle trouve ses origines célèbres dans ces deux courses.
+Auparavant, les gens n'avaient pas de règles pour la rendre comme le tir à l'arc ou les chevaux, mais c'est l'un des jeux pratiqués et entraînés par quelqu'un. La race des garçons et des garçons est célèbre à La Mecque, à Médine et dans chaque ville ; des figures littéraires mentionnent la race des garçons à pied dans certaines régions des terres islamiques. Aujourd'hui, l'ennemi est le sport le plus pratiqué au monde et a une origine célèbre dans l'islam à travers ces deux races.
