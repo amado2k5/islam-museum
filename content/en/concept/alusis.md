@@ -2,20 +2,21 @@
 id: concept/alusis
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/alusis.md}
 ---
 
 ## Nature
-Some claimed that the people of Tabaristan call alusis barbaham; it is a plant like the nettle in everything, except that its leaf is smoother than the nettle leaf and, when rubbed, gives off a very foul smell; it has fine flowers and small purple fruit, and, so it is said, grows in salt marshes, on roads and in ruins {cite:canon-ibn-sina-print-v1 p.621}
+Beberapa orang mengklaim bahwa masyarakat Tabaristan menyebut Aloysis barbham; tanaman ini menyerupai jelatang dalam segala hal, kecuali daunnya lebih lembut daripada daun jelatang, dan saat digosok, ia mengeluarkan bau yang sangat tidak sedap; ia memiliki bunga yang indah dan buah ungu kecil. Dikatakan tumbuh di rawa asin, di jalan, dan di reruntuhan {cite:canon-ibn-sina-print-v1 p.621}
 
-## Actions and properties
-Its power dissolves hardness {cite:canon-ibn-sina-print-v1 p.621}
+## Kata kerja dan Properti
+Kekuatannya melelehkan kekerasan {cite:canon-ibn-sina-print-v1 p.621}
 
 ## Wounds and ulcers
-Useful for malignant and eating ulcers {cite:canon-ibn-sina-print-v1 p.621}
+Bermanfaat untuk tukak ganas dan nutrisi {cite:canon-ibn-sina-print-v1 p.621}
 
 ## Swellings and pustules
-Useful as a lukewarm poultice for cancerous swellings, scrofula and other swellings {cite:canon-ibn-sina-print-v1 p.621}
+Berguna sebagai kompres hangat kuku untuk pembengkakan kanker, skrofula, dan pembengkakan lainnya {cite:canon-ibn-sina-print-v1 p.621}
 
-## Organs of the head
-The power of the leaf and the rods is useful for a swelling behind the ear and of the tonsils {cite:canon-ibn-sina-print-v1 p.621}
+## Organ kepala
+Kekuatan daun dan batang sangat bermanfaat untuk pembengkakan di belakang telinga dan amandel {cite:canon-ibn-sina-print-v1 p.621}

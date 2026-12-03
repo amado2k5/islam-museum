@@ -1,16 +1,21 @@
 ---
 id: concept/asma-al-tawwab
 lang: en
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/concept/asma-al-tawwab.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-tawwab.md}
 ---
 
-## Abstract
-Al-Tawwab (Al-Tawwab): The One who accepts the repentance of His servants who come to repent, no matter how many times they turn back. Al-Tirmidhi's {cite:jami-al-tirmidhi} It ranks 80th in the list of Allah's Most Beautiful Names mentioned in the hadiths of Abu Huraira. Ibn Qayyim al-Jawziyyah explained these names by using 'Jala' al-Afham {cite:jala-afham-ibn-qayyim} He dedicated a section in his work titled.
+## Ringkasan
+Al-Tawwab (Al-Tawwab): Dia yang menerima pertobatan hamba-Nya yang datang untuk bertobat, tidak peduli berapa kali mereka kembali. Al-Tirmidhi {cite:jami-al-tirmidhi} Nama ini menempati peringkat kedelapan puluh dalam daftar nama Allah terindah yang disebutkan dalam hadis Abu Huraira. Ibn Qayyim al-Jawziyyah menjelaskan nama-nama ini menggunakan 'Jalla' al-Faham {cite:jala-afham-ibn-qayyim} Ia mendedikasikan bagian dalam karyanya berjudul:
 
 ## In the Qur'an
-The noun appears in the following lines: [[passage/quran-2-128|2:128]], [[passage/quran-2-160|2:160]], [[passage/quran-2-37|2:37]], [[passage/quran-2-54|2:54]], [[passage/quran-9-104|9:104]], [[passage/quran-9-118|9:118]].
+Nama muncul pada baris berikut: [[passage/quran-2-128|2:128]], [[passage/quran-2-160|2:160]], [[passage/quran-2-37|2:37]], [[passage/quran-2-54|2:54]], [[passage/quran-9-104|9:104]], [[passage/quran-9-118|9:118]].
 
-## Annual
-It is narrated in a hadith by Abu Huraira: "Indeed, Allah has ninety-nine names, except for one, hundreds of names; whoever counts will enter Paradise." {cite:sahih-muslim}.
+## tahunan
+Ia diceritakan dalam hadits Abu Huraira: "Allah memiliki sembilan puluh sembilan nama kecuali satu, ratusan nama; siapa pun yang menghitung akan masuk Surga." {cite:sahih-muslim}.
+
+## In the Encyclopedia of Islamic Content
+Kartu ini mendefinisikan nama 'Tawwab (Pertobatan') sebagai orang yang membimbing hamba menuju pertobatan dan kemudian menerimanya darinya. Kartu ini juga mengutip dari Al-Khattabi, Ibn Taymiyyah, Ibn Al-Qayyim, dan Al-Sa'di, dan mengatakan bahwa nama ini termasuk nama yang mapan dari Allah Yang Maha Kuasa, meskipun sebagian besar penulis tentang Nama-nama Indah menyebutkannya {cite:islamenc 104/1566}.
+
+Nama ini disebutkan di antara tempat-tempat nama dalam Al-Qur'an: [[passage/quran-2-37|2:37]]، [[passage/quran-2-160|2:160]]، [[passage/quran-9-104|9:104]] {cite:islamenc 104/1566}.

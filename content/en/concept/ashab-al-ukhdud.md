@@ -1,15 +1,16 @@
 ---
 id: concept/ashab-al-ukhdud
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ashab-al-ukhdud.md}
 ---
 
-## Overview
-Ashab al-Ukhdud, "those of the trench", is an expression at the beginning of the Qur'an, sura 85, which is difficult to understand. Verses 4-7 read: "Slain be those of the trench, of the fire fed with fuel, when they sat by it and were witnesses of what they did to the believers." {cite:encyclopaedia-of-islam-2 vol. 1 p. 741}
+## Ensiklopedia Islam: Sebuah Gambaran Umum
+Orang-orang Parit adalah ungkapan di awal Surah ke-85 Al-Qur'an, yang sulit dipahami. Makna ayat 4-7: "Orang-orang parit dibunuh oleh api bahan bakar saat mereka duduk, dan mereka menjadi saksi atas apa yang biasa mereka lakukan kepada orang beriman." {cite:encyclopaedia-of-islam-2 vol. 1 p. 741}
 
-## The traditional reading
-The ancient commentators and historians refer the passage among other things to the persecution of the Christians of Najran by the Jewish king of South Arabia Dhu Nuwas, which, as far as history can establish, falls in 523. It is said that the Christian martyrs were burned alive in a trench specially dug for the purpose. Occasionally the passage is linked with a story that goes back to Daniel iii, the men in the firing-oven. {cite:encyclopaedia-of-islam-2 vol. 1 p. 741}
+## Interpretasi Tradisional
+Para komentator dan sejarawan kuno mengaitkan bait ini, antara lain, dengan penganiayaan terhadap orang Kristen Najran oleh raja Yahudi Jazira selatan, Dhi Nuwas, yang tercatat sekitar tahun 523 M. Dikatakan bahwa para martir Kristen dibakar hidup-hidup di parit yang digali khusus. Kadang-kadang bagian ini dikaitkan dengan cerita dari Kitab Daniel III, kisah anak-anak laki-laki di tungku. {cite:encyclopaedia-of-islam-2 vol. 1 p. 741}
 
-## The eschatological reading
-The entry holds that the passage should be read in an eschatological sense, as Grimme recognised and Horovitz explained more closely: it is a scene of judgement typical of the Qur'an. The "people of the trench" are unbelievers who will enter the fire as punishment for what they did to the believers (verse 7). The objections of K. Ahrens and R. Blachere to this reading are not decisive. The word ukhdud remains hard to explain: A. Moberg thinks, with strong reservations, of an influence of Hebrew Ge Hinnom, the Hell of Hinnom. Another suggestion, that "the fellows of the pit" contain a sub-reference to the Quraysh slain at Badr, whose bodies were thrown into a well, is also questionable. {cite:encyclopaedia-of-islam-2 vol. 1 p. 741}
+## bacaan eskatologis
+Artikel tersebut menyatakan bahwa bagian tersebut dipahami dalam arti kehidupan setelah mati, seperti yang dipahami lawannya dan dijelaskan secara rinci oleh Horowitz, karena ini adalah adegan perhitungan khas dalam Al-Qur'an. "Orang-orang Parit" adalah kafir yang akan masuk ke Neraka sebagai hukuman atas apa yang mereka lakukan kepada orang beriman (ayat 7). Keberatan Ahrens dan Blachère terhadap penafsiran ini tidak meyakinkan. Menafsirkan kata 'The Titch' masih sulit: A. Moberg, dengan keraguan kuat, mempertimbangkan efek dari bahasa Ibrani "Gehnom" (Lembah Hnom) yang berarti neraka. Saran lain tetap bahwa "The People of the Titch" juga merujuk pada kematian Quraisy di Badr, yang jasadnya dibuang ke dalam sumur, yang juga bermasalah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 741}

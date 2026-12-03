@@ -2,11 +2,17 @@
 id: concept/asma-al-muakhkhir
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-muakhkhir.md}
 ---
 
-## Overview
-al-Mu'akhkhir — The Delayer. It is name number 72 in the enumeration of God's most beautiful names in the hadith of Abu Hurayra at al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyya devoted a chapter of Jala' al-Afham to explaining these names {cite:jala-afham-ibn-qayyim}.
+## Ringkasan
+Al-Mu'akhar: dia yang menyatakan apa pun yang Dia kehendaki dengan keadilan dan kebijaksanaan-Nya. Ini adalah nama ke-72 dalam daftar Nama-nama Terindah Allah yang disebutkan dalam hadis Abu Huraira di Al-Tirmidhi. {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah mendedikasikan sebuah bab untuk menjelaskan nama-nama ini dalam klarifikasi pemahaman {cite:jala-afham-ibn-qayyim}.
 
-## In the Sunna
-Abu Hurayra reports: 'God has ninety-nine names — a hundred less one; whoever enumerates them enters Paradise' {cite:sahih-muslim}.
+## Per tahun
+Disebutkan dalam hadits Abu Huraira: "Sesungguhnya, Allah memiliki sembilan puluh sembilan nama, seratus kecuali satu; siapa pun yang menyebutkannya akan masuk Surga." {cite:sahih-muslim}.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mendefinisikan nama "Al-Muqaddam - Al-Mu'akhar" sebagai orang yang menurunkan segala sesuatu ke tempatnya, menyampaikan apa pun yang Dia kehendaki dan menunda apa pun yang Dia kehendaki. Kartu ini mengutip Al-Zajjaj dan Ibn Taymiyyah mengenai maknanya, menyatakan bahwa nama ini termasuk nama yang mapan dari Allah Yang Maha Kuasa, meskipun sebagian besar penulis tentang Nama-nama Indah menyebutkannya {cite:islamenc 104/1621}.
+
+Kartu ini mendefinisikan nama 'Al-Mu'akhar' sebagai orang yang menunda hal-hal yang layak ditunda dan menempatkannya di tempat yang semestinya. Kartu ini menyampaikan dalam maknanya perkataan dari Al-Halimi, Ibn Taymiyyah, dan Al-Saadi {cite:islamenc 104/36283}.

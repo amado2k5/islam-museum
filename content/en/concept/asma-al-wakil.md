@@ -1,16 +1,21 @@
 ---
 id: concept/asma-al-wakil
 lang: en
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/concept/asma-al-wakil.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-wakil.md}
 ---
 
-## Summary
-Al-Wakeel: the guarantor of the continuity of His creation and entrusted with their affairs. This is the 52nd name in the list of the Most Beautiful Names of Allah mentioned in the hadith of Abu Huraira by Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in Jala al-Afham {cite:jala-afham-ibn-qayyim}.
+## Ringkasan
+Al-Wakeel: Penjamin kelangsungan ciptaan-Nya dan bertanggung jawab atas urusan mereka. Ini adalah nama ke-lima puluh dua dalam daftar nama Allah terindah yang disebutkan dalam hadis Abu Huraira dari Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah mendedikasikan satu bab untuk menjelaskan nama-nama ini dalam Jalal al-Afham {cite:jala-afham-ibn-qayyim}.
 
 ## In the Qur'an
-This name appears in verses, including: [[passage/quran-3-173|3:173]].
+Nama ini muncul dalam ayat-ayat, termasuk: [[passage/quran-3-173|3:173]].
 
-## Per year
-He is narrated in the hadith of Abu Huraira: "Indeed, Allah has ninety-nine names, one hundred except one; whoever mentions them will enter Paradise." {cite:sahih-muslim}.
+## Per tahun
+Mereka menceritakan dalam hadits Abu Harira: "Allah memiliki sembilan puluh sembilan nama, seratus kecuali satu; dan siapa pun yang mengingatnya akan masuk Surga." {cite:sahih-muslim}.
+
+## In the Encyclopedia of Islamic Content
+Kartu ini mendefinisikan nama "Al-Wakeel" sebagai penjamin kelangsungan hidup-Nya, orang yang mengurus urusan mereka, yang menunjuk wali-Nya, memudahkan orang kiri bagi mereka, menghemat kesulitan, dan memadai urusan mereka. Kartu ini juga mengutip dari Al-Khattabi, Abu al-Qasim al-Taymi, dan al-Sa'di, dan mengatakan bahwa sekelompok ulama mempercayakan nama-nama indah kepadanya, di antaranya al-Khattabi, al-Halimi, al-Bayhaqi, al-Isfahani, Ibn al-Arabi, al-Qurtubi, Ibn al-Wazir, Ibn Hajar, al-Saadi, al-Uthaymeen, al-Hamoud, al-Sharbasi, dan Nur al-Hasan Khan {cite:islamenc 104/1609}.
+
+Nama ini disebutkan di antara tempat-tempat nama dalam Al-Qur'an: [[passage/quran-4-81|4:81]]، [[passage/quran-11-12|11:12]] {cite:islamenc 104/1609}.

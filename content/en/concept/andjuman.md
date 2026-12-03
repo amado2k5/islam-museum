@@ -1,17 +1,18 @@
 ---
 id: concept/andjuman
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/andjuman.md}
 ---
 ## Overview
-Andjuman is a Persian word, already common in Firdawsi's Shahnama, meaning meeting, assembly or army. {cite:encyclopaedia-of-islam-2 vol. 1 p. 529}
+Anjman adalah kata Persia yang umum digunakan dalam Shahnameh, yang berarti pertemuan, pertemuan, dan pasukan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 529}
 
 ## Iran
-In modern times it first named confessional associations, then, at the beginning of the twentieth century with the parliamentary regime, political groups. The best known was the Andjuman-i Milli, the national club of Tabriz, founded on 1 Ramadan 1324 (17 December 1906) by constitutionalist leaders; similar clubs spread through the main provincial towns. Later Persians in Istanbul and Bombay, and in India, formed andjumans too. Today it names mainly learned and professional societies, such as the Andjuman-i Adabi-i Iran, which preceded the Farhangistan (Academy) founded in 1936, and the Andjuman-i Athar-i Milli, which since 1926 has edited old texts. {cite:encyclopaedia-of-islam-2 vol. 1 p. 529}
+Di era modern, istilah ini pertama kali merujuk pada asosiasi keagamaan, kemudian dengan berdirinya sistem parlementer pada awal abad kedua puluh, pada kelompok politik. Yang paling terkenal adalah 'Anjmen Melli' (Klub Nasional) di Tabriz, yang didirikan oleh para pemimpin konstitusionalis pada 1 Ramadan 1324 H (17 Desember 1906 M), dan klub-klub serupa menyebar di kota-kota besar di provinsi. Orang Persia juga mendirikan asosiasi di Istanbul, Bombay, dan India. Saat ini, istilah tersebut secara khusus merujuk pada asosiasi ilmiah dan profesional, seperti 'Anjuman Adabi Iran,' yang mendahului pendirian Akademi Ilmiah pada tahun 1936, dan 'Anjuman Antiquities Melli,' yang telah menerbitkan teks kuno yang telah diverifikasi sejak tahun 1926. {cite:encyclopaedia-of-islam-2 vol. 1 p. 529}
 
-## Turkey
-In Turkish the word is pronounced endjumen. The Endjumen-i Danish, the first modern academy of letters and sciences in the Middle East, was created in Istanbul in 1851 on the model of the French Academy, with Ahmed Cevdet Pasha among its leaders; it was inaugurated by Mustafa Reshid Pasha on 18 July 1851 and faded out in 1862. After 1908 the Ottoman Historical Society (Tarih-i Osmani Endjumeni, founded 1911) appeared. The term also named committees for inspection and education, and the first Western-style club, the Endjumen-i Ulfet (1870). {cite:encyclopaedia-of-islam-2 vol. 1 p. 529-530}
+## Turki
+Nama ini diucapkan 'Angoumen' dalam bahasa Turki. Pada tahun 1851, 'Angoumen Daneş' didirikan di Istanbul, kompleks modern pertama sastra dan ilmu pengetahuan di Timur Tengah, mirip dengan Akademi Prancis yang dipimpin oleh Ahmet Cevdat Pasha; kompleks ini diresmikan oleh Mustafa Rashid Pasha pada 18 Juli 1851, lalu menghilang pada tahun 1862. Setelah revolusi 1908, 'Asosiasi Sejarah Ottoman' (Sejarah Ottoman Angomeni) muncul pada tahun 1911. Nama ini juga diberikan kepada komite inspeksi dan pendidikan, serta kepada klub pertama bergaya Barat, 'Angoumen Olft' (1870). {cite:encyclopaedia-of-islam-2 vol. 1 p. 529-530}
 
-## India and Pakistan
-The Andjuman-i Taraqqi-i Urdu, founded in 1913 within the Mohammadan Educational Conference, with Thomas Arnold and Shibli Nu'mani as first president and secretary, aimed to defend Urdu against Hindi and to develop it; it moved to Awrangabad, then Delhi and Karachi, and ran an Urdu college. The Andjuman-i Himayat-i Islam of Lahore, founded in 1884 under Sir Sayyid Ahmad Khan's inspiration, ran schools, a college, a women's college and a dispensary in the Punjab. {cite:encyclopaedia-of-islam-2 vol. 1 p. 530}
+## India dan Pakistan
+'Anjuman Taraqi Urdu,' didirikan pada tahun 1913 sebagai bagian dari Konferensi Pendidikan Islam, yang dipimpin oleh Thomas Arnold dan Amanat Shibli Al-Numani, bertujuan membela Urdu dari Hindi dan mengembangkannya; kantor pusatnya pindah ke Aurangabad, kemudian Delhi dan Karachi, dan mendirikan sebuah Perguruan Tinggi Urdu. 'Anjuman Hemayat al-Islam' di Lahore, didirikan pada tahun 1884 terinspirasi oleh Sir Syed Ahmad Khan, mengelola sekolah, sebuah perguruan tinggi, perguruan tinggi wanita, dan klinik di Punjab. {cite:encyclopaedia-of-islam-2 vol. 1 p. 530}

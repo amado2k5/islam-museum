@@ -1,23 +1,24 @@
 ---
 id: concept/amir
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/amir.md}
 ---
-## Origin of the term
-Amir is basically an Islamic term for commander, governor and prince. The Qur'an has only the expression ulu l-amr (those invested with command), but amir occurs often in the traditions. In the early sources amil and amir are used as synonyms, and in the reports on the meeting of the sakifa amir denotes the head of the Muslim community. {cite:encyclopaedia-of-islam-2 vol. 1 p. 460}
 
-## Under the Medinan caliphs and the Umayyads
-In the caliphate of Medina army commanders, and occasionally commanders of divisions, were called amirs, and so were the governors, who were at first the conquering generals. The Umayyads began to separate administrative and financial duties, but for most of their period amirs had full administrative and financial powers. {cite:encyclopaedia-of-islam-2 vol. 1 p. 460-461}
+## Asal Usul Istilah
+Istilah 'Amir' awalnya berasal dari Islam dalam arti pemimpin, penguasa, dan pangeran. Dalam Al-Qur'an, hanya istilah 'mereka yang berwenang' yang digunakan, yang sering ditemukan dalam hadits. Dalam sumber awal, 'al-Amil' dan 'al-Amir' digunakan secara bergantian, dan dalam riwayat Saqifah, 'amir' merujuk pada pemimpin komunitas Muslim. {cite:encyclopaedia-of-islam-2 vol. 1 p. 460}
 
-## The office
-The amir organized the army and appointed the sarrafs, kept order through a prefect of police, and usually had a chamberlain and a bodyguard. He appointed a postmaster to report on subordinates, supervised the mint, led prayers, built mosques, and usually appointed the kadis. He took the bay'a for the caliph or the designated heir, and his salary and administrative allowances (amala) were paid from the province. When he left his province he appointed a khalifa to represent him. {cite:encyclopaedia-of-islam-2 vol. 1 p. 461}
+## Selama Kekhalifahan Madinah dan Umayyah
+Komandan tentara, dan terkadang komandan divisi dari tentara, disebut emir sekaligus gubernur, dan mereka awalnya adalah komandan Fatah. Umayyah mulai memisahkan urusan administratif dan keuangan, tetapi emir tetap memiliki otoritas administratif dan keuangan penuh selama sebagian besar periode ini. {cite:encyclopaedia-of-islam-2 vol. 1 p. 460-461}
 
+## Fungsi
+Pangeran mengorganisasi tentara dan menunjuk penukar uang yang menghitung perbedaan, menjaga ketertiban, dan membagikan hadiah. Ia memiliki kepala polisi untuk menjaga keamanan, seorang penjaga, dan biasanya seorang penjaga. Ia menunjuk tukang pos untuk melaporkan tentang para pembantunya, mengawasi pencetakan koin, memimpin doa, membangun masjid, dan biasanya menunjuk hakim. Ia mengambil sumpah setia kepada khalifah atau putra mahkota, dan gaji serta tunjangan administratifnya (pekerjaan) dibayarkan dari provinsi. Jika ia meninggalkan provinsinya, ia menunjuk seorang khalifah untuk mewakilinya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 461}
 
-## Amirs with full powers and the rise of dynasties
-The Abbasids made the amirs members of the bureaucracy, and the Caliph was still considered the source of political authority. Later, when the Buwayhids held the caliph and made him their pensioner, appointed wazirs and interfered with the succession, only the people's belief that the caliph was the source of authority kept them from overthrowing the Abbasids; the amirs of the provinces therefore still sought the caliph's 'ahd, the decree of appointment. The Umayyads of Spain called themselves amirs until 'Abd al-Rahman al-Nasir took the title of caliph, and their governors, like those of the Fatimids, were called wali. {cite:encyclopaedia-of-islam-2 vol. 1 p. 461-462}
+## Pangeran dengan otoritas penuh dan pendirian negara
+Abbasiyah menjadikan pangeran anggota birokrasi, tetapi khalifah tetap menjadi sumber kekuasaan politik di mata rakyat. Kemudian, ketika Buyid menangkap khalifah, menjadikannya pihak yang bergugat, mengangkat menteri, dan campur tangan dalam kekhalifahan, tidak ada yang menghalangi mereka untuk menggulingkannya kecuali keyakinan rakyat bahwa ia adalah sumber otoritas; oleh karena itu, para pangeran provinsi terus menuntut darinya 'al-Ahd' (tiruan provinsi). Para pangeran Umayyah di al-Andalus menyebut diri mereka emir sampai Abd al-Rahman al-Nasir mengambil gelar khalifah, sementara gubernur mereka dan gubernur Fatimiyah disebut gubernur, bukan emir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 461-462}
 
-Some amirs were given a free hand in their province in return for tribute, and founded dynasties: the Aghlabids and the Tahirids, and then the Tulunids, the Ikhshidids, the Samanids and the Hamdanids, who shared the attributes of sovereignty with the caliph. Others conquered their provinces by force and then sought the caliph's sanction, as the Saffarids and the Ghaznawids did; these were practically independent. Al-Mawardi (d. 422/1031) reflects the full development of the institution: he admits the amirate acquired by force as lawful, to avoid rebellion and division, on condition that the decree requires the amir to follow the sharia. {cite:encyclopaedia-of-islam-2 vol. 1 p. 461-462}
+Beberapa pangeran memberikan kebebasan untuk mengelola jabatan gubernur mereka sebagai imbalan pajak, mendirikan negara-negara: Aghlabid, Tahirid, kemudian Tulunid, Ikhshidid, Samanid, dan Hamdanid, dan mereka berbagi hak istimewa khalifah. Yang lain menaklukkan provinsi mereka dengan paksa dan kemudian menuntut agar khalifah meniru legitimasi otoritas mereka, seperti Saffarid dan Ghaznavid; mereka praktis merdeka. Al-Mawardi (meninggal 422 H / 1031 M) mencerminkan kelengkapan institusi tersebut: ia mengizinkan emirat penyitaan untuk menghindari perselisihan dan perpecahan, asalkan pangeran mematuhi hukum. {cite:encyclopaedia-of-islam-2 vol. 1 p. 461-462}
 
-## The military amirate
-In the 4th/10th and 5th/11th centuries the traditional bureaucratic administration collapsed and was replaced by the rule of the military. Under the Seljuks, the Ayyubids and the Mamluks the title amir was given to military officers of all ranks, and Ibn Jama'a (d. 733/1333) states that in his time amirs were commanders who received fiefs to maintain their troops, whose primary duty was military. {cite:encyclopaedia-of-islam-2 vol. 1 p. 461-462}
+## Emirat Militer
+Pada abad keempat dan kelima H, sistem administrasi birokrasi tradisional runtuh dan digantikan oleh pemerintahan militer. Pada masa Seljuk, Ayyubid, dan Mamluk, gelar 'Amir' diberikan kepada perwira militer dari semua pangkat, bahkan pangeran Seljuk junior. Ibn Jama'ah (meninggal 733 H / 1333 M) mengungkapkan hal ini ketika ia menyebutkan bahwa pangeran pada zamannya adalah pemimpin yang memotong wilayah feodal untuk mendukung tentara mereka, dan tugas utama mereka adalah militer. {cite:encyclopaedia-of-islam-2 vol. 1 p. 462}

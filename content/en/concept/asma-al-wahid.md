@@ -1,16 +1,23 @@
 ---
 id: concept/asma-al-wahid
 lang: en
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/concept/asma-al-wahid.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-wahid.md}
 ---
 
-## Summary
-The One: He who has no partner in essence, nature, and action. This is the 66th name in the list of the Most Beautiful Names of Allah mentioned in the hadith of Abu Huraira by Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in the explanation of understanding {cite:jala-afham-ibn-qayyim}.
+## Ringkasan
+Yang Satu: Dia yang tidak memiliki pasangan dalam esensi, sifat, dan tindakan. Ini adalah nama keenam puluh enam dalam daftar nama Allah terindah yang disebutkan dalam hadis Abu Huraira dari Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah mendedikasikan satu bab untuk menjelaskan nama-nama ini dalam penjelasan pemahaman {cite:jala-afham-ibn-qayyim}.
 
 ## In the Qur'an
-This name appears in verses, including: [[passage/quran-12-39|12:39]], [[passage/quran-13-16|13:16]], [[passage/quran-14-48|14:48]], [[passage/quran-38-65|38:65]], [[passage/quran-39-4|39:4]], [[passage/quran-40-16|40:16]].
+Nama ini muncul dalam ayat-ayat, termasuk: [[passage/quran-12-39|12:39]], [[passage/quran-13-16|13:16]], [[passage/quran-14-48|14:48]], [[passage/quran-38-65|38:65]], [[passage/quran-39-4|39:4]], [[passage/quran-40-16|40:16]].
 
-## Per year
-He is narrated in the hadith of Abu Huraira: "Indeed, Allah has ninety-nine names, one hundred except one; whoever mentions them will enter Paradise." {cite:sahih-muslim}.
+## Per tahun
+Mereka menceritakan dalam hadits Abu Harira: "Allah memiliki sembilan puluh sembilan nama, seratus kecuali satu; dan siapa pun yang mengingatnya akan masuk Surga." {cite:sahih-muslim}.
+
+## In the Encyclopedia of Islamic Content
+Kartu ini mendefinisikan nama "Al-Wahid - Al-Ahad" sebagai Dia yang memiliki semua kesempurnaan dalam kekuasaan, ketuhanan, nama, dan sifat-Nya, sehingga Dia tidak berbagi dalam hal tersebut. Kartu ini mengutip Ibn Taymiyyah, Ibn al-Qayyim, dan Sa'di mengenai maknanya, menyatakan bahwa nama ini termasuk di antara nama tetap Allah Yang Maha Kuasa, meskipun sebagian besar penulis tentang Nama-nama Indah menyebutkannya {cite:islamenc 104/1554}.
+
+Nama ini disebutkan di antara tempat-tempat nama dalam Al-Qur'an: [[passage/quran-40-16|40:16]]، [[passage/quran-14-48|14:48]] {cite:islamenc 104/1554}.
+
+Kartu ini mendefinisikan nama "Al-Wahid" sebagai Dia yang memiliki semua kesempurnaan dalam esensi, sifat, dan tindakan-Nya secara unik, tanpa pasangan dalam salah satu darinya. Kartu ini juga menyampaikan perkataan dari Ibn Taymiyyah, Ibn al-Qayyim, dan al-Sa'di {cite:islamenc 104/36282}.

@@ -2,14 +2,15 @@
 id: concept/asbab-al-malinkhuliya-al-dimaghiyya
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asbab-al-malinkhuliya-al-dimaghiyya.md}
 ---
 
-## Without matter
-It is either from a cold, dry bad temperament without any matter, which carries the substance of the brain and the temperament of the bright pneuma over to darkness {cite:canon-ibn-sina-print-v2 p.103}
+## tanpa substansi
+Entah itu berasal dari suasana hati yang dingin, kering, buruk tanpa substansi, membawa materi otak dan sifat terang udara ke dalam kegelapan {cite:canon-ibn-sina-print-v2 p.103}
 
-## With matter
-Or it is with a matter: the matter is in the vessels, having come to them from another place, or turning to blackness within them by the burning or the turbidity of what they hold, which is the most frequent; or the matter is soaked into the body of the brain; or it harms the brain by its quality and substance and pours into its cavities (butun) {cite:canon-ibn-sina-print-v2 p.103}
+## Dengan artikel tersebut
+Atau dengan zat dalam pembuluh darah yang berasal dari tempat lain, atau berubah menjadi hitam di dalam karena terbakar atau keruh dari isinya, yang paling sering terjadi; atau zat tersebut meresap ke dalam tubuh otak; atau merusak otak dengan kualitas dan esensinya lalu mengalir ke rongganya (Putton) {cite:canon-ibn-sina-print-v2 p.103}
 
-## Passing over from epilepsy
-It is often a passing over from epilepsy {cite:canon-ibn-sina-print-v2 p.103}
+## Transisi dari epilepsi
+Hal ini sering dianggap sebagai gejala epilepsi yang berlalu {cite:canon-ibn-sina-print-v2 p.103}

@@ -1,18 +1,19 @@
 ---
 id: concept/azab
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/azab.md}
 ---
 
-## Meaning
-'Azab is an Arabic word meaning an unmarried man or woman, a virgin. From the thirteenth to the nineteenth century it was applied to several types of fighting men under the Ottoman and earlier Turkish régimes. {cite:encyclopaedia-of-islam-2 vol. 1 p. 856}
+## Makna
+Al-Azab adalah kata Arab yang berarti pria atau wanita yang belum menikah, dan merujuk pada perawan. Kata ini digunakan antara abad ke-7 dan ke-13 H (yaitu, antara abad ke-13 dan ke-19 M) untuk jenis pejuang dalam sistem Ottoman dan Turki sebelumnya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 856}
 
-## Marine and light troops
-The soldiers of the various Ottoman formations, notably those recruited by devshirme, were forbidden to marry before retirement. The earliest 'azabs mentioned were marine troops of the Aydın-oghullari, recruited from coastal villages; the term was used in the same way for marines in the Saljuq state of Konya and its smaller successors with seaboards. Because these men were unmarried, the name was also given from early Ottoman times to light archers, recruited for campaigns in whatever numbers were thought necessary, whose duty in battle was to face the enemy in front of the artillery and the Janissaries and open the fight with a hail of arrows. They were drawn one from every twenty or thirty khanes in the provinces and were supported from the contributions of those khanes, which stood in lieu of tax. {cite:encyclopaedia-of-islam-2 vol. 1 p. 856-857}
+## Prajurit angkatan laut dan ringan
+Prajurit dari berbagai formasi Ottoman, terutama yang direkrut di Dafshirmeh, dilarang menikah sebelum pensiun. Tanah yang pertama disebutkan adalah tentara angkatan laut pangeran Aydınoğlu, yang direkrut dari desa-desa pesisir, dan nama yang sama digunakan untuk pelaut di negara Seljuk Konya dan negara-negara kecil yang ditinggalkan yang memiliki pesisir. Karena mereka belum menikah, nama ini diberikan sejak awal era Ottoman kepada pemanah ringan, yang merekrut untuk kampanye dalam jumlah yang dianggap perlu, dan misi mereka dalam pertempuran adalah menghadapi musuh dengan artileri dan Janissari serta mulai bertempur dengan hujan panah. Mereka merekrut dari setiap dua puluh atau tiga puluh 'khanate' di provinsi, dan mereka dipotong dari kontribusi khanat tersebut, yang menggantikan pajak. {cite:encyclopaedia-of-islam-2 vol. 1 p. 856-857}
 
-## The fortress 'azabs
-From the middle of the fourteenth century there were 'azabs in the Ottoman fortresses, called kale 'azablari. They were organised more or less like the Janissaries and other odjaks, but were not recruited by devshirme and were paid in cash by the Treasury. Although they began as bachelors, they were eventually allowed to marry, since places in the corps passed to competent sons. After the sixteenth century the kale 'azablari were sometimes employed as bridge-builders and sappers. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}
+## Estate Kastil
+Sejak pertengahan abad ke-14, perkebunan telah ditemukan di kastil Ottoman yang disebut 'Kastil Azbalari,' yang diorganisir hampir dengan gaya Janissary dan perkebunan lainnya, tetapi mereka tidak diwajibkan bersama dafcharma, dan mereka dibayar tunai dari kas negara. Meskipun mereka memulai sebagai lajang, mereka akhirnya diizinkan menikah, karena posisi dalam divisi berpindah ke putra-putra yang mampu. Setelah abad keenam belas, kastil perkebunan kadang-kadang digunakan untuk membangun jembatan dan menggali di bawah tembok. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}
 
-## Sea service
-The Ottomans continued the tradition of the Aydın-oghullari in employing 'azabs at sea, as Treasury-paid musketeers organised in companies under officers (reis), who might rise to command galleys or to chief posts at the Admiralty. The men of the Admiralty odjak were also known as 'azabs, and their duty was to guard warships in dock. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}
+## Layanan Maritim
+Ottoman melanjutkan tradisi Aydınğlu dalam menggunakan tanah di laut, di mana penembak membiayai uang publik, diorganisasi menjadi kompi di bawah perwira (rees), dan mereka dapat naik pangkat menjadi komandan kapal perang atau beberapa posisi senior di arsenal angkatan laut. Anggota arsenal juga dikenal sebagai estates, dan tugas mereka adalah menjaga kapal perang saat berada di dermaga. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}

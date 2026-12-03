@@ -2,11 +2,17 @@
 id: concept/asma-al-muqtadir
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-muqtadir.md}
 ---
 
-## Overview
-al-Muqtadir — The All-Powerful. It is name number 70 in the enumeration of God's most beautiful names in the hadith of Abu Hurayra at al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyya devoted a chapter of Jala' al-Afham to explaining these names {cite:jala-afham-ibn-qayyim}.
+## Ringkasan
+Al-Muqtadir: Yang Sempurna Mampu yang memenuhi titah-Nya. Ini adalah nama ke-70 dalam daftar Nama Terindah Allah yang disebutkan dalam hadis Abu Huraira menurut Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah mendedikasikan sebuah bab untuk menjelaskan nama-nama ini dalam klarifikasi pemahaman {cite:jala-afham-ibn-qayyim}.
 
-## In the Sunna
-Abu Hurayra reports: 'God has ninety-nine names — a hundred less one; whoever enumerates them enters Paradise' {cite:sahih-muslim}.
+## Per tahun
+Disebutkan dalam hadits Abu Huraira: "Sesungguhnya, Allah memiliki sembilan puluh sembilan nama, seratus kecuali satu; siapa pun yang menyebutkannya akan masuk Surga." {cite:sahih-muslim}.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mendefinisikan nama 'Al-Muqtadir' sebagai memiliki kekuatan penuh yang tidak dapat ditahan oleh apa pun. Kartu ini menyampaikan pernyataan tentang Al-Zajjaj, Al-Halimi, dan Al-Khattabi, serta menyatakan bahwa sekelompok ulama adalah musuhnya dalam Nama-nama Terindah, di antaranya Sufyan bin Uyaynah, Al-Khattabi, Ibn Mandah, Al-Halimi, Al-Bayhaqi, Ibn Hazm, Al-Asfahani, Ibn Al-Arabi, Al-Qurtubi, Ibn Al-Wazir, Ibn Hajar, Al-Uthaymeen, dan Al-Hamoud {cite:islamenc 104/1602}.
+
+Nama ini disebutkan di antara tempat-tempat nama dalam Al-Qur'an: [[passage/quran-54-42|54:42]] {cite:islamenc 104/1602}.
