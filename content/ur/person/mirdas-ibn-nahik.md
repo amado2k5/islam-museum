@@ -2,11 +2,12 @@
 id: person/mirdas-ibn-nahik
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/mirdas-ibn-nahik.md}
 ---
 
-## خلاصہ
-ایک شخص جو [[group/juhayna|جہینہ]] کی شاخ حرقہ سے تھا اور [[group/banu-murra|بنو مرہ]] کا حلیف تھا۔ ابن اسحاق کے ہاں اس کے بارے میں صرف اتنا ملتا ہے کہ وہ [[event/raid-of-ghalib-on-banu-murra|غالب بن عبداللہ کی بنو مرہ کی سرزمین پر غزوہ]] میں قتل ہوا۔ {cite:ibn-hisham-saqqa 4/271} اسے [[person/usama-ibn-zayd|اسامہ بن زید]] اور ایک انصاری نے پا لیا، اور جب انہوں نے ہتھیار اٹھائے تو اس نے کلمۂ توحید کی گواہی دی، مگر ان دونوں نے اسے قتل کر دیا۔ نبی کریم نے اسامہ پر اس فعل کا انکار کیا اور پوچھا: کلمۂ توحید کی ضمانت تمہیں کون دے گا؟ {cite:ibn-hisham-saqqa 4/271}
+## جائزہ
+دل کی جلن کا آدمی [[group/juhayna|جوہینا]], اتحادی کا [[group/banu-murra|میری لیڈی]]. ابن اسحاق کی روایت میں اس کے بارے میں صرف یہ ذکر ہے کہ وہ [[event/raid-of-ghalib-on-banu-murra|غالب بن عبداللہ کا بانو مارا کی زمین پر چھاپہ]]. {cite:ibn-hisham-saqqa 4/271} [[person/usama-ibn-zayd|اسامہ بن زید]] انصار کے ایک آدمی نے اسے پکڑ لیا۔ جب انہوں نے اپنی تلواریں اس پر رکھی تو اس نے کہا: "میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں،" تو انہوں نے اسے قتل کر دیا۔ نبی نے انکار کیا اور اسامہ سے پوچھا: "کون تمہارے سامنے گواہی دے گا کہ 'اللہ کے سوا کوئی معبود نہیں'؟" {cite:ibn-hisham-saqqa 4/271}
 
-## روایت کی علامات
-- ابن ہشام نے ابو عبیدہ سے اس کا حرقہ کی جہینہ سے نسبت بیان کیا ہے، اور محققین نے بعض نسخوں میں عبارت کے سیاق میں اضطراب کی طرف اشارہ کیا ہے۔ {cite:ibn-hisham-saqqa 4/271}
+## ناول سائنز
+- ان کی نسل ابن ہشام کی کتاب 'جحینہ کو ابو عبیدہ سے جلانے سے' منسوب کی جاتی ہے، اور مدیران کچھ نسخوں کی مسودہ نویسی میں بے ترتیبی کی نشاندہی کرتے ہیں۔ {cite:ibn-hisham-saqqa 4/271}

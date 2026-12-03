@@ -2,12 +2,15 @@
 id: person/muhammad-ibn-salih-al-uthaymin
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker K), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
-status: { review: published }
-provenance: { generated_by: "Claude Code (OCR-harvest worker K)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "al-Diya' al-Lami', Dar al-Thurayya 2019, part 1 printed pp. 5, 8; earlier card from Sharh Riyad al-Salihin vol. 5 cover" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/muhammad-ibn-salih-al-uthaymin.md}
 ---
 ## خلاصہ
-شیخ محمد بن صالح العثیمین سعودی عالم تھے، جن کی تصانیف میں [[work/sharh-riyad-al-salihin-uthaymin|«شرح ریاض الصالحین»]] ہے؛ ان کے نام سے منسوب خیراتی فاؤنڈیشن کا پتا عنیزہ ہے۔ {cite:uthaymin-sharh-riyad-vol5 p. 1} ان کی کتابوں میں جمعہ، عیدین اور استسقاء کے خطبات پر [[work/al-diya-al-lami|«الضیاء اللامع من الخطب الجوامع»]] ہے۔ {cite:al-diya-al-lami-uthaymin-thurayya-2019 p. 5}
+شیخ محمد بن صالح العثیمین ایک سعودی عالم تھے جن کے کاموں میں شامل ہیں [[work/sharh-riyad-al-salihin-uthaymin|ریاض کا مہینہ راستبازوں کا]]; ان کے نام سے منسوب چیریٹی فاؤنڈیشن کا ہیڈکوارٹر 'انیڈا' میں ہے۔ {cite:uthaymin-sharh-riyad-vol5 p. 1} ان کی کتابوں میں شامل ہیں: [[work/al-diya-al-lami|گوامی مہربانی سے لامیٹک روشنی]]، اس کے جمعہ کے خطبات، تہوار، اور بارش کی دعا۔ {cite:al-diya-al-lami-uthaymin-thurayya-2019 p. 5}
 
-## جامع عنیزہ کے خطیب
-[[work/al-diya-al-lami|«الضیاء اللامع من الخطب الجوامع»]] کے مقدمے میں وہ بتاتے ہیں کہ ان کے استاد [[person/abd-al-rahman-ibn-nasir-al-sadi|عبد الرحمن بن ناصر السعدی]] جمادی الآخرہ 1376ھ میں اپنی وفات تک عنیزہ کی جامع کبیر کے خطیب رہے، اور وہ اس منصب میں ان کے جانشین ہوئے۔ {cite:al-diya-al-lami-uthaymin-thurayya-2019 p. 8} ان کی فاؤنڈیشن کے مطابق انہوں نے 1376ھ سے 1421ھ تک وہاں خطبے دیے، اور 1392ھ میں ان میں سے کچھ اس کتاب میں شائع کیے۔ {cite:al-diya-al-lami-uthaymin-thurayya-2019 p. 5}
+## مسجد العینہ کے مبلغ
+تعارف میں [[work/al-diya-al-lami|گوامی مہربانی سے لامیٹک روشنی]] وہ کہتا ہے کہ اس کا استاد [[person/abd-al-rahman-ibn-nasir-al-sadi|عبدالرحمن بن ناصر السعدی]] وہ 1376 ہجری کے آخری جمعہ کو وفات تک العینہ کی مسجد الالعین میں مبلغ رہے، اور اس عہدے پر فائز ہوئے۔ {cite:al-diya-al-lami-uthaymin-thurayya-2019 p. 8} ان کے ادارے میں ذکر ہے کہ انہوں نے 1376 سے 1421 ہجری تک وہاں تبلیغ کی اور 1392 ہجری میں اس کتاب میں کئی خطبات شائع کیے۔ {cite:al-diya-al-lami-uthaymin-thurayya-2019 p. 5}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں انہیں محمد بن صالح العثیمین الوحیبی التمیمی کے طور پر شناخت کیا گیا ہے، جو 1347 ہجری میں پیدا ہوئے، فقہ، مفسر، کونسل آف سینئر اسکالرز کے رکن، قاسم کی یونیورسٹی شاخ میں شعبہ عقیدہ کے سربراہ، اور دو الحرمین کے لیکچرر تھے۔ ان کے کاموں میں المشرق الممتاز 'علاء زاد المستقنی'، 'فتح ذو الجلال'، 'الاکرام ب شر بلوغ المرام' اور 'الشرق رياض الصالحین' شامل ہیں۔ {cite:islamenc 108/10426}.

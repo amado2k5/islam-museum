@@ -2,18 +2,12 @@
 id: person/milo-cleveland-beach
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
- review: published
-provenance:
- generated_by: "Claude Code (OCR-harvest worker I)"
- model: claude-opus-5-5
- run: ocr-harvest-2026-11-04
- source: "source/beach-grand-mogul-1978 scan pp. 3, 4, 5, 9, 18"
- translator_of: content/ar/person/milo-cleveland-beach.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/milo-cleveland-beach.md}
 ---
 ## خلاصہ
-میلو کلیولینڈ بیچ «[[work/the-grand-mogul-beach|دی گرینڈ مغل: ہندوستان میں شاہی مصوری 1600–1660]]» کے مصنف ہیں، جو ولیمز ٹاؤن کے اسٹرلنگ اینڈ فرانسین کلارک آرٹ انسٹی ٹیوٹ کی 1978ء کی نمائش کی فہرست ہے، اسٹوارٹ کیری ویلچ اور گلین ڈی لاؤری کے تعاون سے۔ {cite:beach-grand-mogul-1978 p. 3} {cite:beach-grand-mogul-1978 p. 4}
+مائلو کلیولینڈ بیچ ایک مصنف ہیں [[work/the-grand-mogul-beach|عظیم مغل: بھارت میں شاہی مصوری 1600–1660]]، نمائش کیٹلاگ جو 1978 میں سٹرلنگ اور فرانسین کلارک انسٹی ٹیوٹ آف آرٹ، ولیمز ٹاؤن نے منظم کیا، جس میں اسٹیورٹ کیری ویلز اور گلین ڈی۔ لاری۔ {cite:beach-grand-mogul-1978 p. 3} {cite:beach-grand-mogul-1978 p. 4}
 
-## طریقہ
-دیباچے میں وہ لندن اور تہران میں تصاویر کے معائنے کے لیے ایک گرانٹ اور کتبے پڑھنے میں مدد کا ذکر کرتے اور اسٹوارٹ کیری ویلچ کی معلومات اور بصری پرکھ کا اعتراف کرتے ہیں۔ {cite:beach-grand-mogul-1978 p. 9} ان کے نزدیک تقریباً 1600 سے 1660 تک فطرت نگاری کی جستجو مغل مصوری کا مرکزی کارنامہ ہے، اور کتاب مغل مصوری پر «ایک ذاتی رائے» پر ختم ہوتی ہے۔ {cite:beach-grand-mogul-1978 p. 5} {cite:beach-grand-mogul-1978 p. 18}
+## طریقہ کار
+اس کے تعارف میں لندن اور تہران میں پینٹنگز کا جائزہ لینے اور تحریروں کو پڑھنے میں مدد کے لیے گرانٹ کا ذکر ہے، جو اسٹورٹ کیری ویلچ کے علم اور بصری فیصلے کو تسلیم کرتا ہے۔ {cite:beach-grand-mogul-1978 p. 9} وہ تقریبا 1600 سے 1660 کے درمیان فطرت کی تلاش کو مغل مصوری کی مرکزی کامیابی سمجھتے ہیں، اور کتاب کا اختتام اس کے "ذاتی نظریہ" کے ساتھ کرتے ہیں۔ {cite:beach-grand-mogul-1978 p. 5} {cite:beach-grand-mogul-1978 p. 18}

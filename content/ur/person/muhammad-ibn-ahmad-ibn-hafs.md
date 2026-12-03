@@ -2,10 +2,11 @@
 id: person/muhammad-ibn-ahmad-ibn-hafs
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/muhammad-ibn-ahmad-ibn-hafs.md}
 ---
 ## جائزہ
-محمد بن احمد بن حفص بخاری، ابو عبداللہ؛ ذہبی انہیں امام، مفتیِ بخارا اور اس کے عالم کہتے ہیں {cite:siyar-alam-nubala-ideas-house ص3222}۔ وہ لکھتے ہیں کہ انہوں نے اپنے والد سے فقہ پڑھی اور ان سے اہلِ بخارا نے فقہ پڑھی {cite:siyar-alam-nubala-ideas-house ص3222}۔ مزید یہ کہ وہ ائمہ اسلام و سنت میں سے تھے، ان کی تصانیف تھیں اور بڑی شہرت تھی {cite:siyar-alam-nubala-ideas-house ص3222}۔
+محمد ابن احمد بن حفص البخاری، ابو عبداللہ، جنہیں الظہابی کہا جاتا ہے، امام، مفتی اور بخاری کے عالم {cite:siyar-alam-nubala-ideas-house ص3222}. وہ کہتے ہیں کہ انہوں نے اپنے والد کی نگرانی میں فقہ کی تعلیم حاصل کی اور بخارا کے لوگ فقہ کی تعلیم حاصل کرتے تھے {cite:siyar-alam-nubala-ideas-house ص3222}. وہ مزید کہتے ہیں کہ وہ اسلام اور سنت کے نمایاں شخصیات میں سے ایک تھے، اور ان کے عظیم کارنامے اور شہرت تھی {cite:siyar-alam-nubala-ideas-house ص3222}.
 
 ## ان کی زندگی
-ذہبی کہتے ہیں کہ وہ تقریباً 270ھ تک جیے {cite:siyar-alam-nubala-ideas-house ص3222}۔ ان کے ترجمے کے عنوان میں وفات کا سال 264ھ درج ہے، اس لیے دونوں تاریخیں جیسی چھپی ہیں ویسی ہی رکھی گئی ہیں اور ان میں ترجیح نہیں دی گئی {cite:siyar-alam-nubala-ideas-house ص3222}۔ اسی صفحے پر محمد بن احمد بن حفص حرشی حیری نیشاپوری کا الگ ترجمہ ہے جو 263ھ میں فوت ہوئے؛ وہ دوسرا شخص ہے {cite:siyar-alam-nubala-ideas-house ص3222}۔
+الظہابی کہتے ہیں کہ وہ تقریبا سال 270 تک زندہ رہے۔ {cite:siyar-alam-nubala-ideas-house ص3222}. اندراج کا عنوان سال وفات 264 ہجری ہے، اس لیے دونوں تاریخیں ویسی ہی رہیں جیسی چھپائی گئی ہیں، اور ان میں سے کوئی انتخاب نہیں {cite:siyar-alam-nubala-ideas-house ص3222}. اسی صفحے پر ایک مختلف شخص، محمد بن احمد بن حفص الحارشی الهری کا اندراج ہے جو نیشاپور سے تھے، جو 263 ہجری میں وفات پا گئے۔ {cite:siyar-alam-nubala-ideas-house ص3222}.
