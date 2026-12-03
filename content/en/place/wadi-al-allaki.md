@@ -1,11 +1,12 @@
 ---
 id: place/wadi-al-allaki
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/wadi-al-allaki.md}
 ---
 ## Overview
-Al-Allaki is the name of a wadi in Lower Nubia, lying between the Nile and the shore of the Red Sea, about 62 miles south of Aswan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 440}
+Al-Alaki is the name of a valley in Lower Nubia, located between the Nile and the Red Sea coast, about 62 miles south of Aswan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 440}
 
 ## Gold mining
-In the Middle Ages the small valley looked like a large, populous and flourishing town, because it was a gold-mining area worked by black slave labour. Al-Ya'qubi remarked on its nuggets, and al-Idrisi describes how the prospectors fixed their positions at night, so as to see the gold dust glistening in the dark and mark the sites for the next day; the sand was then carried and washed in tubs of water. {cite:encyclopaedia-of-islam-2 vol. 1 p. 440}
+In the Middle Ages, the small valley looked like a large, densely populated and thriving city because it was a gold-mining area where black slave workers worked. Ya'qubi commented on his plot, and Al-Idrisi described how the diggers fixed their positions at night, watching the gold dust gleam in the dark and marking the locations for the next day; then he would carry the sand and wash it in basins. {cite:encyclopaedia-of-islam-2 vol. 1 p. 440}

@@ -2,10 +2,11 @@
 id: place/rize
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/rize.md}
 ---
 ## Overview
-Rize is a city on the Black Sea coast of Turkey and the seat of Rize Province, recorded by the German Archaeological Institute as a populated place. {cite:idai-gazetteer 2238326}
+Rizi is a city located on the Black Sea coast in Turkey and the seat of Rizi Province. It has been registered as a populated place by the German Archaeological Institute. {cite:idai-gazetteer 2238326}
 
 ## In the iDAI.gazetteer
-The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2238326 with the preferred name «Rize», classed as a populated place; its parent in the hierarchy is the administrative unit Rize Province. Among the names it records are «Rizeh», «Rhizus», «Ριζούντα» (Greek) and «ريزه» (Arabic). It links the place to GeoNames no. 740483 and to Pleiades no. 857297. {cite:idai-gazetteer 2238326}
+iDAI.gazetteer of the German Institute of Archaeology lists this place under the number 2238326 with the preferred name 'Rysi' and is classified as a populated place; its parent in the hierarchy is the administrative unit of Rize County. Among the names recorded by 'Rize' are 'Ryzès,' 'Ριζούντα' (in Greek), and 'Rize (in Arabic). The place is associated with the names of Geonymus number 740483 and Pleiades number 857297. {cite:idai-gazetteer 2238326}
