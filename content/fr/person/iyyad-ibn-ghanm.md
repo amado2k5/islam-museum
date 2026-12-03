@@ -2,24 +2,23 @@
 id: person/iyyad-ibn-ghanm
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/iyyad-ibn-ghanm.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/iyyad-ibn-ghanm.md}
 ---
+## Résumé
+Iyad ibn Ghanam al-Fihri de Qurraysh, et les archives muséales le décrivent comme l'un des compagnons et dirigeants. Selon al-Baladhuri, certains narrateurs le mentionnent parmi ceux qu'il nomma comme successeurs [[person/abu-ubayda-ibn-al-jarrah|Abu Ubaidah ibn al-Jarrah]] Quand il mourut le [[event/plague-of-amwas|Wabah Emmaus]] En 18 H. {cite:futuh-buldan-maarif-1407}
 
-## Vue d'ensemble
-Iyad ibn Ghanm al-Fihri des Quraysh, que les données du musée décrivent comme l'un des Compagnons et commandants. Dans al-Baladhuri, certains transmetteurs le mentionnent parmi ceux qu [[person/abu-ubayda-ibn-al-jarrah|'Abu Ubayda ibn al-Jarrah]] nomma comme successeurs alors qu'il mourait dans la [[event/plague-of-amwas|peste d'Amwas]] en 18 H. {cite:futuh-buldan-maarif-1407}
+La description de la succession ici est un récit de plusieurs narrateurs selon Al-Baladhuri, et non un rapport consensuel.
 
-La forme de nomination ici est le rapport de certains transmetteurs à al-Baladhuri, et non un rapport sur lequel on s'est mis d'accord.
+## Sa traduction dans Al-Isabah
+Ibn Hajar écrivit une biographie à son sujet dans Al-Isabah sous le numéro 6928 sous le titre « Iyad ibn Ghanm al-Ash'ari ». Dans ce texte biographique, les noms « al-Fihri ou al-Ash'ari » apparaissent dans Ibn Mandah, ce qui explique deux aspects de son attribution {cite:ibn-hajar-isaba p.1166}. Et tiré du hadith du Prophète : « Ô Iyad, ne te marie pas aux vieux ni aux stériles, car je suis plus miséricordieux envers toi. » La chaîne est faible selon Ibn Hajar {cite:ibn-hajar-isaba p.1166}. Il raconte qu'il a vu les Nabatéens brûler dans la jizya, alors il a dit à leurs ouvriers qu'il avait entendu le Prophète dire : « Allah punit ceux qui punissent les gens dans ce monde. » {cite:ibn-hajar-isaba p.1166}.
 
-## Son entrée à al-Isaba
-Ibn Hajar lui donne une mention en al-Isaba sous le numéro 6928 sous le nom « Iyad ibn Ghanm al-Ash'ari », tandis que le corps de l'entrée montre la mention d'Ibn Manda « al-Fihri ou al-Ash'ari », si bien que son attribution tribale repose sur deux lectures {cite:ibn-hajar-isaba p.1166} Parmi ses hadiths du Prophète : « Ô Iyad, ne te marie ni vieille femme ni stérile, car je surpasserai en nombre les nations par ta part » — sa chaîne est faible selon le jugement d'Ibn Hajar {cite:ibn-hajar-isaba p.1166} Il est également raconté qu'il a vu des Nabatées poussés à se tenir au soleil pour la jizya et a dit à leur agent qu'il avait entendu le Prophète dire que Dieu torture ceux qui torturent les gens dans ce {cite:ibn-hajar-isaba p.1166}
+## En conquête
+En traduction [[person/utba-ibn-farqad|Utbah ibn Farqad]] En raison de sa blessure, Umar le nomma chargé de la conquête, et il conquit Mossoul la dix-huitième année avec Iyad ibn Ghanam. {cite:ibn-hajar-isaba p.1000}. Il est rapporté dans la biographie d'Iyad qu'il signa le propriétaire du Daraya lors de son ouverture, ce qui lui fit preuve de sévérité envers lui {cite:ibn-hajar-isaba p.1166}.
 
-## Lors des conquêtes
-Dans l'entrée d'al-Isaba d'[[person/utba-ibn-farqad|Utba ibn Farqad]], il est rapporté qu'Umar employa Utba lors des conquêtes, et qu'il conquit Mossoul en 18 H avec Iyad ibn Ghanm {cite:ibn-hajar-isaba p.1000} Dans l'entrée d'Iyad lui-même, il est rapporté qu'il fut sévèrement traité avec le seigneur de Dara lors de sa conquête {cite:ibn-hajar-isaba p.1166}
+## Pour les jeunes visiteurs
+Iyad ibn Ghanam était un compagnon qui participa à la conquête du Levant et de la péninsule arabique durant le califat d'Umar, et il fut parmi ceux qui conquirent Mossoul en 18 H aux côtés d'Utbah ibn Farqad {cite:ibn-hajar-isaba p.1000}.
 
-## Pour les visiteurs plus jeunes
-Iyad ibn Ghanm était un Compagnon qui prit part aux conquêtes de la Syrie et de la Jazira sous Umar, et fut parmi ceux qui conquirent Mossoul en 18 H avec Utba ibn Farqad {cite:ibn-hajar-isaba p.1000}
-
-## Notes pour les chercheurs
-- al-Isaba fi Tamyiz al-Sahaba, entrée 6928 (al-Maktaba al-Asriyya scan, p. 1166) ; l'entrée porte le titre « al-Ash'ari » mais son texte relate la confusion entre « al-Fihri » et « al-Ash'ari » dans Ibn Manda et d'autres — les archives du musée le mentionnent comme al-Fihri ; le drapeau est consigné.
-- Le rapport selon lequel Abu Ubayda l'a nommé, dans al-Baladhuri, est un rapport de certains transmetteurs, pas un rapport sur lequel il a été convenu.
+## Note aux chercheurs
+- Al-Isabah fi Tamyiz al-Sahabah, biographie 6928 (Modern Library Survey, p. 1166) ; cette biographie s'intitule « Al-Ash'ari », mais son texte confère entre « Al-Fihri » et « Al-Ash'ari » selon Ibn Manda et d'autres, et les archives muséales s'appuient sur le travail de Fahri ; le document est consigné.
+- Les rapports selon lesquels Abu Ubaidah aurait été nommé son successeur selon Al-Baladhuri sont rapportés par plusieurs narrateurs, mais aucun rapport n'est confirmé.

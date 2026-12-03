@@ -2,15 +2,15 @@
 id: person/ibrahim-ibn-isa-al-zahid
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibrahim-ibn-isa-al-zahid.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibrahim-ibn-isa-al-zahid.md}
 ---
 ## Résumé
-Ibrahim ibn Isa al-Zahid fréquenta Ma'ruf al-Karkhi et entendit Abu Dawud al-Tayalisi et Muhammad ibn al-Muqri'. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] lui fait mention dans le dixième volume de [[work/hilyat-al-awliya|Hilyat al-Awliya]], imprimé numéro 672, séquence 673, à la page 393. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/393}
+Ibrahim ibn Isa al-Zahid, compagnon de Ma'ruf al-Karkhi, et entendit Abu Dawud al-Tayalisi et Muhammad ibn al-Muqri'. Sa biographie [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Dans la dixième partie "[[work/hilyat-al-awliya|Ornement pour saint]]» (Biographie imprimée 672) à la page 393, ordre 673. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/393}
 
-## Sa prière pour les autres communautés et ses paroles
-Abu Ja'far al-Dani raconte qu'il était dans la maison d'Ibrahim, et qu'après sa prière à l'aube, Ibrahim priait pour que les Juifs, les Chrétiens et les Mages soient guidés, puis levait les mains et disait : Ô Dieu, si Tu veux me mettre dans le Feu, agrandis mon corps jusqu'à ce qu'il n'y ait plus de place pour la communauté de Muhammad. Parmi ses paroles : le croyant a une bonne opinion de Dieu et fait confiance à Sa promesse ; il prend la piété comme registre et le Coran comme guide ; la peur est le chemin, le désir du mont, la honte anxieuse l'emblème, la prière un trésor, la patience un ministre et la honte le commandant. Plus on grandit en justice envers Dieu, plus Dieu nous fait craindre ; pensez bien de Dieu et vous ferez du bien. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/393}
+## Ses prières pour les autres nations et ses paroles
+Abu Ja'far al-Dani, qui était chez lui, raconta qu'une fois terminé de prier à l'aube, il appelait les Juifs, les chrétiens et les Mages pour obtenir conseil, puis levait les mains et disait : Ô Allah, si Tu es mon entrée dans le Feu, alors agrandis Ma création afin que le peuple de Muhammad n'y ait pas sa place. Parmi ses paroles : Les croyants ont une bonne espérance en Allah, peuvent être dignes de confiance dans Ses promesses, considèrent la piété comme une mesure et le Coran comme une preuve, la peur comme une preuve, la peur comme une monture, la peur comme un bouclier, la peur comme symbole, la prière comme richesse, la patience comme serviteur, et l'humilité comme chef ; et il n'y a pas de vérité qui augmente pour Allah si ce n'est qu'Allah augmente en crainte de Lui, qu'Il a une bonne espérance en Allah et qu'il a fait le bien. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/393}
 
-## Un rapport sur un homme du Paradis
-Ibrahim rapporte, par une chaîne à Ibn Umar, un rapport sur un homme du peuple du Paradis qui apparaissait au peuple, et chaque jour Mu'awiya apparaissait. La formulation n'est pas reproduite ici, et son jugement est laissé aux érudits des hadiths. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/393}
+## Nouvelles des Compagnons
+Ibrahim ibn Isa raconta, avec une série de transmissions d'Ibn Umar, un rapport du Prophète sur un homme du peuple du Paradis qui informa le peuple, et Muawiyah rapporta la nouvelle chaque jour. Ce rapport fut transmis par sa chaîne de transmission, mais ses paroles ne sont pas exprimées ici, et le jugement fut laissé aux érudits des hadiths. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/393}

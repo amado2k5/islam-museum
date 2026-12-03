@@ -2,25 +2,25 @@
 id: person/ibrahim-niass
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibrahim-niass.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibrahim-niass.md}
 ---
-# Ibrahim Niass
+# Ibrahim Anyas Al, Kolkhi
 
-Ibrahim Niass était un érudit sénégalais et cheikh soufi, porteur de la Tijani Fayda et fondateur de Medina Baye à Kaolack. Il est né à Tayba Ñaseen près de Kaolack le 8 novembre 1900, comme le montrent les articles anglais et français ainsi que Wikidata ; l'article arabe date sa naissance au jeudi 15 Rajab 1318 H, ce qui correspond au même jour, bien que son introduction indique le 7 novembre. {cite:wikipedia-ibrahim-niass-en} {cite:wikipedia-ibrahim-niass-ar} {cite:wikidata-ibrahim-niass}
+Ibrahim Aeneas Al-Kulkhi était un érudit soufi sénégalais et cheikh, auteur de Tijaniyya « Al-Faydah » et fondateur de la ville de Bay à Kulkh. Il est né à Taybah Iniasin près de Kulkh le 8 novembre 1900, comme mentionné dans les articles en anglais, en français et sur Wikidata ; l'article arabe indique qu'il est né le jeudi quinze de Rajab 1318 H, qui coïncide avec la même date, bien que l'introduction mentionne le 7 novembre.{cite:wikipedia-ibrahim-niass-en}{cite:wikipedia-ibrahim-niass-ar}{cite:wikidata-ibrahim-niass}
 
-## Éducation et études
+## Son enfance et sa quête de connaissances
 
-Son père, al-Hajj Abdullah Niass (d. 1922), était le principal représentant des Tijaniyya dans la région de Saloum. Ibrahim mémorisa le Coran sous sa direction, lors de la récitation Warsh, n'étudia sous la direction de personne d'autre, puis déménagea avec lui à Kaolack, où son père fonda la zawiya de Lewna Ñaseen. Après la mort de son père, son frère aîné Muhammad al-Khalifa lui succéda, tandis qu'Ibrahim enseignait à Kóosi Mbittéyeen. Il reçut des ijazas de plusieurs érudits, parmi lesquels Ahmed Skirej, qui l'autorisa le 23 Safar 1358 H, et Muhammad Abd al-Hayy al-Kattani. {cite:wikipedia-ibrahim-niass-ar} {cite:wikipedia-ibrahim-niass-en}
+Son père, Hajj Abdullah Inias (décédé en 1922), était le principal représentant de l'ordre Tijaniyya dans la région du Salam. Ibrahim mémorisa le Coran sous sa direction selon le récit Warsh, et il étudia auprès de son propre père. Il déménagea ensuite avec lui à Kolkh, où il fonda la zawiyah Luna Aniasin. Après la mort de son père, il fut remplacé par son frère aîné Muhammad le calife, et Ibrahim étudia à Kosi Mpetiyeen. Il reçut des licences de plusieurs érudits, dont Ahmed Skirk, qui accorda l'ijazah le 23 Safar 1358 H, et Muhammad Abdul Hay Al-Kettani.{cite:wikipedia-ibrahim-niass-ar}{cite:wikipedia-ibrahim-niass-en}
 
-## La Fayda et la Medina Baye
+## Al-Faydah et la fondation de Bay City
 
-En 1929, Niass annonça qu'on lui avait confié la clé des secrets de la connaissance divine et qu'il était devenu khalifa du Shaykh Ahmad Tijani dans l'ordre — le Fayda, ou déluge. Après un affrontement avec ses opposants en 1930, il fonda une nouvelle zawiya à Medina Baye dans le Kaolack. Lors de son premier Hajj en 1937, l'émir de Kano, Abdullahi Bayero, lui prêta allégeance, amenant avec lui la plupart des dirigeants Tijani du nord du Nigeria, et sa branche, la Niass Tijaniyya, devint la plus grande de cet ordre au monde. En 1961, il dirigea la prière du vendredi à al-Azhar — le premier ouest-africain à le faire — et fut surnommé Shaykh al-Islam ; il fut vice-président de la Ligue mondiale musulmane et conseiller de plusieurs dirigeants de son époque. {cite:wikipedia-ibrahim-niass-en} {cite:wikipedia-ibrahim-niass-fr}
+En 1929, Énée annonça qu'on lui avait donné la clé secrète de la connaissance et devint le successeur du cheikh Ahmad al-Tijani dans l'ordre connu sous le nom du Déluge. Après des affrontements avec ses adversaires en 1930, il fonda une nouvelle zawiya dans la ville baiale de Kolkh. Lors de son premier pèlerinage en 1937, l'émir de Kano, Abdullah Bayero, lui prêta serment d'allégeance, et la plupart des cheikhs Tijaniyya du nord du Nigeria suivirent. Sa branche — Tijaniyya des Aenias — devint la plus grande branche de cet ordre au monde. Il dirigea les prières à la mosquée Al-Azhar en 1961, devenant la première personne originaire d'Afrique de l'Ouest à le faire, et porta le titre de cheikh al-Islam. Il fut vice-président de la Ligue mondiale musulmane et conseiller de plusieurs dirigeants de son époque.{cite:wikipedia-ibrahim-niass-en}{cite:wikipedia-ibrahim-niass-fr}
 
-## Œuvres et voyages
+## Écrits et leur parcours
 
-Niass laissa environ soixante-quinze livres, parmi lesquels Kashif al-ilbas sur la Fayda du Sceau Abu al-Abbas, Ruh al-adab, écrit à vingt et un ans, Jawahir al-rasa'il et le Dawawin al-sitta, et il voyagea à travers le Hijaz, l'Égypte, le Maroc, l'Inde, le Pakistan et ailleurs pour répandre l'ordre. {cite:wikipedia-ibrahim-niass-ar}
+Énée laissa environ soixante-quinze livres, dont « Kashif al-Ilbas 'an Faydat al-Khatm Abu al-Abbas », « Ruh al-Adab » qu'il écrivit à vingt-et-un ans, « Le Joyau des lettres » et « Les Six Diwans ». Il voyagea au Hedjaz, en Égypte, au Maroc, en Inde, au Pakistan et ailleurs en tant qu'éditeur de l'ordre.{cite:wikipedia-ibrahim-niass-ar}
 
-## École et décès
+## Sa doctrine et sa mort
 
-L'article français le décrit dans son texte comme un maître soufi renommé et un leader spirituel au sein de la confrérie Tijani, et l'article anglais décrit son leadership de l'ordre soufi tijani en Afrique de l'Ouest. Sa jurisprudence n'est mentionnée dans aucun texte de l'article : la boîte d'information anglaise, référencée à l'étude de Brigaglia de 2013, donne la jurisprudence de Maliki et le credo ash'ari, et la boîte d'information arabe donne à Maliki la jurisprudence et un credo d'Ahl al-Sunna wa'l-Jama'a, les Ash'aris, tandis que la valeur de Wikidata est uniquement l'islam. Il est décédé à Londres le 26 juillet 1975 et a été enterré à Medina Baye. {cite:wikipedia-ibrahim-niass-fr} {cite:wikipedia-ibrahim-niass-en} {cite:wikipedia-ibrahim-niass-ar} {cite:wikidata-ibrahim-niass}
+L'article français le décrit comme un célèbre maître soufi et leader spirituel au sein de la communauté Tijaniyya, tandis que l'article anglais décrit son leadership de l'ordre soufi Tijaniyya en Afrique de l'Ouest. Quant à sa jurisprudence, aucun article ne le mentionne ; La boîte d'information en anglais lie la jurisprudence Maliki et le credo ash'ari à lui — basé sur une étude Brigalia (2013) — la jurisprudence malikie et le credo ash'ari, tandis que la base de données arabe relie la jurisprudence malikie à la credo de la communauté sunnite ash'ari, et Wikidata se limite à « l'islam ». Il est décédé à Londres le 26 juillet 1975 et a été enterré dans la ville de Bay.{cite:wikipedia-ibrahim-niass-fr}{cite:wikipedia-ibrahim-niass-en}{cite:wikipedia-ibrahim-niass-ar}{cite:wikidata-ibrahim-niass}

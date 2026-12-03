@@ -2,23 +2,22 @@
 id: person/imru-al-qays-ibn-hujr
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/imru-al-qays-ibn-hujr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/imru-al-qays-ibn-hujr.md}
 ---
-
-## Vue d'ensemble
-Imru' al-Qays ibn Hujr al-Kindi, connu sous le kunya « Dhu al-Qurooh » (celui avec les plaies), l'un des poètes les plus célèbres de la période préislamique et l'auteur de l'un des Mu'allaqat. Il est le fils de [[person/hujr-ibn-al-harith-al-kindi|Hujr ibn al-Harith al-Kindi]] et de [[group/kinda|Kinda]]. {cite:kamil-ibn-al-athir p. 384-385}
+## Résumé
+Imru' al-Qais ibn Hajar al-Kindi, connu sous le nom de « Dhu al-Quruh », fut l'un des poètes les plus célèbres de l'ère préislamique et l'auteur de l'un des Mu'allaqat. Il était le fils de [[person/hujr-ibn-al-harith-al-kindi|Hujar ibn al-Harith al-Kindi]] Et de [[group/kinda|Un peu comme ça]]. {cite:kamil-ibn-al-athir p. 384-385}
 
 ## Jeunesse
-Ibn al-Athir raconte que son père l'a chassé à cause de sa poésie, alors il se déplaçait parmi les tribus arabes, buvant du vin et chassant. {cite:kamil-ibn-al-athir p. 384-385}
+Ibn al-Athir mentionna que son père l'avait expulsé à cause de sa poésie, alors il voyageait entre les quartiers arabes, buvant du vin et chassant. {cite:kamil-ibn-al-athir p. 384-385}
 
-## La nouvelle de la mort de son père
-Lorsque la nouvelle de la mort de son père lui parvint, il buvait et jouait aux dés à Dumun au pays du Yémen, et il prononça un dicton qui devint un proverbe. Son sens est : « Il m'a laissé petit et m'a accablant, adulte, de son sang. Aujourd'hui je serai sobre, et demain je serai ivre : aujourd'hui c'est du vin, et demain une affaire. » {cite:kamil-ibn-al-athir p. 384-385}
+## Nouvelle du meurtre de son père
+Il apprit la nouvelle de la mort de son père alors qu'il buvait et jouait aux dés avec du sang du pays du Yémen. Il a dit : Un proverbe est devenu un proverbe significatif : Il m'a perdu quand j'étais enfant et son sang m'a porté comme un grand sang. Je me réveillerai aujourd'hui et je serai ivre demain, aujourd'hui le vin et demain ce sera le trouble. {cite:kamil-ibn-al-athir p. 384-385}
 
-Il se prohibea de boire vin et de femmes jusqu'à ce qu'il ait tué cent hommes des Banu Asad et divorcé d'une centaine de femmes. Il demanda de l'aide à Bakr et à Taghlib, et ils lui répondirent. Puis il sollicita l'aide de Himyar et d'Azd Shanua. {cite:kamil-ibn-al-athir p. 384-385}
+Il s'interdit de boire de l'alcool et de boire des femmes jusqu'à ce qu'il tue cent fils d'Asad et en libère cent. Il demanda donc de l'aide à Bakr et à Taghlib, et il répondit. Puis il prit Himyar et Azd Shanua. {cite:kamil-ibn-al-athir p. 384-385}
 
-## Chercher refuge auprès d'al-Samawal
-Lorsque al-Mundhir, seigneur d'al-Hira, le poursuivit, ses compagnons se dispersèrent de lui. Il débarqua avec [[person/al-samawal-ibn-adiya|al-Samaw'al ibn Adiya]], le Juif, dans la forteresse d'al-Ablaq. Il lui accorda une protection et lui confia sa famille et son armure. Il écrivit pour lui à al-Harith ibn Abi Shamir al-Ghassani, afin qu'il puisse le transmettre à César pour demander de l'aide afin de venger son père. {cite:kamil-ibn-al-athir p. 384-385}
+## Retour à Samawal
+Quand Al-Mundhir, le propriétaire d'Al-Hirah, lui demanda, ses amis se séparèrent de lui. Il descendit donc à [[person/al-samawal-ibn-adiya|Samuel bin Adiya]] Les Juifs dans le château d'Al-Ablaq, qui le protégeaient et lui confiaient sa famille et son armure. Il lui écrivit une lettre à Al-Harith ibn Abi Shammar Al-Ghassani pour la transmettre à César et lui demander son soutien afin de venger son père. {cite:kamil-ibn-al-athir p. 384-385}
 
 ## Extrait de l'émission Bustan al-Amal d'Omar Abdelkafy
-Omar Abdelkafy raconte l'histoire d'Imru' al-Qays comme exemple d'hommes de grande détermination : lorsque son père, roi de Kinda, fut tué, il donna son épée à son serviteur et lui demanda d'en informer ses trois fils, donnant l'épée à celui qui ne se lamenterait pas ; les deux aînés se lamentèrent, tandis qu'Imru' al-Qays, jouant aux échecs avec un ami, déclara que son père l'avait négligé quand il était jeune et l'avait accablé de son sang en étant adulte, « aujourd'hui vin, demain affaires », et qu'il était allé chercher de l'aide auprès de Khusraw pour retrouver le royaume de son père ; il mentionne le sens dans son vers selon lequel il cherche un royaume ou meurt et est excusé (needs_source: the story as the Sheikh tells it). {cite:assabile-omar-abdelkafy bustan-el-amal/ep09 00:00:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep09 00:01:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep09 00:01:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep09 00:02:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep09 00:02:30}
+Omar Abdul Kafi raconte l'histoire d'Imru' al-Qais comme exemple de personnes déterminées : Lorsque son père tua le roi Kindah, il donna son épée à son serviteur et lui conseilla de rencontrer ses trois fils. Quiconque était sous pression ne recevait pas d'épée, ce qui inquiétait les anciens. Quant à Imru' al-Qais, qui jouait aux échecs avec un ami, il dit que son père avait perdu Imru' quand il était enfant et avait pris son père avec son sang comme un grand homme : « Aujourd'hui il est vin, demain il est un trouble. » Il alla chercher de l'aide auprès de Khosrow pour reprendre le royaume de son père, et il mentionna le sens de son poème selon lequel il avait essayé de devenir roi ou de mourir, mais qu'il avait été pardonné ⁦(needs_source: القصة كما رواها الشيخ)⁩. {cite:assabile-omar-abdelkafy bustan-el-amal/ep09 00:00:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep09 00:01:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep09 00:01:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep09 00:02:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep09 00:02:30}

@@ -2,26 +2,26 @@
 id: person/insha-allah-khan
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/insha-allah-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/insha-allah-khan.md}
 ---
 
 ## Résumé
 
-Syed Insha Allah Khan, connu sous le nom d'Insha (v. 1752–1817), était un poète et écrivain indien en ourdou, persan et hindi aux cours de Delhi et Lucknow, et l'auteur de la première grammaire de l'ourdou {cite:wikipedia-insha-allah-khan-en}.
+Syed Inshallah Khan, connu sous le nom de Nisha (vers 1752–1817), était un poète et écrivain indien en ourdou, persan et hindi, ainsi que le premier grammaticaliste en ourdou {cite:wikipedia-insha-allah-khan-en}.
 
-## De Murshidabad à Delhi et Lucknow
+## De Murshidabad à Delhi et Lahore
 
-Son père, Mir Masha Allah Khan, était un médecin célèbre au service du Nawab Siraj-ud-Daula à Murshidabad, où Insha naquit {cite:wikipedia-insha-allah-khan-en}. L'article en ourdou retrace sa famille Sayyid à Najaf, son grand-père étant médecin convoqué à Delhi par l'empereur Farrukhsiyar {cite:wikipedia-insha-allah-khan-ur}. Insha vint à Delhi sous Shah Alam II, rejoignit l'armée de Mirza Najaf Khan en 1780 et atteignit la cour royale, où son esprit le rendit à parts égales célèbre et impopulaire {cite:wikipedia-insha-allah-khan-en}. Après l'aveuglement du Shah Alam II en 1788, il jugea Lucknow en 1791, entra à la cour du prince exilé Mirza Sulaiman Shikoh et déplaça son ustad Mushafi dans une rivalité légendaire, puis passa à la cour de Saadat Ali Khan, dont il tomba en faveur après une plaisanterie aux dépens du souverain ; il mourut en 1817, sans patron et en mauvaise santé {cite:wikipedia-insha-allah-khan-en}.
+Son père, Mir Masha Allah Khan, était un médecin renommé qui servit le Nawab de Murshidabad Siraj al-Daullah, où il est né {cite:wikipedia-insha-allah-khan-en}. Un article en ourdou raconte que sa famille Sayyid venait de Najaf, et que son grand-père était médecin, convoqué par l'empereur Farkh Sir à Delhi {cite:wikipedia-insha-allah-khan-ur}. Insha vint ensuite à Delhi sous le règne de Shah Alam II, où il rejoignit les forces de Mirza Najaf Khan, arriva au palais et devint célèbre pour son intelligence et son esprit, ce qui agaça les poètes de Delhi {cite:wikipedia-insha-allah-khan-en}. Après que Shah Alam II devint aveugle en 1788, il s'installa à Lucknow en 1791, entra à la cour du prince Mirza Suleiman Shikoh, rivalisa avec son maître, un érudit musulman, jusqu'à ce qu'il soit finalement démis de ses fonctions. Il rejoignit ensuite la cour de Saadat Ali Khan et acquit sa fortune, mais son statut déclina à cause de plaisanteries sur le Nawab. Il passa ses dernières années sans soins et en mauvaise santé jusqu'à sa mort en 1817. {cite:wikipedia-insha-allah-khan-en}.
 
-## Son œuvre
+## Ses œuvres
 
-Insha composa en ourdou, persan, arabe et parfois en hindi, punjabi et d'autres langues, et ses vers sont rassemblés dans le Kullyat-i-Insha {cite:wikipedia-insha-allah-khan-en}. Deux œuvres témoignent de sa linguistique — Rani Ketki Ki Kahani, une courte romance parmi les premières proses hindi, écrite sans un seul mot arabe ou persan, et Darya-e-Latafat (1807), un traité persan sur la grammaire et la rhétorique ourdoues ainsi que sur les dialectes de Delhi et de Lucknow dont la terminologie grammaticale est encore utilisée aujourd'hui {cite:wikipedia-insha-allah-khan-en} {cite:wikipedia-insha-allah-khan-ur}. Ses thèmes étaient délibérément excentriques, jusqu'à un ghazal entier sur un sous-vêtement féminin et un masnavi sur les combats de coqs {cite:wikipedia-insha-allah-khan-en}.
+Il s'agissait d'une œuvre érudite composée en ourdou, persan, arabe, et parfois en hindi, pendjabi et autres, et il a rassemblé sa poésie dans les « Collèges de composition » {cite:wikipedia-insha-allah-khan-en}. Parmi ses œuvres figurent « Rani Kitki Ki Kahani », une nouvelle tirée de la prose indienne la plus ancienne sans mots arabes ni persans, et « Daryai Latafat » (1807), un livre en persan sur la grammaire, la fluidité et les dialectes de Delhi et Lucknow, dans lequel il introduisit des termes grammaticaux encore utilisés aujourd'hui {cite:wikipedia-insha-allah-khan-en} {cite:wikipedia-insha-allah-khan-ur}. Sa poésie se distingue par des thèmes inhabituels et un type de lecture qui imite les paroles des femmes {cite:wikipedia-insha-allah-khan-en}.
 
 ## Foi
 
-Aucune source ne cite une école ou un ordre pour l'homme lui-même ; l'origine najafienne de sa famille Sayyid est une descendance et un passé familial, qui ne comptent jamais, et Wikidata n'a aucune valeur religieuse pour lui {cite:wikipedia-insha-allah-khan-ur} {cite:wikidata-insha-allah-khan}. Sa foi est donc enregistrée comme inconnue.
+Les sources écrites ne mentionnent aucune secte ni méthode pour l'homme lui-même ; son origine familiale vient de Najaf, sans aucune preuve de lignée ou d'origine familiale, et Wikidata n'a absolument aucune signification religieuse {cite:wikipedia-insha-allah-khan-ur} {cite:wikidata-insha-allah-khan}. Par conséquent, sa doctrine est enregistrée comme inconnue.
 
-## Notes pour les chercheurs
+## Note aux chercheurs
 
-Son année de naissance est débattue — le début et la boîte d'information de l'article en anglais et celui de l'article en ourdou indiquent environ 1752, le corps de l'article en ourdou indique 1756 à Murshidabad, et Wikidata indique les deux années comme affirmations concurrentes {cite:wikipedia-insha-allah-khan-en} {cite:wikipedia-insha-allah-khan-ur} {cite:wikidata-insha-allah-khan}. Le musée construit 1752 et conserve 1756 dans ses archives. Toutes les sources s'accordent sur sa mort le 19 mai 1817 à Lucknow {cite:wikipedia-insha-allah-khan-en} {cite:wikipedia-insha-allah-khan-ur}. Ni Murshidabad ni Lucknow ne possèdent encore de registre de place muséale, il ne porte donc aucun bord de place.
+L'année de sa naissance fait l'objet de débats : l'article anglais et sa boîte furent publiés, et l'article en ourdou fut publié vers 1752, tandis que le texte principal de l'article en ourdou indique qu'il est né en 1756 à Murshidabad, et Wikidata présente deux valeurs contradictoires {cite:wikipedia-insha-allah-khan-en} {cite:wikipedia-insha-allah-khan-ur} {cite:wikidata-insha-allah-khan}. Il fut construit en 1752 et la mention de 1756 est consignée dans ses archives. Les sources s'accordent à dire qu'il mourut le 19 mai 1817 à Lucknow {cite:wikipedia-insha-allah-khan-en} {cite:wikipedia-insha-allah-khan-ur}. Ni Murshidabad ni Lakhnu n'ont enregistré de place dans ce musée, donc le musée n'a aucun lien spatial.

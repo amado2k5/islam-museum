@@ -2,8 +2,8 @@
 id: person/ismail-al-khatbi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ismail-al-khatbi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ismail-al-khatbi.md}
 ---
 ## Résumé
-Isma'il ibn Isma'il ibn Bunan, Abu 'Umar al-Khatibi (269–350), muhaddith et historien de Bagdad ; fiable, accompli, noble et perspicace, versé dans l'époque des hommes et les rapports des califes, il compila une grande histoire ordonnée par années ; il mourut en Jumada II en 350. {cite:muntazam-ibn-al-jawzi j.7 p.8}
+Ismail ibn Ismail ibn Banan Abu Umar al-Khattabi (269–350 H) était un érudit des hadiths et historien de Bagdad ; il était digne de confiance, vertueux, noble, érudit, informé des jours du peuple et des nouvelles des califes, et écrivit d'importants ouvrages historiques classés par année ; il mourut à Jumada al-Akhirah en 350. {cite:muntazam-ibn-al-jawzi j.7 p.8}

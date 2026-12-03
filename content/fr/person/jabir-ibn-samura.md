@@ -2,15 +2,18 @@
 id: person/jabir-ibn-samura
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/jabir-ibn-samura.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/jabir-ibn-samura.md}
 ---
 
 ## Résumé
-[[person/jabir-ibn-samura|Jabir ibn Samura]] ibn Junada al-Amiri al-Suwa'i, un allié de Banu Zuhra. Sa mère est Khalida bint Abi Waqqas, sœur de [[person/saad-ibn-abi-waqqas|Sa'd ibn Abi Waqqas]]. Lui et son père avaient tous deux de la compagnie, et les auteurs des Sahihs racontent de lui {cite:ibn-hajar-isaba p. 194}.
+[[person/jabir-ibn-samura|Jabir bin Samra]] Bin Junadah Al-Amiri Al-Sawa'i, un allié de Banu Zuhra. Sa mère était Khalidah bint Abi Waqqas, une sœur [[person/saad-ibn-abi-waqqas|Saad bin Abi Waqqas]]. Lui et son père étaient amis, et les compagnons authentiques étaient informés de lui {cite:ibn-hajar-isaba p.194}.
 
-## Ce qu'il a raconté à propos de s'asseoir avec le Prophète
-Sharik raconte Simak de Jabir, qui a dit : « Je me suis assis avec le Prophète plus d'une centaine de fois » — narré par al-Tabarani. Dans le Sahih de sa part : « J'ai prié avec le Prophète plus de deux mille fois » {cite:ibn-hajar-isaba p. 194}.
+## Ce qu'il nous a dit à propos de s'asseoir avec le Prophète
+Sharik raconta Samak de Jabir qui disait : « Je me suis assis avec le Prophète plus d'une centaine de fois », a raconté Al-Tabarani. Et dans son récit original : « J'ai prié avec le Prophète plus de deux mille fois. » {cite:ibn-hajar-isaba p.194}.
 
-## Sa kunya, sa résidence et sa mort
-Ibn al-Sakan dit : sa kunya est Abu Abdallah, ou alors dit Abu Khalid. Il s'installa à [[place/kufa|Koufa]] et y construisit une maison, et mourut sous le gouvernorat de Bishr sur l'Irak en 74 H ; Salama ibn Junada raconta de son père qu'Amr ibn Hurayth pria pour lui {cite:ibn-hajar-isaba p. 194}.
+## Surnom, résidence et décès
+Ibn al-Sakan dit : Il s'appelait Abu Abdallah, et on dit : Abu Khalid. Il descendit [[place/kufa|Kufa]] Il y construisit une maison et mourut alors que Bishr était gouverneur de l'Irak en 74 H. Salamah ibn Junadah raconte par son père qu'Amr ibn Harith pria pour lui {cite:ibn-hajar-isaba p.194}.
+
+## Narration d'Ali (Al-Sallabi)
+Al-Sallabi le mentionna dans son récit d'Ali, disant à son sujet : « J'ai prié le Messager d'Allah plus de deux mille fois », et il s'installa à Koufa où il mourut en 74 H {cite:sallabi-ali-vol1 p. 70}.
