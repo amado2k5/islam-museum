@@ -2,18 +2,18 @@
 id: concept/jahr
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/jahr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/jahr.md}
 ---
 
 ## Vue d'ensemble
 
-Jahr (audible) et sirr (muet) dans le culte concernent la voix prononcée fort, et les écoles diffèrent quant aux limites de chacune. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6639}
+Les mots Jahr (audible) et sirr (silencieux) dans le culte font référence aux sons de prononciation forts, et les styles diffèrent selon leurs limites respectives. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6639}
 
-## Voix en prière
+## La voix de la prière
 
-Les Malikis, les Shafi'is et les Hanbalis disent que l'imam récite à voix haute dans des prières audibles ; les Hanafis le laissent choisir entre le bruit et le silence. La plupart des écoles font de la sunna, en quête silencieuse de refuge. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6640} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6642} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6643}
+Maliki, Shafi'i et Hanbal disent que l'imam récite la prière à voix haute ; les hanafites le laissèrent choisir entre bruit et silence. La plupart des écoles pratiquent la Sunnah, cherchant refuge dans le silence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6640} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6642} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6643}
 
 ## Autres lieux
 
-L'imam dit à voix haute la réponse à l'éloge, et les juristes divergent sur le fait qu'un fidèle solitaire prononce la salutation à voix haute. Il est recommandé de faire élever la voix lors du sermon. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6644} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6653}
+L'imam récite bruyamment tasbih (tasbih), et les juristes divergent sur le fait que seuls ceux qui prient doivent dire salam à voix haute. Il est recommandé d'augmenter le volume pendant le sermon. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6644} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6653}

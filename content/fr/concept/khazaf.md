@@ -2,23 +2,23 @@
 id: concept/khazaf
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/khazaf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/khazaf.md}
 ---
-## Actions et propriétés
-Le séchage et le nettoyage, notamment le khazaf du four, le plus subtil étant celui du crabe de mer, et les tuiles du toit sont de nature sanbadhaj {cite:canon-ibn-sina-print-v1 p.711}.
+## Verbes et propriétés
+Pour le séchage et le nettoyage, en particulier la poterie de four ; la plus précise est la céramique de crabe, et les tuiles de toit sont de type sacs de sable {cite:canon-ibn-sina-print-v1 p.711}
 
-## Cosmétiques
-Le khazaf du crabe de mer est en train de sécher et dégage les taches de rousseur et taches {cite:canon-ibn-sina-print-v1 p.711}
+## Ornements
+Les céramiques sur les crabes de mer séchent et enlèvent les taches et taches {cite:canon-ibn-sina-print-v1 p.711}
 
 ## Gonflements et pustules
-Un cérato est composé de khazaf pour la scrofula et lui apporte des bénéfices {cite:canon-ibn-sina-print-v1 p.711}
+Il fabriquait des grains à partir de potiers pour Scrofola et leur offrait des avantages. {cite:canon-ibn-sina-print-v1 p.711}
 
 ## Plaies et ulcères
-La pommade à base de khazaf est puissante dans la guérison, bénéficie des ulcères et élimine la gale, en particulier le khazaf du crabe de mer {cite:canon-ibn-sina-print-v1 p.711}.
+Les pommades fabriquées à partir de poterie sont puissantes en guérison, bénéfiques pour les ulcères d'estomac et éliminent les sauterelles, en particulier la poterie de crabe de mer {cite:canon-ibn-sina-print-v1 p.711}
 
 ## Organes oculaires
-Le livre indique que le khazaf chinois d'al-'ada'ir, pilé, élimine le ptérygium chronique, et que le khazaf du crabe de mer avec du sel extrait profite à al-murra et enlève la blanceur qui résulte de la guérison d'un ulcère ; les méthodes de mélange sont omises {cite:canon-ibn-sina-print-v1 p.711}
+Le livre indique que la poterie chinoise Al-Adair, qui est broyée, élimine les fossettes chroniques, et que les potiers de crabe de mer utilisant du sel extrait améliorent les noix et enlèvent la couleur blanche des plaies en cicatrisation ; les méthodes de mélange sont encore utilisées {cite:canon-ibn-sina-print-v1 p.711}
 
 ## Articulations
-Le khazaf du four est appliqué sur la goutte {cite:canon-ibn-sina-print-v1 p.711}
+Appliquer la poterie au four pour la goutte {cite:canon-ibn-sina-print-v1 p.711}

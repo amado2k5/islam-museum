@@ -2,12 +2,12 @@
 id: concept/lagh-noise-fiqh
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/lagh-noise-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/lagh-noise-fiqh.md}
 ---
 ## Résumé
-Lagh, dans le lexique, signifie bruit confus et mêlé, un bruit incompréhensible ; lagw est un discours sans sens ni effet. La différence est que lagh a un sens voulu, tandis que lagw peut ne pas {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646}.
+Dans les dictionnaires, « laag » est un son mêlé et déformé, un son incompréhensible ; « chant » est un discours sans sens ni effet. La différence est que « lagh » a le sens voulu, tandis que « lagu » peut ne pas avoir le sens voulu {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646}.
 
-## La décision
-La plupart des juristes recommandent d'abaisser la voix, et maintiennent le bruit détesté à trois endroits : après un enterrement, en temps de guerre, et pendant le souvenir, que ce soit par récitation, invocation, tahlil ou bénédiction du Prophète, sur le compte rendu de Qays ibn Abbad {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646}. La majorité fait une exception pour la talbiya du pèlerinage, où il est recommandé d'élever la voix, sur le hadith de Gabriel ordonnant aux compagnons du Prophète d'élever leur voix en talbiya, surtout lorsque l'état change, comme en montant, descendant ou montant {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13647}.
+## Verdict
+La plupart des experts juridiques recommandent de baisser le volume et de faire apparaître des sons indésirables à trois endroits : lors des funérailles, des guerres et des commémoratifs, que ce soit par la récitation, la prière, le tahleel ou la bénédiction du Prophète, d'après le récit de Qais ibn Abbad {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646}. La majorité ne sont pas des étudiants du Hajj, car élever la voix est recommandé dans le hadith de Gabriel, qui ordonne aux compagnons du Prophète de hausser la voix pendant la Talbiyah, surtout lorsque les conditions changent, comme lors de l'ascension, de la descente ou de l'ascension {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13647}.
 

@@ -2,23 +2,23 @@
 id: concept/kitab-al-amal
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/kitab-al-amal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/kitab-al-amal.md}
 ---
 ## Résumé
-Cheikh Omar Abdelkafy décrit le livre des actes dans la sixième leçon de « Al Fawzu Al Moubeen » : les feuilles volent et pendent au cou, et les gens reçoivent leurs livres de différentes directions. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:24:30} Le livre est lu comme on lit le résultat d'un examen, et il ne laisse rien de petit ni de grand non consigné. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:25:30} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:41:30}
+Le cheikh Omar Abdel Kafi décrit dans le sixième épisode de la série « La victoire claire » le livre des actes : journaux volant et pendus autour de leur cou, et des gens recevant leurs livres de diverses sources. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:24:30} Ce livre est lu pendant que les résultats de l'examen sont lus, et rien n'en est laissé de côté. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:25:30} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:41:30}
 
-## Les feuilles volantes et le vol des livres
-Le cheikh décrit les draps qui volent et pendent au cou, et dit que les gens prennent leurs livres par la droite, par la gauche ou par derrière le dos. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:24:30}
+## Faire voler des journaux et ramasser des livres
+Le cheikh décrivait des journaux qui volaient autour de lui et les pendaient autour de leur cou, et les gens prenaient leurs livres par la droite, la gauche ou l'arrière. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:24:30}
 
-## Lire le livre à la mesure d'un examen
-Le cheikh compare la lecture du livre aux résultats d'un examen, entre celui qui réussit et celui qui échoue. Il dit que la personne illettée lit son livre dans sa propre langue, et que chaque personne est comptée selon ses actes (needs_source: the grades and numbers in this illustration are illustrative and have no source). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:25:30}
+## Lire des livres sur une échelle de test
+Sheikh comparait la lecture de livres aux résultats d'examens entre ceux qui réussissaient et n'avaient pas réussi, disant que les personnes analphabètes lisent leurs livres dans leur propre langue, et que chacun est responsable de ses actes ⁦(needs_source: الدرجات والأرقام في هذا المثال توضيحية ولا مصدر لها)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:25:30}
 
-## Compter chaque petite chose et chaque grande chose
-Le cheikh décrit le Jour du Jugement, lorsque les registres des gens sont publiés un par un, et il fait appel au sentiment du Coran selon lequel le livre ne laisse rien de petit ou de grand non consigné. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:41:30}
+## En comptant tous les petits et grands
+Le cheikh décrivait le Jour du Jugement comme la nouvelle diffusée parmi les individus, parmi les gens, citant un verset du Coran selon lequel le Livre ne néglige pas les actes, qu'ils soient subtils ou significatifs. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:41:30}
 
-## Extrait des conférences Tafsir du cheikh Omar Abdelkafy (épisode 04)
+## Extrait de la leçon du cheikh Omar Abdul Kafi : Interprétation coranique (Épisode 04)
 
-Le cheikh dit que Dieu a tout compté dans un registre qui ne fait ni tort ni oublie, que les gens trouveront ce qu'ils ont fait dans le monde qui leur est présent, et que Dieu ne fait de tort à personne {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:55:00}.
+Le cheikh a dit qu'Allah a tout formulé dans un Livre qui n'est ni injuste ni oubliable, et que les humains trouvent ce qu'ils ont fait dans ce monde devant eux, et qu'Allah ne fait de tort à personne. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:55:00}.
 
-Il ajoute que Dieu fait de la personne son propre compteur sur les pages de ses actes, afin qu'il reconnaisse ses mauvaises actions, et il prie pour que l'ange des bonnes actions écrive du bien pour nous et que nous épargnions l'ange des mauvaises actions {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:55:30}.
+Il est mentionné que Dieu rend une personne responsable de ses actes, admet ses erreurs et prie Dieu de nous accorder le Roi des bonnes actions et le soulagement du Roi du mal {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:55:30}.

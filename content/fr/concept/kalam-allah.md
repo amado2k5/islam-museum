@@ -2,30 +2,30 @@
 id: concept/kalam-allah
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/kalam-allah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/kalam-allah.md}
 ---
 
 ## Résumé
-« Le Coran est la parole de Dieu ; elle a commencé de Lui sans formulation préalable, Il l'a envoyée à Son messager comme révélation, et les croyants l'ont affirmée comme telle » {cite:aqida-tahawiyya p. 12} ; pour lui, elle est « non créée, contrairement à la parole des mortels » {cite:aqida-tahawiyya p. 12}.
+« Et en effet, le Coran est la parole d'Allah ; de lui émerge sans paroles, et Il l'a révélé à Son Messager comme révélation, et les croyants l'ont confirmée par la vérité. » {cite:aqida-tahawiyya p.12}, et pour lui, « Il n'est pas une créature comme les mots du désert. » {cite:aqida-tahawiyya p.12}.
 
-## Les preuves qu'il cite
-Al-Tahawi cite deux versets de la sourate al-Muddaththir pour avertir quiconque dit que le Coran est la parole des mortels, puis conclut qu'il s'agit « du discours du Créateur des mortels, contrairement au discours des mortels » {cite:aqida-tahawiyya p. 13} (référence : [[passage/quran-74-25|al-Muddaththir 25]] et [[passage/quran-74-26|al-Muddaththir 26]]).
+## Preuves fournies par
+Al-Tahawi cite deux versets de la sourate Al-Muddathir pour avertir ceux qui disent que le Coran est le langage de l'homme, puis conclut qu'il s'agit « de la parole du Créateur de l'humanité, et qu'il ne ressemble pas au discours de l'homme. » {cite:aqida-tahawiyya p.13} (Références : [[passage/quran-74-25|Al-Mudathir 25]] و [[passage/quran-74-26|Al-Mudathir 26]]).
 
-## La décision sur celui qui en fait un discours mortel
-Il dit : « Quiconque l'entend et prétend que c'est le discours des mortels n'y croit pas » {cite:aqida-tahawiyya p. 12} ; ailleurs, il ajoute qu'il ne conteste pas le Coran, attestant qu'il s'agit du discours du Seigneur des mondes, ramené par l'Esprit Digne de confiance qui l'a enseigné au maître des messagers — rien de la parole créée ne l'égale — « et nous ne disons pas qu'il est créé » {cite:aqida-tahawiyya p. 20}.
+## Évaluer qui le poussait à parler aux humains
+Il a déclaré : « Donc, quiconque l'entend et prétend que c'est un langage humain n'y a pas cru. » {cite:aqida-tahawiyya p.12} Il ajouta ailleurs qu'il ne contredisait pas le Coran, et témoigna qu'il s'agit de la parole du Seigneur des mondes, révélée par un Esprit digne de confiance, et enseignée par l'Enseignant des Apôtres, et qu'il n'y a aucune création égale à Lui, « et Nous ne parlons pas par Sa création ». {cite:aqida-tahawiyya p.20}.
 
-## Décrire Dieu avec des attributs
-À cela s'ajoute son dicton : « Celui qui décrit Dieu avec un sens des significations des mortels a été mécru » {cite:aqida-tahawiyya p. 13}.
+## Description avec adjectifs
+Cela est accompagné de Ses paroles : « Quiconque décrit Allah comme un humain a incru. » {cite:aqida-tahawiyya p.13}.
 
-## Dans Lum'at al-i'tiqad d'Ibn Qudama al-Maqdisi
-Ibn Qudama dit qu'entre les attributs de Dieu figure qu'Il « parle avec une parole éternelle, entendue de Celui par qui Il veut de Sa création — Moïse l'a entendue de Lui sans intermédiaire » {cite:lumat-al-itiqad p. 15}. Le Coran pour lui est « envoyé, non créé ; de Lui il a commencé et à Lui il revient », « ayant un commencement et une fin, des parties et des portions, récitées par des langues, gardées dans les seins, entendues par les oreilles, écrites dans les codex » {cite:lumat-al-itiqad p. 18}. Il soutient que les musulmans ne diffèrent pas du fait que quiconque nie une sourate, un verset, un mot ou une lettre convenue est un incroyant — pour lui « une preuve concluante qu'il s'agit de lettres » {cite:lumat-al-itiqad p. 22}. Sa formulation est plus détaillée que celle d'al-Tahawi pour décrire le discours de Dieu.
+## À la lumière de la foi par Ibn Qudamah al-Maqdisi
+Ibn Qudamah disait que l'une des qualités de Dieu est qu'Il est « un locuteur d'une langue ancienne, entendue par quiconque Il veut, et Moïse l'a entendue de Lui sans intermédiaires. » {cite:lumat-al-itiqad p.15}. Et le Coran qui l'accompagne est « le lieu d'habitation qui n'a pas été créé, d'où il a commencé et revient », « Il a un commencement et une fin, des parties, récitées par la langue, gardées dans un coffre, entendues par l'oreille, écrites dans le Coran. » {cite:lumat-al-itiqad p.18}. Il est prouvé que les musulmans ne nient pas que quiconque rejette une sourate, un verset, un mot ou une sourate convenue est un mécréteur, et dans ce cas, il existe un « argument convaincant selon lequel il s'agit d'une sourate ». {cite:lumat-al-itiqad p.22}. Cette œuvre est plus détaillée que la description de la parole de Dieu par Al-Tahawawi.
 
-## Dans al-'Aqida al-Wasitiyya d'Ibn Taymiyya
-Ibn Taymiyya dit : « Une partie de la foi en Dieu et en Ses livres consiste à croire que le Coran est le discours envoyé par Dieu, non créé — de Lui il a commencé et à Lui revient — et que Dieu l'a véritablement dit » {cite:aqida-wasitiyya p. 17} {cite:aqida-wasitiyya p. 18}. « Il n'est pas permis de dire sans réserve qu'il s'agit d'un récit du discours de Dieu ou d'une expression de celui-ci ; lorsque les gens le récitent ou l'écrivent en codex, cela ne cesse pas d'être le discours de Dieu en vérité, puisque le discours « est véritablement attribué uniquement à celui qui l'a originé, pas à celui qui le transmet et le transmet » ; c'est « le discours de Dieu en lettres et significations — pas le discours de Dieu en lettres sans sens ni le sens sans lettres » {cite:aqida-wasitiyya p. 18}.
+## Dans la Confession de Wasitiyyah Ibn Taymiyyah
+Ibn Taymiyyah a dit : « Parmi la foi en Allah et en Ses livres se trouve la conviction que le Coran est la parole révélée d'Allah, et non la création, d'où il commence et revient, et qu'Allah le Tout-Puissant parle et l'appelle la vérité. » {cite:aqida-wasitiyya p.17} {cite:aqida-wasitiyya p.18}. « Il n'est pas permis de dire qu'il s'agit d'un récit tiré de la parole de Dieu ou d'une phrase à son sujet. » Si les gens le lisent ou l'écrivent dans le Coran, il n'est pas impossible que la parole d'Allah soit vraie, car l'expression « n'est associée qu'à celui qui l'a prononcée à l'origine, pas à celui qui l'a prononcée comme un vecteur », ce qui signifie « La parole d'Allah est une lettre et un sens ; La parole d'Allah n'est pas une lettre sans sens, ni un sens sans lettres. » {cite:aqida-wasitiyya p.18}.
 
-## Dans Maqalat al-Islamiyyin d'al-Ash'ari
-Dans « le récit de la somme des paroles du peuple des hadiths et de la sunna » dans Maqalat al-Islamiyyin, Abu al-Hasan al-Ash'ari présente ce que les gens des hadiths et de la sunna défendent, terminant par : « Et dans tout ce que nous avons mentionné de leurs paroles nous parlons, et à elle nous allons » {cite:maqalat-islamiyyin p. 350}. Il y rapporte qu'ils « disent : le Coran est la parole de Dieu, non créée ; et quant à la parole sur la pause et l'articulation — quiconque parle d'articulation ou de pause est, pour lui, un innovateur ; il n'est pas dit que l'articulation du Coran est créée, ni qu'elle est non créée » {cite:maqalat-islamiyyin p. 346}.
+## Dalam 'Articles des islamistes' oleh Al-Ash'ari
+Dans « Résumé des paroles de la communauté hadith et d'Ahl al-Sunnah » tiré de « Maqalat al-Islamiyyin », Abu al-Hasan al-Ash'ari présente la position des Ahl al-Hadis et de la Sunnah, concluant en disant : « Et avec tout ce que nous avons mentionné sur leurs paroles, nous disons, et nous allons vers Lui. » {cite:maqalat-islamiyyin p.350}. Il est mentionné qu'ils « disent : Le Coran est la parole d'Allah, pas la création, et que la parole est une pause et des mots. Quiconque le dit avec des mots ou des pauses est considéré comme un innovateur selon eux. Il n'est pas dit que les mots du Coran ont été créés, ni qu'ils soient sans création. » {cite:maqalat-islamiyyin p.346}.
 
-## Ce qui n'est pas couvert ici
-Cette entrée présente les positions de l'Aqida al-Tahawiyya, de Lum'at al-I'tiqad d'Ibn Qudama, d'al-Wasitiyya d'Ibn Taymiyya, ainsi que ce qu'al-Ash'ari a relaté dans Maqalat al-Islamiyyin des peuples des hadiths et de la sunna et a déclaré les siennes — chacune attribuée à son livre. Les paroles des Maturidis et des écoles sunnites et non sunnites restantes issues de leurs propres livres n'ont pas encore été ajoutées ; l'entrée nécessite un examen spécialisé avant promotion.
+## Ce qui n'est pas mentionné ici
+Cette entrée présente la position des enseignements de Tahalawi, l'intelligence des croyances d'Ibn Qudamah, le Credo de Wasitiyyah d'Ibn Taymiyyah, ainsi que ce qu'al-Ash'ari raconte dans « Maqalat al-Islamiyyin » sur les communautés hadiths et sunnah, affirmant qu'il relie chacune son propre livre. Les Maturidis et les autres écoles sunnites et non sunnites n'ont pas été ajoutées de leurs livres, et cette entrée nécessite une révision spéciale avant promotion.

@@ -2,19 +2,29 @@
 id: concept/kharaj
 lang: fr
 source_lang: en
-translators: ['Claude (claude-fable-5-2), draft translation']
-provenance: {generated_by: 'Claude Code subagent (spanish lane, records the document services could not return intact)', model: claude-fable-5-2, run: claude-fr-2026-11-19, source: content/en/concept/kharaj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/kharaj.md}
 ---
-## Vue d'ensemble
-Dans l'usage d'al-Baladhuri, le *kharaj* est l'impôt sur la terre et les produits prélevé sur les gens des traités de règlement et sur les protégés (*dhimmis*). C'est le nom général sous lequel tombent la capitation sur les têtes et la dîme sur la terre. {cite:futuh-buldan-maarif-1407}
+## Résumé
+Kharaj, dans l'usage d'Al-Baladhuri, est une taxe foncière et agricole imposée aux populations pacifiques et aux communautés dhimmi. C'est un terme général où la jizya sur la tête et la dîme sur la terre tombent. {cite:futuh-buldan-maarif-1407}
 
 ## Najran
-Dans la lettre du Prophète à [[place/najran|Najran]], les vêtements imposés étaient appelés « les vêtements du *kharaj* ». Ils étaient perçus en Safar et en Rajab : deux mille vêtements, chacun évalué à une once. Lorsque les gens de Najran présentèrent leur insuffisance à [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]], il dit qu'il considérait ce règlement comme une *jizya* sur leurs têtes, non comme un traité sur leurs terres. {cite:futuh-buldan-maarif-1407 p. 87-91}
+Dans le livre du Prophète pour [[place/najran|Najran]] Le pot prescrit s'appelait le « vase Kharaj », récolté à Safar et Rajab, deux mille jarres valant une once. Lorsque les habitants de Najran offraient leur pénurie à [[person/umar-ibn-abd-al-aziz|Omar ben Abdulaziz]] Il a dit qu'il voyait cette paix comme un tribut à leurs têtes, et non comme une paix sur leur terre. {cite:futuh-buldan-maarif-1407 p. 87-91}
 
-## Ta'if
-Al-Baladhuri rapporte qu'Umar écrivit aux gens de Ta'if, au sujet de leurs vignes, qu'aucune dîme n'était due sur elles. Il mentionne les opinions d'al-Thawri, d'Abu Yusuf, de Malik et d'autres sur l'obligation de l'aumône sur les récoltes et les fruits, et le seuil de cinq *awsuq*. {cite:futuh-buldan-maarif-1407 p. 78}
+## Taif
+Al-Baladhuri raconta qu'Umar écrivit aux habitants de Taif dans le vignoble qu'il n'y avait pas d'offrande à son sujet. Il mentionna l'école d'Al-Thawri, Abu Yusuf, Malik et d'autres concernant l'obligation de charité sur les grains et les fruits, ainsi que le nisab des cinq wasq. {cite:futuh-buldan-maarif-1407 p. 78}
 
-## Ibn Khurradadhbih
-Ibn Khurradadhbih présenta un registre de l'impôt foncier pour le *kharaj* d'al-Sawad, de ses districts et des autres provinces de son temps. Il le compara au revenu de Khusraw Parviz, qui atteignit quatre cent vingt millions de mithqals dans la dix-huitième année de son règne, puis six cents millions de mithqals par la suite. Il note que les gens d'al-Sawad interdisaient l'abattage des bovins afin que le labour se multiplie. {cite:masalik-mamalik-ibn-khurdadhbih pp. 13-18}
+## Ibn Khordadbeh
+Ibn Khordadbeh soumit les registres fiscaux pour le kharaj d'Al-Sawad, Kora et d'autres provinces de son époque. Il compara cette collecte avec la collecte du Khosrow Abrowiz, qui s'éleva à quatre cent vingt mille mithqal la dix-huitième année de son règne, puis six cent mille mithqal par la suite. Il mentionna que les habitants d'Al-Sawad interdisaient l'abattage du bétail en raison du labourage excessif. {cite:masalik-mamalik-ibn-khurdadhbih pp. 13-18}
 
-Voir [[concept/jizya|la capitation]] et [[concept/kharaj-lands|les règles sur la terre du kharaj]].
+voir [[concept/jizya|Jizya]] و [[concept/kharaj-lands|Règnes sur les terres du Kharaj]].
+
+
+## Kharaj : Loyer foncier ou taxes
+L'auteur mentionne que kharaj désigne jizya, rente et rendement, et l'une de ses significations est rente si l'État est un état de rente, comme l'a affirmé Ibn Taymiyyah {cite:usul-iqtisad-islami-0660 p. 240}.
+
+Il existe deux types d'abcès : les abcès à nombre fixe et les abcès produits par les agriculteurs qui partagent le rendement. La quantité varie en fonction de la qualité du sol, de la culture et de la consommation d'alcool. La détermination pour chaque type s'appelle « broderie kharaj » {cite:usul-iqtisad-islami-0660 p. 240}.
+
+Les impôts (kharaj) doivent être justes ; ni l'augmentation du fardeau ni la diminution des contribuables ne nuisent aux contribuables. L'auteur cite Abu Yusuf selon lequel l'injustice réduit les impôts, et la hausse des taux réduit les recettes {cite:usul-iqtisad-islami-0660 p. 241}.
+
+L'auteur relie le kharaj au hadith : « kharaj avec responsabilité » (voir [[concept/kharaj-bil-daman|Abcès avec garantie]]) {cite:usul-iqtisad-islami-0660 p. 240}.
