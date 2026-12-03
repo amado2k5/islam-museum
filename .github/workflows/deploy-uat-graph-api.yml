@@ -1,0 +1,32 @@
+name: Deploy the graph API to UAT
+
+# UAT for the graph API: https://uat-api.islam.museum/v1/graph/. Manual only, like every deploy here, and started by
+# the founder. It deploys the Worker islam-museum-graph-api-uat from main and gives it the UAT AuraDB credentials
+# held in the `uat` GitHub Environment. Nothing it does reaches api.islam.museum, the production Worker or the
+# production database: the shared workflow refuses a UAT run that names a production host, and the UAT Environment
+# holds only the UAT instance's credentials.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "check: run the tests and say what would happen, writing nothing. release: deploy the Worker and verify it."
+        required: true
+        type: choice
+        options: [check, release]
+        default: check
+
+permissions:
+  contents: read
+  deployments: write
+
+concurrency:
+  group: graph-api-deploy-uat
+  cancel-in-progress: false
+
+jobs:
+  uat:
+    uses: ./.github/workflows/deploy-graph-api-env.yml
+    with:
+      environment: uat
+      action: ${{ inputs.action }}
+    secrets: inherit

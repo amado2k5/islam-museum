@@ -1,0 +1,65 @@
+# The graph API: a Worker in front of the museum's Neo4j projection (docs/adr/0003, docs/engineering/93-neo4j-graph-api.md).
+# Deployed only by its own workflows (.github/workflows/deploy-graph-api.yml and deploy-uat-graph-api.yml), started by
+# the founder, never by the website's deploy and never by an agent. The website's Workers and bucket are not named
+# here, and this Worker binds no bucket: it can read and write nothing of the site.
+#
+# Production: https://api.islam.museum/v1/graph/*, Worker islam-museum-graph-api, the production AuraDB instance.
+# The route sits on the host that already serves the static API from R2 (/api/v1/...); only /v1/graph* reaches this
+# Worker. The Worker is also reachable on its workers.dev address, which is how a first deploy is checked.
+#
+# Secrets, copied at each deploy from the GitHub Environment's secrets of the same names (never in this file, never
+# in git): NEO4J_URI, NEO4J_USERNAME, NEO4J_PASSWORD, NEO4J_DATABASE: the four lines of the credentials file Aura
+# gave for the instance. An Aura database is named after its instance, not "neo4j", so the name travels with them.
+name = "islam-museum-graph-api"
+main = "src/index.js"
+compatibility_date = "2025-10-11"
+workers_dev = true
+routes = [{ pattern = "api.islam.museum/v1/graph*", zone_name = "islam.museum" }]
+
+[observability]
+enabled = false
+
+# The keep-alive. AuraDB Free pauses an instance after 72 hours without a write (reads do not count) and deletes it
+# after 30 days paused. Once a day, well inside the 72 hours; a cron cannot say "every 36 hours".
+[triggers]
+crons = ["17 3 * * *"]
+
+[vars]
+ENVIRONMENT = "production"
+# free, professional: which limits /v1/graph/health reports against.
+NEO4J_TIER = "free"
+# How long an answer may be cached. The graph revision is part of every cache key, so a sync retires cached answers
+# at the edge within a minute; this is how long a browser may keep one.
+CACHE_SECONDS = "86400"
+ROBOTS = "allow"
+
+# Sixty uncached requests a minute per address; answers served from the cache are not counted.
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "7301"
+simple = { limit = 60, period = 60 }
+
+# ---------------------------------------------------------------------------------------------
+# UAT: the same code, deployed with `wrangler deploy --env uat` as a second, independent Worker
+# islam-museum-graph-api-uat with its own secrets (the UAT AuraDB instance), reached at
+# https://uat-api.islam.museum/v1/graph/*. Bindings and vars are not inherited by a wrangler environment, so they are
+# stated again. Nothing in this section names a production resource, so a UAT deploy cannot touch production's
+# Worker, route or database.
+[env.uat]
+workers_dev = true
+routes = [{ pattern = "uat-api.islam.museum/v1/graph*", zone_name = "islam.museum" }]
+
+[env.uat.triggers]
+crons = ["47 3 * * *"]
+
+[env.uat.vars]
+ENVIRONMENT = "uat"
+NEO4J_TIER = "free"
+# Short, so a change synced to UAT is seen in a browser within minutes.
+CACHE_SECONDS = "300"
+ROBOTS = "disallow"
+
+[[env.uat.ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "7302"
+simple = { limit = 60, period = 60 }

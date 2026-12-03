@@ -124,6 +124,24 @@ The static JSON API repeats the licence of each record in a `license` field. Att
 
 The data model, including the JSON Schemas in `schema/*.schema.json`, is itself CC0, so the same formats can be reused for another collection.
 
+### The graph API: questions across the whole graph (merged 3 December 2026; **not deployed yet**)
+
+The static API answers "what is this record and what is next to it". A second, queryable API answers what cannot be written out in advance: how any two records are connected, and what lies within a few hops of a record along chosen relations and centuries. It is a read-only Cloudflare Worker over a Neo4j projection of this repository (ADR 0003); the projection is rebuilt from git and adds nothing git does not say. **Until the founder deploys it, none of these addresses answers.**
+
+| Address (under `https://api.islam.museum`) | Answers |
+|---|---|
+| `/v1/graph/` | The endpoints and the MCP tools |
+| `/v1/graph/search?q=` | Records by name, in any of the seven languages |
+| `/v1/graph/neighborhood?slug=&depth=` | The records within 1 to 3 hops, typed edges, a count by Hijri century; filters `relTypes`, `nodeTypes`, `minYearAH`, `maxYearAH` |
+| `/v1/graph/path?from=&to=` | The shortest recorded connection as ordered steps; `mode=shortest`, `all_shortest` or `scholarly_chain`; `excludeUnverified` |
+| `/v1/graph/lineage?scholar=` | A scholar's teachers and students, level by level |
+| `/v1/graph/lexicon-bridge?termSlug=` (or `root=`) | A term, and the texts, schools and scholars around it |
+| `/v1/graph/viewpoints?topicSlug=` | Every recorded position on a contested matter, attributed and cited, with its holders; no verdict |
+| `/v1/graph/export?slugs=&format=` | A selection as `json-ld`, `graphml`, `csv` or `bibtex` |
+| `POST /v1/graph/mcp` | The same as Model Context Protocol tools (Streamable HTTP, protocol 2026-07-28 and the 2025 handshake revisions) |
+
+Every answer takes `lang` (`ar`, `en`, `ur`, `tr`, `id`, `fr`, `es`), names the sources of each record and relation and resolves them under `citations`, states the commit it was synced from, and is CC0. A record's full fields and its prose stay where they are: `/api/v1/<class>/<slug>.json` and the page. Reference and operations: [`docs/engineering/93-neo4j-graph-api.md`](../engineering/93-neo4j-graph-api.md). To run it yourself: `docker/neo4j/docker-compose.yml` and `npm run neo4j:sync`.
+
 ## 3. The record: `data/<class>/<slug>.yaml`
 
 Twenty-four classes: `person`, `group`, `polity`, `event`, `period`, `journey`, `place`, `building`, `object`, `media`, `work`, `passage`, `concept`, `language`, `practice`, `exhibit`, `question`, `source`, `dataset`, `listing`, `screen`, `job`, `invention`, `award`. Each has a JSON Schema in `schema/<class>.schema.json`; the fields every class shares are in `schema/_base.schema.json` and are described here. Class-specific fields are documented in each schema; the invention record shape is also illustrated in `docs/inventions/schema.md`.

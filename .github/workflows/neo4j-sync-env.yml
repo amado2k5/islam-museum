@@ -1,0 +1,91 @@
+name: Sync Neo4j from git (reusable, one environment)
+
+# Makes one environment's Neo4j instance agree with the graph in git (scripts/graph/sync-to-neo4j.ts). Git is the
+# source of truth: this compiles the repository at `ref`, projects it, and writes only what differs (incremental) or
+# everything (full_reconcile). It publishes nothing to Cloudflare and touches no bucket, Worker or page.
+#
+# The environment decides which instance: the GitHub Environment (production, uat) holds its own NEO4J_URI,
+# NEO4J_USERNAME, NEO4J_PASSWORD and NEO4J_DATABASE secrets (the four lines of the credentials file Aura gave for
+# that instance; an Aura database is named after its instance, not "neo4j") and, if the instance is not on the Free
+# tier, a NEO4J_TIER variable. The run names its environment to the sync,
+# which refuses a database stamped with the other environment's name.
+#
+# An environment whose secrets are not set yet is skipped with a notice, not failed.
+on:
+  workflow_call:
+    inputs:
+      environment:
+        description: "GitHub Environment: production or uat"
+        required: true
+        type: string
+      mode:
+        description: "incremental or full_reconcile"
+        required: false
+        type: string
+        default: incremental
+      ref:
+        description: "The commit, tag or branch to sync from"
+        required: false
+        type: string
+        default: main
+
+jobs:
+  sync:
+    name: ${{ inputs.mode }} (${{ inputs.environment }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment: ${{ inputs.environment }}
+    permissions:
+      contents: read
+    steps:
+      - name: Check the request and the environment's secrets
+        id: gate
+        env:
+          ENVIRONMENT: ${{ inputs.environment }}
+          MODE: ${{ inputs.mode }}
+          HAS_SECRETS: ${{ secrets.NEO4J_URI != '' && secrets.NEO4J_USERNAME != '' && secrets.NEO4J_PASSWORD != '' && secrets.NEO4J_DATABASE != '' }}
+        run: |
+          set -euo pipefail
+          fail() { echo "::error::$1"; exit 1; }
+          case "$ENVIRONMENT" in production|uat) ;; *) fail "unknown environment \"$ENVIRONMENT\": the graph has production and uat." ;; esac
+          case "$MODE" in incremental|full_reconcile) ;; *) fail "unknown mode \"$MODE\": incremental or full_reconcile." ;; esac
+          if [ "$HAS_SECRETS" != "true" ]; then
+            echo "::notice::Environment \"$ENVIRONMENT\" does not have all four Neo4j secrets yet (NEO4J_URI, NEO4J_USERNAME, NEO4J_PASSWORD, NEO4J_DATABASE): nothing to sync."
+            echo "### Neo4j sync skipped: environment \`$ENVIRONMENT\` has no Neo4j secrets yet" >> "$GITHUB_STEP_SUMMARY"
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v7
+        if: steps.gate.outputs.run == 'true'
+        with:
+          ref: ${{ inputs.ref }}
+      - uses: actions/setup-node@v7
+        if: steps.gate.outputs.run == 'true'
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install
+        if: steps.gate.outputs.run == 'true'
+        run: npm ci --ignore-scripts
+      - name: Compile the graph, check it against the tier, and sync
+        if: steps.gate.outputs.run == 'true'
+        env:
+          NEO4J_URI: ${{ secrets.NEO4J_URI }}
+          NEO4J_USERNAME: ${{ secrets.NEO4J_USERNAME }}
+          NEO4J_PASSWORD: ${{ secrets.NEO4J_PASSWORD }}
+          NEO4J_DATABASE: ${{ secrets.NEO4J_DATABASE }}
+          NEO4J_TIER: ${{ vars.NEO4J_TIER || 'free' }}
+          ENVIRONMENT: ${{ inputs.environment }}
+          MODE: ${{ inputs.mode }}
+          # The compiler holds ninety thousand records in memory (scripts/build-graph.ts, without their prose).
+          NODE_OPTIONS: --max-old-space-size=12288
+        run: npm run neo4j:sync -- --mode "$MODE" --environment "$ENVIRONMENT" --report neo4j-sync-report.json
+      - name: Keep the capacity report
+        if: steps.gate.outputs.run == 'true' && always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: neo4j-sync-report-${{ inputs.environment }}
+          path: neo4j-sync-report.json
+          if-no-files-found: ignore
+          retention-days: 30

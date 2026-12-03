@@ -1,6 +1,6 @@
 # Project status and how to resume
 
-_Last updated 30 November 2026._ Read this first in a new session, then `docs/plan/00-README.md` (the plan) and `CLAUDE.md` (the rules)._
+_Last updated 3 December 2026._ Read this first in a new session, then `docs/plan/00-README.md` (the plan) and `CLAUDE.md` (the rules)._
 
 ## Reach — the Tranco ranking log
 
@@ -78,6 +78,16 @@ charters + diplomats), `maahid` (madrasa/library/observatory/bimaristan + learne
 `mawt` (tomb/shrine buildings), `ulum` (scientists by field), `funun` (artists by art); and the occasions-and-society wave: `aayad` (festivals and occasions incl. Ramadan, the Eids, Hajj, Kaaba ceremonies, life/death/war rites, customs and foods), `himam` (disability), `zakat` (zakat and sadaqat incl. the eight asnaf), `itq` (emancipation and equality), `hukm` (governance: khilafa, wuzara, wulah, qudah, diwans, madhhabs), `atfal` (children: companions, prodigies, rights), `masakin` (the poor and ahl al-suffa), `muamalat` (the fiqh of dealings: faraid/wasiyya, nikah and muharramat, contracts and riba, lawful food, muskirat, uqubat, fatwas), `dukhul` (entering Islam: the converts, modern reverts, leavers and the apostate-prophets, shahada/kufr/ridda rulings), `maadin` (metals, money, jewellery and the wealthy — Qarun, hoarding, the a'yan; the counterpart of masakin). Each has
 `/{lang}/<slug>/` in seven languages, `/api/v1/<slug>.json`, an Explore menu entry and curated
 membership through `<slug>-browser` tags. Plans 77–86, specs 70–79, lane `shelves`. A further browser, `tanmiya` (Human Development — NLP and the human-development movement in the Arab and Muslim world, plan 97/spec 91, lane `tanmiya`), is tag-driven only and joins the same ShelfPage with its own `sig/TanmiyaRoute.astro` signature view.
+
+## The graph query service (3 Dec 2026)
+
+Founder decision of 3 December 2026 (ADR 0003, `docs/delegation/neo4j-graph-api-proposal.md`): a Neo4j projection of the graph and a read-only graph API. **Merged, not deployed: nothing is live.**
+
+- **Built (stage 1):** the projection and sync (`scripts/graph/`, `npm run neo4j:sync`), a local mirror (`docker/neo4j/`), the Worker (`workers/graph-api/`: search, neighbourhood, path, lineage, lexicon bridge, viewpoints, export, MCP, a daily keep-alive), and per-environment workflows for sync and deploy. Runbook: `docs/engineering/93-neo4j-graph-api.md`.
+- **Instances:** two AuraDB Free instances created by the founder, `islam_museum_production` and `islam_museum_uat`, each loaded with the whole graph from `84d77a90f5b` on 3 December 2026: 93,517 nodes and 130,565 relationships, 46.8% and 32.6% of the Free limits.
+- **Waiting on the founder:** the four Neo4j secrets in each GitHub Environment, rotating the two instance passwords, then "Deploy the graph API to UAT" and "to production" (runbook sections 5 and 6). Until a Worker is deployed, nothing keeps an instance awake except syncs: AuraDB Free pauses after 72 hours without a write.
+- **Not verified until a deploy:** the Worker route on `api.islam.museum` beside the static API's bucket domain, the rate-limit binding, and the scheduled keep-alive.
+- **Stage 2, proposed:** the workbench on `/[lang]/graph/`, `llms.txt` and OpenAPI entries, and the page integrations (the bar on every record page is a `rewrites-all-pages` change held for the founder).
 
 ## The local harvest (outside the repo)
 

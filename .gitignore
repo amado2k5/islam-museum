@@ -40,3 +40,6 @@ docs/decisions/islamlab-match.jsonl
 # local-mt work dirs (docx batches, ledgers, downloads) + azure creds
 local-mt-work/
 .env.azure
+
+# wrangler dev keeps its local state here
+.wrangler/

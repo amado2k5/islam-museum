@@ -15,6 +15,7 @@
     "cite-check": "tsx scripts/cite-check.ts",
     "wordmap": "tsx scripts/wordmap.ts",
     "graph": "tsx scripts/build-graph.ts",
+    "neo4j:sync": "tsx scripts/graph/sync-to-neo4j.ts",
     "derive": "tsx scripts/derive.ts",
     "api": "tsx scripts/export-api.ts",
     "coverage": "tsx scripts/report/coverage.ts",
