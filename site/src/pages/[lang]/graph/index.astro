@@ -28,7 +28,7 @@ const payload = { lang, labels, inv, classes: Object.fromEntries(CLASSES.map((c)
     <h1 style="margin:0 0 6px">{G.title}</h1>
     <p class="muted" style="max-width:var(--measure);margin:0 0 14px">{G.lede}</p>
     {/* The workbench asks the graph service for what this page's static files cannot hold: a road between any two records. */}
-    <p class="ui" style="margin:0 0 14px"><a class="chip" style="border:1px solid var(--gold)" href={`/${lang}/graph/workbench/`}>{T.workbench.title} <span class="flip" aria-hidden="true">→</span></a> <span class="muted" style="font-size:.85rem">{T.workbench.mode_trace}</span></p>
+    <p class="ui" style="margin:0 0 14px"><a class="chip" style="border:1px solid var(--gold)" href={`/${lang}/graph/workbench/`}>{T.workbench.title} <span class="flip" aria-hidden="true">→</span></a> <a class="chip" style="border:1px solid var(--gold)" href={`/${lang}/graph/views/`}>{T.views.title} <span class="flip" aria-hidden="true">→</span></a> <span class="muted" style="font-size:.85rem">{T.workbench.mode_trace}</span></p>
     <form class="ui gx-form" data-gx-form role="search">
       <label for="gx-from" class="sr-only">{G.from_label}</label>
       <span style="position:relative;display:inline-block">

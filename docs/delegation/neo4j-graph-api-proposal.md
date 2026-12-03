@@ -44,6 +44,25 @@ Not touched in stage 1: `site/`, `data/`, `content/`, `schema/`, `i18n/`, the va
 - The "Trace lineage and connections" chip on record pages and the "See the scholars behind these positions" link on records with a perspectives block. Both can be added in the plain file `site/public/shell/entity.js` (one upload, not a rewrite of every page); the words are already in `i18n/` (`workbench.trace_bar`, `workbench.viewpoints_network`).
 - **For the founder's timing:** an entry in the header menu, which rewrites every page of the site (a `rewrites-all-pages` deploy).
 
+## 4a. Stage 3: the views of the graph, the documents and the guides (built 3 December 2026)
+
+**Asked by the founder in chat on 3 December 2026**, in two messages: a wider specification (a competitive brief, developer documents, visitor and scholar guides, an outreach brief, a launch film), and then: "check also what are the most recent open source neo4js visualization tools that we can utilize and offer those options on new separate pages on islam museum that we can link to from islam museum landing page". Risk label: `submission-impacting`, as the rest of this lane (it adds pages that call the service of ADR 0003; no record, class, licence or count changes).
+
+**Files.** `site/src/pages/[lang]/graph/views/` (hub and view pages), `site/src/lib/graph-views.ts`, `site/public/shell/graph-views.js` and `.css`, four vendored libraries under `site/public/vendor/`, a card in `site/src/components/Landing.astro`, links from the Connections explorer and the workbench, a `views` block in the seven `i18n` files, `scripts/graph-views.test.ts`; in the Worker, `backbone`, `shape` and the file-style export address; documents under `docs/architecture/`, `docs/strategy/`, `docs/developers/` and `docs/guides/`.
+
+**Judgements.**
+
+| Question | Choice | Why |
+|---|---|---|
+| Which tools? | Libraries that are fed by an API (Cytoscape.js, D3, Sigma.js, 3d-force-graph) on the pages; Gephi Lite by a link; tools that log in to a database (Neo4j Browser, Bloom, NeoDash, neovis.js) only against a reader's own copy | The museum's service takes no Cypher and has no login to give out (ADR 0003). The full table is in the runbook, section 13 |
+| NVL, Neo4j's own library? | Not used | It is not open source, which is what was asked for |
+| The five other languages? | The `views` strings are the English text in `ur`, `fr`, `es`, `tr`, `id`, marked as waiting | The founder's rule of the same day: translation is done only on the translation laptop. The workbench strings of stage 2 had been translated by a subagent before that rule reached this session; they stand until the laptop revises them |
+| A header menu entry? | No; a card on the landing page, as asked | A menu entry rewrites every page (`rewrites-all-pages`), which is the founder's timing |
+| Paths asked for in the specification (`/explore/network`, `assets/launch-video/`) | `/[lang]/graph/views/` beside the workbench; the film's files under `marketing/` like the other films | The repository's own layout |
+| "World's first", "54,000+", "hallucination-free", "sub-150 ms" | Not written anywhere | `AGENTS.md`, truth in every public claim; reasons in `docs/architecture/COMPETITIVE_LANDSCAPE_AND_BREAKTHROUGH_DESIGN.md` section 4 |
+
+**Found on the way.** The landing page's Explore cards carried a doubled opening tag from a merge of 30 November (repaired in this change). `main` failed validation and the content-safety check on the pages of the day's translation batches; another session's pull request (9096) repairs the Urdu ones, and the 41 Turkish and Indonesian ones found afterwards were reported to that session and to the translation lane by mailbox, not repaired here.
+
 ## 5. Judgements made in the build
 
 Each was the agent's to make under the delegation of 8 November 2026; each is reversible by editing the named file.

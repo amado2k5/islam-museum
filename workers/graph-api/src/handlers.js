@@ -1,10 +1,10 @@
-// The five questions the graph API answers, and its health report. Each handler takes plain input (the query
+// The questions the graph API answers, and its health report. Each handler takes plain input (the query
 // string of a GET, or the arguments of an MCP tool call), checks it (params.js), runs fixed statements (cypher.js)
 // and shapes the rows (shape.js). The HTTP side and the MCP side call the same functions, so a person, a program and
 // an agent get the same facts with the same citations.
 import * as P from "./params.js";
 import * as Q from "./cypher.js";
-import { LICENSE, histogram, queryHash, readQueryHash, shapeEdge, shapeNode, shapeSource, sourceIds, steps, uniqueEdges } from "./shape.js";
+import { LICENSE, histogram, predicateLabel, queryHash, readQueryHash, shapeEdge, shapeNode, shapeSource, sourceIds, steps, uniqueEdges } from "./shape.js";
 
 /** Graph size limits by tier (https://neo4j.com/docs/aura/quotas-and-limits/). */
 export const TIERS = { free: { nodes: 200_000, relationships: 400_000 }, professional: null, local: null };
@@ -271,15 +271,88 @@ export async function viewpoints(input, ctx) {
   });
 }
 
+/** How many relations a backbone answer carries at most; past it the answer says it was cut. */
+export const BACKBONE_EDGES = 20_000;
+
+/**
+ * GET /v1/graph/backbone — the records with the most relations to one another, and those relations: the graph at a
+ * glance. Records come without summaries or sources (their pages and the other endpoints have those) and carry
+ * `ties`, the number of relations that ranked them; relations are `from`, `to` and `type`, and `relations` names
+ * each type once in the asked language. Relations that only say one record mentions another are left out unless
+ * asked for: they are half the graph and would bury the rest.
+ */
+export async function backbone(input, ctx) {
+  const lang = P.lang(input.lang);
+  const limit = P.int(input.limit, "limit", 100, 3000, 1000);
+  const mentions = P.bool(input.includeMentions, "includeMentions", false);
+  const classNames = P.list(input.nodeTypes, "nodeTypes"), relNames = P.list(input.relTypes, "relTypes");
+  const classes = (P.classes(classNames, ctx.vocab) ?? Object.keys(ctx.vocab.classes).filter((c) => !Q.CROWD.includes(c))).sort();
+  const asked = P.relationTypes(relNames, ctx.vocab);
+  const types = (asked ?? allTypes(ctx.vocab).filter((t) => mentions || !Q.WEAK.includes(t))).sort();
+  if (!types.length) throw new P.BadRequest('"relTypes" leaves no relation to draw.', "relTypes");
+  const query = { limit, nodeTypes: classNames.length ? classNames.join(",") : null, relTypes: relNames.length ? relNames.join(",") : null, includeMentions: mentions || null, lang };
+  const [row] = await ctx.db.run(Q.BACKBONE, { classes, types, limit, lang }, 15);
+  const nodes = (row?.nodes ?? []).map((n) => shapeNode(n, lang, { ties: Number(n.ties ?? 0) }));
+  const kept = new Set(nodes.map((n) => n.id));
+  const seen = new Set();
+  const all = [];
+  for (const e of row?.edges ?? []) {
+    const k = `${e.from}|${e.type}|${e.to}`;
+    if (e.from === e.to || !kept.has(e.to) || seen.has(k)) continue;
+    seen.add(k);
+    all.push({ from: e.from, to: e.to, type: e.type, ...(e.verified === true ? { verified: true } : {}) });
+  }
+  all.sort((a, b) => a.from.localeCompare(b.from) || a.type.localeCompare(b.type) || a.to.localeCompare(b.to));
+  const edges = all.slice(0, BACKBONE_EDGES);
+  const relations = {};
+  for (const e of edges) relations[e.type] ??= predicateLabel(ctx.vocab, e.type, lang);
+  return envelope("backbone", lang, query, ctx, {
+    counts: { nodes: nodes.length, edges: edges.length }, truncated: all.length > edges.length,
+    note: "The records of the asked classes with the most relations of the asked types to one another (`ties`), and those relations. It is a picture of what the museum has recorded most about, not a ranking of importance.",
+    relations: Object.fromEntries(Object.entries(relations).sort(([a], [b]) => a.localeCompare(b))),
+    nodes, edges, histogram: histogram(nodes),
+  });
+}
+
+/**
+ * GET /v1/graph/shape — what the graph is made of: the records of each class, the relations of each type from one
+ * class to another, and the dated records by Hijri century. Three counts over the whole database, asked once per
+ * sync and cached like every other answer.
+ */
+export async function shape(input, ctx) {
+  const lang = P.lang(input.lang);
+  const [classRows, relationRows, centuryRows] = await Promise.all([
+    ctx.db.run(Q.SHAPE_CLASSES, {}, 15), ctx.db.run(Q.SHAPE_RELATIONS, {}, 15), ctx.db.run(Q.SHAPE_CENTURIES, {}, 15),
+  ]);
+  const className = (c) => ctx.vocab.classes[c]?.[lang] ?? ctx.vocab.classes[c]?.en ?? ctx.vocab.classes[c]?.ar ?? c;
+  const classes = classRows.map((r) => ({ class: r.class, label: className(r.class), records: Number(r.records) - Number(r.stubs), stubs: Number(r.stubs) }));
+  const relations = relationRows.map((r) => ({ from: r.from, type: r.type, label: predicateLabel(ctx.vocab, r.type, lang), to: r.to, count: Number(r.relations) }));
+  const byType = new Map();
+  for (const r of relations) byType.set(r.type, (byType.get(r.type) ?? 0) + r.count);
+  const centuries = centuryRows.map((r) => ({ century_ah: Number(r.century_ah), class: r.class, records: Number(r.records) }));
+  return envelope("shape", lang, { lang }, ctx, {
+    counts: {
+      classes: classes.length, records: classes.reduce((a, c) => a + c.records, 0), stubs: classes.reduce((a, c) => a + c.stubs, 0),
+      relation_types: byType.size, relations: relations.reduce((a, r) => a + r.count, 0),
+    },
+    note: "Counts of what is on record on the day of the sync. `stubs` are wanted records: an id that other records point to and that has no page yet. Relations are counted in the direction they are written; each has an inverse the site also shows.",
+    classes,
+    types: [...byType.entries()].map(([type, count]) => ({ type, label: predicateLabel(ctx.vocab, type, lang), count })).sort((a, b) => b.count - a.count || a.type.localeCompare(b.type)),
+    relations, centuries,
+  });
+}
+
 /** The nodes, edges and citations an export is made from: the records named, or the graph an earlier request returned. */
 export async function exportData(input, ctx) {
   const lang = P.lang(input.lang);
   if (input.queryHash) {
     const prior = readQueryHash(input.queryHash);
-    const run = { neighborhood, path, "lexicon-bridge": lexiconBridge }[prior?.endpoint];
-    if (!run) throw new P.BadRequest('"queryHash" is not a token returned by the neighborhood, path or lexicon-bridge endpoints.', "queryHash");
+    const run = { neighborhood, path, "lexicon-bridge": lexiconBridge, lineage, backbone }[prior?.endpoint];
+    if (!run) throw new P.BadRequest('"queryHash" is not a token returned by the neighborhood, path, lineage, lexicon-bridge or backbone endpoints.', "queryHash");
     const res = await run({ ...prior.query, lang: input.lang ?? prior.query.lang }, ctx);
-    return { lang, nodes: res.nodes, edges: res.edges, citations: res.citations, from: { endpoint: prior.endpoint, query: res.query } };
+    // A backbone answer carries bare relations; a file wants each one named, as every other export has them.
+    const edges = prior.endpoint === "backbone" ? res.edges.map((e) => shapeEdge(e, ctx.vocab, res.lang)) : res.edges;
+    return { lang, nodes: res.nodes, edges, citations: res.citations ?? {}, from: { endpoint: prior.endpoint, query: res.query } };
   }
   const ids = [...new Set(P.list(input.slugs, "slugs", 200).map((s) => P.entityId(s, "slugs")))].sort();
   if (!ids.length) throw new P.BadRequest('Give "slugs" (record ids, comma-separated) or "queryHash" (from an earlier answer).', "slugs");

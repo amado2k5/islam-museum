@@ -1,0 +1,42 @@
+---
+// Views of the graph: the hub. A static page: what each view is for, which open-source library draws it, and a link
+// to it. Nothing here calls the graph service; the views themselves do (see [view].astro).
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import PageHeader from "../../../../components/PageHeader.astro";
+import { ui, LANGS, type Lang } from "../../../../lib/i18n";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { repoPath } from "../../../../lib/paths";
+import { VIEWS, LIBRARIES, viewKey } from "../../../../lib/graph-views";
+
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang }, props: { lang } })); }
+const { lang } = Astro.props as { lang: Lang };
+const T = ui(lang);
+const V = T.views;
+const assetVersion = (file: string) => createHash("sha256").update(readFileSync(repoPath("site", "public", "shell", file))).digest("hex").slice(0, 10);
+const credit = (ids: string[]) => ids.map((id) => LIBRARIES.find((l) => l.id === id)!);
+const cards = [
+  { href: `/${lang}/graph/workbench/`, title: V.workbench_title, lede: V.workbench_lede, libs: credit(["cytoscape"]) },
+  ...VIEWS.map((v) => ({ href: `/${lang}/graph/views/${v.id}/`, title: V[`${viewKey(v.id)}_title`], lede: V[`${viewKey(v.id)}_lede`], libs: credit(v.libraries) })),
+  { href: `/${lang}/graph/views/tools/`, title: V.tools_title, lede: V.tools_lede, libs: [] },
+];
+---
+<BaseLayout lang={lang} title={V.title} description={V.lede} path={`/${lang}/graph/views/`}>
+  <link rel="stylesheet" href={`/shell/graph-views.css?v=${assetVersion("graph-views.css")}`} slot="head" />
+  <PageHeader title={V.title} lede={V.lede} crumbs={[{ label: T.nav.home, href: `/${lang}/` }, { label: T.graph.title, href: `/${lang}/graph/` }, { label: V.title }]} crumbsLabel={T.entity.breadcrumb} />
+
+  <div class="wrap" style="padding-block:20px 30px" data-pagefind-body>
+    <p class="ui muted">{V.hub_note} <a href={`/${lang}/graph/`}>{V.open_constellation}</a></p>
+    <ul class="gv-hub">
+      {cards.map((c) => (
+        <li>
+          <h2><a href={c.href}>{c.title}</a></h2>
+          <p>{c.lede}</p>
+          {c.libs.length > 0 && <p class="gv-credit ui">{V.built_with} {c.libs.map((l, i) => <Fragment>{i > 0 && ", "}<span dir="ltr">{l.name}</span></Fragment>)} <span dir="ltr">({[...new Set(c.libs.map((l) => l.licence))].join(", ")})</span></p>}
+          <p class="ui"><a class="gv-mini" href={c.href}>{V.open_view}</a></p>
+        </li>
+      ))}
+    </ul>
+    <p class="reading ui-body">{V.limits_body}</p>
+  </div>
+</BaseLayout>
