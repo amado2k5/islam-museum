@@ -8,8 +8,8 @@ names:
 gender: male
 roles: [scholar]
 traditions: [sunni]
-born: { edtf: "0949", hijri: "0338", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1012", hijri: "0403", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "0949", hijri: "0338", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan] }
+died: { edtf: "1012", hijri: "0403", calendar: julian, precision: year, status: tradition, note: "توفي في جمادى الأولى، وقيل في ربيع الأول، سنة ثلاث وأربعمائة {cite:wafayat-ayan vol. 2 p. 138}.", sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan] }
 summary:
   ar: "من أعلام القرن الرابع الهجري، ولد سنة 338هـ ⁦(949م)⁩ وتوفي سنة 403هـ ⁦(1012م)⁩."
   en: "Scholar of the fourth century AH; born 338 AH (949 CE), died 403 AH (1012 CE)."
@@ -25,7 +25,7 @@ regions: [persia-central-asia]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 external_ids: { wikidata: "Q12186684", viaf: "77654718" }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan, source/wikidata]
 status:
   review: published
   completeness: 3
@@ -36,4 +36,6 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch51
 relations:
+  - { type: born_in, target: place/jurjan, note: "ولد بجرجان سنة 338هـ {cite:wafayat-ayan vol. 2 p. 137}", sources: [source/wafayat-ayan] }
+  - { type: lived_in, target: place/bukhara, note: "حُمل إلى بخارى {cite:wafayat-ayan vol. 2 p. 137}", sources: [source/wafayat-ayan], confidence: medium }
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }

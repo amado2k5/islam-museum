@@ -3,14 +3,15 @@ class: person
 label: { ar: "الخويي أبو العباس شمس الدين أحمد", en: "al-Khuwayyi Abu al-Abbas Shams al-Din Ahmad", es: "al-Khuwayyi Abu al-Abbas Shams al-Din Ahmad", fr: "al-Khuwayyi Abu al-Abbas Shams al-Din Ahmad", ur: "الخوی ابو العباس شمس الدین احمد" }
 names:
   - { kind: full, lang: ar, value: "أبو العباس شمس الدين أحمد الخويي" }
+  - { kind: full, lang: ar, value: "أحمد بن خليل بن سعادة بن جعفر بن عيسى، أبو العباس شمس الدين المهلبي الخويي" }
   - { kind: kunya, lang: ar, value: "أبو العباس" }
   - { kind: laqab, lang: ar, value: "شمس الدين" }
   - { kind: nisba, lang: ar, value: "الخويي" }
 gender: male
 roles: [scholar]
 traditions: [sunni]
-born: { edtf: "1187", hijri: "0583", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1240", hijri: "0637", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1187", hijri: "0583", calendar: julian, precision: year, status: tradition, note: "الزركلي: 583هـ، وفي هامشه أن ذيل الروضتين لأبي شامة يذكر ولادته سنة 582هـ {cite:al-aalam vol. 1 p. 121}.", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
+died: { edtf: "1240", hijri: "0637", calendar: julian, precision: year, status: tradition, note: "الموسوعة: توفي في الخليل ودفن بها؛ الزركلي: توفي بدمشق بعد أن ولي قضاء القضاة بالشام {cite:al-aalam vol. 1 p. 121}؛ لم يُحسم الخلاف في المكان.", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
   ar: "عاش نحو خمسة وخمسين عاماً، وتوفي في الخليل ودُفن بها سنة 637هـ ⁦(1240م)⁩."
   en: "Lived about fifty-five years, died in Hebron and was buried there in 637 AH (1240 CE)."
@@ -25,7 +26,7 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -36,4 +37,6 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch54
 relations:
+  - { type: born_in, target: place/khoy, note: "ولد في خوي بأذربيجان {cite:al-aalam vol. 1 p. 121}", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/damascus, note: "الزركلي: ولي قضاء القضاة بالشام وتوفي بدمشق {cite:al-aalam vol. 1 p. 121}", sources: [source/al-aalam], confidence: medium }
   - { type: died_in, target: place/al-khalil, note: "From text: توفي في الخليل ودُفن بها سنة 637هـ ⁦(1", sources: [source/mawsuat-a3lam-ulama-adaba] }

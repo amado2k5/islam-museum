@@ -2,15 +2,15 @@ id: person/al-jayyani-al-husayn-ibn-muhammad
 class: person
 label: { ar: "الجياني الحسين بن محمد", en: "al-Jayyani al-Husayn ibn Muhammad", es: "al-Jayyani al-Husayn ibn Muhammad", fr: "al-Jayyani al-Husayn ibn Muhammad", ur: "الجیانی الحسین بن محمد" }
 names:
-  - { kind: full, lang: ar, value: "أبو علي الحسين بن محمد بن أحمد الفساني الأندلسي الجياني" }
+  - { kind: full, lang: ar, value: "أبو علي الحسين بن محمد بن أحمد الغساني الأندلسي الجياني" }
   - { kind: kunya, lang: ar, value: "أبو علي" }
   - { kind: nisba, lang: ar, value: "الجياني" }
   - { kind: nisba, lang: ar, value: "الأندلسي" }
 gender: male
 roles: [scholar]
 traditions: [sunni]
-born: { edtf: "1035", hijri: "0427", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1105", hijri: "0498", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1035", hijri: "0427", calendar: julian, precision: year, status: tradition, note: "ولد في المحرم سنة 427هـ {cite:wafayat-ayan vol. 2 p. 180}.", sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan] }
+died: { edtf: "1105", hijri: "0498", calendar: julian, precision: year, status: tradition, note: "توفي ليلة الجمعة لاثنتي عشرة ليلة خلت من شعبان سنة 498هـ {cite:wafayat-ayan vol. 2 p. 180}.", sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan] }
 summary:
   ar: "الإمام الحافظ المحدّث من أهل الأندلس، نُسب إلى جيّان التي نزلها أبوه مدة، وأصله من الزهراء، وتوفي سنة 498هـ ⁦(1105م)⁩."
   en: "Imam, hadith memorist and traditionist of al-Andalus, named after Jaen where his father lived for a time, of Madinat al-Zahra origin; died 498 AH (1105 CE)."
@@ -25,7 +25,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [andalus-europe]
 story_roles:
   - { role: transmitter, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan]
 status:
   review: published
   completeness: 3
@@ -36,4 +36,5 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch53
 relations:
+  - { type: lived_in, target: place/cordoba, note: "كان يجلس في جامع قرطبة ويسمع منه أعيانها {cite:wafayat-ayan vol. 2 p. 180}", sources: [source/wafayat-ayan] }
   - { type: lived_in, target: place/jaen, note: "Place association from the person's nisba/name ⁦(الجياني)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
