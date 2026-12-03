@@ -20,6 +20,35 @@ open a new block on top with the new version and today's date.
 - Nine lead-driven pages in Arabic and English across three packets: Mamluk carpets, sebka and the shamsa (TDV Hali, MWNF); the Afshar operation of 1993 (HRW), the 2020 al-Jawf offensive (Crisis Group, whose reversed map centre is noted), and the 1882 Anglo-Egyptian war (National Army Museum, which calls it an invasion and occupation); the diwan al-ma from al-Khwarizmi's Mafatih al-Ulum and Hasan Ibrahim, the Transylvanian rugs from TDV Hali, and Safwat's Jamharat khutab al-Arab as a work page. Three source records added; one source layer corrected (public-domain is not in the enum).
 - Nineteen existing person pages gain a sourced Arabic and English section from the books on the drive, or have a defective machine-translated text rewritten: al-Zirikli's al-A'lam (al-Harith ibn Surayj, al-Hasan ibn al-Qasim al-Alawi, al-Jawhari, Ibn Arafa al-Abdi, Ibn Mahbub, Ibn Makhlad, al-Za'farani, al-Nawbakhti, Ibn Salih ibn Hayy, al-Haskafi, al-Hatimi, al-Hisni, al-Husayn al-Najjar, al-Husayn ibn Numayr), Ibn al-Imad's Shadharat al-Dhahab (Ibn Abi al-Rabi', al-Jawhari, Ibn Salih ibn Hayy, al-Hawfi, al-Haytham ibn Adi, al-Husri) and Ibn Khallikan's Wafayat al-A'yan (al-Hasan al-Askari, al-Za'farani, al-Haskafi, al-Hatimi, al-Husri). Corrections: the record of al-Hasan ibn Makhlad no longer calls him a tenth-century vizier of a Christian house, which no book says (he lived 209 to 269 AH and died in prison at Antioch); Abu Ishaq al-Husri's relative al-Husri is a maternal cousin, not a nephew, in the English, Spanish, French and Urdu summaries; Ibn Abi al-Rabi's page said 163 for 263 AH; five relations made from the nisba of another man (al-Harith ibn Surayj as al-Kirmani, Ibn al-Qasim as al-Daylami, al-Nawbakhti as al-Dimashqi, al-Haytham ibn Adi as al-Mawsili, al-Za'farani as al-Shirazi) were replaced or removed, and Khurasan, Tabaristan, Baghdad and Kufa put in their places on al-Zirikli's and Ibn al-Imad's words.
 ### Added
+- Place packet 23 — 20 places drafted from book dossiers: Qashmir the famous Indian city of Inner and Outer forms, Qasr Hazardir the Basra palace of many doors, Rawar of the Sind conquest, Rukhkhaj the Sijistan road region, the Marib dam and its great flood, Safita taken by Nur al-Din in 561, Sal the verb-form entry at the far Maghreb, Sanbat on the Nile's west bank, al-Sila among the lands of China per Ibn al-Nadim, Siminjan of Tukharistan, Sus al-Adna and Sus al-Aqsa of the farthest Maghreb, Tana of the Indian marches, Thula the fortress of Banu al-Harith, Atrabzanda on the Pantic shore, Udhayb the sweet-spring stage, Zalg on the Abyssinian coast, Afamiya of the Homs coast, Azila/Asila at the strait's head, and Awdaghast on the desert's edge east of Multan.
+- Object packet 32 — 20 museum-object records drafted from museum records and
+    one textual attestation: a Kashan Seljuq luster dish with a seated prince,
+    1170–1220 (Cleveland 1951.289), a Kashan lustre dish with a seated figure
+    raising a toast between two inscription bands, 1180–1220 (V&A C.163-1977),
+    a brass Ghaznavid salver with an enthroned ruler and animated Kufic
+    border, 1100s (Cleveland 1980.179), a Kütahya pierced fritware cup holder,
+    about 1725 (V&A 601-1874), a stamped green-glass Fatimid coin weight of the
+    reign of al-Hakim, 996–1021, Cairo (V&A 360:2-1900), the "idol of Cathay"
+    counted by Ibn Fadl Allah al-Umari among the surviving famous monuments,
+    Masalik al-absar p. 229 (textual attestation, not a museum object), a
+    Mughal nephrite turban ornament set with rubies, emeralds and pearl,
+    1700–1750 (V&A 02569(IS)), a Safavid Isfahan nielloed brass bath pail,
+    c. 1580–1610 (Cleveland 1969.291), a mid-16th-century silk taqueté kaftan
+    fragment, probably Istanbul (Met 52.20.15), a ca. 1400 Iranian folio of
+    "Jonah and the Whale" probably from a Jami al-Tawarikh (Met 33.113), a
+    Turkish "Lotto" carpet ca. 1600 (Met 1978.24), a probably Kashan silk
+    animal carpet of the second half 16th century (Met 14.40.721), a ca. 1640
+    blue-under-glaze dish with two intertwined dragons from Kirman (Met
+    65.109.2), a 14th-century Spanish silk lampas textile fragment (Met
+    29.22), an Ottoman wooden case and lid covered with embossed leather
+    dated 1156H./1743 (V&A 275-1881), a Mughal or Deccan embroidered cotton
+    tent hanging (qanat) c. 1700 (V&A IM.48-1928), a Kashan lustre dish with a
+    young polo player among amorous verses, 1208 (V&A C.51-1952), a limestone
+    hitching post guarded by two lions, Iran possibly Hamadan, 1200s
+    (Cleveland 1944.481), a 16th-century Turkish "Lotto" carpet (Met
+    08.167.1), and a rosette bearing the names and titles of Shah Jahan from
+    the Shah Jahan Album, India, recto ca. 1645 / verso ca. 1630–40 (Met
+    55.121.10.39).
 - Place packet 22 — 17 places drafted from book dossiers: Kom Sharik, the mound on the Fustat-Alexandria road named for the Arab commander, Leon the capital of Castile four days from Zamora, Madhab the open waste where al-Hadi met al-Da'am under a cloud, Manbasa in the Zanj lands, al-Mansura the Marinid counter-city west of Tlemcen, Maqna whose Jewish people of Banu Habiba made peace with the Prophet for a quarter of their catch, Maskin in the Sawad raided with Qatarrabul, Mount Sal' in Medina where Ka'b ibn Malik heard the crier, Nahr al-Mar'a with its palace and its nameless-in-the-excerpt conqueror, the canals Nahr al-Mubarak, Nahr al-Sila and Nahr Ma'qil of the Sawad and Basra, Namira the caliphs' lodging at Arafat with its cave, Orléans as Arliyansh in the cities of France, Qal'at al-Rum on the Euphrates taken from the Tatar-held Christians' fortress, Qal'at Busr near Majjana by the silver mine, and Qandabil on its mountain between Makran and Sind.
 - 25 passage pages written or extended in Arabic by a deterministic generator from each record's own fields (tiers: A 0, B 0, C 25, D 0): collection or work, number or reference, book name, the grades of the named graders where the hadith-api record is confirmed, and for records without such a record only the work, reference and source the record already carries. No hadith wording or title is quoted.
 - 25 passage pages written or extended in Arabic by a deterministic generator from each record's own fields (tiers: A 0, B 0, C 25, D 0): collection or work, number or reference, book name, the grades of the named graders where the hadith-api record is confirmed, and for records without such a record only the work, reference and source the record already carries. No hadith wording or title is quoted.
