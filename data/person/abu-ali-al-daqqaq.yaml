@@ -11,16 +11,16 @@ gender: male
 themes: [spirituality-and-sufism]
 summary:
   ar: "أبو علي الحسن الدقاق النيسابوري، شيخ القشيري وكبير صوفية نيسابور؛ أورده ابن الجوزي في وفيات سنة ٤١٢ — وعند غيره توفي قبل ذلك — {cite:muntazam-ibn-al-jawzi j.8 p.349}."
-  en: "Draft card for Abu Ali al-Hasan al-Daqqaq al-Nisaburi, the eleventh-century shaykh of al-Qushayri, d. 1015; the biographical entry is not yet checked on the page."
-  fr: "Fiche provisoire pour Abu Ali al-Hasan al-Daqqaq al-Nisaburi, shaykh d'al-Qushayri au onzième siècle, mort en 1015 ; la notice biographique n'a pas encore été vérifiée sur la page."
-  es: "Ficha de borrador para Abu Ali al-Hasan al-Daqqaq al-Nisaburi, el jeque de al-Qushayri del siglo XI, fallecido en 1015; la entrada biográfica aún no ha sido verificada en la página."
-  ur: "گیارھویں صدی کے شیخ القشیری، ابو علی الحسن الدقاق النسابوری کے لیے ڈرافٹ کارڈ۔ 1015; بائیوگرافیکل اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
+  en: "Abu Ali al-Hasan ibn Ali al-Daqqaq of Nishapur, the Sufi shaykh and teacher of al-Qushayri, who took the Shafi'i school from al-Qaffal and the path from al-Nasrabadhi; the sources give his death in 405, 406 or 412 AH {cite:shadharat-dhahab vol. 5 p. 40}."
+  fr: "Abu Ali al-Hasan ibn Ali al-Daqqaq de Nishapur, shaykh soufi et maître d'al-Qushayri, qui reçut l'école chaféite d'al-Qaffal et la voie d'al-Nasrabadhi ; les sources placent sa mort en 405, 406 ou 412 H {cite:shadharat-dhahab vol. 5 p. 40}."
+  es: "Abu Ali al-Hasan ibn Ali al-Daqqaq de Nishapur, jeque sufí y maestro de al-Qushayri, que recibió la escuela shafi'í de al-Qaffal y el camino de al-Nasrabadhi; las fuentes sitúan su muerte en 405, 406 o 412 H {cite:shadharat-dhahab vol. 5 p. 40}."
+  ur: "ابو علی الحسن بن علی الدقاق نیشاپوری، صوفی شیخ اور قشیری کے استاد، جنھوں نے شافعی مذہب القفال سے اور طریقت النصرآباذی سے لی؛ مآخذ ان کی وفات 405، 406 یا 412 ہجری بتاتے ہیں {cite:shadharat-dhahab vol. 5 p. 40}۔"
   tr: "El-Kuşeyri şeyhi ve Nişabur'un baş mutasavvıfı Ebu Ali el-Hasan el-Dakkak el-Nişapuri; İbnü'l-Cevzî, 412 yılındaki vefâtlarda ondan bahsetmiştir -bazılarına göre o, bundan önce vefat etmiştir- {cite:muntazam-ibn-al-jawzi j.8 p.349}."
   id: "Abu Ali al-Hasan al-Daqqaq al-Nishapuri, syekh al-Qushayri dan kepala Sufi Nishapur; Ibn al-Jawzi menyebutkan dia dalam kematiannya pada tahun 412 - dan menurut yang lain dia meninggal sebelum itu - {cite:muntazam-ibn-al-jawzi j.8 hal.349}."
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
-sources: [source/al-aalam, source/muntazam-ibn-al-jawzi, source/risala-qushayriyya-minhaj-2017, source/tdv-dekkak-ebu-ali]
+sources: [source/al-aalam, source/muntazam-ibn-al-jawzi, source/risala-qushayriyya-minhaj-2017, source/tdv-dekkak-ebu-ali, source/shadharat-dhahab]
 external_ids:
   wikidata: Q5683355
 provenance:
@@ -32,7 +32,7 @@ provenance:
 status:
   review: published
   completeness: 1
-died: { edtf: "1015", hijri: "0405", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Qushayri, al-Risala; al-Dhahabi, Siyar Confirmed on 13 November 2026 against Wikidata Q5683355 (P570, a statement with a reference), item revision 2566511544. The TDV İslâm Ansiklopedisi article 'DEKKĀK, Ebû Ali' by Recep Uslu (https://islamansiklopedisi.org.tr/dekkak-ebu-ali, read 1 December 2026) prints 405 (1015) in its heading and says, after al-Qushayri, that he died after a long illness.", sources: [source/tdv-dekkak-ebu-ali, source/wikidata] }
+died: { edtf: "1015", hijri: "0405", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Qushayri, al-Risala; al-Dhahabi, Siyar Confirmed on 13 November 2026 against Wikidata Q5683355 (P570, a statement with a reference), item revision 2566511544. Ibn al-Imad, Shadharat al-Dhahab vol. 5 p. 40, lists the death among the events of 406 AH, in Dhu al-Hijja, and the Muntazam of Ibn al-Jawzi gives 412; the three readings are recorded side by side. The TDV İslâm Ansiklopedisi article 'DEKKĀK, Ebû Ali' by Recep Uslu (https://islamansiklopedisi.org.tr/dekkak-ebu-ali, read 1 December 2026) prints 405 (1015) in its heading and says, after al-Qushayri, that he died after a long illness.", sources: [source/tdv-dekkak-ebu-ali, source/wikidata] }
 relations:
   - { type: lived_in, target: place/nishapur, note: "Place association from the person's nisba/name ⁦(النيسابوري)⁩; denotes association, not proven residence.", sources: [source/al-aalam, source/muntazam-ibn-al-jawzi, source/risala-qushayriyya-minhaj-2017], confidence: low }
   - { type: born_in, target: place/nishapur, sources: [source/tdv-dekkak-ebu-ali] }

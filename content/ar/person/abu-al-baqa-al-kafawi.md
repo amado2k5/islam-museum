@@ -1,12 +1,12 @@
 ---
 id: person/abu-al-baqa-al-kafawi
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-al-baqa-al-kafawi.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-30, source: "الزركلي، الأعلام، ج2 ص38، النص المستخرج" }
 ---
 ## نظرة عامة
-أيوب بن موسى الحسيني القريمي الكفاوي، أبو البقاء، مؤلف طبعة الكليات، كان من القضاة الحنفيين {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 25}. عاش وخدم كقاض في كاف بتركيا والقدس وبغداد، ثم عاد إلى إسطنبول حيث توفي ودفن في قبر خالد {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 25}. يذكر العنوان سنة وفاته 1094 ه، والتي تتوافق مع 1683 ميلادي، لكن السيرة الذاتية لا تذكر سنة ميلاده {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 25}.
+أيوب بن موسى الحسيني القريمي الكفوي، أبو البقاء، صاحب كتاب «الكليات» المطبوع، وكان من قضاة الأحناف. عاش وولي القضاء في «كفه»، وهي عند الزركلي في تركيا، وفي القدس، وفي بغداد، ثم عاد إلى إستانبول فتوفي بها ودُفن في تربة خالد. وله كتب أخرى بالتركية. {cite:al-aalam vol. 2 p. 38}
 
-## أعماله
-ذكر الزركلي أن لديه كتابا آخر بالتركية لم يذكره بالاسم {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 25}.
+## سنة وفاته
+تحمل ترويسة الترجمة عند الزركلي سنة وفاته 1094 مقرونة بسنة 1683م، وهي السنة المسجلة في بطاقته. {cite:al-aalam vol. 2 p. 38} ويذكر الزركلي في الحاشية أن كتاب «إيضاح المكنون» يجعل وفاته سنة 1093، وأن «معجم المطبوعات» يجعلها سنة 1095، وأن «هدية العارفين» يذكر وفاته قاضياً بالقدس، فتتعدد الأقوال في وفاته. {cite:al-aalam vol. 2 p. 38}

@@ -1,12 +1,18 @@
 ---
 id: person/abu-al-muzaffar-al-samani
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-al-muzaffar-al-samani.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-31, source: "ابن العماد، شذرات الذهب، ج5 ص394، النص المستخرج" }
 ---
 ## نظرة عامة
-الإمام والعالم أبو المظفر السماني، منصور بن محمد التميمي المروازي — حنفي ثم شافعي؛ كان يقرأ الفقه على يد أبناء وطنه وكان الإمام في عصره في مذهبة أبو حنيفة، ولكن عندما أجرى الحج ظهر له شيء في الحجاز استلزم نقله إلى المذهب الشافعي، وعند عودته إلى مرو تعرض لأذى جسيم بسبب ذلك. {cite:shadharat-dhahab p. 393-394}
+الإمام العلامة أبو المظفر السمعاني، منصور بن محمد التميمي المروزي، كان حنفياً ثم صار شافعياً. يذكره ابن العماد في وفيات سنة تسع وثمانين وأربعمائة. {cite:shadharat-dhahab vol. 5 p. 394}
 
-## أعماله
-كتب العديد من الكتب في المذهب الشافعي وفي دحض المعارضين؛ وطباعته ممتازة، وتفسيره جيد وسليم، وجمع ألف جزء من الحديث من مئة شيخ. توفي عام 489. {cite:shadharat-dhahab p. 393-394}
+## مذهبه وانتقاله
+تفقه على والده وغيره، وكان إمام وقته في مذهب أبي حنيفة، فلما حج ظهر له بالحجاز ما اقتضى انتقاله إلى مذهب الشافعي، ولما عاد إلى مرو لقي أذى عظيماً بسبب انتقاله. ولا يبين النص ما ظهر له بالحجاز. {cite:shadharat-dhahab vol. 5 p. 394}
+
+## مصنفاته
+صنف في مذهب الشافعي كتباً كثيرة، وصنف في الرد على المخالفين، وله «الطبقات» أجاد فيه وأحسن، وله تفسير جيد حسن، وجمع في الحديث ألف جزء عن مائة شيخ. {cite:shadharat-dhahab vol. 5 p. 394}
+
+## النسبة
+يقول ابن العماد إن سمعان بطن من تميم، وإنه يجوز كسر السين. {cite:shadharat-dhahab vol. 5 p. 394}
