@@ -2,10 +2,11 @@
 id: person/ibn-al-saadat-al-masudi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-saadat-al-masudi.md}
 ---
-## Summary
-Abu 'Abdallah Muhammad b. Abi'l-Sa'adat 'Abd al-Rahman b. Muhammad b. Mas'ud, Taj al-Din Ibn al-Sa'adat known as al-Muhadhdhabi; the Shafi'i jurist, Sufi, adib of Khurasan and Marw al-Rudh — he devoted himself to the Haririan Maqamat and commented them at length, encompassing their intent as none had, coming to five great volumes no commentator of that book reached nor half of it, a famous and abundant work. {cite:wafayat-ayan}
+## Ringkasan
+Abu Abdullah Muhammad ibn Abi al-Sa'da Abd al-Rahman ibn Muhammad ibn Mas'ud, Taj al-Din ibn al-Sa'adat, dikenal sebagai ulama hadis; ahli hukum Shafi'i, Sufi, ulama sastra Khorasan, dan Maru al-Rawd — mendedikasikan dirinya pada kitab sutra dan menjelaskannya secara mendalam, termasuk niatnya yang tidak pernah dilakukan orang lain, hingga ia mencapai lima jilid besar yang belum pernah dicapai komentator manapun, bahkan setengahnya belum pernah dicapai oleh komentator manapun. Ini adalah karya yang terkenal dan melimpah. {cite:wafayat-ayan}
 
-## His sojourn
-He dwelt at Damascus in the Sumsatiyya khanqah with people taking from him; when Salah al-Din entered Aleppo in 579 he took from its library. {cite:wafayat-ayan}
+## Kediamannya
+Ia tinggal di Damaskus dalam Khanqah Sumistia bersama orang-orang yang telah mengambil darinya; dan ketika Salah al-Din memasuki Aleppo pada tahun 579, ia mengambilnya dari perpustakaannya. {cite:wafayat-ayan}

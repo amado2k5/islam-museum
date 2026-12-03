@@ -2,13 +2,14 @@
 id: person/ibn-hud-al-judhami
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-hud-al-judhami.md}
 ---
 
 ## Overview
-Muhammad ibn Yusuf ibn Hud al-Judhami, who took control of al-Andalus at the end of the Almohad state. {cite:nafh-tib-maqqari p.319-321}
+Muhammad ibn Yusuf ibn Hud al-Jathami, yang mengambil alih kendali al-Andalus pada akhir negara Almohad. {cite:nafh-tib-maqqari p.319-321}
 
-## The Abbasid call
-He rose against the Almohads and called for the Abbasid caliph, whom most of the kings of the time obeyed. An Abbasid letter from Baghdad reached him appointing him to govern al-Andalus, with Abbasid robes of honour. Al-Maqqari says that his day resembled the day when the black banners came out of Khurasan. {cite:nafh-tib-maqqari p.319-321}
+## Panggilan Abbasiyah
+Ia memberontak melawan Almohad dan memanggil khalifah Abbasiyah, yang dipatuhi oleh sebagian besar raja pada masa itu. Ia menerima pesan Abbasiyah dari Baghdad yang mengangkatnya sebagai gubernur Andalusia, mengenakan jubah kehormatan Abbasiyah. Al-Maqri mengatakan harinya mirip dengan hari bendera hitam muncul dari Khorasan. {cite:nafh-tib-maqqari p.319-321}
 
-Abu al-Mutarrif, judge of Shatiba, congratulated him in a well-known letter, in which he said that the Abbasid state was proclaimed in the lands of al-Andalus. {cite:nafh-tib-maqqari p.319-321}
+Abu al-Tarif, hakim al-Shatiba, mengucapkan selamat kepadanya dalam surat terkenal di mana ia mengatakan bahwa negara Abbasiyah telah dinyatakan di wilayah al-Andalus. {cite:nafh-tib-maqqari p.319-321}

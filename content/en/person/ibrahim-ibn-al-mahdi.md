@@ -2,20 +2,21 @@
 id: person/ibrahim-ibn-al-mahdi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-ibn-al-mahdi.md}
 ---
 
 ## Overview
-Ibrahim ibn al-Mahdi, whom the people of Baghdad gave the oath of allegiance to the caliphate in Muharram 202 AH, after he had been proclaimed at the end of 201 AH. {cite:tabari-tarikh-abu-al-fadl p.555} {cite:tabari-tarikh-abu-al-fadl p.557}
+Ibrahim ibn al-Mahdi, yang oleh rakyat Baghdad bersumpah setia kepada kekhalifahan pada Muharram 202 H, setelah deklarasinya pada akhir 201 H. {cite:tabari-tarikh-abu-al-fadl p.555} {cite:tabari-tarikh-abu-al-fadl p.557}
 
-## Deposition and concealment
-In 203 AH the people of Baghdad deposed him, and then he went into hiding. {cite:tabari-tarikh-abu-al-fadl p.570} {cite:tabari-tarikh-abu-al-fadl p.571}
+## Evakuasi dan penyembunyian
+Pada tahun 203 H, ia digulingkan oleh rakyat Baghdad, lalu menghilang. {cite:tabari-tarikh-abu-al-fadl p.570} {cite:tabari-tarikh-abu-al-fadl p.571}
 
-## Reports in al-Mas'udi
-Al-Mas'udi relates that [[person/harun-al-rashid|al-Rashid]] invited him to visit at al-Raqqa, and that a joke passed between them on the deck of a boat. {cite:muruj-al-dhahab p.350-351}
+## Laporan di Al-Masoudi
+Al-Masoudi menceritakan bahwa [[person/harun-al-rashid|Al-Rasheed]] Ia mengundangnya untuk mengunjungi Raqqa, dan mereka saling bertukar lelucon di dek kapal. {cite:muruj-al-dhahab p.350-351}
 
-He also relates the satire of [[person/abd-allah-al-mamun|al-Ma'mun]] against him, in which Shi'ism appears and Ibn Shaklah appears as Sunni; that is, the matter is attributed to him. {cite:muruj-al-dhahab p.399-400}
+Ia juga menceritakan satir tentang [[person/abd-allah-al-mamun|Al-Ma'mun]] melawannya, karena Syiah dan Ibn Shaklah tampak sebagai Sunni; artinya masalah ini dikaitkan kepadanya. {cite:muruj-al-dhahab p.399-400}
 
-From the story of his concealment in Baghdad: he took refuge with a black cupper, who sheltered him, and Ibn al-Mahdi sang to him. {cite:muruj-al-dhahab p.425-426}
+Dari kisah hilangnya di Baghdad: ia berlindung di dalam cangkir hitam yang melindunginya, dan Ibn al-Mahdi bernyanyi untuknya. {cite:muruj-al-dhahab p.425-426}
 
-These are literary reports from a single source, and they need an additional source.
+Ini adalah laporan sastra dari satu sumber, dan Anda membutuhkan sumber tambahan.

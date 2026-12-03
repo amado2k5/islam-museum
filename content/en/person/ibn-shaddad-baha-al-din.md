@@ -2,17 +2,18 @@
 id: person/ibn-shaddad-baha-al-din
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-shaddad-baha-al-din.md}
 ---
 
 ## Overview
-Baha' al-Din Abu al-Mahasin Yusuf ibn Rafi' ibn Tamim al-Asadi, judge of Aleppo and a Shafi'i jurist, known as Ibn Shaddad. {cite:wafayat-ayan p.77-78}
+Baha' al-Din Abu al-Mahasin Yusuf ibn Rifa' ibn Tamim al-Asadi, hakim Aleppo dan ahli hukum Shafi'i yang dikenal sebagai Ibn Shaddad. {cite:wafayat-ayan p.77-78}
 
-## Upbringing
-Ibn Khallikan relates that he was born in Mosul on the night of 10 Ramadan 539 AH. He was raised by his maternal uncles, the Banu Shaddad, and was attributed to them. {cite:wafayat-ayan p.77}
+## Asal Usul
+Ibn Khallikan menceritakan bahwa ia lahir di Mosul pada malam 10 Ramadan 539 H. Ia dibesarkan oleh paman-paman dari pihak ibu, Banu Shaddad, dan dikaitkan dengan mereka. {cite:wafayat-ayan p.77}
 
-## Study
-He attended Abu Bakr Yahya ibn Sa'dun al-Qurtubi for eleven years, reading with him the seven readings, hadith and its commentaries, and exegesis. Ibn Khallikan reports that he testified that no one had read with him more than Ibn Shaddad had. {cite:wafayat-ayan p.77-78}
+## Pendidikan
+Abu Bakr Yahya ibn Sa'dun al-Qurtubi menghadiri selama sebelas tahun dan mempelajari bersama beliau tujuh bacaan, hadits, tafsirnya, dan tafsir. Ibn Khalikan menceritakan bahwa ia bersaksi bahwa tidak ada yang lebih banyak membaca bersamanya selain Ibn Shaddad. {cite:wafayat-ayan p.77-78}
 
-## His work
-Haji Khalifa attributes to him [[work/al-alaq-al-khatira|al-A'laq al-Khatira]] (The Precious Possessions). {cite:kashf-zunun-furqan}
+## Karya-karyanya
+Al-Hajj Khalifa dikaitkan dengan beliau [[work/al-alaq-al-khatira|Alaq Al-Khareera]] (Properti berharga). {cite:kashf-zunun-furqan}

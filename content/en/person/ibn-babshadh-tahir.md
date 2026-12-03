@@ -2,10 +2,10 @@
 id: person/ibn-babshadh-tahir
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-babshadh-tahir.md}
 ---
+## Ringkasan
+Tahir ibn Ahmad ibn Babshadh, Abu al-Hasan al-Jawhari sang ahli tata bahasa, dari Mesir. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Overview
-Tahir ibn Ahmad ibn Babshadh, Abu al-Hasan al-Jawhari al-Nahwi, from Egypt. {cite:mawsuat-a3lam-ulama-adaba}
-
-He worked in the jewel trade, then taught grammar in the mosque of Amr in Cairo. He wrote a commentary on grammar that became known among the grammarians. The encyclopaedia gives his death as 454 AH (1063 CE), according to report. {cite:mawsuat-a3lam-ulama-adaba}
+Ia bekerja di perdagangan perhiasan, kemudian belajar tata bahasa di Masjid Amr di Kairo. Ia menulis komentar tata bahasa yang menjadi terkenal di kalangan ahli tata bahasa. Ia meninggal pada tahun 454 H (1063 M) sebagai novelis. {cite:mawsuat-a3lam-ulama-adaba}

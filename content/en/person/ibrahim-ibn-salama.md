@@ -2,13 +2,14 @@
 id: person/ibrahim-ibn-salama
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-ibn-salama.md}
 ---
 
 ## Overview
-Ibrahim ibn Salama, one of the missionaries (du'at) in Khurasan. Al-Baladhuri mentions him in *Futuh al-Buldan* in his account of al-Khawarnaq. {cite:futuh-buldan-maarif-1407 p.404}
+Ibrahim ibn Salama, salah satu misionaris (pengkhotbah) di Khorasan. Al-Baldhuri menyebutnya dalam *Futuh al-Buldan* dalam narasi tentang al-Khawanaq. {cite:futuh-buldan-maarif-1407 p.404}
 
 ## In al-Baladhuri
-Al-Baladhuri says that al-Khawarnaq was granted to him in "the blessed state". He was the grandfather of Abd al-Rahman ibn Ishaq the judge in the City of Peace (Baghdad) in the caliphate of al-Ma'mun and al-Mu'tasim; he was a client of al-Rabab. He is said to have built the dome of al-Khawarnaq in the caliphate of Abu al-Abbas, when there had been none before it. {cite:futuh-buldan-maarif-1407 p.404}
+Al-Baldhuri mengatakan bahwa Kharnaq diberikan kepadanya selama masa "keberuntungan." Ia adalah kakek Abd al-Rahman ibn Ishaq al-Qadi di kota damai (Baghdad) pada masa kekhalifahan al-Ma'mun dan al-Mu'tasim; ia adalah agen rabab. Konon ia membangun kubah al-Khwarnaq pada masa kekhalifahan Abu al-Abbas, ketika sebelumnya belum ada kubah. {cite:futuh-buldan-maarif-1407 p.404}
 
-The data do not record his year of death. It needs an additional source.
+Data tidak mencatat tahun kematiannya. Sumber tambahan diperlukan.

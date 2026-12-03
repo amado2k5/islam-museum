@@ -2,14 +2,14 @@
 id: person/ibrahim-i-uthmani
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-i-uthmani.md}
 ---
+## Ringkasan
+Sultan Ibrahim I bin Ahmad, seorang sultan Ottoman. Pemerintahannya berlangsung delapan tahun sembilan bulan, dan ia dibunuh pada tahun 1058 H (1648 M) pada usia tiga puluh empat tahun. {cite:dawlat-uthmaniyya-salabi p.307}
 
-## Overview
-Sultan Ibrahim I ibn Ahmad, an Ottoman sultan. His reign lasted eight years and nine months, and he was killed in 1058 AH (1648 CE) at the age of thirty-four. {cite:dawlat-uthmaniyya-salabi p.307}
+## Perang Kreta
+Ia mengambil alih kekuasaan dan negara berada dalam kekacauan. Selama pemerintahannya, Ottoman melengkapi pasukan dan armada serta menyatakan perang terhadap Venesia, yang menguasai pulau Kreta dan perdagangan di Laut Aegea. Orang Venesia ditangkap di seluruh negeri dan uang mereka disita. Kampanye dilancarkan ke Kreta pada tahun 1055 H (1645 M), merebut sebagian wilayah tersebut. {cite:dawlat-uthmaniyya-salabi p.307}
 
-## The war over Crete
-He came to power while the affairs of the state were unsettled. In his reign the Ottomans mustered armies and a fleet and declared war on the Venetians, who dominated the island of Crete and the trade of the Aegean Sea. The Venetians were arrested in various parts of the land and their property confiscated. A campaign was sent to Crete in 1055 AH (1645 CE) that took parts of it. {cite:dawlat-uthmaniyya-salabi p.307}
-
-## Deposition
-The soldiers in Istanbul rebelled and decided to depose him, and to install in his place his son [[person/mehmed-iv-uthmani|Mehmed IV]], who had not yet reached the age of seven. Ibrahim was killed. {cite:dawlat-uthmaniyya-salabi p.307}
+## Isolasi
+Para tentara memberontak di Istanbul dan memutuskan untuk menggulingkannya serta mengangkat putranya [[person/mehmed-iv-uthmani|Mohammed IV]] yang belum berusia tujuh tahun. Jadi Abraham dibunuh. {cite:dawlat-uthmaniyya-salabi p.307}

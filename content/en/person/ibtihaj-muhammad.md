@@ -2,40 +2,41 @@
 id: person/ibtihaj-muhammad
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibtihaj-muhammad.md}
 ---
-## Summary
-Ibtihaj Muhammad is an American sabre fencer, author and entrepreneur, born on 4 December 1985 in New Jersey and raised in Maplewood. She won team gold at the 2014 World Fencing Championships and five World Championship medals in all. At the Rio 2016 Olympics she became the first American woman to compete at the Olympic Games wearing a hijab, the first Muslim American woman to win an Olympic medal, and the first Black woman to win an Olympic medal in the sabre event, when she took bronze in the women's team sabre. {cite:wikipedia-ibtihaj-muhammad-en} {cite:wikipedia-ibtihaj-muhammad-ur}
+## Ringkasan
+Ibtihaj Mohammed, seorang atlet pedang sabre, penulis, dan pengusaha asal Amerika, lahir pada 4 Desember 1985 di New Jersey dan tumbuh besar di kota Maplewood. Ia memenangkan medali emas bersama tim Amerika Serikat di Kejuaraan Dunia Anggar 2014 dan memegang lima medali dunia. Pada Olimpiade Rio 2016, ia menjadi wanita Amerika pertama yang berkompetisi di Olimpiade mengenakan hijab, wanita Muslim Amerika pertama yang memenangkan medali Olimpiade, dan wanita kulit hitam pertama yang memenangkan medali Olimpiade di kompetisi sabre, meraih perunggu bersama timnya. {cite:wikipedia-ibtihaj-muhammad-en} {cite:wikipedia-ibtihaj-muhammad-ur}
 
-She was named one of Time 100's Most Influential People in the World in 2016, serves as a sports ambassador for the United States Department of State, and is a New York Times bestselling author. {cite:wikipedia-ibtihaj-muhammad-en}
+Pada tahun 2016, majalah Time menempatkannya di antara 100 orang paling berpengaruh di dunia. Dia adalah duta olahraga untuk Departemen Luar Negeri AS dan penulis terlaris dalam daftar The New York Times. {cite:wikipedia-ibtihaj-muhammad-en}
 
-## Early life and education
-She was born in New Jersey and raised in Maplewood; Wikidata gives her birthplace as Maplewood, and the Arabic article agrees. She has two older siblings, Brandilyn and Qareeb, and two younger siblings, Asiya and Faizah. The Arabic article adds that her family is African American and converted to Islam, that her father, Eugene Muhammad, is a retired police officer and her mother, Denise, was an elementary-school teacher. {cite:wikipedia-ibtihaj-muhammad-en} {cite:wikipedia-ibtihaj-muhammad-ar} {cite:wikidata-ibtihaj-muhammad}
+## Kehidupan Awal dan Pendidikan
+Dia lahir di New Jersey dan dibesarkan di Maplewood; Wikidata menyebutkan bahwa kampung halamannya adalah Maplewood, yang sesuai dengan artikel Arab. Dia memiliki saudara yang lebih tua, Brandelin dan seorang kerabat, serta dua adik perempuan, Asia dan Faiza. Artikel Arab menyebutkan bahwa keluarganya adalah orang Afrika-Amerika yang memeluk Islam, dan bahwa ayahnya Eugene Mohammed adalah seorang polisi pensiunan dan ibunya, Dennis, adalah guru sekolah dasar. {cite:wikipedia-ibtihaj-muhammad-en} {cite:wikipedia-ibtihaj-muhammad-ar} {cite:wikidata-ibtihaj-muhammad}
 
-She began fencing at 13 at Columbia High School in New Jersey, and in 2002 joined the Peter Westbrook Foundation in New York City. After graduating from Columbia High School in 2003 she attended Duke University in Durham, North Carolina, where she was a three-time All-American, graduating in 2007 with a double major in International Relations and African & African-American Studies. {cite:wikipedia-ibtihaj-muhammad-en} {cite:wikipedia-ibtihaj-muhammad-ar}
+Dia mulai bermain anggar pada usia tiga belas tahun di Columbia High School di New Jersey, dan pada tahun 2002 dia bergabung dengan Peter Westbrook Foundation di New York. Setelah lulus dari sekolah menengah pada tahun 2003, dia mendaftar di Duke University di Durham, North Carolina, di mana dia menjadi siswa tim utama All-American tiga kali, lulus pada tahun 2007 dengan jurusan ganda Hubungan Internasional dan Studi Afrika dan Afrika Amerika. {cite:wikipedia-ibtihaj-muhammad-en} {cite:wikipedia-ibtihaj-muhammad-ar}
 
-## Fencing career
-She qualified for her first United States national team in 2010, becoming the first woman of colour on the women's sabre team, and was a member of the national team from 2010 to 2017. She is a two-time national champion (2009, 2017), a 19-time World Cup medallist, and was ranked as high as No. 7 in the world. She won five senior World Championship medals (2011, 2012, 2013, 2015), and at the 2014 World Championships, in Kazan as the Arabic article notes, she won gold with the United States women's sabre team. {cite:wikipedia-ibtihaj-muhammad-en} {cite:wikipedia-ibtihaj-muhammad-ar}
+## Karier Olahraga
+Dia lolos ke tim nasional AS untuk pertama kalinya pada 2010, menjadi wanita kulit berwarna pertama di tim sabre wanita AS, dan tetap menjadi anggota tim dari 2010 hingga 2017. Dia adalah juara nasional dua kali (2009 dan 2017), memegang 19 medali Piala Dunia, dan peringkat dunianya berada di peringkat ketujuh di antara yang tertinggi. Dia telah memenangkan lima medali di Kejuaraan Dunia senior (2011, 2012, 2013, dan 2015), dan di Kejuaraan Dunia 2014, dia meraih emas bersama tim sabre Amerika. Artikel berbahasa Arab juga menyebutkan dia memenangkan medali emas di Kejuaraan Dunia 2014 di Kazan dan empat medali perunggu dunia sebelumnya. {cite:wikipedia-ibtihaj-muhammad-en} {cite:wikipedia-ibtihaj-muhammad-ar}
 
-### Rio 2016
-At the 2016 Summer Olympics she became the first American woman to compete in the Olympics in hijab, the first Muslim American woman to win an Olympic medal, and the first Black woman to win an Olympic medal in the sabre event, when the team defeated Italy 45-30 in the bronze-medal match. The Guardian wrote in 2016 that, visibly Muslim because of her hijab, she became "one of the best symbols against intolerance America can ever have". {cite:wikipedia-ibtihaj-muhammad-en}
+### Olimpiade Rio 2016
+Pada Olimpiade 2016, dia menjadi wanita Amerika pertama yang bertanding mengenakan hijab, wanita Muslim Amerika pertama yang memenangkan medali Olimpiade, dan wanita kulit hitam pertama yang memenangkan medali Olimpiade dalam pedang sabre, saat timnya mengalahkan Italia 45-30 dalam pertandingan medali perunggu. Artikel tersebut mengutip The Guardian pada 2016 yang mengatakan bahwa, sebagai wanita Muslim yang terlihat mengenakan hijab, dia menjadi "salah satu simbol terbaik melawan intoleransi yang bisa dimiliki Amerika." {cite:wikipedia-ibtihaj-muhammad-en}
 
-## Ventures and advocacy
-In 2014 she and her siblings launched a clothing company, Louella by Ibtihaj, to bring modest fashionable clothing to the United States market. She is a sports ambassador with the U.S. Department of State's Empowering Women and Girls Through Sport Initiative and has travelled to various countries for dialogue on the importance of sports and education. {cite:wikipedia-ibtihaj-muhammad-en}
+## Karya dan Proyeknya
+Pada tahun 2014, ia dan saudara-saudaranya mendirikan perusahaan pakaian bernama Louella by Ibtihaj dengan tujuan menghadirkan pakaian yang sopan dan modern ke pasar Amerika. Ia adalah duta olahraga yang bekerja dengan inisiatif Departemen Luar Negeri AS "Empowering Women and Girls through Sports," dan telah melakukan perjalanan ke beberapa negara untuk membahas pentingnya olahraga dan pendidikan. {cite:wikipedia-ibtihaj-muhammad-en}
 
-In 2017 Mattel honoured her as a Barbie "Shero", modelling the first hijabi Barbie — and the first fencer Barbie — in her likeness. In 2019 she was recognised as a Global Ambassador for Special Olympics and continues to support people with intellectual disabilities, including work with Special Olympics athletes during the 2025 Global Week of Inclusion. {cite:wikipedia-ibtihaj-muhammad-en}
+Pada tahun 2017, Mattel memberinya boneka Barbie dari seri "Shero" untuk wanita yang menembus batas, menjadikannya hijabi pertama dan duel Barbie pertama dalam citranya. Pada tahun 2019, ia menjadi duta global untuk Special Olympics dan terus mendukung orang dengan disabilitas intelektual, termasuk pekerjaannya dengan atlet Special Olympics selama Global Inclusion Week 2025. {cite:wikipedia-ibtihaj-muhammad-en}
 
-## Books
-Her debut memoir, Proud: My Fight for an Unlikely American Dream, appeared in 2018, with a young-readers edition, Proud: Living My American Dream, the same year. Her picture-book series — The Proudest Blue: A Story of Hijab & Family (2019), The Kindest Red: A Story of Hijab and Friendship (2023) and The Boldest White: A Story of Hijab & Community (2024) — became instant New York Times bestsellers, and the first and third were twice finalists for the Forest of Reading's Blue Spruce Award, in 2021 and 2024. {cite:wikipedia-ibtihaj-muhammad-en}
+## Karya-karyanya
+Memoar pertamanya diterbitkan pada tahun 2018 dengan judul Proud: My Fight for an Unlikely American Dream, yang diterbitkan dalam edisi pembaca muda pada tahun yang sama. Ia menulis serangkaian buku bergambar anak-anak yang mencapai bestseller New York Times: "Blue Proud: A Story of Veil and Family" (2019), "Red Kindness: A Story of Veil and Friendship" (2023), dan "Bolder White: A Story of Veil and Society" (2024). Buku pertama dan ketiganya mencapai finalis Canadian Blue Spruce Reading Award pada tahun 2021 dan 2024. {cite:wikipedia-ibtihaj-muhammad-en}
 
-## Perspectives
-This section sets out what the sources report. It is not a verdict by the museum.
+## Posisi dan Kritik
+Bagian ini sebaiknya dibaca sebagai presentasi dari apa yang disebutkan sumber, bukan sebagai penilaian dari museum.
 
-The sources present her as a Muslim woman who competes in hijab at the highest level of her sport, and connect her public presence to questions of representation and inclusion in American sport — in the Guardian's description quoted above, and in the Time and Mattel honours. Wikidata gives her religion only as Islam, and no source used here names a school for her; nothing is inferred from her parents' conversion to Islam, since family background is not an attestation of a person's school. {cite:wikidata-ibtihaj-muhammad} {cite:wikipedia-ibtihaj-muhammad-en} {cite:wikipedia-ibtihaj-muhammad-ar}
+Sumber menggambarkan Ibtihaj Mohammed sebagai perempuan Muslim yang berolahraga mengenakan hijab di tingkat kompetisi tertinggi, mengaitkan kehadirannya dengan isu representasi dan inklusi dalam olahraga Amerika, seperti yang dijelaskan oleh The Guardian di atas dan dalam penghormatan Time and Mattel terhadapnya. Wikidata menyatakan agamanya hanya Islam, dan tidak menyebut sumbernya sebagai sektenya, juga tidak menyimpulkan sekte dari keluarga orang tuanya yang masuk Islam; latar belakang keluarga bukanlah bukti sekte seseorang. {cite:wikidata-ibtihaj-muhammad} {cite:wikipedia-ibtihaj-muhammad-en} {cite:wikipedia-ibtihaj-muhammad-ar}
 
-## Reach
-Named to the Time 100 in 2016, she is presented in the sources as the first Muslim woman to represent the United States in international fencing, as the short Urdu article also records, and her reach extends from sport into children's writing, modest fashion and sports diplomacy. {cite:wikipedia-ibtihaj-muhammad-en} {cite:wikipedia-ibtihaj-muhammad-ur}
+## Dampak dan Audiens
+Pada tahun 2016, Time mencantumkannya sebagai salah satu tokoh paling berpengaruh di dunia, dan sumber menyebutkannya sebagai perempuan Muslim pertama yang mewakili Amerika Serikat dalam anggar internasional, seperti yang disebutkan dalam artikel singkat berbahasa Urdu. Pengaruhnya meluas dari olahraga hingga penulisan anak-anak, mode sederhana, dan diplomasi olahraga. {cite:wikipedia-ibtihaj-muhammad-en} {cite:wikipedia-ibtihaj-muhammad-ur}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Olympics.com athlete pages could not be fetched from the build environment (the server returned access denied), so they are not cited.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Halaman atlet di situs Olympics.com tidak dapat diambil dari lingkungan build ini (server menolak akses), sehingga halaman tersebut tidak dikutip.

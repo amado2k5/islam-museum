@@ -2,17 +2,20 @@
 id: person/ibn-badran
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
-provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: claude-sonnet-5-5, run: prose-gaps-person-8, source: "al-Zirikli, al-A'lam (OpenITI text)" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-badran.md}
 ---
 
-## Summary
-Abd al-Qadir ibn Mustafa ibn Abd al-Rahim ibn Muhammad, known as Ibn Badran, author of al-Madkhal ila madhhab al-Imam Ahmad ibn Hanbal {cite:madkhal-ibn-badran-turki p. 13}. He wrote the book's draft in Jumada al-Ula 1338 AH in Damascus, at the school of Abdullah Pasha al-Azem {cite:madkhal-ibn-badran-turki p. 13}. He died in Damascus in Rabi' al-Thani 1346 AH, and the book was printed after his death {cite:madkhal-ibn-badran-turki p. 13}.
+## Ringkasan
+Abdul Qadir ibn Mustafa ibn Abd al-Rahim ibn Muhammad, yang dikenal sebagai Ibn Badran, adalah penulis buku "Al-Madkhal ila Madhhab al-Imam Ahmad ibn Hanbal" {cite:madkhal-ibn-badran-turki p.13}. Ia menulis draf buku tersebut di Jumada al-Awwal 1338 AH di Damaskus, di Sekolah Abdullah Pasha al-Azm {cite:madkhal-ibn-badran-turki p.13}. Ia meninggal di Damaskus pada bulan Rabi' al-Thani tahun 1346 H, dan buku itu dicetak secara anumerta {cite:madkhal-ibn-badran-turki p.13}.
 
 ## In al-Zirikli's al-A'lam
-Al-Zirikli names him Abd al-Qadir ibn Ahmad ibn Mustafa ibn Abd al-Rahim ibn Muhammad Badran and gives his death as 1346 AH (1927 CE). {cite:al-aalam vol. 4 p. 37} He describes him as a Hanbali jurist and usuli, versed in literature and history, who also wrote verse; he was born in Duma near Damascus and lived and died in Damascus. {cite:al-aalam vol. 4 p. 37}
+Al-Zarkali menamainya Abdul Qadir bin Ahmad bin Mustafa bin Abdul Rahim bin Muhammad Badran, dan ia mencatat kematiannya pada tahun 1346 H (1927 M). {cite:al-aalam vol. 4 p. 37} Ia menggambarkan Ethan sebagai ahli hukum Hanbali yang berprinsip dan berpengetahuan dalam sastra dan sejarah, penulis puisi, lahir di Dumat dekat Damaskus, tinggal di sana, dan meninggal di sana. {cite:al-aalam vol. 4 p. 37}
 
-He says Ibn Badran was Salafi in creed, with a philosophical bent, pleasant in company, averse to show and content with little. {cite:al-aalam vol. 4 p. 37} His sight weakened before middle age and he was paralysed in his last years; he held the post of mufti of the Hanbalis. {cite:al-aalam vol. 4 p. 37} For a time he devoted himself to searching out what survived of the old buildings of Damascus, sometimes borrowing a wooden ladder and carrying it himself to read an inscription on a wall. {cite:al-aalam vol. 4 p. 37} He visited the Maghrib and composed a hamziyya poem preferring the scenery of the East. {cite:al-aalam vol. 4 p. 37}
+Ia mengatakan bahwa ia adalah Salafi dalam agama, memiliki kecenderungan filosofis, sopan, tidak menyukai penampilan, dan puas dengan penghidupan. {cite:al-aalam vol. 4 p. 37} Penglihatannya melemah sebelum usia tua dan mengalami stroke di tahun-tahun terakhirnya, sehingga ia diangkat menjadi pejabat keagamaan Hanbali. {cite:al-aalam vol. 4 p. 37} Ia menghabiskan waktu mencari sisa barang antik di bangunan tua Damaskus, kadang-kadang meminjam tangga kayu untuk membawanya dengan tangan agar bisa membaca tulisan di dinding. {cite:al-aalam vol. 4 p. 37} Ia mengunjungi Maroko dan menulis puisi Hamziyya yang memuji pandangan Timur. {cite:al-aalam vol. 4 p. 37}
 
-## Works
-Among his writings al-Zirikli lists al-Madkhal ila Madhhab al-Imam Ahmad ibn Hanbal in print and a commentary on Ibn Qudama's Rawdat al-Nazir on usul in two volumes. {cite:al-aalam vol. 4 p. 37} He also wrote Tahdhib Tarikh Ibn Asakir, of which seven of thirteen parts have been printed and the rest remains in manuscript. {cite:al-aalam vol. 4 p. 37} Others are al-Athar al-Dimashqiyya wa-al-Ma'ahid al-Ilmiyya, a history, and Munadamat al-Atlal wa-Musamarat al-Khayal, on the old religious landmarks of Syria. {cite:al-aalam vol. 4 p. 37}
+## Karya-karyanya
+Al-Zarkali menyebutkan di antara karyanya "Al-Madkhal ila Madhhab al-Imam Ahmad ibn Hanbal" dalam cetakan, dan "Sharh Rawdat al-Nazir oleh Ibn Qudamah" dalam dua jilid tentang prinsip-prinsip. {cite:al-aalam vol. 4 p. 37} Di antaranya adalah 'Tahdhib Tarikh Ibn Asakir,' yang dicetak tujuh jilid berisi tiga belas jilid, dan sisanya adalah manuskrip. {cite:al-aalam vol. 4 p. 37} Di antaranya adalah "Purbakala dan Institut Ilmiah Damaskus" dalam sejarah, dan "Mengumpulkan Reruntuhan dan Bermain Imajinasi" di institut keagamaan kuno di Levant. {cite:al-aalam vol. 4 p. 37}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasi Ibn Badran Abdul Qadir ibn Ahmad ibn Mustafa al-Dimashqi al-Dumi sebagai ahli hukum Hanbali yang berprinsip, menggambarkannya sebagai seorang Salafi yang berpegang pada filosofis, berpengetahuan dalam sastra dan sejarah, serta seorang penyair. Kartu ini juga menyatakan bahwa ia mendedikasikan masa untuk mencari barang kuno di bangunan tua Damaskus, dan menandai kematiannya pada tahun 1346 {cite:islamenc 108/10418}.

@@ -2,13 +2,14 @@
 id: person/idris-ibn-yahya-al-hammudi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/idris-ibn-yahya-al-hammudi.md}
 ---
 
 ## Overview
-Idris ibn Yahya al-Hammudi, a Hammudid caliph in Málaga, of the line of Idris al-Alawi. Al-Maqqari mentions him in *Nafh al-Tib* in an account involving the poet Ibn Muqana al-Ishbuni. {cite:nafh-tib-maqqari p.250}
+Idris bin Yahya al-Hammoudi, penerus Hammoudi di Malaga, dari garis keturunan Idris al-Alawi. Al-Maqri menyebutnya dalam *Nafi al-Tayyib* dalam sebuah narasi yang berkaitan dengan penyair Ibn Maqana al-Ishbuni. {cite:nafh-tib-maqqari p.250}
 
-## The poem
-Ibn Muqana came before his chamberlain and recited to him his well-known *nuniyya* ode. When he reached the description of his face, the caliph raised the curtain himself and said: "Look as you wish." He relaxed with the poet and treated him well. {cite:nafh-tib-maqqari p.250}
+## Puisi
+Ibn Maqana mendekati pelayannya dan bertemu dengan puisi terkenalnya *Al-Nuniyya*. Ketika ia sampai pada deskripsi wajahnya, khalifah sendiri mengangkat tirai dan berkata: "Lihatlah sesuai keinginanmu." Ia bersantai bersama penyair dan memperlakukannya dengan baik. {cite:nafh-tib-maqqari p.250}
 
-The data do not record the length of his rule. It needs an additional source.
+Data tersebut tidak mencatat durasi pemerintahannya. Data tersebut membutuhkan sumber tambahan.

@@ -2,15 +2,16 @@
 id: person/ibn-zuhayr-al-ramli
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-zuhayr-al-ramli.md}
 ---
 
-## Summary
+## Ringkasan
 
-Shams al-Din Ahmad ibn Ahmad ibn Muhammad ibn Abd Allah ibn Zuhayr ibn Khalil al-Ramli, later of Damascus, a Shafii. He was born in Ramla in Rabi al-Awwal of the year 854 and grew up there. He was formerly known as Ibn al-Halawi. He moved to Damascus, memorised the Minhaj, the Alfiyya on grammar, hadith, the two Shatibiyyas and the Durra on the three readings. He read the Qur'an before several shaykhs and studied with Ibn Nayhan, Ibn Iraq, Abu Zur'a al-Maqdisi, Ibn Imran, al-Tibi, al-Zayn al-Haytami, al-Muhibb ibn al-Shihna, Ibn al-Hayim, Ja'far al-Sanhuri and others. He heard hadith from al-Jamal Abd Allah ibn Jama'a, preacher of al-Aqsa mosque, including a chain of hadith transmitted by the first of its kind {cite:shadharat-dhahab p. 520}.
+Shams al-Din Ahmad ibn Ahmad ibn Muhammad ibn Abdullah ibn Zuhayr ibn Khalil al-Ramli, yang kemudian menjadi seorang Shafi'i dari Damaskus. Ia lahir di Raml di Rabi' al-Awwal pada tahun 854 H dan tumbuh besar di sana. Dulu ia dikenal sebagai Ibn al-Halawi. Ia pindah ke Damaskus, menghafal al-Minhaj, al-Alfiyyah di al-Qawa'id, al-Hadith, al-Shatibiyyin, dan al-Durra dalam tiga bacaan s. Ia membaca Al-Qur'an di hadapan beberapa sheikh dan belajar dengan Ibn Nayhan, Ibn al-Iraq, Abu Zurah al-Maqdisi, Ibn Imran, al-Taybi, al-Zayn al-Haytami, al-Muhib ibn al-Shayyhna, Ibn al-Hayyim, Ja'far al-Sanhuri, dan lainnya. Ia mendengar hadis dari Jamal Abdullah ibn Jama'ah, pengkhotbah Masjid Al-Aqsa, termasuk serangkaian hadis yang disampaikan oleh yang pertama dari jenisnya {cite:shadharat-dhahab p. 520}.
 
-## Posts
+## Postingan
 
-He acted as deputy judge in Damascus, and his conduct there was good. He was appointed head of Quranic recitation at the Umayyad mosque, at the Ashrafiyya house of hadith, at the Ashrafiyya tomb, and at the tomb of Umm al-Salih after al-Biqai. Leadership of Quranic recitation in Damascus came to rest with him {cite:shadharat-dhahab p. 520}.
+Ia bekerja sebagai wakil hakim di Damaskus, di mana perilakunya baik. Ia diangkat sebagai kepala pembacaan Al-Qur'an di Masjid Umayyah, di Rumah Hadis di Ashrafiyyah, di makam Ashrafiyya, dan di makam um al-Salih setelah Beqa'i. Kepemimpinan pembacaan Al-Qur'an di Damaskus dialihkan ke {cite:shadharat-dhahab p. 520}.
 
-He died on Saturday, the tenth of Dhu al-Hijja in the year 923 and was buried in the Bab al-Saghir cemetery {cite:shadharat-dhahab p. 520}.
+Ia meninggal pada hari Sabtu, tanggal sepuluh Dhu al-Hijjah 923, dan dimakamkan di pemakaman Bab al-Asghar {cite:shadharat-dhahab p. 520}.

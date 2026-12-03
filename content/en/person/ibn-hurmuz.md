@@ -2,13 +2,14 @@
 id: person/ibn-hurmuz
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-hurmuz.md}
 ---
 ## Overview
-Abd al-Rahman ibn Hurmuz, Abu Dawud, a client of the Banu Hashim known as al-A'raj, was a hafiz and Qur'an reciter from the people of Medina {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}. Al-Zirikli notes that there is a disagreement over his father's name {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}.
+Abd al-Rahman ibn Hurmuz, Abu Dawood, salah satu agen Banu Hashim yang dikenal sebagai Al-Araj, adalah seorang penghafal dan pembaca Al-Qur'an dari Madinah {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}. Al-Zarqali menunjuk pada perselisihan mengenai nama ayahnya {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}.
 
-## Teacher and standing
-He met Abu Hurayra and took from him {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}. Al-Zirikli says he was the first to stand out in the Qur'an and the sunan, that he was expert in the genealogies of the Arabs, abundant in knowledge, and reliable {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}.
+## Guru dan Status
+Ia bertemu Abu Huraira dan mengambil darinya {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}. Al-Zarqali mengatakan bahwa ia adalah yang pertama muncul dalam Al-Qur'an dan Sunnah, dan bahwa ia adalah ahli silsilah Arab, kaya akan pengetahuan, dan dapat dipercaya {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}.
 
 ## Death
-He served for a time on the frontier post of Alexandria and died there {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}. Al-A'lam gives his death as 117 AH, equal to 735 CE, and gives no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}.
+Ia bertugas untuk sementara waktu di lokasi perbatasan Alexandria dan meninggal di sana {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}. Al-Allam mengumumkan kematiannya pada tahun 117 H, setara dengan tahun 735 M, tanpa menyebutkan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}.

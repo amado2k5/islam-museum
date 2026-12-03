@@ -2,10 +2,11 @@
 id: person/ibrahim-ibn-abd-allah-al-harawi
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-ibn-abd-allah-al-harawi.md}
 ---
 ## Overview
-Ibrahim ibn Abd Allah ibn Hatim al-Harawi, Abu Ishaq, was a hadith hafiz who settled in Baghdad; al-Safadi gives his entry the heading "al-Hafiz al-Harawi" {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 22}.
+Ibrahim ibn Abdullah ibn Hatim al-Harawi, Abu Ishaq, adalah seorang penghafal hadis yang menetap di Baghdad; al-Safadi mencatat entrinya sebagai "Hafiz al-Harawi" {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 22}.
 
 ## Life
-Al-Safadi says that al-Tirmidhi, Ibn Majah, Ibn Abi al-Dunya and a group of others narrated from him {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 22}. He describes him as upright, ascetic and abstinent, fasting continually unless someone invited him, in which case he broke his fast {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 22}. He died in the month of Ramadan in 244 AH {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 22}, which corresponds to 858 CE by the museum's conversion (derived).
+Al-Safadi mengatakan bahwa Al-Tirmidhi, Ibn Majah, Ibn Abi Dunya, dan sekelompok lainnya menceritakan darinya {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 22}. Dia menggambarkan Sholon sebagai sosok yang tegak, asketis, dan pantang sifat, berpuasa terus-menerus kecuali ada yang memanggilnya, dan dalam kasus ini, dia berbuka puasa {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 22}. Ia meninggal pada bulan Ramadan tahun 244 H {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 6 p. 22}, yang bertepatan dengan tahun 858 M melalui transformasi museum (abstrak).

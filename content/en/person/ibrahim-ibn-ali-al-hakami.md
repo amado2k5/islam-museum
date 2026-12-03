@@ -2,10 +2,11 @@
 id: person/ibrahim-ibn-ali-al-hakami
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-ibn-ali-al-hakami.md}
 ---
 ## Overview
-"Ibrahim ibn Ali and al-Ghatrif, the two Hakamis" wrote to al-Hadi at Sa'da asking him to come to their country {cite:sira-hadi-ila-al-haqq p.295}.
+"Ibrahim bin Ali dan Al-Ghatrif, dua penguasa," tulis kepada Al-Hadi di Saada, menuntut agar ia datang ke negara mereka. {cite:sira-hadi-ila-al-haqq p.295}.
 
 ## Detail
-They said they would hand over what they held of money, troops and the district and gave him their pledges; they sent their trusted men, and oaths were then taken from them by his envoys {cite:sira-hadi-ila-al-haqq p.295}. The page gives nothing but the nisba "al-Hakami" and does not name their country, and nothing of what follows on later pages is ascribed to him here. The next page speaks of "the Hakami" in the singular, to be read in the next batch. See [[event/the-hakami-letters-and-the-oaths-and-abu-al-qasim-sent-to-khaywan-292|the event]] and [[person/al-ghatrif-al-hakami|al-Ghatrif al-Hakami]].
+Mereka mengatakan akan menyerahkan uang, tentara, dan wilayah mereka, lalu memberikan jaminan kepadanya; mereka mengirim orang yang dipercaya, lalu utusannya mengambil sumpah dari mereka {cite:sira-hadi-ila-al-haqq p.295}. Halaman tersebut hanya menyebutkan "Al-Hakami" yang bersifat akusatif, dan tidak menyebutkan negara mereka, begitu pula hal-hal berikut yang dikaitkan dengannya di halaman-halaman berikutnya di sini. Halaman berikutnya membahas "Al-Hakami" dalam bentuk tunggal, untuk dibaca pada kelompok berikutnya. Lihat [[event/the-hakami-letters-and-the-oaths-and-abu-al-qasim-sent-to-khaywan-292|Acara]] و [[person/al-ghatrif-al-hakami|Grafik Wasit]].
