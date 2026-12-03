@@ -2,19 +2,15 @@
 id: person/abu-numayy-sharif-mecca
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b22
-  source: content/en/person/abu-numayy-sharif-mecca.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-numayy-sharif-mecca.md}
 ---
 ## Vue d'ensemble
-Abu Numayy ibn Abi Sa'd al-Hasani, sharif de [[place/mecca|La Mecque]], détenteur de ses affaires et de l'autorité sur la saison du pèlerinage. {cite:tarikh-ibn-khaldun-ibar p. 1711-1712}
+Abu Nu'mi ibn Abi Sa'd al-Hasani, Sharif [[place/mecca|La Mecque]] et celui qui gère ses affaires et a autorité sur la saison du Hajj. {cite:tarikh-ibn-khaldun-ibar p. 1711-1712}
 
-Ibn Khaldun dit que lui et son frère Idris portèrent l'appel abbasside depuis que Saladin le leur avait remis. {cite:tarikh-ibn-khaldun-ibar p. 1711-1712}
+Ibn Khaldun raconte que lui et son frère Idris portaient l'appel abbasside depuis le moment où Saladin le leur remetta. {cite:tarikh-ibn-khaldun-ibar p. 1711-1712}
 
-## L'allégeance au hafside al-Mustansir
-Quand les Tatars prirent Bagdad et y effacèrent la trace du califat, [[person/ibn-sabin|Ibn Sab'in]] vint le trouver au sujet de l'allégeance au hafside al-Mustansir. Il dicta la lettre d'allégeance et l'écrivit de sa main, et il fit prêcher au nom d'al-Mustansir devant les gens de La Mecque. {cite:tarikh-ibn-khaldun-ibar p. 1711-1712}
+## Loyauté envers Hafsid al-Mustansir
+Lorsque les Tatars prirent le contrôle de Bagdad et anéantirent le califat qui s'y trouvait, [[person/ibn-sabin|Ibn Sabin]] Il vint le voir au sujet de sa loyauté envers le Hafsid al-Mustansir. Il rédigea la lettre de loyauté et la rédigea de sa propre propre écriture, et il prêcha al-Mustansir au peuple de La Mecque. {cite:tarikh-ibn-khaldun-ibar p. 1711-1712}
 
-Les données ne consignent ni la date de son règne ni celle de sa mort, qui demandent toutes deux une source supplémentaire.
+Les données ne mentionnent pas la date de son jugement ou de son décès, ce qui nécessite une source supplémentaire pour toutes deux.

@@ -2,27 +2,23 @@
 id: person/abu-inan-faris
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b17
-  source: content/en/person/abu-inan-faris.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-inan-faris.md}
 ---
-## Vue d'ensemble
-Abu Inan Faris ibn Ali al-Marini, sultan des Mérinides, fils d'[[person/abu-al-hasan-al-marini|Abu al-Hasan al-Marini]]. [[person/ibn-khaldun|Ibn Khaldun]] le mentionne dans « al-Ibar ». Il mourut en 759 H ; la conversion grégorienne est dérivée. {cite:tarikh-ibn-khaldun-ibar}
+## Résumé
+Abu Anan Faris ibn Ali al-Marini était un sultan originaire de Banu Marin, et il était le fils de [[person/abu-al-hasan-al-marini|Abu al-Hasan al-Marini]], et Ibn Khaldun le mentionne dans « Al-Ibar ». Il mourut en 759 H, et la conversion grégorienne en est dérivée. {cite:tarikh-ibn-khaldun-ibar}
 
-## La prise du pouvoir
-Selon Ibn Khaldun, il s'empara du pouvoir pendant que son père était assiégé à Kairouan après la bataille contre les Arabes en 749 H, le revendiqua pour lui-même, et se rendit au Maghreb, et l'affaire se termina par la déposition de son père à son retour. {cite:tarikh-ibn-khaldun-ibar p. 1762}
+## Prends en main
+Selon Ibn Khaldun, il sursauta au moment où son père fut assiégé à Kairouan après la bataille arabe de 749 H, alors il pria pour lui-même et se rendit au Maroc, ce qui se termina par la destitution de son père à son retour. {cite:tarikh-ibn-khaldun-ibar p. 1762}
 
-## L'expansion de son règne
-Il prit Tlemcen en 753 H et l'Ifriqiya en 758 H, et tint tout ce qu'avaient tenu ses prédécesseurs. Il bâtit les madrasas bien connues de Fès et de Meknès, et Ibn Khaldun lui-même y enseigna. {cite:tarikh-ibn-khaldun-ibar}
+## Expansion de sa reine
+Il conquit Tlemcen en 753 H et Ifriqiya en 758 H, et régna sur les terres possédées par ses ancêtres. Il construisit des écoles célèbres à Fès et Meknès, où il enseigna [[person/ibn-khaldun|Ibn Khaldun]] Pareil. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Sa fin
-Son vizir le tua en 759 H selon les dates courantes. Il fait partie de ceux auxquels est rattaché l'[[polity/marinid-dynasty|État mérinide]]. {cite:tarikh-ibn-khaldun-ibar}
+Son ministre l'a tué en 759 H, selon les célèbres histoires. Il fait partie de ceux à qui il est attribué. [[polity/marinid-dynasty|L'État Marinide]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## Notes pour les chercheurs
-- Les numéros de page pour les points autres que le récit de la déposition demandent une source supplémentaire.
+## Qu'est-ce qui a besoin d'une source
+Les numéros de page pour les actualités non-khul' nécessitent une source supplémentaire.
 
-## Le récit de l'Encyclopaedia of Islam
-La notice de l'Encyclopaedia of Islam (2e éd.) décrit Abu 'Inan Faris, onzième sultan mérinide de Fès, né en 729/1329. Il se fit proclamer à Tlemcen en 749/1349 alors que son père, Abu l-Hasan 'Ali, revenait au Maroc en fugitif après la défaite de Kairouan. Ibn al-Ahmar le décrit comme très grand et clair de teint, cavalier intrépide, et savant en littérature et en droit. Comme son père, il bâtit beaucoup : il acheva des médersas à Fès, Meknès et Alger, et la Bu 'Inaniyya de Fès est le plus monumental des collèges maghrébins. Il prit le titre califal d'amir al-mu'minin, que son père n'avait pas porté, et enleva Tlemcen aux 'Abd al-Wadides en 1352, et Bougie la même année. {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
+## Récit de l'Encyclopédie de l'Islam
+Le matériel encyclopédique (deuxième édition) décrit Abu Anan Faris, le onzième souverain des Banu Marin à Fez, né en 729 H/1329 AD. Il fut déclaré sultan de Tlemcen en 749 H/1349 AD, alors que son père Abu al-Hasan Ali revenait en fuite au Maroc après sa défaite à Kairouan. Ibn al-Ahmar le décrit comme grand, à la peau claire, brave en équitation et compétent en littérature et en jurisprudence. Comme son père, il termina ses écoles à Fez, Meknès et Alger, et le Bou'ananiya de Fès est considéré comme le plus grand collège marocain. Il prit le titre de « Commandeur des fidèles », que son père ne détenait pas, et s'empara de Tlemcen aux Banu Abd al-Wad en 1352 apr. J.-C., puis Bejaia la même année. {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}

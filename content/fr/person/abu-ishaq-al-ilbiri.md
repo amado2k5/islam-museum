@@ -2,12 +2,8 @@
 id: person/abu-ishaq-al-ilbiri
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b18
-  source: content/en/person/abu-ishaq-al-ilbiri.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-ishaq-al-ilbiri.md}
 ---
-## Le récit de l'Encyclopaedia of Islam
-L'Encyclopaedia of Islam (2e éd.), sous la signature de S. M. Stern, décrit un juriste et poète andalou d'Elvira (Ilbira), qui fut secrétaire du cadi 'Ali b. Muhammad b. Tawba sous le Ziride Badis b. Habus de Grenade. Il protesta contre l'influence croissante des juifs à Grenade, en particulier de Samuel ha-Nagid Ibn Naghrela et de son fils Joseph, qui lui succéda en 448/1056-7. L'article dit que Joseph fit confiner le faqih par Badis dans un ribat de la Sierra d'Elvira. Son poème politique, que l'article tient pour l'une des causes du pogrom de Grenade du 9 safar 459/30 décembre 1066, où Joseph et quelque 3 000 juifs furent tués, et lui-même mourut à la fin de 459/1067. Il laissa un recueil de poèmes ascétiques, dont un manuscrit subsiste à l'Escurial. {cite:encyclopaedia-of-islam-2 vol. 1 p. 149}
+## Récit de l'Encyclopédie de l'Islam
+Le matériel de l'encyclopédie (signé par S. M. Stern) décrit un juriste et poète andalou originaire d'Elvira, qui fut l'auteur du juge Ali ibn Muhammad ibn Tawbah durant le règne du Ziri Badis ibn Habus à Grenade. Il s'opposait à l'influence croissante des Juifs à Grenade, en particulier Samuel al-Naghrili, fils d'al-Naghid, et de son fils Yusuf, qui lui succéda en 448 H / 1056-1057 AD. L'encyclopédie mentionne que Yusuf poussa Badis à emprisonner le juriste dans un ribat sur les pentes de la Sierra Elbira. Son poème politique, que l'encyclopédie considère comme l'une des causes du massacre de Grenade le 9 Safar 459 H / 30 décembre 1066 ap. J.-C., lorsque Yusuf et environ trois mille Juifs furent tués, et qu'Abu Ishaq mourut peu après, à la fin de 459 H / 1067 AD. Il laissa derrière lui un recueil de poésie ascétique, et un manuscrit en est conservé à l'Escorial. {cite:encyclopaedia-of-islam-2 vol. 1 p. 149}

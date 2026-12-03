@@ -2,15 +2,11 @@
 id: person/abu-zayd-ibn-amr-al-dubaybi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/abu-zayd-ibn-amr-al-dubaybi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-zayd-ibn-amr-al-dubaybi.md}
 ---
-## Présentation
-Il appartenait aux [[group/banu-dubayb|Banu Dubayb]] de Judham. Monté sur son cheval Shammar, il rejoignit, avec Hassan et Unayf, les deux fils de Milla, l'armée de Zayd ibn Haritha, puis accompagna Rifa'a ibn Zayd auprès du Prophète à Médine. {cite:ibn-hisham-saqqa 4/262} {cite:ibn-hisham-saqqa 4/263} Lorsque le Prophète ordonna de restituer ce qui avait été pris, c'est lui qui déclara : « Libérez pour nous ceux qui sont vivants ; quant à ceux qui ont été tués, ils sont sous la plante de mon pied. » Le Prophète dit : « Abu Zayd a dit vrai. » {cite:ibn-hisham-saqqa 4/264} Voir [[event/raid-of-zayd-on-judham|le raid de Zayd ibn Haritha contre Judham]].
+## Vue d'ensemble
+Qui est-ce ? [[group/banu-dubayb|Bani Dbeib]] De Juda. Il monta à cheval avec Shammar, avec Hasan et Ainaif, fils de Mila, jusqu'à l'armée de Zayd ibn Haritha, puis avec Rifa' ibn Zayd auprès du Prophète à Médine. {cite:ibn-hisham-saqqa 4/262} {cite:ibn-hisham-saqqa 4/263} C'est lui qui a dit au Prophète lorsqu'il a ordonné le retour de ce qui avait été pris : « Libérez pour nous ceux qui sont en vie, et quiconque sera tué sera sous mes pieds. » Le Prophète dit : « Abu Zayd a dit la vérité. » {cite:ibn-hisham-saqqa 4/264} voir [[event/raid-of-zayd-on-judham|Le raid de Zaid ibn Haritha sur Goodham]].
 
 ## Notes pour les chercheurs
-- Le nom de son cheval et les termes de son discours proviennent du récit d'Ibn Ishaq, sans chaîne de transmission nommée. {cite:ibn-hisham-saqqa 4/264}
+- Le nom de son cheval et la formulation de son discours sont dérivés du rapport d'Ibn Ishaq sans chaîne de transmission nommée. {cite:ibn-hisham-saqqa 4/264}

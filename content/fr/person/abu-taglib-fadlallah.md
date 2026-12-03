@@ -2,20 +2,16 @@
 id: person/abu-taglib-fadlallah
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/abu-taglib-fadlallah.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-taglib-fadlallah.md}
 ---
 ## Vue d'ensemble
-Abu Taghlib Fadl Allah ibn Nasir al-Dawla ibn Hamdan, al-Ghadanfar, fut le dernier émir des Banu Hamdan en al-Jazira. Il fut tué en 369 H. {cite:kamil-ibn-al-athir p.512-514}
+Abu Taghlib Fadlallah ibn Nasir al-Dawla ibn Hamdan, al-Ghadanfar, fut le dernier prince des Banu Hamdan dans la péninsule arabique. Il fut tué en l'an 369 H. {cite:kamil-ibn-al-athir p.512-514}
 
-## Son parcours chez Ibn al-Athir
-Il combattit Adud al-Dawla pour Mossoul, puis fut vaincu et s'enfuit en Syrie. Qassam, qui s'était emparé de Damas, lui en barra l'accès ; il se rendit donc à Nawa. {cite:kamil-ibn-al-athir p.512-514}
+## Je l'ai étudié à Ibn al-Athir
+Il combattit les ennemis de l'État à Mossoul, puis fut vaincu et s'enfuit en Syrie. Al-Qassam, qui avait capturé Damas, se plaça entre lui et Nawa. {cite:kamil-ibn-al-athir p.512-514}
 
-Al-Aziz lui écrivit pour l'inviter en Égypte ; il refusa, malgré les allées et venues des messagers. Il rencontra le commandant d'al-Aziz près de Tibériade, mais ne put prendre Damas pacifiquement. {cite:kamil-ibn-al-athir p.512-514}
+Il reçut un message d'al-Aziz l'invitant en Égypte, mais il refusa, même si les messagers alternaient entre eux. Il rencontra le commandant d'al-Aziz près de Tibériade, mais il ne put s'emparer pacifiquement de Damas. {cite:kamil-ibn-al-athir p.512-514}
 
 ## Sa fin
-Il marcha sur Ramla. Daghfal ibn al-Mafraj al-Jarrahi et al-Fadl, commandant d'al-Aziz, rassemblèrent les troupes. Les Uqayl l'abandonnèrent ; seuls environ sept cents de ses serviteurs restèrent avec lui, et il fut capturé. Daghfal le tua et envoya sa tête en Égypte. {cite:kamil-ibn-al-athir p.512-514}
+Il marcha vers Ramla. Il rassembla Daghfal ibn al-Mufraj al-Jarahi et al-Fadl, le commandant d'al-Aziz al-Junud. Al-Aqil l'abandonna, ne laissant qu'environ sept cents de ses serviteurs, il captura donc la division. Daghafil le tua et renvoya sa tête en Égypte. {cite:kamil-ibn-al-athir p.512-514}

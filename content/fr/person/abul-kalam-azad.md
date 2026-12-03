@@ -2,42 +2,39 @@
 id: person/abul-kalam-azad
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/abul-kalam-azad.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abul-kalam-azad.md}
 ---
-# Abul Kalam Azad
 
-Abul Kalam Ghulam Muhiyuddin (11 novembre 1888 – 22 février 1958), mieux connu sous le nom de Maulana Azad, était un militant de l'indépendance, écrivain et homme politique indien, premier ministre de l'Éducation de l'Inde indépendante de 1947 à 1958 {cite:wikipedia-abul-kalam-azad-en}. Il adopta Azad (« libre ») comme nom de plume {cite:wikipedia-abul-kalam-azad-en}.
+# Abu al-Kalam Azad
 
-## Enfance et formation
+Abul Kalam Ghulam Muhyiddin (11 novembre 1888 – 22 février 1958), connu sous le nom de Maulana Azad, était un militant pour l'indépendance indienne, écrivain et homme politique, qui fut le premier ministre de l'Éducation dans l'Inde indépendante de 1947 à 1958 {cite:wikipedia-abul-kalam-azad-en}. Il adopta « Azad » (qui signifie libre) comme pseudonyme {cite:wikipedia-abul-kalam-azad-en}.
 
-Né à La Mecque, en Arabie saoudite, dans une famille d'origine afghane, il grandit entre La Mecque et Médine et vécut un temps à Calcutta avec son père, le savant Maulana Khairuddin {cite:wikipedia-abul-kalam-azad-en}{cite:wikipedia-abul-kalam-azad-ur}. En 1890, sa famille s'installa à Calcutta ; parlant couramment l'arabe, il fut formé aux écoles de fiqh hanafite, malikite, chaféite et hanbalite, aux confréries Shadhiliyya et Naqshbandiyya, ainsi qu'aux mathématiques, à la philosophie et aux sciences par des précepteurs engagés par sa famille {cite:wikipedia-abul-kalam-azad-en}. À quatorze ans, il dirigeait une revue mensuelle, à dix-sept ans il en était rédacteur et, à vingt ans, il devint rédacteur de l'Amrit Bazar Patrika ; l'article arabe le décrit comme un enfant prodige parlant arabe, ourdou, persan et anglais {cite:wikipedia-abul-kalam-azad-en}{cite:wikipedia-abul-kalam-azad-ar}.
+## Son origine et sa formation
 
-## Al-Hilal et internement
+Il est né à La Mecque dans une famille d'origine afghane, a grandi entre La Mecque et Médine, et a vécu un temps à Calcutta avec son père, le savant Maulana Khair al-Din {cite:wikipedia-abul-kalam-azad-en}{cite:wikipedia-abul-kalam-azad-ur}. En 1890, la famille déménagea à Calcutta ; il parlait couramment l'arabe, il étudia donc les écoles de droit hanafite, malibique, shafi'i et hanbali, les ordres Shadhili et Naqshbandi, les mathématiques, la philosophie et les sciences auprès d'enseignants engagés par sa famille {cite:wikipedia-abul-kalam-azad-en}. À quatorze ans, il dirigeait un magazine mensuel ; à dix-sept ans, il en dirigeait un ; et à vingt ans, il devint rédacteur en chef du journal « Amrit Bazar Patrika » ; l'article arabe le décrit comme un prodige parlant arabe, ourdou, persan et anglais {cite:wikipedia-abul-kalam-azad-en}{cite:wikipedia-abul-kalam-azad-ar}.
 
-En 1912, il fonda à Calcutta l'hebdomadaire ourdou Al-Hilal, devenu un vecteur influent du renouveau islamique et des idées anticoloniales favorables à l'unité {cite:wikipedia-abul-kalam-azad-en}. Après son interdiction par le gouvernement, il le renomma Al-Balagh en 1915 ; la biographie ourdoue indique qu'Al-Hilal atteignit quelque vingt-six mille abonnements et réveilla la nation endormie {cite:wikipedia-abul-kalam-azad-ur}. En 1916, ses idées lui valurent d'être assigné à résidence à Calcutta puis interné à Ranchi, dans l'actuel Jharkhand, où il resta jusqu'en 1920 {cite:wikipedia-abul-kalam-azad-en}.
+## « Al-Hilal » et l'arrestation
 
-## Direction du Congrès
+En 1912, il fonda à Calcutta l'hebdomadaire ourdou « Al-Hilal », qui devint une plateforme influente pour la renaissance islamique, les positions anticoloniales et les défenseurs de l'unité {cite:wikipedia-abul-kalam-azad-en}. Lorsque le gouvernement le confisqua, il le nomma « Al-Balagh » en 1915. La biographie en ourdou mentionne que les abonnements au « Crescent » atteignirent environ vingt-six mille et que le magazine réveilla la nation endormie {cite:wikipedia-abul-kalam-azad-ur}. En 1916, il fut confiné à son domicile à Calcutta, puis arrêté à Ranchi, dans ce qui est aujourd'hui l'État du Jharkhand, en raison de ses opinions, et y resta jusqu'en 1920 {cite:wikipedia-abul-kalam-azad-en}.
 
-Il rejoignit le Congrès national indien en 1920 et en devint le plus jeune président lors de la session extraordinaire de Delhi de 1923 ; il le présida de nouveau de 1940 à 1946 et conduisit sa délégation à la conférence de Shimla en 1945 {cite:wikipedia-abul-kalam-azad-en}. Opposé à la partition de l'Inde, il combattit vivement Jinnah et la théorie des deux nations de la Ligue lors des négociations de 1946 {cite:wikipedia-abul-kalam-azad-en}. Il fut emprisonné à plusieurs reprises, dont trois ans au fort d'Ahmednagar de 1942 à 1945 pour le mouvement Quit India {cite:wikipedia-abul-kalam-azad-en}.
+## Son leadership de la conférence
 
-## Foi, selon les attestations des sources
+Il rejoignit le Congrès national indien en 1920 et devint son plus jeune président lors de la session spéciale de Delhi en 1923 ; il fut de nouveau président de 1940 à 1946 et dirigea la délégation de la conférence à la conférence de Shimla en 1945 {cite:wikipedia-abul-kalam-azad-en}. Il s'opposa à la partition de l'Inde et fut un farouche opposant à l'aile à deux États et à la théorie défendue par la Ligue lors des négociations de 1946 {cite:wikipedia-abul-kalam-azad-en}. Il fut emprisonné à plusieurs reprises, notamment trois ans à Qalaat Ahmad Nagar de 1942 à 1945, en raison du mouvement « Quit India » {cite:wikipedia-abul-kalam-azad-en}.
 
-Azad écrivait en savant musulman : son œuvre majeure était une traduction et un commentaire du Coran, et il fonda Al-Hilal comme instrument du renouveau islamique {cite:wikipedia-abul-kalam-azad-en} ; l'encadré de l'article arabe indique sa confession comme Ahl al-Sunna wa'l-Jama'a {cite:wikipedia-abul-kalam-azad-ar}, tandis que Wikidata donne l'islam et l'islam sunnite comme valeurs de religion {cite:wikidata-abul-kalam-azad}. Aucun texte d'article consulté ne nomme son école juridique ; l'article anglais décrit sa formation aux quatre écoles de fiqh, comme indiqué plus haut {cite:wikipedia-abul-kalam-azad-en}, et l'article arabe rapporte une éducation soufie {cite:wikipedia-abul-kalam-azad-ar}. La notice de données du musée précise la valeur de chaque attestation au regard du seuil de deux sources.
+## L'école attestée par les sources
 
-## Œuvres
+Azad écrivit en tant qu'érudit musulman : Son œuvre la plus marquante fut la traduction et l'interprétation du Coran, et il établit le « Croissant » comme plateforme pour la renaissance islamique {cite:wikipedia-abul-kalam-azad-en}; et la boîte d'information de l'article arabe indique sa secte Ahl al-Sunnah wa'l-Jama'ah {cite:wikipedia-abul-kalam-azad-ar}, et les deux valeurs de sa religion sur Wikidata sont l'islam et l'islam sunnite {cite:wikidata-abul-kalam-azad}. Aucun texte lu n'est qualifié d'école de pensée jurisprudentielle ; l'article anglais décrit sa formation dans les quatre écoles de jurisprudence mentionnées précédemment {cite:wikipedia-abul-kalam-azad-en}, et l'article arabe indique qu'il a été élevé dans une éducation soufie {cite:wikipedia-abul-kalam-azad-ar}. Le registre de données du musée indique avec précision la valeur de chaque certificat à la limite de l'émetteur.
 
-Tarjuman-ul-Quran est sa traduction et son exposition du Coran ; Tazkirah, son autobiographie écrite jeune ; Ghubar-e-Khatir rassemble les lettres adressées à son ami Maulana Abdur Razzaq Malihabadi au fort d'Ahmednagar entre 1942 et 1945 ; India Wins Freedom est son récit de la lutte pour l'indépendance {cite:wikipedia-abul-kalam-azad-en}.
+## Ses œuvres
 
-## Ministre de l'Éducation et mort
+« Tarjuman al-Qur'an » est sa traduction et son interprétation du Coran ; « Tazkira » est son autobiographie écrite alors qu'il était jeune homme ; « Ghubbar Khater » est un recueil de lettres adressées à son ami Maulana Abdul Razzaq Malihabadi, écrites à Qalaat Ahmad Nagar entre 1942 et 1945 ; et « India Wins Independence », son roman sur la lutte pour la liberté {cite:wikipedia-abul-kalam-azad-en}.
 
-Premier ministre de l'Éducation de l'Inde indépendante et celui qui occupa le plus longtemps cette fonction, il orienta la politique éducative nationale, fonda le premier Institut indien de technologie à Kharagpur en 1951, créa l'University Grants Commission en 1953 et posa les fondations des académies nationales de lettres, de musique et d'arts {cite:wikipedia-abul-kalam-azad-en}. Son anniversaire, le 11 novembre, est célébré en Inde comme Journée nationale de l'éducation {cite:wikipedia-abul-kalam-azad-en}. Il mourut d'un accident vasculaire cérébral à Delhi le 22 février 1958 — date que l'article arabe associe au 3 cha'ban 1377 H {cite:wikipedia-abul-kalam-azad-ar} — et repose près de la Jama Masjid de Delhi ; le Bharat Ratna lui fut décerné à titre posthume en 1992 {cite:wikipedia-abul-kalam-azad-en}.
+## Ministre de l'Éducation et sa mort
+
+En tant que premier et le plus ancien ministre de l'Éducation en fonction dans l'Inde indépendante, il a dirigé la politique nationale de l'éducation, fondé le premier Institut indien de technologie à Kharagpur en 1951, créé le Comité des subventions universitaires en 1953 et jeté les bases des Académies nationales de lettres, de musique et d'arts {cite:wikipedia-abul-kalam-azad-en}. Son anniversaire, le 11 novembre, est célébré en Inde comme la Journée nationale de l'éducation {cite:wikipedia-abul-kalam-azad-en}. Il mourut d'un AVC à Delhi le 22 février 1958 — date à laquelle l'article arabe correspond au 3 Sha'ban 1377 H {cite:wikipedia-abul-kalam-azad-ar} — Son sanctuaire est situé à côté de la Grande Mosquée de Delhi ; il a reçu à titre posthume la médaille Bharat Ratna en 1992. {cite:wikipedia-abul-kalam-azad-en}.
 
 ## Sources
 
-- Les entités sources définies et citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et nommer la source à l'origine de chaque changement factuel.
+- Les entités de ressources définies mentionnées ci-dessus, enregistrées dans `data/source/`.
+- Les révisions de cet article doivent être datées et indiquer la source qui a modifié chaque fait.
