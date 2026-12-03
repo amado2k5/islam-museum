@@ -2,8 +2,8 @@
 id: concept/ghayba
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/ghayba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/ghayba.md}
 ---
 ## Ringkasan
 Okkultasi di kalangan mazhab Imami adalah kepercayaan bahwa Imam dapat disembunyikan dari pandangan tanpa kehadirannya berhenti. Okultasi yang disebutkan dalam artikel ini adalah okultasi Imam kedua belas, yaitu Mahdi. {cite:duha-islam p.857}
@@ -21,3 +21,6 @@ Kredo yang dilaporkan oleh al-Kulayni: seorang imam yang tidak suci pada zamanny
 
 ## Dalam konteks yang tak terlihat
 Cacian orang percaya adalah dosa lidah yang tidak mengenal yang tak terlihat — jangan campur dengan yang tak terlihat, yang merupakan pintu dari browser ini.
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa fitnah adalah moral yang tercela yang dilarang oleh Syariah dan telah dipermalukan oleh pemiliknya, sampai-sampai setara dengan memakan daging saudara Muslimnya saat ia sudah meninggal. {cite:islamenc 114/22506}

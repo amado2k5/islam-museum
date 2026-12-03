@@ -2,21 +2,21 @@
 id: concept/fawfal
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/fawfal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/fawfal.md}
 ---
 
 ## Alam
-Buah tanaman India menyerupai pala, kecuali falfal berwarna merah dan sulit dipecahkan, dan bagian yang runtuh saat patah memiliki aroma yang menyenangkan. Orang India menganggapnya harum, membuat giginya merah dan memiliki kekuatan yang hampir seperti cendana. {cite:canon-ibn-sina-print-v1 p.625}
+ثمرة نبات هندي يشبه شكل جوزة الطيب، باستثناء أن الفالفال أحمر وصعب الكسر، وأجزاء تنهار عند كسرها؛ لها رائحة لطيفة، ويعتبرها شعب الهند رائحة عطرة، وتجعل الأسنان حمراء وقوتها قريبة من خشب الصندل {cite:canon-ibn-sina-print-v1 p.625}
 
 ## Percetakan
-Interior derajat ketiga yang sejuk dan kering {cite:canon-ibn-sina-print-v1 p.625}
+البرودة والجاف من الدرجة الثالثة من الداخل {cite:canon-ibn-sina-print-v1 p.625}
 
 ## Kata kerja dan Properti
-Sangat menyegarkan dan mudah digenggam {cite:canon-ibn-sina-print-v1 p.625}
+منعش للغاية وقابض {cite:canon-ibn-sina-print-v1 p.625}
 
 ## Tumor dan jerawat
-Baik untuk pembengkakan hangat dan tebal {cite:canon-ibn-sina-print-v1 p.625}
+جيد للتورم الدافئ والكثيف {cite:canon-ibn-sina-print-v1 p.625}
 
 ## Organ mata
-Cocok untuk orang yang mengalami peradangan mata, dan dalam kompres mencegah zat-zat tersebut menempel di kelopak mata. {cite:canon-ibn-sina-print-v1 p.625}
+مناسب للشخص الذي يعاني من التهاب العين، وفي الكمادات، يمنع المواد من الاستقرار على الجفون {cite:canon-ibn-sina-print-v1 p.625}
