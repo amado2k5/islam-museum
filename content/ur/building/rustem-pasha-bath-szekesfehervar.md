@@ -2,9 +2,9 @@
 id: building/rustem-pasha-bath-szekesfehervar
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/rustem-pasha-bath-szekesfehervar.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/building/rustem-pasha-bath-szekesfehervar.md}
 ---
 ## جائزہ
 اس غسل خانہ کی اوقاف کی دستاویز میں درج ہے کہ یہ گرینڈ وزیر رستم پاشا کے حکم پر تعمیر کیا گیا تھا، جبکہ ہنگری کی اشاعتیں اسے گوزیلچے روستم پاشا کے منسوب کرتی ہیں؛ یہ سیکیسیویروار قلعہ ⁦(استولنی بیلگراد)⁩ کے اندر واقع ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 177}

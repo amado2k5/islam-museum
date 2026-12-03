@@ -2,20 +2,15 @@
 id: building/nila-gumbad-delhi
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/nath-history-of-mughal-architecture-1-1982, printed pp. 197-198"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/building/nila-gumbad-delhi.md}
 ---
 ## جائزہ
-نیلا گنبد [[building/humayun-tomb|مقبرۂ ہمایوں]] کے احاطے کے جنوب مشرقی کونے کے بالکل باہر ریلوے لائن کے رخ پر ہے؛ مربع، کٹے کونوں والا، اس پر بیلنی گردن پر نصف کرہ سے کم اکہرا گنبد ہے، چاروں در کھلے اور محراب نہیں۔ {cite:nath-history-of-mughal-architecture-1-1982 p. 197} یہ نام اس نیلی کاشی کی وجہ سے ہے جو کبھی اسے ڈھانپے ہوئے تھی اور شمالی واجہ پر زیادہ تر باقی ہے — سبز، نیلی، زرد اور سفید، نیلا غالب، ہندسی نقوش میں۔ {cite:nath-history-of-mughal-architecture-1-1982 p. 197}
+نیلا گونباد ⁦('نیلا گنبد')⁩ چوک کے باہر جنوب مشرقی کونے میں واقع ایک مقبرہ ہے [[building/humayun-tomb|ہمایون کا مزار]] براہ راست یہ ریلوے پر نظر رکھتا ہے، اس کا مربع ابھراؤ کونوں پر مڑھا ہوا ہے، ایک گنبد سے ڈھکا ہوا ہے جو نیم کرہ نما گنبد سے کم ہے اور اس کے چار دروازے بغیر محراب کے کھلے ہیں۔ {cite:nath-history-of-mughal-architecture-1-1982 p. 197} اس کا نام اس لیے رکھا گیا کیونکہ نیلے قشانی نے اسے ڈھانپ رکھا تھا، اور اس کا زیادہ تر حصہ شمالی چہرے پر سبز، نیلا، پیلا، اور سفید رنگوں میں، زیادہ تر نیلا، جیومیٹرک اشکال میں موجود تھا۔ {cite:nath-history-of-mughal-architecture-1-1982 p. 197}
 
-## اندرون اور گنبد
-اندرونی ہال مصنوعی طور پر دو منزلوں میں بٹا ہے؛ اس کی محرابوں پر عربیسک کے ابھرے گچی پھول ہیں، اور گنبد کے اندرونی رخ پر کندہ گچ میں نفیس عربیسک ہے، نیلا اور گہرا سرخ غالب، جس کے گرد آٹھ تختیاں رنگین فانوسوں کی طرح لٹکتی معلوم ہوتی ہیں۔ {cite:nath-history-of-mughal-architecture-1-1982 p. 197} {cite:nath-history-of-mughal-architecture-1-1982 p. 198} اینٹ کا گنبد روڑی کے ڈھانچے پر یوں بیٹھا ہے کہ گنبد اور گردن ایک دوسرے میں مدغم ہیں، جسے ناتھ پیازی گنبد کے ارتقا کی راہ سمجھتے ہیں۔ {cite:nath-history-of-mughal-architecture-1-1982 p. 198} گنبد کی بنیاد پر تراشیدہ سرخ پتھر کی اینٹوں کی ایک قطار رنگ کا تضاد پیدا کرتی ہے، اور پورا گنبد نیلی کاشی سے ڈھکا تھا جس کا بڑا حصہ اکھڑ چکا۔ {cite:nath-history-of-mughal-architecture-1-1982 p. 198}
+## اندر اور اندر
+اندرونی ہال کو مصنوعی طور پر دو تہوں میں تقسیم کیا گیا ہے، جس کے محرابوں پر نمایاں پلاسٹر کے گلاب ہیں، اور گنبد کے اندر نفیس پلاسٹر ہے جس میں جڑی ہوئی پلستر جڑی ہوئی ہے، جو زیادہ تر نیلا اور گہرا سرخ رنگ کا ہے، اور اس کے گرد آٹھ پینلز ہیں جو لٹکتے ہوئے جھومر کی طرح دکھائی دیتے ہیں۔ {cite:nath-history-of-mughal-architecture-1-1982 p. 197} {cite:nath-history-of-mughal-architecture-1-1982 p. 198} گنبد اینٹوں سے بنا ہے جو رباش کی ساخت پر ہے، اور یہ گردن میں داخل ہوا اور گردن اس میں داخل ہوئی۔ ناتھ کا ماننا ہے کہ اسی سے گول گنبد وجود میں آیا۔ {cite:nath-history-of-mughal-architecture-1-1982 p. 198} گنبد کے نیچے چمکدار سرخ اینٹوں کی ایک قطار ہے جو رنگوں کا تضاد پیدا کرتی ہے، اور پورا گنبد نیلے رنگ کے ٹائلوں سے ڈھکا ہوا ہے، جن میں سے زیادہ تر گر چکی ہیں۔ {cite:nath-history-of-mughal-architecture-1-1982 p. 198}
 
-## نسبت اور زمانہ
-نہ قبر ہے نہ فارسی کتبہ؛ عوام اسے جہانگیر کے عہد میں عبدالرحیم خانِ خاناں کے خادم فہیم خان کا مقبرہ کہتے ہیں، جسے ناتھ بے بنیاد غلط نام کہتے ہیں؛ ان کے نزدیک اکہرا گنبد، کندہ گچ، کاشی کاری اور پتھر کے کام کی عدم موجودگی بتاتی ہے کہ یہ کہیں پہلے کا ہے، تقریباً 1560ء کا۔ {cite:nath-history-of-mughal-architecture-1-1982 p. 198}
+## اس کی نسل اور تاریخ
+اس کا کوئی ثبوت یا فارسی کتبہ نہیں ہے، اور اسے عام طور پر فہیم خان سے منسوب کیا جاتا ہے، جو جہانگیر دور میں عبدالرحیم خان خان کا خادم تھا۔ ناتھ اسے بے بنیاد غلطی سمجھتے ہیں، اور اس کا واحد گنبد، کندہ شدہ اور اسٹکو پلستر کی سجاوٹ، اور پتھر کی عدم موجودگی اس کی بہت پرانی تاریخ کی نشاندہی کرتی ہے، جو تقریبا 1560 کی ہے۔ {cite:nath-history-of-mughal-architecture-1-1982 p. 198}

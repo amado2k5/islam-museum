@@ -2,13 +2,14 @@
 id: building/babri-masjid
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/building/babri-masjid.md}
 ---
 
-## موجز
-بھارت کے شہر ایودھیا کی بابری مسجد، مغلیہ دور میں تعمیر شدہ ⁦(روایتی طور پر 1528ء)⁩ جو دسمبر 1992ء میں مسمار کی گئی؛ دستاویزی تاریخی و قانونی تنازع کا موضوع {cite:noorani-babri-2003}۔
+## جائزہ
+ایودھیا میں بابری مسجد، جو مغل دور میں تعمیر ہوئی ⁦(روایتی طور پر 1528 کی)⁩ اور دسمبر 1992 میں منہدم کر دی گئی؛ تاریخی اور قانونی تنازعے کا موضوع {cite:noorani-babri-2003}.
 
-## نقطہ ہائے نظر
-- **مسلم روایت:** بابر کے عہد میں بنائی گئی ایک عامر وقف مسجد جو 1992ء کی مسماری تک قائم رہی {cite:noorani-babri-2003}۔
-- **علمی نقطہ نظر:** مقام کے دعوے دستاویزات، آثارِ قدیمہ رپورٹس اور قضائی کارروائی کے ذریعے تولے جاتے ہیں، نہ کہ کسی روایت کو مسلم مانا جائے {cite:noorani-babri-2003}۔
-- **ہندو دعویٰ:** مقام رام کی جائے پیدائش ⁦(رام جنم بھومی)⁩ کے طور پر معزز ہے، مسجد مندر کی جگہ بنائی گئی تھی {cite:noorani-babri-2003}۔
+## نقطہ نظر
+- **مسلم بیان:** وقف فال مسجد بابر کے دور حکومت میں تعمیر کی گئی اور 1992 میں منہدم ہونے تک قائم رہی {cite:noorani-babri-2003}.
+- **تعلیمی:** سائٹ کے مطالبات کو دستاویزات، کھدائی کی رپورٹس، اور قانونی چارہ جوئی کے ذریعے وزن دیا جاتا ہے، نہ کہ کسی سنجیدگی سے لیا گیا بیانیہ {cite:noorani-babri-2003}.
+- **ہندو دعویٰ:** یہ مقام رام ⁦(رام جن بھومی)⁩ کی جائے پیدائش کے طور پر عزت کی جاتی ہے، وہ مسجد جہاں کبھی مندر واقع تھا۔ {cite:noorani-babri-2003}.

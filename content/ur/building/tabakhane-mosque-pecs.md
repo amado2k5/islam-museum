@@ -2,9 +2,9 @@
 id: building/tabakhane-mosque-pecs
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/tabakhane-mosque-pecs.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/building/tabakhane-mosque-pecs.md}
 ---
 ## جائزہ
 یہ مسجد شہر کی دیواروں کے باہر، پرانے چمڑے کے علاقے میں واقع ہے جو ٹیٹی ندی کے کنارے واقع ہے، جو اب آگسٹن اسکوائر کے نام سے جانا جاتا ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 119} ہنگری کے آثار قدیمہ کے ماہر جے۔ جوزو کی تعمیر نو کے مطابق، اس میں ایک گنبد والا نماز گاہ اور تین گنبد والا پورٹیکوسک تھا۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 119}

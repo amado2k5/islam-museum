@@ -2,9 +2,9 @@
 id: building/souk-al-ghazal-mosque-constantine
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/souk-al-ghazal-mosque-constantine.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/building/souk-al-ghazal-mosque-constantine.md}
 ---
 ## جائزہ
 اسپننگ مارکیٹ مسجد تاریخی البکی محل کے ساتھ واقع ہے۔ [[place/constantine|کانسٹنٹائن]]، جس کے بارے میں مصنف کہتا ہے کہ 1519 میں اس پر حملہ ہوا تھا۔ {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} اس کے کتبے کے مطابق، اسے کلیانی حسین بے نے 1731 میں تعمیر کروایا تھا۔ {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230}
