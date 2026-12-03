@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/shadharat-dhahab]
 external_ids:
   wikidata: Q22684072
 provenance:
@@ -32,7 +32,6 @@ status:
   review: draft
   completeness: 3
 born: { edtf: "743", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi, Siyar; al-Mizzi, Tahdhib al-Kamal" }
-died: { edtf: "848", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi, Siyar; al-Mizzi, Tahdhib al-Kamal Confirmed on 13 November 2026 against Wikidata Q22684072 (P570, a statement with a reference), item revision 2473940131.", sources: [source/wikidata] }
+died: { edtf: "848", hijri: "0234", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 117: died 234 AH, equated by him with 848 CE; Ibn al-Imad lists the death among the events of 234 AH, in Rabi' al-Akhir, at a great age {cite:shadharat-dhahab vol. 3 p. 158}. Confirmed on 13 November 2026 against Wikidata Q22684072 (P570, a statement with a reference), item revision 2473940131.", sources: [source/al-aalam, source/shadharat-dhahab, source/wikidata] }
 relations:
-  - { type: lived_in, target: place/baghdad, note: "Early-Abbasid hadith scholar of the Nufayl family associated with the Baghdad transmission milieu. Inferred; flagged for review.", sources: [source/al-aalam], confidence: low }
   - { type: lived_in, target: place/harran, note: "al-Zirikli, al-A'lam, vol. 4 p. 117: from the people of Harran", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }

@@ -3,6 +3,7 @@ id: person/abu-jafar-al-qari
 lang: en
 source_lang: ar
 translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-35, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 2 pp. 121, 126" }
 ---
 ## Overview
 
@@ -15,3 +16,8 @@ He read on his patron 'Abd Allah ibn 'Ayyash ibn Abi Rabi'a al-Makhzumi, on [[pe
 ## Standing and those who took from him
 
 Ibn al-Jazari quotes Yahya ibn Ma'in that he was the imam of the people of Medina in the reading and reliable, and Malik that he was a righteous man. {cite:nashr-dahman-damascus-1345-v1 p. 189} [[person/nafi-al-madani|Nafi' al-Madani]] read on Abu Ja'far among his seventy teachers from the successors. {cite:nashr-dahman-damascus-1345-v1 p. 121} His reading is carried by Isa ibn Wardan ([[person/isa-ibn-wardan-al-hadhdha|Ibn Wardan]]) and Sulayman ibn Jammaz ([[person/sulayman-ibn-jammaz|Ibn Jammaz]]), to whom the books return it. {cite:nashr-dahman-damascus-1345-v1 p. 189}
+
+## In Ibn al-Imad: Shadharat al-Dhahab
+Ibn al-Imad calls him the reciter of Medina, the ascetic and devout Abu Ja'far Yazid ibn al-Qa'qa', who died at a little over eighty years of age, and says he took from Abu Hurayra and Ibn Abbas and that Nafi' and Ilyas read under him. {cite:shadharat-dhahab vol. 2 p. 126} The editor's note says he found no mention of Ilyas among those who read under Abu Ja'far in the sources at hand. {cite:shadharat-dhahab vol. 2 p. 126}
+
+He adds that he is mentioned in the Sunan of Abu Dawud, that he was among the best of the people of his time, and that after his death he was seen on top of the Ka'ba telling that he was among the noble martyrs. {cite:shadharat-dhahab vol. 2 p. 126} In the printed text the entry follows the heading of the year 128 AH, and Ibn al-Imad gives no year of death of its own; the year 130 AH given on this page comes from Ibn al-Jazari's al-Nashr. {cite:shadharat-dhahab vol. 2 p. 121}

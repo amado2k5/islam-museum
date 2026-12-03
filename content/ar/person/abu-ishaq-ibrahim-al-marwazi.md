@@ -1,18 +1,25 @@
 ---
 id: person/abu-ishaq-ibrahim-al-marwazi
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-ishaq-ibrahim-al-marwazi.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-35, source: "ابن خلكان، وفيات الأعيان، ج1 ص27؛ ابن العماد، شذرات الذهب، ج4 ص217-218" }
 ---
 ## نظرة عامة
-أبو إسحاق إبراهيم بن أحمد المروزي، فقيه شافعي وأحد صحابة [[person/ahmad-ibn-umar-ibn-surayj|ابن سريج]]. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
+أبو إسحاق إبراهيم بن أحمد المروزي، فقيه شافعي وأحد أصحاب [[person/ahmad-ibn-umar-ibn-surayj|ابن سريج]]. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
 
-## موقعه
-يذكر الشيرازي أن قيادة المعرفة في بغداد انتقلت إليه، وأنه كتب شرحا على "المختصر" وكتب أيضا عن مبادئ الفقه. تعلم الأئمة منه، وانتشرت فقه تلاميذه في كل مكان. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
+## مكانته
+يذكر الشيرازي أن رياسة العلم ببغداد انتهت إليه، وأنه شرح «المختصر» وصنّف في الأصول. وأخذ عنه الأئمة، وانتشر الفقه عن أصحابه في البلاد. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
 
 ## وفاته
-ذهب إلى مصر وتوفي هناك في عام 340 قبل الميلاد. ومن هناك ينبع التحول الغريغوري. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
+خرج إلى مصر ومات بها سنة 340 هـ، والتحويل الميلادي مشتق. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
 
 ## ملاحظات للباحثين
-- تاريخ ميلادك يتطلب مصدرا إضافيا.
+- تاريخ ميلاده يحتاج إلى مصدر إضافي.
+- هذه الصفحة وصفحة [[person/abu-ishaq-al-marwazi|أبي إسحاق المروزي]] تتناولان الرجل نفسه، وقد تركتا منفصلتين.
+
+## عند ابن خلكان: «وفيات الأعيان»
+يسميه ابن خلكان أبا إسحاق إبراهيم بن أحمد بن إسحاق المروزي الفقيه الشافعي، إمام عصره في الفتوى والتدريس، ويقول إنه أخذ الفقه عن أبي العباس بن سريج وبرع فيه، وإن الرياسة بالعراق انتهت إليه بعد ابن سريج، وإنه صنّف كتباً كثيرة وشرح مختصر المزني. {cite:wafayat-ayan vol. 1 p. 27} وأقام ببغداد دهراً طويلاً يدرس ويفتي، وأنجب من أصحابه خلق كثير، وإليه ينسب درب المروزي ببغداد. {cite:wafayat-ayan vol. 1 p. 27} ثم ارتحل إلى مصر في أواخر عمره فتوفي بها لتسع خلون من رجب سنة 340 هـ ودفن قرب تربة الإمام الشافعي، وقيل إنه توفي بعد العتمة من ليلة السبت لإحدى عشرة ليلة خلت من رجب من السنة نفسها. {cite:wafayat-ayan vol. 1 p. 27}
+
+## عند ابن العماد: «شذرات الذهب»
+يذكره ابن العماد في وفيات سنة 340 هـ شيخاً للشافعية وصاحباً لابن سريج وذا تصانيف، ويقول إن رئاسة مذهب الشافعي ببغداد انتهت إليه وإنه مات بمصر في رجب ودفن عند ضريح الشافعي. {cite:shadharat-dhahab vol. 4 p. 217} وينقل عن الإسنوي أنه كان إماماً جليلاً غواصاً على المعاني ورعاً زاهداً، وعن العبادي أنه خرج من مجلسه إلى البلاد سبعون إماماً. {cite:shadharat-dhahab vol. 4 p. 218}

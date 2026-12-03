@@ -1,15 +1,20 @@
 ---
 id: person/abu-said-ismail-ibn-ahmad-al-ismaili
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-said-ismail-ibn-ahmad-al-ismaili.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-35, source: "ابن العماد، شذرات الذهب، ج4 ص506-507" }
 ---
 ## نظرة عامة
-أبو سعيد إسماعيل بن أحمد بن إبراهيم الإسماعيلي كان فقها ورجل أدب جمع بين السلطة الدينية والدنيا في جورجان. درس على يد والده [[person/al-ismaili-abu-bakr-ahmad|أبو بكر الإسماعيلي]] وتوفي في عام 396 ه. {cite:tabaqat-fuqaha-abbas-1981 p.63}
+أبو سعد إسماعيل بن أحمد بن إبراهيم الإسماعيلي، فقيه أديب جمع بين رياسة الدين والدنيا بجرجان. أخذ العلم عن أبيه [[person/al-ismaili-abu-bakr-ahmad|أبي بكر الإسماعيلي]] وتوفي سنة 396 هـ. {cite:tabaqat-fuqaha-abbas-1981 p.63}
 
 ## ما يقوله الشيرازي
-يصفه بالسخي ويشير إلى أن صاحب بن عباد كتب رسالة يمدحه ومدحه وأخيه أبو نصر ووالدهم. {cite:tabaqat-fuqaha-abbas-1981 p.63}
+يصفه الشيرازي بالجود، ويذكر أن الصاحب بن عباد كتب رسالة يمدحه فيها ويمدح أخاه أبا نصر وأباهما. {cite:tabaqat-fuqaha-abbas-1981 p.63}
 
 ## ملاحظة
-النص المطبوع يحمل "أبو سعيد"، وتحدد ملاحظة المحرر أن الشكل الصحيح هو "أبو سعد". سنة الوفاة تأتي من مصدر واحد وتتطلب مصدرا ثانيا.
+في النص المطبوع «أبو سعيد»، وتنبّه حاشية المحقق إلى أن الصواب «أبو سعد». وسنة الوفاة عن مصدر واحد في هذا القسم، وهي مؤيدة بما عند ابن العماد في القسم التالي.
+
+## عند ابن العماد: «شذرات الذهب»
+يذكره ابن العماد في وفيات سنة 396 هـ باسم أبي سعد بن الإسماعيلي، شيخ الشافعية وابن شيخهم، إسماعيل بن أحمد بن إبراهيم الفقيه، ويقول إنه روى عن الأصم ونحوه، وكان صاحب فنون وتصانيف. {cite:shadharat-dhahab vol. 4 p. 506} ويذكر أنه توفي ليلة الجمعة وهو يقرأ في صلاة المغرب الآية الخامسة من الفاتحة [[passage/quran-1-5|الفاتحة: 5]] ففاضت نفسه، وله ثلاث وستون سنة. {cite:shadharat-dhahab vol. 4 p. 506}
+
+وينقل عن ابن قاضي شهبة أنه العلامة أبو سعد بن الإمام أبي بكر الإسماعيلي الجرجاني، شيخ الشافعية بجرجان، وأنه أخذ العلم عن أبيه. {cite:shadharat-dhahab vol. 4 p. 506} وينقل عن حمزة السهمي أنه كان إمام زمانه، مقدماً في الفقه والأصول والعربية والكتابة والشروط والكلام، وأنه صنّف في أصول الفقه كتاباً كبيراً وتخرج على يده جماعة. {cite:shadharat-dhahab vol. 4 p. 507} وينقل عن القاضي أبي الطيب أنه ورد بغداد فأقام بها سنة ثم حج، وعقد له الفقهاء مجلسين، وعن الشيخ أبي إسحاق أنه جمع بين رئاسة الدين والدنيا بجرجان. {cite:shadharat-dhahab vol. 4 p. 507}

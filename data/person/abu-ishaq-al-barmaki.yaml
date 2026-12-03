@@ -19,9 +19,9 @@ wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
 born:
-  { edtf: "0971~", hijri: "0361", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة 361هـ؛ التحويل مشتق {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.36}", sources: [source/fadail-sahaba-ahmad-wasi-allah-1999] }
+  { edtf: "0971~", hijri: "0361", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة 361هـ؛ التحويل مشتق {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.36} وعند ابن العماد: ولد في شهر رمضان سنة 361هـ {cite:shadharat-dhahab vol. 5 p. 198}.", sources: [source/fadail-sahaba-ahmad-wasi-allah-1999, source/shadharat-dhahab] }
 died:
-  { edtf: "1053~", hijri: "0445", calendar: julian, precision: year, status: tradition, derived: true, note: "مات سنة 445هـ؛ التحويل مشتق {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.36}", sources: [source/fadail-sahaba-ahmad-wasi-allah-1999] }
+  { edtf: "1053~", hijri: "0445", calendar: julian, precision: year, status: tradition, derived: true, note: "مات سنة 445هـ؛ التحويل مشتق {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.36} وعند ابن العماد: توفي يوم التروية، في ذي الحجة سنة 445هـ، وله أربع وثمانون سنة {cite:shadharat-dhahab vol. 5 p. 197}.", sources: [source/fadail-sahaba-ahmad-wasi-allah-1999, source/shadharat-dhahab] }
 faith:
   - { value: sunni-hanbali, basis: documented, note: "مترجم في «طبقات الحنابلة» لابن أبي يعلى كما ينقل المحقق.", sources: [source/fadail-sahaba-ahmad-wasi-allah-1999] }
 relations:
@@ -34,5 +34,5 @@ provenance:
   generated_by: "Claude Code (OCR-harvest worker E)"
   model: claude-opus-5-5
   run: ocr-harvest-2026-11-04
-sources: [source/fadail-sahaba-ahmad-wasi-allah-1999]
+sources: [source/fadail-sahaba-ahmad-wasi-allah-1999, source/shadharat-dhahab]
 status: { review: published, completeness: 3 }
