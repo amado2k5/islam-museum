@@ -10,12 +10,13 @@ summary:
   tr: "Al-Muhacir ibn Ziyad al-Harithi, el-Rabi' ibn Ziyad ibn al-Dayyan'ın kardeşi; oruç tutarken Mundhir tarafından şehit edildi. Ebu Musa ona orucunu bozmasını ya da dışarı çıkmamasını emretti. Bir bardak su içti ve 'Tanrı aşkına, susuzluktan içmedim.' dedi. Sonra öldürülene kadar savaştı ve Mundhir halkı başını iki balkon arasındaki saray üzerine koydu. Araplar, el-Muhacir'in genel bir yerleşime gittiğini söylediler."
   id: "Al-Muhajir ibn Ziyad al-Harithi, saudara al-Rabi' ibn Ziyad ibn al-Dayyan; ia menjadi martir oleh Mundhir saat berpuasa. Abu Musa memerintahkannya untuk berbuka puasa atau tidak keluar. Ia minum air dan berkata, 'Demi Tuhan, aku tidak meminumnya karena haus.' Kemudian ia bertarung hingga tewas, dan orang-orang Mundhir meletakkan kepalanya di istana mereka di antara dua balkon. Orang Arab mengatakan al-Muhajir pergi ke pemukiman umum."
 periods: [period/rashidun]
-died: { edtf: "640", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Tarikh 4/115; martyred Tustar 19/20 AH)" }
+died: { edtf: "640", calendar: gregorian, precision: year, derived: true, status: tradition, note: "Date-enrichment pass; source: al-Tabari (Tarikh 4/115; martyred Tustar 19/20 AH). Ibn al-Athir (Usd al-ghaba vol. 4 p. 503) gives two accounts: killed at Manadhir in 17 AH (about 638 CE), or killed at Tustar with Abu Musa while fasting; the year here is therefore approximate", sources: [source/usd-ghaba] }
 relations:
+  - { type: sibling_of, target: person/al-rabi-ibn-ziyad-al-harithi, note: "أخو الربيع بن زياد {cite:usd-ghaba vol. 4 p. 503}", sources: [source/usd-ghaba] }
   - { type: lived_in, target: place/manadhir, note: "From text: أهل مناذر رأسه على قصرهم بين ", sources: [source/futuh-buldan-maarif-1407], confidence: low }
   - { type: participated_in, target: event/siege-of-manadhir }
 wings: [people]
-sources: [source/futuh-buldan-maarif-1407]
+sources: [source/futuh-buldan-maarif-1407, source/usd-ghaba]
 status: { review: draft, completeness: 1 }
 provenance:
   layer: own-research

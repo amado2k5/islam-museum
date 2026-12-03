@@ -3,6 +3,7 @@ class: person
 label: { ar: "أبو إسحاق الغزي", en: "Abu Ishaq al-Ghazzi", fr: "Abu Ishaq al-Ghazzi", es: "Abu Ishaq al-Ghazzi", ur: "ابو اسحاق الغازی" }
 names:
   - { value: "أبو إسحاق إبراهيم بن عثمان بن عياش الغزي الكلبي", kind: full }
+  - { value: "أبو إسحاق إبراهيم بن يحيى بن عثمان بن محمد الكلبي الأشهبي", kind: full }
 summary:
   ar: "أبو إسحاق الغزي إبراهيم بن عثمان شاعر العصر وحامل لواء القريض؛ شعره كثير سائر متنقل في بلاد الجبال وخراسان، دخل دمشق وسمع بها من الفقيه نصر المقدسي سنة إحدى وثمانين وأربعمائة ورحل إلى بغداد وأقام بالمدرسة النظامية سنين كثيرة ومدح غير واحد من المدرسين بها، ثم رحل إلى خراسان فامتدح بها جماعة من رؤسائها وانتشر شعره هناك، وله ديوان شعر اختاره بنفسه ذكر في خطبته أنه ألف بيت، وقال العماد الكاتب جاب البلاد وأكثر النقل والحلول وتغلغل في أقطار خراسان وكرمان ولقي الناس ومدح ناصر الدين مكرم بن العلاء وزير كرمان بقصيدته البائية؛ توفي بناحية بلخ سنة أربع وعشرين وخمسمائة وله ثلاث وثمانون سنة {cite:shadharat-dhahab p. 547-549}."
   en: "Abu Ishaq al-Ghazzi Ibrahim ibn Uthman — 'poet of the age and standard-bearer of verse', whose poetry travelled through the Jibal and Khurasan; he heard Nasr al-Maqdisi at Damascus in 481, resided for years at Baghdad's Nizamiyya praising its teachers, then moved on to Khurasan where his verse spread; he kept a self-selected diwan he said held a thousand verses, and al-Imad al-Katib notes his Ba'iyya praising Nasir al-Din Makram ibn al-Ala, vizier of Kirman; d. near Balkh in 524 at eighty-three {cite:shadharat-dhahab p. 547-549}."
@@ -16,6 +17,7 @@ wings: [people]
 roles: [poet]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia, levant-iraq]
+born: { edtf: "1049/1050", hijri: "0441", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد بغزة سنة إحدى وأربعين وأربعمائة {cite:wafayat-ayan vol. 1 p. 60}؛ التحويل مشتق.", sources: [source/wafayat-ayan] }
 died:
   edtf: "1130~"
   hijri: "0524"
@@ -30,11 +32,13 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch105
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/wafayat-ayan]
 status:
   review: published
   completeness: 3
 relations:
+  - { type: born_in, target: place/gaza, note: "ولد بغزة {cite:wafayat-ayan vol. 1 p. 60}", sources: [source/wafayat-ayan] }
+  - { type: buried_in, target: place/balkh, note: "توفي بين مرو وبلخ ونقل إلى بلخ ودفن بها {cite:wafayat-ayan vol. 1 p. 60}", sources: [source/wafayat-ayan] }
   - { type: died_in, target: place/balkh, note: "From text: توفي بناحية بلخ سنة أربع وعشرين وخمس", sources: [source/shadharat-dhahab] }
   - { type: lived_in, target: place/nizamiyya, note: "From text: أقام بالمدرسة النظامية سنين كثيرة وم", sources: [source/shadharat-dhahab] }
   - { type: traveled_to, target: place/baghdad, note: "From text: رحل إلى بغداد وأقام بالمدرسة النظامية ", sources: [source/shadharat-dhahab] }

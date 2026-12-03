@@ -1,0 +1,20 @@
+class: place
+id: place/qarn-al-tha-alib-mecca
+kind: mountain
+label: { ar: "قرن الثعالب", en: "Qarn al-Tha'alib (Mecca)", ur: "قرن الثعالب", fr: "Qarn ath-Tha'alib", es: "Qarn ath-Tha'alib", tr: "Qarn ath-Tha'alib", id: "Qarn ath-Tha'alib" }
+summary:
+  ar: "تعرّف البطاقة قرن الثعالب بأنه جبل قديم كان يطل على منى {cite:islamenc 103/5373}."
+  en: "Qarn ath-Tha'alib: an old mountain overlooking Mina, now removed, linked to the angel's call to the Prophet on his return from Ta'if, as the islamenc.com card for it (103/5373) describes it. {cite:islamenc 103/5373}"
+wings: [place]
+periods: [period/prophetic-era]
+regions: [arabia]
+relations:
+  - { type: part_of, target: place/mecca, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-103
+  layer: own-research
+  source: "islamenc.com card enc/103/5373 read from the saved page on 3 December 2026; facts restated in the museum's own words, rulings and merit claims on the card not carried over; no coordinates (the card gives none); Arabic and English only, other languages to follow in the bulk translation stage"

@@ -21,3 +21,5 @@ Ibn al-Imad lists him under 387 AH as Fakhr al-Dawla Ali, son of Rukn al-Dawla a
 
 ## Death and estate
 Quoting Ibn al-Jawzi's Shudhur al-Uqud, Ibn al-Imad says he died in a castle at al-Rayy; the keys of its treasuries were with his son, who was absent, so no shroud was found and a cloth was bought from the keeper of the mosque below the castle and wrapped around him. {cite:shadharat-dhahab vol. 4 p. 466} He reports that he left 2,865,000 dinars, and that his treasury held 14,500 pieces of jewels, rubies, pearls, balakhsh and diamonds, worth a million dinars. {cite:shadharat-dhahab vol. 4 p. 466}
+
+He adds that the soldiers quarrelled and were busy with other matters until the body began to give off its smell, so that they could not come near it; it was then bound with ropes and dragged from a distance down the steps of the castle until it came apart. {cite:shadharat-dhahab vol. 4 p. 466} Among his estate, as the quotation from Ibn al-Jawzi goes on, were silver vessels weighing three million mann, three thousand loads of household goods, two thousand loads of arms and two thousand five hundred loads of furnishings. {cite:shadharat-dhahab vol. 4 p. 467}

@@ -31,7 +31,7 @@ relations:
   - { type: student_of, target: person/abd-al-rahman-ibn-mahdi, sources: [source/tabaqat-shafiiyya-subki] }
   - { type: student_of, target: person/abd-al-razzaq-al-sanani, sources: [source/tabaqat-shafiiyya-subki] }
 external_ids: { wikidata: "Q2470048", viaf: "17210598" }
-sources: [source/tabaqat-shafiiyya-subki, source/mizan-itidal-bijawi-v3, source/wikidata]
+sources: [source/tabaqat-shafiiyya-subki, source/mizan-itidal-bijawi-v3, source/wikidata, source/islamenc]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 Medium)" }
 provenance:
   layer: own-research

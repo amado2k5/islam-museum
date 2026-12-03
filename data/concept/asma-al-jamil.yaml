@@ -1,0 +1,27 @@
+class: concept
+id: concept/asma-al-jamil
+kind: divine-name
+label:
+  ar: "الجميل"
+  en: "al-Jamil — The Beautiful"
+  ur: "الجميل"
+  fr: "al-Jamil"
+  es: "al-Jamil"
+  tr: "al-Jamil"
+  id: "al-Jamil"
+name_meta:
+  transliteration: "al-Jamil"
+  enumeration: [other]
+summary:
+  ar: "الجميل: اسم من أسماء الله تعالى، عرّفته بطاقة موسوعة المحتوى الإسلامي بأنه صاحب الجمال المطلق في ذاته وأسمائه وصفاته وأفعاله {cite:islamenc 104/1624}."
+  en: "al-Jamil, The Beautiful: a name of God. The islamenc.com card for it (104/1624) reads it as the Beautiful: He has absolute beauty in His essence, names, attributes and acts. {cite:islamenc 104/1624}"
+relations:
+  - { type: part_of, target: concept/asma-allah-al-husna, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-104
+  layer: own-research
+  source: "islamenc.com card enc/104/1624 read from the saved page on 3 December 2026; meaning restated in the museum's own words; Arabic and English only, other languages to follow in the bulk translation stage"

@@ -21,7 +21,7 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/prophetic-era]
-sources: [source/isaba-matba-al-saada-1328, source/ibn-hajar-isaba, source/isti-ab-ibn-abd-al-barr, source/tdv-ibn-ummu-mektum]
+sources: [source/isaba-matba-al-saada-1328, source/ibn-hajar-isaba, source/isti-ab-ibn-abd-al-barr, source/tdv-ibn-ummu-mektum, source/islamenc]
 died: { edtf: "636", hijri: "0015", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isti'ab (Ibn Abd al-Barr: martyred at Qadisiyya 15 AH) Agrees with Wikidata Q1111158 (P570, a statement without a reference), item revision 2547284097, read on 13 November 2026. The TDV İslâm Ansiklopedisi article 'İBN ÜMMÜ MEKTÛM' by Abdullah Aydınlı (https://islamansiklopedisi.org.tr/ibn-ummu-mektum, read 1 December 2026) prints 15/636 and reports that he joined the battle of al-Qadisiyya (15/636) with a black banner, and either fell there or died after returning to Medina, probably of his wounds; the Hijri year is the one the article prints.", sources: [source/tdv-ibn-ummu-mektum, source/wikidata] }
 relations:
  - { type: lived_in, target: place/mecca, note: "Place association from the person's nisba/name ⁦(القرشي)⁩; denotes association, not proven residence.", sources: [source/isaba-matba-al-saada-1328, source/ibn-hajar-isaba], confidence: low }

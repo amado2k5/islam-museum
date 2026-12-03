@@ -1,0 +1,27 @@
+class: concept
+id: concept/asma-al-witr
+kind: divine-name
+label:
+  ar: "الوتر"
+  en: "al-Witr — The Odd, the Single"
+  ur: "الوتر"
+  fr: "al-Witr"
+  es: "al-Witr"
+  tr: "al-Witr"
+  id: "al-Witr"
+name_meta:
+  transliteration: "al-Witr"
+  enumeration: [other]
+summary:
+  ar: "الوتر: اسم من أسماء الله تعالى، عرّفته بطاقة موسوعة المحتوى الإسلامي بأنه الواحد الذي لا شريك له ولا نظير {cite:islamenc 104/1629}."
+  en: "al-Witr, The Odd, the Single: a name of God. The islamenc.com card for it (104/1629) reads it as the Odd or Single: the One without partner or peer. {cite:islamenc 104/1629}"
+relations:
+  - { type: part_of, target: concept/asma-allah-al-husna, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-104
+  layer: own-research
+  source: "islamenc.com card enc/104/1629 read from the saved page on 3 December 2026; meaning restated in the museum's own words; Arabic and English only, other languages to follow in the bulk translation stage"

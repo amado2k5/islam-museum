@@ -1,0 +1,27 @@
+class: concept
+id: concept/asma-al-mannan
+kind: divine-name
+label:
+  ar: "المنان"
+  en: "al-Mannan — The Bestower"
+  ur: "المنان"
+  fr: "al-Mannan"
+  es: "al-Mannan"
+  tr: "al-Mannan"
+  id: "al-Mannan"
+name_meta:
+  transliteration: "al-Mannan"
+  enumeration: [other]
+summary:
+  ar: "المنان: اسم من أسماء الله تعالى، عرّفته بطاقة موسوعة المحتوى الإسلامي بأنه المنعم المعطي عظيم المواهب، الذي يجود بالنعمة قبل أن تُسأل {cite:islamenc 104/1625}."
+  en: "al-Mannan, The Bestower: a name of God. The islamenc.com card for it (104/1625) reads it as the Bestower: the generous giver of great gifts, who grants a favour before it is asked for. {cite:islamenc 104/1625}"
+relations:
+  - { type: part_of, target: concept/asma-allah-al-husna, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-104
+  layer: own-research
+  source: "islamenc.com card enc/104/1625 read from the saved page on 3 December 2026; meaning restated in the museum's own words; Arabic and English only, other languages to follow in the bulk translation stage"

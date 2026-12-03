@@ -6,8 +6,8 @@ names:
 gender: male
 roles: [scholar]
 traditions: [sunni]
-born: { edtf: "1179", hijri: "0575", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1225", hijri: "0622", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1179", hijri: "0575", calendar: julian, precision: year, status: tradition, note: "Born at Mosul in 575 AH (Ibn Khallikan vol. 1 p. 109).", sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan] }
+died: { edtf: "1225", hijri: "0622", calendar: julian, precision: year, status: tradition, note: "Died on Monday 24 Rabi' al-Akhir 622 AH (Ibn Khallikan vol. 1 pp. 108-109).", sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan] }
 summary:
   ar: "فقيه شافعي من الموصل، توسع في العلوم الشرعية في زمن الزنكيين."
   en: "Shafi'i jurist of Mosul who studied the religious sciences in the Zengid period."
@@ -23,8 +23,10 @@ regions: [levant-iraq]
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
-  - { type: lived_in, target: place/mosul, confidence: low, note: "Associated with الموصل per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+  - { type: born_in, target: place/mosul, confidence: high, note: "Born at Mosul in 575 AH (Ibn Khallikan vol. 1 p. 109).", sources: [source/wafayat-ayan] }
+  - { type: died_in, target: place/mosul, confidence: high, note: "Taught at the al-Qahiriyya madrasa at Mosul from 617 AH until his death (Ibn Khallikan vol. 1 p. 108).", sources: [source/wafayat-ayan] }
+  - { type: lived_in, target: place/irbil, confidence: medium, note: "Of Irbil origin; taught at the madrasa of the lord of Irbil from 610 AH (Ibn Khallikan vol. 1 p. 108).", sources: [source/wafayat-ayan] }
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan]
 status:
   review: published
   completeness: 3

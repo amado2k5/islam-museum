@@ -33,7 +33,7 @@ occupations:
 relations:
   - { type: student_of, target: person/abu-amr-ibn-al-ala, confidence: low, note: "Ibn al-Jazari, al-Nashr, p. 196: it was also said that Yaqub read on Abu Amr himself.", sources: [source/nashr-dahman-damascus-1345-v1] }
   - { type: lived_in, target: place/basra, confidence: high, note: "Nisba al-Basri; imam of the congregational mosque of Basra for years, al-Nashr p. 196.", sources: [source/nashr-dahman-damascus-1345-v1] }
-sources: [source/nashr-dahman-damascus-1345-v1]
+sources: [source/nashr-dahman-damascus-1345-v1, source/islamenc]
 provenance:
   layer: own-research
   source: "al-Nashr fi al-Qira'at al-Ashr (Ibn al-Jazari), Dahman ed., Damascus 1345 AH, vol. 1: the biography sections (tarjamat) of the ten readers and their transmitters, read in the Apple-Vision OCR of the harvest scan (books/quran-sciences/nashr-ibn-jazari/nashrqraatashr); page numbers are scan page markers (PDF pages), OCR errors not copied"

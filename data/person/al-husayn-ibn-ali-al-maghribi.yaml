@@ -19,8 +19,8 @@ wings: [people]
 regions: [levant-iraq]
 periods: [period/buyid-seljuk-fatimid-era]
 roles: [writer, vizier]
-born: { edtf: "0980", hijri: "0370", calendar: julian, precision: year, note: "From Wikidata Q11903945 (P569, a statement with a reference: P248=Q113504685), item revision 2521443044, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
-died: { edtf: "1027~", hijri: "0418", calendar: julian, precision: year, status: tradition, derived: true, note: "ترجمته المطولة في وفيات ٤١٨ {cite:muntazam-ibn-al-jawzi j.8 p.373-375}." }
+born: { edtf: "0981-06-19~", hijri: "0370-12-13", calendar: julian, precision: day, status: tradition, derived: true, note: "ولد أول طلوع الفجر من ليلة صباحها يوم الأحد الثالث عشر من ذي الحجة سنة 370هـ بخط والده على ظهر مختصره {cite:wafayat-ayan vol. 2 p. 173}؛ ويوافق ذلك يونيو 981م، والتحويل مشتق، وقد كانت السنة 980 في الإدخال السابق من ويكي بيانات مأخوذة من سنة 370هـ دون اليوم.", sources: [source/wafayat-ayan, source/wikidata] }
+died: { edtf: "1027-10-17~", hijri: "0418-09-13", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي في الثالث عشر من شهر رمضان سنة 418هـ بميافارقين، وقيل 428هـ والأول أصح عند ابن خلكان {cite:wafayat-ayan vol. 2 p. 176}؛ وترجمته المطولة في وفيات 418هـ عند ابن الجوزي {cite:muntazam-ibn-al-jawzi j.8 p.373-375}؛ التحويل مشتق.", sources: [source/wafayat-ayan, source/muntazam-ibn-al-jawzi] }
 sources: [source/wafayat-ayan, source/muntazam-ibn-al-jawzi, source/wikidata]
 external_ids:
   wikidata: Q11903945
@@ -41,4 +41,7 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/wafayat-ayan, source/muntazam-ibn-al-jawzi]
 relations:
+  - { type: died_in, target: place/mayyafariqin, note: "{cite:wafayat-ayan vol. 2 p. 176}", sources: [source/wafayat-ayan] }
+  - { type: buried_in, target: place/kufa, note: "حُمل إلى الكوفة بوصية منه ودفن قرب مشهد علي بن أبي طالب {cite:wafayat-ayan vol. 2 p. 176}", sources: [source/wafayat-ayan] }
+  - { type: lived_in, target: place/mosul, note: "تقلد كتابة قرواش بالموصل {cite:wafayat-ayan vol. 2 p. 176}", sources: [source/wafayat-ayan] }
   - { type: lived_in, target: place/maghreb, note: "Place association from the person's nisba/name ⁦(المغربي)⁩; denotes association, not proven residence.", sources: [source/wafayat-ayan, source/muntazam-ibn-al-jawzi], confidence: low }

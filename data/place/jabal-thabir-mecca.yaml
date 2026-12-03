@@ -1,0 +1,20 @@
+class: place
+id: place/jabal-thabir-mecca
+kind: mountain
+label: { ar: "ثبير", en: "Thabir (Mecca)", ur: "ثبير", fr: "Thabir", es: "Thabir", tr: "Thabir", id: "Thabir" }
+summary:
+  ar: "تعرّف البطاقة ثبير بأنه جبل عظيم شرق المسجد الحرام بين مكة ومزدلفة {cite:islamenc 103/5359}."
+  en: "Thabir: one of the great mountains of Mecca, between the city and Muzdalifa, as the islamenc.com card for it (103/5359) describes it. {cite:islamenc 103/5359}"
+wings: [place]
+periods: [period/prophetic-era]
+regions: [arabia]
+relations:
+  - { type: part_of, target: place/mecca, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-103
+  layer: own-research
+  source: "islamenc.com card enc/103/5359 read from the saved page on 3 December 2026; facts restated in the museum's own words, rulings and merit claims on the card not carried over; no coordinates (the card gives none); Arabic and English only, other languages to follow in the bulk translation stage"

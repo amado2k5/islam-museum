@@ -1125,7 +1125,7 @@ def select_ids(n, groups=("D",)):
     if DOSSIER_ONLY:
         groups = ("C", "D")
     taken = _taken_slugs() if DOSSIER_ONLY else set()
-    rows = [l.rstrip("\n").split("\t") for l in open(os.path.join(PG, "claude", "triage", "person-located.tsv"), encoding="utf8")][1:]
+    rows = [l.rstrip("\n").split("\t") for l in open(os.path.join(PG, "claude", "triage", os.environ.get("LM_LOCATED", "person-located.tsv")), encoding="utf8")][1:]
     st, toks, led, out = load_state(), skip_tokens(), ledger_latest(), []
     prio = [r for rid in st["priority"] for r in rows if r[1] == rid]
     for r in prio + list(reversed(rows)):

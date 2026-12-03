@@ -1,0 +1,27 @@
+class: concept
+id: concept/asma-al-mubin
+kind: divine-name
+label:
+  ar: "المبين"
+  en: "al-Mubin — The Clear, the One Who Makes Clear"
+  ur: "المبين"
+  fr: "al-Mubin"
+  es: "al-Mubin"
+  tr: "al-Mubin"
+  id: "al-Mubin"
+name_meta:
+  transliteration: "al-Mubin"
+  enumeration: [other]
+summary:
+  ar: "المبين: اسم من أسماء الله تعالى، عرّفته بطاقة موسوعة المحتوى الإسلامي بأنه الواضح أمره في الوحدانية وأنه لا شريك له، والذي يبيّن لعباده الحق {cite:islamenc 104/1599}."
+  en: "al-Mubin, The Clear, the One Who Makes Clear: a name of God. The islamenc.com card for it (104/1599) reads it as the Clear: His oneness is evident and He makes the truth clear to His servants. {cite:islamenc 104/1599}"
+relations:
+  - { type: part_of, target: concept/asma-allah-al-husna, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-104
+  layer: own-research
+  source: "islamenc.com card enc/104/1599 read from the saved page on 3 December 2026; meaning restated in the museum's own words; Arabic and English only, other languages to follow in the bulk translation stage"

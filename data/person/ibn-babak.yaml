@@ -2,7 +2,7 @@ id: person/ibn-babak
 class: person
 label: { ar: "أبو القاسم عبد الصمد بن بابك الشاعر" }
 summary:
-  ar: "عبد الصمد بن بابك أبو القاسم الشاعر، من فحول شعراء عصره، وشعره مستحسن متداول في كتب الأدب والتواريخ، قصد الصاحب بن عباد بالري ومدحه فقال له الصاحب: أنت ابن بابك؟ فقال: أنا ابن بابك. توفي في شوال سنة عشر وأربعمائة {cite:muntazam-ibn-al-jawzi j.7 p.295}."
+  ar: "عبد الصمد بن بابك أبو القاسم الشاعر، من فحول شعراء عصره، وشعره مستحسن متداول في كتب الأدب والتواريخ، قصد الصاحب بن عباد بالري ومدحه فقال له الصاحب: أنت بابك الشاعر؟ فقال: أنا ابن بابك. توفي في شوال سنة عشر وأربعمائة {cite:muntazam-ibn-al-jawzi j.7 p.295}."
   tr: "Abd al-Samad ibn Babik Ebu al-Kasim şair, döneminin büyük şairlerinden biriydi ve şiirleri övgüye değerdir ve edebiyat ile tarih kitaplarında geniş çapta dolaşmıştır. Rayy'ye gidip onu övdü ve yoldaş ona: \"Kapının oğlu musun?\" dedi. Dedi ki: Ben senin kapının oğluyum. Dört yüz on yılında Şevval'de öldü {cite:muntazam-ibn-al-jawzi j.7 p.295}."
   id: "Abd al-Samad ibn Babik Abu al-Qasim sang penyair adalah salah satu penyair besar pada zamannya, dan puisinya terpuji serta banyak beredar dalam buku-buku sastra dan sejarah. Dia pergi kepada Rayy dan memujinya, dan sahabatnya berkata kepadanya: Apakah kamu anak dari gerbangmu? Dia berkata: Aku adalah putra gerbangmu. Dia meninggal di Shawwal pada tahun empat ratus sepuluh {cite:muntazam-ibn-al-jawzi j.7 hlm.295}."
 wings: [people]
@@ -13,6 +13,7 @@ themes: [literature]
 died:
   { edtf: "1020-02~", hijri: "0410-10", calendar: julian, precision: month, status: tradition, derived: true, note: "شوال 410هـ؛ التحويل مشتق {cite:muntazam-ibn-al-jawzi j.7 p.295}" }
 relations:
+  - { type: died_in, target: place/baghdad, note: "Died in Baghdad in 410 AH (Wafayat vol. 3 p. 198).", sources: [source/wafayat-ayan] }
   - { type: lived_in, target: place/iraq, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: wrote_about, target: person/sahib-ibn-abbad, role: "قصد الصاحب بن عباد ومدحه بشعره", sources: [source/muntazam-ibn-al-jawzi] }
 provenance:
@@ -20,5 +21,5 @@ provenance:
   source: "المنتظم في تاريخ الملوك والأمم — ابن الجوزي ⁦(ج7، وفيات سنة 410)⁩، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-muntazam-batch-22
-sources: [source/muntazam-ibn-al-jawzi]
+sources: [source/muntazam-ibn-al-jawzi, source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

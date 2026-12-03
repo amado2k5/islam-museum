@@ -1,0 +1,19 @@
+id: person/al-mardawi-ali-ibn-sulayman
+class: person
+label: { ar: "المرداوي علي بن سليمان", en: "al-Mardawi (Ali ibn Sulayman)", ur: "المرداوي علي بن سليمان", fr: "al-Mardawi (Ali ibn Sulayman)", es: "al-Mardawi (Ali ibn Sulayman)", tr: "al-Mardawi (Ali ibn Sulayman)", id: "al-Mardawi (Ali ibn Sulayman)" }
+names:
+  - { kind: full, lang: ar, value: "المرداوي علي بن سليمان" }
+summary:
+  ar: "تعرّف البطاقة المرداوي علي بن سليمان بن أحمد بأنه فقيه حنبلي ولد عام 817 في مردا قرب نابلس وانتقل في كبره إلى دمشق وتوفي فيها {cite:islamenc 108/10370}."
+  en: "al-Mardawi (Ali ibn Sulayman): Hanbali jurist, author of al-Insaf, as the islamenc.com card for this person (108/10370) describes. {cite:islamenc 108/10370}"
+traditions: [sunni]
+roles: [jurist]
+wings: [people]
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-108
+  layer: own-research
+  source: "islamenc.com card enc/108/10370 read from the saved page on 3 December 2026; facts restated in the museum's own words; dates are given in the text (no structured date fields yet); Arabic and English only, other languages to follow in the bulk translation stage"

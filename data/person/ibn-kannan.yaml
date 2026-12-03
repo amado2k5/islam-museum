@@ -19,10 +19,10 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/gunpowder-empires]
-born: { edtf: "1663", calendar: gregorian, precision: year, note: "From Wikidata Q29360046 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/ibn-kennan), item revision 2533308841, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
-died: { edtf: "1740", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam Confirmed on 13 November 2026 against Wikidata Q29360046 (P570, a statement with a reference), item revision 2533308841.", sources: [source/wikidata] }
+born: { edtf: "1663", hijri: "1074", calendar: gregorian, precision: year, note: "1074 AH, which al-Zirikli equates with 1663 CE (al-A'lam vol. 6 p. 323); also Wikidata Q29360046 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/ibn-kennan), item revision 2533308841, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/al-aalam, source/wikidata] }
+died: { edtf: "1740", hijri: "1153", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam Confirmed on 13 November 2026 against Wikidata Q29360046 (P570, a statement with a reference), item revision 2533308841.", sources: [source/wikidata] }
 relations:
-  - { type: lived_in, target: place/iraq, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/damascus, confidence: medium, note: "Called one of the scholars of Damascus; the entry gives no place of birth or death (al-A'lam vol. 6 p. 323).", sources: [source/al-aalam] }
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q29360046

@@ -1,0 +1,19 @@
+id: person/abu-bakr-jabir-al-jazairi
+class: person
+label: { ar: "أبو بكر الجزائري جابر بن موسى", en: "Abu Bakr al-Jaza'iri (Jabir ibn Musa)", ur: "أبو بكر الجزائري جابر بن موسى", fr: "Abu Bakr al-Jaza'iri (Jabir ibn Musa)", es: "Abu Bakr al-Jaza'iri (Jabir ibn Musa)", tr: "Abu Bakr al-Jaza'iri (Jabir ibn Musa)", id: "Abu Bakr al-Jaza'iri (Jabir ibn Musa)" }
+names:
+  - { kind: full, lang: ar, value: "أبو بكر الجزائري جابر بن موسى" }
+summary:
+  ar: "تعرّف البطاقة أبا بكر جابر بن موسى بن عبد القادر الجزائري بأنه كان مدرسًا بالمسجد النبوي أكثر من أربعين سنة {cite:islamenc 108/10283}."
+  en: "Abu Bakr al-Jaza'iri (Jabir ibn Musa): teacher at the Prophet's Mosque for over forty years, author of Minhaj al-Muslim, as the islamenc.com card for this person (108/10283) describes. {cite:islamenc 108/10283}"
+traditions: [sunni]
+roles: [scholar, teacher]
+wings: [people]
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-108
+  layer: own-research
+  source: "islamenc.com card enc/108/10283 read from the saved page on 3 December 2026; facts restated in the museum's own words; dates are given in the text (no structured date fields yet); Arabic and English only, other languages to follow in the bulk translation stage"

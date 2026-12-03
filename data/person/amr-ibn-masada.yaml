@@ -17,10 +17,11 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch36
-died: { edtf: "832", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Jahshiyari (Wuzara)" }
+died: { edtf: "0832/0833", hijri: "0217", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة سبع عشرة ومائتين بموضع يقال له أذنة {cite:wafayat-ayan vol. 3 p. 476}؛ وذكر الجهشياري في كتاب الوزراء أنه توفي في ربيع الآخر سنة خمس عشرة ومائتين {cite:wafayat-ayan vol. 3 p. 476}؛ المقابل الميلادي مشتق", sources: [source/wafayat-ayan] }
 relations:
   - { type: lived_in, target: place/baghdad, note: "Vizier of al-Ma'mun at his court.", sources: [source/muruj-al-dhahab], confidence: medium }
-sources: [source/muruj-al-dhahab]
+  - { type: died_in, target: place/adhana, note: "Died in 217 AH at a place called Adhana (Wafayat al-A'yan vol. 3 p. 476)", sources: [source/wafayat-ayan] }
+sources: [source/muruj-al-dhahab, source/wafayat-ayan]
 status:
   review: published
   completeness: 3

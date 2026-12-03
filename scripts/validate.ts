@@ -847,7 +847,9 @@ export function validateAll(extra: { entity: any; file: string }[] = [], options
 
     // ---- divine names (docs/plan/29): each of the 99 records carries its place in the enumeration and a source
     if (entity.class === "concept" && entity.kind === "divine-name") {
-      if (!Number.isInteger(entity.order) || entity.order < 1 || entity.order > 99) err(file, "a divine-name needs an order 1-99 (its place in the enumeration)");
+      // a name carried only by "other" lists (not one of the 99 canonical enumerations) has no place in the 99, so no order
+      const inCanonicalList = (entity.name_meta?.enumeration ?? []).some((e: string) => e !== "other");
+      if (inCanonicalList && (!Number.isInteger(entity.order) || entity.order < 1 || entity.order > 99)) err(file, "a divine-name needs an order 1-99 (its place in the enumeration)");
       if (!(entity.name_meta?.enumeration ?? []).length) err(file, "a divine-name needs name_meta.enumeration: the canonical list(s) that carry it");
       if (!(entity.sources ?? []).length) err(file, "a divine-name needs at least one source");
     }

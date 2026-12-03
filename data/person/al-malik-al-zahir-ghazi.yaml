@@ -14,13 +14,13 @@ gender: male
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 born:
-  edtf: "1172~"
-  hijri: "0568"
+  edtf: "1173-04~"
+  hijri: "0568-09-15"
   calendar: julian
-  precision: year
+  precision: month
   status: tradition
   derived: true
-  note: "ولد بمصر سنة ثمان وستين وخمسمائة؛ التحويل مشتق {cite:shadharat-dhahab p. 55}."
+  note: "ولد بالقاهرة في منتصف رمضان سنة 568هـ، وهي السنة الثانية من استقلال أبيه بمملكة الديار المصرية {cite:wafayat-ayan vol. 4 p. 6}، وسنة 568هـ عند ابن العماد {cite:shadharat-dhahab p. 55}؛ منتصف رمضان 568هـ يقع في أواخر أبريل 1173م لا في 1172م، والتحويل مشتق."
 died:
   edtf: "1216-10-04~"
   hijri: "0613-06-20"
@@ -30,6 +30,8 @@ died:
   derived: true
   note: "توفي بقلعة حلب ليلة الثلاثاء العشرين من جمادى الآخرة سنة ثلاث عشرة وستمائة ودفن بالقلعة ثم نقله ولده الملك العزيز إلى تربته تحت القلعة وكانت وفاته بالإسهال؛ والعجب أنه دخل حلب مالكاً لها في الشهر بعينه واليوم سنة اثنتين وثمانين؛ وتسلطن بعده ولده الملك العزيز وله ثلاثة أعوام {cite:shadharat-dhahab p. 55-56}؛ التحويل مشتق."
 relations:
+  - { type: born_in, target: place/cairo, note: "ولد بالقاهرة {cite:wafayat-ayan vol. 4 p. 6}", sources: [source/wafayat-ayan] }
+  - { type: child_of, target: person/salah-al-din-yusuf-ibn-ayyub, note: "ابن السلطان صلاح الدين {cite:wafayat-ayan vol. 4 p. 6}", sources: [source/wafayat-ayan] }
   - { type: ruler_of, target: place/aleppo, sources: [source/shadharat-dhahab] }
   - { type: died_in, target: place/aleppo, sources: [source/shadharat-dhahab] }
   - { type: buried_in, target: place/aleppo, sources: [source/shadharat-dhahab] }
@@ -41,5 +43,5 @@ provenance:
   localization: {"generated_by":"Copilot SDK in VS Code","model":"unknown","run":"explorer-next-40-subjects-2026-11-04","source":"Urdu title and concise summary restated from the existing Arabic and English record and its defined sources; no new facts or source-page research."}
   model: "unknown"
 external_ids: { wikidata: "Q287039" }
-sources: [source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab, source/wikidata-al-malik-al-zahir-ghazi]
+sources: [source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab, source/wafayat-ayan, source/wikidata-al-malik-al-zahir-ghazi]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

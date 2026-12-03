@@ -9,3 +9,21 @@
 - 2026-12-02 | islamenc-108-9 | 15 persons enriched from islamenc enc/108 cards
 - 2026-12-02 | islamenc-108-10 | 14 persons enriched from islamenc enc/108 cards
 - 2026-12-02 | islamenc-103-1 | 12 records enriched from islamenc enc/103 cards
+- 2026-12-03 | islamenc-103-2 | 21 places enriched from islamenc enc/103 cards
+- 2026-12-03 | islamenc-103-3 | 22 new places from islamenc enc/103 cards
+- 2026-12-03 | islamenc-103-4 | 18 new places from islamenc enc/103 cards
+- 2026-12-03 | islamenc-104-1 | 25 records from islamenc enc/104 cards (0 new)
+- 2026-12-03 | islamenc-104-2 | 25 records from islamenc enc/104 cards (0 new)
+- 2026-12-03 | islamenc-104-3 | 25 records from islamenc enc/104 cards (0 new)
+- 2026-12-03 | islamenc-104-4 | 25 records from islamenc enc/104 cards (23 new)
+- 2026-12-03 | islamenc-105-1 | 25 records from islamenc enc/105 cards (0 new)
+- 2026-12-03 | islamenc-105-2 | 25 records from islamenc enc/105 cards (21 new)
+- 2026-12-03 | islamenc-105-3 | 2 records from islamenc enc/105 cards (2 new)
+- 2026-12-03 | islamenc-108-11 | 25 persons enriched from islamenc enc/108 cards
+- 2026-12-03 | islamenc-108-12 | 24 persons enriched from islamenc enc/108 cards
+- 2026-12-03 | islamenc-108-13 | 7 persons enriched from islamenc enc/108 cards (the seven held back earlier for an ellipsis)
+- 2026-12-03 | islamenc-108-14 | 5 persons enriched from islamenc enc/108 cards (sensitive, attributed)
+- 2026-12-03 | islamenc-108-15 | 7 persons enriched from islamenc enc/108 cards (hand-matched)
+- 2026-12-03 | islamenc-108-16 | 9 persons enriched from islamenc enc/108 cards (hand-matched)
+- 2026-12-03 | islamenc-108-17 | 14 new persons from islamenc enc/108 cards
+- 2026-12-03 | islamenc-109-1 | 25 records enriched from islamenc enc/109 cards (sensitive, attributed)

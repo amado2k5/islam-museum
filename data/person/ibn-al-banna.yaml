@@ -11,13 +11,19 @@ names:
   lang: ar
   value: الحسن بن أحمد بن عبد الله بن البناء البغدادي
 gender: male
-born: { edtf: "1256-12-29", hijri: "0654-12-10", calendar: julian, precision: day, derived: true, note: "From Wikidata Q293608 (P569, a statement with a reference: P248=Q547473), item revision 2567946405, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
+born: { edtf: "1006", hijri: "0396", calendar: julian, precision: year, status: tradition, derived: true, note: "396 AH (Shadharat vol. 5 p. 306; al-A'lam vol. 2 p. 180, which gives 1006 CE). The earlier day-precision date of 1256 came from a Wikidata item (Q293608) that describes another man, the Marrakesh mathematician Ibn al-Banna, and is removed here.", sources: [source/shadharat-dhahab, source/al-aalam] }
 died:
+  edtf: "1078/1079"
   hijri: '0471'
+  calendar: julian
+  precision: year
   status: tradition
-  note: Given by the book (p. 412). A second source is needed.
+  derived: true
+  note: "471 AH, the night of Saturday 5 Rajab (Shadharat vol. 5 pp. 306-307); the Gregorian year 1078 is al-Zirikli's (vol. 2 p. 180), and Rajab 471 falls in January 1079, so both years are given."
   sources:
   - source/madkhal-ibn-badran-turki
+  - source/shadharat-dhahab
+  - source/al-aalam
 roles:
 - jurist
 - writer
@@ -38,9 +44,7 @@ regions:
 - levant-iraq
 themes:
 - development-of-law-theology-institutions
-relations:
-  - { type: born_in, target: place/marrakesh, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/marrakesh, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+relations: []
 provenance:
   layer: own-research
   source: المدخل إلى مذهب الإمام أحمد بن حنبل لابن بدران، تحقيق عبد الله التركي، مؤسسة الرسالة 1981 ⁦(الطبعة الثانية)⁩
@@ -48,12 +52,12 @@ provenance:
   run: madkhal-batch-1
 sources:
 - source/madkhal-ibn-badran-turki
-- source/wikidata
+- source/shadharat-dhahab
+- source/al-aalam
 status:
   review: draft
   completeness: 1
   generated_by: Claude Haiku 5.5; from p. 412 of the book
-external_ids: { wikidata: Q293608, viaf: "47152278" }
 occupations:
   - job: job/faqih
     kind: secondary

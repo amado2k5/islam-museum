@@ -1,0 +1,20 @@
+class: place
+id: place/al-marwa-mecca
+kind: mountain
+label: { ar: "المروة", en: "al-Marwa (Mecca)", ur: "المروة", fr: "al-Marwa", es: "al-Marwa", tr: "al-Marwa", id: "al-Marwa" }
+summary:
+  ar: "تعرّف البطاقة المروة بأنها جبل صغير قرب الكعبة عند المسجد الحرام ينتهي إليه السعي في الحج أو العمرة {cite:islamenc 103/5314}."
+  en: "al-Marwa: a small hill beside the Ka'ba where the sa'y of the hajj and umra ends, as the islamenc.com card for it (103/5314) describes it. {cite:islamenc 103/5314}"
+wings: [place]
+periods: [period/prophetic-era]
+regions: [arabia]
+relations:
+  - { type: part_of, target: place/mecca, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-103
+  layer: own-research
+  source: "islamenc.com card enc/103/5314 read from the saved page on 3 December 2026; facts restated in the museum's own words, rulings and merit claims on the card not carried over; no coordinates (the card gives none); Arabic and English only, other languages to follow in the bulk translation stage"

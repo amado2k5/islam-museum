@@ -3,11 +3,12 @@ class: person
 label: { ar: "إلكيا الهراسي علي بن محمد", en: "Ilkiya al-Harrasi, Ali ibn Muhammad", es: "Ilkiya al-Harrasi, Ali ibn Muhammad", fr: "Ilkiya al-Harrasi, Ali ibn Muhammad", ur: "الکیہ الحراسی، علی ابن محمد" }
 names:
   - { kind: full, lang: ar, value: "أبو الحسن علي بن محمد بن علي الطبرستاني الهراسي" }
+  - { kind: full, lang: ar, value: "أبو الحسن علي بن محمد بن علي الطبري، الملقب عماد الدين، المعروف بالكيا الهراسي" }
 gender: male
 roles: [jurist, theologian]
 traditions: [sunni]
-born: { edtf: "1058", hijri: "0450", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1110", hijri: "0504", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1059-01~", hijri: "0450-11", calendar: julian, precision: month, status: tradition, derived: true, note: "وكانت ولادته في ذي القعدة سنة 450هـ {cite:wafayat-ayan vol. 3 p. 289}؛ ذو القعدة 450هـ يقع في يناير 1059م، والتحويل مشتق.", sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan] }
+died: { edtf: "1110", hijri: "0504", calendar: julian, precision: year, status: tradition, note: "توفي يوم الخميس وقت العصر مستهل المحرم سنة 504هـ ببغداد ودفن في تربة الشيخ أبي إسحاق الشيرازي {cite:wafayat-ayan vol. 3 p. 289}.", sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan] }
 summary:
   ar: "من كبار الشافعية في الفقه والأصول والجدل وحفظ متون أحاديث الأحكام، من أهل طبرستان."
   en: "One of the leading Shafi'i authorities in jurisprudence, legal theory and disputation, and in memorizing the texts of hadiths on rulings. From Tabaristan."
@@ -22,7 +23,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan]
 status:
   review: published
   completeness: 3
@@ -44,4 +45,8 @@ occupations:
     note: "merge-map link from role 'theologian', Job Browser linking wave 42"
     sources: [source/mawsuat-a3lam-ulama-adaba]
 relations:
+  - { type: student_of, target: person/imam-al-haramayn-al-juwayni, note: "تفقه عليه بنيسابور مدة إلى أن برع {cite:wafayat-ayan vol. 3 p. 286}", sources: [source/wafayat-ayan] }
+  - { type: traveled_to, target: place/nishapur, note: "خرج إلى نيسابور وتفقه بها {cite:wafayat-ayan vol. 3 p. 286}", sources: [source/wafayat-ayan] }
+  - { type: lived_in, target: place/bayhaq, note: "درس ببيهق مدة {cite:wafayat-ayan vol. 3 p. 286}", sources: [source/wafayat-ayan] }
+  - { type: died_in, target: place/baghdad, note: "تولى تدريس المدرسة النظامية ببغداد إلى أن توفي {cite:wafayat-ayan vol. 3 p. 286}", sources: [source/wafayat-ayan] }
   - { type: lived_in, target: place/tabaristan, note: "Place association from the person's nisba/name ⁦(الطبرستاني)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }

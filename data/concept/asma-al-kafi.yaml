@@ -1,0 +1,27 @@
+class: concept
+id: concept/asma-al-kafi
+kind: divine-name
+label:
+  ar: "الكافي"
+  en: "al-Kafi — The Sufficient"
+  ur: "الكافي"
+  fr: "al-Kafi"
+  es: "al-Kafi"
+  tr: "al-Kafi"
+  id: "al-Kafi"
+name_meta:
+  transliteration: "al-Kafi"
+  enumeration: [other]
+summary:
+  ar: "الكافي: اسم من أسماء الله تعالى، عرّفته بطاقة موسوعة المحتوى الإسلامي بأنه الذي يكفي عباده كل ما يحتاجون إليه، ويُكتفى بمعونته عن غيره ويُستغنى به عمّن سواه {cite:islamenc 104/1607}."
+  en: "al-Kafi, The Sufficient: a name of God. The islamenc.com card for it (104/1607) reads it as the Sufficient: He supplies His servants with all they need, so that His help makes them need no other. {cite:islamenc 104/1607}"
+relations:
+  - { type: part_of, target: concept/asma-allah-al-husna, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-104
+  layer: own-research
+  source: "islamenc.com card enc/104/1607 read from the saved page on 3 December 2026; meaning restated in the museum's own words; Arabic and English only, other languages to follow in the bulk translation stage"

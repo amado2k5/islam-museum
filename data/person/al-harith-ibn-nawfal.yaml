@@ -18,8 +18,8 @@ summary:
   tr: "Haşimi yoldaşıydı; Mekke'de bazı ilişkiler yürüttü, ardından Basra'ya yerleşti ve Osman'ın geç halifeliğinde orada öldü."
   id: "Seorang sahabat Hashemite; ia memiliki beberapa urusan di Mekah, lalu menetap di Basra, di mana ia meninggal pada masa kekhalifahan Uthman yang terakhir."
 wings: [people]
-sources: [source/isaba-matba-al-saada-1328, source/ibn-hajar-isaba]
-died: { edtf: "0656~", hijri: "0035", calendar: julian, precision: year, status: tradition, derived: true, note: "Settled at Basra and died there late in Uthman's caliphate, about 35 AH (al-Isaba p. 272); the earlier ~71 AH enrichment date from al-Mizzi is not corroborated by the Isaba entry; CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
+sources: [source/isaba-matba-al-saada-1328, source/ibn-hajar-isaba, source/usd-ghaba]
+died: { edtf: "0656~", hijri: "0035", calendar: julian, precision: year, status: tradition, derived: true, note: "Settled at Basra and died there late in Uthman's caliphate, about 35 AH (al-Isaba p. 272); the earlier ~71 AH enrichment date from al-Mizzi is not corroborated by the Isaba entry; CE year converted from the Hijri. Ibn al-Athir (Usd al-ghaba vol. 1 p. 419) gives two reports, the end of Umar's caliphate (23 AH) or Uthman's, aged seventy; the Isaba date is kept", sources: [source/ibn-hajar-isaba, source/usd-ghaba] }
 relations:
   - { type: member_of, target: group/sahaba, sources: [source/isaba-matba-al-saada-1328]}
   - { type: member_of, target: group/banu-hashim, note: "al-Isaba p. 272", sources: [source/ibn-hajar-isaba] }

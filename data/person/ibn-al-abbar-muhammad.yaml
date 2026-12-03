@@ -7,8 +7,8 @@ names:
 gender: male
 roles: [historian, muhaddith, writer]
 traditions: [sunni]
-born: { edtf: "1199", hijri: "0595", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1260", hijri: "0658", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1199", hijri: "0595", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
+died: { edtf: "1260", hijri: "0658", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
   ar: "مؤرخ ومحدث ولغوي وأديب وشاعر من بلنسية في شرق الأندلس، صاحب «التكملة لكتاب الصلة». وعند المقري كاتب سلطان إفريقية مستغيثاً حين حوصرت بلنسية بقصيدة هزت منه عطف ارتياح فأمر شعراء حضرته بمجاوبتها وشحن الأساطيل بالمدد ثم رجع بأهله إلى تونس بعد سقوطها سنة 636هـ {cite:nafh-tib-maqqari p. 464}. وعند ابن خلدون كان علامة في الحديث ولسان العرب وبليغاً في الترسيل والشعر، كتب علامة السلطان أبي زكريا في صدور رسائله، فلما أُثِر عليه بالخط المشرقي رمى بالقلم ومثّل «واطلب العز في لظى وذر الذل ولو كان في جنان الخلود»، ثم عاد فقتله المستنصر بالرماح وسط محرم سنة 658هـ {cite:tarikh-ibn-khaldun-ibar p. 1716-1717}."
   en: "A historian, hadith scholar, linguist and poet from Valencia (Balansiya) in eastern al-Andalus, author of al-Takmila li-Kitab al-Silla."
@@ -19,9 +19,9 @@ summary:
   id: "Seorang sejarawan, cendekiawan hadis, ahli bahasa, tokoh sastra, dan penyair dari Valencia di Andalusia timur, penulis 'Al-Takmila li Kitab al-Sila'. Menurut al-Maqri, Sultan Ifriqiya dikepung oleh sebuah puisi yang mengguncangnya dengan rasa lega. Ia memerintahkan para penyairnya untuk merespons dan memperkuat armada, lalu kembali bersama keluarganya ke Tunisia setelah jatuhnya pada tahun 636 H {cite:nafh-tib-maqqari p. 464}. Menurut Ibn Khaldun, ia adalah ulama terkemuka dalam hadis, bahasa Arab, dan fasih dalam menyampaikan dan puisi. Ia menulis surat kepada ulama Sultan Abu Zakariya. Ketika menulis surat dalam aksara Timur, ia akan meletakkan pena dan berkata, \"Carilah kehormatan dalam panas penghinaan bahkan jika itu di taman keabadian.\" Kemudian ia kembali dan al-Mustansir membunuhnya dengan tombak di tengah Muharram 658 H {cite:tarikh-ibn-khaldun-ibar p. 1716-1717}."
 wings: [people]
 relations:
-  - { type: born_in, target: place/valencia, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: born_in, target: place/valencia, confidence: medium, note: "Born in Valencia (al-A'lam vol. 6 p. 233).", sources: [source/wikidata, source/al-aalam] }
   - { type: born_in, target: place/al-andalus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/tunis, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: died_in, target: place/tunis, confidence: medium, note: "Settled in Tunis and killed there by order of al-Mustansir (al-A'lam vol. 6 p. 233).", sources: [source/wikidata, source/al-aalam] }
   - { type: authored, target: work/takmila-ibn-al-abbar, sources: [source/nafh-tib-maqqari] }
 themes: [history-writing-and-social-thought, literature]
 periods: [period/crusades-ayyubid-mamluk]
@@ -29,7 +29,7 @@ regions: [andalus-europe]
 story_roles:
   - { role: historian, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 external_ids: { wikidata: "Q3321466", viaf: "32131921" }
-sources: [source/nafh-tib-maqqari, source/mawsuat-a3lam-ulama-adaba, source/wikidata]
+sources: [source/nafh-tib-maqqari, source/mawsuat-a3lam-ulama-adaba, source/wikidata, source/al-aalam]
 status:
   review: published
   completeness: 3

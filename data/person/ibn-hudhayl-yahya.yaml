@@ -6,7 +6,7 @@ names:
 gender: male
 roles: [physician, scientist]
 traditions: [sunni]
-died: { edtf: "1352", hijri: "0753", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1352", hijri: "0753", calendar: julian, precision: year, status: tradition, note: "753 AH (al-A'lam vol. 8 p. 136); a footnote there gives 744 with a query and a manuscript in his hand dated 745, so the year is not settled.", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
   ar: "طبيب ورياضي من غرناطة، ينتسب إلى تجيب."
   en: "A physician and mathematician from Granada, linked to the Tujib tribe."
@@ -22,9 +22,9 @@ regions: [andalus-europe]
 story_roles:
   - { role: physician, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
-  - { type: lived_in, target: place/granada, confidence: low, note: "Associated with غرناطة per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
+  - { type: lived_in, target: place/granada, confidence: medium, note: "Called one of the people of Granada, where he served and taught (al-A'lam vol. 8 p. 136).", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 tags: [tibb-browser, tibb-tibb]
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
