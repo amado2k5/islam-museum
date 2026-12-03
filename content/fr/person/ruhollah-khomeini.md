@@ -2,25 +2,25 @@
 id: person/ruhollah-khomeini
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ruhollah-khomeini.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ruhollah-khomeini.md}
 ---
 # Ruhollah Khomeini
 
-Ruhollah Khomeini (1900/1902 – 3 juin 1989) était un religieux et homme politique chiite iranien qui a dirigé la Révolution iranienne, fondé la République islamique d'Iran et en a été le premier dirigeant suprême de 1979 jusqu'à sa mort. {cite:wikipedia-khomeini-en} {cite:wikipedia-khomeini-ar}
+Ruhollah Khomeini (1900/1902 – 3 juin 1989) était un religieux chiite et homme politique iranien qui a dirigé la révolution iranienne et fondé la République islamique, servant comme premier Guide suprême de 1979 jusqu'à sa mort ; l'article arabe commence avec lui comme chef des Douze religions chiites et comme autorité et expert en droit religieux. {cite:wikipedia-khomeini-ar} {cite:wikipedia-khomeini-en}
 
-## Jeunesse et érudition
-Khomeini est né dans la ville de Khomeyn, dans ce qui est aujourd'hui la province de Markazi en Iran ; son père fut assassiné alors qu'il avait deux ans, et il commença à étudier le Coran et l'arabe dès son jeune âge, aidé par ses proches. Il devint un haut clerc du chiisme duodécien, ayatollah, marja' (« source d'émulation »), mujtahid et faqih (expert en fiqh). Sa date de naissance est contestée : son acte de naissance enregistré le 17 mai 1900, tandis que son frère Mortaza Pasandideh indiquait le 24 septembre 1902, date que l'article persan suit. {cite:wikipedia-khomeini-en} {cite:wikipedia-khomeini-fa}
+## Jeunesse et connaissances
+Il est né dans la ville de Khomein, aujourd'hui dans la province de Markazi ; son père fut tué alors qu'il avait deux ans, et il commença à étudier le Coran et l'arabe dès son plus jeune âge avec l'aide de ses proches. Il devint une figure religieuse éminente parmi les Douze Chiites, un marja' (source d'imitation), un mujtahid, et un expert juridique. Sa date de naissance est contestée : son acte de naissance est enregistré comme le 17 mai 1900, date suivie de l'article anglais, tandis que son frère Murtada Basinidah indique le 24 septembre 1902, date suivie de l'article persan cité par la Grande Encyclopédie islamique. {cite:wikipedia-khomeini-en} {cite:wikipedia-khomeini-fa}
 
 ## Exil et révolution
-Arrêté sous Mohammad Reza Pahlavi pour son opposition, Khomeini fut exilé en 1964, d'abord à Bursa en Turquie puis à Nadjaf en Irak, où il vécut de 1965 à 1978 et donna les conférences publiées sous le titre Gouvernement islamique (Hokumat-e Islami), exposant sa doctrine de la tutelle du juriste. Expulsé d'Irak, il s'installa à Neauphle-le-Château en France avant de retourner en Iran le 1er février 1979, lors de l'effondrement de la monarchie pahlavi. {cite:wikipedia-khomeini-en} {cite:wikipedia-khomeini-ar}
+Il fut arrêté sous le règne de Mohammad Reza Pahlavi pour s'être opposé à lui, et en 1964 il fut d'abord exilé à Bursa en Turquie puis à Najaf en Irak. Il y vécut de 1965 à 1978 et donna une conférence intitulée « Gouvernement islamique », qui incluait la théorie de la Garde judiciaire. Après avoir été expulsé d'Irak, il vécut à Neauphle-le-Château, en France, puis retourna en Iran le 1er février 1979, après la chute de la monarchie Pahlavi. {cite:wikipedia-khomeini-en} {cite:wikipedia-khomeini-ar}
 
-## Guide suprême
-En tant que dirigeant suprême, il a présidé à la transformation de l'Iran en république islamique dont les politiques ont fini par être connues sous le nom de khomeinisme ; idéologiquement, l'article persan le décrit comme un islamiste chiite radical. Parmi ses livres figurent Tahrir al-Wasila, un manuel de jurisprudence, et sa fatwa de 1989 contre Salman Rushdie a attiré l'attention mondiale. Il est mort à Téhéran le 3 juin 1989 et a été enterré dans un mausolée au cimetière de Behesht-e Zahra. {cite:wikipedia-khomeini-en} {cite:wikipedia-khomeini-fa}
+## Pilote senior
+En tant que Guide suprême, il supervisa la transformation de l'Iran en république islamique dont les politiques furent connues sous le nom de khomeinisme, et des articles persans le dépeignaient idéologiquement comme un islamiste chiite radical. Parmi ses livres figuraient « Tahrir al-Wasila » dans le domaine du droit, et sa fatwa de 1989 contre Salman Rushdie attira l'attention mondiale. Il mourut à Téhéran le 3 juin 1989 et fut enterré dans un mausolée au cimetière de Behesht Zahra. {cite:wikipedia-khomeini-en} {cite:wikipedia-khomeini-fa}
 
 ## Religion
-Sa foi est enregistrée comme chiite-douzième, documentée. Trois articles indépendants désignent le chiisme duodécien comme sa propre tradition : le texte anglais indique qu'il devint un clerc de haut rang dans le chiisme duodécien, le texte arabe le présente comme un chef religieux dans le chiite doudécien, et le texte ourdou le décrit comme un érudit de l'islam chiite douzien d'Usuli — la spécification Usuli étant une distinction dans la recherche des douze. {cite:wikipedia-khomeini-en} {cite:wikipedia-khomeini-ar} {cite:wikipedia-khomeini-ur}
+Il consigne sa religion comme Douze Chiites, ce qui est documenté. Trois textes indépendants mentionnent Douze-Chiites comme sa tradition : les textes anglais disent qu'il devint une figure religieuse importante dans « Douze chiites » et un marja', et l'article arabe le présente comme un chef religieux dans Douze chiites, tandis que l'article en ourdou le décrit comme un véritable érudit islamique douzi-chiite — et la distinction « Usuli » est faite dans la leçon « Douze chiites » elle-même. {cite:wikipedia-khomeini-en} {cite:wikipedia-khomeini-ar} {cite:wikipedia-khomeini-ur}
 
-## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+## Références
+- Les sources mentionnées ci-dessus, qui sont enregistrées dans `data/source/`.
+- Les traductions et corrections ultérieures des articles nécessitent une révision périodique avec des dates de mise à jour claires.

@@ -2,14 +2,14 @@
 id: person/safi-al-din-ardabili
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/safi-al-din-ardabili.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/safi-al-din-ardabili.md}
 ---
 ## Résumé
-Shaykh Safi al-Din al-Ardabili (650–735/1252–1334), maître de l'ordre safavide et grand ancêtre du Shah [[person/ismail-i-safavi|Ismail]] {cite:dawlat-uthmaniyya-salabi p. 177}.
+Cheikh Safi al-Din al-Ardabili (650–735 H / 1252–1334 M), cheikh Dari ordo Safavid dan buyut Shah [[person/ismail-i-safavi|Ismail]] {cite:dawlat-uthmaniyya-salabi p. 177}.
 
-## L'appel
-Al-Salabi relate la grande compagnie de disciples soufis et derviches qui répandent son appel à travers l'Iran, les provinces ottomanes, l'Irak et la Syrie, et cette descendance d'Ali ibn Abi Talib fut propagée pour sa lignée — leur donnant, selon la revendication de leurs partisans, un terrain pour exiger le pouvoir {cite:dawlat-uthmaniyya-salabi p. 177-178}.
+## Invitation
+Al-Sallabi rapporta qu'un grand nombre de soufis et de disciples derviches s'étaient rassemblés autour de lui, diffusant leur appel en Iran, dans plusieurs provinces ottomanes, en Irak et au Levant, et que sa lignée et celle de son fils avait été transmise à Ali ibn Abi Talib, si bien que leurs partisans revendiquaient le droit de revendiquer le pouvoir {cite:dawlat-uthmaniyya-salabi p. 177-178}.
 
-## L'allégation de dissimulation
-Le livre affirme que Safi al-Din pratiquait la taqiyya, apparaissant en apparence un sunnite shafi'i jusqu'à ce que la voie s'ouvre à l'appel chiite — le cadre de l'auteur sur les origines safavides dans son récit des raisons pour lesquelles les Ottomans se sont tournés vers l'est {cite:dawlat-uthmaniyya-salabi p. 177-178}.
+## Klaim taqiyya
+Le livre affirme que Safi al-Din pratiquait la taqiyya, donc son apparence montre qu'il était sunnite et adepte de l'école shafi'ie jusqu'à ce que la voie soit ouverte à l'appel chiite — c'est la description faite par l'auteur de l'émergence de la mission safavide, la mentionnant dans ses notes sur les raisons de l'orientation ottomane vers l'orient {cite:dawlat-uthmaniyya-salabi p. 177-178}.

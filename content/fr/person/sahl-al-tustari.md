@@ -2,31 +2,31 @@
 id: person/sahl-al-tustari
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/sahl-al-tustari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sahl-al-tustari.md}
 ---
-## Vue d'ensemble
-Sahl ibn Abd Allah ibn Yunus ibn Isa ibn Abd Allah ibn Rafi al-Tustari, un soufi {cite:fihrist-ibn-al-nadim p.263}.
+## Résumé
+Sahl ibn Abdullah ibn Yunus ibn Isa ibn Abdullah ibn Rafi' al-Tustari, chanta Sufi. {cite:fihrist-ibn-al-nadim p.263}
 
-## Ses œuvres
-Ibn al-Nadim mentionne son livre « Daqa'iq al-Muhibbin » (Les subtilités des amoureux) et son livre « Mawa'iz al-Arifin » (Les Admonestations des Saveurs) {cite:fihrist-ibn-al-nadim p.263}.
+## Livres
+Ibn al-Nadim mentionna ses livres « Daqa'iq al-Muhibbin » et « Mawa'iz al-Arifin ». {cite:fihrist-ibn-al-nadim p.263}
 
-## Notes pour les chercheurs
-- Les données ne fixent pas sa date. L'entrée nécessite une source supplémentaire.
+## Note aux chercheurs
+- Les données ne précisent pas la date. Les données nécessitent des sources supplémentaires.
 
 ## Extrait de la série de conférences du cheikh Omar Abdelkafy Al Dinu Al Qayem
 
-Le cheikh Omar Abdelkafy nomme Sahl ibn Abdullah al-Tustari et rapporte que quatre principes l'ont rendu vigilant devant Dieu {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:49:00}.
+Sheikh Sahl bin Abdullah Al-Tustari a mentionné et raconté de lui qu'il y a quatre choses qui le rendent méfiant envers Dieu {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:49:00}.
 
-Parmi les paroles de Sahl, comme le dit l'orateur : travaille pour Dieu en proportion de ton besoin de Lui, travaille pour ce monde en proportion de ton séjour en lui, travaille pour l'Au-delà en proportion de ton maintien en lui, et travaille pour le Feu en fonction de ton endurance {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:49:30}.
+Parmi les paroles de Sahl, telles qu'ordonnées par le cheikh : Travaille pour Allah selon ton besoin en Lui, travaille pour ce monde selon ton statut en son sein, travaille pour l'au-delà selon ta détermination en son sein, et travaille pour le Feu selon ta capacité à endurer {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:49:30}.
 
-Cheikh Omar Abdelkafy considère lui-même, selon lui, qu'un croyant qui prie la nuit et fait des supplications est répondu par Dieu, et il nomme Sahl ibn Abdallah dans ce contexte (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:39:30}.
+Le cheikh croit personnellement qu'un croyant qui prie la nuit et pose des questions recevra une réponse, et Sahl ibn Abdallah le mentionne (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:39:30}.
 
-## À Hilyat al-Awliya
-La note de Sahl al-Tustari dans *Hilyat al-Awliya* (volume 10, n° 546) s'ouvre ainsi : « Abu Abd Allah Sahl ibn Abd Allah ibn Yunus ibn Isa ibn Abd Allah ibn Rafi' al-Tustari — il était le neveu de Muhammad ibn Sawwar, et rencontra Abu al-Fayd Dhu al-Nun al-Misri au Sanctuaire ; la place de son discours est le raffinement des actes et la purification des États des défauts. » {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/190}
+## Dans les ornements des saints
+La biographie de Sahl al-Tustari apparaît dans « Hilyat al-Awliya » (Volume Dix, biographie 546) comme suit : « Abu Abdullah Sahl ibn Abdullah ibn Yunus ibn Isa ibn Abdullah ibn Rafi » al-Tustari, oncle maternel descendant de Muhammad ibn Suwar, rencontra Abu al-Fayd Dhu al-Nun al-Misri au lieu saint, où il affirma ses paroles en purifiant les actes et les conditions des défauts et des défauts. » {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/190}
 
-À propos de son discours transmis : « Nos racines sont six choses : s'accrocher fermement au Livre de Dieu, suivre la Sunna du Messager de Dieu, retenir le mal, éviter les péchés, la repentance et accomplir les droits. » Et il a dit : « Celui qui donne l'exemple du Prophète n'a pas de choix parmi les choses dans son cœur, ni ne vagabonde pas vers ce que Dieu et Son Messager aiment. » {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/190}
+D'après le dicton cité : « Notre principe est six choses : s'en tenir fermement au Livre d'Allah, suivre la Sunna du Messager d'Allah, éviter le mal, éviter le péché, se repentir, et accomplir ses droits. » Il a dit : « Quiconque suit le Prophète n'a pas de choix dans son cœur pour quoi que ce soit, et son cœur ne s'égare que sur ce qu'Allah et Son Messager aiment. » {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/190}
 
-À propos de ce qu'il dit sur les modes de service : « Sachez mes frères que les serviteurs ont servi Dieu de trois façons... » ; et de ses paroles : « La marque de la certitude est la sincérité des conseils, la marque de la satisfaction est de laisser le désaccord. » {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/191-192}
+Et Ses paroles sur l'esclavage dans sa forme la plus grande : « Sachez mes frères que les serviteurs vénèrent Allah de trois façons », et de Ses paroles : « Le signe de certitude est un conseil sincère, et le signe de satisfaction est d'éviter la dispute. » {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/191-192}
 
-On le mentionne veillant de nuit sur un seul étrier, discutant avec son Seigneur jusqu'au matin. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/211}
+On dit de lui qu'il passait la nuit à voyager seul pour prier son Seigneur jusqu'au matin. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/211}

@@ -2,18 +2,18 @@
 id: person/robert-of-ketton
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/robert-of-ketton.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/robert-of-ketton.md}
 ---
 ## Résumé
-Robert de Ketton était un moine anglais surtout connu pour avoir traduit le sens du Coran en latin, en 1143, et il travailla également sur l'astronomie arabe. Carlo Nallino l'appelle « Robertus Retinensis » ou « Cestrinais », et affirme qu'il était anglais de naissance, vivant en 1141 et 1143, et mourut à [[place/pamplona|Pampelune]] en Espagne. {cite:nallino-albatenii-opus-astronomicum p. 59}
+Robert de Cuttons était un moine anglais célèbre pour avoir été le premier à transmettre le sens du Coran en latin en 1143 apr. J.-C., et il travailla également dans le domaine de l'astronomie arabe. Carlo Nalino l'appelait « Robert de Ratini » ou « Chester », et il est mentionné qu'il venait d'Angleterre, vécut en 1141 et 1143 après J.-C., et mourut en [[place/pamplona|ballon]] En Espagne. {cite:nallino-albatenii-opus-astronomicum p. 59}
 
-## Sa traduction du Zij d'al-Battani
-Rodolphe de Bruges, dans sa traduction du Planisphaerium de Ptolémée (1143 ou 1144), écrivit que la « traduction la plus appropriée » du [[work/al-zij-al-sabi|Zij d'al-Battani]], réalisée par l'œuvre de « mon Robert », avait enrichi le trésor en latin. {cite:nallino-albatenii-opus-astronomicum p. 58} Rien de cette version ne subsiste, si bien qu'on ne sait pas si elle couvrait l'ensemble ou une partie. {cite:nallino-albatenii-opus-astronomicum p. 59}
+## Traduction par Zeij al-Betani
+Rudolf al-Burugi mentionne dans sa traduction de L'Aplatissement de la sphère de Ptolémée (en 1143 ou 1144 apr. J.-C.) que la traduction [[work/al-zij-al-sabi|Zig al-Betani]] « Very Pleasant », créé par son auteur Robert, enrichit le trésor du latin. {cite:nallino-albatenii-opus-astronomicum p. 58} Il ne reste rien de cette traduction, il est donc inconnu si elle concernait l'intégralité du livre ou une partie. {cite:nallino-albatenii-opus-astronomicum p. 59}
 
-## Ses chanoines pour le méridien de Londres
-Robert composa « Canons on the motions of the celestial bodies for the meridian of the city of London » à partir [[person/al-battani|des tables d'al-Battani]], d'où Nallino déduit que Robert avait en main l'ensemble de l'œuvre d'al-Battani, ses chapitres et ses tableaux. {cite:nallino-albatenii-opus-astronomicum p. 43} {cite:nallino-albatenii-opus-astronomicum p. 59}
+## La décision est à midi à Londres
+Robert établit « la loi sur le mouvement des corps célestes en plein milieu de la journée à Londres » selon le tableau [[person/al-battani|al-Betani]] Nalino en conclut que Robert détenait l'intégralité du livre al-Battani ainsi que ses chapitres et ses tableaux. {cite:nallino-albatenii-opus-astronomicum p. 43} {cite:nallino-albatenii-opus-astronomicum p. 59}
 
-## Note
-Le rapport de sa traduction du Coran et l'année de décès conservés dans ce registre à partir d'une carte antérieure ne sont pas encore vérifiés sur la page ; ce qui est dit ici à propos de l'astronomie provient de la préface de Nallino. {cite:nallino-albatenii-opus-astronomicum p. 59}
+## Notes
+Les nouvelles concernant la traduction du Coran ou l'année de son décès stockées dans ce document à partir de la carte précédente n'ont pas été vérifiées sur la page ; ce qui est mentionné ici à propos du cadavre est tiré de l'introduction de Nalino. {cite:nallino-albatenii-opus-astronomicum p. 59}

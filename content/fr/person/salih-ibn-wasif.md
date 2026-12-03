@@ -2,19 +2,20 @@
 id: person/salih-ibn-wasif
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/salih-ibn-wasif.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/salih-ibn-wasif.md}
 ---
-## Vue d'ensemble
-[[person/salih-ibn-wasif|Salih ibn Wasif]], l'un des commandants militaires à Samarra à l'époque d'al-Mu'tazz. Il joua un rôle dans les événements qui conduisirent à la destitution d'al-Mu'tazz, selon al-Tabari {cite:tabari-khayyat-part3 scan 438}.
 
-## À Samarra
-Salih et ses compagnons dirent à al-Mu'tazz billah : « Écris-lui une déposition », c'est-à-dire une déposition d'al-Mu'tazz lui-même {cite:tabari-khayyat-part3 scan 438}. Salih ibn Wasif était assis dans la maison, et il ordonna la flagellation d' [[person/ahmad-ibn-israil|Ahmad ibn Israil]] et d'Abu Nuh Isa ibn Ibrahim {cite:tabari-khayyat-part3 scan 451}.
+## Résumé
+[[person/salih-ibn-wasif|Saleh bin Waseef]] Il fut l'un des commandants militaires à Samarra durant le règne d'al-Mu'tazz et joua un rôle dans les événements qui conduisirent à la destitution d'al-Mu'tazz, selon al-Tabari {cite:tabari-khayyat-part3 مسح 438}.
 
-## Argent et désordre
-Les clients de l'armée de Musa apprirent ce que Salih avait obtenu des secrétaires et des biens d'al-Mu'tazz et d'al-Mutawakkil, et se révoltèrent contre ceux qui restaient à Samarra {cite:tabari-khayyat-part3 scan 466}.
+## De Samarra
+Salih et ses partisans dirent à Al-Mu'tazz Billah : Écris la khula, ce qui signifie la lettre du khula al-Mu'tazz lui-même {cite:tabari-khayyat-part3 مسح 438}. Saleh bin Waseef restait chez lui et avait été chargé de frapper [[person/ahmad-ibn-israil|Ahmed bin Israel]] Et Abu Nuh Isa bin Ibrahim {cite:tabari-khayyat-part3 مسح 451}.
 
-## Notes pour les chercheurs
-- Cette entrée est courte car la plupart des rapports de Salih se trouvent sur les pages floues et n'ont pas été utilisés. Celles-ci incluent les pages 425, 446 et 540, qui contiennent des expressions non clairement attribuées à lui.
-- Les citations utilisent le numéro de page de numérisation, et non la numérotation imprimée.
-- Aucune année n'est indiquée, car l'année imprimée sur les pages lisibles n'est pas claire.
+## Argent et émeutes
+Les anciens soldats de Musa atteignirent la limite pour laquelle Saleh s'était battu à travers les livres et les luttes d'Al-Mu'tazz et Al-Mutawakkil, alors ils se rebellèrent contre le peuple de Samarra {cite:tabari-khayyat-part3 مسح 466}.
+
+## Note aux chercheurs
+- Cet article est bref car la majeure partie du rapport de Saleh porte sur des pages confuses et inutilisées ; par exemple, les pages 425, 446 et 540 (qui contiennent des affirmations peu claires qui lui sont attribuées).
+- Les références sont faites sur la base des numéros de page scannés, et non sur la numérotation imprimée.
+- L'année n'est pas mentionnée, car l'année imprimée sur la page lisible n'est pas claire.

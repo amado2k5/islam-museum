@@ -2,80 +2,80 @@
 id: person/roza-otunbayeva
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/roza-otunbayeva.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/roza-otunbayeva.md}
 ---
 ## Résumé
-Roza Otunbayeva (née le 23 août 1950) est une femme politique et diplomate kirghize qui a dirigé le gouvernement intérimaire de son pays après la révolution d'avril 2010 et a été présidente du Kirghizistan du 3 juillet 2010 au 1er décembre 2011, devenant ainsi la première femme chef d'État en Asie centrale. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
+Rosa Otunbayeva (née le 23 août 1950) est une femme politique et diplomate kirghize qui a dirigé le gouvernement de transition de son pays après la révolution d'avril 2010. Elle a été présidente du Kirghizistan du 3 juillet 2010 au 1er décembre 2011, devenant la première femme à diriger un pays d'Asie centrale. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
 
-Philosophe de formation, elle avait déjà été ministre des Affaires étrangères de son pays à trois reprises, première ambassadrice aux États-Unis, ambassadrice en Grande-Bretagne et envoyée de l'ONU en Géorgie avant de prendre en charge la transition. {cite:wikipedia-roza-otunbayeva-en}
+Il est philosophe de formation et, avant sa transition, il a été ministre des Affaires étrangères de son pays à trois reprises, premier ambassadeur de son pays aux États-Unis, ambassadeur au Royaume-Uni et envoyé de l'ONU en Géorgie. {cite:wikipedia-roza-otunbayeva-en}
 
-Ses dix-neuf mois au pouvoir ont porté le Kirghizistan de la révolution à la violence ethnique et à un référendum constitutionnel jusqu'à ce que la Britannica appelle son premier transfert pacifique de pouvoir. {cite:britannica-roza-otunbayeva}
+Dix-neuf mois de son règne ont conduit le Kirghizistan de la révolution à la violence ethnique et à un référendum constitutionnel jusqu'à ce que Britannica appelle le premier transfert pacifique du pouvoir de l'histoire du pays. {cite:britannica-roza-otunbayeva}
 
-## Jeunesse et formation
-Roza Isakovna Otunbayeva est née le 23 août 1950 à Frunze, la capitale kirghize aujourd'hui appelée Bichkek, fille d'Isak Otunbayev, membre de la Cour suprême de la RSS kirghize de 1967 à 1992, et de Salika Daniyarova, enseignante. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
+## Jeunesse et éducation
+Rosa Isakovna Otunbayeva est née le 23 août 1950 à Frunze, la capitale du Kirghizistan aujourd'hui connue sous le nom de Bichkek, d'un père nommé Isaac Otunbaïev, membre de la Cour suprême de la République soviétique kirghize de 1967 à 1992, et d'une enseignante, Salika Danyarova. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
 
-Britannica indique son lieu de naissance comme Osh ; les trois articles Wikipédia et Wikidata indiquent Frunze, ce que ce document suit, et la variante est enregistrée. {cite:britannica-roza-otunbayeva} {cite:wikidata-roza-otunbayeva}
+Britannica indique que son lieu de naissance était Osh ; tandis que trois articles et Wikidata Frunze, qui suit cette note, soulignent ce désaccord. {cite:britannica-roza-otunbayeva} {cite:wikidata-roza-otunbayeva}
 
-Elle a obtenu son diplôme de la faculté de philosophie de l'Université d'État de Moscou en 1972, et en 1975 a soutenu sa thèse de candidate aux sciences, une critique des traitements de la dialectique marxiste-léniniste par l'École de Francfort. {cite:wikipedia-roza-otunbayeva-en}
+Il a obtenu son diplôme de la faculté de philosophie de l'Université d'État de Moscou en 1972, et en 1975 a soutenu sa thèse en tant que candidat en sciences, qui était une critique du traitement de l'École de Francfort de dialectique marxiste-léniniste. {cite:wikipedia-roza-otunbayeva-en}
 
-Elle a enseigné la philosophie à l'Université nationale d'État kirghize de 1975 à 1981, avant de devenir chef de département avant d'entrer dans le Parti communiste en 1981. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
+Il a étudié la philosophie à l'Université nationale kirghize de 1975 à 1981, dirigeant le département avant de rejoindre le Parti communiste en 1981. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
 
-## Carrière soviétique et diplomatique
-En 1986, elle est devenue vice-présidente du Conseil des ministres de la RSS kirghize et simultanément ministre des Affaires étrangères, et de 1989 à 1992, elle a présidé le comité de l'UNESCO de l'URSS et a été vice-présidente du Conseil exécutif de l'UNESCO. {cite:wikipedia-roza-otunbayeva-en}
+## Voyage soviétique et diplomatique
+En 1986, il est devenu vice-Premier ministre de la République soviétique kirghize et simultanément ministre des Affaires étrangères. De 1989 à 1992, il a dirigé le Comité de l'UNESCO de l'Union soviétique et a été vice-président du Conseil exécutif de l'UNESCO. {cite:wikipedia-roza-otunbayeva-en}
 
-Le récit plus court de Britannica sur ces années décrit plutôt son service soviétique comme incluant une ambassade en Malaisie, un détail que l'article anglais plus long ne porte pas ; la différence est consignée plutôt que résolue. {cite:britannica-roza-otunbayeva}
+Les brèves notes de la Britannica sur ces années mentionnent en fait que ses services soviétiques comprenaient une ambassade en Malaisie, un détail non mentionné dans l'article anglais plus long ; ils notaient ces différences mais ne les résolurent pas. {cite:britannica-roza-otunbayeva}
 
-Après l'indépendance, elle a été ministre des Affaires étrangères du Kirghizistan et vice-première ministre en 1992, puis première ambassadrice aux États-Unis et au Canada de 1992 à 1994, de nouveau ministre des Affaires étrangères de 1994 à 1997, puis ambassadrice au Royaume-Uni de 1997 à 2002. {cite:wikipedia-roza-otunbayeva-en}
+Après l'indépendance, il a été ministre des Affaires étrangères et vice-Premier ministre du Kirghizistan en 1992, puis a été le premier ambassadeur aux États-Unis et au Canada de 1992 à 1994, à nouveau ministre des Affaires étrangères de 1994 à 1997, puis ambassadeur au Royaume-Uni de 1997 à 2002. {cite:wikipedia-roza-otunbayeva-en}
 
-De 2002 à 2004, elle a été représentante spéciale adjointe du Secrétaire général de l'ONU pour la Géorgie. {cite:wikipedia-roza-otunbayeva-en}
+De 2002 à 2004, il a été représentant spécial du Secrétaire général des Nations Unies en Géorgie. {cite:wikipedia-roza-otunbayeva-en}
 
 ## Opposition et Révolution des Tulipes
-En décembre 2004, elle a cofondé le mouvement Ata-Jurt et s'est séparée du président Askar Akayev, l'accusant de corruption et de népotisme ; son gouvernement a bloqué son mouvement dès les élections de 2005. {cite:wikipedia-roza-otunbayeva-en} {cite:britannica-roza-otunbayeva}
+En décembre 2004, il a participé à la fondation du mouvement Atagort et s'est séparé du président Askar Akayev, l'accusant de corruption et de favoritisme ; son gouvernement a empêché son mouvement de participer aux élections de 2005. {cite:wikipedia-roza-otunbayeva-en} {cite:britannica-roza-otunbayeva}
 
-Après la chute d'Akayev lors de la Révolution des Tulipes de mars 2005, elle a exercé la fonction de ministre des Affaires étrangères par intérim, mais le parlement a refusé d'approuver sa nomination et elle a perdu son poste en quelques mois. {cite:wikipedia-roza-otunbayeva-en} {cite:britannica-roza-otunbayeva}
+Après la chute d'Akayev lors de la Révolution des Tulipes en mars 2005, il a exercé la fonction de ministre des Affaires étrangères par intérim, mais le parlement a refusé d'approuver sa nomination, ce qui lui a entraîné la perte de son poste en quelques mois plus tard. {cite:wikipedia-roza-otunbayeva-en} {cite:britannica-roza-otunbayeva}
 
-Elle a remporté un siège au sein du Kégorku Kenesh en décembre 2007 à la tête du bloc social-démocrate et a dirigé l'opposition parlementaire de 2008 à 2010. {cite:wikipedia-roza-otunbayeva-en}
+Il a remporté un siège au parlement (Gögurko Keniş) en décembre 2007 en tant que chef du bloc social-démocrate et a dirigé l'opposition parlementaire de 2008 à 2010. {cite:wikipedia-roza-otunbayeva-en}
 
-## La Révolution d'avril et la présidence intérimaire
-Le 7 avril 2010, après des troubles sanglants au cours desquels l'article arabe compte plus de soixante morts, l'opposition a choisi Otunbaïeva pour diriger un gouvernement intérimaire ; Le président Kurmanbek Bakiyev a fui et a démissionné, quittant le pays via le Kazakhstan pour Minsk. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ar}
+## Révolution d'avril et gouvernement de transition
+Le 7 avril 2010, après des émeutes sanglantes au cours desquelles des articles arabes ont recensé plus de soixante morts, l'opposition l'a élu à la tête du gouvernement de transition ; Le président Gurbanbek Bakayev a fui, démissionné et a traversé le Kazakhstan jusqu'à Minsk. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ar}
 
-Elle a annoncé que son gouvernement dissoudrait le parlement, préparerait une nouvelle constitution et organiserait des élections démocratiques, jurant de ne pas répéter les erreurs de Bakiyev. {cite:wikipedia-roza-otunbayeva-ar}
+Il a annoncé que son gouvernement dissoudrait le parlement, rédigerait une nouvelle constitution et organiserait des élections démocratiques, promettant de ne pas répéter les erreurs de Baqaïev. {cite:wikipedia-roza-otunbayeva-ar}
 
-Un référendum constitutionnel, adopté avec plus de 90 % de soutien, a transformé le Kirghizistan en république parlementaire, et le 3 juillet 2010, elle a prêté serment en tant que présidente pour le reste de la transition, empêchée par la nouvelle constitution de se présenter aux élections de 2011. {cite:wikipedia-roza-otunbayeva-en}
+Lors d'un référendum constitutionnel, approuvé par plus de 90 %, le Kirghizistan est devenu une république parlementaire, et le 3 juillet 2010, il a été investi président pour le reste de la période transitoire, mais la nouvelle constitution l'a empêché de se présenter aux élections de 2011. {cite:wikipedia-roza-otunbayeva-en}
 
-Son mandat s'est terminé le 1er décembre 2011 — un passage du texte anglais indique le 31 décembre, mais son entrée en ouvrage, l'article en ourdou et la Britannica soutiennent tous le 1er décembre — et sa démission après l'élection d'Almazbek Atambaïev fut, selon les mots de Britannica, le premier transfert pacifique de pouvoir au Kirghizistan. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur} {cite:britannica-roza-otunbayeva}
+Son mandat a pris fin le 1er décembre 2011 — une section de l'article en anglais mentionne le 31 décembre, mais l'éditorial, l'article en ourdou et Britannica soutiennent tous le 1er décembre — sa démission après l'élection d'Almazbek Atambaïev, selon Britannica, a constitué le premier transfert pacifique de pouvoir au Kirghizistan. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur} {cite:britannica-roza-otunbayeva}
 
-## Les violences de juin 2010 et ses enquêtes
-Quelques semaines avant son asserment, des violences ethniques entre Kirghiz et Ouzbeks dans le sud ont tué plus de 400 personnes et détruit des milliers de maisons. {cite:wikipedia-roza-otunbayeva-en}
+## Violence de juin 2010 et enquête à son sujet
+Quelques semaines avant son investiture, des violences ethniques entre Kirghiz et Ouzbeks dans le sud ont tué plus de 400 personnes et détruit des milliers de maisons. {cite:wikipedia-roza-otunbayeva-en}
 
-La commission d'enquête internationale dirigée par Kimmo Kiljunen a condamné son gouvernement provisoire pour inaction et pour son incapacité à protéger la population, et Amnesty International a critiqué la réponse des autorités ; en mai 2011, son gouvernement a rejeté la conclusion de la commission selon laquelle des crimes contre l'humanité avaient été commis. {cite:wikipedia-roza-otunbayeva-en}
+La Commission internationale d'enquête dirigée par Kimo Kilgoonen a condamné son gouvernement intérimaire pour son inactivité et son incapacité à protéger la population, et Amnesty International a critiqué la réponse des autorités ; en mai 2011, son gouvernement a rejeté la conclusion de la commission selon laquelle des crimes contre l'humanité avaient été commis. {cite:wikipedia-roza-otunbayeva-en}
 
-L'OSCE a enregistré des déclarations décrivant des violences systématiques contre les quartiers ouzbeks, et l'affaire de l'activiste Azimjon Askarov a suscité de vives critiques : Askarov a affirmé devant le tribunal avoir été condamné sur ordre direct d'Otunbayeva, l'ancien procureur général Kubatbek Baibolov a déclaré aux enquêteurs que l'affaire était politiquement motivée et dirigée par elle, et le 31 mars 2016, le Comité des droits de l'homme de l'ONU a découvert des violations du Pacte international relatif aux droits civils et politiques dans son affaire, notamment la torture et des violations d'un procès équitable — toutes ces informations présentées ici comme l'article l'attribue. {cite:wikipedia-roza-otunbayeva-en}
+L'Organisation pour la sécurité et la coopération en Europe a enregistré des témoignages décrivant des violences systématiques contre les environnements ouzbeks, et l'affaire de l'activiste Azim Jan Askarov continuait d'être critiquée : Askarov a affirmé devant le tribunal avoir été condamné sur ordre direct d'Otunbayeva, et l'ancien procureur général Qobat Bek Beybulov a déclaré aux enquêteurs que l'affaire avait été politisée et dirigée par lui. Le 31 mars 2016, le Comité des droits de l'homme de l'ONU a conclu que des violations du Pacte international relatif aux droits civils et politiques avaient eu lieu dans son affaire, notamment des tortures et des violations d'un procès équitable — toutes citées ici selon l'article. {cite:wikipedia-roza-otunbayeva-en}
 
-L'article relate également les arrestations des partisans de Baryktabasov le 5 août 2010 avec des rapports attribués de torture, ainsi que l'accusation de Kamchybek Tashiev contre son chef de la sécurité suite à une attaque contre sa maison. {cite:wikipedia-roza-otunbayeva-en}
+L'article a également noté l'arrestation des partisans de Bariktabassov le 5 août 2010, ainsi que des rapports liant à la torture et aux accusations de Kamshibek Tashiyev contre le chef de la sécurité liées à l'attaque contre son domicile. {cite:wikipedia-roza-otunbayeva-en}
 
-Face à cela, Britannica lui attribue le mérite d'avoir en grande partie apaisé les troubles et apporté la stabilité au pays. {cite:britannica-roza-otunbayeva}
+Au contraire, Britannica a reconnu que le pays avait en grande partie apaisé les troubles et rétabli la stabilité nationale. {cite:britannica-roza-otunbayeva}
 
 ## Après la présidence
-En janvier 2012, elle a fondé l'Initiative Roza Otunbayeva, une fondation œuvrant dans l'éducation et le développement. {cite:wikipedia-roza-otunbayeva-en}
+En janvier 2012, elle a fondé l'Initiative Rosa Otunbayeva, une organisation engagée dans l'éducation et le développement. {cite:wikipedia-roza-otunbayeva-en}
 
-En 2022, elle est devenue la représentante spéciale du Secrétaire général de l'ONU pour l'Afghanistan et chef de la Mission d'assistance de l'ONU en Afghanistan, service dont l'article en anglais date de 2025 ; l'article en ourdou en parle encore au présent. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
+En 2022, il est devenu le représentant spécial du Secrétaire général de l'ONU en Afghanistan et chef de la mission d'assistance des Nations unies là-bas, un service dont les articles en anglais sont datés jusqu'en 2025 ; des articles en ourdou le discutent encore à ce jour. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
 
-Parmi ses distinctions figurent le Prix international des femmes de courage des États-Unis en 2011, la commanderie de la Légion d'honneur française, l'Ordre de l'Étoile polaire de Mongolie, ainsi qu'une place dans la liste 2011 de Newsweek et The Daily Beast des 150 femmes influentes. {cite:wikipedia-roza-otunbayeva-en}
+Parmi ses distinctions figurent le American International Women of Courage Award en 2011, la Légion d'honneur française avec le grade de Commandeur, l'Ordre de l'Étoile Polaire Mongole, ainsi qu'une place sur la liste des 150 femmes les plus influentes de Newsweek et The Daily Beast en 2011. {cite:wikipedia-roza-otunbayeva-en}
 
-## Positions et critiques
-Les positions et jugements de cette section sont ceux des sources citées, rapportés comme étant les leurs ; ils ne constituent pas le verdict du musée.
+## Position et critiques
+Les positions et décisions de cette section sont celles des sources citées, citées comme leurs propres décisions, et non celles du musée.
 
-L'évaluation de Britannica est qu'elle a stabilisé un pays en crise et présidé à son premier transfert pacifique de pouvoir, tandis que le dossier plus long de l'article anglais met en lumière les échecs attribués à son gouvernement en juin 2010 et dans l'affaire Askarov, exposés ci-dessus. {cite:britannica-roza-otunbayeva} {cite:wikipedia-roza-otunbayeva-en}
+Britannica a estimé qu'elle avait stabilisé le pays en crise et supervisé son premier transfert pacifique de pouvoir, tandis que les notes plus longues de l'article en anglais soulignaient les échecs attribués à son administration en juin 2010 et dans le cas Askarov présenté ci-dessus. {cite:britannica-roza-otunbayeva} {cite:wikipedia-roza-otunbayeva-en}
 
-## Croyance et affiliation
-Aucun article consulté ne nomme une religion pour Roza Otunbayeva, et la seule affirmation religieuse de Wikidata à son égard est une affirmation structurée unique de l'agnosticisme. {cite:wikipedia-roza-otunbayeva-en} {cite:wikidata-roza-otunbayeva}
+## Foi et sentiment d'appartenance
+Il n'existe aucun article révisé mentionnant la religion de Rosa Otunbayeva, et la seule affirmation de Wikidata à son sujet à son sujet est une preuve structurelle de conformité. {cite:wikipedia-roza-otunbayeva-en} {cite:wikidata-roza-otunbayeva}
 
-Une seule affirmation fondée sur des données structurées ne peut pas soutenir un segment de foi selon les règles de cette voie, et sa formation dans la philosophie marxiste soviétique est une biographie plutôt qu'une attestation de croyance dans un sens ou dans l'autre ; sa foi est indiquée comme inconnue dans les données. {cite:wikidata-roza-otunbayeva}
+Une seule affirmation structurelle ne constitue pas la preuve de cette règle de la route, et sa formation dans la philosophie marxiste soviétique est une biographie, non un témoignage de croyances dans quelque sens que ce soit ; par conséquent, ses croyances sont consignées dans des déclarations comme « inconnues ». {cite:wikidata-roza-otunbayeva}
 
 ## Vie personnelle
-Otunbayeva est divorcée et a deux enfants, et elle parle couramment kirghize, russe, anglais, allemand et français. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
+Otunbayeva est divorcée, a deux fils et parle couramment le kirghizistan, le russe, l'anglais, l'allemand et le français. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
 
 ## Références
-Les sources pour ce document sont l'article Wikipédia en anglais « Roza Otunbayeva » (révision 1378243999), l'article de Wikipédia arabe « روزا أوتونباييفا » (révision 76473823), l'article Wikipédia en ourdou « روتونبایوا » (révision 10977772), l'entrée de l'Encyclopaedia Britannica « Roza Otunbayeva » (publiée pour la première fois le 24 juin 2010), et l'élément Q485136 de Wikidata, tous enregistrés comme entités sources dans les données du musée et vérifiés le 25 octobre 2026.
+Les sources de cette note sont l'article Wikipédia en anglais « Roza Otunbayeva » (critique 1378243999), l'article Wikipédia arabe « Roza Otunbayeva » (critique 76473823), l'article Wikipédia en ourdou « Rosa Otunbayeva » (critique 10977772), l'entrée de l'Encyclopédie Britannica « Roza Otunbayeva » (publiée à l'origine le 24 juin 2010), ainsi que les éléments Q485136 Wikidata, tous listés comme entités sources dans les données du musée et vérifiés le 25 octobre 2026.
