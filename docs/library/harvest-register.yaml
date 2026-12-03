@@ -31939,6 +31939,21 @@ websites:
     - operator
     - card_counts
   # END websites:islamenc
+  # BEGIN websites:hadeethenc
+  - id: web-hadeethenc
+    title: HadeethEnc.com, Encyclopedia of Translated Prophetic Hadiths (Arabic edition and API v1)
+    site_url: https://hadeethenc.com/ar/home
+    licence: reuse allowed under seven conditions (no modification; name HadeethEnc.com; keep the version number and version information; send notes to the source; follow updates; no unsuitable advertisements), read on the English home page 2 Dec 2026; the museum republishes nothing, facts and own words only
+    lane: gh-harvest
+    completion: downloaded
+    state: Arabic edition 1.8.0 (updated 14 Oct 2026, 3,582 hadith, ids 1751 to 66541) read from the unchanged mirror github.com/Younes12345698/hadeethenc-mirror, not from the site; the site's API was called once (hadith 4801) and the home page once, 2 Dec 2026, to confirm the terms and that the mirror matches; matching to museum hadith passages in gh-harvest/tables/ on the harvest root
+    pages:
+    - {url: 'https://hadeethenc.com/en/home', taken: 'Terms and Policies dialog and the download list', date: '2026-12-02', lane: gh-harvest, state: read}
+    - {url: 'https://hadeethenc.com/api/v1/hadeeths/one/?language=ar&id=4801', taken: 'one API object, to compare with the mirror', date: '2026-12-02', lane: gh-harvest, state: read}
+    - {url: 'https://github.com/Younes12345698/hadeethenc-mirror', taken: 'whole repository (Excel files for 72 languages, API objects, category trees, tools), 393 MB, sources/github/Younes12345698/hadeethenc-mirror', date: '2026-12-02', lane: gh-harvest, state: downloaded}
+    unverified:
+    - whether the terms, written for translations, also bind the Arabic explanation (read cautiously: they do)
+  # END websites:hadeethenc
   # END websites
 
 datasets:
@@ -34190,4 +34205,57 @@ datasets:
     - {name: raw/checksums.sha256, bytes: 24873, date: '2026-10-11', sha256: 7d50ff24aa2a4230ddbaa670150a982e2194c839e52784c9be227ce1230d9f0b, note: '206 lines: Wikipedia, Wikidata, OpenITI, Met, Pleiades, GeoNames and basemap files'}
     completion: complete
     state_note: The sha256 values for files over 200 MB in this block are read from this file and were not recomputed in the register task.
+  # BEGIN datasets:gh-harvest
+  - id: gh-younes12345698-hadeethenc-mirror
+    title: Younes12345698/hadeethenc-mirror (unchanged copy of HadeethEnc.com, 72 languages)
+    kind: clone
+    source:
+      name: GitHub repository Younes12345698/hadeethenc-mirror, commit 429f7bd041246a943751121590287c7877b15372 (14 Oct 2026); upstream HadeethEnc.com
+      url: https://github.com/Younes12345698/hadeethenc-mirror
+    licence: none file; the repository says all rights belong to HadeethEnc.com and republishes under its terms (see web-hadeethenc)
+    lane: gh-harvest
+    location: sources/github/Younes12345698/hadeethenc-mirror/
+    acquisition: {method: 'git clone --depth 1, LFS skipped', date: '2026-12-02', by: gh-harvest}
+    used_by:
+      ledger:
+      - docs/delegation/gh-harvest-progress.md
+    completion: downloaded
+    state_note: inventory in gh-harvest/inventory/ on the harvest root; read through my own scripts (python3 -I), no cloned code run
+  - id: gh-younes12345698-hadith-books-data
+    title: Younes12345698/hadith-books-data (repackaging of fawazahmed0/hadith-api at df57907b, 10 collections, 54 editions)
+    kind: clone
+    source:
+      name: GitHub repository Younes12345698/hadith-books-data, commit b7424803d9131c341f4597d3bf9d938c7c2adbb0 (15 Oct 2026); upstream fawazahmed0/hadith-api (source/hadith-api-fawazahmed0)
+      url: https://github.com/Younes12345698/hadith-books-data
+    licence: upstream Unlicense; rights of text and translation owners not documented upstream
+    lane: gh-harvest
+    location: sources/github/Younes12345698/hadith-books-data/
+    acquisition: {method: 'git clone --depth 1', date: '2026-12-02', by: gh-harvest}
+    completion: downloaded
+    state_note: a duplicate of a registered upstream; ingest only from the upstream's own identifiers; the grade-by-scholar table (Abu Dawud, Tirmidhi, Nasai, Ibn Majah, Muwatta) is the one thing the museum does not yet hold
+  - id: gh-younes12345698-other-app-repos
+    title: Younes12345698 adhkar-audio-data (397 mp3), nearby-places-data (OSM tiles), pro-muslim-questions (rights reserved), pro-muslim-mushaf (604 SVG pages), pro-muslim-models (model README)
+    kind: clone
+    source:
+      name: GitHub account Younes12345698
+      url: https://github.com/Younes12345698
+    licence: per repository, see docs/delegation/gh-harvest-progress.md; nothing is ingested from these five
+    lane: gh-harvest
+    location: sources/github/Younes12345698/
+    acquisition: {method: 'git clone --depth 1', date: '2026-12-02', by: gh-harvest}
+    completion: downloaded
+    state_note: read for inventory only; the pro-muslim-questions clone is a bulk copy its owner's notice forbids and is proposed for deletion (docs/decisions/inbox/gh-harvest-pro-muslim-questions-clone.yaml)
+  - id: gh-islamhouse-api-and-dev
+    title: IslamHouse-API (30 repos, documentation only), islamhouse-dev (hadith-api, islamhouse-api), AbdelatefElshafei/Islamenc-Demo
+    kind: clone
+    source:
+      name: GitHub accounts IslamHouse-API (a user account, MIT), islamhouse-dev, and the third-party demo AbdelatefElshafei/Islamenc-Demo (no licence)
+      url: https://github.com/IslamHouse-API
+    licence: MIT covers repository code and documentation only; content is governed by the publisher's usage policy (see docs/delegation/gh-harvest-progress.md); the demo has no licence and nothing is taken from it
+    lane: gh-harvest
+    location: sources/github/IslamHouse-API/, sources/github/islamhouse-dev/, sources/github/AbdelatefElshafei/
+    acquisition: {method: 'git clone --depth 1, one at a time', date: '2026-12-02', by: gh-harvest}
+    completion: downloaded
+    state_note: the 30 IslamHouse-API repos hold only LICENSE and README (no data); they are signposts to the IslamHouse, QuranEnc and HadeethEnc APIs
+  # END datasets:gh-harvest
   # END datasets
