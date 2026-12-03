@@ -2,13 +2,13 @@
 id: person/suwayya-al-yamaniyya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/suwayya-al-yamaniyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/suwayya-al-yamaniyya.md}
 ---
 ## Ringkasan
-Suwaya adalah seorang wanita dari [[place/yemen|Yaman]], yang disebut [[person/ibn-al-jawzi|oleh Ibn al-Jawzi]] sebagai [[work/sifat-al-safwa|elit]] di antara para pemuja Yaman. {cite:sifat-al-safwa-tartusi-2012 p.415}
+Dia bersama seorang wanita dari [[place/yemen|Yaman]] Siapa itu [[person/ibn-al-jawzi|Ibn al-Jawzi]] Di antara perempuan religius di Yaman [[work/sifat-al-safwa|Karakteristik elit]]. {cite:sifat-al-safwa-tartusi-2012 p.415}
 
-## Dalam Kualitas Elit
-Diceritakan dari Abu Hisham, seorang pria dari Quraysh dari Banu Amir, bahwa dia datang kepada mereka dan tinggal di beberapa kamar mereka. Pada malam hari, dia mendengar dia meratap dan menghela napas. Dia mengirim budak perempuannya, dan dia melihatnya berdiri menghadap qibla, mengangkat kepalanya ke langit. {cite:sifat-al-safwa-tartusi-2012 p.415}
-Gadis budak itu mendengar dia berkomunikasi dengan Tuhannya: Dia menciptakan 'Sawia' dari tanah liat dan membanjirinya dengan rahmat-Nya dari satu keadaan ke keadaan lain, dan dia tunduk pada murka-Nya melalui dosa, lalu dia berseru dan jatuh, dan ketika mereka terbangun, mereka menemukan dia sudah mati. {cite:sifat-al-safwa-tartusi-2012 p.415}
-Penyelidik menyebutkan bahwa Kahala mengutip tulisan tersebut dalam 'A'lam al-Nisa' dari deskripsi elit. {cite:sifat-al-safwa-tartusi-2012 p.415}
+## Dalam deskripsi tentang Safavid
+Disebutkan dari Abu Hisham, seorang pria Quraisy dari Banu Amir, bahwa dia datang dan tinggal di salah satu rumah mereka; pada malam hari, dia mendengar isterinya dan terengah-engah, sehingga dia mengirim pembantunya, yang dilihatnya berdiri menghadap qibla dengan kepala terangkat ke langit. {cite:sifat-al-safwa-tartusi-2012 p.415}
+Dia mendengar pelayan itu berbicara kepada tuannya: Dia menciptakan "sawa" dari tanah liat dan memberinya berkah dari satu keadaan ke negara lain, sementara dia membuka dirinya pada dendam bersalah itu; kemudian dia berteriak dan jatuh, dan keesokan paginya mereka menemukannya mati. {cite:sifat-al-safwa-tartusi-2012 p.415}
+Editor mencatat bahwa Kahla membawanya dari buku ini ke *dunia perempuan*. {cite:sifat-al-safwa-tartusi-2012 p.415}

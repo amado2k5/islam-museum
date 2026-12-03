@@ -2,8 +2,8 @@
 id: person/salman-al-farisi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/salman-al-farisi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/salman-al-farisi.md}
 ---
 
 ## Ikhtisar
@@ -77,3 +77,6 @@ Di Levant, Salman melayani seorang uskup yang mendorong amal dan kemudian menimb
 Para pedagang dari suku Kalb membawanya sebagai imbalan atas ternaknya, lalu mengkhianatinya dan menjualnya sebagai budak di Wadi al-Qura. Seorang Yahudi dari Banu Qurayza membelinya dan membawanya ke Yathrib, di mana ia dikenal sebagai pohon palem di antara dua Hara. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:17:30} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:18:00} Saat ia bekerja di Ras Nakhlah, ia mendengar laporan dari seorang pria yang datang dari Mekah mengaku sebagai nabi. Ia memberinya kurma sebagai amal, lalu sebagai hadiah, dan ia melihat dua tanda itu. Kemudian ia melihat cincin di Al-Baqi' dan menciumnya sambil menangis. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:19:00} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:20:30} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:21:30} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:22:00} Nabi memintanya untuk menceritakan kisahnya kepada para sahabat, dan Al-Suwaidan mengatakan itu sampai kepada kita "dalam Sahih Muslim dan lainnya." {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:23:00} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:23:30}
 
 Nabi memerintahkannya untuk menulis, dan para Sahabat membantunya menyelesaikan tulisannya. Ia dipenjara oleh perbudakan dari Badr dan Uhud, dan ketika dibebaskan setelah tahun ketiga Hijrah, ia menyaksikan semua adegan setelahnya. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:24:00} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:24:30} Al-Suwaidan menyebutkan bahwa ia meninggal pada masa kekhalifahan Uthman, dan dikatakan usianya lebih dari seratus dua puluh tahun. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:25:00} Pelajaran terakhirnya: Siapa pun yang mencari ide sejati membutuhkan kriteria, mengujinya melalui pengalaman, bertanya kepada orang bijak, membacakan kepada para cendekiawan, dan melanjutkan penelitian. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:27:00}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyatakan bahwa Salman menyebut dirinya Salman dari Islam, dan asal-usulnya berasal dari para Majus Isfahan. Kartu tersebut menggambarkan dia sebagai orang yang kuat secara fisik, berpendapat yang sehat, dan mengetahui hukum. Dia membimbing umat Muslim menggali parit selama Pertempuran Konfederasi, yang menyebabkan perselisihan antara Muhajirun dan Ansar mengenai garis keturunannya. Nabi berfirman, 'Dia adalah salah satu dari kita, Ahl al-Bayt,' dan kematiannya diperkirakan pada tahun 36 {cite:islamenc 108/10189}.

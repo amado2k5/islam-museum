@@ -2,11 +2,11 @@
 id: person/taha-abd-al-baqi-surur
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/taha-abd-al-baqi-surur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/taha-abd-al-baqi-surur.md}
 ---
 ## Ikhtisar
-Taha ibn Abd al-Baqi Surur, dari keluarga Na'im, adalah seorang peneliti Mesir. Al-Zarkali menggambarkannya sebagai seorang yang cenderung Sufi dan menulis secara luas dalam jurnal-jurnal yang berkaitan dengan urusan Islam {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}. Dia meninggal di Kairo pada tahun 1382 H, yang bertepatan dengan tahun 1962 M, dan catatan tersebut tidak menyebutkan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}.
+Taha ibn Abd al-Baqi Surur, dari keluarga Al-Nu'aym, adalah seorang peneliti Mesir. Al-Zarkali mengatakan tentang dirinya bahwa ia condong ke arah Sufisme dan menulis secara luas di jurnal-jurnal yang berkaitan dengan urusan Islam {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}. Ia meninggal di Kairo pada tahun 1382 H / 1962 M; entri tersebut tidak menyebutkan tahun kelahirannya. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}.
 
 ## Karya-karyanya
-Al-Zarkali menyebutkan dari buku-buku cetaknya "Al-Ghazali" dan "Tokoh Sufi," keduanya kecil, serta "Di antara Tokoh Sufisme Islam," "Al-Hallaj," "Rabia al-Adawiyya," "Muhyiddin Ibn Arabi," "Abu Ubaidah Ibn al-Jarrah," dan "Al-Sha'rani dan Sufisme Islam" {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}. Entri ini singkat, sehingga ia tidak menyebutkan guru atau jabatannya.
+Di antara buku-bukunya yang diterbitkan adalah Asma al-Zarkali 'Al-Ghazali' dan 'Al-Khashiyya al-Sufiyyah' (Tokoh Sufi), keduanya kecil, 'Dari Dunia Ta'awuf Islam' (salah satu Sufisme Islam paling terkemuka), 'Al-Hallaj', 'Rabi' al-'Adawiyah', 'Muhyiddin ibn al-Arabi', 'Abu Ubaidah ibn al-Jarrah', dan 'al-Sha'rani dan Tafsir Islam' (al-Sha'rani dan Sufisme Islam). {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}. Entri ini singkat dan tidak menyebutkan guru atau posisi apa pun.

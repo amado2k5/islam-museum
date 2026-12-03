@@ -2,15 +2,15 @@
 id: person/satih-al-kahin
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/satih-al-kahin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/satih-al-kahin.md}
 ---
-## Ringkasan
-Satih al-Kahini adalah salah satu peramal Arab terkenal pada era pra-Islam. Al-Mas'udi menganggapnya sebagai salah satu peramal yang dikenal karena karakter yang mendistorsi, bersama Shaq, Samalqa, Zuba'a, Sadeif bint Homas, Tarifa, dan lainnya. {cite:muruj-al-dhahab p. 484}
+## Ikhtisar
+Satiya Al-Arraf adalah salah satu peramal Arab paling terkenal pada masa pra-Islam. Al-Mas'udi menganggapnya sebagai salah satu peramal yang dikenal dengan tubuh mereka yang cacat, bersama Al-Shaq, Al-Samlaqa, Al-Sadiq bint Hams, Tarifa, dan lainnya {cite:muruj-al-dhahab p. 484}.
 
-## Dari beritanya
-Narasi mengatakan bahwa hal pertama yang dia tebak adalah saat tidur dengan saudara-saudaranya, dan dia mengatakan pada Basil bahwa dia akan mengejutkan mereka di malam yang dingin, dan itu seperti yang dia katakan. {cite:muruj-al-dhahab p. 499-500}
+## Beberapa laporannya
+Laporan itu mengatakan hal pertama yang dia prediksi adalah saat tidur bersama saudara-saudaranya: dia meramalkan banjir yang akan mengejutkan mereka di malam yang dingin, dan itu terjadi seperti yang dia katakan {cite:muruj-al-dhahab p. 499-500}.
 
-Narasi menyebutkan bahwa ia menafsirkan sebuah penglihatan bersama Shaq oleh Tabi' al-Himyari, dan bahwa ia memiliki cerita bersama Abd al-Masih tentang penglihatan dua muwabhan dan getaran iwan. {cite:muruj-al-dhahab p. 499-500}
+Narator juga mengatakan bahwa ia dan Sheikh menafsirkan mimpi para tabib Himyarite, dan bahwa ia memiliki cerita bersama Abd al-Masih tentang mimpi para pedagang yang mengguncang aula istana {cite:muruj-al-dhahab p. 499-500}.
 
-Laporan-laporan ini dilaporkan oleh sumber dalam bentuk novel, dan sumber tambahan diperlukan untuk verifikasi.
+Ini adalah laporan yang dikirimkan oleh sumber dalam bentuk laporan, dan sumber tambahan diperlukan untuk verifikasi.

@@ -2,15 +2,15 @@
 id: person/shaghab-umm-al-muqtadir
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/shaghab-umm-al-muqtadir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/shaghab-umm-al-muqtadir.md}
 ---
-## Ringkasan
-Shaghab, ibu Khalifah [[person/al-muqtadir-billah|al-Muqtadir]], adalah orang Romawi, dan beberapa mengatakan Turki, namanya Gharib, dan beberapa mengatakan Shaghab. {cite:tarikh-khulafa-minhaj-1434 p. 585,589,591}
+## Ikhtisar
+Shaghab, ibu Khalifah [[person/al-muqtadir-billah|Al-Muqtadir]]. Dia berasal dari keturunan Bizantium, atau Turki, seperti yang dikatakan. Namanya adalah Gharib, atau Shagab {cite:tarikh-khulafa-minhaj-1434 p. 585,589,591}.
 
-## Beritanya
-Dia membuka marina dengan biaya tahunan sebesar tujuh ribu dinar. Dia merampas enam ratus ribu dinar pada malam penempatan putranya. {cite:tarikh-khulafa-minhaj-1434 p. 585,589,591}
+## Urusannya
+Dia mendirikan rumah sakit dengan biaya tujuh ribu dinar setiap tahun. Dia menjarah enam ratus ribu dinar pada malam putranya digulingkan {cite:tarikh-khulafa-minhaj-1434 p. 585,589,591}.
 
-Selama masa kekhalifahan [[person/al-qahir-billah|al-Qahir]], ia menyita dan memukulinya hingga meninggal dalam penderitaan. {cite:tarikh-khulafa-minhaj-1434 p. 597}
+Di Kekhalifahan [[person/al-qahir-billah|Kairo]] Hartanya disita dan dipukuli hingga ia meninggal dalam kesakitan {cite:tarikh-khulafa-minhaj-1434 p. 597}.
 
-Menurut Ibn al-Jawzi, ia disiksa dengan berbagai bentuk siksaan, dan ia sangat sedih ketika mendengar putranya telah dibunuh, dan ia meninggal sekitar tujuh bulan kemudian. {cite:muntazam-ibn-al-jawzi p. 545}
+Menurut Ibn al-Jawzi, ia mengalami penyiksaan dengan berbagai cara. Ia berduka ketika menerima kabar kematian putranya dan meninggal sekitar tujuh bulan setelahnya {cite:muntazam-ibn-al-jawzi p. 545}.

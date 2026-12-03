@@ -2,14 +2,13 @@
 id: person/tudmir
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/tudmir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/tudmir.md}
 ---
+## Ikhtisar
+Tudmir, penguasa wilayah Tudmir di al-Andalus, yang menjadi nama wilayah tersebut. Ibu kotanya adalah Orihuela. Al-Maqari menceritakan bahwa ia bertarung melawan Tariq dan mengorbankan dirinya, serta pedang itu menghancurkan sebagian besar rakyatnya {cite:nafh-tib-maqqari p.300}.
 
-## Ringkasan
-Kehancuran pemilik Kora adalah kehancuran di Andalusia, dan kota itu dinamai menurut Koura, dan alang-alangnya adalah Arboola. Al-Maqri menyebutkan bahwa ia melawan Tariq sebagai pengorbanan, dan pedang itu menghancurkan sebagian besar rakyatnya. {cite:nafh-tib-maqqari p.300}
+## Perdamaian
+Al-Maqri menceritakan bahwa ia mundur ke Orihuela bersama beberapa rekannya. Ia memerintahkan para wanita untuk meninggalkan rambut mereka dan membawa alang-alang di tembok dengan menyamar sebagai prajurit tempur. Ia kemudian berganti pakaian dan turun dengan aman di antara para Muslim sebagai utusan {cite:nafh-tib-maqqari p.300}.
 
-## Rekonsiliasi
-Al-Maqri menceritakan bahwa ia mencari perlindungan di Arbula bersama sejumlah kecil temannya, sehingga ia memerintahkan para wanita untuk membentangkan rambut dan membawa alang-alang di dinding dengan mengenakan pakaian tempur. Kemudian ia melepas pakaiannya dan turun dengan aman kepada umat Muslim seolah-olah ia adalah utusan. {cite:nafh-tib-maqqari p.300}
-
-Dia berdamai dengan mereka atas bangsanya sendiri, lalu dengan dirinya sendiri, dan dia mempercayai mereka, lalu memperkenalkan dirinya kepada mereka dan meyakinkan mereka untuk menepati janjinya, sehingga seluruh ranah kehancuran itu dipercayakan secara damai. {cite:nafh-tib-maqqari p.300}
+Ia membuat perdamaian atas nama rakyat tanahnya, lalu untuk dirinya sendiri, dan mengamankan mereka. Ia kemudian menyatakan dirinya dan membuat mereka melaksanakan perjanjiannya, dan seluruh wilayah Todmir menyerah melalui perjanjian {cite:nafh-tib-maqqari p.300}.

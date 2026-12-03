@@ -2,13 +2,13 @@
 id: person/sulayman-ibn-jammaz
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/person/sulayman-ibn-jammaz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/sulayman-ibn-jammaz.md}
 ---
 ## Ringkasan
 
-Abu al-Rabi’ Sulayman ibn Muslim ibn Jamaz al-Zuhri, orang yang mereka bebaskan dari Madinah, adalah salah satu perawi bacaan [[person/abu-jafar-al-qari|Abu Ja’far]] bersama dengan [[person/isa-ibn-wardan-al-hadhdha|Ibn Wardan]]. Ia meninggal tak lama setelah tahun 170 H. {cite:nashr-dahman-damascus-1345-v1 p. 189}
+Abu al-Rabi' Sulayman ibn Muslim ibn Jami' al-Zuri, Abduh al-Muharrar al-Madani, [[person/abu-jafar-al-qari|]] Ibn Wardan [[person/isa-ibn-wardan-al-hadhdha|Salah satu narator pembacaan Abu Ja'far dengan]] Ia adalah salah satu dari mereka. Ia meninggal tak lama setelah tahun 170 H. {cite:nashr-dahman-damascus-1345-v1 p. 189}
 
-## Statusnya
+## Status
 
-Ibn al-Jazari menggambarkannya sebagai seorang qari yang terkemuka, teliti, dan mulia, mahir dalam bacaan Abu Ja'far dan Nafi', dan bahwa ia menyampaikan bacaan tersebut langsung dari mereka. {cite:nashr-dahman-damascus-1345-v1 p. 189} Isma'il ibn Ja'far al-Ansari ([[person/ismail-ibn-jafar-al-ansari|biografinya]]) membacakan Al-Qur'an kepadanya, dan Isma'il juga membacakan Al-Qur'an kepada Nafi' dan Shaybah ibn Nasah. {cite:nashr-dahman-damascus-1345-v1 p. 183} {cite:nashr-dahman-damascus-1345-v1 p. 188}
+Ibn al-Jazari menggambarkannya sebagai Shivabar yang terhormat dan berpendidikan tinggi, pembaca yang mulia dan berniat baik dalam pembacaan Abu Ja'far dan Nafi, dan ia keliru mengutip tambahan ini dari mereka. {cite:nashr-dahman-damascus-1345-v1 p. 189} Ismail ibn Ja'far al-Ansari juga memberinya (otobiografi) [[person/ismail-ibn-jafar-al-ansari|]] Ishmael juga membacakan bacaan kepada Nafi dan Shaybah ibn Nasah. {cite:nashr-dahman-damascus-1345-v1 p. 183} {cite:nashr-dahman-damascus-1345-v1 p. 188}
