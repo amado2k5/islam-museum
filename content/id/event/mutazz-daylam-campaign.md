@@ -2,13 +2,13 @@
 id: event/mutazz-daylam-campaign
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/event/mutazz-daylam-campaign.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/mutazz-daylam-campaign.md}
 ---
-## Ringkasan
-Pada tahun 253 H, Khalifah [[person/al-mutazz|al-Mu'tazz Billah mengutus]] orang yang telah dibebaskannya, [[person/musa-ibn-bugha|Musa ibn Bugha al-Kabir]], kepada kaum Alid yang telah muncul di [[place/daylam|Daylam]] dan wilayah Tabaristan. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Pada tahun 253 H, Khalifah [[person/al-mutazz|Al-Mu'taz Billah]] Kirim editor [[person/musa-ibn-bugha|Musa bin Bughi yang Agung]] melawan Talibi yang muncul di antara [[place/daylam|Daylam]] Dan wilayah Tabarstan. {cite:futuh-buldan-maarif-1407}
 
 ## Kampanye
-Kaum Daylam berkumpul di sekitar seorang pria di antara mereka yang dikenal sebagai al-Kuki [[person/al-kawki|]]. Musa ibn Bugha menyerang kaum Daylam dan menembus jauh ke wilayah mereka, dan mereka melawannya, tetapi ia menimbulkan kerugian besar bagi mereka. Sumber tersebut menyatakan bahwa penindasannya sangat berat terhadap mereka dan serangannya semakin intensif. {cite:futuh-buldan-maarif-1407}
+Daylam berkumpul di sekitar salah satu dari mereka yang dikenal sebagai [[person/al-kawki|Al-Kawqi]]. Musa ibn Bugha menyerang Daylamite dan menembus jauh ke tanah mereka; mereka melawannya dan mengalahkan mereka. Sumber mengatakan beratnya sangat berat dan pukulannya yang keras sangat kuat. {cite:futuh-buldan-maarif-1407}
 
-Tanggal tersebut diambil dari pernyataan sumber, "Itu adalah tahun 253." Data tersebut tidak memberikan rincian tentang hasil kampanye setelahnya, dan ini memerlukan informasi tambahan.
+Tanggal diambil dari frasa sumber "Ini terjadi pada tahun 253." Data tidak memberikan rincian tentang hasil kampanye setelahnya, yang memerlukan sumber tambahan.

@@ -2,14 +2,14 @@
 id: event/mecca-flood-887
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/mecca-flood-887.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/mecca-flood-887.md}
 ---
-## Ringkasan
-Pada Dhu al-Qi'dah tahun 887 H, banjir datang di Mekah yang digambarkan oleh 'Shadharat al-Dhahab' sebagai sangat besar, berbeda dari apa pun yang pernah terdengar sebelumnya. Disebutkan bahwa sekitar seperempat rumah di Mekah hancur, dan di Masjidil Suci diizinkan untuk mencukur pintu Ka'bah, dan mereka yang meninggal di sana tidak dihitung kecuali oleh Allah. {cite:shadharat-dhahab p. 346}
+## Ikhtisar
+Pada Dhu al-Qida tahun 887 H, banjir datang ke Mekah yang disebut sebagai "Shadhara al-Dhahab" (Mata Air Emas), yang belum pernah terjadi sebelumnya. Dikatakan bahwa banjir menghancurkan sekitar seperempat rumah di Mekah, melewati Masjid Suci, mencapai pintu Ka'bah, dan tidak ada yang bisa menghitung siapa pun yang meninggal di sana kecuali Tuhan. {cite:shadharat-dhahab p. 346}
 
 ## Apa yang dikatakan sumber
-Deskripsi ini berasal dari sumber itu sendiri, dan merupakan perkiraan, bukan statistik. Tidak ada jumlah korban atau peringkat lingkungan yang terdampak dalam data, dan ini memerlukan sumber tambahan.
+Deskripsi ini adalah redaksi dari sumber itu sendiri dan merupakan perkiraan, tidak lebih dari itu. Data tidak memberikan angka untuk korban atau daerah terdampak yang memerlukan sumber tambahan.
 
 ## Sejarah
-Dhu al-Qi'dah 887 H, dan padanan Gregorian (sekitar 1482 M) adalah transformasi turunan. {cite:shadharat-dhahab p. 346}
+Dhu al-Qi'dah 887 H, dengan padanan Gregorian (sekitar 1482 M) berasal darinya. {cite:shadharat-dhahab p. 346}

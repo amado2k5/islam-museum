@@ -2,14 +2,14 @@
 id: event/mamun-campaign-in-rum-218
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/mamun-campaign-in-rum-218.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/mamun-campaign-in-rum-218.md}
 ---
-## Ringkasan
-Al-Mas'udi menceritakan bahwa [[person/abd-allah-al-mamun|al-Ma'mun]] menyerbu tanah Bizantium pada tahun 218 H, dan mulai membangun Tawana di mulut jalan dekat Tarsus. {cite:muruj-al-dhahab p.434-435}
+## Ikhtisar
+Al-Masoudi menceritakan bahwa [[person/abd-allah-al-mamun|Al-Ma'mun]] Ia menyerbu wilayah Bizantium pada tahun 218 H, setelah pembangunan benteng Al-Tuwana dimulai di muara jalur di sisi yang menghadap Tarsus. {cite:muruj-al-dhahab p.434-435}
 
-## Rasul Raja Roma
-Raja Bizantium mengirim utusan di Al-Budaidun untuk memberinya pilihan antara mengembalikan pengeluarannya, membebaskan setiap tawanan Muslim, atau mengembalikan apa yang telah dihancurkan oleh Kekristenan. Al-Ma'mun berdoa dua rak'ah dan berdoa untuk petunjuk, dan ia mengembalikan ketiganya, mengatakan bahwa tidak ada yang menghalangi dirinya dan raja kecuali pedang. {cite:muruj-al-dhahab p.434-435}
+## utusan raja Bizantium
+Raja Bizantium mengirim utusan dengan pesan yang memberinya pilihan untuk membayar pengeluarannya, membebaskan setiap tahanan Muslim, atau membangun kembali apa yang telah dihancurkan oleh Kekristenan. Al-Ma'mun berdoa dua unit doa dan memohon petunjuk kepada Tuhan, lalu mengulangi tiga syarat itu, mengatakan bahwa tidak ada apa pun antara dia dan raja kecuali pedang. {cite:muruj-al-dhahab p.434-435}
 
 ## Penaklukan dan kematian
-Ia merebut lima belas benteng, lalu berkemah di Ain al-Budaidun, di mana ia meninggal. {cite:muruj-al-dhahab p.434-435}
+Ia merebut lima belas benteng, lalu berkemah di mata air Badui, di mana ia meninggal. {cite:muruj-al-dhahab p.434-435}

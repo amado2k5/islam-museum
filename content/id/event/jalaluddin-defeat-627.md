@@ -2,14 +2,14 @@
 id: event/jalaluddin-defeat-627
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/jalaluddin-defeat-627.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/jalaluddin-defeat-627.md}
 ---
-## Ringkasan
-Pada Ramadan tahun 627 H, para lawan Jalal al-Din al-Khwarizmi membubarkan pasukannya, seperti yang diceritakan oleh Ibn al-Imad. {cite:shadharat-dhahab p.127}
+## Ikhtisar
+Pada Ramadan 627 H, musuh Jalal al-Din al-Khwarizmi membubarkan pasukannya, seperti yang diceritakan oleh Ibn al-Imad. {cite:shadharat-dhahab p.127}
 
-## Berita
-Rakyat Levant dan lainnya takut pada Khwarizmian, sehingga mereka setuju untuk melawan Jalal al-Din, menemuinya di Ramadan, menghancurkannya, dan menyerbu pasukannya. Dia melarikan diri ke Khilat dengan tujuh jiwa, lalu ke Azerbaijan. {cite:shadharat-dhahab p.127}
+## Akun
+Rakyat Suriah dan lainnya takut pada Khwarazmian, dan mereka sepakat untuk berperang melawan Jalal al-Din. Mereka bertemu dengannya di Ramadan, mengalahkannya, dan menjarah kampnya. Ia melarikan diri ke Khalat bersama tujuh orang, lalu ke Azerbaijan. {cite:shadharat-dhahab p.127}
 
-## Rekonsiliasi
-Jalal al-Din mengirim surat kepada Raja al-Ashraf untuk mencari perdamaian, dan Khalat berhasil diamankan. Ibn al-Imad melaporkan dari al-Muwaffaq Abd al-Latif bahwa Khwarizmiyya dikalahkan dengan sedikit persediaan. {cite:shadharat-dhahab p.127}
+## Perdamaian
+Jalal al-Din mengirim surat kepada Raja al-Ashraf untuk meminta perdamaian, dan Khalat memperoleh keselamatan. Ibn al-Imad melaporkan dari al-Muwafaq Abd al-Latif bahwa Khwarazmian dikalahkan dengan sedikit persediaan. {cite:shadharat-dhahab p.127}
