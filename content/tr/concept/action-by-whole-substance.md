@@ -2,11 +2,11 @@
 id: concept/action-by-whole-substance
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/action-by-whole-substance.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/action-by-whole-substance.md}
 ---
 ## Özet
-Özünde ajan, içinde bulunduğu özgün formdaki etkendir, tarzıyla değil. Bu biçim ruh halinden sonra ortaya çıkar; sıcaklık, soğuk, nem veya kuruluktan değil, renk, koku ve nefese benzer. İbn Sina bu eyleme madde kümesi olarak adlandırılır; yani tür biçiminde, dört nitelikten veya onlardan kaynaklanan ruh halinden değil {cite:canon-ibn-sina-print-v1 p.132}.
+Özünde hareket eden şey, onu olduğu şey yapan özel biçimde etki eder, bir tanım olarak değil. Bu biçim doğadan doğadan doğaya bağlıdır; sıcaklık, soğuk, nem ya da kuruluktan değil, renk, koku ve ruha benzer. İbn Sünnet bu eyleme tüm maddeler tarafından, yani tipin formu olarak adlandırır, dört özellik veya ondan kaynaklanan ruh hali ile değil {cite:canon-ibn-sina-print-v1 p.132}.
 
-## Uygun ve sürgünde
-Örnekler arasında manyetizmadaki çekim gücü ve her hayvan ile bitkinin mizaçtan kaynaklanan doğası verilebilir. İnsan vücudu üzerindeki etkisi, epilepsiyi nötralize etmedeki şakayık kadar uygun olabilir ya da insan özünün yıkıcı gücü gibi ters etki yaratabilir {cite:canon-ibn-sina-print-v1 p.132}.
+## Faydalı ve zararlı
+Örnekler arasında manyetik çekim ve belirli bir özelliği kazanan her hayvan ve bitki türünün doğası verilebilir. İnsan vücudu üzerindeki etkisi, şakayıkların epilepsisini önlemek gibi faydalı olabilir ya da insan maddesini bozan akonitin gücü gibi zararlı olabilir {cite:canon-ibn-sina-print-v1 p.132}.

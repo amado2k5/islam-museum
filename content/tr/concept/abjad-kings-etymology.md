@@ -2,13 +2,13 @@
 id: concept/abjad-kings-etymology
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/abjad-kings-etymology.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/abjad-kings-etymology.md}
 ---
-## Özet
-El-Mes'udi, deve mektuplarının, devenin hesaplamasının etrafında döndüğü yirmi dokuz harften oluştuğunu, Şuayb halkının Banu el-Mahdh ibn Jandal ibn Ya'sab ibn Madyan'dan sonra geldiğini anlatır. {cite:muruj-al-dhahab p.459}
+## Genel Bakış
+El-Mes'udi, yirmi dokuz harften oluşan ve harf değerlerinin (toplamının toplamı) hesaplanmasına dayanan Abjad mektuplarının, Şuayb halkının krallarının adını Banu al-Mahd ibn Jandal ibn Yasab ibn Midian'dan aldığını anlatır. {cite:muruj-al-dhahab p.459}
 
 ## İsimler
-Abjad, Hicaz'da Mekke ve çevresinin kralıydı. Huz ve Hati, Taif'in toprakları ve Najd ile bağlantısı olan Waj diyarında krallardı. Ayrıca Midyan'ın kralları Su'fas ve Qarshat ile birlikte hüküm sürdü ve Mısır topraklarında da denir. {cite:muruj-al-dhahab p.459}
+Abjad, Hicaz döneminde Mekke ve çevresinin kralıydı. Hawaz, Hati ve Hati, Taif ve ona bağlı Najd toprakları olan Al-Waj topraklarında iki kraldı. Kalman, Safas ve Karashat Midyan'ın krallarıydı ve Mısır topraklarında oldukları söylenir. {cite:muruj-al-dhahab p.459}
 
-Al-Mas'udi, mektuplarda bu ifadenin dışında başka ifadeler olduğunu belirtir ve buradaki veriler bunları belirtmez.
+El-Mes'udi, mektupların dışında başka anlatımlar da olduğunu ve bunların buradaki kayıtlarda netleştirilmediğini belirtir.

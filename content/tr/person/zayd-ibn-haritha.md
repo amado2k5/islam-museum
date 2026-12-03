@@ -2,8 +2,8 @@
 id: person/zayd-ibn-haritha
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/zayd-ibn-haritha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/zayd-ibn-haritha.md}
 ---
 
 ## Genel Bakış
@@ -53,6 +53,9 @@ Peygamber'in yolculuğunda birlikteydi [[event/journey-to-taif|Taif]] Kendini ta
 
 ## Borçlu Gizliliği
 İbn Hisham, Fatimah bint al-Huseyn'den Peygamber'in Zeydi'yi Ali'nin özgür adamı ve kardeşi zamiriyle Midyan'a gönderdiğini rivayet eder. Mina halkından bir esir aldı, böylece satıldılar ve aralarında ayrıldılar. Peygamber şöyle dedi: Onları sadece hepsini satın; bakınız [[event/sariyya-of-zayd-to-madyan|Gizlilik]]. {cite:ibn-hisham-saqqa 4/284}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Kalbi'nin İslam öncesi dönemde genç bir çocuğu kaçırdığı belirtilir; bu yüzden Hatica'nın onu satın alıp evlendikten sonra Peygamber'e hediye ettiği belirtilir. Peygamber onu İslam'dan önce evlat edindi, özgürleştirdi ve babasının teyzesiyle evlendirdi. İnsanlar ona Zeyd ibn Muhammed demeye devam etti; evlat edinilenlerin atalarına atfedilmesini emreden bir ayete kadar; onu İslam'ın en eski sahabeleri arasında saydı ve Peygamber'in onu gizlice göndermediği, sadece emrederek gönderdiği belirtildi. {cite:islamenc 108/10177}.
 
 ## Tomurcuklar için
 Zeyd bin Haritha, Peygamber'in en sevilen kişilerinden biri ve ona inanan ilk kişiydi. Çocukken yakalandı, ancak Hatice onu satın aldı ve Peygamber'e hediye etti; Peygamber onu bir süre özgür bırakıp evlat edindi, ta ki Kur'an evlat edinmeyi yasaklayana kadar. Zeyd, daha iyi olduğunda ailesine dönmeyi reddetti ve Peygamber'in yanında kalmayı tercih etti; 629 yılında Mu'tah'ta şehit edildi.

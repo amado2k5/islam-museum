@@ -2,13 +2,13 @@
 id: person/yahya-ibn-al-mubarak-al-yazidi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/yahya-ibn-al-mubarak-al-yazidi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/yahya-ibn-al-mubarak-al-yazidi.md}
 ---
-## Özet
+## Genel Bakış
 
-Ebu Muhammed Yahya ibn el-Mübarek ibn el-Muhira el-Yezidi, [[person/abu-amr-ibn-al-ala|Ebu Amr ibn al-Ala'nın yoldaşı]] ve onun ayetinin anlatıcısıdır. 202 Hicri yılında, yetmiş dört yaşında vefat etti ve doksan yaşını aştığı söylenir. {cite:nashr-dahman-damascus-1345-v1 p. 144}
+Ebu Muhammed Yahya ibn el-Mübarek bin el-Muhira el-Yezidi sahabelerden biriydi [[person/abu-amr-ibn-al-ala|Ebu Amr bin el-Alaa]] Ve okumasını aktardı. 202 Hicri yılında, yetmiş dört yaşında, başka bir rapora göre doksan yaşından büyük yaşta vefat etti. {cite:nashr-dahman-damascus-1345-v1 p. 144}
 
 ## Ona öğret
 
-İbn el-Cezeri, onun güvenilir, etkili, etkili ve dil-edebiyat imamı olduğunu söyler; öyle ki, özellikle Ebu Amr'den kendi bedeninden on bin sayfa dikte ettiği söylenir, ayrıca El-Halil ve diğerlerinden aldıkları da vardır. {cite:nashr-dahman-damascus-1345-v1 p. 144} [[person/abu-umar-al-duri|El-Duri]] ve [[person/abu-shuayb-al-susi|el-Susi, ondan]] Ebu Amr'in okumasını öğrenmişlerdir. {cite:nashr-dahman-damascus-1345-v1 p. 142} Onun soyundan Muhammed ibn el-Abbas el-Yazidi gelmiştir; müzede bağımsız bir kayıt olan bir diğer kişi [[person/al-yazidi-muhammad|Muhammed ibn el-Abbas el-Yazidi]].
+İbn el-Cezeri onu güvenilir, bilgili, etkili ve lehçe ile mektuplarda imam olarak tanımlar; öyle ki, sadece Ebu Amr'den on bin sayfa hafıza dikte ettiği söylenir; ayrıca El-Halil ve diğerlerinden aldığı anıların yanı sıra on bin sayfa hafıza dikte ettiği söylenir. {cite:nashr-dahman-damascus-1345-v1 p. 144} Ondan [[person/abu-umar-al-duri|Lig]] و [[person/abu-shuayb-al-susi|Soussi]] Abu Amr'in okumasını yaptı. {cite:nashr-dahman-damascus-1345-v1 p. 142} Müzenin daha sonraki bir Yezidi adamın ayrı bir kaydı vardır, [[person/al-yazidi-muhammad|Muhammed bin el-Abbas el-Yezidi]].

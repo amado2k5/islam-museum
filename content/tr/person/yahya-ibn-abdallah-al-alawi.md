@@ -2,8 +2,8 @@
 id: person/yahya-ibn-abdallah-al-alawi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/yahya-ibn-abdallah-al-alawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/yahya-ibn-abdallah-al-alawi.md}
 ---
 ## Genel Bakış
 Yahya ibn Abdullah ibn Hasan al-Alawi, iki Hasan al-'Ilad âliminden biridir. Al-Suyuti, Abdullah ibn Mus'ab al-Zubayri'nin el-Reşid nezdindeki itibarını zedelediğini ve onu direnmeye çağırdığını belirtir. Yahya, onu el-Reşid'in önünde meydan okudu ve el-Zubeyri aynı gün öldü. O, [[event/yahya-zubayri-mubahala|Mubhala]] {cite:tarikh-khulafa-minhaj-1434 p.460-461}.

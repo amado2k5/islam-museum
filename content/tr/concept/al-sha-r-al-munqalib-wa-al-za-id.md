@@ -2,14 +2,14 @@
 id: concept/al-sha-r-al-munqalib-wa-al-za-id
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/al-sha-r-al-munqalib-wa-al-za-id.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/al-sha-r-al-munqalib-wa-al-za-id.md}
 ---
 
-## Batık tüylerin tedavi yüzleri
+## Ters göz kırpma için beş yöntem
 
-Genel olarak, ters saçların tedavisi beş aşamadan biridir: yapıştırma, ütüleme, iğne birleştirme, göz kapağının kesilip koparılması yoluyla kısaltılması. (Her yüzün yapılması ve onun için kullanılanlar aktarılmaz) {cite:canon-ibn-sina-print-v2 p.200}
+Kısacası, ters kırpma tedavisi beş yöntemden biridir: yapışma, ütüleme, iğne ipliklemesi, kapak kesme ve çekmenin önlenmesi (her yöntemin zanaatı ve kullanımıyla ilgili yöntemler tekrarlanmaz). {cite:canon-ibn-sina-print-v2 p.200}
 
-## fazla saç
+## Fazla deri
 
-Fazla saç, göz kapaklarında biriken kötü bir leke olan aşırı nemden kaynaklanır. Tedavisi, vücut, baş ve gözlerin arındırılması, ardından özellikle gözyaşı veya humor belirtisi varsa göz kapağını keskin bir sürme ile arındırmaktır. İyileşmezse, büyümesini önlemek için bitkisini kaplamak ve yolma ile tedavi edilir (ve kohl, safra kesesi, kan ve bileşiklerin isimleri aktarılmaz, bazılarına Kur'an'ın bunu doğrulamadığı söylenir) {cite:canon-ibn-sina-print-v2 p.201}
+Aşırı kirpik, göz kapaklarında çok fazla kötü nem birikmesinden kaynaklanır. Tedavisi, bilinen şekilde vücut, baş ve gözlerin temizlenmesi, ardından özellikle gözyaşı veya humoral semptomlar durumunda göz kapağını akut kolera ile temizlemektir; bu işe yaramazsa, tedavi, köküne uygulanarak yeniden büyümeyi önlemek için koparılır (kolon, bileşik ve bileşiklerin isimleri tekrarlanmaz, kitapta da deneyin doğrulamadığı belirtilir). {cite:canon-ibn-sina-print-v2 p.201}
