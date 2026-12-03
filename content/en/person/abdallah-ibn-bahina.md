@@ -10,7 +10,7 @@ Abdallah ibn Malik ibn al-Qashib ibn Jundab, Abu Muhammad, a Companion known as 
 
 ## In Ibn al-Athir: Usd al-ghaba
 
-Ibn al-Athir gives an entry to Abd Allah ibn Bahina and says that Bahina was his mother, Bahina daughter of al-Harith ibn al-Muttalib ibn Abd Manaf, though it is said that she was of the Azd. He says that his father was Malik ibn al-Qashb al-Azdi, of Azd Shanu'a, that he was an ally of Banu al-Muttalib ibn Abd Manaf and had companionship with the Prophet, and that he is sometimes named after both parents as Abd Allah ibn Malik ibn Bahina. {cite:usd-ghaba vol. 3 p. 79}
+Ibn al-Athir gives an entry to Abd Allah ibn Bahina and says that Bahina was his mother, Bahina daughter of al-Harith ibn al-Muttalib ibn Abd Manaf, though it is said that she was of the Azd. He says that his father was Malik ibn al-Qashb al-Azdi, of Azd Shanu'a, that he was an ally of Banu al-Muttalib ibn Abd Manaf and had companionship with the Prophet, and that he is sometimes named after both parents as Abd Allah ibn Malik ibn Bahina. {cite:usd-ghaba vol. 3 p. 79} His father's line in Ibn al-Athir has no "Jundab", which the summary above, from the Kuwaiti encyclopaedia, includes. {cite:usd-ghaba vol. 3 p. 79}
 
 He gives his kunya as Abu Muhammad and describes him as a devout and virtuous man who fasted continually and lived at Batn Rim, thirty miles from Medina. {cite:usd-ghaba vol. 3 p. 79}
 

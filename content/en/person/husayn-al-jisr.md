@@ -10,7 +10,7 @@ provenance: { generated_by: "Claude Code subagent (prose-gaps person) from rente
 Husayn ibn Muhammad al-Jisr al-Tarabulusi (d. 1909 CE), a man of learning from Tripoli in Syria, where he was born and died. {cite:al-aalam}
 
 ## His works
-Al-Zirikli mentions his "Riyad Tarabulus" in ten volumes, in which he collected his articles; "Asira Muhadhdhab al-Din", which is a narrative; "Al-Kawakib al-Durriyya" in literature; and "Al-Risala al-Hamidiyya on the reality of the Islamic religion". {cite:al-aalam}
+Al-Zirikli mentions his "Riyad Tarabulus" in ten volumes, in which he collected his articles; "Al-Kawakib al-Durriyya" in literature; and "Al-Risala al-Hamidiyya on the reality of the Islamic religion". {cite:al-aalam}
 
 ## In al-Zirikli: al-A'lam
 Al-Zirikli gives an entry to Husayn ibn Muhammad ibn Mustafa al-Jisr, dates his life 1261 to 1327 AH (1845 to 1909 CE), and describes him as a scholar of fiqh and literature, from a family of learning in Tripoli, Syria, who wrote much verse. He says that he was born and educated in Tripoli, travelled to Egypt and entered al-Azhar in 1279 AH, staying until 1284 AH, and that he returned to Tripoli, where he was the foremost man of his time in knowledge and standing, and died there. {cite:al-aalam vol. 2 p. 258}

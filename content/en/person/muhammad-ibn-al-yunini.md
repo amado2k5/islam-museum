@@ -6,7 +6,7 @@ translators: [ai]
 provenance: { generated_by: "Claude Code subagent (prose-gaps person) from rented-server draft", model: claude-sonnet-5-5, run: prose-gaps-vast-11, source: "Ibn al-Imad, Shadharat al-dhahab (extracted text)" }
 ---
 ## Summary
-Muhammad ibn al-Yunini, son of the pious shaykh Asad al-Sham 'Abd Allah al-Yunini, was born in 602, memorized the Qur'an, studied jurisprudence and letters, and surpassed his peers in learning and piety. He settled at Baalbek until his father died, then succeeded him in teaching and preaching. He died in Rajab 651 and was buried at Bab al-Faradis. {cite:shadharat-dhahab p. 261}
+Muhammad ibn al-Yunini, son of the great shaykh 'Abd Allah al-Yunini, succeeded his father in the shaykhate at Baalbek for a time; he was an ascetic, devout, humble man of great standing. He died in Rajab 651. {cite:shadharat-dhahab p. 261}
 
 ## In Ibn al-Imad: Shadharat al-dhahab
 

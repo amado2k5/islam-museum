@@ -14,4 +14,7 @@ Al-Maqri, Al-Nasir'in inşaata kendini adadığını ve El-Zehra şehrini inşa 
 
 Al-Maqri, Al-Nasir'in Al-Mundhir'e kızgın olduğunu ve Cuma namazını arkasından yapmayacağına yemin ettiğini, ancak oğlu ondan yargı istediğinde onu kovmayı reddettiğini, kendisi gibi bir aracı dindarlık ve samimiyetle kaybettiği için Tanrı huzurunda utandığını söylediğini belirtir. {cite:nafh-tib-maqqari p. 606-607}
 
-Not: Müzenin bu kişi için başka bir girişi var, [[person/mundhir-ibn-said-al-balluti|Mundhir bin Saeed Al-Balouti]], ve her ikisi de birleşme için gözden geçirilmelidir.
+## 336 H. yılında Konstantiniyye elçilerinin gelişi
+Mundhir ibn Sa'id al-Baluti, el-Nasir döneminde Kordoba hakimi ve hatipidir. Al-Maqri, al-Nasir'in 336 Hicri yılında İstanbul hükümdarının elçilerinin gelişini kutladığını ve vaizlere vaaz vermelerini emrettiğini, ancak vaizlerin kekelediğini anlatır. Mundhir hazırlıksız ayağa kalktı, bir konuşma yaptı ve kendi doğaçlama ettiği uzun şiirler okudu. {cite:nafh-tib-maqqari p. 401}
+
+El-Maqri, insanların onun statüsüne hayran kaldığını, El-Nasir'in ona hayran olduğunu ve daha sonra yargıç olarak atadığını belirtir. O günkü vaazının İbn Hayyan ve diğerlerinin kitaplarında aktarıldığını ekler. {cite:nafh-tib-maqqari p. 401}

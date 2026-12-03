@@ -6,7 +6,7 @@ translators: []
 provenance: { generated_by: "Claude Code subagent (prose-gaps person) from rented-server draft", model: claude-sonnet-5-5, run: prose-gaps-vast-11, source: "ابن العماد، شذرات الذهب ⁦(نص مستخرج)⁩" }
 ---
 ## موجز
-جمال الدين محمد بن بوري أمير دمشق؛ تولى الإمارة بعد مقتل أخيه محمود سنة ثلاث وثلاثين فدامت إمارته عشرة أشهر، وتوفي في شعبان سنة أربع وثلاثين وخمسمائة فتولى بعده أبق. {cite:shadharat-dhahab p. 583, 586}
+جمال الدين محمد بن بوري أمير دمشق؛ ولي دمشق عشرة أشهر، وتوفي في شعبان سنة أربع وثلاثين وخمسمائة فأقيم بعده ابنه أبق. {cite:shadharat-dhahab p. 583, 586}
 
 ## عند ابن العماد: «شذرات الذهب»
 

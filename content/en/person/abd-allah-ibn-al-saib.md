@@ -10,7 +10,7 @@ Abd Allah ibn al-Sa'ib ibn Abi al-Sa'ib Sayfi ibn Abid, Abu Abd al-Rahman, of th
 
 ## In Ibn al-Athir: Usd al-ghaba
 
-Ibn al-Athir gives an entry to Abd Allah ibn al-Sa'ib ibn Abi al-Sa'ib and states that the name of Abu al-Sa'ib was Sayfi ibn A'idh ibn Abd Allah ibn Umar ibn Makhzum; he calls him al-Qurashi al-Makhzumi, the reciter (qari'). He says that the people of Mecca took the recitation from him, that Mujahid and other Meccan reciters read to him, and that he lived in Mecca and died there shortly before Abd Allah ibn al-Zubayr was killed. {cite:usd-ghaba vol. 3 p. 150}
+Ibn al-Athir gives an entry to Abd Allah ibn al-Sa'ib ibn Abi al-Sa'ib and states that the name of Abu al-Sa'ib was Sayfi ibn A'idh ibn Abd Allah ibn Umar ibn Makhzum; he calls him al-Qurashi al-Makhzumi, the reciter (qari'). He says that the people of Mecca took the recitation from him, that Mujahid and other Meccan reciters read to him, and that he lived in Mecca and died there shortly before Abd Allah ibn al-Zubayr was killed. {cite:usd-ghaba vol. 3 p. 150} The Kuwaiti encyclopaedia prints the name of his grandfather as "Abid" where Ibn al-Athir gives "A'idh". {cite:usd-ghaba vol. 3 p. 150}
 
 He gives one saying that he was the client (mawla) of Mujahid and another that the client of Mujahid was Qays ibn al-Sa'ib, and he notes that Ibn Kathir read the Qur'an to Mujahid and Mujahid read it to Abd Allah ibn al-Sa'ib. {cite:usd-ghaba vol. 3 p. 150}
 

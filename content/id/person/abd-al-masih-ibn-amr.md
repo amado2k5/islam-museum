@@ -12,5 +12,5 @@ Abd al-Masih ibn Amr ibn Qays ibn Hayyan ibn Buqayla, yang bernama Buqayla al-Ha
 ## Negosiasi untuk Orang-Orang yang Bingung
 Al-Baladhuri sudah tua ketika ia pergi kepada Khalid ibn al-Walid untuk bernegosiasi dengan rakyat al-Hirah, yang memicu dialog terkenal di antara mereka. Mereka sepakat untuk membayar seratus ribu dolar setiap tahun, yang merupakan jumlah pertama yang dibawa ke Madinah dari Irak pada tahun 12 H. {cite:futuh-buldan-maarif-1407 p.339} Lihat [[event/conquest-of-al-hira|Fath al-Hirah]].
 
-## Catatan untuk Peneliti
-- Dia mungkin penulis yang sama [[person/abd-al-masih-ibn-buqayla|dari halaman 'Abd al-Masih ibn Baqila]], atau pengulangnya; halaman itu perlu ditinjau.
+## Signifikansinya bagi tanah Kufa
+Al-Baladhuri menceritakan bahwa Sa'd datang dan menyuruhnya membimbingnya ke sebuah tanah yang turun dari padang gurun dan menjulang di atas Mabaq, sehingga ia menunjuk ke tempat Kufa saat ini, yang disebut Suristan. {cite:futuh-buldan-maarif-1407 p.388}

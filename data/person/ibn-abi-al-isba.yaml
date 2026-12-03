@@ -1,12 +1,20 @@
 id: person/ibn-abi-al-isba
 class: person
+aliases: [person/ibn-abi-al-isba-zaki-al-din]   # the same Abd al-Azim ibn al-Wahid ibn Zafir (d. 654 AH) filed twice (al-Zirikli, al-A'lam vol. 4 p. 30, and Mawsu'at A'lam al-Ulama wa-l-Udaba); merged 2 Dec 2026 on a research decision, the old id still resolves
 label:
   ar: "ابن أبي الإصبع"
   en: "Ibn Abi al-Isba'"
   es: "Ibn Abi al-Isba'"
   fr: "Ibn Abi al-Isba'"
   ur: "ابن ابی اصبہ"
-roles: [scholar]
+names:
+  - { kind: full, lang: ar, value: "عبد العظيم بن عبد الواحد بن ظافر" }
+  - { kind: kunya, lang: ar, value: "أبو محمد" }
+  - { kind: laqab, lang: ar, value: "زكي الدين" }
+  - { kind: nisba, lang: ar, value: "المصري" }
+roles: [writer, scholar]
+traditions: [sunni]
+themes: [literature]
 gender: male
 summary:
   ar: "عبد العظيم ابن أبي الإصبع العدواني، شاعر وأديب مصري صاحب «بديع القرآن» و«تحرير التحبير»؛ توفي سنة 654هـ ⁦(1256م)⁩."
@@ -19,12 +27,12 @@ summary:
 wings: [people]
 regions: [egypt-nile]
 periods: [period/crusades-ayyubid-mamluk]
-born: { edtf: "1198", calendar: julian, precision: year, note: "From Wikidata Q27665721 (P569, a statement with a reference: P854=https://al-maktaba.org/author/808), item revision 2533235039, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+born: { edtf: "1198", calendar: julian, precision: year, note: "From Wikidata Q27665721 (P569, a statement with a reference: P854=https://al-maktaba.org/author/808), item revision 2533235039, read on 30 November 2026 through the Wikidata Query Service. The Mawsu'at A'lam al-Ulama wa-l-Udaba (vol. 2 p. 77, from the merged duplicate record) gives about 595 AH (1199 CE).", sources: [source/wikidata] }
 died: { edtf: "1256", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam Confirmed on 13 November 2026 against Wikidata Q27665721 (P570, a statement with a reference), item revision 2533235039.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/wikidata]
+sources: [source/al-aalam, source/wikidata, source/mawsuat-a3lam-ulama-adaba]
 external_ids:
   wikidata: Q27665721
 provenance:
