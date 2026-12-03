@@ -2,23 +2,23 @@
 id: person/yazid-ibn-amir
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/yazid-ibn-amir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/yazid-ibn-amir.md}
 ---
 
 ## Résumé
-Yazid ibn Amir ibn Hadida ibn Ghanm ibn Sawad ibn Ka'b ibn Salama al-Ansari al-Khazraji, Abu al-Mundhir, compté par Ibn Ishaq parmi les hommes du gage d'Aqaba ; il prit ensuite parti pour Ali dans ses guerres, qui le placèrent à la tête de la garde d'Ali puis des districts d'Ispahan, Rayy et Hamadan {cite:ibn-hajar-isaba p.1593}.
+Yazid ibn Amir ibn Hudaydah ibn Ghanam ibn Suwad ibn Ka'b ibn Salamah al-Ansari al-Khazraji, Abu al-Mundhir, issu du peuple d'Aqaba selon Ibn Ishaq, et plus tard l'un de ceux qui participèrent à sa guerre aux côtés d'Ali et le nommirent à plusieurs postes {cite:ibn-hajar-isaba p.1593}.
 
-## Son entrée à al-Isaba
-Ibn Hajar écrit dans al-Isaba : Yazid ibn Amir ibn Hadida ibn Ghanm ibn Sawad ibn Ka'b ibn Salama al-Ansari al-Khazraji, Abu al-Mundhir — Ibn Ishaq le comptait parmi les habitants d'Aqaba {cite:ibn-hajar-isaba p.1593}. Il était alors aux côtés d'Ali dans ses guerres, alors Ali le confia sa garde, puis le nomma responsable d'Ispahan, Rayy et Hamadan {cite:ibn-hajar-isaba p.1593}. Il transmit de Mu'adh, Ibn Mas'ud, et d'autres, ainsi qu'Abu Idris al-Khawlani, Atiyya ibn Qays, Abu Qilaba et Ma'bad al-Juhani transmis de lui {cite:ibn-hajar-isaba p.1593}.
+## Sa traduction dans Al-Isabah
+Ibn Hajar déclara dans Al-Isabah : Yazid ibn Amir ibn Hudaydah ibn Ghanam ibn Suwad ibn Ka'b ibn Salamah al-Ansari al-Khazraji, Abu al-Mundhir : Ibn Ishaq le mentionna parmi les habitants d'Uqbah {cite:ibn-hajar-isaba p.1593}. Puis il rejoignit Ali dans sa guerre, nommant sa police, et les désigna plus tard sous les noms d'Asfahan, Rayy et Hamdan {cite:ibn-hajar-isaba p.1593}. Il a narré des textes de Mu'adh, Ibn Mas'ud et d'autres, ainsi que d'Abu Idris al-Khawlani, Atiyyah ibn Qays, Abu Qilabah, et Ma'bad al-Juhani a été narré de lui {cite:ibn-hajar-isaba p.1593}.
 
-## Ce que transmet le texte d'Isaba
-L'entrée présente un Khazraji qui a prêté la serment à Aqaba, puis apparaît dans les conflits ultérieurs du côté d'Ali — d'abord commandant sa garde, puis occupant des fonctions à Ispahan, Rayy et Hamadan ; elle fait aussi de lui un transmetteur de Mu'adh ibn Jabal et d'Ibn Mas'ud, avec une génération de Successeurs narrant de lui {cite:ibn-hajar-isaba p.1593}.
+## Ce qui lui a fait subir la moitié de la blessure
+Le texte d'Al-Isabah montre un homme originaire de Khazraj qui prêta allégeance à Aqaba, puis apparaît dans les événements suivants du côté d'Ali, prenant en charge ses fonctions de police, puis certaines fonctions administratives à Ispahan, Rayy et Hamdan ; le texte indique également qu'il était le messager de Mu'adh ibn Jabal et d'Ibn Mas'ud, ainsi qu'un groupe de partisans racontés de lui {cite:ibn-hajar-isaba p.1593}.
 
-## Pour les visiteurs plus jeunes
-Yazid ibn Amir était un compagnon de Khazraj qui assista à la promesse d'Aqaba ; du temps d'Ali, il mena sa garde et gouverna plusieurs districts, et il narra les connaissances de ses compagnons seniors.
+## Pour les jeunes visiteurs
+Yazid ibn Amir était un compagnon de Khazraj qui assista au serment d'Aqabah, puis travailla sous le temps d'Ali, dirigea la police et dirigea plusieurs États, et partagea les connaissances avec ses principaux compagnons.
 
-## Notes pour les chercheurs
-- Al-Isaba fi tamyiz al-sahaba, entrée 9377 (scan 20200217, pp. 1593–1594).
-- Le texte de balayage est placé en deux colonnes entrelacées ; l'ordre des phrases ici suit le contexte propre à l'entrée.
-- « Mettez-le à la charge de sa garde » précède les affectations à Ispahan, Rayy et Hamadan dans le scan.
+## Note aux chercheurs
+- Al-Isabah fi Tamyiz al-Sahabah, biographie 9377 (Survey 20200217, pp. 1593-1594).
+- Le texte de l'enquête est imprimé en deux colonnes qui se chevauchent ; l'ordre des phrases suit ici le contexte même de la traduction.
+- « Il l'a nommé son policier » et est apparu dans l'enquête devant les œuvres d'Ispahan, Rayy et Hamadan.

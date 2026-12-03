@@ -2,8 +2,8 @@
 id: person/zaki-al-din-ibn-abi-al-asba
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/zaki-al-din-ibn-abi-al-asba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/zaki-al-din-ibn-abi-al-asba.md}
 ---
 ## Vue d'ensemble
-Zaki al-Din Ibn Abi'l-'Asba', l'adib égyptien (m. 654) ; il a écrit Tahrir al-Tahbir fi'l-Badi' — ce qui est comme non écrit — et possède de très beaux passages en vers {cite:shadharat-dhahab p. 273-274}.
+Zaki al-Din Ibn Abi al-'Asbah, écrivain égyptien (mort en 654 H) ; a écrit le livre « Tahrir al-Tahbir fi al-Badi » sans jamais écrire quoi que ce soit de lui-même, et il a possédé des œuvres poétiques très louables {cite:shadharat-dhahab p. 273-274}.

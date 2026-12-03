@@ -2,11 +2,11 @@
 id: person/zaynab-bint-sulayman
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/zaynab-bint-sulayman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/zaynab-bint-sulayman.md}
 ---
 ## Vue d'ensemble
-Zaynab bint Sulayman ibn Ali. al-Mas'udi rapporte qu'elle était la plus érudite des femmes des Banu Hashim, et occupait un rang dans l'assemblée d'al-Khayzuran. [[person/al-mahdi|al-Mahdi]] avait ordonné qu'ils s'inspirent de ses bonnes manières, car elle était une vieille femme qui avait connu leurs premiers {cite:muruj-al-dhahab p. 303-305}.
+Zaynab bint Sulayman ibn Ali. Al-Mas'udi raconta qu'elle était la femme la plus érudite de Banu Hashim et faisait partie du conseil Khayzuran. [[person/al-mahdi|Mahdi]] Il leur ordonna d'apprendre de ses bonnes manières, car c'était la vieille femme qui connaissait la plus âgée d'entre eux {cite:muruj-al-dhahab p. 303-305}.
 
-## Avec al-Ma'mun
-Elle était la plus élevée des descendants d'Abbas en lignée, et la plus âgée d'entre eux depuis des années. Les Hachimites se rassemblèrent auprès d'elle, et elle parla à al-Ma'mun de son changement de vert. Elle dit qu'il était plus capable de montrer de la bonté envers sa famille ou des enfants d'Ali, sans supprimer une pratique de ses pères, que ceux-ci ne pouvaient lui montrer de la gentillesse. Il lui dit que personne ne lui avait parlé avec des mots plus efficaces que les siens, puis il revint à porter du noir {cite:muruj-al-dhahab p. 686}.
+## Avec Al-Ma'mun
+Il était le plus élevé parmi les descendants d'Abbas en lignée, plusieurs années plus âgé. Les Hachémites se rassemblèrent autour de lui, et il parla avec Al-Ma'mun de sa transformation verte. Il dit qu'Al-Ma'mun était plus capable de montrer de la bonté envers sa famille que les fils d'Ali, sans perdre l'habitude de son père, qui pouvait lui témoigner de la gentillesse. Il répondit que personne ne lui parlait avec des mots plus efficaces que les siens, puis revint à porter des vêtements noirs {cite:muruj-al-dhahab p. 686}.

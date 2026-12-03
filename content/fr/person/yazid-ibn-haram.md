@@ -2,23 +2,23 @@
 id: person/yazid-ibn-haram
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/yazid-ibn-haram.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/yazid-ibn-haram.md}
 ---
 
 ## Résumé
-Yazid ibn Haram, un homme de la communauté la plus ancienne considéré par les biographes parmi ceux qui furent témoins de Badr ; Ibn Hibban rapporte qu'il y fut tué {cite:ibn-hajar-isaba p.1586}.
+Yazid ibn Haram était un homme de l'époque du début du Sadr que les biographes considèrent comme ayant assisté à Badr, et Ibn Hibban rapporte qu'il devint un martyr là-bas. {cite:ibn-hajar-isaba p.1586}.
 
-## Son entrée à al-Isaba
-Ibn Hajar écrit dans al-Isaba sous « Yazid ibn Haram » : Musa ibn Uqba, citant Ibn Shihab, le comptait parmi ceux qui furent témoins de Badr, tout comme Ibn Ishaq {cite:ibn-hajar-isaba p.1586}. Ibn Hibban déclara : il fut martyrisé à Badr — il jeta des dattes qui lui étaient dans la main et combattit jusqu'à sa mort {cite:ibn-hajar-isaba p.1586}.
+## Sa traduction dans Al-Isabah
+Ibn Hajar a dit dans Al-Isabah, sous la biographie de « Yazid ibn Haram » : Musa ibn Uqbah l'a mentionné d'Ibn Shihab à propos de ceux qui avaient assisté à Badr, tout comme Ibn Ishaq {cite:ibn-hajar-isaba p.1586}. Ibn Hibban déclara : Il devint martyr à Badr, jeta des dattes entre ses mains et combattit jusqu'à la mort {cite:ibn-hajar-isaba p.1586}.
 
-## Son matériel dans les livres Sira
-L'entrée d'Isaba ne donne pas toute sa lignée ; ce qu'Ibn Hajar transmet provient des ouvrages de maghazi et de tabaqat : Musa ibn Uqba et Ibn Ishaq le listent parmi les hommes de Badr, et le rapport d'Ibn Hibban le décrit combattant là-bas après avoir jeté les dates qu'il tenait en main, jusqu'à sa mort {cite:ibn-hajar-isaba p.1586}.
+## Selon les biographes, le sujet
+Sa biographie n'est pas enregistrée de manière indépendante dans « Al-Isabah bil-Nazab » ; ce qu'Ibn Hajar établit pour lui est cité dans les livres Maghazi wa al-Tabaqat : Musa ibn Uqbah et Ibn Ishaq le considèrent comme l'une des tribus de Badr, et le récit d'Ibn Hibban le décrit combattant le jour de Badr, lui lançant des dattes pour qu'il combatte jusqu'à sa mort. {cite:ibn-hajar-isaba p.1586}.
 
-## Pour les visiteurs plus jeunes
-Yazid ibn Haram fut l'un des hommes de Badr qui y furent tués ; les livres biographiques indiquent qu'il jeta les dates qu'il tenait en main afin de pouvoir se battre jusqu'à sa chute.
+## Pour les jeunes visiteurs
+Yazid ibn Haram venait de la communauté Badr qui y fut tuée. Les livres biographiques mentionnent qu'il fixa la date à laquelle il devait se battre jusqu'à ce qu'il soit blessé.
 
-## Notes pour les chercheurs
-- Al-Isaba fi tamyiz al-sahaba, entrée 9328 (scan 20200217, p. 1586).
-- L'entrée est courte et ne donne pas de lignée complète ; le distinguer des hommes homonymes repose sur l'ordre propre de l'Isaba.
-- La phrase d'Ibn Hibban « il jetait des dattes dans sa main » est transmise telle qu'elle est dans le scan.
+## Note aux chercheurs
+- Al-Isabah fi Tamyiz al-Sahabah, biographie 9328 (Survey 20200217, p. 1586).
+- La traduction est brève et ne fournit pas une lignée complète ; la différence entre la traduction et ceux qui s'y accordent dans le nom se lit à partir de l'ordre de la forme elle-même.
+- La déclaration d'Ibn Hibban « Il a jeté des dattes dans sa main » a été présentée comme dans le sondage.

@@ -2,11 +2,11 @@
 id: person/yazid-ibn-mazyad
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/yazid-ibn-mazyad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/yazid-ibn-mazyad.md}
 ---
 ## Vue d'ensemble
-Yazid ibn Mazyad commanda l'avant-garde de Ma'n ibn Za'ida à al-Rakhkh. Lorsque les Kharijites tuèrent Ma'n à Bust, il les tua, et aucun d'entre eux ne s'échappa {cite:futuh-buldan-maarif-1407}.
+Yazid ibn Mizid mena la ligne de front de Mu'in ibn Zayda vers Rukh. Lorsque Kharijit tua Ma'an à un poste, il les tua et aucun d'eux ne s'échappa {cite:futuh-buldan-maarif-1407}.
 
-## Sijistan
-Il prit alors le contrôle du Sijistan, et son emprise se fit dure tant sur les Arabes que sur les non-Arabes de son peuple. Certains Arabes obtinrent astucieusement, en son nom, une lettre adressée à [[person/al-mansur|al-Mansur]], et il fut renvoyé, emprisonné, et tous ses biens furent vendus. Il fut alors appelé et conduit à la Cité de la Paix, où les Kharijites le rencontrèrent sur le pont et le combattirent. Il se rendit ensuite auprès de Yusuf al-Barm au Khorassan, et resta en bonne position {cite:futuh-buldan-maarif-1407}.
+## Sigistan
+Il prit ensuite la direction de Sigstan, et son emprise devint ferme contre les Arabes et les non-Arabes parmi son peuple. Certains Arabes obtinrent habilement des lettres en son nom pour [[person/al-mansur|Al, Mansur]] Il fut renvoyé et emprisonné, et tous ses biens furent vendus. Il fut ensuite convoqué et conduit à la ville de la paix, où les Kharijites le rencontrèrent sur le pont et combattirent contre lui. Il se rendit ensuite à Yusuf al-Barm au Khorasan et resta en bon état {cite:futuh-buldan-maarif-1407}.

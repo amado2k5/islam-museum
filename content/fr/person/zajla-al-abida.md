@@ -2,17 +2,17 @@
 id: person/zajla-al-abida
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/zajla-al-abida.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/zajla-al-abida.md}
 ---
 ## Résumé
-Zajla al-Abida était une cliente (mawla) de [[person/muawiya-ibn-abi-sufyan|Mu'awiya]] ; Ibn al-Jawzi la place à [[work/sifat-al-safwa|Sifat al-Safwa]] parmi les ascètes féminines de la section de Bassorah (n° 604), mais ses rapports montrent qu'elle vivait en Syrie : elle partit sur la côte pour laver les vêtements des garnisons frontalières, et [[person/said-ibn-abd-al-aziz-al-tanukhi|Sa'id ibn Abd al-Aziz]] déclara : « Il n'y en Syrie ou en Irak personne de mieux que Zajla. » {cite:sifat-al-safwa-tartusi-2012 p.715}
+Zajla Al-Abida Mawla [[person/muawiya-ibn-abi-sufyan|Muawiya]], Ibn al-Jawzi l'a mentionné dans [[work/sifat-al-safwa|Caractéristique d'élite]] dans le contexte des fidèles de Bassorah (biographie 604), et leurs archives montrent qu'ils vivaient au Levant : il avait l'habitude d'aller à la plage pour laver les vêtements des Almoravides, et il disait [[person/said-ibn-abd-al-aziz-al-tanukhi|Saeed bin Abdulaziz]]: Il n'y a rien de mieux au Levant ou en Irak que Zajla. {cite:sifat-al-safwa-tartusi-2012 p.715}
 
-## Jours de hâte
-D'Ahmad ibn Sahl al-Azdi : un groupe de lecteurs du Coran lui rendit visite et l'exhorta à être douce avec elle-même ; elle dit : « Qu'ai-je à voir avec la douceur ? Ce sont des jours de précipitation : quiconque rate quelque chose aujourd'hui ne le ratera pas demain. » Elle jura de prier Dieu tant que ses membres la porteraient, de jeûner pour Lui toute sa vie et de pleurer pour Lui tant que ses yeux se rempliraient d'eau, puis demanda : « Lequel d'entre vous donne un ordre à son serviteur et est content qu'il ne l'exécute pas ? » {cite:sifat-al-safwa-tartusi-2012 p.715}
+## Journée de l'initiative
+Ahmad ibn Sahl al-Azdi raconte qu'un groupe de lecteurs vint le voir et lui parla de bonté. Il dit : Qu'est-ce que cela a à voir avec le fait que je sois doux avec lui ? Ce ne sont que des jours d'initiative ; quiconque manque quelque chose aujourd'hui ne le comprendra pas demain ; il jure de prier Allah ce que ses membres portent, de jeûner pour Lui durant les jours de sa vie, et de pleurer pour Lui comme si ses yeux ne remplissaient pas d'eau. Puis il dit : Qui parmi vous ordonne à Son serviteur de faire quelque chose et veut échouer ? {cite:sifat-al-safwa-tartusi-2012 p.715}
 
-## La visite d'al-Khawwas
-De la part d'Abbad ibn Abbad Abu Utba al-Khawwas : ils lui rendirent visite lorsqu'elle jeûnait jusqu'à ce que sa peau s'assombrisse, pleurèrent jusqu'à ce que ses yeux s'affaiblissent et prièrent jusqu'à ce qu'elle ne puisse prier qu'assise ; ils parlèrent du pardon de Dieu pour alléger les choses pour elle, mais elle haleta et dit que sa connaissance d'elle-même avait blessé son cœur, et qu'elle souhaitait que Dieu ne l'ait pas créée ; puis elle se retourna à sa prière. {cite:sifat-al-safwa-tartusi-2012 p.715} De Kulayb ibn Isa : elle ne leva jamais les yeux vers le ciel. {cite:sifat-al-safwa-tartusi-2012 p.715}
+## Visiter la propriété
+D'après 'Abbad ibn 'Abbad Abu Utbah al-Khawas, ils l'ont pénétré alors qu'il était encore immobile jusqu'à ce qu'il tombe dans l'obscurité, et qu'il a pleuré jusqu'à se redresser. Ils lui rappelèrent un peu de pardon, visant à le calmer. Il fut surpris et dit que connaître sa propre existence avait blessé son cœur, et qu'il espérait que Dieu ne l'avait pas créé. Puis il se tourna vers sa prière. {cite:sifat-al-safwa-tartusi-2012 p.715} Kulayb ibn Isa raconte qu'il ne leva pas les yeux vers le ciel. {cite:sifat-al-safwa-tartusi-2012 p.715}
 
 ## Pour les jeunes visiteurs
-Zajla était une femme syrienne qui priait et jeûnait abondamment, et descendait au bord de la mer pour laver les vêtements des soldats qui gardaient la frontière.
+Zajal, une femme du Levant, priait souvent et jeûnait, puis allait à la plage pour laver les vêtements des soldats qui gardaient la frontière.

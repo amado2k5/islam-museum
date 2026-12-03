@@ -2,13 +2,13 @@
 id: person/yazid-ibn-abi-sufyan
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/yazid-ibn-abi-sufyan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/yazid-ibn-abi-sufyan.md}
 ---
 ## Vue d'ensemble
-Yazid ibn Abi Sufyan ibn Harb, frère de [[person/muawiya-ibn-abi-sufyan|Mu'awiya]], compagnon et commandant, et émir de l'armée de Damas. Lorsque [[person/abu-bakr|Abu Bakr]] voulut attaquer la Syrie après avoir terminé avec le Ridda, il retira Khalid ibn Sa'id ibn al-As de sa bannière, sur les conseils d' [[person/umar-ibn-al-khattab|Umar]], et la remit à Yazid. Il partit avec celle-ci, Mu'awiya la portant devant lui, et prit la route de Tabuk {cite:futuh-buldan-maarif-1407 p.149-150}. Il participa à [[event/mobilisation-for-syria|la mobilisation pour la conquête de la Syrie]].
+Yazid ibn Abi Sufyan ibn Harb, saudara [[person/muawiya-ibn-abi-sufyan|Muawiya]], un ami et commandant, ainsi qu'un commandant de l'armée de Damas. Quand [[person/abu-bakr|Abu Bakr]] Il voulait attaquer la Syrie après l'apostasie, alors Khalid ben Saïd ben Al-As retira sa bannière, sur recommandation [[person/umar-ibn-al-khattab|Âge]], et le remit à Yazid. Il partit à bord du navire, et Muawiyah le porta devant lui, puis prit la route de Tabuk {cite:futuh-buldan-maarif-1407 p.149-150}. Participation à [[event/mobilisation-for-syria|Mobilisation pour l'invasion syrienne]].
 
-## Commandement
-Selon al-Waqidi, Abu Bakr l'a nommé au-dessus de Damas, l'une des trois provinces syriennes. Selon Abu Mikhnaf, Abu Bakr a dit aux commandants : « Si vous vous unez pour combattre, votre commandant est Abu Ubayda ; sinon, c'est Yazid » {cite:futuh-buldan-maarif-1407 p.149-150}.
+## Leadership
+Selon al-Wuqaydi, Abu Bakr l'a nommé au-dessus de Damas, l'une des trois provinces de Syrie. Selon Abu Mikhnaf, Abu Bakr a dit aux commandants : « Si vous vous unez pour combattre, votre chef sera Abu Ubaydah ; sinon, il augmentera. » {cite:futuh-buldan-maarif-1407 p.149-150}.
 
-Il mourut dans la peste d'Amwas vers l'an 18 H, et cette date est dérivée dans les données {cite:futuh-buldan-maarif-1407}.
+Il est décédé de l'épidémie d'Amwas vers l'an 18 H, et cette date est tirée des données {cite:futuh-buldan-maarif-1407}.

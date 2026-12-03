@@ -2,19 +2,19 @@
 id: person/yazid-ibn-ruqaysh
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/yazid-ibn-ruqaysh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/yazid-ibn-ruqaysh.md}
 ---
 
 ## Résumé
-Yazid ibn Ruqaysh ibn Ri'ab ibn Ya'mar, al-Asadi — Musa ibn Uqba et Ibn Ishaq le nomment parmi les personnes présentes à Badr, et Ibn Hibban dit qu'il aurait eu de la compagnie {cite:ibn-hajar-isaba p.1588}.
+Yazid ibn Ruqaysh ibn Ri'ab ibn Ya'mar, al-Asadi, mentionné par Musa ibn Uqbah et Ibn Ishaq parmi ceux qui furent témoins de Badr. Ibn Hibban dit : On dit qu'il avait un ami. {cite:ibn-hajar-isaba p.1588}.
 
-## Son entrée à al-Isaba
-Ibn Hajar lui donne une brève mention : son nasab est renvoyé à Ya'mar al-Asadi ; Musa ibn Uqba et Ibn Ishaq le listent parmi les hommes de Badr ; Ibn Hibban dit qu'il est rapporté qu'il avait de la compagnie ; et Abu Umar note que quiconque l'appelle « Arbad ibn Ruqaysh » s'est trompé {cite:ibn-hajar-isaba p.1588}.
+## Sa traduction dans Al-Isabah
+Ibn Hajar mentionna brièvement sa biographie : Il est associé à Ya'mar al-Asadi, et Musa ibn Uqbah et Ibn Ishaq le mentionnèrent parmi ceux qui furent témoins de Badr. Ibn Hibban dit : On dit qu'il avait des amis, et Abu Umar dit : Quiconque se fait appeler Irbid ibn Ruqaysh a commis une erreur {cite:ibn-hajar-isaba p.1588}.
 
-## Pour les visiteurs plus jeunes
-Yazid ibn Ruqaysh était un homme de la tribu Asad que les auteurs maghazi nomment parmi ceux de Badr ; certains chercheurs affirment sa compagnie, d'autres ne font que le rapporter.
+## Pour les jeunes visiteurs
+Yazid ibn Ruqaysh était un homme de la tribu Asad mentionné par des expéditionnaires parmi ceux qui furent témoins de Badr, et son association a été prouvée par certains chercheurs ainsi que par des témoignages d'autres.
 
-## Notes pour les chercheurs
-- entrée d'al-Isaba n° 9345 (scan d'al-Maktaba al-Asriyya, p. 1588) ; une brève entrée rejoignant sa présence à Badr avec la qualification d'Ibn Hibban sur sa compagnie.
-- L'entrée elle-même signale la faute d'orthographe « Arbad ibn Ruqaysh », corrigée par Abu Umar.
+## Note aux chercheurs
+- Sa biographie dans Al-Isabah n° 9345 (Modern Library Survey, p. 1588) ; cette biographie est brève et combine le témoignage de Badr avec le commentaire d'Ibn Hibban sur leur union commune.
+- La biographie présente des distorsions qu'il a faites sous le nom d'« Irbid ibn Ruqaysh », et a été corrigée par Abu Umar.

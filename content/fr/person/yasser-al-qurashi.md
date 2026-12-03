@@ -2,25 +2,25 @@
 id: person/yasser-al-qurashi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/yasser-al-qurashi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/yasser-al-qurashi.md}
 ---
 # Yasser Al-Qurashi
 
 ## Résumé
-Yasser Al-Qurashi (Yasser Abdullah Ibrahim Ahmed Qureshi) est un récitant égyptien du Coran, né en 1976 dans le village de Deir Ganadleh, dans la province d'Asyut. Il a mémorisé le Coran depuis son enfance, obtenu des ijazas dans la lecture de Hafs, en Tajwid et dans les lectures supérieures, et a servi comme imam et prédicateur au Caire puis aux Émirats arabes unis. Son enregistrement murattal complet du Coran en lecture de la Hafs — pendant près de trente heures — circule dans le monde entier via des plateformes de récitation. {cite:assabile-yasser-qureshi-en}
+Yasser Al-Qurashi (Yasser Abdullah Ibrahim Ahmed Quraishi) est un lecteur du Coran originaire d'Égypte, né en 1976 dans le village de Deir Al-Janadla dans le gouvernorat d'Assiout. Il a mémorisé le Coran depuis l'enfance et a obtenu une licence en narration Hafs, en Tajweed et en lectures complémentaires. Il a autrefois exercé comme imam et prédicateur au Caire puis aux Émirats arabes unis. Il a un Coran complet récité dans la narration Hafs d'Asim, largement diffusée par les auditeurs du monde entier. {cite:assabile-yasser-qureshi-en}
 
-## Jeunesse et mémorisation
-Il est né à Deir Ganadleh, un village de la province égyptienne d'Assiut (Asyut), en 1976. Son père l'envoya à l'école coranique du village, où il mémorisa une grande partie du Coran sous la direction de Sheikh Shaker. Les moyens limités du village interrompirent son apprentissage par cœur pendant un temps : il ne put poursuivre ses études à l'Université Al-Azhar et ne termina que son éducation primaire générale. Il continua néanmoins à mémoriser sous la direction de Sheikh Khalaf Hassan et de Sheikh Kamal Omar Ali, disciples de Sheikh Midni. Ses enseignants remarquèrent la pureté de sa voix et lui confièrent la récitation du Coran à la radio de l'école, sa première expérience de récitation publique. {cite:assabile-yasser-qureshi-en}
+## Enfance et mémorisation du Coran
+Il est né dans le village de Deir al-Janadla, dans le gouvernorat d'Assiout, en Égypte, en 1976. Son père l'a envoyé au district scolaire du village, où il a mémorisé la majeure partie du Coran sous la direction de Sheikh Shaker. Puis sa mémorisation s'est arrêtée en raison des limites du village, il ne put donc pas s'inscrire à l'Université Al-Azhar et s'est limité à l'enseignement général de base, mais il a continué à mémoriser sous la direction de Sheikh Khalaf Hassan et Sheikh Kamal Omar Ali, tous deux élèves de Sheikh Madani. Ses professeurs au collège et au lycée ont prêté attention à la pureté de sa voix, ils lui ont donc confié la récitation du Coran à la radio de l'école, ce qui fut sa première expérience de récitation du Coran en public. {cite:assabile-yasser-qureshi-en}
 
-## Le Caire, étude et imamat
-En 1994, il a déménagé au Caire pour achever la mémorisation du Coran et poursuivre ses études universitaires. Il a obtenu un diplôme de licence en services sociaux, puis plusieurs certifications coraniques : une certification du Coran selon Hafs d'Asim, une certification Tajwid, et une certification « high readings ». {cite:assabile-yasser-qureshi-en}
+## Le Caire, les études et l'imamat
+En 1994, il a déménagé au Caire pour continuer à mémoriser le Coran et s'inscrire à l'université, obtenant une licence en travail social, puis plusieurs certificats coraniques : une licence coranienne selon la narration Hafs d'Asim, une licence en Tajweed, et une licence pour la lecture avancée. {cite:assabile-yasser-qureshi-en}
 
-Alors qu'il servait comme imam d'une mosquée en Égypte, il fut entendu par le propriétaire d'une maison d'enregistrement coranique, qui appréciait sa voix ; la cassette qu'il enregistra ensuite fut son passage vers la célébrité dans le monde islamique. Après avoir reçu une autorisation de prédication du ministère de l'Awqaf, il devint imam et prédicateur à la mosquée Musa ibn Nusayr dans la ville d'Al-Shorouk au Caire, avant de rejoindre l'une des mosquées des Émirats arabes unis. {cite:assabile-yasser-qureshi-en}
+Alors qu'il dirigeait une mosquée en Égypte, le propriétaire d'une maison d'enregistrement coranairene l'entendit et fut impressionné par sa voix, alors il enregistra une cassette du Coran qui devint la porte d'entrée vers la célébrité dans le monde islamique. Après avoir obtenu l'autorisation de prêcher auprès du ministère de l'Awqaf, il devint imam et prédicateur à la mosquée Musa bin Nusayr à Al-Shorouk, au Caire, avant de déménager dans l'une des mosquées des Émirats arabes unis. {cite:assabile-yasser-qureshi-en}
 
-## Enregistrements
-Il a réalisé des enregistrements pour plusieurs institutions, parmi lesquelles l'Institution Hanin, des enregistrements à La Mecque, la chaîne Al Majd du Saint Coran, la chaîne Al Iman à Gaza, et la chaîne du Saint Coran à Naplouse, en Palestine. Son murattal complet du Coran dans la lecture de la Hafs dure vingt-neuf heures et trente-huit minutes sur la plateforme qui contient sa biographie. {cite:assabile-yasser-qureshi-en}
+## Ses enregistrements
+Il a enregistré pour plusieurs institutions, notamment la Fondation Haneen, des enregistrements à La Mecque, la chaîne Al-Majd Coran, la chaîne Al-Iman à Gaza et la chaîne Al-Quran à Naplouse, en Palestine. La récitation complète du Coran dans le récit Hafs depuis Asim dure environ vingt-neuf heures et trente-huit minutes sur la plateforme qui publie sa biographie. {cite:assabile-yasser-qureshi-en}
 
 ## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Entités issues de la source définie ci-dessus, listées dans `data/source/`.
+- Cette révision de l'article doit être datée et citer la source qui a modifié chaque incident.
