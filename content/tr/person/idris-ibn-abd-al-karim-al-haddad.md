@@ -2,13 +2,13 @@
 id: person/idris-ibn-abd-al-karim-al-haddad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/idris-ibn-abd-al-karim-al-haddad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/idris-ibn-abd-al-karim-al-haddad.md}
 ---
-## Özet
+## Genel Bakış
 
-Ebu el-Hasan İdris bin Abdülkerim el-Haddad, [[person/khalaf-ibn-hisham|Halaf bin Hişam]] ile [[person/ishaq-ibn-ibrahim-al-warraq|İshaq el-Varrak seçiminin anlatıcılarından]] biriydi. 292 Hicri yılında, doksan üç yaşında vefat etti. {cite:nashr-dahman-damascus-1345-v1 p. 177}
+Ebu el-Hasan İdris bin Abdülkerim el-Haddad, şahsen seçtiği elçilerden biridir [[person/khalaf-ibn-hisham|Khalaf bin Hisham]], ile [[person/ishaq-ibn-ibrahim-al-warraq|Ishaq Al-Warraq]]. 292 Hicri yılında, doksan üç yaşında vefat etti. {cite:nashr-dahman-damascus-1345-v1 p. 177}
 
-## Statüsü ve anlatım yöntemleri
+## Durumu ve iletim hatları
 
-İbn el-Cezeri onun bir imam, kesin, titiz ve güvenilir olduğunu söyler; Halef'ten rivayetini ve seçimini anlatmıştır. El-Darakutni'ye kendisi hakkında sorulduğunda, güvenilir ve güvenilirlikten bir derece üstün olduğunu söylemiştir. {cite:nashr-dahman-damascus-1345-v1 p. 177} El-Kâti'i, İbn Buveyan, el-Mutavei ve el-Şatti ondan okudu, İbn el-Cezeri ise İdris için dokuz zincir aktarım saydı. {cite:nashr-dahman-damascus-1345-v1 p. 201} İbn el-Cezeri başka bir yerde, Hamza'dan Halef'in rivayetinde Halaf'ın İdris'ten elli üç zinciri olduğunu söyler. {cite:nashr-dahman-damascus-1345-v1 p. 171}
+İbn el-Cezeri onu, rivayetlerinin ve seçimlerinin arkasından anlatan kesin, kesin ve güvenilir bir imam olarak tanımlar. El-Daraqvatni'ye kendisi hakkında sorulduğunda, güvenilir ve güvenilirliğin üstünde olduğunu söylediğini kaydeder. {cite:nashr-dahman-damascus-1345-v1 p. 177} El-Kati'i, İbn Buveyan, El-Mutavi ve El-Şatti ona kitap okudular. İbn el-Cezari, İdris'in mektuplarından dokuz satır satırı sayar. {cite:nashr-dahman-damascus-1345-v1 p. 201} Başka yerlerde, Idris, Hamza'nın okumalarını kendisi bırakan bir romanda arkadan elli üç yayın hattı sayar. {cite:nashr-dahman-damascus-1345-v1 p. 171}

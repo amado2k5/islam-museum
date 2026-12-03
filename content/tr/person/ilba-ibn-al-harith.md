@@ -2,17 +2,17 @@
 id: person/ilba-ibn-al-harith
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ilba-ibn-al-harith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ilba-ibn-al-harith.md}
 ---
 
-## Özet
-Banu Asad [[group/banu-asad-ibn-khuzayma|'dan Alba ibn al-Haris al-Asadi al-Kahli]], Ebu İmru' el-Kais taşına karşı isyan ettiklerinde liderleriydi. {cite:kamil-ibn-al-athir p.383-384}
+## Genel Bakış
+Elba bin Al-Harith Al-Asadi Al-Kahili [[group/banu-asad-ibn-khuzayma|Bani Asad]], Amr el-Kais'in babası Hajar'a karşı isyan ettikleri gün onları yönetti. {cite:kamil-ibn-al-athir p.383-384}
 
-## Taşa karşı devrim
-İbn el-Athir, Hacer'e saldırdığını, onu bıçakladığını ve öldürdüğünü, Hacer'in ise babasını öldürdüğünü belirtir. Hacer'in yakalandığı ve Alba'nın yeğeninin aynı şekilde üzerine atladığı söylenir. {cite:kamil-ibn-al-athir p.383-384}
+## Taşa Karşı Ayaklanma
+İbn al-Athir, Hajar'ın babasını öldürdüğü için Hajar'a saldırdığını, mızrakla vurduğunu ve onu öldürdüğünü anlatır. Hajar'ın yakalandığı ve Elba'nın yeğeninin de aynı şekilde üzerine atladığı söylenir. {cite:kamil-ibn-al-athir p.383-384}
 
-## Göç
-Banu Esad'a, Bakr ve Taghlib kalabalıklarıyla birlikte intikam almak için geldiğinde, Banu Esad'a haber vermeden Banu Kinana'dan ayrılmasını tavsiye eden kişi oydu. {cite:kamil-ibn-al-athir p.383-384}
+## Ayrılış
+Amru el-Kais, Bakr'ın ordusu ve Taghlib ile intikam almak için geldiğinde, Banu el-Esad'a Banu Kinana'dan uzak durmasını tavsiye eden kişiydi. {cite:kamil-ibn-al-athir p.383-384}
 
-Verilerde bir olay tarihi belirtilmemektedir. Ek bir kaynağa ihtiyaç vardır.
+Veriler olaylar için bir tarih sağlamaz. Ek bir kaynağa ihtiyacınız var.

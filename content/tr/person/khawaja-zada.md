@@ -2,14 +2,15 @@
 id: person/khawaja-zada
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/khawaja-zada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/khawaja-zada.md}
 ---
-
 ## Khajehzadeh
 
-Mele Muslih al-Din Mustafa ibn Yusuf el-Barsavi el-Hanafi, nam-ı diğer Khwaja Zada, büyük servete sahip bir tüccardı ve çocukları son derece varlıklıydı. Gençliğinde, biyografi konusu için günde bir dirhem verilirdi; bilgiye olan takıntısı ve babasının yolundan ayrılması nedeniyle bundan hoşlanmazdı. Daha sonra bilgi aramaya devam etti ve Mevla ibn Kaddi A Suluk, o zamanki Hidr Bey ibn Celal'in hizmetine başvurdu; Celal, bir mesele kendisi için zor ise mantıklı bir şekilde sunulması gerektiğini söylerdi, Khwaja Zadeh'i kastediyordu.
+Mela Müslimdin Mustafa ibn Yusuf el-Barsui el-Hanafi, nam-ı diğer Khwaja Zada. Babası çok zengin bir tüccardı ve çocukları büyük bir rahatlık içinde yaşadı. Gençliğinde, bu kaydın konusu günde bir dirhem aldı; çünkü bilgiye kendini adamış ve babasının yolunu terk etmişti. Daha sonra bilgi arayışına devam etti ve Mevla ibn Kaddi Ayetulgh, o zamanlar Hidr ibn Celal'in hizmetine katıldı; Celal, kendisi için zor bir soru olduğunda bunun sağlıklı bir zihne, yani Hocazada'ya sorulması gerektiğini söyledi.
 
-Ağır yoksulluğa rağmen okullarda dolaştı ve durumların açıklamalarını ezberledi. Sultan Muhammed onu öğretmen yaptı, Zancani Morfolojisi'ni onunla birlikte çalıştı, değerli bir kenar notu yazdı ve askeri yargıç olana kadar onunla çok yakın oldu. O dönemde babası ihtiyaç ve zorluk içindeydi, bu yüzden Persa'dan Edirne'ye ona gitti; oğlu ülkenin alimleri ve soylularıyla birlikte onu karşılamaya gitti. Atından indi, onu kucakladı ve toplantının başına oturdu, babası ise yanında kaldı. Kardeşleri, yaşlıların kalabalığı nedeniyle oturamadı, bu yüzden lükslerine rağmen hizmetçilerin yanında kaldılar.
+Bir kolejden diğerine aşırı yoksulluk içinde taşındı ve "El-Meviki Fıshit"i ezberledi. Sonra Sultan Muhammed onu özel öğretmeni yaptı, El-Zancani'nin "El-Tasrif"ini okudu ve bu konuda mükemmel bir şerh yazdı. Onunla çok yakınlaştı ve ordunun başyargıcı olarak atandı. O dönemde babası zorluk ve ihtiyaç içindeydi, bu yüzden babasını görmek için Bursa'dan Edirne'ye gitti. Oğlu, şehrin alimleri ve soylu figürleriyle birlikte onu karşılamaya çıktı. Atından indi, onu kucakladı ve kalabalığın önüne oturdu, babası ise yanına oturdu. Kardeşler, önemli kişilerin kalabalığı nedeniyle oturamadılar, bu yüzden daha önce onu teselli etmeye alışkın olan hizmetçilerle birlikte durdular.
 
-Daha sonra otuz üç yaşındayken ona günde elli dirhem karşılığında İran'da bir kraliyet fermanı verdi, ardından İstanbul'daki okuluna girdi ve 'El-Tahafat bi Amr el-Sultan'ın emri' adlı kitabı yazdı. Daha sonra Edirne'de yargıçlık yaptı ve Konstantinopolis'te fetva istedi. Muhammed'in ölümünden sonra Bayezid, ona günde yüz dirhem karşılığında Bursa'da bir sultanlık verdi, ardından bacakları ve sağ eli zayıfladığında Pers'te bir fetva verdi. Bayezid'in emriyle olayların açıklamasına dair bir kenar notu yazdı ve 893 Hicri yılında {cite:shadharat-dhahab p. 354-356} öldü.
+Sonra Sultan ona Bursa'daki Sultan Koleji'nde günde elli dirhem karşılığında öğretmenlik verdi. Otuz üç yaşındayken İstanbul'da kendi koleji verildi ve Sultan'ın emriyle "Al-Tahafut" kitabını yazdı. Daha sonra Edirne'de yargıç olarak atandı ve Konstantinopolis'te hukuki görüşler sundu. Mehmed'in ölümünden sonra Bayezid, ona Bursa'daki Sultan Koleji'ni günlük yüz dirhem karşılığında verdi ve ardından Bursa Müftüsü oldu. O zamana kadar bacakları ve sağ eli ağrıyordu, bu yüzden sol eliyle Bayezid'in emriyle "Al-Muwaqif"in açıklamasına dair bir ipucu yazdı.
+
+893 Hicri'de öldü {cite:shadharat-dhahab p. 354-356}.

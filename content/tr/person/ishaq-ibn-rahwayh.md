@@ -2,8 +2,8 @@
 id: person/ishaq-ibn-rahwayh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/ishaq-ibn-rahwayh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ishaq-ibn-rahwayh.md}
 ---
 
 ## Genel Bakış
@@ -17,3 +17,6 @@ Ahmed Amin, onu Sufyan ibn 'Ayna, Vak' ibn Cerrah ve Şube ibn al-Hacc ile birli
 
 ## Tarihler
 Shirazi'ye göre iki doğum yeri vardır: 161 Hicri veya 166 Hübri. 238 H yılında Nişapur'da öldü. {cite:tabaqat-fuqaha-abbas-1981}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, kendisinin 161 Hicri doğumlu güvenilir bir hukukçu ve Ahmed ibn Hanbal'ın eşi Rahvey el-Mervazi'nin oğlu İshaq ibn İbrahim el-Hanzali olduğu belirtilir. Ahmad'dan dünyada eşi olmadığı ve el-Daremi'den Doğu halkına hükmettiği bildirilir {cite:islamenc 108/10328}.

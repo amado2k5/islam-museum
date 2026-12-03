@@ -2,24 +2,27 @@
 id: person/jubayr-ibn-mutim
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/jubayr-ibn-mutim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/jubayr-ibn-mutim.md}
 ---
 
 ## Özet
-[[person/jubayr-ibn-mutim|Jubayr ibn Mut’im]] ibn Adi ibn Nawfal ibn Abd Manaf al-Qurashi al-Nawfali, Kureyş'in en önde gelen şahsiyetlerinden biri ve soyağacı bilginiydi {cite:ibn-hajar-isaba p.209}.
+[[person/jubayr-ibn-mutim|Jubeir bin Mut'im]] İbn 'Adi ibn Nawfal ibn Abd Manaf al-Qurashi al-Nawfali, önde gelen Kureyş âlimlerinden ve soybilim alimlerinden biriydi {cite:ibn-hajar-isaba p.209}.
 
-## Bedir esirlerinin kurtuluşu
-[[event/battle-of-badr|Bedir]] esirlerini kurtarmak için Peygamberimize geldi ve orada Peygamberimizin Tur Suresi'ni okuduğunu duydu. "İşte o zaman kalbime iman girdi" dedi. Bu hadis Buhari tarafından Sahih'inde rivayet edilmiştir. Peygamberimiz ona, "Eğer baban hayatta olsaydı ve onlardan bana bahsetseydi, onları ona verirdim" dedi. {cite:ibn-hajar-isaba p.209}
+## Badr esirlerinin kurtuluşu
+Esirlerin kurtuluşu için peygambere geldi [[event/battle-of-badr|Badr]], böylece onun At-Tur suresini okurken duydu ve dedi ki: "İnan kalbime ilk kez girdi." Bu, El-Buhari tarafından Sahih'te anlatıldı ve Peygamber ona şöyle dedi: "Eğer baban hayatta olsaydı ve bana onlardan bahsetseydi, onları ona verirdim." {cite:ibn-hajar-isaba p.209}.
 
-## Onun İslam'ı
-Hudeybiye ile Fetih arasında İslamiyet'i kabul etti ve Fetih sırasında olduğu söylenir. Bağavi ise, Mekke'nin Fethi'nden önce İslamiyet'i kabul ettiğini söyler {cite:ibn-hajar-isaba p.209}.
+## İslamı
+Hudeybiye ile fetih arasında İslam'ı benimsedi ve denir: fetih sırasında. El-Bağhavi şöyle dedi: Mekke'nin fethinden önce İslam'ı benimsedi {cite:ibn-hajar-isaba p.209}.
 
 ## soybilim
-İbn İshak'ın rivayetine göre, Ömer'e el-Nu'man'ın soyu sunulduğunda, Kureyş ve Arap soyları konusunda Kureyş'in en bilgili kişisi olan Cübeyr ibn Mut'im'i çağırdı. Cübeyr şöyle dedi: "Soyu Ebu Bekir el-Siddik'ten öğrendim ve Ebu Bekir, Arap soyları konusunda en bilgili kişiydi." {cite:ibn-hajar-isaba p.209}
+İbn İshak, Ömer Nu'man soyundan geldiğinde Cubeyr ibn Mut'im dediğini ve Qureyş'in Kureyş ile Araplar arasında en soylu olduğunu belirtmiştir. Cübeyr şöyle dedi: "Ben soyu Ebu Bekir el-Siddiq'ten aldım ve Ebu Bekir Araplar arasında en soylu olanıydı." {cite:ibn-hajar-isaba p.209}.
 
-## Bölümdeki talebi
-Said bin el-Musayyab'dan rivayet edildiğine göre, kendisi ve Osman Peygamber'e gelerek, Beni Haşim ve Beni Muttalib için yaptığı gibi kendileri için de pay vermesini istediler ve akrabalıklarının bir olduğunu söylediler. Ancak Peygamber bunu reddederek, "Beni Haşim ve Beni Muttalib bir şeydir" dedi {cite:ibn-hajar-isaba p.210}.
+## Bölme Gereksinimi
+Said ibn al-Musayyib ondan kendisi ve Osman'ın Peygamber'e geldiğini ve Banu Haşim ile El-Muttalib arasında paylaştığı gibi onlar için bölüştürmesini istediklerini anlattı. Onlar akrabalığın aynı olduğunu söylediler, ancak o reddetti ve "Banu Haşim ile Banu el-Muttalib birdir" dedi. {cite:ibn-hajar-isaba p.210}.
 
 ## Ölümü
-Muaviye halifeliği döneminde, elli yedi, elli sekiz veya elli dokuzuncu yılda {cite:ibn-hajar-isaba p.210} öldü.
+Muaviye halifeliği sırasında, yedinci, sekizinci veya elli dokuzuncu yıllarda öldü {cite:ibn-hajar-isaba p.210}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta onu, büyük Qureyş alimlerinden ve soyundan gelen alimlerden biri olan Nofal'dan bir Qureyşi olarak tanımlar ve Bedir'in esirleri için Peygamber'e fidye için geldiği ve Mağrip namazı sırasında At-Tur suresini dinlediği belirtilir; bu da onun sözlerine göre iman kalbine ilk kez girdiğinde gerçekleşmiştir {cite:islamenc 108/10151}.
