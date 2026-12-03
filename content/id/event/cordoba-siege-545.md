@@ -2,8 +2,8 @@
 id: event/cordoba-siege-545
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/cordoba-siege-545.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/cordoba-siege-545.md}
 ---
 ## Ikhtisar
 Pada tahun 545 H, Alfonso, penguasa Toledo dan tanah Galicia, maju [[place/cordoba|Córdoba]] Ia mengepungnya dengan empat puluh ribu penunggang kuda, dan rakyatnya sangat berkurang. Abd al-Mu'min mengirim pasukan berjumlah dua belas ribu kavaleri, dan Alfonso mundur saat mereka mendekatinya. {cite:nafh-tib-maqqari p.382}

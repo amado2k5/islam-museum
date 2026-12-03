@@ -2,16 +2,16 @@
 id: event/fadl-ibn-mahan-sindan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/fadl-ibn-mahan-sindan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/fadl-ibn-mahan-sindan.md}
 ---
-## Ringkasan
-Al-Baladhuri menceritakan bahwa [[person/al-fadl-ibn-mahan|Al-Fadl ibn Mahan]], mantan Banu Sama, menaklukkan [[place/sindan|Landasan Landasan dan]] menaklukkannya, serta berdoa untuk al-Ma'mun di sebuah masjid megah yang dibangunnya di sana. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Laporan Beladori menyebutkan bahwa [[person/al-fadl-ibn-mahan|Al-Fadl bin Mahan]], salah satu agen Putra Surga, diserang [[place/sindan|landasan besi]] Ia mengalahkan mereka dan memanggil Al-Ma'mun ke sebuah masjid komunal yang dibangunnya di sana. {cite:futuh-buldan-maarif-1407}
 
 ## Al-Fadl dan putra-putranya
-Al-Fadl mengirim sebuah vila dan juru tulisnya kepada al-Ma'mun. Ketika ia meninggal, putranya Muhammad menggantikannya dan berbaris dengan tujuh puluh kapal perang ke Mid-Hind, membunuh beberapa di antaranya. Ia kembali ke Andan, di mana saudaranya bernama Mahan menang, sehingga ia menulis surat kepada al-Mu'tasim dan memberinya kayu jati besar. {cite:futuh-buldan-maarif-1407}
+Al-Fadl mengirimkan sebuah vila beserta suratnya kepada al-Ma'mun. Ketika ia meninggal, putranya Muhammad menggantikannya dan berangkat bersama tujuh puluh kapal perang ke pesisir India, di mana ia membunuh banyak dari mereka. Ia kembali ke landasan besi, tempat saudaranya Mahan telah menang, sehingga ia menulis surat kepada al-Mu'tasim dan mengirimkan sejumlah besar kayu jati kepadanya. {cite:futuh-buldan-maarif-1407}
 
 ## Tamat
-Al-Baladhuri menyebutkan bahwa orang India berbalik melawan Mahan, membunuhnya, menyalibkannya, lalu menaklukkan Landasan dan meninggalkan masjidnya agar umat Muslim dapat berkumpul dan berdoa untuk khalifah. {cite:futuh-buldan-maarif-1407}
+Al-Baldhari mengatakan orang India berbalik melawan Mahan, membunuhnya, menyalibkannya, lalu mengalahkan landasan besi, meninggalkan masjidnya kepada umat Muslim untuk berkumpul di sana dan berdoa kepada khalifah. {cite:futuh-buldan-maarif-1407}
 
-Jangan sebutkan tanggal dalam teks ini. Sumber tambahan diperlukan.
+Tidak ada tanggal yang disebutkan dalam teks ini. Sumber tambahan diperlukan.

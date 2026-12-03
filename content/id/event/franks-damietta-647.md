@@ -2,14 +2,14 @@
 id: event/franks-damietta-647
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/franks-damietta-647.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/franks-damietta-647.md}
 ---
-## Ringkasan
-Shadharat al-Dhahab menceritakan bahwa bangsa Frank mendarat di Damietta melalui darat dan laut pada Rabi' al-Awwal tahun 647 H, dan mereka memerintah di sana tanpa pukulan atau tikaman. {cite:shadharat-dhahab p.245-246}
+## Ikhtisar
+"Pecahan Emas" menyebutkan bahwa bangsa Frank mengepung Damietta melalui darat dan laut di Rabi' al-Awwal tahun 647 AH dan merebutnya tanpa pukulan atau dorongan. {cite:shadharat-dhahab p.245-246}
 
 ## Sultan
-Sultan al-Salih Najm al-Din Ayyub berkuasa di Mansurah, sehingga ia marah kepada rakyat Damietta dan menggantung enam puluh tokoh terhormatnya. Ia kemudian meninggal pada malam pertengahan Sha'ban dan menyembunyikan kematiannya selama beberapa hari. Ia memimpin Mamluk-nya Aqtay ke benteng Kifa, dan Turan Shah mengangkat putranya. {cite:shadharat-dhahab p.245-246}
+Sultan al-Salih Najm al-Din Ayyub berada di Mansoura. Ia marah kepada rakyat Damietta dan mengeksekusi enam puluh tokoh terkemuka di sana. Ia kemudian meninggal pada malam pertengahan Sha'ban, dan kematiannya disembunyikan selama beberapa hari. Kliennya mengirim Aqtay ke benteng Kifa dan membawa putranya Turan Shah. {cite:shadharat-dhahab p.245-246}
 
 ## Pertempuran Mansoura
-Pertempuran berlangsung di Dhu al-Qi'dah. Bangsa Frank maju hingga mencapai koridor Sultan, di mana komandan pasukan Fakhr al-Din ibn al-Sheikh bertempur hingga ia tewas. Umat Muslim dikalahkan, lalu berbalik melawan bangsa Frank, dan banyak dari mereka tewas. {cite:shadharat-dhahab p.245-246}
+Pertempuran berlangsung di Dhu al-Qada. Ia menyerang bangsa Frank hingga mereka mencapai pintu masuk Sultan, dan bertarung melawan komandan tentara, Fakhr al-Din ibn al-Sheikh, hingga ia tewas. Umat Muslim dikalahkan, lalu kembali ke bangsa Franka, membunuh sejumlah besar dari mereka. {cite:shadharat-dhahab p.245-246}

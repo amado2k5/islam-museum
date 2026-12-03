@@ -2,14 +2,16 @@
 id: event/franks-evacuate-damietta-618
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/franks-evacuate-damietta-618.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/franks-evacuate-damietta-618.md}
 ---
 ## Ringkasan
-Pada tahun enam ratus delapan belas, Raja al-Ashraf berbaris untuk menyelamatkan saudaranya Al-Kamil, ditemani oleh pasukan al-Sham. Bangsa Franka meninggalkan Damietta dengan kavaleri dan infanteri selama masa gelombang Sungai Nil. Mereka berkemah di sebuah kanal, dan umat Muslim menyeberangi Sungai Nil tetapi tidak menguji mereka sampai tiba di Damietta. Armada datang, merebut kapal-kapal Franka, dan menangkap sekitar delapan ratus penunggang kuda, termasuk penguasa Acre dan sekelompok pria {cite:shadharat-dhahab p. 79}.
+Pada tahun 618 H, Malik al-Ashraf berangkat membantu saudaranya Al-Kamil, ditemani oleh tentara Suriah. Pada masa Agresi Nil, orang asing meninggalkan Damietta dengan menunggang kuda dan berjalan kaki lalu mendirikan kemah di kanal. Muslim melepaskan air Sungai Nil di atasnya, mencegah Inggris mencapai Damietta. Kemudian armada laut datang, merebut perahu Eropa, dan menangkap sekitar delapan ratus penunggang kuda, termasuk gubernur Acre dan banyak infanteri. {cite:shadharat-dhahab p. 79}
 
-Ketika mereka melihat pengkhianatan itu, mereka meminta perdamaian dengan menyerahkan Damietta kepada al-Kamil, yang setuju. Kemudian saudara-saudaranya, Yang Paling Mulia dan Terhormat, datang kepadanya dengan pasukan di Rajab, melakukan misi besar, membawa raja-raja Franka, memberikan kebaikan kepada mereka, dan berdiri dalam pelayanannya bersama yang Terhormat dan Mulia. Itu adalah hari yang tak terlupakan {cite:shadharat-dhahab p. 79}.
+## Perdamaian dan Sambutan
+Ketika orang Eropa melihat ketidakberdayaan mereka, mereka menuntut perdamaian dengan syarat menyerahkan Damietta kepada al-Kamil, dan al-Kamil setuju. Kemudian di Rajab, saudara-saudara mereka, Mu'azzam dan al-Ashraf, datang dengan pasukan. al-Kumail mengorganisir pesta besar, mengundang raja-raja asing, dan memberi hadiah kepada mereka, sementara Mu'a'am dan al-Ashraf berdiri melayani mereka. Itu adalah hari yang tak terlupakan. {cite:shadharat-dhahab p. 79}
 
-Rajih al-Hilli berdiri dan membacakan sebuah puisi yang meliputi: "Dan lidah alam semesta memanggil bumi, 'Ranma' * Tempat sucinya di antara pukulan dan nyanyian * Para penyembah Yesus, bahkan Yesus dan rombongannya * Dan Musa semua mendukung Muhammad," dan ia merujuk pada tiga saudara {cite:shadharat-dhahab p. 79}.
+Kemudian Rajeh Al-Hilli berdiri dan membacakan sebuah puisi pada kesempatan itu di mana ia merujuk pada tiga saudara tersebut. {cite:shadharat-dhahab p. 79}
 
-Dengan demikian, kampanye Franka di Damietta berakhir, yang mereka rebut pada tahun 1660 setelah rakyatnya dikepung dan wabah wabah melanda. Mereka mengembalikannya dalam dua tahun dengan ketidakmampuan yang mereka anggap sebagai rampasan; pelajarannya tetap lama dalam hati nurani, karena orang-orang melihat bahwa tanah Islam hanya bisa diambil oleh kesalahan rakyatnya, bukan oleh kekuatan musuh mereka {cite:shadharat-dhahab p. 66, 79}.
+## Perlombaan
+Dengan demikian, kampanye Eropa berakhir, di mana mereka merebut Damietta pada tahun 616 H, setelah mengepung penduduk kota dan menyebarkan wabah di sana. Dua tahun kemudian, mereka merebut kembali pertempuran dengan kelemahan mereka, yang mereka anggap sebagai rampasan perang. Peristiwa ini menjadi pelajaran di hati orang-orang untuk waktu yang lama: bahwa kota-kota Islam tidak diserang dengan kekerasan tetapi oleh kesalahan penduduknya. {cite:shadharat-dhahab p. 66, 79}

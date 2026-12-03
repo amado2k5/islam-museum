@@ -2,15 +2,15 @@
 id: event/ibn-al-ashath-tabaristan-campaign
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/ibn-al-ashath-tabaristan-campaign.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/ibn-al-ashath-tabaristan-campaign.md}
 ---
-## Ringkasan
-Ubayd Allah ibn Ziyad [[person/muhammad-ibn-al-ashath-al-kindi|Muhammad ibn al-Ash'ath ibn Qays al-Kindi]] [[place/tabaristan|mengangkatnya sebagai gubernur Tabaristan]]. Inilah yang diceritakan al-Baladhuri. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+عين عبيد الله بن زياد [[person/muhammad-ibn-al-ashath-al-kindi|محمد بن الأشعث بن قيس الكيندي]] فوق [[place/tabaristan|تبرستان]]، وفقا للبلضوري. {cite:futuh-buldan-maarif-1407}
 
-## Berita
-Muhammad mendamaikan rakyatnya dan membuat kontrak dengan mereka. Kemudian mereka memberinya waktu sampai dia masuk, merebut selat melawan dirinya, dan membunuh putranya Abu Bakr. Muhammad selamat. {cite:futuh-buldan-maarif-1407}
+## الحساب
+عقد محمد السلام مع شعبها وأبرم معهم عهدا. ثم أعطوه وقتا حتى يدخل، واستولوا على الممرات ضده وقتلوا ابنه أبو بكر. هرب محمد. {cite:futuh-buldan-maarif-1407}
 
-Setelah itu, Muslim terus menyerbu perbatasan tersebut sambil berhati-hati agar tidak menembus wilayah musuh. {cite:futuh-buldan-maarif-1407}
+بعد ذلك واصل المسلمون غارات تلك الحدود، خوفا من التوغل عميقا في أرض العدو. {cite:futuh-buldan-maarif-1407}
 
-Gubernur yang mengangkatnya adalah [[person/ubayd-allah-ibn-ziyad|Ubayd Allah ibn Ziyad]]. Tanggal tersebut tidak disebutkan dalam data: diperlukan sumber tambahan.
+الحاكم الذي عينه كان [[person/ubayd-allah-ibn-ziyad|عبيد الله بن زياد]]. التاريخ غير مذكور في البيانات: هناك حاجة إلى مصدر إضافي.
