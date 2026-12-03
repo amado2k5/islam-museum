@@ -2,17 +2,17 @@
 id: question/what-is-kaaba
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/question/what-is-kaaba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/question/what-is-kaaba.md}
 ---
 
-## Jawaban Singkat
-Ka'bah adalah sebuah bangunan di Masjid Agung di Mekah, yang dikunjungi umat Muslim saat salat dan dilakukan oleh para peziarah. Di sini terdapat Rumah Suci.
+## Jawaban singkatnya
+Ka'bah adalah sebuah bangunan di Masjid Agung di Mekah. Muslim menghadapnya saat salat mereka, dan para peziarah mengelilinginya; di sini terdapat Rumah Bangsawan.
 
-## Jawaban yang sangat rinci
-Ka'bah adalah sebuah bangunan di Masjid Agung di Mekah, dan merupakan lokasi Rumah Suci, tempat umat Muslim berpaling saat salat dan melaksanakan Tawaf selama Haji dan Umrah. Kota [[place/mecca|Mekah]] menampilkan lokasinya dalam konteks umum.
-Ritual ini terkait dengan [[practice/hajj|ritual ziarah]], karena ritual dilakukan di sekitarnya.
-Entri ini menyajikan sumber-sumber yang menyebutkan konstruksinya dan perselisihan sejarah tentang asal-usulnya, tanpa penilaian.
+## Jawaban rinci
+Ka'bah adalah sebuah bangunan di Masjid Agung di Mekah. Ini adalah lokasi Rumah Suci yang dihadapi umat Muslim saat salat dan mengelilingi Masjid Suci saat Haji dan Umrah. [[place/mecca|Mekah]] Laporan ini menempatkan posisinya dalam konteks yang lebih luas.
+Terkait dengan tugas [[practice/hajj|Haji]], karena ritual diadakan di sekitarnya.
+Entri tersebut memberikan sumber yang menyebutkan konstruksinya dan perselisihan sejarah tentang asal-usulnya, tanpa membuat penilaian.
 
 ## Apa yang tidak disebutkan di sini
-Detail dan ketidaksepakatan ditambahkan dalam entri yang ditautkan.
+Detail dan ketidaksesuaian ditambahkan dalam entri terkait.

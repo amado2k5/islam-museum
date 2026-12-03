@@ -2,12 +2,11 @@
 id: screen/ayat-al-hubb-2008
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/screen/ayat-al-hubb-2008.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/screen/ayat-al-hubb-2008.md}
 ---
-
-## Ringkasan
-"Verses of Love" adalah film Indonesia tahun 2008 tentang kehidupan Muslim kontemporer, disutradarai oleh [[person/hanung-bramantyo|Hanung Pramantyo]]. Pemerannya antara lain [[person/fedi-nuril|None]], [[person/carissa-putri|None]], [[person/rianti-cartwright|Rianti Cartwright]], [[person/zaskia-adya-mecca|None]], dan [[person/melanie-putria-dewita-sari|None]]. Berdasarkan novel karya Habib Rahman Shirazi tentang seorang mahasiswa Indonesia yang taat di Al-Azhar dan kisah cintanya, film Indonesia ini menjadi fenomena sinematik yang menggeser drama Indonesia ke arah romansa religius. {cite:wikidata} {cite:imdb}
+## Ikhtisar
+"Ayat-Ayat Sintha" adalah film tentang kehidupan Islam kontemporer, dirilis pada tahun 2008, diproduksi di Indonesia, dan disutradarai [[person/hanung-bramantyo|Hanong Bramanthieu]]. Di antara para pemain paling menonjol di dalamnya [[person/fedi-nuril|Tidak ada apa-apa]], [[person/carissa-putri|Tidak ada apa-apa]], [[person/rianti-cartwright|Ryanty Cartwright]], [[person/zaskia-adya-mecca|Tidak ada apa-apa]] و [[person/melanie-putria-dewita-sari|Tidak ada apa-apa]]. Film Indonesia yang diadaptasi dari novel karya Habib al-Rahman al-Shirazi menceritakan kisah seorang mahasiswa Indonesia yang setia pada Al-Azhar dan cintanya; sebuah fenomena sinematik yang mengubah drama Indonesia menjadi kisah cinta religius. {cite:wikidata} {cite:imdb}
 
 ## Konteks dan penerimaan
-Karya tersebut terdaftar dalam katalog ruang pameran beserta data dan tautan eksternalnya.
+Karya ini tercantum dalam indeks ruang proyeksi beserta data dan tautan eksternalnya.
