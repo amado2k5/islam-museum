@@ -2,8 +2,8 @@
 id: person/al-hasan-ibn-zayd-al-dai
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/al-hasan-ibn-zayd-al-dai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-hasan-ibn-zayd-al-dai.md}
 ---
 ## Ikhtisar
 Al-Hasan ibn Zayd, pemanggil kebenaran, adalah pemimpin arus Al-Alaa di Tabaristan. Ia melanjutkan arus ini pada tahun 250 H di Al-Rai dan antara Daylam, dan merupakan anak pertama dari tiga putra Al-Hasan di negara bagian Tabaristan. {cite:tarikh-khulafa-minhaj-1434 p.795}
