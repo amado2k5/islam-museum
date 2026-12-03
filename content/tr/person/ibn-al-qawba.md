@@ -2,10 +2,19 @@
 id: person/ibn-al-qawba
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-al-qawba.md}
+translators: ["Claude Haiku 5.5, machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-10-translate, source: "translated from content/ar/person/ibn-al-qawba.md" }
+status: { review: published }
 ---
 ## Özet
-Muhammed bin Muhammed bin Abdurrahman el-Ca'fari, Rukn al-Din, Ebu Abdullah, İbn el-Kub olarak bilinir: Fatvalar verirken aynı zamanda hikmet ve tıp uygulayan seçkin Maliki âlimlerinden biridir. Tunus'ta doğmuş, orada eğitim görmüş, Şam'da eğitim görmüş, Kahire'ye yerleşmiş ve 738 Hicri (1338 M.S.) yılında ölmüştür. {cite:al-aalam v.7 p.34}
+Muhammed b. Muhammed b. Abdurrahman el-Cafferî, Rükünüddin Ebu Abdullah, İbnü'l-Kavba diye bilinir: Mâlikî âlimlerinin seçkinlerinden olup hikmet ve tıpla uğraşırken fetva da verirdi. Tunus'ta doğdu, orada ve Şam'da öğrenim gördü, Kahire'ye yerleşti ve 738 H. (1338 M.) yılında vefat etti. {cite:al-aalam v.7 p.34}
 
-İbn Seyyid el-Nas, İbn Sina'nın El-Şifa kitabını her gece okumayı hiç bırakmadığını ve ona ne kadar daha bakmaya devam edeceksin diye sorduğunda dedi. Şöyle dedi: Rehber olmak istiyorum. "Tafsir Suresi Kaf" ve "El-Mutanabbi Diwanı Üzerine Yorum" gibi şiirleri ve yazıları vardır. {cite:al-aalam v.7 p.34}
+İbn Seyyidi'n-Nas, onun her gece İbn Sînâ'nın «eş-Şifâ» kitabını okumayı aksatmadığını nakleder; kendisine: "Bu kitaba ne zamana kadar bakacaksın?" diye sorulduğunda: "Hidayet bulmak istiyorum" demiştir. Şiirleri ve eserleri vardır; bunlar arasında «تفسير سورة ق» ve «تعليق على ديوان المتنبي» bulunur. {cite:al-aalam v.7 p.34}
+
+## Ez-Ziriklî'de: «el-A'lâm»
+
+Ziriklî, Muhammed b. Muhammed b. Abdurrahman el-Cafferî, Rükünüddin Ebu Abdullah'ın biyografisini verir ve hayatını 664 ile 738 H. (1266 - 1338 M.) arasında gösterir. Onu, hikmet ve tıpla uğraşırken fetva da veren seçkin Mâlikîlerden biri olarak niteler; Tunus'ta doğduğunu, orada ve Şam'da okuduğunu ve Kahire'ye yerleştiğini belirtir. {cite:al-aalam vol. 7 p. 35}
+
+Ziriklî, İbn Seyyidi'n-Nas'tan naklen onun her gece İbn Sînâ'nın «eş-Şifâ» kitabını okumayı aksatmadığını, bir gün kendisine bu kitaba ne zamana kadar bakacağının sorulduğunu ve "Hidayet bulmak istiyorum" diye cevap verdiğini aktarır. Ayrıca şiirleri ve eserleri olduğunu; bunlar arasında «تفسير سورة ق» ve «تعليق على ديوان المتنبي» bulunduğunu ekler. {cite:al-aalam vol. 7 p. 35}
+
+Dipnotunda «ديوان الإسلام» (yazma), «بغية الوعاة» (97) ve «الدرر الكامنة» (4: 181 - 184) kaynaklarına atıfta bulunur; «الدرر الكامنة»nın bazı Mağribîlerden aktarımla «القوبع»ın bir kuş olduğunu bildirdiğini not eder. {cite:al-aalam vol. 7 p. 35}

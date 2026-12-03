@@ -2,12 +2,22 @@
 id: person/al-nasimi-al-manzilawi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-nasimi-al-manzilawi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-8-translate, source: "ابن العماد، شذرات الذهب ⁦(نص مستخرج)⁩" }
 ---
 
-## Mohammed bin Dawood Al-Naseemi Al-Manzalawi
+## Muhammad bin Dawud an-Nasimi al-Manzilawi
 
-Muhammad bin Dawood Al-Naseemi Al-Manzalawi, sheikh yang benar, salah satu yang berpegang teguh pada Sunnah dalam kata-kata dan tindakan, menulis sebuah risalah yang ia sebut "Jalan Kemiskinan Muhammadan," di mana ia mencatat firman, tindakan, dan kondisi Nabi yang muncul kepada bangsanya. Ia biasa berkata: "Kami tidak memiliki Sheikh kecuali Rasul Allah" {cite:shadharat-dhahab p. 426}.
+Muhammad bin Dawud an-Nasimi al-Manzilawi adalah seorang syaikh yang saleh, yang berpegang teguh pada sunnah dalam ucapan dan perbuatannya. Ia menulis risalah berjudul «Thariqah al-Faqr al-Muhammadi», yang memuat ucapan, perbuatan dan keadaan Nabi yang tampak bagi umatnya; dan ia biasa berkata: «Kami tidak punya syaikh selain Rasulullah». {cite:shadharat-dhahab p. 426}.
 
-Ia akan melafalkan kepada para tamu, melayani orang miskin dan yang terdampar di dekatnya, membersihkan apa yang ada di bawah mereka, dan tidak mengkhususkan diri dalam apa pun untuk mereka. Kadang-kadang tamu akan mengetuknya di malam hari tanpa ada yang bisa dibacakan, sehingga ia mengangkat panci di atas api, menyiram air, dan menyalakannya. Kadang-kadang mereka melihatnya sebagai nasi dan susu, kadang nasi dan makanan manis, kadang daging dan kaldu, dan kadang daging ayam ditemukan di dalamnya. Ia memiliki banyak kebajikan. Ia meninggal di kota Al-Nasimiyah dan dimakamkan di samping zawiya-nya, dan makamnya di sana jelas terlihat dan dikunjungi {cite:shadharat-dhahab p. 426-427}.
+Ia menjamu para tamu, melayani orang-orang fakir dan mereka yang tinggal di tempatnya, membersihkan kotoran mereka, dan tidak membedakan dirinya dari mereka dalam hal apa pun. Terkadang seorang tamu datang pada malam hari dan ia tidak memiliki apa pun untuk dihidangkan; maka ia meletakkan periuk di atas api, mengisinya dengan air dan menyalakan api di bawahnya. Kadang orang-orang melihat di dalamnya nasi dan susu, kadang nasi dan manisan, kadang daging dan kuah, dan kadang mereka bahkan mendapati daging ayam di dalamnya. Keutamaannya banyak. Ia wafat di negeri an-Nasimiyyah dan dimakamkan di samping zawiyahnya; makamnya tampak dan diziarahi. {cite:shadharat-dhahab p. 426-427}
+
+## Dalam Ibnu al-Imad: «Syadzarat adz-Dzahab»
+
+Ibnu al-Imad mencatat Muhammad bin Dawud an-Nasimi al-Manzilawi di antara wafatnya pada tahun 901 H, dan menggambarkannya sebagai syaikh yang saleh, salah seorang yang berpegang pada sunnah Nabi dalam ucapan dan perbuatannya. {cite:shadharat-dhahab vol. 10 p. 17}
+
+Ia menyebut bahwa ia menulis risalah berjudul «Thariqah al-Faqr al-Muhammadi», yang di dalamnya ia mencatat ucapan, perbuatan dan keadaan Nabi yang ditampakkan kepada umatnya; bahwa ia biasa berkata «kami tidak punya syaikh selain Rasulullah»; dan bahwa ia menjamu tamu serta melayani orang-orang fakir dan mereka yang tinggal bersamanya, membersihkan kotoran mereka dan tidak membedakan dirinya dari mereka dalam hal apa pun. {cite:shadharat-dhahab vol. 10 p. 17}
+
+Kemudian ia meriwayatkan bahwa ketika seorang tamu kadang datang pada malam hari dan ia tidak memiliki apa pun untuk dihidangkan, ia meletakkan periuk berisi air di atas api dan menyalakannya, lalu mereka melihat di dalamnya kadang nasi dan susu, kadang nasi dan manisan, kadang daging dan kuah, dan kadang mereka mendapati daging ayam. Ia menambahkan bahwa keutamaannya banyak, dan bahwa ia wafat di negeri an-Nasimiyyah dan dimakamkan di samping zawiyahnya, tempat makamnya tampak dan diziarahi. {cite:shadharat-dhahab vol. 10 p. 17}
+
+Catatan kaki editor atas namanya merujuk pada biografinya dalam al-Kawakib as-Sa'irah (1/ 46), Jami' Karamat al-Auliya' (1/ 172) dan Mu'jam al-Mu'allifin (9/ 298). {cite:shadharat-dhahab vol. 10 p. 17}

@@ -9,17 +9,17 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لمحمد بن مهران؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Muhammad ibn Mahran; the entry is not yet checked on the page."
-  es: "Ficha preliminar para Muhammad ibn Mahran; la entrada aún no ha sido revisada en la página."
-  fr: "Fiche de conscription de Muhammad ibn Mahran; l'entrée n'est pas encore cochée sur la page."
-  ur: "محمد بن مہران کے لیے ڈرافٹ کارڈ؛ صفحہ پر ابھی تک اندراج کی جانچ نہیں کی گئی ہے۔"
-  tr: "Muhammed bin Mehran için ön kart; çevirisi henüz sayfada incelenmemiştir."
-  id: "Kartu awal untuk Muhammad bin Mehran; terjemahannya belum ditinjau di halaman."
+  ar: "أبو جعفر محمد بن مهران الرازي الجمال، حافظ رحّال، روى عن فضيل بن عياض وخلق كثير وحدّث عنه الشيخان وغيرهما، وتوفي سنة 239هـ {cite:shadharat-dhahab vol. 3 p. 178}."
+  en: "Abu Ja'far Muhammad ibn Mahran al-Razi al-Jammal, a travelling hafiz who narrated from Fudayl ibn Iyad and many others and from whom al-Shaykhan and others narrated; died 239 AH {cite:shadharat-dhahab vol. 3 p. 178}."
+  es: "Abu Ja'far Muhammad ibn Mahran al-Razi al-Jammal, hafiz viajero que transmitió de Fudayl ibn Iyad y de muchos otros, y de quien transmitieron al-Shaykhan y otros; murió en 239 AH {cite:shadharat-dhahab vol. 3 p. 178}."
+  fr: "Abu Ja'far Muhammad ibn Mahran al-Razi al-Jammal, hafiz voyageur qui transmit de Fudayl ibn Iyad et de nombreux autres, et de qui al-Shaykhan et d'autres transmirent ; mort en 239 AH {cite:shadharat-dhahab vol. 3 p. 178}."
+  ur: "محمد بن مہران، ابو جعفر الرازی الجمال، حافظ اور جوّال؛ فضیل بن عیاض اور بہت سے دوسروں سے روایت کی، اور ان سے شیخین اور دوسروں نے روایت کیا، اور 239ھ میں وفات پائی {cite:shadharat-dhahab vol. 3 p. 178}۔"
+  tr: "Ebû Ca'fer Muhammed b. Mihrân er-Râzî el-Cemmâl, gezgin hâfız; Füdayl b. İyâz ve birçok kişiden rivayet etti, ondan eş-Şeyhân ve başkaları rivayet etti; 239 yılında vefat etti {cite:shadharat-dhahab vol. 3 p. 178}."
+  id: "Abu Ja'far Muhammad ibnu Mihran ar-Razi al-Jammal, hafiz yang berkelana; ia meriwayatkan dari Fudhail ibnu Iyadh dan banyak lainnya, dan darinya meriwayatkan al-Syaikhan dan lainnya; wafat pada tahun 239 H {cite:shadharat-dhahab vol. 3 p. 178}."
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/shadharat-dhahab]
 died: { edtf: "853", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Khatib al-Baghdadi (Tarikh Baghdad) Agrees with Wikidata Q106682906 (P570, a statement without a reference), item revision 2111114787, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/iraq, confidence: low, note: "Early-Abbasid figure (al-A'lam; regions: levant-iraq).", sources: [source/al-aalam] }

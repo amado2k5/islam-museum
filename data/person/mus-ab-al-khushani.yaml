@@ -23,8 +23,8 @@ regions: [maghreb]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
-  - { type: died_in, target: place/bejaia, sources: [source/mawsuat-a3lam-ulama-adaba], confidence: medium, note: "He studied under Abd al-Haqq al-Ishbili at Bejaia {cite:mawsuat-a3lam-ulama-adaba}.'" }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab]
+  - { type: died_in, target: place/fez, confidence: high, note: "Al-Zirikli, al-A'lam vol. 7 p. 249: he settled in Fes and died there.", sources: [source/al-aalam] }
+sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3

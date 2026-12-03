@@ -24,7 +24,7 @@ died: { edtf: "0930/0931", hijri: "0319", calendar: gregorian, precision: year, 
 relations:
   - { type: born_in, target: place/nishapur, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/mecca, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/shadharat-dhahab]
+sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/islamenc, source/shadharat-dhahab]
 external_ids:
   wikidata: Q6419122
 provenance:
