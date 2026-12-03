@@ -1,0 +1,29 @@
+id: source/unwan-al-majd
+class: source
+kind: reference_data
+type: book
+label:
+  ar: "عنوان المجد في تاريخ نجد"
+  en: "Unwan al-Majd fi Tarikh Najd"
+summary:
+  ar: "كتاب تاريخ نجد المنسوب في بيانات موقع أرشيف إلى عثمان بن عبد الله بن بشر، يسرد حوادث السنين سنة بسنة، ومنه خبر حملة محمد علي باشا على نجد: حملة أحمد طوسون على الحجاز سنة 1226، وحصار المدينة ودخول مكة، ثم حملة إبراهيم باشا وحصار الدرعية واستسلام عبد الله بن سعود سنة 1233."
+  en: "The Najdi chronicle Unwan al-Majd fi Tarikh Najd, attributed in the archive.org item metadata to Uthman ibn Abd Allah ibn Bishr, running year by year. Its notice of Muhammad Ali Pasha's campaign in Najd covers Ahmad Tusun's expedition to the Hijaz in 1226, the siege of Medina and the entry into Mecca, then Ibrahim Pasha's campaign, the siege of Dir'iyah and the surrender of Abdullah ibn Saud in 1233."
+title: "عنوان المجد في تاريخ نجد"
+author:
+- family: unknown
+  given: unknown
+URL: https://archive.org/details/1_20200128_202001
+language: ar
+reliability_note: "The edition is not identified: the archive.org item 1_20200128_202001 is a two-volume scan whose OCR renders the title page illegibly and whose metadata gives no publisher or publication date. The item metadata names عثمان بن عبد الله بن بشر as the author, but that attribution was not read from the title page, so the author is recorded as unknown. The text is usable for continuous prose, but the OCR garbles many year headings and some words; the headings 1226 and 1233 were read from the printed page images, and the 1228 and 1232 headings are legible in the OCR. The book's account is reported as its own."
+open_access: true
+sources:
+- source/unwan-al-majd
+provenance:
+  layer: copyrighted-reference
+  source: "عنوان المجد في تاريخ نجد, archive.org item 1_20200128_202001, https://archive.org/details/1_20200128_202001, read 3 December 2026 (DeepSeek packet deepseek-event-20); archive.org text"
+  generated_by: DeepSeek
+  model: deepseek-flash
+  run: prose-gaps-2026-12-03b
+status:
+  review: draft
+  completeness: 1
