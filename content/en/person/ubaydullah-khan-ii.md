@@ -2,21 +2,22 @@
 id: person/ubaydullah-khan-ii
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ubaydullah-khan-ii.md}
 ---
 
-## Summary
+## Ringkasan
 
-Ubaydullah Khan II (1675-1711) was the seventh khan of Bukhara of the Ashtarkhanid dynasty; he ascended the throne in 1702 as the son and successor of Subhan Quli Khan and ruled until his killing.{cite:wikipedia-ubaydullah-khan-ii-ru} The Russian article explains that modern historians call him "Ubaydullah II" to avoid confusion with the Shaybanid Ubaydullah Khan (r. 1533-1540), and the two men are not to be conflated.{cite:wikipedia-ubaydullah-khan-ii-ru}
+Ubaydullah Khan II (1675–1711) adalah Khan ketujuh Bukhara dari dinasti Ashtarkhanid. Ia naik takhta pada tahun 1702 sebagai penerus ayahnya Subhan Quli Khan dan memerintah hingga kematiannya.{cite:wikipedia-ubaydullah-khan-ii-ru} Artikel Rusia menjelaskan bahwa sejarawan kontemporer memanggilnya 'Ubaydullah II' untuk membedakannya dari Ubaydullah Khan al-Shaybani (memerintah 1533–1540), sehingga ia tidak membingungkan kedua pria tersebut.{cite:wikipedia-ubaydullah-khan-ii-ru}
 
-## The struggle with the tribal chiefs
+## Konflik dengan kepemimpinan suku
 
-His reign was marked by a fierce struggle between the great Uzbek tribes and the khans for power in Bukhara: he strove for absolutism and tried to push the tribal nobility out of government and concentrate it in the hands of low-born men appointed by and dependent on him, and his elevation of Turaquli-biy as supreme qushbegi caused particular discontent; his whole reign passed in continuous wars with rebellious vassals.{cite:wikipedia-ubaydullah-khan-ii-ru} In Balkh Muhammad Muqim declared himself independent of Bukhara before his ataliq Mahmud-biy killed him in 1706 and proclaimed himself khan; an independent Samarkand khanate and an independent Shahrisabz domain also arose in these years, and in Fergana the Ming dynasty founded the Kokand Khanate in 1710.{cite:wikipedia-ubaydullah-khan-ii-ru}
+Masa pemerintahannya ditandai oleh konflik sengit antara suku-suku utama Uzbekistan dan khanate untuk kekuasaan di Bukhara; ia menginginkan pemerintahan mutlak dan berusaha mengecualikan bangsawan suku dari administrasi, membatasi mereka hanya pada orang biasa yang menunjuk dan bergantung padanya. Pengangkatannya memicu kebencian luas dan menyebabkan seluruh pemerintahannya berperang terus-menerus dengan para gubernur pemberontak.{cite:wikipedia-ubaydullah-khan-ii-ru} Di Balkh, Muhammad Muqeem menyatakan kemerdekaannya dari Bukhara, kemudian jimatnya Mahmud Bey dibunuh pada tahun 1706 dan menyatakan dirinya Khan. Selama pemerintahannya, Khanat Samarkand yang merdeka dan Emirat merdeka Shahr-e Sabz juga muncul. Pada tahun 1710, dinasti Ming mendirikan Khanat Qokand.{cite:wikipedia-ubaydullah-khan-ii-ru}
 
-## The monetary reform and his garden
+## Reformasi Moneter dan Pengembangan Perkotaan
 
-Economic crisis, an empty treasury and declining trade forced the khan to a monetary reform in 1708, but it was carried out carelessly and without thought: new coins were issued containing no more than 9 percent silver, several times less than before the reform, and a forced exchange rate was imposed, producing a monetary crisis and popular discontent.{cite:wikipedia-ubaydullah-khan-ii-ru} About two years before his death he laid out a great charbagh garden west of Bukhara near the Talipach gate, called Khanabad, with a palace, fruit and ornamental trees and flowers and a high wall; it was where he most loved to spend his time.{cite:wikipedia-ubaydullah-khan-ii-ru} The known historians of his reign were Abdurrahman-i Tali and Mir Muhammad Amin-i Bukhari.{cite:wikipedia-ubaydullah-khan-ii-ru}
+Krisis ekonomi, kekosongan kas, dan memburuknya perdagangan memaksa Khan untuk melaksanakan reformasi moneter pada tahun 1708, namun dilakukan secara tergesa-gesa dan tanpa persiapan: mata uang baru dengan jumlah perak tidak lebih dari 9 persen dicetak dan harga wajib diberlakukan, yang menyebabkan krisis moneter dan ketidakpuasan rakyat.{cite:wikipedia-ubaydullah-khan-ii-ru} Sekitar dua tahun sebelum kematiannya, ia mendirikan kebun besar (Charbagh) dekat Bab Talibash di barat Bukhara, yang ia beri nama Khan Abad. Ia membangun sebuah istana di sana, menanamnya dengan pohon buah yang indah, mengelilinginya dengan tembok tinggi, dan menjadi tempat favoritnya untuk tinggal.{cite:wikipedia-ubaydullah-khan-ii-ru} Di antara sejarawan pada masanya adalah Abd al-Rahman Tal' dan Mir Muhammad Amin Bukhari.{cite:wikipedia-ubaydullah-khan-ii-ru}
 
-## Killing and succession
+## Pembunuhan dan Khalifah
 
-His attempt to limit the landholdings of the religious organisations and to tax the powerful Juybari khojas produced a conspiracy against him in which the head of his guard, Javshan, took part; he was killed in 1711 and his palace was plundered.{cite:wikipedia-ubaydullah-khan-ii-ru} His body was buried in the mazar of Sheikh Bahauddin Naqshband, beside his father Subhan Quli Khan, and his brother Abu'l-Fayz Khan (r. 1711-1747) was raised to the throne.{cite:wikipedia-ubaydullah-khan-ii-ru}
+Usahanya membatasi wilayah organisasi keagamaan dan mengenakan pajak kepada Khwaja berkuasa di Juybar memicu konspirasi terhadapnya yang melibatkan kepala pengawalnya, Gushan; ia dibunuh pada tahun 1711 dan istananya dijarah.{cite:wikipedia-ubaydullah-khan-ii-ru} Jenazahnya dimakamkan di makam Sheikh Baha' al-Din Naqshband di sebelah ayahnya Subhan Quli Khan, dan saudaranya Abu al-Faiz Khan (memerintah 1711–1747) naik tahta setelahnya.{cite:wikipedia-ubaydullah-khan-ii-ru}

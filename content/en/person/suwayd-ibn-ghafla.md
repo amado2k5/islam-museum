@@ -2,12 +2,13 @@
 id: person/suwayd-ibn-ghafla
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/suwayd-ibn-ghafla.md}
 ---
 ## Overview
-Suwayd ibn Ghafla, a Successor who was a contemporary of [[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]]. His report with him appears in al-Mas'udi {cite:muruj-al-dhahab p.683}.
+Al-Suwaid bin Ghafla, seorang khalifah yang sezaman dengan [[person/abu-musa-al-ashari|Abu Musa Al-Asharari]]. Laporannya muncul bersamanya di surat kabar Al-Masoudi {cite:muruj-al-dhahab p.683}.
 
-## Abu Musa's report
-al-Mas'udi reports that Abu Musa told him, before Siffin, that this community would send forth two arbiters. Suwayd said to him: "If you live to see that time, beware of being one of the two arbiters" {cite:muruj-al-dhahab p.683}.
+## Laporan Abu Musa
+Al-Mas'udi menyebutkan bahwa Abu Musa memberitahunya dua hari lalu bahwa kelompok ini akan mengirim dua hakim. Al-Suwaidi berkata kepadanya: "Jika kau masih hidup untuk melihat waktu itu, berhati-hatilah agar tidak menjadi salah satu dari dua hakim." {cite:muruj-al-dhahab p.683}.
 
-Abu Musa used to take off his shirt and say: "God has not made for me an ascent in heaven, nor a seat on earth." Then Suwayd met him again and reminded him of what he had said, and he said to him: "Ask your Lord for well-being" {cite:muruj-al-dhahab p.683}.
+Abu Musa akan melepas bajunya dan berkata: "Tuhan tidak menjadikan aku tempat untuk naik di surga maupun tempat duduk di bumi." Kemudian Swedia bertemu lagi dengannya dan mengingatkannya tentang apa yang telah dia katakan, berkata: "Mintalah Tuhanmu untuk kebaikan." {cite:muruj-al-dhahab p.683}.

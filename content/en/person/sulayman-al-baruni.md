@@ -2,27 +2,28 @@
 id: person/sulayman-al-baruni
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sulayman-al-baruni.md}
 ---
 
-# Sulayman al-Baruni
+# Suleiman al-Barouni
 
-## Summary
+## Ringkasan
 
-Sulayman al-Baruni (c. 1870 – 1 May 1940) was a Libyan Ibadi scholar, poet and statesman from the Jabal Nafusa, a leading figure of Libyan resistance to the Italian invasion and afterwards a minister in Oman.{cite:wikipedia-sulayman-al-baruni-en}
+Suleiman Al-Barouni (sekitar 1870 – 1 Mei 1940) adalah seorang cendekiawan, penyair, dan negarawan Ibadi Libya dari Gunung Nafusa, salah satu pemimpin paling terkemuka dalam perlawanan terhadap invasi Italia ke Libya, dan kemudian menjadi Menteri Keuangan di Oman.{cite:wikipedia-sulayman-al-baruni-ar}
 
-## Education
+## Pendidikannya
 
-Born about 1870 in the Jabal Nafusa — Wikidata and the Arabic article's categories specify Jadu — into an Ibadi scholarly family, he studied at the Zitouna in Tunis, at al-Azhar in Cairo, and in the M'zab under the Mozabite Ibadi scholar Muhammad ibn Yusuf Atfayyash.{cite:wikipedia-sulayman-al-baruni-en} In Cairo he ran a press and published the journal al-Asad al-Islami.{cite:wikipedia-sulayman-al-baruni-ar}
+Ia lahir sekitar tahun 1870 di Jabal Nafusa (Wikidata dan kategori artikel Arab didefinisikan sebagai Jado) dalam keluarga Ibadi yang terpelajar. Ia belajar di Masjid Al-Zaytuna di Tunisia dan Masjid Al-Azhar di Kairo, kemudian di Mzab di bawah bimbingan ulama Ibadi Muhammad bin Yusuf Atfish. Ia mendirikan percetakan di Kairo dan menerbitkan surat kabar "Singa Islam."{cite:wikipedia-sulayman-al-baruni-ar}
 
-## Politics and war
+## Politik dan Perang
 
-After the Young Turk revolution of 1908 he sat in the Ottoman Chamber of Deputies for the Jabal Gharbi.{cite:wikipedia-sulayman-al-baruni-en} When Italy invaded Libya in 1911 he fought in the resistance; defeated at al-Asaba'a in March 1913, he later returned as the Ottoman-appointed wali of Tripolitania and was one of the four representatives of the Tripolitanian Republic proclaimed in November 1918.{cite:wikipedia-sulayman-al-baruni-en}
+Setelah Revolusi Turki Muda pada tahun 1908, ia menjadi deputi untuk Pegunungan Barat di Dewan Utusan Ottoman. Ketika Italia menginvasi Libya pada tahun 1911, ia bertempur dalam barisan perlawanan, dan setelah kekalahan Fingers pada Maret 1913, ia keluar dan kembali sebagai gubernur Ottoman di Tripoli di Barat, dan menjadi salah satu dari empat perwakilan Republik Tripolitan yang dideklarasikan pada November 1918.{cite:wikipedia-sulayman-al-baruni-en}
 
-## Exile and death
+## Pengasingan dan kematian
 
-Forced into final exile in 1921, he settled in Oman, where he served as finance minister, and died at Mumbai on 1 May 1940 while travelling with the Sultan of Oman.{cite:wikipedia-sulayman-al-baruni-en} His remains were brought back to Libya in 1970 and buried in Tripoli.{cite:wikipedia-sulayman-al-baruni-en}
+Ia dipaksa menjalani pengasingan terakhir pada tahun 1921, menetap di Amman di mana ia mengambil alih Kementerian Keuangan. Ia meninggal di Mumbai pada 1 Mei 1940 (1359 H) saat bepergian bersama Sultan Oman. Jenazahnya dikembalikan ke Libya pada tahun 1970 dan dimakamkan di Tripoli.{cite:wikipedia-sulayman-al-baruni-en}
 
-## References
+## Referensi
 
-{{cite:wikipedia-sulayman-al-baruni-en}} {{cite:wikipedia-sulayman-al-baruni-fr}} {{cite:wikipedia-sulayman-al-baruni-ar}}
+{{cite:wikipedia-sulayman-al-baruni-ar}} {{cite:wikipedia-sulayman-al-baruni-en}} {{cite:wikipedia-sulayman-al-baruni-fr}}

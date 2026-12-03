@@ -2,13 +2,14 @@
 id: person/tok-kenali
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tok-kenali.md}
 ---
-## Summary
-Muhammad Yusuf bin Ahmad (c. 1868 – 19 November 1933), known as Tok Kenali, was a Kelantan scholar who became the leading figure of the pondok system of Islamic education in the Malay Peninsula. There is no English Wikipedia article on him; this account rests on the Malay Wikipedia article and his Wikidata item. {cite:wikipedia-tok-kenali-ms} {cite:wikidata-tok-kenali}
+## Ringkasan
+Muhammad Yusuf bin Ahmed (sekitar 1868 – 19 November 1933), dikenal sebagai Tok Canali, adalah seorang ulama dari Clinton yang menjadi salah satu tokoh paling menonjol dalam sistem sekolah Al-Qur'an (Bonduk) di Semenanjung Melayu. Tidak ada artikel tentang dirinya dalam bahasa Arab atau Inggris di Wikipedia, sehingga artikel ini didasarkan pada artikel Melayu dan elemen Wikidata. {cite:wikipedia-tok-kenali-ms} {cite:wikidata-tok-kenali}
 
-## Formation and return
-He was born at Kampung Kenali, Kubang Kerian, near Kota Bharu, to a farming family, and learned first from his grandfather and then at the Muhammadi Mosque in Kota Bharu. In 1887 he travelled to Mecca and studied there for twenty-two years, chiefly under Wan Ahmad bin Muhammad Zain, visiting Egypt with him in 1904. He returned to Kelantan in 1909 and in 1911 founded Pondok Kenali; two years later he was also teaching at the Muhammadi Mosque, then the largest centre of religious learning in Kelantan, and students came to his school from across the Peninsula, Sumatra, Cambodia and Patani. {cite:wikipedia-tok-kenali-ms}
+## Pembentukan dan kembalinya
+Ia lahir di Kampong Kanali di Kubang Krian dekat Kota Bahru dalam keluarga petani, pertama belajar di bawah bimbingan kakeknya dan kemudian di Masjid Muhammadi di Kuta Bahru. Pada tahun 1887, ia pergi ke Mekah dan belajar di sana selama dua puluh dua tahun. Guru terkenalnya adalah Wan Ahmad bin Muhammad Zain, dan ia mengunjungi Mesir bersamanya pada tahun 1904. Ia kembali ke Kelantan pada tahun 1909 dan mendirikan sekolahnya 'Bonduk Kanali' pada tahun 1911. Setelah dua tahun, ia juga mulai mengajar di Masjid Muhammadi, pusat pendidikan agama terbesar di Kelantan saat itu, dan ia mengirim murid-muridnya dari seluruh semenanjung, Sumatra, Kamboja, dan Fatani. {cite:wikipedia-tok-kenali-ms}
 
-## Offices and death
-He sat on Kelantan's Council of Ulama from 1915 until his death, chaired the state's religious education, advised on the founding of the Kelantan Islamic Religious Council in 1915, and in 1918 became the first editor of Pengasuh, the council's magazine; the council also charged him with translating al-Khazin's Qur'an commentary into Malay, a manuscript now lost. He died at Kota Bharu on Sunday 19 November 1933 and was buried in the cemetery now known as Kubur Tok Kenali. Among his pupils were the lexicographer Muhammad Idris al-Marbawi and two later muftis of Kelantan. {cite:wikipedia-tok-kenali-ms}
+## Posisinya dan Kematian
+Ia menjadi anggota Dewan Ulama Kelantan dari tahun 1915 hingga wafatnya, kepala pendidikan agama di negara bagian tersebut, dan penasihat dalam pendirian Dewan Urusan Islam di Kelantan pada tahun 1915. Pada tahun 1918, ia menjadi pemimpin redaksi pertama majalah "Bengasoh," bahasa dewan tersebut; dewan juga menugaskannya untuk menerjemahkan komentar Al-Khazen ke dalam bahasa Melayu, sebuah naskah yang hilang. Ia meninggal di Kota Bahru pada hari Minggu, 19 November 1933, dan dimakamkan di pemakaman yang kini dikenal sebagai makam Tok Kanali. Di antara murid-muridnya adalah penulis kamus kamus Marbawi, Muhammad Idris al-Marbawi, dan dua mufti Kilinton yang kemudian menjadi mufti. {cite:wikipedia-tok-kenali-ms}

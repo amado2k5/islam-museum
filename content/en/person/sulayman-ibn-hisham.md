@@ -2,13 +2,14 @@
 id: person/sulayman-ibn-hisham
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sulayman-ibn-hisham.md}
 ---
 ## Overview
-Sulayman ibn Hisham ibn Abd al-Malik, an Umayyad, mentioned by al-Mas'udi in Muruj al-Dhahab {cite:muruj-al-dhahab p.212-213}.
+Sulayman ibn Hisham ibn Abd al-Malik, Umayyah, disebutkan oleh al-Mas'udi dalam Muruj al-Dhahab {cite:muruj-al-dhahab p.212-213}.
 
-## The dream
-His drinking companion al-Ala' ibn Bint Dhi al-Kala' relates that, in the last days of Yazid al-Naqis, when the two were drinking beside the Rasafa of his father, he dreamed that he was in the mosque of Damascus, and a man with a dagger in his hand and a crown on his head recited verses about the approach of the scattering of the Banu Umayya and the end of their rule. Sulayman said to him that what time brings is near. They never met over wine after that, and in the year 132 AH came what came of the affair of the Black-Clad {cite:muruj-al-dhahab p.212-213}.
+## Mimpi
+Teman minumnya, Al-Alaa ibn bint Dhu al-Kala, menceritakan bahwa pada hari-hari terakhir Yazid al-Naqis, ketika keduanya minum di samping Rasfafa ayahnya, ia bermimpi bahwa ia berada di masjid Damaskus, dan seorang pria membawa belati serta mahkota di kepalanya sedang melantunkan ayat-ayat tentang perpecahan Umayyah yang akan datang dan akhir masa pemerintahan mereka. Suleiman memberitahunya bahwa waktu yang akan datang sudah dekat. Mereka tidak bertemu lagi untuk minum anggur setelah itu, dan pada tahun 132 H, apa yang terjadi pada Al-Sawda terjadi {cite:muruj-al-dhahab p.212-213}.
 
-## Al-Jazira
-al-Mas'udi reports that he got in touch with the Kharijites in al-Jazira out of fear of Marwan {cite:muruj-al-dhahab p.229}.
+## Al Jazeera
+Al-Masoudi menceritakan bahwa ia berkomunikasi dengan Kharijite di pulau itu karena takut pada Marwan {cite:muruj-al-dhahab p.229}.

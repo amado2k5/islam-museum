@@ -2,14 +2,15 @@
 id: person/suri-ibn-husayn-ghuri
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/suri-ibn-husayn-ghuri.md}
 ---
 ## Overview
-Shuri ibn Husayn, king of Ghur. He came to the throne after his brother Muhammad ibn Husayn was killed, and he was crucified at the gate of [[place/ghazna|Ghazna]] in the year 544 AH {cite:tarikh-ibn-khaldun-ibar}.
+Shuri ibn Hussein, raja Ghor. Ia naik takhta setelah kematian saudaranya Muhammad ibn Hussein, dan disalib di gerbang [[place/ghazna|Ghazni]] Pada tahun 544 H {cite:tarikh-ibn-khaldun-ibar}.
 
-## Revenge and Ghazna
-Ibn Khaldun reports that his brother Muhammad had sided with Arslan in his strife with Bahram Shah, and Bahram imprisoned him and killed him. Shuri resolved on revenge, and marched to Ghazna in the year 543 AH {cite:tarikh-ibn-khaldun-ibar}.
+## Balas dendam dan Ghazni
+Ibn Khaldun menyebutkan bahwa saudaranya Muhammad berpihak pada Arslan dalam konflik dengan Bahram Shah, sehingga Bahram memenjarakannya dan membunuhnya. Shura memutuskan untuk membalas dendam dan berbaris ke Ghazni pada tahun 543 H {cite:tarikh-ibn-khaldun-ibar}.
 
-The army of Ghazna deserted him for Bahram Shah. He was defeated, and Bahram captured him. Bahram entered Ghazna in Muharram of the year 544 AH, and Shuri was crucified at its gate {cite:tarikh-ibn-khaldun-ibar}.
+Tentara Ghazni meninggalkannya kepada Bahram Shah. Ia dikalahkan dan ditangkap oleh Bahram. Bahram memasuki Ghazni pada Muharram 544 H dan menyalibkan Shuri di gerbangnya. {cite:tarikh-ibn-khaldun-ibar}.
 
-His other brother, [[person/ala-al-din-husayn-ghuri|Ala' al-Din Husayn]], then took revenge for both of them. He is the lord of the [[polity/ghurid-dynasty|Ghurid state]] in the museum's data. The Common Era date of death is derived, and needs an additional source.
+Saudara laki-lakinya yang lain, [[person/ala-al-din-husayn-ghuri|Aladdin Hussein]], lalu dia membalas dendam untuk keduanya. Dia seorang master [[polity/ghurid-dynasty|Negara Bagian Al-Ghuri]] Dalam data museum. Tanggal kematian berasal dari era umum dan memerlukan sumber tambahan.

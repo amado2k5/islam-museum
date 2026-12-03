@@ -2,10 +2,11 @@
 id: person/sultan-ibn-murshid
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sultan-ibn-murshid.md}
 ---
 ## Overview
-Sultan (the third) ibn Murshid ibn Adi al-Ya'rubi was the tenth, and last, of the Ya'ariba imams of the Ibadis in Oman. The Ibadis are not Sunnis, and al-Zirikli describes him in those terms. The entry gives his death as 1155 AH, 1742 CE, and no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}.
+Sultan (ketiga) bin Murshid bin Adi al-Ya'rubi adalah Imam kesepuluh dan terakhir Ya'riba di antara Ibadidi di Oman. Ibadiyah bukan Sunni, dan Al-Zarkali menggambarkannya dengan istilah ini. Catatan tersebut menyebutkan kematiannya pada tahun 1155 H, 1742 M, dan tidak ada tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}.
 
-## His imamate and wars
-He was given the pledge of allegiance after the deposition of Sayf ibn Sultan, in 1154 AH. Sayf fought him and Sultan prevailed, and the forts and the land came to him alone. But Sayf came back with an army from Iran, and wars broke out between them in which Sultan was wounded, and he died of the wounds {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}. The entry is brief and says no more.
+## Negaranya dan perang-perangnya
+Ia diberi sumpah setia setelah penggulingan Saif bin Sultan pada tahun 1154 H. Saif melawannya, Sultan menang, dan hanya benteng serta tanah yang datang kepadanya. Namun Saif kembali dengan pasukan dari Iran, dan perang pecah di antara mereka, di mana Sultan terluka dan meninggal karena lukanya {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}. Pintu masuknya singkat dan tidak ada yang lebih jelas.
