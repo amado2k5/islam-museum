@@ -2,11 +2,19 @@
 id: person/abd-al-wahhab-al-shirazi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/abd-al-wahhab-al-shirazi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abd-al-wahhab-al-shirazi.md}
 ---
 ## Genel Bakış
-Ebu el-Alaa Majd el-Din Abdül-Vahhab bin Şeraf el-İslam el-Şirazi, Suriye'nin Hanbali şeyhi Ansari'dendir — oğlu Nasih al-Din Abd al-Rahman şöyle dedi: Babam 498 Hicri doğdu ve yirmi yaşından ölümüne kadar eğitim gördü. Kararlı, güçlü ve güçlü kaldı; ölüm hastalığı geldiğinde beni ağlarken gördü ve dedi ki: "Neden ağlıyorsun?" — Ben de, "İyilik için" dedim — dedi ki: "Benim için üzülme: ne bir dava ne de karakolda görev almadım, kimseyi hapsetmedim, dövmedim, insanlara müdahale etmedim ve kimseye kötülük etmedim; günahlarım varsa, onlar benimle Allah arasındadır — altmış yıl boyunca Allah'ın dininde savaşmış olmama rağmen." {cite:shadharat-dhahab}
 
-## Statü ve ölüm
-Şeyh El-Mufaq ve kardeşi Ebu Ömer bu şeyhi sorduklarında bir şey kafalarını karıştırınca, Şeyh 586 Hicri 12'sinde öldü ve El-Kusiun'un eteğine defnedildi. {cite:shadharat-dhahab}
+Ebu el-Ala Necmeddin Abdülvahhab bin Şeraf el-İslam Abdülvahid ibn Muhammed bin Ali el-Şirazi, aslen Ensari'dendir ve kendi döneminde Hanbali Şeyhi İbn el-İmad tarafından anılırdı. {cite:shadharat-dhahab vol. 6 p. 469}
+
+Oğlu Nasih al-Din Abd al-Rahman, babasının 498 Hicri yılında doğduğunu, yirmi yaşından fazla fetva verip eğitim gördüğünü ve ölümüne kadar saygı duyulduğunu, saygı gördüğünü ve güçlü kaldığını anlatır. {cite:shadharat-dhahab vol. 6 p. 469}
+
+## Ölümcül hastalığında
+
+Oğlu, babasını ölüm döşeğinde gördüğünü ve ağladığını anlatır. Babası ona durumunu sordu ve hiçbir şey olmadığını söyledi. Babası ona yas tutmamasını söyledi; çünkü ne yargıç ne de ceza olarak atamış, kimseyi hapse atmış ya da dövmüş, insanların arasına girmiş ya da kimseye haksızlık etmişti. Eğer günahları varsa, günahları onunla Tanrı arasındaydı. Altmış yıldır insanlara fetva verdiğini ve Tanrı'nın dinini hiç desteklemediğini söyledi. {cite:shadharat-dhahab vol. 6 pp. 469-470}
+
+## Statüsü ve ölümü
+
+Oğul, Şeyh al-Muwaffaq ve kardeşi Ebu Umar'ın, kendileri için zor bir şey olduğunda babalarına sorduklarını ekler. Rabi'al-Thani'nin on ikincisi, yani yirmi ikinci gününde öldü ve İbn al-İmad'ın listelediği beş yüz seksen altıncı yılda, Kasyon'un eteğine defnedildi. {cite:shadharat-dhahab vol. 6 p. 470}

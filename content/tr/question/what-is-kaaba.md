@@ -2,17 +2,17 @@
 id: question/what-is-kaaba
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/question/what-is-kaaba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/question/what-is-kaaba.md}
 ---
 
-## Kısa Cevap
-Kabe, Mekke'deki Büyük Cami'de bulunan, Müslümanların namaz kılarken yöneldikleri ve hacıların tavaf ettikleri bir yapıdır. Kutsal Ev'in bulunduğu yerdir.
+## Kısa cevap
+Kabe, Mekke'deki Büyük Camii'de bulunan bir yapıdır. Müslümanlar namaz kılırken ona karşı durur ve hacılar etrafında dolaşır; burası Asil Evi'nin bulunduğu yerdir.
 
 ## Detaylı cevap
-Kabe, Mekke'deki Büyük Cami'de bulunan bir yapıdır ve Müslümanların namaz kılarken yöneldikleri ve Hac ve Umre sırasında tavaf ettikleri Kutsal Ev'in (Kabe'nin) bulunduğu yerdir. [[place/mecca|Mekke şehri]] bu genel bağlam içinde sunulmaktadır.
-Ritüeller onun etrafında gerçekleştirildiği için [[practice/hajj|Hac]] ibadetiyle bağlantılıdır.
-Bu madde, yapının inşasına dair kaynakları ve kökeni hakkındaki tarihi tartışmaları, herhangi bir yargıda bulunmadan sunmaktadır.
+Kabe, Mekke'deki Büyük Camii'de bulunan bir yapıdır. Müslümanların namaz kılırken karşılaştığı ve Hac ile Umre sırasında Mescid'in etrafında döndükleri Kutsal Ev'in bulunduğu yerdir. [[place/mecca|Mekke]] Konumunu daha geniş bir bağlama oturtuyor.
+Görevle ilişkili [[practice/hajj|Hac]], çünkü etrafında ritüeller yapılır.
+Giriş, yapısını ve kökeniyle ilgili tarihsel tartışmaları belirten kaynaklar sunar, ancak bir yargıda bulunmaz.
 
 ## Burada bahsedilmeyenler
-Ayrıntılar ve görüş ayrılıkları ilgili maddelerde belirtilmiştir.
+Detaylar ve tutarsızlıklar ilgili maddelere eklenmiştir.

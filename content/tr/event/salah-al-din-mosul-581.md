@@ -2,14 +2,14 @@
 id: event/salah-al-din-mosul-581
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/salah-al-din-mosul-581.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/salah-al-din-mosul-581.md}
 ---
 ## Özet
-581 Hicri yılında, Salah al-Din Musul'a yerleşti. Kral Nur al-Din'in kızı, şehrin hükümdarı İzzeddin'in eşi, ona hizmet etmeye gitti ancak yenilgiyle teslim oldu. Musul kuşatıldı, halkı hayatlarını riske attı ve şiddetle savaştı, ancak Sultan onu savunmayı reddetti {cite:shadharat-dhahab p. 748}.
+581 H. yılında, Salah al-Din Musul'u kuşattı. Kral Nur al-Din'in kızı, şehrin valisiyle evliydi ve ona hizmet etmeye geldi, fakat onu eli boş gönderdi. Musul'u kuşattı, halkı canlarını feda etti ve şiddetle savaştı, ancak şehrin gücü nedeniyle onlardan çekildi {cite:shadharat-dhahab p. 748}.
 
-## Maya Fariqin ve Shahrazor Uzlaşması
-Daha sonra Miafariqin'de kamp kurdu, güvenli bir şekilde ele geçirdi, Musul'a döndü ve kuşattı; ta ki bir antlaşma imzalanana kadar; bu antlaşma ona teklif edilecek, sahibinin hizmetkârı olacaktı ve Salaheddin Şahrazur ile kaleleri tarafından da {cite:shadharat-dhahab p. 748} yapılacaktı.
+## İki Afrikalı ve barış Shahrazour
+Sonra Miafarikin'e indi ve orayı güvenli bir şekilde ele geçirdi. Musul'a döndü ve barış sağlanana kadar tekrar kuşattı: halkı ona vaazı okuyacak, valisi onun emrinde olacak ve Salah al-Din Şehrazur ile kalelerini kabul edecekti {cite:shadharat-dhahab p. 748}.
 
-## Hastalık bir kriz
-Sonra ayrıldı, hastalandı ve hastalığı kötüleşti, ölümle titredi, sakalındaki ve başındaki tüyler döküldü {cite:shadharat-dhahab p. 748}.
+## Haran'daki hastalık
+Sonra vefat etti ve hastalandı, hastalığı Harran'da ciddi şekilde kötüleşti. Ölümü ve sakalının, saçlarının kaybıyla ilgili söylentiler yayıldı {cite:shadharat-dhahab p. 748}.

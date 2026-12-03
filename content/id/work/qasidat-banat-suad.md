@@ -2,15 +2,15 @@
 id: work/qasidat-banat-suad
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/work/qasidat-banat-suad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/work/qasidat-banat-suad.md}
 ---
 
 ## Ringkasan
-Puisi terkenal Ka [[person/kab-ibn-zuhayr|'b ibn Zuhayr]] "Suad telah muncul, karena hatiku kencing hari ini," ia bacakan di hadapan Nabi, meminta maaf dan memujinya, dan puisi itu dikenal sebagai Burda {cite:mubarakpuri-raheeq ص446-447}.
+[[person/kab-ibn-zuhayr|Ka'b bin Zuhair]] Puisi terkenal "Suad telah pergi, dan hari ini hatiku sakit karena cinta," yang ia bacakan di hadapan Nabi dengan alasan dan pujian — dan kemudian dikenal sebagai 'Burda' {cite:mubarakpuri-raheeq pp. 446-447}.
 
-## Berita puisi
-Ka'b membacakan puisi tersebut kepada Nabi di masjid setelah ia menyatakan konversi ke Islam dan mencari perlindungan {cite:mubarakpuri-raheeq ص446-447}. Dalam puisi itu, ia meminta maaf atas satire sebelumnya dan memuji Nabi, menggambarkannya sebagai "cahaya yang menerangi dirinya dan perisai yang dicabut dari pedang Tuhan" {cite:mubarakpuri-raheeq ص447}. Ia memuji para emigran dari Quraisy dan menawarkan kepada Ansar untuk meminta izin agar salah satu dari mereka memenggal kepalanya, lalu memperbaiki situasi mereka setelah ia masuk Islam dengan sebuah puisi yang memuji mereka {cite:mubarakpuri-raheeq ص447}.
+## Narasi puisi
+Pembacaan Ka'b kepada Nabi di masjid setelah deklarasi Islam dan permintaan keselamatan {cite:mubarakpuri-raheeq pp. 446-447}. Dalam surat itu, ia membenarkan ejekan sebelumnya terhadap Nabi, menggambarkannya sebagai "cahaya yang melalui mana petunjuk dicari, dan pedang India yang dicabut dari pedang Tuhan." {cite:mubarakpuri-raheeq p. 447}. Dalam surat itu, ia memuji para emigran dalam Quraisy dan memberi petunjuk tentang Ansar—karena salah satu dari mereka meminta izin untuk dipukul lehernya—lalu berdamai dengan mereka setelah ia masuk Islam dalam sebuah puisi pujian {cite:mubarakpuri-raheeq p. 447}.
 
 ## Untuk pengunjung muda
-Sebuah puisi panjang dan indah yang dibacakan oleh seorang penyair terkenal di mana ia meminta maaf kepada Nabi dan memujinya, dan puisi itu menjadi salah satu puisi paling terkenal dari orang Arab.
+Sebuah puisi panjang dan indah oleh seorang penyair terkenal yang meminta maaf kepada Nabi dan memujinya; puisi ini menjadi salah satu puisi paling terkenal dari orang Arab.

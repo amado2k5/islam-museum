@@ -2,15 +2,15 @@
 id: concept/arnab-bahri
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/arnab-bahri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/arnab-bahri.md}
 ---
 
 ## Alam dan Pilihan
-Ia adalah hewan dari cangkang ke merah dengan benda-benda mirip kertas gigi di antara bagian-bagiannya {cite:canon-ibn-sina-print-v1 p.377}. Ia berbeda dari kelinci liar yang disebutkan sebelumnya di bawah huruf Alif, dan dalam buku ini ia disebut sebagai kelinci laut {cite:canon-ibn-sina-print-v1 p.377}.
+Hewan dengan cangkang kemerahan, berisi bagian dalam yang menyerupai daun gigi {cite:canon-ibn-sina-print-v1 p.377}. Buku tersebut menyebutnya sebagai kelinci laut (Kelinci Bahri), terpisah dari kelinci liar (Kelinci Barry) yang sebelumnya muncul dengan huruf Alif {cite:canon-ibn-sina-print-v1 p.377}.
 
 ## Temperamen dan Tindakan
-Tentu saja, buku ini tidak menyebutkan namanya dalam konteks ini. Darahnya panas {cite:canon-ibn-sina-print-v1 p.378}.
+Buku ini tidak memberikan karakter apapun pada hal ini di kelas ini; dikatakan bahwa darahnya panas {cite:canon-ibn-sina-print-v1 p.378}.
 
 ## Manfaat oleh Anggota
-Dalam kosmetik: darahnya panas untuk memurnikan melasma dan vitiligo, dan kepalanya terbakar serta menghasilkan bulu pada penyakit rubah, terutama dengan lemak beruang dan ular. Jika digunakan sebagai perban, rambut dicukur {cite:canon-ibn-sina-print-v1 p.378}. Di organ mata: membersihkan penglihatan dengan kantong dan kohl {cite:canon-ibn-sina-print-v1 p.378}. Pada racun: Dianggap sebagai obat beracun, dibunuh dengan ulserasi paru-paru {cite:canon-ibn-sina-print-v1 p.378}.
+Unta: Darahnya panas dan menghilangkan bintik-bintik serta vitiligo; kepalanya yang terbakar menyebabkan bulu tumbuh di alopecia, terutama dengan minyak beruang dan minyak ular; dan ketika tertutup sepenuhnya, bulunya menghilangkan bulu {cite:canon-ibn-sina-print-v1 p.378}. Mata: Membersihkan penglihatan seperti kompres dan seperti saffron {cite:canon-ibn-sina-print-v1 p.378}. Racun: Dianggap sebagai obat beracun dan dibunuh melalui tukak paru-paru {cite:canon-ibn-sina-print-v1 p.378}.

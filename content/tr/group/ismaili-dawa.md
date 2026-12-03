@@ -2,8 +2,8 @@
 id: group/ismaili-dawa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/ismaili-dawa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/group/ismaili-dawa.md}
 ---
 ## Özet
 İbn el-Nadim, El-Fihrist'te İsmaili mezheplerinin, vaizlerinin ve yazarlarının bağımsız bir sanatından bahsetmiştir. {cite:fihrist-ibn-al-nadim p.673}
@@ -21,3 +21,6 @@ Bunlar arasında, 'Unwan al-Din' ve 'Usul al-Shar'a' kitaplarının yazarı al-N
 
 ## İbn el-Cavazi'ye göre isimleri
 Onlara İsmaililer, Batiniyya, Karmatyalılar, Haramiyye, Babakiya, Muhammara, Sab'iyya ve Talamiyyah adını verdi. {cite:muntazam-ibn-al-jawzi p.111}
+
+## İslami İçerik Ansiklopedisi'nde: Başka Bir Kart
+Başka bir kartta, ansiklopedi İsmailizmi İsmail ibn Ja'far al-Sadiq'e atfedilen bir mezhep olarak tanımlar ve takipçilerinin, açıkça Muhammed bin İsmail soyundan yanılmaz bir imam olması gerektiğini söylediğini belirtir. İki mezhebi olduğu belirtilir: biri İsmail ibn Ca'far olması beklenen, diğeri ise torunu Muhammed bin İsmail'i Ca'far'dan sonra imam yapan ve tarihçilerin İsmail'in babasının yaşamında ölümü konusunda hemfikir olduğu belirtilir. Kart ayrıca müzenin ne aktardığı ne de benimsediği topluluğa verilen unvanları, kararları ve güçlü inançları listeler. Bu, İslami İçerik Ansiklopedisi'nin doktrinsel ve dini sesiyle söylediklerinin sunumudur, müzenin açıklaması değil ve müze henüz bu konuda bağımsız bir akademik sunum eklememiştir. {cite:islamenc 109/10446}

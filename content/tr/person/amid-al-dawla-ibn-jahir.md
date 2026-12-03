@@ -2,11 +2,11 @@
 id: person/amid-al-dawla-ibn-jahir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/amid-al-dawla-ibn-jahir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/amid-al-dawla-ibn-jahir.md}
 ---
 ## Özet
-Devletin valisi Şeraf al-Din Ebu Mansur Muhammed Uld el-Vezir Fakhr el-Davla ibn Cuhyr, babasının bakanlıkta yardımcısı olarak görev yaptı. Ebu el-Gana'im bin Darast, Nizam el-Mulk'un işaretiyle onu görevden alınca, Malik Şah ibn Alp Arslan el-Selçuk'un veziri Nizam al-Mulk Ebu Ali'ye giderek babasının yerine vezirliği geri getirmek istedi. {cite:wafayat-ayan}
+Vezir Fakhr al-Dawla ibn Jahir'in oğlu el-Devle Şeraf al-Din Ebu Mansur Muhammed'in saltanatı sırasında, vezir olarak babasının veziri olarak görev yaptı. Nizam el-Mülk'ün işaretiyle Ebu el-Ghanam bin Darst onu görevden alınca, veziri babasına geri vermek için Malik Şah ibn Alp Arslan el-Selçuqusi'nin veziri Nizam al-Mulk Ebu Ali'ye gitmiştir. {cite:wafayat-ayan}
 
-## Ne oldu
-Babası Sultan Malikşah ile barışmış ve ona Diyarbakır topraklarını vermişti. Oğlu Ebu el-Kasım, şefler, ağır bir kuşatmanın ardından Amed şehrini ele geçirdi ve 479 Hicri yılında Miyafariqin'i fethetti. {cite:wafayat-ayan}
+## Sonrasında ne oldu
+Babası Sultan Malikşah ile bir anlaşma yapmış ve ona Diyarbakır'ı ayarlamıştı; oğlu Ebu el-Kasım, şiddetli bir kuşatmanın ardından Amid şehrini ele geçirdi—'Şefler Efendisi'—ve ardından 479'da kendisi Miafriqin'i ele geçirdi. {cite:wafayat-ayan}

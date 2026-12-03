@@ -2,14 +2,14 @@
 id: work/quran-liberation-and-pluralism
 lang: tr
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art1b"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art1b", source: "content/ar/work/quran-liberation-and-pluralism.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/work/quran-liberation-and-pluralism.md}
 ---
 ## Özet
 
-*Qur'an, Liberation and Pluralism* (Kur'an, özgürleşme ve çoğulculuk: zulme karşı dinlerarası dayanışmaya İslami bir bakış), Farid Esack'ın 1 Şubat 1997'de Oxford'da Oneworld tarafından 280 sayfa olarak yayımlanan kitabıdır. {cite:openlibrary-quran-liberation-pluralism-1997} Ödünç kütüphanesi kaydı yayın yerlerini Oxford ve Rockport, Massachusetts olarak verir. {cite:archive-org-quran-liberation-pluralism-1997}
+*Kur'an, Kurtuluş ve Çoğulculuk: Baskıya Karşı Dinlerarası Dayanışma Üzerine İslami Bir Bakış Açısı* Fareed Isaac tarafından yazılmış ve 1 Şubat 1997'de Oxford'da One World tarafından 280 sayfa halinde yayımlanan bir kitaptır. {cite:openlibrary-quran-liberation-pluralism-1997} Ödünç kütüphane kaydında Oxford ve Rockport, Massachusetts gibi yayın yerlerinden bahsedilmektedir. {cite:archive-org-quran-liberation-pluralism-1997}
 
 ## Yayın ve baskılar
 
-Kayıt kitabı Kur'an, İslam ve apartheid konuları altında sınıflandırır; 273–282. sayfalarda bir kaynakça ve bir dizin bulunduğunu belirtir. {cite:archive-org-quran-liberation-pluralism-1997} Open Library kaydı başka konular da ekler; bunlar arasında apartheidin dinî yönleri, dinlerarası ilişkiler ve Afrika Müslümanları vardır. {cite:openlibrary-quran-liberation-pluralism-1997}
+Kayıt, kitabı Kur'an, İslam ve apartheid gibi konular altında sınıflandırır ve 273–282. sayfalarda referanslar ile bir dizin listeler. {cite:archive-org-quran-liberation-pluralism-1997} Open Library Register, apartheid'in dini yönleri, dinlerarası ilişkiler ve Afrika'daki Müslümanlar gibi başka konuları da ekliyor. {cite:openlibrary-quran-liberation-pluralism-1997}

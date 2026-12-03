@@ -2,13 +2,16 @@
 id: place/arafat
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/place/arafat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/arafat.md}
 ---
 ## Özet
 Arafat dışarıda geniş bir ovadır [[place/mecca|Mekke]], hacıların Arafah Günü'nde bu gün üzerinde duracaklardı. El-Azraki, bu ismin Cebrayıl'ın şöyle dediği için verildiğini belirtir.[[person/ibrahim|İbrahim]]: Ritüellerini biliyor musun? Ortasında Meşaş Dağı, arkasında Kabkab Dağı var. {cite:azraqi-akhbar-makka}
 
 Koordinatlardaki tam konum için ek bir kaynak gerekir.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Arafat'ın Mekke'deki Mescid-Camii sınırlarının dışında, Mekke'nin 20 km doğusunda yer alan düz bir alan olduğu belirtilir; burada Arafat tribünesi, Hicce'nin dokuzuncusu öğle namazından sonra gün batımına kadar yapılır. Haram sınırları dışındaki tek kutsal yerdir ve simge yapıları arasında Namirah Camii ve Rahma Dağı bulunur {cite:islamenc 103/5315}.
 
 ## Tomurcuklar için
 Arafat, Mekke dışındaki bir ovadır; hacılar Zul Hicce'nin dokuzuncusunda durur, vaazı dinler ve gün batımına kadar Allah'a yalvarırlar. Peygamber, Arafa'da durmanın Hac ile aynı olduğunu söylemiştir; orada durmayan kişinin Hacı yoktur.

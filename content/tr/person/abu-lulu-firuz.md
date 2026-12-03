@@ -2,15 +2,15 @@
 id: person/abu-lulu-firuz
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-lulu-firuz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-lulu-firuz.md}
 ---
-## Özet
-Al-Muğira bin Şube'[[person/al-mughira-ibn-shuba|nin kölesi Ebu Lulu'ah Fairuz]] bir Hristiyandı. Medine pazarında [[person/umar-ibn-al-khattab|Ömer bin El-Hattab]]'ı bıçakladı ve orada öldü. {cite:tabari-tarikh-abu-al-fadl j.4 p.190} {cite:tabari-tarikh-abu-al-fadl j.4 p.192}
+## Genel Bakış
+Abu Lulu Fairuz, Abd [[person/al-mughira-ibn-shuba|El-Muhira bin el-Şube]], ki o bir Hristiyandı. İtiraz [[person/umar-ibn-al-khattab|Ömer bin el-Hattab]] Şehir pazarında Omar aldığı yaralardan dolayı hayatını kaybetti. {cite:tabari-tarikh-abu-al-fadl j.4 p.190} {cite:tabari-tarikh-abu-al-fadl j.4 p.192}
 
-## Al-Suyuti'nin Anlatımı
-Al-Suyuti ile birlikte değirmen taşı yapımcısı, demirci, gravürcü ve marangozdu. Al-Mughira, Medine'ye girmek için Ömer'den izin istedi ve ona bir yuva açtırdı, ancak Ömer şikayet etti ama hiçbir şeyi değiştirmedi. Onu rüzgarla öğütülecek bir değirmen yapmakla tehdit etti. {cite:tarikh-khulafa-minhaj-1434}
+## Al-Suyuti Romanı
+Al-Suyuti'ye göre, o bir taş ustası, değirmenci ve marangozdu. Al-Mughira, Umar'dan şehre girmesine izin vermesini istedi ve ona vergi koydu; Umar'a şikayette bulundu, ancak Ömer bunu değiştirmedi. Rüzgârla çalışan bir yel değirmeni inşa etmekle tehdit etti. {cite:tarikh-khulafa-minhaj-1434}
 
-Sonra dua sırasında çift başlı bir hançerle onu bıçakladı. Yanında on üç adamı bıçakladı, altısı öldü, ardından intihar etti. {cite:tarikh-khulafa-minhaj-1434}
+Sonra şafak namazından önce karanlıkta çift ucu ucu bir hançerle onu bıçakladı. O da onunla birlikte yaralandı, altısı öldü, ardından intihar etti. {cite:tarikh-khulafa-minhaj-1434}
 
-Verilerde olay tarihi belirtilmemiş, bu da ek bir kaynak gerektirir.
+Veri olay tarihini kaydetmez, bu yüzden ek bir kaynak gereklidir.

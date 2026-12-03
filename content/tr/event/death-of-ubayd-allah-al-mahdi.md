@@ -2,13 +2,13 @@
 id: event/death-of-ubayd-allah-al-mahdi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/death-of-ubayd-allah-al-mahdi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/death-of-ubayd-allah-al-mahdi.md}
 ---
-## Özet
-Mağrip'in hükümdarı [[person/ubayd-allah-al-mahdi|El-Mehdi]], Halife Radinin saltanatı sırasında öldü ve El-Suyuti'ye göre yirmi beş yaşındaydı. Yerine oğlu El-Kaim bi-Amr Allah, Ebu el-Kasım Muhammed geçti. {cite:tarikh-khulafa-minhaj-1434 p. 603}
+## نظرة عامة
+[[person/ubayd-allah-al-mahdi|المهدي]] حاكم المغرب توفي في أيام الخليفة الراضي، واستمر حكمه خمسة وعشرين عاما، حسب السويتي. خلفه ابنه القائم بعمرو الله أبو القاسم محمد. {cite:tarikh-khulafa-minhaj-1434 p. 603}
 
-## Soyu Al-Suyuti'ye göre
-Al-Suyuti, onu Mısır halifelerinin atası olarak tanımlar; onlara Fatimiler demektedir. Onu Alavi olduğunu iddia ettiği için eleştirdiği aktarılır. Yargıç Ebu Bekir el-Baqillani'nin, soybilim alimlerinin tanımadığı bir Alevi olduğunu ve insanları baştan çıkarmak için alim ve hukukçuları idam ettiğini söylediğini aktarır. {cite:tarikh-khulafa-minhaj-1434 p. 603}
+## نسبه في السيوتي
+يصفه السيوتي بأنه جد خلفاء مصر الذين يسمونهم الفاطميين. ويقتبس منتقديه الذين قالوا إنه ادعى أنه من العليد. وينقل عن القاضي أبو بكر الباقلاني قوله إنه كان عليدا لم يعرفه أي عالم في علم الأنسب، وأنه أعدم العلماء والفقهاء ليتمكن من تضليل الناس. {cite:tarikh-khulafa-minhaj-1434 p. 603}
 
-Bu, Al-Suyuti ve onlardan haber verenlerin görüşüdür ve konu, karşıt görüşü sunan başka kaynakları gerektirir. Tarih yaklaşık 322 Hicri'dir ve türetilmiştir.
+هذا هو موقف السويوتي ومن يقتبسه، والموضوع يحتاج إلى مصادر أخرى توضح الرأي المعارض. التاريخ حوالي 322 ه مشتق منه.

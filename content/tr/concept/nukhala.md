@@ -2,27 +2,27 @@
 id: concept/nukhala
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/nukhala.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/nukhala.md}
 ---
 
 ## Baskı
-İlk {cite:canon-ibn-sina-print-v1 p.578} sıcak ve kuru.
+Birinci sınıf sıcak ve kuru {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Fiiller ve Özellikler
-Çok fazla temizlenme, yumuşatma ve arınma sağlar, karsannaya ulaşmaz ve rüzgar ile balgamı çözer {cite:canon-ibn-sina-print-v1 p.578}.
+Çok fazla arınma, yumuşaklık ve arınma özelliği vardır, ancak acı bir fitch'e ulaşmaz ve rüzgarı ile balgamı çözer {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Tümörler ve sivilceler
-Sıcak tümörlerin başlangıcında ıslatılan ve sıcak meme tümörlerini kaplamak için şurup ile tatlandırılan sirkeyle, balgam ve rüzgar tümörlerini yayar {cite:canon-ibn-sina-print-v1 p.578}.
+Sıcak şişkinliğin başında güçlü sirke ile; sıcak göğüs şişliği, balgam ve rüzgar şişkinliği için bir çözüm olarak şarapla nemlendirilir {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Yaralar ve yaralar
-Uyuz yaraları için narenciye sirkesiyle birlikte, sıcak {cite:canon-ibn-sina-print-v1 p.578} olarak kullanılır.
+Kepek ülserlerine güçlü sirke ile sıcak kompres olarak uygulayın {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Göğüs ve solunum organları
-Özellikle suyunu şekerle badem yağı karıştırarak ve meme tümörlerine yardımcı olmak için şurup ile tatlandırarak göğsü berraklığı sayesinde yumuşatır {cite:canon-ibn-sina-print-v1 p.578}.
+Göğsü temizleyerek yumuşatır, özellikle şeker ve badem yağı ile karıştırılmış su ile yuvalandığında ve şarapla nemlendirildiğinde göğüs şişkinliğine yardımcı olur. {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Üyelerin Tartışılması
-Bağırsaklar içindekileri itmek için hareket eder ve karın hassasiyeti hissederseniz onları hissedersiniz {cite:canon-ibn-sina-print-v1 p.578}.
+İçindekileri dışarı atmak için bağırsakları hareket ettirir ve yudum alındığında lapa mideyi rahatlatır. {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## toksinler
-Akrepleri ve yılanları sokmak için kullanışlıdır {cite:canon-ibn-sina-print-v1 p.578}.
+Akrep ve yılan sokmalarını azaltmaya yardımcı olan bir madde olarak {cite:canon-ibn-sina-print-v1 p.578}.

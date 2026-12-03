@@ -2,8 +2,8 @@
 id: person/amr-ibn-al-as
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/amr-ibn-al-as.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/amr-ibn-al-as.md}
 ---
 
 ## Genel Bakış
@@ -49,6 +49,9 @@ Peygamber onu küçük bir görevle Umman'a gönderdi; burada Umman'ın yönetic
 Gerçek şöhreti, Mısır'ın fethinden geldi; burada yönetim, yargı ve vergilendirmeyi organize etti ve Fustat'ı kurdu. Osman yerine Abdullah ibn Sa'd'ı atadığında, öfkeyle geri çekildi ve gizlice Ali, Talha ve el-Zubeyr'i halifeye karşı kışkırttı. Deve Savaşı'ndan sonra Muaviye'ye katıldı, Suriye süvarilerini Siffin'de yönetti ve Kur'anları mızraklarla kaldırma numarasını geliştirdi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 473}
 
 Tahkim öncesinde Mısır, Muaviye'nin desteğini sağladı, Ali'nin valisi Muhammed bin Ebi Bekir'i yendi ve 38 Hicri başında (658 M.S.) onu öldürdü. Adhrah'da Ebu Musa hem Ali'yi hem de Muaviy'yi tahttan indirmeye karar verdi, böylece Ali halifelik unvanını kaybetti ve Muaviye hiçbir şey kaybetmedi. Amr, ölümüne kadar Mısır valisi olarak kaldı. 40 Hicri yılının 15 Ramazan'ında (22 Ocak 661) tesadüfen suikasttan kurtuldu; o gün hastalandı ve Harice ibn Hudhafa'yı namaza liderlik ederken bıçaklanarak bıçaklandı. Katilin şöyle dediği rivayet edilir: 'Ben Ömer istedim, ama Allah Haricayı istedi.' {cite:encyclopaedia-of-islam-2 vol. 1 p. 473}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta kendisi bir Kureyş olarak tanımlanır, kunya Ebu Abdullah ile. Kureyş'in en önde geleni olarak tanımlanır, içgörüsü ve kararlılığıyla tanınır. 8 Hicri'nin başlarında, Halid ibn al-Walid ve Osman ibn Talha ile birlikte Müslüman olarak Peygamber'e göç ettiği belirtilir. Ölümü 42 Hicri yılına tarihlenir. {cite:islamenc 108/10228}.
 
 ## Tomurcuklar için
 Amr bin al-As, başlangıçta Müslümanlara karşı çıkan ancak Mekke'nin fethinden önce İslam'a geçen Kurayşlı zeki bir adamdı. Daha sonra Müslüman ordularının üst komutanlarından biri oldu, Mısır'ı fethetti, Fustat şehrini ve kendi adını taşıyan camiyi inşa etti.

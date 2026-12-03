@@ -2,9 +2,15 @@
 id: object/lawhat-al-muluk-al-sitta
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/object/lawhat-al-muluk-al-sitta.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/object/lawhat-al-muluk-al-sitta.md}
 ---
+## نظرة عامة
+لوحة «الملوك الستة» هي أهم جدران «قصر عمرة» ⁦(قصير عمرة)⁩ — قصر أموي صحراوي مبكر يقع نحو 100 كم شرق عمّان عند رأس واحة الأزرق في غرب الأردن؛ واكتُشف القصر سنة 1898 على يد ألويس مسيل، ونُشر في ألبوم سنة 1901، ونظّفت جدرانه البعثة الإسبانية بقيادة مارتن ألماغرو وأعادت تقديمه للبحث سنة 1974 {cite:tdv-kusayru-amre}.
 
-## Özet
-Ürdün'deki Emevi Umre Sarayı'nda bulunan bir duvar resmi, Khosrov, Sezar ve Negus kralları da dahil olmak üzere altı kralı tasvir eder; bu, günümüze ulaşan en eski İslami duvar resimlerinden biridir. {cite:wikidata}
+## الوصف
+تقع اللوحة في الطرف الجنوبي من الجدار الغربي للقاعة وتُظهر ستة أشخاص واقفين تُعرّف بالعربية واليونانية أربعة منهم أباطرة بيزنطة وإيران والحبشة وملك القوط الغربيين ⁦(إسبانيا)⁩، بينما يُخمَّن أن يكون الشكلان غير المقروءين الخاقان التركي والإمبراطور الصيني أو حاكماً هندياً {cite:tdv-kusayru-amre}. وفي المشهد يتجه الملوك الستة المهزومون في العالم نحو شخصية تحمل «ليتيوس» — عصا مقوّسة الطرف — شعاراً للسيادة؛ والمشهد، على بعد قليل، يعبّر عن الهيمنة الأمية على العالم — لحظة هزيمة الفتوحات الإسلامية لأعظم حكام العالم {cite:tdv-kusayru-amre}.
+
+## الخلفية
+تأريخ قصير عمرة مشكوك فيه ولا يمكن الجزم ببانيه: تبين النقوش المكتشفة ⁦(التي فُقدت لاحقاً)⁩ أن الباني حمل لقب أمير، ما يوحي بعضو من السلالة لم يكن خليفة أو لم يعتل العرش بعد — ومرشحو التسمية الوليد الأول (705-715) أو الوليد الثاني (743-744) {cite:tdv-kusayru-amre}. ويتألف المبنى الرئيسي من قاعة وحمام، والقاعة تقيس 8.75 × 7.58 م بمخطط ثلاثي الأجنحة مقبّب بسقف عوارض ويفتح نوافذه شرقاً {cite:tdv-kusayru-amre}. وتُظهر تقنية الفريسكو تقاليد هيلينية قوية وتأثيراً بيزنطياً، ويُرجّح أنها أُنجزت بمساعدة صنّاع بيزنطيين؛ وإلى جانب لوحة الملوك الستة، تتضمن الجداريات مشاهد صيد وعازفين ورقّاصين ومصارعات حيوانية ومصارعين ومشاهد استخراج الحجارة والبناء، وفي الجدار الخلفي لقاعة العرش لوحة تُظهر الخليفة الأموي جالساً تحت مظلة وقدماهما تهيمنان على البحار في مشهد بحري {cite:tdv-kusayru-amre}. وأدرج نشر ألبوم بقايا القصر سنة 1901 مساهمات الرسام إيه. إل. ميليتش، وأعادت الحملة الإسبانية سنة 1974 بقيادة مارتن ألماغرو تقديم الجداريات المنظفة للبحث العلمي {cite:tdv-kusayru-amre}.

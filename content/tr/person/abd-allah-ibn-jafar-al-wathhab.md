@@ -2,11 +2,11 @@
 id: person/abd-allah-ibn-jafar-al-wathhab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abd-allah-ibn-jafar-al-wathhab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abd-allah-ibn-jafar-al-wathhab.md}
 ---
-## Özet
-Abdullah ibn Ca'far, İbn al-Wathab olarak bilinir, Al-Ta'i' lil-Allah ile bağlantılıydı. Al-Ta'i yakalanıp tahttan indirildiğinde kaçtı ve ülke içinde dolaştı. Al-Batiha'ya gitti, Muhadhdhab al-Dawla'nın yanında kaldı ve sonra ayrıldı. {cite:muntazam-ibn-al-jawzi j.7 p.206-207}
+## Genel Bakış
+Abdullah ibn Ca'far, İbn al-Wathab olarak bilinir, el-Ta'i lil-Allah ile bağlantılıydı ve el-Ta'i tutuklanıp tahttan indirildiğinde, topraklarda dolaşarak kaçtı ve Al-Batiha'ya ulaştı; burada al-Mudhahdhib al-Dawla ile kaldıktan sonra ilerledi. {cite:muntazam-ibn-al-jawzi j.7 p.206-207}
 
-## Halifelik üzerindeki iddiası
-El-Kadir onu getirenlerden kaçtı, yakaladı, hapse attı ve sonra kaçtı. Jilan'a gitti ve Allah'a itaat ettiğini iddia etti. Halifelikte yoldaşı olarak tanıdığı işaretleri onlara anlattı, onlar da onu kabul edip onurlandırdı. İbn el-Abbas, prenslerinden birini kızına evlendirdi, şehrinde onun için bir misyon kurdu ve diğer bölgelerin halkı ona itaat edip ondalık vergilerini ödedi. Sonra bazıları Bağdat'a döndü, durumu onlara netleşti ve onlardan çekildi. {cite:muntazam-ibn-al-jawzi j.7 p.206-207}
+## Tahtın Talebi
+El-Kadir parayı onu getiren kişiye verdi; onu hapse attı, sonra Jalan'a kaçtı ve kendisinin Tanrı için bir Ta'i olduğunu iddia etti, halifelik sarayına yakınlığından bildiği işaretlerden bahsetti — onlar onu kabul etti ve onurlandırdı; prenslerinden biri olan İbn el-Abbas ile evlendi, onun şehrinde misyonu kurdu ve diğer bölgelerin halkı ona itaat edip ondalık ödedi — ta ki bir grup Bağdat'a ulaşana kadar ilişkisi ortaya çıktı ve onu affettiler. {cite:muntazam-ibn-al-jawzi j.7 p.206-207}

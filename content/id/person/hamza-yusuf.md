@@ -2,8 +2,8 @@
 id: person/hamza-yusuf
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/hamza-yusuf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/hamza-yusuf.md}
 ---
 ## Ringkasan
 Hamza Youssef (lahir dengan nama Mark Hanson pada tahun 1958) adalah seorang ulama Muslim Amerika yang digambarkan dalam artikel bahasa Inggris sebagai pelopor "New Islamic Traditionalism" yang menyebarkan ilmu Islam dan kurikulum pendidikan klasik ke seluruh dunia. {cite:wikipedia-hamza-yusuf-en}
@@ -45,7 +45,7 @@ Bagian ini menyajikan posisi yang dikaitkan dengannya dalam sumber, bukan sebaga
 
 Ia adalah Wakil Presiden Global Center for Guidance and Renewal dan Forum for Promoting Peace in Muslim Communities, yang bermukim di UEA, dipimpin oleh Abdullah bin Bayyah. Forum tersebut memicu kontroversi luas, seperti yang dicatat artikel tersebut, karena hubungan eratnya dengan pemerintah UEA, dukungan terhadap pemimpin otoriter sejak Arab Spring, dan mendukung Abraham Accords. Dalam pidatonya tahun 2023 di konferensi RIS di Toronto, Youssef membantah bahwa pernyataan forum mencerminkan pandangan pribadinya, mengatakan ia "tidak pernah mendukung normalisasi." {cite:wikipedia-hamza-yusuf-en}
 
-Ia mengutuk serangan 11 September sebagai "tindakan pembantaian massal, secara sederhana," dan mengatakan bahwa "Islam menculik... Di pesawat itu, korban yang tidak bersalah"; ia adalah salah satu penandatangan pesan "Common Word" dan surat terbuka kepada pemimpin ISIS Abu Bakr al-Baghdadi, yang membantah prinsip-prinsip organisasi tersebut. {cite:wikipedia-hamza-yusuf-en}
+Ia mengutuk serangan 11 September sebagai "tindakan pembunuhan massal, secara sederhana," dan mengatakan bahwa "Islam dibajak"; "di pesawat itu, korban tak bersalah"; ia adalah salah satu penandatangan pesan "Common Word" dan surat terbuka kepada pemimpin ISIS Abu Bakr al-Baghdadi, yang membantah prinsip-prinsip organisasi tersebut. {cite:wikipedia-hamza-yusuf-en}
 
 Dalam wawancara tahun 2011, ia berargumen bahwa monarki konstitusional lebih kuat daripada demokrasi, berargumen bahwa raja, yang kini penuh, tidak korup seperti orang kaya. {cite:wikipedia-hamza-yusuf-en}
 

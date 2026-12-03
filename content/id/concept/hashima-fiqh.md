@@ -2,17 +2,17 @@
 id: concept/hashima-fiqh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/hashima-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/hashima-fiqh.md}
 ---
 ## Ringkasan
-Hashimah adalah kasus yang mematahkan tulang, dan tidak ada qisas (pembalasan) di dalamnya menurut kesepakatan para ahli hukum, dan uang darah wajib di dalamnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16768} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16769}
+Hashima adalah luka di kepala yang mematahkan tulang. Balas dendam tidak sepadan dengan kesepakatan dan harus dibayar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16768} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16769}
 
-## Jumlahnya menurut aliran pemikiran
-Syafi'i dan Hanbal mengatakan bahwa terdapat sepuluh unta, menurut Zayd ibn Thabit, sementara Hanafi mengatakan itu sepuluh dari uang darah, sementara Malik berbeda menurut definisi mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16768} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16769} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16770}
+## Kompensasi oleh sekolah
+Syafi'i dan Hanbal mengonfirmasi dengan sepuluh unta menurut aturan Zayd ibn Thabit; Hanafi menganggapnya sebagai sepersepuluh penuh uang darah; Maliki berbeda menurut definisi mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16768} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16769} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16770}
 
-## Al-Hashima dengan klarifikasi
-Jika Hashimah dan Muwaddha digabungkan, uang darah digabungkan, dan korban dapat menuntut pembalasan dari Muwaddhah. Ada perselisihan antara Shafi'i dan Hanbal mengenai peningkatan 'arsh' (kompensasi tambahan). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16770} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16771}
+## Hashima dengan satu
+Ketika Hashima disertai persatuan, kompensasi digabungkan; korban dapat membalas dendam atas persatuan, dan Shafi'i serta Hanbal berbeda dalam peningkatan tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16770} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16771}
 
-## Hashema dari Tubuh
-Malik secara khusus menunjuk Hashemit badan tersebut sebagai pemerintah jika pembalasan ditolak, dan mayoritas ahli hukum tidak menyebut tulang patah dalam apa pun selain kepala dan wajah Hashemi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16771}
+## tulang patah di tubuh
+Al-Maliki memberikan kompensasi diskresi untuk patah tulang dalam tubuh, kecuali balas dendam; sebagian besar ahli hukum tidak mempertimbangkan patah tulang ekstra kepala atau jatuh cinta padanya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16771}

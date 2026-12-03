@@ -2,11 +2,11 @@
 id: work/durar-al-kaminah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/durar-al-kaminah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/work/durar-al-kaminah.md}
 ---
-## Özet
-"Al-Durar al-Kamina fi A'yan al-Mathani al-Hasan al-Thamina", İbn [[person/ibn-hajar-al-asqalani|Hajar al-Asqalani'nin]] sekizinci yüzyıl Hicri önemli şahsiyetlerinin biyografileri üzerine bir sözlüğüdür. Alfabetik olarak düzenlemiştir; İbrahim adıyla başlayıp bereket anlamına gelir, ancak daha uygun olan uzun bir hamza ile başlamaktır. {cite:durar-kamina-jil-1993 1/6} Girişinde, kaynakları arasında al-Dhahabi'nin soyluların biyografisine ek, al-Qutb al-Halabi'nin Tarikh Misr ve İbn Fadlallah fi Ahl al-Asr'ın kitabı yer alır. {cite:durar-kamina-jil-1993 1/5}
+## Genel Bakış
+Pusu İncileri şunlardır [[person/ibn-hajar-al-asqalani|İbn Hajar el-Askelani]] Sekizinci İslam yüzyılının önde gelen şahsiyetleri sözlüğü. Sözlük alfabetik olarak düzenlenmiş ve bir kutsama olarak İbrahim olarak adlandırılanlarla başlamıştır, ancak uzun hamza önce gelmeliydi. {cite:durar-kamina-jil-1993 1/6} Girişinde, kaynakları arasında Alam al-Nabala'nın biyografisinin devamını, Kutsubdin el-Halabi'nin Mısır hakkındaki tarihini ve İbn Fadlallah'ın çağdaşları hakkındaki eserlerini belirtir. {cite:durar-kamina-jil-1993 1/5}
 
-## Bülten
-Salim al-Karnakawi tarafından, yazarın öğrencisi al-Sakhawi'nin el yazısıyla yazdığı eski bir kopya da dahil olmak üzere üç el yazması kopyası olarak düzenlenmiş ve 1414 Hicri / 1993 yılında Beyrut'ta Dar al-Jeel tarafından basılmıştır. {cite:durar-kamina-jil-1993 1/3}
+## Baskı
+Salim Al-Krinko, el yazmasını üç el yazması karşılığında düzeltti; bunlar arasında yazar Al-Sakhawi'nin öğrencisinin el yazısıyla yazılmış eski bir el yazması da vardı; bu el yazması 1414/1993 yıllarında Beyrut'ta Dar Al-Jeel tarafından basıldı. {cite:durar-kamina-jil-1993 1/3}

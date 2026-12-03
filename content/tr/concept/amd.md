@@ -2,20 +2,20 @@
 id: concept/amd
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/amd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/amd.md}
 ---
 ## Özet
-Dil olarak, 'kasıtlı' kasıtlı eylem anlamına gelir ve karşılığı hatadır; yanlışlık, yani istemeden yapılan bir eylemdir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814}.
+Sözlükte amd, bir şeyin amacı ve niyetidir; karşıtı ise amaçsız yapılan bir fiil olan hata (khata)dır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814}.
 
 ## Dua ve oruçta
-Dua sütununu kasıtlı olarak ihmal etmek, içinde konuşmak veya yemek yemek geçersiz sayılır ve oruç tutan kişi orucu bilerek yiyerek, içerek ve oybirliğiyle cinsel ilişkiye girerek {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815} yapar.
+Dua sütununun kasıtlı ihmal edilmesi ya da üzerinde konuşmak ya da yemek duayı geçersiz kılar; ancak kasıtlı yeme, içme veya cinsel ilişki orucun uzlaşıyla bozar {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815}.
 
-## Ağır suçlarda, dinden dönme ve boşanmada
-Kasıtlı öldürme oybirliğiyle yasaktır ve katilin tövbesinin kabulü konusunda anlaşmazlık vardır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815}. Kasıtlı olarak inanmazlık dile getiren kişi, dinden dönmüştür ve eğer kasıtlı olarak boşanırsa, bu gerçekleşir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816}.
+## Cinayet, dinden dönme ve boşanma
+Kasıtlı cinayet anlaşmayla yasaktır; katilin tövbesini kabul etmek tartışmalıdır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815}. İnançsızlığın kasıtlı ifadesi dinden dönmektir ve kasıtlı boşanma gerçekleşir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816}.
 
-## Peygambere yalan söylemek ve yemini bozmak
-Peygamber hakkında kasıtlı olarak yalan söylemek büyük günahlar arasındadır, suya daldırılan yemin büyük günahlar arasındadır ve yemini bilerek bozmak beş kural {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817} olarak bölünür.
+## Peygamber ve antlaşmalar hakkında yalan söylemek
+Peygamber hakkında kasıtlı olarak yalan söylemek en büyük günahlardan biridir; sahte yeminler büyük günahtır; yemini bilerek bozmak beş kurala girer. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817}.
 
 ## Arama Konumları
-Yeminlerin hükümleri 'İman'da, dinden dönme 'dinden dönmek' ve intikam 'Qisas'ta {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817} incelenir.
+Bölünmeler 'El-Ayyam' altında, dinden dönme 'Memnuniyet' altında ve intikam 'hikayeler' altında ele alınır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817}.

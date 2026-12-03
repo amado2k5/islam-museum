@@ -2,9 +2,15 @@
 id: object/masahif-harar
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/object/masahif-harar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/object/masahif-harar.md}
 ---
+## Ikhtisar
+"Al-Qur'an Harar" adalah naskah Al-Qur'an yang diproduksi di Harar—salah satu pusat pendidikan Islam utama di Tanduk Afrika setidaknya sejak abad ketiga belas—pada dekade terakhir abad kedelapan belas; manuskrip yang saat ini disimpan di koleksi Perpustakaan Universitas Princeton, yang diperoleh pada tahun 2022, kemudian diakui oleh sebuah catatan waqf sebagai hadiah dari Hassan bin Adjou untuk menghormati ibunya Fatima Chachou di Dieu. {cite:journal18-mirza-harar}. Ukuran buku ini berukuran 33 × 23 cm, dan merupakan satu volume yang berisi 15 baris teks Al-Qur'an per halaman. {cite:journal18-mirza-harar}.
 
-## Ringkasan
-Al-Qur'an kuno yang ditulis dalam Harar, Ethiopia, dalam aksara Afrika; sebuah bukti kedalaman Islam di Tanduk Afrika. {cite:wikidata}
+## Deskripsi
+Selama masa pemerintahan Emirat Harar (1056/1647–1292/1887 M), ratusan, bahkan ribuan, manuskrip diproduksi di Harar antara akhir abad ketujuh belas hingga akhir abad kesembilan belas, sebagian besar bersifat religius dan ditulis dalam bahasa Arab atau Harari—bahasa lokal yang ditulis dengan aksara Arab—dan banyak di antaranya masih berada di Ethiopia di masjid, makam, koleksi keluarga, dan museum, sementara yang lain telah menyebar dalam koleksi di seluruh dunia {cite:journal18-mirza-harar}. Dalam dimensi linear, dekoratif, dan fisik, manuskrip Hassan Ben Ajou sesuai dengan model manuskrip akhir abad kedelapan belas yang diproduksi di Harar untuk kalangan ilmiah: disalin pada dua jenis kertas Italia bergaris yang menandai air Valentino Galvani dari Friuli {cite:journal18-mirza-harar}.
+
+## Latar Belakang
+Ia mengembangkan format yang luas dari satu jilid dengan margin lebar dan tata letak teks yang khas untuk audiens ilmiah: halaman ambang membagi tata letak menjadi bagian-bagian yang berisi Surah Al-Fatiha dan ayat-ayat pertama Al-Baqarah dalam komposisi yang tepat, informasi tentang ayat dan kata-kata setiap surah di bawah berbagai bacaan tetap, serta margin lebar yang diisi dengan catatan pinggir berwarna merah dan hitam yang memperluas perbedaan bacaan; halaman pertama mengulang informasi tentang referensi bacaan Al-Shatibi oleh Al-Shatibi pada abad kedua belas, mengubah manuskrip menjadi buku teks satu jilid yang menyajikan firman Tuhan dan alat untuk pembacaan-Nya {cite:journal18-mirza-harar}. Hanya satu contoh lain dari manuskrip Harrar yang saat ini diketahui telah meninggalkan Tanduk Afrika sebelum abad kedua puluh: sebuah naskah Al-Qur'an yang disalin pada Shawwal 1162 AH / September-Oktober 1749 oleh Haji Saad bin Adish, yang tiba di Zanzibar pada April 1839 {cite:journal18-mirza-harar}. Kertas bergaris memuat watermark Valentino Galvani Water dari Friuli — tanda 'Tri Color' dan huruf V.G. — dan contoh tertua dari kertas tersebut yang bertanggal terdapat dalam manuskrip Ethiopia tahun 1788, yang mengidentifikasi catatan wakaf Al-Qur'an Khalili dengan setidaknya empat pemilik antara tahun 1813 dan 1873, beberapa di antaranya terkait dengan Oman {cite:journal18-mirza-harar}.

@@ -2,11 +2,23 @@
 id: person/ibn-janah-abd-al-aziz-al-janabadhi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-janah-abd-al-aziz-al-janabadhi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-janah-abd-al-aziz-al-janabadhi.md}
 ---
 ## Özet
-Ebu Muhammed Abdulaziz bin Mahmud bin El-Mübarek El-Cenabdi El-Bağdadi, Bağdat'tan, Cenebd halkından bir hadis âlimi ve fahmiydi. Ailesi Bağdat'taki bilgisiyle tanınıyordu. 524 Hicri (1129 M.S.) doğumlu ve 611 Hicri (1214 M.S.) yılında ölmüştür. {cite:mawsuat-a3lam-ulama-adaba p.454}
+أبو محمد عبد العزيز بن محمود بن المبارك الجنابذي البغدادي محدّث وفقيه بغدادي، من أهل جنابذ، وتُعرف عائلته بالعلم في بغداد. وُلد سنة 524هـ ⁦(1129م)⁩ وتوفي سنة 611هـ ⁦(1214م)⁩. {cite:mawsuat-a3lam-ulama-adaba p.454}
 
-## Onun hakkında cevaplanmayanlar
-Öğretmenleri, öğrencileri ve eserleri hakkında detaylar: ek kaynak gerektirir.
+## ما يرد عنه
+تفاصيل شيوخه وتلامذته ومصنفاته في القسم الآتي من «شذرات الذهب».
+
+## عند ابن العماد: «شذرات الذهب»
+
+يذكر ابن العماد في وفيات سنة 611هـ أبا محمد بن الأخضر الحافظ المتقن مسند العراق عبد العزيز بن محمود بن المبارك الجنابذي، ويضبط الجنابذي بضم الجيم وفتح النون وموحدة ثم معجمة، نسبة إلى جنابذ ويقال كونابذ، وهي قرية بنيسابور، وهو الحنبلي ثم البغدادي. {cite:shadharat-dhahab vol. 7 pp. 85-86} ويقول إنه ولد يوم الخميس ثامن عشر رجب سنة 524هـ ببغداد. {cite:shadharat-dhahab vol. 7 p. 86} وفي النص المستخرج أن أول سماعه سنة ثلاث وخمسمائة، وهو رقم لا يستقيم مع ولادته سنة 524هـ فيبدو محرفاً ولا يعتمد عليه هنا. {cite:shadharat-dhahab vol. 7 p. 86}
+
+سمع بإفادة أبيه وأستاذه ابن بكروس من القاضي أبي بكر بن عبد الباقي وأبي القاسم بن السمرقندي وخلق. {cite:shadharat-dhahab vol. 7 p. 86} وسمع هو بنفسه من أبي الفضل الأرموي وابن الزاغوني وابن البنا وابن ناصر الحافظ وأبي الوقت وطبقتهم ومن بعدهم، وبالغ في الطلب، وقرأ بنفسه وكتب بخطه وحصل الأصول. {cite:shadharat-dhahab vol. 7 p. 86} ولازم أبا الحسن بن بكروس الفقيه وابن ناصر وانتفع بهما، ولم يزل يسمع ويقرأ على الشيوخ لإفادة الناس إلى آخر عمره. {cite:shadharat-dhahab vol. 7 p. 86}
+
+وينقل عن ابن النجار قوله إنه صنف مجموعات حسنة في كل فن، ولم يكن في أقرانه أكثر سماعاً منه ولا أحسن أصولاً، وإن الله بارك له في الرواية حتى حدث بجميع مسموعاته ومروياته. {cite:shadharat-dhahab vol. 7 p. 86} ويقول ابن النجار إنه صحبه مدة طويلة وقرأ عليه الكثير، وإنه كان ثقة حجة نبيلاً لم ير في شيوخنا سفراً ولا حضراً مثله في كثرة مسموعاته ومعرفته بمشايخه وحسن أصوله وحفظه وإتقانه. {cite:shadharat-dhahab vol. 7 p. 86} وكان أميناً متديناً جميل الطريقة عفيفاً، أريد على أن يشهد عند القضاة فأبى، وكان من أحسن الناس خلقاً وألطفهم طبعاً من محاسن البغداديين وظرفائهم. {cite:shadharat-dhahab vol. 7 p. 86}
+
+وينقل عن المنذري أنه حدث نحواً من ستين سنة وصنف تصانيف مفيدة وانتفع به جماعة، وأن له منه إجازة، وكان حافظ العراق في وقته. {cite:shadharat-dhahab vol. 7 p. 87} وينقل عن ابن رجب أن من تصانيفه «المقصد الأرشد في ذكر من روى عن الإمام أحمد» في مجلدين، وكتاب «تنبيه اللبيب وتلقيح فهم المريب في تحقيق أوهام الخطيب»، و«تلخيص وصف الأسماء في اختصار الرسم والترتيب» أجزاء كثيرة، رأى منه الجزء العشرين. {cite:shadharat-dhahab vol. 7 p. 87}
+
+وروى عنه ابن الجوزي وابن الدبيثي وابن نقطة وابن النجار والضياء المقدسي والبرزالي وابن خليل وغيرهم من أكابر الحفاظ. {cite:shadharat-dhahab vol. 7 p. 87} وتوفي ليلة السبت بين العشاءين سادس شوال ودفن بمقبرة باب حرب. {cite:shadharat-dhahab vol. 7 p. 87}

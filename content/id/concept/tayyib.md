@@ -2,8 +2,8 @@
 id: concept/tayyib
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/tayyib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/tayyib.md}
 ---
 ## Ringkasan
 Kebaikan adalah gambaran tentang apa yang Allah terima dari perbuatan, kekayaan, kata-kata, dan kepercayaan, sedangkan yang tidak murni adalah tidak murni. {cite:ibn-rajab-jami-ulum-hikam p.239}
@@ -16,4 +16,7 @@ Yang pertama khusus untuk amal, di mana hanya barang yang sah yang diterima, sep
 
 Perlu disebutkan bahwa tindakan, kata-kata, dan kepercayaan semuanya dibagi menjadi baik dan jahat. Jadi, dalam Al-Qur'an, kata baik digunakan sebagai pohon baik dan kata buruk sebagai pohon jahat, dan Nabi digambarkan sebagai jahat yang sah dan terlarang. {cite:ibn-rajab-jami-ulum-hikam p.240}
 
-Ini berkaitan dengan [[concept/halal-haram|halal dan haram]].
+Kontak [[concept/halal-haram|Halal dan Haram]].
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut mendefinisikan nama "Al-Tayyib" sebagai yang suci, bebas dari segala cacat dan cacat, dan mengutip Ibn al-Qayyim dan Ibn Rajab mengenai maknanya. Kartu tersebut menyatakan bahwa sekelompok ulama adalah musuhnya dalam nama-nama terindah, di antaranya Ibn Mandah, Ibn al-Arabi, Ibn Taymiyyah, Ibn al-Qayyim, dan Ibn Uthaymeen {cite:islamenc 104/1622}.

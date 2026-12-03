@@ -2,8 +2,8 @@
 id: person/mansa-musa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/mansa-musa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/mansa-musa.md}
 ---
 
 ## Ikhtisar
@@ -51,3 +51,9 @@ Penulis artikel ini mencatat paradoks dalam novel ini, karena Mansa menjadi yang
 Ibn Khaldun menyebutkan bahwa ia meninggal dua puluh lima tahun setelah pemerintahannya. Tahun kematian kemungkinan antara 737 dan 739 H, dan diperlukan sumber tambahan.
 
 Ensiklopedia Islam mencatat akhir pemerintahannya pada tahun 738 H / 1337 M, dan menyebutkan tuduhan oleh al-Umari. Menurutnya, Musa kembali dari Haji dengan niat menyerahkan kekuasaan kepada putranya dan kembali tinggal dekat Haram di Mekah, tetapi ia meninggal sebelum dapat memenuhi keinginannya. {cite:encyclopaedia-of-islam-2 vol. 6 p. 444}
+
+## Secara lebih rinci
+Angka-angka Kairo muncul dalam satu rangkaian saksi mata: Al-Omari, seorang pengunjung dua belas tahun kemudian, bertemu dengan Emir Guardian, Ali bin Amir Hajib—tuan rumahnya—yang mengatakan bahwa Mansa Musa "membanjiri Kairo dengan kebaikannya," memberikan setiap pejabat dan pengemis sebuah membawa emas; Al-Maqrizi mencatat bahwa mithqal turun dari 25 menjadi kurang dari 22 dirham — penurunan sekitar 12% yang berlangsung lebih dari satu dekade. Adapun 'delapan belas ton', ini adalah perhitungan modern berdasarkan angka para sejarawan: 80–100 unta, masing-masing membawa 3 kuintal (sekitar 135–150 kg unta unta), dan 500 pelayan masing-masing membawa tongkat emas seberat 4–6 mithqeel (Al-Umari, Masalik al-Absar 4/71; Al-Suluk oleh Al-Maqrizi 2/255; Ibn Khaldun 6/413).
+
+## Secara lebih rinci
+Angka untuk al-Omari, dua belas tahun setelah kunjungan, pejabat Kairo bertanya: sekitar enam puluh ribu dalam prosesi, termasuk dua belas ribu budak, dan lima ratus berjalan di hadapannya dengan tongkat emas, masing-masing beratnya empat mithqal; delapan puluh hingga seratus unta taqli, sekitar tiga ratus pon untuk muatan—sekitar dua belas ton emas. Ia menghabiskan waktu di Kairo sampai mithqal turun dari dua puluh lima dirham menjadi kurang dari dua puluh, dan harga tetap dipecahkan selama dua belas tahun menurut catatan al-Omari.

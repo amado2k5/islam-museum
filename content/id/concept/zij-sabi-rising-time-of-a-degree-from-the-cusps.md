@@ -2,11 +2,11 @@
 id: concept/zij-sabi-rising-time-of-a-degree-from-the-cusps
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zij-sabi-rising-time-of-a-degree-from-the-cusps.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/zij-sabi-rising-time-of-a-degree-from-the-cusps.md}
 ---
-## Jam moderat dan waktu
-Jam derajat baji didefinisikan dengan mengambil jarak dari pusat langit atau bumi dalam jam waktu, maka perbedaan antara kenaikan di kanan dan astronomi regional diketahui. Perbedaan dibagi enam dan dikalikan dengan jam pada jarak dari baji, sehingga berada di antara dua derajat. Jika bagian memiliki busur pada sumbu kanan, maka dihitung berdasarkan rata-rata waktu hari. {cite:zij-sabi-nallino-byblion pp.203-204}
+## Jam Kerja dan Jam Musiman yang Sama
+Jam derajat dari tepi ditentukan dengan mengambil jarak dua derajat dari tengah langit atau dasar pada jam musiman, lalu menghitung selisih antara kenaikannya pada bola lurus dan ketinggiannya di iklim. Perbedaan ini dibagi enam dan dikalikan dengan jam jarak dari tepi, sehingga memberikan interval antara dua derajat tersebut. {cite:zij-sabi-nallino-byblion pp.203-204}
 
 ## Aturan Enam
-Teks menyatakan bahwa kuota satu jam adalah seperenam darinya, dan dikalikan dengan jam yang jauh dari taruhan. Ini menerapkan aturan enam dalam menghitung waktu jam antar taruhan. {cite:zij-sabi-nallino-byblion p.204}
+Teks menyatakan bahwa kuota satu jam adalah keenam, yang dikalikan dengan jarak jam dari tepi. Aturan enam berlaku untuk jam musiman di antara tepi. {cite:zij-sabi-nallino-byblion p.204}

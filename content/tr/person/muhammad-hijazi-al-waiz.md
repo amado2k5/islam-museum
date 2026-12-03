@@ -2,11 +2,11 @@
 id: person/muhammad-hijazi-al-waiz
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muhammad-hijazi-al-waiz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muhammad-hijazi-al-waiz.md}
 ---
-## Genel Bakış
-Muhammed bin Muhammed bin Abdullah el-Akrevi el-Kalkasandı, Muhammed Hicazi Vaiz olarak bilinir, bir ve tefsirler ile hadis alimiydi. Mısırlı hacısının Hicaz'a yaptığı yolculuğunda ikametgahlarından biri olan Akra yerinde doğdu, Kalqashanda'ya yerleşti ve Kahire'de öldü. Hayatı, 957 Hicri yılından, yani 1550 M.S. ile 1035 Hicri arasında Nobles'ta kaydedilmiştir ve el-Zerkali 1625 M.S. {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 62} yılına karşılık gelmektedir.
+## نظرة عامة
+محمد بن محمد بن عبد الله العكراوي القلقشندي، المعروف باسم محمد حجازي الوعز، كان فقها متعلما في التفسير والحديث. ولد في عكرا، إحدى محطات قافلة الحجاج المصرية في طريقها إلى الحجاز، وعاش في قلعشندا وتوفي في القاهرة. تشير الذكرى في عالم إلى أن سنواته من 957 ه، 1550 م، إلى 1035 ه، والتي تعني 1625 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 62}.
 
-## Kitaplar
-El-Zerkali, kitapları arasında Fath al-Mawla al-Nasir'i al-Suyuti tarafından yazılmış al-Jami'al-Saghir üzerine on iki ciltlik bir yorum olarak anmıştır: Saatin Yolunda Yol, Ruh ve Ruh Üzerine Yorum ve Al-Burhan fi Aqamat al-Sultan {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 62}.
+## كتبه
+يذكر الزركلي من بين كتبه فتح المولى الناصر، وهو شرح على كتاب الجامع الصغير للسيوتي في اثني عشر مجلدا؛ و«سوى السيرة» عن علامات الساعة؛ و«القوول المشروح في النفس والروح»؛ و«البرهان في وقت السلطان» {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 62}.

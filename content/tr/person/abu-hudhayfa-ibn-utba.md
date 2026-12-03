@@ -2,18 +2,18 @@
 id: person/abu-hudhayfa-ibn-utba
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/abu-hudhayfa-ibn-utba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-hudhayfa-ibn-utba.md}
 ---
 
 ## Özet
-[[person/abu-hudhayfa-ibn-utba|Ebu Huzeyfe ibn Utbe]] ibn Rabi'ah ibn Abd Şems el-Kureşi el-Abşami {cite:ibn-hajar-isaba p.1649}. Muaviye dedi ki: Adı Mahşam'dır, Haşim denildi, Haşim denildi ve Kays denildi {cite:ibn-hajar-isaba p.1649}.
+[[person/abu-hudhayfa-ibn-utba|Ebu Hudhayfah ibn Utbah]] İbn Rabi'ah bin Abd Şems El-Kuraşi El-Abşami {cite:ibn-hajar-isaba p. 1649}. Muaviye adının Masham olduğunu söyledi; ayrıca Hishaim, Haşim veya Kais olarak da denir {cite:ibn-hajar-isaba p. 1649}.
 
-## İslam'ı ilk benimseyen
-İbn İshak şöyle dedi: “İslam'ı ilk kabul edenlerden biriydi, iki hicret yaptı ve her iki kıbleye doğru namaz kıldı.” {cite:ibn-hajar-isaba p.1649} {cite:ibn-hajar-isaba p.1649}
+## Erken İslam
+"İslam'a ilk geçenlerden biriydi; her iki göçte de göç etti ve her iki kıbleye dua etti." {cite:ibn-hajar-isaba p. 1649}. İbn İshaq, kırk üç kişiden sonra Müslüman olduğunu söyledi {cite:ibn-hajar-isaba p. 1649}.
 
-## Badr ve Salem
-Onun adı, Sahih iki hadiste, Zühri'nin Urve'den, o da Aişe'den rivayet ettiği Salim kıssasında geçmektedir ve [[event/battle-of-badr|Bedir Savaşı'na şahit olanlar arasında olduğu belirtilmiştir {cite:ibn-hajar-isaba p.1649}. İbn Hacer]], onu evlat edinen azatlı kölesi [[person/salim-mawla-abi-hudhayfa|Salim'in biyografisine atıfta bulunur {cite:ibn-hajar-isaba p.1649}]].
+## Badr ve Salim
+Salim hikayesinde iki cilt halinde kurulmuştur; Aişa'dan Urwa'dan al-Zuhri zincirinde ve tanıklar arasında yer almaktadır [[event/battle-of-badr|Badr]] {cite:ibn-hajar-isaba p. 1649}. İbn Hajar, müvekkilinin biyografisine atıfta bulunur [[person/salim-mawla-abi-hudhayfa|Ses]], ki bu kabul edildi {cite:ibn-hajar-isaba p. 1649}.
 
-## Onun tasviri ve şehitliği
-elli altı yaşında iken [[place/al-yamama|Yamame]] günü şehit edildi {cite:ibn-hajar-isaba p.1649}.
+## Tanım ve Şehitlik
+Uzun ve yakışıklı olduğunu söylediler; bir gün şehit edildi [[place/al-yamama|Al Yamamah]] Elli altı yaşında {cite:ibn-hajar-isaba p. 1649}.

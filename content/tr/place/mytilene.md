@@ -2,11 +2,11 @@
 id: place/mytilene
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/mytilene.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/mytilene.md}
 ---
-## Özet
-Mytilene, Yunanistan'ın bir adasında yer alan bir şehirdir. Adı, Yaqut Toprakları Sözlüğü'nün iki edebi bölümünde geçmediğinden, bu sayfa tamamen Alman kataloğunda kaydedilenlere dayanmaktadır.
+## Genel Bakış
+Mytilene, Yunan adasında yer alan bir şehirdir. Adı, bu müzenin okuduğu Liaquat Kompleksi ciltlerinde geçmediğinden, bu sayfa tamamen Alman planlayıcısında kaydedilenlere dayanmaktadır.
 
 ## Alman Arkeoloji Enstitüsü kataloğunda
-Alman Arkeoloji Enstitüsü kataloğunda bu alan 2290443 numarasıyla hoş karşılanan bir yer olarak kaydedilir; tercih edilen adı Almanca'da 'Mytilini'dir; dizide atası ise Lesbos adasıdır. İngilizce'de 'Mytilene', Türkçe'de 'Midilli', Yunanca'da ise 'Μυτιλήνη' olarak isimler listelenmiştir; bu da Geomes 256866, Pleiades 550763 Ibid Tanımlayıcısı, 1782 tarihli yer tanımlayıcısı ve Alman Ulusal Kütüphanesi 4101042-5 kaydıyla bağlantılıdır. {cite:idai-gazetteer 2290443}
+Alman Arkeoloji Enstitüsü'ne bağlı iDAI.gazetteer, bu yeri 2290443 numaralı yerleşim yeri olarak listelemekte olup, Almanca'da tercih edilen isim 'Mytilene'dir. Hiyerarşideki ana isim ise ''' adasıdır. İsimleri İngilizce ('Mytilene'), Türkçe ('Medeli') ve Yunanca ('Μυτιλήνη') olarak kaydeder ve yeri Geonymus No. 256866, Pleiades No. 550763, yer tanımlayıcısı Arakne 1782 ve Alman Ulusal Kütüphane Otoritesi kayıtları 4101042-5 ile ilişkilendirir. {cite:idai-gazetteer 2290443}

@@ -2,14 +2,24 @@
 id: person/bakhtiyar-izz-al-dawla
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/bakhtiyar-izz-al-dawla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/bakhtiyar-izz-al-dawla.md}
 ---
 ## Özet
-İbn Mu'izz al-Dawla Ahmed ibn Buyah. Babası 356 Hicri yılında, babasının ölümünden sonra Sultanlık'ta kuruldu ve Halife al-Muti' 'İzz-Devle' unvanı verildi. {cite:tarikh-khulafa-minhaj-1434 p. 620-621}
+ابن معز الدولة أحمد بن بويه. أُقيم مكان أبيه في السلطنة لما مات سنة 356هـ، ولقبه الخليفة المطيع «عز الدولة». {cite:tarikh-khulafa-minhaj-1434 p. 620-621}
 
-İbn al-Athir'e göre, babası ona ölümünden sonra görevi devralmasını tavsiye etti, bu yüzden valiliğe oturdu, insanların konuşmasını yasakladı, sonra onları tatmin etti ve adaleti gösterdi, böylece yerleştiler. {cite:kamil-ibn-al-athir p. 424-425}
+وعند ابن الأثير أوصى له أبوه بالأمر عند موته، فجلس في الإمارة، ومنع الناس من الكلام ثم أرضاهم وأظهر العدل فسكنوا. {cite:kamil-ibn-al-athir p. 424-425}
 
-362 Hicri yılında, El-Muti' Sadr'a gönderildi ve El-Muti' sadece vaaz olduğunu söyledi. Sonra ona karşı katı davrandı, ta ki kumaşını satıp dört yüz bin dirhem taşıyana kadar. {cite:tarikh-khulafa-minhaj-1434 p. 620-621}
+وفي سنة 362هـ صادر المطيع، فقال المطيع إنه ليس له غير الخطبة، ثم شدد عليه حتى باع قماشه وحمل أربع مئة ألف درهم. {cite:tarikh-khulafa-minhaj-1434 p. 620-621}
 
-İbn el-Athir'de, Adud al-Dawla'ya verdiği sözü bozdu ve Musul'a yöneldi. 367 Hicri Şhavval'da Tikrit yakınlarındaki Kasr al-Hussa'da buluştular. Yenildi, esir alındı ve Adud al-Dawla'nın öldürülmesini emretti. Otuz bir yaşındaydı. {cite:kamil-ibn-al-athir p. 506-507}
+وعند ابن الأثير نكث عهده لعضد الدولة وقصد الموصل، فالتقوا بقصر الحصى قرب تكريت في شوال سنة 367هـ. فهُزم وأُسر وأمر عضد الدولة بقتله، وكان عمره إحدى وثلاثين سنة. {cite:kamil-ibn-al-athir p. 506-507}
+
+## عند ابن خلكان: «وفيات الأعيان»
+
+يسميه ابن خلكان أبا منصور بختيار الملقب عز الدولة بن معز الدولة أبي الحسين أحمد بن بويه الديلمي، ويحيل في بقية نسبه إلى ترجمة أبيه. {cite:wafayat-ayan vol. 1 p. 267} ويقول إنه ولي مملكة أبيه يوم موته، وإن الإمام [[person/al-tai-billah|الطائع]] تزوج ابنته شاه زنان على صداق مبلغه مائة ألف دينار، وخطب خطبة العقد القاضي أبو بكر ابن قريعة، وذلك في سنة أربع وستين وثلاثمائة. {cite:wafayat-ayan vol. 1 p. 267}
+
+ويصفه بأنه كان ملكاً سرياً شديد القوى، يمسك الثور العظيم بقرنيه فيصرعه، وكان متوسعاً في الإخراجات والكلف والقائم بالوظائف. {cite:wafayat-ayan vol. 1 p. 267} ويحكي عن بشر الشمعي ببغداد أنهم سئلوا عند دخول [[person/adud-al-dawla|عضد الدولة]] بغداد عن وظيفة الشمع الموقد بين يدي عز الدولة، فقالوا إنها كانت لوزيره أبي الطاهر محمد بن بقية ألف «من» في كل شهر، فلم يعاودوا التقصي استكثاراً لذلك. {cite:wafayat-ayan vol. 1 p. 267}
+
+وكان بينه وبين ابن عمه عضد الدولة منافسات في الممالك أدت إلى التنازع، وأفضت إلى المصاف والمحاربة، فالتقيا يوم الأربعاء ثامن عشر شوال سنة سبع وستين وثلاثمائة، فقتل عز الدولة في المصاف، وكان عمره ستاً وثلاثين سنة. {cite:wafayat-ayan vol. 1 pp. 267-268} وحمل رأسه في طست ووضع بين يدي عضد الدولة، فلما رآه وضع منديله على عينيه وبكى. {cite:wafayat-ayan vol. 1 p. 268}
+
+ويخالف ابن خلكان فيما سبق عن ابن الأثير، ففي روايته أن عز الدولة قتل في المصاف نفسه وعمره ست وثلاثون سنة، وعند ابن الأثير أنه أسر ثم أمر بقتله وعمره إحدى وثلاثون سنة.

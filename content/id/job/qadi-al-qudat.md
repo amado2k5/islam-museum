@@ -2,39 +2,42 @@
 id: job/qadi-al-qudat
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/job/qadi-al-qudat.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/job/qadi-al-qudat.md}
 ---
 
 ## Ringkasan
 
-Ketua Hakim adalah kepala yudikatif di negara-negara Islam, dan juga bergelar Hakim Khalifah, Hakim Kerajaan, Hakim Horizon, dan Hakim Agung {cite:tdv-kadilkudat}. Jabatan ini dimulai dengan gelar kehormatan Hakim Ibu Kota, kemudian pemegangnya menjadi Direktur Tertinggi Kehakiman, yang mengangkat hakim provinsi sebagai wakilnya {cite:tdv-kadilkudat}.
+Ketua Mahkamah memimpin sistem peradilan di negara-negara Islam, dan juga diberi gelar Hakim Khalifah, Hakim Kerajaan, Hakim Cakraula, dan Hakim Agung {cite:tdv-kadilkudat}. Posisi ini dimulai sebagai gelar kehormatan Hakim Ibu Kota, kemudian pemiliknya menjadi Direktur Tertinggi Kehakiman, menunjuk hakim provinsi sebagai wakilnya {cite:tdv-kadilkudat}.
 
 ## Abu Yusuf di Baghdad
 
-Yang pertama memegang gelar ini adalah Abu Yusuf, yang diangkat oleh Harun al-Rashid di Baghdad Abbasiyah; sumber menunjukkan bahwa masa jabatan gubernurnya belum mencakup setiap wilayah—sebagian besar hakim diangkat oleh khalifah sendiri—tetapi ia mengangkat banyak hakim berdasarkan murid dan statusnya {cite:tdv-kadilkudat}. Entri tersebut menyeimbangkan klaim bahwa posisi diambil dari 'Mubbidh Mubzan' Sasanian, yang menemukan kemiripan tersebut: imam besar Persia mengawasi agama dan hakim, sementara hakim utama bukan ulama utama {cite:tdv-kadilkudat}.
+Yang pertama memegang gelar ini adalah Abu Yusuf, yang diangkat oleh Harun al-Rashid di Baghdad Abbasiyah; sumber menunjukkan bahwa masa jabatannya belum mencakup semua wilayah — sebagian besar hakim diangkat oleh khalifah sendiri — tetapi ia mencalonkan banyak karena murid dan statusnya {cite:tdv-kadilkudat}. Entri tersebut menyeimbangkan klaim bahwa posisi diambil dari 'Mubbidh Mubzan' Sasanian, sehingga kemiripannya tidak ada: imam besar Persia mengawasi agama dan hakim bersama-sama, sementara hakim utama bukanlah ulama utama {cite:tdv-kadilkudat}.
 
 ## Pertumbuhan Kekuasaan
 
-Kewenangan kepala suku di kalangan Abbasiyah awal secara bertahap meningkat: pada tahun 184 H, hakim kepala Abu al-Bakhtari diberhentikan atas perintah khalifah, dan pada akhir abad ketiga, pengangkatan hakim provinsi menjadi wewenangnya, dilakukan oleh dirinya sendiri atau melalui wakil {cite:tdv-kadilkudat}. Para ahli hukum memperdebatkan kelayakan gelar tersebut—mungkin dianggap sebagai klaim ilahi—tetapi mereka mengakuinya sebagai hakim paling berpengetahuan pada zamannya {cite:tdv-kadilkudat}.
+Kewenangan presiden secara bertahap meningkat selama masa awal Abbasiyah: pada tahun 184 H, ketua hakim Abu al-Bakhtari diberhentikan atas perintah khalifah, dan pada akhir abad ketiga, pengangkatan hakim provinsi menjadi wewenangnya, yang ia lakukan secara pribadi atau melalui wakil {cite:tdv-kadilkudat}. Para ahli hukum memperdebatkan kelayakan gelar tersebut—mungkin 'Ketua Hakim' mungkin membayangkan klaim ilahi—tetapi mereka mengakui dia sebagai hakim paling berpengetahuan pada zamannya {cite:tdv-kadilkudat}.
 
 ## Timur dan Barat
 
-Fatimiyah mendirikan posisi ini di Mesir dengan nama yang sama; pembawa pertama dari keluarga Nu'man—Qadi al-Nu'man dan putranya—menggabungkan sistem peradilan dan panggilan {cite:tdv-kadilkudat}. Di al-Andalus dan Maghreb, padanan itu lebih tua dan berbeda: hakim komunitas, hakim kepala ibu kota di semua negara Islam Barat {cite:tdv-kadilkudat}.
+Fatimiyah mendirikan posisi ini di Mesir dengan nama yang sama; pemegang pertama dari keluarga Nu'man—Hakim al-Nu'man dan putranya—menggabungkan sistem peradilan dan panggilan {cite:tdv-kadilkudat}. Di Andalusia dan Maroko, rekannya lebih tua dan berbeda, dengan nama yang berbeda: hakim komunitas, hakim kepala ibu kota di semua negara Islam Barat. {cite:tdv-kadilkudat}.
 
 ## Empat Hakim Mamluk
 
-Selama era Mamluk, masing-masing dari empat aliran dipimpin oleh al-Shafi'i; pada tahun 678 H, al-Shafi'i Agung memperoleh hak untuk mengangkat semua hakim Mesir {cite:tdv-kadilkudat}. Pengangkatannya diumumkan secara publik — ia membaca daftar pengangkatan dari mimbar masjid ibu kota sambil berdiri dan mendengarkan — dan memegang posisi di rumah peradilan besar seperti Ibn Jama'ah, al-Subki, dan Ibn Daqiq al-'Id {cite:tdv-kadilkudat}.
+Pada era Mamluk, masing-masing dari empat aliran dipimpin oleh al-Shafi'i; dan pada tahun 678 H, al-Shafi'i Agung memperoleh hak untuk mengangkat semua hakim Mesir. {cite:tdv-kadilkudat}. Pengangkatannya diadakan dalam upacara publik — ia membaca catatan pengangkatan dari mibar Masjid Ibu Kota sambil berdiri dan mendengarkan — dan jabatan tersebut dipegang di pengadilan besar seperti Ibn Jama'a, Al-Subki, dan Ibn Daqiq Al-Eid {cite:tdv-kadilkudat}.
 
 ## Dewan dan Suksesi
 
-Ketua hakim Mamluk memerintah di rumahnya sendiri dan kemudian di sekolah yang ditentukan selama era angkatan laut; dalam sistem Ottoman, ia tidak memiliki tandingan — hakim militer Rummelian dan Anatolia justru memimpin otoritas ilmiah — sementara negara-negara Barat mempertahankan bentuk mereka sendiri {cite:tdv-kadilkudat}. Pemahaman terbaik tentang institusi ini adalah bahwa institusi ini merupakan puncak tangga profesional: ketua hakim adalah hakim yang naik menjadi direktur semua hakim {cite:tdv-kadilkudat}.
+Ketua hakim Mamluk memerintah di rumahnya sendiri dan kemudian di sekolah yang ditentukan selama era angkatan laut; dalam sistem Ottoman, ia tidak memiliki tandingan — hakim militer Rumelian dan Anatolia adalah sarjana utama — sementara negara-negara Barat mempertahankan formula mereka sendiri {cite:tdv-kadilkudat}. Tafsiran terbaik tentang institusi ini adalah bahwa institusi ini adalah puncak tangga profesional: Ketua Hakim adalah hakim yang naik menjadi manajer semua hakim {cite:tdv-kadilkudat}.
 
 ## Apa yang belum ditulis
 
-Pintu masuk menelusuri pertumbuhan jabatan konstitusional lebih dari masa praktiknya—para pihak yang bergugat di dewan, catatan yang disertifikasinya, dan ketegangan antara prestisenya dan persetujuan sultan—dan sumbernya adalah sumber terkaya biografi rekan-rekannya, yang disebut pintu masuk itu sendiri {cite:tdv-kadilkudat}.
+Entri ini menelusuri pertumbuhan jabatan konstitusional lebih dari masa praktisnya — para pihak yang berperkara di dewannya, catatan yang dipercaya, dan ketegangan antara prestisenya dan persetujuan sultan — dan sumbernya adalah sumber terkaya biografi rekan-rekannya, yang disebut oleh entri itu sendiri {cite:tdv-kadilkudat}.
 
 ## Referensi
 
-- Shukri Ozun, "KĀDILKUDÂT," Ensiklopedia Islam TDV (2001), versi elektronik {cite:tdv-kadilkudat}.
+- Shukri Ozin, "KĀDILKUDÂT," Ensiklopedia Islam TDV (2001), versi elektronik {cite:tdv-kadilkudat}.
+
+## Secara lebih rinci
+Jabatan ini dimulai dengan Abu Yusuf Ya'qub ibn Ibrahim (wafat 182 H), yang diangkat oleh Harun al-Rashid sebagai hakim pertama Islam pada tahun 170 H — sebelum dia, hakim setiap kota diangkat langsung kepada khalifah atau gubernur. Dari Baghdad, posisi ini diberikan kepada hakim provinsi, mengawasi dan memberhentikan mereka, yang menetapkan sistem Hanafi sebagai peradilan resmi Abbasiyah. Dengan fragmentasi tersebut, muncullah kepala suku saingan—ketua hakim Fatimiyah Kairo dan hakim Maliki komunitas di Cordoba—hingga Baybars menunjuk empat kepala secara bersamaan di Kairo pada 663 H, satu untuk setiap aliran Sunni, untuk memperdebatkan setiap perselisihan dalam sekte mereka sendiri (Al-Sulk oleh al-Maqrizi 1/539).

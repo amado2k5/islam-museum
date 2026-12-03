@@ -2,13 +2,13 @@
 id: place/al-ukhdud
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/al-ukhdud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/al-ukhdud.md}
 ---
-## Özet
-Bu hendek, Kur'an'da bahsedilen siper sahipleri için kazılan hendektir. İbn Fadlallah Al-Omari'ye göre, [[place/najran|Yemen'den Necran]]'dadır. {cite:umari-masalik-1924 p.232}
+## Genel Bakış
+El-Ahdud: Kuran-ı Kerim'de bahsedilen hendek için kazılan hendek. İbn Fazlullah El-Omari'ye göre, [[place/najran|Najran]] Yemen'de. {cite:umari-masalik-1924 p.232}
 
-Burası [[event/massacre-of-najran|Najran katliamıyla]] bağlantılıdır ve siperin bulunduğu yerdir. {cite:umari-masalik-1924 p.232}
+ile ilişkilidir [[event/massacre-of-najran|Najran Katliamı]], çünkü hendeğin bulunduğu yerdir. {cite:umari-masalik-1924 p.232}
 
 ## Pliades Endeksi'nde
-Pleiades alanlarının açık kataloğu, bu alanı 'Anagrana/Negram' başlığı altında ve 39286 numarasıyla listeler; bu da onu bir harabe ve yerleşim olarak sınıflandırır ve MÖ 30'dan MS 2099'a kadar belgelenmiş faaliyetler vardır. Kayıtlı isimleri arasında 'Anagrana', 'Negram' ve 'Negrana' bulunmaktadır. Bölge, günümüz Suudi Arabistan'ındaki Najran Vahası'nda 'Akharud' olarak bilinen büyük bir arkeolojik alan olarak tanımlanır. {cite:pleiades 39286}
+Açık antik alanlar kaydı olan bu bildiri, bu alanı 'Anagrana/Nigram' (Pleiades No. 39286) başlığı altında listelemekte olup, kalıntılar ve yerleşim olarak sınıflandırılmış ve MÖ 30'dan MS 2099'a kadar olan faaliyetleri belgelemektedir. Kayıtlı isimler arasında 'Anagrana', 'Nigram' ve 'Nagrana' bulunmaktadır. Site, günümüz Suudi Arabistan'ındaki Najran Vahası'nda Okhdood olarak bilinen büyük bir arkeolojik alan olarak tanımlanmaktadır. {cite:pleiades 39286}

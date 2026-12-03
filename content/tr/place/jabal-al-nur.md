@@ -2,15 +2,14 @@
 id: place/jabal-al-nur
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/place/jabal-al-nur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/jabal-al-nur.md}
 ---
-
-## Özet
-Nur Dağı, [[place/mecca|Mekke'ye yaklaşık iki mil uzaklıkta bir dağdır]]. [[person/muhammad|Peygamberin]] tebliğden önce Ramazan ayında inzivaya çekildiği ve kendisine ilk vahyin indirildiği Hira mağarasını içerir (vahyin [[place/ghar-hira|başlangıcı]]) ([[event/first-revelation|]] {cite:mubarakpuri-raheeq p.65} {cite:rahma-lil-alamin 1/47}.
+## Genel Bakış
+Mount Noor yaklaşık iki mil uzaklıkta bir dağdır [[place/mecca|Mekke]], ve üzerinde yer alıyor [[place/ghar-hira|Hira Mağarası]], burada [[person/muhammad|Peygamber]] Ramazan ayını görevinden önce izole geçirdi. İlk vahiy ona orada ulaştı ([[event/first-revelation|Vahiyin başlangıcı]]). {cite:mubarakpuri-raheeq p.65} {cite:rahma-lil-alamin 1/47}.
 
 ## Burada bahsedilmeyenler
-Kitapta dağdan, yüksekliğinden veya adının nedeninden bahsedilmiyor; ayrıca eski adının Hira olduğu belirtilen ülkelerin kitaplarında yer alan bilgiler için okunabilir ve alıntı yapılabilir bir kaynağa ihtiyaç var.
+Kitap dağı, yüksekliği veya adının nedenini anlatmaz. Yerin kitaplarında eski adının Hera olduğu söyleniyor—okunabilir ve alıntılanabilecek bir kaynak gerektirir.
 
 ## Genç ziyaretçiler için
-Nur Dağı, Mekke yakınlarında bulunan bir dağdır ve zirvesinde Peygamberimizin ibadet ettiği Hira Mağarası yer almaktadır.
+Cebel-Nur, Mekke yakınlarında bir dağdır ve zirvesinde Peygamber'in ibadet ettiği Hirah Mağarası bulunur.

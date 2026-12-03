@@ -2,8 +2,8 @@
 id: concept/zina
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/zina.md}
 ---
 ## Ringkasan
 Dalam bahasa perselingkuhan, ini adalah kebejatan, yang dalam terminologi yurisprudensial merujuk pada hubungan seksual dengan seseorang tanpa kepemilikan atau kemiripan dengan cara yang membenarkan hadd setelah selesai; aliran pemikiran berbeda dalam mendefinisikannya antara definisi yang lebih luas yang tidak mengandung hukuman yang telah ditentukan sebelumnya dan definisi spesifik yang terbatas pada apa yang dilakukannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9222}
@@ -16,3 +16,6 @@ Hubungan seksual dan hubungan seksual lebih luas daripada perselingkuhan, karena
 
 ## Kebijaksanaan dan posisinya adalah salah satu dosa besar
 Perzinaan dilarang dan merupakan salah satu dosa terbesar setelah politeisme dan pembunuhan, seperti yang Allah katakan: "Dan mereka yang tidak memohon selain Allah kepada dewa lain dan tidak membunuh jiwa yang telah dilarang Allah kecuali dengan hak, dan mereka tidak berzina," dan firman-Nya, "Dan jangan mendekati perzinahan; memang, itu adalah tindakan tidak bermoral dan jahat." Umat sekte sepakat atas larangan itu, dan hal itu tidak pernah diperbolehkan dalam agama manapun. Hukumannya adalah yang paling berat karena merupakan kejahatan terhadap kehormatan dan garis keturunan, dan termasuk di antara lima prinsip umum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9223} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9224}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu perselingkuhan dianggap sebagai dosa besar, menunjukkan korupsi agama dan moral, dan mengingatkan kita bahwa bahaya itu menjangkau bangsa dan masyarakat melalui kelemahan dan korupsi. {cite:islamenc 114/22479}

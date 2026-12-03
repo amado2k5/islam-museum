@@ -2,9 +2,9 @@
 id: concept/ikhlas
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/concept/ikhlas.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ikhlas.md}
 ---
 ## Özet
 Samimiyet [[person/al-ghazali-abu-hamid|Al, Ghazali]] Kendini küçük ya da çok olan tüm kirlerden kurtarmak, böylece Allah'a yaklaşma niyeti saf olur ve başka bir motivasyon kalmaz. {cite:ihya-shamela-dar-al-marifa p. 8137} 'Kurtarılanların Çeyreğinde Niyet, Samimiyet ve Doğruluk' adlı kitabın ikinci bölümü ona ithaf edilmiştir. [[work/ihya-ulum-al-din|Din Bilimlerinin Canlandırılması]], erdeminden, gerçekliğinden, şeyhlerin kendisi hakkındaki sözlerinden, onu etkileyen sıkıntıların derecelerinden ve yozlaşma hükümlerinden bahseder. {cite:ihya-shamela-dar-al-marifa p. 8117}
@@ -60,3 +60,6 @@ Samimiyet, Tanrı sevdiği için iyilik yapmaktır, başkaları tarafından öv�
 ## Araştırmacılar İçin Notlar
 - Dosyadan alınan metin dahil edilir ve sayfa numaraları basılı dosya değildir.
 - Hadislere ilişkin hükmü, baskının kenarlarında müzeye değil, el-Irak'a atfedilmiştir.
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, samimiyeti dinin en büyük yönlerinden biri olarak sunar; çünkü din, eylemlerin kabulüne dayanır ve özünün, hizmetçinin gösteriş yapmadan, itibar aramadan ya da insanlardan övgü aramadan yalnızca eylemleriyle Tanrı'ya yaklaşmaya çalışması olduğu netleşmektedir. Bu bir inanç dalı olarak kabul edilir. {cite:islamenc 114/22392}

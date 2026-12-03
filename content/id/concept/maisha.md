@@ -2,12 +2,12 @@
 id: concept/maisha
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/maisha.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/maisha.md}
 ---
 ## Definisi
-Mata pencaharian adalah apa yang bisa dijalani seseorang—kekayaan, makanan, pakaian, dan pengeluaran. Penyediaan dalam Kitab Allah berasal dari karunia-Nya kepada hamba-Nya: "Dan di surga terdapat perkemahanmu dan apa yang dijanjikan kepadamu." Gaya hidup dalam Al-Qur'an adalah keseimbangan antara kemewahan dan kepelitan. {cite:tanzil-quran}
+Penghidupan adalah apa yang dijadikan dasar hidup seseorang—harta benda, mata pencaharian, pakaian, dan pengeluaran—dan penyediaan dalam Kitab Allah adalah berkat-Nya bagi hamba-Nya: "Di surga ada penyediaan dan apa yang telah dijanjikan-Nya kepadamu." Gaya hidup Al-Qur'an adalah keseimbangan antara kemewahan dan pelit. {cite:tanzil-quran}
 
-## Tunjangan untuk keluarga
-Dari pensiun di rumah tangga Muslim adalah tunjangan yang wajib bagi suami, keluarganya, dan ayah untuk anak: "Laki-laki adalah penjaga wanita karena Allah telah memberi kasih kepada sebagian dari mereka di atas yang lain dan karena mereka menghabiskan dari kekayaan mereka." Para ahli hukum mendasarkan pada ini bab-bab nafkah: nafkah untuk istri, kerabat, anak, dan hamba, sesuai dengan yang sesuai dan sesuai dengan kemampuan seseorang. {cite:tanzil-quran} {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Dukungan Keluarga
+Dalam rumah tangga Muslim, biaya hidup suami mencakup tunjangan yang harus dibayar oleh suami kepada keluarganya dan dari ayah kepada anak: "Laki-laki adalah pengasuh wanita berdasarkan apa yang Allah berikan kepada beberapa orang di atas yang lain dan berdasarkan apa yang mereka keluarkan dari kekayaan mereka." Berdasarkan hal ini, para ahli hukum mendasarkan bab mereka: pemeliharaan istri, kerabat, anak, dan hamba, dengan keadilan dan sarana. {cite:tanzil-quran} {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

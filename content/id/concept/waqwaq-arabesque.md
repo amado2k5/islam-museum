@@ -2,12 +2,12 @@
 id: concept/waqwaq-arabesque
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/waqwaq-arabesque.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/waqwaq-arabesque.md}
 ---
 ## Ringkasan
-Daun daun adalah desain dekoratif di mana bilah daun menampilkan kepala manusia dan hewan, bukan daun. Nora Titley mengatakan bahwa daun ini dinamai berdasarkan pohon legendaris tempat ujungnya menggantung bukan buah. {cite:titley-persian-miniature-painting-1983 p. 224}
+Kukuk Arabesque adalah desain di mana benang arabesque membawa kepala manusia dan hewan, bukan daun; Nora Titley menjelaskan bahwa nama ini diambil dari pohon legendaris yang menggantung di kepala, bukan buah. {cite:titley-persian-miniature-painting-1983 p. 224}
 
 ## Contoh tertua
-Titley mempertimbangkan contoh paling awal yang diketahui dari hal ini di pinggiran [[object/iskandar-sultan-miscellany-bl-add-27261|koleksi Sultan Iskandar yang]] dibuat di Shiraz sekitar tahun 1410–1411 M, di mana ujung-ujungnya terhubung ke shabs dalam desain pinggiran. {cite:titley-persian-miniature-painting-1983 p. 224} {cite:titley-persian-miniature-painting-1983 p. 233} Ia menyebutkannya dalam konteks kekayaan dekorasi pinggiran dalam koleksi tersebut, di mana ornamen dan dekorasi geometris mendominasi ilustrasi kecil. {cite:titley-persian-miniature-painting-1983 p. 224}
+Titley dianggap sebagai contoh tertua yang diketahui sebagai contoh dalam batas [[object/iskandar-sultan-miscellany-bl-add-27261|Berbagai Sultan Iskender]] Dibuat di Shiraz sekitar tahun 1410–1411, di mana kepala diikat pada benang dengan desain tepi. {cite:titley-persian-miniature-painting-1983 p. 224} {cite:titley-persian-miniature-painting-1983 p. 233} Lukisan ini dikutip dalam dekorasi batas yang kaya pada manuskrip tersebut, di mana dekorasi arabesque dan geometris melampaui banyak gambar kecil. {cite:titley-persian-miniature-painting-1983 p. 224}

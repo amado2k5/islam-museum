@@ -2,8 +2,8 @@
 id: person/al-ghazali-abu-hamid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/al-ghazali-abu-hamid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-ghazali-abu-hamid.md}
 ---
 ## Özet
 Ebu Hamid Muhammed bin Muhammed el-Gazeli el-Şafi'i, lakaplı 'Hujjat al-Islam', [[work/ihya-ulum-al-din|"Din Bilimlerinin Canlanışı"]] {cite:kashf-zunun-furqan p.221}. Doğumlu [[place/tus|Tus]] 450 Hicri yılında (1058 M.S), babası yün eğirdi ve sattı. Ölmek üzereyken, yünü bir Sufi arkadaşına bıraktı {cite:shadharat-dhahab p.491} {cite:britannica-al-ghazali}. Sonra seyahat etti [[place/nishapur|Nishapur]] Bu yüzden gerekli [[person/imam-al-haramayn-al-juwayni|İki Kutsal Caminin İmamı]], ve düzenli öğretmenlik yapmak üzere görevlendirildi [[place/baghdad|Bağdat]] 484 Hicri Yılı {cite:shadharat-dhahab p.491} {cite:shadharat-dhahab p.492}. Sonra dünyayı reddetti ve kendini ibadet ve turizme adadı, bu yüzden 488 Hicri'de Hicaz'a gidip yerleşti [[place/damascus|Şam]] On yıl ve kitaplar yazdı ve bu kitaplarda canlanmanın bunlardan biri olduğu söyleniyor {cite:shadharat-dhahab p.492}. Sonra ziyaret etti [[place/jerusalem|Kudüs]] و [[place/alexandria|İskenderiye]] Tus'a döndü ve bir süre Nişapur sisteminde eğitim aldı, ardından memleketine döndü ve Sufiler için bir hanka ile işçiler için bir okul inşa etti {cite:shadharat-dhahab p.492}. 505 Hicri yılında, Tabaran'da, Tus'un topraklarında Cumedül-Akhirah'ın on dördünde öldü. {cite:shadharat-dhahab p.490}.
@@ -86,3 +86,6 @@ Bir araştırmacı «[[work/al-mustasfa|Klinik]]» Hamza ibn Zuhair Hafiz Hafiz,
 
 ## Biblissima referans dosyasında
 Fransızca referans dosyası Biblissima, bu bayrağı Q12166 kimliği altında "Muḥammad ibn Muḥammad Abū Ḥāmid al-Ġazālī (1058-1111)" adıyla kaydeder ve format, dosyada belirtilen doğum ve ölüm yıllarını içerir. {cite:biblissima Q12166}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta onun Muhammed ibn Muhammed ibn Muhammed el-Tusi Ebu Hamid el-Gazali olduğu belirtilir ve el-Mu'tamid'in nisbesini vurgulu bir zay ile kaydettiğini, kaydedenleri de alim olarak adlandırdığını belirtir. Kartta, 450 Hicri yılında doğduğu ve usul ilkeleri alanında bir âlim ve hukukçu olduğu belirtilir. {cite:islamenc 108/10262}.

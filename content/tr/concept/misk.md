@@ -2,30 +2,30 @@
 id: concept/misk
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/misk.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/misk.md}
 ---
 
 ## Doğa ve Seçim
-Ceylan gibi bir hayvanın göbek deliği, ya da aynıdır; iki beyaz gagası boynuzlara benziyor. Tibet mineraliyle daha çok bilinir; Çin'de, sonra Jarjiri'de, ardından Hint-Bahri olarak adlandırılır ve renk ve koku açısından sarımsı kahverengidir {cite:canon-ibn-sina-print-v1 p.553}.
+Hayvanın göbek deliği, bir ceylan ya da hayvanın kendisi gibidir ve iki beyaz dişine benzeyen boynuzlara benzeyen bir dişi vardır. Köken olarak en iyisi Tibet veya bazılarının dediği gibi Çin, sonra Arugueri, ardından Hint Akdeniz kökenlidir; renk ve koku olarak en iyisi ise sarı Juqahi'dir {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## Baskı
-İkinci sefer sıcak ve kurudur, bazılarına göre ise daha olası {cite:canon-ibn-sina-print-v1 p.553}.
+ikinci derecede sıcak ve kuru, bazı bölgeler tarafından daha da kurulu olarak kabul edilir {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## Fiiller ve Özellikler
-Latif Maqou {cite:canon-ibn-sina-print-v1 p.553}.
+Hassasiyet ve güçlendirme {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## Süslemeler
-Pişirme sırasında {cite:canon-ibn-sina-print-v1 p.553} buharlaşır.
+Pişmiş bir yemeğe düştüğünde kokuyor. {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## Baş organları
-Misk ile birlikte safran ve biraz kafurla tüketildiğinde, soğuk baş ağrılarına yardımcı olur, ayrıca çözünmesi ve gücü için faydalıdır, ayrıca orta beyni güçlendirir {cite:canon-ibn-sina-print-v1 p.553}.
+Safran ve biraz kafurla söndürüldüğünde soğuk baş ağrılarına iyi gelir ve tek başına çözünürlüğü ve çözünürlüğü sayesinde dengeli bir beyni güçlendirir {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## Göz organları
-Gözleri güçlendirir, nemini kurutur ve hassas beyazlığı {cite:canon-ibn-sina-print-v1 p.553} giderir.
+Gözleri güçlendirir, nemini kurutur ve ince beyaz bir görünüm oluşturur {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## Göğüs ve solunum organları
-Kalbi güçlendirir, neşe getirir ve çarpıntı ile vahşilikten faydalanır {cite:canon-ibn-sina-print-v1 p.553}.
+Kalbi güçlendirir ve sevindirir, kalp atışını destekler ve ruhu sakinleştirir. {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## toksinler
-Zehirlere, özellikle {cite:canon-ibn-sina-print-v1 p.553} için bir panzehirdir.
+Toksinlere, özellikle akonitlere karşı bir panzehirdir {cite:canon-ibn-sina-print-v1 p.553}.

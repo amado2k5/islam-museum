@@ -2,21 +2,21 @@
 id: person/fatima-bint-abi-hubaysh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/fatima-bint-abi-hubaysh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/fatima-bint-abi-hubaysh.md}
 ---
 ## Ringkasan
-Fatimah bint Abi Hubaysh adalah sahabat Nabi. Penyebutan paling terkenal tentang dirinya adalah bahwa dia sedang [[concept/istihada|menstruasi]], sehingga dia bertanya kepada Nabi tentang aturan darahnya, dan hadits yang dimilikinya menjadi salah satu sumber utama dalam bab ini dalam [[work/sunan-abi-dawud|Sunan Abi Dawood]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139} {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 141}
+Fatimah bint Abi Hubaysh adalah sahabat Nabi, yang paling terkenal disebut sebagai [[concept/istihada|Mishadha]] Ia bertanya kepada Nabi tentang keputusan atas darahnya, dan hadisnya menjadi salah satu dasar dari bab ini dalam [[work/sunan-abi-dawud|Sunan Abi Dawood]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139} {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 141}
 
 ## Pembicaraannya
-- Dalam riwayat Hisham ibn Urwah dari ayahnya dari [[person/aisha|Aisha]]: Fatimah datang dan berkata: Aku adalah wanita yang menstruasi dan tidak menjadi suci. Haruskah aku meninggalkan doa? Dia berkata: "Itu hanya keringat dan bukan menstruasi. Ketika menstruasi datang, maka berdoalah dengan ditinggalkan, dan ketika aku berpaling..." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 141}
-- Dalam riwayat Al-Mundhir ibn Al-Mughira dari [[person/urwa-ibn-al-zubayr|Urwah ibn Al-Zubayr]] bahwa dia mengatakan kepadanya bahwa dia mengeluh kepada Nabi tentang darah, dan Nabi berkata: "Itu hanya pembuluh darah. Jadi lihatlah, ketika bacaanmu datang kepada kamu, janganlah berdoa. Jika bacaanmu lewat, sucikanlah dirimu, maka berdoalah di antara pembacaan." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139}
+- Dalam kisah Hisham ibn Urwah dari ayahnya tentang [[person/aisha|Aisha]]: Fatimah datang dan berkata: Aku wanita yang menstruasi dan tidak menjadi suci. Haruskah aku melewatkan doa? Dia berkata: "Itu hanya keringat, bukan menstruasi. Jadi ketika menstruasi datang, maka doa dipanggil, dan ketika aku berpaling." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 141}
+- Dan dalam riwayat Al-Mundhir ibn Al-Mughira dari [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]] Dia memberitahunya bahwa dia telah mengeluh kepada Nabi tentang darah, dan Nabi berkata: "Itu hanya keringat. Jadi lihatlah, ketika pembaca datang, jangan berdoa. Jika pembacaanmu lewat, sucikanlah dirimu, maka berdoalah di antara pembacaan." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139}
 - Dalam riwayat Suhail ibn Abi Salih dari al-Zuhri dari Urwah bahwa Asma' memerintahkan Asma—atau Asma' yang memerintahkan Asma—untuk meminta Nabi, sehingga Asma memerintahkan Asma duduk pada hari-hari yang biasa dia duduki dan kemudian melakukan ghusl. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 140}
-- Abu Dawood menyebutkan bahwa Hammad ibn Zayd menamainya dari Ayyub dalam hadis [[person/umm-salama|um Salama]] tentang wanita yang menumpahkan darah. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139}
+- Abu Dawood menyebutkan bahwa Hammad ibn Zayd menamainya dari Ayyub dalam sebuah hadis [[person/umm-salama|um Salama]] Tentang wanita yang menumpahkan darah. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139}
 
 ## Hadis dalam Yurisprudensinya
-Al-Khattabi [[person/abu-sulayman-al-khattabi|menganggap]] haditnya sebagai tuntutan seorang wanita yang darahnya dibedakan, sehingga ia melihat periode gelap yang tebal menandakan awal menstruasinya, lalu periode yang lembut dan bercahaya, yaitu perunduran dirinya, dan Nabi tidak memberitahunya kecuali ketika ia tahu ia berbalik dan berpaling dengan tanda. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 143} Sang komentator menyebutnya, mengutip Al-Suyuti, sebagai wanita pertama dari sembilan wanita yang menstruasi pada masa Nabi. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139}
+melihat [[person/abu-sulayman-al-khattabi|Al-Khattabi]] Hadisnya adalah aturan tentang seorang wanita yang darahnya jelas, dan dia melihat periode hitam tebal yang menandakan perubahan menstruasinya, kemudian periode yang lembut dan bersinar, yang merupakan perunduran dirinya. Nabi tidak memberitahunya hal ini kecuali ketika dia tahu dia berbalik dan berpaling dengan sebuah tanda. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 143} Komentator menyebutkannya, mengutip Al-Suyuti, sebagai siklus menstruasi pertama dari sembilan siklus pada masa Nabi. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139}
 
 ## Apa yang tidak disebutkan di sini
 Garis keturunan lengkapnya, Islam, pernikahan, dan kematian tidak disebutkan dalam bagian ini; dia dilengkapi dari kitab-kitab Para Sahabat.

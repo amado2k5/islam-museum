@@ -2,29 +2,29 @@
 id: concept/buwsir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/buwsir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/buwsir.md}
 ---
 
 ## Doğa ve Seçim
-Bousir ve kenarda Fas Barbshaka veya Ayı Kulakları {cite:canon-ibn-sina-print-v1 p.401} yer alır.
+Bousir. Editörün dipnotunda bunun Fas Barbashka'sı ya da ayı kulakları olduğu belirtilir {cite:canon-ibn-sina-print-v1 p.401}.
 
 ## Mizaç ve Davranışlar
-Analiz edildi, özellikle altın çiçekli ve orta derecede {cite:canon-ibn-sina-print-v1 p.401}.
+Eriir, özellikle altın pembe tipi ve orta derecede temizlenir {cite:canon-ibn-sina-print-v1 p.401}.
 
 ## Üyelerin Faydaları
-Süs: Yabani çiçeği altın saçlı kırmızıya döner {cite:canon-ibn-sina-print-v1 p.401}.
+Süsleme: Saçını kızartan altın renkli çiçekli yabani tip {cite:canon-ibn-sina-print-v1 p.401}.
 
-Tümörler ve sivilceler: Yaprakları pişirmek tümörler için faydalıdır {cite:canon-ibn-sina-print-v1 p.401}.
+Şişlik ve sivilce: yaprağı kaynatmak şişliğe yardımcı olur {cite:canon-ibn-sina-print-v1 p.401}.
 
-Yaralar ve ülserler: Yaralara ve ameliyatlara bal ile uygulanır {cite:canon-ibn-sina-print-v1 p.401}.
+Yaralar ve ülserler: Yaralara ve yaralara bal uygulayın {cite:canon-ibn-sina-print-v1 p.401}.
 
-Eklem makineleri: Pişirmesi kas sıkılaştırma {cite:canon-ibn-sina-print-v1 p.401} için faydalıdır.
+Eklemler: Kaynatmak kas morarmasına yardımcı olur {cite:canon-ibn-sina-print-v1 p.401}.
 
-Baş organları: Diş ağrısı için pişirildiğinde durulanır {cite:canon-ibn-sina-print-v1 p.401}.
+Baş: Kaynatırken gargara yapmak diş ağrısına iyi gelir {cite:canon-ibn-sina-print-v1 p.401}.
 
-Göz organları: Pişirmesi sıcak konjonktivit {cite:canon-ibn-sina-print-v1 p.401} için faydalıdır.
+Gözler: Kaynatmak sıcak gözleri temizlemeye yardımcı olur {cite:canon-ibn-sina-print-v1 p.401}.
 
-Solunum organları: Pişirmesi kronik öksürük {cite:canon-ibn-sina-print-v1 p.401} için faydalıdır.
+Solunum organları: solüsyonu kaynatmak kronik öksürüğe iyi gelir {cite:canon-ibn-sina-print-v1 p.401}.
 
-Organları sallayın: beyaz yapraklar ve siyah yapraklar ishal için faydalıdır {cite:canon-ibn-sina-print-v1 p.401}.
+Dışkı organları: beyaz tip ve siyah yapraklar ishal için yardımcı olur {cite:canon-ibn-sina-print-v1 p.401}.

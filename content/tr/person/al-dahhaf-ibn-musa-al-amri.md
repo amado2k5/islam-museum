@@ -2,12 +2,12 @@
 id: person/al-dahhaf-ibn-musa-al-amri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-dahhaf-ibn-musa-al-amri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-dahhaf-ibn-musa-al-amri.md}
 ---
 
-## Özet
-Banu el-Harit'ten bir adam, 294 Hicri yılının ortasında Necran'daki Yadr Banu Mazin'e baskın düzenledi. Kitaba göre, Muhammed bin Ubeyd Allah onu çağırdı, yoldaşlarıyla birlikte Muqayhah'da yakaladı ve hapse attı.
+## نظرة عامة
+رجل من بني الحارث غار على يدر بني مازين في نجران ليلة 15 رمضان 294 ه. مطلوب من محمد بن عبيدالله، وأخذ مع رفاقه في الموقية وسجن، كما ذكر الكتاب.
 
 ## Detaylar
-Kitap, el-Dahf ibn Musa el-'Umari'nin Banu el-Harith'ten Muhammed bin Ubeyd Allah tarafından Yadr Banu Mazin'e yaptığı baskından sonra arandığını belirtir. Öğle gecesi sarhoş aramak için kaçmış, ardından bazı yoldaşlarıyla birlikte Necran köylerindeki El-Muwaqihah köyünde götürülerek hapsedilmiştir. Kitapta doğum veya ölüm tarihi belirtilmez ve hapsedilme sonrası akıbeti belirtilmez.
+يقول الكتاب إن الضحف بن موسى العامري من بني الحارث كان مطلوبا من قبل محمد بن عبيدالله بعد أن غزا على يدر من بني مزين. هرب من القوة في ليلة 15 رمضان، وأخذ مع بعض رفاقه إلى الموقحة قرية نجران وسجن. لا يذكر الكتاب تواريخ الميلاد أو الوفاة ولا يذكر ماذا حدث له بعد السجن.

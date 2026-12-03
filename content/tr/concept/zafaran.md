@@ -2,8 +2,8 @@
 id: concept/zafaran
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zafaran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/zafaran.md}
 ---
 
 ## Doğa ve Seçim
@@ -24,3 +24,6 @@ Yiyecek organları: Midedeki antasit nedeniyle isteği azaltan bir boşaltımdı
 Sarsılmış organlar: Mideyi tahriş eder, idrara çıkmayı teşvik eder ve zayıf yağına rağmen rahmin sağlamlığını artırır. Bazıları, uzun süren doğum sırasında ona su verdiğini ve hemen doğum yaptığını iddia eder. {cite:canon-ibn-sina-print-v1 p.464}
 Zehirler: Bir miktarının eğlence amaçlı öldürüldüğü söylenir ve miktar bir miktar olduğu için belirtilmemiştir. {cite:canon-ibn-sina-print-v1 p.464}
 Al-Abdal: piyango ve sleikha kabuklarının yerine geçti, nisb ise parça oldukları için çıkarıldı. {cite:canon-ibn-sina-print-v1 p.464}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta safran, hoş bir koku ve ayırt edici bir tada sahip sarı soğan bitkisi olarak tanımlanır, ilaç, parfüm, yiyecek ve boyama için kullanıldığını, yabani bir tür ve yaz türü olduğunu belirtir {cite:islamenc 105/1667}.

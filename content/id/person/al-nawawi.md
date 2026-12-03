@@ -2,8 +2,8 @@
 id: person/al-nawawi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/al-nawawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-nawawi.md}
 ---
 ## Ringkasan
 Imam Abu Zakariya Yahya al-Nawawi adalah seorang ahli hukum Sunni dan ulama hadis. Ibn Rajab menggambarkannya sebagai seorang ahli hukum, pertapa sejati, dan pemimpin teladan. {cite:ibn-rajab-jami-ulum-hikam p. 26}
@@ -58,3 +58,6 @@ Juga ingat [[work/rawdat-al-talibin|Taman Kanak-kanak]], yang ia selesaikan pada
 Studinya tentang biografi dan bahasa menghasilkan sebuah buku [[work/tahdhib-al-asma-wal-lughat|Penyempurnaan nama dan bahasa]]. Volume pertamanya tentang nama-nama diterbitkan dan diterbitkan, sementara volume kedua hanya merupakan naskah di Leiden; Ibn al-Attar menganggapnya sebagai salah satu karya yang belum selesai, dan artikel tersebut menyatakan bahwa karya tersebut jelas belum lengkap. Halaman yang sama menyebutkan "Tahrir Alfaz al-Tanbih," yang ia selesaikan pada tahun 671 H. {cite:encyclopaedia-of-islam-2 vol. 7 p. 1096}
 
 Artikel tersebut mengaitkan kecenderungan Sufinya dengan kehadirannya dalam pelajaran [[work/al-risala-al-qushayriyya|Surat]] Al-Qushayri dan riwayatnya. Kitab doa dikaitkan dengan dia, yang diselesaikannya pada tahun 667 H, dan [[work/riyad-al-salihin|Riyadh al-Salihin]] yang ia selesaikan pada tahun 670 H, dan [[work/bustan-al-arifin|Kebun Pengetahuan]] Tidak sempurna dalam asketisme dan sufisme. {cite:encyclopaedia-of-islam-2 vol. 7 p. 1097}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu Nawawi mengidentifikasi Abu Zakariya Yahya ibn Sharaf sebagai imam, penghafal, ahli hukum, dan pertapa yang lahir pada tahun 631 H. Kartu tersebut menyatakan bahwa ia menguasai banyak ilmu, menulis banyak karya, dan sangat taat serta pertapa di sekolah tersebut. Ibn Kathir memujinya sebagai penyuling, yang halus, tepat, dan layak di sekolah {cite:islamenc 108/10410}.

@@ -2,11 +2,11 @@
 id: group/miknasa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/group/miknasa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/group/miknasa.md}
 ---
-## Ringkasan
-Meknasa adalah cabang Zenata dari suku Berber. Ibn Khaldun menyebutkan bahwa mereka adalah petani di wilayah Moulouya, Kerseif, Sijilmasa, dan Al-Habbat. {cite:tarikh-ibn-khaldun-ibar}
+## Ikhtisar
+Meknassa adalah cabang dari Zanata, salah satu suku Berber. Ibn Khaldun mengatakan mereka adalah nomaden di tanah Melia, Karsaf, Gilmasa, dan Al-Habt. {cite:tarikh-ibn-khaldun-ibar}
 
-## Menurut Ibn Khaldun
-Orang-orang Sijilmasa, di antaranya, memeluk Islam sebagai Sufriyyah dari Kharijites, dan mereka merebut kota Sijilmasa pada tahun 140 H. Mereka memiliki negara bagian Banu Wassul dan Banu Abi al-'Afiyya, raja Tsool dan Fez. Kemudian kepemimpinan mereka terpecah di tengah kekacauan Maghreb hingga situasi Mughrawa menang melawan mereka, diikuti oleh negara Almoravid. {cite:tarikh-ibn-khaldun-ibar}
+## Dalam Ibn Khaldun
+Di antara mereka, penduduk Sijilmasa menyatakan ajaran Safari kepada Kharijit pada awal Islam dan mendirikan kota Sijilmasa pada tahun 140 H. Mereka memiliki dua negara, Banu Al-Wasl dan Banu Abi Al-Afiya, raja Tzul dan Fez. Kepemimpinan mereka kemudian terpecah selama konflik Maghreb, hingga otoritas Magharwa atas mereka meningkat, diikuti oleh negara Murabidi. {cite:tarikh-ibn-khaldun-ibar}

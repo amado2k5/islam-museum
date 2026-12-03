@@ -2,22 +2,22 @@
 id: concept/hajah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/hajah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/hajah.md}
 ---
 
-## Ringkasan
+## Ikhtisar
 
-Dalam bahasa, kebutuhan adalah kemiskinan, dan dalam istilah teknis, apa yang kurang bagi orang untuk menghilangkan tekanan itulah yang menyebabkan kesulitan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6706}
+Kata Hajah berarti "kebutuhan" dalam bahasa Ibrani; sebagai istilah teknis, merujuk pada apa yang dibutuhkan orang untuk mengatasi kesulitan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6706}
 
-## Pertimbangan
+## Di mana kebutuhan penting
 
-Kebutuhan dipertimbangkan dalam tindakan ibadah seperti pemberian makanan untuk orang sakit dan pelancong, serta dalam bea cukai, transaksi, dan kejahatan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6709}
+Kebutuhan diperhitungkan dalam ibadah, sebagaimana dibuktikan oleh aturan fleksibel bagi pasien dan pelancong, serta dalam bea cukai, transaksi, dan pelanggaran. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6709}
 
 ## Contoh
 
-Kebutuhan mengizinkan apa yang tidak diizinkan ketika tidak diizinkan, seperti menjual kurma telanjang, yaitu menjual kurma di pohon palem, dan mengizinkan penyegelan wadah dengan perak bagi yang membutuhkannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6716}
+Kebutuhan memungkinkan sesuatu yang dilarang tanpa kurma itu, seperti menjual kurma segar sebagai imbalan kurma kering di pohon, atau meletakkan perak di mangkuk untuk yang membutuhkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6716}
 
-## Berjuang dalam Kebutuhan
+## Kebutuhan sebagai fondasi
 
-Ensiklopedia ini menyajikan perselisihan tentang menjadikan kebutuhan sebagai panduan independen dari teks. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6708}
+Sekolah berbeda pendapat apakah kebutuhan itu sendiri merupakan standar, terlepas dari teksnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6708}

@@ -2,14 +2,14 @@
 id: person/yahya-ibn-muhammad-idrisi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/yahya-ibn-muhammad-idrisi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/yahya-ibn-muhammad-idrisi.md}
 ---
 ## Genel Bakış
-Yahya ibn Muhammed ibn İdris ibn İdris el-Hasani, el-Zarkali'nin ifadesiyle Marakeş'in hükümdarları olan İdrisilerden bir kraldı. Başkenti Fez'di. 250 H yılında, yani 864 M.S. {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164} yılında öldü. Kardeşi Ali'nin 234 Hicri'de ölümünden sonra iktidara geldi ve itibarı arttı {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}.
+Yahya ibn Muhammed ibn İdris ibn İdris el-Hasani, el-Zarkili'nin Marakeş halkını (Mağrip'e sözüyle) adlandırdığı İdrisilerin kralıydı; başkenti Fez'di ve 250 Hicri yılında (864 M.S.) öldü. {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}. Ali'nin atamasına göre, kardeşi Ali'nin 234 Hicri'ndeki ölümünden sonra iktidara geldi ve davranışları iyiydi {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}.
 
-## kentsel
-Kentsel gelişimi çok severdi, bu yüzden Fez'de hamamlar ve oteller inşa etti ve halkı onun saltanatı sırasında {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164} inşaat yapmaya başladı. Endülüs, İfrikiye ve tüm Mağrip'ten insanlar buraya geldi ve nüfusu azaldı, bu yüzden banliyöler dışarıda inşa edildi ve onun döneminde Karawiyyin Camii inşa edildi {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}.
+## Bina
+İnşaat konusunda tutkuluydu: Fez'de hamamlar inşa etti ve konaklama yaptı, halkı da onun zamanında inşaat yapmaya başladı {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}. İnsanlar şehre Endülüs, Afrika ve Fas'ın geri kalanından gelmişti; ta ki sakinleri için çok küçük olana kadar, banliyöler (arbad) dışarıda inşa edilmişti; Karawiyyin Camii onun döneminde inşa edildi {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}.
 
-## Ölümü
-Fes'te {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164} öldü. El-Zerkali doğum yılını belirtmez; yerine sıfır sayısı basılıdır.
+## Ölüm
+Fes'te öldü {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}. Kayıtta doğum yılı belirtilmemektedir; yerine sıfırlar basılmıştır.

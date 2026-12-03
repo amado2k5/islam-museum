@@ -2,11 +2,11 @@
 id: person/al-rafii-jili
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-rafii-jili.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-rafii-jili.md}
 ---
-## Özet
-Şam Baş Yargıcı El-Rafi'i el-Cilli, teoloji, felsefe ve erken alimlerin bilimlerinde bilgili yetenekli bir hukukçu ve tartışmacıydı ve İbn Sina'nın El-İşerat'ını iyi bir açıklamayla açıkladı. {cite:shadharat-dhahab p. 222-223}
+## Genel Bakış
+Şam'ın başyargıcı El-Rifa'i El-Cilli; teoloji, felsefe ve antik bilimlerde yetkin bir hukukçu ve tartışmacı olan El-Rifa'i, İbn Sina'nın referansına iyi yorum yaptı. {cite:shadharat-dhahab p. 222-223}
 
 ## Sonbahar
-Baalbek yargıcı olarak atandı, ardından Şam yargısına atandı. Yolsuz kayıtları, sahte iddiaları, sahte tanıkları, rüşvet almayı kanıtlama, yetim parası, vakıfları, alkollü içecekler kullanma ve sarhoşken Cuma namazına katılma gibi yozlaşmış bir sicile sahipti; yardımcıları tutuklandı, işkence gördü ve yaşlıları İbn el-Rawas ceza altında öldü. Lübnan Dağı'ndaki bir mağaraya götürüldü; bazıları boğulduğunu söylüyor, bazıları ise yüksek bir yerden atıldığını söylüyor. {cite:shadharat-dhahab p. 222-223}
+Baalbek'te yargıç olarak görev yaptı ve ardından Şam'a nakledildi—burada yozlaşmış bir yol izledi: sahte kayıtlar, asılsız iddialar, sahte tanıklar sunma, rüşvet yeme, yetim serveti ve önleyici bağışlar, sarhoşluk, sarhoşken Cuma namazına katılma; ajanları tutuklandı ve işkence gördü—liderleri İbn el-Rawas cezalandırılarak öldü—ve Lübnan Dağı'ndaki bir mağaraya götürüldü: boğulduğu söylendi, bazıları ise yüksekten atıldığını söyledi. {cite:shadharat-dhahab p. 222-223}

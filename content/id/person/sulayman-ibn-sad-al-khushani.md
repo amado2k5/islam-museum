@@ -2,8 +2,8 @@
 id: person/sulayman-ibn-sad-al-khushani
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/sulayman-ibn-sad-al-khushani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/sulayman-ibn-sad-al-khushani.md}
 ---
 ## Ikhtisar
 Sulayman bin Saad Al-Khashani adalah seorang pejabat atas Yordania pada masa pemerintahan Abd al-Malik bin Marwan. Al-Baladhuri menyebutkan bahwa Abd al-Malik memerintahkannya pada tahun 81 AH untuk memindahkan daftar Suriah dari bahasa Yunani, dan ia termasuk dalam [[event/arabization-of-syrian-diwan|Arabisasi Registri Suriah]] {cite:futuh-buldan-maarif-1407}.

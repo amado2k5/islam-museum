@@ -2,11 +2,11 @@
 id: concept/ant-in-hadith
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/ant-in-hadith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/ant-in-hadith.md}
 ---
 ## Ringkasan
-Nabi melarang, dalam riwayat Abu Dawood dengan rantai dari Ibn Abbas, membunuh empat hewan: semut, lebah, hoopoe, dan ular {cite:sunan-abi-dawud}.
+Nabi melarang membunuh empat jenis makhluk: semut, lebah, gelandangan, dan jeritan, menurut laporan di Abu Dawood oleh Ibn Abbas, dengan rantai yang tepat seperti yang dijelaskan oleh para ahli hukum {cite:sunan-abi-dawud}.
 
-## Signifikansi
-Para ahli hukum telah menyampaikan larangan ini dalam bab tentang berburu dan membunuh hewan, dan telah memperdebatkan apakah alasannya adalah penghormatan atau sekadar larangan membunuh sesuatu yang tidak berbahaya. Semut disebutkan dalam Al-Qur'an dalam Surah An-Naml ketika desa semut disebutkan bersama Salomo, dan ini adalah penyebutan Al-Qur'an yang tidak ada laporan sejarah yang diceritakan di sini, Surah [[passage/quran-27-18|An-Naml, ayat 18]].
+## Pentingnya
+Para ahli hukum mengutip larangan ini dalam bab-bab tentang berburu dan menyembelih, memperdebatkan apakah itu karena penghormatan kepada makhluk tersebut atau sekadar melarang membunuh sesuatu yang tidak berbahaya. Semut muncul dalam Al-Qur'an dalam Surah An-Naml, di mana Lembah Semut disebutkan bersama Salomo, dan ini adalah bagian yang tercatat di sini hanya berdasarkan referensi [[passage/quran-27-18|Surah An-Naml, ayat 18]].

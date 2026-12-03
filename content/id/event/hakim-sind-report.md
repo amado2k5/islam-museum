@@ -2,11 +2,11 @@
 id: event/hakim-sind-report
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/hakim-sind-report.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/hakim-sind-report.md}
 ---
-## Ringkasan
-Ketika Uthman ibn Affan menjabat, ia menulis surat kepada [[person/abd-allah-ibn-amir|Abdullah ibn Amir]], gubernur Irak, untuk mengirim seseorang yang berpengetahuan tentang perbatasan [[place/sind|India]] dan menyampaikan informasinya. [[person/hakim-ibn-jabala|Hakim ibn Jibla al-Abdi]] mengirimkannya. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Ketika [[person/uthman-ibn-affan|Othman bin Affan]] Ia menulis hingga menjadi Khalifah [[person/abd-allah-ibn-amir|Abdullah bin Amir]], penguasa Irak, meminta agar ia mengirim seseorang yang tahu perbatasan [[place/sind|India]] Dan dia akan membawa kabar tentang itu. Kirim [[person/hakim-ibn-jabala|Hakim bin Jabala Al-Abdi]]. {cite:futuh-buldan-maarif-1407}
 
 ## Laporan
-Uthman [[person/uthman-ibn-affan|bertanya]] kepada seorang bijak tentang keadaan tanah. Menurut sumbernya, ia berkata: Airnya lemah, buahnya adalah rawa, dan pencurinya adalah pahlawan. Jika pasukan sedikit, mereka hilang, dan jika jumlahnya, mereka kelaparan. Uthman bertanya kepadanya: Apakah kamu Akhir atau Saji'? Tidak ada yang menyerangnya. {cite:futuh-buldan-maarif-1407}
+Uthman bertanya kepada Hakim tentang kondisi tanah itu. Menurut sumbernya, ia berkata: Airnya tipis, buahnya miskin, dan pencurinya berani; jika pasukan di sana kecil, mereka akan dibunuh, dan jika besar, mereka akan kelaparan. Uthman bertanya kepadanya: "Apakah Anda seorang penasihat atau hanya sebuah sajak?" Tidak ada yang menyerangnya. {cite:futuh-buldan-maarif-1407}

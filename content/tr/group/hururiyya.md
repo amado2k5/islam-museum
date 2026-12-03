@@ -2,16 +2,19 @@
 id: group/hururiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/hururiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/group/hururiyya.md}
 ---
-## Özet
-Harijiler için ilk Mu'tazilite kampı olan Hurura, Kufa'da bir köydü ve burada toplandılar. {cite:muruj-al-dhahab p.685}
+## Genel Bakış
+Haricilerin ilk geri çekilen kampı, toplandıkları Kufa'daki Haru'ah köyünden adını almıştır. {cite:muruj-al-dhahab p.685}
 
-## Harura'da Buluşma
-On iki bin okuyucu ve diğerleri, Arbitraj Belgesi'nden sonra Ali'nin yanında yer aldı. Onların başında Shabib ibn Ra'i al-Tamimi'yi, dualarını ise Abdullah ibn al-Kawwa' al-Yashkuri'yi atadılar. {cite:muruj-al-dhahab p.685}
+## Harura'daki toplantı
+On iki bin kişi tahkim belgesinden sonra Ali'den, okuyan ve diğerlerinden ayrıldı. Üzerlerine Shibin bin Ra'i al-Tamimi'yi, dualarının üstüne Abdullah bin al-Kuwa al-Yashquri'yi koydular. {cite:muruj-al-dhahab p.685}
 
 ## Tartışma
-Ali yanlarına çıktı ve onlara baktı, böylece Kufe'ye girdiler. O kürsüdeyken ona seslendiler: "Felakete üzülüyorum ve davayı kabul ettim; Allah'tan başka bir yargı yoktur." O da onlara şöyle cevap verdi: "Aranızda Allah'ın hükmünü bekliyorum." {cite:muruj-al-dhahab p.685}
+Ali yanlarına çıktı ve tartıştı, böylece Kufe'ye girdiler. Onlar kürsüden ona seslenirken: "Yargılamadan üzüldünüz ve tahkim kabul ettiniz; yargı Allah'ın hükmüdür," diye yanıtladı, "Allah'ın hükmünü bekliyorum." {cite:muruj-al-dhahab p.685}
 
-Ayrıca bkz. [[group/khawarij|Hariciler]].
+Ayrıca bakınız [[group/khawarij|Harijiler]].
+
+## İslami İçerik Ansiklopedisi'nde
+Haruri kartı, Ali bin Ebi Talib'e karşı çıkan ve Muaviye ile arabuluculuğu kabul ettiğinde ona karşı çıkan bir grup Harici olarak tanımlanır. Bu isimleri, Ali Sifin'den döndükten sonra Kufa yakınlarındaki Harura adlı yerde buluştukları için aldıkları ve Ali'nin orada onlarla savaşması nedeniyle Nahrawan halkı olarak da adlandırıldıkları belirtilir; mahkeme onların sloganıydı: 'Allah'tan başka bir yargı yoktur.' Ayrıca, büyük bir günahı işleyenin Ateş'te ölümsüzleştirileceğini söyledikleri için onlara Al-Wa'idiyah denildiği de belirtilir. {cite:islamenc 109/10468}. Kart, bu grubu eleştirel bir Sünni Selefi bakış açısından verilen kararlara göre yönetir; karta atfedilir ve müze tarafından benimsenmemiştir, burada rapor edilmemiştir. {cite:islamenc 109/10468}

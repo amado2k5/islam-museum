@@ -2,16 +2,16 @@
 id: event/yazid-ibn-hatim-ifriqiya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/yazid-ibn-hatim-ifriqiya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/yazid-ibn-hatim-ifriqiya.md}
 ---
-## Ringkasan
-Al-Baladhuri menceritakan bahwa [[person/yazid-ibn-hatim|Yazid ibn Hatim]] ibn Qubaysa ibn al-Muhallab memerintah Ifriqiya setelah Hazarmard, pergi dengan lima puluh ribu. Abu Ja'far [[person/al-mansur|al-Mansur mengirimnya]] ke Yerusalem dan menghabiskan banyak uang untuk itu. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Al-Balduri menceritakan bahwa [[person/yazid-ibn-hatim|Yazid bin Hatim bin Qubaysa bin Al-Muhallab]] Ia berangkat ke Afrika mengejar Hazarmard dan berangkat dengan lima puluh ribu orang. Abu Ja'far [[person/al-mansur|Al, Mansur]] Ia menemaninya ke Yerusalem dan menghabiskan sejumlah besar uang untuk itu. {cite:futuh-buldan-maarif-1407}
 
-## Rute
-Yazid berjalan sampai bertemu [[person/abu-khatim-al-saddrati|Abu Hatim]] dengan ayah iblis, membunuhnya, dan masuk ke [[place/ifriqiya|Ifriqiyah]], yang berdiri teguh untuknya. {cite:futuh-buldan-maarif-1407}
+## Perjalanan
+Yazid berjalan sampai bertemu [[person/abu-khatim-al-saddrati|Abu Hatim]] dalam mutilasi dan pembunuhan Setan, dan mereka masuk [[place/ifriqiya|Afrika]], dan semuanya diperbaiki untuknya. {cite:futuh-buldan-maarif-1407}
 
 ## Setelah dia
-Setelah itu, [[person/rawh-ibn-hatim|Ruh ibn Hatim]] menggantikannya, kemudian [[person/al-fadl-ibn-rawh|al-Fadl ibn Ruh]], dan para prajurit melompat ke arahnya dan membantainya. {cite:futuh-buldan-maarif-1407}
+Setelah dia [[person/rawh-ibn-hatim|Rouh bin Hatim]] Ia diangkat pada waktu itu [[person/al-fadl-ibn-rawh|Al-Fadl bin Rouh]]; Pasukan itu bangkit melawannya dan membunuhnya. {cite:futuh-buldan-maarif-1407}
 
-Tanggal diperoleh dan diperkirakan dari urutan keadaan. Memerlukan sumber tambahan.
+Sejarah berasal dari urutan penilaian dan membutuhkan sumber tambahan.

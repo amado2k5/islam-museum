@@ -2,18 +2,18 @@
 id: event/hisham-taghlibi-sind
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/hisham-taghlibi-sind.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/hisham-taghlibi-sind.md}
 ---
-## Ringkasan
-Khalifah [[person/al-mansur|Al-Mansur]] [[person/hisham-ibn-amr-al-taghlibi|menunjuk Hisham ibn Amr al-Taghlibi]] sebagai gubernur Sanad. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+الخليفة [[person/al-mansur|المنصور]] معين [[person/hisham-ibn-amr-al-taghlibi|هشام بن عمرو التغلبي]] على السند. {cite:futuh-buldan-maarif-1407}
 
-## Apa yang disebutkan Al-Baladhuri
-Al-Baladhuri menyebutkan bahwa Hisham merebut wilayah yang tertutup, mengirim Amr ibn Jamal dengan kapal perang ke Narand, merebut Qashir, menangkap banyak tawanan dan budak, serta menaklukkan Multan. Ia hadir di Qandabil bersama sekelompok orang Arab yang dikalahkan dan diusir dari sana. Kemudian ia datang [[place/qandahar|ke Kandahar]] dengan kapal, merebutnya, menghancurkan desa, dan membangun masjid di tempatnya. {cite:futuh-buldan-maarif-1407}
+## ما يذكره البلذوري
+يقول البلذوري إن هشام فتح ما كان مغلقا، وأرسل عمرو بن جمال في سفن حربية إلى نارند، وفتح قاشير وأسر العديد من الأسرى والعبيد، وفتح ملتان. في قندبيل كان هناك مجموعة من التغلبيين العرب، فطردهم منها. ثم جاء بسفينة إلى [[place/qandahar|قندهار]] وغزاه، وهدم معبد التمثال هناك وبنى مكانه مسجدا. {cite:futuh-buldan-maarif-1407}
 
-Dilaporkan bahwa negara itu subur selama pemerintahannya, sehingga mereka memberkatinya. {cite:futuh-buldan-maarif-1407}
+كما يذكر أن الأرض ازدهرت خلال فترة حكمه، وطلب الناس البركة من خلاله. {cite:futuh-buldan-maarif-1407}
 
-## Para gubernur setelahnya
-Thaghr al-Sind digantikan oleh [[person/umar-ibn-hafs-hazarmard|Umar ibn Hafs Hazarmard]], kemudian [[person/dawud-ibn-yazid-ibn-hatim|Dawud ibn Yazid ibn Hatim]]. {cite:futuh-buldan-maarif-1407}
+## الحكام بعده
+بعده كانت حدود السند تحت سيطرة [[person/umar-ibn-hafs-hazarmard|عمر بن حفص هزارمرد]]، إذن [[person/dawud-ibn-yazid-ibn-hatim|داود بن يزيد بن حاتم]]. {cite:futuh-buldan-maarif-1407}
 
-Tanggal tidak ditentukan dalam data: memerlukan sumber tambahan.
+التاريخ غير مذكور في البيانات: هناك حاجة إلى مصدر إضافي.

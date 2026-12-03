@@ -2,8 +2,8 @@
 id: concept/mayta
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/mayta.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/mayta.md}
 ---
 ## Definisi
 Dalam linguistik, hewan mati adalah hewan yang hidungnya mati akibat hewan tersebut, dan dalam istilah itu, hewan mati yang bukan hewan yang disembelih. Mungkin disebabkan oleh tindakan manusia jika tidak diizinkan. Dalam hukum Islam, ini merujuk pada organ yang dibuat dari hewan hidup. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15349}
@@ -43,3 +43,6 @@ Ada perbedaan pendapat mengenai pemberian makan bangkai kepada hewan: Hanafi, Sh
 
 ## Laut mati dan belalang
 Mayoritas berpendapat bahwa kemurnian laut mati dan diperbolehkannya dimakan, mengutip ayat: 'Yang sah bagimu adalah tangkapan dan makanan laut,' serta hadis laut. Mayoritas berpendapat bahwa kemurnian belalang mati dan makanannya sah, berdasarkan hadis: 'Dua orang mati dan dua orang mati dan darah adalah sah bagi kami.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15363} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15364}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa teks Syariah sering melarang makan bangkai dan babi, mendefinisikan bangkai sebagai apa pun yang mati tanpa zakat yang sah, baik disembelih, disembelih, atau diganti dengan darah. Kartu ini membebaskan ikan dan belalang oleh Syariah, membenarkan larangan tersebut dengan mengatakan bahwa jika hewan mati di ujung hidungnya, darahnya terperangkap di pembuluh darahnya, membusuk, dan busuk. {cite:islamenc 114/22500}

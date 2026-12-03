@@ -2,8 +2,8 @@
 id: event/conquest-of-surraq
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/conquest-of-surraq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/conquest-of-surraq.md}
 ---
 ## Ikhtisar
 Al-Baldhouri menyebutkan bahwa Abu Musa menyerbu Suraq dalam kondisi yang mirip dengan Ramhormoz, lalu penduduknya mengakhiri khotbah mereka. Ia mengirim surat melawan mereka [[person/haritha-ibn-badr|Haritha bin Badr Al-Ghadani]] memimpin pasukan besar, tetapi gagal merebutnya. Ketika [[person/abd-allah-ibn-amir|Abdullah bin Amir]] Dia datang dan menaklukkannya dengan kekerasan. {cite:futuh-buldan-maarif-1407}

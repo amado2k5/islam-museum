@@ -2,11 +2,11 @@
 id: place/manisa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/manisa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/manisa.md}
 ---
-## Özet
-Manisa, Alman kataloğunda kayıtlı bir yerdir. Yaqut'un Ülkeler Sözlüğü'nün ilk iki bölümünde bahsedilmediği için, bu sayfa sadece Alman Arkeoloji Enstitüsü kataloğunda kaydedilenlerle sınırlıdır.
+## Genel Bakış
+Manisa, Alman kayıt sisteminde kayıtlı bir yerdir. Liaqat Ülkeleri Kompleksi'nin ilk iki cildinde yer almadığı için, bu sayfa iDAI.gazetteer tarafından kaydedilenleri korur.
 
 ## Alman Arkeoloji Enstitüsü kataloğunda
-Alman Arkeoloji Enstitüsü kataloğunda bu yer 2283121 numarası altında kaydedilir ve tercih edilen adı 'Manisa'dır, bu da burayı iyi bilinen bir yer olarak sınıflandırır; dizide babası ise idari bir birim olan 'Manisa (Provinz)'dir. Kayıtlı isimleri arasında 'Magnesia ad Sipylum', 'Saruhan' ve 'Manissa' bulunmaktadır. Dış tanımlayıcılarla bağlantılıdır: Geumiz 304827 ve Arrakni 1208019. {cite:idai-gazetteer 2283121}
+iDAI.gazetesi bu yeri 2283121 numarası altında ve tercih edilen adı 'Manisa' olarak listeler ve yerleşim yeri olarak sınıflandırır; hiyerarşideki ana adı 'Manisa (Provens)' (idari birim)dir. Kayıtlı isimleri arasında 'Magnesia ad Sipilum', 'Saruhan' ve 'Manisa' bulunmaktadır. Yer, 304827 numaralı geomelerle ve Arkeni numarası 1208019 ile bağlantılıdır. {cite:idai-gazetteer 2283121}

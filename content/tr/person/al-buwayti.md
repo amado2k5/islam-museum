@@ -2,16 +2,28 @@
 id: person/al-buwayti
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-buwayti.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-buwayti.md}
 ---
 ## Özet
-Ebu Ya'qub Yusuf bin Yahya el-Masri el-Buveti, [[person/al-shafii|el-Şafii'nin öğrencisiydi]]. İbn Hallikan, onu grubunun sözleşmesini elinde tutan ve onlara soyluluk gösteren arabulucu olarak tanımlar; ayrıca ölümünden sonra el-Şafii'nin yerine öğretim ve fetva vermede görev yaptığını belirtir. {cite:wafayat-ayan p.61-64}
+أبو يعقوب يوسف بن يحيى المصري البويطي تلميذ [[person/al-shafii|الشافعي]]. يصفه ابن خلكان بأنه واسطة عقد جماعته وأظهرهم نجابة، وبأنه قام مقام الشافعي في الدرس والفتوى بعد وفاته. {cite:wafayat-ayan p.61-64}
 
-## Sınav ve hapis
-İbn Hallikan, Mısır'dan Bağdat'a al-Wathiq döneminde, bu sıkıntılar sırasında götürüldüğünü ve Kur'an'ın yaratıldığını söylemesi istendiğini, ancak reddettiğini anlatır. Hapsedilmiş ve ölümüne kadar hapis ve zincirlerde kalır. Al-Rabi' ibn Sulayman'dan rivayet edilir ki, onu boynunda bir katır ve bacaklarında kelepçe olan bir eşek üzerinde görmüştür. {cite:wafayat-ayan p.61-64}
+## المحنة والسجن
+يروي ابن خلكان أنه حُمل من مصر إلى بغداد في أيام الواثق، في مدة المحنة، وطُلب منه القول بخلق القرآن فامتنع. فحُبس ولم يزل في السجن والقيد حتى مات. ينقل عن الربيع بن سليمان أنه رآه على بغل في عنقه غل وفي رجليه قيد. {cite:wafayat-ayan p.61-64}
 
-Ebu İshaq el-Şirazi, Cuma günü müezzini duyduğunda hüsl yaptığını, kıyafetlerini giydiğini ve hapishane kapısına yürüdüğünü anlatır. {cite:wafayat-ayan p.61-64}
+يحكي أبو إسحاق الشيرازي أنه كان إذا سمع المؤذن يوم الجمعة اغتسل ولبس ثيابه ومشى إلى باب السجن. {cite:wafayat-ayan p.61-64}
 
-## Ölüm
-El-Şirazi'ye göre 231 Hicri yılında Bağdat'ta hapiste öldü ve 846 M.S. dönüşümü türetilmiştir. {cite:tabaqat-fuqaha-abbas-1981}
+## الوفاة
+مات ببغداد في السجن سنة 231هـ بحسب الشيرازي، والتحويل إلى 846م مشتق. {cite:tabaqat-fuqaha-abbas-1981}
+
+## عند ابن خلكان: «وفيات الأعيان»
+
+يسميه ابن خلكان أبا يعقوب يوسف بن يحيى المصري البويطي صاحب الشافعي، ويصفه بأنه واسطة عقد جماعته وأظهرهم نجابة، اختص به في حياته وقام مقامه في الدرس والفتوى بعد وفاته. {cite:wafayat-ayan vol. 7 p. 61} وسمع الأحاديث من عبد الله بن وهب الفقيه المالكي ومن الإمام الشافعي، وروى عنه أبو إسماعيل الترمذي وإبراهيم بن إسحاق الحربي والقاسم بن المغيرة الجوهري وأحمد بن منصور الرمادي وغيرهم. {cite:wafayat-ayan vol. 7 p. 61} وكان صالحاً متنسكاً عابداً زاهداً. {cite:wafayat-ayan vol. 7 p. 62}
+
+ويروي عن الربيع بن سليمان أنه رأى البويطي على بغل في عنقه غل وفي رجليه قيد وبينهما سلسلة من حديد، وأنه كان يقول إنه سيموت في حديده حتى يأتي من بعده قوم يعلمون أن قوماً ماتوا في هذا الشأن في حديدهم. {cite:wafayat-ayan vol. 7 p. 62} ويذكر الحافظ ابن عبد البر في «الانتقاء» أن ابن أبي الليث الحنفي، قاضي مصر، كان يحسده ويعاديه، فأخرجه وقت المحنة في القرآن فيمن أخرج من مصر إلى بغداد، ولم يخرج من أصحاب الشافعي غيره، فلم يجب إلى ما دُعي إليه وقال إن القرآن كلام الله غير مخلوق، وحُبس ومات في السجن. {cite:wafayat-ayan vol. 7 p. 62}
+
+ويذكر أبو إسحاق الشيرازي في «طبقات الفقهاء» أنه كان إذا سمع المؤذن وهو في السجن يوم الجمعة اغتسل ولبس ثيابه ومشى حتى يبلغ باب السجن، فيقول له السجان إلى أين، فيقول أجيب داعي الله، فيقول له السجان ارجع، فيدعو أبو يعقوب الله بأنه أجاب داعيه فمنعوه. {cite:wafayat-ayan vol. 7 p. 62} وقال جاره أبو الوليد ابن أبي الجارود إنه ما انتبه ساعة من الليل إلا سمعه يقرأ ويصلي. {cite:wafayat-ayan vol. 7 p. 62}
+
+وعن الربيع أن أبا يعقوب كان أبداً يحرك شفتيه بذكر الله، وأنه ما رأى أحداً أنزع بحجة من كتاب الله منه، وأن له منزلة عند الشافعي، فكان السائل ربما سأله عن المسألة فيقول له سل أبا يعقوب، وإذا جاء رسول صاحب الشرطة إلى الشافعي وجه البويطي وقال هذا لساني. {cite:wafayat-ayan vol. 7 p. 62-63} ويروي ابن خلكان عن الربيع أيضاً أنه دخل على البويطي أيام المحنة فرآه مقيداً إلى أنصاف ساقيه مغلولة يداه إلى عنقه، وأن الشافعي كان قد قال له: أنت تموت في الحديد. {cite:wafayat-ayan vol. 7 p. 63} وينقل عن محمد بن يعقوب الأصم أنه رأى أباه في المنام فقال له: عليك بكتاب البويطي فليس في الكتب أقل خطأً منه. {cite:wafayat-ayan vol. 7 p. 63}
+
+وكتب البويطي إلى الربيع من السجن أنه تأتي عليه أوقات لا يحس فيها بالحديد على بدنه حتى تمسه يده، وأوصاه بحسن الخلق مع أهل حلقته وبالغرباء خاصة. {cite:wafayat-ayan vol. 7 p. 63-64} وتوفي يوم الجمعة قبل الصلاة في رجب سنة إحدى وثلاثين ومائتين، في القيد والسجن ببغداد، وقيل إنه توفي سنة اثنتين وثلاثين، والأول أصح عند ابن خلكان؛ وقال ابن القراب في تاريخه إنه توفي يوم الثلاثاء في رجب. {cite:wafayat-ayan vol. 7 p. 64} والبويطي نسبة إلى بويط، وهي قرية من أعمال الصعيد الأدنى من ديار مصر. {cite:wafayat-ayan vol. 7 p. 64}

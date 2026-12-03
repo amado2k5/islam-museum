@@ -2,33 +2,33 @@
 id: concept/tin-armani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tin-armani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/tin-armani.md}
 ---
 
 ## Doğa
-Kuyumcuların altın boyamak için kullandığı bilinen kırmızımsı-tozlu bir kil olup, 'Alani' kelimesi fiilde buna ilişkilidir. {cite:canon-ibn-sina-print-v1 p.503}
+Kuyumcular tarafından altını renklendirmek için kullanılan, iyi bilinen gri-kırmızımsı bir toprak; Alani adı verilen toprak ise çalışma sırasında ona yakındır. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## Baskı
-İlkinde soğuk, ikincisinde kuru. {cite:canon-ibn-sina-print-v1 p.503}
+Birinci dereceden soğuk, ikinci dereceye kadar kuru. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## Özellikler
-Kan tamamen kururken hapsolmuş olur. {cite:canon-ibn-sina-print-v1 p.503}
+Hava çok kuru olduğu için kanamayı durdurur. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## Tümörler ve sivilceler
-Veba hastalıklarından su içip boyayarak faydalanır ve organ enfeksiyonunun peşinden koşmayı önler. {cite:canon-ibn-sina-print-v1 p.503}
+İçecek olarak tüketildiğinde ve uygulandığında veba hastalığını önlemeye yardımcı olur ve organlarda çürümenin yayılmasını önler. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## Yaralar ve yaralar
-Ameliyatlar garip. {cite:canon-ibn-sina-print-v1 p.503}
+Yara iyileştirme konusunda yeteneklidir. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## Baş organları
-Soğuk algınlığını önler ve kalelere fayda sağlar. {cite:canon-ibn-sina-print-v1 p.503}
+Kataraktları önler ve büyücüye yardımcı olur. {cite:canon-ibn-sina-print-v1 p.503}
 
-## Göğüs ve solunum organları
-Kan pompalamak için iyidir ve tüberküloz ile rahatsızlıklar için faydalıdır. {cite:canon-ibn-sina-print-v1 p.503}
+## solunum organları
+Kan tükürmek için iyidir ve humor tüketimi ile boşaltılmasına yardımcı olur. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## Üyelerin Tartışılması
-Bağırsak ülserleri, ishal ve rahim kanaması için iyidir (kitap runs'tan bu şekilde etiketlenmiş). {cite:canon-ibn-sina-print-v1 p.503}
+Bağırsak ülserleri ve ishal ile rahim kanaması için faydalıdır (etiketli kitaplar listesi). {cite:canon-ibn-sina-print-v1 p.503}
 
 ## Diyetler
-Özellikle tüberküloz ve salgın diyetlerden faydalıdır ve bazı kişiler, hafif içecekle içmeye alışkınlıkları nedeniyle büyük bir salgından kurtulmuştur. {cite:canon-ibn-sina-print-v1 p.503}
+Özellikle tüketici ve salgın ateşi için faydalıdır; bazı kişiler büyük bir salgından hafif şarapta alışkanlıkla içerek atlattılar. {cite:canon-ibn-sina-print-v1 p.503}

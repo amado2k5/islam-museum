@@ -2,15 +2,15 @@
 id: event/khalid-frightening-dream
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/khalid-frightening-dream.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/khalid-frightening-dream.md}
 ---
 
 ## Hikaye
-Yahya ibn Sa'id'den duydum ki Halid bin Velid Allah'ın Elçi'ne şöyle demiştir: Rüyalarımda daha harikayım. Allah'ın Elçisi ona şöyle dedi: De ki: Allah'ın mükemmel sözlerinde, O'nun gazabından, cezasından, kullarının kötülüğünden, şeytanların fısıltılarından ve onların huzurundan sığınıyorum. Doğrulayıcı, hadisin hem zincirle hem de Musnedi olmayan {cite:muwatta-maruf-1997} ile bilindiğini belirtir. [[passage/muwatta-31-2737|El-Muvatta 31:2737]].
+Yahya ibn Sa'id'den aldım, Halid bin Velid'in Allah'ın Elçi'ne şöyle dediğini öğrendim: Rüyalarımda korkuyorum. Allah'ın Elçisi ona şöyle dedi: Şöyle de: Allah'ın mükemmel sözlerine sığınıyorum, O'nun öfkesinden ve cezasından, kullarının kötülüğünden, şeytanların kışkırtmasından ve varlığından. Araştırmacı, hadisin bağlantılı mı ayrı mı bilindiğini belirtiyor {cite:muwatta-maruf-1997} [[passage/muwatta-31-2737|Moata 31:2737]].
 
 ## Anlamı
-Bu raporda, rüyalar korkutucu olabilir ve şeytanların fısıltılarından kaynaklanabilir; ayrıca Tanrı'nın mükemmel sözlerine sığınmak meşru bir çare olarak görülmektedir {cite:muwatta-maruf-1997}.
+Bu raporda, rüyalar korkutucu olabilir, şeytani motivasyondan kaynaklanır ve yasal çözüm Tanrı'nın tam sözlerine sığınmaktır {cite:muwatta-maruf-1997}.
 
 ## Notlar
-Rüyalar ve şeytanlar bölümlerini birleştirir; tarayıcı bunları {cite:muwatta-maruf-1997} bölümler halinde gösterir.
+Rüyalar ve Şeytanlar bölümlerini birleştirir; bu tarayıcı her iki bölümde de bunu gösterir {cite:muwatta-maruf-1997}.

@@ -2,8 +2,17 @@
 id: event/yawm-al-rabi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/yawm-al-rabi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/yawm-al-rabi.md}
 ---
 ## Özet
-Köprü Günü'nden sonraki Ews ve Hazraj günlerinin bahar günü: Yamacın eteğindeki bir duvarda karşılaştılar ve bazıları neredeyse ölene kadar savaştılar. Awlar yenildi ve Hazraj onları takip etti, ta ki geleneklerine karşı dönene kadar. Awlar barış istedi, ancak Banu Neccar onlara cevap vermeyi reddetti. Eşlerini ve çocuklarını çadırlarda tahkim ettiler, sonra Hazraj onlardan uzak durdu. {cite:kamil-ibn-al-athir p. 504}.
+İbn el-Athir, Ensar'ın Köprü Günü'nden sonra dağ eteklerine yakın bir duvar olan El-Rabi'de buluştuğunu ve neredeyse birbirlerini yok edene kadar şiddetle savaştıklarını anlatır. {cite:kamil-ibn-al-athir p. 500}
+
+## Haberler
+Aws yenildi, ardından Hazrajlar da kendi sıralarına ulaşana kadar yenildi. {cite:kamil-ibn-al-athir p. 500} Bundan önce, iki gruptan biri yenilerse ve sırasına girerse, diğeri onu takip etmeyi bırakırdı. Hazraj Aws'ı takip ettiğinde, Aws barış istedi, ancak Banu al-Najjar onlara cevap vermeyi reddetti. {cite:kamil-ibn-al-athir p. 500} Aws, kalelerdeki kadınları ve çocukları tahkim etti, bu kaleler daha sonra Khazraj onları korumayı bıraktı. {cite:kamil-ibn-al-athir p. 500}
+
+## Saç
+Sakhr bin Süleyman el-Bayadi, şiirler okudu ve şöyle anlattı [[person/suwayd-ibn-al-samit|Suweyd bin El-Samit]] onların El-Rabi'de (Bahar) öldürüldüklerini ve Suveyd bin el-Samit buna karşılık verdiğini belirtti. {cite:kamil-ibn-al-athir p. 500}
+
+## Bu albüm hakkında
+Orijinal kayıt kartı, satırlar bakımından orijinaliyle eşleşir. İbn el-Athir'in basılı versiyonunda, editör kenarında "Hazraj al-Aws'tan sonra ne gelir" ifadesindeki bir kelime doğru kabul edilir: "Falma." {cite:kamil-ibn-al-athir p. 500}

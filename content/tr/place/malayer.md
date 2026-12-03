@@ -2,11 +2,11 @@
 id: place/malayer
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/malayer.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/malayer.md}
 ---
-## Özet
-Malayer, İran'ın Hamaman Eyaleti'nde bir şehirdir. Ülkeler Sözlüğü'nün ilk iki cildinde bahsedilmediği için, bu sayfa Almanca kataloğunda kaydedilenlerle sınırlıdır.
+## Genel Bakış
+Malayer, İran'ın Hamedan Eyaleti'nde bir şehirdir. Liaquat, "Jami' al-Buldan" kitabının ilk iki cildinde yer almamıştır, bu yüzden bu sayfa Alman rehberinde kaydedilenleri korumaktadır.
 
 ## Alman Arkeoloji Enstitüsü kataloğunda
-Alman Arkeoloji Enstitüsü kataloğunda bu yer 2762240 numarasıyla kaydedilmiş ve tercih edilen adı 'Malayer' olarak kaydedilmiştir; bu da burayı idari birim ve iyi bilinen bir yer olarak sınıflandırır; dizide babası ise 'Hamadan'dır, ki bu iyi bilinen bir yerdir. Farsça adı 'Malayer' hem Latince hem de Farsça harflerle verilir ve 125185 Geomes tanımlayıcısıyla bağlantılıdır. {cite:idai-gazetteer 2762240}
+iDAI.gazetteer bu yeri 2762240 numarası altında listeler, tercih edilen adı 'Malair' olarak sınıflandırır; bu isim idari birim ve yerleşim yeri olarak sınıflandırılır; hiyerarşideki ana adı ise yerleşim yeri 'Hamadan'dır. Farsça isim Latince çeviri («Malāyer») ve Farsça alfabe («Malāyer») ile kaydedilmiştir ve yer, 125185 numaralı coğrafi isimlerle bağlantılıdır. {cite:idai-gazetteer 2762240}

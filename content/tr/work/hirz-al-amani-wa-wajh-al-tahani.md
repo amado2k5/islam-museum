@@ -2,11 +2,11 @@
 id: work/hirz-al-amani-wa-wajh-al-tahani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/work/hirz-al-amani-wa-wajh-al-tahani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/work/hirz-al-amani-wa-wajh-al-tahani.md}
 ---
 ## Özet
-Al-Shatibi'nin "Umman Kalkanı ve Onun Tahani Yüzü" adlı eseri, Al-Shatibiyyah olarak bilinen, Kur'an'ın yedi okumasını konu alan şiirsel bir eserdir {cite:matn-shatibiyya-ghawthani-2010 p.1}. Düzeltilmiş baskının girişinde, yazarın yedi şifaetçi tarafından aktarılanları topladığı belirtiliyor: Naf', İbn Kathir, Ebu Amr, İbn Amir, Asim, Hamza ve Al-Kisai {cite:matn-shatibiyya-ghawthani-2010 p.3}.
+"حرز العماني ووجهه الطهاني" للشاطيبي، المعروف بالشاتيبية، وهو عمل شعري عن القراءات السبع للقرآن الكريم {cite:matn-shatibiyya-ghawthani-2010 p.1}. تقول مقدمة الطبعة المصححة إن المؤلف جمع فيها ما نقل عنه القراء السبعة: نفع، ابن كثير، أبو عمرو، ابن عامر، عاصم، حمزة والكساي {cite:matn-shatibiyya-ghawthani-2010 p.3}.
 
-## Burada kullanılan baskı
-Gauthiany Press'in taranmış yerel baskısı (beşinci baskı, 2010) yalnızca ilk sayfalarında okunmuştur. Metni diğer hiçbir baskıyla karşılaştırılmamıştır ve bu giriş okuma iletimi veya öğretimi için kullanılmamaktadır.
+## الطبعة المستخدمة هنا
+الطبعة المحلية الممسوحة ضوئيا من مطبعة غوثاني ⁦(الطبعة الخامسة، 2010)⁩ قرئت فقط في صفحاتها الأولى. لم يقارن نصها بأي نسخة أخرى، ولا يستخدم هذا الإدخال لنقل أو تعليم القراءات.

@@ -2,16 +2,17 @@
 id: person/qutayba-ibn-muslim
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/qutayba-ibn-muslim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/qutayba-ibn-muslim.md}
 ---
-## Özet
-Qutaybah ibn Muslim al-Bahili, Horasan ve Transoksiana'da komutandı. 86 Hicri yılında el-Haccac tarafından Horasan'a atandı. {cite:salabi-umayyad-state-2020 p.88-91}
+
+## Genel Bakış
+Qutaybah ibn Muslim al-Buhaili, Horasan'da ve nehrin doğusunda bir komutandı. El-Haccac, onu 86 Hicri yılında Horasan'ın başına atadı. {cite:salabi-umayyad-state-2020 p.88-91}
 
 ## fetihler
-El-Taberi, Harezm kralıyla barışını ve Semerkant {cite:tabari-tarikh-abu-al-fadl j.6 p.471}, Buhara {cite:tabari-tarikh-abu-al-fadl j.6 p.442}, Taliqan {cite:tabari-tarikh-abu-al-fadl j.6 p.447} ve Kaşgar'ı {cite:tabari-tarikh-abu-al-fadl j.6 p.500} fethettiğinden bahseder.
+El-Taberi, Hwarazm kralıyla barışını ve Semerkant'ı fethetmesini anlatır {cite:tabari-tarikh-abu-al-fadl j.6 p.471}, Buhara {cite:tabari-tarikh-abu-al-fadl j.6 p.442}, Taloqan {cite:tabari-tarikh-abu-al-fadl j.6 p.447}, ve Kaşgar {cite:tabari-tarikh-abu-al-fadl j.6 p.500}.
 
-El-Sallabi, fetihlerinin aşamalarını izledi: 86 Hicri'de Talkan, Saghanlılar ve Tokharistan'ın geri alınması, ardından 87 Hicri ile 90 H arasında Buhara'nın, 90 H ile 93 Hicri arasında Semerkand'ın ve Çin sınırına yakın Kaşgar'a ulaşılması. {cite:salabi-umayyad-state-2020 p.88-91}
+El-Sabbi, fetihlerinin aşamalarını izler: 86 Hicri'de El-Akiqan, El-Saghanyan ve Tehharistan'ın geri alınması, ardından 87 ile 90 Hicri arasında Buhara'nın, 90 ile 93 H. arasında Semerkant'ın ve Çin sınırına yakın Kaşgar'a ulaşılması. {cite:salabi-umayyad-state-2020 p.88-91}.
 
-## Onun Cinayeti
-El-Taberi, 96 Hicri yılında Horasan'da öldürüldüğünden bahseder. {cite:tabari-tarikh-abu-al-fadl j.6 p.506} Kitap, o yılın Zhu Hicce ayında öldürüldüğünü ve ondan sonra Doğu'da fetihlerin gerçekleşmediğini belirtir. {cite:salabi-umayyad-state-2020 p.92-101}
+## Ölümü
+El-Taberi, 96 Hicri yılında Horasan'da öldüğünü bildirir {cite:tabari-tarikh-abu-al-fadl j.6 p.506}. Kitap, o yılki Dhu al-Hijjah'ta öldürüldüğünü ve sonrasında Doğu'da fetihlerin olmadığını söylüyor {cite:salabi-umayyad-state-2020 p.92-101}.

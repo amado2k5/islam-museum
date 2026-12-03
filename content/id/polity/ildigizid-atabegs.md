@@ -2,18 +2,17 @@
 id: polity/ildigizid-atabegs
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/polity/ildigizid-atabegs.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/polity/ildigizid-atabegs.md}
 ---
+## Ikhtisar
+Hadiah Ildigi kepada Adarbijan, sebuah negara yang awalnya berasal dari Shams al-Din al-Ildiguz, yang merupakan Mamluk dari tanah Qabshaq dan merupakan bagian dari Sultan Seljuk Mas'ud di Irak. Negaranya didirikan pada tahun 531 H dan menyebar ke pegunungan, Azerbaijan, dan Irak lebih dari sekadar negeri asing. {cite:tarikh-islam-hasan-ibrahim p.88-89}
 
-## Ringkasan
-Atabeg Azerbaijan adalah sebuah negara yang berasal dari Shams al-Din Eldijaz, seorang Mamluk dari wilayah Kipchak yang dimiliki oleh Sultan Mas'ud si Seljuk di Irak. Negaranya didirikan pada tahun 531 H dan meluas melintasi pegunungan, Azerbaijan, dan Irak Persia. {cite:tarikh-islam-hasan-ibrahim p.88-89}
-
-## suksesi
-Muhammad al-Bahlwan Jahan menggantikannya pada tahun 568 H, kemudian Qizil Arslan Uthman pada 587 H, dan akhirnya Abu Bakr. {cite:tarikh-islam-hasan-ibrahim p.88-89}
+## Khalifah
+Muhammad Pahlwan Jahan memerintah setelahnya pada tahun 568 H, kemudian Qizil Arslan Osman pada tahun 587 H, dan kemudian Abu Bakr. {cite:tarikh-islam-hasan-ibrahim p.88-89}
 
 ## Tamat
-Khwarazmshah Ala al-Din Muhammad al-Dawla digulingkan pada tahun 622 AH oleh Pahlwan Uzbek, pangeran terakhirnya. {cite:tarikh-islam-hasan-ibrahim p.88-89}
+Khwarezm Shah Ala al-Din Muhammad menggulingkan negara pada tahun 622 AH oleh Pahlwan dari Uzbek, pangeran terakhirnya. {cite:tarikh-islam-hasan-ibrahim p.88-89}
 
 ## Apa yang tidak disebutkan di sini
-Tanggal Gregorian (1136 M dan 1225 M) berasal dari kalender Hijriah. Rincian tentang pemerintahan dan urbanisasi memerlukan sumber tambahan.
+Tanggal Kristen (1136 M dan 1225 M) berasal dari kalender Hijriah. Rincian pemerintahan dan pembangunan memerlukan sumber sekunder.

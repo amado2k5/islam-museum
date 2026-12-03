@@ -2,18 +2,23 @@
 id: concept/asma-al-wadud
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-wadud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-wadud.md}
 ---
 
-## Özet
-El-Vadud: Doğru hizmetkarlarını seven ve onlara sevgi duyan. El-Tirmidi'de {cite:jami-al-tirmidhi} Ebu Hureyre'nin hadislerinde bahsedildiği üzere, Allah'ın En Güzel İsimleri listesinde 47. isimdir; İbn Kayyim el-Cevziyyah, Jala al-Afham'da {cite:jala-afham-ibn-qayyim} bu isimleri açıklamak için bir bölüm ayırmıştır.
+## Genel Bakış
+Dost canlısı — en sevgi dolu. El-Tirmihi'deki Ebu Hureyre'nin hadislerinde bulunan en güzel Allah'ın isimleri listesinde 47 numaralı ismdir {cite:jami-al-tirmidhi}; İbn Kayyim al-Jawziyyah, bu isimleri açıklamak için 'Anlayışların Açıklaştırılması'ndan bir bölüm ayırmıştır {cite:jala-afham-ibn-qayyim}.
 
 ## Kur'an'da
-İsim, şu ayetlerde geçer: [[passage/quran-85-14|85:14]].
+İsim Kur'an'da geçer, bunlar arasında: [[passage/quran-85-14|85:14]].
 
 ## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+Abu Huraira şöyle der: "Allah'ın doksan dokuz adı vardır — yüzü birden az; kim sayarsa cennete girer." {cite:sahih-muslim}.
 
 ## İnsanların hayatında
-Doğrular arasında: Rabia Al-Adawia, yalnızca Tanrı sevgisiyle yaptığı dualarla tanınıyordu ve miras olarak Rabbini en içten sevgiyle seven bir hizmetkâr örneği oldu. {cite:khulasat-al-siyar}
+Doğrular arasında: Rabi'ah al-Adawiyah, yalnızca Allah'ı seven dualarıyla hatırlanır; bu da onu gelenekte Rab'bini içtenlikle seven bir hizmetkâr karakteri yapar. {cite:khulasat-al-siyar}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta 'Al-Wadud' adı sevgi aşığı, peygamberlerini, elçilerini ve takipçilerini seven ve kendisini seven kişi olarak tanımlanır. Bunu, El-Kayyim ve El-Seydi'nin oğlu El-Baghavi'den alıntılar ve onun Allah'ın sabit isimleri arasında olduğunu söyler, ancak En Güzel İsimler hakkında yazanların çoğu onu anmıştır {cite:islamenc 104/1603}.
+
+Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-11-90|11:90]]، [[passage/quran-85-14|85:14]] {cite:islamenc 104/1603}.

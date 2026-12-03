@@ -2,10 +2,14 @@
 id: person/al-banani-abd-al-rahman
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-banani-abd-al-rahman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-banani-abd-al-rahman.md}
 ---
 ## Ringkasan
-Abd al-Rahman ibn Jad Allah al-Banani adalah seorang ulama dari Levant, yang dikaitkan dengan 'Banan,' sebuah desa di Levant. Ia meninggal pada tahun 1198 H (1783 M). {cite:mawsuat-a3lam-ulama-adaba}
+عبد الرحمن بن جاد الله البناني المغربي، فقيه أصولي، قدم مصر وجاور بالأزهر. نسبته إلى بنانة، وهي من قرى المنستير بإفريقية. {cite:al-aalam vol. 3 p. 302}
 
-Informasi museum tentang biografinya tidak menyebutkan hal lain, dan sumber tambahan diperlukan. Tanggal kematiannya dicatat dari satu sumber, sehingga sumber kedua diperlukan.
+## مؤلفاته
+له «حاشية على شرح المحلى» في أصول الفقه، في جزأين، وهي مطبوعة. {cite:al-aalam vol. 3 p. 302}
+
+## وفاته
+يجعل الزركلي وفاته سنة 1198هـ ⁦(1784م)⁩ دون ذكر لمولده. {cite:al-aalam vol. 3 p. 302}

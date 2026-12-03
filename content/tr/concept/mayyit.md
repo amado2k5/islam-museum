@@ -2,8 +2,8 @@
 id: concept/mayyit
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/mayyit.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/mayyit.md}
 ---
 ## Tanım
 Dilbilimde 'ölü' 'kim vefat etti' anlamına gelir ve 'mayt' ile 'mayt' aynı anlama gelir. 'Al-mitt' shadda ile 'ölü' olarak kabul edilir, 'mayt' değil. Terminolojide, 'mayt' vefat eden kişidir, yaşayan ise hayatla karakterize edilen kişi onun zıttıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15380} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15381}
@@ -55,3 +55,6 @@ Hanafilerin çoğu, ölü kişinin dökülen kanla kirli olduğunu savunur ve on
 
 ## Ölülerle Yaşayanlar Arasındaki Mücadele
 Fıhiller, su birine aitse, ona daha fazla hak kazandığı konusunda hemfikirdir. Eğer caiz ise, Hanafiler cenabah (janab), yeni yenilenen ve ölü arasında ayrım yapar. Malikilerde ölüler, yaşayan hadis âlimlerinden önceliklidir ve Şafii'lere göre, su izinliyse ölen tercih edilir çünkü bu arınmanın sonudur. Ahmad'dan bir rivayette, yaşayan tercih edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15392} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15393}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, yerine getirilmesi gereken en büyük haklar arasında vefat edenlerin hakları olduğu ve ölenin Müslümanlar üzerindeki hakları arasında okuma, yıkanma, kefenle örtme, üzerine dua etme, defnedilme, taziyeler, vasiyetini yerine getirme ve borçlarını kapatma girişiminde bulunma yer aldığı belirtilir. {cite:islamenc 114/22444}

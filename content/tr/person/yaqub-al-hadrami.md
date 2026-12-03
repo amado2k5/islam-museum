@@ -2,17 +2,20 @@
 id: person/yaqub-al-hadrami
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/yaqub-al-hadrami.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/yaqub-al-hadrami.md}
 ---
 ## Özet
 
-Ebu Muhammed Yakub ibn İshak ibn Zeyd ibn Abdullah ibn Ebu İshak el-Hadrami, onların azatlı kölesi, el-Basri, [[person/abu-amr-ibn-al-ala|Ebu Amr ibn el-Ala'dan sonra Basra'nın önde gelen Kur'an okuyucusu]] ve "el-Naşr" dizilimindeki on kanonik okumadan dokuzuncusunun yazarıdır. Hicri 205 yılında seksen sekiz yaşında vefat etmiş olup, uzun yıllar Basra camisinin imamı olarak görev yapmıştır. {cite:nashr-dahman-damascus-1345-v1 p. 196}
+Ebu Muhammed Ya'qub ibn İshaq ibn Zayd ibn Abdullah ibn Abi İshaq el-Hadrami özgür bırakılmış efendileri el-Basri, Basra İmamı, ezetten sonra [[person/abu-amr-ibn-al-ala|Ebu Amr bin el-Alaa]] On kişi arasında 'El-Nashr' sırasıyla dokuzuncu sivitin yazarıydı. 205 Hicri yılında, seksen sekiz yaşında vefat etti ve uzun yıllar Basra Camii'nin imamı olarak görev yaptı. {cite:nashr-dahman-damascus-1345-v1 p. 196}
 
-## Onun desteği
+## Belge
 
-O, Ebu el-Mundhir Selam ibn Süleyman el-Tavil'e, Şihab ibn Şerif'e, Ebu Yahya Mehdi ibn Maymun'a ve Ebu el-Eşhab Cafer ibn Hayyan el-Ataridi'ye okumuştur. Ayrıca Ebu Amr'ın kendisine de okuduğu söylenir. {cite:nashr-dahman-damascus-1345-v1 p. 196} Selam, Asim'e [[person/asim-ibn-abi-al-najud|ve]] Ebu Amr'a okumuş, Ebu el-Eşhab da Ebu Raja' İmran ibn Malhan el-Ataridi'ye okumuş ve Ebu Raja' da Peygamber'in rivayetiyle [[person/abu-musa-al-ashari|Ebu Musa el-Eş'ari'ye okumuştur]]. İbn el-Cezari bu rivayet zincirini en yüksek sahihlik ve güçte olarak tanımlamıştır. {cite:nashr-dahman-damascus-1345-v1 p. 196}
+Ebu el-Mundhir Salam bin Süleyman el-Tawil, Şihab ibn Şerif, Ebu Yahya Mehdi bin Maymun ve Ebu el-Eşhab Ca'far bin Hayyan el-Atradi'nin yanında eğitim aldı. Kendisinin de Ebu Amr'in yanında eğitim aldığı söylenir. {cite:nashr-dahman-damascus-1345-v1 p. 196} Ve barış okudu [[person/asim-ibn-abi-al-najud|Asim]] ve Ebu Amr ile Ebu Eşhab, Ebu Raja' İmran bin Milhan el-Atardi'nin yanında eğitim aldı ve Ebu Raca da ona okudu. [[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]] Peygamber'den; İbn el-Cezeri bu zinciri son derece gerçek ve yüce olarak tanımlar. {cite:nashr-dahman-damascus-1345-v1 p. 196}
 
-## Onun statüsü ve ondan ders alanlar
+## Statüsü ve kimler ondan aldı
 
-İbn el-Cezeri, Ebu Hatim el-Sijistani'den, harfler, okunuş farklılıkları, sebepleri, düşünce ekolleri ve gramer ekolleri konusunda gördüğü en bilgili kişi olduğunu rivayet etmiştir. Ayrıca el-Dani'den, Ebu Amr'dan sonra Basralıların çoğunun onun okunuşunu takip ettiğini, Basra'daki caminin imamının sadece Yakub'un okunuşuna göre okuduğunu ve Basra'daki caminin imamlarının el-Dani'nin hocalarının zamanına kadar onun okunuşunu takip ettiğini bildirmiştir. {cite:nashr-dahman-damascus-1345-v1 p. 197} İki ünlü ravisi [[person/ruways-muhammad-ibn-al-mutawakkil|Ruveys]] ve [[person/rawh-ibn-abd-al-mumin|Ravh'tır]]. {cite:nashr-dahman-damascus-1345-v1 p. 196}
+İbn el-Cezeri, Ebu Hatim el-Sijaseri'den, mektupları, okuma farklılıklarını, nedenlerini, okullarını ve dilbilgisi okullarını görenler arasında en bilgili kişinin kendisi olduğunu bildirmiştir. El-Dani, Ebu Amr'den sonra çoğu Besranının onun tarafında olduğunu, Basra'daki cami imamının sadece Ya'qub okumasına göre okunduğunu ve Basra'daki cami imamlarının el-Dani'nin öğretmenleri zamanına kadar onun okumalarını takip ettiğini belirtmiştir. {cite:nashr-dahman-damascus-1345-v1 p. 197} Ve ünlü anlatıcıları [[person/ruways-muhammad-ibn-al-mutawakkil|Royce]] و [[person/rawh-ibn-abd-al-mumin|Eve git]]. {cite:nashr-dahman-damascus-1345-v1 p. 196}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, Ya'qub'u on saygın şiviteden biri olarak Ebu Muhammed Ya'qub bin İshaq al-Hadrami olarak tanımlar ve mektupları, Kur'an'daki farklılıkları, mantığı ve içindeki dilbilgisi okullarını anlayanlar arasında en bilgili olan Ebu Hatim el-Sijistani'yi alıntılar. Onu dindar, dindar ve zazevi olarak tanımlar {cite:islamenc 108/10416}.

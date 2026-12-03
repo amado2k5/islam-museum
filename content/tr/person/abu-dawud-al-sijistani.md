@@ -2,39 +2,42 @@
 id: person/abu-dawud-al-sijistani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/abu-dawud-al-sijistani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-dawud-al-sijistani.md}
 ---
 ## Özet
-Ebu Davud Süleyman bin El-Eşat El-Azdi El-Sijastani, Hadis âlimi [[place/sijistan|Sijistan]] Erkek arkadaş [[work/sunan-abi-dawud|Sunan Abi Davud]], altı kitaptan biri {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. İslam Ansiklopedisi onu 202 Hicri / 817 yılında doğmuş, bilgi arayışı için geniş çapta seyahat eden ve bilgisiyle tanınan bir hadis âlimi olarak tanımlar {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. İki yüz yetmiş beşinci yılda, Shawwal'ın on altısı gününde öldü {cite:tarikh-islam-dhahabi p. 362}, yani Şubat 889 MS {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
+أبو داود سليمان بن الأشعث الأزدي السجستاني محدث [[place/sijistan|سجستان]]، صاحب [[work/sunan-abi-dawud|سنن أبي داود]]، أحد الكتب الستة {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. تصفه دائرة المعارف الإسلامية بأنه محدث وُلد سنة 202هـ/817م، وارتحل كثيراً في طلب العلم، وذاع صيته بعلمه {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. وتوفي في سادس عشر شوال سنة خمس وسبعين ومائتين {cite:tarikh-islam-dhahabi p. 362}، أي فبراير 889م {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
 
-Ansiklopedinin onun hakkındaki makalesi kısadır ve bu sayfa ona ve el-Dhahabi'nin 'İslam Tarihi' adlı biyografisine dayanmaktadır. Makale onun kitabına odaklanmaktadır.
+مقال دائرة المعارف عنه قصير، وتعتمد هذه الصفحة عليه وعلى ترجمته في تاريخ الإسلام للذهبي. ومدار المقال على كتابه.
 
-## Hadis arama yolculuğu
-220 Hicri yılında Bağdat'ta Affan için dua etti ve içeri girdi [[place/basra|Basra]] Usman bin el-Haytham el-Muadhdhin'in Recep'te ölümünden sonra ve Hac sırasında Mekke'de el-Ka'nabi ve Süleyman bin Harb'dan haber aldı {cite:tarikh-islam-dhahabi p. 358}. Yirmi birinci yılda Kufa'ya, yirmi ikinci yılında ise Şam'a girdi. {cite:tarikh-islam-dhahabi pp. 358, 362}, ve Hicaz, Mısır, Levant, sınır, Horasan, Cazire, Halep, Harran ve Hums'taki birçok kişiden haber aldı {cite:tarikh-islam-dhahabi p. 359}, ve Kutteybe ile Horasan'daki İbn Rahvey'den {cite:tarikh-islam-dhahabi p. 359}. Ve katıldım [[person/ahmad-ibn-hanbal|Ahmed ibn Hanbal]] Bir süre onunla kaldı ve soylu dostlarından biriydi {cite:tarikh-islam-dhahabi p. 360}.
+## رحلته في طلب الحديث
+صلى على عفّان ببغداد سنة عشرين ومائتين، ودخل [[place/basra|البصرة]] عقب وفاة عثمان بن الهيثم المؤذن في رجب منها، وسمع بمكة أيام الحج من القعنبي وسليمان بن حرب {cite:tarikh-islam-dhahabi p. 358}. ودخل الكوفة سنة إحدى وعشرين ودمشق سنة اثنتين وعشرين {cite:tarikh-islam-dhahabi pp. 358, 362}، وسمع من خلق كثير بالحجاز ومصر والشام والثغر وخراسان وبالجزيرة وحلب وحران وحمص {cite:tarikh-islam-dhahabi p. 359}، ومن قتيبة وابن راهويه بخراسان {cite:tarikh-islam-dhahabi p. 359}. وتفقّه بـ [[person/ahmad-ibn-hanbal|أحمد بن حنبل]] ولازمه مدة وكان من نجباء أصحابه {cite:tarikh-islam-dhahabi p. 360}.
 
-## Sunan Kitabı
-Sünen Kitabı, Ehl-sünnet'e göre altı temel kitaptan biri olarak kabul edilir {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. Ebu Davud şöyle dedi: Allah'ın Elçisi tarafından beş yüz bin hadis yazdım ve Sünan Kitabı'nda yer alan, dört bin sekiz yüz hadisi seçtim; burada Sahih ve benzerlerinden bahsettim {cite:tarikh-islam-dhahabi p. 360}. Departman aynı rakamları sunmaktadır [[person/ibn-dasa|İbn Dasa]], ve kitapta özgün hadisler, özgün görünenler ve özgün olanlar yer aldığı belirtilir {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. Söylenene göre, onu İmam Ahmad'a sunmuş, Ahmad da onu sevmiştir {cite:tarikh-islam-dhahabi p. 359} {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
+## كتابه السنن
+يُعدّ كتاب السنن من الكتب الستة الأصول عند أهل السنة {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. قال أبو داود: كتبت عن رسول الله خمسمائة ألف حديث، وانتخبت منها ما ضمّنته كتاب السنن، أربعة آلاف وثمانمائة حديث، ذكرت فيه الصحيح وما يشبهه ويقاربه {cite:tarikh-islam-dhahabi p. 360}. وتورد الدائرة الأرقام نفسها عن [[person/ibn-dasa|ابن داسة]]، وتذكر أن الكتاب يضم الأحاديث الصحيحة وما يبدو صحيحاً وما يقارب الصحة {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. ويُقال إنه عرضه على الإمام أحمد فاستحسنه {cite:tarikh-islam-dhahabi p. 359} {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
 
-Kitap, genel Sünnet başlığını taşır ve genellikle Şeriat'ın emrettiği, izin verdiği veya yasakladığı şeyleri ele alır {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
+يحمل الكتاب عنوان السنن العام، ويعالج في الغالب ما أمر به الشرع أو أباحه أو حرّمه {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
 
-## Hadisler üzerine metodolojisi ve gözlemleri
-Ansiklopedi, Ebu Davud'un kitabında ciddi zayıflıklar içeren hadisleri açıkladığını ve eğer bunlar hakkında sessiz kaldığını belirtir, bu gerçektir, bazıları ise diğerlerinden daha gerçek {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. Bu, konuşmalarına sıkça ekleyip değerlerine dair görüşünü netleştirmek için yaptığı gözlemlere atıfta bulunur {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
+## منهجه وملاحظاته على الأحاديث
+تذكر دائرة المعارف أن أبا داود قال أيضاً إنه بيّن في كتابه الأحاديث التي فيها ضعف شديد، وإن ما سكت عنه فهو صالح، وبعضه أصحّ من بعض {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. وهذا يشير إلى الملاحظات التي يضيفها كثيراً إلى أحاديثه ليبيّن رأيه في قيمتها {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
 
-Makale bunu girişle karşılaştırıyor [[person/muslim-ibn-al-hajjaj|Müslüman]] Eleştirideki genel konuları ele alan Sahih için ve Abu Davud'un bu kadar ayrıntılı gözlemleri ilk kez dahil ettiğini, öğrencisinin koleksiyonunda bireysel hadislerin daha sistematik eleştirisinin yolunu açtığını belirtir [[person/al-tirmidhi-muhammad-ibn-isa|El-Tirmidi]] {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. İki Sahih'te bulunmayan adamlardan anlattığını ve ilkesinin, anlatıcıların kesin kanıt olmadıkça güvenilir kabul edildiği yönündeki ilkesini ekliyor {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
+ويقارن المقال ذلك بمقدمة [[person/muslim-ibn-al-hajjaj|مسلم]] لصحيحه التي تناقش مسائل عامة في النقد، ويقول إن أبا داود أول من أورد ملاحظات مفصلة كهذه، ممهداً الطريق إلى النقد الأكثر منهجية للأحاديث المفردة في جامع تلميذه [[person/al-tirmidhi-muhammad-ibn-isa|الترمذي]] {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. ويضيف أنه يروي عن رجال لا يوجدون في الصحيحين، ومبدؤه أن الرواة يُعدّون ثقات ما لم يقم دليل قاطع على إسقاطهم {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
 
-## Kabul ve Roman
-Makale, Abu Sa'id'den anlatıldığı için kitabı büyük övgüyle karşılıyor [[person/ibn-al-arabi-ahmad|İbn el-A'rabi]] Kur'an ve bu kitaptan başka bir şey bilen kimse onun bilgisi için yeterlidir {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. Makale, listede kitabın adı geçmemesi şaşırtıcıdır; oysa dördüncü yüzyılda birçok kişi övmüştür ve sadece Abu Davud'un oğlunun babası olarak anılmaktadır {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
+## القبول والرواية
+ينقل المقال ثناءً كبيراً على الكتاب، فمما يُروى عن أبي سعيد [[person/ibn-al-arabi-ahmad|ابن الأعرابي]] أن من لم يعرف إلا القرآن وهذا الكتاب كفاه علماً {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. ويستغرب المقال أن الفهرست لا يذكر الكتاب، مع ثناء كثيرين عليه في القرن الرابع، وأنه لا يذكر أبا داود إلا بوصفه والد ابنه {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
 
-Bazıları ise bazılarını eleştirdi. O eleştirdi [[person/abd-al-azim-al-mundhiri|Al-Mundhiri]], bunun için Al-Mujtaba, Kayda değer olmayan bazı hadisler adlı kısa bir özet yazdı ve ekledi [[person/ibn-qayyim-al-jawziyya|İbn el-Cevziye]] Diğer eleştiriler {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. Makale, kusurlarına rağmen kitabın hâlâ seçkin bir statüye sahip olduğunu belirtiyor {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
+وانتقد بعض المتأخرين شيئاً منه. فقد انتقد [[person/abd-al-azim-al-mundhiri|المنذري]]، الذي وضع له مختصراً سماه المجتبى، بعض الأحاديث التي لا ملاحظة عليها، وزاد [[person/ibn-qayyim-al-jawziyya|ابن الجوزية]] انتقادات أخرى {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. ويخلص المقال إلى أن الكتاب، على ما وُجد فيه من عيوب، لا يزال محتفظاً بمكانة مكرّمة {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
 
-Sünnet birkaç zincir aracılığıyla rivayet edilmiştir ve bazı rivayetlerde başka yerlerde bulunmadığı, en kabul göreninin ise rivayet olduğu söylenir [[person/abu-ali-al-lului|inci]]. Doğu'da onun için birkaç baskı basıldı. {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. Makale ayrıca, 1310 Hicri / 1892 yılında Kahire'de yayımlanan 'Özgün Mektuplar Kitabı' adlı duvar hadislerinde Ebu Davud'un küçük bir mektubuna da dikkat çekmektedir {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
+وقد رُوي السنن من طرق عدة، ويقال إن في بعض الروايات ما لا يوجد في غيرها، وأكثرها قبولاً رواية [[person/abu-ali-al-lului|اللؤلؤي]]. وطُبعت له طبعات عدة في الشرق {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. وينبه المقال كذلك إلى رسالة صغيرة لأبي داود في الأحاديث المرسلة بعنوان كتاب المراسيل، نُشرت بالقاهرة سنة 1310هـ/1892م {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
 
-## Basra'daki yerleşimi
-Prens Ebu Ahmed el-Muvaffaq, Zanj sınavından sonra Basra'yı bilgiyle yetiştirmesini, çocuklarına Sünnet'i anlatmasını ve onlar için bir toplantı düzenlemesini istedi; ilk ikisini kabul etti, üçüncüsünü reddetti ve şöyle dedi: İnsanlar bilgide eşittir {cite:tarikh-islam-dhahabi pp. 361-362}. Ölümüne kadar Basra'yı memleketi yaptı {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. Ansiklopedi, bu yerleşimin muhtemelen bazılarının Sijistani adının bölgeye değil, Basra yakınlarındaki bir köyden türediğine yanlışlıkla varsayılmasının sebebi olduğunu belirtir {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
+## استقراره بالبصرة
+سأله الأمير أبو أحمد الموفق أن ينتقل إلى البصرة ليعمرها بالعلم بعد محنة الزنج، وأن يروي لأولاده السنن، وأن يفرد لهم مجلساً؛ فقبل الأوليين وأبى الثالثة قائلاً: الناس في العلم سواء {cite:tarikh-islam-dhahabi pp. 361-362}. فاتخذ البصرة وطناً حتى وفاته {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}. وتقول دائرة المعارف إن هذا الاستقرار هو على الأرجح سبب ظن بعضهم خطأً أن نسبته السجستاني إلى قرية قرب البصرة بهذا الاسم، لا إلى الإقليم {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
 
 ## OpenITI blogunda çalışır
-Bu yazarın OpenITI blogu, 0275AbuDawudSijistani kimliği altında 6 eseri barındırmaktadır; bunlar arasında: Al-Maraseel, Masa'il al-Imam Ahmad, Abu Dawud al-Sijistani'nin anlatı, Abu Dawud fi Wasf Sunan İnceleme ve Abu Dawood'ın El-Ajri'nin Soruları bulunmaktadır. {cite:openiti-corpus 0275AbuDawudSijistani}
+تحفظ مدونة OpenITI لهذا المؤلف تحت المعرّف 0275AbuDawudSijistani 6 من الأعمال، منها: المراسيل، مسائل الإمام أحمد رواية أبي داود السجستاني، رسالة أبي داود في وصف سننه، سؤالات الآجري لأبي داود. {cite:openiti-corpus 0275AbuDawudSijistani}
 
 ## Biblissima referans dosyasında
-Fransızca referans dosyası Biblissima, bu bayrağı Q15590 kimliği altında, «Sulaymān ibn al-Ašʿaṯ Abū Dāwūd al-Siǧistānī (0817?-0889?)» isim formatında kaydetmektedir., ve format, dosyada belirtilen doğum ve ölüm yıllarını da içermektedir. {cite:biblissima Q15590}
+يسجل ملف الاستناد الفرنسي Biblissima هذا العَلَم تحت المعرّف Q15590 بصيغة الاسم «Sulaymān ibn al-Ašʿaṯ Abū Dāwūd al-Siǧistānī (0817?-0889?)»، وتتضمن الصيغة سنتي الميلاد والوفاة كما يوردهما الملف. {cite:biblissima Q15590}
+
+## İslami İçerik Ansiklopedisi'nde
+تذكر البطاقة أنه سليمان بن الأشعث بن إسحاق الأزدي السجستاني صاحب السنن، من شيوخ الترمذي وتلاميذ أحمد، وُلد سنة 202 وتوفي سنة 275، ومن مصنفاته المراسيل والقدر {cite:islamenc 108/10191}.

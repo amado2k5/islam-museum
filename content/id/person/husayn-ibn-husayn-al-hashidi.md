@@ -2,12 +2,12 @@
 id: person/husayn-ibn-husayn-al-hashidi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/husayn-ibn-husayn-al-hashidi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/husayn-ibn-husayn-al-hashidi.md}
 ---
 
-## Ringkasan
-Penceramah Qarmatia di Najran, menurut narasi Al-Qur'an dari Hashid dan klien Umayyah, menetap di desa Rajla' di Najran dan tidak ditemukan ketika rumahnya dikepung pada tahun 294 H.
+## Ikhtisar
+Dalam catatan buku, Al-Mubashir al-Qarmati di Najran: seorang pria dari Hashd dan agen Umayyah, tinggal di desa Rajlah di Najran. Ia tidak ditemukan di rumahnya saat dikepung pada tahun 294 H.
 
 ## Detail
-Buku tersebut menyebutkan bahwa pengkhotbah Qarmatia adalah Husayn ibn Husayn dari Hashid, klien Umayyah, yang tinggal di sebuah desa di Najran bernama Rijla'. Al-Qasim ibn Muhammad mengelilinginya tetapi tidak menemukannya di rumahnya. Buku tersebut mencantumkan gerakan Qarmatia di Yaman sejak 291 H dalam catatan kaki, dan tidak menyebutkan tanggal lahir atau kematiannya.
+Buku ini menyebutkan nama misionaris Qarmatia bernama Hussein ibn Husayn, seorang Hashid dan agen Umayyah, yang tinggal di desa Rajlah di Najran. Al-Qasim mengepung rumahnya tetapi tidak menemukannya di sana. Catatan kaki merujuk pada sejarah gerakan Qarmatian di Yaman pada tahun 291 H. Buku ini tidak menyebutkan tanggal lahir atau kematian.

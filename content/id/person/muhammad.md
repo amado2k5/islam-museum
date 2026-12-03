@@ -2,8 +2,8 @@
 id: person/muhammad
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/muhammad.md}
 ---
 
 ## Ringkasan
@@ -206,3 +206,6 @@ Sheikh menyebutkan sebuah hadits yang menyatakan bahwa dua hal itu adalah bimbin
 ## Dari pelajaran Sheikh Omar Abdul Kafi: Penjelasan Kitab Manfaat (Episode 8)
 
 Sheikh menyebutkan bahwa setiap kali Nabi berbicara dengan seseorang, ia akan memberikan wajahnya kepada semua orang, dan ketika berbicara dengan orang-orang, ia memberikan tatapan mereka agar setiap orang berpikir bahwa tidak ada yang akan dipuji kecuali olehnya. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep08 00:48:00} ⁦(needs_source: صياغة التسجيل مضطربة)⁩
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan garis keturunannya kepada Adnan, keturunan Ismail ibn Ibrahim, menggambarkannya sebagai Segel Para Nabi dan Rasul, Abu al-Qasim, yang dikirim Allah sebagai rahmat kepada dunia. Kartu tersebut menyebutkan bahwa ia dikirim ke Mekah pada usia empat puluh tahun dan tinggal di sana selama tiga belas tahun, lalu bermigrasi ke Madinah, di mana ia tinggal selama sepuluh tahun dan meninggal pada tahun ke-11 Hijrah. {cite:islamenc 108/10387}

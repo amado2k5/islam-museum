@@ -2,16 +2,16 @@
 id: person/kilab-ibn-murrah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/kilab-ibn-murrah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/kilab-ibn-murrah.md}
 ---
 
 ## Özet
-Ebu Kusay ve Zuhrah; Qusey bebekken öldü, bu yüzden annesi Fatimah bint Sa'd onunla Yemen'e gitti ve orada büyüdü, genç yaşta Mekke'ye döndü. Zuhrah ibn Kilab arasında Zuhrah'ın oğulları vardır; bunlar arasında Peygamber'in annesi Amina bint Wahb, Abdurrahman ibn Awf, Sa'd ibn Ebi Wakkas {cite:mubarakpuri-raheeq p.48-49} {cite:ibn-hisham-sira 1/1-4} {cite:isaba} vardır.
+El-Kusey ve El-Zahra'nın babası; bebekken öldü, bu yüzden annesi Fatimah bint Sa'd onu Yemen'e götürdü ve orada büyüdü, genç yaşta Mekke'ye dönene kadar orada kaldı. Zehra ibn Kilab'dan Banu Zuhra geldi — Amin bint Vahb'in ailesi, Peygamber Abdurrahman ibn Awf ve Sa'd ibn Abi Wakkas'ın annesi {cite:mubarakpuri-raheeq p.48-49} {cite:ibn-hisham-sira 1/1-4} {cite:isaba}.
 
-## Soy ağacındaki yeri
-Köpeklerin soyundan gelenler iki eve ayrılmıştır: Peygamber'in ve Emevi evlerinin bulunduğu Qusay evi ve Peygamber'in annesi ile kıdemli sahabeleri barındıran Zehra evi {cite:isaba}.
+## Soy içindeki statüsü
+Kalab'ın soyundan gelenler iki eve ayrılmıştır: Peygamber ve Umeyye soyunu taşıyan Bayt al-Qusayy ve Peygamber'in annesi ile büyük sahabelerini içeren Bayt al-Zahra. {cite:isaba}.
 
 ## Genç ziyaretçiler için
-Kilab ibn Murrah, soybilim alimleri tarafından kabul edilen yeminde Peygamber'in atalarından biriydi; Adnan'dan Abdullah ibn Abd al-Muttalib'e kadar.
+Kilab bin Murrah, soybilimciler arasında kabul edilen bölümde Peygamber'in atalarından biridir; Adnan'dan Abdullah ibn Abdül-Muttalib'e kadar.
 

@@ -2,14 +2,14 @@
 id: concept/canon-preparing-a-reluctant-patient-for-vomiting
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/canon-preparing-a-reluctant-patient-for-vomiting.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/canon-preparing-a-reluctant-patient-for-vomiting.md}
 ---
 ## Özet
-İbn Sina, kusmayı sevmeyen ve kusması gerekenlere önce hazırlanıp geri dönmelerini, yiyeceklerinin yumuşatmasını, şişmanlaştırmasını ve tatlandırmasını, egzersizden dinlenmesini önerir. Sonra yağları ve yağları içirip boşalmadan önce iyi beslemeleri gerektiğini belirtir {cite:canon-ibn-sina-print-v1 p.285}.
+Kusmayı sevmeyen ve kaçınılamayanlara İbn Sina önce öğütmenin hazırlanıp alışılmasını, yumuşatılmasını, yiyeceğini zenginleştirip tatlandırmayı, egzersizden sonra dinlendirilmesini, ardından yağ ve yağların şarap ve iyi yiyeceklerle birlikte verilmesini önerir {cite:canon-ibn-sina-print-v1 p.285}.
 
-## Yapılandırma
-Kusmak istemeyen ve kusmak zorunda olanlar için: doktor önce hazırlar, pekiştirir, yiyeceklerini yumuşatır, tatlandırır, spordan uzaklaştırır, ardından içecekle birlikte yağ ve yağ verirler {cite:canon-ibn-sina-print-v1 p.285}.
+## Hazırlık
+Kusmayı sevmeyen ama kusmayı sevmeyenler için: doktor önce kusmayı hazırlayıp alıştırır, yiyeceklerini yumuşatır, yağlı ve tatlı yapar, egzersizden dinlenmelerine izin verir, ardından kusmuk kullanır ve yağ ile yağ ile şarap verir. {cite:canon-ibn-sina-print-v1 p.285}.
 
-## Boşalmadan önce yiyecek
-Boşalmadan önce iyi yiyecekler verir, özellikle kusmak zorsa, çünkü kusmayacaklar ve doğa onları alt etmiş olabilir; iyi yiyeceklerle çürüme, kötü yiyecekle çürümekten iyidir {cite:canon-ibn-sina-print-v1 p.285}.
+## Üreme öncesi besin
+Kusmadan önce iyi mama verin, özellikle kusmak zorsa. Kusmayı başaramayabilirler ve doğa onları alt edebilir; iyi yiyecekle çözülmek, kötü yiyecekle çözülmekten iyidir. {cite:canon-ibn-sina-print-v1 p.285}.

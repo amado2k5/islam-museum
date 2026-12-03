@@ -2,16 +2,16 @@
 id: concept/jadhwar
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/jadhwar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/jadhwar.md}
 ---
 
 ## Alam dan Pilihan
-Esensi: Potongan yang menyerupai Zarrawand, lebih halus, kuat, dan lebih baik, tumbuh bersama Beech dan tanaman Beech melemah di sekitarnya {cite:canon-ibn-sina-print-v1 p.429}. Catatan kaki editor menyebutkan bahwa pengucapannya berasal dari bahasa Sanskerta dan nama ilmiahnya, tetapi ini tidak digunakan di sini {cite:canon-ibn-sina-print-v1 p.429}.
+Potongan seperti zaravand, lebih lembut dan dengan kekuatan yang sama, lebih baik dari mereka; mereka tumbuh bersama bish dan melemahkan bish di sampingnya. {cite:canon-ibn-sina-print-v1 p.429}. Catatan kaki editor merujuk pada asal-usul Sanskerta dan nama Latin, yang tidak digunakan di sini.
 
 ## Kata kerja dan Properti
-Ibn Masarjuyeh mengatakan bahwa dalam tindakannya ia mirip Drunj, tetapi ia lebih lemah darinya. Penulis mengkritik: Jika maksudnya adalah jaddwar lebih lemah, maka penuturnya salah; tetapi jika maksudnya adalah Drunj lebih lemah, itu tidak mustahil; tidak ada narasi dari Ibn Masarjuyeh mengenai hal ini {cite:canon-ibn-sina-print-v1 p.429}.
+Ibn Masrajuya menyebutkan bahwa jadwar bekerja seperti drang tetapi lebih lemah. Penulis membantah ini: jika itu berarti jadwar lebih lemah, maka klaim itu salah; dan jika berarti drang lebih lemah, maka hal ini mungkin; dan tidak ada laporan dari Ibn Masrajuyeh yang mendukung analogi ini {cite:canon-ibn-sina-print-v1 p.429}.
 
 ## Manfaat oleh Anggota
-Racun: Ini adalah penawar semua racun dari ular, bis, dan lainnya {cite:canon-ibn-sina-print-v1 p.429}.
-Substitusi: Penggantinya dalam penawar adalah Zarnbad {cite:canon-ibn-sina-print-v1 p.429}.
+Racun: merupakan bagian dari theriac melawan semua racun, termasuk ular dan belah {cite:canon-ibn-sina-print-v1 p.429}.
+Pengganti: Zarnabad adalah alternatif dalam buku di Theriac {cite:canon-ibn-sina-print-v1 p.429}.

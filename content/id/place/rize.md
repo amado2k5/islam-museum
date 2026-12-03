@@ -2,11 +2,11 @@
 id: place/rize
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/rize.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/rize.md}
 ---
-## Ringkasan
-Riza adalah sebuah kota di Turki dan ibu kota provinsi Rize, terdaftar sebagai tempat tinggal Institut Arkeologi Jerman. {cite:idai-gazetteer 2238326}
+## Ikhtisar
+Rizi adalah sebuah kota yang terletak di pesisir Laut Hitam di Turki dan merupakan ibu kota Provinsi Rizi. Kota ini telah terdaftar sebagai tempat berpenduduk oleh Institut Arkeologi Jerman. {cite:idai-gazetteer 2238326}
 
 ## Dalam katalog Institut Arkeologi Jerman
-Katalog Institut Arkeologi Jerman mencatat situs ini dengan nomor 2238326 'Rize,' yang mengklasifikasikannya sebagai tempat berpenduduk, dan asal-usulnya dalam hierarki administratif adalah provinsi Rize. Nama-namanya meliputi 'Rizeh,' 'Rhizus,' 'Ριζούντα' dalam bahasa Yunani, dan 'Rize' dalam bahasa Arab. Katalog ini mengaitkannya dengan angka 740483 dalam Geumimes dan dengan angka 857297 di Pleiades. {cite:idai-gazetteer 2238326}
+iDAI.gazetteer dari Institut Arkeologi Jerman mencantumkan tempat ini dengan nomor 2238326 dengan nama pilihan 'Rysi' dan diklasifikasikan sebagai tempat berpenduduk; induknya dalam hierarki adalah unit administratif Kabupaten Rize. Di antara nama-nama yang tercatat oleh 'Rize' adalah 'Ryzès,' 'Ριζούντα' (dalam bahasa Yunani), dan 'Rize (dalam bahasa Arab). Tempat ini dikaitkan dengan nama Geonymus nomor 740483 dan Pleiades nomor 857297. {cite:idai-gazetteer 2238326}

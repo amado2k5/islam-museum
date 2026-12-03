@@ -2,8 +2,8 @@
 id: person/rafi-ibn-khadij
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/rafi-ibn-khadij.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/rafi-ibn-khadij.md}
 ---
 
 ## Ringkasan
@@ -20,3 +20,6 @@ Narasi Ibn Shaheen diceritakan bahwa ia terkena panah pada hari Uhud, dan Nabi b
 
 ## Kematiannya
 menyelesaikan [[place/medina|Kota]] Hingga operasinya dibatalkan pada tahun pertama 74 H, dan ia meninggal pada usia delapan puluh enam tahun, seperti yang dikatakan Al-Waqidi {cite:ibn-hajar-isaba p.446}. Ibn Hajar menjawab bahwa telah ditetapkan bahwa Ibn Umar memimpin shalat untuknya, dan bahwa Ibn Umar berada di Mekah pada awal tahun 74 H setelah pembunuhan Ibn al-Zubayr. Mungkin Rafi' tertunda sampai Ibn Umar tiba di Madinah, atau meninggal pada tahun 73 H sebelum Ibn Umar melaksanakan Haji. {cite:ibn-hajar-isaba p.446}. Yahya ibn Bukayr berkata: Ia meninggal pada awal tahun 73 H. Al-Bukhari berkata: Ia meninggal pada masa Muawiyah, dan ia adalah sumber yang dapat dipercaya menurut Ibn Hajar. Ibn Qani' mencatatnya pada tahun 59 H {cite:ibn-hajar-isaba p.446}.
+
+## Dalam Ensiklopedia Konten Islam
+Kartu itu menyatakan bahwa ia adalah seorang Ansari dari Awsi, yang dipersembahkan kepada Nabi pada hari Badr dan ia merendahkannya, dan ia diberi izin untuk Uhud sehingga ia menyaksikannya dan apa yang terjadi setelahnya. Ia memiliki narasi, dan kematiannya bertanggal 74 {cite:islamenc 108/10170}.

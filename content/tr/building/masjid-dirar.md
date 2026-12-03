@@ -2,21 +2,24 @@
 id: building/masjid-dirar
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/building/masjid-dirar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/building/masjid-dirar.md}
 ---
 ## Özet
-İbn İshak adında on iki adamın yaptırdığı bir cami, Peygamber Tebük'e gitmeye hazırlanırken ondan bu camide namaz kılmasını rica etmiş ve Peygamber de dönüşüne kadar namazı ertelemiştir. Daha sonra, bu haber Zülvan'da kendisine ulaştığında, camiyi yıktırıp yakılmasını emretmiştir. {cite:ibn-hisham-saqqa 4/173-174}
+İbn İshaq adında on iki adam tarafından inşa edilen bir cami, Peygamber'e Tabuk'a hazırlanırken orada namaz kılmasını istediler, ancak Peygamber dönüşlerini erteledi. Sonra Dhu Awwan'dan haberi alınca caminin yıkılmasını ve yakılmasını emretti. {cite:ibn-hisham-saqqa 4/173-174}
 
 ## İnşaatçılar ve Talep
-İbn İshak, onu inşa edenlere [[group/builders-of-masjid-al-dirar|Mescidin Sahabeleri]] adını verdi ve sayıları on iki erkekti. {cite:ibn-hisham-saqqa 4/174} Peygambere orada namaz kılmak için yaptıkları istek [[event/masjid-al-dirar-builders-ask-the-prophet-to-pray|istek olayı]] nda zikredilmiştir. {cite:ibn-hisham-saqqa 4/173}
+İbn İshaq onu inşa edenlerin adını verdi [[group/builders-of-masjid-al-dirar|Cami sahipleri]] Sayıları on iki kişidir. {cite:ibn-hisham-saqqa 4/174} Ve peygambere bu duada dua etmesi için sordukları soru şöyle [[event/masjid-al-dirar-builders-ask-the-prophet-to-pray|Sipariş Etkinliği]]. {cite:ibn-hisham-saqqa 4/173}
 
-## yıkım
-Peygamber, onun yıkılıp yakılmasını emretti ve bu, Malik bin el-Dukhsham ve Ma'n bin 'Adi tarafından gerçekleştirildi ve onun hikayesi [[event/demolition-of-masjid-al-dirar|Yıkım Olayı]]'nda anlatılmaktadır. {cite:ibn-hisham-saqqa 4/174}
+## Yıkım
+Peygamber, evin yıkılması ve yakılmasını emretti, Malik ibn al-Dakhşam ve Ma'n ibn 'Adi bunu gerçekleştirdi ve rapor verdi [[event/demolition-of-masjid-al-dirar|Yıkım Olayı]]. {cite:ibn-hisham-saqqa 4/174}
 
 ## İsim
-İbn İshak, inşaatçıların “Uyumsuzluk” camisini Huzam bin Halid’in evinden çıkardıklarını belirtiyor; bu nedenle iki isim anlatı bağlamında tek bir binaya atıfta bulunuyor gibi görünüyor ve aralarındaki bağlantı müzenin metindeki ifadeyi okumasından kaynaklanıyor (needs_source). {cite:ibn-hisham-saqqa 4/174}
+İbn İshaq, inşaatçıların 'El-Şiqaq' camiisini Hadham bin Halid'in evinden çıkardıklarını belirtir; böylece iki isim roman bağlamında tek bir bina için geçer ve bunları müzenin metni okuması birbirine bağlayır (needs_source). {cite:ibn-hisham-saqqa 4/174}
 
 ## Kaynak ve hemşirelik notları
-- Dize şöyle diyor: Kitap, başlangıcıyla yetiniyor ve ardından "hikayenin sonuna" (s. 174) geçiyor; müze ise bu ifade içinde 9:107 ve 9:108 ayetlerini açıkça birbirine bağlamış.
-- Caminin konumu metinde belirtilmemiştir.
+- Ayet: Kitap sadece onu açar ve ardından "hikayenin sonuna" kadar (s. 174); müze, ifadede 9:107 ve 9:108'i açıkça ilişkilendirir.
+- Caminin yeri metinde belirtilmemiştir.
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, Dirar Camii'nin Peygamber zamanında Medine'de inşa edilmiş bir cami olarak tanımlanır. Adının Tevbe suresinde geçtiğini ve münafıkların onu Kube Camii'ne zarar vermek, müminleri bölmek ve Allah ile Elçisi ile savaşanları beklemek amacıyla inşa ettiklerini belirtir. Peygamber, Tabuk Savaşı'ndan sonra yakılıp yok edilmesini emretti, bugün hiçbir iz kalmadığını belirtti. Mescid, Peygamber Camii ile Kube Camii arasındaki yoldaydı. {cite:islamenc 103/5333}.

@@ -2,8 +2,21 @@
 id: place/hisn-bishr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/hisn-bishr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/hisn-bishr.md}
 ---
-## Özet
-Bishr Kalesi, Biskra'nın eserlerinden hareketli bir kaledir ve Al-Idrisi tarafından binaları olan güzel bir kale olarak tanımlanır. Konstantin'e yaklaşık dört gün uzaklıktadır. {cite:nuzhat-al-mushtaq-2002 p.270}
+
+## الخلاصة
+حصن بشر قلعة عامرة من أعمال بسكرة، في ذاتها حصن جليل ومعقل جميل وله عمارات هي الآن في أيدي العرب، بينها وبين بجاية أربعة أيام وهي إلى قسنطينة أقرب وبينهما مرحلتان.
+
+## Konum ve bağlam
+ترد في نزهة المشتاق في وصف بلاد إفريقية، بعد كلام على قبائل كتامة الساكنة بجهة القل وبأجبالها المتصلة بأقاليم قسنطينة، وقبل ذكر حصن بلزمة القريب من قسنطينة.
+
+## Metinlerde
+يقول الإدريسي: «وأما حصن بشر فهو قلعة عامرة من أعمال بسكرة وهو في ذاته حصن جليل ومعقل جميل وله عمارات هي الآن في أيدي العرب وبينها وبين بجاية أربعة أيام وهي إلى قسنطينة أقرب وبينهما مرحلتان» {cite:nuzhat-al-mushtaq-2002 p. 270}.
+وقبلها يصف حصناً آخر قريباً من قسنطينة: «وبمقربة من قسنطينة حصن يسمى بلزمة وبينهما يومان وهو حصن لطيف وفي أهله عزة ومنعة ولها ربض وسوق وبها آبار طيبة وماؤها أيضا غدق وهو في وسط فحص أفيح وبناؤه الحجارة الكبار القديمة ويذكر أهل تلك الناحية أنه من أيام السيد المسيح» {cite:nuzhat-al-mushtaq-2002 p. 270}.
+
+## ملاحظات للمحققين
+- خلاصة السجل تقول إن حصن بشر «يبعد عن قسنطينة نحو أربعة أيام»؛ في النص أربعة الأيام إلى بجاية وحصن بشر أقرب إلى قسنطينة بمرحلتين — يحتاج الملخص إلى تصحيح.
+- ملاحظة السجل الجغرافية تجعل الحصن في «شمال سوريا/الجزيرة»؛ سياق النص صريح أنه من أعمال بسكرة في إفريقية — يحتاج تحققاً جغرافياً عاجلاً.

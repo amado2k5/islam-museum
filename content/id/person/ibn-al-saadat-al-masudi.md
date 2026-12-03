@@ -2,11 +2,11 @@
 id: person/ibn-al-saadat-al-masudi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-al-saadat-al-masudi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibn-al-saadat-al-masudi.md}
 ---
 ## Ringkasan
-Abu Abdullah Muhammad ibn Abi al-Sa'adat Abd al-Rahman ibn Muhammad ibn Mas'ud Taj al-Din Ibn al-Sa'adat, dikenal sebagai al-Muhadhadibi; ahli hukum Shafi'i, Sufi, tokoh sastra dari Khorasani al-Marwadi, mendedikasikan dirinya pada maqamat Hariri, menjelaskannya dan secara mendalam di dalamnya, mencakup niatnya dengan cara yang tidak dapat dilakukan orang lain. Buku ini diterbitkan dalam lima volume besar, tidak ada komentator buku ini yang mencapai tingkat ini atau bahkan setengahnya. Ini adalah buku yang dikenal luas dan diterbitkan secara luas. {cite:wafayat-ayan}
+Abu Abdullah Muhammad ibn Abi al-Sa'da Abd al-Rahman ibn Muhammad ibn Mas'ud, Taj al-Din ibn al-Sa'adat, dikenal sebagai ulama hadis; ahli hukum Shafi'i, Sufi, ulama sastra Khorasan, dan Maru al-Rawd — mendedikasikan dirinya pada kitab sutra dan menjelaskannya secara mendalam, termasuk niatnya yang tidak pernah dilakukan orang lain, hingga ia mencapai lima jilid besar yang belum pernah dicapai komentator manapun, bahkan setengahnya belum pernah dicapai oleh komentator manapun. Ini adalah karya yang terkenal dan melimpah. {cite:wafayat-ayan}
 
-## kedekatan
-Ia tinggal di Damaskus dalam Khanqah Sumaysatiyya, dan orang-orang belajar darinya; ketika Salah al-Din memasuki Aleppo pada tahun 579 H, ia mengambilnya dari perpustakaan tempat ia menulisnya. {cite:wafayat-ayan}
+## Kediamannya
+Ia tinggal di Damaskus dalam Khanqah Sumistia bersama orang-orang yang telah mengambil darinya; dan ketika Salah al-Din memasuki Aleppo pada tahun 579, ia mengambilnya dari perpustakaannya. {cite:wafayat-ayan}

@@ -2,15 +2,20 @@
 id: concept/asma-al-ghaffar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-ghaffar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-ghaffar.md}
 ---
 
 ## Özet
-El-Ghaffar: En Bağışlayan, En Bağışlayıcı, En Bağışlayan Hizmetkarlarının günahlarını, ne kadar büyük olursa olsun. Bu, El-Tirmidi tarafından Ebu Hureyre'nin hadislerinde {cite:jami-al-tirmidhi} bahsedildiği üzere, Allah'ın En Güzel İsimleri listesinde 14. addır; İbn Kayyim el-Cevziyyah bu isimleri açıklamak için Jala al-Afham {cite:jala-afham-ibn-qayyim} adlı eserinde bir bölüm ayırmıştır.
+El-Ghaffar: Bir hizmetin günahları, ne kadar büyük olursa olsun, en affedilen, merhametli ve affedici olanlardır. Bu, el-Tirmidi tarafından Ebu Hureyre'nin hadislerinde belirtilmiştir {cite:jami-al-tirmidhi} Belirtildiği gibi, bu isim Allah'ın en güzel isimleri listesinde on dördüncü isimdir; İbn Kayyim al-Jawziyyah bu isimleri Celal el-Afham'da açıklamıştır. {cite:jala-afham-ibn-qayyim} Eserinde şu başlıklı bir bölüm ayırdı:
 
 ## Kur'an'da
-İsim, şu ayetlerde geçer: [[passage/quran-38-66|38:66]], [[passage/quran-39-5|39:5]], 40 [[passage/quran-40-42|:42]].
+İsim aşağıdaki dizelerde geçer: [[passage/quran-38-66|38:66]], [[passage/quran-39-5|39:5]], 40 [[passage/quran-40-42|:42]].
 
-## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+## yıllık
+Ebu Hureyre'nin hadisinde şöyle rivayet edilir: "Allah'ın doksan dokuz adı vardır, bir isim hariç, yüzlerce; kim sayarsa, cennete girer." {cite:sahih-muslim}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta "Al-Ghafir - Al-Ghaffar" adı olarak tanımlanır; bu isim kullarını günahlarının kötülüğünden koruyan, onları cezalandırmayan ve üzerlerine gösterdiği merhamet ve merhamet perdesini ortaya çıkarır. Kartta İbn Teymiyye, İbn al-Kayyim ve al-Sa'di'den alıntı yapılır ve bunun Allah'ın yerleşik isimleri arasında yer aldığını, ancak En Güzel İsimler hakkında yazanların çoğunun bahsettiği belirtilir {cite:islamenc 104/1565}.
+
+Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-42-5|42:5]]، [[passage/quran-15-49|15:49]]، [[passage/quran-42-23|42:23]] {cite:islamenc 104/1565}.

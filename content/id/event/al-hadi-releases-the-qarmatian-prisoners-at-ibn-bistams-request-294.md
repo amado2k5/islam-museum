@@ -2,12 +2,12 @@
 id: event/al-hadi-releases-the-qarmatian-prisoners-at-ibn-bistams-request-294
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/al-hadi-releases-the-qarmatian-prisoners-at-ibn-bistams-request-294.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/al-hadi-releases-the-qarmatian-prisoners-at-ibn-bistams-request-294.md}
 ---
 
-## Ringkasan
-Setelah al-Hadi ibn Bastam menolak membebaskan Ali ibn al-Rabi', ia memanggil para Qarmmatian yang telah ditangkap al-Hadi, membebaskan mereka, dan mengirim utusan Ibn Bastam kembali bersama mereka.
+## Ikhtisar
+Setelah al-Hadi menolak permintaan Ibn Bastam untuk membebaskan Ali ibn al-Rabi', Ibn Bastam memanggil tawanan Qarmatian yang telah ditangkap al-Hadi. al-Hadi membebaskan mereka dan mengirim utusan Ibn Bastam bersama mereka.
 
 ## Detail
-Buku tersebut menyebutkan bahwa al-Hadi tidak menanggapi Ibn Bastam terkait pembebasan Ibn al-Rabi', sehingga Ibn Bastam memanggil para Qarmatian yang telah ditangkap al-Hadi, dan al-Hadi membebaskan mereka, dan duta besarnya kembali bersama mereka. Kitab ini tidak menyebutkan tanggal peristiwa ini, karena dalam konteks tahun 294 H, sebelum menyebutkan masalah Dhu al-Hijjah. Buku ini menceritakan masalah ini dari sisi narator, sehingga tidak ada niat lain selain yang disebutkan yang dikaitkan dengannya.
+Kitab ini menyatakan bahwa ketika al-Hadi tidak menerima permintaan Ibn Bastam untuk membebaskan Ali ibn al-Rabi', Ibn al-Bastam pergi menemui tawanan Qarmatia yang telah ditangkap al-Hadi. Al-Hadi membebaskan mereka dan mengirim utusan Ibn Bastam bersama mereka. Kitab ini tidak menyebutkan satu hari pun peristiwa ini; peristiwa itu terjadi pada tahun 294 H, sebelum peristiwa Dhu al-Hijjah berikutnya.

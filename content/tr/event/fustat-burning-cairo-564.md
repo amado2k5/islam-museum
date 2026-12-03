@@ -2,13 +2,13 @@
 id: event/fustat-burning-cairo-564
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/fustat-burning-cairo-564.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/fustat-burning-cairo-564.md}
 ---
-## Özet
-Al-Suyuti, 'Tarikh al-Khulafa'da Frankların 564 Hicri yılında büyük bir orduyla Mısır'a yürüdüğünü, Belbeis krallığını ele geçirdiğini ve Kahire'yi kuşattığını belirtir. Hükümdarı [[place/al-fustat|onlardan korktuğu için Fustat'ı yaktı]]. {cite:tarikh-khulafa-minhaj-1434 p.680}
+## Genel Bakış
+Al-Suyuti, "Halifelerin Tarihi"nde Frankların 564 Hicri yılında büyük bir orduyla Mısır'a geldiğini, Balbay'ı ele geçirdiğini ve Kahire'yi kuşattığını söyler. Valisi yakıldı [[place/al-fustat|fosat etmek]] Onlardan korkuyorum. {cite:tarikh-khulafa-minhaj-1434 p.680}
 
-## Bakanlık
-Mısır hükümdarı Sultan Nur al-Din'in yazarı yardımını istedi, bu yüzden [[person/asad-al-din-shirkuh|Asad al-Din]] ordularını getirdi ve Franklar gelişini duyunca Kahire'den ayrıldılar. [[person/al-adid-fatimid|Al-Adid onu]] bakan olarak atadı ve altmış beş gün sonra öldü. {cite:tarikh-khulafa-minhaj-1434 p.680}
+## Bakan
+Seyyid Misr'in sekreteri Sultan Nur al-Din ve [[person/asad-al-din-shirkuh|Asad al-Din Shirkoh]] Franklar gelişini duyunca ordularıyla birlikte Kahire'den ayrıldı. [[person/al-adid-fatimid|Birçok]] Onu bakan olarak atadı ve altmış beş gün sonra öldü. {cite:tarikh-khulafa-minhaj-1434 p.680}
 
-Daha sonra El-Edid'in yerine yeğeni [[person/salah-al-din-yusuf-ibn-ayyub|Salaheddin Yusuf bin Eyyub]] geçti ve ona 'El-Malik el-Nasir' unvanı verildi. El-Süyuti, yönetimini en iyi şekilde tanımlar. {cite:tarikh-khulafa-minhaj-1434 p.680}
+Sonra El-Akid yerine yeğenini atadı [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din Yusuf bin Eyyub]] ve ona "Kral Al-Nasir" unvanını vermiştir. Al-Suyuti, sultanlığı her açıdan tam olarak tanımlar. {cite:tarikh-khulafa-minhaj-1434 p.680}

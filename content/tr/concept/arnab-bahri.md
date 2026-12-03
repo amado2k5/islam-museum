@@ -2,15 +2,15 @@
 id: concept/arnab-bahri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/arnab-bahri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/arnab-bahri.md}
 ---
 
 ## Doğa ve Seçim
-Kabuktan kırmızıya kadar bir hayvandır ve parçaları arasında diş kağıdına benzeyen nesneler bulunur {cite:canon-ibn-sina-print-v1 p.377}. Daha önce Alif harfi altında bahsedilen yabani tavşandan farklıdır ve kitapta deniz tavşanı olarak bahsedilmiştir {cite:canon-ibn-sina-print-v1 p.377}.
+Diş yapraklarını andıran iç kısımlara sahip, kırmızımsı kabuklu bir hayvan {cite:canon-ibn-sina-print-v1 p.377}. Kitapta onu, daha önce Alif harfi altında geçen vahşi tavşan (Rabbit Barry) dışında bir deniz tavşanı (Rabbit Bahri) olarak anmaktadır {cite:canon-ibn-sina-print-v1 p.377}.
 
 ## Mizaç ve Davranışlar
-Tabii ki, kitap bu bağlamda ondan bahsetmiyor. Kanı sıcak {cite:canon-ibn-sina-print-v1 p.378}.
+Kitap bu sınıfta ona herhangi bir karakter vermez; kanının sıcak olduğu söylenir {cite:canon-ibn-sina-print-v1 p.378}.
 
 ## Üyelerin Faydaları
-Kozmetikte: Kanı melazma ve vitiligo arındırmak için sıcaktır, başı yanır ve tilki hastalığında, özellikle ayı ve yılan yağında saç üretir. Pansuman olarak kullanılırsa, saç tıraş edilir {cite:canon-ibn-sina-print-v1 p.378}. Göz organlarında: kese ve sürme ile görüşü temizler {cite:canon-ibn-sina-print-v1 p.378}. Zehirlerde: Zehirli ilaçlar olarak kabul edilir, akciğerlerin ülserleştirilmesiyle öldürülür {cite:canon-ibn-sina-print-v1 p.378}.
+Deve: Kanı sıcaktır ve çilleri ile vitiligoyu giderir; yanmış kafası özellikle ayı ve yılan yağı ile saç dökülmesine neden olur; tamamen kapandığında tüyleri çıkarır {cite:canon-ibn-sina-print-v1 p.378}. Gözler: Görüşü kompres ve safran olarak temizler {cite:canon-ibn-sina-print-v1 p.378}. Zehirler: Zehirli ilaçlar olarak kabul edilir ve akciğer ülserleri nedeniyle öldürülür {cite:canon-ibn-sina-print-v1 p.378}.

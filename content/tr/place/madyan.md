@@ -2,14 +2,14 @@
 id: place/madyan
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/place/madyan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/madyan.md}
 ---
-## Özet
-Madyan, Kızıldeniz kıyısında büyük bir şehirdir. El-İdrisi, burayı Şuayb şehri olarak anmaktadır. {cite:nuzhat-al-mushtaq-2002 p.350}
+## Genel Bakış
+Midyan, Kızıldeniz kıyısında (Qalzum Denizi) büyük bir şehirdir. El-İdrisi, buranın Şuayb şehri olduğunu söyler. {cite:nuzhat-al-mushtaq-2002 p.350}
 
-## El-İdrisi'nin bahsettiği şey
-[[place/ayla|Ayla'ya]] beş aşama uzaklıkta. {cite:nuzhat-al-mushtaq-2002 p.350}
+## El-İdrisi'nin söyledikleri
+Bir evi ve akan bir kaynaktan su aldığı vardır. Sakinleri dar bir alanda yaşamaktadır. Beş aşamada yer almaktadır. [[place/ayla|Ayla]]. {cite:nuzhat-al-mushtaq-2002 p.350}
 
 ## Ülkeler sözlüğünde
-Yaqut, Ebu Zeyd'den rivayetle Madyan'ın Kızıldeniz kıyısında, Tebük'ten yaklaşık altı mevzi uzaklıkta olduğunu ve Tebük'ten daha büyük olduğunu söyler. Burada, Musa'nın Şuayb'ın hayvanları için su çektiği kuyu bulunur. Musa, kuyunun üzerinin örtülü olduğunu, üzerinde bir ev inşa edildiğini ve sakinlerinin suyunun akan bir pınardan geldiğini görmüştür. Üçüncü iklim bölgesinde yer alır. Madyan, kabilenin adıdır ve Şuayb'ın halkının şehridir; Madyan ibn İbrahim'in adını almıştır. {cite:mujam-al-buldan-sader-1995 5 p.77}
+Yaqub, Ebu Zayd'den alıntı yapar; Midyan, Kalp Denizi'nde, Tabuk'un karşısında, yaklaşık altı aşama boyunca ve Tabuk'tan daha büyüktür. Kuyu, Musa'nın Şuayb'ın sürülerini suladığı kuyuyu içerir. Ebu Zaid, kuyunun kapalı olduğunu, üstünde yüksek bir yapı olduğunu ve insanların sularını akan bir kaynaktan aldığını görür. Midyan üçüncü bölümde yer alır. Midyan, kabilesinin de adıdır ve şehir, İbrahim'in oğlu Midyan'dan adını alan Şuayb şehridir. {cite:mujam-al-buldan-sader-1995 5 p.77}

@@ -2,15 +2,15 @@
 id: event/tahlil-shield-from-shaytan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/tahlil-shield-from-shaytan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/tahlil-shield-from-shaytan.md}
 ---
 
 ## Cerita
-Al-Muwatta menceritakan dari Abu Huraira bahwa Nabi memberitahu bahwa siapa pun yang berkata seratus kali dalam sehari: 'Tidak ada Allah selain Allah, tanpa mimpi, miliknya adalah kekuasaan dan segala pujian, dan Dia berkuasa atas segala sesuatu,' hari itu menjadi perisai dari Setan hingga malam, dan tidak ada yang membawa lebih baik dari apa yang dibawanya kecuali bahwa dia melakukan lebih dari itu {cite:muwatta-maruf-1997} [[passage/muwatta-1-560|Al-Muwatta 560]].
+Al-Muwatah menceritakan dari Abu Huraira bahwa Nabi berkata bahwa siapa pun yang berkata seratus kali sehari, "Tidak ada Tuhan selain Allah tanpa pasangan, karena kekuasaan-Nya miliknya, dan kemuliaan bagi-Nya yang mampu melakukan segala sesuatu"—dia akan memiliki benteng melawan Setan hari itu hingga malam; tidak ada yang lebih baik yang akan diberikan kepadanya kecuali dengan melakukan lebih banyak {cite:muwatta-maruf-1997} [[passage/muwatta-1-560|Moata 560]].
 
 ## Makna
-Dalam hadits ini, peringatan melindungi pemiliknya dari Setan; pujian berulang adalah perisai harian yang menyembunyikan bisikan-bisikan {cite:muwatta-maruf-1997}-nya).
+Dalam hadits ini, pengingat memperkuat temannya melawan Setan; adapun bacaan berulang, ia adalah benteng harian yang menyembunyikan bisikannya {cite:muwatta-maruf-1997}.
 
 ## Catatan
-Dari teks benteng melawan iblis dalam Sunnah; disajikan oleh penjelajah di bagian Iblis {cite:muwatta-maruf-1997}.
+Di antara teks tentang kekebalan terhadap iblis dalam setahun, browser ini menampilkannya di bagian iblis. {cite:muwatta-maruf-1997}.

@@ -26,7 +26,7 @@ HARVEST = os.environ.get("HARVEST", "/Volumes/exmicroSD/islam-museum-harvest")
 LOCAL = os.path.join(HARVEST, "prose-gaps", "comms")
 BRIDGE_REPO = os.path.join(HARVEST, "prose-gaps", "vast-bridge", "bridge")
 BR = os.path.join(BRIDGE_REPO, "comms")
-REMOTE = set(os.environ.get("COMMS_REMOTE", "laptop").split(","))
+REMOTE = set(os.environ.get("COMMS_REMOTE", "laptop,vast,vast2").split(","))
 
 
 def git(*a):
@@ -94,6 +94,11 @@ def mirror():
             s, d = os.path.join(BR, "status", f), os.path.join(LOCAL, "status", f)
             if not os.path.exists(d) or open(s, "rb").read() != open(d, "rb").read():
                 copy(s, d); changed += 1
+    # the decision ledger and the work queue live on the Mac (Claude edits them): copy them to the bridge for the remote machines
+    for name in ("DECISIONS.md", "WORKQUEUE.md"):
+        src, dst = os.path.join(HARVEST, "prose-gaps", name), os.path.join(BR, name)
+        if os.path.exists(src) and (not os.path.exists(dst) or open(src, "rb").read() != open(dst, "rb").read()):
+            copy(src, dst); changed += 1
     return changed
 
 

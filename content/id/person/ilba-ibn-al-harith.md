@@ -2,17 +2,17 @@
 id: person/ilba-ibn-al-harith
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ilba-ibn-al-harith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ilba-ibn-al-harith.md}
 ---
 
-## Ringkasan
-Alba ibn al-Harith al-Asadi al-Kahli, dari [[group/banu-asad-ibn-khuzayma|Banu Asad]], adalah pemimpin mereka ketika mereka memberontak melawan batu Abu Imru' al-Qais. {cite:kamil-ibn-al-athir p.383-384}
+## Ikhtisar
+Elba bin Al-Harith Al-Asadi Al-Kahili dari [[group/banu-asad-ibn-khuzayma|Bani Asad]], yang memimpin mereka pada hari mereka memberontak melawan Hajar, ayah Amr al-Qais. {cite:kamil-ibn-al-athir p.383-384}
 
-## Revolusi melawan batu
-Ibn al-Athir menyebutkan bahwa ia menyerang Hajar, menikamnya, dan membunuhnya, sementara Hajar membunuh ayahnya. Konon Hajar ditangkap, dan keponakan Alba melompat ke arahnya dengan cara yang sama. {cite:kamil-ibn-al-athir p.383-384}
+## Pemberontakan Melawan Batu
+Ibn al-Athir menceritakan bahwa ia menyerang Hajar, memukulnya dengan tombak, dan membunuhnya karena Hajar telah membunuh ayahnya. Konon Hajar ditangkap dan keponakan Elba melompat ke arahnya dengan cara yang sama. {cite:kamil-ibn-al-athir p.383-384}
 
-## Migrasi
-Dialah yang menyarankan Banu Asad untuk meninggalkan Banu Kinana tanpa memberitahu mereka, ketika Imru' al-Qais datang bersama kerumunan Bakr dan Taghlib untuk membalas dendam. {cite:kamil-ibn-al-athir p.383-384}
+## Keberangkatan
+Dialah yang menyarankan Banu al-Asad untuk menjauhi Banu Kinana tanpa memberi tahu mereka ketika Amru al-Qais datang bersama pasukan Bakr dan Taghlib, mencari balas dendam. {cite:kamil-ibn-al-athir p.383-384}
 
-Data tidak menyebutkan tanggal peristiwa. Sumber tambahan diperlukan.
+Data tersebut tidak memberikan tanggal untuk peristiwa. Anda membutuhkan sumber tambahan.

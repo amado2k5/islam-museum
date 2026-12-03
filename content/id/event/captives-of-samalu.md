@@ -2,18 +2,18 @@
 id: event/captives-of-samalu
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/captives-of-samalu.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/captives-of-samalu.md}
 ---
-## Ringkasan
-Al-Baladhuri menceritakan bahwa [[person/al-mahdi|al-Mahdi]] menyerang putranya [[person/harun-al-rashid|Harun al-Rashid]] pada tahun 163 H, mengepung rakyat Dhamalu. {cite:futuh-buldan-maarif-1407 p.234}
+## Ikhtisar
+Al-Baldhouri menceritakan bahwa [[person/al-mahdi|Mahdi]] Kirim anaknya [[person/harun-al-rashid|Harun al-Rashid]] Dalam kampanye tahun 163 H, ia mengepung rakyat Samalo. {cite:futuh-buldan-maarif-1407 p.234}
 
-## Keamanan
-Orang-orang Dhamlu, yang biasa disebut Samalu, meminta perlindungan bagi sepuluh anggota rumah tangga, termasuk Qami. Al-Rashid menjawab dan menetapkan agar tidak ada pemisahan di antara mereka. Mereka menetap di Baghdad di Bab al-Shamasiyya, dan tempat mereka dinamai Samalu. {cite:futuh-buldan-maarif-1407 p.234}
+## Pengiriman Aman
+Suku Samalo, yang biasa disebut Samalo, meminta akses aman ke sepuluh rumah, termasuk keluarga Qomiya. Al-Rashid setuju dengan syarat mereka tidak akan dipisahkan. Mereka menetap di Baghdad di gerbang matahari, dan tempat mereka dinamai Samalo. {cite:futuh-buldan-maarif-1407 p.234}
 
-Dalam kisah lain yang dilaporkan oleh Al-Baladhuri, mereka turun ke pemerintahan al-Mahdi, yang menjaga kehidupan mereka tetap hidup dan mengumpulkan mereka di tempat itu. {cite:futuh-buldan-maarif-1407 p.234}
+Dalam laporan lain yang disampaikan oleh Al-Baldhouri, wilayah ini berada di bawah pemerintahan Mahdi, yang mengampuni nyawa mereka dan mengumpulkan mereka di tempat itu. {cite:futuh-buldan-maarif-1407 p.234}
 
-## Siapa yang tinggal di benteng
-Al-Baladhuri menyebutkan bahwa al-Rashid memerintahkan panggilan kepada mereka yang tetap di benteng, sehingga mereka dijual. Seorang Abyssinian yang menghina al-Rashid dan umat Muslim disalibkan di salah satu menaranya. {cite:futuh-buldan-maarif-1407 p.234}
+## Mereka yang tetap tinggal di benteng
+Al-Baldhuri mengatakan bahwa al-Rashid memerintahkan panggilan kepada mereka yang masih tinggal di benteng, sehingga mereka dijual. Seorang Abyssinian curiga kepada al-Rashid dan Muslim ditangkap dan mencapai salah satu menaranya. {cite:futuh-buldan-maarif-1407 p.234}
 
-Lihat [[place/baghdad|Baghdad]].
+Lihat juga [[place/baghdad|Baghdad]].

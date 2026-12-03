@@ -2,11 +2,11 @@
 id: concept/motive-faculty
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/motive-faculty.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/motive-faculty.md}
 ---
 ## Özet
-Altıncı bölümde, İbn Sina, itici gücün ipleri gerip gevşeterek uzuvların ve eklemlerin hareketine neden olduğunu tanımlar. Hareketlerin ilkelerine göre değişen ve uzlaşmaya götüren illüzyon kuralını takip eden bir cinstir {cite:canon-ibn-sina-print-v1 p.101}.
+Altıncı bölümde İbn Sina, motivasyonu tendonları sıkıp gevşeten ve böylece uzuvları ve eklemleri hareket ettiren bir cins olarak tanımlar; hareketlerin ilkelerine göre değişen ve kararlılığı getiren yargıyı takip eden bir cinstir {cite:canon-ibn-sina-print-v1 p.101}.
 
-## Başardı
-Itici güç, tendonları gerip gevşeterek uzuvları ve eklemleri hareket ettiren, kasla bağlı sinirde gerdir, esnetip ve zorlayan kuvvettir. Hareket ilkelerine göre değişen bir cinstir, bu yüzden her kas farklı bir doğaya sahiptir ve oybirliğiyle yanılsama kuralına, yani kararlılığa {cite:canon-ibn-sina-print-v1 p.101} uyar.
+## Çalışmaları
+Itici güç, tendonları sıkan ve gevşeten, böylece uzuvları ve eklemleri hareket ettiren, esneten ve kasla bağlantılı sinir aracılığıyla kuvvetini ileten güçtür. Hareket ilkelerinin çeşitliliğine göre değişen bir cinstir; böylece her kas farklı bir doğaya sahiptir ve hareket etme iradesini oluşturan yargıyı takip eder {cite:canon-ibn-sina-print-v1 p.101}.

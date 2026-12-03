@@ -2,8 +2,21 @@
 id: place/filibi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/filibi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/filibi.md}
 ---
-## Ringkasan
-Philpubblis adalah kota besar yang berpenduduk dengan pertanian, terletak lima puluh mil sebelah timur Azernobli. Al-Idrisi menganggapnya sebagai salah satu kota yang berkembang pesat di wilayah tersebut. {cite:nuzhat-al-mushtaq-2002 p.797}
+
+## الخلاصة
+فيلبوبلس مدينة في بلاد الروم من البلقان، بين مدينة قسطنطينة شرقاً وأذرنوبلي غرباً، على بعد أربعين ميلاً من الأولى وخمسين من الثانية، وعلى طريقها نهر يعبر.
+
+## Lokasi dan latar
+ترد في نزهة المشتاق في مسار مدن البلقان البرية بين فاروي وأذرنوبلي وسرولة وأركاذيوبلي حتى الخليج الذي عليه فم أبدس، ويليها أذرنوبلي ثم مدن سواحل البحر الأدرياتي.
+
+## في النصوص
+يقول الإدريسي: «ومدينة قسطنطينة مدينة كبيرة آهلة لها زراعات وكثير عمارات ومنها إلى مدينة فيلبو بلس أربعون ميلا وبينهما نهر يعبر ومن فيلبوبلس إلى مدينة أذرنوبلي المتقدم ذكرها شرقا خمسين ميلا وأذرنوبلي مدينة برية بينها وبين أركاذيوبلي خمسون ميلا» {cite:nuzhat-al-mushtaq-2002 p. 797}.
+وفي تلخيص الطرق: «ويتصل من مدينة فاروي إلى مدينة فيلبوبلس ثم إلى أدرنوبلي ثم إلى سرولة إلى أركاديوبلي إلى أن يصب في الخليج الذي عليه فم أبدس» {cite:nuzhat-al-mushtaq-2002 p. 894}.
+
+## ملاحظات للمحققين
+- «مدينة قسطنطينة» في هذا الموضع مدينة بلقانية على طريق فيربو–أدرنوبلي وليست القسطنطينية الكبرى؛ يحتاج اسمها في النص العربي إلى تثبيت.
+- إحداثيات السجل ⁦(بلوفديف، بلغاريا)⁩ تتفق مع وصف الإدريسي لفيلبوبلس على بعد خمسين ميلاً شرق أذرنوبلي.

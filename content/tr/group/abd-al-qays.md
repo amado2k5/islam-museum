@@ -2,14 +2,14 @@
 id: group/abd-al-qays
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/abd-al-qays.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/group/abd-al-qays.md}
 ---
-## Özet
-Bahreyn'[[place/bahrayn|deki Rabi'ah'tan bir kabile]]; İbn İshaq [[person/al-jarud-al-abdi|Al-Jaroud]] 'Abdul Kais'in kardeşi' olarak adlandırılır. {cite:ibn-hisham-saqqa 4/221}
+## Genel Bakış
+Al-Rabi'ah'tan bir kabile [[place/bahrayn|Bahreyn]]; İbn İşhaq namaz kılıyor [[person/al-jarud-al-abdi|Al Jaroud]] "Kardeş Abdul Qais." {cite:ibn-hisham-saqqa 4/221}
 
 ## İbn Hişam'ın biyografisinde
-El-Cerud, [[event/delegation-of-abd-al-qays|Abdül-Kays'ın heyetiyle Peygamber]]'e geldi ve onlar da sahabeleriyle birlikte İslam'ı benimsediler. {cite:ibn-hisham-saqqa 4/221} Peygamber öldüğünde, kabileden dönenler ve [[person/al-gharur-ibn-al-mundhir|El-Gür bin Mundhir de aslındaki dinlerine]] döndüler. El-Cerud ayağa kalktı ve onları İslam'a davet etti. {cite:ibn-hisham-saqqa 4/222} [[person/al-ala-ibn-al-hadrami|Mekke'nin fethinden önce, Peygamber]] El-Ala bin El-Hadrami'yi [[person/al-mundhir-ibn-sawa|İslam'ı benimseyen El-Mundhir bin Sâva el-Abdi]]'ye gönderdi. El-Alaa, Peygamber'in Bahreyn'deki valisiydi. {cite:ibn-hisham-saqqa 4/222}
+Al-Jaroud onlarla birlikte geldi [[event/delegation-of-abd-al-qays|Abd al-Kais Heyeti]] Peygamber İslam'ı benimsedi, sahabeleri de onu benimsedi. {cite:ibn-hisham-saqqa 4/221} Peygamber öldüğünde, eski dinlerine geçen kabileden döndü [[person/al-gharur-ibn-al-mundhir|El-Ghaghr bin el-Mundhir]]; Al-Jaroud ayağa kalktı ve onları İslam'a dönmeye davet etti. {cite:ibn-hisham-saqqa 4/222} Mekke'nin fethinden önce Peygamber onu gönderdi [[person/al-ala-ibn-al-hadrami|El-Alaa bin El-Hadrami]] Ki [[person/al-mundhir-ibn-sawa|Al-Mundhir bin Sawa Al-Abdi]], İslam'ı benimsedi; El-Alaa, Peygamber'in Bahreyn valisiydi. {cite:ibn-hisham-saqqa 4/222}
 
 ## Burada bahsedilmeyenler
-5 Hicri yılında Al-Ashaj al-Asri ile ilk gelişleri ve mühürlü nektardan içecekler ile iki Sahih hakkında soruları. {cite:mubarakpuri-raheeq p.445}
+İlk heyetleri 5 Hicri yılında, aile hac yolculuğu ve mühürlü nektarda ve iki Sahih'te kaydedilen içeceklerle ilgili sorularıyla birlikteydi. {cite:mubarakpuri-raheeq p.445}

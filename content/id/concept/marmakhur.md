@@ -2,24 +2,24 @@
 id: concept/marmakhur
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/marmakhur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/marmakhur.md}
 ---
 
 ## Alam dan Pilihan
-Sudah dikenal, dan bunganya berdebu hingga hijau, dengan aroma yang menyenangkan seperti {cite:canon-ibn-sina-print-v1 p.556}.
+Terkenal; bunganya berdebu dan cenderung hijau, manis, dan harum {cite:canon-ibn-sina-print-v1 p.556}.
 
 ## Percetakan
-Al-Dimashqi mengatakan bahwa marmakhor lebih panas dan kuat daripada marzangosh, dan panas pada yang ketiga serta kering pada yang kedua {cite:canon-ibn-sina-print-v1 p.556}.
+Al-Damaskus mengatakan bahwa marmakhour lebih panas dan lebih kuat daripada marzanqush, panas di tingkat tiga dan kering di tingkat dua {cite:canon-ibn-sina-print-v1 p.556}.
 
 ## Kata kerja dan Properti
-Agen pereda angin lembut untuk blok dahak di mana {cite:canon-ibn-sina-print-v1 p.556}.
+Angin halus, larut, menenangkan yang membuka penghalang dahak di mana pun mereka berada {cite:canon-ibn-sina-print-v1 p.556}.
 
 ## Organ kepala
-Ia cepat menjadi mabuk jika dimasukkan ke dalam minuman, dan baunya retak, tetapi diperbolehkan mencium atau batuk sepanjang uap dan sakit kepala dinginnya, mirip dengan wormwood dalam hal ini {cite:canon-ibn-sina-print-v1 p.556}.
+Saat dimasukkan ke dalam anggur, aroma ini menimbulkan bau yang kuat, dan mencium aroma anggur menyebabkan sakit kepala, tetapi mencium aroma atau membungkuk di atas bak mandi panasnya akan melarutkan semua asap dan sakit kepala dingin, seperti wormwood. {cite:canon-ibn-sina-print-v1 p.556}.
 
 ## Organ makanan
-Obat ini memperkuat lambung, membuka tutup usus, dan mengeringkan kelembapan lambung {cite:canon-ibn-sina-print-v1 p.556}.
+Obat ini memperkuat lambung, membuka penyumbatan di usus, dan mengeringkan kelembapan lambung {cite:canon-ibn-sina-print-v1 p.556}.
 
 ## Membahas Anggota
 Memperkuat usus {cite:canon-ibn-sina-print-v1 p.556}.

@@ -2,11 +2,11 @@
 id: event/ibn-al-salah-death-643
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/ibn-al-salah-death-643.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/ibn-al-salah-death-643.md}
 ---
 ## Ringkasan
-Ibn al-Salah meninggal pada fajar hari Rabu, tanggal dua puluh lima Rabi' al-Thani, enam ratus empat puluh tiga (September 1245 M) di Damaskus, dan hidup selama enam puluh enam tahun. {cite:tarikh-islam-dhahabi p. 188} {cite:shadharat-dhahab p. 230}
+توفي ابن صلاح عند الفجر يوم الأربعاء 25 ربيع الثاني 643 ⁦(سبتمبر 1245)⁩ في دمشق؛ كان عمره ستة وستين عاما. {cite:tarikh-islam-dhahabi p. 188} {cite:shadharat-dhahab p. 230}
 
-## Pemakaman yang dikepung
-Ia digendong di atas kepala dan kerumunan berkumpul di sekelilingnya, dan pemakamannya diadakan dengan penuh hormat. Solat pemakaman diadakan untuknya di masjid, lalu kembali di dalam Bab al-Faraj. Orang-orang kembali mengepung kota di Al-Khwarizmiyah, sehingga mereka membawanya keluar dengan kurang dari sepuluh orang dan menguburnya di pemakaman Sufi. Makamnya terlihat di sisi barat di jalan. {cite:tarikh-islam-dhahabi p. 188}
+## الجنازات تحت الحصار
+حمل على كتفيه، وتجمع حوله الحشد مليئا بالإعجاب والتواضع؛ أقيمت صلاة الجنازة في المسجد، ثم تلي صلاة ثانية داخل باب الفراج. بسبب حصار المدينة من قبل خوارزميين، اضطر الناس إلى الرجوع إلى الوراء؛ حمله أقل من عشرة أشخاص إلى مثانه الأخير ودفونه في المقبرة الصوفية، وكان قبره مرئيا على الجانب الغربي من الطريق. {cite:tarikh-islam-dhahabi p. 188}

@@ -2,17 +2,17 @@
 id: concept/zanjafr
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zanjafr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/zanjafr.md}
 ---
 
 ## Alam dan Pilihan
-Esensi: Beberapa mengatakan kekuatannya adalah kekuatan sang savid, sementara yang lain mengatakan kekuatannya adalah kekuatan sang saddang. {cite:canon-ibn-sina-print-v1 p.461}
-Tentu saja: Yang paling benar adalah bahwa itu panas dan kering, seolah-olah mereka berada di akhir detik, dan apa pun yang dikatakan sebaliknya tidak diketahui sama sekali. {cite:canon-ibn-sina-print-v1 p.461}
+Alam: Beberapa mengatakan kekuatannya selamat, sementara yang lain mengatakan itu adalah kekuatan kesedihan. {cite:canon-ibn-sina-print-v1 p.461}
+Temperamen: Pandangan paling akurat adalah bahwa suhu panas dan kering, hampir di akhir derajat kedua; apa pun yang dikatakan sebaliknya adalah ketidaktahuan. {cite:canon-ibn-sina-print-v1 p.461}
 
 ## Kata kerja dan Properti
-Kata kerja dan sifat: Bagi sebagian orang, cengkeramannya lebih kuat daripada tarikannya, sementara bagi yang lain, tarikannya lebih kuat daripada cengkeramannya. {cite:canon-ibn-sina-print-v1 p.461}
+Kata kerja: Menurut sebagian orang, penjepitnya lebih kuat daripada gravitasi; menurut yang lain, gaya gravitasi lebih kuat daripada cengkeramannya. {cite:canon-ibn-sina-print-v1 p.461}
 
 ## Manfaat oleh Anggota
-Luka dan tukak lambung: menyembuhkan luka, menyebabkan daging tumbuh di luka, dan mencegah terbakar serta tumpah. {cite:canon-ibn-sina-print-v1 p.461}
-Organ kepala: mencegah erosi gigi. {cite:canon-ibn-sina-print-v1 p.461}
+Luka dan luka: Mereka menyembuhkan luka, daging tumbuh menjadi luka, dan mencegah luka bakar akibat api dan luka bakar yang disebut buku ini sebagai 'Husaf'. {cite:canon-ibn-sina-print-v1 p.461}
+Organ kepala: Mencegah erosi gigi. {cite:canon-ibn-sina-print-v1 p.461}

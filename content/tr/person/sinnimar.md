@@ -2,8 +2,8 @@
 id: person/sinnimar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/sinnimar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/sinnimar.md}
 ---
 ## Genel Bakış
 Sinimar, Al-Omari'nin "Masaliq Al-Absar"da bahsettiği yapı. İnşaat eden odur. [[place/al-khawarnaq|El-Hurnaq]] ve el-Nu'man bin Umari el-Kais tarafından yazılmış el-Sadr eserleri yirmi yıl içinde tamamlanmıştır {cite:umari-masalik-1924 p.230}.

@@ -2,8 +2,8 @@
 id: person/ubayy-ibn-kab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/ubayy-ibn-kab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ubayy-ibn-kab.md}
 ---
 
 ## Özet
@@ -23,6 +23,9 @@ Ahmed, Ebu Ya'la ve İbn Ebi Dünye, İbn Hibben tarafından doğrulanarak, Ebu 
 
 ## Ölümü: Görüş ayrılıkları
 İbn Hacer, İbn Ma'in'den yirmi ya da on dokuzuncu yılda öldüğünü, el-Vaqidi'den ise Ubeyy ailesinin ve yoldaşlarının yirmi iki yılı söylediğini ve Umar'ın "Bugün Müslümanların efendisi öldü" dediğini bildirir. Sonra el-Vaqidi, onun Osman halifeliği sırasında otuz yılda öldüğünü söyleyenleri anar ve "en güvenilir anlatım" olduğunu söyler. {cite:ibn-hajar-isaba p.26}. İbn Abd al-Barr, çoğunluğun onun Ömer halifeliği sırasında öldüğünde hemfikir olduğunu söyledi. Ebu Nu'eym, Osman'ın halifeliği sırasında 30 Hicri yılında, Zar bin Hubayş'ın kendisiyle Osman'ın halifeliği sırasında gerçekleştiği görüşmeyi örnekleyerek öldüğünü doğruladı. İbn Hibban, 22. yılda, el-Baghavi'den al-Hasan'dan Osman'ın ölümünden bir Cuma önce öldüğünü anlattı. {cite:ibn-hajar-isaba p.26} {cite:ibn-hajar-isaba p.27}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, onun kunyalarının Ebu el-Mundhir ve Ebu al-Tufey olduğu ve kendisinin Sahabeler alimleri arasında bir Ensari Hazraci olduğu belirtilir. Üster'i Müslümanların efendisi olarak alıntılar ve Peygamber'in Allah'ın Kitabı'ndaki en büyük ayet hakkında ona sorduğu soruyu belirtir {cite:islamenc 108/10215}.
 
 ## Tomurcuklar için
 Ubeyy ibn Ka'b ibn Qays al-Ansari, Ebu al-Mundhir ve Abu al-Tufayl olarak bilinir, İbn Hajar tarafından 'şivit ustası' olarak tanımlanır; ikinci Akeba'nın yoldaşlarından biri ve Bedir ile tüm türbeleri görmüştür.

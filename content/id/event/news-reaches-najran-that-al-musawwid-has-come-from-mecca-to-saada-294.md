@@ -2,12 +2,12 @@
 id: event/news-reaches-najran-that-al-musawwid-has-come-from-mecca-to-saada-294
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/news-reaches-najran-that-al-musawwid-has-come-from-mecca-to-saada-294.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/news-reaches-najran-that-al-musawwid-has-come-from-mecca-to-saada-294.md}
 ---
 
-## Ringkasan
-Para peziarah dari Mekah tiba di Dhu al-Hijjah dengan kabar keberhasilan, yang mereka sebut 'Kitab Al-Masood,' dan bahwa ia telah melakukan perjalanan dari Mekah ke Sa'dah, yang membuat rakyat Hadath bergantung pada kedatangannya.
+## Ikhtisar
+Di Dhu al-Hijjah, para peziarah membawa kabar dari Mekah tentang Najah, yang ia sebut Kitab Keadilan, dan memberitahu mereka bahwa ia telah tiba di Sa'ad dari Mekah. Para pembuat onar menaruh harapan pada kedatangannya.
 
 ## Detail
-Buku tersebut menyebutkan bahwa pada bulan Dhu al-Hijjah, para peziarah datang dari Mekah dengan kabar keberhasilan, yang mereka sebut buku wajib militer, dan mereka melakukan perjalanan dari Mekah ke Sa'dah. Editor menjelaskan dalam catatan pinggir bahwa Najah adalah orang yang diangkat al-Muktafi al-Abbasi sebagai Yaman, menyingkirkan keluarga Ya'far darinya, kemudian memutuskan untuk datang sendiri, dan kemudian berubah pikiran. Buku ini mengomentari harapan Banu al-Harith dan mengaitkan kedatangannya dalam laporan-laporan berikut.
+Buku tersebut menyatakan bahwa dalam Dhu al-Hijjah, para peziarah datang dari Mekah membawa kabar tentang Najah, yang disebut al-Masawi, dan bahwa ia melakukan perjalanan dari Mekah ke Saada. Catatan pinggir editor menyatakan bahwa jika ia berhasil, dialah orang yang ditunjuk oleh Khalifah Abbasiyah al-Muqtafi atas Yaman, yang kemudian mengeluarkan al-Ya'fur dari sana; ia awalnya memutuskan untuk datang secara pribadi, lalu kemudian mengubah niatnya. Kebangkitan Banu al-Harith dan al-Ya'am, seperti yang ditunjukkan di bawah, didasarkan pada harapan akan dukungannya. Identifikasi al-Musawidi dengan Najjah didasarkan pada pengamatan editor dan tidak diputuskan dalam teks.

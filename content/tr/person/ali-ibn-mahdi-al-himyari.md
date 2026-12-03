@@ -2,11 +2,11 @@
 id: person/ali-ibn-mahdi-al-himyari
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ali-ibn-mahdi-al-himyari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ali-ibn-mahdi-al-himyari.md}
 ---
-## Özet
-Ali bin Mehdi el-Himyari, Zabid kıyılarından Al-'Athar halkından geliyordu. İbn Haldun, 'Al-Ibar'da babasının doğruluğuyla yetiştirildiğini, bu yüzden geri çekilip münzeviye döndüğünü, hac yolculuğu yaptığını, Irak'ın alimleriyle görüştüğünü ve vaizlerinden vaaz aldığını belirtir. O, etkileyici bir ezberciydi ve insanlar ona yöneldi. {cite:tarikh-ibn-khaldun-ibar}
+## Genel Bakış
+Ali ibn Mehdi el-Humari, Zabad kıyısında etkili bir adamdı. İbn Haldun, "El-İbr"de babasının onuruna büyüdüğünü, geri çekilip münzevi olduğunu, hac yolculuğuna çıktığını, Irak'ın alimleriyle görüştüğünü ve vaizlerinden vaaz aldığını söyler. Ezberlediği ve etkileyici konuştuğu biriydi, bu da insanları ona çekti. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Devletinin kuruluşu
-Zabidi cehabesi Um Fatik'in 545 Hicri yılında ölümünden sonra dağ halkı ona geldi ve onunla ittifak kurdu; böylece Tihama ve dağlarını yönetti ve 554 Hicri'nde Banu Najah'ı Zabid üzerinde yendi. [[polity/dawlat-bani-mahdi-yemen|Yemen'de Banu Mehdi devletinin]] kurucusuydu. {cite:tarikh-ibn-khaldun-ibar}
+Zabid valisi Um Fateh'in 545 H. yılında ölümünden sonra, dağ halkı ona geldi ve onunla ittifak kurdu. Tihama ve dağlarını ele geçirdi ve 554 Hicri'de Zibad'da Banu Najah'ı yendi. Kurucusuydu [[polity/dawlat-bani-mahdi-yemen|Yemen'deki Beni Mehdi davası]]. {cite:tarikh-ibn-khaldun-ibar}

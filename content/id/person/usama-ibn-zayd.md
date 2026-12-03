@@ -2,8 +2,8 @@
 id: person/usama-ibn-zayd
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/usama-ibn-zayd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/usama-ibn-zayd.md}
 ---
 
 ## Ringkasan
@@ -26,6 +26,9 @@ Di antara para sahabat, Abu Huraira dan Ibn Abbas menceritakan darinya, dan di a
 
 ## "Siapa yang tidak punya tuhan selain Allah?"
 Ibn Ishaq menceritakan dari Usama bahwa ia menyadari [[person/mirdas-ibn-nahik|Mirdas bin Nahik]] dalam [[event/raid-of-ghalib-on-banu-murra|Pertempuran Ghalib bin Abdullah di tanah Banu Murrah]] Dia dan seorang pria dari Ansar. Orang itu berkata: Aku bersaksi bahwa tidak ada tuhan selain Allah. Mereka membunuhnya. Ketika Nabi memberitahu mereka, dia berkata: Wahai Usama, siapa yang tidak punya Tuhan selain Allah? Dia terus mengulanginya sampai Usama berharap bahwa pertobatannya ke Islam dimulai hari itu dan dia tidak membunuhnya, dan dia bersumpah kepada Allah untuk tidak pernah membunuh siapa pun yang berkata demikian. {cite:ibn-hisham-saqqa 4/271}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut mengatributkan dia kepada Kalb dan menggambarkannya sebagai tuan, pangeran, putra kasih Rasulullah, dan menyebutkan bahwa Nabi menugaskannya dengan pasukan untuk menyerbu Levant, yang termasuk Umar dan para sahabat senior. Dia tidak melakukan perjalanan sampai Nabi wafat, sehingga Abu Bakr segera mengirim pasukan {cite:islamenc 108/10219}.
 
 ## Untuk kuncup
 Usama ibn Zayd ibn Harithah, 'Kasih adalah anak cinta.' Ibunya adalah um Ayman, wali Nabi. Ia lahir dalam Islam dan meninggal saat Nabi berusia sekitar dua puluh tahun; Nabi memerintahkannya untuk memimpin tentara besar, tetapi ia meninggal sebelum sempat melanjutkan, yang dilakukan Abu Bakr. Ia menarik diri dari pemberontakan dan meninggal pada tahun 54 H.

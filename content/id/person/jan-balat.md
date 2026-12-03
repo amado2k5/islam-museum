@@ -2,12 +2,22 @@
 id: person/jan-balat
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/jan-balat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/jan-balat.md}
 ---
 
-## Raja Al-Ashraf Jan Balat
+## الملك الأشرف جان بلاط
 
-Bishtak al-Dawadar membeli Jan Balat ibn Abdullah dan menyerahkannya kepada al-Ashraf Qaitbay setelah memintanya. Qaitbay mengangkatnya sebagai orang kepercayaan dekat, mendekatkan dirinya, mengajarinya Al-Qur'an dan aritmatika, serta memberinya hadiah seribu. Kemudian ia mengambil alih Dawadaria besar pada masa al-Nasir ibn Qaitbay, kemudian wakil Aleppo, di mana ia tinggal selama satu tahun, kemudian menjadi wakil al-Sham selama tujuh bulan, kemudian datang ke Kairo pada masa al-Zahir Qansu, mengangkatnya sebagai penguasa utama, dan menikahkannya dengan saudara perempuannya {cite:shadharat-dhahab p. 445}.
+اشترى بشتك الدوادار جان بلاط بن عبد الله وقدمه للأشرف قايتباي بعد طلبه له، فجعله قايتباي خاصكياً وقربه إليه وعلمه القرآن والحساب، وأعطاه تقدمة ألف. ثم ولى الدوادارية الكبرى في زمن الناصر بن قايتباي، ثم نيابة حلب فأقام بها سنة، ثم نيابة الشام فأقام بها سبعة أشهر، ثم قدم القاهرة في زمن الظاهر قانصوه فولاه الإمرة الكبرى وزوجه بأخته {cite:shadharat-dhahab p. 445}.
 
-Al-Adil Tuman Bey mulai menimbulkan perselisihan antara dirinya dan al-Zahir hingga mereka menjadi kecewa. Jan Balat mengalahkannya, dan al-Zahir meninggalkan benteng Mesir dan mewariskannya kepadanya. Jan Balat mengambil alih kekuasaan pada pagi hari Senin, tanggal kedua Dhu al-Qi'dah, tahun 905 H. Ia tinggal selama setengah tahun enam belas hari dan membangun sekolah Jumblati di luar Bab al-Nasr. Ia kemudian digulingkan dan diasingkan ke Alexandria, di mana ia dicekik hingga tewas. Ia dimakamkan di sana selama sekitar sebulan, lalu dipindahkan ke Kairo, di mana ia dimakamkan di makam gurunya Qaitbay. Ia kemudian dikembalikan ke makam yang telah ia siapkan di luar Bab al-Nasr, di mana ia dipindahkan dan tubuhnya tidak diubah {cite:shadharat-dhahab p. 445}.
+وصار العادل طومان باي يرمي الفتنة بينه وبين الظاهر حتى تنافرا، فغلبه جان بلاط فخرج الظاهر من قلعة مصر وتركها له، فتسلطن جان بلاط في ضحوة يوم الاثنين ثاني ذي القعدة سنة خمس وتسعمائة، فأقام نصف سنة وستة عشر يوماً وبنى المدرسة الجنبلاطية خارج باب النصر. ثم خُلع ونُفي إلى الإسكندرية وقتل بها خنقاً، ودُفن بها نحو شهر ثم نُقل إلى القاهرة فدُفن بتربة أستاذه قايتباي، ثم رُدّ إلى تربته التي أعدها لنفسه خارج باب النصر فنُقل إليها ولم تتغير جثته {cite:shadharat-dhahab p. 445}.
+
+## عند ابن العماد: «شذرات الذهب»
+
+يورد ابن العماد الملك الأشرف جان بلاط بن عبد الله، أبا النصر، سلطان مصر، في وفيات سنة 906هـ، وهي السنة التي عنونها «سنة ست وتسعمائة». ويقول إن بشتك الدوادار اشتراه وقدّمه للأشرف قايتباي بعد أن طلبه، فجعله خاصكياً وقرّبه إليه وعلّمه القرآن والحساب والرمي، وصار رئيساً محتشماً، ثم رقّاه حتى أعطاه تقدمة ألف. {cite:shadharat-dhahab vol. 10 p. 41}
+
+ثم ولي الدوادارية الكبرى في زمن الناصر، ويقرأ النص «في زمن والده الناصر» وفي حاشية المحققين أن في الطبعة المشار إليها بـ«ط»: «ولده». وأنعم عليه بنيابة حلب فأقام بها سنة ⁦(كذا في نص هذه الطبعة)⁩، ثم نقله إلى نيابة الشام فأقام بها سبعة أشهر، ثم قدم القاهرة في زمن الظاهر فولّاه الإمرة الكبرى وزوّجه بأخته. {cite:shadharat-dhahab vol. 10 p. 41}
+
+ويذكر أن العادل طومان باي كان يرمي الفتنة بينه وبين الظاهر إلى أن تنافرا، وقدر جان بلاط على الظاهر فخرج من قلعة مصر وتركها له، فتسلطن ضحوة يوم الاثنين ثاني ذي القعدة سنة 905هـ وأقام نصف سنة وستة عشر يوماً. وبنى المدرسة الجنبلاطية خارج باب النصر، ثم خُلع ونُفي إلى الإسكندرية وقُتل بها خنقاً ودُفن فيها نحو شهر، ثم نُقل إلى القاهرة ودُفن بتربة أستاذه قايتباي، ثم رُدّ إلى تربته التي أعدّها لنفسه خارج باب النصر فنُقل إليها ولم تتغير جثته. وتولى الملك الأشرف أبو النصر قانصوه الغوري السلطنة يوم عيد الفطر من السنة نفسها. {cite:shadharat-dhahab vol. 10 p. 41}
+
+وفي حاشية المحققين عند اسمه إحالة إلى «متعة الأذهان» ⁦(الورقة 33)⁩ و«النور السافر» (44) و«الكواكب السائرة» (1/ 171). {cite:shadharat-dhahab vol. 10 p. 41}

@@ -2,24 +2,24 @@
 id: concept/mukhkh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/mukhkh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/mukhkh.md}
 ---
 
 ## Doğa ve Seçim
-Buzağılar ve koçların, ardından boğaların, keçilerin ve koyunların beyinleri daha uyumludur. Keçilerin ve boğaların, özellikle erkek olanların, beyinleri maymunlardır ve uzuv beyinleri daha dolgundur {cite:canon-ibn-sina-print-v1 p.573}.
+En uygun olanı buzağı ve ceylanların, sonra boğaların, keçilerin, ardından koyunların iliğidir. Keçilerin ve boğaların, özellikle yetiştirilen hayvanların iliği daha kurudur ve uzuv iliği daha yağlıdır {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## Fiiller ve Özellikler
-Isıtılmış ve müshil, devam ederseniz büyük bir yiyecek topluluğu {cite:canon-ibn-sina-print-v1 p.573}.
+Sıcak, yumuşatıcı, temizleyici ve sindirildiğinde çok besleyici {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## Tümörler ve sivilceler
-Sertlik ve sertlik için iyidir; buzağı ya da geyiğin beyni gibi olan şey, keçilerin ve koçların beyni gibi değildir, çünkü kurudur ve faydası yoktur {cite:canon-ibn-sina-print-v1 p.573}.
+Sertlik ve sertleşme için buzağılar ve ceylanların iliği gibi iyidir, keçi iliği ve kuru, yetersiz kuyruk gibi değil {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## Gıda organları
-Mideye boğucu ve arzuyu uzaklaştırır, ayrıca faffa ve apazir {cite:canon-ibn-sina-print-v1 p.573} ile yenmelidir.
+Mideyi kapatır ve iştahı azaltır, ayrıca baharatlar ve baharatlarla tüketilmelidir. {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## Rahim, adet ve paah (kurucunun kararının askıya alınmış başlıklı raporu)
-Övülen beynin rahimde bir salgı olması mümkündür {cite:canon-ibn-sina-print-v1 p.573}.
+İyi ilikten, sol ilim rahimde doğuyor {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## toksinler
-Geyiğin beynini boyamanın tehlikeleri uzaklaştırdığı söylenir {cite:canon-ibn-sina-print-v1 p.573}.
+Geyik iliği ile örneklemenin zararlıları uzaklaştırdığı söylenir {cite:canon-ibn-sina-print-v1 p.573}.

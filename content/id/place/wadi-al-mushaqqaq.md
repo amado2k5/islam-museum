@@ -2,21 +2,21 @@
 id: place/wadi-al-mushaqqaq
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/wadi-al-mushaqqaq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/wadi-al-mushaqqaq.md}
 ---
 
-## Ikhtisar
-Sebuah lembah di rute pulang Nabi dari Tabuk memiliki sedikit air yang keluar dari Washal. {cite:ibn-hisham-saqqa 4/171}
+## Ringkasan
+Sebuah lembah di jalur pulang Nabi dari Tabuk, di mana sejumlah kecil air keluar dari kebocoran (Al-Wasil). {cite:ibn-hisham-saqqa 4/171}
 
 ## Lokasi
-Belum ada informasi yang tercatat mengenai lokasi situs di museum.
+Belum ada informasi tentang lokasinya yang tercatat di museum ini.
 
 ## Di museum
-Materi museum tentang tempat ini meliputi: Peristiwa yang berlangsung di sana: 1.
+Materi museum tentang tempat ini meliputi peristiwa yang berlangsung di sini: 1.
 
-### Peristiwa yang terjadi di sana
-- [[event/water-of-wadi-al-mushaqqaq|Air Wadi Al-Mashaq]] (630m)
+### Peristiwa yang terjadi di sini
+- [[event/water-of-wadi-al-mushaqqaq|Perairan Wadi Al-Mashaq]] (630 M)
 
 ## Apa yang dibahas di halaman ini
-Halaman ini lengkap untuk peristiwa, orang, dan bangunan yang terhubung museum dengan tempat tersebut; ini bukan deskripsi sejarah lengkap; deskripsi tentang tempat dan sejarahnya dari sumber asli akan ditambahkan pada bagian mendatang.
+Halaman ini mengumpulkan apa yang dikaitkan museum dengan tempat tersebut: peristiwa, orang, dan bangunan. Ini bukan deskripsi sejarah lengkap tentang tempat tersebut. Deskripsi tentang tempat dan sejarahnya dari sumber primer akan ditambahkan pada batch berikutnya.

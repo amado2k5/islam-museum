@@ -2,12 +2,11 @@
 id: screen/muawiya-2025
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/screen/muawiya-2025.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/screen/muawiya-2025.md}
 ---
-
-## Ringkasan
-"Muawiya" adalah serial drama sejarah yang dirilis pada tahun 2025, diproduksi di Arab Saudi, disutradarai oleh [[person/tarek-alarian|Tarek Al-Arian]]. Aktor paling menonjolnya [[person/lojain-ismail|antara lain Lujain Ismail]], [[person/eyad-nassar|Iyad Nassar]], [[person/souhir-ben-amara|Suheir bin Amara]], [[person/wael-sharaf|Wael Sharaf]], dan [[person/yazan-khalil|Yazan Khalil]]. Serial Arab yang diproduksi oleh MBC tentang Muawiya bin Abi Sufyan, peristiwa hasutan, dan awal negara Umayyah; siarannya memicu kontroversi luas terkait penggambaran Para Sahabat dan penyajian peristiwa hasutan. {cite:wikidata} {cite:imdb}
+## Ikhtisar
+"Muawiya" adalah serial drama sejarah yang dirilis pada tahun 2025, diproduksi oleh Kerajaan Arab Saudi, dan disutradarai [[person/tarek-alarian|Tarek El-Erian]]. Salah satu penampil paling menonjol di dalamnya [[person/lojain-ismail|Lujain Ismail]], [[person/eyad-nassar|Iyad Nassar]], [[person/souhir-ben-amara|Sahar Ben Amara]], [[person/wael-sharaf|Wael Sharaf]] و [[person/yazan-khalil|Yazan Khalil]]. Sebuah serial Arab yang diproduksi oleh MBC tentang Muawiyah ibn Abi Sufyan, konflik-konflik, dan negara Umayyah awal; siarannya memicu kontroversi luas terkait penggambaran Para Sahabat dan peristiwa konflik tersebut. {cite:wikidata} {cite:imdb}
 
 ## Konteks dan penerimaan
-Karya ini membahas [[person/muawiya-ibn-abi-sufyan|Muawiya ibn Abi Sufyan]], [[period/umayyad|era Umayyah]], dan [[place/damascus|Damaskus]]. Nabi tidak muncul secara pribadi. Karya ini ditentang dalam perdebatan publik dan ilmiah pada tahun 2025 mengenai penggambaran Para Sahabat. {cite:wikidata}
+Karya ini membahas [[person/muawiya-ibn-abi-sufyan|Muawiyah ibn Abi Sufyan]], [[period/umayyad|Era Umayyah]]، و [[place/damascus|Damaskus]]. The Prophet tidak muncul secara langsung. Peristiwa ini memicu perdebatan publik dan akademis pada tahun 2025 tentang penggambaran para Sahabat. {cite:wikidata}

@@ -2,11 +2,11 @@
 id: person/abdallah-ibn-al-khattab-al-hakami
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abdallah-ibn-al-khattab-al-hakami.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abdallah-ibn-al-khattab-al-hakami.md}
 ---
-## Özet
-Hakamiyyin'den biriydi ve 294 Hicri yılında, kuzeni Al-Ghathrif bin Muhammed Al-Ashaj'dan korkarak bir grup at ve adamla birlikte El-Hadi'ye geldi ve onunla birlikte Necer'e gitti.
+## Genel Bakış
+Yönetici soyundan, 294 Hicri yılında, kuzeni el-Futaif bin Muhammed el-Ahjc'den korkarak kaçan bir grup şövalye ve adamla birlikte Necer'e gitti.
 
 ## Detaylar
-Kitapta, Abdullah bin el-Hattab el-Hakemi'nin cimri ve adamla el-Hadi'ye geldiği, kuzeni el-Hathrif bin Muhammed el-Aşec'ten korktuğu için kaçtığı, ardından Rajab 294 Hicri'de yolculuk sırasında el-Hadi ile birlikte Necran'a gittiği belirtilir. Kitap, kuzenini ahlaksız ve adaletsiz olarak tanımlar; bu anlatıcının tanımıdır, müzenin değil. Kitap, bu sayfalarda Abdullah'ın işlerinden sonrasında hiçbir şey belirtmez.
+Kitapta belirtilir ki, Abdullah ibn al-Khattab al-Hakkami, kuzeni el-Futaif bin Muhammed el-Esec'den korkarak atlılar ve adamlarla birlikte el-Hadi'ye gelmiş ve 294 Hicri Recep yürüyüşünde el-Hadi ile birlikte Necran'a gitmiştir. Kitap, kuzeni yozlaşmış ve zorba olarak tanımlar; bu anlatıcının tanımıdır. Bu sayfalarda Abdullah hakkında başka hiçbir şey belirtilmemiştir.

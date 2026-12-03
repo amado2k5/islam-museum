@@ -2,27 +2,27 @@
 id: concept/talq
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/talq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/talq.md}
 ---
 
 ## Alam
-Beberapa orang berkata: Memberi air berbahaya karena menempel pada fragmen dan area kumuh di lambung, serta tenggorokan dan esofagus. {cite:canon-ibn-sina-print-v1 p.500}
+Beberapa memperingatkan bahwa meminumnya berbahaya karena menempel pada lipatan perut, tenggorokan, dan air tenggorokan. Margin editor, mengutip Ibn al-Baytar, menyebutnya sebagai batu mengkilap yang meleleh menjadi piring kecil saat dipukul, dan digunakan sebagai lampu mandi menggantikan kaca. {cite:canon-ibn-sina-print-v1 p.500}
 
 ## Percetakan
-Dingin di yang pertama kering di yang kedua. {cite:canon-ibn-sina-print-v1 p.500}
+Dingin dari tingkat pertama dan kering hingga tingkat dua. {cite:canon-ibn-sina-print-v1 p.500}
 
 ## Sifat-sifat
-Kalsinasi lebih kuat dan lembut. {cite:canon-ibn-sina-print-v1 p.500}
+Bentuk sinter lebih kuat dan halus. {cite:canon-ibn-sina-print-v1 p.500}
 
 ## Kata kerja dan Properti
-Ini adalah penjepit pengikat darah, digunakan dalam perbungaan, seperti yang diklaim Paul dan lainnya, untuk mengeringkannya lebih lanjut, dan api hanya membakarnya dengan kecerdikan. {cite:canon-ibn-sina-print-v1 p.500}
+Obat ini bersifat astringen dan mencegah darah. Obat ini digunakan dalam pasta penghilang bulu, seperti yang diklaim Paul dan lainnya, sehingga dapat mengeringkan lebih lanjut; api hanya membakarnya melalui inovasi. {cite:canon-ibn-sina-print-v1 p.500}
 
 ## Organ dada
-Obat ini bermanfaat untuk tumor payudara, tumor otak, bagian belakang telinga, dan semua daging lunak pada awalnya. {cite:canon-ibn-sina-print-v1 p.501}
+Obat ini membantu pembengkakan payudara, testis, belakang telinga, dan sisa daging lunak saat pembengkakan mulai muncul. {cite:canon-ibn-sina-print-v1 p.501}
 
-## Organ jet
-Menjebak bengkak darah dengan cairan lidah perencana. {cite:canon-ibn-sina-print-v1 p.501}
+## organ pernapasan
+Meludah darah dengan air dari lidah perencana dilarang. {cite:canon-ibn-sina-print-v1 p.501}
 
 ## Membahas Anggota
-Ia menjebak darah dari rahim dan anus, dan disentri berguna sebagai air bagi orang yang dicuci serta sebagai lapisan lapisan. Apa yang berkaitan dengan rahim disebutkan dalam buku, yang ditandai sesuai. {cite:canon-ibn-sina-print-v1 p.501}
+Batu ini menjebak darah dari rahim dan anus serta membantu mengatasi disentri. Ketika batu yang dicuci digunakan sebagai minuman dan kompres. Daftar rahim adalah untuk buku berjudul. {cite:canon-ibn-sina-print-v1 p.501}

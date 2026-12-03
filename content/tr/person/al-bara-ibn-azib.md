@@ -2,33 +2,36 @@
 id: person/al-bara-ibn-azib
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/al-bara-ibn-azib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-bara-ibn-azib.md}
 ---
 
 ## Özet
-[[person/al-bara-ibn-azib|El-Bara' ibn Azib]] ibn El-Harith El-Ensari El-Evsi, Ebu Amara olarak da bilinir ve Ebu Amr olarak da anılır. O ve babası sahabe idiler {cite:ibn-hajar-isaba p.137}.
+[[person/al-bara-ibn-azib|El-Baraa bin Azib]] İbn al-Haris el-Ensari el-Avsi, Ebu Amara olarak bilinir ve ayrıca Ebu Emr. O ve babası yoldaştı {cite:ibn-hajar-isaba p.137}.
 
-## Bedir ve Uhud
-El-Bara’ şöyle dedi: “Allah Resulü, Bedir günü beni ve İbn Ömer’i çok genç buldu, bu yüzden bizi geri gönderdi ve biz o günü göremedik.” Ve ‘Abd al-Rahman ibn ‘Awsajah’ın rivayetinde şöyle ekledi: “Ve ben Uhud’u gördüm” {cite:ibn-hajar-isaba p.137}. Ondan rivayet edildiğine göre, Allah Resulü ile on dört savaşa katıldı, başka bir rivayette ise on beş savaşa katıldı ve şöyle dedi: “Allah Resulü ile on sekiz yolculuk yaptım” {cite:ibn-hajar-isaba p.137}.
+## Badr ve Uhud
+Al-Bar' şöyle dedi: "Allah'ın Elçisi beni Bedr gününde küçümsedi, ben ve İbn Ömer geri döndük ve buna tanık olmadık," ve Abdülrahman bin Awsajah'ın rivayetinde ekledi: "Ve birine şahit oldum." {cite:ibn-hajar-isaba p.137}. Ondan rivayet edilir ki, Allah'ın Elçisi ile on dört savaş yaptı, başka bir rivayette ise on beş kez "Allah'ın Elçisi ile on sekiz sefer yolculuk yaptım." demiştir. {cite:ibn-hajar-isaba p.137}.
 
-## O, hadis kaynağından şunları anlattı
-Ahmed, El-Bara’dan rivayetle şöyle buyurmuştur: “Size Allah’ın Resulü hakkında anlattıklarımızın hepsini ondan duymadık. Bunları bize arkadaşlarımız anlattı ve biz de develeri otlatmakla meşguldük.” {cite:ibn-hajar-isaba p.138}
+## Hadislerinin kaynağından anlattıkları
+Ahmed El-Bara'dan rivayet etti: "Size Allah'ın Resulü hakkında söylediğimiz her şeyi ondan duyduk, sahabelerimiz rivayet etti ve o bizi deve gütücülüğüyle meşgul ederdi." {cite:ibn-hajar-isaba p.138}.
 
 ## Peygamberden sonra
-Ebu Amr el-Şeybani'ye göre, 24 Hicri yılında Rayy'ı açan odur; diğerleri ise onunla aynı fikirde değildir. [[person/abu-musa-al-ashari|Ebu Musa ile birlikte Tustar Muharebesi'ne]], [[person/ali-ibn-abi-talib|Ali ile birlikte]] Deve ve Siffin Muharebesi'ne ve Haricilere karşı yapılan savaşlara şahit olmuştur. Kufa'ya yerleşmiş [[place/kufa|ve]] orada bir ev inşa etmiştir {cite:ibn-hajar-isaba p.138}.
+Abu Amr al-Shaybani'ye göre, 24 Hicri yılında Rayı'yi fetheden oydu, ancak diğerleri ona katılmadı ve Tustarr Savaşı'na tanık oldu [[person/abu-musa-al-ashari|Ebu Musa]], ve tanıklık edildi [[person/ali-ibn-abi-talib|Ali]] Deve ve Siffin, Haricitlerin savaşı ve [[place/kufa|Kufa]] Ve bununla bir ev inşa ettim {cite:ibn-hajar-isaba p.138}.
 
 ## Ölümü
-Musab ibn al-Zubayr Emirliği'nde vefat etti ve İbn Hibban ölüm tarihini Hicri 72 {cite:ibn-hajar-isaba p.138} yılına dayandırdı.
+Mus'ab ibn al-Zubayr emirliğinde öldü ve İbn Hibban onu 72 Hicri yılında tarihlendirdi. {cite:ibn-hajar-isaba p.138}.
 
-## Ondan gelen anlatıcılar
-Peygamberden ve babası Ebu Bekir'den, Ömer'den ve diğerlerinden rivayetle birçok hadis nakletti. Ebu Cüheyfe, Abdullah bin Yazid el-Hatmi ve bir grup da onun rivayetine dayanarak hadis nakletti; bunların sonuncusu Ebu İshak el-Subeyî'dir {cite:ibn-hajar-isaba p.138}.
+## Anlatıcılar onun tarafındandır
+Peygamber'den babası, Ebu Bekir, Ömer ve diğerlerinden birçok hadis rivayet etti. Ebu Cuheyfa, Abdullah bin Yezid el-Hatmi ve sonuncusu Ebu İshaq el-Subai'i olan bir grup ondan rivayet etti {cite:ibn-hajar-isaba p.138}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta üç tartışmalı lakabı geçer: Ebu Amara, Ebu Amr ve Ebu el-Tufeyl, onu Hazraj'a atfeder. Kendisinden rivayete göre, Peygamber, genç yaşları nedeniyle onu İbn Ömer ile birlikte Badr'da reddetmiş, on dört ya da on beş savaş verdiği ve Peygamber, babası, Ebu Bekir, Ömer ve diğerlerinden hadisler aktardığı ve ölümünü 71 yılına yerleştirdiği rivayet edilmiştir. {cite:islamenc 108/10143}.
 
 ## Tomurcuklar için
-El-Bara' bin Azib El-Ensari El-Evsi, lakabı Ebu Amara; Peygamberimiz onu Bedir günü çok genç bulup geri gönderdi ve Uhud savaşına şahit oldu ve Peygamberimizle yaklaşık on dört savaşta birlikte savaştı.
+El-Bara' bin Azib el-Ensari el-Ewsi, Ebu Amarah olarak bilinir, Badr gününde Peygamber tarafından küçümsenmiş, öldürülmüş ve Peygamber ile yaklaşık on dört savaşa katılmıştır.
 
 ## Kaşifler için
-El-Bara' ibn 'Azib ibn el-Harith el-Ensari el-Evsi, Ebu Ammarah ve Ebu Amr olarak da bilinir, babası gibi Peygamberimizin sahabelerindendi. Şöyle demiştir: "Allah'ın Resulü beni ve İbn Ömer'i Bedir Savaşı'na katılmak için çok genç buldu, bu yüzden bizi geri gönderdi ve biz savaşa şahit olmadık." Uhud Savaşı'na katıldı ve rivayete göre Peygamberimizle on dört savaşta, başka bir rivayete göre ise on beş savaşta savaştı. Ayrıca şöyle demiştir: "Allah'ın Resulü ile on sekiz yolculuk yaptım." Ahmed, hadislerin hepsini doğrudan Peygamberimizden duymadıklarını, deve gütmekle meşgul oldukları için sahabelerin onlara rivayet ettiğini rivayet etmiştir. Ebu Amr el-Şeybani'ye göre Hicri 24 yılında Rey'i fetheden kişi odur, ancak başkaları buna katılmamaktadır. Tustar Muharebesi'nde Ebu Musa ile birlikte yer aldı ve Deve ve Siffin Muharebeleri'nde Ali ile birlikte savaştı, ayrıca Haricilere karşı da mücadele etti. Kufa'ya yerleşti ve orada bir ev inşa etti. Mus'ab ibn al-Zubayr'ın valiliği sırasında öldü ve İbn Hibban ölüm tarihini Hicri 72 olarak belirlemiştir.
+El-Bara' ibn Azib bin Harith el-Ensari el-Avsi, Ebu Amara olarak da bilinir, aynı zamanda Ebu Emr olarak da anılır. O ve babası sahabeydi. Şöyle dedi: "Allah'ın Elçisi beni, ben ve İbn Ömer gününde küçümsedi, bu yüzden biz de şahit olmadık." Birine tanık oldu ve rivayete göre Peygamber ile on dört kez sefer yaptı, başka bir rivayette ise on beş kez şöyle dedi: "Allah'ın Elçisi ile on sekiz sefer yolculuk ettim." Ahmed ondan rivayet etti tüm hikayelerini doğrudan Peygamber'den duymadıklarını; aksine sahabelerinin onlara anlattığını, çünkü develerin onları meşgul ettiği için anlattıklarını. Ebu Amr el-Şeybani'ye göre, 24 Hicri yılında Rey'yi fetheden kişi oydu; Ebu Amr el-Şeybani'ye göre, diğerlerine karşı çıktı. Ebu Musa ile gizlenmeye tanık oldu ve Ali el-Cemal ile Sifin'de Haricilere karşı savaştı. Kufa'ya yerleşti, orada bir ev inşa etti ve 72 Hicri'de anlatan Mus'ab bin al-Zubayr emirliğinde öldü.
 
 ## Öğrenenler İçin
-El-Bara' ibn 'Azib ibn el-Harith el-Ensari el-Evsi, diğer adıyla Ebu Ammarah ve Ebu Amr, babası gibi Peygamberimizin sahabelerindendi. Şöyle demiştir: "Allah'ın Resulü beni ve İbn Ömer'i Bedir Savaşı'na katılmak için çok genç buldu, bu yüzden bizi geri gönderdi ve biz de savaşa şahit olmadık." Abdurrahman ibn Evsace'nin rivayetinde ise şöyle eklenmiştir: "Uhud Savaşı'na şahit oldum." Rivayetlere göre Allah'ın Resulü ile on dört savaşa katıldı, başka bir rivayette ise on beş. Ayrıca şöyle demiştir: "Allah'ın Resulü ile on sekiz yolculuk yaptım." Ahmed ondan şöyle rivayet etmiştir: "Size Allah'ın Resulü hakkında anlattıklarımızın hepsini doğrudan ondan duymadık; sahabelerimiz bize anlattılar ve biz develeri otlatmakla meşguldük." Ebu Amr el-Şeybani'ye göre, 24 Hicri yılında Rey'i fetheden kişi oydu, ancak diğerleri bu görüşe katılmamaktadır. Ebu Musa el-Eş'ari ile birlikte Tustar Muharebesi'ne katıldı ve Deve Muharebesi, Siffin Muharebesi ve Haricilere karşı yapılan muharebelerde Ali'nin yanında savaştı. Kûfe'ye yerleşti ve orada bir ev inşa etti. Musab ibn el-Zübeyr'in valiliği sırasında vefat etti ve İbn Hibban ölüm tarihini 72 Hicri olarak belirlemiştir. Peygamberden ve babası Ebu Bekir'den, Ömer'den ve diğerlerinden rivayetle birçok hadis nakletti. Ebu Cüheyfe, Abdullah bin Yazid el-Hatmi ve bir grup da onun rivayetine dayanarak hadis nakletti; bunlardan sonuncusu Ebu İshak el-Subeyî'dir.
+El-Bara' ibn Azib bin Haris el-Ensari el-Avsi, Ebu Amara olarak da bilinir ve aynı zamanda Ebu Amr olarak da anılır, babasıyla arkadaşlık etmiştir. Şöyle dedi: "Allah'ın Elçisi beni, beni ve İbn Ömer gününde küçümsedi, bu yüzden geri döndük ve bunu görmedik." Abdülrehman ibn Avsace'nin rivayetinde ekledi: "Ve onlardan birine tanık oldum." Ondan rivayet edilir ki, Allah'ın Elçisi ile on dört savaşta sefere çıktı, başka bir rivayette ise on beş kez ve şöyle demiştir: "Yolculuk ettim Allah'ın Elçisi ile on sekiz yolculukta birlikte." Ahmed ondan rivayet etti: "Allah'ın Elçisi hakkında size söylediğimiz her şeyi ondan duyduk, sahabelerimiz anlattı ve o bizi deve sürüleriyle meşgul etti." Ebu Amr el-Şeybani'ye göre, 24 Hicri yılında Rayy'i ele geçiren ve diğerlerine karşı çıkan oydu. Ebu Musa el-Eş'eri ile Tusr Savaşı'na tanıklık etti ve Ali el-Cemal ile birlikte Siffin ve Harici savaşlarına katıldı. Kufa'ya yerleşti ve orada bir ev inşa etti. Mus'ab ibn al-Zubayr valiliği sırasında öldü ve İbn Hibban bunu 72 Hicri yılında rivayet etti. Peygamber'den, babası Ebu Bekir, Ömer ve diğerlerinden, Ebu Cuhayfa, Abdullah bin Yezid el-Hatmi ve sonuncusu Ebu İshaq el-Subai'i olan bir gruptan birçok hadis anlattı.

@@ -2,8 +2,23 @@
 id: place/hayyam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/hayyam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/hayyam.md}
 ---
-## Özet
-Hayyam, Puzzles diyarında, Rodha Nehri üzerinde, gölden yedi gün uzaklıkta ve kuzeyinde Jajan şehrinden bir şehirdir. Al-Idrisi, surun sonunda küçük olduğunu belirtir. {cite:nuzhat-al-mushtaq-2002 p.838}
+
+## الخلاصة
+حيام قلعة منيعة على رأس جبل صعب المرتقى في بلاد الأغزاز، على ضفة نهر روذا الكبير الذي يسافر فيه من البحيرة إلى حيام ثم إلى جاجان بينهما سبعة أيام؛ مدينتان صغيرتان في نهاية من الحصانة وحالهما صنف واحد.
+
+## Konum ve bağlam
+ترد في نزهة المشتاق في وصف بلاد ما وراء النهر، في موضع البحيرة شرقيها أرض حندغة قبيل من الأغزاز الرحل الظواعن؛ ويليها في النص جاجان ثم ذهلان وغربيان والغزية القديمة.
+
+## Metinlerde
+يقول الإدريسي: «وفي الشرق من هذه البحيرة أرض حندغة وهم قبيل من الأغزاز رحالة ظواعن وبلدهم بلد خصب ومراع كثيرة ومياه منخرقة وبرد زائد ومدينتهم التي يأوون إليها ويلجؤون إليها بحوائجهم تسمى حيام وهى قلعة منيعة على رأس جبل صعب المرتقى وهي في نهاية من المنعة والحصانة وهذا الجبل على ضفة نهر كبير يأتي من داخل بلاد الغزية من ناحية المشرق من جبل يسمى أصغرون ويسمى هذا النهر نهر روذا وهو نهر كبير يعبر بالقوارب ويسافر فيه من البحيرة إلى مدينة حيام ثم إلى مدينة جاجان وبين حيام وجاجان سبعة أيام» {cite:nuzhat-al-mushtaq-2002 p. 838}.
+ويصف ما أسفلها شمالاً: «ويقع أسفل مدينة حيام من جهة الشمال نهر عظيم يأتي من ناحية الشمال من الجبل الكبير الحاجز بين بلاد الغزية وبلاد البشجرتية ويسمى جبل مرغار وهو جبل عظيم عال لا يرتقي أحد إلى قنته للثلج الذي به والجمد التوالي عليه ويسعى هذا النهر بنهر مارغا ويوجد فيه إذا حمل التبر الكثير ويستخرج من قعره حجر اللازورد ويحمل منه الكثير إلى بلاد خراسان» {cite:nuzhat-al-mushtaq-2002 p. 839}.
+ومن ذهلان في جهة المغرب إلى حيام اثنتا عشرة مرحلة، ومن حيام إلى الغزية القديمة أربع مراحل {cite:nuzhat-al-mushtaq-2002 p. 841}.
+
+## ملاحظات للمحققين
+- خلاصة السجل تجعل المسافة سبعة أيام «بينها وبين البحيرة»؛ في النص السبعة أيام بين حيام وجاجان عبر نهر روذا، والسفر بالمراكب من البحيرة إلى حيام بلا عدد أيام — يحتاج الملخص إلى تصحيح.
+- عبارة المسح «ومدينة حيام بشماله وجاجان في جنوب النهر» ملتبسة؛ تُركت كما هي، وملخص السجل يجعل جاجان شمالها بينما السياق الجغرافي يقترح العكس.
+- إحداثيات السجل تقريبية في فارس/خليج فارس؛ سياق النص في بلاد الأغزاز الجبلية قرب البحيرة — يحتاج تحققاً جغرافياً.

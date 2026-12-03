@@ -2,12 +2,12 @@
 id: person/masada-ibn-hakama
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/masada-ibn-hakama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/masada-ibn-hakama.md}
 ---
 
-## Özet
-[[group/banu-fazara|Fazara]] kabilesinin önderlerinden Mes'adah ibn Hikmah ibn Malik ibn Hudeyfe ibn Bedir ; [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|Zeyd ibn Harita'nın Beni Fazara'ya karşı Vadi el-Kura'daki ikinci seferinde]] Kays [[person/qays-ibn-al-musakhkhar|ibn el-Musahar el-Ya'muri tarafından]] öldürüldü. Kays, onun öldürülmesi hakkında bir şiir yazdı ve İbn Bedir'e karşı kazandığı zaferi ve kaçışını anlattı. {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266} Oğlu Abdullah ibn Mes'adah, Ümmü Kırfe'nin kızıyla birlikte yakalanarak Peygamber'in huzuruna getirildi. {cite:ibn-hisham-saqqa 4/266}
+## Genel Bakış
+Mas'ada ibn Hakam ibn Malik ibn Hudhayfah ibn Badr, Banu Badr'dan, ustalar [[group/banu-fazara|Fazara]]. [[person/qays-ibn-al-musakhkhar|Qais bin Al-Musakkhar Al-Yamouri]] Onu öldürdüm [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|Zaid bin Haritha'nın Bani Fazara'ya ikinci baskını]] Wadi al-Qura'da ve Kays, onun öldürülmesiyle ilgili dizeler yazdı; İbn Badr üzerindeki kontrolünü ve kaçışını anımsattı. {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266} Oğlu Abdullah bin Mas'ada yakalanıp Um Karfa'nın kızıyla birlikte Peygamber'e getirildi. {cite:ibn-hisham-saqqa 4/266}
 
 ## Roman İşaretleri
-- İbn İshak onun tüm soy ağacını kaydetmiştir, ancak gelişinden sonra oğluna ne olduğuna dair bir şeyden bahsetmemiştir. {cite:ibn-hisham-saqqa 4/266}
+- İbn İshaq tam soyunu belirtir ancak oğlunun gelişinden sonra başına gelenleri anlatmaz. {cite:ibn-hisham-saqqa 4/266}

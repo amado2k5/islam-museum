@@ -2,12 +2,12 @@
 id: concept/idtiba
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/concept/idtiba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/idtiba.md}
 ---
 
 ## Özet
-Kartta, sağ omuzun örtülmesi eylemi, hacının giysisini sağ koltuk altından geçirip ucunu sol omzunun üzerinden atarak sağ omzunu açıkta bırakması olarak tanımlanır. Bu eylem, varış tavafının sünnetlerinden biri olarak kabul edilir ve yedi tavafın tamamında yapıldığı belirtilir. Hacı tavafını bitirdiğinde omzunu örter ve giysisini aşağı sarkıtır {cite:islamenc 105/1644}.
+Etiket kartı, Muharrem'deki hacını, sağ koltuk altından pelerini giyip ucunu sol omzunun üzerinden atan ve sağ omzunu ortaya çıkaran kişi olarak tanımlar. Bunu Tevaf el-Kadr'ın sünneti olarak sayar. Ayrıca yedi turda da orada olduğu belirtilir ve Taif bittiğinde omzunu kapatıp pelerinini gönderir {cite:islamenc 105/1644}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta, sağ omuzun örtülmesi eylemi, hacının giysisini sağ koltuk altından geçirip ucunu sol omzunun üzerinden atarak sağ omzunu açıkta bırakması olarak tanımlanır. Bu eylem, varış tavafının sünnetlerinden biri olarak kabul edilir ve yedi tavafın tamamında yapıldığı belirtilir. Hacı tavafını bitirdiğinde omzunu örter ve giysisini aşağı sarkıtır {cite:islamenc 105/1644}.
+Etiket kartı, Muharrem'deki hacını, sağ koltuk altından pelerini giyip ucunu sol omzunun üzerinden atan ve sağ omzunu ortaya çıkaran kişi olarak tanımlar. Bunu Tevaf el-Kadr'ın sünneti olarak sayar. Ayrıca yedi turda da orada olduğu belirtilir ve Taif bittiğinde omzunu kapatıp pelerinini gönderir {cite:islamenc 105/1644}.

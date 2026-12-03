@@ -2,14 +2,14 @@
 id: person/abu-ghalib-al-zurari
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-ghalib-al-zurari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-ghalib-al-zurari.md}
 ---
 ## Genel Bakış
-Ahmed ibn Muhammed bin Süleyman, Ebu Ghalib el-Sansani el-Zurari. El-Zerkali onu kendi döneminde İmamiyiye'nin şeyhi olarak tanımlar ve İmamiyye, Şii mezheplerinden biridir. Bu, el-Zerkali tarafından aktarılan ve müze tarafından onaylanmayan mezhepsel bir tanımdır {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 209}. Kufe'den gelmiş ve Bağdat'ta {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 209} yerleşmiştir. El-Zerkali, doğumunu 285 Hicri yılında, yani 898 M.S.'ye karşılık gelir ve 368 Hicri'de (M.S. 978 yılına karşılık gelen) ölümünü {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 209} belirtir.
+Ahmed ibn Muhammed bin Süleyman, Ebu Ghalib el-Sanni el-Zurari. El-Zerkali onu kendi döneminde İmamiyiye'nin şeyhi olarak tanımlar ve İmamiyye bir Şii grubudur. Bu, el-Zerkali'ye atfedilen bir bağlılık tanımıdır ve müze tarafından benimsenen bir isim değildir. Kufa'dan olup Bağdat'a yerleşmiştir. El-Zerkali, doğumunu 285 Hicri yılında, yani 898 M.S. ve 368 Hicri'de (M.S. 978 yılına karşılık gelen yıl) ölümünü belirtir. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 209}
 
 ## Onun oranı
-Soyu Zurara ibn A'yan al-Shaybani'ye kadar uzanır ve al-Zerkali, atalarından birinin onların özgürleştirilenleri arasında olduğunu belirtir {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 209-210}.
+Soyu, Zurara ibn A'yan al-Shaybani'ye kadar uzanır ve el-Zerkali, atalarından birinin onların özgür bırakılanları arasında olduğunu söyler. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 209-210}
 
 ## Yazıları
-Kitapları arasında 'Al-Tarikh' vardı ancak tamamlamadı. El-Zerkali yaklaşık bin sayfa {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 210} yazdığını belirtir.
+"Al-Tarikh"i yazdı ama tamamlamadı. El-Zerkali, yaklaşık bin sayfa yazdığını belirtir. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 210}

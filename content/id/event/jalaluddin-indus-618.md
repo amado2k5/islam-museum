@@ -2,14 +2,14 @@
 id: event/jalaluddin-indus-618
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/jalaluddin-indus-618.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/jalaluddin-indus-618.md}
 ---
-## Ringkasan
-Ibn al-Imad menceritakan peristiwa Jalal al-Din kepada bangsa Tatar pada tahun 618 H, termasuk pertemuannya dengan Genghis Khan di Sanad di Shawwal. {cite:shadharat-dhahab p.79}
+## Ikhtisar
+Ibn al-Imad menceritakan urusan Jalaluddin dengan bangsa Tatar pada tahun 618 H, termasuk pertemuannya dengan Genghis Khan di Sungai Indus di Shawwal. {cite:shadharat-dhahab p.79}
 
-## Fakta
-Jalal al-Din mengumpulkan pasukannya dan bertemu Tulay Khan ibn Genghis Khan, tetapi Tulai Khan hancur dan beberapa Tatar ditangkap. Genghis Khan mengumpulkan pasukannya dan berbaris menuju Sindh, di mana Jalal al-Din menemuinya di Shawwal, tetapi pasukannya juga dikalahkan. {cite:shadharat-dhahab p.79}
+## Pertempuran
+Jalal al-Din mengumpulkan pasukannya dan bertemu Tuli Khan, putra Genghis Khan; Tuli Khan mengalahkan Tuli Khan dan menangkap sekelompok Tatar. Genghis Khan kemudian mengumpulkan pasukannya dan berbaris menuju Sungai Indus, di mana Jalal al-Din menemuinya di Shawwal dan juga mengalahkan pasukannya. {cite:shadharat-dhahab p.79}
 
 ## penyergapan
-Ibn al-Imad menyebutkan bahwa sebuah penyergapan sepuluh ribu orang memberontak melawan Muslim, menghancurkan tepi kanan, dan menangkap putra Sultan. Rezimnya tercerai-berai dan mundur ke tepi Sungai Indus. {cite:shadharat-dhahab p.79}
+Ibn al-Imad mengatakan bahwa penyergapan sepuluh ribu orang menyatukan kembali umat Muslim, menghancurkan sayap kanan, dan menangkap Ibn al-Sultan. Rezimnya runtuh dan mundur ke tepi Sungai Indus. {cite:shadharat-dhahab p.79}

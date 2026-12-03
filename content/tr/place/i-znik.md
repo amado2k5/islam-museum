@@ -2,11 +2,11 @@
 id: place/i-znik
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/i-znik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/i-znik.md}
 ---
-## Özet
-İznik, Alman kataloğunda kayıtlı bir yerdir. Yaqut'un Ülkeler Sözlüğü'nün ilk iki bölümünde adı geçmediği için, bu sayfa Alman Arkeoloji Enstitüsü kataloğunda kaydedilenlerle sınırlıdır.
+## نظرة عامة
+إزنيك هو مكان مسجل في السجل الألماني. لم يظهر في أول مجلدين من كتاب يعقوب "جامع البلدان"، لذا تحتفظ هذه الصفحة بما سجله iDAI.gazetteer.
 
 ## Alman Arkeoloji Enstitüsü kataloğunda
-Alman Arkeoloji Enstitüsü kataloğunda bu yer 2284833 numarası altında kaydedilmiş ve tercih edilen adı 'Iznik' olarak kaydedilmiştir; bu da burayı iyi bilinen bir yer olarak sınıflandırır; dizideki ana adı ise idari birim olan 'Bursa (Provinz)'dir. Kayıtlı isimleri arasında 'Nicaea', 'Nikaia' ve 'İznik' bulunmaktadır. Dış tanımlayıcılarla bağlantılıdır: Geumims 745026, GND 4027895-5 ve Arakni 1208236. {cite:idai-gazetteer 2284833}
+يدرج موقع iDAI.gazetteer هذا المكان تحت رقم 2284833 مع الاسم المفضل «إيزنيك»، ويصنف كمكان مأهول؛ أما الاسم الأم في التسلسل الهرمي فهو «بورصة ⁦(بروفينز)⁩» ⁦(وحدة إدارية)⁩. ومن بين أسمائها المسجلة «نيكايا»، «نيكايا» و«إزنيك». يربط المكان بأسماء الجغرافية رقم 745026، ورقم GND 4027895-5، وأراكني رقم 1208236. {cite:idai-gazetteer 2284833}

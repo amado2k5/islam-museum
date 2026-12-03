@@ -2,11 +2,11 @@
 id: person/ibn-al-taj-baghdadi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-al-taj-baghdadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibn-al-taj-baghdadi.md}
 ---
 ## Ringkasan
-Al-'Alaa ibn al-Taj al-Baghdadi al-Shafi'i, imam, ulama hadis, narator yang mahir, dan penyampai Baghdad pada zamannya; lahir pada tahun 793 H, ia mendengar dari al-Hasani dan al-Qasri, dan di masa mudanya dari Abu Huraira ibn al-Dhahabi, serta mendengar dari sekelompok orang di Kairo dan Damaskus. {cite:shadharat-dhahab}
+Al-Alaa ibn Taj al-Baghdadi, Imam Shafi'i, ulama hadis, yang tepat dan melimpah — sosok indah Baghdad pada zamannya; lahir pada tahun 793 H, ia belajar di bawah bimbingan Al-Hasani dan Al-Qusri, di masa mudanya dari Abu Huraira ibn Al-Dhahabi, dan di Kairo serta Damaskus dari sebuah kelompok. {cite:shadharat-dhahab}
 
-## perselingkuhannya
-Ia adalah orang yang benar, baik, berpengaruh dalam urusan akhirat, sering menjadi narator, dan seorang penyembah yang taat. Ia menghadiri pertemuan pembacaan dan sangat menghormati pengajaran serta mengeluarkan fatwa. Ia memimpin kelompok di banyak bidang, dan mereka memanggilnya 'pembaca.' Al-Dhahabi berkata: Ia mulia; ia meninggal pada tahun 867 H dan dimakamkan di pemakaman Bab Nasr. {cite:shadharat-dhahab}
+## Statusnya
+Seorang pria benar yang lebih menyukai hal-hal akhirat, kaya dalam transmisi, teguh dalam ibadah, terhubung dengan sesi pembacaan, sangat dihormati dalam pengajaran dan mengeluarkan fatwa, serta memimpin kelompok dalam banyak seni—mereka memanggilnya al-Maqari; al-Dhahabi mengatakan dia terkenal; dia meninggal pada tahun 867 dan dimakamkan di pemakaman Bab Nasr. {cite:shadharat-dhahab}

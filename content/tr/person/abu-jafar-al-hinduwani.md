@@ -2,17 +2,17 @@
 id: person/abu-jafar-al-hinduwani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-jafar-al-hinduwani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-jafar-al-hinduwani.md}
 ---
 ## Genel Bakış
-Muhammed ibn Abdullah ibn Muhammed, Ebu Ca'fer el-Balkhi el-Hindawani. İbn al-İmad, 362 Hicri yılındaki ölümler arasında 'Şadharat al-Dhahab'da bunu belirtir; bu tarih yaklaşık 972 ve 973 yıllarına karşılık gelir ve türemiş biçimi {cite:shadharat-dhahab vol. 4 p. 328}'dir.
+Muhammed ibn Abdullah ibn Muhammed, Ebu Ca'far el-Balkhi el-Hindawani. İbn al-Imad, onu 'Şadharat el-Dhahab'da, yaklaşık 972 ve 973 yıllarına denk gelen 362 Hicri yılında, türev bir dönüşümle ölenler arasında anmaktadır. {cite:shadharat-dhahab vol. 4 p. 328}
 
 ## Unvanı ve Bilgisi
-İbn al-Imad, fıkıh ustaları arasında kendisine Ebu Hanife el-Saghir {cite:shadharat-dhahab vol. 4 p. 329} denildiğini söyler. Muhammed bin Akil el-Balxi ve diğerlerinden hadisler anlatmıştır {cite:shadharat-dhahab vol. 4 p. 329}.
+İbn al-Imad, fikıh konusundaki uzmanlığı nedeniyle kendisine Ebu Hanife el-Saghir denildiğini ve Muhammed bin Akil el-Balxi ve diğerlerinden hadisler anlattığını söyler. {cite:shadharat-dhahab vol. 4 p. 329}
 
 ## Ölümü ve Statüsü
-Buhara'da öldü ve İbn al-Imad'a {cite:shadharat-dhahab vol. 4 p. 329} göre kendi zamanında o toprakların şeyhiydi.
+İbn al-İmad, Bukhara'da öldüğünü ve kendi zamanında o toprakların şeyhi olduğunu belirtir. {cite:shadharat-dhahab vol. 4 p. 329}
 
 ## Onun oranı
-İbn el-İmad el-Hindvani, bunu 'ha' üzerine bir kasra ve 'dal' üzerinde bir damma ile hamma ile düzeltir ve bunun Balkh'ta {cite:shadharat-dhahab vol. 4 p. 329} bir ilçe olan Bab Hindwan'a atfedildiğini söyler.
+İbn el-İmad, 'al-Hindwani'yi doğru şekilde yazıyor; 'ha' üzerinde bir kasra ve hammada damma var; bunun Balkh'ta bir ilçe olan Bab Hindwan'a atfedildiğini söylüyor. {cite:shadharat-dhahab vol. 4 p. 329}

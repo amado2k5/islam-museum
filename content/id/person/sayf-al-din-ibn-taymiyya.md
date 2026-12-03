@@ -2,11 +2,11 @@
 id: person/sayf-al-din-ibn-taymiyya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/sayf-al-din-ibn-taymiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/sayf-al-din-ibn-taymiyya.md}
 ---
-## Ringkasan
-Sayf al-Din Ibn Taymiyyah, pengkhotbah Harran dan putra pendakwahnya al-Fakhr; ia mendengarnya dari ayahnya Fakhr al-Din, Abd al-Qadir al-Rahhawi, dan lainnya. Ia pergi ke Baghdad dan mendengar dari Ibn Sukayna, Ibn Tabarzad, dan lainnya, serta mempelajari hukum di bawah bimbingan Ghulam Ibn al-Munni. {cite:shadharat-dhahab p. 205}
+## Ikhtisar
+Sayf al-Din ibn Taymiyyah, pendakwah Harran dan putra pendakwahnya al-Fakhr; ia mendengar di sana dari ayahnya Fakhr al-Din, Abd al-Qadir al-Rahawi, dan lainnya. Ia pergi ke Baghdad di mana ia mendengar Ibn Sukayna, Ibn Tabarzad, dan lainnya, serta mempelajari hukum dari Ghulam ibn al-Muni. {cite:shadharat-dhahab p. 205}
 
-## Dewan
-Ia kembali ke Harran dan menggantikan ayahnya setelah kematiannya, menyampaikan khotbah, berkhotbah, mengajar, dan menyampaikan tafsir di masjid dengan kursi; Ibn Hamdan berkata: Ia adalah seorang pengkhotbah, pemimpin, teguh, dan terdiri dari karya-karya tambahan tentang tafsir ayahnya serta dedikasikan kedekatan dengan penduduk tanah itu. {cite:shadharat-dhahab p. 205}
+## kursi
+Ia kembali ke Harran dan menggantikan ayahnya setelah kematiannya — ia berkhotbah, mendorong, mengajar, dan memberikan interpretasi dari kursi masjid kongregasi; Ibn Hamdan mengatakan ia adalah pengkhotbah penasihat, presiden, tegas, dan seimbang. Karya-karyanya mencakup karya-karya tambahan yang melengkapi interpretasi ayahnya dan "Cahaya kedekatan kecuali penghuni musik." {cite:shadharat-dhahab p. 205}

@@ -2,15 +2,17 @@
 id: concept/litham-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/litham-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/litham-fiqh.md}
 ---
 ## Özet
-Dilde 'litham' ağız veya dudak üzerindeki niqabı, çoğulu 'latham' anlamına gelir ve 'tilmat' peçenin sıkılaştırılması anlamına gelir. Yeri 'al-multam'dır, yani burun ve çevresi; hukukçuların kullanımı bundan sapmaz {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573}. Maske, bir kadının başını ve güzelliklerini örtmek için taktığı maskedir; khimar ise kadının başını kapatmak için kullandığı maskedir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573}.
+Dilde 'litham' ağız veya dudak üzerindeki niqabı, çoğulu 'latham'ı, 'tiltam' örtüyü sıkılaştırmayı ifade eder ve 'al-multam' burnu ve çevresini ifade eder; hukukçuların kullanımı bundan sapmaz {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573}. Maske, bir kadının başını ve hayırseverlerini örtmek için taktığı maskedir; khimar ise kadının başını örtmek için kullandığı maskedir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573}.
 
 ## İbadetçiyi maske ile
-Hukukçular arasında namaz sırasında burun ve ağzı kapatmanın hoşlanmaması konusunda bir anlaşmazlık yoktur; İbn al-Mundir, alimler arasında ondan saklayan herkesin bundan hoşlanmadığını, ancak Al-Hasan bundan hoşlanmadığını ve ağzı kapatmasına izin verdiğini söyledi. İbn Ömer, Said, El-Hasan el-Basri, El-Avzai, Malik, Ahmed ve İshaq {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573} bundan hoşlanmazdı.
+Hukukçular arasında namaz sırasında burun ve ağzı kapatmanın hoşlanmaması konusunda bir anlaşmazlık yoktur; İbn al-Munzir, bunu alimlerden saklayanların bundan hoşlanmadığını, ancak Al-Hasan'ın hoşlanmadığını ve ağzı kapatmaya izin verdiğini söylemiştir; İbn Ömer, Said, El-Hasan el-Basri, El-Avzai, Malik, Ahmed ve İshaq ise bundan hoşlanmamıştır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573}.
 
 ## Yasak kadın peçelidir
-Hukukçular, bir kadının ihramının yüzünde olduğunu, bu yüzden onu örtmesinin yasak olduğunu savunmuşlardır; mahram olmayanların gözlerini engellemek için örtmesi gerekse bile, Arkbanların onların derisinden kaçınmak için yüzüne bir giysi çeker; Aişe, Arkbanların ihramdayken yanlarından geçtiklerini ve karşıdan geçerlerse cülbabimlerini yüzlerine çekip çıkardıklarını anlatmıştır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13574}. İhramda bir kadının, çamur veya safran dokunmuş kıyafetler dışında istediği kıyafetleri giyer, niqab veya peçe takmaz, isterse giysiyi yüzüne çektiği rivayet edilir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13574}. İhram maddesi hakkında ayrıntılar {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13574}.
+Hukukçular, bir kadının ihramının yüzünde olduğunu, bu yüzden onu kapatmasının yasak olduğunu savunmuşlardır; eğer yabancıların gözlerini engellemek için yüzüne örtmesi gerekirse, onun derisinden kaçınmak için yüzüne bir giysi çeker; Aişa, binicilerin ihramdayken yanlarından geçtiklerini, bu yüzden jilbablarını yüzlerine çekip karşıya geçerlerse yüzlerini çıkardıklarını anlatmıştır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13574}. İhram halindeki bir kadının çamur veya safran dokunmuş giysiler hariç istediği kıyafetleri giyebileceği, burka veya duvak giymemesi gerektiği ve isterse giysiyi yüzüne çekebileceği rivayet edilir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13574}. Ve ayrıntılar İhram makalesinde yer alıyor {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13574}.
 
+## İslami İçerik Ansiklopedisi'nde
+Etiket, peçe örtüsünü ağız veya burun örtüsü olarak tanımlar; örneğin bir giysi, niqab veya benzeri bir giysi ve ağız ile burnu bir giysi veya benzeri bir giysiyle kapatmak anlamına gelir. Bir kadının ihramda olduğu için peçe takmaması gerektiği ve erkekler yanından geçerse yüzünü örten şeyle kapattıkları belirtilir. İhramda bir erkeğin ise bunu yapması zorunluluk dışında yasaktır. Dilde bunun burnu ve çevresini örten şey olduğu belirtilir. {cite:islamenc 105/1684}.

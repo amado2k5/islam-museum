@@ -2,14 +2,14 @@
 id: work/maqasid-al-shariah-as-philosophy-of-islamic-law
 lang: tr
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art4c"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art4c", source: "content/ar/work/maqasid-al-shariah-as-philosophy-of-islamic-law.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/work/maqasid-al-shariah-as-philosophy-of-islamic-law.md}
 ---
 ## Özet
 
-*Maqasid al-Shariah as Philosophy of Islamic Law: A Systems Approach*, Câsir Avde'nin makasıdı ve hukuk teorisini sistem teorisi üzerinden okumayı öneren çalışmasıdır; 2008'de Londra ve Washington'da Uluslararası İslam Düşüncesi Enstitüsü tarafından 347 sayfa olarak yayımlandı. {cite:openlibrary-maqasid-al-shariah-auda-2008} {cite:archive-org-maqasid-al-shariah-auda-2008}
+*Şeriatın İslami Şeriatta Felsefe Olarak Maksidi: Sistemik Bir Yöntem* Jasser Ouda'nın sistem teorisi aracılığıyla amaçlanan anlamı ve hukuk teorisini okumayı öneren bir çalışmasıdır. Çalışma, 2008 yılında Londra ve Washington'daki Uluslararası İslami Düşünce Enstitüsü tarafından 347 sayfa halinde yayımlanmıştır. {cite:openlibrary-maqasid-al-shariah-auda-2008} {cite:archive-org-maqasid-al-shariah-auda-2008}
 
 ## Yayın ve baskılar
 
-Girişten sonra kitap yedi bölümdür: çağdaş bir bakışla makasıd, analiz felsefesi ve yöntemi olarak sistemler, İslam hukuku, imamları ve mezhepleri üzerine tarihî bir inceleme, klasik ve ardından çağdaş hukuk teorileri, hukuk teorilerine sistem yaklaşımı ve sonuçlar. Kaynakça 259-328. sayfaları kaplar. {cite:archive-org-maqasid-al-shariah-auda-2008}
+Girişten sonra kitap yedi bölümden oluşur: Çağdaş Bakış Açısından Anlam, Sistemler Felsefe ve Analiz Yöntemi Olarak, İslam Fıkıhının Tarihsel İncelemesi, İmamları ve Okulları, İslam Hukukunun Klasik ve Çağdaş Teorileri, Sistemlerin Fıkıh Teorilerine Yaklaşımı ve Sonuçlar. Bibliyografya 259 ila 328. sayfaları doldurmaktadır. {cite:archive-org-maqasid-al-shariah-auda-2008}

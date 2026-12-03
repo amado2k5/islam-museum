@@ -2,13 +2,13 @@
 id: event/banu-amir-sack-basra-588
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/banu-amir-sack-basra-588.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/banu-amir-sack-basra-588.md}
 ---
-## Özet
-Hicri 588 yılının Safer ayında, Beni Emirler, Amira önderliğinde büyük kalabalıklar halinde toplanarak [[place/basra|Basra'ya doğru yola çıktılar]]. Emir Muhammed ibn İsmail, Halife el-Nasır'ın Memlüklerinden Emir Tuğrul adına hareket ediyordu. Cumartesi günü, Safer ayının altıncı gününde Basra'ya vardılar. {cite:kamil-ibn-al-athir p. 214-215}
+## Genel Bakış
+588 Hicri Sefer'de, Banu Emir, bir prensesin liderliğinde büyük sayılarda toplandı ve mart ayında ilerledi [[place/basra|Basra]]. Prens, eyaletlerin sorumlusu Prens Taghril'in yardımcısı olan Muhammed bin İsmail'di ve Halife el-Nasir'e aitti. Cumartesi günü, Safar'ın altıncı gününde vardılar. {cite:kamil-ibn-al-athir p. 214-215}
 
-## Çatışma ve yağma
-Prens Muhammed onları karşılamak için dışarı çıktı ve Darb el-Midan'da gün sonuna kadar savaş devam etti. Araplar geceleyin surları aştılar ve şehre girerek kervansarayları ve bazı dükkanları yağmaladılar. Daha sonra Basra ve çevredeki kırsal kesimden gelen prensin kuvvetleri yenilgiye uğradı ve Araplar Basra'ya girerek şehri yağmaladılar, bu da şehir sakinlerinin kaçmasına neden oldu. Daha sonra şehir sakinleri şehre geri döndüler. {cite:kamil-ibn-al-athir p. 214-215}
+## Çatışma ve yağmalama
+Prens Muhammed onları karşılamak için dışarı çıktı ve savaşlar arenaya giden yolda gün sonuna kadar devam etti. Araplar gece duvarı kırıp şehre girdiler, hanları ve bazı mahalleleri yağmaladılar. Sonra prens tarafından Basra ve kırsaldan toplanan kuvvetler yenildi. Araplar Basra'ya girdi, yağmaladı ve halkı ayrıldı. Halk daha sonra geri döndü. {cite:kamil-ibn-al-athir p. 214-215}
 
-İbn el-Athir, bu hikayeyi Hicri 593 yılında gördüğünü söylüyor. {cite:kamil-ibn-al-athir p. 214-215}
+İbn al-Athir, aynı hikayeyi 593 Hicri yılında gördüğünü söyler. {cite:kamil-ibn-al-athir p. 214-215}

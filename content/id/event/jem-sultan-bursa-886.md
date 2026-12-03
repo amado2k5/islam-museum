@@ -2,11 +2,11 @@
 id: event/jem-sultan-bursa-886
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/jem-sultan-bursa-886.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/jem-sultan-bursa-886.md}
 ---
-## Ringkasan
-Dalam perang saudara, setelah kematian Mehmed sang Penakluk pada tahun 886 H / 1481 M, penduduk Bursa berpihak pada Pangeran Cem, yang tetap menjadi sultan selama delapan belas hari dan mencetak rel atas namanya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}
+## Ikhtisar
+Dalam perang saudara, setelah kematian Mehmed II pada tahun 886/1481, penduduk Bursa mendukung Pangeran Cim, yang tetap tinggal di kota sebagai sultan selama delapan belas hari dan mencetak koin atas namanya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}
 
 ## delapan belas hari
-Al-Sallabi menyebutkan bahwa Cem tinggal di Bursa ketika ia mendengar kematian ayahnya, sehingga ia mengambil sumpah setia dari rakyatnya dan mengusulkan kepada saudaranya Bayezid pembagian negara — Eropa untuknya dan Asia untuk Cem — tetapi Bayezid menolak prinsip pembagian dan menyiapkan pasukan untuk bergerak ke Bursa dan menyerangnya, sehingga Cem melarikan diri ke Sultan Mamluk Qaitbay di Mesir. {cite:dawlat-uthmaniyya-salabi p. 163} Cem berencana memerintah Anatolia setidaknya dengan Bursa sebagai ibu kotanya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}
+Al-Salbi menulis bahwa Cem tinggal di Bursa ketika kabar kematian ayahnya sampai kepadanya, dan ia mendapatkan kesetiaan penduduk kota; ia mengusulkan pembagian kekaisaran—Eropa untuk Bayezid, dan Asia untuk dirinya sendiri—namun Bayezid menolak prinsip yang sama, lalu membawa pasukan menuju Bursa, dan menyerang, membawa Cem ke Sultan Mamluk Qitbay di Mesir. {cite:dawlat-uthmaniyya-salabi p. 163} Cım berencana memerintah Anatolia setidaknya dengan Bursa sebagai ibu kotanya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}

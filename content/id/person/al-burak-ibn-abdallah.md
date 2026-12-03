@@ -2,8 +2,8 @@
 id: person/al-burak-ibn-abdallah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/al-burak-ibn-abdallah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-burak-ibn-abdallah.md}
 ---
 ## Ikhtisar
 Al-Buraq ibn Abdullah al-Tamimi, salah satu Kharijit Banu Tamim. Al-Suyuti menyebutkan bahwa ia membangun rumah di Mekah bersama Ibn al-Muljam dan Amr ibn Bakr untuk membunuh ketiga pangeran pada malam tanggal tujuh belas Ramadan tahun 40 H. {cite:tarikh-khulafa-minhaj-1434 p.295}

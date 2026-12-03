@@ -2,11 +2,11 @@
 id: person/abu-al-baqa-al-kafawi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/abu-al-baqa-al-kafawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-al-baqa-al-kafawi.md}
 ---
 ## Genel Bakış
-Eyyub bin Musa el-Hüseyni el-Kureymi el-Kafavi, Ebu el-Baka, el-Kulliyat baskısının yazarı, Hanefi yargıçlarından biriydi {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 25}. Kaf, Türkiye, Kudüs ve Bağdat'ta yargıç olarak yaşadı ve görev yaptı, ardından İstanbul'a döndü, burada öldü ve Halid'in mezarına defnedildi {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 25}. Başlıkta ölüm yılı 1094 Hicri olarak belirtilir, bu da 1683 M.S. ile örtüşür, ancak biyografide doğum yılı belirtilmez {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 25}.
+Eyyub bin Musa el-Hüseyni el-Quraymi el-Kafavi, Ebu el-Baka, basılı 'el-Kulliyat' kitabının yazarı, Hanefi yargıçlarından biriydi. Türkiye'de, Kudüs'te ve Bağdat'ta el-Zerkali ile birlikte olan 'Kafah'ta yaşadı ve yargı görevlerinde bulundu. Daha sonra İstanbul'a döndü, orada öldü ve Turbah Halid'e defnedildi. Ayrıca Türkçe başka kitapları da vardır. {cite:al-aalam vol. 2 p. 38}
 
-## Eserleri
-El-Zarkali, adını vermediği başka bir Türkçe kitabı olduğunu belirtti {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 25}.
+## Ölüm yılı
+Çeviri başlığı, kartında kayıtlı olan 1683 yılına bağlı olan 1094 yılını taşıyor. {cite:al-aalam vol. 2 p. 38} Al-Zarkali, kenar notunda "Idah al-Maknoon" kitabının ölümünü 1093'te, "Yayınlar Sözlüğü"nde 1095'te ve "Hadiyat al-Arifin"de Kudüs'te yargıç olarak öldüğünü belirtir; bu nedenle ölümüyle ilgili birçok görüş vardır. {cite:al-aalam vol. 2 p. 38}

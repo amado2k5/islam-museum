@@ -2,8 +2,8 @@
 id: person/ibn-arabi-muhyi-al-din
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/ibn-arabi-muhyi-al-din.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-arabi-muhyi-al-din.md}
 ---
 ## Özet
 'Al-Futuhat' kitabının yazarı Büyük Şeyh Muhyiddin ibn al-Arabi. {cite:nafh-tib-maqqari p. 172-173}
@@ -64,3 +64,6 @@ Anadolu'da kitapları Osmanlı okullarında müfredat haline geldi, Qaysari, Yaz
 - **Ehl-sünnet: İslam Ansiklopedisi tarafından aktarılan fetvalar**: Makale, İbn Teymiyye, Taqi al-Din el-Subki ve Badriddin İbn Cema'ah'ın görüşlerinin yenilik olduğunu, el-Fusus'un ise inançsızlık olduğunu hükmettiklerini bildirmektedir. {cite:encyclopaedia-of-islam-2 vol. 3 p. 743}
 - **Ehl-el-Sünnet: Makalede bildirilen savunucular**: Kendisi el-Suyuti, El-Şa'rani ve Kemal Paşa Zadeh'in fetvası tarafından savunuldu. Makale, ona verilen tepkilerin sonrasında devam ettiğini belirtiyor. {cite:encyclopaedia-of-islam-2 vol. 3 p. 743}
 :::
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta İbn Arapi'nin bazı Sufilerin Büyük Şeyh olarak adlandırdığı Sufi filozof olarak Ebu Bekir Muhammed bin Ali el-Tai el-Endülüs olarak tanımlanır. 560 yılında Murcia'da doğmuştur. Kartta, filozofların ve birlik halkının mistisizmi üzerine bir eser yazdığı ve birlik ve birlik ile Firavun'un inancıyla ilgili kendisine atfedilen ifadeleri Sünni bir tonla eleştirdiği belirtilir. Bir grup âlimin bu ifadeleri dinden sapmalar olarak gördüğü ve destekçilerinin bunların kendisine karşı yanlış olduğunu iddia ettiği belirtilir. Ayrıca çağdaşlarına atfedilen tanıklıklar, İbrahim el-Ca'bari ve Necmeddin İbn el-Hakim'in tanıklıkları da yer alır. Bu hükümler el-Baka'ya ve onlardan aktardıkları hükümlere atfedilir ve müze tarafından kabul edilmez; kartta İbn Arabi hakkındaki Sufilerin görüşü belirtilmez {cite:islamenc 108/10394}.

@@ -2,8 +2,8 @@
 id: person/shabath-ibn-ribi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/shabath-ibn-ribi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/shabath-ibn-ribi.md}
 ---
 ## Ikhtisar
 Shabbat ibn Rabi' al-Tamimi al-Yarbu'i, salah satu bangsawan dan ksatria; ia dan al-Ahnaf adalah penguasa Tamim. {cite:siyar-alam-nubala-ideas-house p.1966}

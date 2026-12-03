@@ -2,18 +2,17 @@
 id: person/al-harith-ibn-amr-al-kindi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-harith-ibn-amr-al-kindi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-harith-ibn-amr-al-kindi.md}
 ---
+## Ikhtisar
+Al-Harith ibn Amr ibn Hajar al-Kindi, dari [[group/kinda|Agak seperti]], yang menunjuk Qabad ibn Fairuz [[place/al-hira|Kebingungan]] Setelah dia dibebaskan [[person/al-mundhir-ibn-ma-al-sama|Al-Mundhir bin Ma'alasama]], karena al-Mundhir menolak undangan Qubad ke ajaran Mazdaki. {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}
 
-## Ringkasan
-Al-Harith ibn Amr ibn Hajar al-Kindi, dari [[group/kinda|Kinda]], yang diangkat Qubad ibn Fairuz [[place/al-hira|sebagai gubernur al-Hirah]] setelah memberhentikan [[person/al-mundhir-ibn-ma-al-sama|al-Mundhir ibn Ma' al-Sama']] karena menerima undangan Qubadh ke sekolah Mazdaki {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
-
-## Isolasi dan Penerbangan
-Ia menggantikan Qubad [[person/khosrow-i-anushirvan|Khosrow Anushirwan]], yang sangat tidak menyukai doktrin ini. [[person/mazdak|Mazdak]] dan banyak orang lain yang mengikuti doktrinnya dibunuh, dan al-Mundhir dikembalikan ke gubernur al-Hirah. Ia mencari Al-Harith ibn Amr, tetapi melarikan diri ke tanah Kalb, di mana ia tinggal hingga wafat {cite:mubarakpuri-raheeq p.26}.
+## Pemecatan dan Pelarian
+Khalaf Qobad [[person/khosrow-i-anushirvan|Khosrow Anushirwan]], yang sangat membenci doktrin ini. Dia dibunuh [[person/mazdak|Mazdaq]] Banyak dari mereka yang memeluk kepercayaannya dipulihkan, sehingga Al-Mundhir diangkat kembali ke pemerintahan Al-Hirah. Ia mencari Al-Harith ibn Amr, tetapi ia melarikan diri ke tanah Banu Kalb dan tinggal di antara mereka hingga kematiannya. {cite:mubarakpuri-raheeq p.26}
 
 ## Apa yang tidak disebutkan di sini
-Raja Kindah di Najd dan komando Al-Harith bersama Banu Asad tidak disebutkan dalam konteks ini.
+Benteng tersegel di sini tidak menyebutkan Kerajaan Kanada di Najd, dan Al-Harith juga tidak memiliki hubungan dengan Banu al-Asad.
 
 ## Untuk pengunjung muda
-Al-Harith al-Kindi memerintah al-Hirah untuk waktu singkat atas perintah raja Persia, lalu melarikan diri ketika raja berubah.
+Al-Harith al-Kindi memerintah Al-Hirah untuk waktu singkat atas perintah raja Persia, lalu melarikan diri ketika raja berubah.

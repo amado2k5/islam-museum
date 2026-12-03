@@ -2,11 +2,11 @@
 id: person/jamal-al-din-al-zaylai
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/jamal-al-din-al-zaylai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/jamal-al-din-al-zaylai.md}
 ---
 ## Ikhtisar
-Abdullah ibn Yusuf ibn Muhammad al-Zayla'i, Abu Muhammad, Jamal al-Din, seorang ahli hukum dan ulama hadis {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. Asal-usulnya berasal dari al-Zayla'a di Somalia, dan ia meninggal di Kairo {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. Al-Zarkali menyebutkan kematiannya pada tahun 762 H, yang bertepatan dengan tahun 1360 M, tetapi tidak menyebutkan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}.
+Abdullah ibn Yusuf ibn Muhammad al-Zayli, Abu Muhammad, Jamal al-Din, adalah seorang ahli hukum dan ahli hadis {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. Al-Zarkali mengatakan bahwa asal-usulnya berasal dari Zila di Somalia dan bahwa ia meninggal di Kairo {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. Ia menyebutkan kematiannya pada tahun 762 H, 1360 M, tetapi tidak menuliskan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}.
 
-## Karya-karyanya
-Di antara bukunya adalah "Nasb al-Raya fi Takhrij Ahadith al-Hidayah," yang dicetak dalam aliran Hanafi, dan "Takhrij Ahadith al-Kashshaf" dalam naskah {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. Al-Zarkali membedakannya dari [[person/uthman-al-zaylai|Uthman al-Zayla'i]], komentator "Al-Kanz" {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. Pada halaman yang sama, salinan halaman dari naskah "Al-Shama'il" dicetak di perpustakaan Hassan Hosni Abd al-Wahhab di Tunisia, dan judulnya dikaitkan dengan Abdullah ibn Yusuf al-Zayl'i {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}.
+## Karya
+Di antara bukunya, Al-Zarkali menyebutkan buku 'Nasab al-Riya' fi Takhrij Hadith al-Hidayah, yang diterbitkan, yang merupakan karya dalam mazhab Hanafi, dan 'Takhrij Hadith al-Kashshaf,' dalam sebuah manuskrip {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. Al-Zarkali membedakan antara Al-Zarakli [[person/uthman-al-zaylai|Othman Al-Zelayi]], komentator di saluran Al-Kanz {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. Halaman tersebut juga mencetak plakat dari naskah buku Al-Shamayil yang disimpan di perpustakaan Hassan Hosni Abd al-Wahhab di Tunisia, dengan judul 'Abdullah bin Yusuf al-Zaylay' {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}.

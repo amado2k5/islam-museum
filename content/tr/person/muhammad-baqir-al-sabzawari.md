@@ -2,11 +2,11 @@
 id: person/muhammad-baqir-al-sabzawari
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muhammad-baqir-al-sabzawari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muhammad-baqir-al-sabzawari.md}
 ---
-## Genel Bakış
-Muhammed Baqir ibn Muhammed Mu'min al-Khurasani al-Sabzawari, İmam Şiilerden gelen bir İmam hukukçuydu ve bu bağlamda aşağıda anlatılanları okumaktadır. Kökeni, Horasan'daki Bayhaq'ın merkezi olan Sabzwar'dır. Irak'a seyahat etti, İsfahan'a yerleşti ve burada İslam'ın Şeyhi oldu {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 48}. Ölüm isimlerini 1090 H.S., yani 1679 yılında veriyor, ancak doğum yılını {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 48} belirtmiyor.
+## نظرة عامة
+محمد باقر بن محمد مؤمن الخراساني السبزواري كان فقهيا أماميا، أي من الشيعة الاثني عشريين، لذا ما يلي يقرأ ضمن هذا الإطار. جاءت عائلته من سبزور، المدينة الرئيسية لبيحق في خراسان؛ سافر إلى العراق ثم استقر في أصفهان، حيث كان شيخ الإسلام {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 48}. يذكر العلام وفاته عام 1090 ه، أي عام 1679 م، ولا يوجد سنة ميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 48}.
 
 ## Eserleri
-Al-Zarkali, kitapları arasında "Dhakhirat al-Ma'ad fi Sharh al-Irshad" adlı Chester Beatty'deki 3217 numaralı el yazması; ve "Kifayat al-Ahkam" adlı el yazması, her ikisi de geniş hukuk bilgisi olan ve ilk tamamlanmamış el yazması; etik üzerine "Rawdat al-Anwar" basılmıştır; ve "Qibla'nın Yüzü üzerine bir risale" {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 48} el yazması bulunmaktadır.
+يذكر الزرقلي اسم «ذكراه المعد في شهر الإرشاد» في مخطوطة في مكتبة تشيستر بيتي تحت الرقم 3217، و«كفاية الأحكام» في المخطوطة، وهما من الكتابين الفقهيين الموسعين، الأول لم يكمل؛ «روضة الأنور» عن الأخلاق، مطبوع؛ ورسالة عن اتجاه القبلة ⁦(«سمت القبلة»)⁩، في مخطوطة {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 48}.

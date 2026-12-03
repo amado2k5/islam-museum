@@ -2,8 +2,8 @@
 id: place/armant
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/armant.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/armant.md}
 ---
 ## Genel Bakış
 Armant: Al-Idrisi'ye göre Nil'in doğu kıyısında, Esna'ya sadece bir gün uzaklıktaki bir şehir. Palmiye ağaçları ve birçok meyve ağacı türüne sahiptir. Binaları iyi Kıpti işçiliğiyle yapılmıştır ve benzer yapıların ülkede nadir olduğu belirtilmiştir. {cite:nuzhat-al-mushtaq-2002 p.129}

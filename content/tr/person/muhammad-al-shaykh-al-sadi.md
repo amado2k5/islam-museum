@@ -2,14 +2,26 @@
 id: person/muhammad-al-shaykh-al-sadi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muhammad-al-shaykh-al-sadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muhammad-al-shaykh-al-sadi.md}
 ---
 ## Özet
-Fez hükümdarı Şerif el-Saadi, Osmanlı desteğiyle Wattasi yönetimini sona erdirdi ve ardından Fas'ta Osmanlıların güçlü bir rakibi oldu {cite:dawlat-uthmaniyya-salabi p. 231-243}.
+الشريف السعدي حاكم فاس، أنهى الحكم الوطاسي بدعم عثماني ثم صار خصم العثمانيين العنيد في المغرب {cite:dawlat-uthmaniyya-salabi p. 231-243}.
 
-## Müttefikten düşmana
-Wattasi yönetimini sona erdirene kadar yaklaşık yirmi bin savaşçıyla Osmanlı İmparatorluğu tarafından desteklendi; Fez'i geri aldıktan sonra, Osmanlılarla yüzleşmek üzere Cezayir'e gitme niyetini açıkladı ve Madrid ve Lizbon'dan on bin silahlı savaşçı talep etti; İspanyol heyetinin raporunda, Cezayir şehrinin yok edilmesini önerdi ve hiçbir Arap'ın bu yasayı ihlal etmemesi şartıyla bu yasaya karşı asla köleleştirilmemesini şart koştu. 962 Hicri / 1555 M.S. {cite:dawlat-uthmaniyya-salabi p. 241-242} başlarında Portekiz ile altı aylık bir ateşkes imzaladı.
+## من الحليف إلى الخصم
+دعمته الدولة العثمانية بنحو عشرين ألف مجاهد حتى أنهى الحكم الوطاسي؛ وبعد استعادة فاس أعلن عزمه الذهاب إلى الجزائر لمنازلة العثمانيين، وطلب من مدريد ولشبونة عشرة آلاف مقاتل بأسلحة نارية على نفقة الإمبراطور، مقترحاً — في تقرير الوفد الأسباني — تحطيم مدينة الجزائر نفسها مع نصه على ألا يُسترق عربي أبداً لمخالفة ذلك الشريعة. وأبرم هدنة ستة أشهر مع البرتغال مطلع ٩٦٢هـ/١٥٥٥م {cite:dawlat-uthmaniyya-salabi p. 241-242}.
 
-## Tlemcen ve yakınlaşmanın reddi
-Osmanlı filosu bu seferden faydalanarak beklenmedik şekilde Tlemcen'e girdi, ancak [[person/mahmud-safa-bak|Mahmud Safa Bey komutasındaki garnizon direndi]]. Sultan Süleyman'ın elçisine yanıt vererek yaklaşmayı reddetti ve Sultan ona asil örnek olarak İslami birliği ve iyi komşuluk çağrısında bulundu {cite:dawlat-uthmaniyya-salabi p. 235-244}.
+## تلمسان ورفض التقارب
+انتهز إبحار الأسطول العثماني فدخل تلمسان على غفلة، فصمدت حاميتها بقيادة [[person/mahmud-safa-bak|محمود صفا بك]]. ورد على مبعوث السلطان سليمان رافضاً التقارب، وإليه كان السلطان قد وجه مثاله الشريف داعياً إلى الوحدة الإسلامية وحسن الجوار {cite:dawlat-uthmaniyya-salabi p. 235-244}.
+
+## عند الزركلي: «الأعلام»
+
+يترجم له الزركلي ⁦(896–964هـ)⁩ باسم محمد بن محمد بن محمد بن عبد الرحمن بن زيدان الحسني، أبو عبد الله، المعروف بالشيخ والملقب بالسلطان المهدي، ثالث سلاطين الدولة السعدية بالسوس ومراكش. {cite:al-aalam vol. 7 p. 58} ويقول إنه كان مع أبيه في بدء ظهوره بدرعة والسوس، وإن الأمر آل إلى أخيه أحمد الأعرج فاستوزره، فكانت كلمتهما واحدة مدة ثلاثة وعشرين عاماً، ثم فرّقت الوشايات بينهما، فخلع محمد أخاه أحمد وقبض عليه وعلى أولاده سنة 946هـ في السوس، واجتمعت الكلمة عليه. {cite:al-aalam vol. 7 p. 58}
+
+ويذكر أنه باشر الجهاد في الثغور، فافتتح حصن «فونتي» وآسفي، واختط مرسى أغادير بالسوس الأقصى سنة 947هـ. وكانت مراكش قد توقفت عن الدخول في دعوته بعد أخيه، فبايعته سنة 951هـ فانتقل إليها واستولى عليها. وطمح إلى الاستيلاء على بقية المغرب والقضاء على الوطاسيين، فافتتح مكناسة الزيتون وحاصر فاس زمناً إلى أن فتحها سنة 956هـ، فقبض على أكثر من بها من الوطاسيين وأرسلهم مصفّدين إلى مراكش. وقاتل الترك في تلمسان وكانوا قد استولوا عليها فأخذها منهم، ثم امتنعوا عليه بها. {cite:al-aalam vol. 7 p. 58}
+
+ويضيف أنه جعل طائفة من الترك الذين أحضرهم أبو حسون الوطاسي إلى فاس جنداً على حدة وسماهم «اليشكارية»، وأن رسولاً جاءه من السلطان سليمان العثماني يهنئه بالملك ويلتمس منه الدعاء للسلطان على منابر المغرب وكتابة اسمه على السكة كما كان أبو حسون الوطاسي يفعل، فأبى وغضب وأعاد الرسول بلا جواب. فأرسل السلطان سليمان، كما يقول الزركلي، أشخاصاً اتصلوا بكبير اليشكارية وتربصوا بالسلطان حتى قتلوه غيلة في جبل درن بموضع يقال له «آكلكال» بظاهر تارودانت، ونُقلت جثته إلى مراكش فدُفن في «روضة السعديين». {cite:al-aalam vol. 7 p. 58}
+
+ويصفه بأنه كان من عظماء الرجال، مهيباً، غزير العلم، تفقّه في صغره وعُني بالتفسير فكتب فيه شيئاً، وحفظ «صحيح البخاري» و«ديوان المتنبي»، وينقل من كلامه أن الملك ينبغي أن يكون طويل الأمل لأن الرعية تصلح بطول أمله. وفي حاشيته إحالة إلى «الاستقصا» (3: 9–16) و«جذوة الاقتباس» ⁦(ص132)⁩. {cite:al-aalam vol. 7 p. 58}
+
+ويقرن الزركلي السنتين الهجريتين 896 و964 بالسنتين 1491 و1575 للميلاد؛ والسنة الأولى توافق 1491، أما 964هـ فتوافق 1557م كما في سجل المتحف، فالتحويل الثاني في الطبعة المستخرجة لا يطابق الأول. {cite:al-aalam vol. 7 p. 58}

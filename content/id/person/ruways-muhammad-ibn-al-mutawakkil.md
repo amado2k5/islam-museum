@@ -2,13 +2,13 @@
 id: person/ruways-muhammad-ibn-al-mutawakkil
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ruways-muhammad-ibn-al-mutawakkil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ruways-muhammad-ibn-al-mutawakkil.md}
 ---
-## Ringkasan
+## نظرة عامة
 
-Muhammad bin Al-Mutawakkil Al-Lu'lu'i Al-Basri, yang dikenal sebagai Burweis, adalah salah satu narator pembacaan [[person/yaqub-al-hadrami|Ya'qub Al-Hadrami]] bersama [[person/rawh-ibn-abd-al-mumin|Ruh]]. Ia meninggal di Basra pada tahun 238 H. {cite:nashr-dahman-damascus-1345-v1 p. 197}
+محمد بن المتوكل اللولي البصري، المعروف باسم الرؤيس، هو أحد المرلين الناقلين لقراءة [[person/yaqub-al-hadrami|يعقوب الحضرمي]]، مع [[person/rawh-ibn-abd-al-mumin|راوح]]. توفي في البصرة عام 238 ه. {cite:nashr-dahman-damascus-1345-v1 p. 197}
 
 ## Statusnya
 
-Ibn al-Jazari mengatakan bahwa ia adalah imam dalam pembacaan, terampil, tepat, terkenal, dan terampil. Dilaporkan dari al-Dani bahwa ia adalah salah satu sahabat Ya'qub yang paling terampil. {cite:nashr-dahman-damascus-1345-v1 p. 197} Al-Tammar, yang meninggal tak lama setelah tahun 300 H, adalah pembaca Basra dan sheikhnya dalam pembacaan, dan ia membacakan empat puluh tujuh bacaan lengkap darinya, diikuti oleh al-Nakhhas yang meninggal pada tahun 368 H. {cite:nashr-dahman-damascus-1345-v1 p. 197} Ibn al-Jazari memisahkan rute Ruwais dari Ya'qub dan menetapkan empat puluh satu jalur untuk mereka. {cite:nashr-dahman-damascus-1345-v1 p. 193}
+يصفه ابن الجزاري بأنه إمام للقراءة، ثابت فيها، ماهر ودقيق ومشهور ومهار، ويقتبس من الداني أنه كان من أكثر صحابة يعقوب مهارة وراء. {cite:nashr-dahman-damascus-1345-v1 p. 197} التمر، الذي توفي بعد عام 300 ه بقليل وكان قارئ البصرة وشيخها في القراءة، قرأ له سبعة وأربعين تلاوة كاملة، ثم النخاس الذي توفي عام 368. {cite:nashr-dahman-damascus-1345-v1 p. 197} يضع ابن الجزاري واحدا وأربعين خطا من الإرسال من روويس. {cite:nashr-dahman-damascus-1345-v1 p. 193}

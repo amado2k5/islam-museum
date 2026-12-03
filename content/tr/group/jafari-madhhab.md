@@ -2,14 +2,17 @@
 id: group/jafari-madhhab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/jafari-madhhab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/group/jafari-madhhab.md}
 ---
 
-## Özet
-Ja'fari okulu, Ja'far al-Sadiq'e atfedilen On İki Yıl fıkıh okuludur; İmam okulu içindeki mezheplerin kitaplarında sunulur ve akademik araştırmalarda On İki İmam fıkhı {cite:milal-nihal-shahrastani} {cite:momen-1985} olarak sunulur.
+## Genel Bakış
+Ja'fari okulu, Ja'far al-Sadiq'e kadar uzanan On İki Yıllık hukuk okuludur; İmam okulu içindeki yeniliklerle ele alınır ve akademik çalışmalar tarafından On İki İmam fıkıhi olarak sunulur {cite:milal-nihal-shahrastani} {cite:momen-1985}.
 
-## Görüşler
-- **Sünni Sınıflandırma:** İmam mezheplerinin kitapları ve kolları—Cafer tarafından kurulanlar da dahil—ümmet mezhebleri arasında sınıflandırılmıştır {cite:milal-nihal-shahrastani}.
-- **Akademik Araştırma:** On İki Yıl Hukuk Okulu ile İlkeleri ve Uzlaşma Kuralları {cite:momen-1985}.
-- **On İkililerin Tanımı:** Ehl-el-Beyt mezhebi fıkıhı el-Baqir ve el-Sadiq'ten {cite:momen-1985} anlatılır.
+## Perspektifler
+- **Sünni Sınıflandırma:** İmam sapkınlıkları ve kolları—Ja'far'da duranlar da dahil—toplumun mezhepleri içinde sınıflandırılır {cite:milal-nihal-shahrastani}.
+- **Akademik:** On İkinci Şiiliğin hukuk okulu ve kendi köktencilik ve uzlaşma ilkelerine sahip {cite:momen-1985}.
+- **On İkili Öz-Vizyon:** Ehl-el-Beyt Okulu Fıkıhı, Al-Baqir ve Ja'far'dan aktarıldı {cite:momen-1985}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Caferilerin İmam Şii mezhepleri arasında olduğu ve soylarını altıncı imamları Cafer el-Sadiq'e dayandırdıkları belirtilir. İnançları arasında On İki İmam'ın yanılmazlığı ve takıye inancı yer alır. Kartta, Ca'far al-Sadik'e atfettiklerini bir iddia olarak tanımlar. Dilde Ceferilerin Ca'far bin Muhammed el-Sadik'e atfedildiği belirtilir {cite:islamenc 109/10449}. Kart, bu grubu eleştirel bir Sünni Selefi bakış açısından verilen kararlara göre yönetir; karta atfedilir ve müze tarafından benimsenmemiştir, burada rapor edilmemiştir. {cite:islamenc 109/10449}

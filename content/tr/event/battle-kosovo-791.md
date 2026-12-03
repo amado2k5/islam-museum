@@ -2,13 +2,13 @@
 id: event/battle-kosovo-791
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/battle-kosovo-791.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/battle-kosovo-791.md}
 ---
-## Özet
-Sultan [[person/murad-i-uthmani|Murad I]], ordularıyla birlikte Balkanlar'daki Kosova'ya ulaştı; burada çatışmalar başladı ve Müslümanların zaferiyle sonuçlandı. {cite:dawlat-uthmaniyya-salabi p.60-61}
+## Genel Bakış
+Sultan [[person/murad-i-uthmani|Murad I]] Ordularıyla birlikte Balkanlar'daki Kosova'ya ulaştı. Savaşlar çıktı ve Müslümanların zaferiyle sonuçlandı. {cite:dawlat-uthmaniyya-salabi p.60-61}
 
 ## Savaştan sonra
-Al-Sallabi, Sultan'ın savaş alanını incelemek, ölüler için dua etmek ve yaralıları kontrol etmek için dışarı çıktığını anlatır. Ölü numarası yapan ve İslam'a geçtiğini ilan etmek istediğini iddia eden bir Sırp asker ayağa kalktı ve ardından Sultanı zehirli bir hançerle bıçakladı. {cite:dawlat-uthmaniyya-salabi p.60-61}
+El-Salbi, Sultan'ın savaş alanını incelemek, ölüler için dua etmek ve yaralıları rahatlatmak için dışarı çıktığını anlatır. Bir Sırp askeri ölü numarası yaparak İslam'a geçişini ilan etmek istediğini iddia etti, ardından Sultanı zehirli bir hançerle bıçakladı. {cite:dawlat-uthmaniyya-salabi p.60-61}
 
-Sultan, 791 Hicri yılının 15'inde Şa'ban'ın 15'inde altmış beş yaşında öldü. Son buyruklarından biri, oğlu Yezide itaat etmek ve mahkumlara işkence etmemekti. Gregoryen tarihi türetilmiştir ve kaynakta bulunmamaktadır. {cite:dawlat-uthmaniyya-salabi p.60-61} Tarihi doğrulamak için ek kaynak gereklidir.
+Sultan, 15 Şa'ban 791 H.E.'de altmış beş yaşında öldü. Son talimatlarından biri, oğlu Yezide itaat etmek ve mahkumlara işkence etmemekti. Gregoryen tarihi türetilmiştir ve kaynakta yer almamaktadır. Tarihi doğrulamak için ek bir kaynağa ihtiyaç vardır. {cite:dawlat-uthmaniyya-salabi p.60-61}

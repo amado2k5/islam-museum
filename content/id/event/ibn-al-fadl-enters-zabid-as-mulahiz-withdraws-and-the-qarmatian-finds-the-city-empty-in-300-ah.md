@@ -2,12 +2,12 @@
 id: event/ibn-al-fadl-enters-zabid-as-mulahiz-withdraws-and-the-qarmatian-finds-the-city-empty-in-300-ah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/ibn-al-fadl-enters-zabid-as-mulahiz-withdraws-and-the-qarmatian-finds-the-city-empty-in-300-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/ibn-al-fadl-enters-zabid-as-mulahiz-withdraws-and-the-qarmatian-finds-the-city-empty-in-300-ah.md}
 ---
 
-## Ringkasan
-Ibn al-Fadl memasuki Zabid setelah meninggalkannya sebagai pengamat, dan mendapati kota itu kosong dari uang dan penduduk pada tahun 300 H.
+## نظرة عامة
+يدخل ابن الفضل زبيد بعد مغادرة الملالحز، ويجد القرمطي المدينة خالية من المال والناس في عام 300 ه.
 
 ## Detail
-Ibn Fadl berangkat mencari pengamat di Zabid. Jarrah telah berkorespondensi dengan Ibn Fadl dan mulai tidak percaya pada ungkapan surat itu. Ibn Fadl memintanya keluar dengan selamat, sehingga Jarrah pergi sampai mencapai pegunungan Tihama, dan Ibn Fadl pergi ke Zabid. Mu'taḥab pergi bersama teman-temannya dan penduduk kota, sehingga mereka bercerai-berai di Tihama, dan Muṣṣāḥāb ikut menyerbu. Qarmati memasuki Zabid tetapi tidak menemukan kekayaan maupun siapa pun di sana.
+ينطلق ابن الفضل ضد ملاحز في زبد. يطلب من جراح، الذي كان على تواصل مع ابن الفضل والذي يقول الكتاب إنه انضم إلى كفره، أن يخرج تحت تعهد الأمان ويفعل ذلك حتى الماور في تهامه. يصل ابن الفضل إلى زبد؛ يغادر ملاحز مع رجاله وسكان المدينة، ويتشتشرون عبر تهاما، ويتجه الملح إلى المحجم. ثم يقول الكتاب إن القرمطي دخل زبيد ولم يجد مالا ولا أحدا؛ الحكم لا يذكر من يعني، والسياق يشير إلى ابن الفضل. الحكم لا يحدد يوما، لذا يذكر السنة فقط.

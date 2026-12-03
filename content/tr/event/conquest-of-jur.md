@@ -2,8 +2,8 @@
 id: event/conquest-of-jur
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/conquest-of-jur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/conquest-of-jur.md}
 ---
 ## Genel Bakış
 Al-Jar, Ardeshir Khurra'nın şehridir. Al-Baldhuri şöyle anlatır [[person/harim-ibn-hayyan|Harim bin Hayyan]] Orada konuşlandırılmıştı, Müslümanlar saldırmaya devam etti ve ardından geri çekildiler. {cite:futuh-buldan-maarif-1407}

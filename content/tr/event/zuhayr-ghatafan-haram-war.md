@@ -2,14 +2,14 @@
 id: event/zuhayr-ghatafan-haram-war
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/zuhayr-ghatafan-haram-war.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/zuhayr-ghatafan-haram-war.md}
 ---
-## Özet
-Bu, İslam öncesi Arapların döneminden kalma bir savaştır ve İbn al-Athir tarafından [[person/zuhayr-ibn-janab-al-kalbi|Zuhayr ibn Janab al-Kalbi]] ile [[group/ghatafan|Ghatafan'dan]] anlatılır. {cite:kamil-ibn-al-athir p.378}
+## Genel Bakış
+Bu, İslam öncesi Araplar döneminden kalma bir savaştır ve İbn el-Athir tarafından anlatılır [[person/zuhayr-ibn-janab-al-kalbi|Zuhair bin Janab al-Kalbi]] و [[group/ghatafan|Getvan]]. {cite:kamil-ibn-al-athir p.378}
 
 ## Sebep
-Banu Baghayd ibn Rayth ibn Ghatafan gururlanıp katliamlarını Sadda'da tercih ettikten sonra, 'Mekke gibi bir sığınak alalım, avının ne öldüreceği ne de yardımcısının rahatsız edildiği bir sığınak alalım.' dediler. Bunun üzerine bir kutsal yer inşa ettiler ve koruyucusu Banu Murrah ibn Awf oldu. {cite:kamil-ibn-al-athir p.378}
+Banu Boghd bin Rith bin Ghatafan, Madhi kabilesinden Sadah kabilesini öldürerek güçlü ve zengin olduktan sonra, "Av hayvanlarının öldürülmediği ve mültecisi rahatsız edilmeyeceği Mekke gibi bir sığınak bulacağız." dediler. Kutsal bir sığınak inşa ettiler ve Banu Mara bin Awf bunun sorumlusuydu. {cite:kamil-ibn-al-athir p.378}
 
-## İstila
-Zuhayr bunu duydu ve görüşü nedeniyle rahip olarak çağrıldı, bu yüzden Ghatafan'ın hayattayken bir sığınak almasına izin vermeyeceğini söyledi. Onlara saldırdı, şiddetle savaştı ve onları yendi. Onlardan bir şövalyeyi kutsal alanlarında aldı, onu öldürdü ve o kutsal alanı kapattı. Sonra Ghatafan'a gitti, kadınları geri verdi ve parayı aldı. {cite:kamil-ibn-al-athir p.378}
+## Baskın
+Bu, hükümdarlığının sesi nedeniyle kahin olarak adlandırılan Zuhair'e ulaştığında, Qutfan'ı yaşadığı sürece sığınmaya bırakmayacağını söyledi. Onlara saldırdı, şiddetle savaştı ve onları yendi. Şövalyelerinden birini sığınaklarına aldı ve öldürdü, böylece sığınağı sona erdirdi. Sonra Ghatfan lütuf gösterdi, kadınları geri verdi ve eşyalarını ele geçirdi. {cite:kamil-ibn-al-athir p.378}

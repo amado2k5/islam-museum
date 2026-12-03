@@ -2,17 +2,17 @@
 id: concept/al-sidq-truthfulness
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/al-sidq-truthfulness.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/al-sidq-truthfulness.md}
 ---
 ## Özet
 Ka'b'ın rivayetinde, ancak doğruluk sayesinde kurtulabileceğini ve Peygamber ile olan doğruluğunun İslam'dan sonraki en büyük nimet olarak kabul edildiğini fark ettiğinde kurtulmuştur. {cite:ibn-hisham-saqqa 4/177, 180-181}
 
 ## Romanda
-[[event/kaab-tells-the-prophet-the-truth|Ona ve sonrasında olanlara inandı; sonra]] yeminini etti [[event/kaab-offers-his-wealth-and-vows-truthfulness|. {cite:ibn-hisham-saqqa 4/177, 180-181}]]
+[[event/kaab-tells-the-prophet-the-truth|Hayırseverlik]] Ve sonrasında ne oldu; [[event/kaab-offers-his-wealth-and-vows-truthfulness|yemin etmek]]. {cite:ibn-hisham-saqqa 4/177, 180-181}
 
 ## Notlar
-- Sayfa, Kaib'in kendisi hakkında söylediklerini alıntılıyor; genel etik muamele başka kaynaklar gerektirir (needs_source).
+- Sayfa, Kaib'in kendisi hakkında söylediklerini aktarıyor; genel etik muamele başka kaynaklar gerektirir (needs_source).
 
 ## Açık zaferler serisinden
 Şeyh Ömer Abdulkafi ikinci bölümde Peygamber'in yalanı sevmediğini ve doğruluğu sevdiğini, birçok insanın ibadet sırasında bile yalan söylediğini eleştirir. İhram Tekbiri'ni örnek olarak verir; ibadet edenin anlamını düşünmeden söyler. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:13:00}
@@ -37,9 +37,9 @@ Bir saatin bedelini isteyen, sonra yalan söyleyen, ardından her toplantıda ya
 :::
 
 ## Şeyh Ömer Abdülkafi'nin dersinden: Kur'an Yorumu (6. Bölüm)
-Şeyh, yalan söylemenin bu dünyada kafa karışıklığı ve gerilim yarattığını söyler ve yalancının beynindeki yedi alanı kullanarak yalanını doğruladığını, sonra bunları hatırlayıp bir sonraki yalanla eşleştirmesi gerektiğini, doğru kişinin ise sadece üç alanı (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:00} kapladığını belirtir.
+Şeyh, yalan söylemenin dünyada kafa karışıklığı ve gerilim yarattığını söyler; yalancının beyninde yedi alan kullanarak yalanını doğruladığını, sonra hatırlayıp bir sonraki yalanla eşleştirmesi gerektiğini, doğru olanların ise sadece üç alanı kapladığını iddia eder (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:00}.
 
-Şeyh, yalanın ahlaksızlığa yol açtığını, kötülüğün ise Ateşe yol açtığını ve bir insanın Allah huzurunda yalancı olarak kaydedilene kadar yalan söylemeye devam ettiğini belirten bir hadis anlatır. Tanrı'ya konuşma, eylem ve eylemde doğru olmamızı ister {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}. Boş konuşmanın, mantıklı bir kişinin hesabından çıkardığı ve zamanını boşa harcamadığı bir şey olduğunu açıklar {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}.
+Şeyh, yalanların ahlaksızlığa yol açtığını, kötülüğün ise Ateşe götürdüğünü ve bir adamın yalan söylemeye devam ettiğini, Tanrı'nın önünde yalancı olarak kaydedilene kadar konuşma, eylem ve eylemde doğru olmamız için Tanrı'ya dua ettiğini anlatır {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}. Boş konuşmaların, mantıklı bir kişinin hesabından iptal ettiği ve zamanını boşa harcamadığı şeyler olduğunu açıklıyor {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}.
 
 ## Pure Spring serisinden: Dürüstlük Sıraları
 Şeyh, doğruluğun düzeyleri olduğunu söyler: önce konuşmada doğruluk, sonra niyet, sonra kararlılık, sonra sadakat ve ardından tüm dinlerde—dua, zekat, oruç, aile bağlarını sürdürmek, laf etmek, kıskançlık ve nefretten kaçınmak. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:27:00}
@@ -77,8 +77,11 @@ Yalan söyleyerek para alana mümkünse geri vermesini; eğer alamazsa işi Alla
 Şeyh, bu nitelikleri şu çerçevede özetler: sözde dürüstlük, eylemlerin güvenilirliği, niyette samimiyet, güvenilirlik ve yasal yiyecek yeme. Elçilerin iyi şeyler yemeyi emrettiğini belirtir ve bu niteliklerin bir davranış biçimi olup olmadığını sorar. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:36:30}
 
 ## Mostafa Hosni'nin "Cennet İnsanları" programında
-Mustafa Hosni [[person/mustafa-hosny|, "Cennet Halkı"]] programının yedinci bölümünü [[work/ahl-al-jannah|doğruculara ve yalancılara adar; doğruyu istediğine ulaşmak için gerçeği seçen kişi olarak tanımlar; oysa yalan söylemek onun yaşam tarzıydı. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:02:30} Ka]]'b bin Malik, [[person/kaab-ibn-malik|]] en ünlü doğruluk sahabelerinden biri olarak kabul edilir: iki bineği varken Tabuk'tan ayrılmıştır. Sıcakta savaş yaklaşık bin kilometre sürmüş, dediği gibi, ve ikiyüzlüler yalan söyledikleri için özür dilediler. Kendisi ise Peygamber'e, eğer bu dünyanın insanları arasında olsaydı, tartışmaya maruz kaldığı için öfkesinden bir bahane ile kaçacağını ama yalan söylemeyeceğini söyledi. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:30} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:05:00} Bir peygamber olan Abu Sufyan'ın, büyük Romalılar önünde Peygamber'e verdiği cevabında dürüst olduğu rivayet edilir; eğer yalanla etkilenmesinin utancı olmasaydı, yalan söyleyeceğini söyler. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:15:00} Gençliğinde yaklaşık on yıl önce bir satış kursu aldığını ve burada dünyanın güvenilirlik aradığını öğrendiğini söyler. 'Yalan sayfası'nı önerir: yalanlarını bir hafta boyunca her gün saymak ve sonra kağıt boşalana kadar azaltmak. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:17:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:24:00}
+tahsis eder [[person/mustafa-hosny|Mostafa Hosni]] Programının yedinci bölümü [[work/ahl-al-jannah|"Cennet Halkı"]] Çünkü doğrucu ve yalancı olan için ve dürüst olan, istediğini elde etmek için gerçeği seçen kişi olarak tanımlanır, oysa yalan söylemek onların yaşam tarzı idi. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:02:30} ve yapar [[person/kaab-ibn-malik|Ka'b bin Malik]] En ünlü dürüst yoldaşlardan biri: iki bineği varken Tabuk'tan ayrıldı. Sıcakta savaş yaklaşık bin kilometre sürdü, dediği gibi, ve ikiyüzlüler yalan söylediklerini savundular. Kendisi ise, Peygamber'e dünyadan başkalarıyla birlikte olsaydı, tartışmaya maruz kaldığı için öfkesinden bir bahane ile kaçacağını söyledi, ama yalan söylemeyecekti. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:30} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:05:00} Bir peygamber olan Ebu Sufyan'ın, büyük Romalılar önünde Peygamber hakkında verdiği yanıtta dürüst olduğu rivayet edilir; eğer alçakgönüllülük yalanla etkilenmeseydi, yalan söyleyecektir. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:15:00} Gençliğinde yaklaşık on yıl önce bir satış kursu aldığını, dünyanın güvenilirlik aradığını öğrendiğini ve bir "yalan sayfası" önerdiğini söylüyor: yalanlarını bir hafta boyunca her gün saymak ve sonra kağıt boşalana kadar azaltmak. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:17:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:24:00}
 
 ## Şeyh Ömer Abdul Kafi'nin dersinden: Faydalar Kitabı'nın Açıklaması (Bölüm 9)
 
 Şeyh, yalanın ateşe ahlaksızlığa ve kötülüğe yol açtığını, doğruluk ve doğruluğun Cennete götürdüğünü, Peygamber'e karşı hadis yapanın en aldatıcı kişilerden biri olduğunu belirtir. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:00:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:00:30} ⁦(needs_source: صياغة التسجيل مضطربة)⁩
+
+## İslami İçerik Ansiklopedisi'nde
+Doğruluk kartı, İslam'ın ahlakının büyük bir erdemi ve ruhların arındığı bir inanç dalıdır; bir şeyin olduğu gibi anlatılması olarak tanımlanır ve bunun yalanın tam tersidir. {cite:islamenc 114/22397}

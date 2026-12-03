@@ -2,13 +2,13 @@
 id: person/al-muqtadir-ibn-hud
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-muqtadir-ibn-hud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-muqtadir-ibn-hud.md}
 ---
-## Özet
-Ahmed el-Muktadir bin Süleyman bin Hud, Zaragoza'nın hükümdarı. 457 Hicri yılında el-Maqri tarafından Nefh al-Tib'de Barbashtar şehrinin geri alınmasıyla ün kazandı. {cite:nafh-tib-maqqari p.449}
+## Genel Bakış
+Zaragoza'nın efendisi Ahmed el-Muktadir ibn Süleyman bin Hud. 457 Hicri yılında Barbastro şehrini geri almasıyla el-Maqari'nin "Nafh al-Tib"inde ün kazandı. {cite:nafh-tib-maqqari p.449}
 
-## Barshter
-El-Maqri, kardeşi Yusuf Kasr'ın Barbashtar'ın koruması altında olduğunu, bu yüzden Ardamani ordusunun 456 Hicri'de burayı ele geçirip halkını işkence ettiğini anlatır. Al-Muqtadir, müttefiki Abbad'ın desteğiyle Müslüman kalabalıklarla saldırıya hazırlandı. {cite:nafh-tib-maqqari p.449}
+## barbasastro
+El-Maqri, kardeşi Yusuf'un Barbastro'yu korumada ihmalkar olduğunu, bu yüzden Ardamani ordusunun 456 Hicri'de burayı ele geçirip halkına ceza verdiğini anlatır. El-Muqtadir, müttefiki Abbad tarafından takviye edilen Müslümanlardan oluşan bir orduyla ona karşı yürümeye hazırlandı. {cite:nafh-tib-maqqari p.449}
 
-Cumada-evvel 457 Hicri'de çatışmalar yaşandı; yaklaşık bin süvari ve beş bin piyade öldü, yaklaşık elli Müslüman yaralandı. "Müslümanlar onu çoktanrıcılığın pisliğinden temizledi" ifadesi, İbn Hayyan'ın el-Makri tarafından aktarılan ifadesidir. {cite:nafh-tib-maqqari p.454}
+457 Hicri Cumada'da çatışmalar yaşandı; yaklaşık bin süvari ve beş bin düşman piyadesi öldü, yaklaşık elli Müslüman yaralandı. "Müslümanlar onu putların pisliğinden temizledi" ifadesi, el-Maqri'nin anlatımıyla İbn Hayyan tarafından ortaya atılmıştır. {cite:nafh-tib-maqqari p.454}

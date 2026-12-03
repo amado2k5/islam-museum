@@ -2,16 +2,18 @@
 id: person/al-miqdad-ibn-amr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-miqdad-ibn-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-miqdad-ibn-amr.md}
 ---
 
 ## Özet
-El-Miqdad ibn Amr al-Bahrani, el-Esvad bin Abd Yaghut al-Zuhri tarafından evlat edinilmiş ve el-Miqdad ibn al-Aswad olarak ünlenmiştir; İslam'a ilk geçenlerden biridir {cite:tabaqat-ibn-sad} {cite:ibn-hisham-sira}.
+El-Miqdad bin Amr el-Bahrani, el-Esvad bin Abd Yaghut al-Zuhri tarafından evlat edinildi ve ardından el-Miqdad ibn al-Aswad olarak tanındı; erken dönem İslamcılardan biri {cite:tabaqat-ibn-sad} {cite:ibn-hisham-sira}.
 
 ## Badr'daki rolü
-İslam ordusunda Perslerden biriydi ve sol kanadın komutanlığına atanmıştı {cite:mubarakpuri-raheeq p.205}. [[event/badr-council|Dhi Furran Vadisi'ndeki danışma kurulunda, Ebu Bekir ve Ömer'in ardından ayağa kalktı ve ünlü sözünü söyledi: İsrailoğulları'nın Musa'ya dediği gibi, 'Sen ve Rabbin gidin ve savaşın,' demeyeceğiz, bunun yerine, 'Bizi kınının havuzlarına götürseydiniz, ona ulaşana kadar onun yanında sizinle savaşırdık.' Peygamber onun için iyi dua etti {cite:mubarakpuri-raheeq p.209}]].
+İslam ordusundaki iki şövalyeden biriydi ve sol kanadın komutasını üstlendi {cite:mubarakpuri-raheeq p. 205}. içinde [[event/badr-council|Konsey]] Wadi al-Dhu'afran'da Ebu Bekir ve Ömer'in arkasında durdu ve ünlü sözlerini söyledi: İsrailoğulları'nın Musa'ya dediği gibi, "Sen ve Rabbin gidin ve savaşın" demeyeceğiz — aksine, "Bizimle Barak el-Ghamad'a giderseniz, ona ulaşana kadar yanınızda savaşacağız"; Peygamber onun iyiliği için dua etti {cite:mubarakpuri-raheeq p. 209}.
 
 ## Badr'dan Sonra
-Osman halifeliğine kadar yaşadı ve ünlü yıla {cite:tabaqat-ibn-sad} göre otuz üçüncü yılda Medine yakınlarındaki Al-Jurf'ta öldü.
+Osman halifeliğinde yaşadı ve otuz üçüncü yılında Medine yakınlarındaki Al-Jurf'ta öldü, bilinen anlatıma göre {cite:tabaqat-ibn-sad}.
 
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Hajar Al-Aswad bin Abd Yaghuth'ta büyüdüğü ve ona atfedildiği için El-Miqdad bin El-Esvad El-Kindi olarak bilindiği belirtilir. Gerçek soyu El-Miqdad bin Amr El-Bahrani olsa da, bazıları El-Hadrami olduğunu ve uzun zaman önce İslam'ı benimsediğini ve Diba'ah bint El-Zubeyr bin Abdül-Müttəlib ile evlendiğini belirtir. {cite:islamenc 108/10271}.

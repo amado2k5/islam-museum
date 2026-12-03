@@ -2,12 +2,12 @@
 id: event/ibn-kayyala-is-struck-down-at-dhamar-in-rabi-i-299-ah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/ibn-kayyala-is-struck-down-at-dhamar-in-rabi-i-299-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/ibn-kayyala-is-struck-down-at-dhamar-in-rabi-i-299-ah.md}
 ---
 
-## Ringkasan
-Ibn Kayala terluka di Dhamar pada hari Selasa, sepuluh malam sebelum Rabi' al-Awwal pada tahun 299 H, dan As'ad menetap di kota itu, menyebarkan pekerjanya di distrik-distrik dan tinggal di Dhamar.
+## نظرة عامة
+يقتل ابن كيالى في ذمار يوم الثلاثاء، بعد عشر ليال من ربيع الأول 299 ه. يسيطر الأسد على المدينة، ويرسل حكامه إلى المناطق ويقيم في ذمار.
 
 ## Detail
-Ibn Kayala terluka di Dhamar pada hari Selasa, sepuluh malam sebelum bulan Rabi' al-Awwal tahun 299 H. As'ad menetap di kota itu, para pekerjanya tersebar di berbagai wilayah, dan ia tinggal di Dhamar. Sana'a ditinggalkan selama periode ini, dan Hakim Abd al-A'la ibn Muhammad menghadiri khotbah dan doa.
+يستخدم الكتاب العبارة السلبية 'ضرب' لابن كيالى في ذمار يوم الثلاثاء، بعد عشر ليال من ربيع الأول 299 ه. يمكن أن تعني الكلمة قتيل أو جريح، وتحمل نفس الجملة استدعاء ضده لا يكرره هذا المتحف. يبقى أسد في المدينة، ويرسل حكامه إلى المناطق ويبقى في ذمار. تقول نفس الصفحة إن صنعاء كانت فارغة خلال هذه الفترة وأن القاضي عبد العلاء بن محمد جاء ليقيم الوعظ والصلوات.

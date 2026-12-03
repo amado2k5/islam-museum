@@ -2,14 +2,14 @@
 id: person/maryam-al-basriyya
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/maryam-al-basriyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/maryam-al-basriyya.md}
 ---
 ## Özet
-[[place/basra|Basra'lı]] dindar bir kadındı. İbn al-Jawzi [[work/sifat-al-safwa|, Sifat al-Safwah'da (biyografi 592)]] onun biyografisine yer verir ve [[person/rabia-al-adawiyya|Rabi'a al-Adawiyyah'a]] hizmet ettiğinden bahseder. {cite:sifat-al-safwa-tartusi-2012 p.710}
+Maryam el-Basriya dindar bir kadındı [[place/basra|Basra]]; İbn el-Cavazi, onun [[work/sifat-al-safwa|Elitin özellikleri]] (No. 592) ve hizmet ettiğini söylüyor [[person/rabia-al-adawiyya|Rabia Al-Adawiyah]]. {cite:sifat-al-safwa-tartusi-2012 p.710}
 
-## Aşk
-Aşk ilimlerini duyduğunda çok üzülürdü. Aşk hakkında konuşan bazı vaizlerin bir toplantısına katıldı ve toplantıda öldü. {cite:sifat-al-safwa-tartusi-2012 p.710} Abdül Aziz bin Umair'den rivayet edildiğine göre, gecenin başında [[passage/quran-42-19|Şura Suresi'nin 19. ayetini]], Allah'ın kullarına olan iyiliğini anlatan ayeti okuyarak kalktı ve sabaha kadar ondan ayrılmadı. {cite:sifat-al-safwa-tartusi-2012 p.710}
+## Tanrı sevgisi
+Aşkın öğretilerini duyduğunda hayranlıkla doluyordu; bir vaizin sevgi hakkında konuştuğu bir toplantıya katıldı ve o toplantıda öldü. {cite:sifat-al-safwa-tartusi-2012 p.710} Abdulaziz bin Amir'den: Gecenin başında durup okudum [[passage/quran-42-19|Şura 19]], Tanrı'nın hizmetkârlarına gösterdiği iyilikle ve sabaha kadar bunu aşmadı. {cite:sifat-al-safwa-tartusi-2012 p.710}
 
 ## Genç ziyaretçiler için
-Basra'lı bir kadın olan Meryem, ibadet eden Rabia'ya yardım etmişti ve Tanrı'yı o kadar çok seviyordu ki, bütün bir geceyi Tanrı'nın kullarına olan iyiliğini anlatan tek bir ayeti tekrarlayarak geçirdi.
+Meryem, Basra'dan bir kadındı ve dini Rabi'ah'a yardım etti; Tanrı'yı o kadar çok sevdi ki, bütün gece boyunca Tanrı'nın kullarına gösterdiği iyiliği hakkında bir ayeti tekrarladı.

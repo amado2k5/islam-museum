@@ -2,11 +2,11 @@
 id: person/muhammad-mayyara
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/muhammad-mayyara.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/muhammad-mayyara.md}
 ---
 ## Ikhtisar
-Muhammad ibn Ahmad ibn Muhammad, Abu Abdullah, Miyara: ahli hukum Maliki, dari Fez. Al-Zarkali menyebutkan tahun kelahiran dan kematiannya 999 dan 1072 H, yang bertepatan dengan 1590 dan 1662 M {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 pp. 11-12}.
+Muhammad ibn Ahmad ibn Muhammad, Abu Abdullah, yang dikenal sebagai Miara, adalah seorang ahli hukum Maliki dari Fez. Al-Zarkali mencatat tahun-tahunnya dari 999 hingga 1072 H, dan dari 1590 hingga 1662 M. {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 pp. 11-12}.
 
 ## Karya-karyanya
-Al-Zarkali menyebutkan di antara bukunya Al-Itqan wa al-Ihkam fi Sharh Tuhfat al-Hukkam, dua jilid, dicetak, dan Al-Durr al-Thamin fi Sharh Manzumat al-Murshid al-Mu'in, dalam yurisprudensi, dicetak sebagai Miara al-Kabir, yang membedakan dari ringkasannya yang disebut Miara al-Saghir. Di antaranya adalah 'Tanbih al-Mughtaribin' tentang larangan pembagian di antara umat Islam, dan 'Takmil al-Minhaj lil-Zuqaq,' sebuah puisi, manuskrip di Perpustakaan Rabat {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 pp. 11-12}.
+Al-Zarqali menyebutkan di antara bukunya Al-Itqan wal-Ahkam fi Sharh Tuhfat Al-Hikam, dua volume cetak; dan buku Al-Asr Al-Thamin fi Shar Al-Nizam Al-Murshid Al-Mu'in, dalam bidang hukum, diterbitkan sebagai 'Miara Al-Akbar' karena perbedaannya dari ringkasan bukunya yang berjudul 'Miara Al-Sughra'. Buku-buku lain termasuk 'Tanbih Al-Mughtaribin Ali Harmat Al-Tafsir di kalangan Muslim' dan 'Takmil Al-Minhaj lil-Zuqaq,' yang merupakan komposisi puisi (aruguza) dalam naskah di Perpustakaan Rabat {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 pp. 11-12}.

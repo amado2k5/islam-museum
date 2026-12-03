@@ -2,8 +2,8 @@
 id: person/al-anbari-abd-al-rahman
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-anbari-abd-al-rahman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-anbari-abd-al-rahman.md}
 ---
 ## Ringkasan
 Abdul Rahman bin Abi Al-Wafa Muhammad bin Ubayd Allah Al-Anbari adalah seorang ulama dari Anbar di Sungai Efrat, yang dikenal dengan gelar Kamal al-Din. {cite:mawsuat-a3lam-ulama-adaba}
@@ -11,9 +11,14 @@ Abdul Rahman bin Abi Al-Wafa Muhammad bin Ubayd Allah Al-Anbari adalah seorang u
 ## Kehidupannya
 Ensiklopedia menyebutkan bahwa ia lahir pada tahun 513 H (1119 M) dan meninggal pada 577 H (1181 M). {cite:mawsuat-a3lam-ulama-adaba}
 
-Kedua tanggal tersebut berada pada tingkat tradisi dan memerlukan sumber tambahan.
-
 ## Catatan Ensiklopedia Islam
 Ensiklopedia Islam (edisi kedua), dalam entri "Al-Anbari, Abu Al-Barakat" oleh K. Brockelmann, menggambarkan Abd al-Rahman ibn Muhammad Kamal al-Din sebagai seorang ulama Arab dalam sastra dan bahasa, lahir di Rabi' al-Thani pada tahun 513 H (Juli 1119 M). Ia belajar sastra di Nizamiyya di Baghdad di bawah bimbingan Al-Jawaliqi dan Ibn al-Shajari, dan menjadi guru subjek yang sama di sana. Ia kemudian pensiun dari kehidupan publik untuk mendedikasikan diri pada pengetahuan dan ibadah, dan meninggal pada 9 Sha'ban 577 H (19 Desember 1181 M). {cite:encyclopaedia-of-islam-2 vol. 1 p. 485-486}
 
 Di antara karyanya adalah 'Nuzhat al-Alba fi Tabaqat al-Udaba', sejarah sastra dan bahasa dari awal hingga masanya; 'Rahasia Bahasa Arab' dalam tata bahasa, diterbitkan oleh Sebold (Leiden 1886); 'Al-Insaf fi Masa'il al-Khilaf bayn al-Nahu'id al-Basran wa al-Kufiyyin' yang diterbitkan oleh Fayl (Leiden 1913); dan 'Al-Zahir,' kamus yang dikutip oleh Abd al-Qadir al-Baghdadi; dan 'Al-Waqf wa al-Ibtida', dikutip oleh al-Suyuti. {cite:encyclopaedia-of-islam-2 vol. 1 p. 485-486}
+
+## Dalam 'Wafayat al-A'yan' dan 'Shadharat al-Dhahab'
+Ibn Khallikan menyebut Abu al-Barakat Abd al-Rahman ibn Abi al-Wafa Muhammad ibn Ubayd Allah ibn Muhammad ibn Abi Sa'id Muhammad ibn Abi Al-Anbari, yang dijuluki Kamal al-Din, seorang ahli tata bahasa. Ia mengatakan bahwa ia termasuk di antara imam tata bahasa yang disebutkan, tinggal di Baghdad sejak muda hingga wafat, belajar fiksi menurut aliran Shafi'i di sekolah Nizamiyyah, dan mulai mengajar tata bahasa di sana. Ia mempelajari bahasa tersebut di bawah bimbingan Abu Mansur ibn al-Jawaliqi. {cite:wafayat-ayan vol. 3 p. 139} Al-Sharif menemani Abu al-Sa'adat Hibatullah ibn al-Shajari, belajar di bawah bimbingannya, mendapat manfaat dari kebersamaannya, dan terlibat secara mendalam dalam ilmu sastra. Banyak orang bekerja di bawah arahnya, dan mereka menjadi cendekiawan. Ibn Khallikan bertemu dengan sekelompok dari mereka. {cite:wafayat-ayan vol. 3 p. 139}
+
+Di antara karya tata bahasanya adalah "Asrar al-Arabiya," yang mudah dipahami dan sangat bermanfaat, serta "Al-Mizan" dalam tata bahasa juga, dan sebuah buku tentang "Tabaqat al-Adaba" di mana ia mengumpulkan para sarjana awal dan kemudian meskipun ukurannya kecil. Ia mengatakan semua bukunya bermanfaat, dan bahwa ia adalah orang berjiwa yang diberkati sehingga tidak ada yang membaca tentangnya tanpa perbedaan. {cite:wafayat-ayan vol. 3 p. 139} Di tahun-tahun terakhirnya, ia mendedikasikan dirinya pada pengetahuan dan ibadah, meninggalkan dunia sendiri dan berbaur dengan rakyatnya. {cite:wafayat-ayan vol. 3 p. 139} Ia lahir di Rabi' al-Thani pada tahun 513 H, dan meninggal pada malam Jumat, 9 Sha'ban, 577 H, di Baghdad. Ia dimakamkan di Bab Abraz di makam Sheikh Abu Ishaq al-Shirazi. {cite:wafayat-ayan vol. 3 p. 139}
+
+Ibn al-Imad menyebutnya pada tahun 577 H, mengatakan bahwa dia adalah hamba yang benar bagi al-Shafi'i. Dia mempelajari fiksi dalam Nizamiyya di bawah bimbingan Ibn al-Razzaz, mempelajari tata bahasa dari Ibn al-Shajari, dan bahasa dari Ibn al-Jawaliqi. Dia unggul dalam sastra hingga menjadi Sheikh Irak. Dia meninggal di Sha'ban pada usia enam puluh empat tahun. {cite:shadharat-dhahab vol. 6 pp. 425-426} Ia menggambarkan Sholen sebagai seorang asketik, taat, taat, asketik yang meninggalkan urusan duniawi, dan bahwa ia menulis seratus tiga puluh karya tentang hukum, prinsip, dan asketisme, sebagian besar di antaranya berlatar seni Arab. {cite:shadharat-dhahab vol. 6 p. 426} Ia menambahkan bahwa ia tidak pernah memasang pelana di rumahnya meskipun pakaian dan tempat tidurnya kasar, dan hanya keluar pada hari Jumat. Al-Mustadi' membawakan lima ratus dinar dan mengembalikannya. Ia menyebutkan percakapan tentang ini: Serahkan pada anakmu, yang dijawab: Jika aku menciptakannya, aku akan mencukupinya. {cite:shadharat-dhahab vol. 6 p. 426} Ia melahirkan semua orang yang ia kerjakan, dan dimakamkan di makam Abu Ishaq al-Shirazi. {cite:shadharat-dhahab vol. 6 p. 426}

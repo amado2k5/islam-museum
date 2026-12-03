@@ -2,12 +2,17 @@
 id: concept/asma-al-muakhkhir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-muakhkhir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-muakhkhir.md}
 ---
 
 ## Özet
-El-Muakhar: Adaleti ve hikmetiyle istediği her şeyi geciktiren. Bu, Ebu Hureyre'nin El-Tirmidi'deki hadislerinde {cite:jami-al-tirmidhi} bahsedildiği gibi, Allah'ın En Güzel İsimleri listesinde 72. sıradadır; İbn Kayyim el-Cevziyye, Jala al-Afham {cite:jala-afham-ibn-qayyim} adlı eserinde bu isimleri açıklamak için bir bölüm ayırmıştır.
+المؤخر: المؤخّر لما شاء من الأشياء بعدله وحكمته. وهو الاسم رقم 72 في تعداد أسماء الله الحسنى الوارد في حديث أبي هريرة عند الترمذي {cite:jami-al-tirmidhi}؛ وقد أفرد ابن قيم الجوزية بابًا لشرح هذه الأسماء في جلاء الأفهام {cite:jala-afham-ibn-qayyim}.
 
 ## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+جاء في حديث أبي هريرة: «إن لله تسعة وتسعين اسمًا مائة إلا واحدًا من أحصاها دخل الجنة» {cite:sahih-muslim}.
+
+## İslami İçerik Ansiklopedisi'nde
+تعرّف البطاقة اسم «المقدم - المؤخر» بأنه الذي ينزل الأشياء منازلها التي تستحقها، فيقدّم ما يشاء منها ويؤخّر ما يشاء، وتنقل في معناه أقوالًا عن الزجاج وابن تيمية، وتقول إنه من الأسماء الثابتة لله تعالى وإن أغلب من كتبوا في الأسماء الحسنى ذكروه {cite:islamenc 104/1621}.
+
+تعرّف البطاقة اسم «المؤخر» بأنه الذي يؤخّر الأشياء التي تستحق التأخير فيضعها في موضعها، وتنقل في معناه أقوالًا عن الحليمي، ابن تيمية والسعدي {cite:islamenc 104/36283}.

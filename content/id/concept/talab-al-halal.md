@@ -2,8 +2,8 @@
 id: concept/talab-al-halal
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/concept/talab-al-halal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/talab-al-halal.md}
 ---
 ## Ringkasan
 Catatan ini mencakup pengejaran makanan yang sah dan kebaikan restoran, yaitu apa yang tercatat di museum mengenai makan dari makanan yang sah dan baik, sumber penghidupan, dan dampak yang terlarang terhadap restoran, minuman, dan pakaian. Catatan ini mengumpulkan ayat-ayat yang memerintahkan makan makanan baik dan berusaha mencari kehidupan, hadits yang menyebutkan bahwa Tuhan itu baik dan hanya menerima apa yang baik, kata-kata Para Sahabat dan Pengikut, serta apa yang dicatat para ulama mengenai penghasilan dan makanan.
@@ -23,3 +23,6 @@ Al-Ghazali menggambarkan dalam [[passage/ihya-halal-3-414|Menghidupkan Kembali I
 
 ## Di museum
 Browser Halal dan Haram mengumpulkan segala sesuatu yang berkaitan dengan topik ini dalam sumber museum, beserta sumber setiap teks. Catatan lengkap untuk bagian ini adalah [[concept/halal-haram|Halal, haram, dan dicurigai]].
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa Allah telah mengizinkan hal-hal baik berupa penyediaan untuk hamba-hamba-Nya dan melarang mereka melakukan hal-hal jahat yang asalnya dilarang, seperti bangkai, darah, dan babi, atau penghasilan yang dilarang, seperti riba, pencurian, penggelapan, suap, dan penipuan, dan bahwa penghasilan terlarang merampas kebaikan dan memberkati kekayaan. {cite:islamenc 114/22456}

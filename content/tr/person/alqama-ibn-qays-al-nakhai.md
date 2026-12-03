@@ -2,19 +2,19 @@
 id: person/alqama-ibn-qays-al-nakhai
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/alqama-ibn-qays-al-nakhai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/alqama-ibn-qays-al-nakhai.md}
 ---
-## Özet
-Ebu Şibl Alqama ibn Kays ibn Abdullah ibn Alqama al-Nakha'i, Tabi'in'den Kufe'nin hukukçularından biridir. {cite:tabaqat-fuqaha-abbas-1981 p.42}
+## Genel Bakış
+Halifeler arasında saygın hukukçulardan biri olan Ebu Şibl el-Kame ibn Kays ibn Abdullah ibn el-Kamah el-Nakhai. {cite:tabaqat-fuqaha-abbas-1981 p.42}
 
-## Yüzdesi ve Duaları
-O, El-Esvad bin Yezid ve Abdurrahman ibn Yazid'in amcası, İbrahim el-Nakha'i'nin ise anne tarafından amcasıydı. İbrahim, kendisinin El-Esvad'dan daha iyi olduğunu söyledi. İki Siff gördü. {cite:tabaqat-fuqaha-abbas-1981 p.42}
+## Onun Akrabalığı ve Duaları
+Babasının tarafından Al-Aswad ibn Yazid ve Abd al-Rahman ibn Yazid'in amcası, İbrahim Al-Nakha'i'nin ise anne tarafından amcasıydı. İbrahim, kendisinin Al-Aswad'dan daha iyi olduğunu söyledi. Siffin Savaşı'na katıldı. {cite:tabaqat-fuqaha-abbas-1981 p.42}
 
-Kitapta onun İbn Mes'ud'[[person/abdullah-ibn-masud|un yoldaşları arasında]] olduğu belirtilir. {cite:tabaqat-fuqaha-abbas-1981}
+Kitapta onun yoldaşlar arasında olduğu belirtilir [[person/abdullah-ibn-masud|İbn Mes'ud]]. {cite:tabaqat-fuqaha-abbas-1981}
 
 ## Ölümü
-El-Şirazi, onun 62 Hicri'de (yaklaşık M.S. 681) öldüğünü aktardı ve dönüşüm türemiştir. {cite:tabaqat-fuqaha-abbas-1981 p.42}
+El-Şirazi, onun 62 Hicri yılında (yaklaşık M.S. 681) öldüğünü; dine geçtiğini anlatır. {cite:tabaqat-fuqaha-abbas-1981 p.42}
 
 ## Araştırmacılar İçin Notlar
-- İbn Mes'ud ile bağlantı, kitaptaki yoldaşlarının listesinden alınmıştır; ek bir kaynak gerektirir.
+- İbn Mes'ud ile olan bağlantı, kitaptaki yoldaşlar listesinden alınmıştır; ek bir kaynağa ihtiyaç vardır.

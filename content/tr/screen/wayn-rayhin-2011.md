@@ -2,12 +2,11 @@
 id: screen/wayn-rayhin-2011
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/screen/wayn-rayhin-2011.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/screen/wayn-rayhin-2011.md}
 ---
-
-## Özet
-"Nereye Gidiyorum" 2011 yılında vizyona giren, Lübnan ve Fransa'da yapımcılığını üstlenen, yönetmenliğini Nadine Labaki yapan bir komedi filmidir [[person/nadine-labaki|]]. En öne çıkan oyuncuları [[person/nadine-labaki|arasında Nadine Labaki]], [[person/adel-karam|Adel Karam]], [[person/karin-dor|Karen Dorr]] ve [[person/frederick-stafford|Frederick Stafford]] yer almaktadır. Nadine Labaki'nin filmi, Müslümanlar ve Hristiyanların bir arada yaşadığı ve kadınların mezhepsel bir çekişmeyi sona erdirmek ve Toronto Festivali'nde büyük ödül kazanmak için birleştiği bir Lübnan köyünü konu alır. {cite:wikidata} {cite:imdb}
+## Genel Bakış
+"Şimdi Nereye Gidiyoruz?" 2011 yılında yayımlanan, Lübnan ve Fransa'da üretilen ve yönetmenliğini yapan bir komedidir [[person/nadine-labaki|Nadine Labaki]]. En önde gelen oyuncular arasında [[person/nadine-labaki|Nadine Labaki]], [[person/adel-karam|Adel Karam]], [[person/karin-dor|Karen Dorr]] و [[person/frederick-stafford|Frederick Stafford]]. Nadine Labaki'nin, Müslümanlar ve Hristiyanların birlikte yaşadığı, kadınların mezhepsel çatışmayı sona erdirmek için birleştiği bir Lübnan köyü hakkında filmi; Toronto Festivali'nde büyük ödül. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
-Aldığı ödüller ve onurlar arasında François Chalais Ödülü bulunmaktadır. {cite:wikidata}
+Burada kaydedilen ödüller ve onurlar arasında François Chalet Ödülü de bulunmaktadır. {cite:wikidata}

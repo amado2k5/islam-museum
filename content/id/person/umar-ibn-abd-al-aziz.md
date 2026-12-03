@@ -2,8 +2,8 @@
 id: person/umar-ibn-abd-al-aziz
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/umar-ibn-abd-al-aziz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/umar-ibn-abd-al-aziz.md}
 ---
 
 ## Ringkasan
@@ -165,3 +165,6 @@ Dalam episode dua puluh empat, diceritakan bahwa Umar berdoa untuk sebelas putra
 
 ## Dalam Oxford Dictionary of Islam
 Entri 'Umar ibn Abd al-Aziz' dalam Oxford Dictionary of Islam menampilkan Khalifah Umayyah yang dikenal sebagai Umar II (memerintah 717–720 M). Menurut entri tersebut, ia memperkenalkan reformasi menuju sistem peradilan yang terpadu, memindahkan beban negara dari orang Arab ke Muslim sebagai setara, dan membuat pajak lebih adil dengan meninjau pendapatan pajak untuk mempertimbangkan status tanah daripada utang pemiliknya, sambil mempertahankan kepemilikan negara nominal dengan mencegah tanah kharaj — yang dimiliki negara dan dibudidayakan oleh individu — menjadi tanah milik persepuluhan milik individu dan persepuluhan. Ia juga berupaya mengubah masyarakat Asia Barat menjadi Islam. {cite:oxford-dictionary-of-islam e2418}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut mengidentifikasi Umar ibn Abd al-Aziz Abu Hafs al-Qurashi al-Umayyah sebagai Panglima Orang Beriman, lahir pada tahun 61 H. Kartu tersebut menggambarkannya sebagai orang yang baik hati, pandai dalam politik, bersemangat pada keadilan, kaya pengetahuan, dan pertapa yang mendukung kekhalifahan. Kartu tersebut menyebutkan bahwa para pangeran yang menindas mengabdikannya kepada mereka, tidak menyukai pengejarannya terhadap mereka, kurangnya karunia mereka, dan dia mengambil banyak hal yang telah dia ambil secara tidak adil. Kematiannya diperkirakan pada tahun 101 H {cite:islamenc 108/10338}.

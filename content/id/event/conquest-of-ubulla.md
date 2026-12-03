@@ -2,8 +2,8 @@
 id: event/conquest-of-ubulla
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/conquest-of-ubulla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/conquest-of-ubulla.md}
 ---
 ## Ikhtisar
 Al-Baldhouri menceritakan bahwa [[person/utba-ibn-ghazwan|Utbah bin Ghazwan]] gua [[place/ubulla|Al-Aboula]] Ia merebutnya dengan paksa. Ia menulis kepada Umar bahwa itu adalah pelabuhan Bahrain, Oman, India, dan Tiongkok, dan mengirim surat itu kepada Nafi ibn al-Harith al-Thaqafi. {cite:futuh-buldan-maarif-1407}

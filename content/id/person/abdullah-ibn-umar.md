@@ -2,8 +2,8 @@
 id: person/abdullah-ibn-umar
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/abdullah-ibn-umar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/abdullah-ibn-umar.md}
 ---
 
 ## Ringkasan
@@ -48,6 +48,9 @@ Ibn Ishaq menceritakan dari Ata ibn Abi Rabah bahwa seorang pria dari Basra bert
 Abdullah ibn Umar biasa mengunjungi Masjid Nabi sebelum menikah, tidur di sana setelah shalat, dan ia mengikuti jejak Nabi serta berdoa di mana pun ia berada. {cite:al-masjid-fi-al-islam-azhar p. 22}
 
 Dia adalah beberapa fatwa, merespons lebih banyak daripada yang dia lakukan karena takut melakukan kesalahan, dan sering berkata 'Saya tidak tahu.' {cite:al-masjid-fi-al-islam-azhar p. 24} Buku ini mengutip Nafi' dalam hal ini, mengaitkan kepada Ibn Umar dengan pepatah, "Siapa pun yang mengatakan 'Saya tidak tahu' telah mengeluarkan fatwa," yang dinarasikan dari Malik. {cite:al-masjid-fi-al-islam-azhar p. 24}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut mengidentifikasinya sebagai Abu Abdul Rahman Al-Qurashi Al-Adawi, Imam teladan. Ia lahir dua tahun setelah misi, memeluk Islam bersama ayahnya saat masih muda, dan berhijrah bersamanya sebelum dewasa. Ia masih di bawah umur pada hari Uhud, dan pertempuran pertamanya terjadi di Parit. Ia termasuk di antara mereka yang bersumpah setia di bawah pohon itu. {cite:islamenc 108/10279}.
 
 ## Untuk kuncup
 Sebagai sahabat yang dihormati dari Madinah, ia mencintai Nabi dan ingin meneladannya dalam tindakan dan ketaatannya kepada Tuhan.

@@ -2,8 +2,8 @@
 id: event/omens-of-kisra-at-birth
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/omens-of-kisra-at-birth.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/omens-of-kisra-at-birth.md}
 ---
 El-Salih el-Şami, İbn Cerir ve diğerlerinden alıntı yaparak, Khosrow Parwizin Büyük Da'ala Barajı'nı kapattığını ve sarayının kemerini inşa ettiğini, kahinler, büyücüler ve astrologlar olduğunu aktarmıştır. Ne zaman [[person/muhammad|Peygamber]] O doğdu ve krallığının kemeri ağırlıksız bir şekilde bölündü, büyük dola patladı. {cite:subul-huda-salihi p. 353}
 

@@ -2,12 +2,12 @@
 id: event/banu-al-harith-surrender-at-al-sayrim-and-plunder-is-returned-with-forty-dinars-294
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/banu-al-harith-surrender-at-al-sayrim-and-plunder-is-returned-with-forty-dinars-294.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/banu-al-harith-surrender-at-al-sayrim-and-plunder-is-returned-with-forty-dinars-294.md}
 ---
 
-## Ringkasan
-Banu al-Harith mengira mereka dikepung dan menyerah, sehingga Ali ibn Muhammad memerintahkan pembebasan mereka dan pengembalian apa yang telah diambil dari mereka, dan empat puluh dinar yang diambil salah satu sahabatnya dari salah satu dari mereka dikembalikan.
+## Ikhtisar
+Percaya bahwa orang-orang Banu al-Harith mengira mereka terkepung, mereka menyerah. Ali ibn Muhammad memerintahkan pembebasan mereka dan pengembalian harta mereka, serta mengembalikan empat puluh dinar yang diambil salah satu anak buahnya dari anggota suku tersebut.
 
 ## Detail
-Surat tersebut menyebutkan bahwa para prajurit kehilangan ketenangan setelah dikepung kuda, sehingga Banu al-Harith menyerah dan berlindung. Ketika Ali melihat hal itu, ia memerintahkan teman-temannya untuk membebaskan mereka dan datang kepadanya, memberitahu bahwa ia hanya memerintahkan pengejaran tombak, dan mengembalikan apa yang diambil para prajurit. Salah satu dari mereka datang kepadanya dan memberitahu bahwa beberapa rekannya telah mengambil empat puluh dinar darinya. Ia memerintahkan pelayan itu dibawa dan memerintahkannya untuk mengembalikannya, mengembalikannya, lalu kembali ke masjid dan tinggal di sana selama beberapa hari.
+Buku itu menyebutkan bahwa para ksatria mengepung Banu al-Harith, yang menyerahkan senjata mereka dan meminta belas kasihan. Ketika Ali melihat hal itu, ia memerintahkan anak buahnya untuk membebaskan mereka dan kembali kepadanya, dan ia mengatakan kepada suku bahwa ia hanya dikirim untuk mencari para perampok; ia telah mengembalikan rampasan. Kemudian seorang pria dari suku melaporkan bahwa salah satu teman Ali telah mengambil empat puluh dinar darinya; Ali memerintahkan Ali untuk memanggil pelayan itu dan mengembalikan uangnya, lalu kembali ke masjid di mana ia tinggal selama beberapa hari. Referensi resmi nama masjid tidak pasti, dan catatan hanya menyebutkan masjid tersebut.

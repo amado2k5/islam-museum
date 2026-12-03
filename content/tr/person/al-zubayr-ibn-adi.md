@@ -2,17 +2,17 @@
 id: person/al-zubayr-ibn-adi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-zubayr-ibn-adi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-zubayr-ibn-adi.md}
 ---
 ## Genel Bakış
-El-Zubeyr bin 'Adi, Ebu 'Adi el-Hamadhani el-Yami el-Kufi, el-Dhahabi tarafından güvenilir bir âlim ve Ray yargıcı olarak tanımlanır {cite:siyar-alam-nubala-ideas-house ص1711}. Yerleşik alim, biyografisinde hadislerinin altı kitapta {cite:siyar-alam-nubala-ideas-house ص1711} yer aldığını belirtir.
+El-Zübeyr bin el-Adhi, Ebu 'Adi el-Hamdani el-Yami el-Kufi, el-Dhahabi tarafından büyük, güvenilir bir alim ve otlak hakimi olarak anılır {cite:siyar-alam-nubala-ideas-house ص1711}. Yazılı tabela ve bu tabelada hadislerinin altı kilise kitabında bulunduğunu göstermektedir {cite:siyar-alam-nubala-ideas-house ص1711}.
 
 ## Öğretmenleri ve öğrencileri
-Anas ibn Malik, Ebu Va'il Şekiq, El-Haris ve diğerlerinden rivayet etti. Malik ibn Babür, Mas'ar, Sufyan el-Thawri, Bişr bin el-Hüseyin ve bir grup {cite:siyar-alam-nubala-ideas-house ص1711} ondan rivayet etti.
+Anas ibn Malik, Abu Wail Shaqiq, Al-Harith ve diğerleri tarafından anlatılmıştır; ayrıca Malik ibn Mighwal, Masir, Sufyan al-Thawri, Bishr ibn al-Husayn ve diğerleri onun anlatımlarından {cite:siyar-alam-nubala-ideas-house ص1711}.
 
-## Eleştirmenlerin Açıklamaları
-Ahmed ona güvendi ve o erdemliydi, Sünnet'in {cite:siyar-alam-nubala-ideas-house ص1711} yazarıydı. El-'Ajli, onun güvenilir ve İbrahim el-Nakhai'nin güvenilir bir yoldaşı olduğunu, Qutaybah al-Bahili'nin yanında olduğunu söyledi. İbrahim ona dedi ki, 'Allah'tan kork ve Kutuybe ile öldürülme {cite:siyar-alam-nubala-ideas-house ص1711}.
+## Eleştirmenlerin söyledikleri
+Ahmed onu güvenilir, değerli ve sünnet bir adam olarak tanımladı {cite:siyar-alam-nubala-ideas-house ص1711}. El-Ajli, İbrahim el-Nakha'i'nin sahabeleri arasında güvenilir ve kararlı olduğunu, Qutaibah al-Buhaili ile birlikteyken İbrahim'in ona Allah'tan korkmasını ve Kutuyba ile öldürülmemesini söylediğini söyledi {cite:siyar-alam-nubala-ideas-house ص1711}.
 
 ## Ölümü
-Yüz otuz bir {cite:siyar-alam-nubala-ideas-house ص1711} yılında öldüğü söylenir.
+131 Hicri yılında öldüğü söylenir {cite:siyar-alam-nubala-ideas-house ص1711}.

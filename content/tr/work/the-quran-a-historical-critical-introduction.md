@@ -2,14 +2,14 @@
 id: work/the-quran-a-historical-critical-introduction
 lang: tr
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art1c"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art1c", source: "content/ar/work/the-quran-a-historical-critical-introduction.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/work/the-quran-a-historical-critical-introduction.md}
 ---
 ## Özet
 
-*The Qur'an: A Historical-Critical Introduction*, Nicolai Sinai'nin 2017'de Edinburgh University Press tarafından 224 sayfa olarak yayımlanan kitabıdır. {cite:openlibrary-quran-historical-critical-introduction-2017} Katalog kaydı onu, tarihsel-eleştirel Kur'an araştırmalarının temel yöntemlerine ve güncel durumuna kapsamlı bir giriş olarak tanımlar. {cite:openlibrary-quran-historical-critical-introduction-2017}
+*Kur'an: Tarihsel-Eleştirel Bir Giriş*, Nikolai Sinai tarafından yazılmış ve 2017 yılında Edinburgh Üniversitesi Yayınları tarafından yayımlanan ve 224 sayfalık bir kitaptır. {cite:openlibrary-quran-historical-critical-introduction-2017} Katalog, eleştirel tarihsel Kur'an araştırmalarının temel yöntemlerine ve mevcut durumuna kapsamlı bir giriş olarak tanımlar. {cite:openlibrary-quran-historical-critical-introduction-2017}
 
 ## Yayın ve baskılar
 
-Kaydın belirttiğine göre ele aldığı sorular arasında Kur'an'ın nerede ve ne zaman ortaya çıktığı, surelerinin edebî kompozisyonlar olarak nasıl işlediği ve ana tema ve fikirlerinin önceki Yahudi ve Hristiyan gelenekleriyle nasıl ilişkilendiği ve onları nasıl dönüştürdüğü vardır. {cite:openlibrary-quran-historical-critical-introduction-2017}
+Kayıtta ele alınan sorular arasında Kur'an'ın nerede ve ne zaman yayımlandığı, surelerinin edebi bir eser olarak nasıl işlediği, ana temalarının ve fikirlerinin önceki Yahudi ve Hristiyan geleneklerinin dönüşümüyle nasıl ilişkili olduğu yer alıyor. {cite:openlibrary-quran-historical-critical-introduction-2017}

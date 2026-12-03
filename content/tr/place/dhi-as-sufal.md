@@ -2,11 +2,11 @@
 id: place/dhi-as-sufal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/dhi-as-sufal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/dhi-as-sufal.md}
 ---
-## Özet
-Dhi al-Sufal'ın alanı, Alman Arkeoloji Enstitüsü kataloğunda 13.83 kuzey enlemi ve 44.11 doğu boylamına yakın, 1857 metre rakımda yerleşim alanı olarak listelenmiştir. {cite:idai-gazetteer 2773916}
+## Genel Bakış
+Dehi S. Soval, Alman Arkeoloji Enstitüsü'nün iDAI.gazetteer kaydında, yaklaşık 13.83° K, 44.11° Doğu koordinatlarında, 1.857 metre rakımda yerleşim yeri olarak kaydedilmiştir. {cite:idai-gazetteer 2773916}
 
 ## Alman Arkeoloji Enstitüsü kataloğunda
-Alman Arkeoloji Enstitüsü'nün kataloğu ve bu 2773916 yerin numarası tercih edilen "Dhī as Sufāl" adı altında kaydedilmiş olup, burayı yerleşim alanı olarak sınıflandırmaktadır. Diğer isimler arasında "Dhī Sufāl" [Arapça], "Dhi as-Sufal" [Arapça], "Dhī Sufal" [Arapça], "Dhī Sufāl" [Arapça] bulunmaktadır. Ana birimi "ʾIbb (muḥāfaẓāt)" olup, bu idari bir birimdir. Kayıt defteri GeoNames 76154 tanımlayıcılarını taşır. {cite:idai-gazetteer 2773916}
+Alman Arkeoloji Enstitüsü iDAI.gazetteer (2773916 numara), bu yeri tercih edilen "Dhi al-Safal" adıyla kaydeder; bu isim yerleşim yeri olarak yazılır ve ek isimler arasında "Dhī Sfal" [Arapça], "Dhī al-Suffal" [Arapça], "Dhī al-Suffal" [Arapça] gibi ek isimler bulunur. Ana birimi "ʾib (ölçülmüş)" olup, bu idari bir birimdir. Kayıt, GeoNames 76154 tanımlayıcılarını taşır. {cite:idai-gazetteer 2773916}

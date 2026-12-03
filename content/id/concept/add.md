@@ -2,14 +2,14 @@
 id: concept/add
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/add.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/add.md}
 ---
 ## Ringkasan
-Dalam lidah, 'al-'a'dh' berarti menarik sesuatu dengan gigi dan memegangnya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648}.
+Dalam kamus, kata tambah berarti memegang sesuatu di antara gigi dan membawanya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648}.
 
-## Garansi jika terjadi gigitan tidak adil
-Siapa pun yang menggigit seseorang secara tidak adil dan menyebabkan luka di dalam gigitan itu, ia harus menaburkan luka tersebut, dan tanggung jawabnya adalah pemerintahan yang adil yang dihargai oleh para ahli {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648}.
+## Tanggung jawab dalam kasus gigitan yang tidak beralasan
+Siapa pun yang menggigit orang lain tanpa haknya dan menyebabkan cedera harus membayar kompensasi yang ditentukan oleh para ahli dengan jumlah yang wajar {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648}.
 
-## Jika orang yang menggigit meminta tangannya dan gigi orang yang menggigit akan terlepas
-Mayoritas ahli hukum berpendapat bahwa tidak ada tanggung jawab dalam hal ini, berdasarkan putusan dalam kasus tertentu, dan mazhab Shafi'i membatasi pada cara termudah untuk mengeluarkan yang digigit. Pandangan yang dikenal di kalangan Malik adalah kewajiban tanggung jawab {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11649}.
+## Ketika korban melepaskan diri dan gigitan kehilangan giginya
+Sebagian besar ahli hukum percaya bahwa kompensasi tidak layak dalam kasus ini, dengan mengandalkan putusan ramalan yang dikeluarkan dalam kasus serupa. Syafi'i membatasi aturan ini pada kasus di mana korban menggunakan cara pelarian yang paling mudah; pandangan yang disukai oleh Maliki adalah kompensasi {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11649}.

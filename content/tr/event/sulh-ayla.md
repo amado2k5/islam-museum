@@ -2,16 +2,16 @@
 id: event/sulh-ayla
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/sulh-ayla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/sulh-ayla.md}
 ---
-## Özet
-El-Baladhuri'ye göre, [[place/ayla|Ayla]] hükümdarı [[person/yuhanna-ibn-rubah|Yuhanna ibn Ru'ba]], Peygamber Tebük'te iken ona gelmiş ve haraç karşılığında onunla barışmıştır. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Al-Baldhouri şunu söylüyor [[person/yuhanna-ibn-rubah|Ruba'nın oğlu John]], Sayed [[place/ayla|Ayla]], Peygamber Tabuk'tayken ona geldi ve oy pusulası vergisi konusunda onunla bir anlaşma yaptı. {cite:futuh-buldan-maarif-1407}
 
-## Uzlaşma
-O, topraklarındaki her yetişkin erkekten yılda bir dinar vergi aldı; bu da toplamda üç yüz dinara denk geliyordu. Ayrıca, topraklarından geçen Müslümanlara misafirperverlik göstermelerini şart koştu. [[person/muhammad|Peygamber]], onların korunmasını ve güvenliğini garanti eden bir belge yazdı. {cite:futuh-buldan-maarif-1407}
+## Barış
+Toprağındaki her özgür yetişkine yılda bir dinar koydu, bu üç yüz dinar tutarındaydı. Yanlarından geçen her Müslümana misafirperverlik sağlanmasını şart koştu. Kişi [[person/muhammad|Peygamber]] Onlara koruma ve savunma gerekliliğini vurgulayan bir mektup yazdım. {cite:futuh-buldan-maarif-1407}
 
 ## Sonrasında
-Talha el-Ayli'den rivayet edildiğine göre, Ömer ibn Abdülaziz, Ayla halkının sayısını üç yüzden fazla artırmamıştır. {cite:futuh-buldan-maarif-1407}
+Tal'at al-Ayli'den rivayet edilir ki, Ömer bin Abdülaziz Ayla halkına üç yüzü geçmemiştir. {cite:futuh-buldan-maarif-1407}
 
-[[event/expedition-to-tabuk|Tebük Savaşı'nın]] bir parçasıdır ve [[concept/jizya|haraç]] kavramıyla bağlantılıdır. Tarih, savaşın tarihinden türetilmiştir.
+Barış bir parçasıdır [[event/expedition-to-tabuk|Tabuk Misyonu]], ve kavramıyla ilişkilidir [[concept/jizya|oy vergisi]]. Tarih, misyon tarihinden türetilmiştir.

@@ -2,15 +2,15 @@
 id: person/muhammad-muntasir-hafsid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muhammad-muntasir-hafsid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muhammad-muntasir-hafsid.md}
 ---
 
 ## Genel Bakış
-Tunus'taki Hafsid hanedanının krallarından biri olan Muhammed el-Muntasir ibn Muhammed el-Mansur ibn Abi Faris Azzouz ibn Ahmed al-Hafsi {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}.
+Muhammed el-Muntasir ibn Muhammed el-Mansur ibn Abi Faris Azzouz ibn Ahmed al-Hafssi, Tunus'taki Hafsid devletinin hükümdarlarından biriydi {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}.
 
-## Yükselişi ve Ölümü
-837 Hicri yılında, batıda Trablus'tayken büyükbabası Azzouz'un ölümünden sonra bağlılık yemini etti, ardından Tunus'a {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46} taşındı. Saniya Bardo'da ölene kadar ciddi bir hastalık yaşadı ve hükümdarlığı bir yıl 71 gün {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46} sürdü. Biyografisinin başlığı, ölümünü 839 Hicri yılına ve 1435 M.S. {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46} yılına tarihlendirir.
+## Tahta çıkış ve ölüm
+837 Hicri yılında, büyükbabası Azzouz'un ölümünden sonra Trablus'tayken tanındı ve ardından Tunus'a taşındı {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}. Saniyat Bardo'da ölene kadar ciddi şekilde hasta kaldı ve hükümdarlığı bir yıl 71 gün sürdü {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}. Ölüm tarihinin giriş tarihi 839 Hicri yılına, yani 1435 yılına dayanır {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}.
 
-## Biyografisi ve eserleri
-Al-Zarkali onu takdire şayan bir davranışa sahip biri olarak tanımlar {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}. Eserleri arasında, Tunus'taki Souq Al-Faliqa'da Al-Muntasiriya Okulu'nun inşasına başlaması vardır; bu okul, kendisinden sonra [[person/uthman-hafsid|kardeşi Ebu Amr]] Osman {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46} tarafından tamamlanmıştır.
+## Kişilik ve Eserler
+Al-Zarkili onun davranışını takdire şayan olarak tanımlıyor {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}. Eserleri arasında, kardeşi tarafından kurulan Tunus'taki Souk Al-Falqa'da Al-Montasiriya Okulu'nu başlatmıştır [[person/uthman-hafsid|Abu Amr Osman]] Onun peşinden devam et {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}.

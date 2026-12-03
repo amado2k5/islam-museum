@@ -2,8 +2,8 @@
 id: concept/mawaqit
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/mawaqit.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/mawaqit.md}
 ---
 ## Definisi
 Dalam bahasa, 'miqat' merujuk pada waktu yang terbatas waktu atau tempat, dan 'mawqat' berarti sesuatu yang terbatas waktu atau tempat. Dari sini, disebutkan dalam Surah An-Nisa bahwa shalat wajib pada waktu-waktu tertentu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15202}
@@ -25,3 +25,11 @@ Bulan sabit diperingati selama Haji pada bulan-bulan paling terkenal, yang dimul
 
 ## Waktu Ruang Haji
 Ada tiga waktu miqat spasial untuk Ihram: miqat Afaqiyan, miqat dua miqat, dan miqat Mekah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15205}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu Miqat didefinisikan sebagai tempat-tempat di mana siapa pun yang berniat melakukan Haji atau Umrah dilarang, dan mereka yang ingin melakukannya hanya boleh melebihi dalam keadaan ihram. Kartu tersebut bervariasi: Dhu al-Hulayfah untuk masyarakat Madinah, Dhu 'Irq untuk rakyat Irak, Al-Juhfa untuk masyarakat Sham, Qarn al-Manazil untuk masyarakat Najd, dan 'Yalamlam' untuk masyarakat Yaman. Dikatakan bahwa miqat lebih rendah daripada tempat mereka tinggal. Dalam bahasa disebutkan bahwa miqat adalah waktu atau tempat khusus untuk tindakan tersebut {cite:islamenc 105/1689}.
+
+Dalam tab lain, waktu didefinisikan secara lebih luas: waktu dan tempat ibadah, waktu tertentu seperti waktu shalat, atau tempat tertentu seperti waktu Ihram untuk Haji dan Umrah, untuk ibadah tertentu seperti shalat, puasa, Haji, dan lainnya {cite:islamenc 105/1690}.
+
+## Dalam Ensiklopedia Konten Islam: Kartu Lain
+Kartu lain menyebutkan bahwa Miqat dalam bahasa ini adalah Hudud dan dalam Syariah adalah tempat atau waktu ibadah, dan bahwa waktu waktu Haji adalah Shawwal, Dhu al-Qi'dah, dan sepuluh hari pertama Dhu al-Hijjah. {cite:islamenc 114/20807}

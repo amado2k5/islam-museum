@@ -2,18 +2,18 @@
 id: person/muhammad-al-samarqandi-munshi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/muhammad-al-samarqandi-munshi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/muhammad-al-samarqandi-munshi.md}
 ---
 
 ## Ringkasan
 
-Sayyid Shihab al-Din Muhammad bin Sayyid al-Sadid al-Samarqandi al-Husseini al-Munshi; ia adalah salah satu tokoh terkemuka pada zamannya {cite:shadharat-dhahab p. 435}.
+Sayyid Shihab al-Din Muhammad bin Sayyid al-Sadad al-Samarqandi al-Husayni, sekretaris. Ia adalah salah satu ulama terkemuka pada zamannya. {cite:shadharat-dhahab p. 435}.
 
-## Lima lidah
+## Lima bahasa
 
-Ia menulis dalam lima bahasa: Arab, Turki, Persia, Tukhari, dan Uzbek, serta ia menulis dan membacakan dalam bahasa-bahasa tersebut. Ia adalah seorang penghafal Al-Qur'an dan ahli dalam banyak sastra. Ia mempelajari hadis dari Sayyid Abu al-Fadl al-Madani, Shihab al-Din al-Husayni, dan al-'Ajz al-Samarqandi {cite:shadharat-dhahab p. 435}.
+Ia menulis dalam lima bahasa: Arab, Turki, Persia, Tokarian, dan Uzbek, serta menulis dan membacakannya. Ia menghafal Al-Qur'an dan sangat teliti dalam banyak hal sastra. Ia mempelajari hadits dari Sayyid Abu al-Fadl al-Madani, Shihab al-Din al-Husayni, dan al-Aziz al-Samarqandi. {cite:shadharat-dhahab p. 435}.
 
 ## Perpustakaan dan Kematian
 
-Perpustakaannya melebihi seribu sembilan puluh buku dan berisi seratus eksemplar hadits. Ia membaca secara luas, memujinya, dan memberi ceramah kepada para pelajar ilmu pengetahuan. Ia meninggal pada malam Kamis, tanggal sembilan Muharram, tahun sembilan ratus sembilan puluh enam di Kasbah Hayyan {cite:shadharat-dhahab p. 435}.
+Perpustakaannya memiliki lebih dari seribu sembilan puluh buku dan seratus eksemplar hadits. Ia banyak membaca, mengagumi hal-hal baik, dan memberikan kuliah kepada para pelajar ilmu. Ia meninggal dunia pada malam Kamis, tanggal sembilan Muharram 996 H, di kota Hayyan. {cite:shadharat-dhahab p. 435}.

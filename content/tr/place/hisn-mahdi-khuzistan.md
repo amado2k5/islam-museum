@@ -2,8 +2,22 @@
 id: place/hisn-mahdi-khuzistan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/hisn-mahdi-khuzistan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/hisn-mahdi-khuzistan.md}
 ---
-## Özet
-Huzistan'daki Mehdi Kalesi, suyun ağzının birleştiği yerde deniz kenarında yer alan ve Al-İdrisi'ye göre yaklaşık üç mil genişliğinde güçlü ve sağlam bir kaledir. {cite:nuzhat-al-mushtaq-2002 p.398}
+
+## الخلاصة
+حصن مهدي حصن منيع حسن البنية على البحر الفارسي في خوزستان، تجتمع عنده مصب مياه البلاد، ويبلغ عرضه هناك نحو ثلاثة أميال.
+
+## Konum ve bağlam
+يرد ذكره في نزهة المشتاق ضمن وصف بلاد خوزستان وأنهارها، بعد الكلام على نهر تستر المسمى دجيل الأهواز وعلى نهر السدرة الذي ينتهي إلى حصن مهدي فيقع في البحر. والسوق الذي قبله في الطريق هو سوق الأربعاء المسمى بسوق الأهواز، وهو مرحلة واحدة.
+
+## Metinlerde
+يقول الإدريسي: «ومن سوق الأربعاء إلى حصن مهدي على البحر الفارسي مرحلة وهو حصن منيع حسن البنية متمن وبه يجتمع مصب مياه هذه البلاد ويتسع هناك حتى يكون عرضه نحو ثلاثة أميال» {cite:nuzhat-al-mushtaq-2002 p. 398}.
+وفي موضع آخر: «ومياه خوزستان كلها تتألف وتنصب في البحر عند حصن مهروبان وبضفة حصن مهدي وليس بأرض خوزستان بحر إلا ما ينتهي إليها عن زاوية من حد. مهروبان إلى قرب سليمانان بحذاء عبادان وهو شيء يسير من بحر فارس» {cite:nuzhat-al-mushtaq-2002 p. 394}.
+
+## ملاحظات للمحققين
+- المصدر المقروء: نزهة المشتاق، طبعة مكتبة الثقافة الدينية ⁦(القاهرة 2002)⁩، نص OCR للمسح؛ أرقام الصفحات فهارس مسح.
+- «متمن» في النص المقروء غالبها «متقن» مشوهة بالمسح؛ تُركت كما هي في الاقتباس.
+- الإحداثيات في السجل تقريبية عند ملتقى دجيل كاروون؛ تتفق مع وصف النص للأنهار المنصبة في البحر عند الحصن، وتحتاج تحققاً جغرافياً.

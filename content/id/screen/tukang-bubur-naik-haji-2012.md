@@ -2,12 +2,12 @@
 id: screen/tukang-bubur-naik-haji-2012
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/screen/tukang-bubur-naik-haji-2012.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/screen/tukang-bubur-naik-haji-2012.md}
 ---
 
 ## Ringkasan
-"Penjual Bubur Pergi Haji" adalah serial televisi Indonesia tahun 2012 tentang kehidupan Muslim kontemporer, disutradarai oleh [[person/ucik-supra|None]]. Pemeran utamanya termasuk [[person/mat-solar|None]], [[person/uci-bing-slamet|None]], [[person/nani-widjaja|None]], [[person/citra-kirana|None]], dan [[person/andi-arsyil-rahman|None]]. Drama Indonesia yang sudah lama tayang ini menceritakan kisah seorang penjual bubur miskin yang menabung untuk melaksanakan ibadah haji; ini adalah salah satu drama religi Indonesia yang paling lama tayang dan paling populer, terutama selama Ramadan. {cite:wikidata}
+"Penjual Bubur Pergi Haji" adalah serial televisi Indonesia yang dirilis pada tahun 2012 tentang kehidupan Islam kontemporer, disutradarai oleh [[person/ucik-supra|Tidak ada apa-apa]]. Kru utama meliputi [[person/mat-solar|Tidak ada apa-apa]], [[person/uci-bing-slamet|Tidak ada apa-apa]], [[person/nani-widjaja|Tidak ada apa-apa]], [[person/citra-kirana|Tidak ada apa-apa]]، و [[person/andi-arsyil-rahman|Tidak ada apa-apa]]. Serial Indonesia yang telah lama berjalan ini menceritakan kisah seorang penjual bubur miskin yang menabung uang untuk melakukan Haji; ini adalah salah satu drama keagamaan Indonesia tertua dan paling terkenal, terutama selama bulan Ramadan. {cite:wikidata}
 
 ## Konteks dan penerimaan
-Karya tersebut terdaftar dalam katalog ruang pameran beserta data dan tautan eksternalnya.
+Karya-karya ini termasuk dalam katalog ruang pameran beserta data dan tautan eksternalnya.

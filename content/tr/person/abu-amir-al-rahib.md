@@ -2,15 +2,21 @@
 id: person/abu-amir-al-rahib
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/abu-amir-al-rahib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-amir-al-rahib.md}
 ---
 ## Özet
-Ebu Amir Abd Amr ibn Sayfi ibn el-Nu'man el-Evsi, el-Rahib (Keşiş) olarak bilinir, Beni Dabi'ah ibn Zeyd kabilesindendi ve [[person/hanzala-ibn-abi-amir|Hanzalah'ın babasıydı]]. İslam öncesi dönemde Yathrib'de bir üne sahipti ve [[event/yawm-buath|Bu'ath günü]] Evs [[group/al-aws|kabilesiyle birlikteydi]]. Keşiş oldu ve çuval giydi. {cite:samhudi-wafa-al-wafa p. 230-231}
+Banu Dhubay'ah bin Zayd'den olan Abu Emir Abd Amr bin Saifi bin Al-Nu'man Al-Awsi, diğer adıyla Al-Raheb, babasıdır [[person/hanzala-ibn-abi-amir|Handhala]]. İslam öncesi dönemde Yathrib'te ünlüydü ve [[group/al-aws|Al-Aws]] içinde [[event/yawm-buath|Baas günü]], ve korkup mendil taktı. {cite:samhudi-wafa-al-wafa p. 230-231}
 
 ## Göçten sonra
-El-Samhudi, biyografi yazarlarına dayanarak, Peygamberin Medine'ye vardığında ona dinini sorduğunu bildirir. Peygamber, İbrahim'in dini olan Hanifiyye mezhebi ile geldiğini söyler. Bunun üzerine Ebu Amir, yalan söyleyenin kaçak, yabancı ve yalnız ölmesi için dua eder ve Peygamber "Âmin" der. Daha sonra Mekke'ye gider ve bu rivayete göre Peygamber onu bir günahkâr olarak nitelendirir. {cite:samhudi-wafa-al-wafa p. 231-232}
+El-Samhudi, biyografi halkından rivayet eder ki, Medine'ye vardığında Peygamber'e dinini sormuş, Peygamber ise İbrahim'in dinini getirdiğini söylemiştir. Ebu Amir, aralarındaki yalancıya karşı bir yabancıyı, bir yalnız birini öldürmesi için dua etmiş ve Peygamber güvende olmuştur. Sonra Mekke'ye gitmiş ve bu rivayete göre Peygamber ona günahkar demiştir. {cite:samhudi-wafa-al-wafa p. 231-232}
 
-Mekke'nin fethinden sonra Taif'e gitti, sonra Suriye'ye gitti ve orada öldü. {cite:samhudi-wafa-al-wafa p. 231-232}
+Mekke'yi fethettikten sonra Taif'e gitti, ardından Levant'a katıldı ve orada öldü. {cite:samhudi-wafa-al-wafa p. 231-232}
 
-El-Makrizi'ye göre, o, inancı uğruna Habeşistan'a hicret eden Arap din adamlarından biriydi ve Uhud günü Müslümanların düştüğü Ebu Amir çukuru ona atfedilir. {cite:samhudi-wafa-al-wafa}
+Al-Maqrizi'ye göre, Arap rahiplerinden biriydi ve dini gereği Habeşistan'a göç etmiştir. Müslümanların Uhud gününde düştüğü Ebu Amir'in çukuru ona atfedilir. {cite:samhudi-wafa-al-wafa}
+
+## Al-Zarkali'ye göre: 'Al-A'lam'
+
+El-Zerkali, 'Al-A'lam'da 'Amr al-Rahib' olarak çevrilir; ölümünü 9 Hicri olarak gösterir, yani 630 M.S. ile örtüşür ve ona Amr ibn Saifi ibn Malik ibn Umayyah, Ebu Emir adını verir, Aws'tan. Bu, yukarıdaki al-Samhudi bölümünde bahsedilenlerle çelişen bir dizi soyağacı çizgisidir; Samhudi, babasını Saifi ibn al-Nu'man olarak kabul eder. {cite:al-aalam vol. 5 p. 79}
+
+Medine'den cahil biri olduğu, Baas ve Hanefi dininden bahsettiği ve keşiş olarak bilindiği belirtilir. İslam ortaya çıktığında Peygamber'e imrenip karşı çıktığını, Medine'den ayrıldığını, Kureyşli müşrikləri ile Uhud Savaşı'na tanık olduğunu, ardından Mekke'ye yerleştiğini anlatır. İslam yayılınca Romalıların topraklarına gitti ve orada öldü. {cite:al-aalam vol. 5 p. 79} El-Zarkali, oğlu Hanzala bin Ebi Emir hakkında yaptığı konuşmada 'el-İsaba'dan bahseder. {cite:al-aalam vol. 5 p. 79} Yukarıdaki pasajda Al-Samhudi ise önce Taif'e gider ve ardından Levant'ta ölür. {cite:samhudi-wafa-al-wafa p. 231-232}

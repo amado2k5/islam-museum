@@ -2,8 +2,8 @@
 id: person/abd-al-rahman-ibn-al-qasim
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abd-al-rahman-ibn-al-qasim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abd-al-rahman-ibn-al-qasim.md}
 ---
 ## Özet
 Abd al-Rahman ibn al-Kasim el-Mutqi el-Masri, onların özgür bıraktığı Ebu Abdullah; Mısır topraklarının alimi, müftüsü ve İmam Malik'in arkadaşı, yüz doksan birinci yılında vefat etti. {cite:siyar-alam-nubala-ideas-house p.2215}
@@ -16,3 +16,6 @@ Zengin ve dünyevi biriydi, bilgiye harcadı ama Sultan'ın ödüllerinden kaç�
 
 ## Biblissima referans dosyasında
 Fransız İncil Kitabı bu bayrağı Q266397 tanımlayıcı altında, «ʿAbd al-Raḥmān ibn al-Qāsim (0746?-0806?)» şeklinde kaydetmiştir., ve format, dosyada belirtilen doğum ve ölüm yıllarını içerir. {cite:biblissima Q266397}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta onu, Mısırlı özgür adamları Ebu Abdullah el-Atqi olarak tanımlar; 132 doğumlu Maliki hukukçusu, Mısır topraklarının alimi İmam Malik'in yoldaşı ve müftüsüdür. Zengindi ve parasını bilgiye harcadı; sultanın ödüllerini almaktan kaçındığı söylenir {cite:islamenc 108/10304}.

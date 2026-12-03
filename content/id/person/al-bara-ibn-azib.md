@@ -2,33 +2,36 @@
 id: person/al-bara-ibn-azib
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-bara-ibn-azib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-bara-ibn-azib.md}
 ---
 
 ## Ringkasan
-[[person/al-bara-ibn-azib|Al-Bara' ibn Azib]] ibn al-Harith al-Ansari al-Awsi, yang dikenal sebagai Abu Amara, juga disebut Abu Amr. Ia dan ayahnya adalah sahabat {cite:ibn-hajar-isaba p.137}.
+[[person/al-bara-ibn-azib|البراء بن عازب]] بن الحارث الأنصاري الأوسي، يكنى أبا عمارة، ويقال أبو عمرو. له ولأبيه صحبة {cite:ibn-hajar-isaba p.137}.
 
-## Badr dan Uhud
-Al-Bara berfirman: "Rasulullah memandang ringan saya pada hari Badr, saya dan Ibn Umar dan saya kembali tetapi tidak menyaksikannya," dan ia menambahkan dalam riwayat Abd al-Rahman ibn Awsajah: "Dan saya menyaksikan Uhud" {cite:ibn-hajar-isaba p.137}. Beliau diceritakan bahwa beliau telah bertempur empat belas perang melawan Rasulullah, dan dalam riwayat lain lima belas kata, beliau berkata: "Saya telah melakukan perjalanan bersama Rasulullah dalam delapan belas perjalanan" {cite:ibn-hajar-isaba p.137}.
+## بدر وأحد
+قال البراء: «استصغرني رسول الله يوم بدر أنا وابن عمر فردنا فلم نشهدها»، وزاد في رواية عبد الرحمن بن عوسجة: «وشهدت أحداً» {cite:ibn-hajar-isaba p.137}. وروي عنه أنه غزا مع رسول الله أربع عشرة غزوة، وفي رواية خمس عشرة، وقال: «سافرت مع رسول الله ثمانية عشر سفراً» {cite:ibn-hajar-isaba p.137}.
 
-## Apa yang ia ceritakan dari sumber hadisnya
-Ahmad menceritakan dari Al-Bara'a: "Segala sesuatu yang kami ceritakan tentang Rasulullah, kami dengar darinya, para sahabat kami yang menceritakannya, dan dia biasa menyibukkan kami dengan kawanan unta." {cite:ibn-hajar-isaba p.138}.
+## ما رواه عن مصدر حديثه
+روى أحمد عن البراء: «ما كل ما نحدثكموه عن رسول الله سمعناه منه، حدثناه أصحابنا، وكان يشغلنا رعية الإبل» {cite:ibn-hajar-isaba p.138}.
 
-## Menurut nabi
-Dia adalah orang yang menaklukkan Rayy pada tahun 24 H, menurut Abu Amr al-Shaybani, tetapi yang lain tidak setuju. Dia menyaksikan Pertempuran Tustar dengan [[person/abu-musa-al-ashari|Abu Musa]], berpartisipasi bersama [[person/ali-ibn-abi-talib|Ali]] al-Jamal di Siffin dan melawan Kharijites, menetap [[place/kufa|di Kufa]], dan membangun rumah di sana {cite:ibn-hajar-isaba p.138}.
+## بعد النبي
+هو الذي افتتح الري سنة 24هـ في قول أبي عمرو الشيباني، وخالفه غيره، وشهد غزوة تستر مع [[person/abu-musa-al-ashari|أبي موسى]]، وشهد مع [[person/ali-ibn-abi-talib|علي]] الجمل وصفين وقتال الخوارج، ونزل [[place/kufa|الكوفة]] وابتنى بها داراً {cite:ibn-hajar-isaba p.138}.
 
-## Kematiannya
-Ia meninggal pada masa pemerintahan Mus'ab ibn al-Zubayr, dan Ibn Hibban menandainya pada tahun 72 H {cite:ibn-hajar-isaba p.138}.
+## وفاته
+مات في إمارة مصعب بن الزبير، وأرخه ابن حبان سنة 72هـ {cite:ibn-hajar-isaba p.138}.
 
-## Para narator darinya
-Ia menceritakan sejumlah hadits dari Nabi, dari ayahnya, Abu Bakr, Umar, dan lainnya. Abu Juhaifa, Abdullah ibn Yazid al-Khatmi, dan sekelompok orang menceritakan darinya, yang terakhir adalah Abu Ishaq al-Suba'i {cite:ibn-hajar-isaba p.138}.
+## الرواة عنه
+روى عن النبي جملة من الأحاديث، وعن أبيه وأبي بكر وعمر وغيرهما، وروى عنه أبو جحيفة وعبد الله بن يزيد الخطمي وجماعة آخرهم أبو إسحاق السبيعي {cite:ibn-hajar-isaba p.138}.
+
+## Dalam Ensiklopedia Konten Islam
+تذكر البطاقة كناه الثلاث المختلف فيها: أبو عمارة وأبو عمرو وأبو الطفيل، وتنسبه إلى الخزرج، وتنقل عنه أن النبي ردّه يوم بدر لصغر سنه هو وابن عمر، وأنه رُوي عنه أنه غزا أربع عشرة غزوة أو خمس عشرة، وأنه روى أحاديث عن النبي وعن أبيه وأبي بكر وعمر وغيرهم، وتجعل وفاته عام 71 {cite:islamenc 108/10143}.
 
 ## Untuk kuncup
-Al-Bara' ibn Azib al-Ansari al-Awsi, yang dikenal sebagai Abu Amarah, diperlekehkan oleh Nabi pada hari Badr dan dibunuh serta ikut serta dalam sekitar empat belas pertempuran melawan Nabi.
+البراء بن عازب الأنصاري الأوسي، يُكنى أبا عمارة؛ استصغره النبي يوم بدر فردّه، وشهد أحدًا وغزا مع النبي نحو أربع عشرة غزوة.
 
 ## Untuk penjelajah
-Al-Bara' ibn Azib ibn al-Harith al-Ansari al-Awsi, yang dikenal sebagai Abu 'Amara, juga disebut Abu Amr. Dia dan ayahnya adalah sahabat. Dia berkata: "Rasulullah meremehkan saya pada hari Badr, saya dan Ibn Umar, sehingga kami tidak menyaksikannya." Dia menyaksikan seseorang, dan diceritakan bahwa dia berperang bersama Nabi sebanyak empat belas kali, dan dalam riwayat lain lima belas, dia berkata: "Saya melakukan perjalanan bersama Rasulullah dalam delapan belas perjalanan." Ahmad menceritakan dari dia bahwa mereka tidak mendengar semua cerita mereka langsung dari Nabi; melainkan teman-teman mereka yang menceritakan karena menggembala unta menyibukkan mereka. Dialah yang menaklukkan Rayy pada tahun 24 H, menurut Abu Amr al-Shaybani, yang menentang yang lain. Dia menyaksikan persembunyian bersama Abu Musa dan bertempur bersama Ali al-Jamal di Siffin melawan Kharijit. Dia menetap di Kufa dan membangun rumah di sana, lalu meninggal di emirat Mus'ab ibn al-Zubayr, yang menceritakannya pada tahun 72 H.
+البراء بن عازب بن الحارث الأنصاري الأوسي، يُكنى أبا عمارة ويقال أبو عمرو، وله ولأبيه صحبة. قال: «استصغرني رسول الله يوم بدر أنا وابن عمر فردنا فلم نشهدها»، وشهد أحدًا، وروي عنه أنه غزا مع النبي أربع عشرة غزوة وفي رواية خمس عشرة وقال: «سافرت مع رسول الله ثمانية عشر سفرًا». وروى أحمد عنه أنهم لم يكونوا يسمعون كل حديثهم من النبي مباشرة بل حدّثهم أصحابهم لأن رعي الإبل كان يشغلهم. وهو الذي افتتح الري سنة 24هـ في قول أبي عمرو الشيباني وخالفه غيره، وشهد تستر مع أبي موسى وشهد مع علي الجمل وصفين وقتال الخوارج، ونزل الكوفة وابتنى بها دارًا، ومات في إمارة مصعب بن الزبير وأرخه ابن حبان سنة 72هـ.
 
 ## Untuk Pembelajar
-Al-Bara' ibn Azib ibn al-Harith al-Ansari al-Awsi, yang dikenal sebagai Abu 'Amara dan juga disebut Abu Amr, memiliki teman dengan ayahnya. Ia berkata: "Rasulullah merendahkan saya pada hari Badr, saya dan Ibn Umar, sehingga kami kembali dan tidak menyaksikannya." Ia menambahkan dalam riwayat Abd al-Rahman ibn 'Awsajah: "Dan saya menyaksikan salah satu dari mereka." Ia diceritakan bahwa ia berperang bersama Rasulullah dalam empat belas pertempuran, dan dalam riwayat lain lima belas, dan berkata: "Aku telah melakukan perjalanan bersama Rasulullah dalam delapan belas perjalanan." Ahmad menceritakan darinya: "Segala sesuatu yang kami ceritakan tentang Rasulullah, kami dengar darinya, para sahabat kami yang menceritakannya, dan dia biasa menyibukkan kami dengan ternak unta." Dialah yang menangkap Rayy pada tahun 24 H, menurut Abu Amr al-Shaybani, dan melawan yang lain. Dia menyaksikan Pertempuran Tusr melawan Abu Musa al-Ash'ari, dan ikut serta bersama Ali al-Jamal dalam pertempuran Siffin dan pertempuran Kharijit. Dia menetap di Kufa dan membangun rumah di sana. Ia wafat saat masa pemerintahan Mus'ab ibn al-Zubayr, dan Ibn Hibban menceritakannya pada tahun 72 H. Ia menceritakan sejumlah hadits dari Nabi, dari ayahnya, Abu Bakr, Umar, dan lainnya, serta dari Abu Juhaifa, Abdullah ibn Yazid al-Khatmi, dan kelompok, yang terakhir adalah Abu Ishaq al-Subai'i.
+البراء بن عازب بن الحارث الأنصاري الأوسي، يُكنى أبا عمارة ويقال أبو عمرو، وله ولأبيه صحبة. قال: «استصغرني رسول الله يوم بدر أنا وابن عمر فردنا فلم نشهدها»، وزاد في رواية عبد الرحمن بن عوسجة: «وشهدت أحداً». وروي عنه أنه غزا مع رسول الله أربع عشرة غزوة، وفي رواية خمس عشرة، وقال: «سافرت مع رسول الله ثمانية عشر سفراً». وروى أحمد عنه: «ما كل ما نحدثكموه عن رسول الله سمعناه منه، حدثناه أصحابنا، وكان يشغلنا رعية الإبل». وهو الذي افتتح الري سنة 24هـ في قول أبي عمرو الشيباني وخالفه غيره، وشهد غزوة تستر مع أبي موسى الأشعري، وشهد مع علي الجمل وصفين وقتال الخوارج، ونزل الكوفة وابتنى بها داراً. مات في إمارة مصعب بن الزبير، وأرخه ابن حبان سنة 72هـ. روى عن النبي جملة من الأحاديث، وعن أبيه وأبي بكر وعمر وغيرهما، وروى عنه أبو جحيفة وعبد الله بن يزيد الخطمي وجماعة آخرهم أبو إسحاق السبيعي.

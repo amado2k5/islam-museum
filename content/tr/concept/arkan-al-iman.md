@@ -2,31 +2,34 @@
 id: concept/arkan-al-iman
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/concept/arkan-al-iman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/arkan-al-iman.md}
 ---
 ## Özet
-أركان الإيمان ستة: الإيمان بالله، وملائكته، وكتبه، ورسله، واليوم الآخر، والقدر خيره وشره. وهي جواب النبي حين سأله جبريل عن الإيمان، كما ينقله ابن أبي العز الحنفي في شرح العقيدة الطحاوية {cite:sharh-tahawiyya-ibn-abi-al-izz p.235}. وهي غير [[concept/five-pillars|أركان الإسلام الخمسة]]: تلك أعمال ظاهرة يُبنى عليها الإسلام، وهذه أصول يصدّق بها القلب. يجمع «متصفح أركان الإسلام وأركان الإيمان وشعب الإيمان وخصال المؤمن» كل موضع ذُكرت فيه هذه الأصول في مصادر المتحف.
+İnancın altı temel taşı vardır: Allah'a, Meleklerine, kitaplarına, Elçilerine, Kıyamet Gününe ve kader, iyi ve kötüye inanç. Peygamber'in cevabı, Cebrail ona iman hakkında sorduğunda verdiği cevaptır; bu, İbn Ebi el-İzz el-Hanefi'nin Tahavi inancı üzerine yazdığı yorumda aktardığı gibidir {cite:sharh-tahawiyya-ibn-abi-al-izz p.235}. Ve bu farklıdır [[concept/five-pillars|İslam'ın Beş Direği]]: Bunlar İslam'ın üzerine inşa edildiği açık eylemlerdir ve kalbin güvendiği temellerdir. "İslam'ın Sütunları, İnanç Sütunları, İnanç Dalları ve İnananın Niteliklerinin Tarayıcısı" müzenin kaynaklarında bu ilkelerin bahsedildiği her yeri derler.
 
-## في حديث جبريل
-يروي البخاري عن أبي هريرة أن النبي كان بارزا للناس يوما فأتاه جبريل فسأله: ما الإيمان؟ فأجاب: «الإيمان أن تؤمن بالله وملائكته وبلقائه ورسله، وتؤمن بالبعث» {cite:sahih-al-bukhari 50}، ثم سأله عن الإسلام وعن الإحسان. وفي صحيح مسلم من الحديث نفسه أن الرجل لما أدبر قال النبي: «هذا جبريل جاء ليعلم الناس دينهم» {cite:sahih-muslim 0008}. وينقل ابن أبي العز جواب السؤال عن الإيمان بلفظ يعدّ الستة كلها: «أن تؤمن بالله وملائكته وكتبه ورسله واليوم الآخر وتؤمن بالقدر خيره وشره»، ويصف الحديث بأنه متفق على صحته {cite:sharh-tahawiyya-ibn-abi-al-izz p.235}.
+## Cebrail'in hadislerinde
+El-Buhari, Ebu Huraira'dan rivayet eder ki, Cebrail bir gün Peygamber'in halk arasında öne çıktığını ve "İman nedir?" diye sorduğunu sordu. O da şöyle yanıt verdi: "İman, Allah'a, Meleklerine, buluşmasına ve elçilerine inanmak ve dirilişe inanmaktır." {cite:sahih-al-bukhari 50} Sonra ona İslam ve mükemmellik hakkında sordu. Aynı hadisten Sahih Müslüman'da, adam geri döndüğünde Peygamber şöyle dedi: "Bu Cebrail insanlara dinlerini öğretmeye geldi." {cite:sahih-muslim 0008}. İbn Ebi el-İzz, inanç sorusuna altı ifadeyi de içeren bir cümleyle yanıt verir: "Allah'a, meleklerine, kitaplarına, elçilerine ve Ahiret Günü'ne inanmak, kaderin iyi ve kötü olduğuna inanmak," ve hadisi doğru kabul edilmiş olarak tanımlar {cite:sharh-tahawiyya-ibn-abi-al-izz p.235}.
 
 ## Kur'an'da
-يقول ابن أبي العز، في شرح قول الطحاوي «ونؤمن بالملائكة والنبيين والكتب المنزلة على المرسلين»، إن هذه الأمور من أركان الإيمان، ويستدل بخاتمة سورة البقرة [[passage/quran-2-285|البقرة 285]] وبآية البر [[passage/quran-2-177|البقرة 177]]. ويقول إن الله جعل الإيمان هو الإيمان بهذه الجملة وسمّى من آمن بها مؤمنين، كما جعل الكافرين من كفر بها في [[passage/quran-4-136|النساء 136]] {cite:sharh-tahawiyya-ibn-abi-al-izz p.235}. ويضع جدول القرآن في المتصفح مع هذه الآيات آيات الإيمان بالغيب وبما أُنزل في أول البقرة [[passage/quran-2-3|البقرة 3]] و [[passage/quran-2-4|البقرة 4]]، وآيات الإيمان بما أوتي النبيون [[passage/quran-2-136|البقرة 136]] و [[passage/quran-3-84|آل عمران 84]]، وآيات القدر [[passage/quran-54-49|القمر 49]] و [[passage/quran-57-22|الحديد 22]] و [[passage/quran-64-11|التغابن 11]].
+İbn Ebi el-İzz, El-Tahavi'nin "Ve biz meleklere, peygamberlere ve elçilere vahyedilen kutsal metinlere inanıyoruz" sözünü açıklarken, bu konuların iman direkleri olduğunu ve Bakarah Suresi'nin sonucuna dayandığını belirtir [[passage/quran-2-285|El-Bekarah 285]] Ve doğruluk ayetiyle [[passage/quran-2-177|El-Bekarah 177]]. Tanrı'nın bu ifadede iman olarak iman ettiğini ve buna inananları inanan olarak adlandırdığını, tıpkı inanmayanları inanmayanları ilettiği gibi [[passage/quran-4-136|Kadınlar 136]] {cite:sharh-tahawiyya-ibn-abi-al-izz p.235}. Ve tarayıcıdaki Kur'an tablosu, bu ayetlerin yer aldığı görünmeyene olan inanç işaretlerini ve ineğin başında vahyedilenleri gösterir [[passage/quran-2-3|Al-Baqarah 3]] و [[passage/quran-2-4|İnek 4]], ve peygamberlere verilenlere inanç işaretleri [[passage/quran-2-136|El-Bekarah 136]] و [[passage/quran-3-84|Al Imran 84]], ve kaderin dizeleri [[passage/quran-54-49|Ay 49]] و [[passage/quran-57-22|Demir 22]] و [[passage/quran-64-11|El-Taghabun 11]].
 
-## خمسة أم ستة أم سبعة
-الآيتان اللتان يستدل بهما ابن أبي العز تسمّيان خمسة: الله، والملائكة، والكتب، والرسل، واليوم الآخر. وحديث جبريل يزيد القدر فتصير ستة. وينقل ابن أبي العز عن أبي طالب المكي قوله إن أركان الإيمان سبعة: هذه الخمسة، والإيمان بالقدر، والإيمان بالجنة والنار، ثم يقول: «وهذا حق، والأدلة عليه ثابتة محكمة قطعية» {cite:sharh-tahawiyya-ibn-abi-al-izz p.237}. فالاختلاف في العدّ لا في المعدود: من عدّ سبعة أفرد الجنة والنار عن اليوم الآخر.
+## Beş ya da altı ya da yedi
+İbn Ebi el-İzz'in delil olarak kullandığı iki ayet beş isme atıfta bulunur: Allah, melekler, Kitaplar, elçiler ve Ahiret Gün. Cebrail'in hadisi hükmetmeyi artırarak altı yapar. İbn Ebi el-İzz, Ebu Talib el-Makki'den alıntı yapar: İnancın yedi sütunu vardır: bu beş, kadere inanç ve Cennet ile Cehenneme inanç. Sonra der ki: "Bu gerçektir ve bunun kanıtı kesin ve kesindir." {cite:sharh-tahawiyya-ibn-abi-al-izz p.237}. Fark saymada değil, saymaktadır: Yedi sayan Cennet ve Cehennem'i Son Günden ayıracaktır.
 
-## كل ركن وسجله في المتحف
-- الإيمان بالله: [[concept/tawhid|التوحيد]].
-- الإيمان بالملائكة: [[concept/malaika|الملائكة في الإسلام]]. يقول ابن أبي العز إن الكتاب والسنة دلّا على أصناف الملائكة وأنها موكلة بأصناف المخلوقات: بالجبال، وبالسحاب والمطر، وبالرحم، وبحفظ عمل العبد وكتابته، وبالموت، وبالسؤال في القبر {cite:sharh-tahawiyya-ibn-abi-al-izz p.237}.
-- الإيمان بالكتب: [[concept/kutub-al-munzala|الكتب المنزلة]].
-- الإيمان بالرسل: [[concept/nubuwwa|النبوة]].
-- الإيمان باليوم الآخر: [[concept/yawm-al-qiyama|يوم القيامة]].
-- الإيمان بالقدر: [[concept/qadar|القدر]].
+## Her köşe ve müzedeki kaydı
+- Tanrı'ya İnanç: [[concept/tawhid|Tek tanrıcılık]].
+- Meleklere inanç: [[concept/malaika|İslam'da Melekler]]. İbn Ebi el-İzz, Kur'an ve Sünnet'in meleklerin türlerini gösterdiğini ve onlara yaratık türlerinin emanet edildiğini söyler: dağlar, bulutlar, yağmur, rahim, hizmetçinin ezberlenmesi ve yazılması, ölüm ve mezara dilekâ {cite:sharh-tahawiyya-ibn-abi-al-izz p.237}.
+- Kitaplara İnanç: [[concept/kutub-al-munzala|Yayımlanan Kitaplar]].
+- Elçilere İnanç: [[concept/nubuwwa|kehanet]].
+- Son Güne İnanç: [[concept/yawm-al-qiyama|Kıyamet Günü]].
+- Kadere İnancı: [[concept/qadar|Kader]].
 
-## الأركان في شعب الإيمان
-حين عدّ بدر الدين العيني شعب الإيمان في عمدة القاري جعل هذه الأركان في أول قسم الاعتقاد: الإيمان بالله أول الشعب، ثم الإيمان بملائكته ثالثتها، وبكتبه رابعتها، وبرسله خامستها، وبالقدر خيره وشره سادستها، وباليوم الآخر سابعتها، وأدخل في اليوم الآخر السؤال في القبر والبعث والنشور والحساب والميزان والصراط {cite:umdat-qari-ilmiyya-2001-v1 p.212}. فالأركان عنده من جملة [[concept/shuab-al-iman|شعب الإيمان]] وأصلها.
+## İnanç halkındaki temel direkler
+Bedreddin el-Eyni, 'Umdat al-Kari'de inanç dallarını sıraladığında, bu sütunları inanç bölümünün başına yerleştirdi: önce Tanrı'ya olan iman birinci dal, sonra meleklerine inanç üçüncü dal, kitaplarına dördüncü, elçilerine beşinci dal, kader iyiliği ve kötülüğü yedinci olarak ve Son Gün'de mezarda sorgulama, diriliş, hesaplaşma, denge ve yolu dahil etti {cite:umdat-qari-ilmiyya-2001-v1 p.212}. Yani onun için temel taşlar bir cümleden alınıyor [[concept/shuab-al-iman|İnanç İnsanları]] Kökeni.
 
-## في المتصفح
-يعرض المتصفح تحت باب «أركان الإيمان» الآيات المسماة في جدوله، وكل حديث أو خبر أو مقطع من كتاب يذكر الأركان بلفظها، أو يعدّها مجتمعة، أو يجيب عن السؤال عن الإيمان، أو يذكر الإيمان بالقدر. المقاطع المأخوذة من الكتب المصورة مقروءة آليا وغير مصححة، وذلك مذكور في سجل كل مقطع.
+## Tarayıcıda
+Tarayıcı, "İnanç Sütunları" bölümünde tablosunda adı geçen ayetleri ve sütunları kelimesi kelimesine anan, bir araya getiren, inançla ilgili soruları yanıtlayan ya da kaderde iman içeren her hadis, haber veya kitaptan pasajları gösterir. Resimli kitaplardan alınan pasajlar makine tarafından okunabilir ve düzeltilmemiştir, ayrıca her pasajın günlüğüne kaydedilir.
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, inancın temel ilkelerini, bir Müslümanın sıkı sıkıya inanması gereken temel ilkeler olarak tanımlar; yani Allah'a, Meleklerine, kitaplarına, elçilerine, Son Gün'e ve kader, hem iyi hem kötü olanlara inanç. {cite:islamenc 115/35790}

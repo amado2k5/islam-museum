@@ -2,13 +2,13 @@
 id: event/sulh-ubaydallah-rutbil
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/sulh-ubaydallah-rutbil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/sulh-ubaydallah-rutbil.md}
 ---
-## Özet
-Ziyad bin Ebi Sufyan, el-Rabi' ibn Ziyad al-Harithi'yi görevden aldı ve [[person/ubaydallah-ibn-abi-bakra|Ubeyd Allah ibn Ebi Bakrah]]'ı Sijistan valisi olarak atadı. Zarran'a kadar sefer yaptı ve [[person/rutbil|toprakları ile Kabil için barış istemek üzere ona]] bir elçi gönderdi. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Ziyad bin Abi Sufyan, El-Rabi' bin Ziyad Al-Harthi'yi görevden aldı ve atadı [[person/ubaydallah-ibn-abi-bakra|Ubeydullah ibn Ebi Bakra]] Sistan'da. Zaran'a kadar bir mağaraydı, ve [[person/rutbil|Rotbel]] Kendi toprakları ve Kabil toprakları için barış istemek için bir milyon iki yüz bin dolar karşılığında ona gönderdi. {cite:futuh-buldan-maarif-1407}
 
-## Mükemmel uzlaşma
-Ubeydullah ona cevap verdi ve Ratbil ondan iki yüz bin vermesini istedi, o da verdi ve barış bin bin dirhem için sağlandı. Sonra Ubeydullah Ziyad'a geldi, haber verdi ve barış tamamlandı. Ubeydullah Sijistan'a döndü ve Ziyad ölene kadar orada kaldı. {cite:futuh-buldan-maarif-1407}
+## Barışı tamamlamak
+Ubeyd Allah kabul etti ve Ratbil ondan iki yüz bin ödemesini istedi, o da ödedi ve bir milyon dirhem ile barış sağlandı. Sonra Ubeydullah Ziyad'a gidip onu bilgilendirdi ve Ziyad barışı onayladı. Ubayd Allah Sistan'a döndü ve Ziyad'ın ölümüne kadar orada kaldı. {cite:futuh-buldan-maarif-1407}
 
-Tarihi belirlemek için ek bir kaynağa ihtiyaç vardır.
+Tarihin ikinci bir kaynağa ihtiyacı var.

@@ -2,11 +2,11 @@
 id: person/humayun-mughal
 lang: tr
 source_lang: ar
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-3-mt, source: "content/ar/person/humayun-mughal.md"}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/humayun-mughal.md}
 ---
 ## Genel Bakış
-Sultan Hümayun ibn Babür Şah, Hindistan kralı; ölümünün sebebi bir çatıdan düşmesiydi. Ölümü için tarih düşüren Farsça mısra şöyleydi: «همايون بادشاه از بام افتاد» — bunu en-Nûr'da söylediği aktarılır. {cite:shadharat-dhahab p. 333-334}.
+Hindistan Kralı Sultan Hümayun bin Babur — ölüm nedeni bir çatıdan düşmekti; ölüm Pers kroniğinde "Humayun Badshah az Bam Aftad" yazmaktadır — ışıkta bildirildiği gibi {cite:shadharat-dhahab p. 333-334}.
 
-## Şezerâtü'z-Zeheb'de
-İbn İmad, Sultan Hümayun ibn Babür'ün ölümünü 962 H. olayları arasında kaydeder. Ölümünün sebebinin bir çatıdan düşmesi olduğunu söyler ve ölümünün tarihini Farsça bir tarih düşürenin "Hümayun Padişah az bam uftad" (Kral Hümayun çatıdan düştü) dediğini aktarır; bunu en-Nûru's-Sâfir kitabından aldığını belirtir. {cite:shadharat-dhahab vol. 10 p. 483}
+## Altın parçada
+İbn al-Imad, 962 Hicri olayları sırasında Sultan Hümayun bin Babur'un ölümünü kaydeder. Ölümünün sebebinin bir tavandan düşmek olduğunu ve ölümünün kronogramını yazanların Farsça olarak "Humayun Badşah el-Bulam Aftad" (Kral Humayun tavandan düştü) dediğini belirtir; bunu Al-Nur Al-Safir adlı kitaptan alır. {cite:shadharat-dhahab vol. 10 p. 483}

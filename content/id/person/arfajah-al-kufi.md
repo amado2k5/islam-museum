@@ -2,14 +2,14 @@
 id: person/arfajah-al-kufi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/arfajah-al-kufi.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/arfajah-al-kufi.md}
 ---
 ## Ringkasan
-Arfajah al-Kufi, terkenal di Qantayn, dikenal di kalangan para pemuja. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym memberikan biografi tentangnya]] dalam jilid kesepuluh '[[work/hilyat-al-awliya|Hilyat al-Awliya]]' (biografi 482) pada halaman 135. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135}
+Arafat al-Kufi, yang dikenal di kalangan religius dan jemaat, yang biasa berdoa sepanjang malam. [[person/abu-nuaym-al-asbahani-ahmad|Abu Ya]] Dia memberinya pemberitahuan di volume sepuluh [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], di halaman 135. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135}
 
-## Mengunjungi saudara-saudaranya dan mimpi ibunya
-Ada seorang pemuda taat dari Kufa bernama Arfajah, yang menghabiskan malam berdoa. Suatu malam, beberapa saudaranya meminta bantuannya, dan ibunya meminta izin untuk mengunjunginya, dan dia memberinya izin. Wanita tua itu berkata: Ketika aku tidur di malam hari, pria-pria berdiri di sampingku dan berkata: Wahai um Arfajah, mengapa kau memanggil imam kami malam ini? {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135}
+## Kunjungannya ke saudara-saudaranya dan mimpi ibunya
+Seorang pemuda dari Kufa yang tulus dalam ibadah, bernama Arfaja, biasa berdoa di malam hari. Suatu malam, beberapa saudaranya mengundangnya untuk berkunjung, jadi dia meminta izin dari ibunya, dan ibunya memberinya izin. Wanita tua itu berkata: Ketika malam tiba dan aku sedang tidur, pria-pria berdiri di atasku dan berkata: Wahai ibu Arafa, mengapa kamu memberi imam malam ini? {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135}
 
-Catatan: Berita tentang mimpi terputus saat pemindaian pada titik ini, dan jawaban berikut tidak ditemukan di halaman.
+Catatan: Narasi mimpi terputus dalam pemindaian pada tahap ini, dan jawaban berikut tidak tersedia di halaman.

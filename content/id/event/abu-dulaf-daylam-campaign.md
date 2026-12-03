@@ -2,13 +2,13 @@
 id: event/abu-dulaf-daylam-campaign
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/abu-dulaf-daylam-campaign.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/abu-dulaf-daylam-campaign.md}
 ---
-## Ringkasan
-[[person/abu-dulaf-al-qasim|Abu Dulf al-Qasim ibn Isa]] [[place/daylam|al-Daylam]] berkampanye selama kekhalifahan al-Ma'mun. Ia kemudian menjabat sebagai gubernur selama kekhalifahan al-Mu'tasim selama [[person/afshin|masa pemerintahan al-Afshin]] al-Jibal. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+[[person/abu-dulaf-al-qasim|Abu Dilaf Al-Qasim bin Isa]] gua [[place/daylam|Daylam]] selama kekhalifahan al-Ma'mun. Ia kemudian menjadi penguasa pada masa kekhalifahan al-Mu'tasim, pada masa ketika [[person/afshin|Efshin]] Dia adalah penguasa pegunungan. {cite:futuh-buldan-maarif-1407}
 
 ## Benteng
-Ia menaklukkan benteng-benteng dari Iqlam, dan mendamaikan rakyatnya dengan Atawa. Dan dari Bumaj, yang ia taklukkan dengan kekerasan, kemudian mendamaikan rakyatnya dengan Atawa. Di antaranya adalah Al-Iblam dan Andaq, di benteng-benteng lain. Afshin juga menaklukkan benteng-benteng lain selain Abu Dulf, yang juga menaklukkan benteng-benteng dari Daylam. {cite:futuh-buldan-maarif-1407}
+Ia menduduki benteng-benteng, termasuk Iqalasm, dan berdamai dengan rakyatnya sebagai imbalan upeti. Di antaranya adalah Bomaj, yang ia rebut dengan paksa dan kemudian berdamai dengan rakyatnya sebagai imbalan upeti. Ada benteng lain yang disebut Al-Iblam dan Ndaq, di antara benteng-benteng lainnya. Afshin mengirim benteng lain bersama Abu Dulf, dan ia juga menyerbu benteng-benteng di Dilam. {cite:futuh-buldan-maarif-1407}
 
-Butuh sumber tambahan: Jangan sebutkan tahun-tahun penaklukan tertentu.
+Butuh sumber tambahan: tidak ada tahun khusus untuk penaklukan.

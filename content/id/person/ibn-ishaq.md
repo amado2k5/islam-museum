@@ -2,8 +2,8 @@
 id: person/ibn-ishaq
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/ibn-ishaq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibn-ishaq.md}
 ---
 
 ## Ringkasan
@@ -44,3 +44,5 @@ Al-Dhahabi menyebutkan bahwa ia meninggal pada tahun seratus lima puluh satu, da
 ## Dalam 'Biografi Ramalan Otentik' oleh Al-Omari
 melihat [[person/akram-diya-al-umari|Akram Diaa Al-Omari]] Ibn Ishaq (wafat 151 H), seorang murid al-Zuhri, adalah seorang 'imam dalam ekspedisi,' tetapi narasinya tidak sampai otentik melainkan hasan, asalkan ia secara eksplisit menyatakan hadis karena ia adalah seorang mudallis (mudallis), dan biografinya menggabungkan hasan dan lemah. {cite:sahih-sira-umari-ulum-hikam-1994 p.56} Kesaksian Ibn Adi sangat penting karena didasarkan pada analisis narasinya. Ia menyajikan apa yang dituduhkan kepadanya dalam hal takdir, Syiah, pemalsuan, distorsi, dan kebohongan dalam riwayat Fatimah, suami Hisham ibn Urwah. Ia mengatakan bahwa hal ini tidak dibuktikan oleh para imam, termasuk Ahmad ibn Hanbal. Ia juga mengutip putusan al-Dhahabi dan al-Iraqi terhadapnya, termasuk pernyataan al-Dhahabi bahwa 'hadits yang baik, baik dalam kondisi dan kebenaran, dan yang unik mengandung celaan.' {cite:sahih-sira-umari-ulum-hikam-1994 p.57} Ia menganggap biografinya lebih tepat dan dapat diandalkan dibandingkan kampanye al-Waqidi serta selaras dengan kitab-kitab hadits dalam banyak hal. {cite:sahih-sira-umari-ulum-hikam-1994 p.41} {cite:sahih-sira-umari-ulum-hikam-1994 p.42}
 
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut mengidentifikasi Ibn Ishaq Muhammad ibn Ishaq ibn Yasar al-Muttalibi al-Madani sebagai ulama hadis dan imam dalam ekspedisi. Kartu tersebut mengutip al-Shafi'i bahwa siapa pun yang ingin menguasai ekspedisi adalah keturunan Ibn Ishaq. Buku tersebut juga menyatakan bahwa bukunya 'Al-Maghazi' sebagian dicetak dan dianggap sebagai ibu dari karya-karya di bidang ini. Kematiannya diperkirakan pada tahun 150 {cite:islamenc 108/10376}.

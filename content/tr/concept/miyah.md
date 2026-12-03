@@ -2,8 +2,8 @@
 id: concept/miyah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/miyah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/miyah.md}
 ---
 ## Tanım ve ilgili terimler
 Dilde su, suyun çoğuludur; her canlının yaşamını taşıyan nazik bir akışkan cisimdir ve içindeki hamza 'ha' ile değiştirilir. Su, arınma ile bağlantılıdır, çünkü su bunun için bir araçtır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15321} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15322}
@@ -52,3 +52,6 @@ Saf su kapları kirli su kaplarıyla karışıyorsa ve madde belirsizse, görü�
 
 ## Ürünlerin kirli su ile sulanması
 Hanbalilerden Hanefiler, Malikiler, Şafiiler ve İbn Aqil, kirli suyla sulanan ürünlerin saf olduğunu ve meyvenin kirli suya maruz kalırsa yıkandığını savunurdu. Hanbali okulu ise kirli maddelerle sulanan veya gübrelenen ürün ve meyvelerin yasak olduğunu savunur. İbn Abbas'ın, insanların bakireliğiyle gübrelenmediği sürece arazi kiralanmasıyla ilgili raporunu alıntıladılar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15346}
+
+## İslami İçerik Ansiklopedisi'nde
+Etiket suyu iki kategoriye ayırır: arıtma için geçerli olan arıtma, ister yarattığı halde kalsın (örneğin yağmur suyu, nehirler, denizler olsun) ya da onu bastırmayan ya da adını kaybetmeyen saf bir maddeyle karıştırılmış olsun; ve saf olmayan ve kullanımı yasak, yani kirlenme nedeniyle rengini, kokusu veya tadını değiştiren saf ve kirli olması. {cite:islamenc 114/20762}

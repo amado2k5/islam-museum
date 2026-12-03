@@ -2,8 +2,8 @@
 id: concept/zij-sabi-longitude-follows-ptolemy-with-corrections
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/concept/zij-sabi-longitude-follows-ptolemy-with-corrections.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/zij-sabi-longitude-follows-ptolemy-with-corrections.md}
 ---
 ## Ringkasan
 Al-Battani mengambil gerakan bulan dalam bujur dari apa yang tersisa dalam buku Ptolemaios, menambahkan koreksi yang ia buat pada gerakan matahari. Ia mengambil gerakannya dalam ketidaksamaan persis seperti yang didefinisikan Ptolemaios, tanpa penjumlahan atau pengurangan. {cite:zij-sabi-nallino-byblion p.82}.

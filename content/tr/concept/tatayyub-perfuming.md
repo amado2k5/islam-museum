@@ -2,8 +2,8 @@
 id: concept/tatayyub-perfuming
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tatayyub-perfuming.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/tatayyub-perfuming.md}
 ---
 ## Özet
 Parfüm parfümdür, parfüm ise misk, kafur veya gül gibi hoş bir kokuya sahip olan şeydir. Orijinal anlamı 'saniyyah'dır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5337}
@@ -39,3 +39,6 @@ Hanafilere göre boşanmış bir kadın üç kez yasaktır çünkü ihdat onun i
 
 ## Yönlendirme
 Sonra "Uçan" (s.5346) girişi başlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5346}
+
+## İslami İçerik Ansiklopedisi'nde
+'Tabqa' kelimesi 'tayib'i parfüm ve hoş ve hoş bir kokuya sahip her şey olarak tanımlar. Etkisini gizleyen ve kokusu görünür olan rüzgar, gül ve yasemin gibi erkeksi koku, dişil ise renk ve etkisini gösteren ve güçlü şekilde bağlandığı misk, kafur ve safran gibi şeylerle yakından ilişkili olan kadınsı olarak ikiye ayırır. Ve unutmayın ki kelimenin kökeni 'kötü niyetli'nin tam tersini gösterir {cite:islamenc 105/1677}.

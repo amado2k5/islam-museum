@@ -2,8 +2,24 @@
 id: place/amol
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/amol.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/amol.md}
 ---
-## Yaqut'un ülkeler sözlüğünde
-Yaqut, Tabaristan'ın ovadaki en büyük şehrinin adına 'm' ve 'lam' harflerini eklemeyi umduğunu söyler, çünkü Tabaristan düz ve dağlıktır ve dördüncü bölgede yer alır. Sariyah ile arasında on sekiz, Ruyanlar arasında on iki farsakh ve Jilan tarafında Salus ile arasında yirmi farsakh olduğu belirtilir. Orada Tiberya halıları ve güzel halılar yapıldığını, halkının iki bin adamla donanmış ilk İslamı olduğunu söyler. Birçok âlim tarafından bırakılmış, çoğunlukla Tabaristan'a atfedildiği için, el-Tabari olarak da söylenir; bunlar arasında ünlü tafsir ve tarih yazarı Ebu Ca'far Muhammed bin Jarir el-Tabari de vardır; aslen Amol'de doğmuş, 310 H yılında ölmüştür. Vaazın bu şehirde ve Tabaristan çevresinde yapıldığı ve fonlarının 617'de Tatarlardan kaçana kadar Harezm Şah Ala al-Din Muhammed ibn Takş'a götürüldüğü belirtilir. Bu, onu başka bir şehir olan Amol Jeyhoun'dan ayırır. {cite:mujam-al-buldan-sader-1995 1 p.57} {cite:mujam-al-buldan-sader-1995 1 p.58}
+
+## Sonuç
+Umarım Tabaristan'ın en büyük şehrinin adı ovada, onlarla Sari arasında on sekiz, on iki Farsakh Al-Rayyan, yirmi Sulus ile birlikte olur; Tiberias halıları ve güzel halılar burada yapılır. Halkının ilk İslamı iki bin adamla donanmıştı; buradan Peygamberler ve Krallar Tarihi'nin yazarı Ebu Ca'far al-Tabari çıktı.
+
+## Konum ve bağlam
+Amal, Dördüncü Bölge Topraklar Sözlüğü'nde, Tabaristan şehirlerinden uzaklığını ve buradan çıkan en ünlüleri tam bir tanımla belirtir. Konumu Hazar Denizi kıyısındaki Tabaristan ovasında (günümüz Mazandaran) yer almakta olup, bugün Amal olarak kabul edilmektedir.
+
+## Metinlerde
+Yaqut şöyle der: "'m' ve 'lam' harflerinde damma ile: Tabaristan'ın ovadaki en büyük şehrin adı, çünkü Tabaristan bir ovadır." {cite:mujam-al-buldan-sader-1995 1 p.56}.
+Ve mesafelerini tamamlar: "Farsakh. Tabaristan'daki fethi haberini söyledik ve zenginleşti. Ve umarım halılar yapılır." Tiberias ve güzel halılar, ve halkının ilk İslamı iki bin adamla donanmış halıydı {cite:mujam-al-buldan-sader-1995 1 p.56}.
+Bilginleri şöyle der: "El-Tibaria, İslam'ın güzel yayılması ve ilk halkı iki bin adamla donanmıştı ve halkının ilkiydi." Ebu Ca'fer Muhammed bin Cerir el-Tabari, Elçiler ve Krallar Tarihi'nin yazarı, orada doğdu ve 310 Hicri'de öldü {cite:mujam-al-buldan-sader-1995 1 p.56}.
+
+## Araştırmacılar İçin Notlar
+- Yaqut, Tabaristan'ı hem düz hem de dağlık yapıyor ve umarım Tabaristan'ın en büyük şehri bu ovada yer alır; şu anki Mazandaran'daki konumu da buna katılıyor.
+- Tabaristan'a atfedilen halı endüstrisi ve Tiberias halıları olarak adlandırılan ürünler, girişin el sanatları ve güzel halılardır.
+- Ebu Ca'fer el-Taberi, Amol'da doğmuş ve 310 Hicri yılında ölmüştür; genel kayıtlar onu sınıfların tarihçisi olarak tanımlamaktadır.
+- "İki bin adamla silahlanmış ilk İslam" Fathi'nin girişte alıntılanan raporudur; bu turda Al-Fath metnini okumamıştır.

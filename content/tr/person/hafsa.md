@@ -2,8 +2,8 @@
 id: person/hafsa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/hafsa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/hafsa.md}
 ---
 
 ## Genel Bakış
@@ -67,3 +67,6 @@ tahsis eder [[person/tariq-al-suwaidan|Tariq Al-Suwaidan]] Programının onuncu 
 Eşa ile Aisha'nın benzer yaşları ve Ebu Bekir ile Ömer'in kızları olmaları nedeniyle genellikle eşleriyle aynı sırada olduklarını söyler. {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep10 00:03:00} {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep10 00:04:00} Ömer'in, Peygamber'in eşlerinin kendisini geri aradığını ve Peygamber'in bir ay boyunca eşlerini geri çektiğini, ardından Allah ile Elçisi ile güzel bir terhis arasında seçim yaptığını öğrendiğinde onu uyardığı rivayet edilir; bu yüzden hepsi Allah ve Elçisi'ni seçti. {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep10 00:06:00} {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep10 00:07:00} {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep10 00:09:00} {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep10 00:09:30} Bu raporlarda, sıradan anlaşmazlıkları olan insanlar olduklarına dair kanıtlar görüyor. {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep10 00:05:30} Onu oruç tutan ve kararlı bir kadın, Peygamber'den sonra insanlara ders veren ve Doğru Rehberli Halifeler döneminde kamu hayatına katılan bir alim olarak tanımlar. {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep10 00:04:00} {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep10 00:11:00}
 
 Onun için kalan görevleri Kur'an'ı ezberlemekti: Ebu Bekir döneminde Zeyd bin Tebit tarafından toplanan el yazmaları Ömer'e geçti ve sonra onun elinde kaldı. {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep10 00:12:00} {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep10 00:14:00} Osman halkın Kur'anlarında bir hata olmasından korktuğunda el yazmasına Hafsa'ya güvendi, geri vereceğine yemin ettikten sonra ödünç aldı, kopyalarını bölgelere gönderdi ve orijinalini onlara geri verdi. {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep10 00:14:30} {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep10 00:15:00} Muawiyah'ın erken saltanatında öldüğü belirtilir. {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep10 00:11:00}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Hafsa bint Ömer bin el-Hattab'ın İnananların Anneleri arasında olduğu ve Peygamber ile evlenmeden önce Hunis bin Hudhafah ile birlikte olduğu belirtilir. Ebu Ömer'den rivayet edilir ki, Peygamber onu boşanma olarak boşamış, ardından Gabriel'in tarikatıyla barışmıştır; Cebrail onu oruçlu ve sadık bir kadın olarak tanımlamıştır. Vasiyetini çölde verdiği sadaka olarak belirtir ve ölümünü 45. yıla tarihlendirir. {cite:islamenc 108/10163}.

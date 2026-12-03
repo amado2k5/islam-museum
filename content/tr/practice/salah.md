@@ -2,8 +2,8 @@
 id: practice/salah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/practice/salah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/practice/salah.md}
 ---
 
 ## Genel Bakış
@@ -160,3 +160,9 @@ Arapça dilinde duanın dua olduğu ve Al-A'sha'dan iki ayet alıntıladığı b
 
 ## Oxford İslam Sözlüğü'nde
 Sözlük girişinde beş sütun ikinci sütun olarak gösterilir ve saatleri belirtilir: şafak öncesi, öğle, öğleden sonra, gün batımından hemen sonra ve İşa. Bunların Mekke yönünde kılındığını ve temizlikle abdest alma veya gusla kılındığını, her namazın iki ila dört rekâttan oluştuğunu, günde toplamda on yedi rekah yapıldığını belirtir. Döngüyü elleri kaldırmak, Fetiha okumak, eğilmek, secde etmek, oturup Allah'ı övmek, Muhammed ve İbrahim'e bereket dilemek, Şehadet okumak ve selamla bitirmek şeklinde tanımlar. {cite:oxford-dictionary-of-islam e1859}
+
+## İslami İçerik Ansiklopedisi'nde
+Namaz kartı, iki iman tanıklığından sonra İslam'ın en çok vurgulanan direği olarak kabul edilir ve Allah'ın Yükseliş gecesinde Elçisine bunu zorunlu kıldığı belirtilir. Şartları, sütunları, yükümlülükleri ve sünnetleri ayrı kartlarda sunulur. Sütunlarının on dört, yükümlülüklerinin sekiz olduğu ve sünnetlerinin iki türe ayrıldığı—sözlü ve fiil—olarak adlandırıldığı belirtilir; bunlar namazı ihmal ederek geçersiz kılmazlar. {cite:islamenc 114/20773} {cite:islamenc 114/20775} {cite:islamenc 114/20776} {cite:islamenc 114/20777}
+
+## İslami İçerik Ansiklopedisi'nde: Başka Bir Kart
+Başka bir kartta ise, namaz kılın, iki iman tanıklığından sonra İslam'ın en önemli sütunlarından biri olduğu ve gerçekten de İslam'ın direğinin olduğu belirtilir. Sütun düşerse, üzerine inşa edilen düşer. Allah, Peygamberi için Mi'rac gecesinde gündüz ve gece elli namaz kılmasını buyurmuş, sonra kulları için namazı hafifletmiştir. {cite:islamenc 114/22405}

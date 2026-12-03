@@ -2,8 +2,21 @@
 id: place/faran
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/faran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/faran.md}
 ---
-## Ringkasan
-Varan terletak di jalur laut menuju Al-Tur. Al-Idrisi menggambarkannya sulit untuk ditempuh, dan memiliki sebuah desa kecil tempat beberapa orang Arab dari daerah tersebut berlindung. {cite:nuzhat-al-mushtaq-2002 p.349}
+
+## الخلاصة
+فاران موضع على الطريق البحري إلى جبل الطور، أربعون ميلاً من التازم على الساحل؛ مدينة في قعر واد، قرية صغيرة يأوي إليها بعض عرب تلك الناحية، وبقربها موضع صعب المسلك وأمامها في البحر موضع متجون ذي الجبل الصفدي.
+
+## Lokasi dan latar
+ترد في نزهة المشتاق ضمن طريق البحر من مصر نحو الجزيرة العربية، في وصف ما بين الساحل وجبل الطور، ويليها الأيلة فمدين فالحوراء فالجار فقديم فعسفان فبطن مرّ فمكة.
+
+## في النصوص
+يقول الإدريسي: «ومن التازم على الساحل إلى فاران أربعون ميلا ومدينة فاران في قعر جون وهي قرية صغيرة يأوي إليها بعض عرب تلك الناحية» {cite:nuzhat-al-mushtaq-2002 p. 349}.
+ويقع قبله عند ص 346 موضع صعب إذا سُلك والريح الصبا مغرباً أو الدبور مشرقاً ويسمى جبيلات {cite:nuzhat-al-mushtaq-2002 p. 346}.
+ويصف ما بإزاء فاران: «وإزاء فاران موضع متجون من قبل البحر وعلى ضفته جبل من حجر صفد والماء يتردد معه ويستدير وسلوكه عند هيجان الريح به صعب لا يقدر أحد على جوازه إلا بعد جهد وربما تلف السالك فيه إلا ما دفع الله وفيما يذكر أن بهذا البحر غرق فرعون لعنه الله» {cite:nuzhat-al-mushtaq-2002 p. 349}.
+
+## ملاحظات للمحققين
+- الإحداثيات في السجل عند وادي فيران في سيناء، وهو الموضع المعروف تاريخياً باسم فاران؛ النص لا يسمي الوادي صراحة لكنه يضع فاران على طريق البحر إلى جبل الطور.

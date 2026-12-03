@@ -2,12 +2,12 @@
 id: group/naqshbandiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/naqshbandiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/group/naqshbandiyya.md}
 ---
 
-## Özet
-Nakşibendi tarikatı, İslam tarihindeki en yaygın Sufi tarikatlarından biridir; Şeyh Baha'eddin Naqşiband al-Buhari'ye (ö. 791 Hicri / 1389 CE) atfedilir. Orta Asya'daki kökeninden bu yana, tasavvufun tezahürlerinde yüksek sesle değil gizli anma ve münzeviyle karakterize edilmiştir {cite:trimingham-sufi-orders-1998 p. 31}.
+## Genel Bakış
+Nakşibendi tarikatı, İslam tarihindeki en yaygın Sufi tarikatlarından biri olarak kabul edilir; Buhara'daki Baha'eddin Nakşband'ın adını taşır (ö. 791 Hicri / 1389 M.S.) ve Orta Asya'daki başlangıcından beri sessiz anma (gizli anma) ile karakterize edilmiştir ve görünürde bir açıklıkla {cite:trimingham-sufi-orders-1998 p. 31}.
 
 ## Dağılım ve şubeler
-Tarikat, Horasan'dan Osmanlı dünyasına, oradan da Hindistan'a kadar uzandı; burada en ünlü kolu olan Mujaddidiyya, Ahmed al-Sarhindi döneminde ortaya çıktı; modern araştırmalar, on sekizinci ve on dokuzuncu yüzyıllarda Yarkand, Kabil ve Sindh üzerinden Mujaddid ağlarını belgelemektedir {cite:ziad-naqshbandi-mujaddidi-2018}. Kaşf el-Zunun Nakşbendi'nin Osmanlı dönemi birçok âlimle bağlantılarından bahseder {cite:kashf-zunun-furqan}.
+Sistem, Horasan'dan Osmanlı topraklarına ve oradan Hindistan'a kadar uzanıyordu; burada en ünlü kolu — bilinen — Ahmed Sirhindi döneminde ortaya çıkmıştır; modern çalışmalar, on sekizinci ve on dokuzuncu yüzyıllarda Yarkand, Kabil ve Sindh boyunca uzanan Mücaddidi ağlarını belgelemektedir {cite:ziad-naqshbandi-mujaddidi-2018}. Zoon Survey, Osmanlı dönemi alimlerinin Nakşibendi bağlantılarını kanıtlamaktadır {cite:kashf-zunun-furqan}.

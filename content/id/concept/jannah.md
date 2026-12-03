@@ -2,8 +2,8 @@
 id: concept/jannah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/concept/jannah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/jannah.md}
 ---
 
 ## Ringkasan
@@ -139,3 +139,6 @@ dalam [[passage/quran-2-25|Ayat 25]] Al-Tabari menafsirkan taman-taman itu sebag
 ## Dari pelajaran Sheikh Omar Abdul Kafi: Penjelasan Kitab Manfaat (Episode 10)
 
 Sheikh menyebutkan bahwa ketika orang-orang Surga melihat mereka yang masih dalam penderitaan, mereka berkata: Orang-orang itu telah tinggal lama sekali. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep10 00:29:30}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu ini mendefinisikan Surga sebagai tempat tinggal kebahagiaan, yang tidak tercemar oleh kegelapan apa pun, dihuni oleh mereka yang percaya kepada Tuhan, hanya menyembah-Nya, dan mengikuti utusan-Nya. Kartu ini mengingatkan bahwa berkat terbesarnya adalah mencapai kesenangan Tuhan, visi-Nya, dan kekekalan tanpa kematian, penyakit, atau kesedihan. {cite:islamenc 115/35864}

@@ -2,8 +2,21 @@
 id: place/florence
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/florence.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/florence.md}
 ---
-## Ringkasan
-Florence adalah kota beradab dengan pasar, pengrajin, dan kekayaan. Kota ini berjarak tujuh puluh mil dari Lekka dan lima belas mil dari Singlilia di Gunung Anwat, menurut Al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p.754}
+
+## الخلاصة
+افلورنسة مدينة عامرة الأسواق على ضفة الجبل وقرب نهر بيش، على سبعين ميلاً من لكة ويومان من سنقليلية التي تليها نحو رومة.
+
+## Lokasi dan latar
+ترد في نزهة المشتاق في مسار الطريق البري من جنوة إلى رومة، وفي مسار بديل عبر بستركم؛ وتقع في سلسلة لكة فافلورنسة فسنقليلية فستريان فمنت تين فأرتشين فآسية فأنقونة.
+
+## في النصوص
+يقول الإدريسي: «فالطريق من جنوة إلى رومة على البر من جنوة إلى لكة يومان وهي مدينة قديمة أزلية عجيبة البناء قائمة الأشكال عامرة الأسواق نافقة المصنوعات. ومن مدينة لكة إلى مدينة افلورنسة سبعون ميلا وهي مدينة عامرة الأسواق على ضفة الجبل وعلى مقربة من نهر بيش ومنها إلى سنقليلية يومان وهي مدينة متحضرة ذات أسواق وصناع وأموال. ومن سنقليلية إلى جبل أنواط خمسة عشر ميلا ومنه إلى رومة خمسة عشر ميلا» {cite:nuzhat-al-mushtaq-2002 p. 754}.
+وفي المسار البديل: «ومن لكة إلى مدينة افلورنة سبعون ميلا ومن شاء سار من لكة إلى بستركم شرقا خمسة وعشرين ميلا وهي مدينة صغيرة متحضرة ذات أسوار وسوق عامرة وبيع وشراء وموضعها على باب من الجبل تدخل منه إلى أرض أنبر ضية» {cite:nuzhat-al-mushtaq-2002 p. 755}.
+
+## ملاحظات للمحققين
+- خلاصة السجل تجعل الفاصل عن سنقليلية «خمسة عشر ميلاً على جبل أنواط»؛ في النص خمسة عشر ميلاً هي من سنقليلية إلى جبل أنواط ومنه إلى رومة خمسة عشر ميلاً أخرى، وبين افلورنسة وسنقليلية يومان — يحتاج الملخص إلى تصحيح.
+- إحداثيات السجل ⁦(فلورنسا، إيطاليا)⁩ تتفق مع موضعها في توسكانا على نهر بيش.

@@ -2,18 +2,18 @@
 id: event/umar-ii-jizya-exemption-converts
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/umar-ii-jizya-exemption-converts.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/umar-ii-jizya-exemption-converts.md}
 ---
-## Ringkasan
-Umar ibn Abd al-Aziz [[person/umar-ibn-abd-al-aziz|melepaskan]] jizya dari mereka yang memeluk Islam di antara para dhimmi, menurut al-Sallabi. {cite:salabi-umayyad-state-2020 pp.354-355}
+## Ikhtisar
+Menurut negatif, [[person/umar-ibn-abd-al-aziz|Omar bin Abdulaziz]] Pajak pemilih dialihkan dari individu yang dilindungi yang memeluk Islam. {cite:salabi-umayyad-state-2020 pp.354-355}
 
-## Pesanan
-Ia menulis kepada para agennya bahwa jizya tidak boleh diambil dari mereka yang menyaksikan kedua kesaksian tersebut, menghadapi qibla, dan menjalani sunat. Gubernur mengeluhkan kurangnya jizya karena banyaknya orang yang bermualaf, sehingga Umar menjawab bahwa Nabi telah mengirim seorang penelepon, bukan penjawab. {cite:salabi-umayyad-state-2020 pp.354-355}
+## Klasemen
+Ia menulis kepada pejabatnya bahwa tidak boleh ada pajak surat suara yang dikenakan dari mereka yang bersaksi atas kedua kesaksian, menghadapi qibla, dan disunat. Seorang pejabat mengeluh bahwa pajak surat suara tidak memadai karena banyaknya mualaf, yang dijawab Umar bahwa Nabi dikirim sebagai pengkhotbah, bukan sebagai pemungut pajak. {cite:salabi-umayyad-state-2020 pp.354-355}
 
 ## Dampak
-Buku ini mengaitkan efek finansial dan politik pada prosedur tersebut: kepercayaan antara penguasa dan penguasa meningkat, dan banyak dhimmi memeluk Islam, sehingga mereka mulai membayar zakat alih-alih jizya. {cite:salabi-umayyad-state-2020 p.355}
+Para penulis mengaitkan dampak finansial dan politik dari langkah ini: kepercayaan antara gubernur dan arbiter meningkat, dan banyak pelindung lain menerimanya, membayar sedekah alih-alih pajak pemilihan. {cite:salabi-umayyad-state-2020 p.355}
 
-Ia memberlakukan jizya pada tiga kelas berdasarkan kekayaan, dan jizya itu diambil dari orang miskin dan tak berdaya. {cite:salabi-umayyad-state-2020 p.354}
+Memberlakukan pajak pemilih pada tiga kelompok berdasarkan kekayaan, dan menaikkannya untuk orang miskin yang tidak mampu membayar. {cite:salabi-umayyad-state-2020 p.354}
 
-Buku ini tidak menyebutkan tanggal pasti, karena merupakan bagian dari kekhalifahan Theo dari tahun 99 H.
+Buku ini tidak menyebutkan tanggal pasti; telah menjadi bagian dari kekhalifahannya sejak tahun 99 H.

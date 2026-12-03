@@ -2,8 +2,23 @@
 id: place/ibzar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/ibzar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/ibzar.md}
 ---
-## Özet
-İbzar, toprak tepenin üzerinde küçük bir kasabadır, palmiye ağaçları ve tatlı su ile çevrilidir. Yakınında iyi ama yumuşak bir alümün minerali bulunur ve halkı yonca ticareti yapar. {cite:nuzhat-al-mushtaq-2002 p.118}
+
+## الخلاصة
+إبزر مدينة صغيرة في بلاد كوار من أرض ودّان، على تل من تراب وحولها النخل وماؤها عذب، وقربها معدن شب فائق الجودة لكنه رخو، ويتاجر أهلها بالشب.
+
+## Konum ve bağlam
+ترد في الجزء الثالث من الإقليم الثاني من نزهة المشتاق، وهو جزء يضم بعض أرض ودّان وأكثر بلاد كوار وبعض بلاد التاجوين المجوس وأكثر بلاد فزان. ويأتي ذكرها في مسار المدن على الوادي الذي يحويها بطنه، بين مدينة القصبة في الشمال وقصر أم عيسى وإنكلاس.
+
+## Metinlerde
+يقول الإدريسي: «ومن مدينة انكلاس إلى مدينة صغيرة تسمى إبزر مسافة يومين وابزر هذه على تل تراب وحولها تخيل ومياهها عذبة وبالقرب من هذه المدينة معدن شب فائق الجودة لكنه يتجرف كثير الرخاوة : ولباس أهل هذه المدينة الفوط ومآزر الصوف وهم يتجرون بالشب» {cite:nuzhat-al-mushtaq-2002 p. 118}.
+وعن جودة هذا الشب: «وهذا الشب الذي يكون في بلاد كوار بالغ في نهاية الجودة وهو كثير الوجود ويتجهز منه في كل سنة إلى سائر البلاد بما لا يحصى كثرة ولا يقاوم وزنا ومعادنه لا تنقص كبير نقص» {cite:nuzhat-al-mushtaq-2002 p. 118}.
+وعلى مقربة من إبزر غرباً: «بجيرة كبيرة عميقة القعر طولها اثنا عشر ميلا وعرضها ثلاثة أميال وفيها حوت كبير كثير شبيه بالبوري» {cite:nuzhat-al-mushtaq-2002 p. 118}.
+
+## ملاحظات للمحققين
+- المصدر المقروء: نزهة المشتاق، طبعة القاهرة 2002، نص OCR للمسح؛ أرقام الصفحات فهارس مسح.
+- «تخيل» و«بجيرة» في النص المقروء مشوهتان بالمسح؛ يُحتمل أنهما «النخل» و«بجيرة» ⁦(بحيرة أو مستنقع)⁩ على التوالي، ويحتاجان مقابلة بصورة الصفحة.
+- خلاصة السجل تضعها في «غرب أفريقيا والساحل» بإحداثيات تقريبية؛ لكن نص الإدريسي يضعها بوضوح في بلاد كوار من أرض ودّان في شرق الجزيرة العربية، والإحداثيات تحتاج مراجعة.

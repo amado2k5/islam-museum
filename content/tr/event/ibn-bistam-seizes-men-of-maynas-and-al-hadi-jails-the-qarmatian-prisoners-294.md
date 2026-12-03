@@ -2,12 +2,12 @@
 id: event/ibn-bistam-seizes-men-of-maynas-and-al-hadi-jails-the-qarmatian-prisoners-294
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/ibn-bistam-seizes-men-of-maynas-and-al-hadi-jails-the-qarmatian-prisoners-294.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/ibn-bistam-seizes-men-of-maynas-and-al-hadi-jails-the-qarmatian-prisoners-294.md}
 ---
 
-## Özet
-Hacı kabilesinin önde gelen Karmatlılarından İbn Habra, ardından İbn Bastam, akrabalarından ve müvekkillerinden Minas'tan bir grup aldı, onları el-Hadi'ye götürdü ve hapsedilmelerini emretti.
+## Genel Bakış
+Tutuklular arasında Hijr'den önde gelen Karamani liderlerinden İbn Ghabra da vardı. İbn Bastam, Minas'taki adamları, akrabalarını ve müvekkillerini tutukladı ve onları Al-Hadi'ye getirdi; Hadi hapsedilmelerini emretti.
 
 ## Detaylar
-Kitapta, Aşid ailesinden İbn Habra'nın, önde gelen Karmatlılardan ve misyonerlerinden biri olarak, El-Hicr köyünden olduğu belirtilir. İbn Bastam, kuzenlerinden ve sadık takipçilerinden Minas halkından bir grup alıp el-Hadi'ye götürdü ve Hadi'nin hapsedilmelerini emretti. Raporda, el-Hadi'nin daha sonra Saada'ya gitmeyi planladığı, vergi toplanmasını emrettiği ve Necran işlerini yönetmesi için birini atadığı belirtilir.
+Kitap, Aşd kabilesinden İbn Habra'nın, El-Hacar el-Kabir köyünden önde gelen bir Karmatlı ve misyoner olduğunu söyler. Sonra İbn Bastam, Minas köyünden bazı adamları, akrabalarını ve müvekkillerini yakalayıp El-Hadi'ye götürüp hapse atmıştır. Sahne daha sonra El-Hadi'nin Sa'da'ya gitme kararı ve vergi ödemesi emri ile Necer'den sorumlu olanlara kayar.

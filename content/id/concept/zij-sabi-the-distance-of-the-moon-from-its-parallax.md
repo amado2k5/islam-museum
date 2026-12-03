@@ -2,11 +2,11 @@
 id: concept/zij-sabi-the-distance-of-the-moon-from-its-parallax
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zij-sabi-the-distance-of-the-moon-from-its-parallax.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/zij-sabi-the-distance-of-the-moon-from-its-parallax.md}
 ---
 ## Ringkasan
-Dalam bab empat puluh, Al-Battani menyajikan metode untuk menentukan jarak bulan dari Bumi berdasarkan perbedaan penampilannya di lingkaran elevasi, jika hal ini diketahui, baik melalui pengamatan maupun tabel, dengan meningkatkan perbedaan pandangan bulan dalam panjang dan lebar sesuai dengan pandangan matahari jika diambil dari tabel. {cite:zij-sabi-nallino-byblion p.127}.
+Dalam bab empat puluh, Al-Battani memberikan cara untuk menentukan jarak bulan dari Bumi hingga perbedaan lingkaran ketinggian, setelah paradoks ini dipahami, baik melalui pengamatan maupun tabel: perbedaan panjang bulan dalam bujur dan lintang ditambahkan ke selisih matahari ketika diambil dari tabel-tabel tersebut. {cite:zij-sabi-nallino-byblion p.127}.
 
-## Unit jari-jari bumi
-Dia membuat jari-jari Bumi menjadi satu bagian, sehingga dimensi diambil oleh bagian-bagian dari setengah itu, dan dimensi pada gambar pertama dianggap sebagai pusat Bumi, lalu jari-jari itu dikurangi sampai mencapai jarak dari permukaan Bumi. {cite:zij-sabi-nallino-byblion p.128}.
+## Radius Bumi sebagai Satu Unit
+Jari-jari Bumi diambil sebagai satu bagian, jadi jarak dihitung di bagian-bagian tersebut; jari-jari itu dihitung dari pusat Bumi, lalu jari-jari dihilangkan untuk mencapai jarak dari permukaan Bumi. {cite:zij-sabi-nallino-byblion p.128}.

@@ -2,21 +2,21 @@
 id: concept/maya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/maya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/maya.md}
 ---
 
 ## Alam dan Pilihan
-Mereka berkata: Yang segar tidak diperah sendiri sebagai permen karet, dan beberapa diekstrak dengan cara memasak. Yang diperah sendiri berwarna kuning, dan ketika dibebaskan, disebut emas, yang dianggap mulia. Emulsi dengan kulit pohon berwarna hitam, karena diemulsifikasi dengan memasak kulit pohon itu. Yang diperah adalah cairan lembap, dan yang tersisa seperti ampas dan thajir adalah yang kering. Dalam catatan kaki peneliti, dikatakan bahwa cairan adalah susu {cite:canon-ibn-sina-print-v1 p.567}.
+Mereka berkata: tipe basah bisa mengalir sendiri seperti getah atau ditarik dengan merebus. Yang mengalir sendiri berwarna kuning, dan saat dimatangkan, berubah menjadi emas, yang jarang terjadi. Yang digambar dengan kulit kayu berwarna hitam, yang ditarik dengan merebus kulit pohon itu; yang ditarik adalah Maya basah, dan yang tersisa sebagai sisa dan pulp adalah kering. Margin editor mengatakan Maya adalah lubna {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## Kata kerja dan Properti
-Kami telah membahas tentang kekuatan kelembapan dan kering yang menyebabkan kontraksi dan kekeringan {cite:canon-ibn-sina-print-v1 p.567}.
+Kita telah membicarakan tentang kekuatan basah dan kering: mereka bersifat astringen dan kering {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## Organ kepala
-Beberapa orang mengatakan itu panas dan kering, mengalir kelembapan dari otak dan memurnikannya, tetapi ini bertentangan dengan yang sudah ditetapkan karena menyebabkan sakit kepala {cite:canon-ibn-sina-print-v1 p.567}.
+Beberapa mengatakan otak panas dan kering, mengurangi kelembapan dari otak, dan memurnikannya; ini bertentangan dengan apa yang diketahui karena menyebabkan sakit kepala {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## Organ makanan
-Makanan kering bermanfaat untuk gangguan lambung {cite:canon-ibn-sina-print-v1 p.567}.
+Jenis kering membantu menjaga perut tetap lembap {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## Membahas Anggota
-Cairan kering menahan alam {cite:canon-ibn-sina-print-v1 p.567}.
+Maya kering membatasi usus {cite:canon-ibn-sina-print-v1 p.567}.

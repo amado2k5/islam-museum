@@ -2,14 +2,15 @@
 id: person/kafur-al-ikhshidi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/kafur-al-ikhshidi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/kafur-al-ikhshidi.md}
 ---
-## Özet
-Al-İhşid Muhammed bin Tuğac'ın kölesi Profesör Kafur, ondan sonra Mısır'ın hükümdarı oldu {cite:tarikh-khulafa-minhaj-1434 p. 615,620}.
+
+## Genel Bakış
+Al-İhshid Muhammed bin Taghaj'ın editörü Profesör Kfour, ondan sonra Mısır'ın hükümdarı oldu. {cite:tarikh-khulafa-minhaj-1434 p. 615,620}
 
 ## Yükselişi
-El-İhşid onu satın aldı ve zekâsı, görüşü ve cesaretiyle en büyük komutanı olana kadar ilerledi, ardından Atabeg onun oğlu oldu. Oğul gençti, bu yüzden adı Ebu el-Kasım Anojur ve Kafur'un Dasti olarak kaldı. Anojur ölene kadar iyi yönetim sürdürdü {cite:shadharat-dhahab p. 29}.
+Al-İhşad onu satın aldı ve yönetimi, öğütleri ve cesareti sayesinde en büyük komutanı olana kadar hizmetinde ilerledi. Daha sonra İbn el-İhşid'in vasisi (Atabij) oldu. Oğlu gençti, bu yüzden hükümdarlık adı Ebu el-Kasım Anojur'da kaldı, gerçek yönetim ise Önojur'un ölümüne kadar işleri iyi yöneten Kafur'da kaldı. {cite:shadharat-dhahab p. 29}
 
 ## Ölümünden sonra
-Al-Suyuti, öldüğünde düzenin bozulduğunu ve askerlerin servetinin azaldığını, bunun üzerine bir grubun Al-Mu'izz al-Ubaydi'ye Mısır'ı kendisine teslim etmelerini isteyen bir mektup yazdığını belirtir {cite:tarikh-khulafa-minhaj-1434 p. 615,620}.
+Al-Suyuti, Kafur öldüğünde rejimin çöktüğünü ve askerlerin sahip olduğu fonların tükendiğini söylüyor. Bir grup, Al-Mu'izz Al-Obaidi'ye Mısır'ın kontrolünü ele geçirmek için bir ordu göndermesini isteyen bir mektup yazdı. {cite:tarikh-khulafa-minhaj-1434 p. 615,620}

@@ -2,11 +2,11 @@
 id: place/hait-al-ajuz
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/hait-al-ajuz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/hait-al-ajuz.md}
 ---
-## Özet
-Eski Duvar, Mısır topraklarının etrafında uzanan ve ekilen taraf boyunca uzanan, sanki kum ile ekinler arasında bir bariyer oluşturmuş gibi bir duvardır. İbn Fadlallah el-Omeri, onunla birlikte Üst Ova'dan Dendera'ya kadar yürüdü ve tuğladan yapıldığını, çoğunun çatı ile kaplı olduğunu gördü ve kesişimi sadece sürekliliğinden daha fazlasıydı. {cite:umari-masalik-1924 p.239}
+## نظرة عامة
+جدار المرأة العجوز هو جدار يحيط بأراضي مصر، ويمتد على حافة الأرض المزروعة، كما لو أنه صنع كحاجز بين الرمل والمحاصيل. سار ابن فضل الله العمري على طول الجدار حتى دندارا في صعيد مصر، ورأى أنه مبني من الطوب، وأن معظمه قد محى، وأن أجزائه المكسورة تفوق الأجزاء المتصلة بها. {cite:umari-masalik-1924 p.239}
 
-## Kim yaptı
-Al-Omari, Akhbar Misr kitaplarında buranın Daluk adında bir kadın tarafından inşa edildiğini ve Arish ile Rafah arasında uzandığını buldu. Ancak orada ya da Mısır'ın derinliklerinde hiçbir iz olmadığını ve yapımcısını kesin olarak tanımadığını söyledi. {cite:umari-masalik-1924 p.239}
+## من بناه
+وجد العمري في كتب تقارير مصر أنه بناه امرأة تدعى دولك، وأنه يصل إلى المسافة بين العريش ورفاح. لكنه قال إنه لا يوجد أثر لها هناك أو في الأجزاء السفلى من مصر، وبنائه غير معروف على وجه اليقين. {cite:umari-masalik-1924 p.239}

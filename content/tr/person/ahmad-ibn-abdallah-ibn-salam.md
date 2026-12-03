@@ -2,13 +2,13 @@
 id: person/ahmad-ibn-abdallah-ibn-salam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ahmad-ibn-abdallah-ibn-salam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ahmad-ibn-abdallah-ibn-salam.md}
 ---
-## Özet
-Halife Harun al-Rashid [[person/harun-al-rashid|'in özgür kedisi Ahmed ibn Abdullah ibn Salam]], dizin biyografisinde İbn al-Nadim tarafından anıldı. {cite:fihrist-ibn-al-nadim p. 51-53}
+## Genel Bakış
+Halife'nin ajanlarından Ahmed bin Abdullah bin Salam [[person/harun-al-rashid|Harun el-Reşid]]. İbn el-Nadim onu "Al-Furist"te tercüman olarak anmıştır. {cite:fihrist-ibn-al-nadim p. 51-53}
 
-## Çeviri
-İbn el-Nadim, 'Hanefa Kitabı'nı İbrahimi Sablılardan çevirdiğini, kitabının, kutsal yazıların, Tora'nın, İncil'in ve peygamberler ile öğrencilerin kitaplarını İbranice, Yunanca ve Sabian'dan Arapçaya çevirdiğini belirtir. Biyografisini harf harf yazmış, doğru kelimeler veya çarpıtmayı önlemek için süslemeler olmadan anlatır. {cite:fihrist-ibn-al-nadim p. 51-53}
+## Çeviriler
+İbn el-Nadim, "Doğrular Kitabı"nı İbrahim'in Sabialılarından çevirdiğini, açılışını, parşömenleri, Tora'yı, İncil'i ve peygamberler ile öğrencilerin kitaplarını İbranice, Yunanca ve Sabian'dan Arapçaya çevirdiğini söyler. Çevirisini, bozulma korkusuyla kelimesi kelimesine cilalanmadan veya süslemeden tanımlar. {cite:fihrist-ibn-al-nadim p. 51-53}
 
-Burada bahsedilmeyen ise: doğum ve ölüm sentleri, her ikisi de ek kaynaklar gerektirir.
+Doğum ve ölüm yılları burada belirtilmemiştir ve ek kaynaklar gerektirir.

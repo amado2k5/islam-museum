@@ -2,71 +2,74 @@
 id: person/abu-talib
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/abu-talib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/abu-talib.md}
 ---
 
 ## Ikhtisar
-أبو طالب عمّ كفل اليتيم [[person/muhammad|محمدًا]]، وأبو [[person/ali-ibn-abi-talib|علي]]، وشيخ العشيرة الذي حجب النبي عن معارضة مكة حتى وفاته. أما إسلامه هو فأقدم خلاف بين ذاكرة السنة والشيعة.
+Abu Talib mensponsori anak yatim itu [[person/muhammad|Muhammad]], dan Abu [[person/ali-ibn-abi-talib|Ali]], dan sheikh suku yang mencegah Nabi menentang Mekah hingga kematiannya. Adapun Islamnya, ini adalah perselisihan tertua antara ingatan Sunni dan Syiah.
 
 ## Kehidupan
-ابن [[person/abd-al-muttalib|عبد المطلب]] {cite:ibn-ishaq-guillaume}، ضم الغلام محمدًا إلى بيته بعد موت جده، وخرج به في رحلات التجارة إلى الشام، وشهد زواجه في حلقة بيته. ولما بشّر محمد بدعوته وثارت عليه [[group/quraysh|قريش]]، ألقى أبو طالب — والمصادر تضعه في دين مكة القديم — حماية عشيرته خلف ابن أخيه، وثبت معه في [[event/boycott-of-banu-hashim|مقاطعة بني هاشم]] {cite:ibn-ishaq-guillaume}.
+Anak [[person/abd-al-muttalib|Abdul Muttalib]] {cite:ibn-ishaq-guillaume}, anak Muhammad dibawa ke rumahnya setelah kakeknya meninggal, dan ia membawanya dalam perjalanan dagang ke Levant, dan pernikahannya disaksikan di lingkaran keluarganya. Ketika Muhammad menerima kabar baik tentang panggilannya, Muhammad memberontak terhadapnya [[group/quraysh|Quraisy]], Abu Talib — yang sumbernya berasal dari agama kuno Mekah — memberikan perlindungan klannya kepada keponakannya, dan tetap bersamanya pada [[event/boycott-of-banu-hashim|Distrik Bani Hashim]] {cite:ibn-ishaq-guillaume}.
 
-توفي نحو سنة 619م في الموسم نفسه الذي ماتت فيه [[person/khadija|خديجة]]، وذلك [[event/year-of-sorrow|عام الحزن]] الذي ضاقت بعده منزلة النبي بمكة فبدأ البحث عن مأوى {cite:watt-1953-mecca}.
+Dia meninggal sekitar tahun 619 M pada musim yang sama dengan kematiannya [[person/khadija|Khadija]], dan bahwa [[event/year-of-sorrow|Tahun Duka]] Setelah itu, status Nabi di Mekah semakin menyempit, sehingga pencarian perlindungan pun dimulai. {cite:watt-1953-mecca}.
 
 ## Dampak
-بدرعه أمكن بقاء النبي. أما ما كان في قلبه فصار الامتحان الذي تختلف عنده قراءة الجماعتين للدليل نفسه.
+Dengan perisainya, kelangsungan hidup Nabi terjamin. Adapun apa yang ada di hatinya, itu menjadi ujian di mana kedua kelompok berbeda dalam membaca bukti yang sama.
 
 ## Untuk pengunjung muda
-حين مات جد النبي ضمّه عمه أبو طالب إلى بيته وحماه أربعين عامًا، ولو كلفه ذلك كل شيء.
+Ketika kakek Nabi wafat, pamannya Abu Talib membawanya ke rumahnya dan melindunginya selama empat puluh tahun, meskipun itu mengorbankan segalanya.
 
 
-## في فصل الأسرة النبوية من الرحيق المختوم ⁦(ص52)⁩
-يعدّه الرحيق المختوم ثالث بني عبد المطلب العشرة بعد الحارث والزبير {cite:mubarakpuri-raheeq p.52} {cite:talqih-fuhum-ahl-al-athr p.8-9}. وحين خرجت قداح النذر على أخيه [[person/abdullah-ibn-abd-al-muttalib|عبد الله]] وأقبل به أبوهما إلى الكعبة ليذبحه، كان أبو طالب مع أخوال عبد الله من [[group/banu-makhzum|بني مخزوم]] فيمن منعه، حتى فُدي عبد الله بمائة من الإبل ⁦([[event/vow-and-lot-of-abd-al-muttalib|نذر عبد المطلب والقرعة]])⁩ {cite:mubarakpuri-raheeq p.52} {cite:ibn-hisham-sira 1/151-155}.
+## Tentang bab keluarga kenabian dari nektar tersegel (hlm. 52)
+Nektar yang tersegel dianggap sebagai yang ketiga dari sepuluh Banu Abdul Muttalib setelah Al-Harith dan Al-Zubair {cite:mubarakpuri-raheeq p.52} {cite:talqih-fuhum-ahl-al-athr p.8-9}. Dan ketika lampu sumpah padam untuk saudaranya [[person/abdullah-ibn-abd-al-muttalib|Abdullah]] Ayah mereka membawanya ke Ka'bah untuk dibantai. Abu Talib bersama paman-paman dari pihak ibu Abdullah dari [[group/banu-makhzum|Bani Makhzoom]] Di antara mereka yang mencegahnya, bahkan menebus Abdullah dengan seratus unta ([[event/vow-and-lot-of-abd-al-muttalib|Sumpah Abdul Muttalib dan semuanya]]) {cite:mubarakpuri-raheeq p.52} {cite:ibn-hisham-sira 1/151-155}.
 
 
-## كفالة ابن أخيه ⁦(الرحيق المختوم ص58)⁩
-عهد إليه [[person/abd-al-muttalib|عبد المطلب]] قبل وفاته بكفالة حفيده محمد، وهو شقيق أبيه عبد الله {cite:mubarakpuri-raheeq p.58} {cite:talqih-fuhum-ahl-al-athr p.7} {cite:ibn-hisham-sira 1/169}. فنهض بحق ابن أخيه على أكمل وجه، وضمّه إلى ولده وقدّمه عليهم واختصه بفضل احترام وتقدير، وظل فوق أربعين سنة يعزّ جانبه ويبسط عليه حمايته ويصادق ويخاصم من أجله ⁦([[event/death-of-abd-al-muttalib|وفاة عبد المطلب وكفالة أبي طالب]])⁩ {cite:mubarakpuri-raheeq p.58}. ومن أخبار تلك الكفالة ما يرويه ابن عساكر من استسقائه بالغلام حين أقحط الوادي ⁦([[event/istisqa-abi-talib-bi-al-nabi|الاستسقاء]])⁩، وإليه أشار في شعره بالأبيض الذي يُستسقى الغمام بوجهه {cite:mubarakpuri-raheeq p.58} {cite:mukhtasar-sirat-al-rasul-al-najdi p.15-16}.
+## Sponsor keponakannya (Al-Raheeq al-Mukhtum, hlm. 58)
+Dipercayakan kepadanya [[person/abd-al-muttalib|Abdul Muttalib]] Sebelum wafat, ia disponsori oleh cucunya Muhammad, yang merupakan saudara dari ayahnya Abdullah {cite:mubarakpuri-raheeq p.58} {cite:talqih-fuhum-ahl-al-athr p.7} {cite:ibn-hisham-sira 1/169}. Dia membela keponakannya dengan cara terbaik, memeluknya bersama putranya, memberinya prioritas atas mereka, dan membedakannya dengan rasa hormat dan apresiasi. Selama lebih dari empat puluh tahun, dia menghargai sisi keponakannya, memberikan perlindungan, berteman dengannya, dan bertengkar demi dirinya.[[event/death-of-abd-al-muttalib|Kematian Abdul Muttalib dan jaminan Abu Talib]]) {cite:mubarakpuri-raheeq p.58}. Di antara laporan jaminan ini adalah apa yang diceritakan Ibn Asakir tentang permintaannya hujan dari anak itu ketika lembah kering ([[event/istisqa-abi-talib-bi-al-nabi|asites]]), dan ke arahnya dia menunjuk rambutnya dengan putih seperti awan yang menutupi wajahnya {cite:mubarakpuri-raheeq p.58} {cite:mukhtasar-sirat-al-rasul-al-najdi p.15-16}.
 
 
-## حين رأى النبي وعلياً يصليان ⁦(الرحيق المختوم ص77)⁩
-ذكر ابن هشام أن أبا طالب رأى النبي و [[person/ali-ibn-abi-talib|علياً]] يصليان مرة في أيام [[event/al-dawa-al-sirriyya|الدعوة السرية]] فكلّمهما في ذلك، فلما عرف جلية الأمر أمرهما بالثبات {cite:mubarakpuri-raheeq p.77} {cite:ibn-hisham-sira 1/247}.
+## Ketika ia melihat Nabi dan Ali sedang berdoa (Al-Raheeq Al-Makhutum, hlm. 77)
+Ibn Hisham menyebutkan bahwa Abu Talib melihat Nabi dan [[person/ali-ibn-abi-talib|Bayar aku]] Mereka berdoa sekali sehari [[event/al-dawa-al-sirriyya|Panggilan Rahasia]] Ia membicarakan hal ini dengan mereka, dan ketika ia sudah jelas tentang masalah tersebut, ia memerintahkan mereka untuk tetap teguh {cite:mubarakpuri-raheeq p.77} {cite:ibn-hisham-sira 1/247}.
 
 
-## وفاته ⁦(الرحيق المختوم ص115–116)⁩
-مات في رجب من السنة العاشرة من البعثة على ترجيح الكتاب، وقد دعاه النبي عند موته إلى قول لا إله إلا الله فأبى، ونزلت في الاستغفار له آية ⁦([[event/death-of-abu-talib|وفاة أبي طالب]])⁩ {cite:mubarakpuri-raheeq p.115} {cite:sahih-al-bukhari 1/548}.
+## Kematiannya (The Sealed Nectar, hlm. 115–116)
+Ia wafat pada Rajab pada tahun kesepuluh Nabi, lebih memilih Kitab Suci. Nabi memanggilnya setelah wafat untuk berkata 'Tidak ada Allah selain Allah,' tetapi ia menolak. Sebuah ayat diwahyukan tentang memohon pengampunan untuknya ([[event/death-of-abu-talib|Kematian Abu Talib]]) {cite:mubarakpuri-raheeq p.115} {cite:sahih-al-bukhari 1/548}.
 
 ## Ringkasan
-أبو طالب بن عبد المطلب بن هاشم، واسمه عبد مناف، عم النبي وكافله. وتذكر مادة الموسوعة ⁦(غير الموقّعة)⁩ أنه ورث عن أبيه السقاية والرفادة، أي سقي الحجاج وإطعامهم. {cite:encyclopaedia-of-islam-2 vol. 1 p. 171}
+Abu Talib ibn Abd al-Muttalib ibn Hashim, yang bernama Abd Manaf, adalah paman dan wali Nabi. Materi ensiklopedia (yang tidak bertanda tangan) menyebutkan bahwa ia mewarisi dari ayahnya pasokan air dan air liur, artinya ia memberikan air kepada para peziarah dan memberi mereka makan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 171}
 
-## سيد بني هاشم
-وقع في الدين فتنازل عن السقاية والرفادة للعباس، لكنه بقي سيد بني هاشم، وسُمّيت محلتهم في المدينة شعب أبي طالب. ولما توفي عبد المطلب كفل النبي، ويُروى أنه صحبه في تجارة إلى الشام. {cite:encyclopaedia-of-islam-2 vol. 1 p. 171}
+## Sayyid Bani Hashim
+Ia jatuh berhutang dan menyerahkan pasokan air serta kesejahteraan kepada Abbasiyah, tetapi ia tetap menjadi penguasa Banu Hashim, dan lingkungan mereka di Madinah disebut Sha'b Abu Talib. Ketika Abdul Muttalib wafat, Nabi mendukungnya, dan diceritakan bahwa ia menemaninya dalam perdagangan ke Levant. {cite:encyclopaedia-of-islam-2 vol. 1 p. 171}
 
-## المقاطعة ووفاته
-واصل حمايته للنبي حين أعلن النبوة، حتى حين قاطعت أكثر بطون قريش بني هاشم وبني المطلب. وتوفي بعد انتهاء المقاطعة بقليل، نحو سنة 619م، وخلفه على الأرجح أخوه أبو لهب في زعامة بني هاشم. وأبناؤه من فاطمة بنت أسد بن هاشم علي، الذي يُقال إن النبي ربّاه، وجعفر أسلما، أما طالب فقاتل النبي في بدر. وتذكر المادة أن إسلام أبي طالب نفسه كان موضع نقاش طويل، في سياق مسألة مصير من عاشوا قبل البعثة. {cite:encyclopaedia-of-islam-2 vol. 1 p. 171}
+## Boikot dan kematiannya
+Ia terus melindungi Nabi ketika menyatakan kenabian, bahkan ketika sebagian besar klan Quraisy memboikot Banu Hashim dan Banu Muttalib. Ia meninggal tak lama setelah berakhirnya boikot, sekitar tahun 619 M, dan kemungkinan besar digantikan oleh saudaranya Abu Lahab sebagai pemimpin Banu Hashim. Putra-putranya berasal dari Fatimah bint Asad bin Hashim Ali, yang dikatakan dibesarkan oleh Nabi dan Ja'far dalam Islam, sementara Talib berperang melawan Nabi di Badr. Artikel tersebut menyebutkan bahwa Islam Abu Talib sendiri menjadi subjek perdebatan panjang dalam konteks nasib mereka yang hidup sebelum Nabi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 171}
 
-## من درس الشيخ عمر عبد الكافي: شرح كتاب الفوائد
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penjelasan Kitab Manfaat
 
-يذكر الشيخ رواية تقول إن أخف عذاب أهل النار يكون لأبي طالب، فيُجعل في أدنى درجات النار ويغلي دماغه ⁦(needs_source: رواية لم يُذكر مصدرها في الدرس)⁩. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:58:00}
+Sheikh menyebutkan sebuah narasi yang mengatakan hukuman terringan bagi umat Neraka adalah untuk Abu Talib, sehingga dia akan ditempatkan di derajat terendah api neraka dan pikirannya akan mendidih ⁦(needs_source: رواية لم يُذكر مصدرها في الدرس)⁩. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:58:00}
 
 :::perspectives
-- **أهل السنة: لم يُصدر بعد (not yet sourced)**: لم يُنسب بعد.
-- **speaker's view (Omar Abdelkafy)**: يستشهد الشيخ بهذه الرواية في أن أبا طالب يلقى أخف عذاب أهل النار {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:58:00}.
-- **academic view: not yet sourced**: لم يُنسب بعد.
-- **other view: not yet sourced**: لم يُنسب بعد.
+- **Ahl al-Sunnah: Belum disebutkan sumbernya**: Belum diatribusikan.
+- **pandangan pembicara (Omar Abdelkafy)**: Sheikh mengutip narasi ini bahwa Abu Talib menerima hukuman paling ringan dari rakyat Neraka {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:58:00}.
+- **Pandangan akademik: belum ditentukan**: لم يُنسب بعد.
+- **Tampilan lain: belum ditentukan sumber**: لم يُنسب بعد.
 :::
 
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa namanya Abd Manaf, kunya-nya Abu Talib, dan bahwa ia adalah paman terdekat, wali, mentor, pendukung, serta ayah Ali. Ia adalah salah satu pahlawan, pemimpin, dan pengkhotbah Banu Hashim. Kartu tersebut menyatakan ia meninggal di luar Islam dan tidak ada perselisihan di antara para ulama menurut pendapatnya, dan merujuk pada narasi Muslim dari Abu Huraira saat kematiannya. Ini adalah keputusan pada kartu tersebut, dan museum tidak menyebutkannya {cite:islamenc 108/10420}.
+
 ## Untuk kuncup
-أبو طالب كان عمّ النبي وربّاه بعد موت جده عبد المطلب وهو صبي. أحبّه النبي حبًّا كبيرًا، وحماه أبو طالب من أذى قريش سنيّ الدعوة حتى توفي نحو سنة 619م. يتفق المسلمون على حسنه ويختلفون في إسلامه.
+Abu Talib adalah paman Nabi dan membesarkannya setelah kematian kakeknya Abdul Muttalib saat masih kecil. Nabi sangat menyayanginya, dan Abu Talib melindunginya dari bahaya yang disebabkan oleh Quraisy, para misionaris Sunni, hingga ia wafat sekitar tahun 619 M. Muslim sepakat tentang kebajikan dan berbeda pendapat tentang Islamnya.
 
 ## Untuk penjelajah
-أبو طالب بن عبد المطلب عمّ النبي ووالد علي، وكان شيخ بني هاشم في مكة. كفل النبي يتيمًا بعد وفاة جده نحو 578م، فصحبه في رحلات التجارة إلى الشام على الروايات المشهورة، ثم ظل حاميًا له عندما أعلن الدعوة: تذكر السيرة دفاعه عن ابن أخيه ضد وفود قريش حين طلبوا تسليمه، ومعاناته مع المسلمين حصار الشعب ثلاث سنين. توفي نحو سنة 619م في عام الحزن الذي توفيت فيه خديجة أيضًا. أما إسلامه فأقدم خلاف في الكتب: تذهب الشيعة إلى أنه أسلم وكتبوا له شعرًا في النصرة، ويذهب أهل السنة إلى أن نصرته كانت قرابة وعصبية وإنه مات على ملة الآباء عند روايات مشهورة.
+Abu Talib ibn Abd al-Muttalib adalah paman Nabi dan ayah Ali, serta ia adalah sheikh Banu Hashim di Mekah. Nabi mensponsori seorang yatim piatu setelah kematian kakeknya sekitar tahun 578 M, menemaninya dalam perjalanan dagang ke Levant menurut catatan terkenal, dan kemudian menjadi pelindungnya ketika ia mengumumkan seruan tersebut: Biografi menyebutkan pembelaannya terhadap keponakannya dari delegasi Quraisy ketika mereka menuntut penyerahannya, serta penderitaannya bersama Muslim selama pengepungan rakyat selama tiga tahun. Ia meninggal sekitar tahun 619 M, pada tahun duka di mana Khadijah juga wafat. Mengenai pertobatannya ke Islam, perselisihan tertua ada dalam buku: Syiah percaya ia masuk Islam dan menulis puisi untuk mendukungnya, sementara Sunni mengatakan dukungannya karena hubungan kekerabatan dan suku, dan bahwa ia meninggal menurut agama leluhurnya menurut riwayat yang terkenal.
 
 ## Untuk Pembelajar
-أبو طالب بن عبد المطالب بن هاشم عمّ النبي، واسمه عبد مناف، كفل اليتيم النبي بعد وفاة جده عبد المطلب نحو سنة 578م تنفيذًا لوصيته، ونشأ النبي في حجره وصحبه في رحلة بصرى على الرواية التي يرويها التاريخ عن بحيرى الراهب. صار شيخ بني هاشم بعد أبيه وحمى ابن أخيه سنيّ الدعوة كلها: تروي كتب السيرة ردّه على وفود قريش التي جاءت تطلب النبي أو تشكوه، وحمله بني هاشم والمطلب إلى شعب أبي طالب في المقاطعة ثلاث سنين، وشعره المنسوب إليه في النصرة. توفي نحو سنة عشر من البعثة ⁦(619م)⁩ في عام الحزن. خلافه الإيماني أقدم خلاف في الذاكرة الطائفية: الشيعة يثبتون إسلامه ويستدلون بأشعار منسوبة ودفاعه، وأهل السنة يفرقون بين نصرته وإيمانه ويستدلون بأخبار موته على ملّة الآباء وحديث النعلين في الصحيحين، ويقرأ مؤرخو السيرة النزاع ذاته مرآة لمعنى القرابة والدعوة في مكة.
+Abu Talib ibn Abd al-Muttalib ibn Hashim, paman Nabi yang bernama Abd Manaf, merawat anak yatim itu setelah kematian kakeknya Abd al-Muttalib sekitar tahun 578 M, memenuhi kehendaknya. Nabi tumbuh di pangkuannya dan teman-temannya selama perjalanan ke Bosra, menurut riwayat sejarah tentang Bahiri sang biksu. Ia menjadi sheikh Banu Hashim setelah ayahnya dan melindungi keponakannya dari seruan Sunni seluruh misi: buku biografi menceritakan tanggapannya terhadap delegasi Quraisy yang datang mencari atau mengeluh tentang Nabi. Banu Hashim dan Al-Muttalib membawanya ke suku Abu Talib di distrik tersebut selama tiga tahun, dan puisinya dikaitkan dengannya dalam Al-Nusra. Ia meninggal sekitar tahun kesepuluh misi (619 M) di Tahun Dukacita. Perbedaan pendapat berbasis imannya adalah yang tertua dalam ingatan sektarian: Syiah menegaskan Islamnya dan mengutip puisi serta pembelaannya, sementara Sunni membedakan antara mendukungnya dan agamanya, mengutip berita kematiannya sebagai bukti agama leluhur dan hadits sandal dalam dua Sahih. Sejarawan biografi ini membaca perselisihan yang sama sebagai cerminan makna kekerabatan dan panggilan di Mekah.
 
 ## Dari program 'Taman Harapan' oleh Omar Abdelkafi
-يقول الشيخ إن أبا طالب لم يؤمن بالنبي ومات على كفره، لكنه كان سندًا له، وإن قريشًا لم تنل منه إلا بعد موته، فكان موته مع موت خديجة في عام الحزن. {cite:assabile-omar-abdelkafy bustan-el-amal/ep11 00:01:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep11 00:02:00}
+Sheikh mengatakan bahwa Abu Talib tidak percaya kepada Nabi dan meninggal dalam ketidakpercayaan, tetapi ia menjadi penopang baginya. Quraish baru sampai setelah kematiannya, sehingga kematiannya bertepatan dengan kematian Khadijah di Tahun Dukacita. {cite:assabile-omar-abdelkafy bustan-el-amal/ep11 00:01:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep11 00:02:00}
 
-## في برنامج أحمد عبد السلام «أصلّي عليه»
-يذكر [[person/ahmed-abdussalam|أحمد عبد السلام]] في الحلقة الثالثة عشرة من برنامجه «[[work/ossali-alayh|أصلّي عليه]]» أن أبا طالب مات على دين الآباء والأجداد، وأن النبي حزن لا لموته بل لأنه مات على غير الإسلام، وأنه جلس عند رأسه في مرض موته يدعوه إلى كلمة التوحيد ليحاجّ له بها يوم القيامة، فقال له جلساء السوء عند رأسه إنه على ملة آبائه، فمات عليها. {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:09:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:10:00} ويجعل من ذلك تحذيرًا من رفقاء السوء، ويقول إن الهداية بيد الله. {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:08:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:10:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:10:30}
+## Tentang program Ahmed Abdel Salam 'I Pray for Him'
+Sebutan [[person/ahmed-abdussalam|Ahmed Abd El Salam]] Dalam episode ketiga belas dari programnya [[work/ossali-alayh|"Aku berdoa untuknya"]] Bahwa Abu Talib wafat menurut agama leluhurnya, bahwa Nabi berduka bukan karena kematiannya tetapi karena dia meninggal di luar Islam, dan bahwa dia duduk di sisi kepalanya selama kematiannya, mengundangnya ke firman monoteisme untuk berdebat dengannya pada Hari Kebangkitan. Para sahabat jahat di kepalanya mengatakan bahwa dia mengikuti agama leluhurnya, dan dia meninggal karenanya. {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:09:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:10:00} Dia menjadikan ini sebagai peringatan terhadap sahabat yang buruk dan mengatakan bahwa petunjuk ada di tangan Tuhan. {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:08:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:10:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:10:30}

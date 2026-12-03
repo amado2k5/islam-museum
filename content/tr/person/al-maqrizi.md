@@ -2,17 +2,20 @@
 id: person/al-maqrizi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-maqrizi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-maqrizi.md}
 ---
 ## Özet
-Tarihçi Taqi al-Din Ahmed bin Ali el-Maqrizi. El-Mustakfi II {cite:tarikh-khulafa-minhaj-1434 p. 774} halifeliği sırasında öldü.
+Tarihçi Taqi al-Din Ahmed bin Ali el-Maqrizi. El-Mustafa II halifeliği sırasında öldü {cite:tarikh-khulafa-minhaj-1434 p. 774}.
 
 ## Ölümü ve Yayınları
-Veriler, onun 845 Hicri yılında (yaklaşık 1442 M.S., türemiş dönüşüm) {cite:kashf-zunun-furqan p. 625} ölümünü göstermektedir. Eserleri arasında [[work/imta-al-asma-maqrizi|'İmta' el-Asma]]' ve '[[work/ittiaz-al-hunafa|İtiaz el-Hanaf']] {cite:kashf-zunun-furqan} bulunmaktadır.
+Veriler, onun 845 Hicri yıllarında (yaklaşık 1442 AD, türev olarak dönüştürülmüş) ölümünü göstermektedir {cite:kashf-zunun-furqan p. 625}. Eserleri arasında [[work/imta-al-asma-maqrizi|Kulakların keyfi]] و [[work/ittiaz-al-hunafa|Musluğu uyarın]] {cite:kashf-zunun-furqan}.
 
 ## Araştırmacılar İçin Notlar
 - Sayfa yalnızca iki kaynağa dayanmaktadır; biyografisi, şeyhleri ve diğer tüm eserleri ek kaynaklar gerektirir.
 
 ## Sakhawi'de parlak ışıkta
-[[person/al-sakhawi|El-Sakhavi]], Ahmed bin Ali bin Abdülkadir, Taqi al-Din Ebu el-Abbas el-Makrizi'nin aslen Baalbek, Kahire'den olduğunu ve 760 Hâri'den sonra Kahire'de doğduğunu belirtir ve İbn Hajar 766 yılına işaret eden kanıtlar görmüştür. {cite:daw-lami-jil-1992 2/21} Hanefi âlimiydi ve babasının ölümünden sonra Şafii oldu; Kahire'de birden fazla kez, ilki 801'de hisbe tuttu. {cite:daw-lami-jil-1992 2/22} Kitapları arasında 'El-Hatat', 'El-Sülük', 'El-Muqaffa' ve 'İhaz el-Hanfa' bulunmaktadır. {cite:daw-lami-jil-1992 2/22} {cite:daw-lami-jil-1992 2/23} El-Sakhavi bazı kitapları hakkında eleştirel gözlemler de yapar. {cite:daw-lami-jil-1992 2/23} 845 Hicri Ramazan'ın on altınında Kahire'de vefat etti. {cite:daw-lami-jil-1992 2/25}
+çeviriyor [[person/al-sakhawi|El-Sakhawi]] Ahmed ibn Ali ibn Abd al-Qadir, Taqi al-Din Abu al-Abbas al-Maqrizi tarafından, aslen Baalbek, Kahire'dendir. 766 Hicri'den sonra Kahire'de doğduğu belirtilir ve İbn Hajar 766 yılına işaret eden kanıtlar görmüştür. {cite:daw-lami-jil-1992 2/21} İslami Ansiklopedi, biyografisini 766–845 Hicri (1364–1442 M.S.) olarak adlandırır, ancak metinde 765 yılında 'görünen şekilde' doğduğunu belirtir {cite:encyclopaedia-of-islam-2 vol. 6 p. 213}, ve el-Zarkali doğumunu 766 yılına tarihlendirir {cite:al-aalam}; ve müze 766 Hicri yılına dayanmaktadır. Hanefiydi ve babasının ölümünden sonra Şafii oldu; Kahire'de birden fazla kez Hisbah görevini üstlendi, ilki 801'de. {cite:daw-lami-jil-1992 2/22} Kitapları arasında 'El-Hitat', 'El-Sülük', 'El-Mukfa' ve 'İhaz el-Hanfa' bulunmaktadır. {cite:daw-lami-jil-1992 2/22} {cite:daw-lami-jil-1992 2/23} Al-Sakhawi, bazı kitapları hakkında eleştirel gözlemler sunar. {cite:daw-lami-jil-1992 2/23} 845 yılında, on altıncı Ramazan'da Kahire'de öldü. {cite:daw-lami-jil-1992 2/25}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta kendisi, 766 doğumlu ve edebiyatta seçkin bir Mısırlı tarihçi olan Ebu el-Abbas Taqi al-Din Ahmed ibn Ali al-Maqrizi al-Hanafi (o zamanlar el-Şafii) olarak tanımlanır {cite:islamenc 108/10325}.

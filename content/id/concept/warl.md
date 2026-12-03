@@ -2,18 +2,18 @@
 id: concept/warl
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/warl.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/warl.md}
 ---
 
 ## Alam dan Pilihan
-Esensi: Ini adalah bentuk besar dari tokek dan tipe kusta, dengan ekor panjang dan kepala kecil, dan berbeda dari kadal. Kadal tidak ada, atau langka, kecuali di gurun, dan kepala, tubuh, serta ekornya berbeda dari tawon, bahkan mungkin hampir sama sifatnya. {cite:canon-ibn-sina-print-v1 p.455}
-Temperamen: Daging yang sangat pedas. {cite:canon-ibn-sina-print-v1 p.455}
+Alam: Kadal terbesar (wasaghag) dan dari spesies yang disebut sawam abras, dengan ekor panjang dan kepala kecil. Bukan dab, dan jarang ditemukan kecuali di gurun; kepala, tubuh, dan ekornya berbeda dari warbler, meskipun sifatnya mirip. {cite:canon-ibn-sina-print-v1 p.455}
+Temperamen: Daging sangat pedas. {cite:canon-ibn-sina-print-v1 p.455}
 
 ## Kata kerja dan Properti
-Al-Khawas: Ia memiliki kekuatan untuk menarik duri dan duri. {cite:canon-ibn-sina-print-v1 p.455}
+Aksi: Memiliki kemampuan untuk mengeluarkan fragmen dan duri. {cite:canon-ibn-sina-print-v1 p.455}
 
 ## Manfaat oleh Anggota
-Ornamen: Sampah yang berguna untuk melasma dan bintik-bintik. {cite:canon-ibn-sina-print-v1 p.455}
-Tumor dan jerawat: Bubuk pupuk kandang menghilangkan kutil. {cite:canon-ibn-sina-print-v1 p.455}
-Organ mata: Zabtab, seperti kotoran kadal, berguna karena warna putih mata, seperti yang dikatakan demikian. {cite:canon-ibn-sina-print-v1 p.455}
+Dekorasi: kotoran membantu dengan kallas dan namash. {cite:canon-ibn-sina-print-v1 p.455}
+Pembengkakan dan jerawat: Kotoran tanah yang digiling menyebabkan kutil. {cite:canon-ibn-sina-print-v1 p.455}
+Organ mata: Kotorannya, seperti kotoran kalajengking, membantu mengurangi keputihan mata, seperti yang telah dikatakan. {cite:canon-ibn-sina-print-v1 p.455}

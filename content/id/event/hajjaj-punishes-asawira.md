@@ -2,13 +2,13 @@
 id: event/hajjaj-punishes-asawira
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/hajjaj-punishes-asawira.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/hajjaj-punishes-asawira.md}
 ---
-## Ringkasan
-Sumber menyebutkan bahwa Asawwara tidak menyaksikan Muslim di Camel dan Siffin atau pertempuran mereka hingga hari Mas'ud. Setelah dia, mereka menyaksikan Rabadha, dan menyaksikan perselingkuhan Ibn al-Ash'ath dengan al-Hajjaj. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Sumber menyebutkan bahwa 'Asiwirah (ksatria Persia yang melayani Muslim) tidak bertempur bersama Muslim dalam Pertempuran Unta atau Siffin, maupun dalam perang mereka hingga hari Mas'ud. Mereka kemudian bertempur di Rabada dan ikut serta dalam perjuangan Ibn al-As'ath dengan [[person/al-hajjaj-ibn-yusuf|Peziarah]]. {cite:futuh-buldan-maarif-1407}
 
 ## Hukuman
-Para peziarah [[person/al-hajjaj-ibn-yusuf|menghancurkan]] rumah-rumah [[group/asawira|gelang itu]], meletakkan hadiah mereka, dan mengevakuasi beberapa di antaranya. Menurut sumber, ia berkata kepada mereka: "Syarat kalian adalah tidak saling membantu melawan satu sama lain." Hal ini terjadi di [[place/basra|Basra]]. {cite:futuh-buldan-maarif-1407}
+Pembongkaran Rumah Peziarah [[group/asawira|Essaouira]], memotong gaji mereka, dan memberhentikan beberapa dari mereka. Ia mengatakan kepada mereka, menurut sumber: "Itu adalah kesepakatan kalian untuk tidak saling membantu melawan kami." Hal ini terjadi pada [[place/basra|Basra]]. {cite:futuh-buldan-maarif-1407}
 
-Sumber tambahan diperlukan: Tanggal insiden tidak disebutkan.
+Kecuali dibahas di sini: tanggal acara tidak tetap; sumber tambahan diperlukan.

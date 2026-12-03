@@ -2,17 +2,17 @@
 id: person/mahmiyya-ibn-al-jaz
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/mahmiyya-ibn-al-jaz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/mahmiyya-ibn-al-jaz.md}
 ---
 ## Özet
-Banu Sahm'ın müttefiki Zabid'den bir yoldaş, Habeşistan'a göç etmiş ve her iki gemiyle de gelmiştir; Peygamber onu Müslümanların beşte birinden fazlasını atamıştır. {cite:ibn-hisham-saqqa 4/5}
+Banu Sahm'ın müttefiki olan Zabid'in sahabesi; Habeşistan'a göç etti, iki gemiyle geldi ve Peygamber onu Müslümanlar için beşinci gemiye yerleştirdi. {cite:ibn-hisham-saqqa 4/5}
 
 ## Etiyopyalı göçmenler bölümünde
-İbn İshak, onu Banu Sahm'den anmış ve onu "Banu Zubeyd'den müttefikleri" olarak tanımlamış ve Peygamber'in onu Müslümanların beşte birini yaptığını belirtmiştir. {cite:ibn-hisham-saqqa 4/5} Araştırmacıların dipnotları, babasının adının doğru yazılışının, hamza olmadan vurgulu bir zay ile anlatıldığını ve doğru formun El-Daraqutni'nin kaydettiği gibi hamza olduğunu belirtmiştir (s. 5).
+İbn İshaq, onu Banu Sahm'den çağırır, onu "Banu Zabid'den müttefikleri" olarak tanımlar ve Peygamber'in onu Müslümanlar için beşinci sınıfa yerleştirdiğini söyler. {cite:ibn-hisham-saqqa 4/5} Editör notları, babasının adının Hamza olmadan çift kelime 'Zi' ile bağlantılı olduğunu ve doğru formun Al-Daraqatni'nin tanımına göre Hamza'yı içerdiğini belirtmektedir (s. 5).
 
 ## Kabile
-İbn İshaq'a göre, Banu [[group/banu-sahm|Sahm]]'e {cite:ibn-hisham-saqqa 4/5} atfedilir
+İbn İshak'a göre, o [[group/banu-sahm|Banu Sahm]] {cite:ibn-hisham-saqqa 4/5}
 
 ## Kaynak ve hemşirelik notları
-- 'Parça'nın düzeltilmesi: Zay üzerinde hamza olmadan şada ile anlatılır ve doğru biçim Al-Daraqutni'ye göre hamza ile birlikte anlatılır (editörlerin dipnotu, s. 5).
+- "Penalty" kelimesinin okunması: Hamza olmadan çift çoğulla bağlantılıdır; doğru biçim Hamza Ali el-Darqatni'dir (editör notu, s. 5).

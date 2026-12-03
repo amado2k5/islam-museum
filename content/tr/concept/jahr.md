@@ -2,18 +2,18 @@
 id: concept/jahr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/jahr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/jahr.md}
 ---
 
-## Özet
+## Genel Bakış
 
-Yüksek sesli ve gizli ibadet, sesin ne kadar yükseltilip alçaltılmasına bağlıdır ve okullar sınırlarında farklılık gösterir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6639}
+İbadetteki Jahr (duyulabilir) ve sirr (sessiz) kelimeleri güçlü bir telaffuz sesine işaret eder ve okullar her birinin sınırları içinde farklılık gösterir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6639}
 
-## Dua ile yüksek sesle
+## Dua sesleri
 
-İmamın Malikiler, Şafiiler ve Hanbalilere göre yüksek sesle dualarda yüksek sesle okuması önerilirken, Hanafiler onu yüksek sesle ya da özel olarak seçme hakkı olduğunu düşünür. Çoğu düşünce okuluna göre duaların yüksek sesle okunması tavsiye edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6640} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6642} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6643}
+Malikiler, Şafiiler ve Hanbaliler, imamın yüksek sesle namaz kıldığını söylerler; Hanefiler ise ona gürültü ile sessizlik arasında seçim yapma hakkı verirler. Çoğu okul sünneti uygular, sessizlikte sığınak arar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6640} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6642} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6643}
 
-## Diğer Yerler
+## Diğer yerler
 
-İmamın okunmayla birlikte yüksek sesle okuması önerilir, ancak hukukçular tasleem kullanan kişinin ses yüksekliği konusunda farklı görüşlere sahiptir. Vaazın yüksek sesle okunması ve vurgulanması önerilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6644} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6653}
+İmam yüksek sesle tasbih'i (tasbih) söyler ve hukukçular, yalnızca namaz kılanın yüksek sesle selamlaması gerektiği konusunda görüş ayrılığı yapar. Vaaz sırasında sesinin yükseltilmesi tavsiye edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6644} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6653}

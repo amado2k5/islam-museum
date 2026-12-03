@@ -2,8 +2,8 @@
 id: concept/namimah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/namimah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/namimah.md}
 ---
 ## Özet
 Dilbilimde dedikodu, insanlar arasında anlaşmazlık yaratmaya çalışmak, terminolojide ise konuşmacıdan diğerine bir tür yozlaşma biçiminde konuşmanın aktarılmasıdır. Hukukçulara göre, Kur'an, Sünnet ve uzlaşı tarafından yasaklanmış büyük bir günahtır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16201} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16202}
@@ -26,23 +26,23 @@ Birincisi: Ona inanmamak, çünkü dedikodu günahkârdır ve şahitlik etmez, A
 
 ## Şeyh Ömer Abdul Kafi'nin dersinden: Kur'an Yorumu (Bölüm 5)
 
-Şeyh, dedikoducu olmamalarını tavsiye eder, çünkü kimse dedikodu yapmayı sevmez ve dinleyicilerine konuşma yapan birini seven olup olmadığını sorar {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:16:30}.
+Şeyh, dedikoducu olmamalarını tavsiye eder, çünkü kimse dedikoduyu sevmez ve dinleyicilerine bu sözleri aktaran birini seven olup olmadığını sorar {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:16:30}.
 
-Şeyh, ofiste söylenen her şeyi dakikalar içinde yöneticiye aktaran ve ofisteki herkesin ona şüpheyle yaklaşmasına neden olan bir çalışanı tarif eder {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:17:00}.
+Şeyh, ofiste söylenen her şeyi dakikalar içinde yöneticiye ileden bir çalışanı anlatır ve bu da ofisteki herkesin ona karşı temkinli olmasına neden olur {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:17:00}.
 
-Şeyh, Musa'nın halkının yağmurun durmasından şikayet ettiğini, bu yüzden Tanrı'nın Musa'ya aralarında suyun inmesini engelleyen itaatsiz biri olduğunu ve suyun çıkana kadar (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:17:30} inmeyeceğini bildirdiğini rivayet eder.
+Şeyh, Musa'nın halkının yağmurun durmasından şikayet ettiğini, bu yüzden Tanrı'nın Musa'ya aralarında bir günahkar olduğunu, suyun inmesini engellediğini ve suyun akmasına kadar onu indirmeyeceğini anlatır (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:17:30}.
 
-Musa'nın, itaatsizin dışarı çıkmadığını, böylece gökyüzünün kapılarının suyla açıldığını tekrar ettiğini, şaşırdığını ve Rabbine suyun nasıl ineceğini sorduğunu, ancak itaatsizin çıkmadığını (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:18:00} diye tekrarladığını belirtir.
+Musa'nın günahkarın dışarı çıkmaması için tekrar ettiği ve gökyüzünün kapılarının suyla açıldığını, şaşırdığını ve Rabbine suyun nasıl ineceğini sordu, ancak günahkâr çıkmadı (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:18:00}.
 
-Tanrı'nın ona, adamın kendisiyle Rab'bi arasında tövbe ettiğini söylediğini söyler. Musa, tövbe edeni tanımak istedi ki ondan öğrenebilsin. Tanrı dedi ki, günahkarken onu gizledi ki tövbe ederken ortaya çıkarmasın. Dedikoduyu yasaklar, bu yüzden dedikoducu değildir (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:18:30}.
+Tanrı'nın ona, adamın kendisiyle Rab'bi arasında tövbe ettiğini söylediğini söyler. Musa, tövbe edeni tanımak istedi ki ondan öğrenebilsin. Tanrı dedi ki, günahkarken onu gizledi ki tövbe ederken ifşa etmesin, dedikoduyu yasaklıyor, dedikodu yapmıyor (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:18:30}.
 
-Şeyh, insanlara zarar vermek için kelimeler iletmenin ortadan kaldırılması gereken bir karakter olduğuna inanır ve bir inanan günah gördüğünde günahı nefret eder ve günahkarı bir kişi olarak nefret etmez {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:19:00}.
+Şeyh, insanlara zarar vermek için kelimeler iletmenin ortadan kaldırılması gereken bir karakter olduğuna inanır ve bir inanan günah gördüğünde günahtan nefret eder ve sahibini bir kişi olarak nefret etmez {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:19:00}.
 
 ## Şeyh Ömer Abdul Kafi'ye Öğreten Kişi: Değerli Din
 
-Şeyh, ve bu onun kişisel görüşüdür, herkese söyledikleri sorulur, bunun için bizim sorumlu tutulacağımızı fark edip etmediğini merak eder ve dedikodu yoluyla insanların arasında yayılan dedikodulardan bahseder ⁦(needs_source: الأمثلة)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:55:00}. Sa'd'ın hakkında yalan yayan herkese karşı dua ettiğini anlatır: Eğer doğruysa, onu ifşa et; yalan söylüyorsa bana ⁦(needs_source: تفاصيل الواقعة)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:40:00} ayetini göster.
+Şeyh, ve bu onun kişisel görüşüdür, herkesin ne dediğini sorduğunu ve tüm bunlardan sorumlu tutulacağımızı fark edip etmediğimizi merak ettiğine inanır ve konuşmanın insanlar arasında yarattığı dedikodulardan bahseder ⁦(needs_source: الأمثلة)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:55:00}. Rivayete göre, Sa'd, hakkında yalan yayan herkese karşı dua etti: Eğer doğruysa, açığa çıkar; yalan söylüyorsa bana onun hakkında bir ayet göster ⁦(needs_source: تفاصيل الواقعة)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:40:00}.
 
-Şeyh, kişisel görüşü olan ve iftira, alay ve çarpıtmanın kalbi yalnızca Tanrı'ya bağlayan sıkıntılar olduğuna inanır {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:39:30}.
+Şeyh, ve bu onun kişisel görüşüdür, iftira, alay ve çarpıtmanın kalbi yalnızca Tanrı'ya bağlayan sıkıntılar olduğuna inanır {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:39:30}.
 
 ## Şeyh Ömer Abdulkafi'nin dersindeki dedikodular
 Şeyh, alimlerimizin dili korumayı önerdiğini, dedikodu ve arkadan iğrenmenin akrabalar, komşular ve meslektaşlar arasında nefret ve kıskançlık doğurduğunu söylüyor. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:01:30}
@@ -56,3 +56,6 @@ Bir dinleyici, tartışmanın başkalarını yemek yapmak ve onları arkadan iğ
 
 ## Şeyh'in görüşü: Yokluğun hakkında konuşmak
 Şeyh, yokluğunda konuşanları kendisi için dua etmeye davet eder ve bu duaların yalvaranın iyi işleri arasında kaydedildiğini belirtir. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:26:30}
+
+## İslami İçerik Ansiklopedisi'nde
+Dedikodu kartı, insanların birbirlerine söylediklerini birbirleriyle yolsuz bırakacak şekilde aktarılması olarak tanımlanır. Ayrıca, konuşma, yazı, sembol veya jest yoluyla açığa çıkarılmak istemedikleri şeyleri ortaya koyar. Kınamasının Kur'an'da ve Peygamber'in dilinde belirtildiğini belirtir. {cite:islamenc 114/22505}

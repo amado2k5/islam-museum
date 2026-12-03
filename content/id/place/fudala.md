@@ -2,8 +2,21 @@
 id: place/fudala
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/fudala.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/fudala.md}
 ---
-## Ringkasan
-Fadala Marina terletak di tepi pantai dekat Salé, sekitar dua belas mil di selatan. Menurut Al-Idrissi, tempat ini menjual gandum, jelai, kacang fava, dan kacang arab. {cite:nuzhat-al-mushtaq-2002 p.239}
+
+## الخلاصة
+مرسى فضالة ميناء على ساحل المحيط الغربي قرب سلا، ترده المراكب من بلاد الأندلس وحائط البحر الجنوبي فيُحمل منه الحنطة والشعير والفول والحمص والغنم والمعز والبقر.
+
+## Lokasi dan latar
+ترد في نزهة المشتاق ضمن وصف سواحل المغرب على طريق المراكب، على اثني عشر ميلاً جنوب سلا وإلى جزائر الطير، وأربعين ميلاً شمال مرسى آنفا.
+
+## في النصوص
+يقول الإدريسي: «ومن مدينة سلا مع البحر الملح إلى جزائر الطير اثنا عشر ميلا ومنها في جهة الجنوب إلى مرسى فضالة اثنا عشر ميلا ومرسى فضالة ترده المراكب من بلاد الأندلس وحائط البحر الجنوبي فتحمل منها أوساقها طعاما حنطة وشعيرا وفولا وحمها وتحمل منها الغنم أيضا والمعز والبقر» {cite:nuzhat-al-mushtaq-2002 p. 239}.
+ويضيف: «ومن فضالة إلى مرسى آنفا أربعون ميلا وهو مرسى مقصود تأتي إليه المراكب وتحمل منه الحنطة والشعير ويتصل به في ناحية البر عمارات من البرابر من بني يدفر ودكال وغيرهما» {cite:nuzhat-al-mushtaq-2002 p. 240}.
+ويذكر أن مرسى فضالة «آخر سكناهم» لقبائل زناتة، وهو على البحر المحيط الغربي وبينهما وبين وادي أم ربيع ثلاث مراحل {cite:nuzhat-al-mushtaq-2002 p. 237}.
+
+## ملاحظات للمحققين
+- إحداثيات السجل ⁦(محمدية، المغرب)⁩ تتفق مع مرسى فضالة/فيدالة التاريخي على ساحل المحيط غرب سلا.

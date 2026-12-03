@@ -2,15 +2,15 @@
 id: event/sariyya-of-qutba-to-khatham
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/sariyya-of-qutba-to-khatham.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/sariyya-of-qutba-to-khatham.md}
 ---
 
 ## Özet
-Peygamber tarafından 9 Hicri yılının Safar'ında [[person/qutba-ibn-amir|Qutbah bin Emir bin Hudeyde]] Al-Ansari komutasında, [[group/khathum|Turbah {cite:mubarakpuri-raheeq ص426} yakınlarındaki Tabalah]] bölgesindeki Khath'mahallesine gönderilen bir birlik.
+Peygamber'in 9 Hicri yılında Safar'de gönderdiği bir baskın [[person/qutba-ibn-amir|Qutbah bin Amir bin Hudeyde]] El-Ansari, bir kabileye [[group/khathum|Khatham]] Torbah yakınlarındaki Tabala bölgesinde {cite:mubarakpuri-raheeq p. 426}.
 
-## Gizlilik haberi
-Qutbah, yirmi adamla on deveyle onları takip etmek üzere yola çıktı. Bir baskın düzenledi ve her iki taraftaki yaralılar artana kadar şiddetle savaştılar. Qutbah öldürülenleri öldürdü, Müslümanlar ise kutsamaları, kadınları ve istedikleri her şeyi Medine'ye sürdü {cite:mubarakpuri-raheeq ص426}.
+## Baskın
+Qutba, yirmi adamla on deveyle sırayla yola çıktı; baskını başlattılar ve şiddetle savaştılar, ta ki her iki taraftaki yaralıların sayısı artana kadar—Qutba öldürüldü—ve Müslümanlar sığırları, kadınları ve koyunları şehre sürdü {cite:mubarakpuri-raheeq p. 426}.
 
 ## Genç ziyaretçiler için
-Erken Ensar adamlarından biri olan Qutbah, yarısı deve, yarısı yaya olan küçük bir birliği yönetti ve adanın güneyinde şiddetle savaştılar ve şehre döndüler.
+Qutbah—en erken destekçilerden biri—yarısı develere binerek, yarısı yürüyerek küçük bir grup yönetti; yarımadanın güneyinde şiddetle savaştılar ve şehre döndüler.

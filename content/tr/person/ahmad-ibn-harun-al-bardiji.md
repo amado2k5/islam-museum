@@ -2,14 +2,17 @@
 id: person/ahmad-ibn-harun-al-bardiji
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/ahmad-ibn-harun-al-bardiji.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ahmad-ibn-harun-al-bardiji.md}
 ---
 ## Genel Bakış
-Ahmed ibn Harun ibn Ruh, Ebu Bekir el-Berdici, hadislerin güvenilir rivayetçilerinden biridir. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}. El-Zerkali, onun 301 Hicri yılında, yani 914 M.S. yılında öldüğünden bahseder, ancak doğum yılından bahsetmez {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}.
 
-## Biyografi
-Kökenleri Azerbaycan'ın kenarındaki Berdij'e dayanıyor, Bağdat'ta yaşadı ve orada öldü {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}.
+Ahmed ibn Harun ibn Ruh, Ebu Bekir el-Berdici, güvenilir hadis anlatıcılarından biriydi. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266} El-Zerkali, doğum yılını belirtmeden ölümünü 301 Hicri (914 M.S.) olarak belirler. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}
+
+## Biyografisi
+
+Kökeni Azerbaycan'ın uzak ucundaki Berdij'dendir ve Bağdat'ta yaşamış ve orada ölmüştür. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}
 
 ## Eserleri
-Bireysel isimler dahil olmak üzere, birkaç sahabe, takipçi, hadis sahabelerinin isimleri, toprakları ve onlar hakkında söylenenler hakkında el yazması biçiminde kitaplar yazdı {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}.
+
+"Al-Asma' al-Mufradah (el yazması) dahil olmak üzere, bazı Sahabeler, Müridler, Hadis Sahabeleri, toprakları ve onlardan rivayet edenlerin isimleri üzerine kitaplar yazdı. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 265-266}

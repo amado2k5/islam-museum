@@ -2,8 +2,22 @@
 id: place/gaeta
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/gaeta.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/gaeta.md}
 ---
-## Ringkasan
-Ghaita adalah kota besar dengan banyak pohon dan buah-buahan, dan memiliki pelabuhan Hassan Ma'moun di musim dingin, tempat kapal besar dan kecil dibangun. Menurut Al-Idrisi, kota ini berjarak sekitar seratus dua puluh mil dari Rouma. {cite:nuzhat-al-mushtaq-2002 p.756}
+
+## الخلاصة
+غيطة مدينة كبيرة القطر كثيرة الأهل، موضعها قرطيل منقطع عن البر، لها مرسى حسن مأمون مشتى تتحصن فيه العساكر ويُبنى فيه المراكب الكبار والصغار.
+
+## Lokasi dan latar
+ترد في نزهة المشتاق في وصف الطريق الساحلي من رومة إلى مدينة ريو على مجاز جزيرة صقلية، بعد طرجينة وقبل غرليان.
+
+## في النصوص
+يقول الإدريسي في الطريق: «فسن رومة إلى أسطونة ثلاثون ميلا ومن أسطونة إلى أنجة عشرة أميال وأنجة مرسى مستراح كثير الماء ومنه إلى جبل جرنجوا وبروى جرجير ويقال له قيطنة العرب وهو نهر كبير ثلاثون ميلا ومنه إلى مدينة طرجينة ستة أميال» {cite:nuzhat-al-mushtaq-2002 p. 756}.
+ثم: «فمن وادي رومة إلى طرجينة ستة وسبعون ميلا وطرجينة مدينة حسنة خصيبة عامرة آهلة ومرساها حرج لا خير فيه ومن طرجينة إلى مدينة غيطة أربعة وعشرون ميلا» {cite:nuzhat-al-mushtaq-2002 p. 756}.
+ويصف المدينة: «ومدينة غيطة مدينة كبيرة القطر كثيرة الأهل وموضعها قرطيل منقطع عن البر ولها مرسى حسن مأمون مشتى وهو يوجد في البر والبحر وتتحصن فيه العساكر وبه إنشاء المراكب الكبار والصغار. ومن مدينة غيطة إلى غرليان وهو موقع ساسة خمسة عشر ميلا» {cite:nuzhat-al-mushtaq-2002 p. 756}.
+
+## ملاحظات للمحققين
+- خلاصة السجل تقول إنها «تبعد عن رومة نحو مائة وعشرين ميلاً»؛ في نص الطريق يذكر المؤلف مراحل Rome→Astura 30 وAstura→Anja 10 وAnja→Gharjij 30 وGharjij→Targina 6 ثم Targina→Ghayta 24 ميلاً، ولا يذكر مائة وعشرين ميلاً في هذا الموضع — يحتاج الملخص إلى تصحيح أو توثيق.
+- إحداثيات السجل ⁦(Gaeta، إيطاليا)⁩ تتفق مع وصفها على قرطيل منقطع عن البر ومرسى محصّن.

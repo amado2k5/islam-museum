@@ -2,12 +2,11 @@
 id: screen/luwur-waktu-1999
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/screen/luwur-waktu-1999.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/screen/luwur-waktu-1999.md}
 ---
-
-## Ringkasan
-"Time Passage" adalah serial edukasi yang dirilis pada tahun 1999, diproduksi oleh Indonesia, disutradarai [[person/deddy-mizwar|oleh None]], [[person/aldisar-syafar|None]], and [[person/abdul-kadir|None]]. Aktor paling menonjol di sini [[person/deddy-mizwar|termasuk None]], None [[person/jourast-jordy|]], None [[person/zaskia-adya-mecca|, None]], [[person/aditya-novika|None, None]]. [[person/christy-jusung|]] Sebuah serial Ramadan Indonesia tentang dunia dan anak-anak yang menjelajahi waktu dan agama melalui mesin waktu dalam enam musim; salah satu drama keagamaan-ilmiah Indonesia paling awal dan yang paling terkenal selama beberapa generasi. {cite:wikidata} {cite:imdb}
+## Ikhtisar
+"Lower Wakto" adalah serial edukasi yang dirilis pada tahun 1999, diproduksi dan disutradarai di Indonesia [[person/deddy-mizwar|Tidak ada apa-apa]], [[person/aldisar-syafar|Tidak ada apa-apa]] و [[person/abdul-kadir|Tidak ada apa-apa]]. Di antara para pemain paling menonjol di dalamnya [[person/deddy-mizwar|Tidak ada apa-apa]], [[person/jourast-jordy|Tidak ada apa-apa]], [[person/zaskia-adya-mecca|Tidak ada, tidak ada]], [[person/aditya-novika|Tidak ada apa-apa]] و [[person/christy-jusung|Tidak ada apa-apa]]. Sebuah serial Indonesia tentang Ramadan menceritakan kisah seorang ilmuwan dan anak-anak yang menjelajahi waktu dan agama melalui mesin waktu yang berlangsung selama enam musim; salah satu drama ilmiah keagamaan Indonesia pertama dan paling terkenal dalam satu generasi. {cite:wikidata} {cite:imdb}
 
 ## Konteks dan penerimaan
-Karya ini terdaftar dalam indeks aula pameran beserta data dan tautan eksternalnya.
+Karya ini tercantum dalam indeks ruang proyeksi beserta data dan tautan eksternalnya.

@@ -2,11 +2,11 @@
 id: person/diya-al-din-al-muradi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/diya-al-din-al-muradi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/diya-al-din-al-muradi.md}
 ---
 ## Özet
-Diya'al-Din al-Muradi, imam, ezberci, titiz, doğrulayıcı, kesin, münzevi ve dindar Şeyh al-Nawawi; el-Nawawi, Tebakat İbn al-Salah'ta ekinde onu anmış ve şöyle demiştir: Onun zamanında onun gibi birini hiç görmedim. Hadisleri, ilimlerini anlamada ve özellikle iki Sahih kitabını büyük bir dikkatle ve dilbilgisi, fıkıh ve Sufiler bilgisi konusunda mükemmel bir çalışmayla doğrulamada yetenekliydi. {cite:shadharat-dhahab}
+Diya al-Din al-Muradi, imam, titiz, kesin ezberleyici, öğretmen, zahi — Şeyh al-Nawawi; el-Nawawi, İbn al-Salah'ın baskısına yaptığı eklemelerde ondan bahsetti: 'Gözlerim onun gibi bir şeyi kendi zamanında hiç görmedi; hadisleri ve illerini anlamada, özellikle iki Sahih'i büyük bir özenle doğrulamada yetenekliydi — ayrıca kurallar, fıkıh ve Sufilerin mitleri konusunda da yetenekliydi ve her ikisinde de usta bir konuşmacıydı.' {cite:shadharat-dhahab}
 
-## Nükleerin Dostluğu
-O, iyi eğitimli gerçeklerin yollarını arayanlar arasındaydı. Yaklaşık on yıl boyunca ona eşlik ettim ve ondan hiç hoşlanmayan bir şey görmedim; cömertti ve kuruluşuna layık yüksek bir konumdaydı. Müslümanlara olan şefkati ve onlara verdiği öğütler ise aralarında nadirdi. {cite:shadharat-dhahab}
+## Al-Nawawi Şirketi
+'Benim için, gerçeklik yollarında büyük yolcular arasında, mükemmel bir öğretmendi; Yaklaşık on yıl boyunca ona eşlik ettim ve ondan hiç hoşlanmayan bir şey görmedim. Nazikçe, mümkün olduğunca yüksek bir konumda bulundu ve Müslümanların merhameti ve samimi tavsiyesiyle az sayıda lideri vardı.' {cite:shadharat-dhahab}

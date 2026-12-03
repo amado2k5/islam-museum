@@ -2,15 +2,15 @@
 id: person/tawwaf-ibn-ghallaq
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/tawwaf-ibn-ghallaq.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/tawwaf-ibn-ghallaq.md}
 ---
 ## Ringkasan
-Tawaf ibn Ghalaq adalah salah satu pemimpin [[group/khawarij|mereka yang pergi]] ke [[place/basra|Basra]], menurut biografinya dalam edisi pertama 'Al-A'lam'. {cite:alam-zirikli-1927-v2 p. 52} Al-Zarkali menggambarkannya sebagai pemberani, saleh, dan saleh, seperti yang digambarkan Al-Zarkali. {cite:alam-zirikli-1927-v2 p. 52}
+Tawaf bin Ghalaq adalah salah satu pemimpin pemberontak ([[group/khawarij|Kharijit]]) dalam [[place/basra|Basra]], menurut partisipasinya dalam edisi pertama Al-Alam. {cite:alam-zirikli-1927-v2 p. 52} Al-Zarkili menggambarkannya sebagai pemberani, religius, dan teliti—deskripsi yang juga digambarkan oleh Al-Zarkili sendiri. {cite:alam-zirikli-1927-v2 p. 52}
 
-## Kepergiannya dan Kematian
-Al-Zarkali menyebutkan bahwa ia melawan [[person/ubayd-allah-ibn-ziyad|Ubayd Allah ibn Ziyad]] bersama tujuh puluh orang dari Banu Abd al-Qays. Ubayd Allah mengirim seseorang untuk melawannya, sehingga ia berhasil mengelilingi dan masuk ke Basra. Rakyatnya melawannya bersama para prajurit, dan banyak sahabatnya terbunuh, lalu ia dibunuh dan disalibkan. {cite:alam-zirikli-1927-v2 p. 52}
+## Pemberontakan dan Kematian
+Al-Zarqali mengatakan bahwa dia memelaknya [[person/ubayd-allah-ibn-ziyad|Ubayd Allah bin Ziyad]] Dengan tujuh puluh orang dari Abd al-Qais, Ubayd Allah mengirim pasukan melawannya, yang dikalahkan Al-Tuwaf dan memasuki Basra; rakyatnya melawannya bersama pasukan, membunuh sebagian besar pasukannya, serta membunuh dan menyalibkannya. {cite:alam-zirikli-1927-v2 p. 52}
 
 ## Apa yang tidak disebutkan di sini
-Tahun kemunculannya di awal biografi tidak dibaca dengan jelas dalam teks fotonik, dan tidak disebutkan di sini dalam sekte lain atau buku sejarah tentang dirinya.
+Tahun pendakiannya di pintu masuk tidak jelas dalam OCR, dan apa yang dikatakan tanggal serta ajaran sesat tentang dirinya tidak disebutkan di sini.

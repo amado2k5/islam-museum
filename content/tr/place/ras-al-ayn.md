@@ -2,14 +2,14 @@
 id: place/ras-al-ayn
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/place/ras-al-ayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/ras-al-ayn.md}
 ---
-## Özet
-Ras al-Ayn, diğer adıyla Ayn al-Wardah, Habur Nehri üzerindeki Cezire bölgesinin şehirlerinden biridir. {cite:futuh-buldan-maarif-1407} [[place/jazira|Cezire bölgesinin bir parçasıdır]]. Ayrıca [[event/conquest-of-ras-al-ayn|Ras al-Ayn'ın fethine de bakınız]].
+## Genel Bakış
+Ras Al Ain, Gül Kaynağı, adanın Khabur Nehri üzerindeki şehirlerinden biridir. {cite:futuh-buldan-maarif-1407} Bir parçasıdır [[place/jazira|El Cezire]]. bak [[event/conquest-of-ras-al-ayn|Gözün başını açmak]].
 
 ## Al-Fath
-Şehir, İyad ibn Ghanm'a direndi. [[person/umayr-ibn-sad|Umeyr ibn Sa'd]], Aradat'ta şiddetli bir savaşın ardından şehri zorla ele geçirdi. Daha sonra, toprakların kendilerine ait kalması ve kişi başı dört dinar vergi ödemeleri şartıyla, şehir sakinleriyle barış yaptı. Kadınları ve çocukları esir alınmadı ve onlara, "Size hiçbir zarar gelmeyecek, bana gelin" diyerek, onları güvende tuttu. {cite:futuh-buldan-maarif-1407}
+Şehir Iyad bin Ghanem'e direndi. [[person/umayr-ibn-sad|Umair bin Saad]] Şiddetli çatışmalardan sonra mancınıklarla (Aradat) burayı zorla işgal ettiler. Sonra halkla barış yapıldı; ancak toprak onlara ait olacaktı ve başlarına dört dinar 'kısa' vergi konuldu. Kadınları ve çocukları yakalanmadı ve güvenlik garantisi olarak onlara "Zarar yok, bana gelin, bana gelin" diye bağırdı. {cite:futuh-buldan-maarif-1407}
 
-## Açıldıktan sonra
-Bazı sakinleri kaçtı, bu yüzden Müslümanlar onların topraklarını bir hibe karşılığında ekip biçtiler. {cite:futuh-buldan-maarif-1407}
+## Fetih sonrası
+Bazı sakinler ayrıldı ve Müslümanlar topraklarında çalışmaya ve arazi bağışlarıyla onları ekileyerek işlemeye başladılar. {cite:futuh-buldan-maarif-1407}

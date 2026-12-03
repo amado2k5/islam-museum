@@ -2,11 +2,11 @@
 id: concept/canon-unnatural-things-and-the-pulse
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/canon-unnatural-things-and-the-pulse.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/canon-unnatural-things-and-the-pulse.md}
 ---
 ## Özet
-On dokuzuncu bölümde, nabzın son bölümünde, İbn Sina doğa karşıtı şeylerin nabız formuna {cite:canon-ibn-sina-print-v1 p.182} dönüşme yöntemlerini özetler.
+Nabız üzerine on dokuzuncu ve son bölümde, İbn Sünnet doğaya aykırı şeylerin nabzın şeklini nasıl değiştirdiğini özetler {cite:canon-ibn-sina-print-v1 p.182}.
 
 ## Üç yol
-Nabızdaki bu değişiklikler ya her ruh halinin bildiği kötü ruh hali nedeniyle meydana gelir; ya da nabzın farklı hale gelmesi için zorla bastırılır; basınç çok yoğun olsa bile, düzensiz veya ağırlıksız olsa bile, tümör olsun ya da olmasın, fiziksel bolluğun şişliği olur; ya da nabız zayıfladığında, örneğin şiddetli ağrı ve şiddetli psikolojik ağrı {cite:canon-ibn-sina-print-v1 p.182} şeklinde kuvvet uygulandığında ortaya çıkar.
+Bu şeyler nabzı üç yoldan biriyle değiştirir: her ruh halinin nabzının önceden bilindiği kötü ruh hali nedeniyle; kuvvete baskı yaparak nabzı düzensiz hale getirir; ve basınç düzensiz ve ölçüsüz çok büyükse, basınç şişmiş olsun ya da olmasın, maddi fazlalık olur; ya da gücü çözerek, nabız zayıflar, şiddetli ağrı ve şiddetle çözülen psikolojik ağrı gibi {cite:canon-ibn-sina-print-v1 p.182}.

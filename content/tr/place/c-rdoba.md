@@ -2,8 +2,8 @@
 id: place/c-rdoba
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/place/c-rdoba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/c-rdoba.md}
 ---
 ## Yaqut'un ülkeler sözlüğünde
 Yaqub, ismi ilk harfte 'dma', ikinci harfte 'sukun' ve 'ta' harfinde 'dama' ile verir. Kelimenin yabancı ve Roma kökenli olduğu düşünülür ve Arapça'nın da ona bir yer verdiği belirtilir: 'Cordoba'dan gelmiş olabilir, bu da vahşi kaçış anlamına gelir ve Asma'i'yi 'Qartabibo' ifadesinde birini fırlatmak anlamına gelir. {cite:mujam-al-buldan-sader-1995 4 p.324} Endülüs'te, ülkenin merkezinde büyük bir şehir olarak tanımlanır ve krallarının merkezi ile başkenti olmuştur; Emevi kralları burada yaşamış ve burayı çiftçilerin madeni ve bölgenin soylularının kaynağı olarak adlandırmaktadır. Denize beş gün uzaklıktadır. {cite:mujam-al-buldan-sader-1995 4 p.324}

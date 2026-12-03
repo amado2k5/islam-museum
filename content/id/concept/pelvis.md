@@ -2,11 +2,11 @@
 id: concept/pelvis
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/pelvis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/pelvis.md}
 ---
 ## Ringkasan
-Di sakrum, terdapat dua tulang yang terhubung ke kanan dan kiri di tengah oleh sendi pengikat, yang berfungsi sebagai fondasi bagi semua tulang atas dan pembawa tulang bawah {cite:canon-ibn-sina-print-v1 p.57}.
+Di sakrum, terdapat dua tulang, kanan dan kiri, yang dihubungkan di tengah oleh sendi tetap; keduanya membentuk dasar semua tulang atas dan membawa serta meluas ke tulang bawah {cite:canon-ibn-sina-print-v1 p.57}.
 
 ## Bagian-bagiannya
-Masing-masing dari dua tulang dibagi menjadi empat bagian: sisi lateral disebut iliak dan tulang samping; selanjutnya bagian depan adalah tulang pubis; setelah bagian belakang adalah pinggul; dan di bawah sisi bawah medial adalah tulang paha kanan karena terdapat kepala cembung femur {cite:canon-ibn-sina-print-v1 pp.57-58}. Di atas tulang ini terdapat organ terhormat seperti kandung kemih, rahim, pembuluh sperma pria, dan {cite:canon-ibn-sina-print-v1 p.58}.
+Masing-masing dari dua tulang tersebut dibagi menjadi empat bagian. Bagian yang menghadap ke luar disebut tulang kolateral; bagian depan adalah tulang pubis; bagian posterior adalah iskium; dan bagian bawah serta dalam adalah rongga femoral, karena bagian ini membawa rongga tempat kepala femur cembung masuk {cite:canon-ibn-sina-print-v1 pp.57-58}. Di tulang ini terdapat organ mulia seperti kandung kemih, rahim, pembuluh darah pada pria, dan anus {cite:canon-ibn-sina-print-v1 p.58}.

@@ -2,13 +2,13 @@
 id: event/abu-hammu-tlemcen-760
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/abu-hammu-tlemcen-760.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/abu-hammu-tlemcen-760.md}
 ---
-## Özet
-İbn Haldun, Sultan Ebu Anan el-Marini 759 Hicri'de öldüğünde, [[person/abu-hammu-musa-ii|Ebu Hamu Musa bin Yusuf]]'un krallığını geri alma kararlılığının daha da güçlendiğini anlatır. {cite:tarikh-ibn-khaldun-ibar}
+## Genel Bakış
+İbn Haldun, Sultan Ebu Aynan el-Marini 759 Hicri yılında öldüğünde [[person/abu-hammu-musa-ii|Ebu Hamu Musa bin Yusuf]] Krallığını geri almak için güçlendi. {cite:tarikh-ibn-khaldun-ibar}
 
-## Kurtuluş
-Dawauda ve Zoghba onu Tunus'tan Tlemcen'e taşıdı; burada Banu Marin taburları vardı. Orada üç gün kaldılar, ardından dördüncü günün sabahı, yani 760 Hile yılının 8 Rabi'al-Awwal Çarşamba günü şehri bastılar. Kraliyet sarayını işgal etti, halifeliğe bağlılık yemini etti ve Banu Marin'i krallığının eyaletlerinden kovdu. {cite:tarikh-ibn-khaldun-ibar}
+## Kurtarma
+Al-Dweida ve Al-Zaghba onu Tunus'tan Tlemcen'e taşıdı; burada Banu Al-Marin'in taburları vardı. Üç gün boyunca kuşattı, ardından dördüncü günün sabahı, Çarşamba günü, 8 Rabi'al-Awwal 760 H.A. Sarayı ele geçirdi, bağlılık yemini etti ve Banu Marin'i krallığının şehirlerinden kovdu. {cite:tarikh-ibn-khaldun-ibar}
 
-Gregoryen tarihe dönüşüm türetilmiştir. Tarihi doğrulamak için ek bir kaynak gereklidir.
+Gregoryen takvime geçiş türetilmiştir. Tarihi doğrulamak için ek bir kaynağa ihtiyaç vardır.

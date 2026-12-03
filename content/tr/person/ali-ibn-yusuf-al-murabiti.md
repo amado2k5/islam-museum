@@ -2,23 +2,26 @@
 id: person/ali-ibn-yusuf-al-murabiti
 lang: tr
 source_lang: ar
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-4-mt, source: "content/ar/person/ali-ibn-yusuf-al-murabiti.md"}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ali-ibn-yusuf-al-murabiti.md}
 ---
 ## Özet
-Ali b. Yusuf b. Taşfin, babası Yusuf b. Taşfin'den sonra Mürabıtların emiridir. {cite:tarikh-ibn-khaldun-ibar p.1669}
+Ali ibn Yusuf ibn Tashfin, babası Yusuf ibn Tashfin'den sonra Almoravidlerin komutanı. {cite:tarikh-ibn-khaldun-ibar p.1669}
 
-## İbn Tumert ile Karşılaşması
-İbn Tumert onunla Cuma günü Merakeş'teki camide karşılaştı, onu öğüt verip sert sözlerle uyardı. Yıldız bilimci Malik b. Vuheyb el-Cezzâ ona "kıran sahibinin" geleceğini müjdelemişti; İbn Tumert onu aradı ama bulamadı. {cite:tarikh-ibn-khaldun-ibar p.1669}
+## İbn Tomart ile görüşmesi
+İbn Tumart Cuma günü Marakeş'teki camide onu karşıladı, azarladı ve sert konuştu. Yıldızların eşi olan Malik ibn Wahibal-Jaza', Kur'an'ın yazarından ona müjdeler vermişti, bu yüzden İbn Tumart onu istedi ama kaçırdı. {cite:tarikh-ibn-khaldun-ibar p.1669}
 
-## Araştırmacılar için notlar
-- Bilgiler yalnızca İbn Haldun'dan gelmektedir; ek bir kaynağa ihtiyaç duyar.
+## Araştırmacılar İçin Notlar
+- Bilgi yalnızca İbn Haldun'dan alınmıştır; ek kaynak gerekmektedir.
 
-## Ez-Zirikli'deki Kaydı
-Ez-Zirikli, Ali b. Yusuf b. Taşfin el-Lemtuni, Ebu'l-Hasan'ın kaydında onu Merakeş'in Emiru'l-Müslimin'i ve Mürabıt devletinin ikinci hükümdarı olarak niteler; hayatını hicri 477-537 (miladi 1084-1143) arasına yerleştirir. {cite:al-aalam vol. 5 p. 33} Sebte'de doğduğunu, babasının hicri 500'deki ölümünden sonra, onun vasiyeti üzerine Merakeş'te biat edildiğini söyler. {cite:al-aalam vol. 5 p. 33} Sellavi'den naklen babasının sahip olmadığı topraklara sahip olduğunu ve işlerinde babasının yolunu izlediğini; İbn Hallikan'dan naklen ise halim, vakarlı, salih ve adil olduğunu aktarır. {cite:al-aalam vol. 5 p. 33}
+## Medyadaki çevirisi
+El-Zarkali, Ali ibn Yusuf ibn Taşfin el-Lamtuni, Ebu el-Hasan olarak çevirir ve onu Marakeş'teki Müslümanların prensi ve Almoravid hanedanının ikinci kralı olarak tanımlar. Hayatını 477 ile 537 Hicri yılları arasına, yani 1084 ile 1143 yılları arasında tarihlendirir. {cite:al-aalam vol. 5 p. 33} Ceuta'da doğduğunu ve babasının ölümünden sonra, 500 Hicri'de, kendi antlaşması altında, Marakeş'te bağlılık yemini ettiğini söylüyor. {cite:al-aalam vol. 5 p. 33} El-Selavi'den rivayete göre, babasının yönetmediği bir toprak yönetti ve işlerinde babasının yolunu izledi; İbn Hallikan'dan ise hoşgörülü, onurlu, doğru ve adil olduğunu söyler. {cite:al-aalam vol. 5 p. 33}
 
-## Endülüs Seferleri ve Hükümdarlığının Sonu
-Ez-Zirikli, hicri 503'te cihat için Endülüs'e geçtiğini, Sebte'den yüz binden fazla atlıdan oluşan ordularla denizi aşıp Kurtuba'ya kadar vardığını, sonra Talamut, Mecrit, Vadi'l-Hicara ve Toledo bölgesinde yirmi yedi kaleyi aldığını, ardından döndüğünü anlatır. {cite:al-aalam vol. 5 p. 33} Onun zamanında, Mehdi lakabıyla anılan Muhammed b. Abdullah, yani İbn Tumert ortaya çıktı; o bu fitneyi bastıramadı, işleri karıştı ve Merakeş'te üzüntüden öldü, ancak ölüm haberi üç ay boyunca duyurulmadı. {cite:al-aalam vol. 5 p. 33} Ez-Zirikli saltanat süresini 36 yıl yedi ay olarak verir. {cite:al-aalam vol. 5 p. 33}
+## Endülüs'teki cihadı ve ilişkisinin sonu
+Al-Zarkali, 503 H. yılında savaşçı olarak Endülüs'e gittiğini, Ceuta'dan yüz binden fazla süvariyle denizi geçip Cordoba'ya ulaştığını, ardından Talmud, Misrat, Taşlar Vadisi ve Toledo bölgesinden 27 kaleyi fethettikten sonra geri döndüğünü belirtir. {cite:al-aalam vol. 5 p. 33} Günlerinde, Al-Mahdi lakabıyla bilinen Muhammed bin Abdullah, yani İbn Tumart ortaya çıktı, ancak ayartmayı reddedemedi ve işleri istikrarsızlaştı. Marakeş'te kederle öldü ve ölüm haberi üç ay sonra duyuruldu. {cite:al-aalam vol. 5 p. 33} Tahta geçme süresi 36 yıl yedi aydır. {cite:al-aalam vol. 5 p. 33}
 
-## Şezeratü'z-Zeheb'de
-İbn İmad onu, Ez-Zirikli'nin de ölümünü belirlediği hicri 537 olaylarında anar; ona Emiru'l-Müslimin ve Mağrib sahibi diyerek adaleti, dini, ibadeti ve iyi niyeti benimseyip ibadet ehline büyük önem verdiğini söyler. {cite:shadharat-dhahab vol. 6 p. 188-189} "el-İber"e dayanarak, İbn Tumert'in ona karşı ayaklandığını, sonra yoldaşı Abdülmümin'in de öyle yaptığını, Recep ayında altmış bir yaşında öldüğünü ve yerine oğlu Taşfin'in geçtiğini nakleder. {cite:shadharat-dhahab vol. 6 p. 189} İbnü'l-Ehdel'den naklen, ilim ve amelde hidayet önderlerinden olduğunu aktarır. {cite:shadharat-dhahab vol. 6 p. 189}
+## Altın parçalarında
+İbn al-İmad, 537 Hicri yılındaki olaylarda, yani el-Zerkali'nin ölümünü tarih ettiği yılda, onu adalet, dindarlık, bağlılık, iyi bağlılık ve ibadet edenlere karşı büyük özveriyle tanınan Müslümanların Komutanı, Mağrip'in yöneticisi olarak tanımlar. {cite:shadharat-dhahab vol. 6 p. 188-189} 'Al-Ibar'dan alıntı yaparak, İbn Tumart'ın ona atladığını, ardından yoldaşı Abd al-Mu'min'in üzerine atladığını ve Rajab'da altmış bir yaşında öldüğünü, ardından oğlu Taşfin'in tahtı devraldığını söyler. {cite:shadharat-dhahab vol. 6 p. 189} İbn el-Ahdal'dan rivayet edilir ki, bilgi ve uygulamada önde gelen rehberlerden biriydi. {cite:shadharat-dhahab vol. 6 p. 189}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, Ebu el-Hasan Ali ibn Yusuf ibn Taşfin'i Berberi sultanı, Almoravidlerin kralı ve Mağrip'in hükümdarı olarak tanımlar. Kartta, 477 yılında doğduğu ve 500 Hicri'de babasının yerine geçtiği belirtilir. Cesur, mücadele eden, adil ve alimlere saygı duyan biri olarak tanımlanır ve ölümünü 537 yılına tarihlendirir {cite:islamenc 108/10337}.

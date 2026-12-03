@@ -2,15 +2,14 @@
 id: person/atika-bint-abd-al-muttalib
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/atika-bint-abd-al-muttalib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/atika-bint-abd-al-muttalib.md}
 ---
 
 ## Özet
-[[person/atika-bint-abd-al-muttalib|Peygamber]]'in [[person/abd-al-muttalib|teyzesi Atikah]] bint [[person/muhammad|Abdul Muttalib]], Peygamber'in eşi Um Salamah'[[person/umm-salama|ın babası Ebu Umeyye bin el-Muğira]]'nın eşiydi. Ondan bir akrabası Abdullah ve ondan başkaları vardı {cite:ibn-hajar-isaba p.1921}.
+[[person/atika-bint-abd-al-muttalib|Attika]] Suçlu [[person/abd-al-muttalib|Abd El, Muttalib]], teyze [[person/muhammad|Peygamber]]; O, babası Ebu Umeyye bin el-Muğira'nın eşiydi [[person/umm-salama|Um Salama]] Peygamber'in eşi ve ona bir akraba Abdullah ve diğerlerini doğurdu {cite:ibn-hajar-isaba p. 1921}.
 
-## Badr'dan Önceki Vizyon
-İbn İshak biyografide, Attika'nın Damdam bin Amr Ebu Sufyan'ın gelişinden üç gece önce El-Abtah'ta deve üzerinde duran bir adamı gördüğünü ve "Ey hain insanları, üç parçalı savaşınız için acele edin" dediğini belirtmiştir. Rüyasında Atikah'ın dağın tepesinden bir taş alıp gönderdiğini gördü, ancak reddetti. Kureyşler arasında sadece bazıları girdi {cite:ibn-hajar-isaba p.1921}. Hikayede, Ebu Cahl Abbas'ı reddetti, sonra Damdam Kureyş'i seferber etmeye geldi ve onlar [[event/battle-of-badr|Badir]] 'a gittiler {cite:ibn-hajar-isaba p.1921}.
+## Badr'dan Önceki Rüya
+İbn İshaq biyografide, Damdam bin Amr'in gelişinden üç gece önce Atiqa'nın, devenin yanında devenin sırtında duran bir adamın "Ey hainin evi, üçte savaşa git!" diye bağırdığını anlatır. Rüyasında, bir taş alıp dağ zirvesinden attı, taş kırıldı — Kureyş'in ne evi ne de evi kalmamıştı, ama bir kısmı içeri girdi {cite:ibn-hajar-isaba p. 1921}. Hikayede, Ebu Jahl Abbas'ı azarladı; sonra Damdam, Kureyş'in coşkusuyla geldi ve birlikte [[event/battle-of-badr|Badr]] {cite:ibn-hajar-isaba p. 1921}.
 
 ## Müslüman oldun mu?
-
