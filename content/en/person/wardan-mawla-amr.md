@@ -2,15 +2,16 @@
 id: person/wardan-mawla-amr
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/wardan-mawla-amr.md}
 ---
 ## Overview
-Wardan, client of Amr ibn al-As, lord of the market of Wardan in Egypt {cite:futuh-buldan-maarif-1407 p.304}.
+Wardan, pelanggan Amr ibn al-As, penguasa pasar Wardan di Mesir {cite:futuh-buldan-maarif-1407 p.304}.
 
-## In the conquests
-al-Baladhuri reports that it is said he was the one sent to the villages of the lower land in place of Utba ibn Amir. Mu'awiya wrote to him that he should add a qirat on every Copt, and he replied: how can I add when their covenant says that no addition shall be made to them? The data links him with the account of [[event/four-lieutenants-egypt|the four commanders of Amr in Egypt]] {cite:futuh-buldan-maarif-1407 p.304}.
+## Dalam penaklukan
+Al-Baladhuri menceritakan bahwa dialah yang dikirim ke desa-desa di tanah rendah, bukan Utbah ibn Amir. Muawiya menulis kepadanya untuk menambahkan qarat ke setiap Koptik, dan ia menjawab: Bagaimana saya bisa menambahkannya ketika perjanjian mereka mengatakan itu tidak ditambahkan ke mereka? Data tersebut menghubungkannya dengan narasi [[event/four-lieutenants-egypt|Empat pemimpin Amr di Mesir]] {cite:futuh-buldan-maarif-1407 p.304}.
 
-## The story of the food
-al-Mas'udi reports that Mu'awiya was wary of him in the trick of the food. He ordered that Amr's clients be fed so that they would stand, and that his own clients sit in their place; then, when the door was closed, Amr was to be given the choice between his allegiance and his death. Amr asked that he be allowed to consult Wardan {cite:muruj-al-dhahab p.691}.
+## Cerita Makanan
+Al-Mas'udi menyebutkan bahwa Muawiya waspada terhadapnya dalam menipu makanan. Ia memerintahkan agar klien Amr diberi makan untuk berdiri dan kliennya duduk di tempat mereka; kemudian, ketika pintu ditutup, Umar diberi pilihan antara kesetiaan dan kematian. Amr meminta izin untuk berkonsultasi dengan Wardan {cite:muruj-al-dhahab p.691}.
 
-These are reports transmitted by the sources, and they need an additional source.
+Ini adalah laporan yang dilaporkan oleh sumber, dan sumber tambahan diperlukan.

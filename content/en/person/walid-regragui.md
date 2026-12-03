@@ -2,43 +2,44 @@
 id: person/walid-regragui
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/walid-regragui.md}
 ---
 
 # Walid Regragui
 
 ## Summary
 
-Walid Regragui is a Moroccan football manager and former player who was born in Corbeil-Essonnes, France, on 23 September 1975.{cite:wikipedia-walid-regragui-en}{cite:wikipedia-walid-regragui-ar}
-His full name is given as Hoalid Regragui.{cite:wikipedia-walid-regragui-en}
-As head coach of Morocco he led the team to the semi-finals of the 2022 FIFA World Cup — the first African and Arab team to reach that stage — and to the 2025 Africa Cup of Nations title.{cite:wikipedia-walid-regragui-en}
+Walid Regragui adalah pelatih sepak bola dan mantan pemain Maroko, lahir di Courbay-Essonne, Prancis, pada 23 September 1975.{cite:wikipedia-walid-regragui-ar}{cite:wikipedia-walid-regragui-en}
+Artikel berbahasa Inggris menyebutkan nama lengkapnya sebagai "Hoalid Regragui."{cite:wikipedia-walid-regragui-en}
+Ia melatih tim nasional Maroko hingga ke semifinal Piala Dunia 2022 — tim Afrika dan Arab pertama yang mencapai tahap ini — dan meraih gelar Piala Afrika 2025.{cite:wikipedia-walid-regragui-en}
 
-## Early life
+## Masa kecilnya
 
-Regragui was born in Corbeil-Essonnes, a commune on the Seine in the southern suburbs of Paris.{cite:wikipedia-walid-regragui-ar}
-The Arabic article records that he grew up in the Montconseil district in a Moroccan family originating from Fnideq in northern Morocco.{cite:wikipedia-walid-regragui-ar}
+Regragui lahir di komune Courbay-Essonne, yang terletak di Sungai Seine di pinggiran selatan Paris.{cite:wikipedia-walid-regragui-ar}
+Ia tumbuh besar di lingkungan Montconsay dalam keluarga Maroko yang berasal dari kota Fnideq di Maroko utara.{cite:wikipedia-walid-regragui-ar}
 
-## Playing career
+## Karier bermainnya
 
-Regragui played as a right-back, beginning at Racing Paris and Toulouse before three seasons at Ajaccio, where he won the Ligue 2 title and was named the division's best defender.{cite:wikipedia-walid-regragui-en}{cite:wikipedia-walid-regragui-ar}
-He later played for Racing Santander in Spain, Dijon and Grenoble in France, and Moghreb Tétouan in Morocco.{cite:wikipedia-walid-regragui-en}
-For Morocco he won 44 caps and was a runner-up at the 2004 Africa Cup of Nations, where he was named in the team of the tournament.{cite:wikipedia-walid-regragui-en}
+Regragui bermain sebagai bek kanan dan memulai karier di Racing Paris dan Toulouse tiga musim lalu bersama Ajaccio, di mana ia memenangkan gelar Ligue 2 Prancis dan dinobatkan sebagai bek terbaik di sana.{cite:wikipedia-walid-regragui-en}{cite:wikipedia-walid-regragui-ar}
+Ia kemudian bermain untuk Racing Santander di Spanyol, Dijon dan Grenoble di Prancis, serta Moghreb Tétouan di Maroko.{cite:wikipedia-walid-regragui-en}
+Ia mewakili Maroko dalam 44 pertandingan internasional, finis sebagai runner-up di Piala Afrika 2004, dan terpilih untuk skuad turnamen tersebut.{cite:wikipedia-walid-regragui-en}
 
-## Managerial career
+## Karier kepelatihannya
 
-After working as Morocco's assistant coach, Regragui took charge of FUS Rabat in 2014, winning the Moroccan Throne Cup in his first season and the Botola in 2015–16, the club's first league title.{cite:wikipedia-walid-regragui-en}{cite:wikipedia-walid-regragui-ar}
-He won the Qatar Stars League with Al-Duhail in 2019–20, then joined Wydad AC in 2021 and won both the Botola and the CAF Champions League in 2021–22.{cite:wikipedia-walid-regragui-en}
-Appointed Morocco's head coach on 31 August 2022, weeks before the World Cup, he led the team to fourth place in Qatar, made Morocco the first African nation to qualify for the 2026 World Cup, and won the 2025 Africa Cup of Nations on home soil before resigning on 5 March 2026.{cite:wikipedia-walid-regragui-en}
-He was named CAF Coach of the Year for 2023.{cite:wikipedia-walid-regragui-ar}
+Regragui bekerja sebagai asisten pelatih tim nasional Maroko, kemudian mengambil alih sebagai pelatih Fath Rabat pada 2014, memenangkan Piala Tahta pada musim pertamanya dan liga Maroko pada 2015–16, yang merupakan gelar liga pertama klub tersebut.{cite:wikipedia-walid-regragui-en}{cite:wikipedia-walid-regragui-ar}
+Ia memenangkan liga Qatar bersama Al-Duhail pada musim 2019–20, lalu melatih Wydad Athletic Club sejak 2021, memenangkan Liga Maroko dan Liga Champions CAF 2021–22 bersama mereka.{cite:wikipedia-walid-regragui-en}
+Ia diangkat sebagai pelatih tim nasional Maroko pada 31 Agustus 2022, beberapa minggu sebelum Piala Dunia, membawa Maroko meraih posisi keempat di Qatar, menjadikan Maroko tim Afrika pertama yang lolos ke Piala Dunia 2026, dan memenangkan Piala Afrika 2025 di tanah Maroko sebelum mengundurkan diri pada 5 Maret 2026.{cite:wikipedia-walid-regragui-en}
+Ia dinobatkan sebagai pelatih terbaik di Afrika untuk tahun 2023.{cite:wikipedia-walid-regragui-ar}
 
-## Positions and criticism
+## Posisi dan Kritik
 
-This section presents the positions found in the sources; it is not a verdict by the museum.
-Neither article states Regragui's religion: the English article has no personal-life section, and the Arabic article's infobox has no religion field and its text makes no statement.{cite:wikipedia-walid-regragui-en}{cite:wikipedia-walid-regragui-ar}
-Unsourced Arabic web pages of the "what is his religion" genre describe him as a Sunni Muslim, resting on his Moroccan upbringing and on his televised prostrations of gratitude at the 2022 World Cup; those pages copy one another and name no source, and upbringing and public practice are not attestations of a school.{cite:wikipedia-walid-regragui-ar}
-As no source names a faith or a school for him personally under the museum's two-source rule, his faith is recorded in the museum's data as unknown.{cite:wikipedia-walid-regragui-en}{cite:wikipedia-walid-regragui-ar}
+Bagian ini menyajikan berbagai situasi seperti yang dilaporkan dalam sumber dan bukan penilaian museum.
+Tidak ada artikel yang menyebutkan agama Regragui; artikel berbahasa Inggris tidak memiliki bagian tentang kehidupan pribadi, juga tidak ada kolom untuk agama atau pernyataan dalam isinya.{cite:wikipedia-walid-regragui-en}{cite:wikipedia-walid-regragui-ar}
+Halaman Arab di internet tipe "Apa itu agama?", tetapi tidak disebutkan, menggambarkannya sebagai Muslim Sunni, mengandalkan latar belakangnya di Maroko dan ucapan terima kasih yang muncul di televisi selama Piala Dunia 2022; halaman-halaman ini saling menyalin dan tidak mengutip sumber, dan didikan serta praktiknya di depan umum bukanlah bukti adanya sekte.{cite:wikipedia-walid-regragui-ar}
+Karena tidak ada sumber yang menyebutnya sebagai agama atau sekte sesuai aturan sumber yang disetujui museum, keyakinannya tercatat dalam data museum sebagai tidak diketahui.{cite:wikipedia-walid-regragui-en}{cite:wikipedia-walid-regragui-ar}
 
-## References
+## Referensi
 
-- Walid Regragui — English Wikipedia{cite:wikipedia-walid-regragui-en}
-- Walid Regragui — Arabic Wikipedia{cite:wikipedia-walid-regragui-ar}
+- Walid Regragui — Wikipedia Bahasa Arab{cite:wikipedia-walid-regragui-ar}
+- Walid Regragui — Wikipedia bahasa Inggris{cite:wikipedia-walid-regragui-en}

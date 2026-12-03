@@ -2,18 +2,19 @@
 id: person/umm-al-sharif
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umm-al-sharif.md}
 ---
 ## Overview
-Umm al-Sharif, paternal aunt of Muhammad ibn Ahmad ibn Isa ibn al-Shaykh, lord of Amid {cite:muruj-al-dhahab p.604-606}.
+um al-Sharif, bibi Muhammad ibn Ahmad ibn Isa ibn al-Sheikh, seorang master dekan dari pihak ayah {cite:muruj-al-dhahab p.604-606}.
 
-## Her letter to al-Mu'tadid
-In the year 286 AH she corresponded with Shu'ba ibn Shihab al-Yashkuri, the envoy of al-Mu'tadid to her. She gave generous counsel in her letter, and added verses to it, among them: "Accept the counsel of a mother whose heart is fearful and compassionate for you" {cite:muruj-al-dhahab p.604-606}.
+## Pesan dia kepada agresor
+Pada tahun 286 H, ia berkorespondensi dengan Sha'ba ibn Shihab al-Yashquri, utusan sang agresor kepadanya. Ia memberikan nasihat mulia dalam suratnya, menambahkan ayat-ayat seperti: "Terimalah nasihat seorang ibu yang hatinya takut dan mengasihani Anda." {cite:muruj-al-dhahab p.604-606}.
 
-Shu'ba presented the letter to al-Mu'tadid, who admired her verse and her intelligence. He said that he hoped to accept her intercession for many of the people {cite:muruj-al-dhahab p.604-606}.
+Rakyat menyampaikan pesan itu kepada sang agresor, yang mengagumi puisi dan kecerdasannya. Ia mengatakan berharap dapat menerima perantaraan Penelope untuk banyak orang {cite:muruj-al-dhahab p.604-606}.
 
-## Her nephew's reply
-Her nephew said to her envoy: "States are not governed by the opinions of women, nor is kingship ruled by their minds" {cite:muruj-al-dhahab p.604-606}.
+## Keponakannya menjawab
+Keponakannya mengatakan kepada utusannya: "Negara tidak diatur oleh pendapat perempuan, dan pikiran mereka juga tidak diatur oleh kepemilikan." {cite:muruj-al-dhahab p.604-606}.
 
-## After the conquest of Amid
-When Amid was conquered, and her nephew came down under safe conduct, she unveiled her face and composed verse, the first line of which is: "By the vicissitudes of time and its turns" {cite:muruj-al-dhahab p.604-606}.
+## Setelah penaklukan Amid
+Ketika Amid menyerbu dan keponakannya mendarat dengan selamat, ia memperlihatkan wajahnya dan menulis puisi, baris pertamanya adalah: "Dengan fluktuasi dan fluktuasi waktu." {cite:muruj-al-dhahab p.604-606}.

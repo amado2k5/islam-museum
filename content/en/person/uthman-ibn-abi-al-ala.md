@@ -2,13 +2,14 @@
 id: person/uthman-ibn-abi-al-ala
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/uthman-ibn-abi-al-ala.md}
 ---
 ## Overview
-Abu Sa'id Uthman ibn Abi al-Ala' Idris ibn Abd Allah ibn Abd al-Haqq, shaykh of the holy warriors in Granada in the time of the Banu al-Ahmar. He died on Sunday, the second of Dhu al-Hijja in the year 730 AH {cite:nafh-tib-maqqari p.488-489}.
+Abu Sa'id Uthman ibn Abi al-Ala' Idris ibn Abdullah ibn Abd al-Haqq, kepala para pejuang suci di Granada pada masa Banu al-Ahmar. Ia meninggal pada hari Minggu, tanggal kedua Dhu al-Hijjah, tahun 730 H {cite:nafh-tib-maqqari p.488-489}.
 
-## The shaykhate of the holy warriors
-al-Maqqari reports that the Banu al-Ahmar agreed to give the shaykhate of the holy warriors to one of the relatives of the Banu Marin, because they were the first to rule al-Andalus when their cousins took the kingdom of the Maghrib, so there was no rivalry between them {cite:nafh-tib-maqqari p.488-489}.
+## Sheikha dari Para Prajurit Suci
+Al-Maqri menyebutkan bahwa Banu Al-Ahmar setuju memberikan gelar Sheikh Prajurit Suci kepada kerabat Banu Al-Marin, karena mereka adalah yang pertama memerintah Al-Andalus ketika sepupu mereka merebut Kerajaan Maroko, sehingga tidak ada persaingan di antara mereka {cite:nafh-tib-maqqari p.488-489}.
 
-## The inscription on his grave
-Ibn Khaldun transmits what was written on his grave: that he lived eighty-eight years, which he spent in the way of God, and that he had completed, according to what is well known, seven hundred and thirty-two raids. The inscription described him as the shaykh of the defenders and the sword of jihad {cite:nafh-tib-maqqari p.488-489}.
+## Tulisan di makamnya
+Ibn Khaldun melaporkan apa yang tertulis di makamnya: bahwa ia hidup delapan puluh delapan tahun, menghabiskan waktu itu di jalan Tuhan, dan menurut yang diketahui, ia menyelesaikan tujuh ratus tiga puluh dua serangan. Prasasti tersebut menggambarkannya sebagai yang tertua di antara para pembela dan pedang jihad {cite:nafh-tib-maqqari p.488-489}.

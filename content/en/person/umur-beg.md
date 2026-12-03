@@ -1,15 +1,16 @@
 ---
 id: person/umur-beg
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umur-beg.md}
 ---
 
-## Under the Aydın-oghlu emirate
-Umur Beg, son of Mehmed Beg, was the seafaring ruler of the Aydın-oghlu emirate, which reigned from 708 to 829 AH (1308 to 1425). He built a fleet and took the fortress of the port of [[place/izmir|İzmir]], which was held by the Genoese Martin Zaccaria. He laid waste the islands of the Archipelago and extended his raids into Greece. When Andronicus III died, John VI Cantacuzenus, who had won the emir's friendship a few years before, asked him for help against the supporters of John V Palaeologus. Umur went to Rumelia and helped Cantacuzenus subdue Thrace. {cite:encyclopaedia-of-islam-2 vol. 1 p. 832}
+## Di Emirat Aydınıoğlu
+Umar Bey, putra Muhammad Bey, adalah pangeran Emirat Bahri Aydınoğlu, yang memerintah dari tahun 708 H hingga 829 H (1308-1425 M). Ia membangun armada dan merebut benteng pelabuhan Izmir, yang dikuasai oleh Martin Zacharias dari Genoa. Ia menyerang pulau-pulau Aegea dan melancarkan serangan ke Yunani. Ketika Andronikos III meninggal, John VI Kantakouzenos, yang telah memenangkan hati pangeran bertahun-tahun sebelumnya, meminta bantuannya dalam perang melawan John V Palaiologos. Umar pergi ke Rumelia dan membantu Kantakouzenos menaklukkan Thrace. {cite:encyclopaedia-of-islam-2 vol. 1 p. 832}
 
-## The Latin crusade
-Pope Clement VI preached a crusade against him, in which Venice, Genoa, the King of Cyprus, the Knights Hospitallers of Rhodes and the Duke of Naxos took part. It culminated in the taking of the fortress of the port of İzmir in October 1344, and shortly afterwards the leaders of the crusade were killed in a fight with the emir. In 746/1346 Umur also repulsed the crusade of the Dauphin Humbert II of Viennois. {cite:encyclopaedia-of-islam-2 vol. 1 p. 832}
+## Perang Salib Latin
+Paus Klemens VI menyerukan perang salib melawannya, yang melibatkan Venesia, Genoa, Raja Siprus, Ksatria Keramahan di Rhodes, dan Adipati Naxos. Perang salib ini memuncak dengan penaklukan benteng pelabuhan Izmir pada Oktober 1344, setelah itu para pemimpin kampanye tewas dalam pertempuran dengan sang pangeran tak lama kemudian. Pada tahun 746 H/1346 M, Umar juga berhasil menggagalkan kampanye Dauphist Humbert II de Viennois. {cite:encyclopaedia-of-islam-2 vol. 1 p. 832}
 
-## Death
-Umur was killed in the spring of 1348 while trying to retake the fortress of İzmir. The treaty of 18 August 1348 that followed gave the Latins great advantages. {cite:encyclopaedia-of-islam-2 vol. 1 p. 832}
+## Kematiannya
+Omar tewas pada musim semi 1348 saat mencoba merebut kembali Benteng Izmir. Ini diikuti oleh Perjanjian 18 Agustus 1348, yang memberikan keuntungan signifikan bagi orang Latin. {cite:encyclopaedia-of-islam-2 vol. 1 p. 832}

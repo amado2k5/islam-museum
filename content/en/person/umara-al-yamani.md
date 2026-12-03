@@ -2,13 +2,14 @@
 id: person/umara-al-yamani
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umara-al-yamani.md}
 ---
 ## Overview
-Umara ibn Abi al-Hasan al-Yamani, a poet who was in Egypt. [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] had him crucified on the second of Ramadan in the year 569 AH {cite:kamil-ibn-al-athir p.52-54}.
+Amara ibn Abi al-Hasan al-Yamani adalah seorang penyair yang tinggal di Mesir. [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] Penyalibannya pada tanggal kedua Ramadan tahun 569 H {cite:kamil-ibn-al-athir p.52-54}.
 
-## Mention of Yemen
-Ibn al-Athir reports that he used to make a good impression on Turanshah, describing the lands of Yemen to him, and that this increased his desire for it {cite:kamil-ibn-al-athir p.52-54}.
+## Penyebutan Yaman
+Ibn al-Athir menceritakan bahwa ia memberikan kesan baik pada Turanshah, karena ia menggambarkan tanah Yaman kepadanya, yang semakin meningkatkan keinginannya akan hal itu {cite:kamil-ibn-al-athir p.52-54}.
 
-## The plot
-He became one of the pillars of a plot to restore the Alid state, in which it was resolved to summon the Franks. Zayn al-Din Ali ibn Naja uncovered it to Salah al-Din, who arrested the leaders and crucified them, and Umara was among them. See [[event/fatimid-restoration-plot-569|the plot to restore the Fatimid state]] {cite:kamil-ibn-al-athir p.52-54}.
+## The story
+Ia menjadi salah satu pilar konspirasi untuk mengembalikan negara Alid, di mana diputuskan untuk memanggil bangsa Frank. Zain al-Din Ali ibn Naja mengungkapkan hal ini kepada Salah al-Din, yang kemudian menangkap dan menyalibkan para pemimpin, termasuk Amra. Lihat [[event/fatimid-restoration-plot-569|Konspirasi untuk mengembalikan negara Fatimiyah]] {cite:kamil-ibn-al-athir p.52-54}.

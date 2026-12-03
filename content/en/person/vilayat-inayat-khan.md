@@ -2,27 +2,28 @@
 id: person/vilayat-inayat-khan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/vilayat-inayat-khan.md}
 ---
 
-# Vilayat Inayat Khan
+# Wilayat Inayat Khan
 
-## Summary
+## Ringkasan
 
-Vilayat Inayat Khan (19 June 1916 – 17 June 2004) was an Indian teacher of meditation and of the traditions of the Chishti Order of Sufism, and a mystic of the Inayati Order.{cite:wikipedia-vilayat-inayat-khan-en} He was a son of Inayat Khan, founder of the Sufi Order in the West, whose teaching he carried on in a form tailored to Western seekers, and a brother of Noor Inayat Khan.{cite:wikipedia-vilayat-inayat-khan-en}
+Wilayat Inayat Khan (19 Juni 1916 – 17 Juni 2004) adalah seorang guru meditasi dan tradisi tarekat Sufi Jashti. Ia adalah putra Inayat Khan, pendiri tarekat Sufi di Barat, penerusnya dalam kepemimpinannya, dan saudara dari Nur-e-Nisa Inayat Khan.{cite:wikipedia-vilayat-inayat-khan-ar}
 
-## Before his teaching career
+## Sebelum mengajar
 
-Before teaching, he worked in London in 1949 as an assistant to Ghulam Mohammed, the finance minister of Pakistan, and served as a personal assistant to Prime Minister Liaquat Ali Khan during his visit to England.{cite:wikipedia-vilayat-inayat-khan-en}
+Sebelum berkarier sebagai guru, ia bekerja di London pada tahun 1949 sebagai asisten Ghulam Muhammad, Menteri Keuangan Pakistan, dan sebagai asisten pribadi Perdana Menteri Liaquat Ali Khan selama kunjungannya ke Inggris.{cite:wikipedia-vilayat-inayat-khan-ar}
 
-## Teaching and foundations
+## Pendidikan dan Institusinya
 
-In 1975 he founded The Abode of the Message, the central residential community of the Sufi Order International, a conference and retreat centre and a centre of esoteric study.{cite:wikipedia-vilayat-inayat-khan-en} His own books include The Message in Our Time (1978), on the life and teaching of his father, Awakening: A Sufi Experience (1999), and In Search of the Hidden Treasure (2003).{cite:wikipedia-vilayat-inayat-khan-en} He chose his eldest son, Zia Inayat Khan, as his successor.{cite:wikipedia-vilayat-inayat-khan-en}
+Pada tahun 1975, ia mendirikan 'Dar Al-Risalah,' kompleks hunian pusat untuk tarekat Sufi internasional, dan pusat konferensi, retret spiritual, serta studinya.{cite:wikipedia-vilayat-inayat-khan-ar} Di antara bukunya adalah "Life is a Pilgrimage," "The Ecstasy That Goes Beyond Knowledge: A Guide to Reflection," "A Treatise in Our Time" tentang kehidupan dan ajaran ayahnya, serta "Awakening: A Sufi Experience."{cite:wikipedia-vilayat-inayat-khan-ar}{cite:wikipedia-vilayat-inayat-khan-en} Putra sulungnya, Zia Inayat Khan, memilih penerusnya.{cite:wikipedia-vilayat-inayat-khan-en}
 
-## Death
+## Kematiannya
 
-He died on 17 June 2004, two days before his 88th birthday; his dargah is in Delhi, India.{cite:wikipedia-vilayat-inayat-khan-en}{cite:wikipedia-vilayat-inayat-khan-ar}
+Ia meninggal pada 17 Juni 2004, dua hari sebelum ulang tahunnya yang ke-88, dan makamnya terletak di Delhi, India.{cite:wikipedia-vilayat-inayat-khan-ar}
 
-## References
+## Referensi
 
-{{cite:wikipedia-vilayat-inayat-khan-en}} {{cite:wikipedia-vilayat-inayat-khan-ar}} {{cite:wikidata-vilayat-inayat-khan}}
+{{cite:wikipedia-vilayat-inayat-khan-ar}} {{cite:wikipedia-vilayat-inayat-khan-en}} {{cite:wikidata-vilayat-inayat-khan}}

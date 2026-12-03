@@ -2,14 +2,18 @@
 id: person/uthman-ibn-hunayf
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/uthman-ibn-hunayf.md}
 ---
 
-## Summary
-[[person/uthman-ibn-hunayf|Uthman ibn Hunayf]] al-Ansari; for his lineage Ibn Hajar refers to his brother Sahl's entry {cite:ibn-hajar-isaba p. 1005}. Al-Tirmidhi alone said he witnessed Badr; the majority said his first battle was Uhud {cite:ibn-hajar-isaba p. 1005}.
+## Ringkasan
+[[person/uthman-ibn-hunayf|Othman bin Hunayf]] Al-Ansari, dan Ibn Hajar merujuk dalam garis keturunannya pada biografi saudaranya Sahl {cite:ibn-hajar-isaba p.1005}. Al-Tirmidhi sendiri berkata: Dia menyaksikan Badr, dan mayoritas berkata: Penampakan pertamanya adalah Uhud {cite:ibn-hajar-isaba p.1005}.
 
-## Measuring the land
-Ibn Abi Shayba relates from Abu Mijlaz: Umar sent Uthman ibn Hunayf over the land survey — after [[place/kufa|Kufa]] was conquered — and in Bukhari, Umar said to him and to Ammar: "do you fear you have loaded the land with more than it can bear?" {cite:ibn-hajar-isaba p. 1006}.
+## luas daratan
+Ibn Abi Shaybah menceritakan dari Abu Majliz: Umar mengirim Uthman ibn Hunayf ke tanah itu setelah dibuka [[place/kufa|Kufa]], dan dalam Al-Bukhari, Umar berkata kepadanya dan Ammar: "Apakah kalian takut telah membawa bumi dengan apa yang tidak bisa ditanggung?" {cite:ibn-hajar-isaba p.1006}.
 
-## The governorship of Basra
-[[person/ali-ibn-abi-talib|Ali]] had appointed him over [[place/basra|Basra]] before he came to it; [[person/talha-ibn-ubaydullah|Talha]] and [[person/zubayr-ibn-al-awwam|al-Zubayr]] overpowered him there — "and there was the famous affair of the battle of the Camel", as Ibn Hajar says {cite:ibn-hajar-isaba p. 1006}. His nephew Abu Umama ibn Sahl and a number related from him; they said he settled at Kufa and died in Mu'awiya's caliphate {cite:ibn-hajar-isaba p. 1006}.
+## Provinsi Basra
+Dulu [[person/ali-ibn-abi-talib|Ali]] Dia boleh menggunakannya pada [[place/basra|Basra]] sebelum dia datang kepadanya, dan dia berhasil mengalahkannya. [[person/talha-ibn-ubaydullah|Talha]] و [[person/zubayr-ibn-al-awwam|Al Zubair]]"Jadi, kisah terkenal itu tentang Pertempuran Unta," kata Ibn Hajar. {cite:ibn-hajar-isaba p.1006}. Keponakannya Abu Umamah ibn Sahl dan sekelompok orang menceritakan cerita darinya, dan mereka mengatakan bahwa ia menetap di Kufa dan meninggal selama masa khalifah Muawiyah {cite:ibn-hajar-isaba p.1006}.
+
+## Masa Kepemimpinannya di Basra (dari Buku Al-Sallabi)
+Buku tersebut menyebutnya dalam daftar gubernur Ali sebagai gubernur Basra {cite:sallabi-ali-vol1 p. 358}. Buku ini membantah mereka yang mengatakan bahwa Ali memberhentikan para pekerja sebelum janji kesetiaan kepada provinsi sampai kepadanya, dengan menyatakan bahwa pengangkatan Imam para pekerja tidak bergantung pada kedatangan janji dari rakyat provinsi, dan bahwa Abu Bakr, Umar, dan Uthman bertindak sebelum janji itu {cite:sallabi-ali-vol1 p. 356}.

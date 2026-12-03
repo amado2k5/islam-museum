@@ -2,22 +2,26 @@
 id: person/umm-haram-bint-milhan
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umm-haram-bint-milhan.md}
 ---
 
-## Summary
-[[person/umm-haram-bint-milhan|Umm Haram]] bint Milhan, maternal aunt of [[person/anas-ibn-malik|Anas ibn Malik]] {cite:ibn-hajar-isaba p. 1990}.
+## Ringkasan
+[[person/umm-haram-bint-milhan|Um Haram]] Putri Melhan, bibi dari pihak ibu [[person/anas-ibn-malik|Anas bin Malik]] {cite:ibn-hajar-isaba p.1990}.
 
-## Her name
-Ibn Hajar says some say she is al-Rumaysa', and that Abu Nu'aym narrated it so — but the correct is that this describes Umm Sulaym, established in two hadiths of Anas and Jabir at al-Nasa'i. Abu Umar said: I find no confirmed name for her {cite:ibn-hajar-isaba p. 1990}.
+## Namanya
+Ibn Hajar mengatakan beberapa orang mengatakan itu adalah al-Rumaysa, dan Abu Nu'aym menceritakannya demikian, tetapi pandangan yang benar adalah bahwa ini adalah deskripsi um Sulaym, dan ini telah ditetapkan dalam dua hadits oleh Anas dan Jabir menurut al-Nasa'i. Abu Umar berkata: Saya tidak menemukan nama yang otentik untuk itu {cite:ibn-hajar-isaba p.1990}.
 
-## The sea hadith
-In Sahih al-Bukhari and Malik's Muwatta, from Anas: the Prophet, when he went to Quba', would enter on Umm Haram and she would feed him and search his head for lice. He slept, then woke laughing, saying people of his umma had been shown to him riding the green sea like kings on couches. Umm Haram asked him to pray God make her of them; he said: "you are of the first" {cite:ibn-hajar-isaba p. 1990}.
+## Sea Talk
+Dalam Sahih al-Bukhari dan Muwatta Malik, diceritakan dari Anas bahwa setiap kali Nabi pergi ke Qubah, dia akan masuk ke um Haram, memberinya makan, lalu tertidur. Kemudian dia terbangun sambil tertawa. Dia berkata bahwa orang-orang dari bangsanya akan menunggang di belakang Laut Hijau seperti raja di atas keluarga. um Haram memintanya berdoa kepada Tuhan agar menjadikannya salah satu dari mereka, dan dia berkata: "Kamu termasuk di antara para leluhur." {cite:ibn-hajar-isaba p.1990}.
 
-## Her death
-Ubada ibn al-Samit married her and took her out with him; when she crossed the sea she rode a beast that threw her and killed her {cite:ibn-hajar-isaba p. 1990}. Ibn al-Athir says that was the Cyprus campaign and she is buried there; the army's commander was Mu'awiya ibn Abi Sufyan in Uthman's caliphate, year 27 AH {cite:ibn-hajar-isaba p. 1990}. Abu Umar mentions that Mu'awiya campaigned in person with his wife Fakhita bint Qaraza; Ibn Hajar mentions that in the Muwatta of Ibn Wahb her name is given as Kunud bint Qaraza, and Fakhita was perhaps her epithet — or Kunud her sister {cite:ibn-hajar-isaba p. 1990}.
+## Kematiannya
+Ia menikahinya Ubadah ibn al-Samit dan membawanya bersamanya. Ketika ia menyeberangi laut, Ubadah menunggang seekor binatang dan menghancurkannya, membunuhnya {cite:ibn-hajar-isaba p.1990}. Ibn al-Athir mengatakan bahwa ini adalah Pertempuran Siprus dan bahwa ia dimakamkan di sana. Komandan tentara adalah Muawiyah ibn Abi Sufyan pada masa kekhalifahan Uthman pada tahun 27 H {cite:ibn-hajar-isaba p.1990}. Abu Umar menyebutkan bahwa Muawiyah sendiri berperang dengan istrinya Fakhta bint Qarza, dan Ibn Hajar menyebutkan bahwa dalam Muwatta karya Ibn Wahb namanya adalah Kanood bint Qarza, dan Fakhta mungkin memiliki julukan untuknya atau bahwa Kanood adalah saudara perempuannya {cite:ibn-hajar-isaba p.1990}.
 
-From Umm Haram related her husband Ubada ibn al-Samit, Umayr ibn al-Aswad, Ata' ibn Yasar and Ya'la ibn Shaddad {cite:ibn-hajar-isaba p. 1990}.
+Ia menceritakan dari um Haram yang suaminya Ubadah bin Al-Samit, Umair bin Al-Aswad, Ata bin Yasar, dan Ya'la bin Shaddad {cite:ibn-hajar-isaba p.1990}.
 
 ## From Omar Abdelkafy's series on the Hikam of Ibn Ata Allah
-Omar Abdelkafy relates that Umm Haram bint Milhan heard the Prophet speak of people of his community who would sail the sea as warriors like kings on thrones, asked him to pray that she be among them, and in Uthman's time sailed with the Companions and reached Cyprus. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:17:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:18:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:18:30}
+Umar Abdul Kafi menceritakan bahwa um Haram bint Milhan mendengar Nabi berbicara tentang orang-orang dari bangsanya yang berlayar di laut sebagai penjajah seperti raja keluarga. Dia meminta Nabi untuk berdoa agar menjadi salah satu dari mereka, dan dia naik kapal bersama para sahabat pada masa Utsman dan tiba di Siprus. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:17:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:18:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:18:30}
+
+## In the Encyclopedia of Islamic Content
+Kartu itu menyatakan bahwa dia adalah seorang Ansari, bibi Anas ibn Malik, dan menyatakan apa yang terbukti tentang Anas yang dikatakan Nabi di rumahnya, lalu terbangun sambil tertawa dan menyebutkan bahwa orang-orang dari bangsanya ditawarkan untuk menunggang laut hijau seperti raja kepada keluarga. Dia meminta Nabi berdoa kepada Tuhan agar dia menjadi salah satu dari mereka {cite:islamenc 108/10160}.
