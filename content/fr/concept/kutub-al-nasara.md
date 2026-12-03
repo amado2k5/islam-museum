@@ -2,16 +2,16 @@
 id: concept/kutub-al-nasara
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/kutub-al-nasara.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/kutub-al-nasara.md}
 ---
 ## Vue d'ensemble
-Ibn al-Nadim, dans le *Fihrist*, relate les livres et écrits des chrétiens. {cite:fihrist-ibn-al-nadim p. 57-58}
+Ibn al-Nadim, dans *Al-Mahr*, a consigné des livres et des écrits de chrétiens. {cite:fihrist-ibn-al-nadim p. 57-58}
 
-## Les livres
-Il mentionne les quatre Évangiles : Matthieu, Marc, Luc et Jean ; le livre des Apôtres, connu sous le nom de Praxis ; et les Épîtres de Paul, qui sont vingt-quatre. Il mentionne également les livres de règles, parmi lesquels les livres des synodes d'Occident et d'Orient. {cite:fihrist-ibn-al-nadim p. 57-58}
+## Livres
+Il mentionne quatre Évangiles : Matthieu, Marc, Luc et Jean ; Le Livre des Apôtres, connu sous le nom d'Actes des Apôtres ; et les Épîtres de Paul, qui sont vingt-quatre. Il mentionne également les livres canoniques, y compris les Conciles d'Occident et d'Orient. {cite:fihrist-ibn-al-nadim p. 57-58}
 
 ## Leurs érudits
-Il cite parmi leurs érudits Abd Yeshu' ibn Bahrir, qui fut métropolite de Harran puis de Mossoul. Il mentionne parmi leurs traducteurs Fathyun, qu'il décrit comme le plus fidèle des traducteurs, Tawma al-Rabawi, et Abu Qurra, l'évêque melkite de Harran. {cite:fihrist-ibn-al-nadim p. 57-58}
+Parmi leurs érudits figurait Abd Yashua ibn Bahreer, qui fut évêque de Harran puis de Mossoul. Parmi leurs traducteurs, Fathiyoun, qu'il décrivait comme le plus précis parmi les traducteurs, était appelé Thomas al-Rabawi et Abu Qurra, évêque du royaume de Harran à Harran. {cite:fihrist-ibn-al-nadim p. 57-58}
 
-Il s'agit de la liste d'Ibn al-Nadim telle qu'elle apparaît, et certains des noms qui y figurent nécessitent une source supplémentaire.
+Voici une liste d'Ibn al-Nadim comme vous le souhaitez, et certains des noms qu'elle contient nécessitent des sources supplémentaires.

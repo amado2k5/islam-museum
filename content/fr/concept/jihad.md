@@ -2,26 +2,29 @@
 id: concept/jihad
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/jihad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/jihad.md}
 ---
 
-## Vue d'ensemble
+## Résumé
 
-En fiqh, le jihad consiste à combattre l'ennemi. Il est obligatoire en général et personnellement obligatoire dans certaines situations. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6583} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6588}
+Le jihad en jurisprudence est contre l'ennemi, et est généralement obligatoire et obligatoire dans certains cas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6583} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6588}
 
-## Appel à l'islam avant de combattre
+## Appel avant la bataille et conditions
 
-Lorsque les musulmans pénètrent en territoire ennemi, ils appellent d'abord les non-croyants à l'islam ; les écoles divergent quant à savoir si cet appel est obligatoire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6602} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6603}
+Les mécréants sont appelés à l'islam avant de les combattre si des musulmans entrent chez eux, et il existe des opinions divergentes à ce sujet. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6602} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6603}
 
-## Qui sort
+## Qui part en djihad
 
-Lorsque les deux lignes se rencontrent, les présents doivent rester fermes. Un fils a besoin du congé de ses parents à moins que le jihad ne soit devenu obligatoire personnellement, et que les femmes soient découragées de sortir sauf en cas de besoin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6590} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6592} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6597}
+Quand deux lignes se rencontrent, cela aide le présent à rester ferme. Un enfant ne devrait pas sortir sans l'autorisation de ses parents à moins que le jihad ne soit nécessaire, et les femmes n'aiment pas sortir sauf par nécessité. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6590} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6592} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6597}
 
-## Règles en temps de guerre
+## Verdict en temps de guerre
 
-La trahison, le détournement de butin et la mutilation sont interdits. Les juristes autorisent l'abattre d'animaux et la destruction de biens lorsque nécessaire, et divergent sur le fait de tuer les personnes âgées. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6608} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6610} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6615}
+La trahison, le vol et la mutilation étaient interdits, et les experts juridiques permettaient l'abattre d'animaux et la destruction de biens si nécessaire, et ils divergent sur le meurtre des cheikhs. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6608} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6610} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6615}
 
-## Sièges et trêves
+## Siège et armistice
 
-Lorsque l'imam assiège une forteresse, il doit persister jusqu'à ce que son peuple accepte l'islam, paie une somme ou accepte un juge convenu. Une trêve n'est autorisée que pour une période déterminée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6612} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6613} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6623}
+Si l'imam assiégeait une forteresse, il devait la défendre jusqu'à ce que sa famille se rende, ou qu'elle donne de l'argent ou reçoive les ordres appropriés. La réconciliation n'était pas autorisée sauf pendant une certaine période. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6612} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6613} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6623}
+
+## Dans l'Encyclopédie du contenu islamique
+Cette carte définit le jihad comme un effort total pour combattre les mécréants, soit pour entrer dans la religion d'Allah et faire de la parole d'Allah la priorité, soit pour les expulser afin de ne pas violer les musulmans et leur terre, et de les compter parmi les croyants. {cite:islamenc 114/22401}

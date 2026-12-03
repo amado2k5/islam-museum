@@ -2,15 +2,15 @@
 id: concept/isqanqur
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/isqanqur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/isqanqur.md}
 ---
 
 ## Nature et sélection
-Un lézard d'eau pêché dans le Nil en Égypte ; on dit qu'il appartient à la lignée du crocodile et que, placé hors de l'eau, il grandit hors de celle-ci {cite:canon-ibn-sina-print-v1 p.368}. Le meilleur est celui pêché au printemps, au moment de son éveil ; la meilleure partie est son nombril {cite:canon-ibn-sina-print-v1 p.368}. Une note de bas de page indique son nom : al-saqanqur {cite:canon-ibn-sina-print-v1 p.368}.
+Un lézard aquatique capturé dans le Nil en Égypte ; ils disent qu'il s'agit d'une lignée de crocodiles, et qu'une fois mis hors de l'eau, il pousse à l'extérieur {cite:canon-ibn-sina-print-v1 p.368}. La meilleure chose à chasser au printemps et quand on est excité ; le meilleur dans la partie est le nombril {cite:canon-ibn-sina-print-v1 p.368}. Il existe une note de bas de page mentionnant le nom saqqanqour {cite:canon-ibn-sina-print-v1 p.368}.
 
 ## Tempérament et actions
-Le passage ne donne aucune indication sur son tempérament à ce stade.
+Le clip ne lui donne pas de caractère à ce stade.
 
-## Utilisations par organe
-Articulations : il soulage les affections nerveuses dues au froid {cite:canon-ibn-sina-print-v1 p.369}. Organes excréteurs : son sel stimule le désir, à plus forte raison sa chair, en particulier celle de la région ombilicale et proche des reins, et surtout sa graisse {cite:canon-ibn-sina-print-v1 p.369}.
+## Utilisations par l'orgue
+Articulations : aide à traiter la maladie du nerf froid {cite:canon-ibn-sina-print-v1 p.369}. Organes excréteurs : Son sel stimule l'appétit, en particulier la viande, en particulier la viande dans la zone du nombril et près des reins, et surtout la graisse {cite:canon-ibn-sina-print-v1 p.369}.
