@@ -2,21 +2,17 @@
 id: person/abdullah-ibn-mazun
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b01
-  source: content/en/person/abdullah-ibn-mazun.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abdullah-ibn-mazun.md}
 ---
 ## Vue d'ensemble
-Abd Allah ibn Maz'un al-Jumahi, frère d'[[person/uthman-ibn-mazun|Uthman ibn Maz'un]]. Le « Nectar cacheté » le compte parmi les premiers musulmans qui acceptèrent l'islam pendant [[event/al-dawa-al-sirriyya|l'appel secret]] avec son frère. {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}
+Abdullah bin Mazoon Al-Juma'i, frère [[person/uthman-ibn-mazun|Othman bin Maz'oun]]. Le « nectar scellé » est considéré comme l'un des premiers musulmans à accepter l'islam dans [[event/al-dawa-al-sirriyya|Appel secret]] Avec son frère. {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}
 
-## Dans le Nectar cacheté
-Après avoir énuméré la première cohorte, le livre mentionne parmi les premiers musulmans Uthman ibn Maz'un et ses deux frères Qudama et Abd Allah, parmi ceux que compte Ibn Hisham, plus de quarante hommes de tous les clans de Quraysh. {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}
+## Dans le nectar scellé
+Après avoir compté la première fournée, parmi les premiers musulmans figurent Uthman ibn Maz'un, ses deux frères aînés, et Abdallah, parmi lesquels Ibn Hisham mentionne plus de quarante hommes issus de toutes les tribus Quraysh. {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}
 
-## Ce qui n'est pas consigné ici
-Cette section ne donne aucun récit à son sujet après sa conversion à l'islam ; ce que disent les livres des Compagnons de son émigration, de ses batailles et de ses fonctions demande une source à lire et à citer.
+## Ce qui n'est pas mentionné ici
+Cette section ne fournit aucun récit de sa part après avoir accepté l'islam ; ce que les livres des Compagnons disent sur sa migration, ses luttes et ses positions nécessite une source pour la lecture et la citation.
 
 ## Pour les jeunes visiteurs
-Abd Allah accepta l'islam à ses débuts avec ses deux frères, quand l'appel était encore secret.
+Abdallah accepta l'islam au début de l'islam avec ses deux frères, alors que l'appel était encore secret.

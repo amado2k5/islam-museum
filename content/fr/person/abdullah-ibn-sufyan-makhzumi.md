@@ -2,21 +2,17 @@
 id: person/abdullah-ibn-sufyan-makhzumi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b01
-  source: content/en/person/abdullah-ibn-sufyan-makhzumi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abdullah-ibn-sufyan-makhzumi.md}
 ---
 ## Résumé
-Des Banu Makhzum, frère de Habbar ibn Sufyan ; il émigra en Abyssinie. Ibn Ishaq dit qu'il fut tué au Yarmouk — avec une note de doute. {cite:ibn-hisham-saqqa 4/7}
+Originaire de Banu Makhzum, frère de Hibbar ibn Sufyan ; il émigra en Abyssinie. Ibn Ishaq affirme qu'il fut tué à Yarmouk — avec quelques doutes. {cite:ibn-hisham-saqqa 4/7}
 
-## Dans le chapitre des émigrés en Abyssinie
-Ibn Ishaq le nomme frère de Habbar ibn Sufyan, dit qu'il fut tué au Yarmouk en Syrie sous le califat d'Umar ibn al-Khattab, puis ajoute qu'on en doute : y fut-il tué ou non ? {cite:ibn-hisham-saqqa 4/7}
+## Dans le chapitre des émigrants abyssiniens
+Ibn Ishaq l'appelle le frère de Habbar ibn Sufyan, et affirme qu'il fut tué à Yarmouk en Syrie sous le califat d'Umar ibn al-Khattab, puis ajoute qu'il y a un doute : y a-t-il été tué ou non ? {cite:ibn-hisham-saqqa 4/7}
 
 ## Tribu
-Selon Ibn Ishaq, il appartient aux [[group/banu-makhzum|Banu Makhzum]] {cite:ibn-hisham-saqqa 4/7}
+Selon Ibn Ishaq, il appartient à [[group/banu-makhzum|Brown Makhzam]] {cite:ibn-hisham-saqqa 4/7}
 
-## Notes sur les sources et indices de doute
-- Ibn Ishaq dit d'Abdullah ibn Sufyan : « on doute qu'il y ait été tué ou non » (p. 7) ; la question n'est pas tranchée, sa fin est donc consignée comme incertaine.
+## Notes de source et marqueurs de doute
+- Ibn Ishaq a dit à propos d'Abdallah ibn Sufyan : « Il y a un doute quant à savoir s'il y a été tué ou non » (p. 7) ; il est confus, et il note donc sa fin comme incertaine.

@@ -2,22 +2,17 @@
 id: person/abda-sister-of-abu-sulayman-al-darani
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abda-sister-of-abu-sulayman-al-darani.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abda-sister-of-abu-sulayman-al-darani.md}
 ---
-
 ## Résumé
-Abda, sœur d'[[person/abu-sulayman-al-darani|Abu Sulayman al-Darani]], figure parmi les femmes ascètes de Syrie dans la [[work/sifat-al-safwa|Sifat al-Safwa]] (n° 822). {cite:sifat-al-safwa-tartusi-2012 p.858} Abu Abd al-Rahman al-Sulami rapporte qu'Abu Sulayman avait deux sœurs, Abda et Amina, toutes deux d'un très haut rang en intelligence et en religion. {cite:sifat-al-safwa-tartusi-2012 p.858}
+Sœur esclave [[person/abu-sulayman-al-darani|Abu Sulayman al-Darani]] Des fidèles de Damas dans [[work/sifat-al-safwa|Caractéristiques de l'élite]] (Traduction 822). {cite:sifat-al-safwa-tartusi-2012 p.858} Abu Abd al-Rahman al-Sulami mentionna qu'Abu Sulayman avait deux sœurs : Abda et Amina, d'une grande innocence et d'une grande religion. {cite:sifat-al-safwa-tartusi-2012 p.858}
 
-## Un pont au-dessus de l'Enfer
-Ibn al-Jawzi rapporte d'Abu Sulayman qu'il décrivit à sa sœur Abda l'un des ponts au-dessus de l'Enfer, et qu'elle resta un jour et une nuit dans un seul cri qui ne cessait pas ; puis il la quitta, mais chaque fois qu'on en parlait, elle criait. Interrogé sur ce cri, il dit qu'elle se représentait sur le pont tandis qu'il la faisait basculer. {cite:sifat-al-safwa-tartusi-2012 p.858}
+## Un pont venant des ponts de l'enfer
+Ibn al-Jawzi raconte d'Abu Sulayman qu'il décrivit à sa sœur Abda un pont qui s'échappait des barrages de l'Enfer, pour qu'elle passe un jour et une nuit en un seul pleur, et non silencieux, puis il l'arrêtait. Chaque fois qu'il en parlait, elle criait ; lorsqu'on lui demanda la raison de ses pleurs, il répondit : Elle se représentait sur le pont alors qu'elle y reposait. {cite:sifat-al-safwa-tartusi-2012 p.858}
 
 ## Pauvreté et contentement
-[[person/ahmad-ibn-abi-al-hawari|Ahmad ibn Abi al-Hawari]] rapporte les paroles d'Abu Sulayman : « J'ai entendu ma sœur dire : les pauvres sont tous morts, sauf ceux que Dieu fait vivre par la dignité du contentement et l'acceptation de leur pauvreté. » {cite:sifat-al-safwa-tartusi-2012 p.858}
+Il a raconté [[person/ahmad-ibn-abi-al-hawari|Ahmad ibn Abi al-Hawari]] D'Abu Sulayman, il dit : J'ai entendu ma sœur dire : Tous les pauvres sont morts, sauf ceux qu'Allah Tout-Puissant a fait vivre avec une grande satisfaction et une grande satisfaction, dans leur pauvreté. {cite:sifat-al-safwa-tartusi-2012 p.858}
 
 ## Pour les jeunes visiteurs
-Abda était la sœur du savant ascète Abu Sulayman ; elle disait qu'un pauvre content de ce qu'il a vit une vie honorable.
+Abduh était la sœur de l'ascète érudit Abu Suleiman, et elle disait souvent qu'une personne pauvre satisfaite de ce qu'elle possède vit une vie digne.
