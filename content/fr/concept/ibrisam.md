@@ -2,15 +2,15 @@
 id: concept/ibrisam
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/ibrisam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ibrisam.md}
 ---
 
 ## Nature et sélection
-L'ibrisam est une soie, considérée comme un stimulant cardiaque {cite:canon-ibn-sina-print-v1 p.374}. La soie brute est préférable ; la soie bouillie peut être utilisée si elle n'est pas teinte, et la soie dégommée est préférable à la soie brûlée {cite:canon-ibn-sina-print-v1 p.374}.
+La soie est considérée comme l'un des médicaments qui stimulent le cœur {cite:canon-ibn-sina-print-v1 p.374}. Le type brut est le meilleur ; le type bouilli peut être utilisé s'il n'est pas coloré, et le type déjà débogagé est préféré à celui cuit {cite:canon-ibn-sina-print-v1 p.374}.
 
 ## Tempérament et actions
-De nature chaude et sèche au premier degré {cite:canon-ibn-sina-print-v1 p.374}, elle fluidifie, assèche et exalte par une propriété qui lui est propre {cite:canon-ibn-sina-print-v1 p.374}. Sa sécheresse est tempérée par l'équilibre de son tempérament ; elle figure parmi les remèdes qui fortifient l'esprit et l'estomac pour la digestion, et son poids n'est pas précisé {cite:canon-ibn-sina-print-v1 p.375}.
+Chaud de première classe et sec à l'intérieur {cite:canon-ibn-sina-print-v1 p.374}. Cette plante s'amincit, sèche et se sent vibrante grâce à ses propriétés particulières {cite:canon-ibn-sina-print-v1 p.374}. Sa sécheresse assouplit l'équilibre du tempérament ; c'est l'un des remèdes qui renforcent l'âme et l'estomac pour la digestion, et il n'est pas pondéré {cite:canon-ibn-sina-print-v1 p.375}.
 
-## Utilisations par organe
-Organes digestifs : le livre indique qu’il contribue à l’assèchement des poumons grâce à son amertume et à son pouvoir tannant, à sa capacité à fluidifier et à assécher sans brûler, et à sa sécheresse modérée ; aucun organe en particulier n’est mentionné {cite:canon-ibn-sina-print-v1 p.374}. Yeux : transformé en khôl, il est bénéfique, prévient les larmoiements et assèche les irritations oculaires {cite:canon-ibn-sina-print-v1 p.374} {cite:canon-ibn-sina-print-v1 p.375}.
+## Utilisations par l'orgue
+Nutrition des organes : Ce livre indique que cet organe aide à renforcer les poumons en les rendant amers, bruns, amincis, desséchés et sans brûlure, ainsi qu'en séchant modérément ; aucun type spécifique n'est distingué {cite:canon-ibn-sina-print-v1 p.374}. Yeux : Fabriqués en forme de kohl, aidant à prévenir les larmes et à dessécher les plaies aux yeux {cite:canon-ibn-sina-print-v1 p.374} {cite:canon-ibn-sina-print-v1 p.375}.

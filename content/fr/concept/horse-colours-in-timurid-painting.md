@@ -2,31 +2,30 @@
 id: concept/horse-colours-in-timurid-painting
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/horse-colours-in-timurid-painting.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/horse-colours-in-timurid-painting.md}
 ---
 
 ## Résumé
-Les manuscrits timourides montrent des chevaux de couleurs et de marques variées. Ghada Abd al-Salam Naji Fayed interprète cette diversité comme un reflet des chevaux réels présents dans les lieux où les images ont été réalisées, et l'utilise pour situer les centres de peinture à Samarcande, Hérat et Chiraz {cite:fayed-horse-colours-timurid-painting 246}.
+Les manuscrits timourides représentent des chevaux de différentes couleurs et formes. Ghada Abdulsalam Naji Fayed interprète cette diversité comme un reflet des chevaux réels vivant dans l'environnement où les images ont été produites, les utilisant comme outils pour pointer vers des centres photographiques à Samarcande, Hérat et Shiraz {cite:fayed-horse-colours-timurid-painting 246}.
 
-## Pourquoi les chevaux sont importants en peinture
-Les chevaux étaient le principal moyen de transport en temps de paix comme en temps de guerre. L'équitation était un signe distinctif des dirigeants et des commandants, et se pratiquait comme sport, loisir, chasse et source de revenus {cite:fayed-horse-colours-timurid-painting 246}. Les peintres étant influencés par leur environnement, les chevaux représentés portent l'empreinte de ceux qu'ils ont vus {cite:fayed-horse-colours-timurid-painting 246}.
+## Pourquoi les chevaux sont importants en photographie
+Les chevaux étaient le principal moyen de déplacement en temps de paix et de guerre, et les compétences en équitation étaient une marque de fabrique des souverains et sultans, pratiquées comme sport, loisir, chasse et source de subsistance {cite:fayed-horse-colours-timurid-painting 246}. Parce que l'artiste était influencé par son environnement, les chevaux dans la peinture montrent l'impression du cheval qu'il voyait {cite:fayed-horse-colours-timurid-painting 246}.
 
-## Groupes de couleurs
-L'auteur divise les couleurs en quatre groupes : le blanc (al-ashhab), qui vient en premier {cite:fayed-horse-colours-timurid-painting 247} ; le rouge, comprenant al-kumayt et al-ashqar {cite:fayed-horse-colours-timurid-painting 248} ; le jaune {cite:fayed-horse-colours-timurid-painting 249} ; et le noir, comprenant al-adham {cite:fayed-horse-colours-timurid-painting 249}. Voir [[concept/al-ashhab|al-ashhab]], [[concept/al-kumayt|al-kumayt]], [[concept/al-asfar|al-asfar]] et [[concept/al-adham|al-adham]].
+## Groupe de couleurs
+Les chercheurs ont divisé les couleurs en quatre groupes : le premier était gris (blanc) {cite:fayed-horse-colours-timurid-painting 247}, puis Al-Ahmar (incluant Al-Kumayt et Al-Ashqar) {cite:fayed-horse-colours-timurid-painting 248}, puis jaune {cite:fayed-horse-colours-timurid-painting 249}, puis noir (d'où vient Adham) {cite:fayed-horse-colours-timurid-painting 249}. voir [[concept/al-ashhab|Ashhab]] و [[concept/al-kumayt|Al-Kumit]] و [[concept/al-asfar|Jaune]] و [[concept/al-adham|Al Adham]].
 
-## Marquages
-Une marque (al-shiya) est toute couleur différente de la robe principale du cheval ; un cheval sans marque est appelé bahim musmat {cite:fayed-horse-colours-timurid-painting 250}. L’auteur soutient que les chevaux de Samarcande et d’Hérat étaient importés de Khutlan et portaient des marques, d’où la présence de listes et de jambes blanches sur les illustrations de ces villes {cite:fayed-horse-colours-timurid-painting 250}. Voir [[concept/al-shiya|marque]], [[concept/al-ghurra|liste]] et [[concept/al-tahjil|jambes blanches]].
+## Feuilles
+Les moutons sont d'une couleur différente de la couleur dominante chez les chevaux, et un cheval qui n'a rien est un animal têtu {cite:fayed-horse-colours-timurid-painting 250}. Les chercheurs mentionnent que les chevaux de Samarcande et d'Hérat ont été importés de Khatlan, et qu'ils ont amené des moutons, si bien que le ghar et le hajil apparaissent sur les images des deux villes {cite:fayed-horse-colours-timurid-painting 250}. voir [[concept/al-shiya|Thé]] و [[concept/al-ghurra|bracelet]] و [[concept/al-tahjil|Temps]].
 
 ## Shiraz
-L'auteure soutient que les chevaux de Shiraz étaient unis, sans marques distinctives, et qu'une scène de chasse figurant dans un manuscrit de 801 H n'appartient pas à l'école de Shiraz car ses chevaux portent des listes {cite:fayed-horse-colours-timurid-painting 254}. Cette interprétation de l'attribution est la sienne et peut être contestée par d'autres chercheurs.
+Les chercheurs pensent que les chevaux de Shiraz sont des animaux denses qui n'ont rien, et qu'une représentation de chasse dans un manuscrit de l'an 801 H ne provient pas de l'école de Shiraz car leurs chevaux sont des gharar. {cite:fayed-horse-colours-timurid-painting 254}. C'est l'avis de l'auteur et il explique les proportions de l'image, et il pourrait devoir être examiné par d'autres chercheurs.
 
-## Bihzad
-L'auteure attribue la variété des motifs présents dans les peintures de Bihzad à son accès à un ouvrage sur les chevaux, le Farsnama, ayant appartenu à Shah Quli, chef des écuries du sultan Husayn Mirza Bayqara {cite:fayed-horse-colours-timurid-painting 255}. Cette affirmation repose sur des sources historiques ; elle n'a pas été vérifiée ici.
+## Behzad
+Les chercheurs relient la diversité des chevaux dans les images de Behzad à sa lecture du livre « Fars Nama », écrit par Shah Quli, chef de l'écurie du sultan Husayn Mirza Bayqara. C'est un livre sur les chevaux, leurs couleurs et leur fourreau {cite:fayed-horse-colours-timurid-painting 255}. Il s'agit d'une interprétation adoptée par l'auteur sur la base de sources historiques, et qui n'a pas été vérifiée ici.
 
-## Limites de l'argument
-L'auteure précise que nombre des reproductions en couleur utilisées dans son étude proviennent de sites web de musées et qu'elle ne peut garantir qu'elles n'aient pas déjà été publiées {cite:fayed-horse-colours-timurid-painting 247}. Les interprétations présentées sur cette page sont celles de l'auteure et ne constituent pas des jugements définitifs.
+## Limites d'inférence
+L'auteur souligne que nombre des images en couleur de son étude ont été tirées de sites web de musées internationaux, et il ne peut pas confirmer que ces images aient été publiées ici pour la première fois {cite:fayed-horse-colours-timurid-painting 247}. Les lectures sur cette page sont l'opinion de l'auteur, pas le jugement final.
 
 ## Sources
 - {cite:fayed-horse-colours-timurid-painting 246-255}

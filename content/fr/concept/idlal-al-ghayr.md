@@ -2,18 +2,18 @@
 id: concept/idlal-al-ghayr
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/idlal-al-ghayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/idlal-al-ghayr.md}
 ---
 
 ## Résumé
-Sha'rawi interprète le verset ([[passage/quran-3-69|Al Imran 69]]) comme signifiant qu'un groupe parmi les Gens du Livre souhaitait égarer les croyants, mais qu'en réalité, ils ne s'égaraient qu'eux-mêmes. Il utilise cet exemple pour expliquer ce que signifie égarer autrui et les conséquences que cela implique {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1532}.
+Al-Shaarawi récita un verset ([[passage/quran-3-69|Al Imran 69]]) Cependant, un groupe de Gens du Livre voulait induire les disciples en erreur, et en réalité, ils ne se sont trompés qu'eux-mêmes. Il en tira profit pour clarifier le sens et le fardeau des fausses plaintes {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1532}.
 
-## Sentiments d'égarement
-Sha'rawi énumère plusieurs sens du mot : s'égarer et se perdre dans une chose, comme lorsqu'un corps se perd dans la terre et se dissout ; ne pas trouver le chemin de la vérité, comme dans la recherche du Prophète avant la révélation ; et connaître la loi puis s'en détourner {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1534}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1535}.
+## Makna Misguided
+Al-Shaarawi divise la confusion en significations : entrer dans quelque chose et y périr, comme perdre un corps sur terre et être détruit, ne pas être guidé vers la face de la vérité, comme la condition du Prophète avant la révélation, et connaître la méthode mais ensuite s'en écarter {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1534}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1535}.
 
-## Se tromper soi-même et tromper les autres
-Sha'rawi soutient que celui qui connaît la loi et la rejette aggrave son péché en essayant d'égarer autrui, doublant ainsi son égarement. Il utilise cet argument pour distinguer deux versets relatifs aux fardeaux : dans l'un, nul ne porte le fardeau d'autrui, tandis que dans l'autre, ceux qui égarent portent pleinement leurs propres fardeaux ainsi que ceux de ceux qu'ils ont égarés {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1535}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1536}.
+## Se tromper soi-même et induire les autres en erreur
+Al-Shaarawi croyait que quiconque connaît la méthodologie et la rejette devient plus pécheur en essayant d'induire les autres en erreur, car l'erreur augmente pour lui. Il explique la différence entre le verset de Fatir, où aucune âme ne porte le fardeau des autres, et le verset sur l'abeille, où les perdus portent le poids entier et ceux qui trompent {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1535}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1536}.
 
-## Note concernant cette entrée
-Il s'agit de la seule lecture de Sha'rawi, tirée d'une copie numérisée dont l'édition n'est pas encore vérifiée, et présentée sous son nom. Sa description du groupe repose sur son commentaire et n'a pas encore été confrontée à des sources historiques ni à d'autres commentaires (needs_source). Voir aussi [[concept/ahl-al-kitab|Gens du Livre]] et [[concept/talbis-al-haqq|Mélanger vérité et mensonge]].
+## Note d'entrée
+Il s'agit uniquement de la lecture d'Al-Shaarawi, à partir d'une photocopie dont l'édition n'a pas été vérifiée, et qui lui est présentée avec attribution. Sa description de cette secte dépend de son interprétation, et elle n'a pas été examinée à partir de sources historiques ni d'autres interprétations (needs_source). Voir aussi [[concept/ahl-al-kitab|Personnages du Livre]]، و [[concept/talbis-al-haqq|Confusion entre le bien et le mal]].

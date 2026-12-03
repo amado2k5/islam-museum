@@ -2,82 +2,85 @@
 id: concept/ilm
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/ilm.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ilm.md}
 ---
-## Vue d'ensemble
-La quête de la connaissance, dans le hadith d'Abu Hurayra, le trente-sixième des Quarante, est l'un des plus grands chemins qui mènent au Paradis : « Quiconque emprunte un chemin en y cherchant la connaissance, Dieu lui facilite un chemin vers le Paradis. » {cite:ibn-rajab-jami-ulum-hikam p.731}
+## Résumé
+Chercher la connaissance dans le hadith d'Abu Huraira, qui est le trente-sixième des quarante, est l'un des plus grands chemins vers le Paradis : « Quiconque suit le chemin de la recherche de la connaissance, Allah rendra le chemin vers le Paradis facile. » {cite:ibn-rajab-jami-ulum-hikam p.731}
 
-## Rassemblements de commémoration
-Le hadith relie la quête de la connaissance aux rassemblements de souvenir dans les maisons de Dieu, où le Livre est récité et étudié. La tranquillité s'abat sur ceux qui assistent, la miséricorde les enveloppe, les anges les entourent, et Dieu les mentionne parmi ceux qui sont avec Lui. {cite:ibn-rajab-jami-ulum-hikam p.731}
+## Réunion commémorative
+Le hadith est accompagné de rassemblements commémoratifs dans les maisons d'Allah, où le Livre est récité et réfléchi. La paix descend sur son peuple, la miséricorde les enveloppe, les anges les entourent, et Allah se souvient d'eux parmi ceux qui Sont avec Lui. {cite:ibn-rajab-jami-ulum-hikam p.731}
 
-## La fin du hadith
-Le hadith conclut en disant que ce sont les actes qui sauvent, non la lignée : « Quiconque est freiné par ses actes, sa lignée ne le hâtera pas. » {cite:ibn-rajab-jami-ulum-hikam p.731}
+## Clôture de la discussion
+Le hadith conclut que ce sont les actes qui sont sauvés, pas la lignée : « Et quiconque ralentit ses actes, sa lignée ne passera pas rapidement à travers lui. » {cite:ibn-rajab-jami-ulum-hikam p.731}
 
-## Extrait des conférences : le bonheur dans le savoir bénéfique
-L'orateur dit que le bonheur ne réside pas dans l'accumulation de richesses, mais dans le fait que Dieu donne à une personne la connaissance dont elle bénéficie {cite:assabile-omar-abdelkafy aadau-al-islam/ep04 00:30:30}.
-Il exhorte au respect des personnes de savoir et dit que quiconque s'humilie devant Dieu est ressuscité par Lui {cite:assabile-omar-abdelkafy aadau-al-islam/ep04 00:32:00}.
+## Du Cercle du Cheikh : Le bonheur dans une connaissance bénéfique
+Le cheikh disait que le bonheur ne réside pas dans l'accumulation de richesse, mais dans le fait de donner le savoir aux serviteurs qui leur apportent du bénéfice {cite:assabile-omar-abdelkafy aadau-al-islam/ep04 00:30:30}.
+Le cheikh recommandait de respecter et d'honorer les érudits, et mentionna que quiconque s'humilierait devant Dieu serait ressuscité {cite:assabile-omar-abdelkafy aadau-al-islam/ep04 00:32:00}.
 
-## Le savoir dans les leçons du cheikh Omar Abdelkafy (épisodes 1, 2, 3 et 9)
-Le cheikh dit que le chercheur de connaissance rencontre trois obstacles : d'abord le mensonge, le second l'envie, qui ferme le chemin entre les gens et le savoir, et enfin, le monde qui remplit le cœur (selon sa vision). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:01:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:04:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:04:30}
-Il dit que le cœur a besoin d'une leçon de connaissance tous les trois jours, et que lorsque le cœur abandonne la leçon, les membres désobéissent et le monde le submerge (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:25:30} Il soutient que les rassemblements de savoir sont bons, et que l'obéissance dans ces rassemblements peut apporter le plaisir de Dieu, donc un croyant ne doit en détester rien (selon sa vision). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:03:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:03:30}
-Il dit que celui qui parle beaucoup de ce qu'il ne connaît pas n'est pas instruit (sa vision). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:25:30} Il dit que celui qui siège dans un cercle de savoir est meilleur que les anges, car il lutte contre lui-même (sa vision). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:42:00}
+## Connaissances dans les leçons du cheikh Omar Abdul Kafi (premier, deuxième, troisième et neuvième épisodes)
+Le cheikh mentionna que les chercheurs de savoir font face à trois obstacles : le premier est le mensonge ; le second est l'envie qui comble le fossé entre les humains et le savoir ; et le troisième est le monde qui déborde de cœur (selon eux). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:01:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:04:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:04:30}
+Cheikh a dit que le cœur a besoin d'une leçon de connaissance tous les trois jours, et que si le cœur néglige cette leçon, ses membres le violent et le monde l'attaque (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:25:30} Il est mentionné que l'accumulation de connaissances est bonne, et que l'obéissance qui s'y trouve peut apporter le toucher d'Allah, donc les croyants ne sous-estiment rien de ce savoir (leur opinion). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:03:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:03:30}
+Il a dit que quiconque parle trop de choses qu'il ne connaît pas ne connaît pas (son opinion). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:25:30} Il a dit que la personne qui siège dans le cercle de la connaissance est meilleure que l'ange parce qu'elle lutte avec elle-même (son avis). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:42:00}
 
-## Extrait des conférences Tafsir du cheikh Omar Abdelkafy (épisode 3)
+## D'après la leçon du cheikh Omar Abdul Kafi : Exégèse coranique (Épisode 3)
 
-Le cheikh critique l'exploration d'un savoir sans aucun bénéfice, et donne pour exemple la recherche du nom du loup qui n'a pas mangé le fils de Yaqub, qu'il considère comme entrant dans un sujet sans rien y gagner {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:26:00}.
+Cheikh critiquait la recherche scientifique comme inutile, la qualifiant de recherche du nom d'un loup qui n'avait pas mangé le fils de Jacob, et de considérer cela comme un sujet inutile {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:26:00}.
 
-## Extrait des conférences Tafsir du cheikh Omar Abdelkafy (épisode 7)
+## Extrait de la leçon du cheikh Omar Abdul Kafi : Interprétation coranique (Épisode 7)
 
-Le cheikh dit qu'une personne dans un cercle de connaissance est comme un poisson dans l'eau : sa vie est assurée lorsqu'elle est dans son cadre naturel, et s'il en est loin, la destruction est plus proche {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:43:30}. Il demande comment le cœur est nourri lors de tels rassemblements {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:43:30}.
+Le cheikh disait qu'une personne qui recueille le savoir est comme un poisson dans l'eau ; sa vie est garantie tant qu'elle reste dans son environnement naturel, et s'elle en est loin, la destruction est proche. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:43:30}. Et il se demanda comment le cœur était nourri lors d'une telle rencontre {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:43:30}.
 
-Il fait référence au dicton selon lequel le compagnon de ces bons asseyeurs ne souffre jamais de douleur (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:46:30}. Il soutient que le musulman qui siège dans un cercle de savoir est supérieur aux anges, puisque la nourriture des anges est la glorification, proclamant l'unité et la sanctification de Dieu, dont ils ne se lassent jamais {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:46:30}.
+Il a montré que les vrais serviteurs ne souffrent jamais à cause de leurs amis (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:46:30}. Il croyait qu'un musulman qui s'assoit dans le rassemblement de la connaissance surpassera les anges, car la nourriture des anges est l'honneur, la louange et la purification qu'ils n'abandonnent jamais {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:46:30}.
 
-Il dit que le croyant ressemble aux anges dans la prière, et relie les ailes des anges, par deux, trois et quatre, aux rak'as des cinq prières (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:47:00}. Il considère que dans la prière extérieure, il surpasse les anges en s'asseyant et en écoutant ce qui est bon pendant que la miséricorde descend {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:47:00}.
+Il a dit que les croyants ressemblent à des anges en prière, reliant ailes à celles de deux, trois et un quart, ainsi que le nombre de rak'ahs dans cinq prières (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:47:00}. Il croyait qu'en dehors de la prière, il surpassait les anges en s'asseyant et en écoutant la bonté, et que la miséricorde était descendue {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:47:00}.
 
-## Extrait des conférences Sharh Ketab al-Fawaed du cheikh Omar Abdelkafy (épisode 5)
-Le cheikh énumère dix choses qui sont perdues et qui ne profitent à personne ; la première est la connaissance sur laquelle on ne met pas en pratique (needs_source: the transcript does not clearly name who made the list), et il nomme la seconde comme un travail sans sincérité ou en suivant l'exemple {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:19:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:35:30}.
-Le cheikh dit que la connaissance ne réside pas dans la narration importante mais dans la crainte de Dieu (sa vision) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:20:00}.
-Il explique un dicton dont l'auteur n'est pas nommé dans ce passage (needs_source) : les gens de savoir et de sagesse sont ceux dont le cœur est ravivé par le désir tuant, tandis que celui qui tue son cœur et ravive le désir ne possède la sagesse qu'en tant qu'objet emprunté sur sa langue {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:15:00}.
-Il donne l'exemple d'un homme qui a mémorisé le Coran et quarante mille proverbes mais n'applique pas ce qu'il sait (l'exemple du cheikh, son point de vue) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:23:00}.
+## Extrait de la leçon du cheikh Omar Abdul Kafi : Explication du Livre des Bénéfices (Épisode 5)
+Le cheikh mentionna dix objets perdus qui n'avaient pas été utilisés par leurs propriétaires, la première étant un savoir non pratiqué ⁦(needs_source: النص لا يسمّي صاحب هذا التعداد بوضوح)⁩, et il est affirmé que le second est un acte sans sincérité ni imitation {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:19:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:35:30}.
+Le cheikh a dit que la connaissance ne vient pas de récits abondants, mais que la connaissance est la peur (selon lui) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:20:00}.
+Cheikh explique un proverbe dont l'auteur n'est pas mentionné dans cette section (needs_source), ce qui signifie que les savant et les sages sont ceux dont le cœur est ravivé par des passions tueuses, et que quiconque tue leur cœur et ravive cette passion, cette connaissance et cette sagesse est ouvert sur leurs langues {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:15:00}.
+Le cheikh donna l'exemple d'un homme qui mémorisait le Coran et quarante mille hadiths mais n'appliquait pas ce qu'il savait (l'exemple du cheikh, selon lui). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:23:00}.
 
-## Al Naba Al Safi : à la recherche de la connaissance et de la persévérance
-Il dit que le chimiste Jabir ibn Hayyan s'est tourné vers la prière nocturne lorsqu'il était bloqué sur un problème, et que la difficulté d'étude vient des péchés plutôt que du programme scolaire (needs_source: the story of Jabir ibn Hayyan). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:19:00}
+## Pure Spring : Demande et Patience
+Cheikh mentionna que le chimiste Jabir ibn Hayyan, chaque fois que quelque chose devenait difficile pour lui, utilisait les prières nocturnes, et il disait que les difficultés d'apprentissage découlaient du péché, pas du programme scolaire ⁦(needs_source: حكاية جابر بن حيان)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:19:00}
 
-Il raconte comment al-Shafi'i a perdu sa mémorisation après avoir jeté un coup d'œil à une femme et l'a retrouvée après repentir ; il dit qu'al-Shafi'i a couvert la page de gauche pour mémoriser, et qu'il applique la méthode aux élèves (needs_source: the story of al-Shafi'i). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:19:30}
+Le cheikh raconta que l'imam Al-Shafi'i l'avait mémorisée après avoir vu une femme, puis l'avait prise par repentance, et qu'il avait l'habitude de couvrir la page de gauche pour mémoriser, et que le cheikh appliquait cela aux étudiants en sciences ⁦(needs_source: حكاية الشافعي)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:19:30}
 
-Il oppose un élève qui réussit par la patience avec le programme à un élève qui échoue par impatience, et affirme que la patience est nécessaire autant dans l'étude que dans le mariage. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:10:00}
+Sheikh a comparé un élève qui réussit patiemment dans le programme à un élève qui échoue à cause de la précision de son programme, disant que la patience est nécessaire pour apprendre autant que pour le mariage. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:10:00}
 
-Il décrit l'Imam al-Shafi'i comme celui qui a rempli la terre de savoir, comme le fondateur des principes de jurisprudence, et comme l'appartenant aux Quraysh (needs_source: the descriptions of al-Shafi'i). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:02:30}
+Le cheikh Imam Al-Shafi'i le décrivit comme un érudit qui remplissait la terre de savoir, comme le fondateur des principes de la phyrisprudence et comme l'un des Quraysh. ⁦(needs_source: أوصاف الشافعي)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:02:30}
 
-Il affirme qu'il faut apprendre les règles de jurisprudence, qui sont le minimum qu'un croyant doit connaître ; la zakat doit être donnée ouvertement, tandis que la charité volontaire peut être privée. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:20:00}
+Le cheikh a déclaré qu'un musulman doit étudier les règles légales, qui sont les choses minimales qu'une communauté doit connaître, et que la zakat est payée ouvertement, tandis que les actes volontaires peuvent être donnés en secret. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:20:00}
 
-## Connaissances et chercheurs dans les leçons
-Il cite un hadith en transmettant les paroles telles qu'elles ont été entendues, et affirme qu'un porteur de savoir peut ne pas comprendre ce qu'il porte. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:08:30}
+## Sciences et licence en matières
+Il citait des hadiths lors de ses discours à mesure qu'il entendait, et disait que le porteur de savoir ne pouvait pas comprendre ce qu'il apportait. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:08:30}
 
-Il raconte qu'Umar ibn al-Khattab adressa un questionneur sur l'héritage à Muadh ibn Jabal, un interrogateur à Ubay ibn Ka'b, et d'autres à Ibn Mas'ud et Ali, disant qu'il n'était lui-même qu'un distributeur. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:23:30}
+On raconte qu'Umar ibn al-Khattab adressa à un pétitionnaire l'existence de l'héritage à Mu'adh ibn Jabal, des questions sur la lecture à Ubayy ibn Ka'b, et d'autres à Ibn Mas'ud et Ali, affirmant qu'il n'était qu'un distributeur. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:23:30}
 
-Il affirme que les compagnons, les successeurs et les érudits comprenaient à la fois des riches et des pauvres, et que la sincérité ne se mesure pas à la richesse (needs_source: the examples of wealthy scholars). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:41:00}
+Il disait que parmi les Compagnons, les Disciples et les érudits se trouvaient riches et pauvres, et que la sincérité ne se mesurait pas à la richesse ⁦(needs_source: أمثلة الأغنياء من العلماء)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:41:00}
 
-Il fait référence au récit du Coran sur Qarun, qui attribuait sa richesse aux connaissances qu'il possédait, et affirme que de telles affirmations sont répétées sans en être conscients. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:23:30}
+Cheikh a déclaré que Qarun associait sa richesse à la connaissance qu'il partageait entre lui, et il a affirmé que de telles déclarations étaient répétées sans en comprendre le sens. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:23:30}
 
-Il se souvient de l'affirmation de Qarun selon laquelle sa richesse venait de sa propre connaissance, et affirme qu'il ne faut pas se réjouir comme il l'a fait. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:13:30}
+Cheikh mentionna l'affirmation de Qarun selon laquelle sa richesse vient de sa connaissance, et il a dit qu'on ne devait pas se réjouir comme il se réjouit. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:13:30}
 
-Il cite un verset coranique sur le fait de ne pas parler sans connaissance. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:29:30}
+Il cita un verset pour s'abstenir de parler sans connaissance. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:29:30}
 
-Il cite un verset coranique sur le fait de ne pas poursuivre ce dont on n'a aucune connaissance. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:10:00}
+Il cita un verset sur le fait de se retenir de discuter de choses inconnues de quelqu'un. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:10:00}
 
-Il propose trois étapes : d'abord s'y tenir au Livre et à la Sunna, ensuite consulter un érudit pieux en cas de crise, et troisième réduire les péchés autant que possible. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:14:30}
+Le cheikh considère que la première étape est d'obéir au Coran et à la Sunna ; la deuxième étape est de revenir auprès des érudits justes en temps de difficulté ; et la troisième étape est de réduire le péché autant que possible. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:14:30}
 
-Répondant à un appelant, il dit que tout ce qu'une personne souhaite est exaucé au Paradis, et qu'il peut rencontrer les compagnons et érudits tels qu'Abu Hanifa et Moïse, s'il le souhaite (needs_source: statements about Paradise). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:40:00}
+Le cheikh répondit que tout ce que quelqu'un désire, il le donnera au paradis, disant qu'il peut rencontrer les compagnons et érudits comme Abu Hanifa et Musa, si Allah le permet. ⁦(needs_source: ما يُقال عن الجنة)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:40:00}
 
-## Le point de vue de l'orateur : chercher la connaissance et agir en conséquence
-Il soutient que le bien doit être commandé et que le mal n'est interdit qu'avec la connaissance et la douceur, et donne l'exemple d'un père avertissant son fils de fumer tout en fumant lui-même, citant un vers poétique. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:19:30}
+## L'opinion du cheikh : À propos de la recherche de connaissances et d'agir en conséquence
+Le cheikh disait que commander le bien et interdire le mal ne peut se faire qu'avec la connaissance et la douceur. Il donna l'exemple d'un père qui interdisait à son fils de fumer pendant qu'il fumait, en citant un vers d'un poème. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:19:30}
 
-Il critique ceux qui n'honorent pas les érudits ou les anciens et ceux qui rompent les liens de parenté, et qualifie ces formes à la fois de négligence et de sévérité. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:22:00}
+Le cheikh a critiqué ceux qui manquent de respect aux érudits et aux parents, ainsi qu'à ceux qui rompent les liens familiaux, considérant cela à la fois comme de la négligence et de la violence. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:22:00}
 
-Il critique les personnes qui ne consultent un savant que pour argumenter et le corriger. Il raconte que Hasan al-Basri écoutait attentivement un jeune orateur et décrit les manières d'écouter. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:01:30}
+Il critiquait ceux qui s'asseyaient avec les érudits pour débattre et ne corrigea que leurs propos, et il raconta à propos d'Al-Hasan Al-Basri qu'il écoutait attentivement un jeune orateur et expliquait l'étiquette de l'écoute. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:01:30}
 
-## Extrait des conférences Sharh Ketab Al-Fawaed du cheikh Omar Abdelkafy (épisode 8)
+## Extrait de la leçon du cheikh Omar Abdul Kafi : Explication du Livre des Bénéfices (Épisode 8)
 
-Le cheikh dit que le cœur est l'instrument de la connaissance et l'homme est le connaisseur, défendant la supériorité d'Adam sur les anges par la connaissance. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep8 00:36:30} ⁦(needs_source: the recording wording is partly garbled)⁩ Il donne la parabole du cœur comme une maison dans laquelle s'ouvre un jardin de la miséricorde de Dieu et un arbre de la connaissance est planté. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep8 00:19:30} ⁦(needs_source: the recording wording is partly garbled)⁩
+Cheikh mentionne que le cœur est l'instrument de la connaissance et que les humains sont des érudits, et qu'il déduit la connaissance des anges par la miséricorde d'Adam. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep08 00:36:30} ⁦(needs_source: صياغة التسجيل مضطربة)⁩ Il donne au cœur l'exemple d'une maison qui ouvre au serviteur un jardin de la miséricorde de Dieu, planté au milieu de celui-ci, un arbre de connaissance. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep08 00:19:30} ⁦(needs_source: نسبة المثل غير واضحة)⁩
+
+## Dans l'Encyclopédie du contenu islamique
+Cette carte fait de la quête de la connaissance l'une des branches les plus importantes de la foi et l'un des devoirs les plus obligatoires en islam, en donnant la priorité à la connaissance plutôt qu'à l'action car c'est une exigence et en l'assimilant à la pureté dans la prière. Cette carte explique que la connaissance louée est la connaissance transmise aux prophètes. {cite:islamenc 114/22398}

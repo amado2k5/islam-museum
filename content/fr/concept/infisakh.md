@@ -2,44 +2,44 @@
 id: concept/infisakh
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/infisakh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/infisakh.md}
 ---
 ## Définition
-Infisakh est le pronom réfléchi de fasakh, qui signifie défaire et disparaître. Pour les juristes, il s'agit de la dissolution d'un contrat, soit de lui-même, soit par la volonté des parties ou de l'une d'entre elles. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3520}
+Linguistiquement, l'annulation signifie annulation et dissolution. Selon des experts juridiques, la dissolution du contrat se fait en elle-même, à la volonté des parties contractantes, ou par l'une d'elles. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3520}
 
-## Termes associés
-- Fasakh : défaire le lien d’un contrat par la volonté d’une ou des deux parties, ou par un juge. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3522}
-- Iqala : résiliation d’un contrat par consentement mutuel, cause volontaire de dissolution des contrats exécutoires. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3523}
-- Intiha' : l'achèvement d'un contrat, comme la fin d'un contrat de travail ou le décès d'un conjoint. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3521}
-- Butlan et fasad : pour les Hanafites, un contrat nul est un contrat illégitime par son origine ou par ses attributs, et un contrat invalide est licite par son origine mais non par ses attributs. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3521}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3522}
+## Termes connexes
+- Annulation : Le contrat est dissous par la volonté d'une ou des deux parties, ou par décision d'un juge. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3522}
+- Résiliation : Le contrat prend fin avec un consentement mutuel, ce qui constitue l'une des raisons de résiliation volontaire dans un contrat contraignant. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3523}
+- Résiliation : Un contrat qui prend fin, comme la fin d'un bail ou le décès de l'un des conjoints. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3521}
+- Invalidité et corruption : Un contrat nul selon les hanafites sauf validité sur la base de sa nature ou description originelle, et un contrat corrompu est ce qui est valable en raison de son origine sans sa description. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3521}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3522}
 
-## Causes
-- Volontaire : fasakh, iqala, décision d’un juge et excuses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3522}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3523}
-- Cas involontaires : la disparition de l’objet, le décès d’une partie, un changement de capacité, une revendication d’un tiers (istihqaq), l’usurpation et l’impossibilité d’exécuter le contrat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3524}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3531}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3532}
+## Causes de la dissolution
+- Optionnel : annulation du mariage, rejet, décision de justice et motifs. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3522}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3523}
+- Non optionnel : perte pour la partie contractante, décès de l'une des parties contractantes, changement de capacité, de droits, de procuration et incapacité à poursuivre les conditions du contrat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3524}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3531}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3532}
 
-## Disparition de l'objet
-- Les contrats immédiats, tels qu'une vente ferme, un règlement ou une donation, ne sont pas dissous par la disparition de l'objet après sa réception. Avant cette réception, les avis divergent : les Malikites considèrent qu'une vente de biens mesurés est dissoute, tandis que les Hanafites et les Chafi'ites la considèrent comme dissoute lorsque l'objet disparaît avant sa réception. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3524}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3525}
-- Les contrats à durée indéterminée tels que les contrats de location, de prêt et de mandat sont dissous lorsque l'objet périt, que ce soit avant ou après sa réception, et seulement pour la période future. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3525}
+## Dommages aux marchandises contractées
+- Les contrats directs tels que la vente absolue, le règlement et l'octroi ne sont pas annulés par la destruction des biens contractés après possession. Quant à la prise de propriété avant la propriété, il existe une explication détaillée : Malikis considère les ventes comme annulées dans les cas de biens entre personnes de même sexe, tandis que les hanafites et les shafi'is considèrent les ventes comme annulées avant la possession. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3524}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3525}
+- Les contrats en cours, tels que les baux, prêts et agents, prendront fin en raison de dommages causés à la propriété louée, avant et après réception, et se termineront dans le futur, non dans le passé. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3525}
 
-## Décès d'une partie
-- Le décès n'affecte pas les contrats immédiats une fois le transfert effectué ; un mariage prend fin par consentement mutuel en cas de décès. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3526}
-- Contrat de location : la majorité considère qu’il n’est pas dissous par le décès d’une partie ; les hanafites le considèrent dissous si la partie a contracté pour elle-même, puisque le bénéfice se constitue progressivement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3526}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3527}
-- Les contrats non contraignants tels que les contrats de prêt, d'agence, de partenariat et de dépôt sont généralement dissous par le décès d'une partie. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3527}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3528}
-- Un contrat de cautionnement n'est pas dissous par le décès de la caution ou du débiteur principal ; un gage n'est pas dissous par le décès de l'une ou l'autre des parties après sa livraison. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3528}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3529}
+## Décès de l'un des entrepreneurs
+- Le décès n'affecte pas directement le contrat prévu, comme une vente après un transfert de propriété, mais un contrat de mariage se termine par le décès par accord. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3526}
+- Ijara : Selon la majorité, le contrat n'est pas annulé après le décès de l'une des parties contractantes, et selon l'école hanafite, le contrat est annulé si le contrat est pour soi, car le bénéfice apparaît progressivement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3526}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3527}
+- Les contrats non essentiels tels que les prêts, les procurations, les sociétés et les dépôts sont annulés après le décès de l'une des parties contractantes dans l'affaire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3527}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3528}
+- La garantie n'est pas résiliée après le décès du garant ou de la partie sponsorisée, et l'hypothèque n'est pas résiliée après acceptation après décès de l'une ou l'autre partie au contrat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3528}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3529}
 
-## Changement de capacité
-- La folie, l'inconscience et l'apostasie dissolvent à la majorité les contrats non contraignants tels que le partenariat, le mandat, le dépôt et le prêt. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3529}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3530}
-- L'apostasie d'un conjoint dissout le mariage selon l'avis des juristes, conformément au texte coranique de la sourate al-Mumtahana (60:10) ; les modalités diffèrent selon que le mariage a lieu avant ou après la consommation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3530}
+## Changements d'éligibilité
+- La folie, l'évanouissement et l'apostasie annulent des contrats inutiles tels que la spéculation, les partenariats, les agences, les dépôts et les prêts, selon la majorité des experts juridiques. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3529}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3530}
+- L'apostasie exige l'annulation du mariage selon la majorité des juristes, comme en témoigne la parole d'Allah dans la sourate Al-Mumtahina (verset 10). Et les détails sont avant et après la consommation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3530}
 
-## Istihqaq et usurpation
-- L'istihqaq est la démonstration qu'une chose appartient à une personne autre que le vendeur. Pour les hanafites, elle n'entraîne pas la dissolution de la vente en soi, mais la suspend avec le consentement du demandeur ; les malikites, les chaféites et les hanbalites considèrent que la vente est dissoute. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3531}
-- Usurpation d'un bien loué : selon l'école hanafite, le bail est dissous ; selon l'école malikite, il s'agit d'une destruction du bien ; selon les écoles shafi'ite et hanbalite, le locataire a la possibilité de dissoudre le bail. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3531}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3532}
+## Droits et acquisitions
+- Le droit est une manifestation que l'objet est un droit à l'égard d'une partie autre que le vendeur. Selon Hanafi, l'annulation ne nécessite pas d'annulation mais le contrat est suspendu avec le consentement du destinataire légitime, tandis que selon Maliki, Shafi'i et Hanbali, la vente est annulée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3531}
+- Prise de contrôle des droits de location : Hanafi considérait cela comme une annulation dans une affaire bien connue, Maliki l'a liée à la destruction du lien, et Shafi'i et Hanbal y ont vu une option pour le locataire afin de l'annuler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3531}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3532}
 
-## dissolution partielle
-Lorsque la dissolution atteint une partie de l'objet, elle peut atteindre la totalité ; c'est la question du partage d'un accord (tafriq al-safqa), sur laquelle les avis divergent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3532}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3533}
+## Perturbation de la pièce et son impact sur l'ensemble
+Si une partie de la partie contractée du contrat est résiliée, le contrat peut être résilié intégralement. Le défaut de paiement est ce qu'on appelle la dissolution de la transaction, et il existe des différences et des détails. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3532}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3533}
 
-## Effets
-- Un contrat immédiat est défait dès son origine, et un contrat continu dès sa dissolution. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3534}
-- Si l'objet reste inchangé, il retourne à son propriétaire ; s'il a été modifié par augmentation ou diminution, les règles diffèrent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3534}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3535}
-- Une perte sans faute ni négligence incombe au propriétaire, et une perte causée par une partie incombe à cette partie ; après dissolution, le bien est détenu en fiducie par la partie qui n’en est pas propriétaire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3535}
+## Impact de la dégradation
+- Les contrats au comptant s'élèvent à partir de leur point d'origine, et les contrats continus à partir de ce point. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3534}
+- Si les marchandises sous contrat ne changent pas, elles sont restituées spécifiquement à leurs propriétaires, et si elles changent, elles sont détaillées sous forme d'additions ou de soustractions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3534}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3535}
+- Annulation par destruction sans négligence ni négligence envers le propriétaire, et par destruction par la partie causant le dommage, et qui, après dissolution, se voit confier la confiance à quelqu'un d'autre que le propriétaire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3535}

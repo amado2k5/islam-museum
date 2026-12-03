@@ -2,26 +2,26 @@
 id: concept/huquq-al-muslim-ala-akhihi
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/huquq-al-muslim-ala-akhihi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/huquq-al-muslim-ala-akhihi.md}
 ---
 ## Résumé
-Dans la troisième leçon de sa série sur les droits, le cheikh Omar Abdelkafy aborde les droits d'un musulman sur un autre musulman, après les droits des époux. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:01:00}
+Cheikh Omar Abdel Kafi discute dans le troisième épisode de la série « Les droits » d'un musulman sur son frère musulman, après les droits d'un partenaire. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:01:00}
 
 ## Six droits
-Le cheikh énumère six droits du musulman sur son frère : saluer lors d’une rencontre, rendre visite au malade, assister aux funérailles, féliciter son frère lorsqu’il lui arrive quelque chose de bien et le consoler en cas de malheur. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:03:00} (needs_source: the full list is not clear in the transcript)
+Le cheikh a promis six droits à un musulman au détriment de son frère, notamment accueillir les malades lorsqu'ils se rencontrent, rendre visite aux malades après les funérailles, féliciter son frère s'il vit de bonnes choses, et lui présenter ses condoléances lorsqu'il vit une catastrophe. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:03:00} ⁦(needs_source: القائمة كاملة غير واضحة في التسجيل)⁩
 
-## Salutations et liens de parenté
-Le cheikh parle de personnes qui cessent de saluer leurs proches à cause d'une querelle et les exhorte à répandre les salutations parmi la population. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:03:30}
-Il affirme que maintenir les liens de parenté signifie se rapprocher de ceux qui vous ont coupé les ponts, et pas seulement de ceux qui restent en contact avec vous. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:04:00}
+## Paix et liens familiaux
+Le cheikh a parlé de la possibilité de quitter la paix entre les proches en raison de différends et a exhorté à la propagation de la paix au sein de la communauté. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:03:30}
+Il a dit que maintenir des liens de parenté signifie que quelqu'un est lié à la personne qui les brise, et non à celle qui les relie. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:04:00}
 
-## Soutenir un frère
-Il dit que lorsqu'un frère est en difficulté, son frère doit se tenir à ses côtés et lui rendre visite, sans attendre qu'on le lui demande. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:05:00}
+## Debout avec ton frère
+Le cheikh a dit que si un frère rencontre des problèmes, il doit rester à ses côtés, lui rendre visite et ne pas attendre. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:05:00}
 
-## Aider un frère
-Il rapporte un dicton sur l'aide à apporter à un frère, qu'il soit victime ou auteur d'une injustice, et indique qu'un interlocuteur a demandé comment aider celui qui fait le mal ; la réponse n'est pas claire dans la transcription (needs_source). {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:06:30}
+## Soutien fraternel
+Le cheikh a raconté un hadith sur le soutien à un frère, à la fois l'oppresseur et l'opprimé, et a mentionné qu'un questionneur avait demandé comment soutenir un oppresseur, mais la réponse était floue (needs_source). {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:06:30}
 
-## médisance
-Le cheikh met en garde contre la médisance et la compare à un feu qui consume le bois, affirmant que tous les hommes y tombent. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:08:30}
-Il observe que la médisance s'est répandue dans les bureaux, les réunions et les quartiers, et qu'à son époque, les hommes s'y adonnent davantage que les femmes. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:09:00}
-Il définit cela comme le fait de parler d'un frère en évoquant ce qu'il n'aime pas : si la chose est en lui, c'est de la médisance, et si elle n'est pas en lui, c'est de la calomnie. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:09:00}
+## Absence
+Le cheikh mettait en garde contre toute insulte, la comparant à du bois qui consume le feu, et déclara que tout le monde y tomberait. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:08:30}
+Il estime que la diffamation s'est répandue dans les bureaux, les réunions et dans l'environnement, et qu'elle est plus courante chez les hommes de notre époque que chez les femmes. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:09:00}
+Il définit cela comme mentionner ton frère dans quelque chose qu'il n'aime pas ; s'il a ce que tu as mentionné, c'est de la calomnie, et sinon, c'est de la calomnie. {cite:assabile-omar-abdelkafy al-hoquq/ep03 00:09:00}

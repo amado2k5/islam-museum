@@ -2,16 +2,16 @@
 id: concept/inikas
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/inikas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/inikas.md}
 ---
 ## Définition
-Inikas est le pronom réfléchi de 'aks, qui consiste à inverser le début d'une chose à sa fin. Parmi les usulis, l'analogie inverse (qiyas al-'aks) est l'établissement de l'inverse d'une règle pour une chose semblable, car les deux sont inversées dans leur cause. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+Enix signifie littéralement l'inversion de l'inverse, c'est-à-dire l'inversion initiale de quelque chose jusqu'à la fin. Chez les ossulis, l'analogie inverse (mesure inverse) est la preuve du jugement opposé de quelque chose de similaire, car les deux sont inversés dans leur cause. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
 
-## Parmi les usulis
-Inikas désigne l'absence d'une règle due à l'absence de sa cause, comme l'interdiction du vin prend fin avec la fin de son ivresse. Son contraire est ittirad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+## Parmi les eusulistes
+Il s'agit de l'absence de décision due à l'absence de cause, où l'interdiction du vin prend fin par la fin de l'ivresse. L'inverse est l'importation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
 
-## Le statut comme moyen de connaître la cause
-- La plupart des usulis considèrent que l'inikas, associé à l'ittirad, est un moyen de connaître la cause. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
-- Les hanafites et de nombreux ash'arites, dont al-Ghazali et al-Amidi, ne le prennent pas en compte. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
-- Certains estiment que l'inikas est une condition de la cause, tandis que d'autres ne l'exigent pas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+## Statut comme moyen d'en connaître les raisons
+- La plupart des utilisateurs pensent que l'inversion avec Etrides est un moyen de découvrir pourquoi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+- Les hanafites et de nombreux Ash'ari, dont Al-Ghazali et Al-Umaydi, ne les considèrent pas comme tels. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+- Certaines personnes pensent que la rechute est une condition à l'origine de la cause, tandis que d'autres ne le sont pas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}

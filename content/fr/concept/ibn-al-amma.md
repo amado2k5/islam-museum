@@ -2,14 +2,14 @@
 id: concept/ibn-al-amma
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/ibn-al-amma.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ibn-al-amma.md}
 ---
 ## Résumé
-Par le sang, le fils d'une tante paternelle est l'enfant mâle né d'une tante paternelle par le sang, qu'elle soit sœur du père par les deux parents, par le père seulement ou par la mère seulement. Par adoption, il est le fils de la sœur adoptive du père. Sans autre précision, le terme désigne le lien de sang. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1465}
+Par le sang, un cousin paternel est le fils d'une tante du côté paternel, qu'il soit la sœur des deux parents, uniquement du père, ou seulement de la mère. Par adoption, il est le neveu adoptif du père. Sans aucun doute, ce mot signifie lien de sang. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1465}
 
-## Règle générale
-Les juristes s'accordent à dire qu'il fait partie de ceux qui ont des liens de sang par une femme qui n'est pas un mahram : le devoir de parenté s'applique à lui, il peut épouser sa cousine maternelle et il n'est pas tenu de verser une pension alimentaire à moins d'être héritier, avec des différences et des précisions sur ce point. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1465}
+## Conclusion générale
+Les experts juridiques s'accordent à dire que, parmi ceux qui entretiennent des liens sanguins avec des femmes non-mahram : l'obligation de parenté est d'épouser une cousine maternelle, et l'allocation ne doit lui être accordée que si elle est héritière, avec des divergences et des détails à ce sujet. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1465}
 
-## Là où il est discuté
-Les juristes traitent de ses règles en matière d'héritage, de prière funéraire, de mariage et d'entretien, et le détail se trouve dans l'entrée sur la parenté (arham). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1465}
+## Rechercher l'emplacement
+Les experts juridiques discutent des règles concernant l'héritage, les prières funéraires, le mariage, la pension alimentaire et les détails dans l'introduction de la parenté (Arham). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1465}

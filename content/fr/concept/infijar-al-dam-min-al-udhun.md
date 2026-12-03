@@ -2,10 +2,10 @@
 id: concept/infijar-al-dam-min-al-udhun
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/infijar-al-dam-min-al-udhun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/infijar-al-dam-min-al-udhun.md}
 ---
-## Ses causes
-Le sang jaillissant de l'oreille peut suivre le même cours qu'un saignement de nez en étant une crise ; il peut provenir d'une plénitude entraînant la rupture, la déchirure ou l'ouverture d'un vaisseau ; ou d'une collision ou d'un coup {cite:canon-ibn-sina-print-v2 p.229}
-## Ses traitements
-Les crises de ce genre ne doivent pas être contrôlées à moins qu'elles ne conduisent à la faiblesse et à l'évanouissement ; les autres sont contrôlées — par des astringents, des caustiques ou des réfrigérants — et de chaque type, il nomme ce qui est connu, dont certains ont été essayés (les noms et les mesures des médicaments, des jus et des remèdes éprouvés ne sont pas consignés) {cite:canon-ibn-sina-print-v2 p.229}
+## Causes
+Le sang qui sort de l'oreille peut suivre le même chemin qu'un saignement de nez lors d'une crise ; il peut être causé par des plaques provoquant des déchiratures, des déchirures ou des ruptures dans certains vaisseaux ; ou à la suite de collisions ou de coups. {cite:canon-ibn-sina-print-v2 p.229}
+## Traitement
+De telles attaques ne doivent être contrôlées que si elles provoquent faiblesse et évanouissements ; d'autres attaques peuvent être contrôlées — avec des pinces, cautériseurs ou glacières — et pour chaque type, ce qui est connu est mentionné, et certaines ont été essayées (les noms et mesures des médicaments, liquides et traitements prouvés ne sont pas enregistrés) {cite:canon-ibn-sina-print-v2 p.229}
