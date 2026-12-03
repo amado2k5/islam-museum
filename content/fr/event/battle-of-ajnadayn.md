@@ -2,26 +2,22 @@
 id: event/battle-of-ajnadayn
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/battle-of-ajnadayn.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/battle-of-ajnadayn.md}
 ---
-## Vue d'ensemble
-Al-Baladhuri rapporte que les Byzantins rassemblèrent environ cent mille hommes pour la bataille d'Ajnadayn, et qu'Héraclius séjournait ce jour-là à Homs. Les musulmans combattirent très âprement, [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] se distingua grandement, et la bataille s'acheva par la défaite des Byzantins. {cite:futuh-buldan-maarif-1407 p.157} Elle fait partie de la [[event/conquest-of-syria|conquête de la Syrie]].
+## Résumé
+Al-Baladhuri raconte que les Romains rassemblent environ cent mille soldats pour la bataille de la Seconde Armadaine, et qu'Héraclius vivait alors à Homs. Les musulmans combattirent férocement et servirent avec beaucoup de courage [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] Un bel exploit, et la bataille se termina par une défaite romaine. {cite:futuh-buldan-maarif-1407 p.157} Cela fait partie de [[event/conquest-of-syria|Fath al-Sham]].
 
-## Les martyrs
-Al-Baladhuri nomme parmi ceux qui y tombèrent en martyrs [[person/abdullah-ibn-al-zubayr-ibn-abd-al-muttalib|Abd Allah ibn al-Zubayr ibn Abd al-Muttalib]] et [[person/tulayb-ibn-umayr|Tulayb ibn Umayr]], dont la main droite fut tranchée lors d'un duel avant qu'il ne soit tué. Il en nomme d'autres, comme [[person/salama-ibn-hisham|Salama ibn Hisham]] et [[person/ikrima-ibn-abi-jahl|Ikrima ibn Abi Jahl]], et il rapporte que de certains on disait qu'ils avaient été tués à Mu'ta, au Yarmouk ou à Marj al-Saffar. {cite:futuh-buldan-maarif-1407 p.157}
+## Pour Martir
+Al-Baladhuri mentionne ceux qui y devinrent martyrs [[person/abdullah-ibn-al-zubayr-ibn-abd-al-muttalib|Abdullah bin Al-Zubayr bin Abdul Muttalib]] و [[person/tulayb-ibn-umayr|Tlaib bin Umair]], et sa main droite fut touchée par un duel puis mourut. Il en mentionna d'autres comme [[person/salama-ibn-hisham|Salama bin Hisham]] و [[person/ikrima-ibn-abi-jahl|Ikrimah ibn Abi Jahl]], et il fut rapporté que certaines personnes seraient mortes à Mu'tah, Yarmouk ou Marj al-Safar. {cite:futuh-buldan-maarif-1407 p.157}
 
-## Héraclius et la date
-Al-Baladhuri dit que lorsque la nouvelle parvint à [[person/heraclius|Héraclius]], il s'alarma et se transporta de Homs à Antioche, et l'on disait que sa fuite avait eu lieu à l'arrivée des musulmans en Syrie. {cite:futuh-buldan-maarif-1407 p.157}
+## Hercule et l'histoire
+Al-Baladhuri mentionne que [[person/heraclius|Hercule]] À l'annonce de la nouvelle, il paniqua et quitta Homs pour Antioche. On raconte que sa fuite eut lieu lorsque les musulmans arrivèrent au Levant. {cite:futuh-buldan-maarif-1407 p.157}
 
-La plupart des sources placent la bataille un lundi, douze nuits avant la fin de Jumada al-Ula 13 H, et deux autres récits la placent en Jumada al-Akhira. La conversion grégorienne est déduite. {cite:futuh-buldan-maarif-1407 p.157} Elle eut lieu à [[place/ajnadayn|Ajnadayn]].
+Cet événement eut lieu à Al-Aqsa lundi, douze nuits restantes de Jumada al-Awwal en l'an 13 H, et dans deux autres récits à Jumada al-Akhirah. La conversion grégorienne fut révélée. {cite:futuh-buldan-maarif-1407 p.157} L'emplacement est à [[place/ajnadayn|Ajnadayn]].
 
-## Le récit de l'Encyclopédie de l'Islam
-L'Encyclopédie de l'Islam (2e éd.), dans une notice non signée, décrit Adjnadayn comme le nom traditionnel du site d'une bataille livrée en Jumada I ou II 13 (juillet-août 634) entre les envahisseurs arabes musulmans et les défenseurs grecs de la Palestine. Un raisonnement topographique place la bataille sur l'oued al-Samt, près des deux villages d'al-Dabbana, et le nom traditionnel semble être né du duel al-Dabbanatayn, confondu avec le pluriel arabe adnad, « armées ». Les forces grecques étaient commandées par Théodore, frère de l'empereur Héraclius. Les forces arabes, trois contingents qui avaient opéré en Palestine et en Transjordanie, furent réunies sous le commandement (très probablement) de Khalid b. al-Walid, arrivé en Syrie depuis l'Euphrate trois mois plus tôt ; une version moins probable nomme 'Amr b. al-'As. Les sources arabes exagèrent fortement les effectifs, et les forces de chaque camp atteignaient probablement à peine 10 000 hommes. Les Grecs furent sévèrement battus et se replièrent sur Damas, laissant la Palestine ouverte aux envahisseurs. {cite:encyclopaedia-of-islam-2 vol. 1 p. 227}
+## Récit de l'Encyclopédie de l'Islam
+L'Encyclopédie de l'Islam (deuxième édition, non signée) décrit Ajnadayn comme le nom traditionnel du lieu de la bataille qui eut lieu à Jumada al-Awwal ou al-Akhirah en 13 H (juillet–août 634 AD) entre des envahisseurs arabes musulmans et des défenseurs byzantins en Palestine. L'analyse topographique situe la bataille de Wadi al-Samt près des villages de Dabbana Ouest et Est, et il semble que le nom traditionnel provient de Muthanna « al-Dabanatin » combiné au pluriel « Ajnad ». Les Byzantins étaient dirigés par Théodore, frère de l'empereur Héraclius. Les Arabes étaient trois groupes opérant en Palestine et en Jordanie, très probablement sous la direction de Khalid ibn al-Walid, arrivé au Levant depuis l'Euphrate trois mois plus tôt ; des sources moins probables situent Amr ibn al-As comme chef. Les sources arabes exagèrent grandement ce nombre, et il est probable qu'aucun des deux camps ne disposait de dix mille combattants. Les Byzantins furent décisivement vaincus et se replièrent à Damas, ouvrant la Palestine aux envahisseurs. {cite:encyclopaedia-of-islam-2 vol. 1 p. 227}
 
-## Chez Khalifa ibn Khayyat
-[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] rapporte d'après Ibn Ishaq qu'Ajnadayn fut livrée un samedi, trois nuits avant la fin de Jumada al-Ula 13, chaque commandant menant ses propres troupes, bien que certains affirment qu'Amr ibn al-As les commandait toutes. {cite:tarikh-khalifa-umari-1985 p. 119}
+## Dans Khalifa ibn Khayyat
+Il est jaloux [[person/khalifa-ibn-khayyat|Khalifa bin Khayyat]] Ibn Ishaq rapporta qu'Ajnadayn était en jour de sabbat pour les trois jours restants de Jumada al-Awwal de la treizième année, et que chaque commandant était avec ses propres troupes. Certains affirment qu'Amr ibn al-As combattit contre eux tous. {cite:tarikh-khalifa-umari-1985 p. 119}

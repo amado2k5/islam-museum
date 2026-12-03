@@ -2,16 +2,16 @@
 id: event/anti-fatimid-manifesto-444
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/anti-fatimid-manifesto-444.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/anti-fatimid-manifesto-444.md}
 ---
 ## Vue d'ensemble
-En 444 H, des documents furent rédigés dans les archives du califat à Bagdad, qui désignaient le souverain d’Égypte et ses prédécesseurs en utilisant des termes qui remettaient en question la filiation qu’ils revendiquaient. {cite:muntazam-ibn-al-jawzi j.8 p.149-150}
+En 444 H, des documents furent rédigés dans le Diwan du calife à Bagdad, mentionnant les noms des souverains égyptiens et de leurs ancêtres avec des phrases soulevant des doutes sur leur lignée revendiquée. {cite:muntazam-ibn-al-jawzi j.8 p.149-150}
 
-## Ce que ces documents affirmaient
-Selon Ibn al-Jawzi, ces documents niaient tout lien entre eux et le Messager de Dieu, Ali et Fatima. Ils attribuaient cette famille aux Daysaniyya parmi les Mages et aux Qaddahiyya parmi les Juifs, et affirmaient qu’ils avaient abandonné l’islam. Les sceaux de personnalités importantes, de juges, de témoins et de savants y furent apposés. {cite:muntazam-ibn-al-jawzi j.8 p.149-150}
+## Ce qui est écrit dans les notes
+Selon Ibn al-Jawzi, les archives nient leur lien avec les Messagers d'Allah, Ali et Fatima. Ils associent la famille à la Disaniyya parmi les Mages, et à Qadhahiya parmi les Juifs, affirmant qu'ils avaient abandonné l'islam. Les sceaux de personnalités éminentes, juges, témoins et érudits leur furent retirés. {cite:muntazam-ibn-al-jawzi j.8 p.149-150}
 
-Il mentionne qu’un événement similaire s’était produit à l’époque d’al-Qadir. {cite:muntazam-ibn-al-jawzi j.8 p.149-150}
+Il est mentionné qu'une chose similaire s'est produite à l'époque d'Al-Qadir. {cite:muntazam-ibn-al-jawzi j.8 p.149-150}
 
-## Ce qui n’est pas mentionné ici
-Il s’agit uniquement du récit d’Ibn al-Jawzi. Le récit des Fatimides n’est pas ajouté ici, ni les conclusions des études modernes sur la filiation. Une source supplémentaire serait nécessaire.
+## Ce qui n'est pas mentionné ici
+Ce n'est que le récit d'Ibn al-Jawzi. Le récit fatimide n'est pas ajouté ici, pas plus que la perspective moderne de l'étude sur cette lignée. Des sources supplémentaires sont nécessaires.

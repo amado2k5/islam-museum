@@ -2,12 +2,12 @@
 id: event/ali-ibn-al-fadl-enters-sanaa-on-the-night-of-ashura-299-ah-and-stays-eleven-days
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ali-ibn-al-fadl-enters-sanaa-on-the-night-of-ashura-299-ah-and-stays-eleven-days.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ali-ibn-al-fadl-enters-sanaa-on-the-night-of-ashura-299-ah-and-stays-eleven-days.md}
 ---
 
 ## Vue d'ensemble
-Ibn Kayyala entre à Sanaa le samedi, trois jours après le début du mois de Muharram 299 H. Ali ibn al-Fadl arrive le jeudi et entre à Sanaa la nuit d’Ashura, y restant onze jours avant de partir pour Madar.
+Ibn Kayali entra à Sanaa samedi, trois nuits après Muharram en 299 H. Ali ibn al-Fadl arriva jeudi et entra à Sanaa la nuit d'Ashura, onze jours avant de partir pour l'orbite.
 
-## Détail
-Le livre indique qu’Ibn Kayyala, venant de Dhamar, est entré à Sanaa le samedi, trois jours après le début du mois de Muharram 299 H. Ali ibn al-Fadl est arrivé le jeudi et les gens se sont enfuis devant lui ; il est entré à Sanaa la nuit d’Ashura et y est resté onze jours. Asad et Ibn Kayyala se sont rendus à al-Kalabih, dans le quartier de Qadam, et y sont restés quelques jours. Ibn al-Fadl a quitté Sanaa pour Madar, y est resté quelques jours et est retourné à Shiban. La note de bas de page indique qu’al-Kalabih est le nom mentionné dans le *Sifat al-Jazira*, à la page 113.
+## Détails
+Le livre mentionne qu'Ibn Kayyali, venu de Dhamar, entra à Sana'a le samedi, trois nuits à Muharram 299 H. Ali ibn al-Fadl vint jeudi et les gens fuirent avant lui ; il entra à Sana'a la nuit d'Ashura et y resta onze jours. Asad et Ibn Kayali se rendirent à al-Kalabiyyah dans la région de Qadam et y restèrent quelques jours. Ibn al-Fadl quitta Sana'a pour Madar, resta quelques jours, puis retourna à Shayban. Une note marginale mentionne le nom al-Kilabiyyah dans la description de l'île, page 113.

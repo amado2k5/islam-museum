@@ -2,12 +2,12 @@
 id: event/al-hadi-rebukes-companions-who-turned-back-and-they-renew-their-pledge-after-295
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/al-hadi-rebukes-companions-who-turned-back-and-they-renew-their-pledge-after-295.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/al-hadi-rebukes-companions-who-turned-back-and-they-renew-their-pledge-after-295.md}
 ---
 
 ## Vue d'ensemble
-Après la mort de Yusuf, al-Hadi réprimande les compagnons qui avaient fui, et ils présentent leurs excuses, renouvellent leur serment et affirment sincèrement leur repentance.
+Après la mort de Yusuf, Al-Hadi réprimanda les compagnons en fuite, qui s'excusèrent, renouvelèrent leurs promesses et exprimèrent haut et fort leur regret.
 
-## Détail
-Lorsque le corps de Yusuf fut rapporté, al-Hadi sortit, bien qu’il fût malade, et vit ses compagnons en fuite. Il les réprimanda. Il dit qu’il s’était absenté pendant une heure et que l’ennemi avait trouvé une brèche, et qu’ils n’étaient pas retournés pour secourir leur frère blessé parmi eux, et que ce qui s’était produit était le fruit d’intentions corrompues, d’une lassitude secrète envers le djihad et d’une foi fragile. Ils dirent que la faute leur incombait pour ce qu’ils avaient fait, et que ses réprimandes et ses arguments à leur encontre se poursuivirent jusqu’à ce qu’ils renouvellent leur serment et affirment sincèrement leur repentance. Al-Hadi ajouta alors que les gens ne renoncent qu’à cause d’une certaine désobéissance parmi eux, et commença à leur raconter l’histoire que le Coran relate à propos du peuple de Moïse et de Bal’am ibn Ba’ura. Le récit ne cite pas cette histoire. La phrase imprimée s’interrompt en bas de la page et se poursuit à la page 385.
+## Détails
+Quand il porta le corps de Yusuf, Al-Hadi sortit malgré sa maladie, et vit ses compagnons fuir. Et il les réprimanda. Il dit les avoir laissés rester une heure et trouvé des ennemis à l'intérieur, et qu'ils ne revinrent pas chercher leurs frères blessés parmi eux, et cela à cause d'intentions corrompues, d'une fatigue cachée due à la guerre sainte et d'une faible certitude. Ils disaient que des torts leur avaient été commis à cause de ce qu'ils avaient fait, et leurs réprimandes et arguments contre eux continuèrent jusqu'à ce qu'ils renouvellent l'alliance et manifestent un repentir ferme. Puis Al-Hadi dit que le peuple n'était revenu qu'à cause de la désobéissance parmi eux, et il commença à raconter l'histoire racontée dans le Coran à propos du peuple de Moïse et de Balam, fils de Ba'ura. Le document ne cite pas cette histoire. La phrase imprimée se termine en bas de page et continue à la page 385.

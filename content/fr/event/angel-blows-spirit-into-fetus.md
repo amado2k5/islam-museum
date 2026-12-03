@@ -2,15 +2,15 @@
 id: event/angel-blows-spirit-into-fetus
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/angel-blows-spirit-into-fetus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/angel-blows-spirit-into-fetus.md}
 ---
 
-## L’histoire
-D’après un hadith rapporté par Abdullah ibn Masud et inclus dans les Quarante hadiths d’al-Nawawi, avec le commentaire d’Ibn Rajab : chacun d’entre vous est rassemblé dans le ventre de sa mère pendant quarante jours sous la forme d’une goutte, puis il se transforme en une masse semblable à celle-ci, puis en un amas ressemblant à cela ; ensuite, Allah envoie l’ange qui insuffle l’esprit en lui et qui reçoit l’ordre d’enregistrer quatre éléments : sa subsistance, sa durée de vie, ses actions, et s’il sera malheureux ou heureux {cite:ibn-rajab-jami-ulum-hikam} [[passage/arbaun-04|Quarante 4]].
+## L'histoire
+D'après le hadith d'Abdallah ibn Mas'ud dans Arba'een An-Nawawi avec l'interprétation d'Ibn Rajab : Chacun d'entre vous accumule quarante jours dans le ventre de sa mère comme une goutte d'œil, puis se transforme en un amas comme ceci, puis devient une masse réprimée ainsi ; puis Allah envoie un ange qui lui souffle l'âme et ordonne quatre choses : que sa nourriture soit consignée, son repos, ses actes, et s'il souffre ou est béni {cite:ibn-rajab-jami-ulum-hikam} [[passage/arbaun-04|44]].
 
-## La signification
-Dans ce hadith, l’ange est celui qui, par ordre d’Allah, insuffle l’esprit dans le fœtus, et c’est à ce moment-là que la destinée – subsistance, actions, durée de vie, bonheur ou malheur – est écrite {cite:ibn-rajab-jami-ulum-hikam}.
+## Signification
+Dans ce hadith, les anges sont ceux qui insufflent l'âme au fœtus sur ordre d'Allah, et établissent le jugement — nourriture, action, période, bénédiction ou souffrance — au moment même de la respiration. {cite:ibn-rajab-jami-ulum-hikam}.
 
 ## Notes
-D’après les hadiths relatifs au qadar, tels qu’ils sont présentés dans le commentaire d’Ibn Rajab sur les Quarante ; le « Navigateur des Djinns et des Diables » le présente dans la section consacrée aux anges {cite:ibn-rajab-jami-ulum-hikam}.
+Extrait du Hadith du Destin dans Tafsir 'ala Arba'in d'Ibn Rajab ; un djinn et explorateur démoniaque montre cela aux anges. {cite:ibn-rajab-jami-ulum-hikam}.

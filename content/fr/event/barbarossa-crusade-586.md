@@ -2,17 +2,13 @@
 id: event/barbarossa-crusade-586
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/barbarossa-crusade-586.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/barbarossa-crusade-586.md}
 ---
 ## Vue d'ensemble
-Ibn al-Athir, dans « al-Kamil », rapporte que le roi des Allemands se mit en route en 586 H, lorsque la conquête de Jérusalem par les musulmans l'inquiéta. Il marcha sur Constantinople, et le roi byzantin envoya en informer Salah al-Din. {cite:kamil-ibn-al-athir p. 193}
+Ibn al-Athir raconte dans « Al-Kumail » que le roi allemand quitta le pays en 586 H lorsqu'il fut troublé par l'invasion musulmane de Jérusalem. Il se rendit à Constantinople et envoya le roi byzantin informer Saladin. {cite:kamil-ibn-al-athir p. 193}
 
-## La route
-Le roi byzantin coupa leurs approvisionnements ; les vivres manquèrent donc jusqu'à ce qu'ils passent dans le royaume de Qilij Arslan le Seldjoukide. Les Turkmènes se levèrent contre eux, tuant quiconque restait isolé, et c'était l'hiver. Le froid et la faim les décimèrent. {cite:kamil-ibn-al-athir p. 193}
+## Ligne
+Le roi byzantin coupa leurs approvisionnements, et les vivres s'épuisèrent jusqu'à ce qu'ils franchissent le passage vers le royaume seldjoukide de Kilij Arslan. Les Turkmènes se révoltèrent contre eux, tuant tous ceux qui restaient seuls, et l'hiver arriva. Ils furent détruits par le froid et la faim. {cite:kamil-ibn-al-athir p. 193}
 
-Ils marchèrent ensuite vers le pays des Arméniens, puis vers Antioche. Le roi des Allemands, [[person/frederick-barbarossa|Frédéric Barberousse]], est mentionné comme noyé dans le titre du récit. {cite:kamil-ibn-al-athir p. 193}
+Puis ils marchèrent vers les terres arméniennes, puis Antioche. Roi d'Allemagne, [[person/frederick-barbarossa|Frédéric Barberousse]], est mentionnée comme la personne qui s'est noyée dans l'adresse du compte. {cite:kamil-ibn-al-athir p. 193}

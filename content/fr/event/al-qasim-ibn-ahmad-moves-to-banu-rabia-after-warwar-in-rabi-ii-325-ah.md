@@ -2,12 +2,12 @@
 id: event/al-qasim-ibn-ahmad-moves-to-banu-rabia-after-warwar-in-rabi-ii-325-ah
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/al-qasim-ibn-ahmad-moves-to-banu-rabia-after-warwar-in-rabi-ii-325-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/al-qasim-ibn-ahmad-moves-to-banu-rabia-after-warwar-in-rabi-ii-325-ah.md}
 ---
 
 ## Vue d'ensemble
-Al-Qasim ibn Ahmad quitte Warwar dans la nuit du mercredi, trois jours avant la fin de Rabi’ II 325 H, et arrive sur les terres de Banu Rabi’a. Il y retourne plus tard à Warwar.
+Al-Qasim bin Ahmad quitta la guerre mercredi soir, trois jours avant la fin de Rabi' al-Thani en 325 H, et arriva dans le pays de Banu Rabi'ah. Il retourna ensuite sur le champ de bataille.
 
 ## Détails
-Le livre indique qu’Al-Qasim a quitté Warwar la nuit, un mercredi, trois jours avant la fin de Rabi’ II de la même année, et qu’il a atteint les terres de Banu Rabi’a. Il est ensuite retourné à Warwar le jeudi, deux jours avant la fin du mois, et a continué à voyager entre Warwar et les terres de Banu Rabi’a. La description que le livre donne de la manière dont il a quitté les lieux n’est pas répétée ici. Les jours de la semaine et les dates sont tels qu’ils apparaissent dans le texte.
+Le livre indique qu'al-Qasim quitta Warwar la nuit, un mercredi, trois jours avant la fin de Rabi' al-Thani la même année, et arriva dans le pays de Banu Rabi'ah. Il retourna ensuite à Warwar jeudi, deux jours avant la fin du mois, et continua à se déplacer entre Warwar et la terre de Banu Rabi'ah. Les descriptions spécifiques dans le livre expliquant comment il est parti ne sont pas répétées ici. Les jours de la semaine et les dates sont imprimés.

@@ -2,15 +2,12 @@
 id: event/author-charges-ibn-al-fadl-with-deviant-doctrine-at-al-mudhaykhira-in-297-ah
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/author-charges-ibn-al-fadl-with-deviant-doctrine-at-al-mudhaykhira-in-297-ah.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/author-charges-ibn-al-fadl-with-deviant-doctrine-at-al-mudhaykhira-in-297-ah.md}
 ---
-## Vue d'ensemble
-De retour à al-Mudhaykhira, l'auteur accuse Ibn al-Fadl d'avoir professé le mazdéisme, ordonné des actes que l'islam interdit et fait tuer ceux qui refusaient. Le musée consigne ces accusations comme celles de l'auteur, non comme des faits établis.
 
-## Détail
-Le livre dit qu'à al-Mudhaykhira Ibn al-Fadl professa le mazdéisme, ordonna le mariage entre degrés de parenté prohibés et la consommation de vin, déclara interdit le licite et licite l'interdit, et fit tuer ceux qui refusaient. Il ajoute que ses ordres portaient sur des actes envers les femmes que l'auteur qualifie d'interdits, et qu'il rejeta l'enseignement de l'islam et revendiqua un titre qui n'appartient qu'à Dieu. Ce sont les accusations propres de l'auteur, écrites du côté d'al-Hadi. Le récit détaillé des actes envers les femmes n'est pas reproduit ici.
+## Vue d'ensemble
+Dans Le Sacrifice, l'auteur accuse Ibn al-Fadl d'avoir déclaré le magianisme, donné des ordres pour des actes interdits par l'islam, et tué ceux qui refusaient. Le musée consigne ces accusations comme des accusations contre l'auteur, et non comme des faits établis.
+
+## Détails
+Le livre mentionne que dans Al-Mutadhaykhira, Ibn al-Fadl a embrassé le zoroastrisme, ordonné une interdiction stricte du mariage et de la consommation d'alcool, déclaré ce qui était légal et interdit, et ordonné la mort de ceux qui refusaient. Il ajouta que ses ordres incluaient des actions contre les femmes que l'auteur considérait comme interdites, et qu'il rejetait les enseignements islamiques, revendiquant des titres qui n'appartenaient qu'à Dieu. Ce sont des accusations formulées par l'auteur lui-même, rédigées par Al-Hadi. Les registres détaillés des actes contre les femmes ne sont pas présentés ici.

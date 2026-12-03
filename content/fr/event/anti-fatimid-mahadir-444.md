@@ -2,12 +2,12 @@
 id: event/anti-fatimid-mahadir-444
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/anti-fatimid-mahadir-444.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/anti-fatimid-mahadir-444.md}
 ---
 
 ## Résumé
-En 444 H, des documents furent rédigés au sein du diwan de Bagdad, qui mentionnaient le nom du souverain d’Égypte ainsi que celui de ses prédécesseurs, tout en remettant en question leur filiation revendiquée, à la suite des événements qui s’étaient produits à l’époque de [[person/al-qadir-billah|al-Qadir]], et qui avaient abouti à la publication du [[event/baghdad-manifesto-402|manifeste de Bagdad daté de 402 H]]. {cite:muntazam-ibn-al-jawzi j.8 p.496-497}
+En 444 H, des documents furent rédigés dans le Diwan de Bagdad mentionnant les noms des souverains égyptiens et de leurs ancêtres, soulevant des doutes sur la lignée qu'ils revendiquaient après ce qui s'était passé pendant [[person/al-qadir-billah|Al-Qadir]] dans le [[event/baghdad-manifesto-402|Déclaration de Bagdad pour l'an 402 H]]. {cite:muntazam-ibn-al-jawzi j.8 p.496-497}
 
-## Ces documents
-nieraient le lien qui unissait ces souverains au Messager de Dieu, ainsi qu’à Ali et à Fatima. Ils les rattachaient aux Dayṣāniyya, un groupe issu du milieu des Mages, et aux Qaddāḥiyya, parmi les Juifs, et affirmaient qu’ils avaient abandonné l’islam. Les signatures de nobles, de juges, de témoins et de savants furent apposées sur ces documents, dans le but de relancer l’appel des Abbassides, appel auquel le souverain du Maghreb avait déjà fait adhérer les khutbas. {cite:muntazam-ibn-al-jawzi j.8 p.496-497}
+## Palmarès
+Ils niaient la relation des souverains avec les Messagers d'Allah, Ali et Fatima, les liaient à la Dishishiya parmi les Mages et les Qadhahites parmi les Juifs, et affirmaient qu'ils avaient abandonné l'islam. Les signatures de nobles, juges, témoins et érudits furent recueillies dans ce registre à une époque visant à raviver l'appel abbasside, prêché par les souverains marocains. {cite:muntazam-ibn-al-jawzi j.8 p.496-497}

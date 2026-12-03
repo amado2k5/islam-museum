@@ -2,15 +2,11 @@
 id: event/ayn-zarba-massacre-347
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/ayn-zarba-massacre-347.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ayn-zarba-massacre-347.md}
 ---
 ## Vue d'ensemble
-En 347 H, les Byzantins, avec le Domestique (al-Dimastuq), campèrent à 'Ayn Zarba, selon Ibn al-Athir. {cite:kamil-ibn-al-athir p. 398-399}
+En 347 H, les Byzantins, avec Demistoq (Damastoq), établirent leur camp à Ain Zarba, selon Ibn al-Athir. {cite:kamil-ibn-al-athir p. 398-399}
 
 ## Le récit
-Ses troupes gravirent la montagne qui domine la ville et la prirent. Ses habitants demandèrent un sauf-conduit et ouvrirent les portes. Il ordonna alors de tuer quiconque serait trouvé dans les maisons, fit sortir de la ville ceux qui étaient dans la mosquée et démolit la muraille. Le Domestique resta vingt et un jours en territoire musulman et prit cinquante-quatre forts autour de 'Ayn Zarba. Le récit dit qu'il fit tuer quatre cents hommes de l'un des forts après un incident impliquant un Arménien. {cite:kamil-ibn-al-athir p. 398-399}
+Ses troupes gravirent la montagne faisant face à la ville et la prirent. Les habitants exigèrent un passage sûr et ouvrirent les portes. Il ordonna ensuite l'assassinat de ceux trouvés dans les maisons, expulsa ceux de la mosquée de la ville et démolit les murs. Al-Mahalli resta sur des terres islamiques pendant vingt-et-un jours et captura cinquante-quatre forts autour d'Ain Zarba. Le récit raconte qu'il ordonna l'assassinat de quatre cents personnes dans l'un des forts après un incident impliquant l'Arménie. {cite:kamil-ibn-al-athir p. 398-399}

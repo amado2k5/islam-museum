@@ -2,15 +2,11 @@
 id: event/banu-al-harith-submit-to-al-hadi-at-al-hijr-after-ibn-bistam-meets-him-at-yulis-294
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/banu-al-harith-submit-to-al-hadi-at-al-hijr-after-ibn-bistam-meets-him-at-yulis-294.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/banu-al-harith-submit-to-al-hadi-at-al-hijr-after-ibn-bistam-meets-him-at-yulis-294.md}
 ---
 ## Vue d'ensemble
-Al-Hadi rencontra Abdallah ibn Bistam à Yulis ; puis les Banu al-Harith vinrent à lui en se soumettant, sauf al-Harith ibn Humayd et les Hamasiyin.
+Al-Hadi rencontra Abdallah ibn Bastam à Yulus ; puis les Banu al-Harith vinrent à lui avec soumission, à l'exception d'al-Harith ibn Hamoud et de Hamasin.
 
-## Détail
-En un lieu appelé Yulis, al-Hadi rencontra Abdallah ibn Bistam al-Harithi, des Banu Rabi'a. Puis les Banu al-Harith vinrent à lui dans la soumission et l'obéissance, sauf al-Harith ibn Humayd et les Hamasiyin, dont l'hostilité envers l'imam venait de sa médiation antérieure entre eux et les Ya'am. Al-Hadi ordonna aux Wada'a de se rassembler pour la guerre contre les Ya'am et d'appeler leurs parents bédouins à les rejoindre. La nisba al-Harithi est lue telle qu'imprimée ; le lieu de Yulis n'est pas identifié sur une carte.
+## Détails
+En un lieu appelé Yulis, al-Hadi rencontra Abdullah ibn Bastam al-Harithi de Banu Rabi'ah. Puis Banu al-Harith vint à lui avec soumission et obéissance, à l'exception d'al-Harith ibn Humayd et Hamasin, dont la haine de l'Imam provenait d'une médiation antérieure entre eux et Ya'am. Al-Hadi ordonna que Wada soit recruté pour combattre Ya'am et appela leurs proches bédouins à les rejoindre. Il lut Nasba al-Harithi tel qu'il était imprimé ; la localisation d'al-Yawli n'est pas mentionnée sur la carte.

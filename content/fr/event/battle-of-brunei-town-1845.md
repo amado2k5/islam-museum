@@ -1,0 +1,15 @@
+---
+id: event/battle-of-brunei-town-1845
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/battle-of-brunei-town-1845.md}
+---
+## Vue d'ensemble
+British Borneo (1891) décrit les combats que la carte « Battle of Brunei Town (1845) » désigne comme une attaque navale britannique contre laquelle [[place/brunei|Brunei]] ville, et date la destruction de ses batteries au 19 juillet 1846, et non à 1845. {cite:british-borneo-27547 Gutenberg text} Le livre traite ces combats et le meurtre qui l'a précédé comme un seul épisode. {cite:british-borneo-27547 Gutenberg text}
+
+## L'avis
+Après l'assassinat du Rajah Muda Hashim en décembre ou janvier précédant avril 1846, le sultan érigea des batteries pour défendre sa ville. {cite:british-borneo-27547 Gutenberg text} L'amiral Thomas Cochrane arriva avec huit navires, et seuls les deux vapeurs, un navire de guerre à voile et des bateaux des autres navires, six cents hommes au total, pouvaient remonter la rivière. {cite:british-borneo-27547 Gutenberg text} Après quelques tirs, deux Britanniques furent tués et quelques blessés ; les batteries furent désertes, le sultan et ses partisans s'enfuirent dans la jungle, et la capitale se trouva à la disposition de l'amiral. {cite:british-borneo-27547 Gutenberg text} Le livre qualifie l'État du royaume de « pourri » et son peuple de « dégénéré » et « non belliqueux », ce qui explique pourquoi l'affaire était facile. {cite:british-borneo-27547 Gutenberg text} Mundy et Brooke poursuivirent le sultan avec cinq cents hommes mais ne purent le rejoindre à travers un pays sans pistes et des pluies tropicales. {cite:british-borneo-27547 Gutenberg text} Le 19 juillet 1846, les batteries furent rasées, l'amiral émit une proclamation, et l'escadre mit le cap sur le cap le jour même. {cite:british-borneo-27547 Gutenberg text}
+
+## Ce que le livre dit ou ne dit pas
+Le livre ne date pas ces combats de 1845 : la destruction des batteries de la ville et le départ de l'escadre datent du 19 juillet 1846, et le meurtre qui provoqua l'attaque date de décembre 1845 ou janvier 1846. {cite:british-borneo-27547 Gutenberg text} Son attaque de 1845 est britannique sur la baie de Marudu contre Osman, sans combattre à Brunei City. {cite:british-borneo-27547 Gutenberg text} Elle raconte la même histoire que la carte « Anglo-Bruneian War » ; les deux cartes décrivent un seul événement, pas deux, et le « 1845 » dans le nom de cette carte n'est pas la date du livre. {cite:british-borneo-27547 Gutenberg text} Ce récit colonial britannique est raconté du point de vue des assaillants et ne remet pas en question l'attaque ici ; il ne nomme, dans cet épisode, aucun chef brunei à part le sultan, Hashim, Budrudin et Mumim. {cite:british-borneo-27547 Gutenberg text}

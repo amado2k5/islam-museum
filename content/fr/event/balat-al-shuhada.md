@@ -2,17 +2,13 @@
 id: event/balat-al-shuhada
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/balat-al-shuhada.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/balat-al-shuhada.md}
 ---
 ## Vue d'ensemble
-Al-Maqqari, dans « Nafh al-Tib », rapporte qu'[[person/abd-al-rahman-al-ghafiqi|Abd al-Rahman ibn Abd Allah al-Ghafiqi]], émir d'al-Andalus, lança une expédition sur la terre des Francs. Son armée fut frappée en Ramadan 114 H en un lieu connu sous le nom de [[place/balat-al-shuhada|Balat al-Shuhada]], et l'expédition fut connue par ce nom. {cite:nafh-tib-maqqari p. 272}
+Al-Maqri a raconté dans « Nafi al-Tayyib » que [[person/abd-al-rahman-al-ghafiqi|Abdulrahman bin Abdullah Al-Ghafiqi]], le prince Al-Andalus, qui envahit les terres des Francs. Ses troupes furent attaquées au Ramadan 114 H à un endroit connu sous le nom de [[place/balat-al-shuhada|La Hache des martyrs]], et l'attaque devint célèbre pour cela. {cite:nafh-tib-maqqari p. 272}
 
-## Une lecture moderne
-Le livre d'al-Salabi sur l'État omeyyade dit que le commandant tenta de relancer le projet de Musa ibn Nusayr une vingtaine d'années après qu'il eut été perdu. Le livre soutient que Musa projetait de franchir les Pyrénées, et que la convocation d'al-Walid mit fin au projet. {cite:salabi-umayyad-state-2020 p.79-80}
+## Lecture moderne
+Le livre d'al-Salibi sur l'État omeyyade affirme que le dirigeant tenta de relancer le projet de Musa ibn Nusayr environ vingt ans après sa défaite. Le livre estime que Musa prévoyait de traverser les Pyrénées, et que la convocation d'al-Walid mit fin au projet. {cite:salabi-umayyad-state-2020 p.79-80}
 
-La date grégorienne (vers octobre 732 apr. J.-C.) est obtenue par conversion.
+L'histoire de la période grégorienne (vers octobre 732 apr. J.-C.) trouve son origine dans la conversion religieuse.

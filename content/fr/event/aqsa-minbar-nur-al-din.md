@@ -2,11 +2,11 @@
 id: event/aqsa-minbar-nur-al-din
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/aqsa-minbar-nur-al-din.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/aqsa-minbar-nur-al-din.md}
 ---
 ## Vue d'ensemble
-En 1169, [[person/nur-al-din-mahmud-ibn-zangi|Nur al-Din Mahmud ibn Zangi]] fit ordre de réaliser un minbar pour la ville sainte ; en 1187, [[person/salah-al-din-yusuf-ibn-ayyub|Saladin]] l’introduisit dans [[building/al-aqsa-mosque|al-Aqsa]], où il resta jusqu’à ce qu’un incendie criminel le détruise en 1969. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
+[[person/nur-al-din-mahmud-ibn-zangi|Nour al-Din Mahmoud bin Zanqi]] Il ordonna le minbar pour la Sainte Cité en 1169 ; [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] On l'amène à [[building/al-aqsa-mosque|Al-Aqsa]] En 1187, le bâtiment subsista jusqu'à sa destruction par un incendie délibéré en 1969. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
 
-## Voici ce qui s’est passé
-Ce minbar était un chef-d’œuvre de l’artisanat syrien du bois, réalisé sur l’ordre de Nur al-Din pour Jérusalem, qu’il espérait reprendre aux Croisés. Lorsque Saladin prit la ville en 1187, il procéda à la reconsecration de la mosquée, renouvela la décoration de l’ensemble du mur de la qibla, y compris le mihrab, et installa ce minbar. Il resta dans la mosquée pendant huit siècles, jusqu’à ce qu’un incendie volontaire le détruise en 1969, avant qu’il n’ait pu être pleinement étudié. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
+## Que s'est-il passé
+Ce minbar est un chef-d'œuvre en bois syrien, commandé par Nur ad-Din pour Jérusalem, et il espérait le restaurer aux Croisés. Lorsque Saladin conquit la ville en 1187, il reconsacra la mosquée, décora tout le mur de la qibla, y compris le mihrab, et installa ce minbar. Le minbar resta dans la mosquée pendant huit siècles jusqu'à ce qu'il soit détruit par un incendie délibéré en 1969, avant d'être finalement pleinement étudié. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}

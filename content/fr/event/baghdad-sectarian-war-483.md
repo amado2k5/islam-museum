@@ -2,18 +2,14 @@
 id: event/baghdad-sectarian-war-483
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/baghdad-sectarian-war-483.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/baghdad-sectarian-war-483.md}
 ---
 ## Résumé
-En 483 H, de grands troubles confessionnels éclatèrent à Bagdad entre sunnites et Rafida (chiites). Beaucoup furent tués, et le gouverneur de la ville ne put les maîtriser {cite:shadharat-dhahab p. 368}.
+En 483 H, un conflit sectaire majeur éclata à Bagdad entre sunnites et rif'a (chiite). Beaucoup furent tués, et le gouverneur de Médine ne put le contrôler {cite:shadharat-dhahab p. 368}.
 
-## Comment ils prirent fin
-Les troubles prirent fin lorsque les sunnites prirent le dessus grâce à leur plus grand nombre et aux partisans du calife. Les chiites furent soumis et pratiquèrent la taqiyya. Ils acceptèrent que les mosquées d'al-Karkh portent l'inscription : « Le meilleur des hommes après le Messager de Dieu est Abu Bakr » {cite:shadharat-dhahab p. 368}.
+## Comment tout s'est terminé
+Le conflit s'est terminé sous la domination sunnite grâce à leur nombre plus élevé et à leurs partisans du calife. Les chiites étaient opprimés et pratiquaient la taqiyya. Ils acceptèrent que les mosquées de Karkh portaient les inscriptions : « La meilleure personne après le Messager d'Allah est Abu Bakr. » {cite:shadharat-dhahab p. 368}.
 
 ## Contexte
-Ces troubles appartiennent à une longue série d'événements confessionnels que Bagdad connut sous les États bouyide et seldjoukide, dont l'événement de 422 consigné dans ce musée {cite:shadharat-dhahab p. 368}.
+Ce conflit faisait partie d'une série d'événements sectaires observés par Bagdad sous la domination des États buyides et seldjoukides, dont l'incident 422, qui est consigné dans ce musée {cite:shadharat-dhahab p. 368}.

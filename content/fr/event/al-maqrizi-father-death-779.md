@@ -2,9 +2,9 @@
 id: event/al-maqrizi-father-death-779
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/al-maqrizi-father-death-779.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/al-maqrizi-father-death-779.md}
 ---
 
-## Vue d'ensemble
-Le père d’Al-Maqrizi est décédé en 779/1377-8, à l’âge de cinquante ans, trois ans après le décès de son grand-père maternel, le philologue et juriste Ibn al-Sa’igh (d. 776/1375); ainsi, le jeune homme, âgé d’environ quatorze ans, perdit les deux hommes dont il avait bénéficié des soins et sous la protection desquels il avait grandi. Son père avait été un adepte de l’école Shafi’i et son grand-père paternel, un adepte de l’école Hanbali; Al-Maqrizi lui-même a d’abord étudié le droit en suivant l’école Hanafi de son grand-père maternel, puis, après une longue période, il s’est tourné vers l’école Shafi’i et l’a adoptée {cite:encyclopaedia-of-islam-2 vol. 6 p. 213} {cite:shadharat-dhahab p. 254-255}.
+## Résumé
+Le père d'al-Maqrizi mourut en 779 H / 1377–1378 AD à l'âge de cinquante ans. Il fut précédé par son grand-père maternel, le spécialiste du droit linguistique Ibn al-Sa'igh, âgé de trois ans (776 H/1375 AD). Le garçon perdit son père et son grand-père, qu'il éleva vers quatorze ans ; son père était shafi'i et son grand-père était hanbali. Al-Maqrizi suivit d'abord l'école hanafite depuis celle de son grand-père maternel, puis, après longtemps, se convertit au shafi'i et s'installa dans sa propre position {cite:encyclopaedia-of-islam-2 vol. 6 p. 213} {cite:shadharat-dhahab p. 254-255}.

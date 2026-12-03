@@ -2,12 +2,12 @@
 id: event/al-hadi-releases-the-qarmatian-prisoners-at-ibn-bistams-request-294
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/al-hadi-releases-the-qarmatian-prisoners-at-ibn-bistams-request-294.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/al-hadi-releases-the-qarmatian-prisoners-at-ibn-bistams-request-294.md}
 ---
 
 ## Vue d'ensemble
-Après qu’al-Hadi eut refusé la demande d’Ibn Bistam de libérer Ali ibn al-Rabi’, Ibn Bistam demanda la libération des prisonniers qarmatiens qu’al-Hadi avait capturés. Al-Hadi les libéra et renvoya l’émissaire d’Ibn Bistam avec eux.
+Après qu'al-Hadi eut refusé la demande d'Ibn Bastam de libérer Ali ibn al-Rabi', Ibn Bastam convoqua les prisonniers qarmatiens capturés par al-Hadi. al-Hadi les libéra et envoya avec eux l'envoyé d'Ibn Bastam.
 
-## Détail
-Le livre indique qu’après qu’al-Hadi eut refusé la demande d’Ibn Bistam de libérer Ali ibn al-Rabi’, Ibn Bistam se tourna vers les prisonniers qarmatiens qu’al-Hadi avait capturés. Al-Hadi les libéra et renvoya l’émissaire d’Ibn Bistam avec eux. Le livre ne précise pas la date de cet épisode ; il se situe dans l’année 294 H, avant les événements de Dhu al-Hijja qui suivent.
+## Détails
+Ce livre indique que lorsque al-Hadi refusa d'accepter la demande d'Ibn Bastam de libérer Ali ibn al-Rabi', Ibn al-Bastam alla rencontrer les captifs de Qarmatia capturés par al-Hadi. Al-Hadi les libéra et envoya avec eux l'envoyé d'Ibn Bastam. Ce livre ne mentionne pas un seul jour de cet événement ; il eut lieu en 294 H, avant l'événement ultérieur de Dhu al-Hijjah.

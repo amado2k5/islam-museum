@@ -2,20 +2,20 @@
 id: event/algiers-expedition-1541
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/algiers-expedition-1541.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/algiers-expedition-1541.md}
 ---
 ## Résumé
-La grande expédition de [[person/charles-v|Charles Quint contre Alger, 948/1541, et sa défaite {cite:dawlat-uthmaniyya-salabi p. 224-226}]].
+Campagne [[person/charles-v|Charles V]] à propos de la Grande Bataille d'Algérie en 948 H/1541 apr. J.-C. et de sa défaite {cite:dawlat-uthmaniyya-salabi p. 224-226}.
 
-## Préliminaires
-Charles avait conclu la trêve de dix ans [[event/truce-nice-945|de Nice]] avec la France (945/1538) et s'était tourné vers l'Afrique du Nord, débarquant devant Alger le 28 Jumada II 948/15 octobre 1541. Auparavant, il avait secrètement offert à Khayr al-Din la reconnaissance comme souverain de l'Afrique du Nord pour un petit tribut — espérant la détacher d'Istanbul — et avait échoué {cite:dawlat-uthmaniyya-salabi p. 223-224}.
+## Préparation
+Charles signa l'armistice de Nice avec la France (945 H / 1538 AD) pour dix ans, qui pacifia l'Europe, puis débarqua contre l'Algérie le 28 Jumada al-Akhira 948 H / 15 octobre 1541 AD. Auparavant, il avait tenté de conclure une trêve avec Khair ad-Din et offrit secrètement sa reconnaissance comme gouverneur de l'Afrique du Nord en échange d'un petit tribut — espérant la séparer d'Istanbul — mais ses espoirs échouèrent {cite:dawlat-uthmaniyya-salabi p. 223-224}.
 
-## Les deux lettres
-L'empereur écrivit au gouverneur [[person/hasan-aga-al-tushi|Hasan Agha]] : « Vous me connaissez — je suis sultan… toutes les nations chrétiennes sont sous ma main… si vous voulez me rencontrer, remettez-moi le château immédiatement. » Hasan Agha répondit : « Je suis le serviteur du sultan Süleyman… venez prendre le château — mais cette terre a une coutume : un envahisseur n'obtient que la mort » {cite:dawlat-uthmaniyya-salabi p. 224}.
+## Deux discours
+L'Empereur envoyé à [[person/hasan-aga-al-tushi|Hassan Agha]] Un discours qui disait : « Vous me connaissez, je suis le Sultan. Toute foi chrétienne est sous mon contrôle. Si vous voulez me rencontrer, remettez-moi directement le château. » Hassan Agha répondit : « Je suis le serviteur du sultan Solimane. Viens prendre le château, mais pour ce pays, c'est devenu la coutume : si l'ennemi arrive, seule la mort est donnée. » {cite:dawlat-uthmaniyya-salabi p. 224}.
 
-## La tempête et le retrait
-Une tempête souffla pendant des jours, déchirant les tentes et brisant les navires les uns contre les autres ; les vagues en jetèrent certains sur le rivage où les défenseurs s’étaient ravitaillés, et la pluie rendit la poudre immonde. Chaque assaut échoua – à l’exception des exploits du commandant [[person/al-hajj-bashir|al-Hajj Bashir]] – et l’empereur se retira en Italie. Dans sa lettre à Soliman, Alger compara la déroute à celle du Peuple de l’Éléphant {cite:dawlat-uthmaniyya-salabi p. 225-226}.
+## Tempêtes et retraits
+Les vents d'orage soufflèrent pendant des jours, faisant trembler les tentes, et les navires entrèrent en collision, provoquant le naufrage de nombreux et les vagues projetant d'autres sur le rivage. Les défenseurs s'emparèrent de leurs munitions, la pluie endommaga la poudre à canon, et toutes les tentatives d'attaque échouèrent — et le courage du commandant se démarqua. [[person/al-hajj-bashir|Haji Bashir]] — L'empereur se retira alors en Italie. Le peuple algérien assimila cette défaite à celle des propriétaires d'éléphants dans sa lettre adressée au sultan Soliman {cite:dawlat-uthmaniyya-salabi p. 225-226}.
 
-## Conséquences
-La lettre de Ramadan 948 de João III à son ambassadeur de Madrid justifiait l'évacuation de Safi et d'Azemmour par la force fournie par les Ottomans aux Sa'dis ; Charles ne planifia plus jamais de campagne contre Alger, et la renommée de Khayr al-Din et Hasan Agha grandit tellement — selon le récit d'al-Salabi — que les gens les accusèrent de chaque calamité qui leur arrivait {cite:dawlat-uthmaniyya-salabi p. 227-228}.
+## Impact
+Jean III, roi du Portugal, écrivit une lettre à son ambassadeur à Madrid le 22 Ramadan 948 H, expliquant l'évacuation de Safi et d'Azemmour par l'augmentation des forces saadiennes aidées par les Ottomans ; Charles ne pouvait plus envisager d'autres campagnes, et la mention de Khair al-Din et Hassan Agha dominait à la fois le public et l'élite, si bien que — en décrivant al-Sallabi — les gens commencèrent à leur attribuer chaque désastre qui leur était arrivé {cite:dawlat-uthmaniyya-salabi p. 227-228}.

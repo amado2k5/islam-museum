@@ -2,14 +2,14 @@
 id: event/antioch-sulayman-477
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/antioch-sulayman-477.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/antioch-sulayman-477.md}
 ---
 ## Vue d'ensemble
-En 477 H, [[person/sulayman-ibn-qutlumush|Sulayman ibn Qutlumush]], le souverain seldjoukide de Konya et d’Aksaray, marcha sur la Syrie et prit Antioche aux Byzantins. Les Byzantins la contrôlaient depuis 358 H. {cite:tarikh-khulafa-minhaj-1434 p.651-652}
+sur 477 habitants, [[person/sulayman-ibn-qutlumush|Suleiman bin Qatlamush]], les souverains seldjoukides de Konya et d'Aksra se dirigèrent vers la Syrie et capturèrent Antioche aux dépens de Byzance. Byzance la gouvernait depuis 358 H. {cite:tarikh-khulafa-minhaj-1434 p.651-652}
 
 ## Après la conquête
-il informa le sultan Malikshah de sa victoire. Selon al-Suyuti, citant al-Dhahabi, les Seldjoukides furent les maîtres du pays de Rum, leur règne fut long et certains d’entre eux restèrent en fonction jusqu’à l’époque d’al-Malik al-Zahir Baybars. {cite:tarikh-khulafa-minhaj-1434 p.651-652}
+Le sultan informa Malikshah de sa victoire. Selon Al-Suyuti, citant Al-Dhahabi, les Seldjoukides étaient les souverains des terres romaines, et leur règne dura longtemps, certains se poursuivant jusqu'à l'époque du roi Zahir Baybars. {cite:tarikh-khulafa-minhaj-1434 p.651-652}
 
-## Remarque
-La date du calendrier grégorien est dérivée et repose sur une seule source. Une source supplémentaire est nécessaire.
+## Notes
+La date du calendrier grégorien provient d'une source unique et dépend d'elle. Des sources supplémentaires sont nécessaires.
