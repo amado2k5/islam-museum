@@ -21,7 +21,7 @@ relations:
   - { type: ruler_of, target: place/homs, note: "From text: governor of Homs", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
   - { type: member_of, target: group/sahaba, sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]}
   - { type: participated_in, target: event/battle-of-yarmuk, note: "al-Isaba p. 931", sources: [source/ibn-hajar-isaba] }
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/ibn-hajar-isaba]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/ibn-hajar-isaba, source/usd-ghaba]
 provenance:
   layer: own-research
   source: "Mawsu'a al-fiqhiyya al-Kuwaitiyya (Noor copy), appendix of jurist biographies, pp.3491"

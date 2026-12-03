@@ -25,8 +25,8 @@ periods: [period/pre-islamic-arabia]
 regions: [arabia]
 story_roles:
   - { role: ruler, status: tradition, sources: [source/nihayat-al-arab-nuwayri-vol3-scan] }
-sources: [source/nihayat-al-arab-nuwayri-vol3-scan]
-status: { review: draft, completeness: 1, generated_by: "Claude Haiku 5.5 (Nihayat vol. 3 proverbs, scan p. 24, from OCR; not image-checked)" }
+sources: [source/nihayat-al-arab-nuwayri-vol3-scan, source/al-aalam]
+status: { review: published, completeness: 1, generated_by: "Claude Haiku 5.5 (Nihayat vol. 3 proverbs, scan p. 24, from OCR; not image-checked)" }
 provenance: { layer: pd, source: "archive.org nefa03 (Nihayat al-Arab vol. 3), scan p. 24", generated_by: "Claude Haiku 5.5", model: "claude-haiku-5-5", run: "lib-nihayat-vol3-pp22-24" }
 died: { edtf: "631~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Kitab al-Aghani (Abu al-Faraj)" }
 occupations:

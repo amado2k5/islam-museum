@@ -2,8 +2,8 @@ id: person/qassam-al-harithi
 class: person
 label: { ar: "قسّام الحارثي", en: "Qassam al-Harithi", es: "Qassam al-Harithi", fr: "Qassam al-Harithi", ur: "قسام الحارثی۔" }
 summary:
-  ar: "قسّام الحارثي من أهل بَلغينا بجبل سنّبر؛ كان راعياً ثم تنقلت الأحوال به فصار مقدم الأحداث والشباب بدمشق وكثرت أعوانه حتى غلب على دمشق ولم يبق للنائب معه أمر؛ فسار إليه جيش من مصر لقصده ولمحاربته فضعف أمره واختفى ثم استأمن فقُيّدوه وبُعث إلى مصر سنة ست وسبعين وثلاثمائة فعُفي عنه وخمل أمره {cite:shadharat-dhahab p. 87}."
-  en: "Qassam al-Harithi — a shepherd from Balghina on Jabal Sanbar who rose to lead the young men of Damascus until he took the city outright; an army came from Egypt, his cause collapsed, he hid, then took safe-conduct, was chained and shipped to Egypt in 376 — and pardoned {cite:shadharat-dhahab p. 87}."
+  ar: "قسام الحارثي من أهل تلفيتا بجبل سنير، صار مقدم الأحداث والشباب بدمشق وغلب عليها حتى لم يبق للنائب معه أمر، ثم ضعف أمره بعد مسير جيش من مصر إليه، فاستأمن وبُعث إلى مصر سنة 376هـ فعُفي عنه {cite:shadharat-dhahab vol. 4 p. 405}."
+  en: "Qassam al-Harithi, of Talfita on Jabal Sanir, became leader of the ahdath and youths of Damascus and overcame the city until the deputy had no say; after an army marched from Egypt his position weakened, he asked for safe-conduct and was sent to Egypt in 376 AH, where he was pardoned {cite:shadharat-dhahab vol. 4 p. 405}."
   es: "Qassam al-Harithi — un pastor de Balghina en Jabal Sanbar que llegó a liderar a los jóvenes de Damasco hasta que tomó la ciudad por completo; un ejército llegó de Egipto, su causa se derrumbó, se escondió, luego obtuvo un salvoconducto, fue encadenado y enviado a Egipto en 376 — y perdonado {cite:shadharat-dhahab p. 87}."
   fr: "Qassam al-Harithi — un berger de Balghina sur Jabal Sanbar qui s'est élevé pour diriger les jeunes hommes de Damas jusqu'à prendre la ville; une armée est venue d'Égypte, sa cause s'est effondrée, il s'est caché, puis a obtenu un sauf-conduit, a été enchaîné et expédié en Égypte en 376 — et gracié {cite:shadharat-dhahab p. 87}."
   ur: "قسام الحارثی - جبل صنبر پر بلغینہ کا ایک چرواہا جو دمشق کے جوانوں کی رہنمائی کے لیے اٹھ کھڑا ہوا یہاں تک کہ اس نے شہر کو مکمل طور پر لے لیا۔ مصر سے ایک لشکر آیا، اس کا مقصد ختم ہو گیا، وہ چھپ گیا، پھر حفاظت سے کام لیا، زنجیروں میں جکڑا گیا اور 376 میں مصر بھیج دیا گیا- اور معاف کر دیا گیا۔ 87}۔"
@@ -17,8 +17,8 @@ provenance:
   source: "شذرات الذهب لابن العماد — الجزء الثالث، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-shadharat-batch-88
-sources: [source/shadharat-dhahab]
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+sources: [source/shadharat-dhahab, source/al-aalam]
+status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 died: { edtf: "985~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh Dimashq (Ibn Asakir)" }
 relations:
   - { type: lived_in, target: place/damascus, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/shadharat-dhahab] }

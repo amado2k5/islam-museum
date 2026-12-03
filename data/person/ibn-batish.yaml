@@ -25,7 +25,7 @@ relations:
   - { type: born_in, target: place/mosul, sources: [source/shadharat-dhahab] }
   - { type: died_in, target: place/aleppo, sources: [source/shadharat-dhahab] }
 external_ids: { wikidata: "Q67101868", viaf: "90069350" }
-sources: [source/shadharat-dhahab, source/wikidata]
+sources: [source/shadharat-dhahab, source/wikidata, source/al-aalam]
 status:
   review: published
   completeness: 3
