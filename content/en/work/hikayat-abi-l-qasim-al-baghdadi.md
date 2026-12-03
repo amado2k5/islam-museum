@@ -1,11 +1,12 @@
 ---
 id: work/hikayat-abi-l-qasim-al-baghdadi
 lang: en
-source_lang: en
-translators: []
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/hikayat-abi-l-qasim-al-baghdadi.md}
 ---
-## Overview
-The Hikaya Abi l-Qasim al-Baghdadi was written by Muhammad b. Ahmad Abu l-Mutahhar al-Azdi, who depicts in it a Baghdad type of canting parasite, Abu l-Qasim. The encyclopaedia's entry, signed by J. Horovitz, dates the book to the first half of the fifth/eleventh century and says that it claims to relate faithfully one day in the life of its hero. {cite:encyclopaedia-of-islam-2 vol. 1 p. 152}
+## Ringkasan
+Muhammad ibn Ahmad Abu al-Mutahhar al-Azdi menulis kisah Abu al-Qasim al-Baghdadi, di mana ia menggambarkan parasit Baghdadi yang terkenal. Materi tersebut (ditandatangani oleh J. Horowitz) mencatat bahwa buku ini berasal dari paruh pertama abad kelima AH dan menyebutkan bahwa penulisnya mengklaim dengan setia menyampaikan sebuah hari dari kehidupan sang tokoh utama. {cite:encyclopaedia-of-islam-2 vol. 1 p. 152}
 
-## Plot and style
-The hero gets a hearing at a banquet among a company of guests, with pious eloquence, rails at the guests and the host, and shows his command of language in a long comparison of the advantages of Baghdad and Isfahan. Between the courses his remarks go on. When the wine goes to his head he becomes importunate and vulgar, and when he has drunk more deeply and falls, the intoxication over, he plays the devout believer again. The author, drawn by his philological interests, weaves into this frame much of his knowledge of adab, the terms of the trades, and erotic poetry, quoting many verses of Ibn al-Hajjaj. The article says that the realism of the description and the unity of the tale both suffer. {cite:encyclopaedia-of-islam-2 vol. 1 p. 152}
+## Konstruksi dan Gaya
+Sang tokoh utama mendapat telinga yang terbuka di sebuah pesta di antara sekelompok tamu, berkhotbah dengan kefasihan religius, mengejek tamu dan tuan rumah, serta menunjukkan keahlian linguistiknya dalam perbandingan panjang antara keunggulan Baghdad dan Isfahan. Di antara makanan-makanan, komentarnya tidak pernah berhenti. Jika ia minum, ia menjadi terlalu banyak garam, lalu jika ia minum lebih banyak, jatuh, dan mabuknya hilang, ia kembali ke religiusitas. Dalam kerangka ini, penulis memasukkan apa yang telah ia hafal tentang sastra, terminologi sastra, dan puisi cinta, dengan mengutip banyak bait dari Ibn al-Hajjaj. Materi tersebut menyatakan bahwa realisme deskripsi dan koherensi cerita terganggu oleh hal ini. {cite:encyclopaedia-of-islam-2 vol. 1 p. 152}

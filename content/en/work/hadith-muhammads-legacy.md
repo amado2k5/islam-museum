@@ -2,14 +2,14 @@
 id: work/hadith-muhammads-legacy
 lang: en
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art2b"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art2b", source: "content/ar/work/hadith-muhammads-legacy.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/hadith-muhammads-legacy.md}
 ---
-## Summary
+## Ringkasan
 
-*Hadith: Muhammad's Legacy in the Medieval and Modern World* is a book by Jonathan A. C. Brown, published by Oneworld in Oxford in 2009. {cite:openlibrary-hadith-muhammads-legacy-brown} The catalogue describes it as a wide-ranging introduction to the collection and criticism of hadith; it notes that much of Islamic law comes from hadith rather than from the Qur'an alone, and that the late writing-down of many reports has faced scholars with complex questions of historical authenticity. {cite:openlibrary-hadith-muhammads-legacy-brown}
+*Hadith: Warisan Muhammad di Dunia Tengah dan Modern* adalah sebuah buku karya Jonathan A. C. Brown, diterbitkan oleh Oneworld di Oxford pada tahun 2009. {cite:openlibrary-hadith-muhammads-legacy-brown} Katalog menggambarkannya sebagai pengantar komprehensif untuk kumpulan dan kritik hadits; katalog tersebut menunjukkan bahwa banyak hukum Islam berasal dari hadis daripada hanya dari Al-Qur'an, dan dokumentasi banyak laporan akhir telah menghadapkan para ulama pada pertanyaan kompleks tentang keaslian sejarah. {cite:openlibrary-hadith-muhammads-legacy-brown}
 
 ## Publication and editions
 
-It also examines the controversy over the place of hadith in modern Islam, and includes a glossary, an extensive bibliography and explanatory diagrams. {cite:openlibrary-hadith-muhammads-legacy-brown}
+Buku ini juga menelaah perdebatan tentang status hadis dalam Islam modern, termasuk glosarium, bibliografi yang luas, dan diagram interpretatif. {cite:openlibrary-hadith-muhammads-legacy-brown}

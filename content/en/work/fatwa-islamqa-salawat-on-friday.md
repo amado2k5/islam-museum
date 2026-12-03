@@ -2,21 +2,22 @@
 id: work/fatwa-islamqa-salawat-on-friday
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-islamqa-salawat-on-friday.md}
 ---
 
-## Summary
+## Ringkasan
 
-A question on why Friday is singled out for invoking blessings on the Prophet, in which IslamQA answered that what is particular to Friday is doing it often. {cite:islamqa answer 657821}
+Pertanyaan tentang mengapa hari Jumat ditetapkan untuk mengirimkan berkat kepada Nabi, di mana situs web Islam menjawab dalam sesi tanya jawab bahwa hari tertentu adalah untuk menambah berkat. {cite:islamqa answer 657821}
 
 ## The question
 
-The questioner asked why Friday is singled out for invoking blessings on the Prophet. {cite:islamqa answer 657821}
+Penanya bertanya: Mengapa hari Jumat secara khusus didedikasikan untuk mengirimkan berkat kepada Nabi? {cite:islamqa answer 657821}
 
 ## The answer
 
-IslamQA answered that invoking blessings on the Prophet is prescribed at all times, and that Friday is singled out not for the practice itself but for the encouragement to do it often. {cite:islamqa answer 657821} It gave as reasons the merit of the day and what is established in the sunna, that the blessings are presented to him on that day in a special way. {cite:islamqa answer 657821} It added that scholars have suggested other wisdoms, and that the basis is worship and obedience, whether or not the wisdom is grasped. {cite:islamqa answer 657821}
+Situs web tersebut merespons bahwa mengirimkan berkat kepada Nabi selalu diwajibkan, dan bahwa hari Jumat tidak secara khusus ditetapkan melainkan didorong untuk meningkatkannya. {cite:islamqa answer 657821} Ia menjelaskan hal ini berdasarkan hari ini dan Sunnah yang telah ditetapkan bahwa doa di hari ini diberikan sebagai hadiah khusus. {cite:islamqa answer 657821} Ia menyebutkan bahwa para sarjana menyebutkan aturan lain, dan dasarnya adalah penyembahan dan ketaatan, apakah kebijaksanaan itu benar-benar terwujud atau tidak. {cite:islamqa answer 657821}
 
 ## About this record
 
-IslamQA published this answer as no. 657821, dated 18 Jumada al-Ula 1448 (29 October 2026). {cite:islamqa answer 657821} The museum records this answer as a historical text attributed to its author; it issues no ruling of its own.
+Situs web Islam Q&A menerbitkan jawaban ini dengan nomor 657821 tanggal 18 Jumada al-Awwal 1448 (29 Oktober 2026). {cite:islamqa answer 657821} Museum mencatat tanggapan ini sebagai teks sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.
