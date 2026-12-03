@@ -2,13 +2,14 @@
 id: person/jami-abd-al-rahman
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jami-abd-al-rahman.md}
 ---
 
 ## Overview
-Abd al-Rahman ibn Ahmad ibn Muhammad al-Jami, Abu al-Barakat Nur al-Din, a Persian poet and Sunni Sufi from Jam, to which he is attributed. He wrote on poetry and Sufism. {cite:mawsuat-a3lam-ulama-adaba}
+Abd al-Rahman ibn Ahmad ibn Muhammad al-Jami, Abu al-Barakat Nur al-Din, adalah seorang penyair Persia dan Sufi Sunni dari Jam, dan dikaitkan dengan karyanya. Ia menulis tentang puisi dan Sufisme. {cite:mawsuat-a3lam-ulama-adaba}
 
-The encyclopaedia gives his birth as 817 AH (1414 CE) and his death as 898 AH (1492 CE). These dates need a second source.
+Ensiklopedia menyebutkan kelahirannya pada tahun 817 H (1414 M) dan kematiannya pada 898 H (1492 M). Tanggal-tanggal ini memerlukan sumber sekunder.
 
 ## In the Biblissima authority file
-The French Biblissima authority file records this person under the identifier Q16832 with the name form «ʿAbd al-Raḥmân ibn Aḥmad Nūr al-Dīn Ǧāmī (1414-1492)», the form including the years of birth and death as the file gives them. {cite:biblissima Q16832}
+Berkas Otoritas Alkitab Prancis mencatat orang ini dengan ID Q16832 sebagai 'Abd al-Rahman ibn Ahmad Nour al-Din al-Shami (1414-1492)', dan formulir tersebut mencantumkan tahun lahir dan kematian sebagaimana disebutkan dalam berkas. {cite:biblissima Q16832}

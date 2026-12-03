@@ -2,39 +2,40 @@
 id: person/kamaru-usman
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kamaru-usman.md}
 ---
 
-# Kamaru Usman
+# Camaro Osman
 
-## Summary
+## Ringkasan
 
-Kamarudeen Usman is a Nigerian-American professional mixed martial artist and former freestyle wrestler, born in Auchi, Nigeria, on 11 May 1987.{cite:wikipedia-kamaru-usman-en}{cite:wikidata-kamaru-usman}
-He won the UFC welterweight championship in 2019, defended it five times in a division-record 15-fight win streak, and lost it in 2022; he is widely considered one of the greatest welterweights in MMA history.{cite:wikipedia-kamaru-usman-en}
-Before MMA he was an NCAA Division II national champion wrestler.{cite:wikipedia-kamaru-usman-en}
+Kamarudin Usman adalah seorang seniman bela diri campuran Nigeria-Amerika dan mantan pegulat gaya bebas profesional, lahir di Uchi, Nigeria pada 11 Mei 1987. {cite:wikipedia-kamaru-usman-en} {cite:wikidata-kamaru-usman}
+Ia memenangkan gelar juara kelas menengah UFC pada tahun 2019 dan mempertahankannya lima kali dalam rekor 15 gelar juara kelas welter berturut-turut, lalu kehilangan gelar itu pada tahun 2022; ia dianggap sebagai salah satu petinju kelas menengah terbaik dalam sejarah seni bela diri campuran. {cite:wikipedia-kamaru-usman-en}
+Sebelum seni bela diri campuran, ia adalah juara nasional gulat perguruan tinggi Amerika di divisi kedua. {cite:wikipedia-kamaru-usman-en}
 
-## Wrestling and road to the UFC
+## Gulat dan Jalan Menuju UFC
 
-Usman was born in Auchi, Edo State, and emigrated with his family to Dallas, Texas, when he was eight.{cite:wikipedia-kamaru-usman-en}
-At the University of Nebraska at Kearney he became NCAA Division II national champion at 174 pounds in 2010 and a three-time NCAA Division II All-American, and he was a member of the 2010 US University World Team.{cite:wikipedia-kamaru-usman-en}
-In MMA he won The Ultimate Fighter 21 tournament in 2015.{cite:wikipedia-kamaru-usman-en}
+Osman lahir di Uchi, Edu, dan berimigrasi bersama keluarganya ke Dallas, Texas, pada usia delapan tahun. {cite:wikipedia-kamaru-usman-en}
+Di University of Nebraska di Kearney, ia menjadi juara nasional Divisi II pada tahun 2010 di kelas 174 pound dan tiga kali menjadi All-American. Ia juga menjadi anggota Tim Dunia All-American 2010. {cite:wikipedia-kamaru-usman-en}
+Dalam seni bela diri campuran, ia memenangkan kejuaraan 'Ultimate Fighter 21' pada tahun 2015. {cite:wikipedia-kamaru-usman-en}
 
-## UFC welterweight championship
+## Kejuaraan UFC Kelas Menengah
 
-On 2 March 2019, at UFC 235, Usman beat Tyron Woodley by unanimous decision to win the UFC welterweight championship.{cite:wikipedia-kamaru-usman-en}
-He defended the title five times — Colby Covington, Jorge Masvidal, Gilbert Burns, Masvidal again and Covington again — building a 15-fight win streak, the longest in the division's history.{cite:wikipedia-kamaru-usman-en}
-On 20 August 2022, at UFC 278, Leon Edwards knocked him out in the fifth round to take the title; he also lost the rematch in March 2023.{cite:wikipedia-kamaru-usman-en}
-He took his nickname "The Nigerian Nightmare" from American football player Christian Okoye, whose nickname it was, with Okoye's blessing.{cite:wikipedia-kamaru-usman-en}
+Pada 2 Maret 2019, di UFC 235, Usman mengalahkan Tyrone Woodley melalui keputusan bulat untuk memenangkan gelar juara kelas menengah UFC. {cite:wikipedia-kamaru-usman-en}
+Ia mempertahankan gelar tersebut lima kali — melawan Colby Covington, Jorge Masvidal, Gilbert Burns, Masvidal lagi, dan Covington lagi — meraih 15 kemenangan beruntun, rekor terpanjang di kelas berat. {cite:wikipedia-kamaru-usman-en}
+Pada 20 Agustus 2022, di UFC 278, Leon Edwards mengalahkannya dengan KO di ronde kelima dan merebut gelar, sementara Osman juga kalah dalam pertandingan ulang pada Maret 2023. {cite:wikipedia-kamaru-usman-en}
+Ia mengambil julukan 'The Nigerian Nightmare' dari pemain sepak bola Amerika Christian Okoye, pemegang gelar asli, dengan persetujuannya. {cite:wikipedia-kamaru-usman-en}
 
-## Positions and criticism
+## Posisi dan Kritik
 
-This section sets out different positions as reported in the sources. It is not a verdict by the museum.
-The English article's only faith statement reads: "Born to a Muslim father and Christian mother, Usman identifies as a Muslim."{cite:wikipedia-kamaru-usman-en}
-The Arabic article mirrors the same sentence, and Wikidata carries no religion value for him at all.{cite:wikipedia-kamaru-usman-ar}{cite:wikidata-kamaru-usman}
-A father's faith is family background, and the statement itself names no school; because no source names a school (Sunni) for him personally, his school is recorded in the museum's data as unknown.{cite:wikipedia-kamaru-usman-en}{cite:wikidata-kamaru-usman}
+Bagian ini menyajikan berbagai situasi seperti yang dilaporkan oleh sumber, bukan sebagai penilaian dari museum.
+Satu-satunya frasa agama dalam artikel bahasa Inggris mengatakan: "Lahir dari ayah Muslim dan ibu Kristen, dan Uthman mengidentifikasi dirinya sebagai Muslim." {cite:wikipedia-kamaru-usman-en}
+Artikel Arab mengulang frasa yang sama, dan Wikidata sama sekali tidak memiliki nilai religius untuk hal itu. {cite:wikipedia-kamaru-usman-ar} {cite:wikidata-kamaru-usman}
+Agama sang ayah berasal dari latar belakang keluarga, dan frasa yang sama tidak menyebutnya sekte; karena tidak ada sumber yang menyebutkan sekte (Sunni) untuknya sendiri, catatannya dalam data museum tidak diketahui. {cite:wikipedia-kamaru-usman-en} {cite:wikidata-kamaru-usman}
 
-## References
+## Referensi
 
-- Kamaru Usman — English Wikipedia{cite:wikipedia-kamaru-usman-en}
-- Kamaru Usman — Arabic Wikipedia{cite:wikipedia-kamaru-usman-ar}
-- Kamaru Usman — Wikidata Q21290332{cite:wikidata-kamaru-usman}
+- Camaro Osman — Wikipedia bahasa Inggris {cite:wikipedia-kamaru-usman-en}
+- Camaro Osman — Wikipedia Arab {cite:wikipedia-kamaru-usman-ar}
+- Camaro Osman — Wikidata Q21290332 {cite:wikidata-kamaru-usman}

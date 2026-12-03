@@ -2,17 +2,18 @@
 id: person/jabala-ibn-al-ayham
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jabala-ibn-al-ayham.md}
 ---
 
-## Summary
-Jabala ibn al-Ayham, the last of the [[polity/ghassanid-kingdom|Ghassanid]] kings, who were Byzantine agents over the Arabs of [[place/al-sham|al-Sham]]. He submitted to Islam in the time of Umar ibn al-Khattab {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/34}.
+## Ringkasan
+Jabala ibn al-Ayham, yang terakhir [[polity/ghassanid-kingdom|Al-Ghassani]] Raja-raja, yang merupakan agen Bizantium atas orang Arab [[place/al-sham|Damaskus]]. Ia memeluk Islam pada masa Umar ibn al-Khattab {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/34}.
 
-## In al-Raheeq al-Makhtum
-The Ghassanids continued to rule Syria in succession, as agents of the Byzantine kings, until the battle of Yarmuk in the year 13 AH. Their last king, Jabala ibn al-Ayham, submitted to Islam in the time of the Commander of the Faithful Umar ibn al-Khattab {cite:mubarakpuri-raheeq p.27} {cite:tarikh-ard-al-quran 2/80-82}.
+## Dalam nektar tertutup
+Ghassanid terus memerintah Suriah secara berturut-turut, bertindak sebagai agen raja-raja Bizantium, hingga Pertempuran Yarmouk pada tahun 13 H. Raja terakhir mereka, Jibala ibn al-Ayham, memeluk Islam selama masa pemerintahan pemimpin umat beriman, Umar ibn al-Khattab {cite:mubarakpuri-raheeq p.27} {cite:tarikh-ard-al-quran 2/80-82}.
 
-## What is not mentioned here
-The story of Jabala's apostasy and his flight to the Byzantines after a slap, which the chroniclers relate, is not mentioned in al-Raheeq. Only what the author said is recorded here.
+## Apa yang tidak disebutkan di sini
+Kisah mundurnya Jabala dan pelariannya ke Bizantium setelah tamparan, seperti yang diceritakan oleh para sejarawan, tidak disebutkan dalam nektar. Hanya apa yang dikatakan penulis yang tercatat di sini.
 
 ## For young visitors
-Jabala was the last king of Ghassan. He entered Islam after the defeat at Yarmuk, in the time of the caliph Umar.
+Jibal adalah raja terakhir Ghassan. Ia memeluk Islam setelah kekalahan di Yarmouk, pada masa pemerintahan Khalifah Umar.

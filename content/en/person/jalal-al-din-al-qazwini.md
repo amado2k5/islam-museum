@@ -2,10 +2,11 @@
 id: person/jalal-al-din-al-qazwini
 lang: en
 source_lang: ar
-translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jalal-al-din-al-qazwini.md}
 ---
 ## In Ibn Hajar's al-Durar al-Kamina
-[[person/ibn-hajar-al-asqalani|Ibn Hajar]] gives an entry for Muhammad ibn Abd al-Rahman al-Qazwini, Jalal al-Din Abu al-Ma'ali: born in 666, he lived in Anatolia with his father, later became preacher of the Umayyad Mosque, and was appointed by al-Nasir judge of Syria and then chief judge of Egypt in Jumada al-Akhira 727. {cite:durar-kamina-jil-1993 4/3} {cite:durar-kamina-jil-1993 4/4} His works include Talkhis al-Miftah. He died in mid-Jumada al-Ula 739. {cite:durar-kamina-jil-1993 4/5}
+[[person/ibn-hajar-al-asqalani|Ibn Hajar]] Ia memberikan pengantar kepada Muhammad ibn Abd al-Rahman al-Qazwini, Jalal al-Din Abu al-Mu'alla: Ia lahir pada tahun 666, tinggal di Anatolia bersama ayahnya, kemudian menjadi pengkhotbah masjid Umayyah, dan diangkat menjadi hakim di Suriah oleh al-Nasir, yang saat itu menjadi hakim utama Mesir pada Jumat terakhir tahun 727. {cite:durar-kamina-jil-1993 4/3} {cite:durar-kamina-jil-1993 4/4} Karya-karyanya meliputi buku Al-Miftah (diucapkan perpustakaan). Ia meninggal di pertengahan Jumada al-Ula pada tahun 739. {cite:durar-kamina-jil-1993 4/5}
 
 ## In the Biblissima authority file
-The French Biblissima authority file records this person under the identifier Q12207 with the name form «Muḥammad ibn ʿAbd al-Raḥmân Ǧalāl al-Dīn al- H̱aṭīb al-Qazwīnī (1268?-1338)», the form including the years of birth and death as the file gives them. {cite:biblissima Q12207}
+Berkas referensi Alkitab Prancis mencatat orang ini dengan pengenal Q12207 sebagai "Muhammad ibn Abd al-Rahman Jalal al-Din al-Habib al-Qazwini (1268?-1338)," dan angka tersebut mencakup tahun kelahiran dan kematian sebagaimana disebutkan dalam berkas. {cite:biblissima Q12207}

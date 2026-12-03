@@ -2,7 +2,11 @@
 id: person/jabir-ibn-zayd
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jabir-ibn-zayd.md}
 ---
-## In brief
-Abu al-Sha'tha' Jabir b. Zayd al-Azdi of Basra, one of the great figures and the companion of Ibn Abbas; Qatada, Ayyub, Amr b. Dinar, and a group narrated from him. Ata' reports Ibn Abbas saying "were the people of Basra to clear themselves by Jabir b. Zayd's verdict, it would suffice them year after year in God's book", and Ibn Abbas is reported saying "ask me whatever you like while Jabir b. Zayd is among you", and Amr b. Dinar said "I have never seen anyone more learned". {cite:tazkirat-al-huffaz j.1 p.71-72}
+## Ringkasan
+Abu al-Sha'tha Jabir ibn Zayd al-Azdi al-Basri, salah satu tokoh terkemuka dan sahabat Ibn Abbas; Qatadah, Ayyub, Amr ibn Dinar, dan sekelompok orang menceritakan darinya. Ata menceritakan dari Ibn Abbas bahwa ia berkata, "Jika rakyat Basra ditolak oleh kata-kata Jabir ibn Zayd, mereka akan memperluas pengetahuan mereka tahun demi tahun dalam Kitab Allah." Ia diceritakan dari Ibn Abbas bahwa ia berkata, "Tanyakan padaku sesuka hatimu, dan di antara kalian adalah Jabir ibn Zayd." Amr ibn Dinar berkata, "Aku belum pernah melihat orang yang lebih berpengetahuan." {cite:tazkirat-al-huffaz j.1 p.71-72}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasinya sebagai Abu al-Shaatha al-Azdi al-Yahmadi, tuan mereka yang telah dibebaskan al-Basri al-Khufi, dan al-Khawf berasal dari wilayah Amman, menggambarkannya sebagai seorang Tabi'i, seorang penafsir, ahli hukum, dan ulama yang dapat dipercaya bagi masyarakat Basra {cite:islamenc 108/10287}.
