@@ -1,45 +1,84 @@
 id: event/albanian-rebellion-1481
 class: event
 kind: revolt
-label: { ar: "الثورة الألبانية ⁦(١٤٨١–١٤٨٤)⁩", en: "Albanian Rebellion (1481–1484)", es: "Rebelión albanesa (1481–1484)", fr: "Rébellion albanaise (1481–1484)", ur: "البانوی بغاوت (1481–1484)", tr: "Arnavut Devrimi (1481–1484)", id: "Revolusi Albania (1481–1484)" }
+label:
+  ar: الثورة الألبانية ⁦(١٤٨١–١٤٨٤)⁩
+  en: Albanian Rebellion (1481–1484)
+  es: Rebelión albanesa (1481–1484)
+  fr: Rébellion albanaise (1481–1484)
+  ur: البانوی بغاوت (1481–1484)
+  tr: Arnavut Devrimi (1481–1484)
+  id: Revolusi Albania (1481–1484)
 summary:
-  ar: "بطاقة أولية لالثورة الألبانية ⁦(١٤٨١–١٤٨٤)⁩؛ لم تُراجع مصادره على الصفحة بعد."
-  en: "Draft card for Albanian Rebellion (1481–1484); its sources are not yet checked on the page."
-  es: "Boceto de ficha para la Rebelión Albanesa (1481–1484); sus fuentes aún no han sido verificadas en la página."
-  fr: "Projet de fiche pour la rébellion albanaise (1481-1484); ses sources ne sont pas encore vérifiées sur la page."
-  ur: "البانوی بغاوت کے لیے ڈرافٹ کارڈ (1481–1484)؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "Arnavut Devrimi'ne (1481–1484) dair ön bir özet; sayfadaki kaynaklar henüz incelenmemiştir."
-  id: "Catatan pendahuluan tentang Revolusi Albania (1481–1484); sumber-sumber yang tercantum di halaman ini belum ditinjau."
-wings: [time]
-periods: [period/crusades-ayyubid-mamluk]
-regions: [anatolia-balkans]
+  ar: بطاقة أولية لالثورة الألبانية ⁦(١٤٨١–١٤٨٤)⁩؛ لم تُراجع مصادره على الصفحة بعد.
+  en: Draft card for Albanian Rebellion (1481–1484); its sources are not yet checked on the page.
+  es: Boceto de ficha para la Rebelión Albanesa (1481–1484); sus fuentes aún no han sido verificadas en la página.
+  fr: Projet de fiche pour la rébellion albanaise (1481-1484); ses sources ne sont pas encore vérifiées sur la page.
+  ur: البانوی بغاوت کے لیے ڈرافٹ کارڈ (1481–1484)؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔
+  tr: Arnavut Devrimi'ne (1481–1484) dair ön bir özet; sayfadaki kaynaklar henüz incelenmemiştir.
+  id: Catatan pendahuluan tentang Revolusi Albania (1481–1484); sumber-sumber yang tercantum di halaman ini belum ditinjau.
+wings:
+- time
+periods:
+- period/crusades-ayyubid-mamluk
+regions:
+- anatolia-balkans
 date:
-  start: { edtf: "1481", precision: year, status: tradition, derived: true }
-  end: { edtf: "1484", precision: year, status: tradition, derived: true }
+  start:
+    edtf: '1481'
+    precision: year
+    status: historical
+    derived: false
+  end:
+    edtf: '1481'
+    precision: year
+    status: historical
+    derived: false
 map:
   kind: campaign
   precision: locality
-  center: [20.1683, 41.1533]
+  center:
+  - 20.1683
+  - 41.1533
   extent_km: 80
   basemap: terrain
-  date_for_borders: "1481"
+  date_for_borders: '1481'
   features:
-    - { type: point, role: event_point, label: { ar: "الثورة الألبانية ⁦(١٤٨١–١٤٨٤)⁩", en: "Albanian Rebellion (1481–1484)" }, at: [20.1683, 41.1533], precision: locality, source: source/tarikh-islam-hasan-ibrahim }
-  sources: [source/tarikh-islam-hasan-ibrahim]
+  - type: point
+    role: event_point
+    label:
+      ar: الثورة الألبانية ⁦(١٤٨١–١٤٨٤)⁩
+      en: Albanian Rebellion (1481–1484)
+    at:
+    - 20.1683
+    - 41.1533
+    precision: locality
+    source: source/tarikh-islam-hasan-ibrahim
+  sources:
+  - source/tarikh-islam-hasan-ibrahim
 relations:
-- { type: during_reign, target: person/al-mutawakkil-ala-llah-ii, sources: [source/tarikh-khulafa-minhaj-1434] }
-- { type: occurred_at, target: place/ottoman-albania }
+- type: occurred_at
+  target: place/ottoman-albania
 sides:
-  - label: { ar: "الثوار", en: "The rebels" }
-  - label: { ar: "سلطات المتوكل على الله الثاني عبد العزيز بن يعقوب", en: "The authorities of al-Mutawakkil ala Allah II, Abd al-Aziz ibn Ya'qub" }
-    participants: [person/al-mutawakkil-ala-llah-ii]
-sources: [source/tarikh-islam-hasan-ibrahim]
+- label:
+    ar: الثوار
+    en: The rebels
+- label:
+    ar: سلطات المتوكل على الله الثاني عبد العزيز بن يعقوب
+    en: The authorities of al-Mutawakkil ala Allah II, Abd al-Aziz ibn Ya'qub
+  participants:
+  - person/al-mutawakkil-ala-llah-ii
+sources:
+- source/tarikh-islam-hasan-ibrahim
 external_ids:
   wikidata: Q131286409
 provenance:
   layer: own-research
-  source: "Wikidata candidate; event attested in narrative histories — entry not yet checked on the page"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
+  source: Wikidata candidate; event attested in narrative histories — entry not yet checked on the page
+  generated_by: Devin (SWE-2 Medium)
+  model: SWE-2 Medium
   run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium)" }
+status:
+  review: draft
+  completeness: 1
+  generated_by: Devin (SWE-2 Medium)
