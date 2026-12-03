@@ -2,15 +2,21 @@
 id: place/udhayb
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ["Devin subagent (prose-gaps place-23), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-23)", model: "Devin", run: devin-place-23, source: "al-Idrisi, Nuzhat al-Mushtaq (Cairo 2002 ed.), scan p. 144" }
 ---
-## Overview
-Udhayb is a stage at the foot of a mountain on the road from Medina to al-Jar, and it has a well of sweet, flowing water, according to al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p. 144}
 
-The road from Medina runs first to Dhu Khashab, a stage, then to Udhayb, then to al-Jar. Al-Jar is a populous village on the bank of the salt sea. It was formerly a town near Jidda, and it is Medina's harbour, where ships come and go, although it has little trade. {cite:nuzhat-al-mushtaq-2002 p. 144}
+## Summary
+Udhayb is a station on the road from Medina to the coast, one stage beyond Dhu Khushub; it lies at the foot of a mountain with a spring of sweet-tasting water, and from it to al-Jar on the shore of the Salt Sea is one stage.
 
-From al-Jar to Jidda is about ten days by land along the coast. The sea sometimes draws away and sometimes comes close, and most of these stages cross dry sand and worn tracks, where travellers are guided by the sea and the mountains. {cite:nuzhat-al-mushtaq-2002 p. 144}
+## Location and context
+Udhayb appears in Nuzhat al-Mushtaq within the route from Medina to the coast, between Dhu Khushub and al-Jar on the Salt Sea's shore. The record makes it a stage on the Ta'if road from Jeddah, while the dossier text puts it on the Medina road — a difference in road context recorded in the notes.
 
-Al-Idrisi also names another Udhayb, near al-Qadisiyya in Iraq at the first edge of the desert. That is a different place. {cite:nuzhat-al-mushtaq-2002 p. 383}
+## In the texts
+Al-Idrisi writes of the road: "The road from Medina to it leaves Medina for Dhu Khushub, one stage, and from it to Udhayb one stage at the foot of a mountain, where is a spring whose water is sweet-tasting, and from it to al-Jar one stage" {cite:nuzhat-al-mushtaq-2002 p. 144}.
 
-The geographer Yaqut al-Hamawi mentions a village called al-'Udhayba between al-Jar and Yanbu'. {cite:mujam-al-buldan-yaqut p. 332}
+## Curatorial notes
+- The dossier text places Udhayb on "the road from Medina to it" i.e. Medina to the coast; the record's summary says "a stage on the Ta'if road from Jeddah". The two directions do not match: the description here follows the read text and the conflict is recorded.
+- In the scan, stray punctuation marks appear scattered (ء . and .); preserved as printed.
+- The "designated spring" (biʾr muʿayyana in the text) is described only as having sweet-tasting water; al-Idrisi says nothing more of the station.
