@@ -2,10 +2,11 @@
 id: person/ghanim-ibn-asakir
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ghanim-ibn-asakir.md}
 ---
-## Summary
-Ghanim b. 'Asakir the ascetic, one of God's hidden, godfearing servants; born at Burin near Nablus, he settled at Jerusalem the year Sultan Salah al-Din delivered it from the Franks in 583, roamed Syria, saw the righteous, and preferred obscurity — a man of spiritual states. {cite:shadharat-dhahab p. 155}
+## Ringkasan
+Ghanem ibn Asakir si pertapa yang religius, salah satu hamba tersembunyi Allah yang religius; ia lahir di Burin dekat Nablus dan menetap di Yerusalem pada tahun ketika Sultan Salah al-Din yang Suci diserahkan dari bangsa Frank pada tahun 583. Ia melakukan perjalanan ke Suriah, melihat orang-orang benar, dan lebih menyukai misteri — seorang pria dengan keadaan spiritual. {cite:shadharat-dhahab p. 155}
 
-## Seclusion and death
-His son 'Abdallah said: he secluded himself beneath the Rock in the Solomon vaults for seven years, then kept company with Shaykh 'Abdallah al-Irmawi the rest of his life — the two living together; he died on the first of Sha'ban and was buried at the foot of Qasyun. {cite:shadharat-dhahab p. 155}
+## Isolasi dan kematian
+Putranya Abdullah berkata: Ia mengasingkan diri di bawah batu di suku-suku Salomo selama tujuh tahun, lalu menghabiskan sisa hidupnya bersama Sheikh Abdullah Al-Irmawi—mereka hidup bersama; ia meninggal pada tanggal pertama Sha'ban dan dimakamkan di kaki Qasisyoun. {cite:shadharat-dhahab p. 155}

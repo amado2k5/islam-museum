@@ -2,19 +2,20 @@
 id: person/hasan-al-husseini
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hasan-al-husseini.md}
 ---
 
-# Hasan al-Husseini
+# Hassan al-Husseini
 
-## Summary
+## Ringkasan
 
-Hasan al-Husseini (born 1976) is a Bahraini scholar and preacher of Afghan origin, born in Mecca and resident at Muharraq in the Kingdom of Bahrain. A memoriser of the Qur'an with a doctorate in hadith, he has a wide media presence and has presented television programmes on exegesis, biography and Islamic history. {cite:wikipedia-hasan-al-husseini-ar} {cite:wikidata-hasan-al-husseini}
+Hassan Al-Husseini (lahir 1976) adalah seorang ulama dan penceramah Bahrain keturunan Afghanistan, lahir di Mekah dan tinggal di kota Muharraq di Kerajaan Bahrain. Ia adalah seorang penghafal Al-Qur'an, meraih gelar PhD dalam Hadis Nabi, serta memiliki aktivitas media dan program televisi yang luas tentang tafsir, biografi, dan sejarah Islam. {cite:wikipedia-hasan-al-husseini-ar} {cite:wikidata-hasan-al-husseini}
 
-## Upbringing and education
+## Kehidupan Awal dan Pendidikan
 
-Hasan ibn Muhammad Sa'id al-Husseini was born in Mecca on Monday 27 Sha'ban 1396 AH, corresponding to 23 August 1976. His father was the reciter and hadith scholar Muhammad Sa'id Faqir al-Harawi al-Husseini; the family is Bahraini of Afghan origin and traces its descent to al-Husayn ibn Ali. He completed his primary, intermediate and secondary education at the Azhari religious institute in Bahrain and memorised the Qur'an, then took a bachelor's degree in Sharia from Imam Muhammad ibn Saud Islamic University (its Emirates branch), a master's in Islamic history and thought on the history of Bahrain, and a doctorate in hadith on the subject of the Prophet's household and the Companions, together with ijazas in the Qur'an, hadith and a number of scholarly texts. His brother is Dr Muhammad Rafiq al-Husseini, a former member of Bahrain's parliament. {cite:wikipedia-hasan-al-husseini-ar}
+Hassan bin Muhammad Saeed Al-Husseini lahir di Mekah pada hari Senin, 27 Sha'ban 1396 H, yang bertepatan dengan 23 Agustus 1976 M. Ayahnya adalah pembaca, ulama hadis dan pembaca Muhammad Saeed Faqir Al-Harawi Al-Husseini, yang berkewarganegaraan Bahrain dan berasal dari Afghanistan, dan keluarganya menelusuri garis keturunannya hingga Al-Hussein bin Ali. Ia memperoleh sertifikat pendidikan dasar, persiapan, dan menengah dari Institut Keagamaan Al-Azhar pada tahun Kerajaan Bahrain, menghafal Al-Qur'an, dan menguasai Tajweed. Kemudian ia meraih gelar sarjana dari Fakultas Syariah di Universitas Islam Imam Muhammad bin Saud, cabang UEA, gelar magister dalam sejarah dan pemikiran Islam tentang sejarah Bahrain, gelar doktor dalam Hadis Nabi tentang topik Ahl al-Bayt dan para Sahabat, serta memiliki lisensi dalam Al-Qur'an, Hadis, dan beberapa teks ilmiah. Ia adalah saudara dari Dr. Muhammad Rafiq Al-Husseini, mantan anggota parlemen Bahrain. {cite:wikipedia-hasan-al-husseini-ar}
 
-## Scholarly and media work
+## Kegiatan ilmiah dan medianya
 
-Al-Husseini specialises in Qur'anic and hadith ijazas and is a board member and co-founder of the Bahraini Family and Social Association. His television programmes include a series summarising the exegesis of Surat al-Baqara, Al 'Imran and al-Ma'ida, Saba'ik al-Bukhari, al-Arba'un al-Bukhariyya, and the series Ayyam al-Siddiq, Ayyam 'Umar and Ayyam al-Hasan wa'l-Husayn, as well as al-Tariq ila Karbala' with Nabil al-Awadhi, and he has served as a historical supervisor on historical drama productions. His lessons and lectures circulate widely on audio and video platforms. {cite:wikipedia-hasan-al-husseini-ar}
+Al-Husseini sangat menghargai lisensi Al-Qur'an dan Hadis, dan ia adalah anggota dewan serta salah satu pendiri Bahraini Family and Social Association. Ia telah membawakan beberapa program televisi, termasuk program ringkasan penafsiran Surah Al-Baqarah, Al-Imran, dan Al-Ma'idah, "Sabaik Al-Bukhari," "Al-Arba'oon Al-Bukhariyya," program seperti "Ayyam Al-Siddiq," "Ayyam Umar," "Ayyam Al-Hasan dan Al-Husayn," serta program "The Road to Karbala" dengan partisipasi Nabil Al-Awadi. Ia juga mengawasi karya drama sejarah. Pelajaran dan kuliahnya disiarkan melalui platform audio dan video. {cite:wikipedia-hasan-al-husseini-ar}

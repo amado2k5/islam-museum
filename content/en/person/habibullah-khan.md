@@ -2,40 +2,41 @@
 id: person/habibullah-khan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/habibullah-khan.md}
 ---
-## Summary
-Habibullah Khan Barakzai (2 July 1872 – 20 February 1919) was Emir of Afghanistan from 1901 until his assassination in 1919. The eldest son of Emir Abdur Rahman Khan, he succeeded his father by right of primogeniture in October 1901, and his grandfather was Mohammad Afzal Khan. {cite:wikipedia-habibullah-khan-en}
+## Ringkasan
+Habibullah Khan Barakzai (2 Juli 1872 – 20 Februari 1919) adalah Emir Afghanistan dari tahun 1901 hingga pembunuhannya pada tahun 1919. Ia adalah putra sulung Pangeran Abdur Rahman Khan, menggantikan ayahnya pada Oktober 1901 oleh putra sulungnya, dan kakeknya adalah Muhammad Afzal Khan. {cite:wikipedia-habibullah-khan-en} {cite:wikipedia-habibullah-khan-ar}
 
-He was a relatively reform-minded ruler who worked to modernise his country, and he kept Afghanistan neutral in the First World War despite strong Ottoman and German efforts to enlist it on their side. {cite:wikipedia-habibullah-khan-en}
+Ia adalah penguasa yang relatif reformis yang bekerja untuk memodernisasi negaranya dan mempertahankan netralitas Afghanistan dalam Perang Dunia I meskipun ada upaya keras dari Sultan Ottoman dan misi militer Jerman untuk menggalang Afghanistan ke pihak mereka. {cite:wikipedia-habibullah-khan-en} {cite:wikipedia-habibullah-khan-ar}
 
-## Early life
-Habibullah was born in Samarkand in 1872, the eldest son of Emir Abdur Rahman, into a Pashtun family. The English article gives the date as 2 July 1872 and cites Vogelsang's history of the Afghans for it; the Arabic article and Wikidata give 3 June 1872 instead, and Wikidata also carries Tashkent alongside Samarkand as a birthplace. This museum follows the cited article dating and records the variants in the data note. {cite:wikipedia-habibullah-khan-en} {cite:wikipedia-habibullah-khan-ar} {cite:wikidata-habibullah-khan}
+## Masa kecilnya
+Habibullah lahir di Samarkand pada tahun 1872, putra sulung Pangeran Abdur Rahman, dari keluarga Pashtun. Artikel berbahasa Inggris mencantumkan tanggal lahirnya sebagai 2 Juli 1872, dan mengaitkannya dengan buku Vogelsang tentang sejarah Afghanistan, sementara artikel Arab dan Wikidata menyebutkan 3 Juni 1872, dan Wikidata juga mencantumkan Tashkent, bersama Samarkand, sebagai tempat kelahirannya. Museum ini mengikuti tanggal artikel yang dikaitkan dengan sumber dan mencatat alternatif dalam catatan kaki data. {cite:wikipedia-habibullah-khan-en} {cite:wikipedia-habibullah-khan-ar} {cite:wikidata-habibullah-khan}
 
-## Reign
-During his reign he worked to bring modern medicine and other technology to Afghanistan, and many people who had been forced into exile by his father were able to return under a general amnesty he decreed. {cite:wikipedia-habibullah-khan-en}
+## Emiratnya
+Selama masa pemerintahannya, ia bekerja untuk memperkenalkan pengobatan modern dan teknologi lain ke Afghanistan, dan banyak dari mereka yang diasingkan ayahnya kembali melalui amnesti umum yang ia keluarkan. {cite:wikipedia-habibullah-khan-en}
 
-In 1903 he founded the Habibia High School, as well as a military academy, instituted various legal reforms and repealed many of the harshest criminal penalties. His chief adviser Abdul Latif was sentenced to death in 1903 for apostasy, and the internal intelligence organisation his father had put in place was dismantled. {cite:wikipedia-habibullah-khan-en}
+Pada tahun 1903, ia mendirikan sekolah Habibiya dan akademi militer, melaksanakan berbagai reformasi hukum, dan menghapus banyak hukuman pidana paling berat. Penasihat terkemukanya, Abdel Latif, dijatuhi hukuman mati pada tahun 1903 atas tuduhan murtad, dan organisasi intelijen internal yang didirikan oleh ayahnya dibubarkan. {cite:wikipedia-habibullah-khan-en}
 
-In 1901 he passed a law forcing Hindu men to wear yellow turbans and women to wear a yellow veil in public, in order to distinguish them from Muslims. {cite:wikipedia-habibullah-khan-en}
+Pada tahun 1901, ia mengeluarkan undang-undang yang mewajibkan pria Hindu mengenakan sorban kuning dan wanita mengenakan hijab kuning di tempat umum untuk membedakan mereka dari Muslim. {cite:wikipedia-habibullah-khan-en}
 
-In March 1909 the Afghan constitutionalist movement, a coalition of Islamic scholars, educators and intellectuals, petitioned him to move from absolute monarchy to a constitutional monarchy; viewing it as a threat to his authority, he accused the signatories of conspiring to assassinate him, executed seven of the leaders and imprisoned the rest. {cite:wikipedia-habibullah-khan-en}
+Pada Maret 1909, Gerakan Konstitusional Afghanistan, koalisi para cendekiawan, pendidik, dan intelektual, mengajukan petisi menuntut agar ia beralih dari monarki absolut ke monarki konstitusional; ia menganggapnya sebagai ancaman terhadap otoritasnya, menuduh para penandatangan bersekongkol untuk membunuhnya, mengeksekusi tujuh pemimpinnya, dan memenjarakan sisanya. {cite:wikipedia-habibullah-khan-en}
 
-In May 1912 he faced the only crisis of his career, the Khost rebellion led by Jehandad Khan, a rival claimant to the throne; it ended in August of the same year when the rebels were given concessions. {cite:wikipedia-habibullah-khan-en}
+Pada Mei 1912, ia menghadapi satu-satunya krisis dalam kariernya, pemberontakan Khost yang dipimpin oleh Jahandad Khan, penuntut tahta, yang berakhir pada Agustus tahun yang sama dengan memberikan konsesi kepada para pemberontak. {cite:wikipedia-habibullah-khan-en}
 
-## World War I and assassination
-Habibullah maintained Afghanistan's neutrality in the First World War despite strenuous efforts by the Ottoman Sultan and a German military mission to enlist Afghanistan on their side, and he greatly reduced tensions with British India, signing a treaty of friendship in 1905 and paying an official state visit in 1907. While in India, he was initiated into Freemasonry at Lodge Concordia. {cite:wikipedia-habibullah-khan-en} {cite:wikipedia-habibullah-khan-ar}
+## Perang Dunia I dan pembunuhannya
+Habibullah mempertahankan netralitas Afghanistan selama Perang Dunia I meskipun ada upaya keras dari Sultan Ottoman dan misi militer Jerman untuk menggerakkannya ke pihak mereka. Ia sangat meredakan ketegangan dengan India Britania, menandatangani perjanjian persahabatan pada tahun 1905, dan melakukan kunjungan resmi pada tahun 1907. Saat di India, ia bergabung dengan Freemasonry di lodge Concordia. {cite:wikipedia-habibullah-khan-en}
 
-In January 1919 he went on a hunt to Kalagosh, in Laghman Province, leaving his third son Amanullah as regent in Kabul. During the night of 19 February 1919 a military officer, Shuja al-Dawla Ghorbandi, slipped past his bodyguards and shot him at very close range, killing him. {cite:wikipedia-habibullah-khan-en}
+Pada Januari 1919, ia pergi berburu ke Kalagush di provinsi Laghman, meninggalkan putra ketiganya, Amanullah, sebagai wakilnya di Kabul. Pada malam 19 Februari 1919, seorang perwira militer, Shuja al-Dawla Gharbindi, berhasil mengejar para pengawalnya dan menembaknya dari jarak sangat dekat, hingga tewas. {cite:wikipedia-habibullah-khan-en} {cite:wikipedia-habibullah-khan-ar}
 
-His brother Nasrullah Khan briefly succeeded him and held power for a week, between 21 and 28 February 1919, before being ousted and imprisoned by Amanullah Khan. {cite:wikipedia-habibullah-khan-en}
+Ia digantikan oleh saudaranya Nasrullah Khan, yang memerintah selama satu minggu antara 21 dan 28 Februari 1919, sebelum digulingkan dan dipenjara oleh Amanullah Khan. {cite:wikipedia-habibullah-khan-en}
 
-## Personal life
-The article lists eleven wives and numerous consorts, and twenty-nine sons and thirty-eight daughters; among his sons was Amanullah, who became Emir and then King of Afghanistan. This museum records the family only so far as understanding his reign requires. {cite:wikipedia-habibullah-khan-en}
+## Kehidupan Keluarganya
+Artikel tersebut menyebutkan sebelas istri dan banyak selir, dua puluh sembilan putra dan tiga puluh delapan putri; di antara putranya ada Amanullah, yang menjadi pangeran dan kemudian raja Afghanistan. Museum ini hanya mencatat apa yang diperlukan untuk memahami zamannya. {cite:wikipedia-habibullah-khan-en}
 
-## Faith record
-No article text names a school for him. The English article's infobox gives his religion as Sunni Islam; the Arabic article's infobox gives Islam, generically; Wikidata carries no religion value. Under the museum's two-source rule the record therefore stays unknown, with the single structured attestation preserved in the data file. {cite:wikipedia-habibullah-khan-en} {cite:wikipedia-habibullah-khan-ar} {cite:wikidata-habibullah-khan}
+## Register Keyakinan
+Tidak ada teks yang disebut sebagai aliran pemikirannya. Infobox artikel bahasa Inggris mencantumkan agamanya sebagai "Islam Sunni," sedangkan infobox artikel Arab secara umum menyebutkan "Islam", dan Wikidata tidak memiliki nilai bagi agama tersebut. Oleh karena itu, catatan tetap "tidak diketahui" menurut basis data sumber museum, dengan satu-satunya sertifikat struktural disimpan dalam file data. {cite:wikipedia-habibullah-khan-en} {cite:wikipedia-habibullah-khan-ar} {cite:wikidata-habibullah-khan}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

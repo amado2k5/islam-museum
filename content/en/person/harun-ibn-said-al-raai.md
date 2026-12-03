@@ -2,15 +2,15 @@
 id: person/harun-ibn-said-al-raai
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b103, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/398" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/harun-ibn-said-al-raai.md}
 ---
-## Summary
-Abu Abd al-Rahman Harun ibn Sa'id al-Ra'i was one of the ascetics and wanderers. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 681, sequence 682, on page 398. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/398}
+## Ringkasan
+Abu Abd al-Rahman Harun ibn Sa'id al-Ra'i, salah satu pertapa dan pelancong. Biografi dirinya [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesepuluh "[[work/hilyat-al-awliya|Ornamen para santo]]» (Terjemahan cetak 681) pada halaman 398, serial 682. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/398}
 
-## Syria, his teachers and his transmitters
-In Syria he met Abu Sulayman al-Darani, Muhammad ibn al-Mubarak al-Suri and Ahmad ibn Asim al-Antaki. Abu Mas'ud al-Razi transmitted from him in his musnad; Abu Mas'ud heard from Abd al-Rahman ibn Ibrahim ibn Duhaym, Muhammad ibn Abi al-Sari al-Maqlani and their generation. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/398}
+## Pertemuannya di Damaskus dan para sheikhnya
+Di Levant, ia bertemu Abu Sulayman al-Darani, Muhammad ibn al-Mubarak al-Suri, dan Ahmad ibn Asim al-Antaki. Abu Mas'ud al-Razi menceritakan darinya dalam Musnad-nya, dan Abu Mas'ud mendengar dari Abd al-Rahman ibn Ibrahim ibn Duhaym dan Muhammad ibn Abi al-Sari al-Musqalani, dan mereka diklasifikasikan. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/398}
 
-## His reports and an exegesis
-He relates from Yahya ibn Abi Khalid, from Ibn Abi Sa'id al-Ansari, from his father, a report that regret is repentance, and that one who repents of a sin is like one who has no sin; the wording is not given here. He also gives Ibn Abbas's explanation of the verse on not advancing before God and His Messenger: it means not to say anything contrary to the Book and the Sunna. The verse itself is not typed here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/398}
+## Narasi dan penyampaian interpretasi
+Ia diceritakan dari Yahya ibn Abi Khalid, dari Ibn Abi Sa'id al-Ansari, dari ayahnya, sebuah hadits yang menyatakan bahwa penyesalan adalah pertobatan, dan bahwa orang yang bertobat dari dosa itu seperti orang yang tidak berdosa, dan kata-kata hadis tidak disampaikan di sini. Ia mengutip dari Ibn Abbas mengenai ayat: "Wahai yang telah beriman, janganlah maju di hadapan Allah dan Rasul-Nya," yang artinya: janganlah berkata apa pun yang bertentangan dengan Kitab dan Sunnah; teks ayat tersebut tidak disampaikan di sini. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/398}

@@ -2,30 +2,31 @@
 id: person/hassan-taqizadeh
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hassan-taqizadeh.md}
 ---
 
-# Hassan Taqizadeh
+# Hassan Taghizadeh
 
 ## Summary
-Sayyed Hasan Taqizadeh (27 September 1878 – 28 January 1970) was an Iranian politician, diplomat and scholar from Tabriz whose seventy-year career ran from the Constitutional Revolution to the presidency of the Senate, and whose studies of the old Iranian calendars remain reference works. {cite:wikipedia-hassan-taqizadeh-en} {cite:iranica-taqizadeh}
+Seyyed Hassan Taqizadeh (27 September 1878 – 28 Januari 1970) adalah seorang politikus, diplomat, dan cendekiawan Iran dari Tabriz. Kariernya berlangsung selama tujuh puluh tahun dari Revolusi Konstitusional hingga menjadi presiden Senat, dan studinya tentang kalender kuno Iran tetap menjadi referensi. {cite:wikipedia-hassan-taqizadeh-en} {cite:iranica-taqizadeh}
 
-## Youth and education
-He was born at Tabriz on 30 Ramadan 1295 (27 September 1878), son of Sayyed Taqi Ordubadi, a Hosayni sayyed and noted cleric who had studied at Najaf under Shaikh Mortaza Ansari and served for years as a prayer leader at Tabriz. The son finished reading the Qur'an at five, progressed through the traditional religious schools to the point of no longer needing taqlid, and turned to the rational sciences: from 1893 to 1901 he studied classical and modern medicine, physics and anatomy, studied Shaikh Ahmad Ahsai's books under a Shaikhi scholar, learned French secretly against his father's wishes, and studied English for two years at the American school in Tabriz. {cite:iranica-taqizadeh} {cite:wikipedia-hassan-taqizadeh-en}
+## Masa kecil dan pendidikannya
+Ia lahir di Tabriz pada 30 Ramadan 1295 (27 September 1878), putra dari Sayyid Taqi Ardubadi, Sayyid al-Husayni dan ulama terkemuka yang belajar di Najaf di bawah bimbingan Sheikh Murtada al-Ansari dan bertahun-tahun menjadi pemimpin doa di Tabriz. Putranya menyelesaikan membaca Al-Qur'an pada usia lima tahun, naik ke sekolah agama tradisional sehingga tidak perlu meniru, dan beralih ke ilmu rasional: dari tahun 1893 hingga 1901, ia mempelajari kedokteran klasik dan modern, fisika, dan anatomi, mempelajari buku-buku Sheikh Ahmad al-Ahsa'i di bawah bimbingan seorang ulama sheikh, belajar bahasa Prancis secara diam-diam melawan keinginan ayahnya, dan belajar bahasa Inggris selama dua tahun di American School di Tabriz. {cite:iranica-taqizadeh} {cite:wikipedia-hassan-taqizadeh-en}
 
-From 1898 he taught physics, ran a pharmacy and a lithographic press with Mohammad-Ali Tarbiat, founded the Tarbiyat bookshop and school ventures with his circle, published the magazine Ganjineh-ye Fonun in 1903-04, and in 1904-05 travelled through the Caucasus, Istanbul, Egypt and Beirut before publishing his treatise on Iran's condition in the Cairo newspaper Hekmat. {cite:iranica-taqizadeh} {cite:wikipedia-hassan-taqizadeh-en}
+Sejak tahun 1898, ia belajar fisika dan mengelola farmasi serta mesin cetak litografi bersama Muhammad Ali Tarbit. Bersama lingkarannya, ia mendirikan perpustakaan dan proyek sekolah 'Tarbit', menerbitkan majalah 'Ganjineh Funoon' pada tahun 1903-04, dan melakukan perjalanan pada tahun 1904-05 melalui Kaukasus, Istanbul, Mesir, dan Beirut sebelum menerbitkan risalahnya tentang kondisi Iran di surat kabar Kairo 'Hekmat'. {cite:iranica-taqizadeh} {cite:wikipedia-hassan-taqizadeh-en}
 
-## The constitutional years
-Elected by the merchants of Tabriz to the First Majles in 1906, he became one of its most forceful speakers. When Mohammad Ali Shah's coup closed the Majles in June 1908 he took refuge in the British legation and reached England, where he worked with Edward Granville Browne to lobby for the constitutionalists. In 1909 he guided the founding of the Democratic Party of Iran (Ferqeh-ye Demokrat-e Iran) and led its faction in the Second Majles, where his defence of separating religion from politics drew a decree from the seminary of Najaf pronouncing him "politically corrupt", as the Iranica entry records and the Persian article confirms in its account of the fatwa against the Democrats and their leader. {cite:iranica-taqizadeh} {cite:wikipedia-hassan-taqizadeh-fa} {cite:wikipedia-hassan-taqizadeh-en}
+## Tahun-tahun Konstitusi
+Para pedagang Tabriz memilihnya sebagai deputi di parlemen pertama pada tahun 1906, menjadikannya salah satu orator paling menonjol di parlemen tersebut. Ketika kudeta Mohammad Ali Shah menutup dewan pada Juni 1908, ia beralih ke komisi Inggris dan tiba di Inggris, di mana ia bekerja sama dengan Edward Granville Brown untuk menggalang dukungan bagi para konstitusionalis. Pada tahun 1909, ia memimpin pendirian Partai Demokratik Iran dan memimpin bloknya di parlemen kedua, di mana pembelaannya untuk memisahkan agama dan politik ditegakkan melalui dekrit dari seminari Najaf yang menyatakan "korupsi politiknya." Entri Iranica juga mencatat dan mengonfirmasi artikel Persia dalam catatan fatwa para ulama Najaf terhadap kaum demokrat dan pemimpinnya. {cite:iranica-taqizadeh} {cite:wikipedia-hassan-taqizadeh-fa} {cite:wikipedia-hassan-taqizadeh-en}
 
-## Exile, Kaveh and return
-He left Iran in 1910 for Constantinople and Europe, spent nineteen months in New York from June 1913, and in January 1915 reached Berlin, where with fellow exiles he published the influential periodical Kaveh (1916-1922), which emphasised national independence and secular and educational reform. In 1922 he negotiated in Moscow, in 1923 married a German citizen, and returned to Iran in July 1924. {cite:wikipedia-hassan-taqizadeh-en}
+## Pengasingan, 'Kawah', dan Kembali
+Ia meninggalkan Iran pada tahun 1910 menuju Konstantinopel dan Eropa, menghabiskan sembilan belas bulan di New York sejak Juni 1913, tiba di Berlin pada Januari 1915, dan bersama rekan-rekan pengasingnya menerbitkan majalah berpengaruh "Kaveh" (1916-1922), yang menekankan kemerdekaan nasional serta reformasi sekuler dan pendidikan. Pada tahun 1922, ia bernegosiasi di Moskow, menikah dengan warga negara Jerman pada tahun 1923, dan kembali ke Iran pada Juli 1924. {cite:wikipedia-hassan-taqizadeh-en}
 
-## The Pahlavi decades
-Under Reza Shah and Mohammad Reza Shah he served as deputy in successive Majleses, governor-general of Khorasan (1928), minister plenipotentiary in London (1929), minister of Roads and Transport (1930) and of Finance (1930-1933), when he took part in the 1933 oil-concession extension he later described in the Majles as a matter in which his signature had been unavoidable. He taught at the School of Oriental Studies in London and at Cambridge, was ambassador to the United Kingdom from 1941, chaired Iran's delegation at the United Nations over the Azerbaijan question in 1946, and from 1949 sat in the Senate, long serving as its president; the Persian article notes he remained a senator until withdrawing from work in 1967. His scholarly output ran alongside: Old Iranian Calendars (1938), editions and studies of Manichaeism and chronology, and the autobiography he titled Zendegi-ye Tufani, "A Tempestuous Life". {cite:wikipedia-hassan-taqizadeh-en} {cite:wikipedia-hassan-taqizadeh-fa}
+## Kontrak Pahlavi
+Selama masa pemerintahan Reza Shah dan Mohammad Reza Shah, ia menjadi deputi di parlemen berturut-turut, gubernur jenderal Khorasan (1928), menteri plenipotensier di London (1929), menteri jalan dan transportasi (1930), serta keuangan (1930-1933), ketika ia berpartisipasi dalam memperluas konsesi minyak tahun 1933, yang kemudian ia gambarkan dalam dewan sebagai hal yang tak terhindarkan. Ia belajar di School of Oriental Studies di London dan Cambridge, menjabat sebagai duta besar untuk Inggris sejak 1941, memimpin delegasi Iran ke Perserikatan Bangsa-Bangsa terkait isu Azerbaijan pada 1946, dan sejak 1949 menjabat sebagai presiden jangka panjang; artikel Persia menyebutkan bahwa ia tetap menjadi senator hingga pensiun pada 1967. Karya ilmiahnya paralel: 'Kalender Iran Kuno' (1938), studi tentang Manikheisme dan kalender, serta otobiografinya yang ia sebut 'A Stormy Life.' {cite:wikipedia-hassan-taqizadeh-en} {cite:wikipedia-hassan-taqizadeh-fa}
 
-He died at Tehran on 28 January 1970; his funeral left the Sepahsalar mosque and he was buried in the Zahir al-Dawla cemetery. {cite:wikipedia-hassan-taqizadeh-fa} {cite:iranica-taqizadeh}
+Ia meninggal di Teheran pada 28 Januari 1970; ia dimakamkan di Masjid Sepahsalar dan dimakamkan di pemakaman Zahir al-Dowleh. {cite:wikipedia-hassan-taqizadeh-fa} {cite:iranica-taqizadeh}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

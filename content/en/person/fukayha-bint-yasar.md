@@ -2,16 +2,17 @@
 id: person/fukayha-bint-yasar
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fukayha-bint-yasar.md}
 ---
-## Summary
-Wife of Hattab ibn al-Harith al-Jumahi; she emigrated to Abyssinia and returned in one of the two ships after her husband perished there. {cite:ibn-hisham-saqqa 4/8}
+## Ringkasan
+Istri Hattab ibn al-Harith al-Jama'i; ia bermigrasi ke Abyssinia dan kembali dengan salah satu dari dua kapal setelah kematian suaminya di sana. {cite:ibn-hisham-saqqa 4/8}
 
 ## In the Abyssinian emigrants chapter
-Ibn Ishaq names her wife of Hattab ibn al-Harith, saying she came in one of the two ships. {cite:ibn-hisham-saqqa 4/7} {cite:ibn-hisham-saqqa 4/8} He counts her in the women's list among "the rarities of the Arabs" with Baraka bint Yasar. {cite:ibn-hisham-saqqa 4/11}
+Ibn Ishaq menamai istrinya Hottab ibn al-Harith, mengatakan bahwa ia datang dengan salah satu dari dua kapal tersebut. {cite:ibn-hisham-saqqa 4/7} {cite:ibn-hisham-saqqa 4/8} Ia menganggapnya sebagai salah satu "Arab langka" di antara para wanita bersama Baraka bint Yassar. {cite:ibn-hisham-saqqa 4/11}
 
 ## Tribe
-She belongs, per Ibn Ishaq, to [[group/banu-jumah|Banu Jumah]] {cite:ibn-hisham-saqqa 4/8}
+Menurut Ibn Ishaq, wilayah ini termasuk dalam [[group/banu-jumah|Bani Jumaa]] {cite:ibn-hisham-saqqa 4/8}
 
 ## Source notes and markers of doubt
-- The women's list on p. 11 gives "Fukayha bint Yasar" and "Baraka bint Yasar" side by side; the text does not say they were sisters, and Baraka is on p. 6 "freedwoman of Abu Sufyan ibn Harb" — so we assert no kinship between them.
+- Daftar perempuan di halaman 11 menyebutkan "Fakayat bint Yasar" dan "Baraka bint Yasar" berdampingan; teks tidak menyebutkan bahwa mereka adalah saudara perempuan, dan Baraka di halaman 6 "editor Abu Sufyan ibn Harb" — jadi kami tidak mengonfirmasi adanya hubungan keluarga di antara mereka.

@@ -2,24 +2,25 @@
 id: person/hassan-rouhani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hassan-rouhani.md}
 ---
 # Hassan Rouhani
 
-Hassan Rouhani (born 12 November 1948) is an Iranian cleric and politician who served as president of Iran from 3 August 2013 to 3 August 2021, succeeding Mahmoud Ahmadinejad. The English article's lead records that he "has also served as a Shia mujtahid (a senior cleric)", and the Arabic article's lead calls him a Shia Islamic scholar in the same terms. {cite:wikipedia-rouhani-en} {cite:wikipedia-rouhani-ar}
+Hassan Rouhani (lahir 12 November 1948, awalnya bernama Hassan Fereydoun) adalah seorang ulama dan politisi Iran, Presiden Iran dari 3 Agustus 2013 hingga 3 Agustus 2021, menggantikan Mahmoud Ahmadinejad. Pengantar artikel ini menyebutnya "seorang ulama Islam Syiah (ulama terkemuka)," dan artikel berbahasa Inggris dimulai dengan menyebutkan bahwa ia juga pernah bekerja sebagai mujtahid Syiah. {cite:wikipedia-rouhani-ar} {cite:wikipedia-rouhani-en}
 
-## Early life and formation
+## Asal-usul dan Pendidikannya
 
-He was born Hassan Fereydoun at Sorkheh in Semnan province, began seminary studies there and at Qom, and later took a law degree at the University of Tehran and graduate degrees in Glasgow while already a figure of the revolutionary movement. The Persian article presents him as a politician and cleric who was the seventh president of the Islamic Republic. {cite:wikipedia-rouhani-en} {cite:wikipedia-rouhani-fa} {cite:wikidata-rouhani}
+Ia lahir di Sarkheh, Provinsi Semnan, dan memulai studi seminari di sana dan di Qom, kemudian meraih gelar hukum dari Universitas Teheran dan gelar lanjutan dari Glasgow. Ia adalah salah satu tokoh terkemuka dalam gerakan revolusioner. Artikel Persia menggambarkannya sebagai ilmuwan politik, ulamawan, dan presiden ketujuh Republik Islam. {cite:wikipedia-rouhani-en} {cite:wikipedia-rouhani-fa} {cite:wikidata-rouhani}
 
-## Career and presidency
+## Karier dan masa kepresidenannya
 
-Rouhani sat in the Majlis from 1980 to 2000, served as secretary of the Supreme National Security Council from 1989 to 2005, and was Iran's chief nuclear negotiator in 2003–2005. Elected president in 2013 and re-elected in 2017, his government concluded the 2015 nuclear agreement with the world powers; the Arabic article gives his presidency as running from 3 August 2013 to 3 August 2021. {cite:wikipedia-rouhani-en} {cite:wikipedia-rouhani-ar}
+Ia menjabat di dewan dari tahun 1980 hingga 2000, menjabat sebagai Sekretaris Dewan Keamanan Nasional Tertinggi dari tahun 1989 hingga 2005, dan menjadi negosiator utama dalam bidang nuklir dari tahun 2003 hingga 2005. Ia terpilih sebagai presiden pada tahun 2013 dan terpilih kembali pada tahun 2017. Selama masa jabatannya, ia menandatangani perjanjian nuklir pada tahun 2015 dengan kekuatan dunia; kotak artikel ini mengaitkan agamanya dengan "Islam, Dua Belas Syiah." {cite:wikipedia-rouhani-en} {cite:wikipedia-rouhani-ar}
 
 ## Religion
 
-His faith is recorded as Shia Twelver, documented, under the museum's Shia-mapping rule, with the mapping stated. Two independent texts attest "Shia" of him personally: the English lead's statement that he served as a Shia mujtahid, and the Arabic lead's description of him as a Shia Islamic scholar. It is disclosed that the Arabic clause closely parallels the English lead, though differently worded and differently sourced; if the two editions are treated as one family the value falls to unknown. Neither text names a branch; the branch comes from the stated context — a mujtahid formed at the Qom hawza, the Arabic infobox's "Islam, Twelver Shia", and the English article's filing of him among Twelvers — while Wikidata carries Shia Islam in general only. {cite:wikipedia-rouhani-en} {cite:wikipedia-rouhani-ar} {cite:wikidata-rouhani}
+Ia mencatat agamanya sebagai Syiah Dua Belas, didokumentasikan, sesuai aturan konversi Syiah di museum, dengan izin konversi: dua teks independen membuktikan 'Syiah' pribadinya—pembuka bahasa Inggris mengatakan ia adalah ahli hukum Syiah, dan pembukaan Arab menggambarkannya sebagai ulama Islam Syiah. Ia menyatakan bahwa frasa Arab sangat sesuai dengan pembukaan bahasa Inggris meskipun kata-kata dan sumbernya berbeda; jika kedua salinan diperlakukan sebagai satu keluarga, nilainya menjadi tidak diketahui. Tidak ada teks yang menyebutkan cabang tersebut; cabang tersebut berasal dari konteks yang dinyatakan—sebuah mujtahid yang dibentuk di seminari Qom, bidang 'Islam, Syiah Dua Belas' dalam kotak Arab, dan bahasa Inggrisnya termasuk dalam Syiah Dua Belas — sementara hanya memuat Wikidata umum Syiah. {cite:wikipedia-rouhani-en} {cite:wikipedia-rouhani-ar} {cite:wikidata-rouhani}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

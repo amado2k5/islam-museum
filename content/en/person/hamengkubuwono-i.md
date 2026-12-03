@@ -2,29 +2,30 @@
 id: person/hamengkubuwono-i
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hamengkubuwono-i.md}
 ---
 
 ## Summary
 
-Hamengkubuwono I (August 1717 – 24 March 1792), born Raden Mas Sujana and known before his accession as Prince Mangkubumi, was the founder and first sultan of Yogyakarta, reigning from 1755 to 1792 {cite:wikipedia-hamengkubuwono-i-en}. He has been a National Hero of Indonesia since 2006, honoured for his fight against the Dutch East India Company and his establishment of Yogyakarta {cite:wikipedia-hamengkubuwono-i-en}.
+Hamnkoboono I (Agustus 1717 – 24 Maret 1792), lahir dengan nama Raden Mas Sujana, dikenal sebelum naik tahta sebagai Pangeran Mangkubumi, pendiri dan sultan pertama Kesultanan Yogyakarta, yang memerintah dari tahun 1755 hingga 1792 {cite:wikipedia-hamengkubuwono-i-en}. Ia telah menjadi juara nasional Indonesia sejak 2006, sebagai penghormatan atas perjuangannya melawan Perusahaan Hindia Belanda dan pendiriannya di Yogyakarta {cite:wikipedia-hamengkubuwono-i-en}.
 
-## A Mataram prince at war
+## Seorang pangeran dari Mataram yang sedang berperang
 
-He was a son of Amangkurat IV of Mataram, born at Kartasura to Mas Ayu Tejawati {cite:wikidata-hamengkubuwono-i} {cite:wikipedia-hamengkubuwono-i-id}. When the Chinese rebellion of 1740 spread across Java and Kartasura itself was stormed in 1742, the Mataram court collapsed into war {cite:wikipedia-hamengkubuwono-i-id}. From 1746 Mangkubumi was in open rebellion against Pakubuwono II and the Company; by 1747 his forces were reckoned at some 13,000 men, and in 1751 he destroyed the VOC force under Captain de Clerck {cite:wikipedia-hamengkubuwono-i-id}. His following was joined for a time by his nephew Raden Mas Said, the future Mangkunegara I, before the two princes fell out over precedence in 1752 {cite:wikipedia-hamengkubuwono-i-id}.
+Ia adalah putra Amangakurat IV, Raja Mataram, dan lahir di Kartasura dari Mas Ayu Tejawati {cite:wikidata-hamengkubuwono-i} {cite:wikipedia-hamengkubuwono-i-id}. Ketika pemberontakan Tiongkok menyebar pada tahun 1740 di Jawa dan Kartasura sendiri menyerbu pada tahun 1742, istana Mataram runtuh dalam perang {cite:wikipedia-hamengkubuwono-i-id}. Sejak tahun 1746, Mangkubumi memberontak secara terbuka melawan Bakubuno II dan kompinya; pada tahun 1747, pasukannya diperkirakan sekitar 13.000 orang, dan pada tahun 1751 ia menghancurkan pasukan kompi yang dipimpin oleh Kapten de Klerk {cite:wikipedia-hamengkubuwono-i-id}. Ia bergabung dengan barisannya pada masa keponakannya Raden Mas Said, yang kemudian menjadi Mangkonegara I, sebelum kedua pangeran tersebut berbeda pendapat tentang preseden tersebut pada tahun 1752 {cite:wikipedia-hamengkubuwono-i-id}.
 
-## The Treaty of Giyanti and the founding of Yogyakarta
+## Perjanjian Gyanthi dan Pendirian Yogyakarta
 
-On 13 February 1755 the Treaty of Giyanti divided Mataram: Mangkubumi was recognised as Sultan Hamengkubuwono, sovereign of half the realm, while Pakubuwono III kept Surakarta {cite:wikipedia-hamengkubuwono-i-ms} {cite:wikipedia-hamengkubuwono-i-id}. He was crowned on 13 March 1755 {cite:wikipedia-hamengkubuwono-i-en} and in the same year opened the Pabringan forest as the site of his new capital, Yogyakarta {cite:wikipedia-hamengkubuwono-i-id}.
+Pada 13 Februari 1755, Perjanjian Gyanti membagi Mataram: mengakui Mangkubumi sebagai sultan bernama Hamnkobuno, penguasa setengah kerajaan, sementara Bakubuno III mempertahankan Surakarta {cite:wikipedia-hamengkubuwono-i-ms} {cite:wikipedia-hamengkubuwono-i-id}. Ia dinobatkan pada 13 Maret 1755 {cite:wikipedia-hamengkubuwono-i-en} Pada tahun yang sama, ia meresmikan Hutan Paperingan sebagai lokasi ibu kota barunya, Yogyakarta {cite:wikipedia-hamengkubuwono-i-id}.
 
-## Reign and family
+## Pemerintahan dan Keluarganya
 
-He reigned until his death on 24 March 1792 at the Kraton Yogyakarta, and was buried at Imogiri {cite:wikipedia-hamengkubuwono-i-en} {cite:wikidata-hamengkubuwono-i}. His senior queen, Gusti Kanjeng Ratu Kencana, was a granddaughter of Pakubuwono I; her son Raden Mas Entho, installed as crown prince, died in 1758, and Raden Mas Sundoro, son of his second queen Gusti Kanjeng Ratu Kadipaten, succeeded him as Hamengkubuwono II {cite:wikipedia-hamengkubuwono-i-en}. Another son, Pangeran Natakusuma, became Paku Alam I {cite:wikipedia-hamengkubuwono-i-en}. His daughter Gusti Kanjeng Ratu Bendara married Mangkunegara I {cite:wikipedia-hamengkubuwono-i-en}.
+Ia memerintah hingga wafat pada 24 Maret 1792 di Istana Yogyakarta, dan dimakamkan di Imogiri. {cite:wikipedia-hamengkubuwono-i-en} {cite:wikidata-hamengkubuwono-i}. Ratu agungnya adalah Gusti Kanjing Ratu Kinshana, cucu perempuan Bakubuno I; putranya Raden Mas Ento, yang diangkat sebagai putra mahkota, meninggal pada tahun 1758, dan digantikan oleh Raden Mas Sundoro, putra dari ratu keduanya Gusti Kanjing Ratu Kadibaten, yang bernama Hamnkobuno II {cite:wikipedia-hamengkubuwono-i-en}. Ia memiliki seorang putra lain, Pangeran Natakusuma, Baku Alam I {cite:wikipedia-hamengkubuwono-i-en}. Putrinya Gusti Kanjing Ratu Bandara menikah dengan Mangkunigara I {cite:wikipedia-hamengkubuwono-i-en}.
 
-## Faith
+## Iman
 
-No source read names a legal school or an order for the sultan himself. The tradition he ruled is stated in full in his own regnal style — Ngabdurrahman Sayidin Panatagama Kalifatullah, servant of the Merciful, defender of the faith and caliph of God {cite:wikipedia-hamengkubuwono-i-en} — and he founded a Muslim sultanate whose court held Islam together with older Javanese Kejawen practice. The English and Indonesian infoboxes file his religion as Islam {cite:wikipedia-hamengkubuwono-i-en} {cite:wikipedia-hamengkubuwono-i-id} and Wikidata carries no religion value {cite:wikidata-hamengkubuwono-i}. A regnal title is office, and a court's tradition is dynastic context; neither names the man's school, so the museum records his faith as unknown.
+Tidak ada sumber yang dibaca dalam catatan ini yang menyebutkan aliran atau metode yurisprudensi dari sultan itu sendiri. Tradisi yang memerintahkannya sepenuhnya disebutkan dalam gelar kerajaannya sendiri — 'Abd al-Rahman, tuan kami, pelindung agama, khalifah Allah.' {cite:wikipedia-hamengkubuwono-i-en} — Ia mendirikan kesultanan Islam yang istananya tetap setia pada Islam dengan praktik kuno Jawa (Kijawin). Artikel dalam bahasa Inggris dan Indonesia diklasifikasikan sebagai Islam melalui sebuah infobox. {cite:wikipedia-hamengkubuwono-i-en} {cite:wikipedia-hamengkubuwono-i-id}, dan Wikidata tidak memiliki nilai untuk agama {cite:wikidata-hamengkubuwono-i}. Gelar kerajaan adalah sebuah posisi, dan tradisi istana adalah konteks dinasti; keduanya tidak menyebut doktrin pria itu, sehingga museum mencatat imannya sebagai tidak diketahui.
 
-## Notes for researchers
+## Catatan untuk Peneliti
 
-His birth day is given three ways: 5 August 1717 in the English article's infobox, the Indonesian birth template and the Malay article {cite:wikipedia-hamengkubuwono-i-ms}; 6 August 1717 in the Indonesian article's text and in Wikidata {cite:wikipedia-hamengkubuwono-i-id} {cite:wikidata-hamengkubuwono-i}; and 16 August 1717 in the English article's lead {cite:wikipedia-hamengkubuwono-i-en}. The year, the month and the place — Kartasura — are unanimous, so the record is built at month precision. His birth name is spelled Sujono in the English infobox and Sujana in the English lead, the Indonesian article and the Malay article {cite:wikipedia-hamengkubuwono-i-ms}.
+Tanggal lahirnya disebutkan dalam tiga cara: 5 Agustus 1717, dalam infobox artikel bahasa Inggris, template kelahiran Indonesia, dan artikel Melayu {cite:wikipedia-hamengkubuwono-i-ms}; dan 6 Agustus 1717, dalam artikel Indonesia dan di Wikidata {cite:wikipedia-hamengkubuwono-i-id} {cite:wikidata-hamengkubuwono-i}; dan 16 Agustus 1717, di bagian atas artikel bahasa Inggris {cite:wikipedia-hamengkubuwono-i-en}. Tahun, bulan, dan tempat — Kartasura — disepakati, sehingga catatan dibangun tepat berdasarkan bulan. Nama lahirnya ditulis sebagai 'Sujuno' di kotak artikel bahasa Inggris, 'Sugana' di bagian atas, dan dalam artikel bahasa Indonesia dan Melayu {cite:wikipedia-hamengkubuwono-i-ms}.

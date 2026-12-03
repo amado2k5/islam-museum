@@ -2,13 +2,14 @@
 id: person/gennadios-scolarios
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/gennadios-scolarios.md}
 ---
 ## Overview
-Gennadios, the patriarch Constantinople's Christians elected after the conquest, in al-Salabi's telling.
+Gennadius, orang Kristen Patriark Konstantinopel yang dipilih setelah penaklukan, menurut catatan negatif.
 
-## His installation
-The book says Mehmed II met the bishops, assured them their creeds, laws and houses of worship would be preserved, and ordered a new patriarch installed — they elected Gennadios {cite:dawlat-uthmaniyya-salabi p. 111}.
+## Instalasinya
+Buku tersebut menyatakan bahwa Muhammad II bertemu dengan para uskup, meyakinkan mereka bahwa doktrin, hukum, dan tempat ibadah mereka akan tetap terjaga, dan memerintahkan pengangkatan patriark baru — memilih Gennadius {cite:dawlat-uthmaniyya-salabi p. 111}.
 
-## Meeting the sultan
-He came in a solemn procession of bishops to the sultan's seat, was received with great honour, dined with him and spoke on religious, political and social matters — leaving, as the book portrays it, with his view of the Ottoman sultans and of Muslims entirely changed {cite:dawlat-uthmaniyya-salabi p. 112}.
+## Bertemu dengan Sultan
+Ia tiba dalam prosesi resmi para uskup ke kediaman Sultan, disambut dengan kehormatan besar, makan malam bersamanya, dan membahas masalah agama, politik, dan sosial — dan, seperti yang digambarkan dalam buku, pandangannya terhadap sultan Ottoman dan Muslim benar-benar berubah {cite:dawlat-uthmaniyya-salabi p. 112}.

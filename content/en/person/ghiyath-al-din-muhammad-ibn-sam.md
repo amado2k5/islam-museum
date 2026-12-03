@@ -2,17 +2,18 @@
 id: person/ghiyath-al-din-muhammad-ibn-sam
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ghiyath-al-din-muhammad-ibn-sam.md}
 ---
 
 ## Overview
-Ghiyath al-Din Abu al-Fath Muhammad ibn Sam al-Ghuri, lord of Ghazna and part of Khurasan, and brother of [[person/shihab-al-din-ghuri|Shihab al-Din]]. {cite:kamil-ibn-al-athir p. 262}
+Ghiyath al-Din Abu al-Fath Muhammad ibn Sam al-Ghouri, penguasa Ghazna dan bagian dari Khorasan, serta saudara dari [[person/shihab-al-din-ghuri|Shihab al-Din]]. {cite:kamil-ibn-al-athir p. 262}
 
-## His character
-Ibn al-Athir describes him as victorious and aided, whose banner was never defeated, sparing in personal engagement in battle, and possessed of cunning and guile. He is said to have been generous, with many charities and endowments in Khurasan. He built mosques and colleges for the followers of al-Shafi'i and hostels along the roads, and abolished taxes. {cite:kamil-ibn-al-athir p. 262}
+## Kepribadian
+Ibn al-Athir menggambarkannya sebagai pemenang dan diundang; ia tidak pernah mengalahkan panjinya, menghindari keterlibatan pribadi dalam pertempuran, dan memiliki kecerdikan serta kecerdikan. Dikatakan bahwa ia murah hati dan memiliki banyak amal serta wakaf di Khorasan. Ia membangun masjid, perguruan tinggi untuk para pengikut al-Shafi'i, dan rumah-rumah di jalan-jalan, serta menghapus pajak. {cite:kamil-ibn-al-athir p. 262}
 
-## Patronage of al-Razi
-He honoured the jurist [[person/fakhr-al-din-al-razi|Fakhr al-Din al-Razi]], built him a college in Herat near the congregational mosque, and attended his debate with the Karramiyya at Firuzkuh in 595 AH ([[event/firuzkuh-fitna-595|the Firuzkuh strife]]). {cite:kamil-ibn-al-athir p. 262}
+## Al-Razi Care
+Karam al-Faqih [[person/fakhr-al-din-al-razi|Fakhr al-Din al-Razi]], dan membangun sebuah perguruan tinggi untuknya di Herat dekat masjid komunal, dan ia menghadiri debat dengan Karami di Firuzkuh pada tahun 595 H ([[event/firuzkuh-fitna-595|Konflik Firuzkuh]]). {cite:kamil-ibn-al-athir p. 262}
 
 ## Death
-He died in Jumada al-Ula 599 AH, and his death was concealed until his brother Shihab al-Din reached Herat, when it was made public in Rajab. He was succeeded by his son Mahmud, who was given the title Ghiyath al-Din. The conversion to the Gregorian calendar is derived. {cite:kamil-ibn-al-athir p. 282}
+Ia meninggal di Jumada al-Ula pada tahun 599 H, dan kematiannya disembunyikan hingga saudaranya Shihab al-Din tiba di Herat ketika ia mengumumkan di Rajab. Ia digantikan oleh putranya Mahmoud, yang diberi gelar Ghiyath al-Din. Ia kembali ke kalender Gregorian. {cite:kamil-ibn-al-athir p. 282}
