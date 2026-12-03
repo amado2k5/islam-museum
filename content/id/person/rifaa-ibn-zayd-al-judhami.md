@@ -2,14 +2,15 @@
 id: person/rifaa-ibn-zayd-al-judhami
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/rifaa-ibn-zayd-al-judhami.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/rifaa-ibn-zayd-al-judhami.md}
 ---
-## Ringkasan
-Rifa'ah ibn Zayd al-Judhami, yang saat itu al-Dhubaybi, datang kepada [[person/muhammad|Nabi]] selama Perjanjian Hudaybiyyah sebelum Khaybar, dan ia memeluk Islam serta menjadi sangat masuk Islam. Ia membawa suratnya kepada umatnya, yang kemudian memeluk agama {cite:ibn-hisham-saqqa p.243}.
 
-## Delegasinya
-Ia berasal dari Yudham, kemudian dari Dhubaib, dan Nabi memberinya seorang anak laki-laki. Ibn Hisham menyebutkan bahwa ia memeluk Islam selama gencatan senjata ini {cite:ibn-hisham-saqqa p.243}. Lihat [[event/islam-of-rifaa-ibn-zayd-al-judhami|Islam Rifa'ah ibn Zayd al-Judhami]].
+## نظرة عامة
+جاء رفاع بن زيد الجدهمي، الذي كان يعرف حينها بالبطيبي، إلى [[person/muhammad|النبي]] خلال هدنة الحديبية قبل الخيبر. أصبح مسلما وكان إسلامه صالحا، وحمل رسالة النبي إلى شعبه، فأصبحوا مسلمين {cite:ibn-hisham-saqqa p.243}.
 
-## Untuk rakyatnya
-Ia membawa surat Nabi kepada umatnya, mengundang mereka, sehingga mereka memeluk Islam dan menetap di Hurra manusia {cite:ibn-hisham-saqqa p.243}. Kisahnya terkait dengan [[event/raid-of-zayd-on-judham|ekspedisi Zayd ke Jadam]], saat ia menunggang kuda kepada Nabi dengan suratnya dan mengembalikan kepada umatnya apa yang telah diambilnya {cite:ibn-hisham-saqqa}. Ia berasal dari [[group/judham|Jadham]].
+## قدومه
+جاء من يهوذام ثم من دوبيب، وأعطاه النبي عبدا كهدية. يذكر ابن هشام أنه أصبح مسلما خلال هذه الهدنة {cite:ibn-hisham-saqqa p.243}. انظر [[event/islam-of-rifaa-ibn-zayd-al-judhami|إسلام رفاع بن زيد الجدهمي]].
+
+## إلى شعبه
+حمل رسالة النبي إلى شعبه ودعاهم، فأصبحوا مسلمين واستقروا في حرة الرجلا {cite:ibn-hisham-saqqa p.243}. قصته مرتبطة ب [[event/raid-of-zayd-on-judham|حملة زيد ضد جودهام]]، لأنه ركب إلى النبي برسالته، وأعيد ما أخذ إلى شعبه {cite:ibn-hisham-saqqa}. هو من [[group/judham|جودهام]].

@@ -2,15 +2,15 @@
 id: person/rudhmir-malik-al-jalaliqa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/rudhmir-malik-al-jalaliqa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/rudhmir-malik-al-jalaliqa.md}
 ---
 
-## Ikhtisar
-Rudemir, raja bangsa Galcia hingga tahun 332 H. Sebelum dia, tahta berada di bawah Ordoño, dan sebelumnya Edafonso, seperti yang disebutkan Al-Mas'udi {cite:muruj-al-dhahab p.359-360}.
+## نظرة عامة
+رودمير، ملك الغاليسيين حتى عام 332 ه. قبله كانت الملكية في نصيب أوردونيو، وقبلها أديفونسو، كما يذكر المسعودي {cite:muruj-al-dhahab p.359-360}.
 
-## Menteri
-Ia mengangkat Umayyah ibn Ishaq sebagai wazirnya dan saudara dari menteri Abd al-Rahman al-Nasir yang terbunuh, dan Umayyah menunjukkan kelemahan umat Muslim kepadanya {cite:muruj-al-dhahab p.359-360}.
+## وزيره
+جعل أمية بن إسحاق وزيره، وأخ وزير عبد الرحمن الناصر الذي قتل، وأظهرت له الأموية نقاط ضعف المسلمين {cite:muruj-al-dhahab p.359-360}.
 
-## Pertempuran Simancas
-Pertempuran terjadi antara dia dan Abd al-Rahman, penguasa al-Andalus, di Simancas, Shawwal tahun 327 H. Menurut al-Mas'udi, sekitar lima puluh ribu Muslim tewas di sana setelah menyeberangi parit {cite:muruj-al-dhahab p.359-360}.
+## معركة سيمانكاس
+وقعت المعركة بينه وبين عبد الرحمن، سيد الأندلس، في سيمانكاس في شوال عام 327 ه. وبحسب المسعودي، قتل حوالي خمسين ألف مسلم هناك بعد عبورهم الخندق {cite:muruj-al-dhahab p.359-360}.

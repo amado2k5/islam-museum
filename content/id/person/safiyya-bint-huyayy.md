@@ -2,39 +2,42 @@
 id: person/safiyya-bint-huyayy
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/person/safiyya-bint-huyayy.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/safiyya-bint-huyayy.md}
 ---
 
 ## Ikhtisar
-Safiyya bint Huyayy, putri Huyayy ibn Akhtab, kepala suku Yahudi [[group/banu-nadir|Banu Nadir]]. Ia ditawan pada hari jatuhnya Khaybar pada tahun 628 M, kemudian dibebaskan dan dinikahkan dengan Nabi, dalam salah satu peristiwa paling penting dalam komunitas Muslim awal.
+Safiyyah bint Hay, putri Hayyy ibn Akhtab Sayyid. [[group/banu-nadir|Bani Al-Nadeer]] Orang Yahudi. Dia ditawan pada hari Khaybar jatuh pada tahun 628 M, membebaskannya, dan Nabi menikahinya dalam salah satu penyeberangan paling tepat dari kelompok pertama.
 
 ## Kehidupan
-Ia lahir sekitar tahun 610 M dan dibesarkan di antara Bani Nadir, suku Yahudi yang diasingkan dari Madinah ke oasis [[place/khaybar|Khaybar]] {cite:watt-1956-medina}. Ketika Khaybar jatuh dalam [[event/battle-of-khaybar|Pertempuran Khaybar]] —ayahnya telah terbunuh sebelumnya, dan suaminya dieksekusi setelah perjanjian damai—ia dibawa sebagai tawanan kepada [[person/muhammad|Muhammad]] {cite:ibn-ishaq-guillaume}.
+Dia lahir sekitar tahun 610 M dan tumbuh di antara suku Yahudi Banu Nadir, suku Yahudi yang diasingkan dari Madinah ke sebuah oasis [[place/khaybar|Khyber]] {cite:watt-1956-medina}. Dan ketika Khaybar jatuh [[event/battle-of-khaybar|Pertempuran Khaybar]] — Ayahnya telah dibunuh sebelumnya, dan suaminya dieksekusi setelah berdamai — Dia dibawa sebagai tahanan ke [[person/muhammad|Muhammad]] {cite:ibn-ishaq-guillaume}.
 
-Sumber-sumber menyebutkan bahwa Nabi membebaskannya dan menikahinya, dan bahwa kebebasannya adalah mas kawinnya, serta bahwa ia masuk Islam. Ia menjadi salah satu Ibu Kaum Beriman di Madinah, dan meninggal sekitar tahun 670 M {cite:ibn-sad-tabaqat-bewley}.
+Sumber menyebutkan bahwa Nabi membebaskannya dan menikahinya, dan bahwa mas kawinnya adalah mas kawinnya, dan bahwa dia memeluk Islam. Dia menjadi salah satu Ibu Mukmin di Madinah dan meninggal sekitar tahun 670 M {cite:ibn-sad-tabaqat-bewley}.
 
 ## Dampak
-Kehidupan Safiyya berada di persimpangan dua kelompok: Yahudi sejak lahir, tawanan perang, dan istri Nabi. Narasi itu sendiri mengabadikan rasa sakitnya ketika istri-istri Nabi lainnya mengingatkannya akan asal-usulnya, dan tanggapan Nabi kepadanya, yang menyebut ayahnya berasal dari garis keturunan seorang nabi dan suaminya sebagai seorang nabi.
+Hayat Safiya berdiri di persimpangan antara dua kelompok: seorang wanita kelahiran Yahudi, seorang tawanan perang, dan istri Nabi. Novel itu sendiri mempertahankan rasa sakitnya ketika kerabat dekatnya mengingatkannya tentang asal-usulnya, dan tanggapan Nabi terhadap namanya ayahnya dari garis keturunan nabi dan suaminya sebagai nabi.
 
 ## Untuk pengunjung muda
-Safia kehilangan segalanya dalam perang, lalu memulai kehidupan baru sepenuhnya. Orang-orang masih menceritakan kisah tentang bagaimana dia menyeberangi satu dunia ke dunia lain.
+Safia kehilangan segalanya dalam perang, lalu memulai hidup yang benar-benar baru. Orang-orang masih menceritakan bagaimana dia menyeberang dari dunia ke dunia.
 
 
-## Di kota pada saat kedatangan Nabi (Nektar yang Disegel, hlm. 181)
-Ia meriwayatkan berdasarkan keterangan ayahnya, Huyayy ibn Akhtab, dan pamannya, Abu Yasir, bahwa ketika mereka pergi menemui Nabi ketika beliau tinggal di Quba, mereka kembali dengan perasaan malas, dan pamannya berkata kepada ayahnya bahwa ia mengenal Nabi, jadi apa pendapatmu tentang beliau? Ayahnya menjawab: Demi Allah, aku akan menjadi musuhnya selama aku hidup ([[concept/medina-society-at-hijra|Masyarakat di Madinah pada masa hijrah]]) {cite:mubarakpuri-raheeq p.181} {cite:ibn-hisham-sira 1/518-519}.
+## Dalam Madinah saat Kedatangan Nabi (Al-Raheeq Al-Khatum, hlm. 181)
+Ia menceritakan dari ayahnya Huhyay ibn Akhtab dan pamannya Abu Yasir bahwa ketika mereka pergi kepada Nabi di pagi hari ketika Quba turun, mereka kembali dengan malas, dan pamannya berkata kepada ayahnya, 'Dia mengenalnya, jadi apa yang salah denganmu?' Ia berkata: 'Demi Allah, permusuhannya bertahan selama aku bisa.'[[concept/medina-society-at-hijra|Komunitas di kota pada masa migrasi]]) {cite:mubarakpuri-raheeq p.181} {cite:ibn-hisham-sira 1/518-519}.
 
 ## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 10)
 
-Syekh meriwayatkan bahwa Aisyah dan Hafsa berkata kepada Safiyya, “Wahai putri seorang wanita Yahudi,” dan bahwa ibunya adalah seorang Yahudi dan ayahnya adalah Huyayy ibn Akhtab, seorang pemimpin dari para pemimpin Yahudi (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:46:30}.
+Sheikh menceritakan bahwa Aisha dan Hafsa berkata kepada Safiya, 'Wahai putri seorang Yahudi,' dan bahwa ibunya adalah Yahudi dan ayahnya Huyay ibn Akhtab adalah pemimpin orang Yahudi (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:46:30}.
 
-Dia mengatakan bahwa Nabi menghiburnya dan mengatakan kepadanya bahwa jika dia diberitahu demikian, dia harus mengatakan bahwa ayahnya adalah Harun, pamannya adalah Musa, dan suaminya adalah Muhammad (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:48:00}.
+Dan dia berkata bahwa nabi baik kepadanya dan berkata jika dia diberitahu bahwa dia harus mengatakan bahwa ayah saya Harun dan paman saya Musa dan suami saya Muhammad (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:48:00}.
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa ia termasuk di antara Ibu Orang Mukmin dan dari Banu Nadir, dan garis keturunannya berasal dari suku Lewi putra Yakub dan kemudian keturunan Harun putra Imran, dan bahwa ia adalah suami Nabi, dan menandai kematiannya pada tahun 50 {cite:islamenc 108/10202}.
 
 ## Untuk kuncup
-Safiyya bint Huyayy, putri kepala suku Banu Nadir, kehilangan segalanya dalam peperangan, kemudian memulai hidup baru. Ia dibebaskan, menikah dengan Nabi, dan menjadi salah satu Ibu Kaum Beriman.
+Safiyyah bint Huyyy, putri Sayyid Banu al-Nadir, kehilangan segalanya dalam perang dan kemudian memulai kehidupan baru. Dia dibebaskan, dinikahi oleh Nabi, dan menjadi salah satu Ibu Orang Beriman.
 
 ## Untuk penjelajah
-Safiyya bint Huyayy, putri Huyayy ibn Akhtab, kepala suku Banu Nadir Yahudi. Ia lahir sekitar tahun 610 M dan dibesarkan di antara Banu Nadir, yang telah diasingkan dari Madinah ke Khaybar. Ketika Khaybar jatuh pada tahun 628 M—ayahnya telah meninggal sebelum itu dan suaminya telah dieksekusi setelah perjanjian damai—ia dibawa sebagai tawanan. Nabi membebaskannya dan menikahinya, dan kebebasannya adalah mas kawinnya. Ia memeluk Islam dan menjadi salah satu Ibu Kaum Beriman di Madinah. Ia meninggal sekitar tahun 670 M.
+Safiyyah bint Huyyyah bint Huyah ibn Akhtab, pemimpin Yahudi Banu al-Nadir. Dia lahir sekitar tahun 610 M dan tumbuh di antara Banu al-Nadir, yang diasingkan dari Madinah ke Khaybar. Ketika Khaybar jatuh pada tahun 628 M—ayahnya telah meninggal sebelum itu dan suaminya dieksekusi setelah rekonsiliasi—dia dibawa sebagai tawanan. Nabi membebaskannya, menikahinya, dan membebaskannya sebagai mas kawin. Dia memeluk Islam dan menjadi salah satu Ibu Orang Beriman di Madinah. Dia meninggal sekitar tahun 670 M.
 
 ## Untuk Pembelajar
-Safiyya bint Huyayy, putri Huyayy ibn Akhtab, kepala suku Banu Nadir Yahudi, ditawan ketika Khaybar jatuh pada tahun 628 M. Ia dibebaskan dan dinikahkan dengan Nabi Muhammad, dalam salah satu peristiwa paling penting dalam komunitas Muslim awal. Lahir sekitar tahun 610 M, ia dibesarkan di antara Banu Nadir, suku Yahudi yang diasingkan dari Madinah ke oasis Khaybar. Ketika Khaybar jatuh—ayahnya telah dibunuh sebelumnya, dan suaminya dieksekusi setelah perjanjian damai—ia dibawa sebagai tawanan kepada Nabi. Sumber-sumber menunjukkan bahwa Nabi membebaskannya dan menikahinya, dengan kebebasannya sebagai mas kawin. Ia memeluk Islam dan menjadi salah satu Ibu Kaum Beriman di Madinah, wafat sekitar tahun 670 M. Kehidupannya merupakan interaksi kompleks antara dua realitas: Yahudi sejak lahir, tawanan perang, dan istri Nabi. Narasi-narasi tersebut mengisahkan penderitaannya ketika istri-istri lainnya mengingatkannya tentang garis keturunannya, dan tanggapan Nabi, yang menyebut ayahnya sebagai keturunan seorang nabi dan suaminya sebagai seorang nabi.
+Safiyyah bint Huyyy, putri Huyyy ibn Akhtab, kepala Yahudi Banu al-Nadir; ia ditawan pada hari Khaybar jatuh pada tahun 628 M, membebaskannya, dan Nabi menikahinya dalam salah satu bagian paling tepat dari kelompok pertama. Ia lahir sekitar tahun 610 M dan tumbuh di antara Banu al-Nadir, suku Yahudi yang diasingkan dari Madinah ke oasis Khaybar. Ketika Khaybar jatuh—ayahnya telah dibunuh sebelumnya, dan suaminya dieksekusi setelah gencatan senjata—ia dibawa sebagai tawanan kepada Nabi. Sumber menyebutkan bahwa Nabi membebaskannya dan menikahinya, dan mas kawinnya adalah mas kawinnya, sehingga ia memeluk Islam, menjadi salah satu Ibu Mukmin di Madinah, dan wafat sekitar tahun 670 M. Kehidupannya ditandai oleh konfrontasi antara dua kelompok: seorang wanita kelahiran Yahudi, tawanan perang, dan istri Nabi; novel ini mempertahankan rasa sakitnya ketika pasangan intimnya mengingatkannya pada asal-usulnya, dan respons Nabi saat ia menyebut ayahnya dari garis keturunan nabi dan suaminya sebagai nabi.

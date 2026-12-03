@@ -2,8 +2,8 @@
 id: person/qays-ibn-al-husayn-dhu-al-ghussa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/qays-ibn-al-husayn-dhu-al-ghussa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/qays-ibn-al-husayn-dhu-al-ghussa.md}
 ---
 ## Ringkasan
 Qays ibn al-Husayn Dhu al-Ghasa datang bersama Khalid ibn al-Walid pada tahun kesepuluh Hijrah [[group/banu-al-harith-ibn-kab|Dari delegasi Banu al-Haras ibn Ka'b]] Di antara yang datang adalah perintah Nabi untuk memerintah umatnya. {cite:ibn-hisham-saqqa}
