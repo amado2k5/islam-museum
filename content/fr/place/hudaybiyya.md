@@ -2,24 +2,27 @@
 id: place/hudaybiyya
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/hudaybiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/hudaybiyya.md}
 ---
-## Vue d'ensemble
-Al-Hudaybiyya est un lieu situé à la limite de l'enceinte sacrée de La Mecque, où l'accord de paix entre les musulmans et les Quraysh a été conclu en 628 de notre ère. {cite:geonames-gazetteer}
+## Résumé
+Hudaybiyyah est située à la frontière de la Grande Mosquée de La Mecque, où un traité de paix fut conclu entre les musulmans et les Quraysh en 628 apr. J.-C. {cite:geonames-gazetteer}
 
-Sa localisation est approximative : elle correspond à la région de Shumaysi, à l’ouest de La Mecque, et le lieu le plus proche répertorié se situe à environ 14 kilomètres. Une source complémentaire est nécessaire pour étayer le récit historique.
+Localisation estimée : Cette zone est connue sous le nom de région d'Al-Shumaisi à l'ouest de La Mecque, et la correspondance la plus proche dans le dictionnaire géographique se trouve à environ 14 kilomètres. Des sources supplémentaires sont nécessaires pour les rapports historiques.
 
-## Dans le Mu'jam al-buldan de Yaqut
-Yaqut décrit al-Hudaybiyya comme un village de taille moyenne, et non importante, et explique qu'il tire son nom d'un puits situé près de la mosquée, à l'emplacement de l'arbre sous lequel le Prophète reçut le serment d'allégeance. Il cite al-Khattabi dans son Amali pour une autre explication : le village aurait été nommé d'après un arbre tortueux qui se dressait à cet endroit. Il note également qu'un hadith mentionne un puits à cet endroit. {cite:mujam-al-buldan-sader-1995 2 p.229}
+## Dans Mu'jam al-buldan de Yaqut
+Yaqut décrivit Hudaybiyyah comme un village de taille moyenne, pas un grand village, et affirma que son nom provenait d'un puits situé près de la mosquée de l'arbre où le Prophète prêta serment d'allégeance. Il cita al-Khattabi dans une autre déclaration d'Amali, selon laquelle le puits avait été pris d'un balein à bosse à cet endroit, et dans le hadith il est mentionné qu'il s'agissait d'un puits. {cite:mujam-al-buldan-sader-1995 2 p.229}
 
-Yaqut expose la divergence d'opinions concernant la prononciation du nom. Il rapporte d'al-Shafi'i que la forme correcte double le « y » d'al-Hudaybiyya et atténue al-Ji'rana, et que quiconque insistait sur la forme atténuée avait tort ; il ajoute un autre avis selon lequel les deux prononciations sont correctes, puisque les habitants de Médine l'accentuent et ceux d'Irak l'atténuent. {cite:mujam-al-buldan-sader-1995 2 p.229}
+Yaqut a rapporté une divergence d'opinion concernant l'orthographe correcte des noms : Al-Shafi'i a indiqué que la bonne vision est de mettre l'accent sur le ya' de Hudaybiyyah et d'adoucir 'Ja'ranah, et quiconque définit à tort la foudre. Il ajoute une autre opinion selon laquelle les deux sont justes, car les habitants de Medine la soulignent, tandis que les Irakiens l'allégent. {cite:mujam-al-buldan-sader-1995 2 p.229}
 
-Concernant la distance, il indique qu'elle se situe à une étape de La Mecque et à neuf étapes de Médine. Il écrit qu'une partie se trouve en terre profane et l'autre dans l'enceinte sacrée, qu'il s'agit du point le plus éloigné de la terre profane par rapport à la Maison, et qu'elle se situe à une sorte d'angle de l'enceinte plutôt que dans son axe longitudinal ou large, ce qui explique pourquoi elle se trouve à plus d'une journée de marche de la Mosquée sacrée ; Malik ibn Anas, ajoute-t-il, soutient que la totalité du site appartient à l'enceinte. {cite:mujam-al-buldan-sader-1995 2 p.229} {cite:mujam-al-buldan-sader-1995 2 p.230}
+Concernant la distance, il a dit qu'il y a une étape entre le Haram et La Mecque, et neuf étapes entre la Mosquée et Médine. Il est mentionné que certaines se trouvent dans la cour et d'autres dans le Haram, et plus éloignées de la Maison, non pas en longueur ou en largeur du Haram mais à des angles similaires. Par conséquent, la distance entre la Sainte Mosquée et la Sainte Mosquée est supérieure à un jour, et Malik ibn Anas estime que toutes ces étapes font partie du Haram. {cite:mujam-al-buldan-sader-1995 2 p.229} {cite:mujam-al-buldan-sader-1995 2 p.230}
 
-Il cite Muhammad ibn Musa al-Khwarizmi selon lequel le Prophète accomplit le petit pèlerinage d'al-Hudaybiyya et conclut une trêve avec les polythéistes cinq ans et dix mois après l'Hégire. {cite:mujam-al-buldan-sader-1995 2 p.230}
+Il est raconté par Muhammad ibn Musa al-Khwarizmi que le Prophète accomplit l'Omrah Hudaybiyyah et calma les polythéistes cinq ans et dix mois depuis la Hijrah. {cite:mujam-al-buldan-sader-1995 2 p.230}
 
-Ailleurs dans le livre, Yaqut rapporte que la chamelle du Messager de Dieu s'est agenouillée au col d'al-Mirar, qui marque la descente vers al-Hudaybiyya. Lorsque les gens dirent qu'elle avait refusé d'avancer, il répondit que non, que refuser d'avancer n'était pas dans sa nature, et que c'était Celui qui retenait l'éléphant qui la retenait. {cite:mujam-al-buldan-sader-1995 5 p.92}
+Dans une autre partie du livre, Yaqut rapporte que le chameau femelle du Prophète d'Allah fut béni à Thaniyat al-Marar, le lieu de repos de Hudaybiyyah. Les gens disaient que c'était harran, ce à quoi Yaqut répondit que ce n'était pas harran, et que ce n'était pas sa création, mais un éléphant qui l'avait piégé. {cite:mujam-al-buldan-sader-1995 5 p.92}
 
 ## L'identification du musée
-Ce document mentionne al-Hudaybiyya du Mu'jam al-buldan, lieu du traité d'al-Hudaybiyya. L'affirmation selon laquelle le site se situe dans la région d'al-Shumaysi, à l'ouest de La Mecque, et que ses coordonnées sont approximatives, provient du répertoire géographique et non de Yaqut, qui ne nomme pas al-Shumaysi et indique seulement une distance d'une étape depuis La Mecque.
+Ce document correspond à Hudaybiyyah à Mu'jam al-Buldan, qui est le lieu de l'accord Hudaybiyyah. Quant à la note ajoutant que ce lieu est connu sous le nom de région d'Al-Shumaisi à l'ouest de La Mecque et ses coordonnées approximatives, elle est prise d'un indice géographique, et non de Yaqut ; elle ne mentionne pas Al-Shumaisi et ne donne qu'un seul stade de distance par rapport à La Mecque.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte Hudaybiyyah est connue comme un lieu à l'ouest de La Mecque sur la route de Jeddah, appelé Al-Yum al-Shumaisi, à environ 24 km de La Mecque. Cette carte est décrite comme un village ancien célèbre pour les marqueurs haram définissant ses frontières. Cette carte mentionne que la promesse de Ridwan et l'accord Hudaybiyyah entre musulmans et Qurayyyah ont eu lieu là-bas pendant Dhu al-Qi'dah dans la sixième année de la Hijrah. Le Prophète y a sacrifié et autorisé son Umrah, après que les polythéistes l'eurent expulsé, puis retourna à Médine. La sourate Al-Fath y fut révélée, et il est permis d'utiliser le second Yaa du nom shadda ou tonnerre {cite:islamenc 103/5340}.

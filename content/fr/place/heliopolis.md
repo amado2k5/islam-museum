@@ -2,13 +2,13 @@
 id: place/heliopolis
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/heliopolis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/heliopolis.md}
 ---
 ## Résumé
-D'après le récit de Yaqut, Ayn Shams est la ville du pharaon de Moïse en Égypte, à trois farsakhs de Fustat, entre Belbeis et près d'al-Matariyya, et non sur les rives du Nil. {cite:mujam-al-buldan-sader-1995 4 p.178} C'était la principale ville du district d'Atrib, et à l'époque de Yaqut, elle était en ruines. {cite:mujam-al-buldan-sader-1995 4 p.178}
+Selon le récit de Jacob, Ain Shams était la ville du pharaon Moïse en Égypte, située à trois loin-sakhs de Fustat, entre Belbeis et près de Matariyya, et non sur les rives du Nil. {cite:mujam-al-buldan-sader-1995 4 p.178} La ville principale se trouvait dans la région d'Atarab, et au moment de Yaqut, la ville avait été détruite. {cite:mujam-al-buldan-sader-1995 4 p.178}
 
-Des vestiges antiques s'y dressaient, ainsi que de hautes colonnes que le peuple appelait les obélisques du pharaon. {cite:mujam-al-buldan-sader-1995 4 p.178} Yaqut rapporte les propos d'al-Hasan ibn Ibrahim al-Misri, qui le nommait le temple du soleil et décrivait deux colonnes d'environ cinquante coudées, construites à même le sol sans fondations, ornées de la figure d'un homme sur un animal, d'où s'écoulait l'eau lors des crues du Nil. {cite:mujam-al-buldan-sader-1995 4 p.179}
+On y trouve des reliques anciennes et de hautes colonnes communément appelées l'obélisque du pharaon. {cite:mujam-al-buldan-sader-1995 4 p.178} Yaqub relate les paroles d'Al-Hasan ibn Ibrahim al-Masri, qui le décrivit comme un temple du soleil et représenta deux colonnes d'environ cinquante coudées de taille construites sur un sol sans fondation, avec des figures humaines sur des animaux dont l'eau coulait à mesure que le Nil montait. {cite:mujam-al-buldan-sader-1995 4 p.179}
 
-## Identification
-L'enregistrement situe l'entrée à Héliopolis (Masr al-Jadida) d'après sa fiche Wikidata. Yaqut décrit l'ancienne ville d'Ayn Shams, et non le quartier moderne.
+## Définition
+La note place l'entrée à Heliopolis (Heliopolis) de l'élément Wikidata. Yaqut décrit la vieille ville d'Ain Shams, et non un quartier moderne.

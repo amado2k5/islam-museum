@@ -2,11 +2,11 @@
 id: place/ghuraq-yemen
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/ghuraq-yemen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/ghuraq-yemen.md}
 ---
 ## Vue d'ensemble
-Ghuraq est le lieu où [[person/al-daam-ibn-ibrahim|al-Da'am]] se rendit depuis [[place/khiwan|Khiwan]], quelques jours après le mois de Safar 286 H, lorsqu'il décida de ne pas combattre al-Hadi. {cite:sira-hadi-ila-al-haqq p.113} Le nom est imprimé avec les voyelles « Ghuraq » ; l'éditeur n'ajoute aucune note de bas de page sur le lieu, de sorte qu'aucune localisation ni coordonnées ne sont données. Voir [[event/al-daam-gives-up-the-fight-and-leaves-khiwan-for-ghuraq-286]].
+Ghuraq est l'endroit idéal à visiter [[person/al-daam-ibn-ibrahim|Supporters]] Déplacé depuis [[place/khiwan|Khivan]], jours se sont écoulés depuis Safar 286 H, lorsqu'il a décidé de ne pas s'opposer à al-Hadi. {cite:sira-hadi-ila-al-haqq p.113} Le nom est imprimé avec la voyelle « Ghoraq » ; l'éditeur n'ajoute pas de note de bas de page indiquant l'emplacement, donc aucune localisation ni coordonnées n'est indiquée. Voir [[event/al-daam-gives-up-the-fight-and-leaves-khiwan-for-ghuraq-286]].
 
-## Dans le Mu'jam al-Buldan de Yaqut
-Yaqut prononce le nom avec une damma sur la première lettre et une fatha sur la seconde, à la manière de Zufar, et dit qu'il semble s'agir d'une forme dérivée de {ghariq}, qui signifie « noyade », ou peut-être du nom du cheval qui surpasse les autres après s'être mêlé à eux. Il ajoute que Ghuraq est une ville du Yémen appartenant à Hamdan. {cite:mujam-al-buldan-sader-1995 4 p.195}
+## Dans Mu'jam al-Buldan de Yaqut
+Yaqut est mentionné à cause du nom avec les lettres « Dama » dans la première lettre et la fatha dans la seconde, appelé « Zafar », et il dit qu'il semble s'agir d'une forme de transformation issue de la noyade de chevaux, ou peut-être parce que le cheval est supérieur aux autres après que le cheval s'est mêlé à eux. Il affirme ensuite que la noyade d'une ville au Yémen appartient à Hamdan. {cite:mujam-al-buldan-sader-1995 4 p.195}

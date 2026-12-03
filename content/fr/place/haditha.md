@@ -2,8 +2,24 @@
 id: place/haditha
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/haditha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/haditha.md}
 ---
-## Dans le Mu'jam al-Buldan de Yaqut
-Le Mu'jam mentionne plusieurs entrées nommées al-Haditha ; celle qui correspond à cet endroit est « Haditha de l'Euphrate », également connue sous le nom de Haditha al-Nura. Yaqut indique qu'elle se situe à quelques lieues d'al-Anbar et qu'elle possède une forteresse imposante au milieu de l'Euphrate, entourée d'eau. {cite:mujam-al-buldan-sader-1995 2 p.230} Il rapporte qu'Ahmad ibn Yahya ibn Jabir a déclaré qu'Ammar ibn Yasir, alors gouverneur de Koufa pour Umar ibn al-Khattab, envoya une armée sous le commandement d'Abu Mudlaj al-Tamimi explorer les terres situées au-delà de l'Euphrate ; Abu Mudlaj les conquit et fit construire Haditha sur les rives de l'Euphrate. {cite:mujam-al-buldan-sader-1995 2 p.230} Parmi les personnes qui lui sont attribuées, il cite Suwayd ibn Sa'id ibn Sahl al-Harawi al-Hadathani, qui s'établit à Haditha al-Nura, à une lieue d'al-Anbar, et dont il reçut des enseignements de Malik ibn Anas, Sufyan ibn 'Uyayna et d'autres ; Muslim rapporte ses propos dans son Sahih. Yaqut rapporte les différentes appréciations des critiques à son sujet, et indique qu'il mourut en Shawwal 240 H, à l'âge de cent ans, aveugle. {cite:mujam-al-buldan-sader-1995 2 p.230} {cite:mujam-al-buldan-sader-1995 2 p.231}
+
+## Résumé
+Haditha al-Mawsil est une ville située sur la rive est du Tigre près du haut Zab ; son nom est censé arabiser « Nokard », et dans l'Antiquité, elle fut la capitale du district de Mossoul jusqu'à ce que Marwan ibn Muhammad al-Hammar la restaure ; il existe une seconde Haditha sur l'Euphrate près d'al-Anbar.
+
+## Localisation et contexte
+Haditha apparaît dans le Mu'jam al-Buldan dans une entrée combinant deux villes d'un même nom : Haditha al-Mawsil sur le Tigre près du Zab supérieur, et Haditha al-Furat près d'al-Anbar. Le document adopte la ville d'al-Haditha dans l'actuel Irak.
+
+## Dans les textes
+Yaqut écrit : « une ville située sur le Tigre sur le côté est, près du haut Zab, et dans certains » vestiges, Haditha al-Mawsil était la capitale du district de Mossoul tel qu'il existe aujourd'hui {cite:mujam-al-buldan-sader-1995 2 p.229}.
+Il poursuit : « Dans les vestiges, Haditha al-Mawsil était la capitale du district de Mossoul tel qu'il existe aujourd'hui, et Marwan ibn Muhammad al-Hammar l'a reconstruit ; Hamza ibn al-Humayd a dit : Haditha est l'arabisation de Nokard » {cite:mujam-al-buldan-sader-1995 2 p.229}.
+Il nomme la seconde : « Marwan ibn Muhammad al-Hammar la reconstruisit, et Hamza ibn al-Humayd dit : Haditha est l'arabisation de Nokard » — une ville ancienne tombée en ruines et Marwan restaurée à l'habitation {cite:mujam-al-buldan-sader-1995 2 p.229}.
+
+## Notes de conservation
+- Yaqut regroupe en une seule entrée deux villes : Haditha al-Mawsil sur le Tigre près du Zab supérieur, et Haditha al-Furat sur l'Euphrate, un loin-sakh d'al-Anbar, entouré d'eau avec un château solide ; les distinguer dans les archives est essentiel.
+- « Haditha est l'arabisation de Nokard » est un dicton transmis par Hamza ibn al-Humayd parmi de nombreuses étymologies de noms — ce n'est pas un fait confirmé.
+- Le document mentionne l'actuelle ville d'al-Haditha en Irak ; le texte lit soutient la position sur le Tigre près du Zab supérieur.
+- Le texte complet de Yaqut n'a pas été lu dans ce passage ; l'entrée contient des détails supplémentaires non extraits.

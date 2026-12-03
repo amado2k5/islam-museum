@@ -2,11 +2,11 @@
 id: place/heraklion
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/heraklion.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/heraklion.md}
 ---
 ## Vue d'ensemble
-Héraklion est la ville portuaire de Crète. Les Pléiades la décrivent comme la ville portuaire de l'antique Knossos, refondée plus tard par les conquérants arabes. {cite:pleiades 589802}
+Héraklion est une ville portuaire en Crète. Thuraya la décrit comme l'ancienne ville portuaire de Knossos, qui fut ensuite reconstruite par des colonisateurs arabes. {cite:pleiades 589802}
 
-## Dans le répertoire des Pléiades
-Pléiades, le répertoire géographique ouvert des lieux antiques, répertorie cet endroit sous le nom d'« Héraklion » (Pléiades n° 589802), classé comme un site d'habitation, un port, une agglomération moderne et un site archéologique, datant de 330 av. J.-C. à 2100 apr. J.-C. Parmi les noms qu'il recense figurent « Ἡράκλειον » en grec, « Candia » en italien, « ربض الخندق » en arabe et « قندیه » en turc ottoman. Il décrit le lieu comme la ville portuaire de l'antique Knossos, refondée plus tard par les conquérants arabes. {cite:pleiades 589802}
+## Dans la Gazette des Pléiades
+Le livre des Pléiades, une liste ouverte des sites anciens, énumère ce lieu sous le titre « Héracléon » (Pléiades n° 589802), et le classe comme un établissement, un port, une colonie moderne et un site archéologique, datant de 330 av. J.-C. à 2100 apr. J.-C. Parmi les noms mentionnés dans ce livre figurent « Ἡράκλειον » en grec, « Candia » en italien, « Rabid al-Khandiq » en arabe et « Qandiya » en turc ottoman. Cet endroit est décrit comme l'ancienne ville portuaire de Knossos, qui fut ensuite rétablie par des colonisateurs arabes. {cite:pleiades 589802}

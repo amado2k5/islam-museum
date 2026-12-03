@@ -2,16 +2,16 @@
 id: place/java
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/java.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/java.md}
 ---
-## Vue d'ensemble
-Java est la plus grande île de l'archipel des Indes orientales, aujourd'hui connu sous le nom d'Indonésie. Shakib Arslan la décrit dans un chapitre intitulé « L'islam à Java et dans ses voisins », en s'appuyant sur une conférence et des ouvrages néerlandais. {cite:stoddard-arslan-hadir-1923}
+## Résumé
+Java est la plus grande île de l'archipel des Indes orientales, aujourd'hui connue sous le nom d'Indonésie. Java est expliquée par Shakib Arslan dans le chapitre « L'islam à Java et ses environs », citant une conférence et des livres néerlandais. {cite:stoddard-arslan-hadir-1923}
 
-## Ce que rapporte Arslan
-Il rapporte qu'avant l'islam, ses habitants pratiquaient le brahmanisme et le bouddhisme, et que l'islam s'y est répandu grâce au commerce et à la navigation. Il classe le tombeau de Malik Ibrahim à Gresik parmi les plus anciennes tombes musulmanes connues de la région. {cite:stoddard-arslan-hadir-1923}
+## Ce qu'Arslan a mentionné
+Il convient de mentionner que ses habitants pratiquaient le brahmanisme et le bouddhisme avant l'islam, et que l'islam s'y est propagé par le commerce et la navigation. La tombe de Malik Ibrahim à Grisik est considérée comme l'une des plus anciennes tombes islamiques connues de la région. {cite:stoddard-arslan-hadir-1923}
 
-Il présente les chiffres relatifs à la population et aux musulmans tels qu'ils apparaissent dans les statistiques qu'il cite de sources néerlandaises. Il soutient que le gouvernement néerlandais a limité la propagation de l'islam et réglementé les affaires des musulmans dans la mesure où cela servait son autorité. {cite:stoddard-arslan-hadir-1923}
+Il présenta les chiffres de population et de musulmans tels que rapportés dans les statistiques citées par des sources néerlandaises. Il estimait que le gouvernement néerlandais limitait la diffusion de l'islam et régulait les affaires musulmanes autant que servait son autorité. {cite:stoddard-arslan-hadir-1923}
 
-## Une note
-Cette page se fonde sur une seule source. Ses chiffres proviennent des statistiques néerlandaises des années 1920, et la date du décès de Malik Ibrahim (822 H) est une affirmation d'Arslan. Toutes ces informations nécessitent une source supplémentaire.
+## Avertissements
+Cette page s'appuie sur une seule source, et les chiffres sont tirés des statistiques néerlandaises des années 1920, ainsi que de la date de la mort de Malik Ibrahim (822 Ha) rapportée par Arslan. Tout cela nécessite des sources supplémentaires.

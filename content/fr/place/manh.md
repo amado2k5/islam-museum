@@ -2,11 +2,11 @@
 id: place/manh
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/manh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/manh.md}
 ---
 ## Résumé
-Manh est une petite ville d'Oman, située au pied du Jabal Sharm, bordée de palmiers et de sources, sur les rives de la rivière al-Falaj. {cite:nuzhat-al-mushtaq-2002 p.158}
+Menah est une petite ville d'Amman au pied du mont Sharm, avec des palmiers et des sources sur les rives de la rivière Falaj. {cite:nuzhat-al-mushtaq-2002 p.158}
 
 ## Détails
-Al-Idrisi décrit Manh comme une petite ville au pied du mont Jabal Sharm, bordée de palmiers et de sources, et située sur les rives du fleuve al-Falaj. De Manh à Sohar, à l'ouest d'Oman, il faut parcourir deux étapes. Sohar se trouve également au pied du Jabal Sharm, là où prend sa source le fleuve al-Falaj, un grand fleuve bordé de villages et de bâtiments qui s'étend sans interruption jusqu'à son embouchure dans la mer, près du village de Julfara {cite:nuzhat-al-mushtaq-2002 p.158}. Il ajoute qu'il neige légèrement au sommet du Jabal Sharm, bien que le climat d'Oman soit généralement chaud {cite:nuzhat-al-mushtaq-2002 p.158}.
+Al-Idrisi a indiqué qu'il existe une petite ville au pied de la montagne appelée Jabal Sharm, qui possède des palmiers et une source sur les rives de la rivière Falaq ; de là jusqu'à Sohar à Oman vers l'ouest, il y a deux étapes. Sohar est également situé au pied du mont Sharm où la rivière Falag se jette, une grande rivière qui coule sans interruption jusqu'à se jeter dans la mer près du village de Gulfara {cite:nuzhat-al-mushtaq-2002 p.158}. Il a ajouté que de la neige est tombée au sommet du mont Sharm, bien qu'Oman soit principalement un pays chaud {cite:nuzhat-al-mushtaq-2002 p.158}.

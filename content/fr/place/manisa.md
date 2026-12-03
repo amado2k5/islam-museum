@@ -2,11 +2,11 @@
 id: place/manisa
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/manisa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/manisa.md}
 ---
 ## Vue d'ensemble
-Manisa est un lieu répertorié dans le répertoire géographique allemand. Il n'apparaît pas dans les deux premiers volumes du Mu'jam al-buldan de Yaqut ; cette page se base donc sur les informations du répertoire iDAI.gazetteer.
+Manisa est un lieu inscrit au registre allemand. Cet endroit n'apparaît pas dans les deux premiers volumes du complexe d'État de Liaat, donc cette page conserve ce qui a été consigné par iDAI.gazetteer.
 
 ## Dans le iDAI.gazetteer
-Le répertoire iDAI.gazetteer recense ce lieu sous le numéro 2283121, avec le nom privilégié « Manisa », classé comme lieu habité ; son autorité parente est « Manisa (Provinz) » (une unité administrative). Parmi ses noms enregistrés figurent « Magnesia ad Sipylum », « Saruhan » et « Manissa ». Il est lié à GeoNames (n° 304827) et à Arachne (n° 1208019). {cite:idai-gazetteer 2283121}
+iDAI.gazetteer répertorie ce lieu sous le numéro 2283121 avec le nom choisi « Manisa » et le classe comme un lieu habité ; le nom parent dans la hiérarchie est « Manisa (Proves) » (unité administrative). Parmi ses noms enregistrés figurent « Magnesia ad Sipilum », « Saruhan » et « Manisa ». Ce lieu est lié au numéro geom 304827 et au nombre arkeni 1208019. {cite:idai-gazetteer 2283121}
