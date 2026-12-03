@@ -2,13 +2,14 @@
 id: person/kazim-jawad-al-arada
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/kazim-jawad-al-arada.md}
 ---
 ## خلاصہ
-کاظم جواد عفوان العارضی عراق کے شاعر، ادیب اور مترجم تھے، جو جنوبی عراق کے شہر الناصریہ میں پیدا ہوئے۔ {cite:mawsuat-a3lam-ulama-adaba}.
+کاظم جواد افوان العردی ایک عراقی شاعر، مصنف اور مترجم ہیں، جو ناصریہ، جنوبی عراق میں پیدا ہوئے۔ {cite:mawsuat-a3lam-ulama-adaba}.
 
-## زندگی
-وہ سنہ 1928ء میں پیدا ہوئے اور سنہ 1984ء میں وفات پائی، جو 1405 ہجری کے مطابق ہے۔ {cite:mawsuat-a3lam-ulama-adaba}.
+## ان کی زندگی
+وہ 1928 عیسوی میں پیدا ہوئے اور 1984 عیسوی میں وفات پا گئے ⁦(جو 1405 ہجری کے مطابق ہے)⁩ {cite:mawsuat-a3lam-ulama-adaba}.
 
-## جو یہاں ذکر نہیں ہوا
-ڈیٹا میں ان کی تصانیف اور زندگی کی تفصیلات شامل نہیں ہیں۔ اس کے لیے ایک اضافی ماخذ درکار ہے۔
+## یہاں کیا بات نہیں کی گئی
+ڈیٹا میں ان کا کاروبار یا سوانح حیات کی تفصیلات شامل نہیں ہیں۔ انہیں ایک اضافی ماخذ کی ضرورت ہے۔

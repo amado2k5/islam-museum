@@ -2,8 +2,8 @@
 id: person/khawat-ibn-jubayr
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/khawat-ibn-jubayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/khawat-ibn-jubayr.md}
 ---
 ## جائزہ
 خووہ بن جبیر بن النعمان ابن امیہ الانصاری الروسی تھے، جو عبداللہ ابن جبیر کے بھائی تھے، جو بدر کے بوڑھے جنگجو اور تیر اندازوں کے کمانڈر تھے؛ ان کا نام ابو صالح تھا—اور بعض کہتے ہیں کہ وہ ابو عبداللہ تھے۔ قبل از اسلام دور میں، وہ ذذ النہیان کے محافظ تھے، پھر اسلام قبول کیا اور ممتاز ہوئے۔ {cite:siyar-alam-nubala-ideas-house p.1639}

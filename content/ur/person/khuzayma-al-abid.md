@@ -2,12 +2,12 @@
 id: person/khuzayma-al-abid
 lang: ur
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b45, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/130-131" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/khuzayma-al-abid.md}
 ---
 ## خلاصہ
-خزیمہ ابو محمد عابد۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو نعیم]] نے «[[work/hilyat-al-awliya|حلیۃ الاولیاء]]» کی دسویں جلد میں ⁦(نمبر 473)⁩ صفحات 130 اور 131 پر ان کا ترجمہ لکھا ہے؛ ان پر غالب حالت اپنا اختیار چھوڑنا، اور مسلسل عاجزی و محتاجی تھی۔ سرخی میں ان کی نسبت اسکین میں دھندلی ہے، اس لیے یہاں درج نہیں کی گئی۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/130-131}
+خزیمہ ابو محمد العابد۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو ہاں]] وہ اسے والیم دس میں نوٹس دیتا ہے [[work/hilyat-al-awliya|العولیہ حلیات]], صفحات 130–131 پر؛ وہ حالت جس نے اسے کنٹرول کیا تھا، اسے اپنی مرضی، معذوری، اور مسلسل ضرورت کے ساتھ چھوڑ گئی۔ عنوان میں نیسبا اسکیننگ میں الجھن کا شکار ہے اور ریکارڈ نہیں کیا گیا۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/130-131}
 
-## آزمائش میں چھوڑے گئے شخص کی حکایت
-خزیمہ بن محمد عابد روایت کرتے ہیں کہ ایک نبی ایک ایسے شخص کے پاس سے گزرے جسے اس کے گھر والوں نے آزمائش میں چھوڑ دیا تھا، تو اس نبی نے کہا: اے رب، یہ تیرا بندہ ہے، اگر تو اسے اس کی حالت سے نکال دے۔ اللہ نے ان کی طرف وحی کی: اس سے پوچھو کیا وہ چاہتا ہے کہ میں اسے نکال دوں؟ نبی نے اس سے کہا: اے بھائی، کیا تم چاہتے ہو کہ اللہ تمہیں اس حالت سے کسی اور حالت میں لے جائے؟ اس نے کہا: کیا تم اللہ کے مقابلے میں اختیار کرتے ہو؟ یہ معاملہ اسی کے سپرد ہے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
+## دکھ میں مبتلا چھوڑا گیا آدمی
+خزیمہ بن محمد العابد روایت کرتے ہیں کہ ایک نبی ایک شخص کے پاس سے گزرا جس کے خاندان نے اسے پریشان کر دیا تھا، اور اس نے کہا: اے میرے رب، یہ تمہارا بندہ ہے، اور اگر تم اسے اس کی حالت سے پریشان کرو، اللہ نے اسے دیا ہے: اس سے پوچھو کہ کیا وہ چاہتا ہے کہ میں اسے منتقل کر دوں۔ نبی نے فرمایا: اے میرے آقا، کیا تم چاہتے ہو کہ اللہ تمہیں ایک حالت سے دوسری حالت میں لے جائے؟ اس شخص نے کہا: کیا تم اللہ کی رحمت میں ہونا چاہتے ہو؟ یہ اس کے لیے ہے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
