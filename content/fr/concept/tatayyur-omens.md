@@ -2,32 +2,32 @@
 id: concept/tatayyur-omens
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/tatayyur-omens.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/tatayyur-omens.md}
 ---
-## Vue d'ensemble
-Tatayyur prend un présage de malchance, le présage lui-même étant tiyara ; ce sont les Arabes préislamiques qui l'ont fait, et l'islam l'a aboli. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5346}
+## Résumé
+Tarayr est pessimisme, et « Tayra » est un nom pratiqué par les Arabes à l'époque préislamique, pleine de pessimisme envers les oiseaux et autres, qui a été aboli et interdit par l'islam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5346}
 
 ## Origine
-Un Arabe partant pour une mission effrayait un oiseau dans son nid ; s'il volait à droite, il continuait en l'appelant le volant à droite, et si tournait à gauche, il faisait demi-tour en l'appelant le volant de gauche. L'islam abolit cela et ramena la question aux voies fixes et au décret de Dieu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5347}
+L'Arabe, si l'un d'eux se lance dans des affaires sauvages, volera vers son nid ; s'il vole à droite, il est considéré comme sûr et continue ; s'il vole vers la gauche, il sera pessimiste et reviendra, appelant le premier comme le donneur et le second comme celui qui le fait. L'islam abolit cela et associe la question à la loi et au commandement de Dieu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5347}
 
-## Décision
-Quiconque croit que ce qu'il voit de l'état d'un oiseau cause ou influence le résultat a commis l'incrédulité, car c'est partager la gestion de Dieu. Quiconque sait que Dieu seul sait gérer mais ressent une certaine crainte du mal, cherche refuge en Dieu et continue en confiance n'est pas blessé ; s'il s'y fixe, il a commis une erreur. Le Prophète a dit à Muawiya ibn al-Hakam que de telles choses se ressentent au fond du corps et ne devraient pas les faire revenir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5347}
+## Sagesse
+Quiconque croit que ce qu'il voit de l'état de l'oiseau renforce ce qu'il pense et l'influence a dus à l'incroire, car c'est un partenariat dans la planification. Quiconque sait que Dieu est le planificateur, mais ressent en lui-même la peur du mal ; s'il cherche refuge en Dieu et avance de manière dépendante, cela ne lui fera pas de mal, et s'il entraîne son âme à cela, il fera des erreurs. Le prophète Muawiyah ibn al-Hakam répondit que c'est quelque chose qu'ils ont trouvé dans leur cœur et ne l'ont pas rejeté. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5347}
 
-## Bon présage
-Un bon présage est légitime ; c'est l'espérance en Dieu, tandis que la tiyara est une mauvaise opinion de Dieu, et le croyant est ordonné de penser bien de Dieu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5347} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5348}
+## signe
+Les bons signes sont permis, et les signes sont l'espoir et l'espérance en Allah, contrairement à Tayra qu'Allah considère comme mauvaise, et les croyants sont commandés d'avoir de bonnes espérances en Lui. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5347} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5348}
 
-## Référence
-Le détail se trouve dans l'entrée sur le mauvais présage (shu'm). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5348}
+## Références
+Les détails se trouvent dans l'entrée « Ominous ». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5348}
 
-## Tatayyur dans le récit du président
-L'orateur décrit les présages que les Arabes ont tirés des oiseaux avant l'islam, à travers la direction dans laquelle l'oiseau a volé, et affirme que l'islam les a remplacés par la prière de l'istikhara. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:04:30}
+## Al-Tira dans la description du cheikh
+Le cheikh a décrit ce que font habituellement les Arabes en termes de pessimisme envers les oiseaux en fonction de leur direction de vol, et a dit que l'islam l'avait remplacée par la prière de l'Istikhara. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:04:30}
 
-## Le point de vue de l'orateur : superstition et renouveau de la nation
-L'orateur dit que les musulmans devraient cesser de se moquer des gens et abandonner les superstitions qui freinent la nation, tandis que d'autres nations construisent leurs sociétés et guérissent leurs maladies ; la religion, dit-il, s'adresse aux esprits éclairés. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:31:00} Il affirme que le renouveau de la nation ne s'obtient ni par la sorcellerie, ni par la question de la mère de quelqu'un, ni par des affirmations selon lesquelles l'oncle de quelqu'un l'envie, et que les Compagnons n'ont recouru à aucune de ces choses. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:33:00}
+## L'opinion du cheikh : mythes et montée de la nation
+Le cheikh a déclaré que les musulmans doivent cesser de se moquer des gens et abandonner les superstitions qui existent dans ce pays, tandis que d'autres pays construisent leurs sociétés et traitent leurs maladies, et que la religion vise des esprits éclairés. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:31:00} Il a dit que l'éveil de la nation n'avait pas été obtenu par la magie, ni en demandant des nouvelles de la mère de quelqu'un, ni en affirmant que l'oncle de quelqu'un était jaloux de lui, et que les Compagnons ne faisaient pas cela. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:33:00}
 
 ## Extrait de la série d'Omar Abdelkafy sur le Hikam d'Ibn Ata Allah
-Omar Abdelkafy se souvient de la coutume préislamique du sanih et du barih : lorsqu'un Bédouin partait en voyage, il effrayait le premier oiseau qu'il rencontrait, prenant cela comme un bon signe s'il volait à droite et comme un mauvais signe s'il volait à gauche. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:15:30} Il considère la prise de mauvais présages du corbeau et d'autres signes comme des vestiges de celui-ci, et met en garde contre cela. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:16:00} Il soutient que l'islam a mis la sunna de l' [[practice/istikhara|istikhara]] à sa place. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:16:30}
+Umar Abd al-Kafi mentionne les coutumes des Bienheureux et de l'Aube de la Fin à l'époque préislamique : lorsqu'un Bédouin part en voyage, il avertit le premier oiseau qu'il croise ; si l'oiseau vole par la droite, il est optimiste, et s'il vole par la gauche, il est pessimiste. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:15:30} Parmi les vestiges figure le pessimisme envers les corbeaux et autres signes, et cela est interdit. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:16:00} Il croyait que l'islam l'avait remplacé par la Sunna [[practice/istikhara|Istikhara]]. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:16:30}
 
 ## Extrait de l'émission Bustan al-Amal d'Omar Abdelkafy
-Le cheikh explique le sanih et le barih des Arabes : un voyageur effrayait le premier oiseau qu'il voyait ; s'il volait de droite à gauche, il le prenait comme un bon présage et voyageait, et si venait de gauche il le prenait comme un mauvais présage et faisait demi-tour ; ils prenaient le corbeau et la poupe comme mauvais présages, ce dernier parce que son nom rappelle la démolition ; il soutient que le Prophète enseignait aux musulmans la prière de chercher plutôt des conseils, et que l'islam n'interdisait rien sans fournir une alternative. {cite:assabile-omar-abdelkafy bustan-el-amal/ep29 00:03:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep29 00:04:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep29 00:04:30} Voir : [[practice/istikhara|istikhara]].
+Le sage et défunt cheikh expliqua parmi les Arabes : Un voyageur chassait le premier oiseau qu'il voyait ; si l'oiseau vole de droite à gauche, il est optimiste et marche ; si l'oiseau vole du nord, il devient pessimiste et revient. Ils sont pessimistes à propos des corbeaux et des oiseaux huppées parce qu'ils viennent de la destruction et de la destruction. Il croit que le Prophète a appris aux musulmans à accomplir la prière de l'Istikhara, et que l'islam n'interdit rien d'autre que de trouver des alternatives. {cite:assabile-omar-abdelkafy bustan-el-amal/ep29 00:03:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep29 00:04:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep29 00:04:30} Voir : [[practice/istikhara|Istikhara]].

@@ -2,16 +2,16 @@
 id: concept/wasl-al-bahrayn
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/wasl-al-bahrayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/wasl-al-bahrayn.md}
 ---
-## Vue d'ensemble
-Al-Masudi présente d'anciennes tentatives de relier la mer Rouge (le Qulzum) à la mer romaine (la Méditerranée), qui ne furent jamais achevées. {cite:muruj-al-dhahab p.558}
+## Résumé
+Al-Mas'udi présenta une ancienne tentative de relier la mer de Qalzam (Rouge) à la mer Méditerranée, qui ne se concrétisa jamais. {cite:muruj-al-dhahab p.558}
 
-## La tentative d'un roi romain
-Il raconte qu'un des rois romains creusa un chenal entre les deux mers et n'y parvint pas, car le Qulzum était plus haut et la mer romaine plus basse. Le lieu de son fouille est connu sous le nom de « queue du crocodile », près de la ville de Qulzum. Il creusa également un autre golfe près de Tinnis et Damiette, connu sous les noms d'al-Zabr et al-Khabiyya, par lequel les navires entraient autrefois, jusqu'à ce qu'il soit comblé au fil des siècles. {cite:muruj-al-dhahab p.558}
+## Les efforts de l'empereur romain
+Il a dit que certains rois romains ont creusé un chemin entre les mers mais ne l'ont pas trouvée, en raison de la hauteur de Qalzam et de la basse surface de la mer romaine. Le site de fouilles est connu sous le nom de la Queue du Crocodile, près de la ville de Qalizm. Il creusa également d'autres baies près de Tinis et Damiette, connues sous les noms d'Al-Zabr et Al-Khabiyya, d'où les navires entraient habituellement puis disparaissaient au fil du temps. {cite:muruj-al-dhahab p.558}
 
-## Harun et Amr ibn al-As
-Al-Masudi mentionne qu'al-Rashid tenta de joindre les deux mers, mais que la division des eaux du Nil ne le lui permit pas. Puis il tenta cela depuis la direction d'al-Farama et Tinnis. Yahya ibn Khalid lui dit que les Romains arracheraient des gens à la Mosquée Sacrée et à la circumambulation, car leurs navires atteindraient la mer du Hijaz, et il s'abstint donc. {cite:muruj-al-dhahab p.558}
+## Al-Rashid dan Amr ibn al-As
+Al-Mas'udi mentionna qu'Al-Rashid atteignit Bahreïn mais ne reçut pas la distribution de l'eau du Nil, puis qu'il le traversa depuis les régions de Farma et Tanis. Yahya ibn Khalid lui dit que les Romains avaient kidnappé des gens de la Sainte Mosquée et de Tawaf parce que leurs bateaux avaient atteint la mer du Hijaz, alors il refusa. {cite:muruj-al-dhahab p.558}
 
-Il raconte qu'Amr ibn al-As l'a tenté alors qu'il était en Égypte, et qu'Umar ibn al-Khattab le lui a interdit pour la même raison. {cite:muruj-al-dhahab p.558}
+On raconte qu'Amr ibn al-As avait cette intention alors qu'il était en Égypte, si bien qu'Umar ibn al-Khattab l'en empêcha pour la même raison. {cite:muruj-al-dhahab p.558}

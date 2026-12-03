@@ -2,11 +2,11 @@
 id: concept/zij-sabi-arc-of-vision-of-the-crescent
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/zij-sabi-arc-of-vision-of-the-crescent.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/zij-sabi-arc-of-vision-of-the-crescent.md}
 ---
 ## Résumé
-Al-Battani situe l'arc de vision à partir de l'équateur à environ dix parties et demie et demie lorsque le Soleil est le plus proche et la Lune le plus éloigné, et à environ treize parties et un tiers dans le cas opposé. Il dit que cet arc est clair dans les climats avec le calcul. {cite:zij-sabi-nallino-byblion p.130}.
+Al-Batani définit l'arc d'observation depuis l'équateur comme environ un dixième et demi tiers lorsque le soleil est à sa position la plus proche et la lune à son point le plus éloigné, et environ treize tiers dans le cas inverse. Il affirme que cet arc est clair dans le climat lorsqu'il est calculé. {cite:zij-sabi-nallino-byblion p.130}.
 
-## La figure et le ratio
-Il montre que si l'intervalle entre le Soleil et la Lune est de dix heures et demie et un tiers du temps équatorial, et que la distance de la Lune par rapport au Soleil dans certaines parties du zodiaque est de treize et un tiers, la Lune se trouve au lieu de l'observation, sauf si l'état de l'air le modifie. {cite:zij-sabi-nallino-byblion p.133}.
+## Montant et pourcentage
+Il semble que si la distance entre le soleil et la lune est dix fois et demie de l'équateur, et que la distance entre la lune et le soleil dans certaines parties du zodiaque est de treize tiers, alors la lune est visible à moins que les conditions de l'air ne la modifient. {cite:zij-sabi-nallino-byblion p.133}.

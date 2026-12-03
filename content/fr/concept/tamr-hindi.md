@@ -2,27 +2,27 @@
 id: concept/tamr-hindi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/tamr-hindi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/tamr-hindi.md}
 ---
 
 ## Nature
-Bien connu ; il est apporté d'Inde {cite:canon-ibn-sina-print-v1 p.686}
+Célèbre ; importé d'Inde {cite:canon-ibn-sina-print-v1 p.686}
 
-## Choix
-Le meilleur et le plus fin est celui qui n'a ni fané ni flétri, et dont l'acidité est vraie {cite:canon-ibn-sina-print-v1 p.686}
+## Sélection
+Les meilleurs, et les meilleurs, sont celles qui sont fraîches et qui n'ont ni fané ni fané, ainsi que leur véritable acidité {cite:canon-ibn-sina-print-v1 p.686}
 
 ## Tempérament
-Froid et sec au deuxième degré {cite:canon-ibn-sina-print-v1 p.686}
+Froid et sec de deuxième classe {cite:canon-ibn-sina-print-v1 p.686}
 
-## Actions et propriétés
-Un purgatif plus subtil que l'ijjas et moins humide {cite:canon-ibn-sina-print-v1 p.686}
+## Verbes et propriétés
+Désinfectant plus précis que l'EGAS et humidité plus faible {cite:canon-ibn-sina-print-v1 p.686}
 
-## Digestion et organes de nutrition
-Il bénéficie des vomissements et de la soif en cas de fièvre, et resserre l'estomac relâché par beaucoup de vomissements {cite:canon-ibn-sina-print-v1 p.686}
+## Organes d'alimentation
+Ce médicament est bénéfique pour les vomissements et la soif pendant la fièvre, ainsi que pour resserrer l'estomac mou causé par des vomissements fréquents {cite:canon-ibn-sina-print-v1 p.686}
 
 ## Organes excréteurs
-Elle détache la bile jaune ; le livre indique la quantité d'une potion de sa décoction, laissée ici {cite:canon-ibn-sina-print-v1 p.686}
+Il décompose la bile jaune ; le livre mentionne une dose spéciale de l'ébullition, qui est laissée ici {cite:canon-ibn-sina-print-v1 p.686}
 
 ## Fièvres
-Il soulage les fièvres en cas d'évanouissements et de détresse, surtout lorsque l'adoucissement intestinal est nécessaire {cite:canon-ibn-sina-print-v1 p.686}
+Ce médicament est bénéfique contre la fièvre qui s'évanouit souvent et la diarrhée, surtout s'il est nécessaire pour ramollir les intestins {cite:canon-ibn-sina-print-v1 p.686}

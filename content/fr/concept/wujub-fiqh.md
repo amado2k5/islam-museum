@@ -2,14 +2,14 @@
 id: concept/wujub-fiqh
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/wujub-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/wujub-fiqh.md}
 ---
 ## Résumé
-Le wujub au sens lexical est affirmation et contraignant ; pour les juristes, c'est l'occupation de l'obligation du porteur par le devoir, et pour les érudits usuli, le lien du commandement avec les actes de la personne responsable. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623}
+L'obligation au sens lexical est une affirmation et une obligation ; pour les juristes, il s'agit de l'accomplissement des obligations par le titulaire à travers ces obligations, tandis que pour les spécialistes d'Usuli, c'est la relation entre le commandement et les actions des responsables. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623}
 
-## Commandement et obligation
-Le commandement (iljab) est l'exigence d'un acte avec l'interdiction de le quitter ; l'obligation est l'acte de la personne elle-même. Une décision est appelée iljab lorsqu'elle est attribuée au législateur et wujub lorsqu'elle est attribuée à la personne. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}
+## Leadership et fonctions
+Une ordonnance (jab) est une demande d'action qui empêche la négligence ; une obligation est l'action propre à la personne. Une décision est appelée hijab lorsqu'elle est donnée à un législateur, et une obligation est lorsqu'une personne devient dépendante. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}
 
-## Wujub et Wujub al-Ada
-Le Zarkashi Shafi'i n'a aucune différence entre wujub et wujub al-ada ; la plupart des Hanafis les distinguent : le wujub est la dette placée sur la personne, et le wujub al-ada est la demande de la rembourser. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}
+## Obligations et obligations de l'adda
+Al-Shafi al-Zarkashi ne distingue pas entre obligations et obligations de perte ; la plupart des hanafites distinguent les deux : l'obligation est une dette imposée à quelqu'un, et l'obligation est l'exigence de paiement de cette dette. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}

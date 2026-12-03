@@ -2,40 +2,40 @@
 id: concept/wada-allah
 lang: fr
 source_lang: en
-translators: ['Claude (claude-fable-5-2), draft translation']
-provenance: {generated_by: 'Claude Code subagent (spanish lane, records the document services could not return intact)', model: claude-fable-5-2, run: claude-fr-2026-11-19, source: content/en/concept/wada-allah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/wada-allah.md}
 ---
 ## Résumé
-La promesse de Dieu telle que le cheikh Omar Abdelkafy la présente dans la dixième leçon de « Al Fawzu Al Moubeen » : Dieu est plus véridique que toute promesse, Sa promesse du Paradis aux croyants est vraie, et le serviteur Lui remet l'affaire. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:09:30} Le cheikh développe cela par l'exemple d'un père et d'un fils. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:11:30} Il répond à des questions sur ce que signifie le temps passé du verbe dans le verset et sur ce qui rassure le croyant quant à la promesse. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:27:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:30:00}
+La promesse de Dieu, telle qu'exprimée par le cheikh Omar Abdel Kafi dans le dixième épisode de la série « Al-Fawz Al-Mubeen », est la suivante : Dieu est plus vrai que toute promesse, et Sa promesse aux croyants du Paradis est vraie, et le serviteur lui confie cette importance. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:09:30} Cheikh a transmis ce sens par l'exemple du père et du fils. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:11:30} Ce livre répond à des questions liées à la signification des verbes au passé dans le verset et à ce qui calme les croyants face à la promesse. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:27:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:30:00}
 
-## L'avis de l'orateur : la promesse de Dieu est vraie et ne fait pas défaut
-Le cheikh soutient que Dieu est plus véridique que toute promesse, que Sa promesse du Paradis aux croyants est vraie, et qu'un père peut être incapable de tenir sa parole tandis que Dieu ne fait jamais défaut. Il dit que la promesse apparaît dans les livres antérieurs et dans le Coran. [[passage/quran-4-87|Le premier verset sur ce point]] [[passage/quran-4-122|Le second verset sur ce point]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:09:30}
+## L'opinion du cheikh : La promesse de vérité de Dieu ne faiblit jamais
+Le Cheikh affirme qu'Allah est plus fidèle que toute promesse, que Sa promesse aux croyants concernant le Paradis est vraie, et qu'un père ne peut peut-être pas tenir Sa promesse mais qu'Allah ne le fait pas. Il a mentionné que cette promesse est apparue dans les Écritures antérieures et dans le Coran. [[passage/quran-4-87|Le premier couplet en ce sens]] [[passage/quran-4-122|Le deuxième couplet en ce sens]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:09:30}
 
-## L'avis de l'orateur : Dieu promet, annonce la bonne nouvelle et accorde la réussite
-Le cheikh soutient que Dieu est celui qui promet, annonce la bonne nouvelle et accorde la réussite, et que par Sa générosité Il promet de tenir Sa parole, de sorte que le serviteur doit Lui laisser l'affaire. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:11:00}
+## L'avis du cheikh : Qu'Allah promette, donne de bonnes nouvelles et assure le succès
+Le cheikh insiste sur le fait qu'Allah est celui qui promet, donne de bonnes nouvelles et accorde le succès, et que quiconque L'honore et promit la fidélité, alors le serviteur doit lui confier cette affaire. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:11:00}
 
-## Le père et le fils
-Le cheikh donne l'exemple d'un père qui donna de l'argent à son fils, et le fils en rendit une partie avec un surplus. Il divise les fils en habiles et en sots, et soutient que le fils qui rend ce qui lui a été confié accroît le crédit de son père. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:11:30}
+## Comme père et fils
+Le cheikh a donné l'exemple d'un père qui a donné de l'argent à son fils, puis son fils a rendu une partie de l'argent avec des profits accrus. Le cheikh divisait les enfants en intelligents et imprudents, et déclara que l'enfant qui rendait la fiducie augmentait le solde de son père. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:11:30}
 
-## L'avis de l'orateur : commercer avec le Généreux
-Le cheikh soutient que quiconque traite avec Dieu assure son profit, et que la pensée de la perte ne lui vient jamais, parce que Dieu est le Généreux qui lui a donné l'argent. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:14:00}
+## L'opinion du cheikh : Commerce avec le philanthrope
+Le cheikh affirme que quiconque traite avec Dieu garantit le profit et ne pense pas à la perte, car Dieu est le Miséricordieux qui lui donne la richesse. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:14:00}
 
-## L'avis de l'orateur : cet échange à travers l'histoire
-Le cheikh soutient que cet échange avec Dieu ne se limite pas à Abu Bakr, Umar, Uthman, Ali et Ammar, mais s'étend jusqu'au Jour du Jugement à quiconque l'accomplit. Il cite une parole du Prophète au sujet de sa communauté (needs_source: the saying is not named in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:25:30}
+## L'avis du cheikh : Cette vente a duré depuis longtemps
+Le cheikh déclara que cette vente avec Dieu ne se limitait pas à Abu Bakr, Umar, Uthman, Ali et Ammar, mais se poursuivit jusqu'au Jour du Jugement pour tous ceux qui s'y conformaient, citant des hadiths du Prophète dans son peuple ⁦(needs_source: الحديث غير مسمّى في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:25:30}
 
-## Le temps passé dans le verset
-Les personnes présentes demandent ce que signifie la forme au passé du verbe dans le verset, et qui y est l'acheteur. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:27:00}
-Le cheikh répond que la forme au passé signale que le contrat est achevé, que le temps fait partie de la création de Dieu, et que le vendeur est rassuré sur le fait que la marchandise ne sera pas rendue et qu'aucun défaut ne sera invoqué contre lui, parce que l'acheteur est Dieu, dont les attributs comprennent la préservation, la sagesse et la science. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:27:30}
+## Forme verbale au passé dans une strophe
+Les participants ont été interrogés sur la signification des verbes au passé dans le verset et sur l'identité de l'acheteur en leur sein. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:27:00}
+Le cheikh a répondu que le passé indique la finalisation du contrat, et que le temps a été créé par Dieu, donc le vendeur peut être certain que l'objet ne sera pas retourné et qu'aucun défaut ne sera invoqué contre lui, car l'acheteur est Dieu et que Sa nature est la préservation, la sagesse et l'expérience. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:27:30}
 
-## Ce qui rassure le croyant quant à la promesse de Dieu
-Le cheikh répond que les Arabes louaient le fait de tenir sa parole et réprouvaient celui de la rompre. Il mentionne le proverbe familier sur Irqub, puis critique quiconque fait des promesses et ne les tient pas. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:30:00}
+## Les croyants ne se sentent pas à l'aise avec les promesses de Dieu
+Le cheikh répondit que les Arabes louaient autrefois la vérité des promesses mais n'aimaient pas les rompre, citant un exemple courant chez Arqoub, puis critiquant ceux qui faisaient des promesses sans les tenir. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:30:00}
 
-## L'avis de l'orateur : les promesses des artisans
-Le cheikh critique certains artisans qui répètent des promesses et ne les tiennent pas, et compare un contrat de mariage consigné devant témoins au contrat de Dieu qu'Il a promis aux croyants (needs_source: the name and date in this passage are garbled in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:31:00}
+## L'opinion du cheikh : La promesse des artisans
+Cheikh critiqua certains artisans qui répétaient leurs promesses sans les tenir, comparant les contrats de mariage documentés par des témoins aux contrats qu'Allah avait promis aux croyants ⁦(needs_source: الاسم والتاريخ في هذا الموضع مشوشان في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:31:00}
 
 :::perspectives
-- **أهل السنة: لم يُصدر بعد (pas encore sourcé)**: لم يُنسب بعد.
-- **avis de l'orateur (Omar Abdelkafy)**: Le cheikh soutient que Dieu est plus véridique que toute promesse, et que Sa promesse du Paradis aux croyants est vraie {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:09:30}.
-- **avis académique : pas encore sourcé**: لم يُنسب بعد.
-- **autre avis : pas encore sourcé**: لم يُنسب بعد.
+- **Ahl al-Sunnah : Source non mentionnée** : Non attribuée.
+- **point de vue de l'orateur (Omar Abdelkafy)** : Cheikh affirme que Dieu est plus fidèle que toute promesse, et que Sa promesse aux croyants du Paradis est vraie {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:09:30}.
+- **Vue académique : pas encore déterminée** : لم يُنسب بعد.
+- **Autre apparition : source non encore déterminée** : لم يُنسب بعد.
 :::

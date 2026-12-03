@@ -2,18 +2,18 @@
 id: concept/tin-al-karm
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/tin-al-karm.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/tin-al-karm.md}
 ---
 
-## Nature et choix
-Dioscoride dit que cette terre pourrait se trouver en Syrie. Elle est noire, comme le charbon de bois de cèdre, et certains morceaux sont lisses. Le livre conseille de choisir le type noir ; le type gris blanchâtre qui ne se dissout ni dans l'eau ni dans l'huile lorsque le moulu est pauvre. {cite:canon-ibn-sina-print-v1 p.505}
+## Nature et sélection
+Dioscoride affirme que ce sol pourrait avoir été trouvé dans le sol syrien. Sa couleur est noire, comme le charbon ou le bois de cèdre, et certaines parties sont encore en bon état. Ce livre recommande de choisir le type noir ; le type gris-blanc qui ne se dissout ni dans l'eau ni dans l'huile lorsqu'il est mal moutu. {cite:canon-ibn-sina-print-v1 p.505}
 
 ## Propriétés
-Il sèche sans trop de piqûre, a un peu de pouvoir de dissolution et un pouvoir de refroidissement total. {cite:canon-ibn-sina-print-v1 p.505}
+Cette huile sèche sans beaucoup d'inspiration, possède une énergie de fusion et de refroidissement minimale. {cite:canon-ibn-sina-print-v1 p.505}
 
-## Ornement
-On le met dans des pommades pour les yeux que le livre indique de faire pousser les cheveux, et dans des teintures pour les cheveux et les sourcils. {cite:canon-ibn-sina-print-v1 p.505}
+## Décoration
+Ce médicament est appliqué sur les pommades oculaires qui, selon le livre, favorisent la pousse des cheveux, ainsi que sur le pigment des cheveux et des sourcils. {cite:canon-ibn-sina-print-v1 p.505}
 
 ## Organes excréteurs
-La vigne est enrobée de cette vigne jusqu'à ce que ses feuilles et ses pousses commencent, pour tuer les vers. Pris par la bouche, dit le livre, elle tue les vers et les serpents dans les intestins. {cite:canon-ibn-sina-print-v1 p.505}
+La vigne est teintée jusqu'à ce que ses feuilles et branches commencent à tuer les vers. Le livre indique que cette plante est prise par voie orale et tue les vers et les serpents dans les intestins. {cite:canon-ibn-sina-print-v1 p.505}

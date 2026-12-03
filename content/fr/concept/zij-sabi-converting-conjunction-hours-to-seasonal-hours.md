@@ -2,11 +2,11 @@
 id: concept/zij-sabi-converting-conjunction-hours-to-seasonal-hours
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/zij-sabi-converting-conjunction-hours-to-seasonal-hours.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/zij-sabi-converting-conjunction-hours-to-seasonal-hours.md}
 ---
 ## Résumé
-Al-Battani transforme les heures de conjonction égalées en heures saisonnières en les divisant par la durée des heures du jour ou de la nuit ; le compte des heures saisonnières à partir du lever ou du coucher du soleil apparaît, et le reste est une fraction d'heure. Le résultat est ensuite déplacé à un autre endroit par la différence de longitude divisée par quinze. {cite:zij-sabi-nallino-byblion p.143}.
+Albattana convertit la même heure de conjonction en heure saisonnière en la divisant par la durée du jour ou de la nuit ; le nombre d'heures saisonnières est pris du lever ou du coucher du soleil, et le reste fait partie de l'horloge. Ensuite, le résultat est déplacé vers un autre endroit avec la différence de longitude divisée par quinze. {cite:zij-sabi-nallino-byblion p.143}.
 
 ## Avant ou après minuit
-Si la conjonction tombe avant minuit dans les heures saisonnières, c'est avant minuit, et si après elle est après ; la quantité qu'elle précède ou suit minuit est comptée pour trouver l'heure exacte de la nuit. {cite:zij-sabi-nallino-byblion p.144}.
+Si la paire apparaît avant minuit pendant les heures saisonnières, c'est alors avant minuit ; si c'est après, le nombre avant ou après minuit est compté pour déterminer l'heure exacte de la nuit. {cite:zij-sabi-nallino-byblion p.144}.

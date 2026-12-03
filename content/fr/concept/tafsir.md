@@ -2,115 +2,115 @@
 id: concept/tafsir
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/tafsir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/tafsir.md}
 ---
 ## Résumé
-Dans le récit du cheikh Omar Abdelkafy, le tafsir est une lecture de « Amma commençant par la sourate An-Naba » de Juz. Il repose sur l'union des versets, la compréhension du sens des mots et la collecte des scènes du Jugement à partir de plusieurs sourates. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:05:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:37:00}
+Selon le cheikh Omar Abdul Kafi, le tafsir est la lecture générale de la partie qui commence par la sourate An-Naba, s'appuyant sur le rapprochement des versets, la compréhension du sens des mots et la collecte de scènes de résurrection issues de diverses sourates. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:05:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:37:00}
 
-## Les thèmes du Coran
-Il énumère les thèmes du Coran : le credo, puis le culte, puis les relations, puis les histoires. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:06:00}
+## Sujets du Coran
+Cheikh détaillait les thèmes du Coran : foi, puis culte, puis actions, puis alliances, puis histoires. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:06:00}
 
-## Surah An-Naba'
-Il dit que la leçon porte sur la première sourate de Juz' 'Amma, Surat An-Naba'. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:05:00}
-Il dit que le sujet de la sourate est la Grande Nouvelle, à propos de laquelle les mécréants s'interrogent après des moqueries, et que le Coran s'adresse au croyant avec affirmation et au mécréytor avec clarification. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:08:30}
+## Surah An-Naba
+Le cheikh expliqua qu'il avait étudié la première sourate de Juz' 'Amma, à savoir la sourate An-Naba'. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:05:00}
+Les grandes nouvelles sont considérées comme le sujet de la lettre, et les mécréants sont interrogés à ce sujet après avoir été moqués, et que s'adresser aux croyants est une confirmation, et pour les mécréyants c'est une explication. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:08:30}
 
-## Lire les scènes ensemble
-Le cheikh dit que les scènes du Jugement ne sont pas tirées d'une seule sourate ; elles sont disposées ensemble et leur ordre est ensuite examiné. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:37:00}
-Il lit la Surat Taha, disant que Dieu précise que le Coran n'a pas été envoyé pour rendre le Prophète misérable, et que les lettres disjointes ne sont pas des noms (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:37:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:18:30}
+## Lecture des scènes ensemble
+Le cheikh a dit que les scènes de résurrection ne sont tirées d'aucune sourate en particulier, mais sont présentées à tous les lecteurs et que la séquence est ensuite observée. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:37:00}
+Il présenta une récitation de la sourate Taha, disant qu'Allah avait expliqué que le Coran n'était pas révélé pour faire souffrir le Prophète, et que les lettres séparées ne sont pas des noms (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:37:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:18:30}
 
-## Les mots et leurs sens
-Il explique que le mot arabe désignant une durée déterminée signifie la fin d'un trimestre, et distingue ce qui a été écrit sur les croyants (jeûne et combat) de la prière, qui est fixée à des heures fixes (sa lecture du texte). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:15:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:15:30}
-Il explique qu'un jardin (jannah) porte ce nom parce qu'il entoure ceux qui s'y trouvent, et que les djinns sont nommés à cause de la dissimulation (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:12:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:12:30}
+## Vocabulaire et langue
+Le cheikh explique la signification de « temps » dans la langue comme la fin du terme, en distinguant ce qui est obligatoire pour les croyants comme le jeûne et le combat, et la prière, qui est obligatoire à un moment donné (son opinion sur cette expression). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:15:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:15:30}
+Il expliqua que le « Paradis » est un jardin parce qu'il regarde ceux qui s'y trouvent, et que le « djinn » est une forme de dissimulation (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:12:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:12:30}
 
-## L'ordre des sourates
-Il dit que le Meccan précède le Madani, donc Surat Maryam, qui est meccane, précède Al 'Imran, qui est Madani, et en tire la conséquence du sens du jour et de la nuit (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:11:00}
+## Disposition des murs
+Le cheikh a dit que La Mecque précédait Médine, car la sourate Maryam était la Mecque avant la famille d'Imran Medinan, et il l'a expliqué en termes de jour et de nuit (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:11:00}
 
-## Extrait des conférences Tafsir du cheikh Omar Abdelkafy (épisode 1)
+## Extrait de la leçon du cheikh Omar Abdul Kafi : Interprétation du Coran (Épisode 1)
 
-Le cheikh note que les sourates de Juz' 'Amma sont, pour l'essentiel, mecquoises, puis commence par la sourate An-Naba' et sa question d' [[passage/quran-78-1|ouverture An-Naba]] 1 {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:06:30}.
+Le cheikh mentionne dans la phrase que la sourate Juz' Amma est la Mecque, puis commence par la sourate An-Naba et sa question d'ouverture [[passage/quran-78-1|Nouvelles 1]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:06:30}.
 
-Il explique que ceux qui posent dans cette question d'ouverture sont deux groupes, le premier étant les mécréants {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:07:00}.
+Il a précisé que les personnes posées dans cette question d'ouverture sont deux groupes, le premier étant le groupe non musulman {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:07:00}.
 
-Le cheikh explique que la parole de réprimande qui ouvre le quatrième verset annule ce qui le précède, et ce qui suit est l'avertissement qu'ils finiront par connaître [[passage/quran-78-4|An-Naba]] 4 {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:26:30}.
+Sheikh a expliqué que le mot « prévention » en ouvrant le quatrième verset annule ce qui le précède, suivi d'un avertissement indiquant qu'ils le sauront [[passage/quran-78-4|News 4]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:26:30}.
 
-Il rapporte des chercheurs que la seconde répétition de la réprimande et de l'avertissement dans les deux versets n'est pas une simple insistance mais un avertissement [[passage/quran-78-4|plus fort : An-Naba 4]] [[passage/quran-78-5|, An-Naba]] 5 (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:37:30}.
+Les experts ont signalé que la deuxième répétition de prévention et d'avertissement dans ces versets n'est pas seulement une mise en avant, mais un avertissement plus fort [[passage/quran-78-4|News 4]] [[passage/quran-78-5|News 5]] (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:37:30}.
 
-Il explique le sens du berceau (mihad) dans la description de la terre : Dieu l'a rendue à niveau pour nous comme s'il nous accueillait comme une mère embrasse ses enfants, donc la terre est une mère pour nous et nous en sommes les enfants {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:38:00}.
+Il a expliqué la signification du berceau en décrivant la terre comme donnée par Dieu à nous, comme si la terre nous embrassait comme une mère serrant ses enfants dans ses bras, car la terre est notre mère et nous sommes ses enfants {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:38:00}.
 
-Le cheikh dit que les questions que les Compagnons posent au Prophète, qui sont consignées dans le Coran, le numéro treize (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:55:00}.
+Le cheikh mentionna que les questions des compagnons du Prophète consignées dans le Coran se composent de treize questions (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:55:00}.
 
-Le cheikh explique que le sommeil peut être une source de sécurité, donnant l'exemple d'un enfant malade avec une forte fièvre qui se calme lorsque la somnolence le submerge {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 01:07:30}.
+Sheikh expliqua que le sommeil peut être sûr, citant l'exemple d'un enfant qui avait une forte fièvre mais s'est calmé après avoir ressenti de la somnolence {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 01:07:30}.
 
-## Extrait des conférences Tafsir du cheikh Omar Abdelkafy (épisode 2)
+## Extrait de la leçon du cheikh Omar Abdul Kafi : interprétation du Coran (Épisode 2)
 
-Le cheikh reprend la sourate An-Naba et dit que Juz' 'Amma secoue le musulman et l'alerte de ce qui s'approche de lui {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:01:00}. Il espère que l'au-delà sera dans l'esprit de tous chaque jour, dans la prière de l'aube, la prière de midi et le reste {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:01:00}.
+Le cheikh poursuivit la sourate An-Naba, disant que la partie qui secoua le musulman tremblait et l'avertit de ce qui allait arriver {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:01:00}. Il espère que l'Au-delà sera présent dans l'esprit de chacun, dans les prières du matin, les prières de l'après-midi et toutes les autres prières {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:01:00}.
 
-Le cheikh explique que Dieu a créé la terre à plat et un berceau pour nous comme un berceau d'enfant, facile et simple, afin que nous puissions y vivre {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:19:30}. Il dit que quiconque voyage en avion regarde la terre et voit ses parties comme petites et les mers comme de petits cours d'eau, et réalise à quel point sa propre valeur est faible dans ce grand univers {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:19:30}.
+Le cheikh a expliqué que Dieu a porté la terre et en a fait un berceau pour nous comme un berceau d'enfant — des choses simples et simples avec lesquelles nous pouvons vivre. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:19:30}. Il a dit que quiconque a piloté un avion voit la Terre et voit ses petites parties et l'océan comme une petite rivière, réalisant que sa valeur dans cet univers immense est très minime {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:19:30}.
 
-Le cheikh dit que lorsque Dieu choisit une affaire, les croyants n'ont plus le choix après son choix, et il rappelle le verset qui lie la foi à l'acceptation du Messager comme juge et à la soumission à sa décision {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:24:00}. Il dit ensuite que Dieu a fait des pieux pour que la terre ne s'envole pas dans les airs {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:24:00}.
+Sheikh a dit que si Allah choisit une chose, les croyants n'ont pas le choix après son choix, et il se rappela le verset qui lie la foi au jugement du Prophète et à sa soumission à son jugement {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:24:00}. Puis il est mentionné que Dieu a créé les montagnes comme des piquets afin que la terre ne vole pas dans les airs {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:24:00}.
 
-Le cheikh explique que le ciel est décrit comme un bâtiment en raison de sa solidité, comme s'il s'agissait des murs plutôt que du toit, et relie cela à ce qui est dit des sept puissants et de la lampe flamboyante [[passage/quran-78-12|An-Naba 12]] [[passage/quran-78-13|An-Naba 13]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:56:00}.
+Sheikh a expliqué que le ciel est décrit comme un bâtiment doté de son pouvoir, comme s'il s'agissait d'un mur, et non d'un plafond, et il l'a lié à ce qui a été mentionné à propos des Sept Puissants et de la Lumière Brillante. [[passage/quran-78-12|Al-Noba 12]] [[passage/quran-78-13|Al-Naba 13]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:56:00}.
 
-Le cheikh explique le grain que nous mangeons et les plantes que mange le bétail, puis interprète les jardins comme dissimulant ce qui est à l'intérieur, c'est-à-dire le recouvrant de leurs arbres [[passage/quran-78-15|An-Naba 15]] [[passage/quran-78-16|An-Naba 16]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:09:00}. Il relie cela au fait que les djinns sont appelés djinns parce que nous ne les voyons pas, et que l'être humain est appelé fou parce que nous le voyons (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:09:00}.
+Cheikh explique le blé que nous mangeons et les plantes que mange le bétail, puis explique les jardins des jardins environnants comme des plantes qui cachent leur contenu, c'est-à-dire qu'elles les recouvrent d'arbres [[passage/quran-78-15|Al-Naba 15]] [[passage/quran-78-16|Al-Noba 16]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:09:00}. Il a relié cela au fait que les djinns sont appelés djinns parce que nous ne les voyons pas, et que les humains sont appelés humains parce que nous les voyons (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:09:00}.
 
-## Extrait des conférences Tafsir du cheikh Omar Abdelkafy (épisode 3)
+## D'après la leçon du cheikh Omar Abdul Kafi : Exégèse coranique (Épisode 3)
 
-Le cheikh dit que Surat Maryam est meccane et Surat Al Imran est Medinan, et que le Meccan précède Medinan, donc Maryam précède Al Imran tout comme la nuit précède le jour {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:11:30}.
+Le cheikh a dit que la sourate Maryam est La Mecque, la sourate Al-Imran est Médine, et que La Mecque dépasse Médine, donc Maryam a précédé la famille d'Imran car la nuit précède le jour. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:11:30}.
 
-## Extrait des conférences Tafsir du cheikh Omar Abdelkafy (épisode 6)
+## Extrait de la leçon du cheikh Omar Abdel Kafi : interprétation coranique (Épisode 6)
 
-Le cheikh dit que le remède réside dans le Livre de Dieu, et il rapporte d'Ibn Mas'ud que le lecteur doit lire le Coran comme s'il lui avait été envoyé personnellement (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:03:30}.
+Le cheikh a dit que le remède se trouve dans le Livre d'Allah, et il a raconté d'Ibn Mas'ud que le lecteur devait réciter le Coran comme s'il lui avait été révélé (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:03:30}.
 
-Le cheikh soutient qu'une partie de l'éloquence consiste à traiter les gens selon leur rang, en s'adressant au savant dans la langue de l'apprentissage, à l'ingénieur dans la langue de l'ingénierie, au comptable dans la langue des comptes et au médecin en termes de médecine {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:04:30}. Les gens ordinaires, en revanche, sont appelés selon les termes du Coran, qui sont selon lui les plus éloquents, les plus faciles et les plus courts vers le cœur des serviteurs de Dieu {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:04:30}.
+Sheikh croyait que l'un des traits distinctifs de la maîtrise était que les gens descendent chez eux, parlent au monde dans la langue du savoir, aux ingénieurs dans le langage de l'ingénierie, aux comptables dans le langage des calculs, et aux médecins en terminologie médicale {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:04:30}. Quant au grand public, ils parlent en termes du Coran, qu'ils considèrent comme le terme le plus expressif, le plus simple et le plus court pour toucher le cœur des serviteurs {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:04:30}.
 
-## Extrait des conférences Tafsir du cheikh Omar Abdelkafy (épisode 8)
+## Extrait de la leçon du cheikh Omar Abdul Kafi : Interprétation du Coran (Épisode 8)
 
-Le cheikh commence la sourate An-Nazi'at et dit qu'elle nous parle de l'étape la plus grave de la vie d'une personne, qui est la fin d'une étape et le début d'une nouvelle {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:01:00}.
+Le cheikh commence par la sourate Al-Nazi'at, en disant que cette sourate nous parle de l'étape la plus dangereuse de la vie humaine, à savoir la fin d'une étape et le début d'une nouvelle phase {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:01:00}.
 
-## Extrait des conférences Tafsir du cheikh Omar Abdelkafy (épisode 9)
+## Extrait de la leçon du cheikh Omar Abdul Kafi : interprétation du Coran (Épisode 9)
 
-Le cheikh soutient que la vie est un océan dans lequel nous nageons, parfois avec le courant, parfois contre celui-ci {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:26:00}.
+Cheikh voit la vie comme un océan où nous nageons, parfois avec le courant et parfois à contre-courant {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:26:00}.
 
-Il dit que nager avec le courant est plus facile, mais celui qui suit le courant est appelé imma'a en Islam {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:26:30}. Il cite un hadith dans lequel le Prophète interdit à une personne de dire que si les gens font le bien, il fera le bien, et que s'ils font le mal, il fera le mal, et lui enseigne plutôt à se résoudre à faire le bien s'il fait le bien et à éviter tout mal s'il fait du mal (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:26:30}.
+Il a dit que nager avec le courant est plus facile, mais quiconque suit le courant est appelé « ima'ah » en islam {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:26:30}. Il a narré un hadith tiré du Prophète qui interdit à quelqu'un de dire : « Les meilleurs font le bien, et s'ils font le mal, ils font le mal », mais il s'entraîne à faire le bien s'il fait le bien et à éviter le mal s'il fait le mal (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:26:30}.
 
-Le cheikh explique les os creusés comme étant ceux par lesquels l'air entre, de côté ou de l'intérieur, et sort de l'autre côté en produisant un son proche d'un ronflement {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:54:30}. Il demande ensuite si le retour serait une perte pour eux, et dit que dans ce monde, le perdant est celui qui ne sème pas {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:54:30}.
+Le grand cheikh Al-Nakhra expliqua que c'est ce qui entre ou sort de l'air de son côté puis sort de l'autre côté, produisant un son semblable à un ronflement {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:54:30}. Puis il se demanda si la balle leur était perdue, et dit que les perdants dans ce monde sont ceux qui ne plantent pas {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:54:30}.
 
-Le cheikh explique que les Arabes appelaient le désert le Sahira, car lorsqu'ils le traversaient, ils ne dormés pas, de peur qu'un ennemi ou un serpent ne les attrape, et au matin ils remercièrent Dieu {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:55:00}.
+Le cheikh a expliqué que les Arabes appellent couramment le désert « Al-Sahira » parce que, lorsqu'ils le traversent, ils ne veulent pas dormir de peur que des ennemis ou des serpents n'apparaissent sur eux. Quand le matin arrive, ils louent Dieu {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:55:00}.
 
-Il ajoute que nos ancêtres étaient plus optimistes et ont nommé le désert mortel Mafaza, un lieu de salut, et dit que ce jour-là la terre n'est pas la terre que nous connaissons {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:55:30}.
+Il ajouta que nos ancêtres étaient plus optimistes et qualifiaient le désert de désastre, et il disait que la terre à cette époque était différente de la terre {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:55:30}.
 
-## Extrait des conférences Tafsir du cheikh Omar Abdelkafy (épisode 10)
+## Extrait de la leçon du cheikh Omar Abdul Kafi : Interprétation du Coran (Épisode 10)
 
-Le cheikh commente le nom des compagnons de l'éléphant et soutient que l'éléphant était meilleur qu'eux, étant un animal muet qui n'était pas chargé de devoirs, car ils avaient l'intention de démolir la Kaaba {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:06:00}.
+Le cheikh commenta le nom Elephant Companions, estimant que les éléphants étaient meilleurs qu'eux, des animaux étrangers bon marché, car ils voulaient détruire la Ka'bah {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:06:00}.
 
-Il dit que l'éléphant a refusé de démolir la Kaaba, puis cite un verset sur les pires bêtes aux yeux de Dieu afin de mettre cela contre ceux qui ne raisonnent pas {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:06:30}.
+Il a dit que les éléphants refusaient de détruire la Ka'bah, puis a cité des versets sur le mal des animaux devant Dieu pour les comparer à ceux qui ne comprennent pas {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:06:30}.
 
-Le cheikh demande si l'oreille ici est l'oreille externe ou l'oreille du cœur, dit que l'ouïe ne mène pas à la compréhension si les cœurs ne sont pas à l'œuvre, et prie pour que Dieu ouvre nos seins {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:07:00}.
+Le cheikh demanda si l'oreille ici signifiait l'oreille visible ou l'oreille du cœur, et il répondit que l'écoute ne mène pas à la loi si le cœur ne fonctionne pas, et il pria Dieu d'ouvrir nos cœurs {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:07:00}.
 
-Le cheikh résume ce qui s'est passé de Surat An-Nazi'at comme étant celui du départ de l'âme du mécréant et de l'âme du croyant : les nazi'at sont les anges qui extrachent les âmes des mécréants et les nashitat ceux qui font ressortir doucement les âmes des croyants, et il dit qu'ils sont d'accord sur ce point {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:12:00}.
+Le cheikh a résumé ce qui reste de la sourate An-Nazi'at comme le départ de l'âme du mécréyant et de l'âme du croyant. Le Nazi'at est l'ange qui prend l'âme du mécréant, et l'ange actif est celui qui active facilement l'âme du croyant. Il a dit qu'ils sont d'accord sur ce point {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:12:00}.
 
-Il dit ensuite que la sourate parle de ce qui suit le départ de l'âme, compare cela à un avion décollant de la piste, et dit que la sourate nous surprend ensuite avec la sahira {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:12:30}.
+Puis il a dit que la sourate parle ensuite de ce qui se passe après le départ de l'âme, en la comparant à un avion décollant de la piste, et la sourate nous surprend par une sourate en alerte {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:12:30}.
 
-Le cheikh affirme avoir passé dix-sept ans à chercher une explication sur la façon dont la sourate passe de la sahira à une question concernant l'histoire de Musa, puisqu'il n'existe aucun lien apparent entre elles (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:22:00}.
+Cheikh a déclaré avoir passé dix-sept ans à chercher des explications sur la transition de la sourate de Sahira vers la question du Hadith de Moïse, car il n'existe pas de lien clair entre les deux (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:22:00}.
 
-Il mentionne avoir lu une cinquantaine de commentaires, interrogé des chercheurs seniors et s'être assis à leurs pieds pour comprendre ce lien (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:22:30}.
+On raconte qu'il lut une cinquantaine de tafsirs, interroga de grands érudits et s'assit à leurs pieds pour comprendre cette relation (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:22:30}.
 
-Le cheikh raconte l'histoire d'un cheikh aveugle doté d'une vision intérieure vive, à qui personne ne pouvait rien dire sans qu'il réponde par un verset, un hadith, un proverbe ou un vers poétique, et qui composait lui-même un vers s'il n'en trouvait aucun {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:25:00}.
+Le cheikh raconta l'histoire d'un cheikh aveugle qui devint un rayon d'intuition ; personne ne lui adressa la parole, sauf qu'il lui répondit par des vers, des hadiths, des paraboles ou des vers de poésie. S'il ne pouvait pas trouver mille vers, {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:25:00}.
 
-Il raconte qu'un camarade de classe nommé Othman était le fauteur de troubles parmi ses camarades, et que le cheikh aveugle le salua et il lui rendit le salut {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:25:30}.
+On raconte qu'un ami nommé Othman se disputait souvent parmi ses camarades de classe, alors le cheikh le salua aveuglément et il répondit {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:25:30}.
 
-Il poursuit la blague : l'animateur s'excuse de ne pas avoir de pain ni de thé, et le cheikh mentionne la carte de rationnement en Égypte dans les années 1950 et 1960 et ajoute une remarque humoristique sur le socialisme (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:26:00}.
+Al-Tarfa a poursuivi : L'animateur s'est excusé de ne pas avoir trouvé de pain ni de thé, a mentionné des cartes de rationnement en Égypte dans les années 1950 et 1960, et a plaisanté sur le socialisme (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:26:00}.
 
-L'épisode se termine avec le cheikh aveugle disant en plaisantant que l'eau dans la maison d'Othman a un prix {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:26:30}.
+La situation se termina avec le cheikh aveugle plaisantant en disant que l'eau dans la maison d'Uthman avait un prix {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:26:30}.
 
-Le cheikh pose une question : pourquoi la mention de Musa survient-elle après la question de l'au-delà ? Il commence sa réponse en disant que le Prophète n'était pas un lecteur, n'avait pas lu l'histoire de l'humanité, et que Dieu lui a donné des enseignements {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:28:30}.
+Le cheikh posa la question : Pourquoi la mention de Moïse apparaît-elle après l'édition de l'Au-delà ? Il commence sa réponse en disant que le Prophète n'est ni lecteur ni lecteur de l'histoire humaine, et que Dieu lui a instruit {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:28:30}.
 
-Le cheikh dit que chaque prophète est venu avec ce que son peuple ne pouvait égaler dans le domaine dans lequel il excellait : les Arabes excellaient en poésie et en lettres, donc le Coran est intervenu dans ce domaine, et Isa est venu à un peuple qui excellait en médecine {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:32:00}.
+Le cheikh disait que chaque prophète venait avec ce que son peuple ne pouvait maîtriser. Les Arabes excellaient en poésie et en littérature, le Coran est venu dans ce domaine, et Jésus est venu dans une nation qui excellait en médecine {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:32:00}.
 
-Il dit qu'Isa guérit celui né aveugle et ramena les morts à la vie par la permission de Dieu, que les disciples demandèrent si son Seigneur pouvait envoyer une table du ciel et celle-ci descendit, et ajoute qu'elle contenait toutes sortes de nourriture du monde (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:32:30}.
+Il est mentionné que Jésus a guéri les aveugles et ressuscité les morts, si Dieu le permet, et que les disciples lui ont demandé de baisser une table du ciel vers eux, et cette table a été abaissée, ajoutant que la table contenait toutes sortes de nourriture dans le monde (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:32:30}.
 
-Il dit que les Arabes atteignirent le sommet de l'éloquence, alors le Coran descendit et les fit taire : ils ne purent produire dix sourates, ni dix verts, ni un seul verset, et ils s'arrêtèrent (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:33:00}.
+Il a dit que les Arabes atteignaient le plus haut niveau de maîtrise, donc le Coran a été révélé et il leur était difficile ; ils ne pouvaient donc pas produire dix sourates, dix versets ou même un seul verset, et ils s'arrêtèrent (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:33:00}.
 
-## Dans les leçons de Yusuf al-Qaradawi Ta'ammulat Qur'aniyya
-[[person/yusuf-al-qaradawi|Yusuf al-Qaradawi]] énumère les règles d'interprétation dans l'ordre : le Coran par le Coran, puis la Sunne sonore, puis les paroles des premières générations (Compagnons, Successeurs et imams), dans l'usage arabe, le contexte et les occasions de la révélation. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:09:30} Il dit que ceux qui ne peuvent pas ajouter ou retirer du Coran induisent les gens en erreur avec des « nouvelles lectures » qui produisent un nouvel islam, et mentionne une conférence sur le féminisme islamique tenue à Paris plus d'un mois auparavant, dont les participants ont déclaré que les commentaires existants sont masculins. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:06:30} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:08:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:08:30} Il affirme que chaque domaine respecte la spécialisation sauf la religion. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep13 00:05:30} Il rapporte Ibn Taymiyya et d'autres que « cela a été révélé à propos de tel ou tel » signifie que la décision du verset s'applique à cette personne, pas nécessairement qu'il en ait été la cause. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep12 00:15:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep12 00:16:00}
+## Dans la leçon de Yusuf al-Qaradawi : « Réflexion sur le Coran »
+Comte [[person/yusuf-al-qaradawi|Yusuf al-Qaradawi]] Les règles d'interprétation en ordre : interpréter le Coran avec le Coran, puis avec la Sunna authentique, puis selon les paroles des prédécesseurs parmi les Compagnons, Disciples et Imams, dans les limites de la langue arabe, du contexte et des raisons de la révélation. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:09:30} Il a dit que ceux qui ne peuvent pas ajouter ou soustraire le Coran induisent les gens en erreur avec de nouvelles lectures qui produisent un nouvel islam, et il a mentionné une conférence tenue à Paris il y a plus d'un mois pour le féminisme islamique où les participants ont déclaré que l'interprétation existante était masculine. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:06:30} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:08:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:08:30} Il a dit que toutes les disciplines qui honorent la spécialisation, sauf la connaissance religieuse. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep13 00:05:30} Ibn Taymiyyah et d'autres rapportent que leur déclaration « Il a été révélé à propos du soi-disant » signifie que sa décision inclut lui-même, pas toujours la raison de sa révélation. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep12 00:15:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep12 00:16:00}

@@ -2,18 +2,21 @@
 id: concept/tayyib
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/tayyib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/tayyib.md}
 ---
-## Vue d'ensemble
-*Tayyib* (bien) est une description de ce que Dieu accepte en matière d'actes, de richesses, de paroles et de croyances, et son contraire est *khabith* (corrompu). {cite:ibn-rajab-jami-ulum-hikam p.239}
+## Résumé
+La bonté est une représentation de ce qu'Allah reçoit des actions, des richesses, des paroles et des croyances, tandis que ce qui est impur est impur. {cite:ibn-rajab-jami-ulum-hikam p.239}
 
-## L'explication d'Ibn Rajab
-Ibn Rajab explique *tayyib* dans le hadith d'Abu Hurayra : « Dieu est bon et n'accepte que ce qui est bon », comme signifiant pur, de sorte que Dieu est saint et exempt de défauts et d'imperfections. {cite:ibn-rajab-jami-ulum-hikam p.239}
+## Tafsir Ibn Rajab
+Ibn Rajab al-Tayyib explique dans le hadith d'Abu Huraira : « En effet, Allah est bon ; Il n'accepte que ce qui est bon », ce qui signifie pur, afin qu'Allah soit purifié, libre de tout défaut et de ses défauts. {cite:ibn-rajab-jami-ulum-hikam p.239}
 
-## Deux lectures d'acceptation
-La première concerne la charité : que rien n'en soit accepté que ce qui est légal, comme dans le hadith « Nul ne donne de charité à partir de bons revenus, et Dieu n'accepte que ce qui est bon. » La seconde est plus générale, faisant de la bonté une condition des actes par leur pureté face à ce qui les corrompt, comme l'ostentation et l'admiration de soi, et de la richesse par sa légitimité. {cite:ibn-rajab-jami-ulum-hikam p.240}
+## Deux lectures pour l'acceptation
+La première est spécifiquement pour la charité, où seuls des biens légitimes sont acceptés, comme dans le hadith : « Nul ne doit accorder de charité à celui qui produit bien, et Allah n'accepte que ce qui est bon. » La seconde est plus générale, en rendant les actes sacrés exempts de corruption tels que le fanfaronnerie et l'indulgence, et pour la richesse en étant obéissant. {cite:ibn-rajab-jami-ulum-hikam p.240}
 
-Il note que les actes, paroles et croyances se divisent tous en bons et corrompus. Le Coran en parle par le doublement de la bonne parole, comme un bon arbre, et de la parole corrompue, comme un arbre corrompu, et le Messager est décrit comme celui qui rend les bonnes choses légales et les corrompues illégales. {cite:ibn-rajab-jami-ulum-hikam p.240}
+Il convient de mentionner que les actions, les paroles et les croyances sont toutes divisées en bien et en mal. Ainsi, dans le Coran, le mot bien est utilisé comme arbre du bien et le mot mauvais comme arbre du mal, et le Prophète est décrit comme un mal légitime et interdit. {cite:ibn-rajab-jami-ulum-hikam p.240}
 
-Elle est liée au [[concept/halal-haram|légal et au contraire]].
+Contact [[concept/halal-haram|Halal et Haram]].
+
+## Dans l'Encyclopédie du contenu islamique
+La carte définit le nom « Al-Tayyib » comme le pur et libre de tout défaut et défaut, et cite Ibn al-Qayyim et Ibn Rajab à propos de sa signification. La carte indique qu'un groupe d'érudits est son ennemi dans les plus beaux noms, notamment Ibn Mandah, Ibn al-Arabi, Ibn Taymiyyah, Ibn al-Qayyim et Ibn Uthaymeen {cite:islamenc 104/1622}.

@@ -2,8 +2,8 @@
 id: concept/yaum-al-hasrah
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/yaum-al-hasrah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/yaum-al-hasrah.md}
 ---
 ## Résumé
-Le Jour du Regret est mentionné dans le Coran et la Sunna comme le jour où les gens du feu regrettent ce qu'ils ont manqué du paradis — un signe de l'Heure et un jour de terreur indescriptible. Il inclut des événements au-delà de l'imagination : le son de la trompette, l'émergence des gens de leurs tombes, leur rassemblement au Lieu de Rassemblement, et leur présentation pour le jugement.
+Le Jour du Regret est mentionné dans le Coran et la Sunnah : le jour où les habitants de l'Enfer regrettent ce qu'ils ont manqué au Paradis. Ce jour est appelé l'un des signes de l'Heure, et contient une peur indescriptible, et Allah les fait regretter. Il est mentionné que le Jour du Regret est l'un des grands signes de l'Heure, et contient des événements inimaginables : souffler la trompette, des gens sortir de la tombe, être rassemblés le jour de la Résurrection, et être tenus responsables. {cite:tanzil-quran} {cite:sahih-al-bukhari} {cite:sahih-muslim}

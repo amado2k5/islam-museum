@@ -2,18 +2,18 @@
 id: concept/zarnab
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/zarnab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/zarnab.md}
 ---
 
 ## Nature et sélection
-Nature : tiges fines et rondes, de l'épaisseur d'une aiguille et d'une plume, noires à jaunâtres, avec peu de goût et peu d'odeur ; le peu d'odeur qu'il dégage est citron et parfumé. Sa puissance est celle du jawzabwa, mais un peu plus fine, et on dit qu'elle représente la cannelle. {cite:canon-ibn-sina-print-v1 p.462}
-Tempérament : chaud et sec au deuxième degré. {cite:canon-ibn-sina-print-v1 p.462}
+Naturel : Tige ronde et lisse, entre l'épaisseur d'une aiguille et d'un stylo, du noir au jaune, avec un léger goût et un léger parfum ; un parfum légèrement agrumé et parfumé. Sa force est similaire à celle du josebo, mais légèrement plus douce, et on dit qu'elle représente la cannelle. {cite:canon-ibn-sina-print-v1 p.462}
+Tempérament : chaud et sec au deuxième niveau. {cite:canon-ibn-sina-print-v1 p.462}
 
-## Actions
-Actions : il a de l'astringence et dissout les vents. {cite:canon-ibn-sina-print-v1 p.462}
+## Verbes et propriétés
+Verbe : A un gripper et dissout l'air. {cite:canon-ibn-sina-print-v1 p.462}
 
 ## Utilisations par l'orgue
-Organes crâniens : reniflés à l'eau, et à l'huile de rose pour le mal de tête froid. {cite:canon-ibn-sina-print-v1 p.462}
-Organes digestifs : cela aide le foie et l'estomac froids, un bénéfice très évident. {cite:canon-ibn-sina-print-v1 p.462}
-Organes excréteurs : ils lient le ventre, comme on dit. {cite:canon-ibn-sina-print-v1 p.462}
+Organes de la tête : Ce médicament est dilué avec de l'eau et de l'huile de rose pour traiter les maux de tête froids. {cite:canon-ibn-sina-print-v1 p.462}
+Organes digestifs : Le froid aide le foie et l'estomac, ce qui est un bénéfice très évident. {cite:canon-ibn-sina-print-v1 p.462}
+Excrétion : L'estomac est connecté, comme mentionné. {cite:canon-ibn-sina-print-v1 p.462}
