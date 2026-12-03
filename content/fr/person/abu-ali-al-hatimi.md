@@ -12,4 +12,4 @@ provenance:
 ## Vue d'ensemble
 Abu Ali Muhammad ibn al-Hasan ibn al-Muzaffar al-Hatimi al-Baghdadi, philologue et écrivain. Il reçut les lettres d'Abu Umar al-Zahid, l'affranchi de Tha'lab, et un groupe reçut de lui, dont le cadi al-Tanukhi. {cite:shadharat-dhahab p. 137}
 
-Il écrivit l'« Épître hatimiyya », exposant ce qui se passa entre lui et al-Mutanabbi au sujet des plagiats et des défauts de ses vers. Les « Shadharat » donnent sa mort vers 390 H. {cite:shadharat-dhahab p. 137}
+Il écrivit l'« Épître hatimiyya », exposant ce qui se passa entre lui et al-Mutanabbi au sujet des plagiats et des défauts de ses vers. Les « Shadharat » le rangent parmi les morts de 388 H, comme Ibn Khallikan et al-Zirikli. {cite:shadharat-dhahab p. 137}

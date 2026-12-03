@@ -14,10 +14,10 @@ wings: [people]
 themes: [scripture-and-its-sciences]
 periods: [period/umayyad]
 regions: [levant-iraq]
-died: { hijri: "0148", edtf: "0765~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات سنة ثمان وأربعين ومائة. الرقم قُرئ من صورة الصفحة؛ يحتاج إلى مصدر ثان ⁦(PDF ص41)⁩.", sources: [source/tabaqat-fuqaha-abbas-1981] }
+died: { hijri: "0148", edtf: "0765~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات سنة ثمان وأربعين ومائة. الرقم قُرئ من صورة الصفحة ⁦(PDF ص41)⁩؛ ويؤيده ترتيبه بين وفيات سنة 148هـ في الشذرات {cite:shadharat-dhahab v.2 p.221}؛ والزركلي: 79–149هـ.", sources: [source/tabaqat-fuqaha-abbas-1981, source/shadharat-dhahab, source/al-aalam] }
 relations:
   - { type: lived_in, target: place/damascus, sources: [source/tabaqat-fuqaha-abbas-1981] }
-sources: [source/tabaqat-fuqaha-abbas-1981]
+sources: [source/tabaqat-fuqaha-abbas-1981, source/shadharat-dhahab, source/al-aalam]
 provenance:
   layer: "own-research"
   source: "طبقات الفقهاء ⁦(تحقيق إحسان عباس)⁩ PDF ص41–43"

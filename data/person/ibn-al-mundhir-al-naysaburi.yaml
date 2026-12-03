@@ -20,11 +20,11 @@ wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-early]
 born: { edtf: "0856", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 5 pp. 294-295: 242 AH = 856 CE (the earlier card read 855).", sources: [source/alam-zirikli-dar-al-ilm-2002] }
-died: { edtf: "0931", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 5 pp. 294-295: 319 AH = 931 CE (the earlier card read 930).", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+died: { edtf: "0930/0931", hijri: "0319", calendar: gregorian, precision: year, status: debated, derived: true, note: "al-Zirikli, al-A'lam vol. 5 pp. 294-295: 319 AH = 931 CE. Ibn al-Imad (Shadharat vol. 4 p. 90) lists him among the deaths of 318 AH (930 CE), which the encyclopedia card of islamenc.com also reads; the sources on the drive do not settle it, so the museum keeps al-A'lam's 319 and marks the date as debated", sources: [source/alam-zirikli-dar-al-ilm-2002, source/shadharat-dhahab] }
 relations:
   - { type: born_in, target: place/nishapur, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/mecca, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/shadharat-dhahab]
 external_ids:
   wikidata: Q6419122
 provenance:
@@ -46,4 +46,4 @@ occupations:
     kind: secondary
     status: historical
     note: "merge-map link from role 'muhaddith', Job Browser linking wave 32"
-    sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
+    sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/shadharat-dhahab]

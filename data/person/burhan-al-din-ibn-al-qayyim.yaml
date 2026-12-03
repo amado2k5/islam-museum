@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/mongol-post-mongol]
-died: { edtf: "1366", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Rajab (al-Dhayl) Agrees with Wikidata Q25452421 (P570, a statement without a reference), item revision 2554022460, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "1365-10", hijri: "0767-02", calendar: julian, precision: month, status: tradition, derived: true, note: "Ibn al-Imad (Shadharat vol. 8 p. 357) records his death among the events of 767 AH, on Friday the first of Safar, in his orchard at al-Mizza; 1 Safar 767 falls in October 1365 (Julian, 17 or 18 October). Wikidata Q25452421 (P570, no reference) gave 1366, which the Hijri date does not support", sources: [source/shadharat-dhahab, source/wikidata] }
 occupations:
   - job: job/alim
     kind: primary

@@ -8,7 +8,7 @@ status:
 provenance: { generated_by: "translator subagent (claude-vast-7, machine translation)", model: claude-haiku-5-5, run: claude-vast-7-translate, source: "content/ar/person/muhammad-ibn-abd-allah-bulayhid.md" }
 ---
 ## Özet
-Muhammed b. Abdullah b. Osman b. Sa'ud b. Büleyhid, Necd'deki Büleyhid ailesinden Suudi bir âlim. 1310 H. (1892 M.) yılında doğmuş, 1377 H. (1957 M.) yılında vefat etmiştir. {cite:mawsuat-a3lam-ulama-adaba p.111}
+Muhammed b. Abdullah b. Osman b. Sa'ud b. Büleyhid, Necd'deki Büleyhid ailesinden Suudi bir âlim. ez-Ziriklî'ye göre 1300 H. (1883 M.) yılında doğmuş, 1377 H. (1957 veya 1958 M.) yılında vefat etmiştir. {cite:al-aalam v.6 p.246-247}
 
 ## Zirikli'de: «el-A'lâm»
 Zirikli, Muhammed b. Abdullah b. Büleyhid'i ele alır; hayatını 1300 ile 1377 H. (1883 - 1958 M.) arasına yerleştirir ve Benî Hâlid'den olduğunu, Benî Hâlid'in Kahtânîlere bağlı, birbiriyle ittifak etmiş çeşitli kabilelerden oluştuğunu, içlerinde Kahtânîlerin de bulunduğunu söyler. Onu Arap yarımadasının iç kesimlerinin yollarında uzman, hem fasih hem halk diliyle şiir söyleyen biri olarak niteler; Necd'deki Veşm bölgesinin köylerinden Zâtü Gasl'da doğduğunu, orada okuma yazma öğrendiğini ve Nebatî şiirine (el-Mülehhan) ilgi duyup onu seslendirdiğini anlatır. Edebiyat kitaplarını çok okuduğunu, çağdaş ve geçmiş kabilelerin haberlerini izlediğini, klasik şiir yazmaya çalıştığını ve yarımadanın çöllerinde gazi, tüccar, vergi toplayıcı ve rehber olarak dolaşıp konaklama yerleri, vadileri, ovaları, dağları ve su kaynaklarını tanıdığını belirtir. {cite:al-aalam vol. 6 p. 246}

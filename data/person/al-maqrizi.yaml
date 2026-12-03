@@ -20,7 +20,7 @@ wings: [people]
 periods: [period/mongol-post-mongol]
 regions: [egypt-nile]
 died: { edtf: "1442-02-14~", hijri: "0845-09-16", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي يوم الخميس سادس عشر شهر رمضان 845 بالقاهرة ودفن بمقبرة الصوفية خارج باب النصر {cite:shadharat-dhahab p. 255}؛ سنة 845هـ {cite:kashf-zunun-furqan p. 625}", sources: [source/shadharat-dhahab, source/kashf-zunun-furqan] }
-born: { edtf: "1364~", hijri: "0765", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد بالقاهرة فيما يظهر سنة ٧٦٥هـ؛ ابن العماد: بعد سنة ستين وسبعمائة {cite:encyclopaedia-of-islam-2 vol. 6 p. 213} {cite:shadharat-dhahab p. 254-255}", sources: [source/encyclopaedia-of-islam-2, source/shadharat-dhahab] }
+born: { edtf: "1364/1365", hijri: "0766", calendar: julian, precision: year, status: tradition, derived: true, note: "766 AH: the headword of the Encyclopaedia of Islam article reads 766-845/1364-1442 and al-A'lam (vol. 1 p. 177) gives 766 AH; Ibn Hajar saw evidence for 766 and al-Sakhawi has \"after 760\" (al-Daw' al-lami' 2/21). The EI2 body text says \"apparently in 765/1363-4\", which the museum record carried before this correction. 766 AH runs from September 1364 to September 1365 (Julian)", sources: [source/encyclopaedia-of-islam-2, source/al-aalam, source/shadharat-dhahab] }
 relations:
   - { type: authored, target: work/imta-al-asma-maqrizi, sources: [source/kashf-zunun-furqan] }
   - { type: authored, target: work/ittiaz-al-hunafa, sources: [source/kashf-zunun-furqan] }
@@ -39,6 +39,6 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-tarikh-khulafa-batch-51, lib-daw-lami-batch-1-2026-10-31
 external_ids: { wikidata: "Q293604", viaf: "88345774", openiti: "0845Maqrizi" }
-sources: [source/tarikh-khulafa-minhaj-1434, source/kashf-zunun-furqan, source/daw-lami-jil-1992, source/wikidata, source/openiti-corpus]
+sources: [source/tarikh-khulafa-minhaj-1434, source/kashf-zunun-furqan, source/daw-lami-jil-1992, source/wikidata, source/openiti-corpus, source/al-aalam, source/encyclopaedia-of-islam-2, source/shadharat-dhahab]
 importance: 2
 status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)" }

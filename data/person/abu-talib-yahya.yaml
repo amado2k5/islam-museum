@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/buyid-seljuk-fatimid-era]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q4670385
 provenance:
@@ -31,7 +31,7 @@ provenance:
 status:
   review: published
   completeness: 1
-born: { edtf: "951", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Zirikli (al-A'lam) Agrees with Wikidata Q4670385 (P569, a statement without a reference), item revision 2549296246, read on 13 November 2026.", sources: [source/wikidata] }
+born: { edtf: "0951/0952", hijri: "0340", calendar: julian, precision: year, derived: true, note: "al-Zirikli (al-A'lam) gives 340 AH = 952 CE; Wikidata gives 951; 340 AH runs from June 951 to May 952 (Julian), so both fit. Date-enrichment pass; source: EI2; al-Zirikli (al-A'lam) Agrees with Wikidata Q4670385 (P569, a statement without a reference), item revision 2549296246, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "1033", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Zirikli (al-A'lam) Agrees with Wikidata Q4670385 (P570, a statement without a reference), item revision 2549296246, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/jazirat-al-arab, note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
