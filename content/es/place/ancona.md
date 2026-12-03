@@ -2,11 +2,20 @@
 id: place/ancona
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/ancona.md" }
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-10)", model: "SWE-2", run: "devin-place-10-mt", source: "content/en/place/ancona.md" }
 ---
-## Visión general
-Ancona: una gran ciudad, una de las capitales de su región, sobre el río Azmum y a nueve millas del mar. Tiene mercado y naves, según al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p.753}
 
-## En el gazetario Pleiades
-Pleiades, el gazetario abierto de lugares antiguos, registra este lugar con el título «Ancon(a)» (Pleiades n.º 413014), clasificado como lugar urbano, asentamiento y puerto, con actividad atestiguada desde 550 a. C. hasta 640 d. C. Entre los nombres que allí figuran están colonia Ancona, Ancon, Ἀγκών. {cite:pleiades 413014}
+## Resumen
+Ancona es una gran ciudad de los confines de la tierra de Rum en el mar Adriático, cerca del río Azmum y a nueve millas del mar; se encuentra a seis millas de la ciudad de Qama, y al-Idrisi la llama ciudad antigua y famosa.
+
+## Ubicación y contexto
+Ancona aparece en el Nuzhat al-Mushtaq entre las rutas de las tierras de Rum en el Adriático, en itinerarios desde Roma, Génova y Castilla.
+
+## En los textos
+Dice: «De allí a Ancona, una gran ciudad de los confines de la tierra de Rum, cerca de ella el río Azmum, un curso de agua medio que nace cerca de la ciudad de Azmum y de la ciudad de Asia en su orilla occidental, y entre ella y el mar hay nueve millas» {cite:nuzhat-al-mushtaq-2002 scan p. 753}. De la ciudad de Qama en el mar a Ancona hay seis millas {cite:nuzhat-al-mushtaq-2002 scan p. 765}. La describe como «una ciudad antigua, eterna y famosa de los confines de la tierra de Rum que habita el mar Adriático» {cite:nuzhat-al-mushtaq-2002 scan p. 766}.
+
+## Notas curatoriales
+- Fuente leída: Nuzhat al-Mushtaq de al-Idrisi, edición de El Cairo 2002, texto OCR del escaneo; los números de página son índices de escaneo.
+- La ruta de al-Idrisi de Roma a Ancona pasa por Orte, Todi, Camerino y Azmum; la identificación moderna (Ancona italiana) necesita verificación.
