@@ -2,9 +2,9 @@
 id: object/juz-30-iran
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps object-15), draft translation"]
+translators: ["Devin subagent (prose-gaps object-26), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps object-15)", model: "Devin", run: devin-object-15, source: "[Juz 30 from the Qur'an], Iran, c. 1330-1340; V&A object O1410003 (accession MSL/1876/675); V&A Collections API" }
+provenance: { generated_by: "Devin subagent (prose-gaps object-26)", model: "Devin", run: devin-object-26, source: "[Juz 30 from the Qur'an], Iran, c. 1330-1340; V&A object O1410003 (accession MSL/1876/675); V&A Collections API" }
 ---
 ## Overview
 An Iranian Qur'an manuscript containing Juz' 30, from Surat al-Naba' to the end of the book, dated ca. 1330-1340 in the Ilkhanid period and held in the Victoria and Albert Museum under accession MSL/1876/675 {cite:vam-collection}.
@@ -16,3 +16,8 @@ The physical description records 66 leaves; the manuscript consists of Juz' 30, 
 
 ## Background
 The production date is "ca.1330-1340", place of origin Iran; the object history records "Written in Ilkhanid, Iran. Formerly thought to have been written in Mamluk Egypt. Accessioned in 1876." {cite:vam-collection}. The dimensions give Height 31 cm and Width 23 cm {cite:vam-collection}.
+
+## Curatorial notes
+- Source read: the museum's open-access record for object O1410003 via its API.
+- The gold text with blue vowel signs and the lacuna between Surat al-Kadar and Surat al-Kafirin are the museum's own physical-description statements.
+- The production date "ca.1330-1340" is the museum's own; the last two leaves in a later hand follow its physical description.
