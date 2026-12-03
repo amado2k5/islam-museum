@@ -2,13 +2,14 @@
 id: person/sadr-al-din-ibn-hamuwayh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sadr-al-din-ibn-hamuwayh.md}
 ---
-## Overview
-Sadr al-Din Abu al-Hasan Muhammad ibn Umar ibn Hamuwayh al-Juwayni, Shaykh al-Shuyukh in Egypt and Syria. He was a jurist and Sufi from a great house of Khurasan {cite:kamil-ibn-al-athir p.399}.
+## Ringkasan
+Sadr al-Din Abu al-Hasan Muhammad ibn Umar ibn Hamawayh al-Juwayni, sheikh para sheikh di Mesir dan Levant. Ia adalah seorang ahli hukum dan Sufi dari keluarga bangsawan Khorasan. {cite:kamil-ibn-al-athir p.399}
 
-## His death
-He died in Mosul in the year 617 AH (1220 CE), having arrived there as an envoy. Ibn al-Athir says: "He was an excellent man" {cite:kamil-ibn-al-athir p.399}.
+## Kematiannya
+Ia meninggal di Mosul pada tahun 617 H (1220 M), dan ia disebut sebagai utusan. Ibn al-Athir berkata: Ia adalah orang yang baik. {cite:kamil-ibn-al-athir p.399}
 
-## Notes for researchers
-- The entry rests on al-Kamil alone. It needs an additional source.
+## Catatan untuk Peneliti
+- Materi itu berasal dari "Al-Kamil" saja. Butuh sumber tambahan.

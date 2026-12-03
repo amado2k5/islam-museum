@@ -2,36 +2,41 @@
 id: person/saad-al-ghamdi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/saad-al-ghamdi.md}
 ---
 
 # Saad Al-Ghamdi
 
 ## Summary
 
-Saad ibn Said ibn Saad al-Ghamdi (born 7 August 1967) is a Saudi Qur'an reciter and imam from Dammam. He completed his memorisation of the Qur'an in 1990, received an ijaza with isnad in the Hafs recitation in 1417 AH, worked as a teacher and educational supervisor before becoming general supervisor of the Muhammad Al-Fatih private schools in Dammam, and is imam of the Yousef bin Ahmed Kanoo Mosque there. In Ramadan 1430 AH (2009) he led Tarawih prayers as a guest imam at the Prophet's Mosque in Medina, and he has issued a recorded murattal Qur'an and works on adhkar and ruqya.{cite:wikipedia-saad-al-ghamdi-en}{cite:wikipedia-saad-al-ghamdi-ar}
+Saad bin Saeed bin Saad Al-Ghamdi (lahir 7 Agustus 1967) adalah seorang imam dan pembaca Al-Qur'an asal Provinsi Timur. Ia menyelesaikan hafalan Al-Qur'an pada tahun 1990 dan memperoleh izin untuk rantai transmisi sesuai dengan riwayat Haf dari Asim pada tahun 1417 H. Ia bekerja sebagai guru dan pengawas pendidikan, kemudian sebagai pengawas umum Sekolah Swasta Muhammad Al-Fateh di Dammam. Ia adalah imam dan pengkhotbah Masjid Yusuf bin Ahmad Kanoo di Dammam, berpartisipasi sebagai imam dalam shalat Taraweeh di Masjid Nabi pada Ramadan 1430 H, serta memiliki bacaan Al-Qur'an dan publikasi tentang kenangan dan ruqyah (bacaan spiritual).{cite:wikipedia-saad-al-ghamdi-ar}{cite:wikipedia-saad-al-ghamdi-en}
 
-## Early life and education
+## Kelahiran dan pendidikannya
 
-He was born in Dammam in the Eastern Province in 1967. The Arabic article pairs 7 August 1967 with 1 Jumada al-Ula 1387 AH, and Wikidata and the French article agree; the English infobox gives 19 May 1967, against its own text, which gives the year only — the museum records 7 August 1967 and sets the conflict out in his data record. He received his primary education in Dammam, attending Musab bin Umair Elementary School, then Al-Faisal Intermediate School, and finally Al-Shati Secondary School.{cite:wikipedia-saad-al-ghamdi-ar}{cite:wikidata-saad-al-ghamdi}{cite:wikipedia-saad-al-ghamdi-en}
+Ia lahir di Dammam pada 7 Agustus 1967, sesuai dengan 1 Jumada al-Awwal 1387 H, seperti yang disebutkan dalam artikel Arab, dan sesuai dengan Wikidata serta artikel Prancis; kotak artikel bahasa Inggris mencantumkan 19 Mei 1967, bertentangan dengan teksnya yang hanya menyebutkan tahun. Museum mencatat 7 Agustus 1967 dengan pernyataan ketidaksesuaian dalam log datanya. Ia mempelajari semua tingkat pendidikan di Dammam dan berpartisipasi di pusat musim panas, lingkaran hafalan Al-Qur'an, dan perpustakaan yang didedikasikan untuk mengembangkan keterampilan pemuda, terutama membaca dan melantun. Ia mulai bernyanyi di sekolah menengah pada tahun 1405 AH dan merekam rekaman lagu-lagu dammam pertama dan kedua. Di antara lagu-lagunya yang paling terkenal adalah "Our Lord of This World is Centuries" dan "Strangers," tetapi ia meninggalkan melantunkan pada awal kuliah pada tahun 1407 AH dan mendedikasikan dirinya untuk menghafal Al-Qur'an.{cite:wikipedia-saad-al-ghamdi-ar}{cite:wikidata-saad-al-ghamdi}{cite:wikipedia-saad-al-ghamdi-en}
 
-He graduated from Imam Mohammad ibn Saud Islamic University's College of Sharia in Al-Ahsa, where he was reviewing and mastering the Qur'an, and in 1990, at the age of twenty-two, he memorised the entire Qur'an. The Arabic article adds that he had begun nasheed singing in secondary school in 1405 AH, recorded the Dammam First and Second tapes, and left singing in his early university years, in 1407 AH, to devote himself to memorisation; in 1417 AH he received his ijaza with isnad in the recitation of Hafs from Asim.{cite:wikipedia-saad-al-ghamdi-en}{cite:wikipedia-saad-al-ghamdi-ar}
+Ia lulus dari Fakultas Syariah di Universitas Islam Imam Muhammad bin Saud di Al-Ahsa, dengan spesialisasi Dasar-dasar Agama, pada tahun 1410 H, dan pada tahun yang sama menyelesaikan hafalan seluruh Al-Qur'an.{cite:wikipedia-saad-al-ghamdi-ar}
 
-## Career and imamate
+## Al-Qur'an dan Imamate
 
-He worked as a teacher until 1995, then as an educational supervisor for Islamic education in Dammam until 2003; he currently works as the general supervisor of Muhammad Al-Fatih Private Schools in Dammam. The Arabic article adds that he is also general supervisor of the Imam al-Shatibi Centre for the Qur'an in Dammam and of the Manar al-Huda Centre for sharia and educational courses, and a member of Dammam's social committee.{cite:wikipedia-saad-al-ghamdi-en}{cite:wikipedia-saad-al-ghamdi-ar}
+Ia dipengaruhi oleh pembacaan Sheikh Marwan bin Abdul Rahman Al-Qadri, imam dan pengkhotbah Masjid Sheikh Ali Al-Majdoui di lingkungan Al-Badia, Dammam. Pada tahun 1411 H, ia memimpin umat dalam shalat Taraweeh, menandai awal kariernya dalam pembacaan. Ia menerbitkan publikasi pertama yang mencakup Surahs Al-Ahzab dan Az-Zumar. Ia memperoleh lisensi untuk rantai transmisi dalam narasi Haf dari Asim pada tahun 1417 H.{cite:wikipedia-saad-al-ghamdi-ar}
 
-He was influenced, the Arabic article says, by the recitation of Shaykh Marwan ibn Abd al-Rahman al-Qadiri, imam and khatib of the Shaykh Ali al-Majdu'i Mosque in Dammam's Al-Badi'a district, and in 1411 AH he led the people in Tarawih prayer — the beginning of his path in recitation — with his first release comprising Surat al-Ahzab and Surat al-Zumar. In Ramadan 1430 AH he led the Tarawih prayers, serving as guest imam, in the Prophet's Mosque. In 2012 he became imam of the Yousef bin Ahmed Kanoo Mosque in Dammam, while also leading prayers in several mosques in the United States, the United Kingdom, Austria, Kuwait and Bahrain.{cite:wikipedia-saad-al-ghamdi-ar}{cite:wikipedia-saad-al-ghamdi-en}
+Ia umumnya adalah imam Masjid Kano, dan ia memimpin shalat di berbagai masjid di negara-negara Teluk dan dunia, seperti Austria, Amerika, dan Inggris. Ia memimpin sebagai imam di Bahrain dan diundang untuk shalat di Masjid Agung Kuwait, namun keadaan menghalangi hal itu. Pada tahun 1430 H, sebuah dekret kerajaan dikeluarkan yang mengangkatnya sebagai imam peserta dalam shalat Taraweeh di Masjid Nabi.{cite:wikipedia-saad-al-ghamdi-ar}{cite:wikipedia-saad-al-ghamdi-en}
 
-## Works
+## Karyanya
 
-His recorded works include the murattal Qur'an issued in 1417 AH, versifications and editions connected with memorisation — the Nazm Hidayat al-Murtab of al-Sakhawi on the Qur'an's similar passages and the Alfiyya of al-Iraqi — a letter "To the People of the Qur'an", the Adhkar, al-Ruqya al-Shar'iyya, and the texts of al-Jazariyya and Tuhfat al-Atfal. He has also produced albums of Islamic nasheeds.{cite:wikipedia-saad-al-ghamdi-ar}{cite:wikipedia-saad-al-ghamdi-en}
+Ia bekerja di bidang pengajaran dari tahun 1411 hingga 1415 H, kemudian sebagai pengawas pendidikan untuk pendidikan Islam pada tahun 1416 H. Saat ini ia bekerja sebagai pengawas umum Sekolah Swasta Muhammad Al-Fateh di Dammam, pengawas umum Pusat Imam Al-Shatibi untuk Al-Qur'an di Dammam, dan pengawas umum Pusat Manar Al-Huda untuk Syariah dan Kursus Pendidikan. Ia adalah imam dan pengkhotbah Masjid Yusuf bin Ahmed Kanoo di Dammam serta anggota Komite Sosial di Dammam yang berafiliasi dengan Departemen Urusan Sosial.{cite:wikipedia-saad-al-ghamdi-ar}{cite:wikipedia-saad-al-ghamdi-en}
 
-## Faith record
+## Publikasinya
 
-The museum records his faith as unknown. The English article's infobox gives his jurisprudence as "Hanbali, Salafi", with no denomination field, unreferenced; the Arabic infobox gives his creed as Ahl al-Sunna wa-l-Jama'a with the fiqh field left empty; the Urdu and French articles name no school for him; Wikidata gives only Islam. No article text attests a school for him personally. One infobox tradition is not two independent attestations.{cite:wikipedia-saad-al-ghamdi-en}{cite:wikipedia-saad-al-ghamdi-ar}{cite:wikidata-saad-al-ghamdi}
+Di antara publikasinya: Al-Qur'an yang dibacakan dari Al-Qur'an, diterbitkan pada tahun 1417 H; puisi Hidayat al-Murtab, Ghayat al-Huffaz wa al-Talaba fi Tabyin Mutahashabih al-Kitab oleh Imam Ilm al-Din al-Sakhawi; puisi Alfiyyah al-Iraqi oleh al-Hafiz al-Iraqi; risalah 'Ila Ahl al-Qur'an'; al-Adhkar; al-Ruqyah al-Shari'ah; teks al-Jazariyya; dan teks Tuhfat al-Atla'l.{cite:wikipedia-saad-al-ghamdi-ar}
+
+## Register Iman
+
+Museum mencatat aliran pemikirannya sebagai tidak diketahui. Kotak artikel bahasa Inggris mencantumkan yurisprudensinya sebagai "Hanbali, Salafi" tanpa sekte atau referensi; kotak artikel Arab menyebutkan kredonya sebagai "Ahl al-Sunnah wa al-Jama'ah" sehingga bagian yurisprudensi kosong; artikel Urdu dan Prancis tidak menyebutnya sekolah; dan Wikidata hanya menyebutkan Islam. Tidak ada teks yang menamai sekolahnya sendiri. Jadi menyalin satu kotak bukanlah dua kesaksian independen.{cite:wikipedia-saad-al-ghamdi-ar}{cite:wikipedia-saad-al-ghamdi-en}{cite:wikidata-saad-al-ghamdi}
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

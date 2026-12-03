@@ -2,7 +2,8 @@
 id: person/saad-ibn-abi-burda
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/saad-ibn-abi-burda.md}
 ---
-## Summary
-Amir ibn Abi Musa Abd Allah ibn Qays, Sa'id ibn Abi Burda al-Ash'ari of Kufa. He narrated from his father, Anas ibn Malik and others, and Qatada, Abu Ishaq al-Shaybani and Shu'ba narrated from him. Ahmad called him firm in hadith and reliable; Ibn Hibban lists him among the reliable. Death 168 H as printed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13356}
+## Ringkasan
+Amir ibn Abi Musa Abdullah ibn Qays, Sa'id ibn Abi Burda al-Ash'ari al-Kufi, diceritakan dari ayahnya, Anas ibn Malik, Abu Wa'il, Abu Hafs, Ruba'i ibn Harash, dan dari beliau Qatadah, Abu Ishaq al-Shaybani, dan Shu'bah. Ahmad mengatakan bahwa ini sah dalam hadis, dan ia dapat dipercaya, dan Ibn Hibban menyebutkannya dalam laporan yang dapat dipercaya. (?-168 H). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13356}

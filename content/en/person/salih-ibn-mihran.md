@@ -2,15 +2,15 @@
 id: person/salih-ibn-mihran
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b90, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/391-392" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salih-ibn-mihran.md}
 ---
-## Summary
-Abu Sufyan Salih ibn Mihran, called al-Hakim, whose words were written down. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 668, sequence 669, on pages 391 and 392. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/391}
+## Ringkasan
+Abu Sufyan Salih ibn Mehran, juga dikenal sebagai Al-Hakim, menulis kata-katanya. Ia menulis biografinya [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesepuluh "[[work/hilyat-al-awliya|Ornamen para santo]]» (Biografi cetak 668) pada halaman 391 dan 392, urutan 669. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/391}
 
-## Scrupulousness and sayings
-Sulayman al-Shadhakuni said: I have not seen anyone more scrupulous than Abu Sufyan. Among his sayings: people should be certain they will not see joy in Islam; every craftsman works only with a tool, and the tool of Islam is knowledge; if you see a scholar who is not careful in his knowledge, you should not take from him. He said: the keys of the world were placed on the world and it did not open; then the keys of the hereafter were placed on it and it opened. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/391}
+## Kesalehan dan ucapannya
+Sulayman al-Shadhkuni berkata: Aku belum pernah melihat seseorang yang lebih saleh daripada Abu Sufyan. Di antara perkataannya adalah bahwa orang-orang yakin mereka tidak melihat kebahagiaan dalam Islam; bahwa setiap pengrajin hanya bekerja dengan mesin, dan alat Islam adalah pengetahuan. Jika kamu melihat seorang ulama tidak ragu dalam pengetahuannya, kamu tidak boleh mengambil darinya. Dia berkata: Kunci dunia ini diletakkan di atas dunia, tetapi tidak terbuka, maka aku meletakkan kunci akhirat di atasnya, dan kunci-kunci itu terbuka. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/391}
 
-## Right and foolish scrupulousness
-Muhammad ibn Asim relates from Abu Sufyan that scrupulousness is of two kinds, right and foolish. The right kind is to ask a man where he has come from, and he says from the market; the foolish kind is to ask and be told: from the mosque, God willing. He also said: every deed done for other than God is a sin on the one who does it; and sincerity is certainty. The scan breaks off at this point. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/391}
+## Kesalehan yang benar dan kesalehan yang bodoh
+Muhammad ibn Asim menceritakan dari Abu Sufyan bahwa 'Perang' berarti 'Kesalehan Sejati' dan 'Tuhan yang Bodoh.' Cara yang benar adalah bertanya kepada seseorang dari mana asalnya, dan dia menjawab dari pasar, dan 'Kesalehan bodoh' adalah bertanya dan dia berkata, 'Dari masjid, insya Allah.' Dia biasa berkata: Setiap tindakan yang dilakukan untuk selain Tuhan adalah dosa bagi yang melakukannya, dan ketulusan adalah kepastian. Laporan ini dipecahkan pada bagian pemindaian ini. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/391}

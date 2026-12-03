@@ -2,61 +2,62 @@
 id: person/saleh-al-maghamsi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/saleh-al-maghamsi.md}
 ---
-## Summary
-Saleh bin Awad al-Maghamsi is a Saudi scholar, preacher and Qur'an exegete, born on 17 November 1963, corresponding to 1 Rajab 1383 AH. He is known for his lessons in Qur'an interpretation at Quba Mosque in Medina, released in five albums under the title Ta'ammulat Qur'aniyya (Qur'anic Reflections), and for televised programmes in exegesis and preaching on several Arab channels. {cite:wikipedia-saleh-al-maghamsi-en} {cite:wikipedia-saleh-al-maghamsi-ar}
+## Ringkasan
+Saleh bin Awad Al-Maghamsi, seorang ulama, pengkhotbah, dan penafsir Al-Qur'an Saudi, lahir pada 17 November 1963, setara dengan 1 Rajab 1383 H. Ia dikenal atas pelajaran penafsiran Al-Qur'an di Masjid Quba di Madinah, yang dirilis dalam lima album berjudul "Refleksi Al-Qur'an," serta program televisinya tentang penafsiran dan khotbah di beberapa saluran Arab. {cite:wikipedia-saleh-al-maghamsi-en} {cite:wikipedia-saleh-al-maghamsi-ar}
 
-In February 2026 he was appointed by royal decree as an imam of the Prophet's Mosque, where he led his first Isha prayer on 21 February 2026, having served as imam and khatib of Quba Mosque from about 2006. {cite:wikipedia-saleh-al-maghamsi-en}
+Pada Februari 2026, ia diangkat melalui dekret kerajaan sebagai imam Masjid Nabi dan pemimpin para jamaah pada shalat Isha pertamanya di sana pada 21 Februari 2026, setelah menjadi imam dan pengkhotbah Masjid Quba sejak sekitar tahun 2006. {cite:wikipedia-saleh-al-maghamsi-en}
 
-## Early life and education
-Al-Maghamsi was born in the village of Khayf al-Huzami in Wadi al-Safra, in Badr Governorate west of Medina, then moved to Medina, living in the Bab al-Kawma quarter, and completed his primary, intermediate and secondary schooling there. {cite:wikipedia-saleh-al-maghamsi-ar}
+## Kehidupan Awal dan Pendidikan
+Al-Maghamsi lahir di desa Khaif Al-Hazami di Wadi Al-Safra, Gubernur Badr, barat Madinah. Ia kemudian pindah ke Madinah dan menetap di lingkungan Bab Al-Kouma, di mana ia menyelesaikan pendidikan dasar, menengah, dan menengah. {cite:wikipedia-saleh-al-maghamsi-ar}
 
-His university stage was at King Abdulaziz University, Medina branch, in the Department of Arabic Language and Islamic Studies, his study specialisation being Arabic language. {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
+Masa kuliahnya di King Abdulaziz University, cabang Madinah, di Departemen Bahasa Arab dan Studi Islam, dengan jurusan bahasa Arab. {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
 
-He studied under scholars including Atiyya Muhammad Salem and Abu Bakr al-Jaza'iri, and had opportunities to meet Ibn Uthaymin and a limited number of meetings with Ibn Baz. Muhammad al-Amin al-Shanqiti was his neighbour but died before Al-Maghamsi turned eleven, so he made up for it by devoting himself to al-Shanqiti's books. {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
+Ia belajar di bawah bimbingan ulama terkemuka termasuk Atiyah Muhammad Salim dan Abu Bakr al-Jaza'iri. Ia bertemu dengan Ibn Uthaymeen dan beberapa pertemuan dengan Ibn Baz. Muhammad al-Amin al-Shanqeeti adalah tetangganya dan meninggal, sedangkan al-Maghamsi belum genap sebelas tahun, sehingga ia mengimbanginya dengan mendedikasikan diri pada buku-bukunya. {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
 
-His kunya is Abu Hashim, after his eldest son. {cite:wikipedia-saleh-al-maghamsi-ar}
+Al-Maghamsi dikenal sebagai Abu Hashim, dinamai menurut putra sulungnya. {cite:wikipedia-saleh-al-maghamsi-ar}
 
-## Beginnings and career
-Al-Maghamsi first led prayers at the Al-Salam Mosque in Medina and remained its imam for twenty years. {cite:wikipedia-saleh-al-maghamsi-ar}
+## Awal Mula dan Karier
+Al-Maghamsi memimpin shalat pertama di Masjid Al-Salam di Madinah dan tetap menjadi imam selama dua puluh tahun. {cite:wikipedia-saleh-al-maghamsi-ar}
 
-He then held a sequence of posts, as his published biography and the assabile biography record them: educational supervisor in the Arabic Language Department of the Medina education directorate in 1992 (about 1991 in the other account); member of the Islamic Awareness Commission for Hajj about 1994; khatib at King Abdul Aziz Mosque in Medina in 1422 AH (about 2001); and member of the International Commission on Scientific Signs in the Qur'an and Sunna in 1426 AH (about 2005). {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
+Ia memegang beberapa posisi berturut-turut seperti yang disebutkan dalam biografi yang diterbitkannya dan situs web Al-Asabi: pengawas pendidikan di Departemen Bahasa Arab di Departemen Pendidikan Madinah pada tahun 1992 (dan sekitar tahun 1991 menurut catatan lain), anggota Komite Kesadaran Islam untuk Haji sekitar tahun 1994, penceramah di Masjid Raja Abdulaziz di Madinah pada tahun 1422 H (sekitar 2001), dan anggota Komisi Internasional untuk Mukjizat Ilmiah dalam Al-Quran dan Sunnah pada tahun 1426 H (sekitar 2005). {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
 
-He became imam of Quba Mosque about 2006 and remained in its imamate and khutba until March 2020. He was appointed official mufti for Saudi Television Channel 1 the following year, general manager of the Center for Research and Studies in Medina about 2010, and lecturer at the Superior Institute of Imams and Orators at Taibah University about 2011; he is also a faculty member of Taibah University's College of Education. {cite:wikipedia-saleh-al-maghamsi-en} {cite:wikipedia-saleh-al-maghamsi-ar}
+Ia menjadi imam Masjid Quba sekitar tahun 2006, tetap dalam imamnya dan berkhotbah hingga Maret 2020. Ia secara resmi diangkat sebagai mufti Saluran Pertama Saudi pada tahun berikutnya, kemudian direktur jenderal Pusat Riset dan Studi Madinah sekitar tahun 2010, dan menjadi dosen di Institut Tinggi Imam dan Pengkhotbah Universitas Taibah sekitar tahun 2011. Ia adalah anggota fakultas di Fakultas Pendidikan Universitas Taibah. {cite:wikipedia-saleh-al-maghamsi-en} {cite:wikipedia-saleh-al-maghamsi-ar}
 
-## Appointment to the Prophet's Mosque
-In February 2026 a royal decree appointed Al-Maghamsi an imam of the Prophet's Mosque in Medina, and he led the Isha prayer there for the first time on 21 February 2026, as the Saudi Gazette and The Times of India reported, according to the English article. {cite:wikipedia-saleh-al-maghamsi-en}
+## Pengangkatan di Masjid Nabi
+Pada Februari 2026, sebuah dekret kerajaan dikeluarkan yang mengangkat Al-Maghamsi sebagai Imam Masjid Nabi di Madinah dan sebagai pemimpin shalat Isha untuk pertama kalinya pada 21 Februari 2026, menurut artikel berbahasa Inggris oleh Saudi Gazette dan Times of India. {cite:wikipedia-saleh-al-maghamsi-en}
 
-## Programmes and works
-- **Ta'ammulat Qur'aniyya (Qur'anic Reflections)**: recordings of his weekly exegesis lesson at Quba Mosque, produced by Al-Faliheen recordings and released in five albums. {cite:wikipedia-saleh-al-maghamsi-ar}
-- **Mahasin al-Ta'wil (Pros of Interpretation)**: a weekly exegesis programme on Al-Majd Scientific channel. {cite:wikipedia-saleh-al-maghamsi-ar}
-- **Qutuf Daniya (Close Clusters)**: a televised monthly meeting on Al-Majd channel. {cite:wikipedia-saleh-al-maghamsi-ar}
-- **Majma' al-Bahrayn (Bahrain Complex)**: a series of thirteen half-hour episodes on Al-Majd Scientific channel. {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
-- **Al-Maqam al-Amin (The Secretary Place)**: on Qatar Television. {cite:wikipedia-saleh-al-maghamsi-ar}
-- **Ma'a al-Qur'an (With the Qur'an)**: on Saudi Television during Ramadan. {cite:wikipedia-saleh-al-maghamsi-ar}
-- **Al-'Urjun al-Qadim**: a live programme every Friday on Iqraa channel. {cite:wikipedia-saleh-al-maghamsi-ar}
-- **Al-Baqiyat al-Salihat**: a live programme every Saturday on Dubai TV. {cite:wikipedia-saleh-al-maghamsi-ar}
-- He also holds monthly classes in Jeddah, which the English article records with a "citation needed" flag. {cite:wikipedia-saleh-al-maghamsi-en}
+## Program dan Bisnis
+- **"Refleksi Al-Qur'an"**: Rekaman pelajaran Tafsir mingguan di Masjid Quba, diproduksi oleh rekaman Al-Falihin, dan lima album dirilis. {cite:wikipedia-saleh-al-maghamsi-ar}
+- **"Kebajikan Interpretasi"**: Program tentang Tafsir di Al-Majd Scientific Channel. {cite:wikipedia-saleh-al-maghamsi-ar}
+- **'Close Drops'**: Wawancara televisi bulanan di saluran publik Al-Majd. {cite:wikipedia-saleh-al-maghamsi-ar}
+- **"Bahrain Complex"**: Seri tiga belas episode di Al-Majd Scientific Channel. {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
+- **"Al-Maqam Al-Amin"**: Di TV Qatar. {cite:wikipedia-saleh-al-maghamsi-ar}
+- **"Dengan Al-Qur'an"**: Di televisi Saudi selama Ramadan. {cite:wikipedia-saleh-al-maghamsi-ar}
+- **'Old Arjun'**: Program langsung setiap Jumat di saluran Iqraa. {cite:wikipedia-saleh-al-maghamsi-ar}
+- **'The Righteous Ones'**: Program langsung setiap Sabtu di Dubai TV. {cite:wikipedia-saleh-al-maghamsi-ar}
+- Ia memiliki pelajaran bulanan di Jeddah, yang disebutkan dalam artikel bahasa Inggris dengan tag yang membutuhkan sumber. {cite:wikipedia-saleh-al-maghamsi-en}
 
-His official website is Al-Rasekhoon fi Al-Elm ("Steadfast in Knowledge"); according to the site, its name comes from a verse of the Qur'an, and it aims to explicate the meanings of the Qur'an without neglecting the Sunna. {cite:wikipedia-saleh-al-maghamsi-en}
+Situs resminya adalah "The Strongly Grounded in Knowledge," dan situs tersebut menyebutkan bahwa namanya diambil dari sebuah ayat dari Al-Quran, bertujuan untuk memperjelas makna Al-Qur'an tanpa mengabaikan Sunnah. {cite:wikipedia-saleh-al-maghamsi-en}
 
-## Positions and criticism
-This section sets out positions as reported in the sources. It is not a verdict by the museum.
+## Posisi dan Kritik
+Bagian ini harus dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
 
-**Closeness to King Salman.** Foreign Policy magazine, as the English article reports it, described Al-Maghamsi as having close connections with King Salman: the king had headed the supervisory board of the Medina research center Al-Maghamsi directed, sponsored and attended a large cultural festival the preacher organised a year after his controversial comments on bin Laden, and Al-Maghamsi advises two of the king's sons. {cite:wikipedia-saleh-al-maghamsi-en}
+**Kedekatannya dengan Raja Salman:** Menurut artikel berbahasa Inggris, majalah Foreign Policy menggambarkan Al-Maghamsi memiliki hubungan dekat dengan Raja Salman: Raja memimpin dewan pengawas City Research Center, yang dikelola oleh Al-Maghamsi. Setelah setahun komentar kontroversial tentang bin Laden, Raja mensponsori dan menghadiri festival budaya besar yang diselenggarakan oleh pendeta, dan Al-Maghamsi juga menjadi penasihat dua putra raja. {cite:wikipedia-saleh-al-maghamsi-en}
 
-**The bin Laden statement.** On 27 March 2012, on Qatar Television, Al-Maghamsi stated that although Osama bin Laden's organisation did great harm to the Muslim nation (umma), bin Laden "has more sanctity and honor than any infidel" — infidel being defined by him as "Jews, Christians, Zoroastrians, apostates, and atheists", as MEMRI's clip and the article record. {cite:wikipedia-saleh-al-maghamsi-en}
+**Kata-katanya tentang Bin Laden:** Pada 27 Maret 2012, Al-Maghamsi mengatakan di TV Qatar bahwa meskipun organisasi Osama bin Laden menyebabkan kerugian besar bagi bangsa Islam, bin Laden "lebih suci dan terhormat daripada kafir manapun," dan mendefinisikan kafir dalam kata-katanya termasuk Yahudi, Kristen, Majus, murtad, dan ateis, seperti yang dilaporkan oleh organisasi MEMRI dan artikel tersebut. {cite:wikipedia-saleh-al-maghamsi-en}
 
-**Other reported positions.** In the 2014 controversy over the face veil he said it is "always better to be modest", while admitting that not all scholars agree women must cover the face. In 2016 he stated that listening to music is not haram, and expressed the view that non-Muslims should be permitted to enter Mecca, as Al Arabiya English reported and the article carries. He has also said that taking care of historical mosques is an act of worship, not an unorthodox practice. {cite:wikipedia-saleh-al-maghamsi-en}
+**Pendapat lain yang dikutip:** Dalam perdebatan tahun 2014 tentang niqab, ia mengatakan bahwa ia "selalu lebih memilih perempuan untuk bersikap rendah hati," sambil mengakui bahwa tidak semua ulama sepakat tentang kewajiban menutupi wajah. Pada tahun 2016, ia mengatakan bahwa mendengarkan musik tidak dilarang dan menyatakan pendapatnya bahwa non-Muslim harus diizinkan masuk ke Mekah, seperti yang dilaporkan oleh "Al Arabiya English" dan artikel tersebut dikutip. Ia mengatakan bahwa merawat masjid bersejarah adalah tindakan ibadah dan agama, bukan inovasi. {cite:wikipedia-saleh-al-maghamsi-en}
 
 ## Personal life
-His kunya is Abu Hashim, after his eldest son; the museum publishes no family detail beyond what understanding his work requires. {cite:wikipedia-saleh-al-maghamsi-ar}
+Ia dijuluki Abu Hashim sesuai nama putra sulungnya, dan museum tidak akan menerbitkan lebih banyak detail keluarga daripada yang diperlukan untuk memahami karyanya. {cite:wikipedia-saleh-al-maghamsi-ar}
 
-## Reach and audience
-Al-Maghamsi became known for an accessible style of exegesis, and his lessons travelled from Quba Mosque — the first mosque founded in Islam — to many Arab and Gulf screens, until he became an imam of the Prophet's Mosque, among the most senior imamates in the Muslim world. {cite:wikipedia-saleh-al-maghamsi-en} {cite:wikipedia-saleh-al-maghamsi-ar}
+## Dampak dan Audiens
+Al-Maghamsi dikenal dengan gaya tafsirnya yang dekat dengan rakyat, dan pelajarannya berpindah dari Masjid Quba, masjid pertama yang didirikan dalam Islam, ke beberapa bahasa Arab dan layar sampul, hingga ia menjadi imam Masjid Nabi, salah satu jabatan tertinggi imam di dunia Islam. {cite:wikipedia-saleh-al-maghamsi-en} {cite:wikipedia-saleh-al-maghamsi-ar}
 
-His lectures and lessons are broadcast on the Al-Rasekhoon YouTube channel (@alrasekhoon), whose About states that it is run through the Al-Rasekhoon website, his official website, as the channel stood when checked on 25 October 2026. {cite:youtube-alrasekhoon}
+Kuliah dan pelajarannya disiarkan di saluran YouTube "Al-Rasikhun fi Al-Ilm" (@alrasekhoon), sebuah saluran di mana bagian "Tentang" menyatakan bahwa hal ini dikelola melalui situs web Al-Rasikhun fi Al-'Ilm, situs resminya, seperti yang muncul saat diperiksa pada 25 Oktober 2026. {cite:youtube-alrasekhoon}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
