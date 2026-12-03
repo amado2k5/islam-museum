@@ -2,11 +2,17 @@
 id: person/al-kawashi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-kawashi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-kawashi.md}
 ---
 ## Ringkasan
-Al-Kawashi, seorang tafsir, cendekiawan, pembaca, pertapa sejati, dan penduduk Benteng Mosul; ia unggul dalam pembacaan Al-Qur'an, tafsir, dan bahasa Arab, serta menulis tafsir besar dan minor. {cite:shadharat-dhahab p. 642-643}
+Muwaffaq al-Din al-Kawashi, Abu al-Abbas Ahmad ibn Yusuf ibn Hasan ibn Rafi' ibn Husayn al-Shaybani al-Mawsili al-Shafi'i, seorang penafsir, cendekiawan, pembaca, pengetahu, dan teladan. Garis keturunannya berasal dari Kawasha, sebuah benteng di Mosul. Ia disebutkan oleh Ibn al-Imad sebagai sosok yang telah meninggal pada tahun 680 H. {cite:shadharat-dhahab vol. 7 p. 638}
 
-## asketisme
-Al-Dhahabi berkata: Ia tiada tandingan dalam asketisme, kebenaran, pengabdian, kejujuran, dan ketekunan. Ia dikunjungi oleh penguasa, tetapi mereka yang di bawahnya tidak peduli pada mereka, tidak mendukung, dan tidak menerima apa pun dari mereka. Ia memiliki wahyu spiritual dan mukjizat. Ibn Kharuf al-Mawsili dan lainnya mempelajari bacaan Al-Qur'an darinya. {cite:shadharat-dhahab p. 642-643}
+## Pencarian Ilmu Pengetahuan
+Ia lahir di Kawasha pada tahun 591 H dan terlibat dalam pengetahuan, unggul dalam pembacaan Al-Qur'an, tafsir, bahasa Arab, dan kebajikan. Ia datang ke Damaskus, belajar di bawah bimbingan Al-Sakhawi dan lainnya, melakukan ziarah, mengunjungi Yerusalem, kembali ke kampung halamannya, dan beribadah. {cite:shadharat-dhahab vol. 7 p. 638}
+
+## Asketismenya dan klasifikasinya
+Al-Dhahabi berkata: Ia tiada tandingan, tiada tanding, asketik, benar, rajin, jujur, dan rajin. Penguasa dan orang-orang di bawahnya akan mengunjunginya, tetapi ia tidak peduli pada mereka, tidak membela mereka, dan tidak menerima apa pun dari mereka. Ia memiliki wahyu dan mukjizat. {cite:shadharat-dhahab vol. 7 p. 638} Ia terluka sekitar sepuluh tahun sebelum kematiannya, menulis tafsir besar dan kecil, serta mempelajari bacaan darinya oleh Muhammad ibn Ali ibn Kharuf al-Mawsili dan lainnya. {cite:shadharat-dhahab vol. 7 p. 638}
+
+## Kematiannya
+Ia meninggal pada tanggal tujuh belas Jumada al-Akhirah. {cite:shadharat-dhahab vol. 7 p. 638}
