@@ -2,12 +2,13 @@
 id: event/georgians-sack-dvin-599
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/georgians-sack-dvin-599.md}
 ---
 ## Overview
-In 599 AH the Georgians took the city of Dvin in Azerbaijan, plundered it and killed many of its people, according to Ibn al-Athir. {cite:kamil-ibn-al-athir p.283-284}
+Pada tahun 599 H, orang Georgia merebut kota Dovin di Azerbaijan, menjarahnya, dan membunuh banyak penduduknya, menurut Ibn al-Athir. {cite:kamil-ibn-al-athir p.283-284}
 
-## Background of the siege
-The city and the land of Azerbaijan belonged to the prince [[person/abu-bakr-ibn-al-pahlawan|Abu Bakr ibn al-Pahlawan]]. Ibn al-Athir describes him as occupied with drinking night and day, paying no attention to his subjects. The inhabitants cried out to him for help many times, and he did not help them. {cite:kamil-ibn-al-athir p.283-284}
+## Latar belakang pengepungan
+Kota dan tanah Azerbaijan milik sang pangeran [[person/abu-bakr-ibn-al-pahlawan|Abu Bakr ibn al-Bahlwan]]. Ibn al-Athir menggambarkannya sibuk minum siang dan malam, tanpa peduli pada rakyatnya. Penduduk berkali-kali memanggilnya untuk minta tolong, tetapi dia tidak membantu mereka. {cite:kamil-ibn-al-athir p.283-284}
 
-When the siege dragged on, the people of Dvin weakened, and the Georgians took them by force with the sword. Ibn al-Athir says that what he was told of the killing and the captivity makes the skin shudder. {cite:kamil-ibn-al-athir p.283-284}
+Ketika pengepungan berlanjut, sebuah bangsa tersembunyi melemah, dan orang Georgia mengambil mereka dengan paksa menggunakan pedang. Ibn al-Athir mengatakan bahwa apa yang dikatakan kepadanya tentang pembunuhan dan penahanan membuat kulitnya gemetar. {cite:kamil-ibn-al-athir p.283-284}

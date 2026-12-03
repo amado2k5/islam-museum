@@ -2,16 +2,17 @@
 id: event/ibn-ubayy-separate-camp-and-withdrawal
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-ubayy-separate-camp-and-withdrawal.md}
 ---
-## Summary
-Abdullah ibn Ubayy pitched his own camp separately below the Prophet's camp toward Dhubab — by their claim, no smaller of the two camps; when the Prophet marched, Ibn Ubayy stayed behind him among "the hypocrites and the people of doubt" who stayed behind. {cite:ibn-hisham-saqqa 4/162}
+## Ringkasan
+Abdullah ibn Abi menyerang pasukannya dengan tajam di bawah pasukan Nabi seperti lalat, dan menurut klaim mereka, dia bukan yang terkecil di antara para prajurit; ketika Nabi berangkat, Ibn Ubayy mengikutinya di antara mereka yang tertinggal di antara 'munafik dan orang yang ragu.' {cite:ibn-hisham-saqqa 4/162}
 
-## The account
-Abdullah ibn Ubayy pitched his camp separately below the Prophet's, toward Dhubab — by their claim no smaller of the two camps. {cite:ibn-hisham-saqqa 4/162}
+## The Novel
+Abdullah ibn Ubayy menyerang pasukannya satu per satu, seperti lalat, dan mereka mengklaim ia bukan yang terkecil di antara dua prajurit itu. {cite:ibn-hisham-saqqa 4/162}
 
-When the Prophet marched, Abdullah ibn Ubayy stayed behind him among the hypocrites and the people of doubt who stayed behind, in Ibn Ishaq's description. {cite:ibn-hisham-saqqa 4/162}
+Ketika Nabi berangkat, Abdullah ibn Ubayy mengikuti beliau di antara para munafik dan orang-orang yang ragu, menurut deskripsi Ibn Ishaq. {cite:ibn-hisham-saqqa 4/162}
 
 ## Markers of weakness and doubt
-- Ibn Ishaq says "by their claim" about the size of Ibn Ubayy's camp — a marker of weak transmission (p. 162).
-- Describing those who stayed behind as "the hypocrites and the people of doubt" is Ibn Ishaq's wording; it is attributed to him.
+- Ibn Ishaq berkata: 'Dalam apa yang mereka klaim' dalam volume pasukan Ibn Abi; sebuah ungkapan perawat (hlm. 162).
+- Deskripsi tentang orang terbelakang sebagai 'munafik dan orang yang ragu' dikaitkan dengan Ibn Ishaq; itu dikaitkan dengan dia.

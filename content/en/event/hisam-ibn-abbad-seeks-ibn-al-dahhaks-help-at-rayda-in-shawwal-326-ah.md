@@ -1,12 +1,13 @@
 ---
-id: "event/hisam-ibn-abbad-seeks-ibn-al-dahhaks-help-at-rayda-in-shawwal-326-ah"
+id: event/hisam-ibn-abbad-seeks-ibn-al-dahhaks-help-at-rayda-in-shawwal-326-ah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/hisam-ibn-abbad-seeks-ibn-al-dahhaks-help-at-rayda-in-shawwal-326-ah.md}
 ---
 
 ## Overview
-Hisam ibn Abbad al-Akili goes to Ibn al-Dahhak at Rayda to seek his help against al-Qasim ibn Ahmad and Banu Sa'd. A Hamdan force goes with him on Wednesday, eight days before the end of Shawwal, and they reach al-Hasan ibn Ahmad and the Akil.
+Hussam ibn Abbad al-Ukaili pergi kepada Ibn al-Dahhak di al-Raydah untuk meminta bantuannya melawan al-Qasim ibn Ahmad dan Banu Sa'd. Pasukan dari al-Hamdan menemaninya pada hari Rabu, delapan hari sebelum akhir Shawwal, dan mencapai al-Hasan ibn Ahmad dan al-Aqil.
 
 ## Detail
-The book says Hisam ibn Abbad al-Akili went to Ibn al-Dahhak at Rayda to ask his help against al-Qasim ibn Ahmad and against the Banu Sa'd. He set out with a Hamdan force on Wednesday, eight days before the end of Shawwal, and reached al-Hasan ibn Ahmad and the Akil, and they made it appear that he had come to make peace.
+Kitab ini menyebutkan bahwa Hussam ibn Abbad al-Ukaili pergi kepada Ibn al-Dahk di al-Raydah untuk meminta bantuannya melawan al-Qasim ibn Ahmad dan Banu Sa'd. Ia berangkat dengan pasukan dari Hamdan pada hari Rabu, delapan hari sebelum akhir Shawwal, dan mencapai al-Hasan ibn Ahmad dan al-Aqil, seolah-olah ia datang untuk memperbaikinya sekarang.

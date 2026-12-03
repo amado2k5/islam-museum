@@ -2,14 +2,15 @@
 id: event/if-only-opens-shaytans-door
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/if-only-opens-shaytans-door.md}
 ---
 
 ## The story
-Muslim relates from Abu Hurayra that the Prophet said: the strong faithful believer is better and dearer to God than the weak believer, and in all things good; be eager for what benefits you, seek Allah s help and do not be helpless; if something befalls you do not say "if only I had done such and such" but say "Allah decreed and did what He willed" — for "if only" opens the shaytan s work {cite:sahih-muslim} [[passage/muslim-2664|Muslim 2664]].
+Seorang Muslim menceritakan dari Abu Huraira bahwa Nabi berkata: Orang yang kuat beriman lebih baik dan lebih dikasihi Allah daripada orang yang lemah, dan dalam segala hal baik; tunggu apa yang menguntungkanmu, carilah pertolongan Allah, dan jangan putus asa; jika sesuatu terjadi padamu, jangan berkata, "Seandainya aku melakukan ini dan itu," tetapi katakanlah, "Allah telah mengeluarkan dan melakukan apa yang dikehendaki" — karena "andai saja" akan membuka pekerjaan Setan. {cite:sahih-muslim} [[passage/muslim-2664|Muslim 2664]].
 
-## The meaning
-In this hadith, regret over what has passed expressed with "if only" is of the kind of whispering the shaytan opens; patience and contentment with Allah s decree are the recourse {cite:sahih-muslim}.
+## Makna
+Dalam diskusi ini, penyesalan atas apa yang telah ia ungkapkan sebagai "andai saja" adalah jenis bisikan yang dibuka oleh Setan; kesabaran dan kepuasan dengan sumbernya adalah tempat perlindungan {cite:sahih-muslim}.
 
 ## Notes
-From the qadar hadiths of Sahih Muslim; the Jinn & Devils Browser shows it in the devils section {cite:sahih-muslim}.
+Dari hadits predestinasi dalam Sahih Muslim; browser Jin dan Iblis menampilkan ini di bagian Iblis. {cite:sahih-muslim}.
