@@ -2,10 +2,18 @@
 id: person/al-barzanji-jafar
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-barzanji-jafar.md}
+translators: ["Claude Haiku 5.5 translator subagent (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-4-translate, source: "translated from content/ar/person/al-barzanji-jafar.md" }
+status: { review: published }
 ---
 ## Ringkasan
-Ja'far ibn Hasan ibn Abdul Karim al-Barzanji adalah seorang ulama Sufi dari keluarga al-Barzanji al-Sayyid di Madinah. Ensiklopedia menggambarkan keluarga ini dikenal karena pengetahuan dan kebenarannya. Ia lahir pada tahun 1128 H (1716 M) dan meninggal pada 1177 H (1763 M). {cite:mawsuat-a3lam-ulama-adaba}
+Ja'far bin Hasan bin Abdul Karim al-Barzanji, seorang ulama sufi dari keluarga sayyid Barzanji di Madinah. Ensiklopedia menggambarkan keluarga ini dikenal karena ilmu dan kesalehan. Ia lahir tahun 1128 H (1716 M) dan wafat tahun 1177 H (1763 M). {cite:mawsuat-a3lam-ulama-adaba}
 
-Berasal dari satu sumber, jadi Anda membutuhkan sumber kedua. Dan detail biografinya memerlukan sumber tambahan.
+Tahun kelahirannya bersumber dari satu sumber saja; diperlukan sumber kedua.
+
+## Menurut az-Zirikli: al-A'lam
+Dalam al-A'lam, az-Zirikli mencatat Ja'far bin Hasan bin Abdul Karim, Zain al-'Abidin al-Barzanji, menetapkan wafatnya pada tahun 1177 H (1764 M) tanpa menyebut tahun kelahirannya, dan menyebutnya sebagai ulama Madinah yang menjadi mufti Syafi'iyah di sana. {cite:al-aalam vol. 2 p. 123}
+
+Di antara kitabnya, sebagaimana ia sebutkan: «Qishshat al-mawlid an-nabawi» dan «Qishshat al-mi'raj» (keduanya tercetak), «al-Bar' al-'ajil bi-ijabat asy-Syaikh Muhammad Ghafil», «al-Jana ad-dani fi manaqib asy-Syaikh Abd al-Qadir al-Jilani» (tercetak), «Jaliyat al-karb bi-ashab sayyid al-'ajam wa-l-'arab», sebuah risalah tentang nama-nama orang yang ikut perang Badar dan Uhud, «an-Nafh al-farji fi fath al-jatha ji» (naskah di azh-Zhahiriyah, nomor 8724, dengan judul sebagaimana tercetak), dan «Iltiqat az-zahr min nata'ij ar-rihlah wa-s-safar» (naskah di Dar al-Kutub, koleksi Taimur). {cite:al-aalam vol. 2 p. 123}
+
+Dalam catatan kakinya ia merujuk kepada «Silk ad-durar» (2: 9), «Adab al-lughah» (3: 311), «Idhah al-maknun» (1: 176), «Hadiyyat al-'arifin» (1: 255), dan naskah-naskah azh-Zhahiriyah. {cite:al-aalam vol. 2 p. 123}

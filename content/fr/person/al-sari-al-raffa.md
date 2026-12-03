@@ -2,19 +2,17 @@
 id: person/al-sari-al-raffa
 lang: fr
 source_lang: en
-translation_of: ar@311b38ea6368e38ae299610141d51ad9b37a9ff6
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-14
-  source: content/en/person/al-sari-al-raffa.md and localized fields from data/person/al-sari-al-raffa.yaml
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-6-translate, source: "al-Zirikli, al-A'lam (extracted text)" }
+status: { review: published }
 ---
-## Présentation
-Al-Sari ibn Ahmad ibn al-Sari al-Kindi, Abu al-Hasan, connu sous le nom d'al-Sari al-Raffa (« le récré  »), était un poète et un littérateur de Mossoul. Dans sa jeunesse, il a réparé et brodé des vêtements dans une boutique là-bas, ce qui lui a valu son nom ; quand son verset a mûri, il est allé à Sayf al-Dawla à Alep, l'a loué et est resté avec lui pendant un certain temps, puis a déménagé à Bagdad après la mort du prince et a fait l'éloge d'un groupe de vizirs et notables. {cite:al-aalam v.3 p.81}
+## Résumé
+Al-Sari ibn Ahmad ibn al-Sari al-Kindi, Abu al-Hasan, connu sous le nom d'al-Sari al-Raffa' (« le raccommodeur »), était un poète et homme de lettres de Mossoul. Dans sa jeunesse, il raccommodait et brodait des vêtements dans une boutique de la ville, ce qui lui valut son surnom ; lorsque sa poésie fut parvenue à maturité, il se rendit auprès de Sayf al-Dawla à Alep, le loua et séjourna quelque temps à sa cour, puis, après la mort du prince, gagna Bagdad, où il fit l'éloge de plusieurs vizirs et notables. {cite:al-aalam v.3 p.81}
 
-Sa poésie s'est bien vendue jusqu'à ce que les deux frères Khalidi, Muhammad et Sa'id fils de Hashim, l'aient pris dans une allumette volante qui l'a chassé des salons des grands ; Son monde s'est rétréci et il a été forcé de travailler en warraqa, copiant et vendant ses propres vers et copiant pour d'autres contre rémunération, et il est mort à Bagdad en 366 de l’hégire (976 de notre ère). Il était doux de phrase et doué dans la comparaison et la description ; ses œuvres comprennent son diwan et al-Muhibb wa-l-Mahbub wa-l-Mashmum wa-l-Mashrub. {cite:al-aalam v.3 p.81}
+Sa poésie se vendit bien, jusqu'à ce que les deux frères Khalidi, Muhammad et Sa'id, fils de Hashim, s'en prennent à lui dans des joutes satiriques qui l'éloignèrent des salons des grands. Sa situation se restreignit et il fut contraint de travailler comme warraq : il copiait et vendait sa propre poésie et copiait pour autrui contre salaire. Il mourut à Bagdad en 366 AH (976 CE). Il était doux de style et habile dans les comparaisons et les descriptions ; ses œuvres comprennent son diwan et « al-Muhibb wa-l-Mahbub wa-l-Mashmum wa-l-Mashrub ». {cite:al-aalam v.3 p.81}
 
-## Dans al-Fihrist d'Ibn al-Nadim
-Al-Sari al-Raffa, le poète, voisin d'Abu'l-Hasan Ali ibn Isa al-Rummani au marché de la soif, qui l'invitait à s'asseoir, à converser et à l'appeler au mu'tazilisme - al-Sari lui-même inclinant au chiisme. {cite:fihrist-ibn-al-nadim p. 530}
+## Dans le « Fihrist » d'Ibn al-Nadim
+Al-Sari al-Raffa', poète, voisin d'Abu al-Hasan Ali ibn Isa al-Rummani au marché d'al-Atash ; celui-ci l'invitait à s'asseoir, à converser avec lui et l'appelait au mu'tazilisme, tandis qu'al-Sari penchait lui-même vers le chiisme. {cite:fihrist-ibn-al-nadim p. 530}
+
+## Chez al-Zirikli : suite
+Al-Zirikli ajoute qu'al-Sari tomba dans les dettes et mourut à Bagdad dans cet état, et qu'il n'avait ni allure imposante ni apparence remarquable. Il décrit son diwan comme imprimé et « al-Muhibb wa-l-Mahbub wa-l-Mashmum wa-l-Mashrub » comme un manuscrit. {cite:al-aalam vol. 3 p. 81}

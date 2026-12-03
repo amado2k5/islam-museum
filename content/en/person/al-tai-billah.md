@@ -3,6 +3,7 @@ id: person/al-tai-billah
 lang: en
 source_lang: ar
 translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+provenance: { generated_by: "Claude Code subagent (prose-gaps person) from rented-server draft", model: claude-sonnet-5-5, run: prose-gaps-vast-3, source: "al-Zirikli, al-A'lam (extracted text)" }
 ---
 ## Overview
 Al-Ta'i' billah Abu Bakr Abd al-Karim ibn al-Muti', an Abbasid caliph from 363 to 381 AH. {cite:tarikh-khulafa-minhaj-1434 p.624}
@@ -17,5 +18,10 @@ Al-Dhahabi, as al-Suyuti quotes him, said that al-Muti' and his son were weak un
 
 The sources differ on the name of his mother and on whether he was the son of al-Muti' or of al-Mustakfi. This needs an additional source.
 
-## His kunya
-His kunya is given in two ways. Al-Suyuti has Abu Bakr {cite:tarikh-khulafa-minhaj-1434 p.624}; al-Zirikli calls him Abu al-Fadl, gives his name as Abd al-Karim ibn al-Fadl al-Muti' li-Llah ibn al-Muqtadir, and his years as 317-393 AH (929-1003 CE) {cite:al-aalam vol. 4 p. 53-54}. This page keeps Abu Bakr as al-Suyuti's form and reports al-Zirikli's as his.
+## In al-Zirikli: his entry in al-A'lam
+In al-A'lam, al-Zirikli gives his name as Abd al-Karim ibn al-Fadl al-Muti' li-llah ibn al-Muqtadir, the Abbasid, Abu al-Fadl, al-Ta'i' li-llah, dates him 317-393 AH (929-1003 CE), and counts him among the Abbasid caliphs in Iraq in the days of their weakness; he was born in Baghdad, and his father al-Muti' stepped down in his favour in 363 AH. {cite:al-aalam vol. 4 p. 53-54} He says strife arose in his days between the Buyid Adud al-Dawla and the emir Bakhtiyar; Bakhtiyar was killed in 367 AH, Adud al-Dawla died in 372 AH, and his son Baha' al-Dawla succeeded him and took charge of the realm. {cite:al-aalam vol. 4 p. 53-54}
+
+He says Baha' al-Dawla seized al-Ta'i' in 381 AH, confined him in his house, had witnesses attest his deposition and plundered the caliphal palace, and that al-Ta'i' remained a prisoner until he died. {cite:al-aalam vol. 4 p. 53-54} He describes him as strongly built, bold and generous, with some sharpness of temper, and notes that al-Sharif al-Radi composed a poem lamenting him. {cite:al-aalam vol. 4 p. 53-54}
+
+## In al-Zirikli: Ibn Dihya's account in the footnote
+In a footnote al-Zirikli lists his sources, among them Ibn Dihya's al-Nibras (p. 124), which says that al-Ta'i' appointed Persian viziers, among them Abu al-Hasan Ali ibn Muhammad ibn Ja'far al-Isbahani and Isa ibn Marwan the Christian, who made light of the law and leaned to astrology and the doctrine of nature; so he was deposed and thrown from the throne, Baha' al-Dawla al-Daylami pulling him as he held out his hand to give him a petition, in his house at the place of the Nizamiyya Dirasa. {cite:al-aalam vol. 4 p. 53-54} This is Ibn Dihya's account as al-Zirikli quotes it.
