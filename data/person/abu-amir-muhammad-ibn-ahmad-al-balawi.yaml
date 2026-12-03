@@ -6,7 +6,7 @@ names:
 gender: male
 roles: [vizier, poet]
 traditions: [sunni]
-died: { edtf: "1164", hijri: "0559", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1164", hijri: "0559", calendar: julian, precision: year, status: tradition, note: "al-Zirikli, al-A'lam vol. 5 p. 318, also gives 559 AH (1164 CE).", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
   ar: "وزير وكاتب أندلسي من أهل العلم، وصاحب الشعر."
   en: "An Andalusian vizier and secretary, a man of learning and a poet."
@@ -20,8 +20,8 @@ themes: [literature]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [andalus-europe]
 story_roles:
-  - { role: official, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+  - { role: official, status: tradition, note: "al-Zirikli, al-A'lam vol. 5 p. 318, also gives 559 AH (1164 CE).", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3

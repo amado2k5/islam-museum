@@ -20,7 +20,8 @@ wings: [people]
 died:
   hijri: "0328"
   calendar: julian
-sources: [source/tabaqat-shafiiyya-subki]
+sources: [source/tabaqat-shafiiyya-subki, source/shadharat-dhahab]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 Medium)" }
 relations:
   - { type: lived_in, target: place/taif, note: "Place association from the person's nisba/name ⁦(الثقفي)⁩; denotes association, not proven residence.", sources: [source/tabaqat-shafiiyya-subki], confidence: low }
+  - { type: died_in, target: place/nishapur, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 4 p. 151: buried in the cemetery of Qurr at Nishapur.", sources: [source/shadharat-dhahab], confidence: high }
