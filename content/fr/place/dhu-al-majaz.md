@@ -2,20 +2,24 @@
 id: place/dhu-al-majaz
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/dhu-al-majaz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/dhu-al-majaz.md}
 ---
-## Vue d'ensemble
-Le marché de Dhu al-Majaz était l'un des plus réputés des Arabes. Il se tenait durant les mois sacrés, au même titre [[place/ukaz|qu'Ukaz]], [[place/majanna|Majanna]] et d'autres, car la sécurité nécessaire au commerce faisait défaut dans la péninsule en dehors de ces périodes. {cite:mubarakpuri-raheeq p.46}. Voir [[concept/economic-condition-jahiliyya|la section sur la situation économique de la période préislamique]].
+
+## Résumé
+Dhu al-Majaz est l'un des marchés arabes célèbres qui se tenait autrefois pendant les mois saints avec [[place/ukaz|Okaz]] و [[place/majanna|Aimant]] et d'autres, car la sécurité requise pour le commerce n'est disponible sur l'île que pendant ces mois-là {cite:mubarakpuri-raheeq p.46}. Lihat [[concept/economic-condition-jahiliyya|Situation économique]].
 
 ## Ce qui n'est pas mentionné ici
-L'emplacement du marché près d'Arafat, ainsi que les récits des chroniqueurs concernant les événements qui s'y sont déroulés, n'ont pas encore été ajoutés.
+L'emplacement du marché près d'Arafat et ce que les sources d'information mentionnent à son sujet n'ont pas encore été annoncés.
 
 ## Pour les jeunes visiteurs
-Dhu al-Majaz était un ancien marché près de La Mecque, où les Arabes se rassemblaient pendant la saison du pèlerinage.
+Dhu al-Majaz est un vieux marché près de La Mecque où les Arabes se rassemblent pendant la saison du Hajj.
 
-## Dans le Mu'jam al-buldan de Yaqut
-Yaqut enregistre al-Majaz avec un fatha et un zay final : on dit jaztu al-tariq — jawaz, mijaz, jawz — et al-Majaz signifie le lieu, tout comme al-Majaza. Dhu al-Majaz est un site de marché à 'Arafa du côté de Kabkab, à droite de l'imam, un farsakh de 'Arafa, tenu dans la Jahiliyya pendant huit jours ; al-Asma'i fait de Dhu al-Majaz une eau à la base du Kabkab appartenant à Hudhayl, derrière 'Arafa. Il cite les versets de Hassan ibn Thabit s'adressant à Abu Sufyan dans l'affaire d'Abu Uzayhir, et les lignes d'al-Mutawakkil al-Laythi « car les beautés de Dhu al-Majaz sont des traces dans la vallée de La Mecque, leur alliance est ancienne ». Al-Majaz est également un endroit proche de Yanbu et d'al-Qusayba. {cite:mujam-al-buldan-sader-1995 5 p.55}
+## Dans Mu'jam al-buldan de Yaqut
+Yaqut mentionne « al-Majaz » avec fatha, terminant par zāy : on dit : « J'ai rendu le chemin praticable, métaphoriquement, et permis. » La métaphore est à la fois un lieu et une métaphore ; Dhu al-Majaz est la place de marché à Arafat, près du Kabkab à droite de l'Imam, un farsakh d'Arafat, qui resta debout pendant huit jours à l'ère préislamique. Al-Asma'i dit que cette métaphore est l'eau de l'origine du Kabkab et appartient à Dhayl derrière Arafat. Dans cette métaphore, il cite des versets de Hassan ibn Thabit adressés à Abu Sufyan au sujet d'Abu Azizhar, ainsi que des versets d'al-Mutawakkil al-Laythi : « Pour la femme de Dhi al-Majaz, il y a une image dans le ventre de La Mecque dont les temps anciens y sont repartis. » Al-Majaz est également un lieu proche de Yanbu et d'al-Qusaybah. {cite:mujam-al-buldan-sader-1995 5 p.55}
 
 ## L'identification du musée
-Le Dhu al-Majaz de Yaqut est la foire Jahiliyya près d'Arafa, à un farsakh de là, qui se tient pendant huit jours — la même foire que le document mentionne avec Ukaz et Majanna ; son emplacement et l'eau de Hudhayl au pied de Kabkab correspondent au marché lui-même, tandis que son deuxième Majaz près de Yanbu est un autre endroit sans rapport avec le document.
+La métaphore selon Yaqut est le marché préislamique d'Arafat, un farsakh qui dure huit jours. Il s'agit d'un marché aux cartes préparé avec Ukaz et Majnah ; Yaqut le décrit comme le lieu et l'eau du Kabkab Hudhayl, qui correspond au marché lui-même, et la métaphore près de Yanbu est un autre lieu sans lien avec la carte.
+
+## Dans l'Encyclopédie du contenu islamique
+Cette carte introduit cette métaphore comme un lieu où il y avait un marché pour les Arabes à l'est de La Mecque, près d'Arafat. La carte mentionne que c'était l'un des marchés arabes de l'ère préislamique où se rassemblaient des caravanes de marchands pendant la saison du Hajj, et que c'était un peuple qui se déplaçait de Kabbak vers l'ouest jusqu'à la vallée d'Arna. Le Prophète avait l'habitude de le visiter alternativement de la première date de Dhu al-Hijjah jusqu'au huitième jour pour introduire l'islam aux tribus {cite:islamenc 103/5364}.

@@ -2,8 +2,8 @@
 id: place/bahr-al-zulumat
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/bahr-al-zulumat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/bahr-al-zulumat.md}
 ---
-## Vue d'ensemble
-La Mer des Ténèbres (l'océan qui entoure l'ouest d'al-Andalus) : l'océan situé à l'ouest d'al-Andalus et de la Bretagne. L'auteur rapporte que ses marées suivent des heures fixes du jour et de la nuit, et il explique cela par le mouvement du vent et du soleil, phénomène dont les peuples du Maghreb ont été témoins. {cite:nuzhat-al-mushtaq-2002 p.93}.
+## Résumé
+Mer des Ténèbres (la mer entourant l'Andalousie occidentale) : La mer entourant l'Andalousie occidentale et les terres d'Angleterre. L'auteur mentionne que les marées y suivent certains moments jour et nuit, ce qui est associé à des vents forts accompagnés du soleil, et que le peuple du Maghreb en a été témoin {cite:nuzhat-al-mushtaq-2002 p.93}.

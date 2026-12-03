@@ -2,14 +2,25 @@
 id: place/farghana
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/farghana.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/farghana.md}
 ---
-## Vue d'ensemble
-La Perghana est une région située au-delà du fleuve (Transoxiane), sur le Syr-Daria. Salih ibn Muslim al-Bahili y conquit Kasan, Awrasht, Sukhr et Akhsikat, sa vieille ville. Nasr ibn Sayyar faisait partie de son armée. {cite:futuh-buldan-maarif-1407}
+## Résumé
+Fergana est une région de l'autre côté de la rivière Seyhun. Saleh ibn Muslim al-Bahili conquit Kasan, Orsht, Sakhr et Akhsket, ses anciennes cités, et Nasr ibn Sayyar faisait partie de son armée. {cite:futuh-buldan-maarif-1407}
 
-## Dans le Mu'jam al-buldan de Yaqut
-Yaqut décrit Farghana avec fatha puis sukun, un ghayn pointillé et un nun après l'alif : une ville et une vaste kura au-delà du fleuve, jouxtant les terres du Turkestan, dans un coin du côté de Khaytal, vers le soleil levant, à droite du voyageur se dirigeant vers le pays des Turcs ; riche en biens, éloignée du rustaq, elle aurait jadis compté quarante minbars ; cinquante farsakhs la séparent de Samarcande, et Khujanda fait partie de sa province. Il donne la longitude, la latitude et les ascendants de Ptolémée, puis dit que les montagnes qui s'étendent entre elle et les Turcs portent des vignes, des noix, des pommes et toutes sortes de fruits, des roses, des violettes et des herbes, en libre accès, sans propriétaire ni interdiction – tout comme les pistaches de ses montagnes et d'une grande partie de la Transoxiane sont libres, contrairement à toute autre région. Al-Istakhri affirme que Farghana désigne toute la région, englobant ses villes et villages, sa qasaba Akhsikath, et qu'il n'existe aucun village au-delà du fleuve plus étendu que Farghana, les limites d'un seul village s'étirant parfois jusqu'à la taille d'une scène. Dans son ouvrage, Ibn al-Faqih décrit la construction de ce village par Anushirwan, son installation d'un habitant de chaque foyer et son nom par Azharkhana, « de chaque maison ». Farghana est également considéré comme un village du Fars. {cite:mujam-al-buldan-sader-1995 4 p.253-254}
+## Dans le livre Al-Farghani
+Al-Farghani mentionnait Fergana comme l'un des pays de la quatrième région, après Khujand, Ashurusana, et avant Samarcande {cite:farghani-elements-astronomy p. 93}. L'auteur le décrit comme « al-Farghani » dans le titre de l'édition latine {cite:farghani-elements-astronomy p. 5}.
+
+## Des pages 389 à 549 : Notes de bas de page de Julius
+Dans son commentaire sur la quatrième région, Julius mentionne que Fergana est la terre natale de l'auteur, la reliant aux descriptions de ses villes : Andijan et Ahsikte, qui contiennent du pétrole, de l'or, de l'argent et des minéraux turquoise. {cite:farghani-elements-astronomy p. 411} {cite:farghani-elements-astronomy p. 412}
+
+Julius défendit Al-Farghani contre Abu al-Fida, qui considérait Fergana comme plus honorable que la région, et estimait que la faute incombait à la version d'Abu al-Fida, et non aux autres. {cite:farghani-elements-astronomy p. 413}
+
+## Des pages 201 à 388 : notes de bas de page de Golius
+Julius cite Abu al-Fida et Yaqut selon lesquels Fergana est une ville et une région de Sogdia, dont al-Ferghani est associé à son pays {cite:farghani-elements-astronomy p. 245}.
+
+## Dans Mu'jam al-buldan de Yaqut
+Yaqut mentionne « Fergana » avec fatha, puis sukun, et « gīn » d'après alif nun : une ville et une grande ville de l'autre côté du fleuve, adjacente au territoire turkestanistan, à l'angle du côté du Haitl, sur la droite du soleil levant, à droite des Turcs. On dit que cette ville est riche en bonté, vaste dans le Rastak, et qu'elle compte quarante chaires, avec cinquante farsakh entre cette ville et Samarcande. Sa province est Khujanda ; Ptolémée mentionne sa longueur, sa largeur et ses maisons astronomiques, et dit que dans les montagnes qui s'étendent parmi les Turcs on trouve des raisins, des noix, des pommes, tous les fruits, des roses, des violettes et divers types de vents. Cette région est autorisée sans propriétaires ni obstacles, et dans les montagnes et de nombreuses montagnes de l'autre côté du fleuve, on trouve des pistaches que l'on ne trouve pas dans d'autres villes. Al-Istakhri a déclaré : Farghana est le nom de la région, vaste et répartie dans ses villes, villages et petites villes. Seuls quelques villages de l'autre côté de la rivière s'appellent Farghana, et peut-être que ce village a atteint un certain stade. Dans le livre d'Ibn al-Faqih, Anushirwan l'a construit et déplacé de chaque foyer et l'a nommé Azhar Khan, ce qui signifie venir de chaque foyer. On dit aussi que Farghana est l'un des villages de Perse. {cite:mujam-al-buldan-sader-1995 4 p.253-254}
 
 ## L'identification du musée
-La Farghana mentionnée par Yaqut correspond à la région transoxanienne du document, dont il cite la qasaba Akhsikath d'après al-Istakhri (Khujanda se trouve dans sa province ; le village du même nom dans le Fars est un autre lieu). La distance de cinquante farsakhs jusqu'à Samarcande est celle indiquée dans le document ; selon le document lui-même, la distance est d'environ 418,9 km, un calcul effectué par un musée plutôt que provenant d'une source.
+Fergana Yaqut est la région de l'autre côté de la rivière sur la carte, et sa kasbah est Akhasikth, selon le rapport d'al-Istakhri (et Khujanda vient de sa province, tandis que le village persan de Fergana se trouve ailleurs) ; et cinquante farsakh entre cette région et Samarcande est le numéro imprimé. Au point de la carte, la distance est d'environ 418,9 km de Samarcande, ce qui est un registre muséal, pas le numéro de source.

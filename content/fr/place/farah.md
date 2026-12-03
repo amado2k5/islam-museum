@@ -2,11 +2,11 @@
 id: place/farah
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/farah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/farah.md}
 ---
 ## Vue d'ensemble
-Farah est une ville plus grande que Qarnayn, comptant une soixantaine de villages et riche en palmiers et en fruits. Elle se situe à trois étapes de Jazza et est traversée par une rivière qui irrigue la plupart de ses quartiers. {cite:nuzhat-al-mushtaq-2002 p.457}
+Farah est une ville plus grande que deux cornes, composée d'environ soixante villages, de nombreux palmiers et de fruits abondants. La ville est située en trois phases de Jazza, et une rivière la traverse et irrigue la majeure partie de son territoire. {cite:nuzhat-al-mushtaq-2002 p.457}
 
-## Dans le Mu'jam al-Buldan de Yaqut
-Yaqut prononce le nom Farah avec une fatha sur le fa et le ra, et un ha pur à la fin. Il décrit une grande ville des districts du Sijistan. Elle possède un rustaq de plus de soixante villages et un grand fleuve enjambé par un pont. {cite:mujam-al-buldan-sader-1995 4 p.259} Il la situe sur la droite d'un voyageur se rendant du Sijistan au Khorasan. {cite:mujam-al-buldan-sader-1995 4 p.259}
+## Dans Mu'jam al-Buldan de Yaqut
+On dit que Yaqut est un nom plein de joie avec les conquêtes d'Alpha, Ra et Naqi à la fin, représentant une grande ville dans la région du Sigistan. La ville possède un désert comprenant plus de soixante villages et une grande rivière traversée par un pont. {cite:mujam-al-buldan-sader-1995 4 p.259} Il le plaça du côté droit d'un voyageur se rendant de Sigistan vers le Khorasan. {cite:mujam-al-buldan-sader-1995 4 p.259}

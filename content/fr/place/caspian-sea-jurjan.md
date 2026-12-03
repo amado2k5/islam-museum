@@ -2,8 +2,22 @@
 id: place/caspian-sea-jurjan
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/caspian-sea-jurjan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/caspian-sea-jurjan.md}
 ---
-## Vue d'ensemble
-La mer de Jurjan et Daylam, qui est la mer Caspienne : une mer fermée, non reliée à d’autres mers, dans laquelle se jettent de nombreux fleuves et sources. Elle est bordée à l’est par le Ghuzz, au nord par les Khazars, à l’ouest par l’Azerbaïdjan et le Daylam, et au sud par le Tabaristan. Sa longueur est d’environ mille milles et sa largeur d’environ six cent cinquante milles, selon al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p.12}
+
+## Résumé
+La mer de Jurjan et Daylam est une mer isolée, reliée à aucune des mers déjà mentionnées ; de nombreuses rivières et sources sans cesse s'y jettent. Sa longueur du côté khazare jusqu'à la source d'Alham est de mille miles, et sa largeur du côté de Jurjan jusqu'à l'embouchure de la rivière Ithal est de six cent cinquante miles.
+
+## Localisation et contexte
+Il apparaît dans Nuzhat al-Mushtaq dans le chapitre sur les mers ; il est entouré à l'est par la terre des Aghz, au nord par la terre des Khazars, à l'ouest par les terres de l'Azerbaïdjan et du Daylam, et au sud par la terre du Tabaristan — la mer que les sources nomment la mer Caspienne.
+
+## Dans les textes
+Al-Idrisi écrit : « Quant à la mer de Jurjan et de Daylam, c'est une mer coupée, reliée à rien des mers mentionnées ; de nombreuses rivières et sources sans cesse s'y jettent ; elle rejoint à l'est la terre des Aghz, à la côte nord la terre des Khazars, à l'ouest les terres de l'Azerbaïdjan et de Daylam, et à la partie sud la terre du Tabaristan ; sa longueur du côté khazar jusqu'à la source d'Alham est de mille miles, et sa largeur depuis le flanc Jurjan jusqu'au site de la rivière Ithal est de six cent cinquante miles » {cite:nuzhat-al-mushtaq-2002 p. 12}.
+
+## Notes de conservation
+- Source : Nuzhat al-Mushtaq, édition 2002 du Caire, texte OCR du scan ; les numéros de page sont des indices de scan.
+- Un chiffre errant « 15 » à l'intérieur de la phrase est inexpliqué.
+- « al-Aghaz » est tel que scanné (le document indique Aghz) ; « al-Hazar » apparaît dans le texte où le résumé anglais du récit indique Khazar — les deux orthographes figurent dans la source elle-même.
+- Le document identifie la mer avec la mer Caspienne à des coordonnées approximatives.
