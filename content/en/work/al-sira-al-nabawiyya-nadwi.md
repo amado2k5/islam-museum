@@ -2,31 +2,31 @@
 id: work/al-sira-al-nabawiyya-nadwi
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker K), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
-status: { review: published }
-provenance: { generated_by: "Claude Code (OCR-harvest worker K)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "al-Sira al-Nabawiyya, ed. al-Ghawri, Dar Ibn Kathir 2004, pp. 4–12, 41–49, 174–176, 749–766" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-sira-al-nabawiyya-nadwi.md}
 ---
-## Summary
-*Al-Sira al-Nabawiyya* is [[person/abu-al-hasan-ali-nadwi|Abu al-Hasan 'Ali al-Hasani al-Nadwi]]'s biography of the Prophet. It was first published in 1397 AH/1977 CE by Dar al-Shuruq in Jeddah, went through further printings with additions in the author's lifetime, and was translated into Urdu, Hindi, English, Turkish and Indonesian. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 42} The author's biography dates its composition to 1976. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 31}
+## Ringkasan
+Buku "Biografi Nabi" [[person/abu-al-hasan-ali-nadwi|Abu al-Hasan Ali al-Hasani al-Nadwi]] Dalam biografi Nabi, edisi pertamanya diterbitkan pada tahun 1397 H / 1977 M oleh Dar Al-Shorouq di Jeddah. Edisi dan penambahannya berlanjut selama masa hidup penulis, dan diterjemahkan ke dalam bahasa Urdu, Hindi, Inggris, Turki, dan Indonesia. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 42} Biografi penulis menyatakan bahwa karya ini ditulis pada tahun 1976. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 31}
 
-## The author's aim
-- In the preface to the first edition al-Nadwi says the Sira was the first school he learned in as a child. He learned it in his family's home and from what he read in Urdu, then in Arabic from Ibn Hisham's Sira and [[person/ibn-qayyim-al-jawziyya|Ibn al-Qayyim]]'s Zad al-Ma'ad. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 44-45}
-- He says he felt the need for a biography written in a modern, scholarly style. It would rest on the earliest sources of the Sira, agree with the Qur'an and sound Sunna, and avoid the encyclopaedic manner that piles up information without criticism. It would not imitate modern trends or defer to the orientalists' writings, and would treat the Sira as that of a prophet sent by God, "not the life of one great man among others". {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 45-46}
-- He wants reason and feeling to stand side by side: scholarship should not come at the cost of love and faith, nor feeling at the cost of the needs of reason. The book should serve non-Muslims as well as Muslims. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 46-47}
-- He holds that a student of the Sira must know the "world-wide Jahiliyya" of the sixth century CE and the state of Arabia, Mecca, Yathrib and the neighbouring empires. He says he first gathered that material from European works for his book Madha Khasira al-'Alam bi-Inhitat al-Muslimin?. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 47-49}
+## Tujuan Penulis
+- Al-Nadwi mengatakan dalam pengantar edisi pertama bahwa biografi adalah sekolah pertama yang ia pelajari sejak usia muda, dalam suasana keluarganya, dan dengan apa yang ia baca dalam bahasa Urdu, kemudian dalam bahasa Arab dalam biografi Ibn Hisham dan 'Zad al-Ma'ad' oleh [[person/ibn-qayyim-al-jawziyya|Ibn al-Qayyim]]. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 44-45}
+- Ia mengatakan ia merasa perlu biografi dengan gaya ilmiah modern, berdasarkan sumber-sumber biografi awal, sesuai dengan apa yang ada dalam Al-Qur'an dan Sunnah otentik, bukan ditulis dalam gaya ensiklopedis yang mengumpulkan informasi tanpa kritik. Ia menginginkannya tanpa meniru tren modern atau tunduk pada tulisan para orientalis, berdasarkan biografi nabi yang dikirim oleh Tuhan — "bukan biografi besar di antara para tokoh." {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 45-46}
+- Ia percaya bahwa akal dan emosi harus bersatu, sehingga penelitian ilmiah tidak boleh mengorbankan cinta dan iman, dan emosi tidak boleh mengorbankan kebutuhan intelektual, dan harus cocok untuk non-Muslim seperti halnya bagi Muslim. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 46-47}
+- Ia percaya bahwa seorang sarjana biografi harus mengetahui 'ketidaktahuan global' abad keenam Masehi, serta kondisi Semenanjung Arab, Mekah, Yathrib, dan negara-negara tetangga. Ia menyebutkan bahwa ia pertama kali mengumpulkan materi untuk bukunya 'What Did the World Lost to the Decline of the Muslims?' dari referensi Eropa. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 47-49}
 
-## Structure
-The book has seven chapters: {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 749-766}
-1. **Introduction to the Sira**: the religions of the sixth century (Judaism, Christianity, Zoroastrianism, Buddhism, Brahmanism and Arab paganism); the empires (Byzantium, Sasanian Iran, India and Europe); Arabia; Quraysh, Qusayy and the Banu Hashim; [[event/year-of-the-elephant-and-birth|the Elephant]]; and Mecca at the time of the mission, with its buildings, trade and offices.
-2. **From birth to the mission**: lineage, nursing and guardianship, the story of Bahira, the marriage to Khadija, the rebuilding of the Ka'ba, and [[event/hilf-al-fudul|Hilf al-Fudul]].
-3. **The Meccan period**: the cave of Hira' and revelation, the first Muslims, the public call, persecution, the emigration to Abyssinia, the boycott in the valley, al-Ta'if, the Night Journey and Ascension, and the Prophet's approach to the tribes.
-4. **The emigration to Medina**: the Ansar's conversion, the two pledges of 'Aqaba and the character of Yathrib.
-5. **The Medinan period**: from the Hijra to the Prophet's death.
-6. **Character and qualities**.
-7. **What the Muhammadan mission gave humanity, and its universal gifts**.
+## Konstruksinya
+Buku ini disusun dalam tujuh bab: {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 749-766}
+1. **Pengantar Biografi**: Agama-agama di Abad Keenam (Yudaisme, Kristen, Magianisme, Buddhisme, Brahminisme, dan Jahiliyyah Arab), negara-negara (Romawi, Persia, India, Eropa), Semenanjung Arab, Quraisy, Qusai, Banu Hashim, dan [[event/year-of-the-elephant-and-birth|Insiden Gajah]], dan Mekah pada masa Kenabian dalam pembangunan, perdagangan, dan posisinya.
+2. **Dari Kelahiran hingga Kenabian**: Garis keturunan, menyusui, perwalian, kisah Bahira, pernikahan dengan Khadijah, pembangunan Ka'bah, dan [[event/hilf-al-fudul|Hilf al-Fudul]].
+3. **Perjanjian Mekah**: Gua Hira, wahyu, yang awal, seruan publik, kerugian, migrasi ke Abyssinia, boikot di lembah, Taif, Isra dan Mi'raj, dan Nabi memperkenalkan dirinya kepada suku-suku.
+4. **Migrasi ke Madinah**: Islam Ansar, Ikrar Aqaba, dan Karakteristik Yathrib.
+5. **Perjanjian Medinan**: Dari Migrasi ke Kematian.
+6. **Moral dan Kebajikan**.
+7. **Kebajikan Misi Muhammadan atas Kemanusiaan dan Hibah Globalnya**.
 
-## An example of its method
-On [[event/hilf-al-fudul|Hilf al-Fudul]] he tells the story from Ibn Kathir's Sira. A man of Zubayd sold goods to al-'As ibn Wa'il, who withheld his due, and men met in the house of 'Abd Allah ibn Jud'an and pledged to stand with the wronged. He then quotes the Prophet's saying that he had witnessed this pact. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 174} He adds his own reading: the pact was prompted not by one man's case but by unease at the disorder after the Fijar war, and by the need for security and for protecting strangers and traders. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 175} The editor's note gives the views on the name and weakens the report "I witnessed no pact of Quraysh except the pact of the Mutayyabun". {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 174-175}
+## Contoh metodenya
+dalam [[event/hilf-al-fudul|Hilf al-Fudul]] Kisah ini diceritakan dari biografi Ibn Kathir: Seorang pria dari Zabid menjual barang kepada Al-As ibn Wa'il, tetapi haknya ditahan. Orang-orang di rumah Abdullah ibn Jud'an mengontrak untuk mendukung yang tertindas, lalu ia menyebutkan pernyataan Nabi bahwa ia menyaksikan sumpah tersebut. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 174} Ia kemudian menambahkan bacaannya sendiri: Motivasi aliansi ini bukanlah insiden individu, melainkan kekhawatiran tentang kekacauan setelah perang orang jahat dan kebutuhan akan keamanan serta perlindungan bagi orang asing dan pedagang. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 175} Catatan pinggir editor menyebutkan alasan nama tersebut, dan narasi "Saya tidak menyaksikan sumpah Quraisy kecuali belas kasihan dari yang baik." {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 174-175}
 
-## This edition
-This is the Dar Ibn Kathir edition (Damascus and Beirut; 12th printing, the house's 3rd, 1425 AH/2004 CE), edited and annotated by Sayyid 'Abd al-Majid al-Ghawri. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 2} {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 4} The editor says he added the author's additions from the Lucknow printing of the Academy of Islamic Research (1416 AH/1995 CE), checked the text against its sources, traced the reports and glossed rare words. He also added 41 coloured maps, an introduction by 'Imad al-Din Khalil written for the seventh printing, a biography of the author, tables of campaigns from al-Mansurpuri's Rahmat lil-'Alamin, and indexes. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 6-7}
+## Buletin Ini
+Ibn Kathir Publishing House di Damaskus dan Beirut (Edisi Kedua Belas dan Ketiga, 1425 H/2004 M), disunting dan diberi anotasi oleh Sayyid Abdul Majid Al-Ghouri. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 2} {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 4} Editor mengatakan ia menambahkan tambahan penulis dalam edisi Akademi Ilmiah Islam di Lakhnu (1416 H / 1995 M), meninjau teks berdasarkan sumbernya, mengambil hadits, dan menjelaskan bagian anehnya. Ia menambahkan 41 peta berwarna, pengantar oleh Imad al-Din Khalil yang ditulis untuk edisi ketujuh, biografi penulis, tabel pertempuran dan ekspedisi dari 'Mercy to the Worlds' oleh Al-Mansur Fuuri, serta indeks. {cite:al-sira-al-nabawiyya-nadwi-ibn-kathir-2004 p. 6-7}

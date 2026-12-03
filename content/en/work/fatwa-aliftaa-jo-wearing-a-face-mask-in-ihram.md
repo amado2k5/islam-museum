@@ -2,21 +2,22 @@
 id: work/fatwa-aliftaa-jo-wearing-a-face-mask-in-ihram
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-aliftaa-jo-wearing-a-face-mask-in-ihram.md}
 ---
 
-## Summary
+## Ringkasan
 
-A question about wearing a face mask in ihram, in which [[group/general-iftaa-department-jordan|Jordan's General Iftaa Department]] answered that a man wearing a face mask in ihram commits a prohibited act that in principle requires a compensatory offering (fidya), but if the authorities require masks because of epidemics, men and women may wear them with no sin and no fidya. {cite:aliftaa-jo fatwa 3762}
+Sebuah pertanyaan tentang memakai topeng untuk mahram, jawabnya [[group/general-iftaa-department-jordan|Departemen Fatwa Jenderal Yordania]] bahwa memakai masker selama Ihram awalnya dilarang untuk penebusan fidya, tetapi jika otoritas resmi mewajibkan orang di Ihram memakainya karena wabah, maka masker diperbolehkan untuk pria dan wanita, dan tidak ada dosa atau fidya. {cite:aliftaa-jo fatwa 3762}
 
 ## The question
 
-The questioner asked whether a pilgrim in ihram for hajj or umrah may wear a face mask, and what this requires of him. {cite:aliftaa-jo fatwa 3762}
+Penanya bertanya apakah diperbolehkan bagi seseorang dalam Iharm selama Haji atau Umrah untuk mengenakan masker, dan apa yang diwajibkan darinya? {cite:aliftaa-jo fatwa 3762}
 
 ## The answer
 
-The Department answered that in principle a woman in ihram may not cover her face, while a man may cover his face with something not normally considered a fitted garment, citing a hadith narrated by [[person/al-bukhari|al-Bukhari]] on the garments a pilgrim avoids, including that a woman in ihram should not wear a face veil or gloves, and quoting [[person/al-nawawi|al-Nawawi]] in [[work/matn-al-idah-fi-al-manasik|Matn al-Idah fi al-Manasik]] (p. 45) that covering parts other than the head with a wrap or cloak is not forbidden, only garments made to fit the body or one of its limbs. {cite:aliftaa-jo fatwa 3762} It said that a man placing a mask over his face in ihram is in principle a prohibited act requiring fidya, since it is a garment covering part of the body; but if the authorities compel pilgrims to wear masks because of epidemics or similar reasons, it is permitted for men and women without fidya or sin, relying on Sharh al-Muqaddima al-Hadramiyya (p. 666) on what is permitted out of need and what is done under compulsion. {cite:aliftaa-jo fatwa 3762} It concluded that following these instructions is better than breaking them and exposing oneself and others to the risk of infection. {cite:aliftaa-jo fatwa 3762}
+Pengadilan menjawab bahwa defaultnya adalah dilarang bagi wanita dalam ihram untuk menutupi wajahnya, dan pria diperbolehkan menutupi wajahnya dengan cara yang biasanya tidak dianggap sebagai pakaian yang dijahit, mengutip sebuah hadits yang diceritakan oleh [[person/al-bukhari|Al-Bukhari]] Mengenai pakaian yang dihindari oleh mahram, dan dari sini adalah bahwa wanita di Ihram tidak boleh mengenakan niqab atau sarung tangan, dan dilaporkan dari [[person/al-nawawi|Nuklir]] dalam [[work/matn-al-idah-fi-al-manasik|Teks klarifikasi dalam ritual]] (hal.45) Penutupan selain kepala tidak dilarang ditutupi dengan izar atau jubah, melainkan pakaian yang dikenakan sesuai ukuran tubuh atau bagian tubuh dilarang. {cite:aliftaa-jo fatwa 3762} Dia mengatakan bahwa pria mengenakan masker di wajahnya selama Ihram adalah hal yang dilarang dan fidya pada awalnya wajib karena itu adalah pakaian yang menutupi sebagian tubuh. Namun, jika otoritas resmi memaksa ihram memakainya akibat epidemi dan sejenisnya, maka diperbolehkan bagi pria dan wanita tanpa fidya atau dosa. Dia mengandalkan penjelasan Al-Muqaddimah Al-Hadrami (hal. 666) mengenai apa yang diperbolehkan karena kebutuhan dan apa yang dilakukan dengan paksaan. {cite:aliftaa-jo fatwa 3762} Kesimpulan tersebut menyimpulkan bahwa kepatuhan terhadap instruksi ini lebih penting daripada melanggarnya dan mengekspos diri serta orang lain terhadap risiko infeksi. {cite:aliftaa-jo fatwa 3762}
 
 ## About this record
 
-Jordan's General Iftaa Department published this fatwa on aliftaa.jo as no. 3762, dated 11 April 2023. {cite:aliftaa-jo fatwa 3762} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.
+Departemen Fatwa Umum Yordania mempublikasikan fatwa ini di situs webnya aliftaa.jo nomor 3762 pada 11 April 2023. {cite:aliftaa-jo fatwa 3762} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.

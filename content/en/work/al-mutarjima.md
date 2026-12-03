@@ -2,10 +2,11 @@
 id: work/al-mutarjima
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-mutarjima.md}
 ---
-## Overview
-The novel by Leila Aboulela (1999): Sammar, a Sudanese widow in London and Aberdeenshire, between her faith and her orientalist friend Rae, between one prayer and another. {cite:wikidata}
+## Ringkasan
+Novel 'Layla Abu Laila' (1999); janda Sudan Samar di London dan Aberdeenshire antara imannya dan teman orientalisnya, antara dua doa dan dua doa. {cite:wikidata}
 
-## Legacy
-The first novel in English to make a Sudanese Muslim woman a spiritual centre rather than an ethnographic subject; Aboulela founded a new Arab-English voice. {cite:wikidata}
+## Dampak
+Novel pertama dalam bahasa Inggris yang menempatkan seorang wanita Muslim Sudan di pusat spiritual, bukan tema etnografi; Abu Laila membangun suara Arab-Inggris yang baru. {cite:wikidata}

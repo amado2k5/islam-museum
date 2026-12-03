@@ -2,10 +2,11 @@
 id: work/azazil
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/azazil.md}
 ---
-## Overview
-The novel by Youssef Ziedan (2008), winner of the Arabic Booker: the scrolls of the monk Hiba in upper Egypt in the fifth century, between the Christianity of Alexandria and the remnants of ancient deities. {cite:wikidata}
+## Ringkasan
+Novel karya Yusuf Zidan (2008), pemenang Booker Arab; Perbudakan Biksu Hiba di Mesir Hulu pada abad ke-5 M antara Kekristenan Alexandria dan sisa-sisa berhala kuno. {cite:wikidata}
 
-## Legacy
-It caused wide church controversy in Egypt and is among the best-selling Arabic novels; it was temporarily banned in some countries and translated into more than thirty languages. {cite:wikidata}
+## Dampak
+Novel ini memicu kontroversi gerejawi yang luas di Mesir dan menjadi salah satu novel Arab terlaris; novel ini sempat dilarang sementara di beberapa negara dan kemudian diterjemahkan ke dalam lebih dari tiga puluh bahasa. {cite:wikidata}

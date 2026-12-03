@@ -2,21 +2,22 @@
 id: work/fatwa-aliftaa-jo-shaving-and-cutting-nails-while-in-janaba
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-aliftaa-jo-shaving-and-cutting-nails-while-in-janaba.md}
 ---
 
-## Summary
+## Ringkasan
 
-A question about shaving body hair and cutting nails while in a state of major ritual impurity, in which [[group/general-iftaa-department-jordan|Jordan's General Iftaa Department]] answered that it is recommended for such a person not to remove anything from his body until after the ritual bath, citing Shafi'i works. {cite:aliftaa-jo fatwa 4526}
+Sebuah pertanyaan tentang mencukur rambut tubuh dan memotong kuku bagi mereka yang sedang dalam keadaan berantakan, jawabnya [[group/general-iftaa-department-jordan|Departemen Fatwa Jenderal Yordania]] bahwa dianjurkan agar janabah tidak mengeluarkan apa pun dari tubuhnya kecuali setelah ghusl, menurut kitab-kitab syafi'i. {cite:aliftaa-jo fatwa 4526}
 
 ## The question
 
-The questioner asked: what is the ruling on shaving body hair and cutting nails for a person in a state of major ritual impurity (janaba)? {cite:aliftaa-jo fatwa 4526}
+Penanya bertanya: Apa aturan tentang mencukur rambut tubuh dan memotong kuku bagi seseorang yang mengalami ketidakmurnian ritual besar? {cite:aliftaa-jo fatwa 4526}
 
 ## The answer
 
-The Department answered that it is recommended for a person in a state of janaba not to remove anything from his body until after the ritual bath, quoting Bushra al-Karim bi-Sharh Masa'il al-Ta'lim (p. 135) that this is recommended for such a person because the parts return to him in the hereafter and so return in a state of impurity as a rebuke to him, after which all but the original parts fall away from him, and that it is said every hair will demand its purification. {cite:aliftaa-jo fatwa 4526} It quoted al-Shibramallisi's gloss on [[work/nihayat-al-muhtaj|Nihayat al-Muhtaj]] (2/341) that a person who wishes to combine shaving and bathing on Friday while in a state of impurity should delay the shaving until after the bath, so that the bath removes the trace of impurity from the hair. {cite:aliftaa-jo fatwa 4526}
+Departemen menjawab bahwa dianjurkan agar seorang janabah tidak mengambil apa pun dari tubuhnya kecuali setelah ghusl, dan mengutip Bushra al-Karim dalam Sharh Masa'il al-Ta'leem (hlm. 135) bahwa ini direkomendasikan untuk janabah karena bagian-bagian tersebut kembali kepadanya di akhirat, sehingga dia kembali sebagai janabah untuk menangisi dirinya, lalu semua bagian asli dihilangkan. Dikatakan bahwa setiap helai rambut menuntut janabah (kemurnian ritual utama). {cite:aliftaa-jo fatwa 4526} Buku ini mengutip dari catatan pinggir Al-Shabramlsi pada [[work/nihayat-al-muhtaj|Akhir dari yang membutuhkan]] (2/341) Bahwa siapa pun yang ingin menggabungkan cukur dan ghusl pada hari Jumat harus menunda pencukuran demi ghusl jika dia berada dalam kondisi kotoran ritual besar, sehingga ghusl menghilangkan efeknya pada rambut. {cite:aliftaa-jo fatwa 4526}
 
 ## About this record
 
-Jordan's General Iftaa Department published this fatwa on aliftaa.jo as no. 4526, dated 2 November 2026, in the category of the ritual bath, as a short fatwa. {cite:aliftaa-jo fatwa 4526} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.
+Departemen Fatwa Jenderal Yordania menerbitkan fatwa ini di situs webnya aliftaa.jo nomor 4526 tertanggal 2 November 2026, dalam kategori ghusl, dan ini adalah fatwa singkat. {cite:aliftaa-jo fatwa 4526} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.

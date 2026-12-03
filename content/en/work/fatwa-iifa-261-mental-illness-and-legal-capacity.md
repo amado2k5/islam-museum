@@ -2,25 +2,26 @@
 id: work/fatwa-iifa-261-mental-illness-and-legal-capacity
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-iifa-261-mental-illness-and-legal-capacity.md}
 ---
 
-## Summary
+## Ringkasan
 
-A collective resolution of the [[group/international-islamic-fiqh-academy|International Islamic Fiqh Academy]] defining legal capacity and mental illness, resolving that the default is that an adult mentally ill person is responsible for his acts unless a competent authority establishes otherwise, dividing mental illnesses by their effect on capacity into those that remove it, diminish it or leave it unaffected, and assigning the assessment of that effect to psychiatrists and the ruling on it to the courts. {cite:iifa resolution 261}
+keputusan kolektif [[group/international-islamic-fiqh-academy|Akademi Fiqh Islam Internasional]] Ia mendefinisikan kapasitas dan penyakit mental, serta memutuskan bahwa tanggung jawab pasien psikiatri dewasa atas tindakannya kecuali dibuktikan sebaliknya oleh otoritas yang berwenang. Ia mengklasifikasikan penyakit psikiatri berdasarkan dampaknya terhadap kapasitas sebagai hilang, berkurang, dan tidak efektif, menyerahkan penilaian dampaknya kepada psikiater dan yudikatif. {cite:iifa resolution 261}
 
-## The subject
+## Subjek
 
-The Academy's council, meeting at its twenty-sixth session in Doha, considered the effect of mental illness on legal capacity in Islamic law. {cite:iifa resolution 261}
+Dewan Akademi, yang bersidang pada sidang kedua puluh enam di Doha, membahas dampak penyakit mental terhadap kelayakan dalam hukum Islam. {cite:iifa resolution 261}
 
-## What the Academy resolved
+## Apa yang diputuskan oleh Dewan
 
-The Academy defined legal capacity (ahliyya) as a person's fitness to bear the lawful rights and duties that are his and upon him, and for the acts issuing from him to be valid; it is of two kinds, capacity to bear obligations and capacity to act, the latter resting on the ability to understand the law, which is by reason, and the ability to act on it, which is by the body. {cite:iifa resolution 261} It defined mental illnesses as groups of concurrent, clinically significant symptoms that affect a person's perception, behaviour or emotions and cause weakness or disturbance in his functioning at the personal, family, professional or social level. {cite:iifa resolution 261}
+Akademi mendefinisikan kapasitas sebagai otoritas seseorang untuk memenuhi hak sah mereka dan keabsahan tindakannya. Ada dua jenis: kapasitas kewajiban dan kapasitas untuk bertindak. Kapasitas untuk melakukan berkaitan dengan kemampuan memahami ucapan dengan pikiran dan kemampuan untuk bertindak saat berbicara secara fisik. {cite:iifa resolution 261} Gangguan psikiatri didefinisikan sebagai serangkaian gejala dari sebuah sindrom dengan signifikansi klinis yang memengaruhi kognisi, perilaku, atau emosi seseorang, sehingga menyebabkan kelemahan atau disfungsi dalam fungsi pribadi, keluarga, profesional, atau sosial. {cite:iifa resolution 261}
 
-It resolved that the default is that an adult mentally ill person of full capacity is fully responsible for his acts unless an accredited competent authority establishes otherwise, and that specialists divide mental illnesses, according to their established effect on perception, discernment and will, into three kinds: illnesses that remove capacity, illnesses that diminish it, and illnesses that do not affect it. {cite:iifa resolution 261} It made the criterion for identifying a mental illness and the extent of its effect on capacity the degree of its effect on perception, discernment, understanding and sound decision-making, a specialist matter entrusted to psychiatrists and those in their position; a mentally ill person loses the capacity to act when his loss of the ability to perceive and discern, or to control his acts, is established, and has diminished capacity when that ability is diminished, and it is the judiciary that decides the loss or diminution of the ability. {cite:iifa resolution 261}
+Diputuskan bahwa standar adalah pasien psikiatri dewasa yang kompeten sepenuhnya bertanggung jawab atas tindakannya kecuali dibuktikan sebaliknya oleh spesialis terakreditasi, dan bahwa penyakit mental diklasifikasikan oleh spesialis berdasarkan efek yang terbukti pada kognisi, kebijaksanaan, dan kemauan menjadi tiga jenis: penyakit yang tidak berdaya, penyakit yang menguranginya, dan penyakit yang tidak memengaruhi mereka. {cite:iifa resolution 261} Kriteria untuk menentukan penyakit mental dan dampaknya terhadap kapasitas terkait dengan sejauh mana dampaknya terhadap kognisi, diskriminasi, pemahaman, dan pengambilan keputusan yang tepat. Ini adalah masalah khusus yang diberikan kepada psikiater dan yang setara dengannya. Dengan demikian, pasien psikiatri dianggap tidak kompeten jika terbukti bahwa mereka telah kehilangan kemampuan untuk memahami, membedakan, atau mengendalikan perilakunya, dan tidak kompeten jika kemampuan ini tidak ada, dan peradilan adalah pihak yang memutuskan kehilangan atau kekurangan kapasitas. {cite:iifa resolution 261}
 
-The council recommended holding educational courses for those working in the judiciary and in fatwa to raise awareness of mental illnesses and their various effects, and holding joint courses of physicians, jurists, judges and those in their position to prepare joint specialist guides. {cite:iifa resolution 261}
+Dewan merekomendasikan penyelenggaraan kursus pendidikan bagi mereka yang bekerja di bidang peradilan dan fatwa guna meningkatkan kesadaran tentang penyakit mental dan dampaknya, serta mengadakan kursus bersama di antara dokter, ahli hukum, hakim, dan setara untuk mempersiapkan pemandu bersama khusus. {cite:iifa resolution 261}
 
 ## About this record
 
-The International Islamic Fiqh Academy, an organ of the Organisation of Islamic Cooperation, adopted this text as resolution 261 (6/26) at its twenty-sixth session in Doha (6–10 Dhu al-Qa'da 1446, 4–8 May 2025), and published it on iifa-aifi.org on 20 November 2025. {cite:iifa resolution 261} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.
+Akademi Fiqh Islam Internasional, yang berasal dari Organisasi Kerjasama Islam, mengadopsi teks ini melalui Keputusan No. 261 (26/6) pada sesi ke-26 di Doha (6-10 Dhu al-Qi'dah 1446, 4-8 Mei 2025), dan mempublikasikannya di situs webnya iifa-aifi.org 20 November 2025. {cite:iifa resolution 261} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.

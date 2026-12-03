@@ -2,21 +2,22 @@
 id: work/fatwa-aliftaa-jo-wudu-and-ghusl-with-zamzam-water
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-aliftaa-jo-wudu-and-ghusl-with-zamzam-water.md}
 ---
 
-## Summary
+## Ringkasan
 
-A question about performing wudu and ghusl with Zamzam water, in which [[group/general-iftaa-department-jordan|Jordan's General Iftaa Department]] answered that both are permitted, and that scholars disliked only using it to cleanse oneself after relieving oneself. {cite:aliftaa-jo fatwa 4035}
+Pertanyaan tentang melakukan wudhu dan menggoda air Zamzam, di mana [[group/general-iftaa-department-jordan|Administrasi Penjualan Umum di Yordania]] Ia menjawab bahwa keduanya diperbolehkan, dan para ilmuwan tidak suka menggunakannya hanya untuk memurnikan jiwa setelah buang air kecil. {cite:aliftaa-jo fatwa 4035}
 
 ## The question
 
-The questioner asked about the ruling on performing wudu and ghusl with Zamzam water. {cite:aliftaa-jo fatwa 4035}
+Penanya ditanya tentang aturan wudhu dan menggoda air Zamzam. {cite:aliftaa-jo fatwa 4035}
 
 ## The answer
 
-The Department answered that wudu and ghusl with Zamzam water are permitted. {cite:aliftaa-jo fatwa 4035} It said that scholars disliked only using it for istinja, cleansing oneself after relieving oneself. {cite:aliftaa-jo fatwa 4035}
+Pemerintah menanggapi bahwa mandi dan menggoda air Zamzam diperbolehkan. {cite:aliftaa-jo fatwa 4035} Dia mengatakan bahwa para ilmuwan hanya suka menggunakannya untuk mabuk, yaitu untuk memurnikan jiwa setelah buang air kecil. {cite:aliftaa-jo fatwa 4035}
 
 ## About this record
 
-Jordan's General Iftaa Department published this fatwa on aliftaa.jo as no. 4035, dated 15 January 2026. {cite:aliftaa-jo fatwa 4035} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.
+Departemen Fatwa Umum di Yordania menerbitkan fatwa ini dalam aliftaa.jo No. 4035, tertanggal 15 Januari 2026. {cite:aliftaa-jo fatwa 4035} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan badan atau cendekiawan yang menerbitkannya; tidak ada putusan khusus yang dikeluarkan mengenainya.

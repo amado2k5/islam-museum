@@ -2,14 +2,14 @@
 id: work/approaches-to-the-history-of-the-interpretation-of-the-quran
 lang: en
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art1a"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art1a", source: "content/ar/work/approaches-to-the-history-of-the-interpretation-of-the-quran.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/approaches-to-the-history-of-the-interpretation-of-the-quran.md}
 ---
-## Summary
+## Ringkasan
 
-*Approaches to the History of the Interpretation of the Qur'an* is a collective volume in English edited by Andrew Rippin. {cite:openlibrary-approaches-interpretation-quran-1988} Its chapters are revised and enlarged versions of papers first presented at a conference on the history of the interpretation of the Qur'an, held at the University of Calgary in April 1985. {cite:openlibrary-approaches-interpretation-quran-1988} The Library of Congress catalogue classes it under the history of the criticism and interpretation of the Qur'an. {cite:openlibrary-approaches-interpretation-quran-1988}
+*Pendekatan dalam Sejarah Penafsiran Al-Quran* adalah sebuah volume kolektif dalam bahasa Inggris yang diedit oleh Andrew Ribin. {cite:openlibrary-approaches-interpretation-quran-1988} Bab-babnya adalah versi revisi dan diperluas dari makalah yang pertama kali dipresentasikan pada konferensi tentang sejarah penafsiran Al-Qur'an, yang diadakan di University of Calgary pada April 1985. {cite:openlibrary-approaches-interpretation-quran-1988} Perpustakaan Kongres mengklasifikasikan Indeks Al-Quran di bawah Sejarah Kritik dan Penafsiran Al-Qur'an. {cite:openlibrary-approaches-interpretation-quran-1988}
 
 ## Publication and editions
 
-Clarendon Press, part of Oxford University Press, published it in Oxford and New York in 1988, in 334 pages, with bibliographical references and indexes. {cite:openlibrary-approaches-interpretation-quran-1988}
+Clarendon Publishing, yang berafiliasi dengan Oxford University Press, menerbitkan buku ini di Oxford dan New York pada tahun 1988, dengan 334 halaman, dengan referensi bibliografi dan indeks. {cite:openlibrary-approaches-interpretation-quran-1988}

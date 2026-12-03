@@ -2,28 +2,29 @@
 id: work/ar-rahiq-al-makhtum
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/ar-rahiq-al-makhtum.md}
 ---
 
-## Summary
-*Al-Raheeq al-Makhtum: Bahth fi al-Sira al-Nabawiyya* is a biography of [[person/muhammad|the Prophet]] by Safiur Rahman Mubarakpuri that took first place in the [[award/muslim-world-league-sira-competition|Muslim World League's sira competition]]. {cite:wikipedia-raheeq-ar} {cite:wikipedia-raheeq-en} Its English translation is known as *The Sealed Nectar*, which is what the title means. {cite:wikipedia-raheeq-en}
+## Ringkasan
+"The Sealed Nectar: A Study in the Prophetic Biography" adalah buku tentang biografi tersebut [[person/muhammad|Sang Nabi]] Ditulis oleh Safi Al-Rahman Al-Mubarakfouri, novel ini meraih juara pertama pada [[award/muslim-world-league-sira-competition|Kompetisi Liga Dunia Muslim dalam Biografi Nabi]]. {cite:wikipedia-raheeq-ar} {cite:wikipedia-raheeq-en} Dalam terjemahan bahasa Inggrisnya, ia dikenal sebagai 'The Sealed Nectar,' yang berarti nektar tersegel. {cite:wikipedia-raheeq-en}
 
-## How it was written
-The Muslim World League announced the competition at one of its conferences in Pakistan in 1396 AH, and writers from many countries took part. {cite:wikipedia-raheeq-ar} {cite:wikipedia-raheeq-en} The results were announced in Shaban 1398 AH: Mubarakpuri's study was first of the 171 submitted, and the prizes were handed over at the League's conference in Mecca in 1399 AH (1979). {cite:wikipedia-raheeq-ar} The League's secretariat then undertook to print the winning studies and publish them in several languages; this book was one of them, and edition followed edition. {cite:wikipedia-raheeq-ar}
+## Bagaimana dia menulis
+Liga Dunia Muslim mengumumkan kompetisi ini dalam sebuah konferensi yang diadakan di Pakistan pada tahun 1396 H, dengan partisipasi penulis dari berbagai negara. {cite:wikipedia-raheeq-ar} {cite:wikipedia-raheeq-en} Hasilnya diumumkan dalam Sha'ban 1398 H, menjadikan penelitian Al-Mubarakfouri sebagai yang pertama dari 171 makalah yang diajukan, dan penghargaan diberikan pada konferensi Liga di Mekah pada tahun 1399 H (1979). {cite:wikipedia-raheeq-ar} Kemudian Sekretariat Jenderal asosiasi mengumumkan bahwa mereka akan menerbitkan makalah penelitian pemenang dalam beberapa bahasa, sehingga buku ini menjadi salah satunya, dan edisi-edisi berikutnya menyusul. {cite:wikipedia-raheeq-ar}
 
-## What it contains
-The book follows the events of the life in chronological order; where accounts differ, the author states the one he judges stronger with his evidence, and he names his sources with their page numbers. {cite:wikipedia-raheeq-en} Its four main parts are: Arabia before Islam, its land, peoples, rule, economy, religions and society; the Prophet's lineage, birth and upbringing; the life of prophethood and the call, in the Meccan and then the Medinan period with its campaigns and expeditions up to the Farewell Pilgrimage; and a final part on his death, his household, and his qualities and character. {cite:wikipedia-raheeq-ar}
+## Tidak ada apa-apa
+Buku ini mengikuti peristiwa biografi secara kronologis, menyebutkan ketika ada narasi yang berbeda apa yang dianggap lebih menguntungkan oleh penulis dalam hal bukti, serta merujuk pada sumbernya berdasarkan nama dan halaman. {cite:wikipedia-raheeq-en} Bab-bab utamanya dibagi menjadi empat bagian: orang Arab berdasarkan tanah, orang, penguasa, ekonomi, agama, dan masyarakat sebelum Islam; kemudian garis keturunan, kelahiran, dan didikan; kemudian kehidupan kenabian dan panggilan selama era Mekah; kemudian era Madinah dengan kampanye dan ekspedisi hingga Ziarah Perpisahan; kemudian bab terakhir tentang kematian, rumah tangga, sifat, dan moral Nabi. {cite:wikipedia-raheeq-ar}
 
-## Editions and translations
-Arabic editions include Darussalam's of Riyadh in 2002 and one by Uli al-Nuha li-l-Intaj al-I'lami in 1422 AH, of 512 pages. {cite:wikipedia-raheeq-en} {cite:wikipedia-raheeq-ar} The author also wrote an abridgement, *Mukhtasar al-Raheeq al-Makhtum*, published in 1424 AH. {cite:wikipedia-raheeq-ar} The English translation, *The Sealed Nectar*, was published by Darussalam, and Abdul Khaleq Rahmani translated it into Bengali in 530 pages. {cite:wikipedia-raheeq-en} The book has Wikipedia articles in fourteen languages, Urdu, Sindhi, Kurdish and Lezgian among them. {cite:wikipedia-raheeq-en}
+## Edisi dan Terjemahan
+Di antara edisi Arabnya adalah Dar Al-Salam di Riyadh pada tahun 2002, dan Awli Al-Nuha Media Production pada tahun 1422 AH dalam 512 halaman. {cite:wikipedia-raheeq-en} {cite:wikipedia-raheeq-ar} Penulisnya adalah "Mukhtasar al-Raheeq al-Makhtum," yang diterbitkan pada tahun 1424 H. {cite:wikipedia-raheeq-ar} Terjemahan bahasa Inggrisnya, "The Sealed Nectar," diterbitkan oleh Dar es Salaam, dan diterjemahkan ke dalam bahasa Bengali oleh Abdul Khaliq Rahmani, dengan total 530 halaman. {cite:wikipedia-raheeq-en} Penulis memiliki artikel di Wikipedia dalam empat belas bahasa, termasuk Urdu, Sindhi, Kurdi, dan Yazighi. {cite:wikipedia-raheeq-en}
 
-## Reception
-The sources describe the book as widely popular in the Muslim world, a reach noted by the scholar Sofia Rehman in a study published by Oxford University Press in 2024. {cite:wikipedia-raheeq-en} Mubarakpuri himself wrote that the book met with an acceptance he had not hoped for when he wrote it. {cite:wikipedia-raheeq-ar}
+## Resepsi
+Sumber menyebutkan bahwa buku ini meraih popularitas luas di dunia Islam, dan peneliti Sophia Rahman mengutipnya dalam sebuah studi yang diterbitkan oleh Oxford University Press pada tahun 2024 tentang penyebaran ini. {cite:wikipedia-raheeq-en} Al-Mubarakfouri sendiri mengatakan bahwa Tuhan telah menetapkan penerimaan untuk kitab ini melebihi harapan mereka saat penulisannya. {cite:wikipedia-raheeq-ar}
 
 ## In the museum
-The book is used as a source in a number of the museum's sira records, from a scanned copy whose page numbering has been checked. {cite:mubarakpuri-raheeq}
+Buku ini digunakan sebagai sumber dalam beberapa catatan biografi di museum, dengan salinan hasil scan yang penomoran halamannya telah diverifikasi. {cite:mubarakpuri-raheeq}
 
-## References
-- Arabic Wikipedia, «الرحيق المختوم (كتاب)», revision 76191490. {cite:wikipedia-raheeq-ar}
-- English Wikipedia, "Ar-Raheeq Al-Makhtum", revision 1379913395. {cite:wikipedia-raheeq-en}
-- al-Raheeq al-Makhtum, the museum's reference copy. {cite:mubarakpuri-raheeq}
+## Referensi
+- Wikipedia Arab, "Sealed Nectar (buku)," ulasan 76191490. {cite:wikipedia-raheeq-ar}
+- Wikipedia Bahasa Inggris, "Ar-Raheeq Al-Makhtum," ulasan 1379913395. {cite:wikipedia-raheeq-en}
+- Nektar tersegel, salinan referensi museum. {cite:mubarakpuri-raheeq}

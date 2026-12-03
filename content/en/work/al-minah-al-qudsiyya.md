@@ -2,20 +2,15 @@
 id: work/al-minah-al-qudsiyya
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker G), translation from the Arabic"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker G)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/minah-qudsiyya-sharqawi-ilmiyya pp. 1-2, 176; source/hikam-ibn-abbad-haykal-ahram-1988 pp. 36, 40"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-minah-al-qudsiyya.md}
 ---
-## Summary
-Al-Minah al-Qudsiyya 'ala al-Hikam al-'Ata'iyya ("Holy Gifts on the Hikam") is the commentary of [[person/abd-allah-al-sharqawi|'Abd Allah ibn Hijazi al-Sharqawi]] (d. 1227 AH) on [[work/hikam-al-ataiyya|the Hikam of Ibn 'Ata' Allah]]. {cite:minah-qudsiyya-sharqawi-ilmiyya p. 1} At its start al-Sharqawi names himself "'Abd Allah ibn Hijazi al-Khalwati, known as al-Sharqawi" and calls his work "subtle annotations" on maxims mostly addressed to sincere disciples to raise them to the station of gnosis. {cite:minah-qudsiyya-sharqawi-ilmiyya p. 2} He begins with the first maxim: among the signs of relying on one's deeds is loss of hope when one slips. {cite:minah-qudsiyya-sharqawi-ilmiyya p. 2}
+## Ringkasan
+Penjelasan "Anugerah Suci atas Pemberian" [[person/abd-allah-al-sharqawi|Abdullah bin Hijazi Al-Sharqawi]] (wafat 1227 AH) pada [[work/hikam-al-ataiyya|Pemerintahan Ibn Ata Allah]]. {cite:minah-qudsiyya-sharqawi-ilmiyya p. 1} Al-Sharqawi awalnya menyebut dirinya 'Abdullah ibn Hijazi al-Khalwati, dikenal sebagai Al-Sharqawi,' dan menggambarkan karyanya sebagai 'pembatasan halus' terhadap pemerintahan yang didominasi oleh wacana para murid yang tulus dan pengangkatan mereka ke tingkat rasa syukur. {cite:minah-qudsiyya-sharqawi-ilmiyya p. 2} Ini dimulai dengan kebijaksanaan pertama: salah satu tanda ketergantungan pada tindakan adalah kurangnya harapan di hadapan kesalahan. {cite:minah-qudsiyya-sharqawi-ilmiyya p. 2}
 
-## Date and relation to Ibn 'Abbad
-Al-Sharqawi states at the end that he completed the commentary on Saturday 13 Shawwal 1204 AH. {cite:minah-qudsiyya-sharqawi-ilmiyya p. 176} Muhammad 'Abd al-Maqsud Haykal says it is almost a summary of [[work/ghayth-al-mawahib-al-aliyya|Ibn 'Abbad al-Rundi's commentary]], and that al-Sharqawi, like Ibn 'Abbad, only occasionally points to links between the maxims without holding to them. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 36} {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 40}
+## Sejarahnya dan kaitannya dengan komentar Ibn Abbad
+Al-Sharqawi menyebutkan di akhir bahwa ia menyelesaikan penjelasan pada hari Sabtu selama tiga belas malam sebelum Shawwal pada tahun 1204 H. {cite:minah-qudsiyya-sharqawi-ilmiyya p. 176} Mohamed Abdel Maqsoud Heikal mengatakan bahwa penjelasan ini hampir seperti ringkasan dari [[work/ghayth-al-mawahib-al-aliyya|Penjelasan oleh Ibn Abbad Al-Rundi]], dan bahwa al-Sharqawi, seperti Ibn Abbad, kadang-kadang secara singkat merujuk pada hubungan antara keputusan-putusan tanpa mematuhinya. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 36} {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 40}
 
-## The edition
-The edition used is that of Dar al-Kutub al-'Ilmiyya, Beirut, "with notes by great Sufi scholars", edited and annotated by Ahmad Farid al-Mazidi; its end states that Sa'd al-Din al-Siyaji prepared the commentaries, with remarks on some of them, from the edition printed in Egypt in Dhu al-Qa'da 1282 AH. {cite:minah-qudsiyya-sharqawi-ilmiyya p. 1} {cite:minah-qudsiyya-sharqawi-ilmiyya p. 176}
+## Edisi
+Edisi yang digunakan adalah edisi Dar al-Kutub al-Ilmiyya di Beirut, "dengan pernyataan dari ulama Sufi terkemuka," yang dirawat dan dikomentari oleh Ahmad Farid al-Muzaidi; di akhir, Saad al-Din al-Siyaji menyiapkan komentar dan komentar atas beberapa edisi cetak di Mesir dalam Dhu al-Qi'dah pada tahun 1282 H. {cite:minah-qudsiyya-sharqawi-ilmiyya p. 1} {cite:minah-qudsiyya-sharqawi-ilmiyya p. 176}

@@ -2,10 +2,11 @@
 id: work/awlad-haratina
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/awlad-haratina.md}
 ---
 ## Overview
-The novel by Naguib Mahfouz (1959), which provoked the greatest Arabic literary controversy of the twentieth century. Allegorical characters of an Egyptian alley echo the stories of the prophets from Adam to Muhammad, passing through Moses and Jesus, so that the history of religions is read as the history of a popular quarter. {cite:wikidata}
+Novel Naguib Mahfouz (1959), yang memicu kontroversi sastra Arab terbesar abad kedua puluh. Tokoh simbolis bergema di gang Mesir Kisah para nabi dari Adam hingga Muhammad, yang melewati Musa dan Yesus, dibaca sebagai sejarah agama sebagai sejarah hidup yang populer. {cite:wikidata}
 
 ## Legacy
-It was banned from publication as a book in Egypt until it was printed in Beirut and then Cairo, and it has been translated into dozens of languages; today it is read as a key to the relationship between religion and politics in the modern Arab imagination. {cite:wikidata}
+Penerbitannya sebagai buku dilarang di Mesir hingga dicetak di Beirut dan kemudian di Kairo. Buku ini telah diterjemahkan ke dalam puluhan bahasa; saat ini, buku ini dibaca sebagai kunci hubungan antara agama dan politik dalam fiksi Arab modern. {cite:wikidata}
