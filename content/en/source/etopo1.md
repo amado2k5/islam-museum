@@ -2,10 +2,12 @@
 id: source/etopo1
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/etopo1.md}
 ---
-## Overview
-ETOPO1 1 Arc-Minute Global Relief Model, NOAA National Geophysical Data Center. Reference data, dataset, in English.
+
+## Ikhtisar
+"ETOPO1 1 Model Relief Global Arc-Minute," NOAA National Geophysical Data Center. Data referensi — dataset — dalam bahasa Inggris.
 
 ## Reliance on it
-This source is cited in 2 museum records. Link: https://www.ngdc.noaa.gov/mgg/global/ (open access).
+Sumber ini dikutip dalam 2 catatan museum. Tautan: https://www.ngdc.noaa.gov/mgg/global/ (Akses terbuka).

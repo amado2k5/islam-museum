@@ -2,10 +2,12 @@
 id: source/kashf-zunun-furqan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/kashf-zunun-furqan.md}
 ---
-## Overview
-Kashf al-Zunun 'an Asami al-Kutub wa al-Funun by Hajji Khalifa, Mustafa ibn Abd Allah, known as Katip Celebi (d. 1067 AH), edited by Ekmeleddin Ihsanoglu and Bashshar Awwad Ma'ruf (Furqan Foundation for Islamic Heritage, 2004). The first volume is a digitised scan from the local al-Hasad library, read by automated OCR (Apple Vision). It contains the author's well-known introduction and the letter alif and the letters ta and tha (about two thousand entries). Primary source, book, in Arabic.
+
+## Ikhtisar
+"Kashf al-Zunun 'an Asami al-Kutub wa al-Funun" — Hajji Khalifa (Katip Çelebi). Sumber utama — buku — dalam bahasa Arab. Kashf al-Zunun 'an Asami al-Kutub wa al-Funun oleh Haji Khalifa Mustafa bin Abdullah, dikenal sebagai Katib Jalabi (wafat 1067 H), disunting oleh Akmal al-Din Ihsan Oghli dan Bashar Awad Ma'ruf (Al-Furqan Foundation for Islamic Heritage 2004); volume pertama dipindai di Perpustakaan Al-Hassad setempat dan dibaca secara mekanis di Apple Vision — memuat pengantar terkenal penulis, bab tentang Alif, dan huruf T dan Tha (sekitar dua ribu entri).
 
 ## Reliance on it
-This source is cited in 228 museum records.
+Sumber ini dikutip dalam 228 catatan museum.

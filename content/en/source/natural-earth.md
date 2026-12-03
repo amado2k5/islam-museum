@@ -2,10 +2,12 @@
 id: source/natural-earth
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/natural-earth.md}
 ---
-## Overview
-Natural Earth 1:10m physical and cultural vectors and shaded relief, Natural Earth. Reference data, dataset, in English.
+
+## Ikhtisar
+"Vektor fisik dan budaya Bumi Alami 1:10m serta relief bayangan," Bumi Alami. Data referensi — dataset — dalam bahasa Inggris.
 
 ## Reliance on it
-This source is cited in 2 museum records. Link: https://www.naturalearthdata.com (open access).
+Sumber ini dikutip dalam 2 catatan museum. Tautan: https://www.naturalearthdata.com (Akses terbuka).

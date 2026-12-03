@@ -2,10 +2,11 @@
 id: screen/rajm-surya-m-2009
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/rajm-surya-m-2009.md}
 ---
 ## Overview
-"The Stoning of Soraya M." is a film about contemporary Muslim life, released in 2009, produced in the United States and Iran, directed by [[person/cyrus-nowrasteh|Cyrus Nowrasteh]]. Its leading performers include [[person/shohreh-aghdashloo|Shohreh Aghdashloo]], [[person/mozhan-marno|Mozhan Marnò]], [[person/jim-caviezel|Jim Caviezel]], [[person/parviz-sayyad|None]] and [[person/vida-ghahremani|None]]. An American–Iranian film about the story of Soraya Manutchehri, wrongly accused of adultery and stoned in an Iranian village, based on a book by the journalist Freidoune Sahebjam. {cite:wikidata} {cite:imdb}
+"Dirajam Suraya M." adalah film tentang kehidupan Islam kontemporer, dirilis pada tahun 2009, diproduksi di Amerika Serikat dan Iran, serta disutradarai oleh [[person/cyrus-nowrasteh|Cyrus Noraste]]. Salah satu penampil paling menonjol di dalamnya [[person/shohreh-aghdashloo|Ketenaran Aghdashlu]], [[person/mozhan-marno|Mozhan Marno]], [[person/jim-caviezel|Jim Cavezel]], [[person/parviz-sayyad|Tidak ada apa-apa]] و [[person/vida-ghahremani|Tidak ada apa-apa]]. Film Amerika-Iran tentang kisah Soraya Manoushehri, yang secara tidak adil dituduh berzina dan dirajam di sebuah desa Iran, berdasarkan buku karya jurnalis Fereydoun Sahebjam. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-Among the awards and honours recorded for it: Satellite Award for Best Actress – Motion Picture. {cite:wikidata}
+Di antara penghargaan dan kehormatan yang diraih untuknya adalah: Satellite Award untuk Aktris Terbaik – Film. {cite:wikidata}

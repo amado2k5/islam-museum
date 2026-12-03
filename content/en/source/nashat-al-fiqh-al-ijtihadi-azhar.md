@@ -2,7 +2,8 @@
 id: source/nashat-al-fiqh-al-ijtihadi-azhar
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/nashat-al-fiqh-al-ijtihadi-azhar.md}
 ---
 ## Overview
-A book by Shaykh Muhammad 'Ali al-Sayis (d. 1396/1976), former dean of the Faculty of Shari'a, in the Islamic Research Academy's scholarly series. It traces juristic ijtihad from the Prophetic age through the caliphs', Umayyads' and 'Abbasids' eras, then presents the bases of the four madhhabs and the scholars' work after the age of ijtihad; 116 pages, under the Academy secretary-general's supervision.
+Buku karya Sheikh Muhammad Ali Al-Sais (wafat 1396 H / 1976 M), mantan Dekan Fakultas Syariah, merupakan bagian dari seri ilmiah Akademi Penelitian Islam di Al-Azhar; buku ini menelusuri ijtihad firisprudensial dari era kenabian hingga era khalifah, Umayyah, dan Abbasiyah, kemudian menyajikan prinsip-prinsip keempat aliran dan karya para ulama setelah era ijtihad; dalam 116 halaman, diawasi oleh Sekretaris Jenderal Akademi.

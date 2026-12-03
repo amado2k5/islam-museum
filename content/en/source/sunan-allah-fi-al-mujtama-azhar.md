@@ -2,7 +2,8 @@
 id: source/sunan-allah-fi-al-mujtama-azhar
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/sunan-allah-fi-al-mujtama-azhar.md}
 ---
 ## Overview
-A book by Muhammad al-Sadiq 'Arjun, former dean of al-Azhar's Faculty of Usul al-Din, in the Islamic Research Academy's scholarly series (book twelve of year fifty-seven), on God's ways in human society as drawn from the Qur'an; 80 pages, with a foreword by the Academy's secretary-general.
+Buku karya Muhammad Al-Sadiq Arjoun, mantan Dekan Fakultas Dasar Agama di Universitas Al-Azhar, dalam seri ilmiah Akademi Riset Islam di Al-Azhar Al-Sharif (Buku Dua Belas Tahun Ke-57), tentang hukum-hukum Allah dalam masyarakat manusia yang berasal dari Al-Qur'an; dalam 80 halaman, dengan kata pengantar dari Sekretaris Jenderal Akademi.

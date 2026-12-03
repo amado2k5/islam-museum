@@ -2,10 +2,12 @@
 id: source/maqalat-islamiyyin
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/maqalat-islamiyyin.md}
 ---
-## Overview
-Maqalat al-Islamiyyin wa Ikhtilaf al-Musallin, part one, by al-Ash'ari, al-Maktaba al-Asriyya, Sidon and Beirut, 1411 AH / 1990 CE. Part one of Maqalat al-Islamiyyin by Abu al-Hasan al-Ash'ari, edited by Muhammad Muhyi al-Din Abd al-Hamid, with the account of the statements of the people of hadith and the Sunna at its end. Primary source, book, in Arabic.
+
+## Ikhtisar
+"Maqalat al-Islamiyyin wa Ikhtilaf al-Musallin, Bagian Satu" — Al-Ash'ari, Al-Maktabah Al-Asriya, Sidon dan Beirut (1411 H, 1990 M). Sumber utama — buku — dalam bahasa Arab. Bagian Satu dari "Maqalat Al-Islamiyyin" oleh Abu Al-Hasan Al-Ash'ari, disunting oleh Muhammad Muhyiddin Abdul Hamid, Al-Maktaba Al-Asriya, Sidon dan Beirut, 1411 H (1990 M), dan di akhir "Kisah Ringkasan Kata-kata Para Sahabat Hadis dan Ahl al-Sunnah."
 
 ## Reliance on it
-This source is cited in 48 museum records.
+Sumber ini dikutip dalam 48 catatan museum.

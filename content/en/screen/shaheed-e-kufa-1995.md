@@ -2,10 +2,11 @@
 id: screen/shaheed-e-kufa-1995
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/shaheed-e-kufa-1995.md}
 ---
 ## Overview
-"Shahid-e-Kufa" is a historical drama series released in 1995, produced in Iran, directed by [[person/davood-mir-bagheri|Davood Mirbagheri]]. Its leading performers include [[person/dariush-arjmand|Dariush Arjmand]], [[person/mehdi-fathi|None]], [[person/behzad-farahani|Behzad Farahani]], [[person/vishka-asayesh|Vishka Asayesh]] and [[person/jamshid-mashayekhi|Jamshid Mashayekhi]]. An Iranian series by Davood Mirbagheri about Ali ibn Abi Talib, from the Prophet's pledge of the caliphate to his martyrdom in the sanctuary of Kufa; the largest Iranian production on the life of the Imam, which depicts him with a visible face. {cite:wikidata} {cite:imdb}
+"Martir Kufa" adalah serial drama sejarah yang dirilis pada tahun 1995, diproduksi di Iran dan disutradarai oleh [[person/davood-mir-bagheri|Davood Mirbagheri]]. Salah satu penampil paling menonjol di dalamnya [[person/dariush-arjmand|Darius Argemond]], [[person/mehdi-fathi|Tidak ada apa-apa]], [[person/behzad-farahani|Behzad Farhani]], [[person/vishka-asayesh|Vishka Asayš]] و [[person/jamshid-mashayekhi|Jamshid Moshaikhi]]. Sebuah seri Iran oleh Dawood Mirbagheri tentang Ali ibn Abi Talib, mulai dari janji khalifah Nabi hingga syahidnya di tempat suci Kufa; karya Iran terbesar tentang kehidupan Imam, yang digambarkan secara jelas. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-This work deals with [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]], [[place/medina|Medina]], [[place/kufa|Kufa]], and [[period/rashidun|the era of the rightly guided caliphs]]. It does not show the Prophet in person.
+Karya ini membahas [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]], [[place/medina|Kota]], [[place/kufa|Kufa]]، و [[period/rashidun|Era khalifah yang dibimbing dengan benar]]. Nabi tidak muncul secara pribadi.

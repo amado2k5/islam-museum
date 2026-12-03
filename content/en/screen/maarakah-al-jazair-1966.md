@@ -2,10 +2,11 @@
 id: screen/maarakah-al-jazair-1966
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/maarakah-al-jazair-1966.md}
 ---
 ## Overview
-"The Battle of Algiers" is a historical drama film released in 1966, produced in Algeria and Italy, directed by [[person/gillo-pontecorvo|Gillo Pontecorvo]]. Its leading performers include [[person/jean-martin|Jean Martin]], [[person/saadi-yacef|Yacef Saadi]], [[person/brahim-hadjadj|Brahim Hadjadj]], [[person/larbi-zekkal|Larbi Zekkal]] and [[person/fusia-el-kader|None]]. Gillo Pontecorvo's film about the Battle of Algiers in 1956–1957 between the National Liberation Front and French colonialism; one of the best-known films about liberation movements, tracing the beginnings and struggle of the Arab quarter. {cite:wikidata} {cite:imdb}
+"Pertempuran Aljir" adalah film drama sejarah yang dirilis pada tahun 1966, diproduksi di Aljazair dan Italia, serta disutradarai oleh [[person/gillo-pontecorvo|Gillo Pontecorvo]]. Salah satu penampil paling menonjol di dalamnya [[person/jean-martin|John Martin]], [[person/saadi-yacef|Yasif Saadi]], [[person/brahim-hadjadj|Ibrahim Haggag]], [[person/larbi-zekkal|Larbi Zakal]] و [[person/fusia-el-kader|Tidak ada apa-apa]]. Film Gillo Pontecorvo tentang Pertempuran Aljir tahun 1956–1957 antara Front Pembebasan Nasional dan kolonialisme Prancis; salah satu film paling terkenal tentang gerakan pembebasan, menelusuri awal dan perjuangan Kawasan Arab. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-This work deals with [[place/algiers|Algiers]] and [[period/colonial-era|the colonial era]]. Among the awards and honours recorded for it: Golden Lion. {cite:wikidata}
+Karya ini membahas [[place/algiers|Algeria]] و [[period/colonial-era|Era kolonial]]. Di antara penghargaan dan kehormatan yang dicatat untuknya adalah: Singa Emas. {cite:wikidata}

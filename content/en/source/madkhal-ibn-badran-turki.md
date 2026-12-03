@@ -2,10 +2,12 @@
 id: source/madkhal-ibn-badran-turki
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/madkhal-ibn-badran-turki.md}
 ---
-## Overview
-Al-Madkhal ila Madhhab al-Imam Ahmad ibn Hanbal by Ibn Badran, Mu'assasat al-Risala. Secondary source, book, in Arabic. Abd al-Qadir ibn Badran al-Dimashqi (d. 1346 AH) on the Hanbali school, its principles, scholars and books, corrected by Abd Allah ibn Abd al-Muhsin al-Turki, 2nd edition, Mu'assasat al-Risala, Beirut, 1401 AH / 1981 CE.
+
+## Ikhtisar
+"Pengantar Sekolah Imam Ahmad ibn Hanbal" — Ibn Badran, Yayasan Al-Ritol. Sumber sekunder — Buku — dalam bahasa Arab. Kitab Abd al-Qadir ibn Badran al-Dimashqi (wafat 1346 H) yang mendefinisikan mazhab Hanbali, prinsip-prinsip, cendekiawan, dan bukunya, disunting oleh Abdullah ibn Abd al-Muhsin al-Turki; edisi kedua, Yayasan Al-Ritosah, Beirut 1401 H / 1981 M.
 
 ## Reliance on it
-This source is cited in 63 museum records.
+Sumber ini dikutip dalam 63 catatan museum.

@@ -2,10 +2,12 @@
 id: source/rihla-ibn-jubayr-1907
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/rihla-ibn-jubayr-1907.md}
 ---
-## Overview
-Rihlat Ibn Jubayr, Arabic text from the Leiden manuscript, edited by William Wright and revised by de Goeje (Brill, Leiden, 1907 CE, Gibb Memorial Series). The pages given are the scanner's file numbering for this copy. Primary source, book, in Arabic.
+
+## Ikhtisar
+"Perjalanan Ibn Jubayr" — Ibn Jubayr, E. J. Brill, Leiden (Seri Memorial Gibb). Sumber primer — buku — dalam bahasa Arab. Teks Arab dari manuskrip Perjalanan dari Leiden, disunting oleh William Wright dan ditinjau oleh De Joy (Brill, Leiden, 1907, Seri Memorial Gibb). Halaman-halaman yang disebutkan diberi nomor dalam file pemindai salinan.
 
 ## Reliance on it
-This source is cited in 74 museum records. (Open access.)
+Sumber ini dikutip dalam 74 catatan museum. (Akses terbuka).
