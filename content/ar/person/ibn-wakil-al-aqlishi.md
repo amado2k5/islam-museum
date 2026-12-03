@@ -16,4 +16,4 @@ provenance: { generated_by: "localmodel (Ollama: extract qwen3.5:27b, draft qwen
 
 ## وفاته
 
-ذكر الزركلي وفاته سنة 550 هـ ⁦(1155 م)⁩. {cite:al-aalam vol. 1 p. 259}
+ذكر الزركلي وفاته سنة 550 هـ ⁦(1155 م)⁩ {cite:al-aalam vol. 1 p. 259}، وتذكره الشذرات بين وفيات سنة 550هـ {cite:shadharat-dhahab v.6 p.255}. وكان في هذا السجل تاريخ آخر هو 3 رمضان 549هـ نُقل من ويكي بيانات ولا يسنده مصدر مطبوع.

@@ -2,19 +2,22 @@
 id: person/al-ubshithi-sulayman
 lang: fr
 source_lang: en
-translation_of: ar@1d9eea490ad5e837708a5841d00446cdad9f7d43
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-19
-  source: content/en/person/al-ubshithi-sulayman.md and localized fields from data/person/al-ubshithi-sulayman.yaml
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-8-translate, source: "Ibn al-Imad, Shadharat al-dhahab (extracted text)" }
 ---
+
 ## Al-Sadr Sulayman al-Ubshithi
 
-Al-Sadr Sulayman ibn Abd al-Nasir al-Ubshithi, plus tard du Caire, un Shafiii soufi. Dans les premiers jours, il se consacra à l'adoration et raconta des hadiths. Il a étudié la jurisprudence, enseigné, instruit, publié des avis juridiques, prêché et est resté à al-Shaykhuniyya. Plus tard, il a pris le soufisme et a effectué le pèlerinage, et il a été plusieurs fois le juge de la caravane de pèlerinage. Il a écrit un commentaire sur "Alfiyya" d'Ibn Malik et d'autres œuvres.
+Al-Sadr Sulayman ibn Abd al-Nasir al-Ubshithi, puis du Caire, shafi'ite et soufi. Dans ses premières années il s'adonna à l'adoration, et il rapporta des hadiths. Il étudia le fiqh, enseigna, transmit le savoir, donna des avis juridiques, prêcha et séjourna à al-Shaykhuniyya. Il se tourna ensuite vers le soufisme et accomplit plusieurs fois le pèlerinage comme juge de la caravane du mahmal ; il composa un commentaire de l'Alfiyya d'Ibn Malik et d'autres ouvrages.
 
-Il voulait étudier la logique, mais les nombreuses objections soulevées contre lui par ceux qui discutaient avec lui à ce sujet le décourageaient. Il a mis la "Shamsiyya" (un manuel de logique) dans sa manche et est allé à Cheikh al-Huraïfish, lui demandant son avis sur sa situation. A la simple vue de lui, le shaykh dit : « Dieu nous a favorisés avec son puissant livre, et avec la grammaire et les principes de la loi ; Qu'avons-nous à faire de la logique  ?  » répéta-t-il, et l'autre revint, et cela fut compté parmi les merveilles des deux. Parmi ses autres merveilles : il venait assister à des leçons à al-Shaykhuniyya, descendre de sa mule et l'envoyer seul, et la mule irait à son écurie et reviendrait quand la leçon serait terminée, ni plus ni moins que d'habitude.
+Il voulut étudier la logique, mais les nombreuses objections de ceux qui débattaient avec lui à ce sujet l'en dissuadèrent. Il glissa al-Shamsiyya dans sa manche et alla voir le shaykh al-Huraifish pour lui demander conseil sur sa situation ; dès qu'il le vit, le shaykh dit : « Dieu nous a favorisés de Son Livre magnifique, de la grammaire et des fondements du droit ; qu'avons-nous à faire de la logique ? » Il répéta cela, et l'autre s'en retourna ; ce fut compté parmi les prodiges des deux hommes. Autre prodige : lorsqu'il venait assister aux leçons d'al-Shaykhuniyya, il descendait de sa mule et la laissait partir seule ; elle allait à al-Rumayla et revenait à la fin de la leçon, sans rien de plus ni de moins. Il mourut en 887 AH, à environ quatre-vingts ans {cite:shadharat-dhahab p. 346-347}.
 
-Il est mort en 887 de l’hégire, à environ quatre-vingts ans {cite:shadharat-dhahab p. 346-347}.
+## Chez Ibn al-Imad : Shadharat al-dhahab
+
+Ibn al-Imad inscrit parmi les décès de l'année 887 AH al-Sadr Sulayman ibn Abd al-Nasir al-Ubshithi, puis du Caire, shafi'ite et soufi, et cite al-Munawi disant qu'il s'adonna d'abord à l'adoration, rapporta des hadiths, étudia le fiqh et d'autres disciplines, enseigna, fit profiter autrui, donna des avis et prêcha, s'établit à al-Shaykhuniyya puis se tourna vers le soufisme, accomplit le pèlerinage plusieurs fois comme juge du mahmal, et laissa un commentaire de l'Alfiyya d'Ibn Malik ainsi que d'autres ouvrages. {cite:shadharat-dhahab vol. 9 p. 519}
+
+Il cite al-Munawi disant que Sulayman voulut étudier la logique, mais que les nombreuses objections de ceux qui débattaient avec lui l'en dissuadèrent, et qu'il alla voir le shaykh al-Harifish avec al-Shamsiyya dans sa manche pour lui demander conseil ; à sa vue, le shaykh dit que Dieu les avait favorisés de Son Livre, de la grammaire et des fondements du droit, et demanda ce qu'ils avaient à faire de la logique. Il répéta ces mots et Sulayman revint sur ses pas, et cela fut compté parmi les karamat des deux hommes. {cite:shadharat-dhahab vol. 9 p. 519}
+
+Parmi ses karamat, rapporte al-Munawi, il y eut ceci : lorsqu'il venait assister aux leçons d'al-Shaykhuniyya, il descendait de sa mule et la laissait partir seule ; elle allait à al-Rumayla et revenait à la fin de la leçon, sans rien de plus ni de moins. Al-Munawi dit qu'il mourut à environ quatre-vingts ans. {cite:shadharat-dhahab vol. 9 p. 519}
+
+La note de l'éditeur sur son nom renvoie à sa biographie dans al-Daw' al-lami' (3/ 265) et Jami' karamat al-awliya' (2/ 27). {cite:shadharat-dhahab vol. 9 p. 519}

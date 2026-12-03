@@ -8,4 +8,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ## Ringkasan
 Abu Ali Muhammad ibn al-Hasan ibn Muzaffar al-Hatimi al-Baghdadi, ahli bahasa dan juru tulis. Ia belajar sastra dari Abu Umar al-Zahid, seorang budak Tha'lab, dan sekelompok ulama yang belajar di bawah bimbingannya, termasuk Hakim al-Tanukhi. {cite:shadharat-dhahab p. 137}
 
-Ia menulis risalah Al-Hatimiyya di mana ia menjelaskan apa yang terjadi antara dirinya dan Al-Mutanabbi dalam menjelaskan pencurian dan cacat dalam puisinya. Al-Shadharat menyebutkan kematiannya sekitar tahun 390 H. {cite:shadharat-dhahab p. 137}
+Ia menulis risalah Al-Hatimiyya di mana ia menjelaskan apa yang terjadi antara dirinya dan Al-Mutanabbi dalam menjelaskan pencurian dan cacat dalam puisinya. Al-Shadharat memasukkannya dalam peristiwa tahun 388 H, sama seperti Ibn Khallikan dan al-Zirikli. {cite:shadharat-dhahab p. 137}

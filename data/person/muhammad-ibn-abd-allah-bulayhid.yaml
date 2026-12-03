@@ -6,16 +6,16 @@ names:
 gender: male
 roles: [scholar]
 traditions: [sunni]
-born: { edtf: "1892", hijri: "1310", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1957", hijri: "1377", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1882/1883", hijri: "1300", calendar: gregorian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam vol. 6 p. 246-247: 1300-1377 AH = 1883-1958 CE; Mawsu'at a'lam al-ulama wa-l-udaba (p. 111) gives 1310 AH (1892) and 1377 AH (1957). The museum follows al-A'lam", sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1957/1958", hijri: "1377", calendar: gregorian, precision: year, status: tradition, derived: true, note: "al-A'lam prints 1958; the Mawsu'at 1957; 1377 AH runs from August 1957 to August 1958", sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba] }
 summary:
-  ar: "عالم سعودي ولد سنة 1310هـ، من أسرة بليهد في نجد، وذُكر في كتب الأخبار المعاصرة."
-  en: "A Saudi scholar born in 1310 AH from the Bulayhid family of Najd, recorded in modern biographical sources."
-  es: "Un erudito saudí nacido en 1310 AH en el seno de la familia Bulayhid de Najd, del que se tiene constancia en fuentes biográficas modernas."
-  fr: "Un érudit saoudien né en 1310 AH, issu de la famille Bulayhid du Najd, mentionné dans des sources biographiques modernes."
-  ur: "ایک سعودی عالم جو 1310 ہجری میں نجد کے بلیحید خاندان سے پیدا ہوا، جو جدید سوانحی ذرائع میں درج ہے۔"
-  tr: "1310 Hicri doğumlu, Necd'deki Bilhid ailesinden bir Suudi bilgindir ve çağdaş haber kitaplarında adı geçmektedir."
-  id: "Seorang cendekiawan Saudi yang lahir pada tahun 1310 H, dari keluarga Bilhid di Najd, dan disebutkan dalam buku berita kontemporer."
+  ar: "عالم سعودي ولد سنة 1300هـ، من أسرة بليهد في نجد، وذُكر في كتب الأخبار المعاصرة."
+  en: "A Saudi scholar born in 1300 AH from the Bulayhid family of Najd, recorded in modern biographical sources."
+  es: "Un erudito saudí nacido en 1300 AH en el seno de la familia Bulayhid de Najd, del que se tiene constancia en fuentes biográficas modernas."
+  fr: "Un érudit saoudien né en 1300 AH, issu de la famille Bulayhid du Najd, mentionné dans des sources biographiques modernes."
+  ur: "ایک سعودی عالم جو 1300 ہجری میں نجد کے بلیحید خاندان سے پیدا ہوا، جو جدید سوانحی ذرائع میں درج ہے۔"
+  tr: "1300 Hicri doğumlu, Necd'deki Bilhid ailesinden bir Suudi bilgindir ve çağdaş haber kitaplarında adı geçmektedir."
+  id: "Seorang cendekiawan Saudi yang lahir pada tahun 1300 H, dari keluarga Bilhid di Najd, dan disebutkan dalam buku berita kontemporer."
 wings: [people]
 themes: [scripture-and-its-sciences]
 periods: [period/modern-era]

@@ -8,7 +8,7 @@ status:
 provenance: { generated_by: "translator subagent (claude-vast-7, machine translation)", model: claude-haiku-5-5, run: claude-vast-7-translate, source: "content/en/person/muhammad-ibn-abd-allah-bulayhid.md" }
 ---
 ## Aperçu
-Muhammad ibn Abdallah ibn Uthman ibn Sa'ud ibn Bulayhid, savant saoudien de la famille des Bulayhid du Najd. Il naquit en 1310 AH (1892 apr. J.-C.) et mourut en 1377 AH (1957 apr. J.-C.). {cite:mawsuat-a3lam-ulama-adaba p.111}
+Muhammad ibn Abdallah ibn Uthman ibn Sa'ud ibn Bulayhid, savant saoudien de la famille des Bulayhid du Najd. Il naquit en 1300 AH (1883 apr. J.-C.) et mourut en 1377 AH (1957 ou 1958 apr. J.-C.), selon al-Zirikli. {cite:al-aalam v.6 p.246-247}
 
 Il est mentionné dans les histoires contemporaines. Ses travaux et sa vie exigent une source complémentaire.
 

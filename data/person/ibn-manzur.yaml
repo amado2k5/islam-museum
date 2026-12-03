@@ -26,7 +26,7 @@ relations:
   - { type: lived_in, target: place/lamta-maghreb, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/kashf-zunun-furqan] }
   - { type: born_in, target: place/cairo, sources: [source/tdv-ibn-manzur] }
   - { type: died_in, target: place/cairo, sources: [source/tdv-ibn-manzur] }
-sources: [source/kashf-zunun-furqan, source/al-aalam, source/durar-kamina-jil-1993, source/wikidata, source/tdv-ibn-manzur]
+sources: [source/kashf-zunun-furqan, source/al-aalam, source/durar-kamina-jil-1993, source/wikidata, source/tdv-ibn-manzur, source/islamenc]
 external_ids:
   wikidata: Q1397028
   viaf: "2625315"

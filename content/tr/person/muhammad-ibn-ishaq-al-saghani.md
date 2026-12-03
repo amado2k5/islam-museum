@@ -2,11 +2,17 @@
 id: person/muhammad-ibn-ishaq-al-saghani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muhammad-ibn-ishaq-al-saghani.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-11-translate, source: "Ibn al-Imad, Shadharat al-dhahab (extracted text)" }
 ---
-## Genel Bakış
-Muhammed bin İshak, Ebu Bekir el-Saghani, ardından el-Bağdadi, hadis alimi ve otoriter olarak anılmıştır; İbn el-İmad tarafından 270 Hicri yılında Sefer ayında bahsedilmiştir; bu, Türevsel Müze Dönüşümü'ne {cite:shadharat-dhahab vol. 3 p. 301} göre 883 yılına denk gelir. Kitabın editörü, bunun el-Saghani hakkında da söylendiğini belirtir {cite:shadharat-dhahab vol. 3 p. 301}.
+## Genel bakış
+Muhammed b. İshâk, Ebû Bekir es-Saganî, sonra el-Bağdâdî; hâfız ve hüccet. İbn el-İmâd onu 270 yılı ölümleri arasında, Safer ayında anar; bu yıl, müzenin türetilmiş dönüşümüne göre 883 M'ye karşılık gelir {cite:shadharat-dhahab vol. 3 p. 301}. Kitabın editörü, onun için «es-Sağânî» adının da kullanıldığını belirtir {cite:shadharat-dhahab vol. 3 p. 301}.
 
-## Biyografisi
-İbn el-İmad, Yezid bin Harun ve sınıfını {cite:shadharat-dhahab vol. 3 p. 301} duyduğunu söyler.
+## Hayatı
+İbn el-İmâd, Yezîd b. Hârûn ve onun tabakasından işittiğini söyler {cite:shadharat-dhahab vol. 3 p. 301}.
+
+## İbn el-İmâd'da: «Şezerâtü'z-Zeheb»
+
+İbn el-İmâd, 270 yılı ölümleri arasında Muhammed b. İshâk Ebû Bekir es-Saganî, sonra el-Bağdâdî, hâfız ve hüccet'i anar ve Safer ayında vefat ettiğini, Yezîd b. Hârûn ve onun tabakasından işittiğini söyler. {cite:shadharat-dhahab vol. 3 p. 301}
+
+Editörün dipnotuna göre ona «es-Sağânî» de denir. Editör, Nesâî'nin «sika, hadis ehli, imamlığına ve ilmine rağmen kendini büyük görürdü» sözünün basılı metinde es-Saganî'nin tercümesinin sonunda da geçtiğini, bunun bir hata olduğunu belirtir ve «el-İber» (2/ 52) kaynağına atıf yapar; metinde bu söz, yanındaki Muhammed b. Müslim b. Vâre'nin tercümesinde yer alır, es-Saganî'nin tercümesinde değil. {cite:shadharat-dhahab vol. 3 p. 301}

@@ -13,3 +13,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## من سلسلة شرح الحكم العطائية ⁦(عمر عبد الكافي)⁩
 يروي عمر عبد الكافي أن السيد بن الحدير كان يتلو القرآن ليلا عندما بدأ حصانه، ورأى فوقه شيئا يشبه المظلة مع ما يشبه المصابيح، فتوقف عن الترديد؛ قال له النبي: "تلا يا وسيد"، وأوضح أن الملائكة نزلوا لتلاوته، وأنه لو استمر في التلاوة لكان سكان المدينة سيرونهم. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:34:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:34:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:35:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:35:30} ويخلص إلى أنه عندما يتلو الرجل الصالح بقلب حاضر، تهب الرحمة على تلاوته. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:35:30}
+
+## في موسوعة المحتوى الإسلامي
+تقول البطاقة إن كنيته أبو يحيى وقيل أبو عتيك، وإنه أنصاري أوسي أشهلي وأحد النقباء الاثني عشر ليلة العقبة، أسلم قديمًا وكان يُعدّ من عقلاء الأشراف {cite:islamenc 108/10222}.

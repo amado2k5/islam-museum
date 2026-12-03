@@ -16,4 +16,4 @@ His books include al-Kharaij wa-l-Jaraih (printed), on the miracles of the Proph
 
 ## Death
 
-He died in the town of Qum, where his tomb is. {cite:al-aalam vol. 3 p. 104} Al-Zirikli gives his death as 573 AH. {cite:al-aalam vol. 3 p. 104}
+He died in the town of Qum, where his tomb is. {cite:al-aalam vol. 3 p. 104} Al-Zirikli gives his death as 573 AH {cite:al-aalam vol. 3 p. 104}, which is 1177-1178 CE; the Gregorian year 1187 printed beside it in al-A'lam does not match the Hijri year, and the museum uses the Hijri year.

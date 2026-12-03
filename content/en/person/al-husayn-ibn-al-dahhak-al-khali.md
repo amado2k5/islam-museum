@@ -9,7 +9,7 @@ provenance: { generated_by: "Claude Code subagent (prose-gaps person) from rente
 Al-Husayn ibn al-Dahhak ibn Yasir al-Bahili, a poet of Basra by birth and upbringing, of Khurasani origin, titled al-Khali' al-Ashqar. {cite:mawsuat-a3lam-ulama-adaba p.164}
 
 ## His life
-The encyclopaedia estimates his birth at about 773 CE, and his death at 251 AH (864 CE). {cite:mawsuat-a3lam-ulama-adaba p.164}
+The encyclopaedia estimates his birth at about 773 CE, and his death at 251 AH (864 CE). {cite:mawsuat-a3lam-ulama-adaba p.164} Ibn Khallikan and al-Zirikli instead give his death in 250 AH at nearly a hundred years old and his birth in 162 AH (about 778-779 CE) {cite:wafayat-ayan vol. 2 p. 168}; the museum records those two dates.
 
 ## In Ibn Khallikan: the Wafayat al-A'yan
 Ibn Khallikan entries Abu Ali al-Husayn ibn al-Dahhak ibn Yasir, the poet of Basra known as al-Khali' ("the libertine"), says he was a client of the descendants of the Companion Salman ibn Rabi'a al-Bahili and that his origin was Khurasan. He describes him as a witty, natural poet, skilled in many kinds of verse, who mixed in the caliphs' gatherings to a degree reached only by Ishaq ibn Ibrahim al-Mawsili, who came near him or equalled him. {cite:wafayat-ayan vol. 2 p. 162}

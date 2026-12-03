@@ -2,10 +2,19 @@
 id: person/ibn-al-sai
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-al-sai.md}
+translators: ["Claude Haiku 5.5, machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-10-translate, source: "translated from content/ar/person/ibn-al-sai.md" }
+status: { review: published }
 ---
 ## Özet
-Ali ibn Encib ibn Osman ibn Abdullah Ebu Talib, Taceddin ibn al-Sa'i: büyük tarihçilerden biri, 674 Hicri (1275) yılında Bağdat'ta doğup ölmüş ve Mustansiriya kitaplarının koruyucusuydu. {cite:al-aalam v.4 p.264}
+Ali b. Enceb b. Osman b. Abdullah, Ebu Talib, Tacüddin İbnü's-Sâî: tarihin büyük yazarlarındandır. Doğumu ve ölümü 674 H. (1275 M.) yılında Bağdat'ta olmuş, Mustansıriyye kütüphanesinin hâzinliğini yapmıştır. {cite:al-aalam v.4 p.264}
 
-Eserleri arasında, yıllar içinde düzenlenmiş ve 656 Hicri yılına ulaşan yirmi beş ciltlik "Al-Jami' al-Mukhtasar fi Unwan al-Tarikh wa 'Uyun al-Siyar" ile birlikte "Şairlerin Tarihi", "Akhbar al-Hallaj," "Akhbar Qudat Baghdad," "Akhbar al-Wazira," "Dhayl Tarikh Bağdat", "Tabaqat al-Fuqaha," "Ghurar al-Muhadara" ve "Akhbar al-Musannifin" bulunmaktadır. {cite:al-aalam v.4 p.264}
+Eserleri arasında yirmi beş cilt olarak yıllara göre düzenlediği ve 656 H. yılına kadar getirdiği «الجامع المختصر في عنوان التاريخ وعيون السير» ile «تاريخ الشعراء», «أخبار الحلاج», «أخبار قضاة بغداد», «أخبار الوزراء», «ذيل تاريخ بغداد», «طبقات الفقهاء», «غرر المحاضرة» ve «أخبار المصنفين» vardır. {cite:al-aalam v.4 p.264}
+
+## Ez-Ziriklî'de: «el-A'lâm»
+
+Ziriklî, Ali b. Enceb b. Osman b. Abdullah, Ebu Talib Tacüddin'in biyografisini verir; İbnü's-Sâî diye bilinen bu kişinin hayatını 593 ile 674 H. (1197 - 1275 M.) arasında gösterir. Onu tarihin büyük yazarlarından sayar; Bağdat'ta doğup orada öldüğünü ve Mustansıriyye'nin kitaplarının hâzinliğini yaptığını belirtir. {cite:al-aalam vol. 4 p. 265}
+
+Ziriklî eserleri arasında yirmi beş cilt olan, yıllara göre düzenlenmiş ve 656 H. yılının sonuna kadar gelen «الجامع المختصر في عنوان التاريخ وعيون السير» kitabını anar ve dokuzuncu cildinin basıldığını yazar; ardından «تاريخ الشعراء», «أخبار الحلاج», «أخبار قضاة بغداد», «أخبار الوزراء», «ذيل تاريخ بغداد», «طبقات الفقهاء», «غرر المحاضرة» ve «أخبار المصنفين» (yazma), «مناقب الخلفاء العباسيين», «المحب والمحبوب» kitabı, «جهات الأئمة الخلفاء من الحرائر والإماء» adlı «نساء الخلفاء» (basılmış), «الزهاد», «الإيضاح عن الأحاديث الصحاح», «إرشاد الطالب إلى معرفة المذاهب» ve Hariri'nin «المقامات» şerhini sayar. {cite:al-aalam vol. 4 p. 265}
+
+Dipnotunda «علماء بغداد» (137), «التبيان» (yazma), «آداب اللغة» (3: 199), «البداية والنهاية» (13: 270), «الحوادث الجامعة» (386), «مجلة المقتبس» (3: 95) ve «الجواهر المضية» (1: 354) kaynaklarına atıfta bulunur. «الجواهر المضية»nin onu «İbnü's-Sâatî» diye andığını, bunun bir dayısı olan Ahmed b. Ali b. Tağlib'e nispetle olduğunu; dayısının babasının saatçi olduğunu ve Mustansıriyye'nin kapısında saatler yaptığını anlatır; Ziriklî ayrıca diğer kaynakların onu İbnü's-Sâî olarak tanımladığını belirtir. {cite:al-aalam vol. 4 p. 265}

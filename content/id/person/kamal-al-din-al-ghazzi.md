@@ -2,10 +2,19 @@
 id: person/kamal-al-din-al-ghazzi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/kamal-al-din-al-ghazzi.md}
+translators: ["Claude Haiku 5.5, machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-10-translate, source: "translated from content/ar/person/kamal-al-din-al-ghazzi.md" }
+status: { review: published }
 ---
 ## Ringkasan
-Muhammad bin Muhammad Sharif bin Shams al-Din Muhammad bin Abdul Rahman al-Ghazi al-Amiri al-Husayni al-Siddiqi, Abu al-Fadl Kamal al-Din: Sejarawan, ahli silsilah, dan penulis, ia adalah Mufti para Shafi'i di Damaskus. Ia lahir dan meninggal di sana pada tahun 1214 H (1799 M). {cite:al-aalam v.7 p.70}
+Muhammad bin Muhammad Syarif bin Syams al-Din Muhammad bin Abd al-Rahman al-Ghazzi al-'Amiri al-Husaini al-Shiddiqi, Abu al-Fadl Kamal al-Din: sejarawan, ahli silsilah, dan sastrawan; menjadi mufti Syafi'iyah di Damaskus. Ia lahir dan wafat di sana pada tahun 1214 H (1799 M). {cite:al-aalam v.7 p.70}
 
-Ia menulis puisi yang baik dan menulis buku, termasuk "Al-Tadhkira al-Kamaliyya" dalam dua puluh jilid berjudul "Al-Durr al-Maknoon wa al-Juman al-Masunun min Fara'id al-Ulum wa Fawaid al-Funun," "Al-Mawrid al-Ansi" dalam biografi Sheikh Abdul Ghani al-Nabulsi, dan "Al-Na't al-Akmal li Ashab al-Imam Ahmad ibn Hanbal." {cite:al-aalam v.7 p.70}
+Ia memiliki syair yang baik dan kitab-kitab, di antaranya «التذكرة الكمالية» dalam dua puluh jilid, yang ia beri nama «الدر المكنون والجمان المصون من فرائد العلوم وفوائد الفنون»; «المورد الأنسي» tentang biografi Syekh Abd al-Ghani al-Nabulusi; dan «النعت الأكمل لأصحاب الإمام أحمد بن حنبل». {cite:al-aalam v.7 p.70}
+
+## Menurut az-Zirikli: «al-A'lam»
+
+az-Zirikli memuat biografi Muhammad bin Muhammad Syarif bin Syams al-Din Muhammad bin Abd al-Rahman al-Ghazzi al-'Amiri al-Husaini al-Shiddiqi, Abu al-Fadl Kamal al-Din, dan menghitung masa hidupnya antara 1173 dan 1214 H (1759 dan 1799 M). Ia menggambarkannya sebagai sejarawan, ahli silsilah, dan sastrawan, mufti Syafi'iyah di Damaskus, tempat ia lahir dan wafat, yang memiliki syair yang baik dan kitab-kitab. {cite:al-aalam vol. 7 p. 70-71}
+
+Di antara kitabnya ia mencatat «التذكرة الكمالية» (naskah) dalam dua puluh jilid, yang ia beri nama «الدر المكنون والجمان المصون من فرائد العلوم وفوائد الفنون», dan menambahkan bahwa ia sendiri telah melihat empat jilidnya dan mengambil manfaat darinya; «المورد الأنسي» (naskah) tentang kehidupan Syekh Abd al-Ghani al-Nabulusi; dan «النعت الأكمل لأصحاب الإمام أحمد بن حنبل». {cite:al-aalam vol. 7 p. 71}
+
+Dalam catatan kakinya ia merujuk kepada muqaddimah Syarh al-Umm (naskah), al-Jabarti (2: 196), Rawd al-bashar (199) dan catatan penulis sendiri. {cite:al-aalam vol. 7 p. 71}

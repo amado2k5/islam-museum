@@ -7,7 +7,7 @@ provenance: { generated_by: "Claude Code subagent (prose-gaps person) from rente
 ---
 
 ## Overview
-Muhammad ibn Abdallah ibn Uthman ibn Sa'ud ibn Bulayhid, a Saudi scholar of the Bulayhid family in Najd. He was born in 1310 AH (1892 CE) and died in 1377 AH (1957 CE). {cite:mawsuat-a3lam-ulama-adaba p.111}
+Muhammad ibn Abdallah ibn Uthman ibn Sa'ud ibn Bulayhid, a Saudi scholar of the Bulayhid family in Najd. He was born in 1300 AH (1883 CE) and died in 1377 AH (1957 or 1958 CE) according to al-Zirikli {cite:al-aalam v.6 p.246-247}; the Mawsu'at a'lam al-ulama wa-l-udaba gives 1310 AH (1892 CE) and 1377 AH (1957 CE) {cite:mawsuat-a3lam-ulama-adaba p.111}. The museum follows al-A'lam.
 
 He is mentioned in contemporary histories. His works and life need an additional source.
 
