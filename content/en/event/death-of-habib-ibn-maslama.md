@@ -2,15 +2,16 @@
 id: event/death-of-habib-ibn-maslama
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-of-habib-ibn-maslama.md}
 ---
 ## Overview
-[[person/habib-ibn-maslama|Habib ibn Maslama]] died in Damascus in 42 AH at the age of thirty-five, according to al-Baladhuri. {cite:futuh-buldan-maarif-1407 p.288}
+[[person/habib-ibn-maslama|Habib bin Maslama]] Ia meninggal di Damaskus pada tahun 42 H, pada usia tiga puluh lima tahun, menurut al-Balduri. {cite:futuh-buldan-maarif-1407 p.288}
 
-## Before his death
-al-Baladhuri relates that Habib wrote to Uthman ibn Affan about what he had conquered in the land of Armenia. Uthman judged that he should be a raider on the frontiers of Syria and al-Jazira, and he appointed [[person/hudhayfa-ibn-al-yaman|Hudhayfa ibn al-Yaman]] over the Armenian frontier. Then he ordered Habib to withdraw and leave Silat ibn Zufar al-Absi there, and Habib returned to Syria to raid the Byzantines. {cite:futuh-buldan-maarif-1407 p.288}
+## Sebelum kematiannya
+Al-Baldhuri menceritakan bahwa Habib menulis kepada Uthman ibn Affan tentang invasinya di Armenia. Uthman memutuskan bahwa ia harus menjadi penakluk di perbatasan Suriah dan Semenanjung Arab, sehingga ia diangkat [[person/hudhayfa-ibn-al-yaman|Hudhayfah ibn al-Yaman]] Melintasi perbatasan Armenia. Habib kemudian memerintahkan penarikan dan meninggalkan Silat ibn Zafar al-Absi di sana, dan Habib kembali ke Suriah untuk menyerang Bizantium. {cite:futuh-buldan-maarif-1407 p.288}
 
-## In Damascus
-Habib settled in Homs, and then [[person/muawiya-ibn-abi-sufyan|Mu'awiya]] moved him to [[place/damascus|Damascus]], where he died. al-Baladhuri says that Mu'awiya sent him with an army to aid Uthman while Uthman was besieged. When he reached Wadi al-Qura, news came of Uthman's killing, and he turned back. {cite:futuh-buldan-maarif-1407 p.288}
+## Di Damaskus
+Habib kemudian menetap di Homs [[person/muawiya-ibn-abi-sufyan|Muawiya]] Saya memindahkannya ke [[place/damascus|Damaskus]], tempat ia meninggal. Al-Belduri mengatakan bahwa Muawiya mengirimnya dengan pasukan untuk membantu Uthman selama pengepungan Uthman. Ketika ia tiba di Wadi al-Qura, kabar kematian Uthman datang, sehingga ia kembali. {cite:futuh-buldan-maarif-1407 p.288}
 
-The Gregorian date is derived from the Hijri date.
+Sejarah Gregorian berasal dari kalender Hijriah.

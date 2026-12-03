@@ -2,14 +2,15 @@
 id: event/companions-dream-of-laylat-al-qadr
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/companions-dream-of-laylat-al-qadr.md}
 ---
 
 ## The story
-It reached Malik that men of the Companions saw Laylat al-Qadr in a dream in the last ten nights, and the Messenger of God said: I see your dreams have agreed on the last third; whoever seeks it should seek it in the last third. The muhaqqiq notes Yahya transmitted it as a mursal report {cite:muwatta-maruf-1997} [[passage/muwatta-5-895|Muwatta 895]].
+Malik sampai pada bahwa para sahabat melihat Laylat al-Qadr dalam mimpi selama sepuluh malam sebelumnya, maka Rasulullah berkata: Aku melihat mimpimu telah disepakati di sepertiga terakhir; dan siapa pun yang mencarinya harus mencarinya di sepertiga terakhir. Penyelidik menyebutkan bahwa Yahya mengirimkannya sebagai laporan dinding {cite:muwatta-maruf-1997} [[passage/muwatta-5-895|Moata 895]].
 
-## The meaning
-In this report the dream can be collective evidence for times of worship; the Prophet's saying that the dreams agreed on the last third is a sign it is the promised night {cite:muwatta-maruf-1997}.
+## Makna
+Dalam laporan ini, mimpi dapat menjadi panduan kolektif untuk waktu ibadah; pernyataan Nabi bahwa mimpi yang disepakati di sepertiga terakhir adalah tanda bahwa itu adalah Malam yang Dijanjikan {cite:muwatta-maruf-1997}.
 
 ## Notes
-Among the texts of dreams in the Muwatta; this browser shows it in the dreams section {cite:muwatta-maruf-1997}.
+Di antara teks mimpi di Moata, browser ini menampilkannya di bagian mimpi {cite:muwatta-maruf-1997}.

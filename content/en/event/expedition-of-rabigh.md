@@ -2,20 +2,20 @@
 id: event/expedition-of-rabigh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/expedition-of-rabigh.md}
 ---
+## Ringkasan
+Pada Shawwal tahun 1 H (April 623 M), Nabi mengirim kompi kedua yang dipimpin oleh sepupunya [[person/ubayda-ibn-al-harith|Ubaidah ibn al-Harith ibn al-Muttalib]] Ada enam puluh penumpang dari [[group/muhajirun|Imigran]], dan mereka menemukan sekelompok Quraisy di perut [[place/rabigh|Rabigh]]. {cite:mubarakpuri-raheeq p.198}
 
-## Summary
-In Shawwal 1 AH (April 623 CE) the Prophet sent a second detachment under his cousin [[person/ubayda-ibn-al-harith|Ubayda ibn al-Harith ibn al-Muttalib]], with sixty riders of the [[group/muhajirun|Muhajirun]]. At Batn [[place/rabigh|Rabigh]] they met a company of Quraysh. {cite:mubarakpuri-raheeq p.198}
+## Pertemuan dan Melempar
+Brigade kompi berwarna putih yang membawanya [[person/mistah-ibn-uthatha|Perabot Kopi Datar]], dan itu melawan Quraisy [[person/abu-sufyan-ibn-harb|Abu Sufyan Sakhr ibn Harb]] (Juga dikatakan: Ikrimah ibn Abi Jahl) dengan dua ratus penunggang kuda. {cite:mubarakpuri-raheeq p.198} {cite:zad-al-maad 2/84}
 
-## The encounter and the shooting
-The detachment's banner was white and was carried by [[person/mistah-ibn-uthatha|Mistah ibn Uthatha]]. Over Quraysh was [[person/abu-sufyan-ibn-harb|Abu Sufyan Sakhr ibn Harb]] (or, it is said, Ikrima ibn Abi Jahl), with two hundred riders. {cite:mubarakpuri-raheeq p.198} {cite:zad-al-maad 2/84}
+Kedua pihak melempar bangsawan mereka dan tidak menghunus pedang, dan dia melempar [[person/saad-ibn-abi-waqqas|Saad bin Abi Waqqas]] Kaum musyrik dengan panah, jadi itu adalah panah pertama yang dilemparkan ke jalan Allah dalam Islam. {cite:mubarakpuri-raheeq p.198}
 
-The two sides exchanged arrows and did not draw their swords. [[person/saad-ibn-abi-waqqas|Sa'd ibn Abi Waqqas]] shot an arrow at the polytheists, and it was the first arrow shot in the cause of God in Islam. {cite:mubarakpuri-raheeq p.198}
-
-## The two Companions' defection
-Two Companions who had come out with the Meccan army as a way of escape joined the detachment: [[person/al-miqdad-ibn-amr|al-Miqdad ibn Amr al-Bahrani]] and [[person/utba-ibn-ghazwan|Utba ibn Ghazwan al-Mazini]]. They crossed over to the Muslims and returned with them to Medina. {cite:mubarakpuri-raheeq p.198} {cite:ibn-hisham-sira 1/597}
+## Bias Para Pendamping
+Kompi menyaksikan penyatuan dua rekan yang pergi bersama tentara Mekah untuk melarikan diri: [[person/al-miqdad-ibn-amr|Al-Miqdad bin Amr Al-Bahrani]] و [[person/utba-ibn-ghazwan|Utbah bin Ghazwan Al-Mazni]], maka mereka berpihak pada Muslim dan kembali bersama mereka ke Madinah. {cite:mubarakpuri-raheeq p.198} {cite:ibn-hisham-sira 1/597}
 
 
-## In The Sealed Nectar (pp.197–200)
-In Shawwal of the first year of the Hijra the Prophet sent Ubayda ibn al-Harith with sixty riders. He met Abu Sufyan with two hundred men at Batn Rabigh. The two sides exchanged arrows without fighting. Miqdad ibn Amr and Utba ibn Ghazwan, who were Muslims who had gone out with the disbelievers, joined the Muslims. {cite:mubarakpuri-raheeq p.198}.
+## Dalam Nektar Tertutup (hlm. 197–200)
+Pada Shawwal tahun pertama Hijrah, Nabi mengirim Ubaidah ibn al-Harith dengan enam puluh penunggang kuda, dan Abu Sufyan bertemu dua ratus orang dari suku Rabigh. Kedua pihak dipersenjatai oleh bangsawan dan tidak terjadi pertempuran. Al-Miqdad ibn Amr dan Utbah ibn Ghazwan, yang beragama Islam, bergabung dengan Muslim dan berpihak pada kaum kafir {cite:mubarakpuri-raheeq p.198}.
