@@ -2,12 +2,12 @@
 id: person/khattab-al-abid
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/khattab-al-abid.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/khattab-al-abid.md}
 ---
 ## Résumé
-Khattab al-Abid se détourna des péchés et poursuivit la facilité de la vie suivante. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] lui fait mention dans le dixième volume de [[work/hilyat-al-awliya|Hilyat al-Awliya]], imprimé numéro 505, séquence 506, page 144. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}
+Les paroles des fidèles sont une errance sur le péché et une quête de réconfort. Il est traduit [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Dans la dixième partie "[[work/hilyat-al-awliya|Ornement pour saint]]» (Biographie imprimée 505) à la page 144, ordre 506. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}
 
-## La trace d'un péché
-Mukhallad relate d'après Khattab al-Abid : un serviteur peut commettre un péché entre lui et Dieu, puis ses frères le rencontrent et en voient la trace sur lui. Un mot dans le rapport n'est pas clair dans le scan et n'est pas donné ici. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}
+## L'impact de la culpabilité sur le visage
+Mukhlad raconte d'un discours d'un fidèle : Le serviteur a péché entre lui et Dieu, et il a rencontré ses frères et constaté l'impact sur lui. Un mot dans le rapport est flou lors d'un examen et n'est pas prouvé ici. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}

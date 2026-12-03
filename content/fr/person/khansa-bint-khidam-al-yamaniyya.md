@@ -2,13 +2,13 @@
 id: person/khansa-bint-khidam-al-yamaniyya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/khansa-bint-khidam-al-yamaniyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/khansa-bint-khidam-al-yamaniyya.md}
 ---
 ## Résumé
-Khansa' bint Khidam était une femme arabe du Yémen qu [[person/ibn-al-jawzi|'Ibn al-Jawzi]] place en tête parmi les femmes dévotes du [[place/yemen|Yémen]] à [[work/sifat-al-safwa|Sifat al-Safwa]], affirmant qu'elle n'est pas la Compagne du même nom ([[person/al-khansa-bint-khidham|Khansa' bint Khidham al-Ansariyya]]). {cite:sifat-al-safwa-tartusi-2012 p.415}
+Khansa bint Khaddam était une femme arabe au Yémen, ce qui la rend [[person/ibn-al-jawzi|Ibn al-Jawzi]] dans [[work/sifat-al-safwa|Caractéristique d'élite]] Premiers fidèles [[place/yemen|Yémen]], et il a été précisé qu'il n'était pas une amie du même nom ([[person/al-khansa-bint-khidham|Khansa bint Khadham al-Ansariyya]]). {cite:sifat-al-safwa-tartusi-2012 p.415}
 
-## In Sifat al-Safwa
-Il rapporte de Hafs ibn Amr al-Ju'fi qu'elle était une femme majestueuse d'une grande beauté qui jeûna pendant quarante ans jusqu'à ce que sa peau s'accroche à ses os, pleura jusqu'à perdre la vue, et resta debout en prière jusqu'à ce que ses jambes fléchissent. {cite:sifat-al-safwa-tartusi-2012 p.415}
-[[person/tawus-ibn-kaysan|Tawus]] et [[person/wahb-ibn-munabbih|Wahb ibn Munabbih]] la tenaient en haute estime ; lorsque les yeux se fermaient, elle appelait d'une voix triste demandant à Dieu de ressusciter les obéissants et de tenir Sa promesse envers eux, et des pleurs se faisaient entendre dans les maisons autour d'elle. {cite:sifat-al-safwa-tartusi-2012 p.415}
-L'éditeur note que *Taqrib al-Tahdhib* et *Tahdhib al-Tahdhib* connaissent Khansa' bint Khidam comme un Compagnon bien connu, donc la distinction entre les deux femmes repose sur la déclaration d'Ibn al-Jawzi. {cite:sifat-al-safwa-tartusi-2012 p.415}
+## En qualité d'élite
+Hafs ibn Amr al-Ju'fi raconte qu'elle était une femme noble, belle et captivante ; elle vécut quarante ans jusqu'à ce que sa peau s'accroche à l'os, pleura jusqu'à ce que ses yeux disparaissent, puis se redressa jusqu'à s'asseoir sur ses pieds. {cite:sifat-al-safwa-tartusi-2012 p.415}
+Et il l'était [[person/tawus-ibn-kaysan|Peacock]] و [[person/wahb-ibn-munabbih|Wahb ibn Munabbih]] Ils amplifiaient son statut, et lorsque ses yeux se calmaient, il appelait d'une voix triste, suppliant Dieu d'envoyer l'obéissant pour tenir Sa promesse envers eux, afin que le cri soit entendu dans la foule autour de lui. {cite:sifat-al-safwa-tartusi-2012 p.415}
+L'éditeur note que « Taqrib al-Tahdhib » et « Tahdhib al-Tahdhib » mentionnent Khansa bint Khaddam, une célèbre Compagne, donc la différence entre les deux femmes demeure selon Ibn al-Jawzi. {cite:sifat-al-safwa-tartusi-2012 p.415}

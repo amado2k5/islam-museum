@@ -2,15 +2,15 @@
 id: person/kazasker-mustafa-izzet
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/kazasker-mustafa-izzet.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/kazasker-mustafa-izzet.md}
 ---
 ## Résumé
-Mustafa Izzet Efendi (1801–76) était un musicien accompli et récitateur du Coran qui étudia la calligraphie avec Yesarizade Mustafa Izzet, dont il prit le nom de plume Izzet, et servit comme juge en chef (kazasker) d'Anatolie. {cite:blair-islamic-calligraphy-2006 p. 569} {cite:blair-islamic-calligraphy-2006 p. 570}
+Mustafa Izzat Effendi (1801–1876) était un musicien talentueux et un lecteur du Coran. Il étudia la calligraphie sous la direction de son mentor Mustafa Ezzet, qui lui prit le titre d'« Izzet », et servit comme juge militaire en Anatolie. {cite:blair-islamic-calligraphy-2006 p. 569} {cite:blair-islamic-calligraphy-2006 p. 570}
 
-## Les ronds de Sainte-Sophie
-Ses œuvres les plus célèbres sont les huit rondelles conçues en 1859 pour être suspendues sous le dôme à l'intérieur de la mosquée congrégationniste convertie à partir de la grande église de [[building/hagia-sophia|Sainte-Sophie]] à Istanbul. Écrites en or thuluth jali sur un fond ultramarin, elles contiennent les noms de Dieu, de Muhammad, des quatre califes, ainsi que de Hasan et Husayn. Les plus grands de leur type, ils mesurent huit mètres de diamètre, avec des traits d'environ 35 cm de large qui ont dû être agrandis par des carrés. Des versions plus petites subsistent sur du carton et du bois, les lettres dorées sur les lettres en bois sculptées en relief pour capter la lumière. {cite:blair-islamic-calligraphy-2006 p. 543} {cite:blair-islamic-calligraphy-2006 p. 544}
+## Tablette Hagia Sophia
+Son œuvre la plus célèbre est celle des huit panneaux ronds qu'il conçut en 1859 pour les accrocher sous le dôme d'une mosquée qui avait été convertie à partir d'une église [[building/hagia-sophia|Sainte-Sophie]] La Grande Mosquée d'Istanbul. Cette mosquée est inscrite d'un tiers d'or clair sur le sol en lapis-lazuli, portant les noms de Sa Sainteté, celui du prophète Muhammad, ainsi que les noms de quatre califes, Hasan et Husayn. C'est la plus grande de son genre, chacun de huit mètres de diamètre et mesurant environ 35 cm, elle doit donc avoir été agrandie en forme carrée. Des copies plus petites subsistent encore sur carton et bois, avec des lettres dorées gravées dans le bois pour refléter la lumière. {cite:blair-islamic-calligraphy-2006 p. 543} {cite:blair-islamic-calligraphy-2006 p. 544}
 
-## Lien avec les maîtres antérieurs
-[[person/sheila-blair|Blair]] cite un spécimen calligraphique du [[person/shaykh-hamdullah|cheikh Hamdallah]] publié à côté d'une copie fidèle de Mustafa Izzet, les deux écritures étant pratiquement identiques — preuve que les calligraphes ultérieurs pratiquaient en copiant la main de Hamdallah. La collection Khalili conserve deux spécimens de sa main datés de 1288/1871–2 et 1291/1874–5. {cite:blair-islamic-calligraphy-2006 p. 558} {cite:blair-islamic-calligraphy-2006 p. 564}
+## Sa relation avec ceux qui l'ont précédé
+Souviens-toi [[person/sheila-blair|Blair]] Modèle linéaire de [[person/shaykh-hamdullah|Cheikh Hamdallah]] Il plaça à côté d'une copie similaire à l'écriture de Mustafa Izzat, de sorte que les deux lignes étaient presque identiques, indiquant que les érudits pratiquèrent plus tard la copie de son écriture. Dans la collection de Khalili, on trouve deux exemples de ses œuvres, datés de 1288 H/1871–1872 apr. J.-C. et 1291 H/1874–1875 apr. J.-C. {cite:blair-islamic-calligraphy-2006 p. 558} {cite:blair-islamic-calligraphy-2006 p. 564}

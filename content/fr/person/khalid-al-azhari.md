@@ -2,17 +2,16 @@
 id: person/khalid-al-azhari
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/khalid-al-azhari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/khalid-al-azhari.md}
 ---
+## Résumé
+Khalid ibn Abdullah ibn Abi Bakr al-Azhari était un grammairien et linguiste égyptien. Il apprit l'arabe auprès des érudits de son époque en Égypte. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Vue d'ensemble
-Khalid ibn Abdallah ibn Abi Bakr al-Azhari, grammairien et philologue égyptien. Il a appris l'arabe auprès des érudits de son époque en Égypte. {cite:mawsuat-a3lam-ulama-adaba}
+Les données ne mentionnent pas leurs dates de naissance ou de décès. Des sources supplémentaires sont nécessaires.
 
-Les données n'enregistrent pas ses dates de naissance ou de décès. Il faut une source supplémentaire.
+## Sa vie et sa renommée
+Khalid ibn Abdullah ibn Abi Bakr al-Azhari était un grammairien égyptien né à Girga, en Haute-Égypte, si bien que les nisba l'appelaient parfois al-Jurjawi. Il mourut au Caire en 905 H (1499 AD). Il était très célèbre à son époque, et al-Suyuti est considéré comme l'un de ses élèves. {cite:encyclopaedia-of-islam-2 vol. 1 p. 870-871}
 
-## Vie et renommée
-Khalid b. 'Abd Allah b. Abi Bakr al-Azhari, grammairien égyptien, naquit à Jirja en Haute-Égypte, d'où l'appellation ethnique al-Jirjawi lui est parfois attribuée. Il mourut au Caire en 905 H (1499). Il jouissait d'une grande renommée à son époque, et al-Suyuti est considéré parmi ses élèves. {cite:encyclopaedia-of-islam-2 vol. 1 p. 870-871}
-
-## Œuvres
-Son traité grammatical est le Muqaddima al-Azhariyya fi 'ilm al-'arabiyya, imprimé à Bulaq (1252 H) avec son propre commentaire et, dans des éditions ultérieures, avec des gloses de divers scolaris. Il écrivit plusieurs manuels de grammaire, un commentaire sur le commentaire d'Ibn Hisham sur l'Alfiyya d'Ibn Malik, ainsi que des commentaires sur la Burda d'al-Busiri et sur le Jarrumiyya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 870-871}
+## Ses œuvres
+Son livre de grammaire le plus célèbre est « Al-Muqaddimah Al-Azhariyya fi 'Ilm al-Arabiya », imprimé à Bulaq en 1252 H avec un commentaire de son auteur, et dans des éditions ultérieures avec des annotations de plusieurs érudits. Il écrivit de nombreux ouvrages pédagogiques sur la grammaire, des commentaires sur le commentaire d'Ibn Hisham sur l'Alfiyyah d'Ibn Malik, sur le commentaire d'Al-Busiri sur Al-Burda, et sur Al-Jarumiyyah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 870-871}

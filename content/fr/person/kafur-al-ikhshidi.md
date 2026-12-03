@@ -2,15 +2,15 @@
 id: person/kafur-al-ikhshidi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/kafur-al-ikhshidi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/kafur-al-ikhshidi.md}
 ---
 
 ## Vue d'ensemble
-Al-Ustadh Kafur, un affranchi d'al-Ikhshid Muhammad ibn Tughj, qui devint souverain d'Égypte après lui. {cite:tarikh-khulafa-minhaj-1434 p. 615,620}
+Le professeur Kfour, éditeur d'Al-Ikhshid Muhammad ibn Taghaj, qui devint plus tard le souverain de l'Égypte. {cite:tarikh-khulafa-minhaj-1434 p. 615,620}
 
-## Son ascension
-Al-Ikhshid l'acheta, et il progressa dans son service jusqu'à devenir le plus grand de ses commandants grâce à son jugement, ses conseils et son courage. Puis il devint le tuteur (atabeg) du fils d'al-Ikhshid après lui. Le fils était jeune, si bien que le nom de pouvoir resta entre les mains d'Abu al-Qasim Unujur et la véritable direction à Kafur, qui dirigea bien les affaires jusqu'à la mort d'Unujur. {cite:shadharat-dhahab p. 29}
+## L'augmentation
+Al-Ikhshad l'acheta et gravit les échelons jusqu'à ce qu'il en devienne le plus grand commandant grâce à sa gouvernance, ses conseils et son courage. Il devint plus tard wali (Atabij) d'Ibn Al-Ikhshid après lui. Son fils était encore jeune, si bien que le nom du souverain resta entre les mains d'Abu al-Qasim Anojur, et le gouvernement effectif entre les mains de Kafur, qui géra bien les affaires jusqu'à la mort d'Önojur. {cite:shadharat-dhahab p. 29}
 
 ## Après sa mort
-Al-Suyuti raconte qu'à la mort de Kafur, l'ordre s'est effondré et l'argent disponible pour les soldats s'est réduit. Un groupe a écrit à al-Mu'izz al-Ubaydi lui demandant d'envoyer une armée pour prendre le contrôle de l'Égypte. {cite:tarikh-khulafa-minhaj-1434 p. 615,620}
+Al-Suyuti a déclaré que lorsque Kafur est mort, le régime s'est effondré et que les fonds disponibles pour les soldats ont épuisé. Un groupe a écrit une lettre à Al-Mu'izz Al-Obaidi lui demandant d'envoyer des troupes pour prendre le contrôle de l'Égypte. {cite:tarikh-khulafa-minhaj-1434 p. 615,620}

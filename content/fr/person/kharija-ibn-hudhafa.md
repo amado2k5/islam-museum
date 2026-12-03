@@ -2,24 +2,25 @@
 id: person/kharija-ibn-hudhafa
 lang: fr
 source_lang: en
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
-provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-5-translate, source: "Ibn al-Athir, Usd al-Ghaba (extracted text)" }
-status: { review: published }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/kharija-ibn-hudhafa.md}
 ---
+## Résumé
+Kharijah ibn Hudhafah. Umar écrivit à Amr ibn al-As pour lui demander d'être honoré à donner pour sa bravoure. {cite:futuh-buldan-maarif-1407}
 
-## Aperçu
-Kharija ibn Hudhafa. Umar écrivit à Amr ibn al-As pour qu'il lui attribue une part de l'honneur de la solde, en raison de sa bravoure {cite:futuh-buldan-maarif-1407}.
+Il se pourrait qu'il s'agisse de Kharija ben Hudhafa al-Adawi, mais les données ne le confirment pas. Des sources supplémentaires sont nécessaires.
 
-Il se peut qu'il s'agisse de Kharija ibn Hudhafa al-Adawi, mais les données ne le tranchent pas. Une source supplémentaire est nécessaire.
+## Selon Ibn al-Athir : Compagnon Kharijah ibn Hudhafah
+Ibn al-Athir menyebutkan dalam 'Asad al-Ghabah' sebuah biografi Kharijah ibn Hudhafah ibn Ghanim ibn Amir ibn Abdullah ibn Ubayj ibn 'Uwaij ibn 'Adi ibn Ka'b ibn Lu'ayy, al-Qurashi al-'Adawi, yang ibunya adalah Fatimah bint Amr ibn Bajrah al-'Adawiyah. {cite:usd-ghaba vol. 1 p. 560} Il déclara qu'il était l'un des chevaliers Quraysh, et qu'on disait qu'il valait plus que mille cavaliers. {cite:usd-ghaba vol. 1 p. 560}
 
-## Chez Ibn al-Athir : le Compagnon Kharija ibn Hudhafa
-Dans *Usd al-Ghaba*, Ibn al-Athir consacre une notice à Kharija ibn Hudhafa ibn Ghanim ibn Amir ibn Abd Allah ibn Ubayd ibn Uwayj ibn Adi ibn Kaʿb ibn Lu'ayy, de Quraysh et des Banu Adi ; sa mère était Fatima bint Amr ibn Bajra des Banu Adi {cite:usd-ghaba vol. 1 p. 560}. Il dit qu'il fut l'un des cavaliers de Quraysh, et qu'on dit qu'il valait mille cavaliers {cite:usd-ghaba vol. 1 p. 560}.
+Il est mentionné qu'Amr ibn al-As écrivit à Umar ibn al-Khattab pour demander trois mille cavaliers, qui lui donnèrent Kharijah ibn Hudhafah, al-Zubayr ibn al-Awwam et al-Miqdad ibn al-Aswad. {cite:usd-ghaba vol. 1 p. 560} Il fut témoin de la conquête de l'Égypte. On dit qu'il fut juge pour Amr ibn al-As, et qu'on disait aussi qu'il était policier pour lui en Égypte. Il resta en Égypte jusqu'à ce qu'un des trois Kharijites nommés pour tuer Ali, Muawiyah et Amr le tue. Al-Khariji voulait tuer Amr, mais il fut tué par Kharijit, qui croyait qu'il était Amr. {cite:usd-ghaba vol. 1 p. 560}
 
-Il rapporte qu'Amr ibn al-As écrivit à Umar ibn al-Khattab pour demander trois mille cavaliers en renfort, et qu'Umar le renforça de Kharija ibn Hudhafa, al-Zubayr ibn al-Awwam et al-Miqdad ibn al-Aswad {cite:usd-ghaba vol. 1 p. 560}. Kharija prit part à la conquête de l'Égypte ; on dit qu'il fut juge pour Amr ibn al-As, et on dit aussi qu'il y commandait sa police. Il demeura en Égypte jusqu'à ce qu'il fût tué par l'un des trois Kharijites qui s'étaient engagés à tuer Ali, Muʿawiya et Amr : le Kharijite voulait tuer Amr mais tua Kharija, le prenant pour Amr {cite:usd-ghaba vol. 1 p. 560}.
+On rapporte que lorsque l'assassin fut amené à Amr ibn al-As, il demanda : Et qui as-tu tué ? Il fut dit : Kharija. Amr répondit : « Je veux 'Amr et Allah signifie Kharija. » On dit aussi : Inversement, Amr dit cela à Khariji. {cite:usd-ghaba vol. 1 p. 560}
 
-Lorsque le meurtrier fut arrêté et amené devant Amr ibn al-As, et qu'on lui demanda qui il avait tué, on lui répondit : Kharija. Amr aurait alors dit : « Tu voulais Amr, et Dieu voulait Kharija » ; on dit aussi que cette parole fut adressée par Amr au Kharijite {cite:usd-ghaba vol. 1 p. 560}.
+## Cette divergence d'opinion concerne sa lignée et ses hadiths
+Ibn al-Athir mentionna que la Kharijah tuée par al-Khariji en Égypte était Kharijah ibn Hudhafah, frère d'Abdullah ibn Hudhafah, originaire de Banu Sahm, un clan d'Amr ibn al-As, et il la jugea « rien », affirmant que la tombe de Kharijah ibn Hudhafah était connue de son peuple en Égypte. {cite:usd-ghaba vol. 1 p. 560-561} Il est mentionné qu'Al-Bukhari dans son histoire l'a classée comme « Adawiyyah » et a narré le hadith Witr, et qu'Ibn Abi Asim dans son livre 'Al-Ahad wa al-Mathani' l'a considéré comme 'Sahmi' et a également narré le hadith Witr. {cite:usd-ghaba vol. 1 p. 561}
 
-## La controverse sur son lignage et son hadith
-Ibn al-Athir mentionne l'avis selon lequel le Kharija tué par le Kharijite en Égypte était Kharija ibn Hudhafa, frère d'Abd Allah ibn Hudhafa des Banu Sahm, la lignée d'Amr ibn al-As, et il juge cet avis « sans valeur » ; il ajoute que la tombe de Kharija ibn Hudhafa est connue en Égypte de ses habitants {cite:usd-ghaba vol. 1 p. 560-561}. Il dit qu'al-Bukhari, dans son Histoire, le rattacha aux Banu Adi et rapporta pour lui le hadith du witr, tandis qu'Ibn Abi Asim, dans *al-Ahad wa-l-mathani*, le rattacha aux Banu Sahm et rapporta aussi pour lui le hadith du witr {cite:usd-ghaba vol. 1 p. 561}.
+Cette histoire est racontée par Ibrahim ibn Muhammad ibn Mihran al-Faqih et d'autres avec leur chaîne de transmission à Abu Isa Muhammad ibn Isa, depuis Qutaybah, depuis al-Layth, par Yazid ibn Abi Habib, par Abdullah ibn Rashid al-Zofi, par Abdullah ibn Abi Murrah al-Zufi, par Kharijah ibn Hudhafah, qui dit : Le Prophète est sorti vers nous et a dit : Allah a préparé une prière meilleure pour vous qu'un chameau rouge, ce qui est une prière rare. Allah l'obtient pour vous entre la prière d'Isha et l'aube. {cite:usd-ghaba vol. 1 p. 561}
 
-Il donne le hadith par la chaîne d'Ibrahim ibn Muhammad ibn Mihran le juriste et d'autres, jusqu'à Abu Isa Muhammad ibn Isa, par Qutayba, al-Layth, Yazid ibn Abi Habib, Abd Allah ibn Rashid al-Zawfi et Abd Allah ibn Abi Murra al-Zawfi, de Kharija ibn Hudhafa, qui dit que le Prophète sortit vers eux et déclara que Dieu les avait renforcés d'une prière meilleure pour eux que les chameaux roux, le witr, que Dieu leur a fixé entre la prière de la nuit et le lever de l'aube {cite:usd-ghaba vol. 1 p. 561}.
+## Dans l'Encyclopédie du contenu islamique
+La carte indique qu'il venait de Banu Ka'b ibn Lu'ayy, l'un des hommes courageux comptés parmi mille cavaliers. Umar ibn al-Khattab la donna à Amr ibn al-As, qui assista à la conquête de l'Égypte et dirigea sa police {cite:islamenc 108/10291}.

@@ -2,28 +2,28 @@
 id: person/khalid-al-musleh
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/khalid-al-musleh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/khalid-al-musleh.md}
 ---
 
 ## Résumé
 
-Khalid ibn Abdullah ibn Muhammad Al-Musleh (né en 1385 H / 1965 apr. J.-C.) est un érudit saoudien et professeur de fiqh au Collège de la charia de l'Université Qassim, né à La Mecque, un élève proche et compagnon de Muhammad ibn Salih Al-Uthaymeen, mufti du programme Yastaftunak de la chaîne Al-Resalah, avec une chaîne YouTube officielle (@almosleh) diffusant ses leçons et fatwas. {cite:wikipedia-khalid-al-musleh-ar} {cite:youtube-almosleh}
+Khalid bin Abdullah bin Muhammad Al-Musleh (né en 1385 h / 1965 ap. J.-C.) est un érudit saoudien et professeur de droit au Collège de charia de l'Université Qassim. Il est né à La Mecque et fut l'un des élèves et compagnons les plus éminents de Muhammad ben Salih Al-Uthaymeen. Il a émis des fatwas dans l'émission « Yastatounk » sur la chaîne Al-Ritosay, et possède une chaîne YouTube officielle (@almosleh) diffusant ses enseignements et fatwas. {cite:wikipedia-khalid-al-musleh-ar} {cite:youtube-almosleh}
 
 ## Carrière
 
-Al-Musleh commença ses études auprès de Muhammad ibn Salih Al-Uthaymeen en 1403 H, l'accompagna sans interruption de 1408 H jusqu'à sa mort, épousa sa fille en 1407 H, et fut l'un des trois hommes qu'Al-Uthaymeen nomma pour enseigner dans son cercle ; il étudia également sous Abd Allah al-Bassam, Ali ibn Muhammad al-Zamil et Abd Allah al-Falih, et bénéficia d'Ibn Baz et d'Al-Albani par questions et correspondance. {cite:wikipedia-khalid-al-musleh-ar} Il étudia d'abord les systèmes d'information à l'Université King Fahd du pétrole et des minéraux, puis la charia à la branche Qassim de l'Université Imam ; sa thèse de master portait sur les incitations à l'achat et leurs règles en fiqh islamique, et son doctorat examina le fiqh de son maître Ibn Uthaymeen dans une étude empirique. {cite:wikipedia-khalid-al-musleh-ar} Il a été imam et khatib de la mosquée al-Olaya à Unaizah, puis professeur de fiqh à l'Université Qassim, et l'article le liste comme membre des organes de la Ligue mondiale musulmane, notamment sa commission scientifique-miracle, son académie de fiqh et le conseil d'administration de l'Université internationale de Khatam al-Mursalin. {cite:wikipedia-khalid-al-musleh-ar}
+Al-Muslih commença à chercher la connaissance auprès de Muhammad bin Salih al-Uthaymeen en 1403 H, vécut avec lui à partir de 1408 H, épousa sa fille en 1407 H, et devint l'une des trois personnes nommées par al-Uthaymeen pour enseigner dans son entourage. Il étudia également sous la direction d'Abdullah al-Bassam, Ali ibn Muhammad al-Zamil et Abdullah al-Falih, et bénéficia d'Ibn Baz et d'al-Albani par questions et correspondance. {cite:wikipedia-khalid-al-musleh-ar} Al-Muslih a étudié les systèmes d'information à l'Université roi Fahd de pétrole et de minerais, puis la charia à la branche de l'Université Imam Muhammad bin Saud à Qassim. Sa thèse de master s'intitulait « Choix incitatifs à l'achat et sa décision en droit islamique », et sa thèse de doctorat sur la jurisprudence de son professeur Ibn Uthaymeen, une étude de terrain. {cite:wikipedia-khalid-al-musleh-ar} Al-Musleh a travaillé comme imam et prédicateur à la mosquée Al-Olaya à Unaizah, puis comme professeur de droit au Collège de charia de l'Université Qassim, et comme membre d'organismes affiliés à la Ligue mondiale musulmane, notamment le Comité pour les miracles scientifiques, l'Académie de Fiqh et le conseil de surveillance de l'Université internationale Khatam al-Mursaleen, selon l'article. {cite:wikipedia-khalid-al-musleh-ar}
 
 ## Œuvres
 
-Ses livres incluent Genetically Modified Foods : A Sharia View, Gifts of Workers and Employees, Rulings of Mourning, commentaires sur Al-Aqida al-Wasitiyya, Al-Aqida al-Tahawiyya et Al-Waraqat in usul al-fiqh, Harvest of the Pulpits, ainsi que des solutions proposées au problème des terres blanches. {cite:wikipedia-khalid-al-musleh-ar} Il apparaît comme mufti dans l'émission Yastaftunak de la chaîne Al-Resalah, et ses leçons et fatwas sont publiées sur sa chaîne YouTube officielle, dont les descriptions vidéo y renvoient ainsi que sur son site officiel almosleh.com. {cite:wikipedia-khalid-al-musleh-ar} {cite:youtube-almosleh}
+Parmi les œuvres d'Al-Muslih figurent : « Aliment génétiquement modifié : une perspective de charia », « Cadeaux pour les travailleurs et salariés », « Le verdict de deuil », commentaire sur le « Credo Al-Wasitiyyah », « Le Credo d'Al-Tahawiyyah », « Articles sur les principes de la jurisprudence », « La récolte de la chaire » et « Solutions proposées pour résoudre le problème des terres blanches ». {cite:wikipedia-khalid-al-musleh-ar} Il est présent à la télévision en tant que mufti dans l'émission « They Ask You » sur la chaîne Al-Resalah, et il a publié des leçons et des fatwas sur sa chaîne YouTube officielle, qui font référence aux descriptions de ses extraits et à son site officiel almosleh.com. {cite:wikipedia-khalid-al-musleh-ar} {cite:youtube-almosleh}
 
-## Opinions et critiques
+## Position et critiques
 
-Cette section rapporte ce que les sources lui attribuent ; le musée n'adopte aucun verdict. L'unique article disponible ne mentionne aucune critique marquante à son égard ni controverse connue ; rien n'est ajouté au-delà. Sa faculté de droit n'est pas mentionnée dans cette entrée, car l'article ne mentionne aucune pour lui et Wikidata ne mentionne que sa religion comme islam. {cite:wikipedia-khalid-al-musleh-ar} {cite:wikidata-khalid-al-musleh}
+Cette section présente ce que les sources attribuent au biographe, sans que le musée ne porte de jugement à son sujet ; la source disponible ici est un seul essai biographique qui ne présente ni critique à son encontre ni débats célèbres à son sujet, n'apportant donc rien à ce qu'il contient. Il est noté que son affiliation intellectuelle n'est pas mentionnée dans ce document comme une école de jurisprudence, car l'article ne mentionne pas son école de pensée, et Wikidata ne mentionne que sa religion, l'islam, sans plus de détails. {cite:wikipedia-khalid-al-musleh-ar} {cite:wikidata-khalid-al-musleh}
 
 ## Références
 
-- Article Wikipédia arabe « خالد المصلح », révision 75830813.
-- Wikidata item Q12210031.
-- La chaîne YouTube officielle de Khalid Al-Musleh (@almosleh).
+- Article de Wikipédia arabe « Khaled Al-Muslih », 75830813 critique.
+- Elemen Wikidata Q12210031.
+- La chaîne YouTube officielle de Khaled Al-Musleh (@almosleh).

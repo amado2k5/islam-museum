@@ -2,11 +2,11 @@
 id: person/jamal-al-din-ibn-matruh
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/jamal-al-din-ibn-matruh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/jamal-al-din-ibn-matruh.md}
 ---
 ## Vue d'ensemble
-Jamal al-Din Ibn Matruh, le katib et poète ; né à Asyut en 592, il entra au service d'al-Malik al-Kamil puis de son fils al-Salih, qui le nomma surveillant du trésor ; il occupa la fonction de vizir de Damas en 643, puis al-Salih se retourna contre lui et il resta dans sa maison jusqu'à sa mort. {cite:shadharat-dhahab p. 255-257}
+Jamal al-Din ibn Matrouh, scribe et poète, naquit à Assiout en 592 H et entra au service du roi al-Kamil, qui était alors accompagné de son fils al-Salih, qui le nomma superviseur du trésor. Il fut vizir de Damas en 643, mais al-Salih se rebella et resta dans sa maison jusqu'à sa mort. {cite:shadharat-dhahab p. 255-257}
 
-## Ses vers
-Ibn Khallikan dit : « Entre nous se trouvaient des lettres et une affection ferme ; il a un diwan, et entre lui et Baha' Zuhayr il y avait un vieil amour depuis l'enfance jusqu'à ce qu'ils soient comme frères. Il légua que ses deux versets soient écrits à sa tête : « Au fond de mon gouffre me tient maintenant en pions — de mon monde je ne possède rien d'autre qu'un linceul. » {cite:shadharat-dhahab p. 255-257}
+## Sa poésie
+Ibn Khallikan dit : « Entre nous, il y a des lettres et un amour profond ; il avait un recueil de poèmes, et entre lui et Bahaa Zuhair il y avait un vieil amour depuis l'enfance jusqu'à ce qu'ils deviennent comme des frères. Il ordonna que ses vers soient écrits sur sa tête : « Au fond du trou, je promets maintenant — dans mon monde, je n'ai qu'un linceul. » {cite:shadharat-dhahab p. 255-257}
