@@ -2,10 +2,20 @@
 id: place/varna
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (prose-gaps place-45), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-45)", model: "Devin", run: devin-place-45, source: "place record from open data; dossier with no textual facts" }
 ---
-## Overview
-Varna is recorded by the German Archaeological Institute as a populated place, within «Varna (Obština)». {cite:idai-gazetteer 2066763}
 
-## In the iDAI.gazetteer
-The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2066763 with the preferred name «Varna», classed as a populated place; its parent in the hierarchy is «Varna (Obština)». Among the names it records are «Odessos», «Βάρνα», «فارنا», and it links the place to GeoNames no. 726050 and to Pleiades no. 216904. {cite:idai-gazetteer 2066763}
+## Summary
+Varna is a Bulgarian city on the Black Sea; no occurrence was found for it in the checked Arabic texts.
+
+## Setting and context
+The city is registered in Bulgaria on the Black Sea coast with locality coordinates (43.2114, 27.9111) from an open data item and an archaeological gazetteer.
+
+## In the texts
+The Bulgarian city does not occur in the checked texts; the occurrences of "Barna" in al-Idrisi's Nuzhat al-Mushtaq belong to Ifriqiya, and what those sources cover of the Bulgarian lands are descriptions of Bulghar, Kuyaba and Salawa.
+
+## Curatorial notes
+- The dossier yielded no facts; the record rests on an open data item and an archaeological gazetteer.
+- Bulgarian Varna must not be confused with the Ifriqiyan "Barna" occurring in al-Idrisi's texts; the prose follows the record with the gap disclosed.

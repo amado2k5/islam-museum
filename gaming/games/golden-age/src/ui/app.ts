@@ -148,6 +148,19 @@ async function main(): Promise<void> {
   if (MUSIC_AVAILABLE) menu.prepend(musicControl(music, await loadMusicStrings(lang), `${museumBase()}/${lang}/backstage/`));
   bar.append(barMain, menu);
   const side = el("aside", { class: "side", id: "side" });
+  // The side panel can be folded away to see the district, and brought back; the choice is kept on this device.
+  const SIDE_KEY = `${SAVE_KEY}.side`;
+  let sideHidden = false;
+  try { sideHidden = localStorage.getItem(SIDE_KEY) === "hidden"; } catch { /* storage unavailable */ }
+  const sideHide = el("button", { type: "button", id: "side-hide", class: "sidefold", title: t("side_hide"), ariaLabel: t("side_hide"), onclick: () => setSide(true) }, icon("collapse", 18));
+  const sideShow = el("button", { type: "button", id: "side-show", class: "sidefold sideshow", title: t("side_show"), ariaLabel: t("side_show"), onclick: () => setSide(false) }, icon("expand", 18));
+  function setSide(hidden: boolean): void {
+    sideHidden = hidden;
+    side.hidden = hidden;
+    sideShow.hidden = !hidden;
+    try { localStorage.setItem(SIDE_KEY, hidden ? "hidden" : "shown"); } catch { /* storage unavailable */ }
+    (hidden ? sideShow : sideHide).focus();
+  }
   const tools = el("nav", { class: "tools", id: "tools", ariaLabel: t("tools_label") });
   const actions = el("div", { class: "actions", id: "actions" });
   const viewctl = el("div", { class: "viewctl", id: "viewctl" });
@@ -157,7 +170,7 @@ async function main(): Promise<void> {
   const focusFirst = (d: HTMLDialogElement) => ((d.querySelector("button.primary:not([disabled])") ?? d.querySelector("button:not([disabled]), a[href], select, input, [tabindex='0']")) as HTMLElement | null)?.focus({ preventScroll: true });
   const outcomeDialog = el("dialog", { class: "sheet", id: "outcome" });
   const briefDialog = el("dialog", { class: "sheet", id: "brief" });
-  hud.append(bar, side, tools, actions, viewctl, plan, helpDialog, outcomeDialog, briefDialog);
+  hud.append(bar, side, sideShow, tools, actions, viewctl, plan, helpDialog, outcomeDialog, briefDialog);
   // Markers over the district for what is going wrong. They repeat what the panel's list says, so they are hidden
   // from assistive technology and never take a click away from the district.
   const marks = el("div", { class: "marks", id: "marks", ariaHidden: "true" });
@@ -552,7 +565,7 @@ async function main(): Promise<void> {
         },
       }),
     );
-    swap(side, el("div", { class: "tabs", role: "tablist" }, ...tabs), el("div", { class: "tabpanel", role: "tabpanel", id: "tabpanel" }, ...(tab === "city" ? cityTab() : tab === "ledger" ? ledgerTab() : researchTab())));
+    swap(side, el("div", { class: "tabhead" }, el("div", { class: "tabs", role: "tablist" }, ...tabs), sideHide), el("div", { class: "tabpanel", role: "tabpanel", id: "tabpanel" }, ...(tab === "city" ? cityTab() : tab === "ledger" ? ledgerTab() : researchTab())));
   }
 
   // ---- Tools and actions ---------------------------------------------------------------------------------------------------
@@ -890,6 +903,8 @@ async function main(): Promise<void> {
   });
 
   renderViewControls();
+  side.hidden = sideHidden;
+  sideShow.hidden = !sideHidden;
   renderAll();
   if (state.outcome !== "playing") showOutcome();
   else if (!resumed) showBrief();
