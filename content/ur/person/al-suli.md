@@ -2,15 +2,16 @@
 id: person/al-suli
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-suli.md}
 ---
-## خلاصہ
-ابو بکر محمد بن یحییٰ الصولی الشطرنجی، مؤرخ، «الاوراق فی اخبار العباسیین» کے مصنف۔ ان کی وفات سنہ 335ھ میں المطیع کی خلافت میں ہوئی۔ {cite:muruj-al-dhahab p.463}
+## جائزہ
+ابو بکر محمد ابن یحییٰ السلی، شطرنج کے کھلاڑی اور مورخ، مصنف "العراق فی اخبار العباسیین"، جو 335 ہجری میں خلافت المتائی کے دور میں وفات پا گئے۔ {cite:muruj-al-dhahab p.463}
 
-## تصانیف
-انھوں نے ابو تمام کی اخبار اور شعر پر ایک کتاب جمع کی۔ {cite:muruj-al-dhahab p.463} سیوطی نے «تاریخ الخلفاء» میں ان پر اعتماد کیا۔ {cite:tarikh-khulafa-minhaj-1434}
+## کتابیں
+انہوں نے ابو تمام کی روایات اور شاعری پر ایک کتاب مرتب کی۔ {cite:muruj-al-dhahab p.463} السیوطی نے اپنی کتاب "خلافت کی تاریخ" میں اس پر انحصار کیا۔ {cite:tarikh-khulafa-minhaj-1434}
 
-## مسعودی کے ہاں واقعات
-مسعودی ان سے روایت کرتے ہیں کہ معتضد کے ذمے ان کا ایک انعام تھا، تو انھوں نے ایک قصیدہ کہا جس میں بدر کا ذکر کیا، تو معتضد ہنس پڑے اور ان کے لیے اسی انعام کا حکم دیا جس کا وعدہ تھا۔ {cite:muruj-al-dhahab p.636-637}
+## المسعودی میں رپورٹس
+المسعودی روایت کرتے ہیں کہ انہیں حملہ آور سے وعدہ ملا، اس لیے انہوں نے بدر کا ذکر کرتے ہوئے ایک نظم لکھی، حملہ آور ہنس پڑا اور اسے حکم دیا کہ جو وعدہ کیا گیا ہے وہ دے دے۔ {cite:muruj-al-dhahab p.636-637}
 
-اور روایت ہے کہ انھوں نے مکتفی کی موجودگی میں ماوردی کے ساتھ شطرنج کھیلی اور اسے ہرا دیا۔ {cite:muruj-al-dhahab p.677}
+یہ بھی روایت ہے کہ السلی نے المردی کے ساتھ المقطفی کی موجودگی میں شطرنج کھیلا اور اسے شکست دی۔ {cite:muruj-al-dhahab p.677}

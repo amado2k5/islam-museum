@@ -2,8 +2,8 @@
 id: person/al-muwaffaq-al-iskafi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-muwaffaq-al-iskafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-muwaffaq-al-iskafi.md}
 ---
 ## جائزہ
 الحسن ابن محمد بن اسماعیل، ابو علی الاسکافی، جنہیں مخلل کہا جاتا تھا؛ بہاء الدولہ ابن ناصر کے دربار میں پیش قدمی کی، بغداد پر حکومت کی—یہودیوں کو ضبط کیا اور ان سے ایک دینار لیا—پھر الباتیحہ کے دلدل میں فرار ہو گئے جہاں دو سال رہے، پھر باہر نکلے اور بہاء الدولہ کے وزیر بنے؛ جنگوں میں بہادر اور فاتح — اور فارس کی زمین ان لوگوں سے چھین لی جو اس پر قابض تھے۔ {cite:muntazam-ibn-al-jawzi j.7 p.228-229}
