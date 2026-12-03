@@ -1,0 +1,75 @@
+<template>
+  <style>
+    @font-face { font-family: "IM Inter"; font-weight: 900; src: url("assets/fonts/inter-latin-900-normal.woff2") format("woff2"); }
+    @font-face { font-family: "IM Inter"; font-weight: 500; src: url("assets/fonts/inter-latin-500-normal.woff2") format("woff2"); }
+    #root { position: absolute; inset: 0; background: #0a2533; font-family: "IM Inter", sans-serif; font-weight: 900; color: #f9f8f6; text-transform: uppercase; letter-spacing: -0.035em; line-height: 0.9; font-variant-numeric: tabular-nums; }
+    .clip { position: absolute; inset: 0; }
+    .abs { position: absolute; white-space: nowrap; }
+    .gold { color: #c5a059; }
+    #whole-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #whole-still, #whole-film { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: fill; }
+    #whole-shade { background: linear-gradient(90deg, #0a2533 0px, #0a2533 470px, rgba(10, 37, 51, 0) 590px); }
+    .kick { left: 96px; top: 306px; font-size: 30px; letter-spacing: 0.08em; line-height: 1; color: #0a2533; background: #c5a059; padding: 9px 14px 10px; }
+    .hl { left: 96px; font-size: 92px; }
+    .fact { left: 98px; font-weight: 500; font-size: 29px; letter-spacing: 0; line-height: 1.32; text-transform: none; color: #e6d5b8; white-space: normal; width: 400px; }
+    #whole-a1 { top: 372px; font-size: 128px; } #whole-a2 { top: 492px; } #whole-a3 { top: 580px; } #whole-afact { top: 700px; }
+    #whole-b1 { top: 372px; } #whole-b2 { top: 460px; } #whole-bfact { top: 584px; }
+    #whole-cur { position: absolute; left: 0; top: 0; }
+    #whole-ring { position: absolute; left: 1467px; top: 16px; width: 80px; height: 80px; border: 5px solid #c5a059; border-radius: 50%; }
+  </style>
+  <div id="root" data-composition-id="whole" data-width="1920" data-height="1080">
+    <!-- The real page of the whole-graph view (scripts/capture.mjs). The recording starts at 0.9 s: "Baghdad" is typed
+         into "Find on the map" from 1.9 s, Enter is pressed at 2.8 s and the map flies there. Before 0.9 s its first frame is held. -->
+    <div id="whole-cam" data-layout-ignore>
+      <img id="whole-still" class="clip" data-start="0" data-duration="0.9" data-track-index="1" src="assets/footage/whole-first.png" alt="" />
+      <video id="whole-film" class="clip" data-start="0.9" data-duration="5.3" data-track-index="1" src="assets/footage/whole.mp4" muted playsinline></video>
+    </div>
+    <div id="whole-shade" class="clip" data-start="0" data-duration="6.2" data-layout-ignore></div>
+    <div id="whole-ta" class="clip" data-start="0" data-duration="2.72">
+      <div id="whole-kicka" class="abs kick">The whole graph</div>
+      <div id="whole-a1" class="abs hl gold">1,000</div>
+      <div id="whole-a2" class="abs hl">records</div>
+      <div id="whole-a3" class="abs hl">at once.</div>
+      <div id="whole-afact" class="abs fact">With 2,780 relations between them.</div>
+    </div>
+    <div id="whole-tb" class="clip" data-start="2.72" data-duration="3.48">
+      <div id="whole-kickb" class="abs kick">The whole graph</div>
+      <div id="whole-b1" class="abs hl">Fly to</div>
+      <div id="whole-b2" class="abs hl gold">any one.</div>
+      <div id="whole-bfact" class="abs fact">Baghdad: 1,189 connections on record.</div>
+    </div>
+    <div id="whole-point" class="clip" data-start="1.2" data-duration="1.7" data-layout-ignore>
+      <div id="whole-ring"></div>
+      <svg id="whole-cur" width="68" height="94" viewBox="0 0 32 44"><path d="M2 2 L2 34 L10 27 L16 41 L21 39 L15 25 L26 25 Z" fill="#f9f8f6" stroke="#0a2533" stroke-width="2.4" stroke-linejoin="round" /></svg>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // Framings in page pixels of the capture (assets/footage/boxes.json, whole): frame = page * scale + (x, y).
+      // F1: the controls and the map beside the type. F2: the map fills the right of the frame.
+      const F1 = { scale: 1.345, x: 247, y: -172.2 }, F2 = { scale: 1.5876, x: -35.9, y: -398.5 };
+      tl.fromTo("#whole-cam", { scale: F1.scale * 1.05, x: F1.x - 60, y: F1.y - 30, transformOrigin: "0 0" }, { ...F1, duration: 0.5, ease: "expo.out" }, 0);
+      tl.fromTo("#whole-cam", { ...F1 }, { ...F2, duration: 0.7, ease: "power3.inOut", immediateRender: false }, 2.76);
+      tl.fromTo("#whole-cam", { ...F2 }, { scale: 1.66, x: -100, y: -440, duration: 2.74, ease: "none", immediateRender: false }, 3.46);
+      // the cursor reaches "Find on the map" and clicks it on the frame the page was clicked (1.9 s)
+      tl.fromTo("#whole-cur", { x: 1740, y: 560, opacity: 1 }, { x: 1503, y: 52, duration: 0.55, ease: "power3.out" }, 1.25);
+      tl.fromTo("#whole-cur", { scale: 1, transformOrigin: "10% 10%" }, { scale: 0.82, duration: 0.06, ease: "power2.in", immediateRender: false }, 1.86);
+      tl.fromTo("#whole-cur", { scale: 0.82 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 1.92);
+      tl.fromTo("#whole-ring", { scale: 0.2, opacity: 0 }, { scale: 1, opacity: 0.95, duration: 0.14, ease: "power2.out" }, 1.9);
+      tl.fromTo("#whole-ring", { opacity: 0.95 }, { opacity: 0, scale: 1.5, duration: 0.3, ease: "power2.out", immediateRender: false }, 2.04);
+      tl.fromTo("#whole-cur", { opacity: 1 }, { opacity: 0, x: 1590, y: 150, duration: 0.3, ease: "power2.in", immediateRender: false }, 2.3);
+      // the type: what is on the map, then what was just done
+      tl.fromTo("#whole-kicka", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.25, ease: "power4.out" }, 0.12);
+      tl.fromTo("#whole-a1", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 0.3);
+      tl.fromTo("#whole-a2", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 0.92);
+      tl.fromTo("#whole-a3", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 1.55);
+      tl.fromTo("#whole-afact", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "none" }, 0.85);
+      tl.fromTo("#whole-b1", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 2.74);
+      tl.fromTo("#whole-b2", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 2.9);
+      tl.fromTo("#whole-bfact", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "none" }, 3.5);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["whole"] = tl;
+    })();
+  </script>
+</template>
