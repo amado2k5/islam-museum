@@ -1,14 +1,20 @@
 ---
 id: person/abu-bakr-ibn-al-mundhir-al-nisaburi
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-bakr-ibn-al-mundhir-al-nisaburi.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-32, source: "al-Shirazi, Tabaqat al-Fuqaha'; Ibn Khallikan, Wafayat al-A'yan (extracted text; pages as cited)" }
 ---
 ## نظرة عامة
-أبو بكر محمد بن إبراهيم بن المنذر النصابوري، فقيه توفي في مكة. كتب كتبا عن خلافات العلماء، والتي يقول الشيرازي إن أحدا لم يكتب مثلها، وكان الاتفاق والاختلاف بحاجة إليها. {cite:tabaqat-fuqaha-abbas-1981 p.57}
+أبو بكر محمد بن إبراهيم بن المنذر النيسابوري، فقيه توفي بمكة. صنف في اختلاف العلماء كتباً لم يصنف أحد مثلها بحسب الشيرازي، واحتاج إليها الموافق والمخالف. {cite:tabaqat-fuqaha-abbas-1981 p.57}
 
-يقول الشيرازي إنه لا يعرف من أين أخذ الفقه. {cite:tabaqat-fuqaha-abbas-1981 p.57}
+ويقول الشيرازي إنه لا يعرف عمن أخذ الفقه. {cite:tabaqat-fuqaha-abbas-1981 p.57}
 
 ## تاريخ الوفاة
-يعلن الشيرازي وفاته في مكة عام 309 أو 310 ه. تقول ملاحظة المحرر إن الصبكي أخذ التاريخ من الشيرازي، وقال الذاهابي إنه "لا شيء"، لأن محمد بن يحيى بن عمار التقى به في 316 ه. تاريخ الوفاة محل نزاع ويحتاج إلى تحقق. {cite:tabaqat-fuqaha-abbas-1981 p.57}
+يذكر الشيرازي وفاته بمكة سنة 309 أو 310 هـ. وتقول حاشية المحقق إن السبكي أخذ التاريخ عن الشيرازي، وإن الذهبي قال إنه «لا شيء» لأن محمد بن يحيى بن عمار لقيه سنة 316 هـ. فتاريخ الوفاة مختلف فيه ويحتاج إلى تحقق. {cite:tabaqat-fuqaha-abbas-1981 p.57}
+
+## عند ابن خلكان: «وفيات الأعيان»
+
+يترجم ابن خلكان لـ«أبي بكر محمد بن إبراهيم بن المنذر النيسابوري»، ويقول إنه كان فقيهاً عالماً مطلعاً، ويورد عن الشيخ أبي إسحاق في «طبقات الفقهاء» أنه صنف في اختلاف العلماء كتباً لم يصنف أحد مثلها، واحتاج إلى كتبه الموافق والمخالف، وأنه لا يعلم عمن أخذ الفقيه، وأنه توفي بمكة سنة 309 أو 310 هـ. {cite:wafayat-ayan vol. 4 p. 207}
+
+ويذكر من كتبه المشهورة في اختلاف العلماء «كتاب الإشراف»، وهو كتاب كبير يدل على كثرة وقوفه على مذاهب الأئمة، ويصفه بأنه من أحسن الكتب وأنفعها. وله «المبسوط» وهو أكبر من «الإشراف» وفي اختلاف العلماء ونقل مذاهبهم أيضاً، وله «كتاب الإجماع» وهو صغير. {cite:wafayat-ayan vol. 4 p. 207}
