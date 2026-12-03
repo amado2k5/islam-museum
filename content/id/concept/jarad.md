@@ -2,15 +2,15 @@
 id: concept/jarad
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/jarad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/jarad.md}
 ---
 
 ## Alam dan Pilihan
-Belalang: kaya, gemuk, dan tanpa sayap {cite:canon-ibn-sina-print-v1 p.427}.
+Yang terbaik adalah Gradwit Lotrot yang tanpa sayap {cite:canon-ibn-sina-print-v1 p.427}.
 
 ## Manfaat oleh Anggota
-Al-Zina: kakinya menghilangkan kutil, seperti yang dikatakan {cite:canon-ibn-sina-print-v1 p.427}.
-Organ makanan: Beberapa ronde mereka diambil, kepala dan anggota tubuh mereka diangkat, sedikit asetat kering dibuat dengan mereka, dan mereka diberi minuman untuk asites seperti yang ada {cite:canon-ibn-sina-print-v1 p.427}.
-Goyangkan anggota tubuh: berguna untuk menyuling urin, dan jika diuapkan bersamaan, membantu meredakan kesulitan, terutama pada wanita, serta dapat menguapkan wasir {cite:canon-ibn-sina-print-v1 p.427}.
-Racun: Puyuh tanpa sayap yang dipanggang dan dimakan untuk menyengat kalajengking {cite:canon-ibn-sina-print-v1 p.427}.
+Dekorasi: Dikatakan bahwa kakinya menghilangkan kutil. {cite:canon-ibn-sina-print-v1 p.427}.
+Makanan: Ambil beberapa tembakan, angkat kepala dan ujungnya, lalu tambahkan sedikit myrtle kering; minum seperti saat menutup. {cite:canon-ibn-sina-print-v1 p.427}.
+Organ ekskretal: Organ ini membantu mengatasi kesulitan buang air kecil; mereka mensterilkan buang air kecil dan mengurangi kesulitan buang air kecil, terutama pada wanita. Dokter mensterilkannya dalam bentuk tumpukan. {cite:canon-ibn-sina-print-v1 p.427}.
+Racun: racun besar, tidak layak untuk sayap, dipanggang dan dimakan untuk menyebabkan sengatan kalajengking {cite:canon-ibn-sina-print-v1 p.427}.

@@ -2,15 +2,15 @@
 id: concept/ilaj-al-subat-al-aradi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/ilaj-al-subat-al-aradi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/ilaj-al-subat-al-aradi.md}
 ---
 
-## Prinsip Pengobatan
-Adapun hibernasi, yang merupakan gejala penyakit di beberapa organ, cara mengobatinya adalah (FASD) dengan mengelola organ tersebut untuk memurnikan dan menghilangkan apa yang ada di dalamnya, serta memperkuat otak agar tidak menerima zat tersebut; kata (fasd) dipahami seperti tercetak dan tidak dijelaskan sebagai {cite:canon-ibn-sina-print-v2 p.93}, lalu dialihkan ke analisator jika sesuatu terperangkap di otak, seperti yang diketahui dalam hukum yang berlaku untuk diet {cite:canon-ibn-sina-print-v2 p.93}
+## Prinsip Penyembuhan
+Adapun koma, yang merupakan tanda penyakit pada organ, metode pengobatan, seperti yang dicontohkan, "terkorupsi" oleh sistem yang membersihkan dan menghilangkan apa yang ada di dalamnya, memperkuat otak agar tidak menerima zat tersebut; kata "fazd" tertulis dan tidak dijelaskan {cite:canon-ibn-sina-print-v2 p.93} Kemudian ia bergerak ke apa yang larut, jika sesuatu terperangkap di otak; ini diketahui dari aturan demam yang sudah ditetapkan {cite:canon-ibn-sina-print-v2 p.93}
 
-## Apa penyebab minuman itu?
-Apapun yang disebabkan oleh penggunaan narkoba, pengobatan didasarkan pada apa yang dikonsumsi, seperti yang dinyatakan dalam Buku Lima {cite:canon-ibn-sina-print-v2 p.93}
+## Dari minuman
+Apa pun yang berasal dari minuman yang diklasifikasikan sebagai racun diproses sesuai dengan apa yang diminum, seperti yang dinyatakan dalam Buku Lima {cite:canon-ibn-sina-print-v2 p.93}
 
 ## Catatan
-Resep atau bahan, nama obat dan tanaman, nama pembuluh darah, lokasi flesitoma, bekam, kauterisasi, atau metode penggunaannya tidak dibagikan di sini. {cite:canon-ibn-sina-print-v2 p.93}
+Resep, jumlah, nama obat dan tanaman, nama pembuluh darah, serta lokasi untuk mengelupas, mencup, dan mengangkat ginjal, serta metode aplikasi disediakan di sini. {cite:canon-ibn-sina-print-v2 p.93}

@@ -2,40 +2,43 @@
 id: concept/kahana
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/kahana.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/kahana.md}
 ---
 
 ## Ringkasan
-Orang-orang pra-Islam percaya pada laporan para peramal, peramal, dan ahli nujum {cite:mubarakpuri-raheeq p.38} {cite:mirqat-al-mafatih 2/2-3}.
+كان أهل الجاهلية يؤمنون بأخبار الكهنة والعرافين والمنجمين {cite:mubarakpuri-raheeq p.38} {cite:mirqat-al-mafatih 2/2-3}.
 
-## Pendeta, peramal, dan astrolog
-Peramal adalah seseorang yang memberi informasi tentang makhluk masa depan dan mengklaim mengetahui rahasia; beberapa peramal mengklaim memiliki pengikut dari jin yang menyampaikan kabar kepadanya; beberapa mengklaim mengetahui yang tak terlihat dengan pemahaman yang diberikan kepadanya; dan beberapa mengklaim mengetahui sesuatu dengan premis dan alasan untuk menyimpulkan lokasi mereka dari kata-kata, tindakan, atau keadaan penanya. Kategori ini disebut peramal, seperti seseorang yang mengaku mengetahui barang curian dan lokasi pencurian, barang hilang, dan sejenisnya {cite:mubarakpuri-raheeq p.38} {cite:mirqat-al-mafatih 2/2-3}. Seorang astrolog adalah seseorang yang mengamati bintang, yaitu planet-planet, dan menghitung pergerakan serta waktu mereka untuk mengetahui kondisi dunia dan peristiwa yang akan terjadi di masa depan {cite:mubarakpuri-raheeq p.38}.
+## الكاهن والعراف والمنجم
+الكاهن من يتعاطى الإخبار عن الكوائن في المستقبل ويدّعي معرفة الأسرار؛ ومن الكهنة من يزعم أن له تابعاً من الجن يلقي عليه الأخبار، ومنهم من يدّعي إدراك الغيب بفهم أُعطيه، ومنهم من يدّعي معرفة الأمور بمقدمات وأسباب يستدل بها على مواقعها من كلام من يسأله أو فعله أو حاله، وهذا القسم يسمى عرافاً، كمن يدّعي معرفة المسروق ومكان السرقة والضالة ونحوها {cite:mubarakpuri-raheeq p.38} {cite:mirqat-al-mafatih 2/2-3}. والمنجّم من ينظر في النجوم أي الكواكب ويحسب سيرها ومواقيتها ليعلم بها أحوال العالم وحوادثه التي تقع في المستقبل {cite:mubarakpuri-raheeq p.38}.
 
-## Astrologi dan Cuaca
-Penulis percaya bahwa mempercayai laporan para astrolog sebenarnya adalah kepercayaan pada bintang, dan di antara kepercayaan mereka pada bintang adalah kepercayaan pada [[concept/anwa|angin]] {cite:mubarakpuri-raheeq p.38} {cite:sharh-sahih-muslim-al-nawawi 1/59}.
+## التنجيم والأنواء
+يرى المؤلف أن التصديق بأخبار المنجمين هو في الحقيقة إيمان بالنجوم، وكان من إيمانهم بالنجوم الإيمان ب [[concept/anwa|الأنواء]] {cite:mubarakpuri-raheeq p.38} {cite:sharh-sahih-muslim-al-nawawi 1/59}.
 
 ## Apa yang tidak disebutkan di sini
-Hadits yang melarang peramal dan aturan ramalan dalam fiksi dibahas dalam entri-entrinya; para peramal disebutkan dalam biografi (imam Quraisy, Shaq dan Satih) sebagai gantinya.
+حديث النهي عن إتيان الكهان وأحكام الكهانة في الفقه تُعرض في مداخلها؛ وذكر الكهان في السيرة ⁦(كاهن قريش وشق وسطيح)⁩ في مواضعه.
 
 ## Untuk pengunjung muda
-Para peramal pada era pra-Islam mengklaim mengenal yang tak terlihat melalui jin dan bintang, sehingga Islam melarang meminta dan mempercayainya.
+كان كهّان الجاهلية يزعمون معرفة الغيب بالجن والنجوم، فنهى الإسلام عن سؤالهم وتصديقهم.
 
-## Pendapat Sheikh: Sosicist dan peramal di media
-Sheikh berbicara tentang peramal yang membeli ruang iklan dengan jutaan uang untuk menyesatkan orang ⁦(needs_source: الرقم لم يُسنَد من التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:03:30} Ia percaya bahwa saluran astrologi dan ramalan harus ditutup karena kerugian yang dihadapi, bahwa Muslim tidak boleh berurusan dengan mereka, dan bahwa dunia maju dalam penelitian sementara Muslim tertinggal. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30}
+## رأي الشيخ: الكهان والعرافون في الإعلام
+يتحدث الشيخ عن العرافين الذين يشترون مساحات إعلانية بأموال تُقدَّر بالملايين ليضللوا بها الناس ⁦(needs_source: الرقم لم يُسنَد من التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:03:30} ويرى أن قنوات التنجيم والعرافة ينبغي أن تُغلق لضررها، وأن المسلمين لا ينبغي أن يتعاملوا معها، وأن العالم يتقدم في البحث بينما يتأخر المسلمون. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30}
 
-## Hadis tentang Konfirmasi Imam
-Sheikh menyebutkan hadits tentang seseorang yang datang kepada imam dan mempercayainya, dan ia menganggap pembacaan cawan, palem, dan pembacaan horoskop sebagai bagian dari bab ini, dan ia sangat mengkritiknya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:04:30} Ia juga menyebutkan hadits lain tentang seseorang yang datang kepada imam, yang doanya tidak diterima selama empat puluh malam ⁦(needs_source: العدد ومصدر الحديث لم يُذكرا في المقطع)⁩. Sheikh mengatakan bahwa sebagian besar jawaban mereka salah, dan ia berhati-hati terhadap apa yang mengharuskan pencariannya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:16:30}
+## حديث في تصديق الكاهن
+يذكر الشيخ حديثاً في من يأتي الكاهن فيصدّقه، ويعدّ قراءة الفنجان وقراءة الكف وقراءة الأبراج من هذا الباب، ويشدّد النكير على ذلك. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:04:30} ويذكر حديثاً آخر في من يأتي الكاهن، فلا تُقبل صلاته أربعين ليلة ⁦(needs_source: العدد ومصدر الحديث لم يُذكرا في المقطع)⁩. ويقول الشيخ إن أجوبتهم في أغلبها كاذبة، ويحذر مما يكلّف السعي إليهم. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:16:30}
 
-## Pendapat Sheikh: Alasan untuk beralih kepada mereka
-Sheikh percaya bahwa pengetahuan yang lemah, pendidikan agama yang buruk, dan ketidakhadiran masjid mendorong orang menuju orang-orang ini, dan bahwa mereka membebani sahabatnya dengan dunia ini dan akhirat, dan bahwa obat sejati adalah kesalehan dan kejujuran. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:28:00}
+## رأي الشيخ: أسباب اللجوء إليهم
+يرى الشيخ أن ضعف العلم، وضعف التربية الدينية، والغياب عن المساجد، تدفع الناس إلى هؤلاء، وأنهم يكلّفون أصحابهم الدنيا والآخرة، وأن العلاج الحقيقي هو التقوى والاستقامة. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:28:00}
 
-## Pandangan tentang Ramalan dan Ramalan
+## آراء في الكهانة والعرافة
 :::perspectives
-- **Ahl al-Sunnah (belum disumberkan)**: Posisi Ahl al-Sunnah dalam isu ini belum dijelaskan.
-- **Pendapat Sheikh Omar Abdel Kafi (pendapat pribadi)**: Sheikh percaya bahwa pergi ke peramal dan mempercayai mereka merugikan orang, bahwa saluran astrologi harus ditutup, dan bahwa siapa pun yang beralih kepada mereka kehilangan dunia ini dan akhirat. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:28:00}
-- **Opini akademik atau pendapat lain (belum diatribusikan)**: Pendapat akademik dan lainnya belum diatribusikan.
+- **أهل السنة ⁦(لم يُسنَد بعد / not yet sourced)⁩**: لم يُسنَد موقف أهل السنة في هذه المسألة بعد.
+- **رأي الشيخ عمر عبد الكافي ⁦(رأي شخصي)⁩**: يرى الشيخ أن الذهاب إلى العرافين وتصديقهم ضرر على الناس، وأن قنوات التنجيم ينبغي أن تُغلق، وأن من يلجأ إليهم يخسر الدنيا والآخرة. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:28:00}
+- **رأي أكاديمي أو آراء أخرى ⁦(لم يُسنَد بعد)⁩**: لم تُسنَد الآراء الأكاديمية والآراء الأخرى بعد.
 :::
 
-## Dalam seri "Peradaban Nabi" karya Zaghloul Al-Najjar
-[[person/zaghloul-el-naggar|Zaghloul al-Najjar]] menyebutkan dalam [[work/el-hadara-el-nabaouia|peradaban nabi]] hadits seseorang yang datang kepada peramal dan memintanya serta mempercayainya, hadis seseorang yang meminjam pengetahuan tentang bintang seperti meminjam cabang sihir, dan hadis tentang sebuah kata yang diambil jin dan penjaganya mencampur dengan seratus kebohongan. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:05:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:10:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:10:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:11:00} Ia membedakan antara astrologi, yang mengklaim bahwa tanda zodiak mengendalikan temperamen bayi baru lahir, yang ia anggap mitos, dan studi astronomi, yang dicintai Islam, dan ia berargumen bahwa matahari adalah bintang terdekat pada jarak 150 juta kilometer dan bentuk-bentuk zodiak hanya muncul dari bumi. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:06:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:07:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:08:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:08:30} Ia mengkritik halaman horoskop di surat kabar Muslim, pembacaan cangkir dan kertas, serta iklan para astrolog di media. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:06:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:11:30}
+## في سلسلة «الحضارة النبوية» لزغلول النجار
+يذكر [[person/zaghloul-el-naggar|زغلول النجار]] في [[work/el-hadara-el-nabaouia|الحضارة النبوية]] حديث من أتى عرّافًا فسأله فصدّقه، وحديث من اقتبس علمًا من النجوم فقد اقتبس شعبة من السحر، وحديث الكلمة التي يخطفها الجني فيخلطها وليّه بمئة كذبة. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:05:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:10:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:10:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:11:00} ويفرّق بين التنجيم الذي يزعم أن البروج تتحكم في طباع المواليد، وهو عنده خرافة، ودراسة الفلك التي يحبها الإسلام، ويستدل بأن الشمس أقرب النجوم على بعد 150 مليون كيلومتر وأن أشكال البروج تبدو لنا من الأرض فقط. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:06:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:07:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:08:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:08:30} وينتقد صفحات الأبراج في صحف المسلمين وقراءة الفنجان والورق وإعلانات المنجمين في وسائل الإعلام. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:06:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:11:30}
+
+## Dalam Ensiklopedia Konten Islam
+تعد البطاقة الكهانة والعرافة والتنجيم ذنوبًا عظيمة تقدح في عقيدة صاحبها، لأنه إما يدعي معرفة الغيب وإما يرجع الأمور إلى النجوم، وتعرّف الكاهن بأنه الذي يخبر عن المغيبات في المستقبل، وقيل الذي يخبر عما في الضمير. {cite:islamenc 114/22485}

@@ -2,16 +2,16 @@
 id: concept/inikas
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/inikas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/inikas.md}
 ---
 ## Definisi
-Kata benda verbal linguistik 'in'iks' adalah 'inkhs', dan kebalikannya adalah penolakan awal sesuatu hingga akhir. Analogi dari kebalikan menurut para ahli usul adalah menetapkan kebalikan dari keputusan sesuatu untuk hal yang sama karena keduanya berlawanan dalam sebab. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+Enix secara harfiah adalah pembalikan dari kebalikan, yaitu pembalikan awal sesuatu hingga akhirnya. Di antara ossulis, analogi invers (ukuran invers) adalah bukti penilaian berlawanan dari sesuatu yang serupa, karena keduanya terbalik dalam sebabnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
 
-## Di antara para fundamentalis
-Refleksi adalah ketiadaan putusan bahwa penyebab tidak ada, seperti tidak adanya larangan alkohol setelah mabuknya dihilangkan. Kebalikannya adalah kontinuitas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+## di antara eusulis
+Inix adalah tidak adanya putusan karena tidak adanya penyebab, di mana larangan anggur berakhir dengan berakhirnya mabuk. Kebalikannya adalah impor. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
 
-## Saya berbicara dengannya sebagai cara untuk menyebabkan penyakit itu
-- Mayoritas fundamentalis berpendapat bahwa refleksi secara bertahap adalah jalan kausalitas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
-- Hanafi dan banyak Ash'ari seperti Al-Ghazali dan Al-Amidi tidak menganggap dia dianggap oleh mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
-- Beberapa berpendapat bahwa refleksi adalah kondisi dari penyebab, sementara yang lain tidak mewajibkannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+## Status sebagai sarana untuk mengetahui alasannya
+- Sebagian besar pengguna percaya bahwa pembalikan dengan Etrides adalah cara untuk mengetahui alasannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+- Hanafi dan banyak Ash'ari, termasuk Al-Ghazali dan Al-Umaydi, tidak menganggap mereka termasuk. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+- Beberapa orang percaya bahwa kambuh adalah kondisi untuk penyebab, sementara yang lain tidak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
