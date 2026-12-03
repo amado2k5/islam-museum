@@ -2,16 +2,17 @@
 id: question/what-is-the-afterlife
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/what-is-the-afterlife.md}
 ---
 
-## Short answer
-The afterlife is the belief in life after death, which includes resurrection, judgement, Paradise and Hell. It is one of the articles of belief set out in the works of theology and hadith.
+## Jawaban singkatnya
+Kehidupan setelah mati adalah kepercayaan akan kehidupan setelah kematian, yang mencakup kebangkitan, penghakiman, surga, dan neraka. Ini adalah salah satu kepercayaan yang ditemukan dalam karya teologi dan hadis.
 
-## Detailed answer
-In Islam, the afterlife is life after death. It includes the punishment of the grave, resurrection, judgement, the bridge (al-sirat), the scales, Paradise and Hell, as the articles of belief in Al-Tahawi's creed set out in the entry [[concept/akhira|The afterlife]].
-The afterlife is part of faith, since it is one of its pillars, as the entry [[concept/iman|Iman]] sets out.
-Accounts of the afterlife differ among the transmitted reports and commentaries. The entry [[concept/akhira|The afterlife]] presents the basic principles without detailing the disagreements.
+## Jawaban rinci
+Dalam Islam, hidup setelah mati adalah kehidupan setelah kematian. Hukuman meliputi kubur, kebangkitan, penghakiman, jembatan (sirat), timbangan, surga, dan al-janim, sebagaimana dijelaskan dalam ajaran ajaran Tahawi pada pengantar [[concept/akhira|Kehidupan setelah kematian]].
+Hidup setelah kematian adalah bagian dari iman, karena itu adalah salah satu pilar iman, sebagai pintu masuk [[concept/iman|iman]] Itu berjalan.
+Catatan tentang kehidupan setelah kematian bervariasi antara laporan dan komentar yang dikirimkan. Pendahuluan [[concept/akhira|Kehidupan setelah kematian]] Buku ini menyajikan prinsip-prinsip dasar tanpa merinci kontroversi.
 
-## Not covered here
-Details and disagreements are added in the related entries.
+## Apa yang tidak disebutkan di sini
+Detail dan ketidaksesuaian ditambahkan dalam entri terkait.

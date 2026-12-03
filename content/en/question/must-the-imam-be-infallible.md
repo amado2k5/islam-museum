@@ -2,25 +2,25 @@
 id: question/must-the-imam-be-infallible
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker C), claude-opus-5-5, translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker C)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/minhaj-sunna-salim-v4 pp. 8–11; source/minhaj-sunna-shamela p. 91" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/must-the-imam-be-infallible.md}
 ---
-## Summary
-[[person/al-allama-al-hilli|Ibn al-Mutahhar al-Hilli]] made the imam's [[concept/ismah|infallibility]] his first rational proof of Ali's imamate. [[person/ibn-taymiyya|Ibn Taymiyya]] replied that the infallible one who must be obeyed is the Messenger, and that the imamate of a hidden, awaited imam does not achieve what the imamate is for. {cite:minhaj-sunna-salim-v4 p. 8} {cite:minhaj-sunna-salim-v4 p. 9}
+## Ringkasan
+Pemalsuan [[person/al-allama-al-hilli|Ibn al-Mutahhar al-Hilli]] [[concept/ismah|Ketidaksalahan]] Imam adalah bukti rasional pertama dari Imamat Ali, dan hal itu dilaporkan [[person/ibn-taymiyya|Ibn Taymiyyah]] Bahwa yang tak pernah salah yang ketaatannya harus ditaati adalah Rasulullah, dan bahwa Imamat dari okultisme yang dinantikan tidak memenuhi tujuan Imamat. {cite:minhaj-sunna-salim-v4 p. 8} {cite:minhaj-sunna-salim-v4 p. 9}
 
-## Al-Hilli's proof
-In the first chapter of his treatise, as Ibn Taymiyya quotes it, al-Hilli states that when God sent the prophets He made them infallible, so that trust in their words and deeds would not be lost. God then followed prophecy with the imamate, appointing infallible guardians so that people would be safe from their mistakes, lapses and errors, and the world would not be left without His favour and mercy. {cite:minhaj-sunna-shamela p. 91} In the third chapter he grounds the proof in the claim that man is social by nature. No one can provide alone what he eats, drinks, wears and lives in, so each needs the help of others, and society therefore needs an imam. He concludes that the imam must be infallible, and that if so, the imam is Ali. {cite:minhaj-sunna-salim-v4 p. 8}
+## Panduan Perhiasan
+Dalam bab pertama risalahnya, seperti yang dilaporkan oleh Ibn Taymiyyah, Al-Hilli menyatakan bahwa ketika Allah mengutus para nabi, Dia menjadikan mereka tak pernah salah agar kepercayaan pada kata-kata dan tindakan mereka tidak hilang. Ia kemudian menambahkan surat itu ke Imamate dengan menunjuk orang-orang suci yang tak pernah salah agar manusia aman dari kesalahan, kelalaian, dan kesalahan mereka, sehingga Allah tidak merampas kebaikan dan rahmat-Nya dari dunia. {cite:minhaj-sunna-shamela p. 91} Pada bab ketiga, ia membangun bukti bahwa seseorang secara alami adalah seorang Madinah; ia tidak bisa sendiri—ia makan, minum, berpakaian, dan hidup—jadi ia membutuhkan bantuan dari orang lain. Oleh karena itu, perhimpunan membutuhkan seorang Imam, dan ia menyimpulkan bahwa Imam harus tak pernah salah, dan kapan pun ia demikian, ia ditinggikan. {cite:minhaj-sunna-salim-v4 p. 8}
 
-## Ibn Taymiyya's answer
-Ibn Taymiyya says that he accepts what the proof requires, if it is sound: the Messenger is the infallible one, obeying him is due from everyone at every time, and the community knows his commands and prohibitions better than individual subjects know the commands of a hidden imam such as the awaited one. {cite:minhaj-sunna-salim-v4 p. 9} He holds that an imam is needed for two things: for knowledge, to convey and teach it, and for action, to help people through his strength and authority. The awaited imam, he says, serves neither purpose, and a means is wanted only for its end. {cite:minhaj-sunna-salim-v4 p. 10} He adds that the Imamiyya took from the [[group/mutazila|Mu'tazila]] the doctrine that God must enable and empower people and grant them the favour (*lutf*) that brings those under obligation closer to right conduct. {cite:minhaj-sunna-salim-v4 p. 11}
+## Jawaban Ibn Taymiyyah
+Ibn Taymiyyah berkata: Kami berkata, berdasarkan bukti ini, jika otentik, bahwa Rasul adalah yang tak pernah salah, dan ketaatan kepadanya wajib setiap saat bagi setiap orang. Pengetahuan bangsa tentang perintah dan larangannya lebih lengkap daripada pengetahuan subjek individu tentang urusan Imam yang tidak hadir, seperti yang dinantikan. {cite:minhaj-sunna-salim-v4 p. 9} Ia percaya bahwa Imam membutuhkan beliau dalam dua hal: pengetahuan untuk menyampaikan dan mengajarinya, serta dalam tindakan untuk membantu orang dengan kekuatan dan otoritasnya. Orang yang menunggu tidak berguna dalam keduanya, dan sarana hanya dicari untuk tujuannya. {cite:minhaj-sunna-salim-v4 p. 10} Ia menambahkan bahwa Imamiyyah mengambil dari [[group/mutazila|The Mu'tazila]] Pernyataan bahwa Tuhan harus menyediakan, memberdayakan, dan bersikap baik dalam apa yang mendekatkan orang yang bertanggung jawab kepada kebenaran. {cite:minhaj-sunna-salim-v4 p. 11}
 
-He also argues that scholars took knowledge from the known scholars of the community, such as Ibn Abbas and [[person/al-shafii|al-Shafi'i]], because they found in them something to learn, and that noble lineage helps a person be heard but is no substitute for knowledge. {cite:minhaj-sunna-salim-v4 p. 11}
+Juga dikatakan bahwa para sarjana mengambil pelajaran dari ulama terkenal Ummah seperti Ibn Abbas dan [[person/al-shafii|Al-Shafi'i]] Ketika mereka menemukan sesuatu yang berguna dalam diri mereka, dan kehormatan dalam garis keturunan membantu dalam penerimaan tapi tidak menggantikan pengetahuan. {cite:minhaj-sunna-salim-v4 p. 11}
 
 :::perspectives
-**Sunni (Hanbali): Ibn Taymiyya in Minhaj al-Sunna.** Infallibility belongs to the Messenger. There is no need after him for an infallible figure whose commands the community knows, and the hidden awaited imam does not fulfil the purpose of the imamate in knowledge or in action. {cite:minhaj-sunna-salim-v4 p. 9} {cite:minhaj-sunna-salim-v4 p. 10}
+**Ahl al-Sunnah (Hanbali): Ibn Taymiyyah dalam Minhaj al-Sunnah.** Ketidaksalahan milik Nabi, dan tidak perlu ada yang tak pernah salah setelahnya sehingga Ummah mengetahui perintah dan larangannya. Orang yang menunggu okultisme tidak mencapai tujuan Mengajar dalam pengetahuan maupun tindakan. {cite:minhaj-sunna-salim-v4 p. 9} {cite:minhaj-sunna-salim-v4 p. 10}
 
-**Imami: Ibn al-Mutahhar al-Hilli, as quoted by Ibn Taymiyya.** The imam must be infallible. God appointed him after the Messenger as a favour to His servants, and he is Ali, then the imams among his descendants. {cite:minhaj-sunna-shamela p. 91} {cite:minhaj-sunna-salim-v4 p. 8}
+**Imamiyyah: Ibn al-Mutahhar al-Hilli, sebagaimana dilaporkan oleh Ibn Taymiyyah.** Imam harus tak pernah salah; Allah menunjuknya sebagai kebaikan kepada hamba-hamba-Nya setelah Rasulullah, dan dia adalah Ali, lalu Imam dari keturunannya. {cite:minhaj-sunna-shamela p. 91} {cite:minhaj-sunna-salim-v4 p. 8}
 :::
 
-## Not covered here
-Imami texts on infallibility and divine favour taken directly from their books have not yet been added, nor the positions of other Sunni schools on the conditions of the imam, nor academic readings of the doctrine of infallibility.
+## Apa yang tidak disebutkan di sini
+Mereka belum secara langsung menambahkan teks Imami tentang ketidaksalahan dan kebaikan dari buku-buku mereka, maupun pernyataan dari mazhab Sunni lain mengenai kondisi Imam, maupun pembacaan akademis tentang teori ketidaksalahan.

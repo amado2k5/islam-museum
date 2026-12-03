@@ -2,26 +2,27 @@
 id: question/does-lan-tarani-deny-that-god-can-be-seen
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker B), claude-opus-5-5"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/does-lan-tarani-deny-that-god-can-be-seen.md}
 ---
 
-## Summary
+## Ringkasan
 
-Dar al-Ma'rifa prints al-Zamakhshari's [[work/al-kashshaf|al-Kashshaf]] with Ibn al-Munayyir's al-Intisaf in its footnotes, so the debate between them appears on the same page. {cite:kashshaf-dar-al-marifa-shiha-2009 p.384} On Moses' request to see God in [[passage/quran-7-143|al-A'raf 143]], al-Zamakhshari sets out his argument in his 'if you say… I say' manner, and Ibn al-Munayyir answers him note by note. {cite:kashshaf-dar-al-marifa-shiha-2009 p.384} {cite:kashshaf-dar-al-marifa-shiha-2009 p.385}
+Cetakan Dar Al-Maarefa [[work/al-kashshaf|Senter]] oleh Al-Zamakhshari dan dalam catatan pinggirnya 'Al-Intisaf' oleh Ibn al-Munir, sehingga perdebatan di antara mereka tampak sejalan. {cite:kashshaf-dar-al-marifa-shiha-2009 p.384} Dan dalam penafsiran permintaan Musa untuk penglihatan dalam [[passage/quran-7-143|Al-A'raf: 143]] Al-Zamakhshari menyajikan argumennya dengan gaya 'Jika aku berkata...' Aku berkata,' dan Ibn al-Munir mengikutinya dengan catatan pinggir. {cite:kashshaf-dar-al-marifa-shiha-2009 p.384} {cite:kashshaf-dar-al-marifa-shiha-2009 p.385}
 
-## God's speech to Moses
+## Firman Tuhan kepada Musa
 
-At the same place al-Zamakhshari says that God's speaking to Moses was His creating the speech, uttered, in some body, as He created it written on the Tablet; Ibn al-Munayyir sees in this an open statement of the createdness of God's speech, the Mu'tazili doctrine, and argues that the verse is framed as a favour to Moses in singling him out for speech — if he had heard letters created in a body, everyone who heard speech would equal him — so Moses heard the eternal speech subsisting in God's essence without intermediary; and as God's essence may be seen though He is not a body, His speech may be heard though it is neither letter nor sound. {cite:kashshaf-dar-al-marifa-shiha-2009 p.384}
+Dalam konteks yang sama, Al-Zamakhshari mengatakan bahwa ucapan Musa kepada Tuhan adalah bahwa Dia menciptakan ucapan yang diucapkan dalam beberapa tubuh, sama seperti Dia menciptakannya yang terukir pada tablet; Ibn al-Munir melihat ini sebagai ciptaan ucapan yang eksplisit menurut Mu'tazilit, berargumen bahwa ayat itu diungkapkan sebagai isyarat kepada Musa dengan membatasinya hanya untuk berbicara. Jika dia mendengar huruf-huruf yang diciptakan dalam tubuh, semua orang yang mendengar ucapan akan sama dalam hal itu, dan dia menegaskan bahwa dia mendengar ucapan kuno yang ditetapkan oleh Esensi Tuhan tanpa perantara, dan bahwa sama seperti diperbolehkan melihat Esensi Sang Pencipta dan bukan tubuh, maka diperbolehkan mendengar ucapan-Nya dan bukan huruf atau suara. {cite:kashshaf-dar-al-marifa-shiha-2009 p.384}
 
-## Disagreement and views
+## Perbedaan pendapat dan pendapat
 
 :::perspectives
-- **Sunni (Maliki): Ibn al-Munayyir in al-Intisaf**: the vision is possible, Moses asked for himself, and 'lan' emphasises the denial without making the thing impossible {cite:kashshaf-dar-al-marifa-shiha-2009 p.384} {cite:kashshaf-dar-al-marifa-shiha-2009 p.385}.
-- **Other view (Mu'tazili): al-Zamakhshari in al-Kashshaf**: the vision is incompatible with God's attributes; Moses' request was to silence his people {cite:kashshaf-dar-al-marifa-shiha-2009 p.384} {cite:kashshaf-dar-al-marifa-shiha-2009 p.385}.
+- **Ahl al-Sunnah (Maliki): Ibn al-Munir dalam 'Al-Intisaf'**: Penglihatan diperbolehkan, dan Musa memintanya sendiri, dan 'itu tidak akan mengonfirmasi penyangkalan maupun menyebutkan pengasingan'? {cite:kashshaf-dar-al-marifa-shiha-2009 p.384} {cite:kashshaf-dar-al-marifa-shiha-2009 p.385}.
+- **Pendapat lain (Mu'tazila): Al-Zamakhshari dalam 'Al-Kashshaf'**: Penglihatan bertentangan dengan sifat-sifat Tuhan, dan meminta Musa adalah membuat umat-Nya menangis {cite:kashshaf-dar-al-marifa-shiha-2009 p.384} {cite:kashshaf-dar-al-marifa-shiha-2009 p.385}.
 :::
 
-## Notes for researchers
+## Catatan untuk Peneliti
 
-- Pages are PDF pages of the Dar al-Ma'rifa edition (3rd ed., 1430 AH); the printed numbering matches here.
-- The verses each side cites are not reproduced.
-- Each side's hostile terms for the other (Hashwiyya, Qadariyya) belong to them in the original and are not used in the museum's voice.
+- Halaman-halamannya adalah halaman PDF edisi Dar Al-Ma'rifa (edisi ke-3, 1430 H), dan penomoran cetaknya sesuai di sini.
+- Teks ayat yang dikutip oleh kedua pihak tidak dikirimkan.
+- Frasa kedua pihak dalam mengkritik yang lain (visceral, fatalistik) awalnya dikaitkan dengan pembicara mereka, dan tidak digunakan di sini dalam suara museum.

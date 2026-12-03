@@ -2,33 +2,33 @@
 id: question/how-should-yazid-ibn-muawiya-be-judged
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker C), claude-opus-5-5, translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker C)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/minhaj-sunna-shamela pp. 1355–1361" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/how-should-yazid-ibn-muawiya-be-judged.md}
 ---
-## Summary
-While answering what [[person/al-allama-al-hilli|Ibn al-Mutahhar al-Hilli]] said about the killing of [[person/husayn-ibn-ali|al-Husayn]], [[person/ibn-taymiyya|Ibn Taymiyya]] devoted a chapter of [[work/minhaj-al-sunnah|Minhaj al-Sunna]] to "people on Yazid: two extremes and a middle", setting out three positions on [[person/yazid-ibn-muawiya|Yazid ibn Mu'awiya]], and then returned to the accounts of the killing to sort what he considered established from what he considered fabricated. {cite:minhaj-sunna-shamela p. 1355} {cite:minhaj-sunna-shamela p. 1356}
+## Ringkasan
+Dalam konteks tanggapannya atas apa yang dia sebutkan [[person/al-allama-al-hilli|Ibn al-Mutahhar al-Hilli]] Tentang pembunuhan [[person/husayn-ibn-ali|Al-Hussein]], kontrak [[person/ibn-taymiyya|Ibn Taymiyyah]] dalam [[work/minhaj-al-sunnah|Kurikulum Sunnah]] bab berjudul "Orang-orang di Yazid, Dua Sisi dan Tengah," di mana tiga posisi disajikan [[person/yazid-ibn-muawiya|Yazid ibn Muawiya]], kemudian ia kembali ke laporan pembunuhan untuk menghasilkan apa yang ia anggap pasti dari yang ia anggap salah. {cite:minhaj-sunna-shamela p. 1355} {cite:minhaj-sunna-shamela p. 1356}
 
-## The two extremes
-**The first extreme.** Some people believe, as Ibn Taymiyya relates, that Yazid was a Companion, one of the rightly guided caliphs, or a prophet; he judges all of this false. {cite:minhaj-sunna-shamela p. 1356}
+## Kedua partai
+**Pihak Pertama.** Beberapa orang percaya, seperti yang diceritakan Ibn Taymiyyah, bahwa Yazid termasuk di antara para Sahabat, atau di antara khalifah atau nabi yang dibimbing dengan benar; dan semua ini dinyatakan tidak sah. {cite:minhaj-sunna-shamela p. 1356}
 
-**The second extreme.** Others believe he was a hidden unbeliever and hypocrite who meant to avenge his kinsmen among the pagans of Quraysh killed at Badr. They cite verses attributed to him, said when the heads of the slain came into view on the heights of Jayrun, and his quoting the poem of Ibn al-Ziba'ra in which the poet wishes his elders at Badr could witness what had happened. {cite:minhaj-sunna-shamela p. 1356}
+**Pihak kedua.** Beberapa percaya bahwa ia adalah seorang munafik dalam hidupnya sendiri, dan ia berniat membalas dendam kepada kerabatnya terhadap kaum Quraisy yang dibunuh di Badr. Mereka mengutip ayat-ayat yang dikaitkan kepadanya ketika kepala orang mati mendekati bukit Jirun, dan bahwa ia terwujud dalam puisi Ibn al-Zub'ari, di mana ia berharap para tetuanya akan bersaksi di Badr tentang apa yang terjadi. {cite:minhaj-sunna-shamela p. 1356}
 
-## The middle, for Ibn Taymiyya
-Ibn Taymiyya says that both views are false, as every rational person knows, and that the man was "one of the kings of the Muslims, a caliph of the kingly kind, neither this nor that". {cite:minhaj-sunna-shamela p. 1356} In the same place he states that al-Husayn was killed wrongfully, a martyr, and that killing him was disobedience to God and His Messenger on the part of whoever killed him, helped to kill him or was content with it. {cite:minhaj-sunna-shamela p. 1356}
+## Bagian tengah menurut Ibn Taymiyyah
+Ibn Taymiyyah mengatakan bahwa kedua pendapat itu salah dan setiap orang rasional mengetahui kebohongannya, dan bahwa seorang pria adalah 'raja di antara raja-raja Muslim dan khalifah di antara raja-raja, baik ini maupun itu.' {cite:minhaj-sunna-shamela p. 1356} Dalam konteks yang sama, juga ditegaskan bahwa Husayn dibunuh sebagai martir yang tertindas, dan bahwa membunuhnya merupakan ketidaktaatan terhadap Tuhan dan Rasul-Nya oleh mereka yang membunuh, membantu, atau merasa senang dengannya. {cite:minhaj-sunna-shamela p. 1356}
 
-## Yazid's responsibility for the killing
-Ibn Taymiyya reports from several authorities that Yazid did not order al-Husayn's killing and had no aim in it; he preferred to honour him, as his father [[person/muawiya-ibn-abi-sufyan|Mu'awiya]] had advised, though he wanted to keep him from rising against him. When the news reached him he was grieved and his household wept; he cursed "the son of Marjana", meaning [[person/ubayd-allah-ibn-ziyad|Ubayd Allah ibn Ziyad]], said he would have been content with the obedience of the people of Iraq without al-Husayn's death, and equipped al-Husayn's family well and sent them to Medina. {cite:minhaj-sunna-shamela p. 1361} Yet, Ibn Taymiyya states, Yazid "did not take al-Husayn's side, did not order his killer killed, and did not avenge him". {cite:minhaj-sunna-shamela p. 1361}
+## Tanggung jawab melebihi kematian
+Ibn Taymiyyah menceritakan dari lebih dari satu orang bahwa Yazid tidak memerintahkan pembunuhan Husayn maupun memiliki niat apapun, melainkan memilih untuk menghormatinya sesuai nasihat ayahnya [[person/muawiya-ibn-abi-sufyan|Muawiya]], meskipun ia ingin mencegahnya memberontak melawan; dan ketika mendengar kabar pembunuhan itu, ia marah dan keluarganya menangis, dan ia mengutuk Ibn Marjana, yang berarti [[person/ubayd-allah-ibn-ziyad|Ubayd Allah bin Ziyad]] Ia mengatakan ia puas mematuhi rakyat Irak tanpa membunuh Husayn, dan ia mempersiapkan keluarganya serta mengirim mereka ke Madinah. {cite:minhaj-sunna-shamela p. 1361} Namun ia memutuskan untuk meningkatkan kemenangan, "tidak ada kemenangan yang diberikan kepada Hussein, ia juga tidak memerintahkan pembunuhannya, dan ia juga tidak dibalas." {cite:minhaj-sunna-shamela p. 1361}
 
-## Criticism of the reports
-Ibn Taymiyya holds that those who related al-Husayn's death added falsehoods to it, as was done with the killing of Uthman and with the campaigns, and that even the scholars who wrote on the killing, such as al-Baghawi and Ibn Abi al-Dunya, transmit broken-chained reports. {cite:minhaj-sunna-shamela p. 1360} What is established, for him, in the Sahih is that al-Husayn's head was brought before Ubayd Allah ibn Ziyad, who struck at his front teeth with a rod while Anas ibn Malik and Abu Barza al-Aslami were present; the report that this happened before Yazid has an unknown chain, and he argues it is false because the Companions present at the striking were in Iraq, not Syria. {cite:minhaj-sunna-shamela p. 1360} He rejects the reports that the women of Banu Hashim were taken captive and paraded through the lands on camels without saddles, saying that Muslims never took a Hashimi woman captive. {cite:minhaj-sunna-shamela p. 1361}
+## Kritik Berita
+Ibn Taymiyyah percaya bahwa mereka yang melaporkan kematian Husayn menambahkan beberapa kebohongan tentang hal itu, seperti yang ditambahkan dalam pembunuhan Uthman dan ekspedisi, dan mereka yang mengklasifikasikan pembunuhan itu di antara para ulama seperti Al-Baghawi dan Ibn Abi Dunya, tetap menceritakan laporan yang tidak terkait. {cite:minhaj-sunna-shamela p. 1360} Dalam narasi otentiknya ditetapkan bahwa kepala Husayn dibawa kepada Ubayd Allah ibn Ziyad, dan ia diejek dengan tongkat di tikungan kepala itu, sementara dalam pertemuan Anas ibn Malik dan Abu Barzah al-Aslami; adapun narasi bahwa ini terjadi sebelum Yazid, rantai transmisinya tidak diketahui, dan kebohongannya didukung oleh fakta bahwa para sahabat yang menghadiri lelucon itu berada di Irak, bukan di Levant. {cite:minhaj-sunna-shamela p. 1360} Ia menyangkal narasi tentang perbudakan perempuan Banu Hashim dan mengelilingi mereka di tanah tanpa jejak, serta mengatakan bahwa Muslim tidak pernah menghina perempuan Hashemite. {cite:minhaj-sunna-shamela p. 1361}
 
 :::perspectives
-**Sunni (Hanbali): Ibn Taymiyya in Minhaj al-Sunna.** Yazid was one of the kings of the Muslims, neither a Companion nor an unbeliever; he did not order al-Husayn's killing, nor did he avenge him or punish his killers; al-Husayn was killed wrongfully as a martyr. {cite:minhaj-sunna-shamela p. 1356} {cite:minhaj-sunna-shamela p. 1361}
+**Ahl al-Sunnah (Hanbali): Ibn Taymiyyah dalam Minhaj al-Sunnah.** Yazid adalah raja di antara raja-raja Muslim, bukan sahabat maupun kafir; ia tidak memerintahkan pembunuhan Husayn, tidak mendukungnya, juga tidak membalas dendam atas para pembunuhnya; Husayn dibunuh sebagai martir yang tertindas. {cite:minhaj-sunna-shamela p. 1356} {cite:minhaj-sunna-shamela p. 1361}
 
-**The position of reverence, as Ibn Taymiyya relates it.** Yazid was a Companion, a rightly guided caliph or a prophet; its holders are not named in this passage. {cite:minhaj-sunna-shamela p. 1356}
+**Posisi penghormatan, seperti yang diceritakan oleh Ibn Taymiyyah.** Yazid adalah salah satu Sahabat, Khalifah yang Dibimbing dengan Benar, atau Para Nabi; dan para sahabatnya tidak dipanggil dalam konteks ini. {cite:minhaj-sunna-shamela p. 1356}
 
-**The position of unbelief, as Ibn Taymiyya relates it.** Yazid was a hidden unbeliever seeking revenge for the dead of Badr, as shown by verses attributed to him and his quoting Ibn al-Ziba'ra. {cite:minhaj-sunna-shamela p. 1356}
+**Sikap takfir, sebagaimana diceritakan oleh Ibn Taymiyyah.** Yazid adalah seorang kafir munafik yang mencari balas dendam atas korban Badr, sebagaimana dibuktikan oleh bait-bait yang dikaitkan dengannya dan diilustrasikan oleh puisi Ibn al-Zub'ra. {cite:minhaj-sunna-shamela p. 1356}
 :::
 
-## Not yet covered
-The two other positions are given only through Ibn Taymiyya's account; the views of other Sunni scholars on cursing Yazid or withholding judgement, the early historians' accounts of the killing from their own sources, and academic studies have not yet been added.
+## Apa yang tidak disebutkan di sini
+Dua posisi lainnya disampaikan oleh Ibn Taymiyyah saja; belum termasuk pernyataan ulama Sunni lain yang mengutuk Yazid atau berhenti mendengarnya, maupun narasi sejarawan yang menyebutkan pembunuhan dari sumber mereka, maupun studi akademis.

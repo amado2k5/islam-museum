@@ -2,16 +2,17 @@
 id: polity/mongol-empire
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/mongol-empire.md}
 ---
 ## Overview
-Ibn Khaldun presents the Tatar state as peoples of the Turks from beyond the Khita who settled on the borders of China. Genghis Khan, king of the Mughal, rose against them and overcame the realms of Islam. {cite:tarikh-ibn-khaldun-ibar p.1529-1531}
+Ibn Khaldun menggambarkan negara Tatar sebagai suku Turki dari luar Khita yang menetap di perbatasan Tiongkok. Genghis Khan, raja Mongol, memberontak melawan mereka dan menaklukkan kerajaan Islam. {cite:tarikh-ibn-khaldun-ibar p.1529-1531}
 
-## Impact
-They wrested the seat of the caliphate in Baghdad, and then their state split into states: the kings of Transoxiana, Juqiyya, the House of Jochi in the steppe, and the Ilkhans of Iraq. They later embraced Islam. {cite:tarikh-ibn-khaldun-ibar p.1529-1531}
+## Dampak
+Mereka merebut kursi kekhalifahan di Baghdad, lalu negara mereka terbagi menjadi kerajaan Transnocia, Gouchia, dan keluarga Jushi di stepa, serta Ilkhan di Irak. Kemudian, mereka memeluk Islam. {cite:tarikh-ibn-khaldun-ibar p.1529-1531}
 
-## Founder
-In the data the state is attributed to [[person/genghis-khan|Genghis Khan]]. {cite:tarikh-ibn-khaldun-ibar} The date of its founding, about 602 AH, is approximate and disputed.
+## Pendiri
+Dalam data yang dikaitkan dengan status [[person/genghis-khan|Genghis Khan]]. {cite:tarikh-ibn-khaldun-ibar} Tanggal pendiriannya, sekitar tahun 602 H, bersifat perkiraan dan kontroversial.
 
-## Not covered here
-The end of the state and the details of the conquests need a second source.
+## Apa yang tidak disebutkan di sini
+Akhir negara dan rincian penaklukan memerlukan sumber sekunder.

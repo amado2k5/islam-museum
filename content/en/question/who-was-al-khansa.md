@@ -2,7 +2,9 @@
 id: question/who-was-al-khansa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/who-was-al-khansa.md}
 ---
-## Overview
-Tamadir bint Amr al-Khansa (c. 575–645) was a poet of Mecca and al-Yamama. She was the mistress of elegy in Arabic poetry. She embraced Islam with her sons, and they were martyred at al-Qadisiyya. {cite:wikidata}
+
+## Ringkasan
+Tamadur bint Amr al-Khansa (sekitar 575–645) adalah seorang penyair wanita dari Mekah/Yamama; seorang wanita elegi dalam puisi Arab. Dia memeluk Islam bersama putra-putranya dan menjadi martir di al-Qadisiyyah. {cite:wikidata}
