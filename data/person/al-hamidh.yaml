@@ -1,7 +1,7 @@
 id: person/al-hamidh
 class: person
-label: { ar: "أبو موسى الحامض", en: "Abu Musa al-Hamidh", fr: "Abu Musa al-Hamidh", es: "Abu Musa al-Hamidh", ur: "ابو موسیٰ الحمید" }
-died: { edtf: "0917~", hijri: "0305", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي ليلة الخميس لسبع بقين من ذي الحجة سنة خمس وثلاثمائة ببغداد وقيل إنه توفي في شوال {cite:wafayat-ayan}." }
+label: { ar: "أبو موسى الحامض", en: "Abu Musa al-Hamidh", fr: "Abu Musa al-Hamidh", es: "Abu Musa al-Hamidh", ur: "ابو موسیٰ الحامض" }
+died: { edtf: "0918-06~", hijri: "0305-12", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي ليلة الخميس لسبع بقين من ذي الحجة سنة خمس وثلاثمائة ببغداد {cite:wafayat-ayan vol. 2 p. 406}؛ ذو الحجة 305هـ يقع في أواخر مايو أو يونيو 918م، فالسنة الميلادية 918 لا 917، والتحويل مشتق.", sources: [source/wafayat-ayan] }
 summary:
   ar: "أبو موسى سليمان بن محمد بن أحمد النحوي البغدادي المعروف بالحامض؛ إنما لُقّب الحامض لأنه كانت له أخلاق شرسة {cite:wafayat-ayan}."
   en: "Abu Musa al-Hamidh (d. 305, Baghdad) — Baghdadi grammarian-poet nicknamed 'the Sour' for his harsh temper {cite:wafayat-ayan}."
@@ -33,4 +33,5 @@ occupations:
     note: "merge-map link from role 'philologist', Job Browser linking wave 47"
     sources: [source/wafayat-ayan]
 relations:
+  - { type: died_in, target: place/baghdad, note: "توفي ببغداد ودفن بمقبرة باب التبن {cite:wafayat-ayan vol. 2 p. 406}", sources: [source/wafayat-ayan] }
   - { type: lived_in, target: place/baghdad, note: "Place association from the person's nisba/name ⁦(البغدادي)⁩; denotes association, not proven residence.", sources: [source/wafayat-ayan], confidence: low }

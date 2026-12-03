@@ -3,11 +3,13 @@ class: person
 label: { ar: "أبو الفرج المخزومي", en: "Abu al-Faraj al-Makhzumi", fr: "Abu al-Faraj al-Makhzumi", es: "Abu al-Faraj al-Makhzumi", ur: "ابو الفراج المخزومی" }
 names:
   - { kind: full, lang: ar, value: "أبو الفرج المخزومي النصيبي" }
+  - { kind: full, lang: ar, value: "أبو الفرج عبد الواحد بن نصر بن محمد المخزومي" }
+  - { kind: laqab, lang: ar, value: "الببغاء" }
 gender: male
 roles: [poet, writer]
 traditions: [sunni]
 born: { edtf: "0927", hijri: "0315", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1008", hijri: "0398", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1008", hijri: "0398", calendar: julian, precision: year, status: tradition, note: "توفي يوم السبت في آخر شعبان سنة 398هـ، وقال الخطيب في ليلة السبت لثلاث بقين من شعبان {cite:wafayat-ayan vol. 3 p. 202}.", sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan] }
 summary:
   ar: "شاعر وناثر وأديب، ولد بنصيبين، ولا يُعرف الكثير عن نشأته."
   en: "A poet, prose writer and man of letters born in Nasibin. Little is known of his upbringing."
@@ -22,7 +24,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
 story_roles:
   - { role: poet, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan]
 status:
   review: published
   completeness: 3

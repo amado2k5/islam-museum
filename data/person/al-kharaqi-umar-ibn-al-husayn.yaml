@@ -3,10 +3,11 @@ class: person
 label: { ar: "الخرقي عمر بن الحسين", en: "Al-Kharaqi, Umar ibn al-Husayn", es: "Al-Kharaqi, Umar ibn al-Husayn", fr: "Al-Kharaqi, Umar ibn al-Husayn", ur: "الخراقی، عمر بن الحسین" }
 names:
   - { kind: full, lang: ar, value: "أبو القاسم عمر بن الحسين بن عبد الله بن أحمد الخرقي" }
+  - { kind: full, lang: ar, value: "أبو القاسم عمر بن أبي علي الحسين بن عبد الله بن أحمد الخرقي" }
 gender: male
 roles: [jurist]
 traditions: [sunni]
-died: { edtf: "0945", hijri: "0334", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "0945", hijri: "0334", calendar: julian, precision: year, status: tradition, note: "توفي بدمشق، وقيل ببغداد، سنة 334هـ {cite:wafayat-ayan vol. 3 p. 441}.", sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan] }
 summary:
   ar: "فقيه حنبلي، صاحب «المختصر» المشهور في الفقه الحنبلي."
   en: "A Hanbali jurist, author of the widely used Mukhtasar on Hanbali law."
@@ -21,7 +22,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan]
 status:
   review: published
   completeness: 3
@@ -38,4 +39,4 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/mawsuat-a3lam-ulama-adaba]
 relations:
-  - { type: lived_in, target: place/damascus, note: "Hanbali jurist, author of the Mukhtasar; the Kharaqi nisba ties to Kharaq of the Damascus district. Inferred.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+  - { type: lived_in, target: place/damascus, note: "عزم على السفر إلى دمشق وتوفي بها، وقيل ببغداد {cite:wafayat-ayan vol. 3 p. 441}؛ والخرقي نسبة إلى بيع الخرق والثياب لا إلى مكان.", sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan], confidence: medium }

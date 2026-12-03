@@ -19,17 +19,23 @@ born:
   precision: year
   status: tradition
   derived: true
-  note: "سنة 520هـ؛ التحويل مشتق {cite:shadharat-dhahab p. 54}."
+  note: "ولد بكرة يوم الأربعاء الخامس والعشرين من شعبان سنة 520هـ ببغداد {cite:wafayat-ayan vol. 2 p. 342}، وسنة 520هـ عند ابن العماد {cite:shadharat-dhahab p. 54}؛ التحويل مشتق."
 died:
-  edtf: "1216~"
-  hijri: "0613-08-06"
+  edtf: "1217-01-16~"
+  hijri: "0613-10-06"
   calendar: julian
   precision: day
   status: tradition
   derived: true
-  note: "سادس شوال 613هـ؛ التحويل مشتق {cite:shadharat-dhahab p. 55}."
+  note: "توفي يوم الاثنين ضحوة سادس شوال سنة 613هـ بدمشق ودفن من يومه بجبل قاسيون {cite:wafayat-ayan vol. 2 p. 342}، وسادس شوال 613هـ عند ابن العماد {cite:shadharat-dhahab p. 55}؛ شوال 613هـ يقع في يناير 1217م لا في 1216م، والتحويل مشتق."
 relations:
-  - { type: lived_in, target: place/mosul, note: "From text: khatib of Mosul", sources: [source/shadharat-dhahab] }
+  - { type: born_in, target: place/baghdad, note: "بغدادي المولد والمنشأ {cite:wafayat-ayan vol. 2 p. 339}", sources: [source/wafayat-ayan] }
+  - { type: lived_in, target: place/aleppo, note: "استوطن حلب مدة {cite:wafayat-ayan vol. 2 p. 340}", sources: [source/wafayat-ayan] }
+  - { type: died_in, target: place/damascus, note: "{cite:wafayat-ayan vol. 2 p. 342}", sources: [source/wafayat-ayan] }
+  - { type: buried_in, target: place/mount-qasioun, note: "دفن من يومه بجبل قاسيون {cite:wafayat-ayan vol. 2 p. 342}", sources: [source/wafayat-ayan] }
+  - { type: student_of, target: person/ibn-al-shajari, note: "{cite:wafayat-ayan vol. 2 p. 340}", sources: [source/wafayat-ayan] }
+  - { type: student_of, target: person/ibn-al-khashshab-abd-allah, note: "{cite:wafayat-ayan vol. 2 p. 340}", sources: [source/wafayat-ayan] }
+  - { type: student_of, target: person/al-jawaliqi-abu-mansur-mawhub-ibn-ahmad, note: "{cite:wafayat-ayan vol. 2 p. 340}", sources: [source/wafayat-ayan] }
   - { type: lived_in, target: place/damascus, sources: [source/shadharat-dhahab] }
   - { type: student_of, target: person/sibt-al-khiyat, sources: [source/shadharat-dhahab] }
 provenance:
@@ -38,7 +44,7 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch91
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/wafayat-ayan]
 status:
   review: published
   completeness: 3
