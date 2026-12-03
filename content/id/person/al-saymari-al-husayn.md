@@ -2,11 +2,11 @@
 id: person/al-saymari-al-husayn
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-saymari-al-husayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-saymari-al-husayn.md}
 ---
-## Ringkasan
-Al-Husayn al-Saymari adalah hakim Hanafi Baghdad, dinamai dari sebuah sungai di Basra bernama Al-Saymir, yang memiliki desa-desa; lahir pada tahun 351 H. Ia adalah salah satu ahli hukum Irak yang telah disebutkan sebelumnya, fasih berbicara dan memiliki wawasan yang baik. Ia pernah menjabat sebagai hakim di kota-kota dan kemudian di kawasan Karkh. Ia menceritakan dari Abu Bakr al-Mufid, Ibn Shadhan, dan Ibn Shaheen. Ia jujur, sangat cerdas, menyenangkan dalam persahabatan, dan berpengetahuan tentang hak-hak para cendekiawan. {cite:muntazam-ibn-al-jawzi j.8 p.439,461}
+## Ikhtisar
+Al-Husayn al-Simari, seorang hakim Hanafi di Baghdad — dari Sungai Simar di Basra, yang memiliki desa; lahir pada tahun 351, ia adalah salah satu ahli hukum Irak terkemuka — seorang pria dengan ekspresi dan wawasan yang halus — dan memegang posisi hakim klaim di distrik Karkh; ia dikutip oleh Abu Bakr al-Mufid, Ibn Shadhan, dan Ibn Shahin — jujur, penuh kecerdasan, sahabat terhormat, dan percaya pada hak-hak para ulama. {cite:muntazam-ibn-al-jawzi j.8 p.439,461}
 
-## Fatwa dan Kematiannya
-Ia menulis dalam Fitna dengan judul 'Raja segala Raja' pada tahun 429 M, mengizinkan penggunaannya untuk mengutamakan raja-raja bumi; ia meninggal di Shawwal pada tahun empat ratus tiga puluh enam dan dimakamkan di rumahnya di Darb al-Zaradidin. {cite:muntazam-ibn-al-jawzi j.8 p.439,461}
+## Fatwa dan kematian
+Ia menulis tentang kerusuhan terkait gelar Malik al-Mulk pada tahun 429, mengizinkan hal ini karena raja-raja di bumi mungkin berbeda pangkat; ia meninggal pada Shawwal 436 dan dimakamkan di rumahnya di Darb al-Zaraden. {cite:muntazam-ibn-al-jawzi j.8 p.439,461}

@@ -2,13 +2,13 @@
 id: person/al-simt-ibn-al-aswad
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/person/al-simt-ibn-al-aswad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-simt-ibn-al-aswad.md}
 ---
-## Ringkasan
-Al-Samt ibn Al-Aswad Al-Kindi adalah seorang komandan dari pasukan Abu Ubaidah ibn Al-Jarrah dalam penaklukan Levant {cite:futuh-buldan-maarif-1407}.
+## Ikhtisar
+Al-Simt ibn al-Aswad al-Kindi, seorang komandan dalam tentara Abu Ubaidah ibn Jarrah dalam penaklukan Suriah. {cite:futuh-buldan-maarif-1407}
 
 ## Dalam penaklukan
-Abu Ubaidah mengangkatnya sebagai gubernur [[event/conquest-of-hims|Homs]] setelah penaklukannya, dan dikatakan bahwa gubernurnya adalah Sharhabil ibn al-Samt. Kemudian ia mengirimnya ke Qinnasrin ketika penduduknya melanggar perjanjian, sehingga ia mengepung mereka dan menaklukkannya, [[event/conquest-of-qinnasrin|penaklukan Qinnasrin]] {cite:futuh-buldan-maarif-1407}.
+Abu Ubaida mengangkatnya untuk [[event/conquest-of-hims|Hummus]] Setelah wilayah itu ditaklukkan, meskipun dikatakan penguasanya adalah Sharhabil ibn al-Simt. Kemudian ia mengirimnya ke Qansirain ketika rakyatnya melanggar perjanjian; ia mengepung mereka dan merebutnya, [[event/conquest-of-qinnasrin|Invasi Qansarin]]. {cite:futuh-buldan-maarif-1407}
 
-Ubadah ibn Nasi meriwayatkan dari Abd al-Rahman ibn Ghanim bahwa ia ditempatkan bersama al-Samt di Qinnasrin, dan bahwa al-Samt membagi sebagian dari apa yang diperolehnya berupa sapi dan domba dan memasukkan sisanya ke dalam rampasan perang {cite:futuh-buldan-maarif-1407}.
+Ubadah ibn Nasi menceritakan dari Abd al-Rahman ibn Ghanam bahwa ia biasa menjaga Qansarin bersama al-Simit, dan bahwa al-Simt membagi di antara mereka bagian ternak dan domba yang telah ia hasilkan, dan sisanya dimasukkan ke dalam rampasan. {cite:futuh-buldan-maarif-1407}

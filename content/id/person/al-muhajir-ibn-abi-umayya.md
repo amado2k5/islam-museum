@@ -2,13 +2,13 @@
 id: person/al-muhajir-ibn-abi-umayya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-muhajir-ibn-abi-umayya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-muhajir-ibn-abi-umayya.md}
 ---
-## Ringkasan
-Al-Muhajir ibn Abi Umayyah ibn al-Mughira al-Makhzumi, salah satu Sahabat dan salah satu pejabat Nabi atas Yaman, sebagaimana disebutkan oleh al-Baladhuri. Catatan berbeda mengenai masa jabatannya. Beberapa mengatakan Nabi mengangkatnya ke Sana'a, sehingga ia diangkat saat berada di sana. Yang lain mengatakan Abu Bakr adalah orang yang mengangkatnya di sana. Hisham ibn al-Kalbi dan al-Haytham ibn 'Adi mengatakan bahwa Nabi mengangkatnya sebagai gubernur Kinda dan al-Sadaf. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Al-Muhajir ibn Abi Umayyah ibn al-Mughira al-Makhzumi, salah satu sahabat Nabi dan salah satu penguasa Yaman, seperti yang disebutkan oleh al-Balduri. Laporan mengenai pemerintahannya berbeda-beda. Beberapa mengatakan Nabi mengangkatnya sebagai pengganti Sana'a dan wafat selama masa pemerintahannya. Yang lain mengatakan Abu Bakr yang mengangkatnya. Hisham ibn al-Kalbi dan al-Haytham ibn 'Adi mengatakan Nabi mengangkatnya ke Kinda dan al-Duff. {cite:futuh-buldan-maarif-1407}
 
-## Dalam Perang Murtad
-Namanya muncul dalam buku Abu Bakr di antara para pemimpin perang murtad di Yaman. {cite:futuh-buldan-maarif-1407} Data tersebut mencatat perannya sebagai agen di Sana'a ketika Al-Aswad Al-Ansi memberontak melawannya, sebagai bagian [[event/dispatch-of-sadaqa-collectors|dari misi para kolektor amal]]. {cite:ibn-hisham-saqqa}
+## Dalam perang kepuasan
+Namanya muncul dalam surat Abu Bakr di antara para pemimpin perang Reza di Yaman. {cite:futuh-buldan-maarif-1407} Data tersebut mencatat perannya sebagai gubernur Sana'a ketika Singa Al-Ansi memberontak melawannya, di dalam [[event/dispatch-of-sadaqa-collectors|Mengirim pengumpul sedekah]]. {cite:ibn-hisham-saqqa}
 
-Kecuali disebutkan di sini: tanggal kematian, sumber tambahan diperlukan.
+Tanggal kematiannya tidak disebutkan di sini dan memerlukan referensi tambahan.

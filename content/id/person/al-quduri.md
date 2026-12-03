@@ -2,11 +2,11 @@
 id: person/al-quduri
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-quduri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-quduri.md}
 ---
-## Ringkasan
-Abu al-Husayn Ahmad ibn Muhammad ibn Ahmad ibn Ja'far ibn Hamdan al-Baghdadi al-Quduri, seorang ahli hukum dan ulama Hanafi di Irak; ia memimpin sekolah tersebut dan sangat meningkatkan reputasinya. Ia fasih dalam puisi; ia menulis karya-karya tentang sekolah ringkas yang terkenal dan lainnya. Ia berdebat dan melebih-lebihkan dengan Sheikh Abu Hamid al-Isfarayini, ahli hukum Syafi'i, dan sangat menghormatinya. {cite:shadharat-dhahab p. 233-234}
+## Ikhtisar
+Abu al-Husayn Ahmad ibn Muhammad ibn Ahmad ibn Ja'far ibn Hamdan al-Baghdadi al-Quduri, ahli hukum dan sheikh Hanafi Irak; kepemimpinan madhhab berakhir dengan status dan ketenarannya yang meningkat pesat — serta ekspresi puisinya yang sangat baik; ia menulis ringkasan terkenal tentang madhhab dan lainnya, serta membahas ahli hukum Shafi'i Sheikh Abu Hamid al-Isfarayini dengan kehormatan besar. {cite:shadharat-dhahab p. 233-234}
 
-## Kelahiran dan kematiannya
-Ia lahir pada tahun 362 H, meninggal di Baghdad, dan sejak hari itu dimakamkan di rumahnya di Darb Abi Khalaf, kemudian dipindahkan ke Turbah di Jalan Al-Mansur, di mana ia dimakamkan bersama Abu Bakr Al-Khwarizmi, seorang ahli hukum Hanafi. {cite:shadharat-dhahab p. 233-234}
+## Kelahiran dan kematian
+Ia lahir pada tahun 362; meninggal di Baghdad, dan dimakamkan pada hari yang sama di rumahnya di Darb Abu Khalaf, kemudian dipindahkan ke sebuah makam di Jalan Mansur dan dimakamkan di sebelah ahli hukum Hanafi Abu Bakr al-Khwarizmi. {cite:shadharat-dhahab p. 233-234}

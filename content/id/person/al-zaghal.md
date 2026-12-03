@@ -2,13 +2,13 @@
 id: person/al-zaghal
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/al-zaghal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-zaghal.md}
 ---
-## Ikhtisar
-Abu Abdullah Muhammad ibn Sa'd, yang dikenal sebagai Al-Zaghal, adalah saudara dari Sultan Abu al-Hasan di Granada. {cite:nafh-tib-maqqari p.518}
+## نظرة عامة
+أبو عبد الله محمد بن سعد، المعروف بالزغال، شقيق السلطان أبو الحسن في غرناطة. {cite:nafh-tib-maqqari p.518}
 
-## Di Malaga
-Peristiwa itu terjadi di Malaga pada hari pertempuran Kristen di sana. Al-Maqri mengatakan bahwa sekitar tiga ribu dari mereka tewas dan sekitar dua ribu ditangkap, termasuk sekitar tiga puluh tokoh terkemuka. {cite:nafh-tib-maqqari p.518}
+## في مالقة
+كان في مالقة يوم معركة المسيحيين هناك. يقول المقري إن حوالي ثلاثة آلاف منهم قتلوا وأسر حوالي ألفين، من بينهم حوالي ثلاثين شخصية بارزة. {cite:nafh-tib-maqqari p.518}
 
-Ketika hubungan saudaranya menjadi sulit karena kehilangan penglihatan dan penderitaan, saudaranya menyerahkan kerajaan kepadanya. Ia kemudian mengambil alih kerajaan sendirian, sementara keponakannya Abu Abdullah tetap dalam tahanan musuh. {cite:nafh-tib-maqqari p.519}
+وعندما أصبحت علاقة أخيه صعبة، بسبب فقدانه بصره ومعاناته، قدمه أخوه وسلم له المملكة. ثم سيطر على المملكة وحده، بينما بقي ابن أخيه أبو عبد الله في أسر العدو. {cite:nafh-tib-maqqari p.519}
