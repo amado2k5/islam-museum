@@ -2,34 +2,37 @@
 id: concept/bay-al-istijrar
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/bay-al-istijrar.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/bay-al-istijrar.md}
 ---
 ## Résumé
-Le bay' al-istijrar consiste à prendre progressivement chez un marchand ce dont on a besoin, selon l’usage, puis à régler le compte. [[person/ibn-abidin|Ibn Abidin]] le traite dans le [[work/radd-al-muhtar|Radd al-Muhtar]], sous le titre marginal de la vente par istijrar. {cite:radd-al-muhtar-bulaq-v4 p.19}
 
-## Difficulté : vendre ce qui n’existe plus
-Il rapporte d’al-Bahr que l’objet du contrat doit exister, faute de quoi aucune vente n’est conclue. Les juristes ont toutefois assoupli cette règle dans un cas tiré d’al-Qunya : prendre chez le marchand, sans vente, des produits usuels pour les dépenses courantes — lentilles, sel, huile — puis les acheter après consommation est valable. {cite:radd-al-muhtar-bulaq-v4 p.19}
+Vendre des incitations signifie que quelqu'un prend progressivement du vendeur selon la coutume, puis exige ensuite des responsabilités. Il présente [[person/ibn-abidin|Ibn Abidin]] Problèmes dans [[work/radd-al-muhtar|Réponse confuse]] Intitulé « Demande dans les ventes d'extraction ». {cite:radd-al-muhtar-bulaq-v4 p.19}
 
-## Explications proposées
+## Problème : vendre ce qui n'existe pas
+
+Il est rapporté par Al-Bahr qu'une des conditions pour la personne contractée doit exister, afin que la vente ne soit pas faite sur quelque chose qui n'existe pas. Il est ensuite mentionné que les juristes sont indulgents dans les domaines qu'ils excluent de cette règle, à savoir ceux du quniya : les marchandises prises au vendeur comme forme de sortie, comme d'habitude, sans vente, telles que les haricots longs, le sel, l'huile et autres, puis il les achète une fois qu'ils sont disponibles, afin que cela s'applique. {cite:radd-al-muhtar-bulaq-v4 p.19}
+
+## Remise des diplômes
+
 :::perspectives
-- **Sunnite, hanafite : explication de certains savants rapportée par al-Hamawi** : non une vente d’inexistant, mais une garantie pour des choses consommées avec la permission coutumière du propriétaire, afin de faciliter et d’éviter la gêne. Objection : la garantie par permission est inconnue chez les juristes ; les fongibles se garantissent par l’équivalent et les non-fongibles par leur valeur, non par un prix. {cite:radd-al-muhtar-bulaq-v4 p.19}
-- **Sunnite, hanafite : auteur d’al-Nahr** : la prise est une vente par ta'ati, sans déclaration nécessaire du prix puisqu’il est connu. Al-Hamawi objecte que ces prix varient, provoquant des litiges. L’auteur d’al-Nahr juge faible l’avis d’al-Qunya, la vente d’inexistant étant unanimement invalide ; il rapporte d’Ibn Wahban qu’un avis d’al-Qunya contraire aux règles est écarté sans autre autorité à l’appui. {cite:radd-al-muhtar-bulaq-v4 p.20}
-- **Avis d’Ibn Abidin** : tout cela relève de l’analogie, alors que la question repose sur l’istihsan ; elle peut s’expliquer par un prêt de biens garantis par leur prix selon l’istihsan, un don conditionné à une contrepartie, ou des biens pris à l’essai en vue d’achat. {cite:radd-al-muhtar-bulaq-v4 p.19} {cite:radd-al-muhtar-bulaq-v4 p.20}
+- **Ahl al-Sunnah, Hanafi : Ratification de plusieurs érudits vertueux (rapportée par al-Hamawi)** : Il ne s'agit pas d'une vente inexistante, mais plutôt d'une obligation pour les biens endommagés avec l'autorisation du propriétaire selon la coutume, afin d'atténuer les problèmes et d'éviter les difficultés ; il conteste que la responsabilité fondée sur l'autorisation est inconnue selon les experts juridiques, et que les biens homosexuels sont responsables d'une valeur égale et de valeur, non du prix. {cite:radd-al-muhtar-bulaq-v4 p.19}
+- **Ahl al-Sunnah, Hanafiyya : Authentification de l'auteur de la rivière** : Les biens pris sont vendus par transaction, et il n'est pas nécessaire de déterminer un prix équivalent car il est déjà connu ; al-Hamawi a objecté que les prix de ces biens diffèraient, ce qui a entraîné des différends. L'auteur de la rivière considérait que le contenu de la quniyah était faible car leur consensus était que vendre des biens qui n'existaient pas était invalide. Il a également raconté d'Ibn Wahban que le contenu de la quniyah, s'il contredit les règles, n'est pris en compte que si cela n'est étayé par d'autres sources. {cite:radd-al-muhtar-bulaq-v4 p.20}
+- **Opinion d'Ibn Abidin** : Tout cela n'est qu'une analogie, et la question est istihsan ; il est permis de l'obtenir via un prêt de biens réels, et la garantie est fondée sur le prix en tant qu'istihsan, ou un don avec conditions de compensation, ou sur les biens reçus dans l'offre d'achat. {cite:radd-al-muhtar-bulaq-v4 p.19} {cite:radd-al-muhtar-bulaq-v4 p.20}
 :::
 
-## Prix connu et inconnu
-Pour Ibn Abidin, l’explication d’al-Nahr vaut si le prix est connu à la prise, comme pour pain et viande : chaque prise conclut une vente au prix connu, non une vente d’inexistant. {cite:radd-al-muhtar-bulaq-v4 p.20} Si le prix est inconnu, aucune vente par ta'ati n’est conclue. Si le preneur consomme les biens volontairement remis contre compensation, même avec intention de vente, celle-ci n’est pas conclue par la seule intention. Le cas ressemble à un prêt garanti par équivalent ou valeur ; l’accord ultérieur sur une somme qui les remplace libère le preneur de sa dette. {cite:radd-al-muhtar-bulaq-v4 p.20}
+## Différences entre les prix connus et les prix inconnus
 
-## Le cas du boulanger
-Il rapporte d’al-Ashbah et d’al-Qunya : donner des dirhams en disant acheter cent mann de pain puis en prendre cinq par jour constitue une vente défectueuse, et la consommation est réprouvée, le pain non désigné étant inconnu. Remettre les dirhams et prendre cinq mann par jour sans déclaration initiale d’achat est valable et licite, même avec intention d’achat au paiement : la vente se conclut non par la seule intention, mais par ta'ati à la prise, lorsque l’objet est connu. {cite:radd-al-muhtar-bulaq-v4 p.20}
+Ibn Abidin croyait que le récit du propriétaire de la rivière ne s'applique que si le prix est connu au moment de la prise, comme le pain et la viande. Chaque fois qu'une vente est prise, la vente est faite au prix connu, donc elle n'est pas considérée comme une vente inexistante. {cite:radd-al-muhtar-bulaq-v4 p.20} Quant à ce qui est prévu dans le prix non divulgué au moment de la prise de contrôle, la vente ne se fait pas via la transaction en raison d'un manque de connaissance du prix. Si l'acheteur le libère et que le vendeur l'a payé volontairement en compensation, la vente n'est pas réalisée même avec l'intention de vendre, car elle n'est pas faite intentionnellement, donc elle est similaire à un prêt garanti par une valeur ou équivalent. S'ils acceptent quelque chose en échange de cette valeur ou équivalent, l'acheteur est libéré de toute responsabilité. {cite:radd-al-muhtar-bulaq-v4 p.20}
 
-## Moment de l’évaluation
-Il rapporte d’al-Ashbah, d’après al-Tatimma : après avoir payé un dinar comme provision puis pris riz, lentilles et autres produits, un litige ultérieur se règle selon la valeur au jour de la prise, car il y avait négociation lorsque le prix fut mentionné. {cite:radd-al-muhtar-bulaq-v4 p.20}
+## Le problème du boulanger
 
-## Notices liées
-[[concept/bay-al-taati|Vente par comportement (ta'ati)]].
+Il est raconté d'Al-Ashbah wal-Qaniyah : S'il paie des dirhams à un boulanger et dit : Je t'ai acheté cent miches, et qu'il commence à prendre cinq wali chaque jour, la vente devient nulle, et ce qu'il mange est détesté, car il achète du pain qui n'est pas spécifié, donc les marchandises vendues sont inconnues. S'il lui donne des dirhams et commence à prendre cinq wali chaque jour sans dire au début : Je t'ai acheté, c'est permis et permis, même si l'intention au moment du paiement est d'acheter, car la vente ne se fait pas seulement intentionnellement, mais se fait désormais par une transaction, et la vente est connue. {cite:radd-al-muhtar-bulaq-v4 p.20}
+
+## Temps de considération de la valeur
+
+Ce verset est raconté d'Al-Ashbah d'Al-Tammah : Quiconque prend du riz, des haricots longs et autres éléments similaires après avoir payé un dinar pour les dépenser, puis débat de sa valeur, sa valeur est prise en compte le jour de la collecte car elle est négociée lorsque le prix est mentionné. {cite:radd-al-muhtar-bulaq-v4 p.20}
+
+## Entrée reliée
+
+[[concept/bay-al-taati|Ventes à la consommation]].

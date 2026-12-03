@@ -2,14 +2,14 @@
 id: concept/canon-wine-by-age-and-climate
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/canon-wine-by-age-and-climate.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/canon-wine-by-age-and-climate.md}
 ---
 ## Résumé
-Ibn Sina compare la consommation de vin par les garçons à l'ajout de feu à un feu dans du bois faible, dit que le vieil homme supporte ce qu'il supporte, conseille aux jeunes de prendre du vieux vin mélangé à du jus de grenade ou à de l'eau froide, et dit qu'un pays froid tolère la consommation d'alcool tandis qu'un pays chaud ne la tolère pas {cite:canon-ibn-sina-print-v1 p.238}.
+Ibn Sina comparait les enfants à boire du vin en ajoutant du feu à un feu sur du bois faible, disant que les parents apportent ce qu'ils apportent, et conseillait aux enfants de boire du vieux vin mélangé à du jus de grenade ou de l'eau froide, affirmant que les pays froids peuvent tolérer la consommation alors que les pays chauds ne le peuvent pas {cite:canon-ibn-sina-print-v1 p.238}.
 
-## Garçons, vieillards et jeunes
-Ibn Sina dit que pour les garçons, boire du vin revient à jeter de l'huile sur le feu ; on peut en donner au vieillard ce qu'il peut supporter, mais il faut en consommer avec modération avec les jeunes. Il vaut mieux pour les jeunes de boire du vieux vin mêlé de jus de grenade ou d'eau fraîche, afin de les préserver des méfaits et de ne pas s'emporter {cite:canon-ibn-sina-print-v1 p.238}.
+## Garçons, vieux et jeunes hommes
+Ibn Sina disait que boire du vin est comme ajouter du feu à un feu dans un bois fragile pour les enfants ; ce que les parents peuvent supporter peut être donné, et les enfants doivent être traités avec bienveillance. Il vaut mieux que les enfants boivent du vieux khom mélangé à du jus de grenade ou à de l'eau froide pour ne pas se blesser et ne pas brûler leur colère {cite:canon-ibn-sina-print-v1 p.238}.
 
-## Le pays
-Un pays froid peut supporter la boisson, un pays chaud ne le peut pas {cite:canon-ibn-sina-print-v1 p.238}.
+## Pays
+Les pays froids peuvent accepter les boissons, mais les pays chauds ne le peuvent pas {cite:canon-ibn-sina-print-v1 p.238}.

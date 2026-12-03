@@ -2,18 +2,15 @@
 id: concept/buqla-yamaniyya
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/buqla-yamaniyya.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/buqla-yamaniyya.md}
 ---
-## Nature et choix
-Dioscoride est cité lui déniant tout usage médicinal. Aqueuse comme le qitf, elle n’a pas de goût, davantage qu’aucun autre légume {cite:canon-ibn-sina-print-v1 p.391}. Elle humidifie plus que laitue ou courge, nourrit peu et ne passe pas vite dans le corps, faute de qualité boracée {cite:canon-ibn-sina-print-v1 p.391}.
+
+## Nature et sélection
+Dioscoride est cité disant que les herbes Yamani ne sont pas utilisées médicalement du tout. Cette herbe est aqueuse comme les omoplates, sans goût, et a meilleur goût que les autres légumes {cite:canon-ibn-sina-print-v1 p.391}. Cette huile hydrate plus que la laitue ou la citrouille, a une faible valeur nutritionnelle et se transforme moins rapidement dans le corps car elle ne possède pas de chorus de burax {cite:canon-ibn-sina-print-v1 p.391}.
 
 ## Tempérament et actions
-Galien la dit froide et humide au deuxième degré {cite:canon-ibn-sina-print-v1 p.391}.
+Galen a été cité disant que le temps était froid et humide au deuxième étage {cite:canon-ibn-sina-print-v1 p.391}.
 
-## Usages par organe
-Gonflements : cataplasme pour les chauds {cite:canon-ibn-sina-print-v1 p.391}. Plaies et ulcères : racine appliquée aux ulcères shahdiyya {cite:canon-ibn-sina-print-v1 p.391}. Tête : suc et huile de rose aideraient les céphalées {cite:canon-ibn-sina-print-v1 p.391}. Poitrine : elle aiderait et calmerait la toux, surtout en décoction avec huile d’amande et jus de grenade douce ; calmerait aussi la soif chaude {cite:canon-ibn-sina-print-v1 p.391}.
+## Utilisations par l'orgue
+Gonflement : comme compresseur pour le gonflement de la chaleur {cite:canon-ibn-sina-print-v1 p.391}. Plaies et plaies : La racine est appliquée sur un type d'ulcère appelé « shahdiyya » {cite:canon-ibn-sina-print-v1 p.391}. Mal de tête : Le jus de rose mélangé à l'huile de rose aide à soulager les maux de tête {cite:canon-ibn-sina-print-v1 p.391}. Thoracique : Aide et apaise la toux, surtout lorsqu'elle bouillonne avec de l'huile d'amande et du jus de grenade sucré, tout en soulagant la soif chaude. {cite:canon-ibn-sina-print-v1 p.391}.

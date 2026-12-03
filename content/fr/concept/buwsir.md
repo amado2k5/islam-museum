@@ -2,32 +2,29 @@
 id: concept/buwsir
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/buwsir.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/buwsir.md}
 ---
-## Nature et choix
-Buwsir, identifié par l’éditeur à la barbashka maghrébine, ou oreilles d’ours {cite:canon-ibn-sina-print-v1 p.401}.
+
+## Nature et sélection
+Bousir. Les notes de bas de page de l'éditeur indiquent qu'il s'agit de la Barbashka marocaine, ou oreilles d'ours {cite:canon-ibn-sina-print-v1 p.401}.
 
 ## Tempérament et actions
-Résolutif, surtout à fleur dorée ; modérément nettoyant {cite:canon-ibn-sina-print-v1 p.401}.
+Fondre, surtout le type rose doré, et le médium nettoyant {cite:canon-ibn-sina-print-v1 p.401}.
 
-## Usages par organe
-Parure : l’espèce sauvage à fleur dorée rougirait les cheveux {cite:canon-ibn-sina-print-v1 p.401}.
+## Utilisations par l'orgue
+Décoration : type sauvage avec des fleurs dorées qui font rougir ses cheveux {cite:canon-ibn-sina-print-v1 p.401}.
 
-Gonflements et pustules : la décoction de feuilles aiderait les gonflements {cite:canon-ibn-sina-print-v1 p.401}.
+Gonflement et acné : faire bouillir les feuilles aide à réduire le gonflement {cite:canon-ibn-sina-print-v1 p.401}.
 
-Plaies et ulcères : appliqué avec du miel {cite:canon-ibn-sina-print-v1 p.401}.
+Plaies gastriques et ulcères : Appliquer du miel sur les plaies et les plaies {cite:canon-ibn-sina-print-v1 p.401}.
 
-Articulations : la décoction aiderait les contusions musculaires {cite:canon-ibn-sina-print-v1 p.401}.
+Articulations : l'ébullition aide à blesser les muscles {cite:canon-ibn-sina-print-v1 p.401}.
 
-Tête : en gargarisme, elle aiderait les douleurs dentaires {cite:canon-ibn-sina-print-v1 p.401}.
+Tête : Gargarismes avec ébullition aide à soulager les maux de dents {cite:canon-ibn-sina-print-v1 p.401}.
 
-Yeux : elle aiderait l’ophtalmie chaude {cite:canon-ibn-sina-print-v1 p.401}.
+Yeux : Bouillir aide à nettoyer les yeux chauds {cite:canon-ibn-sina-print-v1 p.401}.
 
-Organes respiratoires : elle aiderait la toux chronique {cite:canon-ibn-sina-print-v1 p.401}.
+Organes respiratoires : la solution bouillante aide à la toux chronique {cite:canon-ibn-sina-print-v1 p.401}.
 
-Organes excréteurs : les espèces à feuilles blanches et noires aideraient la diarrhée {cite:canon-ibn-sina-print-v1 p.401}.
+Ablation des organes : les feuilles blanches et noires aident à traiter la diarrhée {cite:canon-ibn-sina-print-v1 p.401}.

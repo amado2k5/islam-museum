@@ -2,18 +2,14 @@
 id: concept/azima
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/azima.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/azima.md}
 ---
 ## Résumé
-Dans le lexique, azima signifie effort et application dans une affaire ; l’azima de Dieu est Son obligation. Comme terme technique, elle désigne la règle applicable à la personne en cas d’excuse, alors que subsiste la cause d’interdiction {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11598} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11599}.
+Dans le dictionnaire, la forme est l'effort et le sérieux dans une affaire, et le devoir d'Allah est Son devoir. En termes techniques, c'est le jugement d'une personne dans un état d'introduction, tant que la cause de l'obstacle existe toujours {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11598} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11599}.
 
-## Divisions
-Les hanafites divisent l’azima en obligation, nécessité, sunna et acte volontaire. Al-Qarafi la limite à l’obligatoire et au recommandé, tandis qu’al-Baydawi estime qu’elle comprend les cinq qualifications juridiques {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11599}.
+## Département
+Les hanafites divisent la grandeur en obligation, nécessité, sunna et volontaire. Al-Qarafi la limite aux actions obligatoires et recommandées, tandis qu'Al-Baydawi estime que les cinq règles s'appliquent à lui {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11599}.
 
-## Choisir entre la règle initiale et la dispense
-La Loi lève parfois la difficulté, permettant à la personne de choisir entre la règle initiale et la dispense (rukhsa). Les juristes divergent sur celle à privilégier {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11599} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}. La discussion complète figure dans l’annexe sur les fondements du droit {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}.
+## Choisir entre jugement initial et privilège
+Parfois, la loi élargit le champ d'application afin que l'on puisse choisir entre la décision initiale et l'octroi (exemption). Les experts juridiques divergent sur celle qu'ils préfèrent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11599} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}. Une discussion complète est disponible dans l'annexe juridique théorique. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}.

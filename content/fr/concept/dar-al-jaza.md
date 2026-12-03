@@ -2,8 +2,8 @@
 id: concept/dar-al-jaza
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/dar-al-jaza.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/dar-al-jaza.md}
 ---
 ## Résumé
-Le Coran et la Sunna mentionnent le séjour des morts comme l'au-delà, où chacun est récompensé pour ses actes – le paradis et le feu – où Dieu récompense chaque personne pour ses actions, bonnes ou mauvaises. C'est l'une des croyances les plus importantes pour un musulman, car elle recèle une félicité et un châtiment que seul Dieu connaît.
+Le lieu d'offrir la récompense est mentionné dans le Coran et la Sunna : la demeure de l'au-delà où les gens sont récompensés pour leurs actes. Il est mentionné que c'est le Paradis et l'Enfer, et qu'Allah récompense chacun pour ses actes, bons ou mauvais. Il est mentionné que le lieu d'honneur est l'une des plus grandes choses en lesquelles un musulman puisse croire, et qu'il y réside le bonheur et la punition connus seulement d'Allah. {cite:tanzil-quran} {cite:sahih-al-bukhari} {cite:sahih-muslim}

@@ -2,14 +2,14 @@
 id: concept/canon-causes-of-quick-intoxication
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/concept/canon-causes-of-quick-intoxication.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/canon-causes-of-quick-intoxication.md}
 ---
 ## Résumé
-Ibn Sina cite les causes de l'intoxication rapide comme un cerveau faible, une abondance d'humour en lui, la force du vin, la manque de nourriture et un mauvais régime, et dit que ce qui résulte d'une tête faible est traité comme un vieux catarrhe {cite:canon-ibn-sina-print-v1 p.239}.
+Ibn Sina a évoqué les causes d'empoisonnement rapide telles que la faiblesse cérébrale, de nombreux conflits, la teneur du vin, le manque de nourriture et une mauvaise alimentation, et a déclaré que ce qui arrive à une tête faible est traité comme un vieux cathare {cite:canon-ibn-sina-print-v1 p.239}.
 
-## Les causes
-L'ivresse rapide vient d'un cerveau faible, de nombreux humours en lui, de la force du vin, et de la manque de nourriture et d'une mauvaise gestion de celui-ci et de ce qui l'accompagne {cite:canon-ibn-sina-print-v1 p.239}.
+## Causes
+Le sucre rapide vient d'un cerveau faible, de nombreux mélanges qu'il contient, de la puissance du vin, de la pénurie alimentaire, ainsi que d'une mauvaise gestion et de ses compagnons {cite:canon-ibn-sina-print-v1 p.239}.
 
-## La tête faible
-Ce qui résulte d'une faiblesse de la tête est traité comme du vieux catarrhe, avec les pansements mentionnés dans ce chapitre, et une telle personne ne boit qu'un peu {cite:canon-ibn-sina-print-v1 p.239}.
+## tête faible
+Ce qui ressort de la faiblesse de la tête est considéré comme un vieux cadavre, avec les bandages mentionnés dans ce chapitre, et cette personne ne boit qu'un peu {cite:canon-ibn-sina-print-v1 p.239}.

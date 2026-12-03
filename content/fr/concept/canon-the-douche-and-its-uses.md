@@ -2,14 +2,14 @@
 id: concept/canon-the-douche-and-its-uses
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/canon-the-douche-and-its-uses.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/canon-the-douche-and-its-uses.md}
 ---
 ## Résumé
-Ibn Sina considère les douches comme de bons traitements pour ce qui doit être dissous de la tête et d'autres organes et pour ce qui a besoin que son tempérament soit modifié, et ordonne leur utilisation d'abord d'eau chaude puis d'eau froide pour raffermir la partie lorsque aucun excès ne coule, et l'inverse lorsque le cas est opposé {cite:canon-ibn-sina-print-v1 p.289}.
+Ibn Sina considérait le doshat comme un bon traitement pour ce qui doit être dissous dans la tête et d'autres organes ainsi que pour ceux qui doivent changer de nature. Il recommandait d'utiliser d'abord le doshat avec de l'eau chaude, puis de l'eau froide pour renforcer la partie lorsque l'excès ne s'écoulait pas vers le bas, et inversement si ce n'est pas le cas {cite:canon-ibn-sina-print-v1 p.289}.
 
-## Ses avantages
-Les douches sont de bons traitements pour ce qui doit être dissous dans la tête et d'autres organes, pour ce qui a besoin d'un changement de tempérament, et pour les organes qui ont besoin d'une douche chaude ou froide {cite:canon-ibn-sina-print-v1 p.289}.
+## Avantages
+Le bain est un bon traitement pour ceux qui doivent être dissous de la tête et des autres organes, pour ceux qui doivent changer d'habitude, ainsi que pour les organes nécessitant des bains chauds ou froids {cite:canon-ibn-sina-print-v1 p.289}.
 
-## L'ordre d'utilisation
-S’il n’y a pas de surplus qui s’écoule, on utilise d’abord l’eau chaude puis l’eau froide pour que la partie se raffermisse ; si c’est le contraire, on commence par l’eau froide {cite:canon-ibn-sina-print-v1 p.289}.
+## Ordre d'utilisation
+S'il n'y a pas de débordement, utilisez d'abord de l'eau tiède, puis de l'eau froide jusqu'à ce que la pièce durcisse ; Sinon, commencez par de l'eau froide {cite:canon-ibn-sina-print-v1 p.289}.

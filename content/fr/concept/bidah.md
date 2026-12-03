@@ -2,20 +2,23 @@
 id: concept/bidah
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/bidah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/bidah.md}
 ---
 
-## En bref
-Dans cet extrait, [[person/ibn-qayyim-al-jawziyya|Ibn Qayyim al-Jawziyya]] soutient que les innovations dans les tombes ravivent un vieux shirk, et que l'innovateur croit honorer les prophètes et les justes alors qu'il contredit leur voie {cite:ighathat-lahfan-muntakhab p.8} {cite:ighathat-lahfan-muntakhab p.13}.
+## Résumé
+Décision [[person/ibn-qayyim-al-jawziyya|Ibn Qayyim al-Jawziyyah]] Dans l'équipe « Relief of the Dead », il était affirmé que les innovations dans les tombes ravissent le polythéisme ancien, et que les innovateurs pensaient glorifier les prophètes et les justes, alors qu'en réalité, ils contredisaient leurs directives. {cite:ighathat-lahfan-muntakhab p.8} {cite:ighathat-lahfan-muntakhab p.13}.
 
-## La position de l'auteur
-Il dresse une liste qui oppose ce que le Prophète a interdit aux tombes aux pratiques de son époque : y prier, y allumer des lampes, y construire des mosquées, les surélever, y écrire et en faire des fêtes {cite:ighathat-lahfan-muntakhab p.8}. Il répond à ceux qui affirment que la prière dans un cimetière est interdite en raison de son impureté : l’interdiction est liée au shirk (associationnisme) dont souffre celui qui y prie {cite:ighathat-lahfan-muntakhab p.4}.
+## L'attitude de l'auteur envers l'innovation
+L'auteur présente une liste de comparaisons entre ce que le Prophète interdisait concernant les tombeaux et ce que les gens faisaient couramment à son époque : y prier, allumer des lampes, y construire des mosquées, les ériger, écrire dessus, et en faire une fête {cite:ighathat-lahfan-muntakhab p.8}. L'auteur répond à ceux qui disent que l'interdiction de prier lors des funérailles est due à son impureté, et estime que cette interdiction est due au polythéisme affectant la congrégation. {cite:ighathat-lahfan-muntakhab p.4}.
 
-## L'extrait donne des exemples
-- Le rapport d'Abu Sa'id al-Khudri pleurant sur ce qui avait été introduit à son époque {cite:ighathat-lahfan-muntakhab p.16} {cite:ighathat-lahfan-muntakhab p.17}.
-- Umar ibn al-Khattab coupant l'arbre sous lequel les Compagnons avaient fait serment, afin que les gens ne soient pas tentés par lui {cite:ighathat-lahfan-muntakhab p.16} {cite:ighathat-lahfan-muntakhab p.19}.
-- Le hadith de Dhat Anwat, lorsque certains Compagnons demandèrent un arbre sur lequel accrocher leurs armes, et le Prophète dit que c'était la voie des peuples antérieurs {cite:ighathat-lahfan-muntakhab p.16}.
+## Exemples mentionnés par l'équipe nationale
+- L'impact des larmes d'Abu Saeed Al-Khudri sur ce qui s'est passé à son époque {cite:ighathat-lahfan-muntakhab p.16} {cite:ighathat-lahfan-muntakhab p.17}.
+- Umar ibn al-Khattab coupa l'arbre où les Compagnons prêtèrent allégeance afin que les gens ne soient pas tentés par lui. {cite:ighathat-lahfan-muntakhab p.16} {cite:ighathat-lahfan-muntakhab p.19}.
+- Un signe issu du même fil est que lorsque certains compagnons demandaient des arbres pour accrocher leurs armes, le Prophète disait que c'était une tradition d'eux avant eux {cite:ighathat-lahfan-muntakhab p.16}.
 
-## Pour le lecteur
-Ce sont là les décisions de l'auteur, présentées comme les siennes. La définition générale de l'innovation chez les chercheurs et les écoles n'est pas encore abordée et nécessite des sources distinctes.
+## Pour les lecteurs
+C'est la décision et la méthodologie de l'auteur, et c'est lié à celles-ci. Il n'a pas ajouté de définition de l'innovation dans les écoles et le milieu universitaire, et il a besoin de ses propres sources.
+
+## Dans l'Encyclopédie du contenu islamique
+L'innovation dans la religion est considérée comme l'un des principaux péchés, et l'innovation est définie comme une méthode créée dans la religion qui rivalise avec la légitimité, et qu'en la suivant, elle vise à exagérer dans l'adoration de Dieu. {cite:islamenc 114/22475}

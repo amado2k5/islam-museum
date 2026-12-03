@@ -2,18 +2,14 @@
 id: concept/canon-cough-and-catarrh-in-infants
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/canon-cough-and-catarrh-in-infants.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/canon-cough-and-catarrh-in-infants.md}
 ---
 ## Résumé
-Ibn Sina mentionne toux et catarrhe nasal du nourrisson : eau chaude abondante sur la tête, miel sur la langue puis pression à sa base pour faire vomir le phlegme, ou mélange de gomme et de tragacanthe {cite:canon-ibn-sina-print-v1 pp.213-214}.
+Ibn Sina mentionnait la toux et la diarrhée nasale chez les bébés, avec pour consigne de verser beaucoup d'eau chaude sur la tête, de tremper la langue dans du miel, puis de presser la base jusqu'à ce que le mucus vomit, ou un mélange de gencives et de tragacanthe {cite:canon-ibn-sina-print-v1 pp.213-214}.
 
-## Vomissement et soulagement
-Le livre décrit, pour l’enfant atteint, eau chaude abondante sur la tête, beaucoup de miel sur la langue puis pression digitale à sa base, censée évacuer beaucoup de phlegme et soulager {cite:canon-ibn-sina-print-v1 p.213}.
+## Vomissements pour se reposer
+Ils peuvent tousser et recevoir du soutien, et un traitement est donné : versez beaucoup d'eau chaude sur la tête de l'enfant concerné, appliquez beaucoup de miel sur la langue, puis pressez la base de la langue avec vos doigts pour vomir beaucoup de mucus et le diluer {cite:canon-ibn-sina-print-v1 p.213}.
 
-## Mélange
-Autre préparation décrite : gomme arabique, tragacanthe, graines de coing, rob de réglisse et fanid, dont une petite quantité serait donnée quotidiennement dans du lait frais {cite:canon-ibn-sina-print-v1 pp.213-214}.
+## Mix
+Ou consommer de la gomme arabique, du trajacanth, des graines de coville, de la réglisse et du vanide, puis en donner un peu chaque jour dans du lait frais {cite:canon-ibn-sina-print-v1 pp.213-214}.

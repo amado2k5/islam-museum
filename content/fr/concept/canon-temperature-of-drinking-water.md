@@ -2,11 +2,11 @@
 id: concept/canon-temperature-of-drinking-water
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/canon-temperature-of-drinking-water.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/canon-temperature-of-drinking-water.md}
 ---
 ## Résumé
-Ibn Sina dit que l'eau très froide est mauvaise à boire à moins d'être prise après un repas suffisant, que l'eau tiède provoque des nausées et que l'eau chaude en grande quantité affaiblit l'estomac mais, bue de temps en temps, lave l'estomac et ramollit les intestins {cite:canon-ibn-sina-print-v1 p.237}.
+Ibn Sina disait que l'eau très froide ne devait être bue que si l'on consommait suffisamment. L'eau tiède provoque des nausées, et une grande quantité d'eau chaude affaiblit l'estomac, mais la boire occasionnellement nettoie l'estomac et détend les intestins {cite:canon-ibn-sina-print-v1 p.237}.
 
-## Froid, tiède et chaud
-Il est déconseillé de boire de l'eau très froide ; si cela est inévitable, il est préférable de la consommer après un repas copieux. L'eau tiède provoque des nausées. L'eau chauffée à une température supérieure, si elle est consommée en grande quantité, affaiblit l'estomac, tandis que bue occasionnellement, elle le purifie et facilite le transit intestinal {cite:canon-ibn-sina-print-v1 p.237}.
+## Froid, chaud et chaud
+Boire de l'eau très froide est mauvais et, si c'est inévitable, il doit être suivi d'une alimentation adéquate. L'eau tiède provoque des nausées. Encore plus d'eau chaude, si elle est consommée en grande quantité, affaiblit l'estomac et, lorsqu'on la boit occasionnellement, elle peut rincer l'estomac et affaiblir l'humeur {cite:canon-ibn-sina-print-v1 p.237}.

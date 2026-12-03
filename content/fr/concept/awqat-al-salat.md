@@ -2,39 +2,38 @@
 id: concept/awqat-al-salat
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/awqat-al-salat.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/awqat-al-salat.md}
 ---
 ## Définition
-Waqt désigne une portion de temps fixée pour un objet donné. Les horaires de prière sont les périodes déterminées par la Loi pour accomplir une prière en son temps ; le temps est la cause de l’obligation : une prière faite avant son heure n’est pas valide, et après celle-ci elle constitue un rattrapage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3666}
+Le temps est une durée fixe pour une chose particulière. Le temps de prière est le temps fixé par le Législateur pour jouer en tant que performance, donc le temps est la raison de son obligation ; le temps ne s'applique pas avant le début du temps, et ce temps est remplacé après la fin du temps. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3666}
 
-## Les horaires prescrits
-Tous s’accordent sur les cinq prières obligatoires. Le récit de Gabriel en expose les horaires. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3666}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3667}
-- Aube : de l’aube véritable au lever du soleil ; les hanafites la font finir juste avant ce lever et les malikites tiennent compte de l’éclaircissement du ciel. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3667}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3668}
-- Midi : de midi au moment où l’ombre d’une chose égale sa hauteur ; pour les hanafites, jusqu’au double de cette hauteur en plus de l’ombre de midi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3668}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3669}
-- Après-midi : du moment où l’ombre dépasse la hauteur, et pour les hanafites le double de la hauteur, jusqu’au coucher du soleil chez ces derniers ; chez les hanbalites et selon un récit malikite, jusqu’au jaunissement du soleil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3669}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3670}
-- Coucher du soleil : du coucher du soleil à la disparition du crépuscule, rouge pour la majorité et les deux disciples, blanc pour Abu Hanifa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3670}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3671}
-- Nuit : tous s’accordent pour la faire commencer à la fin du crépuscule et finir à l’aube véritable ; les hanbalites et les malikites retiennent le tiers de la nuit comme limite préférentielle. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3671}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3672}
-- Witr : pour Abu Hanifa, dès la fin du crépuscule ; pour la majorité, après la prière de la nuit et jusqu’à l’aube. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3674}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3675}
+## Temps applicable
+Les prières obligatoires sont cinq, et le nombre est convenu. La Sunna explique le temps passé dans le hadith concernant Gabriel dirigeant la prière du Prophète. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3666}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3667}
+- Fajr : depuis la véritable aube, qui est la seconde aube, jusqu'au lever du soleil, selon le Hanafi, jusqu'à juste avant le lever du soleil, et selon Malikis, c'est un voyage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3667}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3668}
+- Dhuhr : de midi jusqu'à ce que l'ombre de quelque chose atteigne son équivalent, et selon Abu Hanifa, c'est similaire sauf à midi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3668}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3669}
+- Asr : de l'ajout au proverbe, et selon Abu Hanifa, de l'ajout de deux proverbes, jusqu'au coucher du soleil selon le Hanafi, et du jaune du soleil selon Hanbalis et Malikis dans un récit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3669}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3670}
+- Maghrib : du coucher au coucher du soleil selon la majorité, le crépuscule selon les deux compagnons et la majorité des experts juridiques est les lèvres rouges, et selon Abu Hanifa, al-Bayadh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3670}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3671}
+- Isha : du coucher du soleil jusqu'à l'aube véritable par accord, et selon Hanbalis et Maliki jusqu'au dernier tiers de la nuit avec des intentions optionnelles. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3671}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3672}
+- Witr : Selon Abu Hanifa, du coucher du soleil au crépuscule, et selon la majorité, après la prière d'Isha jusqu'à l'aube. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3674}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3675}
 
-## Temps large et temps étroit
-Pour les hanafites, le temps d’une prière est large jusqu’à ce qu’il n’en reste que pour le takbir initial, puis devient étroit ; ils rattachent l’obligation de l’accomplir à la fin de ce temps, tandis que les chaféites et les hanbalites la rattachent au début. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3672}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3673}
+## Temps prolongé et Temps de Détroit
+Le temps prolongé selon les hanafites va du commencement des temps jusqu'à ce qui reste, disons-le, le takbir d'Ihram, et il est limité par la suite. L'obligation de le faire selon les hanafites dépend de la fin des temps, et selon les Shafi'i et les Hanbali, c'est la première partie de ce temps. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3672}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3673}
 
-## Moments recommandés et déconseillés
-- La majorité recommande aux hommes la prière de l’aube aux premières lueurs ; les femmes prient chez elles. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3673}
-- La prière de midi est retardée jusqu’à la fraîcheur en été et avancée en hiver, sauf les jours nuageux. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3673}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3674}
-- La majorité avance la prière de l’après-midi ; les hanafites la retardent tant que le soleil reste lumineux. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3674}
-- Tous s’accordent pour avancer la prière du coucher du soleil ; celle de la nuit est recommandée avant le tiers de la nuit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3674}
-- Les hanafites, chaféites et hanbalites comptent trois moments déconseillés : au lever du soleil, à midi et à son jaunissement ; les malikites en comptent deux. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3676}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3677}
-- D’autres motifs rendent la prière surérogatoire déconseillée : après l’aube et après la prière de l’après-midi, avant le coucher du soleil, pendant le sermon, lors de l’appel à commencer la prière et lorsque le temps de la prière obligatoire touche à sa fin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3678}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3679}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3680}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3681}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3682}
+## Ce qui est parfois recommandé et détesté
+- Il est recommandé à la communauté de reporter le Fajr jusqu'au lever du soleil, tandis que, selon la congrégation, les hommes se lavent et les femmes prient à la maison. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3673}
+- Il est recommandé de se rafraîchir en plein été et d'accélérer jusqu'au milieu de l'hiver, sauf lors des journées nuagées. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3673}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3674}
+- Il est recommandé d'accélérer la prière de l'Asr pour la congrégation et de la retarder au robinet jusqu'au lever du soleil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3674}
+- Il est recommandé d'accélérer Maghrib avec son approbation, et il est conseillé de retarder Isha jusqu'avant le dernier tiers de la nuit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3674}
+- Temps d'antipatie : trois selon Hanafi, Shafi'i et Hanbali : au lever du soleil, à midi, et au jaunissement. La famille Malik les considérait comme deux. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3676}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3677}
+- Cette prière est mal aimée pour des raisons extérieures au temps, telles que la supplication volontaire après le Fajr, après l'Asr, avant le Maghrib, lorsque le prédicateur part, lors de l'iqama, et lorsque le temps pour la supplication écrite est limité. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3678}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3679}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3680}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3681}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3682}
 
-## Regrouper deux prières
-- La majorité le permet en voyage ou par temps de pluie, suivant la pratique du Prophète en voyage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3683}
-- Les hanafites ne le permettent qu’à Arafat et à Muzdalifa ; Abu Hanifa ajoute des conditions relatives au pèlerinage, à la prière collective et à l’imam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3684}
+## Combinant ces deux prières
+- Selon la majorité, la fusion est autorisée en raison du voyage ou de la pluie, et le Prophète l'a fait pendant le voyage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3683}
+- Selon le Hanafi, l'Ihram n'est autorisé qu'à Arafat et Muzdalifah, et Abu Hanifa stipule que l'Ihram est accompli pendant le Hajj, le pèlerinage et l'imam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3684}
 
-## Lorsqu’un horaire ne peut être constaté
-Les hanafites divergent au sujet des habitants des régions polaires : certains estiment les horaires de chaque prière à partir des terres habitées les plus proches, d’autres suppriment les prières dont l’heure ne peut être déterminée ; les malikites et les chaféites estiment le crépuscule d’après la terre la plus proche. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3684}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3685}
+## Qui n'a pas trouvé un peu de temps
+Les Hanafis divergent d'opinion concernant les habitants des régions polaires ; certains estiment le temps de chaque prière en mesurant la terre la plus proche, tandis que d'autres excluent les prières pour lesquelles ils ne trouvent pas le temps. Maliki et Shafi'i estiment l'heure du coucher du soleil sur la terre la plus proche. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3684}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3685}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique que l'entrée de l'heure est une condition pour la prière et que les prières écrites sont obligatoires pour une durée limitée, en commençant par le Fajr du lever au lever du soleil. La carte indique que la règle originale est que la prière est autorisée en tout temps, mais la loi islamique l'interdit pendant la période qui suit la prière du Fajr jusqu'au lever du soleil jusqu'à la hauteur d'une lance, et lorsque le soleil se lève au milieu du ciel jusqu'au coucher du soleil, qui est le délai d'interdiction le plus court, de la prière d'Asr jusqu'au coucher du soleil, qui est le plus long du temps. {cite:islamenc 114/20774} {cite:islamenc 114/20782}

@@ -2,18 +2,15 @@
 id: concept/attribute-sifa
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/attribute-sifa.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/attribute-sifa.md}
 ---
+
 ## Définition
-Dans la langue, sifa est une parure ou une description. Pour les grammairiens, c’est un nom indiquant un état de la chose ; pour les juristes, c’est une description si précise qu’il ne subsiste après elle qu’une légère variation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10403}
+En langage, une épée est un ornement ou une description. Selon les règles, une épée est un nom qui exprime l'état de quelque chose ; pour les experts juridiques, une épée est une description fixe, donc seules de légères différences subsistent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10403}
 
-## Pour les spécialistes des fondements du droit
-Pour les spécialistes des fondements du droit, sifa est la restriction d’un mot à plusieurs sens par un autre mot, spécifique ; ils ne visent pas seulement l’adjectif grammatical. Son concept comprend le rattachement d’une règle à une chose par l’une de ses qualités, comme lorsqu’on dit qu’un troupeau paissant librement doit la zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10403} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10404}
+## À propos du mandat
+Pour les usulis, sifa est la restriction d'un mot à double sens par un autre mot spécifique ; sifa ne signifie pas seulement des adjectifs grammaticaux. Le concept consiste à associer une règle à quelque chose par l'un de ses attributs, comme dans le proverbe selon lequel un troupeau contrôlé par un berger est libre de devoir un zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10403} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10404}
 
-## Son effet sur les contrats
-La description entre dans les conditions du salam et de la vente sur description. Si la qualité décrite n’est pas présente, l’acheteur dispose de l’option liée à l’attribut manquant. L’attribut n’a pas de part dans le prix, puisqu’il suit le contrat et y entre sans être nommé. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10404}
+## Son impact sur les contrats
+La description inclut les conditions de paix et les ventes dans la description. Si la qualité décrite n'est pas trouvée, l'acheteur a une option d'attribut manquante. L'attribut ne contient pas une partie du prix car il suit le contrat et entre sans mentionner le nom. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10404}

@@ -2,15 +2,11 @@
 id: concept/canon-six-rules-for-reading-inner-diseases
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/canon-six-rules-for-reading-inner-diseases.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/canon-six-rules-for-reading-inner-diseases.md}
 ---
 ## Résumé
-Après connaissance de l’anatomie, Ibn Sina fonde l’interprétation des maladies internes sur six règles : atteinte fonctionnelle, évacuations, douleur, gonflement, position et symptômes extérieurs associés {cite:canon-ibn-sina-print-v1 p.156}.
+Après la connaissance de l'anatomie, Ibn Sina a fondé le médecin sur six règles pour étudier les maladies internes : à partir de l'altération fonctionnelle, de ce qui est expulsé, de la douleur, du gonflement, de la position et des symptômes externes connexes {cite:canon-ibn-sina-print-v1 p.156}.
 
 ## Six règles
-L’atteinte fonctionnelle aurait une indication première et constante. Les évacuations, constante mais non première : elles convaincraient toujours, mais par l’intermédiaire de la maturation ou de son absence. Viendraient douleur, gonflement, position, puis symptômes extérieurs associés, dont l’indication ne serait ni première ni constante {cite:canon-ibn-sina-print-v1 p.156}.
+Le premier provient d'une déficience fonctionnelle, où l'indicateur est primaire et fixe. Le second provient de ce qui est vidé, où le signal est constant mais non primordial : fixe parce qu'il apporte toujours l'approbation, pas précoce parce qu'il indique maturité ou immaturité. Le troisième est la douleur, le quatrième est le gonflement, le cinquième est local, et le sixième est un symptôme externe lié, dont la preuve n'est ni primaire ni fixe {cite:canon-ibn-sina-print-v1 p.156}.

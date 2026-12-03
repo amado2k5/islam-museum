@@ -2,18 +2,14 @@
 id: concept/canon-colic-and-frequent-sneezing-in-infants
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/canon-colic-and-frequent-sneezing-in-infants.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/canon-colic-and-frequent-sneezing-in-infants.md}
 ---
 ## Résumé
-Ibn Sina décrit la colique faisant se tordre et pleurer l’enfant, traitée par fomentation abdominale ; les éternuements répétés peuvent venir d’un gonflement près du cerveau, traité par refroidissement, sinon de la poudre de basilic est insufflée dans les narines {cite:canon-ibn-sina-print-v1 p.216}.
+Ibn Sunnah mentionne la colique, qui fait tourner et pleurer l'enfant, traitée par l'irritation de l'estomac et des éternuements fréquents, qui peuvent être causés par un gonflement du cerveau qui refroidit ensuite, ou par le versement de basilic en poudre dans les narines {cite:canon-ibn-sina-print-v1 p.216}.
 
-## Coliques
-Le livre décrit l’enfant se tordant et pleurant, puis une fomentation du ventre à l’eau chaude et à l’huile chaude abondante avec un peu de cire {cite:canon-ibn-sina-print-v1 p.216}.
+## colique
+Ils peuvent souffrir de coliques au point de se recroqueviller et de pleurer, et l'estomac doit être nourri avec de l'eau chaude et beaucoup d'huile chaude avec un peu de cire {cite:canon-ibn-sina-print-v1 p.216}.
 
-## Éternuements répétés
-Un gonflement proche du cerveau serait traité par refroidissement, enduits et onctions de sucs et huiles rafraîchissants ; hors de ce cas, le livre décrit l’insufflation de basilic pulvérisé dans les narines {cite:canon-ibn-sina-print-v1 p.216}.
+## éternuements fréquents
+Ils peuvent éternuer fréquemment, ou cela peut être dû à un gonflement autour du cerveau ; si c'est le cas, le gonflement est traité avec un liquide de refroidissement et de l'huile, puis on lui donne des liquides rafraîchissants et de l'huile. En cas de gonflement, le basilic moulu doit être soufflé dans leurs narines. {cite:canon-ibn-sina-print-v1 p.216}.

@@ -2,18 +2,14 @@
 id: concept/canon-rubbing-for-the-old
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/canon-rubbing-for-the-old.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/canon-rubbing-for-the-old.md}
 ---
 ## Résumé
-Au chapitre 5, Ibn Sina décrit brièvement des frictions modérées en type et quantité, épargnant les organes faibles, au linge rugueux ou à mains nues : elles seraient bénéfiques, préviendraient les accès de maladie des organes, comme le bain accompagné de frictions. Certains mots altérés au milieu du chapitre imprimé ne sont pas repris {cite:canon-ibn-sina-print-v1 pp.253-254}.
+Dans le cinquième chapitre, Ibn Sina précise brièvement que le frottement des anciens doit être modérément formé et ne doit pas être appliqué aux membres faibles avec du tissu grossier ou des mains nues ; cela leur profite et empêche les attaques de maladies sur leurs organes, et les pigeons avec de l'astronomie leur profitent également. Certains mots au milieu du chapitre sont confus dans l'écrit et ne devraient pas être acceptés {cite:canon-ibn-sina-print-v1 pp.253-254}.
 
 ## Modération
-Le livre prévoit des frictions modérées en type et quantité, sans toucher les organes faibles. Quelques mots altérés au milieu du passage imprimé ne sont pas repris {cite:canon-ibn-sina-print-v1 p.253}.
+Le frottement doit être modéré et en quantité et ne pas tomber sur un organe faible. Au milieu de cette section imprimée, certains mots sont flous et ne doivent pas être pris {cite:canon-ibn-sina-print-v1 p.253}.
 
-## Bénéfice décrit
-Le texte attribue ensuite aux frictions au linge rugueux ou à mains nues un bénéfice et la prévention des accès de maladie des organes ; le bain avec frictions serait également bénéfique {cite:canon-ibn-sina-print-v1 pp.253-254}.
+## Avantages
+Ensuite, le texte indique que se frotter avec un chiffon grossier ou les mains nues leur profite et empêche les convulsions de maladies dans leurs organes, et que se baigner avec l'astronomie leur profite {cite:canon-ibn-sina-print-v1 pp.253-254}.

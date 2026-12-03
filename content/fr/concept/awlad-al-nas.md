@@ -2,18 +2,15 @@
 id: concept/awlad-al-nas
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/awlad-al-nas.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/awlad-al-nas.md}
 ---
-## La société mamelouke et ses exclusions
-La classe supérieure mamelouke formait une société fermée. Seule pouvait y appartenir une personne née non musulmane, amenée de l’étranger comme enfant esclave, convertie, affranchie après une formation militaire et portant habituellement un nom non arabe. La classe supérieure était donc une noblesse non héréditaire ; les fils de mamelouks et d’émirs mamelouks, musulmans et libres de naissance, portant des noms arabes et nés dans le sultanat, en étaient automatiquement exclus. {cite:encyclopaedia-of-islam-2 vol. 1 p. 814}
 
-## La halka et les awlad al-nas
-Ils étaient rattachés à une unité de non-mamelouks appelée halka, socialement inférieure aux unités purement mameloukes. Au sein de la halka, les fils d’émirs et de mamelouks formaient la couche supérieure, connue comme Awlad al-Nas, « enfants du peuple », c’est-à-dire « des meilleures gens, de la noblesse », puisque le « peuple » désignait les mamelouks. À quelques exceptions près, ils n’atteignaient pas de rang supérieur à ceux d’émir de dix et d’émir de quarante. {cite:encyclopaedia-of-islam-2 vol. 1 p. 814}
+## Dispositions relatives à la Société et Affiliation Mamelouk
+La haute classe mamelouk était une société fermée. Seuls ceux qui n'étaient pas des enfants musulmans, qui avaient amené des enfants fragiles de l'étranger, qui avaient adopté l'islam et qui étaient libérés après une formation militaire, portaient généralement des noms non arabes. Ainsi, la classe supérieure était composée de nobles et de noblesses non héréditaires ; Les fils et princes mamelouks, nés musulmans indépendants, portant des noms arabes et issus du sultanat, étaient automatiquement exclus. {cite:encyclopaedia-of-islam-2 vol. 1 p. 814}
 
-## Faveur et déclin
-Les awlad al-nas furent parfois favorisés pour des raisons politiques. Le sultan al-Nasir Hasan (748-752 H, 1347-1351) préféra des émirs issus de leurs rangs aux émirs mamelouks. Ce fut exceptionnel, et leurs chances d’accéder aux postes clés restaient limitées. Avec le temps, ils déclinèrent avec la halka : leur solde fut réduite, leurs fiefs vendus, des dispenses de campagne achetées en argent, et des épreuves de tir à l’arc servirent à montrer leur mauvais entraînement. Vers la fin de l’époque mamelouke, la halka tomba en désuétude, tandis que le titre d’awlad al-nas devint très courant. Beaucoup d’entre eux, comme le reste de la halka, s’inclinèrent vers la piété, quittèrent le service militaire et devinrent théologiens ou fuqaha. {cite:encyclopaedia-of-islam-2 vol. 1 p. 815}
+## Épisodes et Les Enfants du Peuple
+Ils appartenaient à un groupe non mamelouk appelé le Cercle, dont le statut social était inférieur à celui des Mamelouks purs. Au sein de ce cercle, les fils du prince et des Mamelouks formaient la classe supérieure, connue sous le nom d'« Awlad al-Nas », signifiant des personnes vertueuses et prestigieuses, car le « peuple » était composé de Mamelouks. Sauf dans certains cas, ils n'atteignirent respectivement les rangs du dixième émir et du quarantième émire. {cite:encyclopaedia-of-islam-2 vol. 1 p. 814}
+
+## Favoritisme et déclin
+Parfois, des fils du peuple ordinaire étaient choisis pour des raisons politiques ; Le sultan al-Nasir Hasan (748-752 H, 1347-1351 ap. J.-C.) préférait certains de leurs princes aux princes mamelouks. Ces avantages étaient des exceptions, et leurs chances d'accéder à des postes élevés étaient limitées. Avec le temps, ils se détériorèrent avec le cercle : leurs salaires diminuèrent, leurs terres furent vendues, des exemptions de campagne furent achetées contre de l'argent, et des essais de tir à l'arc furent menés pour prouver leur faible formation. À la fin de l'ère mamelouke, l'usage du cercle disparut, tandis que le titre « Enfants du peuple » devint très courant. Beaucoup d'entre eux, comme d'autres cercles, avaient tendance à être pieux, quittant le service militaire pour devenir érudits ou experts juridiques. {cite:encyclopaedia-of-islam-2 vol. 1 p. 815}
