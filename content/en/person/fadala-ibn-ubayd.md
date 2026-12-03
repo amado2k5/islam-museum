@@ -2,20 +2,24 @@
 id: person/fadala-ibn-ubayd
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fadala-ibn-ubayd.md}
 ---
 
-## Summary
-[[person/fadala-ibn-ubayd|Fadala ibn Ubayd]] ibn Nafid al-Ansari al-Awsi, Abu Muhammad. Ibn al-Sakan said his mother was Uqba bint Muhammad ibn Uqba ibn al-Jalah al-Ansariyya {cite:ibn-hajar-isaba p. 1196}.
+## Ringkasan
+[[person/fadala-ibn-ubayd|Fadala bin Ubaid]] Ibn Nafiz al-Ansari al-Awsi, Abu Muhammad. Ibn al-Sakan berkata: Ibunya adalah Uqbah bint Muhammad ibn Uqbah ibn al-Jallah al-Ansariyyah. {cite:ibn-hajar-isaba p.1196}.
 
-## His campaigns
-He became Muslim early, did not witness Badr, and witnessed [[event/battle-of-uhud|Uhud]] and what followed, as well as the conquest of Egypt and Syria {cite:ibn-hajar-isaba p. 1196}. Makhul said from Ibn Muhayriz: he was among those who pledged under the Tree {cite:ibn-hajar-isaba p. 1197}.
+## Pengamatan
+Dia masuk Islam sejak lama, tidak menyaksikan Badr, dan dia menyaksikan [[event/battle-of-uhud|Tidak ada]] dan menyaksikan penaklukan Mesir dan Levant sebelum itu. {cite:ibn-hajar-isaba p.1196}. Makhoul menceritakan dari Ibn Muhairiz: Ia termasuk di antara mereka yang bersumpah setia di bawah pohon {cite:ibn-hajar-isaba p.1197}.
 
-## The judgeship of Damascus
-He settled in Syria and held the raiding charge; Mu'awiya appointed him judge of [[place/damascus|Damascus]] after Abu al-Darda', on Abu al-Darda's own counsel per Khalid ibn Yazid ibn Abi Malik from his father {cite:ibn-hajar-isaba p. 1197}. Mu'awiya made him his deputy over Damascus on a journey he took {cite:ibn-hajar-isaba p. 1197}.
+## Distrik Damaskus
+Ia menetap di al-Sham dan memimpin penaklukan, dan Muawiya mengangkatnya sebagai hakim [[place/damascus|Damaskus]] setelah Abu Darda, dan ini dilakukan atas nasihat Abu Darda, seperti yang dikatakan Khalid ibn Yazid ibn Abi Malik tentang ayahnya {cite:ibn-hajar-isaba p.1197}. Muawiya mengangkatnya sebagai wakilnya atas Damaskus dalam perjalanan yang ia tempuh {cite:ibn-hajar-isaba p.1197}.
 
-## Transmission
-He related from the Prophet, Umar and Abu al-Darda'; from him relate Thumama ibn Shufayy, Hubaysh ibn Abdullah al-San'ani, Ali ibn Rabbah, Abu Ali al-Junbi and Muhammad ibn Ka'b al-Qurazi {cite:ibn-hajar-isaba p. 1197}.
+## The Novel
+Ia menceritakan dari Nabi, dari Umar, dan Abu al-Darda, serta dari beliau adalah Thumamah ibn Shafi, Habish ibn Abdullah al-San'ani, Ali ibn Rabah, Abu Ali al-Janbi, dan Muhammad ibn Ka'b al-Quradhi {cite:ibn-hajar-isaba p.1197}.
 
-## His death
-Ibn Hibban said he died in Mu'awiya's caliphate, Mu'awiya being among those who carried his bier. Al-Mada'ini dated his death 53 AH, as did Ibn al-Sakan, saying he died in Damascus because Mu'awiya made him its judge and built him a house there. Harun al-Hammal and Ibn Abi Hatim said mid-Mu'awiya's reign; Abu Umar said 69 AH — Ibn Hajar holds the first soundest {cite:ibn-hajar-isaba p. 1197}.
+## Kematiannya
+Ibn Hibban berkata: Ia meninggal saat kekhalifahan Muawiyah, dan Muawiyah termasuk di antara mereka yang melahirkan tempat tidurnya sendiri. Al-Mada'ini menandai kematiannya pada tahun 53 H, demikian pula Ibn al-Sakan, yang berkata: Ia meninggal di Damaskus karena Muawiyah mengangkatnya sebagai hakim di sana dan membangun rumah untuknya di sana. Harun al-Hammal dan Ibn Abi Hatim berkata: Ia meninggal pada masa pemerintahan Muawiya, dan Abu Umar berkata: Pada tahun 69 H, dan yang pertama lebih sah menurut Ibn Hajar {cite:ibn-hajar-isaba p.1197}.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa ia adalah Abu Muhammad Ansari Awsi dari umat sumpah Ridwan, menyaksikan semua pertempuran dengan Rasul Allah, menaklukkan Mesir dan Levant, memimpin kampanye Muawiya, dan diangkat sebagai hakim Damaskus {cite:islamenc 108/10342}.

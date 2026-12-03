@@ -2,16 +2,17 @@
 id: person/dahir
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dahir.md}
 ---
 
 ## Overview
-Dahir, king of Sind, who met Muhammad ibn al-Qasim in the battle at the river Mihran. {cite:salabi-umayyad-state-2020 p.104}
+Dhahir, raja Sindh, yang bertemu Muhammad ibn al-Qasim dalam Pertempuran Sungai Mehran. {cite:salabi-umayyad-state-2020 p.104}
 
-## Cause of the campaign
-Al-Baladhuri mentions that he refused to free the women taken by pirates from Daybul, and said that they were robbers beyond his reach. So [[person/al-hajjaj-ibn-yusuf|al-Hajjaj]] sent [[person/muhammad-ibn-al-qasim|Muhammad ibn al-Qasim]] on the campaign against him. {cite:futuh-buldan-maarif-1407}
+## Alasan kampanye
+Al-Baldhouri menyebutkan bahwa ia menolak membebaskan wanita-wanita yang diculik oleh bajak laut dari Dayboul, dengan alasan mereka adalah pencuri di luar jangkauannya. Dan seterusnya [[person/al-hajjaj-ibn-yusuf|Peziarah]] Kirim [[person/muhammad-ibn-al-qasim|Muhammad bin Al-Qasim]] Dalam kampanye melawannya. {cite:futuh-buldan-maarif-1407}
 
 ## The battle
-He was on an elephant, with the war elephants and the Kakara around him, and they fought a fierce battle. Then he dismounted and fought until he was killed at evening, and his companions were routed. {cite:salabi-umayyad-state-2020 p.104}
+Dia berada di atas gajah, dikelilingi gajah perang dan kakara, dan mereka terlibat dalam pertempuran sengit. Kemudian dia turun dari kudanya dan bertarung sampai tewas pada malam hari, mengalahkan rekan-rekannya. {cite:salabi-umayyad-state-2020 p.104}
 
-Al-Mada'ini mentions that a man from Banu Kilab killed him. {cite:futuh-buldan-maarif-1407}
+Para penggugat menyebutkan bahwa seorang pria dari Banu Kalab membunuhnya. {cite:futuh-buldan-maarif-1407}

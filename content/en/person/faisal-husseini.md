@@ -2,29 +2,30 @@
 id: person/faisal-husseini
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/faisal-husseini.md}
 ---
-# Faisal Husseini
+# Faisal al-Husseini
 
-## Summary
-Faisal Abdel Qader al-Husseini (17 July 1940 – 31 May 2001) was a Palestinian politician of the Jerusalem Husseini family, the leading Palestinian figure in East Jerusalem. He worked for the Palestine Liberation Organization from its founding, founded the Arab Studies Society, and ended his career as the Palestinian Authority's Minister for Jerusalem Affairs. {cite:wikipedia-faisal-husseini-en} {cite:wikipedia-faisal-husseini-ar}
+## Ringkasan
+Faisal Abdul Qader al-Husseini (17 Juli 1940 – 31 Mei 2001) adalah seorang politikus Palestina dari keluarga Al-Husseini dari Yerusalem, seorang tokoh Palestina terkemuka di Yerusalem Timur. Ia bekerja di Organisasi Pembebasan Palestina sejak didirikan, mendirikan Asosiasi Studi Arab, dan mengakhiri hidupnya sebagai Menteri Otoritas Palestina untuk Urusan Yerusalem. {cite:wikipedia-faisal-husseini-en} {cite:wikipedia-faisal-husseini-ar}
 
-## Early life and education
-He was born in Baghdad, where his father was in exile. He was the son of Abd al-Qadir al-Husayni, commander of the local Arab forces during the 1948 siege of Jerusalem, the grandson of Musa Kazim Pasha al-Husseini, a former mayor of Jerusalem, and a relative of Haj Mohammad Amin al-Husayni, the former Grand Mufti of Jerusalem. He studied in Cairo, Baghdad and Damascus, and was a founding member of the General Union of Palestinian Students in 1959. {cite:wikipedia-faisal-husseini-en}
+## Kehidupan Awal dan Pendidikan
+Ia lahir di Baghdad, tempat ayahnya berada di pengasingan. Ia adalah putra Abdul Qader al-Husseini, komandan pasukan Arab lokal selama pengepungan Yerusalem tahun 1948, dan cucu Musa Kazem Pasha al-Husseini, mantan walikota Yerusalem, serta kerabat Haj Muhammad Amin al-Husseini, mantan Mufti Yerusalem. Ia belajar di Kairo, Baghdad, dan Damaskus, serta menjadi anggota pendiri Persatuan Umum Mahasiswa Palestina pada tahun 1959. {cite:wikipedia-faisal-husseini-en}
 
-## Work for the PLO
-Husseini went to work for the PLO upon its establishment in Jerusalem, as deputy manager of its Public Organisation Department from 1964 to 1965. He then received military training at the Damascus Military College and joined the Palestinian Liberation Army in 1967. {cite:wikipedia-faisal-husseini-en}
+## Pekerjaan di PLO
+Al-Husseini bergabung dengan Organisasi Pembebasan Palestina saat didirikan di Yerusalem, menjabat sebagai wakil direktur Departemen Organisasi Populer antara tahun 1964 dan 1965, kemudian menerima pelatihan militer di Sekolah Militer di Damaskus dan bergabung dengan Tentara Pembebasan Palestina pada tahun 1967. {cite:wikipedia-faisal-husseini-en}
 
-## The Arab Studies Society and Jerusalem work
-In 1979 Husseini founded the Arab Studies Society and became its chairman, and he was a member of the National Guidance Committee. In 1982 he became a member of the Supreme Muslim Council in Jerusalem. Israel repeatedly placed him under house and city arrest between 1982 and 1987, and imprisoned him several times between April 1987 and January 1989, while he remained active in the First Intifada. {cite:wikipedia-faisal-husseini-en}
+## Asosiasi Studi dan Tenaga Kerja Arab di Yerusalem
+Pada tahun 1979, Al-Husseini mendirikan Asosiasi Studi Arab dan menjadi presidennya. Ia menjadi anggota Komite Pengarah Nasional, dan pada tahun 1982 ia menjadi anggota Dewan Islam Tertinggi di Yerusalem. Israel berulang kali memberlakukan tahanan rumah dan pengasingan di kota tersebut antara tahun 1982 dan 1987, menangkapnya beberapa kali antara April 1987 dan Januari 1989, dan tetap aktif selama Intifada Pertama. {cite:wikipedia-faisal-husseini-en}
 
-He subsequently served as a Palestinian spokesperson, head of the Jerusalem National Council, adviser to the Palestinian delegation to the 1991 Madrid Middle East Peace Conference and the talks that followed, head of the Fatah faction in the West Bank, and a Palestinian Authority minister without portfolio. His last post was Minister for Jerusalem Affairs, based in East Jerusalem. {cite:wikipedia-faisal-husseini-en}
+Ia kemudian bekerja sebagai pembicara Palestina, ketua Dewan Nasional Palestina di Yerusalem, penasihat delegasi Palestina pada Konferensi Perdamaian Madrid tahun 1991 dan pembicaraan berikutnya, kepala gerakan Fatah di Tepi Barat, serta menteri tanpa portofolio di Otoritas Palestina. Jabatan terakhirnya adalah Menteri Urusan Yerusalem di Otoritas Palestina, bekerja dari Yerusalem Timur. {cite:wikipedia-faisal-husseini-en}
 
-Journalists considered Husseini a pragmatist. He taught himself Hebrew and appeared regularly on Israeli radio and television to present the Palestinian point of view. {cite:wikipedia-faisal-husseini-en}
+Al-Husseini dianggap oleh para jurnalis sebagai orang yang pragmatis; ia sendiri belajar bahasa Ibrani dan secara rutin tampil di radio dan televisi Israel untuk menjelaskan sudut pandang Palestina. {cite:wikipedia-faisal-husseini-en}
 
 ## Death
-Husseini died of a heart attack in Kuwait on 31 May 2001, while trying to mend relations between the Kuwaiti government and the PLO, broken since the 1991 Gulf War. After his death Israeli police seized his headquarters, the Orient House. He was buried in the family tomb in the Khatuniyya in Jerusalem, where his grandfather and father had also been buried. {cite:wikipedia-faisal-husseini-en}
+Al-Husseini meninggal karena serangan jantung di Kuwait pada 31 Mei 2001, saat berusaha memperbaiki hubungan antara pemerintah Kuwait dan PLO, yang telah terputus sejak Perang Teluk tahun 1991. Setelah kematiannya, polisi Israel menyita markasnya, Bayt al-Sharq. Ia dimakamkan di mausoleum keluarga di Al-Khatouniya, Yerusalem, tempat kakek dan ayahnya dimakamkan sebelum dia. {cite:wikipedia-faisal-husseini-en}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

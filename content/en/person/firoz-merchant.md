@@ -2,20 +2,21 @@
 id: person/firoz-merchant
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/firoz-merchant.md}
 ---
 
 ## Summary
 
-Firoz Merchant (born 1958) is an Indian businessman and philanthropist based in Dubai, founder and chairman of the Pure Gold Group, whose Pure Gold Jewellers he established in 1989. He is widely known in the Emirates for his "Forgotten Society" initiative, which since 2008 has settled the debts of insolvent prisoners so that they can be released, and for charitable campaigns timed to Ramadan. {cite:wikipedia-firoz-merchant-en} {cite:timesofindia-firoz-merchant}
+Fairuz Merchant (lahir 1958) adalah seorang pengusaha dan dermawan India yang tinggal di Dubai, pendiri dan ketua Pure Gold Group, yang ia dirikan Pure Gold Jewelry pada tahun 1989. Ia menjadi terkenal di UEA karena inisiatifnya 'The Forgotten Society,' yang sejak 2008 melunasi utang tahanan yang bangkrut untuk pembebasan mereka, serta kampanye pemberian dana yang bertepatan dengan Ramadan. {cite:wikipedia-firoz-merchant-en} {cite:timesofindia-firoz-merchant}
 
 ## Life
 
-Merchant was born in 1958; no text read gives a day or month. {cite:wikipedia-firoz-merchant-en} {cite:wikidata-firoz-merchant} Press profiles of him describe a school dropout in Mumbai who moved to Dubai in 1989 and built his business there. {cite:wikipedia-firoz-merchant-en} His philanthropy is framed in its own reporting in Ramadan terms: he describes the prisoner releases as carrying humility, humanity, forgiveness and kindness during the holy month, and coverage also records mosque construction across the seven emirates among his community projects. {cite:timesofindia-firoz-merchant}
+Merchant lahir pada tahun 1958; tidak ada teks yang dibaca yang menyebutkan hari atau bulan kelahirannya. {cite:wikipedia-firoz-merchant-en} {cite:wikidata-firoz-merchant} Berkas pers menggambarkan dia meninggalkan sekolah di Mumbai dan pindah ke Dubai pada tahun 1989, di mana dia mendirikan bisnisnya. {cite:wikipedia-firoz-merchant-en} Kontribusinya dibentuk dalam semangat Ramadan dalam laporannya: ia menggambarkan pembebasan tahanan sebagai membawa kerendahan hati, kemanusiaan, pengampunan, dan kebaikan selama bulan suci, dan liputan juga menyebutkan pembangunan masjid di tujuh emirat sebagai bagian dari proyek komunitasnya. {cite:timesofindia-firoz-merchant}
 
 ## Work
 
-Merchant founded Pure Gold Jewellers in Dubai in 1989 and heads the Pure Gold Group as its founder and chairman. {cite:wikipedia-firoz-merchant-en} Since 2008 his Forgotten Society initiative has paid the debts of insolvent prisoners across the Emirates so that they can be freed; the Times of India put the releases at more than 20,000 by February 2026, with the drives peaking each Ramadan so that prisoners can return to their homes before the holy month, in partnership with bodies such as the Khalifa Foundation and Dubai Charity Association. {cite:timesofindia-firoz-merchant} {cite:wikipedia-firoz-merchant-en} He received UAE and Indian business awards in 2016 and 2017, including recognition among the Forbes Middle East lists of Indian owners in the Arab world. {cite:wikipedia-firoz-merchant-en}
+Merchant mendirikan Pure Gold Jewelry di Dubai pada tahun 1989 dan memimpin Pure Gold Group sebagai pendiri dan ketua dewan direksinya. {cite:wikipedia-firoz-merchant-en} Sejak 2008, inisiatifnya "The Forgotten Society" telah melunasi utang tahanan yang bangkrut di UEA untuk memastikan pembebasan mereka; The Times of India memperkirakan jumlah tahanan yang dibebaskan lebih dari 20.000 pada Februari 2026, dengan kampanye mencapai puncaknya setiap Ramadan untuk memungkinkan tahanan kembali sebelum bulan suci, bekerja sama dengan entitas seperti Khalifa Foundation dan Dubai Charity Society. {cite:timesofindia-firoz-merchant} {cite:wikipedia-firoz-merchant-en} Ia menerima penghargaan bisnis Emirat dan India pada tahun 2016 dan 2017, termasuk masuk dalam daftar Forbes Timur Tengah pemilik India di dunia Arab. {cite:wikipedia-firoz-merchant-en}
 
 ## Sources
 

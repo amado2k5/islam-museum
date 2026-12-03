@@ -2,25 +2,19 @@
 id: person/evliya-celebi
 lang: en
 source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker J)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "evliya-narrative-hammer-v1 scan pp. 9-20"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/evliya-celebi.md}
 ---
-## Summary
-Evliya Çelebi, son of Dervish Mehmed, was an Ottoman traveller of the eleventh century AH and author of the [[work/seyahatname|Seyahatname]]. His translator [[person/joseph-von-hammer-purgstall|Joseph von Hammer]] says in his sketch of him that he was born in Constantinople in the reign of Sultan Ahmed I, on 10 Muharram 1020 AH (1611 CE), and that his father, Dervish Mehmed, was chief of the city's goldsmiths. {cite:evliya-narrative-hammer-v1 p.9}
+## Ringkasan
+Awliya Jalabi bin Darwish Muhammad adalah seorang pelancong Ottoman dari abad ke-11 H, pemilik [[work/seyahatname|Catatan perjalanan]]. Dia menyebut penerjemahnya [[person/joseph-von-hammer-purgstall|Joseph von Hammer]] Dalam biografinya, ia menyatakan bahwa ia lahir di Konstantinopel pada masa pemerintahan Sultan Ahmed I, pada tanggal sepuluh Muharram tahun 1020 H (1611 M), dan bahwa ayahnya, Darwish Muhammad, adalah kepala pandai emas di sana. {cite:evliya-narrative-hammer-v1 p.9}
 
-## Family and upbringing
-Hammer relates that Evliya records the building of the [[building/blue-mosque|Sultan Ahmed Mosque]], begun when he was six, whose gate was made under his father's supervision; that his father had in youth been standard-bearer to Sultan Süleyman; and that his grandfather was standard-bearer at Mehmed II's conquest of Constantinople and received a house in the flour market, on whose ground he built a hundred shops endowed for a mosque. {cite:evliya-narrative-hammer-v1 p.9} His mother was an Abaza, and he counted the great Shaykh Ahmad Yasawi among his ancestors. {cite:evliya-narrative-hammer-v1 p.9} He spent a short time in the palace, continued studying calligraphy, music, grammar and the Qur'an, and was then enrolled among the Sipahis. {cite:evliya-narrative-hammer-v1 p.10} {cite:evliya-narrative-hammer-v1 p.11}
+## Keluarga dan Masa Asuhnya
+Hammer menceritakan bahwa Ulia menyebutkan sebuah bangunan [[building/blue-mosque|Masjid Sultan Ahmed]] yang ia mulai pada usia enam tahun, dan pintunya dibuat di bawah pengawasan ayahnya, bahwa ayahnya adalah pembawa panji Sultan Suleiman di masa mudanya, dan bahwa kakeknya adalah pembawa panji ketika Konstantinopel ditaklukkan oleh Mehmed Sang Penakluk. Ia membeli sebuah rumah di pasar tepung dan membangun seratus toko di tanahnya, dengan hasil dari itu disumbangkan untuk sebuah masjid. {cite:evliya-narrative-hammer-v1 p.9} Disebutkan bahwa ibunya berasal dari Abazah, dan salah satu leluhurnya adalah Sheikh Ahmed Yasawi. {cite:evliya-narrative-hammer-v1 p.9} Ia masuk Serail untuk waktu singkat, melanjutkan studi kaligrafi, musik, tata bahasa, dan Al-Qur'an, lalu mencatat dalam Sebahiya. {cite:evliya-narrative-hammer-v1 p.10} {cite:evliya-narrative-hammer-v1 p.11}
 
-## The dream and the travels
-Hammer says that on the anniversary of his twenty-first birthday, 10 Muharram, Evliya dreamt he was in the [[building/ahi-celebi-mosque|mosque of Ahi Çelebi]]; meaning to ask for intercession (*shafa'a*) he asked by mistake for travel (*siyaha*); his shaykhs interpreted the dream as promising the favour of monarchs and visits to the tombs of saints, and he resolved to spend his life travelling; Hammer sees in this the reason for his fondness for tombs and places of pilgrimage. {cite:evliya-narrative-hammer-v1 p.11} He styled himself Evliya, Hafiz and Siyyah. {cite:evliya-narrative-hammer-v1 p.11}
+## Visi dan Perjalanan
+Hammer mengatakan bahwa Olia melihat penglihatan pada malam ulang tahunnya yang kedua puluh satu, pada tanggal sepuluh Muharram, [[building/ahi-celebi-mosque|Masjid Çelebi saudara saya]], di mana ia meminta perantaraan, dan ia sudah meminta 'pariwisata.' Para gurunya menafsirkan visi itu sebagai seseorang yang akan mendapatkan restu raja dan mengunjungi makam para santo. Ia memutuskan untuk menghabiskan hidupnya dalam perjalanan itu; Hamer percaya hal ini menjelaskan kepeduliannya mengunjungi tempat suci dan tempat suci. {cite:evliya-narrative-hammer-v1 p.11} Disebutkan bahwa ia dulu menyebut dirinya Uliya, Al-Hafiz, dan Al-Sayyid. {cite:evliya-narrative-hammer-v1 p.11}
 
-According to Hammer he travelled for forty-one years through the Ottoman lands in Europe, Asia and Africa except Tunis, Algiers and Tripoli; went with the Ottoman embassy to Vienna in 1664 as its secretary and went on through the German lands, the Netherlands and Sweden, returning by the Crimea; and was present at twenty-two battles. {cite:evliya-narrative-hammer-v1 p.12} {cite:evliya-narrative-hammer-v1 p.18} {cite:evliya-narrative-hammer-v1 p.19} His journeys included Brussa, Nicomedia, Trebizond, the siege of Azov, Crete, Erzurum, Tabriz and Damascus, and he followed his uncle and patron Melek Ahmed Pasha in his governorships. {cite:evliya-narrative-hammer-v1 p.12} {cite:evliya-narrative-hammer-v1 p.13} {cite:evliya-narrative-hammer-v1 p.14} {cite:evliya-narrative-hammer-v1 p.16} Hammer thinks he spent his last years at Adrianople writing his travels and probably died there. {cite:evliya-narrative-hammer-v1 p.19}
+Hammer mengatakan ia melakukan perjalanan selama empat puluh satu tahun, melintasi Kekaisaran Ottoman di Eropa, Asia, dan Afrika kecuali Tunisia, Aljazair, dan Tripoli. Ia mendampingi kedutaan Ottoman ke Wina pada tahun 1664 sebagai koresponden, lalu pergi ke Jerman, Negara-negara Rendah, Swedia, dan kembali melalui Krimea, menyaksikan dua puluh dua pertempuran. {cite:evliya-narrative-hammer-v1 p.12} {cite:evliya-narrative-hammer-v1 p.18} {cite:evliya-narrative-hammer-v1 p.19} Di antara perjalanannya adalah Brusa, Nicomedia, Trabzon, pengepungan Azov, Kreta, Erzurum, Tabriz, dan Damaskus, serta ia menemani pamannya dan pelindungnya, Raja Ahmed Pasha, di provinsinya. {cite:evliya-narrative-hammer-v1 p.12} {cite:evliya-narrative-hammer-v1 p.13} {cite:evliya-narrative-hammer-v1 p.14} {cite:evliya-narrative-hammer-v1 p.16} Hamer menyarankan bahwa ia menghabiskan hari-hari terakhir hidupnya di Edirne menulis catatan perjalanannya, dan kemungkinan besar ia meninggal di sana. {cite:evliya-narrative-hammer-v1 p.19}
 
-## Note
-Everything here comes from Hammer's sketch of the author in the introduction to his 1834 English translation, including his views on the number of volumes and the place of death.
+## Catatan
+Semua yang ada di sini berasal dari terjemahan Hamer terhadap penulis dalam pengantar terjemahan bahasa Inggrisnya tahun 1834, termasuk pandangannya tentang jumlah volume dan tempat kematian.

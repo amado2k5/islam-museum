@@ -2,15 +2,16 @@
 id: person/eretna
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/eretna.md}
 ---
 
 ## Overview
-Eretna, a Mongol commander and founder of the Eretnid state in the lands of Rum, as Ibn Khaldun reports in "Al-Ibar". {cite:tarikh-ibn-khaldun-ibar}
+Iritna, seorang komandan Mongol dan pendiri negara Eritnid di tanah Romawi, seperti yang disebutkan oleh Ibn Khaldun dalam "Al-Ibar." {cite:tarikh-ibn-khaldun-ibar}
 
-## Founding the state
-He was made shihna (military governor) over the lands of Rum at the end of the Hulaguid state. When their affairs fell into disorder after the death of Abu Sa'id, he became independent in his rule at Caesarea and Sivas. {cite:tarikh-ibn-khaldun-ibar}
+## Pembentukan Negara
+Ia diangkat sebagai Shihna (gubernur militer) atas wilayah Romawi pada akhir dinasti Hulagoid. Ketika kekacauan mulai terjadi setelah kematian Abu Said, ia menjadi merdeka dalam pemerintahannya di Kaisarea dan Sivas. {cite:tarikh-ibn-khaldun-ibar}
 
-He added to it territories from Aksaray, Malatya and Samosata, and what he took from the lands of Armenia. {cite:tarikh-ibn-khaldun-ibar}
+Ia menambahkan tanah dari Aksaray, Malatya, dan Samosata, serta wilayah yang ia ambil dari Armenia. {cite:tarikh-ibn-khaldun-ibar}
 
-His son Ala al-Din Artana inherited it from him, followed by his grandsons, until their rule died out among the Turkmen states. {cite:tarikh-ibn-khaldun-ibar}
+Putranya, Aladdin Artana, mewarisi kekuasaan darinya, dan cucu-cucunya menggantikannya hingga kekuasaan mereka di antara negara-negara Turkmen punah. {cite:tarikh-ibn-khaldun-ibar}

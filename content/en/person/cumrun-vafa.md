@@ -2,24 +2,25 @@
 id: person/cumrun-vafa
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/cumrun-vafa.md}
 ---
-# Cumrun Vafa
+# Kamran Wafa
 
-Cumrun Vafa (born 1 August 1960) is an Iranian-American theoretical physicist at Harvard University, one of the leading figures of string theory. The English article gives his birth on 1 August 1960 in Tehran; the Persian and Arabic articles give the year only. No Urdu edition of his article exists; this file's companion Urdu text is written from the same sources. {cite:wikipedia-vafa-en} {cite:wikipedia-vafa-fa} {cite:wikipedia-vafa-ar} {cite:wikidata-vafa}
+Kamran Vafa (lahir 1 Agustus 1960) adalah seorang fisikawan teoretis Iran-Amerika di Universitas Harvard dan tokoh terkemuka dalam teori string. Artikel berbahasa Inggris mencantumkan tanggal lahirnya sebagai 1 Agustus 1960 di Teheran; artikel Persia dan artikel ini hanya mencantumkan tahun. {cite:wikipedia-vafa-en} {cite:wikipedia-vafa-fa} {cite:wikipedia-vafa-ar} {cite:wikidata-vafa}
 
-## Early life and education
+## Masa kecil dan pendidikannya
 
-Born in Tehran and educated at Alborz High School, he moved to the United States in 1976, took a bachelor's degree in mathematics and physics at MIT, and completed his doctorate at Princeton University under Edward Witten, with a dissertation on symmetries, inequalities and index theorems. {cite:wikipedia-vafa-en}
+Ia lahir di Teheran dan belajar di Alborz High School. Ia pindah ke Amerika Serikat pada tahun 1976, meraih gelar sarjana matematika dan fisika dari Massachusetts Institute of Technology, dan menyelesaikan gelar PhD di Universitas Princeton di bawah bimbingan Edward Whitten dengan tesis tentang simetri, invariansi, dan teori indeks. {cite:wikipedia-vafa-en}
 
-## Career and research
+## Karier dan Risetnya
 
-After his doctorate he joined Harvard as a junior fellow, received a senior faculty position in 1989, and has remained there, holding the Hollis Chair of Mathematicks and Natural Philosophy and, from October 2025, a Timken University Professorship. His work includes the Strominger–Vafa counting of black hole microstates, the geometric engineering of quantum field theories and the Gopakumar–Vafa invariants; in 1997 he developed F-theory. He shared the 2008 Dirac Medal and the 2017 Breakthrough Prize in Fundamental Physics, and received the Dannie Heineman Prize in 2016 and the Mustafa Prize in 2021. {cite:wikipedia-vafa-en} {cite:wikipedia-vafa-fa}
+Setelah PhD-nya, ia bergabung dengan Harvard sebagai junior fellow, memegang posisi senior di universitas pada tahun 1989 dan tetap di sana, memegang Hollis Chair dalam Matematika dan Filsafat Alam, serta sejak Oktober 2025, jabatan Profesor Universitas Timkin. Di antara karyanya adalah enumerasi Strominger–Wafa tentang mikrostatus lubang hitam, geometri geometris teori medan kuantum, dan konstanta Gopakumar–Wafa; pada tahun 1997, ia mengembangkan teori F. Ia berbagi Medali Dirac pada tahun 2008, Breakthrough Prize dalam Fisika Dasar pada 2017, Danny Heinemann Prize pada 2016, dan Mustafa Prize pada 2021. {cite:wikipedia-vafa-en} {cite:wikipedia-vafa-fa}
 
 ## Religion
 
-His faith is recorded as unknown. The Persian article says the 2021 Mustafa Prize was presented to him among Muslim scientists from the Islamic Republic of Iran — the framing of a prize for scientists of the Muslim world rather than a statement of his personal affiliation; the English article lists the same prize without describing his affiliation, the Arabic text and the English categories name no religion, and Wikidata carries no religion value. No school or affiliation is named anywhere, so no value is recorded. {cite:wikipedia-vafa-fa} {cite:wikipedia-vafa-en} {cite:wikidata-vafa}
+Agamanya tercatat sebagai tidak diketahui. Artikel Persia menyatakan bahwa Hadiah Mustafa untuk tahun 2021 diberikan kepadanya di antara ulama Muslim dari Republik Islam Iran — sebuah bingkai penghargaan untuk ulama dunia Islam tanpa deklarasi afiliasi pribadi; artikel berbahasa Inggris mencantumkan penghargaan itu sendiri tanpa deskripsi afiliasinya, dan baik teks artikel ini maupun klasifikasi bahasa Inggris tidak menyebut agama sebagai agama, juga tidak memuat Wikidata berharga untuk agama. Tidak ada sekte atau afiliasi yang disebutkan di mana pun, sehingga tidak ada nilai yang tercatat. {cite:wikipedia-vafa-fa} {cite:wikipedia-vafa-en} {cite:wikidata-vafa}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

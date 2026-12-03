@@ -2,21 +2,15 @@
 id: person/daulat-painter
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/beach-grand-mogul-1978 scan pp. 43, 112, 113"
-  translator_of: content/ar/person/daulat-painter.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/daulat-painter.md}
 ---
-## Summary
-Daulat was a khanazad, "house-born": his father, whose identity is unknown, was in imperial service, presumably as a painter, at Daulat's birth; this is inscribed on his earliest known work, a page of the Delhi Babur-nama of about 1597. {cite:beach-grand-mogul-1978 p. 112} Pages in the Nafahat al-Uns (1603–4) and the Akbar-nama (1604) followed, in a style unusually dependent on areas of pure, bright colour at a time of muted, dark tones. {cite:beach-grand-mogul-1978 p. 112} {cite:beach-grand-mogul-1978 p. 113}
+## Ringkasan
+Negara Khanzad, yang berarti lahir dalam pelayanan kekaisaran, adalah ayahnya yang tidak dikenal yang melayani istana, kemungkinan besar seorang fotografer, sejak lahir; ini tertulis pada karya pertamanya yang diketahui, sebuah halaman dari Babarnama Delhi, sekitar tahun 1597 M. {cite:beach-grand-mogul-1978 p. 112} Setelah itu, terdapat halaman-halaman dalam 'Breezes of Harmony' (1603–1604) dan 'Akbarnama' (1604 M), dengan gaya yang mengandalkan nuansa cerah dan cerah pada masa ketika warna gelap dominan. {cite:beach-grand-mogul-1978 p. 112} {cite:beach-grand-mogul-1978 p. 113}
 
-## Portraits of the painters
-By 1609, the date on a border figure in the [[object/muraqqa-e-gulshan|Gulshan Album]], Daulat was a highly skilled portraitist. Among his greatest studies are the marginal portraits of fellow artists — [[person/abu-al-hasan-nadir-al-zaman|Abu'l Hasan]], [[person/bishan-das|Bishan Das]], [[person/manohar-painter|Manohar]], [[person/govardhan-painter|Govardhan]] — and of himself, which, for Milo Cleveland Beach, make up for the lack of written notices of these men. {cite:beach-grand-mogul-1978 p. 43} {cite:beach-grand-mogul-1978 p. 112}
+## Foto-foto fotografer
+Pada tahun 1609 M, sejarah seseorang dalam catatan kaki [[object/muraqqa-e-gulshan|Tambal sulam Golshan]], Devlet adalah pelukis potret yang terampil. Di antara studi terbesarnya adalah gambar rekan fotografer di pinggir buku, termasuk [[person/abu-al-hasan-nadir-al-zaman|Abu al-Hasan]] و [[person/bishan-das|Bishan Das]] و [[person/manohar-painter|Manohar]] و [[person/govardhan-painter|Gordhan]], dan foto dirinya sendiri; dan itu mengimbangi kelangkaan berita tertulis tentang mereka di Milo Cleveland Beach. {cite:beach-grand-mogul-1978 p. 43} {cite:beach-grand-mogul-1978 p. 112}
 
-## Signatures and style
-On a border figure he wrote "Made by the least of the servants, Daulat, of Jahangir Shah" — and since daulat means "empire", it also reads "the least of the servants of the empire of Jahangir Shah". Elsewhere he signed "the faqir Daulat"; these signatures are almost invisible, on a rock under a dervish's feet or at the waterline of a boat. {cite:beach-grand-mogul-1978 p. 112} His style is known by a heavy-featured figure type and densely packed clusters of figures with careful spatial relations, which, for Beach, prepare the compositions of the Padshah-nama. {cite:beach-grand-mogul-1978 p. 112} His last certain works are album pages with purely floral margins from the early years of [[person/shah-jahan-mughal|Shah Jahan]]. {cite:beach-grand-mogul-1978 p. 113}
+## Ciri khas dan gaya Nya
+Pada seseorang di pinggir patch tertulis: "Dibuat oleh pelayan terkecil dari negara Jahangir Shah," jadi namanya berarti "negara," sehingga frasa ini memiliki dua sisi. Di tempat lain, ia menandatangani "negara miskin," dan tanda-tanda ini kecil dan hampir tak terlihat, di atas batu di bawah kaki dervish atau di garis air kapal. {cite:beach-grand-mogul-1978 p. 112} Gaya karyanya ditandai oleh pola figur yang sangat menonjol, mengumpulkan mereka dalam kelompok padat dengan perhatian khusus terhadap hubungan spasial mereka, yang menjadi pendahulu bagi komposisi "Pashanahama." {cite:beach-grand-mogul-1978 p. 112} Dan karya terakhirnya yang dikonfirmasi adalah halaman album dengan bingkai merah muda murni dari era paling awal [[person/shah-jahan-mughal|Shah Jahan]]. {cite:beach-grand-mogul-1978 p. 113}

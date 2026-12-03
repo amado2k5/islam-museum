@@ -2,17 +2,18 @@
 id: person/fakhruddin-ali-ahmed
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fakhruddin-ali-ahmed.md}
 ---
 ## Summary
-Fakhruddin Ali Ahmed (13 May 1905 – 11 February 1977) was an Indian lawyer and politician who served as the fifth president of India from 1974 to 1977. Long a Congress figure in Assam — twice its finance minister and once its advocate general — and then a Union cabinet minister, he became the second Muslim to hold the presidency and died in office. {cite:wikipedia-fakhruddin-ali-ahmed-en} {cite:wikidata-fakhruddin-ali-ahmed}
+Fakhruddin Ali Ahmed (13 Mei 1905 – 11 Februari 1977) adalah seorang pengacara dan politisi India, Presiden kelima India dari tahun 1974 hingga 1977. Ia adalah pemimpin di Kongres Nasional Assam—menteri keuangannya dua kali dan jaksa agungnya sekali—lalu menjadi menteri pusat, menjadi Muslim kedua yang memegang jabatan presiden dan meninggal saat menjabat. {cite:wikipedia-fakhruddin-ali-ahmed-ar} {cite:wikidata-fakhruddin-ali-ahmed}
 
-## Assam and the Union cabinet
-Ahmed was born in Delhi, studied in Delhi and at Cambridge, and was called to the bar from the Inner Temple in 1928. He practised law at Lahore and then at Guwahati, entered the Indian National Congress in the 1930s, and was finance minister of Assam in the Gopinath Bordoloi ministry in 1939. He became advocate general of Assam in 1946 and was finance minister again from 1957 to 1966. Indira Gandhi brought him into the Union cabinet in 1966, where over the following years he held portfolios including power, irrigation, industries and agriculture. {cite:wikipedia-fakhruddin-ali-ahmed-en} {cite:wikipedia-fakhruddin-ali-ahmed-ar}
+## Assam dan Pemerintah Pusat
+Ahmed lahir di Delhi, belajar di sana dan di Cambridge, dan lulus sebagai pengacara di Inner Temple pada tahun 1928. Ia berpraktik hukum di Lahore dan kemudian di Guwahati, serta bergabung dengan Indian National Congress pada tahun 1930-an, menjabat sebagai Menteri Keuangan Assam dalam pemerintahan Bordoloi pada tahun 1939, Jaksa Agung pada tahun 1946, dan kemudian kembali sebagai Menteri Keuangan dari tahun 1957 hingga 1966. Indira Gandhi membawanya ke pemerintahan pusat pada tahun 1966, dan dalam tahun-tahun berikutnya ia memegang portofolio termasuk energi, irigasi, industri, dan pertanian. {cite:wikipedia-fakhruddin-ali-ahmed-en} {cite:wikipedia-fakhruddin-ali-ahmed-ar}
 
-## The presidency and the Emergency
-Ahmed was sworn in as president on 24 August 1974, the second Muslim to hold the office and the first person elevated to it directly from the Union cabinet. In June 1975, on the prime minister's advice, he proclaimed the Emergency, and his assent to the ordinances and constitutional amendments of that period fixed his reputation as a rubber-stamp presidency. He died of a heart attack in office on 11 February 1977 and, after a state funeral, was buried in a mosque near Parliament House in New Delhi. No source read for this record names a religious school for him, and none is recorded. {cite:wikipedia-fakhruddin-ali-ahmed-en} {cite:wikipedia-fakhruddin-ali-ahmed-ur} {cite:wikidata-fakhruddin-ali-ahmed}
+## Kepresidenan dan Keadaan Darurat
+Ahmed mengucapkan sumpah sebagai presiden pada 24 Agustus 1974, menjadi Muslim kedua yang menjabat dan yang pertama dipromosikan langsung oleh pemerintah pusat. Pada Juni 1975, ia menyatakan "keadaan darurat" atas saran Perdana Menteri, dan ratifikasi dekrit serta amandemen konstitusi pada masa itu mengukuhkan reputasi kepresidenannya sebagai "segel karet." Ia meninggal karena serangan jantung saat menjabat pada 11 Februari 1977, dan dimakamkan setelah pemakaman resmi di sebuah masjid dekat gedung Parlemen di New Delhi. Tidak ada sumber yang menyebutkan dalam catatan ini menyebut sekte agamanya, karena tidak ada sekte yang tercatat untuknya. {cite:wikipedia-fakhruddin-ali-ahmed-en} {cite:wikipedia-fakhruddin-ali-ahmed-ur} {cite:wikidata-fakhruddin-ali-ahmed}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.

@@ -2,15 +2,16 @@
 id: person/duqaq-ibn-tutush
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/duqaq-ibn-tutush.md}
 ---
 
 ## Overview
-Duqaq ibn Tutush ibn Alp Arslan ruled Damascus after his father [[person/tutush|Tutush]] was killed in 488 AH. {cite:tarikh-ibn-khaldun-ibar}
+Daqaq bin Tutush bin Alp Arslan memerintah Damaskus setelah ayahnya [[person/tutush|Totosh]] Ia tewas pada tahun 488 H. {cite:tarikh-ibn-khaldun-ibar}
 
-## Ruler of Damascus
-He was in the citadel of Damascus when his father was killed. The eunuch Sawtakin summoned him to rule, so he set out and reached Damascus before his brother [[person/ridwan-ibn-tutush|Ridwan]] could catch him. Bagisyan, lord of Antioch, advised him to act independently of his brother in Damascus, and he did so. {cite:tarikh-ibn-khaldun-ibar}
+## Gubernur Damaskus
+Ia berada di Benteng Damaskus saat ayahnya dibunuh. Kasim Sutakin memanggilnya untuk memerintah, sehingga ia berangkat dan tiba di Damaskus sebelum saudaranya [[person/ridwan-ibn-tutush|Ridwan]] Ia berhasil menangkapnya. Bagisian, penguasa Antiokhia, menasihatinya untuk bertindak secara independen dari saudaranya di Damaskus, dan ia melakukannya. {cite:tarikh-ibn-khaldun-ibar}
 
-He appointed al-Khwarazmi as his vizier and gave him authority over his state. He died in 497 AH (around 1104 CE, a derived conversion, the date following the report). {cite:tarikh-ibn-khaldun-ibar}
+Al-Khwarizmi mengangkat menterinya dan memberinya wewenang atas negaranya. Ia meninggal pada tahun 497 H (sekitar 1104 M) dalam mengalami perubahan mencurigakan, pada tanggal yang diikuti oleh laporan tersebut. {cite:tarikh-ibn-khaldun-ibar}
 
-After his death, his atabeg Tughtakin took the rule for himself and proclaimed his brother Tutush as ruler; Tutush was a youth who had just reached adolescence. {cite:tarikh-ibn-khaldun-ibar}
+Setelah kematiannya, Atabje Togtakin mengambil alih kekuasaan untuk dirinya sendiri dan menyatakan saudaranya Tutuş sebagai penguasa; Tutuş adalah seorang pemuda yang baru saja memasuki masa remaja. {cite:tarikh-ibn-khaldun-ibar}
