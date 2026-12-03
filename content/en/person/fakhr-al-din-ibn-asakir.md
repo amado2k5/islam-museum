@@ -15,3 +15,6 @@ He was the son of the brother of the hafiz Abu al-Qasim Ali Ibn Asakir, author o
 
 ## Birth and death
 Ibn Khallikan says his birth was in 550 AH by supposition, adding that the man himself wrote in his own hand that his birth was in that year; he does not name the place of birth {cite:wafayat-ayan vol. 3 p. 135}. He died on Wednesday, the tenth of Rajab 620 AH, in Damascus, and Ibn Khallikan says he visited his grave many times in the Sufi cemeteries outside Damascus {cite:wafayat-ayan vol. 3 p. 135}.
+
+## Ibn al-Athir's account
+Ibn al-Athir describes him as abundant in knowledge, learned in the school, much given to righteousness, asceticism and good, and calls him Abd al-Rahman ibn Hibat Allah ibn Asakir. {cite:kamil-ibn-al-athir p. 438} Ibn al-Athir places his death in Ramadan of the same year, while Ibn Khallikan gives 10 Rajab; this page follows Ibn Khallikan for the day and month. Hibat Allah stands in his line of descent as an ancestor, not as his father. {cite:kamil-ibn-al-athir p. 438} {cite:wafayat-ayan vol. 3 p. 135}

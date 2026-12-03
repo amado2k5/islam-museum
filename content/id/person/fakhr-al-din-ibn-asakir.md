@@ -16,3 +16,6 @@ Ia adalah keponakan dari hafiz Abu al-Qasim Ali ibn Asakir, penulis 'Tarikh Dima
 
 ## Kelahiran dan kematiannya
 Ibn Khallikan mengatakan bahwa ia lahir pada tahun 550 H (550 H), dan ia menulis dengan tulisan tangannya sendiri bahwa ia lahir pada tahun itu, tanpa menyebutkan tempat kelahiran {cite:wafayat-ayan vol. 3 p. 135}. Ia meninggal pada hari Rabu, tanggal sepuluh Rajab, 620 H, di Damaskus. Ibn Khallikan menyebutkan bahwa ia beberapa kali mengunjungi makamnya di pemakaman Sufi Zahir Dimashq {cite:wafayat-ayan vol. 3 p. 135}.
+
+## Keterangan Ibnu al-Atsir
+Ibnu al-Atsir menggambarkannya sebagai orang yang sangat berilmu, mahir dalam mazhab, sangat saleh, zuhud dan gemar berbuat baik, dan menyebutnya Abdurrahman bin Hibatullah bin Asakir. {cite:kamil-ibn-al-athir p. 438} Ibnu al-Atsir menempatkan wafatnya pada bulan Ramadan di tahun yang sama, sedangkan Ibnu Khallikan menyebut 10 Rajab; halaman ini mengikuti Ibnu Khallikan untuk bulan dan harinya. Hibatullah ada dalam silsilah nasabnya sebagai leluhur, bukan sebagai ayahnya. {cite:kamil-ibn-al-athir p. 438} {cite:wafayat-ayan vol. 3 p. 135}

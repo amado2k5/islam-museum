@@ -2,9 +2,15 @@
 id: person/ibn-al-athir-najm-al-din
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-al-athir-najm-al-din.md}
+translators: ['Claude Sonnet 5.5 (claude-sonnet-5-5), machine translation, not read by a human']
+provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: claude-sonnet-5-5, run: prose-gaps-person-followup-20261202, source: "الزركلي، الأعلام، نص OpenITI" }
+status: { review: published }
 ---
-
 ## Ringkasan
-Najm al-Din Ahmad ibn Ismail ibn Sa'id al-Shaybani al-Jazari adalah seorang penulis dari garis keturunan Ibn al-Athir. Ia terkenal karena sastra komposisi dan transmisi, dan bekerja di kalangan diwan pada zamannya di [[place/mosul|Mosul]]. Ia meninggal pada tahun 737 H (1336 M). {cite:mawsuat-a3lam-ulama-adaba}
+Ahmad bin Ismail bin Ahmad bin Sa'id, Najmuddin Ibnu al-Atsir (wafat 737 H, 1336 M), berasal dari Aleppo dan tinggal di Kairo, adalah salah satu sekretaris insya' (penulisan kanselerai) di Mesir dan salah satu yang menghadiri majelis keadilan di hadapan sultan. {cite:al-aalam vol. 1 p. 97}
+
+## Keluarga dan karya
+Ia putra Imaduddin Ibnu al-Atsir, yang memegang jabatan kitabah ad-darj di Mesir. {cite:al-aalam vol. 1 p. 309} Dalam *Jauhar al-Kanz*, yang salinan tulisan tangannya sendiri masih ada, ia meringkas *Kanz al-Bara'ah* karya ayahnya; ia juga menulis *al-Mukhtashar al-Mukhtar min Wafayat al-A'yan*, manuskrip di Escorial (no. 775). {cite:al-aalam vol. 1 p. 97}
+
+## Koreksi halaman ini
+Versi halaman ini sebelumnya, yang diambil dari Mausu'ah A'lam al-Ulama wa-l-Udaba, menyebutnya al-Syaibani al-Jazari, dari garis keturunan Ibnu al-Atsir al-Jazari, dan menempatkan pekerjaan kanselerainya di Mosul. Entri az-Zirikli tentangnya tidak menyebut semua itu: ia menyebut asal Aleppo, tinggal di Kairo, dan bertugas di kanselerai Mesir, sehingga halaman ini kini mengikuti az-Zirikli. Ia bukan sejarawan Mosul Izzuddin Ibnu al-Atsir al-Jazari. {cite:al-aalam vol. 1 p. 97} {cite:al-aalam vol. 1 p. 309}
