@@ -1,21 +1,22 @@
 ---
 id: place/athens
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/athens.md}
 ---
 
-## First contact with the Muslims
-The first, closer and admittedly hostile contact with the Muslims came in 283 AH (896), when Saracen pirates occupied the town for a short time. Certain Arabic remains and influences on the ornamental style in Athens have been traced back to this event, but the entry notes that the whole question still needs clarification. Shortly after Justinian I, Athens had sunk to a provincial town. {cite:encyclopaedia-of-islam-2 vol. 1 p. 787}
+## Kontak pertama dengan Muslim
+Kontak pertama, yang jelas paling dekat dan paling bermusuhan, dengan Muslim terjadi pada tahun 283 H (896 M), ketika bajak laut Sarsania sempat menduduki kota tersebut. Peristiwa ini dikaitkan dengan barang kuno Arab dan pengaruh dekoratif di Athena, tetapi materi menyatakan bahwa seluruh masalah ini masih perlu klarifikasi. Setelah masa pemerintahan Justinian I, Athena diturunkan menjadi kota regional. {cite:encyclopaedia-of-islam-2 vol. 1 p. 787}
 
-## Western rulers
-Under western rule Athens became the capital of a duchy in 1205. It was held in turn by the Burgundians and the Catalans, who occupied it in 1311 and brought it under the kings of Aragon. From 1388 to 1458 the Florentine house of the Acciajuoli ruled there. {cite:encyclopaedia-of-islam-2 vol. 1 p. 787}
+## Pemerintahan Barat
+Di bawah pemerintahan Barat, Athena menjadi ibu kota sebuah kadipaten pada tahun 1205 M, yang dikuasai oleh Burgundy dan kemudian Catalan, yang mendudukinya pada tahun 1311 M dan menempatkannya di bawah kedaulatan raja-raja Aragon. Wilayah ini diperintah dari tahun 1388 M hingga 1458 M oleh keluarga Aquioli dari Florence. {cite:encyclopaedia-of-islam-2 vol. 1 p. 787}
 
-## The Ottoman conquest
-In 1397 Sultan Bayazid I took the town temporarily. Some Turkish sources place this before the battle of Nicopolis (28 September 1396), others after it. The entry prefers the later date, since Timurtash is named as the conqueror and a Chronicum breve mentions a raid by Ya'qub Pasha and Timurtash against the Morea in the summer of 1397; it was probably only a temporary occupation or a raid. Athens finally came under Ottoman rule when Mehmed II, the Conqueror, entered it in the last week of August, beginning nearly 330 years of Turkish occupation. {cite:encyclopaedia-of-islam-2 vol. 1 p. 787-788}
+## Penaklukan Ottoman
+Pada tahun 1397 M, Sultan Bayezid I untuk sementara merebutnya. Beberapa sumber Turki menempatkannya sebelum Pertempuran Nicopolis (28 September 1396 M), dan yang lain menempatkannya setelahnya. Entri ini lebih memilih tanggal yang lebih lambat, karena Timurtaş adalah penakluk yang disebutkan, dan karena tahunan singkat menyebutkan serangan oleh Yaqub Pasha dan Timurtaş terhadap bangsa Moor pada musim panas 1397 M; kemungkinan besar itu hanya pendudukan atau serangan sementara. Athena akhirnya berada di bawah kekuasaan Ottoman ketika Mehmed Sang Penakluk memasuki wilayah ini pada minggu terakhir Agustus, menandai awal sekitar 330 tahun pemerintahan Turki. {cite:encyclopaedia-of-islam-2 vol. 1 p. 787-788}
 
-## Decline under Ottoman rule
-The Parthenon had been converted into a mosque, and barracks were built in the Propylaea. Turkish rule meant a time of decadence, and Athens sank to the status of a small country town. In the autumn of 1687 a Venetian admiral, Francesco Morosini, besieged it, and on 26 September the Parthenon was largely destroyed by a bomb that hit the ammunition stored there. The two mosques were turned into places of Catholic and Protestant worship by the Venetian proveditore Daniele Dolfin. On 9 April 1688 the occupying troops left and the Turks re-entered. A city wall, built largely from the remains of ancient monuments, was erected in 1777. {cite:encyclopaedia-of-islam-2 vol. 1 p. 788-789}
+## Mundur di bawah pemerintahan Ottoman
+Parthenon diubah menjadi masjid, dan barak didirikan di Probillia. Pemerintahan Turki merupakan masa kemunduran bagi Athena, karena statusnya menjadi kota kecil di pedesaan. Pada musim gugur 1687, komandan Venesia Francesco Morossini mengepungnya, dan pada 26 September, sebuah bom yang sebagian besar mengenai amunisi yang disimpan di sana dihancurkan. Gubernur Venesia, Daniele Dolphin, mengubah kedua masjid tersebut menjadi tempat ibadah bagi komunitas Katolik dan Protestan. Pada 9 April 1688, pasukan pendudukan meninggalkannya, dan Turki kembali. Tembok kota dibangun pada tahun 1777, sebagian besar dibangun dari reruntuhan reruntuhan kuno. {cite:encyclopaedia-of-islam-2 vol. 1 p. 788-789}
 
-## Independence and the modern capital
-In 1822 Athens was conquered by the Greeks, but it had to be ceded to the Turks again by 1826, and the Acropolis in 1827. It was only after the London Conference of 1830 that Athens was incorporated into the new kingdom of Greece. It became the capital at the end of 1834, soon developed into an intellectual and cultural centre, and its population rose steeply. The university was founded in 1835. {cite:encyclopaedia-of-islam-2 vol. 1 p. 789}
+## Kemerdekaan dan Ibu Kota Modern
+Kota ini ditaklukkan oleh Yunani pada tahun 1822, namun dikembalikan kepada Turki pada tahun 1826, dan Benteng Akropolis pada tahun 1827. Athena baru dimasukkan ke dalam kerajaan Yunani yang baru setelah Konferensi London pada tahun 1830. Kota ini menjadi ibu kota pada akhir tahun 1834, dan segera menjadi pusat intelektual dan budaya, dengan peningkatan populasi yang tajam. Universitasnya didirikan pada tahun 1835. {cite:encyclopaedia-of-islam-2 vol. 1 p. 789}

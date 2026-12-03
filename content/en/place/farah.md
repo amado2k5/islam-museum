@@ -2,10 +2,11 @@
 id: place/farah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/farah.md}
 ---
 ## Overview
-Farah is a city larger than Qarnayn, with about sixty villages and much palm and abundant fruit. It lies three stages from Jazza, and a river runs through it that waters most of its districts. {cite:nuzhat-al-mushtaq-2002 p.457}
+Farah adalah kota yang lebih besar dari dua tanduk, terdiri dari sekitar enam puluh desa dan banyak pohon palem serta buah-buahan yang melimpah. Kota ini terletak dalam tiga fase Jazza, dan sebuah sungai mengalir melaluinya yang mengairi sebagian besar wilayahnya. {cite:nuzhat-al-mushtaq-2002 p.457}
 
 ## In Yaqut's Mu'jam al-Buldan
-Yaqut vocalizes the name Farah with fatha on both the fa and the ra and a pure ha at the end, and describes a large city in the districts of Sijistan. It has a rustaq of more than sixty villages and a great river crossed by a bridge. {cite:mujam-al-buldan-sader-1995 4 p.259} He places it on the right-hand side of a traveller going from Sijistan towards Khurasan. {cite:mujam-al-buldan-sader-1995 4 p.259}
+Yaqut dikatakan sebagai nama yang penuh sukacita dengan penaklukan di Alpha, Ra, dan Naqi di akhir, menggambarkan sebuah kota besar di wilayah Sigistan. Kota ini memiliki gurun yang berisi lebih dari enam puluh desa dan sebuah sungai besar yang dilintasi oleh sebuah jembatan. {cite:mujam-al-buldan-sader-1995 4 p.259} Dia meletakkannya di sisi kanan seorang pelancong yang menuju dari Sigistan menuju Khorasan. {cite:mujam-al-buldan-sader-1995 4 p.259}

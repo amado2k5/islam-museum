@@ -2,13 +2,25 @@
 id: place/farghana
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/farghana.md}
 ---
-## Overview
-Farghana is a region beyond the river (Transoxiana), on the river Syr Darya. Salih ibn Muslim al-Bahili conquered from it Kasan, Awrasht, Sukhr and Akhsikat, its old city. Nasr ibn Sayyar was in his army. {cite:futuh-buldan-maarif-1407}
+## Ringkasan
+Fergana adalah wilayah di seberang sungai di Sungai Seyhun. Saleh ibn Muslim al-Bahili menaklukkan Kasan, Orsht, Sakhr, dan Akhsket, kota kunonya, dan Nasr ibn Sayyar termasuk dalam pasukannya. {cite:futuh-buldan-maarif-1407}
+
+## Dalam kitab Al-Farghani
+Al-Farghani menyebut Fergana sebagai salah satu negara di wilayah keempat, setelah Khujand, Ashurusana, dan sebelum Samarkand {cite:farghani-elements-astronomy p. 93}. Penulis menggambarkannya sebagai "al-Farghani" dalam judul edisi Latin {cite:farghani-elements-astronomy p. 5}.
+
+## Dari halaman 389 hingga 549: Catatan kaki Julius
+Dalam komentarnya tentang wilayah keempat, Julius menyebutkan bahwa Fergana adalah rumah penulis, mengaitkannya dengan deskripsi kota-kotanya: Andijan dan Ahsikte, yang mengandung minyak, emas, perak, dan mineral turquoise. {cite:farghani-elements-astronomy p. 411} {cite:farghani-elements-astronomy p. 412}
+
+Julius membela Al-Farghani melawan Abu al-Fida, yang menganggap Fergana lebih terhormat daripada wilayah tersebut, dan percaya bahwa kesalahan itu terletak pada versi Abu al-Fida, bukan pada yang lain. {cite:farghani-elements-astronomy p. 413}
+
+## Dari halaman 201 sampai 388: Catatan kaki Golius
+Julius mengutip Abu al-Fida dan Yaqut bahwa Fergana adalah sebuah kota dan wilayah di Sogdia, dari mana al-Ferghani dikaitkan dengan negaranya {cite:farghani-elements-astronomy p. 245}.
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut records Farghana with fatha then sukun, a dotted ghayn and a nun after the alif: a city and a broad kura beyond the River adjoining the lands of Turkestan, in a corner on the Khaytal side toward the sunrise, right of the traveller for the Turks' country; rich in good, wide of rustaq, said once to have held forty minbars; between it and Samarkand fifty farsakhs, and Khujanda is of its province. He gives Ptolemy's longitude, latitude and ascendants, then says the mountains stretching between it and the Turks bear grapes, walnuts, apples and every fruit, roses, violets and herbs, free to all with no owner and none to forbid the taker — as the pistachios of its mountains and of much of Transoxiana are free, unlike any other land. Al-Istakhri says Farghana is the name of the whole region, spread over the breadth of its towns and villages, its qasaba Akhsikath, and there are no more villages beyond the River than Farghana's, a single village's bounds sometimes stretching a stage. In Ibn al-Faqih's book Anushirwan built it, moved one of every household into it and named it Azharkhana, "of every house"; and Farghana is also said to be a village of Fars. {cite:mujam-al-buldan-sader-1995 4 p.253-254}
+Yaqut menyebutkan 'Fergana' dengan fatha, lalu sukun, dan 'gīn' setelah alif nun: sebuah kota dan kota luas di seberang sungai, berdekatan dengan tanah Turkestan, di sudut sisi Haitl, di sisi kanan matahari terbit, di kanan orang Turki. Dikatakan bahwa kota ini kaya akan kebaikan, luas di Rastak, dan dikatakan memiliki empat puluh mimbar, dengan lima puluh farsakh di antara kota ini dan Samarkand. Provinsinya adalah Khujanda; Ptolemaios menyebutkan panjang, lebar, dan rumah-rumah astronominya, dan mengatakan bahwa di pegunungan yang membentang di antara orang Turki terdapat anggur, kenari, apel, semua buah, mawar, violet, dan berbagai jenis angin. Wilayah ini diperbolehkan tanpa pemilik atau hambatan, dan di pegunungan serta banyak gunung di seberang sungai, terdapat pistachio yang tidak ditemukan di kota lain. Al-Istakhri berkata: Farghana adalah nama wilayah tersebut, luas dan tersebar di seluruh kota, desa, dan kota kecilnya. Hanya sedikit desa di seberang sungai yang disebut Farghana, dan mungkin desa ini telah mencapai tahap tertentu. Dalam buku Ibn al-Faqih, Anushirwan membangunnya dan memindahkannya dari setiap rumah tangga dan menamainya Azhar Khan, yang berarti dari setiap rumah tangga. Dikatakan juga bahwa Farghana adalah salah satu desa di Persia. {cite:mujam-al-buldan-sader-1995 4 p.253-254}
 
 ## The museum's identification
-Yaqut's Farghana is the record's Transoxanian region, whose qasaba Akhsikath he gives on al-Istakhri's word (Khujanda in its province; the Fars village of the same name is another place). The fifty farsakhs to Samarkand is the printed figure; by the record's own point the distance is about 418.9 km, a museum calculation rather than a source number.
+Fergana Yaqut adalah wilayah di seberang sungai dalam kartu, dan kasbahnya adalah Akhasikth, menurut laporan al-Istakhri (dan Khujanda berasal dari provinsinya, serta desa Persia Fergana adalah tempat lain); dan lima puluh farsakh antara wilayah ini dan Samarkand adalah nomor cetak. Di titik kartu, jaraknya sekitar 418,9 km dari Samarkand, yang merupakan catatan museum, bukan nomor sumbernya.

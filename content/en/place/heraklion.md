@@ -2,10 +2,11 @@
 id: place/heraklion
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/heraklion.md}
 ---
 ## Overview
-Heraklion is the port city of Crete. Pleiades describes it as the harbour city of ancient Knossos, later re-founded by the Arab conquerors. {cite:pleiades 589802}
+Heraklion adalah kota pelabuhan di Kreta. Thuraya menggambarkannya sebagai kota pelabuhan kuno Knossos, yang kemudian didirikan kembali oleh penjajah Arab. {cite:pleiades 589802}
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Heraklion» (Pleiades no. 589802), classed as a settlement, a port, a modern settlement and an archaeological site, with a time span from 330 BCE to 2100 CE. Among the names it records are «Ἡράκλειον» in Greek, «Candia» in Italian, «ربض الخندق» in Arabic and «قندیه» in Ottoman Turkish. It describes the place as the harbour city of ancient Knossos, later re-founded by the Arab conquerors. {cite:pleiades 589802}
+Buku Pleiades, daftar terbuka situs kuno, mencantumkan tempat ini dengan judul "Heracleon" (Pleiades No. 589802), dan diklasifikasikan sebagai pemukiman, pelabuhan, pemukiman modern, dan situs arkeologi, yang berasal dari 330 SM hingga 2100 M. Di antara nama-nama yang tercatat dalam buku ini adalah "Ἡράκλειον" dalam bahasa Yunani, "Candia" dalam bahasa Italia, "Rabid al-Khandiq" dalam bahasa Arab, dan "Qandiya" dalam bahasa Turki Ottoman. Tempat ini digambarkan sebagai kota pelabuhan kuno Knossos, yang kemudian didirikan kembali oleh penjajah Arab. {cite:pleiades 589802}

@@ -2,14 +2,18 @@
 id: place/dhu-tuwa
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/dhu-tuwa.md}
 ---
 
-## Summary
-A valley in lower [[place/mecca|Mecca]] where the Prophet camped before the entry; there he lowered his head in humility to God until his beard nearly touched the middle of the saddle; there he divided the armies to enter Mecca from its different sides; and there [[person/abu-quhafa|Abu Quhafa]] became Muslim {cite:ibn-hisham-saqqa 4/47-49}.
+## Ringkasan
+Sebuah lembah di dasar [[place/mecca|Mekah]] Nabi berkemah bersamanya tepat sebelum masuk, menundukkan kepala dengan rendah hati di hadapan Tuhan hingga tombaknya hampir menyentuh alat para pelancong, dan ia membagi pasukan untuk memasuki Mekah dari berbagai arah, dan selama masa itu ia memeluk Islam [[person/abu-quhafa|Abu Qahafa]] {cite:ibn-hisham-saqqa 4/47-49}.
 
-## What happened there
-The Prophet halted at Dhu Tuwa with head bowed, thanking God for the conquest without a conqueror's pride, then divided his forces: [[person/zubayr-ibn-al-awwam|al-Zubayr ibn al-Awwam]] over the left column from Kuda, [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] over the right column from al-Lit in lower Mecca, Sa'd ibn Ubada then [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] from Kada', and the Prophet entered from Adhakhir {cite:ibn-hisham-saqqa 4/48-49}.
+## Apa yang terjadi padanya
+Nabi berdiri di Dhu Tuwa, menundukkan kepala, bersyukur kepada Tuhan atas penaklukan tanpa kesombongan para penakluk, lalu membagi pasukannya: [[person/zubayr-ibn-al-awwam|Al-Zubair bin Al-Awwam]] Di sisi kiri Kada, dan [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] di sisi kanan Sungai Lyt di dasar Mekah, dan Sa'd ibn Ubadah, saat itu [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] dari dingin, dan Nabi masuk dari Akhtar {cite:ibn-hisham-saqqa 4/48-49}.
 
-## For young visitors
-A place just outside Mecca where the Prophet camped before entering the city, bowing his head in thanks to God in all humility, dividing his companions to enter Mecca in peace from every side.
+## Untuk pengunjung muda
+Sebuah tempat tepat di luar Mekah di mana Nabi turun sebelum memasuki Madinah, menundukkan kepala dengan rendah hati dan bersyukur kepada Tuhan, serta membagikan teman-temannya agar mereka dapat masuk ke Mekah dengan aman dari segala arah.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasi Tawa sebagai sebuah lembah di pusat Mekah yang membentang dari Jalan Aljazair hingga Al-Misfalah. Kartu tersebut menyebutkan bahwa ini adalah salah satu lembah di Mekah yang kini dikenal dalam bangunan-bangunan, bahwa Nabi menginap di sana pada malam penaklukan dan mandi di sumurnya, serta bahwa Bir Tawa masih dikenal di sana dari lingkungan Jarul. {cite:islamenc 103/5365}

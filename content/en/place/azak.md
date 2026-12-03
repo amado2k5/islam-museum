@@ -1,12 +1,13 @@
 ---
 id: place/azak
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/azak.md}
 ---
 
-## Name and early trade
-Azak, Russian Azov, was called Tana by the Italians after the ancient Tanais. It is first found on an Italian map of 1306, and the Turkish name Azak appears on coins from 717 AH (1317). The Genoese established trade there around 1316, and the Venetians about 1332. It remained essentially a Muslim-Tatar city, administered by Tatar governors. An emporium of the East-West trade in the fourteenth century, it declined, perhaps more from the competition of the Genoese Kaffa than from the hostile policy of Dinar-bek towards the Italian colonies or from Timur's depredations in 1396. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}
+## Nama dan perdagangan awal
+Azaq, yang juga dikenal dalam bahasa Rusia sebagai Azov, dinamai Tana oleh orang Italia setelah Tanais kuno. Kota ini pertama kali muncul di peta Italia pada tahun 1306 M, dan nama Turkinya Azak muncul pada koin dari tahun 717 H (1317 M). Orang Genoa memulai perdagangan di sana sekitar tahun 1316 M, dan orang Venesia sekitar tahun 1332 M. Kota ini sebagian besar tetap menjadi kota Islam Tatar, yang diperintah oleh gubernur Tatar. Kota ini menjadi pusat perdagangan Timur-Barat pada abad ke-14, kemudian menurun, kemungkinan karena persaingan yang lebih besar dari Cava Genoa dibandingkan kebijakan permusuhan Dinar Bey terhadap koloni Italia, atau karena serangan Timur pada tahun 1396 M. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}
 
-## Ottoman period
-Conquered by the Ottomans in 1475, Azak is described in the register of 1545 as a kaza of the sanjak of Kaffa. The town had three parts: the Venedik-kal'esi (in Evliya Çelebi, Frenk-hisari), with 198 Muslim families including the garrison; the Dieneviz-kal'esi, later Orta-hisar, with 109 Muslim families including the garrison; and the Toprak-kale, with 500 Tatar akıncı and 104 families of fishermen and 57 Greek families. Fisheries, caviar and the slave trade were its main resources. When the Cossacks, Circassians and Russians began to threaten it, Azak became the main Ottoman bastion in the north. The Cossacks took it in 1637 but abandoned it in 1642. In 1666 Evliya Çelebi saw a garrison of 13,000 men there, and new fortifications such as the Sedd-i Islam were built. Peter the Great captured it on 6 August 1696; it was returned to the Ottomans by the treaty of the Prut (1711), and the Russians recaptured it in 1736. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}
+## The Ottoman Era
+Ottoman menaklukkannya pada tahun 1475 M, dan catatan tahun 1545 menyebutnya sebagai distrik dari Sanjak Kafa. Kota ini terbagi menjadi tiga bagian: Fenidik Qalasi (disebut Evliya Çelebi Fernak Hisar), dengan 198 keluarga Muslim yang memiliki garnisun; Dıniviz Qalasi, yang kemudian disebut Orta Hisar, dengan 109 keluarga Muslim bersama garnisun; dan Tobruk Qala, yang menjadi rumah bagi 500 Akancia Tatar, 104 keluarga pemburu, dan 57 keluarga Yunani. Sumber daya utamanya adalah perikanan, kaviar, dan perdagangan budak. Ketika Cossack, Circassian, dan Rusia mulai mengancamnya, Azak menjadi benteng Ottoman terpenting di utara. Cossack merebutnya pada tahun 1637 dan meninggalkannya pada tahun 1642. Pada tahun 1666, Uliye Çelebi melihat garnisun sebanyak 13.000 orang di sana, dan benteng baru dibangun, termasuk 'Bendungan Islam.' Benteng ini direbut oleh Peter yang Agung pada 6 Agustus 1696; benteng ini dikembalikan kepada Ottoman melalui Perjanjian Al-Brut (1711 M), dan direbut kembali oleh Rusia pada tahun 1736. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}

@@ -2,14 +2,18 @@
 id: place/al-jirana
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/al-jirana.md}
 ---
 
-## Summary
-A spot between Mecca and Ta'if where the Prophet held the captives and spoils of [[event/battle-of-hunayn|Hunayn]]; where he received [[group/hawazin|Hawazin]]'s delegation and returned to them six thousand captives; where he divided the fay' among Quraysh's nobles and Najd's chiefs to reconcile their hearts; and from which he entered ihram for his umra in Dhu al-Qa'da 8 AH {cite:ibn-hisham-saqqa 4/131-143}.
+## Ringkasan
+Tempat antara Mekah dan Taif di mana Nabi memenjarakan tawanan dan rampasan [[event/battle-of-hunayn|nostalgia]], dan menerima delegasi di sana. [[group/hawazin|Kipas]] Ia mengembalikan enam ribu tawanan kepada mereka, membagikan hadiah kepada para pemimpin Quraisy dan kepala suku Najd untuk mendamaikan hati mereka, dan memberinya Ihram untuk Umrahnya dalam Dhu al-Qi'dah pada tahun ke-8 H {cite:ibn-hisham-saqqa 4/131-143}.
 
-## In Ibn Hisham's Sira
-The Prophet camped at al-Ji'rana after returning from the siege of Ta'if, where more than a hundred thousand head of livestock and captives had gathered {cite:ibn-hisham-saqqa 4/131, 135}. There he gave the Ansar his famous sermon in the enclosure, and entered ihram for umra at night — so it became the miqat for Meccans' umra {cite:ibn-hisham-saqqa 4/142-143}.
+## Dalam biografi Ibn Hisham
+Nabi menetap di Al-Ja'ranah setelah kembali dari pengepungan Taif, di mana lebih dari seratus ribu kepala ternak dan tawanan berkumpul {cite:ibn-hisham-saqqa 4/131, 135}. Dalam surat itu, ia menyampaikan khotbah kepada Ansar, khotbah terkenalnya di kawasan itu, dan ia memasuki Ihram saat Umrah di malam hari, sehingga menjadi waktu bagi masyarakat Mekah untuk melakukan Umrah. {cite:ibn-hisham-saqqa 4/142-143}.
 
-## For young visitors
-A historical place between Mecca and Ta'if where the Prophet gathered the spoils and captives after the battle, pardoned thousands of captives there, and entered ihram from it to perform umra.
+## Untuk pengunjung muda
+Sebuah tempat bersejarah antara Mekah dan Taif, tempat Nabi mengumpulkan rampasan dan tawanan setelah pertempuran, mengampuni ribuan tawanan, dan memberikan ihram atas pelaksanaan Umrah.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa Al-Ja'ranah adalah sebuah desa di timur laut Mekah di jalan menuju Taif. Nabi melaksanakan Umrah dari sana setelah Pertempuran Taif, tinggal di sana selama tiga belas malam, dan membagikan rampasan Hunayn. Kota ini berada di luar batas Haram dan berjarak 24 km dari Mekah. {cite:islamenc 103/5321}.

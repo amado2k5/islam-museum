@@ -2,12 +2,13 @@
 id: place/gibraltar
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/gibraltar.md}
 ---
 ## Overview
-The Strait is the sea passage between al-Andalus and the Maghrib. Gibraltar is named after Tariq ibn Ziyad, because he landed there on a Saturday in Sha'ban 92 AH; the common people call it the Mountain of the Conquest. {cite:nafh-tib-maqqari p.171-172}
+Selat ini adalah jalur maritim antara Andalusia dan barat. Gibraltar dinamai menurut Tariq ibn Ziyad karena ia mendarat di sana pada hari Sabtu di Sha'ban tahun 92 H. Masyarakat biasa menyebutnya Gunung Kemenangan. {cite:nafh-tib-maqqari p.171-172}
 
-## The account of Alexander
-Al-Maqqari reports that some historians said Alexander ordered engineers to weigh the surface of the Atlantic and the Syrian Sea, and they found the Atlantic slightly higher. He dug between Tangier and al-Andalus and built two quays between them, six miles apart, and then let the water in between, so it entered the Syrian Sea. The people of the two islands call the quay that lies by the land of al-Andalus the causeway. {cite:nafh-tib-maqqari p.171-172}
+## Novel Alexander
+Al-Maqri menyebutkan bahwa beberapa sejarawan mengatakan Alexander memerintahkan insinyur untuk menimbang permukaan Atlantik dan Laut Suriah, dan menemukan Atlantik sedikit lebih tinggi. Ia menggali antara Tangier dan al-Andalus, membangun dua dermaga dengan jarak enam mil, lalu meninggalkan air di antara keduanya untuk masuk ke Laut Suriah. Penduduk kedua pulau menyebut dermaga yang terletak di sebelah tanah al-Andalus sebagai jembatan. {cite:nafh-tib-maqqari p.171-172}
 
-This is the account of the historians as al-Maqqari gives it. The museum does not vouch for its truth.
+Ini adalah narasi sejarawan yang disampaikan oleh Al-Maqri. Museum tidak membuktikan hal ini.

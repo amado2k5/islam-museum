@@ -2,12 +2,13 @@
 id: place/al-ukhdud
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/al-ukhdud.md}
 ---
 ## Overview
-al-Ukhdud: the trench dug for the People of the Trench mentioned in the Holy Qur'an. According to Ibn Fadl Allah al-Umari, it is in [[place/najran|Najran]] in Yemen. {cite:umari-masalik-1924 p.232}
+Al-Akhdud: parit yang digali untuk parit yang disebutkan dalam Al-Qur'an. Menurut Ibn Fazlullah Al-Omari, parit ini berada di [[place/najran|Najran]] Di Yaman. {cite:umari-masalik-1924 p.232}
 
-It is connected with [[event/massacre-of-najran|the massacre of Najran]], being the site of the trench. {cite:umari-masalik-1924 p.232}
+terkait dengan [[event/massacre-of-najran|Pembantaian Najran]], karena ini adalah lokasi parit. {cite:umari-masalik-1924 p.232}
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Anagrana/Negram» (Pleiades no. 39286), classed as ruin and settlement, with activity attested from 30 BCE to 2099 CE. Recorded names include «Anagrana», «Negram» and «Negrana». It describes the place as a large archaeological site in the Najran oasis of present-day Saudi Arabia, known as al-Ukhdud. {cite:pleiades 39286}
+Pernyataan tersebut, daftar terbuka situs kuno, mencantumkan situs ini dengan judul 'Anagrana/Nigram' (Pleiades No. 39286), diklasifikasikan sebagai reruntuhan dan pemukiman, mendokumentasikan aktivitas dari tahun 30 SM hingga 2099 M. Nama-nama yang terdaftar meliputi 'Anagrana,' 'Nigram,' dan 'Nagrana.' Situs ini digambarkan sebagai situs arkeologi besar di Oasis Najran di wilayah Arab Saudi saat ini, yang dikenal sebagai Okhdood. {cite:pleiades 39286}

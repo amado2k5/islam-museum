@@ -1,14 +1,15 @@
 ---
 id: place/anapa
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/anapa.md}
 ---
 ## Overview
-Anapa was a fortress on the Black Sea, on the Bugur river about 40 km south-west of the Kuban estuary. French engineers built it for Sultan Abd al-Hamid I in 1781. {cite:encyclopaedia-of-islam-2 vol. 1 p. 504}
+Anapa adalah sebuah benteng di Laut Hitam, di Sungai Bogor, sekitar 40 kilometer barat daya muara Sungai Kuban. Benteng ini dibangun oleh insinyur Prancis untuk Sultan Abdul Hamid I pada tahun 1781. {cite:encyclopaedia-of-islam-2 vol. 1 p. 504}
 
-## Changes of hands
-The Russians attacked it without success in 1787 and 1790, and General Gudovich stormed it in 1791. The treaty of Yassy (1791, as the entry dates it) returned it to Turkey; the Russians took it again in 1808, and it went back to Turkey in 1812. In 1828 Admiral Greig and Prince Menshikov blockaded it, and the treaty of Adrianople (1829, article 4) ceded it to Russia. {cite:encyclopaedia-of-islam-2 vol. 1 p. 504}
+## Peredaran di antara negara-negara
+Rusia menyerangnya tanpa hasil pada tahun 1787 dan 1790, dan Jenderal Gudovich menyerbu pada tahun 1791. Perjanjian Iași (1791 M, sebagaimana tercatat dalam ensiklopedia) mengembalikannya ke Turki; kemudian Rusia merebutnya pada tahun 1808, dan kembali ke Turki pada tahun 1812. Pada tahun 1828, wilayah ini dikepung oleh Laksamana Greig dan Pangeran Menshikov, dan Perjanjian Edirne (1829, Pasal IV) memberikannya kepada Rusia. {cite:encyclopaedia-of-islam-2 vol. 1 p. 504}
 
-## Russian and Soviet Anapa
-A town was built at Anapa in 1846. In the Crimean War the Russians blew up the fortress and reoccupied it in 1856. In 1860 its inhabitants were moved to Temryuk. In recent decades it was used as a beach and rest home for children, and it was destroyed by enemy action in 1942-43. {cite:encyclopaedia-of-islam-2 vol. 1 p. 504}
+## Anapa Rusia dan Soviet
+Sebuah kota dibangun di Anapa pada tahun 1846. Selama Perang Krimea, kota ini dihancurkan oleh Rusia, lalu diduduki kembali pada tahun 1856. Penduduknya dipindahkan ke Tamrouk pada tahun 1860. Dalam beberapa dekade terakhir, kota ini menjadi resor musim panas dan resor anak-anak, namun dihancurkan oleh pasukan musuh pada tahun 1942–1943. {cite:encyclopaedia-of-islam-2 vol. 1 p. 504}

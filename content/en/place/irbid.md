@@ -2,10 +2,11 @@
 id: place/irbid
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/irbid.md}
 ---
 ## Overview
-Irbid is a city in Jordan, recorded by the German Archaeological Institute as a populated place, with the name «Arbēla» among its names. {cite:idai-gazetteer 2281649}
+Irbid adalah sebuah kota di Yordania, terdaftar oleh Institut Arkeologi Jerman sebagai tempat berpenduduk, dan pernah dinamai 'Arbella' di antara namanya. {cite:idai-gazetteer 2281649}
 
 ## In the iDAI.gazetteer
-The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2281649 with the preferred name «Irbid» (German), classed as a populated place, with a parent place above it in the hierarchy. Among the names it records are «إربد» (Arabic), «Arbēla», «İrbid» (Turkish) and «Ирбид» (Russian), and it links the place to GeoNames no. 248946 and Pleiades no. 678028. {cite:idai-gazetteer 2281649}
+iDAI.gazetteer, yang berafiliasi dengan Institut Antik Jerman, mencantumkan tempat ini dengan nomor 2281649 dengan nama pilihan 'Irbid' (dalam bahasa Jerman), diklasifikasikan sebagai tempat berpenduduk, dengan tempat induk di atasnya dalam hierarki. Di antara nama-nama yang tercatat oleh 'Irbid' (dalam bahasa Arab) adalah 'Arbla', 'Irbid' (dalam bahasa Turki), dan 'Ирбид' (dalam bahasa Rusia), yang menghubungkan tempat ini dengan nomor geome 248946 dan angka Thuraya 678028. {cite:idai-gazetteer 2281649}

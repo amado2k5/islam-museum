@@ -1,17 +1,18 @@
 ---
 id: place/ayas
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ayas.md}
 ---
 
-## Name and place
-Ayas, today Yumurtalık, is a town on the coast of Cilicia, on the western shore of the Gulf of Iskenderun, east of the mouth of the river Ceyhan (the Pyramos). It is the capital of the nahiye of Yumurtalık in the kaza of Ceyhan, in the vilayet of Seyhan (Adana). In antiquity it was known as Aigai. Italian seamen and merchants of the Middle Ages knew it as Ajazzo or Lajazzo. {cite:encyclopaedia-of-islam-2 vol. 1 p. 827}
+## Nama dan Lokasi
+Ayas, yang sekarang disebut Yemurtlak, adalah sebuah kota di pesisir Kilikia, di pantai barat Teluk Iskenderuna, di sebelah timur muara Sungai Cihan (Pyramus). Kota ini merupakan ibu kota distrik Yemurtlik di distrik Ceyhan, di provinsi Ceyhan (Adana). Pada zaman kuno, kota ini dikenal sebagai Aygay. Pada Abad Pertengahan, kota ini dikenal oleh para pelaut dan pedagang Italia sebagai Agazo atau Lagazo. {cite:encyclopaedia-of-islam-2 vol. 1 p. 827}
 
-## The harbour and the trade routes
-The harbour of Ayas, then part of the Christian principality of Little Armenia, became important only in the second half of the thirteenth century. With the withdrawal of the Franks from the Crusader lands on the eastern shores of the Mediterranean, and the silting up of the harbour of [[place/tarsus|Tarsus]], the whole trade between the West and the Orient was concentrated in this harbour. It was linked by good overland routes with Syria and Mesopotamia, and with Iran through eastern Anatolia. Marco Polo set out from here on his overland journey through Asia in 1271. At the end of the fourteenth century the Florentine merchant Pegolotti described the caravan route to Tabriz that began here. Ayas was the seat of a Venetian bailo. {cite:encyclopaedia-of-islam-2 vol. 1 p. 827}
+## Pelabuhan dan rute perdagangan
+Pelabuhan Iași, yang merupakan bagian dari Kepangeranan Kristen Armenia Kecil, baru menjadi penting pada paruh kedua abad ketiga belas. Dengan penarikannya bangsa Frank dari wilayah Tentara Salib di pantai timur Mediterania, pelabuhan tersebut ditutup [[place/tarsus|Tarsus]], semua perdagangan Barat dengan Timur terkonsentrasi di pelabuhan ini. Pelabuhan ini terhubung melalui jalur darat yang baik ke Suriah dan Mesopotamia, serta ke Iran melalui Anatolia timur. Dari sini, Marco Polo memulai perjalanan daratnya melintasi Asia pada tahun 1271 M. Pada akhir abad keempat belas, pedagang Florentine Pegulotti menggambarkan rute karavan ke Tabriz, yang dimulai di sini. Iaas adalah tempat tinggal konsul Venesia bernama 'Baileu.' {cite:encyclopaedia-of-islam-2 vol. 1 p. 827}
 
-## Conquest and decline
-The town was plundered by Muslim armies in 665/1266 and 674/1275, and was conquered in 722/1322; it was rebuilt by the Christians after the peace treaty of 1325. It finally fell to the [[polity/mamluk-sultanate|Egyptian Mamluks]] in 748/1347. It then began to decline, and the process was accelerated by sedimentation that broadened the mouth of the Ceyhan, until the whole area around Ayas became a fever-infested swamp. It was still mentioned in 1400 as the administrative centre of the province of Aleppo. After the Ottoman conquest of the Mamluk Empire it became a kaza in the eyalet of Adana. Today Ayas (Yumurtalık) is an impoverished coastal town with many ruins. {cite:encyclopaedia-of-islam-2 vol. 1 p. 827-828}
+## Penaklukan dan Mundur
+Tentara Islam menjarah kota ini pada tahun 665 H/1266 M dan 674 H/1275 M, dan dibuka pada 722 H/1322 M. Orang Kristen membangunnya kembali setelah perjanjian damai pada tahun 1325 M. Akhirnya, kota ini jatuh ke tangan [[polity/mamluk-sultanate|Mamluk Mesir]] Pada tahun 748 H / 1347 M. Sejak saat itu, wilayah ini mulai menurun, dan penurunan semakin cepat karena sedimentasi melebarkan muara Sungai Cihan, hingga seluruh wilayah sekitar Ayas menjadi rawa di mana demam menyebar. Namun demikian, tahun 1400 M dikenang sebagai pusat administratif provinsi Aleppo. Setelah penaklukan Ottoman atas negara Mamluk, wilayah ini menjadi distrik di provinsi Adana. Saat ini, Ayas (Yamurtlak) adalah kota pesisir miskin dengan banyak reruntuhan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 827-828}
 
-The entry's bibliography cites Dimashqi, Abu al-Fida's Taqwim, al-Qalqashandi, W. Heyd's Geschichte des Levantehandels, Cuinet's La Turquie d'Asie and Besim Darkot's article in the Islam Ansiklopedisi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 828}
+Daftar referensi untuk materi ini bergantung pada Al-Dimashqi, Abu al-Fida dalam kalender, Al-Qalqashandi, buku Heinrich Heid tentang perdagangan Levant, Quinnipi, dan artikel Bisem Darkot di Ensiklopedia Islam Turki. {cite:encyclopaedia-of-islam-2 vol. 1 p. 828}
