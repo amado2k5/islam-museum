@@ -2,12 +2,26 @@
 id: object/qindil-izniq-cle-1
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-object-16
-  source: content/en/object/qindil-izniq-cle-1.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/object/qindil-izniq-cle-1.md}
 ---
-## Vue d’ensemble
-Une lampe de mosquée en céramique d’Iznik ; 1585–1595, Iznik ottomane. Au Cleveland Museum of Art. {cite:cleveland-open-access}
+## Vue d'ensemble
+Lampe de mosquée en fritte avec motif sous émail, d'Iznik, Turquie, période ottomane (1299–1922), datée « 1585–95 » ; conservée au Cleveland Museum of Art sous l'acquisition 1944.236 {cite:cleveland-open-access}.
+
+## Description
+Le registre du musée intitule l'œuvre « Lampe de mosquée », datée de « 1585–95 » {cite:cleveland-open-access}.
+
+Elle attribue l'œuvre à « Turquie, Iznik, période ottomane (1299–1922) » ; la technique est « Fritware avec motif sous-glaçé » {cite:cleveland-open-access}.
+
+Les mesures sont enregistrées comme suit : « Au total : 28,4 x 19,5 cm (11 3/16 x 7 11/16 in.) ; Diamètre du rebord : 17 cm (6 11/16 in.) » {cite:cleveland-open-access}.
+
+La description du musée explique que les lampes de mosquée fonctionnaient généralement comme un abat-jour contenant une lampe à huile ; qu'en raison de l'opacité de cette lampe ottomane, sa fonction principale n'était probablement pas l'éclairage, mais qu'elle était suspendue à des chaînes dans une mosquée ou un mausolée pour renforcer la beauté de l'espace. Elle est décorée d'œillets rouges vifs et de jacinthes bleus, avec des éléments floraux et végétaux supplémentaires ; les boucles turquoises servaient à être suspendues au plafond ; et des lampes comme celle-ci pouvaient aussi être utilisées comme dispositifs acoustiques, adoucissant l'écho de la prière et des discussions dans les salles de la mosquée {cite:cleveland-open-access}.
+
+## Contexte
+La ligne de crédit indique « Achat auprès du J. H. Wade Fund » {cite:cleveland-open-access}. La provenance liste les galeries Heeramaneck, New York, NY, vendues au Cleveland Museum of Art {cite:cleveland-open-access}.
+
+## Notes de conservation
+- Source : le registre en libre accès du musée pour œuvres d'art 1944.236 via son API.
+- Les lectures fonctionnelles — décoratives plutôt que éclairantes, et le rôle acoustique possible — sont celles du musée, entourées de « probable » et de « possible » ; la prose conserve ces haies.
+- Cette pièce est la sœur de l'objet/qindil-izniq-cle-2 (1944.287) du même musée, même attribution et date ; deux accessions distinctes, non fusionnées.
