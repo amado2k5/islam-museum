@@ -2,14 +2,15 @@
 id: concept/ilaj-al-shaqiqa
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/ilaj-al-shaqiqa.md}
 ---
 
 ## علاج کا اصول
-اس کا علاج خون کا استفراغ ہے جیسا بیضہ وغیرہ میں سکھایا گیا، پھر اسہال اور جذب، ہر ایک اپنے اندازے سے جیسا القانون میں مقرر ہوا {cite:canon-ibn-sina-print-v2 p.74} اور جب باری والا ہو تو واجب ہے کہ بدن صاف کیا جائے اور صفائی کے بعد مزاج بدلا جائے؛ اور اگر مادہ گرم ہو تو ٹھنڈک پہنچانے والی چیزیں استعمال ہوں {cite:canon-ibn-sina-print-v2 p.74} {cite:canon-ibn-sina-print-v2 p.75}۔
+ان کا علاج خون کی نکاسی ہے جیسا کہ بڈے اور باقی کے لیے جانا جاتا ہے، جس کے بعد صفائی اور واپسی کی جاتی ہے، ہر ایک اپنی قانون میں بیان کردہ پیمائش کے مطابق {cite:canon-ibn-sina-print-v2 p.74} فٹ میں داخل ہوتے وقت، جسم کو صاف کرنا اور صفائی کے بعد موڈ تبدیل کرنا ضروری ہے؛ اگر ڈرائیور گرم ہو تو کولنگ کے طریقے استعمال کریں {cite:canon-ibn-sina-print-v2 p.74} {cite:canon-ibn-sina-print-v2 p.75}
 
-## پرانی قسم
-رہی پرانی قسم جس کی مدت لمبی ہو جائے تو وہ ہر حال میں ٹھنڈی ہے، اور اسے تحلیل اور قوت سے گرم کرنے والی چیز کی حاجت ہے {cite:canon-ibn-sina-print-v2 p.75}۔
+## پرانا ٹائپ
+جہاں تک پرانے طرز کی قسم کا تعلق ہے، وہ ہر صورت میں سرد ہوتی ہے اور اسے پگھلا کر مضبوط گرم کرنا پڑتا ہے {cite:canon-ibn-sina-print-v2 p.75}
 
 ## نوٹ
-یہاں نسخے، مقداریں، دواؤں اور پودوں کے نام، رگوں کے نام، فصد، حجامت اور داغنے کے مقامات، استعمال کے طریقے، اور وہ آزمودہ علاج جو وہ بعض متقدمین سے منسوب کرتا ہے، نقل نہیں کیے گئے۔ {cite:canon-ibn-sina-print-v2 p.74} {cite:canon-ibn-sina-print-v2 p.75}
+نسخے، مقدار، ادویات اور پودوں کے نام، کورٹیکوسٹیرائڈ نکالنے کی رگوں کے نام اور مقامات، کپنگ اور گردے کے طریقہ کار، درخواست کے طریقے، اور کچھ سابقہ ڈاکٹروں سے منسوب علاج یہاں فراہم نہیں کیے گئے۔ {cite:canon-ibn-sina-print-v2 p.74} {cite:canon-ibn-sina-print-v2 p.75}
