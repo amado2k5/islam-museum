@@ -2,17 +2,12 @@
 id: building/gazi-kasim-pasha-mosque-osijek
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023, printed pp. 312-313"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/gazi-kasim-pasha-mosque-osijek.md}
 ---
 ## Overview
-Osijek lies in the Slavonia region of Croatia on the road to Buda; its castle, taken in 1526 on the way to Mohács, stayed under Ottoman rule for 170 years and became an important trading centre. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 312} Gazi Kasım Pasha, superintendent of the castle's building, raised a mosque bearing his name in its middle fortress (today Križanić Square), with a fountain and his tomb beside it. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 312} Evliya Çelebi describes it as unmatched in Buda, Eger, Kanizsa, Belgrade or Timişoara: lead-roofed, a hundred feet long and wide, with a portico of seven domes on six white marble columns and a tall, finely made minaret; the chronogram ending its inscription gives AH 966. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 312}
+Osijek terletak di wilayah Slavonia, Kroasia, di jalan Bodin. Kastil ini dibuka pada tahun 1526 di jalan menuju Mohács, dan berada di bawah kekuasaan Ottoman selama 170 tahun, menjadi pusat perdagangan penting. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 312} Pembangunnya, Gazi Qasim Pasha, membangun sebuah masjid atas namanya di benteng tengahnya (sekarang Lapangan Kriganich), di samping sebuah sabil dan mausoleumnya. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 312} Oliya Jalabi menggambarkannya sebagai tak tertandingi di Boudin, Egre, Kanje, Beograd, dan Mishvar, ditutupi timbal, berukuran seratus kaki panjang dan lebar, dengan tujuh kubah di atas enam kolom marmer putih di arcade-nya, dan menara tersebut tinggi dan indah; prasasti terakhir unta ini diperkirakan berukuran 966 H. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 312}
 
-## Its fate
-Kasım Pasha also built a mosque at Pécs in Hungary on the same plan — a square single-domed prayer hall with a seven-domed portico — and both were turned into churches by the Jesuits. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 312} A plan of 1688 gives the Osijek prayer hall as 25 by 25 metres. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 313} It became a church after 1687 and in 1734 was entirely pulled down for the baroque Catholic church of St Michael, completed in 1768; excavations in the square before it found the foundations of Kasım Pasha's octagonal tomb west of the mosque. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 313}
+## Nasibnya
+Qasim Pasha memiliki masjid lain di Pisz, Hungaria, di tempat yang sama: sebuah tempat suci persegi dengan satu kubah dan portiko dengan tujuh kubah, keduanya diubah menjadi gereja oleh para Jesuit. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 312} Menurut rencana tahun 1688, kampus Masjid Osijek memiliki panjang 25 × 25 meter. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 313} Setelah tahun 1687, gereja ini menjadi gereja, dan pada tahun 1734 dihancurkan sepenuhnya untuk menggantikan Gereja Katolik Barok Santo Mikhael, yang selesai dibangun pada tahun 1768. Penggalian di depannya mengungkapkan fondasi makam oktagonal Qasim Pasha di sebelah barat masjid. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 313}

@@ -2,14 +2,15 @@
 id: building/cinili-mosque-istanbul
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/cinili-mosque-istanbul.md}
 ---
 
-## Overview
-Çinili Cami, the "Tiled Mosque", is in Üsküdar about 500 metres east of Atik Valide Camii; a small mosque complex built in 1640 by the valide sultan Kösem, mother of the sultans Murat IV and Ibrahim {cite:freely-ottoman-architecture-2011 p.344}.
+## Ringkasan
+Masjid Çinili (Masjid Makhzafi) di Üsküdar terletak sekitar 500 meter di sebelah timur masjid kuno milik ayahnya; sebuah perguruan tinggi kecil yang dibangun oleh ibu Sultana Kusem, ibu dari dua sultan Murad IV dan Ibrahim pada tahun 1640 M {cite:freely-ottoman-architecture-2011 p.344}.
 
-## Architecture
-The precinct opens into a delightful garden of flowers and varied trees with a quaint şadırvan; the small mosque is of the simple type — a square room under a dome — ringed on three sides by a later picturesque porch with a steep penthouse roof on small marble columns, and its minaret is baroque, its şerefe corbelled with folded-back acanthus leaves {cite:freely-ottoman-architecture-2011 pp.344-345}.
+## Arsitektur
+Pengunjung memasuki sebuah tempat suci dengan kebun pohon yang mekar dan sebuah shadrouan yang menawan dengan langit-langit tinggi; masjid ini kecil, tipe sederhana: sebuah ruangan persegi yang di atasnya terdapat kubah, dikelilingi oleh koridor di tiga sisi diikuti oleh atap miring tajam di atas kolom marmer kecil, dan menara bergaya Barok dengan balkon dengan frieze yang terbuat dari daun acanthus yang dibungkus {cite:freely-ottoman-architecture-2011 pp.344-345}.
 
-## Tilework
-Tiles cover the west façade and the whole interior — hence the name (çinili, tiled); though later than the best Iznik period, which ended by 1620, they remain beautiful in design, limited to pale blue and turquoise on a white ground or white lettering on dark blue, while the white-marble mimber has its carved decoration picked out in gold, red and green {cite:freely-ottoman-architecture-2011 p.345}. At the apex of the külliye's triangular plot stands the darülhadis, and there is a handsome large mektep with a çeşme {cite:freely-ottoman-architecture-2011 pp.345-346}.
+## Keramik
+Keramik menutupi fasad barat dan seluruh interior, sehingga nama masjid ini (Chenili, berarti 'Pembuat Tembikar'); meskipun tertinggal dari fase keramik terbaik yang berakhir sekitar tahun 1620 M, masjid ini dirancang dengan indah dengan warna yang terbatas pada biru pucat dan turquoise di lantai putih dan kadang tulisan putih di atas navy; mimbar terbuat dari marmer putih dengan tulisan yang dihiasi emas, merah, dan hijau {cite:freely-ottoman-architecture-2011 p.345}. Di puncak lahan segitiga tempat perguruan tinggi berdiri terdapat Rumah Hadis, terdapat kantor besar yang indah dengan air mancur {cite:freely-ottoman-architecture-2011 pp.345-346}.

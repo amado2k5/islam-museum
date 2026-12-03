@@ -2,31 +2,32 @@
 id: building/eyup-sultan-mosque
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/eyup-sultan-mosque.md}
 ---
 
-## Summary
-The shrine of Eyüp on the upper reaches of the Golden Horn is the holiest Muslim site in Istanbul — after Mecca and Medina, in the source author's words, the third most sacred place of pilgrimage in the Islamic world {cite:freely-ottoman-architecture-2011 p.125}. Five years after the Conquest Fatih built a külliye around the discovered grave, comprising the türbe, a mosque, medrese, han, hamam, imaret and market {cite:freely-ottoman-architecture-2011 p.126}.
+## Ringkasan
+Makam Ayyub pada puncak Abad Keemasan adalah situs Islam paling suci di Istanbul dan merupakan ziarah ketiga setelah Mekah dan Madinah menurut penulis sumber tersebut {cite:freely-ottoman-architecture-2011 p.125}. Lima tahun setelah penaklukan, sang penakluk mendirikan sebuah perguruan tinggi di sekitar lokasi makam yang mencakup makam, masjid, sekolah, khana, pemandian air, bangunan, dan pasar {cite:freely-ottoman-architecture-2011 p.126}.
 
-## The sword of the sultans
-Here the Ottoman sultans were girded with the sword of their ancestor Osman Gazi on accession — a ceremony equivalent to coronation first performed for Beyazit II in 1481 {cite:freely-ottoman-architecture-2011 p.126}. By the end of the eighteenth century the mosque had fallen into ruins, perhaps in the 1766 earthquake; in 1798 Selim III had the remains torn down and the present mosque, finished in 1800, erected — only the minarets, a gift of Ahmet III, survive from the older building {cite:freely-ottoman-architecture-2011 p.126}.
+## Pedang Para Sultan
+Di sini, para sultan Ottoman mengayunkan pedang kakek mereka Osman Ghazi saat naik takhta. Upacara penobatan pertama kali diadakan untuk Bayezid II pada tahun 1481 M. {cite:freely-ottoman-architecture-2011 p.126}. Pada akhir abad kedelapan belas, masjid ini hancur—kemungkinan saat gempa bumi tahun 1766—sehingga sisanya dihancurkan pada tahun 1798 selama masa pemerintahan Selim III, dan masjid yang sekarang dibangun dan selesai pada tahun 1800 M; hanya dua menara yang tersisa dari menara lama yang merupakan hadiah dari Ahmed III. {cite:freely-ottoman-architecture-2011 p.126}.
 
-## Courtyard and türbe
-The approach passes through an irregular outer courtyard with two undulating baroque gateways, aged plane trees and pampered pigeons, then an inner courtyard ringed on three sides by an unusually tall colonnade {cite:freely-ottoman-architecture-2011 p.126-127}. The mosque is an octagon inscribed in a rectangle, with baroque decoration and pale honey-coloured stone {cite:freely-ottoman-architecture-2011 p.127}. A wall opposite, sheathed in tile panels of many periods, gives onto the vestibule of Eyüp's octagonal türbe, itself clad in the best İznik tiles and visible through an ornate grille {cite:freely-ottoman-architecture-2011 p.127}. Of the hamam, the soğukluk and hararet survive in use; a fine panel of 24 İznik tiles of c.1570 from this hamam is in the Victoria and Albert Museum {cite:freely-ottoman-architecture-2011 p.127}. Around the mosque lies a veritable suburb of the dead with grandee türbes and a vast hillside graveyard crowned by the café made famous by Pierre Loti {cite:freely-ottoman-architecture-2011 p.128}.
+## Teras dan tanah
+Seseorang mencapai masjid dan tanah melalui halaman luar yang tidak beraturan dengan dua gerbang barok, sebuah dolp, dan bayangan sebuah dil antik; kemudian halaman dalam yang dikelilingi di tiga sisi oleh portiko tinggi yang megah. {cite:freely-ottoman-architecture-2011 p.126-127}. Masjid ini berbentuk segi delapan di dalam persegi panjang yang dihiasi dengan dekorasi Barok dan batu berwarna madu. {cite:freely-ottoman-architecture-2011 p.127}. Dinding di seberang masjid ditutupi panel ubin dari berbagai era, dengan pintu menuju makam segi delapan Ayyub, yang ditutupi ubin Iznik terbaik; tanahnya terlihat melalui jendela yang dihias tanpa masuk {cite:freely-ottoman-architecture-2011 p.127}. Sebuah kubah dari Suqluq bekas dan pemanas air masih tersisa, dengan kubah awal. Di Museum Victoria dan Albert, ditemukan sebuah lempengan berisi 24 ubin Iznik sekitar 1570 meter dari pemandian ini. {cite:freely-ottoman-architecture-2011 p.127}. Di sekitar masjid terdapat 'Dead Suburb' yang terdiri dari tokoh-tokoh abad ke-16, dan sebuah pemakaman besar di bukit yang di puncaknya terdapat Pierre Loti Café {cite:freely-ottoman-architecture-2011 p.128}.
 
 ## For young visitors
-An old Companion who defended Constantinople rests here — around his grave grew the mosque where every new sultan received the empire's sword.
+Di sini terbaring seorang teman lama yang membela Konstantinopel — dan sebuah masjid dibangun di sekitar makamnya di mana para sultan kini menerima pedang kekaisaran.
 
 ## Curatorial notes
-- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 125–128 (Tomb and Shrine of Eyüp).
-- Prior short prose resting on Wikidata alone replaced in this batch; the tomb-discovery story is Evliya Çelebi's as told by Freely, summarised rather than repeated.
-- The card's 1458 date comes from Wikidata; Freely dates the külliye to 'five years after the Conquest'.
+- المصدر المقروء: Freely, Sejarah Arsitektur Ottoman (2011)، ص125-128 (Makam dan Kuil Eyüp).
+- Prosa pendek sebelumnya yang hanya berdasarkan Wikidata digantikan dalam kumpulan ini oleh novel The Discovery of the Grave karya Iulia Çelebi karya Freilly (yang umumnya hanya dikutip dalam prosa).
+- Tanggal 1458 M tercantum di kartu Wikidata dan tidak didokumentasikan oleh sumber yang dapat dibaca; Freilly mencatat perguruan tinggi ini "lima tahun setelah penaklukan."
 
 ## For Sprouts
-A beautiful mosque in Istanbul built in honor of the noble companion Abu Ayyub al-Ansari, who hosted the Prophet in Medina.
+Sebuah masjid indah di Istanbul, dibangun untuk menghormati sahabat mulia Abu Ayyub al-Ansari, yang menjamu Nabi di rumahnya di Madinah.
 
 ## For Explorers
-The Eyüp Sultan Mosque is situated at the Golden Horn in Istanbul, considered one of the most venerated sanctuaries of the Ottoman realm. Built adjacent to the tomb of the companion Abu Ayyub al-Ansari, Ottoman sultans visited it upon their accession to gird the sword of Osman in a solemn ceremony of justice and service.
+Masjid Eyüp Sultan terletak di pintu masuk Teluk Tanduk Emas di Istanbul dan dianggap sebagai salah satu tempat paling suci di antara bangsa Ottoman. Masjid ini dibangun di sebelah makam sahabat bangsawan Abu Ayyub al-Ansari, dan para sultan Kekaisaran Ottoman biasa mengunjunginya ketika mereka mengambil alih kekuasaan untuk mengenakan pedang Osman dalam prosesi megah yang melambangkan keadilan dan tanggung jawab.
 
 ## For Scholars
-A historic imperial mosque complex and pilgrimage shrine located near the Golden Horn in Istanbul. Established in 863 AH (1458 CE) by Sultan Mehmed II following the discovery of the burial site of the venerable companion Abu Ayyub al-Ansari (Khalid ibn Zayd), who died during the early Umayyad expedition in 52 AH. The complex encompasses a mosque, mausoleum, madrasa, soup kitchen, and cemetery, completely rebuilt in classical Ottoman Baroque style under Sultan Selim III in 1800 CE. It held supreme ceremonial significance as the site where new Ottoman sultans were girded with the Sword of Osman.
+Kompleks keagamaan dan masjid agung bersejarah yang terletak di distrik Ayub pada puncak Abad Keemasan di Istanbul. Masjid ini didirikan setelah penaklukan Konstantinopel pada tahun 863 H (1458 M) atas perintah Sultan Mehmed Sang Penakluk, mengikuti lokasi makam sahabat Abu Ayyub al-Ansari Khalid ibn Zayd, yang meninggal di bawah tembok kota pada tahun 52 H. Kompleks ini mencakup masjid, mausoleum, sekolah, dapur amal, dan pemandian air, dan pembangunannya sepenuhnya diperbarui pada masa pemerintahan Sultan Selim III pada akhir abad kedelapan belas. Masjid ini memiliki status spiritual dan resmi yang tinggi; masjid ini menjadi panggung untuk upacara 'mencabut pedang' bagi setiap sultan Ottoman baru, mencerminkan transfer kekuasaan melalui legitimasi agama yang terkait dengan para sahabat bangsawan.

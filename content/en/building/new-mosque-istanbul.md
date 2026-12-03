@@ -2,19 +2,20 @@
 id: building/new-mosque-istanbul
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/new-mosque-istanbul.md}
 ---
-## Overview
-The Yeni Cami is a mosque in [[place/istanbul|Istanbul]]. Wikidata dates its construction to 1597 CE. {cite:wikidata}
+## Ringkasan
+Masjid Yeni di [[place/istanbul|Istanbul]]. Wikidata mencatat pembangunannya pada tahun 1597 M. {cite:wikidata}
 
-## What needs a source
-The date rests on one source and needs an additional one. The history of the mosque and its builder need an additional source.
+## Apa yang membutuhkan sumber
+Tanggal berasal dari satu sumber tunggal, dan diperlukan sumber tambahan. Sejarah masjid dan pembangunnya memerlukan sumber tambahan.
 
 ## For Sprouts
-The New Mosque is a grand mosque overlooking the waterfront in Istanbul, where birds gather and sunlight fills its prayer hall.
+Masjid Yeni adalah masjid luas yang menghadap ke pantai di Istanbul, dikelilingi oleh burung dan disinari sinar matahari yang indah.
 
 ## For Explorers
-The New Mosque (Yeni Cami) is situated in the bustling Eminönü waterfront district of Istanbul along the Golden Horn. Its construction spanned decades, completed under the patronage of Valide Sultan Turhan Hatice in 1665 CE. It is celebrated for its waterside location, cascading domes, marble courtyard, and vibrant blue Iznik tilework.
+Masjid Yeni (masjid baru) terletak di distrik Eminönü yang hidup di tepi Tanduk Emas Istanbul. Pembangunannya berlangsung selama beberapa dekade dan diawasi oleh Sultan Tarcan Khadice pada tahun 1665. Masjid ini dikenal dengan lokasi maritimnya yang megah, kubah bertingkat, halaman luas yang dilapisi marmer, dan ubin keramik biru yang menutupi dinding interiornya.
 
 ## For Scholars
-An iconic Ottoman imperial mosque standing prominently at the Eminönü waterfront near the Spice Bazaar in Istanbul. Initiated in 1006 AH (1597 CE) by Safiye Sultan, mother of Mehmed III, construction was halted for over half a century until completed in 1074 AH (1663 CE) through the patronage of Turhan Hatice Sultan, mother of Mehmed IV. Exemplifying the classical Ottoman style with pyramidal cascading semi-domes around a central dome, the complex features twin minarets with six balconies and an interior adorned with brilliant turquoise and cobalt Iznik ceramic tiles.
+Sebuah Masjid Agung Ottoman yang terkenal terletak di distrik İmenönü, berseberangan dengan Tanduk Emas dan Pasar Rempah di Istanbul. Pembangunan dimulai pada tahun 1006 H (1597 M) atas perintah Safiye Sultan, ibu Sultan Mehmed III, oleh arsitek Davut Agha dan kemudian Ahmed Agha. Pembangunan terhenti selama beberapa dekade hingga Sultan Tarcan Khadica, ibu Sultan Mehmed IV, menyelesaikannya pada tahun 1074 H (1663 M). Bangunan ini merupakan mahakarya akhir dalam arsitektur klasik Ottoman, yang dibedakan oleh struktur piramida bertingkat yang terdiri dari kubah tengah yang dikelilingi oleh setengah kubah, dua menara menjulang dengan tiga balkon masing-masing, dan ubin İznik keramik mewah yang menghiasi aula doa dan kamar Sultan.

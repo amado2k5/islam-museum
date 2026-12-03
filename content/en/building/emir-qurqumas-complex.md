@@ -2,20 +2,15 @@
 id: building/emir-qurqumas-complex
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yeomans-islamic-cairo-2006, pp. 210, 213-217"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/emir-qurqumas-complex.md}
 ---
-## Overview
-The complex of the amir Qurqumas (1506-1507) in the [[place/eastern-cemetery-cairo|Eastern Cemetery]] was built beside the [[building/funerary-complex-of-sultan-inal|Inal complex]] out of admiration for it; it is larger, its central plan echoes Qaytbay's, and two-storey Sufi lodgings link the two. {cite:yeomans-islamic-cairo-2006 p.217}
+## Ringkasan
+Kompleks Pangeran Qarqamas (1506-1507 M) di [[place/eastern-cemetery-cairo|Pemakaman Timur]], dibangun di sebelah [[building/funerary-complex-of-sultan-inal|Kompleks Inal]] Jika dikagumi, bangunan ini lebih besar darinya, dan tata letak pusatnya menggemakan rencana Qaitbay, yang dihubungkan oleh kediaman Sufi dua lantai. {cite:yeomans-islamic-cairo-2006 p.217}
 
-## The building
-The trilobed muqarnas portal on the north-east is flanked by the minaret on the right and a [[concept/sabil-kuttab|sabil-kuttab]] on the left forming the eastern corner; the south-east front is finely proportioned, composed of the sabil-kuttab, the prayer hall and the projecting mausoleum. {cite:yeomans-islamic-cairo-2006 p.217} The minaret is taller than Inal's on a similar scheme, with lozenges on the second storey and an eight-pillared pavilion on the third; the dome sits on a scrolled zone of transition, with lozenges on its lower half and chevron bands above. {cite:yeomans-islamic-cairo-2006 p.217}
+## Konstruksi
+Gerbang dengan tutup muqarnas tiga di sisi timur laut, dikelilingi oleh menara di sebelah kanan dan [[concept/sabil-kuttab|Sebuah Jalan dan Sebuah Buku]] Di sebelah kiri terdapat sudut timur, dan fasad tenggara proporsional dengan air mancur, buku, aula doa, dan kubah yang menonjol. {cite:yeomans-islamic-cairo-2006 p.217} Menara ini lebih tinggi daripada Menara Inal dalam gaya dekorasinya, dengan berlian di lantai dua dan gausque dengan delapan kolom di lantai ketiga, serta kubah di area transisi yang dibungkus, dengan berlian di bagian bawah dan pita pecah di bagian atas. {cite:yeomans-islamic-cairo-2006 p.217}
 
-## Qurqumas's other tomb
-Yeomans notes another tomb of the amir Qurqumas (1511), first near the mosque of al-Hakim, moved in 1983 beside the Barsbay complex in the Eastern Cemetery and rebuilt without dome decoration. {cite:yeomans-islamic-cairo-2006 p.210} {cite:yeomans-islamic-cairo-2006 p.211}
+## Makam Lain di Qarqamas
+Yumanz menyebutkan bahwa makam lain Pangeran Qarqmas (1511 M) berada dekat Masjid Hakim, kemudian dipindahkan pada tahun 1983 ke kompleks Barsbay di pemakaman timur, dan dibangun kembali tanpa hiasan di kubahnya. {cite:yeomans-islamic-cairo-2006 p.210} {cite:yeomans-islamic-cairo-2006 p.211}

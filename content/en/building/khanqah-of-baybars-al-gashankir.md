@@ -2,24 +2,25 @@
 id: building/khanqah-of-baybars-al-gashankir
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/khanqah-of-baybars-al-gashankir.md}
 ---
-## Overview
-The Khanqah of Rukn al-Din Baybars al-Jashnakir in Cairo, within the Dar al-Wizara, faces the Dirb al-Asfar, the slaughter ground where the caliphs sacrificed animals {cite:khitat-maqrizi-1998 p.1065} {cite:khitat-maqrizi-1998 p.1200}.
+## Ringkasan
+Khanqahnya adalah Rukn al-Din Baybars al-Jashankir di Kairo, di dalam Rumah Kementerian, berseberangan dengan Jalan Kuning, altar tempat khalifah biasa mengorbankan korban. {cite:khitat-maqrizi-1998 p.1065} {cite:khitat-maqrizi-1998 p.1200}
 
-## Its neighbours
-Al-Maqrizi says that the Qaraqanshiyya madrasa and the Khanqah of Rukn al-Din Baybars were both part of the Dar al-Wizara, and that the lands beside the khanqah extended to Bab al-Jawaniyya {cite:khitat-maqrizi-1998 p.1065}.
+## Lingkungan
+Al-Maqrizi menyebutkan bahwa sekolah Qarasanqariyya dan khanqahnya merupakan bagian dari Rumah Kementerian, dan tetangga khanqah tersebut meluas hingga Bab al-Jawaniyah. {cite:khitat-maqrizi-1998 p.1065}
 
-He also says that the house of Amir Qazman and the house of the vizier Sanqur al-A'sar stood beside the khanqah {cite:khitat-maqrizi-1998 p.1065}.
+Perlu disebutkan bahwa rumah Pangeran Qazman dan rumah menteri kiri Sanqar terletak di sebelah khanqah. {cite:khitat-maqrizi-1998 p.1065}
 
-## The khanqah in Yeomans
-Yeomans notes that Salah al-Din founded Cairo's first khanqah, the Dar Sa'id al-Su'ada, of which nothing remains, so the oldest surviving [[concept/khanqah|khanqah]] in Cairo is that of [[person/baybars-al-jashankir|Baybars al-Jashankir]] (1307-1310) in the Jamaliyya district, on the site of the Fatimid Dar al-Wizara. {cite:yeomans-islamic-cairo-2006 p.148} {cite:yeomans-islamic-cairo-2006 p.149} A window in the tomb vestibule is said to have come from the Abbasid caliph's palace in Baghdad and been set in the Dar al-Wizara under the Fatimids. {cite:yeomans-islamic-cairo-2006 p.149} The complex comprised a tomb, khanqah, ribat, ablutions court, kitchen and shops; only the tomb and parts of the khanqah survive. {cite:yeomans-islamic-cairo-2006 p.149}
+## Khanqah di Yomanz
+Youmans menyebutkan bahwa Salah al-Din mendirikan khanqah pertama di Kairo, Rumah Said the Happy, dan tidak ada yang tersisa darinya, sehingga ia [[concept/khanqah|biara]] Tetap di Khanqah Kairo [[person/baybars-al-jashankir|Baybars al-Jashankir]] (1307-1310 M) di lingkungan Al-Jamaliya di lokasi Rumah Kementerian Fatimiyah. {cite:yeomans-islamic-cairo-2006 p.148} {cite:yeomans-islamic-cairo-2006 p.149} Di vestibul kubah, dikatakan sebuah jendela dibawa dari istana khalifah Abbasiyah di Baghdad dan dipasang di kementerian selama era Fatimiyah. {cite:yeomans-islamic-cairo-2006 p.149} Kompleks ini mencakup kubah, khanqah, tulang rusuk, area wudhu, dapur, dan toko-toko, yang hanya tersisa kubah dan sebagian khanqah. {cite:yeomans-islamic-cairo-2006 p.149}
 
-## The building
-The entrance, a large semicircular arch of cushion voussoirs, frames a marble recess with a muqarnas half-dome and bronze-clad doors; the minaret rises from a rectangular base through two cylindrical shafts to a ribbed dome, its first-storey muqarnas billowing out like a capital. {cite:yeomans-islamic-cairo-2006 p.149} Reused material from the Dar al-Wizara and other palaces was lavished on the mausoleum, with a black and white marble dado and a mihrab almost as large as Qalawun's, while the khanqah was built austerely as befits a Sufi house. {cite:yeomans-islamic-cairo-2006 p.149} The plan is cruciform with unequal iwans, the largest, the qibla iwan, serving as oratory, and cells in three tiers. {cite:yeomans-islamic-cairo-2006 p.149} {cite:yeomans-islamic-cairo-2006 p.150}
+## Konstruksi
+Pintu masuk dibanggang oleh lengkungan setengah lingkaran besar yang terbuat dari simbal empuk yang dibingkai apse marmer, tutup muqarnas, dan pintu berlapis perunggu; menara memiliki dasar persegi panjang dengan dua batang silinder dan kubah beralur, dengan muqarna di lantai pertama menonjol seperti mahkota. {cite:yeomans-islamic-cairo-2006 p.149} Bahan daur ulang dari Rumah Kementerian dan lainnya digunakan untuk kubah, termasuk zizar marmer hitam putih dan mihrab yang hampir setara dengan mihrab Qalawun, sementara khanqah dibangun dengan kesederhanaan yang layak untuk institusi Sufi. {cite:yeomans-islamic-cairo-2006 p.149} Denahnya berbentuk salib dengan iwan yang tidak rata, yang terbesar adalah shalat qibla iwan, dan khelawi di tiga lantai. {cite:yeomans-islamic-cairo-2006 p.149} {cite:yeomans-islamic-cairo-2006 p.150}
 
-## Endowment and residents
-The endowment deeds provide for a hundred resident bachelor Sufis and up to three hundred non-resident ones, married men among them, with a shaykh, two imams, repeaters, muezzins, an eye doctor, a cook and others; the ribat had a hundred members, thirty of them housed, needy Muslims with preference for the founder's freedmen and retired soldiers; the tomb had an imam and thirty-six Qur'an readers, and in its vestibule a shaykh taught thirty students hadith. {cite:yeomans-islamic-cairo-2006 p.150} Its most distinguished director was [[person/ibn-khaldun|Ibn Khaldun]], which Yeomans takes as evidence of how closely the Sufi orders were then integrated with orthodox teaching. {cite:yeomans-islamic-cairo-2006 p.150} {cite:yeomans-islamic-cairo-2006 p.151}
+## Dana Abadi dan Penduduk
+Dokumen wakaf menyebutkan bahwa khanqah dihuni oleh seratus bujangan sufi, dengan hingga tiga ratus non-residen, termasuk yang sudah menikah. Ada seorang sheikh, dua imam, dua penceramah, muezzin, seorang dokter mata, juru masak, dan lainnya; ribat ini memiliki seratus anggota, termasuk tiga puluh penduduk yang membutuhkan, termasuk pendiri yang telah dibebaskan dan tentara yang sudah pensiun; gelar ini memiliki seorang imam dan tiga puluh enam pembaca; dan di koridornya terdapat seorang sheikh yang mengajar tiga puluh murid hadis. {cite:yeomans-islamic-cairo-2006 p.150} Dia adalah yang paling terkenal pernah memimpin Sheriff [[person/ibn-khaldun|Ibn Khaldun]] Yomanz melihat ini sebagai bukti integrasi tarekat Sufi dengan pendidikan Sunni pada masa itu. {cite:yeomans-islamic-cairo-2006 p.150} {cite:yeomans-islamic-cairo-2006 p.151}
 
-## The tomb
-Baybars was buried in his tomb only after the amirs' persistent petitioning: after his execution he had been buried ignominiously in the Southern Cemetery; al-Nasir Muhammad grudgingly agreed, and removed Baybars's titles from the tiraz inscription on the khanqah's façade. {cite:yeomans-islamic-cairo-2006 p.149}
+## Makam
+Baybars tidak dimakamkan di kubahnya kecuali setelah desakan para pangeran. Ia dimakamkan dalam pemakaman yang memalukan di Qarafa, kemudian al-Nasir Muhammad dengan enggan menerimanya dan menghapus gelarnya dari pita gaya di fasad khanqah. {cite:yeomans-islamic-cairo-2006 p.149}

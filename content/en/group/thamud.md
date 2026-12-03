@@ -2,24 +2,25 @@
 id: group/thamud
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/thamud.md}
 ---
-## Overview
-Thamud are a people whom al-Mas'udi says descended from Thamud ibn Abir ibn Iram ibn Sam ibn Nuh. He counts them among the perished peoples who spoke Arabic, and says that the account of their prophet Salih is well known. {cite:muruj-al-dhahab p.449-450}
+## Ringkasan
+Thamud adalah sebuah bangsa yang disebut Al-Mas'udi sebagai keturunan Thamud ibn Abir ibn Iram ibn Shem ibn Nuh. Ia menghitung mereka sebagai salah satu yang berbicara bahasa Arab di antara bangsa-bangsa yang punah, dan ia mengatakan bahwa berita tentang nabi mereka sudah dikenal luas dan benar. {cite:muruj-al-dhahab p.449-450}
 
-## Their dwellings
-Thamud with their children and those who followed them travelled and settled al-Hijr, towards Wadi al-Qura between Syria and the Hijaz. {cite:muruj-al-dhahab p.449-450}
+## Posisi mereka
+Thamud, putranya, dan para pengikutnya berangkat ke Al-Hijr, menuju Lembah Desa antara Levant dan Hijaz. {cite:muruj-al-dhahab p.449-450}
 
-According to al-Baladhuri, Thamud settled al-Hijr between the Hijaz and Syria, and there they were destroyed. {cite:ansab-al-ashraf p.8}
+Menurut Al-Baladhuri, Thamud Hijr menetap di antara Hijaz dan Levant, dan mereka dihancurkan di sana. {cite:ansab-al-ashraf p.8}
 
-## The Prophet's passing their dwellings
-Al-Bukhari reports that the Prophet passed by al-Hijr, the dwellings of Thamud, on the expedition of Tabuk. He told the people not to enter the dwellings of those who wronged themselves except weeping, lest what befell them befall you. He covered his head with his cloak while he was on his mount. {cite:sahih-al-bukhari 3380} {cite:sahih-al-bukhari 3381}
+## Nabi melewati rumah mereka
+Al-Bukhari menceritakan bahwa Nabi melewati Hijr, tempat tinggal Thamud, selama Pertempuran Tabuk. Ia memerintahkan kepada umat untuk tidak masuk ke kediaman mereka yang bersalah kecuali menangis, takut apa yang menimpa mereka. Dia akan puas dengan jubahnya saat di atas bukit. {cite:sahih-al-bukhari 3380} {cite:sahih-al-bukhari 3381}
 
 ## For Sprouts
-Thamud was an ancient people who lived in northern Arabia in a land called al-Hijr, carving their houses into the rock. God sent them the prophet Salih; a few believed him, most denied him, and they perished. Their carved homes — Madain Salih — still stand today.
+Thamud adalah bangsa kuno yang tinggal di utara Hijaz di tanah bernama Al-Hijr dan mengukir rumah mereka di batu. Tuhan mengirim nabi mereka Salih kepada mereka, tetapi sedikit dari mereka yang percaya dan banyak yang berbohong, sehingga mereka meninggal. Sisa-sisa rumah mereka—Madain Saleh—masih berdiri hingga hari ini.
 
 ## For Explorers
-Thamud was an old Arabian people who lived in al-Hijr and the northern Hijaz, building homes carved into the rocky mountains known today as Madain Salih. The Qur'an recounts that God sent them Salih, one of their own, calling them to worship Him alone; the weak believed while the proud denied, and they hamstrung the she-camel given to them as a sign, so they were destroyed by a blast or a shaking in the tellings. Arab historians link Thamud with Iram and the Amaliq, and the sources recall their remains as known into the Prophet's time — the army of Tabuk passed their dwellings and was told not to enter the homes of the destroyed except in humility.
+Thamud adalah suku Arab kuno yang tinggal di Al-Hijr dan sekitarnya di Hijaz utara, dan mereka membangun rumah-rumah yang dipahat di pegunungan berbatu yang kini dikenal sebagai Madain Saleh. Al-Qur'an menceritakan bahwa Allah mengirimkan orang-orang benar dari antara mereka yang memanggil mereka kepada kesatuan-Nya, sehingga yang lemah percaya, tetapi pemimpin sombong mereka berbohong, dan mereka membantai unta betina yang telah dijadikan tanda oleh mereka oleh Dia, dan dihancurkan oleh teriakan atau gempa bumi dalam riwayat. Sejarawan Arab mengaitkan Thamud dengan Aram dan Amalekit, dan sumber-sumber menyebutkan sisa-sisa tanah Thamud hingga zaman Nabi, yang melewati tanah itu oleh pasukan Tabuk dan melarang masuk ke tanah yang ditakdirkan kecuali karena kerendahan hati.
 
 ## For Scholars
-Thamud was a vanished Arabian people who settled al-Hijr and the northern Hijaz — inscriptions and archaeology place them roughly between 700 BCE and 400 CE — and al-Mas'udi counts them among the descendants of Thamud ibn Abir ibn Iram ibn Sam ibn Nuh. Their Qur'anic story: God sent them their brother Salih calling them to worship Him alone, splitting them into the humble who believed and the proud who denied; a band of them hamstrung the she-camel of God they had demanded as a sign, and the Cry (or the quake, in al-A'raf) destroyed them all. The histories recall Thamud's remains as famous to the Arabs, visited for their carved dwellings; al-Bukhari records the Prophet passing them on the Tabuk march, ordering the army to enter only weeping and to shun their water. Their ruins at Madain Salih are today a Saudi heritage city, inscribed in 2008 as the kingdom's first World Heritage site.
+Thamud adalah bangsa Arab yang punah yang mendiami Hijaz utara antara sekitar 700 SM dan 400 tahun kemudian, menurut nasib kuno dan prasasti. Al-Mas'udi menganggap mereka sebagai keturunan Thamud ibn Abir ibn Iram ibn Sam ibn Nuh. Kisah mereka dalam Al-Qur'an: Saudara mereka Salih mengirim mereka untuk menyembah Allah sendiri, tetapi warner membagi mereka menjadi orang yang lemah dan pembohong yang sombong. Orang-orang membuat sumpah kepada unta betina Allah yang mereka cari sebagai ayat, dan sebuah jeritan (atau gemetar dalam Surah Al-A'raf) datang kepada mereka, dan Allah menghancurkan semuanya. Sejarah menceritakan bahwa sisa-sisa Thamud diketahui oleh orang Arab dan orang-orang mengunjunginya untuk melihat tanah yang dipahat; al-Bukhari menceritakan bahwa Nabi melewati tempat itu saat Pertempuran Tabuk, memerintahkan pasukan untuk tidak masuk kecuali dengan menangis, dan melarang airnya. Situs arkeologi mereka yang kini dikenal sebagai Madain Saleh adalah sebuah kota arkeologi Saudi yang mendaftarkan Situs Warisan Dunia pertama di Kerajaan pada tahun 2008.
