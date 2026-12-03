@@ -2,21 +2,24 @@
 id: person/abu-barza-al-aslami
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-barza-al-aslami.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-barza-al-aslami.md}
 ---
 ## Özet
-Ebu Barzah el-Eslami'nin kunya'sı ağırlıklı olarak atfedilmiştir ve adı ile babasının adı konusunda anlaşmazlıklar vardır: Nadala ibn Ubeyd ibn al-Harith, bazı Nadala ibn Abdullah ibn ibn al-Harith, bazı Abdullah ibn Nadhla, bazı Salamah ibn Ubeyd ve bazı Nadhlah ibn 'A'idh denir. İbn Abd al-Barr şöyle demiştir: Doğru görüş bizim de belirttiğimizdir ve Ahmed ibn Zuhayr'dan babasını ve Yahya ibya duyduğunu bildirmiştir n Ma'in der ki: Ebu Barzah'ın adı Nadhlah ibn Ubeyd'dir, bu aynı zamanda Ahmed ibn Hanbal'ın görüşüdür. {cite:istiab-alam-2002 p. 719, 783} Ve şöyle atfedilir: Nadhlah ibn Ubayd ibn al-Harit ibn Habal ibn Da'bal ibn Rabi'ah ibn Anas ibn Khuzaymah ibn Malik ibn Salaman ibn [[group/aslam|Aslam]] ibn Afsa ibn Haritha ibn Amr ibn Amir al-Aslami. {cite:istiab-alam-2002 p. 783}
+أبو برزة الأسلمي، غلبت عليه كنيته، واختُلف في اسمه واسم أبيه: فقيل نضلة بن عبيد بن الحارث، وقيل نضلة بن عبد الله بن الحارث، وقيل عبد الله بن نضلة، وقيل سلمة بن عبيد، وقيل نضلة بن عائذ. قال ابن عبد البر: والصحيح ما قدّمنا، ونقل عن أحمد بن زهير أنه سمع أباه ويحيى بن معين يقولان: اسم أبي برزة نضلة بن عبيد، وهو قول أحمد بن حنبل أيضاً. {cite:istiab-alam-2002 p. 719, 783} ويُنسب: نضلة بن عبيد بن الحارث بن حبال بن دعبل بن ربيعة بن أنس بن خزيمة بن مالك بن سلامان بن [[group/aslam|أسلم]] بن أفصى بن حارثة بن عمرو بن عامر الأسلمي. {cite:istiab-alam-2002 p. 783}
 
-## İslamı ve Mekke'nin Fethi
-İslam'ı erken benimsedi ve [[event/conquest-of-mecca|Mekke'nin fethine]] tanık oldu. {cite:istiab-alam-2002 p. 719} Ondan rivayet edilir: [[person/abdullah-ibn-khatal|İbn Khatal Kabe]] perdelerinden asılıydı ve onu öldürdüm. {cite:istiab-alam-2002 p. 719}
+## إسلامه وفتح مكة
+أسلم قديماً وشهد [[event/conquest-of-mecca|فتح مكة]]. {cite:istiab-alam-2002 p. 719} ورُوي عنه أنه قال: أنا قتلت [[person/abdullah-ibn-khatal|ابن خطل]] وهو متعلق بأستار الكعبة. {cite:istiab-alam-2002 p. 719}
 
-## Onun tanımı ve ondan anlatanlar
-El-Ezrak bin Kays şöyle dedi: Ebu Barzah el-Aslami'yi kare adamı olarak gördüm. [[person/abu-al-aliya-al-riyahi|Ebu el-Aliyah]], Ebu el-Minhaal, Ebu el-Vadh, [[person/al-hasan-al-basri|el-Hasan el-Basri]] ve bir grup başkası ondan rivayet etti. {cite:istiab-alam-2002 p. 719}
+## صفته ومن روى عنه
+قال الأزرق بن قيس: رأيت أبا برزة الأسلمي رجلاً مربوعاً آدم. وروى عنه [[person/abu-al-aliya-al-riyahi|أبو العالية]] وأبو المنهال وأبو الوضيء و [[person/al-hasan-al-basri|الحسن البصري]] وجماعة غيرهم. {cite:istiab-alam-2002 p. 719}
 
-## Basra ve Horasan
-[[place/basra|Basra]] 'ya ve oğullarına taşındı, orada bir evi vardı, ardından [[place/khurasan|Horasan'ı]] işgal etti ve [[place/merv|Merw'e]] yerleşti. {cite:istiab-alam-2002 p. 719, 783} Al-Baladhuri'nin bahsettiği [[person/abd-allah-ibn-amir|gibi]], İstahr'ın fethi günü [[event/conquest-of-istakhr|Abdullah ibn Amir]]'in sağ tarafındaydı. {cite:futuh-buldan-maarif-1407} {cite:bakr-umayyad-state-1134715} 51 veya 52 H.'de Basra'da ölen [[person/abu-bakra-al-thaqafi|Ebu Bekir el-Tekafi]], cenaze namazını kendisi için yönetmesini tavsiye etti ve onun için namaz kaldı. {cite:istiab-alam-2002 p. 782-783}
+## البصرة وخراسان
+تحوّل إلى [[place/basra|البصرة]] وولده بها، وله بها دار، ثم غزا [[place/khurasan|خراسان]] ونزل [[place/merv|مرو]]. {cite:istiab-alam-2002 p. 719, 783} وكان على ميمنة [[person/abd-allah-ibn-amir|عبد الله بن عامر]] يوم [[event/conquest-of-istakhr|فتح إصطخر]]، كما يذكر البلاذري. {cite:futuh-buldan-maarif-1407} {cite:bakr-umayyad-state-1134715} وأوصى [[person/abu-bakra-al-thaqafi|أبو بكرة الثقفي]]، المتوفى بالبصرة سنة 51 أو 52هـ، أن يصلي عليه أبو برزة، فصلّى عليه. {cite:istiab-alam-2002 p. 782-783}
 
 ## Ölümü
-İbn Abd al-Barr farklı rivayetlerden iki yerde bahseder: isimler bölümünde, [[person/yazid-ibn-muawiya|Yezidi bin Muaviye]] döneminde veya [[person/muawiya-ibn-abi-sufyan|Muaviye'nin halifeliğinin sonunda Horasan'da]] öldüğünü belirtir; kunyalar bölümünde, İbn Ziyad'ın valiliğinden sonra ve Muaviye'nin altmış yıldaki ölümünden önce Basra'da öldüğünü belirtir; bazıları ise altmış dördüncü yılda öldüğünü söyler. {cite:istiab-alam-2002 p. 719, 783}
+يذكر ابن عبد البر في موضعين روايات مختلفة: ففي باب الأسماء أنه مات بخراسان في أيام [[person/yazid-ibn-muawiya|يزيد بن معاوية]] أو في آخر خلافة [[person/muawiya-ibn-abi-sufyan|معاوية]]؛ وفي باب الكنى أنه مات بالبصرة بعد ولاية ابن زياد وقبل موت معاوية سنة ستين، وقيل بل مات سنة أربع وستين. {cite:istiab-alam-2002 p. 719, 783}
+
+## İslami İçerik Ansiklopedisi'nde
+تقول البطاقة إنه اختُلف في اسمه فقيل نضلة بن عبيد وهو الأصح وقيل نضلة بن عمرو، وإنه أسلم قبل الفتح وغزا سبع غزوات وتوفي سنة 65 {cite:islamenc 108/10273}.
