@@ -9,15 +9,15 @@ label:
 roles: [sufi]
 gender: male
 summary:
-  ar: "بطاقة أولية لعلي بن عمر الشاذلي، شيخ صوفي؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ali ibn Umar al-Shadhili, the Sufi sheikh; the biographical entry is not yet checked on the page."
+  ar: "علي بن عمر بن إبراهيم القرشي الصوفي، متصوف يماني عرّفه السخاوي بشيخ اليمن؛ ولد بوادي رمع في زبيد، وحجّ وأقام في القدس ومصر، ثم استوطن المخا وتوفي بها سنة 828هـ؛ وإليه يُنسب «باب الشاذلي» {cite:al-aalam vol. 4 p. 316}."
+  en: "Ali ibn Umar ibn Ibrahim al-Qurashi, a Yemeni Sufi whom al-Sakhawi calls the shaykh of Yemen; born in Wadi Rima' in the district of Zabid, he made the pilgrimage, stayed in Jerusalem and Egypt, then settled in al-Makha, where he died in 828 AH; the Bab al-Shadhili is named after him {cite:al-aalam vol. 4 p. 316}."
   es: "Ficha preliminar para Ali ibn Umar al-Shadhili, el jeque sufí; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche de candidature pour Ali ibn Umar al-Shadhili, le cheikh soufi; la notice biographique n'est pas encore cochée sur la page."
   ur: "صوفی شیخ علی ابن عمر الشہدلی کے لیے کارڈ کا مسودہ؛ سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
   tr: "Bir Sufi şeyhi olan Ali bin Ömer El-Şadhili için ön kart; biyografik kitapları hatırlıyor ve biyografisi henüz sayfada incelenmedi."
   id: "Kartu pendahuluan untuk Ali bin Omar Al-Shadhili, seorang sheikh Sufi; ia mengingat buku-buku biografi dan biografinya belum pernah diulas di halaman."
 wings: [people]
-regions: [maghreb]
+regions: [arabia]
 periods: [period/mongol-post-mongol]
 sources: [source/al-aalam]
 external_ids:
@@ -31,11 +31,14 @@ provenance:
 status:
   review: draft
   completeness: 1
-born: { edtf: "1354", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami Agrees with Wikidata Q112154644 (P569, a statement without a reference), item revision 2545291617, read on 13 November 2026.", sources: [source/wikidata] }
+born: { edtf: "1354", hijri: "0755", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami Agrees with Wikidata Q112154644 (P569, a statement without a reference), item revision 2545291617, read on 13 November 2026.", sources: [source/wikidata] }
 faith:
   - value: sunni
     basis: tradition
     note: "Documented Sufi scholar of the Shadhili line; Sunni is the museum's explicit default frame where no contrary tradition is named."
     sources: [source/al-aalam]
 relations:
-  - { type: lived_in, target: place/maghreb, note: "Only the record-level region (maghreb) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
+  - { type: born_in, target: place/zabid, note: "al-Zirikli, al-A'lam vol. 4 p. 316: born at al-Qurashiyya al-Sufla in Wadi Rima' in the district of Zabid.", sources: [source/al-aalam], confidence: medium }
+  - { type: lived_in, target: place/jerusalem, note: "al-Zirikli, al-A'lam vol. 4 p. 316: stayed there for a time.", sources: [source/al-aalam], confidence: medium }
+  - { type: lived_in, target: place/yemen, note: "al-Zirikli, al-A'lam vol. 4 p. 316: a Yemeni Sufi who settled at al-Makha.", sources: [source/al-aalam], confidence: medium }
+died: { edtf: "1425", hijri: "0828", calendar: julian, precision: year, status: tradition, derived: true, note: "755 - 828 AH = 1354 - 1425 CE as printed by al-Zirikli, al-A'lam vol. 4 p. 316; he died at al-Makha.", sources: [source/al-aalam] }

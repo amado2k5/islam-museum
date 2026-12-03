@@ -2,10 +2,16 @@
 id: person/al-walwalji
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-walwalji.md}
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-47, source: "al-Zirikli, al-A'lam, vol. 1 pp. 294-295" }
 ---
-## Ringkasan
-Ishaq ibn Abi Bakr al-Walwalji, Abu al-Makarim Zahir al-Din: seorang ahli hukum Hanafi, dari suku Walwalaj di belakang Balkh, meninggal pada tahun 710 H (1310 M). {cite:al-aalam v.1 p.293}
+## Overview
+Ishaq ibn Abi Bakr, Abu al-Makarim, Zahir al-Din al-Walwalji (died 710 AH, 1310 CE): a Hanafi jurist from Walwalij, beyond Balkh. {cite:al-aalam vol. 1 p. 294}
 
-Ia menulis "Al-Fatawa Al-Walujiyyah," sepertiga di antaranya masih ada dalam yurisprudensi Islam Endowments of Baghdad. {cite:al-aalam v.1 p.294}
+## In al-Zirikli's al-A'lam
+Al-Zirikli says that he wrote "al-Fatawa al-Walwaljiyya" (manuscript), of which the third part, on jurisprudence, is in the awqaf collection in Baghdad. {cite:al-aalam vol. 1 p. 295}
+
+In a note al-Zirikli comments on the date of his death. He says that he doubts it, because Ishaq ibn Abi Bakr al-Asadi al-Halabi died in 710 AH, and he fears that the likeness of the two names led some later writers to take them for one man. {cite:al-aalam vol. 1 p. 295}
+
+## Notes for researchers
+- The date 710 AH is doubted by al-Zirikli himself, so the museum's record marks it as disputed.

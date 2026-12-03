@@ -1,12 +1,15 @@
 ---
 id: person/ali-ibn-isa-ibn-mahan
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ali-ibn-isa-ibn-mahan.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-47, source: "al-Zirikli, al-A'lam, vol. 4 p. 317" }
 ---
 ## نظرة عامة
 علي بن عيسى بن المهان، قائد الأمين. يقول السيوتي إن الأمين عينه على الأراضي الجبلية عام 195 ه، وانطلق مع أربعين ألف رجل لمحاربة المأمون. هزمه طاهر بن الحسين بأقل من أربعة آلاف رجل، فقتل وحمل رأسه إلى المأمون. {cite:tarikh-khulafa-minhaj-1434 p.475} شارك في [[event/battle-of-rayy-195|معركة الراي عام 195 ه]] كواحد من المهزومين.
 
 ## في المسعودي
 يقول المسعودي إنه قال عن طاهر إنه شوكة من أغصانه وشرارة من ناره. عندما اقتربت قواته من الراي استدار إلى حي، حيث هزمه طاهر، وذبحه رجل يدعى طاهر بن الراجي. {cite:muruj-al-dhahab p.375-376}
+
+## في «الأعلام» للزركلي
+يترجم الزركلي لعلي بن عيسى بن ماهان ⁦(000 - 195هـ = 000 - 810م)⁩، ويصفه بأنه من كبار القادة في عصر الرشيد والأمين العباسيين. ويذكر أنه هو الذي حرّض الأمين على خلع المأمون من ولاية العهد. وسيّره الأمين لقتال المأمون بجيش كبير، وولّاه إمارة الجبل وهمذان وأصبهان وقم وتلك البلاد، فخرج من بغداد في 40 ألف فارس. فتلقّاه طاهر بن الحسين قائد جيش المأمون في الري، فقُتل وانهزم أصحابه. {cite:al-aalam vol. 4 p. 317}

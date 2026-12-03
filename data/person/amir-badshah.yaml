@@ -43,8 +43,11 @@ provenance:
   run: prose-fill-persons-batch44
 sources:
 - source/fiqh-mawsua-kuwaitiyya-noor-v3
+- source/al-aalam
 status:
   review: published
   completeness: 3
 relations:
   - { type: lived_in, target: place/bukhara, note: "Place association from the person's nisba/name ⁦(البخاري)⁩; denotes association, not proven residence.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: low }
+  - { type: lived_in, target: place/mecca, note: "al-Zirikli, al-A'lam vol. 6 p. 41: he lived in Mecca as a resident.", sources: [source/al-aalam], confidence: medium }
+died: { edtf: "1565~", hijri: "0972~", calendar: julian, precision: year, status: debated, note: "al-Zirikli, al-A'lam vol. 6 p. 41: about 972 AH (about 1565 CE); the Kuwaiti Encyclopaedia of Fiqh gives 987 AH.", sources: [source/al-aalam, source/fiqh-mawsua-kuwaitiyya-noor-v3] }

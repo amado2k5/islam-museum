@@ -9,20 +9,25 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لبحر العلوم؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Bahr al-Ulum; the entry is not yet checked on the page."
+  ar: "محمد عبد العلي بن محمد نظام الدين، أبو العياش، بحر العلوم، السهالوي الأنصاري الهندي: عالم حنفي بالحكمة والمنطق، من كتبه «تنوير المنار» و«شرح السلم» و«فواتح الرحموت»؛ توفي بمدارس سنة 1225هـ {cite:al-aalam vol. 7 p. 71}."
+  en: "Muhammad Abd al-Ali ibn Muhammad Nizam al-Din, Abu al-Ayyash, Bahr al-Ulum, al-Sihalawi al-Ansari al-Hindi: a Hanafi scholar of philosophy and logic, author of Tanwir al-Manar, Sharh al-Sullam and Fawatih al-Rahamut; he died at Madras in 1225 AH {cite:al-aalam vol. 7 p. 71}."
   es: "Boleta de ficha para Bahr al-Ulum; la entrada aún no se ha comprobado en la página."
   fr: "Fiche de brouillon pour Bahr al-Ulum; l'entrée n'est pas encore cochée sur la page."
   ur: "بحرالعلوم کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
   tr: "Bahr Al-Uloom için ön kart; çevirisi henüz sayfada incelenmemiştir."
   id: "Kartu awal untuk Bahr Al-Uloom; terjemahannya belum ditinjau di halaman."
 wings: [people]
-regions: [levant-iraq]
+regions: [south-asia]
 periods: [period/modern-era]
 born: { edtf: "1731", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Bahr al-Ulum Lakhnawi)" }
 relations:
-  - { type: lived_in, target: place/iraq, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
+  - { type: died_in, target: place/chennai, note: "al-Zirikli, al-A'lam vol. 7 p. 71: he died at Madras.", sources: [source/al-aalam], confidence: medium }
 sources: [source/al-aalam]
+names:
+  - { kind: kunya, lang: ar, value: "أبو العياش" }
+  - { kind: laqab, lang: ar, value: "بحر العلوم" }
+  - { kind: nisba, lang: ar, value: "السهالوي الأنصاري الهندي" }
+traditions: [sunni-hanafi]
 external_ids:
   wikidata: Q106704984
 provenance:
@@ -34,3 +39,4 @@ provenance:
 status:
   review: draft
   completeness: 1
+died: { edtf: "1810", hijri: "1225", calendar: gregorian, precision: year, status: tradition, derived: true, note: "000 - 1225 AH = 1810 CE as printed by al-Zirikli, al-A'lam vol. 7 p. 71; he died at Madras.", sources: [source/al-aalam] }

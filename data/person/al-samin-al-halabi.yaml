@@ -12,7 +12,7 @@ summary:
   tr: "Al-Samin Al-Halabi, Halep'te doğdu ve uzun yıllar Mısır'da yaşadı. Ebu Hayyan el-Endülüs'ten dilbilgisi, Taqi al-Din al-Saigh'den Kur'an okumaları öğrendi. Kahire'deki İbn Tulun Camii ve İmam el-Şafii Camii'nde eğitim aldı. 'Umdat al-Huffaz fi Tafsir Ashraf al-Alfad' adlı kitabın yazarıdır."
   id: "Al-Samin Al-Halabi lahir di Aleppo dan tinggal bertahun-tahun di Mesir. Ia mempelajari tata bahasa dari Abu Hayyan al-Andalusi dan bacaan Al-Qur'an dari Taqi al-Din al-Saigh. Ia belajar di Masjid Ibn Tulun dan Masjid Imam al-Shafi'i di Kairo. Ia adalah penulis 'Umdat al-Huffaz fi Tafsir Ashraf al-Alfad'."
 wings: [people]
-sources: [source/dia-semin-el-halebi]
+sources: [source/dia-semin-el-halebi, source/al-aalam]
 provenance:
   layer: own-research
   source: "source/dia-semin-el-halebi (TDV İslâm Ansiklopedisi, read 20 November 2026)"
@@ -20,3 +20,6 @@ provenance:
   model: claude-sonnet-5-5
   run: maajim-batch-5-2026-11-20
 status: { review: published, completeness: 1, generated_by: "Claude Code" }
+died: { edtf: "1355", hijri: "0756", calendar: julian, precision: year, status: tradition, derived: true, note: "000 - 756 AH = 1355 CE as printed by al-Zirikli, al-A'lam vol. 1 p. 274.", sources: [source/al-aalam] }
+relations:
+  - { type: lived_in, target: place/cairo, note: "al-Zirikli, al-A'lam vol. 1 p. 274: he settled and became famous in Cairo.", sources: [source/al-aalam], confidence: medium }

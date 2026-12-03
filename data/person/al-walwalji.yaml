@@ -9,8 +9,8 @@ label:
 roles: [jurist]
 gender: male
 summary:
-  ar: "إسحاق بن أبي بكر الولوالجي، فقيه حنفي من أهل ولوالج وراء بلخ، صاحب «الفتاوى الولوالجية»؛ توفي سنة 710هـ ⁦(1310م)⁩."
-  en: "Ishaq al-Walwalji (d. 710/1310), Hanafi jurist of Walwalij beyond Balkh, author of al-Fatawa al-Walwaljiyya."
+  ar: "إسحاق بن أبي بكر، أبو المكارم، ظهير الدين الولوالجي، فقيه حنفي من أهل ولوالج وراء بلخ، صاحب «الفتاوى الولوالجية»؛ توفي سنة 710هـ ⁦(1310م)⁩، وهو تاريخ يشك فيه الزركلي {cite:al-aalam vol. 1 p. 294}."
+  en: "Ishaq ibn Abi Bakr al-Walwalji, Abu al-Makarim, Zahir al-Din (d. 710 AH / 1310 CE, a date al-Zirikli doubts), Hanafi jurist of Walwalij beyond Balkh, author of al-Fatawa al-Walwaljiyya {cite:al-aalam vol. 1 p. 294}."
   fr: "Ishaq al-Walwalji (mort en 710/1310), juriste hanafite de Walwalij au-delà de Balkh, auteur de al-Fatawa al-Walwaljiyya."
   es: "Ishaq al-Walwalji (m. 710/1310), jurista hanafi de Walwalij más allá de Balkh, autor de al-Fatawa al-Walwaljiyya."
   ur: "اسحاق الوالوالجی ⁦(متوفی 710/1310)⁩، حنفی فقیہ والوالج ماورائے بلخ، مصنف الفتاویٰ والوالجیہ۔"
@@ -20,6 +20,9 @@ wings: [people]
 regions: [persia-central-asia]
 periods: [period/mongol-post-mongol]
 sources: [source/al-aalam]
+names:
+  - { kind: kunya, lang: ar, value: "أبو المكارم" }
+  - { kind: laqab, lang: ar, value: "ظهير الدين" }
 external_ids:
   wikidata: Q31303103
 provenance:
@@ -39,3 +42,4 @@ occupations:
     sources: [source/al-aalam]
 relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
+died: { edtf: "1310", hijri: "0710", calendar: julian, precision: year, status: debated, derived: true, note: "000 - 710 AH = 1310 CE as printed by al-Zirikli, al-A'lam vol. 1 p. 294; in a note al-Zirikli doubts the date, since Ishaq ibn Abi Bakr al-Asadi al-Halabi died in 710 AH and the two may have been taken for one man.", sources: [source/al-aalam] }

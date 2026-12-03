@@ -1,9 +1,9 @@
 ---
 id: person/ali-ibn-muhammad-al-ashmuni
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ali-ibn-muhammad-al-ashmuni.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-47, source: "al-Zirikli, al-A'lam, vol. 5 p. 10" }
 ---
 ## نظرة عامة
 علي بن محمد بن عيسى بن يوسف العشموني القاهري، فقيه شافعي في القاهرة. {cite:mawsuat-a3lam-ulama-adaba}
@@ -14,5 +14,12 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ## مواعيده
 تقدر الموسوعة ولادته حوالي عام 1435 ميلادي ووفاته حوالي عام 1524 ميلادي. {cite:mawsuat-a3lam-ulama-adaba}
 
+## في «الأعلام» للزركلي
+يترجم الزركلي للأشموني علي بن محمد بن عيسى، أبي الحسن، نور الدين ⁦(838 - نحو 900هـ = 1435 - نحو 1495م)⁩، ويصفه بأنه نحوي من فقهاء الشافعية. أصله من أشمون في مصر، ومولده بالقاهرة، وتولّى القضاء بدمياط. {cite:al-aalam vol. 5 p. 10}
+
+ومن مصنفاته «شرح ألفية ابن مالك» ⁦(مطبوع)⁩ في النحو، و«نظم المنهاج» في الفقه وشرحه، و«نظم جمع الجوامع»، و«نظم إيساغوجي» في المنطق. {cite:al-aalam vol. 5 p. 10}
+
+وينقل الزركلي عن السخاوي أن أمره راج ورُجِّح على الجلال، كما ورد اسمه في النص، ويضيف السخاوي وصفاً ناقداً لهما معاً. {cite:al-aalam vol. 5 p. 10}
+
 ## ملاحظات للباحثين
-- الموسوعة مرجع ثانوي والتواريخ تقريبية؛ تحتاج إلى مصدر إضافي.
+- تحدد «موسوعة أعلام العلماء والأدباء» وفاته نحو 1524م، ويحدد الزركلي وفاته نحو 900هـ ⁦(نحو 1495م)⁩؛ ويتفقان على مولده سنة 1435م تقريباً. وقد وُسم تاريخ الوفاة بأنه محل خلاف.

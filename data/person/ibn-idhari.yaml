@@ -9,8 +9,8 @@ label:
 roles: [writer, scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي العباس أحمد بن عذاري المراكشي، مؤرخ المغرب والأندلس صاحب «البيان المغرب في أخبار الأندلس والمغرب» في مطلع القرن الرابع عشر؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu al-Abbas Ahmad ibn Idhari al-Marrakushi, the historian of Morocco and al-Andalus author of al-Bayan al-Mughrib in the early fourteenth century; the biographical entry is not yet checked on the page."
+  ar: "محمد، أو أحمد بن محمد، المراكشي، أبو عبد الله، المعروف بابن عذاري، مؤرخ أندلسي الأصل من أهل مراكش، توفي نحو 695هـ بحسب الزركلي؛ بقي من تآليفه «البيان المغرب في اختصار أخبار ملوك الأندلس والمغرب» في ثلاثة أجزاء {cite:al-aalam vol. 7 p. 95}."
+  en: "Muhammad (or Ahmad ibn Muhammad) al-Marrakushi, Abu Abd Allah, known as Ibn Idhari, a historian of Andalusian origin from Marrakesh, who died about 695 AH according to al-Zirikli; three parts survive of his al-Bayan al-Mughrib fi Ikhtisar Akhbar Muluk al-Andalus wa-al-Maghrib {cite:al-aalam vol. 7 p. 95}."
   es: "Ficha preliminar de Abu al-Abbas Ahmad ibn Idhari al-Marrakushi, historiador de Marruecos y autor andalusí de al-Bayan al-Mughrib a principios del siglo XIV; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche provisoire d'Abu al-Abbas Ahmad ibn Idhari al-Marrakushi, historien du Maroc et d'al-Andalus, auteur d'al-Bayan al-Mughrib au début du XIVe siècle; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "چودھویں صدی کے اوائل میں مراکش کے مؤرخ اور البیان المغرب کے مصنف الاندلس کے ابو العباس احمد بن ادھاری المراکوشی کے لیے ڈرافٹ کارڈ؛ سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [maghreb]
 periods: [period/crusades-ayyubid-mamluk]
-born: { edtf: "1295~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2" }
+died: { edtf: "1295~", hijri: "0695~", calendar: julian, precision: year, status: tradition, derived: true, note: "al-Zirikli gives his death as about 695 AH (about 1295 CE); the conversion is derived.", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/morocco, confidence: low, note: "Associated with المغرب per the record's own summary text; relation type pending review.", sources: [source/al-aalam] }
 sources: [source/al-aalam, source/wikidata]

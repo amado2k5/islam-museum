@@ -2,21 +2,33 @@
 id: person/abd-al-haqq-ibn-mahyu
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abd-al-haqq-ibn-mahyu.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-46, source: "al-Zirikli, al-A'lam, vol. 3 p. 282" }
 ---
 
-## Summary
-Abd al-Haqq ibn Muhyu ibn Abi Bakr ibn Hamama al-Zanati al-Marini, the eldest son of Muhyu, took over the leadership of the Banu Marin after him. {cite:tarikh-ibn-khaldun-ibar}
+## Overview
+Abd al-Haqq ibn Mahyu ibn Abi Bakr ibn Hamama al-Zanati al-Marini, the eldest son of Mahyu, who took charge of the Banu Marin after him. {cite:tarikh-ibn-khaldun-ibar}
 
-## His Emirate
-Ibn Khaldun describes him as the best leader over them in managing their interests, abstaining from what was in their hands, and considering the consequences. {cite:tarikh-ibn-khaldun-ibar} The Marinids used to approach the directions from Karsif to Watat on their ascent from the deserts. {cite:tarikh-ibn-khaldun-ibar}
+## His rule
+Ibn Khaldun describes him as the best ruler they had in attending to their affairs, in refraining from what was in other people's hands, and in his attention to consequences. {cite:tarikh-ibn-khaldun-ibar} The Banu Marin used to reach the areas from Kursif to Wattat as they climbed down from the wastelands. {cite:tarikh-ibn-khaldun-ibar}
 
-## The confrontation with the Almohads
-When things worsened between them and the Almohad state, they met with the Rashid soldiers in Suwadi Nakur, and the appearance of the Banu Marin occurred in the 'Year of the Occupation.' {cite:tarikh-ibn-khaldun-ibar}
+## Confrontation with the Almohads
+When relations with the Almohad state deteriorated, they met the troops of al-Rashid in the plains of Nukur, and the victory went to the Banu Marin in the «Year of the Busy» (ʿAm al-mashghala). {cite:tarikh-ibn-khaldun-ibar}
 
-## His Death
-Abd al-Haq perished in a war in the year 614 AH (around 1217 AD, the transfer is a derivative) with Banu Muhammad, along with his eldest son Idris. {cite:tarikh-ibn-khaldun-ibar} He left behind ten children, nine sons, including Othman, Muhammad, and Abu Yahya. {cite:tarikh-ibn-khaldun-ibar}
+## His death
+Abd al-Haqq died in a battle in 614 AH (about 1217 CE, the conversion is derived) with the Banu Muhammad, together with his eldest son Idris. {cite:tarikh-ibn-khaldun-ibar} He left ten children, nine of them sons, including Uthman, Muhammad and Abu Yahya. {cite:tarikh-ibn-khaldun-ibar}
 
-## Notes for Researchers
-- History is sourced solely by Ibn Khaldun; a second source is needed.
+## Notes for researchers
+- The date comes from Ibn Khaldun alone. A second source is needed.
+
+## In al-Zirikli's al-A'lam
+Al-Zirikli opens his entry on Abd al-Haqq ibn Mahyu by calling him the founder of the state in the Far Maghrib, and then describes his people. The Banu Marin were Berbers of the Maghrib, of the Zanata tribe; they lived in the southern country from the Zab of Ifriqiya to Sijilmasa, moving about those deserts, entering the rule of no sultan and paying no tax, occupied with hunting and with raids on the edges of the settled land, and the leadership among them lay with the ancestors of the subject of the entry. {cite:al-aalam vol. 3 p. 282}
+
+Among the chiefs before him was al-Mukhaddab ibn Askar ibn Muhammad, killed in one of the wars between Abd al-Mu'min al-Kumi and the Almoravids in 540 AH. The leadership passed to his cousin Abu Bakr ibn Hamama and then to his son Abu Khalid, that is Mahyu, who was killed in the desert of the Zab in 592 AH; his son Abd al-Haqq then took charge of the tribe. {cite:al-aalam vol. 3 p. 282}
+
+Abd al-Haqq was born in the Zab. In 610 AH he moved his people to the Far Maghrib, seeking abundant water and fertile land, and they held the fortress of Tazouta and the Rif country around it. {cite:al-aalam vol. 3 p. 282} The Almohads of Marrakesh and Fez fought them and the Marinids won in 613 AH; the emir Abd al-Haqq led them against the ribat of Taza, killed its governor and routed the Almohads and their supporters who were with him. {cite:al-aalam vol. 3 p. 282}
+
+Some of his men of the Banu Askar then rose against him and went to the Banu Riyah, whom al-Zirikli calls the strongest of the Arab tribes in those deserts, and came back with large forces to fight him. He stood firm, and his men pledged to die before him. The battle took place near Wadi Sibwa, some miles from Tifritast; the Banu Marin won but lost their emir, and buried him outside the village of Tifritast near Meknes. Al-Zirikli says this was the first time they appeared in strength and unity. {cite:al-aalam vol. 3 p. 282}
+
+## Where the accounts differ
+Al-Zirikli gives no year for Abd al-Haqq's death and places it in a battle with some of his own men who had turned against him and the Banu Riyah they called in, after 613 AH. Ibn Khaldun, in the passage above, gives 614 AH and a war with the Banu Muhammad in which his eldest son Idris died with him. The museum records both as they stand and does not choose between them. {cite:al-aalam vol. 3 p. 282}

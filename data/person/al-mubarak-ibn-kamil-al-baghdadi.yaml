@@ -9,8 +9,8 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية للمبارك بن كامل البغدادي، فقيه وعالم القرن الثاني عشر، توفي سنة ١١٤٩م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for al-Mubarak ibn Kamil al-Baghdadi, the twelfth-century jurist and scholar, d. 1149; the biographical entry is not yet checked on the page."
+  ar: "المبارك بن كامل بن محمد بن الحسين البغدادي الظفري، أبو بكر ⁦(490 - 543هـ)⁩: محدّث ولد ومات ببغداد، جمع كتاب «سلوة الأحزان» في نحو 300 جزء {cite:al-aalam vol. 5 p. 271}."
+  en: "Al-Mubarak ibn Kamil al-Baghdadi al-Zafiri, Abu Bakr (490 to 543 AH): a hadith scholar born and died in Baghdad, who compiled “Salwat al-Ahzan” in about 300 parts {cite:al-aalam vol. 5 p. 271}."
   es: "Ficha preliminar de al-Mubarak ibn Kamil al-Baghdadi, jurista y erudito del siglo XII, fallecido en 1149; la entrada biográfica aún no ha sido verificada en la página."
   fr: "Fiche de projet d'al-Mubarak ibn Kamil al-Baghdadi, juriste et érudit du XIIe siècle, mort en 1149; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "بارہویں صدی کے فقیہ اور عالم المبارک ابن کامل البغدادی کے لیے مسودہ کارڈ۔ 1149; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
@@ -30,6 +30,10 @@ provenance:
   run: wikidata-import-0070
 status:
   review: draft
-  completeness: 1
+  completeness: 2
 relations:
   - { type: lived_in, target: place/baghdad, note: "Place association from the person's nisba/name ⁦(البغدادي)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
+  - { type: born_in, target: place/baghdad, note: "al-Zirikli, al-A'lam vol. 5 p. 271: his birth and death were in Baghdad.", sources: [source/al-aalam], confidence: medium }
+  - { type: died_in, target: place/baghdad, note: "al-Zirikli, al-A'lam vol. 5 p. 271.", sources: [source/al-aalam], confidence: medium }
+born: { edtf: "1097", hijri: "0490", calendar: julian, precision: year, status: tradition, derived: true, note: "490 - 543 AH = 1097 - 1148 CE, as printed by al-Zirikli {cite:al-aalam vol. 5 p. 271}.", sources: [source/al-aalam] }
+died: { edtf: "1148", hijri: "0543", calendar: julian, precision: year, status: tradition, derived: true, note: "543 AH = 1148 CE as printed by al-Zirikli; the Hijri year runs from May 1148 to May 1149 {cite:al-aalam vol. 5 p. 271}.", sources: [source/al-aalam] }

@@ -10,6 +10,8 @@ summary:
   tr: "Muktadir'in son vezirlerinden Ebu el-Fath, 320 yılında Bab el-Şamasiya'da öldürüldüğü gün onun veziriydi. Savaşa giderken yanına bir falcı almıştı. Öğle vakti ona durumu anlattığında Muktadir kaşlarını çattı ve dışarı çıkmak istemedi. {cite:muruj-al-dhahab p. 661-662}"
   id: "Abu al-Fath, menteri terakhir al-Muqtadir, adalah menterinya pada hari ia terbunuh di Bab al-Shamasiya pada tahun tiga ratus dua puluh. Ia membawa ahli astrologi untuknya pada saat ia berangkat ke medan perang. Ketika ia memberitahunya pada siang hari, al-Muqtadir mengerutkan kening dan tidak ingin keluar. {cite:muruj-al-dhahab hlm. 661-662}."
 gender: male
+born: { edtf: "0893", hijri: "0280", calendar: julian, precision: year, status: historical, derived: false, note: "al-Zirikli, al-A'lam, vol. 5 p. 147: 280 AH = 893 CE as printed in the entry.", sources: [source/al-aalam] }
+died: { edtf: "0939", hijri: "0327", calendar: julian, precision: year, status: historical, derived: false, note: "al-Zirikli, al-A'lam, vol. 5 p. 147: 327 AH = 939 CE as printed in the entry.", sources: [source/al-aalam] }
 wings: [people]
 provenance:
   layer: own-research
@@ -17,10 +19,11 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch31
-sources: [source/muruj-al-dhahab]
+sources: [source/muruj-al-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3
 
 relations:
   - { type: lived_in, target: place/baghdad, note: "Al-Muqtadir's last vizier at the fatal Bab al-Shamasiyya ride, Baghdad, 320.", sources: [source/muruj-al-dhahab], confidence: medium }
+  - { type: died_in, target: place/ramla, note: "al-Zirikli, al-A'lam, vol. 5 p. 147: set out on a journey to Syria and died at al-Ramla.", sources: [source/al-aalam], confidence: medium }
