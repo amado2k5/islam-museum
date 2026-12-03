@@ -12,7 +12,7 @@ relations:
   - { type: lived_in, target: place/sijistan, confidence: low, note: "Associated with سجستان per the record's own summary text; relation type pending review.", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: born_in, target: place/farghana, sources: [source/al-aalam] }
   - { type: died_in, target: place/bukhara, sources: [source/al-aalam] }
-  - { type: member_of, target: polity/samanid-dynasty, sources: [source/al-aalam] }
+  - { type: ruler_of, target: polity/samanid-dynasty, sources: [source/al-aalam] }
 sources: [source/muntazam-ibn-al-jawzi, source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab, source/al-aalam]
 born: { edtf: "0848", hijri: "0234", calendar: julian, precision: year, status: tradition, derived: true, note: "Al-Zirikli prints 748 CE beside 234 AH, which does not match; 848 CE is the derived conversion.", sources: [source/al-aalam] }
 died: { edtf: "907", hijri: "0295", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
