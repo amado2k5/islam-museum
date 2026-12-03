@@ -1,0 +1,46 @@
+<template>
+  <style>
+    @font-face { font-family: "IM Inter"; font-weight: 900; src: url("assets/fonts/inter-latin-900-normal.woff2") format("woff2"); }
+    @font-face { font-family: "IM Inter"; font-weight: 500; src: url("assets/fonts/inter-latin-500-normal.woff2") format("woff2"); }
+    #root { position: absolute; inset: 0; background: #0a2533; font-family: "IM Inter", sans-serif; font-weight: 900; color: #f9f8f6; text-transform: uppercase; letter-spacing: -0.035em; line-height: 0.9; }
+    .clip { position: absolute; inset: 0; }
+    .abs { position: absolute; white-space: nowrap; }
+    .gold { color: #c5a059; }
+    #ar-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 2000px; }
+    #ar-page { position: absolute; left: 0; top: 0; width: 1920px; height: 2000px; }
+    #ar-shade { background: linear-gradient(90deg, #0a2533 0px, #0a2533 470px, rgba(10, 37, 51, 0) 590px); }
+    .kick { left: 96px; top: 276px; font-size: 30px; letter-spacing: 0.08em; line-height: 1; color: #0a2533; background: #c5a059; padding: 9px 14px 10px; }
+    #ar-h1 { left: 90px; top: 330px; font-size: 250px; }
+    #ar-h2 { left: 96px; top: 566px; font-size: 74px; }
+    .fact { left: 98px; font-weight: 500; font-size: 29px; letter-spacing: 0; line-height: 1.32; text-transform: none; color: #e6d5b8; white-space: normal; width: 400px; }
+    #ar-fact { top: 664px; }
+  </style>
+  <div id="root" data-composition-id="arabic" data-width="1920" data-height="1080">
+    <!-- The real workbench in Arabic, right to left, photographed at twice the size (scripts/capture.mjs). -->
+    <div id="ar-cam" data-layout-ignore>
+      <img id="ar-page" class="clip" data-start="0" data-duration="2" data-track-index="1" src="assets/footage/arabic.png" alt="" />
+    </div>
+    <div id="ar-shade" class="clip" data-start="0" data-duration="2" data-layout-ignore></div>
+    <div id="ar-type" class="clip" data-start="0" data-duration="2">
+      <div id="ar-kick" class="abs kick">The workbench</div>
+      <div id="ar-h1" class="abs gold">7</div>
+      <div id="ar-h2" class="abs">languages.</div>
+      <div id="ar-fact" class="abs fact">Right to left, too.</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // The workbench [364, 110, 1192, 1037] from the top of the page, beside the type; the camera keeps moving in.
+      const F = { scale: 1.125, x: 151, y: 0 };
+      tl.fromTo("#ar-cam", { scale: F.scale * 1.05, x: F.x - 50, y: F.y - 30, transformOrigin: "0 0" }, { ...F, duration: 0.45, ease: "expo.out" }, 0);
+      tl.fromTo("#ar-cam", { ...F }, { scale: 1.18, x: 110, y: -34, duration: 1.55, ease: "none", immediateRender: false }, 0.45);
+      tl.fromTo("#ar-kick", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.22, ease: "power4.out" }, 0.08);
+      tl.fromTo("#ar-h1", { scale: 1.6, opacity: 0, filter: "blur(12px)", transformOrigin: "0% 60%" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "expo.out" }, 0.36);
+      tl.fromTo("#ar-h2", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.26, ease: "expo.out" }, 0.72);
+      tl.fromTo("#ar-fact", { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, 0.5);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["arabic"] = tl;
+    })();
+  </script>
+</template>

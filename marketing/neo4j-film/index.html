@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>islam.museum — fourteen centuries in a graph</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0a2533; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+      #world { z-index: 1; }
+      #open, #scale, #v3d, #whole, #years, #grid, #chain, #positions, #arabic, #agents, #end { z-index: 2; }
+    </style>
+  </head>
+  <body>
+    <!-- The voice is the clock: every scene starts just before its line, and every line's start is in script/en.json. -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="64.5" data-width="1920" data-height="1080">
+      <div id="world" data-composition-id="world" data-composition-src="compositions/world.html" data-start="0" data-duration="64.5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="open" data-composition-id="open" data-composition-src="compositions/open.html" data-start="0" data-duration="10.2" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="scale" data-composition-id="scale" data-composition-src="compositions/scale.html" data-start="10.2" data-duration="7.8" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="v3d" data-composition-id="v3d" data-composition-src="compositions/v3d.html" data-start="18" data-duration="6" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="whole" data-composition-id="whole" data-composition-src="compositions/whole.html" data-start="24" data-duration="6.2" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="years" data-composition-id="years" data-composition-src="compositions/years.html" data-start="30.2" data-duration="3.8" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="grid" data-composition-id="grid" data-composition-src="compositions/grid.html" data-start="34" data-duration="4.4" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="chain" data-composition-id="chain" data-composition-src="compositions/chain.html" data-start="38.4" data-duration="5.8" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="positions" data-composition-id="positions" data-composition-src="compositions/positions.html" data-start="44.2" data-duration="4.4" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="arabic" data-composition-id="arabic" data-composition-src="compositions/arabic.html" data-start="48.6" data-duration="2" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="agents" data-composition-id="agents" data-composition-src="compositions/agents.html" data-start="50.6" data-duration="5" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="end" data-composition-id="end" data-composition-src="compositions/end.html" data-start="55.6" data-duration="8.9" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+
+      <!-- Music: the museum's own "Fourteen Centuries", cut so that it lifts at 18 s, lowered under each line (scripts/build-audio.mjs). -->
+      <audio id="a-bed" src="assets/audio/bed.wav" data-start="0" data-duration="64.5" data-track-index="3" data-volume="1"></audio>
+
+      <!-- The voice, one file per line (scripts/voice.mjs). -->
+      <audio id="v-l01" src="assets/audio/voice/l01.wav" data-start="0.3" data-duration="1.51" data-track-index="4" data-volume="1"></audio>
+      <audio id="v-l02" src="assets/audio/voice/l02.wav" data-start="2.1" data-duration="2.26" data-track-index="4" data-volume="1"></audio>
+      <audio id="v-l03" src="assets/audio/voice/l03.wav" data-start="4.7" data-duration="5.11" data-track-index="4" data-volume="1"></audio>
+      <audio id="v-l04" src="assets/audio/voice/l04.wav" data-start="10.4" data-duration="2.99" data-track-index="4" data-volume="1"></audio>
+      <audio id="v-l05" src="assets/audio/voice/l05.wav" data-start="13.7" data-duration="3.91" data-track-index="4" data-volume="1"></audio>
+      <audio id="v-l06" src="assets/audio/voice/l06.wav" data-start="18.45" data-duration="2.09" data-track-index="4" data-volume="1"></audio>
+      <audio id="v-l07" src="assets/audio/voice/l07.wav" data-start="24.25" data-duration="3.42" data-track-index="4" data-volume="1"></audio>
+      <audio id="v-l08" src="assets/audio/voice/l08.wav" data-start="30.45" data-duration="2.83" data-track-index="4" data-volume="1"></audio>
+      <audio id="v-l09" src="assets/audio/voice/l09.wav" data-start="34.15" data-duration="2.79" data-track-index="4" data-volume="1"></audio>
+      <audio id="v-l10" src="assets/audio/voice/l10.wav" data-start="38.6" data-duration="4.66" data-track-index="4" data-volume="1"></audio>
+      <audio id="v-l11" src="assets/audio/voice/l11.wav" data-start="44.4" data-duration="3.71" data-track-index="4" data-volume="1"></audio>
+      <audio id="v-l12" src="assets/audio/voice/l12.wav" data-start="48.75" data-duration="1.21" data-track-index="4" data-volume="1"></audio>
+      <audio id="v-l13" src="assets/audio/voice/l13.wav" data-start="50.75" data-duration="3.89" data-track-index="4" data-volume="1"></audio>
+      <audio id="v-l14" src="assets/audio/voice/l14.wav" data-start="55.95" data-duration="2.65" data-track-index="4" data-volume="1"></audio>
+      <audio id="v-l15" src="assets/audio/voice/l15.wav" data-start="59.2" data-duration="1.21" data-track-index="4" data-volume="1"></audio>
+
+      <!-- Effects, few and each with a cause on screen. Each is placed so its peak lands a frame after its picture. -->
+      <audio id="a-rows" src="assets/sfx/impact-bass-1.mp3" data-start="1.37" data-duration="2.1" data-track-index="5" data-volume="0.34"></audio>
+      <audio id="a-neo4j" src="assets/sfx/impact-bass-2.mp3" data-start="1.85" data-duration="2.59" data-track-index="6" data-volume="0.42"></audio>
+      <audio id="a-nodes" src="assets/sfx/pop.mp3" data-start="14.83" data-duration="0.7" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="a-rels" src="assets/sfx/pop.mp3" data-start="16.63" data-duration="0.7" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="a-into-views" src="assets/sfx/whoosh.mp3" data-start="17.87" data-duration="0.57" data-track-index="5" data-volume="0.36"></audio>
+      <audio id="a-click-turn" src="assets/sfx/click-soft.mp3" data-start="18.8" data-duration="0.36" data-track-index="6" data-volume="0.5"></audio>
+      <audio id="a-click-find" src="assets/sfx/click-soft.mp3" data-start="25.9" data-duration="0.36" data-track-index="6" data-volume="0.5"></audio>
+      <audio id="a-into-bench" src="assets/sfx/whoosh.mp3" data-start="38.27" data-duration="0.57" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="a-tools" src="assets/sfx/pop.mp3" data-start="53.7" data-duration="0.7" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="a-riser" src="assets/sfx/riser.mp3" data-start="51.64" data-duration="4.4" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="a-open" src="assets/sfx/impact-bass-1.mp3" data-start="55.58" data-duration="2.1" data-track-index="5" data-volume="0.4"></audio>
+      <audio id="a-mark" src="assets/sfx/impact-bass-2.mp3" data-start="58.87" data-duration="2.59" data-track-index="6" data-volume="0.42"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.to({}, { duration: 64.5 }, 0);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

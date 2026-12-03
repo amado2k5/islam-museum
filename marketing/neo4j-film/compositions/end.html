@@ -1,0 +1,60 @@
+<template>
+  <style>
+    @font-face { font-family: "IM Inter"; font-weight: 900; src: url("assets/fonts/inter-latin-900-normal.woff2") format("woff2"); }
+    @font-face { font-family: "IM Inter"; font-weight: 500; src: url("assets/fonts/inter-latin-500-normal.woff2") format("woff2"); }
+    @font-face { font-family: "IM Serif"; font-weight: 600; src: url("assets/fonts/source-serif-4-latin-600-normal.woff2") format("woff2"); }
+    @font-face { font-family: "IM Kufi"; font-weight: 700; src: url("assets/fonts/reem-kufi-arabic-700-normal.woff2") format("woff2"); }
+    #root { position: absolute; inset: 0; font-family: "IM Inter", sans-serif; font-weight: 900; color: #0a2533; text-transform: uppercase; letter-spacing: -0.035em; line-height: 0.9; }
+    .clip { position: absolute; inset: 0; }
+    .abs { position: absolute; white-space: nowrap; }
+    #en-a1 { left: 96px; top: 170px; font-size: 176px; }
+    #en-a2 { left: 96px; top: 346px; font-size: 176px; }
+    #en-a3 { left: 96px; top: 548px; font-size: 128px; color: #f9f8f6; background: #0a2533; padding: 18px 34px 26px; }
+    #en-a4 { left: 100px; top: 780px; font-weight: 500; font-size: 38px; letter-spacing: 0.01em; line-height: 1.2; text-transform: none; color: #113f4e; }
+    #en-mark { position: absolute; left: 384px; top: 170px; width: 280px; height: 280px; }
+    #en-mark img { width: 280px; height: 280px; display: block; }
+    #en-name { left: 716px; top: 178px; font-family: "IM Serif", serif; font-weight: 600; font-size: 150px; letter-spacing: -0.02em; text-transform: none; line-height: 1; color: #113f4e; }
+    #en-ar { left: 722px; top: 340px; font-family: "IM Kufi", sans-serif; font-weight: 700; font-size: 84px; letter-spacing: 0; line-height: 1.3; color: #7d5d1e; direction: rtl; }
+    #en-b1 { left: 0; right: 0; top: 540px; text-align: center; font-size: 58px; letter-spacing: 0; }
+    #en-b2 { left: 0; right: 0; top: 622px; text-align: center; font-size: 44px; letter-spacing: 0; color: #7d5d1e; }
+    .note { left: 0; right: 0; text-align: center; font-weight: 500; font-size: 29px; letter-spacing: 0.005em; text-transform: none; line-height: 1.3; color: #113f4e; }
+    #en-n1 { top: 760px; } #en-n2 { top: 808px; } #en-n3 { top: 856px; }
+  </style>
+  <div id="root" data-composition-id="end" data-width="1920" data-height="1080">
+    <!-- 55.95 s: "Open data. Open code. Free to build on." -->
+    <div id="en-a" class="clip" data-start="0" data-duration="3.4">
+      <div id="en-a1" class="abs">Open data.</div>
+      <div id="en-a2" class="abs">Open code.</div>
+      <div id="en-a3" class="abs">Free to build on.</div>
+      <div id="en-a4" class="abs">Data CC0 · Code MIT · Articles CC BY-SA 4.0</div>
+    </div>
+    <!-- 59.2 s: "islam.museum", then the card is held so its notes can be read -->
+    <div id="en-b" class="clip" data-start="3.4" data-duration="5.5">
+      <div id="en-mark"><img src="assets/brand/logo-mark.svg" alt="islam.museum" /></div>
+      <div id="en-name" class="abs">islam.museum</div>
+      <div id="en-ar" class="abs" lang="ar">متحف الإسلام</div>
+      <div id="en-b1" class="abs">The graph · the workbench · the API</div>
+      <div id="en-b2" class="abs">Kept in git · Neo4j AuraDB · Cloudflare Workers</div>
+      <div id="en-n1" class="abs note">Recorded from a local build of the site, 3 December 2026.</div>
+      <div id="en-n2" class="abs note">Records drafted by AI agents from named sources; most are drafts no editor has read.</div>
+      <div id="en-n3" class="abs note">Neo4j and AuraDB are trademarks of Neo4j, Inc. Synthetic voice.</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const punch = (id, t, from = 1.5) => tl.fromTo(id, { scale: from, opacity: 0, filter: "blur(12px)", transformOrigin: "0% 60%" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "expo.out" }, t);
+      // local time = film time - 55.6
+      punch("#en-a1", 0.41); punch("#en-a2", 1.27);
+      tl.fromTo("#en-a4", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "none" }, 0.85);
+      tl.fromTo("#en-a3", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.4, ease: "power4.out" }, 2.07);
+      tl.fromTo("#en-mark", { scale: 2.4, opacity: 0, rotation: -22 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.5, ease: "expo.out" }, 3.42);
+      tl.fromTo("#en-name", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.42, ease: "power3.out" }, 3.66);
+      tl.fromTo("#en-ar", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 3.96);
+      tl.fromTo(["#en-b1", "#en-b2"], { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, stagger: 0.15, ease: "power2.out" }, 4.12);
+      tl.fromTo(["#en-n1", "#en-n2", "#en-n3"], { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "none" }, 4.3);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["end"] = tl;
+    })();
+  </script>
+</template>
