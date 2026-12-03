@@ -15,6 +15,38 @@ open a new block on top with the new version and today's date.
 
 ## v3.1.0 — 2026-11-30
 ### Added
+- Object packet 27 — 20 objects drafted from museum records: a
+    candlestick of sheet brass inlaid with silver, eastern Anatolia,
+    1250–1350 (Cleveland 1951.539), a twelve-sided brass candlestick of
+    western Iran, ca. 1220–40, bearing blessings for the early owner Khwaja
+    Raihan (V&A O76909), a shamsa on the right folio of a Shahnama
+    frontispiece, Shiraz, Timurid period, c. 1444 (Cleveland 1945.169.a), a
+    frieze of three lustre-painted fritware tiles matching the Imam Reza
+    shrine frieze, probably Kashan, about 1215 (V&A O79378), a strand of
+    carnelian beads, Nishapur, 9th–12th century (Met 48.101.70), Khusraw's
+    anvil as a textual wonder attested by al-Mas'udi in the Muruj
+    al-Dhahab (gap dossier — book attestation, not a museum object), a tray
+    portraying courtly pleasures, Syria, Ayyubid period, 1240s (Cleveland
+    1945.386), a circular brass tray with inscriptions honouring a Mamluk
+    sultan al-Malik al-Nasir, Egypt probably Cairo, 1330–1360 (V&A O84523),
+    a Mosul tray dedicated to Badr al-Din Lu'lu', 1233–1259 (V&A O65754),
+    two Safavid white fritware sprinklers or bottles, Iran, 1650–1725
+    (V&A O182895 and O182896), an ivory casket of carved vegetation for the
+    daughter of Abd al-Rahman III, Madinat al-Zahra probably, 961–965 (V&A
+    O76558), a brass writing box made for Sultan Da'ud of Yemen dated AH
+    702 / AD 1302–3 over an earlier 1280s interior (V&A O108518), a brass
+    casket inlaid with zodiacal and princely imagery naming al-Malik
+    al-Adil II, Egypt or Syria, 1238–40 (V&A O70294), a Flower-Style Box
+    with Drawers of poplar, ebony and stained ivory, India, 17th century
+    (Met 1976.176.1), an illuminated manuscript of Surahs xxix–xxxiii,
+    Iran probably Shiraz, 1370–1380 (V&A O1786749), an illustrated
+    manuscript of al-Sufi's Book of the Images of the Fixed Stars, Iran,
+    late 15th century (Met 13.160.10), a swan-neck bottle (ashkdan) of
+    greenish glass, Iran, 19th century (Met 83.7.255 — first museum
+    accession on record), an Ottoman hanging of linen embroidered with
+    silk, Turkey, 1540–1699 (V&A O51392), and the Hinckelmann edition of
+    the Qur'an, Hamburg 1694 — a bibliographic Wikidata record rather than
+    a museum object.
 - Object packet 28 — 20 museum-object records drafted from museum records and Wikidata: a Syrian stonepaste pyxis luster-painted on incised white glaze, late 11th–early 12th century (Met 1998.298a, b), a carved ivory "Morgan Casket" from Southern Italy, 11th–12th century (Met 17.190.241, gift of J. Pierpont Morgan), the carved Umayyad facade of the desert palace of Mshatta now in Berlin (Wikidata Q700154), a folio from an Arabic Dioscorides Materia Medica, Baghdad, 1224 (Cleveland 1977.91), an illuminated Safavid folio from Sa'd's Gulistan, Tabriz, c. 1475–1500 with border c. 1550 (Cleveland 2006.148), thirteen Qur'an manuscript leaves — two ca. 1180 folios from Eastern Iran or Afghanistan (Met 29.160.23, .24), a late 13th–early 14th century leaf from Spain on parchment (Met 42.63), a dated 531 AH/1137 CE leaf from Iran or Iraq (Met 1996.238.2), a dated 707 AH/1307–8 leaf from Baghdad (Met 55.44), an early Kufic leaf on parchment probably from Syria, late 9th–early 10th century (Met 30.45), an all-gold Kufic folio from North Africa "800s" (Cleveland 1993.39), an Abbasid Kufic folio probably Egypt "800s" (Cleveland 1933.493), a Maghribi Kufic folio from Southern Spain "1200s–1300s" (Cleveland 1933.440), an illuminated recto from Herat, Safavid, "1500s" (Cleveland 1924.746.1.a), a Mamluk folio in Rayhani script "1300s" (Cleveland 1933.480), a Cairo Mamluk verso leaf in muhaqqa script on pink paper "1300s" (Cleveland 2013.102.b), a double-sided Seljuk leaf in eastern Kufic "1100s" (Cleveland 1939.507), and two V&A leaves from the Middle East — 10th century (O1786736 / MSL/1985/31) and 9th century (O1037625 / CIRC.161-1951).
 - Object packet 26 — 20 museum-object records drafted from museum records and Wikidata: the monumental Timurid mushaf of 'Umar Aqta' before 1405 (Met 18.17.1), an Ilkhanid Iranian Juz' 30 Qur'an manuscript ca. 1330–1340 (V&A MSL/1876/675), a Mughal painting of an aged mulla by Farrokh Beg 1610–1615 (V&A IM.10-1925), a limestone architectural fragment probably from Madinat al-Zahra 936–976 (V&A A.106-1919), the Elephant Clock as an invention record (Wikidata Q851797), the Sanaa palimpsests (Wikidata Q2710443), the British Library's incomplete Mughal Razmnama Or.12076 copied AH 1007/1598-99, two Bijapur Deccan paintings (V&A IS.197-1951 and IS.88-1965), an Alexandrian silver-gilt earring 1850–1870 (V&A 864-1873), an early Ottoman velvet fragment probably Bursa 1450–1550 (V&A 356-1897), a Fatimid tiraz band Egypt ca. 1000–1200 (V&A T.86-1937), two Kiswah pieces ca. 1910 and 1917–18 (V&A T.113-1932, T.439-1966), a Kashan mina'i bowl fragment 1200–20 (V&A 459-1888), two carved Samarra plaster roundels 836–880/900 (V&A A.86-1922, A.92-1922), a Mamluk mosque lamp probably for al-Nasir Hasan 1347–1361 (V&A 324-1900), a javelin with concealed poignard Iran(?) 19th century (Cleveland 1916.727), and a Seljuq Qur'an verso page 1100s (Cleveland 1933.488.b).
 - Place packet 20 — 20 places drafted from book dossiers: Palestine the district of Jerusalem between the Mediterranean and the Jordan, Trabzon on the Pontic shore at the end of the Caucasus range, the Tigris called "the river of Baghdad" at Wasit, Ma'arra al-Nu'man of Homs between Aleppo and Hama, Qarn al-Manazil on the Mecca-Ta'if road, Sfax on the Tunisian coast, Bari in the gulf of the Lombard lands, Menorca facing Barcelona, Qal'at Bani Hammad the mountain fortress city, Sus of the sugar lands of Khuzistan, Balad above Mosul on the Tigris, al-Hijr the dwellings of Thamud, Baburt of Arzan al-Rum in Armenia, Haditha on the upper Tigris, Hauran the district of Busra south of Damascus, Jur of Fars, al-Juzjan of Balkh in Khurasan, Khujanda on the Sayhun, Amul the greatest city of Tabaristan's plain, and Bahuwasir on the Kufa side of al-Mada'in.
