@@ -2,26 +2,27 @@
 id: person/jehane-noujaim
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jehane-noujaim.md}
 ---
 ## Summary
-Jehane Noujaim (born 17 May 1974) is an American documentary film director best known for Control Room, Startup.com, Pangea Day and The Square. {cite:wikipedia-jehane-noujaim-en} The Square was nominated for the Academy Award for Best Documentary, a first for an Egyptian film. {cite:wikipedia-jehane-noujaim-en} No source read for this record attests a personal religion for her, and her faith is recorded as unknown in her data record. {cite:wikipedia-jehane-noujaim-en}
+Jehan Najim (lahir 17 Mei 1974) adalah sutradara film dokumenter asal Amerika, yang paling dikenal lewat film "Control Room," "Startup.com," "Pangea Day," dan "The Field." {cite:wikipedia-jehane-noujaim-en} Al-Midan dinominasikan untuk Academy Award kategori Film Dokumenter Terbaik, sebuah preseden untuk film Mesir. {cite:wikipedia-jehane-noujaim-en} Tidak ada sumber yang membaca catatan ini yang membuktikan utang pribadinya, dan utangnya tercatat sebagai "tidak diketahui" dalam catatan datanya. {cite:wikipedia-jehane-noujaim-en}
 
-## Background
-She was born in Washington, D.C., to an Egyptian-Syrian-Lebanese father and an American mother born in Connecticut, and was raised in Kuwait and Cairo before moving to Boston by the age of 10, in 1984. {cite:wikipedia-jehane-noujaim-en} Her parents' origins are ancestry, not a faith attestation, and no religion is inferred for her from them. {cite:wikipedia-jehane-noujaim-en} She attended Milton Academy and entered Harvard University in 1992, switching from medicine to visual arts and philosophy and graduating magna cum laude in 1996. {cite:wikipedia-jehane-noujaim-en}
+## Latar Belakang
+Dia lahir di Washington, D.C. dari ayah Mesir, Suriah, Lebanon, dan ibu Amerika, lahir di Connecticut, dan tumbuh besar di Kuwait serta Kairo sebelum pindah ke Boston pada usia sepuluh tahun pada tahun 1984. {cite:wikipedia-jehane-noujaim-en} Asal-usul orang tuanya adalah silsilah, tanpa bukti agama, dan tidak ada utang yang bisa diambil dari mereka. {cite:wikipedia-jehane-noujaim-en} Ia belajar di Milton Academy dan masuk Harvard University pada tahun 1992, beralih dari kedokteran ke seni visual dan filsafat, lulus dengan predikat kehormatan pada tahun 1996. {cite:wikipedia-jehane-noujaim-en}
 
-## First documentaries
-Under a Gardiner fellowship she directed Mokattam, an Arabic film about a garbage-collecting village near Cairo, and joined MTV's news and documentary division as a segment producer for UNfiltered. {cite:wikipedia-jehane-noujaim-en} In 2001 she left to produce and direct Startup.com under D. A. Pennebaker, which won the DGA and IDA awards for best documentary. {cite:wikipedia-jehane-noujaim-en} She has also worked as a cinematographer on documentaries including Born Rich and Only the Strong Survive. {cite:wikipedia-jehane-noujaim-en}
+## Dokumenter Pertamanya
+Dengan hibah Gardner, dia menyutradarai 'Mokattam,' sebuah film Arab tentang desa pemulung sampah dekat Kairo, dan bergabung dengan divisi berita dan dokumenter MTV sebagai produser segmen untuk serial 'Unfiltered.' {cite:wikipedia-jehane-noujaim-en} Pada tahun 2001, ia meninggalkan pekerjaannya untuk memproduksi dan lulus Startup.com di bawah bimbingan D. A. Bennebaker, yang memenangkan dua penghargaan Directors Guild dan International Documentary Association untuk Dokumenter Terbaik. {cite:wikipedia-jehane-noujaim-en} Ia juga bekerja sebagai fotografer dalam dokumenter seperti "A Rich Boy" dan "Only the Strong Stay." {cite:wikipedia-jehane-noujaim-en}
 
-## Control Room and the TED Prize
-Control Room (2004) examines United States Central Command and its relations with Al Jazeera and other news organisations covering the 2003 invasion of Iraq, asking how viewers perceive images of war. {cite:wikipedia-jehane-noujaim-en} In 2006 she won the TED Prize for the film, and used her wish to organise Pangea Day, a live global film event held on 10 May 2008 linking New York, Rio de Janeiro, London, Dharamsala, Cairo, Jerusalem and Kigali. {cite:wikipedia-jehane-noujaim-en}
+## Ruang Kontrol dan Penghargaan TED
+"Control Room" (2004) membahas Komando Pusat AS dan hubungannya dengan Al Jazeera serta media lain yang meliput invasi Irak tahun 2003, bertanya-tanya bagaimana penonton memandang gambar perang. {cite:wikipedia-jehane-noujaim-en} Pada tahun 2006, ia memenangkan TED Award untuk film tersebut dan menggunakan keinginannya untuk mengorganisir 'Pangea Day,' sebuah acara film langsung global yang diadakan pada 10 Mei 2008, menghubungkan New York, Rio de Janeiro, London, Dharamsala, Kairo, Yerusalem, dan Kigali. {cite:wikipedia-jehane-noujaim-en}
 
-## The Square
-The Square (2013) follows young revolutionaries in Tahrir Square from the fall of President Mubarak into the uncertainty of military rule. {cite:wikipedia-jehane-noujaim-en} During filming she was arrested on three occasions, and the film was withheld from viewers in Egypt by censorship, so she released it online. {cite:wikipedia-jehane-noujaim-en} It won acclaim at Sundance and Toronto, the DGA Award in 2014, and an Academy Award nomination. {cite:wikipedia-jehane-noujaim-en}
+## Alun-alun
+"The Square" (2013) mengikuti para revolusioner muda di Tahrir Square dari jatuhnya Presiden Mubarak hingga ambiguitas pemerintahan militer. {cite:wikipedia-jehane-noujaim-en} Selama proses syuting, ia ditangkap tiga kali, sensor mencegah pemutaran film di Mesir, sehingga ia merilisnya secara online. {cite:wikipedia-jehane-noujaim-en} Film ini mendapat pujian dari Sundance, Toronto, Directors Guild Award pada tahun 2014, dan dinominasikan untuk Oscar. {cite:wikipedia-jehane-noujaim-en}
 
-## Later work
-With Karim Amer she directed The Great Hack (2019), on the Facebook–Cambridge Analytica data scandal, and The Vow (2020–2022), a documentary series on the NXIVM organisation and its leader Keith Raniere. {cite:wikipedia-jehane-noujaim-en} She has also served as executive producer on Flight/Risk (2022) and Defiant (2023). {cite:wikipedia-jehane-noujaim-en}
+## Karya-karya Selanjutnya
+Karim Amer ikut menyutradarai "The Big Hack" (2019), tentang skandal data Facebook dan Cambridge Analytica, serta "The Covenant" (2020–2022), sebuah serial dokumenter tentang organisasi Nexium dan pemimpinnya Keith Raniere. {cite:wikipedia-jehane-noujaim-en} Ia juga pernah menjadi produser eksekutif untuk "Journey/Risk" (2022) dan "United" (2023). {cite:wikipedia-jehane-noujaim-en}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

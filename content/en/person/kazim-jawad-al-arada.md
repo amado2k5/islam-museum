@@ -2,14 +2,14 @@
 id: person/kazim-jawad-al-arada
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kazim-jawad-al-arada.md}
 ---
+## Ringkasan
+Kazem Jawad Afwan Al-Ardi adalah seorang penyair, penulis, dan penerjemah asal Irak, lahir di Nasiriyah, Irak selatan. {cite:mawsuat-a3lam-ulama-adaba}.
 
-## Overview
-Kazim Jawad Afwan al-Ardi, an Iraqi poet, writer and translator, born in Nasiriyah in southern Iraq. {cite:mawsuat-a3lam-ulama-adaba}
+## Kehidupannya
+Ia lahir pada tahun 1928 M dan meninggal pada tahun 1984 M (setara dengan 1405 H) {cite:mawsuat-a3lam-ulama-adaba}.
 
-## Life
-He was born in 1928 CE, and died in 1984 CE (corresponding to 1405 AH). {cite:mawsuat-a3lam-ulama-adaba}
-
-## What is not stated here
-The data do not record his works or the details of his life. It needs an additional source.
+## Apa yang tidak disebutkan di sini
+Data tersebut tidak mencakup bisnis atau detail biografinya. Dia membutuhkan sumber tambahan.

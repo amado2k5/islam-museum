@@ -1,15 +1,15 @@
 ---
 id: person/kab-ibn-suwar
 lang: en
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/kab-ibn-suwar.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kab-ibn-suwar.md}
 ---
-## Abstract
-The governor of Basra, Ka'b ibn Sur al-Azdi, was appointed by Umar and Uthman and was among the nobles and scholars among them. {cite:siyar-alam-nubala-ideas-house p.3116}
+## Ringkasan
+Gubernur Basra, Ka'b ibn Sur al-Azdi, diangkat oleh Umar dan Uthman dan termasuk di antara bangsawan dan ulama di antara mereka. {cite:siyar-alam-nubala-ideas-house p.3116}
 
-## Killing on camel day
-On Camel Day, in the thirty-sixth year, when a western arrow came to him and killed him, it is said that he stood up to preach and remind the people. {cite:siyar-alam-nubala-ideas-house p.3116}
+## Membunuh di Hari Kecantikan
+Pada Hari Unta di tahun ketiga puluh enam, ketika panah barat datang dan membunuhnya, dikatakan bahwa ia berdiri untuk berkhotbah dan mengingatkan orang-orang. {cite:siyar-alam-nubala-ideas-house p.3116}
 
-## Added by Al-Sallabi: Camel Day
-Al-Sallabi states that the ruler of Basra, Ka'b ibn Sur, carried a Qur'an and called both sides to the Book of God and peace based on it. The Sabaeler threw him with a razor in front of Ali's army and killed him with the Qur'an in his hand. {cite:sallabi-ali-vol2 p. 58} Aisha later ordered the clashes to stop and is reported to have summoned Uthman's killers. {cite:sallabi-ali-vol2 p. 59}
+## Ditambahkan oleh pasif: Hari Unta
+Al-Salbi menceritakan bahwa penguasa Basra, Ka'b ibn Sur, membawa Al-Qur'an dan memanggil kedua pihak kepada Kitab Allah dan damai atas dirinya. Sang sabiler melemparkannya dengan pisau cukur di depan pasukan Ali dan membunuhnya sambil memegang Al-Qur'an di tangannya. {cite:sallabi-ali-vol2 p. 58} Aisha kemudian memerintahkan penghentian bentrokan dan dikatakan telah memanggil para pembunuh Uthman. {cite:sallabi-ali-vol2 p. 59}

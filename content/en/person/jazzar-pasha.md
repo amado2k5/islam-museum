@@ -2,33 +2,34 @@
 id: person/jazzar-pasha
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jazzar-pasha.md}
 ---
 
 ## Summary
 
-Ahmad Pasha al-Jazzar (c. 1720/1730s–1804) was the Acre-based Ottoman governor of Sidon Eyalet from 1776 until his death, and at intervals governor of Damascus {cite:wikipedia-jazzar-pasha-en}. He is best known for defending Acre against Napoleon in 1799 and for the buildings he left in the city, among them the el-Jazzar Mosque and the Khan al-Umdan {cite:wikipedia-jazzar-pasha-en} {cite:wikipedia-jazzar-pasha-ar}.
+Ahmed Pasha al-Jazzar (sekitar 1720/dekade ketiga abad kedelapan belas – 1804) adalah gubernur Ottoman Sidon, tinggal di Acre dari tahun 1776 hingga wafatnya, dan menjabat secara berkala sebagai gubernur Damaskus {cite:wikipedia-jazzar-pasha-en}. Ia menjadi terkenal karena mempertahankan Acre dari Napoleon pada tahun 1799 dan bangunan-bangunan yang tersisa di sana, termasuk Masjid Butcher dan Khan al-Umdan {cite:wikipedia-jazzar-pasha-en} {cite:wikipedia-jazzar-pasha-ar}.
 
-## Origins and Egypt
+## Asal-usulnya dan Mesir
 
-Al-Jazzar was born, possibly as Ahmed Pervan, to the Pervan family of Fatnica near Stolac in Herzegovina; the Arabic article states plainly that his family was Christian {cite:wikipedia-jazzar-pasha-en} {cite:wikipedia-jazzar-pasha-ar}. The accounts of his flight from Bosnia as a youth differ — Volney's biography has him flee at sixteen, Olivier's at seventeen after a stabbing — and he drifted through Anatolia as a sailor before selling himself to a slave trader; in Olivier's account he subsequently converted to Islam in Egypt, while the Arabic article says he embraced Islam of his own will after being sold to the Sublime Porte {cite:wikipedia-jazzar-pasha-en} {cite:wikipedia-jazzar-pasha-ar}. In Egypt he served Mamluk officials, and when Bedouin killed his master Abdullah Bey he ambushed them and killed some seventy tribesmen, earning the name al-Jazzar, 'the Butcher', an epithet of respect for one who slaughtered Bedouin raiders {cite:wikipedia-jazzar-pasha-en}.
+Al-Jazzar, kemungkinan bernama Ahmed Barfan, lahir dalam keluarga Barfan di Vatnica dekat Stolak, Herzegovina; artikel berbahasa Arab menyatakan bahwa keluarganya beragama Kristen {cite:wikipedia-jazzar-pasha-en} {cite:wikipedia-jazzar-pasha-ar}. Cerita berbeda tentang pelariannya dari Bosnia saat masih anak-anak: menurut Volny, ia melarikan diri pada usia enam belas tahun; menurut Olivier, ia melarikan diri pada usia tujuh belas tahun setelah menikam seorang wanita; kemudian ia berlayar melalui Anatolia hingga menjual dirinya kepada seorang pedagang budak; menurut Olivier, ia kemudian memeluk Islam di Mesir, sementara artikel Arab mengatakan ia dijual ke Sublime Porte dan memeluk Islam dengan sukarela {cite:wikipedia-jazzar-pasha-en} {cite:wikipedia-jazzar-pasha-ar}. Di Mesir, ia melayani pejabat Mamluk. Ketika orang Badui membunuh tuannya Abdullah Bey sebagai komandan dan membunuh sekitar tujuh puluh dari mereka, ia mendapat gelar 'Sang Tukang Jagal,' gelar yang merupakan tanda penghormatan kepada mereka yang membantai penjajah Badui {cite:wikipedia-jazzar-pasha-en}.
 
-## Under Ali Bey, and the break
+## Dengan Ali Bey dan perpisahannya darinya
 
-Ali Bey al-Kabir, impressed by his loyalty and courage, adopted al-Jazzar as his protégé and appointed him sanjak-bey of Cairo, where he enforced law and order as a chief enforcer {cite:wikipedia-jazzar-pasha-en}. He fell out with Ali Bey in 1768 after refusing to take part in the assassination of another former master, fled to Syria, defended Beirut against the Russian navy and Daher al-Umar, surrendered, entered Daher's service and then defected from him {cite:wikipedia-jazzar-pasha-en}.
+Ali Bey yang Agung mengagumi kesetiaan dan keberaniannya, sehingga ia menunjuknya sebagai sekutu dan menjabat sebagai Sanjak Beg Kairo, menjadikannya pelaksana utama perintahnya dalam menetapkan keamanan {cite:wikipedia-jazzar-pasha-en}. Kemudian terjadi perselisihan di antara mereka pada tahun 1768 ketika al-Jazzar menolak ikut serta dalam pembunuhan mantan tuannya yang lain, sehingga ia melarikan diri ke Levant dan mempertahankan Beirut dari armada Rusia dan Zahir al-Omar, lalu menyerah dan masuk ke dinas Dhahir sebelum berbalik melawannya {cite:wikipedia-jazzar-pasha-en}.
 
-## Acre and Damascus
+## Acre dan Damaskus
 
-After the Ottomans eliminated Daher, al-Jazzar became their garrison commander in Acre, and in 1776 governor of Sidon with his capital at Acre, which he strongly fortified {cite:wikipedia-jazzar-pasha-en}. He held the governorship of Damascus for four separate terms between 1785 and 1804, each time gaining influence against his rivals of the Azm family {cite:wikipedia-jazzar-pasha-en}. In 1799, with the help of the British navy, he defended Acre from Napoleon, forcing him to withdraw from Palestine {cite:wikipedia-jazzar-pasha-en} {cite:wikipedia-jazzar-pasha-ar}. His rule improved road security and made Acre and Beirut prosper, though his military expeditions and exploitative taxation drove high emigration {cite:wikipedia-jazzar-pasha-en}.
+Setelah Ottoman menyingkirkan Zahir al-Umar, al-Jazzar menjadi komandan garnisun Acre, kemudian gubernur Sidon pada tahun 1776, menjadikan Acre sebagai ibu kotanya dan memperkuatnya dengan kuat {cite:wikipedia-jazzar-pasha-en}. Ia menjabat sebagai gubernur Damaskus sebanyak empat kali antara tahun 1785 dan 1804, setiap kali memperoleh pengaruh yang lebih dalam terhadap para pesaingnya dari keluarga Al-Azm {cite:wikipedia-jazzar-pasha-en}. Pada tahun 1799, dengan bantuan armada Inggris, ia mempertahankan Acre dari Napoleon dan memaksanya mundur dari Palestina {cite:wikipedia-jazzar-pasha-en} {cite:wikipedia-jazzar-pasha-ar}. Ia meningkatkan keamanan jalan dan membuat Acre serta Beirut makmur, meskipun kampanye dan pajaknya yang keras mendorong banyak orang untuk berimigrasi {cite:wikipedia-jazzar-pasha-en}.
 
-## Death
+## Kematiannya
 
-Al-Jazzar was afflicted with a tertian fever from August 1803, and the English article records that he died on 7 May 1804 {cite:wikipedia-jazzar-pasha-en}. The Arabic article gives 23 April 1804, and Wikidata agrees with it {cite:wikipedia-jazzar-pasha-ar} {cite:wikidata-jazzar-pasha}. He was succeeded in Acre by his mamluk Sulayman Pasha al-Adil {cite:wikipedia-jazzar-pasha-en}.
+Ia tertular demam hay sejak Agustus 1803, dan artikel berbahasa Inggris mencatat kematiannya pada 7 Mei 1804 {cite:wikipedia-jazzar-pasha-en}. Adapun artikel Arab, tercantum 23 April 1804, dan setuju dengan Wikidata {cite:wikipedia-jazzar-pasha-ar} {cite:wikidata-jazzar-pasha}. Ia digantikan di Acre, yang dimiliki oleh Suleiman Pasha al-Adil {cite:wikipedia-jazzar-pasha-en}.
 
-## Faith
+## Agama
 
-No source read names a legal school for the man himself. Born to a Christian family in Bosnia, he converted to Islam — in Egypt, in the English article's account; of his own will, in the Arabic article's — and lived and ruled as a Muslim Ottoman pasha, building his mosque in Acre {cite:wikipedia-jazzar-pasha-en} {cite:wikipedia-jazzar-pasha-ar}. His birth religion is origin, not attestation of a school, generic Islam names no value in the museum's list, and Wikidata gives only Islam {cite:wikidata-jazzar-pasha}. His faith is therefore recorded as unknown.
+Tidak ada sumber melek huruf yang menyebutkan sekolah yurisprudensi orang yang sama. Ia lahir dalam keluarga Kristen di Bosnia dan memeluk Islam—di Mesir dalam novel esai berbahasa Inggris, dan dengan sukarela dalam novel esai Arab—hidup dan memerintah di bawah Pasha Ottoman Muslim serta membangun masjidnya di Acre {cite:wikipedia-jazzar-pasha-en} {cite:wikipedia-jazzar-pasha-ar}. Agama asalnya bukanlah bukti adanya sekte, dan Islam secara umum tidak memiliki nilai dalam nilai-nilai museum, dan hanya Wikidata yang menyajikan Islam {cite:wikidata-jazzar-pasha}. Oleh karena itu, catatan keagamaannya tidak diketahui.
 
-## Notes for researchers
+## Catatan untuk Peneliti
 
-His birth year is the most contested fact of his life: one source lists 1720, Philipp judges the 1730s more likely, the Arabic article gives 1734 in its heading and 1735 in its text, and Wikidata gives 1722 {cite:wikipedia-jazzar-pasha-en} {cite:wikipedia-jazzar-pasha-ar} {cite:wikidata-jazzar-pasha}. Wikidata's death place, Damascus, is supported by neither article and is not followed {cite:wikidata-jazzar-pasha}. His service under Ali Bey al-Kabir is written once, as a patron_of edge in Ali Bey's record.
+Tahun kelahirannya adalah peristiwa paling kontroversial dalam hidupnya: satu sumber menyebutkan 1720 dan Philip lebih memilih dekade ketiga abad itu, artikel Arab menyebutkan 1734 di awal dan 1735 di dasar, dan Wikidata menyebutkan 1722 {cite:wikipedia-jazzar-pasha-en} {cite:wikipedia-jazzar-pasha-ar} {cite:wikidata-jazzar-pasha}. Adapun tempat kematian di Wikidata, yaitu Damaskus, tidak ada artikel yang mendukungnya dan tidak diikuti {cite:wikidata-jazzar-pasha}. Pengabdiannya kepada Ali Bek yang Agung hanya tertulis sekali, dan tautan sponsor tercatat dalam catatan Ali Bek.

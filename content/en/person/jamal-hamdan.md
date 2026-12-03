@@ -2,10 +2,10 @@
 id: person/jamal-hamdan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jamal-hamdan.md}
 ---
+## Ringkasan
+Gamal Mahmoud Saleh Hamdan adalah seorang ahli geografi Mesir, lahir di Ghariya Anay, salah satu desa di Pusat Qalyub. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Overview
-Jamal Mahmud Salih Hamdan, an Egyptian geographer, born in Gharyat Anay, one of the villages of the Qalyubiya district centre. {cite:mawsuat-a3lam-ulama-adaba}
-
-The data give his birth as 1928 CE (1347 AH) and his death as 1993 CE (1414 AH), from the encyclopaedia alone. These dates need a second source. The rest needs an additional source.
+Data menyebutkan kelahirannya pada tahun 1928 M (1347 H) dan kematiannya pada tahun 1993 M (1414 H), hanya dari ensiklopedia tersebut, dan sumber kedua diperlukan. Selain itu, sumber tambahan diperlukan.

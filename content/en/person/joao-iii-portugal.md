@@ -2,10 +2,11 @@
 id: person/joao-iii-portugal
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/joao-iii-portugal.md}
 ---
-## Summary
-King of Portugal in [[person/khayr-al-din-barbarossa|Khayr al-Din Barbarossa]]'s day {cite:dawlat-uthmaniyya-salabi p. 219}.
+## Ringkasan
+Raja Portugal pada [[person/khayr-al-din-barbarossa|Khair al-Din Barbarossa]] Hari {cite:dawlat-uthmaniyya-salabi p. 219}.
 
-## The consultation
-When word reached him that the Ottoman fleet under Khayr al-Din had reached North Africa on 3 Rabi' I 941/13 September 1534, he sent a consultation to the nobles, notables and bishops of his realm: should Safi and Azemmour be left to the Moroccans, or held as fortresses? The clergy's answers were near-unanimous in advising abandonment of the southern posts — Santa Cruz, Safi, Azemmour — as worth far less than their cost, and the concentration of force on the northern positions and Ceuta's defences against a feared attack by Khayr al-Din {cite:dawlat-uthmaniyya-salabi p. 219}.
+## Konsultasi
+Ketika ia menerima kabar bahwa armada Ottoman yang dipimpin oleh Khair ad-Din telah tiba di Afrika Utara pada 3 Rabi' al-Awwal 941/13 September 1534, ia mengirimkan nasihat kepada para bangsawan, bangsawan, dan uskup kerajaannya: Haruskah Safi dan Azmour diserahkan kepada orang Maroko atau dijadikan benteng? Jawaban para rohaniwan hampir bulat menyarankan untuk meninggalkan posisi selatan—Santa Cruz, Safi, Azmour—menganggapnya jauh lebih rendah nilainya daripada biayanya, dan memusatkan pasukan pada posisi utara serta pertahanan Ceuta dari serangan dahsyat dari Khayr ad-Din {cite:dawlat-uthmaniyya-salabi p. 219}.

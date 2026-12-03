@@ -2,16 +2,17 @@
 id: person/imad-al-din-zangi-ii
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/imad-al-din-zangi-ii.md}
 ---
 
 ## Overview
-Imad al-Din Zangi ibn Qutb al-Din Mawdud ibn Zangi, lord of Sinjar and then of Aleppo. He was the brother-in-law of al-Malik al-Salih Isma'il ibn Nur al-Din. {cite:kamil-ibn-al-athir p.106-108}
+Imad al-Din Zanqi ibn Qutb al-Din Mawdud ibn Zangi, penguasa Sinjar dan kemudian Aleppo. Ia adalah menantu al-Malik al-Salih Ismail ibn Nur al-Din. {cite:kamil-ibn-al-athir p.106-108}
 
-## Upbringing
-Nur al-Din took charge of his upbringing, and loved him and favoured him. {cite:kamil-ibn-al-athir p.106-108}
+## Asal Usul
+Nur al-Din bertanggung jawab atas didikannya, mencintai, dan memihak kepadanya. {cite:kamil-ibn-al-athir p.106-108}
 
-## Aleppo and Sinjar
-When his nephew al-Malik al-Salih died in 577 AH, he bequeathed Aleppo to Izz al-Din Mas'ud, lord of Mosul, over him. He insisted on claiming it in exchange for Sinjar, and threatened to hand Sinjar over to Salah al-Din. He then took over Aleppo, and his brother took Sinjar from him. {cite:kamil-ibn-al-athir p.106-108}
+## Aleppo dan Sinjar
+Ketika keponakannya Raja al-Salih meninggal pada tahun 577 H, ia mewariskan Aleppo kepada Izz al-Din Mas'ud, penguasa Mosul. Ia bersikeras mengklaimnya sebagai imbalan atas Sinjar dan mengancam akan menyerahkan Sinjar kepada Salah al-Din. Ia kemudian merebut Aleppo dan mengambil saudaranya, Sinjar. {cite:kamil-ibn-al-athir p.106-108}
 
-Ibn al-Athir's account of his relations with the other parties is not completed by a second source. It needs an additional source.
+Catatan Ibn al-Athir tentang hubungannya dengan pihak lain tidak dilengkapi dengan sumber sekunder. Sumber tambahan diperlukan.

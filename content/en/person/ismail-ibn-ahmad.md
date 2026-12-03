@@ -2,14 +2,15 @@
 id: person/ismail-ibn-ahmad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ismail-ibn-ahmad.md}
 ---
 
 ## Overview
-Isma'il ibn Ahmad al-Samani. Al-Tabari relates that he captured Amr ibn al-Layth in 287 AH, and that al-Mu'tadid praised him for it. {cite:tabari-tarikh-abu-al-fadl j.10 p.76} {cite:tabari-tarikh-abu-al-fadl j.10 p.77}
+Ismail ibn Ahmad al-Samani. Al-Tabari menceritakan bahwa ia menangkap Amr ibn al-Layth pada tahun 287 H, dan sang agresor memujinya atas hal itu. {cite:tabari-tarikh-abu-al-fadl j.10 p.76} {cite:tabari-tarikh-abu-al-fadl j.10 p.77}
 
-## After his brother
-Al-Mas'udi says that the rule passed to him after the death of his brother Nasr ibn Ahmad in 289 AH. Al-Mu'tadid sent him rich gifts and three hundred thousand dinars, to distribute among his followers and send them to Sistan to fight Tahir ibn Muhammad ibn Amr ibn al-Layth. {cite:muruj-al-dhahab p.628-632}
+## Atas nama saudaranya
+Al-Mas'udi mengatakan bahwa pemerintahan itu berpindah kepadanya setelah kematian saudaranya Nasr ibn Ahmad pada tahun 289 H. Al-Mu'taad mengirimkan hadiah yang melimpah dan tiga ratus ribu dinar untuk dibagikan kepada para pengikutnya dan mengirimnya ke Sistan untuk melawan Tahir ibn Muhammad ibn Amr ibn al-Layth. {cite:muruj-al-dhahab p.628-632}
 
-## The Turkish campaign
-Ibn al-Jawzi says that he raided the lands of the Turks in 280 AH, conquered the city of their king, and captured the king and Khatun. {cite:muntazam-ibn-al-jawzi p.146}
+## Kampanye Turki
+Ibn al-Jawzi mengatakan ia menyerang wilayah Turki pada tahun 280 H, menyerbu kota mereka, dan menangkap raja serta Khatun. {cite:muntazam-ibn-al-jawzi p.146}

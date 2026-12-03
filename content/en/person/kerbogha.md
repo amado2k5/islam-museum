@@ -2,17 +2,18 @@
 id: person/kerbogha
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kerbogha.md}
 ---
 
 ## Overview
-Kerbogha, one of the Seljuq amirs and lord of Mosul. {cite:tarikh-ibn-khaldun-ibar}
+Karbuga, salah satu pangeran Seljuk dan penguasa Mosul. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Mosul
-He took it after Aqsunqur and Buzan, when Tutush arrested them in Aleppo. {cite:tarikh-ibn-khaldun-ibar}
+Ia merebutnya setelah Aksanqur dan Buzan, ketika Tutuş menangkap mereka di Aleppo. {cite:tarikh-ibn-khaldun-ibar}
 
-## His wars
-Strife and wars took place between him and [[person/sukman-ibn-artuq|Sukman ibn Artuq]]. In one of them he captured Yaqut, son of Sukman, and imprisoned him in the fortress of Mardin with the singer, lord of the fortresses. He marched to besiege Amid, and Sukman fought him fiercely and then defeated him. {cite:tarikh-ibn-khaldun-ibar}
+## Perang-perangnya
+Konflik dan perang pecah antara dia dan [[person/sukman-ibn-artuq|Sahkman ibn Artouq]]. Dalam salah satu serangan tersebut, Yaqub ibn Sokman ditangkap dan dipenjara di benteng Mardin bersama penyanyi Sayyid al-Hasun. Ia berbaris mengepung Amid, melawannya dengan sengit, lalu mengalahkannya. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Death
-He died in 495 AH, and after him Musa the Turkmen took Mosul. The Gregorian date is derived from the Hijri date. {cite:tarikh-ibn-khaldun-ibar}
+Ia meninggal pada tahun 495 H, setelah itu Musa al-Turkmen merebut Mosul. Sejarah Gregorian berasal dari kalender Hijriah. {cite:tarikh-ibn-khaldun-ibar}

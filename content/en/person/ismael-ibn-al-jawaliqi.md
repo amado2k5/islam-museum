@@ -2,10 +2,11 @@
 id: person/ismael-ibn-al-jawaliqi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ismael-ibn-al-jawaliqi.md}
 ---
 ## Overview
-Isma'il Ibn al-Jawaliqi, man of letters and son of a man of letters — Abu'l-Qasim b. Abi Mansur the Hanbali; born Sha'ban 512, he heard Abu'l-Husayn, read Qur'an and adab under his father, was versed in language, Arabic and letters with a fine bearing, and took his father's place at the caliphal palace. {cite:shadharat-dhahab p. 729-730}
+Ismail ibn al-Jawaali, seorang sastra dan putra seorang sastra — Abu al-Qasim ibn Abi Mansur al-Hanbali; lahir di Sha'ban pada tahun 512 H, mendengarkan Abu al-Husayn, mempelajari Al-Qur'an dan sastra di bawah bimbingan ayahnya, mahir dalam bahasa, bahasa Arab, dan sastra, serta menggantikan ayahnya di istana kekhalifahan. {cite:shadharat-dhahab p. 729-730}
 
-## His contemporaries' praise
-Ibn al-Jawzi said, "we never saw a son so like his father, even in his walk and gestures"; Ibn al-Najjar called him "of the notables of scholars in letters — sound of transmission, much memorised, a proof, trustworthy, noble, of a fine hand." He died Friday mid-Shawwal 575 and was buried in Imam Ahmad's cemetery. {cite:shadharat-dhahab p. 729-730}
+## Pujian terhadap kebersamaannya
+Ibn al-Jawzi berkata: "Kami belum pernah melihat seorang putra yang menyerupai ayahnya bahkan dalam langkah dan gerakannya"; Ibn al-Najjar menggambarkannya sebagai "salah satu ulama paling terkemuka dalam sastra — suara transmisi, orang yang hafal, pemandu yang dapat diandalkan, mulia dengan cara yang baik." Ia meninggal pada hari Jumat, pertengahan Shawwal 575 H, dan dimakamkan di pemakaman Imam Ahmad. {cite:shadharat-dhahab p. 729-730}
