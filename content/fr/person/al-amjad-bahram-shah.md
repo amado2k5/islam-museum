@@ -2,15 +2,14 @@
 id: person/al-amjad-bahram-shah
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-amjad-bahram-shah.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-amjad-bahram-shah.md}
 ---
-## Présentation
-Al-Malik al-Amjad Majd al-Din Abu al-Muzaffar Bahram Shah ibn Farrukhshah ; il régna sur Baalbek pendant cinquante ans après son père — prodigue, généreux, poète et bienfaiteur — jusqu’à ce qu’al-Ashraf ibn al-Adil le chasse et qu’il s’installe à Damas. {cite:wafayat-ayan}
+## Vue d'ensemble
+Al-Malik al-Amjad Majd al-Din Abu'l-Muzaffar Bahram Shah b. Farrukhshah ; il régna sur Baalbek cinquante ans après son père — généreux, généreux, poète et bienfaiteur — jusqu'à ce qu'al-Ashraf b. al-'Adil le chasse et il déménage à Damas. {cite:wafayat-ayan}
 
-## Son assassinat
-Dans les Shadharat : un beau mamelouk à son service avait volé des instruments d’écriture en or valant deux cents dinars, qu’on retrouva en sa possession ; dans la nuit du mercredi 8 shawwal, il ouvrit le trésor, prit l’épée d’al-Amjad — qui jouait aux échecs —, le frappa à l’épaule et le poignarda au flanc, et celui-ci mourut. Le mamelouk s’enfuit ; les mamelouks le poursuivirent et le tuèrent. Al-Amjad fut enterré dans le mausolée de son père sur la terrasse nord. On le vit en rêve ; à la question « Que t’a fait Dieu ? », il répondit : « J’étais, à cause de mon péché, dans la crainte * cette crainte m’a quitté * j’ai mis mon âme à l’abri de ses calamités * j’ai vécu, ô homme, quand je suis mort. » {cite:shadharat-dhahab p. 127}
+## Son meurtre
+Dans le Shadharat : un encrier en or de sa valeur de deux cents dinars avait été volé et retrouvé à la surface avec un beau mamelouk à lui, qu'il enferma dans un placard de sa maison ; dans la nuit du mercredi 8, Shawwal, le mamelouk, ouvrit le placard, prit l'épée d'al-Amjad — al-Amjad jouait aux échecs — le frappa à l'épaule et lui transperça le flanc, et il mourut. Le mamelouk s'enfuit, les mamelouks le poursuivirent et le tuèrent ; al-Amjad fut enterré dans le mausolée de son père sur la terrasse nord. On le vit dans un rêve — on lui demanda « qu'est-ce que Dieu t'a fait ? » il répondit : « J'étais, pour mon péché, craint * que la peur m'ait quitté * J'ai protégé mon âme de ses calamités * J'ai vécu, ô homme, quand je suis mort. » {cite:shadharat-dhahab p. 127}
+
+## Dans Shadharat al-Dhahab, volume 7
+Ibn al-Imad cite, parmi les décès de 628 H, al-Malik al-Amjad Majd al-Din Abu al-Muzaffar Bahram Shah ibn Farrukh Shah ibn Shahanshah ibn Ayyub ibn Shadhi, seigneur de Baalbek, et affirme qu'il la gouverna pendant cinquante ans après son père et fut un poète et bienfaiteur généreux et noble. {cite:shadharat-dhahab vol. 7 pp. 222-223} Il raconte qu'un de ses beaux mamlouks l'a tué à Damas, à Shawwal. Un encrier en or valant deux cents dinars lui avait été volé et retrouvé avec ce mamelouk, qu'il enferma dans un placard de chez lui ; dans la nuit du mercredi 8 de Shawwal, le mamelouk ouvrit le placard avec un couteau qu'il avait, avec lequel il tira la charnière de la porte, prit l'épée d'al-Amjad alors qu'il jouait aux échecs, le frappa à l'épaule et le poignarda avec l'épée sur le flanc, et il mourut. {cite:shadharat-dhahab vol. 7 p. 223} Les mamelouks s'enfuirent, les autres mamelouks se soulevèrent contre lui et le tuèrent, et al-Amjad fut enterré dans la tombe de son père sur le Sharaf du nord. {cite:shadharat-dhahab vol. 7 p. 223}

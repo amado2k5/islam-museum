@@ -2,16 +2,13 @@
 id: person/al-hafizi-muhammad-ibn-ahmad-ibn-abd-al-qadir
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-hafizi-muhammad-ibn-ahmad-ibn-abd-al-qadir.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-hafizi-muhammad-ibn-ahmad-ibn-abd-al-qadir.md}
 ---
-## Présentation
-Muhammad ibn Ahmad ibn Abd al-Qadir al-Hafizi, de la famille Hafizi des notables de Rijal Alma en Asir, dont l’ascendance rejoint le cheikh Abu al-Abbas ibn Musa. Il naquit en 1176 H (1762 ap. J.-C.) et mourut en 1237 H (1821 ap. J.-C.). {cite:mawsuat-a3lam-ulama-adaba p.79}
+## Vue d'ensemble
+Muhammad ibn Ahmad ibn Abd al-Qadir al-Hafizi, de la famille Hafizi de notables de Lemah à Asir, dont la lignée est liée au cheikh Abu al-Abbas ibn Musa. Il naquit en 1176 H (1762 apr. J.-C.) et mourut en 1237 H (1821 apr. J.-C.). {cite:mawsuat-a3lam-ulama-adaba p.79}
 
-L’encyclopédie le classe parmi les savants. {cite:mawsuat-a3lam-ulama-adaba}
+L'encyclopédie le mentionne parmi les érudits. {cite:mawsuat-a3lam-ulama-adaba}
 
-Ses études, maîtres et œuvres ne sont pas exposés ici et nécessitent une source supplémentaire.
+## À al-Zirikli
+Al-Zirikli le nomme Muhammad ibn Ahmad ibn Abd al-Qadir al-Hafizi, donne ses dates de 1178 à 1237 H (1764 à 1822 apr. J.-C.), où l'encyclopédie citée ci-dessus indique 1176 H (1762 apr. J.-C.) pour sa naissance, et le qualifie d'historien et homme de lettres du peuple d'Asir dans le royaume saoudien. Il laissa des livres encore manuscrits, parmi lesquels Takmilat al-Zill al-Mamdud fi al-Hawadith wa-l-Waqa'i' fi Ahd Al Su'ud (une continuation de l'ombre étendue, sur les événements et événements à l'époque d'Al Su'ud), al-Nafahat al-Anbariyya fi al-Khutab al-Minbariyya (sermons sur la chaire) et Darajat al-Sa'idin ila Maqamat al-Muwahhidin. {cite:al-aalam vol. 6 pp. 17-18}

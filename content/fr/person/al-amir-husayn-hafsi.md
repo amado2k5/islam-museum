@@ -2,15 +2,11 @@
 id: person/al-amir-husayn-hafsi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-amir-husayn-hafsi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-amir-husayn-hafsi.md}
 ---
 ## Résumé
-Al-Amir Husayn, fils du souverain hafside Abu Faris — aspirant à la révolte, capturé et tué en 839 H {cite:shadharat-dhahab p. 230}.
+Al-Amir Husayn, fils de l'émir des musulmans Abu Faris al-Hafsi, décrit par Ibn Hajar comme le savant imam, mufti et émir, fils d'un émir ; il mourut en 839 H, tué après avoir voulu se soulever en révolte. {cite:shadharat-dhahab vol. 9 p. 335}
 
 ## Détails
-Citant Ibn Hajar, Ibn al-Imad appelle al-Amir Husayn ibn Amir al-Muslimin Abi Faris al-Hafsi « l’imam, le savant universel, le mufti, l’émir fils de l’émir ». Après l’établissement de son frère sur le trône du Maghreb, Husayn chercha à se révolter ; il fut vaincu et tué avec deux de ses frères, et le malheur de sa mort fut vivement ressenti parce qu’il avait été un homme vertueux et un habile débatteur {cite:shadharat-dhahab p. 230}. Les Hafsides gouvernaient alors Tunis et le Maghreb central, et les princes de la maison se disputaient le trône ; ce prince périt donc dans la lutte malgré sa qualité de fils et d’héritier de l’émir régnant {cite:shadharat-dhahab p. 230}. Sa biographie associe savoir et pouvoir : Ibn Hajar le compte comme mufti savant tout en étant fils d’émir — combinaison fréquente dans les maisons régnantes maghrébines, dont les princes étudiaient les sciences parallèlement à la politique {cite:shadharat-dhahab p. 230}.
+Ibn al-Imad liste al-Amir Husayn ibn Amir al-Muslimin Abu Faris al-Hafsi parmi les morts de 839 H et cite les paroles d'Ibn Hajar à son sujet : l'imam, le savant, le mufti, l'émir, fils d'un amir. {cite:shadharat-dhahab vol. 9 p. 335} Il dit ensuite que lorsque le frère de Husayn mourut l'année précédente, le fils de ce frère fut installé dans le royaume, c'est-à-dire le royaume du Maghrib ; Husayn voulut alors se rebeller, fut capturé et tué, et deux de ses frères furent également tués. {cite:shadharat-dhahab vol. 9 p. 335} Le texte affirme que la calamité de l'assassinat de Husayn fut grande, car il était vertueux, débatteur et vif d'esprit. {cite:shadharat-dhahab vol. 9 p. 335}
