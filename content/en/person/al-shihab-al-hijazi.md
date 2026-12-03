@@ -2,10 +2,11 @@
 id: person/al-shihab-al-hijazi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-shihab-al-hijazi.md}
 ---
-## Summary
-Al-Shihab al-Hijazi, the brilliant poet; born in Sha'ban 790, he heard under al-Majd al-Hanafi and al-Burhan al-Abnasi, and al-'Iraqi and al-Haythami granted him ijaza. He devoted himself so thoroughly to adab that he became the unique man of his age, composing *Rawd al-adab*, *al-Qawa'id*, *al-Maqamat*, *al-Tadhkira* and more — verse, prose, history and fine calligraphy — excelling in many arts but abandoning all but adab. {cite:shadharat-dhahab p. 319}
+## Ringkasan
+Al-Shihab al-Hijazi, penyair brilian; lahir pada Sha'ban 790, ia belajar di bawah bimbingan Al-Majd al-Hanafi dan al-Burhan al-Abensi, dan mendapat lisensi dari al-Iraqi dan al-Haythami. Ia sangat mendedikasikan dirinya pada sastra hingga menjadi sosok unik di zamannya, menulis *Rawd al-Adab*, *Qawaid*, *Maqamat*, *Al-Takhira*, dan lainnya — puisi, prosa, sejarah, dan kaligrafi halus — unggul dalam banyak seni namun meninggalkan segalanya kecuali sastra. {cite:shadharat-dhahab p. 319}
 
-## Character and death
-The great praised him; he kept to recitation and writing, excellent company, sweet speech and freedom from affectation. He died in Ramadan 875. {cite:shadharat-dhahab p. 319}
+## Kepribadian dan kematian
+Ia dipuji oleh Yang Maha Kuasa; ia dihadiri dengan pembacaan dan tulisan, pergaulan yang baik, pidato yang lembut, dan bebas dari kepura-puraan. Ia meninggal pada Ramadan 875. {cite:shadharat-dhahab p. 319}

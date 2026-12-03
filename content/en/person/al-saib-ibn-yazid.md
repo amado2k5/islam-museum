@@ -2,13 +2,17 @@
 id: person/al-saib-ibn-yazid
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-saib-ibn-yazid.md}
 ---
-## In brief
-Al-Sa'ib b. Yazid b. Sa'id b. Thumama al-Kindi of Medina, Abu Abdallah and Abu Yazid, the sister's son of Namir; his grandfather Sa'id b. Thumama was an ally of Banu Abd Shams. He said his father took him on pilgrimage with the Prophet when he was seven years old, giving him a share of companionship and transmission. {cite:siyar-alam-nubala-ideas-house p.1757}
+## Ringkasan
+Al-Sa'ib ibn Yazid ibn Sa'id ibn Thumamah al-Kindi al-Madani, Abu Abdullah dan Abu Yazid, keponakan Numayr; kakeknya Sa'id ibn Thumamah adalah sekutu Banu Abd Shams. Ia mengatakan bahwa ayahnya melaksanakan ibadah Haji bersamanya dengan Nabi saat ia berusia tujuh tahun, sehingga ia memiliki bagian dari teman dan narator. {cite:siyar-alam-nubala-ideas-house p.1757}
 
-## The blessing in his hair
-His client Ata' reports that al-Sa'ib's head was black from crown to forelock while the rest was white, and he told him that the Messenger of God passed him while he was playing, wiped his hand over his head, and said "May God bless you" — so that spot never greyed, meaning the place of his palm. {cite:siyar-alam-nubala-ideas-house p.1757}
+## Berkat ada di rambutnya
+Ata Mawla al-Sa'ib menceritakan bahwa kepala sang sa'ib berwarna hitam dari kepala hingga depan kepala, dan bagian lain kepalanya berwarna putih. Ia memberitahunya bahwa Rasulullah melewati dirinya saat ia sedang bermain, mengusap kepalanya dengan tangan, dan berkata, 'Semoga Allah memberkati kamu,' agar ia tidak pernah menjadi uban—artinya tempat telapak tangannya. {cite:siyar-alam-nubala-ideas-house p.1757}
 
-## Transmission and death
-Al-Zuhri, Yahya b. Sa'id al-Ansari, al-Ju'ayd b. Abd al-Rahman, his son Abdallah b. al-Sa'ib, and others narrated from him; al-Zuhri relates that Umar told him "if only you would relieve me of some of this burden," and that no judgeship was established until Uthman's time. He died in 91 AH on the report of al-Waqidi, Abu Ma'shar, and a group — also said 94 AH — while al-Haytham b. Adi diverged with the year eighty. {cite:siyar-alam-nubala-ideas-house p.1757-1758}
+## Novel dan Kematiannya
+Al-Zuhri, Yahya ibn Sa'id al-Ansari, al-Ju'id ibn Abd al-Rahman, putranya Abdullah ibn al-Sa'ib, dan lainnya menceritakan darinya; al-Zuhri menceritakan bahwa Umar berkata kepadanya, 'Andai saja aku punya beberapa urusan untuk ditinggalkan,' dan ia baru mengambil alih kehakiman pada masa Uthman. Ia meninggal pada tahun sembilan puluh satu menurut al-Waqidi, Abu Mushir, dan lainnya, dan beberapa mengatakan pada tahun sembilan puluh empat. Al-Haytham ibn 'Adi tidak setuju dan mengatakan tahun delapan puluh. {cite:siyar-alam-nubala-ideas-house p.1757-1758}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengaitkannya dengan Kindah, menyatakan bahwa ia lahir tak lama sebelum tahun pertama Hijrah dan menghadiri Ziarah Perpisahan bersama ayahnya. Bibi dari pihak ibu membawanya saat ia sakit, sehingga Nabi mengelap kepalanya, berdoa untuknya, minum dari wudhu, dan ia sembuh. Ia melihat Segel Kenabian, dan Umar menugaskannya ke pasar Madinah, dan ia adalah sahabat terakhir yang meninggal di sana pada tahun 91 H. {cite:islamenc 108/10180}.

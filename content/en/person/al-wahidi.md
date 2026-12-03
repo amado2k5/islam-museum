@@ -2,35 +2,29 @@
 id: person/al-wahidi
 lang: en
 source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Devin (SWE-2 High); rewritten by Claude Code (OCR-harvest worker J)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "kashf-zunun-furqan p. 381; source/asbab-nuzul-wahidi-ilmiyya-1991 pp. 5-7, 9-11; source/asbab-nuzul-wahidi-maiman-2005 pp. 6-8, 54"
-  translator_of: content/ar/person/al-wahidi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-wahidi.md}
 ---
-## Summary
-Abu al-Hasan Ali ibn Ahmad ibn Muhammad ibn Ali al-Wahidi of Nishapur, Qur'an commentator and philologist, died in 468 AH. Hajji Khalifa calls his [[work/asbab-al-nuzul-wahidi|Asbab al-nuzul]] the most famous book in its field, abridged by Burhan al-Din Ibrahim ibn Umar al-Ja'bari. {cite:kashf-zunun-furqan p.381} {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.5}
+## Ringkasan
+Abu al-Hasan Ali ibn Ahmad ibn Muhammad ibn Ali al-Wahidi al-Nisaburi, seorang ahli tafsir dan ahli bahasa, meninggal pada tahun 468 H. Bukunya [[work/asbab-al-nuzul-wahidi|Alasan Wahyu]] Karya paling terkenal tentang subjek ini adalah oleh Haji Khalifa, yang diringkas oleh Burhan al-Din Ibrahim ibn Umar al-Ja'bari. {cite:kashf-zunun-furqan p.381} {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.5}
 
-## His nisba
-The editor of Asbab al-nuzul, Kamal Basyuni Zaghlul, quotes Ibn Khallikan that he did not know the origin of this nisba and al-Sam'ani did not mention it, then found it refers to "al-Wahid ibn al-Din" of Mahra, as Abu Ahmad al-Askari states; al-Mukhtasar refers it to al-Wahid ibn Maysara. {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.5} {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.6}
+## Rasionnya
+Editor 'Asbab al-Nuzul', Kamal Basyuni Zaghloul, melaporkan dari Ibn Khallikan bahwa ia tidak mengetahui atribusi ini dan tidak menyebutkannya oleh al-Sam'ani, tetapi kemudian menemukan bahwa atribusi itu berasal dari 'al-Wahid ibn al-Din' dari Mahrah, seperti yang disebutkan Abu Ahmad al-Askari. Dalam 'Al-Mukhtasar', atribusi ini dikaitkan dengan al-Wahid ibn Maysarah. {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.5} {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.6}
 
-## Birth and death
-He was born in Nishapur, the year not fixed by his biographers, and died in Nishapur; the sources agree on 468 AH. {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.6} The month is given as Jumada. {cite:shadharat-dhahab p. 329}
+## Kelahiran dan kematiannya
+Ia lahir di Nishapur, tetapi referensi yang menerjemahkan tahun kelahirannya tidak menyebutkan tahun kelahirannya. Ia meninggal di Nishapur, tetapi referensi tersebut sepakat bahwa ia meninggal pada tahun 468 H. {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.6} Disebutkan bahwa itu terjadi di Jumadi. {cite:shadharat-dhahab p. 329}
 
 ## Teachers and students
-He heard tafsir from [[person/abu-ishaq-al-thalabi|Abu Ishaq Ahmad ibn Muhammad al-Tha'labi]], grammar from Abu al-Hasan Ali ibn Muhammad al-Darir, and lexicography from Abu al-Fadl Ahmad ibn Muhammad al-Arudi, and heard Abu al-Qasim al-Busti, Abu Uthman Sa'id ibn Muhammad al-Hiri and Abu al-Hasan Ali ibn Muhammad al-Farisi. Among his students were Ahmad ibn Umar al-Arghiyani and Abd al-Jabbar ibn Muhammad al-Khawari. {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.6} The editor Mahir Yasin Fahl holds that what al-Wahidi ascribes to "the commentators" in general, or leaves unattributed, comes mostly from his teacher al-Tha'labi. {cite:asbab-nuzul-wahidi-maiman-2005 p.54}
+Dia mendengar interpretasi dari [[person/abu-ishaq-al-thalabi|Abu Ishaq Ahmad bin Muhammad Al-Thalabi]], tata bahasa dari Abu al-Hasan Ali ibn Muhammad al-Darir, dan mempelajari bahasa tersebut dari Abu al-Fadl Ahmad ibn Muhammad al-'Urudhi, serta mendengar dari Abu al-Qasim al-Bustī, Abu Uthman Sa'id ibn Muhammad al-Hayri, dan Abu al-Hasan Ali ibn Muhammad al-Farsi. Di antara murid-muridnya adalah Ahmad ibn Umar al-Arghiyani dan Abd al-Jabbar ibn Muhammad al-Khawari. {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.6} Peneliti Maher Yassin Fahl percaya bahwa apa yang al-Wahidi atribusikan kepada para 'komentator' secara umum, atau mengabaikan atribusinya, sebagian besar diambil dari gurunya al-Tha'labi. {cite:asbab-nuzul-wahidi-maiman-2005 p.54}
 
-## His school, as the editor infers it
-Zaghlul infers from his tafsir that he was Ash'ari in creed, citing his remark on the verse about the sealing of hearts that it "refutes the Qadariyya", and Shafi'i in law, citing his statement that the verse on listening silently to the Qur'an does not imply giving up recitation behind the imam. {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.6} This is the editor's inference from his texts.
+## Doktrinnya sebagai peneliti menyimpulkan
+Zaghloul menyimpulkan dari interpretasinya bahwa ia adalah Ash'ari dalam kredo, mengutip pernyataannya saat menafsirkan ayat tentang 'menggoda hati' bahwa ayat itu "menyangkal Qadariyyah," dan Shafi'i dalam yurisprudensi, mengutip pernyataannya bahwa ayat mendengarkan Al-Qur'an tidak berarti meninggalkan bacaan di belakang Imam. {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.6} Ini adalah kesimpulan verifiator dari teksnya.
 
-## Works
-In tafsir he wrote three books, al-Wajiz, al-Wasit and al-Basit, and Asbab al-nuzul counts among the tafsir works; his other books include al-Da'awat, al-Mahsul, al-Maghazi, a commentary on the Diwan of al-Mutanabbi (printed in Berlin, 1858), al-I'rab fi ilm al-i'rab, Nafy al-tahrif an al-Qur'an al-sharif, al-Tahbir fi sharh al-asma' al-husna, and al-Wasit fi al-amthal (printed in Kuwait, 1975). {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.6} {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.7}
+## Karya-karyanya
+Dalam Tafsir, ia menulis tiga buku: "Al-Wajiz," "Al-Waseet," dan "Al-Basit." "Asbab al-Nuzul" dianggap sebagai salah satu buku tafsir; di antara buku-bukunya yang lain adalah: "Al-Da'awat," "Al-Mahsul," "Al-Maghazi," "Sharh Diwan Al-Mutanabbi" (dicetak di Berlin pada tahun 1858), "I'rab fi 'Ilm al-I'rab," "Nafi al-Tahrif 'an al-Qur'an al-Sharif," "Al-Tahbir fi Sharh al-Asma' al-Husna," dan "Al-Wasit fi al-Amthal" (dicetak di Kuwait pada tahun 1975). {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.6} {cite:asbab-nuzul-wahidi-ilmiyya-1991 p.7}
 
-## On his chains of transmission
-Fahl says that al-Wahidi "was not a specialist in the science of prophetic hadith", so that weak and very weak chains entered Asbab al-nuzul. {cite:asbab-nuzul-wahidi-maiman-2005 p.7} {cite:asbab-nuzul-wahidi-maiman-2005 p.8}
+## Dalam Menghakimi Rantainya
+Fahl mengatakan bahwa Al-Wahidi "bukan salah satu ulama terbaik hadis Nabi," sehingga dalam "Asbab al-Nuzul," ditemukan rantai transmisi yang lemah dan lemah. {cite:asbab-nuzul-wahidi-maiman-2005 p.7} {cite:asbab-nuzul-wahidi-maiman-2005 p.8}
 
-The Gregorian year of death is derived (about 1075 CE).
+Mengubah tahun kematian ke Gregorian berasal dari (sekitar 1075 M).

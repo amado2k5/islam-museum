@@ -2,10 +2,11 @@
 id: person/al-tartushi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-tartushi.md}
 ---
-## Summary
-Abu Bakr Muhammad b. al-Walid b. Muhammad b. Khalaf al-Fihri al-Andalusi al-Tartushi, the Maliki jurist and ascetic known as Ibn Abi Randaqa; he kept company with Abu'l-Walid al-Baji at Zaragoza, learning khilaf from him, and read adab under Abu Muhammad Ibn Hazm at Seville. In 476 he journeyed east — hajj, Baghdad, Basra — studied fiqh under Abu Bakr al-Shashi al-Mustazhiri and Abu Ahmad al-Jurjani, and settled in Syria to teach. {cite:wafayat-ayan}
+## Ringkasan
+Abu Bakr Muhammad ibn al-Walid ibn Muhammad ibn Khalaf al-Fihri al-Andalusi al-Tartashi, ahli hukum dan pertapa Maliki yang dikenal sebagai Ibn Abi Randaqa; ia ditemani oleh Abu al-Walid al-Baji di Zaragoza, mempelajari kekhalifahan darinya, dan memimpin sastra di bawah pengawasan Abu Muhammad ibn Hazim di Sevilla. Pada tahun 476 H, ia melakukan perjalanan ke timur — al-Hajj, Baghdad, Basra — di mana ia belajar hukum di bawah bimbingan Abu Bakr al-Shashi al-Mustadhhari dan Abu Ahmad al-Jurjani, lalu menetap di Suriah untuk belajar. {cite:wafayat-ayan}
 
-## Preaching and works
-An imam, scholar, devout and austere ascetic; he preached to al-Afdal Shahanshah, vizier of al-Musta'li, until he wept. His works include *Siraj al-muluk*, *Birr al-walidayn*, *al-Fitan* and *Siraj al-huda*. {cite:wafayat-ayan}
+## Khotbah dan Karya
+Ia adalah seorang cendekiawan, seorang religius, dan seorang pertapa yang tegas; ia berkhotbah kepada Al-Afdal Shahanshah, menteri al-Musta'li, hingga ia menangis. Karya-karyanya meliputi *Siraj al-Muluk*, *Bir al-Walidin*, *Al-Fattan*, dan *Siraj al-Huda*. {cite:wafayat-ayan}

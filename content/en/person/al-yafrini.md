@@ -2,12 +2,13 @@
 id: person/al-yafrini
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-yafrini.md}
 ---
 ## Overview
-Abu Zakariya Yahya ibn Ali ibn Sultan al-Yafrini, a jurist, grammarian and man of letters, who objected to Ibn Habish. He was born in 641 AH and excelled in Arabic; in the East he was called "the mountain of grammar". {cite:nafh-tib-maqqari p.150-151}
+Abu Zakariya Yahya ibn Ali ibn Sultan al-Yafrini, seorang ahli hukum, ahli tata bahasa, dan cendekiawan sastra, menentang Ibn Hubaysh. Ia lahir pada tahun 641 Hh dan unggul dalam bahasa Arab; di Timur, ia disebut "Gunung al-Qawa'id." {cite:nafh-tib-maqqari p.150-151}
 
-## His views
-Al-Maqqari relates that he considered himself a mujtahid. He did not permit marriage with women of the People of the Book, which is the view of Ahmad ibn Hanbal and not that of Malik. He held that divorce is only twice. Al-Maqqari attributes this view to disagreeing with the consensus. {cite:nafh-tib-maqqari p.150-151}
+## Pendapatnya
+Al-Maqri menceritakan bahwa ia menganggap dirinya sebagai mujtahid. Ia tidak mengizinkan pernikahan dengan perempuan dari Umat Kitab, yang merupakan pendapat Ahmad ibn Hanbal dan bukan Malik. Ia percaya bahwa perceraian hanya boleh diberikan dua kali. Al-Maqri mengaitkan pandangan ini dengan ketidaksepakatan dengan konsensus. {cite:nafh-tib-maqqari p.150-151}
 
-He also had a particular view on the grammatical parsing of some verses. He died in 700 AH, a conventional year that the data give as derived. {cite:nafh-tib-maqqari p.150-151}
+Ia juga memiliki perspektif khusus terhadap analisis gramatikal beberapa bait. Ia meninggal pada tahun 700 H, tahun tradisional yang menurut data diturunkan. {cite:nafh-tib-maqqari p.150-151}

@@ -2,16 +2,17 @@
 id: person/al-saib-ibn-al-harith
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-saib-ibn-al-harith.md}
 ---
-## Summary
-Of Banu Sahm; he emigrated to Abyssinia, was wounded at al-Ta'if with the Prophet, and was killed on the day of Fihl in Umar's caliphate — or it is said he was killed at Khaybar, a matter of doubt. {cite:ibn-hisham-saqqa 4/8}
+## Ringkasan
+Dari Banu Sahm, ia bermigrasi ke Abyssinia dan terluka di Taif bersama Nabi serta dibunuh pada hari Fahl selama kekhalifahan Umar; juga dikatakan bahwa ia dibunuh pada hari Khaybar dan diragukan. {cite:ibn-hisham-saqqa 4/8}
 
 ## In the Abyssinian emigrants chapter
-Ibn Ishaq names him among Banu Sahm, saying he was wounded at al-Ta'if with the Prophet and killed on the day of Fihl in Umar ibn al-Khattab's caliphate. {cite:ibn-hisham-saqqa 4/8} He adds that it is said he was killed at Khaybar, and that this is a matter of doubt. {cite:ibn-hisham-saqqa 4/8} The editors' note mentions that Fihl is a place in Syria where the Muslims fought the Romans one year after Damascus's conquest (p. 8).
+Ibn Ishaq menyebutkannya dalam Banu Sahm, dan mengatakan bahwa ia terluka dalam Ta'if bersama Nabi dan dibunuh pada hari ia diangkat menjadi khalifah di masa kekhalifahan Umar ibn al-Khattab. {cite:ibn-hisham-saqqa 4/8} Kemudian ia menambahkan bahwa dikatakan: Ia dibunuh pada hari Khaybar, dan mengatakan ini sesuatu yang meragukan. {cite:ibn-hisham-saqqa 4/8} Catatan kaki para penyelidik menyebutkan bahwa Fahla adalah tempat di Levant di mana terjadi pertempuran antara Muslim dan Romawi satu tahun setelah penaklukan Damaskus (hal. 8).
 
 ## Tribe
-He belongs, per Ibn Ishaq, to [[group/banu-sahm|Banu Sahm]] {cite:ibn-hisham-saqqa 4/8}
+Menurut Ibn Ishaq, ia dikaitkan dengan [[group/banu-sahm|Bani Sahm]] {cite:ibn-hisham-saqqa 4/8}
 
 ## Source notes and markers of doubt
-- Ibn Ishaq said: "and it is said: he was killed at Khaybar — it is doubted" (p. 8). Museum note: Khaybar precedes al-Ta'if, so the two reports cannot stand together with his wounding at al-Ta'if; the book leaves the doubt unresolved.
+- Ibn Ishaq berkata: "Dikatakan demikian: Dia dibunuh pada hari Khaybar, dan ada keraguan tentang dirinya" (hal. 8). Catatan dari Al-Mathaf: Khaybar sebelum Ta'if, jadi kedua riwayat tersebut tidak berdampingan dengan kritiknya dalam Ta'if; buku ini meninggalkan keraguan tanpa preferensi.

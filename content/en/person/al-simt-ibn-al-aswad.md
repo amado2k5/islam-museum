@@ -2,12 +2,13 @@
 id: person/al-simt-ibn-al-aswad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-simt-ibn-al-aswad.md}
 ---
 ## Overview
-Al-Simt ibn al-Aswad al-Kindi, a commander in the army of Abu Ubayda ibn al-Jarrah in the conquest of Syria. {cite:futuh-buldan-maarif-1407}
+Al-Simt ibn al-Aswad al-Kindi, seorang komandan dalam tentara Abu Ubaidah ibn Jarrah dalam penaklukan Suriah. {cite:futuh-buldan-maarif-1407}
 
-## In the conquests
-Abu Ubayda appointed him over [[event/conquest-of-hims|Homs]] after it was conquered, though it is said the governor was Sharahbil ibn al-Simt. Then he sent him to Qinnasrin when its people broke the covenant; he besieged them and took it, [[event/conquest-of-qinnasrin|the conquest of Qinnasrin]]. {cite:futuh-buldan-maarif-1407}
+## Dalam penaklukan
+Abu Ubaida mengangkatnya untuk [[event/conquest-of-hims|Hummus]] Setelah wilayah itu ditaklukkan, meskipun dikatakan penguasanya adalah Sharhabil ibn al-Simt. Kemudian ia mengirimnya ke Qansirain ketika rakyatnya melanggar perjanjian; ia mengepung mereka dan merebutnya, [[event/conquest-of-qinnasrin|Invasi Qansarin]]. {cite:futuh-buldan-maarif-1407}
 
-Ubada ibn Nusayy related from Abd al-Rahman ibn Ghanm that he garrisoned at Qinnasrin with al-Simt, and that al-Simt divided among them a share of the cattle and sheep he had gained, and put the rest in the spoils. {cite:futuh-buldan-maarif-1407}
+Ubadah ibn Nasi menceritakan dari Abd al-Rahman ibn Ghanam bahwa ia biasa menjaga Qansarin bersama al-Simit, dan bahwa al-Simt membagi di antara mereka bagian ternak dan domba yang telah ia hasilkan, dan sisanya dimasukkan ke dalam rampasan. {cite:futuh-buldan-maarif-1407}
