@@ -2,11 +2,11 @@
 id: work/gharnata-ashur
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/gharnata-ashur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/gharnata-ashur.md}
 ---
-## Vue d'ensemble
-La trilogie de Radwa Ashour (1994-1995) sur al-Andalus après la chute de Grenade : une famille morisque sur trois générations, entre maintien, départ et résistance, de la catastrophe de 1492 aux autodafés sur les places de Grenade. {cite:wikidata}
+## Résumé
+La trilogie de Radwa Ashor (1994–1995) sur l'Andalousie après la chute de Grenade : une famille morisque traversant trois générations entre la vie, le départ et la résistance, de la Nakba de 1492 jusqu'au brûlage de livres sur la place Grenade. {cite:wikidata}
 
-## Héritage
-Parmi les romans arabes les plus connus sur al-Andalus, il réécrit la tragédie andalouse à travers la voix des femmes et des travailleurs, et non plus seulement celle des rois. {cite:wikidata}
+## Impact
+L'un des romans arabes les plus célèbres sur l'Andalousie ; il réécrivit la tragédie de l'Andalousie avec les voix des femmes et des ouvrières, pas seulement des rois. {cite:wikidata}

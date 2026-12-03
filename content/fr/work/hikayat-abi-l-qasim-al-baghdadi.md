@@ -2,11 +2,11 @@
 id: work/hikayat-abi-l-qasim-al-baghdadi
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/hikayat-abi-l-qasim-al-baghdadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/hikayat-abi-l-qasim-al-baghdadi.md}
 ---
-## Vue d'ensemble
-Le Hikaya Abi l-Qasim al-Baghdadi a été écrit par Muhammad b. Ahmad Abu l-Mutahhar al-Azdi, qui y décrit un parasite bagdadien adepte du canting, Abu l-Qasim. L'article de l'encyclopédie, signé par J. Horovitz, date l'ouvrage de la première moitié du Ve/XIe siècle et précise qu'il prétend relater fidèlement une journée de la vie de son héros. {cite:encyclopaedia-of-islam-2 vol. 1 p. 152}
+## Résumé
+Muhammad ibn Ahmad Abu al-Mutahhar al-Azdi a écrit l'histoire d'Abu al-Qasim al-Baghdadi, dans laquelle il décrit le célèbre parasite de Baghdadi. Le document (signé par J. Horowitz) note que le livre date de la première moitié du Ve siècle de l'A-A-A-et-Ch. et mentionne que l'auteur affirme fidèlement transmettre une journée de la vie du personnage principal. {cite:encyclopaedia-of-islam-2 vol. 1 p. 152}
 
-## Intrigue et style
-Le héros, lors d'un banquet, se fait entendre parmi une assemblée de convives. Avec une éloquence pieuse, il invective les invités et l'hôte, et démontre sa maîtrise de la langue en comparant longuement les atouts de Bagdad et d'Ispahan. Entre les plats, ses remarques se poursuivent. L'alcool lui monte à la tête, le rendant importun et vulgaire ; puis, après avoir bu davantage et s'être effondré, l'ivresse dissipée, il retrouve son rôle de croyant dévot. L'auteur, animé par ses intérêts philologiques, intègre à ce récit une grande partie de sa connaissance de l'adab, du jargon professionnel et de la poésie érotique, citant de nombreux vers d'Ibn al-Hajjaj. L'article déplore que le réalisme de la description et la cohérence du récit en pâtissent. {cite:encyclopaedia-of-islam-2 vol. 1 p. 152}
+## Construction et style
+Le personnage principal ouvre les oreilles lors d'une fête parmi un groupe d'invités, prêche avec une fluidité religieuse, se moque des invités et des hôtes, et démontre ses compétences linguistiques dans de longues comparaisons entre la supériorité de Bagdad et d'Ispahan. Parmi les repas, ses commentaires ne cessent jamais. S'il boit, il devient trop salé, puis s'il boit davantage, tombe et que son ivresse disparaît, il revient à la religiosité. Dans ce cadre, l'auteur inclut ce qu'il a mémorisé sur la littérature, la terminologie littéraire et la poésie d'amour, citant de nombreux vers d'Ibn al-Hajjaj. Le matériau affirme que le réalisme de la description et la cohérence de l'histoire sont perturbés par cela. {cite:encyclopaedia-of-islam-2 vol. 1 p. 152}

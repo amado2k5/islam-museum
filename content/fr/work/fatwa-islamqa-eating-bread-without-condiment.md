@@ -2,22 +2,22 @@
 id: work/fatwa-islamqa-eating-bread-without-condiment
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/fatwa-islamqa-eating-bread-without-condiment.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/fatwa-islamqa-eating-bread-without-condiment.md}
 ---
 
 ## Résumé
 
-Une question portant sur la question de savoir si manger du pain sans condiment est interdit, à laquelle IslamQA a répondu n'avoir trouvé aucun hadith établi à ce sujet. {cite:islamqa answer 664359}
+Une question concernant l'interdiction de manger du pain sans « waqdam » a été répondue par un site islamique lors d'une séance de questions-réponses, indiquant qu'ils n'avaient trouvé aucun hadith fiable à ce sujet. {cite:islamqa answer 664359}
 
 ## La question
 
-La personne qui a posé la question a demandé si une interdiction de manger du pain sans condiment avait été levée. {cite:islamqa answer 664359}
+Le questionneur a demandé : Existe-t-il une interdiction de manger du pain sans prêter serment ? {cite:islamqa answer 664359}
 
 ## La réponse
 
-IslamQA a répondu n'avoir trouvé aucun hadith établi l'interdisant. {cite:islamqa answer 664359} Il a affirmé que la règle de base est que le pain peut être consommé seul ou avec n'importe quel condiment disponible, et qu'il n'est pas nécessaire de se donner la peine de s'en procurer. {cite:islamqa answer 664359} Il a noté que le Prophète mangeait comme son peuple, prenant du pain avec ce qu'il avait sous la main, citant le hadith de Jabir ibn Abd Allah dans le recueil de Muslim. {cite:islamqa answer 664359}
+Le site a répondu qu'il n'avait pas trouvé de déclaration cohérente interdisant cela. {cite:islamqa answer 664359} Il a soutenu que le principe fondamental est qu'il est permis de manger du pain seul ou avec ce qui est disponible à Edam, et qu'un musulman n'est pas tenu de sacrifier Edem. {cite:islamqa answer 664359} Il mentionna que le Prophète mangeait comme son peuple, mangeant autant de pain que possible, citant le hadith de Jabir ibn Abdallah en Sahih Muslim. {cite:islamqa answer 664359}
 
-## À propos de ce disque
+## À propos de ce record
 
-IslamQA a publié cette réponse sous le numéro 664359, datée du 17 Jumada al-Ula 1448 (28 octobre 2026). {cite:islamqa answer 664359} Le musée enregistre cette réponse comme un texte historique attribué à son auteur ; il n’émet aucune décision propre.
+Le site islamique Q&A a publié cette réponse au numéro 664359 datée du 17 Jumada al-Awwal 1448 (28 octobre 2026). {cite:islamqa answer 664359} Le musée consigne cette réponse comme un texte historique attribué à son auteur et n'émet pas de fatwa.

@@ -2,14 +2,14 @@
 id: work/hadith-muhammads-legacy
 lang: fr
 source_lang: en
-translators: ["Devin, translation from the English, run ulama-books210-art2b"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art2b", source: "content/en/work/hadith-muhammads-legacy.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/hadith-muhammads-legacy.md}
 ---
 ## Résumé
 
-*Hadith: Muhammad's Legacy in the Medieval and Modern World* est un livre de Jonathan A. C. Brown, publié par Oneworld à Oxford en 2009. {cite:openlibrary-hadith-muhammads-legacy-brown} Le catalogue le présente comme une large introduction à la collecte et à la critique du hadith ; il note qu'une grande part du droit islamique vient du hadith et non du seul Coran, et que la mise par écrit tardive de nombreux récits a posé aux savants des questions complexes d'authenticité historique. {cite:openlibrary-hadith-muhammads-legacy-brown}
+*Hadith : L'héritage de Muhammad dans le monde moyen et moderne* est un livre de Jonathan A. C. Brown, publié chez Oneworld à Oxford en 2009. {cite:openlibrary-hadith-muhammads-legacy-brown} Le catalogue le décrit comme une introduction complète à la collection et à la critique des hadiths ; le catalogue montre que de nombreuses lois islamiques proviennent des hadiths plutôt que du Coran, et la documentation de nombreux rapports finaux a posé les chercheurs à des questions complexes sur l'authenticité historique. {cite:openlibrary-hadith-muhammads-legacy-brown}
 
 ## Publication et éditions
 
-Il examine aussi la controverse sur la place du hadith dans l'islam moderne, et comprend un glossaire, une bibliographie étendue et des schémas explicatifs. {cite:openlibrary-hadith-muhammads-legacy-brown}
+Ce livre examine également les débats sur le statut des hadiths dans l'islam moderne, incluant un glossaire, une bibliographie approfondie et des diagrammes interprétatifs. {cite:openlibrary-hadith-muhammads-legacy-brown}

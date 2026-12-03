@@ -2,12 +2,12 @@
 id: work/javahir-al-musiqat-i-muhammadi
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/javahir-al-musiqat-i-muhammadi.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/javahir-al-musiqat-i-muhammadi.md}
 ---
 ## Résumé
-Le Javahir al-Musiqat est un manuscrit sur la musique et la danse conservé à la British Library (Or. 12857). Mark Zebrowski estime qu'il pourrait dater du règne d' [[person/ali-adil-shah-i|Ali Adil Shah Ier de Bijapur, vers 1570. Fragmentaire, il s'interrompt brusquement au folio 214 et comporte quarante-huit peintures dans un style]] [[work/nujum-al-ulum|Nujum]] rudimentaire mais vivant. Le texte est en ourdou du Deccan, écrit dans une écriture nasta'liq maladroite, au pinceau épais, sur un papier brun grossier. {cite:zebrowski-deccani-painting-1983 p. 62}
+« Le Joyau de la musique » est un manuscrit de musique et de danse conservé à la British Library (Or. 12857), que Mark Zabrowski estime remonter à cette époque [[person/ali-adil-shah-i|Ali Adil Shah I]] À Bijapur vers 1570 apr. J.-C. Cette œuvre est inachevée et se termine brusquement sur le folio 214, contenant quarante-huit dessins bruts encore vivants dans ce style [[work/nujum-al-ulum|« Science Stars »]]. Le texte de ce texte est le manteau du Deccan, avec un commentaire grossier, ainsi que des pinceaux épais sur du papier brun rugueux. {cite:zebrowski-deccani-painting-1983 p. 62}
 
-## Lien avec le Nujum
-Les deux œuvres partagent une palette – orange vif, vert mousse, rouge brunâtre et bleu royal éclatant – caractéristique de la peinture bijapuri tardive, et sa troisième section, représentant des femmes seules (danseuses ?) dans des niches cintrées, rappelle la quatrième du Nujum. Une note énigmatique au folio 4a désigne [[person/muhammad-adil-shah-bijapur|Muhammad Adil Shah]] (1627-1656) comme mécène ; l’auteur pense qu’elle a été ajoutée ultérieurement, lors de l’entrée du livre dans la bibliothèque royale. {cite:zebrowski-deccani-painting-1983 p. 62} {cite:zebrowski-deccani-painting-1983 p. 63}
+## Son lien avec les « étoiles de la science »
+Les deux manuscrits partagent une palette de couleurs unique : orange vif, vert mousse, brun-rougeâtre et bleu royal, des couleurs qui sont ensuite devenues plus courantes dans les peintures Pijaburi. La troisième partie ressemble à une seule image féminine (danseuse ?) dans une niche courbée, la quatrième partie de « Star ». Dans le dossier 4A, il y a une note marginale confuse mentionnant que le protecteur [[person/muhammad-adil-shah-bijapur|Mohammad Adil Shah]] (1627–1656 ap. J.-C.), et l'auteur suggère que ce livre fut ajouté plus tard lorsqu'il entra à la Bibliothèque royale. {cite:zebrowski-deccani-painting-1983 p. 62} {cite:zebrowski-deccani-painting-1983 p. 63}
