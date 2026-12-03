@@ -2,11 +2,11 @@
 id: person/ibn-al-baqqal-al-hanbali
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-al-baqqal-al-hanbali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibn-al-baqqal-al-hanbali.md}
 ---
 ## Ringkasan
-Abu Talib Ahmad ibn Abdullah ibn Sahl, dikenal sebagai Ibn al-Buqal al-Hanbali, penulis fatwa, al-Nazr, al-Ma'rifa, al-Bayyan, al-Ifsah, dan al-Lissan; ia belajar hukum di bawah bimbingan Abu Abdullah ibn Hamid, memiliki lingkaran di Masjid al-Mansur, dan memegang maqamat terkenal di Rumah Khalifah. {cite:shadharat-dhahab p. 264-265}
+Abu Talib Ahmad ibn Abdullah ibn Sahl, dikenal sebagai Ibn al-Baqil al-Hanbali — ahli fatwa, tebak-tebakan, pengetahuan, retorika, dan bahasa; ia belajar hukum di bawah bimbingan Abu Abdullah ibn Hamid, mengadakan pertemuan di Masjid Al-Mansur, dan memegang jabatan terkenal di istana kekhalifahan. {cite:shadharat-dhahab p. 264-265}
 
 ## Ucapan
-Di antaranya adalah pernyataannya dalam Diwan dan menteri yang memberi izin kepada kamarwan al-Nu'man: "Khalifah adalah telur dan Hanbalis adalah penjaganya. Jika telur digunakan untuk orang korup — kekhalifahan adalah tenda dan Hanbal adalah talinya; tetapi jika tali jatuh, tenda itu hilang." Ia meninggal pada bulan Rabi' al-Awwal dan dimakamkan di pemakaman para Imam kita. {cite:shadharat-dhahab p. 264-265}
+Di antara mereka, dalam Diwan, di hadapan menteri dan pelayan al-Numan, ia mendengarkan: 'Khalifah adalah telur, dan Hanbali adalah ayam yang sedang bertelur — biarkan telur menetas seperti telur busuk; kekhalifahan adalah tenda dan Hanbali adalah talinya — biarkan tali jatuh dan tenda turun.' Ia meninggal di Rabi' al-Awwal dan dimakamkan di pemakaman para Imam kita. {cite:shadharat-dhahab p. 264-265}

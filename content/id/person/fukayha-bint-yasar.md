@@ -2,17 +2,17 @@
 id: person/fukayha-bint-yasar
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/fukayha-bint-yasar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/fukayha-bint-yasar.md}
 ---
 ## Ringkasan
-Istri Hattab ibn al-Harith al-Jumahi, ia bermigrasi ke Abyssinia dan tiba dengan salah satu dari dua kapal setelah suaminya meninggal di sana. {cite:ibn-hisham-saqqa 4/8}
+Istri Hattab ibn al-Harith al-Jama'i; ia bermigrasi ke Abyssinia dan kembali dengan salah satu dari dua kapal setelah kematian suaminya di sana. {cite:ibn-hisham-saqqa 4/8}
 
 ## Dalam bab migran Ethiopia
-Ibn Ishaq menyebutnya sebagai wanita kepada Hattab ibn al-Harith, dan mengatakan bahwa dia tiba dengan salah satu dari dua kapal. {cite:ibn-hisham-saqqa 4/7} {cite:ibn-hisham-saqqa 4/8} Dia menghitungnya dalam cerita tentang wanita di antara 'Keajaiban Orang Arab' bersama Baraka bint Yasar. {cite:ibn-hisham-saqqa 4/11}
+Ibn Ishaq menamai istrinya Hottab ibn al-Harith, mengatakan bahwa ia datang dengan salah satu dari dua kapal tersebut. {cite:ibn-hisham-saqqa 4/7} {cite:ibn-hisham-saqqa 4/8} Ia menganggapnya sebagai salah satu "Arab langka" di antara para wanita bersama Baraka bint Yassar. {cite:ibn-hisham-saqqa 4/11}
 
 ## Suku
-Menurut Ibn Ishaq, ia dikaitkan dengan Banu [[group/banu-jumah|Jumah]] {cite:ibn-hisham-saqqa 4/8}
+Menurut Ibn Ishaq, wilayah ini termasuk dalam [[group/banu-jumah|Bani Jumaa]] {cite:ibn-hisham-saqqa 4/8}
 
 ## Sumber dan catatan keperawatan
-- Dalam narasi perempuan di halaman 11, nama "Fakiha bint Yasar" dan "Baraka bint Yasar" muncul sebagai tetangga; teks tidak secara eksplisit menyatakan bahwa mereka adalah saudara, dan Baraka di halaman 6 adalah "wanita yang dibebaskan dari Abu Sufyan bin Harb," jadi kita tidak dapat memastikan hubungan kekerabatan mereka.
+- Daftar perempuan di halaman 11 menyebutkan "Fakayat bint Yasar" dan "Baraka bint Yasar" berdampingan; teks tidak menyebutkan bahwa mereka adalah saudara perempuan, dan Baraka di halaman 6 "editor Abu Sufyan ibn Harb" — jadi kami tidak mengonfirmasi adanya hubungan keluarga di antara mereka.

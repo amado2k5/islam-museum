@@ -2,13 +2,14 @@
 id: person/harthama-ibn-arfaja
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/person/harthama-ibn-arfaja.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/harthama-ibn-arfaja.md}
 ---
-## Ringkasan
-Harthama ibn Arfaja al-Bariqi adalah seorang komandan pada masa Kekhalifahan Rasyidin. Al-Baladhuri menyebutkan dalam Futuh al-Buldan bahwa dialah yang pertama mendirikan [[place/mosul|Mosul]], menempatkan orang Arab di sana, dan mengembangkannya menjadi sebuah kota, dan bahwa Umar mengangkatnya sebagai gubernur setelah memecat Utbah ibn Farqad. Ibn Duraid menyebut namanya sebagai "Arfaja ibn Harthama." {cite:futuh-buldan-maarif-1407}
 
-## Proses Mesirisasi Mosul
-Harthama menemukan di Mosul sebuah benteng, sebuah gereja Kristen, beberapa rumah, dan sebuah kawasan Yahudi. Ia menempatkan orang-orang Arab di rumah-rumah mereka, menetapkan batas-batas wilayah mereka, dan membangun masjid jemaah. {cite:futuh-buldan-maarif-1407} Dikatakan bahwa ia pertama kali menetap di al-Haditha, yang kemudian ia dirikan dan tata sebelum Mosul. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Harthama ibn Arafa al-Buraiqi, pemimpin periode Rashidun. Al-Baldhouri menyebutkan dalam "Penaklukan Tanah" bahwa ia adalah yang pertama mendirikan [[place/mosul|Mosul]], orang Arab menetap di sana, menjadikannya kota protektorat, dan Umar mengangkatnya di sana setelah pemecatan Utbah ibn Farqad. Dalam Ibn Duraid, nama tersebut muncul sebagai "Arafah ibn Harthamah." {cite:futuh-buldan-maarif-1407}
 
-Dia ikut serta dalam [[event/conquest-of-mosul|penaklukan Mosul]].
+## Pendirian Mosul sebagai kota garnisun
+Harthama menemukan benteng, gereja untuk umat Kristen di Mosul, beberapa rumah, dan seperempat orang Yahudi. Orang Arab menetap di rumah mereka, menata lahan mereka, dan membangun masjid komunal. {cite:futuh-buldan-maarif-1407} Dikatakan juga bahwa ia pertama kali menetap di Hadatha dan menjadikannya kota garnisun sebelum Mosul. {cite:futuh-buldan-maarif-1407}
+
+Berpartisipasi dalam [[event/conquest-of-mosul|Penaklukan Mosul]].

@@ -2,11 +2,11 @@
 id: person/hibat-allah-ibn-makula
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/hibat-allah-ibn-makula.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/hibat-allah-ibn-makula.md}
 ---
-## Ringkasan
-Hibatullah ibn Ma Kula, seorang menteri untuk Jalal al-Dawla Abu Tahir berkali-kali, adalah seorang penghafal Al-Qur'an dan berpengetahuan dalam puisi serta berita; pada Rabi' al-Thani tahun empat ratus dua puluh tujuh, ia ditangkap dan dikirim ke al-Murtada ke istana kerajaan, di mana ia jatuh sakit dan kehilangan harapan padanya. {cite:muntazam-ibn-al-jawzi j.8 p.431,445}
+## Ikhtisar
+Hibat Allah ibn Makula, seorang wazir berkali-kali Jalal al-Dawla Abu Tahir, seorang hafal Al-Quran yang mahir dalam puisi dan catatan; dalam Rabi' al-Thani 427 H, ia ditangkap dan dikirim ke al-Murtada di istana ratu, di mana ia jatuh sakit dan kehilangan harapan bagi mereka. {cite:muntazam-ibn-al-jawzi j.8 p.431,445}
 
 ## Pembelaan saudaranya
-Khalifah menghubungi saudaranya, Ketua Hakim Abu Abdullah ibn Makula, yang membela dan melindunginya. Situasi di antara orang Turki hampir mengancam menyerahkannya atau menyebabkan pelanggaran yang tak terelakkan, sampai Khalifah menulis kepada Penjaga Hijab: Masalah ini meningkat dengan menghapus pengawasan kami dan menghina kerendahan hati kami; dan Bahit dicekik di Jumada al-Akhirah pada tahun 429 H. {cite:muntazam-ibn-al-jawzi j.8 p.431,445}
+Khalifah berkorespondensi dengan saudaranya, hakim tertinggi Abu Abdullah ibn Makula, yang membela dan melindunginya, sementara situasi orang Turki hampir mencapai titik penyerahan atau kehancuran yang tak dapat diperbaiki — hingga khalifah menulis kepada al-Hajib: "Masalah ini telah melampaui batas dengan meninggalkan kewaspadaan kami dan kehilangan martabat kami"; dan Hibat dicekik dalam Jumada al-Thani tahun 429. {cite:muntazam-ibn-al-jawzi j.8 p.431,445}

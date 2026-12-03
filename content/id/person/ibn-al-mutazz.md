@@ -2,14 +2,15 @@
 id: person/ibn-al-mutazz
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-al-mutazz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibn-al-mutazz.md}
 ---
-## Ringkasan
-Abdullah ibn al-Mu'tazz disumpah setia kepadanya sebagai khalifah pada tahun 296 H setelah al-Muqtadir digulingkan, dan ia diberi gelar 'Al-Mida bil-Allah,' gelar yang ia pilih untuk dirinya sendiri, seperti yang diceritakan oleh al-Tabari. {cite:tabari-tarikh-abu-al-fadl j.11 p.31}
 
-## Khalifah Pendek
-Al-Suyuti menyebutkan bahwa ia menjawab khula' dengan syarat tidak ada darah yang terlibat, sehingga para komandan, hakim, dan pejabat bersumpah setia kepadanya, memberinya julukan 'Al-Ghalib' oleh Allah, dan ia meminta bantuan Muhammad ibn Dawud ibn al-Jarrah. Kemudian mereka meninggalkannya dalam keadaan kalah tanpa perlawanan, sehingga ia melarikan diri, dipenjara, dan kemudian dibawa keluar dalam keadaan mati. {cite:tarikh-khulafa-minhaj-1434 p. 585-586}
+## Ikhtisar
+Abdullah ibn al-Mu'tazz bersumpah setia kepada kekhalifahan pada tahun 296 H setelah penggulingan al-Muqtadir dan mengambil gelar kerajaan Al-Muntasir Billah. Al-Tabari menceritakan bahwa ia memilih gelar ini untuk dirinya sendiri. {cite:tabari-tarikh-abu-al-fadl j.11 p.31}
+
+## Suksesi singkat
+Al-Suyuti mengatakan ia menjawab para pencopot dengan syarat tidak akan ada pertumpahan darah dalam perkara tersebut. Kemudian para pemimpin, hakim, dan bangsawan bersumpah setia kepadanya, memberinya gelar Ghalib Billah, dan menunjuk Muhammad ibn Dawud ibn Jarrah sebagai menterinya. Kemudian mereka mundur dengan kekalahan dan tanpa perlawanan. Ia melarikan diri, dipenjara, dan dibawa keluar dalam keadaan mati. {cite:tarikh-khulafa-minhaj-1434 p. 585-586}
 
 ## Literatur
-Al-Mas'udi menggambarkannya sebagai penulis yang fasih, penyair yang diterbitkan, mudah berwawasan, dan terampil dalam menafsirkannya. {cite:muruj-al-dhahab p. 650-651}
+Al-Masoudi menggambarkannya sebagai seorang sastra yang fasih dan penyair alami, dengan gaya yang mudah, cara bicara yang halus, serta bakat luar biasa dalam menciptakan makna. {cite:muruj-al-dhahab p. 650-651}
