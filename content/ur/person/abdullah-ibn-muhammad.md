@@ -2,18 +2,18 @@
 id: person/abdullah-ibn-muhammad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abdullah-ibn-muhammad.md}
 ---
 
 ## خلاصہ
-نبی کریم کے فرزند، جو [[person/khadija|خدیجہ بنت خویلد]] سے تھے؛ ان کا لقب طیب اور طاہر تھا۔ کم عمری میں مکہ میں انتقال ہوا {cite:mubarakpuri-raheeq ص473}۔
+نبی کا بیٹا پہلے [[person/khadija|خدیجہ بنت خویلید]]، جسے الطیب اور الطاہر کے نام سے جانا جاتا ہے؛ وہ مکہ میں کم عمری میں وفات پا گیا {cite:mubarakpuri-raheeq p.473}.
 
-## ان کی زندگی
-نبی کریم کے نرینہ بچوں میں عبداللہ تھے، جنہیں طیب اور طاہر کہا جاتا تھا۔ وہ مکہ میں کم سنی میں وفات پا گئے، اور نبی کریم کے نرینہ فرزندوں میں سے کوئی بھی زندہ نہ رہا {cite:mubarakpuri-raheeq ص473؛ zad-al-maad}۔
+## زندگی
+نبی کے بیٹوں میں عبداللہ بھی شامل تھا، جنہیں الطیب اور الطاہر کہا جاتا تھا۔ وہ مکہ میں کم عمری میں وفات پا گئے، اور ان کے کسی بھی مرد بیٹے زندہ نہ رہ سکا {cite:mubarakpuri-raheeq p.473; zad-al-maad}.
 
-## چھوٹے قارئین کے لیے
-نبی کریم کا ایک بیٹا عبداللہ تھا۔ لوگ اسے طیب اور طاہر کہتے تھے، اور وہ مکہ میں بچپن ہی میں فوت ہو گیا۔
+## نوجوان زائرین کے لیے
+نبی کا ایک بیٹا تھا جس کا نام عبداللہ تھا، جسے لوگ پاک اور نیک کہتے تھے؛ وہ مکہ میں کم عمری میں وفات پا گئے۔
 
-
-## خدیجہ سے شادی کے باب میں ⁦(الرحیق المختوم ص61)⁩
-الرحیق المختوم شادی کے باب میں بیان کرتی ہے کہ عبداللہ ترتیب کے لحاظ سے [[person/khadija|خدیجہ]] سے نبی کریم کی آخری اولاد تھے، ان کا لقب طیب اور طاہر تھا، اور نبی کریم کے سب بیٹے بچپن ہی میں فوت ہو گئے {cite:mubarakpuri-raheeq p.61} {cite:ibn-hisham-sira 1/190-191} {cite:fath-al-bari 7/507}۔
+## خدیجہ سے شادی سے متعلق باب میں ⁦(دی سیلڈ نیکٹر، صفحہ 61)⁩
+ان کے نکاح کے باب میں مہر بند شہد سے ظاہر ہوتا ہے کہ عبداللہ نبی کے آخری بیٹے تھے [[person/khadija|خدیجہ]] پیدائش کے ترتیب کے مطابق، اور انہیں الطیب اور الطاہر کہا جاتا تھا، اور نبی کے تمام بچے بچپن میں فوت ہو گئے {cite:mubarakpuri-raheeq p.61} {cite:ibn-hisham-sira 1/190-191} {cite:fath-al-bari 7/507}.
