@@ -25,9 +25,10 @@ periods:
 - period/prophetic-era
 died: { edtf: "645~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hajar (al-Isaba)" }
 relations:
-  - { type: lived_in, target: place/medina, confidence: low, note: "Companion renamed by the Prophet per the record's own summary; residence pending review.", sources: [source/wikidata] }
+  - { type: lived_in, target: place/basra, note: "Settled in Basra (Usd al-ghaba vol. 1 p. 230); the earlier Medina link had no source", sources: [source/usd-ghaba] }
 sources:
 - source/fiqh-mawsua-kuwaitiyya-noor-v3
+- source/usd-ghaba
 provenance:
   layer: own-research
   source: الموسوعة الفقهية الكويتية، نسخة نور بوك، ملحق «تراجم الفقهاء» بالجزء الثاني عشر، ص 5495-5495 من المسح

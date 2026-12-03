@@ -13,13 +13,14 @@ gender: male
 wings: [people]
 periods: [period/abbasid-early]
 born: { edtf: "943", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn al-Athir (al-Kamil fi al-Tarikh)" }
-died: { edtf: "978", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn al-Athir (al-Kamil fi al-Tarikh)" }
+died: { edtf: "0978-05-29~", hijri: "0367-10-18", calendar: julian, precision: day, status: tradition, derived: true, note: "Met Adud al-Dawla on Wednesday 18 Shawwal 367 AH and was killed in the battle at the age of thirty-six (Wafayat al-A'yan vol. 1 pp. 267-268); Ibn al-Athir has him captured and then put to death, in Shawwal 367; the Julian date is derived", sources: [source/wafayat-ayan, source/kamil-ibn-al-athir] }
 relations:
   - { type: lived_in, target: place/mosul, confidence: low, note: "Associated with الموصل per the record's own summary text; relation type pending review.", sources: [source/kamil-ibn-al-athir] }
+  - { type: lived_in, target: place/baghdad, note: "Ruled at Baghdad from his father's death until his fall in 367 AH; Adud al-Dawla entered the city after him (Wafayat al-A'yan vol. 1 p. 267)", sources: [source/wafayat-ayan] }
 provenance:
   layer: own-research
   source: "تاريخ الخلفاء للسيوطي ⁦(ط المنهاج 1434هـ/2013م)⁩ ص 615–625"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-tarikh-khulafa-batch-36
-sources: [source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/muntazam-ibn-al-jawzi]
+sources: [source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/muntazam-ibn-al-jawzi, source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

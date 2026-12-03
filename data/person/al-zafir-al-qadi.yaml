@@ -12,6 +12,7 @@ summary:
 gender: male
 roles: [jurist, ruler]
 wings: [people]
+died: { edtf: "1042-01~", hijri: "0433-05", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي ليلة الأحد لليلة بقيت من جمادى الأولى سنة 433 {cite:wafayat-ayan vol. 5 pp. 22-23}؛ وقيل إنه عاش إلى قريب الخمسين وأربعمائة؛ المقابل الميلادي مشتق", sources: [source/wafayat-ayan] }
 periods: [period/buyid-seljuk-fatimid-era]
 provenance:
   layer: own-research
@@ -28,3 +29,5 @@ occupations:
     sources: [source/wafayat-ayan]
 relations:
   - { type: ruler_of, target: place/cordoba, note: "From text: صاحب قرطبة مذموم السيرة فتوجه ", sources: [source/wafayat-ayan], confidence: low }
+  - { type: ruler_of, target: place/seville, note: "The notables of Seville made him ruler after Yahya ibn Ali ibn Hammud was killed at the siege; he governed independently until his death (Wafayat al-A'yan vol. 5 p. 22)", sources: [source/wafayat-ayan] }
+  - { type: buried_in, target: place/seville, note: "Buried in the palace of Seville (Wafayat al-A'yan vol. 5 p. 23)", sources: [source/wafayat-ayan] }

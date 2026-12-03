@@ -3,6 +3,9 @@ class: person
 label: { ar: "فرج بن قاسم بن لب", en: "Faraj ibn Qasim ibn Lubb", es: "Faraj ibn Qasim ibn Lubb", fr: "Faraj ibn Qasim ibn Lubb", ur: "فرج بن قاسم ابن لب" }
 names:
   - { kind: full, lang: ar, value: "فرج بن قاسم بن لب الغرناطي الأندلسي" }
+  - { kind: full, lang: ar, value: "فرج بن قاسم بن أحمد بن لب، أبو سعيد التغلبي الغرناطي" }
+  - { kind: kunya, lang: ar, value: "أبو سعيد" }
+  - { kind: alternate, lang: ar, value: "فرج بن قاسم بن أحمد بن لب الثعلبي الغرناطي" }
 gender: male
 roles: [jurist, scholar]
 traditions: [sunni]
@@ -23,6 +26,7 @@ regions: [andalus-europe]
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
+  - { type: lived_in, target: place/granada, note: "Preacher of the congregational mosque of Granada and teacher there (al-A'lam vol. 5 p. 140; Shadharat vol. 8 p. 483)", sources: [source/al-aalam, source/shadharat-dhahab] }
   - { type: lived_in, target: place/al-andalus, confidence: low, note: "Associated with الأندلس per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
 sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam, source/shadharat-dhahab]
 status:

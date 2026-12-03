@@ -10,7 +10,7 @@ names:
   - { kind: full, lang: ar, value: "آق سنقر بن عبد الله، قاسم الدولة، الحاجب" }
 roles: [military, ruler]
 gender: male
-died: { edtf: "1094~", calendar: julian, precision: year, status: tradition, derived: true, note: "Defeated by Tutush near Aleppo in Jumada I 487/May 1094, EI2.", sources: [source/encyclopaedia-of-islam-2] }
+died: { edtf: "1094-05~", hijri: "0487-05", calendar: julian, precision: month, status: tradition, derived: true, note: "Defeated by Tutush near Aleppo in Jumada I 487/May 1094, EI2; Ibn Khallikan says he was killed in the battle, in Jumada I 487, at a village called Ruyan near Sab'in in the district of Aleppo, per Yaqut (Wafayat al-A'yan vol. 1 p. 241).", sources: [source/encyclopaedia-of-islam-2, source/wafayat-ayan] }
 summary:
   ar: "آق سنقر الحاجب، مملوك ملكشاه السلجوقي، ولاه حلب سنة 480هـ/1087م، وأيّد تتش في محاولته الاستقرار في الشام، ثم انضم إلى بركيارق بعد وفاة ملكشاه، فهزمه تتش قرب حلب في جمادى الأولى 487هـ/مايو 1094م، وكان أبًا لزنكي صاحب الموصل فيما بعد {cite:encyclopaedia-of-islam-2 vol. 1 p. 336}."
   en: "Aq Sunqur al-Hajib, a mamluk of Malik-shah who appointed him governor of Aleppo in 480/1087. He first supported Tutush's attempt to establish himself in Syria, but after Malik-shah's death he joined Barkiyaruk, and Tutush defeated him near Aleppo in May 1094. He was the father of Zangi, later atabeg of Mosul, and was praised for his justice {cite:encyclopaedia-of-islam-2 vol. 1 p. 336}."
@@ -22,7 +22,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/buyid-seljuk-fatimid-era]
-sources: [source/kamil-ibn-al-athir, source/encyclopaedia-of-islam-2]
+sources: [source/kamil-ibn-al-athir, source/encyclopaedia-of-islam-2, source/wafayat-ayan]
 external_ids:
   wikidata: Q622698
 provenance:
@@ -32,3 +32,4 @@ provenance:
 status: { review: published, completeness: 2 }
 relations:
   - { type: lived_in, target: place/aleppo, note: "From text: of Aleppo", sources: [source/kamil-ibn-al-athir, source/encyclopaedia-of-islam-2], confidence: low }
+  - { type: buried_in, target: place/aleppo, note: "Buried in the school known as al-Zujajiyya inside Aleppo, first at Qarnabya until his son Zangi moved him there (Wafayat al-A'yan vol. 1 p. 241)", sources: [source/wafayat-ayan] }
