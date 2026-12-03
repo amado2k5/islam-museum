@@ -1,40 +1,76 @@
 id: event/anglo-bruneian-war
 class: event
 kind: war
-label: { ar: "الحرب الإنجليزية البروناوية", en: "Anglo-Bruneian War", es: "Guerra anglo-bruneana", fr: "Guerre anglo-brunéenne", ur: "اینگلو برونین جنگ", tr: "İngiliz-Brunian Savaşı", id: "Perang Inggris-Brunia" }
+label:
+  ar: الحرب الإنجليزية البروناوية
+  en: Anglo-Bruneian War
+  es: Guerra anglo-bruneana
+  fr: Guerre anglo-brunéenne
+  ur: اینگلو برونین جنگ
+  tr: İngiliz-Brunian Savaşı
+  id: Perang Inggris-Brunia
 summary:
-  ar: "بطاقة أولية لالحرب الإنجليزية البروناوية؛ لم تُراجع مصادره على الصفحة بعد."
-  en: "Draft card for Anglo-Bruneian War; its sources are not yet checked on the page."
-  es: "Boceto de ficha para la Guerra Anglo-Brunesa; sus fuentes aún no han sido verificadas en la página."
-  fr: "Fiche de convocation pour la guerre anglo-brunéenne; ses sources ne sont pas encore vérifiées sur la page."
-  ur: "اینگلو برونین جنگ کے لیے ڈرافٹ کارڈ؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "İngiliz-Bruno Savaşı'na dair ön bilgiler; sayfadaki kaynaklar henüz incelenmemiştir."
-  id: "Gambaran awal tentang Perang Inggris-Brunia; sumber-sumber yang tercantum di halaman ini belum ditinjau."
-wings: [time]
-periods: [period/colonial-era]
-regions: [southeast-asia]
+  ar: 'الحرب الإنجليزية البروناوية كما يرويها تريتشر في «بورنيو البريطانية» ⁦(1891)⁩: مقتل راجا مودا هاشم وأخوته بأمر السلطان في كانون الأول/كانون الثاني 1845-1846، ثم صعود أسطول الأدميرال كوكرين نهر بروناي في 19 تموز/يوليو 1846، وضرب البطاريات وفرار السلطان ووساطة الوزير فانغيران مومين، وإعلان كوكرين شروط وقف القتال. {cite:british-borneo-27547 Gutenberg text}'
+  en: 'The Anglo-Brunéian war as W. H. Treacher tells it in British Borneo (1891): the murder of Rajah Muda Hashim and his brothers by the Sultan''s order in December 1845 or January 1846, Admiral Cochrane''s squadron ascending the Brunei river on 19 July 1846, the batteries silenced, the Sultan''s flight, the negotiation through the Prime Minister Pangeran Mumim, and Cochrane''s proclamation of terms. {cite:british-borneo-27547 Gutenberg text}'
+  es: Boceto de ficha para la Guerra Anglo-Brunesa; sus fuentes aún no han sido verificadas en la página.
+  fr: Fiche de convocation pour la guerre anglo-brunéenne; ses sources ne sont pas encore vérifiées sur la page.
+  ur: اینگلو برونین جنگ کے لیے ڈرافٹ کارڈ؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔
+  tr: İngiliz-Bruno Savaşı'na dair ön bilgiler; sayfadaki kaynaklar henüz incelenmemiştir.
+  id: Gambaran awal tentang Perang Inggris-Brunia; sumber-sumber yang tercantum di halaman ini belum ditinjau.
+wings:
+- time
+periods:
+- period/colonial-era
+regions:
+- southeast-asia
 date:
-  start: { edtf: "1845", precision: year, status: tradition, derived: true }
-  end: { edtf: "1846", precision: year, status: tradition, derived: true }
-sources: [source/tarikh-islam-hasan-ibrahim]
+  start:
+    edtf: '1846'
+    precision: day
+    status: historical
+    derived: false
+  end:
+    edtf: '1846-07-19'
+    precision: day
+    status: historical
+    derived: false
+sources:
+- source/tarikh-islam-hasan-ibrahim
+- source/british-borneo-27547
 map:
   kind: campaign
   precision: locality
-  center: [114.56667, 4.4]
+  center:
+  - 114.56667
+  - 4.4
   extent_km: 80
   basemap: terrain
-  date_for_borders: "1845"
+  date_for_borders: '1845'
   features:
-    - { type: point, role: event_point, label: { ar: "الحرب الإنجليزية البروناوية", en: "Anglo-Bruneian War" }, at: [114.56667, 4.4], precision: locality, source: source/tarikh-islam-hasan-ibrahim }
-  sources: [source/tarikh-islam-hasan-ibrahim]
+  - type: point
+    role: event_point
+    label:
+      ar: الحرب الإنجليزية البروناوية
+      en: Anglo-Bruneian War
+    at:
+    - 114.56667
+    - 4.4
+    precision: locality
+    source: source/tarikh-islam-hasan-ibrahim
+  sources:
+  - source/tarikh-islam-hasan-ibrahim
 relations:
-- { type: occurred_at, target: place/brunei }
+- type: occurred_at
+  target: place/brunei
 external_ids:
   wikidata: Q135798184
 provenance:
   layer: own-research
-  source: "Wikidata candidate; event attested in narrative histories — entry not yet checked on the page"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
+  source: Wikidata candidate; event attested in narrative histories — entry not yet checked on the page
+  generated_by: Devin (SWE-2 Medium)
+  model: SWE-2 Medium
   run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium)" }
+status:
+  review: draft
+  completeness: 1
+  generated_by: Devin (SWE-2 Medium)

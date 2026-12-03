@@ -1,40 +1,76 @@
 id: event/battle-of-brunei-town-1845
 class: event
 kind: battle
-label: { ar: "معركة مدينة بروناي ⁦(١٨٤٥)⁩", en: "Battle of Brunei Town (1845)", es: "Batalla de Brunei Town (1845)", fr: "Bataille de Brunei Town (1845)", ur: "برونائی ٹاؤن کی جنگ (1845)", tr: "Brunei Şehri Muharebesi (1845)", id: "Pertempuran Kota Brunei (1845)" }
+label:
+  ar: معركة مدينة بروناي ⁦(١٨٤٥)⁩
+  en: Battle of Brunei Town (1845)
+  es: Batalla de Brunei Town (1845)
+  fr: Bataille de Brunei Town (1845)
+  ur: برونائی ٹاؤن کی جنگ (1845)
+  tr: Brunei Şehri Muharebesi (1845)
+  id: Pertempuran Kota Brunei (1845)
 summary:
-  ar: "بطاقة أولية لمعركة مدينة بروناي ⁦(١٨٤٥)⁩؛ لم تُراجع مصادره على الصفحة بعد."
-  en: "Draft card for Battle of Brunei Town (1845); its sources are not yet checked on the page."
-  es: "Boceto de ficha para la Batalla de Brunei Town (1845); sus fuentes aún no han sido verificadas en la página."
-  fr: "Carte de projet pour la bataille de Brunei Town (1845); ses sources ne sont pas encore vérifiées sur la page."
-  ur: "برونائی ٹاؤن کی جنگ کے لیے ڈرافٹ کارڈ (1845)؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "Brunei Şehri Muharebesi'nin (1845) ön hazırlık kartı; sayfadaki kaynaklar henüz incelenmemiştir."
-  id: "Kartu pendahuluan Pertempuran Kota Brunei (1845); sumber-sumbernya di halaman ini belum ditinjau."
-wings: [time]
-periods: [period/colonial-era]
-regions: [southeast-asia]
+  ar: 'وقعة مدينة بروناي في 19 تموز/يوليو 1846 كما يرويها تريتشر ⁦(1891)⁩: سفينتان بخاريتان وسفينة قتال وقوارب و600 رجل تصعد النهر، وبطاريات السلطان تُطلق بضع طلقات وتُهجر، ومقتل بريطانيين اثنين، ودخول المدينة. ورقم 1845 في بطاقة المتحف ليس تاريخ هذه الوقعة عنده. {cite:british-borneo-27547 Gutenberg text}'
+  en: 'The action at Brunei town on 19 July 1846 as Treacher tells it (1891): two steamers, one sailing warship and the ships'' boats with 600 men ascend the river, the Sultan''s batteries fire a few shots and are abandoned, two British are killed, and the town is entered. The museum card''s 1845 is not this action''s date in the book. {cite:british-borneo-27547 Gutenberg text}'
+  es: Boceto de ficha para la Batalla de Brunei Town (1845); sus fuentes aún no han sido verificadas en la página.
+  fr: Carte de projet pour la bataille de Brunei Town (1845); ses sources ne sont pas encore vérifiées sur la page.
+  ur: برونائی ٹاؤن کی جنگ کے لیے ڈرافٹ کارڈ (1845)؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔
+  tr: Brunei Şehri Muharebesi'nin (1845) ön hazırlık kartı; sayfadaki kaynaklar henüz incelenmemiştir.
+  id: Kartu pendahuluan Pertempuran Kota Brunei (1845); sumber-sumbernya di halaman ini belum ditinjau.
+wings:
+- time
+periods:
+- period/colonial-era
+regions:
+- southeast-asia
 date:
-  start: { edtf: "1845", precision: year, status: tradition, derived: true }
-  end: { edtf: "1845", precision: year, status: tradition, derived: true }
+  start:
+    edtf: '1846-07-19'
+    precision: day
+    status: historical
+    derived: false
+  end:
+    edtf: '1846-07-19'
+    precision: day
+    status: historical
+    derived: false
 map:
   kind: battle
   precision: locality
-  center: [114.9167, 4.9167]
+  center:
+  - 114.9167
+  - 4.9167
   extent_km: 12
   basemap: terrain
-  date_for_borders: "1845"
+  date_for_borders: '1845'
   features:
-    - { type: point, role: event_point, label: { ar: "معركة مدينة بروناي ⁦(١٨٤٥)⁩", en: "Battle of Brunei Town (1845)" }, at: [114.9167, 4.9167], precision: locality, source: source/tarikh-islam-hasan-ibrahim }
-  sources: [source/tarikh-islam-hasan-ibrahim]
+  - type: point
+    role: event_point
+    label:
+      ar: معركة مدينة بروناي ⁦(١٨٤٥)⁩
+      en: Battle of Brunei Town (1845)
+    at:
+    - 114.9167
+    - 4.9167
+    precision: locality
+    source: source/tarikh-islam-hasan-ibrahim
+  sources:
+  - source/tarikh-islam-hasan-ibrahim
 relations:
-- { type: occurred_at, target: place/bandar-seri-begawan }
-sources: [source/tarikh-islam-hasan-ibrahim]
+- type: occurred_at
+  target: place/bandar-seri-begawan
+sources:
+- source/tarikh-islam-hasan-ibrahim
+- source/british-borneo-27547
 external_ids:
   wikidata: Q136451014
 provenance:
   layer: own-research
-  source: "Wikidata candidate; event attested in narrative histories — entry not yet checked on the page"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
+  source: Wikidata candidate; event attested in narrative histories — entry not yet checked on the page
+  generated_by: Devin (SWE-2 Medium)
+  model: SWE-2 Medium
   run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium)" }
+status:
+  review: draft
+  completeness: 1
+  generated_by: Devin (SWE-2 Medium)
