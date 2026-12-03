@@ -2,13 +2,13 @@
 id: event/mali-giraffe-embassy-762
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/mali-giraffe-embassy-762.md}
 ---
+## جائزہ
+ابن خلدون بیان کرتے ہیں کہ مالی کے بادشاہ منسا سلیمان کا مشن [[place/fez|فیض]] سفار 762 ہجری میں، ان کے سلطان کی طرف سے ایک زرافہ کے تحفے کے ساتھ۔ یہ تحفہ سلطان ابو الحسن کے تحفے کے جواب میں تھا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## خلاصہ
-ابن خلدون روایت کرتے ہیں کہ مالی کے بادشاہ منسا سلیمان کا وفد صفر سنہ 762ھ میں [[place/fez|فاس]] پہنچا، اور اپنے سلطان کی طرف سے ہدیہ لایا جو ایک زرافہ تھا۔ یہ ہدیہ سلطان ابو الحسن کے ہدیے کے بدلے میں تھا۔ {cite:tarikh-ibn-khaldun-ibar}
+## ایمبیسی ڈے
+سلطان گولڈن ٹاور میں ایک عوامی اجتماع کے سامنے بیٹھے تھے، اور لوگ جمع ہوئے تاکہ زرافہ کو اس کی شکل و صورت کی تعریف کرتے دیکھ سکیں، اور شاعروں نے تعریف کے اشعار پڑھے۔ سفارت خانے نے سلطان کا استقبال ان کے سروں پر گرد پھینک کر کیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## وفد کا دن
-سلطان برج الذہب میں نمائشی مجلس میں بیٹھا، لوگ زرافے کی شکل پر حیران ہو کر اس کے گرد جمع ہو گئے اور شاعروں نے مدح میں قصیدے پڑھے۔ وفد نے سلطان کو اپنے سروں پر خاک ڈال کر سلام پیش کیا۔ {cite:tarikh-ibn-khaldun-ibar}
-
-ہدیہ دیر سے پہنچنے کی وجہ انہوں نے بیان کی کہ منسا سلیمان کی وفات کے بعد مالی کے بادشاہوں کے درمیان اقتدار کی کشمکش شروع ہو گئی تھی۔ {cite:tarikh-ibn-khaldun-ibar}
+انہوں نے تحفے میں تاخیر کو مالی کے بادشاہوں کی طاقت کے لیے جدوجہد کی وجہ سے مانسا سلیمان کی موت کے بعد سمجھا۔ {cite:tarikh-ibn-khaldun-ibar}

@@ -2,13 +2,14 @@
 id: event/isfahan-caliphal-591
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/isfahan-caliphal-591.md}
 ---
-## خلاصہ
-591 ہجری میں خلیفہ الناصر لدین اللہ کا لشکر اصفہان میں داخل ہوا، اس کے بعد کہ وہاں کے شافعیہ کے سربراہ نے شہر کے حوالے کرنے کی پیشکش کی۔ {cite:kamil-ibn-al-athir p.238}
+## جائزہ
+591 ہجری میں، خلیفہ الناصر لی الدین کی فوج اصفہان میں داخل ہوئی جب وہاں کے شافعین کے سردار نے شہر کو ہتھیار ڈالنے کی پیشکش کی۔ {cite:kamil-ibn-al-athir p.238}
 
-## خبر
-خلیفہ نے سیف الدین طغرل کی قیادت میں ایک لشکر اصفہان بھیجا۔ وہاں خوارزم شاہ کا لشکر اس کے بیٹے کے ساتھ تھا، اور شہر کے لوگ ان سے نفرت کرتے تھے۔ اس لیے [[person/sadr-al-din-al-khujandi|صدر الدین الخجندی]]، جو شافعیہ کے سربراہ تھے، نے بغداد کے دیوان کو لکھا اور شہر حوالے کرنے کی پیشکش کی۔ {cite:kamil-ibn-al-athir p.238}
+## اکاؤنٹ
+خلیفہ نے سیف الدین تغرل کی قیادت میں ایک فوج تیار کی جو اصفہان کے لیے بھیج رہی تھی۔ خوارزم شاہ کی فوجیں اس کے بیٹے کے ساتھ موجود تھیں، اور لوگ خوش نہیں تھے۔ [[person/sadr-al-din-al-khujandi|صدر الدین الخجندی]]، شافعیوں کے سربراہ نے بغداد کی عدالت کو مدینہ کی ہتھیاری پیش کرتے ہوئے خط لکھا۔ {cite:kamil-ibn-al-athir p.238}
 
 ## داخلہ
-دیوان کا لشکر شہر کے باہر اترا تو خوارزمی خراسان کی طرف واپس چلے گئے، اور لشکر کے پیچھے رہ جانے والوں میں سے جو قابو میں آیا اسے پکڑ لیا گیا۔ خلیفہ کا لشکر اصفہان میں داخل ہوا اور شہر پر قابض ہو گیا۔ {cite:kamil-ibn-al-athir p.239}
+درباری فوج شہر کے مضافات تک پہنچی، اور خوارزمیوں خراسان کی طرف روانہ ہو گئے؛ ان کے کچھ پیروکار اور قیدی گرفتار ہو گئے۔ خلیفہ کی فوج اصفہان میں داخل ہوئی اور اسے فتح کر لیا۔ {cite:kamil-ibn-al-athir p.239}

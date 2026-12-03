@@ -2,16 +2,17 @@
 id: event/death-of-yazid-ibn-muawiya
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/death-of-yazid-ibn-muawiya.md}
 ---
-## خلاصہ
-[[person/yazid-ibn-muawiya|یزید بن معاویہ]] ربیع الاول سنہ 64ھ کے وسط میں فوت ہوئے، اس وقت ان کا لشکر مکہ میں ابن الزبیر کا محاصرہ کیے ہوئے تھا۔ {cite:tarikh-khulafa-minhaj-1434 p.345}
+## جائزہ
+[[person/yazid-ibn-muawiya|یزید ابن معاویہ]] وہ وسط ربیع الاول میں 64 ہجری میں اس وقت وفات پا گئے جب ان کی فوج مکہ میں ابن الزبیر کا محاصرہ کر رہی تھی۔ {cite:tarikh-khulafa-minhaj-1434 p.345}
 
-## محاصرے پر خبر کا اثر
-سیوطی ذکر کرتے ہیں کہ یہ خبر اس وقت آئی جب لڑائی جاری تھی۔ تو ابن الزبیر نے اہل شام کو پکارا کہ تمہارا «طاغیہ» ہلاک ہو گیا، تو لشکر ذلت کے ساتھ منتشر ہو گیا۔ پکار کا یہ وصف ابن الزبیر کا ہے، میوزیم کا نہیں۔ {cite:tarikh-khulafa-minhaj-1434 p.345}
+## ناکہ بندی پر اثرات
+السیوطی کہتے ہیں کہ یہ خبر اس وقت آئی جب لڑائی جاری تھی۔ ابن الزبیر نے شام کے عوام سے پکارا کہ ان کا "ظالم" مر چکا ہے، اور فوج ذلت میں منتشر ہو گئی۔ کال میں بیان ابن الزبیر ہے، میوزیم نہیں۔ {cite:tarikh-khulafa-minhaj-1434 p.345}
 
-## ذہبی کا حکم
-سیوطی ذہبی کا قول نقل کرتے ہیں کہ یزید نے اہل مدینہ کے ساتھ جو کچھ کیا، اس کے ساتھ شراب نوشی اور برے کاموں کے سبب لوگ اس پر سخت ہو گئے، اور کئی لوگوں نے اس کے خلاف خروج کیا، اور اللہ نے اس کی عمر میں برکت نہ دی۔ یہ ذہبی کا حکم ہے جیسا کہ سیوطی نے نقل کیا۔ {cite:tarikh-khulafa-minhaj-1434 p.345}
+## حکم الظہابی
+السیوطی الذاہبی کا حوالہ دیتے ہیں کہ جب یزید نے مدینہ کے لوگوں کے ساتھ جو کچھ کیا، جیسے شراب پینا اور برے کام کرنا، تو لوگ اس کے خلاف دشمن ہو گئے، اور کئی نے اس کے خلاف بغاوت کی، لیکن اللہ نے اسے برکت نہیں دی۔ یہ الظہابی کا حکم ہے، جیسا کہ السیوطی نے نقل کیا۔ {cite:tarikh-khulafa-minhaj-1434 p.345}
 
 ## تاریخ
-عیسوی تاریخ ⁦(تقریباً نومبر 683ء)⁩ ہجری سے حساب کی گئی ہے۔ {cite:tarikh-khulafa-minhaj-1434 p.345}
+گریگورین تاریخ ⁦(تقریبا نومبر 683 عیسوی)⁩ ہجری کیلنڈر سے ماخوذ ہے۔ {cite:tarikh-khulafa-minhaj-1434 p.345}

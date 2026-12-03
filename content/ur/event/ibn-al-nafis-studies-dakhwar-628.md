@@ -2,8 +2,8 @@
 id: event/ibn-al-nafis-studies-dakhwar-628
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ibn-al-nafis-studies-dakhwar-628.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/ibn-al-nafis-studies-dakhwar-628.md}
 ---
 ## خلاصہ
 ابن النفیس نے دمشق کے شیخ طب شیخ محب الدین الدخور کے زیر نگرانی طب کی تعلیم حاصل کی اور ہنر اور علاج میں نمایاں مقام حاصل کیا {cite:tarikh-islam-dhahabi s.a. 687 p. 312}; الدخور 628/1230 میں وفات پا گئے، لہٰذا پیشہ ورانہ تربیت کا دور اس سال سے پہلے تھا {cite:encyclopaedia-of-islam-2 vol. 3 p. 897} {cite:shadharat-dhahab p. 127-128}.

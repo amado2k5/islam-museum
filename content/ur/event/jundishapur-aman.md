@@ -2,13 +2,14 @@
 id: event/jundishapur-aman
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/jundishapur-aman.md}
 ---
-## خلاصہ
-بلاذری روایت کرتے ہیں کہ [[person/abu-musa-al-ashari|ابو موسیٰ الاشعری]] نے جندیسابور کے باشندوں سے امان پر صلح کی۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدوری بیان کرتے ہیں کہ [[person/abu-musa-al-ashari|ابو موسیٰ الاشاراری]] گنڈائساپور کے لوگوں کے ساتھ محفوظ گزرگاہ کی شرائط پر امن قائم کیا گیا۔ {cite:futuh-buldan-maarif-1407}
 
-## صلح
-ابو موسیٰ جندیسابور کی طرف گئے تو اس کے باشندے خوفزدہ تھے، انہوں نے امان مانگی۔ ابو موسیٰ نے ان سے اس شرط پر صلح کی کہ نہ کسی کو قتل کیا جائے گا، نہ قیدی بنایا جائے گا، اور ہتھیار کے سوا ان کے مال سے کوئی تعرض نہ ہوگا۔ {cite:futuh-buldan-maarif-1407}
+## امن
+ابو موسیٰ گونڈائیساپور گئے، جہاں وہاں کے لوگ گھبرا گئے اور محفوظ گزرگاہ کی درخواست کی۔ انہوں نے ان سے صلح کی شرط یہ تھی کہ کوئی قتل نہ ہو، کوئی قیدی نہ لیا جائے، اور صرف ہتھیار ان کی جائیداد پر ہاتھ لگایا جائے۔ {cite:futuh-buldan-maarif-1407}
 
 ## کلبانیہ
-ان میں سے ایک گروہ کلبانیہ کی طرف گیا، تو ابو موسیٰ نے [[person/al-rabi-ibn-ziyad-al-harithi|ربیع بن زیاد]] کو ان کی طرف بھیجا، انہوں نے انہیں قتل کیا اور وہ علاقہ فتح کیا۔ اساورہ نے امان مانگی تو انہیں امان دی گئی اور وہ مسلمان ہو گئے۔ {cite:futuh-buldan-maarif-1407}
+ان میں سے ایک گروہ کلبانیہ گیا، اور ابو موسیٰ نے بھیجا [[person/al-rabi-ibn-ziyad-al-harithi|الربیع بن زیاد]] ان کے خلاف؛ اس نے انہیں قتل کیا اور ان پر حملہ کیا۔ گھڑ سواروں نے محفوظ راستہ تلاش کیا، انہیں یہ اجازت دی، اور وہ مسلمان بن گئے۔ {cite:futuh-buldan-maarif-1407}

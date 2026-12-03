@@ -2,8 +2,8 @@
 id: event/mansur-jawhur-musa-kab
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/mansur-jawhur-musa-kab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/mansur-jawhur-musa-kab.md}
 ---
 ## خلاصہ
 البلدری نے روایت کی کہ [[person/mughallis-al-abdi|مغل العبدی]] جائیں [[person/mansur-ibn-jawhur|منصور بن جمہر الکلبی]] ٹرانسپورٹ چین میں، وہ اسے ڈھونڈ لیتا ہے، قتل کر دیتا ہے اور اس کی فوج کو شکست دیتا ہے۔ {cite:futuh-buldan-maarif-1407}

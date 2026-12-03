@@ -2,19 +2,20 @@
 id: event/death-of-yazid-iii
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/death-of-yazid-iii.md}
 ---
-## خلاصہ
-[[person/yazid-ibn-al-walid|یزید بن الولید]]، جو «الناقص» کے نام سے معروف ہیں، ذوالحجہ سنہ 126ھ کی سات تاریخ کو فوت ہوئے، اسی سال میں جس میں انہوں نے خلافت سنبھالی تھی۔ {cite:tarikh-khulafa-minhaj-1434 p.408-409}
+## جائزہ
+[[person/yazid-ibn-al-walid|یزید ابن الولید]]، جسے النقیس کے نام سے جانا جاتا ہے، سات ذوالحجہ 126 ہجری کو وفات پا گئے، اسی سال اس نے خلافت سنبھالی۔ {cite:tarikh-khulafa-minhaj-1434 p.408-409}
 
-## مدتِ خلافت اور عمر
-ان کی خلافت چھ ماہ سے کچھ کم رہی۔ سیوطی کے ہاں ان کی عمر پینتیس سال تھی، اور ایک قول چھیالیس سال کا بھی ہے۔ کہا جاتا ہے کہ وہ طاعون سے فوت ہوئے۔ {cite:tarikh-khulafa-minhaj-1434 p.408-409}
+## ان کی جانشینی کی مدت اور عمر
+اس کی جانشینی چھ ماہ سے بھی کم عرصے تک جاری رہی۔ السیوتی کی عمر پینتیس سال ہے، اور کہا جاتا ہے کہ اس کی عمر چھیالیس سال ہے۔ کہا جاتا ہے کہ وہ طاعون سے فوت ہوا۔ {cite:tarikh-khulafa-minhaj-1434 p.408-409}
 
-## لقب
-ان کا لقب «الناقص» اس لیے پڑا کہ انہوں نے لشکر کے وظائف میں کمی کی۔ {cite:tarikh-khulafa-minhaj-1434 p.408-409}
+## ان کا خطاب
+اسے نقی اس لیے کہا گیا کیونکہ اس سے فوجیوں کی تنخواہیں کم ہو جاتی تھیں۔ {cite:tarikh-khulafa-minhaj-1434 p.408-409}
 
 ## تاریخ
-عیسوی تاریخ ⁦(تقریباً اکتوبر 744ء)⁩ ہجری سے حساب کی گئی ہے۔ {cite:tarikh-khulafa-minhaj-1434 p.409}
+گریگورین تاریخ ⁦(تقریبا اکتوبر 744 عیسوی)⁩ ہجری کیلنڈر سے ماخوذ ہے۔ {cite:tarikh-khulafa-minhaj-1434 p.409}
 
 ## خلیفہ بن خیاط کے ہاں
-[[person/khalifa-ibn-khayyat|خلیفہ بن خیاط]] کہتے ہیں کہ یزید بن ولید ذی الحجہ 126 کے ختم ہونے سے دس رات پہلے دمشق میں فوت ہوئے۔ {cite:tarikh-khalifa-umari-1985 p. 369}
+[[person/khalifa-ibn-khayyat|خلیفہ بن الخیاط]] یزید ابن الولید کہتے ہیں کہ وہ دمشق میں ذوالحجہ کے اختتام سے دس رات قبل سن 126 میں وفات پا گئے۔ {cite:tarikh-khalifa-umari-1985 p. 369}

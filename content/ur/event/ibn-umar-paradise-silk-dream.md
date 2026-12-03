@@ -2,14 +2,15 @@
 id: event/ibn-umar-paradise-silk-dream
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/ibn-umar-paradise-silk-dream.md}
 ---
 
 ## کہانی
-عبد اللہ بن عمر نے خواب دیکھا گویا اس کے ہاتھ میں ریشم کا ایک ٹکڑا ہے؛ جہاں بھی وہ جنت میں چاہتا وہاں اڑ کر پہنچ جاتا۔ اس نے اسے حفصہ کو سنایا تو اس نے نبی کو سنایا تو وہ کہنے لگے «ابن عمر نیک آدمی ہے، کاش وہ رات کو نماز کرتا» {cite:sahih-muslim} [[passage/muslim-2479|مسلم 2479]]۔
+عبداللہ ابن عمر نے خواب میں اپنے ہاتھ میں ریشمی بروکیڈ کا ٹکڑا دیکھا؛ جہاں بھی وہ جنت میں چاہے، وہ اس کے پاس آ جاتا۔ اس نے حفصہ کو اطلاع دی، جس نے نبی سے کہا: "عبداللہ نیک انسان ہے؛ کاش وہ رات کو نماز پڑھتا۔" {cite:sahih-muslim} [[passage/muslim-2479|مسلم 2479]].
 
-## اس کا مطلب
-اس حدیث میں نیک خواب بشارت ہے، اور نبی نے اس کی تعبیر ابن عمر کی بھلائی کی علامت کے طور پر کی، اور اسے رات کی نماز جاری رکھنے کا مشورہ دیا {cite:sahih-muslim}۔ یہ صحیح کی نیک خواب کی روایات میں سے ہے {cite:sahih-muslim}۔
+## معنی
+اس حدیث میں خوشگوار خواب خوشخبری ہے، اور نبی نے اسے ابن عمر کی نیکی کی علامت سمجھا اور انہیں نماز شب جاری رکھنے کی نصیحت کی {cite:sahih-muslim}. یہ صحیح میں نیک خواب کے متون میں سے ایک ہے {cite:sahih-muslim}.
 
 ## نوٹس
-یہ واقعہ صحیح کی نیک خواب کی واضح ترین مثالوں میں سے ہے؛ یہ براؤزر اسے خواب سیکشن میں باقی خواب کی روایات کے ساتھ دکھاتا ہے {cite:sahih-muslim}۔
+یہ قسط مستند میں درست خواب کی سب سے واضح مثالوں میں سے ایک ہے؛ یہ براؤزر اسے خوابوں کے سیکشن میں باقی خوابوں کے متون کے ساتھ دکھاتا ہے۔ {cite:sahih-muslim}.
