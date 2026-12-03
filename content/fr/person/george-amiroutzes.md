@@ -2,8 +2,8 @@
 id: person/george-amiroutzes
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/george-amiroutzes.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/george-amiroutzes.md}
 ---
 ## Résumé
 Dans le texte d'Al-Sallabi, George Amirutzus, le « savant romain », [[person/mehmed-ii|Muhammad Fatih]]'in {cite:dawlat-uthmaniyya-salabi p. 141-142} Il était géographe et avait travaillé sous cette direction.

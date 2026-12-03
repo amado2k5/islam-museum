@@ -2,14 +2,18 @@
 id: person/al-zafir-al-qadi
 lang: fr
 source_lang: en
-translation_of: ar@2774cd91a04eeacdd5830abe8a397d624ae7cc81
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-21
-  source: content/en/person/al-zafir-al-qadi.md and localized fields from data/person/al-zafir-al-qadi.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-zafir-al-qadi.md}
 ---
 ## Résumé
-Al-Zafir Muhammad b. Isma'il le qadi, le premier des Banu 'Abbad à se lever en al-Andalus ; Il s'avança à Séville jusqu'à ce qu'il ait tenu sa fonction de juge, gouvernant bien et gentiment afin que les cœurs penchent vers lui. Lorsque Yahya b. 'Ali b. Hammud al-Hasani - le mal-famé al-Mutali, maître de Cordoue - marcha pour assiéger Séville, ses notables se rassemblèrent au qadi et lui demandèrent de les mener dehors, de le couronner et de mettre les affaires entre ses mains ; Il l'a fait. Ils tombèrent sur Yahya, qui sortit ivre et fut tué  ; l’affaire fut réglée pour al-Zafir, qui prit alors Cordoue et d’autres villes. {cite:wafayat-ayan}
+Al-Zafir Muhammad b. Isma'il le qadi, premier des Banu 'Abbad à se soulever à al-Andalus ; il avança à Séville jusqu'à en tenir la fonction de juge, gouvernant bien et avec bienveillance pour que les cœurs se tournent vers lui. Lorsque Yahya b. 'Ali b. Hammud al-Hasani — le malheureux al-Mu'tali, maître de Cordoue — marcha pour assiéger Séville, ses notables se rassemblèrent auprès du qadi et lui demandèrent de les conduire, de le couronner et de confier les affaires à ses mains ; il le fit. Ils tombèrent sur Yahya, qui en sortit ivre et fut tué ; l'affaire fut réglée pour al-Zafir, qui prit alors Cordoue et d'autres villes. {cite:wafayat-ayan}
+
+## Chez Ibn Khallikan : Wafayat al-A'yan
+
+Ibn Khallikan le mentionne dans son entrée pour al-Mu'tamid ibn Abbad, roi d'al-Andalus, ainsi que pour le père et grand-père d'al-Mu'tamid. Dans la généalogie d'al-Mu'tamid, il s'agit d'al-Zafir al-Mu'ayyad bi-Allah Abu al-Qasim Muhammad, juge de Séville, fils d'Abu al-Walid Isma'il ibn Quraysh ibn Abbad ibn Amr ibn Aslam ibn Amr ibn Attaf ibn Nu'aym al-Lakhmi, des descendants d'al-Nu'man ibn al-Mundhir, dernier des rois d'al-Hira. {cite:wafayat-ayan vol. 5 p. 21} Ibn Khallikan affirme que Nu'aym et son fils Attaf furent les premiers de la famille à entrer dans al-Andalus depuis l'Est ; ils venaient d'al-Arish et s'installèrent dans un village du district de Tashana à Séville. {cite:wafayat-ayan vol. 5 p. 21}
+
+La lignée des descendants d'Attaf, dit-il, parvint à al-Zafir Muhammad ibn Isma'il, le juge, le premier d'entre eux à s'élever sur cette terre. Il avança à Séville jusqu'à en devenir le juge, gouverna les sujets avec bien et bienveillance, et les cœurs se tournèrent vers lui. {cite:wafayat-ayan vol. 5 p. 22} Yahya ibn Ali ibn Hammud al-Hasani, surnommé al-Mu'tali, seigneur de Cordoue et de mauvaise réputation, marcha pour assiéger Séville. Les notables de Séville vinrent voir le juge Muhammad et lui dirent qu'ils iraient à Yahya, le feraient souverain et lui confieraient l'affaire ; il accepta, ils se soulevèrent contre Yahya, et il en sortit ivre et fut tué. {cite:wafayat-ayan vol. 5 p. 22} Le règne de Muhammad fut réglé, et par la suite il vint à régner sur Cordoue et d'autres terres. {cite:wafayat-ayan vol. 5 p. 22}
+
+Ibn Khallikan raconte son histoire avec l'homme qui prétendait être Hisham ibn al-Hakam, dernier des rois omeyyades d'al-Andalus, que al-Mansur ibn Abi Amir avait capturé et caché au peuple, et dont aucune nouvelle n'était arrivée depuis plus de vingt ans. {cite:wafayat-ayan vol. 5 p. 22} Après la prise de pouvoir de Muhammad, on lui dit que Hisham se trouvait dans une mosquée à Qal'at Rabah ; il fit venir le chercher, lui remit la règle et se plaça devant lui comme vizir. {cite:wafayat-ayan vol. 5 p. 22} Ibn Khallikan cite le Nuqat al-arus d'Ibn Hazm pour le rapport selon lequel, plus de vingt ans après la mort de Hisham ibn al-Hakam, appelé al-Mu'ayyad, un homme nommé Khalaf al-Hasari apparut et prétendit être Hisham ; il reçut allégeance et le sermon fut lu en son nom depuis les chaires d'al-Andalus, du sang fut versé et des armées s'affrontèrent à son sujet, et il resta plus de vingt ans aux côtés du juge Muhammad au rang de vizir devant lui ; lorsque le prétendant mourut, le juge prit le pouvoir seul. {cite:wafayat-ayan vol. 5 p. 22}
+
+C'était un homme de savoir et de lettres, doté d'une connaissance approfondie de la gouvernance des États, et il resta un roi indépendant jusqu'à sa mort. {cite:wafayat-ayan vol. 5 p. 22} Il mourut dans la nuit de dimanche, une nuit restante à Jumada al-Ula en 433 H ; certains disent qu'il vécut jusqu'à près de 450 ans, et il fut enterré au palais de Séville. {cite:wafayat-ayan vol. 5 pp. 22-23} Le début de son règne est donné de diverses manières : 414 H, ce que rapporte al-Imad al-Katib dans al-Kharida, ou 424. {cite:wafayat-ayan vol. 5 p. 23} Son fils al-Mu'tadid bi-Allah Abu Amr Abbad prit sa place. {cite:wafayat-ayan vol. 5 p. 23}
