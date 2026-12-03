@@ -1,8 +1,13 @@
 id: person/ibn-al-baytar
 class: person
-label: { ar: "ابن البيطار" }
+aliases: [person/ibn-al-battar, person/ibn-al-bitar-abu-muhammad-abd-allah-ibn-ahmad]   # the same Diya al-Din Abu Muhammad Abd Allah ibn Ahmad al-Maliqi, Ibn al-Baytar the botanist of Malaga (d. 646 AH; al-Zirikli vol. 4 p. 67; Shadharat vol. 7 p. 405), filed three times; merged 2 Dec 2026 on a research decision, the old ids still resolve
+label: { ar: "ابن البيطار", en: "Ibn al-Baytar", es: "Ibn al-Baytar", fr: "Ibn al-Baytar", ur: "ابن البیطار" }
 names:
   - { kind: full, lang: ar, value: ضياء الدين عبد الله بن أحمد المالقي العشاب }
+  - { kind: full, lang: ar, value: "أبو محمد عبد الله بن أحمد بن محمد بن أحمد بن عبد الملك المالقي" }
+  - { kind: kunya, lang: ar, value: "أبو محمد" }
+  - { kind: nisba, lang: ar, value: "المالقي" }
+  - { kind: laqab, lang: ar, value: "ضياء الدين" }
 summary:
   ar: "ابن البيطار الطبيب البارع ضياء الدين عبد الله بن أحمد المالقي العشاب صاحب كتاب المفردات في الأدوية انتهت إليه معرفة النبات وصفاته ومنافعه وأماكنه وله اتصال بخدمة الكامل ثم ابنه الصالح وكان رئيساً في الديار المصرية توفي بدمشق في شعبان سنة ست وأربعين وست مئة {cite:shadharat-dhahab p. 234}."
   en: "Ibn al-Baytar, the peerless physician and herbalist of Malaga, author of the Mufradat of simples — knowledge of plants, their properties, virtues and habitats ended with him; he served al-Kamil then his son al-Salih and was chief physician in Egypt, dying at Damascus in Sha'ban 646 {cite:shadharat-dhahab p. 234}."
@@ -12,10 +17,13 @@ summary:
   tr: "İbn el-Beytar, yetenekli hekim Dia'eddin Abdullah ibn Ahmed al-Maliqi el-Ashab, 'Al-Mufradat fi al-Adwa'i' kitabının yazarı, bitkiler, onların özellikleri, faydaları ve yerleri hakkında bilgisine ulaşmıştır. El-Kamil'e hizmet etmekle bağlantılıydı; ardından oğlu el-Salih, Mısır topraklarında liderdi ve 646 Hicri yılında Şaban'da Şam'da öldü {cite:shadharat-dhahab p. 234}."
   id: "Ibn al-Baytar, dokter terampil Dia' al-Din Abdullah ibn Ahmad al-Maliqi al-Ashab, penulis buku 'Al-Mufradat fi al-Adwa'i,' mencapai pengetahuannya tentang tumbuhan, sifat, manfaatnya, dan tempatnya. Ia terhubung dengan melayani al-Kamil dan kemudian putranya al-Salih, yang merupakan pemimpin di tanah Mesir dan meninggal di Damaskus di Sha'ban pada tahun 646 H {cite:shadharat-dhahab p. 234}."
 gender: male
+roles: [physician, scholar, scientist]
+themes: [agriculture-and-botany, medicine]
 traditions: [sunni]
 born: { edtf: "1197", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Abi Usaybi'a / Shadharat" }
-died: { edtf: "1248", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Abi Usaybi'a / Shadharat" }
+died: { edtf: "1248-11~", hijri: "0646-08", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي بدمشق في شعبان سنة ست وأربعين وستمائة {cite:shadharat-dhahab p. 242}؛ ويؤرخه الزركلي سنة 646هـ {cite:al-aalam vol. 4 p. 67}؛ التحويل مشتق.", sources: [source/shadharat-dhahab, source/al-aalam] }
 relations:
+  - { type: died_in, target: place/damascus, sources: [source/shadharat-dhahab, source/al-aalam] }
   - { type: lived_in, target: place/malaga, confidence: low, note: "Associated with Malaga per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
 faith:
   - value: sunni
@@ -29,7 +37,7 @@ inventions:
     sources: [source/tdv-mufradat-kaya, source/iranica-ibn-baytar]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
-regions: [andalus-europe, egypt-nile]
+regions: [andalus-europe, egypt-nile, levant-iraq]
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ج5، سنة 646)⁩"
@@ -38,5 +46,13 @@ provenance:
   extensions:
     - { generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b59", source: "Add sourced identity/default-frame basis, bounded contribution and trilingual biography extension. Preserve original fields/attribution/status/body and potential-duplicate notice; no silent identity merge or old-source recertification." }
 tags: [tibb-browser, tibb-tibb, tibb-dawa]
-sources: [source/shadharat-dhahab, source/tdv-ibn-baytar-kaya, source/tdv-mufradat-kaya, source/iranica-ibn-baytar]
+sources: [source/shadharat-dhahab, source/mawsuat-a3lam-ulama-adaba, source/al-aalam, source/tdv-ibn-baytar-kaya, source/tdv-mufradat-kaya, source/iranica-ibn-baytar]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
+occupations:
+  - job: job/physician
+    kind: primary
+    status: historical
+    note: "carried from the merged duplicate records; dates, places and kind to be read in the Phase 3 sweep"
+    sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab]
+story_roles:
+  - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
