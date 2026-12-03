@@ -2,19 +2,23 @@
 id: concept/al-tayammum
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-tayammum.md}
 ---
-## Summary
-Al-Sha'rawi reads the verse on tayammum as a command from God by which prayer is made lawful when water is absent, not only a clean substitute for washing. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2256}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2260}
+## Ringkasan
+Al-Shaarawi membaca ayat Tayammum sebagai perintah dari Allah yang memperbolehkan shalat ketika air habis, bukan hanya alternatif yang bersih. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2256}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2260}
 
-## When it applies
-He says tayammum applies when water is absent or when an excuse prevents its use. The verse names illness, travel, relieving oneself and touching women, and he holds that a ruling is to be obeyed even when its reason is not understood. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2260}
+## Kapan mulai
+Al-Shaarawi menyebutkan bahwa tayammum terjadi ketika air hilang atau ada alasan yang mencegah penggunaannya, dan bahwa ayat tersebut menyebutkan penyakit, perjalanan, melepaskan diri, dan berhubungan dengan wanita, dan semua ini adalah kewajiban yang harus dipenuhi meskipun penyebabnya tidak terwujud. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2260}
 
-## Wiping face and hands
-He holds that the clean earth is the one whose cleanness is certain, that wiping the face and hands suffices for minor and major impurity, and that tayammum is not merely a stand-in for washing in the sense of cleanliness. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2261}
+## Mengelap wajah dan tangan
+Al-Shaarawi menyatakan bahwa permukaan yang baik adalah apa yang pasti akan kemurniannya, bahwa mengelap wajah dan tangan sudah cukup untuk kotoran minor minor dan kotoran ritual besar, dan bahwa tayammum bukan pengganti wudhu dalam arti kebersihan saja. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2261}
 
-## Number of strikes
-He reports that some scholars held one strike and others two, and that the difference rests on facility. He does not prefer either view in these pages. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2261}
+## Jumlah kunjungan
+Al-Shaarawi menyebutkan bahwa beberapa ulama mengatakan dengan satu pukulan dan yang lain dengan dua pukulan, dan bahwa perbedaan pendapat itu disebabkan oleh kemudahan tersebut, dan tidak ada perbedaan yang menguntungkan antara kedua pendapat tersebut dalam halaman-halaman ini. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2261}
 
-## Not checked here
-No verified juristic reading of the details of tayammum is set out in these pages (needs_source).
+## Apa yang tidak ditampilkan di sini
+Tidak ada pendapat yurisprudensi yang terverifikasi mengenai rincian tayammum yang disajikan di halaman-halaman ini; hal ini memerlukan referensi khusus (needs_source).
+
+## In the Encyclopedia of Islamic Content
+Sebuah kartu dalam ensiklopedia mendefinisikan tayammum sebagai mengelap wajah dan tangan di Mesir hulu khusus untuk tujuan penyucian. Kartu tersebut menyebutkan bahwa alih-alih wudhu dan ghusl, tayammum wajib jika air hilang atau tidak dapat digunakan, dan bahwa tayammum adalah ciri bangsa Muhammad dan tidak dikenal di negara-negara sebelumnya. {cite:islamenc 114/20769}

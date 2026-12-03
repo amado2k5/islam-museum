@@ -2,20 +2,21 @@
 id: concept/al-sira-al-nabawiyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-sira-al-nabawiyya.md}
 ---
-## Overview
-The Prophetic biography is the transmitted history of the life of the [[person/muhammad|Prophet]]: his birth, his upbringing, his call in Mecca, his migration, his campaigns, and his death, together with what relates to the state of his companions and his family. {cite:ibn-hisham-sira} {cite:mubarakpuri-raheeq}
+## Ringkasan
+Biografi kenabian adalah sejarah kehidupan yang diceritakan [[person/muhammad|Sang Nabi]]: Kelahiran, masa kecilnya, panggilannya ke Mekah, migrasinya, pertempurannya, dan kematiannya, serta kondisi terkait rekan dan keluarganya. {cite:ibn-hisham-sira} {cite:mubarakpuri-raheeq}
 
-## The origin of the discipline
-It arose out of the campaigns and the reports transmitted with chains of narration in the works of Ibn Ishaq and his students. It later became a discipline in its own right, recording a history of twenty-three years.
+## Asal Usul Seni
+Ia tumbuh di Maghazi dan tradisi yang diceritakan melalui rantai transmisi oleh Ibn Ishaq dan murid-muridnya. Kemudian ia belajar seni kencan secara mandiri selama dua puluh tiga tahun.
 
-## Its relation to hadith
-Biography and hadith go together in the transmission of the Prophetic period. See [[concept/al-hadith-al-nabawi|the Prophetic hadith]]. Further detail needs a further source.
+## Keterkaitan dengan Hadis
+Biografi dan hadis tidak terpisahkan dalam narasi era Kenabian. Lihat [[concept/al-hadith-al-nabawi|Hadis Kenabian]]. Detail diperlukan untuk sumber tambahan.
 
-## The Prophet's life in Sheikh Omar Abdelkafy's lessons (episodes 4, 8, 9 and 10)
-The Sheikh describes the Prophet entering a narrow cave in the Meccan desert, and says the Islamic state began from that cave two days after leaving for Yathrib (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:30:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:30:30}
-He describes the Battle of the Trench, when the confederate Arabs came against Madina with hypocrites inside it, and says the hearts reached the throats (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:09:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:10:00}
-He says the Banu Hashim guarded the Prophet until a verse promising protection from people was revealed (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:29:30} He says the hypocrites came late to prayer, and the Prophet told the people not to precede him in bowing and prostration (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:30:30}
-He holds that the Prophet was a human like other humans, and that his miracle lies in that (his view). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:29:00} He says Abu Lahab is named in the Qur'an while he was alive, and that he could easily have stopped Islam (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:33:30}
-He says al-Walid ibn al-Mughira was among the early Muslims by rank, that Khalid became Muslim later, and that Quraysh would hand over its leaders (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:54:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:55:00}
+## Biografi dalam Pelajaran Sheikh Omar Abdul Kafi (Episode Empat, Delapan, Sembilan, dan Sepuluh)
+Sheikh menggambarkan masuknya Nabi ke sebuah gua sempit di gurun, dan mengatakan bahwa negara Islam dimulai dari gua itu dua hari setelah berangkat ke Yathrib (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:30:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:30:30}
+Ia menggambarkan Pertempuran Parit, di mana kelompok-kelompok datang ke Madinah, dan para munafik berada di dalamnya, dan ia mengatakan bahwa hati sampai ke tenggorokan (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:09:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:10:00}
+Disebutkan bahwa Banu Hashim dulu menjaga Nabi sampai ayat itu diwahyukan dengan janji untuk melindunginya dari rakyat. (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:29:30} Disebutkan bahwa para munafik biasa datang terlambat untuk berdoa, sehingga Nabi memerintahkan umat untuk tidak mendahului dia dengan membungkuk dan sujud (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:30:30}
+Sheikh mengatakan bahwa Nabi adalah manusia, seperti semua manusia, dan mukjizatnya adalah jika dia manusia (pendapatnya). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:29:00} Disebutkan bahwa Abu Lahab disebutkan dalam Al-Qur'an saat masih hidup, dan bahwa ia dapat dengan mudah menghentikan Islam (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:33:30}
+Disebutkan bahwa Al-Walid ibn al-Mughira adalah anggota awal Islam, Khalid kemudian memeluk Islam, dan Quraysh akan menyerahkan pemimpin mereka (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:54:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:55:00}

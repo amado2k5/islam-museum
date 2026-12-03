@@ -2,16 +2,17 @@
 id: concept/al-tanahmir-himyari-speech
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-tanahmir-himyari-speech.md}
 ---
 ## Overview
-*Tanahmir* is a feature in the speech of some people of Yemen, recorded by [[person/al-hamdani|al-Hamdani]] in *Sifat jazirat al-Arab*. {cite:sifat-jazirat-al-arab p.117}
+*Tanahmir* adalah ciri dalam bahasa beberapa orang Yaman, yang dicatat oleh [[person/al-hamdani|Al-Hamdani]] Di *Brankas Semenanjung Arab*. {cite:sifat-jazirat-al-arab p.117}
 
-## What al-Hamdani records
-He says that the speech of Saru Himyar and Ja'da contained "something of the tanahmir". They drew out their speech and elided sounds, saying "bi-ibn ma'm" for "bi-ibn al-amm" (with the son of the paternal uncle), and "simma'" for "isma'" (listen). {cite:sifat-jazirat-al-arab p.117}
+## Apa yang dicatat Al-Hamdani
+Ia mengatakan bahwa kata-kata Saru dari Himyar dan Jeddah mengandung "sedikit tnihmir." Mereka memperpanjang ucapan dan menghilangkan suara, mengatakan "B Ibn Mam" alih-alih "Ben Al-Amom" (dengan sepupu dari pihak ayah), dan "Sama" untuk "Asma" (dengarkan). {cite:sifat-jazirat-al-arab p.117}
 
-## The eloquence of the tribes
-He counted Kinda, Hamdan, and some of the Sadaf as the most eloquent people of Hadramawt and its environs. He said that Mahra resemble non-Arabs in their speech, and that Nahij, Abyan, and Dathina were the most eloquent. {cite:sifat-jazirat-al-arab p.117}
+## Retorika Suku-suku
+Kinda, Hamdan, dan beberapa Al-Sadaf dianggap sebagai salah satu orang paling fasih di Hadramaut dan sekitarnya. Ia mengatakan bahwa Mahri mirip dengan non-Arab dalam bahasa mereka, dan Nahij, Abyan, serta Dheena adalah yang paling fasih. {cite:sifat-jazirat-al-arab p.117}
 
-## Its significance
-This page is considered the earliest detailed testimony to the survival of traces of the old Himyaritic language in the speech of the people of the fourth century. {cite:sifat-jazirat-al-arab p.117}
+## Pentingnya
+Halaman ini dianggap sebagai bukti tertua yang rinci tentang kelangsungan jejak bahasa Himyric kuno dalam bahasa masyarakat abad keempat. {cite:sifat-jazirat-al-arab p.117}

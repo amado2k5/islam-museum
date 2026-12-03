@@ -1,16 +1,16 @@
 ---
 id: concept/al-arsh
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/al-arsh.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-arsh.md}
 ---
 
 ## Overview
 
-In Islamic doctrine, the Throne (al-Arsh) is the greatest of created things. The text of Al-Tahawi states: "The Throne and the Footrest are real, and God needs neither the Throne nor what is beneath." {cite:aqida-tahawiyya}.
+Dalam doktrin Islam, Takhta (Takhta) adalah ciptaan terbesar. Teks Tahawi mengatakan: "Takhta dan Takhta itu nyata, dan Tuhan tidak membutuhkan Takhta atau apa pun yang ada di bawahnya." {cite:aqida-tahawiyya}.
 
-The Quran mentions the Throne in relation to istiwa' and divine transcendence. Doctrinal works place the assertion of its existence among Sunni beliefs.
+Al-Qur'an menyebutkan Takhta dalam kaitannya dengan pengangkatan dan transendensi ilahi. Praktik doktrinal menegaskan keberadaannya di antara kepercayaan Sunni.
 
-## In the realm of the invisible
-The Throne is the greatest of created things and towers over them. The Merciful One is established upon Him in a way that suits Him, without defining how or attributing any likeness to Him.
+## Di Dunia Tak Terlihat
+Takhta adalah makhluk terbesar dan menguasainya. Yang Penyayang ditetapkan di atasnya dengan cara yang sesuai untuk-Nya, tanpa menjelaskan bagaimana atau mengaitkan kemiripan dengan Dia.

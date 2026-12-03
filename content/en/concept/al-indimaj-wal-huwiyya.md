@@ -2,34 +2,35 @@
 id: concept/al-indimaj-wal-huwiyya
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-indimaj-wal-huwiyya.md}
 ---
-## Summary
-Sheikh Omar Abdelkafy offers the example of an egg, a carrot and a coffee bean to show that the believer affects society and is not affected by it. He holds that integration takes place while keeping one's characteristics and identity. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:10:30}
-He cites the experience of the first Muslims, and holds that the last of this community cannot be made right except by what made its first generation right. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:34:00}
+## Ringkasan
+Sheikh Omar Abdelkafi memberikan contoh biji telur, wortel, dan kopi untuk menunjukkan bahwa orang beriman memengaruhi masyarakat tetapi tidak terpengaruh olehnya, dan ia percaya bahwa integrasi terjadi sambil mempertahankan karakteristik dan identitas. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:10:30}
+Ia mengutip pengalaman Muslim awal dan percaya bahwa akhir sebuah bangsa hanya direformasi oleh apa yang diperlakukan oleh awal. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:34:00}
 
-## The egg, the carrot and the coffee bean
-The Sheikh gives an example of three things placed in boiling water: the egg hardens, the carrot softens, but the coffee bean dissolves and keeps its taste, colour and aroma. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:10:30}
-He explains that the believer integrates into his society without losing his characteristics, just as the coffee bean dissolves in water while keeping its scent and flavour. He says that he does not change like the egg and does not soften like the carrot. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:13:00}
+## Contoh biji telur, wortel, dan kopi
+Sheikh memberikan contoh tiga hal yang dimasukkan ke dalam air mendidih: telur mengeras, wortel menjadi lembut, dan biji kopi meleleh serta mempertahankan rasa, warna, dan aromanya. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:10:30}
+Sheikh menjelaskan bahwa seorang mukmin berintegrasi ke dalam masyarakatnya tanpa kehilangan karakteristiknya, sama seperti biji kopi larut dalam air dan mempertahankan aroma serta rasanya. Ia mengatakan biji kopi tidak berubah seperti telur maupun melunak seperti wortel. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:13:00}
 
-## The speaker's view: the believer affects society and is not affected
-The Sheikh says that the believer enters societies and changes them without losing his self. He mentions that non-Muslims may see a veiled woman as they see Mary, and be affected by her. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:12:00}
+## Pendapat Sheikh: Orang beriman memengaruhi masyarakat tetapi tidak terpengaruh
+Sheikh mengatakan bahwa seorang beriman memasuki masyarakat dan mengubahnya tanpa kehilangan identitasnya. Ia menyebutkan bahwa non-Muslim mungkin melihat wanita berjilbab sebagai Maria, yang memengaruhi mereka. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:12:00}
 
-## The first Muslims in the house of al-Arqam
-The Sheikh says that the first Muslims were brought up in the house of al-Arqam, then went out as a small number and integrated into the society of the polytheists without being affected by their polytheism. Instead they dealt with people with kindness and goodness, and God preserved their identity. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:14:00}
+## Muslim awal di Dar al-Arqam
+Sheikh menyebutkan bahwa Muslim awal dibesarkan di rumah Al-Arqam, kemudian sejumlah kecil pergi dan bergabung dengan komunitas politeis tanpa dipengaruhi oleh politeisme mereka. Sebaliknya, mereka memperlakukan orang dengan kebaikan dan kebaikan, sehingga Allah menjaga identitas mereka. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:14:00}
 
-## A question on integration and identity
-A viewer asks how a Muslim can integrate into his society as the first Muslims did without changing, and the Sheikh answers that this happens by holding fast to the Book and the Sunna (needs_source: part of the question is unclear in the transcript). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:33:00}
+## Sebuah pertanyaan tentang integrasi dan pelestarian identitas
+Seorang penonton bertanya bagaimana seorang Muslim bisa berintegrasi ke dalam masyarakatnya seperti generasi awal tanpa berubah, dan Sheikh menjawab bahwa hal itu dilakukan dengan mematuhi Al-Quran dan Sunnah ⁦(needs_source: جزء من السؤال غير واضح في النص)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:33:00}
 
-## The speaker's view: following the experience of the Companions
-The Sheikh holds that the last of this community cannot be made right except by what made its first generation right. He likens this to a successful engineer who builds on a tested success, and holds that the Companions set a successful measure of faith. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:34:00}
+## Pendapat Sheikh: Mengikuti pengalaman Para Sahabat
+Sheikh percaya bahwa akhir sebuah bangsa hanya direformasi oleh apa yang menjadi baik dari awal, menyamakan ini dengan insinyur sukses yang membangun pengalaman sukses, dan bahwa Para Sahabat menetapkan standar iman yang sukses. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:34:00}
 
-## The speaker's view: integration while keeping characteristics
-The Sheikh holds that integration into society takes place through the call to truth and patience in it, without losing one's characteristics. The believer keeps his characteristics even when the society is far from God. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:37:30}
+## Pendapat Sheikh: Integrasi Sambil Mempertahankan Karakteristik
+Sheikh percaya bahwa integrasi ke dalam masyarakat dicapai melalui panggilan kepada kebenaran dan kesabaran di dalamnya tanpa kehilangan karakteristiknya. Orang beriman mempertahankan sifatnya meskipun komunitas jauh dari Tuhan. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:37:30}
 
 :::perspectives
-- **Sunni view: not yet sourced**: not yet attributed.
-- **speaker's view (Omar Abdelkafy)**: The Sheikh holds that the believer integrates into his society without losing his identity and characteristics, that the way to this is holding fast to the Book and the Sunna and following the experience of the Companions, and he mentions that non-Muslims may be affected by a veiled woman {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:10:30} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:12:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:13:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:33:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:34:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:37:30} (needs_source: part of the question is unclear).
-- **academic view: not yet sourced**: not yet attributed.
-- **other view: not yet sourced**: not yet attributed.
+- **Ahl al-Sunnah: Belum disebutkan sumbernya**: Belum diatribusikan.
+- **Pandangan Pembicara (Omar Abdelkafy)**: Sheikh percaya bahwa seorang mukmin berintegrasi ke dalam masyarakatnya tanpa kehilangan identitas dan karakteristiknya, dan cara untuk mencapainya adalah dengan mematuhi Al-Qur'an dan Sunnah serta mengikuti pengalaman para Sahabat. Ia menyebutkan bahwa non-Muslim mungkin dipengaruhi oleh wanita berjilbab {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:10:30} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:12:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:13:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:33:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:34:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:37:30} ⁦(needs_source: جزء من السؤال غير واضح)⁩.
+- **Pandangan akademik: belum ditentukan**: لم يُنسب بعد.
+- **Tampilan lain: belum ditentukan sumber**: لم يُنسب بعد.
 :::

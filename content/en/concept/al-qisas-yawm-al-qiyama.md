@@ -2,11 +2,12 @@
 id: concept/al-qisas-yawm-al-qiyama
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-qisas-yawm-al-qiyama.md}
 ---
 
 ## Overview
-Retaliation on the Day is God's justice among His creatures; no wrong is lost, even between animals {cite:sahih-al-bukhari}.
+Balas dendam pada hari itu adalah keadilan Allah di antara makhluk-Nya; Dia tidak kehilangan ketidakadilan, bahkan di antara binatang {cite:sahih-al-bukhari}.
 
-## In the hadith
-Al-Bukhari records from Abu Hurayra: whoever owes his brother a wrong of honour or anything else should clear it today before there is no dinar and no dirham — if he has good deeds they are taken in the measure of his wrong, and if not, the wronged's bad deeds are loaded onto him {cite:sahih-al-bukhari}. Muslim records that when creatures stand for the reckoning, retaliation is taken for the hornless from the horned {cite:sahih-muslim}. Musnad Ahmad carries among the day's reports the claims of creatures until God decides between them {cite:musnad-ahmad}.
+## Dalam Hadis
+Al-Bukhari mencatat dari Abu Huraira: Siapa pun yang berutang reputasi buruk atau hal lain kepada saudaranya harus dibersihkan hari ini sebelum tidak ada satu dinar atau dirham pun — jika dia memiliki perbuatan baik yang dihitung sesuai dengan ketidakadilannya, dan jika tidak, perbuatan buruk orang tertindas akan dimintai pertanggungjawaban atas dirinya {cite:sahih-al-bukhari}. Muslim mencatat bahwa ketika makhluk berdiri di hadapan perhitungan, balas dendam ditujukan kepada makhluk tanpa tanduk {cite:sahih-muslim}. Musnad Ahmad di antara laporan hari ini membawa klaim makhluk sampai Tuhan memutuskan di antara mereka {cite:musnad-ahmad}.

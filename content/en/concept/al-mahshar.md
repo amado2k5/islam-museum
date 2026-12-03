@@ -2,7 +2,8 @@
 id: concept/al-mahshar
 lang: en
 source_lang: ar
-translators: [Devin (SWE-2 Flash), draft translation]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-mahshar.md}
 ---
-## Summary
-The Gathering Place is mentioned in Qur'an and Sunnah as the place where people are gathered on the Day of Resurrection for reckoning: a single expanse where faces turn white or black, and people are gathered on foot in ranks. It is one of the greatest stations of the Day, where God gathers His creation to present them for reckoning, and the terror there is beyond description.
+## Ringkasan
+Perkumpulan ini disebutkan dalam Al-Qur'an dan Sunnah: tempat di mana orang-orang akan berkumpul pada Hari Penghakiman untuk perhitungan. Disebutkan bahwa itu adalah satu dataran, wajah mereka akan memutih dan wajah mereka menjadi hitam, dan orang-orang akan berkumpul di atas kaki, dan pangkat mereka berbeda. Disebutkan bahwa perkumpulan ini adalah salah satu tempat terbesar pada Hari Kebangkitan, bahwa Allah mengumpulkan ciptaan-Nya di sana untuk mempersembahkan mereka untuk penghakiman, dan bahwa tempat itu mengandung ketakutan sedemikian rupa sehingga hanya mereka yang melihatnya yang dapat menggambarkannya. {cite:tanzil-quran} {cite:sahih-al-bukhari} {cite:sahih-muslim}

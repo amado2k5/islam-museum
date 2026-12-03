@@ -2,14 +2,15 @@
 id: concept/al-falij-wa-al-istirkha
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-falij-wa-al-istirkha.md}
 ---
 
-## The word absolutely and specifically
-Falij may be said absolutely and may be said in the specific verified sense: the word falij in the absolute usage may mean what relaxation means, while falij in the specific sense is the relaxation general to one side of the body lengthwise {cite:canon-ibn-sina-print-v2 p.136}
+## Firman itu mutlak dan spesifik
+Kata 'fleej' dapat dikatakan dalam arti absolut dan spesifik: kata 'fleej' dalam penggunaan absolut dapat berarti relaksasi, sedangkan makna spesifiknya adalah relaksasi umum di satu sisi tubuh secara longitudinal {cite:canon-ibn-sina-print-v2 p.136}
 
-## The two kinds of the specific
-Of it is the kind in the side beginning at the neck, where the face and head with it remain sound, and the kind that runs through the whole side from head to foot; the Arabic language points to this meaning by falij, for falj in their tongue may signify a half, a halving {cite:canon-ibn-sina-print-v2 p.136}
+## Semacam dua jenis tipe
+Tipe yang dimulai dari sisi di leher, di mana wajah dan kepala tetap utuh, dan tipe yang membentang di seluruh sisi dari kepala hingga kaki; bahasa Arab menyebut arti ini sebagai 'al-falij,' karena 'al-falaj' dalam bahasa mereka mungkin berarti setengah, yaitu setengah {cite:canon-ibn-sina-print-v2 p.136}
 
-## Its boundary with apoplexy, and its smallness
-If falij takes the organs of the head, were it general to them it would be apoplexy; and of it is what is confined to a single finger {cite:canon-ibn-sina-print-v2 p.136}
+## Keterbatasan dengan stroke, dan kekecilannya
+Jika phleg mengambil organ kepala, jika itu umum bagi organ tersebut, itu akan menjadi stroke; beberapa di antaranya hanya terbatas pada satu jari {cite:canon-ibn-sina-print-v2 p.136}

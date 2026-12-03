@@ -2,11 +2,12 @@
 id: concept/ahkam-al-mim-al-sakina
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ahkam-al-mim-al-sakina.md}
 ---
 
-## The chapter
-Al-Jamzuri says: "and the mim, when still, comes before the letters — no soft alef for the pilgrim — its rules are three for one who masters them: ikhfa, idgham and izhar only" {cite:ar-wikisource}.
+## Bab
+Al-Jamzouri berkata: "Dan 'meem,' ketika tidak ditinggalkan, muncul sebelum huruf — tidak ada alif lembut untuk peziarah — aturannya tiga bagi mereka yang menguasainya: menyembunyikan, menghafal, dan hanya bunga." {cite:ar-wikisource}.
 
-## The three rules
-Ikhfa at the ba — called shafawi because the ba issues from the two lips; idgham into its like when a mim follows, called the small idgham; and izhar at the rest of the letters, likewise called shafawi — with the matn's warning against hiding the mim at the waw and the fa because of the nearness and oneness of their makhraj {cite:ar-wikisource}. In the Jazariyya Ibn al-Jazari states the ikhfa with ghunna at the ba "on the choice of the people of performance", and izhar at the rest, with the same warning {cite:ar-wikisource}.
+## Tiga Aturan
+Penyamaran di Ba — disebut oral karena Ba keluar dari bibir; asimilasi mirip jika diikuti oleh meem, disebut asimilasi minor; muncul dalam huruf-huruf lain dan juga disebut oral — dengan mat memperingatkan agar tidak menyembunyikan meem di waw dan alfa karena kedekatan dan kesatuan titik artikulasi {cite:ar-wikisource}. Dalam pembantaian, Ibn al-Jazari menyebutkan yang disembunyikan dengan ghuna menurut Al-Ba "tentang pilihan orang dalam pertunjukan," dan al-Azhar dalam sisanya, dengan peringatan yang sama {cite:ar-wikisource}.
