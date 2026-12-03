@@ -2,12 +2,12 @@
 id: building/souk-al-ghazal-mosque-constantine
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/building/souk-al-ghazal-mosque-constantine.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/building/souk-al-ghazal-mosque-constantine.md}
 ---
 ## Ikhtisar
-Masjid Souk Al-Ghazl di kota [[place/constantine|Konstantinus]], yang menurut penulis dibuka pada tahun 1519, di sebelah Istana Bey yang bersejarah. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} Menurut gambarnya, masjid ini dibangun oleh Hussein Bey Al-Kalyani pada tahun 1731. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230}
+Masjid Pasar Pemintal terletak di sebelah Istana Al-Baki yang bersejarah di [[place/constantine|Konstantinus]], yang menurut penulis telah diserang pada tahun 1519. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} Menurut prasasti di dalamnya, bangunan ini dibangun oleh Kalyani Husayn Bey pada tahun 1731. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230}
 
-## Peta dan Transformasi
-Setelah pendudukan Prancis pada 13 Oktober 1837, masjid diubah menjadi Katedral Notre-Dame, dan prasasti fondasi dihapus dan dipasang di dinding salah satu ruangan istana Bey. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} Penulis menganggap prasasti ini sebagai salah satu prasasti marmer tertua dan terindah yang menuangkan timbal, serta prasasti batu tertua di kota tersebut. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} Setelah kemerdekaan Aljazair, masjid kembali dan kini dibuka untuk shalat. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230}
+## Diukir dan diubah
+Setelah pendudukan Prancis pada 13 Oktober 1837, masjid ini menjadi Gereja Notre-Dame, dan prasasti fondasi dihapus dan dipasang di dinding sebuah ruangan di Istana Albie. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} Penulis menganggapnya sebagai salah satu ukiran tertua dan paling megah yang dibuat dengan mencetak timbal ke dalam marmer, serta ukiran batu tertua di kota ini. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} Setelah kemerdekaan Aljazair, masjid ini kembali menjadi masjid dan masih dibuka untuk shalat hingga hari ini. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230}
