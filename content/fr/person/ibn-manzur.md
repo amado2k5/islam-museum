@@ -2,44 +2,42 @@
 id: person/ibn-manzur
 lang: fr
 source_lang: en
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code subagent (prose-gaps translation)"
-  model: claude-haiku-5-5
-  run: prose-gaps-person-web-mt
-  source: "content/en/person/ibn-manzur.md"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-manzur.md}
 ---
 ## Résumé
 
-Abou al-Fadl Jamal al-Din Muhammad ibn Mukarram ibn Ali ibn Ahmad al-Ansari al-Ruwayfi'i, connu sous le nom d'Ibn Manzur, était un philologue, homme de lettres et juriste chaféite, célèbre pour son dictionnaire encyclopédique [[work/lisan-al-arab|Lisan al-Arab]]. Selon sa notice dans l'Encyclopédie de l'islam turque (TDV), il naquit au Caire le 22 Mouharram 630 (8 novembre 1232) et y mourut en Cha'ban 711 (décembre 1311). {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+Abu al-Fadl Jamal al-Din Muhammad ibn Makram ibn Ali ibn Ahmad al-Ansari al-Ruwai'i, connu sous le nom d'Ibn Manzur, était un linguiste, écrivain et expert juridique shafi'i, connu pour son dictionnaire encyclopédique. [[work/lisan-al-arab|« Lisan al-Arab »]]. Il est né au Caire le 22 Muharram 630 H (8 novembre 1232 apr. J.-C.) et y est mort en Sha'ban 711 H (décembre 1311 apr. J.-C.), selon son entrée dans l'Encyclopédie islamique turque. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
-## Nom et nisbas
+## Nom et lignée
 
-Il est appelé Ibn Manzur d'après son septième aïeul Manzur, et Ibn Mukarram d'après son père. Les nisbas al-Ansari et al-Ruwayfi'i renvoient au Compagnon Ruwayfi' ibn Thabit, que Mu'awiya envoya comme gouverneur de Tripolitaine ; il est appelé al-Ifriqi parce que certains de ses ancêtres s'établirent en Ifriqiya, et al-Misri parce qu'il naquit et mourut en Égypte. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+Il est associé à son septième grand-père, Manzur, et est appelé Ibn Manzur, ainsi qu'à son père Makram, et également appelé Ibn Makram. Al-Ansari et Al-Ruwaifi'i sont associés au compagnon Ruwaifa' ibn Thabit, que Muawiya envoya comme gouverneur à Tripoli, à l'ouest. Il est connu sous le nom d'Al-Ifriqi parce que certains de ses ancêtres s'installèrent en Ifriqiya, et Al-Masri parce qu'il est né et est mort en Égypte. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
-## Études et fonctions
+## À la recherche de connaissances et d'emploi
 
-Il apprit d'abord auprès de son père, puis, dès l'enfance, la langue, la littérature, l'art épistolaire, le hadith et le fiqh auprès de maîtres dont Yusuf ibn al-Muhayyali, Ibn al-Afif, Abd al-Rahim ibn Tufayl et Ibn al-Mukayyir, c'est-à-dire Ali ibn al-Husayn al-Baghdadi al-Hanbali. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+Il a acquis ses premières connaissances auprès de son père, puis dès son plus jeune âge a étudié la langue, la littérature, la composition, les hadiths et le droit auprès de professeurs tels que Yusuf ibn al-Mukhaili, Ibn al-Afif, Abd al-Rahim ibn Tufail et Ibn al-Muqir, qui était Ali ibn al-Husayn al-Baghdadi al-Hanbali. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
-Une fois ses études achevées, il travailla au Diwan al-Insha du Caire jusqu'à sa mort, et exerça pendant un temps les fonctions de juge à Tripoli. Il se distingua en grammaire, en histoire, en lexicographie, en écriture et dans la transmission du hadith par des chaînes de transmission élevées, et enseigna le hadith à Damas et au Caire. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+Après avoir terminé ses études, il travailla au Diwan al-Insha au Caire jusqu'à sa mort, et servit comme juge à Tripoli pendant un certain temps. Il excella en grammaire, histoire, langue, écriture et narration des hadiths avec une chaîne de transmission plus élevée, tout en étudiant les hadiths à Damas et au Caire. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
-## Abrégés et disciples
+## Abréviations et leurs élèves
 
-Il était connu pour avoir abrégé de grandes œuvres, parmi lesquelles al-Aghani, al-Iqd al-farid, al-Dhakhira, Tarikh Dimashq, Tarikh Baghdad, Yatimat al-dahr, al-Tabaqat al-kubra et Zahr al-adab. La notice rapporte les propos d'al-Safadi, selon lequel il ne laissa presque aucun grand livre sans l'abréger, et ceux de son fils Qutb al-Din, selon lequel il lut tant qu'il perdit la vue vers la fin de sa vie, laissant à sa mort cinq cents volumes de livres abrégés de sa main. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+Il devint célèbre pour avoir compilé des ouvrages majeurs tels que « Al-Aghani », « Al-'Aqd Al-Farid », « Al-Dhakhira », « Tarikh Dimashq », « Tarikh Bagdad », « Yatimat al-Dahr », « Al-Tabaqat al-Kubra » et « Zahr al-Adab ». Al-Madkhal rapporta depuis Al-Safadi qu'il ne laissait guère un grand livre sans résumé, et de son fils Qutb al-Din qu'après sa mort, il avait laissé cinq cents volumes de livres écrits de manière concise de sa propre écriture après avoir lu profondément jusqu'à perdre la vue dans ses dernières années. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
-Ses disciples comptent notamment son fils Qutb al-Din, al-Dhahabi, Taqi al-Din al-Subki et Alam al-Din al-Birzali. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+Parmi ses élèves se trouvaient ses fils Qutb al-Din, al-Dhahabi, Taqi al-Din al-Subki et 'Ilm al-Din al-Barzali. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
-## Mort et ce qui fut dit de sa doctrine
+## Sa mort et ce que cela dit sur son école
 
-Il mourut au Caire en Cha'ban 711 et fut enterré au cimetière de la Qarafa. La notice indique qu'il serait rapporté (rivayet edilir) qu'il était un chiite modéré, en s'appuyant sur al-Dhahabi, al-Safadi et al-Suyuti, et suggère que Taj al-Din al-Subki ne l'a pas inclus dans son Tabaqat al-Shafi'iyya, peut-être en raison de cette inclination, bien qu'il ait été l'un des maîtres de son père. Ses vers plaisants montrent qu'il était aussi un bon poète. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+Il mourut au Caire en l'année de Sha'ban en 711 H et fut enterré au cimetière de Qarafa. L'introduction indique qu'il était un chiite modéré, s'appuyant sur al-Dhahabi, al-Safadi et al-Suyuti. On pense que Taj al-Din al-Subki ne l'a pas inclus dans le « Tabaqat al-Shafi'iyyah », probablement en raison de son inclination pour les chiites, bien qu'il fût l'un des maîtres de son père. D'après ses poèmes intelligents, on comprend qu'il était un bon poète. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
-## Œuvres
+## Ses œuvres
 
-- Lisan al-Arab. La notice le place en première position parmi les dictionnaires arabes, par le nombre de mots et le détail des informations. Dans sa préface, l'auteur explique que les dictionnaires antérieurs ne répondaient pas au besoin ; il composa donc un dictionnaire appuyé sur des versets, des hadiths et des poèmes, afin de préserver l'arabe, langue du Coran et de la Sunna, à une époque où parler et écrire un arabe classique passait pour une faute. La notice indique que la première impression eut lieu entre 1299 et 1308 de l'Hégire (1881-1890) à Bulaq, en quinze volumes, publiée par Ahmad Faris al-Shidyaq. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
-- Nithar al-azhar fi al-layl wa al-nahar : abrégé de la première partie de Fasl al-khitab bi-madarik al-hawass al-khams li-uli al-albab d'Ahmad ibn Yusuf al-Tifashi, un ami de son père. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
-- Mukhtasar Tarikh Dimashq : abrégé de l'ouvrage d'Ibn Asakir, comportant les biographies des principales personnalités liées à Damas. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+- « Lisan al-Arab » : L'introduction indique que ce dictionnaire se classe premier parmi les dictionnaires arabes en termes de vocabulaire et d'informations détaillées. L'auteur mentionne dans son introduction que les dictionnaires précédents ne répondaient pas à ces besoins, il rédigea donc un dictionnaire appuyé par des versets, des hadiths et de la poésie pour préserver l'arabe, langue du Coran, et la Sunnah, à une époque où la parole et l'écriture en arabe classique étaient considérées comme une lacune. L'introduction mentionne que ce dictionnaire fut imprimé pour la première fois entre 1299 et 1308 H (1881-1890 ap. J.-C.) en Bulaq en quinze volumes, et publié par Ahmad Faris al-Shidyaq. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+- « La Diffusion des Fleurs Jour et Nuit » : Résumé de la première partie de « Fasl al-Khitab fi Madarik al-Haws al-Khams lil-Awli al-Ilbab » par Ahmad ibn Yusuf al-Tifashi, l'ami de son père. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
+- « Mukhtasar Tarikh Dimashq » : Un résumé du livre d'Ibn Asakir, contenant les biographies des figures les plus éminentes associées à Damas. {cite:tdv-ibn-manzur s.v. İBN MANZÛR, vol. 20 pp. 171-172}
 
-## Dans al-Durar al-Kamina d'Ibn Hajar
-[[person/ibn-hajar-al-asqalani|Ibn Hajar]] consacre une notice à Muhammad ibn Mukarram al-Ansari al-Ifriqi, puis al-Misri, Jamal al-Din Ibn Manzur, et indique qu'il naquit en Mouharram 630. {cite:durar-kamina-jil-1993 4/262} Il ajoute qu'il compila Lisan al-Arab à partir du Tahdhib, du Muhkam, du Sihah et du Jamhara selon l'ordre du Sihah, abrégea de nombreux ouvrages de littérature, servit toute sa vie au diwan de la chancellerie et fut nommé juge de Tripoli. {cite:durar-kamina-jil-1993 4/263}
+## Dans l'al-Durar al-Kamina d'Ibn Hajar
+Il traduit [[person/ibn-hajar-al-asqalani|Ibn Hajar]] Par Muhammad ibn Makram al-Ansari al-Ifriqi, qui était alors al-Masri, Jamal al-Din Ibn Manzur, et il est mentionné qu'il est né à Muharram en 630. {cite:durar-kamina-jil-1993 4/262} Il compila le « Lisan al-Arab » à partir d'al-Tahdhib, al-Muhkam, al-Sihah et al-Jamhara dans l'ordre de Sihah, compila de nombreux livres littéraires, vécut sa vie dans un diwan compositif et fut nommé juge de Tripoli. {cite:durar-kamina-jil-1993 4/263}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique qu'il s'agit de Muhammad ibn Makram Abu al-Fadl, connu sous le nom d'Ibn Manzur, un résident égyptien et un linguiste littéraire né en 630 H. Il travailla longtemps au Diwan al-Isha, devint juge à Tripoli et écrivit de nombreuses œuvres {cite:islamenc 108/10400}.

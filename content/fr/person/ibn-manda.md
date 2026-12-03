@@ -2,12 +2,11 @@
 id: person/ibn-manda
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-manda.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-manda.md}
 ---
+## Résumé
+Abu Bakr ibn Manda Hafiz Isfahani, l'auteur du livre [[work/marifat-al-sahaba-ibn-manda|Faire connaissance avec les compagnons]]. {cite:kashf-zunun-furqan p.398}
 
-## Vue d'ensemble
-Abu Bakr Ibn Manda, un hafiz d'Ispahan, auteur de [[work/marifat-al-sahaba-ibn-manda|La connaissance des compagnons]]. {cite:kashf-zunun-furqan p.398}
-
-## Son livre
-Haji Khalifa affirme que son livre est le plus ancien des quatre ouvrages sur la connaissance des Compagnons qu'Ibn al-Athir a étudiés dans *Usd al-Ghaba*, et qu'Ibn al-Athir l'a marqué de la lettre (d). Abu Musa al-Madini y ajouta un supplément. {cite:kashf-zunun-furqan p.398}
+## Son écriture
+Haji Khalifa mentionna que son livre est le plus ancien des quatre ouvrages compilés sur la connaissance des Compagnons, qu'Ibn al-Athir étudia dans « Asad al-Ghabah », et le marqua (D). Abu Musa al-Madini y joignit la lettre. {cite:kashf-zunun-furqan p.398}

@@ -2,37 +2,27 @@
 id: person/ibn-al-salah
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-al-salah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-al-salah.md}
 ---
+## Résumé
+Imam al-Hafiz Taqi al-Din Abu Amr Uthman ibn Abd al-Rahman al-Shahrazuri, connu sous le nom d'Ibn al-Salah ; Cheikh al-Islam et éminent érudit de la science des hadiths de son époque. Il naquit en 577 H / 1181 ap. J.-C. dans le village de Sharkhan près de Shahrazur, et mourut à Damas en 643 H / 1245 ap. J.-C. {cite:tarikh-islam-dhahabi p. 185} {cite:encyclopaedia-of-islam-2 vol. 3 p. 959}
 
-## Vue d'ensemble
-L'imam et maître des hadiths Taqi al-Din Abu 'Amr 'Uthman b. 'Abd al-Rahman al-Shahrazuri, connu sous le nom d'Ibn al-Salah — shaykh al-Islam et le principal érudit des hadiths de son époque. Né en 577/1181 dans le village de Sharakhan près de Shahrazur, il mourut à Damas en 643/1245. {cite:tarikh-islam-dhahabi p. 185} {cite:encyclopaedia-of-islam-2 vol. 3 p. 959}
+Il étudia le droit à Shahrazur sous la direction de son père Abu al-Qasim Salah al-Din, puis se rendit à Mossoul où répéta « Al-Muhadhdhab » sans quitter sa moustache et retourna auprès d'al-Imad ibn Yunus. Il voyagea pendant environ vingt ans à Bagdad, Dabis, Hamadhan, puis au Khorasan, où il étudia les hadiths à Nishapur et Marw. Il entra dans le Levant en 617 H ou avant, où il étudia auprès de Muwaffaq al-Din ibn Qudamah et d'autres. {cite:tarikh-islam-dhahabi p. 185-186}
 
-Il étudia le fiqh auprès de son père Abu al-Qasim Salah al-Din à Shahrazur, puis s'installa à Mossoul où il répéta l'intégralité du « Muhadhdhab » avant que sa barbe ne pousse et servit de répéteur sous al-Imad Ibn Yunus. Un peu plus de vingt ans, il voyagea à Bagdad, Dubays et Hamadan, puis au Khurasan où il acquit la science des hadiths à Nishapur et Marw, et il entra à al-Sham en 617 ou plus tôt, entendant Muwaffaq al-Din Ibn Qudama et d'autres. {cite:tarikh-islam-dhahabi p. 185-186}
+Il étudia à l'école Salahiyya à Jérusalem. Lorsque le grand roi en détruisit les murailles, il s'installa à Damas et enseigna à Al-Rawahiyya. En 630 H, il devint le cheikhdom de Dar al-Hadith al-Ashrafiyyah, alors connu sous le nom d'École Mère du Levant, et occupa ces trois fonctions. Il fut accompagné d'Ibn Khallikan en 632 H et compila ses fatwas. {cite:tarikh-islam-dhahabi p. 186} {cite:shadharat-dhahab p. 229-230}
 
-Il enseigna à la madrasa Salahiyya à Jérusalem ; lorsque al-Malik al-Mu'azzam en démolit les murs, il se rendit à Damas et enseigna au Rawahiyya, prit la mashyakha du dar al-hadith al-Ashrafiyya en 630, puis la madrasa de Sitt al-Sham, exerçant les trois postes simultanément. Ibn Khallikan lui tint compagnie en 632 et prit ses fatwas. {cite:tarikh-islam-dhahabi p. 186} {cite:shadharat-dhahab p. 229-230}
+Il dictait une session appelée le « Hadith Complet », au cours de laquelle il rassembla des hadiths d'une collection complète considérée comme le centre de la religion, et comprenait vingt-six hadiths qu'il prit [[person/al-nawawi|nucléaire]] Il a construit 'Arbaeen' par-dessus. Voir [[work/ahadith-kulliyya-ibn-al-salah|Discussion générale]]. {cite:ibn-rajab-jami-ulum-hikam}
 
-Il dictait une session appelée *al-Ahadith al-Kulliyya* (Les Hadiths Globaux), rassemblant les hadiths complets sur lesquels, dit-on, la religion s'appuie — vingt-six hadiths qu [[person/al-nawawi|'al-Nawawi]] prit et sur lesquels construisit ses *Quarante*. Voir [[work/ahadith-kulliyya-ibn-al-salah|al-Ahadith al-Kulliyya]]. {cite:ibn-rajab-jami-ulum-hikam}
+Tirés de ses œuvres [[work/muqaddimat-ibn-al-salah|Introduction d'Ibn al-Salah dans la Science des Hadiths]] La base originale utilisée par les spécialistes des hadiths est d'étudier ce terme, et [[work/adab-al-mufti-wal-mustafti|Étiquette du Mufti et des Chercheurs]] و [[work/tabaqat-al-fuqaha-al-shafiiyya|Classe d'experts juridiques shafi'i]] qui est résumé par al-Nawawi, préservant le musulman Sahih, et lorsque le terme « Cheikh » est utilisé dans les études sur les hadiths, il est entendu comme l'indique al-Iraqi dans son Alfiyyah. {cite:shadharat-dhahab p. 230} {cite:encyclopaedia-of-islam-2 vol. 3 p. 959}
 
-Ses œuvres incluent le [[work/muqaddimat-ibn-al-salah|Muqaddima]], manuel fondateur de la terminologie des hadiths, [[work/adab-al-mufti-wal-mustafti|Adab al-Mufti wa al-Mustafti]], le [[work/tabaqat-al-fuqaha-al-shafiiyya|Tabaqat al-Fuqaha' al-Shafi'iyya]] que al-Nawawi a abrégé, et Siyanat Sahih Muslim ; lorsque « le Cheikh » est nommé sans réserve en science des hadiths, c'est lui qui est désigné, comme al-'Iraqi le note dans son Alfiyya. {cite:shadharat-dhahab p. 230} {cite:encyclopaedia-of-islam-2 vol. 3 p. 959}
+## Extrait de son livre sur la science des hadiths
+Dans son livre prêche intitulé « Connaissance des types des sciences des hadiths », il les divisa en soixante-cinq types, affirmant que ces types sont très divers. {cite:muqaddima-ibn-salah-itr p. 6} {cite:muqaddima-ibn-salah-itr p. 8} Ce livre inclut une définition authentique du hadith, dont la chaîne de transmission concerne la transmission juste et précise du narrateur de son équivalent à sa limite, et elle n'est ni anormale ni raisonnable, {cite:muqaddima-ibn-salah-itr p. 11} {cite:muqaddima-ibn-salah-itr p. 12} Il existe deux opinions différentes : qu'à son époque, il ne pouvait être certain de l'authenticité de ce qui n'avait pas été explicitement déclaré par les prêtres, et que ce sur quoi les deux Shaykhs s'étaient mis d'accord était certainement authentique. Il mentionna que dans le second cas, il penchait vers l'opinion opposée puis retira cette opinion (voir [[question/tashih-al-hadith-fi-al-usur-al-mutaakhkhira|Problèmes de correction]] و [[question/ifadat-ma-ittafaqa-alayhi-al-shaykhan-al-qat|Problèmes de coupe]]). {cite:muqaddima-ibn-salah-itr p. 17} {cite:muqaddima-ibn-salah-itr p. 28}
 
-## Extrait de son livre sur les sciences des hadiths
-Dans la préface, il nomme le livre Ma'rifat Anwa' Ilm al-Hadith. Il le divise en soixante-cinq types et affirme que les types pourraient être multipliés sans limite. {cite:muqaddima-ibn-salah-itr p. 6} {cite:muqaddima-ibn-salah-itr p. 8}
-
-Le livre donne sa définition du hadith sonore : celui dont la chaîne est reliée, par des transmetteurs verticaux et précis sous l'autorité d'autres personnes comme eux, jusqu'à sa fin, et qui n'est ni anormal ni défectueux. {cite:muqaddima-ibn-salah-itr p. 11} {cite:muqaddima-ibn-salah-itr p. 12}
-
-Il énonce également deux points de vue auxquels il s'opposait :
-- qu'à son époque, on ne pouvait pas affirmer la solidité d'un hadith que les imams n'avaient pas déclaré comme étant certain ;
-- que ce sur quoi les deux Shaykhs s'accordent est certainement solide. Sur ce point, il dit qu'il penchait d'abord vers l'opinion opposée puis l'abandonna.
-
-Voir [[question/tashih-al-hadith-fi-al-usur-al-mutaakhkhira|la question de l'authentification]] et [[question/ifadat-ma-ittafaqa-alayhi-al-shaykhan-al-qat|la question de la certitude]]. {cite:muqaddima-ibn-salah-itr p. 17} {cite:muqaddima-ibn-salah-itr p. 28}
-
-Ses voyages se voient dans les chaînes à la fin du livre :
-- à Bagdad, il lut à Abu Hafs Umar ibn Muhammad ibn al-Mu'ammar ;
-- à Nishapur, il lut à Abu al-Hasan al-Mu'ayyad ibn Muhammad ibn Ali al-Muqri, autrefois à la tête de la tombe de Muslim ibn al-Hajjaj ;
-- également à Nishapur, à Zaynab bint Abi al-Qasim al-Sha'ri et à Abu al-Fath Mansur ibn Abd al-Mun'im al-Furawi.
-{cite:muqaddima-ibn-salah-itr p. 405} {cite:muqaddima-ibn-salah-itr p. 406} {cite:muqaddima-ibn-salah-itr p. 407}
+Son voyage est consigné dans la chaîne de transmission à la fin du livre : il étudia à Bagdad sous la direction d'Abu Hafs Umar ibn Muhammad ibn al-Mu'ammar, et à Nishapur sous Abu al-Hasan al-Mu'ayyad ibn Muhammad ibn Ali al-Muqri', dirigea autrefois le tombeau de Muslim ibn al-Hajjaj, sous Zaynab bint Abi al-Qasim al-Sha'ri, et avec Abu al-Fath Mansur ibn Abd al-Mun'im al-Farawi. {cite:muqaddima-ibn-salah-itr p. 405} {cite:muqaddima-ibn-salah-itr p. 406} {cite:muqaddima-ibn-salah-itr p. 407}
 
 ## Dans le fichier d'autorité Biblissima
-Le dossier d'autorité biblique française mentionne cette personne sous l'identifiant Q16882 sous la forme « ʿUṯmān ibn ʿAbd al-Raḥmān Ibn al-Ṣalāḥ al-Šahrazūrī (1181-1245) », le formulaire incluant les années de naissance et de décès telles que le dossier les indique. {cite:biblissima Q16882}
+Le dossier de référence français Biblissima indique ce drapeau sous l'identifiant Q16882 sous le nom « ʿUṯmān ibn ʿAbd al-Raḥmān Ibn al-Ṣalāḥ al-Šahrazūrī (1181-1245)), et sa formule inclut l'année de naissance et de décès telle qu'indiquée dans le dossier. {cite:biblissima Q16882}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte identifie Ibn al-Salah Taqi al-Din Abu Amr Uthman ibn Abd al-Rahman al-Shahrazuri comme un érudit et juriste des hadiths shafi'is, né en 577 H. La carte indique qu'il avait une connaissance de l'école shafi'ie et que des personnalités éminentes mémorisaient les hadiths. Il considérait que l'ijtihad dans l'évaluation des hadiths était authentique mais faible à son époque. Parmi ses œuvres figurent « Ulum al-Hadith », qui est son livre le plus célèbre, ainsi que « Tabaqat al-Fuqaha al-Shafi'iyyah » et « Sharh al-Wasit », et sa mort est estimée à 643 {cite:islamenc 108/10366}.
