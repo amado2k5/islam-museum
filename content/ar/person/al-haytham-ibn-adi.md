@@ -3,6 +3,7 @@ id: person/al-haytham-ibn-adi
 lang: ar
 source_lang: ar
 translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-43, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 3 p. 39" }
 ---
 ## موجز
 الهيثم بن عدي الطائي من الأخباريين الذين يعتمد عليهم المسعودي في أعداد القتلى والوقائع. {cite:muruj-al-dhahab p.659}
@@ -15,3 +16,5 @@ translators: []
 ## عند ابن النديم
 ينقل ابن النديم عن إسحاق الموصلي قوله في طريفة تتعلق بالهيثم بن عدي وهشام الكلبي. {cite:fihrist-ibn-al-nadim p.301}
 
+## عند ابن العماد
+يذكر ابن العماد في وفيات سنة 207هـ الهيثم بن عدي أبا عبد الرحمن الطائي الكوفي الأخباري المؤرخ، فيقول إنه روى عن مجالد وابن إسحاق وجماعة، وإنه متروك الحديث، وينقل عن أبي داود السجستاني قوله إنه كذاب. {cite:shadharat-dhahab vol. 3 p. 39} وسنة الوفاة هنا 207هـ، أما المسعودي فيذكر ما مرّ من سنة 206هـ، وتبقى الروايتان معاً.

@@ -1,15 +1,18 @@
 ---
 id: person/al-hasan-ibn-ali-al-jawhari
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/person/al-hasan-ibn-ali-al-jawhari.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-43, source: "al-Zirikli, al-A'lam, vol. 2 p. 202; Ibn al-Imad, Shadharat al-Dhahab, vol. 5 p. 228" }
 ---
-## نظرة عامة
-الحسن بن علي بن محمد، أبو محمد الجواهري، كان عالما في الأحاديث. يذكر الزركلي أنهم قالوا إن قمة سلسلة النقل في العالم وصلت إليه. كانت عائلته أصلا من شيراز؛ عاش وتوفي في بغداد {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 202}.
+## موجز
+الحسن بن علي بن محمد، أبو محمد الجوهري، محدث قالوا إنه انتهى إليه علو الرواية في الدنيا، شيرازي الأصل بغدادي الإقامة والوفاة. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 202}
 
-## الإملاء وتجميعه
-أصدر العديد من الجلسات. من بين مخطوطات تشيستر بيتي، رقم 3524، يوجد المخطوطة "المنتقى من حديث الجواهري" {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 202}.
+## الإملاء والمخطوط
+أملى مجالس كثيرة، ويذكر الزركلي في مخطوطات شستربيتي برقم 3524 كتاب المنتقى من حديث الجوهري. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 202}
 
 ## سنواته
-يشير العلام إلى ميلاده في 362ه ه، المشار إليه بعلامة استفهام، أي 972 م، ووفاته في 454ه ه، 1062 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 202}.
+يعطي الزركلي مولده سنة 362هـ مع علامة استفهام، أي 972م، ووفاته سنة 454هـ ⁦(1062م)⁩. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 202}
+
+## عند ابن العماد
+يذكره ابن العماد في وفيات سنة 454هـ باسم أبي محمد الجوهري الحسن بن علي الشيرازي ثم البغدادي المقنعي، ويعلل لقبه بأنه كان يتطيلس ويلفها من تحت حنكه. ويقول إنه انتهى إليه علو الرواية في الدنيا، وأملى مجالس كثيرة، وكان صاحب حديث، وروى عن أبي بكر القطيعي وأبي عبد الله العسكري وعلي بن لؤلؤ وطبقتهم، وعاش نيفاً وتسعين سنة، وتوفي في سابع ذي القعدة. {cite:shadharat-dhahab vol. 5 p. 228}

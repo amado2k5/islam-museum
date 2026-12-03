@@ -58,6 +58,11 @@ def tidy(s):
     return s.strip()
 
 
+NUMBER_WORDS = re.compile(
+    r"(?:العشرينيات|الثلاثينيات|الأربعينيات|الخمسينيات|الستينيات|السبعينيات|الثمانينيات|التسعينيات|عشرة|عشرين|ثلاثين|أربعين|خمسين|ستين|سبعين|ثمانين|تسعين|مائة|مئة|مئتين|مائتين|ألف|ألفين|ثلاثة|أربعة|خمسة|ستة|سبعة|ثمانية|تسعة|واحد|اثنين|اثنان|إحدى|"
+    r"\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|twenties|thirties|forties|fifties|sixties|seventies|eighties|nineties)\b)", re.I)
+
+
 def from_numbers(s):
     """Numeric scheme: 80000000NN is citation marker NN, 81000000NN / 82000000NN open and close link NN."""
     s = re.sub(r"8[012](?:[ \u00a0\u202f.,]?\d){8}", lambda m: re.sub(r"\D", "", m.group(0)), s)
@@ -156,7 +161,7 @@ def main():
     ap.add_argument("--txt", default="", help="a plain-text answer instead of a Word file (Gemini): one paragraph per line")
     ap.add_argument("--log", required=True)
     ap.add_argument("--out", default=ROOT)
-    ap.add_argument("--engine", default="google", choices=["google", "word", "gemini", "azure", "bing"], help="who translated the file: Google Translate documents, Word for Mac, Gemini, or Azure AI Document Translation (async batch)")
+    ap.add_argument("--engine", default="google", choices=["google", "word", "word-windows", "gemini", "azure", "bing"], help="who translated the file: Google Translate documents, Word for Mac, Gemini, or Azure AI Document Translation (async batch)")
     ap.add_argument("--taken", default="", help="file of ids another lane is translating; never written")
     ap.add_argument("--date", default=time.strftime("%Y-%m-%d"), help="day the file was translated on translate.google.com")
     ap.add_argument("--leveled", action="store_true", help="allow reading-level (For Sprouts/Explorers/Scholars) records")
@@ -247,13 +252,19 @@ def main():
                 tr_body = "\n".join(out)
                 problem = check(body, tr_body, lang) if plain_pair else check_any(body, tr_body, a.src, lang)
                 if not problem:  # numbers must come through unchanged (Google once turned "1429" into "149" and swapped the calendar)
-                    dg = lambda x: sorted(re.findall(r"\d+", re.sub(r"\{cite:[^}]*\}|\[\[[^\]|]+", "", x)))
-                    if dg(body) != dg(tr_body): problem = "numbers differ: src-only %s tr-only %s" % (list((collections.Counter(dg(body)) - collections.Counter(dg(tr_body))).elements())[:6], list((collections.Counter(dg(tr_body)) - collections.Counter(dg(body))).elements())[:6])
+                    dg = lambda x: sorted(str(int("".join(str(unicodedata.digit(c)) for c in d))) for d in re.findall(r"\d+", re.sub(r"\{cite:[^}]*\}|\[\[[^\]|]+", "", x)))  # Arabic-Indic and Urdu digits count as the same number as Western digits
+                    # a number a translator writes in digits for a number the source spells in WORDS (the nineties -> 1990, twenty -> 20) is
+                    # accepted when no digit of the source is lost or changed and the extra digit strings are no more than the source's number words
+                    cs, ct = collections.Counter(dg(body)), collections.Counter(dg(tr_body))
+                    extra, lost = sum((ct - cs).values()), sum((cs - ct).values())
+                    nwords = len(NUMBER_WORDS.findall(body))
+                    if dg(body) != dg(tr_body) and not (lost == 0 and 0 < extra <= nwords): problem = "numbers differ: src-only %s tr-only %s" % (list((collections.Counter(dg(body)) - collections.Counter(dg(tr_body))).elements())[:6], list((collections.Counter(dg(tr_body)) - collections.Counter(dg(body))).elements())[:6])
                 if problem: raise ValueError(problem)
                 who = (f"Google Translate (document translation on translate.google.com, {a.date})", "google-translate", "Google Translate documents", "gt-docs") if a.engine == "google" else \
                       (f"Azure AI Document Translation (async batch API, resource translationregion1/eastus, {a.date})", "azure-ai-translator-nmt", "Azure AI Document Translation", "azdocs") if a.engine == "azure" else \
                       (f"Google Gemini (gemini.google.com, Task mode, model shown as Hydrogen, {a.date})", "gemini (Hydrogen)", "Google Gemini in the browser", "gemini") if a.engine == "gemini" else \
                       (f"Microsoft Translator (bing.com/translator paste loop, {a.date})", "microsoft-translator", "Bing Translator", "bing-web") if a.engine == "bing" else \
+                      (f"Microsoft Translator (Translate Document in Word for Windows, {a.date})", "microsoft-translator", "Word for Windows Translate Document", "word-docs") if a.engine == "word-windows" else \
                       (f"Microsoft Translator (Translate Document in Word for Mac, {a.date})", "microsoft-translator", "Word for Mac Translate Document", "word-docs")
                 new = {"id": ident, "lang": lang, "source_lang": a.src, "translators": [f"{who[0]}, draft translation"]}
                 for k, v in fm.items():

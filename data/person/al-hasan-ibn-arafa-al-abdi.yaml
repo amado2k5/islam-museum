@@ -16,7 +16,7 @@ summary:
   ur: "الحسن بن عرفہ ابن یزید، ابو علی العابدی البغدادی، جو حدیث کے عالم ہیں، عربی دنوں میں اور سوانح عمری میں، قابل اعتماد اور بڑے پیمانے پر پڑھے جاتے تھے۔ انہوں نے عمار بن محمد اور عیسیٰ بن یونس سے روایت کی ہے اور ترمذی اور ابن ماجہ نے ان سے روایت کی ہے۔ اس صفحہ پر ان کی وفات 257 ہجری ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3485}"
   tr: "El-Hasan bin Araf bin Yezid, Ebu Ali el-Abdi el-Bağdadi, Arap dönemi ve biyografiler hakkında bilgili, güvenilir ve çok bilgili bir hadis âlimiydi. Ammar ibn Muhammed, İsa ibn Yunus, Ebu Bekir bin Eyyaş ve ondan el-Tirmidi ve İbn Macah'tan rivayet etmiştir. İbn Ma'in şöyle demiştir: Güvenilir, İbn Hibban onu güvenilir kişiler arasında saymıştır. Sayfada 257 Hicri yılında öldüğünü belirtmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3485}"
   id: "Al-Hasan ibn 'Arafah ibn Yazid, Abu Ali al-Abdi al-Baghdadi, adalah seorang ulama hadis yang berpengetahuan tentang zaman Arab dan biografi, dapat dipercaya dan sangat berpengetahuan. Ia menceritakan dari Ammar ibn Muhammad, Isa ibn Yunus, Abu Bakr ibn Ayyash, serta dari beliau al-Tirmidhi dan Ibn Majah. Ibn Ma'in berkata: Dapat dipercaya, dan Ibn Hibban menyebutnya di antara yang dapat dipercaya. Ia menyebutkan di halaman bahwa ia meninggal pada tahun 257 H. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 hlm.3485}"
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam]
 provenance:
   layer: own-research
   source: "Mawsu'a al-fiqhiyya al-Kuwaitiyya (Noor copy), appendix of jurist biographies, pp.3485"
@@ -30,3 +30,4 @@ born: { edtf: "775", calendar: gregorian, precision: year, derived: true, note: 
 died: { edtf: "871", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar A'lam al-Nubala 12/538; 158–257 AH)" }
 relations:
   - { type: lived_in, target: place/baghdad, note: "Place association from the person's nisba/name ⁦(البغدادي)⁩; denotes association, not proven residence.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: low }
+  - { type: died_in, target: place/samarra, note: "al-Zirikli, al-A'lam, vol. 2 p. 199: he died at Samarra.", sources: [source/al-aalam], confidence: medium }

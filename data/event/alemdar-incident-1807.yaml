@@ -1,35 +1,61 @@
 id: event/alemdar-incident-1807
 class: event
 kind: mutiny
-label: { ar: "حادثة العلمدار", en: "Alemdar Incident (1807)", es: "Incidente de Alemdar (1807)", fr: "Incident d'Alemdar (1807)", ur: "علمدار واقعہ (1807)", tr: "Alamdar olayı", id: "Insiden Alamdar" }
+label:
+  ar: حادثة العلمدار
+  en: Alemdar Incident (1807)
+  es: Incidente de Alemdar (1807)
+  fr: Incident d'Alemdar (1807)
+  ur: علمدار واقعہ (1807)
+  tr: Alamdar olayı
+  id: Insiden Alamdar
 summary:
-  ar: "بطاقة أولية لحادثة العلمدار؛ لم تُراجع مصادره على الصفحة بعد."
-  en: "Draft card for Alemdar Incident (1807); its sources are not yet checked on the page."
-  es: "Ficha preliminar del incidente de Alemdar (1807); sus fuentes aún no han sido verificadas en la página."
-  fr: "Fiche de projet pour l'incident d'Alemdar (1807); ses sources ne sont pas encore vérifiées sur la page."
-  ur: "علمدار واقعہ (1807) کے لیے ڈرافٹ کارڈ؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "El-Alamdar olayına ilişkin ön rapor; sayfadaki kaynaklar henüz incelenmemiştir."
-  id: "Laporan pendahuluan tentang insiden Al-Alamdar; sumber-sumber di halaman ini belum ditinjau."
-wings: [time]
-periods: [period/gunpowder-empires]
-regions: [anatolia-balkans]
+  ar: بطاقة أولية لحادثة العلمدار؛ لم تُراجع مصادره على الصفحة بعد.
+  en: Draft card for Alemdar Incident (1807); its sources are not yet checked on the page.
+  es: Ficha preliminar del incidente de Alemdar (1807); sus fuentes aún no han sido verificadas en la página.
+  fr: Fiche de projet pour l'incident d'Alemdar (1807); ses sources ne sont pas encore vérifiées sur la page.
+  ur: علمدار واقعہ (1807) کے لیے ڈرافٹ کارڈ؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔
+  tr: El-Alamdar olayına ilişkin ön rapor; sayfadaki kaynaklar henüz incelenmemiştir.
+  id: Laporan pendahuluan tentang insiden Al-Alamdar; sumber-sumber di halaman ini belum ditinjau.
+wings:
+- time
+periods:
+- period/gunpowder-empires
+regions:
+- anatolia-balkans
 date:
-  start: { edtf: "1807", precision: year, status: tradition, derived: true }
-  end: { edtf: "1807", precision: year, status: tradition, derived: true }
-relations:
-- { type: during_reign, target: person/selim-iii-uthmani, sources: [source/sicill-i-osmani] }
-- { type: during_reign, target: person/mustafa-iv-uthmani, sources: [source/sicill-i-osmani] }
+  start:
+    edtf: '1808-11-15'
+    precision: day
+    status: historical
+    derived: false
+  end:
+    edtf: '1808-11-16'
+    precision: day
+    status: historical
+    derived: false
+relations: []
 sides:
-  - label: { ar: "الطاقم المتمرد", en: "The mutineers" }
-  - label: { ar: "سلطات سليم الثالث", en: "The authorities of سليم الثالث" }
-    participants: [person/selim-iii-uthmani]
-sources: [source/tarikh-islam-hasan-ibrahim]
+- label:
+    ar: الطاقم المتمرد
+    en: The mutineers
+- label:
+    ar: سلطات سليم الثالث
+    en: The authorities of سليم الثالث
+  participants:
+  - person/selim-iii-uthmani
+sources:
+- source/tarikh-islam-hasan-ibrahim
 external_ids:
   wikidata: Q6100688
 provenance:
   layer: own-research
-  source: "Wikidata candidate; event attested in narrative histories — entry not yet checked on the page"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
+  source: Wikidata candidate; event attested in narrative histories — entry not yet checked on the page
+  generated_by: Devin (SWE-2 Medium)
+  model: SWE-2 Medium
   run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium)" }
+status:
+  review: draft
+  completeness: 1
+  generated_by: Devin (SWE-2 Medium)
+aliases: []
