@@ -2,10 +2,17 @@
 id: person/abu-al-muzaffar-al-samani
 lang: en
 source_lang: ar
-translators: []
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-31, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 5 p. 394 (extracted text)" }
 ---
 ## Overview
-The imam and scholar Abu'l-Muzaffar al-Sam'ani, Mansur b. Muhammad al-Tamimi al-Marwazi — a Hanafi, then a Shafi'i; he read fiqh under his own countrymen and was the imam of his time in Abu Hanifa's madhhab, but when he made the hajj something appeared to him in the Hijaz that required his transfer to the Shafi'i madhhab, and on returning to Marw he suffered grievous harm on account of it. {cite:shadharat-dhahab p. 393-394}
+The imam and scholar Abu al-Muzaffar al-Sam'ani, Mansur ibn Muhammad al-Tamimi al-Marwazi, was first a Hanafi and then a Shafi'i. Ibn al-Imad lists him among the deaths of 489 AH. {cite:shadharat-dhahab vol. 5 p. 394}
 
-## His works
-He wrote many books in the Shafi'i madhhab and in refutation of opponents; his Tabaqat is excellent, his tafsir good and sound, and he collected a thousand parts of hadith from a hundred shaykhs. He died in 489. {cite:shadharat-dhahab p. 393-394}
+## His school and his move
+He studied jurisprudence with his father and others, and was the imam of his time in the school of Abu Hanifa. When he made the pilgrimage, something became clear to him in the Hijaz that led him to move to the school of al-Shafi'i, and when he returned to Marw he met great harm because of the move. The text does not say what became clear to him in the Hijaz. {cite:shadharat-dhahab vol. 5 p. 394}
+
+## Works
+He wrote many books on the Shafi'i school and works refuting opponents; his Tabaqat is described as well done and fine, his tafsir as good and fine, and he compiled a thousand hadith parts from a hundred shaykhs. {cite:shadharat-dhahab vol. 5 p. 394}
+
+## The name
+Ibn al-Imad says that Sam'an is a clan of Tamim, and that the first letter may also be read with a kasra. {cite:shadharat-dhahab vol. 5 p. 394}

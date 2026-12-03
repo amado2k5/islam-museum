@@ -17,13 +17,13 @@ roles: [scholar, sufi]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
 died:
-  edtf: "1158-12~"
-  hijri: "0553-11"
+  edtf: "1158-11-29"
+  hijri: "0553-11-06"
   calendar: julian
   precision: day
   status: tradition
   derived: true
-  note: "توفي سادس ذي القعدة سنة ثلاث وخمسين وخمسمائة ببغداد وله خمس وتسعون سنة {cite:shadharat-dhahab p. 646}؛ التحويل مشتق."
+  note: "توفي سادس ذي القعدة سنة ثلاث وخمسين وخمسمائة ببغداد وله خمس وتسعون سنة {cite:shadharat-dhahab vol. 6 p. 275}؛ وعند ابن خلكان في ليلة الأحد، أي مساء السبت، في رباط فيروز {cite:wafayat-ayan vol. 3 p. 227}؛ التحويل مشتق."
 relations:
   - { type: died_in, target: place/baghdad, sources: [source/shadharat-dhahab] }
 provenance:
@@ -31,5 +31,5 @@ provenance:
   source: "شذرات الذهب لابن العماد — الجزء الرابع، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-shadharat-batch-117
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

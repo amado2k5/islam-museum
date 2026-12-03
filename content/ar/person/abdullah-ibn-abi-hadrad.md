@@ -3,6 +3,7 @@ id: person/abdullah-ibn-abi-hadrad
 lang: ar
 source_lang: ar
 translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-30, source: "ابن العماد، شذرات الذهب، ج1 ص301" }
 ---
 
 ## موجز
@@ -16,3 +17,10 @@ translators: []
 
 ## غزوتاه في جملة السرايا
 يعدّ له ابن إسحاق غزوتين يرويهما هو: [[event/raid-of-ibn-abi-hadrad-on-batn-idam|بطن إضم]] التي قُتل فيها عامر بن الأضبط بعد تحية الإسلام ونزلت فيها آية النساء 94، {cite:ibn-hisham-saqqa 4/275} و[[event/raid-of-ibn-abi-hadrad-on-al-ghaba|الغابة]] التي رمى فيها رفاعة بن قيس الجشمي بسهم في فؤاده واحتزّ رأسه، فأعانه النبي من الغنيمة بثلاثة عشر بعيراً في صداقه الذي كان مئتي درهم. {cite:ibn-hisham-saqqa 4/278} {cite:ibn-hisham-saqqa 4/279}
+
+
+## عند ابن العماد: «شذرات الذهب»
+
+يذكر ابن العماد وفاة عبد الله بن أبي حدرد الأسلمي في وفيات سنة إحدى وسبعين للهجرة، ويصفه بأنه ممن بايعوا تحت الشجرة، وأن له روايات في غير الكتب الستة. {cite:shadharat-dhahab vol. 1 p. 301}
+
+ويزيد محقق الطبعة في الحاشية أن له ولأبيه صحبة، وأن أول مشاهده الحديبية ثم خيبر، وأنه شهد الجابية مع عمر بن الخطاب، وأن له أحاديث في «مسند أحمد» وليس له في الكتب الستة شيء. {cite:shadharat-dhahab vol. 1 p. 301}

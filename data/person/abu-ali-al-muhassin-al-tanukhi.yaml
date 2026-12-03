@@ -6,8 +6,8 @@ names:
 gender: male
 roles: [jurist, writer]
 traditions: [sunni]
-born: { edtf: "0938", hijri: "0327", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "0994", hijri: "0384", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "0938", hijri: "0327", calendar: julian, precision: year, status: tradition, derived: true, note: "الموسوعة تضعها سنة 327؛ وابن العماد يذكر وفاته سنة 384 وأنه عاش سبعاً وخمسين سنة، فتوافق الولادة سنة 327 {cite:shadharat-dhahab vol. 4 p. 446}؛ التحويل مشتق.", sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab] }
+died: { edtf: "0994", hijri: "0384", calendar: julian, precision: year, status: tradition, derived: true, note: "ترجمته في وفيات سنة 384 عند ابن العماد {cite:shadharat-dhahab vol. 4 p. 446}؛ التحويل مشتق.", sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab] }
 summary:
   ar: "قاضٍ وأديب من تنوخ، وكتب أخبار القضاة والمحسنين."
   en: "A judge and man of letters from the Tanukh tribe, who compiled reports on judges and on those who did good."
@@ -22,7 +22,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
@@ -39,4 +39,4 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/mawsuat-a3lam-ulama-adaba]
 relations:
-  - { type: lived_in, target: place/baghdad, note: "Buyid-era judge and man of letters of Tanukh; the judicial-adab milieu of his works is Baghdad. Inferred.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+  - { type: lived_in, target: place/baghdad, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 4 p. 446: he settled in Baghdad and stayed there, narrating hadith until his death. {cite:shadharat-dhahab vol. 4 p. 446}", sources: [source/shadharat-dhahab], confidence: high }

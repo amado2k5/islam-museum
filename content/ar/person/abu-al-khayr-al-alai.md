@@ -1,12 +1,18 @@
 ---
 id: person/abu-al-khayr-al-alai
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-al-khayr-al-alai.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-31, source: "ابن العماد، شذرات الذهب، ج9 ص28-29، النص المستخرج" }
 ---
 ## نظرة عامة
-أبو الخير العلائي، مصلح القدس؛ استفاد من علم والده من الشيوخ — الحجر، المزي — الذين سافروا معه إلى القاهرة وجعلوه يسمع أبو حيان وعدد من صحابة النجيب؛ أقام في القدس حتى أصبح من أبرز الناس، وكان له الحق في سماع الحديث هناك. {cite:shadharat-dhahab p. 23}
+أبو الخير أحمد بن خليل بن كيكلدي العلائي المقدسي، مسنِد أقام في بيت المقدس وكان طلاب الحديث يرحلون إليه ليسمعوا منه. يذكره ابن العماد في وفيات سنة اثنتين وثمانمائة. {cite:shadharat-dhahab vol. 9 pp. 28-29}
 
-## رواية ابن حجر
-قال ابن حجر: "في سنواته الأخيرة ظهرت له خبر ابن ماجه على الحجر، فسافرت إليه من القاهرة في ذلك العام — وصلني خبر وفاته في رملى، فتوجهت من القدس إلى دمشق؛ لقد منحني الترخيص أكثر من مرة." {cite:shadharat-dhahab p. 23}
+## شيوخه ورحلته
+ينقل ابن العماد عن ابن حجر أنه سمع بإفادة أبيه من الكبار، كالحجار وغيره من المسندين، ومن المزي وغيره من الحفاظ بدمشق، وأن أباه رحل به إلى القاهرة فأسمعه من أبي حيان ومن عدة من أصحاب النجيب، ثم سكن بيت المقدس إلى أن صار من أعيانه. {cite:shadharat-dhahab vol. 9 pp. 28-29}
+
+## الرحلة إليه
+كانت الرحلة في سماع الحديث بالقدس إليه، فحدّث بالكثير، وظهر له في أواخر عمره سماع ابن ماجه على الحجار. ويقول ابن حجر إنه رحل إليه من القاهرة بسبب ذلك السماع في تلك السنة، فبلغه خبر وفاته وهو بالرملة، فانصرف عن القدس إلى الشام، وإن العلائي قد أجاز له غير مرة. {cite:shadharat-dhahab vol. 9 p. 29}
+
+## وفاته
+كان موته في ربيع الأول وله ست وسبعون سنة. {cite:shadharat-dhahab vol. 9 p. 29}

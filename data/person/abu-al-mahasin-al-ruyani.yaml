@@ -16,21 +16,21 @@ wings: [people]
 roles: [scholar, jurist]
 periods: [period/buyid-seljuk-fatimid-era]
 born:
-  edtf: "1024~"
+  edtf: "1025-02"
   hijri: "0415-12"
   calendar: julian
-  precision: year
+  precision: month
   status: tradition
   derived: true
-  note: "ولد في ذي الحجة سنة خمس عشرة وأربعمائة {cite:shadharat-dhahab p. 484}؛ التحويل مشتق."
+  note: "ولد في ذي الحجة سنة خمس عشرة وأربعمائة {cite:wafayat-ayan vol. 3 p. 199}؛ الزركلي 415 هـ = 1025 م {cite:al-aalam vol. 4 p. 175}؛ التحويل مشتق."
 died:
-  edtf: "1108-07"
+  edtf: "1108-08-21"
   hijri: "0502-01-11"
   calendar: julian
   precision: day
   status: tradition
   derived: true
-  note: "استشهد بجامع آمل يوم الجمعة حادي عشر المحرم سنة اثنتين وخمسمائة على يد باطني {cite:shadharat-dhahab p. 484}؛ التحويل مشتق."
+  note: "قتل بجامع آمل يوم الجمعة الحادي عشر من المحرم سنة اثنتين وخمسمائة؛ يسميهم ابن خلكان الملاحدة وابن العماد الباطنية {cite:wafayat-ayan vol. 3 p. 199} {cite:shadharat-dhahab vol. 6 pp. 8-9}؛ التحويل مشتق."
 relations:
   - { type: lived_in, target: place/tabaristan, note: "From text: qadi of Tabaristan", sources: [source/shadharat-dhahab] }
   - { type: participated_in, target: event/batiniyya-assassinations-502, role: "استشهد بجامع آمل وهو يملي", sources: [source/shadharat-dhahab] }
@@ -40,7 +40,7 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-shadharat-batch-111
 external_ids: { wikidata: "Q16117836" }
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/wafayat-ayan, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 occupations:
   - job: job/faqih

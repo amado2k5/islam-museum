@@ -42,10 +42,11 @@ status:
 born: { edtf: "1619", calendar: gregorian, precision: year, note: "From Wikidata Q28713555 (P569, a statement with a reference: P854=https://islamansiklopedisi.org.tr/ebul-beka-el-kefevi, P248=Q54919), item revision 2572976295, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 died:
   edtf: '1683'
+  hijri: '1094'
   calendar: gregorian
   precision: year
   derived: true
-  note: 'Agrees with al-Zirikli, al-A''lam vol. 2 p. 25 (same year). Date-enrichment pass; source: al-Zirikli (al-A''lam) Confirmed on 13 November 2026 against Wikidata Q28713555 (P570, a statement with a reference), item revision 2533526131.'
+  note: 'Agrees with al-Zirikli, al-A''lam vol. 2 p. 25 (same year); the heading prints 1094 AH = 1683 CE and a footnote adds that Idah al-Maknun gives 1093 AH and Mu''jam al-Matbu''at 1095 AH. Date-enrichment pass; source: al-Zirikli (al-A''lam) Confirmed on 13 November 2026 against Wikidata Q28713555 (P570, a statement with a reference), item revision 2533526131.'
   sources:
   - source/wikidata
   - source/alam-zirikli-dar-al-ilm-2002

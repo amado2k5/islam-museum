@@ -10,7 +10,7 @@ summary:
   tr: "Şamlı Hanbeli fıkıhçı Ebu el-Faraj Abd el-Vahid ibn Muhammed ibn Ali el-Makdisi, Kadı Ebu Ya'la ibn el-Farra'nın yakın arkadaşıydı ve ondan fıkıh eğitimi aldı. Kudüs bölgelerinde Ahmed mezhebini öğretti, vaaz etti ve yaydı. Eserleri arasında el-Muntakhab fi el-Fiqh, el-Mubhij, el-İdah, el-Tabsira fi Usul el-Din ve Kitab el-Jawahir fi el-Tafsir bulunmaktadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 s.11493}"
   id: "Abu al-Faraj Abd al-Wahid ibn Muhammad ibn Ali al-Maqdisi, seorang ahli hukum Hanbali dari Damaskus, adalah sahabat dekat Hakim Abu Ya’la ibn al-Farra’ dan belajar fiqih bersamanya. Ia mengajar, berdakwah, dan menyebarkan mazhab Ahmad di distrik Yerusalem. Di antara karya-karyanya adalah al-Muntakhab fi al-Fiqh, al-Mubhij, al-Idah, al-Tabsira fi Usul al-Din, dan Kitab al-Jawahir fi al-Tafsir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11493}."
 gender: male
-died: { edtf: "1093~", hijri: "0486", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة 486 بحسب ترويسة الترجمة، والسنة عليها علامة استفهام قبل الرقم في الأصل {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11493}." }
+died: { edtf: "1093~", hijri: "0486", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة 486 بحسب ترويسة الترجمة، والسنة عليها علامة استفهام قبل الرقم في الأصل {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11493} ويذكرها الزركلي سنة 486هـ ويقابلها بسنة 1093م {cite:al-aalam vol. 4 p. 177}." }
 roles: [scholar]
 wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
@@ -20,7 +20,7 @@ provenance:
   source: "الموسوعة الفقهية الكويتية، نسخة نور بوك v3، ملحق تراجم الفقهاء، ص 11493"
   generated_by: "Claude Code (claude-haiku-5-5)"
   run: mawsua-w07-person-batch
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam]
 status: { review: draft, completeness: 2, generated_by: "Claude Code (claude-haiku-5-5)" }
 relations:
-  - { type: lived_in, target: place/damascus, note: "From text: settled in Damascus", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: lived_in, target: place/damascus, note: "From text: settled in Damascus", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam] }
