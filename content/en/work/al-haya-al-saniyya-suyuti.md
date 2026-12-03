@@ -2,33 +2,27 @@
 id: work/al-haya-al-saniyya-suyuti
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/heinen-islamic-cosmology scan pp. 9, 19–24, 34, 48, 131, 139"
-  translator_of: content/ar/work/al-haya-al-saniyya-suyuti.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-haya-al-saniyya-suyuti.md}
 ---
-## Summary
-"Al-Hay'a al-saniyya fi al-hay'a al-sunniyya" ("The Radiant Cosmography, containing the cosmography of tradition") is a treatise by [[person/al-suyuti|Jalal al-Din al-Suyuti]] (849–911 AH) gathering what the traditions report about the cosmos; its editor Anton Heinen thinks it is the first work of its kind to use the term "al-hay'a" in its title, thereby setting itself up as a rival of the books of hay'a built on Ptolemaic principles. {cite:heinen-islamic-cosmology p. 19} {cite:heinen-islamic-cosmology p. 20}
+## Ringkasan
+"Otoritas Gigi dalam Otoritas Gigi" Pesan kepada [[person/al-suyuti|Jalal al-Din al-Suyuti]] (849–911 AH) mengumpulkan apa yang ditemukan dalam karya-karya tentang alam semesta, dan editornya, Anton Heinen, menganggapnya sebagai buku pertama di bidang ini yang menggunakan istilah "bentuk" dalam judulnya, menempatkan dirinya bersaing dengan buku-buku sistem yang didasarkan pada prinsip-prinsip Ptolemy. {cite:heinen-islamic-cosmology p. 19} {cite:heinen-islamic-cosmology p. 20}
 
-## Chapters
-Al-Suyuti says in his preface that it is a book of cosmography compiled from the traditions and based on the transmitted reports, so that the intelligent might rejoice and those with eyes take heed. {cite:heinen-islamic-cosmology p. 139} Its thirteen chapters treat the Throne and the Footstool; the Tablet and the Pen; the heavens and the earths; the sun, moon and stars; night, day and the hours; water and winds; clouds and rain; thunder, lightning and thunderbolt; the Milky Way and the rainbow; earthquakes; mountains; seas; and the Nile. {cite:heinen-islamic-cosmology p. 139} Each chapter gives verses and then reports from Companions and Successors with the names of those who recorded them, such as Ibn Abi Hatim in his Tafsir and Abu al-Shaykh in Kitab al-Azama. {cite:heinen-islamic-cosmology p. 140}
+## Pintu-pintunya
+Al-Suyuti mengatakan dalam pengantarnya bahwa ini adalah buku tentang bentuk, dikumpulkan dari tradisi dan dibangun berdasarkan laporan yang disampaikan, sehingga orang-orang yang berwawasan bersukacita dan dianggap sebagai yang paling berwawasan. {cite:heinen-islamic-cosmology p. 139} Gerbangnya berjumlah tiga belas: Takhta dan Takhta, Tablet dan Pen, langit dan bumi, matahari, bulan, bintang-bintang, malam, siang, jam, air dan angin, awan dan hujan, guntur, petir, petir, galaksi dan pelangi, gempa bumi, gunung, laut, dan Sungai Nil. {cite:heinen-islamic-cosmology p. 139} Dalam setiap bab, ia mengutip ayat-ayat, lalu narasi dari Para Sahabat dan Pengikut dengan rantai transmisi mereka kepada mereka yang menceritakannya, seperti Ibn Abi Hatim dalam tafsir dan Abu al-Sheikh dalam Kitab Kebesaran. {cite:heinen-islamic-cosmology p. 140}
 
-## Sources
-Al-Suyuti claims no theory of his own in the book; he borrows every fragment from authors he names carefully. {cite:heinen-islamic-cosmology p. 34} His chief source is [[work/kitab-al-azama-abu-al-shaykh|Kitab al-Azama]] by [[person/abu-al-shaykh-al-isfahani|Abu al-Shaykh al-Isfahani]], to which almost every fragment is owed. {cite:heinen-islamic-cosmology p. 48} He also draws on [[work/risala-fi-ilm-al-nujum-khatib|al-Khatib al-Baghdadi's treatise on the science of the stars]], [[work/al-tibb-al-nabawi-ibn-al-sunni|Ibn al-Sunni's Prophetic Medicine]], [[work/kitab-al-matar-ibn-abi-al-dunya|Ibn Abi al-Dunya's Book of Rain]] and [[work/al-radd-ala-al-jahmiyya-darimi|al-Darimi's Refutation of the Jahmiyya]]. {cite:heinen-islamic-cosmology p. 7}
+## Penyitaan
+Al-Suyuti tidak mengklaim telah menciptakan satu pun pendapat dalam buku ini, melainkan mengutip penulis yang ia percayai. {cite:heinen-islamic-cosmology p. 34} Dan sebagian besar yang dikutip dari [[work/kitab-al-azama-abu-al-shaykh|Kitab Kebesaran]] Ke [[person/abu-al-shaykh-al-isfahani|Abu Sheikh al-Isfahani]], sehingga hampir setiap bab di dalamnya merujuk kembali ke hal itu. {cite:heinen-islamic-cosmology p. 48} Laporan ini juga dilaporkan dari [[work/risala-fi-ilm-al-nujum-khatib|Risalah Al-Khatib Al-Baghdadi tentang Astrologi]]، و [[work/al-tibb-al-nabawi-ibn-al-sunni|Pengobatan Nabi oleh Ibn al-Sunni]]، و [[work/kitab-al-matar-ibn-abi-al-dunya|Buku Hujan oleh Ibn Abi Dunya]]، و [[work/al-radd-ala-al-jahmiyya-darimi|Tanggapan terhadap Al-Jahmiyyah oleh Al-Darimi]]. {cite:heinen-islamic-cosmology p. 7}
 
-## Its place among al-Suyuti's works
-Al-Suyuti lists the work among his writings, but in the category of works that lesser scholars could have written as well, right after his Prophetic Medicine. {cite:heinen-islamic-cosmology p. 22} Heinen thinks he wrote both to show his contemporaries he could write on these sciences, as part of his claim to be recognised as a mujtahid and the renewer of his century. {cite:heinen-islamic-cosmology p. 22}
+## Posisinya di antara buku-buku Al-Suuti
+Al-Suyuti menyebutkan buku ini dalam karya aslinya, tetapi dalam bagian tentang buku yang bisa ditulis oleh siapa saja di bawahnya, dan buku ini muncul setelah bukunya tentang pengobatan profetik. {cite:heinen-islamic-cosmology p. 22} Heinen percaya bahwa ia menulis kedua buku tersebut untuk menunjukkan kepada rekan-rekannya bahwa ia mampu menulis dalam ilmu tersebut, dalam konteks usahanya untuk diakui sebagai sosok yang rajin dan inovatif. {cite:heinen-islamic-cosmology p. 22}
 
-## Circulation
-Heinen counted over sixty manuscripts, the oldest copied fifty to seventy years after the author's death, and edited the text from nine. {cite:heinen-islamic-cosmology p. 131} It was the chief source of [[person/ibrahim-al-qaramani-al-amidi|Ibrahim al-Qaramani al-Amidi]]'s widely copied treatises on [[work/al-haya-al-islamiyya-qaramani|"Islamic astronomy"]], and was excerpted and translated into Turkish. {cite:heinen-islamic-cosmology p. 18} {cite:heinen-islamic-cosmology p. 19} One copy (Princeton 991, dated 1088 AH) adds that the mountains hold the earth firm "and it is not moved like a ship on the ocean", which Heinen reads as reflecting unease over [[concept/earth-rotation-ship-analogy|the debate on the earth's motion]] in the astronomical literature. {cite:heinen-islamic-cosmology p. 24} {cite:heinen-islamic-cosmology p. 25}
+## Publikasi
+Heinen menghitung lebih dari enam puluh salinan manuskrip tersebut, yang tertua disalin lima puluh hingga tujuh puluh tahun setelah kematian penulis, dan ia memverifikasi teks pada sembilan di antaranya. {cite:heinen-islamic-cosmology p. 131} Sumber terpenting adalah [[person/ibrahim-al-qaramani-al-amidi|Ibrahim Al-Qarmani Al-Amidi]] Dalam buku-bukunya di "[[work/al-haya-al-islamiyya-qaramani|Komisi Islam]] yang tersebar di perpustakaan Ottoman, dan ia telah memilih terjemahan bahasa Turki. {cite:heinen-islamic-cosmology p. 18} {cite:heinen-islamic-cosmology p. 19} Dalam salah satu salinannya (Princeton 991, 1088 AH), ada tambahan yang menyatakan bahwa gunung menstabilkan bumi sehingga tidak bergerak seperti kapal di laut, dan Heinen percaya bahwa itu mencerminkan kecemasan dari [[concept/earth-rotation-ship-analogy|Diskusi tentang Gerakan Bumi]] Dalam buku-buku Otoritas. {cite:heinen-islamic-cosmology p. 24} {cite:heinen-islamic-cosmology p. 25}
 
-## Assessment
+## Kalender
 :::perspectives
-- **Sunni: al-Suyuti**: he says he compiled the book from the traditions so that those with eyes might take heed, and says of himself that he grew up loving the Sunna and hadith and hating innovation and the sciences of the ancients such as philosophy and logic. {cite:heinen-islamic-cosmology p. 21} {cite:heinen-islamic-cosmology p. 23}
-- **Academic: Anton Heinen**: the book reinstated early Muslim cosmological views at a time of new ideas and may have discouraged some students from the sciences, but making al-Suyuti the figurehead of a rejection of science would be wrong, since stagnation affected theology and science alike; al-Suyuti condemned philosophy and logic, not astronomy and timekeeping. {cite:heinen-islamic-cosmology p. 21} {cite:heinen-islamic-cosmology p. 24} {cite:heinen-islamic-cosmology p. 33}
+- **Ahl al-Sunnah: Al-Suyuti**: Ia mengatakan bahwa ia menyusun kitab dari tradisi yang dianggap sebagai salah satu yang penuh wawasan, menyebutkan bahwa ia tumbuh dengan mencintai Sunnah dan hadits, serta membenci inovasi dan ilmu pengetahuan para ulama awal seperti filsafat dan logika. {cite:heinen-islamic-cosmology p. 21} {cite:heinen-islamic-cosmology p. 23}
+- **Opini Akademik: Anton Heinen**: Ia percaya bahwa buku ini menghidupkan kembali pandangan Muslim paling awal di alam semesta pada masa ide-ide baru, dan mungkin mengalihkan beberapa mahasiswa dari ilmu pengetahuan. Namun, ia percaya bahwa menjadikan Al-Suyuti sebagai simbol penolakan terhadap ilmu pengetahuan adalah sebuah kesalahan, karena stagnasi telah memengaruhi baik teologi maupun ilmu pengetahuan; dicatat bahwa Al-Suyuti mengkritik filsafat dan logika tetapi tidak mengkritik Dekrit Ilahi dan Miqat. {cite:heinen-islamic-cosmology p. 21} {cite:heinen-islamic-cosmology p. 24} {cite:heinen-islamic-cosmology p. 33}
 :::

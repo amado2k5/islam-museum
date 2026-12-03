@@ -2,14 +2,14 @@
 id: work/a-history-of-islamic-societies
 lang: en
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art3a"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art3a", source: "content/ar/work/a-history-of-islamic-societies.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/a-history-of-islamic-societies.md}
 ---
-## Summary
+## Ringkasan
 
-*A History of Islamic Societies* is a book by Ira M. Lapidus, published by Cambridge University Press in 1988 in xxx + 1002 pages, with illustrations and maps. {cite:cca-library-history-of-islamic-societies} It has a bibliography on pages 929–974 and an index; a second edition appeared in 2002 and a third in 2014. {cite:archive-org-history-of-islamic-societies-1988}
+*Sejarah Masyarakat Islam* adalah sebuah buku karya Ira M. Lapidus, diterbitkan oleh Cambridge University Press pada tahun 1988 dalam format xxx + 1002 halaman, dengan ilustrasi dan peta. {cite:cca-library-history-of-islamic-societies} Edisi ini memuat indeks bibliografi pada halaman 929–974 dan indeks; edisi kedua diterbitkan pada tahun 2002 dan edisi ketiga pada tahun 2014. {cite:archive-org-history-of-islamic-societies-1988}
 
 ## Publication and editions
 
-A description of the second edition quoted in the catalogue record says it brought the coverage of each country and region of the Muslim world up to 2001, traced the origins and evolution of Islamic societies, and added material on women and on Afghanistan and Muslims in Europe, America and the Philippines. {cite:archive-org-history-of-islamic-societies-1988}
+Edisi kedua digambarkan oleh perekam katalog sebagai telah mencakup setiap negara dan wilayah dunia Islam hingga tahun 2001, menelusuri asal-usul dan perkembangan masyarakat Islam, serta menambahkan materi tentang perempuan, Afghanistan, dan Muslim di Eropa, Amerika, dan Filipina. {cite:archive-org-history-of-islamic-societies-1988}

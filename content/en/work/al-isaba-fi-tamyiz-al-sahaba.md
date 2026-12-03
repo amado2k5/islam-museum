@@ -2,10 +2,11 @@
 id: work/al-isaba-fi-tamyiz-al-sahaba
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-isaba-fi-tamyiz-al-sahaba.md}
 ---
-## Overview
-"Al-Isaba fi Tamyiz al-Sahaba" (The Attainment in Distinguishing the Companions) by the hadith scholar Shihab al-Din Abu al-Fadl Ahmad ibn Ali ibn Hajar al-Asqalani ([[person/ibn-hajar-al-asqalani|Ibn Hajar al-Asqalani]]), in five large volumes. {cite:kashf-zunun-furqan p. 462}
+## Ringkasan
+"Al-Isabah fi Tamyiz al-Sahabah" oleh Hafiz Shihab al-Din Abu al-Fadl Ahmad ibn Ali ibn Hajar al-Asqalani ([[person/ibn-hajar-al-asqalani|Ibn Hajar al-Asqalani]]), dalam lima volume besar. {cite:kashf-zunun-furqan p. 462}
 
-## What Hajji Khalifa mentions
-It gathers what is in "Al-Istiab", its supplement, and "Usd al-Ghaba", and it corrects many of their omissions. Al-Suyuti abridged it and called the abridgement "Ayn al-Isaba". {cite:kashf-zunun-furqan p. 462}
+## Apa yang disebutkan Haji Khalifa
+Ia mengumpulkan apa yang ada di 'Al-Isti'ab' beserta ekornya dan 'Asad al-Jungle,' dan menambahkan banyak hal ke dalamnya. Al-Suyuti meringkasnya dan menamainya 'Ain al-Isabah.' {cite:kashf-zunun-furqan p. 462}

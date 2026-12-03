@@ -2,10 +2,11 @@
 id: place/turbessel
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/turbessel.md}
 ---
 ## Overview
-Turbessel, known in Arabic as Tell Bashir, is a place that Pleiades identifies with the unwalled town named in Neo-Assyrian sources, Til-Bašerê. {cite:pleiades 404687440}
+Torbasal, yang dikenal dalam bahasa Arab sebagai Tel Bashir, adalah tempat di mana Pleiades dikaitkan dengan kota tak berdinding yang dalam sumber Neo-Asyur disebut Tel-Bashiri. {cite:pleiades 404687440}
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Til-Bašerê» (Pleiades no. 404687440), classed as a settlement, with a time span from 3000 BCE to 2100 CE. Among the names it records are «تل باشر» in Arabic, «Turbessel» in English and «Til-bašerê» in Akkadian. It describes the place as an unwalled town mentioned in Neo-Assyrian sources that is identified with Tell Bašir. {cite:pleiades 404687440}
+Majalah Pleiades, catatan terbuka situs kuno, mencantumkan tempat ini dengan judul 'Tel-Bashiri' (Pleiades No. 404687440), diklasifikasikan sebagai pemukiman, dengan periode dari 3000 SM hingga 2100 M. Di antara nama-nama yang tercatat adalah 'Tell Bashir' dalam bahasa Arab, 'Torpesal' dalam bahasa Inggris, dan 'Tel-Bashiri' dalam bahasa Akkadia. Tempat ini digambarkan sebagai kota tanpa tembok yang disebutkan dalam sumber Neo-Asyur dan dikenal sebagai Tel Bashir. {cite:pleiades 404687440}

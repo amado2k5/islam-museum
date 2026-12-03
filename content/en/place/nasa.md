@@ -2,10 +2,11 @@
 id: place/nasa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/nasa.md}
 ---
 ## Overview
-Nasa is a town in Khurasan. The book Futuh al-Buldan mentions that Ibn Khazim conquered its district of Humranduz, and that the lord of Nasa came to him and made peace for three hundred thousand dirhams, said also to be on the basis of what the land could bear in kharaj, on condition that he kill no one and take no one captive. {cite:futuh-buldan-maarif-1407}
+NASA adalah sebuah kota di Khorasan. Buku Futuh al-Buldan menyebutkan bahwa Ibn Khazim menyerbu wilayahnya Hamranduz, dan bahwa penguasa NASA datang kepadanya dan membuat perdamaian sebagai imbalan tiga ratus ribu dirham. Juga dikatakan berdasarkan apa yang bisa ditanggung tanah di Al-Kharj, asalkan tidak ada yang terbunuh atau ditawan. {cite:futuh-buldan-maarif-1407}
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut says that Nasa is pronounced with a short first vowel and is the same word as the sciatic vein, 'irq al-nasa. Ibn al-Sikkit says the vein is called al-nasa, not 'irq al-nisa. The name of the town, he thinks, is foreign. Abu Sa'd gives a story about its name: when the Muslims reached Khurasan and made for it, its people fled, and only the women stayed behind. {cite:mujam-al-buldan-sader-1995 5 p.281}
+Yaqut mengatakan bahwa Nasa mengucapkan huruf vokal pertama yang pendek, yang sama dengan kata untuk urat daun, 'insomnia orang-orang.' Ibn al-Sikkit mengatakan pembuluh darah ini disebut 'nasa,' bukan 'insomnia wanita.' Dipercaya bahwa nama kota ini adalah asing. Abu Sa'd menceritakan sebuah kisah tentang namanya: Ketika umat Muslim tiba di Khorasan dan menuju ke sana, penduduknya melarikan diri, meninggalkan hanya wanita. {cite:mujam-al-buldan-sader-1995 5 p.281}

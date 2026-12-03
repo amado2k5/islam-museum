@@ -2,10 +2,11 @@
 id: place/taranda
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/taranda.md}
 ---
 ## Overview
-Taranda is a fortress in the land of the Romans, three stages from [[place/malatya|Malatya]]. The Muslims settled in it after Abd Allah ibn Abd al-Malik raided it in the year 83 AH, and built houses there, according to al-Baladhuri. {cite:futuh-buldan-maarif-1407 p.262}
+Taranda adalah sebuah benteng di tanah Romawi, yang membentang dalam tiga fase [[place/malatya|Malatya]]. Umat Muslim menetap di sana setelah Abdullah ibn Abd al-Malik menyerbu pada tahun 83 H dan membangun rumah di sana, menurut al-Balduri. {cite:futuh-buldan-maarif-1407 p.262}
 
-## Malatya and Taranda
-Malatya was then in ruins. In summer the Muslims would come out to it from the troops of al-Jazira, and they would stay at Taranda until the snow fell, and then return. Then Umar ibn Abd al-Aziz moved its people away from it, though they were unwilling, out of concern for them from the enemy. They broke the jars of vinegar and oil, and he settled them in Malatya and ruined Taranda. {cite:futuh-buldan-maarif-1407 p.262}
+## Malatya dan Taranda
+Malatya saat itu dalam keadaan hancur. Pada musim panas, Muslim dari pasukan Jazira pergi ke sana dan tinggal di Taranda sampai salju turun, lalu kembali. Kemudian Umar ibn Abd al-Aziz memindahkan rakyatnya jauh, meskipun mereka tidak ingin melakukannya karena takut akan musuh. Mereka memecahkan kendi cuka dan minyak, menetap di Malatya, dan menghancurkan Taranda. {cite:futuh-buldan-maarif-1407 p.262}

@@ -2,44 +2,48 @@
 id: place/uhud
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/uhud.md}
 ---
 
-## Summary
-A mountain north of Medina, at whose foot the Battle of Uhud took place in 625 CE.
+## Ikhtisar
+Sebuah gunung di utara Madinah, di kakinya, Pertempuran Uhud terjadi pada tahun 625 M.
 
-## Location
-Its approximate coordinates are 24.5 N and 39.61 E {cite:geonames-gazetteer}.
+## Lokasi
+Koordinatnya kira-kira adalah 24,5 utara dan 39,61 timur {cite:geonames-gazetteer}.
 
 ## In the museum
-The museum's material on this place includes events that took place here: 9; people who died here: 2.
+Materi museum tentang tempat ini meliputi: peristiwa yang terjadi di sana: 9, mereka yang meninggal di sana: 2.
 
-### Events that took place here
-- [[event/battle-of-uhud|The Battle of Uhud]] (625 CE)
-- [[event/uhud-deployment|The deployment of the Muslim army at Uhud and the appointment of the unit of archers]] (625 CE)
-- [[event/uhud-banner-bearers|The fighting over the polytheists' banner at Uhud, and the destruction of its bearers]] (625 CE)
-- [[event/uhud-burial-of-martyrs|The burial of the martyrs of Uhud]] (625 CE)
-- [[event/uhud-defense-of-the-prophet|The defence of the Messenger of God at Uhud]] (625 CE)
-- [[event/uhud-khalid-flanking|The flanking movement carried out by Khalid ibn al-Walid at Uhud]] (625 CE)
-- [[event/uhud-martyrdom-of-hamza|The martyrdom of Hamza ibn Abd al-Muttalib at Uhud]] (625 CE)
-- [[event/uhud-withdrawal-to-shib|The organised withdrawal to the mountain pass at Uhud]] (625 CE)
-- [[event/farewell-visit-to-uhud-martyrs|The last visit to the martyrs of Uhud]] (632 CE)
+### Peristiwa yang terjadi di sana
+- [[event/battle-of-uhud|Pertempuran Uhud]] ⁦(625م)⁩
+- [[event/uhud-deployment|Memobilisasi Tentara Islam di Ohud dan menunjuk peleton penembak jitu]] ⁦(625م)⁩
+- [[event/uhud-banner-bearers|Bertempur memperebutkan brigade musyrikis di Uhud dan memusnahkan kampanyenya]] ⁦(625م)⁩
+- [[event/uhud-burial-of-martyrs|Pemakaman para martir Uhud]] ⁦(625م)⁩
+- [[event/uhud-defense-of-the-prophet|Membela Rasulullah dalam Uhud]] ⁦(625م)⁩
+- [[event/uhud-khalid-flanking|Gerakan mengelilingi yang dilakukan oleh Khalid ibn al-Walid di Uhud]] ⁦(625م)⁩
+- [[event/uhud-martyrdom-of-hamza|Kemartakan Hamza ibn Abdul Muttalib dalam Uhud]] ⁦(625م)⁩
+- [[event/uhud-withdrawal-to-shib|Penarikan terorganisir kepada masyarakat pegunungan di Ohod]] ⁦(625م)⁩
+- [[event/farewell-visit-to-uhud-martyrs|Kunjungan ke para martir Uhud]] ⁦(632م)⁩
 
-### People who died here
+### Mereka yang meninggal di dalamnya
 - [[person/hamza|Hamza ibn Abd al-Muttalib]]
-- [[person/musab-ibn-umayr|Musab ibn Umayr]]
+- [[person/musab-ibn-umayr|Musab bin Umair]]
 
 ## What this page covers
-This page gathers what the museum links to the place: events, people and buildings. It is not a full historical description of the place. A description of the place and its history will be added from primary sources in the coming batches.
+Halaman ini lengkap untuk peristiwa, orang, dan bangunan yang terhubung museum dengan tempat tersebut; ini bukan deskripsi sejarah lengkap; deskripsi tentang tempat dan sejarahnya dari sumber asli akan ditambahkan pada bagian mendatang.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menggambarkan seseorang sebagai gunung besar yang menghadap Madinah dari utara, sebuah batu merah tunggal yang terletak di dalam batas tempat suci kota. Kartu tersebut menyebutkan bahwa penduduk Madinah menyebutnya Han dan bahwa batu ini mencakup sebuah gunung kecil bernama Gunung Al-Rimah. {cite:islamenc 103/5317}.
 
 ## For Sprouts
-Uhud is a great mountain north of Medina, beloved to Muslims for the Prophet's saying that it is a mountain that loves us and we love it. At its foot the battle of Uhud was fought in 625 CE, where Hamza the Prophet's uncle and seventy Muslims were martyred. Muslims visit their graves there today.
+Ahud, sebuah gunung besar di utara kota, dicintai oleh umat Muslim karena Nabi berkata itu adalah gunung yang mencintai kita dan kita mencintainya. Di kakinya terjadi Pertempuran Uhud pada tahun 625 M, di mana Hamza, paman Nabi, dan tujuh puluh Muslim gugur. Muslim mengunjungi makam mereka di sana hari ini.
 
 ## For Explorers
-Uhud is a rocky volcanic mountain stretching about five kilometers north of the Prophet's Mosque in Medina, its most famous landmark. The Prophet took his army to it in 3 AH (625 CE) to meet Quraysh under Abu Sufyan in the battle of Uhud; the fighting turned at its foot and the Muslims were defeated after the archers left their post, and some seventy companions were martyred, among them Hamza the Prophet's uncle, master of martyrs — they were buried in a cemetery at the mountain's foot still visited today. In the hadith the Prophet said Uhud is a mountain that loves us and we love it, so Muslims hold its visit and the martyrs' graves dear.
+Ahad adalah gunung vulkanik berbatu yang membentang sekitar lima kilometer di utara masjid kota, salah satu landmark paling terkenal. Nabi mengirim pasukannya ke sana pada tahun 3 H (625 M) untuk melawan Quraisy di bawah Abu Sufyan dalam Pertempuran Uhud. Pertempuran berlangsung di kaki masjid, dan umat Muslim dikalahkan setelah pemanah meninggalkan posisi mereka. Sekitar tujuh puluh sahabat gugur, termasuk Hamza, paman Nabi, guru para syuhada, dan mereka dimakamkan di sebuah pemakaman di kaki gunung yang masih dikunjungi hingga kini. Disebutkan dalam hadits bahwa Nabi berkata, 'Uhud adalah gunung yang mengasihi kita dan kita mencintainya,' sehingga disarankan untuk mengunjunginya dan makam para syuhada di antara umat Islam.
 
 ## For Scholars
-Uhud is a volcanic mountain rising about 1,077 meters and running some five kilometers north of the Prophet's Mosque — Medina's most famous historical landmark. It names the battle of Uhud in Shawwal 3 AH (March 625 CE): the Prophet marched out with seven hundred men to meet the army of Quraysh under Abu Sufyan coming to avenge Badr; the battle ended in the Muslims' defeat after the fifty archers left their post on the Archers' Hill seeking spoil, Khalid ibn al-Walid wheeled his cavalry, the ranks broke and some seventy companions were martyred — most famously Hamza ibn Abd al-Muttalib, master of martyrs — and the Prophet was wounded in the face and lost a tooth. The martyrs were buried where they fell in the cemetery at the mountain's foot, still visited today; and Muslim records the Prophet saying 'Uhud is a mountain that loves us and we love it'. Historians read in the mountain and its battle the model of military obedience and the price of abandoning orders, and the hadith gives the virtue of visiting it.
+Uhud adalah gunung vulkanik setinggi sekitar 1077 meter, membentang sekitar lima kilometer di utara Masjid Nabi di Madinah, salah satu landmark sejarah paling terkenal di kota tersebut. Gunung ini dinamai dari Pertempuran Uhud di Shawwal 3 H (Maret 625 M): Nabi berangkat dengan tujuh ratus pejuang untuk menghadapi tentara Quraisy yang dipimpin oleh Abu Sufyan yang datang untuk membalas dendam atas Badr. Pertempuran berakhir dengan kekalahan umat Muslim setelah lima puluh pemanah meninggalkan posisi mereka di Tal al-Rimah dengan harapan mendapatkan rampasan. Khalid ibn al-Walid mengepung kavaleri, memecah barisan, dan sekitar tujuh puluh sahabat gugur—yang paling terkenal adalah Hamza ibn Abd al-Muttalib, penguasa para syuhada—dan Nabi terluka di wajah dan segi-nya patah. Para syuhada dimakamkan di tempat mereka dibunuh di sebuah pemakaman di kaki gunung yang masih ada hingga kini. Nabi berkata dalam salah satu laporan Muslim, "Seseorang adalah gunung yang mengasihi kita dan kita mengasihi Dia." Para sejarawan membaca tentang gunung dan pertempurannya sebagai contoh ketaatan militer dan harga dari mengikuti perintah, dan dalam hadits, kebajikan mengunjunginya disebutkan.
 
-## In Ahmed Abdussalam's programme 'Osalli Alayh'
-[[person/ahmed-abdussalam|Ahmed Abdussalam]] ends the seventeenth episode of his programme [[work/ossali-alayh|'Osalli Alayh']] with Mount Uhud: the Prophet, Abu Bakr, Umar and Uthman climbed it and it shook, and the Prophet told it to be still, for on it were a prophet, a truthful one and two martyrs; he also recalls the Prophet's saying that Uhud is a mountain that loves us and that we love. {cite:assabile-ahmed-abdussalam ossali-alayh/ep17 00:08:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep17 00:08:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep17 00:09:00} He says the truthful one is Abu Bakr and the two martyrs Umar and Uthman, and that the Prophet did not know the unseen, but God showed him some hidden matters. {cite:assabile-ahmed-abdussalam ossali-alayh/ep17 00:09:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep17 00:09:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep17 00:10:00} In the twelfth episode he recalls that the Prophet was wounded at Uhud and his tooth broken. {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:00:30}
+## Tentang program Ahmed Abdel Salam 'I Pray for Him'
+dia stempel [[person/ahmed-abdussalam|Ahmed Abd El Salam]] Episode ketujuh belas dari programnya [[work/ossali-alayh|"Aku berdoa untuknya"]] Di Gunung Uhud: Nabi, Abu Bakr, Umar, dan Utsman naik ke sana dan gemetar. Nabi menyapa beliau untuk menegaskan, karena di atasnya ada seorang Nabi, seorang sahabat, dan dua syuhada, dan beliau menyebutkan firman Nabi: 'Uhud adalah gunung yang mengasihi kita dan kita mencintainya.' {cite:assabile-ahmed-abdussalam ossali-alayh/ep17 00:08:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep17 00:08:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep17 00:09:00} Ia mengatakan bahwa Abu Bakr yang jujur, dan dua syuhada Umar dan Uthman, dan bahwa Nabi tidak mengenal yang tak kelihatan; sebaliknya, Allah memberitahukan kepadanya beberapa hal yang tak terlihat. {cite:assabile-ahmed-abdussalam ossali-alayh/ep17 00:09:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep17 00:09:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep17 00:10:00} Disebutkan dalam episode kedua belas bahwa Nabi terkena serangan di Uhud dan segitiga bagiannya patah. {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:00:30}

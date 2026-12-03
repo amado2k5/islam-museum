@@ -2,12 +2,13 @@
 id: place/qal-at-ja-bar
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/qal-at-ja-bar.md}
 ---
 ## Overview
-Qal'at Ja'bar is a fortress on the Euphrates in northern Syria. Yaqut identifies it by its position opposite Siffin and by the man who took it and gave it his name. {cite:mujam-al-buldan-sader-1995 4 p.390}
+Kastil Ja'bar adalah sebuah benteng di Sungai Efrat di utara Suriah. Yaqut mengidentifikasi ini berdasarkan lokasinya yang berseberangan dengan Siffin dan dari orang yang mengambilnya serta memberinya nama. {cite:mujam-al-buldan-sader-1995 4 p.390}
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut says Qal'at Ja'bar is on the Euphrates opposite Siffin, where the battle between Mu'awiya and Ali ibn Abi Talib took place. He says it was first known as Dawsar, until a man of the Banu Numayr called Ja'bar ibn Malik took possession of it and overcame it, and it was named after him. {cite:mujam-al-buldan-sader-1995 4 p.390}
+Ya'qub mengatakan bahwa Kastil Ja'bar terletak di Sungai Efrat berseberangan dengan dua Siff, tempat pertempuran antara Muawiya dan Ali ibn Abi Talib. Ia mengatakan bahwa awalnya dikenal sebagai Al-Dur, hingga seorang pria dari Banu Numayr bernama Ja'bar ibn Malik merebutnya, menaklukkannya, dan dinamai menurut namanya. {cite:mujam-al-buldan-sader-1995 4 p.390}
 
-Under the entry "Dayr Hafir" Yaqut quotes verses by al-Qaysarani in praise of Ali ibn Malik ibn Salim al-Uqayli, lord of Qal'at Ja'bar, that mention Balis, Dayr Hafir and the Euphrates, which shows that at that time the fortress was the seat of a ruler of the Banu Uqayl. {cite:mujam-al-buldan-sader-1995 4 p.504}
+Di bawah pintu masuk "Deir Hafir," Yaqub mengutip ayat-ayat dari Al-Qaysarani yang memuji Ali ibn Malik ibn Sulaym al-Aqili, penguasa Benteng Ja'bar, menyebutkan Palis, Deir Havir, dan Sungai Efrat, yang menunjukkan bahwa benteng tersebut saat itu adalah tempat pemerintahan penguasa Banu Aqil. {cite:mujam-al-buldan-sader-1995 4 p.504}

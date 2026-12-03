@@ -2,10 +2,11 @@
 id: work/akhbar-ubayd-ibn-shariya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/akhbar-ubayd-ibn-shariya.md}
 ---
 ## Overview
-The book by [[person/ubayd-ibn-shariya|Ubayd ibn Shariya al-Jurhumi]] on the reports of the past and the branching of genealogies. Al-Mas'udi says it was widely circulated and well known in his time. {cite:muruj-al-dhahab p.549-550}
+Buku ini ditulis oleh [[person/ubayd-ibn-shariya|Ubaid bin Al-Shari'ah Al-Jarhumi]] Tentang laporan-laporan masa lalu dan cabang silsilah. Al-Mas'udi mengatakan bahwa ia banyak beredar dan dikenal pada zamannya. {cite:muruj-al-dhahab p.549-550}
 
-## The verdict of scholars
-Al-Mas'udi reports that many people with knowledge of reports judged these accounts to be fabricated, inventions made up by those who sought the favour of kings by narrating them, and that they belong with books translated from Persian, Indian and Greek. This judgement is attributed to them in "Muruj al-Dhahab"; it is not the museum's view. {cite:muruj-al-dhahab p.549-550}
+## Putusan Para Sarjana
+Al-Mas'udi menceritakan bahwa banyak orang yang mengenal laporan-laporan tersebut menganggap cerita-cerita ini palsu, rekaan yang diciptakan oleh mereka yang ingin menyenangkan raja dengan menceritakannya, dan bahwa cerita-cerita tersebut termasuk dalam buku-buku yang diterjemahkan dari Persia, Hindi, dan Yunani. Penilaian ini dikaitkan dengan mereka dalam "Muruj al-Dhahab"; namun ini bukan pendapat museum. {cite:muruj-al-dhahab p.549-550}
