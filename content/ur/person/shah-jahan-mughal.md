@@ -2,9 +2,10 @@
 id: person/shah-jahan-mughal
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/shah-jahan-mughal.md}
 ---
 ## خلاصہ
-شاہجہاں مغل سلطنت کے پانچویں بادشاہ اور [[building/taj-mahal|تاج محل]] کے معمار تھے {cite:wikidata}۔ اندراج کے مطابق ان کے سال 1592 سے 1666ء ہیں {cite:wikidata}، اور وہ [[place/mughal-empire|مغل سلطنت]] سے وابستہ ہیں جس پر انہوں نے حکومت کی {cite:tarikh-islam-hasan-ibrahim}، اور [[building/jama-masjid-delhi|جامع مسجد دہلی]] سے جو انہوں نے بنوائی {cite:asher-mughal-india-1992}۔ جب تک اندراج کے مذکورہ مصادر اس صفحے کے لیے پڑھے نہ جائیں، مزید تفصیل شامل نہیں کی جاتی۔
+شاہ جہاں پانچواں مغل بادشاہ اور معمار تھا [[building/taj-mahal|تاج محل]] {cite:wikidata}. میوزیم کے ریکارڈز سے ظاہر ہوتا ہے کہ اس کے سال 1592 سے 1666 کے درمیان ہیں {cite:wikidata} اور اسے لنک کرتا ہے [[place/mughal-empire|منگول سلطنت]]، جو حکمرانی کرتا تھا {cite:tarikh-islam-hasan-ibrahim}, اور کے لیے [[building/jama-masjid-delhi|جامعہ دہلی]]، جسے انہوں نے خود مقرر کیا {cite:asher-mughal-india-1992}. جب تک آپ اس صفحے کے ریکارڈ کے نام نہ پڑھیں، کوئی اضافی تفصیلات شامل نہیں کی جاتیں۔
 ## نومسما میں
-نومسما کی سکہ شناسی لغت انہیں شخصی تصور «shah_jahan» کے تحت درج کرتی ہے، ترجیحی نام «Shah Jahan» ⁦(عربی «شاه جهان»، اردو «شاہجہان»)⁩۔ 14 نومبر 2026 کی استفسار میں اس کے مربوط مجموعوں میں کوئی ایسا سکّہ یا سکّے کی قسم نہیں ملی جو انہیں جاری کنندہ یا اختیار کے طور پر ظاہر کرے۔ {cite:nomisma shah_jahan}
+نمسما کے مالیاتی ذخیرہ الفاظ کو 'shah_jahan' کے تصور کے طور پر درج کیا گیا ہے، جس کا ترجیحی نام 'شاہ جہان' ⁦(عربی میں 'شاہ جہان'، اردو میں 'شاہجہان')⁩ رکھا گیا ہے۔ 14 نومبر 2026 تک اس کے متعلقہ مجموعوں میں کوئی سکہ یا کرنسی کی قسم بطور کرنسی یا کرنسی کا ذریعہ نہیں ملی۔ {cite:nomisma shah_jahan}

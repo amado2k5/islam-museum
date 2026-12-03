@@ -2,8 +2,8 @@
 id: person/sidi-boushaki
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sidi-boushaki.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sidi-boushaki.md}
 ---
 ## جائزہ
 ابراہیم بن فائد بن موسیٰ الزواوی القسنطینی الجزائر کے ایک مالکی فقیہ تھے۔ الزرکلی اعلان کرتا ہے کہ وہ 796 ہجری / 1394 عیسوی میں پیدا ہوئے اور 857 ہجری / 1453 عیسوی میں وفات پا گئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 57}.

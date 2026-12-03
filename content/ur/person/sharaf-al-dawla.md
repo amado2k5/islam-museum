@@ -2,10 +2,11 @@
 id: person/sharaf-al-dawla
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sharaf-al-dawla.md}
 ---
-## خلاصہ
-رکن الدولہ کے بیٹے۔ سیوطی بتاتے ہیں کہ انہوں نے سنہ 376ھ میں اپنے بھائی صمصام الدولہ پر چڑھائی کی، ان پر غالب آئے، ان کی آنکھوں میں سلائی پھیر دی، اور لشکر ان کی طرف مائل ہو گیا۔ {cite:tarikh-khulafa-minhaj-1434 p.631}
+## جائزہ
+ابن رکن الدولہ۔ السیوطی روایت کرتا ہے کہ 376 ہجری میں اس نے اپنے بھائی سمسام الدولہ کے خلاف مارچ کیا، اسے شکست دی، اندھا کر دیا، اور فوج نے اس کے سامنے سجدہ کیا {cite:tarikh-khulafa-minhaj-1434 p.631}.
 
 ## بغداد
-وہ بغداد آئے، تو طائع ان کی مبارکباد دینے کے لیے سوار ہو کر ان کے پاس گئے، انہیں سلطنت سونپی اور وہ روانہ ہو گئے۔ ان کا فرمان پڑھا گیا اور طائع اسے سن رہے تھے۔ سنہ 378ھ میں انہوں نے حکم دیا کہ سات سیاروں کی حرکت کا مشاہدہ کیا جائے، جیسا کہ مامون نے کیا تھا۔ وہ سنہ 379ھ میں فوت ہوئے اور اپنے بھائی ابو نصر کو جانشین بنایا۔ {cite:tarikh-khulafa-minhaj-1434 p.631}
+وہ بغداد آئے اور انہیں زمینوں پر مبارکباد دینے گئے۔ انہوں نے سلطنت کو حلف برداری دی اور پھر روانہ ہو گئے۔ انہوں نے تخت نشینی پڑھی جبکہ الطائی سنتے رہے۔ 378 ہجری میں، انہوں نے سات سیاروں کی نگرانی کا حکم دیا، جیسا کہ المأمون نے کیا تھا۔ وہ 379 ہجری میں وفات پا گئے اور خلافت اپنے بھائی ابو نصر کو دے دی {cite:tarikh-khulafa-minhaj-1434 p.631}.

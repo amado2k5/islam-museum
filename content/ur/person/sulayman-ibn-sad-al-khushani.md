@@ -2,8 +2,8 @@
 id: person/sulayman-ibn-sad-al-khushani
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sulayman-ibn-sad-al-khushani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sulayman-ibn-sad-al-khushani.md}
 ---
 ## جائزہ
 سلیمان بن سعد الخاشانی عبد الملک بن مروان کے دور میں اردن کے ایک عہدیدار تھے۔ البلذوری کا ذکر ہے کہ عبدالملک نے 81 ہجری میں انہیں یونانی سے شامی رجسٹر منتقل کرنے کا حکم دیا، اور وہ [[event/arabization-of-syrian-diwan|شامی رجسٹری کی عربائزیشن]] {cite:futuh-buldan-maarif-1407}.

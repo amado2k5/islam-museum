@@ -2,13 +2,14 @@
 id: person/sebastian-i-portugal
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sebastian-i-portugal.md}
 ---
 ## خلاصہ
-پرتگال کا وہ بادشاہ جو وادی المخازن میں ہلاک ہوا {cite:dawlat-uthmaniyya-salabi p. 260-267}۔
+پرتگال کا بادشاہ جو وادی اسٹورز میں فوت ہوا {cite:dawlat-uthmaniyya-salabi p. 260-267}.
 
-## جمعیت
-اس نے المتوکل کی مغرب کے ساحل دینے کی پیشکش قبول کی اور ہزار جہازوں میں ہسپانوی، پرتگالی، اطالوی اور جرمنوں کی لاکھوں فوج — تخمینہ اسی ہزار سے ایک لاکھ پچیس ہزار — جمع کی؛ صلابی کے بقول وہ مقدس جنگ چاہتا تھا تاکہ یورپ کے بادشاہوں میں اس کا نام بلند ہو {cite:dawlat-uthmaniyya-salabi p. 260-261}۔
+## اجتماع
+اس سے پہلے کہ المتوکل نے مراکش کے ساحلوں کا جائزہ لینے کی پیشکش کی تاکہ اپنے چچا کو نکال سکے اور ہسپانوی، پرتگال، اطالوی اور جرمنوں سے ہزاروں جہازوں پر جمع کرے—جو اسی سے ایک سو سے پچیس ہزار کے درمیان تھے—جمع کریں، جو غیر فعال کے مطابق ایک مقدس جنگ لڑنے کے خواہاں تھے تاکہ یورپ کے بادشاہوں میں اپنا نام بلند کریں {cite:dawlat-uthmaniyya-salabi p. 260-261}.
 
-## انجام
-عبد الملک کے چیلنج بھرے خط کا جواب اس نے سرداروں کی رائے کے خلاف تاخیر سے دیا اور 30 جمادی الثانی 986ھ/4 اگست 1578ء کو میدان میں مارا گیا؛ پرتگال کا ستارہ ڈوبا جیسا کہ اس کے مورخ لوئیس ماریہ نوحہ کرتا ہے {cite:dawlat-uthmaniyya-salabi p. 262-267}۔
+## اختتام
+انہوں نے عبد الملک کے طنزیہ خط کا جواب اپنے کمانڈروں کی نصیحت کے خلاف دیر سے دیا، اور 30 جمادا دوم 986/4 اگست 1578 کو میدان میں مارے گئے؛ پرتگالی ستارہ ڈوب گیا، جیسا کہ اس کے مورخ لوئس ڈی مینیزیس نے افسوس کا اظہار کیا {cite:dawlat-uthmaniyya-salabi p. 262-267}.
