@@ -2,15 +2,15 @@
 id: concept/aghlajun
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/aghlajun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/aghlajun.md}
 ---
 
 ## Alam dan Pilihan
-Kayu yang diimpor dari India dan Barat, dengan kekerasan, tetesan, dan aroma yang menyenangkan, serta kulit yang dicat dengan berbagai warna {cite:canon-ibn-sina-print-v1 p.356}.
+Kayu yang dibawa dari India dan tanah Barat. Keras, berbintik, dan beraroma menyenangkan, dengan kulit kayu seperti kulit yang ditandai dengan berbagai warna {cite:canon-ibn-sina-print-v1 p.356}.
 
 ## Temperamen dan Tindakan
-Teks tersebut tidak menyebutkan pencetakan di tempat ini {cite:canon-ibn-sina-print-v1 p.356}.
+Klip ini belum memberikan karakter pada hal itu pada tahap ini. {cite:canon-ibn-sina-print-v1 p.356}.
 
 ## Manfaat oleh Anggota
-Untuk hiasan: jika dikunyah atau dibilas saat dimasak, rasanya menyenangkan, dan dapat menghasilkan partikel yang tersebar di tubuh untuk menyenangkan aromanya. Digunakan untuk dupa sebagai pengganti kandar {cite:canon-ibn-sina-print-v1 p.356}. Dan dalam organ makanan: jika diminum dari akar dalam jumlah tertentu, ini mencegah viskositas lambung dan memberikan manfaat bagi nyeri hati {cite:canon-ibn-sina-print-v1 p.356}. Di bagian saluran pencernaan: minumnya bermanfaat untuk tukak lambung dan kolik, seperti yang dibuktikan oleh Dioscorides {cite:canon-ibn-sina-print-v1 p.356}.
+Dekorasi: Dikunyah atau digunakan sebagai obat kumur dalam pemanis rebus dan napas; dapat diubah menjadi bubuk yang disemprotkan pada tubuh untuk aromanya, dan digunakan dalam dupa sebagai pengganti kemenyan {cite:canon-ibn-sina-print-v1 p.356}. Perut: dosis yang dihitung dari akar, mencegah viskositas lambung dan membantu mengurangi nyeri hati {cite:canon-ibn-sina-print-v1 p.356}. Organ buang: meminumnya membantu dengan tukak lambung dan keluhan; buku ini mengatakan Dioscorides membuktikan hal ini {cite:canon-ibn-sina-print-v1 p.356}.

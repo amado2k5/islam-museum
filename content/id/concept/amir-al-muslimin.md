@@ -2,12 +2,12 @@
 id: concept/amir-al-muslimin
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/amir-al-muslimin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/amir-al-muslimin.md}
 ---
 
 ## Asal Usul
-Awalnya Almoravid mengadopsi gelar 'Panglima Muslim' untuk membedakannya dari 'Panglima Orang Beriman,' yang dipegang oleh negara-negara merdeka. Mereka mengakui kedaulatan Abbasiyah dan tidak ingin merebut gelar kekhalifahan, sehingga mereka mendirikan sesuatu yang menyerupai kekhalifahan tambahan dengan gelar khusus mereka sendiri. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
+Almoravid adalah yang pertama mengambil gelar Emir Muslim, berbeda dengan Amir al-Mu'minin yang dipegang oleh dinasti-dinasti independen. Mereka mengakui kedaulatan Abbasiyah dan tidak ingin mengadopsi gelar Khalifah; oleh karena itu, mereka mendirikan semacam kekhalifahan tambahan yang diberikan gelar sendiri. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
 
 ## Penggunaan selanjutnya
-Setelah itu, pangeran Afrika dan Andalusia memegang salah satu dari dua gelar tersebut, tergantung apakah mereka menginginkan kekhalifahan merdeka atau mengakui kedaulatan seseorang. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
+Kemudian, para pangeran Afrika dan Spanyol memegang gelar atau lainnya, tergantung apakah mereka mencari suksesi independen atau mengakui suatu bentuk kedaulatan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}

@@ -2,8 +2,8 @@
 id: concept/allah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/allah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/allah.md}
 ---
 
 ## Ikhtisar
@@ -92,3 +92,11 @@ Sufisme bukanlah pencarian rasional melainkan pengalaman spiritual, kehidupan be
 Iman para Sufi awal sangat mirip dengan iman 'pendahulu yang benar,' sebuah pilihan daripada klasifikasi kronologis, yang berasal dari Ibn Taymiyyah, Wahhabisme, dan Salafisme modern. Arus Sufi Ansari menolak sofistik-fi dan mencoba menafsirkan sifat-sifat Tuhan, sambil percaya kepada Allah Yang Maha Kuasa, yang hanya menampakkan diri-Nya di luar 'Nama-Nama Terindah'-Nya. Sikap batin orang mukmin adalah penyerahan jiwa yang lengkap dan percaya diri kepada Tuhan, hakim yang adil dan penolong tertinggi. Inilah, seperti yang diakhiri artikel ini, yang dibawa seorang Muslim dalam hatinya saat mengucapkan nama 'Allah.' Setiap era menghasilkan penelitian teologi baru, dan dapat mendirikan ilmu teologi baru yang meninjau kembali isu-isu dalam terang filsafat modern, namun dengan kembalinya yang hidup kepada satu Allah yang hidup, Tuhan segala alam dan Penguasa Hari Penghakiman. {cite:encyclopaedia-of-islam-2 vol. 1 p. 436}
 
 Daftar pustaka menyebutkan karya-karya Islam yang dikutip dalam artikel tersebut (Al-Bukhari, Muslim, Al-Ash'ari, Ibn Sina, Ibn Hazm, Al-Juwayni, Al-Ghazali, Ibn Rushd, Al-Razi, Ibn Taymiyyah, Al-Taftazani, Al-Jurjani, Al-Sanusi, Al-Bijuri, Muhammad Abduh), serta studi Barat seperti Vincent, Horton, Baines, MacDonald, Gardy, Anati, dan lainnya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 436}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu ini mendefinisikan nama "Allah" sebagai Tuhan yang benar-benar disembah, dengan kasih, harapan, dan ketakutan, dan bahwa Dia adalah nama yang mencakup semua makna Nama-nama Terindah dan semua sifat-Nya. Kartu ini mengutip Ibn Taymiyyah, Ibn al-Qayyim, dan Ibn Sa'di mengenai maknanya, menggambarkannya sebagai salah satu nama yang disepakati secara bulat {cite:islamenc 104/1543}.
+
+Nama ini disebutkan di antara tempat-tempat nama dalam Al-Qur'an: [[passage/quran-3-2|3:2]]، [[passage/quran-20-8|20:8]]، [[passage/quran-112-1|112:1]] {cite:islamenc 104/1543}.
+
+## Dalam Ensiklopedia Konten Islam: Kartu Lain
+Dalam kartu identitas lain yang ditujukan kepada non-Muslim, ensiklopedia menyatakan bahwa Allah adalah Pencipta Agung, Tuhan segala alam, yang menciptakan dan mengatur segalanya, dan bahwa Dia adalah Allah sejati yang harus dipercaya dan disembah oleh seluruh ciptaan saja, dan bahwa Dia adalah Yang Maha Esa tanpa pasangan, transendensi di atas segala kekurangan, dan bahwa mengenal-Nya adalah dasar agama dan dasar petunjuk. Ini adalah bagian dari wacana advokasi ensiklopedia dengan suara sendiri, bukan pernyataan museum sendiri, dan museum belum menambahkan presentasi independen tentang subjek ini dari sumber akademik. {cite:islamenc 115/35780}

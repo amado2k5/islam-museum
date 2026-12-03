@@ -2,15 +2,15 @@
 id: concept/al-falij-wa-al-istirkha
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/al-falij-wa-al-istirkha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/al-falij-wa-al-istirkha.md}
 ---
 
-## Penggunaan dan spesifikasi istilah
-Kelumpuhan dapat dikatakan secara mutlak, atau dapat dikatakan dengan cara yang spesifik dan terverifikasi; sedangkan untuk kata kelumpuhan dalam doktrin absolut, ini dapat menunjukkan relaksasi, sedangkan kelumpuhan spesifik adalah relaksasi umum satu sisi tubuh dalam panjang {cite:canon-ibn-sina-print-v2 p.136}
+## Firman itu mutlak dan spesifik
+Kata 'fleej' dapat dikatakan dalam arti absolut dan spesifik: kata 'fleej' dalam penggunaan absolut dapat berarti relaksasi, sedangkan makna spesifiknya adalah relaksasi umum di satu sisi tubuh secara longitudinal {cite:canon-ibn-sina-print-v2 p.136}
 
-## Bagian khusus
-Sebagian ditemukan di bagian awal leher, dengan wajah dan kepala tetap utuh, dan sebagian lagi membentang di seluruh sayatan dari kepala hingga kaki; bahasa Arab merujuk pada 'falaj' dalam arti ini, karena 'falaj' dalam bahasa mereka dapat merujuk pada belahan atau belahan {cite:canon-ibn-sina-print-v2 p.136}
+## Semacam dua jenis tipe
+Tipe yang dimulai dari sisi di leher, di mana wajah dan kepala tetap utuh, dan tipe yang membentang di seluruh sisi dari kepala hingga kaki; bahasa Arab menyebut arti ini sebagai 'al-falij,' karena 'al-falaj' dalam bahasa mereka mungkin berarti setengah, yaitu setengah {cite:canon-ibn-sina-print-v2 p.136}
 
-## Ketajaman goresan dan kekecilannya
-Jika stroke memengaruhi organ kepala, jika tidak tertutup, itu akan menjadi stroke; mungkin terbatas pada satu jari {cite:canon-ibn-sina-print-v2 p.136}
+## Keterbatasan dengan stroke, dan kekecilannya
+Jika phleg mengambil organ kepala, jika itu umum bagi organ tersebut, itu akan menjadi stroke; beberapa di antaranya hanya terbatas pada satu jari {cite:canon-ibn-sina-print-v2 p.136}

@@ -2,20 +2,20 @@
 id: concept/amd
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/amd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/amd.md}
 ---
 ## Ringkasan
-Dalam bahasa, 'intentional' berarti tindakan yang disengaja, dan padaannya adalah kesalahan, yaitu tindakan yang dilakukan secara tidak sengaja {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814}.
+Dalam kamus, amd adalah tujuan dan maksud dari sesuatu; sebaliknya adalah error (khata), yaitu kata kerja yang dilakukan tanpa tujuan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814}.
 
 ## Dalam doa dan puasa
-Sengaja mengabaikan pilar doa, berbicara di dalamnya, atau makan dianggap tidak sah, dan orang yang berpuasa dengan sengaja memutus puasa dengan makan, minum, dan berhubungan seks secara bulat {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815}.
+Pengabaian sengaja terhadap pilar doa, atau berbicara atau makan di atasnya, membatalkan doa tersebut; namun, makan, minum, atau berhubungan seks dengan sengaja memutuskan puasa secara konsensus {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815}.
 
-## Dalam kejahatan berat, murtad, dan perceraian
-Pembunuhan yang disengaja dilarang secara bulat, dan ada perbedaan pendapat mengenai penerimaan pertobatan pembunuh {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815}. Siapa pun yang sengaja mengucapkan ketidakpercayaan telah murtad, dan jika ia sengaja bercerai, hal itu terjadi {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816}.
+## Pembunuhan, murtad, dan perceraian
+Pembunuhan sengaja dilarang berdasarkan kesepakatan; penerimaan atas pertobatan pembunuh diperdebatkan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815}. Ekspresi ketidakpercayaan yang disengaja adalah murtad, dan perceraian yang disengaja terjadi {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816}.
 
-## Berbohong kepada nabi dan melanggar sumpah
-Berbohong dengan sengaja tentang Nabi adalah salah satu dosa besar, dan sumpah yang dikuburkan termasuk dosa besar, dan sengaja melanggar sumpah dibagi menjadi lima aturan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817}.
+## Berbohong tentang nabi dan perjanjian
+Berbohong dengan sengaja tentang Nabi adalah salah satu dosa terbesar; sumpah palsu adalah dosa besar; sengaja melanggar sumpah termasuk dalam lima keputusan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817}.
 
 ## Lokasi Pencarian
-Putusan sumpah diperiksa dalam 'Iman,' murtad dalam 'murtad,' dan pembalasan dalam 'Qisas' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817}.
+Perpecahan dibahas dalam 'Al-Ayyam,' murtad dalam 'Kepuasan,' dan balas dendam dalam 'cerita' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817}.
