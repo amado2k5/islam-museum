@@ -2,12 +2,13 @@
 id: person/sabuq-qara-khan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sabuq-qara-khan.md}
 ---
-## خلاصہ
-سبق قراخان کاشغر کے ترک بادشاہ تھے، اور ترکستان کے ترک بادشاہوں میں سب سے پہلے اسلام قبول کرنے والے تھے، ان کا نام عبدالملک بھی تھا، جیسا کہ ابن خلدون بیان کرتے ہیں {cite:tarikh-ibn-khaldun-ibar}.
+## جائزہ
+صبوق قارہ خان کاشغر میں ترکوں کے حکمران تھے اور ترکستان کے پہلے بادشاہ تھے جنہوں نے اسلام قبول کیا۔ ابن خلدون کے مطابق انہیں عبد الملک کہا جاتا تھا {cite:tarikh-ibn-khaldun-ibar}.
 
-## ان کی سلطنت
-ترکستان ان کے قبضے میں تھا، جس کا دارالحکومت کاشغر تھا، اور ساغون اور خیمو اور وہ علاقے جو چین سے متصل بیابان تک پھیلے ہوئے تھے، وہ بھی انہی کے زیرِ نگیں تھے۔ وہ اور ان کی نسل سامانیوں کی اطاعت کرتے تھے اور جنگوں میں ان سے مدد طلب کرتے تھے {cite:tarikh-ibn-khaldun-ibar}.
+## اس کی سلطنت
+ترکستان اس کے زیر حکمرانی تھا، جس کا دارالحکومت کاشغر تھا، ساتھ ہی ساجون، خومو اور ان سے منسلک زمینیں، حتیٰ کہ چین کے قریب صحرا بھی۔ وہ اور اس کی نسلیں سامانیوں کی اطاعت کرتے اور انہیں اپنی جنگوں میں مدعو کرتے تھے {cite:tarikh-ibn-khaldun-ibar}.
 
-ڈیٹا انہیں [[polity/qarakhanid-dynasty|قراخانی ریاست]] سے جوڑتا ہے، جہاں وہ حاکم تھے، اور انہیں ترکستان کے پہلے مسلمان بادشاہوں میں شمار کرتا ہے۔
+ریکارڈز اسے منسلک کرتے ہیں [[polity/qarakhanid-dynasty|کاراخانید ریاست]] اس کے حکمرانوں میں سے ایک کے طور پر، اور انہیں ترکستان کا پہلا مسلم بادشاہ قرار دیا گیا۔

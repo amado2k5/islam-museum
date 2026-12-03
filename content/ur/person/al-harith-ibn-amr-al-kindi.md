@@ -2,16 +2,17 @@
 id: person/al-harith-ibn-amr-al-kindi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-harith-ibn-amr-al-kindi.md}
 ---
-## خلاصہ
-الحارث بن عمرو بن حجر الکندی، [[group/kinda|کندہ]] سے، جنھیں قباذ بن فیروز نے [[place/al-hira|حیرہ]] کا حاکم بنایا، [[person/al-mundhir-ibn-ma-al-sama|منذر بن ماء السماء]] کو معزول کرنے کے بعد، کیونکہ انھوں نے قباذ کی مزدکی مذہب کی دعوت قبول کر لی تھی۔ {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}
+## جائزہ
+الحارث ابن عمرو ابن حجر الکندی، سے [[group/kinda|کچھ حد تک]]، جس نے قباد ابن فیروز کو مقرر کیا [[place/al-hira|الجھن]] رہائی کے بعد [[person/al-mundhir-ibn-ma-al-sama|المنذر بن معالسامہ]]، کیونکہ المنذر نے قباد کی مزدکی عقیدے کی دعوت کو مسترد کر دیا۔ {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}
 
-## معزولی اور فرار
-قباذ کے بعد [[person/khosrow-i-anushirvan|کسریٰ انوشیروان]] آئے، جو اس مذہب کو سخت ناپسند کرتے تھے، تو انھوں نے [[person/mazdak|مزدک]] اور ان کے مذہب کے بہت سے پیروکاروں کو قتل کر دیا، اور منذر کو حیرہ کی حکومت پر بحال کیا، اور الحارث بن عمرو کو تلاش کیا، مگر وہ بچ نکلے اور بنو کلب کی طرف چلے گئے، اور وہیں رہے یہاں تک کہ وفات پائی۔ {cite:mubarakpuri-raheeq p.26}
+## برطرفی اور فرار
+خلف قباد [[person/khosrow-i-anushirvan|خسرو انوشیروان]]، جو اس عقیدے سے سخت نفرت کرتا تھا۔ اسے قتل کر دیا گیا [[person/mazdak|مزداق]] ان میں سے بہت سے لوگ جنہوں نے ان کے عقیدے کو اپنایا تھا، بحال کر دیے گئے، لہٰذا المنذر کو الحیرہ کی حکومت میں بحال کر دیا گیا۔ انہوں نے الحارث ابن عمرو کی تلاش کی، لیکن وہ بنو کلب کی زمینوں کی طرف فرار ہو گئے اور اپنی موت تک وہاں رہے۔ {cite:mubarakpuri-raheeq p.26}
 
-## جو یہاں مذکور نہیں
-نجد میں کندہ کی بادشاہت اور بنو اسد کے ساتھ الحارث کا معاملہ، جن کا الرحیق اس مقام پر ذکر نہیں کرتی۔
+## یہاں کیا بات نہیں کی گئی
+یہاں مہر بند رخ میں نجد میں کینیڈا کی بادشاہت کا ذکر نہیں ہے، اور نہ ہی الحارث کا بنو الاسد سے کوئی تعلق ہے۔
 
-## چھوٹے زائرین کے لیے
-الحارث الکندی نے فارس کے بادشاہ کے حکم سے حیرہ پر تھوڑی مدت حکومت کی، پھر بادشاہ بدلا تو وہ بھاگ گئے۔
+## نوجوان زائرین کے لیے
+الحارث الکندی نے فارس کے بادشاہ کے حکم پر مختصر مدت کے لیے الحیرہ پر حکومت کی، پھر بادشاہ کی تبدیلی پر فرار ہو گیا۔

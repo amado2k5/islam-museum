@@ -2,9 +2,21 @@
 id: place/jabal-al-zur
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ["Devin subagent (prose-gaps place-21), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-21)", model: "Devin", run: devin-place-21, source: "al-Baladhuri, Futuh al-Buldan (Mu'assasat al-Ma'arif 1407/1987 ed.), printed p. 555" }
 ---
-## Overview
-Mount al-Zur is a mountain in the land of the Dawar, in the districts of Kabul. The sources report that Abd al-Rahman ibn Samura besieged its people in it, and they made peace with him. He entered al-Zur, which was an idol of gold with two rubies for eyes, cut off its hand and took the two rubies. He told its keeper that he wanted to show him that it neither harms nor benefits. {cite:futuh-buldan-maarif-1407}
 
-An additional source is needed: no specific page is given in the data.
+## Summary
+Jabal al-Zur is a mountain in the Dawar country toward Kabul; there Ibn Samura bottled up its folk, made peace with them, and entered upon al-Zur — an idol of gold whose eyes were two rubies — cut off its hand and took the two rubies.
+
+## Location and context
+It appears in Futuh al-Buldan among the eastern conquest reports; the record places it in the Dawar country near Kabul and notes the speech Ibn Samura made at the idol.
+
+## In the texts
+Al-Baladhuri writes: "he besieged them in Jabal al-Zur" "then made peace with them; those with him of the Muslims were eight thousand, and each man of them got four thousand" "and he entered upon al-Zur, which is an idol of gold whose eyes are two rubies, and he cut off its hand and took the two rubies" {cite:futuh-buldan-maarif-1407 p. 555}.
+
+## Curatorial notes
+- Source read: Futuh al-Buldan, Mu'assasat al-Ma'arif 1407/1987 edition, OCR text of the scan; the page number is printed.
+- The conqueror is "Ibn Samura" in the dossier fact and "Abd al-Rahman ibn Samura al-Dawar" in the record; the record's coordinates come from a later gazetteer pass near Safwa/Qatif, not Kabul — an internal inconsistency in the record needing review.
+- His saying at the idol — "I only wished to let you know it neither harms nor benefits" — appears in the record summary but not in this read excerpt.

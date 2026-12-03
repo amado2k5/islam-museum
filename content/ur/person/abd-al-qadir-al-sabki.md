@@ -2,11 +2,16 @@
 id: person/abd-al-qadir-al-sabki
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abd-al-qadir-al-sabki.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abd-al-qadir-al-sabki.md}
 ---
-## جائزہ
-عبدالقادر السبکی مصر سے، المجدوب؛ الکواکب کہتے ہیں کہ وہ اس سے متاثر ہوئے، پھر اپنی زندگی کے آخری سالوں میں ہوش میں آئے اور ہر روز دعا کرنے اور مکمل انگوٹھی مکمل کرنے لگے جب کہ وحی اور بصیرتیں باقی تھیں—ایک زندہ کشتی جو وہ پانی کے پار لے جاتے تھے جب نیل بھر جاتا تھا۔ {cite:shadharat-dhahab p. 326-327}
 
-## ان کی خدمات
-وہ بیواؤں کی خدمت کرتا، ان کی ضروریات خریدتا اور جو کچھ بھی خریدتا وہ ایک پیالے میں ڈالتا — تیل، تل کا تیل، شہد، دبا ہوا کھجور اور اسی طرح — پھر ہر ایک کو بغیر مکس کیے وہ چیز دیتا جو اس کی ضرورت تھی؛ اب وہ فوجیوں کے کپڑے پہنتا، پھر وطن کے بیٹوں کے کپڑے، پھر غریبوں کے کپڑے، اور ان لوگوں کو ڈانٹتا جو اس پر ظلم کرتے تھے۔ وہ دوسرے جمادا میں فوت ہوا۔ {cite:shadharat-dhahab p. 326-327}
+## خلاصہ
+عبدالقادر السبک المصری المجذب، مصر سے، جس کا ذکر ابن العماد نے سال 960 ہجری کے واقعات میں کیا۔ {cite:shadharat-dhahab vol. 10 p. 471}
+
+ابن العماد 'الکواکب' سے نقل کرتے ہیں کہ وہ اپنی زندگی کے آخری سالوں میں اپنی طرف مائل ہوئے اور پھر ہوش میں آئے، اور ہر روز نماز پڑھنے اور تلاوت کرنے لگے، جبکہ ان کی حالت بے نقاب رہی۔ {cite:shadharat-dhahab vol. 10 p. 471}
+
+## بیواؤں کے لیے ان کی خدمات اور ان کے حالات
+وہ مزید کہتے ہیں کہ انہیں دریائے نیل کی وفاداری کے دنوں میں پانی پر اپنے گدھے پر سوار ہوتے دیکھا گیا تھا۔ {cite:shadharat-dhahab vol. 10 p. 471} وہ بیواؤں کی خدمت کرتا اور ان کی ضروریات خریدتا، جو کچھ بھی خریدتا وہ ایک ہی برتن میں تیل، شربت، شہد، دہی اور دیگر اشیاء رکھتا تھا، پھر ہر ایک کو اس کی ضروریات بغیر مکس کیے پورا کرتا۔ {cite:shadharat-dhahab vol. 10 p. 471} کبھی وہ فوجیوں کی وردی پہنتے، کبھی خود اعتمادی، اور کبھی غریب لوگوں کی وردی۔ {cite:shadharat-dhahab vol. 10 p. 471}
+
+وہ کہتے ہیں کہ وہ ان لوگوں پر تنقید کرتے تھے جو ان پر تنقید کرتے تھے، اور یہ 'الکواکب' کے بیان سے لیا گیا ہے جیسا کہ ابن العماد نے بیان کیا، اور میوزیم کا فیصلہ ان کے پاس نہیں ہوتا۔ وہ جمادہ الآخرہ میں وفات پا گئے۔ {cite:shadharat-dhahab vol. 10 p. 471}

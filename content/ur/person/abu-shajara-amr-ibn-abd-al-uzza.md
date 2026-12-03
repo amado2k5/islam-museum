@@ -2,16 +2,17 @@
 id: person/abu-shajara-amr-ibn-abd-al-uzza
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-shajara-amr-ibn-abd-al-uzza.md}
 ---
-## خلاصہ
-ابو شجرہ عمرو بن عبد العزہ سلمی، بنی سلیم کے شاعر اور جنگجو، اور [[person/al-khansa|خنساء]] کے بیٹے۔ {cite:futuh-buldan-maarif-1407 p.136}
+## جائزہ
+ابو شجرہ عمرو ابن عبدالعزہ السلمی، جو بنی سلیم کے شاعر اور نائٹ تھے، اور بیٹے [[person/al-khansa|الخانسا]]. {cite:futuh-buldan-maarif-1407 p.136}
 
-## ارتداد کی جنگوں میں
-بلاذری بیان کرتے ہیں کہ وہ بنی سلیم کے ایک لشکر کے سردار تھے، جو جوِ قراقر میں تھا، اور کہا گیا ہے کہ نقرہ میں۔ انہوں نے [[person/khalid-ibn-al-walid|خالد بن ولید]] سے [[event/ridda-wars|ارتداد]] کے دوران جنگ کی۔ مسلمانوں میں سے ایک شخص قتل ہوا، پھر ان کا لشکر منتشر ہو گیا۔ {cite:futuh-buldan-maarif-1407 p.136}
+## اطمینان کی جنگوں میں
+البلدھوری کہتے ہیں کہ انہوں نے جاؤ قرقر میں بنی سلیم سے ایک فوج کی قیادت کی اور لڑائی کی [[person/khalid-ibn-al-walid|خالد ابن الولید]] میں [[event/ridda-wars|رضا]]. ایک مسلمان مارا گیا، پھر ان کی فوجیں منتشر ہو گئیں۔ {cite:futuh-buldan-maarif-1407 p.136}
 
-## اسلام کے بعد
-پھر وہ مسلمان ہوئے اور [[person/umar-ibn-al-khattab|عمر بن خطاب]] کے پاس آئے، جب وہ مسکینوں کو عطا دے رہے تھے، تو انہوں نے عطا مانگی۔ عمر نے ان سے کہا کہ کیا تم وہ نہیں جس نے خالد کے لشکر کے بعد اپنے نقصان پر شعر کہا تھا اور امید رکھی تھی کہ بعد میں آباد ہو جاؤ گے؟ اور انہوں نے ان کو درّے سے مارا۔ انہوں نے جواب دیا: اے امیر المؤمنین، اسلام نے وہ سب مٹا دیا۔ {cite:futuh-buldan-maarif-1407 p.136}
+## ان کی تبدیلی کے بعد
+پھر انہوں نے اسلام قبول کیا اور [[person/umar-ibn-al-khattab|عمر ابن الخطاب]] جب وہ غریبوں کو دے رہے تھے تو انہوں نے ان سے تحفہ مانگا۔ عمر نے ان سے کہا: "کیا تم نے نہیں کہا: 'خالد کی فوج کی ہوا مجھے لگی ہے اور میں اس کے بعد جینا چاہتا ہوں'؟" انہوں نے کوڑے سے مارا۔ انہوں نے جواب دیا: "اسلام نے یہ مٹا دیا ہے، اے ایمان والوں کے رہنما۔" {cite:futuh-buldan-maarif-1407 p.136}
 
-## نوٹ
-ڈیٹا میں ان کا سالِ وفات درج نہیں؛ اس کے لیے اضافی ماخذ درکار ہے۔
+## محققین کے لیے نوٹس
+- ڈیٹا میں اس کی موت کا سال درج نہیں ہے؛ ایک دوسرا ذریعہ درکار ہے۔

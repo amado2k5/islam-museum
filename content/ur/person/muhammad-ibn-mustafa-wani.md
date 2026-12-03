@@ -2,16 +2,17 @@
 id: person/muhammad-ibn-mustafa-wani
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/muhammad-ibn-mustafa-wani.md}
 ---
 ## جائزہ
-محمد بن مصطفیٰ واني، جو وان قولی کے نام سے معروف ہیں، روم یعنی عثمانی علاقوں کے حنفی فقیہ تھے۔ ترجمہ ان کی وفات ۱۰۰۰ھ برابر ۱۵۹۲ء بتاتا ہے اور سالِ ولادت نہیں دیتا {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}۔
+محمد ابن مصطفی اللنی، جنہیں وان قیلی کے نام سے جانا جاتا ہے، عثمانی علاقوں میں رومیوں کے ایک حنفی فقیہ تھے۔ اس اندراج میں ان کی وفات کو سال 1000 ہجری ⁦(1592 عیسوی کے برابر ہے)⁩ قرار دیا گیا ہے اور اس میں سال پیدائش کا ذکر نہیں کیا گیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}.
 
-## سیرت
-انہوں نے اپنے ملک میں تدریس اور قضا کے منصب سنبھالے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}۔
+## کیریئر
+انہوں نے اپنے آبائی شہر میں تدریسی اور جج کے عہدے سنبھالے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}.
 
 ## تصانیف
-ان کی عربی تصانیف ہیں جن میں سے زرکلی ذکر کرتے ہیں: اثبات المسموعات، مخطوط؛ درر الحکام فی شرح غرر الاحکام پر تعلیقات، مخطوط، حنفی فقہ میں، جنہیں نقد الدرر کہا جاتا ہے؛ اور ذکر اور صلاۃ الرغائب کی کراہت پر ایک رسالہ، مخطوط {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}۔ انہوں نے جوہری کی الصحاح اور غزالی کی کیمیائے سعادت کا ترکی میں ترجمہ کیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}۔
+انہوں نے عربی میں تصانیف لکھیں، جن میں مخطوطے میں الزرعکلی 'اتبعہ المروح' کا نام؛ موتی کے بارے میں ایک کتاب 'مشرق میں حکمت، جو احکام سے ملتی جلتی ہے'، حنفی فقہ پر 'نقدس الدرار' نامی ہے؛ اور یادداشت اور مطلوب کی نماز کی ناپسندیدہ نوعیت پر ایک رسالہ، ایک مسودے میں {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}. ترکی میں ترجمہ شدہ کتاب 'الصیحہ برائے کنیزوں اور خوشی کی مقدار' از الغزالی {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}.
 
 ## وفات
-ان کی وفات ۱۰۰۰ھ برابر ۱۵۹۲ء میں ہوئی {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}۔
+وہ سال 1000 ہجری میں وفات پا گئے، جو 1592 عیسوی کے برابر ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}.

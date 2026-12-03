@@ -2,8 +2,8 @@
 id: concept/jihad
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/jihad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/jihad.md}
 ---
 
 ## خلاصہ
@@ -25,3 +25,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ## محاصرہ اور جنگ بندی
 
 اگر امام کسی قلعے کا محاصرہ کرے تو اسے اس وقت تک دفاع کرنا ہوگا جب تک اس کا خاندان ہتھیار نہ ڈال دے، یا وہ پیسے دے دیں یا کوئی نیک حکم قبول نہ کریں۔ مصالحت صرف ایک مخصوص مدت کے لیے جائز ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6612} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6613} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6623}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+یہ کارڈ جہاد کو اس طرح بیان کرتا ہے کہ وہ کافروں کے خلاف ہر ممکن کوشش کرے، چاہے اللہ کے دین میں داخل ہو کر اللہ کے کلام کو اعلیٰ بنایا جائے، یا انہیں مسلمانوں اور ان کی زمینوں پر ظلم کرنے سے روکنا اور انہیں ایمان والوں میں شمار کرنا۔ {cite:islamenc 114/22401}

@@ -2,16 +2,18 @@
 id: person/kerbogha
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/kerbogha.md}
 ---
-## خلاصہ
-کربوقا سلجوقی امراء میں سے تھے اور موصل کے حاکم۔ {cite:tarikh-ibn-khaldun-ibar}.
+
+## جائزہ
+کربوقہ، سلجوق شہزادوں میں سے ایک اور موصل کا لارڈ۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## موصل
-انہوں نے اقسنقر اور بوزان کے بعد موصل پر قبضہ کیا، جب تتش نے ان دونوں کو حلب میں گرفتار کر لیا۔ {cite:tarikh-ibn-khaldun-ibar}.
+اس نے اسے اکسانقور اور بوزان کے بعد قبضے میں لیا، جب توتوش نے انہیں حلب میں گرفتار کیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## ان کی جنگیں
-ان کے اور [[person/sukman-ibn-artuq|سقمان بن ارتق]] کے درمیان فتنے اور جنگیں ہوئیں۔ ان میں سے ایک جنگ میں سقمان کے بیٹے یاقوتی کو انہوں نے قید کر لیا اور اسے ماردین کے قلعے میں قلعوں کے مالک مغنی کے پاس قید کر دیا۔ پھر وہ آمد کے محاصرے کے لیے روانہ ہوئے، تو سقمان نے ان سے سخت جنگ کی اور انہیں شکست دے دی۔ {cite:tarikh-ibn-khaldun-ibar}.
+ان کے درمیان تنازعات اور جنگیں پھوٹ پڑیں [[person/sukman-ibn-artuq|سکمان ابن ارتوق]]. ان حملوں میں سے ایک میں، یعقوب ابن سکمان کو گرفتار کر کے ماردین کے قلعے میں قید کر دیا گیا، جس میں گلوکار سید الحسن بھی شامل تھے۔ اس نے امید کا محاصرہ کیا، اس سے سخت لڑائی کی اور پھر اسے شکست دی۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## وفات
-ان کی وفات سنہ 495 ہجری میں ہوئی، اور ان کے بعد موصل کی حکومت موسیٰ ترکمانی کے پاس آئی۔ عیسوی تاریخِ وفات ہجری تاریخ سے اخذ کی گئی ہے۔ {cite:tarikh-ibn-khaldun-ibar}.
+وہ 495 ہجری میں وفات پا گئے، جس کے بعد موسیٰ الترکمان نے موصل پر قبضہ کر لیا۔ گریگورین تاریخ ہجری کیلنڈر سے ماخوذ ہے۔ {cite:tarikh-ibn-khaldun-ibar}

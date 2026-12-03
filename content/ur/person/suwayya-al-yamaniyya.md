@@ -2,12 +2,13 @@
 id: person/suwayya-al-yamaniyya
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/suwayya-al-yamaniyya.md}
 ---
 ## خلاصہ
-سویہ [[place/yemen|یمن]] کی ایک خاتون تھیں جنہیں [[person/ibn-al-jawzi|ابن الجوزی]] نے [[work/sifat-al-safwa|صفۃ الصفوہ]] میں یمن کی عابدات میں ذکر کیا ہے۔ {cite:sifat-al-safwa-tartusi-2012 p.415}
+وہ ایک عورت تھی [[place/yemen|يمن]] کون ہے [[person/ibn-al-jawzi|ابن الجوزی]] یمن میں مذہبی خواتین میں شامل [[work/sifat-al-safwa|اشرافیہ کی خصوصیات]]. {cite:sifat-al-safwa-tartusi-2012 p.415}
 
-## صفۃ الصفوہ میں
-وہ قریش کے بنو عامر کے ایک شخص ابو ہشام سے روایت کرتے ہیں کہ وہ ان کے ہاں آ کر ان کے ایک مکان میں ٹھہریں؛ رات کو ان کے رونے اور سسکیوں کی آواز آتی، تو انہوں نے اپنی باندی بھیجی جس نے انہیں قبلہ رخ کھڑے، آسمان کی طرف سر اٹھائے دیکھا۔ {cite:sifat-al-safwa-tartusi-2012 p.415}
-باندی نے انہیں اپنے رب سے مناجات کرتے سنا: اس نے «سویہ» کو مٹی سے پیدا کیا اور ایک حال سے دوسرے حال تک اپنی نعمتوں سے ڈھانپے رکھا، جبکہ وہ گناہوں سے اس کی ناراضی مول لیتی رہی؛ پھر وہ چیخیں اور گر پڑیں، اور صبح انہیں مردہ پایا گیا۔ {cite:sifat-al-safwa-tartusi-2012 p.415}
-محقق بتاتے ہیں کہ کحالہ نے انہیں اس کتاب سے «اعلام النساء» میں نقل کیا۔ {cite:sifat-al-safwa-tartusi-2012 p.415}
+## صفوی کی وضاحت میں
+ابو ہشام، جو بنی عامر کے قریش کے ایک شخص تھے، سے ذکر آتا ہے کہ وہ ان کے ایک گھر میں ٹھہریں؛ رات کو انہوں نے ان کے رونے اور ہانپنے کی آواز سنی، تو انہوں نے اپنی خادمہ کو بھیجا، جسے انہوں نے قبلہ کی طرف منہ کر کے آسمان کی طرف سر اٹھا کر کھڑا دیکھا۔ {cite:sifat-al-safwa-tartusi-2012 p.415}
+اس نے نوکرانی کو اپنے مالک سے مخاطب ہوتے سنا: اس نے مٹی سے ایک "ساوا" بنایا اور ایک ریاست سے دوسری ریاست تک اس پر برکتیں نازل کیں، جبکہ وہ اس کے گناہ گار کینہ کے سامنے آ گئی؛ پھر وہ چیخی اور گر گئی، اور صبح انہیں مردہ پایا۔ {cite:sifat-al-safwa-tartusi-2012 p.415}
+ایڈیٹر نوٹ کرتی ہے کہ کہلا نے اسے اس کتاب سے *خواتین کی دنیا* میں لے جایا۔ {cite:sifat-al-safwa-tartusi-2012 p.415}

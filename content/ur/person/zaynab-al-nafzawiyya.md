@@ -2,8 +2,8 @@
 id: person/zaynab-al-nafzawiyya
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/zaynab-al-nafzawiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/zaynab-al-nafzawiyya.md}
 ---
 ## جائزہ
 زینب بنت اسحاق النفزاویہ، جو اپنی خوبصورتی اور قیادت کے لیے مشہور تھیں، یہاں تک کہ کہا جاتا تھا کہ ان سے معاملات میں مشورہ کیا جاتا تھا {cite:tarikh-ibn-khaldun-ibar}.

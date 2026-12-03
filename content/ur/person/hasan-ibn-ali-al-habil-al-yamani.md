@@ -2,8 +2,8 @@
 id: person/hasan-ibn-ali-al-habil-al-yamani
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/hasan-ibn-ali-al-habil-al-yamani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/hasan-ibn-ali-al-habil-al-yamani.md}
 ---
 ## جائزہ
 حسن بن علی بن جابر الحبیل الیمانی صنعا کے شاعر تھے، جہاں وہ پیدا ہوئے اور وفات پائے۔ الزرقالی انہیں زیدی شاعر قرار دیتے ہیں، کیونکہ زیدی مکتب فکر سنی اکثریت سے مختلف ہے، اور اس کا ذکر ان کی پیدائش 1048 عیسوی، 1638 عیسوی اور وفات 1079 عیسوی، 1668 عیسوی میں ہے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}.

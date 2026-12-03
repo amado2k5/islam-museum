@@ -2,8 +2,8 @@
 id: concept/asma-al-awwal
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/asma-al-awwal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-awwal.md}
 ---
 
 ## خلاصہ
@@ -14,3 +14,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## سنت میں
 انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}. ان ناولوں میں سے جن میں یہ نام شامل ہے: [[passage/muwatta-1-174|1.174]].
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں نام 'پہلا' اس نام کے طور پر بیان کیا گیا ہے جس کے سامنے اس سے پہلے کچھ نہیں ہے، اور اس میں ابن تیمیہ، بیٹے القیم اور سعدی کا حوالہ دیا گیا ہے، جس میں کہا گیا ہے کہ یہ اللہ تعالیٰ کے معروف ناموں میں شامل ہے، حالانکہ زیادہ تر لوگ جو خوبصورت ناموں کے بارے میں لکھتے ہیں، اس کا ذکر کرتے ہیں {cite:islamenc 104/1581}.

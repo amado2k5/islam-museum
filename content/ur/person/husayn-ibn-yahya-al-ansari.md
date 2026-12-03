@@ -2,14 +2,15 @@
 id: person/husayn-ibn-yahya-al-ansari
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/husayn-ibn-yahya-al-ansari.md}
 ---
 
-## خلاصہ
-حسین بن یحیی الانصاری سرقسطہ کے والی تھے۔ وہ [[event/paderborn-pact-160|پیڈربورن معاہدے]] میں شریک ہوئے۔ {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}
+## جائزہ
+حسین بن یحییٰ الانصاری، گورنر زاراگوزا۔ شرکت کی [[event/paderborn-pact-160|پیڈربورن چارٹر]]. {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}
 
 ## سازش
-ایک سو ستاون ہجری میں انہوں نے سلیمان بن یقظان الاعرابی، جو برشلونہ اور جیرونڈہ کے والی تھے، اور عبد الرحمن بن حبیب الصقلبی کے ساتھ مل کر [[person/abd-al-rahman-al-dakhil|عبد الرحمن الداخل]] کو معزول کرنے کی سازش کی۔ طقوش کے مطابق خلیفہ مہدی نے انہیں حوصلہ دیا تھا، اور انہوں نے شارلمین سے رابطے کے منصوبے پر اتفاق کیا۔ {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}
+157 ہجری میں، انہوں نے سلیمان ابن یعقوب العرابی، جو بارسلونا اور جیرونا کے حکمران تھے، اور عبدالرحمن ابن حبیب السقلابی کے ساتھ مل کر انہیں تخت سے ہٹانے کی سازش کی [[person/abd-al-rahman-al-dakhil|عبدالرحمن النقش]]. تقوش کا ذکر ہے کہ خلیفہ المہدی نے ان کی حوصلہ افزائی کی اور شارلی مین سے رابطے کے منصوبے پر اتفاق کیا۔ {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}
 
 ## واپسی
-جب کیرولنجی فوجیں سرقسطہ کے سامنے جمع ہوئیں تو انہوں نے سازش پر عمل کرنے سے انکار کر دیا اور شہر کے دروازے کیرولنجی فوجوں کے سامنے بند کر دیے۔ طقوش کا خیال ہے کہ اس وقت سازش کرنے والوں کو اپنی غلطی کی سنگینی کا احساس ہو گیا تھا۔ {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}
+جب کارولنجین فوجیں زاراگوزا کے سامنے جمع ہوئیں، تو انہوں نے سازش جاری رکھنے سے انکار کر دیا اور شہر کے دروازے کارولنجین افواج کے لیے بند کر دیے۔ تاکوش کا ماننا ہے کہ سازشیوں نے اس وقت اپنی غلطی کی شدت کو سمجھ لیا تھا۔ {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}

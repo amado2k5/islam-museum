@@ -2,10 +2,11 @@
 id: person/ali-ibn-abi-jafar-al-alawi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ali-ibn-abi-jafar-al-alawi.md}
 ---
-## خلاصہ
-«علی بن ابی جعفر علوی» وہ شخص ہے جو کتاب میں [[person/muhammad-ibn-abd-al-malik-ibn-ghitrif-al-wadii|وادعی]] کی نظم کا جواب دیتا ہے {cite:sira-hadi-ila-al-haqq p.288}۔
+## جائزہ
+"علی ابن ابی جعفر الععلاو" وہ شخص ہے جو کتاب میں ایک نظم کا جواب دیتا ہے [[person/muhammad-ibn-abd-al-malik-ibn-ghitrif-al-wadii|وادی]] {cite:sira-hadi-ila-al-haqq p.288}.
 
 ## تفصیل
-ان کی نظم ص288 سے ص290 کے شروع تک ہے، جس میں گھر کی تصویر، حلم اور ادب کی طرف ان کا پلٹنا اور ہادی سے ان کی وابستگی ہے، اور کعب ہمدان کو دین اور فضل میں اپنا شریک کہا ہے {cite:sira-hadi-ila-al-haqq p.288} {cite:sira-hadi-ila-al-haqq p.289} {cite:sira-hadi-ila-al-haqq p.290}۔ انہیں «علوی» کہا گیا ہے یعنی علی کی اولاد میں سے، کتاب اس سے آگے نسب نہیں دیتی۔ باپ کی کنیت «ابو جعفر» کتاب میں [[person/abu-jafar-muhammad-ibn-ubaydallah-al-abbasi|محمد بن عبید اللہ]] کی کنیت ہے، اس لیے غالب گمان ہے کہ شاعر [[person/ali-ibn-muhammad-ibn-ubaydallah-al-abbasi|علی بن محمد بن عبید اللہ]] ہیں؛ مگر کتاب ابو جعفر کہلانے والے کے دو بیٹوں کا نام علی بتاتی ہے، اس لیے عجائب گھر دونوں اندراجات کو نہ جوڑتا ہے نہ اس کی نفی کرتا ہے۔ دیکھیں [[event/ali-ibn-abi-jafar-al-alawi-answers-the-poem-of-the-wadii-292|واقعہ]]۔
+ان کی نظم صفحہ 288 سے صفحہ 290 کے اوپر تک پھیلی ہوئی ہے، جس میں ان کی رہائش، برداشت اور شائستگی کی پابندی، رہنما کی پابندی اور حمدان میں کعب کو اپنے مذہب اور حق کے ساتھی کے طور پر مخاطب کیا گیا ہے۔ {cite:sira-hadi-ila-al-haqq p.288} {cite:sira-hadi-ila-al-haqq p.289} {cite:sira-hadi-ila-al-haqq p.290}. انہیں "العلوی علوی" کہا جاتا ہے، جو علی کی نسل سے تعلق رکھتے ہیں، اور کتاب میں کوئی مزید نسب فراہم نہیں کیا گیا۔ والد "ابو جعفر" کی کائنات شناسی کائنات ہے [[person/abu-jafar-muhammad-ibn-ubaydallah-al-abbasi|محمد بن عبیداللہ]] کتاب میں، اس لیے شاعر زیادہ امکان رکھتا ہے [[person/ali-ibn-muhammad-ibn-ubaydallah-al-abbasi|علی بن محمد بن عبیداللہ]]; تاہم، کتاب میں ابو جعفر نامی شخص سے دو بیٹوں، علی، کا ذکر ہے، اور میوزیم دونوں ریکارڈز کو آپس میں نہیں جوڑتا اور نہ ہی تعلق کو خارج کرتا ہے۔ دیکھیں [[event/ali-ibn-abi-jafar-al-alawi-answers-the-poem-of-the-wadii-292|ایونٹ]].

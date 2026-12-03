@@ -2,10 +2,12 @@
 id: person/muhammad-ibn-ali-al-azafi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/muhammad-ibn-ali-al-azafi.md}
 ---
-## خلاصہ
-محمد بن علی العزفی، سبتہ کے حاکم تھے جب سلطان ابو الحسن المرینی نے اسے فتح کیا۔ ابن خلدون کے مطابق سلطان نے انہیں مغرب کے بیڑوں کا سربراہ مقرر کیا جو سبتہ کی بندرگاہ پر جمع تھے، یعنی تقریباً سو کشتیاں، اور انہیں حکم دیا کہ زقاق میں نصرانیوں کے بیڑے کا مقابلہ کریں۔ کشتیاں آپس میں ٹکرائیں، مسلمان فتح یاب ہوئے، دشمن کا سردار جس کا نام «الملند» تھا مارا گیا، اور ان کی کشتیاں بندرگاہ کی طرف لے جائی گئیں۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## کردار
-اس اندراج کے ڈیٹا میں ہے کہ وہ واقعۂ الزقاق میں مسلمانوں کے بیڑوں کے قائد تھے (event/battle-of-the-strait-740)۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+محمد ابن علی العزافی، جو سلطان ابو الحسن المرینی کے قبضے کے وقت سیوٹا کے مالک تھے۔ ابن خلدون کے مطابق، سلطان نے اسے سیوٹا کی بندرگاہ پر جمع مغرب کے بیڑوں پر تعینات کیا، تقریبا سو جہازوں کے ساتھ، اور اسے آبنائے میں عیسائی بیڑے کا سامنا کرنے کا حکم دیا۔ جہاز جمع ہوئے، مسلمان فتح حاصل کیے، اور دشمن کمانڈر "المالند" مارا گیا، اور ان کے جہازوں کو بندرگاہ کی طرف لے جایا گیا۔ {cite:tarikh-ibn-khaldun-ibar}
+
+## راستہ
+ڈیٹا کے مطابق وہ المادق کی جنگ ⁦(الحدیث - 740)⁩ میں اسلامی بیڑوں کے کمانڈر تھے۔ {cite:tarikh-ibn-khaldun-ibar}

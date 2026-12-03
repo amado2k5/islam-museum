@@ -2,14 +2,15 @@
 id: concept/quraysh-clan-offices
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/quraysh-clan-offices.md}
 ---
-## خلاصہ
-سیوطی ابن اسحاق سے نقل کرتے ہیں کہ قریش کا کوئی بادشاہ نہ تھا جس کی طرف سارے امور لوٹتے۔ ہر قبیلے کے لیے اس کے سردار کی ایک عمومی ولایت تھی۔ {cite:tarikh-khulafa-minhaj-1434}
+## جائزہ
+السیوطی ابن اسحاق سے روایت کرتے ہیں کہ ان کے پاس کوئی بادشاہ نہیں تھا جس کے پاس تمام معاملات ہوں۔ ہر قبیلے کو اپنے رہنما پر عمومی اختیار حاصل تھا۔ {cite:tarikh-khulafa-minhaj-1434}
 
-## ولایتیں
-بنو ہاشم میں سقایہ اور رفادہ تھے، اور ان کا مطلب یہ تھا کہ کوئی ان کے کھانے اور پانی کے سوا نہ کھائے نہ پیے۔ {cite:tarikh-khulafa-minhaj-1434}
+## دفاتر
+بنی ہاشم میں پانی اور خوراک کی فراہمی شامل تھی، یعنی کوئی بھی اپنے کھانے اور پینے کے سوا نہیں کھاتا یا پیتا تھا۔ {cite:tarikh-khulafa-minhaj-1434}
 
-اور بنو عبدالدار میں حجابت، لواء اور ندوہ تھے۔ یعنی کوئی بیت میں ان کی اجازت کے بغیر داخل نہ ہو، اور جب قریش جنگ کا جھنڈا باندھتے تو وہ انہی بنو عبدالدار کے ہاتھ سے باندھا جاتا، اور جب وہ کسی معاملے میں اکٹھے ہوتے تو ابرام یا نقض کے لیے صرف دار الندوہ میں جمع ہوتے۔ {cite:tarikh-khulafa-minhaj-1434}
+بنی عبد الدار میں خادم خادم، جھنڈا اور اجتماع کا گھر شامل تھے۔ یعنی کوئی بھی ان کی اجازت کے بغیر گھر میں داخل نہیں ہوتا تھا؛ جب قریش فوجی جھنڈا باندھتا تو بنی عبد الدار اسے ان سے باندھ دیتا؛ اور جب وہ کسی معاملے کے لیے جمع ہوتے، چاہے اس کی تصدیق کریں یا تردید کریں، تو وہ صرف اجتماع کے گھر میں جمع ہوتے۔ {cite:tarikh-khulafa-minhaj-1434}
 
-اور ابو بکر کے پاس جاہلیت میں دیت اور تاوان کا معاملہ تھا۔ {cite:tarikh-khulafa-minhaj-1434}
+ابو بکر قبل از اسلام دور میں خون کے پیسے اور جرمانے کے ذمہ دار تھے۔ {cite:tarikh-khulafa-minhaj-1434}

@@ -2,13 +2,14 @@
 id: person/sultan-ibn-saif-ii
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sultan-ibn-saif-ii.md}
 ---
 ## جائزہ
-سلطان ثانی بن سیف بن سلطان بن سیف بن مالک یعربی عمان کے اباضی یعربی ائمہ میں پانچویں تھے۔ زرکلی ان کی وفات 1131ھ بمطابق 1719ء بتاتے ہیں اور ولادت کا سال نہیں دیتے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}۔
+سلطان دوم بن سیف بن سلطان بن سیف بن ملک الیعروبی عمان کے جیکوبائٹ اماموں میں پانچویں تھے۔ الزرکالی کا ذکر ہے کہ وہ 1131 ہجری، 1719 عیسوی میں وفات پا گئے اور اس کا کوئی سال پیدائش نہیں ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}.
 
-## ان کی امامت
-اپنے والد کی وفات کے بعد 1123ھ میں رستاق میں ان کی بیعت ہوئی اور ان کا اقتدار مضبوط ہوا؛ انہوں نے خشکی اور سمندر دونوں میں جنگ کی {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}۔ ان کے اور عجمیوں کے درمیان لڑائیاں ہوئیں جن میں انہیں فتح ملی، اور انہوں نے بحرین، لاک، جیسا کہ مطبوعہ ہے، اور ہرمز پر قبضہ کیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}۔
+## ان کی قوم
+انہیں اپنے والد کی وفات کے بعد 1123 ہجری میں رستاق میں وفاداری کا حلف اٹھایا گیا، اور ان کی اتھارٹی میں اضافہ ہوا؛ انہوں نے زمین اور سمندر دونوں میں جنگ کی {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}. ان کے اور فارسیوں کے درمیان جنگیں چھڑ گئیں، جن میں وہ کامیاب ہوئے، اور انہوں نے بحرین، لک ⁦(جیسا کہ عام طور پر جانا جاتا ہے)⁩ اور ہرمز پر قبضہ کر لیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}.
 
-## حصنِ حزم کی تعمیر اور وفات
-انہوں نے حزم کا قلعہ بنایا اور اس میں منتقل ہو گئے؛ ان کے دن پرامن گزرے اور وہ وفات تک وہیں رہے، اور حزم کے قلعے ہی میں فوت ہوئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}۔
+## مضبوطی کا قلعہ اور اس کی موت
+انہوں نے الحزم قلعہ تعمیر کیا اور وہاں منتقل ہو گئے؛ ان کے دن پرامن تھے اور وہ وہیں رہے یہاں تک کہ الحازم قلعے میں وفات پا گئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}.

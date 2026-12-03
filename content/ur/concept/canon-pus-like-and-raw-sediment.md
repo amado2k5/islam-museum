@@ -2,13 +2,14 @@
 id: concept/canon-pus-like-and-raw-sediment
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/canon-pus-like-and-raw-sediment.md}
 ---
 ## خلاصہ
-ابن سینا کہتے ہیں کہ پیپ نما تلچھٹ پھٹے ہوئے زخم، خصوصاً پیشاب کے اعضا میں، کی علامت ہے، اور اسے خام سے بدبو، پہلے ورم ہونے اور اجزا کے آسانی سے جمع و منتشر ہونے سے الگ کرتے ہیں۔ {cite:canon-ibn-sina-print-v1 p.195}۔
+ابن سنہ کہتے ہیں کہ پیپ نما ذخائر خاص طور پر پیشاب کے اعضاء میں پھٹتے ہیں، اور اس کی نشاندہی بدبو، پہلے سوجن اور آسانی سے تحلیل ہونے والے حصوں سے ہوتی ہے۔ {cite:canon-ibn-sina-print-v1 p.195}.
 
 ## پیپ نما
-پیپ نما تلچھٹ پھٹے ہوئے زخم، خصوصاً پیشاب کے اعضا میں، پر دلالت کرتی ہے، خاص طور پر جب ساتھ اچھی بیٹھی ہوئی تلچھٹ بھی ہو۔ اس میں سے کچھ پانی میں خوب مل جاتی ہے اور کچھ الگ رہتی ہے۔ {cite:canon-ibn-sina-print-v1 p.195}۔
+پیپ نما تہہ دھماکہ خیز زخم ظاہر کرتے ہیں، خاص طور پر پیشاب کے اعضاء میں، خاص طور پر جب قابل تعریف مستحکم باقیات کے ساتھ ہوں۔ کچھ آبی حصے کے ساتھ اچھی طرح ملتے ہیں، جبکہ کچھ الگ ہو جاتے ہیں۔ {cite:canon-ibn-sina-print-v1 p.195}.
 
-## خام سے فرق
-پیپ نما تلچھٹ بدبو اور ورم کی پہلی علامت کے ساتھ ہوتی ہے اور اس کے اجزا آسانی سے جمع اور منتشر ہوتے ہیں؛ جبکہ خام کدر اور گاڑھی ہوتی ہے، نہ آسانی سے جمع ہوتی ہے نہ منتشر۔ {cite:canon-ibn-sina-print-v1 p.195}۔
+## یہ خام مال سے کیسے مختلف ہے
+پیپ نما ذخائر بدبو دار اور پہلے سے سوجن کے نشان کے ساتھ آتے ہیں، اور ان کے حصے آسانی سے جمع ہو کر بکھر جاتے ہیں؛ خام ذخائر دھندلے اور موٹے ہوتے ہیں اور آسانی سے جمع یا منتشر نہیں ہوتے۔ {cite:canon-ibn-sina-print-v1 p.195}.

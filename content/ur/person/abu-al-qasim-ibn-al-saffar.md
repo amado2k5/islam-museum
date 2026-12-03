@@ -2,18 +2,12 @@
 id: person/abu-al-qasim-ibn-al-saffar
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
- review: published
-provenance:
- generated_by: "Claude Code (OCR-harvest worker I)"
- model: claude-opus-5-5
- run: ocr-harvest-2026-11-04
- source: "source/bibalex-azhar-astronomy-manuscripts-2006 scan pp. 14"
- translator_of: content/ar/person/abu-al-qasim-ibn-al-saffar.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-al-qasim-ibn-al-saffar.md}
 ---
 ## خلاصہ
-ابو القاسم احمد بن عبد اللہ بن عمر ابن الصفار اندلسی ریاضی دان، مہندس، ماہرِ فلکیات اور طبیب تھے، جنہوں نے قرطبہ میں مسلمہ المجریطی سے پڑھا، پھر دانیہ ہجرت کی اور وفات تک وہیں رہے؛ ہندسہ میں ایسی مہارت پائی کہ «المہندس» کہلائے، اور ستاروں کی حرکات کے مشاہدے کیے۔ {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 14}
+ابو القاسم احمد بن عبداللہ بن عمر بن الصفر الاندلسی ایک ریاضی دان، انجینئر، ماہر فلکیات اور طبیب تھے جنہوں نے قرطبہ میں مسالمہ المجریطی کی نگرانی میں تعلیم حاصل کی، پھر دینیہ منتقل ہو گئے اور اپنی وفات تک وہیں رہے؛ وہ جیومیٹری میں اس حد تک ماہر تھے کہ انہیں "جیومیٹری" کہا جاتا تھا، اور وہ ستاروں کی حرکات کا مشاہدہ کرتے تھے۔ {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 14}
 
 ## وفات اور تصانیف
-کتاب کے مطابق عربی مآخذ ان کی وفات 426ھ/1035ء بتاتے ہیں، اگرچہ کتاب لکھتی ہے کہ المقری انہیں بعد کی تاریخ میں زندہ ذکر کرتے ہیں، اور صاعد اندلسی نے «طبقات الامم» میں ان کا ترجمہ لکھا۔ {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 14} ان کی تصانیف میں سندہند کے طریقے پر ایک مختصر زیج اور «تحفۃ الطلاب فی العمل بالاسطرلاب» ہیں۔ {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 14}
+کتاب کے مطابق، عربی ذرائع ان کی وفات کا ذکر 426/1035 میں کرتے ہیں، اگرچہ وہ ظاہر کرتے ہیں کہ المقری نے بعد میں ان کا ذکر زندہ کیا، اور سعید الاندلسی نے انہیں *قوموں کی طبقہ* میں شامل کیا۔ {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 14} ان کے کاموں میں *انوسینڈ* نظام کے بارے میں مختصر *زیگ* اور *پہاڑی سلام' شامل ہیں، لیکن یہاں تک کہ ایسٹرولاب* بھی۔ {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 14}

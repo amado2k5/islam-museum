@@ -2,15 +2,17 @@
 id: person/ridwan-ibn-tutush
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ridwan-ibn-tutush.md}
 ---
-## خلاصہ
-رضوان بن تاج الدولہ [[person/tutush|تتش]] بن الپ ارسلان۔ اس کا بھائی [[person/duqaq-ibn-tutush|دقاق]] دمشق میں تھا، اور دونوں حکومت کے لیے آپس میں الجھ پڑے {cite:tarikh-ibn-khaldun-ibar}.
 
-## حلب کی حکومت
-ابن خلدون بیان کرتے ہیں کہ ان کے والد نے جنگ سے پہلے اپنے ساتھیوں کو اس کی اطاعت کی وصیت کی۔ جب تتش 488 ہجری میں ری کے مقام پر قتل ہوا تو خبر رضوان کو ہیت کے قریب ملی، جس پر وہ حلب واپس لوٹ آیا {cite:tarikh-ibn-khaldun-ibar}.
+## جائزہ
+رضوان ابن تاج الدولہ [[person/tutush|ٹوتوش]] ابن الپ ارسلان۔ ان کا بھائی [[person/duqaq-ibn-tutush|دستک]] دمشق میں، اور دونوں نے القاعدہ کی مخالفت کی {cite:tarikh-ibn-khaldun-ibar}.
 
-رات کے وقت جناح الدولہ حسن بن افتکین نے حلب کے قلعے میں بغاوت کی اور اپنا نعرہ بلند کیا، تو وہاں کے منبروں اور اس کے علاقوں میں اس کے نام کا خطبہ پڑھا گیا۔ ابن خلدون ذکر کرتے ہیں کہ اس نے اپنی ریاست کا انتظام اچھی طرح سنبھالا {cite:tarikh-ibn-khaldun-ibar}.
+## حلب کے گورنر
+ابن خلدون ذکر کرتا ہے کہ اس کے والد نے جنگ سے پہلے اپنے ساتھیوں کو رضوان کی اطاعت کرنے کا حکم دیا تھا۔ جب توتوش 488 ہجری میں رائے میں مارا گیا، تو خبر ہت میں رضوان تک پہنچی، اس لیے وہ حلب واپس چلا گیا {cite:tarikh-ibn-khaldun-ibar}.
 
-## نصیبین
-499 ہجری میں اس نے الالبی کے ساتھ مل کر نصیبین کا محاصرہ کیا {cite:tarikh-ibn-khaldun-ibar}.
+الحسن ابن افتاکین کے ریاستی ونگر رات کو حلب کے قلعے میں کھڑے ہوتے، اپنا نشان ظاہر کرتے، اور اس کے منبروں اور محلے میں انہیں خطبات دیتے۔ ابن خلدون ذکر کرتے ہیں کہ انہوں نے اپنی ریاست کو اچھی طرح سنبھالا {cite:tarikh-ibn-khaldun-ibar}.
+
+## نیسیبن
+اس نے 499 ہجری میں العلبی کے ساتھ نصیبن کا محاصرہ کیا {cite:tarikh-ibn-khaldun-ibar}.

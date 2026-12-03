@@ -2,7 +2,8 @@
 id: person/al-awwam-ibn-hawshab
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-awwam-ibn-hawshab.md}
 ---
 ## خلاصہ
-عوام بن حوشب بن یزید بن حارث، ابو عیسیٰ شیبانی ربعی واسطی، ثقہ، سنت کے پابند، پختہ اور نیک۔ انہوں نے ابراہیم بن عبدالرحمن سکسکی، ابراہیم نخعی، مجاہد وغیرہم سے روایت کی، اور ان سے ان کے بیٹے سلمہ، شعبہ، یزید بن ہارون اور محمد بن یزید نے روایت کی۔ احمد نے انہیں ثقہ ثقہ کہا، اور ابن معین، ابو زرعہ اور عجلی نے ثقہ کہا {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13760}۔ کتاب ان کی وفات 147 ہجری بتاتی ہے۔
+الاووام بن حوشاب بن یزید بن الحارث، ابو عیسیٰ الشیبانی الربیعی الواسطی، قابل اعتماد تھے، ایک مضبوط اور مضبوط روایت کے حامل تھے۔ انہوں نے ابراہیم بن عبدالرحمن السکسی، ابراہیم النخاعی، مجاہد اور دیگر سے روایت کی۔ ان کے بیٹے سلمہ، شباعہ، یزید ابن ہارون، محمد ابن یزید اور دیگر نے ان سے روایت کی۔ احمد نے کہا: قابل اعتماد، قابل اعتماد، اور ابن معین، ابو زورہ اور العجلی نے کہا: قابل اعتماد {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13760}. ان کی وفات کی تاریخ کتاب میں درج ہے ⁦(؟-147 ہجری)⁩۔

@@ -2,8 +2,8 @@
 id: person/surayj-ibn-yunus
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/surayj-ibn-yunus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/surayj-ibn-yunus.md}
 ---
 ## جائزہ
 سریج ابن یونس ابن ابراہیم، امام ابوالحارث المروازی، امام، نمونہ، اور حفظ کرنے والے ابو الحارث المروازی بغداد میں؛ انہوں نے اسماعیل بن جعفر، ہشیم ابن البشیر، عبد ابن عباد، یوسف بن المجشن، اور ان جیسے لوگوں سے روایت کی، جبکہ مسلمان اور بخاری ان سے نسائی، باقی بن مخلد، ابو الظورا، ابو القاسم البقاوی اور کئی دیگر کے واسطوں کے ذریعے ان سے روایت کرتے تھے۔ احمد ابن حنبل نے انہیں "نیک انسان" قرار دیا، اور ان کا صالح قصاب "قابل اعتماد اور دیندار" تھا۔ {cite:siyar-alam-nubala-ideas-house p.1771}

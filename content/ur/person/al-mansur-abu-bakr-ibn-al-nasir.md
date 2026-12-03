@@ -2,15 +2,16 @@
 id: person/al-mansur-abu-bakr-ibn-al-nasir
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-mansur-abu-bakr-ibn-al-nasir.md}
 ---
-## موجز
-مملوکی سلطان، ملک ناصر محمد بن قلاون کے بیٹے۔ {cite:tarikh-khulafa-minhaj-1434 p. 742}
+## جائزہ
+ایک مملوک سلطان، بادشاہ الناصر محمد ابن قلاون کے بیٹے۔ {cite:tarikh-khulafa-minhaj-1434 p. 742}
 
-## خلافت کی مجلس
-انہوں نے 741 ہجری میں ذوالحجہ کی گیارہ تاریخ، جمعرات کے دن ایک مجلس منعقد کی، جس میں انہوں نے خلیفہ ابراہیم، ولی عہد احمد اور قاضیوں کو طلب کیا، اور پوچھا کہ شرعاً خلافت کا کون حقدار ہے۔ {cite:tarikh-khulafa-minhaj-1434 p. 742}
+## خلافت کونسل
+انہوں نے جمعرات، گیارہ ذو الہجرہ 741 ہجری کو ایک مجلس منعقد کی اور احمد کے وارث ابراہیم اور ججز کی خلافت کا مطالبہ کیا۔ انہوں نے پوچھا: خلافت کا حق کون ہے؟ {cite:tarikh-khulafa-minhaj-1434 p. 742}
 
-ابن جماعہ نے کہا کہ مستکفی نے خلافت اپنے بیٹے احمد کے لیے وصیت کی تھی۔ چنانچہ ابراہیم کو معزول کیا گیا اور احمد کی بیعت ہوئی۔ {cite:tarikh-khulafa-minhaj-1434 p. 742}
+ابن الجماعة نے کہا کہ المستقفی نے خلافت اپنے بیٹے احمد کو وصیت کی تھی۔ ابراہیم کو معزول کر دیا گیا، اور احمد کو بیعت دی گئی۔ {cite:tarikh-khulafa-minhaj-1434 p. 742}
 
 ## محققین کے لیے نوٹس
-- ایک ہی ماخذ ہے، یعنی سیوطی کی «تاریخ الخلفاء»؛ ڈیٹا میں ان کی سلطنت کی مدت، پیدائش اور وفات کی تاریخ درج نہیں، اس لیے یہ اضافی ماخذ کی ضرورت رکھتی ہیں۔
+- واحد ماخذ السویوٹی کی "خلافت کی تاریخ" ہے۔ اعداد و شمار میں ان کے دور حکومت یا پیدائش و وفات کی تاریخوں کا ذکر نہیں ہے، جس کے لیے اضافی ماخذ کی ضرورت ہے۔

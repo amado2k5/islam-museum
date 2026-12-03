@@ -2,7 +2,8 @@
 id: concept/nukhama
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/nukhama.md}
 ---
 ## خلاصہ
-نخامہ سینے یا ناک سے نکلنے والا بلغم ہے۔ جمہور کے نزدیک سر یا سینے یا حلق کے آخری حصے سے آنے والا بلغم پاک ہے۔ مالکیہ اور حنابلہ کے نزدیک پاک ہے، اور مسجد میں تھوکنا منع ہے، اور اسے دفن کرنا چاہیے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15547} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15548} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15549}
+لسانیات میں، 'نخمہ' سے مراد وہ بلغم اور مادے ہیں جو خراٹے کے دوران کسی شخص کے سینے یا نتھنوں سے نکلتے ہیں۔ یہ بلغم سے چوڑا اور بلغم کے اخراج کی جگہ کے لحاظ سے زیادہ وسیع ہے۔ زیادہ تر فقہاء اسے سر، سینے یا دور حلق سے آنے پر پاک سمجھتے ہیں، لیکن معدے سے اوپر جانے والے مواد کے بارے میں وہ مختلف ہیں۔ شافعی اور ابو یوسف اسے ناپاک مانتے ہیں۔ مالکی، حنبلی اور حنفی مکتب اسے پاک مانتے ہیں، اور وہ دلیل دیتے ہیں کہ نبی نے نحل کو چادر کے نوک سے لیا۔ اسے نگلنا وضو کو باطل نہیں کرتا۔ اکثریت کے مطابق، مسجد میں ناک کا سیال پھینکنا ممنوع ہے، اور اگر اسے چٹائی سے ڈھانپ کر دیوار سے ہٹایا نہ جائے تو اسے دفن کرنا ضروری ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15547} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15548} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15549}

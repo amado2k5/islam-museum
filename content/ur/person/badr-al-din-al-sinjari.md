@@ -2,8 +2,8 @@
 id: person/badr-al-din-al-sinjari
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/badr-al-din-al-sinjari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/badr-al-din-al-sinjari.md}
 ---
 ## خلاصہ
 بدرالدین السنجری، قاضی قدت، اپنی سخاوت کے لیے باوقار اور سراہا جاتا تھا۔ وہ تیس سال پہلے بھی بعلبک اور اس سے آگے جج کے عہدے پر فائز رہے، پھر سنجار واپس آئے اور یہ عہدہ صالح بادشاہ نجم الدین پر خرچ کیا۔ {cite:shadharat-dhahab p. 544}

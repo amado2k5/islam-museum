@@ -2,14 +2,15 @@
 id: person/husayn-ibn-abd-al-rahman-al-ahdal
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/husayn-ibn-abd-al-rahman-al-ahdal.md}
 ---
 
-## خلاصہ
-حسین بن عبد الرحمن بن محمد الاہدل الحسینی، کنیت ابو عبد الرحمن، لقب بدر الدین۔ یمن کے مؤرخ اور عالم تھے۔ ان کے علم کی شہرت تھی اور لوگ درس کے لیے ان کے پاس آتے تھے۔ {cite:mawsuat-a3lam-ulama-adaba p.521}
+## جائزہ
+حسین ابن عبدالرحمن ابن محمد الاحضض الحسینی، ابو عبد الرحمن، جنہیں بدر الدین کے لقب سے جانا جاتا تھا۔ یمن کے علماء میں ایک مورخ اور عالم۔ وہ اپنے علم کے لیے مشہور تھے، اور لوگ ان کے پاس تعلیم کے لیے آتے تھے۔ {cite:mawsuat-a3lam-ulama-adaba p.521}
 
-## تصانیف
-تاریخ اور تراجم پر ان کی کتابیں ہیں، جن میں «تحفۃ الزمن فی تاریخ سادات الیمن» بھی شامل ہے۔ {cite:mawsuat-a3lam-ulama-adaba p.521}
+## ان کے کام
+انہوں نے تاریخ اور خود نوشت پر کتابیں لکھیں، جن میں "فتح الزمان فی سادات الیمن کی تاریخ" شامل ہے۔ {cite:mawsuat-a3lam-ulama-adaba p.521}
 
 ## تاریخیں
-ان کی پیدائش تقریباً سات سو اناسی ہجری میں اور وفات آٹھ سو پچپن ہجری میں ہوئی۔ انسائیکلوپیڈیا میں درج سال سات سو اناسی ہجری/تیرہ سو ستاسی عیسوی ہے، اور دونوں تاریخیں آپس میں نہیں ملتیں، اس لیے ہجری سال درج کیا گیا اور عیسوی سال اسی سے اخذ کیا گیا۔ {cite:mawsuat-a3lam-ulama-adaba p.521} یہ ایک ہی ماخذ ہے؛ اضافی ماخذ درکار ہے۔
+وہ تقریبا 779 ہجری میں پیدا ہوئے اور 855 ہجری میں وفات پائی۔ چھپی ہوئی انسائیکلوپیڈیا میں سال 779 ہجری / 1387 عیسوی کا ذکر ہے، اور دونوں تاریخیں میل نہیں کھاتیں، اس لیے ہجری سال درج کیا گیا اور گریگورین سال اسی سے نکلا۔ {cite:mawsuat-a3lam-ulama-adaba p.521} یہ ایک واحد ماخذ ہے؛ ایک اضافی ماخذ کی ضرورت ہے۔

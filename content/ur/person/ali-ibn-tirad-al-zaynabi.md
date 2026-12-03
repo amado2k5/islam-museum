@@ -2,8 +2,8 @@
 id: person/ali-ibn-tirad-al-zaynabi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ali-ibn-tirad-al-zaynabi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ali-ibn-tirad-al-zaynabi.md}
 ---
 ## خلاصہ
 عظیم وزیر ابو القاسم علی بن تیراد الزینبی؛ رہنما اور پیروکار کے وزیر، جنہوں نے اپنے چچا ابو نصر الزینبی اور ابو القاسم ابن البصری سے حدیث سنی — ایک شاندار اور معزز سرحد جس میں مکمل قد، گہری، بصیرت، دانا، ذہین اور جرات مند تھا۔ {cite:shadharat-dhahab p. 597}

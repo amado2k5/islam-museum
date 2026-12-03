@@ -2,16 +2,15 @@
 id: person/abd-al-majid-al-sivasi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abd-al-majid-al-sivasi.md}
 ---
-## جائزہ
-عبد المجید، لقب شمس الدین، بن محرم، یعنی ابو اللیث، بن محمد سیواسی، دولتِ عثمانیہ کے علما میں سے ایک واعظ تھے۔ ترجمہ ان کی ولادت 971ھ برابر 1564ء اور وفات 1049ھ برابر 1639ء بتاتا ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 150}۔
 
-## سیرت
-سلطان محمد ثالث نے انہیں سیواس سے آستانہ بلایا، اور وہ وہیں وعظ و ارشاد کے لیے رہے یہاں تک کہ وفات پائی {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 150}۔
+## جائزہ
+عبدالماجد، جسے شمس الدین، ابن محرم کے عرفی نام سے جانا جاتا ہے، ابو اللیث ہے، جو محمد السواسی کا بیٹا تھا، جو سلطنت عثمانیہ کے ایک مبلغ تھے۔ الزرکلی اپنی پیدائش 971 ہجری ⁦(1564 عیسوی)⁩ اور وفات کو 1049 ہجری ⁦(1639 عیسوی)⁩ کے مطابق بتاتے ہیں۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 150}
+
+## ان کی زندگی
+سلطان محمد سوم نے انہیں سیواس سے استنبول بلایا، جہاں وہ اپنی وفات تک تبلیغ اور رہنمائی کے لیے رہے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 150}
 
 ## تصانیف
-زرکلی لکھتے ہیں کہ ان کی تقریباً بیس کتابیں اور رسائل ہیں، کچھ عربی میں؛ ان میں رسالۃ السیواسی، عربی میں مخطوط، طوپ قاپی میں، تصوف کے بارے میں؛ اور عمدۃ المستعدین، صرف میں، عربی میں {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 150}۔
-
-## وفات
-ان کی وفات 1049ھ برابر 1639ء میں ہوئی {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 150}۔
+الزرکلی کہتے ہیں کہ انہوں نے تقریبا بیس کتابیں اور رسالے لکھے، جن میں سے کچھ عربی میں ہیں، جن میں طب قبو لائبریری میں تصوف پر عربی میں ایک مسودہ رسالہ بھی شامل ہے، جس کا عنوان نکالے گئے متن سے نکال دیا گیا تھا، اور صرف میں 'تیار شدہ اصول' عربی زبان میں ہے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 150}

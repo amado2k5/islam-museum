@@ -1,21 +1,24 @@
 ---
 id: concept/bidah
 lang: ur
-source_lang: en
-translators: ['Google Gemini (gemini.google.com, Task mode, model shown as Hydrogen, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Gemini in the browser, managed by Claude Code)', model: gemini (Hydrogen), run: gemini-ur-2026-11-19, source: content/en/concept/bidah.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/bidah.md}
 ---
 
-## مختصر
-اس اقتباس میں [[person/ibn-qayyim-al-jawziyya|ابن قیم الجوزیہ]] کا مؤقف ہے کہ قبروں پر بدعات ایک قدیم شرک کو زندہ کرتی ہیں، اور بدعت کرنے والا سمجھتا ہے کہ وہ انبیاء اور صالحین کی تعظیم کر رہا ہے جبکہ وہ ان کے طریقے کی مخالفت کر رہا ہوتا ہے {cite:ighathat-lahfan-muntakhab p.8} {cite:ighathat-lahfan-muntakhab p.13}۔
+## خلاصہ
+فیصلہ کرتا ہے [[person/ibn-qayyim-al-jawziyya|ابن قیم الجوزیہ]] 'ریلیف آف دی ڈیڈ' ٹیم میں کہا گیا ہے کہ قبروں پر کی گئی جدتیں قدیم کثیر الہٰی کو زندہ کرتی ہیں، اور موجد سمجھتا ہے کہ وہ انبیاء اور راستبازوں کی تمجید کرتا ہے، لیکن حقیقت میں وہ ان کی رہنمائی سے متصادم ہے۔ {cite:ighathat-lahfan-muntakhab p.8} {cite:ighathat-lahfan-muntakhab p.13}.
 
-## مصنف کا مؤقف
-وہ ایک فہرست پیش کرتے ہیں جس میں ان باتوں کا موازنہ کیا گیا ہے جن سے نبی نے قبروں پر منع فرمایا اور جو لوگ ان کے اپنے زمانے میں کرتے تھے: وہاں نماز پڑھنا، چراغ جلانا، قبروں پر مساجد بنانا، انہیں اونچا کرنا، ان پر لکھنا، اور انہیں عید گاہ بنانا {cite:ighathat-lahfan-muntakhab p.8}۔ وہ ان لوگوں کو جواب دیتے ہیں جو کہتے ہیں کہ قبرستان میں نماز اس کی ناپاکی کی وجہ سے ممنوع ہے: ممانعت اس شرک کی وجہ سے ہے جو وہاں نماز پڑھنے والے سے لاحق ہوتا ہے {cite:ighathat-lahfan-muntakhab p.4}۔
+## مصنف کا جدت کے بارے میں موقف
+مصنف نے قبروں کے بارے میں نبی کی ممانعت اور ان کے دور میں لوگوں کے کاموں کی تقابلی فہرست پیش کی ہے: ان پر نماز پڑھنا، چراغ جلانا، ان پر مساجد بنانا، انہیں بلند کرنا، ان پر لکھنا، اور انہیں تہوار بنانا {cite:ighathat-lahfan-muntakhab p.8}. مصنف ان لوگوں کا جواب دیتے ہیں جنہوں نے کہا کہ قبرستان میں نماز پڑھنے کی ممانعت اس کی ناپاکی کی وجہ سے ہے، اور اس کا ماننا ہے کہ یہ پابندی عبادت گزار پر اثر انداز ہونے والی کثرت کی وجہ سے ہے۔ {cite:ighathat-lahfan-muntakhab p.4}.
 
-## اقتباس میں دی گئی مثالیں
-- ابو سعید الخدری کی روایت کہ وہ اپنے زمانے میں پیدا کی گئی نئی باتوں پر روتے تھے {cite:ighathat-lahfan-muntakhab p.16} {cite:ighathat-lahfan-muntakhab p.17}۔
-- عمر بن خطاب کا اس درخت کو کٹوا دینا جس کے نیچے صحابہ نے بیعت کی تھی، تاکہ لوگ اس سے فتنے میں نہ پڑیں {cite:ighathat-lahfan-muntakhab p.16} {cite:ighathat-lahfan-muntakhab p.19}۔
-- ذات انواط کی حدیث، جب بعض صحابہ نے اپنے ہتھیار لٹکانے کے لیے ایک درخت کی درخواست کی، اور نبی نے فرمایا کہ یہ پہلی قوموں کا طریقہ تھا {cite:ighathat-lahfan-muntakhab p.16}۔
+## قومی ٹیم کی جانب سے ذکر کردہ مثالیں
+- ابو سعید الخدری کے رونے میں ان کے دور میں ہونے والے واقعات پر اثر {cite:ighathat-lahfan-muntakhab p.16} {cite:ighathat-lahfan-muntakhab p.17}.
+- عمر بن خطاب نے وہ درخت کاٹ دیا جس کے نیچے صحابہ بیعت کرتے تھے تاکہ لوگ اس سے متاثر نہ ہوں۔ {cite:ighathat-lahfan-muntakhab p.16} {cite:ighathat-lahfan-muntakhab p.19}.
+- اسی دھاگوں کی نشانی، جب کچھ صحابہ نے اپنے ہتھیار لٹکانے کے لیے درخت کی درخواست کی، نبی نے کہا کہ یہ ان سے پہلے والوں کی روایات ہیں {cite:ighathat-lahfan-muntakhab p.16}.
 
 ## قاری کے لیے
-یہ مصنف کے اپنے احکام ہیں، جنہیں ان کے مؤقف کے طور پر پیش کیا گیا ہے۔ علماء اور مکاتبِ فکر کے ہاں بدعت کی عمومی تعریف ابھی شامل نہیں کی گئی اور اس کے لیے الگ مآخذ درکار ہیں۔
+یہ مصنف کے فیصلے اور طریقہ کار ہیں، اور انہیں اس کے نام منسوب کیا گیا ہے۔ انہوں نے ابھی تک اسکولوں اور علماء میں جدت کی تعریف شامل نہیں کی، اور انہیں اپنے ذرائع کی ضرورت ہے۔
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+مذہب میں جدت کو بڑے گناہوں میں شمار کیا جاتا ہے، اور جدت کو مذہب میں ایک ایجاد شدہ طریقہ سمجھا جاتا ہے جو جواز کا مقابلہ کرتا ہے، اور اس کی پیروی کر کے خدا کی عبادت میں مبالغہ آرائی کرنا مقصود ہے۔ {cite:islamenc 114/22475}

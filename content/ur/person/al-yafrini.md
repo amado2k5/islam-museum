@@ -2,8 +2,8 @@
 id: person/al-yafrini
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-yafrini.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-yafrini.md}
 ---
 ## جائزہ
 ابو زکریا یحییٰ ابن علی ابن سلطان الیفرینی، جو فقہ، نحور دان اور ادبی عالم تھے، نے ابن حبیش کی مخالفت کی۔ وہ 641 ہجری میں پیدا ہوئے اور عربی زبان میں ماہر تھے؛ مشرق میں انہیں "پہاڑ القواعید" کہا جاتا تھا۔ {cite:nafh-tib-maqqari p.150-151}

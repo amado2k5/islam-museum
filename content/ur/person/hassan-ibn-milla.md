@@ -2,11 +2,12 @@
 id: person/hassan-ibn-milla
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/hassan-ibn-milla.md}
 ---
 
-## خلاصہ
-[[group/banu-dubayb|ضبیب]] کے ایک فرد، [[person/rifaa-ibn-zayd-al-judhami|رفاعہ بن زید]] جذامی کے رشتے دار۔ انہوں نے حملے سے پہلے [[person/dihya-al-kalbi|دحیہ کلبی]] کی صحبت اختیار کی، اور دحیہ نے انہیں ام الکتاب ⁦(سورۂ فاتحہ)⁩ سکھائی {cite:ibn-hisham-saqqa 4/261}۔ جب زید بن حارثہ کا لشکر اس قوم کے پاس اترا تو ضبیب کے سواروں کا ترجمان یہی تھے۔ ان کے قبیلے نے ایک دوسرے کو وصیت کی کہ ان کے بھائی انیف کی زبان کے خطرے کی وجہ سے ان کے سوا کوئی بات نہ کرے۔ انہوں نے زید سے کہا کہ ہم مسلمان لوگ ہیں، اور انہیں ام الکتاب پڑھ کر سنائی، تو زید نے ان سے ہاتھ روک لیا {cite:ibn-hisham-saqqa 4/262}۔ یہی وہ شخص تھے جو رفاعہ کے پاس گئے اور کہا: تم یہاں بکریوں کا دودھ دوہ رہے ہو، جبکہ جذام کی عورتیں قیدی بنی ہوئی ہیں، تو رفاعہ نبی کی طرف روانہ ہوئے {cite:ibn-hisham-saqqa 4/263}۔
+## نظرة عامة
+من [[group/banu-dubayb|دبيب]] العشيرة، أقارب [[person/rifaa-ibn-zayd-al-judhami|رفاع بن زيد]] من جودهام. رافقه [[person/dihya-al-kalbi|ضحية الكالبي]] قبل الغارة عليهم، وعلمته ديحي أم الكتاب. {cite:ibn-hisham-saqqa 4/261} عندما نزل جيش زيد بن حارثة على الشعب، كان المتحدث باسم فرسان الدبيب. اتفقوا فيما بينهم على ألا يتكلم أحد سواه خوفا من لسان أخيه عنيف. قال لزيد: "نحن شعب مسلم"، فتلاقى له أم الكتاب، فتراجع زيد عنهم. {cite:ibn-hisham-saqqa 4/262} وكان هو أيضا من ركب إلى رفاع وقال له: "أنت جالس تحلب الماعز بينما نساء يهوذا أسرى"، فركبت ريفعت إلى النبي. {cite:ibn-hisham-saqqa 4/263}
 
-## روایت کی علامات
-- «ابن ہشام کہتے ہیں: کہا جاتا ہے حیان بن ملہ» {cite:ibn-hisham-saqqa 4/261}
+## علامات الرواية
+- "قال ابن هشام: ويقال أيضا حيان بن ملا." {cite:ibn-hisham-saqqa 4/261}

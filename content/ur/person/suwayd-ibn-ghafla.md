@@ -2,12 +2,13 @@
 id: person/suwayd-ibn-ghafla
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/suwayd-ibn-ghafla.md}
 ---
-## خلاصہ
-سویڈ بن غفلہ تابعی تھے جو [[person/abu-musa-al-ashari|ابو موسیٰ اشعری]] کے ہم عصر تھے، اور ان کے ساتھ ان کی ایک روایت مسعودی کے ہاں مذکور ہے۔ {cite:muruj-al-dhahab p.683}
+## جائزہ
+السوید بن غفلہ، ایک خلیفہ جو ہم عصر تھے [[person/abu-musa-al-ashari|ابو موسیٰ الاشاراری]]. ان کی رپورٹ ان کے ساتھ اخبار المسعودی میں شائع ہوئی ہے {cite:muruj-al-dhahab p.683}.
 
-## ابو موسیٰ کی روایت
-مسعودی روایت کرتے ہیں کہ صفین سے پہلے ابو موسیٰ نے ان سے بیان کیا کہ یہ امت دو حکم مقرر کرے گی۔ سویڈ نے ان سے کہا کہ اگر تم وہ زمانہ پاؤ تو خبردار، ان دو حکموں میں سے ایک نہ بننا۔ {cite:muruj-al-dhahab p.683}
+## ابو موسیٰ رپورٹ
+المسعودی نے ذکر کیا کہ ابو موسیٰ نے دو دن پہلے انہیں بتایا تھا کہ یہ گروپ دو جج بھیجے گا۔ السویدی نے کہا: "اگر تم اس وقت کو دیکھنے کے لیے زندہ رہو تو دو ججوں میں سے ایک ہونے سے ہوشیار رہو۔" {cite:muruj-al-dhahab p.683}.
 
-پھر ابو موسیٰ اپنا کرتہ اتار دیتے اور کہتے کہ اللہ میرے لیے نہ آسمان میں چڑھنے کی راہ رکھے اور نہ زمین میں ٹھہرنے کی جگہ۔ بعد میں سویڈ کی ان سے ملاقات ہوئی تو انہوں نے ان کی وہ بات یاد دلائی، تو ابو موسیٰ نے کہا کہ اپنے رب سے عافیت مانگو۔ {cite:muruj-al-dhahab p.683}
+ابو موسیٰ اپنی قمیض اتارتے اور کہتے: "خدا نے مجھے جنت میں چڑھنے کی جگہ یا زمین پر نشست نہیں بنائی۔" پھر سویڈن نے دوبارہ ان سے ملاقات کی اور انہیں اس کی بات یاد دلائی، کہا: "اپنے رب سے بھلائی مانگو۔" {cite:muruj-al-dhahab p.683}.

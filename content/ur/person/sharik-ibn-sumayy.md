@@ -2,8 +2,8 @@
 id: person/sharik-ibn-sumayy
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sharik-ibn-sumayy.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sharik-ibn-sumayy.md}
 ---
 ## جائزہ
 بن سماوی نے ان میں حصہ لیا [[person/amr-ibn-al-as|عمر ابن العاص کے لوگ]] مصر کی فتح کے دوران۔ ابن عبد الحکم یزید ابن ابی حبیب سے ذکر کرتا ہے کہ عمرو نے اسے رومیوں کا پیچھا کرنے، انہیں گرفتار کرنے اور کم شرک نامی پہاڑی پر شکست دینے کے لیے بھیجا۔ {cite:futuh-misr-amir-1999 p. 108}

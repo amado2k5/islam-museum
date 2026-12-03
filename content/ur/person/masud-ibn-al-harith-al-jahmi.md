@@ -2,12 +2,12 @@
 id: person/masud-ibn-al-harith-al-jahmi
 lang: ur
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b62, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/147" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/masud-ibn-al-harith-al-jahmi.md}
 ---
 ## خلاصہ
-مسعود بن حارث جہمی عبادت گزار، محنتی اور پسندیدہ تھے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو نعیم]] نے «[[work/hilyat-al-awliya|حلیۃ الاولیاء]]» کی دسویں جلد میں ⁦(نمبر 512)⁩ صفحہ 147 پر ان کا ترجمہ لکھا ہے؛ چھپا ہوا نمبر 512 ہے، تسلسل میں 513۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147}
+مسعود بن الحارث الجهمی محنتی، محنتی اور معزز عبادت گزاروں میں شامل تھے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو ہاں]] وہ اسے والیم دس میں نوٹس دیتا ہے [[work/hilyat-al-awliya|العولیہ حلیات]]، پرنٹ نمبر 512، سیریل نمبر 513، صفحہ 147 پر۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147}
 
-## خواب میں ملاقات
-سلیمان بن موسیٰ ایک شخص سے نقل کرتے ہیں جس نے خواب میں مسعود بن حارث کو دیکھا، جو خالد کے بھائی تھے، اور ان سے پوچھا: تمہارے رب نے تمہارے ساتھ کیا کیا؟ انہوں نے کہا: اس نے مجھے قریب کیا اور اپنے قریب کر لیا، اور مجھ سے فرمایا: اے مسعود، تم دنیا کے راستوں میں بہت پھرے، اور میں تم سے راضی ہوں۔ سند کے بعض نام اسکین میں واضح نہیں، اس لیے یہاں درج نہیں کیے گئے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147}
+## خواب
+سلیمان بن موسیٰ ایک شخص کی روایت کرتے ہیں جس نے مسعود بن الحارث، خالد کے بھائی کو خواب میں دیکھا اور اس سے پوچھا: تمہارے رب نے تمہارے ساتھ کیا کیا؟ اس نے کہا: اس نے مجھے لایا اور اپنی طرف کھینچا، اور کہا: اے مسعود، میں کافی عرصے تک دنیا کے راستوں پر الجھا رہا اور تم سے مطمئن ہوں۔ زنجیر میں کچھ نام واضح نہیں ہوتے اور یہاں ذکر نہیں کیے گئے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147}

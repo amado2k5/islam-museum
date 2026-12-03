@@ -2,8 +2,8 @@
 id: concept/dhaqn-fiqh
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/dhaqn-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/dhaqn-fiqh.md}
 ---
 ## خلاصہ
 الفاظ میں، "ٹھوڑی" کی اصطلاح نچلے جبڑے کے ہڈی والے جوڑ کی طرف اشارہ کرتی ہے جس پر نیچے کے دانت اگتے ہیں؛ یہ پورے چہرے کے لیے استعمال ہوتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8422}

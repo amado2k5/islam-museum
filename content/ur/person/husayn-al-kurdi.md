@@ -2,14 +2,15 @@
 id: person/husayn-al-kurdi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/husayn-al-kurdi.md}
 ---
 
-## خلاصہ
-حسین الکردی مملوکی بحری بیڑے کے قائد تھے، جسے سلطان قانصوہ الغوری نے بحر عرب اور بحر ہند میں پرتگالی جارحیت کا جواب دینے کے لیے بھیجا تھا۔ {cite:dawlat-uthmaniyya-salabi p.195}
+## جائزہ
+حسین الکردی، مملوک بیڑے کے کمانڈر جنہیں سلطان قنصوح الغوری نے عرب سمندر اور بحر ہند میں پرتگالی جارحیت کو روکنے کے لیے بھیجا تھا۔ {cite:dawlat-uthmaniyya-salabi p.195}
 
-## مہم
-انہوں نے تیرہ جہازوں کی قیادت کی جن پر ڈیڑھ ہزار آدمی سوار تھے۔ وہ جزیرہ دیو اور پھر شاول پہنچے۔ نو سو چودہ ہجری یعنی پندرہ سو آٹھ عیسوی میں ان کا مقابلہ الونزو دی المیدا کی قیادت والے پرتگالی بیڑے سے ہوا، اور صلابی کے بیان کے مطابق فتح ان کے حصے میں آئی۔ {cite:dawlat-uthmaniyya-salabi p.195}
+## مشن
+انہوں نے تیرہ جہازوں کی کمان کی جن میں ایک ہزار پانچ سو آدمی سوار تھے۔ وہ دیو جزیرے تک پہنچے، پھر چاول تک۔ انہوں نے 914 ہجری / 1508 عیسوی میں لورینزو دے المیڈا کی قیادت میں پرتگالی بیڑے سے ملاقات کی، اور جیسا کہ ال-پاسیب نے ذکر کیا ہے، فتح ان کی تھی۔ {cite:dawlat-uthmaniyya-salabi p.195}
 
 ## دیو
-پرتگالیوں نے اپنی فوج مضبوط کی اور دوبارہ حملہ کیا، چنانچہ نو سو پندرہ ہجری یعنی پندرہ سو نو عیسوی میں دیو کی جنگ میں مملوکی بیڑا شکست کھا گیا۔ {cite:dawlat-uthmaniyya-salabi p.195}
+پرتگالیوں نے اپنی افواج کو مضبوط کیا اور دوبارہ حملہ کیا، اور 915 ہجری / 1509 عیسوی میں دیو کی جنگ میں مملوک بیڑے کو شکست دی۔ {cite:dawlat-uthmaniyya-salabi p.195}

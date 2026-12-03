@@ -2,13 +2,14 @@
 id: concept/canon-pulse-in-general
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/canon-pulse-in-general.md}
 ---
 ## خلاصہ
-کلی علامات کے بعد ابن سینا نبض کی پہلی جملہ کھولتے ہیں، جو انیس فصلوں پر مشتمل ہے، اور نبض کی تعریف، دھڑکن کے چار حصے اور اس کے ٹٹولنے کی جگہ بیان کرتے ہیں {cite:canon-ibn-sina-print-v1 p.168}۔
+عمومی حوالہ جات کے بعد، ابن سینا پہلے حصے کا آغاز نبض سے کرتے ہیں، جو انیس ابواب پر مشتمل ہے، نبض کی تعریف کرتا ہے، اور دھڑکن کے چار حصے اور وہ جگہ بتاتے ہیں جہاں اسے محسوس کیا جاتا ہے {cite:canon-ibn-sina-print-v1 p.168}.
 
 ## تعریف
-نبض روح کے برتنوں کی حرکت ہے جو پھیلنے اور سمٹنے سے بنی ہے، تاکہ روح کو ہوا سے ٹھنڈا کیا جائے۔ اس پر نظر کلی بھی ہو سکتی ہے اور ہر مرض کے لحاظ سے جزئی بھی؛ یہاں وہ نبض کے کلی قوانین پر بات کرتے ہیں اور جزئی قوانین کو بیماریوں تک موخر کرتے ہیں {cite:canon-ibn-sina-print-v1 p.168}۔
+نبض روح کے رگوں کی حرکت ہے جو پھیلاؤ اور سکڑاؤ پر مشتمل ہوتی ہے، جو ہوا کے ساتھ روح کو ٹھنڈا کرتی ہے۔ اسے عمومی طور پر یا ہر بیماری کے لیے مطالعہ کیا جا سکتا ہے؛ یہاں یہ نبض جاننے کے عمومی قوانین کو مخاطب کرتا ہے اور مخصوص بیماریوں کے قوانین کو تبدیل کرتا ہے {cite:canon-ibn-sina-print-v1 p.168}.
 
-## کیوں اہم ہے
-نبض اور پیشاب بدن کے احوال کی کلی علامات ہیں، اسی لیے ابن سینا علامات کے بعد ان کی طرف جاتے ہیں {cite:canon-ibn-sina-print-v1 p.168}۔
+## یہ کیوں اہم ہے
+نبض اور پیشاب جسمانی حالت کی عمومی علامات ہیں، اسی لیے سنی ان علامات کے بعد ان کی طرف رجوع کرتا ہے {cite:canon-ibn-sina-print-v1 p.168}.

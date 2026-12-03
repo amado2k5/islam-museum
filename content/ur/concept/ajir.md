@@ -2,7 +2,8 @@
 id: concept/ajir
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/ajir.md}
 ---
 ## خلاصہ
-اجیر وہ ہے جو اجرت پر کام کرے، اور شریعت نے حکم دیا ہے کہ اس کی اجرت پسینہ خشک ہونے سے پہلے دی جائے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1714}
+ملازم وہ ہوتا ہے جو اجرت پر کام کرتا ہے، اور اسلامی قانون نے حکم دیا ہے کہ اس کی تنخواہ اس کے پسینہ خشک ہونے سے پہلے دی جائے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1714} جب ملازم عمل کرنے کے قابل ہو اور معاہدے کی شرائط پوری کرے، فائدہ پہنچانے کے قابل ہو، اور کام جائز ہو، تو وہ اسے پورا کرنے کا پابند ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1714} اگر وہ نجی ملازم ہے تو اسے اپنے ملازم کے حوالے کرنا ہوگا اور اس مدت کے دوران دوسروں کے لیے کام کرنے سے گریز کرنا ہوگا، سوائے واجب نماز کے۔ اگر وہ مشترکہ ملازم ہے تو اسے کام اور فراہمی کرنی ہوگی اور اس کے لیے ادائیگی کا حق دار ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1714}

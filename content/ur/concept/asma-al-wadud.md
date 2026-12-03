@@ -2,8 +2,8 @@
 id: concept/asma-al-wadud
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/asma-al-wadud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-wadud.md}
 ---
 
 ## جائزہ
@@ -17,3 +17,8 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## لوگوں کی زندگیوں میں
 نیک لوگوں میں: ربیعت العدویہ کو ان کی دعاؤں کے لیے یاد کیا جاتا ہے جو صرف اللہ سے محبت کرتی ہیں، جس کی وجہ سے وہ روایت میں ایک خادم کی حیثیت رکھتی ہیں جو اپنے رب سے مخلص محبت کرتا ہے۔ {cite:khulasat-al-siyar}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں نام 'الودود' کو محبوب عاشق کے طور پر بیان کیا گیا ہے، جو اپنے انبیاء، رسولوں، اور پیروکاروں سے محبت کرتا ہے اور اسے محبت کرتا ہے۔ اس میں اس بارے میں البقاوی، القیم اور السعدی کے بیٹے سے اقتباس کیا گیا ہے اور کہا گیا ہے کہ وہ اللہ تعالیٰ کے مقررہ ناموں میں شامل ہیں، حالانکہ زیادہ تر لوگ جو سب سے خوبصورت ناموں کے بارے میں لکھتے ہیں، ان کا ذکر کرتے ہیں {cite:islamenc 104/1603}.
+
+قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-11-90|11:90]]، [[passage/quran-85-14|85:14]] {cite:islamenc 104/1603}.

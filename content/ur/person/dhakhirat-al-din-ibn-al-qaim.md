@@ -2,8 +2,8 @@
 id: person/dhakhirat-al-din-ibn-al-qaim
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/dhakhirat-al-din-ibn-al-qaim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/dhakhirat-al-din-ibn-al-qaim.md}
 ---
 ## خلاصہ
 ذیکر الدین، اس خلیفہ کے بیٹے تھے جنہوں نے عمراللہ کی قیادت کی؛ شعبان 440 ہجری میں، انہیں خلیفہ کے حکم سے ختنہ کیا گیا اور منبر میں ظہیر کے نام سے ذکر کیا گیا۔ {cite:muntazam-ibn-al-jawzi j.8 p.479}

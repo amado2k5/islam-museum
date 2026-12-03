@@ -2,10 +2,11 @@
 id: concept/canon-three-means-of-treatment
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/canon-three-means-of-treatment.md}
 ---
 ## خلاصہ
-ابن سینا چوتھا فن، جو کلی بیماریوں کے مطابق علاج کے طریقوں پر بتیس فصلوں میں ہے، علاج کے ایک عمومی باب سے شروع کرتے ہیں: علاج تین چیزوں سے مکمل ہوتا ہے، تدبیر اور غذا، دواؤں کا استعمال، اور ہاتھ کے اعمال {cite:canon-ibn-sina-print-v1 p.267}۔
+'اے ایئر' چوتھی آرٹ کا آغاز بیماریوں کے علاج کے طریقوں پر بتیس ابواب میں کرتا ہے، جس میں علاج کے عمومی باب شامل ہیں: علاج تین چیزوں سے مکمل ہوتا ہے: غذا اور غذائیت، منشیات کا استعمال، اور ہاتھ کا استعمال {cite:canon-ibn-sina-print-v1 p.267}.
 
-## تدبیر اور غذا
-تدبیر سے ان شمار کی ہوئی ضروری اسباب میں غور مراد ہے جو عادت کے مطابق جاری رہتے ہیں اور غذا انھی میں سے ہے۔ کیفیت کے لحاظ سے تدبیر کے احکام دواؤں کے احکام کے مطابق ہیں، مگر مقدار کے باب میں غذا کے اپنے احکام ہیں، کیونکہ غذا روکی بھی جاتی ہے، گھٹائی بھی جاتی ہے، معتدل بھی رکھی جاتی ہے اور بڑھائی بھی جاتی ہے {cite:canon-ibn-sina-print-v1 p.267}۔
+## خوراک اور خوراک
+نظام کا مطلب ہے عادت کے تناظر میں پیدا ہونے والی ضروری وجوہات پر توجہ دینا، اور خوراک ان قدرتی وجوہات میں سے ایک ہے۔ نظام کے معیار کے قواعد طب کے اصولوں کے مطابق ہیں، لیکن خوراک کے اپنے قواعد ہیں جن میں مقدار کے حوالے سے خوراک کو روکا جا سکتا ہے، کم کیا جا سکتا ہے، معتدل رکھا جا سکتا ہے، یا بڑھایا جا سکتا ہے {cite:canon-ibn-sina-print-v1 p.267}.

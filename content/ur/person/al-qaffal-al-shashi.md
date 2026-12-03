@@ -2,16 +2,17 @@
 id: person/al-qaffal-al-shashi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-qaffal-al-shashi.md}
 ---
-## خلاصہ
-ابو بکر محمد بن علی بن اسماعیل القفال الشاشی شافعی فقیہ تھے۔ انہوں نے [[person/ahmad-ibn-umar-ibn-surayj|ابن سریج]] سے تعلیم حاصل کی، وہ امام تھے اور ان کی بہت سی تصانیف ہیں۔ {cite:tabaqat-fuqaha-abbas-1981 p. 59}
+## نظرة عامة
+أبو بكر محمد بن علي بن إسماعيل الكافل الششي، فقيه شافي. درس على يد أبو العباس [[person/ahmad-ibn-umar-ibn-surayj|ابن سريج]]، وكان إماما له العديد من الأعمال. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
 
-## ان کا علم
-شیرازی ذکر کرتے ہیں کہ فقہاء میں سب سے پہلے انہوں نے اچھے جدل پر کتاب لکھی۔ ان کی اصولِ فقہ پر ایک کتاب ہے، اور ان کی «شرح الرسالہ» بھی ہے۔ ان ہی کے ذریعے ماوراء النہر میں شافعی فقہ پھیلی۔ {cite:tabaqat-fuqaha-abbas-1981 p. 59}
+## تعلمه
+يقول الشيرازي إنه كان أول فقهاء كتب جدلية دقيقة. لديه كتاب عن مبادئ الفقه و"تفسير على الرسالة". انتشرت فقه الشافعي منه إلى ما وراء النهر. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
 
 ## وفات
-شیرازی کہتے ہیں کہ ان کی وفات سنہ 336 ہجری میں ہوئی۔ ابن خلکان نے ان کی وفات کے بارے میں اختلاف نقل کیا ہے، ان میں سے ایک قول یہ ہے کہ وہ شاش میں سنہ 365 ہجری میں فوت ہوئے۔ {cite:tabaqat-fuqaha-abbas-1981 p. 59}
+يقول الشيرازي إنه توفي في 336 ه. يروي ابن خليكان اختلافا حول وفاته، بما في ذلك أنه توفي في الشاش عام 365 ه. {cite:tabaqat-fuqaha-abbas-1981 p. 59}
 
-## محققین کے لیے نوٹس
-- تاریخِ وفات میں اختلاف ہے اور اس کے لیے دوسرے ماخذ کی ضرورت ہے۔
+## ملاحظات للباحثين
+- سنة الوفاة محل نزاع وتحتاج إلى مصدر ثان.

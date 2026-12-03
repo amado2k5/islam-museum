@@ -2,13 +2,13 @@
 id: person/abd-al-wahhab-ibn-ibrahim
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abd-al-wahhab-ibn-ibrahim.md}
 ---
+## جائزہ
+عبدالوہاب بن ابراہیم الامام، امام الندیہ ابراہیم ابن محمد بن علی کے بیٹے۔ البلدھوری کہتے ہیں کہ المنصور نے انہیں 140 ہجری میں جزیرے اور اس کی سرحدوں کا گورنر مقرر کیا، ساتھ ہی [[person/hasan-ibn-qahtaba|الحسن بن قحطبہ]] اور خراسان پیپلز فورسز۔ {cite:futuh-buldan-maarif-1407}
 
-## خلاصہ
-عبدالوہاب بن ابراہیم، امام دعوت ابراہیم بن محمد بن علی کے بیٹے۔ بلاذری بیان کرتے ہیں کہ منصور نے 140 ہجری میں انھیں جزیرہ اور اس کی سرحدوں کا والی بنا کر بھیجا، اور ان کے ساتھ [[person/hasan-ibn-qahtaba|حسن بن قحطبہ]] خراسانی لشکر کے ساتھ تھے۔ {cite:futuh-buldan-maarif-1407}
+## ملاطیہ تعمیر کریں
+اس نے شام اور جزیرے کے لوگوں سے سپاہی جمع کیے یہاں تک کہ وہ ستر ہزار تک پہنچ گئے، اور مالاطیہ میں کیمپ لگایا تاکہ پورے ملک سے آئے مزدوروں کے ساتھ اسے تعمیر کرے۔ دیکھیں [[event/rebuilding-of-malatya|مالٹا کی تعمیر نو]]. {cite:futuh-buldan-maarif-1407}
 
-## ملطیہ کی تعمیر
-انھوں نے شام اور جزیرہ کے لشکر جمع کیے یہاں تک کہ وہ ستر ہزار تک پہنچ گئے، اور ملطیہ پر پڑاؤ ڈالا جسے وہ ہر شہر سے جمع کیے گئے کارکنوں کے ذریعے آباد کر رہے تھے۔ دیکھیں: [[event/rebuilding-of-malatya|ملطیہ کی دوبارہ تعمیر]]۔ {cite:futuh-buldan-maarif-1407}
-
-جب حسن بن قحطبہ نے لوگوں کو اپنے مال سے کھانا کھلایا، تو عبدالوہاب نے منصور کو شکایت لکھی، اور منصور نے ان کے جواب میں سخت جواب دیا جس میں ان کی ہمت کو کم تر ظاہر کیا، بلاذری کی روایت کے مطابق۔ {cite:futuh-buldan-maarif-1407}
+جب الحسن ابن قحطیبی نے اپنے پیسے سے لوگوں کو کھانا کھلایا، تو عبدالوهاب نے المنصور کو خط لکھ کر ان کے خلاف شکایت کی، اور المنصور نے سخت سرزنش کی جس سے ان کا حوصلہ کمزور ہو گیا، البالدوری کے مطابق۔ {cite:futuh-buldan-maarif-1407}

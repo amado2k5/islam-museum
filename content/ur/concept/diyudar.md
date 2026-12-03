@@ -2,18 +2,19 @@
 id: concept/diyudar
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/diyudar.md}
 ---
 
 ## ماہیت اور انتخاب
-ماہیت: یہ چیڑ کی ایک قسم ہے جسے ہندی صنوبر کہا جاتا ہے، اس کی ٹہنیاں زرنباد کی ٹہنیوں جیسی ہیں اور اس میں ہلکی سی تیزی ہے۔ اس کا دودھ گرم، تیز اور پیاس بڑھانے والا ہے۔ {cite:canon-ibn-sina-print-v1 p.440}
-مزاج: اس کی خشکی تیسرے درجے میں ہے اور گرمی سے زیادہ ہے۔ {cite:canon-ibn-sina-print-v1 p.440}
+قدرت: پائن کی ایک قسم جسے انڈین پائن کہا جاتا ہے۔ اس کی شاخیں زرناباد کے درخت کی شاخوں سے ملتی جلتی ہیں؛ اس میں ہلکی تیزی ہوتی ہے۔ اس کا دودھ گرم اور نفوذ پذیر ہوتا ہے، جس سے پیاس لگتی ہے۔ {cite:canon-ibn-sina-print-v1 p.440}
+مزاج: اس کی خشکی، تیسری درجے کی، جو اس کے درجہ حرارت سے زیادہ ہوتی ہے۔ {cite:canon-ibn-sina-print-v1 p.440}
 
-## افعال
-اس کے دودھ میں جلانے والی تیزی ہے، اور اس کے قے آور جوہر میں قبض ہے۔ {cite:canon-ibn-sina-print-v1 p.440}
+## افعال اور خصوصیات
+اس کے دودھ میں جلتی ہوئی گہرائی ہوتی ہے، اور اس کی اصل ایک کہانی سنانے والے کی قے ہے۔ {cite:canon-ibn-sina-print-v1 p.440}
 
 ## اعضاء کے مطابق فوائد
-جوڑ: اعصاب کی سستی، فالج اور لقوہ کے لیے مفید ہے؛ کتاب کے نزدیک اس سے بہتر کچھ نہیں۔ {cite:canon-ibn-sina-print-v1 p.440}
-سر: دماغ کی سرد بیماریوں کے لیے مفید ہے۔ {cite:canon-ibn-sina-print-v1 p.440}
-غذائی اعضا: اس کا دودھ پیاس لگاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.440}
-اخراجی اعضا: گردے اور مثانے کی پتھری توڑتا ہے، پیٹ کو باندھتا ہے، اور اس کے جوشاندے میں بیٹھنے سے مقعد کی سستی دور کرتا ہے۔ {cite:canon-ibn-sina-print-v1 p.440}
+جوڑ: اعصابی ٹوٹنے، فالج اور چہرے کی فالج کے لیے اچھا؛ کتاب کہتی ہے کہ ان حالات کے لیے کچھ بھی بہتر نہیں۔ {cite:canon-ibn-sina-print-v1 p.440}
+سر: دماغ میں نزلہ زکام کے لیے مفید۔ {cite:canon-ibn-sina-print-v1 p.440}
+ہاضمے کے اعضاء: اس کا دودھ پیاس پیدا کرتا ہے۔ {cite:canon-ibn-sina-print-v1 p.440}
+خارج شدہ اعضاء: یہ گردوں اور مثانے میں پتھری توڑتا ہے، آنتوں کو باندھتا ہے، اور پھوڑے میں بیٹھنے پر مقعد کے ڈھیلے ہونے کو دور کرتا ہے۔ {cite:canon-ibn-sina-print-v1 p.440}

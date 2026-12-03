@@ -2,16 +2,18 @@
 id: person/ibn-shaddad-baha-al-din
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-shaddad-baha-al-din.md}
 ---
-## خلاصہ
-بہاء الدین ابو المحاسن یوسف بن رافع بن تمیم الاسدی، حلب کے قاضی اور شافعی فقیہ تھے، جو ابن شداد کے نام سے معروف ہیں۔ {cite:wafayat-ayan p.77-78}
 
-## نشو و نما
-ابن خلکان روایت کرتے ہیں کہ وہ موصل میں رمضان کی دسویں رات، سنہ 539ھ کو پیدا ہوئے۔ ان کی پرورش اپنے ماموؤں، بنی شداد، کے ہاں ہوئی، اس لیے ان کی نسبت انہی کی طرف کی گئی۔ {cite:wafayat-ayan p.77}
+## جائزہ
+بہاء الدین ابو المحاسین یوسف بن رفعت ابن تمیم الاسدی، حلب کے قاضی اور شافعی فقہ جنہیں ابن شداد کے نام سے جانا جاتا ہے۔ {cite:wafayat-ayan p.77-78}
 
-## طلب علم
-وہ گیارہ برس ابو بکر یحییٰ بن سعدون القرطبی کی صحبت میں رہے، ان سے سات قراءات، حدیث اور اس کی شروح اور تفسیر پڑھی۔ نقل کیا گیا ہے کہ ان کے استاد نے گواہی دی کہ ان سے زیادہ کسی نے ان سے نہیں پڑھا۔ {cite:wafayat-ayan p.77-78}
+## آغاز
+ابن خلیکان روایت کرتے ہیں کہ وہ 10 رمضان 539 ہجری کی رات موصل میں پیدا ہوئے۔ ان کی پرورش ان کے ماماؤں بنو شدد نے کی اور ان سے منسوب کی گئی۔ {cite:wafayat-ayan p.77}
 
-## ان کی تصنیف
-حاجی خلیفہ ان کی طرف [[work/al-alaq-al-khatira|الأعلاق الخطيرة]] منسوب کرتے ہیں۔ {cite:kashf-zunun-furqan}
+## تعلیم
+ابو بکر یحییٰ ابن سعدون القرطبی گیارہ سال تک تعلیم حاصل کرتے رہے اور ان کے ساتھ سات قرائت، احادیث، ان کے تفسیر اور تفسیر پڑھے۔ ابن خلیکن روایت کرتے ہیں کہ انہوں نے گواہی دی کہ ابن شداد سے زیادہ کسی نے ان کے ساتھ تلاوت نہیں کی۔ {cite:wafayat-ayan p.77-78}
+
+## ان کے کام
+الحاج خلیفہ ان سے منسوب ہے [[work/al-alaq-al-khatira|علاق الخریرہ]] ⁦(قیمتی جائیداد)⁩۔ {cite:kashf-zunun-furqan}

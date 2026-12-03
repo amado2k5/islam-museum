@@ -2,7 +2,8 @@
 id: person/muhammad-ibn-jabir-al-marwazi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/muhammad-ibn-jabir-al-marwazi.md}
 ---
 ## خلاصہ
-محمد بن جابر بن حماد، ابو عبداللہ مروزی، حافظ اور فقیہ، جنہوں نے ہدبہ بن خالد، علی بن مدینی، احمد بن حنبل، ابو مصعب زہری، اسحاق بن راہویہ اور احمد بن صالح سے سنا۔ بخاری نے اپنی تاریخ میں ان سے روایت کی، اور ابن خزیمہ اور ابو العباس محبوبی نے بھی ان سے حدیث لی۔ حاکم نے انہیں اپنے زمانے کے ائمہ میں شمار کیا، اور ذہبی کے مطابق انہوں نے جمع اور تصنیف کی اور کمال حاصل کیا {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13762}۔ کتاب ان کی وفات 279 ہجری بتاتی ہے۔
+محمد ابن جابر بن حماد، ابو عبداللہ المروازی، جو ایک محفظ اور فقیہ تھے، نے حدبہ بن خالد، علی ابن المدینی، احمد بن حنبل، ابو مصعب الزهری، اسحاق ابن رحویح، احمد بن صالح اور دیگر سے سنا۔ البخاری نے ان سے اپنی 'تاریخ' میں روایت کی، نیز ابن خزیمہ، ابو العباس المحبوبی اور دیگر سے بھی۔ حکیم نے کہا کہ وہ اپنے زمانے کے امامن میں سے ایک تھے، اور الذاہبی نے فرمایا: انہوں نے جمع کیا، تصنیف کی اور نمایاں رہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13762}. ان کی وفات کی تاریخ کتاب میں درج ہے ⁦(؟-279 ہجری)⁩۔

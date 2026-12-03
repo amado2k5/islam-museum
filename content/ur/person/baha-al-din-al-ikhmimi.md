@@ -2,13 +2,14 @@
 id: person/baha-al-din-al-ikhmimi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/baha-al-din-al-ikhmimi.md}
 ---
 ## جائزہ
-عبد الوہاب بن عبد الرحمن بن عبد الولی بن عبد السلام، بہاء الدین اخمیمی مراغی، مصر کے شافعی فقیہ اور اصولی تھے۔ زرکلی ولادت 700ھ بمطابق 1300ء اور وفات 764ھ بمطابق 1363ء بتاتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183}۔
+عبدالوهاب ابن عبدالرحمن بن عبد الولی ابن عبدالسلام، جنہیں بہاء الدین الحممی المراغی کے نام سے جانا جاتا ہے، ایک مصری فقہ، شفاعت کرنے والے، اور فقہی نظریہ دان تھے۔ الزرکلی اپنی پیدائش 700 ہجری، 1300 عیسوی، اور وفات 764 ہجری، 1363 عیسوی میں بیان کرتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183}.
 
-## سیرت
-انہوں نے قاہرہ میں تعلیم پائی، پھر دمشق میں سکونت اختیار کی اور وہیں طاعون میں وفات پائی {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183}۔
+## کیریئر
+انہوں نے قاہرہ میں تعلیم حاصل کی، پھر دمشق میں آباد ہوئے اور وبا کے باعث وہیں انتقال کر گئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183}.
 
 ## تصانیف
-وہ علمِ کلام میں اپنی کتاب «المنقذ من الزلل فی العلم والعمل» کے لیے مشہور ہوئے؛ زرکلی دار الکتب المصریہ میں اس کے مخطوطے کا ذکر کرتے ہیں جو فیض اللہ کے نسخے ⁦(نمبر 1216)⁩ سے مصوّر ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183}۔ زرکلی کہتے ہیں کہ مصنف نے اس کتاب میں اپنا منفرد راستہ اختیار کیا اور علما نے اس کے چند مقامات پر کلام کیا ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183}۔
+وہ اپنی الہامی کتاب 'المنقیذ من الجلال فی علم و العمل' کے لیے مشہور ہوئے؛ الزرکالی نے مصری ہاؤس آف رائونگز میں ایک مسودہ درج کیا ہے، جو فیض اللہ کے مسودے نمبر 1216 سے نقل کیا گیا ہے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183}. الزرکلی کہتے ہیں کہ مصنف نے کتاب میں اپنی راہ اختیار کی، اور علماء نے اس میں کچھ نکات پر تبصرے کیے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183}.

@@ -2,10 +2,11 @@
 id: person/ibn-abd-al-qawi-mardawi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-abd-al-qawi-mardawi.md}
 ---
 ## جائزہ
-محمد بن عبدالقوی بن بدران مرداوی مقدسی، ابو عبداللہ، شمس الدین، حنبلی فقیہ تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214}۔ وہ مردا میں پیدا ہوئے جو نابلس کے دیہات میں سے ہے اور اسی کی طرف ان کی نسبت ہے، اور دمشق میں فوت ہوئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214}۔ اندراج میں ان کے سال 630ھ سے 699ھ، یعنی 1232ء سے 1299ء دیے گئے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214}۔
+محمد ابن عبد القاوی ابن بدران المرداوی المقدسی، ابو عبداللہ، شمس الدین، ایک حنبلی فقیہ تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214}. وہ نابلس کے ایک گاؤں ماردا میں پیدا ہوئے، جہاں سے ان کی نسل در نسل آئے، اور دمشق میں وفات پا گئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214}. ریکارڈز میں ان کے سال 630 سے 699 ہجری اور 1232 سے 1299 عیسوی تک ذکر ملتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214}.
 
-## تصانیف
-زرکلی ان کی کتابوں میں فقہ پر «کناش» کا ذکر کرتے ہیں جو پوری کی پوری نظم میں ہے اور «عقد الفرائد وکنز الفوائد» کے نام سے دو جلدوں میں چھپی، جس میں حنبلی مذہب کے مسائل نظم کیے گئے ہیں؛ «طبقات الاصحاب» پر ایک کتاب؛ اور «منظومۃ الآداب» جو سفارینی کی شرح کے ساتھ چھپی {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214}۔
+## ان کے کام
+ان کی کتابوں میں الزرکالی، "الکنیش" ⁦(نوٹ بک)⁩ شامل ہے، جو شاعری میں فقہ پر مکمل کام ہے، جو "الاستقلال و الکنز الفوئد" کے عنوان سے دو جلدوں میں شائع ہوا، جس میں حنبلی مکتب کے موضوعات کو شاعری میں پیش کیا گیا ہے؛ ایک کتاب "طبقۃ الاشعب" ⁦(مکتب علماء کی نسلیں)⁩؛ اور "منزلۂ ادب"، جس میں الصفارینی کی تفسیر شامل ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214}.

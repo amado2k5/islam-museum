@@ -2,9 +2,9 @@
 id: person/abd-al-majid-taliqani
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abd-al-majid-taliqani.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abd-al-majid-taliqani.md}
 ---
 ## خلاصہ
 عبدالمجید تعلقانی ایک ایرانی خطاط تھے جن کا نام مریم تھا، جو عظیم اساتذہ میں سے ایک تھے۔ [[concept/shikasta-script|شیکاستا]] ⁦("ٹوٹا ہوا")⁩, جس کی تاریخ 1737 سے تقریبا 1771 تک ہے۔ {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 49}

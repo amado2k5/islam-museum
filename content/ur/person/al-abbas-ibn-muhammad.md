@@ -2,8 +2,8 @@
 id: person/al-abbas-ibn-muhammad
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-abbas-ibn-muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-abbas-ibn-muhammad.md}
 ---
 ## جائزہ
 العباس ابن محمد بن علی ابن عبداللہ ابتدائی عباسی خلیفہ ابو العباس الصفا اور ابو جعفر المنصور کے بھائی اور خاندان کے بانیوں کے چچا تھے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 31}

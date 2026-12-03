@@ -2,18 +2,19 @@
 id: person/dirar-ibn-al-azwar
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/dirar-ibn-al-azwar.md}
 ---
 
-## خلاصہ
-ضرار بن الازور اسدی [[person/khalid-ibn-al-walid|خالد بن ولید]] کے ساتھیوں میں سے تھے، اور ان کا واقعہ بلاذری کے ہاں آیا ہے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+درار ابن ازور الاسدی، صحابہ میں سے ایک [[person/khalid-ibn-al-walid|خالد ابن الولید]]، جس کی کہانی بیلڈوری نے ریکارڈ کی۔ {cite:futuh-buldan-maarif-1407}
 
 ## مالک بن نویرہ کے ساتھ
-بزاخہ کے بعد بنی تمیم کی طرف بھیجے گئے ایک دستے کے وہ قائد تھے۔ وہ [[person/malik-ibn-nuwayra|مالک بن نویرہ]] سے ملے، ان سے لڑے اور انہیں ایک گروہ کے ساتھ قید کر کے خالد کے پاس لے آئے۔ خالد نے ان سب کی گردنیں مارنے کا حکم دیا، اور مالک کے قتل کا کام ضرار نے انجام دیا۔ {cite:futuh-buldan-maarif-1407} دیکھیے [[event/killing-of-malik-ibn-nuwayra|مالک بن نویرہ کا قتل]]۔
+انہوں نے بوزاخا کے بعد بنو تمیم کے خلاف بھیجی گئی ایک یونٹ کی قیادت کی۔ انہوں نے ملاقات کی [[person/malik-ibn-nuwayra|ملک بن نویرہ]]، اس نے اسے قتل کیا، اسے اور دیگر افراد کو گرفتار کیا، اور خالد کے پاس لے آیا۔ خالد نے انہیں مارنے کا حکم دیا، اور دیرار نے ملک کے قتل کی ذمہ داری سنبھالی۔ {cite:futuh-buldan-maarif-1407} دیکھیں [[event/killing-of-malik-ibn-nuwayra|ملک بن نویرہ کو قتل کر دیا گیا]].
 
-کہا جاتا ہے کہ مالک نے خالد سے کہا تھا کہ وہ مرتد نہیں ہوئے تھے۔ {cite:futuh-buldan-maarif-1407}
+کہا جاتا ہے کہ ملک نے خالد کو بتایا کہ اس نے خود کو ارتداد نہیں دیا۔ {cite:futuh-buldan-maarif-1407}
 
-## عمر کے پاس
-ضرار مالک کا مال لے کر [[person/umar-ibn-al-khattab|عمر]] کے پاس آئے اور بتایا کہ انہوں نے مالک کو قتل کیا ہے، کیونکہ انہیں معلوم تھا کہ کوئی بھی شخص ان کی معافی نہیں کرے گا۔ عمر نے ان سے کہا: «اللہ تمہیں ہلاک کرے»۔ {cite:futuh-buldan-maarif-1407}
+## عمر کے دور میں
+وہ دیرار میں داخل ہوا [[person/umar-ibn-al-khattab|عمر]] مالک کی جائیداد کے بارے میں، اور اس نے کہا کہ اس نے اسے قتل کر دیا جب اسے بتایا گیا کہ کوئی اسے معاف نہیں کرے گا۔ عمر نے کہا: "اللہ تمہیں مار دے۔" {cite:futuh-buldan-maarif-1407}
 
-ماخذ میں ان کی موت اور علی کے ساتھ ان کے موقف کی ایک روایت ملتی ہے، جو واضح نہیں؛ اس کے لیے مزید ماخذ کی ضرورت ہے۔
+ڈیٹا میں ان کی موت اور علی کے ساتھ ان کی حالت کا احوال شامل ہے، جو واضح نہیں ہے؛ ایک اضافی ماخذ کی ضرورت ہے۔

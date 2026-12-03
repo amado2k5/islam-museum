@@ -2,12 +2,14 @@
 id: person/nusayr-father-of-musa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/nusayr-father-of-musa.md}
 ---
-## خلاصہ
-نصیر [[person/musa-ibn-nusayr|موسیٰ بن نصیر]] کے والد تھے۔ بلاذری کہتے ہیں کہ وہ بنو امیہ کے آزاد کردہ غلام تھے، اور ایک روایت کے مطابق وہ [[event/siege-of-ayn-al-tamr|عین التمر]] کی لڑائی کے قیدیوں میں سے تھے {cite:futuh-buldan-maarif-1407}۔
 
-## اصل کے بارے میں روایات
-بلاذری ابن کلبی سے نقل کرتے ہیں کہ وہ بلی قبیلے کی شاخ اراشہ سے عرب تھے، جنہیں ابو بکر کے زمانے میں شام کے جبل الجلیل سے قید کیا گیا۔ ان کا نام نصر تھا جسے چھوٹا کر کے نصیر پکارا گیا، اور بنو امیہ کے کسی شخص نے انہیں آزاد کیا۔ پھر وہ شام واپس آئے، اور ان کے ہاں موسیٰ پیدا ہوئے، ایک بستی میں جسے کفر مری کہا جاتا ہے۔ موسیٰ لنگڑے تھے {cite:futuh-buldan-maarif-1407}۔
+## جائزہ
+ناصر، والد [[person/musa-ibn-nusayr|موسیٰ ابن نصیر]]. البالدری کہتے ہیں کہ وہ ناخواندگی کے ایجنٹ ⁦(ملا)⁩ تھے، اور ایک رپورٹ کے مطابق وہ قیدیوں میں شامل تھے [[event/siege-of-ayn-al-tamr|عین التمر]] {cite:futuh-buldan-maarif-1407}.
 
-ایک قول یہ بھی ہے کہ وہ اور ابو فروہ عین التمر کے قیدیوں میں سے دو بھائی تھے، اور ان کی ولاء بنو ضبہ کی طرف تھی {cite:futuh-buldan-maarif-1407}۔
+## اس کی ابتدا کے بارے میں بیانات
+البلدھوری ابن الکلبی سے روایت کرتے ہیں کہ وہ عرب، عراشہ بالی سے تھے، جو ابو بکر کے زمانے میں کوہ گلیل، شام سے قید ہوئے۔ ان کا نام نصر تھا، جسے مختصر کر کے ناصر کہا گیا، اور انہیں امویوں میں سے ایک نے آزاد کر دیا۔ پھر وہ شام واپس چلے گئے، اور موسیٰ ان کے ہاں ایک گاؤں کفر ماری میں پیدا ہوئے۔ موسیٰ لنگڑا تھا {cite:futuh-buldan-maarif-1407}.
+
+یہ بھی کہا جاتا ہے کہ وہ اور ابو ورسٹو عین التمر کے قیدیوں میں بھائی تھے، اور ان کا مؤکل بنو الدبا سے منسلک تھا {cite:futuh-buldan-maarif-1407}.

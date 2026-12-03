@@ -2,10 +2,11 @@
 id: person/sulayman-ibn-abd-al-wahhab
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sulayman-ibn-abd-al-wahhab.md}
 ---
 ## جائزہ
-سلیمان بن عبدالوہاب بن سلیمان تمیمی نجدی شیخ محمد بن عبدالوہاب کے بھائی تھے جو اصلاحی تحریک کے رہنما تھے۔ زرکلی ان کی وفات تقریباً 1210ھ بمطابق تقریباً 1795ء بتاتے ہیں اور ولادت کا سال نہیں دیتے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 130}۔
+سلیمان بن عبدالوہاب بن سلیمان التمیمی النجدی شیخ محمد بن عبدالوہاب کے بھائی تھے، جو اصلاحی تحریک کے رہنما تھے۔ الزرکلی نے اپنی وفات کا اعلان تقریبا 1210 ہجری، تقریبا 1795 عیسوی میں کیا، اور پیدائش کا سال ذکر نہیں کیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 130}.
 
-## بھائی کی دعوت کے بارے میں ان کا موقف
-زرکلی لکھتے ہیں کہ انہوں نے بھائی کی دعوت کی مخالفت کی اور اس بارے میں رسائل لکھے، جن میں «الرد علی من کفر المسلمین بسبب النذر لغیر اللہ» ہے جو بغداد کے اوقاف میں نمبر 6805 پر مخطوط ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 130}۔ پھر لکھتے ہیں کہ وہ لوٹ آئے اور ندامت ظاہر کی، اور علی جواد طاہر سے نقل کرتے ہیں کہ اس بارے میں ان کا ایک مطبوع رسالہ ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 130}۔
+## اپنے بھائی کی کال پر اس کا موقف
+الزرقالی کہتے ہیں کہ انہوں نے اس دعوت میں اپنے بھائی کی مخالفت کی اور اس موضوع پر خطوط لکھے، جن میں کافر مسلمانوں کے جواب میں مجھ سے اللہ کے علاوہ دیگر قسم کھانے کا وعدہ بھی شامل تھا، بغداد کی وقف کی لائبریریوں میں نمبر 6805 کے تحت ایک مخطوطے میں {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 130}. پھر وہ کہتے ہیں کہ سلیمان واپس آئے اور اپنا نام بتایا، اور علی جواد الطہیر نے ذکر کیا کہ ان کے پاس اس موضوع پر ایک چھپی ہوئی خط تھی {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 130}.

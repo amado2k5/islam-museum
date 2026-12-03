@@ -2,13 +2,14 @@
 id: concept/canon-signs-of-excess-of-blood
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/canon-signs-of-excess-of-blood.md}
 ---
 ## خلاصہ
-ساتویں فصل میں ابن سینا غالب خلط کی علامات خون سے شروع کرتے ہیں، جو برتنوں کے بھراؤ کی علامات سے ملتی جلتی ہیں {cite:canon-ibn-sina-print-v1 pp.164-165}۔
+ساتویں باب میں، ایک سالہ بیٹا خون کے ساتھ مزاح کے آثار دکھانا شروع کرتا ہے، خون کی نالیوں کے بھرنے کے آثار قریب آتے ہیں {cite:canon-ibn-sina-print-v1 pp.164-165}.
 
 ## علامات
-بدن میں بوجھ، خاص طور پر آنکھوں کی جڑوں، سر اور کنپٹیوں میں؛ انگڑائی، جمائی اور چمٹی ہوئی اونگھ؛ حواس کا گدلا پن اور بغیر محنت کے تھکاوٹ؛ منہ میں غیر معمولی مٹھاس اور زبان کی سرخی؛ بدن میں پھوڑے اور منہ میں چھالے نکل سکتے ہیں، اور جو جگہیں آسانی سے پھٹ جاتی ہیں، جیسے نتھنا، مقعد اور مسوڑھے، ان سے خون بہتا ہے {cite:canon-ibn-sina-print-v1 pp.164-165}۔
+جسم میں بھاری پن ہوتا ہے، خاص طور پر آنکھوں، سر اور کنپٹیوں کی جڑوں پر؛ کھچاؤ، جمائی لینا، نیند آنا؛ بغیر کسی کوشش کے حواس کی کمزوری اور تھکن؛ منہ میں غیر معمولی مٹھاس اور زبان سرخ ہونا؛ جسم پر پھوڑے اور منہ میں چھالے بن سکتے ہیں، اور خون آسانی سے سانس لینے والے حصوں جیسے نتھن، مقعد اور مسوڑھوں سے بہتا ہے {cite:canon-ibn-sina-print-v1 pp.164-165}.
 
-## معاون قرائن
-مزاج، پچھلی تدبیر، شہر، عمر، عادت اور فصد سے دوری بھی اس پر دلالت کرتی ہے، اسی طرح سرخ چیزوں اور بہت خون بہنے کے خواب {cite:canon-ibn-sina-print-v1 p.165}۔
+## معاون اشاریے
+مزاج، ابتدائی نظام، ملک، عمر، عادت، اور آخری رگ نکالنے کے بعد کا طویل سفر بھی اس بات کی نشاندہی کرتے ہیں، جیسا کہ سرخ چیزوں اور خون کے بہاؤ کے خواب بھی {cite:canon-ibn-sina-print-v1 p.165}.

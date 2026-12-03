@@ -2,11 +2,13 @@
 id: person/khalid-ibn-sufyan-al-hudhali
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/khalid-ibn-sufyan-al-hudhali.md}
 ---
-## خلاصہ
-[[group/hudhayl|ہذیل]] کا ایک شخص، جس کے بارے میں نبی نے [[person/abdullah-ibn-unays|عبداللہ بن انیس]] سے فرمایا کہ انہیں خبر ملی ہے کہ وہ نخلہ یا عرنہ میں لوگوں کو نبی سے جنگ کے لیے جمع کر رہا ہے۔ {cite:ibn-hisham-saqqa 4/267} عبداللہ بن انیس اکیلے اس کی طرف نکلے، اور اسے اونٹوں کے ایک قافلے کے ساتھ ایک ٹھکانہ تلاش کرتے ہوئے پایا۔ انہوں نے اپنا نسب خزاعہ بتایا اور کہا کہ انہوں نے سنا ہے کہ وہ محمد کے خلاف لوگ جمع کر رہا ہے، اس لیے وہ اس کے ساتھ ہونے آئے ہیں۔ وہ اس کے ساتھ چلتے رہے یہاں تک کہ موقع ملا تو تلوار سے اسے قتل کیا اور نکل آئے۔ جب وہ نبی کے پاس آئے تو آپ نے انہیں [[object/staff-of-abdullah-ibn-unays|ایک عصا]] عطا فرمایا؛ اس واقعے کی تفصیل کے لیے دیکھیے [[event/killing-of-khalid-ibn-sufyan-al-hudhali|یہ خبر]]۔ {cite:ibn-hisham-saqqa 4/267} {cite:ibn-hisham-saqqa 4/268}
 
-## روایت کی علامات
-- «نخلہ یا عرنہ میں» کے بارے میں راوی کو مقام پر شک ہے۔ {cite:ibn-hisham-saqqa 4/267}
-- اس کے لوگوں کو نبی کے خلاف جنگ کے لیے جمع کرنے کی خبر وہ ہے جو نبی تک «پہنچی»، اور ابن اسحاق اس کے بارے میں اس کی طرف سے کچھ روایت نہیں کرتے۔
+## جائزہ
+آدمی سے [[group/hudhayl|حداییل]]، جنہوں نے نبی عبداللہ ابن العنائس کو بتایا کہ انہوں نے سنا تھا کہ جب وہ نخلہ یا اورانا میں ہوتے تھے تو لوگ ان پر حملہ کرنے کے لیے جمع ہو رہے تھے۔ {cite:ibn-hisham-saqqa 4/267} [[person/abdullah-ibn-unays|عبداللہ بن عونیس]] وہ اکیلا اس کے پاس گیا اور اسے عورتوں کے ایک گروہ کے درمیان پایا، جو ان کے لیے کیمپ تلاش کر رہی تھی۔ اس نے کہا کہ وہ پوزہ سے ہے اور اس نے محمد کے خلاف اس کے اجتماع کے بارے میں سنا ہے، تو وہ اس کے ساتھ شامل ہونے آیا۔ وہ اس کے ساتھ چلتا رہا جب تک کہ اسے موقع نہ ملا، پھر تلوار سے اسے مار ڈالا اور چلا گیا۔ جب وہ نبی کے پاس آیا تو نبی نے اسے دیا۔ [[object/staff-of-abdullah-ibn-unays|عملہ]]. دیکھیں [[event/killing-of-khalid-ibn-sufyan-al-hudhali|اکاؤنٹ]]. {cite:ibn-hisham-saqqa 4/267} {cite:ibn-hisham-saqqa 4/268}
+
+## ناول سائنز
+- "کھجور یا 'اورانا' میں، بھیجنے والا اس جگہ کے بارے میں مشکوک ہے۔ {cite:ibn-hisham-saqqa 4/267}
+- اور یہ کہ وہ لوگوں کو نبی کے خلاف جمع کرتے تھے، وہی چیز نبی تک پہنچی؛ ابن اسحاق ان کی طرف سے کچھ نہیں سناتے۔

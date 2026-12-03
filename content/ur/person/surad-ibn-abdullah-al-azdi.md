@@ -2,10 +2,11 @@
 id: person/surad-ibn-abdullah-al-azdi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/surad-ibn-abdullah-al-azdi.md}
 ---
-## خلاصہ
-[[group/al-azd|ازد]] کے ایک وفد کے رکن، جو اسلام لائے اور جن کا اسلام اچھا رہا۔ نبی نے انہیں اپنی قوم میں سے اسلام لانے والوں کا امیر مقرر کیا اور حکم دیا کہ یمن کے قبائل میں سے اپنے قریب کے مشرکین کے خلاف جہاد کریں۔ {cite:ibn-hisham-saqqa 4/233} {cite:ibn-hisham-saqqa 4/234}
+## جائزہ
+نمائندہ سے [[group/al-azd|Azd]] جنہوں نے اسلام قبول کیا اور جن کا اسلام صالح تھا۔ نبی نے انہیں اپنے لوگوں میں اسلام قبول کرنے والوں پر مقرر کیا اور انہیں حکم دیا کہ وہ اپنے آس پاس رہنے والے یمنی قبائل کے مشرکوں سے لڑیں {cite:ibn-hisham-saqqa 4/233} {cite:ibn-hisham-saqqa 4/234}.
 
-## ابن ہشام کی سیرت میں
-وہ ازد کے وفد کے ساتھ نبی کے پاس آئے، اسلام لائے اور ان کا اسلام پختہ ہو گیا؛ دیکھیے [[event/delegation-of-surad-ibn-abdullah|صرد بن عبداللہ کی آمد]]۔ {cite:ibn-hisham-saqqa 4/233} پھر نبی کے حکم سے روانہ ہوئے یہاں تک کہ [[place/jurash|جرش]] پہنچے اور تقریباً ایک ماہ تک اس کے باشندوں کا محاصرہ کیا، پھر ان سے پیچھے ہٹ آئے۔ جب وہ [[place/shakar|شکر]] نامی پہاڑ کے پاس پہنچے تو اہلِ جرش نے گمان کیا کہ وہ شکست کھا کر بھاگے ہیں، اور ان کا پیچھا کیا؛ تو وہ پلٹ کر ان پر ٹوٹ پڑے اور سخت قتل عام کیا؛ دیکھیے [[event/surad-campaign-against-jurash|جرش کے خلاف صرد کی مہم]]۔ {cite:ibn-hisham-saqqa 4/234}
+## ابن ہشام کی سوانح حیات میں
+وہ الازد سے ایک وفد کے ساتھ نبی کے پاس آئے، اسلام قبول کیا، اور ان کی تبدیلی نیک تھی۔ دیکھیں [[event/delegation-of-surad-ibn-abdullah|تھرڈ بن عبداللہ کی آمد]] {cite:ibn-hisham-saqqa 4/233}. پھر، نبی کے حکم پر، وہ روانہ ہوئے یہاں تک کہ انہوں نے ایک کیمپ قائم کیا [[place/jurash|جوراش]]. اس نے تقریبا ایک ماہ تک اس کے لوگوں کا محاصرہ کیا، پھر ان سے منہ موڑ لیا۔ جب وہ ایک پہاڑ تک پہنچا جسے کہا جاتا ہے [[place/shakar|شاکر]] انہوں نے سمجھا کہ وہ شکست کھا چکا ہے اور اس کا پیچھا کرنے لگے۔ اس نے ان کے خلاف ہو کر انہیں ایک عظیم قتل عام میں قتل کر دیا۔ دیکھیں [[event/surad-campaign-against-jurash|سوراد کی جرش کے خلاف مہم]] {cite:ibn-hisham-saqqa 4/234}.

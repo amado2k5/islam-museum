@@ -2,13 +2,14 @@
 id: concept/canon-throat-swelling-and-snoring-in-infants
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/canon-throat-swelling-and-snoring-in-infants.md}
 ---
 ## خلاصہ
-ابن سینا منہ اور نرخرے کے درمیان حلق کی سوجن کا ذکر کرتے ہیں جو پٹھوں اور گردن کے مہروں تک بڑھ سکتی ہے، اس کا علاج بتی سے طبیعت نرم کرنے اور پھر شہتوت کے رب سے، اور نیند میں شدید خراٹوں کا علاج شہد کے ساتھ السی یا زیرہ چٹانے سے {cite:canon-ibn-sina-print-v1 p.219}۔
+ابن سینا نے منہ اور گلے کے درمیان گلے میں سوجن کا ذکر کیا ہے، جو گردن کے پچھلے حصے کے پٹھوں اور ریڑھ کی ہڈی تک پھیل سکتی ہے۔ اس کا علاج آنتوں کو سپوزیٹری سے آرام دے کر، پھر بیریز سے اور پھر نیند کے دوران زور دار خراٹے سے کیا جاتا ہے۔ اس کا علاج شہد کے ساتھ السی کے بیج یا زیرہ چاٹ کر کیا جاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.219}.
 
-## حلق کی سوجن
-بچے کو منہ اور نرخرے کے درمیان حلق کی سوجن ہو سکتی ہے، اور وہ پٹھوں اور گردن کے مہروں تک پھیل سکتی ہے۔ تب بتی سے طبیعت نرم کی جائے اور پھر شہتوت کے رب اور اس جیسی چیزوں سے علاج ہو {cite:canon-ibn-sina-print-v1 p.219}۔
+## گلے کا سوجن
+بچے میں منہ اور گلے کے درمیان گلے میں سوجن ہو سکتی ہے، اور یہ گردن کے پچھلے حصے کے پٹھوں اور ریڑھ کی ہڈی تک پھیل سکتی ہے۔ آنتوں کو سپوزٹریز سے آرام دینا چاہیے، پھر بیری بریڈ اور اسی طرح کی غذاؤں سے علاج کیا جانا چاہیے {cite:canon-ibn-sina-print-v1 p.219}.
 
-## خراٹے
-اسے نیند میں بہت خراٹے آ سکتے ہیں، تو اسے شہد کے ساتھ کُٹا ہوا السی کا بیج یا شہد میں گوندھا ہوا کُٹا ہوا زیرہ چٹایا جائے {cite:canon-ibn-sina-print-v1 p.219}۔
+## زور دار خراٹے
+وہ نیند کے دوران زور زور سے خراٹے لے سکتے ہیں، اور انہیں گوندھتے ہوئے شہد میں بھیگے السی کے بیج یا پیسا ہوا زیرہ چاٹنا چاہیے {cite:canon-ibn-sina-print-v1 p.219}.

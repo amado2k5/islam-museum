@@ -2,14 +2,14 @@
 id: person/abdallah-ibn-al-habhab
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abdallah-ibn-al-habhab.md}
 ---
+## جائزہ
+عبداللہ ابن الحہاب، بنو السلیل کے ایجنٹ۔ البلدھوری کہتے ہیں کہ انہیں افریقیہ پر عبیدہ ابن عبدالرحمن القیسی کے بعد مقرر کیا گیا تھا۔ {cite:futuh-buldan-maarif-1407}
 
-## خلاصہ
-عبداللہ بن الحبحاب، بنو سلول کے آزاد کردہ غلام تھے۔ بلاذری ذکر کرتے ہیں کہ انھیں عبیدہ بن عبدالرحمن قیسی کے بعد افریقیہ پر عامل بنایا گیا۔ {cite:futuh-buldan-maarif-1407}
-
-## ان کی ولایت
-انھوں نے [[person/abd-al-rahman-ibn-habib-al-fihri|عبدالرحمن بن حبیب فہری]] کو سوس اور سوڈان کی سرزمین پر غزوے کے لیے بھیجا ⁦([[event/abd-al-rahman-ibn-habib-sus-raid|غزوۂ سوس]])⁩۔ بلاذری کے مطابق ان کے بعد 123 ہجری میں کلثوم بن عیاض قصیری والی مقرر ہوئے۔ {cite:futuh-buldan-maarif-1407}
+## ان کا دور حکومت
+بھیجیں [[person/abd-al-rahman-ibn-habib-al-fihri|عبدالرحمن بن حبیب الفہری]] سوس اور سوڈان کی سرزمین پر حملہ کرنے کے لیے ⁦(دیکھیں [[event/abd-al-rahman-ibn-habib-sus-raid|سوس پر چھاپہ]])⁩. البلدوری کے مطابق، کلثوم ابن ایاد القشیری ان کے بعد 123 ہجری میں مقرر ہوئے۔ {cite:futuh-buldan-maarif-1407}
 
 ## ابن عبد الحکم کے ہاں
-[[person/ibn-abd-al-hakam|ابن عبد الحکم]] کہتے ہیں کہ بجہ سے سب سے پہلے صلح عبید اللہ بن حبحاب نے کی، اور بعض بزرگوں کا دعویٰ ہے کہ انہوں نے اس کا خط پڑھا جس میں تھا کہ وہ ہر سال تین سو جوان اونٹ دیں، دیہات میں صرف گزرنے والے تاجروں کی طرح آئیں، مقیم نہ ہوں، اور کسی مسلمان یا ذمی کو قتل نہ کریں۔ {cite:futuh-misr-amir-1999 p. 255}
+[[person/ibn-abd-al-hakam|ابن عبد الحکم]] وہ کہتے ہیں کہ سب سے پہلے بیجا سے صلح کرنے والا عبید اللہ ابن الحباب تھا، اور کچھ شیوخ دعویٰ کرتے ہیں کہ وہ ان کا خط پڑھتے تھے، جس میں سالانہ تین سو چھوٹے اونٹ درکار ہوتے تھے، اور انہیں صرف گزرنے والے تاجر کے طور پر دیہات میں جانے کی اجازت تھی، آبادکار کے طور پر نہیں، اور انہیں کسی مسلمان یا محافظ کو قتل کرنے سے منع کیا جاتا تھا۔ {cite:futuh-misr-amir-1999 p. 255}

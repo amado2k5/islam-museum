@@ -2,13 +2,14 @@
 id: person/abdullah-ibn-urayqit
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abdullah-ibn-urayqit.md}
 ---
 
 ## خلاصہ
-عبداللہ بن أریقط لیثی، ہجرت کے سفر کے اجرتی رہنما {cite:mubarakpuri-raheeq p.166}۔
+عبداللہ بن عریقات اللیثی، ہجرت گائیڈڈ گائیڈ {cite:mubarakpuri-raheeq p. 166}.
 
-## ان کا کردار
-نبی کریم اور ابوبکر نے انہیں راستے کا رہنما اجرت پر رکھا۔ وہ راستوں کے ماہر اور «ہادیاً خریتاً» یعنی تجربہ کار رہنما تھے۔ وہ کفارِ قریش کے دین پر تھے، مگر ان پر بھروسہ کیا گیا، اور دونوں نے اپنی سواریاں ان کے سپرد کیں اور تین راتوں کے بعد [[place/ghar-thawr|غارِ ثور]] پر ملنے کا وعدہ کیا {cite:mubarakpuri-raheeq p.166}۔
+## راستہ
+نبی اور ابو بکر نے انہیں رہنما کے طور پر رکھا — "ایک ایسا رہنما جو راستوں سے واقف تھا — اور اگرچہ وہ قریش کے مخلص مذہب سے تعلق رکھتے تھے، انہوں نے اس پر اعتماد کیا، انہیں اپنا گھوڑا دیا اور مقرر کیا [[place/ghar-thawr|تھاور غار]] تین راتوں کے بعد {cite:mubarakpuri-raheeq p. 166}.
 
-وہ ربیع الاول کی پہلی تاریخ کی رات، پیر کے دن، دونوں سواریاں لے کر آئے اور انہیں ساحل کے راستے پر لے گئے۔ پہلے وہ جنوب کی طرف یمن کی سمت بڑھے، پھر مغرب کی طرف مڑے، پھر ساحل کے قریب بحیرہ احمر کے کنارے شمال کی طرف چلے، ایسے راستے سے جس پر کم ہی کوئی جاتا تھا {cite:mubarakpuri-raheeq pp.166-167}۔
+وہ پیر کی رات ان کے پاس آیا، پہلی بار ربیع العوول میں، پہاڑوں کے ساتھ، اور انہیں ساحلی سڑک کے ذریعے لے گیا—گہرے جنوب کی طرف یمن کی طرف، پھر مغرب کی طرف ساحل کی طرف، پھر شمال کی طرف بحیرہ احمر کے ساحل کے ساتھ، ایک ایسی سڑک پر جہاں بمشکل کوئی استعمال کرتا ہے {cite:mubarakpuri-raheeq pp. 166-167}.

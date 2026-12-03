@@ -2,16 +2,17 @@
 id: concept/khata-nisyan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/khata-nisyan.md}
 ---
-## خلاصہ
-خطا اور بھول ان چیزوں میں سے ہیں جن سے اللہ نے اس امت سے درگزر فرمایا، جیسا کہ ابن عباس کی حدیث میں ہے، جو ابن رجب کی شرح میں انتالیسویں حدیث ہے۔ {cite:ibn-rajab-jami-ulum-hikam p. 796-797}
+## جائزہ
+غلطی اور بھول جانا ان امور میں شامل ہیں جنہیں اللہ نے اس گروہ کو معاف کیا ہے، جیسا کہ ابن عباس کے حدیث میں ذکر ہے، جو ابن رجب کی تفسیر میں ننتیسویں حدیث ہے۔ {cite:ibn-rajab-jami-ulum-hikam p. 796-797}
 
 ## حدیث
-اس کا متن ہے: «بے شک اللہ نے میری امت سے خطا، بھول اور وہ جس پر انہیں مجبور کیا گیا، درگزر فرمایا ہے»۔ {cite:ibn-rajab-jami-ulum-hikam p. 796-797}
+اس کا متن: "خدا نے میرے اور میری کمیونٹی کے لیے غلطی اور بھولنے کو نظر انداز کر دیا ہے، اور یہ بھی کہ انہیں کیا کرنے پر مجبور کیا گیا۔" {cite:ibn-rajab-jami-ulum-hikam p. 796-797}
 
 ## معنی
-خطا بغیر ارادے کے ممنوع چیز کا کرنا ہے۔ اور نسیان مأمور کو چھوڑنا یا منہی کو کرنا ہے، دل کی غفلت کی وجہ سے۔ شرح کرنے والوں کے راجح قول کے مطابق دونوں ارادے کی عدم موجودگی کی وجہ سے مؤاخذہ اٹھا دیتے ہیں۔ {cite:ibn-rajab-jami-ulum-hikam p. 796-797}
+غلطی وہ کام کرنا ہے جو بغیر ارادے کے ممنوع ہو۔ بھول جانا اس بات کو نظر انداز کرنا ہے جو حکم دیا گیا ہے یا وہ کرنا جو ممنوع ہے کیونکہ دل اس سے توجہ ہٹا رہا ہے۔ حدیث کے مفسرین کی پسندیدہ رائے کے مطابق، دونوں ذمہ داری کو اس لیے دور کرتے ہیں کیونکہ نیت غائب ہے۔ {cite:ibn-rajab-jami-ulum-hikam p. 796-797}
 
-## دنیوی اثر
-خطا سے مال کا ضمان متعلق ہو سکتا ہے، جیسا کہ قتلِ خطا کے احکام میں ہے۔ {cite:ibn-rajab-jami-ulum-hikam p. 796-797}
+## دنیاوی اثرات
+غلطی جائیداد کی ذمہ داری کا باعث بن سکتی ہے، جیسا کہ حادثاتی قتل سے متعلق دفعات میں ذکر ہے۔ {cite:ibn-rajab-jami-ulum-hikam p. 796-797}

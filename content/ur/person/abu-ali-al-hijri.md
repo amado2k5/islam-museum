@@ -2,11 +2,17 @@
 id: person/abu-ali-al-hijri
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/abu-ali-al-hijri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-ali-al-hijri.md}
 ---
-## جائزہ
-ابو محمد عبداللہ ابن محمد بن علی الہاجری، جو اندلس اور مرسیہ سے تھے — ایک نیک حافظ، نمونہ، عظیم شخصیات میں سے ایک؛ 505 میں پیدا ہوئے، انہوں نے صحیح بخاری کو الشریعہ سے پڑھا، ابو الحسن ابن مغتی، ابن العربی اور قدیم علماء سے بہت کچھ سنا۔ انہوں نے کئی علوم میں مہارت حاصل کی، حدیث میں مہارت حاصل کی، طویل عمر پائی، اور وسیع پیمانے پر مشہور ہوئے۔ {cite:shadharat-dhahab p. 787}
+## نظرة عامة
+أبو محمد عبد الله بن محمد بن علي بن عبد الله بن عبيد الله الحجري الأندلسي المريي، أي من المرية، محدث حافظ زاهد. يذكره ابن العماد في وفيات سنة إحدى وتسعين وخمسمائة ويصفه بأنه الحافظ الزاهد القدوة أحد الأعلام، ويضع ولادته سنة خمس وخمسمائة، ويقول الزركلي إن حياته بين 505 و591 هـ، أي بين 1112 و1195 م بحسب ما أثبته. {cite:shadharat-dhahab vol. 6 p. 501} {cite:al-aalam vol. 4 p. 124} وينبه محقق «شذرات الذهب» إلى أن نسبته تحرفت في الأصل والمطبوع إلى «المري» والصواب «المريي». {cite:shadharat-dhahab vol. 6 p. 501}
 
-## سیوٹا
-وہ سیوٹا میں تعینات رہا، اور سلطان نے اسے مراکش بلایا تاکہ وہ اس معاملے میں انتہائی دیانت داری سے بات کرے۔ وہ 591 کی جنگ کے آغاز پر مارا گیا۔ {cite:shadharat-dhahab p. 787}
+## نشأته وطلبه
+يقول الزركلي إن مولده كان في قنشاير من عمالة المرية، وإن نسبته إلى حجر بن ذي رعين من حمير، وإنه تعلم بالمرية وسافر في الطلب إلى قرطبة وإشبيلية وغرناطة، وجمع برنامجاً لسماعاته. {cite:al-aalam vol. 4 p. 124} ويقول ابن العماد إنه قرأ «صحيح البخاري» على شريح، وسمع فأكثر عن أبي الحسن بن مغيث وابن العربي والكبار، وتفنن في العلوم، وبرع في الحديث، وطال عمره وشاع ذكره. {cite:shadharat-dhahab vol. 6 p. 501}
+
+## تنقله وزهده
+يذكر الزركلي أنه لما احتل العدو المرية سنة 542 رحل مع أهله إلى مرسية، واستدعي لولايات ومراتب فأبى. وينقل عن السبتي، أي ابن رشيد، أنه كان زاهداً قربه بنو الدنيا وملوكها ففر، فأقام مدة بفاس واستوطن سبتة سنة 563 إلى أن توفي. {cite:al-aalam vol. 4 p. 124} ويقول ابن العماد إنه سكن سبتة فدعاه السلطان إلى مراكش ليسمع منه، وكان غاية في العدالة في هذا الشأن. {cite:shadharat-dhahab vol. 6 p. 501}
+
+## كتبه ووفاته
+يقول الزركلي إن كتبه ضاعت في حادثة المرية ما عدا البرنامج، فقد رآه السبتي ونعته بأنه جامع. {cite:al-aalam vol. 4 p. 124} وتوفي في أول صفر من سنة إحدى وتسعين وخمسمائة. {cite:shadharat-dhahab vol. 6 p. 501}

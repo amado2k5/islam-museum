@@ -2,8 +2,8 @@
 id: person/usayd-ibn-hudayr
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/usayd-ibn-hudayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/usayd-ibn-hudayr.md}
 ---
 ابو یحییٰ سعید، جو ہدیر بن سمک الاشیلی العوسی کے بیٹے تھے، اسلام سے پہلے یثرب کے بنو عبدالاشال کے رہنما، نائٹ اور اشرافیہ تھے۔ {cite:mubarakpuri-raheeq}
 
@@ -12,4 +12,7 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 انہوں نے عقبہ کے دوسرے وعدے کو بارہ کپتانوں میں سے ایک کے طور پر دیکھا۔ بدر اور ہودس موجود تھے اور نبی کے ساتھ ثابت قدمی سے کھڑے تھے؛ وہ صحابہ اللہ کے عظیم رسولوں میں سے تھے اور ان میں سے تھے جن پر فرشتوں نے قرآن نازل کیا۔ {cite:mubarakpuri-raheeq}
 
 ## عمر عبد الکافی کے سلسلہ شرح الحکم العطائیہ سے
-عمر عبدالکافی روایت کرتے ہیں کہ سید ابن الحدیر رات کو قرآن پڑھ رہے تھے جب انہوں نے گھوڑے پر سوار ہو کر اس کے اوپر کچھ دیکھا جو چراغوں والی چھتری کی طرح تھا۔ انہوں نے قرآن دہرانا بند کر دیا؛ نبی وسلم نے فرمایا: "اے استاد، تلاوت کرو" اور وضاحت کی کہ فرشتے تلاوت کے لیے نیچے آئے ہیں، اور اگر وہ تلاوت جاری رکھتے تو مدینہ کے لوگ بھی ان کے پیچھے ہوتے۔ {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:34:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:34:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:35:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:35:30} وہ نتیجہ اخذ کرتے ہیں کہ جب کوئی نیک شخص حاضر دل سے پڑھتا ہے تو اس کی تلاوت پر رحم نازل ہوتا ہے۔ {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:35:30}
+عمر عبدالکافی روایت کرتے ہیں کہ سید ابن الحدیر رات کو قرآن پڑھ رہے تھے جب انہوں نے گھوڑے پر سوار ہو کر اس کے اوپر کچھ دیکھا جو چراغوں والی چھتری کی طرح تھا۔ انہوں نے قرآن دہرانا بند کر دیا؛ نبی نے فرمایا: "اے استاد، تلاوت کرو" اور وضاحت کی کہ فرشتے تلاوت کے لیے نیچے آئے ہیں، اور اگر وہ تلاوت جاری رکھتے تو مدینہ کے لوگ بھی ان کے پیچھے ہوتے۔ {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:34:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:34:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:35:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:35:30} وہ نتیجہ اخذ کرتے ہیں کہ جب کوئی نیک شخص حاضر دل سے پڑھتا ہے تو اس کی تلاوت پر رحم نازل ہوتا ہے۔ {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:35:30}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں لکھا ہے کہ ان کی کونیہ ابو یحییٰ تھی، اور کہا جاتا ہے کہ ابو عتیق تھے، اور وہ اوسی اشیلی کے انصاری تھے اور عقبہ کی رات بارہ کپتانوں میں سے ایک تھے۔ انہوں نے بہت پہلے اسلام قبول کر لیا تھا اور عقلمند اشرافیہ میں شمار ہوتے تھے {cite:islamenc 108/10222}.

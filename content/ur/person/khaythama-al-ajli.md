@@ -2,12 +2,12 @@
 id: person/khaythama-al-ajli
 lang: ur
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b54, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/139" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/khaythama-al-ajli.md}
 ---
 ## خلاصہ
-خیثم بن جحشہ عجلی عبادت گزار تھے۔ دنیا کا دھوکا ظاہر ہوا تو اس سے منہ موڑ لیا، اور اس کی حقیقت واضح ہوئی تو آخرت کی طرف جلدی کی۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو نعیم]] نے «[[work/hilyat-al-awliya|حلیۃ الاولیاء]]» کی دسویں جلد میں ⁦(نمبر 493)⁩ صفحہ 139 پر ان کا ترجمہ لکھا ہے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/139}
+خیثمہ بن جہشہ العجلی ان عبادت گزاروں میں سے تھے جنہوں نے اپنی فریب دیکھتے ہی دنیا سے منہ موڑ لیا اور جب ان کی حقیقت واضح ہوئی تو آخرت کی طرف دوڑنے لگے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو ہاں]] وہ اسے نوٹس نمبر 493 جلد دسویں میں دیتا ہے [[work/hilyat-al-awliya|العولیہ حلیات]], صفحہ 139 پر۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/139}
 
-## نصیحت کے اشعار
-شریح عابد بیان کرتے ہیں کہ انہوں نے خیثم بن جحشہ عجلی کو وہ اشعار پڑھتے سنا جو دنیا کے طالبوں سے خطاب کرتے ہیں۔ ان میں کہا گیا کہ دنیا اپنے طالبوں کو مار دیتی ہے، اور ہر روز اس کا ایک نیا شوہر ہوتا ہے، اور بلا جسم میں آہستہ آہستہ اثر کرتی ہے۔ وہ موت کے لیے زادِ راہ تیار کرنے کی تلقین کرتے ہیں، کیونکہ کوچ کا اعلان کرنے والا پکار چکا ہے۔ اشعار کے بعض الفاظ اسکین میں واضح نہیں، اس لیے یہاں درج نہیں کیے گئے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/139}
+## انتباہی آیات
+شریح العابد روایت کرتے ہیں کہ انہوں نے خیثمہ بن جہشہ العجلی کو ایسی آیات پڑھتے سنا جو دنیا سے چھیڑ چھاڑ کرنے والوں کے لیے تھیں۔ کہتے ہیں کہ عالم اپنے رشتہ داروں کو قتل کرتا ہے، وہ ہر روز نیا شوہر لیتا ہے، اور عذاب آہستہ آہستہ جسم کو متاثر کرتا ہے۔ وہ مردوں کے لیے کھانا فراہم کرنے کی دعا کرتے ہیں کیونکہ جو جانے کا اعلان کرتا ہے وہ پہلے ہی نماز پڑھ چکا ہوتا ہے۔ آیات کے کچھ الفاظ صاف صاف کرنے میں واضح نہیں ہوتے اور یہاں ذکر نہیں کیے جاتے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/139}

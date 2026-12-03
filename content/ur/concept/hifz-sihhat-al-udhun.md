@@ -2,8 +2,8 @@
 id: concept/hifz-sihhat-al-udhun
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/hifz-sihhat-al-udhun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/hifz-sihhat-al-udhun.md}
 ---
 ## دیکھ بھال اس کے قابل ہے
 کان کا خیال رکھا جانا چاہیے: گرمی، سردی، ہوا اور بہت عجیب چیزوں سے محفوظ رکھا جائے تاکہ پانی یا جانور اندر نہ جائیں؛ ان کی مٹی صاف کریں؛ پھر معلوم تیل ہفتے میں ایک بار ڈالیں — یہ بہت اچھا ہے؛ اور اس بات کا خیال رکھنا چاہیے کہ سوجن، چھالے، یا السر نہ بڑھیں کیونکہ وہ کان کو نقصان پہنچائیں (قطروں کے نام نہیں ہوتے {cite:canon-ibn-sina-print-v2 p.217}

@@ -2,16 +2,17 @@
 id: person/ashraf-umar-rasulid
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ashraf-umar-rasulid.md}
 ---
-## خلاصہ
-الملک الاشرف ممہد الدین عمر بن [[person/muzaffar-yusuf-rasulid|مظفر یوسف]]، یمن میں [[polity/rasulid-dynasty|بنو رسول]] کے چوتھے بادشاہ تھے۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+الاشرف محمد الدین عمر بن [[person/muzaffar-yusuf-rasulid|المظفر یوسف]]، چوتھا حکمران [[polity/rasulid-dynasty|راسولڈیز]] یمن میں۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## ان کی حکومت
-وہ سنہ 694 ھ میں اپنے والد کے بعد تخت نشین ہوئے۔ ان کے بھائی داؤد شحر کے گورنر تھے، جنہوں نے اپنے لیے بیعت طلب کی اور اقتدار میں ان سے جھگڑا کیا۔ اشرف نے اپنے لشکر بھیجے، جنہوں نے داؤد کو شکست دی اور انہیں قید کر دیا۔ {cite:tarikh-ibn-khaldun-ibar}
+## حکمت
+انہوں نے 694 ہجری میں اپنے والد کی جگہ لی۔ ان کے بھائی داؤد مہینے کے گورنر تھے، خود کو حکمران سمجھتے تھے، اور ان سے تعلقات پر بات چیت کی۔ الاشرف نے اپنی فوجیں بھیجیں، جنہوں نے انہیں شکست دے کر قید کر دیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## وفات
-وہ اپنی حکومت پر قائم رہے یہاں تک کہ ان کی ایک لونڈی نے انہیں زہر دے دیا، اور وہ سنہ 696 ھ میں، حکومت کے بیس مہینے بعد، فوت ہو گئے۔ {cite:tarikh-ibn-khaldun-ibar}
+انہوں نے اپنی حکومت جاری رکھی یہاں تک کہ ان کے درباریوں نے انہیں زہر دیا، اور وہ 696 ہجری میں، اقتدار سنبھالنے کے بیس ماہ بعد، وفات پا گئے۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## نوٹس
-- واحد ماخذ ابن خلدون ⁦(العبر)⁩ ہے، جس کا صفحہ ڈیٹا کے مطابق 1527 ہے؛ تاریخ کی تبدیلی اخذ شدہ ہے۔ اضافی ماخذ درکار ہے۔
+- واحد ماخذ ابن خلدون کی کتاب "دی ویلز" ہے، صفحہ 1527 کے مطابق ادارے کے اعداد و شمار کے مطابق۔ تاریخی تبدیلی اخذ کی گئی۔

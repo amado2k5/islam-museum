@@ -2,17 +2,18 @@
 id: person/jabala-ibn-al-ayham
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/jabala-ibn-al-ayham.md}
 ---
 
 ## خلاصہ
-جبلہ بن الایہم، [[polity/ghassanid-kingdom|غسانی]] خاندان کے آخری بادشاہ تھے، جو رومی حکمرانوں کے عامل بن کر [[place/al-sham|شام]] کے عربوں پر حکمرانی کرتے تھے؛ وہ عمر بن الخطاب کے عہد میں اسلام کے تابع ہوئے۔ {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/34}
+جبالا ابن الایہم، آخری [[polity/ghassanid-kingdom|الغسانی]] بادشاہ، جو عربوں پر بازنطینی ایجنٹ تھے [[place/al-sham|دمشق]]. انہوں نے عمر ابن خطاب کے زمانے میں اسلام قبول کیا {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/34}.
 
-## «الرحيق المختوم» میں
-غسانی شام میں رومی بادشاہوں کے عامل بن کر حکمرانی کرتے رہے، یہاں تک کہ سن 13 ہجری میں یرموک کی جنگ ہوئی، اور ان کے آخری بادشاہ جبلہ بن الایہم امیر المؤمنین عمر بن الخطاب کے عہد میں اسلام کے تابع ہوئے۔ {cite:mubarakpuri-raheeq p.27} {cite:tarikh-ard-al-quran 2/80-82}
+## بند رس میں
+غسانیوں نے شام پر مسلسل حکومت جاری رکھی، بازنطینی بادشاہوں کے ایجنٹ کے طور پر کام کرتے ہوئے، یہاں تک کہ 13 ہجری میں یرموک کی جنگ ہوئی۔ ان کے آخری بادشاہ، جبالا ابن ایحام، نے مومنین کے رہنما عمر ابن خطاب کے دور حکومت میں اسلام قبول کیا {cite:mubarakpuri-raheeq p.27} {cite:tarikh-ard-al-quran 2/80-82}.
 
-## یہاں درج نہ ہونے والی روایت
-جبلہ کے مرتد ہونے اور تھپڑ کے بعد رومیوں سے جا ملنے کا قصہ، جو اخباری روایت کرتے ہیں، «الرحیق» میں ذکر نہیں؛ یہاں صرف مصنف کا بیان درج کیا گیا ہے۔
+## یہاں کیا بات نہیں کی گئی
+جبالا کے پیچھے ہٹنے اور ایک تھپڑ کے بعد بازنطینیوں کی طرف فرار کی کہانی، جیسا کہ مورخین نے بیان کیا ہے، امرت میں ذکر نہیں ہے۔ صرف وہی جو مصنف نے کہا ہے یہاں درج ہے۔
 
-## کم عمر قارئین کے لیے
-جبلہ غسان کے آخری بادشاہ تھے؛ یرموک کی جنگ کے بعد عمر کے دور میں اسلام لے آئے۔
+## نوجوان زائرین کے لیے
+جبال غسان کا آخری بادشاہ تھا۔ اس نے یرموک میں شکست کے بعد، خلیفہ عمر کے دور میں اسلام قبول کیا۔

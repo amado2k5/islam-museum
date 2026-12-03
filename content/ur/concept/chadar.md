@@ -2,17 +2,12 @@
 id: concept/chadar
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
- review: published
-provenance:
- generated_by: "Claude Code (OCR-harvest worker H)"
- model: claude-opus-5-5
- run: ocr-harvest-2026-11-04
- source: "source/brookes-gardens-of-paradise-1987, pp. 141-147"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/chadar.md}
 ---
 ## تعریف
-چادر مغل باغ میں دو چبوتروں کو جوڑنے والی پتھر کی ڈھلوان ہے جس پر پانی تیزی سے بہتا ہے؛ اس کی سطح نقش یا ابھار سے کھردری کی جاتی ہے تاکہ پانی کی لہریں اور چمک بڑھیں۔ مسلسل آبشاروں کے ساتھ یہ کشمیر کے سیڑھی دار باغوں کی سطحوں کو جوڑنے کا ایک ذریعہ تھی۔ {cite:brookes-gardens-of-paradise-1987 p.141}
+چادر مغل باغ میں ایک ڈھلوان پتھریلی ڈھلوان ہے جو دو برآمدوں کو جوڑتی ہے، جن کے گرد پانی بہتا ہے، اور اس کی سطح کو کندہ کاری یا ابھار سے توڑا جاتا ہے تاکہ لہریں اور چمک بڑھائی جا سکے۔ مسلسل آبشاروں کے ساتھ، یہ کشمیر گارڈنز کی سطحوں کو جوڑنے کے ذرائع میں سے ایک تھا۔ {cite:brookes-gardens-of-paradise-1987 p.141}
 
 ## مثالیں
-[[person/john-brookes|بروکس]] اس کا ذکر [[building/shalimar-bagh-srinagar|شالامار باغ]] میں، [[building/nishat-bagh|نشاط باغ]] میں جہاں ہر سطح کی تبدیلی پر آبشار یا چادر ہے، اور [[building/chashma-shahi|چشمہ شاہی]] میں کرتے ہیں جہاں پانی پھسلن جیسی تنگ اور ڈھلوان چادر سے گرتا ہے۔ {cite:brookes-gardens-of-paradise-1987 p.141} {cite:brookes-gardens-of-paradise-1987 p.144} {cite:brookes-gardens-of-paradise-1987 p.147} بروکس کی رائے ہے کہ ہندوستان کی یہ تیز پانی کی روایت بعد میں فارس میں زندیوں اور پھر قاجاریوں کے آبی باغوں تک واپس پہنچی۔ {cite:brookes-gardens-of-paradise-1987 p.122}
+[[person/john-brookes|بروکس]] یہ اس میں دیکھا جاتا ہے [[building/shalimar-bagh-srinagar|شالیمار باغ]]; میں [[building/nishat-bagh|نشاط باغ]], جہاں ہر سطح میں تبدیلی کے ساتھ ایک کاسکیڈ یا بہتا ہوا چادر ہوتا ہے؛ اور پر [[building/chashma-shahi|چشمہ شاہی]], جہاں پانی ایک بہت ڈھلوان، تنگ چھت سے سلائیڈ کی طرح گرتا ہے۔ {cite:brookes-gardens-of-paradise-1987 p.141} {cite:brookes-gardens-of-paradise-1987 p.144} {cite:brookes-gardens-of-paradise-1987 p.147} بروکس کا ماننا ہے کہ پانی کے بہاؤ کی یہ بھارتی روایت بعد میں زند کے پانی کے باغات اور پھر فارس کے قاجاریوں تک پھیل گئی۔ {cite:brookes-gardens-of-paradise-1987 p.122}

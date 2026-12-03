@@ -2,8 +2,8 @@
 id: person/abd-al-baqi-al-haddad
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abd-al-baqi-al-haddad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abd-al-baqi-al-haddad.md}
 ---
 ## جائزہ
 عبد الباقی ابن حمزہ ابن حسین الحداد، الفرادی الحنبلی ابو الفتح؛ 425 میں پیدا ہوئے، ایک صالح اور نیک شیخ تھے جو فقہ کے قریب تھے۔ انہوں نے وراثت کے قانون اور حساب میں کردار ادا کیا، اور ابو محمد الجواهری کی بات سنی۔ {cite:shadharat-dhahab p. 399-400}

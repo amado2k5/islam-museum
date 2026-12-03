@@ -2,16 +2,17 @@
 id: person/philip-ii-spain
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/philip-ii-spain.md}
 ---
 ## خلاصہ
-اسپین کا شہزادہ، شہنشاہ [[person/charles-v|چارلس پنجم]] کا بیٹا، بعد میں بادشاہ {cite:dawlat-uthmaniyya-salabi p. 242}۔
+ہسپانوی شہزادہ، بادشاہ کا بیٹا [[person/charles-v|چارلس پنجم]]، بعد میں بادشاہ {cite:dawlat-uthmaniyya-salabi p. 242}.
 
-## وهران کی رپورٹ
-اس کے پاس کونت وہران نے فاس جانے والے وفد کی رپورٹ بھیجی، 963ھ/1555ء میں تجویز کردہ ہسپانوی-مغربی مہم کے بارے میں {cite:dawlat-uthmaniyya-salabi p. 242}۔
+## اوران رپورٹ
+کاؤنٹ آف الکوڈیت نے اسے فیض سے اپنے سفارت خانے سے عثمانیوں کے خلاف مجوزہ ہسپانوی-مراکشی مہم 963/1555 کی رپورٹ بھیجی {cite:dawlat-uthmaniyya-salabi p. 242}.
 
 ## پرتگال کا الحاق
-جب شہزادہ [[person/don-antonio-portugal|دون انتونیو]] اس کی افواج کا مقابلہ نہ کر سکا تو 988ھ/1580ء میں ہسپانیہ نے پرتگال ضم کر لیا، اور فلپ 27 جمادی الثانی 989ھ/31 جولائی 1581ء کو دارالحکومت لشبون میں داخل ہوا {cite:dawlat-uthmaniyya-salabi p. 270-271}۔
+شہزادے کے بعد [[person/don-antonio-portugal|ڈان انتونیو]] اپنی فوجوں کا مقابلہ کرنے میں ناکامی کے باعث، اسپین نے 988/1580 میں پرتگال کو ضم کر لیا، اور فلپ 27 جمادا دوم 989/31 جولائی 1581 کو دارالحکومت لزبن میں داخل ہوا {cite:dawlat-uthmaniyya-salabi p. 270-271}.
 
-## المنصور کے ساتھ قریب الوقوع معاہدہ
-اس نے [[person/ahmad-al-mansur-al-sadi|احمد المنصور]] کے ساتھ عثمانی مداخلت کے مقابل مراکش کو فوجی امداد دینے کا قریب الوقوع معاہدہ کیا، جس کے بدلے شہر العرائش اور دیگر مراعات دیے جانے تھے {cite:dawlat-uthmaniyya-salabi p. 271}۔
+## المنصور کے ساتھ قریبی معاہدہ
+فوجی معاہدے کے قریب [[person/ahmad-al-mansur-al-sadi|احمد المنصور]] عثمانی مداخلت کے خلاف مراکش کو فوجی امداد فراہم کرنا، بدلے میں لاراش شہر اور دیگر رعایتیں {cite:dawlat-uthmaniyya-salabi p. 271}.

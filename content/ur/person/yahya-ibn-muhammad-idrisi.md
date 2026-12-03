@@ -2,13 +2,14 @@
 id: person/yahya-ibn-muhammad-idrisi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/yahya-ibn-muhammad-idrisi.md}
 ---
 ## جائزہ
-یحیی بن محمد بن ادریس بن ادریس حسنی ادریسی بادشاہوں میں سے ایک بادشاہ تھے، جنہیں زرکلی مراکش والے کہتے ہیں اور اس لفظ سے مراد مغرب کا ملک ہے؛ ان کا دارالحکومت فاس تھا، اور وہ 250ھ، یعنی 864ء میں فوت ہوئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}۔ اپنے بھائی علی کی وفات کے بعد 234ھ میں ان کی نامزدگی سے حکمران بنے، اور ان کی سیرت اچھی رہی {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}۔
+یحییٰ ابن محمد بن ادریس ابن ادریس الحسنی ادریسیدوں کا بادشاہ تھا، جنہیں الزرکیلی نے مراکش کے لوگوں کو کہا ⁦(مغرب سے اس کا وعدہ)⁩؛ اس کا دارالحکومت فاس تھا، اور وہ 250 ہجری ⁦(864 عیسوی)⁩ میں وفات پا گیا۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}. وہ اپنے بھائی علی کی وفات کے بعد 234 ہجری میں علی کی تقرری کے مطابق اقتدار میں آیا، اور اس کا رویہ اچھا تھا {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}.
 
-## تعمیرات
-انہیں تعمیر سے لگاؤ تھا؛ فاس میں انہوں نے حمام اور سرائیں بنوائیں، اور ان کے عہد میں شہر والے تعمیر کی طرف مائل ہوئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}۔ اندلس، افریقیہ اور مغرب کے باقی علاقوں سے لوگ فاس آئے تو شہر اپنے باسیوں کے لیے تنگ پڑ گیا، چنانچہ شہر کے باہر نواحی بستیاں بسائی گئیں، اور انہی کے دنوں میں جامع القرویین بنی {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}۔
+## عمارت
+وہ تعمیرات کے شوقین تھے: فاس میں انہوں نے غسل خانہ بنایا اور قیام کیا، اور وہاں کے لوگ ان کے دور میں تعمیر کرنے لگے {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}. لوگ اندلس، افریقہ اور مراکش کے باقی حصوں سے شہر آئے، یہاں تک کہ یہ اپنے باشندوں کے لیے بہت چھوٹا ہو گیا، اس لیے مضافات ⁦(ارباد)⁩ اس کے باہر تعمیر کیے گئے؛ قراویوں مسجد ان کے زمانے میں تعمیر کی گئی {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}.
 
 ## وفات
-وہ فاس میں فوت ہوئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}۔ اندراج میں ان کا سالِ ولادت نہیں دیا گیا؛ اس کی جگہ صفر چھپے ہیں۔
+وہ فاس میں وفات پا گئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}. اندراج میں پیدائش کا سال ذکر نہیں ہے؛ ان کی جگہ صفر چھپے ہوتے ہیں۔

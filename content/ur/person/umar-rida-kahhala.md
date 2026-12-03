@@ -2,17 +2,17 @@
 id: person/umar-rida-kahhala
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/alam-al-nisa-kahhala-risala-1984-v1 PDF pp. 5, 7–8" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/umar-rida-kahhala.md}
 ---
 ## خلاصہ
-عمر رضا کحالہ [[work/alam-al-nisa-kahhala|اعلام النساء فی عالمی العرب والاسلام]] کے مرتب ہیں؛ انہوں نے اس کے مقدمے پر [[place/damascus|دمشق]] میں 1379ھ ⁦(1959ء)⁩ کی تاریخ ڈالی۔ {cite:alam-al-nisa-kahhala-risala-1984-v1 p.5} {cite:alam-al-nisa-kahhala-risala-1984-v1 p.8}
+عمر رضا کہالہ ایک مسجد ہے [[work/alam-al-nisa-kahhala|عرب اور اسلامی علوم میں خواتین کی دنیا]]; انہوں نے اپنا تعارف دستخط کیا [[place/damascus|دمشق]] 1379 ہجری ⁦(1959 عیسوی)⁩ میں۔ {cite:alam-al-nisa-kahhala-risala-1984-v1 p.5} {cite:alam-al-nisa-kahhala-risala-1984-v1 p.8}
 
-## خواتین کے تراجم پر ان کا کام
-مقدمے میں وہ کہتے ہیں کہ انہوں نے عرب اور مسلم معاشرے کی زیادہ سے زیادہ مشہور خواتین کو تلاش کرنے کی پوری کوشش کی، انہیں حروفِ تہجی پر ترتیب دیا، ہر ترجمے کے بعد اس کے مصادر لکھے، اور اضافہ شدہ ایڈیشن میں پہلے ایڈیشن کے بعد ملنے والی خواتین شامل کیں۔ {cite:alam-al-nisa-kahhala-risala-1984-v1 p.7} {cite:alam-al-nisa-kahhala-risala-1984-v1 p.8}
+## خواتین کی سوانح حیات میں ان کا کام
+اپنے تعارف میں، وہ کہتے ہیں کہ انہوں نے پوری طاقت سے عرب اور مسلم کمیونٹی کی جتنی مشہور خواتین تلاش کی، انہیں حروف تہجی کے حساب سے ترتیب دیا، ہر اندراج کو اس کے ماخذ کے ساتھ فالو کیا، اور توسیع شدہ ایڈیشن میں پہلی کے بعد پائی جانے والی خواتین کو شامل کیا۔ {cite:alam-al-nisa-kahhala-risala-1984-v1 p.7} {cite:alam-al-nisa-kahhala-risala-1984-v1 p.8}
 
-## ننھے زائرین کے لیے
-عمر رضا کحالہ دمشق کے ایک مصنف تھے جنہوں نے عرب اور مسلم تاریخ کی ہزاروں مشہور خواتین کی کہانیاں ایک بڑی کتاب میں جمع کیں۔
+## نوجوان زائرین کے لیے
+عمر رضا کہلہ دمشق کے ایک مصنف تھے جنہوں نے عرب اور اسلامی تاریخ کی ہزاروں مشہور خواتین کی زندگیوں کو ایک بڑی کتاب میں جمع کیا۔
 
-## محققین کے لیے نوٹ
-- یہ کتاب اپنے مصنف کا ترجمہ نہیں دیتی؛ ان کی پیدائش و وفات کی تاریخیں کسی اور ماخذ سے شامل کی جائیں گی۔
+## تحقیقی نوٹس
+- کتاب اپنے مصنف کی سوانح حیات فراہم نہیں کرتی؛ پیدائش اور وفات کی تاریخیں شامل کرنے سے پہلے کسی اور ماخذ کی ضرورت ہوتی ہیں۔

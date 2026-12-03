@@ -2,8 +2,8 @@
 id: person/ibn-al-anmati-ismail
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-al-anmati-ismail.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-al-anmati-ismail.md}
 ---
 ## خلاصہ
 حافظ تقی الدین ابو الطاہر اسماعیل ابن عبداللہ بن عبداللہ المحسن المصری الشافعی، جنہیں ابن الانمتی کہا جاتا ہے؛ عمر ابن الحاجب نے کہا کہ وہ امام، قابل اعتماد اور نمایاں حفظ کرنے والے تھے جو فقہ، ادب، شاعری اور انسانی تاریخ میں وسیع پیمانے پر منتقل ہوتے ہیں۔ {cite:shadharat-dhahab}

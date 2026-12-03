@@ -2,14 +2,14 @@
 id: person/ahmad-al-bazanti
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ahmad-al-bazanti.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ahmad-al-bazanti.md}
 ---
 ## جائزہ
-احمد ابن محمد بن زید السکونی نے اپنی وفاداری ابو جعفر البزنتی سے ذکر کیا ہے، جو کوفہ کے ایک ممتاز عالم تھے۔ الزرکلی نے ان کی وفات کو سال 221 ہجری، یعنی 836 عیسوی سے منسوب کیا۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203} سال کے مطابق عمل کرتا ہے۔
+احمد ابن محمد بن زید السکونی کی بیعت کے ذریعے، ابو جعفر البزنتی، کوفہ کے ایک نیک انسان تھے۔ الزرکلی ان کی وفات 221 ہجری ⁦(836 عیسوی)⁩ میں درج کرتے ہیں لیکن پیدائش کا سال ذکر نہیں کرتے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}.
 
 ## ان کی سوانح حیات
-الزرکلی کہتے ہیں کہ ان کی ملاقات دو اماموں، الرضا اور ابو جعفر سے ہوئی، اور ان کے درمیان ان کا ایک بڑا مقام تھا {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}. یہ الماذی کی خودنوشت سے نہیں ہے، لیکن یہاں وضاحت کی گئی ہے کہ 'امام' اصطلاح بارہ اماموں کی اصطلاحات کے لیے استعمال ہوتی ہے، نہ کہ اہل السنہ کے لیے۔
+الزرکلی کہتے ہیں کہ انہوں نے دو اماموں الرضا اور ابو جعفر سے ملاقات کی، اور ان میں ان کی عزت تھی {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}. ان کا یہاں نام 'دو امام' امامیہ کی اصطلاحات کے مطابق ہے۔
 
-## تصانیف
-الزرکالی، "الکامی" اور "النوادر" {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203} اس نے اپنی کتابوں کا ذکر کیا۔
+## کتابیں
+الزرکلی اپنی کتابوں "الجامع" اور النوادر سے ذکر کرتے ہیں، اور اپنی سوانح حیات میں "منہاج المقال"، "فہرست الطوسی" اور "مشکات کی روشنی" کا حوالہ دیتے ہیں۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}.

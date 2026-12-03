@@ -2,12 +2,13 @@
 id: person/abu-shuayb-al-susi
 lang: ur
 source_lang: ar
-translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-shuayb-al-susi.md}
 ---
-## خلاصہ
+## جائزہ
 
-ابو شعیب صالح بن زیاد بن عبد اللہ بن اسماعیل بن ابراہیم بن الجارود سوسی رقی، [[person/abu-amr-ibn-al-ala|ابو عمرو بن العلاء]] کی قراءت کے دو راویوں میں سے ایک ہیں؛ دوسرے [[person/abu-umar-al-duri|دوری]] ہیں۔ 261ھ کے آغاز میں تقریباً نوے برس کی عمر میں فوت ہوئے۔ {cite:nashr-dahman-damascus-1345-v1 p. 144}
+ابو شعیب صالح ابن زیاد بن عبداللہ ابن اسماعیل ابن ابراہیم بن الجرود السوسی الروقی تلاوت کے ناقیوں میں سے ایک ہیں [[person/abu-amr-ibn-al-ala|ابو عمرو ابن العلاء]], ساتھ ہی [[person/abu-umar-al-duri|لیگ]]. وہ سال 261 ہجری کے آغاز میں تقریبا نوے سال کی عمر میں وفات پا گئے۔ {cite:nashr-dahman-damascus-1345-v1 p. 144}
 
-## سند اور طرق
+## چین اور ٹرانسمیشن لائنز
 
-سوسی نے ابو محمد [[person/yahya-ibn-al-mubarak-al-yazidi|یحییٰ بن المبارک یزیدی]] سے ابو عمرو کی قراءت پڑھی؛ ابن الجزری انہیں ضابط، محرر اور ثقہ قاری اور یزیدی کے جلیل ترین اور بڑے ساتھیوں میں شمار کرتے ہیں۔ {cite:nashr-dahman-damascus-1345-v1 p. 144} قراءات کی کتابوں میں ان سے دو بڑے طریق نکلتے ہیں: ابن جریر کا اور ابن جمہور کا؛ بعد والے سے شذائی اور شنبوذی کے طریق ہیں جنہیں ابن الجزری تفصیل سے بیان کرتے ہیں۔ {cite:nashr-dahman-damascus-1345-v1 p. 142}
+السوسی نے ابو محمد سے تلاوت کی [[person/yahya-ibn-al-mubarak-al-yazidi|یحییٰ بن المبارک الیزدی]] ابو عمرو سے؛ ابن الجزاری نے انہیں ایک دقیق، دقیق اور قابل اعتماد قاری کے طور پر بیان کیا ہے، اور وہ یزیدی صحابہ کے سب سے نمایاں اور عظیم ترین ساتھیوں میں شمار ہوتے ہیں۔ {cite:nashr-dahman-damascus-1345-v1 p. 144} اس سے کتابوں کی تلاوت میں دو عظیم خطوط ابھرتے ہیں: ابن جریر اور ابن جمہور؛ اور ان سے الشذحی اور الشنابودی کے راستے نکلتے ہیں، جنہیں ابن الجزاری تفصیل سے بیان کرتے ہیں۔ {cite:nashr-dahman-damascus-1345-v1 p. 142}

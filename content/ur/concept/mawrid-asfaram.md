@@ -2,20 +2,21 @@
 id: concept/mawrid-asfaram
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/mawrid-asfaram.md}
 ---
 
 ## ماہیت اور انتخاب
-پھول اور باریک جدا جدا ٹہنیاں، خاکستری اور زرد؛ بعض کے نزدیک اس کی قوت باذاورد جیسی ہے، اور ایک قسم سفیدی کی طرف زیادہ مائل اور ایک زردی کی طرف مائل ہوتی ہے۔ ابن ماسہ نے کہا: یہ جنگلی آس ہے۔ دوسروں نے کہا: یہ رومی عفار ہے۔ ابن ماسرجویہ نے کہا: یہ باذاورد جیسا ہے۔ خوزی نے کہا: یہ گھٹیا افسنتین کی قوت میں ہے اور اس سے زیادہ قابض۔ محقق کا حاشیہ کہتا ہے کہ یہ جنگلی آس ہے {cite:canon-ibn-sina-print-v1 p.569}۔
+پھول اور پتلے شاخیں الگ کرتے ہیں، سرمئی اور پیلی؛ کچھ کہتے ہیں کہ اس کی طاقت پدھورد جیسی ہے، اور ایک قسم سفید کی طرف زیادہ مائل ہے اور دوسری پیلے رنگ کی۔ ابن موسی نے کہا: یہ جنگلی مرٹل ہے۔ دوسرے کہتے ہیں کہ یہ رومی ورثے کی قسم ہے۔ ابن مسراجوئے نے کہا کہ یہ پدھورد کی طرح ہے۔ الخوزی نے کہا کہ یہ کمزور اور دو شیتوں کی طاقت میں زیادہ گرفت دار ہے۔ مدیر کے کنارے پر لکھا ہے کہ یہ جنگلی مرٹل ہے {cite:canon-ibn-sina-print-v1 p.569}.
 
 ## مزاج
-دوسرے درجے میں گرم خشک {cite:canon-ibn-sina-print-v1 p.569}۔
+گرم اور خشک دوسری کلاس {cite:canon-ibn-sina-print-v1 p.569}.
 
-## سر، کان اور دانت
-مرگی اور دماغ کی رطوبتوں میں مفید {cite:canon-ibn-sina-print-v1 p.569}۔
+## سر کے اعضاء
+مرگی اور دماغی نمی کے لیے فائدہ مند {cite:canon-ibn-sina-print-v1 p.569}.
 
-## نظامِ غذا
-معدے اور جگر کو مضبوط کرتا ہے اور اندرونی اعضاء پر گرنے میں مفید ہے {cite:canon-ibn-sina-print-v1 p.569}۔
+## خوراک کے اعضاء
+معدے اور جگر کو مضبوط کرتا ہے اور پاخانہ میں مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.569}.
 
 ## اخراجی اعضاء
-مقعد کے کیڑوں کے لیے فتیلے کے طور پر رکھا جاتا ہے {cite:canon-ibn-sina-print-v1 p.569}۔
+یہ اینل ورمز کے لیے سپوزٹری کے طور پر داخل ہوتا ہے {cite:canon-ibn-sina-print-v1 p.569}.

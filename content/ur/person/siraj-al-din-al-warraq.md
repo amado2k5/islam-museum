@@ -2,8 +2,8 @@
 id: person/siraj-al-din-al-warraq
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/siraj-al-din-al-warraq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/siraj-al-din-al-warraq.md}
 ---
 ## جائزہ
 عمر بن محمد بن حسن، ابو حفس، سراج الدین الورق، کو الزرکلی نے اپنے دور کے مصر کے شاعر کے طور پر ملقب کیا ہے۔ ان کی پیدائش 615 ہجری، 1219 عیسوی میں اور وفات 695 ہجری، 1296 ہجری میں ہوئی {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 63}.

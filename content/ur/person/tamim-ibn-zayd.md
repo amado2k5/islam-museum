@@ -2,14 +2,15 @@
 id: person/tamim-ibn-zayd
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/tamim-ibn-zayd.md}
 ---
-## خلاصہ
-تمیم بن زید الاتبی جنید کے بعد سندھ کے والی بنے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+تمیم بن زید العتابی، الجنید کے بعد سندھ کے حکمران {cite:futuh-buldan-maarif-1407}.
 
-## ولایت
-بلاذری بیان کرتے ہیں کہ وہ کمزور اور سست تھے، اور عربوں کے سخی لوگوں میں سے تھے۔ انہیں سندھ کے بیت المال میں اٹھارہ ہزار ہزار، یعنی ایک کروڑ اسی لاکھ طاطریہ درہم ملے، جنہیں انہوں نے جلد جلد خرچ کر دیا۔ {cite:futuh-buldan-maarif-1407}
+## ان کا دور حکومت
+البلدوری نے ذکر کیا کہ وہ کمزور اور کمزور تھے، اور وہ سب سے فیاض عربوں میں سے تھے۔ انہوں نے سندھ کے خزانے میں اٹھارہ ملین درہم پائے تھے، اس لیے انہوں نے انہیں خرچ کرنے میں جلدی کی {cite:futuh-buldan-maarif-1407}.
 
-فرزدق نے ان کو خنیس یربوعی کی قید کے بارے میں خط لکھا۔ جب نام ان پر مشتبہ ہوا تو انہوں نے حکم دیا کہ ہر اس شخص کو قید کیا جائے جس کا نام انہی حروف جیسا ہو۔ {cite:futuh-buldan-maarif-1407}
+الفرازدق نے انہیں خنیز الیربوعی کی برطرفی کے بارے میں لکھا۔ جب نام انہیں واضح نہ ہوا تو انہوں نے ان کے نام والے کسی بھی شخص کو ایسے حروف کے ساتھ برطرف کرنے کا حکم دیا {cite:futuh-buldan-maarif-1407}.
 
-وہ دیبل کے قریب ماءُ الجواميس کے مقام پر فوت ہوئے، اور ان کے زمانے میں مسلمان ہندوستان کے علاقوں سے نکل گئے۔ {cite:futuh-buldan-maarif-1407}
+وہ دیبول کے قریب، بفیلو کے پانیوں کے قریب انتقال کر گئے، اور ان کے دور میں مسلمانوں نے ہندوستانی زمینوں سے انخلاء اختیار کیا {cite:futuh-buldan-maarif-1407}.

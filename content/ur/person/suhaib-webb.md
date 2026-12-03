@@ -2,30 +2,41 @@
 id: person/suhaib-webb
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/suhaib-webb.md}
 ---
 
-# صہیب ویب
+# سہیب ویب
 
 ## خلاصہ
 
-صہیب ویب 29 جون 1972 کو اوکلاہوما، امریکا میں ولیم ویب کے نام سے ایک عیسائی خاندان میں پیدا ہوئے۔{cite:wikipedia-suhaib-webb-en}{cite:wikidata-suhaib-webb}
-انہوں نے 1992 میں اسلام قبول کیا اور قاہرہ کی جامعہ ازہر سے شریعت کی ڈگری حاصل کی۔{cite:wikipedia-suhaib-webb-en}{cite:wikipedia-suhaib-webb-ur}
-وہ بوسٹن کلچرل سینٹر کی اسلامی سوسائٹی کے امام رہے اور بعد میں نیویارک یونیورسٹی کے اسلامی مرکز میں رہائشی اسکالر بنے۔{cite:wikipedia-suhaib-webb-en}
+سہیب ویب 29 جون 1972 کو اوکلاہوما، ریاستہائے متحدہ میں ولیم ویب کے نام سے ایک عیسائی خاندان میں پیدا ہوئے۔{cite:wikipedia-suhaib-webb-en}{cite:wikidata-suhaib-webb}
+ویب نے 1992 میں اپنی جوانی کے ابتدائی دور میں اسلام قبول کیا۔{cite:wikipedia-suhaib-webb-en}
+ویب نے قاہرہ کی الازہر یونیورسٹی سے اسلامی شریعت میں ڈگری حاصل کی، بوسٹن میں اسلامک ایسوسی ایشن کے کلچرل سینٹر کے امام کے طور پر خدمات انجام دیں، اور بعد میں نیو یارک یونیورسٹی کے اسلامی مرکز میں رہائشی محقق کے طور پر کام کیا۔{cite:wikipedia-suhaib-webb-en}{cite:wikipedia-suhaib-webb-ar}
+ویب نے شریعت سائنسز کو دور سے پڑھانے کے لیے ایک الیکٹرانک ادارہ قائم کیا، جسے سہیب ویب انسٹی ٹیوٹ فار شریعت اسٹڈیز کہا جاتا ہے۔{cite:wikipedia-suhaib-webb-en}
 
-## زندگی و کیریئر
+## سفر
 
-اسلام قبول کرنے کے بعد ویب نے اسلامی علوم کی تعلیم حاصل کی، اوکلاہوما میں ایک سینیگالی شیخ سے پڑھا اور پھر قاہرہ گئے۔{cite:wikipedia-suhaib-webb-en}
-بوسٹن میں ان کی امامت نے انہیں امریکا کے نمایاں نوجوان ائمہ میں شامل کر دیا۔{cite:wikipedia-suhaib-webb-en}{cite:wikipedia-suhaib-webb-ar}
+ویب اوکلاہوما میں پلے بڑھے اور وہیں اپنی ابتدائی تعلیم حاصل کی، اس کے بعد اسلام قبول کیا۔{cite:wikipedia-suhaib-webb-en}
+1992 میں اسلام قبول کرنے کے بعد، ویب نے اسلامی علوم کی تعلیم شروع کی، جہاں انہوں نے اوکلاہوما میں ایک سینیگالی شیخ کے تحت تعلیم حاصل کی، پھر قاہرہ گئے جہاں انہوں نے الازہر یونیورسٹی سے شریعت میں ڈگری حاصل کی۔{cite:wikipedia-suhaib-webb-en}{cite:wikipedia-suhaib-webb-ar}
+ویب نے بوسٹن میں اسلامک ایسوسی ایشن کے ثقافتی مرکز کی قیادت کی، جو نیو انگلینڈ کے سب سے بڑے اسلامی مراکز میں سے ایک تھا، اور امریکہ کے سب سے نمایاں نوجوان اماموں میں شامل ہو گئے۔{cite:wikipedia-suhaib-webb-en}{cite:wikipedia-suhaib-webb-ar}
+بعد میں ویب نیو یارک منتقل ہو گئے، جہاں انہوں نے نیو یارک یونیورسٹی کے اسلامک سینٹر میں رہائشی محقق اور مبلغ کے طور پر کام کیا۔{cite:wikipedia-suhaib-webb-en}
 
-## کام
+## تصانیف
 
-ویب نے صہیب ویب انسٹیٹیوٹ آف سیکرڈ اسٹڈیز قائم کیا، جو مغرب میں مقیم طلبہ کے لیے اسلامی علوم کی آن لائن تدریس کا ادارہ ہے۔{cite:wikipedia-suhaib-webb-en}
-ان کے خطبات اور دروس خاص طور پر نوجوان امریکی مسلمانوں اور نو مسلموں میں مقبول ہیں۔{cite:wikipedia-suhaib-webb-en}{cite:wikipedia-suhaib-webb-ur}
+ویب نے امریکہ میں مسلمان نوجوانوں کے لیے سینکڑوں لیکچرز اور اسباق دیے، اور ان کی آڈیو اور ویڈیو ریکارڈنگز وسیع پیمانے پر پھیل گئیں۔{cite:wikipedia-suhaib-webb-en}{cite:wikipedia-suhaib-webb-ur}
+ان کے نمایاں کاموں میں سے ایک سہیب ویب انسٹی ٹیوٹ فار شریعت اسٹڈیز کی بنیاد رکھنا ہے، جو مغرب کے رہائشیوں کو شریعت سائنسز پڑھانے کے لیے ایک الیکٹرانک پلیٹ فارم ہے۔{cite:wikipedia-suhaib-webb-en}
+ویب کے اسباق شناخت، انضمام، اور مغربی معاشروں میں نئے مسلمانوں کے تجربے کے مسائل کو ایک ایسی زبان میں بیان کرتے ہیں جو اس کے سامعین کے قریب ہو۔{cite:wikipedia-suhaib-webb-en}
 
-## مآخذ
+## موقف اور تنقید
 
-- صہیب ویب — انگریزی وکیپیڈیا{cite:wikipedia-suhaib-webb-en}
-- صهيب ويب — عربی وکیپیڈیا{cite:wikipedia-suhaib-webb-ar}
-- صہیب ویب — اردو وکیپیڈیا{cite:wikipedia-suhaib-webb-ur}
-- صہیب ویب — وکی ڈیٹا Q4119332{cite:wikidata-suhaib-webb}
+یہ سیکشن مختلف حالات کو ذرائع میں رپورٹ شدہ طور پر پیش کرتا ہے اور میوزیم کا فیصلہ نہیں ہے۔
+ذرائع ویب کو ایک مبلغ کے طور پر دیکھتے ہیں جو امریکی سیاق و سباق کو براہ راست خطاب کرتے ہیں، اور وہ مغرب میں مسلمانوں کے مسائل پر اپنے واضح موقف کے لیے جانے جاتے ہیں۔{cite:wikipedia-suhaib-webb-en}
+کوئی بھی مشاورتی ذریعہ ویب کے اپنے فقہی مکتبہ فکر کو نہیں کہتا: عربی مضمون اپنے انفوباکس میں عمومی اصطلاح "اسلام" کے ساتھ کافی ہے، اور وکی ڈیٹا صرف "اسلام" کی قدر درج کرتا ہے، اس لیے ان کا عقیدہ میوزیم کے ڈیٹا میں "نامعلوم" کے طور پر درج ہے۔{cite:wikipedia-suhaib-webb-ar}{cite:wikidata-suhaib-webb}
+
+## حوالہ جات
+
+- سہیب ویب — انگریزی ویکیپیڈیا{cite:wikipedia-suhaib-webb-en}
+- سہیب ویب — عربی ویکیپیڈیا{cite:wikipedia-suhaib-webb-ar}
+- صہیب ویب — ويكيبيديا الأردية{cite:wikipedia-suhaib-webb-ur}
+- سہیب ویب — ویکی ڈیٹا Q4119332{cite:wikidata-suhaib-webb}

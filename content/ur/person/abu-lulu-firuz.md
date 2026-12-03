@@ -2,15 +2,15 @@
 id: person/abu-lulu-firuz
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-lulu-firuz.md}
 ---
+## جائزہ
+ابو لولو فیروز، عبد [[person/al-mughira-ibn-shuba|المقیرہ ابن الشعبہ]]، جو عیسائی تھا۔ اپیل [[person/umar-ibn-al-khattab|عمر ابن الخطاب]] شہر کے بازار میں، عمر اپنے زخموں کی تاب نہ لاتے ہوئے انتقال کر گئے۔ {cite:tabari-tarikh-abu-al-fadl j.4 p.190} {cite:tabari-tarikh-abu-al-fadl j.4 p.192}
 
-## خلاصہ
-ابو لؤلؤہ فیروز [[person/al-mughira-ibn-shuba|مغیرہ بن شعبہ]] کے غلام تھے، اور عیسائی تھے۔ انہوں نے مدینہ کے بازار میں [[person/umar-ibn-al-khattab|عمر بن الخطاب]] کو زخمی کیا، اور اسی سے وہ فوت ہوئے {cite:tabari-tarikh-abu-al-fadl j.4 p.190} {cite:tabari-tarikh-abu-al-fadl j.4 p.192}.
+## ال-سیوتی کا ناول
+السیوتی کے مطابق، وہ پتھر ساز، چکی اور بڑھئی تھے۔ المغیرہ نے عمر سے کہا کہ وہ اسے شہر میں داخل ہونے کی اجازت دے اور اس پر ٹیکس عائد کیا؛ اس نے عمر سے شکایت کی، جس نے اسے تبدیل نہیں کیا۔ اس نے ہوا سے چلنے والی ہوا کی چکی بنانے کی دھمکی دی۔ {cite:tarikh-khulafa-minhaj-1434}
 
-## سیوطی کی روایت
-سیوطی کے ہاں وہ چکیاں بناتے تھے، اور وہ لوہار، نقاش اور بڑھئی بھی تھے۔ مغیرہ نے ان کے لیے عمر سے مدینہ میں داخلے کی اجازت مانگی اور ان پر محصول مقرر کیا، تو انہوں نے عمر سے شکایت کی مگر کچھ نہ بدلا گیا۔ تو انہوں نے دھمکی دی کہ وہ ایسی چکی بنائیں گے جو ہوا سے پیسے۔ {cite:tarikh-khulafa-minhaj-1434}
+پھر اس نے صبح کی نماز سے پہلے اندھیرے میں اسے دو دھاری خنجر سے چھرا گھونپ دیا۔ وہ بھی اس کے ساتھ زخمی ہوا، ان میں سے چھ مارے گئے، پھر اس نے خودکشی کر لی۔ {cite:tarikh-khulafa-minhaj-1434}
 
-پھر انہوں نے نماز کے اندھیرے میں دو دھاری خنجر سے ان پر وار کیا، اور ان کے ساتھ تیرہ آدمی زخمی ہوئے جن میں سے چھ فوت ہوئے، پھر انہوں نے خود کو قتل کر لیا {cite:tarikh-khulafa-minhaj-1434}.
-
-ڈیٹا میں واقعے کی تاریخ نہیں ملتی، اس کے لیے دوسرے ماخذ کی ضرورت ہے۔
+ڈیٹا ایونٹ کی تاریخ ریکارڈ نہیں کرتا، اس لیے اضافی ماخذ کی ضرورت ہوتی ہے۔

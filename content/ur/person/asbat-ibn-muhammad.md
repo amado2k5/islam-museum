@@ -2,10 +2,11 @@
 id: person/asbat-ibn-muhammad
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/asbat-ibn-muhammad.md}
 ---
 ## جائزہ
-اسباط بن محمد، ابو محمد کوفی، محدث تھے جن کی وفات 200ھ کو ہوئی جو تقریباً 815ء بنتا ہے ⁦(اخذ کردہ تبدیلی)⁩، جیسا کہ صفدی اور ابن العماد بیان کرتے ہیں {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 249} {cite:shadharat-dhahab vol. 2 p. 474}۔
+اسبت ابن محمد، ابو محمد الکوفی، حدیث کے مترجم تھے جو 200 ہجری میں، تقریبا 815 عیسوی ⁦(التووال المستقلس)⁩ میں وفات پا گئے، جیسا کہ الصفدی اور ابن العماد نے بیان کیا ہے {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 249} {cite:shadharat-dhahab vol. 2 p. 474}.
 
-## روایت اور توثیق
-صفدی لکھتے ہیں کہ وہ عبید بن اسباط کے والد تھے، ابن معین نے انہیں ثقہ کہا، اور بخاری، مسلم، ترمذی، ابو داود، نسائی اور ابن ماجہ نے ان سے روایت کی {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 249}۔ ابن العماد کہتے ہیں کہ وہ ثقہ اور صاحبِ حدیث تھے اور اعمش اور ان کے ہم طبقہ لوگوں سے روایت کرتے تھے {cite:shadharat-dhahab vol. 2 p. 474}۔ ابن العماد کتاب «المغنی» سے بھی نقل کرتے ہیں کہ وہ اسباط بن محمد قرشی ثقہ اور مشہور ہیں، اور اسی اقتباس میں ابن سعد کی رائے بھی آتی ہے کہ وہ ثقہ ہیں مگر ان میں کچھ کمزوری ہے {cite:shadharat-dhahab vol. 2 p. 474-475}۔
+## جمع کرانا اور جائزہ
+صفدی کہتے ہیں کہ وہ عبید ابن اسماعت کے والد تھے، اور ابن معین انہیں قابل اعتماد سمجھتے تھے، اور بخاری، مسلم، ترمذی، ابو داود، النسائی اور ابن ماجہ نے ان سے روایت کی {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 8 p. 249}. ابن عماد کہتے ہیں کہ وہ قابل اعتماد اور حدیث کے ماہر تھے، جیسا کہ الامیش اور ان کی نسل سے روایت کیا گیا ہے {cite:shadharat-dhahab vol. 2 p. 474}. ابن العماد نے المغنی کے کام کا بھی ذکر کیا ہے، جنہیں انہوں نے اسبت ابن محمد القرشی کے طور پر بیان کیا، جو قابل اعتماد اور معروف تھے۔ یہ اقتباس ابن سعد کے اس نظریے کو بھی شامل کرتا ہے کہ وہ قابل اعتماد تھے مگر کمزور تھے {cite:shadharat-dhahab vol. 2 p. 474-475}.

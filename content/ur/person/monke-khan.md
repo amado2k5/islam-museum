@@ -2,12 +2,14 @@
 id: person/monke-khan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/monke-khan.md}
 ---
-## خلاصہ
-منکوفان بن طولی بن چنگیز خان، خانِ اعظم۔ وہ اوگدائی کے بعد تخت پر بیٹھے۔ وہ [[person/hulagu|ہلاکو]] اور [[person/qubilay-khan|قبلائی]] کے بھائی تھے۔ {cite:tarikh-ibn-khaldun-ibar p.1536}
+
+## جائزہ
+مونگکے خان، تولوئی کے بیٹے، چنگیز خان کے بیٹے، عظیم خان۔ اوسیدی کے جانشین بنے۔ وہ بھائی تھے [[person/hulagu|ہولاگو]] و [[person/qubilay-khan|کوپیلائی]]. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
 ## ابن خلدون کی روایت میں
-انہوں نے چغتائی کی اولاد کو، چنگیز خان کی اپنے والد کے لیے کی گئی وصیت کو نافذ کرتے ہوئے، ماوراء النہر پر ان کے چچا کو مقرر کیا۔ ان کے بھائی برکہ، جو قپچاق کے حکمران تھے، نے انہیں مشورہ دیا کہ خلافت کے علاقوں پر قبضہ کر لیں، تو انہوں نے اجازت دے دی۔ {cite:tarikh-ibn-khaldun-ibar p.1536}
+شغتائی کے بیٹوں نے اپنے والد کے چچا کو دریائے آکسس کے پیچھے کی زمینوں پر مقرر کیا، تاکہ چنگیز خان کی وصیت پر عمل درآمد کیا جا سکے۔ ان کے بھائی برکے، جو کبشق کے بادشاہ تھے، نے انہیں خلافت کی زمینیں قبضے میں لینے کی ترغیب دی اور اجازت دی۔ {cite:tarikh-ibn-khaldun-ibar p.1536}
 
-جب انہیں اسماعیلیوں کے معاملے کی خبر ہوئی تو انہوں نے اپنے بھائی ہلاکو کو ان سے لڑنے کے لیے بھیجا، اور قبلائی کو خطا کے علاقوں پر حملے کے لیے روانہ کیا۔ ہلاکو نے اسماعیلیوں کو شکست دی اور ان کے قلعے فتح کیے، پھر بغداد کی طرف روانہ ہوا۔ {cite:tarikh-ibn-khaldun-ibar p.1536}
+اسے اسماعیلیوں کے احکامات کا علم ہوا، اس نے اپنے بھائی ہلاکو کو ان سے لڑنے بھیجا، اور ایک قبائلی آدمی کو خیتائی کی زمینوں پر حملہ کرنے بھیجا۔ ہلاگو نے اسماعیلیوں پر حملہ کیا، ان کے قلعے فتح کیے، اور پھر بغداد کی طرف مارچ کیا۔ {cite:tarikh-ibn-khaldun-ibar p.1536}
