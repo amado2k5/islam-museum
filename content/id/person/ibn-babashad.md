@@ -2,11 +2,11 @@
 id: person/ibn-babashad
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-babashad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibn-babashad.md}
 ---
 ## Ringkasan
-Abu al-Hasan Tahir ibn Ahmad ibn Babshadh al-Masri al-Jawhari al-Nahwi dan penulis al-Tasanif; ia masuk ke Baghdad sebagai pedagang di al-Jawhār, belajar di bawah bimbingan para ulamanya, dan melayani Amr di Diwan al-Inṣṭ. Para juru tulis al-Ṣṣṭ tidak melanjutkan buku-buku mereka sampai diberikan kepadanya, dan ia memiliki pangkat untuk itu. {cite:wafayat-ayan}
+Abu al-Hasan Tahir ibn Ahmad ibn Bashad, seorang tukang emas dan tata bahasa al-Masri serta penulis; ia masuk ke Baghdad untuk berdagang batu mulia dan belajar dari para cendekiawan, lalu melayani Amr di diwan—dan karya seorang juru tulis hanya dikirim setelah ditinjau oleh orang yang ditunjuk. {cite:wafayat-ayan}
 
-## Asketisme dan karya-karyanya
-Kemudian ia menjadi pertapa dan menginginkan pelayanan, menjadi mandiri di hadapan Tuhan, dan merawat rumahnya, sehingga ia setia kepada Tuhan hingga kematiannya. Di antara karya-karyanya adalah pengantar dan penjelasan, komentar atas kalimat-kalimat, penjelasan kitab prinsip oleh Ibn al-Sarraj, dan naskah bahwa ia meninggal sebelum selesai, hampir lima belas jilid; dikatakan bahwa ia meninggal dalam posisi terbaring dari sebuah ruangan, awalnya dari Daylam, dan dengan kata asing yang berarti anak orang baik. {cite:wafayat-ayan}
+## Karya dan Karyanya
+Kemudian ia meninggalkan pengetahuan, meninggalkan pelayanan, puas dengan Tuhan, dan menutupi keluarganya—dan kebaikan mengikutinya hingga kematiannya. Di antara karya-karyanya terdapat pengantar dan penjelasannya, komentar tentang unta, komentar tentang asal-usul Ibn al-Sarraj, dan hampir lima belas manuskrip yang belum lengkap pada saat kematiannya; dikatakan bahwa ia meninggal saat jatuh dari atap; asal-usulnya dari Dilam, dan Babashad adalah kata Persia yang berarti 'anak dari orang benar.' {cite:wafayat-ayan}

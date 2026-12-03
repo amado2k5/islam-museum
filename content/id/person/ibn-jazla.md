@@ -2,11 +2,11 @@
 id: person/ibn-jazla
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-jazla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibn-jazla.md}
 ---
 ## Ringkasan
-Abu Ali Yahya ibn Isa ibn Jazla adalah seorang tabib dari Asbut, di Dataran Atas; ia seorang Kristen, memeluk Islam, dan menulis risalah yang membantah orang Kristen serta membuktikan bahwa Islam adalah agama yang benar. Alasan ia masuk Islam adalah karena kebersamaannya yang terus-menerus dengan Abu Ali ibn al-Walid hingga Tuhan membimbingnya melalui dirinya. Ia belajar di bawah bimbingan Abu al-Hasan Ali ibn Ridwan Hibatullah ibn al-Hasan, dan mempraktikkan kedokteran di bawah bimbingannya. {cite:wafayat-ayan}
+Abu Ali Yahya ibn Isa ibn Jazla, seorang tabib dari Assiut di Mesir Hulu; seorang Kristen yang memeluk agama Kristen dan menulis risalah yang membantah orang Kristen serta membuktikan bahwa Islam adalah agama yang benar — alasan pertobatannya adalah bersama Abu Ali ibn al-Walid sampai Tuhan menularkannya melalui tangan-Nya; ia belajar di bawah bimbingan Abu al-Hasan Ali ibn Ridwan dan mempraktikkan kedokteran bersamanya. {cite:wafayat-ayan}
 
 ## Karya-karyanya
-Ia menulis sebuah buku untuk Imam Al-Muqtadi bi-Amr Allah, termasuk 'Taqwim al-Abdan,' 'Minhaj al-Bayan fima usl-inan fi uslās,' 'Al-Ishara fi Talkhis al-Ifara,' serta sebuah risalah yang memuji pengobatan serta kesesuaiannya dengan Syariah. {cite:wafayat-ayan}
+Imam al-Muqtadi bi-Amr Allah menulis buku Taqwim al-Abdan, Minhaj al-Bayan tentang apa yang digunakan manusia, Al-Ishara tentang ekspresi singkat, dan sebuah risalah yang memuji pengobatan serta kesesuaiannya dengan Syariah. {cite:wafayat-ayan}
