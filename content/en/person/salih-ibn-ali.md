@@ -2,16 +2,17 @@
 id: person/salih-ibn-ali
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salih-ibn-ali.md}
 ---
 ## Overview
-Salih ibn Ali ibn Abd Allah ibn al-Abbas, one of the commanders of the Abbasid mission, and its first governor over Syria {cite:futuh-buldan-maarif-1407}.
+Saleh bin Ali bin Abdullah bin Abbas, salah satu pemimpin misi Abbasiyah dan penguasa pertamanya atas Suriah {cite:futuh-buldan-maarif-1407}.
 
-## Mount Lebanon
-According to al-Baladhuri, news reached him that some people on Mount Lebanon had complained of the tax agent of Baalbek, and that the Byzantines had colluded with them. He sent them men who killed their combatants, confirmed those who remained in their religion and returned them to their villages, and exiled some of the people of Lebanon. al-Awza'i then wrote his well-known letter to him denouncing the seizure of the common people for the sins of the elite. See [[event/al-awzai-letter-to-salih|al-Awza'i's letter to Salih]] {cite:futuh-buldan-maarif-1407}.
+## Gunung Lebanon
+Menurut Baldhouri, ia menerima kabar bahwa beberapa orang di Gunung Lebanon telah mengadu kepada pejabat pajak di Baalbek, dan bahwa Bizantium telah bersekongkol dengan mereka. Ia mengirim orang-orang yang membunuh para pejuang mereka, menguatkan mereka yang tetap berpegang pada iman mereka, mengembalikan mereka ke desa, dan mengasingkan beberapa penduduk Lebanon. Al-Awza'i kemudian menulis surat terkenalnya yang mengutuk pendudukan rakyat biasa karena dosa-dosa elit. Lihat [[event/al-awzai-letter-to-salih|Surat Al-Ouzi kepada Saleh]] {cite:futuh-buldan-maarif-1407}.
 
-## The house in Ramla
-The house of the dyers in Ramla passed to his heirs, when it was confiscated together with the property of the Umayyads {cite:futuh-buldan-maarif-1407}.
+## Rumah di Ramla
+Rumah pewarna di Ramla diwariskan kepada ahli warisnya ketika rumah tersebut disita bersama dengan properti Umayyah {cite:futuh-buldan-maarif-1407}.
 
-## The pursuit of Marwan
-He set out in pursuit of Marwan ibn Muhammad, together with Abu Awn Abd al-Malik ibn Yazid and Amir ibn Isma'il al-Madhhiji. They caught up with him in Egypt, where he was camped at Busir. They attacked his camp by night, calling out "Vengeance for Ibrahim!" {cite:muruj-al-dhahab p.233}.
+## Mengejar Marwan
+Ia berangkat mengejar Marwan ibn Muhammad, bersama Abu Awn Abd al-Malik ibn Yazid dan Amir ibn Ismail al-Madhaji. Mereka menangkapnya di Mesir, tempat ia berkemah di Busir. Mereka menyerang perkemahannya pada malam hari sambil berteriak, "Balas dendam Abraham!" {cite:muruj-al-dhahab p.233}.

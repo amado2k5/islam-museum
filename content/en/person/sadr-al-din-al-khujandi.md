@@ -2,13 +2,14 @@
 id: person/sadr-al-din-al-khujandi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sadr-al-din-al-khujandi.md}
 ---
 ## Overview
-Sadr al-Din al-Khujandi, head of the Shafi'is in Isfahan. Ibn al-Athir reports that after the governor there, he was the leading authority over all its people {cite:kamil-ibn-al-athir p.238-239}.
+Sadr al-Din al-Khujandi, kepala Syafi'i di Isfahan. Ibn al-Athir menyebutkan bahwa setelah gubernur di sana, ia menjadi otoritas utama atas seluruh rakyatnya {cite:kamil-ibn-al-athir p.238-239}.
 
-## Handing over Isfahan
-He wrote to the Diwan in Baghdad offering to hand the city over to whichever of the Diwan's forces arrived, because the people of Isfahan disliked the army of the Khwarazm Shah. The army of the Caliph al-Nasir arrived in the year 591 AH, the Khwarazmians left the city, and the Caliph's army took possession of it {cite:kamil-ibn-al-athir p.238-239}.
+## Pengiriman Isfahan
+Ia menulis surat kepada Diwan di Baghdad, menawarkan untuk menyerahkan kota kepada pasukan Diwan mana pun yang datang, karena penduduk Isfahan tidak menyukai pasukan Khwarazm Shah. Pasukan Khalifah al-Nasir tiba pada tahun 591 H, dan Khwarazmian meninggalkan kota, serta pasukan khalifah merebutnya {cite:kamil-ibn-al-athir p.238-239}.
 
-## Notes for researchers
-- The entry rests on al-Kamil alone. It needs an additional source.
+## Catatan untuk Peneliti
+- Pintu masuk hanya bergantung pada Camille. Butuh sumber tambahan.

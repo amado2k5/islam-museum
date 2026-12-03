@@ -2,17 +2,17 @@
 id: person/rifaa-al-tahtawi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rifaa-al-tahtawi.md}
 ---
+## Ringkasan
+Rifa'a ibn Badawi al-Tahtawi (sekitar 1801–1873 M) adalah seorang ulama Mesir, yang dianggap oleh al-Zarkali sebagai salah satu pilar kebangkitan Mesir modern {cite:al-aalam tarjama}.
 
-## Overview
-Rifa'a ibn Badawi al-Tahtawi (around 1801–1873 CE), an Egyptian scholar whom al-Zirikli counts among the pillars of Egypt's modern renaissance {cite:al-aalam tarjama}.
+## Kehidupan dan pendidikannya
+Ia lahir di Tahta dan pergi ke Kairo pada tahun 1223 H, di mana ia belajar di Al-Azhar. Garis keturunannya berasal dari Al-Husayn al-Sibt, menurut Al-Zarkali {cite:al-aalam tarjama}.
 
-## His life and education
-He was born in Tahta and went to Cairo in 1223 AH, where he studied at al-Azhar. According to al-Zirikli, his lineage connects him to al-Husayn the grandson {cite:al-aalam tarjama}.
+## Misi dan Terjemahan
+Pemerintah Mesir mengirimnya sebagai imam untuk shalat dan berkhotbah bersama delegasi pemuda ke Eropa, di mana ia belajar bahasa Prancis serta geografi dan sejarah. Ketika kembali, ia menjadi kepala penerjemahan di sekolah kedokteran dan mendirikan surat kabar "Al-Waqa'e' Al-Misriyya" {cite:al-aalam tarjama}.
 
-## The mission and translation
-The Egyptian government sent him as imam for prayer and preacher with the mission of young men to Europe. He studied French and translated works on geography and history. When he returned he was made head of translation at the medical school, and he founded the newspaper "al-Waqai' al-Misriyya" {cite:al-aalam tarjama}.
-
-## His works
-al-Zirikli names among his books, as translator, "Qala'id al-Mafakhir fi Gharib Awa'id al-Awa'il wa al-Awakhir"; "al-Murshid al-Amin fi Tarbiyat al-Banat wa al-Banin"; "Ghayat al-Ijaz" on the prophetic biography; "Anwar Tawfiq al-Jalil" on the history of Egypt; and an Arabic version of the French civil code {cite:al-aalam tarjama}.
+## Karya-karyanya
+Al-Zarkali menyebutkan dari bukunya "Kalung Kemuliaan dalam Kembalinya Aneh Yang Awal dan Akhir," "Panduan Terpercaya dalam Pendidikan Anak Perempuan dan Anak Laki-laki," "Keringkasan Tertinggi" tentang biografi Nabi, "Anwar Tawfiq al-Jalil" dalam Sejarah Mesir, dan Arabisasi Hukum Sipil Prancis {cite:al-aalam tarjama}.

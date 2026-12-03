@@ -2,22 +2,23 @@
 id: person/salih-ibn-kaysan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salih-ibn-kaysan.md}
 ---
-## Overview
-Salih ibn Kaysan, the trustworthy imam and hafiz Abu Muhammad — also said Abu al-Harith — the Medinan tutor; tutor to the sons of Umar ibn Abd al-Aziz. He is said to be a client of Banu Ghifar, and also said of Banu Amir. He saw Abd Allah ibn al-Zubayr and Abd Allah ibn Umar, and Yahya ibn Ma'in held that he heard from them. He died after 140 AH. {cite:siyar-alam-nubala-ideas-house p.2016}
+## Ringkasan
+Salih ibn Kaysan, Imam yang dipercaya, Hadits, Abu Muhammad, juga disebut Abu al-Harith al-Madani al-Muaddib, seorang guru Umar ibn Abd al-Aziz; dikatakan dia adalah mantan Banu Ghafar, dan juga dikatakan sebagai orang bebas Banu Amir. Dia melihat Abdullah ibn al-Zubayr dan Abdullah ibn Umar, dan Yahya ibn Ma'in mengatakan dia mendengar kabar dari mereka. Dia meninggal setelah tahun seratus empat puluh itu. {cite:siyar-alam-nubala-ideas-house p.2016}
 
-## In Tahdhib al-Tahdhib
-Ibn Hajar gives him his own entry in Tahdhib al-Tahdhib, no. 682 under Sad — Salih: "Salih ibn Kaysan al-Madani, Abu Muhammad — also said Abu al-Harith — tutor to the sons of Umar ibn Abd al-Aziz"; he transmitted from Ibn al-Zubayr, Salim ibn Abd Allah ibn Umar, Ubayd Allah ibn Abd Allah ibn Utba, Urwa ibn al-Zubayr, Nafi the client of Ibn Umar, Nafi the client of Abu Qatada, Nafi ibn Jubayr ibn Mut'im, Abd al-Rahman ibn Humayd ibn Abd al-Rahman ibn Awf, al-Qasim ibn Muhammad ibn Abi Bakr, al-Zuhri, Abu al-Zinad, Muhammad ibn Ajlan and others; and from him transmitted Malik, Ibn Ishaq, Ibn Jurayj, Ma'mar, Ibrahim ibn Sa'd, Hammad ibn Zayd, Sulayman ibn Bilal, Ibn Uyayna and others. {cite:tahdhib-tahdhib p.891}
+## Di Tahdhib al-Tahdhib
+Ibn Hajar menulis biografinya dalam 'Tahdhib al-Tahdhib' dengan nomor 682 dalam bab 'Al-Sad' - Salih: 'Salih ibn Kaysan al-Madani Abu Muhammad, juga disebut Abu al-Harith, seorang guru Umar ibn Abd al-Aziz'; ia menceritakan dari Ibn al-Zubayr, Salim ibn Abdullah ibn Umar, Ubayd Allah ibn Abdullah ibn Utbah, Urwah ibn al-Zubayr, Nafi' si mantan merdeka dari Ibn Umar, Nafi' ibn Jubayr ibn Mut'im, Abd al-Rahman ibn Humayd ibn Abd al-Rahman ibn 'Awf, al-Qasim ibn Muhammad ibn Abi Bakr, al-Zuhri, Abu al-Zinad, Muhammad ibn Ajlan, dan lainnya. Dari mereka adalah Malik, Ibn Ishaq, Ibn Jurayh, Mu'mar, Ibrahim ibn Sa'd, Hammad ibn Zayd, Sulayman ibn Bilal, Ibn Uyaynah, dan lainnya. {cite:tahdhib-tahdhib p.891}
 
-## His accreditation
-Mus'ab al-Zubayri said he combined hadith, fiqh and honourable conduct; Harb said Ahmad was asked about him and exclaimed approval; Ya'qub ibn Shayba called him a reliable authority; Abu Hatim said "Salih is dearer to me than Aqil because he is Hijazi; he is one who saw Ibn Umar and is reliable, counted among the Successors"; al-Nasa'i and Ibn Khirash called him reliable, as did al-Ijli. {cite:tahdhib-tahdhib p.892}
+## Melukai dan memodifikasinya
+Mus'ab al-Zubayri berkata: Ia sangat memahami hadis, fiqh, dan kesatria; Harb berkata: Ahmad ditanya tentang dirinya dan berkata, 'Bakh bakh'; dan Ya'qub ibn Shaybah berkata: Salih itu dapat dipercaya dan dapat dipercaya; Abu Hatim berkata: Salih lebih disayangi oleh saya daripada Aqil karena ia adalah Hijazi, dan ia termasuk di antara mereka yang melihat Ibn Umar, dan ia dapat dipercaya serta dihitung di antara Tabi'in. Al-Nasa'i dan Ibn Kharash berkata: dapat dipercaya; dan Al-Ajli berkata: dapat dipercaya. {cite:tahdhib-tahdhib p.892}
 
-## His standing with the critics
-Ibn Ma'in said: "Among al-Zuhri's companions none is more established than Malik, then Salih ibn Kaysan"; Isma'il al-Qadi reported Ali ibn al-Madini saying Salih is more senior in isnad than al-Zuhri — to the degree of Ibn Umar ibn al-Zubayr — and Ibn Ma'in said Salih was older than al-Zuhri and had heard Ibn Umar ibn al-Zubayr; Ali ibn al-Madini also said he did not meet Uqba ibn Amir but transmitted through a man from him. {cite:tahdhib-tahdhib p.892}
+## Statusnya di kalangan para cendekiawan
+Ibn Ma'in berkata: Di antara para sahabat al-Zuhri, tidak ada yang lebih dapat dipercaya daripada Malik dan kemudian Salih ibn Kaysan; Isma'il al-Qadi berkata dari Ali ibn al-Madini: Salih lebih tua dari al-Zuhri sampai dia adalah Ibn Umar ibn al-Zubayr. Ibn Ma'in mengatakan Salih lebih tua dari al-Zuhri, dia mendengar dari Ibn Umar ibn al-Zubayr; Ali ibn al-Madini juga berkata: Dia tidak bertemu Uqbah ibn 'Amir; dia biasa menceritakan dari seorang pria darinya. {cite:tahdhib-tahdhib p.892}
 
-## His death
-Ibn Sa'd reported from al-Waqidi that he died in Medina in 140 AH; it was also placed in the year of Muhammad ibn Abd Allah ibn al-Hasan's revolt. Ibn Hajar then quotes al-Hakim claiming he died aged over 160 having become al-Zuhri's pupil at seventy — and remarks: "this is an ugly exaggeration, implying Salih was born before the Prophet's mission, and I do not know where al-Hakim took it from." {cite:tahdhib-tahdhib p.892}
+## Kematiannya
+Ibn Sa'd menceritakan dari al-Waqidi: Ia wafat di Madinah pada tahun seratus empat puluh; hal ini juga dikatakan dalam riwayat Muhammad ibn Abdullah ibn Hasan. Ibn Hajar melaporkan dari al-Hakim bahwa ia meninggal pada usia lebih dari seratus enam puluh tahun dan menjadi murid al-Zuhri pada usia tujuh puluh tahun. Kemudian ia berkomentar: "Ini adalah risiko yang memalukan, yang berarti bahwa Salih ibn Kaysan lahir sebelum misi Nabi"; "Saya tidak tahu di mana ini terjadi pada al-Hakim." {cite:tahdhib-tahdhib p.892}
 
-## In Ibn Hibban's Thiqat and later works
-Ibn Hibban said in al-Thiqat he was among the jurists of Medina who collected hadith and fiqh, of fine bearing and honour, and that it was said he heard Ibn Umar though he did not regard it as established; al-Khalili said in al-Irshad he was a hafiz and imam, that men older than him — Umar and Ibn Dinar — transmitted from him, and that Musa ibn Uqba, though his peer, used to narrate from him. {cite:tahdhib-tahdhib p.892}
+## Dalam catatan terpercaya Ibn Hibban dan buku-buku para sarjana kemudian
+Ibn Hibban berkata dalam Al-Thiqat: Ia termasuk di antara ahli hukum Madinah dan ulama hadits serta firisprudensi, memiliki penampilan dan kehormatan. Dikatakan juga bahwa ia mendengar dari Ibn Umar dan apa yang saya lihat masih terjaga; Al-Khalili berkata dalam Al-Irshad: Ia adalah seorang penghafal dan imam, yang diceritakan darinya oleh orang-orang yang lebih tua dari Umar dan Ibn Dinar. Musa ibn Uqbah biasa menceritakan darinya saat ia bersama para bangsawannya. {cite:tahdhib-tahdhib p.892}

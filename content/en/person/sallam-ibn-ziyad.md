@@ -2,12 +2,13 @@
 id: person/sallam-ibn-ziyad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sallam-ibn-ziyad.md}
 ---
 ## Overview
-Sallam ibn Ziyad ibn Abi Sufyan, the son of [[person/ziyad-ibn-abi-sufyan|Ziyad ibn Abi Sufyan]]. He was governor of Khurasan for Mu'awiya and Yazid, and the Sallam river in Basra is attributed to him {cite:futuh-buldan-maarif-1407}.
+Salm ibn Ziyad ibn Abi Sufyan, ibn [[person/ziyad-ibn-abi-sufyan|Ziyad ibn Abi Sufyan]]. Ia pernah menjadi gubernur Khurasan di Muawiyah dan Yazid di wilayah angkatan laut, dan Sungai Salam di Basra dikaitkan dengannya {cite:futuh-buldan-maarif-1407}.
 
-## What al-Baladhuri reports
-al-Baladhuri reports that Yazid appointed him over Khurasan, and that the people of Khwarazm made peace with him for four hundred thousand. He crossed the river with his wife, who was the first Arab woman to cross it. Then Ibn al-Zubayr fined him four million dirhams and imprisoned him, but he dug through the prison wall. Abd al-Malik appointed him over Khurasan, and he died in Basra {cite:futuh-buldan-maarif-1407}.
+## Apa yang disebutkan Al-Baldhouri
+Al-Balduri menceritakan bahwa ia mengincar Khorasan, dan bahwa rakyat Khwarezmim membuat perjanjian dengannya untuk empat ratus ribu. Ia menyeberangi sungai bersama istrinya, yang merupakan wanita Arab pertama yang menyeberanginya. Kemudian Ibn al-Zubayr mendendanya empat juta dirham dan memenjarakannya, tetapi ia menggali tembok penjara. Abd al-Malik menunjuknya sebagai pengawas Khorasan dan meninggal di Basra {cite:futuh-buldan-maarif-1407}.
 
-The entry needs an additional source. The data does not record the page references of the account.
+Input memerlukan sumber tambahan. Data tidak mencatat peninjau halaman akun.

@@ -2,16 +2,17 @@
 id: person/sahl-ibn-harun
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sahl-ibn-harun.md}
 ---
 ## Overview
-Sahl ibn Harun, head of the House of Wisdom and scribe over the treasuries of wisdom {cite:duha-islam p.427}.
+Sahl ibn Harun, kepala Rumah Kebijaksanaan dan penulis Harta Kebijaksanaan {cite:duha-islam p.427}.
 
-## Keeper of the Greek books
-Ibn Nubata reports that al-Ma'mun made him keeper of the treasury of Greek books that had been brought from Cyprus. These were the books of the philosophers which were handed over to al-Ma'mun when he made peace with the lord of al-Jazira and asked him for that treasury {cite:duha-islam p.427}.
+## Penjaga Buku Yunani
+Ibn Nubata menceritakan bahwa al-Ma'mun mengangkatnya sebagai penjaga harta karun buku-buku Yunani yang dibawa dari Siprus. Ini adalah buku-buku para filsuf yang diserahkan kepada al-Ma'mun ketika ia berdamai dengan tuan pulau dan meminta kas tersebut {cite:duha-islam p.427}.
 
-## His literary work
-He was one of the modern Arabic poets, and, according to Duha al-Islam, one of those accused of Shu'ubiyya {cite:duha-islam p.435}.
+## Karya Sastranya
+Ia adalah salah satu penyair Arab kontemporer, dan menurut kejelasan Islam, ia termasuk di antara mereka yang dituduh sebagai seorang Shabiya {cite:duha-islam p.435}.
 
-## Notes for researchers
-- The entry rests on Duha al-Islam alone. It needs an additional source.
+## Catatan untuk Peneliti
+- Entri ini hanya bergantung pada pengorbanan Islam. Butuh sumber tambahan.

@@ -2,13 +2,14 @@
 id: person/saada-bint-kurayz
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/saada-bint-kurayz.md}
 ---
 
-## Summary
-Sa'da bint Kurayz ibn Rabi'a ibn Abd Shams al-Abshamiyya, a soothsayer of the Arabs' soothsayers and a poetess of their poets, maternal aunt of [[person/uthman-ibn-affan|Uthman ibn Affan]] {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197}.
+## Ringkasan
+Saadi bint Kariz bin Rabi'ah bin Abd Shams al-Abbashamiya, seorang pendeta wanita di antara para pendeta Arab dan seorang penyair di antara para penyair mereka, bibi dari pihak ibu [[person/uthman-ibn-affan|Othman bin Affan]] {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197}.
 
-## The prophecy to Uthman
-Uthman related that he was in the court of the Kaaba when word came that Muhammad had married Ruqayya, daughter of Utba ibn Abi Lahab, and grief entered him; he went home and found his aunt Sa'da sitting with her family, having foretold for her people. She recited to him her verses: "Rejoice — thrice odd, then thrice, then three more… you are a firstborn and you have met a firstborn; by God you have married a blossoming steed" {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197}. She then told him that Muhammad ibn Abd Allah had come to him with the revelation and the criterion {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197}.
+## Spekulasi untuk Osman
+Uthman ibn Affan menceritakan bahwa ia berada di halaman Ka'bah ketika ia dibawa kisah pernikahan Ruqayyah dengan Ibn Abdul Muttalib. Ia diliputi kesedihan, sehingga ia kembali ke rumah dan bertemu dengan bibinya Saada, yang duduk bersama keluarganya, yang telah menebak tentang bangsanya. Ia membacakan bait-baitnya kepadanya: "Aku bersukacita, dan aku akan hidup tiga kali lebih dari itu, lalu tiga kali lagi." "Kau masih perawan dan telah bertemu perawan, demi Tuhan, kau telah menikahi seekor kuda yang sedang mekar." {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197}. Kemudian dia memberitahunya bahwa Muhammad telah menerima wahyu dan kriteria {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197}.
 
-Uthman then went to Abu Bakr al-Siddiq and told him what his aunt had said; Abu Bakr answered "By God your aunt spoke true — this Muhammad ibn Abd Allah has been sent by God with His message" {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197-198}. Uthman married Ruqayya, and Sa'da composed verses on his Islam and marriage opening "He was guided — and by God He guides to the truth" {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 198}. Ibn Hajar records her in al-Isaba and Ibn Abd al-Hadi in al-Iqd al-Tamm {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 198}.
+Kemudian Uthman pergi kepada Abu Bakr al-Siddiq dan memberitahukan kabar bibi dari pihak ibu. Abu Bakr berkata kepadanya: "Demi Allah, aku telah berkata benar kepadamu, bibi dari pihak ibu. Ini Muhammad ibn Abdullah, yang Allah utuskan dengan pesan-Nya." {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197-198}. Othman menikah dengan Ruqayyah, dan Saadi membacakan ayat-ayat tentang pertobatan dan pernikahannya, dimulai dengan "Maka bimbinglah dia, dan Allah akan membimbing menuju kebenaran." {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 198}. Istilah ini disebutkan oleh Ibn Hajar dalam Al-Isabah dan Ibn Abdulhadi dalam Al-'Iqd Al-Tamam {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 198}.

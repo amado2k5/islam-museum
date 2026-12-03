@@ -2,13 +2,17 @@
 id: person/said-ibn-al-musayyab
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/said-ibn-al-musayyab.md}
 ---
 ## Overview
-Sa'id ibn al-Musayyab, a senior Successor and one of the jurists of Medina. al-Raheeq al-Makhtum mentions him in its account of the livestock of the Jahiliyya that belonged to their idols {cite:mubarakpuri-raheeq p.37}.
+Saeed ibn Al-Musayyib, salah satu khalifah besar dan ahli hukum Madinah. Ia disebutkan melalui nektar yang disegel dalam narasinya tentang ternak dari era pra-Islam, yang merupakan salah satu berhala mereka. {cite:mubarakpuri-raheeq p.37}.
 
-## In the introduction to al-Raheeq al-Makhtum
-al-Raheeq al-Makhtum reports that Sa'id ibn al-Musayyab stated that the livestock of the bahira, the sa'iba, the wasila and the ham belonged to the idols of the people of the Jahiliyya {cite:mubarakpuri-raheeq p.37} {cite:sahih-al-bukhari 1/499}. See [[concept/sacred-livestock-jahiliyya|the bahira and the sa'iba]].
+## Di bagian depan nektar tertutup
+Nektar yang disegel menyebutkan bahwa Saeed ibn Al-Musayyib menyebutkan bahwa ternak di danau, sa'iba, Wasila, dan dagingnya milik berhala orang-orang yang tidak tahu. {cite:mubarakpuri-raheeq p.37} {cite:sahih-al-bukhari 1/499}. lihat [[concept/sacred-livestock-jahiliyya|Danau dan Saiba]].
 
-## Not covered here
-His biography, jurisprudence and transmission will be added from their own sources. This entry has not yet been written from a dedicated book about him.
+## Apa yang tidak disebutkan di sini
+Biografi, yurisprudensi, dan yurisprudensinya akan ditambahkan dan dikutip dari sumber mereka sendiri. Entri ini belum ditulis dari buku yang didedikasikan untuknya.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasinya sebagai Abu Muhammad al-Qurashi al-Makhzumi, salah satu Tabi'in terkemuka. Ia lahir pada tahun 13 dan menjadi ulama masyarakat Madinah serta penguasa Tabi'in pada masanya. Ia adalah otoritas utama dalam mengeluarkan fatwa dan disebut sebagai ahli hukum para ahli hukum. Dilaporkan dari dirinya bahwa ia tidak melewatkan doa berjamaah selama empat puluh tahun, dan kematiannya diperkirakan pada tahun 93 atau 94 {cite:islamenc 108/10184}.

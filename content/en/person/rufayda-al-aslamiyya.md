@@ -2,19 +2,20 @@
 id: person/rufayda-al-aslamiyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rufayda-al-aslamiyya.md}
 ---
 
-## Overview
-[[person/rufayda-al-aslamiyya|Rufayda al-Aslamiyya]], a Companion known for nursing the sick and wounded in the mosque. She had a well-known tent to which the wounded were carried {cite:nisa-hawl-alrasul p.232}.
+## Ringkasan
+[[person/rufayda-al-aslamiyya|Rufaida al-Aslamiya]] Seorang teman wanita yang dikenal merawat orang sakit dan terluka di masjid, dan dia memiliki tenda terkenal untuk mengangkut yang terluka. {cite:nisa-hawl-alrasul ص232}.
 
-## Rufayda's tent at the Trench
-Her first mention in the book is connected with the battle of the Trench, when [[person/sad-ibn-muadh|Sa'd ibn Mu'adh]] was struck by an arrow in his arm-vein and badly wounded. The Prophet said: "Place him in the tent of Rufayda, which is in the mosque, until I visit him from nearby" {cite:nisa-hawl-alrasul p.232} ([[event/battle-of-the-trench|the battle of the Trench]]).
+## Tenda Rafida di parit
+Penyebutan pertamanya dalam buku ini berkaitan dengan Pertempuran Parit, ketika dia terluka [[person/sad-ibn-muadh|Saad bin Muadh]] Dia mengenai panah di hitamnya dan melukainya parah. Nabi berfirman: "Tempatkan dia di tenda Rufaydah di masjid sampai aku segera mengembalikannya." {cite:nisa-hawl-alrasul ص232}. ([[event/battle-of-the-trench|Pertempuran Parit]])
 
-## Her care for the wounded
-The book says that she supervised the sick and wounded, treated them, and looked after them, and that she spent on this from her own money and took no wage for it {cite:nisa-hawl-alrasul p.233}.
+## Pelayanannya kepada yang terluka
+Buku tersebut menyebutkan bahwa dia mengawasi orang sakit dan terluka, merawat mereka, dan melayani mereka, serta menghabiskan uang dari uangnya sendiri tanpa menerima pembayaran apapun {cite:nisa-hawl-alrasul ص233}.
 
-## Notes for researchers
-- The description that her tent travelled with the army from one expedition to another is a comment by the book's authors, and has not yet been established from an original source; for that reason it is not stated here.
-- The book "Nisa' hawl al-Rasul" is a modern reference used for events and citations only, and its wording is not reworded here.
-- Her date of birth, her death, and her lineage are not given in the pages that have been read.
+## Catatan untuk Peneliti
+- Deskripsi bahwa tendanya diangkut bersama tentara dari satu kampanye ke kampanye lain adalah komentar dari penulis buku tersebut, dan belum dipastikan dari sumber asli; oleh karena itu, tidak disebutkan di sini.
+- Buku 'Women About the Prophet' adalah referensi hadis yang hanya digunakan untuk fakta dan referensi, dan tidak diubah kata-katanya.
+- Tanggal lahir, kematian, dan garis keturunannya tidak disebutkan dalam halaman yang dibaca.

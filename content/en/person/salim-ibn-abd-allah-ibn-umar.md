@@ -2,16 +2,17 @@
 id: person/salim-ibn-abd-allah-ibn-umar
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salim-ibn-abd-allah-ibn-umar.md}
 ---
-## In brief
-Salim b. Abdallah b. Umar b. al-Khattab, Abu Abdallah al-Adawi al-Umari of Medina, the jurist and proof, one who combined learning, practice, asceticism, and nobility; he heard his father, A'isha, Abu Hurayra, Rafi' b. Khadij, Safina, and Sa'id b. al-Musayyab, while Amr b. Dinar, al-Zuhri, Ubaydallah b. Umar, Salih b. Kaysan, Musa b. Uqba, Hanzala b. Abi Sufyan, and many others narrated from him. {cite:tazkirat-al-huffaz j.1 p.86}
+## Ringkasan
+Salim ibn Abdullah ibn Umar ibn al-Khattab, Abu Abdullah al-Adawi al-Madani, seorang ahli hukum dan bukti, adalah salah satu yang menggabungkan pengetahuan, tindakan, pertapaan, dan kehormatan; ia mendengar dari ayahnya, Aisha, Abu Huraira, Rafi' ibn Khadij, Safina, Sa'id ibn al-Musayyib, dan dari beliau Amr ibn Dinar, al-Zuhri, Ubayd Allah ibn Umar, Salih ibn Kaysan, Musa ibn Uqbah, Hanzalah ibn Abi Sufyan, dan banyak lainnya. {cite:tazkirat-al-huffaz j.1 p.86}
 
-## His austerity
-He was very dark-skinned, afflicted in the throat, rough in living, wore wool, and was humble — it is said he bought a garment for two dirhams. Malik said "no one in his time resembled the righteous of the past more in asceticism and merit", Ahmad and Ishaq held the soundest chains from al-Zuhri to be "from Salim, from his father", and Maymun b. Mihran said "Salim was on his father's pattern, without comfort". {cite:tazkirat-al-huffaz j.1 p.86-87}
+## asketisme
+Ia berkulit sangat kurus, memiliki tenggorokan ramping, hidup kasar, bulu wol, dan sopan. Dikatakan ia membeli pakaian seharga dua dirham; Malik berkata, "Tidak ada yang pada zamannya seperti mereka yang hidup di antara orang benar dalam asketisme dan kebajikan." Ahmad dan Ishaq berkata rantai paling otentik dari al-Zuhri adalah "dari Salim dari ayahnya." Maymun ibn Mihran berkata, "Salim sama seperti ayahnya dan tidak dalam kesejahteraannya." {cite:tazkirat-al-huffaz j.1 p.86-87}
 
-## His death
-He died in 106 AH at an advanced age. {cite:tazkirat-al-huffaz j.1 p.87}
+## Kematiannya
+Ia meninggal pada tahun 106 H, dalam usia panjang. {cite:tazkirat-al-huffaz j.1 p.87}
 
 ## From Omar Abdelkafy's series on the Hikam of Ibn Ata Allah
-Omar Abdelkafy relates that Hisham met Salim ibn Abdullah in the Ka'ba and offered to grant any need he asked; Salim asked whether he meant needs of this world or of the next, and was ashamed to ask anyone but God in His house. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep10 00:38:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep10 00:39:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep10 00:39:30}
+Umar Abd al-Kafi menceritakan bahwa Hisham bertemu Salim ibn Abdullah di Ka'bah, dan ia menawarkan untuk meminta kebutuhannya. Salim bertanya kepadanya: Apakah ada kebutuhan dunia ini atau kebutuhan akhirat? Ia malu untuk meminta orang lain selain Allah di rumahnya. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep10 00:38:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep10 00:39:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep10 00:39:30}

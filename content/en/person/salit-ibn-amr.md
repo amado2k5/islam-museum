@@ -2,16 +2,17 @@
 id: person/salit-ibn-amr
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salit-ibn-amr.md}
 ---
-## Summary
-Of Banu Amir ibn Lu'ayy; he emigrated to Abyssinia — Ibn Ishaq describes him as the Messenger of God's envoy to Hawdha ibn Ali al-Hanafi at al-Yamama. {cite:ibn-hisham-saqqa 4/9}
+## Ringkasan
+Dari Banu Amir ibn Lu'ayy, ia bermigrasi ke Abyssinia; Ibn Ishaq menggambarkannya sebagai Utusan Tuhan kepada Hudha ibn Ali al-Hanafi di Al-Yamama. {cite:ibn-hisham-saqqa 4/9}
 
 ## In the Abyssinian emigrants chapter
-Ibn Ishaq names him among Banu Amir in "the rest of the Abyssinian emigrants", describing him as having been "the Messenger of God's envoy to Hawdha ibn Ali al-Hanafi at al-Yamama". {cite:ibn-hisham-saqqa 4/9} The book gives no details of his mission here; that is reviewed in the chapter on the Prophet's envoys to the kings (a later batch).
+Ibn Ishaq menyebutnya di antara Banu Amir dari 'para emigran Abyssinia lainnya,' menggambarkannya sebagai 'Utusan Tuhan untuk Hudha ibn Ali al-Hanafi di Al-Yamama.' {cite:ibn-hisham-saqqa 4/9} Kitab ini tidak menyajikan rincian pesannya di sini; ini adalah kemunduran dalam bab tentang utusan Nabi kepada raja-raja (edisi yang lebih baru).
 
 ## In al-Isaba
-Ibn Hajar gives him his own entry in al-Isaba, no. 3561: "Salit ibn Amr, the Qurashi of the Amiri clan, son of the brother of Suhayl ibn Amr"; Ibn Ishaq named him among the envoys to the kings — he was sent to Hawdha ibn Ali, the chief of al-Yamama — and among the emigrants to Abyssinia, where he emigrated with his wife Umm Yaqza bint Alqama and she bore him there Salit ibn Salit; Ibn Ishaq also listed him among those martyred at al-Yamama. The entry concludes that the accounts are of one man: he was the envoy to Hawdha ibn Ali. {cite:ibn-hajar-isaba p.604}
+Ibn Hajar menulis biografi tentangnya dalam "Al-Isaba" nomor 3561: "Sulayt ibn Amr al-Ansari"; "Al-Qurashi al-Amiri, putra Suhail ibn Amr," yang mengatakan bahwa Ibn Ishaq menyebutnya dalam penamaan utusan kepada raja-raja dan mengirimnya kepada Hudha ibn Ali, kepala al-Yamama, serta menyebutnya saat migrasi ke Abyssinia. Ia bermigrasi bersama istrinya um Yaqza bint Alqamah, yang melahirkan Sulayt ibn Sulayt di sana, dan menyebutkannya di antara mereka yang menjadi martir di al-Yamama; ia membuktikan bahwa ceritanya sama dan utusan itu adalah untuk Hudha ibn Ali. {cite:ibn-hajar-isaba p.604}
 
 ## Tribe
-He belongs, per Ibn Ishaq, to [[group/banu-amir|Banu Amir ibn Lu'ayy]] {cite:ibn-hisham-saqqa 4/9}
+Menurut Ibn Ishaq, ia dikaitkan dengan [[group/banu-amir|Bani Amer bin Luay]] {cite:ibn-hisham-saqqa 4/9}

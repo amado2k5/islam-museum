@@ -2,12 +2,13 @@
 id: person/rifaa-ibn-qays-al-jushami
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rifaa-ibn-qays-al-jushami.md}
 ---
 
 ## Overview
-A man of [[group/banu-jusham|Banu Jusham ibn Mu'awiya]], "of a name and nobility among Jusham". He camped at al-Ghaba with his people and those with him, intending to rally Qays against the war on the Prophet {cite:ibn-hisham-saqqa 4/278}. He set out alone in pursuit of a shepherd of his who had lagged behind, and refused to let anyone accompany him. [[person/abdullah-ibn-abi-hadrad|Ibn Abi Hadrad]] shot him through the heart with an arrow, and he did not speak again. He cut off his head and carried it to the Prophet; see [[event/raid-of-ibn-abi-hadrad-on-al-ghaba|the raid on al-Ghaba]] {cite:ibn-hisham-saqqa 4/279}.
+Pria dari [[group/banu-jusham|Banu Jasham bin Muawiyah]]"Di antara bangsawan dan bangsawan di antara bangsawan." Ia berkemah di hutan bersama rakyatnya dan yang bersamanya, berniat menggalang al-Qais melawan perang melawan Nabi {cite:ibn-hisham-saqqa 4/278}. Ia berangkat sendirian mengejar seorang pelanggan yang sudah meninggal dan menolak mengizinkan siapa pun menemaninya. [[person/abdullah-ibn-abi-hadrad|Ibn Abi Hadr]] Dia menembaknya dengan panah di jantung, dan dia tidak berbicara lagi. Dia memenggal kepalanya dan membawanya kepada Nabi; lihat [[event/raid-of-ibn-abi-hadrad-on-al-ghaba|Serangan ke hutan]] {cite:ibn-hisham-saqqa 4/279}.
 
-## Markers of the report
-- "Rifa'a ibn Qays or Qays ibn Rifa'a": doubt in the text of Ibn Ishaq {cite:ibn-hisham-saqqa 4/278}.
-- The intention to make war that is attributed to him is Ibn Ishaq's explanation for sending the detachment, not a report from him {cite:ibn-hisham-saqqa 4/278}.
+## Indikator Laporan
+- "Rifa' ibn Qays atau Qays ibn Rifa'a": Keraguan dalam teks Ibn Ishaq {cite:ibn-hisham-saqqa 4/278}.
+- Niat yang dikaitkan dengannya adalah interpretasi Ibn Ishaq saat mengirim divisi, bukan laporan darinya {cite:ibn-hisham-saqqa 4/278}.

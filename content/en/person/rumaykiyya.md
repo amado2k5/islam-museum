@@ -2,14 +2,15 @@
 id: person/rumaykiyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rumaykiyya.md}
 ---
 
 ## Overview
-I'timad al-Rumaykiyya, a slave-girl of al-Mu'tamid ibn Abbad and mother of his children, according to al-Maqqari. The data describe her as "the so-called Rumaykiyya", meaning that the identification is not settled {cite:nafh-tib-maqqari p.211-212}.
+Imad al-Rumaykiyya, para pemuja al-Mu'ta'id ibn Abbad dan ibu dari anak-anaknya, menurut al-Maqari. Data menggambarkannya sebagai "apa yang disebut al-Rumaykiyyah," artinya definisinya tidak jelas {cite:nafh-tib-maqqari p.211-212}.
 
-## The story of her marriage
-al-Maqqari relates from al-Musahhab and al-Maghrib that al-Mu'tamid rode the river with his vizier Ibn Ammar, and the wind had stirred the water. He asked Ibn Ammar to complete a half-line of verse, but he was slow to answer, and a washerwoman answered. al-Mu'tamid was pleased with what she produced, asked about her, and then married her {cite:nafh-tib-maqqari p.211-212}.
+## Kisah pernikahannya
+Al-Maqri menceritakan dari Al-Musahib wal-Maghrib bahwa sang pelaku sedang menunggang sungai bersama menterinya Ibn Ammar, dan angin telah menggerakkan air. Ia meminta Ibn Ammar untuk menyelesaikan setengah baris puisi, tetapi ia terlambat menjawab, sehingga mesin cuci pun menjawab. Al-Mu'tamid terkesan dengan hasil karyanya, bertanya tentang itu, lalu menikahinya {cite:nafh-tib-maqqari p.211-212}.
 
-## In captivity
-It is reported that when al-Mu'tamid was deposed and imprisoned at Aghmat, she addressed him in words that showed how hard their condition had become {cite:nafh-tib-maqqari p.211-212}.
+## Dalam penangkaran
+Dikatakan bahwa ketika Al-Mu'tamid digulingkan dan dipenjara di Aghmat, ia berbicara kepadanya dengan kata-kata yang menunjukkan betapa sulitnya situasi mereka {cite:nafh-tib-maqqari p.211-212}.
