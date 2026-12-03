@@ -2,25 +2,25 @@
 id: concept/qarunism
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/qarunism.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/qarunism.md}
 ---
 ## Résumé
-Cheikh Omar Abdelkafy soutient que le qarunisme est une doctrine de la vie : l'homme riche qui accumule sa richesse, que ses richesses retiennent du Donneur, de sorte qu'il oublie son Seigneur et ne voit pas le droit des pauvres dans son argent. Il soutient que cette affaire se répète à travers l'histoire. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:08:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:15:00}
+Cheikh Omar Abdul Kafi croyait que le qarunisme était une doctrine de vie : son propriétaire était riche et les riches le tenaient occupé plutôt que d'être généreux, oubliant son Dieu et ne reconnaissant pas les droits des pauvres sur leur richesse. Il estimait que cette question avait reculé au fil de l'histoire. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:08:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:15:00}
 
-## Le procès de la fortune de Qarun
-Le cheikh parle de l'épreuve de richesse qui affligea Qarun, qui attribua ce qu'il possédait à sa propre connaissance, tandis que le cheikh insiste sur le fait que la richesse appartient à Dieu. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:07:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:09:30}
+## L'histoire de Qarun et la tentation de l'argent
+Le cheikh parla de la tentation de la richesse qui frappa Qarun ; il lia ce qu'il possédait à sa propre connaissance, disant que l'argent appartient à Dieu et non à Lui. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:07:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:09:30}
 
-## Définir le qarunisme
-Le cheikh dit que le qarunisme est une doctrine de la vie, la doctrine de l'homme riche que la richesse trompait jusqu'à ce qu'il oublie son Seigneur. Il la nomme d'après Qarun partout où la description lui convient, même lorsque la personne n'est pas Qarun lui-même. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:08:00}
-Il le distingue du pharaonisme et décrit son porteur comme l'avare accumulateur qui garde sa richesse et se préoccupe de la bénédiction plutôt que de donner. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:08:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:08:30}
+## Définition de Qaruniyya
+Sheikh a dit que le qarunisme est le courant de la vie dans la vie, la doctrine des riches trompés par leur richesse jusqu'à ce qu'ils oublient leur Dieu, et il l'appelle Qarun lorsque cette description lui correspond, même s'il n'est pas Qarun lui-même. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:08:00}
+Il la compare aux poèmes du pharaon, décrivant son propriétaire comme un trésor radin qui contient son argent, plus occupé à bénir qu'à retenir. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:08:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:08:30}
 
-## Le reconnaissant et l'accumulateur compulsif
-Le cheikh compare l'avare qui garde un million pour lui à l'homme riche reconnaissant qui voit dans sa richesse la part des pauvres. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:08:30}
-Il soutient que le croyant sincère voit ce que les pauvres doivent voir, tandis que celui qui ne revendique que la foi ne voit que ce qui lui est enlevé ; c'est la perspicacité, et non la vue, qui voit cela. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:09:00}
+## Shaker and Can
+Le cheikh a comparé une personne avare qui économise un million pour elle-même à une personne riche et reconnaissante qui voit le droit des pauvres à leur richesse. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:08:30}
+Il croyait que les vrais croyants voyaient ce qu'ils avaient au-dessus des droits des pauvres, tandis que ceux qui prétendaient croire voyaient ce qui leur avait été enlevé, grâce à leur perspicacité, et non à la vision, qui voyaient cela. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:09:00}
 
-## L'affaire se répète
-Le cheikh soutient que les gens d'aujourd'hui regardent les milliardaires du monde et souhaitent la même chose, donc le cas de Qarun se répète, et la conduite humaine est une affaire depuis Adam. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:15:00}
+## Récurrence de cas
+Cheikh pense qu'aujourd'hui, les gens regardent des milliards de personnes riches dans le monde et veulent la même chose qu'eux, donc l'affaire Qarun se répète, et la morale de la société est restée la même depuis Adam. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:15:00}
 
-## Un exemple tiré de la politique mondiale
-Le cheikh compare une superpuissance actuelle à Qarun, et la décrit comme jeter des denrées alimentaires à la mer pendant que des gens meurent de faim (needs_source: the event is not sourced in the recording, and the Sheikh does not name the state in it)]. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:09:30}
+## Exemples de politique internationale
+Le cheikh comparait la superpuissance du monde d'aujourd'hui à Qarun, la décrivant comme noyant la nourriture dans la mer alors que des gens mouraient de faim en Afrique ⁦(needs_source: هذه الواقعة لم يُسنَد وقوعها في التسجيل، ولم يسمِّ الشيخ الدولة فيه)⁩. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:09:30}

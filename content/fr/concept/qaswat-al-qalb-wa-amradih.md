@@ -2,27 +2,27 @@
 id: concept/qaswat-al-qalb-wa-amradih
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/qaswat-al-qalb-wa-amradih.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/qaswat-al-qalb-wa-amradih.md}
 ---
 ## Résumé
-Cheikh Omar Abdelkafy affirme qu'aucune punition n'est plus grande pour un serviteur que la dureté de cœur et la distance avec Dieu. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:08:00} Il dit que le cœur est blessé par quatre choses lorsqu'elles dépassent leur limite, et qu'il est ravivé par le souvenir et arrosé par la réflexion. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:11:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:14:30}
+Cheikh Omar Abdul Kafi a dit qu'il n'y a pas de plus grande punition pour un serviteur que la dureté de cœur et la distance vis-à-vis de Dieu. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:08:00} Il est mentionné que le cœur est blessé par quatre choses s'il dépasse sa limite, et que le cœur vit à travers la mémoire et est nourri par la contemplation. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:11:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:14:30}
 
-## Causes de la dureté : nourriture, sommeil, conversation et mélange
-Le cheikh dit que le cœur est affecté par quatre choses : la nourriture en excès, le sommeil en excès, la parole excessive et la fréquentation excessive des personnes. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:11:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:11:30}
-Il compare cela au corps : tout comme la nourriture et la boisson n'aident pas un corps malade, un cœur malade de désir n'est pas aidé par [un mot flou dans la transcription] (needs_source: the closing phrase is garbled in the recording). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:11:30}
+## Causes de la violence : manger, dormir, parler et interaction sociale
+Sheikh a dit que le cœur est blessé par quatre choses : une meilleure alimentation, un meilleur sommeil, une meilleure capacité à parler et une meilleure interaction sociale. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:11:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:11:30}
+Il est assimilé au corps ; tout comme le corps est malade, la nourriture et la boisson sont inutiles, le cœur, lorsqu'il en a assez du désir, est inutile [mot incertain] ⁦(needs_source: آخر العبارة مشوش في التسجيل)⁩. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:11:30}
 
-## Un dicton sur le fait de préférer Dieu au désir
-Le cheikh dit que quiconque veut purifier son cœur doit préférer Dieu à son désir, et il donne cela comme un dicton dont il ne nomme pas le locuteur dans l'enregistrement (needs_source: speaker of the saying not named). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:12:00}
+## Un dicton sur le fait de placer Dieu au-dessus du désir
+Cheikh a dit que quiconque cherche la pureté de cœur, que Dieu influence ses désirs, et il l'a présenté dans une déclaration dont l'auteur n'est pas mentionné dans l'enregistrement ⁦(needs_source: قائل القول غير مسمّى)⁩. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:12:00}
 
-## Souvenir et réflexion : raviver le cœur
-Le cheikh dit que le cœur est ravivé par le souvenir, arrosé par la réflexion et purifié des mauvaises herbes, ce qui signifie une croissance nuisible. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:14:30}
+## Souvenirs de Dieu et réflexion : raviver le cœur
+Le cheikh a dit que le cœur vit par la mémoire, est arrosé par la contemplation et purifié du buisson, ce qui est une potion dangereuse. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:14:30}
 
 ## Extrait de la série d'Omar Abdelkafy sur le Hikam d'Ibn Ata Allah
-Omar Abdelkafy explique la maxime d'Ibn Ata Allah sur les signes d'un cœur mort : ne pas pleurer des actes d'obéissance qu'on a manqués et ne pas regretter les erreurs commises. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:44:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:54:30} Il donne l'exemple de l'homme qui n'entre dans la mosquée qu'une fois porté pour être prié, et de celui qui quitte la prière à plusieurs reprises. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:45:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:46:00}
+Omar Abd al-Kafi explique la sagesse d'Ibn Ata Allah concernant les signes de la mort du cœur : qu'un serviteur ne doit pas pleurer ce qui a été manqué dans l'obéissance ni regretter ses erreurs. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:44:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:54:30} On le décrit comme quelqu'un qui n'entre dans la mosquée que comme base de la prière, et quelqu'un qui manque à plusieurs reprises la prière. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:45:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:46:00}
 
-## Extrait du programme al-Munjiyat d'Omar Abdelkafy
-Dans al-Munjiyat, Omar Abdelkafy parle de ce que les érudits ont recueilli des choses qui corrompent le cœur, parmi lesquelles le savoir non appliqué, les actes sans sincérité ou sans suivre l'exemple du Prophète, et un cœur vide d'amour et de désir de Dieu, {cite:assabile-omar-abdelkafy al-manjeyat/ep06 00:01:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep06 00:03:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep06 00:05:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep06 00:13:30} et dit que celui qui n'agit pas selon ce qu'il connaît perd son chemin dans ce qu'il fait. {cite:assabile-omar-abdelkafy al-manjeyat/ep06 00:04:00}
+## Extrait du programme Al-Manjiyat (Omar Abdelkafi)
+Omar Abdul Kafi discute dans « Al-Manjiyat » ce que les chercheurs ont recueilli sur le cœur corrupteur, notamment : un savoir qui n'est pas suivi, des actions sans sincérité ni imitation, et un cœur vide sans amour pour Dieu et Son désir. {cite:assabile-omar-abdelkafy al-manjeyat/ep06 00:01:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep06 00:03:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep06 00:05:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep06 00:13:30} Il a dit que quiconque n'agit pas selon ce qu'il connaît sera perdu dans ce qu'il fait. {cite:assabile-omar-abdelkafy al-manjeyat/ep06 00:04:00}
 
-## Dans le commentaire d'al-Tabari : « dans leurs cœurs se trouve une maladie »
-Al-Tabari explique la maladie dans le cœur des hypocrites comme un doute et une perplexité à propos de Muhammad et de ce qu'il a apporté, une maladie dans la religion plutôt que dans les corps, citant Ibn Abbas, al-Suddi, Qatada, al-Rabi' ibn Anas et Ibn Zayd. {cite:tafsir-tabari-shakir-v01 p. 279} {cite:tafsir-tabari-shakir-v01 p. 280} {cite:tafsir-tabari-shakir-v01 p. 281}
+## Dans Tafsir Al-Tabari : « Dans leurs cœurs il y a une maladie »
+Al-Tabari explique la maladie dans le cœur des hypocrites comme un doute et une confusion à propos de Muhammad et de ce qu'il a apporté, et c'est une maladie au sein de la religion, pas dans le corps. Il raconte cela à partir d'Ibn Abbas, Al-Suddi, Qatadah, Al-Rabi ibn Anas et Ibn Zayd. {cite:tafsir-tabari-shakir-v01 p. 279} {cite:tafsir-tabari-shakir-v01 p. 280} {cite:tafsir-tabari-shakir-v01 p. 281}

@@ -2,13 +2,13 @@
 id: concept/siyasa-shariyya
 lang: fr
 source_lang: en
-translators: ['Claude (claude-fable-5-2), draft translation']
-provenance: {generated_by: 'Claude Code subagent (spanish lane, records the document services could not return intact)', model: claude-fable-5-2, run: claude-fr-2026-11-19, source: content/en/concept/siyasa-shariyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/siyasa-shariyya.md}
 ---
 ## Vue d'ensemble
-L'auteur situe la gouvernance selon la sharia (al-siyasah al-shar'iyyah) entre la théorie du droit (usul) et la jurisprudence substantielle (fiqh) : elle s'appuie sur l'intérêt public (maslahah), la préférence juridique (istihsan), le blocage des moyens menant au préjudice (sadd al-dhara'i) et la levée de la gêne, qui relèvent des usul, mais elle diffère du fiqh détaillé parce qu'elle s'appuie sur des preuves générales et des principes universels {cite:usul-iqtisad-islami-0660 p. 94}.
+L'auteur place la décision sur la charia (politique de la charia) entre la théorie juridique (principes) et la jurisprudence objective : cette loi repose sur l'intérêt public (réforme), la préférence jurisprudentielle (bath), l'interdiction des moyens idhara (Saad Al-Dhara'i), et élimine les lacunes qui sont à l'origine mais diffèrent de la jurisprudence détaillée car elles reposent sur des preuves générales et des principes universels {cite:usul-iqtisad-islami-0660 p. 94}.
 
-## Du livre Usul al-Iqtisad al-Islami : deuxième partie (p. 101–200 du PDF)
-L'auteur soutient que la divergence apparente par rapport aux textes politiques n'est pas une véritable contradiction, met en garde contre la confusion d'un texte politique avec un texte immuable, et déclare que l'autorité du gouvernant de restreindre le permis fait partie de la gouvernance selon la sharia {cite:usul-iqtisad-islami-0660 p. 101}.
+## Extrait du livre Fondamentaux de l'indépendance islamique : Partie Deux (pp. 101–200 tiré du fichier PDF)
+L'auteur estime que les écarts apparents par rapport au texte politique ne constituent pas de véritables contradictions, met en garde contre le mélange de textes politiques avec des textes fixes, et affirme que l'autorité des autorités à limiter les lutteurs fait partie des décisions de la charia {cite:usul-iqtisad-islami-0660 p. 101}.
 
-L'auteur maintient que l'opinion majoritaire sur la zakat de la monnaie se fonde sur les circonstances ordinaires, et que dans des circonstances exceptionnelles des prélèvements supplémentaires peuvent être imposés {cite:usul-iqtisad-islami-0660 p. 116}.
+L'auteur souligne que l'opinion majoritaire concernant la zakat concernant l'argent repose sur des circonstances ordinaires et que, dans des circonstances exceptionnelles, des coûts supplémentaires peuvent être facturés {cite:usul-iqtisad-islami-0660 p. 116}.

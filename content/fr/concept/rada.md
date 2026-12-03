@@ -2,13 +2,13 @@
 id: concept/rada
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/rada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/rada.md}
 ---
 ## Vue d'ensemble
-La parenté d'accueil (*mahramiyya al-rida'*) fait l'objet du quarante-quatrième hadith des ajouts d'Ibn Rajab : « L'accueil rend illégal ce que la naissance rend illégal. » Dans une autre formulation : « Ce qui est illégal par lignée est illégal par l'accueil. » {cite:ibn-rajab-jami-ulum-hikam p.864}
+La parenté par adoption (*interdiction du consentement*) est le sujet du quarante-quatrième hadith de l'ajout d'Ibn Rajab : « L'adoption interdit ce qui rend la naissance illégale. » En d'autres termes : « Ce qui est invalide en raison de la lignée n'est pas valable par l'adoption. » {cite:ibn-rajab-jami-ulum-hikam p.864}
 
-## Son effet
-[[person/ibn-rajab|Ibn Rajab]] relate le consensus des érudits sur l'action en conséquence en général. La parenté d'accueil établit le même type de degré interdit dans le mariage que la naissance établit, de sorte que ce qui aurait été interdit à l'enfant allatant s'il avait été un fils lui devient interdit, tant par l'entremise de l'infirmière et de ses proches que par le propriétaire du lait. {cite:ibn-rajab-jami-ulum-hikam p.864}
+## Son influence
+[[person/ibn-rajab|Ibn Rajab]] Ce livre relate l'accord des chercheurs sur un comportement généralement approprié. La parenté adoptive fixe le même niveau d'interdiction dans le mariage que celui déterminé par la naissance, donc ce qui devrait être interdit à un enfant allaité lui devient interdit s'il reste encore enfant, que ce soit par des infirmières, des proches ou par des laitiers. {cite:ibn-rajab-jami-ulum-hikam p.864}
 
-La division dans le commentaire des diplômes interdits en ceux interdits de façon permanente par eux-mêmes et d'autres s'applique à l'accueil d'accueil comme à la lignée. {cite:ibn-rajab-jami-ulum-hikam p.864}
+La division des degrés interdite dans les commentaires est devenue définitivement interdite, tandis que d'autres concernaient la soin et la lignée. {cite:ibn-rajab-jami-ulum-hikam p.864}

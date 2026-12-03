@@ -2,27 +2,27 @@
 id: concept/rasas
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/rasas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/rasas.md}
 ---
 
 ## Nature
-Il a été dit dans le chapitre sur l'usrub, et c'est le qal'i ; quant à son isfidhaj et aux types de sa préparation, nous les mentionnerons dans l'Aqrabadhin {cite:canon-ibn-sina-print-v1 p.668}
+On parle de la séparation de « Asrub », qui signifie « qal » ; Quant au spudaj et à son type de préparation, nous le mentionnerons dans « al-Akrabidin » {cite:canon-ibn-sina-print-v1 p.668}
 
-## Choix
-La plus fine d'entre elles est la forme brûlée et l'isfidhaj, et son odeur doit être protégée lorsqu'elle est brûlée {cite:canon-ibn-sina-print-v1 p.668}
+## Sélection
+Ce qui est le plus beau, c'est sa forme brûlée et ses épices, et son odeur doit être protégée lorsqu'elle est brûlée {cite:canon-ibn-sina-print-v1 p.668}
 
 ## Tempérament
-Froid et humide {cite:canon-ibn-sina-print-v1 p.668}
+froid et humide {cite:canon-ibn-sina-print-v1 p.668}
 
-## Actions et propriétés
-Sa forme brûlée possède un pouvoir subtilisant, adoucisseur et dissoudant et coupe le sang ; son isfidhaj est gluant et rafraîchissant, avec la puissance du tutiya brûlé ; et la débris des rasas ressemble au pouvoir du brûlé {cite:canon-ibn-sina-print-v1 p.668}
+## Verbes et propriétés
+Sa forme de combustion possède un pouvoir caché et doux, faisant fondre et tranchant le sang ; le sveage est particulièrement adhésif et refroidi, avec la puissance brûlante de Totia ; et un son similaire à la puissance de combustion. {cite:canon-ibn-sina-print-v1 p.668}
 
 ## Gonflements et pustules
-Lorsqu'on le frotte avec une boisson (sharab) ou similaire, ou avec un des liquides froids, cela bénéficie des gonflements {cite:canon-ibn-sina-print-v1 p.668}
+Lorsqu'on le frotte avec une boisson (sirop) ou quelque chose de similaire, ou avec du jus froid, cela aide à réduire les ballonnements. {cite:canon-ibn-sina-print-v1 p.668}
 
 ## Plaies et ulcères
-Il bénéficie des ulcères cachés ou rampants, et l'isfidhaj remplit les ulcères profonds avec de la chair {cite:canon-ibn-sina-print-v1 p.668}
+Ce médicament est bénéfique pour les ulcères cachés et rampants, et le svidag comble les plaies profondes avec de la chair {cite:canon-ibn-sina-print-v1 p.668}
 
-## Poisons et morsures
-Son isfidhaj, frotté sur la piqûre du scorpion de mer et du dragon de mer, lui profite {cite:canon-ibn-sina-print-v1 p.668}
+## toxine
+Svedagh, qu'il frottait sur la piqûre d'un scorpion de mer et d'un dragon de mer, lui était bénéfique {cite:canon-ibn-sina-print-v1 p.668}

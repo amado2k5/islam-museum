@@ -2,33 +2,33 @@
 id: concept/shilam
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/shilam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/shilam.md}
 ---
 
 ## Nature
-Une herbe qui pousse parmi le blé {cite:canon-ibn-sina-print-v1 p.672}
+Plantes herbaciques poussant parmi le blé {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Tempérament
-Il peut être placé au début du premier degré de chauffage et à la fin du deuxième degré de séchage {cite:canon-ibn-sina-print-v1 p.672}
+Peut être placé au début du premier cycle de chaleur et à la fin du second cycle de séchage. {cite:canon-ibn-sina-print-v1 p.672}
 
-## Actions et propriétés
-Subtil, purifiant et dissoudant {cite:canon-ibn-sina-print-v1 p.672}
+## Verbes et propriétés
+Sectes et fusions {cite:canon-ibn-sina-print-v1 p.672}
 
-## Cosmétiques
-Il est étalé sur le bahaq avec du soufre et ses bienfaits {cite:canon-ibn-sina-print-v1 p.672}
+## Ornements
+Appliquez le vitiligo avec soufre et ses bienfaits {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Gonflements et pustules
-Avec les graines de lin, elle dissout les gonflements et les scrofules, et avec la bouse de pigeon et les graines de lin, elle les fait éclater {cite:canon-ibn-sina-print-v1 p.672}
+Avec la dissolution des graines de lin, du gonflement et des scrofolles, ainsi qu'avec les crottes de pigeon et les graines de lin, elles se cassent {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Plaies et ulcères
-Ce qui en pousse avec le blé est étalé sur les ulcères et saupoudré dessus, ce qui en profite, il est étalé sur la teigne, et parfois on l'applique comme cataplasme sur les plaies avec la pelure de radis et les bienfaits {cite:canon-ibn-sina-print-v1 p.672}.
+S'il est cultivé avec du blé, il est appliqué sur l'ulcère puis saupoudré par-dessus, appliqué sur les feuilles de palmier, et parfois appliqué en compresse sur les plaies avec une pelure de radis. Avantages {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Articulations
-Il est cuit dans l'eau de qaratin et déposé comme cataplasme sur la sciatique {cite:canon-ibn-sina-print-v1 p.672}
+Cuisiner avec de l'eau kératine et appliquer en compresse sur la sciatique {cite:canon-ibn-sina-print-v1 p.672}
 
-## Organes de la tête
-Il enivre et étourdit {cite:canon-ibn-sina-print-v1 p.672}
+## Orgue de tête
+C'était surprenant et ça t'a donné le vertige. {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Utérus, menstruation, fœtus et désir (étiqueté liste de livres, conservée pour la décision du fondateur)
-Le livre indique que, lorsqu'elle est utilisée comme fumigation, elle aide à la conception, surtout avec la farine d'orge {cite:canon-ibn-sina-print-v1 p.672}
+Le livre mentionne que, lorsqu'il est utilisé comme stérilisant, il aide pendant la grossesse, surtout pour la farine d'orge. {cite:canon-ibn-sina-print-v1 p.672}

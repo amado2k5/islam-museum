@@ -2,27 +2,27 @@
 id: concept/sus
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/sus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/sus.md}
 ---
 
 ## Tempérament
-Sa racine est modérée, et si elle penche vers quelque chose, elle penche vers la chaleur et l'humidité {cite:canon-ibn-sina-print-v1 p.593}.
+Les racines sont modérées, et si elles penchent vers quelque chose, elles tendent à pencher vers la chaleur et l'humidité {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## Gonflements et pustules
-Son jus est déposé sur le whitlow, tout comme sa racine {cite:canon-ibn-sina-print-v1 p.593}.
+Sa sève se dépose sur la plante de Vitlo, ainsi que sur ses racines {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## Plaies et ulcères
-Son jus est destiné aux blessures {cite:canon-ibn-sina-print-v1 p.593}.
+Jus spécial pour les plaies {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## Organes du thorax
-Elle adoucit et nettoie la trachée, aide les poumons et la gorge, et clarifie la voix {cite:canon-ibn-sina-print-v1 p.593}.
+Ce médicament adoucit et nettoie la trachée, aide les poumons et la gorge, et purifie la voix. {cite:canon-ibn-sina-print-v1 p.593}.
 
-## Digestion et organes de nutrition
-Il calme la soif grâce à son humidité et aide également à l'inflammation de l'estomac {cite:canon-ibn-sina-print-v1 p.593}.
+## Organes d'alimentation
+Ce médicament étouffe la soif grâce à son humidité et aide également à soulager la gastrite. {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## Organes excréteurs
-Le livre énumère la racine du ptérygium, dont le jus est plus fort, ainsi que pour la combustion de l'urine ainsi que pour les ulcères et les croûtes des reins et de la vessie {cite:canon-ibn-sina-print-v1 p.593}.
+Ce livre mentionne les racines du pergélisol pleural, qui contiennent des liquides plus forts, ainsi que les brûlures d'urine, les ulcères d'estomac et la croûte rénale et urinale {cite:canon-ibn-sina-print-v1 p.593}.
 
 ## Fièvres
-Il aide les vieilles fièvres {cite:canon-ibn-sina-print-v1 p.593}.
+Aide contre la vieille fièvre {cite:canon-ibn-sina-print-v1 p.593}.
