@@ -1,5 +1,5 @@
 ---
-id: place/nul
+id: place/nul-lamta
 lang: es
 source_lang: en
 translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]

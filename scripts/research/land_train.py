@@ -17,6 +17,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 
 import yaml
@@ -61,6 +62,10 @@ def check(pdir, m):
     if len(ents) > 25:
         return "more than 25 entities"
     rels = {rel for _, rel in packet_files(pdir)}
+    # Refuse a packet whose paths Windows cannot hold (nul, aux, con..., bad characters; laptop lane, 3 Dec 2026).
+    fn = subprocess.run(["node", "--import", "tsx", "scripts/check-filenames.ts", "--paths"], input="\n".join(sorted(rels)), capture_output=True, text=True)
+    if fn.returncode:
+        return "illegal file name: " + "; ".join(l[6:] for l in fn.stdout.splitlines() if l.startswith("ERROR "))[:300]
     for rel in rels:
         if rel.startswith("content/") and rel.endswith(".md"):
             _, lang, cls, name = rel.split("/", 3)

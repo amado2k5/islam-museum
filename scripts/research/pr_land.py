@@ -66,6 +66,11 @@ def main():
         if run("git", "status", "--porcelain", "docs/library/enrichment/claims.yaml").stdout.strip():
             run("git", "add", "docs/library/enrichment/claims.yaml")
             run("git", "commit", "-q", "-m", "claims: restore state/date after merge")
+        # Never push a path Windows cannot hold (nul, aux, con..., bad characters; laptop lane, 3 Dec 2026).
+        changed = run("git", "diff", "--name-only", "--diff-filter=ACMR", "origin/main...HEAD").stdout
+        fn = subprocess.run(["node", "--import", "tsx", "scripts/check-filenames.ts", "--paths"], input=changed, capture_output=True, text=True)
+        if fn.returncode:
+            sys.exit("illegal file names in this branch, rename them (docs/agents/workflow.md):\n" + fn.stdout)
         run("git", "push", "-q", "-u", "origin", "HEAD")
         if run("gh", "pr", "view", "--json", "number").returncode:
             t = title or run("git", "log", "-1", "--format=%s").stdout.strip()

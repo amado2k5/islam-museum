@@ -1,5 +1,5 @@
 ---
-id: place/nul
+id: place/nul-lamta
 lang: ar
 source_lang: ar
 translators: []

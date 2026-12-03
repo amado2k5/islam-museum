@@ -15,7 +15,11 @@ open a new block on top with the new version and today's date.
 
 ## v3.2.0 — 2026-12-03
 
+### Added
+- A file-name safety check (`scripts/check-filenames.ts`) now runs in `npm run validate`, in the pre-commit hook and in both landers: no path may use a Windows device name (nul, aux, con, com1, lpt1 and the rest), an illegal character, a trailing dot or space, an over-long name, a macOS metadata file, or differ from a neighbour only by case. A shared `safe_slug()` (Python and TypeScript) gives reserved real-world names a qualifier and keeps the plain id as an alias. This stops a repeat of the `nul` problem for the Windows translation laptop.
+
 ### Fixed
+- The place "Nul Lamta" (Nul, in Morocco) is renamed from `place/nul` to `place/nul-lamta` in all seven languages, because `nul` is a reserved Windows device name and its files broke every plain Windows checkout of the museum. The old id stays as an alias, so the old page address redirects to the new one.
 - The automatic checks on every proposed change (Validate) ran out of memory on every pull request, because the museum's graph now needs more than the 8 GB they were allowed; the limit is raised to 12 GB, the value the test runner and the language builds already use on the same machines, so the checks can finish and report real results again.
 - The translation importer crashed with a NameError on any record whose numbers were compared, because the digit-script comparison added on 3 December used the unicodedata module without importing it. The import line now includes it; no page content changes.
 
