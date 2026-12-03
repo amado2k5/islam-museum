@@ -549,3 +549,5 @@ devin-place-7 (train 12, PR 8864)
 - - 2026-12-02 packet devin-building-12: 15 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
 - - 2026-12-02 packet devin-object-10: 15 entities drafted ar/en; machine translation ur/tr/id/fr/es applied per-file (subagent MT, unreviewed).
 - - 2026-12-02 packet devin-object-11: 15 entities; ar/en/fr/es + ur-partial verified (verifier 9fbe3991 PASS-WITH-FIXES; dedup + cartier-hafiz corrections applied); tr/id translation debt.
+- - 2026-12-02 packet devin-object-12-sources: 25 source records for packet devin-object-12.
+- - 2026-12-02 packet devin-object-12: 15 entities; ar/en drafted (mushaf-al-mumarrida dropped — describes mushaf-al-hadina which already has published prose); five-language translation deferred to final stage per founder 2-Dec rule.
