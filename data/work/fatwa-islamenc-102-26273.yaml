@@ -1,0 +1,18 @@
+id: work/fatwa-islamenc-102-26273
+class: work
+kind: fatwa
+label: { ar: "ما هو أفضل الأيام؟", en: "Islamic Content Encyclopedia answer 102/26273" }
+summary:
+  ar: "سؤال وجواب في موسوعة المحتوى الإسلامي عنوانه ما هو أفضل الأيام؟ تعرض الموسوعة جوابها في بطاقته وتنسب الجواب إلى نفسها. الجواب رأي الموسوعة وليس قول المتحف. {cite:islamenc 102/26273}"
+wings: [words]
+publisher: group/islamenc-answer-service
+url: "https://islamenc.com/ar/enc/102/card/26273"
+languages: [ar]
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-fatwa
+  layer: own-research
+  source: "islamenc.com card 102/26273 read from the saved page on 3 December 2026; the question title is the card's; the answer is reported in reported speech, attributed to the encyclopedia, with at most one cited sentence quoted; verified 3 December 2026; Arabic only, other languages to follow in the bulk translation stage"

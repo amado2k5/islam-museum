@@ -82,3 +82,59 @@
 - 2026-12-03 | islamenc-115-7 | 25 records from islamenc.com encyclopedia cards enc-cards/115 and enc-cards/113
 - 2026-12-03 | islamenc-115-8 | 25 records from islamenc.com encyclopedia da'wa leaflets enc-cards/113
 - 2026-12-03 | islamenc-115-9 | 9 records from islamenc.com encyclopedia da'wa leaflets enc-cards/113
+- 2026-12-03 | islamenc-fatwa-1 | 22 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-10 | 25 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-11 | 23 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-12 | 25 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-13 | 24 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-14 | 22 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-15 | 13 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-16 | 21 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-17 | 20 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-18 | 19 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-19 | 20 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-2 | 20 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-20 | 22 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-21 | 23 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-22 | 15 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-23 | 22 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-24 | 20 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-25 | 2 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-3 | 24 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-4 | 24 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-5 | 25 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-6 | 25 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-7 | 25 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-8 | 25 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-fatwa-9 | 25 records from islamenc cards enc/102, enc-cards/110
+- 2026-12-03 | islamenc-hnew-1 | 21 records from islamenc.com enc/101 hadith cards (hadith with no museum passage)
+- 2026-12-03 | islamenc-hnew-10 | 22 records from islamenc.com enc/101 hadith cards (hadith with no museum passage)
+- 2026-12-03 | islamenc-hnew-11 | 18 records from islamenc.com enc/101 hadith cards (hadith with no museum passage)
+- 2026-12-03 | islamenc-hnew-12 | 18 records from islamenc.com enc/101 hadith cards (hadith with no museum passage)
+- 2026-12-03 | islamenc-hnew-13 | 22 records from islamenc.com enc/101 hadith cards (hadith with no museum passage)
+- 2026-12-03 | islamenc-hnew-14 | 19 records from islamenc.com enc/101 hadith cards (hadith with no museum passage)
+- 2026-12-03 | islamenc-hnew-15 | 22 records from islamenc enc/101 cards
+- 2026-12-03 | islamenc-hnew-16 | 22 records from islamenc enc/101 cards
+- 2026-12-03 | islamenc-hnew-17 | 21 records from islamenc enc/101 cards
+- 2026-12-03 | islamenc-hnew-18 | 22 records from islamenc enc/101 cards
+- 2026-12-03 | islamenc-hnew-19 | 17 records from islamenc enc/101 cards
+- 2026-12-03 | islamenc-hnew-2 | 20 records from islamenc.com enc/101 hadith cards (hadith with no museum passage)
+- 2026-12-03 | islamenc-hnew-20 | 21 records from islamenc enc/101 cards
+- 2026-12-03 | islamenc-hnew-21 | 15 records from islamenc enc/101 cards
+- 2026-12-03 | islamenc-hnew-22 | 19 records from islamenc enc/101 cards
+- 2026-12-03 | islamenc-hnew-23 | 18 records from islamenc enc/101 cards
+- 2026-12-03 | islamenc-hnew-24 | 19 records from islamenc enc/101 cards
+- 2026-12-03 | islamenc-hnew-25 | 17 records from islamenc enc/101 cards
+- 2026-12-03 | islamenc-hnew-26 | 18 records from islamenc enc/101 cards
+- 2026-12-03 | islamenc-hnew-27 | 13 records from x
+- 2026-12-03 | islamenc-hnew-28 | 13 records from x
+- 2026-12-03 | islamenc-hnew-3 | 22 records from islamenc.com enc/101 hadith cards (hadith with no museum passage)
+- 2026-12-03 | islamenc-hnew-4 | 20 records from islamenc.com enc/101 hadith cards (hadith with no museum passage)
+- 2026-12-03 | islamenc-hnew-5 | 20 records from islamenc.com enc/101 hadith cards (hadith with no museum passage)
+- 2026-12-03 | islamenc-hnew-6 | 20 records from islamenc.com enc/101 hadith cards (hadith with no museum passage)
+- 2026-12-03 | islamenc-hnew-7 | 21 records from islamenc.com enc/101 hadith cards (hadith with no museum passage)
+- 2026-12-03 | islamenc-hnew-8 | 21 records from islamenc.com enc/101 hadith cards (hadith with no museum passage)
+- 2026-12-03 | islamenc-hnew-9 | 23 records from islamenc.com enc/101 hadith cards (hadith with no museum passage)
+- 2026-12-03 | islamenc-khutba-1 | 25 records from islamenc enc-cards/116 (Friday sermons)
+- 2026-12-03 | islamenc-khutba-2 | 25 records from islamenc enc-cards/116 (Friday sermons)
+- 2026-12-03 | islamenc-khutba-3 | 20 records from islamenc enc-cards/116 (Friday sermons)
