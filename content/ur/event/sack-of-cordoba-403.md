@@ -2,14 +2,15 @@
 id: event/sack-of-cordoba-403
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/sack-of-cordoba-403.md}
 ---
-## خلاصہ
-مقری «نفح الطیب» میں بیان کرتے ہیں کہ [[person/sulayman-al-mustain-cordoba|سلیمان مستعین]] اور اس کے ساتھ کے بربر سنہ 403 ہجری میں ایک محاصرے کے بعد [[place/cordoba|قرطبہ]] میں طاقت کے ساتھ داخل ہو گئے۔ {cite:nafh-tib-maqqari p.464-465}
+## جائزہ
+المقری نے "نافع الطیب" میں کہا [[person/sulayman-al-mustain-cordoba|سلیمان المستعین]] اور بربر اس کے ساتھ داخل ہوئے [[place/cordoba|کورڈوبا]] 403 ہجری میں محاصرے کے بعد طاقت کے ذریعے۔ {cite:nafh-tib-maqqari p.464-465}
 
 ## کیا ہوا
-مقری محاصرے کو ایسا بیان کرتے ہیں کہ اس نے قرطبہ کے گرد کے دیہات اور میدانی علاقوں کو برباد کر دیا اور وہاں کی سہولیات ختم ہو گئیں۔ ہشام مؤید کو چھپ کر قتل کر دیا گیا، اور قرطبہ کے معزز گھرانوں پر وہ کچھ بیتا جسے مقری ان کی عورتوں اور بچوں کے لیے باعثِ رسوائی سمجھتے ہیں۔ {cite:nafh-tib-maqqari p.464-465}
+المقری نے محاصرے کو قرطبہ کے ارد گرد دیہات اور کھلی زمینوں کو تباہ کرنے کے طور پر بیان کیا، اور تمام خدمات ضائع ہو گئیں۔ ہشام المؤید کو خفیہ طور پر قتل کر دیا گیا، اور قرطبہ کے گھروں کو اس حوالے سے اپنی عورتوں اور بچوں کی شرمندگی کا سامنا کرنا پڑا۔ {cite:nafh-tib-maqqari p.464-465}
 
-پھر بربر اور غلام انتظامی معاملات پر غالب آ گئے، اور انہوں نے بڑے شہروں کی ذمہ داری سنبھال لی، جن میں باديس بن حبوس بھی تھا۔ {cite:nafh-tib-maqqari p.464-465}
+پھر بربر اور غلاموں نے انتظامیہ پر قبضہ کر لیا اور بڑے شہروں پر قبضہ کر لیا، جن میں باداس ابن حبوس بھی شامل تھا۔ {cite:nafh-tib-maqqari p.464-465}
 
-یہ تاریخ ایک ہی روایت سے لی گئی ہے، اس کے لیے اضافی ماخذ درکار ہے۔
+تاریخ ایک ہی اکاؤنٹ پر منحصر ہے اور اس کے لیے اضافی ذریعہ درکار ہوتا ہے۔

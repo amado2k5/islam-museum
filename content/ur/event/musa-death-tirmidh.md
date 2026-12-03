@@ -2,13 +2,14 @@
 id: event/musa-death-tirmidh
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/musa-death-tirmidh.md}
 ---
-## خلاصہ
-بلاذری بیان کرتے ہیں کہ [[person/musa-ibn-abdallah-ibn-khazim|موسیٰ بن عبد اللہ بن خازم]] سنہ 85 ہجری کے آخر میں [[place/tirmidh|ترمذ]] کے مقام پر قتل ہوئے۔ اس سے پہلے [[person/uthman-ibn-masud|عثمان بن مسعود]] نے ان پر تنگی کر رکھی تھی۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدوری بیان کرتے ہیں کہ [[person/musa-ibn-abdallah-ibn-khazim|موسیٰ بن عبداللہ بن خاظم]] مارے گئے [[place/tirmidh|قابو پانا]] سال 85 ہجری کے آخر میں۔ [[person/uthman-ibn-masud|عثمان بن مسعود]] میں نے زور سے دبایا۔ {cite:futuh-buldan-maarif-1407}
 
 ## محاصرہ
-یزید بن مہلب کی معزولی اور مفضل کے خراسان کا والی بننے کے بعد عثمان بن مسعود نے پندرہ ہزار سپاہ کے ساتھ ترمذ کے ایک جزیرے میں پڑاؤ کیا اور طرخون کو خط لکھا تو وہ ان کے پاس آ گیا۔ موسیٰ شہر سے نکلے اور اپنے ساتھیوں کو وصیت کی کہ اگر وہ قتل ہو جائیں تو شہر [[person/mudrik-ibn-al-muhallab|مدرک بن مہلب]] کے حوالے کر دیا جائے۔ {cite:futuh-buldan-maarif-1407}
+جب یزید ابن محلوب کو ہٹا دیا گیا اور المفدل کو خراسان پر تعینات کیا گیا، تو عثمان ابن مسعود نے فوج بھیجی اور پندرہ ہزار آدمیوں کے ساتھ ترمیض کے جزیرے پر کیمپ لگا کر تارکون کو خط لکھا جو اس کے پاس آیا تھا۔ موسیٰ نے شہر چھوڑ دیا اور اپنے ساتھیوں کو حکم دیا کہ اگر وہ مارا گیا تو وہ شہر کو ہتھیار ڈال دیں [[person/mudrik-ibn-al-muhallab|دکان سے آگاہ]]. {cite:futuh-buldan-maarif-1407}
 
-## مقتل
-ترکوں اور سغد کے لوگوں نے انہیں قلعے تک پہنچنے سے روکا، اور ان کا گھوڑا پھسل گیا اور وہ گر پڑے۔ عثمان ان کی طرف بڑھے اور موسیٰ اور ان کے ساتھی قتل ہوئے، صرف ایک شخص بچا۔ جس نے ان پر آخری وار کیا وہ [[person/wasil-ibn-taysala|واصل بن طیسلہ العنبری]] تھے۔ شہر مدرک کے حوالے کر دیا گیا۔ {cite:futuh-buldan-maarif-1407}
+## قتل
+ترک اور سغدی اس اور قلعے کے درمیان کھڑے تھے؛ اس کا گھوڑا لڑکھڑایا اور گر گیا۔ عثمان اس کے قریب آیا، موسیٰ اور اس کے ساتھیوں کو مار ڈالا، اور ان میں سے صرف ایک زندہ بچ گیا۔ وہی تھا جس نے اسے مارا [[person/wasil-ibn-taysala|وسیل بن ٹیسلا الانباری]]. شہر کو مدریک کے حوالے کر دیا گیا۔ {cite:futuh-buldan-maarif-1407}

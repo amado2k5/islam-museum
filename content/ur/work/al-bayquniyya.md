@@ -2,19 +2,19 @@
 id: work/al-bayquniyya
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/al-bayquniyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/al-bayquniyya.md}
 ---
 
-## خلاصہ
-نظم عمر بن محمد البیقونی ⁦(وفات 1080 ہجری)⁩ "البیقونیہ فی مشتقل الحديث" میں 'رجاز' کے وزن میں چونتیس سطریں شامل ہیں؛ اس میں احادیث، تسلسل کی روایات کی شرائط اور متون محفوظ ہیں؛ یہ سب اسباق میں موجود ہیں {cite:al-mutun-al-ilmiyya-azhar} و {cite:al-aalam} یہ اصطلاحات کے ابتدائی متون ہیں۔
+## موجز
+قصيدة عمر بن محمد البيقوني ⁦(توفي 1080 هجري)⁩ "البيقونية في مشتقل الحديث" تحتوي على أربعة وثلاثين سطرا بوزن الرجاز؛ تحافظ على فئات الأحاديث، وشروط الروايات المتسلسلة، والنصوص؛ وهذه في الدروس {cite:al-mutun-al-ilmiyya-azhar} و {cite:al-aalam} هي أول نصوص المصطلحات.
 
 ## مصنف
-مصنف: البیقونی شامی حنفی؟ — دمشق کے رہائشی جو گیارہویں صدی میں زندہ تھے۔
+المؤلف: البيقوني شامي حنفي؟ — مقيم في دمشق عاش في القرن الحادي عشر.
 
-## وضاحتیں اور سبق
-کتاب میں مصنف کی "تطہیر" پر تفسیر، البرماوی پر تفسیر، اور محمد عبد الکریم عبداللہ کی تفسیر شامل ہے۔ {cite:al-mutun-al-ilmiyya-azhar} اس میں تبصرے بھی شامل ہیں۔
+## الشروحات والدرس
+يتضمن الكتاب تعليق المؤلف على "التنقية"، وشرحا على البرموي، وتعليق محمد عبد الكريم عبد الله {cite:al-mutun-al-ilmiyya-azhar} تتضمن أيضا تعليقات.
 
-## نوجوان زائرین کے لیے
-البیقونیہ ایک مختصر نظم ہے جو احادیث کی اقسام اور زمروں کے نام محفوظ رکھتی ہے۔
+## للزوار الشباب
+البيقونية قصيدة قصيرة تحافظ على أسماء أنواع وفئات الأحاديث.
 

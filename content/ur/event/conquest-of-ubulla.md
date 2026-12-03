@@ -2,8 +2,8 @@
 id: event/conquest-of-ubulla
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/conquest-of-ubulla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/conquest-of-ubulla.md}
 ---
 ## جائزہ
 البلدوری بیان کرتے ہیں کہ [[person/utba-ibn-ghazwan|عتبہ بن غزوان]] غار [[place/ubulla|العبولہ]] اس نے اسے زبردستی قبضے میں لے لیا۔ اس نے عمر کو لکھا کہ یہ بحرین، عمان، بھارت اور چین کی بندرگاہ ہے، اور یہ خط نفع ابن الحارث الثقافی کے ساتھ بھیجا۔ {cite:futuh-buldan-maarif-1407}

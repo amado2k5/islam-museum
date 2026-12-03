@@ -2,14 +2,14 @@
 id: event/malikshah-baghdad-ultimatum-485
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/malikshah-baghdad-ultimatum-485.md}
 ---
+## جائزہ
+السیوتی بیان کرتے ہیں کہ [[person/malikshah|ملکشا]] وہ 485 ہجری میں بغداد واپس آئے اور خلیفہ کے پاس بھیجے گئے [[person/al-muqtadi-billah|فالوور]] اور بغداد کو اس کے حوالے کر کے جس بھی سرزمین کو وہ چاہے جانا چاہتا ہے۔ {cite:tarikh-khulafa-minhaj-1434 p.653}
 
-## خلاصہ
-سیوطی نقل کرتے ہیں کہ [[person/malikshah|ملک شاہ]] سنہ 485ھ میں بغداد واپس آیا اور خلیفہ [[person/al-muqtadi-billah|المقتدی]] کو پیغام بھیجا کہ بغداد اس کے لیے چھوڑ دے اور جہاں چاہے چلا جائے۔ {cite:tarikh-khulafa-minhaj-1434 p.653}
+## آرام اور وفات
+خلیفہ نے سلطان کے وزیر سے مہلت کی درخواست کی، پھر دس دن کی۔ سلطان بیمار ہو گیا اور وفات پا گیا۔ روایت کے مطابق یہ خلیفہ کے لیے عزت کی علامت سمجھا جاتا ہے، اور کہا جاتا ہے کہ خلیفہ روزے رکھتا تھا اور اپنے بادشاہ کو لعنت دیتا تھا۔ {cite:tarikh-khulafa-minhaj-1434 p.653}
 
-## مہلت اور وفات
-خلیفہ نے مہلت مانگی، پھر سلطان کے وزیر کے ذریعے دس دن کی مہلت لی۔ اسی دوران سلطان بیمار ہوا اور فوت ہو گیا۔ روایت کے مطابق اسے خلیفہ کی کرامت شمار کیا گیا، اور کہا گیا کہ خلیفہ روزے رکھتا تھا اور ملک شاہ کے خلاف دعا کرتا تھا۔ {cite:tarikh-khulafa-minhaj-1434 p.653}
-
-## وفات کے بعد
-اس کی بیوی ترکان نے اس کی موت چھپائی، اور امرا سے اس کے بیٹے محمود کے لیے وفاداری کا حلف لیا، جو اس وقت پانچ سال کا تھا۔ پھر اس کے بھائی برکیارق نے اس کے خلاف بغاوت کر دی۔ {cite:tarikh-khulafa-minhaj-1434 p.653}
+## ان کی وفات کے بعد
+ان کی بیوی ترکان نے ان کی موت چھپائی اور شہزادے سے اپنے پانچ سالہ بیٹے محمود سے وفاداری کا حلف اٹھایا۔ پھر ان کے بھائی برکیاروک نے ان کے خلاف بغاوت کی۔ {cite:tarikh-khulafa-minhaj-1434 p.653}

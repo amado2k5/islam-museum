@@ -2,10 +2,11 @@
 id: concept/zij-sabi-planetary-mean-position-by-the-day-and-the-hour
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-planetary-mean-position-by-the-day-and-the-hour.md}
 ---
-## سیارے کا وسط اور سورج کا وسط
-متحیر سیارے کا فلکِ البروج پر مقام معلوم کرنے کے لیے مطلوبہ دن اور دیے گئے گھنٹے کے لیے، عربی یا رومی تاریخ میں سے جو چاہیں، سیارے کا وسط معلوم کیا جاتا ہے، اور اسی لمحے کا سورج کا وسط۔ زحل، مشتری اور مریخ کے لیے سورج کے وسط میں سے سیارے کا وسط گھٹایا جاتا ہے اور باقی مقام ہے۔ زہرہ اور عطارد کے لیے جدول سے جو قیمت نکلتی ہے وہ سیارے کی خاصہ اور سورج کا وسط ہے، اور یہ دونوں اپنے اپنے وسط کی جگہ لیتے ہیں۔ {cite:zij-sabi-nallino-byblion pp.175-176}
+## سیارے کی اوسط اور سورج کی اوسط
+زودیاک دائرے میں کسی بھٹکتے سیارے کی پوزیشن معلوم کرنے کے لیے، مطلوبہ دن اور دیے گئے وقت کے لیے اس کا اوسط عرب یا رومی تاریخ کے مطابق معلوم کیا جاتا ہے، اور اسی لمحے کے لیے اوسط سورج کا تعین کیا جاتا ہے۔ زحل، مشتری، اور مریخ کے لیے، سیارے کا اوسط سورج کے اوسط سے منہا کیا جاتا ہے، اور باقی استعمال شدہ غیر معمولی چیز ہوتی ہے۔ زہرہ اور مرکری کے لیے، جدول سیارے کی غیر معمولی حالت کو سورج کے اوسط کے ساتھ دیتا ہے، جو سیارے کے اپنے اوسط اور سورج کے اوسط کی بجائے ان دونوں کو استعمال کرتا ہے۔ {cite:zij-sabi-nallino-byblion pp.175-176}
 
-## عبارت پر نوٹ
-اس حصے کی عبارت کئی جگہ بگڑی ہوئی ہے؛ ساخت سیاق سے پڑھ کر بیان کی گئی ہے اور تفصیل اصل متن کے حوالے سے ہے۔ {cite:zij-sabi-nallino-byblion pp.175-176}
+## مسودہ نویسی پر نوٹ
+اس اقتباس کے الفاظ کئی جگہوں پر الجھے ہوئے ہیں؛ ساخت کو سیاق و سباق سے پڑھا گیا ہے اور تفصیلات اصل سے حوالہ دی گئی ہیں۔ {cite:zij-sabi-nallino-byblion pp.175-176}

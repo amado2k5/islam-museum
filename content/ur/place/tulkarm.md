@@ -2,10 +2,11 @@
 id: place/tulkarm
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/tulkarm.md}
 ---
-## خلاصہ
-طولکرم جرمن اشاریے میں درج ایک مقام ہے۔ یاقوت کی معجم البلدان کی پہلی دو جلدوں میں اس کا ذکر نہیں ملا، اس لیے یہ صفحہ صرف اسی تک محدود ہے جو آئی ڈی اے آئی اشاریے ⁦(جرمن آثارِ قدیمہ انسٹی ٹیوٹ)⁩ میں درج ہے۔
+## جائزہ
+ٹولکارم جرمن رجسٹری میں ایک رجسٹرڈ جگہ ہے۔ یہ جیکب کی کتاب "دی کمپائلر آف کنٹریز" کی پہلی دو جلدوں میں شامل نہیں تھا، اس لیے یہ صفحہ iDAI.gazetteer کی دستاویزات کو محفوظ رکھتا ہے۔
 
-## آئی ڈی اے آئی اشاریے میں
-آئی ڈی اے آئی اشاریہ اس مقام کو نمبر 2734898 کے تحت درج کرتا ہے، ترجیحی نام «Tulkarem» ہے، اور اسے آباد مقام قرار دیتا ہے؛ درجہ بندی میں اس کا والد «Westjordanland» ہے جو ایک انتظامی اکائی ہے۔ اس کے درج شدہ ناموں میں «Tulkarm», «Tulkarem» اور «Toelkarem» اور عربی رسم الخط کی صورت «طولكرم» شامل ہیں۔ یہ اس مقام کو جیو نیمز نمبر 281577 سے جوڑتا ہے۔ {cite:idai-gazetteer 2734898}
+## جرمن انسٹی ٹیوٹ آف آرکیالوجی کے کیٹلاگ میں
+iDAI.gazetteer اس جگہ کو نمبر 2734898 کے تحت ترجیحی نام 'تولکرم' کے تحت درج کرتا ہے، اور اسے ایک آباد جگہ کے طور پر درجہ بندی کیا گیا ہے؛ اس کی اصل درجہ بندی 'مغربی اردن' ⁦(انتظامی اکائی)⁩ ہے۔ اس کے رجسٹرڈ ناموں میں 'تولکرم'، 'طولکرم'، 'طولکرم' اور عربی شکل 'طولکرم' شامل ہیں۔ یہ جگہ کو جیومز نمبر 281577 سے جوڑتا ہے۔ {cite:idai-gazetteer 2734898}

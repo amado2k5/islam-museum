@@ -2,16 +2,16 @@
 id: journey/sanaa-to-aden-battuta
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/journey/sanaa-to-aden-battuta.md}
 ---
-
-## خلاصہ
-[[person/ibn-battuta-muhammad|ابن بطوطہ]] کے یمن کے سفر کا ایک مرحلہ۔ وہ [[place/sanaa|صنعاء]] میں ٹھہرے اور اس کی جامع مسجد دیکھی، پھر وہاں سے [[place/aden|عدن]] کی طرف روانہ ہوئے۔ {cite:rihla-ibn-battuta-1958 p.159}
+## جائزہ
+مرحلہ [[person/ibn-battuta-muhammad|ابن بطوطہ]] یمن کا سفر۔ گھر میں رہیں [[place/sanaa|صنعاء]] انہوں نے اپنی عظیم مسجد کا دورہ کیا، پھر وہاں سے سفر کیا [[place/aden|عدن]] {cite:rihla-ibn-battuta-1958 p.159}.
 
 ## صنعاء
-وہ اس کی بارشوں کو تیز اور بہتی ہوئی بتاتے ہیں، اس کی جامع مسجد کو بہترین مساجد میں شمار کرتے ہیں، اور اس میں ایک نبی کے نشان کا ذکر کرتے ہیں۔ {cite:rihla-ibn-battuta-1958 p.159}
+اس کی بارشیں وافر اور فراوان بیان کی گئی ہیں، اور اس کی مسجد بہترین مساجد میں سے ایک ہے، جس میں ایک نبی کی باقیات موجود ہیں {cite:rihla-ibn-battuta-1958 p.159}.
 
 ## عدن
-یہ یمن کا ساحلی بندرگاہی شہر ہے جو بحرِ اعظم کے کنارے واقع ہے، اس کے گرد پہاڑ ہیں اور اس میں داخلے کا راستہ صرف ایک طرف سے ہے۔ یہاں نہ کھیتی ہے نہ درخت اور نہ پانی، البتہ یہاں کچھ حوض ہیں جن میں بارش کا پانی جمع ہوتا ہے۔ {cite:rihla-ibn-battuta-1958 p.159}
+یمن میں عظیم سمندر کے کنارے واقع ایک بندرگاہ، پہاڑوں سے گھری ہوئی ہے، جس کا صرف ایک داخلی راستہ ہے۔ یہاں کوئی فصلیں، درخت یا پانی نہیں ہے، لیکن یہاں ذخائر ہیں جہاں بارش کا پانی جمع ہوتا ہے۔ {cite:rihla-ibn-battuta-1958 p.159}.
 
-متن اس راستے کی مدت یا تفصیلات بیان نہیں کرتا۔
+متن میں راستے کی لمبائی یا تفصیلات کا ذکر نہیں ہے۔

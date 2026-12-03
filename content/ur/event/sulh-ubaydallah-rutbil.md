@@ -2,12 +2,13 @@
 id: event/sulh-ubaydallah-rutbil
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/sulh-ubaydallah-rutbil.md}
 ---
-## خلاصہ
-زیاد بن ابی سفیان نے ربیع بن زیاد الحارثی کو معزول کیا اور [[person/ubaydallah-ibn-abi-bakra|عبیداللہ بن ابی بکرہ]] کو سجستان کا والی بنایا۔ وہ لشکر کشی کرتے ہوئے زران تک پہنچے، تو [[person/rutbil|رتبیل]] نے ان کے پاس پیغام بھیجا اور اپنے علاقے اور کابل کے علاقے کے بدلے بارہ لاکھ کی صلح کی درخواست کی۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+زیاد بن ابی سفیان نے الربیع بن زیاد الحارثی کو برطرف کر کے مقرر کیا [[person/ubaydallah-ibn-abi-bakra|عبید اللہ ابن ابی بکرا]] سیستان پر۔ یہ غار تھا جب تک زاران نہ آیا، اور [[person/rutbil|روٹبل]] انہوں نے ان کے پاس اپنے اور کابل کی زمینوں پر امن کی درخواست کی، بدلے میں ایک ملین دو لاکھ ڈالر دیے گئے۔ {cite:futuh-buldan-maarif-1407}
 
-## صلح کی تکمیل
-عبیداللہ نے جواب دیا، اور رتبیل نے درخواست کی کہ دو لاکھ درہم معاف کر دیے جائیں تو یہ منظور ہو گیا، یوں صلح دس لاکھ درہم پر طے ہو گئی۔ پھر عبیداللہ زیاد کے پاس گئے اور انہیں خبر دی، تو انہوں نے صلح کو نافذ کر دیا۔ عبیداللہ سجستان واپس لوٹے اور زیاد کی وفات تک وہیں مقیم رہے۔ {cite:futuh-buldan-maarif-1407}
+## امن مکمل کرنا
+عبید اللہ نے قبول کیا اور رتبل نے دو لاکھ ادا کرنے کو کہا، جو اس نے ادا کیا، اور صلح ایک ملین درہم کے ساتھ طے پایا۔ پھر عبید اللہ زیاد کے پاس گیا اور اسے اطلاع دی، اور زیاد نے امن کی تصدیق کی۔ عبید اللہ سیستان واپس گیا اور زیاد کی وفات تک وہاں رہا۔ {cite:futuh-buldan-maarif-1407}
 
-تاریخ متعین کرنے کے لیے کسی اضافی ماخذ کی ضرورت ہے۔
+تاریخ کو دوسرا ماخذ چاہیے۔

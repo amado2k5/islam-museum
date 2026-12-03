@@ -2,13 +2,14 @@
 id: event/basra-crowd-abdallah-ibn-ali
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/basra-crowd-abdallah-ibn-ali.md}
 ---
-## خلاصہ
-بلاذری بیان کرتے ہیں کہ سلیمان بن علی نے مغیثہ بنایا، اور منصور نے بطیحہ سے ایک زمین نکالنے کا ارادہ کیا تو سبیطیہ بنانے کا حکم دیا۔ اس بات کو [[person/sulayman-ibn-ali|سلیمان]] اور [[place/basra|بصرہ]] کے لوگوں نے ناپسند کیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدھاری روایت کرتے ہیں کہ سلیمان ابن علی نے المغیثہ تعمیر کیا، اور المنصور نے دلدلی علاقوں ⁦(البیضاء)⁩ سے جائیداد نکالنا چاہا اور السبیطیہ کی تعمیر کا حکم دیا۔ [[person/sulayman-ibn-ali|سلیمان]] اور لوگ [[place/basra|بصرہ]] مجھے یہ پسند نہیں آیا۔ {cite:futuh-buldan-maarif-1407}
 
-## شور
-اہلِ بصرہ [[person/abdallah-ibn-ali-ibn-abdallah|عبد اللہ بن علی]] کے دروازے پر جمع ہو گئے، جو منصور سے بھاگ کر اپنے بھائی سلیمان کے پاس تھے۔ انہوں نے پکارا: «نیچے اتر آئیں، ہم آپ کی بیعت کرتے ہیں»۔ سلیمان نے انہیں روکا اور منتشر کر دیا۔ {cite:futuh-buldan-maarif-1407}
+## چیخنا
+بصرہ کے لوگ دروازے پر جمع ہوتے ہیں [[person/abdallah-ibn-ali-ibn-abdallah|عبداللہ بن علی]]، جو اپنے بھائی سلیمان کے ساتھ المنصور سے فرار ہو رہا تھا۔ انہوں نے پکارا: "ہمارے پاس نیچے آؤ، ہم تم سے بیعت کی قسم کھائیں گے۔" سلیمان نے انہیں روکا اور منتشر کر دیا۔ {cite:futuh-buldan-maarif-1407}
 
-## بصرہ کا وفد
-سلیمان نے منصور کی طرف ایک وفد بھیجا جس میں سوید بن عبد اللہ، داود بن ابی ہند، علی بن بشیر اور سعید بن ابی عروبہ شامل تھے، اور ان کے ساتھ بطیحہ کا نقشہ بھی تھا۔ انہوں نے خدشہ ظاہر کیا کہ اس سے ان کا پانی کھارا ہو جائے گا، تو منصور نے کام روکنے کا حکم دیا۔ پھر وہ بصرہ آئے اور سبیطیہ کھودنے کا حکم دیا۔ {cite:futuh-buldan-maarif-1407}
+## بصرہ وفد
+سلیمان نے المنصور میں ایک وفد بھیجا جس میں سویدی بن عبداللہ، داؤد بن ابی ہند، علی بن بشیر، اور سعد بن ابی العروبہ شامل تھے، جو دلدل کا نقشہ لے کر جا رہے تھے۔ انہوں نے اسے چھپا دیا کیونکہ پانی نمکین ہو جائے گا، اس لیے اس نے کام روکنے کا حکم دیا۔ پھر وہ بصرہ آیا اور سبیطیہ کی نکالنے کا حکم دیا۔ {cite:futuh-buldan-maarif-1407}

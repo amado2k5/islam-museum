@@ -2,8 +2,8 @@
 id: place/diyala-river
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/diyala-river.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/diyala-river.md}
 ---
 ## جائزہ
 دیالہ بغداد کے قریب ایک بڑا دریا ہے، جس سے یعقوب کو ممالک کی لغت میں عظیم بعقوبہ دریا اور تمرا دریا سے منسلک کیا گیا ہے۔ {cite:mujam-al-buldan-sader-1995 2 p.495}

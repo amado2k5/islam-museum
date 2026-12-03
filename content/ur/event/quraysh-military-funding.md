@@ -2,15 +2,16 @@
 id: event/quraysh-military-funding
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/quraysh-military-funding.md}
 ---
-## خلاصہ
-احد سے پہلے قریش نے ایک ہزار اونٹ بیچ کر پچاس ہزار دینار جمع کیے، تاکہ مسلمانوں کے خلاف اپنی جنگ کی مالی مدد کر سکیں۔ «الرحیق المختوم» کے مصنف اس خبر کو [[event/preparation-for-uhud|احد کی تیاری]] کے تحت بیان کرتے ہیں، اور اسے شوال سنہ 3 ہجری کی تاریخ دیتے ہیں۔ {cite:mubarakpuri-raheeq p.248}
+## جائزہ
+اس سے پہلے کہ قریش میں سے ایک نے ہزار اونٹ بیچ کر پچاس ہزار دینار جمع کیے تاکہ مسلمانوں کے خلاف جنگ کے لیے مالی معاونت حاصل کی جا سکے۔ کتاب "سیلڈ مین" کے مصنف نے اس رپورٹ کو شامل کیا ہے [[event/preparation-for-uhud|حد کے لیے تیاری]] اور اس کی تاریخ شوال ہجری سے ہے۔ {cite:mubarakpuri-raheeq p.248}
 
-## ماخذ کا بیان
-قریش نے ایک ہزار اونٹ بیچ کر مال جمع کیا، اور جو رقم جمع ہوئی وہ پچاس ہزار دینار تک پہنچی۔ یہ رقم جنگ کی مالی ضرورت کے لیے مختص کی گئی۔ {cite:mubarakpuri-raheeq p.248}
+## ماخذ کیا کہتا ہے
+قریش نے ہزار اونٹ بیچ کر پیسے جمع کیے، اور جو کچھ انہوں نے جمع کیا وہ پچاس ہزار دینار تک پہنچ گیا۔ یہ رقم جنگ کی مالی معاونت کے لیے مختص کی گئی۔ {cite:mubarakpuri-raheeq p.248}
 
-میوزیم کے ڈیٹا میں عیسوی تاریخ ⁦(مارچ 625 عیسوی)⁩ ہجری تاریخ سے اخذ کی گئی ہے۔
+میوزیم کے اعداد و شمار میں گریگورین تاریخ ⁦(مارچ 625 عیسوی)⁩ ہجری کیلنڈر سے لی گئی ہے۔
 
-## تنبیہ
-اس کے لیے اضافی ماخذ درکار ہے: یہ تاریخ ایک ہی ماخذ میں درج ہے، اور ابھی دوسرا ماخذ شامل نہیں کیا گیا۔
+## نوٹ
+تاریخ ایک ہی ماخذ سے درج ہے، اور ابھی تک کوئی دوسرا ماخذ شامل نہیں کیا گیا۔

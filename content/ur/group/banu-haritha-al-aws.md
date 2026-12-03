@@ -2,15 +2,16 @@
 id: group/banu-haritha-al-aws
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/group/banu-haritha-al-aws.md}
 ---
-## خلاصہ
-یہ [[group/al-aws|اوس]] کی ایک شاخ ہے، یعنی بنو حارثہ بن الحارث بن الخزرج الاصغر۔ {cite:samhudi-wafa-al-wafa p.202-204}
+## جائزہ
+شاخ [[group/al-aws|دی آوز]]: بنو حارثی ابن الحارث ابن الخزراج الاصغر۔ {cite:samhudi-wafa-al-wafa p.202-204}
 
 ## مشترکہ گھر اور جنگ
-پہلے یہ [[group/banu-abd-al-ashhal|بنو عبدالاشہل]] کے ساتھ مشرقی حرہ کے کنارے پر اترے اور وہاں «المسیّر» نامی اطم بنایا۔ پھر ان کے درمیان جنگ ہوئی جس میں سماک بن رافع مسعود ابو محیصہ الحارثی کے ہاتھوں مارا گیا۔ {cite:samhudi-wafa-al-wafa p.202-204}
+پہلے طے کریں [[group/banu-abd-al-ashhal|بنو عبد الاشال]] مشرقی حرا کے مضافات میں، اور ایک مضبوط گھر تعمیر کیا جسے "الموصوف" کہا جاتا ہے۔ پھر ان کے درمیان جنگ چھڑ گئی، جس دوران سمک بن رفیع کو مسعود ابو محیسہ الحارثہ نے قتل کر دیا۔ {cite:samhudi-wafa-al-wafa p.202-204}
 
-ان کے مخالفین نے انہیں بنو سلیم کی زمین کی طرف نکال دیا۔ وہ تقریباً ایک سال [[place/khaybar|خیبر]] میں رہے، پھر شفراء کی سفارش سے صلح ہو گئی۔ {cite:samhudi-wafa-al-wafa p.202-204}
+ان کے مخالفین نے انہیں بنی سلیم کی سرزمین پر نکال دیا۔ وہ وہاں آباد ہو گئے [[place/khaybar|خیبر]] تقریبا ایک سال تک، پھر انہوں نے کوڈ کے ذریعے صلح کی۔ {cite:samhudi-wafa-al-wafa p.202-204}
 
 ## دوسرا گھر
-انہوں نے مشترکہ گھر کی طرف واپس جانے سے انکار کیا اور یثرب میں حمزہ کے مشہد کے مغرب کی طرف جا بسے، اور اسلام کے آنے کے وقت یہی ان کی آبادی تھی۔ انہوں نے اپنی مسجد کے پاس اطم «الریان» بنایا۔ احد کی رات نبی ان کے گھروں میں شیخین کے پاس ٹھہرے۔ {cite:samhudi-wafa-al-wafa p.202-204}
+انہوں نے مشترکہ گھر واپس جانے سے انکار کر دیا اور حمزہ کے مزار کے مغرب میں یثرب کے ایک حصے میں آباد ہو گئے۔ جب اسلام آیا تو یہی ان کی رہائش گاہ تھی۔ انہوں نے اپنی مسجد کے قریب قلعہ بند گھر "الریان" تعمیر کیا۔ عہد کی رات کو نبی نے ان دونوں شیخوں کے گھر میں رات گزاری۔ {cite:samhudi-wafa-al-wafa p.202-204}

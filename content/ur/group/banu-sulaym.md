@@ -2,16 +2,18 @@
 id: group/banu-sulaym
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/group/banu-sulaym.md}
 ---
-## خلاصہ
-بنو سلیم قیس عیلان کی مُضری قبیلہ ہیں، جو [[group/mudar-ibn-nizar|مضر]] کی نسل سے ہیں۔ الرحیق المختوم انہیں ہوازن اور غطفان کے ساتھ قیس کے بطنوں میں شمار کرتی ہے۔ {cite:mubarakpuri-raheeq p.21} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/14-15}.
 
-## اسلام سے پہلے ٹھکانے
-بنو سلیم [[place/medina|مدینہ]] کے قریب رہتے تھے، وادیِ القریٰ سے لے کر [[place/khaybar|خیبر]] تک، مدینہ کے مشرق میں دو پہاڑوں کی حد تک، اور اس حرّہ تک جو وہاں تک پہنچتا ہے۔ {cite:mubarakpuri-raheeq p.22} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/15-16}.
+## جائزہ
+بنی سلیم مدریہ کا ایک قبیلہ ہے جو قیس ایلان سے تعلق رکھتا ہے، [[group/mudar-ibn-nizar|مدار]]. وہ قیس کی شاخوں سے ہواذن اور قطافان کے ساتھ مہر بند رس حاصل کرتے ہیں۔ {cite:mubarakpuri-raheeq p.21} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/14-15}
 
-## جو یہاں بیان نہیں ہوا
-نبی کریم کی بنو سلیم کی طرف مہمات ⁦(کدر وغیرہ)⁩ اور بعد کے زمانوں میں بنو سلیم کی افریقہ کی طرف ہجرت اپنے اپنے اندراجات میں پیش کی جائے گی؛ دیکھیے [[event/expedition-of-al-kudr|غزوۂ کدر]]۔
+## اسلام سے پہلے رہائش
+بنی سلیم قریب رہتے تھے [[place/medina|شہر]]، وادی القراء سے لے کر [[place/khaybar|خیبر]]، شہر کے مشرق میں، دو پہاڑوں کی سرحدوں تک، اور لاوا کے میدان تک۔ {cite:mubarakpuri-raheeq p.22} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/15-16}
 
-## چھوٹے قارئین کے لیے
-بنو سلیم ایک بڑا قبیلہ ہے جو مدینہ کے مشرق میں آتش فشانی حرّہ کی زمین میں آباد تھا۔
+## یہاں کیا بات نہیں کی گئی
+نبی کی بنی سلیم ⁦(القدر اور دیگر)⁩ کے خلاف مہمات، اور بعد کے ادوار میں بنی سلیم کی افریقیہ ہجرت اپنی الگ تحریروں میں بیان کی گئی ہے۔ دیکھیں [[event/expedition-of-al-kudr|مشن آف ڈیسٹنی]].
+
+## نوجوان زائرین کے لیے
+بنو سلیم ایک بڑا قبیلہ تھا جو مدینہ کے مشرق میں، آتش فشانی لاوے کے میدان میں رہتا تھا۔

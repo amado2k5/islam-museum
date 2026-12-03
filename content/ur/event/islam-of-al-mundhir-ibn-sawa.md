@@ -2,13 +2,14 @@
 id: event/islam-of-al-mundhir-ibn-sawa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/islam-of-al-mundhir-ibn-sawa.md}
 ---
-## خلاصہ
-فتحِ مکہ سے پہلے نبی نے [[person/al-ala-ibn-al-hadrami|علاء بن حضرمی]] کو [[place/bahrayn|بحرین]] کے حاکم [[person/al-mundhir-ibn-sawa|منذر بن ساوی العبدی]] کے پاس بھیجا، تو وہ مسلمان ہو گئے اور ان کا اسلام اچھا رہا۔ {cite:ibn-hisham-saqqa 4/222}
+## جائزہ
+مکہ کی فتح سے پہلے، نبی نے بھیجا [[person/al-ala-ibn-al-hadrami|العلاء بن الحضرمی]] کے لیے [[person/al-mundhir-ibn-sawa|المنذر بن ساوا العبدی]], سید [[place/bahrayn|بہرين]]. وہ مسلمان بن گیا اور اس کی تبدیلی اچھی رہی۔ {cite:ibn-hisham-saqqa 4/222}
 
-## روایت
-ابن اسحاق یہ خبر [[event/delegation-of-abd-al-qays|وفدِ عبد القیس]] کے ضمن میں بیان کرتے ہیں: نبی نے فتحِ مکہ سے پہلے علاء بن حضرمی کو منذر بن ساوی کے پاس بھیجا تو وہ مسلمان ہو گئے اور ان کا اسلام اچھا رہا۔ پھر وہ رسول اللہ کے بعد اور بحرین کے مرتدین کے فتنے سے پہلے وفات پا گئے، اور علاء اس وقت نبی کی طرف سے بحرین کے امیر تھے۔ {cite:ibn-hisham-saqqa 4/222} بعد کے مصادر اس بھیجے جانے کو [[event/letters-to-rulers-and-kings|بادشاہوں کو خطوط]] کے سلسلے میں چھٹے سال کے آخر اور ساتویں سال کے آغاز میں رکھتے ہیں۔ {cite:mubarakpuri-raheeq p.358}
+## رپورٹ
+ابن اسحاق ناول کے آخر میں بیان کرتے ہیں۔ [[event/delegation-of-abd-al-qays|عبدالقیس وفد]]: نبی نے مکہ کی فتح سے پہلے العلاء ابن الحضرمی کو المنذر ابن السوا بھیجا؛ وہ مسلمان بن گئے اور ایک صالح مسلمان تھے۔ وہ رسول اللہ کے بعد وفات پا گئے، بحرین کے لوگوں کے ارتداد سے پہلے، جبکہ العلاء ان کے ساتھ بحرین پر پیغمبر کے نمائندے تھے۔ {cite:ibn-hisham-saqqa 4/222} بعد کے ذرائع اس بیان بازی کو درج ذیل میں رکھتے ہیں: [[event/letters-to-rulers-and-kings|حکمرانوں اور بادشاہوں کو خطوط]] چھٹے سال کے آخر اور ساتویں سال کے آغاز میں۔ {cite:mubarakpuri-raheeq p.358}
 
-## روایت کی علامات
-- ابن اسحاق اس بھیجے جانے کا سال صرف «فتحِ مکہ سے پہلے» کہہ کر بیان کرتے ہیں۔ {cite:ibn-hisham-saqqa 4/222}
+## ناول سائنز
+- ابن اسحاق نے صرف اس رسالے کی سنت کا ذکر کیا ہے کہ "مکہ کی فتح سے پہلے۔" {cite:ibn-hisham-saqqa 4/222}

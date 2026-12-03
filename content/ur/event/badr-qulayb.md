@@ -2,13 +2,14 @@
 id: event/badr-qulayb
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/badr-qulayb.md}
 ---
 
 ## خلاصہ
-القلیب: بدر کی زمین میں ایک دفن شدہ کنواں، جس میں [[event/battle-of-badr|معرکے]] کے بعد مشرکین کے مقتولین ڈالے گئے، اور نبی اس کے کنارے کھڑے ہو کر انہیں پکارتے رہے {cite:mubarakpuri-raheeq p.225}۔
+القلب: بدر کی سرزمین میں ایک ڈھکا ہوا کنواں جہاں مرنے والے مشرکین کی لاشیں پھینکی جاتی تھیں [[event/battle-of-badr|جنگ]]، اور نبی اس کے اوپر کھڑے ہو کر انہیں بلاتا {cite:mubarakpuri-raheeq p. 225}.
 
 ## کیا ہوا
-معرکہ ختم ہوا تو مشرکین کے مقتولین کو حکم سے کنویں میں ڈالا گیا، پھر نبی اس کے کنارے کھڑے ہو کر ان کے نام لے کر پکارنے لگے: «اے فلاں بن فلاں، اے فلاں بن فلاں، تم اپنے نبی کے لیے کتنے برے قبیلے تھے؟ کیا تم سچ مانتے ہو کہ اللہ نے تم سے وہ وعدہ پورا کر دیا جو اس نے تم سے کیا تھا؟» {cite:mubarakpuri-raheeq p.225} {cite:mishkat-al-masabih}۔
+جب جنگ ختم ہوئی تو اس نے مردہ مشرکوں کو برتنوں میں پھینکنے کا حکم دیا؛ پھر نبی نے فرش پر کھڑے ہو کر ان کا نام پکارا: "اے فلاں کے بیٹے، اور فلاں کے بیٹے، کیا تم ماردی قبیلے سے اپنے نبی کے پاس تھے؟ کیا تم تسلیم کرتے ہو کہ خدا تم سے کیے گئے وعدے کے زیادہ وفادار ہے؟" {cite:mubarakpuri-raheeq p. 225} {cite:mishkat-al-masabih}.
 
-[[person/umar-ibn-al-khattab|عمر]] نے پوچھا: کیا آپ ایسے مردوں سے بات کرتے ہیں جو سنتے نہیں؟ نبی نے جواب دیا کہ وہ اس سے زیادہ سننے والے نہیں جو میں کہہ رہا ہوں؛ کتاب کہتی ہے کہ یہ سوال نہیں بلکہ ملامت اور تقریر تھی جس کا جواب مطلوب نہ تھا {cite:mubarakpuri-raheeq p.225}۔
+[[person/umar-ibn-al-khattab|عمر]] اس نے اس سے پوچھا: کیا تم مردوں سے بات کرتے ہو جو سن نہیں سکتے؟ اس نے جواب دیا کہ وہ اس کی بات سنتے ہیں، بالکل ویسا ہی جیسے وہ سنتے ہیں؛ صحیفہ کہتی ہے کہ یہ تقریر سرزنش اور اعلان تھی، کوئی سوال نہیں جو جواب کا انتظار کر رہا ہو {cite:mubarakpuri-raheeq p. 225}.

@@ -2,13 +2,14 @@
 id: event/beginning-of-the-qarmatians
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/beginning-of-the-qarmatians.md}
 ---
-## موجز
-طبری نے سنہ 278ھ کے واقعات میں قرامطہ کے ظہور کی ابتدا کا ذکر کیا ہے۔ {cite:tabari-tarikh-abu-al-fadl j.10 p.23}
+## جائزہ
+الطبری نے 278 ہجری کے حساب میں قرمتی شمارے کے آغاز کا ذکر کیا ہے۔ {cite:tabari-tarikh-abu-al-fadl j.10 p.23}
 
-## طبری کی روایت
-آغاز میں خوزستان کی جانب سے ایک شخص سواد کوفہ آیا۔ اس نے زہد کا اظہار کیا اور نہرین نامی مقام پر ٹھہرا، پھر اپنے ہم نشینوں کو بتایا کہ وہ اہلِ بیت میں سے ایک امام کی طرف دعوت دیتا ہے۔ {cite:tabari-tarikh-abu-al-fadl j.10 p.23}
+## الطبری کی روایت
+پہلے ایک شخص خوزستان کی سمت سے کوفہ کے دیہی علاقے آیا۔ اس نے ریاضت دکھائی اور النحارین نامی جگہ پر آباد ہوا، پھر ان لوگوں کو بتایا جو اس کے ساتھ بیٹھے تھے کہ وہ اہل بیت کے ایک امام کو مدعو کر رہا ہے۔ {cite:tabari-tarikh-abu-al-fadl j.10 p.23}
 
-## مسعودی کی روایت
-مسعودی کے ہاں قرمطی سنہ 289ھ میں شام میں ظاہر ہوا، اور طغج اور مصری لشکروں کے ساتھ اس کی جنگیں ہوئیں۔ المکتفی رقہ کی طرف نکلے، اور سنہ 291ھ میں قرامطہ نے قبضہ کیا۔ ذکرویہ بن مہرویہ کا ذکر سنہ 294ھ میں حاج کے موقع پر آیا، یہاں تک کہ وہ قتل ہوا اور دار السلام میں لایا گیا۔ {cite:muruj-al-dhahab p.638}
+## المسعودی ناول
+السوادی کے مطابق، قرمتی 289 ہجری میں شام میں نمودار ہوئے اور تاجیز اور مصری فوجوں کے ساتھ جنگیں لڑیں۔ المقتفی رقہ کی طرف بڑھا، جسے قرماطیوں نے 291 ہجری میں فتح کیا۔ ذکراویہ ابن مہاراویہ 294 ہجری میں الحجاج کے درمیان ظاہر ہوئے، یہاں تک کہ انہیں قتل کر کے شہر امن ⁦(بغداد)⁩ منتقل کر دیا گیا۔ {cite:muruj-al-dhahab p.638}

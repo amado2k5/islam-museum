@@ -2,11 +2,12 @@
 id: event/al-hadi-releases-the-yaam-prisoners-in-dhu-al-qada-294-and-seventeen-diyas-are-carried-to-the-wadia
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/al-hadi-releases-the-yaam-prisoners-in-dhu-al-qada-294-and-seventeen-diyas-are-carried-to-the-wadia.md}
 ---
 
-## خلاصہ
-ذوالقعدہ میں محمد بن عبد الملک ہادی کے پاس گئے اور ان یامیین قیدیوں کے بارے میں بات کی جو وادعیین کے سبب قید تھے۔ ہادی نے انہیں رہا کیا، اور وادعیین کے مقتولوں کی تعداد کے مطابق سترہ دیت پہنچائی گئی۔
+## جائزہ
+ذو القاعدہ میں، محمد ابن عبد الملک الہادی کے پاس گئے اور الوداعہ میں قید یعام قیدیوں کی نمائندگی کی۔ الہادی نے انہیں رہا کیا، اور الوداع کے مردوں کی تعداد کے برابر سترہ خون کے جسم کو لے جایا گیا۔
 
 ## تفصیل
-کتاب کے مطابق ہادی نے یامیین کو وادعیین سے ان کے تعلقات ختم کرنے کے لیے قید کیا تھا۔ ذوالقعدہ میں محمد بن عبد الملک ان کے پاس گئے، وادعیین کے سبب قید یامیین کی رہائی کی درخواست کی، اور ہادی نے انہیں رہا کیا۔ مقتولوں کی تعداد کے مطابق سترہ دیت پہنچائی گئی۔ کتاب محمد بن عبد الملک کی شناخت نہیں کرتی، اس لیے یہاں شخص کا سجل نہیں بنایا گیا۔
+کتاب میں کہا گیا ہے کہ الہادی نے یعاموں کو قید کیا تاکہ ان کا الوداع سے تعلق ختم ہو جائے۔ ذو القعدہ میں، محمد ابن عبد الملک ان کے پاس گئے، الودا کی وجہ سے قید قیدیوں کی طرف سے بات کی اور ان کی رہائی کی درخواست کی۔ الہادی نے انہیں رہا کیا، اور مردہ افراد کی تعداد کے برابر سترہ خون کے بیچ اس کے پاس پہنچائے گئے۔ کتاب میں محمد بن عبد المالیک کی شناخت کا ذکر نہیں ہے، اس لیے یہاں کسی کا ذکر نہیں ہے۔

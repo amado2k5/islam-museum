@@ -1,12 +1,13 @@
 ---
-id: "event/ibn-dhi-al-tawq-is-killed-by-abd-allah-ibn-abi-al-faraat-in-dhu-al-hijja-299-ah"
+id: event/ibn-dhi-al-tawq-is-killed-by-abd-allah-ibn-abi-al-faraat-in-dhu-al-hijja-299-ah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/ibn-dhi-al-tawq-is-killed-by-abd-allah-ibn-abi-al-faraat-in-dhu-al-hijja-299-ah.md}
 ---
 
-## خلاصہ
-جمعے کے دن، ذوالحجہ 299ھ کے تیرہ دن گزرنے پر، عبد اللہ بن ابی الفارات ابن ذی الطوق الجیشانی کو ایک ساتھی سمیت پکڑ کر قتل کرتا ہے، اور ان کے سر ملاحظ بن عبد اللہ کو بھیجے جاتے ہیں۔
+## جائزہ
+جمعہ کو، ذوالحجہ 299 ہجری کے تیرہ دن بعد، عبداللہ ابن ابی الفُرات ابن ذی التووق نے اپنے ایک ساتھی کے ساتھ فوج کو گرفتار کیا اور ایک ساتھ قتل کر دیا۔ اس نے ان کے سر ملہاز ابن عبداللہ کے پاس بھیجے۔
 
 ## تفصیل
-کتاب کے مطابق عبد اللہ بن ابی الفارات نے ابن ذی الطوق الجیشانی کو پکڑ کر اس کے ساتھی سمیت قتل کیا اور ان کے سر ملاحظ بن عبد اللہ کو بھیجے۔ مصنف ابن ذی الطوق کو کفر اور ارتداد ظاہر کرنے والا قرار دیتا ہے، یہ مصنف کی اپنی رائے ہے جو اسی کے نام سے درج ہے۔ یہ جملہ صفحہ 400 کے آخر پر ختم ہوتا ہے اور صفحہ 401 پر جاری رہتا ہے۔
+کتاب میں کہا گیا ہے کہ عبداللہ ابن ابی الفُرات نے ابن ذی التوق الجیشی کو گرفتار کیا اور اسے اور اس کے ایک آدمی کو قتل کیا، اور ان کے سر ملاہز ابن عبداللہ کے پاس بھیجے۔ مصنف ابن ذی التوق کو ایک شرارتی شخص کے طور پر بیان کرتا ہے جو کھلے عام کفر اور ارتداد کا اعلان کرتا تھا؛ یہ مصنف کا حکم ہے جو اس کا اپنا ہے۔ جملہ صفحہ 400 کے آخر میں 'اور بھیجا گیا' کے جملے پر ختم ہوتا ہے، اور صفحہ 401 پر جاری رہتا ہے، جہاں ابن الفضل اپنی فوج ابو الفرعت کے خلاف بھیجتا ہے۔

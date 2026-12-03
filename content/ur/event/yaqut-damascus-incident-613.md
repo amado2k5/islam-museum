@@ -2,8 +2,8 @@
 id: event/yaqut-damascus-incident-613
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/yaqut-damascus-incident-613.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/yaqut-damascus-incident-613.md}
 ---
 ## خلاصہ
 یاقوت 613/1216 میں دمشق گیا اور اس کے ایک بازار میں بیٹھا، جہاں اس نے ایک پرجوش شخص سے ساتھی کے بارے میں بات کی؛ یہ تبادلہ اس بات پر ختم ہوا کہ اس نے ساتھی کے بارے میں ناقابل قبول انداز میں بات کی {cite:shadharat-dhahab p. 121} {cite:mawsuat-a3lam-ulama-adaba p. 277}.

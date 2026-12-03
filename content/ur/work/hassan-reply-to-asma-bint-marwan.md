@@ -2,10 +2,11 @@
 id: work/hassan-reply-to-asma-bint-marwan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/hassan-reply-to-asma-bint-marwan.md}
 ---
-## موجز
-چار اشعار جن کے بارے میں ابن اسحاق کہتے ہیں کہ [[person/hassan-ibn-thabit|حسان بن ثابت]] نے ان سے [[work/asma-bint-marwan-verses-against-the-ansar|عصماء بنت مروان کے اشعار]] کا جواب دیا۔ {cite:ibn-hisham-saqqa 4/286} ان میں وہ ان کی ہجو کو الٹ دیتے ہیں: بنو وائل، بنو واقف اور خطمہ کو بنی خزرج سے کم تر قرار دیتے ہیں؛ پھر بیان کرتے ہیں کہ ان کے ساتھ کیا ہوا: جب بھی وہ بے وقوفی کی بات کرتی، اس کے شوہر کی موت آ گئی، پس اس نے ایک باوقار، کریم خاندان کے جوان کو قتل کیا، پھر خون کی گرم دھار سے اسے رنگ دیا اور اس نے گناہ نہ کیا۔ {cite:ibn-hisham-saqqa 4/286} محققین «التضریج» کی تفسیر خون سے آلودہ کرنا اور «الہدوّ» کی تفسیر رات کے ایک پہر سے کرتے ہیں۔ {cite:ibn-hisham-saqqa 4/286}
+## جائزہ
+ابن اسحاق کی چار آیات [[person/hassan-ibn-thabit|حسن بن ثابت]] جواب دینے کے لیے استعمال ہوتا ہے [[work/asma-bint-marwan-verses-against-the-ansar|اسماء بنت مروان کی آیات]]. {cite:ibn-hisham-saqqa 4/286} انہوں نے اس کا مذاق اڑایا: بنو وائل، بنو الوقف، اور الخاتمہ کو بنو خزراج کے ماتحت رکھا گیا۔ پھر وہ بیان کرتے ہیں کہ اس کے ساتھ کیا ہوا: جب بھی وہ حماقت کی کوشش کرتی، وہ اس کی، اس کے شوہر اور آنے والی موت کے پیچھے مڑ جاتا، اور ایک شریف اور شریف نسب والا نوجوان اس پر حملہ کرتا، اور وہ رات کی خاموشی کے بعد خون سے رنگا جاتی، بغیر گناہ کے۔ {cite:ibn-hisham-saqqa 4/286} مدیران "تدریج" کو خون سے داغدار قرار دیتے ہیں، اور "سرحد" کو "رات کا ایک گھنٹہ" کہتے ہیں۔ {cite:ibn-hisham-saqqa 4/286}
 
-## علامات الرواية
-- اشعار قتل کو ماضی کے صیغے میں بیان کرتے ہیں، اس لیے ابن اسحاق کے ہاں یہ ان کی شاعری کا جواب بھی ہے اور ان کے قتل کی تاریخ بھی، حالانکہ ان کا سیاق جواب کو قتل سے پہلے رکھتا ہے؛ اس پر [[event/killing-of-asma-bint-marwan|خبر کے اندراج]] میں تنبیہ کی گئی ہے۔ {cite:ibn-hisham-saqqa 4/286}
+## جمع کرانے پر نوٹس
+- یہ آیات قتل کو ماضی کے زمانے میں بیان کرتی ہیں۔ ابن اسحاق کی روایت میں، یہ ان کی شاعری اور ان کی موت کے ریکارڈ کی تردید ہے، اگرچہ روایت میں رد کو قتل سے پہلے رکھا گیا ہے۔ اس کا ذکر ہے [[event/killing-of-asma-bint-marwan|اکاؤنٹ انٹری]]. {cite:ibn-hisham-saqqa 4/286}

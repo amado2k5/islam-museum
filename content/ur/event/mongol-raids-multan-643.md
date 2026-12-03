@@ -2,8 +2,8 @@
 id: event/mongol-raids-multan-643
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/mongol-raids-multan-643.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/mongol-raids-multan-643.md}
 ---
 ## جائزہ
 بھارت کا مرکز ساتویں اور تیرہویں صدی میں مغل حملوں کی لہر سے بچ گیا، لیکن اس کے مغربی مضافات بار بار متاثر ہوئے: ملتان کے علاقے پر 643/1245 اور پھر 683/1284-5 میں حملہ ہوا {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.

@@ -2,10 +2,11 @@
 id: event/aqsa-minbar-nur-al-din
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/aqsa-minbar-nur-al-din.md}
 ---
-## خلاصہ
-[[person/nur-al-din-mahmud-ibn-zangi|نور الدین محمود زنگی]] نے 1169ء میں مقدس شہر کے لیے ایک منبر بنوایا؛ [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین]] نے اسے 1187ء میں [[building/al-aqsa-mosque|مسجدِ اقصیٰ]] میں نصب کیا اور وہ 1969ء کی آتش زنی تک وہاں رہا۔ {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
+## جائزہ
+[[person/nur-al-din-mahmud-ibn-zangi|نورالدین محمود بن زنقی]] انہوں نے 1169 میں مقدس شہر کے لیے منبار کا حکم دیا؛ [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین]] اسے لے کر آنا [[building/al-aqsa-mosque|الاقصیٰ]] 1187 میں، یہ اس وقت تک قائم رہا جب تک کہ 1969 میں جان بوجھ کر آگ کے حملے سے تباہ نہ ہو گیا۔ {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
 
 ## کیا ہوا
-یہ منبر شامی نقاشی کا شاہکار تھا جو نور الدین کے حکم پر بیت المقدس کے لیے بنا، جس کی وہ صلیبیوں سے واپسی کی امید رکھتا تھا۔ جب صلاح الدین نے 1187ء میں شہر فتح کیا تو اس نے مسجد کی تقدیس بحال کی، قبلہ کی پوری دیوار اور محراب کی آرائش تجدید کی اور یہ منبر مسجد میں نصب کروایا۔ یہ منبر آٹھ صدیوں تک قائم رہا، یہاں تک کہ 1969ء میں ایک جان بوجھ کر لگائی گئی آگ نے اسے مکمل مطالعے سے پہلے ہی تباہ کر دیا۔ {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
+منبار شامی لکڑی کا شاہکار تھا، جسے نور الدین نے یروشلم کے لیے بنوایا تھا، اور وہ اسے صلیبیوں سے واپس حاصل کرنے کی امید رکھتے تھے۔ جب صلاح الدین نے 1187 میں شہر پر قبضہ کیا تو اس نے مسجد کو دوبارہ وقف کیا، پورے قبلہ کی دیوار بشمول محراب کو دوبارہ سجایا اور یہ منبار نصب کیا۔ یہ مسجد میں آٹھ صدیوں تک رہا یہاں تک کہ 1969 میں جان بوجھ کر آگ لگنے سے تباہ ہو گیا، اس سے پہلے کہ اس کا مکمل مطالعہ کیا گیا۔ {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}

@@ -2,10 +2,11 @@
 id: work/salma-bint-attab-verses-on-banu-al-anbar
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/salma-bint-attab-verses-on-banu-al-anbar.md}
 ---
-## موجز
-دو شعر جو ابن اسحاق [[group/banu-al-anbar|بنو العنبر]] کے قیدیوں کے واقعے کے بعد، [[event/sariyya-of-uyayna-to-banu-tamim|سریۂ عیینہ بن حصن]] میں، [[person/salma-bint-attab|سلمیٰ بنت عتاب]] کی زبانی لاتے ہیں۔ {cite:ibn-hisham-saqqa 4/270} ان کا مفہوم یہ ہے کہ عدی بن جندب، جو ابن ہشام کے نزدیک بنو العنبر کا ایک خاندان ہے، بڑی مشکل ڈھلان والی کھائی میں شر کی طرف گر گیا، اور دشمن ہر طرف سے اسے گھیر چکے تھے جبکہ اس کی عزت اور نصیب اس سے غائب ہو گیا۔ {cite:ibn-hisham-saqqa 4/270} یہ دو شعر عجائب گھر میں لفظی متن کے بجائے مفہوم کے ساتھ پیش کیے گئے ہیں، اور ایڈیشن میں پڑھے جا سکتے ہیں۔
+## جائزہ
+دو آیات جو ابن اسحاق نے قید کی روایت کے بعد پیش کیں [[group/banu-al-anbar|بنی الانبار]] میں [[event/sariyya-of-uyayna-to-banu-tamim|عیینہ بن حسن مشن]], الفاظ میں [[person/salma-bint-attab|سلمہ بنت عطاب]]. {cite:ibn-hisham-saqqa 4/270} ان کا ماننا ہے کہ ابن ہشام کے مطابق، عدی ابن جندب، جو بنی عنبار قبیلے کا رکن تھا، شدید اور خطرناک مصیبت میں پھنس گیا، اور دشمنوں نے اس کے گرد ہر طرف سے گھیر لیا جب اس کی عزت اور دولت غائب تھی۔ {cite:ibn-hisham-saqqa 4/270} یہاں، میوزیم متن کی بجائے معنی دیتا ہے؛ متن ایڈیشن میں پڑھا جاتا ہے۔
 
-## سیاق
-ان دو شعروں کے درمیان بنو العنبر کے قتل اور قید ہونے والوں کی فہرست ہے، اور [[person/farazdaq|فرزدق]] کے وہ شعر ہیں جو ابن ہشام [[person/al-aqra-ibn-habis|اقرع بن حابس]] اور قیدیوں کی آزادی پر لاتے ہیں؛ پہلا مرثیہ ہے مغلوبوں پر، اور دوسرا مدح ہے سفارش کرنے والے کی۔ {cite:ibn-hisham-saqqa 4/270}
+## سیاق و سباق میں
+یہ دونوں آیات ان لوگوں کی فہرست کے درمیان آتی ہیں جو بنی انبار سے مارے گئے اور قید ہوئے، اور آیات کے درمیان [[person/farazdaq|الفرازدق]] جس کا ذکر ابن ہشام کرتے ہیں [[person/al-aqra-ibn-habis|العقراء بن حبس]] اور قیدیوں کی رہائی۔ پہلا شکست خوردہ کے لیے مرثیہ ہے، اور دوسرا شفاعت کرنے والے کی تعریف ہے۔ {cite:ibn-hisham-saqqa 4/270}

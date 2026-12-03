@@ -2,12 +2,13 @@
 id: event/zanj-revolt-begins
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/zanj-revolt-begins.md}
 ---
-## خلاصہ
-ماخذ اس سال میں اختلاف کرتے ہیں جب [[person/sahib-al-zanj|صاحب الزنج]] بصرہ کے قریب ظاہر ہوئے۔ طبری بیان کرتے ہیں کہ وہ شوال 255ھ میں بصرہ کی فرات پر ظاہر ہوئے، اور انہوں نے ان زنج کو اپنے گرد جمع کیا جو سبخوں ⁦(شوروں والی زمینوں)⁩ کی صفائی کرتے تھے۔ {cite:tabari-tarikh-abu-al-fadl j.9 p.410}
+## نظرة عامة
+تختلف المصادر حسب السنة التي [[person/sahib-al-zanj|صاحب الزنج]] ظهر بالقرب من البصرة. يقول الطبري إنه ظهر على نهر الفرات في البصرة في شوال 255ه ه، وجمع إليه الزنج الذين كانوا ينظفون الأراضي المالحة. {cite:tabari-tarikh-abu-al-fadl j.9 p.410}
 
-## روایات کا اختلاف
-طبری ایک اور جگہ بیان کرتے ہیں کہ ان کی بصرہ آمد 254ھ میں ہوئی۔ {cite:tabari-tarikh-abu-al-fadl j.9 p.411} مسعودی کے مطابق ان کا ظہور بئر نخل میں، مدینۃ الفتح اور بصرہ کے کرخ میں، رمضان کے آخری عشرے کی جمعرات کی رات، 255ھ میں، مہتدی کی خلافت میں ہوا۔ {cite:muruj-al-dhahab p.568}
+## التقارير المختلفة
+يقول الطبري في مكان آخر إن وصوله إلى البصرة كان في عام 254 ه. {cite:tabari-tarikh-abu-al-fadl j.9 p.411} وبحسب المسعودي، كان ظهوره في بئر نخل بمدينة فتح وكرخ البصرة، في ليلة الخميس، قبل ثلاث ليال من نهاية رمضان 255 ه، في خلافة المهتدي. {cite:muruj-al-dhahab p.568}
 
-سیوطی بیان کرتے ہیں کہ زنج کے ساتھ جنگ معتمد کی ولایت کے سال 256ھ سے 270ھ تک جاری رہی، اور اسی میں ان کا سردار قتل ہوا۔ {cite:tarikh-khulafa-minhaj-1434 p.564}
+يقول السيوتي إن القتال مع الزنج استمر من خلافة المعتميد في عام 256 ه حتى عام 270 ه، عندما قتل قائدهم. {cite:tarikh-khulafa-minhaj-1434 p.564}

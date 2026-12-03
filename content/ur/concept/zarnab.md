@@ -2,17 +2,18 @@
 id: concept/zarnab
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zarnab.md}
 ---
 
 ## ماہیت اور انتخاب
-ماہیت: باریک گول تنے، سوئی اور قلم کی موٹائی کے درمیان، سیاہ سے زردی مائل، کم ذائقہ اور کم بو والے؛ جو تھوڑی سی بو ہے وہ ترنجی اور خوشبودار ہے۔ اس کی قوت جوزبوا جیسی ہے مگر کچھ زیادہ لطیف، اور کہا جاتا ہے کہ یہ دارچینی کی جگہ کام آتا ہے۔ {cite:canon-ibn-sina-print-v1 p.462}
-طبع: دوسرے درجے میں گرم اور خشک۔ {cite:canon-ibn-sina-print-v1 p.462}
+قدرت: باریک گول ڈنٹھلے، سوئی اور قلم کی موٹائی کے درمیان، کالے سے پیلے رنگ کیے، ذائقہ کم اور ہلکی خوشبو کے ساتھ؛ ہلکی سی خوشبو ترش پھول جیسی اور خوشبودار ہے۔ اس کی طاقت جوسیبو کی طرح ہے، لیکن تھوڑی نرم، اور کہا جاتا ہے کہ یہ دار چینی کی نمائندگی کرتی ہے۔ {cite:canon-ibn-sina-print-v1 p.462}
+مزاج: دوسرے درجے میں گرم اور خشک۔ {cite:canon-ibn-sina-print-v1 p.462}
 
-## افعال
-افعال: اس میں قبض ہے اور یہ ہوا کو تحلیل کرتا ہے۔ {cite:canon-ibn-sina-print-v1 p.462}
+## افعال اور خصوصیات
+افعال: اس میں گرفت ہوتی ہے اور ہوا کو تحلیل کر دیتی ہے۔ {cite:canon-ibn-sina-print-v1 p.462}
 
 ## اعضاء کے مطابق فوائد
-سر کے اعضاء: پانی سے سونگھایا جاتا ہے، اور ٹھنڈے سر درد میں گلاب کے تیل کے ساتھ۔ {cite:canon-ibn-sina-print-v1 p.462}
-ہضم کے اعضاء: ٹھنڈے جگر اور معدے کے لیے نہایت واضح طور پر مفید ہے۔ {cite:canon-ibn-sina-print-v1 p.462}
-اخراج کے اعضاء: کہا جاتا ہے کہ یہ پیٹ کو باندھتا ہے۔ {cite:canon-ibn-sina-print-v1 p.462}
+سر کے اعضاء: اسے سردی کے درد کے علاج کے لیے پانی اور گلاب کے تیل سے ٹھنڈا کیا جاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.462}
+ہاضمے کے اعضاء: سردی جگر اور معدے کے لیے فائدہ مند ہے، جو کہ ایک واضح فائدہ ہے۔ {cite:canon-ibn-sina-print-v1 p.462}
+فضلہ: جیسا کہ کہا گیا ہے، پیٹ جڑا ہوا ہے۔ {cite:canon-ibn-sina-print-v1 p.462}

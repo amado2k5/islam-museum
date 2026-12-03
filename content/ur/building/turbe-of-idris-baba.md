@@ -2,17 +2,12 @@
 id: building/turbe-of-idris-baba
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
- review: published
-provenance:
- generated_by: "Claude Code (OCR-harvest worker H)"
- model: claude-opus-5-5
- run: ocr-harvest-2026-11-04
- source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 120-121"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/building/turbe-of-idris-baba.md}
 ---
 ## جائزہ
-ادریس بابا کا مقبرہ پیچ کی فصیل کے باہر شہر کے شمال مغرب میں نیار گلی پر ایک چھوٹے جنگل میں، ایک سابق مسلم قبرستان کی زمین پر ہے؛ یہ اینٹ کا ہشت پہلو گنبد دار مقبرہ ہے اور [[person/gul-baba|گل بابا]] کے مقبرے کے ساتھ ہنگری میں باقی دو بکتاشی مزاروں میں سے ایک۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121} مؤرخ ابراہیم پیچوی نے 1591ء میں ادریس بابا سے اپنی گفتگو لکھی، اور اولیا چلبی نے 1663ء میں پیچ کے بیان میں ان کا ذکر کیا۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121}
+ادریس بابا کا مزار ساحل کی دیواروں کے باہر نیار اسٹریٹ پر ایک چھوٹے جنگل میں، شہر کے شمال مغرب میں، ایک سابقہ مسلم قبرستان کی جگہ پر واقع ہے؛ یہ آٹھ کونوں والا، گنبد نما اور اینٹوں سے بنا ہوا ہے، اور ہنگری میں دو باقی ماندہ بیکتاشی مقبروں میں سے ایک ہے جو ایک قبر کے ساتھ واقع ہیں [[person/gul-baba|جائنٹ بابا]]. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121} مورخ ابراہیم بیچیوی نے 1591 میں ادریس بابا کے ساتھ ایک گفتگو کا ذکر کیا، اور ایولی چلبی نے 1663 میں پیچ کے بارے میں اپنے ناول میں ان کا ذکر کیا۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121}
 
 ## تاریخ
-1693ء کے بعد یہ مقبرہ چیپل بنا اور ایک کھڑکی کی جگہ محراب نما گوشہ جوڑا گیا؛ 1960 کی دہائی میں مرمت کر کے پھر مزار بنایا گیا جو زائرین کے لیے کھلا ہے، اور گل بابا عجائب گھر میں ادریس بابا کا علامتی مجسمہ ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121}
+1693 کے بعد، مقبرہ ایک چیپل بن گیا، اور اس کی ایک کھڑکی کی جگہ ایک اپس بنایا گیا؛ اسے 1960 کی دہائی میں قبر کے طور پر بحال کیا گیا، یہ زائرین کے لیے کھلا ہے، اور گل بابا میوزیم میں ادریس بابا کی علامتی شخصیت موجود ہے۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121}

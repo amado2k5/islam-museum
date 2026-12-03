@@ -2,10 +2,11 @@
 id: concept/zij-sabi-moon-eclipse-moments-refined-by-iteration
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-moon-eclipse-moments-refined-by-iteration.md}
 ---
-## تکراری مرحلہ
-جب تصحیح شدہ لمحات معلوم ہو جائیں تو مراحل دہرائے جاتے ہیں: دونوں لمحات کے لیے عرض کی حرکت لی جاتی ہے، اس میں سے چاند کا عرض گھٹایا جاتا ہے، اور نصف قطروں اور عرض کا فرق نکالا جاتا ہے۔ حاصل کو چاند کی حرکت پر تقسیم کر کے درست وقت ملتا ہے۔ اگر دوسرا اور تیسرا فرق ملتے ہوں تو لمحات درست ہیں، ورنہ گھنٹے کا ایک جزو جمع یا منہا کر کے موازنہ دہرایا جاتا ہے۔ {cite:zij-sabi-nallino-byblion pp.153-154}
+## دہرایا گیا قدم
+جب درست کیے گئے لمحات معلوم ہو جائیں، تو یہ مراحل دہرائے جاتے ہیں۔ دونوں لمحوں کی عرض بلد کی حرکت لی جاتی ہے، چاند کی عرض بلد کو منہا کیا جاتا ہے، اور رداس اور عرض بلد کے درمیان فرق معلوم کیا جاتا ہے۔ نتیجہ چاند کی حرکت سے تقسیم کیا جاتا ہے تاکہ درست وقت حاصل ہو۔ جب دوسرا اور تیسرا فرق اس بات پر متفق ہوں کہ لمحات درست ہیں؛ اگر نہیں، تو گھڑی کا ایک حصہ شامل یا منہا کیا جاتا ہے، اور موازنہ دہرایا جاتا ہے جب تک کہ پوزیشن درست نہ ہو جائے۔ {cite:zij-sabi-nallino-byblion pp.153-154}
 
-## تکرار کا مقصد
-متن کہتا ہے کہ تین اختلافات کے درمیان جو فرق آتا ہے وہ جدول سے درست ہوتا ہے، اور جمع اور تفریق گھنٹے، اس کے سدس اور نصف سدس میں شمار ہوتی ہے۔ یہ سب پچھلے مرحلے کی تفصیل ہے۔ {cite:zij-sabi-nallino-byblion pp.153-154}
+## تکرار کا مقصد کیا ہے؟
+متن کہتا ہے کہ تینوں نظریاتی فرقوں کے درمیان فرق جدول کے ذریعے درست کیا جاتا ہے، اور جمع اور تفریق گھنٹے میں حساب کیے جاتے ہیں، جو کہ ایک چھٹا حصہ اور آدھا ہے۔ یہ سب پچھلے مرحلے میں تفصیل سے بیان کیا گیا ہے۔ {cite:zij-sabi-nallino-byblion pp.153-154}

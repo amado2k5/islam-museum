@@ -2,13 +2,14 @@
 id: place/ras-al-ayn
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/ras-al-ayn.md}
 ---
-## خلاصہ
-رأس العین، جسے عین الوردہ بھی کہا جاتا ہے، خابور پر واقع جزیرہ کے شہروں میں سے ایک ہے۔ {cite:futuh-buldan-maarif-1407} یہ [[place/jazira|جزیرہ]] کا حصہ ہے۔ دیکھیں [[event/conquest-of-ras-al-ayn|رأس العین کی فتح]]۔
+## جائزہ
+راس العین، یعنی روز اسپرنگ، جزیرے کے شہروں میں سے ایک ہے جو دریائے خبور کے کنارے واقع ہے۔ {cite:futuh-buldan-maarif-1407} یہ اس کا حصہ ہے [[place/jazira|الجزیرہ]]. دیکھیں [[event/conquest-of-ras-al-ayn|آنکھ کے سر کو کھولنا]].
 
 ## فتح
-شہر نے عیاض بن غنم کے سامنے مزاحمت کی۔ پھر [[person/umayr-ibn-sad|عمیر بن سعد]] نے سخت لڑائی کے بعد منجنیقوں کے ذریعے اسے جبراً فتح کیا۔ اس کے بعد اہلِ شہر سے صلح ہوئی کہ زمین ان کی رہے گی، اور ہر فرد پر چار دینار جزیہ ہوگا۔ ان کی عورتوں اور بچوں کو قیدی نہیں بنایا گیا، اور لوگوں کو تسلی دینے کے لیے امان کا اعلان کیا گیا۔ {cite:futuh-buldan-maarif-1407}
+شہر نے ایاد بن غانم کا مقابلہ کیا۔ [[person/umayr-ibn-sad|عمیر بن سعد]] انہوں نے شدید لڑائی کے بعد منجنیق ⁦(ارادات)⁩ کے ذریعے اسے زبردستی قبضہ کر لیا۔ پھر اس کے لوگوں کے ساتھ امن کیا گیا اس شرط پر کہ زمین ان کی ملکیت ہوگی، اور سر پر چار دینار کا 'مختصر' ٹیکس رکھا گیا۔ ان کی عورتیں اور بچے گرفتار نہیں ہوئے، اور انہوں نے انہیں پکارا: "کوئی نقصان نہیں، میرے پاس آؤ، میرے پاس آؤ" حفاظت کی ضمانت کے طور پر۔ {cite:futuh-buldan-maarif-1407}
 
 ## فتح کے بعد
-شہر کے کچھ باشندے یہاں سے نکل گئے، اور مسلمانوں نے ان کی زمینیں جاگیر کے طور پر آباد کر کے کاشت کیں۔ {cite:futuh-buldan-maarif-1407}
+اس کے کچھ باشندے وہاں سے چلے گئے، اور مسلمانوں نے اپنی زمینوں پر کام کرنا اور زمین کے عطیات کے ذریعے کاشت کرنا شروع کر دیا۔ {cite:futuh-buldan-maarif-1407}

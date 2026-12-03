@@ -2,12 +2,13 @@
 id: event/fustat-burning-cairo-564
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/fustat-burning-cairo-564.md}
 ---
-## خلاصہ
-سیوطی «تاریخ الخلفاء» میں بیان کرتے ہیں کہ سنہ 564 ہجری میں فرنگی ایک بڑے لشکر کے ساتھ مصر کی طرف آئے، بلبیس پر قبضہ کیا اور قاہرہ کا محاصرہ کیا۔ مصر کے حاکم نے ان کے خوف سے [[place/al-fustat|فسطاط]] کو جلا دیا۔ {cite:tarikh-khulafa-minhaj-1434 p.680}
+## جائزہ
+السیوتی "خلیفہ کی تاریخ" میں کہتے ہیں کہ فرانک 564 ہجری میں بڑی فوج کے ساتھ مصر کی طرف آئے، بلبے پر قبضہ کیا اور قاہرہ کا محاصرہ کیا۔ اس کے گورنر کو جلا دیا گیا [[place/al-fustat|فوسیٹ]] ان سے ڈرتا ہوں۔ {cite:tarikh-khulafa-minhaj-1434 p.680}
 
-## وزارت
-مصر کے حاکم کے کاتب نے سلطان نور الدین سے مدد مانگی، تو [[person/asad-al-din-shirkuh|اسد الدین شیرکوہ]] اپنے لشکر کے ساتھ آئے، اور فرنگی ان کی آمد کی خبر سن کر قاہرہ سے چلے گئے۔ [[person/al-adid-fatimid|العاضد]] نے انھیں وزارت سونپی، اور وہ اس کے پینسٹھ دن بعد فوت ہو گئے۔ {cite:tarikh-khulafa-minhaj-1434 p.680}
+## وزیر
+سید مصر سلطان نور الدین کے سیکرٹری، اور [[person/asad-al-din-shirkuh|اسد الدین شرکوه]] وہ اپنی فوجوں کے ساتھ آیا اور قاہرہ چھوڑ دیا جب فرانکوں کو اس کی آمد کا علم ہوا۔ [[person/al-adid-fatimid|بہت سے]] انہوں نے انہیں وزیر مقرر کیا اور پینسٹھ دن بعد انتقال کر گئے۔ {cite:tarikh-khulafa-minhaj-1434 p.680}
 
-پھر العاضد نے ان کی جگہ اپنے بھتیجے [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین یوسف بن ایوب]] کو مقرر کیا اور انھیں «الملک الناصر» کا لقب دیا۔ سیوطی ان کے سلطنت سنبھالنے کو بہترین طریقے سے انجام پانے والا بیان کرتے ہیں۔ {cite:tarikh-khulafa-minhaj-1434 p.680}
+پھر العاقد نے اپنے بھتیجے کو اس کی جگہ مقرر کیا [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین یوسف ابن ایوب]]، اور انہیں "بادشاہ الناصر" کا لقب دیا۔ السیوطی نے سلطنت کی اپنی مشق کو ہر لحاظ سے مکمل قرار دیا ہے۔ {cite:tarikh-khulafa-minhaj-1434 p.680}

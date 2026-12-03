@@ -2,8 +2,8 @@
 id: event/antioch-sulayman-477
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/antioch-sulayman-477.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/antioch-sulayman-477.md}
 ---
 ## جائزہ
 477 باشندوں میں، [[person/sulayman-ibn-qutlumush|سلیمان بن قطلموش]]، قونیہ اور اقصرا کے سلجوقی حکمران نے شام کی طرف مارچ کیا اور انطاکیہ کو بازنطینیوں سے قبضے میں لے لیا۔ بازنطینیوں نے 358 ہجری سے اس پر قبضہ کیا ہوا تھا۔ {cite:tarikh-khulafa-minhaj-1434 p.651-652}

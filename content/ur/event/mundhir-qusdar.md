@@ -2,15 +2,16 @@
 id: event/mundhir-qusdar
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/mundhir-qusdar.md}
 ---
-## خلاصہ
-بلاذری بیان کرتے ہیں کہ زیاد نے [[person/mundhir-ibn-al-jarud|منذر بن جارود عبدی]] کو، جن کی کنیت ابو الاشعث تھی، ہندوستان کی سرحد کا والی بنایا۔ انہوں نے بوقان اور قیقان پر لشکرکشی کی، مسلمانوں کو فتح ملی اور انہوں نے مال غنیمت حاصل کیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدری روایت کرتے ہیں کہ زیاد عین [[person/mundhir-ibn-al-jarud|المنذر بن الجرود العبدی]]، قونیہ قبیلے کے دسویں کے والد تھے، جو ہندوستان کی سرحدیں عبور کر رہے تھے۔ انہوں نے پیکان اور قیقانوں پر حملہ کیا، اور مسلمان فتح حاصل کر کے مال غنیمت حاصل کر لیے۔ {cite:futuh-buldan-maarif-1407}
 
-## قصدار
-منذر نے دشمن کے علاقوں میں چھوٹے دستے بھیجے اور [[place/qusdar|قصدار]] فتح کیا، وہاں لوگوں کو قیدی بنایا۔ اس سے پہلے [[person/sinan-ibn-salama|سنان بن سلمہ]] اسے فتح کر چکے تھے، لیکن وہاں کے لوگوں نے عہد توڑ دیا، اور سنان وہیں فوت ہو گئے۔ {cite:futuh-buldan-maarif-1407}
+## بھوسہ
+المنذر نے دشمن کے علاقے میں حملہ آور ٹیمیں بھیجیں اور حملہ کیا [[place/qusdar|بھوسہ]] انہوں نے وہاں قیدی لیے۔ [[person/sinan-ibn-salama|سنان بن سلامہ]] وہ پہلے بھی اس پر حملہ کر چکا تھا، لیکن اس کے لوگوں نے اپنا عہد توڑ دیا، اور سنان وہاں مر گیا۔ {cite:futuh-buldan-maarif-1407}
 
-ماخذ ایک قول نقل کرتا ہے کہ عبید اللہ بن زیاد نے سنان بن سلمہ کو مقرر کیا تھا، اور ابن حری ان کے دستوں کے سربراہ تھے۔ {cite:futuh-buldan-maarif-1407}
+ذرائع نے یہ بھی ذکر کیا کہ عبیداللہ ابن زیاد نے سنان ابن سلمہ کو مقرر کیا، اور ابن ہاری چھاپہ مار تقسیمات کے ذمہ دار تھے۔ {cite:futuh-buldan-maarif-1407}
 
 ## اس کے بعد
-بلاذری بیان کرتے ہیں کہ ان کے زمانے میں بوقان کے لوگ مسلمان تھے، اور معتصم کے دور میں عمران بن موسیٰ برمکی نے وہاں ایک شہر بنایا جس کا نام انہوں نے «البیضاء» رکھا۔ {cite:futuh-buldan-maarif-1407}
+البلدری کہتے ہیں کہ بقان کے لوگ ان کے زمانے میں مسلمان تھے، اور عمران ابن موسیٰ البرمکی نے وہاں ایک شہر البیضہ تعمیر کیا تھا جسے معتصم خلافت کے دوران کہا جاتا تھا۔ {cite:futuh-buldan-maarif-1407}

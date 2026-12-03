@@ -2,10 +2,11 @@
 id: event/mizzi-ashrafiyya-718
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/mizzi-ashrafiyya-718.md}
 ---
-## جائزہ
-مزی 718ھ/1318ء میں ابن الشریشی کے بعد دمشق کی دار الحدیث اشرفیہ کے شیخ مقرر ہوئے {cite:tarikh-islam-dhahabi p. 491} اور ان کی اس تقرری کے لیے ابن تیمیہ نے کوشش کی تھی {cite:tarikh-islam-dhahabi p. 492}۔
+## خلاصہ
+المیزی ابن الشریشی کے بعد 718/1318 میں دمشق کے اشرفیہ خاندان حدیث کے شیخ بنے {cite:tarikh-islam-dhahabi p. 491} اور ابن تیمیہ نے انہیں مقرر کیا۔ {cite:tarikh-islam-dhahabi p. 492}.
 
-## واقف کی شرط
-اشرفیہ ایک وقف ہے جس کے واقف نے شرط رکھی تھی کہ اس کا شیخ اشعری عقیدہ ہو؛ مزی نے اپنے ہاتھ سے لکھا کہ وہ اشعری ہیں، لیکن بہت سے مخالفین ان کی صداقت پر شک کرتے رہے اور سمجھتے تھے کہ ابن تیمیہ نے ان کا عقیدہ بگاڑ دیا ہے {cite:encyclopaedia-of-islam-2 vol. 7 p. 240} {cite:tabaqat-shafiiyya-subki j.10 p. 398}؛ جب درسگاہ کو تکلیف پہنچی تو ابن تیمیہ نے کہا: «جب سے یہ بنی ہے اب تک واقف کی شرط کا اس سے زیادہ مستحق کوئی اس کی نگہبانی نہیں کر سکا» {cite:durar-kamina-jil-1993 4/458}؛ مزی وہاں اپنی وفات تک تدریس کرتے رہے {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}۔
+## بانی کی حیثیت
+الاشرفیہ نے اپنے بانی کے قیام کو روک دیا تاکہ اس کے شیخ کو اس کے مذہب کے لیے مشہور کیا جائے؛ المزی نے اپنی لکھائی میں لکھا کہ وہ شیعہ ہے، لیکن بہت سے مخالفین نے اس کی مخلصی پر شک کیا اور شک کیا کہ وہ ابن تیمیہ کے ہاتھوں بگاڑ گیا ہے۔ {cite:encyclopaedia-of-islam-2 vol. 7 p. 240} {cite:tabaqat-shafiiyya-subki j.10 p. 398}. جب وہ اسکول پہنچے تو ابن تیمیہ نے کہا: 'اسکول کے قیام کے بعد سے کسی نے بانی کی حالت کے بارے میں اتنا اندازہ لگانے کے لیے قیادت نہیں کی جتنی وہ خود ہیں {cite:durar-kamina-jil-1993 4/458}; المزی نے اپنی وفات تک وہاں تعلیم حاصل کی۔ {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.

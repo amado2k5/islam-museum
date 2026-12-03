@@ -2,14 +2,15 @@
 id: event/usayfan-king-islam
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/usayfan-king-islam.md}
 ---
-## خلاصہ
-بلاذری ایک علاقے کا ذکر کرتے ہیں جس کا نام [[place/al-usayfan|العسیفان]] ہے، جو قشمیر، ملتان اور کابل کے درمیان ہے، اور اس کے بادشاہ نے خلیفہ [[person/al-mutasim-abi-ishaq|معتصم]] کے دور میں اسلام قبول کیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدھوری نے ایک زمین کا ذکر کیا ہے جسے [[place/al-usayfan|الاسفان]]، کشمیر، ملتان اور کابل کے درمیان، جس کا بادشاہ خلافت کے دوران مسلمان ہوا [[person/al-mutasim-abi-ishaq|المعتصم]]. {cite:futuh-buldan-maarif-1407}
 
-## روایت
-اس علاقے کے لوگ ایک بت کی پوجا کرتے تھے جس کے لیے ایک گھر بنایا گیا تھا۔ بادشاہ کے بیٹے کو بیماری لاحق ہوئی تو اس نے گھر کے خادموں سے کہا کہ بت سے دعا کریں کہ وہ اسے شفا دے۔ خادم لوٹے اور کہا کہ بت نے ان کی دعا قبول کر لی ہے، مگر لڑکا فوت ہو گیا۔ {cite:futuh-buldan-maarif-1407}
+## رپورٹ
+زمین کے لوگ ایک مجسمے کی عبادت کرتے تھے جس پر ایک گھر بنایا گیا تھا۔ بادشاہ کا بیٹا بیمار ہو گیا اور گھر کے محافظوں سے کہا کہ وہ مجسمہ بلا کر اسے شفا دیں۔ وہ واپس آئے اور کہا کہ اس نے جواب دیا، لیکن لڑکا مر گیا۔ {cite:futuh-buldan-maarif-1407}
 
-بادشاہ نے گھر گرا دیا، بت توڑ دیا اور خادموں کو قتل کر دیا۔ پھر اس نے مسلمان تاجروں کو بلایا تو انہوں نے اس کے سامنے توحید پیش کی، اس نے توحید قبول کی اور اسلام لے آیا۔ {cite:futuh-buldan-maarif-1407}
+بادشاہ نے گھر کو گرا دیا، مجسمہ توڑ دیا، اور محافظوں کو قتل کر دیا۔ پھر مسلمان تاجروں کو بلایا گیا، جنہوں نے خدا کی وحدت پیش کی، اور اس نے اس بات کو تسلیم کیا اور مسلمان بن گیا۔ {cite:futuh-buldan-maarif-1407}
 
-اس واقعے کا معین سال ادارے کے ڈیٹا میں درج نہیں، اس کے لیے کسی اضافی ماخذ کی ضرورت ہے۔
+ڈیٹا میں مخصوص سال کا ذکر نہیں کیا گیا اور اس کے لیے اضافی ماخذ درکار ہے۔

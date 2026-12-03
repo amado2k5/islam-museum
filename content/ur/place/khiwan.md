@@ -2,12 +2,13 @@
 id: place/khiwan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/khiwan.md}
 ---
-## خلاصہ
-خیوان ایک مضبوط قلعہ ہے جس میں پانی کے دو تالاب ہیں۔ یہاں انگوروں کے باغات ہیں جن کے دانے بڑے ہوتے ہیں، جن سے کشمش بنائی جاتی ہے اور پڑوسی علاقوں کو بھیجی جاتی ہے۔ ادریسی کے مطابق یہ [[place/saada|صعدہ]] کی طرف جانے والے راستے پر ہے۔ {cite:nuzhat-al-mushtaq-2002 p.147}
+## جائزہ
+خیوان ایک مضبوط قلعہ ہے جس میں دو پانی کے حوض ہیں۔ اس میں بڑے، میٹھے انگور کے باغات ہیں، جن سے کشمش تیار کی جاتی ہے اور قریبی علاقوں تک پہنچائی جاتی ہے۔ یہ سڑک پر واقع ہے [[place/saada|سعدہ]]، الادریسی کے مطابق۔ {cite:nuzhat-al-mushtaq-2002 p.147}
 
 ## معجم البلدان میں
-یاقوت خیوان کو یمن میں ایک ضلع اور اس کے اندر ایک شہر بتاتے ہیں۔ وہ ابو علی الفارسی کا قول نقل کرتے ہیں کہ نام کا وزن «فیعال» ہے اور یہ یمن کے ایک قبیلے کی طرف نسبت ہے۔ {cite:mujam-al-buldan-sader-1995 2 p.415}
+یعقوب نے خیوان کو یمن کا ایک علاقہ اور اس کے اندر ایک شہر قرار دیا ہے۔ ابو علی الفاریسی کے حوالے سے کہا گیا ہے کہ یہ نام 'فلاں شخص' کے نمونے پر مبنی ہے اور اسے ایک یمنی قبیلے سے منسوب کیا گیا ہے۔ {cite:mujam-al-buldan-sader-1995 2 p.415}
 
-وہ ابن الکلبی کے حوالے سے نقل کرتے ہیں کہ بت یعوق خیوان نامی گاؤں میں تھا، جو صنعاء سے مکہ کی جانب دو رات کی مسافت پر تھا، اور ہمدان اور ان کے آس پاس کے یمنی قبائل اس کی عبادت کرتے تھے۔ {cite:mujam-al-buldan-sader-1995 2 p.415} {cite:mujam-al-buldan-sader-1995 5 p.438}
+ابن الکلبی سے روایت آتی ہے کہ یغوث کا مجسمہ صنعاء سے دو رات دور مکہ کے سامنے واقع ایک گاؤں خیوان میں محفوظ تھا، اور یمن میں حمدان قبیلہ اور ان کے آس پاس کے علاقے اس کی عبادت کرتے تھے۔ {cite:mujam-al-buldan-sader-1995 2 p.415} {cite:mujam-al-buldan-sader-1995 5 p.438}

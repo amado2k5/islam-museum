@@ -2,12 +2,13 @@
 id: event/death-of-shabib-the-kharijite
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/death-of-shabib-the-kharijite.md}
 ---
-## خلاصہ
-طبری نے شبیب الخارجی کی ہلاکت سنہ 77ھ میں ہشام بن محمد کے قول کے مطابق، اور سنہ 78ھ میں دوسروں کے قول کے مطابق ذکر کی ہے۔ {cite:tabari-tarikh-abu-al-fadl j.6 p.279} اس لیے سال کے بارے میں اختلاف ہے۔
+## جائزہ
+الطبری نے ہشام بن محمد کی روایت کے مطابق 77 ہجری میں شبیب الخریجی کی وفات کا ذکر کیا ہے، اور دیگر کے مطابق 78 ہجری میں۔ {cite:tabari-tarikh-abu-al-fadl j.6 p.279} لہٰذا، سنت متنازع ہے۔
 
-## مسعودی کی روایت
-مسعودی ذکر کرتے ہیں کہ شبیب کا گھوڑا اسے دجیل کے پل پر لے گیا، جب کہ وہ زرہ اور خود پہنے ہوئے تھا، تو وہ اسے پانی میں گرا کر مردہ بنا گیا۔ وہ روایت کرتے ہیں کہ حجاج نے اس کا پیٹ چاک کیا اور اس کا دل نکالا تو وہ پتھر کی طرح سخت تھا۔ پھر اسے چاک کیا تو اس کے اندر گیند جیسا ایک چھوٹا دل تھا، پھر اسے چاک کیا تو خون کا ایک لوتھڑا تھا۔ {cite:muruj-al-dhahab p. 130}
+## المسعودی ناول
+المسعودی بیان کرتے ہیں کہ شبیب کا گھوڑا زرہ اور ہیلمٹ پہنے دوڑ کر دجیل پل پر دوڑا اور اسے پانی میں مردہ پھینک دیا۔ وہ بیان کرتا ہے کہ الحجاج نے اپنا پیٹ پھاڑ دیا اور اس کا دل پتھر کی طرح نکال لیا۔ اس نے دل کو چیر دیا، اور اس کے اندر ایک چھوٹا دل تھا جو گیند کی طرح تھا، جس نے اسے چیر دیا، اور خون کا لوتھڑا تھا۔ {cite:muruj-al-dhahab p. 130}
 
-یہ روایت یہاں صرف مسعودی کے ہاں ہے، اس کے لیے اضافی مصدر درکار ہے۔
+یہ صرف المسعودی کی روایت ہے، اور ایک اضافی ماخذ کی ضرورت ہے۔

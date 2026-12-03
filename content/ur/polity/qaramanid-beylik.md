@@ -2,8 +2,8 @@
 id: polity/qaramanid-beylik
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/polity/qaramanid-beylik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/polity/qaramanid-beylik.md}
 ---
 ## جائزہ
 قرامانی، جو رومیوں کی سرزمین میں ترکمان شہزادے تھے۔ انہوں نے بازنطینیوں کی سرزمین کا ایک حصہ سیواس اور عثمانیوں کی سرزمین کے درمیان، انطاکیہ اور العلیہ سے لے کر سمندری پہاڑوں کے کنارے قونیہ تک قبضے میں لیا۔ {cite:tarikh-ibn-khaldun-ibar p.1553-1554}

@@ -2,13 +2,14 @@
 id: event/ibn-al-khatib-murder
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/ibn-al-khatib-murder.md}
 ---
-## خلاصہ
-ابن الاحمر کے وزیر [[person/ibn-al-khatib|لسان الدین ابن الخطیب]] کو غرناطہ میں ان کی قید کے دوران، تقریباً سنہ 775 ہجری میں قتل کر دیا گیا {cite:tarikh-ibn-khaldun-ibar p. 2016}۔
+## جائزہ
+[[person/ibn-al-khatib|لسان الدین ابن الخطیب]]، ابن الاحمر کے وزیر کو تقریبا 775 ہجری میں غرناطہ میں اپنی قید میں قتل کر دیا گیا۔ {cite:tarikh-ibn-khaldun-ibar p. 2016}
 
-## ابن خلدون کا بیان
-ابن خلدون اپنے بارے میں بتاتے ہیں کہ ابن الخطیب نے قید خانے سے ان کے پاس مدد کی فریاد اور منت کا پیغام بھیجا۔ ابن خلدون نے ان کے معاملے میں ریاست کے ذمہ داران سے بات کی اور ابن ماسای پر بھروسا کیا، مگر یہ سفارش کامیاب نہ ہو سکی۔ ابن الخطیب قید ہی میں قتل ہو گئے {cite:tarikh-ibn-khaldun-ibar p. 2016}۔
+## ابن خلدون کا ناول
+ابن خلدون روایت کرتا ہے کہ ابن الخطیب نے اسے قید سے بھیجا، مدد مانگتے اور التجا کرتے ہوئے۔ اس نے اپنی طرف سے سیاستدانوں سے بات کی اور ابن ماسائی پر بھروسہ کیا، لیکن مداخلت ناکام رہی۔ ابن الخطیب اپنی قید میں مارا گیا۔ {cite:tarikh-ibn-khaldun-ibar p. 2016}
 
-## بعد کا حال
-ابن خلدون کہتے ہیں کہ ابن الخطیب کی سفارش کرنے پر انہیں بھی نشانہ بنایا گیا۔ پھر انہیں ہنین میں ٹھہرنے کا حکم ملا، اور سنہ 776 ہجری میں وہ تلمسان میں مقیم ہوئے اور وہاں علم پھیلایا {cite:tarikh-ibn-khaldun-ibar p. 2016}۔
+## اس کے بعد
+ابن خلدون کہتے ہیں کہ انہیں ابن الخطیب میں مداخلت کی وجہ سے اذیت کا سامنا کرنا پڑا۔ انہوں نے مشورہ دیا کہ وہ حنین میں رہیں، پھر تلمسان میں آباد ہوئے، جہاں انہوں نے 776 ہجری میں علم پھیلایا۔ {cite:tarikh-ibn-khaldun-ibar p. 2016}

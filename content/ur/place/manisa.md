@@ -2,10 +2,11 @@
 id: place/manisa
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/manisa.md}
 ---
-## خلاصہ
-مانیسا جرمن اشاریے میں درج ایک مقام ہے۔ یاقوت کی معجم البلدان کی پہلی دو جلدوں میں اس کا ذکر نہیں ملا، اس لیے یہ صفحہ صرف اسی تک محدود ہے جو آئی ڈی اے آئی اشاریے ⁦(جرمن آثارِ قدیمہ انسٹی ٹیوٹ)⁩ میں درج ہے۔
+## جائزہ
+مانیسا جرمن رجسٹری میں ایک رجسٹرڈ جگہ ہے۔ یہ لیاقت کنٹریز کمپلیکس کی پہلی دو جلدوں میں شامل نہیں تھی، اس لیے یہ صفحہ iDAI.gazetteer کے ریکارڈ شدہ مواد کو برقرار رکھتا ہے۔
 
-## آئی ڈی اے آئی اشاریے میں
-آئی ڈی اے آئی اشاریہ اس مقام کو نمبر 2283121 کے تحت درج کرتا ہے، ترجیحی نام «Manisa» ہے، اور اسے آباد مقام قرار دیتا ہے؛ درجہ بندی میں اس کا والد «Manisa (Provinz)» ہے جو ایک انتظامی اکائی ہے۔ اس کے درج شدہ ناموں میں «Magnesia ad Sipylum», «Saruhan» اور «Manissa» شامل ہیں۔ یہ اس مقام کو جیو نیمز نمبر 304827 اور اراخنے نمبر 1208019 سے جوڑتا ہے۔ {cite:idai-gazetteer 2283121}
+## جرمن انسٹی ٹیوٹ آف آرکیالوجی کے کیٹلاگ میں
+iDAI.gazetteer نے اس جگہ کو نمبر 2283121 کے تحت ترجیحی نام 'مانیسا' کے تحت درج کیا ہے اور اسے آباد جگہ کے طور پر درجہ بند کیا ہے؛ درجہ بندی میں اصل نام 'مانیسا ⁦(پروونز)⁩' ⁦(انتظامی اکائی)⁩ ہے۔ اس کے رجسٹرڈ ناموں میں 'میگنیشیا ایڈ سیپیلم'، 'ساروہان' اور 'مانیسا' شامل ہیں۔ یہ جگہ جیومز نمبر 304827 اور آرکینی نمبر 1208019 سے منسلک ہے۔ {cite:idai-gazetteer 2283121}

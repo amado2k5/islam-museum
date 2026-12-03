@@ -1,12 +1,13 @@
 ---
-id: "event/ahmad-ibn-yahya-dies-at-saada-in-jumada-ii-322-ah-and-hassan-ibn-uthman-enters-with-a-pledge-of-safety"
+id: event/ahmad-ibn-yahya-dies-at-saada-in-jumada-ii-322-ah-and-hassan-ibn-uthman-enters-with-a-pledge-of-safety
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/ahmad-ibn-yahya-dies-at-saada-in-jumada-ii-322-ah-and-hassan-ibn-uthman-enters-with-a-pledge-of-safety.md}
 ---
 
-## خلاصہ
-احمد بن یحییٰ جمادی الآخرہ 322ھ میں صعدہ میں انتقال کرتے ہیں، اور حسان بن عثمان شہر میں داخل ہو کر اہلِ شہر کو امان دیتے ہیں۔
+## جائزہ
+احمد ابن یحییٰ 322 ہجری میں سعد میں جمعہ الثانی میں وفات پا گئے، اور حسن بن عثمان مدینہ میں داخل ہوئے اور وہاں کے لوگوں کو تحفظ فراہم کیا۔
 
 ## تفصیل
-احمد جمادی الآخرہ کی آٹھ راتیں گزرنے پر اتوار کو صعدہ لوٹتے ہیں، نو دن ٹھہرتے ہیں، اور مہینے کی اٹھارہ راتیں گزرنے پر بدھ کی صبح انتقال کرتے ہیں۔ علوی صعدہ سے نکل کر خولان کی شاخوں میں بکھر جاتے ہیں، جو ان کا اکرام کرتی ہیں۔ حسان بن عثمان جمادی الآخرہ کے آخر سے چار راتیں پہلے جمعرات کو صعدہ میں داخل ہوتے ہیں، اہلِ شہر کو امان دیتے ہیں، اور کتاب کے مطابق کسی علوی یا ان کی حرمت کو نقصان نہیں پہنچاتے۔
+احمد اتوار کو سعد واپس آتا ہے، جمادہ الثانی 322 ہجری کے آٹھ راتیں بعد، نو دن قیام کرتا ہے اور بدھ کو دوپہر سے پہلے، مہینے کے اٹھارہ رات بعد وفات پا جاتا ہے۔ علوی سعد چھوڑ کر خلفان قبائل میں آباد ہو جاتے ہیں جو ان کی عزت کرتے ہیں۔ حسن بن عثمان جمعرات کو سعد میں داخل ہوتا ہے، جمادہ الثانی کے اختتام سے چار راتیں پہلے، اس کے لوگوں کو تحفظ دیتا ہے، اور کتاب میں ذکر کے مطابق کسی علوی یا ان کی بیویوں کو نقصان نہیں پہنچاتا۔

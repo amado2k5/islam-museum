@@ -2,13 +2,14 @@
 id: object/staff-of-abdullah-ibn-unays
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/object/staff-of-abdullah-ibn-unays.md}
 ---
-## خلاصہ
-ایک عصا جو نبی نے [[person/abdullah-ibn-unays|عبد اللہ بن انیس]] کو ان کے گھر میں دیا، ان کے [[event/killing-of-khalid-ibn-sufyan-al-hudhali|خالد بن سفیان الہذلی کے قتل]] سے واپس آنے کے بعد۔ {cite:ibn-hisham-saqqa 4/268}
+## جائزہ
+ایک عصا جو نبی نے دی [[person/abdullah-ibn-unays|عبداللہ بن العنائس]] اپنے گھر پر، واپس آنے کے بعد [[event/killing-of-khalid-ibn-sufyan-al-hudhali|خالد بن سفیان الحدالی کو قتل کر دیا گیا]]. {cite:ibn-hisham-saqqa 4/268}
 
-## اس کی خبر
-نبی نے ان سے کہا: یہ عصا اپنے پاس رکھو؛ جب لوگوں نے ان سے اس کے بارے میں پوچھا اور وہ نبی سے پوچھنے لوٹے تو نبی نے فرمایا: «یہ میرے اور تمہارے درمیان قیامت کے دن کی نشانی ہے، قیامت کے دن سب سے کم لوگ وہ ہوں گے جو عصا پر ٹیک لگاتے ہیں»۔ {cite:ibn-hisham-saqqa 4/268} ابن انیس نے اسے اپنی تلوار کے ساتھ باندھ دیا، اور وہ مرنے تک ان کے ساتھ رہا، پھر انہوں نے حکم دیا کہ اسے ان کے کفن میں رکھ دیا جائے اور دونوں ساتھ دفن ہوئے۔ {cite:ibn-hisham-saqqa 4/268} محققین «المتخصرین» کی تشریح عصا پر ٹیک لگانے والوں سے کرتے ہیں۔ {cite:ibn-hisham-saqqa 4/268}
+## ان کی کہانی
+نبی نے فرمایا: "یہ چھڑی اپنے پاس رکھو۔" جب لوگوں نے اس بارے میں پوچھا تو وہ واپس آئے اور نبی سے پوچھا، کہا: "یہ قیامت کے دن میرے اور تم کے درمیان ایک نشانی ہے؛ اور اس دن سب سے کم لوگ وہ ہوں گے جو اس پر ٹیک لگائے ہوں۔" {cite:ibn-hisham-saqqa 4/268} پھر ابن انیس نے اسے تلوار سے باندھ دیا اور اس کے ساتھ رہا جب تک وہ مر نہ گیا۔ پھر اس نے حکم دیا کہ اسے کفن میں ڈال دیا جائے اور دونوں کو ایک ساتھ دفن کر دیا جائے۔ {cite:ibn-hisham-saqqa 4/268} علماء وضاحت کرتے ہیں کہ "جو لوگ لاٹھیوں پر انحصار کرتے ہیں" وہ لوگ ہیں جو مکسیروں پر آرام کرتے ہیں، جو کہ لاٹھیاں ہیں۔ {cite:ibn-hisham-saqqa 4/268}
 
 ## نوٹ
-عصا کا کوئی مادی نشان باقی نہیں؛ یہ اندراج اس کی خبر وہی بیان کرتا ہے جو ابن اسحاق روایت کرتے ہیں۔
+عصا پر کوئی مادی نشان نہیں ہے۔ داخلہ اس کی کہانی کو محفوظ رکھتا ہے جیسا کہ ابن اسحاق نے بیان کیا ہے۔

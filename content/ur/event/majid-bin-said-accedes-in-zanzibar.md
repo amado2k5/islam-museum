@@ -2,8 +2,8 @@
 id: event/majid-bin-said-accedes-in-zanzibar
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/majid-bin-said-accedes-in-zanzibar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/majid-bin-said-accedes-in-zanzibar.md}
 ---
 ## خلاصہ
 [[person/majid-bin-said|مجید بن سعید]] عمانی سلطنت کے سلطان اس کا دارالحکومت بن گئے [[place/zanzibar|زنجبار]], جب اس کے والد [[person/said-bin-sultan|سعید بن سلطان]] وہ 19 اکتوبر 1856 کو وفات پا گئے۔ {cite:wikipedia-majid-bin-said-en}

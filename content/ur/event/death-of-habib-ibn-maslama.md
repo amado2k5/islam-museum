@@ -2,15 +2,16 @@
 id: event/death-of-habib-ibn-maslama
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/death-of-habib-ibn-maslama.md}
 ---
-## خلاصہ
-بلاذری کے مطابق [[person/habib-ibn-maslama|حبیب بن مسلمہ]] سنہ 42ھ میں [[place/damascus|دمشق]] میں پینتیس سال کی عمر میں فوت ہوئے۔ {cite:futuh-buldan-maarif-1407 p.288}
+## جائزہ
+[[person/habib-ibn-maslama|حبیب بن مسلمہ]] البلدوری کے مطابق وہ 42 ہجری میں دمشق میں پینتیس سال کی عمر میں وفات پا گئے۔ {cite:futuh-buldan-maarif-1407 p.288}
 
-## وفات سے پہلے
-بلاذری روایت کرتے ہیں کہ حبیب نے عثمان بن عفان کو لکھا کہ انہوں نے ارمینیہ کی سرزمین سے کیا کچھ فتح کیا ہے۔ عثمان نے مناسب سمجھا کہ انہیں شام اور الجزیرہ کی سرحدوں پر غازی بنائیں، اور ارمینیہ کی سرحد پر [[person/hudhayfa-ibn-al-yaman|حذیفہ بن الیمان]] کو والی مقرر کیا۔ پھر انہیں حکم دیا کہ واپس جائیں اور صلہ بن زفر العبسی کو چھوڑ دیں، تو حبیب شام لوٹ آئے اور رومیوں سے جہاد کرنے لگے۔ {cite:futuh-buldan-maarif-1407 p.288}
+## اپنی موت سے پہلے
+البلدھوری روایت کرتے ہیں کہ حبیب نے عثمان ابن عفان کو آرمینیا پر حملے کے بارے میں خط لکھا۔ عثمان نے حکم دیا کہ وہ شام اور جزیرہ نما عرب کی سرحدوں پر فاتح ہونا چاہیے، اس لیے انہیں مقرر کیا گیا [[person/hudhayfa-ibn-al-yaman|حذیفہ ابن الیمن]] آرمینیائی سرحد عبور کرنا۔ حبیب نے پھر انخلاء کا حکم دیا اور سیلات ابن ظفر العبسی کو وہاں چھوڑ دیا، اور حبیب شام واپس چلا گیا تاکہ بازنطینیوں پر حملہ کرے۔ {cite:futuh-buldan-maarif-1407 p.288}
 
 ## دمشق میں
-حبیب حمص میں ٹھہرے، پھر [[person/muawiya-ibn-abi-sufyan|معاویہ]] نے انہیں دمشق منتقل کیا، جہاں وہ فوت ہوئے۔ بلاذری ذکر کرتے ہیں کہ معاویہ نے انہیں عثمان کی مدد کے لیے ایک لشکر کے ساتھ بھیجا جب وہ محاصرے میں تھے، مگر جب وہ وادی القریٰ پہنچے تو انہیں عثمان کی شہادت کی خبر ملی، تو وہ واپس لوٹ آئے۔ {cite:futuh-buldan-maarif-1407 p.288}
+حبیب نے پھر حمص میں سکونت اختیار کی [[person/muawiya-ibn-abi-sufyan|معاویہ]] میں نے اسے منتقل کر دیا [[place/damascus|دمشق]] جہاں وہ فوت ہوا۔ البلدوری کہتے ہیں کہ معاویہ نے عثمان کے محاصرے کے دوران عثمان کی مدد کے لیے فوج کے ساتھ بھیجا۔ جب وہ وادی القراء پہنچے تو عثمان کی موت کی خبر آئی، تو وہ واپس آ گئے۔ {cite:futuh-buldan-maarif-1407 p.288}
 
-عیسوی تاریخ ہجری سے اخذ کی گئی ہے۔
+گریگورین تاریخ ہجری کیلنڈر سے ماخوذ ہے۔

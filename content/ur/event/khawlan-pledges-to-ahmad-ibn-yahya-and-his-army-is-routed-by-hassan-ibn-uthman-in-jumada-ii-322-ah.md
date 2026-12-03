@@ -1,12 +1,13 @@
 ---
-id: "event/khawlan-pledges-to-ahmad-ibn-yahya-and-his-army-is-routed-by-hassan-ibn-uthman-in-jumada-ii-322-ah"
+id: event/khawlan-pledges-to-ahmad-ibn-yahya-and-his-army-is-routed-by-hassan-ibn-uthman-in-jumada-ii-322-ah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/khawlan-pledges-to-ahmad-ibn-yahya-and-his-army-is-routed-by-hassan-ibn-uthman-in-jumada-ii-322-ah.md}
 ---
 
-## خلاصہ
-خولان احمد بن یحییٰ سے بیعت کرتا ہے، اور جمادی الآخرہ 322ھ میں ان کا لشکر حسان بن عثمان کے ہاتھوں شکست کھاتا ہے۔
+## جائزہ
+خولان نے احمد ابن یحییٰ سے بیعت کی، اور اس کی فوج کو حسن بن عثمان نے 322 ہجری کے دوسرے جمعہ کو شکست دی۔
 
 ## تفصیل
-خولان کا ایک گروہ، جو پہلے ان سے نہیں ملا تھا، احمد بن یحییٰ کے پاس آ کر انہیں اٹھنے کی درخواست کرتا ہے، ان سے بیعت کرتا ہے اور قسم کھاتا ہے۔ ہمدان اور نجران کے الاحلاف کے خط انہیں بلاتے ہیں، اور وہ جمادی الاولیٰ 322ھ کی تیرہ راتیں گزرنے پر بدھ کے دن نکلتے ہیں، الاحلاف پہنچتے ہیں، راحہ میں ٹھہرتے ہیں اور سخت بیمار ہو جاتے ہیں۔ جمادی الآخرہ کی پانچ راتیں گزرنے پر جمعرات کو حسان سے لڑائی ہوتی ہے۔ ان کے لشکر کا کوئی قائد نہ تھا، لوگ بکھر کر شکست کھاتے ہیں، اور کتاب کے مطابق الحسن بن الہادی الی الحق اور دوسرے بہت سے لوگ قتل ہو جاتے ہیں۔
+کچھ خولان جو اس کے پاس نہیں آئے، احمد ابن یحییٰ کے پاس آئے، انہیں اٹھنے کو کہا، ان سے عہد کیا اور قسم کھائی۔ حمدان اور النصف سے خطوط نجران میں طلب کیے گئے۔ بدھ کو، جمادہ الاول 322 ہجری کے تیرہ رات بعد، وہ روانہ ہوئے، الاحلف پہنچے، راح میں خیمہ لگایا اور شدید بیمار ہو گئے۔ جمعرات کو، جمادہ الثانی کے پانچ راتوں بعد، ان کے اور حسن کے درمیان جنگ ہوئی۔ ان کی فوج کا کوئی رہنما نہیں تھا، مرد منتشر ہو گئے اور شکست کھا گئے، اور الحسن ابن الہادی کو سوائے الحق اور کئی دیگر کے مارے گئے، جیسا کہ کتاب میں ذکر ہے۔

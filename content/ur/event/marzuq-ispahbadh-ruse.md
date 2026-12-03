@@ -2,14 +2,15 @@
 id: event/marzuq-ispahbadh-ruse
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/marzuq-ispahbadh-ruse.md}
 ---
-## خلاصہ
-البلاذری بیان کرتے ہیں کہ منصور کی خلافت میں [[place/tabaristan|طبرستان]] کے لوگوں نے عہد توڑ دیا، تو [[person/marzuq-abu-al-khasib|مرزوق ابو الخصیب]] نے حیلہ کیا یہاں تک کہ مسلمانوں نے شہر فتح کر لیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدھوری روایت کرتے ہیں کہ لوگ [[place/tabaristan|تبرستان]] انہوں نے المنصور کے خلافت کے دوران اپنا عہد توڑ دیا، اور [[person/marzuq-abu-al-khasib|مرزاق ابو الخسیب]] اس نے ایک چال استعمال کی یہاں تک کہ مسلمانوں نے شہر پر قبضہ کر لیا۔ {cite:futuh-buldan-maarif-1407}
 
-## قصہ
-منصور نے [[person/khazim-ibn-khuzayma|خازم بن خزیمہ]] اور [[person/rawh-ibn-hatim|روح بن حاتم]] کو بھیجا، ان کے ساتھ ان کا آزاد کردہ غلام مرزوق بھی تھا۔ جب معاملہ طول پکڑ گیا تو مرزوق نے ان سے کہا کہ وہ اسے مارپیٹ کریں اور اس کا سر اور داڑھی منڈوا دیں، تو انہوں نے ایسا ہی کیا۔ پھر وہ اصبہبذ کے پاس گیا اور کہا کہ ان دونوں نے اس کے ساتھ برا سلوک کیا ہے، اور اس نے وعدہ کیا کہ وہ عربوں کی کمزوریوں کی خبر دے گا۔ اصبہبذ نے اسے لباس اور عطیات دیے اور اس پر اعتماد کیا۔ {cite:futuh-buldan-maarif-1407}
+## کہانی
+المنصور نے بھیجا [[person/khazim-ibn-khuzayma|خادم بن خزیمہ]] و [[person/rawh-ibn-hatim|روح بن حاتم]] مرزوق، اس کا ایجنٹ، ان میں شامل تھا۔ جب تعلقات قائم رہے، مرزوق نے ان سے کہا کہ اسے ماریں اور اس کا سر اور داڑھی منڈوا دیں، اور انہوں نے ایسا کیا۔ پھر وہ الاصفآباد فرار ہو گیا، کہا کہ انہوں نے اس کے ساتھ برا سلوک کیا ہے، اور وعدہ کیا کہ وہ عربوں کی کمزوریاں دکھائے گا۔ الاصفآباد نے اسے کپڑے پہنائے، تحفے دیے، اور اس پر اعتماد کیا۔ {cite:futuh-buldan-maarif-1407}
 
-مرزوق نے دونوں قائدین کو لکھ کر وہ باتیں بتائیں جن کی انہیں ضرورت تھی، اور دروازے کے لیے حیلہ کیا یہاں تک کہ وہ کھل گیا، پھر مسلمان شہر میں داخل ہوئے اور ملک میں پھیل گئے۔ {cite:futuh-buldan-maarif-1407}
+مرزق نے کمانڈروں کو خط لکھا اور دروازہ کھولنے کا انتظام کیا جب تک کہ وہ کھل نہ جائے۔ مسلمان شہر میں داخل ہوئے اور پورے ملک میں پھیل گئے۔ {cite:futuh-buldan-maarif-1407}
 
-تاریخ: مزید ماخذ درکار ہے۔
+تاریخ کو ایک اضافی ماخذ کی ضرورت ہے۔

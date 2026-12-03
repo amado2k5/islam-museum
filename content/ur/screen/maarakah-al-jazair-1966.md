@@ -2,10 +2,11 @@
 id: screen/maarakah-al-jazair-1966
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/screen/maarakah-al-jazair-1966.md}
 ---
-## خلاصہ
-«الجزائر کی جنگ» ایک تاریخی ڈرامائی فلم ہے جو 1966ء میں الجزائر اور اٹلی کی پروڈکشن میں بنی، جسے [[person/gillo-pontecorvo|جیلو پونٹیکورو]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/jean-martin|ژاں مارٹن]]، [[person/saadi-yacef|یوسف سعدی]]، [[person/brahim-hadjadj|ابراہیم حجاج]]، [[person/larbi-zekkal|العربی زکال]] اور [[person/fusia-el-kader|None]] شامل ہیں۔ جیلو پونٹیکورو کی فلم جو 1956–1957ء میں جبهہ التحریر اور فرانسیسی استعمار کے درمیان الجزائر کی جنگ کے بارے میں ہے؛ آزادی کی تحریکوں کی مشہور ترین فلموں میں سے، جو عرب بستی کے آغاز اور اس کی کشمکش کو دکھاتی ہے۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"الجزائر کی جنگ" ایک تاریخی ڈرامہ فلم ہے جو 1966 میں ریلیز ہوئی، الجزائر اور اٹلی میں تیار کی گئی اور ہدایت کاری کی: [[person/gillo-pontecorvo|گیلو پونٹیکوروو]]. اس میں سب سے نمایاں فنکاروں میں سے ایک [[person/jean-martin|جان مارٹن]], [[person/saadi-yacef|یوسف سعدی]], [[person/brahim-hadjadj|ابراہیم حاجج]], [[person/larbi-zekkal|لربی زکال]] و [[person/fusia-el-kader|کچھ نہیں]]. گیلو پونٹیکوروو کی فلم جو 1956–1957 میں نیشنل لبریشن فرنٹ اور فرانسیسی نوآبادیات کے درمیان الجزائر کی جنگ کے بارے میں ہے؛ آزادی کی تحریکوں کے بارے میں سب سے مشہور فلموں میں سے ایک، جو عرب کوارٹر کی ابتدا اور جدوجہد کو بیان کرتی ہے۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام [[place/algiers|الجزائر]] اور [[period/colonial-era|نوآبادیاتی دور]] کو پیش کرتا ہے۔ اس کے ریکارڈ شدہ انعامات اور اعزازات میں شامل ہیں: Golden Lion۔ {cite:wikidata}
+یہ کام اس بات کا موضوع ہے [[place/algiers|الجزائر]] و [[period/colonial-era|نوآبادیاتی دور]]. ان کے لیے ریکارڈ کیے گئے ایوارڈز اور اعزازات میں شامل ہیں: دی گولڈن لائن۔ {cite:wikidata}

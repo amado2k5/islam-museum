@@ -2,13 +2,14 @@
 id: work/al-jawab-al-sahih-li-man-baddala-din-al-masih
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/al-jawab-al-sahih-li-man-baddala-din-al-masih.md}
 ---
 ## موجز
-«الجواب الصحیح لمن بدّل دین المسیح» ابن تیمیہ ⁦(661–728ھ)⁩ کی کتاب ہے {cite:jawab-sahih-ibn-taymiyya-edition p.1}۔ انہوں نے یہ جواب قبرص سے موصول ہونے والے ایک خط کے رد میں لکھا، جو ایک راہب کی طرف منسوب تھا۔ ایڈیشن کے مقدمے کے مطابق رد اسی خط کی ترتیب کے ساتھ آگے بڑھتا ہے۔ {cite:jawab-sahih-ibn-taymiyya-edition p.3}
+"الجواب الصحيح لمن بدالة الدين المسيح" لابن تيمية ⁦(661–728 ه)⁩ {cite:jawab-sahih-ibn-taymiyya-edition p.1}. كتبها كرد على رسالة وصلته من قبرص ونسبت إلى راهب. تقول مقدمة الطبعة إن الرد يتبع ترتيب الرسالة نفسها {cite:jawab-sahih-ibn-taymiyya-edition p.3}.
 
-## ردّ کا طریقہ
-مقدمہ بتاتا ہے کہ مصنف نے ابتدائی فصلوں میں ان لوگوں کا جواب دیا جو کہتے تھے کہ بعثت صرف عربوں کے لیے تھی۔ پھر انہوں نے پچھلی کتابوں کی عبارتوں اور قرآن و سنت سے دلیل لا کر یہ ثابت کیا کہ نصرانیوں اور یہودیوں کے عقائد میں تبدیلی واقع ہوئی۔ {cite:jawab-sahih-ibn-taymiyya-edition p.4}
+## طريقة الرد
+يوضح المقدمة أنه في الفصول الأولى رد المؤلف على من زعموا أن المهمة كانت للعرب فقط. ثم جادل بأن تغييرا حدث في معتقدات المسيحيين واليهود، باستخدام نصوص من كتب سابقة ومن القرآن والسنة {cite:jawab-sahih-ibn-taymiyya-edition p.4}.
 
-## ماخذ پر نوٹ
-یہ مواد صرف پہلے جزء کے ابتدائی صفحات پر مبنی ہے۔ کتاب کا ایڈیشن اور اس کے محرر کی تصدیق ابھی نہیں ہوئی، اور یہاں کوئی حکم یا مخالف نقطۂ نظر پیش نہیں کیا گیا۔
+## ملاحظة حول المصدر
+هذا المدخل يعتمد فقط على الصفحات الأولى من المجلد الأول. لم يتم التحقق من الطبعة ومحررها بعد، ولم يضف هنا أي حكم أو رأي مخالف لهذا الحكم.

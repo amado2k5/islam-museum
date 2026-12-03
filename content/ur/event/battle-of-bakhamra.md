@@ -2,15 +2,15 @@
 id: event/battle-of-bakhamra
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/battle-of-bakhamra.md}
 ---
-
-## خلاصہ
-مسعودی بیان کرتے ہیں کہ ابراہیم بن عبد اللہ کی بیعت بصرہ، فارس اور اہواز کے لوگوں نے کی۔ وہ زیدیہ کے لشکروں اور بغداد کے کچھ معتزلہ کے ساتھ روانہ ہوئے، اور ان کے ہمراہ عیسیٰ بن زید بن علی تھے۔ {cite:muruj-al-dhahab p.285-286}
+## جائزہ
+المسعودی روایت کرتا ہے کہ بصرہ، فارس اور اہواز کے لوگ ابراہیم ابن عبداللہ کے جواب میں آئے، اس لیے وہ زیدیوں کی فوجوں اور بغداد سے معتزلیوں کے ایک گروہ کے ساتھ روانہ ہوئے۔ ان کے ساتھ عیسیٰ ابن زید بن علی بھی تھے۔ {cite:muruj-al-dhahab p.285-286}
 
 ## لڑائی
-منصور نے ان کی طرف عیسیٰ بن موسیٰ اور سعید بن سلم کو بھیجا۔ ابراہیم لڑتے رہے یہاں تک کہ باخمرا میں، کوفہ سے سولہ فرسخ کے فاصلے پر، شہید ہوئے۔ ان کے ساتھ زیدیہ میں سے چار سو، اور بعض کے نزدیک پانچ سو، مارے گئے۔ {cite:muruj-al-dhahab p.285-286}
+المنصور نے عیسیٰ ابن موسیٰ اور سعد ابن سلیم کو اس کے خلاف بھیجا۔ وہ اس وقت تک لڑتا رہا جب تک کہ وہ خمرا میں مارا گیا، جو کوفہ کے سولہ برسانگ تھے۔ اس نے چار سو زیدی مارے، اور کہا جاتا ہے کہ پانچ سو۔ {cite:muruj-al-dhahab p.285-286}
 
-دعبل خزاعی نے اپنے مشہور قصیدے میں اس کا ذکر کیا ہے۔ {cite:muruj-al-dhahab p.285-286}
+دبل الخزائی نے اپنی مشہور نظم میں اس کا ذکر کیا ہے۔ {cite:muruj-al-dhahab p.285-286}
 
-ماخذ یہاں کوئی تاریخ نہیں دیتا؛ مزید ماخذ درکار ہے۔
+ماخذ یہاں تاریخ فراہم نہیں کرتا۔ ایک اضافی ماخذ کی ضرورت ہے۔

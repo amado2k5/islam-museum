@@ -2,10 +2,11 @@
 id: event/nuwayri-death-733
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/nuwayri-death-733.md}
 ---
 ## خلاصہ
-نويری قاہرہ میں 21 رمضان 733ھ/5 جون 1333ء کو چھپن سال کی عمر میں فوت ہوئے؛ انہوں نے نہایۃ الارب فی فنون الادب — نو ہزار صفحات، اکیس جلدیں — 714ھ سے 731ھ کے درمیان مرتب کیا اور اپنی تجربہ و علم کو جامع صورت میں آیندہ نسلوں کے لیے چھوڑا {cite:encyclopaedia-of-islam-2 vol. 8 p. 159} {cite:durar-kamina-jil-1993 1/197}۔
+النویری 21 رمضان 733 / 5 جون 1333 کو قاہرہ میں 56 سال کی عمر میں وفات پا گئے، انہوں نے ادب کے فن میں عربوں کی زندگیوں کی تصنیف کی—9,000 صفحات پر مشتمل اکتیس جلدوں میں 714 سے 731 کے درمیان—جس میں اپنی مہارت اور ثقافت کو آسمانی شکل میں آئندہ نسلوں کے سامنے پیش کیا گیا {cite:encyclopaedia-of-islam-2 vol. 8 p. 159} {cite:durar-kamina-jil-1993 1/197}.
 
-## اختتامیہ
-ابن حجر انھیں خوش صورت، ظریف اور متودد بتاتے ہیں اور لکھتے ہیں کہ ان کی مدّھم تاریخ کا ہاتھ کا نسخہ دو ہزار درہم میں بکا، تیس جلدوں میں؛ ان کی کتاب کا فنِ تاریخ 731ھ پر ختم ہوتا ہے، وفات سے دو سال پہلے، اور آخری سالانہ واردات ایسے لگتے ہیں جیسے نظرثانی کے لیے قلمبند کیے گئے جو موت نے نامکمل چھوڑا {cite:durar-kamina-jil-1993 1/197} {cite:encyclopaedia-of-islam-2 vol. 8 p. 159}۔
+## بندش
+ابن حجر انہیں خوبصورت، دلکش اور دوستانہ قرار دیتے ہیں، اور بتاتے ہیں کہ ان کی تحریر میں ان کی وسیع تاریخ کی ایک نقل تیس جلدوں میں دو ہزار درہم میں فروخت ہوئی؛ یہ تاریخ ان کے کام کو 731 میں ختم کرتی ہے، جو ان کی وفات سے دو سال قبل ہے، اور کتاب کے آخری ریکارڈز بعد کی ترامیم کے نوٹس کے طور پر پڑھے جاتے ہیں جو موت کے بعد محفوظ رہیں {cite:durar-kamina-jil-1993 1/197} {cite:encyclopaedia-of-islam-2 vol. 8 p. 159}.

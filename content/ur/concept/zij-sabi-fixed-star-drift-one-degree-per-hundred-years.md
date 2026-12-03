@@ -2,10 +2,11 @@
 id: concept/zij-sabi-fixed-star-drift-one-degree-per-hundred-years
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-fixed-star-drift-one-degree-per-hundred-years.md}
 ---
-## دو رصدوں کا فاصلہ
-متن کہتا ہے کہ بطلیموس کے رصدوں سے یہ حرکت ہر سو سال میں ایک درجہ معلوم ہوئی، اور بطلیموس کے رصدوں اور ان سے موازنہ کیے گئے رصدوں کے درمیان مدت اتنی کم تھی کہ ایسی حرکت میں واضح تبدیلی ظاہر نہ ہو سکی۔ بطلیموس کے رصد اور جس سے موازنہ ہوا اس کے درمیان تقریباً دو سو سال تھے، اور زمانہ طویل ہونے پر یہ حرکت ہر چھیاسٹھ سال میں ایک درجہ ظاہر ہوئی۔ انہی دو رفتاروں کے فرق سے زیادتی پیدا ہوئی۔ {cite:zij-sabi-nallino-byblion pp.195-196}
+## دونوں نوٹس کے درمیان فاصلہ
+متن میں کہا گیا ہے کہ بطلیموس کے مشاہدات نے ہر سو سال میں ایک ڈگری کا ڈرفٹ پیدا کیا، اور بطلیموس کے مشاہدات اور ان کے مشاہدات کے درمیان وقفہ اتنا کم تھا کہ اس حرکت میں واضح تبدیلی ظاہر نہیں کی جا سکتی۔ بطلیموس کے مشاہدے اور موازنہ مشاہدے کے درمیان فرق تقریبا دو سو سال تھا، اور وقت کے ساتھ یہ بہاؤ ہر 66 سال میں ایک ڈگری ظاہر ہوتا تھا۔ دونوں شرحوں کے درمیان فرق اس اضافی اضافے کی وضاحت کرتا ہے۔ {cite:zij-sabi-nallino-byblion pp.195-196}
 
 ## فرق کی وجہ
-متن دو رفتاروں کے فرق کو اس بات سے منسوب کرتا ہے کہ مختصر مدت میں حرکت ظاہر نہیں ہوتی، اور وقت کے ساتھ فرق بڑھتا ہے۔ {cite:zij-sabi-nallino-byblion p.196}
+متن شرحوں کے فرق کو اس بات سے منسوب کرتا ہے کہ تجویز مختصر مدت میں ظاہر نہیں ہوتی، اور فرق وقت کے ساتھ بڑھتا ہے۔ {cite:zij-sabi-nallino-byblion p.196}

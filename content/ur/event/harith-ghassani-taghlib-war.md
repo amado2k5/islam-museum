@@ -2,15 +2,16 @@
 id: event/harith-ghassani-taghlib-war
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/harith-ghassani-taghlib-war.md}
 ---
-## خلاصہ
-[[person/al-harith-ibn-abi-shamir|الحارث بن ابی شمر الغسانی]]، جو الاعرج کے لقب سے مشہور تھے، کی [[group/banu-taghlib|بنو تغلب]] کے خلاف مہم تھی۔ شام میں [[group/ghassan|غسان]] کا بادشاہ نکلا تو تغلب کی کچھ شاخوں کے پاس سے گزرا، مگر انہوں نے اس کا استقبال نہیں کیا {cite:kamil-ibn-al-athir p.403}۔
+## جائزہ
+چھاپہ [[person/al-harith-ibn-abi-shamir|الحارث ابن ابی شامیر الغسانی]]، جسے "لیم" کہا جاتا ہے، کے خلاف [[group/banu-taghlib|غلبہ]]. بادشاہ [[group/ghassan|غسان]] شام میں، کچھ تغلبی گروہ گزرے جنہوں نے انہیں قبول نہیں کیا۔ {cite:kamil-ibn-al-athir p.403}
 
-## تکرار
-الحارث نے ان کو دھمکی دی کہ وہ ایسی جنگ کریں گے جو ان کے آنے سے پہلے انہیں بیدار رکھے۔ اس پر [[person/amr-ibn-kulthum|عمرو بن کلثوم]] نے جواب دیا کہ قوم اسی وقت جاگی جب ان کی رائے تیز ہوئی اور ان کی جماعت مضبوط ہوئی۔ الحارث نے جواب میں ان کی جڑیں کاٹ دینے کی دھمکی دی {cite:kamil-ibn-al-athir p.403}۔
+## تبادلہ
+الحارث نے انہیں ایک ایسے حملے کی دھمکی دی جو انہیں اپنے حملے کے لیے چوکس رکھے گا۔ [[person/amr-ibn-kulthum|عمرو ابن کلثوم]] انہوں نے جواب دیا کہ لوگ صرف اپنی حکمرانی کی تیزی اور اپنے گروہ کی طاقت سے جاگے ہیں۔ الحارث نے ان کی ملکیت نگلنے کی دھمکی دی۔ {cite:kamil-ibn-al-athir p.403}
 
 ## لڑائی
-دونوں فریقوں میں سخت لڑائی ہوئی، جس میں الحارث اور بنو غسان شکست کھا گئے، اور الحارث کا بھائی بڑی تعداد میں لوگوں کے ساتھ مارا گیا۔ ابن الاثیر کے مطابق عمرو بن کلثوم نے اسی واقعے پر اپنا معلقہ کہا {cite:kamil-ibn-al-athir p.403}۔
+انہوں نے شدید لڑائی کی، الحارث اور بنی غسان کو شکست ہوئی، اور الحارث کے ایک بھائی بھی بڑی تعداد میں مارا گیا۔ ابن الاثیر کے مطابق عمرو ابن الکلثوم نے اس پر اپنی مشہور نظم لکھی۔ {cite:kamil-ibn-al-athir p.403}
 
-اس تاریخ کا مدار تقریبی اور روایتی ہے، اس کے لیے اضافی ماخذ درکار ہے۔
+ایک اضافی ماخذ کی ضرورت ہے: تاریخ تقریبا ہے اور روایت سے ماخوذ ہے۔

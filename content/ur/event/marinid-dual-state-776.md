@@ -2,15 +2,16 @@
 id: event/marinid-dual-state-776
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/marinid-dual-state-776.md}
 ---
-## خلاصہ
-سنہ 776ھ میں بنو مرین کی دو ریاستیں بن گئیں: ایک [[place/fez|فاس]] کی بادشاہت اور دوسری مراکش کی بادشاہت۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+776 ہجری میں، مارینیڈز کے پاس دو بادشاہتیں تھیں: سلطنت [[place/fez|فیض]] اور مملکت مراکش۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## معاہدہ اور محاصرہ
-سلطان ابو العباس احمد اور امیر عبد الرحمن بن ابی الفضل نے وادی النجا میں ملاقات کی اور اپنے دشمن کے خلاف اتحاد پر حلف اٹھایا۔ ذوالقعدہ 775ھ میں دونوں اپنی فوجوں کے ساتھ کدیۃ العرائس کی طرف بڑھے، تو وزیر کو شکست ہوئی۔ پھر دونوں نے نئے شہر کا محاصرہ کر لیا۔ {cite:tarikh-ibn-khaldun-ibar}
+## اتحاد اور ناکہ بندی
+سلطان ابو العباس احمد اور شہزادہ عبدالرحمن ابن ابی الفضل وادی النجہ میں ملے اور اپنے مشترکہ دشمن کے خلاف اتحاد کا حلف اٹھایا۔ انہوں نے اپنی فوجوں کے ساتھ 775 ہجری میں ذو القاعدہ کے قدیات العرس کی طرف مارچ کیا، اور وزیر شکست کھا گیا۔ اس کے بعد انہوں نے نئے شہر کا محاصرہ کر لیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## تقسیم
-ابو العباس محرم 776ھ کی سات تاریخ کو نئے شہر میں داخل ہوئے۔ عبد الرحمن مراکش چلے گئے اور وہاں خود مختار ہو گئے۔ دونوں نے صلح کر لی اور ازمور کو اپنے درمیان حد بنا دیا۔ {cite:tarikh-ibn-khaldun-ibar}
+## شعبہ
+ابو العباس سات محرم کو 776 ہجری کو نئے شہر میں داخل ہوئے۔ عبدالرحمن مراکش چلا گیا اور وہاں آزاد ہو گیا۔ انہوں نے امن قائم کیا اور ازمور کو اپنے درمیان سرحد مقرر کیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-تاریخ عیسوی ہجری تاریخ سے اخذ کی گئی ہے۔
+گریگورین تاریخ ہجری کیلنڈر سے ماخوذ ہے۔

@@ -2,13 +2,13 @@
 id: event/battle-of-cutanda-514
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/battle-of-cutanda-514.md}
 ---
-
-## خلاصہ
-مقری 514ھ کی جنگِ کتندہ کا ذکر کرتے ہیں۔ کتندہ سرقسطہ کے علاقے میں دورقہ کی حدود میں ہے، جو ثغرِ اعلیٰ میں واقع ہے۔ اس جنگ میں مسلمانوں کو شکست ہوئی۔ {cite:nafh-tib-maqqari p.465}
+## جائزہ
+المقری میں 514 ہجری میں کوٹندا کی جنگ کا ذکر ہے۔ کوٹندا دورکا علاقے میں زاراگوزا کی زمینوں پر، بالائی سرحدوں پر واقع ہے۔ مسلمان شکست کھا گئے۔ {cite:nafh-tib-maqqari p.465}
 
 ## نقصانات
-اس میں رضاکاروں میں سے تقریباً بیس ہزار آدمی مارے گئے، جبکہ لشکر میں سے کوئی نہیں مارا گیا۔ مسلمانوں کے امیر ابراہیم بن یوسف بن تاشفین تھے۔ جو لوگ اس میں لاپتہ ہوئے ان میں [[person/al-sadafi|ابو علی صدفی]] بھی تھے، جو غازی بن کر نکلے تھے۔ {cite:nafh-tib-maqqari p.465}
+تقریبا بیس ہزار رضاکار مارے گئے، اور کوئی باقاعدہ فوج ہلاک نہیں ہوئی۔ مسلمانوں کی کمان شہزادہ ابراہیم ابن یوسف بن تاشفین کے پاس تھی۔ لاپتہ افراد میں شامل تھا [[person/al-sadafi|ابو علی الصدافی]]، جو ان پر حملہ کرنے کے لیے باہر آئے۔ {cite:nafh-tib-maqqari p.465}
 
-بہت سے لوگوں کے مطابق لشکر بلنسیہ کی طرف لوٹ گیا، اور قاضی [[person/abu-bakr-ibn-al-arabi-qadi|ابوبکر ابن العربی]] وہاں موجود تھے۔ جب ان سے ان کے حال کے بارے میں پوچھا گیا تو انہوں نے ایک معروف مغربی محاورے سے جواب دیا جس کا مطلب ہے کہ انہوں نے اپنا سب کچھ کھو دیا۔ {cite:nafh-tib-maqqari p.465}
+کئی لوگوں نے کہا کہ فوج والینسیا واپس چلی گئی، اور جج [[person/abu-bakr-ibn-al-arabi-qadi|ابو بکر ابن العربی]] وہ وہاں موجود تھے۔ جب ان سے ان کی حالت کے بارے میں پوچھا گیا تو انہوں نے ایک مشہور مراکشی کہاوت کہی جس کا مطلب ہے کہ وہ اپنی تمام چیزیں کھو بیٹھے ہیں۔ {cite:nafh-tib-maqqari p.465}

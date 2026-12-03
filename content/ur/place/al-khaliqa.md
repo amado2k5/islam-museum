@@ -2,14 +2,15 @@
 id: place/al-khaliqa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/al-khaliqa.md}
 ---
 
 ## خلاصہ
-بنو ابی احمد کا ایک مقام [[place/medina|مدینہ]] کے قریب ہے۔ یہیں [[person/ali-ibn-abi-talib|علی]] اور [[person/zubayr-ibn-al-awwam|زبیر]] نے وہ شخص پکڑ لیا جو [[work/hatib-letter-to-quraysh|حاطب کا خط]] قریش کی طرف لے جا رہا تھا، اور انہوں نے خط اس کے سر کے بالوں کی لٹوں سے نکال لیا۔ {cite:ibn-hisham-saqqa 4/41}
+بنی ابی احمد کی جگہ [[place/medina|شہر]] یہ قریب ہے۔ یہاں [[person/ali-ibn-abi-talib|علی]] و [[person/zubayr-ibn-al-awwam|زبیر]] اس شخص کو پکڑو جو [[work/hatib-letter-to-quraysh|ایک لکڑہار کا خط]] وہ قریش کی طرف جا رہا تھا، اور انہوں نے اس کی شاعری کے دھاگوں سے خط نکال لیا۔ {cite:ibn-hisham-saqqa 4/41}
 
-## جگہ کا نام
-نسخے میں اس نام کی تین قراءتیں ملتی ہیں: ایک "الخلیقہ"، جس میں خاء ساکن ہے اور دونوں جگہ جیم معجمہ ہے، اور ایک "ذو الخلیفہ" جو ابن اسحاق کی کتاب میں ہے، جیسا کہ طبع شدہ نسخے کے حاشیے میں درج ہے۔ {cite:ibn-hisham-saqqa 4/41}
+## مقام کا نام
+اس نام کی تین تشریحات مخطوطے میں ہیں: ایک "الخلفہ" ہے، جہاں حرف خاموش ہے اور دونوں جگہیں گروپ ہیں، اور "ذو الخلیفہ" ابن اسحاق کی کتاب میں، جیسا کہ چھپے ہوئے مسودے کے حاشیے میں ذکر ہے۔ {cite:ibn-hisham-saqqa 4/41}
 
-## کم عمر قارئین کے لیے
-مدینہ کے قریب ایک مقام، جہاں نبی کے ساتھیوں نے ایک عورت کو پکڑا جو خفیہ پیغام لے جا رہی تھی، اور اسے اس کے بالوں کی لٹوں میں چھپا ہوا پایا۔
+## نوجوان زائرین کے لیے
+مدینہ کے قریب ایک مقام، جہاں نبی نے ایک عورت کو خفیہ پیغام لے کر پکڑا اور اسے اس کے بالوں میں چھپا ہوا پایا۔
