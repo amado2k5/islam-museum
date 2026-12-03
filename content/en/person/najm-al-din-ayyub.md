@@ -2,14 +2,15 @@
 id: person/najm-al-din-ayyub
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/najm-al-din-ayyub.md}
 ---
 
 ## Overview
-Najm al-Din Ayyub ibn Shadhi, father of Salah al-Din Yusuf ibn Ayyub, and brother of [[person/asad-al-din-shirkuh|Asad al-Din Shirkuh]]. He was the son of [[person/shadhi-ibn-marwan|Shadhi ibn Marwan]]. {cite:wafayat-ayan p.139-140}
+Najm al-Din Ayyub ibn Shadhi, ayah dari Salah al-Din Yusuf ibn Ayb, dan saudaranya [[person/asad-al-din-shirkuh|Asad al-Din Shirkoh]]. Dia adalah putra dari [[person/shadhi-ibn-marwan|Shadi bin Marwan]]. {cite:wafayat-ayan p.139-140}
 
-## Origins
-Ibn Khallikan reports that historians agree that his father and family were from Dawin, a town at the far edge of the province of Azerbaijan on the side of Arran and the lands of the Kurj. They were Kurds of the Rawadiyya, a branch of the Hadhbaniyya. Ayyub was born there. {cite:wafayat-ayan p.139-140}
+## Aset
+Ibn Khalikan menyebutkan bahwa para sejarawan sepakat bahwa ayah dan keluarganya berasal dari Dawin, sebuah kota yang terletak di pinggiran provinsi Azerbaijan di sisi Aran dan tanah Korg. Mereka adalah orang Kurdi dari Rawadiyya, cabang kota tersebut. Ayyub lahir di sana. {cite:wafayat-ayan p.139-140}
 
-## Migration
-His father Shadhi set out with his two sons, Asad al-Din Shirkuh and Najm al-Din Ayyub, to Baghdad. They then settled in Tikrit, where Shadhi died. {cite:wafayat-ayan p.139-140}
+## Migrasi
+Ayahnya, Shadi, berangkat bersama dua putranya, Asad al-Din Sharku dan Najm al-Din Ayyub, ke Baghdad. Mereka kemudian menetap di Tikrit, di mana al-Ridhahi meninggal. {cite:wafayat-ayan p.139-140}

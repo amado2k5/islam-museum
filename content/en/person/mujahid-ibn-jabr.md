@@ -2,17 +2,20 @@
 id: person/mujahid-ibn-jabr
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mujahid-ibn-jabr.md}
 ---
+## Ringkasan
+Mujahid ibn Jabr, mantan mayat Qays ibn al-Sa'ib al-Makhzumi, dikenal sebagai Abu al-Hajjaj. Al-Mas'udi menyebutkan bahwa ia meninggal pada tahun 103 H pada usia delapan puluh empat tahun. {cite:muruj-al-dhahab p. 191}
 
-## Overview
-Mujahid ibn Jabr, client of Qays ibn al-Sa'ib al-Makhzumi, known by the kunya Abu al-Hajjaj. Al-Mas'udi says he died in 103 AH at the age of eighty-four. {cite:muruj-al-dhahab p. 191}
+## Di Rhodes dan Arwad
+Al-Baladhuri menyebutkan bahwa ia tinggal di Rodus di mana orang-orang membaca Al-Qur'an, dan Muawiyah dihukum di antara orang-orang di sana. Ia termasuk di antara mereka yang menaklukkan Arwad, di mana Tabi'a ibn wanita Ka'b al-Ahbar membacakan Al-Qur'an, dan dikatakan ia membacanya dalam Rodus. {cite:futuh-buldan-maarif-1407} Berpartisipasi dalam [[event/conquest-of-rhodes|Penaklukan Rhodes]] و [[event/conquest-of-arwad|Penaklukan Arwad]].
 
-## In Rhodes and Arwad
-Al-Baladhuri says that he lived in Rhodes teaching people the Qur'an, and that Mu'awiya used to alternate governors among the people there. He was among those who conquered Arwad, and there he taught the Qur'an to Tubay', son of the wife of Ka'b al-Ahbar; it is said that he taught him in Rhodes. {cite:futuh-buldan-maarif-1407} He took part in [[event/conquest-of-rhodes|the conquest of Rhodes]] and [[event/conquest-of-arwad|the conquest of Arwad]].
+## Bersama Omar bin Abdulaziz
+Buku tersebut menyebutkan bahwa ia mengunjungi Sulayman ibn Abd al-Malik, kemudian Umar ibn Abd al-Aziz, dan menyaksikan kematiannya. Umar memberitahunya selama sakit bahwa ia telah diberi racun dan memerintahkan agar dinar yang dibayarkan untuk racun itu dikembalikan ke kas negara. {cite:salabi-umayyad-state-2020 p.280}
 
-## With Umar ibn Abd al-Aziz
-The book says that he came before Sulayman ibn Abd al-Malik and then before Umar ibn Abd al-Aziz, and witnessed his death. Umar told him in his illness that he had been given poison to drink, and ordered that the dinars that had been paid as the price of the poison be returned to the treasury. {cite:salabi-umayyad-state-2020 p.280}
+## Tafsir beliau dalam Jami' al-Bayan oleh al-Tabari
+Ahmed Khaled Babiker, mengikuti Fouad Sezgin, menyebutkan bahwa [[person/al-tabari|al-Tabari]] Ia mendapat manfaat dari tafsir Mujahid ibn Jabr, dan ketika ia berkata, "Muhammad ibn Amr al-Bahili menceritakan kepada kami, ia berkata: Abu Asim menceritakan kepada kami, beliau berkata: Isa ibn Maymun menceritakan kepada kami, dari Ibn Abi Nujayh, dari Mujahid," beliau mengutip dari tafsir tertulis Mujahid yang telah beliau capai. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.47} Dalam catatan pinggir tentang penelitian 'Ghayat al-Nihaya' oleh Ibn al-Jazari, disebutkan bahwa seorang mujahid, Abu al-Hajjaj al-Makki, membacakan di bawah Abdullah ibn al-Sa'ib dan [[person/abdullah-ibn-abbas|Abdullah bin Abbas]], dan ia secara tidak sengaja belajar membaca dari Stiles [[person/abdallah-ibn-kathir|Abdullah bin Kathir]], dan ada perbedaan pendapat tentang kematiannya antara tahun 102 dan 104 H. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.47}
 
-## His commentary in al-Tabari's Jami' al-Bayan
-Ahmad Khalid Babakr, following Fuat Sezgin, says [[person/al-tabari|al-Tabari]] drew on Mujahid ibn Jabr's commentary: when he says "Muhammad ibn Amr al-Bahili told us: Abu Asim told us: Isa ibn Maymun told us, from Ibn Abi Najih, from Mujahid", he is quoting the written commentary of Mujahid that had reached him. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.47} A footnote in the thesis, from Ibn al-Jazari's Ghayat al-Nihaya, says that Mujahid, Abu al-Hajjaj of Mecca, read with Abd Allah ibn al-Sa'ib and [[person/abdullah-ibn-abbas|Abd Allah ibn Abbas]], that [[person/abdallah-ibn-kathir|Abd Allah ibn Kathir]] learned the reading from him by recitation, and that his death is put between 102 and 104 AH. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.47}
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa ia adalah Abu al-Hajjaj, mantan dari Qays ibn al-Sa'ib al-Makhzumi, seorang Tabi'i, seorang imam, serta para pembaca dan penafsir utama. Ia lahir pada masa kekhalifahan Umar pada tahun 21 H. Ia menceritakan dari Ibn Abbas dan lebih banyak darinya, dan dari dirinya ia mempelajari Al-Qur'an, tafsir, dan firisprudensi. Ia menceritakan dari Abu Huraira, Aisha, dan lainnya. Ia meninggal di Mekah saat bersujud pada tahun 104 H {cite:islamenc 108/10242}.

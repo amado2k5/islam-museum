@@ -2,9 +2,10 @@
 id: person/mustafa-sidqi
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mustafa-sidqi.md}
 ---
-## Overview
-Mustafa Sidqi Pasha, head of the chancery of the Rums, was a prosodist among the scholars of Rum (the Turks). He died in 1037 AH (1663 CE). {cite:al-aalam v.7 p.236}
+## Ringkasan
+Mustafa Sidqi Pasha, kepala kitab Romawi: 'Uruzdi,' seorang sarjana Romawi, meninggal pada tahun 1037 H (1663 M). {cite:al-aalam v.7 p.236}
 
-He wrote in Arabic Manba' al-Surur fi Tafsil Ajza' al-Buhur on prosody, and a thirty-seven-leaf work Fawa'id Mus'ida expanding on it. {cite:al-aalam v.7 p.236}
+Ia menulis dalam bahasa Arab "Manba' al-Surur fi Tafsil Juz' al-Bahur" dalam 'Al-'Urud, dan "Fawa'id Mas'adah 'ala Manba' al-Surur" dalam tiga puluh tujuh folio. {cite:al-aalam v.7 p.236}

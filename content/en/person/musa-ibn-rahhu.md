@@ -2,13 +2,14 @@
 id: person/musa-ibn-rahhu
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/musa-ibn-rahhu.md}
 ---
 
 ## Overview
-Musa ibn Rahhu ibn Abdallah ibn Abd al-Haqq al-Marini, a Marinid commander, the first to hold the leadership of the Banu Rahhu over the raiders of al-Andalus. He is [[group/marinid-ghazis-andalus|one of the Marinid raiders in al-Andalus]]. {cite:tarikh-ibn-khaldun-ibar}
+Musa ibn Rahu ibn Abdullah ibn Abd al-Haqq al-Marini, seorang komandan Marinid, adalah yang pertama memimpin Banu Rahu melawan para penyerang al-Andalus. Ia adalah [[group/marinid-ghazis-andalus|Salah satu penjajah Marinid di al-Andalus]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## In al-Andalus
-He withdrew to the mountains of Ghumara when the princes of the house rose against Sultan Abu Yusuf. Then he crossed into al-Andalus in 670 AH, and Ibn al-Ahmar appointed him over all the holy warrior raiders there, because he was their chief and the one they turned to. {cite:tarikh-ibn-khaldun-ibar}
+## Di Al-Andalus
+Ia mundur ke pegunungan Ghumara ketika para pangeran Rumah memberontak melawan Sultan Abu Yusuf. Ia kemudian menyeberang ke al-Andalus pada tahun 670 H, dan Ibn al-Ahmar mengangkatnya di atas semua buronan suci di sana, karena ia adalah pemimpin mereka dan mereka yang mencari perlindungan bersamanya. {cite:tarikh-ibn-khaldun-ibar}
 
-His leadership of this command passed to his brother Abd al-Haqq, and then to his son Hammu. {cite:tarikh-ibn-khaldun-ibar}
+Kepemimpinan kepemimpinannya berpindah ke saudaranya Abdul Haq, kemudian kepada putranya Hamo. {cite:tarikh-ibn-khaldun-ibar}

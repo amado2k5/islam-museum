@@ -1,17 +1,17 @@
 ---
 id: person/murra-ibn-kab
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/murra-ibn-kab.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/murra-ibn-kab.md}
 ---
 
-## Summary
-Father of Kilab, Taym, and Jalaq; a link in the agreed lineage between Ka'b and Kilab — from Taym ibn Murra descends the Banu Taym clan of Abu Bakr and Talha ibn Ubayd Allah {cite:mubarakpuri-raheeq p.48} {cite:ibn-hisham-sira 1/1-4} {cite:isaba}.
+## Ringkasan
+Ayah dari Kilab, Tayyim, dan Jalaq; sebuah penghubung dalam garis keturunan yang disepakati antara Ka'b dan Kilab — dari Taym bin Murra. Klan Banu Taym berasal dari Abu Bakr dan Talha bin Ubayd Allah {cite:mubarakpuri-raheeq p.48} {cite:ibn-hisham-sira 1/1-4} {cite:isaba}.
 
-## His place in the lineage
-In Murra's lineage, God joined the house of the Prophet and that of Siddiq: the Banu Kilab ibn Murra held the Prophet through Qusayy, and the Banu Taym ibn Murra held Abu Bakr {cite:isaba} {cite:ansab-al-ashraf}.
+## Statusnya dalam garis keturunan
+Dalam garis keturunan Murra, Allah menghubungkan rumah Nabi dengan rumah kebenaran: Banu Kilab ibn Mursi biasa memegang Nabi melintasi Sungai Mississippi, dan Banu Taym ibn Mura membawa Abu Bakr. {cite:isaba} {cite:ansab-al-ashraf}.
 
-## For younger visitors
-Murra ibn Ka'b is one of the Prophet's ancestors in the part of the lineage on which genealogists agree, from Adnan to Abdallah ibn Abd al-Muttalib.
+## Untuk pengunjung muda
+Mara ibn Ka'b adalah salah satu leluhur Nabi dalam bagian garis keturunan yang disepakati oleh para ahli silsilah, dari Adnan hingga Abdullah ibn Abd al-Muttalib.
 

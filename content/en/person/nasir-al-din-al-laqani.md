@@ -2,7 +2,8 @@
 id: person/nasir-al-din-al-laqani
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nasir-al-din-al-laqani.md}
 ---
-## Summary
-Muhammad ibn Hasan al-Laqani, Nasir al-Din, Abu Abd Allah, of Egypt, a Maliki jurist and usuli. After his brother Shams al-Din died, the leadership of learning in Egypt passed to him, and he was consulted from every region. He wrote glosses on al-Tawdih and a gloss on al-Mahalli's commentary on Jam' al-jawami'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1641}
+## Ringkasan
+Muhammad ibn Hasan al-Laqani, Nasir al-Din, Abu Abdullah dari Mesir, seorang ahli hukum Maliki dan ulama usul, mengambil alih kepemimpinan ilmu pengetahuan di Mesir setelah kematian saudaranya Al-Shams al-Laqani, dan ia mencari pendapat agama dari wilayah lain. Ia menulis catatan pinggir tentang klarifikasi dan catatan pinggir atas komentar Al-Mahalla terhadap Jam' al-Jawami'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1641}

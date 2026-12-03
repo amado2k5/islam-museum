@@ -2,21 +2,22 @@
 id: person/mustafa-hamsho
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mustafa-hamsho.md}
 ---
 
 # Mustafa Hamsho
 
-## Summary
-Mustafa Hamsho (born 1953) is a Syrian former professional middleweight boxer who twice challenged for the world title against Marvin Hagler. He was born in Latakia on 10 October 1953 and competed from 1975 to 1989 with a record of 44 wins, 28 of them by knockout, 5 losses and 2 draws; the American press nicknamed him "Rocky Estafire" and billed him as the Syrian Slugger. {cite:wikipedia-mustafa-hamsho-en} {cite:wikipedia-mustafa-hamsho-ar} {cite:wikidata-mustafa-hamsho}
+## Ringkasan
+Mustafa Hamsho (lahir 1953) adalah mantan petinju profesional Suriah di divisi kelas menengah. Juara Dunia Marvelous Marvin Hagler telah memenangkan gelar dunia dua kali. Ia lahir di Latakia pada 10 Oktober 1953, dan bermain secara profesional dari tahun 1975 hingga 1989, mencatat 44 kemenangan, 28 di antaranya lewat KO, 5 kekalahan, dan 2 seri. Ia dijuluki oleh pers Amerika 'Rocky Estavir' dan dikenal sebagai 'Petinju Suriah.' {cite:wikipedia-mustafa-hamsho-en} {cite:wikipedia-mustafa-hamsho-ar} {cite:wikidata-mustafa-hamsho}
 
 ## Career
-He built a winning record on American rings in the late 1970s, defeated Wilford Scypion in June 1980 and former world champion Alan Minter on 6 June 1981, and so earned a fight with champion Marvin Hagler in October 1981. Hamsho waded into the champion looking for an opening while Hagler cut his face — the cuts needed 55 stitches — and his corner stopped the fight in the eleventh round; Sports Illustrated commended his courage. {cite:wikipedia-mustafa-hamsho-en}
+Pada akhir 1970-an, ia membangun rekor kemenangan di arena Amerika, mengalahkan Wilford Cypion pada Juni 1980 dan mantan juara dunia Alan Minter pada 6 Juni 1981, memenangkan pertandingan melawan juara Marvin Hagler pada Oktober 1981. Hamsho bergegas menuju sang juara mencari celah, sehingga Hagler melukai wajahnya hingga membutuhkan 55 jahitan, dan menghentikan sudutnya di ronde kesebelas; Sports Illustrated memuji keberaniannya. {cite:wikipedia-mustafa-hamsho-en}
 
-He kept winning afterwards, defeating Curtis Parker, Bobby Czyz and former three-division champion Wilfred Benítez in 1982 and 1983, then met Hagler again at Madison Square Garden in October 1984, where Hagler floored him twice in the third round and his trainer stopped the fight. Hamsho fought on until 1989, losing to Donny Lalonde in 1987 and to Graciano Rocchigiani in the first round in December 1987. {cite:wikipedia-mustafa-hamsho-en}
+Ia terus menang setelahnya, mengalahkan Curtis Parker, Bobby Zays, dan mantan juara tiga kelas Wilfried Benítez pada tahun 1982 dan 1983. Hagler kemudian kembali kalah di Madison Square Garden pada Oktober 1984, namun Hagler menjatuhkannya dua kali di ronde ketiga dan pelatihnya menghentikan pertarungan. Hamsho melanjutkan kariernya hingga 1989, kalah dari Donny Lalonde pada 1987 dan dari Graziano Rocchigiani pada Desember 1987 di ronde pertama. {cite:wikipedia-mustafa-hamsho-en}
 
-## A note on religion
-No source consulted names a religion or a school for Mustafa Hamsho: not the English article's text, infobox or categories, not the Arabic stub, and Wikidata carries no religion value at all. His Syrian origin and his name are not attestations, so his religion is recorded as unknown in this record, on a complete absence of evidence. {cite:wikipedia-mustafa-hamsho-en} {cite:wikipedia-mustafa-hamsho-ar} {cite:wikidata-mustafa-hamsho}
+## Catatan tentang agama
+Tidak ada sumber yang ditinjau yang menyebutkan agama atau doktrin Mustafa Hamsho: baik isi artikel dalam bahasa Inggris, kotaknya, maupun klasifikasinya, maupun benih Arab, maupun Wikidata tidak memiliki nilai sama sekali bagi agama. Asal-usul dan namanya di Suriah bukanlah bukti, sehingga agamanya tetap tidak diketahui dalam catatan ini karena tidak ada bukti sama sekali. {cite:wikipedia-mustafa-hamsho-en} {cite:wikipedia-mustafa-hamsho-ar} {cite:wikidata-mustafa-hamsho}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
+## Referensi
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.

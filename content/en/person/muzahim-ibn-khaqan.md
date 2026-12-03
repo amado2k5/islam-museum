@@ -2,13 +2,14 @@
 id: person/muzahim-ibn-khaqan
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muzahim-ibn-khaqan.md}
 ---
 ## Overview
-Muzahim ibn Khaqan ibn Urtuj (or Artuj), Abu al-Fawaris, was a commander and one of the Abbasid governors, Turkic by origin and raised in Baghdad. Al-Zirikli gives his death as 254 AH, 868 CE, and no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.
+Muzheim ibn Khaqan ibn Artaj (atau Artuj), Abu al-Fawaris, adalah seorang komandan dan salah satu penguasa Abbasiyah, yang awalnya berasal dari Turki, dan tumbuh besar di Baghdad. Al-Zarkali menyebutkan bahwa ia meninggal pada tahun 254 H / 868 M, bukan pada tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.
 
-## Governor of Egypt
-The Abbasid caliph al-Mu'tazz sent him from Iraq with a large army in 252 AH to put down a revolt that had broken out in Alexandria against the emir of Egypt, Yazid ibn Abd Allah; he arrived and crushed the revolt. Al-Mu'tazz then gave him the command of Egypt in 253, and strife followed one episode after another in his days. Al-Zirikli describes him as severe and firm; he put an end to many innovations and punished those who practised them {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.
+## penguasa Mesir
+Khalifah Abbasiyah al-Mu'tazz mengirimnya dari Irak dengan pasukan besar pada tahun 252 H untuk menumpas pemberontakan yang pecah di Alexandria melawan Emir Mesir, Yazid ibn Abdullah; ia tiba dan menumpas pemberontakan tersebut. Kemudian al-Mu'tazz memberinya kepemimpinan Mesir pada tahun 253 H, dan konflik terjadi satu demi satu peristiwa selama masa jabatannya. Al-Zarkali menggambarkannya sebagai tegas dan tegas; ia mengakhiri banyak inovasi dan menghukum mereka yang melakukannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.
 
 ## Death
-He died in Egypt while still in office {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.
+Ia meninggal di Mesir saat masih menjabat {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.
