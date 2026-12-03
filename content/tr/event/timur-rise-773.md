@@ -2,16 +2,16 @@
 id: event/timur-rise-773
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/timur-rise-773.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/timur-rise-773.md}
 ---
-## Özet
-Al-Suyuti, [[person/timur-lang|Timurlan'ın ortaya]] çıkışının 773 Hicri yılında başladığını ve 807 Hicri'nin Şaban ayının on yedinci günü Çarşamba gecesi vefat edene kadar devam ettiğini belirtir. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
+## Genel Bakış
+Al-Suyuti bunun bir ayaklanmanın başlangıcı olduğunu söylüyor [[person/timur-lang|Timur Bağlantısı]] Bu tarih 773 Hicri yılındaydı ve 807 H yılının on yedinci Şa'banı Çarşamba gecesi ölümüne kadar devam etti. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
 
 ## Köken
-Al-Suyuti, kökeninin köylü çocuklarından geldiğini bildirir; hırsızlık ve yol keserek büyümüş, sonra Sultan'ın at sahibinin hizmetine katılmış, ölümünden sonra onun yerine yerleşmiş ve yükselmeye devam etmektedir. Bu, Al-Suyuti'nin tanımıdır. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
+Al-Suyuti kökeninin, yolda hırsızlık ve soygunla büyüyen köylü çocuklarından geldiğini, ardından Sultan'ın At Ustası'nın hizmetine katıldığını anlatır. Ölümünden sonra görevine getirildi ve yükselmeye devam etti. Bu, Al-Suyuti'nin tanımıdır. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
 
-## El-Suyuti'nin kararı
-Al-Suyuti yaptıklarını ülkeyi yok etmek ve halkı yok etmek olarak tanımlar ve eylemlerini Tatarlarınkiyle karşılaştıran bir ayet ekler. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
+## Soyoti'nin yönetimi
+Al-Suyuti, yaptığı şeyi toprakları ve halkı yok etmek olarak tanımlar; eylemlerini Tatarlarınkiyle karşılaştıran bir ayetten alıntılar yapar. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
 
-Metinde, bazılarına ayrıldığı yıl soruldu ve bu anlatım ek kaynaklar gerektiriyordu.
+Metinde, bir kişiye varoluş yılı soruldu ve bu raporun ek bir kaynağa ihtiyacı var.

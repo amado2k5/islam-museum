@@ -2,8 +2,8 @@
 id: event/tabari-egypt-entry-253
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/tabari-egypt-entry-253.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/tabari-egypt-entry-253.md}
 ---
 ## Genel Bakış
 El-Taberi, Suriye ve Filistin üzerinden Mısır'a doğru büyük akademik yolculuğuna başladı; Beyrut ve Homs, Ramla ve Aşkelon gibi modern merkezlerden geçti; Mısır'a girişi 253/867 yılında bir ölçüde kesin olabilir {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.

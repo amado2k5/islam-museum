@@ -2,15 +2,15 @@
 id: event/prostrations-of-forgetfulness-rebuke-shaytan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/prostrations-of-forgetfulness-rebuke-shaytan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/prostrations-of-forgetfulness-rebuke-shaytan.md}
 ---
 
 ## Hikaye
-Malik, bunu Ata ibn Yasar'dan Zeyd bin Aslam'dan bir duvar olarak anlatır: Eğer biriniz onun namazından şüphe ederse ve kaç tane üç ya da dört reket ettiğini bilmezse, bir rekat namaz kılmalı ve taslim önünde oturarak iki rekat secde etmelidir; rakat beşinci ise, iki secdeyle aracılık etmelidir; eğer dördüncüyse, bu iki secde Şeytan'a {cite:muwatta-maruf-1997} [[passage/muwatta-1-252|Al-Muwatta 252]]'ye bir azardır.
+Malik, Ata bin Yasar el-Mursal'dan Zaid bin Aslam'dan rivayet eder: Eğer biriniz namazından şüphe ediyorsa ve üç dört rekat mı ettiğini bilmiyorsa, bir rak A namaz kılsın ve selamın önünde oturarak iki kez secde etsin; eğer beşinci raksa, iki secde onu tamamlar; dördüncüsüyse iki secde Şeytan'a bir azarlamadır {cite:muwatta-maruf-1997} [[passage/muwatta-1-252|Moata 252]].
 
 ## Anlamı
-Bu anlatımda, dua tamamlandığında yapılan iki unutkanlık secdesi, Şeytan'ı uzaklaştırmak için yapılır — dua edenin duasında fısıldadığı şeyden onu uzaklaştırmaktır {cite:muwatta-maruf-1997}.
+Bu raporda, duanın sonunda yere çöken unutulma, şeytanın duası olarak kabul edilir — dua edenin duası sırasında fısıldadığı şeye bir yanıt olarak kabul edilir {cite:muwatta-maruf-1997}.
 
 ## Notlar
-Muwatta'daki dua fıkıhından alınmıştır; Şeytanlar ve Cin Tarayıcı tarafından Şeytanlar bölümünde sunulmuştur {cite:muwatta-maruf-1997}.
+Karşılıklı destek için dua hukukundan alınan bir bilgi; Cinn ve Şeytanlar tarayıcısı bunu Şeytanlar bölümünde gösterir {cite:muwatta-maruf-1997}.

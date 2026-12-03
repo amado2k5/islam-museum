@@ -2,15 +2,15 @@
 id: event/shaytan-ties-knots-on-the-sleeper
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/shaytan-ties-knots-on-the-sleeper.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/shaytan-ties-knots-on-the-sleeper.md}
 ---
 
 ## Hikaye
-Al-Muwatta, Ebu Huraira'dan Peygamber'in Şeytan'ın uyurken başlarından birinin uyaklısına üç düğüm bağlayıp her düğümün yerine vuracağını bildirdiğini rivayet eder: 'Uzun bir gece geçirin ve uyuyun; uyanıp Allah'ı hatırlarsa düğüm çözülür; el dememi yaparsa düğümü çözülür; namaz kılınca düğümü çözülür ve aktif ve iyi niyetli olur.' {cite:muwatta-maruf-1997} [[passage/muwatta-1-486|Al-Muwatta 486]].
+El-Muwti', Ebu Hureyre'den Peygamber'in Şeytan'ın uyuyan kişinin tacına üç düğüm bağlayıp her düğümü attığını söylediğini rivayet eder: "Gecen uzun, uyu"; uyanıp Allah'ı hatırladığında bir düğüm çözülür; abdest çağırdığında düğüm çözülür; namaz kılınca düğüm çözülür. Canlılık ve iyi kalple durdu. {cite:muwatta-maruf-1997} [[passage/muwatta-1-486|Moata 486]].
 
 ## Anlamı
-Bu hadis, Şeytan'ın uykudaki planı hakkında en ünlü metinlerden biridir; Şeytan'ın uyuyan kişiyi dikkatsizce yakaladığını, tembellene kadar yakaladığını, hatırlama, tüy yıkama ve duanın düğümlerini çözdüğünü belirtir {cite:muwatta-maruf-1997}. Sahur ve gece namazlarının fıkhı buna dayanır {cite:muwatta-maruf-1997}.
+Bu hadis, Şeytan'ın uyku sırasında yaptığı entrikalarla ilgili en ünlü metinlerden biridir; Şeytan, uyuyan kişiyi tembelce uyanana kadar ihmalkar, ezme, avcılık ve dua bozulana kadar {cite:muwatta-maruf-1997}. Sünnet, Fajr yemeği ve gece namazı fikıhında buna dayanır {cite:muwatta-maruf-1997}.
 
 ## Notlar
-Sünnet'te şeytanların insanlara karşı doğrudan eylemlerine ilişkin raporlardan; tarayıcı tarafından Şeytanlar bölümünde sunulan {cite:muwatta-maruf-1997}.
+Sunan'da insanlarla doğrudan ilgilenen iblislerin raporları arasında, bu tarayıcı onları iblisler bölümünde gösterir. {cite:muwatta-maruf-1997}.

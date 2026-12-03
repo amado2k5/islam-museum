@@ -2,11 +2,11 @@
 id: event/shiraz-wall-abu-kalijar-425
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/shiraz-wall-abu-kalijar-425.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/shiraz-wall-abu-kalijar-425.md}
 ---
 ## Özet
-[[person/abu-kalijar|Ebu Kalijar]] el-Buveyi, [[place/shiraz|İbn el-Athir'in dört yüz yirmi beş yılındaki olaylarda bahsettiği Şiraz şehrinin surunu inşa etti; bu sur on iki bin arşın, sekiz arşin genişliği ve on bir kapı civarında tamamlandı; duvar yaklaşık dört yüz kırk yılda tamamlandı. {cite:tarikh-islam-hasan-ibrahim p. 15}]]
+Boyidlerin hükümdarı [[person/abu-kalijar|Ebu Kalijar]] Şehir suru inşaatı [[place/shiraz|Şiraz]], İbn el-Athir tarafından 425 yılında kaydedilmiştir; on iki bin arşin uzunluğunda, sekiz arşin genişliğinde, on bir kapıya sahipti ve yaklaşık 440 yılında tamamlanmıştır. {cite:tarikh-islam-hasan-ibrahim p. 15}
 
-## On iki kapılı bir duvar
-İbn el-Athir, 425 Hicri yılındaki olaylarda Ebu Kalijar el-Buveyhi'nin Memdan'ı mülklerine geri götürdüğünü ve Şiraz şehrinin surunu inşa ettiğini kaydetmiştir; surun uzunluğu on iki bin arşın, genişliği sekiz arşın, on bir kapısı vardı ve inşaatı yaklaşık 440 Hicri yılında tamamlanmıştır. {cite:tarikh-islam-hasan-ibrahim p. 15}
+## On bir kapıdan oluşan bir duvar
+İbn el-Athir, 425 Hicri olaylarında Ebu Kalijar el-Buvi'nin el-Memden'in mülklerini yeniden tesis ettiğini ve Şiraz surunu inşa ettiğini kaydeder; duvar on iki bin arşin uzunluğunda ve sekiz arşin genişliğinde, on bir kapı içeriyordu ve inşaatı yaklaşık 440 Hicri yılında tamamlandı. {cite:tarikh-islam-hasan-ibrahim p. 15}
