@@ -2,8 +2,8 @@
 id: person/yusuf-ibn-abi-al-saj
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/yusuf-ibn-abi-al-saj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/yusuf-ibn-abi-al-saj.md}
 ---
 ## جائزہ
 یوسف ابن ابی الساج، عباسی کمانڈر۔ مقتدر جو وسیل سے تھے، نے انہیں رمضان کے آخر میں 315 ہجری میں کوفہ بھیجا تاکہ ابو طاہر القرمتی سے ملاقات کریں۔ انہوں نے قرآنیوں کو اطاعت کے لیے بلایا، اور انہوں نے کہا: "اللہ کے سوا اطاعت کوئی نہیں۔" جب انہوں نے دیکھا کہ ان کی تعداد کم ہے تو انہوں نے ان سے نفرت کی اور تصادم سے پہلے فتح کا اعلان کرنے کا پیغام بھیجا {cite:kamil-ibn-al-athir p.125-126}.

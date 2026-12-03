@@ -2,12 +2,13 @@
 id: person/yazid-ibn-abi-sufyan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/yazid-ibn-abi-sufyan.md}
 ---
-## خلاصہ
-یزید بن ابی سفیان بن حرب، [[person/muawiya-ibn-abi-sufyan|معاویہ]] کے بھائی، صحابہ اور قائدین میں سے اور دمشق کے لشکر کے امیر۔ جب [[person/abu-bakr|ابو بکر]] ارتداد کی مہم سے فارغ ہو کر شام پر حملے کا ارادہ کر رہے تھے، تو [[person/umar-ibn-al-khattab|عمر]] کے مشورے پر انھوں نے خالد بن سعید بن العاص کو ان کے علم سے ہٹا کر وہ علم یزید کو دے دیا۔ یزید روانہ ہوئے، معاویہ ان کے آگے علم اٹھائے چل رہے تھے، اور راستہ تبوک کا اختیار کیا گیا۔ {cite:futuh-buldan-maarif-1407 p.149-150} وہ [[event/mobilisation-for-syria|شام کی فتح کی تیاری]] میں شریک تھے۔
+## جائزہ
+یزید ابن ابی سفیان ابن حرب، بھائی [[person/muawiya-ibn-abi-sufyan|معاویہ]]، ایک ساتھی اور کمانڈر، اور دمشق کی فوج کا کمانڈر۔ جب [[person/abu-bakr|ابو بکر]] وہ ارتداد مکمل ہونے کے بعد شام پر حملہ کرنا چاہتے تھے، لہٰذا خالد بن سعید بن العاص نے مشورے کی بنیاد پر اپنا جھنڈا ہٹا دیا [[person/umar-ibn-al-khattab|عمر]]، اور اسے یزید کے حوالے کر دیا۔ وہ اسے لے کر روانہ ہوا، اور معاویہ اسے اپنے سامنے لے گیا، اور تبوک کی طرف گیا {cite:futuh-buldan-maarif-1407 p.149-150}. حصہ لیں [[event/mobilisation-for-syria|شام پر حملے کے لیے متحرک ہونا]].
 
-## امارت
-واقدی کے مطابق ابو بکر نے انھیں شام کے تین صوبوں میں سے دمشق کا والی بنایا۔ ابو یخنف کے مطابق ابو بکر نے امیروں سے کہا کہ اگر سب لڑائی پر متفق ہوں تو ان کا امیر ابو عبیدہ ہوں گے، ورنہ یزید۔ {cite:futuh-buldan-maarif-1407 p.149-150}
+## قیادت
+الوقیدی کے مطابق، ابو بکر نے اسے دمشق پر تعینات کیا، جو شام کے تین صوبوں میں سے ایک ہے۔ ابو مخناف کے مطابق، ابو بکر نے کمانڈروں سے کہا: "اگر تم متحد ہو کر لڑو گے تو تمہارا رہنما ابو عبیدہ ہوگا؛ ورنہ وہ بڑھ جائے گا۔" {cite:futuh-buldan-maarif-1407 p.149-150}.
 
-وہ 18 ہجری کے آس پاس طاعونِ عمواس میں فوت ہوئے، اور یہ تاریخ ڈیٹا میں اخذ شدہ ہے۔ {cite:futuh-buldan-maarif-1407}
+وہ عمواس کی طاعون میں تقریبا سال 18 ہجری میں فوت ہوئے، اور یہ تاریخ اعداد و شمار سے اخذ کی گئی ہے {cite:futuh-buldan-maarif-1407}.

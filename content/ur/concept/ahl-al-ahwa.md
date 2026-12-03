@@ -2,8 +2,8 @@
 id: concept/ahl-al-ahwa
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ahl-al-ahwa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/ahl-al-ahwa.md}
 ---
 ## تعریف
 خواہش: روح کا کسی ایسی چیز کی طرف مائل ہونا جو شریعت کے تقاضے کے خلاف ہو۔ اور خواہشات رکھنے والے مسلمانوں میں سے ہیں جو بہترین راستے سے ہٹ چکے ہیں، جیسے مجبوریت، قادریہ، معتعلیحی اور مشبیحہ۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3596}
@@ -22,3 +22,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 - شہادت: اسے مالک، احمد، شارک اور ابو ثاور قبول کرتے ہیں، اور حنفیوں اور شافعیوں نے بھی قبول کیا ہے سوائے خطابی کے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3599}
 - روایت: ابن سیرین، مالک، ابن عینہ اور دیگر نے اس کی ممانعت کی، اور ابو حنیفہ، الشافعی اور دیگر نے اگر سچے سچے تھے تو اجازت دی، جبکہ کچھ نے واعظ اور دوسروں میں فرق کیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3599}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3600}
 - امامت: حنبلی اس کی عوامی رائے کے مطابق باطل کر دیتے ہیں، مالکی اسے دہرانا چاہتے ہیں، اور حنفی اور شافعی ناپسند کے باوجود اجازت دیتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3600}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+یہ کارڈ خواہشات کے لوگوں کو مسلمانوں میں ابھرے ہوئے فرقوں اور فرقوں کے طور پر بیان کرتا ہے اور انہیں اپنے نقطہ نظر سے موجد قرار دیتا ہے۔ یہ کہتا ہے کہ وہ بدعت، تقسیم، اختلافات اور شکوک کے مالک ہیں۔ یہ ان کے نشانات کو مبہم معاملات پر مبنی ثبوت سمجھتا ہے، واضح کو ترک کر دیتا ہے، جماعت سے جدا ہو جاتا ہے، اور جاہلوں کو ان کی تقلید کے لیے مالک سمجھتا ہے۔ یہ خواہشات رکھنے والے لوگوں میں فرق کرتا ہے، جو شک اور فساد والے عقائد کے حامل ہیں، اور بدکار لوگوں کے درمیان جو اور چوری جیسی خواہشات کی پیروی کرتے ہیں۔ یہ ذکر ہے کہ یہ اصطلاح فقہ میں نماز میں امامت کے باب اور کتاب عدلیہ کی گواہی میں آتی ہے {cite:islamenc 109/10433}. یہ کارڈ اس گروپ پر تنقیدی سنی سلفی نقطہ نظر سے جاری کردہ فیصلوں کی بنیاد پر حکمرانی کرتا ہے؛ یہ کارڈ کو منسوب کیا جاتا ہے اور میوزیم نے اسے اپنایا نہیں، اور یہاں رپورٹ نہیں کیا جاتا۔ {cite:islamenc 109/10433}

@@ -2,8 +2,8 @@
 id: person/zaynab-bint-sulayman
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/zaynab-bint-sulayman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/zaynab-bint-sulayman.md}
 ---
 ## جائزہ
 زینب بنت سلیمان ابن علی۔ المسعودی روایت کرتی ہیں کہ وہ بنی ہاشم کی سب سے زیادہ علم رکھنے والی خاتون تھیں اور خیزوران کی کونسل کا حصہ تھیں۔ [[person/al-mahdi|مہدی]] اس نے انہیں حکم دیا کہ وہ اس کے آداب سے سیکھیں، کیونکہ وہ ایک بوڑھی خاتون تھی جو سب سے بڑی کو جانتی تھی {cite:muruj-al-dhahab p. 303-305}.
