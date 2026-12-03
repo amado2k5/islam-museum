@@ -2,10 +2,11 @@
 id: person/taj-al-din-al-firkah
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/taj-al-din-al-firkah.md}
 ---
 ## Overview
-Taj al-Din al-Firkah, jurist of Syria and shaykh al-Islam; he read fiqh under Ibn al-Salah and Ibn 'Abd al-Salam, sat to teach at twenty-odd and was writing on fatwas at thirty — fatwas reached him from every quarter, and most of the qadis of Syria and its environs were his pupils. {cite:shadharat-dhahab p. 722-724}
+Taj al-Din al-Farka, a jurist of Syria and Sheikh al-Islam, studied jurisprudence under the supervision of Ibn Salah and Ibn Abd al-Salam, studied for about twenty years, and wrote on fatwas in thirty years — and fatwas reached him from all directions, and most of the capable people in Syria and its surroundings were his students. {cite:shadharat-dhahab p. 722-724}
 
 ## His rank
-Al-Dhahabi said: "the headship of the madhhab in the world ended with him, and he was of those who reached the rank of ijtihad"; Ibn Qadi Shuhba said he was "more juristically profound and of purer talent than al-Nawawi, with more memorised than he" — and between him and al-Nawawi there was estrangement. He taught at the Badara'iyya and was buried in the Bab al-Saghir cemetery. {cite:shadharat-dhahab p. 722-724}
+Al-Dhabi said: "The leadership of the school in the world ended with him, and he was among those who reached the rank of ijtihad"; Ibn Qadi Shahba said that he "was more profound in jurisprudence and talent, purer than Al-Nawawi, and more memorized than him" — and between him and Al-Nawawi there was a separation. He studied in Al-Badarayyah and was buried in the Bab Al-Saghir cemetery. {cite:shadharat-dhahab p. 722-724}

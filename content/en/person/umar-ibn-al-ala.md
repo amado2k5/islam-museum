@@ -1,14 +1,14 @@
 ---
 id: person/umar-ibn-al-ala
 lang: en
-source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-01, source: content/es/person/umar-ibn-al-ala.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umar-ibn-al-ala.md}
 ---
 ## Overview
-Umar ibn al-Ala', a butcher of Rayy, who fought against Sanbadh when he rose up there, and who was appointed chief of Tabaristan in the caliphate of al-Mahdi {cite:futuh-buldan-maarif-1407}.
+Umar ibn al-Alaa, the butcher of Rayy, who fought the Sinbad when he ended there, and was appointed head of Tabaristan during the caliphate of al-Mahdi. {cite:futuh-buldan-maarif-1407}.
 
-## His conduct
-He gathered an army and fought against Sanbadh, where he emerged victorious. Jahwar ibn Marrar al-Ijli sent him before [[person/al-mansur|al-Mansur]], who welcomed him and granted him a rank. Later, he was appointed governor of Tabaristan, where he died as a martyr during the caliphate of [[person/al-mahdi|al-Mahdi]] {cite:futuh-buldan-maarif-1407}.
+## His behavior
+He gathered an army and fought against Al-Sunbad, where he emerged victorious. He was sent by Jawar ibn Marar al-Ajli before [[person/al-mansur|Al, Mansur]], whom he welcomed and granted a rank. Later, he was appointed governor of Tabaristan, where he died as a martyr during his caliphate [[person/al-mahdi|Mahdi]] {cite:futuh-buldan-maarif-1407}.
 
-The entry requires an additional source: the data does not record the year of his death.
+The portal requires an additional source: the data does not record the year of death.

@@ -2,11 +2,12 @@
 id: concept/alamat-al-subat-min-al-bard-al-sadhij
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/alamat-al-subat-min-al-bard-al-sadhij.md}
 ---
 
-## Signs
-When the coma is from simple cold from outside, its sign is that it follows a severe cold that strikes the head from outside, or a cold inside the body and the brain; no flush is found in the face or the eyelids, the colour leans to green, and the pulse is stretched to hardness with great irregularity {cite:canon-ibn-sina-print-v2 p.91}
+## Tags
+When a coma is caused by a mild cold from the outside, its sign is that it comes after a severe cold hitting the head from outside, or a cold inside the body and brain; there is no redness in the face or eyelids, the color tends to green, and the pulse extends irregularly to hardness {cite:canon-ibn-sina-print-v2 p.91}
 
-## Outlook
-All kinds of coma that come from cold in the substance of the brain, or from a drink taken, are followed by corruption in memory and thought {cite:canon-ibn-sina-print-v2 p.92} Some have said that the coma of simple cold is lighter than the coma of moist matter; that is not a sound saying, for it may be very strong {cite:canon-ibn-sina-print-v2 p.92}
+## Expectations
+All types of coma that come from cold in the brain, or from a drink from which one drinks, are followed by corruption in memory and thinking {cite:canon-ibn-sina-print-v2 p.92} Some have said that a simple cold coma is lighter than a wet coma; this is not true, as it can be very strong {cite:canon-ibn-sina-print-v2 p.92}

@@ -1,12 +1,13 @@
 ---
 id: concept/ahl-al-nazar
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ahl-al-nazar.md}
 ---
 
 ## Summary
-Ahl al-nazar, "those who apply reasoning", was first the name of the Mu'tazila, who probably coined it themselves. Later it meant careful scholars who held a sound, well-reasoned opinion on a question.
+The people of Nizar, "those who apply thinking," were the first term for the Mu'tazilites, which they may have coined themselves. Later, it meant cautious scholars who held sound and logical opinions on a particular issue.
 
-## Encyclopaedia of Islam account
-The term originally denotes the Mu'tazila, and the article judges it probable that they coined it. It occurs in Ibn Qutayba's Ta'wil mukhtalif al-hadith; al-Mas'udi speaks of ahl al-bahth wa l-nazar. Its synonyms are ahl al-kalam (used by al-Shafi'i) and al-mutakallimun (used by al-Ash'ari). Later ahl (or ashab) al-nazar came to mean the careful scholars who held a sound, well-reasoned opinion on any particular question. {cite:encyclopaedia-of-islam-2 vol. 1 p. 288}
+## Novel Encyclopedia of Islam
+The term originally refers to the Mu'tazilites, and the article concludes that it is likely they coined it. In Ibn Qutaybah's book "Tawil - Mukhtafiṭat al-Hadith," al-Mas'udi speaks of the people of al-Bahth and al-Nizar. Their synonyms are "Ahl al-Kalam" (used by al-Shafi'i) and al-Mutakallalimun (used by al-Ashari). Later, "Ahl" (or Ash'ab) al-Nazir came to mean precise scholars who hold sound and well-studied opinions on any particular issue. {cite:encyclopaedia-of-islam-2 vol. 1 p. 288}

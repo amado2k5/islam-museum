@@ -2,11 +2,12 @@
 id: concept/ahkam-al-mim-al-sakina
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ahkam-al-mim-al-sakina.md}
 ---
 
-## The chapter
-Al-Jamzuri says: "and the mim, when still, comes before the letters — no soft alef for the pilgrim — its rules are three for one who masters them: ikhfa, idgham and izhar only" {cite:ar-wikisource}.
+## Chapter
+Al-Jamzouri says: "And 'meem,' when it is not left, comes before the letters — there is no soft alif for the pilgrim — its rules are three for those who master it: concealment, memorization, and flowers only." {cite:ar-wikisource}.
 
-## The three rules
-Ikhfa at the ba — called shafawi because the ba issues from the two lips; idgham into its like when a mim follows, called the small idgham; and izhar at the rest of the letters, likewise called shafawi — with the matn's warning against hiding the mim at the waw and the fa because of the nearness and oneness of their makhraj {cite:ar-wikisource}. In the Jazariyya Ibn al-Jazari states the ikhfa with ghunna at the ba "on the choice of the people of performance", and izhar at the rest, with the same warning {cite:ar-wikisource}.
+## The Three Rules
+Concealment at the Ba — called oral because the Ba comes out of the lips; assimilation is similar when followed by a meem, called minor assimilation; it appears in the other letters and is also called oral — with the mat warning against hiding the meem at the waw and alfa due to the proximity and unity of the articulation point {cite:ar-wikisource}. In butchering, Ibn al-Jazari mentions the hidden with ghuna according to Al-Ba "on the choice of people in performance," and al-Azhar in the rest, with the same warning {cite:ar-wikisource}.
