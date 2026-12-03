@@ -2,31 +2,32 @@
 id: person/munshi-raziuddin
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/munshi-raziuddin.md}
 ---
 
-# Munshi Raziuddin
+# Munshi Radi al-Din
 
 ## Summary
 
-Munshi Raziuddin Ahmed Khan (1912 – 2003) was a Pakistani qawwal, classical musician and scholar of music of the well-known Qawwal Bachon ka Gharana of Delhi, and the father of the qawwals [[person/fareed-ayaz|Fareed Ayaz]] and Abu Muhammad. {cite:wikipedia-munshi-raziuddin-en} {cite:wikidata-munshi-raziuddin}
+Munshi Raziuddin Ahmad Khan (1912 – 2003) adalah seorang qawwal, musisi klasik, dan peneliti musik dari Pakistan, dari keluarga terkenal 'Qawwal Bachan Ka Gharana' di Delhi, serta ayah dari Qawwalin. [[person/fareed-ayaz|Farid Ayaz]] Dan Abu Muhammad. {cite:wikipedia-munshi-raziuddin-en} {cite:wikidata-munshi-raziuddin}
 
 ## Career
 
-He first sang at the court of the Nizam of Hyderabad with his cousin, the qawwal Bahauddin Khan, and moved to Karachi after the fall of Hyderabad in 1948. In 1956 he formed a party with his cousins Bahauddin and Manzoor Ahmed Niazi that lasted until 1966, and then led his own party until his death in 2003. {cite:wikipedia-munshi-raziuddin-en}
+Ia pertama kali bernyanyi di istana Nizam Hyderabad bersama sepupunya Qawal Bahauddin Khan, lalu pindah ke Karachi setelah jatuhnya Hyderabad pada tahun 1948. Pada tahun 1956, ia membentuk band bersama sepupunya Bahauddin dan Manzoor Ahmed Niazi yang bertahan hingga tahun 1966, kemudian ia terus tampil solo dengan bandnya hingga wafat pada tahun 2003. {cite:wikipedia-munshi-raziuddin-en}
 
-He trained his sons Fareed Ayaz, Abu Muhammad, Ghulam Akram and Ali Akbar and several nephews, and was succeeded by Fareed Ayaz and Abu Muhammad. Karachi's qawwali heritage lives on in a small neighbourhood of Saddar known as 'Qawwali Gali', where a street is named after him. {cite:wikipedia-munshi-raziuddin-en}
+Putra-putranya mengajar Farid Ayaz, Abu Muhammad, Ghulam Akram, Ali Akbar, dan keponakannya, diikuti oleh Farid Ayaz dan Abu Muhammad. Warisan Qawwali di Karachi masih ada di sebuah lingkungan kecil yang dikenal sebagai 'Qawwali Gali' di Sadr, yang memiliki jalan yang dinamai menurut namanya. {cite:wikipedia-munshi-raziuddin-en}
 
-## Honours
+## Penghargaan
 
-The President of Pakistan gave him the [[award/pride-of-performance|Pride of Performance]] in 1967 for his contribution to Sufi music. {cite:wikipedia-munshi-raziuddin-en}
+Menerima medali [[award/pride-of-performance|Performa yang baik]] dari Presiden Pakistan pada tahun 1967 sebagai pengakuan atas kontribusinya terhadap musik Sufi. {cite:wikipedia-munshi-raziuddin-en}
 
 ## Footprint
 
-Wikidata listed articles on him in two Wikipedia editions (English and Urdu) on 6 November 2026. {cite:wikidata-munshi-raziuddin}
+Ia memiliki dua artikel Wikipedia (Inggris dan Urdu) menurut Wikidata pada 6 November 2026. {cite:wikidata-munshi-raziuddin}
 
-## References
+## Referensi
 
-- English Wikipedia article, revision of 14 October 2026. {cite:wikipedia-munshi-raziuddin-en}
+- Artikel Wikipedia bahasa Inggris, ditinjau 14 Oktober 2026. {cite:wikipedia-munshi-raziuddin-en}
 
-- Wikidata item Q6809428. {cite:wikidata-munshi-raziuddin}
+- Elemen Wikidata Q6809428. {cite:wikidata-munshi-raziuddin}

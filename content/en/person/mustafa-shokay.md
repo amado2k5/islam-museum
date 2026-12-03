@@ -2,32 +2,33 @@
 id: person/mustafa-shokay
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mustafa-shokay.md}
 ---
 
-# Mustafa Shokay
+# Mustafa Shawkay
 
-Mustafa Shokay (1890–1941) was a Kazakh politician who headed the Turkestan Autonomy of 1917–1918 and spent his exile pleading the cause of Turkestan's independence in Istanbul, Paris and Berlin {cite:wikipedia-shokay-en}.
+Mustafa Shukai (1890–1941) adalah seorang politikus Kazakh yang memimpin pemerintahan merdeka Turkestan pada tahun 1917–1918, dan menghabiskan masa pengasingannya memperjuangkan kemerdekaan Turkestan di Istanbul, Paris, dan Berlin {cite:wikipedia-shokay-en}.
 
-## Early life
+## Masa kecilnya
 
-He was born on 25 December 1890; the sources differ on the birthplace, the English article naming the town of Ak-Meshit (present-day Kyzylorda) and the Russian and Kazakh articles the village of Aulie-Tarangyl in the same district {cite:wikipedia-shokay-en} {cite:wikipedia-shokay-ru} {cite:wikipedia-shokay-kk}. Born into a Muslim family of the Syr Darya Kipchaks, he was taught the Qur'an by a village mullah, studied in Tashkent, and graduated in law from St Petersburg University in 1917 {cite:wikipedia-shokay-en}. On Alikhan Bukeikhanov's recommendation he became secretary and translator of the Muslim faction in the State Duma {cite:wikipedia-shokay-en}.
+Ia lahir pada 25 Desember 1890; sumber berbeda mengenai tempat kelahirannya: artikel bahasa Inggris menyebut kota Ak Masjid (sekarang Kyzylorda), sementara artikel Rusia dan Kazakh menyebutkan desa Oleh Trangil di wilayah yang sama {cite:wikipedia-shokay-en} {cite:wikipedia-shokay-ru} {cite:wikipedia-shokay-kk}. Ia tumbuh dalam keluarga Muslim dari Kipchak Seyhun, belajar Al-Qur'an dari ulama desa, belajar di Tashkent, dan lulus dari Universitas Saint Petersburg pada tahun 1917 {cite:wikipedia-shokay-en}. Atas rekomendasi Alikhan Bukikhanov, ia menjadi sekretaris blok Islam di Duma dan penerjemahnya. {cite:wikipedia-shokay-en}.
 
-## The Turkestan Autonomy
+## Pemerintahan Merdeka Turkestan
 
-After the February Revolution he worked in the Turkestan Committee and the Alash movement; when the Fourth Extraordinary Regional Muslim Congress at Kokand proclaimed the Turkestan Autonomy in November 1917, he became its head of government after Mukhamedzhan Tynyshpaev, and held the post until the Bolsheviks destroyed the autonomy in February 1918 {cite:wikipedia-shokay-en} {cite:wikipedia-shokay-ru}. He then worked with the Alash authorities in Semey, fled south, and took part in the Transcaucasian Seim and government at Tiflis {cite:wikipedia-shokay-en}.
+Setelah Revolusi Februari, ia bekerja di Komite Turkestan dan Gerakan Alash; dan ketika Kongres Islam Regional Keempat di Khokent menyatakan pembentukan Turkestan merdeka pada November 1917, ia mengambil alih kepresidenan pemerintahannya setelah Muhammadzhan Tenyeshbayev dan tetap di sana hingga Bolshevik menghancurkan otonomi pada Februari 1918 {cite:wikipedia-shokay-en} {cite:wikipedia-shokay-ru}. Ia kemudian bekerja sama dengan otoritas Alash di Simi, melarikan diri ke selatan, dan berpartisipasi dalam pemerintahan Kaukasus dan Tbilisi {cite:wikipedia-shokay-en}.
 
-## Exile
+## Pengasingan
 
-When Transcaucasia fell in February 1921 he emigrated to Istanbul, wrote for The Times and the Turkish press, and moved to Paris that summer {cite:wikipedia-shokay-en}. In 1929 he founded the journal Yash Turkestan in Berlin, and in Paris he published in Millî Türkistan and worked with the Prometheus movement for the peoples of the USSR {cite:wikipedia-shokay-en} {cite:wikipedia-shokay-ru}. After the German invasion of the USSR in 1941 he was taken to inspect prisoner-of-war camps and pressed to head the Turkestan Legion; he refused, and wrote to Berlin that he could not command such a formation {cite:wikipedia-shokay-en}.
+Ketika Kaukasus jatuh pada Februari 1921, ia bermigrasi ke Istanbul dan menulis untuk The Times serta pers Turki, lalu pindah ke Paris pada musim panas tahun yang sama {cite:wikipedia-shokay-en}. Pada tahun 1929, ia mendirikan majalah 'Yash Turkestan' di Berlin, menerbitkannya di Paris dalam 'Milli Turkestan,' dan bekerja dalam gerakan Prometheus yang mendukung rakyat Uni Soviet {cite:wikipedia-shokay-en} {cite:wikipedia-shokay-ru}. Setelah invasi Jerman ke Uni Soviet pada tahun 1941, ia dibawa untuk memeriksa kamp tahanan dan ditekan untuk memimpin Korps Turkistani, namun ia menolak, menulis surat kepada Berlin bahwa ia tidak bisa memimpin formasi seperti itu {cite:wikipedia-shokay-en}.
 
-## Death
+## Kematiannya
 
-He died in a Berlin hospital on 27 December 1941; the official report gave blood poisoning against a background of typhus contracted in the camps, and some accounts hold that he was poisoned {cite:wikipedia-shokay-en} {cite:wikipedia-shokay-kk}.
+Ia meninggal di rumah sakit di Berlin pada 27 Desember 1941; laporan resmi menyebutkan keracunan tifus yang disebabkan oleh kamp-kamp tersebut, dan beberapa catatan menyebutkan ia diracun {cite:wikipedia-shokay-en} {cite:wikipedia-shokay-kk}. Tidak ada edisi Arab dari artikelnya, jadi ia menulis teks Arab ini dari sumber yang tersedia.
 
 ## Faith
 
-The English article's text calls him a practicing Muslim, but names no school; the Sunni specification rests on the Russian and Kazakh articles' infoboxes — infobox of the Sunni persuasion in both — which are one infobox family and are referenced to no text, and Wikidata's religion value is Islam in general {cite:wikipedia-shokay-en} {cite:wikipedia-shokay-ru} {cite:wikipedia-shokay-kk} {cite:wikidata-shokay}. His faith segment is therefore recorded as unknown, flagged, with the infobox reading preserved in the record's note.
+Artikel berbahasa Inggris menggambarkannya sebagai Muslim yang taat, tetapi tidak menyebutnya sebagai sekolah; spesialisasi Sunni didasarkan pada kotak informasi dalam artikel Rusia dan Kazakh—yang merupakan satu keluarga kotak yang tidak dikaitkan dengan teks—dan nilai agama di Wikidata umumnya adalah Islam. {cite:wikipedia-shokay-en} {cite:wikipedia-shokay-ru} {cite:wikipedia-shokay-kk} {cite:wikidata-shokay}. Oleh karena itu, doktrinnya dicatat tidak diketahui, ditandai dengan bendera, dengan pembacaan kotak disimpan dalam catatan catatan.
 
 ## Sources
 

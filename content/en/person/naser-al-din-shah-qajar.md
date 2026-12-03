@@ -2,28 +2,29 @@
 id: person/naser-al-din-shah-qajar
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/naser-al-din-shah-qajar.md}
 ---
 
 # Naser al-Din Shah Qajar
 
 ## Summary
-Naser al-Din Shah Qajar (1831 – 1 May 1896) was the fourth shah of the Qajar dynasty, reigning from 5 September 1848 until his assassination nearly forty-eight years later — the third-longest reign in Iranian history. His reign opened with the reforming ministry of Amir Kabir, saw Iran drawn into the orbit of Britain and Russia through concessions and royal tours of Europe, and produced in the Tobacco Protest a first rehearsal of the Constitutional Revolution that followed under his son. {cite:wikipedia-naser-al-din-shah-qajar-en}
+Naser al-Din Shah Qajar (1831 – 1 Mei 1896) adalah Shah keempat dari dinasti Qajar, memerintah dari 5 September 1848 hingga pembunuhannya sekitar empat puluh delapan tahun kemudian. Ia adalah raja Iran yang paling lama berjabatan. Ia memulai masa pemerintahannya dengan kabinet reformis Amir Kabir, menyaksikan Iran terlibat dalam lingkaran Inggris dan Rusia melalui hak istimewa kerajaan dan perjalanan ke Eropa, serta mengadakan latihan pertama untuk Revolusi Konstitusional yang berlangsung selama masa pemerintahan putranya dalam aksi protes tembakau. {cite:wikipedia-naser-al-din-shah-qajar-en}
 
-The day of his birth is split across the sources: Wikidata's value, resting on authority files, and older readings of the English article give 16 July 1831, while the current article gives 17 July 1831 at Kahnamu, a village near Tabriz. This record follows the referenced reading, with the variant stated. {cite:wikidata-naser-al-din-shah-qajar} {cite:wikipedia-naser-al-din-shah-qajar-en}
+Tanggal lahirnya dibagi ke dalam sumber: nilai Wikidata, berdasarkan file kutipan, dan bacaan lama dari artikel Inggris mencatat 16 Juli 1831, sementara artikel terkini mencatat 17 Juli 1831 di Kahanmo, sebuah desa dekat Tabriz. Catatan ini diikuti oleh pembacaan yang didokumentasikan dengan referensi yang menyebutkan bacaan lainnya. {cite:wikidata-naser-al-din-shah-qajar} {cite:wikipedia-naser-al-din-shah-qajar-en}
 
-## Accession and Amir Kabir
-He was the eldest son of Mohammad Shah Qajar and Malek Jahan Khanom, Mahd-e Olia, and succeeded his father in 1848. His first chief minister was Mirza Taghi Khan, Amir Kabir, who had also been his tutor: in three years the minister reordered the finances, founded the Dar al-Funun college and the newspaper Vaqaye'-ye Ettefaqiyeh, and curbed the power of court and clergy alike. In 1852 the Shah dismissed him and had him executed; with him, in the article's judgement, died the prospect of an independent Iran led by meritocracy rather than nepotism. {cite:wikipedia-naser-al-din-shah-qajar-en}
+## Duduknya dan seorang pangeran agung
+Ia adalah putra sulung Mohammad Shah Qajar dan Malik Jahan Khanum, yang dijuluki Mahd Alia, dan menggantikan ayahnya pada tahun 1848. Wazir pertamanya adalah Mirza Taqi Khan Amir Kabir, yang juga menjadi mentornya; dalam tiga tahun, wazir mengatur ulang keuangan, mendirikan sekolah Dar al-Funun dan surat kabar 'Vaqae'i Itfaqih', serta membatasi pengaruh baik istana maupun rohaniwan. Pada tahun 1852, Shah menggulingkannya dan memerintahkan eksekusinya; dan bersamanya, berdasarkan pasal tersebut, kesempatan untuk Iran merdeka yang dipimpin oleh prestasi, bukan pilih kasih, pun hilang. {cite:wikipedia-naser-al-din-shah-qajar-en}
 
-## Reign
-The reign brought Iran's first armed ventures and losses of the century, among them the occupation of Herat in 1856 and its evacuation under British pressure, and a long practice of funding the state by tax farming and by selling concessions to Europeans — a railway-and-irrigation concession to Paul Julius Reuter in 1872, withdrawn under popular pressure, and customs revenues thereafter. The Shah built military factories, introduced telegraphy and postal services, built roads, enlarged the army and raised the Russian-trained Persian Cossack Brigade. He was the first Iranian to be photographed, an eager patron of photography who kept a studio at the Golestan Palace, a painter in pen and ink, and a poet whose couplets were recorded by his contemporaries. {cite:wikipedia-naser-al-din-shah-qajar-en}
+## Perjanjian
+Era tersebut menyaksikan petualangan bersenjata dan kerugian, termasuk pendudukan Herat pada tahun 1856 dan evakuasinya di bawah tekanan Inggris, praktik panjang pendanaan negara dengan mengumpulkan pajak delegasi dan menjual hak istimewa kepada orang Eropa: konsesi kereta api dan irigasi di seluruh negeri yang diberikan kepada Paul Julius Reuter pada tahun 1872, ditarik karena tekanan rakyat, diikuti oleh pendapatan bea cukai setelahnya. Shah membangun pabrik militer, memperkenalkan telegraf dan layanan pos, membangun jalan, memperluas tentara, dan mendirikan Brigade Cossack Persia yang dilatih Rusia. Ia adalah orang Iran pertama yang memotret, seorang pelindung fotografi yang penuh semangat yang mendirikan studio di Istana Golestan, pelukis pena dan tinta, serta penyair yang puisinya direkam oleh sezamannya. {cite:wikipedia-naser-al-din-shah-qajar-en}
 
-## Europe and the Tobacco Protest
-Naser al-Din was the first modern Persian monarch to visit Europe formally, travelling in 1873, 1878 and 1889; in London in 1873 Queen Victoria made him a Knight of the Garter, and his diary of that tour was published in several languages. In 1890 he granted Major Gerald Talbot a fifty-year concession over the purchase, sale and processing of all tobacco in the country. The grant provoked a nationwide boycott, sealed by a fatwa of Ayatollah Mirza al-Shirazi declaring tobacco use forbidden, which reached into the Shah's own household; the concession was cancelled. The episode is considered by many authorities the origin of modern Iranian nationalism. {cite:wikipedia-naser-al-din-shah-qajar-en}
+## Eropa dan Protes Tembakau
+Naser al-Din adalah raja Persia modern pertama yang secara resmi mengunjungi Eropa, melakukan perjalanan pada tahun 1873, 1878, dan 1889; di London pada tahun 1873, Ratu Victoria menganugerahinya Ordo Rabat, penghargaan ksatria tertinggi di Inggris, dan perjalanannya (buku harian perjalanannya) diterbitkan dalam beberapa bahasa. Pada tahun 1890, Mayor Inggris Gerald Talbot diberikan konsesi selama lima puluh tahun untuk membeli, menjual, dan mengolah seluruh tembakau negara. Hibah tersebut memicu boikot nasional yang ditetapkan dengan tegas oleh fatwa Ayatollah Mirza Shirazi yang melarang penggunaan tembakau, sampai ke rumah tangga Shah sendiri, sehingga konsesi tersebut dicabut. Banyak sejarawan menganggap peristiwa ini sebagai asal mula nasionalisme Iran modern. {cite:wikipedia-naser-al-din-shah-qajar-en}
 
-## Assassination
-On 1 May 1896, as he visited and prayed at the Shah Abdol-Azim Shrine in Ray, the Shah was shot by Mirza Reza Kermani, a follower of Jamal al-Din al-Afghani. He was buried in the same shrine, where his one-piece marble tombstone bearing his effigy originally stood; the funeral took place six months after his death. His final prime minister, Ali Asghar Khan, helped secure the succession of his son Mozaffar ad-Din. {cite:wikipedia-naser-al-din-shah-qajar-en} {cite:wikidata-naser-al-din-shah-qajar}
+## Pembunuhannya
+Pada 1 Mei 1896, saat mengunjungi makam Shah Abdul Azim di Rayy dan berdoa di sana, Mirza Reza Kermani, pengikut Jamal al-Din al-Afghani, menembak dan membunuhnya. Ia dimakamkan di makam yang sama, tempat satu-satunya batu nisan marmer yang memuat gambarnya berdiri; pemakamannya berlangsung enam bulan setelah kematiannya. Menteri terakhirnya, Ali Asghar Khan, membantu memastikan penyerahan takhta kepada putranya Muzaffar al-Din. {cite:wikipedia-naser-al-din-shah-qajar-en} {cite:wikidata-naser-al-din-shah-qajar}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

@@ -2,37 +2,38 @@
 id: person/muhsin-yazicioglu
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhsin-yazicioglu.md}
 ---
-## Summary
-Muhsin Yazıcıoğlu (31 December 1954 – 25 March 2009) was a Turkish politician and member of the Parliament of Turkey. He was the leader and founder of the Great Unity Party (BBP), a right-wing nationalist-Islamist political party. His name remained prominent in Turkish public life because of the circumstances of his death in a helicopter crash in 2009, which stayed disputed and under investigation. {cite:wikipedia-muhsin-yazicioglu-en}
+## Ringkasan
+Muhsen Yazcioglu (31 Desember 1954 – 25 Maret 2009) adalah seorang politisi Turki dan anggota parlemen Turki. Ia adalah pendiri dan pemimpin Partai Persatuan Besar (BBP), sebuah partai nasionalis sayap kanan dengan orientasi Islam. Ia dikenal karena retorika yang menggabungkan nasionalisme Turki dengan nilai-nilai Islam, dan namanya tetap dikenal dalam kehidupan publik Turki karena keadaan kematiannya dalam kecelakaan helikopter tahun 2009, yang masih menjadi bahan kontroversi dan penyelidikan. {cite:wikipedia-muhsin-yazicioglu-en}
 
-## Early life and education
-Yazıcıoğlu was born in 1954 in a small village named Elmalı in Şarkışla, in Sivas Province. He studied in Şarkışla from primary school to high school, and was then educated at the Faculty of Veterinary Medicine of Ankara University. He was a member of the ultranationalist Grey Wolves. {cite:wikipedia-muhsin-yazicioglu-en}
+## Kehidupan Awal dan Pendidikan
+Yazcioglu lahir pada tahun 1954 di sebuah desa kecil bernama Almali di Sharqişla, Provinsi Sivas. Ia belajar di Sharqişla dari sekolah dasar hingga menengah, kemudian mendaftar di Fakultas Kedokteran Hewan di Universitas Ankara. Ia merupakan anggota organisasi militan nasionalis 'Serigala Abu-abu'. {cite:wikipedia-muhsin-yazicioglu-en}
 
-After the 1980 Turkish coup d'état, Yazıcıoğlu was arrested for being one of the leaders of the Grey Wolves. He stayed for seven years in prison until his release in 1987. {cite:wikipedia-muhsin-yazicioglu-en}
+Setelah kudeta militer tahun 1980 di Turki, Yazcioğlu ditangkap sebagai salah satu pemimpin Serigala Abu-abu dan tetap dipenjara selama tujuh tahun hingga dibebaskan pada tahun 1987. {cite:wikipedia-muhsin-yazicioglu-en}
 
 ## Political career
-In the following years, Yazıcıoğlu was involved in politics as a member of the far-right Nationalist Movement Party. In 1991, he and some of his fellows left this movement and established a new political party called the Great Unity Party, with a more Islamist ideology. {cite:wikipedia-muhsin-yazicioglu-en}
+Setelah dibebaskan dari penjara, Yazcioğlu terlibat dalam politik sebagai anggota Partai Gerakan Nasionalis sayap kanan ekstrem. Pada tahun 1991, ia dan beberapa rekannya meninggalkan gerakan ini dan mendirikan partai politik baru, Partai Persatuan Besar, dengan ideologi paling Islamis. {cite:wikipedia-muhsin-yazicioglu-en}
 
-His party has been represented in the Parliament only via electoral coalitions with popular parties. At the 2002 legislative elections, the party won 1.1% of the popular vote and no seats; in the 2007 elections Muhsin Yazıcıoğlu was elected as an independent. {cite:wikipedia-muhsin-yazicioglu-en}
+Partainya hanya diwakili di parlemen melalui aliansi elektoral dengan partai rakyat: pada pemilihan legislatif 2002, partai ini memperoleh 1,1% suara dan tidak memenangkan kursi, dan pada pemilihan 2007, Muhsen Yazcioğlu memilih dirinya sebagai wakil independen. {cite:wikipedia-muhsin-yazicioglu-en}
 
-## Death in the helicopter crash
-Yazıcıoğlu died on 25 March 2009 in a helicopter crash described as suspicious, in the southern Turkish province of Kahramanmaraş, after a political rally there, on the way to the next rally in Yozgat, just four days before the local elections. The pilot and three other passengers also died in the accident. {cite:wikipedia-muhsin-yazicioglu-en}
+## Kematian dalam kecelakaan helikopter
+Yazcioglu meninggal pada 25 Maret 2009 dalam kecelakaan helikopter yang digambarkan mencurigakan di provinsi Kahramanmaraş di Turki selatan, setelah pertemuan politik di sana saat dalam perjalanan ke aksi unjuk rasa lain di Yozgat, hanya empat hari sebelum pemilihan lokal. Pilot dan tiga penumpang lainnya juga tewas dalam kecelakaan tersebut. {cite:wikipedia-muhsin-yazicioglu-en}
 
-After the crash, İsmail Güneş, who was one of the passengers, called the Turkish emergency service number 112 and was able to talk to the dispatcher clearly. Güneş made several calls to emergency services, but the helicopter wreck was not found in time. Later, the officials involved were investigated and charged with several crimes including negligence of duty, with the lack of and delayed response being blamed on the Gülen movement having infiltrated government institutions, as the article reports it. {cite:wikipedia-muhsin-yazicioglu-en}
+Seorang penumpang, İsmail Günç, menelepon nomor darurat Turki 112 setelah kecelakaan, berbicara dengan jelas kepada karyawan tersebut, dan beberapa kali menelepon layanan darurat, tetapi puing-puing helikopter tidak ditemukan tepat waktu. Ia kemudian menginterogasi pejabat terkait dan menuduh mereka dengan beberapa tuduhan, termasuk kelalaian dalam tugas dan mengaitkan keterlambatan respons dengan gerakan Gülen yang melanggar institusi negara, menurut artikel tersebut. {cite:wikipedia-muhsin-yazicioglu-en}
 
-Yazıcıoğlu received a state funeral to which most of the party leaders attended. Thousands of people joined his funeral ceremony in Kocatepe Mosque in Ankara. After his death, in the 2009 local elections the BBP's candidate was elected as the new mayor of Sivas. {cite:wikipedia-muhsin-yazicioglu-en}
+Pemakaman resmi untuk Liyazcioğlu diadakan yang dihadiri oleh sebagian besar pemimpin partai, dan ribuan orang menghadiri pemakamannya di Masjid Kocaetepe di Ankara. Setelah kematiannya, kandidat Partai Persatuan Agung terpilih sebagai walikota baru Sivas dalam pemilihan lokal 2009. {cite:wikipedia-muhsin-yazicioglu-en}
 
-## Positions and criticism
-This section should be read as a presentation of differing positions reported in the sources, not as the museum's verdict on them.
+## Posisi dan Kritik
+Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sumber, bukan sebagai penilaian oleh museum.
 
-The article describes him as the leader of a right-wing nationalist party with an Islamist ideology, formed out of the Grey Wolves and Nationalist Movement Party milieu, from which he split in order to build a more Islamist discourse. {cite:wikipedia-muhsin-yazicioglu-en} The largest controversy around his name concerns not his discourse but his death: the article calls the helicopter crash "suspicious", reports the investigations and charges against officials over the delayed rescue of the passengers, and reports the attribution of that delay to the Gülen movement's infiltration of state institutions as presented in the investigations, without the article settling the cause of the crash. {cite:wikipedia-muhsin-yazicioglu-en}
+Artikel tersebut menggambarkannya sebagai pemimpin partai nasionalis Islam sayap kanan yang muncul dari lingkungan Serigala Abu-abu dan Partai Gerakan Nasionalis, lalu memisahkan diri dari mereka untuk membangun wacana yang lebih Islamis. {cite:wikipedia-muhsin-yazicioglu-en} Kontroversi terbesar mengenai namanya bukan tentang pidatonya, melainkan tentang kematiannya: artikel tersebut menggambarkan kecelakaan helikopternya sebagai 'mencurigakan,' melaporkan penyelidikan dan dakwaan terhadap mereka yang bertanggung jawab atas keterlambatan penyelamatan penumpang, dan mengaitkan keterlambatan tersebut dengan infiltrasi Gülen ke institusi negara seperti yang dilaporkan dalam penyelidikan, tanpa mengonfirmasi penyebab kecelakaan. {cite:wikipedia-muhsin-yazicioglu-en}
 
-## Influence and audience
-The Great Unity Party he founded remained present in Turkish politics after his death, and his name stayed tied in Turkish public memory to the case of his death and to demands that its circumstances be uncovered, which kept the case alive in the media and in investigations for years. {cite:wikipedia-muhsin-yazicioglu-en}
+## Dampak dan Audiens
+Partai Persatuan Agung, yang ia dirikan, tetap hadir dalam politik Turki setelah kematiannya, dan namanya tetap terkait dalam ingatan publik Turki dengan kasus kematiannya serta seruan untuk mengungkap keadaannya, yang menjaga kasusnya tetap hidup di media dan penyelidikan selama bertahun-tahun. {cite:wikipedia-muhsin-yazicioglu-en}
 
-## References
-- The defined sources cited above, recorded in `data/source/`.
-- No Arabic Wikipedia article on Yazıcıoğlu exists as of the check date (24 October 2026); this record therefore rests on the English article and Wikidata.
-- Later translations and edits of this article require periodic review with clear update dates.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Tidak ada artikel tentang Yazcioglu di Wikipedia bahasa Arab pada tanggal verifikasi (24 Oktober 2026), sehingga catatan ini bergantung pada artikel bahasa Inggris dan Wikidata.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

@@ -2,21 +2,22 @@
 id: person/najm-al-din-akhundzada
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/najm-al-din-akhundzada.md}
 ---
 
-## Disciple of the Akhund of Swat
+## Murid Akhund Swat
 
-Najm al-Din Akhundzada — the Mulla of Hadda — came, by the account of Edwards' informants, from the Ghazni region, and reached the Akhund of Swat ('Abd al-Ghafur) at Saidu in Swat, becoming his disciple and performing the zikr, the spiritual exercises of the Sufi order.{cite:edwards-heroes-of-the-age-1996} The Akhund sent him to settle at Hadda, south of Jalalabad, to propagate Islam and tariqat, the Sufi path; there he built a mosque, where he taught, and a hospice that fed students and travellers.{cite:edwards-heroes-of-the-age-1996} A second, independent account records that the Akhund gave him permission to teach all four prominent Sufi schools from his seat at Hadda.{cite:tribal-analysis-center-mad-mullahs}
+Najm al-Din Akhundzada — seorang mullah Hadda — dari wilayah Ghazni menurut riwayat Edwards, tiba di Akhund Swat Abdul Ghafoor di Saidu, Suwat, dan menjadi muridnya serta melaksanakan dhikr, yaitu latihan spiritual tarekat Sufi.{cite:edwards-heroes-of-the-age-1996} Akhund mengirimnya untuk menetap di daerah ini, di selatan Jalalabad, guna menyebarkan Islam dan tarekat Sufi. Ia membangun masjid di sana tempat ia belajar dan sebuah khanqah yang memberi makan para pelajar dan pelancong.{cite:edwards-heroes-of-the-age-1996} Catatan independen kedua menyebutkan bahwa ulama tersebut memberinya wewenang untuk mengajar empat tarekat Sufi utama dari kediamannya di Huda.{cite:tribal-analysis-center-mad-mullahs}
 
-## The network from Hadda
+## Jaringan ini
 
-From Hadda his influence spread through a line of deputies and disciples among the frontier tribes — the Hazrat of Butkhak, his favoured deputy, and the Haji of Turangzai among them — until, in Edwards' phrase, he was tied by teacher and student to virtually every religious notable of the region.{cite:edwards-heroes-of-the-age-1996} The British watched him as 'the most influential of the mullah fraternity', and Amir 'Abd al-Rahman tried, and failed, to draw him into the state's service; the Mulla refused office and would not read the khutba in the Amir's name.{cite:edwards-heroes-of-the-age-1996}
+Dari sini, pengaruhnya meluas melalui serangkaian khalifah dan murid di antara suku-suku perbatasan — terutama Hazrat Butchak, penerus favoritnya, dan Haji Turingzi — hingga, menurut kata-kata Edwards, ia menjadi terkait dengan pengajaran dan pemuridan di hampir setiap aspek agama di wilayah tersebut.{cite:edwards-heroes-of-the-age-1996} Inggris memandangnya sebagai 'yang paling berpengaruh di kelompok para mullah,' dan Pangeran Abdul Rahman mencoba membujuknya untuk melayani negara tetapi gagal; para mullah menolak posisi tersebut dan menolak berbicara atas nama pangeran.{cite:edwards-heroes-of-the-age-1996}
 
-## 1897 and his death
+## Pada tahun 1897, ia meninggal dunia
 
-When the frontier rose in 1897, the call was issued in his name and the tribes moved through his network; British officers wrote of him that he had 'for years been spreading sedition and preaching a Jehad'.{cite:edwards-heroes-of-the-age-1996} The International Encyclopedia of the First World War names 'Najmuddin al-Din, known as the Hadda Mullah (?-1902)' among the most prominent of the frontier mullahs and calls him 'the famous anti-British Mullah' whose mantle others inherited.{cite:encyclopedia-1914-1918-afghanistan} Edwards, following the descendants of his disciples, gives his death as 1903 and describes him as an old man at his death; no source gives a year for his birth.{cite:edwards-heroes-of-the-age-1996}
+Ketika perbatasan memberontak pada tahun 1897, seruan itu dikeluarkan atas namanya dan suku-suku bergerak melalui jaringannya. Perwira Inggris menulis tentangnya bahwa dia "menghabiskan bertahun-tahun menyebarkan perselisihan dan menyerukan jihad."{cite:edwards-heroes-of-the-age-1996} Ensiklopedia Perang Dunia I Internasional menyebut Najm al-Din, yang dikenal sebagai Mulla Hadda (wafat 1902), sebagai salah satu Mullah paling menonjol di Perbatasan, menggambarkannya sebagai 'mullah anti-Inggris yang terkenal' yang jubahnya diwarisi oleh orang lain.{cite:encyclopedia-1914-1918-afghanistan} Adapun Edwards, mengikuti keturunan murid-muridnya, ia mengaitkan kematiannya pada tahun 1903 dan menggambarkannya sebagai penatua senior pada saat kematiannya; ia tidak memberikan sumber tahun kelahirannya.{cite:edwards-heroes-of-the-age-1996}
 
-## Identity and faith
+## Identitas dan doktrin
 
-His Sufi affiliation is attested personally, not only by office: Edwards recounts his discipleship, his performance of the order's zikr and his dispatch to Hadda to propagate tariqat, and the Tribal Analysis Center report independently records his authorisation to teach the four Sufi schools.{cite:edwards-heroes-of-the-age-1996}{cite:tribal-analysis-center-mad-mullahs} No single named order is attested for him personally, so his faith is recorded as sufi, without an order value.
+Afiliasi Sufinya diakui secara pribadi, bukan hanya dari posisi: Edwards menceritakan kedisiplinan dan kinerjanya dengan menyebutkan ordo tersebut dan mengirimkannya ke tempatnya untuk disebarkan, dan laporan Tribal Analysis Center secara independen menyebutkan izinnya untuk mengajar keempat tarekat Sufi.{cite:edwards-heroes-of-the-age-1996}{cite:tribal-analysis-center-mad-mullahs} Tidak ada satu pun ordo yang dinamai menurut namanya yang disahkan kepadanya, karena ia mencatat doktrin Sufinya tanpa adanya tarekat khusus yang memiliki nilai.

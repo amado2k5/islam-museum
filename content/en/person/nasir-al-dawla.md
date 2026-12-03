@@ -2,13 +2,14 @@
 id: person/nasir-al-dawla
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nasir-al-dawla.md}
 ---
 
 ## Overview
-al-Hasan ibn Abd Allah ibn Hamdan was given the title "Nasir al-Dawla" by the caliph when Ibn Ra'iq was killed by treachery at Tikrit in 330 AH, and he took his place {cite:tarikh-khulafa-minhaj-1434 p.609-610}.
+Khalifah Hasan bin Abdullah bin Hamdan diberi gelar "Nasir al-Dawla" ketika Ibn Ra'iq dibunuh karena pengkhianatan di Tikrit pada tahun 330 H, dan ia menggantikannya {cite:tarikh-khulafa-minhaj-1434 p.609-610}.
 
-## Confrontation with Tuzun
-He set out with a large army of Bedouins and Kurds to fight Tuzun, but he and al-Muttaqi were defeated and fled from Akbara to Mosul and then to Nasibin {cite:tarikh-khulafa-minhaj-1434 p.609-610}.
+## Pertarungan dengan Tuzun
+Ia berangkat dengan pasukan besar Bedouin dan Kurdi untuk melawan Tuzun, tetapi ia dan Al-Muttaqi dikalahkan dan melarikan diri dari Akbara ke Mosul lalu ke Nisibib {cite:tarikh-khulafa-minhaj-1434 p.609-610}.
 
-al-Mas'udi reports that al-Muttaqi and his brother Sayf al-Dawla corresponded with him to help him and rescue him from Tuzun's dominance, on condition that rule be delegated to them {cite:muruj-al-dhahab p.691-692}.
+Al-Mas'udi menyebutkan bahwa Al-Muttaqi dan saudaranya Sayf al-Dawla menghubunginya untuk membantu dan menyelamatkannya dari dominasi Tawzon, dengan syarat ia mendelegasikan kekuasaan kepada mereka {cite:muruj-al-dhahab p.691-692}.

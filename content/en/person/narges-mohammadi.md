@@ -2,20 +2,21 @@
 id: person/narges-mohammadi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/narges-mohammadi.md}
 ---
 
 ## Summary
 
-Narges Mohammadi (born 1972) is an Iranian human rights activist and Nobel Peace Prize laureate, awarded the 2023 prize while in prison 'for her fight against the oppression of women in Iran and her fight to promote human rights and freedom for all' {cite:wikipedia-narges-mohammadi-en} {cite:wikipedia-narges-mohammadi-ar}. Between 1998 and October 2023 she was arrested thirteen times and sentenced to a total of thirty-one years in prison and 154 lashes {cite:wikipedia-narges-mohammadi-en}.
+Narges Mohammadi (lahir 1972) adalah aktivis hak asasi manusia Iran dan peraih Hadiah Nobel Perdamaian. Ia menerima penghargaan tahun 2023 saat dipenjara "atas perjuangannya melawan penindasan perempuan di Iran dan perjuangannya untuk mempromosikan hak asasi manusia dan kebebasan untuk semua." {cite:wikipedia-narges-mohammadi-en} {cite:wikipedia-narges-mohammadi-ar}. Antara tahun 1998 dan Oktober 2023, ia ditangkap sebanyak tiga belas kali dan dijatuhi hukuman total tiga puluh satu tahun penjara serta 154 cambukan {cite:wikipedia-narges-mohammadi-en}.
 
 ## Life
 
-Mohammadi was born on 21 April 1972 in Zanjan to an Iranian Azerbaijani family and took a degree in applied physics at Qazvin International University, where she co-founded a student group that explored neo-Shariatism and advocated a secular democracy {cite:wikipedia-narges-mohammadi-en} {cite:wikipedia-narges-mohammadi-ar}. She began journalism in 1996, writing on women's and human rights, and joined the Defenders of Human Rights Center founded by Shirin Ebadi, becoming its deputy and head of its women's rights committee {cite:wikipedia-narges-mohammadi-en}.
+Mohammadi lahir pada 21 April 1972 di Zanjan dari keluarga Iran-Azerbaijan. Ia meraih gelar di bidang fisika terapan dari Universitas Internasional Qazvin, di mana ia berpartisipasi dalam pendirian kelompok mahasiswa yang meneliti Syariah baru dan menyerukan demokrasi sekuler {cite:wikipedia-narges-mohammadi-en} {cite:wikipedia-narges-mohammadi-ar}. Ia memulai karier jurnalisme pada tahun 1996 sebagai penulis tentang hak perempuan dan hak asasi manusia, dan bergabung dengan Center for Human Rights Defenders yang didirikan oleh Sherine Abadi, menjadi wakil dan ketua Komite Hak Perempuan di dalamnya {cite:wikipedia-narges-mohammadi-en}.
 
-## Work
+## Karya-karyanya
 
-Mohammadi founded the Women's Citizenship Center and the Legam campaign for step-by-step abolition of the death penalty, and documented the abuse of women prisoners in her 2022 book White Torture {cite:wikipedia-narges-mohammadi-en} {cite:wikipedia-narges-mohammadi-ar}. Repeatedly imprisoned in Evin Prison, she reported from inside on the condition of women detainees during the Mahsa Amini protests and has campaigned against solitary confinement and the mandatory hijab {cite:wikipedia-narges-mohammadi-en}. Her Nobel acceptance speech was read in Oslo by her twin children, Ali and Kiana Rahmani {cite:wikipedia-narges-mohammadi-en}. Her own religious positions have shifted and are contested in the sources, and no affiliation is settled for her in this record {cite:wikipedia-narges-mohammadi-en} {cite:wikipedia-narges-mohammadi-ar} {cite:wikidata-narges-mohammadi}.
+Mohammadi mendirikan Women's Citizenship Center dan kampanye "LEGAM" untuk penghapusan hukuman mati secara bertahap, mendokumentasikan perlakuan buruk terhadap narapidana perempuan dalam bukunya "White Torture" (2022). {cite:wikipedia-narges-mohammadi-en} {cite:wikipedia-narges-mohammadi-ar}. Dia berulang kali dipenjara di Penjara Evin, menulis di dalamnya tentang kondisi tahanan selama protes Mahsa Amini, dan memimpin kampanye menentang isolasi dan hijab wajib {cite:wikipedia-narges-mohammadi-en}. Surat penerimaannya untuk Hadiah Nobel di Oslo dibacakan atas namanya oleh kembarnya, Ali dan Kiana Rahmani {cite:wikipedia-narges-mohammadi-en}. Sikap religiusnya berubah sepanjang hidupnya, dan hal itu menjadi bahan perdebatan dalam sumber, sehingga afiliasinya tidak ditentukan dalam catatan ini. {cite:wikipedia-narges-mohammadi-en} {cite:wikipedia-narges-mohammadi-ar} {cite:wikidata-narges-mohammadi}.
 
 ## Sources
 
