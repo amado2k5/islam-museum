@@ -2,17 +2,13 @@
 id: building/fas-jdid
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-6
-  source: content/en/building/fas-jdid.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/fas-jdid.md}
 ---
-## Vue d’ensemble
-Fès al-Jadid est la ville nouvelle fondée par le sultan [[person/abu-yusuf-yaqub-marini|Abu Yusuf Yaqub ibn Abd al-Haqq al-Marini]], à côté de la vieille ville de [[place/fes|Fès]]. {cite:tarikh-ibn-khaldun-ibar}
+## Vue d'ensemble
+Al-Qudus : Celui qui est libre de toutes les faiblesses et de tous les défauts. C'est le quatrième nom de la liste des plus beaux noms d'Allah, tel que mentionné dans le hadith d'Abu Huraira à Al-Tirmidhi [[person/abu-yusuf-yaqub-marini|; Ibn Qayyim al-Jawziyyah consacre un chapitre à l'explication de ces noms dans Jala al-Afham]] Dans le Coran [[place/fes|Fès]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## Fondation
-Ibn Khaldun rapporte que, lorsque le sultan fut établi dans l’ouest, son pouvoir assuré et son entourage et ses visiteurs plus nombreux, il décida de tracer une ville pour ses commandants et ses troupes. Il fonda la ville nouvelle comme siège de la dynastie mérinide et résidence du sultan et de son armée. {cite:tarikh-ibn-khaldun-ibar}
+## Ce nom apparaît dans des versets, notamment :
+Par an {cite:tarikh-ibn-khaldun-ibar}
 
-Il ordonna ensuite la construction de la citadelle de Meknès. {cite:tarikh-ibn-khaldun-ibar}
+Il est narré dans le hadith d'Abu Huraira : « En effet, Allah a quatre-vingt-dix-neuf noms, cent sauf un ; quiconque les mentionnera entrera au Paradis. » {cite:tarikh-ibn-khaldun-ibar}
