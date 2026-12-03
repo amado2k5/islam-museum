@@ -2,24 +2,25 @@
 id: listing/kfh
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/listing/kfh.md}
 ---
 
-## Summary
-Kuwait Finance House (KFH, "Bayt al-Tamwil al-Kuwayti") is a Kuwaiti bank founded in 1977 as the first bank in Kuwait to operate according to Sharia rulings, and is listed on the Kuwait Stock Exchange. {cite:wikipedia-kuwait-finance-house-en} It is a major player in the international sukuk market, where its trading group's volume reached US$11.4 billion in 2016. {cite:wikipedia-kuwait-finance-house-en}
+## Ringkasan
+Kuwait Finance House ("KFH") adalah bank Kuwait yang didirikan pada tahun 1977 sebagai bank pertama di Kuwait yang beroperasi sesuai hukum Syariah Islam, dan bank ini terdaftar di Bursa Efek Kuwait. {cite:wikipedia-kuwait-finance-house-en} Perusahaan ini merupakan salah satu pemain utama di pasar sukuk internasional, dengan volume perdagangan grupnya mencapai 11,4 miliar dolar pada tahun 2016. {cite:wikipedia-kuwait-finance-house-en}
 
-## Founding
-A consortium of Kuwaiti merchants founded it in 1977; on its first day of operation, 31 August 1978, it received 170 applications to open accounts. {cite:wikipedia-kuwait-finance-house-en} It began in temporary premises on Ahmad al-Jaber Street, moved to the Emad Commercial Centre in 1983 and to its present headquarters on Abdullah al-Mubarak Street in 1986. {cite:wikipedia-kuwait-finance-house-en} By 1983 it was the only Islamic bank on The Banker's list of the top 100 Arab banks, and it was listed on the stock exchange in 1984. {cite:wikipedia-kuwait-finance-house-en}
+## Pendirian
+Perusahaan ini didirikan pada tahun 1977 oleh sekelompok pedagang Kuwait, dan pada hari kerja pertamanya, 31 Agustus 1978, menerima 170 permintaan untuk membuka rekening. {cite:wikipedia-kuwait-finance-house-en} Stasiun ini dimulai di lokasi sementara di Jalan Ahmed Al Jaber, kemudian pindah ke Kompleks Komersial Imad pada tahun 1983, dan kemudian ke lokasi saat ini di Jalan Abdullah Al Mubarak pada tahun 1986. {cite:wikipedia-kuwait-finance-house-en} Pada tahun 1983, bank ini menjadi satu-satunya bank Islam yang tercatat di antara 100 bank Arab terbesar oleh majalah The Banker dan tercatat di bursa saham pada tahun 1984. {cite:wikipedia-kuwait-finance-house-en}
 
-## Expansion
-Its Turkish subsidiary, Kuveyt Türk Participation Bank, was established by Turkish cabinet decree in 1989 and has branches in Germany. {cite:wikipedia-kuwait-finance-house-en} KFH Capital Investment Company followed in 1999, its first Bahrain branch in 2002, and in 2005 KFH Malaysia, the first Islamic bank licensed there under the 1983 Islamic Banking Act; at the end of 2024 the bank announced its withdrawal from Malaysia by the end of 2026. {cite:wikipedia-kuwait-finance-house-en} It entered the UAE in 2004 and Saudi Arabia in 2007 in wholesale banking, and holds 85% of the Commercial Islamic Bank of Iraq. {cite:wikipedia-kuwait-finance-house-en} In September 2022 it completed the acquisition of Bahrain's Ahli United Bank for BHD 4.1 billion, which brought it into Egypt. {cite:wikipedia-kuwait-finance-house-en}
+## Perluasan
+Pada tahun 1989, ia mendirikan cabang Turki miliknya, Kuwait Turk Partnership Bank, berdasarkan dekret Kabinet Turki, dan cabang tersebut memiliki cabang di Jerman. {cite:wikipedia-kuwait-finance-house-en} Pada tahun 1999, KFH Capital Investment Company didirikan, dan pada tahun 2002 membuka cabang pertamanya di Bahrain. Pada tahun 2005, KFH Malaysia didirikan, bank Islam pertama yang berlisensi di sana berdasarkan Undang-Undang Perbankan Islam tahun 1983. Bank ini mengumumkan penarikan diri dari Malaysia pada akhir tahun 2024 hingga akhir tahun 2026. {cite:wikipedia-kuwait-finance-house-en} Ia memasuki pasar UEA pada tahun 2004 dan pasar Saudi pada tahun 2007 di bidang layanan perbankan korporat, serta memiliki 85% saham di Iraqi Commercial Islamic Bank. {cite:wikipedia-kuwait-finance-house-en} Pada September 2022, perusahaan menyelesaikan akuisisi Ahli United Bank of Bahrain seharga 4,1 miliar dinar Bahrain, sehingga masuk ke pasar Mesir. {cite:wikipedia-kuwait-finance-house-en}
 
-## Ownership and figures
-After the merger the Kuwait Investment Authority holds 16.80% of its shares, the Public Institution for Social Security 9.19%, the Public Authority for Minors' Affairs 7.32% and the Kuwait Awqaf Public Foundation 5.09%. {cite:wikipedia-kuwait-finance-house-en} By its 2025 annual report it had 631 locations and about 17,500 employees, and total assets of KWD 42.7 billion. {cite:wikipedia-kuwait-finance-house-en}
+## Kepemilikan dan Jumlah
+Setelah penggabungan, Otoritas Investasi Publik Kuwait memiliki 16,80% sahamnya, Organisasi Umum Asuransi Sosial 9,19%, Otoritas Publik untuk Urusan Anak 7,32%, dan Sekretariat Jenderal Dana Abadi 5,09%. {cite:wikipedia-kuwait-finance-house-en} Menurut laporan tahunan tahun 2025, perusahaan ini memiliki 631 lokasi dan sekitar 17.500 karyawan, dengan aset sebesar 42,7 miliar dinar Kuwait. {cite:wikipedia-kuwait-finance-house-en}
 
-## Rankings and awards
-It was fifth on [[award/forbes-middle-east-lists|Forbes Middle East]]'s 30 Most Valuable Banks 2025 and ninth on its Top 100 Listed Companies 2025. {cite:wikipedia-kuwait-finance-house-en} {cite:forbes-middle-east-lists-2025} Its banking awards include Best Bank in Kuwait and Best Islamic Bank in Kuwait from EMEA Finance in 2015, and Best Islamic Financial Institution in the GCC from Global Finance in 2016. {cite:wikipedia-kuwait-finance-house-en}
+## Peringkat dan Penghargaan
+Peringkat kelima dalam daftar [[award/forbes-middle-east-lists|Forbes Timur Tengah]] Untuk 30 bank paling bernilai terbesar tahun 2025, dan kesembilan dalam daftar 100 perusahaan terdaftar terbesar. {cite:wikipedia-kuwait-finance-house-en} {cite:forbes-middle-east-lists-2025} Ia menerima penghargaan perbankan termasuk "Best Bank in Kuwait" dan "Best Islamic Bank in Kuwait" dari EMEA Finance pada 2015, serta "Best Islamic Financial Institution in the Gulf" dari Global Finance pada 2016. {cite:wikipedia-kuwait-finance-house-en}
 
-## References
-- English Wikipedia, "Kuwait Finance House", revision 1360362892. {cite:wikipedia-kuwait-finance-house-en}
-- Forbes Middle East, 2025 lists. {cite:forbes-middle-east-lists-2025}
+## Referensi
+- Wikipedia Bahasa Inggris, "Kuwait Finance House," ulasan 1360362892. {cite:wikipedia-kuwait-finance-house-en}
+- Forbes Middle East, daftar 2025. {cite:forbes-middle-east-lists-2025}

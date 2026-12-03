@@ -2,17 +2,18 @@
 id: object/suwar-hait-al-kaba
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/suwar-hait-al-kaba.md}
 ---
 ## Overview
-Al-Mas'udi mentions that the walls of the Kaba, when Quraysh built it before the Prophethood, bore many images painted in various pigments. {cite:muruj-al-dhahab p.570-571}
+Al-Mas'udi menyebutkan bahwa ketika tembok Ka'bah dibangun oleh Quraysh sebelum menjadi nabi, tembok-tembok tersebut memuat banyak gambar yang dilukis dengan berbagai warna. {cite:muruj-al-dhahab p.570-571}
 
-## What al-Mas'udi describes
-- An image of [[person/ibrahim|Ibrahim]] with the divining arrows in his hand.
-- Opposite it, an image of [[person/ismail|Ismail]] on a horse, conducting the people as they set out.
-- An image called "al-Faruq," standing over a company of people and apportioning among them.
-- About sixty further images of their descendants down to [[person/qusayy-ibn-kilab|Qusayy ibn Kilab]], each with the name of its owner, how he was worshipped, and what was known of his deeds.
+## Apa yang dijelaskan Al-Masoudi
+- Gambar [[person/ibrahim|Ibrahim]] Dengan panah ramalan di tangannya.
+- Di sisi seberang, sebuah gambar [[person/ismail|Ismail]] Dengan menunggang kuda, dia memimpin orang-orang saat mereka berjalan.
+- Sebuah gambar berjudul "The Difference" berdiri di atas sekelompok orang dan terbagi di antara mereka.
+- Sekitar enam puluh foto lagi dari cucu-cucu mereka bahkan [[person/qusayy-ibn-kilab|Qusai bin Kilab]] Masing-masing membawa nama pemiliknya, bagaimana ia beribadah, dan apa yang diketahui tentang tindakannya.
 
-When Quraysh completed the building, they put the images back and perfected their form and workmanship, according to al-Mas'udi. {cite:muruj-al-dhahab p.570-571}
+Ketika Quraysh menyelesaikan pembangunan, mereka merekonstruksi gambar-gambar tersebut dan menyempurnakan bentuk serta keahliannya, menurut Al-Mas'udi. {cite:muruj-al-dhahab p.570-571}
 
-This is a report that the source cited here alone carries. An additional source is needed.
+Ini adalah laporan yang hanya dibawakan oleh sumber yang disebutkan di sini. Sumber tambahan diperlukan.

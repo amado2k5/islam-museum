@@ -2,18 +2,19 @@
 id: building/semsi-pasha-mosque
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/semsi-pasha-mosque.md}
 ---
 
 ## Summary
-Şemsi Ahmet Pasha Camii is a small but exceptionally pretty mosque at the water's edge in Üsküdar where the Bosphorus meets the Marmara; Sinan built it for vezir Şemsi Ahmet Pasha in A.H. 988 (1580–1), as the historical inscription records {cite:freely-ottoman-architecture-2011 p.312}.
+Masjid Shamsi Ahmed Pasha adalah masjid kecil di tepi air di Üsküdar, tempat Sungai Bosphorus bermuara ke Marmara; masjid ini dibangun oleh Sinan untuk menteri Shamsi Ahmed Pasha pada tahun 988 H (1580-1581 M), dan prasasti sejarahnya juga tercatat. {cite:freely-ottoman-architecture-2011 p.312}.
 
-## Founder and building
-The founder was a man of great and various learning and a distinguished poet, descended from the Kızıl Ahmedoğulları who once ruled the Anatolian Black Sea coast; a favourite of Süleyman, Selim II and especially Murat III, he held the beylerbeyiliks of Syria, Anatolia and Rumelia in turn. The historian Ali relays his boast to his steward that he avenged his dynasty on the Ottoman house by tempting the sultan himself to sell favours for forty thousand ducats {cite:freely-ottoman-architecture-2011 p.312}. The mosque is of the simplest type — a square room under a dome on conch squinches — and a handsome green grille separates it from Şemsi's adjoining türbe on the east, which opens into the mosque like a funerary chapel, unique in Ottoman architecture {cite:freely-ottoman-architecture-2011 p.312-313}. The well-proportioned medrese wraps two sides of the courtyard, the third a decorative grilled wall opening onto the quay; the restored külliye now serves as a public library {cite:freely-ottoman-architecture-2011 p.313}.
+## Pendiri dan Pembangun
+Pendirinya adalah seorang cendekiawan ensiklopedis dan penyair terampil dari dinasti Kızılı Ahmet Oğlu, yang memerintah pesisir Anatolia Hitam, yang disukai oleh Suleiman dan Selim II, terutama Murad III. Ia memegang Pelarbilitas Levant, Anatolia, dan Rumeli; sejarawan Ali menceritakan bahwa ia mengatakan kepada pembantunya bahwa ia membalas keluarganya dari keluarga Ottoman dengan menggoda sultan menggunakan empat puluh ribu dukat untuk merusak raja {cite:freely-ottoman-architecture-2011 p.312}. Masjid ini tipe paling sederhana: sebuah ruang persegi yang ditutupi kubah dengan cangkang cangkang kerang alih-alih ceruk; dipisahkan oleh jendela hijau indah dari tanah matahari yang menempel di timur dan terbuka ke masjid sebagai kapel pemakaman — susunan unik dalam arsitektur Ottoman {cite:freely-ottoman-architecture-2011 p.312-313}. Sekolah yang proporsional ini melingkari dua sisi halaman masjid, dengan dinding ketiga yang memiliki jendela menghadap trotoar dan Bosphorus; perguruan tinggi direnovasi dan sekolah menjadi perpustakaan umum {cite:freely-ottoman-architecture-2011 p.313}.
 
 ## For young visitors
-A witty poet-minister had Sinan build him Üsküdar's smallest, prettiest mosque on the water — his tomb joined to it, looking in through a green window.
+Seorang penyair cerdas yang untuknya Sinan membangun masjid terkecil di Üsküdar di atas air — dan makamnya menempel pada masjidnya yang menghadap melalui jendela hijau.
 
 ## Curatorial notes
-- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 312–313 (Şemsi Ahmet Pasha Camii).
-- Existing stub (Goodwin-sourced); the read Freely source added.
+- المصدر المقروء: Freely, A History of Ottoman Architecture (2011)، ص312-313 (Şemsi Ahmet Pasha Camii).
+- Kartu yang sudah ada (Goodwin); menambahkan sumber Freile yang dapat dibaca.

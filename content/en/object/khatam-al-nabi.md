@@ -2,17 +2,18 @@
 id: object/khatam-al-nabi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/khatam-al-nabi.md}
 ---
 ## Overview
-A silver seal engraved "Muhammad, Messenger of God" in three lines: "Muhammad" on one line, "Messenger" on one, and "God" on one. [[person/muhammad|The Prophet]] had it made when he wanted to write to a group of non-Arabs, and he was told that they accept no letter that is not sealed. {cite:sahih-al-bukhari 5872}
+Sebuah lambang perak yang diukir dengan tulisan "Muhammad, Rasulullah Allah" dalam tiga baris: "Muhammad" pada satu baris, "Rasulul" pada satu baris, dan "Allah" pada satu baris. [[person/muhammad|Sang Nabi]] Dia menulis surat saat ingin menulis kepada sekelompok non-Arab, dan diberitahu bahwa mereka tidak akan menerima surat yang tidak disegel. {cite:sahih-al-bukhari 5872}
 
 ## Description
-The bezel of the ring was of it, and it faced the inside of his palm. {cite:sahih-al-bukhari 5870}
+Bingkai cincin itu ada di dalam, menghadap ke telapak tangannya. {cite:sahih-al-bukhari 5870}
 
-Ibn Umar relates that he first made a gold ring; when people made the same, he threw it away and said, "I will never wear it again," and then took silver. {cite:sahih-al-bukhari 5866}
+Ibn Umar menceritakan bahwa ia pertama kali membuat cincin emas; ketika orang membuatnya, ia membuangnya dan berkata, "Aku tidak akan pernah memakainya lagi," lalu mengambil perak itu. {cite:sahih-al-bukhari 5866}
 
-## After his death
-After him, [[person/abu-bakr|Abu Bakr]] wore it, then [[person/umar-ibn-al-khattab|Umar]], then [[person/uthman-ibn-affan|Uthman]], until it fell from Uthman into the well of Aris. {cite:sahih-al-bukhari 5866}
+## Setelah kematiannya
+Setelah itu, [[person/abu-bakr|Abu Bakr]] Dia memakainya saat itu. [[person/umar-ibn-al-khattab|usia]], jadi [[person/uthman-ibn-affan|Osman]], hingga ia jatuh dari Uthman ke dalam sumur Aris. {cite:sahih-al-bukhari 5866}
 
-Abu Bakr also sealed a letter to Bahrain with it when he succeeded to the caliphate. {cite:sahih-al-bukhari 3106}
+Abu Bakr juga menyegel surat kepada Bahrain ketika ia menjabat sebagai kekhalifahan. {cite:sahih-al-bukhari 3106}

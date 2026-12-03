@@ -2,13 +2,14 @@
 id: object/staff-of-abdullah-ibn-unays
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/staff-of-abdullah-ibn-unays.md}
 ---
 ## Overview
-A staff that the Prophet gave to [[person/abdullah-ibn-unays|Abd Allah ibn Unays]] at his home, after his return from the [[event/killing-of-khalid-ibn-sufyan-al-hudhali|killing of Khalid ibn Sufyan al-Hudhali]]. {cite:ibn-hisham-saqqa 4/268}
+Tongkat yang diberikan nabi kepada [[person/abdullah-ibn-unays|Abdullah bin Al-Anais]] di rumahnya, setelah kembali dari [[event/killing-of-khalid-ibn-sufyan-al-hudhali|Khalid bin Sufyan al-Hadali tewas]]. {cite:ibn-hisham-saqqa 4/268}
 
-## Its story
-The Prophet said to him: "Keep this staff with you." When people asked him about it, he returned to ask the Prophet, who said: "It is a sign between me and you on the Day of Resurrection; the fewest of people that day will be those who lean on staves." {cite:ibn-hisham-saqqa 4/268} Ibn Unays then attached it to his sword, and it stayed with him until he died. He then ordered it placed in his shroud, and the two were buried together. {cite:ibn-hisham-saqqa 4/268} Scholars explain "those who lean on staves" as those who rest on the makhasir, which are staves. {cite:ibn-hisham-saqqa 4/268}
+## Kisahnya
+Nabi berkata kepadanya: "Simpanlah tongkat ini bersamamu." Ketika orang-orang bertanya kepadanya, dia kembali untuk bertanya kepada Nabi, berkata: "Ini adalah tanda antara kamu dan aku pada Hari Penghakiman; dan yang paling kecil pada hari itu adalah mereka yang bersandar pada tongkat." {cite:ibn-hisham-saqqa 4/268} Kemudian Ibn 'Anis mengikatnya pada pedangnya dan tinggal bersamanya hingga ia meninggal. Kemudian ia memerintahkan agar ia dimasukkan ke dalam kain kafan dan mengubur keduanya bersama-sama. {cite:ibn-hisham-saqqa 4/268} Para ahli menjelaskan bahwa "mereka yang bergantung pada tongkat" adalah mereka yang beristirahat di atas makhsir, yaitu tongkat. {cite:ibn-hisham-saqqa 4/268}
 
-## Note
-The staff has no material trace. The entry preserves its story as Ibn Ishaq relates it.
+## Catatan
+Tongkat tidak memiliki tanda materi. Pintu masuk mempertahankan ceritanya seperti yang diceritakan oleh Ibn Ishaq.

@@ -2,46 +2,53 @@
 id: job/katib
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/job/katib.md}
 ---
-## Summary
-The katib was the chancery official who wrote, copied and kept letters, decrees, registers and accounts. The kinds multiplied with the chanceries: the scribe of letters (inshâ), the scribe of revenue, the scribe of the army, and the scribe of the judge. In the Ottoman state a katib rose from apprentice (shakird) to halife. {cite:tdv-katip}
+## Ringkasan
+Juru tulis adalah juru tulis para diwan yang menulis surat, dekrit, catatan, dan catatan serta menyimpannya. Jenis-jenisnya bervariasi tergantung jumlah diwan: juru tulis penciptaan (juru tulis surat), juru tulis keuangan, juru tulis prajurit, dan juru tulis hakim. Di negara Ottoman, juru tulis naik dari chakard menjadi khalifah. {cite:tdv-katip}
 
-## Origins
-The entry says that writing down the revelation was one of the main tasks of scribes in early Islam, and that the Prophet appointed scribes for his letters to rulers. Among them were Zayd ibn Thabit, who learned Syriac and Hebrew for the purpose, and Hudhayfa ibn al-Yaman, who was his secret scribe. The sources give between twenty-three and forty-two scribes. {cite:tdv-katip}
+## Aset
+Ensiklopedia menyebutkan bahwa menulis wahyu adalah salah satu karya terpenting dalam kitab ini pada masa awal Islam, dan bahwa Nabi menunjuk seorang juru taurat untuk surat-suratnya kepada para gubernur dan raja, termasuk Zayd ibn Thabit, yang mempelajari bahasa Suryani dan Ibrani untuk tujuan ini, serta Hudhayfah ibn al-Yaman, yang merupakan juru tulis rahasia. Nama-nama kitab-kitab tersebut disebutkan dalam berbagai angka antara dua puluh tiga hingga empat puluh dua. {cite:tdv-katip}
 
-Under the caliphs each had his own scribe. Abu Bakr sent Hudhayfa and Uthman ibn Hunayf as scribes for the land tax in Sawad. Umar set up the registers, and had some scribes record Muslims in the diwan by tribe. Under Uthman, people criticised the appointment of Marwan ibn al-Hakam as scribe. {cite:tdv-katip}
+Pada masa Khalifah yang Dibimbing dengan Benar, setiap khalifah memiliki juru tulisnya sendiri. Abu Bakr Hudhayfah ibn al-Yaman dan Uthman ibn Hunayf mengirim juru tulis untuk mencatat pajak di Al-Sawad. Umar mendirikan para diwan dan meminta beberapa juru tulis mendaftarkan Muslim di diwan sesuai suku. Selama masa pemerintahan Utsman, orang-orang mengkritik pengangkatan Marwan ibn al-Hakam sebagai juru tulis. {cite:tdv-katip}
 
-## The Umayyads
-Muawiya set up the chancery of letters (Diwan al-Rasail) as an institution, and its scribes were men of letters who knew the order of rank in the state. There were at least five kinds of scribe: letters, tax, army, security and the courts, and the scribes of letters were the most senior. Most came from the provinces where they served, but the Umayyads preferred their own kin. {cite:tdv-katip}
+## Umayyah
+Ensiklopedia menyatakan bahwa Muawiya mendirikan Diwan of Letters sebagai institusi, sehingga para penulis di sana menjadi tokoh sastra dan mereka yang akrab dengan urutan pangkat di negara bagian tersebut. Mereka termasuk dalam setidaknya lima kategori: koresponden, pembayar pajak, tentara, keamanan, dan yudikatif, dengan yang tertinggi adalah penulis surat. Sebagian besar berasal dari wilayah tersebut, tetapi Umayyah lebih memilih kerabat mereka. {cite:tdv-katip}
 
-Nasr ibn Asim led a committee of scribes that completed the vowelling and pointing of the Qur'an under Hajjaj. The Umayyad style was plain and official. In the Abbasid period rhymed prose entered it. {cite:tdv-katip}
+Nasr ibn Asim, bersama dengan komite para juru tulis, telah menyelesaikan koreksi Al-Qur'an dengan tanda diakritik selama era al-Hajjaj. Aksara Umayyah sederhana dan resmi, tetapi berubah selama era Abbasiyah dan memasukkan sajak. {cite:tdv-katip}
 
-## The Abbasids
-The Abbasids kept the Umayyad chanceries and added more. Scribes were classed by their work: tax, letters, judge, army, police and public order, and the stipends. In the early centuries scribes were paid monthly, from ten to forty dinars according to rank, and in the ninth century a scribe able to answer letters alone earned about forty dinars a month. Scribes formed a closed class that controlled administration, and they were tied to the vizierate. {cite:tdv-katip}
+## Abbasiyah
+Abbasiyah mewarisi biro-biro tersebut dan menambah biro-biro lainnya, sehingga para juru tulis diklasifikasikan berdasarkan tugas mereka: pajak, surat, hakim, tentara, polisi, dan bantuan. Pada abad-abad awal, penulis menerima gaji bulanan antara sepuluh hingga empat puluh dinar tergantung pada jabatannya. Pada abad kesembilan, mereka yang dapat merespons surat saja menerima sekitar empat puluh dinar per bulan. Para juru tulis adalah kelas tertutup, mengendalikan administrasi dan melampaui tentara, hijab, dan cendekiawan, serta mereka terhubung dengan kementerian. {cite:tdv-katip}
 
-Abd al-Hamid ibn Yahya, secretary to the Umayyad caliph Marwan II, wrote a treatise on the scribe's craft. Ibn Qutayba wrote *Adab al-katib* to prepare men for service. Manuals of chancery art and rhymed prose were many. {cite:tdv-katip}
+Abdul Hamid bin Yahya Al-Katib, juru tulis Marwan bin Muhammad, memiliki buku tentang seni menulis (Al-Risala ila al-Kitab). Ibn Qutaybah menulis "Adat Istib Penulis" untuk mempersiapkan mereka yang akan masuk ke dinas. Ada banyak buku tentang komposisi dan peniruan. {cite:tdv-katip}
 
-## Fatimids and Mamluks
-Fatimid scribes worked under the head of the chancery of composition (Diwan al-Insha), ranked below the viziers, and often held the vizierate when there was none. In the Mamluk state the scribes of the chancery were headed by the secretary of the sultan (katib al-sirr) from the fourteenth century, and they had a uniform or a mark of their rank. {cite:tdv-katip}
+## Fatimiyah dan Mamluk
+Juru tulis Fatimiyah bekerja di bawah pengawasan kepala biro konstruksi, dan pangkat mereka lebih tinggi daripada menteri, serta sering mengambil alih kementerian saat dia tidak ada. Pada era Mamluk, juru tulis memiliki pakaian atau tanda yang seragam yang menunjukkan status mereka, dan pada abad keempat belas, sekretaris menjadi kepala biro konstruksi. {cite:tdv-katip}
 
-## Turkish and Mongol states
-Turkish states used the terms *bitikçi* and *ılımga* for the scribes, and the Seljuks called the head of their scribes *melik al-kuttab*. The Mongols called the chief scribe *uluğ bitikçi*. Under the Safavids scribes held ranks according to their chancery. {cite:tdv-katip}
+## Negara-negara Turki dan Mongol
+Di negara-negara Turkik, ahli tulisan disebut Ptekci, Ilmaji, dan lainnya sesuai bahasa. Di negara Seljuk, juru tulis utama dalam Diwan al-Ishq disebut 'Raja Buku.' Di Kekaisaran Mongol, juru tulis utama adalah 'Ulugh Ptekci.' Di negara Safawi, juru tulis memiliki pangkat sesuai dengan diwan. {cite:tdv-katip}
 
-## The Ottoman scribes
-The earliest information on Ottoman scribes goes back to the reign of Orhan. The three main central offices were the imperial council, the treasury (defterdarlık) and the registry (defterhâne). From the first half of the seventeenth century the scribes of the treasury were called *halife*, and had an internal ladder: when the chief scribe died or left, the next was appointed. In the mid-seventeenth century a new bureaucracy formed at the Bab-i Ali, and the offices of the grand vizier's secretary and the chancery of letters came to employ many halifes. The janissaries, the sipahis, the shaykh al-islam and the kazasker each had their own scribes. {cite:tdv-katip}
+## Penulis Ottoman
+Ensiklopedia ini mencatat informasi pertama tentang kelompok penulis Ottoman pada masa Orhan. Tiga biro (Humayun Diwan, Daftdariya, dan Daftarkhana) merupakan pusat utama para penulis. Sejak paruh pertama abad ketujuh belas, penulis di Daftardarya disebut 'Khalifah' dan memiliki hierarki internal dari khalifah pertama hingga kedua dan ketiga. Ketika posisi juru tulis tertinggi kosong, khalifah berikutnya diangkat. {cite:tdv-katip}
 
-## Training and promotion
-Clever boys of about eight or ten were taken as apprentices (shakird) into an office, where a senior scribe taught them writing, composition, accounts and registers. An apprentice was not made to write until he could do so well, and he carried the registers and papers. When he could write, he was given a pen-name (mahlas) to use in what he wrote. Entry needed a recommendation from the head of the pen (kalem âmiri) or a senior official, or a petition. From the Tanzimat the schools of the Judicial Academy and the Literary Sciences replaced this training. {cite:tdv-katip}
+Pada pertengahan abad ketujuh belas, birokrasi baru dibentuk di Sublime Porte, sehingga kantor Kepemimpinan Utama dan Penulisan Korespondensi menjadi kantor tempat banyak khalifah bekerja. Janissari dan Qabi Sabha memiliki juru tulis yang bertanggung jawab atas pengangkatan, pemecatan, dan gaji, dan Sheikh al-Islam serta Kazasker juga memiliki diwan yang berisi juru tulis. {cite:tdv-katip}
 
-## Pay and income
-Scribes of the treasury and the imperial council usually held a timar of about 30,000 akçe. A fermán at the start of the seventeenth century set a ceiling of 40,000, and it was exceeded later. Paid scribes received a daily wage (ulufe) every three months, according to their service. They charged fees for papers (kalem harçları) to the parties, and the surplus went into a common fund (orta akçesi) shared among the staff. Some received a yearly salary (sâlyâne) of one to three thousand akçe. {cite:tdv-katip}
+## Pendidikan dan Pengembangan
+Anak-anak cerdas akan menerima Shakardin di diwan pada usia delapan atau sepuluh tahun, di mana mereka belajar menulis, menyusun, berhitung, dan menghafal buku catatan dari juru tulis dewasa. Seorang Shakard tidak ditugaskan menulis sampai ia menguasainya, dan ia akan membawa buku catatan serta transaksi. Jika ia menulis dengan baik, ia diberikan dedikasi (yang tulus) untuk digunakan dalam apa yang ia tulis. {cite:tdv-katip}
 
-## Hours and conduct
-Orders were repeated to stop lateness. In 1777 scribes were told to come at the first hour of the call to prayer and leave between half past ten and eleven. They were to wear the scribe's dress and headgear, so that clients could tell them apart. Abuses included forging papers and delaying business for money, and the punishments went from dismissal to exile and execution. {cite:tdv-katip}
+Masuk ke jabatan ini memerlukan rekomendasi dari Emir of the Pen atau pejabat senior, atau permintaan langsung melalui petisi. Sponsorship dari Emir of the Pen atau pejabat terkenal merupakan faktor yang sangat penting. {cite:tdv-katip}
+
+Dengan organisasi-organisasi tersebut, pembentukan buku dibiarkan di biro, dan Sekolah Pengetahuan Yudisial serta Sekolah Ilmu Sastra dibuka untuk melatih karyawan. {cite:tdv-katip}
+
+## Upah dan Pendapatan
+Penulis di jabatan dan diwan sering memimpin (Timar) sekitar tiga puluh ribu aqja, beberapa melalui para pemimpin. Pada awal abad ketujuh belas, sebuah dekret dikeluarkan yang menyatakan bahwa kepemimpinan penulis tidak boleh melebihi empat puluh ribu aqja, tetapi kemudian jauh melampaui itu. Para ahli tulis menerima 'uluffa' (gaji harian) setiap tiga bulan tergantung pada pelayanan mereka, mengumpulkan 'hak pena' (biaya kertas) dari para pedagang, dan surplus dikumpulkan di 'aqja tengah' untuk dibagikan kepada para pekerja. Beberapa dari mereka menerima 'salani' setiap tahun antara seribu hingga tiga ribu akja. {cite:tdv-katip}
+
+## Waktu dan Perilaku
+Perintah berulang kali dikeluarkan untuk mencegah penundaan. Pada tahun 1777, para juru tulis diperintahkan untuk datang pada pukul pertama saat panggilan salat dan pergi antara pukul sepuluh tiga puluh dan sebelas. Para pegawai hadir dengan pakaian rohaniwan (juru tulis dan qawooq) agar tidak menyamar sebagai pemegang transaksi. Di antara pelanggaran tersebut adalah pemalsuan dokumen dan penundaan transaksi sebagai imbalan uang, dengan sanksi mulai dari pemecatan hingga pengasingan dan eksekusi. {cite:tdv-katip}
 
 ## Not yet covered
-The sections on the place, tools, registers, gatherings and the image are not yet written. They need sources not read for this record. The scribes the entry names beyond the five recorded here are not yet recorded, because the museum does not yet have their person records.
+Bagian tentang tempat, alat, catatan, pertemuan, dan foto belum ditulis. Mereka membutuhkan sumber yang belum dibaca untuk catatan ini. Nama-nama sisa buku belum ditambahkan karena museum belum memiliki catatan orang untuk mereka.
 
-## References
-- TDV İslâm Ansiklopedisi, "KÂTİP", vol. 25: first part (Mustafa Sabri Küçükaşcı), pp. 49–52; Ottoman part (Erhan Afyoncu and Recep Ahıshalı), pp. 53–55. {cite:tdv-katip p.49-52}
+## Referensi
+- TDV İslâm Ansiklopedisi, "KÂTİP," Volume 25, Bagian Satu (Mustafa Sabri Koçokakçı) hlm. 49–52, dan Bagian Ottoman (Erhan Aviyüncu dan Recep Ahshalı) hlm. 53–55. {cite:tdv-katip p.49-52}

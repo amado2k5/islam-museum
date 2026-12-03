@@ -2,20 +2,15 @@
 id: building/rawda-citadel
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yeomans-islamic-cairo-2006, pp. 105, 118-119"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/rawda-citadel.md}
 ---
-## Overview
-Rawda Island had been a major military base since before the Muslim conquest, and Salah al-Din fortified it alongside the Citadel. {cite:yeomans-islamic-cairo-2006 p.105} Between 1239 and 1244 Sultan [[person/al-malik-al-salih-ayyub|al-Salih Najm al-Din Ayyub]] left the Citadel and built a new citadel on Rawda with a palace, a seat of government and barracks for a thousand Mamluks, who became known as the Bahriyya ("of the river") to distinguish them from the Burjiyya garrisoned in the Citadel. {cite:yeomans-islamic-cairo-2006 p.118}
+## Ringkasan
+Pulau Al-Rawda telah menjadi pangkalan militer utama sejak sebelum penaklukan Islam, dan Salah al-Din membangun benteng di sana di samping benteng. {cite:yeomans-islamic-cairo-2006 p.105} Lalu Sultan keluar [[person/al-malik-al-salih-ayyub|Al-Saleh Najm al-Din Ayyub]] Dari benteng gunung antara tahun 1239 dan 1244 M, sebuah benteng baru dibangun di Al-Rawda yang berisi sebuah istana, tempat pemerintahan, dan barak untuk seribu Mamluk, yang dikenal sebagai Bahri ('dari laut' yang berarti Nil), untuk membedakan mereka dari menara Almoravid di benteng. {cite:yeomans-islamic-cairo-2006 p.118}
 
-## The building
-Yeomans cites al-Maqrizi: al-Salih built sixty towers on its wall, planted trees inside and reused Pharaonic granite and marble columns for houses, palaces and a mosque. {cite:yeomans-islamic-cairo-2006 p.118} Ibn Sa'id, quoted by al-Maqrizi, described a throne room of gilt surfaces and ebony, camphor and veined marble without equal, and a fenced game park with meadows beyond leading to the Nile. {cite:yeomans-islamic-cairo-2006 p.118}
+## Konstruksi
+Yumanz mengutip Al-Maqrizi bahwa Al-Salih membangun enam puluh menara di dindingnya, menanam pohon di dalamnya, dan menggunakan kembali kolom Firaun yang terbuat dari granit dan marmer untuk membangun rumah, istana, dan masjid. {cite:yeomans-islamic-cairo-2006 p.118} Menurut al-Maqrizi, Ibn Sa'id menggambarkan sebuah aula takhta dengan atap berlapis emas, marmer ebony, kamper, dan mazja yang belum pernah terlihat sebelumnya, serta kandang berburu untuk sultan diikuti padang rumput yang mengarah ke Sungai Nil. {cite:yeomans-islamic-cairo-2006 p.118}
 
-## Why Rawda?
-Yeomans notes that the site was weaker for defence than the Citadel, so taste may have been the guide: space and gardens by the Nile on an island that had long been a promenade with pavilions; he also sees the sultan's choice to live beside his Mamluks as a sign of trust, a bond with far-reaching effects on Egyptian history. {cite:yeomans-islamic-cairo-2006 p.119}
+## Mengapa taman kanak-kanak?
+Youmans percaya situs ini lebih lemah secara defensif dibandingkan benteng; mungkin motif utamanya adalah luas dan taman di dekat Sungai Nil. Taman itu adalah taman dengan istana dan kubahnya selama berabad-abad; ia juga percaya bahwa kediaman Sultan di dekat Mamluknya adalah tanda kepercayaannya kepada mereka, sebuah hubungan yang memiliki dampak terdalam dalam sejarah Mesir. {cite:yeomans-islamic-cairo-2006 p.119}

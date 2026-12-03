@@ -2,17 +2,12 @@
 id: building/tomb-of-salim-chishti
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/brookes-gardens-of-paradise-1987, pp. 133-135"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/tomb-of-salim-chishti.md}
 ---
 ## Overview
-The tomb of Shaykh [[person/salim-chishti|Salim Chishti]] stands in the courtyard of the great mosque of [[place/fatehpur-sikri|Fatehpur Sikri]], the only marble building in Akbar's red sandstone palace city. [[person/jalal-al-din-akbar|Akbar]] had visited the shaykh at Sikri for his prayers for an heir, and his son Salim was born in 1569. {cite:brookes-gardens-of-paradise-1987 p.133} {cite:brookes-gardens-of-paradise-1987 p.134}
+Makam Sheikh [[person/salim-chishti|Salim Shshti]] Berdiri di halaman Masjid Agung [[place/fatehpur-sikri|Fatehpur Sekri]], satu-satunya bangunan marmer di kota Qasr Akbar Al-Ahmar yang dilapisi batu pasir. [[person/jalal-al-din-akbar|Terbesar]] Sheikh mengunjungi Sikri untuk berdoa agar seorang pewaris lahir, yang putranya Selim lahir pada tahun 1569. {cite:brookes-gardens-of-paradise-1987 p.133} {cite:brookes-gardens-of-paradise-1987 p.134}
 
 ## Description
-[[person/john-brookes|Brookes]] says the tomb was built for the shaykh by Shah Jahan, and calls it a small building of exquisite refinement, much of its design in the Indian tradition, contrasting with its surroundings in the middle of the court. A deserted ablution pool stands in the courtyard, and in the heat mats are laid for walking barefoot, since it is a holy place where shoes are removed: the stone paving of the court is hot while the marble stays cool. {cite:brookes-gardens-of-paradise-1987 p.134} {cite:brookes-gardens-of-paradise-1987 p.135}
+[[person/john-brookes|Brooks]] Ia mengatakan makam ini dibangun untuk Sheikh oleh Shah Jahan, menggambarkannya sebagai bangunan kecil yang elegan dengan banyak tradisi India dan kontras dengan sekitarnya di tengah halaman. Ada kolam putih yang ditinggalkan di halaman tersebut, dan di pemanas, tikar diletakkan untuk berjalan tanpa alas kaki, karena tempat ini adalah tempat suci untuk melepas sepatu: permukaan halaman batu panas sementara marmer tetap dingin. {cite:brookes-gardens-of-paradise-1987 p.134} {cite:brookes-gardens-of-paradise-1987 p.135}

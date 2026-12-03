@@ -2,36 +2,37 @@
 id: listing/islamqa
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/listing/islamqa.md}
 ---
 
-## Summary
-IslamQA (Islam Question & Answer, islamqa.info) is a website of fatwas and questions and answers, begun by [[person/muhammad-salih-al-munajjid|Muhammad Salih al-Munajjid]] in 1996 and still run under his general supervision. {cite:wikipedia-islamqa-en} {cite:wikipedia-islamqa-ar} It is counted among the first online fatwa services, and one writer suggests it may have been the very first. {cite:wikipedia-islamqa-en}
+## Ringkasan
+"Islam: Pertanyaan dan Jawaban" (islamqa.info) adalah situs web untuk fatwa, pertanyaan, dan jawaban, yang dimulai oleh [[person/muhammad-salih-al-munajjid|Mohammed Saleh Al-Munjid]] pada tahun 1996, dan ia masih bekerja di bawah pengawasan umumnya. {cite:wikipedia-islamqa-en} {cite:wikipedia-islamqa-ar} Layanan ini dianggap sebagai salah satu layanan fatwa daring paling awal, dan beberapa sarjana bahkan menyebutkan bahwa ini mungkin yang pertama. {cite:wikipedia-islamqa-en}
 
 ## What it is
-The site describes itself as an academic, educational and da'wa website whose vision is to be "an encyclopaedia about Islam", and it takes questions from Muslims and others on religious, psychological and social matters. {cite:islamqa-about-us} Its answers are published numbered and dated with a summary of the reply; the museum holds several of them, such as [[work/fatwa-islamqa-salawat-on-friday|its answer on invoking blessings on the Prophet on Friday]]. {cite:islamqa}
+Situs ini menggambarkan dirinya sebagai situs ilmiah, pendidikan, dan misilis, dengan visi menjadi "ensiklopedia tentang Islam," menerima pertanyaan dari Muslim dan lainnya mengenai masalah agama, psikologis, dan sosial. {cite:islamqa-about-us} Jawaban-jawaban tersebut dipublikasikan dengan nomor dan tanggal beserta ringkasan jawaban, dan museum menyimpan beberapa di antaranya, seperti [[work/fatwa-islamqa-salawat-on-friday|Jawabannya untuk berdoa kepada nabi pada hari Jumat]]. {cite:islamqa}
 
-## Beginnings
-The English and Arabic Wikipedia articles give 1996 as the start; the Wikidata item and the founding line of the Arabic infobox give 1997. The museum records both. {cite:wikipedia-islamqa-en} {cite:wikipedia-islamqa-ar} {cite:wikidata-islamqa} The site first ran at www.islam-qa.com, and its earliest capture in the Internet Archive is dated 19 January 1998, under the title "Islam Questions and Answers". {cite:wayback-islam-qa-com-1998} In the capture of 25 June 1998, dated on the page 30 Safar 1419, the site presents itself as answering questions from Muslims and non-Muslims, states that the answers are composed by al-Munajjid, and sorts the questions under creed, principles of jurisprudence, jurisprudence, da'wa, manners, character, history and the Prophet's biography, and upbringing. {cite:wayback-islam-qa-com-1998}
+## Asal Usul
+Wikipedia dalam bahasa Inggris dan Arab menyebutkan bahwa situs ini dimulai pada tahun 1996, menyebutkan elemen Wikidata dan garis pendiri dalam artikel Arab tahun 1997; museum mencatat kedua narasi tersebut. {cite:wikipedia-islamqa-en} {cite:wikipedia-islamqa-ar} {cite:wikidata-islamqa} Situs ini awalnya beroperasi di domain www.islam-qa.com, dan arsip tertua terdata tanggal 19 Januari 1998, berjudul "Pertanyaan dan Jawaban Islam." {cite:wayback-islam-qa-com-1998} Dalam klip tanggal 25 Juni 1998, bertanggal halaman 30 Safar 1419, situs ini mendefinisikan dirinya sebagai menjawab pertanyaan dari Muslim maupun non-Muslim, dengan jawaban yang ditulis oleh editor, dan pertanyaan-pertanyaan tersebut didistribusikan ke berbagai topik seperti kepercayaan, prinsip hukum, yurisprudensi, da'wah, sastra, etika, sejarah, biografi, dan pendidikan. {cite:wayback-islam-qa-com-1998}
 
-## Its method, as the site states it
-The site says it promotes the creed of Ahl al-Sunna wa-l-Jama'a and the way of the salaf, and that it seeks to base its answers on the Qur'an, the sound Sunna and the writings of scholars, including the imams of the four schools, and on the resolutions of fiqh councils. {cite:islamqa-about-us} The Arabic article adds that it also draws on the fatwas of Abd al-Aziz ibn Baz and Muhammad ibn Salih al-Uthaymin, the Permanent Committee for Fatwas and the resolutions of the Council of Senior Scholars in Saudi Arabia. {cite:wikipedia-islamqa-ar} The site states that every question and answer on it was prepared, revised or edited under al-Munajjid's supervision. {cite:wikipedia-islamqa-en}
+## Kurikulum seperti yang dijelaskan oleh situs web
+Situs web tersebut mengumumkan bahwa mereka menerbitkan kredo Ahl al-Sunnah wal-Jama'ah dan para pengikut para pendahulu yang benar, serta berusaha mendasarkan tanggapan pada Al-Quran, Sunnah yang otentik, dan pernyataan para ulama, termasuk imam dari empat madhhab, serta keputusan dewan yurisprudensi. {cite:islamqa-about-us} Artikel Arab tersebut menyebutkan bahwa ia juga bergantung pada fatwa Abdul Aziz bin Baz, Muhammad bin Salih al-Uthaymeen, Komite Tetap untuk Fatwa, dan keputusan Dewan Ulama Senior di Arab Saudi. {cite:wikipedia-islamqa-ar} Situs web menyatakan bahwa semua pertanyaan dan jawaban disiapkan, ditinjau, atau diedit di bawah pengawasan moderator. {cite:wikipedia-islamqa-en}
 
-## Languages
-The site appears in sixteen languages: Arabic (its original language), English, French, Turkish, Russian, Urdu, Persian, Chinese, Uyghur, Spanish, Tajik, Indonesian, Hindi, Bengali, German and Portuguese. {cite:wikipedia-islamqa-ar} The English article gives the same count and lists the fields it covers: the basic tenets of faith, manners and morals, Islamic history and Islamic politics. {cite:wikipedia-islamqa-en} It also has an app on Apple's App Store. {cite:wikidata-islamqa}
+## Bahasa
+Situs ini diterbitkan dalam enam belas bahasa: Arab (bahasa aslinya), Inggris, Prancis, Turki, Rusia, Urdu, Persia, Cina, Uyghur, Spanyol, Tajik, Indonesia, Hindi, Bengali, Jerman, dan Portugis. {cite:wikipedia-islamqa-ar} Artikel berbahasa Inggris tersebut menyebutkan isu yang sama dan menjelaskan bagian-bagian yang dicakupnya: dasar-dasar iman, etika dan etika, sejarah Islam, dan politik Syariah. {cite:wikipedia-islamqa-en} Ada aplikasi di Apple Store. {cite:wikidata-islamqa}
 
-## Reach
-The measurement service Similarweb estimated about 13.66 million visits in March 2021 and about 10.1 million in January 2022, when Islamweb was ahead at about 17.2 million. {cite:wikipedia-islamqa-en} The Arabic article reports about 19 million visits in October 2023 by Similarweb, with a global rank of 4,302. {cite:wikipedia-islamqa-ar} These are dated figures from one measuring service, not a count of readers. The site has Wikipedia articles in at least eleven languages, Hausa, Albanian and Ukrainian among them. {cite:wikidata-islamqa}
+## Distribusi
+SemilaWeb memperkirakan kunjungan situs sekitar 13,66 juta pada Maret 2021, dan sekitar 10,1 juta pada Januari 2022, ketika IslamWeb menyediakan sekitar 17,2 juta kunjungan. {cite:wikipedia-islamqa-en} Artikel berbahasa Arab tersebut mengutip sekitar 19 juta kunjungan Semilaweb pada Oktober 2023, menempatkannya di peringkat ke-4302 secara global. {cite:wikipedia-islamqa-ar} Ini adalah angka bertanggal dari satu layanan pengukuran, bukan hitungan pembaca. Situs ini memiliki artikel Wikipedia dalam setidaknya sebelas bahasa, termasuk Hausa, Albania, dan Ukraina. {cite:wikidata-islamqa}
 
-## The 2010 block in Saudi Arabia
-In August 2010 a Saudi royal decree reserved the issuing of public fatwas to the Council of Senior Scholars; restrictions of this kind had existed since 2005 but were seldom enforced. In September that year the site was blocked in the kingdom because it issued independent fatwas, as Al Arabiya reported. {cite:wikipedia-islamqa-en} Christopher Boucek of the Carnegie Endowment described the decree as the latest example of the state working to assert its primacy over the religious establishment. {cite:wikipedia-islamqa-en}
+## Pemblokiran di Arab Saudi pada 2010
+Pada Agustus 2010, sebuah dekret kerajaan Saudi dikeluarkan yang membatasi penerbitan fatwa umum kepada Dewan Cendekiawan Senior. Pembatasan semacam itu telah ada sejak 2005 tanpa penegakan ketat; pada September tahun yang sama, situs tersebut diblokir di dalam Kerajaan karena mengeluarkan fatwa independen, seperti yang dilaporkan oleh saluran Al Arabiya. {cite:wikipedia-islamqa-en} Peneliti Christopher Pushik di Carnegie Center melihat dekrit kerajaan sebagai contoh upaya negara untuk menegaskan kepemimpinannya atas institusi keagamaan. {cite:wikipedia-islamqa-en}
 
 ## Today
-The site is active at islamqa.info, and the Internet Archive holds more than 1,200 captures of its first domain between 1998 and 2026. {cite:wikidata-islamqa} {cite:wayback-islam-qa-com-1998}
+Situs ini aktif di domain islamqa.info, dan Internet Archive merekam lebih dari 1.200 snapshot dari domain pertamanya antara tahun 1998 dan 2026. {cite:wikidata-islamqa} {cite:wayback-islam-qa-com-1998}
 
-## References
-- English Wikipedia, "IslamQA.info", revision 1376128231. {cite:wikipedia-islamqa-en}
-- Arabic Wikipedia, «الإسلام سؤال وجواب», revision 76115119. {cite:wikipedia-islamqa-ar}
+## Referensi
+- Wikipedia bahasa Inggris, "IslamQA.info," ulasan 1376128231. {cite:wikipedia-islamqa-en}
+- Wikipedia Arab, "Islam: Pertanyaan dan Jawaban," ulasan 76115119. {cite:wikipedia-islamqa-ar}
 - Wikidata Q17006152. {cite:wikidata-islamqa}
-- "About Website", islamqa.info. {cite:islamqa-about-us}
-- Internet Archive captures of islam-qa.com, 1998. {cite:wayback-islam-qa-com-1998}
+- Halaman "Tentang Situs" di islamqa.info. {cite:islamqa-about-us}
+- Arsip internet dari situs web islam-qa.com tahun 1998. {cite:wayback-islam-qa-com-1998}

@@ -2,21 +2,22 @@
 id: award/order-of-the-republic-egypt
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/award/order-of-the-republic-egypt.md}
 ---
 
-# Order of the Republic (Egypt)
+# Ordo Republik (Mesir)
 
 ## Summary
 
-An Egyptian state order of the Republic, conferred in classes; its holders in the museum include the munshid Sayed al-Naqshabandi, posthumously (1989). {cite:wikipedia-order-of-the-republic-egypt-en} {cite:wikidata-order-of-the-republic-egypt}
+Medali Mesir Republik yang diberikan berlapis-lapis, dibawa oleh elegi Museum Sayyid Al-Naqshbandi setelah kematiannya (1989). {cite:wikipedia-order-of-the-republic-egypt-en} {cite:wikidata-order-of-the-republic-egypt}
 
 ## In the museum
 
-Its holders in the museum: [[person/sayed-al-naqshabandi|Sayed al-Naqshabandi]] (1989) {cite:wikipedia-sayed-al-naqshabandi-ar}.
+Di antara mereka yang membawanya di museum: [[person/sayed-al-naqshabandi|Sayyid al-Naqshbandi]] (1989) {cite:wikipedia-sayed-al-naqshabandi-ar}.
 
-## References
+## Referensi
 
-- English Wikipedia article, revision 1352052931. {cite:wikipedia-order-of-the-republic-egypt-en}
+- Artikel Wikipedia bahasa Inggris, revisi 1352052931. {cite:wikipedia-order-of-the-republic-egypt-en}
 
-- Wikidata item Q2054765. {cite:wikidata-order-of-the-republic-egypt}
+- Elemen Wikidata Q2054765. {cite:wikidata-order-of-the-republic-egypt}

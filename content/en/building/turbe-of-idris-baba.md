@@ -2,17 +2,12 @@
 id: building/turbe-of-idris-baba
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 120-121"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/turbe-of-idris-baba.md}
 ---
 ## Overview
-The tomb of İdris Baba stands outside the walls of Pécs in a small wood on Nyár Street north-west of the city, on the site of a former Muslim cemetery; it is octagonal, domed and of brick, one of the two Bektashi tombs surviving in Hungary along with that of [[person/gul-baba|Gül Baba]]. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121} The historian İbrahim Peçevi wrote of a conversation with İdris Baba in 1591, and Evliya Çelebi mentions him in his account of Pécs in 1663. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121}
+Makam Idris Baba terletak di luar tembok pantai di sebuah hutan kecil di Jalan Niyar barat laut kota, di lokasi bekas pemakaman Muslim; makam ini berbentuk segi delapan, berkubah dan terbuat dari bata, dan merupakan salah satu dari dua makam Bektashi yang tersisa di Hungaria bersama dengan sebuah makam [[person/gul-baba|Baba Raksasa]]. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121} Sejarawan Ibrahim Bečevi menulis tentang percakapan dengan Idris Baba pada tahun 1591, dan Evlie Ħelebi menyebutnya dalam novelnya tentang Peć pada tahun 1663. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121}
 
-## History
-After 1693 the tomb became a chapel, an apse being added in place of one of its windows; restored in the 1960s as a tomb, it is open to visitors, and the Gül Baba Museum holds a symbolic figure of İdris Baba. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121}
+## Sejarah
+Setelah tahun 1693, makam ini menjadi kapel, dan sebuah apse ditambahkan menggantikan salah satu jendelanya; makam ini dipugar pada tahun 1960-an sebagai makam, dibuka untuk pengunjung, dan Museum Gülbaba menyimpan sosok simbolis Idris Baba. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121}

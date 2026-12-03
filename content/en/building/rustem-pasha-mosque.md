@@ -2,17 +2,18 @@
 id: building/rustem-pasha-mosque
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/rustem-pasha-mosque.md}
 ---
 
-## Overview
-Rüstem Pasha Camii is among the most beautiful of Sinan's vezir mosques, standing in the old market quarter by the Golden Horn above the Galata Bridge; its charter of foundation records that it was built in AH 968 (1561), the year its founder died {cite:freely-ottoman-architecture-2011 p.285}.
+## Ringkasan
+Masjid Rustam Pasha adalah salah satu masjid terindah milik para menteri di Sinan; masjid ini berdiri di tengah kawasan pasar tua di sebelah Tanduk Emas di atas Jembatan Galata, dan akta penghormatannya tercatat pada tahun 968 H / 1561 M, tahun kematian pendirinya. {cite:freely-ottoman-architecture-2011 p.285}.
 
-## History
-Rüstem rose from governor of Diyarbakır to imperial son-in-law by marrying Mihrimah, daughter of Süleyman and Roxelana, in 1539, then served as grand vezir from 1544 to 1553 and again from 1555 to 1561, becoming the wealthiest and most powerful of the sultan's subjects {cite:freely-ottoman-architecture-2011 p.286}.
+## Sejarah
+Rustam naik dari gubernur Diyarbakir menjadi menantu sultan dengan menikahi mas kawinnya, putri Suleiman, dan rexlannya pada tahun 1539 M. Ia kemudian menjadi Grand Vizier dari tahun 1544 hingga 1553 dan dari 1555 hingga 1561 M. Selama periode itu, ia adalah subjek terkaya dan paling dihormati oleh Sultan {cite:freely-ottoman-architecture-2011 p.286}.
 
-## Architecture
-The mosque stands on a high terrace over vaulted shops whose rents maintain the foundation; stairs rise from the platform's corners to a spacious courtyard, and the mosque is preceded by a double porch — five domed bays then a low penthouse roof on a row of columns {cite:freely-ottoman-architecture-2011 p.286}. The prayer hall is an octagon inscribed in a rectangle: the dome rests on four semidomes set on the diagonals, with galleries on small marble columns to east and west {cite:freely-ottoman-architecture-2011 pp.286-287}.
+## Arsitektur
+Masjid ini berdiri di balkon tinggi di atas sekelompok toko berkubah, yang upahnya didasarkan pada dana abadi, dan tangga naik dari sudut platform menuju halaman yang luas; di depan masjid, terdapat arcade ganda: lima bagian berkubah, lalu atap miring rendah yang didukung oleh deretan kolom {cite:freely-ottoman-architecture-2011 p.286}. Denah aula berbentuk segi delapan di dalam persegi panjang: kubahnya memiliki empat setengah kubah di sisi diagonal, dan di sisi timur dan baratnya terdapat sayap di atas kolom marmer kecil {cite:freely-ottoman-architecture-2011 pp.286-287}.
 
-## Tilework
-The mosque is famous for the superb Iznik tiles that nearly cover its walls inside and on the porch façade, from the third and greatest period of the Iznik kilns (about 1555-1620); Arthur Lane counts it the first mosque where tile decoration is truly extensive, covering walls, columns, mihrab and mimber, its red reaching on some tiles a true scarlet {cite:freely-ottoman-architecture-2011 p.287}.
+## Keramik
+Masjid ini terkenal dengan tembikar Iznik yang unggul, yang hampir menutupi dindingnya di dalam dan di fasad portiko, salah satu fase terbesar dari tungku Iznik III (sekitar 1555-1620 M); Arthur Lane menganggapnya sebagai masjid pertama yang memiliki dekorasi keramik luas termasuk dinding, kolom, mihrab, dan mimbar, dengan warna merah yang pada beberapa bagian adalah merah murni {cite:freely-ottoman-architecture-2011 p.287}.
