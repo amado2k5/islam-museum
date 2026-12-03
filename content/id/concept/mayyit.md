@@ -2,8 +2,8 @@
 id: concept/mayyit
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/mayyit.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/mayyit.md}
 ---
 ## Definisi
 Dalam linguistik, 'meninggal' berarti 'yang telah meninggal,' dan 'mayt' serta 'mayt' memiliki makna yang sama. 'Al-mitt' dengan shadda adalah seseorang yang dianggap 'mati' dan bukan 'mayt'. Dalam terminologi, 'mayt' adalah orang yang telah meninggal, dan yang hidup yang ditandai dengan kehidupan adalah kebalikannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15380} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15381}
@@ -55,3 +55,6 @@ Syafi'i dan Hanbalis menyatakan bahwa jika ditemukan orang yang telah meninggal,
 
 ## Perjuangan antara yang mati dan yang hidup
 Para ahli hukum sepakat bahwa jika air milik salah satu dari mereka, maka ia lebih berhak mendapatkannya. Jika diperbolehkan, para Hanafi menentukan antara janabah (janab), yang baru diinovasi, dan yang telah meninggal. Dalam Miliki, almarhum lebih diutamakan daripada ulama hadis yang masih hidup, dan menurut syafi'i, yang telah meninggal lebih diutamakan jika air diperbolehkan karena itu adalah akhir dari penyucian. Dalam sebuah riwayat dari Ahmad, yang hidup lebih diutamakan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15392} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15393}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa di antara hak terbesar yang harus dipenuhi adalah hak mereka yang telah meninggal, dan di antara hak almarhum terhadap Muslim adalah pembacaan, pencucian, pembantaian, doa untuknya, pemakaman, ucapan belasungkawa, memenuhi kehendaknya, dan mengambil inisiatif untuk melunasi hutangnya. {cite:islamenc 114/22444}

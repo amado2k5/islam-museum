@@ -2,18 +2,18 @@
 id: concept/rakhama
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/rakhama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/rakhama.md}
 ---
 
 ## Organ kepala
-Kantong empedunya menetes minyak ungu di sisi yang berlawanan dengan migrain, menyebabkan sakit telinga, dan anak laki-laki bersin atau menetes di telinga mereka akibat apa yang disebut angin anak laki-laki {cite:canon-ibn-sina-print-v1 p.668}
+Tongkat ini direndam dengan minyak ungu di sisi berlawanan dari migrain dan sakit telinga, diberikan kepada anak-anak sebagai aroma dahak atau jatuh ke telinga mereka karena apa yang disebut aroma anak laki-laki {cite:canon-ibn-sina-print-v1 p.668}
 
 ## Organ mata
-Bilas kantong empedunya dengan air dingin untuk bagian putih mata {cite:canon-ibn-sina-print-v1 p.668}
+Kantong empedu digunakan sebagai eyeliner dengan air dingin untuk menutupi bagian putih mata. {cite:canon-ibn-sina-print-v1 p.668}
 
 ## toksin
-Ibn al-Batriq mengatakan bahwa kantong empedunya mengering dalam wadah kaca di tempat teduh dan diaplikasikan pada sisi sengatan ular. Penulis mengatakan ia tidak percaya hal ini, dan beberapa orang menyebutkan bahwa alat ini menguji racun kalajengking, ular, dan tawon, serta bermanfaat. Penulis menganggapnya sebagai lapisan {cite:canon-ibn-sina-print-v1 p.668}.
+Ibn al-Baptrug mengatakan bahwa kantong empedunya mengering dalam wadah kaca di tempat teduh dan digunakan seperti kohl di sisi sengatan ular. Penulis mengatakan bahwa kantong empedu tidak dikaitkan dengan itu; beberapa orang menyebutkan bahwa kantong empedu diuji pada racun kalajengking, ular, dan tawon serta bermanfaat, dan penulis percaya itu adalah diarenya. {cite:canon-ibn-sina-print-v1 p.668}
 
 ## Rahim, menstruasi, janin, dan bah (transfer berjudul, ditangguhkan atas penilaian pendiri)
-Dikatakan bahwa janinnya jatuh jika wanita menguap bersamanya {cite:canon-ibn-sina-print-v1 p.668}
+Dikatakan bahwa limbahnya, yang digunakan sebagai rekonstruksi, menyebabkan kehilangan janin {cite:canon-ibn-sina-print-v1 p.668}

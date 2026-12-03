@@ -2,8 +2,8 @@
 id: concept/niyaha-fiqh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/niyaha-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/niyaha-fiqh.md}
 ---
 ## Ringkasan
 Dalam bahasa tersebut, menangis berarti menangis keras seperti ratapan, dan para ahli hukum berbeda dalam definisinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16701}
@@ -30,3 +30,6 @@ Menurut mayoritas, imam harus menegur dan memberi ta'zir kepada pelayat itu, sem
 
 ## Ijarah dan Penghasilan
 Menyewa untuk melayangkan tidak sah, dan penghasilan dari itu dilarang menurut mayoritas. Hanafi mengizinkan sewa jika itu adat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16711}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu ratapan didefinisikan sebagai menangis dan meratap di saat bencana, bersama dengan ratapan, yaitu mencantumkan kebajikan almarhum, dan menganggapnya sebagai salah satu dosa besar serta tanda kesedihan dan ketidaksenangan atas perintah Tuhan. {cite:islamenc 114/22543}

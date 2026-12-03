@@ -2,24 +2,24 @@
 id: concept/mawz
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/mawz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/mawz.md}
 ---
 
 ## Alam dan Pilihan
-Tanaman ini terkenal dan memiliki daun panjang lebar yang menyerupai daun marzuan, tumbuh hanya di daerah panas {cite:canon-ibn-sina-print-v1 p.573}.
+Tanaman ini sudah terkenal; daunnya lebar, panjang, dan memanjang, seperti daun marzoa, dan hanya tumbuh di tanah hangat {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## Kata kerja dan Properti
-Makanan ini kurang nutrisi dan bersifat pencahar; konsumsi berlebihan menghasilkan dahak dan meningkatkan empedu serta dahak sesuai suasana hati {cite:canon-ibn-sina-print-v1 p.573}.
+Memberi makan sedikit dan rileks; energi berlebihan menyebabkan penyumbatan dan meningkatkan empedu serta lendir sesuai kebiasaan {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## Dada dan organ pernapasan
-Bermanfaat untuk tenggorokan dan dada yang terbakar {cite:canon-ibn-sina-print-v1 p.573}.
+Bermanfaat untuk membakar tenggorokan dan dada {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## Organ makanan
-Makanan ini berat di lambung, dan konsumsi berlebihan sangat berat. Setelah itu, seseorang harus mengonsumsi muarroor skinjibina dengan zoria dan anak-anak dengan madu {cite:canon-ibn-sina-print-v1 p.573}.
+Obat ini berat di perut, dan sebagian besar beban; mereka yang marah kemudian harus mengonsumsi biji oksimil dan madu untuk suasana hati dingin {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## Membahas Anggota
-Ginjal setuju dan diuretik {cite:canon-ibn-sina-print-v1 p.573}.
+Cocok untuk ginjal dan menyebabkan buang air kecil. {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## Rahim, menstruasi, dan paah (laporan berjudul yang ditangguhkan tentang putusan pendiri)
-Itu meningkatkan jumlah sperma dan mencocokkannya {cite:canon-ibn-sina-print-v1 p.573}.
+Meningkatkan jumlah sperma dan menyesuaikan {cite:canon-ibn-sina-print-v1 p.573}.
