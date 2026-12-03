@@ -2,11 +2,11 @@
 id: event/al-rashid-deposed-530
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/al-rashid-deposed-530.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/al-rashid-deposed-530.md}
 ---
 ## Özet
-530 Hicri yılında, Sultan Mes'ud ile Halife El-Reşid Billah arasında bir anlaşmazlık çıktı, bu yüzden birlikler toplandı ve halife Musul'a {cite:shadharat-dhahab p. 574} gitti.
+530 Hicri'de Sultan Mes'ud ile Halife el-Raşid Billah arasında bir çatışma çıktı. Kuvvetler toplandı ve halef Musul'a gitti {cite:shadharat-dhahab p. 574}.
 
-## Khul' ve Bağlılık
-Sultan Mes'ud Bağdat'a girdi ve halifelik evini kontrol altına aldı. Halifenin babasının soyundan gelen, Bağdat'tan ayrılıp sultanla savaşan kişinin tahttan çekildiği bildirildi. Fıkıhlar onu tahttan indirmek için fetva verdi, böylece Pazartesi günü, Zhu-Kı'dah'ın on altıncı günü, hükümdar ve hukukçuların kararıyla görevden alındı. Amcası el-Muktafi li-Amr Allah çağrıldı ve bir günde halifeliğe bağlılık yemini etti; halk buna şaşırdı {cite:shadharat-dhahab p. 574}.
+## İşten çıkarma ve sadakat
+Sultan Mes'ud Bağdat'a girdi ve halifelik sarayını ele geçirdi. Halife el-Müstarşid'in babasından bir belge getirdi; bu belgede, Bağdat'tan sultanla savaşmak için ayrılan kişi tahttan çekilmişti. Bazı hukukçular hükümler verdi ve Rashid, Zulü Kı'dah'ın 16'sı Pazartesi günü hakimin kararı ve hukukçuların görüşleriyle görevden alındı. Amcası el-Muktafi li Amr Allah aynı gün çağrıldı ve halifelik verildi, bu da halkı şaşırttı {cite:shadharat-dhahab p. 574}.

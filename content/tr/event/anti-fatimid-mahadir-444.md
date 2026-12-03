@@ -2,11 +2,12 @@
 id: event/anti-fatimid-mahadir-444
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/anti-fatimid-mahadir-444.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/anti-fatimid-mahadir-444.md}
 ---
-## Özet
-Dört yüz kırk dört yılında, Bağdat'taki Diwan'da Mısır'ın yazarı ve hikayelerinden bahseden bir kayıt yazdım; bu kayıt, iddia ettikleri soy ağaçlarını küçümsüyordu; bu, [[person/al-qadir-billah|402 yılında Bağdat kayıtlarında]] El-Kadir [[event/baghdad-manifesto-402|döneminde yaşananlara benziyordu]]. {cite:muntazam-ibn-al-jawzi j.8 p.496-497}
 
-## Öğretim Görevlisi
-Onlar, Allah'ın Elçisi Ali ve Fatıma ile bağlantılarını reddettiler; bunları Magi'nin Deisaniyya'sı ve Yahudilerin Kaddahiyya'sına atfettiler ve İslam dışında olduklarını iddia ettiler. Soyluların, hakimlerin, tanıkların ve âlimlerin soyları da bunu takip etti — Mağrip hükümdarının vaazı ilettiği Abbasi çağrısının yeniden canlandırılması bağlamında. {cite:muntazam-ibn-al-jawzi j.8 p.496-497}
+## Özet
+444 Hicri yılında, Bağdat Divanı'nda Mısır hükümdarının ve atalarının adı geçilmiş, bu da yaşananlardan sonra iddia ettikleri soy hakkında şüpheler uyandırmıştır. [[person/al-qadir-billah|El-Kadir]] içinde [[event/baghdad-manifesto-402|402 Hicri Yılı için Bağdat Bildirisi]]. {cite:muntazam-ibn-al-jawzi j.8 p.496-497}
+
+## Rekorlar
+Yöneticilerin Allah'ın Elçisi Ali ve Fatima ile bağlantısını reddettiler, bunları Magiler arasındaki Dishishiya'ya, Yahudiler arasında ise Kadahılara atfetti ve İslam'ı terk ettiklerini iddia ettiler. Soyluların, yargıçların, tanıkların ve alimlerin imzaları, Fas hükümdarının vaazı ilettiği Abbasiler çağrısını yeniden canlandırmak amacıyla bu kayıtlara alındı. {cite:muntazam-ibn-al-jawzi j.8 p.496-497}

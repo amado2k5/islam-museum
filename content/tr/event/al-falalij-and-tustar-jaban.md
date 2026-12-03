@@ -2,17 +2,17 @@
 id: event/al-falalij-and-tustar-jaban
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/al-falalij-and-tustar-jaban.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/al-falalij-and-tustar-jaban.md}
 ---
-## Özet
-Al-Baladhuri, Halid'in Banguia'dan gelirken Falalij'e geldiğini, ardından [[place/tustar|Mister'da Japonya'ya bir ordu]] gönderdiğini ve oradan kaçtığını anlatır. {cite:futuh-buldan-maarif-1407 p. 343-344}
+## Genel Bakış
+Al-Baldhouri, Halid'in Benqia'dan dönerken Al-Falaj'a geldiğini, ardından bir dağa ordu gönderdiğini anlatır [[place/tustar|tostar]], ve Jaban ondan kaçtı. {cite:futuh-buldan-maarif-1407 p. 343-344}
 
-## Falalij
-Halid el-Falalic, Banqia'dan ayrılmaya geldi; orada Arap olmayanların bir toplantısı vardı, bu yüzden dağıldılar ve herhangi bir komploya rastlanmadılar. Sonra El-Hirah'a döndü. {cite:futuh-buldan-maarif-1407 p. 343-344}
+## The Fleege
+Halid, Banqiyah'tan dönerken El-Fellec'e ulaştı. Bir Persler toplandı ama dağıldılar ve direnişle karşılaşmadı. Sonra El-Hirah'a döndü. {cite:futuh-buldan-maarif-1407 p. 343-344}
 
-## Japonya Bay
-Halid'e, [[person/jaban|Jaban]]'ın Mister'da büyük bir toplantıda olduğu bildirildi. Banu Tamim'den Al-Muthanna [[person/al-muthanna-ibn-haritha|ibn Haritha]] al-Shaybani ve [[person/hanzala-al-katib|Hanzala ibn al-Rabi']] al-Asadi, aynı zamanda Hanzala katip olarak da bilinir, ona bir mesaj gönderdiler. Onlar ona ulaştığında kaçtı. {cite:futuh-buldan-maarif-1407 p. 343-344}
+## Japonya Tostar'da
+Khaled'e şu haber ulaştı ki, [[person/jaban|Japonya]] Tostar'da harika bir ev sahibiyle birlikteydi. Gönderildi [[person/al-muthanna-ibn-haritha|Al-Muthanna bin Harthi]] El-Şaibani ve [[person/hanzala-al-katib|Hanzala bin Al-Rabi]] Al-Asadi, Hanzala Al-Katib olarak bilinen Banu Tamim'dendir. Ona ulaştıklarında kaçtı. {cite:futuh-buldan-maarif-1407 p. 343-344}
 
 ## Notlar
-Veriler, olayın yaklaşık 12 Hicri yılında Halid'in yolunda gerçekleştiğini belirtir ve tarih türetilip ek bir kaynak gerektirir.
+Veriler olayı Halid'in yürüyüşüne, yaklaşık 12 Hicri yılına yerleştiriyor. Tarih türetiliyor ve ek bir kaynak gerektiriyor.

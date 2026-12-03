@@ -2,8 +2,8 @@
 id: event/abd-al-salam-books-burned-603
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/abd-al-salam-books-burned-603.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/abd-al-salam-books-burned-603.md}
 ---
 ## Özet
 603 Hicri yılında, Halife Rukni Abd al-Salam ibn Şeyh Abd al-Kadir al-Jili tutuklandı, kitapları yakıldı ve yozlaşması kınandı. Kendisi de İbn al-Jawzi'ye karşı komplo kurdu, ta ki başı belaya girene kadar.

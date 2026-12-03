@@ -2,17 +2,17 @@
 id: event/aqtay-murder-652
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/aqtay-murder-652.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/aqtay-murder-652.md}
 ---
-## Özet
-Şaban 652 Hicri'de, Prens Faris al-Din Aktay el-Turki el-Salihi el-Necmi öldürüldü. {cite:shadharat-dhahab p.263}
+## Genel Bakış
+Şaban 652 Hicri'de, Türk Salih Najmi Prens Faris al-Din al-Aqtay öldürüldü. {cite:shadharat-dhahab p.263}
 
-## Biyografisi, parçaların olduğu gibi
-İbn el-İmad onu cesur ve cömert olarak tanımladı. El-Salih onu bin dinara satın aldı. Sultanlık, yoldaşı Kral el-Muizz Aktay'a geldiğinde, İbn el-İmad'ın dediği gibi, aşağılanmış ve kibirliydi, kralın arabasında sürüyordu. Hama hükümdarının kızıyla evlendi ve düğünü yapmak için dağ kalesini tutmasını el-Muizz'den istedi. {cite:shadharat-dhahab p.263}
+## Şair olarak kariyeri şöyle anlatır
+İbn el-İmad onu cesur ve cömert olarak tanımlar. El-Salih onu bin dinara satın aldı. Güç yoldaşı Kral el-Muizz'e geçtiğinde, İbn el-İmad'ın dediği gibi, el-Aktay, kral gibi at sürerek başkalarını aşağılamak ve zorbalık yapmak için sınırlarını aşağıladı. Hama efendisinin kızıyla evlendi ve düğününü dağ kalesinde (Kahire Kalesi) yapmasını istedi. {cite:shadharat-dhahab p.263}
 
-## Onun Cinayeti
-Al-Mu'izz ve eşi Shajar al-Durr ona karşı çıktı, öldürülmesini ayarladılar ve kalenin kapıları kapatıldı. Yedi yüz kişilik Memlükleri kaleyi kuşattı, o da başını onlara attı ve onlar dağıldı. {cite:shadharat-dhahab p.263}
+## Cinayet
+Al-Mu'izz ve eşi Shajar al-Daur onu öldürmeyi kabul etti, meseleyi ayarladı ve kalenin kapılarını kapattı. Yedi yüz kişilik Memlükler dışarı çıktı ve kaleyi kuşattı. Başını onlara attı ve onlar dağıldı. {cite:shadharat-dhahab p.263}
 
 ## Not
-Haberler tek bir kaynaktan geliyor. Ek bir kaynağa ihtiyaç var.
+Rapor tek bir kaynağa dayanmaktadır. Ek bir kaynağa ihtiyaç vardır.

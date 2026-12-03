@@ -2,11 +2,11 @@
 id: concept/zij-sabi-the-stars-place-on-the-ecliptic-opposite-sides
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-the-stars-place-on-the-ecliptic-opposite-sides.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/zij-sabi-the-stars-place-on-the-ecliptic-opposite-sides.md}
 ---
 ## Özet
-Eğer gezegenin gün ortalamasından uzaklığı ile gökyüzünde merkezlenen kısmın eğimi iki farklı yöndeyse, bu iki farklı yönde yapılır, böylece toplamları ayarlanmış boyut olur. Sonra ipler vurulur ve ayarlanmış eğim ile ortaya çıkan eğimi oluşturan başka bir sırayla bölünür, gezegenin farkı kaldırılana kadar. Daha sonra, ilk diyagramda olduğu gibi, gezegenin bulunduğu burç kısmını belirlemek için kullanılır. {cite:zij-sabi-nallino-byblion p.60}.
+Yıldızın ekvatordan uzaklığı ile bittiği kısım iki farklı yönde sapırsa, yöntem bunları toplamaktır ve toplam düzeltilmiş mesafe olur; ardından ipler çarpılır ve başka bir sırayla bölünerek düzeltilmiş eğim ve devamı elde edilir, yıldızın farkı ortaya çıkana kadar, ardından yıldızın bulunduğu burç çemberinin hangi kısmını belirlemek için ilk prosedür uygulanır. {cite:zij-sabi-nallino-byblion p.60}.
 
-## Kısaltma
-Bu özet, eserin yapısını belirtmek için yeterlidir çünkü dizi dizisi uzundur ve bazılarında tarama hatası vardır; kesin ifadesini isteyen herkes Zij metnine başvurabilir. {cite:zij-sabi-nallino-byblion p.60}.
+## Kısa Hesap
+Bu özet sadece eserin yapısını verir, çünkü dize dizisi uzundur ve taranırken bir kısmı bozulur; tam formülünü isteyen herkes zij metnine gitmelidir. {cite:zij-sabi-nallino-byblion p.60}.

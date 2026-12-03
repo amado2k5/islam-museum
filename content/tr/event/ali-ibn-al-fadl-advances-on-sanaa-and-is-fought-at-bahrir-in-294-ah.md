@@ -2,12 +2,12 @@
 id: event/ali-ibn-al-fadl-advances-on-sanaa-and-is-fought-at-bahrir-in-294-ah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/ali-ibn-al-fadl-advances-on-sanaa-and-is-fought-at-bahrir-in-294-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/ali-ibn-al-fadl-advances-on-sanaa-and-is-fought-at-bahrir-in-294-ah.md}
 ---
 
-## Özet
-İbn el-Fadl, 294 Hicri yılının sonunda Cumada'nın sonunda El-Mudhihira'dan Sana'a'ya doğru yükselir; burada As'ad ve yoldaşları Bahrir'de onunla savaşır, yaklaşık altmış yoldaşını öldürür, ardından ordusu ve Sana'a hakkında haberlerde bulunanlara geri döner.
+## Genel Bakış
+Ali bin el-Fadl, Cumada'nın sonunda El-Mutadhayrah'dan Sana'a'ya doğru yola çıktı, Bahrir'e ulaştı ve Asad ile adamları tarafından savaşıldı; yaklaşık altmış adamı öldürüldü. Sonra Jarrah ve adamları ona karşı Sana'a doğru ilerledi.
 
 ## Detaylar
-Sonra İbn al-Fadl, Cumada'nın sonunda El-Mudahhirah'tan yükseldi ve Bahreyn'e kadar Sana'a'ya doğru yürüdü. As'ad ve yoldaşları onunla savaşmak için dışarı çıktı, yaklaşık altmış yoldaşını öldürdü ve Cerrah ile yoldaşlarını Sana'a'ya geciktirdi.
+Kitap, Ali ibn al-Fadl'ın Jumada'nın sonunda Al-Madhiyya'dan yola çıkıp Bahrir'e ulaştığını söyler. Asad ve adamları ona gidip onunla savaştı ve yaklaşık altmış adamını öldürdü. Sonra Jarrah ve adamları onu Sana'a'ya itti. Kitapta kasıtlı cansız bir nesneden bahsedilmez. Burada yerin adı Bahir olarak okunur ve cevap fiili kısaltılır.

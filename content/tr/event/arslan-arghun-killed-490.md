@@ -2,11 +2,11 @@
 id: event/arslan-arghun-killed-490
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/arslan-arghun-killed-490.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/arslan-arghun-killed-490.md}
 ---
 ## Özet
-Dört yüz doksan yılında, Marv, Balkh, Nişapur ve Termez'in hükümdarı Arslan Arghun bin Sultan Alp Arslan, hizmetkârı tarafından Damghan'da öldürüldü {cite:shadharat-dhahab p. 394}.
+490 Hicri yılında, Sultan Alp Arslan'ın oğlu ve Merv, Balkh, Nashapur ve Ramz valisi Arslan Argun, Damghan'da kölelerinden biri tarafından öldürüldü {cite:shadharat-dhahab p. 394}.
 
 ## Sonuçlar
-Barkiyaruq, kardeşi Sanjar ile birlikte orduyu amcasına karşı savaşmak üzere hazırlamıştı, ancak öldürüldüğü söylendi. Barkiyaruq, savaşmadan Nişapur ve Balkh'a teslim oldu ve Semerkand'da ona evlenme teklif etti. Sanjar'ı Horasan'ın vali yardımcısı olarak atadı ve Serçuklu Prens Mihail'in özgür hizmetkârı Muhammed ibn Anştkin'i {cite:shadharat-dhahab p. 394-395} Harezmşah olarak atadı.
+Barkiyaruk, kardeşi Sanjar'ın komutasındaki bir orduyu amcalarıyla savaştırmak üzere gönderdi. Cinayet haberi onlara ulaştığında, Barkiyarq Nişapur ve Balkh'ı savaşmadan ele geçirdi ve Semerkand'da ona bir vaaz verdi. Sanjar, Horasan'ın sorumluluğunda kaldı. Selçuklu Prens Mihail'in kurtarıcısı Muhammed ibn Anuştakin Horazm'a atandı ve Hwarazmşah unvanı verildi {cite:shadharat-dhahab p. 394-395}.
