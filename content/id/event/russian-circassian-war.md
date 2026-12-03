@@ -1,0 +1,19 @@
+---
+id: event/russian-circassian-war
+lang: id
+source_lang: ar
+translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-12-03, source: content/ar/event/russian-circassian-war.md}
+---
+## Ringkasan
+Entri untuk “ÇERKEZLER” dalam Ensiklopedia Islam Turki (TDV) adalah entri tentang orang-orang Sirkasia, bukan tentang perang tertentu. {cite:tdv-cerkezler web entry} Buku ini membahas tentang perang Kaukasus dan Rusia (1763-1864) dan pemindahan penduduk Sirkasia ke wilayah [[place/ottoman-empire|Kekaisaran Ottoman]]. {cite:tdv-cerkezler web entry} Orang-orang Sirkasia menyebut diri mereka Adyghe. {cite:tdv-cerkezler web entry}
+
+## Berita
+Pendahuluan tersebut menyatakan bahwa sebelum perang Kaukasus dan Rusia, orang Sirkasia tinggal di wilayah seluas lebih dari 100.000 kilometer persegi, yang merupakan seperempat dari [[place/caucasus|Kaukasus]], dari Laut Hitam hingga Sungai Sunzha, dan dari Azov hingga Pegunungan Kaukasus. {cite:tdv-cerkezler web entry} Bangsa Rusia membangun benteng Mozdok pada tahun 1763 meskipun mendapat keberatan dari negara Ottoman dan para pangeran. {cite:tdv-cerkezler web entry} Setelah perang tahun 1828-1829, negara Ottoman, berdasarkan Perjanjian Adrianople, melepaskan haknya atas orang-orang Sirkasia demi kepentingan [[polity/russian-empire|Kekaisaran Rusia]]. {cite:tdv-cerkezler web entry} Dalam upaya untuk memutus hubungan orang Sirkasia dengan dunia luar melalui Laut Hitam, Rusia merebut pelabuhan Sochi dan Tuapse pada tahun 1838. {cite:tdv-cerkezler web entry}
+
+Setelah [[person/imam-shamil|Imam Shamil]] menyerah pada tahun 1859, orang-orang Sirkasia terus berjuang, dan kemudian setelah pertemuan mereka di Sochi pada tanggal 13 Juni 1861, mereka meminta bantuan dari Kekaisaran Ottoman, Inggris, dan Prancis. {cite:tdv-cerkezler web entry} Rusia menduduki wilayah Abze, Shapsug, dan Ubykh pada tahun 1861-1864. {cite:tdv-cerkezler web entry} Orang-orang diberitahu bahwa jika mereka tidak menetap dalam waktu satu bulan di tempat-tempat tertentu di Sungai Kuban atau bermigrasi ke wilayah Ottoman, mereka akan ditawan sebagai tawanan perang ke Rusia. {cite:tdv-cerkezler web entry}
+
+Pendahuluan tersebut menyatakan bahwa Rusia merencanakan deportasi sejak tahun 1857, dan secara resmi menyetujuinya pada tahun 1861 oleh Komisi Kaukasus dan dengan persetujuan Tsar, dan bahwa banyak peneliti menganggapnya sebagai pembersihan etnis pertama dalam sejarah modern. {cite:tdv-cerkezler web entry} Jumlah orang yang diusir atau bermigrasi ke wilayah Ottoman antara tahun 1858 dan 1878 diperkirakan antara 1.200.000 dan 1.500.000 jiwa. {cite:tdv-cerkezler web entry} Orang-orang Sirkasia dimukimkan di [[place/istanbul|Istanbul]], Rumelia, Anatolia dan Suriah, dan kemudian mereka yang terpaksa meninggalkan Rumelia bersama Muslim lainnya setelah Perjanjian Berlin (1878) dikirim ke Anatolia, Suriah dan Irak. {cite:tdv-cerkezler web entry} Migrasi dari Kaukasus berlanjut hingga dekade kedua abad kedua puluh. {cite:tdv-cerkezler web entry}
+
+## Apa yang disebutkan dan tidak disebutkan dalam pendahuluan
+Entri ini tidak menceritakan satu kampanye atau pertempuran yang menentukan, tetapi memberikan rentang waktu (1763-1864) dan tanggal-tanggal di atas. {cite:tdv-cerkezler web entry} Laporan tersebut tidak menyebutkan jumlah korban jiwa atau jumlah pasukan, dan angka utamanya adalah luas wilayah dan jumlah pengungsi. {cite:tdv-cerkezler web entry} Dia menyebut pengusiran sebagai “sürgün”, yang berarti pengasingan dan pembuangan, dan mengaitkan deskripsi “pembersihan etnis pertama” kepada banyak peneliti, bukan kepada dirinya sendiri. {cite:tdv-cerkezler web entry}
