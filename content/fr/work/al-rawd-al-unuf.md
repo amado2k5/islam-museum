@@ -2,27 +2,27 @@
 id: work/al-rawd-al-unuf
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/al-rawd-al-unuf.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/al-rawd-al-unuf.md}
 ---
-## Vue d'ensemble
-*Al-Rawd al-Unuf fi Sharh al-Sira al-Nabawiyya* (« La prairie inexplorée : commentaire de la biographie prophétique ») est le commentaire d' [[person/al-suhayli|Abu al-Qasim 'Abd al-Rahman ibn 'Abd Allah al-Suhayli]] (mort en 581 H) sur [[work/sira-ibn-ishaq-ibn-hisham|la Sira d'Ibn Hisham]]. {cite:rawd-unuf-wakil-v6 p. 5} {cite:shadharat-dhahab p.751} Ibn al-'Imad cite parmi les autres œuvres de cet auteur son livre sur les personnages non nommés du Coran et *Nata'ij al-Nazar*. {cite:shadharat-dhahab p.751}
+## Résumé
+Penjelasan « Al-Rawd Al-Anf fi Sharh al-Sirah al-Nabawiyya » [[person/al-suhayli|Abu al-Qasim Abd al-Rahman ibn Abdullah al-Suhaili]] (mort en 581 H) le [[work/sira-ibn-ishaq-ibn-hisham|Biographie d'Ibn Hisham]]. {cite:rawd-unuf-wakil-v6 p. 5} {cite:shadharat-dhahab p.751} Parmi d'autres ouvrages, mentionnés par Ibn al-Imad, figurent ses ouvrages sur l'ambiguïté du Coran et les « Résultats de la vision ». {cite:shadharat-dhahab p.751}
 
-## Sa mise en page dans l'édition d'al-Wakil
-Dans l'édition d'Abd al-Rahman al-Wakil, le texte de la Sira est imprimé section par section, chacune suivie du commentaire d'al-Suhayli : le volume 6 présente les textes d'Ibn Ishaq et d'Ibn Hisham à partir du meurtre d'Ubayy ibn Khalaf à Uhud, puis les chapitres de la Rawd sur cette même portion, et ainsi de suite jusqu'à Khaybar. L'index indique les titres de la Sira (س), la grammaire et la langue (ن. ل) et la poésie (ش), laissant les titres de la Rawd sans indication. {cite:rawd-unuf-wakil-v6 p. 5, 595}
+## Sa construction dans l'édition agent
+Dans l'édition d'Abd al-Rahman al-Wakil, le texte biographique fut imprimé progressivement, suivi du commentaire d'al-Suhaili à son sujet ; dans le sixième volume, les textes d'Ibn Ishaq et d'Ibn Hisham isant de l'assassinat d'Ubayy ibn Khalaf le jour d'Uhud et par la suite apparaissent, puis les chapitres d'al-Rawd dans la même section, et ainsi de suite jusqu'à Khaybar. L'index marque le titre de la biographie avec (S), (N. L) pour la grammaire et la langue, et le poème avec (Sh), donc le titre Al-Rawd n'a pas de symbole. {cite:rawd-unuf-wakil-v6 p. 5, 595}
 
-## La méthode d'Al-Suhayli
-Ses chapitres portent sur :
-- **Langage et mots rares :** par exemple, sa glose de *sha'ra'* dans l'histoire d'Ubayy ibn Khalaf comme une sorte de mouche, avec la lecture d'al-Qutabi « comme les poils se dispersent », et son explication des « hiboux d'aujourd'hui ou de demain » et de « l'intervalle d'un âne entre deux gorgées » dans l'histoire de Husayl ibn Jabir et Thabit ibn Waqsh. {cite:rawd-unuf-wakil-v6 p. 32, 35-36}
-- **Grammaire :** par exemple, son analyse de l’omission du « n » de *min* devant une lettre non vocalisée dans un verset de Hind bint Uthatha — autorisée, dit-il, uniquement avec *min* en raison de sa fréquence, citant Sibawayh — et de l’emploi de *laka’i* hors du vocatif. {cite:rawd-unuf-wakil-v6 p. 37}
-- **Généalogie et noms :** par exemple, son explication du surnom [[person/husayl-ibn-jabir-al-yaman|al-Yaman]], l’étymologie du nom [[person/quzman|Quzman]] et la prononciation de Waqsh. {cite:rawd-unuf-wakil-v6 p. 34, 36} [[person/ahmad-muhammad-shakir|Ahmad Muhammad Shakir]] cite le Rawd qui réfute la lecture du nom « al-Yas ibn Mudar » par Ibn al-Anbari. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 52}
-- **Ajouts au récit d'Ibn Ishaq :** tels que l'histoire de la guérison de l'œil de [[person/qatada-ibn-al-numan|Qatada ibn al-Nu'man, le récit d'al-Daraqutni selon lequel ses deux yeux furent guéris, la dotation des biens de]] [[person/mukhayriq|Mukhayriq]] comme premier *hubus* en Islam — qu'il qualifie de « complément » au récit d'Ibn Ishaq « et d'avantage supplémentaire » — et la prière d'Amr ibn al-Jamuh pour ne pas être ramené à la vie. {cite:rawd-unuf-wakil-v6 p. 32-36, 47}
-- **Sources :** il cite le *Muwatta'*, le *Tafsir* d'Abd ibn Humayd, le *Jami'* d'Ibn Wahb, le *Tafsir* d'Ibn 'Abbas, al-Daraqutni, le livre d'Abu Hanifa et d'autres. {cite:rawd-unuf-wakil-v6 p. 32-35}
+## Méthodologies Al-Suhaili
+Les chapitres explicatifs varient entre :
+- **Langage et bizarreries :** Comme son interprétation d'« Al-Shu'ara » dans le récit d'Abu ibn Khalaf selon lequel ce sont des mouches, mentionnant le récit d'Al-Qutbi sur la « poésie volante », et son interprétation de « Important, aujourd'hui ou demain », ainsi que « la soif de l'âne » dans les rapports de Husayl ibn Jabir et Thabit ibn Waqsh. {cite:rawd-unuf-wakil-v6 p. 32, 35-36}
+- **Grammaire :** Par exemple, sa discussion sur l'omission de « nun » (min) due à la rencontre de deux consonnes dans l'énoncé de Hind bint Athatha, et que cela n'est autorisé que pour « min » parce qu'il est souvent utilisé, avec la narration de Sibawayh, et sa discussion sur l'usage de « lake » sous une forme non vocative. {cite:rawd-unuf-wakil-v6 p. 37}
+- **Lignée et nom :** Ka'alilah est un titre [[person/husayl-ibn-jabir-al-yaman|Yémen]], et les dérivés des noms [[person/quzman|Qazman]], et s'empara de 'Waqsh'. {cite:rawd-unuf-wakil-v6 p. 34, 36} Il a été transféré [[person/ahmad-muhammad-shakir|Ahmed Mohamed Shaker]] Concernant al-Rawd, le rejet fut rejeté par Ibn al-Anbari en raison de la précision de « Ilyas ibn Mudar ». {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 52}
+- **Supplément à Ibn Ishaq :** En tant que rapport [[person/qatada-ibn-al-numan|Qatadah ibn al-Nu'man]] et le retour de ses yeux, ainsi que ce qui avait été rapporté par Al-Daraqutni à propos du retour de tous ses yeux, et des nouvelles concernant le financement [[person/mukhayriq|Mukhiriq]] La première détention dans l'islam, et sa déclaration à son sujet, est un « complément » au hadith d'Ibn Ishaq « et aux avantages supplémentaires qu'il contient », ainsi que le rapport d'Amr ibn al-Jumuh et sa prière pour qu'Allah ne riposte pas. {cite:rawd-unuf-wakil-v6 p. 32-36, 47}
+- **Source du commentaire :** Référence à « Al-Muwatta », Tafsir Abd ibn Humayd, « Al-Jami » d'Ibn Wahb, Tafsir Ibn Abbas, Al-Daraqutni, le livre Abu Hanifa, et d'autres. {cite:rawd-unuf-wakil-v6 p. 32-35}
 
-## Notes de l'éditeur
-Al-Wakil commente le commentaire dans ses notes et le conteste parfois : il qualifie de « légende » l’ajout, extérieur à Ibn Ishaq, concernant le refus du chameau d’Amr ibn al-Jamuh de se rendre à Médine ; quant aux yeux de Qatada, il cite la remarque d’al-Nawawi selon laquelle Abu Nu’aym aurait dit « ses yeux larmoyaient », ce qui lui aurait valu un reproche ; il note également qu’Ammar ibn Nasr ne trouve aucun corroborant dans son récit de Malik. {cite:rawd-unuf-wakil-v6 p. 34, 36} Ce sont là les opinions de l’éditeur, et non celles d’al-Suhayli.
+## Les notes de la rédaction
+Al-Wakil commenta ce commentaire dans sa note de bas de page, ce qui pourrait contredire le contenu du commentaire : il a décrit ce qu'Ibn Ishaq a ajouté dans les notes sur le chameau d'Amr ibn al-Jumuh comme un « mythe », et a souligné dans le rapport « Ayni Qatadah » qu'al-Nawawi disait que « ses yeux coulaient » et que ses yeux lui avaient fait mal, et que la suite d'Ammar ibn Nasr ne figure pas dans son récit depuis Malik. {cite:rawd-unuf-wakil-v6 p. 34, 36} C'est l'avis du chercheur, pas celui d'Al-Suhaili.
 
-## Éditions du musée
-- Édition d'Abd al-Rahman al-Wakil, vol. 6 (du meurtre d'Ubayy ibn Khalaf à Khaybar). {cite:rawd-unuf-wakil-v6 p. 5, 595}
-- L'édition al-Matba'a al-Jamaliyya, Le Caire, 1332/1914, répertoriée au musée d'après la bibliographie d'*al-Rahiq al-Makhtum*. {cite:al-rawd-al-unf}
+## Estampes au musée
+- Édition par Abdul Rahman al-Wakeel, Volume Six (De l'assassinat d'Ubayy ibn Khalaf à Khaybar). {cite:rawd-unuf-wakil-v6 p. 5, 595}
+- L'édition de l'Aesthetic Press en Égypte 1332 H / 1914 ap. J.-C. est répertoriée au musée selon la liste des sources de « nectar scellé ». {cite:al-rawd-al-unf}

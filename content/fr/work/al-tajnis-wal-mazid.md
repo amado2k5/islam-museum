@@ -2,17 +2,17 @@
 id: work/al-tajnis-wal-mazid
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/al-tajnis-wal-mazid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/al-tajnis-wal-mazid.md}
 ---
 ## Résumé
 
-Al-Tajnis wa-l-Mazid (« Et ce n'est pas un livre obstiné pour ceux qui émettent des fatwas ») est un ouvrage de fatwas de l' [[group/hanafi-madhhab|école hanafite]], attribué à [[person/burhan-al-din-al-marghinani|al-Marghinani]]. Il traite des questions sur lesquelles les juristes hanafites postérieurs ont donné leur avis et formulé des décisions que les premiers maîtres n'avaient pas énoncées. {cite:hidaya-bakdash-v1 p.26} Dans sa préface, l'auteur précise que ce livre vise à « exposer ce que les juristes postérieurs ont développé et que les premiers n'ont pas formulé, hormis ce qui a été omis lors de la transmission ». {cite:hidaya-bakdash-v1 p.26}
+« Naturalisation et autres, et ceci s'adresse aux fatwas, pas à l'entêtement » - Fatwa Book sur [[group/hanafi-madhhab|École Hanafi]] Le [[person/burhan-al-din-al-marghinani|Al-Marghinani]], notamment pour des questions où les juristes hanafites ont ensuite exprimé leurs opinions et pris des décisions, qui n'avaient pas été explicitement énoncées par les chercheurs précédents. {cite:hidaya-bakdash-v1 p.26} L'auteur affirme dans son introduction que le livre « vise à clarifier ce que les chercheurs ultérieurs ont conclu, et ce qui n'a pas été explicitement énoncé par les chercheurs antérieurs, sauf ce qui s'en écarte dans le récit. » {cite:hidaya-bakdash-v1 p.26}
 
-## Son lien avec al-Sadr al-Shahid
+## Son lien avec le cercueil des martyrs
 
-L'éditeur d'Al-Hidaya note que l'ouvrage d'al-Marghinani complète le travail entrepris par son maître [[person/umar-ibn-abd-al-aziz-sadr-al-shahid|al-Sadr al-Shahid Umar ibn Abd al-Aziz]] (mort en 536 H), qui avait rassemblé ces questions dans les ouvrages de juristes postérieurs avant son décès, comme l'indique la préface d'al-Tajnis, et qu'al-Marghinani y cite ses sources. {cite:hidaya-bakdash-v1 p.26}
+Les chercheurs en orientation mentionnent que le travail d'Al-Marghinani complète ce que son cheikh avait commencé [[person/umar-ibn-abd-al-aziz-sadr-al-shahid|Syuhada Sadr Omar ben Abdulaziz]] (mort en 536 H), qui commença à rassembler ces éditions à partir des livres ultérieurs et mourut avant de les achever, comme dans l'introduction de Tarnas, et Al-Marghinani mentionne leurs sources dans son introduction. {cite:hidaya-bakdash-v1 p.26}
 
-## Édition
+## Enquête
 
-L'éditeur note par ailleurs que le Dr Muhammad Amin Makki a édité une partie de cet ouvrage, du début à la fin du Livre du pèlerinage, sous forme de mémoire de maîtrise publié en deux volumes. {cite:hidaya-bakdash-v1 p.15}
+L'éditeur a mentionné ailleurs que le Dr Muhammad Amin Makki a édité une partie du livre, du début à la fin sur le Hajj, dans une thèse de master imprimée en deux volumes. {cite:hidaya-bakdash-v1 p.15}

@@ -2,12 +2,12 @@
 id: work/fatawa-alamgiriyya
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/fatawa-alamgiriyya.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/fatawa-alamgiriyya.md}
 ---
 ## Résumé
-La Fatawa al-Alamgiriyya est un recueil d'avis juridiques hanafites préparé par le souverain moghol Aurangzeb, selon le Dictionnaire d'Oxford de l'Islam. {cite:oxford-dictionary-of-islam e638}
+Les fatwas des chercheurs sont des collections d'avis juridiques hanafites compilées par le souverain moghol Aurangzeb, selon le Oxford Dictionary of Islam. {cite:oxford-dictionary-of-islam e638}
 
-## Dans le dictionnaire d'Oxford de l'islam
-Dans le Dictionnaire islamique d'Oxford, la Fatawa al-Alamgiriyya est un recueil d'avis juridiques hanafites faisant autorité. Commandée par l'empereur moghol Aurangzeb Alamgir, qui régna de 1658 à 1707, elle fut préparée par un groupe d'érudits religieux sous la direction du cheikh Nizam Burhanpuri. Le Dictionnaire la classe parmi les recueils hanafites les plus complets et indique qu'elle conserve une grande influence en Asie du Sud. {cite:oxford-dictionary-of-islam e638}
+## Dans le Oxford Dictionary of Islam
+Selon le Oxford Dictionary of Islam, la fatwa Al-'Alghariyya est un recueil d'avis juridiques fiables provenant des hanafites. Cette fatwa fut commandée par le souverain moghol Aurangzeb Alamghir, qui régna de 1658 à 1707, et fut compilée par un groupe de savants religieux sous la supervision du cheikh Nizam Burhanpuri. Le dictionnaire les place parmi les érudits hanafites les plus complets et affirme qu'ils exercent encore une influence significative en Asie du Sud. {cite:oxford-dictionary-of-islam e638}

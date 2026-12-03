@@ -2,13 +2,13 @@
 id: work/fasl-al-maqal
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/fasl-al-maqal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/fasl-al-maqal.md}
 ---
 ## Résumé
-Fasl al-Maqal fima Bayna al-Hikma wa-l-Shari'a min al-Ittisal — Le traité imprimé d'Ibn Rushd sur le lien entre la philosophie et la loi révélée, compté par al-Zirikli parmi ses œuvres. {cite:al-aalam p. 849}
+« Le Chapitre sur la communication entre la sagesse et la charia » est un traité imprimé d'Ibn Rushd, qu'al-Zarkali a inclus parmi ses ouvrages clarifiant la relation entre la sagesse et la charia. {cite:al-aalam p. 849}
 
 ## Détails
-Dans son article sur Ibn Rushd al-Andalusi (mort en 595 H) paru dans al-A'lam, al-Zirikli indique qu'il a composé une cinquantaine de livres, parmi lesquels le Fasl al-Maqal imprimé, traité sur l'accord de la sagesse et de la loi révélée – un ouvrage qui circulait déjà sous forme imprimée à l'époque d'al-Zirikli. {cite:al-aalam p. 849}
+Dans la biographie d'Ibn Rushd al-Andalusi (mort en 595 H) dans Al-A'lam, il écrivit environ cinquante livres, parmi lesquels figure « Fasl al-Maqal fima bayn al-Hikmah wa al-Shari'ah min Ittisl—printed », qui fut l'un de ses ouvrages imprimés circulant parmi les lecteurs à l'époque d'al-Zarkali. {cite:al-aalam p. 849}
 
-Son titre même annonce son objectif : unir philosophie et loi religieuse et montrer leur lien plutôt que leur conflit, dans un contexte où la querelle entre recherche rationnelle et Écriture transmise était à son comble. Elle figure dans la même liste que Tahafut al-Tahafut, Bidayat al-Mujtahid, Minhaj al-Adilla et d’autres œuvres de l’auteur, dont certaines ont été traduites en latin et en hébreu. {cite:al-aalam p. 849}
+Le titre suffit à indiquer son intention : combiner sagesse et charia et clarifier leur lien plutôt que leur contradiction, dans un environnement où les différends entre théoriciens, philosophes et distributeurs sont à leur apogée. La proximité de cet index est « L'Incohérence de l'incohérence », « Le Commencement du Mujtahide », « Minhaj al-Adilla » et d'autres œuvres de ses auteurs, dont certaines ont été traduites en latin et en hébreu. {cite:al-aalam p. 849}

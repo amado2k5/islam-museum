@@ -2,46 +2,46 @@
 id: work/al-ruh-wal-jasad
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/al-ruh-wal-jasad.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/al-ruh-wal-jasad.md}
 ---
 ## Résumé
 
-*Al-Ruh wa-l-Jasad* (« L’Esprit et le Corps ») est un recueil d’essais de l’écrivain égyptien [[person/mostafa-mahmoud|Mostafa Mahmoud]]. Sa première édition provient de Dar al-Nahda al-Arabiyya au Caire ; la page des droits d’auteur indique l’année 1394 H {cite:mm-ruh-wal-jasad-nahda-ed1 p. 6}. L’exemplaire présenté ici est la septième édition, publiée par Dar al-Ma’arif {cite:mm-ruh-wal-jasad-maarif-ed7 p. 5} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 114}. Ce qui suit est un extrait des opinions de l’auteur, qui lui sont attribuées.
+« Âme et Corps » est un recueil d'essais d'auteurs égyptiens [[person/mostafa-mahmoud|Mostafa Mahmoud]], sa première édition fut publiée par Dar Al-Nahda Al-Arabiya au Caire, et sa page de titre mentionne l'année 1394 H {cite:mm-ruh-wal-jasad-nahda-ed1 p. 6}, et la version approuvée ici est la septième édition de Dar Al-Maaref {cite:mm-ruh-wal-jasad-maarif-ed7 p. 5} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 114}. Voici les opinions attribuées à l'auteur.
 
-## Les mots comme un voile
+## Mots cachés
 
-L'auteur commence par affirmer que « les lettres voilent et ne révèlent pas », que les mots « Je t'aime » sont devenus « une monnaie usée », et qu'un silence chargé d'émotion peut en dire davantage {cite:mm-ruh-wal-jasad-maarif-ed7 p. 7} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 8}. Les réalités divines, soutient-il, sont « encore plus impossibles à exprimer par les mots », et il cite les discours du « pieux soufi Muhammad ibn Abd al-Jabbar », [[person/al-niffari|al-Niffari]], selon lesquels les lettres ne désignent pas Dieu {cite:mm-ruh-wal-jasad-maarif-ed7 p. 10}.
+L'auteur commence par dire que « les lettres se brouillent mais ne se révèlent pas », que les mots « je t'aime » sont devenus « des instruments de musique consommés », et que le silence chargé d'émotion peut être plus expressif {cite:mm-ruh-wal-jasad-maarif-ed7 p. 7} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 8}. Il croyait que la vérité divine était « plus impossible que les mots » et cita le discours vrai de soufi Muhammad ibn Abdul Jabbar [[person/al-niffari|Al-Nafri]] Que les lettres n'indiquent pas Dieu {cite:mm-ruh-wal-jasad-maarif-ed7 p. 10}.
 
-## L'âge des cris et de l'amour
+## L'Âge des Pleurs et de l'Amour
 
-Dans « L’ère des cris », il décrit la civilisation actuelle comme « une civilisation de cris » : en amour, en mariage, en société et en politique {cite:mm-ruh-wal-jasad-maarif-ed7 p. 13}. Il cite al-Nifhari selon lequel celui qui n’a pas été témoin de « l’indicible » est dispersé par ce qui peut être dit, et qu’il convient de ne s’attacher qu’à Dieu {cite:mm-ruh-wal-jasad-maarif-ed7 p. 16} ; il note qu’al [[person/al-ghazali-abu-hamid|-Ghazali]] partageait cette conception de l’amour ordinaire, et que le Coran décrit le lien entre époux comme une affection et une miséricorde {cite:mm-ruh-wal-jasad-maarif-ed7 p. 17}.
+Dans le chapitre « L'Âge des Pleurs, il décrit la civilisation moderne comme une « civilisation hurlante » : en amour, dans le mariage, dans la société et en politique {cite:mm-ruh-wal-jasad-maarif-ed7 p. 13}. Il est rapporté d'Al-Nafri que quiconque ne sera pas témoin de « ce qui ne peut être dit » sera troublé par ce qui est dit, et cet attachement ne s'applique qu'à Allah {cite:mm-ruh-wal-jasad-maarif-ed7 p. 16}, et il est mentionné que [[person/al-ghazali-abu-hamid|Al, Ghazali]] Le même point de vue est également partagé concernant l'amour mutuel, notant que le Coran décrit les relations entre partenaires comme de l'affection et de la compassion {cite:mm-ruh-wal-jasad-maarif-ed7 p. 17}.
 
 ## Bonheur, Paradis et Enfer
 
-Dans « Du corps et de l’esprit », il affirme que l’un des secrets du bonheur réside dans « l’harmonie du monde extérieur et du monde intérieur » {cite:mm-ruh-wal-jasad-maarif-ed7 p. 21}. Dans « L’Enfer », il répond à ceux qui prétendent qu’un Dieu miséricordieux ne punit personne : selon lui, cela revient à imaginer un Dieu qui « traite les criminels et leurs victimes de la même manière », et constitue « le comble de la mauvaise conception de Dieu » {cite:mm-ruh-wal-jasad-maarif-ed7 p. 29} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 30}. Un chapitre sur le Paradis suit {cite:mm-ruh-wal-jasad-maarif-ed7 p. 35}.
+Dans le chapitre « De l'âme et du corps », il voit que l'un des secrets du bonheur est « l'harmonie entre l'inné et l'occulte ». {cite:mm-ruh-wal-jasad-maarif-ed7 p. 21}. Dans le chapitre « L'Enfer », il répond à ceux qui disent que le Dieu Très-Miséricordieux ne punira personne, voyant cela comme un concept de Dieu qui « assimile les criminels à leurs victimes comme punition », et qu'Il est « la pire opinion de Dieu ». {cite:mm-ruh-wal-jasad-maarif-ed7 p. 29} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 30}. Puis vient le chapitre sur le paradis {cite:mm-ruh-wal-jasad-maarif-ed7 p. 35}.
 
-## L'eau, le moi et les idoles de l'âge
+## Eau, souffle et idoles de l'ère
 
-Dans « Le Liquide Magique », il médite sur les propriétés de l’eau {cite:mm-ruh-wal-jasad-maarif-ed7 p. 41}, et dans « Le Monde des Secrets », sur le moi et sa hiérarchie {cite:mm-ruh-wal-jasad-maarif-ed7 p. 49}. Dans un autre chapitre, il affirme que nous prétendons avoir abandonné la jahiliyya, « mais je dis plutôt que nous sommes des idolâtres » dont les idoles n’ont fait que changer de nom {cite:mm-ruh-wal-jasad-maarif-ed7 p. 57}. D’autres chapitres abordent la camaraderie, le mécontentement, « Une Fissure dans le Mur », ainsi que la vérité et le mensonge {cite:mm-ruh-wal-jasad-maarif-ed7 p. 63} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 71} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 81} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 87}.
+Dans « Le Liquide magique », il réfléchit à la nature de l'eau {cite:mm-ruh-wal-jasad-maarif-ed7 p. 41}, et dans « Le Monde des Secrets », il réfléchit à son âme et à ses rangs {cite:mm-ruh-wal-jasad-maarif-ed7 p. 49}. Dans un autre chapitre, il dit que nous prétendons avoir quitté l'ère préislamique, « mais moi, je dis, au contraire, que nous sommes idolâtres. » Leurs noms d'idoles diffèrent {cite:mm-ruh-wal-jasad-maarif-ed7 p. 57}. Les chapitres continuent sur la convivialité, la haine, les « fissures dans le mur », ainsi que l'honnêteté et les mensonges {cite:mm-ruh-wal-jasad-maarif-ed7 p. 63} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 71} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 81} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 87}.
 
-## Existions-nous avant notre naissance ?
+## Existons-nous déjà avant de naître ?
 
-Dans le dernier chapitre, l'auteur décrit un sentiment persistant d'« existence de toujours », qui ne date pas de la naissance {cite:mm-ruh-wal-jasad-maarif-ed7 p. 97}. Il soutient que ce sentiment est étayé par les vérités religieuses du jugement dernier, du barzakh et de l'éternité {cite:mm-ruh-wal-jasad-maarif-ed7 p. 98}. Il interprète [[passage/quran-95-4|les versets 4 à 6 de la sourate At-Tin]] comme évoquant une « première création sous sa forme la plus parfaite », antérieure à notre création terrestre {cite:mm-ruh-wal-jasad-maarif-ed7 p. 98}, et cite [[passage/quran-7-27|les versets 27 et 4 des sourates Al-A'raf]] et [[passage/quran-90-4|Al-Balad]] {cite:mm-ruh-wal-jasad-maarif-ed7 p. 99}, ainsi que les paroles de Jésus dans l' épître [[passage/quran-19-30|Maryam]] {cite:mm-ruh-wal-jasad-maarif-ed7 p. 108}.
+Dans le dernier chapitre, l'auteur décrit le sentiment qu'« il est toujours présent » et que ce n'est pas quelque chose qui arrive à la naissance {cite:mm-ruh-wal-jasad-maarif-ed7 p. 97}. Il croyait que ce sentiment était étayé par des faits religieux dans le calcul, le barzakh et l'éternité {cite:mm-ruh-wal-jasad-maarif-ed7 p. 98}. et la lecture [[passage/quran-95-4|Sourate At-Tin, versets 4-6]] en référence à la « création primordiale de la meilleure façon » qui précède la création terrestre {cite:mm-ruh-wal-jasad-maarif-ed7 p. 98}, et citation [[passage/quran-7-27|Sourate Al-A'raf, verset 27]] و [[passage/quran-90-4|Sourate Al-Balad, verset 4]] {cite:mm-ruh-wal-jasad-maarif-ed7 p. 99}, et dans les paroles de Jésus dans [[passage/quran-19-30|Sourate Maryam]] {cite:mm-ruh-wal-jasad-maarif-ed7 p. 108}.
 
 :::perspectives
-- **Point de vue de Mostafa Mahmoud.** L'homme existait avant sa naissance sous une forme parfaite, puis fut envoyé sur Terre dans « cette enveloppe d'argile » pour vivre une vie d'épreuves {cite:mm-ruh-wal-jasad-maarif-ed7 p. 98} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 99}. Il concède lui-même que ces versets « se prêtent à plusieurs interprétations » et que nul ne peut prétendre connaître la signification que Dieu leur attribue {cite:mm-ruh-wal-jasad-maarif-ed7 p. 109}.
-- **Exégètes sunnites des versets d'al-Tin.** Non encore documenté avec une source citée sur cette page.
-- **Point de vue académique.** Non encore documenté.
+- **L'opinion de Mustafa Mahmoud.** Les humains ont une vie prénatale dans une création complète, puis descendent à « cette montagne d'argile » pour vivre une vie pleine d'épreuves {cite:mm-ruh-wal-jasad-maarif-ed7 p. 98} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 99}. Il a lui-même reconnu que ces versets sont « des versets qui portent plus d'un aspect et d'une seule interprétation », et personne ne peut prétendre savoir ce que Dieu entend par ces versets {cite:mm-ruh-wal-jasad-maarif-ed7 p. 109}.
+- **Interprétation des versets de la sourate At-Tin par les commentateurs sunnites.** Pas encore vérifiée avec les sources citées sur cette page.
+- **Opinion académique.** Pas encore documentée.
 :::
 
 ## Pour les jeunes visiteurs
 
-Mostafa Mahmoud dit qu’une goutte d’eau dans la bouche d’une personne assoiffée vaut plus que tout l’or du monde, et nous invite à regarder de près cette chose simple que nous buvons chaque jour {cite:mm-ruh-wal-jasad-maarif-ed7 p. 41}.
+Mostafa Mahmoud disait qu'une goutte d'eau dans la bouche d'une personne assoiffée vaut plus que tout l'or sur terre, et il nous invite à réfléchir aux choses simples que nous buvons chaque jour {cite:mm-ruh-wal-jasad-maarif-ed7 p. 41}.
 
-## Notes pour les chercheurs
+## Note aux chercheurs
 
-- Les citations utilisent les numéros de page PDF de la septième édition ; page imprimée = page PDF − 2.
-- La page de contenu (p. 111) est illisible dans l'OCR ; les titres des chapitres sont tirés des ouvertures de chapitres.
-- L'édition se termine par une liste de soixante et un livres de l'auteur, notant que *Rajul taht al-sifr* a remporté le prix d'État pour 1970 {cite:mm-ruh-wal-jasad-maarif-ed7 p. 112} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 113}.
+- Indiquez le numéro de page du fichier PDF de la 7e édition ; numéro d'impression = moins numéro PDF 2.
+- La page d'index (p. 111) ne peut pas être lue en identification optique ; le titre du chapitre est tiré du titre.
+- Dans la dernière édition, on trouve une liste de soixante-et-un livres écrits par des auteurs, dont « Man Below Zero » a remporté le Prix d'État en 1970 {cite:mm-ruh-wal-jasad-maarif-ed7 p. 112} {cite:mm-ruh-wal-jasad-maarif-ed7 p. 113}.

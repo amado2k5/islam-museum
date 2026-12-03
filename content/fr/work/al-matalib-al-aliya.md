@@ -2,36 +2,38 @@
 id: work/al-matalib-al-aliya
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/al-matalib-al-aliya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/al-matalib-al-aliya.md}
 ---
 
 ## Résumé
-Al-Matalib al-Aliya bi-Zawa'id al-Masanid al-Thamaniyya est un recueil de hadiths du maître du hadith [[person/ibn-hajar-al-asqalani|Ibn Hajar al-Asqalani]] (773-852 H). Il rassemble les récits supplémentaires contenus dans huit recueils de hadiths (musnad) qui ne figurent pas dans les six livres principaux, les classe par livre et chapitre, et indique pour chaque récit la valeur de son isnad (chaîne de transmission). {cite:matalib-aliya-qasim-v13 p.1}
+« Al-Matalib al-'Aliya bi Zawa'id al-Masnid al-Thamanid » oleh Al-Hafiz [[person/ibn-hajar-al-asqalani|Ibn Hajar al-Asqalani]] (773–852 H), un livre qui compile des hadiths inutiles dans huit Musnads selon six livres, les organise en fonction de chapitres et livres de jurisprudence, et clarifie le statut de chaque hadith en termes de chaîne de transmission. {cite:matalib-aliya-qasim-v13 p.1}
 
-## Structure et méthode
-Chaque chapitre s'ouvre sur un titre numéroté, tel que « 36 — Le Coran contient toutes les règles, résumées et détaillées ». Le récit suit, avec son isnad complet tel que le compilateur du musnad l'a établi. L'éditeur ajoute ensuite trois parties : une section sur la qualité du récit, où l'isnad et ses narrateurs sont examinés ; un takhrij, qui recense les autres sources où le récit apparaît ; et des notes marginales sur les variantes. {cite:matalib-aliya-qasim-v13 p.17}
+## Structure et méthodologie
+Ce chapitre commence par un titre numéroté, tel que « 36 - Chapitre sur l'inclusion de toutes les décisions coraniques en général et en détail », puis présente le hadith accompagné de ses chaînes narrées par l'auteur de Musnad. L'éditeur le suit avec trois sections : « Le jugement sur celui-ci », qui comprend une revue par le vérificateur de la chaîne et de l'état de ses narrateurs ; « son authentification », qui inclut les lieux du hadith dans la source ; puis note dans les notes de bas de page des différences dans le texte. {cite:matalib-aliya-qasim-v13 p.17}
 
-Le volume 13 de l'édition Dar al-Ghayth (1420 H, édité par Qasim Salih al-Qasim) couvre les hadiths 3100 à 3373. Il commence à la fin du Livre de la Connaissance, chapitre 36, et se poursuit avec le Livre du Souvenir. Les titres des chapitres de ce volume sont :
+Le treizième volume de l'édition Dar Al-Ghaith (1420 H, édité par Qasim Salih Al-Qasim) contient des hadiths de 3100 à 3373, commençant par la fin du Livre de la Connaissance au chapitre 36, puis continuant jusqu'au Livre d'Adhkar. Ce livre contient des chapitres célèbres basés sur ses titres :
 
-- **36. Le Coran contenant les règles :** Le premier hadith rapporté est une parole d’Abd Allah ibn Mas’ud exhortant les chercheurs de connaissance à méditer sur le Coran, qui, selon lui, renferme la connaissance du commencement et de la fin (hadith 3100). {cite:matalib-aliya-qasim-v13 p.17}
-- **37, mise en garde contre le mensonge :** s’ouvre sur le hadith 3101, relatant l’histoire d’un homme qui apporta au Prophète les chameaux qu’il avait donnés en aumône, et la question de ce qui constitue un don et ce qui constitue une aumône. {cite:matalib-aliya-qasim-v13 p.19}
-- **38, rafraîchir les cœurs afin qu'ils comprennent :** titre du chapitre seulement, à ce stade du scan. {cite:matalib-aliya-qasim-v13 p.22}
-- **39, mise en garde contre le mensonge au sujet du Messager :** l’éditeur note que le sens de ce texte est attesté par de nombreux témoins qui atteignent le niveau de tawatur, citant Fath al-Bari d’Ibn Hajar. {cite:matalib-aliya-qasim-v13 p.25}
-- **40, chapitre sur l'interprétation d'une phrase coranique :** le titre est illisible dans le document numérisé et doit être vérifié dans l'édition. {cite:matalib-aliya-qasim-v13 p.53}
-- **Le Livre du Souvenir :** commence par le chapitre sur la durée de vie habituelle, puis le chapitre sur le souvenir de la mort et la brièveté de l'espérance, puis le chapitre sur les conseils utiles. {cite:matalib-aliya-qasim-v13 p.55}
+- **36 - Le Coran englobe toutes les décisions :** Le livre de la connaissance selon les notes de l'éditeur, et le plus ancien hadith, est attribué à Abdallah ibn Mas'ud dans la contemplation du Coran car il contient la connaissance des anciens et des plus récents (Hadith 3100). {cite:matalib-aliya-qasim-v13 p.17}
+- **37 - Mise en garde contre les mensonges :** À commencer par le hadith 3101 concernant les exploits des chameaux dont le propriétaire les a offerts au Prophète, et sur la question des différences entre dons et actions. {cite:matalib-aliya-qasim-v13 p.19}
+- **38 - Rafraîchir le cœur pour apprendre :** Les titres des chapitres sont déjà là ; le contenu peut être lu dans l'édition. {cite:matalib-aliya-qasim-v13 p.22}
+- **39 - Avertissement à ne pas mentir au sujet du Prophète :** L'éditeur mentionne que la partie principale de ce chapitre comporte de nombreuses chaînes atteignant le niveau de transmission de masse, citant cela d'Al-Hafiz Ibn Hajar dans Fath Al-Bari. {cite:matalib-aliya-qasim-v13 p.25}
+- **40 - Chapitre sur l'interprétation de sa déclaration :** Le titre dans le scan n'est pas clair et devrait être référencé à l'édition. {cite:matalib-aliya-qasim-v13 p.53}
+- **Livre d'Avertissement :** Commence par un chapitre sur l'âge applicable, puis un chapitre sur la mort et le raccourcissement de l'espoir, puis un chapitre sur des conseils utiles. {cite:matalib-aliya-qasim-v13 p.55}
 
-## Contenu et jugement
-Ibn Hajar présente les récits supplémentaires ; l’éditeur en évalue la qualité. Nombre d’entre eux sont jugés « bons pour un autre » ou « satisfaisants pour un autre » en raison de leurs témoins, et l’éditeur le précise dans chaque cas. Ce sont là les jugements de l’éditeur dans cette édition. Ils ne reflètent ni l’avis d’Ibn Hajar lui-même, ni celui du livre. {cite:matalib-aliya-qasim-v13 p.19}
+## Méthodes de contenu et gouvernance
+Dans ce volume, la différence entre l'œuvre d'Ibn Hajar et celle de l'éditeur devient évidente. Ibn Hajar ajoute des ajouts aux huit Musnads, et l'éditeur explique le niveau de chaque hadith en fonction de la distance qu'il a atteinte en examinant la chaîne. Souvent, les hadiths avec des preuves deviennent bons pour les autres ou authentiques pour autrui, comme le montrent les annotations de l'éditeur sur les hadiths dans le livre. C'est la décision de l'éditeur concernant l'édition, et non celle de l'auteur ou du livre. {cite:matalib-aliya-qasim-v13 p.19}
 
-## L'édition utilisée
-Première édition de Dar al-Ghayth, Riyad, 1420 H (2000 ap. J.-C.). Édité par Qasim Salih al-Qasim et coordonné par Sa'd ibn Nasir al-Shathri. Le volume 13 est celui utilisé ici. {cite:matalib-aliya-qasim-v13 p.3}
+## Édition approuvée
+La première édition de Dar Al-Ghaith à Riyad fut publiée en 1420 H (2000 ap. J.-C.). Cette édition fut éditée par Qasim Saleh Al-Qasim et éditée par Saad bin Nasir Al-Shathri. La page d'indexation de cette édition indique que le livre est sous forme de volume, et que le volume est numéroté 13. {cite:matalib-aliya-qasim-v13 p.3}
 
 ## Pour les jeunes visiteurs
-Al-Matalib al-Aliya est un ouvrage d'Ibn Hajar qui rassemble des hadiths tirés de huit recueils de musnad, mais absents des six ouvrages principaux. Ce volume contient des hadiths relatifs au Coran, au mensonge, au ressourcement spirituel, à la mort et au conseil.
+Al-Matalib al-'Aliyya est un livre d'Ibn Hajar dans lequel il rassemble des hadiths trouvés dans huit livres de Musnad mais pas présents dans six livres. Ce volume contient des hadiths sur le Coran, les mensonges, la reconstitution de l'âme, la mort et des conseils.
 
-## Notes de recherche
-- Les notes figurant dans ce volume sont attribuées à l'éditeur. Attribuez-lui chaque note, et non à Ibn Hajar.
-- Les numéros des hadiths correspondent à la numérotation de l'édition et sont récurrents dans les volumes. Veuillez vérifier chaque hadith à sa place.
-- Le takhrij de chaque rapport doit être lu dans l'édition elle-même. Cet article ne la remplace pas.
-- À lire aussi : [[concept/kutub-al-sitta|les six livres]], le cadre plus large que ces rapports supplémentaires complètent.
+## Note aux chercheurs
+- La décision sur la chaîne de transmission dans ce volume est entièrement celle de l'éditeur et lui est attribuée partout, et non à Ibn Hajar.
+- Les numéros de hadith sont la numérotation des éditions et sont organisés tout au long du volume ; chaque numéro doit être vérifié à sa place appropriée.
+- Extraire chaque hadith récité dans une section d'édition spécifique et résumer cet article ne suffit pas.
+
+## Prière
+- [[concept/kutub-al-sitta|Six livres]] Le cadre plus large de ce livre, ainsi que des ajouts issus du Musnad, complètent le contenu du livre.

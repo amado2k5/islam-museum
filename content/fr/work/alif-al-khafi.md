@@ -2,11 +2,11 @@
 id: work/alif-al-khafi
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/alif-al-khafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/alif-al-khafi.md}
 ---
-## Vue d'ensemble
-Le roman de G. Willow Wilson (2012) : Alif, un hacker arabe, protège ses clients de la surveillance de l’État numérique jusqu’à ce qu’un manuscrit obscur lui parvienne, contenant des mots qui défient les zéros et les uns. {cite:wikidata}
+## Résumé
+Roman de G. Willow Wilson (2012) ; Alif des pirates arabes protège son client de la censure numérique de l'État jusqu'à ce qu'il découvre un mystérieux manuscrit contenant des mots défiant les chiffres zéro et un. {cite:wikidata}
 
-## Héritage
-Ce roman, qui a remporté des prix, mêle science-fiction et magie arabe. Son auteur, un musulman américain, connaît l'arabe de l'intérieur. {cite:wikidata}
+## Impact
+Elle mêle science-fiction et magie arabe dans un roman primé écrit par une musulmane américaine qui maîtrise profondément l'arabe. {cite:wikidata}

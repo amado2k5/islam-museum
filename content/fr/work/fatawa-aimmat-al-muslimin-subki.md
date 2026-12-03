@@ -2,15 +2,15 @@
 id: work/fatawa-aimmat-al-muslimin-subki
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/fatawa-aimmat-al-muslimin-subki.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/fatawa-aimmat-al-muslimin-subki.md}
 ---
-## Vue d'ensemble
-Mahmud Khattab al-Subki a rassemblé dans cet ouvrage les fatwas des savants d'Al-Azhar contre les innovations populaires liées aux funérailles, aux célébrations, au mawlid et à certains dhikr collectifs. Le livre présente chaque question, puis la réponse de chaque savant, ainsi que les commentaires de l'auteur. {cite:fatawa-aimmat-al-muslimin-subki p.104}
+## Résumé
+Dans ce livre, Mahmoud Khattab Al-Subki recueille des fatwas provenant de chercheurs d'Al-Azhar qui rejettent les innovations populaires, les pratiques liées aux funérailles, aux célébrations, aux anniversaires et à certains souvenirs collectifs. Le livre présente des questions puis des réponses de chaque chercheur et relie les fatwas au commentaire de l'auteur. {cite:fatawa-aimmat-al-muslimin-subki p.104}
 
 ## Détails
-Les fatwas concernent les rassemblements où le Coran, la prière et les anges sont ridiculisés. Elles statuent que quiconque agit ainsi a quitté la religion, que quiconque approuve ces actes est dans le même cas, et que l'ignorance ne saurait justifier l'apostasie (p. 104-107). Elles traitent également de la déformation du nom divin et de la formule du tawhid dans les cercles de dhikr, qu'elles considèrent comme un péché méritant une sanction disciplinaire (p. 109-110), ainsi que d'un groupe qui répète le son « ah » comme un nom divin, ce qu'elles rejettent, car les noms de Dieu sont fixés par révélation (p. 117-118). {cite:fatawa-aimmat-al-muslimin-subki p.104–125}
+La fatwa traite des réunions où le Coran, les prières et les anges sont moqués, décidant que l'acteur est en dehors de la religion, que la personne qui les aime est la même personne, et que l'ignorance n'est pas justifiée comme raison d'apostasie (pages 104–107). La fatwa aborde également les règles concernant la déformation du mot « Allah » et du mot monothéisme dans les cercles de la mémoire, le considérant comme un péché justifiant l'acteur (pages 109–110). La fatwa traite aussi des groupes qui répètent le mot « ah » et l'appellent le nom du cercueil, montrant que les noms d'Allah sont restrictifs et invalides (pages 117–118). {cite:fatawa-aimmat-al-muslimin-subki p.104–125}
 
-La même section comprend d'autres décisions : sur le fait de parler fort lors des funérailles, sur le fait de fumer du tabac, sur la tarqiya avant le prédicateur et sur la récitation à haute voix de la sourate al-Kahf le vendredi (pp. 119-125). {cite:fatawa-aimmat-al-muslimin-subki p.119–125}
+Dans le même chapitre, il existe d'autres fatwas : règles sur le fait de faire entendre la voix lors des processions funéraires, les règles sur le fumage du tabac, les règles sur la promotion devant les prédicateurs, et les règles sur la récitation bruyante de la sourate Al-Kahf les vendredis (pages 119–125). {cite:fatawa-aimmat-al-muslimin-subki p.119–125}
 
-Source : enregistré dans [[source/fatawa-aimmat-al-muslimin-subki]]. Lecture à partir du texte OCR de Waqfeya ; les images des pages n’ont pas encore été vérifiées.
+Source : Listé à [[source/fatawa-aimmat-al-muslimin-subki]]. Lu depuis la version pause numérique via reconnaissance de lettres optique, et l'image de la page n'a pas été examinée.

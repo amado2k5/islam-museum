@@ -2,22 +2,22 @@
 id: work/fatwa-aliftaa-jo-selling-olive-harvests-years-in-advance
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/fatwa-aliftaa-jo-selling-olive-harvests-years-in-advance.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/fatwa-aliftaa-jo-selling-olive-harvests-years-in-advance.md}
 ---
 
 ## Résumé
 
-Une question relative à la vente (location) d'une récolte d'olives pour les cinq prochaines années à un prix fixé d'avance a été posée. [[group/general-iftaa-department-jordan|Le département général de l'Iftaa de Jordanie]] a répondu que les juristes s'accordent à dire que la vente de fruits pour une période de deux ans ou plus n'est pas permise, car les fruits n'existent pas encore au moment de la conclusion du contrat. {cite:aliftaa-jo fatwa 3950}
+Une question concernant la vente (y compris) des olives pour les cinq prochaines années à un prix prédéterminé, à laquelle il répondit [[group/general-iftaa-department-jordan|Fatwa Département général de Jordanie]] que des experts juridiques ont convenu qu'il n'est pas permis de vendre le fruit pendant deux ans ou plus car il n'est pas valable au moment de la conclusion du contrat. {cite:aliftaa-jo fatwa 3950}
 
 ## La question
 
-L'interlocuteur a demandé si les olives pouvaient être vendues, selon le système appelé « tadmin », pour les cinq prochaines années à un prix fixé d'avance. {cite:aliftaa-jo fatwa 3950}
+Le questionneur a demandé s'il était permis de vendre des olives, ou ce qu'on appelle l'inclusion, pendant les cinq prochaines années à un prix prédéterminé. {cite:aliftaa-jo fatwa 3950}
 
 ## La réponse
 
-Le Département a répondu que les juristes s'accordent à dire que la vente de fruits est interdite pour une durée de deux ans ou plus, car le fruit n'existe pas encore au moment de la conclusion du contrat, et la vente d'un bien inexistant est nulle de plein droit, tant par le texte que par consensus. {cite:aliftaa-jo fatwa 3950} Il s'est appuyé sur le hadith de Jabir ibn Abd Allah, rapporté par Muslim, interdisant la mu'awama, c'est-à-dire la vente de fruits pour des années à venir. {cite:aliftaa-jo fatwa 3950} Il a cité [[person/al-nawawi|al-Nawawi]] dans al-Majmu Sharh al-Muhadhdhab, selon lequel la vente d'un bien inexistant est nulle de plein droit, et qu'Ibn [[person/ibn-al-mundhir-al-naysaburi|al-Mundhir]] et d'autres ont rapporté le consensus musulman selon lequel la vente de fruits pour une durée de deux ans ou plus est nulle. {cite:aliftaa-jo fatwa 3950} Il a conclu que la vente de fruits est interdite pour une durée de deux ans ou plus. {cite:aliftaa-jo fatwa 3950}
+Le panel a répondu que les experts juridiques s'accordaient à dire que la vente de fruits n'était pas autorisée pendant deux ans ou plus, car le fruit n'était pas disponible au moment de la conclusion du contrat, et que la vente de fruits sans fruit est nulle sur la base du texte et du consensus. {cite:aliftaa-jo fatwa 3950} Cette histoire est basée sur un hadith de Jabir ibn Abdallah, narré par Muslim, qui interdit de marchander, c'est-à-dire de vendre des fruits pendant des années. {cite:aliftaa-jo fatwa 3950} Et en citant le proverbe [[person/al-nawawi|nucléaire]] En résumé, une explication plus subtile selon laquelle vendre à l'unanimité des biens qui n'existent pas est invalide, et que [[person/ibn-al-mundhir-al-naysaburi|Ibn al-Mundhir]] D'autres ont rapporté un consensus musulman sur l'invalidité des ventes de fruits pendant deux ans et au-delà. {cite:aliftaa-jo fatwa 3950} Le tribunal a conclu que la vente du fruit n'était pas autorisée pendant deux ans ou plus. {cite:aliftaa-jo fatwa 3950}
 
-## À propos de ce disque
+## À propos de ce record
 
-Le département général de l'Iftaa de Jordanie a publié cette fatwa sur aliftaa.jo sous le numéro 3950, datée du 20 février 2025. {cite:aliftaa-jo fatwa 3950} Le musée enregistre ce texte comme un document historique attribué à l'organisme ou au savant qui l'a émis ; il n'émet aucune décision propre.
+Le Département des Fatwa du Général de Jordanie a publié cette fatwa sur son site internet aliftaa.jo numéro 3950 en date du 20 février 2025. {cite:aliftaa-jo fatwa 3950} Le musée consigne ce texte comme un document historique attribué à son auteur et n'émet pas de fatwa.

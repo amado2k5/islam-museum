@@ -2,19 +2,19 @@
 id: work/al-rahbiyya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/work/al-rahbiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/al-rahbiyya.md}
 ---
 
 ## Résumé
-Al-Rahbiyyah fi 'Ilm al-Fara'id : Abu Bakr al-Rahbi composa des œuvres comprenant environ deux cent quinze vers en mode simple ; ce sont les textes patrimoniaux les plus célèbres contenant de nombreux commentaires {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+Al-Rahbiyyah dans la Science du Pharaon : Abu Bakr Al-Rahbi composa des œuvres comprenant environ deux cent quinze vers dans un style simple ; c'est le texte d'héritage le plus célèbre contenant de nombreuses explications {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
 ## Auteur
-Auteur : Al-Rahbi Shafi'i est une école shafi'i originaire du peuple levant.
+Auteur : Al-Rahbi Al-Shafi'i est une école shafi'i originaire de la communauté du Levant.
 
-## Explications et leçon
-Elle inclut les tafsirs d'Al-Karafi, Al-Shanqeeti et Ibn Hajar. Non — elle inclut les tafhids Shafi'i ultérieurs et constitue la principale source de la leçon d'héritage {cite:al-mutun-al-ilmiyya-azhar}.
+## Explication et leçons
+Ce document inclut le tafsir al-Karafi, al-Shanqiti et Ibn Hajar. Il n'inclut pas — le tafhid shafi'i plus récent, qui est la principale source pour les études du patrimoine {cite:al-mutun-al-ilmiyya-azhar}.
 
 ## Pour les jeunes visiteurs
-Al-Rahbiyya est un poème qui préserve les règles d'héritage dans le style de l'école shafi'i.
+Al-Rahbiyyah est un poème qui maintient les règles de l'héritage dans le style de l'école shafi'i.
 

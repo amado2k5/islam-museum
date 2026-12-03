@@ -2,29 +2,29 @@
 id: work/ar-rahiq-al-makhtum
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/ar-rahiq-al-makhtum.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/ar-rahiq-al-makhtum.md}
 ---
 
 ## Résumé
-*Al-Raheeq al-Makhtum : Bahth fi al-Sira al-Nabawiyya* est une biographie du [[person/muhammad|Prophète]] écrite par Safiur Rahman Mubarakpuri, qui a remporté le premier prix du [[award/muslim-world-league-sira-competition|concours de biographies (sira) de la Ligue islamique mondiale]]. {cite:wikipedia-raheeq-ar} {cite:wikipedia-raheeq-en} Sa traduction anglaise est *The Sealed Nectar*, qui correspond à la signification du titre. {cite:wikipedia-raheeq-en}
+« Le Nectar Scellé : Une étude dans la biographie prophétique » est un livre sur cette biographie [[person/muhammad|Le Prophète]] Écrit par Safi Al-Rahman Al-Mubarakfouri, ce roman a remporté la première place dans [[award/muslim-world-league-sira-competition|Compétition de la Ligue mondiale musulmane dans la Biographie du Prophète]]. {cite:wikipedia-raheeq-ar} {cite:wikipedia-raheeq-en} Dans sa traduction anglaise, il est connu sous le nom de « The Sealed Nectar », ce qui signifie nectar scellé. {cite:wikipedia-raheeq-en}
 
-## Comment cela a été écrit
-La Ligue islamique mondiale annonça le concours lors d'une de ses conférences au Pakistan en 1396 H, et des écrivains de nombreux pays y participèrent. {cite:wikipedia-raheeq-ar} {cite:wikipedia-raheeq-en} Les résultats furent annoncés en Shaban 1398 H : l'étude de Mubarakpuri arriva première parmi les 171 soumises, et les prix furent remis lors de la conférence de la Ligue à La Mecque en 1399 H (1979). {cite:wikipedia-raheeq-ar} Le secrétariat de la Ligue entreprit alors d'imprimer les études primées et de les publier en plusieurs langues ; cet ouvrage en faisait partie, et plusieurs éditions suivirent. {cite:wikipedia-raheeq-ar}
+## Comment il écrit
+La Ligue mondiale musulmane annonça cette compétition lors d'une conférence tenue au Pakistan en 1396 H, avec la participation d'écrivains de divers pays. {cite:wikipedia-raheeq-ar} {cite:wikipedia-raheeq-en} Les résultats furent annoncés dans Sha'ban 1398 H, faisant des recherches d'Al-Mubarakfouri la première des 171 communications soumises, et le prix fut remis lors de la conférence de la Ligue à La Mecque en 1399 H (1979). {cite:wikipedia-raheeq-ar} Ensuite, le Secrétariat général de l'association a annoncé qu'ils publieraient l'article de recherche gagnant en plusieurs langues, faisant de ce livre l'une d'elles, et des éditions ultérieures à suivre. {cite:wikipedia-raheeq-ar}
 
-## Ce qu'il contient
-L'ouvrage retrace les événements de la vie du Prophète par ordre chronologique. En cas de divergence entre les récits, l'auteur privilégie celui qu'il juge le plus solide, preuves à l'appui, et cite ses sources en indiquant les numéros de page. {cite:wikipedia-raheeq-en} Ses quatre parties principales sont : l'Arabie préislamique (son territoire, ses peuples, son gouvernement, son économie, ses religions et sa société) ; la lignée du Prophète, sa naissance et son éducation ; sa vie prophétique et son appel, d'abord à La Mecque, puis à Médine, avec ses campagnes et ses expéditions jusqu'au Pèlerinage d'Adieu ; et une dernière partie consacrée à sa mort, sa famille, ses qualités et son caractère. {cite:wikipedia-raheeq-ar}
+## Rien
+Le livre suit les événements biographiques chronologiquement, mentionnant les différents récits sur ce que l'auteur considère comme plus favorable en termes de preuves, et se référant aux sources en se basant sur les noms et les pages. {cite:wikipedia-raheeq-en} Les chapitres principaux sont divisés en quatre parties : les Arabes fondés sur la terre, les peuples, les souverains, l'économie, la religion et la société avant l'islam ; puis la lignée, la naissance et l'éducation ; enfin la vie prophétique et l'appel durant l'ère meccane ; puis l'ère de Medina avec des campagnes et expéditions jusqu'au Pèlerinage d'adieu ; et le dernier chapitre sur la mort, la maisonnée, le caractère et la morale du Prophète. {cite:wikipedia-raheeq-ar}
 
 ## Éditions et traductions
-Les éditions arabes incluent celle de Darussalam de Riyad en 2002 et celle d'Uli al-Nuha li-l-Intaj al-I'lami en 1422 H, de 512 pages. {cite:wikipedia-raheeq-en} {cite:wikipedia-raheeq-ar} L'auteur a également écrit un abrégé, *Mukhtasar al-Raheeq al-Makhtum*, publié en 1424 AH. {cite:wikipedia-raheeq-ar} La traduction anglaise, *The Sealed Nectar*, a été publiée par Darussalam et Abdul Khaleq Rahmani l'a traduit en bengali en 530 pages. {cite:wikipedia-raheeq-en} Le livre contient des articles Wikipédia en quatorze langues, parmi lesquelles l'ourdou, le sindhi, le kurde et le lezgien. {cite:wikipedia-raheeq-en}
+Parmi ses éditions arabes figurent Dar Al-Salam à Riyad en 2002, et Awli Al-Nuha Media Production en 1422 H en 512 pages. {cite:wikipedia-raheeq-en} {cite:wikipedia-raheeq-ar} Son auteur est « Mukhtasar al-Raheeq al-Makhtum », publié en 1424 H. {cite:wikipedia-raheeq-ar} La traduction anglaise, « The Sealed Nectar », fut publiée par Dar es Salaam, puis traduite en bengali par Abdul Khaliq Rahmani, pour un total de 530 pages. {cite:wikipedia-raheeq-en} L'auteur publie des articles sur Wikipédia en quatorze langues, dont l'ourdou, le sindhi, le kurde et le yazighi. {cite:wikipedia-raheeq-en}
 
 ## Réception
-Les sources décrivent le livre comme ayant connu une grande popularité dans le monde musulman, une popularité relevée par la chercheuse Sofia Rehman dans une étude publiée par Oxford University Press en 2024. {cite:wikipedia-raheeq-en} Mubarakpuri lui-même a écrit que le livre avait rencontré un succès inattendu au moment de sa rédaction. {cite:wikipedia-raheeq-ar}
+Des sources mentionnent que ce livre a acquis une grande popularité dans le monde islamique, et la chercheuse Sophia Rahman l'a cité dans une étude publiée par Oxford University Press en 2024 à propos de cette diffusion. {cite:wikipedia-raheeq-en} Al-Mubarakfouri lui-même a déclaré que Dieu avait décrété l'acceptation de ce livre au-delà de leurs attentes au moment de sa rédaction. {cite:wikipedia-raheeq-ar}
 
 ## Dans le musée
-Le livre est utilisé comme source dans plusieurs archives du musée, à partir d'une copie numérisée dont la pagination a été vérifiée. {cite:mubarakpuri-raheeq}
+Le livre est utilisé comme source dans plusieurs archives biographiques dans les musées, avec des exemplaires scannés dont la numérotation des pages a été vérifiée. {cite:mubarakpuri-raheeq}
 
 ## Références
-- Wikipédia arabe, «الرحيق المختوم (كتاب)», révision 76191490. {cite:wikipedia-raheeq-ar}
-- Wikipédia en anglais, "Ar-Raheeq Al-Makhtum", révision 1379913395. {cite:wikipedia-raheeq-en}
-- al-Raheeq al-Makhtum, l'exemplaire de référence du musée. {cite:mubarakpuri-raheeq}
+- Wikipédia arabe, « Sealed Nectar (livre) », critique 76191490. {cite:wikipedia-raheeq-ar}
+- Wikipédia en anglais, « Ar-Raheeq Al-Makhtum », critique 1379913395. {cite:wikipedia-raheeq-en}
+- Nectar scellé, copie de référence du musée. {cite:mubarakpuri-raheeq}

@@ -2,22 +2,22 @@
 id: work/fatwa-aliftaa-jo-shaving-and-cutting-nails-while-in-janaba
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/fatwa-aliftaa-jo-shaving-and-cutting-nails-while-in-janaba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/fatwa-aliftaa-jo-shaving-and-cutting-nails-while-in-janaba.md}
 ---
 
 ## Résumé
 
-Une question concernant le rasage des poils et la coupe des ongles en état d'impureté rituelle majeure a été posée. [[group/general-iftaa-department-jordan|Le Département général de la sagesse (Iftaa) de Jordanie]] a répondu qu'il est recommandé à la personne concernée de ne rien retirer de son corps avant le bain rituel, en se référant aux ouvrages chaféites. {cite:aliftaa-jo fatwa 4526}
+Une question sur le raser des poils corporels et couper les ongles pour ceux qui sont dans le pétrin, répondit-il [[group/general-iftaa-department-jordan|Fatwa Département général de Jordanie]] Il est recommandé que la janabah ne laisse rien du corps sauf après le ghusl, selon les livres Shafi'i. {cite:aliftaa-jo fatwa 4526}
 
 ## La question
 
-La personne qui a posé la question a demandé : quel est le jugement concernant le rasage des poils du corps et la coupe des ongles pour une personne en état d'impureté rituelle majeure (janaba) ? {cite:aliftaa-jo fatwa 4526}
+La personne qui a posé la question a demandé : Quelles sont les règles concernant le rasage des poils corporels et la coupe des ongles pour quelqu'un ayant subi une impureté rituelle majeure ? {cite:aliftaa-jo fatwa 4526}
 
 ## La réponse
 
-Le Département a répondu qu'il est recommandé à une personne en état d'impureté majeure (janaba) de ne rien enlever de son corps avant le bain rituel, citant Bushra al-Karim bi-Sharh Masa'il al-Ta'lim (p. 135) selon lequel cette recommandation est justifiée par le fait que les parties du corps reviennent à la personne dans l'au-delà, impures, comme un rappel à l'ordre. Après quoi, seules les parties initiales disparaissent, et il est dit que chaque poil réclame sa purification. {cite:aliftaa-jo fatwa 4526} Il a également cité le commentaire d'al-Shibramallisi sur [[work/nihayat-al-muhtaj|Nihayat al-Muhtaj]] (2/341) selon lequel une personne souhaitant combiner rasage et bain le vendredi, alors qu'elle est en état d'impureté majeure, doit reporter le rasage après le bain, afin que celui-ci élimine toute trace d'impureté des cheveux. {cite:aliftaa-jo fatwa 4526}
+Le Département répondit qu'il est recommandé qu'une janabah ne prenne rien de son corps sauf après le ghusl, et cita Bushra al-Karim dans Sharh Masa'il al-Ta'leem (p. 135) selon laquelle cela est recommandé pour la janabah car ces parties lui reviennent dans l'au-delà, donc il revient en janabah pour pleurer pour lui-même, puis toutes les parties originelles sont retirées. On dit que chaque mèche de cheveux exige la janabah (la pureté du rituel principal). {cite:aliftaa-jo fatwa 4526} Ce livre cite les notes marginales d'Al-Shabramlsi dans [[work/nihayat-al-muhtaj|La fin de ceux dans le besoin]] (2/341) Que toute personne souhaitant combiner le rasage et le ghusl le vendredi devrait reporter le rasage pour le bien du ghusl si elle est dans un état d'impuretés rituelles majeures, afin que le ghusl retire son effet sur les cheveux. {cite:aliftaa-jo fatwa 4526}
 
-## À propos de ce disque
+## À propos de ce record
 
-Le Département général de la Fatwa de Jordanie a publié cette fatwa sur aliftaa.jo sous le numéro 4526, datée du 2 novembre 2026, dans la catégorie du bain rituel, en tant que fatwa brève. {cite:aliftaa-jo fatwa 4526} Le musée enregistre ce texte comme un document historique attribué à l'instance ou au savant qui l'a émis ; il ne formule aucune décision propre.
+Le Département de la fatwa jordanienne a émis cette fatwa sur son site web aliftaa.jo numéro 4526 datée du 2 novembre 2026, dans la catégorie du ghusl, et il s'agit d'une fatwa brève. {cite:aliftaa-jo fatwa 4526} Le musée consigne ce texte comme un document historique attribué à son auteur et n'émet pas de fatwa.

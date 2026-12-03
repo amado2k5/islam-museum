@@ -2,13 +2,13 @@
 id: work/fath-al-bari
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/fath-al-bari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/fath-al-bari.md}
 ---
 ## Résumé
-Fath al-Bari est le commentaire d'Ibn Hajar al-Asqalani sur le Sahih al-Bukhari, l'un des commentaires les plus complets sur le Sahih : il explique le vocabulaire et les chaînes de transmission, la jurisprudence de chaque hadith et les avis des savants. {cite:fath-al-bari}
+Fath al-Bari explique Sahih al-Bukhari d'Ibn Hajar al-Asqalani, l'un des commentaires les plus complets et exhaustifs sur Sahih : où il explique les paroles, la chaîne de transmission, la jurisprudence des hadiths et les paroles des érudits. {cite:fath-al-bari}
 
 ## Détails
-Ibn Hajar al-Asqalani (mort en 852 H) a rédigé ce commentaire du Sahih de l'imam al-Bukhari après une vie consacrée à l'étude du hadith et de ses sciences, en faisant une véritable encyclopédie de la jurisprudence du hadith : il explique les termes rares, examine les chaînes et les voies de transmission, tire la loi de chaque texte, transmet les opinions des savants sur les questions posées et, parfois, tranche entre elles. {cite:fath-al-bari}
+Ibn Hajar al-Asqalani (mort en 852 H) écrivit ce commentaire sur Sahih al-Imam al-Bukhari après une longue tradition de service dans les hadiths et son savoir, en faisant une encyclopédie de la jurisprudence des hadiths : il expliqua des mots rares, passa en revue les chaînes de transmission et les méthodes narratives, extraisit la jurisprudence du texte, transmettait les opinions des chercheurs sur des questions, et choisissait parfois entre les deux au gré de leur apparition. {cite:fath-al-bari}
 
-Il devint la première référence pour les lecteurs du Sahih al-Bukhari au cours des siècles suivants ; il est rare d'entreprendre une lecture sans le consulter. Ses éditions comprennent celle d'al-Matba'a al-Salafiyya et sa bibliothèque à al-Rawda, au Caire. {cite:fath-al-bari}
+Cette œuvre devint la principale référence pour ceux qui lisaient Sahih al-Bukhari au cours des siècles suivants, car il était rare de lire ses récits sans que les lecteurs ne se réfèrent à son commentaire ; parmi ses éditions figurent l'édition de la Salafiste Press et sa bibliothèque à Al-Rawdah, au Caire. {cite:fath-al-bari}

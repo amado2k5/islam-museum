@@ -2,22 +2,22 @@
 id: work/fatwa-aliftaa-jo-arranged-invoices-to-get-cash-from-islamic-banks
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/fatwa-aliftaa-jo-arranged-invoices-to-get-cash-from-islamic-banks.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/fatwa-aliftaa-jo-arranged-invoices-to-get-cash-from-islamic-banks.md}
 ---
 
 ## Résumé
 
-Une question relative aux factures truquées utilisées pour obtenir des liquidités auprès de banques islamiques a été posée. [[group/general-iftaa-department-jordan|Le Département général de l'Iftaa de Jordanie]] a répondu que le recours à des stratagèmes et à des factures truquées avec un vendeur pour obtenir des liquidités auprès de banques islamiques n'est pas autorisé, car cela rapproche la vente d'une transaction à intérêt. {cite:aliftaa-jo fatwa 4500}
+Une question concernant la facture convenue pour obtenir de l'argent liquide auprès de la banque islamique, à laquelle il a répondu [[group/general-iftaa-department-jordan|Fatwa Département général de Jordanie]] Il n'est pas permis d'éviter ou d'accepter que le vendeur obtienne de la liquidité auprès de la banque islamique, ni d'accepter que le vendeur soit rapproché d'une forme de transaction d'usure. {cite:aliftaa-jo fatwa 4500}
 
 ## La question
 
-La personne qui a posé la question demandait s'il était possible d'obtenir un financement auprès d'une banque islamique en présentant des factures convenues avec le vendeur, puis en encaissant le paiement une fois le financement approuvé, afin de rembourser des dettes et d'acheter une voiture. {cite:aliftaa-jo fatwa 4500}
+Le questionneur a demandé comment obtenir un financement auprès d'une banque islamique en apportant une facture approuvée par le vendeur, puis en prenant l'argent après approbation pour rembourser la dette et acheter une voiture. {cite:aliftaa-jo fatwa 4500}
 
 ## La réponse
 
-Le Département a répondu que l'objectif apparent de la transaction est d'obtenir des liquidités par une manœuvre frauduleuse, et que le recours à de telles manœuvres et la collusion avec d'autres parties pour obtenir des liquidités ne sont pas autorisés, car de tels procédés rapprochent la vente d'une transaction à intérêt. {cite:aliftaa-jo fatwa 4500} Il a cité un hadith rapporté par [[person/ibn-batta-al-ukbari-ubayd-allah|Ibn Batta]] dans [[work/ibtal-al-hiyal|Ibtal al-Hiyal]] (p. 47), considéré comme hasan par de nombreux savants, dont le sens est une mise en garde contre le fait de rendre licites les interdictions de Dieu par les moindres stratagèmes, et a fait référence à sa fatwa antérieure n° 516 sur l'interdiction des stratagèmes contre les banques islamiques. {cite:aliftaa-jo fatwa 4500}
+La Chambre a répondu que le but de la transaction était d'obtenir de l'argent liquide par fraude, et qu'il n'était pas permis de tromper ou d'accepter d'obtenir de la liquidité, car de telles astuces rapprochaient les ventes de la forme de transactions d'usure. {cite:aliftaa-jo fatwa 4500} Et j'ai cité un hadith qu'il a narré [[person/ibn-batta-al-ukbari-ubayd-allah|Ibn Batta]] dans [[work/ibtal-al-hiyal|Annulation de l'astuce]] (p.47) De nombreux chercheurs la considèrent comme positive, notamment l'interdiction de permettre des actes interdits avec même les plus petits trucs, en se référant à la fatwa précédente numéro 516 sur l'interdiction de la fraude bancaire islamique. {cite:aliftaa-jo fatwa 4500}
 
-## À propos de ce disque
+## À propos de ce record
 
-Le département général de l'Iftaa de Jordanie a publié cette fatwa sur aliftaa.jo sous le numéro 4500, datée du 22 juillet 2026. {cite:aliftaa-jo fatwa 4500} Le musée enregistre ce texte comme un document historique attribué à l'organisme ou au savant qui l'a émis ; il n'émet aucune décision propre.
+Le Département général de la fatwa jordanienne a publié cette fatwa sur son site internet aliftaa.jo numéro 4500 en date du 22 juillet 2026. {cite:aliftaa-jo fatwa 4500} Le musée consigne ce texte comme un document historique attribué à son auteur et n'émet pas de fatwa.

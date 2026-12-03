@@ -2,11 +2,11 @@
 id: work/durar-al-kaminah
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/durar-al-kaminah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/durar-al-kaminah.md}
 ---
 ## Vue d'ensemble
-Al-Durar al-Kamina est le dictionnaire des personnalités marquantes du VIIIe siècle de l'Hégire [[person/ibn-hajar-al-asqalani|établi par Ibn Hajar al-Asqalani]]. Il l'a classé par ordre alphabétique et a commencé, par une marque de bénédiction, par les personnes nommées Ibrahim, bien que, selon la logique, la hamza longue aurait dû figurer en premier. {cite:durar-kamina-jil-1993 1/6} Dans son introduction, il cite parmi ses sources la suite du Siyar A'lam al-Nubala' par al-Dhahabi, l'histoire de l'Égypte de Qutb al-Din al-Halabi et l'ouvrage d'Ibn Fadl Allah sur ses contemporains. {cite:durar-kamina-jil-1993 1/5}
+La Perle du Raid est [[person/ibn-hajar-al-asqalani|Ibn Hajar al-Asqalani]] Dictionnaire des personnalités marquantes de l'islam du VIIIe siècle. Ce dictionnaire est organisé par ordre alphabétique et commence, comme une bénédiction, par le soi-disant Ibrahim, bien que la longue hamza doive être précédée. {cite:durar-kamina-jil-1993 1/6} Dans son introduction, il mentionne parmi ses sources la continuation de la biographie d'Alam al-Nabala, l'histoire de l'Égypte de Qutb al-Din al-Halabi, ainsi que les œuvres d'Ibn Fadlallah sur ses contemporains. {cite:durar-kamina-jil-1993 1/5}
 
-## L'édition
-Salim al-Krenkow l'a corrigé à partir de trois manuscrits, dont une ancienne copie de la main de l'élève de l'auteur, al-Sakhawi ; Dar al-Jil à Beyrouth l'a imprimé en 1414/1993. {cite:durar-kamina-jil-1993 1/3}
+## Édition
+Salim Al-Krinko améliora le manuscrit en échange de trois manuscrits, dont un ancien manuscrit manuscrit par l'élève de l'écrivain Al-Sakhawi ; le manuscrit fut imprimé par Dar Al-Jeel à Beyrouth en 1414/1993. {cite:durar-kamina-jil-1993 1/3}
