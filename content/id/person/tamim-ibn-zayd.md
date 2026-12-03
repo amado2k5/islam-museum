@@ -2,15 +2,15 @@
 id: person/tamim-ibn-zayd
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/tamim-ibn-zayd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/tamim-ibn-zayd.md}
 ---
-## Ringkasan
-Tamim ibn Zayd al-Atbi menggantikan al-Junayd. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Tamim bin Zaid Al-Atabi, penguasa Sindh setelah Al-Junayd {cite:futuh-buldan-maarif-1407}.
 
-## Provinsinya
-Al-Baladhuri menyebutkan bahwa ia lemah dan lemah, serta termasuk orang Arab yang dermawan. Ia menemukan delapan belas ribu dirham di kas dengan jaminan, sehingga ia segera menghabiskannya. {cite:futuh-buldan-maarif-1407}
+## Masa pemerintahannya
+Al-Balduri menyebutkan bahwa ia lemah dan lemah, dan bahwa ia termasuk orang Arab yang paling dermawan. Ia menemukan delapan belas juta dirham di kas Sindh, sehingga ia buru-buru menggunakannya {cite:futuh-buldan-maarif-1407}.
 
-Al-Farazdaq menulis kepadanya mengenai penutupan Khunais al-Yarbu'i. Ketika nama itu menjadi sulit baginya, ia memerintahkan agar siapa pun yang memiliki huruf tersebut disegel. {cite:futuh-buldan-maarif-1407}
+Al-Farazdaq menulis kepadanya tentang pemecatan Khunays al-Yarbu'i. Ketika namanya tidak jelas baginya, ia memerintahkan pemecatan siapa pun yang menggunakan namanya dengan huruf seperti ini {cite:futuh-buldan-maarif-1407}.
 
-Ia meninggal tak lama setelah Dibal dengan air dari kerbau, dan selama masa kepemimpinannya, umat Muslim meninggalkan tanah India. {cite:futuh-buldan-maarif-1407}
+Ia meninggal di dekat Dibol, dekat perairan Buffalo, dan selama masa jabatannya, umat Muslim mundur dari tanah Indian {cite:futuh-buldan-maarif-1407}.
