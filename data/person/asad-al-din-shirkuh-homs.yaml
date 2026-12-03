@@ -3,11 +3,11 @@ class: person
 label: { ar: "أسد الدين شيركوه صاحب حمص", en: "Asad al-Din Shirkuh II of Homs", es: "Asad al-Din Shirkuh II of Homs", fr: "Asad al-Din Shirkuh II of Homs", ur: "حمص کا اسدالدین شرکوہ ثانی" }
 names:
   - { value: "الملك المجاهد أسد الدين شيركوه بن محمد بن شيركوه بن شادي", kind: full }
-born: { edtf: "1173", hijri: "0569", calendar: julian, precision: year, status: tradition, derived: true, note: "مولده سنة تسع وستين وخمسمائة قاله ابن خلكان {cite:shadharat-dhahab p. 184}." }
-died: { edtf: "1240", hijri: "0637-07-09", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي يوم الثلاثاء تاسع رجب بحمص سنة سبع وثلاثين وستمائة ودفن بتربة داخل البلد {cite:shadharat-dhahab p. 184}.", sources: [source/shadharat-dhahab] }
+born: { edtf: "1173", hijri: "0569", calendar: julian, precision: year, status: tradition, derived: true, note: "Ibn Khallikan, quoted by Ibn al-Imad (vol. 7 p. 322): born in 569 AH. The Julian year is derived.", sources: [source/shadharat-dhahab] }
+died: { edtf: "1240", hijri: "0637-07-09", calendar: julian, precision: day, status: tradition, derived: true, note: "Ibn Khallikan, quoted by Ibn al-Imad (vol. 7 p. 322): died on Tuesday the ninth of Rajab 637 AH at Homs and was buried in a tomb inside the town. The Julian year is derived.", sources: [source/shadharat-dhahab] }
 summary:
-  ar: "الملك المجاهد أسد الدين شيركوه بن محمد صاحب حمص، ابن أخي أسد الدين شيركوه صاحب صلاح الدين؛ وكانت له أيضاً الرحبة وتدمر وما كسا من بلاد الخابور، وخلف جماعة من الأولاد فقام مقامه في الملك ولده الملك المنصور ناصر الدين إبراهيم {cite:shadharat-dhahab p. 184}."
-  en: "Asad al-Din Shirkuh II of Homs (b. 569, d. Tuesday 9 Rajab 637) — nephew of Saladin's uncle, holding al-Rahba, Tadmur and the Khabur towns; succeeded by his son al-Malik al-Mansur Ibrahim {cite:shadharat-dhahab p. 184}."
+  ar: "الملك المجاهد أسد الدين شيركوه بن محمد بن شيركوه بن شادي صاحب حمص، ولد سنة 569هـ بحسب ابن خلكان وتوفي بحمص يوم الثلاثاء تاسع رجب سنة 637هـ ودُفن بتربة داخل البلد؛ وكانت له أيضاً الرحبة وتدمر وماكسين من بلد الخابور، وخلف جماعة من الأولاد فقام مقامه ولده الملك المنصور ناصر الدين إبراهيم. {cite:shadharat-dhahab vol. 7 p. 322}"
+  en: "Al-Malik al-Mujahid Asad al-Din Shirkuh ibn Muhammad ibn Shirkuh ibn Shadhi, lord of Homs, born in 569 AH according to Ibn Khallikan and dead at Homs on Tuesday 9 Rajab 637 AH, buried in a tomb inside the town; he also held al-Rahba, Tadmur and Makasin in the Khabur country and left a group of sons, one of whom, al-Malik al-Mansur Nasir al-Din Ibrahim, succeeded him. {cite:shadharat-dhahab vol. 7 p. 322}"
   es: "Asad al-Din Shirkuh II de Homs (n. 569, m. martes 9 Rajab 637) — sobrino del tío de Saladino, poseedor de las ciudades de al-Rahba, Tadmur y Khabur; sucedido por su hijo al-Malik al-Mansur Ibrahim {cite:shadharat-dhahab p. 184}."
   fr: "Asad al-Din Shirkuh II de Homs (né en 569, mort le mardi 9 Rajab 637) — neveu de l'oncle de Saladin, détenant al-Rahba, Tadmur et les villes de Khabur; remplacé par son fils al-Malik al-Mansur Ibrahim {cite:shadharat-dhahab p. 184}."
   ur: "حمص کا اسدالدین شرکوہ دوم ⁦(پیدائش 569، وفات منگل 9 رجب 637)⁩ - صلاح الدین کے چچا کا بھتیجا، الرحبہ، تدمر اور خبر قصبوں پر قابض؛ اس کے بیٹے المالک المنصور ابراہیم نے جانشین بنایا۔ 184}۔"
@@ -30,13 +30,14 @@ occupations:
 relations:
   - { type: ruler_of, target: place/homs, sources: [source/shadharat-dhahab] }
   - { type: died_in, target: place/homs, sources: [source/shadharat-dhahab] }
+  - { type: child_of, target: person/nasir-al-din-muhammad-ibn-shirkuh, sources: [source/shadharat-dhahab] }
 sources: [source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
 provenance:
   layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج5، سنة 637)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch85
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 322"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55

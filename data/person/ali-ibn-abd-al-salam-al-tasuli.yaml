@@ -1,8 +1,7 @@
 id: person/ali-ibn-abd-al-salam-al-tasuli
 class: person
 gender: male
-roles:
-- jurist
+roles: [jurist, judge]
 label:
   ar: التسولي علي بن عبد السلام
   en: Al-Tasuli, Ali ibn Abd al-Salam (Maliki jurist)
@@ -10,48 +9,38 @@ label:
   es: "Al-Tasuli, Ali ibn Abd al-Salam (Maliki jurist)"
   fr: "Al-Tasuli, Ali ibn Abd al-Salam (Maliki jurist)"
 summary:
-  ar: 'علي بن عبد السلام، أبو الحسن، التسولي المالكي، فقيه، توفي سنة 1258ه بحسب ما
-    ذكر المدخل. من تصانيفه: البهجة في شرح التحفة في فروع الفقه المالكي، وحاشية على
-    الزقاقية، وشرح الشامل. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3
-    p.7515} '
-  en: 'Ali ibn Abd al-Salam, Abu al-Hasan al-Tasuli, a Maliki jurist; the entry gives
-    his death as 1258 AH. His works include al-Bahja, a commentary on the Tuhfa in
-    Maliki furu'', a gloss on al-Zaqaqiya, and a commentary on al-Shamil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3
-    p.7514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7515} '
-  ur: 'علی بن عبد السلام ابوالحسن تسولی مالکی فقیہ؛ مدخل کے مطابق وفات 1258 ہجری ہے۔
-    تصانیف میں «البہجۃ فی شرح التحفۃ» فروع مالکی پر، «الزقاقیہ» پر حاشیہ، اور «شرح
-    الشامل» شامل ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3
-    p.7515} '
+  ar: 'علي بن عبد السلام بن علي، أبو الحسن التسولي، فقيه مالكي تسولي الأصل والمولد، نشأ بفاس وولي القضاء بها ثم بتطوان، صاحب «البهجة» شرح تحفة الحكام وشرح الشامل؛ توفي بفاس سنة 1258هـ ⁦(1842م)⁩ {cite:al-aalam vol. 4 pp. 299-300} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7514}.'
+  en: 'Ali ibn Abd al-Salam ibn Ali, Abu al-Hasan al-Tasuli, a Maliki jurist, Tasuli by origin and birth, who grew up in Fez and served as judge there and at Tetouan; author of al-Bahja, a commentary on the Tuhfat al-Hukkam, and of Sharh al-Shamil; he died in Fez in 1258 AH (1842 CE) {cite:al-aalam vol. 4 pp. 299-300} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7514}.'
+  ur: 'علی بن عبد السلام ابوالحسن تسولی مالکی فقیہ؛ مدخل کے مطابق وفات 1258 ہجری ہے۔ تصانیف میں «البہجۃ فی شرح التحفۃ» فروع مالکی پر، «الزقاقیہ» پر حاشیہ، اور «شرح الشامل» شامل ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7515} '
   es: "Ali ibn Abd al-Salam, Abu al-Hasan al-Tasuli, jurista Maliki; la entrada da su muerte en 1258 AH. Sus obras incluyen al-Bahja, un comentario sobre la Tuhfa en Maliki furu', una glosa sobre al-Zaqaqiya y un comentario sobre al-Shamil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7515}"
   fr: "Ali ibn Abd al-Salam, Abu al-Hasan al-Tasuli, un juriste malékite; l'entrée donne sa mort en 1258 AH. Ses œuvres comprennent al-Bahja, un commentaire sur le Tuhfa dans Maliki furu', une glose sur al-Zaqaqiya et un commentaire sur al-Shamil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7515}"
   tr: "Ali bin Abdülselam, Ebu el-Hasan, el-Tasavli el-Maliki, hukukçu, 1258 Hicri yılında öldü. Eserleri arasında: El-Bahjah fi Şerh el-Tuhfa fi Furu' el-Fiqh el-Maliki, Marginalia el-Zaqaqiyya üzerine ve Şerh el-Şamil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7515}"
   id: "Ali ibn Abd al-Salam, Abu al-Hasan, al-Tasawli al-Maliki, ahli hukum, wafat pada tahun 1258 H menurut entri tersebut. Di antara karya-karyanya: Al-Bahjah fi Sharh al-Tuhfa fi Furu' al-Fiqh al-Maliki, Marginalia tentang al-Zaqaqiyya, dan Sharh al-Shamil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 hlm.7514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7515}"
 wings:
-- people
+  - people
 themes:
-- law-and-courts
+  - law-and-courts
 periods:
-- period/mongol-post-mongol
+  - period/mongol-post-mongol
 regions:
-- maghreb
+  - maghreb
 provenance:
   layer: own-research
-  source: الموسوعة الفقهية الكويتية، نسخة نور بوك، ملحق تراجم الفقهاء، ص 7514-7515
-    من المسح
-  generated_by: "Devin (SWE-2 Flash High)"
-  model: "SWE-2 Flash High"
-  run: prose-fill-persons-batch44
+  source: al-Zirikli, al-A'lam, vol. 4 pp. 299-300; Mawsuat al-Fiqh al-Kuwaitiyya pp. 7514-7515 (earlier card)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-54
 sources:
-- source/fiqh-mawsua-kuwaitiyya-noor-v3
-status:
-  review: published
-  completeness: 3
+  - source/fiqh-mawsua-kuwaitiyya-noor-v3
+  - source/al-aalam
+status: {review: published, completeness: 3}
 occupations:
   - job: job/faqih
     kind: primary
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
-died: { edtf: "1842", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam (al-Zirikli)" }
+died: {edtf: '1842', hijri: '1258', calendar: gregorian, precision: year, status: tradition, derived: true, note: "Al-Zirikli, al-A'lam vol. 4 p. 299: 1258 AH = 1842 CE; also the Kuwaiti Encyclopaedia of Fiqh p. 7514.", sources: [source/al-aalam, source/fiqh-mawsua-kuwaitiyya-noor-v3]}
 relations:
-  - { type: lived_in, target: place/maghreb, note: "Only the record-level region (maghreb) is attested; broad-region edge flagged for review.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: low }
+  - {type: lived_in, target: place/fez, note: Grew up and served as judge in Fez (al-Zirikli vol. 4 pp. 299-300)., sources: [source/al-aalam]}
+  - {type: died_in, target: place/fez, sources: [source/al-aalam]}

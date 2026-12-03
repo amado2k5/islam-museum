@@ -1,12 +1,12 @@
 id: person/sayf-al-din-ghazi-i
 class: person
-label: { ar: "سيف الدين غازي بن زنكي" }
+label: {ar: "سيف الدين غازي بن زنكي"}
 names:
-  - { value: "سيف الدين غازي بن عماد الدين زنكي بن آق سنقر", kind: full }
+  - {value: "سيف الدين غازي بن عماد الدين زنكي بن آق سنقر", kind: full}
 gender: male
 summary:
-  ar: "صاحب الموصل وابن صاحبها عماد الدين زنكي، كان فيه دين وخير وشجاعة وإقدام، توفي في جمادى الآخرة سنة أربع وأربعين وخمس مئة وقد نيف على الأربعين وتملك بعده أخوه قطب الدين مودود {cite:shadharat-dhahab p. 619}."
-  en: "Sayf al-Din Ghazi I b. Zangi, lord of Mosul — a man of religion, courage and enterprise; he died in Jumada al-Akhira 544 past forty, succeeded by his brother Qutb al-Din Mawdud {cite:shadharat-dhahab p. 619}."
+  ar: "سيف الدين غازي، صاحب الموصل وابن صاحبها زنكي بن آق سنقر، كان فيه دين وخير وشجاعة وإقدام، توفي في جمادى الآخرة سنة 544هـ وقد نيف على الأربعين وتملك بعده أخوه قطب الدين مودود. {cite:shadharat-dhahab vol. 6 p. 228}"
+  en: "Sayf al-Din Ghazi, lord of Mosul and son of its ruler Zangi ibn Aq Sunqur, a man of religion, goodness, courage and enterprise; he died in Jumada al-Akhira 544 AH a little over forty, and his brother Qutb al-Din Mawdud took the rule after him. {cite:shadharat-dhahab vol. 6 p. 228}"
   es: "Sayf al-Din Ghazi I b. Zangi, señor de Mosul, un hombre de religión, coraje y emprendimiento; murió en Jumada al-Akhira 544, pasados los cuarenta años, y fue sucedido por su hermano Qutb al-Din Mawdud {cite:shadharat-dhahab p. 619}."
   fr: "Sayf al-Din Ghazi I b. Zangi, seigneur de Mossoul — un homme de religion, de courage et d'entreprise; il mourut en Jumada al-Akhira 544 après quarante ans, remplacé par son frère Qutb al-Din Mawdud {cite:shadharat-dhahab p. 619}."
   ur: "سیف الدین غازی اول زنگی، موصل کا مالک - ایک مذہب، جرات اور کاروبار کا آدمی؛ ان کی وفات جمادی الآخرہ 544 میں چالیس کے قریب ہوئی، ان کے بعد ان کے بھائی قطب الدین مودود نے وفات پائی۔ 619}۔"
@@ -16,15 +16,9 @@ roles: [ruler, military]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
-died: { edtf: "1149~", hijri: "0544-06~", calendar: julian, precision: month, status: tradition, derived: true, note: "جمادى الآخرة 544هـ {cite:shadharat-dhahab p. 619}", sources: [source/shadharat-dhahab] }
-relations:
-  - { type: child_of, target: person/imad-al-din-zangi }
-  - { type: ruler_of, target: place/mosul, sources: [source/shadharat-dhahab] }
-provenance:
-  layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج3، سنين 350–600)⁩"
-  generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
-  run: lib-shadharat-batch-22
-external_ids: { wikidata: "Q983411" }
+died: {edtf: "1149-10~", hijri: "0544-06", calendar: julian, precision: month, status: tradition, derived: true, sources: [source/shadharat-dhahab], note: "Died in Jumada al-Akhira 544 AH when a little over forty (Ibn al-Imad vol. 6 p. 228); the Julian month is derived."}
+relations: [{type: child_of, target: person/imad-al-din-zangi, sources: [source/shadharat-dhahab]}, {type: ruler_of, target: place/mosul, sources: [source/shadharat-dhahab]}]
+provenance: {layer: own-research, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 6 p. 228 (year 544 AH)", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
+external_ids: {wikidata: "Q983411"}
 sources: [source/shadharat-dhahab]
-status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
+status: {review: published, completeness: 3}

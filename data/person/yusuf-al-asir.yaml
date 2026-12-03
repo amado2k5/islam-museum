@@ -4,13 +4,13 @@ label: { ar: "يوسف الأسير", en: "Yusuf al-Asir", es: "Yusuf al-Asir", 
 names:
   - { kind: full, lang: ar, value: "يوسف بن عبد القادر بن محمد الحسيني الأسير" }
 gender: male
-roles: [scholar, writer]
+roles: [scholar, writer, jurist, poet]
 traditions: [sunni]
-born: { edtf: "1817", hijri: "1232", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1889", hijri: "1307", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1817", hijri: "1232", calendar: julian, precision: year, status: tradition, note: "Al-Zirikli (vol. 8 p. 238): 1232-1307 AH = 1817-1889 CE; born in Sidon.", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
+died: { edtf: "1889", hijri: "1307", calendar: julian, precision: year, status: tradition, note: "Al-Zirikli (vol. 8 pp. 238-239): died in Beirut.", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
-  ar: "من أسرة صيداوية عُرفت بلقب «الأسير»، نشأ في صيدا وحفظ القرآن ثم قصد دمشق عام 1832م لطلب العلم."
-  en: "From a family of Sidon known by the nickname al-Asir. He grew up in Sidon, memorized the Qur'an and went to Damascus in 1832 to study."
+  ar: "يوسف بن عبد القادر بن محمد الحسيني الأزهري، من بني الأسير، كاتب وفرضي وفقيه وشاعر من صيدا؛ درس بدمشق وبالأزهر سبع سنين، وتولى رئاسة كتّاب المحكمة الشرعية بطرابلس الشام والإفتاء في عكا، وعمل في جبل لبنان والآستانة وبيروت، وحرّر في الصحف؛ من كتبه «رائض الفرائض» و«ديوان شعر»؛ 1232 - 1307هـ. {cite:al-aalam vol. 8 p. 238} {cite:al-aalam vol. 8 p. 239}"
+  en: "Yusuf ibn Abd al-Qadir ibn Muhammad al-Husayni al-Azhari, of the Banu al-Asir, writer, faradi, jurist and poet of Sidon; he studied in Damascus and for seven years at al-Azhar, headed the clerks of the shari'a court of Tripoli in Syria, was mufti of Acre, worked in Mount Lebanon, Istanbul and Beirut and edited in the press; his books include Ra'id al-Fara'id and a Diwan; 1232-1307 AH. {cite:al-aalam vol. 8 p. 238} {cite:al-aalam vol. 8 p. 239}"
   es: "Proveniente de una familia de Sidón conocida con el sobrenombre de al-Asir, creció en Sidón, memorizó el Corán y se trasladó a Damasco en 1832 para estudiar."
   fr: "Issu d'une famille de Sidon connue sous le surnom d'al-Asir, il grandit à Sidon, mémorisa le Coran et se rendit à Damas en 1832 pour y étudier."
   ur: "صیدا کے ایک خاندان سے جو العسیر کے نام سے جانا جاتا ہے۔ وہ سیڈون میں پلا بڑھا، قرآن حفظ کیا اور 1832 میں دمشق میں تعلیم حاصل کرنے گیا۔"
@@ -24,13 +24,17 @@ story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
   - { type: traveled_to, target: place/damascus, sources: [source/wikidata], confidence: low, note: "He grew up in Sidon, memorized the Qur'an and went to Damascus in 1832 to study.'" }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+  - { type: born_in, target: place/sidon, sources: [source/al-aalam] }
+  - { type: traveled_to, target: place/istanbul, sources: [source/al-aalam] }
+  - { type: traveled_to, target: place/tripoli-al-sham, sources: [source/al-aalam] }
+  - { type: traveled_to, target: place/akka, sources: [source/al-aalam] }
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
 provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج1 ص692"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch63
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 8 pp. 238-239; Mawsuat A'lam al-Ulama wa-al-Udaba' vol. 1 p. 692"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55

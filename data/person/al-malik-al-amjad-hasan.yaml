@@ -3,10 +3,10 @@ class: person
 label: { ar: "الملك الأمجد حسن", en: "al-Malik al-Amjad Hasan", es: "al-Malik al-Amjad Hasan", fr: "al-Malik al-Amjad Hasan", ur: "الملک امجد حسن" }
 names:
   - { value: "الملك الأمجد حسن بن الملك الناصر داود بن الملك المعظم عيسى بن الملك العادل أيوب", kind: full }
-died: { edtf: "1272~", hijri: "0670", calendar: julian, precision: year, status: tradition, derived: true, note: "مات بدمشق ودفن بتربة جده الملك المعظم بسفح قاسيون سنة سبعين {cite:shadharat-dhahab p. 577}." }
+died: { edtf: "1272~", hijri: "0670", calendar: julian, precision: year, status: tradition, derived: true, note: "Ibn al-Imad lists him among the deaths of 670 AH (vol. 7 pp. 577-578); he died in Damascus and was buried in the mausoleum of his grandfather al-Mu'azzam at the foot of Qasiyun. The Julian year is derived.", sources: [source/shadharat-dhahab] }
 summary:
-  ar: "ابن الملك الناصر داود صاحب الكرك؛ كان من الفضلاء عنده مشاركة جيدة في كثير من العلوم وله معرفة تامة بالأدب، وتزهد وصحب المشايخ وكان لا يدخر عنهم شيئاً وكان كثير المروءة والاحتمال؛ مات بدمشق ودفن بتربة جده الملك المعظم بسفح قاسيون {cite:shadharat-dhahab p. 577}."
-  en: "Karak's prince, al-Nasir Dawud's son — 'of the virtuous, with real shares in many sciences and complete adab'; he renounced rank, kept the shaykhs' company and withheld nothing from them; buried in his grandfather al-Mu'azzam's turba at Qasyun's foot {cite:shadharat-dhahab p. 577}."
+  ar: "الملك الأمجد حسن بن الملك الناصر داود بن الملك المعظم عيسى؛ كان من الفضلاء، عنده مشاركة جيدة في كثير من العلوم ومعرفة تامة بالأدب، وتزهّد وصحب المشايخ وكان لا يدّخر عنهم شيئاً، كثير المروءة والاحتمال؛ مات بدمشق سنة 670هـ ودُفن بتربة جده الملك المعظم بسفح قاسيون. {cite:shadharat-dhahab vol. 7 p. 577} {cite:shadharat-dhahab vol. 7 p. 578}"
+  en: "Al-Malik al-Amjad Hasan, son of al-Malik al-Nasir Dawud and grandson of al-Malik al-Mu'azzam Isa; one of the accomplished, with a good share in many sciences and perfect knowledge of adab, he took to asceticism, kept company with the shaykhs and withheld nothing from them, very high in muruwwa and forbearance; he died in Damascus in 670 AH and was buried in his grandfather al-Mu'azzam's mausoleum at the foot of Qasiyun. {cite:shadharat-dhahab vol. 7 p. 577} {cite:shadharat-dhahab vol. 7 p. 578}"
   es: "Príncipe de Karak, hijo de al-Nasir Dawud — 'de los virtuosos, con verdadera participación en muchas ciencias y completo adab'; renunció a su rango, mantuvo la compañía de los shaykhs y no les ocultó nada; enterrado en la turba de su abuelo al-Mu'azzam a los pies de Qasyun {cite:shadharat-dhahab p. 577}."
   fr: "Le prince de Karak, fils d'al-Nasir Dawud — « des vertueux, avec de réelles parts dans de nombreuses sciences et une adab complète »; il renonça à son rang, garda la compagnie des cheikhs et ne leur cacha rien; enterré dans la turba de son grand-père al-Mu'azzam au pied de Qasyun {cite:shadharat-dhahab p. 577}."
   ur: "کرک کا شہزادہ، الناصر داؤد کا بیٹا - 'نیک لوگوں میں سے، بہت سے علوم اور مکمل ادب میں حقیقی حصص کے ساتھ'؛ اس نے عہدہ چھوڑ دیا، شیخوں کی صحبت اختیار کی اور ان سے کچھ نہیں روکا۔ اپنے دادا المعظم کی تربہ میں قصیون کے قدموں میں دفن کیا گیا۔ 577}۔"
@@ -34,13 +34,14 @@ occupations:
 relations:
   - { type: died_in, target: place/damascus, note: "From text: مات بدمشق ودفن بتربة جده الملك المع", sources: [source/shadharat-dhahab] }
   - { type: buried_in, target: place/damascus, sources: [source/shadharat-dhahab] }
+  - { type: child_of, target: person/al-malik-al-nasir-salah-al-din-dawud, sources: [source/shadharat-dhahab] }
 sources: [source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
 provenance:
   layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج7، سنة 670)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch109
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 pp. 577-578"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55

@@ -1,11 +1,11 @@
 id: person/zaim-al-din-yahya-ibn-abdallah
 class: person
-label: { ar: "زعيم الدين يحيى بن عبد الله", en: "Za'im al-Din Yahya ibn Abdallah", es: "Za'im al-Din Yahya ibn Abdallah", fr: "Za'im al-Din Yahya ibn Abdallah", ur: "ضعیم الدین یحییٰ بن عبداللہ" }
-born: { edtf: "1117", hijri: "0511", calendar: julian, precision: day, status: tradition, derived: true, note: "ولادته ليلة الجمعة بعد العشاء الآخير التاسع والعشرين من صفر سنة إحدى عشرة وخمسمائة {cite:wafayat-ayan}." }
-died: { edtf: "1175", hijri: "0570", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي للعشرين من شهر ربيع الأول سنة سبعين وخمسمائة ببغداد ودفن في الحربية {cite:wafayat-ayan}." }
+label: {ar: "زعيم الدين يحيى بن عبد الله", en: "Za'im al-Din Yahya ibn Abdallah", es: "Za'im al-Din Yahya ibn Abdallah", fr: "Za'im al-Din Yahya ibn Abdallah", ur: "ضعیم الدین یحییٰ بن عبداللہ"}
+born: {edtf: "1117-07-02~", hijri: "0511-02-29", calendar: julian, precision: day, status: tradition, derived: true, sources: [source/wafayat-ayan], note: "Born on the night of Friday, 29 Safar 511 AH (Ibn Khallikan vol. 6 p. 244). The earlier card gave only the year; the Julian day is derived by the tabular conversion and may differ by a day or two."}
+died: {edtf: "1174-10-19~", hijri: "0570-03-20", calendar: julian, precision: day, status: tradition, derived: true, sources: [source/wafayat-ayan, source/al-aalam], note: "Died on the night of 20 Rabi' al-Awwal 570 AH in Baghdad (Ibn Khallikan vol. 6 p. 244); al-Zirikli gives 570 AH = 1174 CE. The earlier card gave 1175, but 570 AH began in August 1174; the Julian day is derived."}
 summary:
-  ar: "أبو الفضل يحيى بن أبي القاسم عبد الله بن محمد بن المعمر ابن جعفر الملقب زعيم الدين؛ تولى النظر بالمخزن في جمادى الآخرة سنة اثنتين وأربعين وخمسمائة إلى سنة سبع وستين ففيها ناب في الوزارة بعد عزل أبي الفرج ابن المظفر ولم يزل على ذلك إلى أن توفي؛ وكان مشكوراً محمود الطريقة عند أهل العلم {cite:wafayat-ayan}."
-  en: "Za'im al-Din Abu al-Fadl Yahya b. Abdallah Ibn Ja'far (511–570) — Abbasid finance official; supervised the treasury from 542 to 567, then deputized as vizier after Ibn al-Muzaffar's dismissal; praised for his conduct among the learned {cite:wafayat-ayan}."
+  ar: "أبو الفضل يحيى بن أبي القاسم عبد الله بن محمد بن المعمر بن جعفر، الملقب زعيم الدين، تولى النظر بالمخزن للمقتفي والمستنجد والمستضيء وناب في الوزارة وحج بالناس عدة سنين؛ وُلد سنة 511هـ وتوفي ببغداد سنة 570هـ ⁦(1174م)⁩. {cite:al-aalam vol. 8 p. 140} {cite:wafayat-ayan vol. 6 pp. 243-244}"
+  en: "Abu al-Fadl Yahya ibn Abi al-Qasim Abd Allah ibn Muhammad ibn al-Ma'mar ibn Ja'far, titled Za'im al-Din, keeper of the Abbasid treasury under al-Muqtafi, al-Mustanjid and al-Mustadi, deputy vizier and leader of the pilgrimage for several years; born 511 AH, died in Baghdad in 570 AH (1174 CE). {cite:al-aalam vol. 8 p. 140} {cite:wafayat-ayan vol. 6 pp. 243-244}"
   es: "Za'im al-Din Abu al-Fadl Yahya b. Abdallah Ibn Ja'far (511–570) — Funcionario de finanzas abasí; supervisó el tesoro desde 542 hasta 567, luego fue nombrado visir después de la destitución de Ibn al-Muzaffar; elogiado por su conducta entre los eruditos {cite:wafayat-ayan}."
   fr: "Za'im al-Din Abu al-Fadl Yahya b. Abdallah Ibn Ja'far (511–570) — fonctionnaire financier abbasside; a supervisé le trésor de 542 à 567, puis a été nommé vizir après le renvoi d'Ibn al-Muzaffar; loué pour sa conduite parmi les savants {cite:wafayat-ayan}."
   ur: "ضعیم الدین ابو الفضل یحییٰ بی۔ عبداللہ ابن جعفر (511-570) - عباسی مالیاتی اہلکار؛ 542 سے 567 تک خزانے کی نگرانی کی، پھر ابن المظفر کی برطرفی کے بعد وزیر کے طور پر تعینات کیا گیا۔ اہل علم کے درمیان ان کے طرز عمل کی تعریف کی گئی۔"
@@ -14,15 +14,8 @@ summary:
 gender: male
 wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
-provenance:
-  layer: own-research
-  source: "وفيات الأعيان لابن خلكان — الجزء السادس ⁦(عارضة 328 داخل ترجمة ابن هبيرة)⁩، طبعة إحسان عباس، النص المقروء آلياً (djvu) من archive.org"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch100
-sources: [source/wafayat-ayan]
-status:
-  review: published
-  completeness: 3
-relations:
-  - { type: lived_in, target: place/al-harbiyya, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/wafayat-ayan] }
+provenance: {layer: own-research, source: "al-Zirikli, al-A'lam, vol. 8 p. 140; Ibn Khallikan, Wafayat al-A'yan, vol. 6 pp. 243-244", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
+sources: [source/wafayat-ayan, source/al-aalam]
+status: {review: published, completeness: 3}
+relations: [{type: died_in, target: place/baghdad, sources: [source/wafayat-ayan, source/al-aalam]}, {type: buried_in, target: place/al-harbiyya, sources: [source/wafayat-ayan], note: "Buried the next day in a tomb of his own."}]
+names: [{kind: full, lang: ar, value: "يحيى بن أبي القاسم عبد الله بن محمد بن المعمر بن جعفر"}, {kind: kunya, lang: ar, value: "أبو الفضل"}, {kind: laqab, lang: ar, value: "زعيم الدين"}]

@@ -1,16 +1,16 @@
 id: person/ibn-al-hashsha-abu-jafar-ahmad-ibn-muhammad
 class: person
-label: { ar: "ابن الحشاء أبو جعفر أحمد بن محمد", en: "Ibn al-Hashsha Abu Ja'far Ahmad ibn Muhammad", es: "Ibn al-Hashsha Abu Ja'far Ahmad ibn Muhammad", fr: "Ibn al-Hashsha Abu Ja'far Ahmad ibn Muhammad", ur: "ابن الحشاء ابو جعفر احمد بن محمد" }
+label: {ar: "ابن الحشاء أبو جعفر أحمد بن محمد", en: "Ibn al-Hashsha Abu Ja'far Ahmad ibn Muhammad", es: "Ibn al-Hashsha Abu Ja'far Ahmad ibn Muhammad", fr: "Ibn al-Hashsha Abu Ja'far Ahmad ibn Muhammad", ur: "ابن الحشاء ابو جعفر احمد بن محمد"}
 names:
-  - { kind: full, lang: ar, value: "أبو جعفر أحمد بن محمد بن الحشاء" }
-  - { kind: kunya, lang: ar, value: "أبو جعفر" }
+  - {kind: full, lang: ar, value: "أبو جعفر أحمد بن محمد بن الحشاء"}
+  - {kind: kunya, lang: ar, value: "أبو جعفر"}
 gender: male
-roles: [physician]
+roles: [physician, jurist]
 traditions: [sunni]
-died: { edtf: "1249", hijri: "0647", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: {edtf: "1250~", hijri: "0647~", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba], note: "Al-Zirikli, al-A'lam vol. 1 p. 219: about 647 AH = about 1250 CE; the Mawsuat gives 647 AH = 1249 CE."}
 summary:
-  ar: "طبيب عاش في النصف الأول من القرن السابع الهجري بتونس، وتوفي سنة 647هـ ⁦(1249م)⁩."
-  en: "Physician who lived in Tunis in the first half of the seventh century AH; died 647 AH (1249 CE)."
+  ar: "أحمد بن محمد، أبو جعفر، ابن الحشاء، فقيه حكيم عند الزركلي وطبيب عند موسوعة أعلام العلماء، عاصر أبا زكريا الحفصي بتونس وصنف بإشارته «مفيد العلوم»، معجم مختصر في أسماء العقاقير الطبية وأعضاء الإنسان والأمراض؛ توفي نحو سنة 647هـ. {cite:al-aalam vol. 1 p. 219}"
+  en: "Ahmad ibn Muhammad, Abu Ja'far, Ibn al-Hashsha, a jurist and sage in al-Zirikli and a physician in the Mawsuat, a contemporary of Abu Zakariya al-Hafsi in Tunis; at his suggestion he wrote Mufid al-Ulum, a short dictionary of medicinal drugs, parts of the body and diseases. He died about 647 AH. {cite:al-aalam vol. 1 p. 219}"
   es: "Médico que vivió en Túnez en la primera mitad del siglo VII d. C.; murió en el año 647 d. C. (1249 d. C.)."
   fr: "Médecin ayant vécu à Tunis dans la première moitié du VIIe siècle AH; mort en 647 AH (1249 CE)."
   ur: "ساتویں صدی ہجری کے پہلے نصف میں تیونس میں مقیم طبیب؛ وفات 647ھ ⁦(1249ء)⁩۔"
@@ -21,20 +21,12 @@ themes: [medicine]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [maghreb]
 story_roles:
-  - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-relations:
-  - { type: lived_in, target: place/tunis, confidence: low, note: "Associated with Tunis per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
+  - {role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba]}
+relations: [{type: lived_in, target: place/tunis, sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba], note: "A contemporary of Abu Zakariya al-Hafsi in Tunis (al-Zirikli vol. 1 p. 219)."}]
 tags: [tibb-browser, tibb-tibb]
-sources: [source/mawsuat-a3lam-ulama-adaba]
-status:
-  review: published
-  completeness: 3
-provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج7 ص7"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch57
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
+status: {review: published, completeness: 3}
+provenance: {layer: own-research, source: "al-Zirikli, al-A'lam, vol. 1 p. 219; Mawsuat A'lam al-Ulama wa-al-Udaba vol. 7 p. 7", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
 occupations:
   - job: job/physician
     kind: primary

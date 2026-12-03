@@ -6,14 +6,15 @@ names:
   - { kind: kunya, lang: ar, value: "أبو المكارم" }
   - { kind: nisba, lang: ar, value: "التلعفري" }
   - { kind: nisba, lang: ar, value: "الموصلي" }
+  - { kind: kunya, lang: ar, value: "أبو عبد الله" }
 gender: male
-roles: [scholar, historian]
+roles: [scholar, historian, poet]
 traditions: [sunni]
-born: { edtf: "1196", hijri: "0593", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1276", hijri: "0675", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1196", hijri: "0593", calendar: julian, precision: year, status: tradition, note: "Hijri year 593 in both the encyclopaedia and al-Zirikli (vol. 7 p. 151); al-Zirikli converts it to 1197 CE, the card to 1196 CE (593 AH runs from December 1196 to November 1197).", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
+died: { edtf: "1276", hijri: "0675", calendar: julian, precision: year, status: tradition, note: "Hijri year 675 in both sources; al-Zirikli converts it to 1277 CE, the card to 1276 CE (675 AH runs from June 1276 to June 1277). Al-Zirikli says he died in Hama.", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
-  ar: "شهاب الدين أبو المكارم محمد بن يوسف التلعفري، ولد بالموصل سنة 593هـ ⁦(1196م)⁩ وتوفي سنة 675هـ ⁦(1276م)⁩."
-  en: "Shihab al-Din Abu al-Makarim Muhammad ibn Yusuf al-Tala'fari, born in Mosul in 593 AH (1196 CE) and died 675 AH (1276 CE)."
+  ar: "شهاب الدين محمد بن يوسف بن مسعود الشيباني التلعفري الموصلي، شاعر ولد بالموصل وسافر إلى دمشق فكان من شعراء الملك الأشرف موسى الأيوبي، ثم ساءت حاله بالقمار وتوفي بحماة؛ حياته 593 - 675هـ. {cite:al-aalam vol. 7 p. 151} {cite:mawsuat-a3lam-ulama-adaba}"
+  en: "Shihab al-Din Muhammad ibn Yusuf ibn Mas'ud al-Shaybani al-Tala'fari al-Mawsili, a poet born in Mosul who went to Damascus as one of the poets of the Ayyubid al-Malik al-Ashraf Musa, was ruined by gambling and died in Hama; 593-675 AH. {cite:al-aalam vol. 7 p. 151} {cite:mawsuat-a3lam-ulama-adaba}"
   fr: "Shihab al-Din Abu al-Makarim Muhammad ibn Yusuf al-Tala'fari, né à Mossoul en 593 de l’hégire (1196 de notre ère) et décédé en 675 de l’hégire (1276 de notre ère)."
   es: "Shihab al-Din Abu al-Makarim Muhammad ibn Yusuf al-Tala'fari, nacido en Mosul en 593 d.H. (1196 d.C.) y fallecido en 675 d.H. (1276 d.C.)."
   ur: "شہاب الدین ابو المکارم محمد ابن یوسف الطلفاری، موصل میں 593 ہجری ⁦(1196 عیسوی)⁩ میں پیدا ہوئے اور وفات 675 ہجری ⁦(1276 عیسوی)⁩ میں ہوئی۔"
@@ -26,15 +27,18 @@ regions: [levant-iraq]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 external_ids: { wikidata: "Q12219173", viaf: "71277132" }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam, source/wikidata]
 status:
   review: published
   completeness: 3
 provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج4 ص565"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch54
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 7 p. 151; Mawsuat A'lam al-Ulama wa-al-Udaba' (Dar al-Jil 2004) vol. 4 p. 565"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55
 relations:
   - { type: born_in, target: place/mosul, note: "From text: born in Mosul", sources: [source/mawsuat-a3lam-ulama-adaba] }
+  - { type: died_in, target: place/hama, sources: [source/al-aalam] }
+  - { type: traveled_to, target: place/damascus, sources: [source/al-aalam] }
+  - { type: traveled_to, target: place/aleppo, sources: [source/al-aalam] }

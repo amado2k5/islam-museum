@@ -4,8 +4,8 @@ label: { ar: "الحسن بن الحافظ لدين الله" }
 names:
   - { value: "الحسن بن الحافظ لدين الله عبد المجيد العبيدي المصري", kind: full }
 summary:
-  ar: "الحسن بن الحافظ لدين الله عبد المجيد العبيدي؛ ولي عهد أبيه ووزيره، ولي ثلاثة أعوام فظلم وغشم وفتك حتى إنه قتل في ليلة أربعين أميراً فخافه أبوه وجهز لحربه جماعة فالتقاهم واختلطت مصر، ثم دس عليه أبوه من سقاه سماً فهلك سنة تسع وعشرين وخمسمائة {cite:shadharat-dhahab p. 570}."
-  en: "Al-Hasan ibn al-Hafiz li-Din Allah Abd al-Majid, the Ubaydid; his father's heir-apparent and vizier for three years — tyrannical and violent, killing forty amirs in a single night until his father feared him and armed men against him; Egypt was convulsed, then the father sent him a poisoner who made him drink, and he perished in 529 {cite:shadharat-dhahab p. 570}."
+  ar: "الحسن بن الحافظ لدين الله عبد المجيد العبيدي الفاطمي؛ استوزره أبوه سنة 526هـ وخطب له بولاية العهد فاستبدّ بالأمور ثلاثة أعوام، وقتل من الأمراء جمعاً، فخافه أبوه ودسّ له سماً فهلك بمصر سنة 529هـ. {cite:al-aalam vol. 2 p. 198} {cite:shadharat-dhahab vol. 6 p. 148}"
+  en: "Al-Hasan ibn al-Hafiz li-Din Allah Abd al-Majid, the Ubaydid Fatimid; made vizier by his father in 526 AH with the khutba read for him as heir, he took control of affairs for three years and had many emirs killed, until his father, fearing him, had him poisoned in Egypt in 529 AH. {cite:al-aalam vol. 2 p. 198} {cite:shadharat-dhahab vol. 6 p. 148}"
   es: "Al-Hasan ibn al-Hafiz li-Din Allah Abd al-Majid, el Ubaydid; heredero aparente de su padre y visir durante tres años, tiránico y violento, mató a cuarenta emires en una sola noche hasta que su padre le temió y armó hombres contra él; Egipto se convulsionó, entonces el padre le envió un envenenador que le hizo beber y pereció en 529 {cite:shadharat-dhahab p. 570}."
   fr: "Al-Hasan ibn al-Hafiz li-Din Allah Abd al-Majid, l'Ubaydid; héritier présomptif et vizir de son père pendant trois ans — tyrannique et violent, tuant quarante émirs en une seule nuit jusqu'à ce que son père le craigne et arme des hommes contre lui; l'Égypte fut convulsée, puis le père lui envoya un empoisonneur qui le fit boire, et il périt en 529 {cite:shadharat-dhahab p. 570}."
   ur: "الحسن بن الحافظ لدین اللہ عبد الماجد، عبیدیت؛ تین سال تک اس کے والد کا وارث اور ظاہری وزیر - جابر اور متشدد، ایک ہی رات میں چالیس امیروں کو قتل کر دیا یہاں تک کہ اس کے والد اس سے ڈر گئے اور اس کے خلاف مسلح افراد کو مسلح کیا۔ مصر کو آہستگی ہوئی، پھر باپ نے اسے زہر بھیجا جس نے اسے پلایا اور وہ 529 میں ہلاک ہو گیا۔ 570}۔"
@@ -23,17 +23,19 @@ died:
   precision: year
   status: tradition
   derived: true
-  note: "سقاه أبوه الحافظ سماً فهلك سنة تسع وعشرين وخمسمائة {cite:shadharat-dhahab p. 570}؛ التحويل مشتق."
+  note: "Al-Zirikli (vol. 2 p. 198): died 529 AH = 1135 CE, no birth year; Ibn al-Imad (vol. 6 p. 148) says his father had him poisoned. The Julian year is derived."
+  sources: [source/al-aalam, source/shadharat-dhahab]
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Associated with Egypt per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
   - { type: child_of, target: person/al-hafiz-fatimid, sources: [source/shadharat-dhahab] }
+  - { type: died_in, target: place/misr, sources: [source/al-aalam] }
 provenance:
   layer: own-research
-  source: "شذرات الذهب لابن العماد — الجزء الرابع، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch105
-sources: [source/shadharat-dhahab]
+  source: "al-Zirikli, al-A'lam, vol. 2 p. 198; Ibn al-Imad, Shadharat al-Dhahab, vol. 6 p. 148"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55
+sources: [source/shadharat-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3

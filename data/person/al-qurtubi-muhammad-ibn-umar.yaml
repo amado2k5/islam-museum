@@ -4,30 +4,31 @@ tags: [qiraat-browser, qiraat-people, qiraat-readers, qiraat-readings]
 label: { ar: "القرطبي المقريء", en: "al-Qurtubi the muqri'", fr: "al-Qurtubi, le récitant", es: "al-Qurtubi the muqri'", ur: "القرطبی مقری" }
 names:
   - { value: "أبو عبد الله محمد بن عمر القرطبي المقريء المالكي", kind: full }
-died: { edtf: "1233", hijri: "0631", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي بالمدينة المنورة في صفر سنة إحدى وثلاثين وستمائة {cite:shadharat-dhahab p. 145}." }
+died: { edtf: "1233-11", hijri: "0631-02", calendar: julian, precision: month, status: tradition, derived: true, note: "Ibn al-Imad lists him among the deaths of 631 AH; he died in Medina in Safar (vol. 7 p. 255). The Julian month is derived.", sources: [source/shadharat-dhahab] }
 summary:
-  ar: "الرجل الصالح المالكي؛ حج وسمع من عبد المنعم بن الفراوي وطائفة، وقرأ القراءات على أبي القاسم الشاطبي، وكان إماماً زاهداً متقناً بارعاً في عدة علوم كالفقه والقراءات والعربية، طويل الباع في التفسير؛ توفي بالمدينة المنورة في صفر {cite:shadharat-dhahab p. 145}."
-  en: "al-Qurtubi Abu Abdallah Muhammad b. Umar (d. Safar 631) — the Maliki muqri' who read the seven readings under al-Shatibi himself; ascetic imam, long of reach in tafsir; died at Medina {cite:shadharat-dhahab p. 145}."
+  ar: "أبو عبد الله محمد بن عمر القرطبي المقرئ المالكي، الرجل الصالح؛ حجّ وسمع من عبد المنعم بن الفراوي وطائفة، وقرأ القراءات على أبي القاسم الشاطبي، وكان إماماً زاهداً متقناً بارعاً في الفقه والقراءات والعربية، طويل الباع في التفسير؛ توفي بالمدينة المنورة في صفر سنة 631هـ. {cite:shadharat-dhahab vol. 7 p. 254} {cite:shadharat-dhahab vol. 7 p. 255}"
+  en: "Abu Abd Allah Muhammad ibn Umar al-Qurtubi, the Maliki muqri' and righteous man; he made the pilgrimage, heard from Abd al-Mun'im ibn al-Farawi and a group, read the readings under Abu al-Qasim al-Shatibi, and was an imam, an ascetic, exact and brilliant in jurisprudence, the readings and Arabic, long of reach in exegesis; he died in Medina in Safar 631 AH. {cite:shadharat-dhahab vol. 7 p. 254} {cite:shadharat-dhahab vol. 7 p. 255}"
   fr: "al-Qurtubi Abu Abdallah Muhammad b. Umar (d. Safar 631) – le Maliki muqri' qui a lu les sept lectures sous al-Shatibi lui-même ; imam ascétique, longue portée en tafsir ; est mort à Médine {cite:shadharat-dhahab p. 145}."
   es: "al-Qurtubi Abu Abdallah Muhammad b. Umar (m. Safar 631): el muqri' de Maliki que leyó las siete lecturas bajo la dirección del propio al-Shatibi; imán asceta, de largo alcance en tafsir; murió en Medina {cite:shadharat-dhahab p. 145}."
   ur: "القرطبی ابو عبداللہ محمد بن عمر ⁦(متوفی صفر 631)⁩ - مالکی مقری جو خود الشاطبی کے تحت سات قراءتیں پڑھتے ہیں۔ سنیاسی امام، تفسیر میں طویل رسائی؛ مدینہ میں وفات پائی۔ 145}۔"
   tr: "Doğru Maliki adamı; Hac yaptı ve Abdülmunim bin Feravi ile bir gruptan dinledi, Kur'an okumalarını Ebu el-Kasım el-Şatibi'nin yanında inceledi ve fıkıh, Kur'an okumaları ve Arapça gibi çeşitli bilimlerde yetenekli, münzevi, yetenekli bir imamdı. Tafsirde çok yetkindi; Medine'de Sefer'de vefat etti {cite:shadharat-dhahab p. 145}."
   id: "Seorang Malki yang berwibawa; ia melaksanakan Haji dan mendengar dari Abd al-Mun'im ibn al-Farawi serta kelompoknya, mempelajari bacaan Al-Qur'an di bawah bimbingan Abu al-Qasim al-Shatibi, dan merupakan seorang pertapa yang terampil dalam berbagai ilmu seperti firitur, bacaan Al-Qur'an, dan bahasa Arab. Ia sangat mahir dalam tafsir; ia meninggal di Madinah di Safar {cite:shadharat-dhahab p. 145}."
 gender: male
-roles: [scholar]
+roles: [scholar, reciter]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [andalus-europe, arabia]
 relations:
   - { type: died_in, target: place/medina, note: "From text: died at Medina", sources: [source/shadharat-dhahab] }
   - { type: died_in, target: place/medina, sources: [source/shadharat-dhahab] }
+  - { type: student_of, target: person/al-shatibi, role: "قرأ عليه القراءات", sources: [source/shadharat-dhahab] }
 sources: [source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
 provenance:
   layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج5، سنة 631)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch101
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 pp. 254-255"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55

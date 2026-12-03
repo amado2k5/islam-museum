@@ -1,11 +1,10 @@
 id: person/ayn-al-qudat-al-hamadhani
 class: person
-label: { ar: "عين القضاة الهمذاني" }
-names:
-  - { value: "أبو المعالي عبد الله بن محمد الميانجي عين القضاة الهمذاني", kind: full }
+label: {ar: "عين القضاة الهمذاني", en: Ayn al-Qudat al-Hamadhani}
+names: [{kind: full, lang: ar, value: "عبد الله بن محمد بن علي بن الحسن"}, {kind: kunya, lang: ar, value: "أبو المعالي"}, {kind: laqab, lang: ar, value: "عين القضاة"}, {kind: nisba, lang: ar, value: "الهمذاني الميانجي"}]
 summary:
-  ar: "الفقيه العلامة الأديب أبو المعالي عبد الله بن محمد الميانجي — من ميانة بلد بأذربيجان — أحد من كان يُضرب به المثل في الذكاء؛ دخل في التصوف ودقائقه ومعاني إشارات القوم حتى ارتبط عليه الخلق، ثم صُلب بهمذان على تلك الألفاظ الكفرية سنة خمس وعشرين وخمسمائة {cite:shadharat-dhahab p. 555}."
-  en: "The jurist, scholar and litterateur Abu al-Ma'ali Abdallah ibn Muhammad al-Miyanji — of Miyana in Azerbaijan — proverbial for brilliance; he entered Sufism and its subtleties until people flocked to him, then was crucified at Hamadan over those utterances deemed unbelief, in 525 {cite:shadharat-dhahab p. 555}."
+  ar: "أبو المعالي عبد الله بن محمد بن علي بن الحسن، عين القضاة الهمذاني الميانجي، متكلم شاعر عالم بفقه الشافعية من تلاميذ الغزالي، كان يضرب به المثل في الذكاء ودخل في دقائق التصوف، وصُلب بهمذان سنة 525هـ ⁦(1131م)⁩؛ وتختلف أقوال العلماء في سبب قتله. {cite:al-aalam vol. 4 p. 123}"
+  en: "Abu al-Ma'ali Abd Allah ibn Muhammad ibn Ali ibn al-Hasan, Ayn al-Qudat al-Hamadhani al-Miyanji, theologian and poet, scholar of Shafi'i law and student of al-Ghazali, proverbial for his intelligence and deep in Sufism; he was crucified at Hamadan in 525 AH (1131 CE), and later authors differ on the reason. {cite:al-aalam vol. 4 p. 123}"
   es: "El jurista, erudito y literato Abu al-Ma'ali Abdallah ibn Muhammad al-Miyanji —de Miyana en Azerbaiyán— proverbial por su brillantez; se adentró en el sufismo y sus sutilezas hasta que la gente acudió a él, y luego fue crucificado en Hamadán por aquellas declaraciones consideradas incredulidad, en 525 {cite:shadharat-dhahab p. 555}."
   fr: "Le juriste, érudit et homme de lettres Abu al-Ma'ali Abdallah ibn Muhammad al-Miyanji — de Miyana en Azerbaïdjan — proverbial pour sa brillance; il entra dans le soufisme et ses subtilités jusqu'à ce que les gens affluent vers lui, puis fut crucifié à Hamadan pour ces propos considérés comme de l'incroyance, en 525 {cite:shadharat-dhahab p. 555}."
   ur: "فقیہ، عالم اور ادیب ابو المعالی عبد اللہ ابن محمد المیانجی - آذربائیجان میں میانہ کے - شاندار کے لئے کہاوت؛ وہ تصوف اور اس کی باریکیوں میں داخل ہوا یہاں تک کہ لوگ اس کے پاس آنے لگے، پھر 525 میں ان باتوں پر جن کو کفر سمجھا جاتا تھا ہمدان میں مصلوب کیا گیا۔ 555}۔"
@@ -13,29 +12,14 @@ summary:
   id: "Ahli hukum, cendekiawan, dan tokoh sastra Abu al-Ma'ali Abdullah ibn Muhammad al-Miyanji — dari Miyana Balad di Azerbaijan — adalah salah satu yang dianggap sebagai teladan kecerdasan; ia mendalami tasawuf, kehalusannya, dan makna tanda-tanda rakyat hingga ia menjadi dekat dengannya, lalu disalib oleh Hamdhan atas kata-kata penghujatan pada tahun 525 H {cite:shadharat-dhahab p. 555}."
 gender: male
 wings: [people]
-roles: [mystic, jurist, writer]
+roles: [theologian, jurist, mystic, poet]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
-died:
-  edtf: "1131~"
-  hijri: "0525"
-  calendar: julian
-  precision: year
-  status: tradition
-  derived: true
-  note: "صُلب بهمذان سنة خمس وعشرين وخمسمائة {cite:shadharat-dhahab p. 555}؛ التحويل مشتق."
-relations:
-  - { type: died_in, target: place/hamadan, sources: [source/shadharat-dhahab] }
-provenance:
-  layer: own-research
-  source: "شذرات الذهب لابن العماد — الجزء الرابع، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch105
-sources: [source/shadharat-dhahab]
-status:
-  review: published
-  completeness: 3
+died: {edtf: "1131", hijri: "0525", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam, source/shadharat-dhahab], note: "Al-Zirikli, al-A'lam vol. 4 p. 123: 525 AH = 1131 CE; the Shadharat also gives 525 AH."}
+relations: [{type: died_in, target: place/hamadan, sources: [source/al-aalam, source/shadharat-dhahab]}, {type: student_of, target: person/al-ghazali-abu-hamid, sources: [source/al-aalam]}]
+provenance: {layer: own-research, source: "al-Zirikli, al-A'lam, vol. 4 p. 123; Ibn al-Imad, Shadharat al-Dhahab (earlier card)", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
+sources: [source/al-aalam, source/shadharat-dhahab]
+status: {review: published, completeness: 3}
 occupations:
   - job: job/faqih
     kind: secondary

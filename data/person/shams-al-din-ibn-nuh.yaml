@@ -1,12 +1,12 @@
 id: person/shams-al-din-ibn-nuh
 class: person
-label: { ar: "شمس الدين ابن نوح", en: "Shams al-Din Ibn Nuh", es: "Shams al-Din Ibn Nuh", fr: "Shams al-Din Ibn Nuh", ur: "شمس الدین ابن نوح" }
+label: {ar: "شمس الدين ابن نوح", en: "Shams al-Din Ibn Nuh", es: "Shams al-Din Ibn Nuh", fr: "Shams al-Din Ibn Nuh", ur: "شمس الدین ابن نوح"}
 names:
-  - { value: "شمس الدين عبد الرحمن بن نوح بن محمد المقدسي", kind: full }
-died: { edtf: "1256-05~", hijri: "0654-04", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في ربيع الآخر سنة أربع وخمسين وستمائة وقد تفقه به جماعة {cite:shadharat-dhahab p. 273}." }
+  - {value: "شمس الدين عبد الرحمن بن نوح بن محمد المقدسي", kind: full}
+died: {edtf: "1256-05~", hijri: "0654-04", calendar: julian, precision: month, status: tradition, derived: true, sources: [source/shadharat-dhahab], note: "Died in Rabi' al-Akhir 654 AH (Ibn al-Imad vol. 7 p. 458); the Julian month is derived."}
 summary:
-  ar: "مدرس الرواحية، أجل أصحاب ابن الصلاح وأعرفهم بالمذهب؛ توفي في ربيع الآخر وقد تفقه به جماعة {cite:shadharat-dhahab p. 273}."
-  en: "Mudarris of the Rawahiyya (d. Rabi' II 654) — the greatest and most madrasa-learned of Ibn al-Salah's pupils {cite:shadharat-dhahab p. 273}."
+  ar: "شمس الدين عبد الرحمن بن نوح بن محمد المقدسي، مدرس الرواحية، وأجل أصحاب ابن الصلاح وأعرفهم بالمذهب؛ توفي في ربيع الآخر سنة 654هـ وقد تفقه به جماعة. {cite:shadharat-dhahab vol. 7 p. 458}"
+  en: "Shams al-Din Abd al-Rahman ibn Nuh ibn Muhammad al-Maqdisi, teacher at the Rawahiyya, the most distinguished of Ibn al-Salah's companions and the best informed in the school of law; he died in Rabi' al-Akhir 654 AH, and a group had studied fiqh under him. {cite:shadharat-dhahab vol. 7 p. 458}"
   es: "Mudarris de Rawahiyya (m. Rabi' II 654): el más grande y más sabio de las madrasas de los alumnos de Ibn al-Salah {cite:shadharat-dhahab p. 273}."
   fr: "Mudarris des Rawahiyya (d. Rabi' II 654) — le plus grand et le plus érudit des élèves d'Ibn al-Salah {cite:shadharat-dhahab p. 273}."
   ur: "مدارس آف رواحیہ ⁦(متوفی ربیع الثانی 654)⁩ - ابن الصلاح کے شاگردوں میں سب سے بڑا اور سب سے بڑا مدرسہ۔ 273}۔"
@@ -21,18 +21,11 @@ faith:
   - value: sunni-shafii
     basis: tradition
 relations:
-  - { type: student_of, target: person/ibn-al-salah, sources: [source/shadharat-dhahab] }
-  - { type: died_in, target: place/damascus, sources: [source/shadharat-dhahab] }
+  - {type: student_of, target: person/ibn-al-salah, sources: [source/shadharat-dhahab]}
+  - {type: died_in, target: place/damascus, confidence: low, sources: [source/shadharat-dhahab], note: "Ibn al-Imad (vol. 7 p. 458) names him teacher at the Rawahiyya, a school in Damascus, and does not state the place of death; the place is inferred."}
 sources: [source/shadharat-dhahab]
-status:
-  review: published
-  completeness: 3
-provenance:
-  layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج5، سنة 654)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch87
+status: {review: published, completeness: 3}
+provenance: {layer: own-research, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 458 (year 654 AH)", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
 occupations:
   - job: job/faqih
     kind: secondary

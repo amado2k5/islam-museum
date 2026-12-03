@@ -1,16 +1,16 @@
 id: person/ruhi-al-khalidi
 class: person
-label: { ar: "روحي الخالدي", en: "Ruhi al-Khalidi", es: "Ruhi al-Khalidi", fr: "Ruhi al-Khalidi", ur: "روحی الخالدی" }
+label: {ar: "روحي الخالدي", en: "Ruhi al-Khalidi", es: "Ruhi al-Khalidi", fr: "Ruhi al-Khalidi", ur: "روحی الخالدی"}
 names:
-  - { kind: full, lang: ar, value: "روحي بن ياسين الخالدي" }
+  - {kind: full, lang: ar, value: "روحي بن محمد ياسين بن محمد علي الخالدي"}
 gender: male
-roles: [writer, scholar]
+roles: [writer, scholar, politician, diplomat]
 traditions: [sunni]
-born: { edtf: "1864", hijri: "1280", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1913", hijri: "1331", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: {edtf: '1864', hijri: '1281', calendar: gregorian, precision: year, status: tradition, derived: true, note: "Al-Zirikli, al-A'lam vol. 3 p. 34: 1281 AH = 1864 CE; the earlier card, from the Mawsuat, gave hijri 1280 for 1864 CE.", sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba]}
+died: {edtf: '1913', hijri: '1331', calendar: gregorian, precision: year, status: tradition, derived: true, note: "Al-Zirikli, al-A'lam vol. 3 p. 34: 1331 AH = 1913 CE.", sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba]}
 summary:
-  ar: "ولد في القدس، واضطربت دراسته بين مدارس القدس ونابلس."
-  en: "Born in Jerusalem, where his schooling moved between Jerusalem and Nablus."
+  ar: "روحي بن محمد ياسين الخالدي ⁦(1281-1331هـ)⁩، باحث من رجال السياسة، ولد في القدس ودرس بإستانبول وباريس والسوربون، وعُيّن قنصلاً عاماً في بوردو وانتخبه أهل القدس نائباً في مجلس المبعوثان، وله «علم الأدب عند الإفرنج والعرب» و«الكيمياء عند العرب» {cite:al-aalam vol. 3 pp. 34-35}."
+  en: "Ruhi ibn Muhammad Yasin al-Khalidi (1281-1331 AH), a researcher and political figure born in Jerusalem who studied in Istanbul, Paris and at the Sorbonne, served as consul general at Bordeaux and was elected deputy for Jerusalem in the Ottoman Chamber of Deputies; author of Ilm al-Adab inda al-Ifranj wa-l-Arab and al-Kimiya inda al-Arab {cite:al-aalam vol. 3 pp. 34-35}."
   es: "Nació en Jerusalén, donde cursó sus estudios alternándolos entre Jerusalén y Nablus."
   fr: "Né à Jérusalem, il y fit ses études entre Jérusalem et Naplouse."
   ur: "یروشلم میں پیدا ہوا، جہاں اس کی تعلیم یروشلم اور نابلس کے درمیان منتقل ہوئی۔"
@@ -21,18 +21,19 @@ themes: [history-writing-and-social-thought]
 periods: [period/colonial-era]
 regions: [levant-iraq]
 story_roles:
-  - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+  - {role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba]}
 relations:
-  - { type: born_in, target: place/jerusalem, sources: [source/wikidata], confidence: low, note: "ar: 'ولد في القدس، واضطربت دراسته بين مدارس القدس ونابلس.'" }
-  - { type: traveled_to, target: place/nablus, sources: [source/wikidata], confidence: low, note: "en: 'Born in Jerusalem, where his schooling moved between Jerusalem and Nablus.'" }
-external_ids: { openiti: "1331RuhiKhalidi" }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/openiti-corpus]
-status:
-  review: published
-  completeness: 3
+  - {type: born_in, target: place/jerusalem, sources: [source/al-aalam, source/wikidata]}
+  - {type: died_in, target: place/jerusalem, sources: [source/al-aalam]}
+  - {type: traveled_to, target: place/paris, note: Studied at the School of Political Sciences and the Sorbonne., sources: [source/al-aalam]}
+  - {type: traveled_to, target: place/istanbul, note: Studied in Istanbul; returned there from Paris., sources: [source/al-aalam]}
+  - {type: lived_in, target: place/bordeaux, note: Consul general at Bordeaux., sources: [source/al-aalam]}
+external_ids: {openiti: "1331RuhiKhalidi"}
+sources: [source/mawsuat-a3lam-ulama-adaba, source/openiti-corpus, source/al-aalam]
+status: {review: published, completeness: 3}
 provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج8 ص74"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch62
+  layer: own-research
+  source: al-Zirikli, al-A'lam, vol. 3 pp. 34-35; Mawsuat A'lam al-Ulama wa-al-Udaba (earlier card)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-54

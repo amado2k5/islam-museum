@@ -1,11 +1,11 @@
 id: person/rajih-al-hilli
 class: person
-label: { ar: "راجح الحلي", en: "Rajih al-Hilli", es: "Rajih al-Hilli", fr: "Rajih al-Hilli", ur: "راجح الحلی" }
-born: { edtf: "1175", hijri: "0570", calendar: julian, precision: month, status: tradition, derived: true, note: "مولده في منتصف شهر ربيع الآخر سنة سبعين وخمسمائة بالحلة {cite:wafayat-ayan}." }
-died: { edtf: "1230", hijri: "0627", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي ليلة السابع والعشرين من شعبان سنة سبع وعشرين وستمائة بدمشق ودفن بظاهرها في جوار مسجد النارنج شرقي مصلى العيد {cite:wafayat-ayan}." }
+label: {ar: "راجح الحلي", en: "Rajih al-Hilli", es: "Rajih al-Hilli", fr: "Rajih al-Hilli", ur: "راجح الحلی"}
+born: {edtf: "1174-11", hijri: "0570-04", calendar: julian, precision: month, status: tradition, derived: true, sources: [source/wafayat-ayan], note: "Born in mid Rabi' al-Akhir 570 AH at al-Hilla (Ibn Khallikan vol. 4 p. 10). The earlier card gave 1175; Rabi' al-Akhir 570 falls in November 1174 by the tabular Hijri-Julian conversion (derived)."}
+died: {edtf: "1230-07-11~", hijri: "0627-08-27", calendar: julian, precision: day, status: tradition, derived: true, sources: [source/wafayat-ayan, source/shadharat-dhahab], note: "Died on the night of 27 Sha'ban 627 AH at Damascus (Ibn Khallikan vol. 4 p. 10); Ibn al-Imad gives the year and month (vol. 7 p. 217). The Julian day is derived by the tabular conversion and may differ by a day or two."}
 summary:
-  ar: "الشرف راجح بن إسماعيل بن أبي القاسم الأسدي الحلي؛ من مشاهير شعراء عصره {cite:wafayat-ayan}."
-  en: "Sharaf al-Din Rajih b. Isma'il al-Asadi al-Hilli (570–627) — one of the most famous poets of his age; died at Damascus and was buried outside the city near the Naranj mosque {cite:wafayat-ayan}."
+  ar: "الشرف راجح بن إسماعيل بن أبي القاسم الأسدي الحلي، أبو الوفاء، أديب وشاعر من مشاهير شعراء عصره، مدح ملوك مصر والشام والجزيرة؛ وُلد بالحلة سنة 570هـ وتوفي بدمشق سنة 627هـ. {cite:wafayat-ayan vol. 4 p. 10} {cite:shadharat-dhahab vol. 7 p. 217}"
+  en: "Al-Sharaf Rajih ibn Isma'il ibn Abi al-Qasim al-Asadi al-Hilli, Abu al-Wafa, man of letters and one of the famous poets of his age, who praised kings in Egypt, Syria and the Jazira; born at al-Hilla in 570 AH, died at Damascus in 627 AH and buried beside the Naranj mosque. {cite:wafayat-ayan vol. 4 p. 10} {cite:shadharat-dhahab vol. 7 p. 217}"
   es: "Sharaf al-Din Rajih b. Isma'il al-Asadi al-Hilli (570–627), uno de los poetas más famosos de su época; Murió en Damasco y fue enterrado fuera de la ciudad, cerca de la mezquita de Naranj {cite:wafayat-ayan}."
   fr: "Sharaf al-Din Rajih b. Isma'il al-Asadi al-Hilli (570-627) — l'un des poètes les plus célèbres de son époque; est mort à Damas et a été enterré à l'extérieur de la ville près de la mosquée Naranj {cite:wafayat-ayan}."
   ur: "شرف الدین راجح ب۔ اسماعیل الاسدی الحلی (570-627) - اپنے دور کے مشہور شاعروں میں سے ایک؛ دمشق میں وفات پائی اور شہر کے باہر نارنج مسجد کے قریب دفن ہوئے۔"
@@ -14,16 +14,10 @@ summary:
 gender: male
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
-provenance:
-  layer: own-research
-  source: "وفيات الأعيان لابن خلكان — الجزء الرابع ⁦(عارضة)⁩، طبعة إحسان عباس، النص المقروء آلياً (djvu) من archive.org"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch119
-external_ids: { wikidata: "Q28042259" }
-sources: [source/wafayat-ayan]
-status:
-  review: published
-  completeness: 3
-relations:
-  - { type: lived_in, target: place/damascus, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/wafayat-ayan] }
+provenance: {layer: own-research, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 217; Ibn Khallikan, Wafayat al-A'yan, vol. 4 pp. 7 and 10, vol. 5 p. 336", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
+external_ids: {wikidata: "Q28042259"}
+sources: [source/wafayat-ayan, source/shadharat-dhahab]
+status: {review: published, completeness: 3}
+relations: [{type: born_in, target: place/hilla, sources: [source/wafayat-ayan]}, {type: died_in, target: place/damascus, sources: [source/wafayat-ayan]}, {type: buried_in, target: place/damascus, sources: [source/wafayat-ayan], note: "Outside the city beside the Naranj mosque, east of the festival prayer ground."}]
+names: [{kind: full, lang: ar, value: "الشرف راجح بن إسماعيل بن أبي القاسم الأسدي الحلي"}, {kind: kunya, lang: ar, value: "أبو الوفاء"}, {kind: laqab, lang: ar, value: "شرف الدين"}]
+roles: [poet]

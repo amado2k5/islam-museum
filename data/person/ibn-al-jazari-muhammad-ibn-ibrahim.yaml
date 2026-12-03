@@ -1,16 +1,16 @@
 id: person/ibn-al-jazari-muhammad-ibn-ibrahim
 class: person
-label: { ar: "ابن الجزري محمد بن إبراهيم", en: "Ibn al-Jazari, Muhammad ibn Ibrahim", es: "Ibn al-Jazari, Muhammad ibn Ibrahim", fr: "Ibn al-Jazari, Muhammad ibn Ibrahim", ur: "ابن الجزری، محمد ابن ابراہیم" }
+label: {ar: "ابن الجزري محمد بن إبراهيم", en: "Ibn al-Jazari, Muhammad ibn Ibrahim", es: "Ibn al-Jazari, Muhammad ibn Ibrahim", fr: "Ibn al-Jazari, Muhammad ibn Ibrahim", ur: "ابن الجزری، محمد ابن ابراہیم"}
 names:
-  - { kind: full, lang: ar, value: "شمس الدين أبو عبد الله محمد بن إبراهيم بن أبي بكر الجزري" }
+  - {kind: full, lang: ar, value: "شمس الدين أبو عبد الله محمد بن إبراهيم بن أبي بكر الجزري"}
 gender: male
-roles: [scholar, muhaddith]
+roles: [scholar, muhaddith, historian]
 traditions: [sunni]
-born: { edtf: "1259", hijri: "0658", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1338", hijri: "0739", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: {edtf: '1260', hijri: '0658', calendar: gregorian, precision: year, status: tradition, derived: true, note: "Al-Zirikli, al-A'lam vol. 5 p. 298: 658 AH = 1260 CE; the earlier card, from the Mawsuat, gave 1259 CE for the same Hijri year.", sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba]}
+died: {edtf: '1338', hijri: '0739', calendar: gregorian, precision: year, status: tradition, derived: true, note: "Al-Zirikli, al-A'lam vol. 5 p. 298: 739 AH = 1338 CE.", sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba]}
 summary:
-  ar: "أصله من جزيرة ابن عمر، من أعلام القراءات والحديث في عصره."
-  en: "Originally from Jazirat Ibn Umar, one of the leading authorities on the readings and hadith of his time."
+  ar: "محمد بن إبراهيم الجزري الدمشقي، شمس الدين أبو عبد الله ⁦(658-739هـ)⁩، مؤرخ دمشقي المولد والوفاة، صاحب «حوادث الزمان وأنبائه ووفيات الأكابر والأعيان من أبنائه»؛ وتجعل بطاقته الأولى أصله من جزيرة ابن عمر {cite:al-aalam vol. 5 pp. 298-299} {cite:mawsuat-a3lam-ulama-adaba}."
+  en: "Muhammad ibn Ibrahim al-Jazari al-Dimashqi, Shams al-Din Abu Abd Allah (658-739 AH), a historian born and died in Damascus and author of the chronicle Hawadith al-Zaman; the earlier card gives his family origin as Jazirat Ibn Umar {cite:al-aalam vol. 5 pp. 298-299} {cite:mawsuat-a3lam-ulama-adaba}."
   es: "Proviene originalmente de Jazirat Ibn Umar, una de las principales autoridades en lecturas y hadices de su época."
   fr: "Issu à l'origine de Jazirat Ibn Umar, l'une des plus grandes autorités de son époque en matière de lectures et de hadiths."
   ur: "اصل میں جزیرۃ ابن عمر سے، جو اپنے زمانے کے پڑھنے اور حدیث کے اہم حکام میں سے ایک تھے۔"
@@ -21,19 +21,19 @@ themes: [scripture-and-its-sciences]
 periods: [period/mongol-post-mongol]
 regions: [levant-iraq]
 story_roles:
-  - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+  - {role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba]}
 relations:
-  - { type: lived_in, target: place/jazirat-ibn-umar, confidence: low, note: "Associated with جزيرة ابن عمر per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
-status:
-  review: published
-  completeness: 3
+  - {type: lived_in, target: place/jazirat-ibn-umar, confidence: low, note: "Associated with جزيرة ابن عمر per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba]}
+  - {type: born_in, target: place/damascus, sources: [source/al-aalam]}
+  - {type: died_in, target: place/damascus, sources: [source/al-aalam]}
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
+status: {review: published, completeness: 3}
 provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج5 ص261"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch57
+  layer: own-research
+  source: al-Zirikli, al-A'lam, vol. 5 pp. 298-299; Mawsuat A'lam al-Ulama wa-al-Udaba (earlier card)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-54
 occupations:
   - job: job/muhaddith
     kind: secondary

@@ -2,8 +2,8 @@ id: person/al-sayyid-al-himyari
 class: person
 label: { ar: "السيد الحميري", en: "al-Sayyid al-Himyari", fr: "al-Sayyid al-Himyari", es: "al-Sayyid al-Himyari", ur: "السید الحمیری" }
 summary:
-  ar: "شاعر آل البيت، له في الحسين بن علي أشعار كثيرة منها يا شعب رضوى ما لمن بك لا يرى وما إليه من الصبابة أولق، وذكر إسماعيل الساحر راويته أنه ما مات إلا على قوله بالكيسانية، وأنكر علي بن محمد النوفلي نسبة قصيدة تجعفرت بسم الله إليه {cite:muruj-al-dhahab p. 75-76}."
-  en: "The Alids' poet — his Husayn elegies include 'people of Radwa, what of one who weeps unseen'; his rawi Isma'il al-Sahir held he died a Kaysani, while al-Nawfali disputed the attribution of a famous ode {cite:muruj-al-dhahab p. 75-76}."
+  ar: "إسماعيل بن محمد بن يزيد بن ربيعة بن مفرّغ الحميري، أبو هاشم أو أبو عامر، السيد الحميري، شاعر إمامي متقدم عند الزركلي، شديد التعصب لبني هاشم، ولد بنعمان ونشأ بالبصرة ومات ببغداد؛ 105 - 173هـ. {cite:al-aalam vol. 1 p. 322} وله في الحسين بن علي أشعار كثيرة، ويذكر المسعودي أن راويته قال إنه مات على القول بالكيسانية وأن النوفلي أنكر نسبة قصيدة «تجعفرت بسم الله» إليه. {cite:muruj-al-dhahab p.75-76}"
+  en: "Ismail ibn Muhammad ibn Yazid ibn Rabi'a ibn Mufarrigh al-Himyari, Abu Hashim or Abu Amir, al-Sayyid al-Himyari, an early Imami poet in al-Zirikli's words and strongly partisan to the Banu Hashim; born at Nu'man, raised in Basra, died in Baghdad; 105-173 AH. {cite:al-aalam vol. 1 p. 322} He wrote many poems on al-Husayn ibn Ali; al-Mas'udi reports that his transmitter said he died a Kaysani and that al-Nawfali denied his authorship of the ode \"Tajafarta bi-Ism Allah\". {cite:muruj-al-dhahab p.75-76}"
   fr: "Le poète des Alids – ses élégies Husayn comprennent « le peuple de Radwa, qu'en est-il de celui qui pleure invisible » ; son crudi Isma'il al-Sahir a soutenu qu'il est mort en Kaysani, tandis qu'al-Nawfali a contesté l'attribution d'une ode célèbre {cite:muruj-al-dhahab p. 75-76}."
   es: "El poeta de los Alids —sus elegías de Husayn incluyen «gente de Radwa, ¿qué decir de aquel que llora sin ser visto?»; su rawi Isma'il al-Sahir sostenía que murió siendo Kaysani, mientras que al-Nawfali cuestionó la atribución de una famosa oda {cite:muruj-al-dhahab p. 75-76}."
   ur: "الیڈس کے شاعر - اس کے حسین عجائبات میں 'ردوا کے لوگ، کیا بات ہے جو غیب سے روتا ہے'۔ اس کے راوی اسماعیل السحر کا خیال ہے کہ اس کی موت قیاسانی تھی، جب کہ النفالی نے ایک مشہور قول کے انتساب پر اختلاف کیا ہے۔ 75-76}۔"
@@ -13,17 +13,20 @@ gender: male
 wings: [people]
 provenance:
   layer: own-research
-  source: "المسعودي، مروج الذهب وأهل المعاجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch35
+  source: "al-Zirikli, al-A'lam, vol. 1 p. 322; al-Mas'udi, Muruj al-Dhahab pp. 75-76"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55
 external_ids: { wikidata: "Q44966238" }
-sources: [source/muruj-al-dhahab, source/wikidata]
+sources: [source/muruj-al-dhahab, source/al-aalam, source/wikidata]
 status:
   review: published
   completeness: 3
-born: { edtf: "723", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Khallikan Agrees with Wikidata Q44966238 (P569, a statement without a reference), item revision 2533181977, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "789", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Khallikan Confirmed on 13 November 2026 against Wikidata Q44966238 (P570, a statement with a reference), item revision 2533181977.", sources: [source/wikidata] }
+born: { edtf: "723", hijri: "0105", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 1 p. 322: 105-173 AH = 723-789 CE; agrees with Wikidata Q44966238 (P569), item revision 2533181977, read on 13 November 2026.", sources: [source/wikidata, source/al-aalam] }
+died: { edtf: "789", hijri: "0173", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 1 p. 322: 173 AH = 789 CE; his footnote adds that Lisan al-Mizan gives 178 or 179 AH and al-Bidaya and Ibn al-Wardi list him under 179 AH. Agrees with Wikidata Q44966238 (P570).", sources: [source/wikidata, source/al-aalam] }
 relations:
   - { type: born_in, target: place/deir-ez-zor, note: "Wikidata Q239097 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: died_in, target: place/baghdad, note: "Wikidata Q1530 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
+  - { type: lived_in, target: place/basra, sources: [source/al-aalam] }
+  - { type: lived_in, target: place/kufa, sources: [source/al-aalam] }
+roles: [poet]

@@ -3,10 +3,10 @@ class: person
 label: { ar: "علي الفهاد", en: "Ali al-Fahhad", fr: "Ali al-Fahhad", es: "Ali al-Fahhad", ur: "علی الفہد" }
 names:
   - { value: "علي الفهاد مملوك سنجر شاه بن غازي", kind: full }
-died: { edtf: "1253~", hijri: "0651", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة إحدى وخمسين وستمائة {cite:shadharat-dhahab p. 259}." }
+died: { edtf: "1252~", hijri: "0650", calendar: julian, precision: year, status: tradition, derived: true, note: "Ibn al-Imad lists him among the deaths of 650 AH (vol. 7 p. 432). The earlier card gave 651 AH from another edition of the same work. The Julian year is derived.", sources: [source/shadharat-dhahab] }
 summary:
-  ar: "مملوك سنجر شاه بن غازي صاحب الجزيرة؛ كان أميراً شجاعاً فلما قُتل سيده ترك الدنيا ولزم العبادة وصار من كبار الأعاجيب بالزهد والورع؛ حكى عن نفسه أن سيده كان إذا أراد أن يعطيه شيئاً فتح له خزانة الذهب وقال خذ بيديك، وترك كل ذلك لله؛ وله أحوال مشهورة {cite:shadharat-dhahab p. 259}."
-  en: "Sanjar Shah's mamluk (d. 651) — a champion amir who, when his master was killed, left the world for worship; he used to recall how his lord would open the gold chest and say 'take with your two hands', and that he left it all for God {cite:shadharat-dhahab p. 259}."
+  ar: "الشيخ الصالح علي بن محمد الفهاد، كان في حرم السلطان سنجرشاه، فلما قُتل انقطع في بيته وبنى مسجداً ورباطاً ووقف عليهما ما يملك وبقي يؤذن احتساباً؛ ويروي ابن العماد عنه خبراً في بئر المسجد ثلاث مرات ذهباً ثم ماء؛ في وفيات سنة 650هـ. {cite:shadharat-dhahab vol. 7 p. 432} {cite:shadharat-dhahab vol. 7 p. 433}"
+  en: "The righteous shaykh Ali ibn Muhammad al-Fahhad, of the household of Sultan Sinjarshah; when the sultan was killed he withdrew, built a mosque and a ribat, endowed them with all he owned and went on calling the adhan for God's reward; Ibn al-Imad relates a report of the mosque well in which the bucket came up full of gold three times and then of water; listed among the deaths of 650 AH. {cite:shadharat-dhahab vol. 7 p. 432} {cite:shadharat-dhahab vol. 7 p. 433}"
   fr: "Le mamluk de Sanjar Shah (mort en 651) – un champion émir qui, quand son maître a été tué, a quitté le monde pour adorer ; il avait l’habitude de se rappeler comment son seigneur ouvrait le coffre en or et disait « prendre avec vos deux mains », et qu’il a tout laissé pour Dieu {cite:shadharat-dhahab p. 259}."
   es: "El mameluco de Sanjar Shah (m. 651) — un emir campeón que, cuando su señor murió, dejó el mundo para adorar; solía recordar cómo su señor abría el cofre de oro y decía 'tómalo con tus dos manos', y que lo dejó todo para Dios {cite:shadharat-dhahab p. 259}."
   ur: "سنجر شاہ کا مملوک ⁦(وفات 651)⁩ - ایک چیمپیئن امیر جو، جب اس کا آقا مارا گیا، عبادت کے لیے دنیا سے رخصت ہو گیا۔ وہ یاد کرتا تھا کہ اس کا آقا کس طرح سونے کے صندوق کو کھول کر کہتا تھا کہ 'اپنے دونوں ہاتھوں سے لے لو'، اور یہ کہ اس نے سب کچھ خدا کے لیے چھوڑ دیا۔ 259}۔"
@@ -34,7 +34,7 @@ status:
   completeness: 3
 provenance:
   layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج5، سنة 651)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch76
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 pp. 432-433"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55

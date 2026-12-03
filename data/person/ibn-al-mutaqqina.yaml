@@ -9,8 +9,8 @@ label:
 roles: [jurist]
 gender: male
 summary:
-  ar: "محمد بن علي الرحبي «ابن المتفننة»، فقيه شافعي وعالم بالفرائض، صاحب الأرجوزة «الرحبية»؛ توفي سنة 577هـ ⁦(1182م)⁩."
-  en: "Muhammad al-Rahbi “Ibn al-Mutafannina” (1104–1182), Shafi'i inheritance scholar, author of the al-Rahbiyya urjuza."
+  ar: "محمد بن علي بن محمد بن الحسن الرحبي، أبو عبد الله، المعروف بابن المتفننة أو ابن المتقنة، عالم بالفرائض شافعي من أهل رحبة مالك بن طوق مولداً ووفاة، صاحب الأرجوزة المشهورة بالرحبية؛ عاش من 497هـ إلى 577هـ ⁦(1104–1182م)⁩. {cite:al-aalam vol. 6 p. 279}"
+  en: "Muhammad ibn Ali ibn Muhammad ibn al-Hasan al-Rahbi, Abu Abd Allah, known as Ibn al-Mutafanna or Ibn al-Mutaqqina, a Shafi'i scholar of inheritance law, born and died at Rahbat Malik ibn Tawq, author of the poem known as al-Rahbiyya; he lived 497 to 577 AH (1104 to 1182 CE). {cite:al-aalam vol. 6 p. 279}"
   es: "Muhammad al-Rahbi “Ibn al-Mutafannina” (1104-1182), erudito en herencia Shafi'i, autor de al-Rahbiyya urjuza."
   fr: "Muhammad al-Rahbi « Ibn al-Mutafannina » (1104-1182), spécialiste de l'héritage shafi'ite, auteur de l'urjuza al-Rahbiyya."
   ur: "محمد الرحبی \"ابن المطفنینا\" (1104-1182)، شافعی وراثت کے عالم، الربیعہ ارجع کے مصنف۔"
@@ -25,20 +25,14 @@ occupations:
     status: historical
     note: "merge-map link from role 'jurist', Job Browser linking wave 44"
     sources: [source/al-aalam, source/wikidata]
-born: { edtf: "1104", calendar: gregorian, precision: year, note: "From Wikidata Q16126369 (P569, a statement with a reference: P248=Q54919, P248=Q101207543), item revision 2566473683, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
-died: { edtf: "1181", calendar: gregorian, precision: year, note: "From Wikidata Q16126369 (P570, a statement with a reference: P248=Q54919, P248=Q101207543), item revision 2566473683, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
-relations:
-  - { type: lived_in, target: place/iraq, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
+born: {edtf: "1104", hijri: "0497", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam], note: "Al-Zirikli, al-A'lam vol. 6 p. 279: 497 AH = 1104 CE (Wikidata also gives 1104)."}
+died: {edtf: "1182", hijri: "0577", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam, source/wikidata], note: "Al-Zirikli, al-A'lam vol. 6 p. 279: 577 AH = 1182 CE. Wikidata Q16126369 (P570, item revision 2566473683, read 30 November 2026) gives 1181, which also falls within 577 AH."}
+relations: [{type: born_in, target: place/rahbat-malik, sources: [source/al-aalam]}, {type: died_in, target: place/rahbat-malik, sources: [source/al-aalam]}]
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q16126369
   viaf: "90053052"
-provenance:
-  layer: own-research
-  source: "al-Zirikli, al-A'lam - entry read on the page in the OpenITI 2025.1.9 Shamela text (v.6 p.278)"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch3
-status:
-  review: published
-  completeness: 3
+provenance: {layer: own-research, source: "al-Zirikli, al-A'lam, vol. 6 p. 279", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
+status: {review: published, completeness: 3}
+names: [{kind: full, lang: ar, value: "محمد بن علي بن محمد بن الحسن الرحبي"}, {kind: kunya, lang: ar, value: "أبو عبد الله"}, {kind: alternate, lang: ar, value: "ابن المتفننة"}]
+faith: [{value: sunni-shafii, basis: tradition}]

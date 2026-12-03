@@ -1,32 +1,30 @@
 id: person/ibn-al-latti
 class: person
-label: { ar: "ابن اللتي", en: "Ibn al-Latti", es: "Ibn al-Latti", fr: "Ibn al-Latti", ur: "ابن لاطی۔" }
+label: {ar: "ابن اللتي", en: "Ibn al-Latti", es: "Ibn al-Latti", fr: "Ibn al-Latti", ur: "ابن لاطی۔"}
 names:
-  - { value: "أبو المنجا عبد الله بن عمر بن علي بن زيد الحريمي القزاز", kind: full }
-born: { edtf: "1149~", hijri: "0545", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة خمس وأربعين وخمسمائة {cite:shadharat-dhahab p. 171}." }
-died: { edtf: "1237", hijri: "0635", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي ببغداد في رابع عشر جمادى الأولى سنة خمس وثلاثين وستمائة {cite:shadharat-dhahab p. 171}." }
+  - {value: "أبو المنجا عبد الله بن عمر بن علي بن زيد الحريمي القزاز", kind: full}
+born: {edtf: "1150", hijri: "0545", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة خمس وأربعين وخمسمائة {cite:shadharat-dhahab vol. 7 p. 299}."}
+died: {edtf: "1238", hijri: "0635", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي ببغداد في رابع عشر جمادى الأولى سنة خمس وثلاثين وستمائة {cite:shadharat-dhahab vol. 7 p. 299}؛ وسنة 1238م هي المقابلة لسنة 635هـ عند الزركلي.", sources: [source/shadharat-dhahab, source/al-aalam]}
 summary:
-  ar: "مسند الوقت، رجل مبارك؛ سمع من أبي الوقت وسعيد بن البنا وطائفة وأجاز له مسعود الثقفي والأصبهانيون، وكان آخر من روى حديث البغوي بعلو؛ نشر حديثه بالشام ورجع منها في آخر سنة أربع وثلاثين فتوفي ببغداد {cite:shadharat-dhahab p. 171}."
-  en: "Ibn al-Latti (545–635) — musnid of his age and the last living man to transmit al-Baghawi's hadith by a high chain; he spread his hearing through Syria and returned to die at Baghdad {cite:shadharat-dhahab p. 171}."
-  es: "Ibn al-Latti (545–635) — musnid de su época y el último hombre vivo en transmitir el hadiz de al-Baghawi mediante una cadena de transmisión alta; difundió su difusión por Siria y regresó a Bagdad para morir {cite:shadharat-dhahab p. 171}."
-  fr: "Ibn al-Latti (545–635) — mustinid de son époque et le dernier homme vivant à transmettre le hadith d'al-Baghawi par une chaîne élevée; il a étendu son audience à travers la Syrie et est retourné mourir à Bagdad {cite:shadharat-dhahab p. 171}."
+  ar: "أبو المنجى عبد الله بن عمر الحريمي القزاز البغدادي ⁦(545-635هـ)⁩، مسند وقته، سمع من أبي الوقت وسعيد بن البناء وكان آخر من روى حديث البغوي بعلو، ورحل إلى الشام ورجع منها قبل وفاته بعام، وله «مشيخة أبي المنجى» {cite:al-aalam vol. 4 p. 110} {cite:shadharat-dhahab vol. 7 p. 299}."
+  en: "Abu al-Munja Abd Allah ibn Umar al-Harimi al-Qazzaz al-Baghdadi (545-635 AH), the musnid of his time, who heard from Abu al-Waqt and Sa'id ibn al-Banna and was the last to transmit al-Baghawi's hadith by a high chain; he travelled to Syria and returned a year before his death, and left the Mashyakha of Abu al-Munja {cite:al-aalam vol. 4 p. 110} {cite:shadharat-dhahab vol. 7 p. 299}."
+  es: "Ibn al-Latti (545–635) — musnid de su época y el último hombre vivo en transmitir el hadiz de al-Baghawi mediante una cadena de transmisión alta; difundió su difusión por Siria y regresó a Bagdad para morir {cite:shadharat-dhahab vol. 7 p. 299}."
+  fr: "Ibn al-Latti (545–635) — mustinid de son époque et le dernier homme vivant à transmettre le hadith d'al-Baghawi par une chaîne élevée; il a étendu son audience à travers la Syrie et est retourné mourir à Bagdad {cite:shadharat-dhahab vol. 7 p. 299}."
   ur: "ابن لاطی (545-635) - اپنی عمر کا مسنید اور البغوی کی حدیث کو ایک اعلیٰ سلسلہ سے منتقل کرنے والا آخری زندہ آدمی؛ اس نے اپنی سماعت کو شام تک پھیلایا اور بغداد میں مرنے کے لیے واپس آیا۔ 171}۔"
-  tr: "Musnad al-Waqt, kutsanmış bir adamdı; Ebu el-Zaman, Said bin el-Banna ve bir gruptan haber aldı ve Mes'ud el-Tekafi ile İsfahanlılar tarafından yetki aldı. El-Baghavi'nin hadislerini yüksek bir statüyle en son anlatan oydu; hadislerini Levant'ta yaydı ve otuz dördüncü yılın sonunda oradan dönerek Bağdat'ta öldü {cite:shadharat-dhahab p. 171}."
-  id: "Musnad al-Waqt, seorang pria yang diberkati; ia mendengar dari Abu al-Waqt, Sa'id ibn al-Banna, dan kelompoknya, dan diberi wewenang oleh Mas'ud al-Thaqafi dan Isfahani. Ia adalah yang terakhir menceritakan hadis al-Baghawi dengan status tinggi; ia menyebarkan hadis di Levant dan kembali dari sana pada akhir tahun tiga puluh empat, di mana ia wafat di Baghdad {cite:shadharat-dhahab p. 171}."
+  tr: "Musnad al-Waqt, kutsanmış bir adamdı; Ebu el-Zaman, Said bin el-Banna ve bir gruptan haber aldı ve Mes'ud el-Tekafi ile İsfahanlılar tarafından yetki aldı. El-Baghavi'nin hadislerini yüksek bir statüyle en son anlatan oydu; hadislerini Levant'ta yaydı ve otuz dördüncü yılın sonunda oradan dönerek Bağdat'ta öldü {cite:shadharat-dhahab vol. 7 p. 299}."
+  id: "Musnad al-Waqt, seorang pria yang diberkati; ia mendengar dari Abu al-Waqt, Sa'id ibn al-Banna, dan kelompoknya, dan diberi wewenang oleh Mas'ud al-Thaqafi dan Isfahani. Ia adalah yang terakhir menceritakan hadis al-Baghawi dengan status tinggi; ia menyebarkan hadis di Levant dan kembali dari sana pada akhir tahun tiga puluh empat, di mana ia wafat di Baghdad {cite:shadharat-dhahab vol. 7 p. 299}."
 gender: male
 roles: [scholar]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 relations:
-  - { type: died_in, target: place/baghdad, sources: [source/shadharat-dhahab] }
-sources: [source/shadharat-dhahab]
-status:
-  review: published
-  completeness: 3
+  - {type: died_in, target: place/baghdad, sources: [source/shadharat-dhahab]}
+sources: [source/shadharat-dhahab, source/al-aalam]
+status: {review: published, completeness: 3}
 provenance:
   layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج5، سنة 635)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch101
+  source: al-Zirikli, al-A'lam, vol. 4 p. 110; Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 299 (earlier card)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-54

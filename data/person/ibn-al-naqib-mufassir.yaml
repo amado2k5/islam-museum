@@ -1,14 +1,15 @@
 id: person/ibn-al-naqib-mufassir
 class: person
-label: { ar: "ابن النقيب المفسر الحنبلي", en: "Ibn al-Naqib, the Hanbali exegete", es: "Ibn al-Naqib, the Hanbali exegete", fr: "Ibn al-Naqib, the Hanbali exegete", ur: "ابن النقیب، حنبلی مفسر" }
+label: {ar: "ابن النقيب المفسر الحنبلي", en: "Ibn al-Naqib, the Hanbali exegete", es: "Ibn al-Naqib, the Hanbali exegete", fr: "Ibn al-Naqib, the Hanbali exegete", ur: "ابن النقیب، حنبلی مفسر"}
 names:
-  - { value: "ابن النقيب الإمام المفسر العلامة المفتي جمال الدين أبو عبد الله محمد بن سليمان بن حسن البلخي ثم المقدسي الحنبلي", kind: full }
-born: { edtf: "1214~", hijri: "0611", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة إحدى عشرة وستمائة {cite:shadharat-dhahab p. 773}." }
-died: { edtf: "1298-10~", hijri: "0698-01", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في المحرم ببيت المقدس {cite:shadharat-dhahab p. 773}." }
+  - {value: "ابن النقيب الإمام المفسر العلامة المفتي جمال الدين أبو عبد الله محمد بن سليمان بن حسن البلخي ثم المقدسي الحنبلي", kind: full}
+born: {edtf: "1214~", hijri: "0611", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة إحدى عشرة وستمائة {cite:shadharat-dhahab p. 773}."}
+died: {edtf: "1298-10~", hijri: "0698-01", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في المحرم ببيت المقدس {cite:shadharat-dhahab p. 773}."}
 summary:
-  ar: "الإمام المفسر العلامة الحنبلي، مدرس العاشورية بالقاهرة؛ قدم مصر وسمع من يوسف بن المخيلي، وصنّف تفسيراً كبيراً إلى الغاية، وكان إماماً زاهداً عابداً مقصوداً بالزيارة متبركاً به أمّاراً بالمعروف كبير القدر {cite:shadharat-dhahab p. 773}."
+  ar: "جمال الدين أبو عبد الله محمد بن سليمان البلخي ثم المقدسي الحنبلي المعروف بابن النقيب، الإمام المفسر المفتي، مدرس العاشورية بالقاهرة؛ ولد سنة 611هـ وسمع بمصر من يوسف بن المخيلي وصنف تفسيراً كبيراً، وتوفي في المحرم سنة 698هـ ببيت المقدس {cite:shadharat-dhahab vol. 7 p. 773}."
   tr: "Kahire'de Ashuriyya'nın öğretmeni olan âlim ve âlim Hanbali; Mısır'a geldi, Yusuf ibn al-Mukhayli'den dinledi, en kapsamlı tefsirler yazdı ve ziyarete adanmış, onun tarafından kutsanmış, iyiliği emreden ve çok değerli bir imamdı {cite:shadharat-dhahab p. 773}."
   id: "Cendekiawan dan cendekiawan Hanbali, seorang guru Ashuriyya di Kairo; ia datang ke Mesir, mendengar dari Yusuf ibn al-Mukhayli, menulis tafsiran dengan sepenuh hati, dan merupakan seorang imam yang pertapa dan taat yang setia pada kunjungan, diberkati olehnya, mengajak kebaikan dan sangat dihargai {cite:shadharat-dhahab p. 773}."
+  en: Jamal al-Din Abu Abd Allah Muhammad ibn Sulayman al-Balkhi then al-Maqdisi, the Hanbali, known as Ibn al-Naqib, an imam, exegete and mufti and teacher at the Ashuriyya in Cairo; born in 611 AH, he heard hadith in Egypt from Yusuf ibn al-Makhili, wrote a very large commentary on the Qur'an and died in Jerusalem in Muharram 698 AH {cite:shadharat-dhahab vol. 7 p. 773}.
 gender: male
 roles: [scholar, jurist, teacher]
 wings: [people]
@@ -18,17 +19,16 @@ faith:
   - value: sunni-hanbali
     basis: tradition
 relations:
-  - { type: died_in, target: place/jerusalem, sources: [source/shadharat-dhahab] }
+  - {type: died_in, target: place/jerusalem, sources: [source/shadharat-dhahab]}
+  - {type: lived_in, target: place/cairo, note: Teacher at the Ashuriyya in Cairo (Ibn al-Imad vol. 7 p. 773)., sources: [source/shadharat-dhahab]}
 sources: [source/shadharat-dhahab]
-status:
-  review: published
-  completeness: 3
+status: {review: published, completeness: 3}
 provenance:
   layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج7، سنة 698)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch88
+  source: Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 773
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-54
 occupations:
   - job: job/faqih
     kind: secondary

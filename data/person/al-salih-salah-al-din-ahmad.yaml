@@ -1,11 +1,11 @@
 id: person/al-salih-salah-al-din-ahmad
 class: person
-label: { ar: "الملك الصالح صلاح الدين أحمد", en: "al-Malik al-Salih Salah al-Din Ahmad", fr: "al-Malik al-Salih Salah al-Din Ahmad", es: "al-Malik al-Salih Salah al-Din Ahmad", ur: "الملک الصالح صلاح الدین احمد" }
-born: { edtf: "1203", hijri: "0600", calendar: julian, precision: month, status: tradition, derived: true, note: "ولادته في صفر سنة ستمائة بحلب {cite:wafayat-ayan}." }
-died: { edtf: "1253", hijri: "0651", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في شعبان سنة إحدى وخمسين وستمائة بعينتاب {cite:wafayat-ayan}." }
+label: {ar: "الملك الصالح صلاح الدين أحمد", en: "al-Malik al-Salih Salah al-Din Ahmad", fr: "al-Malik al-Salih Salah al-Din Ahmad", es: "al-Malik al-Salih Salah al-Din Ahmad", ur: "الملک الصالح صلاح الدین احمد"}
+born: {edtf: "1203", hijri: "0600", calendar: julian, precision: month, status: tradition, derived: true, note: "ولادته في صفر سنة ستمائة بحلب {cite:wafayat-ayan}.", sources: [source/wafayat-ayan, source/shadharat-dhahab]}
+died: {edtf: "1253", hijri: "0651", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في شعبان سنة إحدى وخمسين وستمائة بعينتاب {cite:wafayat-ayan}.", sources: [source/wafayat-ayan, source/shadharat-dhahab]}
 summary:
-  ar: "الملك الصالح صلاح الدين أحمد بن الملك الظاهر غازي بن صلاح الدين؛ صاحب عينتاب؛ الأخ الأكبر للملك العزيز غياث الدين صاحب حلب لكنه أُخر عن الملك لأن أمه كانت جارية بينما أم أخيه صفية خاتون بنت الملك العادل؛ توفي بعينتاب {cite:wafayat-ayan}."
-  en: "Al-Malik al-Salih Salah al-Din Ahmad (600–651) — Ayyubid lord of Ayntab, elder brother of al-Aziz of Aleppo, passed over for the succession because his mother was a concubine {cite:wafayat-ayan}."
+  ar: "الملك الصالح صلاح الدين أحمد بن الملك الظاهر غازي بن صلاح الدين، صاحب عين تاب؛ ولد سنة 600هـ وأُخّر عن سلطنة حلب لأنه ابن أمة، وحدّث عن الافتخار الهاشمي، وتوفي بعنتاب في شعبان سنة 651هـ {cite:shadharat-dhahab vol. 7 p. 437} {cite:wafayat-ayan}."
+  en: "al-Malik al-Salih Salah al-Din Ahmad, son of al-Malik al-Zahir Ghazi ibn Salah al-Din and lord of Ayn Tab; born in 600 AH, he was passed over for the sultanate of Aleppo because he was the son of a concubine, transmitted hadith from al-Iftikhar al-Hashimi, and died at Aintab in Sha'ban 651 AH {cite:shadharat-dhahab vol. 7 p. 437} {cite:wafayat-ayan}."
   fr: "Al-Malik al-Salih Salah al-Din Ahmad (600-651) – seigneur ayyoubide d’Ayntab, frère aîné d’al-Aziz d’Alep, est passé pour la succession parce que sa mère était une concubine {cite:wafayat-ayan}."
   es: "Al-Malik al-Salih Salah al-Din Ahmad (600–651) — Señor ayubí de Ayntab, hermano mayor de al-Aziz de Alepo, fue excluido de la sucesión porque su madre era concubina {cite:wafayat-ayan}."
   ur: "المالک الصالح صلاح الدین احمد (600-651) - ایوبید رب العینتاب، حلب کے العزیز کے بڑے بھائی، جانشینی کے لیے انتقال کر گئے کیونکہ اس کی ماں ایک لونڈی تھی۔"
@@ -16,13 +16,14 @@ wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 provenance:
   layer: own-research
-  source: "وفيات الأعيان لابن خلكان — الجزء الرابع ⁦(عارضة)⁩، طبعة إحسان عباس، النص المقروء آلياً (djvu) من archive.org"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch119
-sources: [source/wafayat-ayan]
-status:
-  review: published
-  completeness: 3
+  source: Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 437; Ibn Khallikan, Wafayat al-A'yan (earlier card)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-54
+sources: [source/wafayat-ayan, source/shadharat-dhahab]
+status: {review: published, completeness: 3}
 relations:
-  - { type: died_in, target: place/gaziantep, note: "From text: توفي بعينتاب {cite:wafayat-ayan}", sources: [source/wafayat-ayan] }
+  - {type: died_in, target: place/gaziantep, note: "From text: توفي بعينتاب {cite:wafayat-ayan}", sources: [source/wafayat-ayan]}
+  - {type: ruler_of, target: place/gaziantep, note: Lord of Ayn Tab (Ibn al-Imad vol. 7 p. 437)., sources: [source/shadharat-dhahab]}
+  - {type: sibling_of, target: person/al-aziz-ghiyath-al-din-muhammad, note: Half-brother by another mother (Ibn al-Imad vol. 7 p. 437)., sources: [source/shadharat-dhahab, source/wafayat-ayan]}
+roles: [emir]

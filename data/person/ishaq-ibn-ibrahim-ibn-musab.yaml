@@ -1,9 +1,9 @@
 id: person/ishaq-ibn-ibrahim-ibn-musab
 class: person
-label: { ar: "إسحاق بن إبراهيم بن مصعب", en: "Ishaq ibn Ibrahim ibn Mus'ab", es: "Ishaq ibn Ibrahim ibn Mus'ab", fr: "Ishaq ibn Ibrahim ibn Mus'ab", ur: "اسحاق بن ابراہیم بن مصعب" }
+label: {ar: "إسحاق بن إبراهيم بن مصعب", en: "Ishaq ibn Ibrahim ibn Mus'ab", es: "Ishaq ibn Ibrahim ibn Mus'ab", fr: "Ishaq ibn Ibrahim ibn Mus'ab", ur: "اسحاق بن ابراہیم بن مصعب"}
 summary:
-  ar: "عامل السواد للمتوكل؛ عند البلاذري لما وليه ضم عيون الطف إلى ما في يده فتولى عمالة عشرها وصيرها سوادية وهي على ذلك إلى يوم البلاذري واستخرج عيوناً إسلامية مجرى ما سقت عيونها من الأرضين مجرى عيون الطف."
-  en: "al-Mutawakkil's Sawad agent; in al-Baladhuri he annexed the Taff springs to his charge, farmed their tithe, made them Sawadi — as they remained in al-Baladhuri's day — and dug 'Islamic springs' on the same dispensation."
+  ar: "إسحاق بن إبراهيم بن الحسين بن مصعب الخزاعي، صاحب الشرطة ببغداد أيام المأمون والمعتصم والواثق والمتوكل، قاد جيشاً على أتباع بابك الخرمي، وعامل السواد للمتوكل عند البلاذري؛ توفي ببغداد سنة 235هـ ⁦(850م)⁩. {cite:al-aalam vol. 1 p. 292} {cite:futuh-buldan-maarif-1407 p.419}"
+  en: "Ishaq ibn Ibrahim ibn al-Husayn ibn Mus'ab al-Khuza'i, chief of police in Baghdad under al-Ma'mun, al-Mu'tasim, al-Wathiq and al-Mutawakkil; he led an army against the followers of Babak al-Khurrami and, in al-Baladhuri, was al-Mutawakkil's agent for the Sawad. He died in Baghdad in 235 AH (850 CE). {cite:al-aalam vol. 1 p. 292} {cite:futuh-buldan-maarif-1407 p.419}"
   es: "Agente de Sawad de al-Mutawakkil; en al-Baladhuri anexó los manantiales de Taff a su cargo, cobró el diezmo por ellos, los convirtió en Sawadi —como permanecieron en la época de al-Baladhuri— y excavó 'manantiales islámicos' bajo la misma dispensa."
   fr: "Agent Sawad d'al-Mutawakkil; à al-Baladhuri, il annexa les sources de Taff à sa charge, en exploita la dîme, les rendit Sawadi — comme elles l'étaient encore à l'époque d'al-Baladhuri — et creusa des « sources islamiques » sous la même dispensation."
   ur: "المتوکل کا سواد ایجنٹ؛ البلادھوری میں اس نے ٹاف اسپرنگس کو اپنے چارج میں شامل کیا، ان کا دسواں حصہ لگایا، انہیں سوادی بنایا - جیسا کہ وہ البلادھوری کے زمانے میں رہے - اور اسی نظام پر 'اسلامی چشمے' کھودے۔"
@@ -12,13 +12,9 @@ summary:
 wings: [people]
 periods: [period/abbasid-early]
 regions: [levant-iraq]
-died: { edtf: "850", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Tabari" }
-relations:
-  - { type: lived_in, target: place/uyun-al-taff, confidence: low, note: "Associated with عيون الطف per the record's own summary text; relation type pending review.", sources: [source/futuh-buldan-maarif-1407] }
-provenance:
-  layer: own-research
-  source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 419"
-  generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
-  run: lib-futuh-buldan-batch-40
-sources: [source/futuh-buldan-maarif-1407]
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+died: {edtf: "850", hijri: "0235", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam], note: "Al-Zirikli, al-A'lam vol. 1 p. 292: 235 AH = 850 CE; died in Baghdad."}
+relations: [{type: lived_in, target: place/baghdad, sources: [source/al-aalam], note: "Chief of police in Baghdad."}, {type: died_in, target: place/baghdad, sources: [source/al-aalam]}, {type: lived_in, target: place/uyun-al-taff, confidence: low, note: "Associated with the springs of al-Taff in al-Baladhuri; relation type pending review.", sources: [source/futuh-buldan-maarif-1407]}]
+provenance: {layer: own-research, source: "al-Zirikli, al-A'lam, vol. 1 p. 292; al-Baladhuri, Futuh al-Buldan (Mu'assasat al-Ma'arif ed., 1407 AH) p. 419", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
+status: {review: published, completeness: 3}
+names: [{kind: full, lang: ar, value: "إسحاق بن إبراهيم بن الحسين بن مصعب الخزاعي"}]

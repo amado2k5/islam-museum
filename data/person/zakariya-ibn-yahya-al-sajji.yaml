@@ -6,9 +6,10 @@ names:
 gender: male
 roles: [jurist]
 traditions: [sunni]
-died: { hijri: "0307", edtf: "0920~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات بالبصرة سنة سبع وثلاثمائة ⁦(PDF ص55)⁩.", sources: [source/tabaqat-fuqaha-abbas-1981] }
+died: { hijri: "0307", edtf: "0920~", calendar: julian, precision: year, status: tradition, derived: true, note: "Al-Shirazi: died in Basra in 307 AH (p. 55); Ibn al-Imad lists him among the deaths of 307 AH (vol. 4 p. 36). The Julian year is derived.", sources: [source/tabaqat-fuqaha-abbas-1981, source/shadharat-dhahab] }
 summary:
-  ar: "أبو يحيى زكريا بن يحيى الساجي البصري، أخذ عن الربيع والمزني، ومات بالبصرة سنة سبع وثلاثمائة {cite:tabaqat-fuqaha-abbas-1981 p. 55}. وله كتاب «اختلاف الفقهاء» وكتاب «علل الحديث» {cite:tabaqat-fuqaha-abbas-1981 p. 55}."
+  ar: "أبو يحيى زكريا بن يحيى الساجي البصري، حافظ ومحدّث البصرة وأحد الأئمة الفقهاء الثقات، أخذ الفقه عن الربيع والمزني، وصنّف «اختلاف الفقهاء» و«علل الحديث»، وتوفي بالبصرة سنة 307هـ. {cite:shadharat-dhahab vol. 4 p. 36} {cite:tabaqat-fuqaha-abbas-1981 p. 55}"
+  en: "Abu Yahya Zakariya ibn Yahya al-Saji al-Basri, hadith memoriser and hadith scholar of Basra and one of the trustworthy jurists; he took jurisprudence from al-Rabi' and al-Muzani, wrote Ikhtilaf al-Fuqaha' and Ilal al-Hadith, and died in Basra in 307 AH. {cite:shadharat-dhahab vol. 4 p. 36} {cite:tabaqat-fuqaha-abbas-1981 p. 55}"
   tr: "Ebu Yahya Zekeriye ibn Yahya el-Saci el-Basri, el-Rabi' ve el-Muzani'nin yanında eğitim aldı ve üç yüz Hicri yılında Basra'da öldü {cite:tabaqat-fuqaha-abbas-1981 p. 55}. Ayrıca \"İhtilaf el-Fuqaha\" ve \"Hadislerin Kusurları\" adlı kitabı da yazdı {cite:tabaqat-fuqaha-abbas-1981 p. 55}."
   id: "Abu Yahya Zakariya ibn Yahya al-Saji al-Basri belajar di bawah bimbingan al-Rabi' dan al-Muzani, dan meninggal di Basra pada tahun tiga ratus H {cite:tabaqat-fuqaha-abbas-1981 p. 55}. Ia juga menulis buku \"Ikhtilaf al-Fuqaha\" dan buku \"Defects of Hadith\" {cite:tabaqat-fuqaha-abbas-1981 p. 55}."
 wings: [people]
@@ -16,14 +17,15 @@ relations:
   - { type: student_of, target: person/al-rabi-ibn-sulayman-al-muadhdhin, role: "أخذ عن الربيع ⁦(PDF ص55)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: student_of, target: person/al-muzani, role: "أخذ عن المزني ⁦(PDF ص55)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
 
-  - { type: lived_in, target: place/busra, confidence: low, note: "Association inferred from the nisba 'البصري'; specific birthplace or residence is not individually documented.", sources: [source/tabaqat-fuqaha-abbas-1981] }
-sources: [source/tabaqat-fuqaha-abbas-1981]
+  - { type: lived_in, target: place/basra, confidence: medium, note: "Ibn al-Imad calls him the hadith scholar of Basra and says he died there (vol. 4 p. 36); replaces the earlier edge to place/busra (Bosra), a misreading of the nisba al-Basri.", sources: [source/shadharat-dhahab] }
+  - { type: died_in, target: place/basra, sources: [source/shadharat-dhahab] }
+sources: [source/tabaqat-fuqaha-abbas-1981, source/shadharat-dhahab]
 provenance:
-  layer: "own-research"
-  source: "طبقات الفقهاء ⁦(تحقيق إحسان عباس)⁩ PDF ص54–58"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch107
+  layer: own-research
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 4 p. 36; al-Shirazi, Tabaqat al-Fuqaha p. 55"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55
 status:
   review: published
   completeness: 3

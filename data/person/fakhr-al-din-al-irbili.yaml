@@ -1,12 +1,12 @@
 id: person/fakhr-al-din-al-irbili
 class: person
-label: { ar: "فخر الدين الإربلي", en: "Fakhr al-Din al-Irbili", es: "Fakhr al-Din al-Irbili", fr: "Fakhr al-Din al-Irbili", ur: "فخر الدین العربیلی" }
+label: {ar: "فخر الدين الإربلي", en: "Fakhr al-Din al-Irbili", es: "Fakhr al-Din al-Irbili", fr: "Fakhr al-Din al-Irbili", ur: "فخر الدین العربیلی"}
 names:
-  - { value: "فخر الدين أبو عبد الله محمد بن إبراهيم بن مسلم بن سليمان الإربلي الصوفي", kind: full }
-died: { edtf: "1236", hijri: "0633", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي بأربل في رمضان سنة ثلاث وثلاثين وستمائة {cite:shadharat-dhahab p. 161}." }
+  - {value: "فخر الدين أبو عبد الله محمد بن إبراهيم بن مسلم بن سليمان الإربلي الصوفي", kind: full}
+died: {edtf: "1236-05~", hijri: "0633-09", calendar: julian, precision: month, status: tradition, derived: true, sources: [source/shadharat-dhahab], note: "Died at Irbil in Ramadan 633 AH (Ibn al-Imad vol. 7 p. 281); the Julian month is derived."}
 summary:
-  ar: "الصوفي الإربلي؛ روى عن يحيى بن ثابت وأبي بكر بن النقور وجماعة كثيرة، وروايته منتشرة غالية؛ توفي بأربل في رمضان {cite:shadharat-dhahab p. 161}."
-  en: "Fakhr al-Din al-Irbili (d. Ramadan 633) — the Sufi transmitter whose lofty isnads were prized far beyond Arbil {cite:shadharat-dhahab p. 161}."
+  ar: "فخر الدين أبو عبد الله محمد بن إبراهيم بن مسلم بن سليمان الإربلي الصوفي، روى عن يحيى بن ثابت وأبي بكر بن النقور وجماعة كثيرة، وروايته منتشرة عالية؛ توفي بإربل في رمضان سنة 633هـ. {cite:shadharat-dhahab vol. 7 p. 281}"
+  en: "Fakhr al-Din Abu Abd Allah Muhammad ibn Ibrahim ibn Muslim ibn Sulayman al-Irbili, the Sufi, who narrated from Yahya ibn Thabit, Abu Bakr ibn al-Naqur and many others, with a widespread and high chain; he died at Irbil in Ramadan 633 AH. {cite:shadharat-dhahab vol. 7 p. 281}"
   es: "Fakhr al-Din al-Irbili (m. Ramadán 633): el transmisor sufí cuyos elevados isnads eran apreciados mucho más allá de Arbil {cite:shadharat-dhahab p. 161}."
   fr: "Fakhr al-Din al-Irbili (mort Ramadan 633) — l'émetteur soufi dont les nobles isnads étaient appréciées bien au-delà d'Arbil {cite:shadharat-dhahab p. 161}."
   ur: "فخرالدین العربیلی ⁦(متوفی رمضان 633)⁩ - وہ صوفی ٹرانسمیٹر جس کے بلند پایہ اسناد کو اربیل سے کہیں زیادہ قیمتی قرار دیا گیا تھا۔ 161}۔"
@@ -17,14 +17,8 @@ wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 relations:
-  - { type: died_in, target: place/irbil, sources: [source/shadharat-dhahab] }
+  - {type: died_in, target: place/irbil, sources: [source/shadharat-dhahab]}
 sources: [source/shadharat-dhahab]
-status:
-  review: published
-  completeness: 3
-provenance:
-  layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج5، سنة 633)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch101
+status: {review: published, completeness: 3}
+provenance: {layer: own-research, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 281 (year 633 AH)", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
+roles: [mystic]
