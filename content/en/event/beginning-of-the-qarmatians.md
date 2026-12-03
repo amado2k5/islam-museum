@@ -2,14 +2,13 @@
 id: event/beginning-of-the-qarmatians
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/beginning-of-the-qarmatians.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Tabari menyebutkan awal masalah Qarmatian dalam perhitungan tahun 278 H. {cite:tabari-tarikh-abu-al-fadl j.10 p.23}
+al-Tabari mentions the beginning of the affair of the Qarmatians in the account for 278 AH. {cite:tabari-tarikh-abu-al-fadl j.10 p.23}
 
-## Narasi Al-Tabari
-Awalnya, seorang pria datang dari arah Khuzestan ke pedesaan Kufa. Ia menunjukkan sikap asketis dan menetap di tempat bernama Al-Naharayn, lalu memberitahu mereka yang duduk bersamanya bahwa ia mengundang seorang imam dari Ahl al-Bayt. {cite:tabari-tarikh-abu-al-fadl j.10 p.23}
+## al-Tabari's account
+At first a man came from the direction of Khuzistan to the countryside of Kufa. He showed asceticism and settled in a place called al-Nahrayn, then he informed those who sat with him that he was calling to an imam from the People of the House. {cite:tabari-tarikh-abu-al-fadl j.10 p.23}
 
-## Al-Mas'udi Novel
-Menurut Al-Maswadi, Qarmati muncul di Suriah pada tahun 289 H dan berperang melawan Taghiz dan tentara Mesir. Al-Muqtafi berbaris ke Raqqa, yang direbut oleh Qarmmatian pada tahun 291 H. Zikrawiya ibn Maharawiyah muncul di antara al-Hajjaj pada tahun 294 H hingga ia dibunuh dan dipindahkan ke kota damai (Baghdad). {cite:muruj-al-dhahab p.638}
+## al-Mas'udi's account
+According to al-Mas'udi, the Qarmatian appeared in Syria in 289 AH, and he had wars with Tughj and the armies of the Egyptians. al-Muktafi marched out to al-Raqqa, and the Qarmatians took it in 291 AH. Dhikrawayh ibn Mihrawayh appeared among the pilgrims in 294 AH until he was killed and carried into the City of Peace (Baghdad). {cite:muruj-al-dhahab p.638}

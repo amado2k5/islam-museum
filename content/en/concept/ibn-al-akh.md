@@ -2,14 +2,13 @@
 id: concept/ibn-al-akh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ibn-al-akh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Keponakan adalah laki-laki dari keturunan saudara kandung, baik saudara laki-laki, ayah, ibu, atau bayi, dan dalam perceraian, istilah ini merujuk pada kerabat dari pihak ayah. Posisi saudara digantikan dalam warisan kecuali dalam lima kasus, dan para ahli hukum sepakat bahwa ia memiliki prioritas atas paman dari pihak ayah dalam warisan, wasiat kepada kerabat terdekat, dan perwalian pernikahan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1460}
+## Summary
+A brother's son is the male issue of a brother, full, paternal, maternal or by fostering; without qualification the word means the blood relation. He takes the place of a brother when none is living, in inheritance, except in five matters. The jurists agree that he comes before the paternal uncle in inheritance, in bequest to the nearest kin and in guardianship of marriage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1460}
 
-## Kesimpulan Keseluruhan
-Lima hal di mana keponakan berbeda dari saudara laki-laki dalam warisan: bahwa ia tidak mengikat saudara perempuannya; bahwa kakek menahan keponakan tersebut; bahwa jumlah hal tersebut tidak menahan ibu dari sepertiga hingga seperenam; bahwa keponakan ibu tidak mewarisi dari pemegang saham tetap; dan bahwa ia tidak mewarisi posisi saudara kandung dalam urusan politeistik. Dalam hak asuh, kakek memiliki prioritas atas adiknya, dan keluarga Maliki memberinya prioritas atas kakek dalam wasiat kerabat terdekat dan dalam pengawasan pernikahan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1460}
+## General ruling
+The five matters in which a nephew differs from a brother in inheritance are: he does not make his sister agnate; the grandfather excludes him; a number of such nephews does not reduce the mother's share from a third to a sixth; a maternal nephew does not take as a fixed-share heir; and he does not take the place of brothers in the musharraka case. In custody the grandfather comes first. The Malikis place him before the grandfather in bequest to the nearest kin and in guardianship of marriage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1460}
 
-## Lokasi Pencarian
-Para ahli hukum membahas putra keponakan terkait zakat (pengeluarannya), pemberian dan wasiat kepada kerabat, hadiah (pengembalian yang dapat dibatalkan), warisan dalam 'asaba' dan kerabat, pernikahan dalam pengaturan wali, larangan, menyusui, hak asuh, peradilan, kesaksian, dan pembebasan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1460}
+## Where it is discussed
+The jurists treat a brother's son in the zakat disbursements, in waqf and bequests to kin, in the revocation of gifts, in inheritance among agnates and those with blood-ties through a female, in the order of marriage guardians, in the prohibited degrees, in fostering, in custody, in judgement and testimony, and in manumission. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1460}

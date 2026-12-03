@@ -2,11 +2,10 @@
 id: person/asad-al-mayhani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/asad-al-mayhani.md}
+translators: []
 ---
 ## Overview
-Cendekiawan Majd al-Din As'ad ibn Abi al-Nasr al-Mihani — dari Mahna, sebuah desa dekat Tus antara Sarakhs dan Abi Yurd — penulis al-Tula; ia mempelajari hukum di Marw, keunggulan dan ketenarannya menyebar, ia memimpin pemerintahan Baghdad dua kali dan melatih banyak murid; kecerdasan berapi-api yang dilatih oleh Abu al-Muzaffar al-Samani dan al-Muwafaq al-Harawi, dan ia adalah orang yang religius dan teliti. {cite:shadharat-dhahab p. 560}
+The scholar Majd al-Din As'ad b. Abi'l-Nasr al-Mayhani — of Mihna, a village near Tus between Sarakhs and Abiward — author of the Ta'liqa; he read fiqh at Marw, his excellence spread and his fame travelled, he twice headed Baghdad's Nizamiyya and formed many students; a fiery intelligence trained under Abu'l-Muzaffar al-Sam'ani and al-Muwaffaq al-Harawi, and a man of religion and scrupulosity. {cite:shadharat-dhahab p. 560}
 
-## Perjalanan Terakhirnya
-Ia lahir di Muhna pada tahun 461, melakukan perjalanan ke Ghazni, menjadi terkenal di sana, lalu datang ke Baghdad di mana orang-orang mendapat manfaat darinya dan pendekatan gaya kekhalifahannya; ia dikirim dari Baghdad sebagai utusan ke Hamadan, di mana ia meninggal pada tahun 527. {cite:shadharat-dhahab p. 560}
+## His last journey
+Born at Mihna in 461, he travelled to Ghazna and grew famous in those parts, then came to Baghdad where people profited from him and his khilaf method; sent from Baghdad as an envoy to Hamadan, he died there in 527. {cite:shadharat-dhahab p. 560}

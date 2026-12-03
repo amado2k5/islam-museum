@@ -2,17 +2,17 @@
 id: person/mutia-al-abida
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mutia-al-abida.md}
+translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
+provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sifat-al-safwa-tartusi-2012 p.715" }
 ---
-## Ringkasan
-Taat kepada penyembah di antara para penyembah [[place/basra|Basra]] dalam [[work/sifat-al-safwa|Karakteristik elit]] (Volume 607), menceritakan kisah-kisah dari Muhammad ibn al-Husayn. {cite:sifat-al-safwa-tartusi-2012 p.715}
+## Summary
+Muti'a al-Abida is among the women ascetics of [[place/basra|Basra]] in [[work/sifat-al-safwa|Sifat al-Safwa]] (no. 607), her reports coming from Muhammad ibn al-Husayn. {cite:sifat-al-safwa-tartusi-2012 p.715}
 
-## Menangis selama empat puluh tahun
-Diceritakan oleh seorang sahabat Muhammad ibn al-Husayn dari Basra bahwa dia menangis selama empat puluh tahun, dan dia dimarahi karena menangis berlebihan, berkata: Aku akan terus menangis sampai aku tahu kondisi mana yang aku hadapi bersama Allah. {cite:sifat-al-safwa-tartusi-2012 p.715}
+## Forty years of weeping
+From a Basran companion of Muhammad ibn al-Husayn: she wept for forty years, and when reproached for weeping so much she said, "I shall not stop weeping until I know which of the two states I am in before God." {cite:sifat-al-safwa-tartusi-2012 p.715}
 
-## Dalam pengecut
-Diceritakan dari Muhammad ibn al-Husayn bahwa mereka masuk ke dalam pengecut di Basra dan mulai belajar kebaikan bersamanya. Mereka tidak banyak memahami kata-katanya karena dia menangis begitu banyak, maka mereka pergi dan meninggalkannya. Dia bertanya kepadanya: Sudah berapa lama kamu di sini di dalam pengecut? Dia menangis dan berkata: Anakku, selama lima puluh empat tahun. {cite:sifat-al-safwa-tartusi-2012 p.715}
+## In the cemetery
+From Muhammad ibn al-Husayn: they visited her in the cemetery (al-jabban) of Basra and began to speak with her of good things, but could not make out much of what she said for her weeping, so they left her; he asked her how long she had been there in the cemetery, and she wept and said, "My son, for fifty-four years." {cite:sifat-al-safwa-tartusi-2012 p.715}
 
-## Untuk pengunjung muda
-Muti'a adalah seorang wanita dari Basra yang tinggal dekat pemakaman selama bertahun-tahun, mengingat kehidupan setelah mati, dan dia sering menangis karena takut akan Tuhan.
+## For young visitors
+Muti'a was a woman of Basra who lived for many years near the graves, remembering the next life, and wept much from awe of God.

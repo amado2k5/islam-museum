@@ -2,15 +2,14 @@
 id: event/battle-of-al-rayy-195
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/battle-of-al-rayy-195.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Mas'udi menceritakan bahwa Al-Amin mengirim Ali ibn Isa ibn Mahan memimpin pasukan besar menuju Khorasan, yang kemudian beralih ke daerah di Rayy. Tahir ibn al-Husayn menghadapnya dengan sekitar empat ribu penunggang kuda. {cite:muruj-al-dhahab p.375-376}
+al-Mas'udi relates that al-Amin sent Ali ibn Isa ibn Mahan at the head of a large army toward Khurasan, and he turned aside to a district of the Rayy. Tahir ibn al-Husayn came against him with about four thousand horsemen. {cite:muruj-al-dhahab p.375-376}
 
-## Pertemuan
-Al-Mas'udi mengatakan bahwa Abbas ibn al-Layth dipukul dengan kedua tangan, dan Tahir disebut Dhu al-Yamanin (Tuan Dua Tangan). Seorang pria yang dikenal sebagai Tahir ibn al-Raji membantai Ali, dan mereka bertengkar memperebutkan cincin dan kepalanya. {cite:muruj-al-dhahab p.375-376}
+## The encounter
+al-Mas'udi says that Abbas ibn al-Layth struck a blow with both hands, and that Tahir was for this called Dhu al-Yaminayn ("Lord of the Two Hands"). A man known as Tahir ibn al-Raji slaughtered Ali, and they disputed over his ring and his head. {cite:muruj-al-dhahab p.375-376}
 
-Tahir menulis kepada Al-Fadl ibn Sahl bahwa kepala Ali berada di depannya dan cincinnya di jarinya. Al-Ma'mun menjelaskan bahwa kekhalifahan terikat padanya. {cite:muruj-al-dhahab p.375-376}
+Tahir wrote to al-Fadl ibn Sahl that Ali's head was before him and his ring on his finger, and al-Ma'mun was pleased, and the caliphate was pledged to him. {cite:muruj-al-dhahab p.375-376}
 
-Sumber tidak memberikan tanggal di sini. Sumber tambahan diperlukan.
+The source gives no date here. It needs an additional source.

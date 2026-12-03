@@ -2,19 +2,17 @@
 id: person/jalal-talabani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jalal-talabani.md}
+translators: []
 ---
 # Jalal Talabani
 
-Jalal Hussam al-Din Nurallah Nuri al-Talabani (1933 – 3 Oktober 2017) adalah seorang politikus Kurdi Irak, pendiri dan pemimpin Persatuan Patriotik Kurdistan, serta presiden non-Arab pertama Republik Irak. Ia lahir di Kalkan pada tahun 1933; artikel berbahasa Inggris hanya mencantumkan tahun kelahiran dan memperingatkan bahwa tanggal beredar 12 November ditambahkan oleh akun yang dilarang ke Wikipedia dan merupakan tanggal palsu, sementara artikel Arab dan Wikidata memuat nama tersebut. Ia dikenal di Kurdistan dengan julukan 'Mam Jalal,' yang berarti Paman Jalal. {cite:wikipedia-jalal-talabani-ar} {cite:wikipedia-jalal-talabani-en}
+Jalal Talabani (1933 – 3 October 2017) was an Iraqi Kurdish politician, founder of the Patriotic Union of Kurdistan and the first non-Arab president of the Republic of Iraq. He was born at Kelkan in 1933; the English article gives his birth at year precision only and warns that the widely circulated date of 12 November was added to Wikipedia by a banned account and is fictitious, while the Arabic article and Wikidata carry that date. He was known across Kurdistan as "Mam Jalal" — Uncle Jalal. {cite:wikipedia-jalal-talabani-en} {cite:wikipedia-jalal-talabani-ar}
 
 ## Career
-Talabani bergabung dengan Partai Demokratik Kurdistan saat masih muda, lalu memisahkan diri untuk mendirikan Persatuan Patriotik Kurdistan pada tahun 1975, menghabiskan puluhan tahun antara politik, pengasingan, dan perjuangan bersenjata untuk hak-hak Kurdi. Setelah jatuhnya Saddam Hussein, ia memimpin Dewan Pemerintahan Irak pada November 2003 dan terpilih sebagai presiden pada April 2005. Ia memulai masa jabatan keduanya pada 22 April 2006, menjadi presiden pertama yang terpilih berdasarkan konstitusi baru. Para komentator memujinya sebagai mediator pemersatu antara faksi-faksi Irak, dan ia tetap menjabat sebagai presiden hingga 2014, ketika ia digantikan oleh Fuad Masum. {cite:wikipedia-jalal-talabani-en} {cite:wikipedia-jalal-talabani-ar}
+Talabani joined the Kurdistan Democratic Party as a young man, broke with it to found the Patriotic Union of Kurdistan in 1975, and spent decades between politics, exile and armed struggle for Kurdish rights. After the fall of Saddam Hussein he presided over the Iraqi Governing Council in November 2003 and was elected president in April 2005, beginning a second term on 22 April 2006 as the first president elected under the new constitution. Praised by obituarists as a mediator who brought Iraq's factions together, he served until 2014, when Fuad Masum succeeded him. {cite:wikipedia-jalal-talabani-en}
 
-## Kematiannya
-Talabani meninggal karena pendarahan otak di Berlin pada 3 Oktober 2017, dan dimakamkan di Dabashan dekat Sulaymaniyah. {cite:wikipedia-jalal-talabani-en} {cite:wikidata-jalal-talabani}
+## Death
+Talabani died of a cerebral haemorrhage at Berlin on 3 October 2017 and was buried at Dabashan by Sulaymaniyah. {cite:wikipedia-jalal-talabani-en} {cite:wikidata-jalal-talabani}
 
 ## Religion
-Ia mencatat agamanya sebagai tidak diketahui. Baik teks maupun infobox tidak menyebutkan sektenya; hanya memberikan Wikidata tentang Islam secara umum, dan dua artikel tersebut mengklasifikasikannya di bawah "Muslim Sunni Irak," sebuah klasifikasi berkas yang tidak memenuhi kriteria sumber independen yang diwajibkan museum untuk menyebutkan sekte.
-{cite:wikipedia-jalal-talabani-ar} {cite:wikidata-jalal-talabani}
+His faith is recorded as unknown. No article text or infobox names his school; Wikidata gives only Islam in general, and the articles file him under "Iraqi Sunni Muslims", a category filing that does not meet the museum's two-source bar for naming a school. {cite:wikipedia-jalal-talabani-en} {cite:wikidata-jalal-talabani}

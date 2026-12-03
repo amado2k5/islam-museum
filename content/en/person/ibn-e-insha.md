@@ -2,41 +2,40 @@
 id: person/ibn-e-insha
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-e-insha.md}
+translators: []
 ---
-## Ringkasan
-Ibn Insha (1927–1978), yang nama aslinya Sher Muhammad Khan, adalah seorang penyair dan penulis Urdu Pakistan, yang dianggap sebagai salah satu penyair humor paling terkemuka dalam bahasa Urdu. Ia menjadi terkenal karena puisi cintanya, yang menjadi populer di kalangan penyanyi, literatur perjalanan humorisnya, dan kolom-kolom jurnalistiknya. {cite:wikipedia-ibn-e-insha-en} {cite:wikidata-ibn-e-insha}
+## Summary
+Ibn-e-Insha (1927–1978), born Sher Muhammad Khan, was a Pakistani Urdu poet and writer, regarded as one of the finest humorists in Urdu. He was known for his ghazals, which passed into the repertoire of famous singers, for his humorous travelogues, and for his newspaper columns. {cite:wikipedia-ibn-e-insha-en} {cite:wikidata-ibn-e-insha}
 
-Pentingnya puisi dan tulisannya dalam album ini sedemikian rupa sehingga puisi dan tulisannya menjangkau audiens luas melalui media pada masanya: penyanyi ghazal terkemuka menyanyikan puisinya di radio Pakistan dan konser, dan karya-karyanya terus beredar dan dinyanyikan puluhan tahun setelah kematiannya. {cite:wikipedia-ibn-e-insha-en}
+His place in this record rests on how far his writing travelled through the media of his day: leading ghazal singers performed his poems on Radio Pakistan and in concert, and his work continued to be sung and circulated decades after his death. {cite:wikipedia-ibn-e-insha-en}
 
-## Kehidupan Awal dan Pendidikan
-Ia lahir di Vellore, bagian dari distrik Jalandhar di Punjab, India Britania, pada 15 Juni 1927, dan ayahnya berasal dari Rajasthan. {cite:wikipedia-ibn-e-insha-en} {cite:wikidata-ibn-e-insha}
+## Early life and education
+He was born in Phillaur, in the Jalandhar district of Punjab, British India, on 15 June 1927; his father hailed from Rajasthan. {cite:wikipedia-ibn-e-insha-en} {cite:wikidata-ibn-e-insha}
 
-Ia meraih gelar sarjana dari Universitas Punjab pada tahun 1946, kemudian gelar magister dari Universitas Karachi pada tahun 1953. {cite:wikipedia-ibn-e-insha-en}
+He received his B.A. from Punjab University in 1946 and his M.A. from the University of Karachi in 1953. {cite:wikipedia-ibn-e-insha-en}
 
-## Karier dan Karya
-Namanya terkait dengan beberapa layanan pemerintah, termasuk Pakistan Radio, Kementerian Kebudayaan, dan National Book Center di Pakistan. Ia bekerja untuk beberapa waktu di Perserikatan Bangsa-Bangsa, yang memungkinkannya mengunjungi banyak negara yang menjadi bahan perjalanan tulisannya, termasuk Jepang, Filipina, Tiongkok, Hong Kong, Thailand, Indonesia, Malaysia, India, Afghanistan, Iran, Turki, Prancis, Inggris, dan Amerika Serikat. {cite:wikipedia-ibn-e-insha-en}
+## Career
+He was associated with several government services, including Radio Pakistan, the Ministry of Culture and the National Book Centre of Pakistan, and he also served with the United Nations for a time, which took him to many countries that then fed his travel writing: Japan, the Philippines, China, Hong Kong, Thailand, Indonesia, Malaysia, India, Afghanistan, Iran, Turkey, France, the United Kingdom and the United States. {cite:wikipedia-ibn-e-insha-en}
 
-Di masa mudanya, ia sempat tinggal sebentar di Lahore bersama penyair film terkenal Sahir Ludhiano, dan aktif dalam gerakan penulis progresif. {cite:wikipedia-ibn-e-insha-en}
+In his youth in the late 1940s he lived for a short period in Lahore with the renowned film poet Sahir Ludhianvi, and he was active in the Progressive Writers' Movement. {cite:wikipedia-ibn-e-insha-en}
 
-## Karya
-Di antara kumpulan puisinya adalah: 'Chandnagar,' 'A Koche Mein of This Settlement,' 'Dil Wahshi,' dan 'Blue Ka Basta,' yang merupakan lagu kebangsaan untuk anak-anak, dan ia juga menerjemahkan puisi humor panjang karya penyair Jerman Wilhelm Bosch. {cite:wikipedia-ibn-e-insha-en}
+## Works
+His poetry collections include Chand Nagar, Is Basti Key Ik Koochey Main, Dil-e-Wehshi, and Billo Ka Basta, a book of rhymes for children; he also translated a long humorous poem by the German poet Wilhelm Busch. {cite:wikipedia-ibn-e-insha-en}
 
-Di antara perjalanannya: 'Diary of the Wanderer,' 'The World Is Round,' 'In Pursuit of Ibn Battuta' (1974), 'If You Go, You Will Walk to China' (1960), dan 'Travels in Every City, Traveler,' perjalanan ini memadukan deskripsi dengan semangat humornya. {cite:wikipedia-ibn-e-insha-en}
+His travelogues include Awara Gard Ki Diary, Dunya Gol Hey, Ibn Battuta Kay Taqub Mein (1974), Chaltay Ho To Cheen Ko Chaliye (1960) and Nagri Nagri Phira Musafar, journeys in which description is laced with his humour. {cite:wikipedia-ibn-e-insha-en}
 
-Di antara buku-buku humornya adalah: "The Last Book of Urdu" (1971), "The Insha G.K. Script," kumpulan surat, dan "The Wheat Khim." Setelah kematiannya, kumpulan tulisannya diterbitkan, termasuk "Aap Se Kya Parda" (2004) dan "Batain Insha G.K." (2005). Ia menerjemahkan kumpulan puisi Tionghoa ke dalam bahasa Urdu pada tahun 1960, serta karya-karya Chekhov dan Lau. Henry, Edgar Allan Poe, dan cerita pendek Jerman. {cite:wikipedia-ibn-e-insha-en}
+His humour books include Urdu Ki Aakhri Kitab (1971), Khat Insha Jee Kay, a collection of letters, and Khumar-e-Gandum; posthumous collections of his writing include Aap Se Kya Parda (2004) and Batain Insha Ji Ki (2005). He also translated a collection of Chinese poems into Urdu in 1960, and works by Chekhov, O. Henry, Edgar Allan Poe and German short-story writers. {cite:wikipedia-ibn-e-insha-en}
 
-## Dampak dan Audiens
-Ketenarannya yang populer datang dari puisi-puisi yang dinyanyikan oleh suara-suara terkemuka: ghazal terkenalnya "Insha Ji Utho Ab Kuch Karo" menjadi terkenal pada tahun 1974 dalam produksi untuk Pakistan Radio Lahore; puisi "Kol Chaudhveen Ki Raat Thi" disiarkan oleh Jagjit Singh pada tahun 1980-an di India dan Pakistan; puisi "Yeh Baatin Jhoti Bateen Hain" dinyanyikan oleh Ghulam Ali; dan puisi "Sab Maya Hai" dinyanyikan oleh penyanyi populer Ataullah Khan Isa Khilvi di Coke Studio, Pakistan pada tahun 2017, sekitar empat puluh tahun setelah kematian sang penyair. {cite:wikipedia-ibn-e-insha-en}
+## Impact and audience
+His popular fame came through poems sung by great voices: his best-known ghazal, "Insha Ji Uttho Ab Kooch Karo", was popularised by the classical singer Amanat Ali Khan in 1974 in a Radio Pakistan Lahore production; "Kal Chaudhwin Ki Raat Thi" became highly popular in both India and Pakistan in the 1980s in Jagjit Singh's voice; "Yeh Baatein Jhooti Baatein Hain" was sung by Ghulam Ali; and "Sab Maya Hai" was performed by the folk singer Attaullah Khan Esakhelvi on Coke Studio Pakistan in 2017, some forty years after the poet's death. {cite:wikipedia-ibn-e-insha-en}
 
-Penulis dan komedian Pakistan Anwar Maqsood mengatakan tentang dirinya bahwa dia adalah cita-cita tertingginya, dan bahwa penulis belajar menulis dengan membaca bukunya. Dia menyerukan generasi saat ini untuk berhenti menjelajah internet dan membacanya. Dramawan Pano Qudsia mengatakan dia meninggalkan kekosongan luas di dunia sastra Urdu, dan bahwa dia menulis dari hati, yang merupakan rahasia keunikannya. {cite:wikipedia-ibn-e-insha-en}
+The veteran Pakistani writer and humorist Anwar Maqsood called him his hero, said writers learned writing by reading his books, and urged today's generation to leave internet browsing and read him. The playwright Bano Qudsia said his absence left a gaping hole in the Urdu literary world and that he wrote from his heart, which made him unique. {cite:wikipedia-ibn-e-insha-en}
 
-Ia menerima penghargaan 'Pride of Performance' dari Presiden Pakistan pada tahun 1978. {cite:wikipedia-ibn-e-insha-en}
+He was awarded the Pride of Performance by the President of Pakistan in 1978. {cite:wikipedia-ibn-e-insha-en}
 
-## Kehidupan pribadi dan kematian
-Ia menghabiskan sisa hidupnya di Karachi dan meninggal karena limfoma (Hodgkin) pada 11 Januari 1978 di London, dan dimakamkan di Karachi. Putranya, Romi Ansha, adalah seorang pembuat film Pakistan yang meninggal dunia pada tahun 2017. {cite:wikipedia-ibn-e-insha-en} {cite:wikidata-ibn-e-insha}
+## Personal life and death
+He spent the remainder of his life in Karachi and died of Hodgkin's lymphoma on 11 January 1978 while in London; he was buried in Karachi. His son, Roomi Insha, was a Pakistani filmmaker who died in 2017. {cite:wikipedia-ibn-e-insha-en} {cite:wikidata-ibn-e-insha}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Tidak ada artikel Arab di Wikipedia tentang Ibn Ansha (hanya ada satu artikel dalam bahasa Arab Mesir), jadi catatan ini didasarkan pada artikel bahasa Inggris dan Wikidata.
+## References
+- The defined sources cited above, registered in `data/source/`.
+- There is no Arabic Wikipedia article on Ibn-e-Insha (only an Egyptian Arabic one), so this record is built on the English article and Wikidata.

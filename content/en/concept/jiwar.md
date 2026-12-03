@@ -2,58 +2,57 @@
 id: concept/jiwar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/jiwar.md}
+translators: ["Claude Haiku 5.5, draft translation"]
 ---
 
-## Ringkasan
+## Overview
 
-Keharmonisan bertetangga memiliki hak tetangga atas tetangga, dan ensiklopedia menetapkan batasnya menurut Shafi'i dan Hanbalis sebagai empat puluh rumah di setiap sisi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6676}
+Jiwar covers the rights a neighbour has over a neighbour. The Shafi'is and Hanbalis set its limit at forty houses on each side. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6676}
 
-## Dinding dan jaket umum
+## Shared walls and screens
 
-Dinding bersama hanya mendapat manfaat sama seperti pasangan mendapat manfaat, dan atap memiliki penutup yang mencegah tetangga melihat. Sekolah berbeda dalam memaksa pemilik atap untuk memakainya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6679} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6680} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6682}
+A shared wall may be used only to the extent of the partner's benefit. Roofs need a screen against sight into a neighbour's house, and the schools differ on compelling the owner to build one. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6679} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6680} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6682}
 
-## Pengesahan dan preemption
+## Passage and pre-emption
 
-Tetangga wajib memungkinkan orang melewati tepi sungai secara umum. Perantaraan itu untuk tetangga yang berdekatan dengan sekolah Hanafi, dan dia tidak setuju dengan yang lain. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6683} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6684}
+A neighbour must let people pass along a public watercourse. Pre-emption belongs to the adjoining neighbour in the Hanafi view; others disagree. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6683} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6684}
 
-## Pengaruh Lingkungan terhadap Perilaku
+## Effect on what an owner may do
 
-Tetangga dari tetangga membatasi tindakan pemilik di propertinya yang merugikan tetangganya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6681}
+The neighbour's rights limit how an owner may use his property where it harms the neighbour. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6681}
 
-## Dari rangkaian kemenangan jelas
+## From the series Al Fawzu Al Moubeen
 
-Sheikh mengatakan bahwa sikap bertetangga yang baik mencakup istri, suami, anak-anak, saudara, tetangga, rekan kerja, dan teman di jalan, dan ia menganggapnya sebagai salah satu berkah {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:30:00}. Ia menyebutkan contoh sikap tetangga yang buruk dalam keluarga: keluhan istri kepada ibu dan saudara perempuannya, keluhan putra terhadap ayahnya, dan keluhan ayah tentang ketidakpatuhan anak-anaknya. Ia mengatakan bahwa memberikan hadiah kepada tetangga non-Muslim adalah tanda kebaikan tetangga {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:31:00}.
+The Sheikh says that good neighbourliness covers the wife, the husband, the children, siblings, neighbours, colleagues and travel companions, and he counts it among the blessings {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:30:00}. He describes forms of bad neighbourliness inside the family: a wife complaining to her mother and sister, a son complaining of his father, and a father complaining of his children's disobedience. He says that giving a gift to a non-Muslim neighbour is part of good neighbourliness {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:31:00}.
 
-Ia menggambarkan tetangga yang berbahaya yang menyembunyikan perbuatan baik tetangganya dan menyebarkan kesalahannya, serta tetangga baik yang menundukkan pandangan namun tetap menjaga kehormatan tetangga dan keluarganya, percaya bahwa keramahan tetangga yang baik dan rasa syukur meningkatkan berkat {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:32:00}. Seorang penonton bertanya bagaimana keluhan tetangga berakhir, yang dijawab oleh sheikh bahwa mengetahui hak tetangga lebih penting daripada mengetahui hak pribadi, dan keluhan hanya berakhir dengan pemahaman agama yang benar {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:35:30}.
+He describes the harmful neighbour, who hides his neighbour's good deeds and spreads his faults, and the good neighbour, who lowers his gaze and guards his neighbour's honour and household; he holds that good neighbourliness and gratitude increase blessings {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:32:00}. Asked how a neighbour's complaint about us can end, he answered that knowing the neighbour's right comes before knowing one's personal rights, and that complaint ends only when religion is understood correctly {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:35:30}.
 
-Diceritakan bahwa Abdul Rahman ibn Awf melihat seorang pria yang tidak sibuk dengan Nabi dan memintanya untuk berhenti. Ketika pria itu pergi, Nabi memberitahunya bahwa Jibril terus menasihatinya tentang tetangga itu sampai dia merasa akan mewarisinya (needs_source: garbled narration) {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:36:30}. Ia mempertanyakan belas kasihan, sikap terhadap sesama, dan kebaikan terhadap mereka yang telah menyakitinya, dan percaya bahwa makna-makna ini tidak ada dalam hubungan dengan sesama (needs_source: garbled passage) {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:37:00}.
+He relates that Abd al-Rahman ibn Awf saw a man in private conference with the Prophet and asked to stand aside; when the man left, the Prophet told him that Gabriel kept recommending the neighbour until he thought the neighbour would inherit (needs_source: garbled narration) {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:36:30}. He asks where mercy, bearing with a neighbour and kindness to one who wronged us are, and holds that these values are missing from neighbour relations (needs_source: garbled passage) {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:37:00}.
 
-Ia menyebutkan etiket bertetangga di rumah: tidak masuk ke rumah tetangganya secara diam-diam, menawarkan hadiah, dan tidak menyakitinya dengan bau makanannya, serta mengandalkan hadits tanpa menyebutkan naratornya {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:37:30}. Ia mengkritik pembangunan menara tinggi di samping rumah kecil tanpa izin, menghalangi udara dari tetangganya dan mempertanyakan rasa keadilan tetangga tersebut {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:38:00}. Ia menanggapi mereka yang menganggap kata-katanya tidak praktis dengan apa yang ia lihat di desa-desa pedesaan di Jerman tentang tetangga yang perhatian pada hari Minggu saat jam sepi, dan ia mengakui adanya penyimpangan di Barat {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:38:30}.
+He describes manners in houses: a person should not enter a neighbour's house secretly, should give gifts to him, and should not harm him with the smell of his cooking. He bases this on a hadith without naming its narrator {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:37:30}. He criticises a company, not named, that builds a tall tower beside a small house without asking, blocking air from its neighbour, and asks whether its builders feel the neighbour's right {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:38:00}. He answers those who call his speech impractical with what he saw in rural villages in Germany, where neighbours are considered on Sundays and during quiet hours, and he acknowledges deviations in the West {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:38:30}.
 
-Sheikh percaya bahwa menyakiti tetangga berarti menyakiti diri sendiri, dan ia menyebutkan bahwa orang Arab di era pra-Islam mendukung tetangga mereka, mengutip sebuah ayat yang penulisnya tidak disebutkan secara jelas dalam rekaman (needs_source: garbled attribution) {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:40:00}.
+He holds that harming a neighbour is harming oneself, and recalls that the Arabs in pre-Islamic times supported their neighbours; he cites a line of verse whose author is not clear in the recording (needs_source: garbled attribution) {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:40:00}.
 
 :::perspectives
-- **Ahl al-Sunnah: Belum disebutkan sumbernya**: Belum diatribusikan.
-- **pandangan pembicara (Omar Abdelkafy)**: Sheikh percaya bahwa memberikan hadiah kepada tetangga non-Muslim adalah tanda kebaikan tetangga {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:31:00}.
-- **Pandangan akademik: belum ditentukan**: لم يُنسب بعد.
-- **Tampilan lain: belum ditentukan sumber**: لم يُنسب بعد.
+- **Sunni view: not yet sourced**: not yet sourced.
+- **speaker's view (Omar Abdelkafy)**: He says that giving a gift to a non-Muslim neighbour is part of good neighbourliness {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:31:00}.
+- **academic view: not yet sourced**: not yet sourced.
+- **other view: not yet sourced**: not yet sourced.
 :::
 
 ## From Sheikh Omar Abdelkafy's lecture series Al Dinu Al Qayem
 
-Sheikh bertanya: Apakah tetangga adalah individu yang berdekatan, komunitas, atau negara? Ia mengatakan bahwa pada zaman kuno, tetangga adalah tetangga {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:19:00}. Ia menggambarkan tiga jenis tetangga: tetangga Muslim yang memiliki tiga hak: hak tetangga, hak kekerabatan, dan hak Islam; tetangga yang memiliki dua hak; dan tetangga yang memiliki satu hak {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:19:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:20:00}.
+The Sheikh asks whether the neighbour is the single adjoining person, the community or the state, and says that in earlier times the neighbour was the one adjoining the house {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:19:00}. He describes three kinds of neighbour: a near Muslim neighbour has three rights, namely the right of neighbourhood, the right of kinship and the right of Islam; another has two rights, and another has one {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:19:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:20:00}.
 
-Dan Sheikh berkata bahwa tetangga tetap tetangga dan jika dia tidak adil {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:25:00}. Ia menceritakan kisah Abu Hanifa bersama tetangganya yang minum anggur dan bernyanyi di malam hari. Ketika ia merindukannya, ia pergi ke kantor polisi untuk memohon belahan, yang kemudian membebaskannya, lalu bertobat dan berdoa di belakang Abu Hanifa sesuai dengan ceritanya {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:25:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:26:00}.
+He says that a neighbour remains a neighbour even if he wrongs you {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:25:00}. He recounts Abu Hanifa and a neighbour who drank and sang at night: when Abu Hanifa noticed his absence, he went to the police station to intercede for him, the neighbour was released, repented and prayed behind Abu Hanifa, in the Sheikh's telling {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:25:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:26:00}.
 
-Sheikh percaya bahwa sesama berhak untuk tidak disakiti atau disakiti, untuk berbagi kesedihan dan sukacitanya, serta ditanya sebelum masalahnya datang, karena haknya besar di hadapan Tuhan {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:57:30}. Disebutkan bahwa Saad berdoa melawan tetangganya yang mengaitkan apa yang tidak ada dalam dirinya, memohon agar Tuhan membutakan Saraka ⁦(needs_source: تفاصيل الواقعة)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:41:00}.
+He holds that a neighbour's right is not to harm or wrong him, to share his sorrow and his joy, and to ask after him before his trouble reaches you, because his right is great before God {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:57:30}. He says that Sa'd prayed against a neighbour woman who spread accusations against him, that she be struck with blindness (needs_source: the details of the report) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:41:00}.
 
-Menurut pendapat pribadinya, Sheikh percaya bahwa sikap bertetangga saat ini mencakup orang kaya dan miskin, dan bahwa tetangga tidak boleh menyembunyikan dari tetangganya apa yang dimilikinya {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:27:00}. Dia mengatakan jika tetangga tidak terhalang dan tidak menerima nasihat, seseorang harus sabar dengannya, mengunjunginya, dan memberi nasihat dengan lembut {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 01:14:00}.
+The Sheikh holds, as his own opinion, that neighbourliness today includes both rich and poor, and that a neighbour should not hide from his neighbours what he has {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:27:00}. He says that if a neighbour does not refrain or accept counsel, one should bear with him, visit him and advise him gently {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 01:14:00}.
 
 :::perspectives
-- **Ahl al-Sunnah: Belum disebutkan sumbernya**: Belum diatribusikan.
-- **Pandangan Pembicara (opini)**: Sheikh percaya bahwa hak tetangga termasuk tidak dirugikan, bahwa nasihat harus diberikan dengan lembut, dan bahwa sikap bertetangga saat ini mencakup baik yang kaya maupun miskin {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:57:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 01:14:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:27:00}.
-- **Pandangan akademik: belum ditentukan**: لم يُنسب بعد.
-- **Tampilan lain: belum ditentukan sumber**: لم يُنسب بعد.
+- **Sunni view: not yet sourced**: not yet sourced.
+- **speaker's view (opinion)**: The Sheikh holds that a neighbour's right includes not being harmed, that advice is given to him gently, and that neighbourliness today includes rich and poor {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:57:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 01:14:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:27:00}.
+- **academic view: not yet sourced**: not yet sourced.
+- **other view: not yet sourced**: not yet sourced.
 :::

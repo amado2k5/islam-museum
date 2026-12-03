@@ -2,21 +2,20 @@
 id: event/death-of-abu-dharr-at-al-rabadha
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-of-abu-dharr-at-al-rabadha.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Ibn Ishaq menceritakan dari Buraidah ibn Sufyan al-Aslami dari Muhammad ibn Ka'b al-Qurzi dari Abdullah ibn Mas'ud bahwa ketika Utsman mengasingkan Abu Dharr ke Rabadha dan tersentak olehnya, ia hanya membawa istri dan pelayannya. Ia memerintahkan mereka untuk memandikan, menutupinya, dan meletakkannya di pinggir jalan. Ibn Mas'ud melewati mereka dalam kelompok orang Irak dan membantu menguburkannya. Ibn Mas'ud mengenang kata-kata Nabi kepadanya selama perjalanannya ke Tabuk. {cite:ibn-hisham-saqqa 4/168}
+## Summary
+Ibn Ishaq relates from Burayda ibn Sufyan al-Aslami, from Muhammad ibn Ka'b al-Qurazi, from Abdullah ibn Mas'ud: when Uthman exiled Abu Dharr to al-Rabadha and his appointed end came to him there, only his wife and his servant boy were with him. He charged them to wash him, shroud him and lay him on the open road; a party of the people of Iraq passed by with Ibn Mas'ud, who helped them bury him — and Ibn Mas'ud recalled what the Prophet had said to him on the march to Tabuk. {cite:ibn-hisham-saqqa 4/168}
 
-## The Novel
-Ibn Ishaq menceritakan dari Buraidah ibn Sufyan al-Aslami dari Muhammad ibn Ka'b al-Quradhi dari Abdullah ibn Mas'ud bahwa ketika Uthman mengasingkan Abu Dharr ke Rabadha dan terkena dampak itu, ia tidak membawa siapa pun selain istri dan putranya. {cite:ibn-hisham-saqqa 4/168}
+## The account
+Ibn Ishaq relates from Burayda ibn Sufyan al-Aslami, from Muhammad ibn Ka'b al-Qurazi, from Abdullah ibn Mas'ud, that when Uthman exiled Abu Dharr to al-Rabadha and his appointed end came to him there, no one was with him but his wife and his servant boy. {cite:ibn-hisham-saqqa 4/168}
 
-Dia menasihati mereka: Basuhlah aku seperti perahu, lalu letakkan aku di pinggir jalan. Karavan pertama lewat di depan kalian, maka katakanlah, 'Ini Abu Dharr, sahabat Rasulullah.' Bantu kami menguburkannya. {cite:ibn-hisham-saqqa 4/168}
+He charged them: wash me, shroud me, then lay me on the open road; and to the first riders who pass you, say — this is Abu Dharr, Companion of the Messenger of God — help us bury him. {cite:ibn-hisham-saqqa 4/168}
 
-Ketika ia meninggal, Abdullah ibn Mas'ud datang ke kelompok dari Irak, dan ia hanya mengurus prosesi pemakaman di pinggir jalan, dengan unta hampir menginjaknya. Anak laki-laki itu berdiri melawan mereka, memberi tahu, dan meminta bantuan mereka. {cite:ibn-hisham-saqqa 4/168}
+When he died they did so, and Abdullah ibn Mas'ud arrived with a party of the people of Iraq; they were startled only to find a bier in the middle of the road that the camels had nearly trodden. The servant boy went to them, told them and asked their help. {cite:ibn-hisham-saqqa 4/168}
 
-Ibn Mas'ud mulai menangis dan berkata: Rasulullah berkata benar: Engkau berjalan sendirian, mati sendirian, dan bangkit sendirian; lalu dia dan para sahabatnya turun dan menjelaskannya, menceritakan kepada mereka apa yang dikatakan Nabi kepadanya selama perjalanannya ke Tabuk. {cite:ibn-hisham-saqqa 4/168}
+Ibn Mas'ud broke into weeping and said: the Messenger of God spoke true — "you walk alone, you die alone, and you are raised alone"; then he and his companions dismounted and buried him, and he told them the hadith and what the Prophet had said to him on the march to Tabuk. {cite:ibn-hisham-saqqa 4/168}
 
 ## Markers of weakness and doubt
-- Frasa "Uthman mengasingkan Abu Dharr ke Rabdha" dari narasi Ibn Mas'ud dalam rantai Ibn Ishaq tidak menjelaskan alasan pengasingan atau perselisihan mengenai hal tersebut, sehingga museum tidak memberikan interpretasi atau keputusan.
-- Rantai narasi: Buraidah bin Sufyan Al-Aslami dari Muhammad bin Ka'b Al-Qurzi dari Abdullah bin Mas'ud (hlm.168).
+- The phrase "Uthman exiled Abu Dharr to al-Rabadha" is from Ibn Mas'ud's account in Ibn Ishaq's chain; the text here presents neither the reasons for the exile nor the dispute over them, so the museum offers no interpretation and no verdict.
+- The chain of the account: Burayda ibn Sufyan al-Aslami from Muhammad ibn Ka'b al-Qurazi from Abdullah ibn Mas'ud (p. 168).

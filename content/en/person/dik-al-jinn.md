@@ -2,11 +2,10 @@
 id: person/dik-al-jinn
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dik-al-jinn.md}
+translators: []
 ---
-## Ringkasan
-Abu Muhammad Abd al-Salam ibn Raghbana ibn Abd al-Salam ibn Habib, dikenal sebagai Dik al-Jinn, penyair terkenal; mantan Tay, bangsanya di al-Salamiyyah, lahir di Homs — Tamim, leluhur pertamanya yang berpendidikan. {cite:wafayat-ayan}
+## Summary
+Abu Muhammad 'Abd al-Salam b. Raghbana b. 'Abd al-Salam b. Habib, called Dik al-Jinn ('cock of the jinn'), the famous poet; a mawla of Tayyi', his people of Salamiyya, born at Homs — Tamim the first of his ancestors to become Muslim. {cite:wafayat-ayan}
 
-## Puisinya
-Di antara para penyair negara Abbasiyah, ia tidak meninggalkan Suriah, tidak pernah pergi ke Irak, dan tidak mencari pelindung; ia cenderung menulis puisi yang layak dan menulis elegi tentang Husayn; ia korup dan korup, namun puisinya sangat menonjol dan ia memiliki cerita di antara para kekasih yang dibunuh. {cite:wafayat-ayan}
+## His poetry
+Among the 'Abbasid state's poets he never left Syria nor journeyed to Iraq nor sought any patron; he inclined to a decent tashayyu' and has elegies on al-Husayn; he was rakish and dissolute yet his poetry is of utmost excellence, and he has tales among the slain of lovers. {cite:wafayat-ayan}

@@ -2,10 +2,9 @@
 id: person/ibn-al-zahir-al-irbili
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-zahir-al-irbili.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Muhammad ibn Ahmad ibn Umar ibn Ahmad ibn Abi Shakir al-Arbali, Majd al-Din, dikenal sebagai Ibn al-Zahir: penyair, tokoh sastra, dan salah satu ahli hukum Hanafi. Ia lahir di Erbil, melakukan perjalanan melintasi Irak dan Levant, dan meninggal di Damaskus pada tahun 677 H (1278 M). {cite:al-aalam v.5 p.322}
+## Overview
+Muhammad ibn Ahmad ibn Umar ibn Ahmad ibn Abi Shakir al-Irbili, Majd al-Din, known as Ibn al-Zahir, was a poet and littérateur of the Hanafi jurists. Born at Irbil, he moved about Iraq and Syria and died at Damascus in 677 AH (1278 CE). {cite:al-aalam v.5 p.322}
 
-Ia menulis 'Tadhkirat Al-Areeb wa Tabsirat Al-Adib', 'Mukhtasar Amthal Al-Sharif Al-Radi', dan kumpulan puisi dalam dua jilid. {cite:al-aalam v.5 p.322}
+He wrote Tadhkirat al-Arib wa-Tabsirat al-Adib, an abridgement of al-Sharif al-Radi's proverbs, and a diwan of poetry in two volumes. {cite:al-aalam v.5 p.322}

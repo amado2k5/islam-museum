@@ -2,54 +2,53 @@
 id: person/zaha-hadid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zaha-hadid.md}
+translators: []
 ---
-## Ringkasan
-Zaha Mohammed Hadid (31 Oktober 1950 – 31 Maret 2016) adalah seorang arsitek Irak-Inggris, salah satu arsitek paling terkemuka pada zamannya. Ia dikenal karena bangunannya yang memiliki garis-garis halus dan melengkung hingga dijuluki 'Ratu Lengkungan,' dan ia adalah wanita pertama yang menerima Pritzker Architecture Prize pada tahun 2004. {cite:wikipedia-zaha-hadid-en} {cite:pritzker-zaha-hadid-2004}
+## Summary
+Zaha Mohammad Hadid (31 October 1950 – 31 March 2016) was an Iraqi-British architect, among the most prominent architects of her era, known for buildings of flowing, curving lines that earned her the name "Queen of Curves". In 2004 she became the first woman to receive the Pritzker Architecture Prize. {cite:wikipedia-zaha-hadid-en} {cite:pritzker-zaha-hadid-2004}
 
-Ia mendirikan kantornya, Zaha Hadid Architecture, di London, dan karyanya meliputi dari stasiun pemadam kebakaran kecil di Jerman hingga Opera Guangzhou, Heydar Aliyev Center di Baku, gedung Pelabuhan Antwerp, dan Stadion Al Wakrah di Qatar. Karyanya terus berlanjut dan dibuka bertahun-tahun setelah kematiannya. {cite:wikipedia-zaha-hadid-en}
+She founded her practice, Zaha Hadid Architects, in London, and her work ranged from a small fire station in Germany to the Guangzhou Opera House, the Heydar Aliyev Center in Baku, the Antwerp Port Authority building and the Al Wakrah stadium in Qatar; her buildings continued to be completed and opened for years after her death. {cite:wikipedia-zaha-hadid-en}
 
-## Kehidupan Awal dan Pendidikan
-Ia lahir di Baghdad dari keluarga Irak yang makmur: ayahnya, Muhammad al-Hajj Hussein Hadid, adalah seorang industrialis asal Mosul yang membantu mendirikan Socialist Ahli Group pada tahun 1932 dan Partai Demokrat Nasional, serta menjadi Menteri Keuangan setelah revolusi 1958; ibunya, Wajiha al-Sabunji, adalah seniman asal Mosul, dan saudaranya, Foulad Hadid, adalah penulis dan akuntan. Hadid mengenang bahwa perjalanan masa kecilnya ke kota-kota kuno Sumeria di Irak selatan membangkitkan minatnya pada arsitektur. Pada tahun 1960-an, ia bersekolah di asrama di Inggris dan Swiss. {cite:wikipedia-zaha-hadid-en} {cite:wikipedia-zaha-hadid-ar}
+## Early life and education
+She was born in Baghdad to a well-off Iraqi family: her father, Muhammad al-Hajj Husayn Hadid, an industrialist from Mosul, co-founded the socialist al-Ahali group in 1932 and the National Democratic Party and served as minister of finance after the 1958 coup; her mother, Wajiha al-Sabunji, was an artist from Mosul, and her brother Foulath Hadid a writer and accountant. Hadid recalled that childhood trips to the ancient Sumerian cities of southern Iraq sparked her interest in architecture. In the 1960s she attended boarding schools in England and Switzerland. The English article itself flags parts of this family material as needing citation or as failed verification, so it is reported here as the article gives it. {cite:wikipedia-zaha-hadid-en} {cite:wikipedia-zaha-hadid-ar}
 
-Ia belajar matematika di American University of Beirut, lalu pada tahun 1972 bergabung dengan School of the Architectural Society di London, di mana gurunya termasuk Rem Koolhaas, Elia Zangelis, dan Bernard Chumy. Di sana, ia dijuluki 'Penemu Delapan Puluh Sembilan Derajat.' Proyek kelulusannya, 'Malevich Tectonics,' adalah lukisan akrilik yang terinspirasi dari ide hotel di Jembatan Hungerford, terinspirasi oleh Supremacy. Ia meraih gelarnya pada tahun 1977 dan bekerja di Office of Urban Architecture (OMA) di Rotterdam, di mana ia bertemu insinyur Peter Rice, yang mendukungnya di masa mudanya. Ia kemudian memperoleh kewarganegaraan Inggris dan mendirikan kantornya di London pada tahun 1980, menurut artikel berbahasa Inggris, sementara sumber sekunder menyebutkan tahun 1979, mencatat kedua tahun tersebut seperti yang mereka sebutkan. {cite:wikipedia-zaha-hadid-en}
+She read mathematics at the American University of Beirut, then joined the Architectural Association School in London in 1972, where her teachers included Rem Koolhaas, Elia Zenghelis and Bernard Tschumi and she was nicknamed "the inventor of the 89 degrees". Her graduation project, Malevich's Tektonik, was an acrylic painting proposing a hotel on Hungerford Bridge, inspired by Suprematism. She took her diploma in 1977, worked at the Office for Metropolitan Architecture in Rotterdam, was encouraged there by the engineer Peter Rice, became a naturalised British citizen, and opened her own firm in London — in 1980 according to the English article's main text, while a secondary source gives 1979; both years are recorded as they stand. {cite:wikipedia-zaha-hadid-en}
 
-## Karier dan Pengajaran
-Ia belajar di School of the Architectural Society dan di Harvard, Cambridge, Chicago, Hamburg, Columbia, dan universitas lainnya. Ketenaran globalnya di awal datang dari partisipasinya dalam pameran 'Deconstruction in Architecture' di Museum of Modern Art di New York pada tahun 1988, serta dari gambar dan modelnya sebelum menemukan seseorang untuk membuat desainnya. {cite:wikipedia-zaha-hadid-en}
+## Career and teaching
+She taught at the Architectural Association and held posts at Harvard's Graduate School of Design, Cambridge, Chicago, Hamburg and Columbia, among others. Her early international fame came from the Museum of Modern Art's 1988 "Deconstructivism in Architecture" exhibition in New York and from her drawings and paintings, years before clients would build her designs. {cite:wikipedia-zaha-hadid-en}
 
-Pada tahun 1990-an, desain mulai berubah menjadi bangunan: stasiun pemadam kebakaran Vitra di Weil am Rhein (1991–1993) yang dipesan oleh Rolf Wilbaum, proyek perumahan di Berlin (1986–1993), kemudian lompatan gunung es di Innsbruck (1999–2002), dan Contemporary Arts Center di Cincinnati (1997–2003), museum seni pertama di Amerika Serikat yang dirancang oleh seorang wanita. {cite:wikipedia-zaha-hadid-en}
+In the 1990s the designs began to be built: the Vitra Fire Station in Weil am Rhein (1991–93), commissioned by Rolf Fehlbaum and now an exhibit space, housing in Berlin (1986–93), then the Bergisel Ski Jump in Innsbruck (1999–2002) and the Contemporary Arts Center in Cincinnati (1997–2003), the first art museum in the United States designed by a woman. {cite:wikipedia-zaha-hadid-en}
 
-## Karya
-Di antara bangunan paling terkenal yang selesai dibangun selama hidupnya adalah:
-- Pusat Sains Finau di Wolfsburg (2000–2005), Gedung Pusat BMW di Leipzig (2001–2005), dan perluasan Museum Orderrobgaard di Kopenhagen (2001–2005). {cite:wikipedia-zaha-hadid-en}
-- Jembatan Sheikh Zayed di Abu Dhabi (1997–2010, dibuka pada 25 November 2010), Maxi Museum di Roma (1998–2010), dan Guangzhou Opera House (2003–2010), yang disamakan dengan 'dua kerikil' dan menelan biaya sekitar 300 juta dolar. {cite:wikipedia-zaha-hadid-en}
-- Riverside Museum di Glasgow (2004–2011), CMA ACGM Tower di Marseille (2006–2011), London Aquatics Centre (2005–2011), Broad Museum of Art di University of Michigan (2007–2012), dan Galaxy Soho di Beijing (2008–2012). {cite:wikipedia-zaha-hadid-en}
-- Heydar Aliyev Center di Baku (2007–2013), yang memenangkan penghargaan 'Design of the Year' dari London Design Museum pada tahun 2014, menjadikannya wanita pertama yang menerimanya, Dongdaemun Design Square di Seoul (2007–2013), Vienna University of Economics Library and Learning Center (2008–2013), Innovation Tower di Hong Kong University of Technology (2007–2014), dan gedung Antwerp Port Authority (2016), satu-satunya gedung pemerintahannya. {cite:wikipedia-zaha-hadid-en}
+## Works
+Among her best-known buildings completed in her lifetime:
+- The Phaeno Science Center in Wolfsburg (2000–05), the BMW Central Building in Leipzig (2001–05) and the Ordrupgaard extension in Copenhagen (2001–05). {cite:wikipedia-zaha-hadid-en}
+- The Sheikh Zayed Bridge in Abu Dhabi (1997–2010, inaugurated on 25 November 2010), the MAXXI museum in Rome (1998–2010) and the Guangzhou Opera House (2003–10), likened to "two pebbles" and costing some US$300 million. {cite:wikipedia-zaha-hadid-en}
+- The Riverside Museum in Glasgow (2004–11), the CMA CGM Tower in Marseille (2006–11), the London Aquatics Centre (2005–11), the Broad Art Museum at Michigan State University (2007–12) and Galaxy SOHO in Beijing (2008–12). {cite:wikipedia-zaha-hadid-en}
+- The Heydar Aliyev Center in Baku (2007–13), which won the Design Museum's "Design of the Year" award in 2014 — she was the first woman to win it — the Dongdaemun Design Plaza in Seoul (2007–13), the Vienna University of Economics Library and Learning Center (2008–13), the Innovation Tower at Hong Kong Polytechnic University (2007–14) and the Antwerp Port Authority Building (2016), her only government building. {cite:wikipedia-zaha-hadid-en}
 
-Di antara karya-karya anumerta miliknya adalah: Salerno Marine Terminal (2016), King Abdullah Petroleum Studies and Research Center (KAPSARC) Tower di Riyadh (2017), Al Janoub Stadium (Al Wakrah) di Qatar (2014–2019), Beijing Daxing International Airport (2014–2019), The Opus Tower di Dubai (2019), Grand Theatre di Rabat (2021), dan Central Bank of Iraq Tower di Baghdad (2018–2025). Di antara desainnya yang belum dieksekusi adalah proyek "Summit" di Hong Kong (1983). {cite:wikipedia-zaha-hadid-en}
+Works completed after her death include the Salerno Maritime Terminal (2016), the King Abdullah Petroleum Studies and Research Center (KAPSARC) in Riyadh (2017), the Al Janoub (Al Wakrah) Stadium in Qatar (2014–19), Beijing Daxing International Airport (2014–19), The Opus in Dubai (2019), the Grand Theatre of Rabat (2021) and the Central Bank of Iraq Tower in Baghdad (2018–25). Among her unbuilt designs is The Peak in Hong Kong (1983). {cite:wikipedia-zaha-hadid-en}
 
-## Penghargaan Pritzker dan Penghargaan Lainnya
-Pada tahun 2004, ia menjadi wanita pertama yang menerima Pritzker Architecture Prize, penghargaan arsitektur internasional tertinggi, dan halaman penghargaan tersebut mengumumkan kemenangannya serta menerbitkan rincian juri yang dipimpin oleh Lord Rothschild. Ia memenangkan British Stirling Award pada tahun 2010 dan 2011, dianugerahi gelar 'Dame' oleh Ratu Elizabeth II pada tahun 2012, dan pada Februari 2016, ia menjadi wanita pertama yang secara tunggal menerima Royal Gold Medal dari Royal Institute of British Architects. {cite:pritzker-zaha-hadid-2004} {cite:wikipedia-zaha-hadid-en}
+## The Pritzker Prize and other honours
+In 2004 she became the first woman to receive the Pritzker Architecture Prize, architecture's leading international award; the prize's own laureate page announces her selection, with statements from the jury chairman Lord Rothschild and Thomas J. Pritzker. She won the Stirling Prize in 2010 and 2011, was made a Dame by Queen Elizabeth II in 2012, and in February 2016 became the first woman to receive the RIBA Royal Gold Medal in her own right. {cite:pritzker-zaha-hadid-2004} {cite:wikipedia-zaha-hadid-en}
 
-## Insiden Gedung Opera Cardiff
-Desainnya memenangkan kompetisi Cardiff Opera House di Wales, tetapi Millennium Commission menolak mendanai proyek tersebut. Hadid mengomentari penolakan karyanya dengan sebuah frasa yang ia kutip: 'Apakah mereka hanya menginginkan mediokritas?' Insiden ini tetap menjadi contoh bertahun-tahun karya-karyanya ditolak di Inggris. {cite:wikipedia-zaha-hadid-en}
+## The Cardiff Opera House episode
+Her design won the competition for an opera house in Cardiff, Wales, but the Millennium Commission refused to fund the project. Her reported comment on the rejection — "Do they want nothing but mediocrity?" — became a standing example of the years in which her work was refused in Britain. {cite:wikipedia-zaha-hadid-en}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sumber, bukan sebagai penilaian oleh museum.
+## Perspectives and criticism
+This section reports positions carried by the sources; they are not the museum's verdict.
 
-Hadid, sebagai arsitek stadion Al Wakrah untuk Piala Dunia 2022 di Qatar, dituduh dalam New York Review of Books tidak menunjukkan minat terhadap kematian pekerja migran; ia mengajukan gugatan pencemaran nama baik pada Agustus 2014 dan memenangkannya. Penulis menarik kembali dan meminta maaf, menjelaskan bahwa pekerjaan konstruksi di lokasi Al Wakrah belum dimulai saat Hadid berbicara, dan tidak ada korban jiwa pekerja dalam proyeknya. {cite:wikipedia-zaha-hadid-en}
+As architect of the Al Wakrah stadium for the 2022 World Cup in Qatar, Hadid was accused in The New York Review of Books of showing no concern for migrant workers' deaths. In August 2014 she sued for defamation and won; the author retracted and apologised, noting that construction had not begun on the Al Wakrah site when she spoke and that there had been no worker deaths on her project. {cite:wikipedia-zaha-hadid-en}
 
-Ia menghadapi kritik lain yang dikutip dalam sumber: menggambarkan bahasanya sebagai "mahal dan terkenal," menuduhnya membangun "negara diktator," dan arsitek Sean Griffiths mengatakan karyanya adalah "wadah kosong yang menyerap ideologi apa pun yang Anda dekati"; sebaliknya, kritikus New York Times Michael Kimmelman memujinya dalam obituarinya. Heydar Aliyev Center memicu kritik karena memuat nama rezim Aliyev dan didanai olehnya, kritik yang menurut sumber adalah para penulisnya. {cite:wikipedia-zaha-hadid-en}
+Other attributed criticism: her language was called "famously extravagant"; she was accused of building for "dictator states"; the architect Sean Griffiths described her work as "an empty vessel that sucks in whatever ideology might be in proximity to it". Against this, the New York Times critic Michael Kimmelman praised her in his obituary assessment. The Heydar Aliyev Center draws criticism because it is named for, and was commissioned by, the Aliyev regime — a criticism the sources attribute to its critics. {cite:wikipedia-zaha-hadid-en}
 
-London Aquatics Centre jauh melebihi anggaran awalnya (menelan biaya 269 juta pound, tiga kali lipat dari perkiraan awal), yang menjadi bahan banyak komentar di pers Inggris. {cite:wikipedia-zaha-hadid-en}
+The London Aquatics Centre cost £269 million, three times its original estimate, and was the subject of much comment in the British press. {cite:wikipedia-zaha-hadid-en}
 
-## Kehidupan pribadi dan kematian
-Hadid tidak pernah menikah dan tidak memiliki anak. Ia meninggal karena serangan jantung di Mount Sinai Hospital di Miami pada 31 Maret 2016, saat sedang menjalani perawatan bronkitis, dan dimakamkan di Pemakaman Brookwood di Surrey di antara ayah dan saudaranya. {cite:wikipedia-zaha-hadid-en}
+## Personal life and death
+Hadid never married and had no children. She died of a heart attack at Mount Sinai Medical Center in Miami on 31 March 2016, while being treated for bronchitis, and was buried at Brookwood Cemetery in Surrey, between her father and her brother. {cite:wikipedia-zaha-hadid-en}
 
-## Dampak
-Kantornya terus beroperasi setelah kematiannya dengan sekitar 500 karyawan dan menyelesaikan proyek-proyek besarnya; artikel berbahasa Inggris melaporkan bahwa pada Juni 2026, perjanjian lisensi untuk menggunakan namanya berakhir setelah putusan pengadilan, sehingga kantor tersebut berganti nama menjadi "ZHA." Yayasan Zaha Hadid membuka kembali kantor pusatnya yang lama di 10 Bowling Green Lane, Clarksville pada tahun 2026 pada peringatan sepuluh tahun kematiannya. {cite:wikipedia-zaha-hadid-en}
+## Legacy
+Her firm continued after her death with some 500 staff, completing her major projects. The English article reports that in June 2026 a licensing agreement for the use of her name ended after a court ruling and the firm rebranded as "ZHA", and that the Zaha Hadid Foundation reopened her former headquarters at 10 Bowling Green Lane, Clerkenwell, in 2026, the tenth anniversary of her death. {cite:wikipedia-zaha-hadid-en}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined sources cited above, registered in `data/source/`.
+- Later translations and edits of this article need periodic review with clear update dates.

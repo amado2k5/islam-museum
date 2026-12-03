@@ -2,14 +2,13 @@
 id: person/sad-ibn-dakla
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sad-ibn-dakla.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Atabegh Izz al-Din Sa'd ibn Dakla al-Salghuri, penguasa Shiraz dan Persia. Ia disebutkan oleh Ibn al-Athir dalam kisah Qutb al-Din Sanjar, bangsa Mamluk pada masa khalifah, yang memberontak di Khuzestan dan kemudian mencari perlindungan bersamanya {cite:kamil-ibn-al-athir p.352-353}.
+Atabeg Izz al-Din Sa'd ibn Dakla al-Salghuri, lord of Shiraz and Fars. Ibn al-Athir mentions him in the account of Qutb al-Din Sanjar, a mamluk of the Caliph, who rebelled in Khuzistan and then took refuge with him {cite:kamil-ibn-al-athir p.352-353}.
 
-## Apa yang dicatat oleh sumber
-Saad menghormati dan membela Qutb al-Din Sanjar. Ketika pasukan khalifah memutuskan untuk bergerak menuju Shiraz, mereka turun tangan mendukung Sanjar dan menuntut janji untuk tidak menyakitinya. Ia kemudian menyerahkan Sinjar beserta harta dan keluarganya kepada pasukan khalifah {cite:kamil-ibn-al-athir p.352-353}.
+## What the source records
+Sa'd honoured Qutb al-Din Sanjar and stood in his defence. When the Caliph's army resolved to march on Shiraz, he interceded on Sanjar's behalf and asked for a pledge that he would not be harmed. He then handed Sanjar over, together with his property and his family, to the Caliph's forces {cite:kamil-ibn-al-athir p.352-353}.
 
-## Catatan untuk Peneliti
-- Entri ini didasarkan pada satu bagian dalam sejarah Camel. Sumber tambahan diperlukan.
+## Notes for researchers
+- The entry rests on a single passage in al-Kamil fi al-Tarikh. It needs an additional source.

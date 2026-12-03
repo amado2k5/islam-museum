@@ -2,18 +2,18 @@
 id: event/expedition-of-sif-al-bahr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/expedition-of-sif-al-bahr.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Misi militer pertama yang dijalankan Nabi pada [[place/medina|Madinah]] Pada bulan Ramadan tahun 1 H (Maret 623 M), pamannya memerintahkan [[person/hamza|Hamza ibn Abd al-Muttalib]] Pada tiga puluh orang dari [[group/muhajirun|Imigran]] untuk mencegat karavan Quraysh yang datang dari Levant. {cite:mubarakpuri-raheeq p.197}
 
-## Perjalanan dan Pertemuan
-Nabi mengangkat Hamza sebagai panji putih pertama dalam Islam dan membawanya [[person/kannaz-ibn-husayn|Kinaz bin Husain al-Ghanawi]], jadi mereka berjalan sampai mencapai pedang laut dari samping [[place/al-is|Al-Ais]], dan mereka bertemu dengan karavan Mekah, yang membawa tiga ratus penumpang di bawah pimpinan [[person/abu-jahl|Abu Jahl Amr bin Hisham]]. {cite:mubarakpuri-raheeq p.197} {cite:zad-al-maad 2/83}
+## Summary
+The first military expedition the Prophet appointed from [[place/medina|Medina]] took place in Ramadan 1 AH (March 623 CE). He put his uncle [[person/hamza|Hamza ibn Abd al-Muttalib]] in command of thirty men of the [[group/muhajirun|Muhajirun]] to intercept a Quraysh caravan coming from al-Sham. {cite:mubarakpuri-raheeq p.197}
 
-## Mediasi dan Hasil
-Kedua pihak berbaris untuk bertarung, jadi dia berjalan di antara mereka [[person/majdi-ibn-amr-al-juhani|Majdi bin Amr Al-Juhani]] — Ia adalah sekutu dan perpisahan bagi kedua belah pihak — ia terus ragu-ragu di antara mereka hingga akhirnya ditangkap, disetujui, dan kedua pihak pergi tanpa perlawanan. {cite:mubarakpuri-raheeq p.197} {cite:ibn-hisham-sira 1/595}
+## The march and the encounter
+The Prophet gave Hamza the first white banner in Islam, and it was carried by [[person/kannaz-ibn-husayn|Kannaz ibn Husayn al-Ghanawi]]. They marched until they reached the seashore on the side of [[place/al-is|al-Is]], where they met the Meccan caravan, with three hundred riders under [[person/abu-jahl|Abu Jahl Amr ibn Hisham]]. {cite:mubarakpuri-raheeq p.197} {cite:zad-al-maad 2/83}
+
+## The mediation and the outcome
+The two sides lined up for battle. [[person/majdi-ibn-amr-al-juhani|Majdi ibn Amr al-Juhani]], an ally who was at peace with both sides, walked between them, going back and forth until he held them apart. Both sides withdrew without fighting. {cite:mubarakpuri-raheeq p.197} {cite:ibn-hisham-sira 1/595}
 
 
-## Dalam Nektar Tertutup (hlm. 197–200)
-Pada Ramadan tahun kedua, Nabi mengirim Hamza ibn Abd al-Muttalib bersama tiga puluh orang dari Muhajirun untuk mencegat karavan Quraisy yang diikuti Abu Jahl ibn Hisham oleh tiga ratus orang. Ketika kedua kelompok bertemu, Majdi ibn Amr al-Juhani mengamankan ikatan di antara mereka, tetapi mereka tidak bertempur. Panji Hamza adalah panji pertama yang diangkat oleh Nabi {cite:mubarakpuri-raheeq p.197}.
+## In The Sealed Nectar (pp.197–200)
+In Ramadan of the second year the Prophet sent Hamza ibn Abd al-Muttalib with thirty men of the Muhajirun to intercept a Quraysh caravan in which Abu Jahl ibn Hisham was travelling with three hundred men. When the two parties faced each other, Majdi ibn Amr al-Juhani held them apart, and they did not fight. Hamza's banner was the first banner the Prophet tied. {cite:mubarakpuri-raheeq p.197}.

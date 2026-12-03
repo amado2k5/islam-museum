@@ -2,17 +2,16 @@
 id: group/banu-ghifar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-ghifar.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Suku Arab; Ibn Ishaq menyebutkan bahwa mereka yang mencari pengampunan di antara orang Badui dikatakan sebagai kelompok mereka, bahwa Abu Ruh Kulthum ibn al-Husayn termasuk di antara mereka, dan bahwa mereka adalah sekutu yang memiliki Islam. {cite:ibn-hisham-saqqa 4/162}
+## Summary
+An Arab tribe; Ibn Ishaq mentions that the excuse-seekers among the Bedouin are said to be a band of them, that Abu Ruhm Kulthum ibn al-Husayn is of them, and that with them are allies of Aslam. {cite:ibn-hisham-saqqa 4/162}
 
 ## In the Tabuk expedition
-- Ibn Ishaq mengatakan bahwa permintaan saya untuk alasan dari bangsa Badui adalah—"disebutkan kepada saya"—sebuah geng dari Banu Ghafar. {cite:ibn-hisham-saqqa 4/162}
-- Nabi bertanya kepada Abu Ruh al-Ghifari tentang mereka yang telah meninggalkan Banu Ghafar. {cite:ibn-hisham-saqqa 4/172}
-- Nabi menempatkan mereka bersama para imigran dari Quraisy dan Ansar dan menerima Islam dengan mengatakan bahwa yang paling dikasihi dari umatnya adalah mereka yang tidak akan ditinggalkan. {cite:ibn-hisham-saqqa 4/173}
+- Ibn Ishaq said the excuse-seekers of the Bedouin were — "it was mentioned to me" — a band of Banu Ghifar. {cite:ibn-hisham-saqqa 4/162}
+- The Prophet asked Abu Ruhm al-Ghifari about those of Banu Ghifar left behind. {cite:ibn-hisham-saqqa 4/172}
+- The Prophet placed them with the Muhajirun of Quraysh, the Ansar and Aslam in his saying that the dearest of his people to him were those who would not stay behind him. {cite:ibn-hisham-saqqa 4/173}
 
-## Tentang suku ini dalam bab
-- [[person/abu-ruhm-al-ghifari|Abu Ruh Al-Ghafari]] {cite:ibn-hisham-saqqa 4/172}
-- [[person/abu-dharr-al-ghifari|Abu Dhahr al-Ghafari]] {cite:ibn-hisham-saqqa 4/167}
+## Of this tribe in the chapter
+- [[person/abu-ruhm-al-ghifari|Abu Ruhm al-Ghifari]] {cite:ibn-hisham-saqqa 4/172}
+- [[person/abu-dharr-al-ghifari|Abu Dharr al-Ghifari]] {cite:ibn-hisham-saqqa 4/167}

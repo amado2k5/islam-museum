@@ -2,11 +2,10 @@
 id: work/thalj-pamuk
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/thalj-pamuk.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-novel Orhan Pamuk (2004); sang penyair kembali dari pengasingan ke kota perbatasan Kars di tengah gejolak dramatis dan penyelidikan atas kematian wanita berjilbab yang bunuh diri, dengan salju menutupi segalanya. {cite:wikidata}
+## Overview
+The novel by Orhan Pamuk (2004): the poet Ka returns from exile to the border city of Kars amid a coup, a theatre play and an investigation into the suicides of veiled women, while snow covers everything. {cite:wikidata}
 
-## Dampak
-Salah satu novel Pamuk yang paling bermuatan politik adalah bahwa novel ini membahas sekularisme dan Islam di Turki modern dua tahun sebelum Hadiah Nobel. {cite:wikidata}
+## Legacy
+Among Pamuk's most political novels; it asks about secularism and Islam in modern Turkey, two years before the Nobel Prize. {cite:wikidata}

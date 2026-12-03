@@ -1,15 +1,14 @@
 ---
 id: person/hasan-ali-shah
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hasan-ali-shah.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
-## Ringkasan
-Hassan Ali Shah adalah yang pertama memegang gelar Aga Khan, salah satu Imam dari tarekat Ismaili Nizari, dan ia meninggal pada tahun 1881. Gelar dan status komunitas di Bombay tetap berada di tangan penerusnya.
+## Summary
+Hasan 'Ali Shah was the first Nizari Ismaili Imam to hold the title Agha Khan. He died in 1881, and his successors kept the title and the community's seat in Bombay.
 
 ## Encyclopaedia of Islam account
-Ensiklopedia Islam (Edisi Kedua) menggambarkan Hassan Ali Shah sebagai gelar kehormatan Aga Khan di istana Qajar Shah. Setelah pembunuhan ayahnya, Khalilullah, pada tahun 1817, ia mendapatkan dukungan dari Fath Ali Shah dan menikahkannya dengan salah satu putrinya. Pada tahun 1838, ia memberontak di Kerman setelah intrik istana selama masa pemerintahan Mohammad Shah, dikalahkan, dan melarikan diri pada tahun 1840 ke Sindh, di mana ia melayani Sir Charles Napier. Ia kembali ke Bombay pada tahun 1848. {cite:encyclopaedia-of-islam-2 vol. 1 p. 268}
+The Encyclopaedia of Islam (2nd ed.) describes Hasan 'Ali Shah as the bearer of the honorary title of Agha Khan at the court of the Qajar shahs. After his father Khalil Allah was murdered in 1817, he gained the favour of Fath 'Ali Shah, who gave him one of his daughters in marriage. In 1838, after intrigues at the court under Muhammad Shah, he revolted in Kirman. He was defeated and in 1840 fled to Sind, where he served Sir Charles Napier. He returned to Bombay in 1848. {cite:encyclopaedia-of-islam-2 vol. 1 p. 268}
 
-Ia digantikan oleh putranya Ali Shah, yang meninggal pada tahun 1885, dan gelar tersebut diwariskan kepada putra Ali Shah, Sultan Muhammad Shah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 268}
+Hasan 'Ali Shah was succeeded by his son 'Ali Shah, who died in 1885, and the title then passed to 'Ali Shah's son, Sultan Muhammad Shah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 268}

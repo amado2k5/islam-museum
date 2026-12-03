@@ -2,11 +2,10 @@
 id: event/al-hadi-cuts-the-palms-of-minas-and-al-kharba-after-adha-286
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-cuts-the-palms-of-minas-and-al-kharba-after-adha-286.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Beberapa hari setelah pesta [[person/al-hadi-yahya-al-rassi|Al-Hadi]] Dia pergi ke [[place/minas-najran|Minas]] untuk menarik balik, dan tidak ada anak buahnya yang keluar kepadanya. {cite:sira-hadi-ila-al-haqq p.177} Ketika kabar Al-Hadi tiba [[group/banu-al-harith-ibn-kab|Bani Al-Harith]], ancamannya kepada mereka dalam puisi dan apa yang terjadi di Minas ketika ia jatuh dari kudanya sangat mengganggu mereka, memenuhi hati mereka dengan ketakutan, dan mereka mengurung diri di benteng mereka. {cite:sira-hadi-ila-al-haqq p.177} Dia terus masuk ke zona nyaman mereka dan memotong mereka, tapi tidak ada yang keluar untuknya. {cite:sira-hadi-ila-al-haqq p.177} {cite:sira-hadi-ila-al-haqq p.178}
+Some days after the feast [[person/al-hadi-yahya-al-rassi|al-Hadi]] went to [[place/minas-najran|Minas]] to pull it down, and none of its people came out to him. {cite:sira-hadi-ila-al-haqq p.177} When the news of al-Hadi reached [[group/banu-al-harith-ibn-kab|Banu al-Harith]], his threats to them in verse and what happened at Minas when he fell from his horse, it distressed them greatly, their hearts filled with fear and they shut themselves in their forts. {cite:sira-hadi-ila-al-haqq p.177} He kept going out to their palms and cutting them, and none of them came out to him. {cite:sira-hadi-ila-al-haqq p.177} {cite:sira-hadi-ila-al-haqq p.178}
 
-## Al-Kharabaa
-Suatu hari dia pergi ke sebuah tempat bernama [[place/al-kharba-najran|Al-Kharabaa]] Ia memerintahkan pohon palem ditebang di sana, lalu kembali ke perkemahannya. {cite:sira-hadi-ila-al-haqq p.178} Buku ini tidak menyebutkan lokasi reruntuhan, juga editor tidak menyebutkan catatan apa pun tentangnya, sehingga tidak ada koordinat di sini.
+## Al-Kharba
+One day he went out to a place called [[place/al-kharba-najran|al-Kharba]] and ordered the palms there cut, then went back to his camp. {cite:sira-hadi-ila-al-haqq p.178} The book does not locate al-Kharba and the editor gives no note on it, so it has no coordinates here.

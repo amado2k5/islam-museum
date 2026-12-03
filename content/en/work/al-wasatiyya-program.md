@@ -2,58 +2,57 @@
 id: work/al-wasatiyya-program
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-wasatiyya-program.md}
+translators: []
 ---
-## Ringkasan
-"Al-Wasatiyah" adalah acara bincang-bincang visual yang dipandu oleh [[person/tariq-al-suwaidan|Tariq Al-Suwaidan]]. Ia mengatakan pada pembukaan episode pertama bahwa program ini membahas isu-isu yang dijalani orang dalam kehidupan Arab dan Muslim, di mana sudut pandang beragam dan perbedaan pendapat muncul, serta berusaha mendengarkan sudut pandang yang berbeda dengan harapan para peserta dapat mencapai moderasi bersama {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:00:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:01:00}. Arsip Assabile dari program ini mencakup empat puluh episode {cite:assabile-tareq-al-suwaidan al-wassitiya}.
+## Summary
+"Al-Wasatiyya" is a televised panel programme presented by [[person/tariq-al-suwaidan|Tareq al-Suwaidan]]. Opening the first episode, he says the programme takes up issues that people live with in Arab and Muslim life, on which there are several points of view and real disagreement, and that it tries to hear those different views so that the participants may reach the middle way together. {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:00:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:01:00} The Assabile archive holds forty episodes of the programme. {cite:assabile-tareq-al-suwaidan al-wassitiya}
 
-## Bentuk cincin
-Episode dimulai dengan presenter yang mempresentasikan isu dan pertanyaannya, lalu menyambut tamu dari para ahli dan cendekiawan, beberapa dari luar negeri dan dari Barat, serta sejumlah besar pemuda laki-laki dan perempuan, sebagian besar adalah mahasiswa universitas {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:03:00} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:03:30}. Biasanya program dimulai dengan jajak pendapat umum: pembawa acara mengajukan pertanyaan dengan dua atau lebih pilihan, penonton memberikan suara dengan perangkat di tangan mereka, dan hasilnya diumumkan setelah jeda {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:03:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:04:00} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:05:30}. Kemudian anak muda dari penonton dan tamu bergantian, diselingi dengan jajak pendapat lain, dan pembawa acara menutup episode dengan ringkasan yang menurutnya sebagai jalan tengah mengenai isu tersebut {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:06:00} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 01:19:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 01:20:00}.
+## The shape of an episode
+An episode opens with the presenter setting out the issue and its questions. He then welcomes guests, experts and scholars, some of whom have come from abroad and from the West, and a large audience of young men and women, most of them university students. {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:03:00} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:03:30} The programme usually begins with a general poll: the presenter puts a question with two or more choices, the audience votes on handheld devices, and the result is announced after the break. {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:03:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:04:00} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:05:30} Young people from the audience and the guests then take turns, with further polls along the way, and the presenter closes with a summing-up in which he sets out what he sees as the middle position. {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 00:06:00} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 01:19:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 01:20:00}
 
-Hasil pemungutan suara dalam episode-episode ini mencerminkan opini penonton studio dalam episode tersebut, bukan survei representatif; hasil tersebut dipajang di museum sebagai suara tersebut.
+The vote results in these episodes are the opinions of that episode's studio audience, not representative surveys, and the museum presents them as such.
 
-## Arsip Episode
-Setiap episode ditulis dalam pengantar topiknya, dan ditambahkan ke daftar ini setiap kali Anda menulis:
+## Episodes in the archive
+Each episode is written up in the entry for its topic and added to this list as it is written:
 
-- Episode 1: Islamofobia, yaitu ketakutan berlebihan terhadap Islam di Barat, antara kebenaran dan ilusi — [[concept/islamufubiya|Islamofobia]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01}.
-- Episode 2: Wacana Islam Kontemporer Antara Kedewasaan dan Emosi — [[concept/al-khitab-al-islami|Wacana Islam]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep02}.
-- Episode 3: Demokrasi: Keadilan atau Despotisme, dan Hubungannya dengan Syariah — [[concept/al-dimuqratiyya-wal-sharia|Demokrasi dan Syariah]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep03}.
-- Episode 4: Penerapan Syariah antara Perguruan Tinggi dan Sementara — [[concept/tatbiq-al-sharia|Penerapan Syariah]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep04}.
-- Episode 5: Sekularisme dan Islam, Saddam atau Wiam — [[concept/al-ilmaniyya-wal-islam|Sekularisme dan Islam]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep05}.
-- Episode 6: Patriotisme, Nasionalisme, dan Islam, Di Mana Batasnya — [[concept/al-wataniyya-wal-qawmiyya|Patriotisme dan Nasionalisme]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep06}.
-- Episode 7 dan 8: Ketidakpercayaan dan Takfir — [[concept/takfir|Takfir]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep07} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep08}.
-- Episode 9: Kesetiaan dan Penolakan di Antara Muslim — [[concept/al-wala-wal-bara|Loyalitas dan Penolakan]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep09}.
-- Episode 10: Hak Asasi Manusia Arab — [[concept/huquq-al-insan|Hak Asasi Manusia]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep10}.
-- Episode 11: Migrasi ke Barat, Harapan atau Rasa Sakit — [[concept/al-hijra-ila-al-gharb|Migrasi ke Barat]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep11}.
-- Episode 12: Saluran satelit Arab, cangkul konstruksi atau cangkul pembongkaran — [[concept/al-fadaiyyat-al-arabiyya|Saluran satelit Arab]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep12}.
-- Episode 13: Fatwa saluran satelit: antara manfaat dan larangan — [[concept/al-fatwa-ala-al-fadaiyyat|Fatwa di saluran satelit]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep13}.
-- Episode 14: Memberdayakan Perempuan di Antara Dukungan dan Penolakan — [[concept/tamkin-al-mara|Pemberdayaan Perempuan]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep14}.
-- Episode 15: Perempuan Arab, Globalisasi, dan Perjanjian Internasional — [[concept/al-mara-wal-ittifaqiyat-al-dawliyya|Perempuan dan Perjanjian Internasional]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep15}.
-- Episode 16: Kemiskinan Simbol Perempuan — [[concept/faqr-al-rumuz-al-nisaiyya|Kemiskinan simbol perempuan]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep16}.
-- Episode 17: Perlawanan antara Jihad dan Kekerasan — [[concept/al-muqawama-wal-irhab|Perlawanan dan Terorisme]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep17}.
-- Episode 18: Budaya Remaja Antara Dangkal dan Distorsi — [[concept/azmat-al-thaqafa-al-shabab|Krisis budaya di kalangan pemuda]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18}.
-- Episode 19: Membaca di Antara Pemuda Antara Efektivitas dan Marginalitas — [[concept/al-qiraa-wal-thaqafa|Membaca dan Budaya]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19}.
+- Episode 1: Islamophobia, the West's exaggerated fear of Islam, between fact and illusion — [[concept/islamufubiya|Islamophobia]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01}
+- Episode 2: contemporary Islamic discourse between maturity and reactivity — [[concept/al-khitab-al-islami|Islamic discourse]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep02}
+- Episode 3: democracy, justice or tyranny, and its relation to the sharia — [[concept/al-dimuqratiyya-wal-sharia|Democracy and the sharia]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep03}
+- Episode 4: implementing the sharia, all at once or in stages — [[concept/tatbiq-al-sharia|Implementing the sharia]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep04}
+- Episode 5: secularism and Islam, clash or concord — [[concept/al-ilmaniyya-wal-islam|Secularism and Islam]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep05}
+- Episode 6: patriotism, nationalism and Islam, where the line falls — [[concept/al-wataniyya-wal-qawmiyya|Patriotism and nationalism]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep06}
+- Episodes 7 and 8: unbelief and takfir — [[concept/takfir|Takfir]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep07} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep08}
+- Episode 9: wala' and bara' among Muslims — [[concept/al-wala-wal-bara|Wala' and bara']] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep09}
+- Episode 10: the human rights of the Arab — [[concept/huquq-al-insan|Human rights]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep10}
+- Episode 11: emigration to the West, hope or pain — [[concept/al-hijra-ila-al-gharb|Emigration to the West]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep11}
+- Episode 12: Arab satellite channels, a tool for building or for demolition — [[concept/al-fadaiyyat-al-arabiyya|Arab satellite channels]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep12}
+- Episode 13: satellite fatwas between benefit and prohibition — [[concept/al-fatwa-ala-al-fadaiyyat|Fatwa on satellite channels]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep13}
+- Episode 14: women's empowerment between support and rejection — [[concept/tamkin-al-mara|Women's empowerment]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep14}
+- Episode 15: the Arab woman, globalisation and the international conventions — [[concept/al-mara-wal-ittifaqiyat-al-dawliyya|The woman and the international conventions]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep15}
+- Episode 16: the scarcity of female symbols — [[concept/faqr-al-rumuz-al-nisaiyya|Scarcity of female symbols]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep16}
+- Episode 17: resistance between jihad and violence — [[concept/al-muqawama-wal-irhab|Resistance and terrorism]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep17}
+- Episode 18: youth culture between shallowness and distortion — [[concept/azmat-al-thaqafa-al-shabab|The youth cultural crisis]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18}
+- Episode 19: reading among the young, effective or marginal — [[concept/al-qiraa-wal-thaqafa|Reading and culture]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19}
 
-## Kesimpulan episode pertama sebagai model
-Di akhir episode Islamofobia, pembawa acara mengatakan bahwa Barat bukanlah satu blok tunggal, dan ada banyak pemikir yang menegakkan keadilan bagi Islam. Ia menambahkan bahwa para pemikir, cendekiawan, dan komunitas Muslim di Barat memiliki tanggung jawab khusus, dan pemerintah memiliki tanggung jawab utama karena mereka memiliki alat yang tidak dimiliki orang lain {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 01:18:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 01:19:00}. Ia menyerukan agar citra yang ia lihat sebagai asal mula Islam dan citra mayoritas Muslim disajikan, menolak terorisme, dan agar Muslim aktif daripada sekadar mengkritik, menyebut hal ini sebagai moderasi dalam hal ini {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 01:19:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 01:20:00}.
-- Episode 20: Lulusan Perguruan Tinggi Syariah di Antara Tantangan Realitas dan Kelemahan Ilmiah — [[concept/khariju-kulliyyat-al-sharia|Lulusan Perguruan Tinggi Syariah]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep20}.
-- Episode 21: Para Pengkhotbah Baru Antara Pembaruan dan Inovasi (rekaman dipotong setelah sekitar tujuh menit) — [[concept/al-duat-al-judud|Advokat Baru]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep21}.
-- Episode 22: Perempuan dan Peran Mereka dalam Pekerjaan Politik — [[concept/al-mara-wal-amal-al-siyasi|Perempuan dan Pekerjaan Politik]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep22}.
-- Episode 23: Dialog Peradaban, Kebenaran atau Fatamorgana — [[concept/hiwar-al-hadarat|Dialog Peradaban]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep23}.
-- Episode 24: Pengobatan Profetik atau Pengobatan Alternatif — [[concept/al-tibb-al-nabawi-wal-badil|Pengobatan Profetik dan Pengobatan Alternatif]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep24}.
-- Episode 25: Fatwa Antara Kebebasan dan Monopoli — [[concept/al-fatwa-hurriyya-am-ihtikar|Fatwa Antara Kebebasan dan Monopoli]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep25}.
-- Episode 26: Arsip pengulangan episode Loyalitas dan Penolakan (lihat episode 9) {cite:assabile-tareq-al-suwaidan al-wassitiya/ep26}.
-- Episode 27: Mengubah Kurikulum Pengajaran Agama di Dunia Arab (rekaman dipotong sekitar menit 54) — [[concept/taghyir-manahij-al-din|Mengubah Metodologi Agama]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep27}.
-- Episode 28: Sufisme: Spiritualitas atau Penyimpangan — [[concept/tasawwuf|Sufisme]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep28}.
-- Episode 29: Hijab: Ibadah atau Adat — [[concept/hijab|hijab]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep29}.
-- Episode 30: Efek Jin dan Sihir Antara Penyangkalan dan Konfirmasi (Bagian Satu; Bagian Dua Tidak Ada di Arsip) — [[concept/tathir-al-jinn-wal-sihr|Efek Jin dan Sihir]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep30}.
-- Episode 31: Agama dalam Media Visual Arab: Penindas atau Tertindas — [[concept/surat-al-mutadayyin-fi-al-ilam|Gambaran orang religius di media]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep31}.
-- Episode 32: Perwalian, Dominasi atau Tanggung Jawab — [[concept/al-qiwama|Perwalian]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep32}.
-- Episode 33: Keajaiban Ilmiah dalam Al-Qur'an dan Sunnah: Kebenaran atau Berlebihan — [[concept/al-ijaz-al-ilmi|Keajaiban Ilmiah]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep33}.
-- Episode 34 dan 35: Bank Islam dan konvensional, perbedaan, keraguan, dan efisiensi — [[concept/al-bunuk-al-islamiyya|Bank Islam]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep34} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep35}.
-- Episode 36: Interpretasi mimpi: Interpretasi mimpi atau menjual ilusi — [[concept/tafsir-al-ahlam-al-yawm|Interpretasi mimpi saat ini]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep36}.
-- Episode 37: Seni Antara Komitmen dan Pembebasan — [[concept/al-fann-bayn-al-iltizam-wal-taharrur|Seni di Antara Komitmen dan Pembebasan]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep37}.
-- Episode 38: Pendidikan Antara Westernisasi dan Pelestarian Identitas — [[concept/al-talim-bayna-al-taghrib-wal-huwiyya|Pendidikan antara Westernisasi dan Identitas]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep38}.
-- Episode 39: Sejarah Islam Antara Idealisme dan Realisme — [[concept/al-tarikh-al-islami-bayna-al-mithaliyya-wal-waqiyya|Sejarah Islam Antara Idealisme dan Realisme]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep39}.
-- Episode 40: Teori Konspirasi, Fakta atau Fiksi (Episode Arsip Terbaru) — [[concept/nazariyyat-al-muamara|teori konspirasi]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep40}.
+## The close of the first episode, as an example
+Closing the Islamophobia episode, the presenter said the West is not one bloc, that many of its thinkers are fair to Islam, that Muslim thinkers, scholars and communities in the West bear a particular responsibility, and that governments bear the main responsibility because they hold tools no one else has. {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 01:18:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 01:19:00} He called for showing what he sees as the true picture of Islam and of most Muslims, for rejecting terrorism, and for Muslims to act rather than only criticise, and he called this the middle way on the question. {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 01:19:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep01 01:20:00}
+- Episode 20: graduates of the sharia colleges between the challenges of the present and academic weakness — [[concept/khariju-kulliyyat-al-sharia|Graduates of the sharia colleges]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep20}
+- Episode 21: the new preachers between renewal and innovation (recording cut after about seven minutes) — [[concept/al-duat-al-judud|The new preachers]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep21}
+- Episode 22: women and their role in political work — [[concept/al-mara-wal-amal-al-siyasi|Women and political work]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep22}
+- Episode 23: the dialogue of civilisations, reality or mirage — [[concept/hiwar-al-hadarat|Dialogue of civilisations]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep23}
+- Episode 24: prophetic medicine or alternative medicine — [[concept/al-tibb-al-nabawi-wal-badil|Prophetic and alternative medicine]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep24}
+- Episode 25: fatwa between freedom and monopoly — [[concept/al-fatwa-hurriyya-am-ihtikar|Fatwa between freedom and monopoly]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep25}
+- Episode 26: repeated in the archive as a second copy of episode 9 (see episode 9 on wala' and bara') {cite:assabile-tareq-al-suwaidan al-wassitiya/ep26}
+- Episode 27: changing the religion curricula in the Arab world (recording cut at about minute 54) — [[concept/taghyir-manahij-al-din|Changing the religion curricula]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep27}
+- Episode 28: Sufism, spirituality or deviation — [[concept/tasawwuf|Sufism]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep28}
+- Episode 29: the hijab, worship or custom — [[concept/hijab|The hijab]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep29}
+- Episode 30: the effect of jinn and magic, between denial and affirmation (part one; part two is not in the archive) — [[concept/tathir-al-jinn-wal-sihr|The effect of jinn and magic]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep30}
+- Episode 31: the religious person in Arab visual media, wronged or wrongdoer — [[concept/surat-al-mutadayyin-fi-al-ilam|The religious person in the media]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep31}
+- Episode 32: qiwama, domination or responsibility — [[concept/al-qiwama|Qiwama]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep32}
+- Episode 33: scientific miracles in the Qur'an and Sunna, fact or exaggeration — [[concept/al-ijaz-al-ilmi|Scientific miracles]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep33}
+- Episodes 34 and 35: Islamic and conventional banks, the difference, the doubts and the performance — [[concept/al-bunuk-al-islamiyya|Islamic banks]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep34} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep35}
+- Episode 36: dream interpretation, reading the vision or selling illusions — [[concept/tafsir-al-ahlam-al-yawm|Dream interpretation today]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep36}
+- Episode 37: art between commitment and freedom — [[concept/al-fann-bayn-al-iltizam-wal-taharrur|Art between commitment and freedom]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep37}
+- Episode 38: education between westernisation and preserving identity — [[concept/al-talim-bayna-al-taghrib-wal-huwiyya|Education, westernisation and identity]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep38}
+- Episode 39: Islamic history between idealism and realism — [[concept/al-tarikh-al-islami-bayna-al-mithaliyya-wal-waqiyya|Islamic history: idealism and realism]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep39}
+- Episode 40: conspiracy theory, fact or fancy (the archive's last episode) — [[concept/nazariyyat-al-muamara|Conspiracy theory]] {cite:assabile-tareq-al-suwaidan al-wassitiya/ep40}

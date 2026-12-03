@@ -2,17 +2,16 @@
 id: event/michael-incursion-161
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/michael-incursion-161.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada tahun 161 H, komandan Bizantium Michael meninggalkan jalan Al-Hadath dengan delapan puluh ribu orang, menurut Al-Baladhuri dalam 'Futuh al-Buldan,' dan melakukan serangan jauh [[place/marash|Gemetar]]. Dan itu ada di dalamnya [[person/isa-ibn-ali|Issa bin Ali]]. {cite:futuh-buldan-maarif-1407 p. 267}
+## Overview
+In 161 AH the Byzantine commander Michael went out of the pass of al-Hadath with eighty thousand men, according to al-Baladhuri in "Futuh al-Buldan", and raided the depth of [[place/marash|Marash]]. [[person/isa-ibn-ali|Isa ibn Ali]] was there. {cite:futuh-buldan-maarif-1407 p. 267}
 
-## Serangan
-Al-Baladhuri menceritakan dari Ibn Sa'd dari Al-Waqidi bahwa Michael membunuh, membakar, dan menangkap sekelompok Muslim, lalu mencapai gerbang Marash. Para pengikut Isa dan rakyat Madinah keluar kepadanya, melawan mereka, melemparkan panah kepadanya. Ia mundur di hadapan mereka hingga mengusir mereka dari Madinah, lalu menyerang mereka dan membunuh delapan orang yang dibebaskan Isa. Sisanya berlindung di kota dan menutupnya, mengepung mereka, lalu mundur hingga Juyhan berkemah. {cite:futuh-buldan-maarif-1407}
+## The raid
+Al-Baladhuri relates from Ibn Sa'd, from al-Waqidi, that Michael killed, burned and took captive a multitude of Muslims, then reached the gate of the city of Marash. Isa's clients, and the people of the city and its fighters, came out to him shooting arrows; he withdrew before them until he drew them away from the city, then turned on them and killed eight of Isa's clients. The rest took refuge in the city and shut the gates; he besieged them and then withdrew until he camped at Jayhan. {cite:futuh-buldan-maarif-1407}
 
-## Balas
-Berita itu sampai kepada Thumama ibn al-Walid al-Absi saat ia berada di Dabiq, yang telah mengambil alih musim panas tahun 161 H. Ia mengirim pasukan kavaleri besar kepadanya, namun hanya yang selamat yang tertangkap. Khalifah menghafal hal ini [[person/al-mahdi|Mahdi]], dan merayakan sukacita [[person/hasan-ibn-qahtaba|Al-Hasan ibn Qahtaba]] Tahun berikutnya, 162 AH. {cite:futuh-buldan-maarif-1407}
+## The response
+News reached Thumama ibn al-Walid al-Absi, who was at Dabiq and had been put in charge of the summer raids in 161 AH. He sent a large body of horsemen against Michael, and they were destroyed except for those who escaped. This alarmed the caliph [[person/al-mahdi|al-Mahdi]], who prepared the army sent in the following year, 162 AH, under [[person/hasan-ibn-qahtaba|al-Hasan ibn Qahtaba]]. {cite:futuh-buldan-maarif-1407}
 
-## Sejarah
-Pada tahun 161 H, dan Gregorian yang bersesuaian (sekitar 777 M), terjadi transformasi turunan. {cite:futuh-buldan-maarif-1407 p. 267}
+## Date
+161 AH, with a Gregorian equivalent (around 777 CE) that is derived. {cite:futuh-buldan-maarif-1407 p. 267}

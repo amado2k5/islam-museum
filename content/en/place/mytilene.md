@@ -2,11 +2,10 @@
 id: place/mytilene
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/mytilene.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Mytilene adalah sebuah kota yang terletak di pulau Yunani. Namanya tidak tercantum dalam volume Kompleks Liaquat yang pernah dibaca oleh museum ini, sehingga halaman ini hanya mengandalkan apa yang tercatat dalam perencana Jerman.
+Mytilene is a city on the Greek island of Lesbos. Its name does not appear in the two volumes of Yaqut's Mu'jam al-buldan read for this museum, so this page rests only on what the German gazetteer records.
 
 ## In the iDAI.gazetteer
-iDAI.gazetteer, yang berafiliasi dengan Institut Arkeologi Jerman, mencantumkan tempat ini di bawah nomor 2290443 sebagai tempat berpenduduk, dengan nama yang lebih disukai 'Mytilene' dalam bahasa Jerman. Nama induk dalam hierarki adalah pulau '.' Situs ini mencatat nama-nama dalam bahasa Inggris ('Mytilene'), Turki ('Medeli'), dan Yunani ('Μυτιλήνη'), serta mengaitkan tempat ini dengan nama Geonymus No. 256866, Pleiades No. 550763, pengenal tempat Arakne 1782, dan catatan Otoritas Perpustakaan Nasional Jerman 4101042-5. {cite:idai-gazetteer 2290443}
+The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2290443 as a populated place, with the preferred name «Mytilini» in German. Its parent in the hierarchy is the island «Lesbos». It records names in English («Mytilene»), Turkish («Midilli») and Greek («Μυτιλήνη»), and it links the place to GeoNames no. 256866, to Pleiades no. 550763, to the Arachne place identifier 1782 and to the German National Library authority record 4101042-5. {cite:idai-gazetteer 2290443}

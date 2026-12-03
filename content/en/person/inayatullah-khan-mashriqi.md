@@ -2,33 +2,32 @@
 id: person/inayatullah-khan-mashriqi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/inayatullah-khan-mashriqi.md}
+translators: []
 ---
 
-# Inayatallah Al-Sharqi
+# Inayatullah Khan Mashriqi
 
-Inayatullah Khan Al-Mashriqi (25 Agustus 1888 – 27 Agustus 1963), dikenal sebagai Allama Al-Mashriqi, adalah seorang matematikawan, ahli logika, teoritikus politik, dan peneliti Muslim India, yang kemudian menjadi warga Pakistan, dan pendiri gerakan Khaksar {cite:wikipedia-mashriqi-en}. Artikel berbahasa Arab menggambarkannya sebagai matematikawan dan peneliti Muslim India, pendiri gerakan Khaksar {cite:wikipedia-mashriqi-ar}, dan artikel Urdu menyebutkan tanggal yang sama {cite:wikipedia-mashriqi-ur}.
+Inayatullah Khan Mashriqi (25 August 1888 – 27 August 1963), known as Allama Mashriqi, was a British Indian, later Pakistani, mathematician, logician, political theorist and Islamic scholar, and the founder of the Khaksar movement {cite:wikipedia-mashriqi-en}. The Arabic article calls him an Indian Muslim mathematician and scholar {cite:wikipedia-mashriqi-ar}, and the Urdu article gives the same birth and death dates {cite:wikipedia-mashriqi-ur}.
 
-## Masa kecilnya di Cambridge
+## Early life and Cambridge
 
-Ia lahir pada 25 Agustus 1888, dalam keluarga Rajput Punjabi dari Amritsar {cite:wikipedia-mashriqi-en}. Ia pertama kali dididik di rumah dan di sekolah-sekolah Amritsar, dan meraih gelar master matematika dari Universitas Punjab pada usia delapan belas tahun, kemudian pindah ke Inggris pada tahun 1907 dan mendaftar di Christ's College, Cambridge {cite:wikipedia-mashriqi-en}{cite:wikipedia-mashriqi-ur}. Ia menerima beasiswa dasar pada Mei 1908 dan penghargaan kelas satu pada bagian pertama matematika pada Juni 1909 di daftar Wranglers, terus mempelajari beberapa mata kuliah kehormatan {cite:wikipedia-mashriqi-en}.
+He was born on 25 August 1888 to a Punjabi Muslim Rajput family from Amritsar {cite:wikipedia-mashriqi-en}. Educated first at home and in Amritsar schools, he took a master's in mathematics at the University of the Punjab with first position at eighteen, then moved to England in 1907 and matriculated at Christ's College, Cambridge {cite:wikipedia-mashriqi-en}{cite:wikipedia-mashriqi-ur}. He was awarded a foundation scholarship in May 1908 and first-class honours in Mathematics Part I in June 1909, placed among the wranglers, and went on to take several triposes {cite:wikipedia-mashriqi-en}.
 
-## "Tiket" dan Pelayanan Publik
+## Tazkirah and public service
 
-Pada tahun 1924, di usia tiga puluh enam tahun, ia menyelesaikan volume pertama bukunya "Tadhkira," sebuah komentar atas Al-Quran dalam cahaya ilmu pengetahuan; buku tersebut dinominasikan untuk Hadiah Nobel pada tahun 1925 dengan syarat diterjemahkan ke dalam bahasa Eropa, tetapi terjemahannya ditolak {cite:wikipedia-mashriqi-en}. Ia bertugas di Departemen Pendidikan di India Britania dan akhirnya menetap di Ichhra, Lahore, dengan pensiunnya {cite:wikipedia-mashriqi-en}.
+In 1924, at thirty-six, he completed the first volume of his book Tazkirah, a commentary on the Qur'an in the light of science; it was nominated for the Nobel Prize in 1925, on condition of translation into a European language, and he declined the translation {cite:wikipedia-mashriqi-en}. He served in the education administration of British India, and eventually settled at Ichhra, Lahore, on his pension {cite:wikipedia-mashriqi-en}.
 
-## Gerakan Khaksar
+## The Khaksar movement
 
-Sekitar tahun 1930, Gerakan Khaksar didirikan, sebuah organisasi paramiliter yang bertujuan menghidupkan kembali Islam di kalangan Muslim dan meningkatkan status massa tanpa memandang agama atau sekte {cite:wikipedia-mashriqi-en}{cite:wikipedia-mashriqi-ar}, dan simbolnya adalah Bilja. Ia dipenjara berulang kali selama era Inggris dan setelah 1947 di Pakistan, di mana ia dituduh mencoba menggulingkan pemerintahan Presiden Ayub Khan; tidak ada tuduhan yang terbukti dan ia dibebaskan dalam setiap kasus {cite:wikipedia-mashriqi-en}. Setelah upaya pembunuhan terhadap Muhammad Ali Jinnah pada 20 Juli 1943 oleh seorang pria yang diduga sebagai pekerja Khaksar, Al-Mashreqi mengutuk serangan tersebut dan membantah keterlibatan apapun {cite:wikipedia-mashriqi-en}.
+Around 1930 he founded the Khaksar movement, a paramilitary organisation aiming both to revive Islam among Muslims and to advance the condition of the masses irrespective of faith, sect or religion {cite:wikipedia-mashriqi-en}{cite:wikipedia-mashriqi-ar}. Its symbol was the belcha, the spade. He was imprisoned repeatedly — under the British and, after 1947, in Pakistan, where he faced charges of attempting to overthrow President Ayub Khan's government; none of the charges was proven and he was acquitted in each case {cite:wikipedia-mashriqi-en}. After an assassination attempt on Muhammad Ali Jinnah on 20 July 1943 by a man assumed to be a Khaksar worker, Mashriqi deplored the attack and denied any involvement {cite:wikipedia-mashriqi-en}.
 
-## Afiliasinya sebagaimana disebutkan oleh sumber
+## His affiliation, as the sources state it
 
-Artikel-artikel tersebut membuktikan bahwa ia adalah seorang Muslim dan peneliti Islam yang lahir dalam keluarga Muslim {cite:wikipedia-mashriqi-en}{cite:wikipedia-mashriqi-ar}; dan tidak ada teks yang disebut sebagai sekolah yurisprudensinya. Dan Wikidata mencantumkan agamanya sebagai 'Islam Sunni' {cite:wikidata-mashriqi}, yang merupakan satu nilai struktural, dan klasifikasi artikel Urdu menempatkannya di bawah 'Sunni Pakistan' {cite:wikipedia-mashriqi-ur}; klasifikasi dan nilai struktural bersama-sama membentuk satu keluarga sumber, sehingga catatan data museum menunjukkan hal ini secara tepat dan doktrinnya tidak terdaftar sesuai dengan basis data sumber.
+The articles attest the man as a Muslim and an Islamic scholar, born into a Muslim family {cite:wikipedia-mashriqi-en}{cite:wikipedia-mashriqi-ar}; no article text names a legal school for him. Wikidata gives his religion as Sunni Islam {cite:wikidata-mashriqi}, a single structured value, and the Urdu article's categories file him under Pakistani Sunnis {cite:wikipedia-mashriqi-ur}; a filing and a structured value together are one source family, so the museum's data record states exactly this and leaves his school unrecorded under the two-source rule.
 
-Ia meninggal di Rumah Sakit Mayo di Lahore pada 27 Agustus 1963, setelah berjuang singkat melawan kanker; salat diadakan di Masjid Badshahi dan dimakamkan di Ichhra {cite:wikipedia-mashriqi-en}.
+He died at the Mayo Hospital in Lahore on 27 August 1963, after a short battle with cancer; his funeral prayers were held at the Badshahi Mosque and he was buried at Ichhra {cite:wikipedia-mashriqi-en}.
 
 ## Sources
 
-- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap fakta.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

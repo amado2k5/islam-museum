@@ -1,12 +1,12 @@
 ---
 id: event/death-al-nasai-ramla-303
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-al-nasai-ramla-303.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/death-al-nasai-ramla-303.md}
 ---
-## Ringkasan
-Al-Nasa'i meninggal pada hari Senin, tiga belas malam sebelum akhir bulan Saffar, tahun 303/915, di Palestina—khususnya di Ramla, menurut catatan paling dapat dipercaya, yang dianggap sah oleh Al-Dhahabi—akibat perlakuan buruk yang dialaminya di Damaskus {cite:tarikh-islam-dhahabi p. 109} {cite:tazkirat-al-huffaz j.2 p. 620}.
+## Summary
+Al-Nasa'i died on a Monday, thirteen nights before the end of the month of Safar, in 303/915, in Palestine — more precisely in al-Ramla, according to the most reliable account, which al-Dhahabi considers correct — as a result of the mistreatment he had suffered in Damascus {cite:tarikh-islam-dhahabi p. 109} {cite:tazkirat-al-huffaz j.2 p. 620}.
 
-## Versi lain dari peristiwa tersebut
-Al-Darakutani menceritakan bahwa ia memulai Haji, diserang di Damaskus, dan meminta untuk dipindahkan ke Mekah, di mana ia meninggal dan dimakamkan di antara Safa dan Marwah pada Sha'ban 303 {cite:tarikh-islam-dhahabi p. 109} {cite:wafayat-ayan i p. 26}. Para sarjana menganggapnya sebagai martir; ia meninggal akibat perlakuan buruk yang dialaminya. {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}.
+## Another version of events
+Al-Daraqutni reports that he had set out on the pilgrimage, that he had been attacked in Damascus, and that he had requested to be transported to Mecca, where he died and where he was buried between al-Safa and al-Marwa, in Sha'ban 303 {cite:tarikh-islam-dhahabi p. 109} {cite:wafayat-ayan i p. 26}. Scholars considered him a martyr, who died as a result of the mistreatment he had suffered {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}.

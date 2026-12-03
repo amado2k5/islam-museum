@@ -1,13 +1,12 @@
 ---
-id: event/ahmad-ibn-yahya-lifts-the-siege-of-the-qarmatian-stronghold-and-returns-home-in-308-ah
+id: "event/ahmad-ibn-yahya-lifts-the-siege-of-the-qarmatian-stronghold-and-returns-home-in-308-ah"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ahmad-ibn-yahya-lifts-the-siege-of-the-qarmatian-stronghold-and-returns-home-in-308-ah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Ahmad ibn Yahya mencabut pengepungan benteng Qarmatia dan kembali ke tanah airnya pada tahun 308 H, alih-alih melawan komandan Sultan.
+Ahmad ibn Yahya lifts the siege of the Qarmatian stronghold and goes home in 308 AH, rather than fight the Sultan's commander.
 
 ## Detail
-Pemimpin kota mereka menyerah kepada Ahmad ibn Yahya dan bertarung melawan orang-orang Qarmatia di benteng mereka hingga mereka putus asa akan kehilangan nyawa. Kemudian mereka menulis surat kepada al-Harmali dan mengirimkan uang, dan dia mengirim pasukan untuk membantu mereka. Ketika Ahmad mengetahui hal ini, dia tidak suka bertempur melawan al-Harmali karena sultan akan mengira dia sedang melawan komandannya sendiri dan perdagangan ziarah di tanahnya akan berhenti. Beberapa penduduk kota mendesaknya, sehingga dia mengusir tentaranya, meninggalkan kota, dan kembali ke tanahnya pada tahun 308 H. Catatan editor menyatakan bahwa salinan P mengatakan 'membunuh komandannya' dan di sini sultan berarti Asad ibn Abi Ya'fur.
+The chief of their town surrenders to Ahmad ibn Yahya, and the men fight the Qarmatians in their fort until they despair of their lives. They then write to al-Harmali and send him money, and he sends a force to their aid. When Ahmad learns this he dislikes fighting al-Harmali, because the Sultan would take it that he was fighting his own commander and the pilgrimage trade of his land would stop. Some townspeople urge him, and he dismisses his soldiers, leaves the town and returns to his land in 308 AH. The editor's note says the copy P reads 'fight his commander' and that the Sultan here means Asad ibn Abi Ya'fur.

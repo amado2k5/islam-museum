@@ -2,16 +2,15 @@
 id: person/ismail-ibn-abdallah-ibn-abi-al-muhajir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ismail-ibn-abdallah-ibn-abi-al-muhajir.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Ismail ibn Abdullah ibn Abi al-Muhajir, salah satu agen Banu al-Mukhazam. Al-Baladhuri mengatakan bahwa Umar ibn Abd al-Aziz mengangkatnya sebagai penguasa Maghreb. Ia memerintah dengan cara terbaik, memanggil orang Berber ke Islam, dan membaca surat-surat Umar kepada wilayah hingga Islam menjadi dominan di Maghreb. {cite:futuh-buldan-maarif-1407 p.323-324}
+Isma'il ibn Abdallah ibn Abi al-Muhajir, a client of the Banu Makhzum. Al-Baladhuri says that Umar ibn Abd al-Aziz appointed him over the Maghrib. He governed in the best manner, called the Berbers to Islam, and read to them Umar's letters to the regions, so that Islam came to prevail over the Maghrib. {cite:futuh-buldan-maarif-1407 p.323-324}
 
-## Novel Pasif
-Dalam buku Al-Nasbi, Umar menunjuknya ke Afrika pada Muharram 99 H, dan mengirim sepuluh ahli hukum khalifah untuk mengajar rakyat, dan semua Berber menjadi Muslim pada masa itu. {cite:salabi-umayyad-state-2020 p.338}
+## The account of al-Salabi
+In al-Salabi's book Umar appointed him over Ifriqiya in Muharram 99 AH, and sent with him ten of the Successor jurists to instruct the people, and the Berbers all became Muslims in his days. {cite:salabi-umayyad-state-2020 p.338}
 
-Buku itu menggambarkannya sebagai seorang yang benar dan pertapa (asketik), menyebutkan bahwa Umar biasa mengirim surat mengundang umat perjanjian (dhimmi) ke Islam, yang kemudian ia bacakan kepada mereka, dan bahwa ia meninggal pada tahun 132 H. {cite:salabi-umayyad-state-2020 p.388}
+The book describes him as righteous and ascetic, and says that Umar used to send him letters calling the People of the Covenant (dhimmis) to Islam, which he would read to them, and that he died in 132 AH. {cite:salabi-umayyad-state-2020 p.388}
 
-Ini terkait dengan [[event/ismail-berber-dawah|Seruan Ismail kepada Kaum Berber]].
+He is connected with [[event/ismail-berber-dawah|the call of Isma'il to the Berbers]].

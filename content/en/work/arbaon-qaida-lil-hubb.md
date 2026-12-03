@@ -2,11 +2,10 @@
 id: work/arbaon-qaida-lil-hubb
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/arbaon-qaida-lil-hubb.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Novel Elif Shafiq (2009); dua cerita paralel: Seorang ibu rumah tangga Amerika membaca naskah tentang pertemuan Jalal al-Din Rumi dengan Shams al-Tabrizi, dan hidupnya berubah oleh empat puluh aturan cinta Sufi. {cite:wikidata}
+## Overview
+The novel by Elif Shafak (2009): two parallel stories, an American housewife who reads a manuscript about the meeting of Jalal al-Din Rumi and Shams of Tabriz, and her life changes through forty Sufi rules of love. {cite:wikidata}
 
-## Dampak
-Salah satu novel Turki yang paling tersebar luas di dunia, novel ini telah memperkenalkan kembali Sufisme kepada jutaan pembaca Barat dengan gaya cinta modern. {cite:wikidata}
+## Legacy
+One of the most widely circulated Turkish novels in the world; it reintroduced Sufism to millions of Western readers in the form of modern love. {cite:wikidata}

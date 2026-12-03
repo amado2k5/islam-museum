@@ -2,8 +2,7 @@
 id: source/min-qadaya-al-mal-wal-amal-azhar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/min-qadaya-al-mal-wal-amal-azhar.md}
+translators: [ai]
 ---
 ## Overview
-Tesis Sheikh Abu al-Wafa Mustafa al-Maraghi—salah satu ulama senior Al-Azhar, mantan Asisten Sekretaris Akademi Riset Islam—merupakan bagian dari seri ilmiah Akademi, yang diawasi oleh Sekretaris Jenderal Prof. Dr. Mohieddin Afifi Ahmed dan dipresentasikan oleh Dr. Muhammad Abdul Rahman Bisar. Tesis ini membahas pekerjaan, jenis dan larangannya, perempuan dan pekerjaan, hubungan antara pekerja dan majikan, uang dan fungsinya dalam pengeluaran, zakat, pajak, dan pengeluaran kepentingan publik, serta dilampirkan oleh keputusan Konferensi Akademi Riset Islam pada sesi keduanya (1965).
+A treatise by Shaykh Abu'l-Wafa' Mustafa al-Maraghi — senior Azhar scholar and former assistant secretary of the Islamic Research Academy — in the Academy's scholarly series, supervised by secretary-general Muhyi al-Din 'Afifi Ahmad with an introduction by Muhammad 'Abd al-Rahman Bisar. It examines work, its kinds and what is forbidden in it, women and work, the worker's relation to the employer, and wealth and its functions: spending, zakat, taxation and expenditure on the public good; appended are the resolutions of the Academy's second conference (1965).

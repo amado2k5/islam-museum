@@ -2,24 +2,23 @@
 id: person/muhammad-ilyas-ghumman
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ilyas-ghumman.md}
+translators: []
 ---
 
-# Mohamed Elias Ghaman
+# Muhammad Ilyas Ghumman
 
-Muhammad Ilyas Ghaman (lahir 12 April 1969, di Sargodha, provinsi Punjab) adalah seorang cendekiawan agama, teoritikus, dan orator asal Pakistan.{cite:wikipedia-muhammad-ilyas-ghuman-en} Wikipedia bahasa Inggris menggambarkannya dalam artikelnya sebagai "teolog Hanafi Maturidi yang terkemuka."{cite:wikipedia-muhammad-ilyas-ghuman-en} Wikipedia Urdu menggambarkannya sebagai seorang cendekiawan Deobandi Hanafi, debater, orator, dan sheikh modern.{cite:wikipedia-muhammad-ilyas-ghuman-ur}
+Muhammad Ilyas Ghumman (born 12 April 1969 in Sargodha, Punjab) is a Pakistani scholar, debater and preacher.{cite:wikipedia-muhammad-ilyas-ghuman-en} English Wikipedia describes him in prose as "a leading Hanafi Maturidi theologian".{cite:wikipedia-muhammad-ilyas-ghuman-en} The Urdu Wikipedia article describes him as a Deobandi Hanafi scholar, debater, preacher and Shaykh al-Hadith.{cite:wikipedia-muhammad-ilyas-ghuman-ur}
 
-## Kehidupan dan karyanya
+## Life and work
 
-Ia menghafal Al-Qur'an di Ghakhar Mandi, menyelesaikan kurikulum Nizami di Karachi dan Faisalabad, serta belajar Tafsir di bawah bimbingan Muhammad Sarfaraz Khan Safdar di Universitas Nasrat-ul-Uloom di Gujranwala.{cite:wikipedia-muhammad-ilyas-ghuman-ur} Wikipedia bahasa Inggris menyebutkan bahwa ia juga belajar di Universitas Banuriya di Karachi dan merupakan murid ulama Sufi Azizur Rahman Hazroi, yang memberinya kekhalifahan pada tahun 2014.{cite:wikipedia-muhammad-ilyas-ghuman-en} Ia memimpin Pusat Ahl al-Sunnah wal-Jama'ah di Sargodha, di mana ia bekerja sebagai sheikh hadis dan direktur pusat tersebut. Ia juga mendirikan Pusat Ahl al-Sunnah wa al-Jama'ah di kota yang sama.{cite:wikipedia-muhammad-ilyas-ghuman-ur}{cite:wikipedia-muhammad-ilyas-ghuman-en} Ia juga disebut sebagai Emir Persatuan Dunia Ahl al-Sunnah wa al-Jama'ah.{cite:wikipedia-muhammad-ilyas-ghuman-ur} Para pengagumnya mengenalnya dengan gelar "Juru Bicara Islam."{cite:wikipedia-muhammad-ilyas-ghuman-en}
+He memorised the Qur'an at Gakhar Mandi and completed the Dars-e-Nizami curriculum in Karachi and Faisalabad, studying Qur'anic exegesis under Muhammad Sarfaraz Khan Safdar at Jamia Nusrat-ul-Uloom in Gujranwala.{cite:wikipedia-muhammad-ilyas-ghuman-ur} English Wikipedia records that he also studied at Jamia Binoria in Karachi and was a disciple of the Sufi scholar Azizur Rahman Hazarvi, who granted him khilafat in 2014.{cite:wikipedia-muhammad-ilyas-ghuman-en} He heads the Markaz Ahle Sunnat wal Jamaat in Sargodha, where he serves as Shaykh al-Hadith and administrator, and he founded the Aalami Markaz Ahle Sunnat wal Jamaat in the same city.{cite:wikipedia-muhammad-ilyas-ghuman-ur}{cite:wikipedia-muhammad-ilyas-ghuman-en} He is also named as amir of the Aalmi Ittihad Ahle Sunnat wal Jamaat.{cite:wikipedia-muhammad-ilyas-ghuman-ur} Admirers know him by the honorific Mutakallim-i Islam, "the theologian of Islam".{cite:wikipedia-muhammad-ilyas-ghuman-en}
 
-Ia adalah Direktur dan CEO Ahnaf Media Services, entitas media yang menerbitkan pelajaran dan kuliahnya.{cite:wikipedia-muhammad-ilyas-ghuman-en}{cite:wikipedia-muhammad-ilyas-ghuman-ur} Di antara karyanya adalah buku 'Ji Hanafi Jurisprudence Quran wa Hadith Ka Najwor Hai' (2014), yang ia tulis untuk membela aliran pemikiran Hanafi. Pelajaran Al-Qur'an adalah salah satu karya tercatat paling menonjolnya.{cite:wikipedia-muhammad-ilyas-ghuman-en}
+He is the Director and chief executive of Ahnaf Media Services, the media service that publishes his lessons and sermons.{cite:wikipedia-muhammad-ilyas-ghuman-en}{cite:wikipedia-muhammad-ilyas-ghuman-ur} His published works include *Ji han Fiqah-i Hanafi Quran va Hadis ka nachor hai* (2014), written in defence of the Hanafi school, and the *Duroos-e-Quran* lessons are listed among his notable works.{cite:wikipedia-muhammad-ilyas-ghuman-en}
 
-## Penangkapan yang didokumentasikan dalam laporan
+## Reported arrests
 
-Wikipedia bahasa Inggris, berdasarkan laporan pers Pakistan di surat kabar Dawn, The Express Tribune, dan Nawai Waqt, menyatakan bahwa Ghaman ditangkap pada tahun 2005 atas tuduhan keterlibatan dalam pembunuhan komisaris Sargodha Syed Tajammal Abbas, dan ditangkap lagi pada tahun 2006 terkait pembunuhan ulama Syiah Bashir Hussain Bukhari.{cite:wikipedia-muhammad-ilyas-ghuman-en} Artikel yang sama menyebutkan penangkapan lain pada 2013 selama kuistannya di Punjab selatan, pembebasannya dari tahanan rumah pada Agustus 2015, dan larangan yang diberlakukan oleh pemerintahan Islamabad terhadap penyampaian khotbah selama Muharram pada Oktober 2015.{cite:wikipedia-muhammad-ilyas-ghuman-en}
+English Wikipedia, citing Pakistani press reports in Dawn, The Express Tribune and Nawaiwaqt, records that Ghumman was arrested in 2005 over alleged involvement in the murder of Sargodha Division Commissioner Syed Tajamul Abbas, and arrested again in 2006 in connection with the murder of the Shia cleric Bashir Husain Bukhari.{cite:wikipedia-muhammad-ilyas-ghuman-en} The same article records a further arrest in 2013 while he was touring southern Punjab, his release from house arrest in August 2015, and a ban imposed by the Islamabad administration on his delivering sermons during Muharram in October 2015.{cite:wikipedia-muhammad-ilyas-ghuman-en}
 
-## Penonton
+## Audience
 
-Perusahaan ini mengelola Ahnaf Media Services, yang dipimpin oleh saluran YouTube (@ahnafmediaservices), yang memiliki 620.000 pelanggan dan total 82.111.110 penayangan, dengan 7.186 klip per 5 November 2026.{cite:vidiq-ahnaf-media-services}
+Ahnaf Media Services, the media arm he directs, runs the YouTube channel @ahnafmediaservices, which had 620,000 subscribers, 82,111,110 total views and 7,186 videos as of 5 November 2026.{cite:vidiq-ahnaf-media-services}

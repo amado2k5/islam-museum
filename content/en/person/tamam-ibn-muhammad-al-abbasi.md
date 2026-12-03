@@ -2,8 +2,7 @@
 id: person/tamam-ibn-muhammad-al-abbasi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tamam-ibn-muhammad-al-abbasi.md}
+translators: [ai]
 ---
 ## Overview
-Tamam ibn Muhammad ibn Sulayman Abu Bakr al-Hashimi (269–350 H), dari keluarga Abbasiyah; diceritakan dari Abdullah ibn Ahmad dan lainnya, diceritakan darinya oleh Ibn Rizqawayh, dan meninggal di Dhu al-Qi'dah pada tahun tiga ratus lima puluh {cite:muntazam-ibn-al-jawzi j.7 p.8}.
+Tamam b. Muhammad b. Sulayman Abu Bakr al-Hashimi (269–350 AH), of the 'Abbasid house; he transmitted from 'Abd Allah b. Ahmad and others, and Ibn Razquya transmitted from him; he died in Dhu'l-Qa'da 350 {cite:muntazam-ibn-al-jawzi j.7 p.8}.

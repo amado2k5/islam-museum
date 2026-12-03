@@ -2,14 +2,13 @@
 id: practice/sujud-tilawa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/sujud-tilawa.md}
+translators: []
 ---
 ## Overview
-Sujud adalah kerendahan hati, menundukkan diri, dan meletakkan dahi di tanah; dan Syariah menyimpannya untuk bagian yang diketahui dari shalat dan sejenisnya—sujud Al-Quran dan sujud rasa syukur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9405}
+Sujud is humility, lowering oneself, placing the forehead on the ground; the law reserved it for the known integral of prayer and what resembles it — the prostration of the Quran and the prostration of gratitude. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9405}
 
-## Sujud Al-Qur'an
-Orang yang menginginkan sujud terbagi menjadi sukarela—yang menjadi milik manusia dan menerima ganjaran—dan sujud penyerahan, yang menjadi milik manusia, hewan, dan benda mati, sebagai kesaksian diam bahwa mereka adalah makhluk. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9405}
+## The Quranic prostration
+Al-Raghib divided prostration into voluntary — which belongs to man and earns reward — and the prostration of subjugation, which belongs to man, animals and inanimate things as a silent testimony that they are created. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9405}
 
-## Sepertinya
-Sujud paling lengkap terjadi pada tujuh anggota tubuh: dahi dengan hidung, tangan, lutut, dan kaki — "Aku diperintahkan untuk sujud di tujuh anggota tubuh." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9406}
+## Its form
+The most complete prostration is on seven limbs: the forehead with the nose, the two hands, the two knees and the two feet — "I was commanded to prostrate on seven limbs." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9406}

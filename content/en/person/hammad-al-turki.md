@@ -2,12 +2,11 @@
 id: person/hammad-al-turki
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hammad-al-turki.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Hammad al-Turki, pelayan Khalifah al-Mansur. Al-Mas'udi menceritakan dari beliau sebuah kisah tentang malam ketika sebuah pesan datang yang mengumumkan pemberontakan Muhammad ibn Abdullah. {cite:muruj-al-dhahab p.286}.
+Hammad al-Turki, chamberlain of the caliph al-Mansur. Al-Mas'udi reports from him an account of the night on which a letter came announcing the rising of Muhammad ibn Abd Allah. {cite:muruj-al-dhahab p.286}.
 
 ## The account
-Hammad menceritakan bahwa Al-Rabi' membawakan paket yang mengumumkan kenaikan Muhammad ibn Abdullah, sementara Al-Mansur sedang tidur di sebuah biara di tepi Sungai Tigris, di tempat yang sekarang disebut Al-Khalid di Kota Damai. Al-Mansur mendengar kata-katanya, maka ia berdiri, membuka pintu dengan tangan, membaca surat-surat itu, lalu memerintahkan kuda-kuda dipersiapkan dan dimajukan. {cite:muruj-al-dhahab p.286}.
+Hammad tells, of himself, that al-Rabi' brought him the packet announcing the rising of Muhammad ibn Abd Allah, while al-Mansur was asleep in a monastery on the bank of the Tigris, at a place now called al-Khuld in the City of Peace. Al-Mansur heard his words, rose and opened the door with his own hand, read the letters, and then ordered the horses saddled and the advance made. {cite:muruj-al-dhahab p.286}.

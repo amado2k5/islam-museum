@@ -2,28 +2,27 @@
 id: person/mirza-jahangir-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mirza-jahangir-khan.md}
+translators: []
 ---
 
 # Mirza Jahangir Khan
 
 ## Summary
-Mirza Jahangir Khan (sekitar 1870 atau 1875 – 23 Juni 1908), dikenal sebagai Jahangir Khan Sur Israfil, adalah seorang penulis dan jurnalis Iran dari Shiraz, pendiri dan editor mingguan progresif 'Sur Israfil,' serta salah satu pilar Revolusi Konstitusional Persia. Ia dieksekusi oleh Mohammad Ali Shah di Baghshah, Teheran setelah kudeta Juni 1908. {cite:wikipedia-mirza-jahangir-khan-en}
+Mirza Jahangir Khan (c. 1870 or 1875 – 23 June 1908), known as Jahangir-Khan-e Sur-e Esrafil, was an Iranian writer and journalist from Shiraz, the founder and editor of the progressive weekly newspaper Sur-e Esrafil, and one of the main pillars of the Persian Constitutional Revolution. He was executed by Mohammad Ali Shah at Bagh-e Shah in Tehran after the coup of June 1908. {cite:wikipedia-mirza-jahangir-khan-en}
 
-Kedua sejarahnya berbeda dalam satu tradisi artikel yang ia narasikan: artikel tersebut menyebutkan kelahirannya sebagai "1870 atau 1875," dan eksekusinya pada 23 Juni 1908 dalam cerita pendahulunya, serta 4 Juni 1908 dalam biografinya. Catatan ini diikuti oleh tanggal pemutaran perdana dengan penyebutan alternatif. {cite:wikipedia-mirza-jahangir-khan-en}
+Both of his dates are debated within the single article tradition that records him: the article gives his birth as "1870 or 1875", and gives his execution as 23 June 1908 in its lead but 4 June 1908 in its biography. This record follows the lead dates, with the variants stated. {cite:wikipedia-mirza-jahangir-khan-en}
 
-## Shiraz dan Teheran
-Ia lahir di Shiraz dari keluarga yang relatif miskin; ayahnya adalah Rajab Ali al-Shirazi. Di masa mudanya, ia mempelajari sastra Persia, logika, filsafat, dan matematika di bawah guru-guru di kampung halamannya, lalu pindah ke Teheran dan mempelajari ilmu modern di Dar al-Funoon dan tempat lain. Dengan dimulainya gerakan konstitusional, ia bergabung dengan kelompok revolusioner rahasia dan menjadi murid Haji Sheikh Hadi al-Najm Abadi. {cite:wikipedia-mirza-jahangir-khan-en}
+## Shiraz and Tehran
+He was born at Shiraz to a relatively impoverished family; his father was Rajab-Ali Shirazi. In his youth he studied Persian literature, logic, philosophy and mathematics with the masters of his birthplace, then moved to Tehran and studied modern sciences at the Dar ol-Fonoon and other centres. At the inception of the constitutional movement he joined underground revolutionary groups and became a devotee of Haj Sheikh Hadi Najmabadi. {cite:wikipedia-mirza-jahangir-khan-en}
 
-Artikel berbahasa Inggris menyatakan bahwa "diketahui bahwa Mirza Jahangir Khan adalah Bábí abadi," berdasarkan buku Niki Keddy "Modern Iran," dan Mongol Bayat menyatakan bahwa ia menjadi Bía di Teheran melalui Najm Abadi. Bukti ini didasarkan pada satu tradisi ilmiah tersebut, sehingga agama yang tercatat tetap tidak diketahui selama teks tersebut disimpan dalam catatan. {cite:wikipedia-mirza-jahangir-khan-en}
+The English article states that "it is known that Mirza Jahangir Khan was an Azali Babi", citing Nikki Keddie's Modern Iran; Mangol Bayat makes it very likely, by inference, that he became a Babi in Tehran through Najmabadi. The attestation rests on that one scholarly tradition, and his recorded faith is therefore unknown, with the wording preserved in the record. {cite:wikipedia-mirza-jahangir-khan-en}
 
-## Foto Israfil
-Dengan dukungan finansial dari Qasim Sur Israfil, ia menerbitkan mingguan 'Sur Israfil' mulai 30 Mei 1907; tiga puluh dua edisi terbit di bawah kepemimpinannya, dan dikatakan sirkulasinya mencapai sekitar dua puluh hingga dua puluh empat ribu eksemplar. Surat kabar ini menjadi terkenal berkat kolom satir 'Charand wa Parand' karya Ali Akbar Dehkhoda, yang ditulis dalam bahasa masyarakat umum. Setelah pembunuhan Jahangir Khan, Dehkhoda dan Hassan Taqi Zadeh menerbitkan tiga edisi lagi dari Swiss. {cite:wikipedia-mirza-jahangir-khan-en}
+## Sur-e Esrafil
+Backed financially by Ghasem Sur-e Esrafil, he published the weekly Sur-e Esrafil from 30 May 1907; thirty-two issues appeared under his editorship, with a circulation said to have reached some 20,000 to 24,000 copies. Ali-Akbar Dehkhoda's satirical column Charand o Parand, written in the ordinary language of the common people, made the paper famous, and after Jahangir Khan's death Dehkhoda and Hasan Taqizadeh published three further issues from Switzerland. {cite:wikipedia-mirza-jahangir-khan-en}
 
-## Penangkapan dan eksekusinya
-Ketika divisi Cossack yang dipimpin Rusia membombardir dewan pada Juni 1908, Jahangir Khan melarikan diri dari pengepungan bersama beberapa wakil dan berlindung di rumah Mirza Mohsen Khan Amin al-Dowla. Amin al-Dawla melindungi Behbahani, Tabatabai, dan lainnya serta menolak menampung Jahangir Khan dan raja para teolog—yang dianggap Bábis oleh banyak sezaman mereka—dan dikatakan bahwa ia membawa mereka ke Baghshah Shah. Di sana, tentara Shah mengeksekusi mereka di hadapan Muhammad Ali Shah sendiri; Jahangir Khan mencekik dan menusuk jantungnya, dan dikatakan ia menunjuk ke tanah: "Wahai bumi, kami dibunuh untuk melindungimu." Mayat mereka dilemparkan ke parit di luar tembok taman, dan teman-teman menguburkan mereka pada malam hari; setelah jatuhnya Shah, makam-makam ditandai dengan dua batu yang terukir nama mereka. {cite:wikipedia-mirza-jahangir-khan-en}
+## Arrest and execution
+When the Russian-led Cossack Brigade shelled the Majles in June 1908, Jahangir Khan escaped the besieged compound with some deputies and sought refuge at the house of Mirza Mohsen Khan Amin ad-Dauleh. Amin ad-Dauleh gave sanctuary to Behbahani, Tabataba'i and others but declined it to Jahangir Khan and Malek al-Motakallemin — both of them Babis in the eyes of many of their contemporaries — and is reported to have betrayed them to Bagh-e Shah. There the Shah's soldiers executed both men in Mohammad Ali Shah's presence; Jahangir Khan was strangled and stabbed in the heart, and is reported to have said, pointing to the ground, "O Land, we are being killed for the sake of your preservation". Their bodies were thrown into a moat outside the garden walls and buried by friends at night; after the Shah's overthrow the graves were marked with stones engraved with their names. {cite:wikipedia-mirza-jahangir-khan-en}
 
 ## Sources
-- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

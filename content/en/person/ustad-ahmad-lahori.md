@@ -2,18 +2,17 @@
 id: person/ustad-ahmad-lahori
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ustad-ahmad-lahori.md}
+translators: []
 ---
 
 ## Summary
 
-Ustad Ahmad Lahori (sekitar 1580 – 1649), juga dikenal sebagai Ahmad Mimar, adalah seorang arsitek dan insinyur yang melayani Kaisar Mughal Shah Jahan {cite:wikipedia-ustad-ahmad-lahori-ar}. Ia secara luas digambarkan sebagai arsitek Taj Mahal di Agra, namun identitas arsiteknya tidak diketahui secara pasti; catatan tersebut mencatat atribusi seperti yang disajikan oleh sumber-sumber tersebut {cite:wikipedia-ustad-ahmad-lahori-en}.
+Ustad Ahmad Lahori (c. 1580 – 1649), also known as Ahmad Mi'mar, was an architect and engineer in the service of the Mughal emperor Shah Jahan {cite:wikipedia-ustad-ahmad-lahori-en}. He is widely described as the architect of the Taj Mahal in Agra, but the identity of the Taj Mahal's architect is not definitely known; the record keeps the attribution exactly as the sources present it {cite:wikipedia-ustad-ahmad-lahori-en}.
 
-## Insinyur Shah Jahan
+## Architect of Shah Jahan
 
-Ahmed berasal dari keluarga arsitek dan insinyur, dan memiliki pengetahuan dalam teknik, aritmatika, dan astronomi; putranya Lutfullah menyebutkan pengetahuannya tentang asal-usul Euclid dan para Magistrat Ptolemaik {cite:wikipedia-ustad-ahmad-lahori-ur}. Shah Jahan memberinya gelar 'Nadir Era Ini' {cite:wikipedia-ustad-ahmad-lahori-ar}. Ketika kaisar mendirikan ibu kota barunya di Delhi, buku tahunan resmi — dalam terjemahan Beghley dan Desai — disebut "insinyur ahli dan arsitek besar, Profesor Ahmed dan Profesor Hamid," perancang rencana Benteng Merah, yang dimulai pada tahun 1639 dan selesai pada tahun 1648 {cite:wikipedia-ustad-ahmad-lahori-en}. Ahmed meninggal pada tahun 1649, setahun sebelum Masjid Delhi didirikan; putranya Noorullah menuliskan prasasti peringatan di fasad masjid {cite:wikipedia-ustad-ahmad-lahori-en}.
+Ahmad came from a family of architects and engineers and was learned in geometry, arithmetic and astronomy; his son Lutfullah records his familiarity with Euclid's Elements and Ptolemy's Almagest {cite:wikipedia-ustad-ahmad-lahori-ur}. Shah Jahan honoured him with the title Nadir al-Asr, Wonder of the Age {cite:wikipedia-ustad-ahmad-lahori-ar}. When the emperor founded his new capital at Delhi, the official chronicle — in Begley and Desai's translation — names "the expert engineers and chief architects, Ustad Ahmad and Ustad Hamid" as the men who worked out the plan of the Red Fort, begun in 1639 and completed in 1648 {cite:wikipedia-ustad-ahmad-lahori-en}. He died in 1649, the year before the Jama Masjid of Delhi was begun; his son Nur Allah signed that mosque's dedicatory inscription {cite:wikipedia-ustad-ahmad-lahori-en}.
 
-## Atribusi Taj Mahal kepadanya
+## The Taj Mahal attribution
 
-Catatan Kekaisaran Imperial menampilkan dirinya sebagai arsitek bangunannya, dan catatan resmi Taj Mahal hanya menyebutkan pengawas: Mukarramat Khan dan Mir Abdul Karim {cite:wikipedia-ustad-ahmad-lahori-en}. Atribusi bangunan ini kepada Ahmed didasarkan pada puisi dalam 'Diwan of an Engineer' oleh putranya Lutfullah, yang ditulis setelah kematian Ahmed, yang menyebutnya sebagai pembangun makam Mumtaz Mahal dan kemudian Benteng Delhi {cite:wikipedia-ustad-ahmad-lahori-en}. Begley dan Desai percaya bahwa klaim puisi tentang kastil didukung oleh buku tahunan resmi, sehingga klaim tentang makam juga harus dianggap serius, sementara Koch menulis bahwa identitas arsitek atau arsiteknya tidak diketahui dengan pasti {cite:wikipedia-ustad-ahmad-lahori-en}. Adapun artikel Arab dan Urdu, mereka mengaitkan Taj Mahal kepadanya tanpa syarat ini {cite:wikipedia-ustad-ahmad-lahori-ar} {cite:wikipedia-ustad-ahmad-lahori-ur}.
+Shah Jahan's court histories presented the emperor himself as his own architect, and for the Taj Mahal the official histories name only the supervisors of the work, Makramat Khan and Mir Abd al-Karim {cite:wikipedia-ustad-ahmad-lahori-en}. The attribution to Ahmad rests on a poem in the Diwan-i Muhandis of his son Lutfullah, composed after Ahmad's death, which calls him the architect of the tomb of Mumtaz Mahal and afterwards of the Delhi fort {cite:wikipedia-ustad-ahmad-lahori-en}. Begley and Desai argued that since the poem's fort claim is corroborated by the official chronicle, its tomb claim must also be taken seriously, while Koch writes that the identity of the building's architect or architects is not definitely known {cite:wikipedia-ustad-ahmad-lahori-en}. The Arabic and Urdu articles credit him with the Taj Mahal without this caveat {cite:wikipedia-ustad-ahmad-lahori-ar} {cite:wikipedia-ustad-ahmad-lahori-ur}.

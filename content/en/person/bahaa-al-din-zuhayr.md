@@ -1,12 +1,12 @@
 ---
 id: person/bahaa-al-din-zuhayr
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bahaa-al-din-zuhayr.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/bahaa-al-din-zuhayr.md}
 ---
-## Ringkasan
-Abu al-Fadl Zuhayr ibn Muhammad ibn Ali ibn Yahya, yang dijuluki Baha' al-Din; penyair dan penulis yang sangat dihormati gurunya, hanya turun tangan untuk kebaikan dan sangat diuntungkan dari mediasi yang murah hati; pujian pertamanya terjadi di pelabuhan Damietta pada tahun 605, dan ia pergi ke Mosul sebagai utusan kepada raja yang benar. {cite:wafayat-ayan}
+## Summary
+Abu'l-Fadl Zuhayr b. Muhammad b. 'Ali b. Yahya, nicknamed Bahá' al-Din; the poet-katib, highly esteemed by his master, interceding only for good and benefiting many thanks to his gracious mediation; his first panegyric took place at the port of Damietta in 605, and he went to Mosul as an envoy of his master al-Malik al-Salih. {cite:wafayat-ayan}
 
-## Shiz Ben Khaliken
-Ibn Khaliqan, yang ditemuinya di Kairo, menggambarkannya sebagai bangsawan dalam karakter, karisma besar, dan sifatnya yang lembut, dan mengizinkannya memindahkan Diwan-nya—yang melimpah di tangan orang-orang. {cite:wafayat-ayan}
+## Chez Ibn Khallikan
+Ibn Khallikan, who met him in Cairo, described him for his noble character, great modesty, and gentle nature, and gave him permission to pass on his diwan—abundant in the hands of the people. {cite:wafayat-ayan}

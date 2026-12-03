@@ -2,17 +2,16 @@
 id: person/maysun-bint-bahdal
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/maysun-bint-bahdal.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Maysoun adalah putri Bahdal dari Kalb Bani Kalb. Dia adalah istrinya [[person/muawiya-ibn-abi-sufyan|Muawiyah ibn Abi Sufyan]] Dan ibu dari putranya [[person/yazid-ibn-muawiya|Yazid]]. {cite:bakr-umayyad-state-1134715 p.177-178}
+Maysun daughter of Bahdal of the Kalb of the Banu Kalb. She was the wife of [[person/muawiya-ibn-abi-sufyan|Mu'awiya ibn Abi Sufyan]] and the mother of his son [[person/yazid-ibn-muawiya|Yazid]]. {cite:bakr-umayyad-state-1134715 p.177-178}
 
-## Dalam buku
-Buku itu menggambarkannya sebagai sosok teguh, dengan status tinggi dalam kecantikan, kepemimpinan, intelektual, dan agama. Dikatakan bahwa Muawiya datang kepadanya bersama seorang pelayan kasim, menutupi kerudungnya, dan berkata: "Apa pria ini bersama kalian?" {cite:bakr-umayyad-state-1134715 p.177-178}
+## In the book
+The book describes her as resolute, of great standing in beauty, leadership, intellect and religion. It says that Mu'awiya came to her with a eunuch servant, and she veiled herself and said: "What is this man with you?" {cite:bakr-umayyad-state-1134715 p.177-178}
 
-Dinawayatkan dari Ibn Jarir bahwa ia melahirkan seorang putri lagi kepada Muawiya yang meninggal muda. {cite:bakr-umayyad-state-1134715 p.178}
+It relates from Ibn Jarir that she bore Mu'awiya another daughter, who died young. {cite:bakr-umayyad-state-1134715 p.178}
 
-## Sebuah kisah yang dikaitkan
-Buku ini menyajikan kisah yang dikaitkan dengannya tentang Naila, putri Komandan Kalbiyya. Para jurnalis menceritakan hal ini, tetapi buku tersebut tidak mengonfirmasinya. {cite:bakr-umayyad-state-1134715 p.177}
+## An attributed story
+The book presents a story attributed to her about Na'ila daughter of Umara al-Kalbiyya. The reporters relate it, and the book does not confirm it. {cite:bakr-umayyad-state-1134715 p.177}

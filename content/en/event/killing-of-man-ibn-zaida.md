@@ -2,16 +2,15 @@
 id: event/killing-of-man-ibn-zaida
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/killing-of-man-ibn-zaida.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Balduri menceritakan bahwa [[person/man-ibn-zaida|Dari bin Zada]] Dia pergi ke [[place/bust|bust]] Karena takut akan musim dingin, ia dibunuh oleh sekelompok Kharijite yang tidak setuju dengan perilakunya. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri relates that [[person/man-ibn-zaida|Ma'n ibn Za'ida]] went to [[place/bust|Bust]] out of fear of winter, and a group of Kharijites who disapproved of his conduct killed him. {cite:futuh-buldan-maarif-1407}
 
-## Pembunuhan
-Kaum Kharijit menyusup ke antara para pembangun yang bekerja di rumahnya, menyembunyikan pedang mereka di dalam ikatan alang-alang. Kemudian mereka masuk ke tendanya saat dia memegangnya dan membunuhnya. {cite:futuh-buldan-maarif-1407}
+## The killing
+The Kharijites slipped in among builders working in his house, and hid their swords in bundles of reeds. They then entered upon him in his tent while he was being cupped, and killed him. {cite:futuh-buldan-maarif-1407}
 
-## Setelah itu
-[[person/yazid-ibn-mazyad|Yazid bin Mezid]] Ia membunuh semua pembunuh dan kemudian merebut Sistan. Al-Baladhuri mengatakan surat palsu ditulis atas namanya kepada al-Mansur, yang menyebabkan pengasingan dan penahanannya; ia kemudian dibebaskan dan dikembalikan ke penghasilannya. {cite:futuh-buldan-maarif-1407}
+## Afterwards
+[[person/yazid-ibn-mazyad|Yazid ibn Mazyad]] killed all the killers and then took over Sistan. Al-Baladhuri says that a forged letter was written in his name to al-Mansur, which led to his removal and imprisonment; he was then released and returned to his revenues. {cite:futuh-buldan-maarif-1407}
 
-Yang tidak dibahas di sini: tanggal acara. Ini membutuhkan sumber tambahan.
+What is not covered here: the date of the event. This needs an additional source.

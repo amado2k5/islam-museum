@@ -2,13 +2,12 @@
 id: work/inba-al-ghumr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/inba-al-ghumr.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Sebuah buku sejarah yang ditulis oleh ulama hadis Shihab al-Din Abu al-Fadl Ahmad ibn Ali ibn Hajar al-Asqalani. Al-Haji Khalifa menyebutkan bahwa Ibn Hajar mengumpulkan peristiwa yang ia saksikan sejak kelahirannya pada tahun 773 H. {cite:kashf-zunun-furqan p.642}
+A book of history by the hadith scholar Shihab al-Din Abu al-Fadl Ahmad ibn Ali ibn Hajar al-Asqalani. Hajji Khalifa reports that Ibn Hajar gathered in it the events he witnessed from his birth in 773 AH. {cite:kashf-zunun-furqan p.642}
 
-## Metode buku ini, sebagaimana dijelaskan oleh Haji Khalifa
-Penulis menyajikan tahun demi tahun kondisi negara dan kematian tokoh-tokoh terkemuka, serta mencatat secara komprehensif para penyampai hadits. Ia mendasarkan sebagian besar materinya pada sejarah Ibn al-Furat, Ibn Duqmaq, Ibn Haji, al-Maqrizi, Taqi al-Fassi, Salah Khalil al-Aqfasi, dan Badr al-Ayni, serta menambahkan apa yang ia lihat sendiri. {cite:kashf-zunun-furqan p.642}
+## The method of the book, as Hajji Khalifa describes it
+The author gave, year by year, the conditions of states and the deaths of notables, and recorded the transmitters of hadith comprehensively. He drew most of his material from the histories of Ibn al-Furat, Ibn Daqmaq, Ibn Hajji, al-Maqrizi, Taqi al-Fasi, Salah Khalil al-Aqfahsi and Badr al-Ayni, and added what he had seen himself. {cite:kashf-zunun-furqan p.642}
 
-Ibn Hajar mengatakan bahwa, dalam hal peristiwa, bukunya akan menjadi kelanjutan yang tepat dari sejarah Al-Dhahabi. {cite:kashf-zunun-furqan p.642}
+Ibn Hajar says that, in terms of events, his book would be a fitting continuation of al-Dhahabi's history. {cite:kashf-zunun-furqan p.642}

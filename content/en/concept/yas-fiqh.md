@@ -2,22 +2,20 @@
 id: concept/yas-fiqh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/yas-fiqh.md}
 ---
-## Ringkasan
+## Summary
 
-Yas (Keputusasaan). Kamus, ini adalah nama harfiah dari "Yasa," yang berarti putus asa, kebalikan dari harapan, atau kehilangan harapan; ini juga merujuk pada usia di mana menstruasi berakhir, dan wanita mandul disebut Yasa. Dalam satu dialek, itu berarti pengetahuan. Secara teknis, itu berarti melepaskan harapan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17965}
+Yas (despair). Lexically a verbal noun from "yasa", meaning despair, the opposite of hope, or the cutting of hope; it also names the age at which menstruation ends, and a barren woman is called yasa. In one dialect it means knowledge. Technically it is the cutting of hope. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17965}
 
-Keputusasaan atas belas kasihan Tuhan dilarang dan termasuk dosa besar, seperti yang disebutkan dalam ayat Surah Yusuf (ayat 87). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17966}
+Despair of God's mercy is forbidden and among the great sins, on the verse in surah Yusuf (verse 87). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17966}
 
-Keputusasaan atas air adalah alasan untuk menutup keempat aliran tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17966}
+Despair of water is a cause for tayammum in the four schools. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17966}
 
-Pertobatan dari Keputusasaan: Mayoritas (Maliki, Syafi'i, dan pendapat Hanafi) percaya bahwa pertobatan orang yang melihat tanda-tanda kematian tidak diterima, menurut ayat dari Surah An-Nisa (ayat 18). Hanbal menerima pertobatan sampai suara kematian menurut hadits Ibn Umar, dan Ibn Rajab menjelaskan bahwa angin adalah jiwa yang meninggalkan hati, tanpa meninggalkan niat. Sudut pandang Hanbali kedua menerimanya sampai ia melihat malaikat, yaitu penglihatan Hasan dan Mujahid; mereka menyebutkan riwayat Abu Musa dan Ali, dan penilaian Al-Busiri atas hadis Abu Musa lemah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17966} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}
+Repentance of one in despair: the majority (Malikis, Shafi'is, and a Hanafi view) hold that the repentance of one who sees the signs of death is not accepted, on the verse in surah al-Nisa (verse 18). The Hanbalis accept repentance until the death rattle, on the hadith of Ibn 'Umar, and Ibn Rajab explains the rattle as the soul leaving the heart so that no intention remains. A second Hanbali view accepts it until the angel is seen, a view of al-Hasan and Mujahid; the narrations of Abu Musa and Ali are cited, and al-Busayri judged the Abu Musa hadith weak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17966} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}
 
-Hanafi (menurut pendapat yang disukai), Hanbalis (menurut aliran pemikiran), dan beberapa Malik percaya bahwa pertobatan seorang mukmin berdosa diterima bahkan pada saat kematian, berbeda dengan keputusasaan mereka yang tidak percaya pada kematian; namun, pandangan Hanbali mengizinkan pertobatan sementara orang tetap sehat secara mental, yang lebih disukai oleh Mutawadiyyah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}
+The Hanafis (in the preferred view), the Hanbalis (in the school's view) and some Malikis hold that the repentance of a believing sinner is accepted even at the death rattle, unlike the despair of one who disbelieves at death; a Hanbali view allows repentance while one is still of sound mind, which al-Mardawi prefers. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}
 
-Era menopause: Para ahli hukum berbeda pendapat apakah ada usia tertentu di mana seorang wanita tidak mengalami menstruasi; beberapa mengatakan tidak ada, sementara yang lain percaya usia tertentu mengakhirinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}
+Age of despair: the jurists differ whether there is a fixed age after which a woman has no menses; some say there is none, others that a set age ends it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}
 
-Masa tunggu: Masa tunggu bagi wanita yang telah melewati menstruasinya karena usia, dan bagi gadis yang belum menstruasi dan mampu berhubungan seks, yaitu tiga bulan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}
+Waiting period: the waiting period of a woman past menstruation through age, and of a girl who has not menstruated and can bear intercourse, is three months. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}

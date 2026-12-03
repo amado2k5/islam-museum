@@ -2,17 +2,16 @@
 id: person/marzuban-ibn-muhammad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/marzuban-ibn-muhammad.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Al-Marzuban ibn Muhammad al-Salari, Emir Azerbaijan dari Bani Salar. Sumber museum mengatakan ia mengumpulkan orang-orang ketika orang Rusia datang menyusui pada tahun 332 H. {cite:kamil-ibn-al-athir p.308-310}
+Al-Marzuban ibn Muhammad al-Sallari, amir of Azerbaijan from the Banu Sallar. The museum's sources say that he gathered the people when the Rus came down on Radhaʿa in 332 AH. {cite:kamil-ibn-al-athir p.308-310}
 
-## Menghadapi Rusia
-Ia membawa tiga puluh ribu tentara bersamanya. Ia bertempur melawan Rusia di pagi hari dan mundur ke sana di malam hari, hanya kembali saat terperangkap oleh luka-lukanya. {cite:kamil-ibn-al-athir p.308-310}
+## Confronting the Rus
+He had thirty thousand men with him. He fought the Rus in the morning and drew back to them in the evening, and he would not return except with his wounds bound. {cite:kamil-ibn-al-athir p.308-310}
 
-Kemudian ia merancang rencana: menyiapkan penyergapan untuk mereka dan mengejar mereka sampai melewati lokasi penyergapan. Banyak dari mereka tewas, termasuk emir mereka. Ia mengepung sisanya di Kastil Shahrestan. {cite:kamil-ibn-al-athir p.308-310}
+Then he devised a stratagem: he lay in ambush for them and pursued them until they passed the place of the ambush. He killed many of them, among them their amir. He besieged the rest in the fortress of Shahrastan. {cite:kamil-ibn-al-athir p.308-310}
 
-## Meninggalkan pengepungan
-Ia meninggalkan mereka ketika menerima kabar bahwa Abu Abdullah ibn Sa'id ibn Hamdan menuju Azerbaijan dan Tuzun telah meninggal. {cite:kamil-ibn-al-athir p.308-310}
+## Leaving the siege
+He left them when news reached him that Abu Abdallah ibn Sa'id ibn Hamdan was marching on Azerbaijan, and that Tuzun had died. {cite:kamil-ibn-al-athir p.308-310}

@@ -2,15 +2,14 @@
 id: event/ubaydallah-ibn-bakra-disaster
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ubaydallah-ibn-bakra-disaster.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhuri menceritakan bahwa ketika Al-Hajjaj menjadi gubernur Irak, ia mengirim [[person/ubaydallah-ibn-abi-bakra|Ubayd Allah ibn Abi Bakra]] Ke [[place/sijistan|Sistan]]. Ia berjalan hingga mendirikan tendanya di dekat Kabul, dan musuh merebut sebuah lembah di serangannya, dan [[person/rutbil|Rotbel]] Kebetulan memang begitu. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri relates that when al-Hajjaj became governor of Iraq he sent [[person/ubaydallah-ibn-abi-bakra|Ubayd Allah ibn Abi Bakra]] to [[place/sijistan|Sistan]]. He marched until he camped near Kabul, and the enemy took a valley against him, and [[person/rutbil|Rutbil]] came upon them. {cite:futuh-buldan-maarif-1407}
 
-## Perdamaian dan Pertempuran
-Ubayd Allah membuat perjanjian dengan mereka sebagai imbalan lima ratus ribu dirham dan tiga putranya sebagai sandera, serta memerintahkan agar mereka tidak diserang selama ia berkuasa. [[person/shurayh-ibn-hani|Shurayh bin Hani Al-Harthi]] Ia menyarankan Stiles untuk melawan mereka. Mereka bertarung dan membunuh saudaranya, dan rakyat melarikan diri dalam kelelahan, dan banyak yang meninggal karena haus dan kelaparan di gurun Post. {cite:futuh-buldan-maarif-1407}
+## The peace and the battle
+Ubayd Allah made peace with them for five hundred thousand dirhams and three of his sons as hostages, and a writ that he would not raid them while he was governor. [[person/shurayh-ibn-hani|Shurayh ibn Hani al-Harithi]] advised him to fight them. They fought and Shurayh was killed, and the people escaped exhausted, and many of them died of thirst and hunger in the desert of Bust. {cite:futuh-buldan-maarif-1407}
 
-Ubayd Allah meninggal karena kesedihan atas apa yang menimpa rakyat; konon ia mengeluh setelah mendengarnya dan meninggal, sehingga putranya Abu Barda' diangkat sebagai penerusnya. {cite:futuh-buldan-maarif-1407}
+Ubayd Allah died of grief for what had befallen the people; it is said that he complained of an ear and died, and he appointed his son Abu Bardha'a as his successor. {cite:futuh-buldan-maarif-1407}
 
-Sumber kedua diperlukan; tanggal tidak disebutkan dalam data.
+A second source is needed; the date is not given in the data.

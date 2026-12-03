@@ -2,16 +2,15 @@
 id: event/hulagu-letters-damascus
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/hulagu-letters-damascus.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-[[person/hulagu|Hulagu]] Kirim pesan ancaman [[person/al-nasir-yusuf|Al-Nasser]], Sayyid dari Damaskus, sekitar tahun 656 H, seperti yang disebutkan oleh Al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
+[[person/hulagu|Hulagu]] sent letters threatening [[person/al-nasir-yusuf|al-Nasir]], lord of Damascus, around 656 AH, as al-Suyuti reports. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
 
-## Pesan Pertama
-Hulagu memberitahunya bahwa ketika ia berangkat ke Irak, tentara mereka berbalik melawannya dan membunuh mereka, dan penguasa kota itu pergi melayaninya, lalu berbohong dan pantas mati. Ia menelepon Al-Nasir untuk menjawab, mengatakan bahwa benteng-benteng Suriah tidak akan menghentikannya. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
+## The first letter
+Hulagu tells him that when he set out for Iraq their troops came out against him and he killed them, and that the lord of that city came out to serve him, then lied to him and deserved death. He calls on al-Nasir to answer him, and says that the fortresses of Syria will not stop him. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
 
-## Huruf kedua dan ketiga
-Dalam yang kedua, ia menyebutkan penaklukan Baghdad dan berakhirnya pemerintahannya, menjanjikan perjalanan aman bagi mereka yang merespons panggilannya. Dalam yang ketiga, ia menggambarkan tanah dan rakyat yang telah ia hancurkan, mengumumkan bahwa mereka akan datang ke Suriah, dan bahwa mereka yang dikirim kepadanya dapat melarikan diri dan akan dikejar. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
+## The second and third letters
+In the second he mentions the conquest of Baghdad and the end of its rule, and promises safe conduct to whoever answers his call. In the third he describes the lands and people he destroyed, and announces that they are coming to Syria, and that the addressees may flee and that they will be pursued. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
 
-Ini adalah kata-kata Hulago yang dinarasikan oleh Al-Ciuti, bukan penilaian museum.
+These are Hulagu's words as al-Suyuti relates them, and not the museum's judgement.

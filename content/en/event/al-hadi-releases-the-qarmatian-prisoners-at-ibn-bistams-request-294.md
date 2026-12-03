@@ -2,12 +2,11 @@
 id: event/al-hadi-releases-the-qarmatian-prisoners-at-ibn-bistams-request-294
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-releases-the-qarmatian-prisoners-at-ibn-bistams-request-294.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Setelah al-Hadi menolak permintaan Ibn Bastam untuk membebaskan Ali ibn al-Rabi', Ibn Bastam memanggil tawanan Qarmatian yang telah ditangkap al-Hadi. al-Hadi membebaskan mereka dan mengirim utusan Ibn Bastam bersama mereka.
+After al-Hadi did not grant Ibn Bistam's request to free Ali ibn al-Rabi', Ibn Bistam asked for the Qarmatian prisoners whom al-Hadi had taken. Al-Hadi released them and sent Ibn Bistam's envoy back with them.
 
 ## Detail
-Kitab ini menyatakan bahwa ketika al-Hadi tidak menerima permintaan Ibn Bastam untuk membebaskan Ali ibn al-Rabi', Ibn al-Bastam pergi menemui tawanan Qarmatia yang telah ditangkap al-Hadi. Al-Hadi membebaskan mereka dan mengirim utusan Ibn Bastam bersama mereka. Kitab ini tidak menyebutkan satu hari pun peristiwa ini; peristiwa itu terjadi pada tahun 294 H, sebelum peristiwa Dhu al-Hijjah berikutnya.
+The book says that when al-Hadi did not grant Ibn Bistam's request to free Ali ibn al-Rabi', Ibn Bistam turned to the Qarmatian prisoners whom al-Hadi had taken. Al-Hadi released them and sent Ibn Bistam's envoy back with them. The book gives no day for this episode; it falls in the year 294 AH, before the Dhu al-Hijja events that follow.

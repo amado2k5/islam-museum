@@ -1,12 +1,12 @@
 ---
 id: person/yusuf-ibn-adi
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yusuf-ibn-adi.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/yusuf-ibn-adi.md}
 ---
 ## Overview
-Yusuf ibn 'Adi ibn Zurayq ibn Ismail — juga dikenal sebagai Ibn 'Adi ibn al-Salt — imam yang dipercaya, pengapal Abu Ya'qub al-Taymi dari Kufa, prosesi Taymullah, dan saudara dari penghafal yang teliti Zakariya ibn 'Adi; ia menetap di Mesir dan menceritakan kisah di sana saat saudaranya tinggal di Baghdad, keduanya berasal dari Kufa. {cite:siyar-alam-nubala-ideas-house p.4275}
+Yusuf ibn 'Adi ibn Zurayq ibn Isma'il — also known as ibn 'Adi ibn al-Salt — the trustworthy imam, and hafiz Abu Ya'qub al-Taymi of Kufa, client of Taym Allah, brother of the precise hafiz Zakariyya ibn 'Adi; he settled in Egypt and recounted the memory there while his brother lived in Baghdad, both originally from Kufa. {cite:siyar-alam-nubala-ideas-house p.4275}
 
-## Guru dan Status
-Ia meninjau kutipan dari politeisme, termasuk Abu al-Ahwas, Amr ibn Abi al-Miqdam, Malik ibn Anas, Ubaydullah ibn Amr al-Raqi, Abd al-Rahman ibn Abi al-Zaynad, dan lainnya. Ia meninggal pada atau setelah tahun 230 H. {cite:siyar-alam-nubala-ideas-house p.4275-4276}
+## Teachers and status
+He recounted excerpts from Sharik, Abu al-Ahwas, 'Amr ibn Abi al-Miqdam, Malik ibn Anas, 'Ubaydallah ibn 'Amr al-Raqqi, 'Abd al-Rahman ibn Abi al-Zinad, and others. He died in 230 H or later. {cite:siyar-alam-nubala-ideas-house p.4275-4276}

@@ -2,16 +2,15 @@
 id: event/mundhir-qusdar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mundhir-qusdar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhouri menceritakan bahwa Ziad Ayn [[person/mundhir-ibn-al-jarud|Al-Mundhir bin Al-Jaroud Al-Abdi]], Konyah adalah ayah dari suku kesepuluh yang melintasi perbatasan India. Ia menyerang pecan dan Qiqan, dan Muslim menang serta mengambil rampasan. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri relates that Ziyad appointed [[person/mundhir-ibn-al-jarud|al-Mundhir ibn al-Jarud al-Abdi]], whose kunya was Abu al-Ash'ath, over the frontier of India. He raided al-Buqan and al-Qiqan, and the Muslims were victorious and took booty. {cite:futuh-buldan-maarif-1407}
 
-## jerami
-Al-Mundhir mengirim tim penyerang ke wilayah musuh dan menyerbu [[place/qusdar|jerami]] Mereka menangkap tahanan di sana. [[person/sinan-ibn-salama|Sinan bin Salama]] Dia pernah menyerbu tempat itu sebelumnya, tapi rakyatnya melanggar perjanjian mereka, dan Sinan meninggal di sana. {cite:futuh-buldan-maarif-1407}
+## Qusdar
+Al-Mundhir sent raiding parties into the enemy's lands, and conquered [[place/qusdar|Qusdar]] and took captives there. [[person/sinan-ibn-salama|Sinan ibn Salama]] had conquered it before him, but its people broke their covenant, and Sinan died there. {cite:futuh-buldan-maarif-1407}
 
-Sumber tersebut juga menyebutkan bahwa Ubayd Allah ibn Ziyad menunjuk Sinan ibn Salamah, dan bahwa Ibn Hari bertanggung jawab atas pembagian serangan. {cite:futuh-buldan-maarif-1407}
+The source also gives a report that Ubayd Allah ibn Ziyad appointed Sinan ibn Salama, and that Ibn Hurri was in charge of his raiding parties. {cite:futuh-buldan-maarif-1407}
 
-## Setelah itu
-Al-Baldhuri mengatakan bahwa orang-orang Baqan adalah Muslim pada zamannya, dan bahwa Imran ibn Musa al-Barmaki membangun sebuah kota di sana yang disebut Al-Bayda pada masa kekhalifahan al-Mu'tasim. {cite:futuh-buldan-maarif-1407}
+## Afterwards
+Al-Baladhuri says that the people of al-Buqan were Muslims in his time, and that Imran ibn Musa al-Barmaki built a city there called al-Bayda in the caliphate of al-Mu'tasim. {cite:futuh-buldan-maarif-1407}

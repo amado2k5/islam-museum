@@ -2,39 +2,38 @@
 id: person/hussein-bin-talal
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hussein-bin-talal.md}
+translators: []
 ---
-## Ringkasan
-Al-Hussein bin Talal (14 November 1935 – 7 Februari 1999) adalah raja ketiga Kerajaan Hasyemit Yordania, yang memerintah dari tahun 1952 hingga kematiannya. {cite:wikipedia-hussein-bin-talal-ar} {cite:wikipedia-hussein-bin-talal-en}
+## Summary
+Hussein bin Talal (14 November 1935 – 7 February 1999) was King of Jordan from 1952 until his death in 1999, the third king of the Hashemite Kingdom of Jordan. {cite:wikipedia-hussein-bin-talal-en} {cite:wikipedia-hussein-bin-talal-ar}
 
-Ia berasal dari keluarga Hasyemit dan dianggap sebagai salah satu generasi keempat puluh keturunan Nabi Muhammad melalui putrinya Fatimah dan suaminya Ali; keluarga Hasyemit memerintah Mekah selama lebih dari tujuh ratus tahun dan telah memerintah Yordania sejak 1921. {cite:wikipedia-hussein-bin-talal-en}
+A member of the Hashemite dynasty, he is regarded as a 40th-generation descendant of Muhammad through his daughter Fatimah and her husband Ali; the Hashemites ruled Mecca for over 700 years and have ruled Jordan since 1921. {cite:wikipedia-hussein-bin-talal-en}
 
-## Kehidupan Awal dan Pendidikan
-Al-Hussein lahir di Istana Raghadan di Amman pada 14 November 1935, sebagai putra sulung dari Putra Mahkota Talal bin Abdullah dan Zain Al Sharaf bint Jameel; pada saat itu, Talal adalah ahli waris ayahnya, Raja Abdullah I. {cite:wikipedia-hussein-bin-talal-en} {cite:wikipedia-hussein-bin-talal-ar}
+## Early life and education
+Hussein was born at Raghadan Palace in Amman on 14 November 1935, the eldest child of Crown Prince Talal bin Abdullah and Zein al-Sharaf bint Jamil. Talal was at that time the heir to his own father, King Abdullah I. {cite:wikipedia-hussein-bin-talal-en} {cite:wikipedia-hussein-bin-talal-ar}
 
-Ia memulai studinya di Amman di Islamic Scientific College dan menyelesaikan pendidikannya di luar negeri, dari sana ke Royal Military Academy Sandhurst di Inggris. {cite:wikipedia-hussein-bin-talal-ar} {cite:wikipedia-hussein-bin-talal-en}
+He began his schooling in Amman, at the Islamic Scientific College, and continued his education abroad, including at the Royal Military Academy Sandhurst in Britain. {cite:wikipedia-hussein-bin-talal-ar} {cite:wikipedia-hussein-bin-talal-en}
 
-## mengambil alih kekuasaan
-Setelah Talal berkuasa pada tahun 1951, Hussein diangkat menjadi Putra Mahkota; kemudian parlemen Yordania memberhentikan Talal setelah setahun karena sakitnya dan membentuk dewan wali hingga Hussein mencapai usia lanjut; ia mengambil alih kekuasaan pada 11 Agustus 1952, dan naik takhta pada usia tujuh belas tahun pada 2 Mei 1953. {cite:wikipedia-hussein-bin-talal-en} {cite:wikipedia-hussein-bin-talal-ar}
+## Accession
+After Talal became king in 1951, Hussein was named heir apparent. The Jordanian Parliament forced Talal to abdicate a year later on account of his illness, and a regency council was appointed until Hussein came of age. He acceded on 11 August 1952 and was enthroned at the age of seventeen on 2 May 1953. {cite:wikipedia-hussein-bin-talal-en} {cite:wikipedia-hussein-bin-talal-ar}
 
-## Putusan
-Hussein, seorang raja konstitusional, memulai pemerintahannya dengan mengizinkan pembentukan satu-satunya pemerintahan yang dipilih secara demokratis dalam sejarah Yordania pada tahun 1956, lalu memaksanya mengundurkan diri beberapa bulan kemudian, memberlakukan darurat militer, dan melarang partai politik. {cite:wikipedia-hussein-bin-talal-en}
+## Reign
+Hussein, a constitutional monarch, began his rule by allowing the formation of the only democratically elected government in Jordan's history in 1956, which he forced to resign a few months later, declaring martial law and banning political parties. {cite:wikipedia-hussein-bin-talal-en}
 
-Selama masa jabatannya, Yordania berperang dalam tiga perang dengan Israel, termasuk Perang Enam Hari pada tahun 1967, yang berakhir dengan Yordania kehilangan Tepi Barat; dan pada tahun 1970, militan Palestina diusir dari Yordania dalam peristiwa yang kemudian dikenal sebagai September Hitam. {cite:wikipedia-hussein-bin-talal-en}
+Under Hussein, Jordan fought three wars with Israel, including the 1967 Six-Day War, which ended in Jordan's loss of the West Bank. In 1970 he expelled Palestinian militants from Jordan in what became known as Black September. {cite:wikipedia-hussein-bin-talal-en}
 
-Hubungan hukum dan administratif Yordania dengan Tepi Barat terputus pada tahun 1988, setelah pengakuan internasional terhadap Organisasi Pembebasan Palestina sebagai satu-satunya perwakilan Palestina, kemudian hukum militer dicabut dan pemilihan umum diadakan lagi pada tahun 1989 ketika kerusuhan menyebar akibat kenaikan harga di Yordania selatan. {cite:wikipedia-hussein-bin-talal-en}
+He renounced Jordan's legal and administrative ties to the West Bank in 1988, after the Palestine Liberation Organization was recognized internationally as the sole representative of the Palestinians. He lifted martial law and reintroduced elections in 1989, when riots over price rises spread in southern Jordan. {cite:wikipedia-hussein-bin-talal-en}
 
-Pada Oktober 1998, saat menjalani perawatan di Amerika Serikat, ia menghadiri pembicaraan Wye Plantation atas undangan Presiden Clinton dan mendorong delegasi Israel dan Palestina untuk mengatasi berbagai hambatan. {cite:wikipedia-hussein-bin-talal-en}
+In October 1998, while under treatment in the United States, he attended the Wye Plantation talks at President Clinton's invitation and urged the Israeli and Palestinian delegations to overcome their obstacles. {cite:wikipedia-hussein-bin-talal-en}
 
-## Penyakit dan Kematian
-Pada Mei 1998, Al-Hussein, yang merupakan perokok berat, masuk ke Mayo Clinic; pada bulan Juli, dokter mendiagnosisnya dengan limfoma non-Hodgkin, dan ia menerima enam putaran kemoterapi selama lima bulan sementara saudaranya Hassan mengambil alih perwalian. {cite:wikipedia-hussein-bin-talal-en}
+## Illness and death
+In May 1998 Hussein, a heavy smoker, was admitted to the Mayo Clinic; in July doctors diagnosed non-Hodgkin lymphoma, and he received six courses of chemotherapy over five months while his brother Hassan acted as regent. {cite:wikipedia-hussein-bin-talal-en}
 
-Ia meninggal di Amman pada 7 Februari 1999, tiga hari setelah kembali ke Yordania, dan dimakamkan di Istana Raghadan. {cite:wikipedia-hussein-bin-talal-en} {cite:wikidata-hussein-bin-talal}
+He died in Amman on 7 February 1999, three days after returning to Jordan, and was buried at Raghadan Palace. {cite:wikipedia-hussein-bin-talal-en} {cite:wikidata-hussein-bin-talal}
 
 ## Personal life
-Husayn menikah empat kali dan memiliki sebelas putra, di antara mereka ia digantikan oleh Abdullah II. {cite:wikipedia-hussein-bin-talal-en}
+Hussein was married four times and fathered eleven children, among them his successor, Abdullah II. {cite:wikipedia-hussein-bin-talal-en}
 
-## Referensi
-- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

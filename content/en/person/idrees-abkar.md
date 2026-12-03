@@ -2,23 +2,22 @@
 id: person/idrees-abkar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/idrees-abkar.md}
+translators: []
 ---
-# Idris Abkar
+# Idrees Abkar
 
-## Ringkasan
-Idris Abkar (Idris bin Muhammad Abkar) adalah seorang pembaca Al-Qur'an Yaman yang memiliki kewarganegaraan Emirat, lahir di Jeddah, Kerajaan Arab Saudi, pada tahun 1395 H / 1975 M. Ia menghafal Al-Qur'an pada usia tujuh belas tahun, mengajar di beberapa masjid di Jeddah dan bagian lain Arab Saudi, dan saat ini menjabat sebagai Imam Masjid Sheikh Zayed di Uni Emirat Arab. Ia dikenal karena pembacaan dan lagu kebangsaan Islamnya. {cite:wikipedia-idrees-abkar-ar} {cite:wikidata-idrees-abkar}
+## Summary
+Idrees Abkar (Idrees bin Muhammad Abkar) is a Yemeni Qur'an reciter holding Emirati nationality, born in Jeddah, Saudi Arabia, in 1395 AH / 1975 CE. He memorised the Qur'an at seventeen, served as imam in a series of mosques in Jeddah and elsewhere in Saudi Arabia, and is currently imam of the Sheikh Zayed Mosque in the United Arab Emirates. He is known both for his recitation and for Islamic nasheed. {cite:wikipedia-idrees-abkar-ar} {cite:wikidata-idrees-abkar}
 
-## Kelahiran, didikan, dan pelestariannya
-Ia lahir di kota Jeddah pada tahun 1395 H / 1975 M. Ia mempelajari Al-Qur'an sejak kecil di Masjid Al-Tawhid dan tidak pernah melewati usia delapan tahun, kemudian bergabung dengan lingkaran hafalan pada usia tiga belas tahun di Masjid Al-Fatani dan menghafal Al-Quran pada usia tujuh belas tahun. Ia mulai memimpin shalat di masjid yang sama selama sekitar tiga tahun. {cite:wikipedia-idrees-abkar-ar}
+## Early life and memorisation
+He was born in Jeddah in 1395 AH / 1975 CE. He studied the Qur'an from a young age: he began at the Tawhid Mosque while not yet eight years old, joined the memorisation circles at the Fitani Mosque at thirteen, and completed memorising the Qur'an at seventeen. He then began leading the worshippers in prayer at the same mosque, which he continued for about three years. {cite:wikipedia-idrees-abkar-ar}
 
-## Guru-gurunya
-Ia belajar di bawah banyak guru dan sheikh, termasuk: Yusuf al-Ahmadi, Abdul Wahhab al-Dhahiri, Abdullah al-Qarni, Ouda al-Dhaheri, Adel al-Ahmadi, dan Hadi Saeed. Artikel tersebut juga menyebut Abdullah bin Jibreen di antara mereka yang dipengaruhi oleh mereka. {cite:wikipedia-idrees-abkar-ar}
+## His teachers
+The article lists among the teachers he studied under: Yusuf al-Ahmadi, Abd al-Wahhab al-Zahiri, Abdullah al-Qarni, Uda al-Zahiri, Adel al-Ahmadi and Hadi Said. It also names Abdullah ibn Jibreen among those who influenced him. {cite:wikipedia-idrees-abkar-ar}
 
-## Masjid yang Ia Pimpin
-Di antara masjid-masjid yang dipimpinnya adalah: Masjid Al-Fatani di Arab Saudi, Masjid Ibn Taymiyyah yang dikenal sebagai Masjid Al-Qahatiyan, Masjid Al-Tawhid di Yaman, Masjid Asid bin Hudayr, Masjid Ibn Qayyim Al-Jawziyah, Masjid Salim Al-Harbi, dan Masjid Bajaber di lingkungan Prince Fawaz, Jeddah. Saat ini ia menjabat sebagai Imam Masjid Sheikh Zayed di UEA. {cite:wikipedia-idrees-abkar-ar}
+## Mosques he has served
+Among the mosques at which he has served as imam, the article lists: the Fitani Mosque in Saudi Arabia; the Ibn Taymiyya Mosque, known as the Qahatin Mosque; the Tawhid Mosque in Yemen; the Usayd ibn Hudayr Mosque; the Ibn Qayyim al-Jawziyya Mosque; the Salim al-Harbi Mosque; and the Bajaber Mosque in the Prince Fawaz district of Jeddah. He is currently imam of the Sheikh Zayed Mosque in the United Arab Emirates. {cite:wikipedia-idrees-abkar-ar}
 
 ## Sources
-- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

@@ -2,21 +2,21 @@
 id: object/qita-kamkha
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/qita-kamkha.md}
+translators: ["Devin subagent (prose-gaps object-31), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-31)", model: "Devin", run: devin-object-31, source: "Textile Fragment, probably Istanbul, mid-16th century, silk lampas (kemha); Metropolitan Museum of Art 52.20.22; Met Open Access API" }
 ---
 ## Overview
-Sebuah karya tekstil berjudul "Fragmen Tekstil," terbuat dari sutra yang terbuat dari lampa yang disebut "kemha" (kemkha) dengan benang logam yang terpilih, kemungkinan berasal dari Istanbul di Turki, berasal dari pertengahan abad ke-16, yang disimpan di Museum Seni Metropolitan dengan nomor pelestarian 52.20.22 {cite:met-open-access}.
+A textile fragment titled "Textile Fragment", of silk lampas (kemha) weave with metal-wrapped thread, probably from Istanbul, Turkey, dated "mid-16th century", held in the Metropolitan Museum of Art under accession 52.20.22 {cite:met-open-access}.
 
 ## Description
-Metropolitan Register mencatat karya ini dengan judul "Fragmen Tekstil," yang dinamai "Fragmen tekstil," bagiannya "Seni Islam," klasifikasinya "Tekstil-Tenun," tanggalnya "pertengahan abad ke-16," dan nomor pelestarian "52.20.22" (tahun pelestarian 1952) {cite:met-open-access}.
+The Met record titles the piece "Textile Fragment", names it "Textile fragment", types its department "Islamic Art", its classification "Textiles-Woven", its date "mid-16th century", and accession "52.20.22" (accession year 1952) {cite:met-open-access}.
 
-Bidang geografi kota ini kemungkinan adalah Istanbul, negara Turki (Turki), dan bahannya adalah Sutra, benang yang dibungkus logam; lampas (kemha) (sutra dan benang yang dibungkus logam; lampas (kemha)), dan ukuran dimulai dengan Tekstil: H. 24 in (61 cm) (kain: tinggi 24 in (61 cm)) {cite:met-open-access}.
+The geography fields record city "probably Istanbul", country "Turkey"; the medium is "Silk, metal wrapped thread; lampas (kemha)"; and the dimensions begin "Textile: H. 24 in (61 cm)" {cite:met-open-access}.
 
-## Latar Belakang
-Baris kredit menyebutkan "Purchase, Joseph Pulitzer Bequest, 1952" (dibeli, surat wasiat Joseph Pulitzer, 1952); karya ini menjadi sorotan museum (isHighlight), diberi label "Palmettes, Tulips," dan dimiliki publik (isPublicDomain) {cite:met-open-access}.
+## Background
+The credit line reads "Purchase, Joseph Pulitzer Bequest, 1952"; the record is flagged isHighlight, its tags are "Palmettes, Tulips", and it is in the public domain {cite:met-open-access}.
 
 ## Curatorial notes
-- Sumber yang dapat dibaca: Metropolitan Open Record of the Block 451102 melalui API.
-- Tanggal museum, 'pertengahan abad ke-16,' sesuai dengan catatan data '1550~' (sekitar 1550); atribut produksi 'kemungkinan Istanbul' tetap tercatat sebagai probabilitas seperti yang dicatat oleh museum.
+- Source read: the Met open-access record for object 451102 via its API.
+- The museum date "mid-16th century" agrees with the repository's "1550~"; the "probably Istanbul" attribution is kept as the museum's stated possibility.

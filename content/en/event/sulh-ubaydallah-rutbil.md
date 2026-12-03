@@ -2,13 +2,12 @@
 id: event/sulh-ubaydallah-rutbil
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/sulh-ubaydallah-rutbil.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ziyad bin Abi Sufyan memberhentikan Al-Rabi' bin Ziyad Al-Harthi dan mengangkat [[person/ubaydallah-ibn-abi-bakra|Ubayd Allah ibn Abi Bakra]] Di Sistan. Itu adalah gua sampai Zaran, dan [[person/rutbil|Rotbel]] Ia mengirim surat kepadanya meminta perdamaian di tanahnya dan tanah Kabul sebagai imbalan satu juta dua ratus ribu. {cite:futuh-buldan-maarif-1407}
+Ziyad ibn Abi Sufyan removed al-Rabi ibn Ziyad al-Harithi and appointed [[person/ubaydallah-ibn-abi-bakra|Ubayd Allah ibn Abi Bakra]] over Sistan. He raided as far as Zaran, and [[person/rutbil|Rutbil]] sent to him asking for peace over his lands and those of Kabul for a million and two hundred thousand. {cite:futuh-buldan-maarif-1407}
 
-## Menyelesaikan perdamaian
-Ubayd Allah menerima dan Ratbil memintanya membayar dua ratus ribu, yang dilakukannya, dan perdamaian dicapai dengan satu juta dirham. Kemudian Ubayd Allah pergi kepada Ziyad dan memberitahunyakan, dan Ziyad menegaskan perdamaian. Ubayd Allah kembali ke Sistan dan tinggal di sana hingga kematian Ziyad. {cite:futuh-buldan-maarif-1407}
+## Completing the peace
+Ubayd Allah accepted, and Rutbil asked him to remit two hundred thousand, which he did, so the peace was concluded at a million dirhams. Ubayd Allah then went to Ziyad and informed him, and Ziyad confirmed the peace. Ubayd Allah returned to Sistan and stayed there until Ziyad died. {cite:futuh-buldan-maarif-1407}
 
-Sejarah membutuhkan sumber kedua.
+The date needs a second source.

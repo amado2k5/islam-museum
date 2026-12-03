@@ -2,11 +2,10 @@
 id: group/miknasa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/miknasa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Meknassa adalah cabang dari Zanata, salah satu suku Berber. Ibn Khaldun mengatakan mereka adalah nomaden di tanah Melia, Karsaf, Gilmasa, dan Al-Habt. {cite:tarikh-ibn-khaldun-ibar}
+Miknasa is a branch of the Zanata, one of the Berber tribes. Ibn Khaldun says that they were nomads in the lands of Mulayya, Kirsif, Sijilmasa and al-Habt. {cite:tarikh-ibn-khaldun-ibar}
 
-## Dalam Ibn Khaldun
-Di antara mereka, penduduk Sijilmasa menyatakan ajaran Safari kepada Kharijit pada awal Islam dan mendirikan kota Sijilmasa pada tahun 140 H. Mereka memiliki dua negara, Banu Al-Wasl dan Banu Abi Al-Afiya, raja Tzul dan Fez. Kepemimpinan mereka kemudian terpecah selama konflik Maghreb, hingga otoritas Magharwa atas mereka meningkat, diikuti oleh negara Murabidi. {cite:tarikh-ibn-khaldun-ibar}
+## In Ibn Khaldun
+The people of Sijilmasa from among them professed at the beginning of Islam the Safriyya doctrine of the Kharijites, and founded the city of Sijilmasa in the year 140 AH. They had two states, the Banu Wasul and the Banu Abi al-Afiya, kings of Tasul and Fez. Then their leadership was divided during the strife of the Maghrib, until the power of the Maghrawa grew over them, and then the Almoravid state came. {cite:tarikh-ibn-khaldun-ibar}

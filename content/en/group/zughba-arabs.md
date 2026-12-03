@@ -2,15 +2,14 @@
 id: group/zughba-arabs
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/zughba-arabs.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Fluff adalah cabang dari [[group/banu-hilal|Bani Hilal]] Ibn Amir. Ibn Khaldun mengatakan bahwa tanah air mereka berada di tanah Zanta, dan mereka berada di antara banyak bangsa. {cite:tarikh-ibn-khaldun-ibar}
+Zughba is a branch of [[group/banu-hilal|Banu Hilal]] ibn Amir. Ibn Khaldun says that their homelands were in the lands of Zanata, and that they were a great many people. {cite:tarikh-ibn-khaldun-ibar}
 
-## Sejarah mereka
-Wilayah Zab dan Bikra, bahkan wilayah Tlemcen, berada di bawah kekuasaan mereka. Perang dan konfrontasi panjang terjadi antara mereka dan Banu Ya'al, pangeran Tlemcen. {cite:tarikh-ibn-khaldun-ibar}
+## Their history
+The districts of al-Zab, Biskra and what lies between them up to the regions of Tlemcen came under their rule. There were wars and long encounters between them and Banu Ya'la, the emirs of Tlemcen. {cite:tarikh-ibn-khaldun-ibar}
 
-Ibn Khaldun mengatakan bahwa sebagian besar pemimpin Arab dalam konflik Maghreb Tengah muncul dari antara mereka sendiri pada masa Banu Abd al-Wad dan Banu al-Marin. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun says that most of the Arab commanders in the strife of the central Maghrib came out from among them, in the time of the Banu Abd al-Wad and the Banu Marin. {cite:tarikh-ibn-khaldun-ibar}
 
-Sumber kedua diperlukan: tanggal, dan sumber lain selain Ibn Khaldun.
+A second source is needed: the dates, and a second source other than Ibn Khaldun.

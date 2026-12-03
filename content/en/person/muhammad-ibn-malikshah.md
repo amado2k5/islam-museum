@@ -2,12 +2,11 @@
 id: person/muhammad-ibn-malikshah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-malikshah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Sultan Muhammad ibn Malikshah, yang bergelar Ghiyath al-Dunya wal-Din. Al-Suyuti mengatakan ia memberontak melawan saudaranya Sultan Barkiyarq dan mengalahkannya; khalifah mengepungnya, dan khotbah disampaikan atas namanya di Baghdad. Pertempuran pun terjadi di antara mereka, dan perdamaian tercapai pada tahun 497 H. {cite:tarikh-khulafa-minhaj-1434 p. 657-661}
+Sultan Muhammad ibn Malikshah, whose title was Ghiyath al-Dunya wa al-Din. Al-Suyuti says that he rose against his brother Sultan Barkiyaruq and was victorious over him; the caliph invested him, and the khutba was given in his name in Baghdad. Battles took place between them, and then peace was made in 497 AH. {cite:tarikh-khulafa-minhaj-1434 p. 657-661}
 
-## Dinasti
-Ketika Barkiyaruq meninggal pada tahun 498 H, ia memberontak melawan putranya yang masih muda, menyatukan firman di sekitarnya, dan kembali ke Isfahan sebagai sultan. Ia merebut benteng al-Battiniyah di Isfahan pada tahun 500 H, dan pada tahun 501 H, ia menaikkan pajak dan sumbangan di Baghdad. Ia meninggal pada tahun 511 H, dan putranya Mahmud diangkat pada usia empat belas tahun di usia 14 H. {cite:tarikh-khulafa-minhaj-1434 p. 657-661}
+## His sultanate
+When Barkiyaruq died in 498 AH, he rose against his young son, and the word was united around him, and he returned to Isfahan as sultan. He took the fortress of the Batiniyya in Isfahan in 500 AH, and in 501 AH he lifted the taxes and dues in Baghdad. He died in 511 AH, and his son Mahmud was set up, aged fourteen. {cite:tarikh-khulafa-minhaj-1434 p. 657-661}

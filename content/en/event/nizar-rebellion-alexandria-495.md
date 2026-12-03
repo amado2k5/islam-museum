@@ -2,11 +2,10 @@
 id: event/nizar-rebellion-alexandria-495
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/nizar-rebellion-alexandria-495.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada masa Khalifah al-Musta'li Billah, saudaranya Nizar, yang mengikuti gerakan Nizari melalui Benteng Alamut, melarikan diri dan memasuki Alexandria {cite:shadharat-dhahab p. 402}.
+## Summary
+In the days of the caliph al-Musta'li bi-llah, his brother Nizar, to whom the Nizari movement is traced through the fortress of Alamut, fled and entered Alexandria {cite:shadharat-dhahab p. 402}.
 
-## Revolusi dan penekanannya
-Rakyat Madinah bersumpah setia kepadanya, didukung oleh hakimnya Ibn Ammar dan gubernur Aftakin. Al-Afdal ibn Badr al-Jamali menyerang mereka, sehingga Aftakin keluar melawannya dan mengalahkannya. Al-Afdal menyerang lagi, menang, dan kembali ke Kairo bersama Aftakin dan Nizar. Aftakin dieksekusi, dipenjara hidup-hidup, dan meninggal dunia {cite:shadharat-dhahab p. 402}.
+## The revolt and its suppression
+The city's people pledged allegiance to him, and its judge Ibn Ammar and its governor Aftakin supported him. Al-Afdal ibn Badr al-Jamali attacked them, and Aftakin came out to fight him and defeated him. Al-Afdal then attacked a second time, won, and returned to Cairo with Aftakin and Nizar. Aftakin was put to death, and Nizar was walled up alive and died {cite:shadharat-dhahab p. 402}.

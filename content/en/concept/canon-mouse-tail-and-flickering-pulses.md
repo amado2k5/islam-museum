@@ -2,14 +2,13 @@
 id: concept/canon-mouse-tail-and-flickering-pulses
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-mouse-tail-and-flickering-pulses.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Sina mengidentifikasi denyut ekor tikus dan denyut berkilau, yaitu dua denyut yang bagiannya tidak sama dengan peningkatan dan penurunan {cite:canon-ibn-sina-print-v1 p.173}.
+## Summary
+Ibn Sina defines the mouse-tail pulse and the flickering pulse, two pulses that grade the unevenness of their parts through decrease and increase {cite:canon-ibn-sina-print-v1 p.173}.
 
-## denyut ekor tikus
-Denyut ekor tikus tidak merata di bagian-bagiannya, dari menurun ke meningkat dan dari peningkatan ke penurunan. Denyut dapat melewati beberapa denyut, atau melalui satu pulsa di beberapa bagian atau di satu bagian. Ketidakstabilan terbesar berkaitan dengan ukuran, meskipun bisa juga disebabkan oleh lambat dan kecepatan, kekuatan dan kelemahan {cite:canon-ibn-sina-print-v1 p.173}.
+## The mouse-tail pulse
+The mouse-tail pulse grades the unevenness of its parts from decrease to increase and from increase to decrease. It may run over many beats, or within one beat over many parts or in one part. Its most proper unevenness concerns size, though it may also be by slowness and speed, strength and weakness {cite:canon-ibn-sina-print-v1 p.173}.
 
-## denyut menari
-Denyut yang bersifat intermiten dimulai dari titik rendah dan naik ke titik yang meningkat, lalu berbalik hingga mencapai titik pertama penurunan, menjadi seperti dua ekor tikus yang terhubung di ujung yang lebih besar {cite:canon-ibn-sina-print-v1 p.173}.
+## The flickering pulse
+The flickering pulse starts from a low and rises to a limit in increase, then reverses in order until it reaches the first limit of decrease, so that it is like two mouse tails joined at the larger end {cite:canon-ibn-sina-print-v1 p.173}.

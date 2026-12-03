@@ -2,28 +2,31 @@
 id: person/noor-inayat-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/noor-inayat-khan.md}
+translators: []
 ---
 
-# Noor al-Nisa Inayat Khan
+# Noor Inayat Khan
 
-## Ringkasan
+## Summary
 
-Noor al-Nisa Inayat Khan (1 Januari 1914 – 13 September 1944) adalah seorang putri Muslim India, lahir di Rusia, yang ikut serta dalam perlawanan melawan Nazi selama Perang Dunia II dan merupakan agen dari Organisasi Operasi Khusus Inggris.{cite:wikipedia-noor-inayat-khan-ar}
+Noor-un-Nisa Inayat Khan (1 January 1914 – 13 September 1944), also known as Nora Baker and by her SOE codename Madeleine, was a British-Indian agent of the Special Operations Executive in the Second World War, the first female wireless operator sent from Britain into occupied France.{cite:wikipedia-noor-inayat-khan-en} The Arabic article introduces her as an Indian Muslim princess who resisted the Nazis.{cite:wikipedia-noor-inayat-khan-ar}
 
-## Masa kecilnya
+## Early life
 
-Dia lahir di Moskow dan merupakan putra sulung dari Inayat Khan, seorang musisi dan guru Sufi, serta istrinya yang berasal dari Amerika, Amina Begum, anak keempat.{cite:wikipedia-noor-inayat-khan-en} Keluarganya meninggalkan Rusia menuju Inggris pada tahun 1914, lalu menetap pada tahun 1920 di Soirsen dekat Paris; setelah kematian ayahnya pada tahun 1927, ia mengambil tanggung jawab atas saudara-saudaranya pada usia tiga belas tahun dan belajar psikologi anak di Sorbonne serta musik di Institut Paris.{cite:wikipedia-noor-inayat-khan-en} Ia memulai karier sastranya dengan menulis puisi dan cerita anak-anak dalam bahasa Inggris dan Prancis, dan bukunya 'Twenty Jataka Tales' diterbitkan di London pada tahun 1939.{cite:wikipedia-noor-inayat-khan-en}
+She was born in Moscow, the eldest of four children of Inayat Khan, the musician and teacher of Sufism, and his American wife Ameena Begum.{cite:wikipedia-noor-inayat-khan-en} The family left Russia for Britain in 1914 and moved in 1920 to Suresnes near Paris; after her father's death in 1927, the thirteen-year-old Noor helped care for her younger siblings, studied child psychology at the Sorbonne and music at the Paris Conservatory.{cite:wikipedia-noor-inayat-khan-en}
 
-## Pengabdiannya dan Kematian
+## Writer
 
-Keluarga ini melarikan diri dari Prancis pada Juni 1940 sebelum invasi Jerman ke Inggris.{cite:wikipedia-noor-inayat-khan-en} Ia bergabung dengan Women's Auxiliary Air Force dan berlatih sebagai operator radio, lalu direkrut ke Special Operations Organization dan dikirim ke Prancis yang diduduki, menjadi operator radio pertama yang dikirim dalam misi tersebut. Ia ditangkap setelah dikhianati dan disiksa selama sepuluh bulan tanpa mengungkapkan rahasia misinya.{cite:wikipedia-noor-inayat-khan-en}{cite:wikipedia-noor-inayat-khan-ar} Ia dieksekusi dengan regu tembak pada 13 September 1944 di kamp Dachau.{cite:wikipedia-noor-inayat-khan-ar}
+As a young woman she published poetry and children's stories in English and French and contributed to children's magazines and French radio; her book Twenty Jataka Tales, retelling Buddhist Jataka stories, was published in London in 1939.{cite:wikipedia-noor-inayat-khan-en}
 
-## Penghargaan
+## War service and death
 
-Setelah kematiannya, ia dianugerahi George Cross di Inggris dan Cross of War di Prancis, dan Inggris mendirikan patung untuknya di Gordon Square di pusat London, sementara Prancis mendirikan dua monumen.{cite:wikipedia-noor-inayat-khan-ar}
+The family fled France in June 1940 ahead of the German conquest, reaching Falmouth by sea.{cite:wikipedia-noor-inayat-khan-en} She joined the Women's Auxiliary Air Force in November 1940 and trained as a wireless operator, was recruited by the SOE's F Section, and was sent into occupied France, where she was betrayed and captured.{cite:wikipedia-noor-inayat-khan-en} She was executed at Dachau concentration camp on 13 September 1944.{cite:wikipedia-noor-inayat-khan-en}{cite:wikipedia-noor-inayat-khan-ar}
 
-## Referensi
+## Honours
 
-{{cite:wikipedia-noor-inayat-khan-ar}} {{cite:wikipedia-noor-inayat-khan-en}} {{cite:wikipedia-noor-inayat-khan-ur}} {{cite:wikidata-noor-inayat-khan}}
+She was posthumously awarded the George Cross and the French Croix de Guerre.{cite:wikipedia-noor-inayat-khan-en} A memorial to her stands in Gordon Square, London; the Urdu article notes that it was the first memorial in England to a Muslim woman.{cite:wikipedia-noor-inayat-khan-ur}
+
+## References
+
+{{cite:wikipedia-noor-inayat-khan-en}} {{cite:wikipedia-noor-inayat-khan-ar}} {{cite:wikipedia-noor-inayat-khan-ur}} {{cite:wikidata-noor-inayat-khan}}

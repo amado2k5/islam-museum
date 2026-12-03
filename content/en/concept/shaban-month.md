@@ -2,17 +2,16 @@
 id: concept/shaban-month
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/shaban-month.md}
+translators: []
 ---
-## Definisi
-Sha'ban adalah bulan kedelapan, dinamai menurut suku-suku yang menyebar dalam serangan setelah Rajab atau karena perpecahan antara Rajab dan Ramadan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Definition
+Sha'ban is the eighth month, named for the tribes dispersing to their raids after Rajab, or for branching between Rajab and Ramadan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## Ini puasa
-Nabi berpuasa berkali-kali dalam Sha'ban, sampai-sampai dikatakan ia tidak memutus puasa; itu adalah bulan di mana tindakan dibangkitkan, dan ia menyukai puasa ketika tindakannya ditinggikan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Its fasting
+The Prophet fasted so much of Sha'ban that it was said he did not break fast; it is the month in which deeds are raised, and he liked to be fasting when his deeds were raised. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## Tengah malam
-Laporan menceritakan keutamaan menghafal malam pertengahan Sha'ban dan pengampunan Tuhan kepada hamba-Nya di dalamnya, kecuali bagi para politeis dan kebencian; para sarjana berbeda pendapat dalam tingkatnya, ada yang kuat dan ada yang lemah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## The middle night
+Reports tell of the merit of keeping the night of mid-Sha'ban and of God's pardon of His servants in it, save the idolater and the rancorous; scholars disputed its grade, some strengthening it and others weakening it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## Akhir Hidupnya
-Dilarang untuk mengecualikan Ramadan dari puasa sehari atau dua hari lebih awal, kecuali bagi mereka yang kebiasaan puasa sebelum puasa, dan puasa pada hari keraguan tidak disukai oleh banyak ahli hukum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Its end
+It is forbidden to anticipate Ramadan by fasting a day or two before it, except for one whose habit of fasting preceded, and fasting the day of doubt is disliked by many jurists. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

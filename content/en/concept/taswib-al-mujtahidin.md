@@ -2,23 +2,23 @@
 id: concept/taswib-al-mujtahidin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/taswib-al-mujtahidin.md}
+translators: []
+provenance: { generated_by: "Claude Code (OCR-harvest worker D)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "badai-sanai-ilmiyya-v1 p. 74; translated from the Arabic page" }
 ---
-## Ringkasan
+## Summary
 
-Masalah koreksi dan kesalahan adalah salah satu masalah [[concept/ijtihad|Ijtihad]] Dalam prinsip yurisprudensi: Jika dua ahli hukum berjuang dalam suatu hal dan berbeda, apakah mereka benar, atau satu benar dan yang lain salah? Hal ini disebutkan dalam biografi [[person/ala-al-din-al-kasani|Al-Kasani]] yang merupakan pengantar dari «[[work/badai-al-sanai|Mahakarya kerajinan]]». {cite:badai-sanai-ilmiyya-v1 p.74}
+The question of taswib and takhti'a belongs to [[concept/ijtihad|ijtihad]] in legal theory: when two mujtahids reason on a question and differ, are both right, or is one right and the other mistaken? It comes up in the life of [[person/ala-al-din-al-kasani|al-Kasani]] in the introduction to the edition of [[work/badai-al-sanai|Bada'i' al-Sana'i']]. {cite:badai-sanai-ilmiyya-v1 p.74}
 
-## Perdebatan yang diceritakan oleh para penyelidik
+## The debate as the editors relate it
 
-Para peneliti menceritakan bahwa Al-Kasani berdebat dengan seorang ahli hukum di tanah Romawi mengenai hal ini. Sang ahli hukum berkata: Apa yang disampaikan dari Abu Hanifa adalah bahwa setiap ahli hukum benar. Al-Kasani berkata: Tidak, sebaliknya, pandangan yang benar dari Abu Hanifa adalah bahwa para ahli hukum benar dan keliru, dan kebenaran ada ke satu arah. Inilah yang dikatakan oleh Mu'tazil; dan sebuah diskusi terjadi di antara mereka yang berakhir dengan Al-Kasani menentang sang ahli hukum, itulah sebabnya ia mengirim utusan ke Aleppo. {cite:badai-sanai-ilmiyya-v1 p.74} {cite:badai-sanai-ilmiyya-v1 p.75}
+The editors relate that al-Kasani debated this question with a jurist in the land of Rum; the jurist said the report from Abu Hanifa is that every mujtahid is right; al-Kasani said: no, the sound report from Abu Hanifa is that of two mujtahids one is right and one mistaken, and the truth lies on one side, and what you say is the Mu'tazila's doctrine; words passed between them and ended with al-Kasani raising his whip at the jurist, which led to his being sent as an envoy to Aleppo. {cite:badai-sanai-ilmiyya-v1 p.74} {cite:badai-sanai-ilmiyya-v1 p.75}
 
 :::perspectives
-- **Ahl al-Sunnah, Hanafi: Al-Kasani**: Satu mujtahid benar dan yang lain salah, dan kebenaran ada ke satu arah, dan ini adalah pandangan yang benar dari Abu Hanifa menurutnya. {cite:badai-sanai-ilmiyya-v1 p.74}
-- **Ahl al-Sunnah, Hanafiyyah: Ahli hukum yang memperdebatkannya (tanpa nama)**: Dinawayatkan dari Abu Hanifa bahwa setiap ahli hukum benar. {cite:badai-sanai-ilmiyya-v1 p.74}
-- **Pernyataan Mu'tazilits dari buku mereka: Belum ditransmisikan (needs_source)**: Al-Kasani mengaitkan koreksi tersebut kepada Mu'tazil; baik pernyataan mereka maupun presentasi rinci para ulama Usul mengenai masalah ini tidak disampaikan di sini.
+- **Sunni, Hanafi: al-Kasani**: one of the two mujtahids is right and the other mistaken, the truth lying on one side; for him this is the sound report from Abu Hanifa. {cite:badai-sanai-ilmiyya-v1 p.74}
+- **Sunni, Hanafi: the jurist he debated (unnamed)**: the report from Abu Hanifa is that every mujtahid is right. {cite:badai-sanai-ilmiyya-v1 p.74}
+- **The Mu'tazili view from their own books: not yet sourced (needs_source)**: al-Kasani ascribed the view that all are right to the Mu'tazila; their view and the legal theorists' detailed treatment are not given here.
 :::
 
-## Apa yang tidak disebutkan di sini
+## Not covered here
 
-Pendahuluan ini hanya didasarkan pada laporan debat; diskusi mengenai isu ini di antara para ulama Sunni dan lainnya ditambahkan dari buku-buku Usul.
+This entry rests only on the report of the debate; the treatment of the question by Sunni and other legal theorists is to be added from books of usul.

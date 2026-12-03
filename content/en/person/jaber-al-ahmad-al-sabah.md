@@ -2,34 +2,33 @@
 id: person/jaber-al-ahmad-al-sabah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jaber-al-ahmad-al-sabah.md}
+translators: []
 ---
 
 # Jaber Al-Ahmad Al-Sabah
 
-Jaber Al-Ahmad Al-Jaber Al-Sabah (29 Juni 1926 – 15 Januari 2006) adalah Emir Kuwait ke-13 dari 31 Desember 1977 hingga kematiannya, dan Emir ketiga negara tersebut sejak kemerdekaannya. Masa pemerintahannya mencakup dekade-dekade ledakan minyak, upaya pembunuhan, dan pendudukan Irak dari tahun 1990 hingga 1991.{cite:source/wikipedia-jaber-al-ahmad-al-sabah-ar}
+Jaber Al-Ahmad Al-Jaber Al-Sabah (29 June 1926 – 15 January 2006) was the thirteenth Emir of Kuwait, reigning from 31 December 1977 until his death, and the third Emir of the country since its independence. His reign covered Kuwait's oil-boom decades, an assassination attempt, and the Iraqi occupation of 1990–1991.{cite:source/wikipedia-jaber-al-ahmad-al-sabah-en}
 
-## Masa kecil dan pendidikannya
+## Early life and education
 
-Ia lahir di Kuwait City dan merupakan putra ketiga dari Ahmed Al-Jaber Al-Sabah. Ia belajar di Al-Mubarakiya, Al-Ahmadiyah, dan Eastern Schools, kemudian menerima pelajaran privat dalam bahasa Inggris, Arab, agama, dan ilmu pengetahuan.{cite:source/wikipedia-jaber-al-ahmad-al-sabah-ar}{cite:source/wikidata-jaber-al-ahmad-al-sabah}
+He was born at Kuwait City, the third son of Ahmad Al-Jaber Al-Sabah. He was educated at the Al-Mubarakiya, Al-Ahmediya and Al-Sharqiya schools and then privately tutored in English, Arabic, religion and the sciences.{cite:source/wikipedia-jaber-al-ahmad-al-sabah-en}{cite:source/wikidata-jaber-al-ahmad-al-sabah}
 
-## Posisinya di hadapan emirat
+## Offices before the emirate
 
-Ia masuk pemerintahan sebagai Menteri Keuangan dan Ekonomi dari tahun 1962 hingga 1965, kemudian menjadi Perdana Menteri dari 30 November 1965 hingga 8 Februari 1978, posisi yang kemudian ia naik tahta pada akhir tahun 1977.{cite:source/wikipedia-jaber-al-ahmad-al-sabah-ar}
+He entered government in finance, serving as minister of finance and economy from 1962 to 1965, and then as prime minister from 30 November 1965 to 8 February 1978, the office from which he succeeded to the throne at the end of 1977.{cite:source/wikipedia-jaber-al-ahmad-al-sabah-en}
 
-## Eranya: Serangan, pendudukan, dan pembebasan
+## Reign: attack, occupation and liberation
 
-Pada tahun 1985, ia selamat dari serangan yang menargetkan konvoinya selama kampanye pengeboman yang dihadapi Kuwait pada tahun-tahun tersebut. Pada 2 Agustus 1990, Irak menginvasi negara itu, dan Jaber serta pemerintahnya mundur dalam hitungan jam ke Arab Saudi, menyebabkan negara itu mengasingkan diri selama pendudukan, sementara saudaranya Fahd Al-Ahmad tewas di Istana Dasman. Kuwait dibebaskan pada Februari 1991, dan Jaber kembali pada Maret 1991 ke negara yang sedang memulai rekonstruksi.{cite:source/wikipedia-jaber-al-ahmad-al-sabah-ar}{cite:source/wikipedia-jaber-al-ahmad-al-sabah-en}
+In 1985 he survived an attack on his motorcade, part of the bombing campaign Kuwait faced in those years. On 2 August 1990 Iraq invaded; within hours Jaber and his government had withdrawn to Saudi Arabia and ran the country from exile through the occupation, while his brother Fahad Al-Ahmed was killed at Dasman Palace. Kuwait was liberated in February 1991, and Jaber returned in March 1991 to a country beginning reconstruction.{cite:source/wikipedia-jaber-al-ahmad-al-sabah-en}{cite:source/wikipedia-jaber-al-ahmad-al-sabah-ar}
 
-## Dalam afiliasi agamanya
+## On his religious affiliation
 
-Kolom agama dibaca dalam infobox artikel berbahasa Inggris sebagai "Sunni Islam," sementara artikel Arab dan Urdu tidak menyebutkan agamanya, dan elemennya di Wikidata sama sekali tidak memiliki nilai keagamaan. Tidak ada apa pun dalam isi dari ketiga artikel yang menunjukkan afiliasi pribadinya. Log data dalam entri ini menampilkan sertifikat lengkap dan menjelaskan mengapa sekolahnya tidak diklasifikasikan di sini: satu entri dalam infobox bukan dua sumber independen.{cite:source/wikipedia-jaber-al-ahmad-al-sabah-ar}{cite:source/wikipedia-jaber-al-ahmad-al-sabah-en}{cite:source/wikipedia-jaber-al-ahmad-al-sabah-ur}{cite:source/wikidata-jaber-al-ahmad-al-sabah}
+The English article's infobox gives his religion as Sunni Islam; the Arabic and Urdu articles make no statement of his religion, and his Wikidata item carries no religion value at all. No text in any of the three articles states his personal affiliation. This entry's data record sets out the attestation in full and explains why his school is not classified here: a single infobox value is not two independent sources.{cite:source/wikipedia-jaber-al-ahmad-al-sabah-en}{cite:source/wikipedia-jaber-al-ahmad-al-sabah-ar}{cite:source/wikipedia-jaber-al-ahmad-al-sabah-ur}{cite:source/wikidata-jaber-al-ahmad-al-sabah}
 
-## Kematian dan Suksesinya
+## Death and succession
 
-Ia meninggal di Kota Kuwait pada 15 Januari 2006, dan dimakamkan di Pemakaman Sulaybikhat. Ia digantikan oleh Putra Mahkota Saad Al-Abdullah, yang turun tahta beberapa hari kemudian karena alasan kesehatan, dan Sabah Al-Ahmad Al-Jaber Al-Sabah — saudara tirinya dan mantan Perdana Menteri — menjadi Amir.{cite:source/wikipedia-jaber-al-ahmad-al-sabah-ar}
+He died at Kuwait City on 15 January 2006 and was buried at Sulaibikhat Cemetery. Crown Prince Saad Al-Abdullah succeeded him but abdicated within days on health grounds, and Sabah Al-Ahmad Al-Jaber Al-Sabah — Jaber's half-brother and his former prime minister — became Emir.{cite:source/wikipedia-jaber-al-ahmad-al-sabah-en}
 
 ## Sources
 
-Fakta-fakta entitas yang tercantum dalam entri ini didasarkan pada sumber yang tercantum dalam log datanya: artikel Wikipedia berbahasa Inggris, Arab, dan Urdu tentang Jaber Al-Ahmad Al-Sabah, masing-masing dibaca dalam ulasan rekaman, dan elemen Wikidata tersendiri. Di sini, Wikipedia hanya menggunakan fakta entitas, bukan teks sama sekali.
+The dated entity facts in this entry rest on the sources cited in the data record for this person: the English, Arabic and Urdu Wikipedia articles on Jaber Al-Ahmad Al-Sabah, each read at a recorded revision, and his Wikidata item. Wikipedia is used here as a source for entity facts only, never for prose.

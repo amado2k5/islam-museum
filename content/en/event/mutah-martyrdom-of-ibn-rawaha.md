@@ -1,14 +1,14 @@
 ---
 id: event/mutah-martyrdom-of-ibn-rawaha
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mutah-martyrdom-of-ibn-rawaha.md}
+source_lang: ur
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-en-2026-12-01, source: content/ur/event/mutah-martyrdom-of-ibn-rawaha.md}
 ---
-## Ringkasan
-Jafar [[event/battle-of-mutah|Kematian]] Ketika aku menjadi martir, [[person/abd-allah-ibn-rawaha|Abdullah bin Rawaha]] Ia membawa bendera tetapi ragu untuk ikut bertarung. Ia menegur dirinya sendiri dalam sebuah bait puisi lalu jatuh. {cite:ibn-hisham-saqqa}
+## Synopsis
+Jab Jafar [[event/battle-of-mutah|death]] When I was martyred, [[person/abd-allah-ibn-rawaha|Abdullah bin Rawaha]] He held the flag but felt hesitant to jump into the fight. He reproached himself in a poetic verse and then came down. {cite:ibn-hisham-saqqa}
 
-Sepupu mereka memberi mereka sepotong daging, dan mereka memakannya sekali. Kemudian mereka mendengar keributan di antara orang-orang, jadi mereka meninggalkannya, maju ke depan, dan menjadi martir selama pertempuran. {cite:ibn-hisham-saqqa}
+Their cousin gave them a piece of meat, so they bit into it once. Then they heard an uproar among the people, so they abandoned it, moved forward, and were martyred while fighting. {cite:ibn-hisham-saqqa}
 
-## Mimpi
-Ibn Hisham menceritakan bahwa Nabi Muhammad melihat dalam mimpi bahwa takhtanya di Surga agak jauh dari takhta Zayd dan Ja'far, karena mereka ragu sejenak lalu melangkah maju. {cite:ibn-hisham-saqqa}
+## Dream
+Ibn Hisham narrates that the Prophet Muhammad saw in a dream that his throne in Paradise was slightly removed from the thrones of Zaid and Ja'far, because they hesitated for a short while, then moved forward. {cite:ibn-hisham-saqqa}

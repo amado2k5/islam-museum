@@ -1,12 +1,12 @@
 ---
 id: concept/zij-sabi-sighting-tubes-for-measuring-diameters
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-sighting-tubes-for-measuring-diameters.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-sighting-tubes-for-measuring-diameters.md}
 ---
-## Tabung dan lengan bidik
-Untuk menentukan ukuran salah satu diameter ini, lengan bidik dibuat dari dua tabung melengkung yang ditempatkan berhadapan. Lubang yang paling dekat dengan mata kecil, dan bukaan di ujung badan cukup besar untuk menampung seluruh cakram tubuh. Matahari kemudian diukur dengan lengan kedua dengan cara yang sama, dan kedua bukaan tersebut dibandingkan, dengan pengukuran dilakukan di satu lokasi di cakrawala. {cite:zij-sabi-nallino-byblion pp.189-190}
+## The two tubes and the sight arm
+To determine the size of one of these diameters, a sighting arm is made from two curved tubes placed opposite each other. The hole closest to the eye is small, and the hole at the end of the body is large enough to accommodate the entire disc of the body. The Sun is then measured with a second arm in the same way, and the two holes are compared, with the measurement taken at a single location on the horizon. {cite:zij-sabi-nallino-byblion pp.189-190}
 
-## titik acuan
-Teks menentukan pengukuran pada satu titik di cakrawala, karena perbedaan yang terlihat bervariasi tergantung lokasi. {cite:zij-sabi-nallino-byblion p.190}
+## A point of reference
+The text sets the measurement at a single point on the horizon, since the apparent difference varies with the location. {cite:zij-sabi-nallino-byblion p.190}

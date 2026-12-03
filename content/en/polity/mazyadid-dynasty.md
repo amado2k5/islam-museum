@@ -2,17 +2,16 @@
 id: polity/mazyadid-dynasty
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/mazyadid-dynasty.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Negara Mazid, dari Banu Mazad dari Banu Asad, para raja Hilla di Irak. Wilayah mereka membentang dari Baghdad ke Basra ke Najd. {cite:tarikh-ibn-khaldun-ibar p.1078-1086}
+The Mazyadid state, of the Banu Mazyad of the Banu Asad, kings of al-Hilla in Iraq. Their domain ran from Baghdad to Basra to Najd. {cite:tarikh-ibn-khaldun-ibar p.1078-1086}
 
-## Pahlawan Bintang
-Yang tertua di antara mereka adalah Abu al-Hasan Ali ibn Muziyad, yang merebut wilayah Al-Dubaisi. Selama hidupnya, pemerintahan berpindah ke putranya Dubis, Nur al-Dawla. {cite:tarikh-ibn-khaldun-ibar p.1078-1086}
+## Leading men
+Their senior was Abu al-Hasan Ali ibn Mazyad, who seized the Dubaysi district. In his lifetime the rule passed to his son Dubays Nur al-Dawla. {cite:tarikh-ibn-khaldun-ibar p.1078-1086}
 
-## Tinggi
-Negara ini mencapai puncaknya pada masa pemerintahan cucunya Sadaqah ibn Mansur, yang membangun Hillah dan mengambil gelar Raja Arab. Ia tewas dalam perang melawan Sultan Muhammad ibn Malik Shah pada tahun 501 H, dan hubungan mereka berakhir setelah putra-putranya. {cite:tarikh-ibn-khaldun-ibar p.1078-1086}
+## The height
+The state reached its height under his grandson Sadaqa ibn Mansur, who built al-Hilla and took the title King of the Arabs. He was killed in his war with Sultan Muhammad ibn Malik Shah in 501 AH, and their affair died out after his sons. {cite:tarikh-ibn-khaldun-ibar p.1078-1086}
 
-## Apa yang tidak disebutkan di sini
-Data tidak memberikan tanggal mulai; sumber kedua diperlukan.
+## Not covered here
+The data give no start date; a second source is needed.

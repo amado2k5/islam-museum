@@ -2,16 +2,15 @@
 id: work/talkhis-al-mustadrak
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/talkhis-al-mustadrak.md}
+translators: []
 ---
-## Ringkasan
-"Talkhis al-Mustadrak," sebuah komposisi singkat [[person/al-dhahabi|Emas]] (wafat 748 AH) untuk buku [[work/al-mustadrak-ala-al-sahihayn|"Al-Mustadrak 'ala al-Sahihayn"]] oleh Al-Hakim, dan penerbit edisi Hyderabad menggambarkannya sebagai 'memperingatkannya tentang keringanan dan koreksi.' {cite:mustadrak-nizamiyya-1341-v3 p. 2}
+## Overview
+*Talkhis al-Mustadrak* is the abridgement that [[person/al-dhahabi|al-Dhahabi]] (d. 748 AH) made of al-Hakim's [[work/al-mustadrak-ala-al-sahihayn|*al-Mustadrak 'ala al-Sahihayn*]]. The publishers of the Hyderabad edition say that in it he "drew attention to [al-Hakim's] laxity and his authentications". {cite:mustadrak-nizamiyya-1341-v3 p. 2}
 
-## Dijamin
-Al-Dhahabi menyampaikan hadits dengan ringkasan rantai transmisinya, kemudian mengikuti keputusan penguasa baik setuju maupun tidak; di antara komentarnya yang disampaikan oleh Muqbil al-Wadi'i adalah keputusannya atas hadis Anas dengan lantang mengucapkan Basmala di belakang Nabi dan keempat khalifah sebagai sesuatu yang dibuat-buat, serta hadis "Aku adalah kota pengetahuan" sebagai salah satu kebohongan, dan pernyataannya dalam narator yang disahkan oleh al-Hakim: Al-Hakim sendiri mengatakan dalam sejarahnya bahwa dia adalah pembohong. {cite:mustadrak-haramayn-1997-v1 p. 18-20}
+## Contents
+Al-Dhahabi gives each hadith with a shortened chain and then agrees or disagrees with al-Hakim's verdict. Among the comments Muqbil al-Wadi'i quotes are his verdict that Anas's hadith of the Prophet and the four caliphs reciting the basmala aloud is fabricated, that "I am the city of knowledge" is among the false reports, and his remark about a narrator al-Hakim authenticated that al-Hakim himself had called him a liar in his history. {cite:mustadrak-haramayn-1997-v1 p. 18-20}
 
-Al-Dhahabi memperkirakan sekitar sepertiga Mustadrak memenuhi kriteria salah satu dari dua Syekh tersebut, dan ia mendedikasikan bagian untuk hadits yang dianggapnya palsu, serta menggambarkan Mustadrak sebagai "kitab berguna yang telah saya ringkas." {cite:mustadrak-haramayn-1997-v1 p. 9}
+Al-Dhahabi estimated that about a third of the *Mustadrak* meets the condition of the two masters or one of them, devoted a separate booklet to the hadiths he judged fabricated, and still called the *Mustadrak* "a useful book, which I have abridged". {cite:mustadrak-haramayn-1997-v1 p. 9}
 
-## Karakteristik dan batasannya
-Ringkasan tersebut dicetak di catatan kaki Mustadrak di Systematic Encyclopedia Press di Hyderabad, dengan judul Volume Tiga, pada tahun 1341 H. {cite:mustadrak-nizamiyya-1341-v3 p. 2} Anotasi Al-Dhahabi dalam edisi Dar Al-Haramain terbukti ditandai dengan kata "Al-Dhahabi." {cite:mustadrak-haramayn-1997-v1 p. 38} Al-Wadi'i percaya bahwa ini tidak menggantikan suplemen karena Al-Dhahabi menghilangkan beberapa rantai transmisi, jadi mungkin penyebabnya terletak pada rantai yang dihilangkan. {cite:mustadrak-haramayn-1997-v1 p. 37}
+## Editions and limits
+The *Talkhis* was printed beneath the *Mustadrak* at the Nizamiyya press in Hyderabad, with 1341 AH on the title page of volume 3. {cite:mustadrak-nizamiyya-1341-v3 p. 2} The Dar al-Haramayn edition reproduces al-Dhahabi's comments, each marked with the word "al-Dhahabi". {cite:mustadrak-haramayn-1997-v1 p. 38} Al-Wadi'i holds that it cannot replace the *Mustadrak*, because al-Dhahabi drops part of the chain and the defect may lie in what he dropped. {cite:mustadrak-haramayn-1997-v1 p. 37}

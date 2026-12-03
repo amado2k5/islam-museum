@@ -2,36 +2,35 @@
 id: person/muhammad-yusuf-kandhlawi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-yusuf-kandhlawi.md}
+translators: []
 ---
 
-# Mohamed Youssef Al-Kandhlawi
+# Muhammad Yusuf Kandhlawi
 
-## Ringkasan
+## Summary
 
-Muhammad Yusuf Al-Kandhlawi (20 Maret 1917 – 2 April 1965) adalah seorang ulama India, putra Muhammad Ilyas Al-Kandhlawi, pendiri Tablighi Jamaat, dan penerusnya sebagai Emir kedua kelompok tersebut.{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}{cite:wikipedia-muhammad-yusuf-kandhlawi-ur} Ia menulis "The Life of the Companions" dalam tiga jilid dan "Amani al-Ahbar fi Sharh Ma'ani al-Athar" dalam empat jilid.{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}
+Muhammad Yusuf Kandhlawi (20 March 1917 – 2 April 1965) was an Indian scholar, the son of Muhammad Ilyas Kandhlawi, founder of the Tablighi Jamaat, and his successor as the Jamaat's second amir.{cite:wikipedia-muhammad-yusuf-kandhlawi-en}{cite:wikipedia-muhammad-yusuf-kandhlawi-ur} He wrote Hayat al-Sahaba in three volumes and Amani al-Ahbar fi Sharh Ma'ani al-Athar in four.{cite:wikipedia-muhammad-yusuf-kandhlawi-en}
 
-## Masa kecil dan pendidikannya
+## Early life and education
 
-Ia lahir di Kandhla pada 25 Jumada al-Awwal 1335 H, yang bertepatan dengan 20 Maret 1917, dan pada saat itu ayahnya adalah seorang guru ilmu pengetahuan di Saharanpur.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur} Ia menghafal Al-Qur'an pada usia sepuluh tahun di bawah bimbingan pengapal Imam Khan Al-Miwati, dan Sayyid Ahmad Faizabadi mengirimkan gelar kehormatan dari Madinah sebagai penghormatan atas hafalannya.{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}{cite:wikipedia-muhammad-yusuf-kandhlawi-ur} Ia mempelajari buku fiksi hingga 'Kanz al-Daqa'iq' di bawah bimbingan Hafiz Maqbool Hassan al-Kankouhi, kemudian bergabung dengan Mazhir Uloom, di mana ia mempelajari 'Al-Hidayah' dan hadis otentik di bawah gurunya, termasuk Muhammad Zakariya al-Kandhlawi, yang belajar di bawah bimbingan 'Sunan Abi Dawood' dan lulus pada tahun 1936 pada usia dua puluh tahun.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}{cite:wikipedia-muhammad-yusuf-kandhlawi-ar} Pada tahun 1935, ia menikahi putri sulung Muhammad Zakaria Al-Kandhlawi.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}
+He was born at Kandhla on 25 Jumada al-awwal 1335 AH (20 March 1917), while his father was teaching at Mazahir Uloom Saharanpur.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur} He memorised the Qur'an at ten under Hafiz Imam Khan Mewati, and Syed Ahmad Faizabadi, elder brother of Hussain Ahmad Madani, sent him an honorary degree from Medina marking the memorisation.{cite:wikipedia-muhammad-yusuf-kandhlawi-en}{cite:wikipedia-muhammad-yusuf-kandhlawi-ur} He read the fiqh books up to Kanz al-Daqa'iq under Hafiz Maqbul Hasan Gangohi, then entered Mazahir Uloom, where he read the hadith collections under its teachers — among them Muhammad Zakariya Kandhlawi, under whom he read Sunan Abi Dawud — and graduated in 1936 (1355 AH) at twenty.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}{cite:wikipedia-muhammad-yusuf-kandhlawi-en} In 1935 he married Muhammad Zakariya Kandhlawi's eldest daughter.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}
 
-## Emirat Grup Tabligh miliknya
+## Amir of the Tablighi Jamaat
 
-Setelah ayahnya meninggal pada tahun 1944, ia menjadi emir kedua Kelompok Tabligh dan mendirikan sistem formasi, tur, dan pasokan keluar yang terkenal. Pekerjaannya menyebar ke seluruh dunia di markas emirnya, dan tur eksternal dimulai dari Masjid Nabi.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}{cite:wikipedia-muhammad-yusuf-kandhlawi-en} Ia adalah orator berpengaruh yang pidatonya dihadiri oleh banyak non-Muslim di Nizamuddin Center, Delhi.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}
+After his father's death in 1944 he became the Jamaat's second amir; the Urdu biography credits him with devising the Jamaat's working system of tours and set periods of travel, and in his time the movement's preaching journeys abroad began from the Prophet's Mosque in Medina.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur} His addresses at the Nizamuddin centre in Delhi drew large audiences, including many Hindus.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}
 
-## Karya-karyanya
+## Works
 
-Di antara karya-karyanya adalah "Kehidupan Para Rekan" dalam tiga jilid dalam bahasa Arab, "Aspirasi Para Juru Tulis dalam Menjelaskan Makna Tradisi" dalam empat jilid, dan "Hadis Terpilih" dalam bahasa Urdu dan Arab.{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}{cite:wikipedia-muhammad-yusuf-kandhlawi-en}
+His books include Hayat al-Sahaba (The Companions' Way of Life), three volumes in Arabic; Amani al-Ahbar fi Sharh Ma'ani al-Athar, a four-volume annotation of al-Tahawi's work; and Muntakhab Ahadith in Urdu and Arabic.{cite:wikipedia-muhammad-yusuf-kandhlawi-en}{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}
 
-## Kematiannya
+## Death
 
-Ia melakukan perjalanan ke Pakistan, menghadiri pertemuan di Lahore, dibawa ke rumah sakit, dan meninggal di Lahore pada 29 Dhu al-Qi'dah 1384 H, yang bertepatan dengan 2 April 1965, pada usia 48 tahun.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}{cite:wikipedia-muhammad-yusuf-kandhlawi-ar} Di Delhi, Muhammad Zakariya Kandhlawi berdoa untuknya, menghadiri pemakamannya, dan ia dimakamkan di samping makam ayahnya, Muhammad Ilyas Kandhlawi.{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}{cite:wikipedia-muhammad-yusuf-kandhlawi-en}
+He fell ill during a gathering at Lahore on a preaching journey to Pakistan and died there on 29 Dhu al-Qa'da 1384 AH (2 April 1965), aged 48.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}{cite:wikipedia-muhammad-yusuf-kandhlawi-en} His funeral prayer at Delhi, led by Muhammad Zakariya Kandhlawi, was attended by at least two hundred thousand mourners, and he was buried next to his father's grave.{cite:wikipedia-muhammad-yusuf-kandhlawi-en}{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}
 
-## Catatan tentang doktrin
+## A note on his school
 
-Ketiga artikel Wikipedia tersebut tidak menyebutkan aliran pemikirannya dalam teksnya; bidang gerakan Sunnah, Hanafiyya, dan Deobandi muncul di kotak info artikel bahasa Inggris dan Urdu, yang merupakan data terorganisir bukan kesaksian teks, dan klasifikasi ensiklopedia tidak dianggap sebagai kesaksian, sehingga doktrinnya tetap tidak diklasifikasikan dalam catatannya, meskipun kedua bacaan tersebut tetap tercatat dalam catatan sekolah tersebut.{cite:wikipedia-muhammad-yusuf-kandhlawi-en}{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}{cite:wikidata-muhammad-yusuf-kandhlawi}
+None of the three Wikipedia articles names a school for him in its prose; the Sunni, Hanafi and Deobandi-movement values appear in the English and Urdu articles' infoboxes, which are structured fields rather than text attestations, and category filings do not attest, so his record leaves the school unclassified with the readings preserved in its faith note.{cite:wikipedia-muhammad-yusuf-kandhlawi-en}{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}{cite:wikidata-muhammad-yusuf-kandhlawi}
 
-## Referensi
+## References
 
-{{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-en}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}} {{cite:wikidata-muhammad-yusuf-kandhlawi}}
+{{cite:wikipedia-muhammad-yusuf-kandhlawi-en}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}} {{cite:wikidata-muhammad-yusuf-kandhlawi}}

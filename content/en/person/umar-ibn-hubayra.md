@@ -2,14 +2,13 @@
 id: person/umar-ibn-hubayra
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umar-ibn-hubayra.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Umar ibn Hubayrah al-Fazari, penguasa Irak mendukung Yazid ibn Abd al-Malik {cite:muruj-al-dhahab p.190}.
+Umar ibn Hubayra al-Fazari, governor of Iraq for Yazid ibn Abd al-Malik {cite:muruj-al-dhahab p.190}.
 
-## Di Al-Masoudi
-Pada tahun 103 H, ia dipanggil [[person/al-hasan-al-basri|Al-Hassan Al-Basri]], al-Sha'bi dan Ibn Sirin. Al-Mas'udi menceritakan bahwa Ibn Sirin dan al-Sha'bi berbicara dengan hati-hati, dan al-Hasan, dengan karunianya, memerintahkannya untuk takut kepada Tuhan. Kemudian ia memberikan mereka semua hadiah dan mengurangi karunia al-Hasan {cite:muruj-al-dhahab p.190}.
+## In al-Mas'udi
+In the year 103 AH he sent for [[person/al-hasan-al-basri|al-Hasan al-Basri]], al-Sha'bi and Ibn Sirin. al-Mas'udi reports that Ibn Sirin and al-Sha'bi spoke words with an element of caution, and that al-Hasan admonished him and ordered him to fear God. Then he gave them all gifts, and he reduced al-Hasan's gift {cite:muruj-al-dhahab p.190}.
 
-## Di Baldhouri dan Al-Passibi
-Al-Balduri menyebutkan Jembatan Kufa yang dibangun selama masa pemerintahannya. Buku Al-Salibi menyebutkan bahwa ia ditugaskan memimpin Jazira pada tahun 100 H dan melancarkan serangan terhadap Bizantium dari pihak Armenia. Ia kemudian menunjuk Irak dan Khorasan, kemudian [[person/hisham-ibn-abd-al-malik|Hisham]] Ia dipecat dan dipenjara. Ia melarikan diri dan mencari perlindungan dari Maslama ibn Abd al-Malik, dan meninggal sekitar tahun 107 H {cite:salabi-umayyad-state-2020 p.386} {cite:salabi-umayyad-state-2020 p.435}.
+## In al-Baladhuri and al-Salabi
+al-Baladhuri mentions the bridge of Kufa that was built in his governorship. al-Salabi's book reports that he was given charge of al-Jazira in the year 100 AH, and raided the Byzantines from the side of Armenia. Then he was appointed over Iraq and Khurasan, and then [[person/hisham-ibn-abd-al-malik|Hisham]] dismissed him and imprisoned him. He fled and sought the protection of Maslama ibn Abd al-Malik, and died around 107 AH {cite:salabi-umayyad-state-2020 p.386} {cite:salabi-umayyad-state-2020 p.435}.

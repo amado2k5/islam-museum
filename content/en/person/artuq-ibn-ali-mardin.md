@@ -2,8 +2,7 @@
 id: person/artuq-ibn-ali-mardin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/artuq-ibn-ali-mardin.md}
+translators: [ai]
 ---
 ## Overview
-Artaq ibn Ali, penguasa Mardin al-Artuqi (dibunuh 636 H); ia memerintah Mardin selama sekitar tiga puluh tahun dan umumnya adil serta religius; para pelayannya membunuhnya dengan konsesi dari putranya, dan setelahnya, putranya Najm al-Din Ghazi mengambil alih {cite:shadharat-dhahab p. 188}.
+Artuq b. 'Ali, the Artuqid lord of Mardin (killed 636); he held Mardin some thirty-five years and was, on the whole, just and religious; his ghilman murdered him in league with his grandson, and his son Najm al-Din Ghazi succeeded {cite:shadharat-dhahab p. 188}.

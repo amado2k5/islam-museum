@@ -2,14 +2,13 @@
 id: person/al-samawal-ibn-adiya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-samawal-ibn-adiya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Samawil ibn al-Adliya adalah peribahasa di kalangan masyarakat pra-Islam yang menekankan iman. "Al-Sadiq al-Khamtum" berkata kepada Mubarakfouri bahwa perjanjian itu adalah agama yang mereka anut, sehingga mereka mengejek pembunuhan putra-putra mereka dan penghancuran rumah mereka. Cerita [[person/hani-ibn-masud|Hani bin Masoud Al-Shaibani]], Samawel bin Al-Adiya dan [[person/hajib-ibn-zurara|Hajib bin Zurara al-Tamimi]] Cukup untuk tahu ini. {cite:mubarakpuri-raheeq p.47} lihat [[concept/jahili-virtues|Kebajikan orang-orang yang tidak tahu]].
+Al-Samawal ibn Adiya is a proverb among the people of the Jahiliyya for keeping faith. Al-Mubarakfuri's "Al-Rahiq al-Makhtum" says that covenant was for them a debt they held fast to, and for it they made light of killing their children and ruining their homes. The story of [[person/hani-ibn-masud|Hani ibn Mas'ud al-Shaybani]], al-Samawal ibn Adiya and [[person/hajib-ibn-zurara|Hajib ibn Zurara al-Tamimi]] is enough to know this. {cite:mubarakpuri-raheeq p.47} See [[concept/jahili-virtues|the virtues of the people of the Jahiliyya]].
 
-## Apa yang tidak ditampilkan di sini
-Al-Rahiq hanya menyebutkan secara singkat kisah Al-Samoul, perisai Amru al-Qais, dan pembunuhan putranya di depan matanya. Kisah-kisahnya dalam Al-Mas'udi termasuk dalam data catatan ini.
+## What is not set out here
+Al-Rahiq mentions only briefly the story of al-Samawal and the armour of Imru' al-Qays and the killing of his son before his eyes. His accounts in al-Mas'udi are in the data of this entry.
 
 ## For young visitors
-Samawel adalah pria yang secara metaforis memuji karena mempertahankan imannya. Cerita mengatakan bahwa dia lebih memilih membunuh putranya daripada mengkhianati kepercayaan yang dia miliki.
+Al-Samawal is a man proverbially praised for keeping faith. The story says he preferred that his son be killed rather than betray a trust he held.

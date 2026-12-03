@@ -2,18 +2,17 @@
 id: event/hisham-taghlibi-sind
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/hisham-taghlibi-sind.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Khalifah [[person/al-mansur|Al, Mansur]] Spesifik [[person/hisham-ibn-amr-al-taghlibi|Hisham bin Amr Al-Taghlabi]] Di dokumen. {cite:futuh-buldan-maarif-1407}
+The caliph [[person/al-mansur|al-Mansur]] appointed [[person/hisham-ibn-amr-al-taghlibi|Hisham ibn Amr al-Taghlibi]] over Sind. {cite:futuh-buldan-maarif-1407}
 
-## Apa yang disebutkan Al-Baldhouri
-Al-Baldhuri mengatakan Hisham membuka tempat yang tertutup, mengirim Amr ibn Jamal dengan kapal perang ke Narnand, menaklukkan Qashir, menangkap banyak tawanan dan budak, dan menaklukkan Multan. Di Qandabil, ada sekelompok Taghlibi Arab, yang mengusir mereka dari sana. Kemudian ia membawa sebuah kapal ke [[place/qandahar|Kandahar]] Ia menyerbu tempat itu, merobohkan kuil patung di sana, dan membangun masjid di tempatnya. {cite:futuh-buldan-maarif-1407}
+## What al-Baladhuri reports
+Al-Baladhuri says that Hisham opened what had been closed, sent Amr ibn Jumal in warships to Narand, opened Qashir and took many captives and slaves, and conquered Multan. In Qandabil there was a group of Arab Taghlibis, whom he expelled from it. Then he came by ship to [[place/qandahar|Qandahar]], conquered it, demolished the idol temple there and built a mosque in its place. {cite:futuh-buldan-maarif-1407}
 
-Disebutkan juga bahwa tanah itu berkembang pesat selama pemerintahannya, dan orang-orang memohon berkah melalui dirinya. {cite:futuh-buldan-maarif-1407}
+He also reports that the land prospered in his governorship, and people sought blessing through him. {cite:futuh-buldan-maarif-1407}
 
-## Para penguasa setelahnya
-Setelah itu, perbatasan Sindh dikendalikan. [[person/umar-ibn-hafs-hazarmard|Umar bin Hafs Hezarmard]], jadi [[person/dawud-ibn-yazid-ibn-hatim|Dawood bin Yazid bin Hatim]]. {cite:futuh-buldan-maarif-1407}
+## The governors after him
+After him the frontier of Sind was held by [[person/umar-ibn-hafs-hazarmard|Umar ibn Hafs Hazarmard]], then [[person/dawud-ibn-yazid-ibn-hatim|Dawud ibn Yazid ibn Hatim]]. {cite:futuh-buldan-maarif-1407}
 
-Tanggal tidak disebutkan dalam data: sumber tambahan diperlukan.
+The date is not given in the data: an additional source is needed.

@@ -2,14 +2,13 @@
 id: person/fatik-al-munis
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fatik-al-munis.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Abu Shuja'ah Sang Penakluk, yang dijuluki Al-Mayun, adalah seorang Bizantium dari keluarga Ikhshidi. Ibn al-Imad menyebutkan bahwa ia adalah anak laki-laki Bizantium yang membawa seorang pemuda bersama saudaranya dari tanah Romawi dekat benteng Dhu al-Qalla, dan bahwa ia belajar kaligrafi di Palestina. Ia dijual kepada seorang wanita di Ramla, yang membebaskannya. {cite:shadharat-dhahab p.14-15}
+Abu Shuja Fatik, called al-Maymun, a Byzantine of the Ikhshidid household. Ibn al-Imad reports that he was a Byzantine boy taken young, together with his brother, from the lands of Rum near the fortress of Dhu al-Kala, and that he learned the script in Palestine. He was sold to a lady in Ramla, who then freed him. {cite:shadharat-dhahab p.14-15}
 
-## Dalam pelayanan Al-Ikhshid
-Sumber menggambarkannya sebagai sosok yang murah hati, ambisius, dan pemberani, itulah sebabnya ia disebut Al-Maimun. Ia melayani Al-Ikhshid bersama Kafur. Ketika Al-Ikhshid meninggal dan Kafur mengambil alih pelayanan putranya, Fatiq tidak ingin tinggal di Mesir agar tidak bergabung dengan Kafur. Ia mengambil Fayoum dan tanahnya sebagai Iqta. {cite:shadharat-dhahab p.14-15}
+## In the service of al-Ikhshid
+The source describes him as generous of spirit, of high ambition and brave, and for that reason he was called al-Maymun. He was in the service of al-Ikhshid together with Kafur. When al-Ikhshid died and Kafur took over the service of his son, Fatik disliked remaining in Egypt so as not to ride in Kafur's service. He took al-Fayyum and its territories as an iqta'. {cite:shadharat-dhahab p.14-15}
 
-Ia meninggal di Mesir pada Shawwal tahun 355 H, menurut Ibn al-Imad. Al-Mutanabbi menulis sebuah puisi dalam eleginya. {cite:shadharat-dhahab p.15}
+He died in Egypt in Shawwal 355 AH, according to Ibn al-Imad. Al-Mutanabbi composed a poem in his elegy. {cite:shadharat-dhahab p.15}

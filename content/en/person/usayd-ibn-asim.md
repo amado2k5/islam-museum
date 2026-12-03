@@ -2,15 +2,15 @@
 id: person/usayd-ibn-asim
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/usayd-ibn-asim.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b97, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/394" }
 ---
-## Ringkasan
-Abu al-Husayn Asid ibn Asim ibn Muhammad, bersama saudaranya Muhammad ibn Ali, termasuk di antara mereka yang mengikuti jejak sahabat Sufyan al-Thawri dalam pengetahuan, ibadah, dan karakter mulia. Biografi dirinya [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesepuluh "[[work/hilyat-al-awliya|Ornamen para santo]]» (Terjemahan cetak 675) pada halaman 394, seri 676. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/394}
+## Summary
+Abu al-Husayn Usayd ibn Asim ibn Muhammad; he and his brother Muhammad ibn Ali followed the path of the companions of Sufyan al-Thawri in knowledge, worship and noble conduct. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 675, sequence 676, on page 394. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/394}
 
-## Doa dan tanggapan mereka
-Orang-orang akan segera memohon saat kekhawatiran dan penyakit datang, menemukan jawaban tepat waktu. Mereka datang dari negeri dan wilayah jauh, meminta mereka berdoa di sekitar dan melihat jawabannya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/394}
+## Their prayers and the answer
+When care and sickness came down, people turned to their prayers and found an answer at once; they came to them from distant lands and asked for their prayers in their troubles, and saw the answer. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/394}
 
-## Novel-novelnya
-Cerita ini diceritakan dari Al-Husayn ibn Hafs dari Sufyan dari Yunus ibn Ubayd dari Shu'ayb dari Anas sebuah laporan tentang pembebasan Safiyyah dan pemberiannya mas kawin, dan dari Isma'il ibn Umar dari Qays ibn Hammar al-Dahli (nama dalam scan tidak jelas) dari Atiyah dari Abu Sa'id sebuah laporan bahwa tidak ada agama bagi mereka yang mengutuk kecuali Kitab Allah atau ketaatan kepada mereka yang membangkang Allah. Kata-kata dalam laporan-laporan ini tidak disampaikan di sini. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/394}
+## Their reports
+He narrates through Husayn ibn Hafs, from Sufyan, from Yunus ibn Ubayd, from Shu'ayb, from Anas, a report about freeing Safiyya and making her freedom her dowry. He also narrates from Ismail ibn Umar, from Qays ibn Hammar al-Dhuhli (the name is unclear in the scan), from Atiyya, from Abu Sa'id a report that there is no religion for one who follows what is not the Book of God, or who obeys one who disobeys God. The wording is not given here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/394}

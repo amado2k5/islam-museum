@@ -2,14 +2,13 @@
 id: person/ash-ab-al-tami
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ash-ab-al-tami.md}
+translators: []
 ---
-## Ringkasan
-Ash'ab al-Tami', yang bernama Shu'ayb ibn Jubayr; seorang mantan yang kesetiaannya kepada Utsman berbeda menurut pendapat: bagi Utsman, Abdullah ibn al-Zubayr, Sa'id ibn al-As, atau Fatimah bint al-Husayn; ia adalah paman dari pihak ibu al-Asma'i, hidup panjang, hidup pada masa Utsman, dan mempelajari Al-Qur'an serta pertapa. {cite:wafayat-ayan}
+## Summary
+Ash'ab the Greedy — his name Shu'ayb b. Jubayr; a mawla whose clientage is disputed: to 'Uthman, or 'Abdallah b. al-Zubayr, or Sa'id b. al-'As, or Fatima bt. al-Husayn. He was al-Asma'i's uncle, lived a very long life reaching 'Uthman's era, recited the Qur'an and practised devotion. {cite:wafayat-ayan}
 
-## Novel dan Kelangkaannya
-Ia menceritakan dari Abdullah ibn Ja'far, al-Qasim ibn Muhammad, Salim ibn Abdullah, dan Ikrimah; ia juga memiliki cerita lucu tentang semangatnya dan anekdot di Madinah. Ia biasa bernyanyi dan memiliki suara yang diceritakan tentang dirinya. {cite:wafayat-ayan}
+## His transmission and tales
+He transmitted from 'Abdallah b. Ja'far, al-Qasim b. Muhammad, Salim b. 'Abdallah and 'Ikrima; he has delightful tales of his greed and witticisms at Medina, and he sang — songs were related of him. {cite:wafayat-ayan}
 
-## Ensiklopedia Islam: Orang-Orang Lucu
-Ash'ab, yang dijuluki 'yang serakah,' adalah seorang humoris sipil yang sering mengunjungi keturunan empat khalifah pertama dan berkembang dalam profesinya pada awal abad kedua H (abad ke-8 M). Dikatakan bahwa ia tetap hidup hingga tahun 154 H (771 M). Ada banyak informasi sejarah tentang dirinya, meskipun banyak mitos yang tercampur, karena mereka memberikan gambaran tentang kehidupan seorang musisi profesional pada era Umayyah. Anekdot yang dikaitkan dengannya berkaitan dengan politik, agama, dan kehidupan kelas menengah. Kisah-kisah langka tentang kelas menengah adalah yang terakhir dalam perkembangan sejarah legenda Ash'ab, tetapi mereka menikmati popularitas terbesar sejak era Abbasiyah awal. Di antara anekdot terkenalnya adalah tiruan satir dari keabsurdan para narator: ia mengatakan mendengar Ikrimah menceritakan bahwa Nabi menyebutkan dua sifat dari orang mukmin sejati. Ketika ditanya tentang mereka, ia berkata: Ikrimah lupa salah satunya, dan saya lupa yang lain. Yang paling terkenal adalah kisah Ash'ab, orang serakah yang menyingkirkan anak-anak yang merepotkan dengan mengatakan bahwa hadiah gratis dibagikan ke suatu tempat, lalu mengejar mereka karena ia pikir kabar itu mungkin benar. {cite:encyclopaedia-of-islam-2 vol. 1 p. 739}
+## Encyclopaedia of Islam: Ash'ab the comedian
+Ash'ab, nicknamed "the Greedy", was a Medinese comedian who moved in the circles of the grandchildren of the first four caliphs and flourished in his profession in the early years of the eighth/beginning of the second century. He is said to have survived until 154 AH (771). The historical information about him is plentiful, though much of it is legendary, and it allows a glimpse of the life of a professional entertainer in the Umayyad period. The jokes connected with his name concern politics, religion and middle-class life; the middle-class jokes came last in the chronological development of the Ash'ab legend, but since early 'Abbasid times they have enjoyed the greatest popularity. A famous parody of the hadith transmitters has him say that he heard 'Ikrima report that the Prophet named two qualities of the true believer, and when asked which they were, replied that 'Ikrima had forgotten one and he had forgotten the other. Even more famous is the story of greedy Ash'ab, who tries to rid himself of annoying children by saying that free gifts are being distributed somewhere, and then runs after them because he thinks the story might be true. {cite:encyclopaedia-of-islam-2 vol. 1 p. 739}

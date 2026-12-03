@@ -2,17 +2,16 @@
 id: person/bihz-ibn-asad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bihz-ibn-asad.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Al-Dhahabi menggambarkan Bayhz bin Asad Al-'Ami Al-Basri sebagai imam, pengapal, dan dapat dipercaya; ia adalah saudara Mu'alla bin Al-Asad {cite:siyar-alam-nubala-ideas-house ص1248}. Tanda cetak dengan pengantar menunjukkan bahwa penulis enam buku merekam pidatonya {cite:siyar-alam-nubala-ideas-house ص1248}.
+Bihz ibn Asad al-Ammi al-Basri, Abu al-Aswad, is described by al-Dhahabi as the imam, the memoriser and the trustworthy; he was the brother of Mu'alla ibn Asad {cite:siyar-alam-nubala-ideas-house ص1248}. The sign printed with his entry shows that the compilers of the six books recorded his hadith {cite:siyar-alam-nubala-ideas-house ص1248}.
 
 ## Teachers and students
-Narator dari Shuba, Yazid ibn Ibrahim al-Tastari, Abu Bakr al-Nashali, dan lainnya; Ahmad ibn Hanbal, Muhammad ibn Bashshar, Ahmad ibn Sinan al-Qattan, Abd al-Rahman ibn Bishr, Abdullah ibn Hashim al-Tusi, dan lainnya yang menceritakan darinya {cite:siyar-alam-nubala-ideas-house ص1248}.
+He narrated from Shu'ba, Yazid ibn Ibrahim al-Tustari, Abu Bakr al-Nahshali and others; Ahmad ibn Hanbal, Muhammad ibn Bashshar, Ahmad ibn Sinan al-Qattan, Abd al-Rahman ibn Bishr, Abd Allah ibn Hashim al-Tusi and others narrated from him {cite:siyar-alam-nubala-ideas-house ص1248}.
 
-## Apa yang dikatakan para kritikus
-Al-Dahabi mencatat bahwa lebih dari satu kritikus menggambarkannya sebagai dapat dipercaya {cite:siyar-alam-nubala-ideas-house ص1248}. Abd al-Rahman ibn Bishr mengatakan bahwa ia belum pernah melihat orang yang lebih baik daripada guncangan {cite:siyar-alam-nubala-ideas-house ص1248}.
+## What the critics said
+Al-Dhahabi records that more than one critic called him trustworthy {cite:siyar-alam-nubala-ideas-house ص1248}. Abd al-Rahman ibn Bishr said he had never seen a better man than Bihz {cite:siyar-alam-nubala-ideas-house ص1248}.
 
-## Kematiannya
-Al-Dhahabi mengatakan ia meninggal pada tahun 197 H. {cite:siyar-alam-nubala-ideas-house ص1248}.
+## His death
+Al-Dhahabi says he died in 197 AH {cite:siyar-alam-nubala-ideas-house ص1248}.

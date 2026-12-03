@@ -2,17 +2,16 @@
 id: concept/hudud-allah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hudud-allah.md}
+translators: []
 ---
-## Ringkasan
-Al-Sharawi membaca "Batasan Tuhan" dalam warisan, pernikahan, dan putusan lain sebagai pemisah yang mencegah hak bergabung dengan pihak lain atau dengan ketidakadilan. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2036}
+## Summary
+Al-Sha'rawi reads the "limits of God" in inheritance, marriage and other rulings as separators that stop one right from merging with another, or with wrong. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2036}
 
-## Batas properti dan batas tetangga
-Batas ini memisahkan batas yang tidak boleh dilampaui dalam kepemilikan dan batas yang ditetapkan untuk mencegah bahaya pada tetangga, seperti meninggalkan celah di tanah agar air tidak mencapai ladang tetangga. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2037}
+## Ownership limit and neighbourly limit
+He separates a limit that must not be crossed in ownership from a limit set to prevent harm to a neighbour, such as leaving a gap in one's land so that water does not reach a neighbour's field. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2037}
 
-## Ketertiban dan larangan
-Ia mengatakan bahwa "Ini adalah batasan Tuhan, jangan melewatinya" berkaitan dengan perintah, dan "Jangan mendekatinya" berkaitan dengan larangan, jadi ia mempertahankan larangan dengan menjauh dari waktu-Nya. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2037}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2038}
+## Command and prohibition
+He says that "these are the limits of God, do not transgress them" concerns commands, and "do not approach them" concerns prohibitions, so a prohibition is kept by staying away from its occasions. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2037}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2038}
 
-## Tidak diverifikasi di sini
-Entri ini sebagian besar bersifat penjelasan, dan tidak ada sengketa hukum khusus di halaman-halaman tersebut.
+## Not checked here
+This entry is mainly exegetical, and no specific juristic disagreement is set out in these pages.

@@ -2,16 +2,15 @@
 id: event/yazid-ii-forty-days
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/yazid-ii-forty-days.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Suyuti menceritakan bahwa [[person/yazid-ibn-abd-al-malik|Yazid ibn Abd al-Malik]] Dia berkata ketika berkuasa: "Dia menilai dari perilakunya [[person/umar-ibn-abd-al-aziz|Omar bin Abdulaziz]]." {cite:tarikh-khulafa-minhaj-1434 p. 399}
+Al-Suyuti relates that [[person/yazid-ibn-abd-al-malik|Yazid ibn Abd al-Malik]] said when he came to power: "Govern by the conduct of [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]]." {cite:tarikh-khulafa-minhaj-1434 p. 399}
 
-## Saksi
-Empat puluh sheikh dibawa kepadanya dan bersaksi bahwa tidak ada perhitungan atau hukuman bagi para khalifah. Inilah yang diceritakan Al-Suyuti, dan ini adalah laporan yang disampaikan di sini tanpa putusan. {cite:tarikh-khulafa-minhaj-1434 p. 399}
+## The witnesses
+Forty elders were brought to him, and they bore witness for him that there is no reckoning or punishment for the caliphs. This is what al-Suyuti relates, a report transmitted without a judgement on it here. {cite:tarikh-khulafa-minhaj-1434 p. 399}
 
-## Kembali
-Al-Suyuti menceritakan dari Ibn al-Majshun bahwa ia memperpanjang pemerintahannya selama empat puluh hari karena Umar, lalu menyimpang darinya. {cite:tarikh-khulafa-minhaj-1434 p. 399}
+## The return
+Al-Suyuti relates from Ibn al-Majishun that Yazid ruled for forty days by the conduct of Umar and then turned from it. {cite:tarikh-khulafa-minhaj-1434 p. 399}
 
-Yang tidak dibahas di sini: apa yang menggantikan perilaku tersebut. Ini membutuhkan sumber tambahan.
+What is not covered here: what replaced that conduct. This needs an additional source.

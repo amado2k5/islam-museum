@@ -2,36 +2,35 @@
 id: person/hasim-rahman
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hasim-rahman.md}
+translators: []
 ---
 
-# Hashim Rahman
+# Hasim Rahman
 
-## Ringkasan
+## Summary
 
-Hashim Sharif Rahman lahir di Baltimore, Maryland, pada 7 November 1972.{cite:wikipedia-hasim-rahman-en}
-Ia bekerja saat remaja untuk pengedar narkoba dan selamat dari beberapa insiden penembakan serta kecelakaan mobil yang hampir merenggut nyawanya, meninggalkan bekas luka permanen di pipi dan telinganya.{cite:wikipedia-hasim-rahman-en}
-Ia mulai bertinju pada usia dua puluh tahun, bertanding dalam sepuluh pertandingan amatir, dan memulai karier profesionalnya pada 3 Desember 1994.{cite:wikipedia-hasim-rahman-en}
-Pada 22 April 2001, di Brakpan, Afrika Selatan, tim yang lebih lemah dengan selisih 20 banding 1 meng-KO Lewis di ronde kelima, merebut gelar gabungan World Boxing Council, International Boxing Federation, International Boxing Organization, dan gelar kelas berat.{cite:wikipedia-hasim-rahman-en}
-Lewis menjatuhkannya dengan KO di ronde keempat pertandingan ulang pada 17 November 2001.{cite:wikipedia-hasim-rahman-en}
-Rahman mengalahkan Monte Barrett pada Agustus 2005 untuk memenangkan gelar Provisional World Council, dipromosikan menjadi juara penuh pada November tahun yang sama setelah Vitali Klitschko pensiun, bermain imbang dengan James Toney pada Maret 2006, dan kehilangan gelar dari Oleg Maskaev pada Agustus tahun yang sama.{cite:wikipedia-hasim-rahman-en}
-Rekor kariernya adalah 63 pertandingan, 50 kemenangan (41 lewat KO), 10 kekalahan, dan 2 seri.{cite:wikipedia-hasim-rahman-en}
+Hasim Shariff Rahman was born in Baltimore, Maryland on 7 November 1972.{cite:wikipedia-hasim-rahman-en}
+As a teenager he worked as an enforcer for drug dealers and survived several shootings and a near-fatal car accident that left permanent scarring on his cheek and ear.{cite:wikipedia-hasim-rahman-en}
+He took up boxing only at 20, had ten amateur bouts, and made his professional debut on 3 December 1994.{cite:wikipedia-hasim-rahman-en}
+On 22 April 2001 in Brakpan, South Africa, as a 20-to-1 underdog, he knocked out Lennox Lewis in the fifth round to win the unified WBC, IBF, IBO and lineal heavyweight titles.{cite:wikipedia-hasim-rahman-en}
+Lewis knocked him out in the fourth round of the rematch on 17 November 2001.{cite:wikipedia-hasim-rahman-en}
+Rahman beat Monte Barrett in August 2005 for the WBC interim title, was elevated to full WBC champion that November after Vitali Klitschko retired, drew with James Toney in March 2006 and lost the title to Oleg Maskaev that August.{cite:wikipedia-hasim-rahman-en}
+His career record stands at 63 fights, 50 wins (41 by knockout), 10 losses and 2 draws.{cite:wikipedia-hasim-rahman-en}
 
 ## Career
 
-Rahman memenangkan gelar Heavyweight Amerika Serikat pada Juli 1997 dan gelar Intercontinental International Federation empat bulan kemudian.{cite:wikipedia-hasim-rahman-en}
-Ia kalah dari David Toa pada Desember 1998 dan Oleg Maskaev pada November 1999, lalu mengalahkan Cory Sanders pada Mei 2000 sebelum kesempatan merebut gelar melawan Lewis.{cite:wikipedia-hasim-rahman-en}
-Setelah kalah dalam pertandingan ulang dari Lewis, ia kalah dari Evander Holyfield pada Juni 2002 dan dari John Ruiz pada Desember 2003, lalu membangun kembali kariernya dengan dua kemenangan atas Kali Meehan dan Monty Barrett.{cite:wikipedia-hasim-rahman-en}
-Ia kalah dalam pertandingan kedua dari Maskaev pada 2006 dan tantangan gelar liga melawan Vladimir Klitschko pada Desember 2008, dan bertarung dalam pertandingan comeback pada September 2026.{cite:wikipedia-hasim-rahman-en}
-Putranya, Hashim Rahman Jr., juga seorang petinju profesional.{cite:wikipedia-hasim-rahman-en}
+Rahman won the USBA heavyweight title in July 1997 and the IBF Intercontinental title four months later.{cite:wikipedia-hasim-rahman-en}
+He lost to David Tua in December 1998 and to Oleg Maskaev in November 1999, then beat Corrie Sanders in May 2000 before his title shot against Lewis.{cite:wikipedia-hasim-rahman-en}
+After losing the rematch to Lewis he lost to Evander Holyfield in June 2002 and to John Ruiz in December 2003, then rebuilt with wins over Kali Meehan and Monte Barrett.{cite:wikipedia-hasim-rahman-en}
+He lost a second bout with Maskaev in 2006 and a WBA title challenge against Wladimir Klitschko in December 2008, and fought a comeback bout in September 2026.{cite:wikipedia-hasim-rahman-en}
+His son Hasim Rahman Jr. is also a professional boxer.{cite:wikipedia-hasim-rahman-en}
 
-## Posisi dan Kritik
+## Positions and criticism
 
-Bagian ini menyajikan berbagai situasi menurut sumber dan bukan penilaian museum.
-Artikel berbahasa Inggris menyebutkan bahwa Rahman adalah seorang Muslim yang taat dan bahwa dia berpuasa selama Ramadan ketika menghadapi Lewis Lewis.{cite:wikipedia-hasim-rahman-en}
-Tidak ada sumber yang ditinjau menyebut doktrinnya sebagai doktrin, dan praktik umum bukanlah bukti doktrin tertentu; doktrinnya tercatat dalam data museum sebagai "tidak diketahui."{cite:wikipedia-hasim-rahman-en}
+This section sets out different positions as reported in the sources. It is not a verdict by the museum.
+The English article states that Rahman is a practising Muslim and was fasting in the month of Ramadan when he faced Lennox Lewis.{cite:wikipedia-hasim-rahman-en}
+No source consulted names a school for him, and public practice is not an attestation of a school, so his school is recorded in the museum's data as unknown.{cite:wikipedia-hasim-rahman-en}
 
-## Referensi
+## References
 
-- Hashim Rahman — Wikipedia bahasa Inggris{cite:wikipedia-hasim-rahman-en}
+- Hasim Rahman — English Wikipedia{cite:wikipedia-hasim-rahman-en}

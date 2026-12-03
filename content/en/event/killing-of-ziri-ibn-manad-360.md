@@ -2,14 +2,13 @@
 id: event/killing-of-ziri-ibn-manad-360
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/killing-of-ziri-ibn-manad-360.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada Ramadan 360 H, Ziri ibn Menad al-Sanhaji, kakek Mu'izz ibn Badis, tewas dalam perangnya melawan Ja'far al-Andalusi {cite:shadharat-dhahab p. 29-30}.
+## Summary
+In Ramadan 360 AH Ziri ibn Manad al-Sanhaji, grandfather of the Mu'izz ibn Badis, was killed in his war with Ja'far al-Andalusi {cite:shadharat-dhahab p. 29-30}.
 
-## Jatuh dari kuda
-Ada permusuhan dan dendam antara dia dan Ja'far yang berujung pada perang. Ketika kedua pasukan bertemu, kuda Ziri tersandung dan terlempar ke tanah, menewaskannya {cite:shadharat-dhahab p. 29-30}.
+## The fall from the horse
+There had been enmity and grudges between him and Ja'far that led to war. When the two armies met, Ziri's horse stumbled and threw him to the ground, and he was killed {cite:shadharat-dhahab p. 29-30}.
 
-## Pendiri Asher
-Ziri adalah yang pertama memerintah dari bangsanya. Ia membangun kota Ashir di Afrika dan memperkuatnya selama masa pemerintahan Kharijit Abu Yazid. Ia adalah pria yang berkarakter baik, berani dan tegas, serta memerintah dengan murni {cite:shadharat-dhahab p. 29-30}.
+## Builder of Ashir
+Ziri was the first of his people to rule. He built the city of Ashir in Ifriqiya and fortified it in the days of the Kharijite Abu Yazid. He was a man of good conduct, brave and strict, and he ruled Tahart {cite:shadharat-dhahab p. 29-30}.

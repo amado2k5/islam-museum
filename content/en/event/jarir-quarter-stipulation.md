@@ -2,17 +2,16 @@
 id: event/jarir-quarter-stipulation
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/jarir-quarter-stipulation.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Laporan Beladori menyebutkan bahwa [[person/jarir-ibn-abd-allah-al-bajali|Jarir bin Abdullah]] bersyarat pada [[person/umar-ibn-al-khattab|usia]] Seperempat dari apa yang mereka sita jika dia pergi ke Irak. {cite:futuh-buldan-maarif-1407 p.353}
+Al-Baladhuri reports that [[person/jarir-ibn-abd-allah-al-bajali|Jarir ibn Abd Allah]] stipulated with [[person/umar-ibn-al-khattab|Umar]] a quarter of what they conquered, if he went to Iraq. {cite:futuh-buldan-maarif-1407 p.353}
 
-## Latar Belakang
-Omar melewati satu tahun tanpa menyebut Irak setelah bencana Abu Ubaid. [[person/al-muthanna-ibn-haritha|Al-Muthanna]] Dia tinggal di daerah Alis dan menyerukan jihad. Kemudian Umar memanggil orang-orang ke Irak, jadi mereka menghindarinya. {cite:futuh-buldan-maarif-1407 p.353}
+## Background
+Umar went a year without mentioning Iraq after the disaster of Abu Ubayd. [[person/al-muthanna-ibn-haritha|Al-Muthanna]] was staying in the region of Alis calling for jihad. Then Umar called the people to Iraq, and they shunned it. {cite:futuh-buldan-maarif-1407 p.353}
 
-## Kondisi
-Jarir datang dengan bagila dan memintanya datang ke Irak dengan syarat ia dan rakyatnya diberikan seperempat dari apa yang telah ia taklukkan, dan Umar setuju. {cite:futuh-buldan-maarif-1407 p.353}
+## The stipulation
+Jarir came with the Bajila and asked that he come to Iraq on condition that he and his people be given a quarter of what they conquered, and Umar agreed. {cite:futuh-buldan-maarif-1407 p.353}
 
-## Narasi Berbeda tentang Jalan
-Al-Baldhuri mengatakan beberapa orang mengatakan dia melewati Basra dan mengalahkan Marzibana Al-Madhar; yang lain mengatakan dia bersama Khalid ibn al-Walid; yang lain mengatakan dia membawa Fid dan Al-Thalibiyah ke Al-Mudhib. {cite:futuh-buldan-maarif-1407 p.353}
+## Differing accounts of the route
+Al-Baladhuri says that some people say he passed by Basra and defeated the marzban of al-Madhar; others say he was with Khalid ibn al-Walid; others say he took Fayd and al-Tha'labiyya to al-Mudhayyib. {cite:futuh-buldan-maarif-1407 p.353}

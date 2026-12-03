@@ -2,30 +2,26 @@
 id: person/sahl-ibn-sad-al-saidi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sahl-ibn-sad-al-saidi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation", "Devin (SWE-2 Medium)"]
 ---
-## Ringkasan
-Teman-temanku berasal dari Bani Sa'ida. {cite:ibn-rajab-jami-ulum-hikam}
+## Overview
+A Companion of the Banu Sa'ida {cite:ibn-rajab-jami-ulum-hikam}.
 
-## Terjemahannya dalam Al-Isabah
-Dia adalah Sahl ibn Sa'd ibn Malik ibn Khalid ibn Tha'labah ibn Haritha ibn Amr ibn al-Khazraj ibn Sa'idah, al-Ansari al-Sa'idi, salah satu sahabat terkenal; diceritakan dari Ibn Hibban bahwa namanya adalah 'Hazn', tetapi Nabi mengubahnya. {cite:ibn-hajar-isaba p.624-625}. Ia menceritakan dari Nabi, dari Ubayy ibn Ka'b, Asim ibn 'Adi, dan Amr ibn 'Absa, serta dari putranya Al-Abbas, Abu Hazim, Al-Zuhri, dan lainnya yang diceritakan darinya {cite:ibn-hajar-isaba p.625}.
+## His entry in al-Isaba
+He is Sahl ibn Sa'd ibn Malik ibn Khalid ibn Tha'laba ibn Haritha ibn Amr ibn al-Khazraj ibn Sa'ida, al-Ansari al-Sa'idi, among the best-known Companions; Ibn Hibban reports that his name had been Hazn and the Prophet changed it {cite:ibn-hajar-isaba p.624-625}. He narrated from the Prophet and from Ubayy ibn Ka'b, Asim ibn Adi and Amr ibn Abasa; his son al-Abbas, Abu Hazim, al-Zuhri and others narrated from him {cite:ibn-hajar-isaba p.625}.
 
-## Usia dan kematiannya
-Al-Zuhri berkata bahwa Nabi wafat dan Sahl berusia lima belas tahun, dan dia adalah sahabat terakhir yang meninggal di Madinah; dia meninggal pada tahun sembilan puluh satu, dan beberapa mengatakan sebelumnya. Al-Waqidi mengatakan dia hidup seratus tahun {cite:ibn-hajar-isaba p.625}.
+## His age and death
+Al-Zuhri said the Prophet died when Sahl was fifteen years old, and he was the last of the Companions to die in Medina; he died in 91 AH, some say earlier, and al-Waqidi said he lived a hundred years {cite:ibn-hajar-isaba p.625}.
 
-## Hadis-Hadisnya
-Hadis diceritakan daripadanya: "Ascete di dunia ini, Allah akan mengasihi kamu, dan meninggalkan apa yang ada di tangan manusia, orang akan mengasihi kamu." Ini adalah hadis ketiga puluh satu dari empat puluh an-Nawawiyyah. Diceritakan oleh Ibn Majah (4102) dari Abu Hazim darinya. {cite:ibn-rajab-jami-ulum-hikam}
+## His hadith
+A hadith is narrated from him: "Renounce the world and God will love you; renounce what is in people's hands and people will love you." It is the thirty-first hadith of al-Nawawi's Forty Hadiths. Ibn Majah narrates it (4102) through Abu Hazim from him {cite:ibn-rajab-jami-ulum-hikam}.
 
-Di antara hadis beliau bersama al-Tirmidhi (2320) terdapat hadis tentang nilai dunia ini di hadapan Allah. {cite:ibn-rajab-jami-ulum-hikam}
+Another hadith from him, in al-Tirmidhi (2320), concerns the worth of this world in the sight of God {cite:ibn-rajab-jami-ulum-hikam}.
 
-## Untuk pengunjung muda
-Sahl ibn Sa'd al-Sa'idi adalah sahabat dari Madinah yang hidup panjang hingga ia menjadi yang terakhir meninggal di Madinah di antara para sahabat. Para ulama menceritakan beberapa hadits darinya {cite:ibn-hajar-isaba p.625}.
+## For younger visitors
+Sahl ibn Sa'd al-Sa'idi was a Companion from Medina who lived so long that he was the last Companion to die there; the scholars narrated a group of hadiths from him {cite:ibn-hajar-isaba p.625}.
 
-## Catatan untuk Peneliti
-- Al-Isabah fi Tamyiz al-Sahabah, biografi 3709 (Survei Perpustakaan Modern, hlm. 624-625).
-- Mengenai kematiannya: "Pada tahun sembilan puluh satu, dan beberapa mengatakan sebelumnya," dan dari Al-Waqidi, "Dia hidup seratus tahun"; perbedaan pendapat itu jelas.
-- Hadits 'Asketisme di dunia ini' memiliki tingkat dan rincian dari sumber tambahan.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyatakan bahwa ia adalah Sahl ibn Sa'd ibn Malik al-Ansari al-Sa'idi, salah satu sahabat terkenal. Dikatakan namanya 'Hazn, tetapi Nabi mengubahnya.' Diceritakan dari al-Zuhri bahwa ia berusia lima belas tahun saat wafat Nabi, dan disebutkan bahwa ia adalah sahabat terakhir yang meninggal di Madinah {cite:islamenc 108/10193}.
+## Notes for researchers
+- al-Isaba fi Tamyiz al-Sahaba, entry 3709 (al-Maktaba al-Asriyya scan, pp. 624-625).
+- On his death: "91 AH, some say earlier", and al-Waqidi "lived a hundred years" — the divergence is stated.
+- The grading and details of the "renounce the world" hadith need an additional source.

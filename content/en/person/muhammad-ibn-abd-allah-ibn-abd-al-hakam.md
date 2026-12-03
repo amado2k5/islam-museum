@@ -2,14 +2,13 @@
 id: person/muhammad-ibn-abd-allah-ibn-abd-al-hakam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-abd-allah-ibn-abd-al-hakam.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Abu Abdullah Muhammad ibn Abdullah ibn Abd al-Hakam al-Masri, seorang ahli hukum. Ia mendengar dari Ibn Wahb dan Ashhab dari para sahabat Malik, dan ia juga sering menemani [[person/al-shafii|Al-Shafi'i]] Ia belajar hukum di bawah bimbingan Anna. {cite:tabaqat-fuqaha-abbas-1981 p.52}
+Abu Abdallah Muhammad ibn Abdallah ibn Abd al-Hakam al-Misri, a jurist. He heard from Ibn Wahb and Ashhab, of the companions of Malik, and kept company with [[person/al-shafii|al-Shafi'i]] and studied jurisprudence under him. {cite:tabaqat-fuqaha-abbas-1981 p.52}
 
-## Pengadilan Inkuisisi
-Di pengadilan Inkuisisi terkait penciptaan Al-Qur'an, ia dibawa ke Baghdad kepada Ibn Abi Da'd. Ia tidak menjawab permintaan tersebut, sehingga ia kembali ke Mesir. Ia mencapai kepemimpinan di Mesir. {cite:tabaqat-fuqaha-abbas-1981 p.52}
+## The inquisition
+In the inquisition over the createdness of the Qur'an he was taken to Baghdad to Ibn Abi Du'ad. He did not respond to what was asked of him, and was returned to Egypt. Leadership in Egypt came to him. {cite:tabaqat-fuqaha-abbas-1981 p.52}
 
-Al-Shirazi mengatakan ia meninggal sekitar tahun 260. Tanggal kematian masih diperdebatkan dan memerlukan sumber tambahan. {cite:tabaqat-fuqaha-abbas-1981 p.52}
+Al-Shirazi says that he died in the year about two hundred and sixty. The date of death is disputed and needs an additional source. {cite:tabaqat-fuqaha-abbas-1981 p.52}

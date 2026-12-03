@@ -2,11 +2,10 @@
 id: person/burhan-al-din-al-abnasi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/burhan-al-din-al-abnasi.md}
+translators: []
 ---
-## Ringkasan
-Burhan al-Din al-Abnsi, sheikh Mesir yang dididik, dilatih di bawah Mongol, mempelajari hukum di bawah bimbingan al-Asnawi dan al-Manfaluti, serta membangun zawiya di al-Maqsas di luar Kairo, di mana ia melatih murid-murid dan mengatur persediaan mereka hingga sebagian besar murid Kairo menjadi muridnya — dan Ibn Hajar al-Asqalani belajar di bawah pengawasannya. {cite:shadharat-dhahab p. 10-11, 21-22}
+## Summary
+Burhan al-Din al-Abnasi, shaykh of Egypt who raised students; trained under al-Mughaltay, studied fiqh under al-Asnawi and al-Manfaluti, and built a zawiya at al-Maqs outside Cairo where he did good to students and arranged their provisions till most of Cairo's seekers were his pupils — Ibn Hajar al-'Asqalani studied under him. {cite:shadharat-dhahab p. 10-11, 21-22}
 
-## Ia diangkat dan kemudian pergi
-Ia diangkat menjadi hakim, menyembunyikan, dan membuka makam — ayat penjara muncul; ia melakukan ibadah haji dan meninggal saat kembali di Muharram dekat mata air Qassab dekat Gerbang Al-Ili, tempat Zain al-Din al-Iraqi berduka. {cite:shadharat-dhahab p. 10-11, 21-22}
+## Appointed, then gone
+Appointed to the judgeship, he hid and opened the mushaf — and the prison verse came out; he made the hajj and died returning, in Muharram at 'Uyun al-Qasab near the Ayla pass, mourned by Zayn al-Din al-'Iraqi. {cite:shadharat-dhahab p. 10-11, 21-22}

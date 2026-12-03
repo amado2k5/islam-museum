@@ -2,13 +2,12 @@
 id: person/elena-nikolova
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/elena-nikolova.md}
+translators: []
 ---
 # Elena Nikolova
 
-## Ringkasan
-Elena Nikolova adalah pendiri dan pendiri MuslimTravelGirl.com Blog, sebuah blog perjalanan halal. Profilnya di Travel Massive menggambarkan dirinya sebagai wanita pertama yang menjadi pemasar Islam bersertifikat di Inggris, dengan mencatat bahwa dia tumbuh besar di Corfu, di mana keluarganya mengelola sebuah hotel. {cite:travelmassive-elena-nikolova}
+## Summary
+Elena Nikolova is the founder and creator of MuslimTravelGirl.com, a halal-travel blog. Her Travel Massive profile describes her as the first woman to become a Chartered Islamic Marketer in the UK, and notes that she grew up in Corfu, where her family ran a hotel. {cite:travelmassive-elena-nikolova}
 
-## Gadis Muslim yang bepergian
-Di situs webnya, ia menampilkan dirinya sebagai blogger perjalanan pemenang penghargaan yang telah membantu Muslim merencanakan liburan halal dan perjalanan Umrah sendiri dengan biaya lebih rendah sejak 2012. Ia juga menulis artikel perjalanan bulanan untuk majalah gaya hidup Islam dan berbicara di konferensi perjalanan halal. {cite:muslimtravelgirl-website} {cite:travelmassive-elena-nikolova}
+## Muslim Travel Girl
+On her own website she presents herself as an award-winning travel blogger who has helped Muslims since 2012 to plan halal holidays and DIY Umrah trips for less. She also writes monthly travel pieces for Muslim lifestyle magazines and speaks at halal-travel conferences. {cite:muslimtravelgirl-website} {cite:travelmassive-elena-nikolova}

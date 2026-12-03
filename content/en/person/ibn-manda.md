@@ -2,11 +2,11 @@
 id: person/ibn-manda
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-manda.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Abu Bakr ibn Manda Hafiz Isfahani, penulis buku tersebut [[work/marifat-al-sahaba-ibn-manda|Mengenal Para Pendamping]]. {cite:kashf-zunun-furqan p.398}
 
-## Tulisannya
-Haji Khalifa menyebutkan bahwa bukunya adalah yang tertua dari empat buku yang disusun tentang pengetahuan para Sahabat, yang dipelajari Ibn al-Athir dalam 'Asad al-Ghabah,' dan memberinya tanda (D). Abu Musa al-Madini melampirkannya. {cite:kashf-zunun-furqan p.398}
+## Overview
+Abu Bakr Ibn Manda, a hafiz from Isfahan, author of [[work/marifat-al-sahaba-ibn-manda|Knowledge of the Companions]]. {cite:kashf-zunun-furqan p.398}
+
+## His book
+Haji Khalifa says that his book is the oldest of the four works on the knowledge of the Companions that Ibn al-Athir surveyed in *Usd al-Ghaba*, and that Ibn al-Athir marked it with the letter (d). Abu Musa al-Madini added a supplement to it. {cite:kashf-zunun-furqan p.398}

@@ -2,12 +2,17 @@
 id: building/pari-mahal-srinagar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/pari-mahal-srinagar.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/brookes-gardens-of-paradise-1987, pp. 157-159"
 ---
 ## Overview
-Istana Bari Mahal ("Istana Peri") terletak tinggi di lereng gunung di atas [[building/chashma-shahi|Chashma Shahi]] Kota ini menghadap Danau Dal. Pangeran [[person/dara-shikoh|Dara Chico]], Ibn Shah Jahan, membangunnya sebagai sekolah astronomi untuk gurunya Akhun Mulla Shah. [[person/john-brookes|Brooks]] Tempat ini dianggap sebagai salah satu situs terindah di seluruh Kashmir. {cite:brookes-gardens-of-paradise-1987 p.157} {cite:brookes-gardens-of-paradise-1987 p.159}
+The Pari Mahal ("Fairies' Palace") stands high on the mountainside above the [[building/chashma-shahi|Chashma Shahi]] overlooking Lake Dal. Prince [[person/dara-shikoh|Dara Shikoh]], son of Shah Jahan, built it as a school of astrology for his teacher Akhund Mulla Shah. [[person/john-brookes|Brookes]] counts it among the loveliest sites in all Kashmir. {cite:brookes-gardens-of-paradise-1987 p.157} {cite:brookes-gardens-of-paradise-1987 p.159}
 
-## Bangunan
-Desainnya mewah: sebuah bangunan tengah dan sayap samping di atas platform, dengan balkon bertingkat yang menjulang di belakangnya menuju paviliun pusat. Lokasi ini baru-baru ini dibersihkan dan jalan curam diaspal ke sana; jejak air mancur dan penampungan air terlihat di taman yang telah ditanami kembali, tanpa tanda-tanda air terjun di antaranya, sehingga kemungkinan besar saluran air berada di bawah tanah. Beberapa tingkat telah dipulihkan, tetapi masih belum memiliki tangki air dan air mancur aslinya. {cite:brookes-gardens-of-paradise-1987 p.157} {cite:brookes-gardens-of-paradise-1987 p.159}
+## The building
+Its layout is grand: a central building and flanking pavilions on a podium, with stepped terraces rising behind to a central pavilion. The site has recently been cleared and a steep road laid to it; traces of fountains and tanks show in the replanted garden, with no sign of cascades between them, so the waterways were probably underground. Several levels have been restored, but it still lacks its original tanks and fountains. {cite:brookes-gardens-of-paradise-1987 p.157} {cite:brookes-gardens-of-paradise-1987 p.159}

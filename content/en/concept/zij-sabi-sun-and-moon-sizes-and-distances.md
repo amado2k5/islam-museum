@@ -2,11 +2,10 @@
 id: concept/zij-sabi-sun-and-moon-sizes-and-distances
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-sun-and-moon-sizes-and-distances.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Pendahuluan dan referensi jembatan
-Al-Battani mengatakan bahwa jarak, diameter, dan ukuran antara matahari dan bulan ditentukan dalam Almagesti dan dalam apa yang diukur dengan gerhana. Cerita dimulai dengan bola dari bola bulan hingga Saturnus, seperti yang dilaporkan oleh para bijak sebelumnya sebelum Ptolemy. Disebutkan bahwa diameter matahari lima kali diameter Bumi, yang disebutkan dalam teks sebagai hasil pengukuran. {cite:zij-sabi-nallino-byblion pp.185-186}
+## The preface and the reference to the Almagest
+Al-Battani says the distances, diameters and sizes of the Sun and the Moon were set out in the Almagest and in what was measured in eclipses. He begins with the spheres from the lunar sphere up to Saturn, as the earlier sages before Ptolemy had reported them. He states that the Sun's diameter is five and a half times the Earth's diameter, a result the text says is shown by measurement. {cite:zij-sabi-nallino-byblion pp.185-186}
 
-## Diameter matahari
-Karena diameter matahari lima kali diameter Bumi, ketika diameter rata-rata Matahari diambil sesuai yang ditentukan, diameter Bumi pada skala ini menjadi dua ratus satu setengah. Teks ini digunakan sebagai dasar untuk mengukur volumenya. {cite:zij-sabi-nallino-byblion pp.189-190}
+## The diameter of the Sun
+Since the Sun's diameter is five and a half times the Earth's diameter, when the Sun's middle diameter is taken as set out, the Earth's diameter on that scale comes to two hundred and one and a half. The text uses this as the base for its scale of sizes. {cite:zij-sabi-nallino-byblion pp.189-190}

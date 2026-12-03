@@ -2,11 +2,10 @@
 id: place/i-znik
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/i-znik.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Iznik adalah tempat yang terdaftar dalam register Jerman. Tempat ini tidak muncul dalam dua volume pertama buku Jacob "The Compiler of Countries," sehingga halaman ini mempertahankan apa yang dicatat oleh iDAI.gazetteer.
+İznik is a place recorded in the German gazetteer. It did not turn up in the first two volumes of Yaqut's Mu'jam al-buldan, so this page keeps to what the iDAI.gazetteer records.
 
 ## In the iDAI.gazetteer
-iDAI.gazetteer mencantumkan tempat ini dengan nomor 2284833 dengan nama pilihan 'Iznik' dan mengklasifikasikannya sebagai tempat berpenduduk; nama induk dalam hierarki adalah 'Bursa (Provinz)' (unit administratif). Di antara nama terdaftarnya adalah 'Nicaia', 'Nikaya', dan 'Iznik'. Tempat ini terhubung dengan nama geografis nomor 745026, nomor GND 4027895-5, dan nomor Arākni 1208236. {cite:idai-gazetteer 2284833}
+The iDAI.gazetteer lists this place under no. 2284833 with the preferred name «Iznik», classed as a populated place; its parent in the hierarchy is «Bursa (Provinz)» (an administrative unit). Among its recorded names are «Nicaea», «Nikaia» and «İznik». It links the place to GeoNames no. 745026, GND no. 4027895-5 and Arachne no. 1208236. {cite:idai-gazetteer 2284833}

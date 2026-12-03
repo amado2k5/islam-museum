@@ -2,12 +2,12 @@
 id: person/hayyan-al-aswad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hayyan-al-aswad.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b73, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/164" }
 ---
-## Ringkasan
-Hayyan Al-Aswad. [[person/abu-nuaym-al-asbahani-ahmad|Abu Ya]] Dia memberinya pemberitahuan di volume sepuluh [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], nomor cetak 536, nomor seri 537, pada halaman 164. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/164}
+## Summary
+Hayyan al-Aswad. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 536, sequence 537, on page 164. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/164}
 
-## Seribu unit setiap hari dan malam
-Ja'far ibn Muhammad menceritakan dari Hayyan al-Aswad: Ada seorang pria di antara kami yang tinggal selama tiga belas tahun dan berdoa seribu unit setiap hari dan malam, hingga kakinya menjadi lemah. Ketika dia shalat malam, dia duduk dengan tangan melingkari lutut, menghadap kiblah, dan berkata: Aku takjub bagaimana orang mencari pengganti untukmu; Aku takjub bagaimana hati mereka diterangi dengan mengingat orang lain; dan aku takjub bagaimana mereka menemukan penghiburan dalam orang lain. Kemudian dia berpuasa sampai matahari terbenam. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/164}
+## A thousand units each day and night
+Ja'far ibn Muhammad relates from Hayyan al-Aswad: there was among us a man who stayed thirteen years praying a thousand units of prayer every day and night, until his legs were weakened. When he prayed the afternoon prayer he sat with his arms round his knees facing the qibla, and said: I marvel at creation, how it sought a substitute for You; I marvel at how its hearts were lit by remembering other than You; I marvel at how it found comfort in other than You. Then he kept silent until sunset. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/164}

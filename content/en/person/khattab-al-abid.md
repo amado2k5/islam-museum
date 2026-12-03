@@ -2,12 +2,12 @@
 id: person/khattab-al-abid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khattab-al-abid.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b59, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/144" }
 ---
-## Ringkasan
-Pembicaraan penyembah adalah pengembaraan tentang dosa, dan pengejar kenyamanan. Dia diterjemahkan [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesepuluh "[[work/hilyat-al-awliya|Ornamen para santo]]» (Biografi cetak 505) pada halaman 144, urutan 506. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}
+## Summary
+Khattab al-Abid turned away from sins and pursued the ease of the next life. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 505, sequence 506, on page 144. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}
 
-## Dampak rasa bersalah pada wajah
-Mukhlad menceritakan dari pidato penyembah: Hamba berdosa antara dirinya dan Tuhan, dan ia bertemu saudara-saudaranya serta melihat dampaknya padanya. Sebuah kata dalam laporan tidak jelas dalam pemindaian dan tidak dibuktikan di sini. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}
+## The trace of a sin
+Mukhallad relates from Khattab al-Abid: a servant may commit a sin between himself and God, and then his brothers meet him and see the trace of it upon him. A word in the report is unclear in the scan and is not given here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}

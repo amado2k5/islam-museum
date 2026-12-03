@@ -2,11 +2,10 @@
 id: person/salman-ibn-amir-al-dabbi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salman-ibn-amir-al-dabbi.md}
+translators: []
 ---
 ## Overview
-Salman bin Amir bin Arous bin Amr bin Hajer Al-Dubai berasal dari keluarga [[group/banu-dabba|Banu Dibba]]. [[person/al-hakim-al-nisaburi|Al-Hakim]] Kutipan [[person/khalifa-ibn-khayyat|Khalifa bin Al-Khayyat]] Karena garis keturunannya dengan Daba dan stabilitasnya [[place/basra|Basra]], di mana ia memiliki rumah di sebelah Masjid Gathering dan meninggal selama masa kekhalifahan [[person/uthman-ibn-affan|Osman]]. Al-Dhahabi mengulangi pemberitahuan ini dalam *Al-Takshi*. {cite:mustadrak-ilmiyya-ata-v3 p. 706}
+Salman ibn 'Amir ibn Aws ibn 'Amr ibn Hujr al-Dabbi was of [[group/banu-dabba|Banu Dabba]]. [[person/al-hakim-al-nisaburi|Al-Hakim]] quotes [[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] for his lineage back to Dabba, and for his settling in [[place/basra|Basra]], where he had a house by the congregational mosque and died in the caliphate of [[person/uthman-ibn-affan|'Uthman]]. Al-Dhahabi repeats this notice in the *Talkhis*. {cite:mustadrak-ilmiyya-ata-v3 p. 706}
 
-## Pertanyaannya tentang ayahnya
-Al-Hakim menyajikan dalam rantainya riwayat Salman bin Amir, yang datang kepada Nabi dan berkata: "Ayahku menjaga ikatan keluarga, memberi makan tamu, dan menepati perjanjiannya, dan dia tidak hidup untuk melihat Islam. Apakah ada ganjaran untuk itu?" Nabi berkata tidak. Ketika Salman berbalik untuk pergi, Nabi memanggilnya dan memberitahunya bahwa ini akan untuk keturunannya: mereka tidak akan pernah dipermalukan, tidak akan dihina, tidak akan pernah dimiskin. Al-Dhahabi meninggalkan hadis ini di luar hadis *pergandaan*. {cite:mustadrak-ilmiyya-ata-v3 p. 706}
+## His question about his father
+Al-Hakim gives, with his chain, Salman ibn 'Amir's report that he came to the Prophet and said: "My father used to keep family ties, feed guests and keep his pledges, and he did not live to see Islam. Is there any reward for him in that?" The Prophet said no. When Salman turned to go, the Prophet called him back and told him that it would be in his descendants: they would never be humbled, never disgraced and never reduced to poverty. Al-Dhahabi left this hadith out of the *Talkhis*. {cite:mustadrak-ilmiyya-ata-v3 p. 706}

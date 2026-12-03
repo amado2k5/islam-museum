@@ -2,18 +2,17 @@
 id: concept/zufa-ratb
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zufa-ratb.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Alam: Kotoran yang menumpuk di bulu ekor domba di Armenia jatuh ke atas sejenis rumput dan mengambil kekuatan serta cairan susu, kadang berbentuk cair, mendidih, dan menyatu di sana. {cite:canon-ibn-sina-print-v1 p.456}
-Temperamen: Panas di derajat kedua dan lembap di derajat pertama. {cite:canon-ibn-sina-print-v1 p.456}
+Nature: grime that gathers on the wool of sheep tails in Armenia; it drips onto a kind of grass and takes its strength and its milky sap, and sometimes it is liquid, boiled and firmed there. {cite:canon-ibn-sina-print-v1 p.456}
+Temperament: hot in the second degree and moist in the first. {cite:canon-ibn-sina-print-v1 p.456}
 
-## Kata kerja dan Properti
-Kata kerja: Dewasa dan meleleh. {cite:canon-ibn-sina-print-v1 p.456}
+## Actions
+Actions: it ripens and dissolves. {cite:canon-ibn-sina-print-v1 p.456}
 
 ## Uses by organ
-Pembengkakan dan lepuhan: Pembengkakan padat larut dan disebut pembengkakan di dashpad ketika bagian tersebut tertutup dengan ram. {cite:canon-ibn-sina-print-v1 p.456}
-Organ pencernaan: Bersama dengan buah ara dan boraks, ia berfungsi sebagai agen limpa; minum ini membantu mengatasi limpa dan kelenturan. {cite:canon-ibn-sina-print-v1 p.456}
-Organ ekskretori: Melarutkan kekakuan di area kandung kemih dan rahim, membantu mendinginkannya dan mendinginkan ginjal. {cite:canon-ibn-sina-print-v1 p.456}
+Swellings and pustules: it dissolves hard swellings and the swelling called dashbad when the part is poulticed with it. {cite:canon-ibn-sina-print-v1 p.456}
+Digestion organs: with fig and borax it is a poultice for the spleen; drunk, it helps the spleen and dropsy. {cite:canon-ibn-sina-print-v1 p.456}
+Excretory organs: it dissolves hardenings in the region of the bladder and the womb, and helps their coldness and the coldness of the kidneys. {cite:canon-ibn-sina-print-v1 p.456}

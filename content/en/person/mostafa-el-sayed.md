@@ -2,49 +2,48 @@
 id: person/mostafa-el-sayed
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mostafa-el-sayed.md}
+translators: []
 ---
-## Ringkasan
-Mostafa Amr El-Sayed (lahir 8 Mei 1933) adalah seorang ahli kimia fisika Mesir-Amerika, salah satu ilmuwan spektroskopi dan nanoteknologi paling terkemuka pada abad kedua puluh dan awal abad kedua puluh satu. Salah satu aturan dasar spektroskopi dinamakan namanya: 'Aturan El-Sayed.' {cite:wikipedia-mostafa-el-sayed-en} {cite:amacad-el-sayed}
+## Summary
+Mostafa Amr El-Sayed (born 8 May 1933) is an Egyptian-American physical chemist, among the leading spectroscopists and nanoscientists of the late twentieth and early twenty-first centuries; a fundamental rule of spectroscopy bears his name — the El-Sayed rule. {cite:wikipedia-mostafa-el-sayed-en} {cite:amacad-el-sayed}
 
-Ia terpilih sebagai anggota Akademi Ilmu Pengetahuan Nasional AS pada tahun 1980, menerima Medali Nasional Ilmu Pengetahuan AS pada tahun 2007, dan Medali Priestley, penghargaan tertinggi dari American Chemical Society, pada tahun 2016. Ia juga pernah menjadi profesor di University of California, Los Angeles (1961–1994), kemudian di Georgia Institute of Technology hingga pensiun penuh pada tahun 2020. {cite:wikipedia-mostafa-el-sayed-en} {cite:amacad-el-sayed}
+He was elected to the US National Academy of Sciences in 1980, received the US National Medal of Science in 2007 and the Priestley Medal, the American Chemical Society's highest honour, in 2016. He taught at the University of California, Los Angeles (1961–1994) and then at the Georgia Institute of Technology until his full retirement in 2020. {cite:wikipedia-mostafa-el-sayed-en} {cite:amacad-el-sayed}
 
-## Kehidupan Awal dan Pendidikan
-Wikipedia dan Wikidata bahasa Inggris menyebutkan bahwa ia lahir di kota Zefta di Gubernur Gharbia dan menghabiskan masa kecilnya di Kairo, sementara artikel berbahasa Arab menyebutkan bahwa ia lahir di Abu Kabir di Gubernur Sharqia, anak bungsu seorang guru matematika; perselisihan di sini dicatat seperti adanya, tanpa prasangka. {cite:wikipedia-mostafa-el-sayed-en} {cite:wikipedia-mostafa-el-sayed-ar} {cite:wikidata-mostafa-el-sayed}
+## Early life and education
+English Wikipedia and Wikidata state that he was born in Zifta in Gharbia Governorate and spent his early life in Cairo, while the Arabic article states that he was born in Abu Kabir in Sharqia Governorate, the youngest son of a mathematics teacher; the disagreement is recorded here as it stands, without choosing between them. {cite:wikipedia-mostafa-el-sayed-en} {cite:wikipedia-mostafa-el-sayed-ar} {cite:wikidata-mostafa-el-sayed}
 
-Ia meraih gelar Sarjana Kimia dari Fakultas Sains Universitas Ain Shams pada tahun 1953, kelas pertamanya, dan bekerja sebagai asisten pengajar di sana. Artikel berbahasa Arab menceritakan kisah transformasi 'Institut Guru Tinggi' menjadi Fakultas Sains pada masa Taha Hussein, dan sebuah iklan kecil di surat kabar Al-Ahram membawanya mendapatkan beasiswa di Florida, sehingga ia melakukan perjalanan ke Amerika Serikat pada tahun 1954. {cite:wikipedia-mostafa-el-sayed-en} {cite:wikipedia-mostafa-el-sayed-ar}
+He took his B.Sc. in chemistry at Ain Shams University's Faculty of Science in 1953, first in his class, and worked there as a demonstrator. The Arabic article recounts how the Higher Teachers' Academy became the Faculty of Science under Taha Hussein, and how a small advertisement in al-Ahram led him to a scholarship in Florida; he travelled to the United States in 1954. {cite:wikipedia-mostafa-el-sayed-en} {cite:wikipedia-mostafa-el-sayed-ar}
 
-Ia meraih gelar PhD dari Florida State University di bawah bimbingan Michael Cashha, yang merupakan mahasiswa terakhir dari Gilbert Newton Lewis yang terkenal. Selama studi pascasarjan, ia bertemu dan menikah dengan Janice Jones, dan ia tetap menjadi istrinya selama empat puluh delapan tahun. {cite:wikipedia-mostafa-el-sayed-en}
+He earned his doctorate at Florida State University under Michael Kasha, himself the last student of the celebrated G. N. Lewis. In graduate school he met Janice Jones, his wife of 48 years. {cite:wikipedia-mostafa-el-sayed-en}
 
 ## Career
-Ia bekerja sebagai peneliti postdoktoral di Universitas Harvard, Yale, dan Caltech, kemudian bergabung dengan fakultas University of California, Los Angeles pada tahun 1961, di mana ia tetap bekerja hingga 1994. Ia kemudian pindah ke Georgia Institute of Technology sebagai Julius Brown Chair Professor dan Regional Professor of Chemistry and Biochemistry, serta memimpin Laser Dynamics Laboratory hingga pensiun penuh pada tahun 2020. {cite:wikipedia-mostafa-el-sayed-en} {cite:amacad-el-sayed}
+He held postdoctoral posts at Harvard, Yale and the California Institute of Technology before joining the faculty of the University of California, Los Angeles in 1961, where he remained until 1994. He then moved to the Georgia Institute of Technology as Julius Brown Chair and Regents Professor of Chemistry and Biochemistry, leading its Laser Dynamics Laboratory until his full retirement in 2020. {cite:wikipedia-mostafa-el-sayed-en} {cite:amacad-el-sayed}
 
-Ia menjabat sebagai pemimpin redaksi Journal of Physical Chemistry dari tahun 1980 hingga 2004, dan juga editor Amerika untuk International Review of Physical Chemistry. {cite:wikipedia-mostafa-el-sayed-en}
+He was editor-in-chief of the Journal of Physical Chemistry from 1980 to 2004, and US editor of International Reviews in Physical Chemistry. {cite:wikipedia-mostafa-el-sayed-en}
 
-## Basis dan Penelitian Al-Sayyid
-Pada tahun 1960-an, ia merumuskan "Aturan Sang Ahli" dalam fotokimia: transisi antar sistem berlangsung cepat ketika transisi tersebut melibatkan perubahan tipe orbit molekuler. Aturan ini dimasukkan ke dalam buku-buku fotokimia dan "Buku Emas" dari International Union of Pure and Applied Chemistry. {cite:wikipedia-mostafa-el-sayed-en}
+## The El-Sayed rule and his research
+In the 1960s he formulated the El-Sayed rule in photochemistry: intersystem crossing proceeds rapidly when the transition involves a change of molecular orbital type. The rule entered photochemistry textbooks and the IUPAC Gold Book. {cite:wikipedia-mostafa-el-sayed-en}
 
-Penelitiannya meliputi spektroskopi laser (stabil dan ultra-tinggi), relaksasi energi, transportasi, dan konversi pada molekul dan padatan, sistem fotosintesis, titik semikonduktor kuantum, nanostruktur logam, teknik seperti seleksi fotomagnetik, spektroskopi Raman pikodetik, resonansi dual fosfor gelombang mikro, teknologi nanobar emas, aplikasi partikel mulia nanologam dalam nanokatalisis, nanofotonik, dan nanomedis. Jumlah makalah yang ditinjau sejawatnya telah melebihi 1.200 dan telah melebihi 130.000 kutipan menurut artikel berbahasa Inggris (hingga 2021). {cite:wikipedia-mostafa-el-sayed-en} {cite:amacad-el-sayed}
+His research spans laser spectroscopy, steady-state and ultrafast; energy relaxation, transport and conversion in molecules, solids and photosynthetic systems; semiconductor quantum dots and metal nanostructures; magnetophotonic selection, picosecond Raman spectroscopy and phosphorescence microwave double resonance; gold nanorod technology; and applications of noble-metal nanoparticles in nanocatalysis, nanophotonics and nanomedicine. The English article puts his output at more than 1,200 refereed publications and more than 130,000 citations (as of 2021). {cite:wikipedia-mostafa-el-sayed-en} {cite:amacad-el-sayed}
 
-## Penelitian kanker bersama putranya
-Putranya, Ivan El-Sayed (disebut dalam artikel Arab sebagai Ayman), seorang profesor bedah tumor kepala dan leher di University of California, Los Angeles, bekerja bersama ayahnya dalam menerapkan nanopartikel emas pada sel kanker dalam eksperimen hewan dan mikroskop; metode ini belum diuji pada manusia, karena penggunaannya pada manusia memerlukan persetujuan FDA untuk nasib partikel emas di dalam tubuh. Artikel berbahasa Arab menambahkan bahwa kematian istrinya akibat kanker payudara sekitar lima tahun setelah diagnosis menjadi kekuatan pendorong di balik tren penelitian ini. {cite:wikipedia-mostafa-el-sayed-en} {cite:wikipedia-mostafa-el-sayed-ar}
+## Cancer research with his son
+His son Ivan El-Sayed (the Arabic article calls him Ayman), professor of head-and-neck surgical oncology at UCLA, worked with him on applying gold nanoparticles to cancer cells in animal and microscope experiments. The method has not been tested in humans: human use requires FDA clearance on the fate of the gold particles in the body. The Arabic article adds that his wife's death from breast cancer, about five years after her diagnosis, motivated this line of research. {cite:wikipedia-mostafa-el-sayed-en} {cite:wikipedia-mostafa-el-sayed-ar}
 
-## Penghargaan dan Pengakuan
-Di antara penghargaan paling menonjolnya adalah: terpilih menjadi anggota Akademi Ilmu Pengetahuan Nasional AS (1980), Penghargaan Tolman (1989), Penghargaan Internasional King Faisal dalam Ilmu Pengetahuan (1990), Penghargaan Irving Langmuir dalam Fisika Kimia (2002), dan Medali Nasional Ilmu Pengetahuan AS (2007), yang menyatakan bahwa penghargaan ini "atas kontribusi pionir dan inovatifnya dalam pemahaman kita tentang sifat elektronik dan optik nanomaterial serta aplikasinya dalam nanokatalisis dan nanomedis, atas upaya kemanusiaannya dalam pertukaran antar negara, dan atas perannya dalam mengembangkan kepemimpinan ilmiah untuk masa depan." Ia menyerahkannya kepadanya di Gedung Putih oleh Presiden George W. Bush pada 29 September 2008, menurut artikel berbahasa Arab tersebut. {cite:wikipedia-mostafa-el-sayed-en} {cite:wikipedia-mostafa-el-sayed-ar}
+## Awards and recognition
+His honours include election to the US National Academy of Sciences (1980), the Tolman Award (1989), the King Faisal International Prize in Science (1990), the Irving Langmuir Award in Chemical Physics (2002), and the US National Medal of Science (2007), whose citation honours him "for his seminal and creative contributions to our understanding of the electronic and optical properties of nanomaterials and to their applications in nanocatalysis and nanomedicine, for his humanitarian efforts of exchange among countries and for his role in developing the scientific leadership of tomorrow"; the Arabic article dates President George W. Bush's presentation of the medal at the White House to 29 September 2008. {cite:wikipedia-mostafa-el-sayed-en} {cite:wikipedia-mostafa-el-sayed-ar}
 
-Ia juga menerima Penghargaan Ahmed Zewail dalam Ilmu Molekuler (2009), yang menempati peringkat ketujuh belas di antara ahli kimia dekade terakhir (2011) oleh Thomson Reuters, Priestley Medal (2016), penghargaan tertinggi dari American Chemical Society, dan merupakan peneliti tamu terhormat di Caltech (Sherman Fairchild) serta penerima Alexander von Humboldt Award untuk Ilmuwan Amerika Terbaik. Ia dianugerahi First Class Medal of the Republic in Egypt pada 28 Januari 2009, menurut artikel Arab, dan gelar doktor kehormatan dari Hebrew University menurut artikel bahasa Inggris, serta dari Mansoura dan Beni Suef universities menurut artikel Arab. Ia adalah fellow atau anggota American Academy of Arts and Sciences, American Physical Society, American Association for the Advancement of Science, dan Third World Academy of Sciences. {cite:wikipedia-mostafa-el-sayed-en} {cite:wikipedia-mostafa-el-sayed-ar} {cite:amacad-el-sayed}
+He also received the Ahmed Zewail Prize in Molecular Sciences (2009), was ranked 17th in Thomson Reuters' Top Chemists of the Past Decade (2011), and received the Priestley Medal (2016). He was a Sherman Fairchild Distinguished Scholar at Caltech and an Alexander von Humboldt Senior US Scientist Award holder; the Arabic article records Egypt's Order of the Republic, First Class (28 January 2009) and honorary doctorates from Mansoura and Beni Suef universities, and the English article an honorary doctorate from the Hebrew University. He is a fellow or member of the American Academy of Arts and Sciences, the American Physical Society, the American Association for the Advancement of Science and the Third World Academy of Sciences. {cite:wikipedia-mostafa-el-sayed-en} {cite:wikipedia-mostafa-el-sayed-ar} {cite:amacad-el-sayed}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
+## Perspectives and criticism
+This section reports positions carried by the sources; they are not the museum's verdict.
 
-Halaman American Academy of Arts and Sciences menggambarkan penelitiannya tentang sifat, pengikatan, dan aplikasi nanopartikel emas dan perak plasmonik dalam nanokatalisis dan nanomedis, yang merupakan gambaran yang disajikan oleh komunitas ilmiah Amerika. {cite:amacad-el-sayed}
+The American Academy of Arts and Sciences profile presents him through his research on the properties of plasmonic gold and silver nanoparticles, their coupling, and their applications in nanocatalysis and nanomedicine — the picture of him held by the American scientific community. {cite:amacad-el-sayed}
 
-Sumber mencatat bahwa penelitian kanker dengan partikel emas belum melampaui eksperimen hewan dan mikroskopis, dan transfernya ke manusia bergantung pada persetujuan regulasi yang belum selesai, sehingga ia menyajikan pekerjaan medisnya sebagai penelitian laboratorium yang menjanjikan, bukan sebagai pengobatan yang sudah ada. {cite:wikipedia-mostafa-el-sayed-en}
+The sources record that the gold-nanoparticle cancer work has not gone beyond animal and microscope experiments and that any move to humans awaits regulatory clearance not yet completed, so his medical work is presented as promising laboratory research, not an established treatment. {cite:wikipedia-mostafa-el-sayed-en}
 
 ## Personal life
-Menurut Wikidata, Al-Sayed memiliki kewarganegaraan Mesir dan Amerika; ia menikah dengan Janice Jones, yang ditemuinya saat studi pascasarjana, dan memiliki seorang putra, Ivan Al-Sayed, seorang ahli bedah kanker. {cite:wikidata-mostafa-el-sayed} {cite:wikipedia-mostafa-el-sayed-en}
+Wikidata records his citizenship as Egyptian and American. He married Janice Jones, whom he met in graduate school; his son is the surgical oncologist Ivan El-Sayed. {cite:wikidata-mostafa-el-sayed} {cite:wikipedia-mostafa-el-sayed-en}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined sources cited above, registered in `data/source/`.
+- Later translations and edits of this article need periodic review with clear update dates.

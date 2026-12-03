@@ -2,22 +2,21 @@
 id: person/nizam-al-din-awliya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nizam-al-din-awliya.md}
+translators: []
 ---
 
-## Sinopsis
+## Summary
 
-Nizamuddin Auliya (1238 – 3 April 1325) adalah sheikh dari ordo Jashti di Delhi {cite:wikipedia-nizam-al-din-awliya-ar}. Artikel Wikipedia berbahasa Arab menggambarkannya sebagai seorang Sufi dari sekte Jashti {cite:wikipedia-nizam-al-din-awliya-ar}. Artikel berbahasa Inggris menyebutnya sebagai ulama Muslim Sunni dari India dan wali Sufi dari tarekat Jashti. {cite:wikipedia-nizam-al-din-awliya-en}. Ia adalah murid Papa Farid dan penerusnya. {cite:wikipedia-nizam-al-din-awliya-en}.
+Nizam al-Din Awliya (1238 - 3 April 1325) was the Chishti master of Delhi {cite:wikipedia-nizam-al-din-awliya-en}. The English article's lead calls him an Indian Sunni Muslim scholar and a Sufi saint of the Chishti Order {cite:wikipedia-nizam-al-din-awliya-en}. The Arabic article's prose likewise calls him a Sufi of the Chishti order {cite:wikipedia-nizam-al-din-awliya-ar}. He was a disciple of Baba Farid and his successor {cite:wikipedia-nizam-al-din-awliya-en}.
 
-## Masa kecilnya
+## Early life
 
-Nama lengkapnya Muhammad bin Ahmad Ali Al-Badayouni Al-Bukhari, dan keluarganya yang berasal dari Bukhari menetap di Badayun, tempat ia lahir pada tahun 1238 {cite:wikipedia-nizam-al-din-awliya-en}. Artikel Arab mencatat kelahirannya di Badayun pada tahun 633 H, sementara artikel Urdu menghitung kelahiran tradisionalnya sebagai Safar 636 H pada tahun 1237, bertentangan dengan pengantarnya yang menyebutkan 1238; pembacaan ini disimpan dalam register {cite:wikipedia-nizam-al-din-awliya-ar} {cite:wikipedia-nizam-al-din-awliya-ur}. Ayahnya meninggal saat ia masih kecil; ibunya meninggalkannya dalam kemiskinan dan datang ke Delhi untuk belajar {cite:wikipedia-nizam-al-din-awliya-ur}.
+His full name is given as Muhammad b. Ahmad Ali al-Badaoni al-Bukhari, his family being of Bukhara origin settled at Badayun, where he was born in 1238 {cite:wikipedia-nizam-al-din-awliya-en}. The Arabic article dates his birth at Badayun to 633 AH, and the Urdu article's birth section converts his traditional birth in Safar 636 AH to 1237, against its own lead's 1238; those variants are preserved in the record {cite:wikipedia-nizam-al-din-awliya-ar} {cite:wikipedia-nizam-al-din-awliya-ur}. His father died while he was young, and he was raised in poverty by his mother and came to Delhi to study {cite:wikipedia-nizam-al-din-awliya-ur}.
 
-## Murid Baba Farid
+## Disciple of Baba Farid
 
-Di antara yang terbaik di antara mereka, ia menjadi murid dari wali Sufi Farid al-Din Ganj Shukr, yang dikenal sebagai Baba Farid. {cite:wikipedia-nizam-al-din-awliya-en}. Ia biasa mengunjungi yang terbaik setiap tahun untuk menghabiskan Ramadan di rumah sheikh-nya {cite:wikipedia-nizam-al-din-awliya-en}. Pada kunjungan ketiganya, Paus Farid mengangkatnya sebagai penerusnya. {cite:wikipedia-nizam-al-din-awliya-en}. Artikel dalam bahasa Urdu mendedikasikan bagian untuk janji dan suksesi Baba Farid. {cite:wikipedia-nizam-al-din-awliya-ur}.
+At Ajodhan he became a disciple of the Sufi saint Fariduddin Ganjshakar, commonly known as Baba Farid {cite:wikipedia-nizam-al-din-awliya-en}. He visited Ajodhan each year to spend Ramadan with his master {cite:wikipedia-nizam-al-din-awliya-en}. On his third visit, Baba Farid made him his successor {cite:wikipedia-nizam-al-din-awliya-en}. The Urdu article devotes a section to his discipleship and succession under Baba Farid {cite:wikipedia-nizam-al-din-awliya-ur}.
 
-## Khanqah Delhi dan Kematiannya
+## The Delhi khanqah and death
 
-Ia menetap di Ghayathpur, Delhi, di mana khanqah-nya menarik para pelajar dan pengunjung dari berbagai latar belakang, sementara ia menolak melayani istana sultan {cite:wikipedia-nizam-al-din-awliya-en}. Artikel tersebut menyebutkan leluhurnya dalam ordo Jashti — Farid al-Din Ganj Shukr, Qutb al-Din Bakhtiyar Kaki, dan Mu'in al-Din Jashti — para master dari seri ordo spiritual {cite:wikipedia-nizam-al-din-awliya-en}. Ia meninggal di Delhi pada 3 April 1325 H, setara dengan 18 Rabi' al-Thani 725 H {cite:wikipedia-nizam-al-din-awliya-en}.
+He settled at Ghiyaspur in Delhi, where his khanqah drew students and visitors from every rank while he himself refused service at the sultans' court {cite:wikipedia-nizam-al-din-awliya-en}. His predecessors in the Chishti chain — Fariduddin Ganjshakar, Qutbuddin Bakhtiyar Kaki and Moinuddin Chishti — are named in the article as the masters of the order's spiritual chain {cite:wikipedia-nizam-al-din-awliya-en}. He died at Delhi on 3 April 1325, given as 18 Rabi al-Thani 725 AH {cite:wikipedia-nizam-al-din-awliya-en}.

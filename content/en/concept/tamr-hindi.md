@@ -2,27 +2,26 @@
 id: concept/tamr-hindi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tamr-hindi.md}
+translators: [ai]
 ---
 
 ## Nature
-Terkenal; diimpor dari India {cite:canon-ibn-sina-print-v1 p.686}
+Well known; it is brought from India {cite:canon-ibn-sina-print-v1 p.686}
 
-## Seleksi
-Yang terbaik dan terbaik adalah yang segar yang belum layu atau layu, serta keasaman sejatinya {cite:canon-ibn-sina-print-v1 p.686}
+## Choice
+The best and finest is the new, fresh one that has not withered or shrivelled, and whose sourness is true {cite:canon-ibn-sina-print-v1 p.686}
 
 ## Temperament
-Kelas dua dingin dan kering {cite:canon-ibn-sina-print-v1 p.686}
+Cold and dry in the second degree {cite:canon-ibn-sina-print-v1 p.686}
 
-## Kata kerja dan Properti
-Disinfektan yang lebih presisi daripada EGAS dan kelembapan yang lebih rendah {cite:canon-ibn-sina-print-v1 p.686}
+## Actions and properties
+A purgative subtler than the ijjas and less moist {cite:canon-ibn-sina-print-v1 p.686}
 
-## Organ makanan
-Obat ini bermanfaat untuk muntah dan haus saat demam, serta mengencangkan perut yang kendur akibat sering muntah {cite:canon-ibn-sina-print-v1 p.686}
+## Digestion and the organs of nourishment
+It benefits vomiting and thirst in fevers, and tightens the stomach slackened by much vomiting {cite:canon-ibn-sina-print-v1 p.686}
 
 ## Excretory organs
-Dia mengurai empedu kuning; buku itu menyebutkan dosis khusus merebusnya, yang ditinggalkan di sini {cite:canon-ibn-sina-print-v1 p.686}
+It loosens yellow bile; the book states the amount of a draught of its decoction, left out here {cite:canon-ibn-sina-print-v1 p.686}
 
 ## Fevers
-Obat ini bermanfaat untuk demam yang sering pingsan dan diare, terutama jika perlu melunakkan usus {cite:canon-ibn-sina-print-v1 p.686}
+It benefits fevers with fainting and distress, especially when softening of the bowels is needed {cite:canon-ibn-sina-print-v1 p.686}

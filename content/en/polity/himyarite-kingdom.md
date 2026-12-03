@@ -2,24 +2,23 @@
 id: polity/himyarite-kingdom
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/himyarite-kingdom.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Kerajaan [[group/himyar|Keledai]] Raja [[place/yemen|Yaman]] Setelah [[polity/kingdom-of-saba|Saba]]: Himyar mendominasi Kerajaan Saba pada era yang dinilai oleh nektar segel sejak 115 SM, dan menjadikan Ridan sebagai ibu kota menggantikan Marib, yang kemudian dinamai Ridan Dhofar dan reruntuhannya di Gunung Madwar dekat Yarim {cite:mubarakpuri-raheeq p.24} {cite:tafhim-al-quran 4/195-198}.
+## Summary
+The kingdom of [[group/himyar|Himyar]] was the ruler of [[place/yemen|Yemen]] after [[polity/kingdom-of-saba|Saba]]. Himyar prevailed over the kingdom of Saba in the period that The Sealed Nectar dates from 115 BCE, and took Raydan as its capital instead of Marib. Raydan was then called Zafar, and its ruins lie on Mount Mudawwar near Yarim {cite:mubarakpuri-raheeq p.24} {cite:tafhim-al-quran 4/195-198}.
 
-## Degenerasi
-Selama periode ini, penurunan dan kemunduran mereka dimulai, karena perdagangan mereka sebagian besar gagal menguasai [[polity/nabataean-kingdom|Orang Nabatean]] di Hejaz utara pertama, kemudian karena dominasi Romawi atas jalur perdagangan maritim setelah pengaruh mereka atas Mesir, Suriah, dan Hejaz utara kedua, dan ketiga karena persaingan antar suku. Elemen-elemen ini menyebabkan perpecahan dan migrasi keluarga Al-Qahtan {cite:mubarakpuri-raheeq p.24}.
+## The decline
+In this period they began to fall and decline. Their trade largely failed: first because the Nabataeans extended their control over northern Hijaz; second because the Romans came to dominate the sea trade routes after extending their power over Egypt, Syria and northern Hijaz; and third because of rivalry between the tribes. These factors caused the dispersal and migration of the Qahtanites {cite:mubarakpuri-raheeq p.24}.
 
-## Periode Gangguan (mulai 300 M)
-Yaman dilanda kerusuhan, kudeta, dan perang saudara yang membuat mereka rentan terhadap orang asing hingga mereka mengakhiri kemerdekaan: Romawi masuk [[place/aden|Aden]] Dengan bantuan mereka, Abyssinia pertama kali menduduki Yaman pada tahun 340 M, memanfaatkan persaingan antara Hamadan dan Himyar, dan pendudukan mereka berlanjut hingga tahun 378 M ([[event/first-abyssinian-occupation-of-yemen|Pendudukan Abyssinia Pertama]]) {cite:mubarakpuri-raheeq p.24}. Kemudian Yaman memperoleh kemerdekaannya, tetapi retakan mulai runtuh di Bendungan Marib hingga [[event/flood-of-al-aram|Banjir Pepohonan]] Tahun 450 M atau 451 M {cite:mubarakpuri-raheeq p.24}. Pada tahun 523 M, ia memimpin [[person/dhu-nuwas|Dhu Nawas]] Orang Yahudi membawanya kepada orang Kristen Najran ([[event/massacre-of-najran|alur]]), yang menyebabkan kaisar Romawi Abyssinia menghasut dan menduduki Yaman kembali pada tahun 525 M ([[event/abyssinian-occupation-of-yemen|Pendudukan Abyssinia Kedua]]) {cite:mubarakpuri-raheeq p.24} {cite:mubarakpuri-raheeq p.25}. Setelah Pertempuran Gajah, orang Yaman mencari bantuan dari Persia dan meraih kemerdekaan pada tahun 575 M di bawah kepemimpinan Ma'ad Yakarb bin [[person/sayf-ibn-dhi-yazan|Saif Dhi Yazan]] Al-Himyari dibunuh, raja dipisahkan dari Wangsa Dhi Yazan, dan Yaman menjadi provinsi Persia ([[event/persian-rule-of-yemen|Provinsi Persia]]) {cite:mubarakpuri-raheeq p.25}.
+## The age of upheaval (from 300 CE)
+Upheavals, coups and civil wars followed one another in Yemen, leaving it open to foreigners until they ended its independence. The Romans entered [[place/aden|Aden]], and with their help the Abyssinians occupied Yemen for the first time in 340 CE, exploiting the rivalry between Hamdan and Himyar. Their occupation lasted until 378 CE ([[event/first-abyssinian-occupation-of-yemen|the first Abyssinian occupation]]) {cite:mubarakpuri-raheeq p.24}. Then Yemen regained its independence, but breaches began to appear in the Marib dam, until [[event/flood-of-al-aram|the Flood of al-Arim]] in 450 or 451 CE {cite:mubarakpuri-raheeq p.24}. In 523 CE, [[person/dhu-nuwas|Dhu Nuwas]], the Jewish ruler, led his campaign against the Christians of Najran ([[event/massacre-of-najran|the Ditch]]). As a result, the Roman emperors incited the Abyssinians, who occupied Yemen again in 525 CE ([[event/abyssinian-occupation-of-yemen|the second Abyssinian occupation]]) {cite:mubarakpuri-raheeq p.24} {cite:mubarakpuri-raheeq p.25}. After the Battle of the Elephant, the Yemenis called on the Persians and gained independence in 575 CE, led by Ma'dikarib ibn [[person/sayf-ibn-dhi-yazan|Sayf Dhi Yazan]] al-Himyari. He was then assassinated, the kingship passed away from the house of Dhi Yazan, and Yemen became a Persian governorship ([[event/persian-rule-of-yemen|the Persian rule]]) {cite:mubarakpuri-raheeq p.25}.
 
-## Agama
-Yudaisme memasuki Yaman sebelum [[person/tuban-asad-abu-karib|Tampaknya yang paling bahagia di antara ayahku marah]] {cite:mubarakpuri-raheeq p.40}, dan mengutuk pria Majus dari Yaman selama pendudukan Persia {cite:mubarakpuri-raheeq p.41}.
+## Religion
+Judaism entered Yemen through [[person/tuban-asad-abu-karib|Tubban As'ad Abu Karib]] {cite:mubarakpuri-raheeq p.40}. Some men of Yemen adopted Zoroastrianism during the Persian occupation {cite:mubarakpuri-raheeq p.41}.
 
-## Catatan untuk Peneliti
-Tanggal adalah perkiraan penulis, dan ia menunjukkan perbedaan signifikan antar sumber dalam menentukan tahun. {cite:mubarakpuri-raheeq p.25}.
+## Notes for researchers
+The dates are the author's estimates. He points out the wide disagreement among the sources over the years {cite:mubarakpuri-raheeq p.25}.
 
-## Untuk pengunjung muda
-Himyar memerintah Yaman setelah Saba, lalu melemah saat Abyssinia menduduki wilayah mereka dua kali, dan kemudian Persia menguasainya sampai Islam datang.
+## For young visitors
+Himyar ruled Yemen after Saba. Then it weakened, the Abyssinians occupied its lands twice, and the Persians ruled it until Islam came.

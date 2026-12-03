@@ -2,13 +2,12 @@
 id: person/yazdegerd-iii
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yazdegerd-iii.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Raja terakhir bangsa Sasanian. Ketika keadaan memburuk bagi bangsa Persia, Rostam dan Al-Fayruzan mencari putra-putra Khosrow. Dikatakan bahwa seorang anak laki-laki bernama Yazdegerd berasal dari garis keturunan Shahryar ibn Khosrow, dan ibunya berasal dari Baduria, dan mereka membawanya bersamanya {cite:tabari-tarikh-abu-al-fadl j.3 p.477}.
+The last of the Sasanian kings. When affairs grew hard for the Persians, Rustam and al-Firuzan searched for the sons of Khusraw. It is said that a boy named Yazdegerd remained, of the line of Shahriyar ibn Khusraw, whose mother was from Badurya, and they took her with him {cite:tabari-tarikh-abu-al-fadl j.3 p.477}.
 
-## Pelarian dan kematiannya
-Ia melarikan diri ke Khorasan pada tahun 30 H {cite:tabari-tarikh-abu-al-fadl j.4 p.286}. Indeks Al-Tabari mencatat kematiannya pada tahun 31 H {cite:tabari-tarikh-abu-al-fadl j.4 p.581}.
+## His flight and death
+He fled to Khurasan in the year thirty AH {cite:tabari-tarikh-abu-al-fadl j.4 p.286}. The index of al-Tabari records his death in the year 31 AH {cite:tabari-tarikh-abu-al-fadl j.4 p.581}.
 
-Al-Baldhuri menceritakan bahwa ia melarikan diri dari para pengklaim ke Helwan, lalu ke Isfahan, kemudian ke Istakhar, Kerman, Sistan, dan Khorasan. Kemudian Al-Mahawi, Sayyid Marw, bersekutu dengan Nazaq Tarkhan melawannya dan dibunuh di rumah Tahan di Al-Raghab. Dikatakan juga bahwa ia mencekik tali busur dan melemparkannya ke air {cite:futuh-buldan-maarif-1407}.
+al-Baladhuri reports that he fled from al-Mada'in to Hulwan, then to Isfahan, then Istakhr, Kirman, Sistan and Khurasan. Then Mahawayh, lord of Marw, with Nizak Tarkhan, combined against him, and he was killed at Bayt Tahhan on al-Raghab. It is also said that he was strangled with a bowstring and thrown into the water {cite:futuh-buldan-maarif-1407}.

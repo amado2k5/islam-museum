@@ -2,27 +2,26 @@
 id: concept/rasas
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/rasas.md}
+translators: [ai]
 ---
 
 ## Nature
-Dikatakan tentang pemisahan dari 'Asrub,' yang berarti 'qal'; adapun spudaj dan jenis persiapannya, kami akan menyebutkannya dalam 'al-Akrabidin' {cite:canon-ibn-sina-print-v1 p.668}
+It was said in the chapter on usrub, and this is the qal'i; as for its isfidhaj and the kinds of its preparation, we shall mention them in the Aqrabadhin {cite:canon-ibn-sina-print-v1 p.668}
 
-## Seleksi
-Hal terindah dari itu adalah bentuk gosong dan rempahnya, dan baunya harus dilindungi saat dibakar {cite:canon-ibn-sina-print-v1 p.668}
+## Choice
+The finest of it is the burnt form and the isfidhaj, and its smell must be guarded against when it is burnt {cite:canon-ibn-sina-print-v1 p.668}
 
 ## Temperament
-dingin dan lembap {cite:canon-ibn-sina-print-v1 p.668}
+Cold and moist {cite:canon-ibn-sina-print-v1 p.668}
 
-## Kata kerja dan Properti
-Bentuk pembakarannya memiliki kekuatan tersembunyi dan lembut, melelehkan dan memotong darah; sveage khususnya bersifat perekat dan didinginkan, dengan kekuatan membakar Totia; dan suara rasas seperti kekuatan pembakar. {cite:canon-ibn-sina-print-v1 p.668}
+## Actions and properties
+Its burnt form has a subtilising, softening and dissolving power and cuts blood; its isfidhaj is gluey and cooling, with the power of burnt tutiya; and the dross of rasas is like the power of the burnt {cite:canon-ibn-sina-print-v1 p.668}
 
 ## Swellings and pustules
-Ketika digosok dengan minuman (sirup) atau sesuatu yang serupa, atau dengan jus dingin, ini membantu mengurangi kembung. {cite:canon-ibn-sina-print-v1 p.668}
+When rubbed down with a drink (sharab) or the like, or with one of the cold juices, it benefits swellings {cite:canon-ibn-sina-print-v1 p.668}
 
 ## Wounds and ulcers
-Obat ini bermanfaat bagi tukak yang tersembunyi dan merayap, dan svidag mengisi luka yang dalam dengan daging {cite:canon-ibn-sina-print-v1 p.668}
+It benefits hidden and creeping ulcers, and the isfidhaj fills deep ulcers with flesh {cite:canon-ibn-sina-print-v1 p.668}
 
-## toksin
-Svedagh, yang ia gosokkan pada sengatan kalajengking laut dan naga laut, menguntungkannya {cite:canon-ibn-sina-print-v1 p.668}
+## Poisons and bites
+Its isfidhaj, rubbed on the sting of the sea scorpion and the sea dragon, benefits it {cite:canon-ibn-sina-print-v1 p.668}

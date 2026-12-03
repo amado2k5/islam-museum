@@ -2,17 +2,13 @@
 id: concept/hidayat-al-quran
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hidayat-al-quran.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Tujuan pertama dari interpretasi, menurut saya, [[person/rashid-rida|Mohammad Rashid Reda]], yaitu memahami Al-Quran sebagai agama penasihat yang membawa orang menuju kebahagiaan mereka di dunia ini dan akhirat. Ia menyebutkan hal ini dalam pengantar komentarnya, dan mengatakan bahwa pembahasan tentang retorika, aturan, cerita, yurisprudensi, dan teologi mengikuti atau melayani tujuan ini {cite:tafsir-manar-v01 p.21}.
+## Summary
+The first aim of exegesis, in the view of [[person/rashid-rida|Muhammad Rashid Rida]], is that the Qur'an be understood as a religion of guidance that leads people to their happiness in this world and the next. He states this in the introduction to his commentary, and says that discussion of rhetoric, grammar, stories, jurisprudence and theology follows this aim or serves it {cite:tafsir-manar-v01 p.21}.
 
-## Jenis interpretasi yang dimaksudkan
-Reda membedakan antara interpretasi kering, yang hanya bertujuan untuk menyelesaikan makna kata dan menganalisis kalimat, dan interpretasi, yang menggabungkan kondisi yang diperlukan untuk memenuhi tujuannya, yaitu menyampaikan makna yang dimaksud dan kebijaksanaan legislasi dengan cara yang menarik hati untuk bertindak. Jenis kedua dianggap sebagai komitmen kolektif {cite:tafsir-manar-v01 p.25} {cite:tafsir-manar-v01 p.26}.
+## The kind of exegesis intended
+Rida distinguishes between a dry exegesis that aims only at solving the meanings of words and parsing sentences, and an exegesis that gathers the required conditions so that it can serve its purpose, which is to convey the intended meaning and the wisdom of the legislation in a way that draws hearts to act. He considers the second kind a collective obligation {cite:tafsir-manar-v01 p.25} {cite:tafsir-manar-v01 p.26}.
 
-## Sudut pandang Mohamed Abdu
-Reza mengutip gurunya [[person/muhammad-abduh|Mohamed Abdu]] Panduan Al-Qur'an itu adalah tujuan utama membaca Tafsir {cite:tafsir-manar-v01 p.26}.
-
-## In the Encyclopedia of Islamic Content
-Kartu ini menggambarkan Al-Qur'an sebagai menggabungkan kekuatan kefasihan dengan kesempurnaan bimbingan, dan mengingatkan kita bahwa Al-Qur'an menjawab pertanyaan seperti dari mana kita berasal, mengapa kita hidup, dan di mana takdir kita, serta menetapkan aturan moral dan legislatif yang menjadi benar bagi kehidupan duniawi dan akhirat manusia. {cite:islamenc 115/35841}
+## The view of Muhammad Abduh
+Rida quotes his teacher [[person/muhammad-abduh|Muhammad Abduh]] that being guided by the Qur'an is the primary purpose of reading the exegesis {cite:tafsir-manar-v01 p.26}.

@@ -2,13 +2,12 @@
 id: event/egypt-famine-596
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/egypt-famine-596.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pada tahun 596 H, Sungai Nil di Mesir berhenti tanpa mencapai tiga belas hasta, dan terjadi krisis kelaparan hebat yang berlangsung hingga 598 H, seperti yang diceritakan oleh Al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p. 694-695}
+In 596 AH the Nile stopped in Egypt without rising to thirteen cubits, and a severe dearth and famine came, which lasted into the year 598 AH, as al-Suyuti relates. {cite:tarikh-khulafa-minhaj-1434 p. 694-695}
 
-## Apa yang dikatakan Al-Soyuti
-Disebutkan bahwa orang memakan bangkai dan daging manusia, dan hal ini menyebar serta diketahui. Ia mengatakan mereka bahkan sampai menggali kuburan dan memakan orang mati. Kematian karena kelaparan begitu umum sehingga seorang pria yang berjalan hanya melihat orang yang mati atau sekarat. Desa-desa dihancurkan, dan para pelancong melewati desa-desa dengan rumah terbuka dan penduduknya meninggal. {cite:tarikh-khulafa-minhaj-1434 p. 694-695}
+## What al-Suyuti relates
+He reports that people ate carrion and human flesh, and that this spread and became known. He says they went so far as to dig up graves and eat the dead. Death from hunger was so common that a man walking could see nothing but a dead or dying person. The villages perished, so a traveller would pass by a village with its houses open and its people dead. {cite:tarikh-khulafa-minhaj-1434 p. 694-695}
 
-Al-Suyuti menunjukkan bahwa Al-Dhahabi menceritakan kisah-kisah menyakitkan tentang topik ini. {cite:tarikh-khulafa-minhaj-1434 p. 694-695}
+Al-Suyuti notes that al-Dhahabi related stories about this that are very harrowing. {cite:tarikh-khulafa-minhaj-1434 p. 694-695}

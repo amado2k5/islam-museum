@@ -2,29 +2,18 @@
 id: concept/kharaj
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/kharaj.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Kharaj, dalam penggunaan Al-Baladhuri, adalah pajak tanah dan tanaman yang dikenakan kepada orang-orang damai dan masyarakat dhimmi. Ini adalah istilah umum di mana jizya pada kepala dan persepuluhan pada tanah jatuh. {cite:futuh-buldan-maarif-1407}
+## Overview
+In al-Baladhuri's usage, *kharaj* is the tax on land and produce levied on the people of settlement treaties and on the protected people (*dhimmis*). It is the general name under which the poll tax on heads and the tithe on land fall. {cite:futuh-buldan-maarif-1407}
 
 ## Najran
-Dalam kitab nabi untuk [[place/najran|Najran]] Pot yang diresepkan disebut 'kendi Kharaj,' dikumpulkan di Safar dan Rajab, dua ribu kendi senilai satu ons. Ketika penduduk Najran menawarkan kekurangan mereka pada [[person/umar-ibn-abd-al-aziz|Omar bin Abdulaziz]] Dia mengatakan bahwa dia melihat perdamaian ini sebagai upeti atas kepala mereka, bukan perdamaian atas tanah mereka. {cite:futuh-buldan-maarif-1407 p. 87-91}
+In the Prophet's letter to [[place/najran|Najran]], the garments imposed were called "the garments of the *kharaj*." They were collected in Safar and Rajab: two thousand garments, each valued at an ounce. When the people of Najran presented their deficiency to [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]], he said that he regarded this settlement as a *jizya* on their heads, not a treaty over their lands. {cite:futuh-buldan-maarif-1407 p. 87-91}
 
-## Taif
-Al-Baladhuri menceritakan bahwa Umar menulis kepada masyarakat Taif di kebun anggur bahwa tidak ada persembahan di atasnya. Ia menyebutkan aliran Al-Thawri, Abu Yusuf, Malik, dan lainnya mengenai kewajiban amal atas biji-bijian dan buah-buahan, serta nisab lima wasq. {cite:futuh-buldan-maarif-1407 p. 78}
+## Ta'if
+Al-Baladhuri reports that Umar wrote to the people of Ta'if about their vines that no tithe was due on them. He mentions the views of al-Thawri, Abu Yusuf, Malik, and others on the obligation of alms on crops and fruits, and the threshold of five *awsuq*. {cite:futuh-buldan-maarif-1407 p. 78}
 
-## Ibn Khordadbeh
-Ibn Khordadbeh menyerahkan catatan pajak untuk kharaj Al-Sawad, Kora, dan provinsi lain pada masanya. Ia mencocokkannya dengan pengumpulan Khosrow Abrowiz, yang berjumlah empat ratus dua puluh ribu mithqal pada tahun kedelapan belas pemerintahannya, dan kemudian enam ratus ribu mithqal setelahnya. Ia menyebutkan bahwa masyarakat Al-Sawad melarang penyembelihan ternak karena bajak berlebihan. {cite:masalik-mamalik-ibn-khurdadhbih pp. 13-18}
+## Ibn Khurradadhbih
+Ibn Khurradadhbih presented a land-tax register for the *kharaj* of al-Sawad, its districts, and the other provinces of his time. He compared it with the revenue of Khusraw Parviz, which reached four hundred and twenty million mithqals in the eighteenth year of his reign, and then six hundred million mithqals after that. He notes that the people of al-Sawad prohibited the slaughter of cattle so that ploughing would multiply. {cite:masalik-mamalik-ibn-khurdadhbih pp. 13-18}
 
-lihat [[concept/jizya|Jizya]] و [[concept/kharaj-lands|Aturan atas tanah Kharaj]].
-
-
-## Kharaj: Sewa tanah atau pajaknya
-Penulis menyebutkan bahwa kharaj merujuk pada jizya, sewa, dan hasil, dan salah satu maknanya adalah sewa jika negara adalah negara sewa, seperti yang dikatakan Ibn Taymiyyah {cite:usul-iqtisad-islami-0660 p. 240}.
-
-Ada dua jenis abses: abses jumlah tetap dan abses hasil petani yang berbagi hasil. Jumlahnya bervariasi tergantung pada kualitas tanah, budidaya, dan minuman. Penentuan untuk setiap jenis disebut 'sulaman kharaj' {cite:usul-iqtisad-islami-0660 p. 240}.
-
-Pajak (kharaj) harus adil; baik kenaikan tidak membebani pembayar pajak, maupun penurunan tidak merugikan rakyat pajak tersebut. Penulis mengutip Abu Yusuf bahwa ketidakadilan mengurangi pajak, dan menaikkan tarif mengurangi hasil {cite:usul-iqtisad-islami-0660 p. 241}.
-
-Penulis mengaitkan kharaj dengan hadits: 'kharaj dengan tanggung jawab' (lihat [[concept/kharaj-bil-daman|Abses dengan garansi]]) {cite:usul-iqtisad-islami-0660 p. 240}.
+See [[concept/jizya|the poll tax]] and [[concept/kharaj-lands|the rules on land of the kharaj]].

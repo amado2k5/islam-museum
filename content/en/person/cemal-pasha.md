@@ -2,27 +2,26 @@
 id: person/cemal-pasha
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/cemal-pasha.md}
+translators: []
 ---
 
-# Ahmed Gamal Pasha
+# Cemal Pasha
 
 ## Summary
-Ahmed Jamal Pasha (6 Mei 1872 – 21 Juli 1922), dalam Wikipedia bahasa Inggris 'Jamal Pasha' sebagai Djemal, adalah seorang komandan militer dan politik Ottoman, salah satu dari 'Tiga Pasha' yang memimpin Asosiasi Persatuan dan Kemajuan serta secara efektif memerintah negara tersebut dari tahun 1913 hingga 1918. Ia adalah pengawas angkatan laut dan komandan Angkatan Darat Keempat di Suriah dan Palestina. {cite:wikipedia-cemal-pasha-en}
+Ahmed Cemal Pasha (6 May 1872 – 21 July 1922), on English Wikipedia "Djemal Pasha", was an Ottoman military commander and politician, one of the "Three Pashas" who led the Committee of Union and Progress and effectively ran the empire from 1913 to 1918. He was Minister of the Navy and commander of the Fourth Army in Syria and Palestine. {cite:wikipedia-cemal-pasha-en}
 
-## Kenaikannya di Union dan Promosi
-Ia lahir di Mytilene di pulau tersebut, putra dari apoteker militer Mehmet Naseeb Efendi dan Benaz Khanim. Ia belajar di Quli dan Akademi Militer, lulus sebagai perwira staf pada tahun 1895. Di Thessaloniki, ia bergabung dengan Perhimpunan rahasia Persatuan dan Kemajuan saat itu dan mengorganisir sayap militernya. Setelah revolusi tahun 1908, ia dikirim untuk menumpas pemberontakan Armenia di Adana pada tahun 1909, diangkat menjadi gubernur Baghdad pada Agustus 1911, dan setelah serangan Upper Porte pada tahun 1913, ia menjadi gubernur militer Istanbul. Pada Maret 1914, ia menjadi direktur angkatan laut dan menjabat hingga Oktober 1918. {cite:wikipedia-cemal-pasha-en} {cite:wikipedia-cemal-pasha-tr}
+## Rise in the CUP
+He was born at Mytilene on Lesbos, the son of the military pharmacist Mehmed Nesib Efendi and Binnaz Hanım, and educated at Kuleli and the War College, graduating as a staff captain in 1895. In Salonica he joined the then-secret Committee of Union and Progress and organised its military wing. After the 1908 revolution he was sent to suppress the Armenian revolt at Adana in 1909, appointed governor of Baghdad in August 1911, and after the 1913 Raid on the Sublime Porte became Istanbul's military governor. In March 1914 he became Minister of the Navy, a post he held until October 1918. {cite:wikipedia-cemal-pasha-en} {cite:wikipedia-cemal-pasha-tr}
 
-## Suriah dan Catatan yang Diperdebatkan
-Pada November 1914, ia memimpin Tentara Keempat kampanye Terusan Suez dan kemudian memerintah Suriah dan Palestina. Di sana ia memerintahkan pengadilan militer yang menggantung nasionalis Arab di Beirut pada 21 Agustus 1915, dan di Damaskus serta Beirut pada 6 Mei 1916—total 34 eksekusi dari 1915–1916—dikenal oleh orang Suriah dan Lebanon sebagai tukang jagal; 6 Mei tetap menjadi Hari Martir di Suriah dan Lebanon. Ia juga memerintahkan deportasi orang Yahudi Jaffa pada tahun 1917, dan pembantaian Tafas secara bertahap menjadi salah satu pertempurannya. Adapun perannya dalam Genosida Armenia, para sejarawan memperdebatkannya: artikel berbahasa Inggris menyampaikan penilaian Wolfgang Ghost bahwa ia menyelamatkan sekitar 150.000 orang Armenia dalam kondisi mengerikan sambil membantu membunuh 150.000 lainnya, dan argumen Umit Kurt bahwa ia lebih memilih konversi paksa dan asimilasi daripada pembunuhan, yang tidak membebaskannya dari label pelaku genosida; artikel Turki menggambarkannya sebagai salah satu arsitek undang-undang deportasi. {cite:wikipedia-cemal-pasha-en} {cite:wikipedia-cemal-pasha-tr}
+## Syria, and the contested record
+In November 1914 he took command of the Fourth Army for the Suez Canal expeditions and then governed Syria and Palestine. There he ordered courts-martial that hanged Arab nationalists in Beirut on 21 August 1915 and in Damascus and Beirut on 6 May 1916 — 34 executed in 1915–1916 in all — and Syrians and Lebanese knew him as as-Saffāḥ, "the Bloodshedder"; 6 May is still Martyrs' Day in Syria and Lebanon. He also ordered the 1917 deportation of the Jews of Jaffa, and the Tafas massacre is listed among his battles. On the Armenian genocide his role is contested by historians: the English article reports Wolfgang Gust's assessment that he preserved the lives of perhaps 150,000 Armenians in terrible conditions while helping to kill another 150,000, and Ümit Kurt's argument that he favoured forced conversion and assimilation over killing, which does not exempt him from the label génocidaire; the Turkish article calls him one of the architects of the Tehcir deportation law. {cite:wikipedia-cemal-pasha-en} {cite:wikipedia-cemal-pasha-tr}
 
-## Pelarian, kematian, dan pemakamannya
-Setelah kekalahan Ottoman, ia melarikan diri bersama Anwar dan Talat pada November 1918. Pengadilan militer Turki menuduhnya membantai warga Arab dan menjatuhkan hukuman mati secara in absentia. Ia bekerja sebagai penasihat militer untuk tentara Afghanistan, lalu pergi ke Tbilisi sebagai perwira penghubung untuk Soviet. Di sana, pada 21 Juli 1922, anggota Persatuan Revolusi Armenia membunuhnya sebagai bagian dari Operasi Nemesis. Jenazahnya dipindahkan ke Erzurum dan dimakamkan di Pemakaman Martir Karskapi. {cite:wikipedia-cemal-pasha-en} {cite:wikipedia-cemal-pasha-tr}
+## Flight, death and burial
+After the Ottoman defeat he fled with Enver and Talaat in November 1918. A Turkish military court accused him of massacring Arab subjects and sentenced him to death in absentia. He worked as a military adviser modernising the Afghan army, then went to Tbilisi as a liaison to the Soviets. There, on 21 July 1922, Armenian Revolutionary Federation members assassinated him, as part of Operation Nemesis. His body was brought to Erzurum and buried at the Karskapı Martyrs' Cemetery. {cite:wikipedia-cemal-pasha-en} {cite:wikipedia-cemal-pasha-tr}
 
-## Masalah agamanya
-Artikel berbahasa Inggris tidak menyebutkan agamanya. Kotak artikel Turki memberikan Islam dalam bentuk umum, dan Wikidata memberikan referensi impor dari proyek Wikimedia kepada Islam — yang merupakan keluarga nilai kotak tersebut, bukan sebagai bukti sekunder independen, dan tidak ada sumber yang menyebutnya sekolah. Menurut aturan sumber museum, kepercayaannya dicatat secara anonim. {cite:wikipedia-cemal-pasha-en} {cite:wikipedia-cemal-pasha-tr} {cite:wikidata-cemal-pasha}
+## The question of his religion
+The English article states no religion for him. The Turkish article's infobox gives Islam generically, and Wikidata gives Islam with a reference that is an import from a Wikimedia project — the same family as the infobox value, not a second independent attestation, and no source names any school for him. Under the museum's two-source rule his faith is therefore recorded as unknown. {cite:wikipedia-cemal-pasha-en} {cite:wikipedia-cemal-pasha-tr} {cite:wikidata-cemal-pasha}
 
 ## Sources
-- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

@@ -2,26 +2,27 @@
 id: question/is-unattested-inference-istidlal-a-proof
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/is-unattested-inference-istidlal-a-proof.md}
+translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
+status:
+  review: published
+provenance: { generated_by: "Claude Code (OCR-harvest worker L)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "burhan-juwayni-mostafa pp. 674-678 (paras 1127-1140); translated from the Arabic page" }
 ---
-## Ringkasan
-dia memperumit [[person/imam-al-haramayn-al-juwayni|Imam Dua Masjid Suci Al-Juwayni]] "Buku Keempat" dari "[[work/al-burhan-fi-usul-al-fiqh|Buktinya]]" untuk penalaran, dan ia mendefinisikannya sebagai makna yang menyiratkan penilaian yang sesuai dengan apa yang dibutuhkan pemikiran rasional tanpa konjugasi prinsip yang disepakati, dan penalaran akusatif digunakan dalam kasus ini. {cite:burhan-juwayni-mostafa p. 674} Ia mengatakan bahwa para sarjana yang dihormati berbeda pendapat dalam tiga aliran pemikiran. {cite:burhan-juwayni-mostafa p. 675}
+## Summary
+[[person/imam-al-haramayn-al-juwayni|Imam al-Haramayn al-Juwayni]] devotes the "fourth book" of [[work/al-burhan-fi-usul-al-fiqh|al-Burhan]] to inference (istidlal), defining it as a meaning that suggests and suits a ruling to rational reflection without an agreed base, to which reasoning by cause applies. {cite:burhan-juwayni-mostafa p. 674} He says the recognised scholars divided over it into three positions. {cite:burhan-juwayni-mostafa p. 675}
 
-## Tiga aliran pemikiran yang diceritakan oleh Al-Juwaini
-- **Tanggapan**: Hakim memutuskan [[person/al-baqillani|Al-Baqillani]] Dan kelompok teolog dari Companions menolak argumen tersebut dan membatasi maknanya pada apa yang didasarkan pada sebuah prinsip. {cite:burhan-juwayni-mostafa p. 674}
-- **Pengambilalihan Mutlak**: Al-Juwaini dikaitkan dengan [[person/malik-ibn-anas|Malik ibn Anas]] Diperbolehkan mengikuti bentuk reformasi dan kebijaksanaan yang dekat atau jauh dari sumber teks jika tidak ada sumber dari Al-Qur'an, Sunnah, atau konsensus, dan ia menyebutnya sebagai "berlebihan" dalam hal ini. {cite:burhan-juwayni-mostafa p. 674} {cite:burhan-juwayni-mostafa p. 675}
-- **Mengambil kondisi kedekatan**: dikaitkan dengan [[person/al-shafii|Al-Shafi'i]] Sebagian besar sahabat Abu Hanifa mengandalkan penalaran, meskipun tidak didasarkan pada putusan yang awalnya disepakati, asalkan tidak dikecualikan atau diabaikan, dan kepentingan serupa dengan yang dipertimbangkan secara konsensus. {cite:burhan-juwayni-mostafa p. 674} {cite:burhan-juwayni-mostafa p. 675}
+## The three positions as al-Juwayni reports them
+- **Rejection**: al-Qadi [[person/al-baqillani|al-Baqillani]] and groups of the school's theologians rejected inference and limited meaning to what rests on a base. {cite:burhan-juwayni-mostafa p. 674}
+- **Unrestricted acceptance**: al-Juwayni attributes to [[person/malik-ibn-anas|Malik ibn Anas]] allowing the following of considerations of interest and soundness whether near to or far from the texts, so long as no base in the Book, sunna or consensus excludes them, and describes him as having "gone to excess" in this. {cite:burhan-juwayni-mostafa p. 674} {cite:burhan-juwayni-mostafa p. 675}
+- **Acceptance on condition of closeness**: he attributes to [[person/al-shafii|al-Shafi'i]] and most followers of Abu Hanifa relying on inference even without an agreed base, provided it is not remote or excessive and the interests resemble those agreed to be valid. {cite:burhan-juwayni-mostafa p. 674} {cite:burhan-juwayni-mostafa p. 675}
 
-## Hajja al-Baqillani
-Al-Juwayni menceritakan bahwa hakim berargumen bahwa Al-Qur'an dan Sunnah diterima dengan penerimaan, dan konsensus melekat padanya. Analogi yang didasarkan pada konsensus bergantung pada prinsip yang disepakati, sedangkan penalaran tidak memiliki dasar; makna tidak didefinisikan secara ketat oleh prinsip-prinsip tersebut, dan Syariah bergantung pada mengikuti pendapat dan kebijaksanaan para resi, yang berbeda menurut waktu, tempat, dan jenis ciptaan. {cite:burhan-juwayni-mostafa p. 675}
+## Al-Baqillani's argument
+Al-Juwayni reports that al-Qadi argued that the Book and the sunna are received with acceptance, consensus joins them, and analogy based on consensus relies on an agreed base, whereas inference has no base to attest it; and that if meanings are not bounded by bases they cannot be controlled, and the law reverts to following opinion and the wisdom of sages, varying with time, place and kinds of people. {cite:burhan-juwayni-mostafa p. 675}
 
-## Hajja al-Shafie
-Al-Juwayni menceritakan bahwa Al-Shafi'i berargumen bahwa kita tahu pasti bahwa tidak ada peristiwa tanpa perintah dari Tuhan, dan bahwa para imam sebelumnya tidak tanpa putusan karena banyak masalah, dan jika keberatan atas putusan dibatasi pada teks eksplisit dan maknanya, cakupan ijtihad tidak akan luas, karena hanya mencakup 'ruang laut' dalam lingkup Syariah. {cite:burhan-juwayni-mostafa p. 676} Hal ini didukung oleh fakta bahwa para Sahabat, dalam sesi konsultasi, awalnya tidak membuka jalan lalu memicu makna; sebaliknya, mereka terlibat dalam masalah pendapat tanpa memperhatikan prinsip-prinsip. {cite:burhan-juwayni-mostafa p. 676} {cite:burhan-juwayni-mostafa p. 677} Al-Juwayni mengatakan bahwa siapa pun yang mengikuti kata-kata Al-Shafi'i akan melihat bahwa ia mengaitkan keputusan-keputusan dengan makna mursal; jika tidak ada, ia beralih ke prinsip-prinsip tersebut sebagai persamaan. {cite:burhan-juwayni-mostafa p. 677}
+## Al-Shafi'i's argument
+Al-Juwayni reports that al-Shafi'i argued that we know for certain that no event lacks a ruling of God; that the earlier imams left no event, for all the multitude of questions, without a ruling; and that if the sources of rulings were confined to the texts and their meanings, ijtihad would not have its breadth, since these are only "a handful from the sea" of the law. {cite:burhan-juwayni-mostafa p. 676} He supported this by noting that the Companions in their consultations did not first set up a base and then draw out a meaning, but reasoned without regard to bases. {cite:burhan-juwayni-mostafa p. 676} {cite:burhan-juwayni-mostafa p. 677} Al-Juwayni says anyone who follows al-Shafi'i's reasoning finds him attaching rulings to unattested meanings, and turning to bases by way of resemblance only when these are lacking. {cite:burhan-juwayni-mostafa p. 677}
 
-## Posisi Al-Juwaini
-Al-Juwayni percaya bahwa apa yang disebutkan hakim tentang pembubaran kendali dan penyerahan urusan pada pendapat orang rasional hanya mengikat Malik dan para pengikutnya "jika apa yang diceritakan darinya benar," dan ia mengatakan bahwa jika benar memegang setiap pendapat tanpa kedekatan, maka diperbolehkan bagi orang rasional yang paham politik untuk bertindak berdasarkan apa yang tidak eksplisit, yang ia anggap "wadah sulit yang tidak berani diambil oleh orang religius," karena pendapat berbeda menurut wilayah dan zaman. {cite:burhan-juwayni-mostafa p. 677} {cite:burhan-juwayni-mostafa p. 678}
+## Al-Juwayni's own position
+Al-Juwayni holds that al-Qadi's objection - loss of control and handing matters to the opinions of the wise - applies only to Malik and his circle "if what is reported of him is sound"; he argues that if every opinion could be followed without closeness, a wise man versed in governance could act on what seemed soundest to him wherever there is no text - "a hard mount no religious person would dare ride", since opinions vary with regions and times. {cite:burhan-juwayni-mostafa p. 677} {cite:burhan-juwayni-mostafa p. 678}
 
-## Apa yang tidak disebutkan di sini
-Pandangan Maliki tentang sekolah mereka di Al-Masalih al-Mursalah dari buku-buku mereka tidak disebutkan di sini, begitu pula bagian lain dari kitab tersebut dalam Dadawabat al-Shafi'i (hal. 679 dan seterusnya).
+## Not covered here
+The Malikis' own account of their doctrine of unattested interests, from their books, and the rest of the chapter on al-Shafi'i's conditions (p. 679 onwards) are not given here.

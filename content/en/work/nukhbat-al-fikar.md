@@ -2,19 +2,18 @@
 id: work/nukhbat-al-fikar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/nukhbat-al-fikar.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
-## Ringkasan
-Nisfat al-Fiqar fi Musalihat al-Folklore al-Hadithi oleh Ibn Hajar al-Asqalani (meninggal 852 H) — Beberapa halaman prosa yang mengumpulkan aturan ilmu hadits; penulis sendiri mengomentarinya dalam 'Nuzhat al-Nazar,' teks perantara al-Musta'il {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+## Summary
+Nukhbat al-Fikar in the terminology of the hadith folk by Ibn Hajar al-Asqalani (d. 852 AH) — a few pages of prose gathering the rules of hadith science; the author commented it himself in 'Nuzhat al-Nazar', the intermediate mustalah text {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## Penulis
-Penulis: Ibn Hajar al-Asqalani, Shaykh al-Islam dan penulis Fath al-Bari.
+## The author
+المؤلف: ابن حجر العسقلاني شيخ الإسلام وصاحب فتح الباري.
 
-## Komentar dan Pengajaran
-Buku ini memiliki banyak komentar, termasuk komentar penulis "Nuzhat al-Nazar," komentar Mulla Ali al-Qari, dan komentar dari para sarjana kemudian {cite:al-mutun-al-ilmiyya-azhar}.
+## Commentaries and teaching
+عليها شروح كثيرة منها شرح المؤلف «نزهة النظر» وشرح الملا علي القاري وشروح المتأخرين {cite:al-mutun-al-ilmiyya-azhar}.
 
-## For young visitors
-Nukhbat al-Fiqar adalah kitab besar dalam ilmu hadis, yang dipelajari setelah Bayquniyya.
+## For younger visitors
+Nukhbat al-Fikar is the small-great book of hadith science, studied after the Bayquniyya.
 

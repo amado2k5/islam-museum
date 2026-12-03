@@ -2,22 +2,21 @@
 id: concept/haith
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/haith.md}
+translators: ["Claude Haiku 5.5, draft translation"]
 ---
 
 ## Overview
 
-Heath adalah tembok, dan ensiklopedia membahas aturan dinding bersama serta pemasangan balok di atasnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6690}
+Haith is the wall, and the encyclopedia treats the rules of a shared wall and of setting beams on it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6690}
 
-## Tembok Bersama dan Tugas Mitra
+## The shared wall and a partner's duty
 
-Ketika dinding bersama runtuh, keran melihat bahwa mitra lain mungkin terpaksa ikut serta dalam rekonstruksinya, karena fondasi tidak dapat dipisahkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6692}
+When a shared wall has collapsed, the Hanafis hold that the other partner may be compelled to share in rebuilding it, where the foundation cannot be divided. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6692}
 
-## Memasang balok di dinding tetangga
+## Setting beams on a neighbour's wall
 
-Hanbaliyyin dan pandangan lama Shafi'i berpendapat bahwa tetangga mungkin dipaksa mengizinkan tetangganya menempatkan balok di dindingnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6691}
+The Hanbalis and the older Shafi'i view hold that a neighbour may be compelled to allow his neighbour to set beams into his wall. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6691}
 
-## Pembongkaran
+## Demolition
 
-Ketika ada ketakutan akan runtuhnya tembok bersama, tembok itu harus diruntuhkan, dan pasangan yang jatuh dapat mengambil bagiannya dari yang lain. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6695}
+When a shared wall is feared to fall, it must be pulled down, and the partner who does so may claim his share from the other. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6695}

@@ -2,11 +2,10 @@
 id: place/ptolemais-hermiou
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ptolemais-hermiou.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Ptolemaios Hermio adalah sebuah kota yang didirikan oleh Ptolemaios I Soter sebagai ibu kota Mesir Hulu, juga dikenal sebagai Basoy, menurut buku Pleiades. {cite:pleiades 756635}
+Ptolemais Hermiou was a city founded by Ptolemy I Soter as the capital of Upper Egypt, also known by the name Psoi, according to Pleiades. {cite:pleiades 756635}
 
 ## In the Pleiades gazetteer
-Buku Pleiades, catatan terbuka tentang situs kuno, mencantumkan tempat ini dengan judul 'Ptolemy Hermio/Psui' (Pleiades No. 756635), diklasifikasikan sebagai pemukiman, dengan periode dari 330 SM hingga 2100 M. Di antara nama-nama yang dicatat oleh Ptolemaios Hermio adalah 'Psui' dan 'Fondasi'. Tempat ini digambarkan sebagai kota yang didirikan oleh Ptolemaios I Suter sebagai ibu kota Mesir Hulu. {cite:pleiades 756635}
+Pleiades, the open gazetteer of ancient places, lists this place under the title «Ptolemais Hermiou/Psoi» (Pleiades no. 756635), classed as a settlement, with a time span from 330 BCE to 2100 CE. Among the names it records are «Ptolemais Hermiou», «Psoi» and «El-Mansha». It describes the place as a city founded by Ptolemy I Soter as the capital of Upper Egypt. {cite:pleiades 756635}

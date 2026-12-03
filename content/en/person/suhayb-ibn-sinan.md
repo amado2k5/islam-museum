@@ -2,32 +2,31 @@
 id: person/suhayb-ibn-sinan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/suhayb-ibn-sinan.md}
+translators: []
 ---
-Suhaib ibn Sinan, yang dikenal sebagai Suhaib al-Rumi, adalah salah satu Muslim paling awal yang menderita Mekah; diceritakan bahwa ketika [[event/islam-of-umar|Aslam Omar]] Islam muncul dan secara terbuka dipanggil, dan Muslim duduk mengelilingi Rumah dengan leher botak, mengelilinginya, dan mundur dari mereka yang keras kepada mereka, menanggapi beberapa hal yang dibawanya. {cite:mubarakpuri-raheeq}
+Suhayb ibn Sinan, known as Suhayb al-Rumi, was among the earliest Muslims persecuted at Mecca; it is related that when [[event/islam-of-umar|Umar accepted Islam]] the Muslims came out openly, sat in circles around the House, circumambulated it, and repaid some of the harshness they had suffered. {cite:mubarakpuri-raheeq}
 
 ## In al-Isaba
-Ibn Hajar menulis biografi tentangnya dalam "Al-Isabah" nomor 4175: "Suhaib ibn Sinan ibn Malik — juga disebut Khalid ibn Abd Amr ibn Aqil, dan juga dikatakan Tufail ibn Amir ibn Jandalah ibn Sa'd ibn Khuzaymah ibn Ka'b ibn Sa'd ibn Aslam ibn Aws ibn Zayd Manat ibn al-Nimr ibn Qasit al-Nimri, Abu Yahya — dan ibunya berasal dari Banu Malik ibn Amr ibn Tamim, yang adalah al-Rumi. Dikatakan kepadanya bahwa karena orang Romawi menghina dia saat masih muda." {cite:ibn-hajar-isaba p.705}
+Ibn Hajar gives him his own entry in al-Isaba, no. 4175: "Suhayb ibn Sinan ibn Malik — it is also said Khalid ibn Abd Amr ibn Uqayl, and it is said Tufayl ibn Amir ibn Jandala ibn Sa'd ibn Khuzayma ibn Ka'b ibn Sa'd ibn Aslam ibn Aws ibn Zayd Manat ibn al-Namir ibn Qasit, al-Namiri, Abu Yahya — and his mother was of Banu Malik ibn Amr ibn Tamim; he was called al-Rumi ('the Byzantine') because the Byzantines had taken him captive as a small child". {cite:ibn-hajar-isaba p.705}
 
-## Islam dan Migrasinya
-Ibn Sa'd menyebutkan bahwa ia dan Ammar memeluk Islam di Dar al-Arqam, dan bahwa ia termasuk di antara yang lemah di antara mereka yang dihukum demi Allah. Ia bermigrasi ke Madinah bersama Ali ibn Abi Talib pada akhir tahun itu, tiba di tengah Rabi' al-Awwal, dan menyaksikan Badr serta pertempuran setelahnya. {cite:ibn-hajar-isaba p.705}
+## His Islam and emigration
+Ibn Sa'd records that he and Ammar accepted Islam in the house of al-Arqam, that he was among the downtrodden who were tortured for God, and that he emigrated to Medina with Ali ibn Abi Talib among the last of that year's emigrants, arriving in mid-Rabi al-Awwal; he witnessed Badr and the campaigns after it. {cite:ibn-hajar-isaba p.705}
 
-## Kisah wahyu "Dan di antara umat adalah dia yang membeli dirinya sendiri"
-Ibn Sa'd dan Ibn Abi Khaythama menceritakan melalui Hammad dari Ali ibn Zayd dari Sa'id ibn al-Musayyib bahwa ketika dia bermigrasi, sekelompok musyrik mengikutinya dan berkata: "Wahai umat Quraisy, aku salah satu pemanahmu, tetapi kamu tidak akan sampai kepadaku sampai aku menembakmu dengan setiap panah yang kubawa, lalu aku menembakmu dengan pedangku. Jika kamu menginginkan uangku, aku akan membimbingmu ke sana." Dia berjanji kepada mereka dan mengambil uangnya. Ketika dia datang kepada Nabi, dia berkata kepadanya: "Penjualan itu menguntungkan." Kemudian Allah mewahyukan: (Dan di antara umat adalah dia yang menjual dirinya demi kesentuhan Allah) [Al-Baqarah: 207]. Ibn Sa'd juga menceritakannya dari rantai lain dari Abu Uthman al-Nahdi. {cite:ibn-hajar-isaba p.705}
+## The occasion of "and of the people is he who sells himself"
+Ibn Sa'd and Ibn Abi Khaythama relate from Hammad from Ali ibn Zayd from Sa'id ibn al-Musayyab that when he emigrated a band of polytheists followed him, and he said: "Men of Quraysh, I am among your best archers, and you will not reach me until I have shot every arrow I have and then struck you with my sword; if you want my property, I will show you where it is." They made a pact, he directed them, they took his property and turned back; when he reached the Prophet he said to him, "The sale profited," and God sent down "and of the people is he who sells himself seeking God's pleasure" (2:207). Ibn Sa'd also transmits it by another route from Abu Uthman al-Nahdi. {cite:ibn-hajar-isaba p.705}
 
-## Dari statusnya dan kematiannya
-Al-Humaydi dan Al-Tabarani menceritakan dari keluarganya darinya: "Rasulullah tidak pernah menyaksikan saksi kecuali aku hadir, dan dia tidak pernah bersumpah setia kecuali aku hadir." "Aku tidak pernah membuat perjanjian antara Rasulullah dan musuh sampai dia wafat." {cite:ibn-hajar-isaba p.705}
+## His character and death
+Al-Humaydi and al-Tabarani transmit through his own family that he said: "The Prophet never witnessed an occasion but I was present at it, never gave a pledge but I was present at it … and I never put him between me and the enemy until he died." {cite:ibn-hajar-isaba p.705}
 
-Ketika Umar wafat, ia memerintahkan Suhaib memimpin shalat pemakaman di atasnya dan memimpin umat dalam shalat hingga umat Muslim berkumpul di sekitar seorang imam, seperti yang diceritakan oleh al-Bukhari dalam sejarahnya. Ia meninggal pada tahun tiga puluh delapan, dan dikatakan pada tahun sembilan. {cite:ibn-hajar-isaba p.706}
+When Umar died he instructed that Suhayb pray over him and lead the people in prayer until the Muslims agreed on an imam, as al-Bukhari records in his Tarikh. Suhayb died in year thirty-eight; it was also said year nine. {cite:ibn-hajar-isaba p.706}
 
 ## From Sheikh Omar Abdelkafy's lecture series Al Dinu Al Qayem
 
-Sheikh Suhaib al-Rumi disebut di antara mereka yang mendukung Islam di kalangan non-Arab {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:08:30}.
+Sheikh Omar Abdelkafy names Suhayb al-Rumi among the non-Arab figures who advanced Islam {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:08:30}.
 
-Sang Sheikh menceritakan bahwa Suhaib meninggalkan uangnya di Mekah saat ia berniat bermigrasi, dan bahwa orang-orang Mekah memberitahunya apa artinya: Ambil uangnya dan tinggalkan kami, sehingga ia pergi ke Madinah {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:50:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:51:00}. Disebutkan bahwa selama migrasinya, ia menempuh sekitar lima ratus kilometer tanpa alas kaki dan sampai kepada Nabi setelah tiga hari kelaparan (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:51:00}.
+He recounts that Suhayb left his wealth in Mecca when he wished to migrate, and that the Meccans told him in effect to take the wealth and let them go; Suhayb then set out for Medina {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:50:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:51:00}. He says Suhayb covered about five hundred kilometres barefoot on the journey and reached the Prophet after three days of hunger (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:51:00}.
 
-Sheikh menceritakan bahwa Nabi berkata kepada Suhaib saat makan: "Abu Yahya mendapat keuntungan dari penjualan itu." {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:51:30}, dan ia menganggap ini sebagai hadiah karena telah meninggalkan dunia ini.
+He recounts that the Prophet said to Suhayb, as he ate, "you have profited in the sale, Abu Yahya" {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:51:30}, and presents this as the reward for giving up worldly wealth.
 
-## Tentang 'Kebajikan Para Sahabat' oleh Ahmad ibn Hanbal
-Bab Suhaib di [[work/fadail-al-sahaba-ahmad|Kebajikan Para Pendamping]] Ke [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] Satu riwayat dari Abu Uthman al-Nahdi: Ketika Suhaib berniat bermigrasi, orang-orang kafir Quraish memberitahunya bahwa dia datang kepada mereka sebagai pengembara rendahan, lalu dia memegang uang di punggung mereka, sehingga baik dia maupun hartanya tidak mau pergi. Dia bertanya kepada mereka, jika dia telah memberikan hartanya, apakah mereka akan membiarkannya pergi? Mereka berkata: Ya, maka dia mengambil hartanya dari mereka. Ketika Nabi mendengar ini, dia berkata: "Suhaib mendapat keuntungan, Suhaib mendapat keuntungan." {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1043-1044}. Penyidik menilai narasi ini sebagai narator yang dapat dipercaya dan orang-orangnya dapat dipercaya. {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1043}.
+## In Ahmad ibn Hanbal's Fada'il al-Sahaba
+The chapter on Suhayb in [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]]'s [[work/fadail-al-sahaba-ahmad|Fada'il al-Sahaba]] holds a single report from Abu Uthman al-Nahdi: when Suhayb wanted to emigrate, the unbelievers of Quraysh told him he had come to them a poor vagabond and had made his money among them, so he would not leave with himself and his money; he asked whether, if he gave them his money, they would let him go; they said yes, so he gave up his money to them; the news reached the Prophet, who said: "Suhayb has profited, Suhayb has profited" {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1043-1044}. The editor grades the report as *mursal* (lacking the Companion link) with trustworthy transmitters {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1043}.

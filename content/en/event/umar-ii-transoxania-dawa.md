@@ -2,18 +2,17 @@
 id: event/umar-ii-transoxania-dawa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/umar-ii-transoxania-dawa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ketika [[person/umar-ibn-abd-al-aziz|Omar bin Abdulaziz]] Ketika ia menjadi khalifah, ia menulis surat kepada raja-raja di luar Axusiana mengundang mereka ke Islam, dan beberapa menerima mereka. {cite:futuh-buldan-maarif-1407}
+When [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]] became caliph, he wrote to the kings of Transoxiana calling them to Islam, and some of them accepted it. {cite:futuh-buldan-maarif-1407}
 
-## Gubernur Khorasan
-Ia menjadi gubernurnya atas Khorasan [[person/al-jarrah-ibn-abdallah-al-hakami|Jarrah bin Abdullah Al-Hakami]]. Penjara [[person/mukhallad-ibn-yazid|Mikhlad bin Yazid]] Dan pelanggan juga meningkat. {cite:futuh-buldan-maarif-1407}
+## The governor of Khurasan
+His governor over Khurasan was [[person/al-jarrah-ibn-abdallah-al-hakami|al-Jarrah ibn Abd Allah al-Hakami]]. He imprisoned [[person/mukhallad-ibn-yazid|Mukhallad ibn Yazid]] and the agents of Yazid. {cite:futuh-buldan-maarif-1407}
 
-## Serangan Ibn Muammar
-Dokter bedah mengirim [[person/abdallah-ibn-mamar|Abdullah bin Muammar Al-Yashquri]] Setelah sungai. Dia menyusup jauh ke wilayah musuh dan mempertimbangkan untuk masuk ke Tiongkok. Turki mengepungnya sampai dia menjarah mereka, dan dia pergi ke kain kasa. {cite:futuh-buldan-maarif-1407}
+## The raid of Ibn Ma'mar
+Al-Jarrah sent [[person/abdallah-ibn-mamar|Abd Allah ibn Ma'mar al-Yashkuri]] beyond the river. He penetrated deep into the lands of the enemy and considered entering China. The Turks surrounded him until he ransomed himself from them, and he went to al-Shash. {cite:futuh-buldan-maarif-1407}
 
-Masa pajak tanah dicabut dari mereka di Khorasan yang memeluk agama Kristen. {cite:futuh-buldan-maarif-1407}
+Umar lifted the land tax from those in Khurasan who converted. {cite:futuh-buldan-maarif-1407}
 
-Tanggal tersebut tidak disebutkan dalam data dan memerlukan sumber tambahan.
+The date is not given in the data and needs an additional source.

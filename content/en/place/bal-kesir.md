@@ -2,11 +2,10 @@
 id: place/bal-kesir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/bal-kesir.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Bal-Kısir adalah sebuah kota di Turki, ditulis sebagai 'Balıkşır' dalam bahasa Turki. Dua jilid buku Yaqub "Masjid Negara-Negara," yang dibacakan untuk museum ini, tidak memuat pintu masuk, sehingga halaman ini hanya mengandalkan apa yang tercatat dalam rencana Jerman.
+Bal-Kesir is a city in Turkey, written «Balıkesir» in Turkish. The two volumes of Yaqut's Mu'jam al-buldan read for this museum contain no entry for it, so this page rests only on what the German gazetteer records.
 
 ## In the iDAI.gazetteer
-iDAI.gazetteer, yang berafiliasi dengan Institut Arkeologi Jerman, mencantumkan tempat ini dengan nomor 2223108 sebagai tempat berpenghuni, dengan nama yang dipilih 'Balikesir.' Unit induk dalam hierarki adalah unit administratif 'Balikesir (Provens).' Nama ini tercatat dalam bahasa Jerman, Inggris, Turki, dan Yunani, serta dalam bahasa Arab sebagai 'Balaq Asir,' dan tempat ini terkait dengan nomor geomes 322165 serta liads nomor 550560. {cite:idai-gazetteer 2223108}
+The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2223108 as a populated place, with the preferred name «Balıkesir». Its parent in the hierarchy is the administrative unit «Balıkesir (Provinz)». It records names in German, English, Turkish and Greek, and in Arabic the form «بالِق أسير», and it links the place to GeoNames no. 322165 and to Pleiades no. 550560. {cite:idai-gazetteer 2223108}

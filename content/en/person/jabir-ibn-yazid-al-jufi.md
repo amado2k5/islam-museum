@@ -2,17 +2,16 @@
 id: person/jabir-ibn-yazid-al-jufi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jabir-ibn-yazid-al-jufi.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Jabir ibn Yazid ibn al-Harith al-Jawfi, Abu Abdullah, adalah seorang tabibiya dan salah satu ahli hukum Syiah, lahir di Kufa; ia ditempatkan di sini dalam konteks Syiah seperti yang dinyatakan dalam pengantar yang sama. Entri tersebut mencatat kematiannya pada tahun 128 H, setara dengan 745 M, dan tidak menyebutkan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 105}.
+Jabir ibn Yazid ibn al-Harith al-Ju'fi, Abu Abd Allah, was a tabi'i and one of the jurists of the Shi'a, a native of Kufa; he is placed here in the Shi'i frame as the entry itself places him. The entry dates his death to 128 AH, equal to 745 CE, and gives no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 105}.
 
-## Karier
-Ia banyak berpindah dan memiliki pengetahuan luas tentang agama {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 105}.
+## Career
+He transmitted widely and had abundant knowledge of religion {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 105}.
 
-## Apa yang dikatakan tentang dia
-Beberapa ulama hadits memujinya, sementara yang lain menuduhnya memegang doktrin kembali, kembali; Al-Zarkali menceritakan keduanya tanpa menyebutkan siapa yang mengatakannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 105}.
+## What was said of him
+Some men of hadith praised him, and others accused him of holding the doctrine of the return, the raj'a; al-Zirikli reports both without naming those who said them {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 105}.
 
 ## Death
-Ia meninggal di Kufa pada tahun 128 H, setara dengan tahun 745 M {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 105}.
+He died in Kufa in 128 AH, equal to 745 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 105}.

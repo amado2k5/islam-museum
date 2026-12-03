@@ -1,12 +1,12 @@
 ---
 id: person/tawba-al-anbari
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tawba-al-anbari.md}
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/tawba-al-anbari.md}
 ---
 ## Overview
-Al-Zarkali menggambarkannya sebagai salah satu narator dan narator hadits dari Tawbah ibn Abi al-Asad Qaysan al-Anbari al-Basri {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}. Asal-usulnya berasal dari Sijistan, tempat ia lahir dan berasal dari Al-Yamama, lalu pindah ke Basra. Ia adalah mantan putra Ayyub ibn Al-Azhar {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}. Tanggal dalam entri berkisar antara 57 hingga 131 H, yang setara dengan 677 hingga 748 M {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}.
+Tawbah ibn Abi al-Asad Kaysan al-Anbari al-Basri, Abu al-Mawra', is described by al-Zarkali as one of the governors and narrators of the hadith {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}. His origins come from Sijistan, his birth and origin in al-Yamamah, then he moved to Basra, and he was the former son of Ayyub ibn Azhar {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}. The dates in the entries range from 57 to 131 H, which corresponds to 677 to 748 AD {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}.
 
-## Gubernurnya
-Ia menemui Umar ibn Abd al-Aziz, yang diangkat Yusuf ibn Umar Sabbur, yang mengangkatnya sebagai gubernur Ahvaz {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}. Ia meninggal karena wabah penyakit {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}.
+## Its Province
+He came to Umar ibn Abd al-Aziz, who was appointed by Yusuf ibn Umar Sabour, who then appointed him as governor of Ahvaz {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}. He died from an outbreak {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}.

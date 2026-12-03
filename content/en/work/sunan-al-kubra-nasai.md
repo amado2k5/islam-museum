@@ -2,17 +2,16 @@
 id: work/sunan-al-kubra-nasai
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/sunan-al-kubra-nasai.md}
+translators: []
 ---
-## Ringkasan
-"Al-Sunan Al-Kubra" oleh Ahmad ibn Shu'ayb Al-Nasa'i (wafat 303 H) ([[person/al-nasai|Terjemahannya]]). [eos]It is different from the "minor Sunan" known as "Al-Mujtaba," which is broader than that. {cite:sunan-al-kubra-nasai-arna-vol2 p. 1}
+## Summary
+*Sunan al-Kubra* is the larger collection of Ahmad ibn Shu'ayb al-Nasa'i (d. 303 AH) ([[person/al-nasai|his biography]]). It is distinct from the smaller *Sunan al-Sughra*, known as *al-Mujtaba*. {cite:sunan-al-kubra-nasai-arna-vol2 p. 1}
 
-## Bagian Dua
-Bagian kedua edisi Yayasan Al-Risalah membahas buku 'Doa Malam dan Relawan Siang Hari' (halaman 111), diikuti oleh bab tentang masjid dan malaikat yang menulis yang pertama dan pertama (halaman 270), kitab hujan (halaman 315), kitab gerhana matahari dan bulan (halaman 331), dan buku 'Memperpendek Doa dalam Perjalanan' (halaman 357). Terakhir, ada Kitab Jumat (halaman 502) dan Kitab Doa Idul Fitri (halaman 503). {cite:sunan-al-kubra-nasai-arna-vol2 p. 111}، {cite:sunan-al-kubra-nasai-arna-vol2 p. 315}، {cite:sunan-al-kubra-nasai-arna-vol2 p. 357}، {cite:sunan-al-kubra-nasai-arna-vol2 p. 503}
+## Volume two
+The second volume of the Mu'assasat al-Risala edition opens with the book of night prayer and voluntary prayer during the day (scan page 111). It continues with a chapter on angels writing down the worshippers in the mosque in order of arrival (page 270), the book of rain prayer (page 315), the book of the eclipse of the sun and moon (page 331), and the book of shortening the prayer on a journey (page 357). Near its end are the book of Friday (page 502) and the book of the festival prayers (page 503). {cite:sunan-al-kubra-nasai-arna-vol2 p. 111}, {cite:sunan-al-kubra-nasai-arna-vol2 p. 315}, {cite:sunan-al-kubra-nasai-arna-vol2 p. 357}, {cite:sunan-al-kubra-nasai-arna-vol2 p. 503}
 
-## Versi lengkap
-Salinan yang telah dipindai penuh terdapat pada 5886 halaman edisi yang sama, diedit oleh Hassan Abdel Moneim Shalabi dan diawasi oleh Shuaib Al-Arna'ut. Nomor volume tidak dibaca, dan tidak ada bab yang muncul di sini. {cite:sunan-al-kubra-nasai-arna-set p. 1}
+## The full scan
+A full scan of 5,886 pages of the same edition is held, edited by Hasan Abd al-Mun'im Shalabi under Shu'ayb al-Arna'ut's supervision. Its volume number was not read, and no chapters are drawn from it here. {cite:sunan-al-kubra-nasai-arna-set p. 1}
 
-## Catatan tentang sumber
-Bagian kedua berisi dua salinan dalam folder yang sama dengan konten yang sama, mencatat satu sumber. Nomor halaman adalah nomor halaman yang dipindai. {cite:sunan-al-kubra-nasai-arna-vol2 p. 1}
+## A note on the source
+The second volume appears twice in the drive folder with identical content, so it is recorded as one source. Page numbers are scan pages. {cite:sunan-al-kubra-nasai-arna-vol2 p. 1}

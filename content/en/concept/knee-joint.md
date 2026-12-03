@@ -2,11 +2,10 @@
 id: concept/knee-joint
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/knee-joint.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Sendi lutut muncul dari masuknya dua tanaman di ujung femur. Sendi tersebut diikat oleh ligamen yang dibungkus, ligamen yang terikat dalam, dan dua ligamen kuat di sisi, sedangkan bagian depan diamankan oleh patella dan tempurung lutut {cite:canon-ibn-sina-print-v1 p.59}.
+## Summary
+The knee joint arises from the entry of the two processes at the end of the thigh bone. They are secured by a winding ligament, a binding ligament in the depth and two strong ligaments at the sides, and the front is fitted by the patella, the eye of the knee {cite:canon-ibn-sina-print-v1 p.59}.
 
-## patela
-Patella adalah tulang yang dekat dengan lingkaran. Penggunaannya adalah untuk menahan apa yang ditakuti saat berlutut, jongkok, robekan, dan dislokasi, serta untuk mendukung sendi yang mendukung gerakan tubuh. Patella ditempatkan ke depan karena sebagian besar pembengkokan keras yang mencapai lutut datang ke depan, saat memanjat, berlutut, dan sejenisnya {cite:canon-ibn-sina-print-v1 p.59}.
+## The patella
+The patella is a bone close to round. Its use is to resist what is feared in kneeling and squatting, tearing and dislocation, and to support the joint burdened by moving the body. It was set in front because most of the violent bending that reaches the knee comes forward, in rising, kneeling and the like {cite:canon-ibn-sina-print-v1 p.59}.

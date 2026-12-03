@@ -2,10 +2,9 @@
 id: event/treaty-szeged-848
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/treaty-szeged-848.md}
+translators: []
 ---
-## Ringkasan
-Perjanjian Szgáden; perdamaian sepuluh tahun yang disepakati pada Juli 848 H / 1444 M setelah komandan Hungaria John Henyadi memberikan dua kekalahan telak kepada Ottoman pada 846 H / 1442 M, memaksa mereka mencari perdamaian. Sultan Murad II turun tahta dari Serbia dan mengakui George Branković sebagai pangeran mereka, dan Wallachia menjadi Hungaria. Menantunya Mahmud Çelebi, komandan tentara Ottoman, menebus enam puluh ribu kadipaten {cite:dawlat-uthmaniyya-salabi p. 80}.
+## Summary
+The Treaty of Szeged — a ten-year peace concluded in July 848/1444 after Hunyadi's two defeats of the Ottomans in 846/1442 forced them to sue. Murad II ceded Serbia to George Branković and Wallachia to Hungary, and ransomed his son-in-law, the army commander Mahmud Çelebi, for sixty thousand ducats {cite:dawlat-uthmaniyya-salabi p. 80}.
 
-Perjanjian ini disusun dalam bahasa Ottoman dan Hungaria, dan Ladislaus dari Hungaria mengucapkan sumpah kepada Injil, dan Sultan Murad bersumpah kepada Al-Qur'an untuk mematuhi syarat-syaratnya dengan kehormatan dan kehormatan. Buku tersebut menyebutkan bahwa Kardinal Césarini dan Paus Eugene IV meminta umat Kristen untuk membatalkannya, dengan alasan perjanjian itu disepakati tanpa izin Paus, sehingga perjanjian itu dilanggar, dan ini adalah Pertempuran Warren {cite:dawlat-uthmaniyya-salabi p. 81-82}.
+Drawn up in Ottoman and Hungarian, it was sworn by Ladislas on the Gospel and by Murad on the Qur'an. The book narrates Cardinal Cesarini and Pope Eugene IV preaching its annulment — a treaty made without the pope's leave being void — and the coalition's breach of it led straight to Varna {cite:dawlat-uthmaniyya-salabi p. 81-82}.

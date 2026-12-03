@@ -2,22 +2,21 @@
 id: work/fatwa-aliftaa-jo-selling-olive-harvests-years-in-advance
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-aliftaa-jo-selling-olive-harvests-years-in-advance.md}
+translators: []
 ---
 
-## Ringkasan
+## Summary
 
-Sebuah pertanyaan tentang menjual (termasuk) zaitun selama lima tahun ke depan dengan harga yang telah ditentukan, yang dijawabnya [[group/general-iftaa-department-jordan|Departemen Fatwa Jenderal Yordania]] bahwa para ahli hukum telah sepakat bahwa tidak diperbolehkan menjual buah tersebut selama dua tahun atau lebih karena tidak berlaku pada saat kontrak dibuat. {cite:aliftaa-jo fatwa 3950}
+A question about selling (leasing out) an olive harvest for the next five years at a price fixed in advance, in which [[group/general-iftaa-department-jordan|Jordan's General Iftaa Department]] answered that jurists agree that selling fruit for two years or more is not permitted, because the fruit does not exist at the time of the contract. {cite:aliftaa-jo fatwa 3950}
 
 ## The question
 
-Penanya bertanya apakah diperbolehkan menjual zaitun, atau yang disebut inklusinya, selama lima tahun ke depan dengan harga yang telah ditentukan. {cite:aliftaa-jo fatwa 3950}
+The questioner asked whether olive fruit may be sold, in the arrangement known as tadmin, for the coming five years with the price fixed in advance. {cite:aliftaa-jo fatwa 3950}
 
 ## The answer
 
-Panel menanggapi bahwa para ahli hukum setuju bahwa menjual buah tidak diperbolehkan selama dua tahun atau lebih, karena buah tersebut tidak tersedia pada saat kontrak dibuat, dan penjualan buah yang tidak ada batal berdasarkan teks dan konsensus. {cite:aliftaa-jo fatwa 3950} Cerita ini didasarkan pada hadits Jabir ibn Abdullah yang diceritakan oleh Muslim yang melarang tawar-menawar, yaitu penjualan buah selama bertahun-tahun. {cite:aliftaa-jo fatwa 3950} Dan mengutip pepatah [[person/al-nawawi|Nuklir]] Singkatnya, penjelasan yang lebih halus bahwa menjual barang yang tidak ada secara bulat tidak valid, dan bahwa [[person/ibn-al-mundhir-al-naysaburi|Ibn al-Mundhir]] Yang lain melaporkan konsensus Muslim tentang ketidakabsahan penjualan buah selama dua tahun dan seterusnya. {cite:aliftaa-jo fatwa 3950} Pengadilan menyimpulkan bahwa penjualan buah tersebut tidak diperbolehkan selama dua tahun atau lebih. {cite:aliftaa-jo fatwa 3950}
+The Department answered that jurists agree that fruit may not be sold for two years or more, because the fruit does not exist at the time of the contract, and the sale of something non-existent is void by text and consensus. {cite:aliftaa-jo fatwa 3950} It relied on the hadith of Jabir ibn Abd Allah, reported by Muslim, forbidding mu'awama, the sale of fruit for years ahead. {cite:aliftaa-jo fatwa 3950} It quoted [[person/al-nawawi|al-Nawawi]] in al-Majmu Sharh al-Muhadhdhab that the sale of something non-existent is void by consensus, and that [[person/ibn-al-mundhir-al-naysaburi|Ibn al-Mundhir]] and others reported the Muslims' consensus that selling fruit for two years or the like is void. {cite:aliftaa-jo fatwa 3950} It concluded that fruit may not be sold for two years or more. {cite:aliftaa-jo fatwa 3950}
 
 ## About this record
 
-Departemen Fatwa Jenderal Yordania mempublikasikan fatwa ini di situs webnya aliftaa.jo nomor 3950 tertanggal 20 Februari 2025. {cite:aliftaa-jo fatwa 3950} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.
+Jordan's General Iftaa Department published this fatwa on aliftaa.jo as no. 3950, dated 20 February 2025. {cite:aliftaa-jo fatwa 3950} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.

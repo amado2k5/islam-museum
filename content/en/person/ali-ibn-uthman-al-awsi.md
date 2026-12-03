@@ -2,12 +2,11 @@
 id: person/ali-ibn-uthman-al-awsi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-uthman-al-awsi.md}
+translators: []
 ---
-## Ringkasan
-Ali ibn Uthman ibn Muhammad, Siraj al-Din al-Ausi al-Farghani, adalah seorang cendekiawan, tokoh sastra, dan penyair. Ia menulis sebuah puisi terkenal tentang prinsip-prinsip agama, terdiri dari enam puluh enam bait. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8203}
+## Summary
+Ali ibn Uthman ibn Muhammad, Siraj al-Din al-Awsi al-Farghani, a scholar, man of letters and poet. He wrote a well-known poem on the principles of religion of sixty-six verses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8203}
 
-## Karya
-Karya-karyanya meliputi Fatwa Sarjiyya, Mushrif al-Anwar pada bulan Nisab al-Akhbar, Mukhtalif al-Rawāyā, komentar atas risalah puisi Umar al-Nasfi tentang isu-isu kontroversial, dan puisi berima dalam surat Lam tentang prinsip-prinsip agama. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8203}
-Judul tersebut merujuk pada kematiannya pada tahun 569 AH dan meninggalkan tahun kelahirannya tidak diketahui. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8203}
+## Works
+His works include al-Fatawa al-Sirajiyya, Mashariq al-Anwar fi sharh Nisab al-Akhbar, Mukhtalif al-riwaya, a commentary on the verse-treatise of Umar al-Nasafi on disputed questions, and a rhyming poem in the letter lam on the principles of religion. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8203}
+The heading gives his death as 569 AH and leaves his birth year unknown. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8203}

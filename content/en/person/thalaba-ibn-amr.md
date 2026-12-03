@@ -2,14 +2,13 @@
 id: person/thalaba-ibn-amr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/thalaba-ibn-amr.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Thalba bin [[person/amr-ibn-amir-muzayqiya|Amr Maziqiya]] Siapa itu [[group/al-azd|Azd]]. Ia memulai migrasi Al-Azd menuju Hijaz dan menetap di antara Al-Dhalabiyah dan [[place/dhu-qar|Dhu Qar]]. Ketika putranya tumbuh dan semakin kuat, ia bertekad untuk [[place/medina|Kota]], ia menetap di sana dan menjadikannya rumahnya {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}.
+Tha'laba ibn [[person/amr-ibn-amir-muzayqiya|Amr Muzayqiya]], of the [[group/al-azd|Azd]]. He branched off in the migration of the Azd toward the Hijaz and settled between al-Tha'labiyya and [[place/dhu-qar|Dhu Qar]]. When his son grew up and his strength increased, he set out for [[place/medina|Medina]], settled there and made it his home {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}.
 
-## Al-Aws dan Al-Khazraj
-Nektar yang tersegel mengatakan bahwa di antara anak-anak alopecia ini adalah [[group/al-aws|The Oz]] و [[group/al-khazraj|Al, Khazraj]], dan mereka adalah putra-putra Haritha ibn Tha'labah {cite:mubarakpuri-raheeq p.17}. Di tempat lain, penulis Tafdil Suleiman Al-Nadawi menyebutkan bahwa Ansar dari Al-Aws dan Khazraj bukan berasal dari keluarga Al-Qahtan melainkan dari keluarga tersebut [[person/nabit|Nabit bin Ismail]] {cite:mubarakpuri-raheeq p.20} {cite:tarikh-ard-al-quran 2/78-86}. Oleh karena itu, garis keturunan mereka menjadi bahan perdebatan di kalangan ahli silsilah.
+## The Aws and the Khazraj
+al-Raheeq al-Makhtum says that among the sons of this Tha'laba were [[group/al-aws|the Aws]] and [[group/al-khazraj|the Khazraj]], the two sons of Haritha ibn Tha'laba {cite:mubarakpuri-raheeq p.17}. In another place the author cites the preference of Sulayman al-Nadawi that the Ansar, of the Aws and the Khazraj, were not of the family of Qahtan but of the family of [[person/nabit|Nabit ibn Isma'il]] {cite:mubarakpuri-raheeq p.20} {cite:tarikh-ard-al-quran 2/78-86}. Their lineage is therefore a matter of dispute among genealogists.
 
 ## For young visitors
-Thalbah adalah leluhur dari Aws dan Khazraj, dua suku yang tinggal di Madinah dan mendukung Nabi setelah migrasi.
+Tha'laba was the grandfather of the Aws and the Khazraj, the two tribes who lived in Medina and supported the Prophet after the Hijra.

@@ -2,26 +2,26 @@
 id: person/ibn-muqla
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-muqla.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Wazir Abbasiyah yang mengambil alih pemerintahan pada tahun 316 H dan diberhentikan pada 318 H. {cite:tabari-tarikh-abu-al-fadl p.117}
 
-## Kementerian dan Pemecatan
-Setelah dibebaskan, ia dipenjara di kediaman khalifah, dan Sulayman ibn al-Hasan ibn Mukhlid diangkat menggantikannya. {cite:tabari-tarikh-abu-al-fadl p.130} Al-Mas'udi menyebutkan bahwa Al-Muqtadir mengangkatnya sebagai gubernur setelah Ali ibn Isa, dan namanya adalah Abu Ali Muhammad ibn Ali ibn Muqla. {cite:muruj-al-dhahab p.661}
+## Overview
+An Abbasid vizier, who held the vizierate in 316 AH and was removed from it in 318 AH. {cite:tabari-tarikh-abu-al-fadl p.117}
 
-## Dengan penakluk dan yang puas
-Al-Suyuti menceritakan bahwa kementerian didelegasikan kepadanya ketika ia dipanggil al-Qahir pada tahun 317 H, dan ia setuju dengan Mu'annis dan lainnya untuk menggulingkan al-Qahir pada tahun 321 H, tetapi ia menghilang dan rumahnya dibakar. Al-Radi memerintahkannya menulis sebuah buku tentang kesalahan al-Qahir untuk dibacakan kepada rakyat. {cite:tarikh-khulafa-minhaj-1434 p.591}
+## Vizierate and removal
+After his removal he was imprisoned in the caliph's palace, and Sulayman ibn al-Hasan ibn Makhlad was appointed in his place. {cite:tabari-tarikh-abu-al-fadl p.130} Al-Mas'udi says that al-Muqtadir appointed him vizier after Ali ibn Isa, and that his name was Abu Ali Muhammad ibn Ali ibn Muqla. {cite:muruj-al-dhahab p.661}
 
-Ibn al-Athir mengatakan bahwa ia mengatur penggulingan Kairo pada tahun 322 H, dan ia biasa diam-diam bertemu dengan para pemimpin pada malam hari. {cite:kamil-ibn-al-athir p.209} Disebutkan bahwa Al-Qahir memecatnya setelah penangkapan Mu'annis, menutup rumahnya, dan rumah itu dijarah. {cite:kamil-ibn-al-athir p.191} Selama masa jabatannya di al-Muqtadir, ia menangkap dan memenjarakan Al-Shalmaghani. {cite:kamil-ibn-al-athir p.218}
+## With al-Qahir and al-Radi
+Al-Suyuti relates that the vizierate was delegated to him when al-Qahir was given the title in 317 AH, and that he agreed with Mu'nis and others to depose al-Qahir in 321 AH. He went into hiding and his house was burned. Al-Radi ordered him to write a book on the faults of al-Qahir, to be read out to the people. {cite:tarikh-khulafa-minhaj-1434 p.591}
 
-Ibn al-Jawzi menyebutkan bahwa ia takut pada penakluk, sehingga ia bersembunyi dan menggoda para prajurit bersamanya, sehingga mereka menyingkirkannya dan menutup matanya. {cite:muntazam-ibn-al-jawzi p.660} Sumber-sumber berbeda menurut tahun (321, 322, dan 333 AH), dan susunan ini memerlukan tinjauan.
+Ibn al-Athir says that he plotted the deposition of al-Qahir in 322 AH, meeting with the commanders at night in secret. {cite:kamil-ibn-al-athir p.209} He relates that al-Qahir removed him after Mu'nis was arrested, and sealed his house, which was then plundered. {cite:kamil-ibn-al-athir p.191} During his vizierate for al-Muqtadir he arrested al-Shalmaghani and imprisoned him. {cite:kamil-ibn-al-athir p.218}
 
-## Penulisan
-Ibn al-Nadim menyebutkannya dalam bab yang mengikuti garis Al-Qur'an dan Kitab. {cite:fihrist-ibn-al-nadim p.20-24}
+Ibn al-Jawzi says that he feared al-Qahir and went into hiding, and incited the troops against him; they deposed him and blinded his eyes. {cite:muntazam-ibn-al-jawzi p.660} The sources differ on the years (321, 322 and 333 AH), and the order of events needs review.
 
-## Putranya
-Ibn al-Athir menyebutkan bahwa putranya al-Husayn ibn Muqla adalah menteri untuk al-Muttaki. {cite:kamil-ibn-al-athir p.312-313}
+## Calligraphy
+Ibn al-Nadim mentions him in the section on the calligraphy of Qur'an copies and of scribes. {cite:fihrist-ibn-al-nadim p.20-24}
 
-Di antara beritanya terkait dengan [[person/ibn-shanabudh|Ibn Shanboodh]].
+## His son
+Ibn al-Athir says that his son al-Husayn ibn Muqla served as vizier to al-Muttaqi. {cite:kamil-ibn-al-athir p.312-313}
+
+Among the reports about him is one linked to [[person/ibn-shanabudh|Ibn Shanabudh]].

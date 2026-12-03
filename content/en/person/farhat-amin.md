@@ -2,19 +2,18 @@
 id: person/farhat-amin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/farhat-amin.md}
+translators: []
 ---
 # Farhat Amin
 
-## Ringkasan
-Farhat Amin adalah seorang penulis dan pembicara asal Inggris, serta pembawa acara podcast "Smart Muslim," yang telah membagikan nasihat hidup bagi perempuan Muslim tentang pernikahan, pengasuhan anak, hijab, dan iman melalui situs web, buku, dan kursusnya. Ia tumbuh besar di London dan tinggal di berbagai bagian Inggris. {cite:islam21c-farhat-amin-obituary} {cite:smartmuslima-farhat-amin-about}
+## Summary
+Farhat Amin was a British author and public speaker who hosted the Smart Muslima podcast, sharing life advice with Muslim women on marriage, parenting, hijab and faith through her website, books and courses. She grew up in London and lived in various parts of the UK. {cite:islam21c-farhat-amin-obituary} {cite:smartmuslima-farhat-amin-about}
 
-## Dari Pendidikan ke Menulis
-Dia adalah guru bahasa Inggris di sebuah sekolah menengah. Dia lulus dari Institute of Education di University of London pada tahun 2009, mulai membuat materi bimbingan untuk orang tua Muslim pada tahun 2008, lalu meninggalkan pendidikan penuh waktu pada tahun 2015 untuk bekerja dari rumah dalam pendidikan daring dan podcast. Biografinya di halaman penulisnya menyatakan bahwa dia membagikan pengalamannya dengan perempuan Muslim selama lebih dari dua puluh tahun. {cite:islam21c-farhat-amin-obituary} {cite:googleplay-farhat-amin-books}
+## From teaching to writing
+She was formerly a secondary-school English teacher. She graduated from the UCL Institute of Education in 2009, began producing coaching materials for Muslim parents in 2008, and left full-time teaching in 2015 to work from home, teaching online and podcasting. Her author biography says she had shared her know-how with Muslim women for over twenty years. {cite:islam21c-farhat-amin-obituary} {cite:googleplay-farhat-amin-books}
 
-## Buku dan podcastnya
-Di antara bukunya adalah: "A Smart Single Muslim," yang oleh Islam21 disebut sebagai salah satu buku terlaris di Malaysia; "Hands Off Our Hijab," "Girl, Your Goal is Paradise," "Smart Teenage Muslim," "Questions for a Potential Fiancé," "Sex Education for Muslim Children: A Guide for Muslim Parents," "Losing a Child: Mourning and Hope from the Perspective of a Muslim Mother," dan "The Muslim Marriage Notebook." Dalam podcast "Smart Muslim" yang sedang berjalan sejak 2019, ia membahas topik seperti kesiapan menikah, pengasuhan remaja, kewirausahaan, pernikahan rahasia, dan manipulasi kelompok, serta membawakan wawancara di podcast "The Thinking Muslim." {cite:islam21c-farhat-amin-obituary} {cite:googleplay-farhat-amin-books} {cite:smartmuslima-farhat-amin-about}
+## Books and podcast
+Her books include Smart Single Muslimah, described by Islam21c as a Malaysia best-seller, Hands Off Our Hijab, Girl, Your Goal Is Jannah, Smart Teenage Muslimah, Questions to Ask a Potential Spouse, Sex Education for Muslim Kids: A Guide for Muslim Parents, Child Loss, Bereavement and Hope — a Muslim mother's perspective — and The Muslim Marriage Journal. On the Smart Muslima podcast, running since 2019, she addressed topics such as preparing for marriage, parenting teenagers, entrepreneurship, secret marriages and group manipulation, and she also hosted conversations for The Thinking Muslim podcast. {cite:islam21c-farhat-amin-obituary} {cite:googleplay-farhat-amin-books} {cite:smartmuslima-farhat-amin-about}
 
-## Penyakit dan kematiannya
-Ia memberi tahu para pendengarnya bahwa ia telah didiagnosis menderita kanker dan meminta doa mereka. Situs web Islam 21 menerbitkan obituarinya pada 30 April 2025: Suaminya, Mohamed Jalal, ilmuwan politik dan pendidik serta pembawa acara podcast "The Thinking Muslim," mengumumkan kematiannya setelah dengan berani hidup melawan kanker selama lebih dari tiga tahun. Shalat pemakaman diadakan untuknya di Masjid Omar (Masjid Pusat Walthamstow) di London, dan dalam beberapa hari berikutnya, pidato peringatan untuk Dr. Suhail Hanif dan Sami Hamdi dipublikasikan. {cite:islam21c-farhat-amin-obituary}
+## Illness and death
+She told her listeners that she had been diagnosed with cancer and asked for their prayers. Islam21c reported her death on 30 April 2025: her husband, Muhammad Jalal, the political scientist and educator who hosts The Thinking Muslim podcast, announced that she had died after courageously living with cancer for over three years. Her funeral prayer was held at Masjid e Umer (Walthamstow Central Mosque) in London, and funeral reminders by Dr Sohail Hanif and Sami Hamdi were released in the days that followed. {cite:islam21c-farhat-amin-obituary}

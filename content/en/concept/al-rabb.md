@@ -2,23 +2,13 @@
 id: concept/al-rabb
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-rabb.md}
+translators: [draft, machine-assisted, not yet reviewed]
 ---
-## Ringkasan
-"Tuhan" dalam bahasa Arab hadir dalam berbagai makna, termasuk guru yang ditaati di antara mereka, yang mendamaikan sesuatu, dan pemilik sesuatu, yang semuanya merujuk pada tiga makna ini. Al-Tabari menggabungkan tiga makna tersebut dalam interpretasinya tentang "Tuhan Dunia," dengan mengatakan: Tuhan adalah tuan yang tiada tandingan, sang reformis memerintahkan ciptaan-Nya dengan berkat yang diberikan kepada mereka, dan pemilik yang memiliki ciptaan dan perintah. {cite:tafsir-tabari-shakir-v01 p. 141} {cite:tafsir-tabari-shakir-v01 p. 142}
+## Summary
+"Rabb" in Arabic speech has several senses: the lord who is obeyed among his people, the one who sets a thing right, and the owner of a thing. Al-Tabari reads "Lord of the worlds" as joining all three: God is the sayyid who has no like, the one who sets the affairs of His creation right with the blessings He has poured out, and the owner to whom creation and command belong. {cite:tafsir-tabari-shakir-v01 p. 141} {cite:tafsir-tabari-shakir-v01 p. 142}
 
-## Makna Tuhan di antara orang Arab
-Al-Tabari mengutip setiap makna dari puisi pra-Islam dan Islam: penguasa orang yang taat disebut 'Ribba' seperti dalam pernyataan Libid tentang 'Rab Kinda'; orang yang memperbaiki sesuatu disebut 'Ruba' seperti dalam kata-kata Al-Farazdaq dan Nabigha Banu Dhubyan; dan pemilik sesuatu disebut 'Rabbah'. Makna ini muncul dalam 'Islah dan Al-Damama' seperti dalam pernyataan Alqama ibn Abduh. Editor menyebutkan perbedaan dalam atribusi beberapa ayat ini. {cite:tafsir-tabari-shakir-v01 p. 141} {cite:tafsir-tabari-shakir-v01 p. 142}
+## The senses of rabb among the Arabs
+Al-Tabari supports each sense with verse. The lord who is obeyed is called rabb, as in a line of Labid on "the lord of Kinda"; the one who sets a thing right is called rabb, as in verses of al-Farazdaq and of al-Nabigha of Dhubyan; and the owner of a thing is called its rabb. He also uses a line of 'Alqama ibn 'Abda where the word means the one who keeps a matter in order. The editor notes that the attribution of some of these lines is uncertain. {cite:tafsir-tabari-shakir-v01 p. 141} {cite:tafsir-tabari-shakir-v01 p. 142}
 
-## Tuhan Dunia menurut Ibn Abbas
-Al-Tabari menyampaikan sebuah riwayat dari Ibn Abbas melalui Abu Ruq, dari Al-Dahhak dalam penafsiran 'Tuhan segala dunia,' bahwa Allah adalah Yang memiliki seluruh ciptaan: langit dan apa yang ada di dalamnya, bumi dan apa yang ada di dalamnya dan apa yang ada di antara mereka, apa yang Dia tahu dan apa yang tidak Dia ketahui, dan bahwa tidak ada yang menyerupai Dia. {cite:tafsir-tabari-shakir-v01 p. 142} {cite:tafsir-tabari-shakir-v01 p. 143}
-
-## In the Encyclopedia of Islamic Content
-Kartu ini mendefinisikan nama "Tuhan" sebagai Pemilik Utama yang memperbaiki urusan orang lain dan merawat seluruh ciptaan-Nya melalui pengelolaan dan berbagai berkat. Kartu ini juga mengutip dari Al-Tabari, Ibn Taymiyyah, Ibn Al-Qayyim, dan Sa'di, yang menyatakan bahwa nama ini termasuk nama yang mapan dari Allah Yang Maha Kuasa, meskipun sebagian besar yang menulis tentang Nama-nama Terindah menyebut-Nya {cite:islamenc 104/1544}.
-
-Nama ini disebutkan di antara tempat-tempat nama dalam Al-Qur'an: [[passage/quran-1-2|1:2]]، [[passage/quran-2-131|2:131]]، [[passage/quran-55-17|55:17]] {cite:islamenc 104/1544}.
-
-Kartu ini mendefinisikan nama 'Tuhan Dunia' sebagai Sang Guru, Pemilik yang mereformasi orang lain dan merawat seluruh ciptaan-Nya melalui pengelolaan dan berbagai berkat. Kartu ini mengutip Al-Tabari dalam maknanya, menyatakan bahwa Ibn Taymiyyah dan Al-Sharbasi disebutkan dalam nama-nama tersebut {cite:islamenc 104/1637}.
-
-Nama ini disebutkan di antara tempat-tempat nama dalam Al-Qur'an: [[passage/quran-1-2|1:2]]، [[passage/quran-2-131|2:131]]، [[passage/quran-5-28|5:28]] {cite:islamenc 104/1637}.
+## Lord of the worlds in Ibn Abbas
+Al-Tabari gives a report from Ibn Abbas, through Abu Rawq and al-Dahhak, that the Lord of the worlds is the one to whom all creation belongs: the heavens and all in them, the earths and all in them and between them, what is known and what is not known, and that nothing resembles Him. {cite:tafsir-tabari-shakir-v01 p. 142} {cite:tafsir-tabari-shakir-v01 p. 143}

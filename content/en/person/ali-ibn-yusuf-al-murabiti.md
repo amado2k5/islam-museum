@@ -2,26 +2,23 @@
 id: person/ali-ibn-yusuf-al-murabiti
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-yusuf-al-murabiti.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: claude-sonnet-5-5, run: prose-gaps-person-4, source: "al-Zirikli, al-A'lam; Ibn al-Imad, Shadharat al-Dhahab (OpenITI text)" }
 ---
-## Ringkasan
-Ali ibn Yusuf ibn Tashfin, komandan Almoravid setelah ayahnya Yusuf ibn Tashfin. {cite:tarikh-ibn-khaldun-ibar p.1669}
+## Overview
+Ali ibn Yusuf ibn Tashfin, amir of the Almoravids after his father Yusuf ibn Tashfin. {cite:tarikh-ibn-khaldun-ibar p.1669}
 
-## Pertemuannya dengan Ibn Tomart
-Ibn Tumart menemuinya di masjid Marrakech pada hari Jumat, menegurnya, dan berbicara dengan keras. Malik ibn Wahib al-Jaza', yang merupakan setara bintang-bintang, telah memberinya kabar gembira tentang penulis Al-Qur'an, sehingga Ibn Tumart mencarinya, tetapi ia melewatkannya. {cite:tarikh-ibn-khaldun-ibar p.1669}
+## His meeting with Ibn Tumart
+Ibn Tumart met him in the mosque of Marrakesh on a Friday, admonished him and spoke harshly to him. Malik ibn Wuhayb al-Jazza', an astrologer, had announced to him the coming of the "lord of the conjunction", and Ibn Tumart sought him but missed him. {cite:tarikh-ibn-khaldun-ibar p.1669}
 
-## Catatan untuk Peneliti
-- Informasi dari Ibn Khaldun saja; sumber tambahan diperlukan.
+## Notes for researchers
+- The information is from Ibn Khaldun alone; it needs an additional source.
 
-## Terjemahannya di media
-Al-Zarkali menerjemahkan Ali ibn Yusuf ibn Tashfin al-Lamtuni, Abu al-Hasan, menggambarkannya sebagai pangeran Muslim di Marrakesh dan raja kedua dinasti Almoravid. Ia mencatat umur antara tahun 477 dan 537 H, yaitu 1084 dan 1143 M. {cite:al-aalam vol. 5 p. 33} Ia mengatakan bahwa ia lahir di Ceuta dan telah bersumpah setia setelah kematian ayahnya pada tahun 500 H, berdasarkan perjanjiannya sendiri di Marrakesh. {cite:al-aalam vol. 5 p. 33} Dilaporkan dari Al-Salawi bahwa ia memerintah tanah yang tidak dimiliki ayahnya dan mengikuti jejak ayahnya dalam urusannya, dan dari Ibn Khallikan ia mengatakan bahwa ia bersikap pemurah, bermartabat, benar, dan adil. {cite:al-aalam vol. 5 p. 33}
+## Al-Zirikli's entry
+Al-Zirikli's entry for Ali ibn Yusuf ibn Tashfin al-Lamtuni, Abu al-Hasan, calls him the Amir al-Muslimin in Marrakesh and the second ruler of the Almoravid state, and dates his life to 477-537 AH (1084-1143 CE). {cite:al-aalam vol. 5 p. 33} He says he was born in Ceuta and was given the oath of allegiance in Marrakesh after his father's death in 500 AH, by his father's testament. {cite:al-aalam vol. 5 p. 33} He quotes al-Salawi that he held lands his father had not held and followed his father's way in all his affairs, and Ibn Khallikan that he was forbearing, dignified, pious and just. {cite:al-aalam vol. 5 p. 33}
 
-## Jihadnya di Andalusia dan Akhir Hubungannya
-Al-Zarkali menyebutkan bahwa ia pergi ke al-Andalus sebagai pejuang pada tahun 503 H, menyeberangi laut dari Ceuta dengan pasukan lebih dari seratus ribu penunggang kuda, mencapai Cordoba, kemudian menaklukkan kota Talmud, Misrat, Lembah Batu, dan 27 benteng dari distrik Toledo, lalu kembali. {cite:al-aalam vol. 5 p. 33} Pada masa kehidupannya, Muhammad ibn Abdullah, yang dijuluki Al-Mahdi, yang berarti Ibn Tumart, muncul, tetapi ia tidak mampu menahan godaan dan urusannya menjadi tidak stabil. Ia meninggal dalam kesedihan di Marrakesh, dan berita kematiannya baru dipublikasikan tiga bulan kemudian. {cite:al-aalam vol. 5 p. 33} Masa suksesinya adalah 36 tahun tujuh bulan. {cite:al-aalam vol. 5 p. 33}
+## Campaigns in al-Andalus and the end of his rule
+Al-Zirikli says he crossed to al-Andalus on jihad in 503 AH, sailing from Ceuta with armies of more than a hundred thousand horsemen as far as Cordoba, and then took the town of Talamut, Majrit, Wadi al-Hijara and 27 fortresses in the district of Toledo, and returned. {cite:al-aalam vol. 5 p. 33} In his days Muhammad ibn Abd Allah, called the Mahdi, that is Ibn Tumart, appeared; he could not put down the disturbance and his affairs fell into disorder, and he died of grief in Marrakesh, though news of his death was not made public for three months. {cite:al-aalam vol. 5 p. 33} Al-Zirikli gives his reign as 36 years and seven months. {cite:al-aalam vol. 5 p. 33}
 
-## Dalam pecahan emas
-Ibn al-Imad menyebutkannya dalam peristiwa tahun 537 H, tahun di mana al-Zarkali menandai kematiannya, menggambarkannya sebagai Panglima Muslim, penguasa Maghreb, yang dikenal karena keadilan, kesalehan, pengabdian, pengabdian yang baik, dan pengorbanan besar terhadap para jamaah. {cite:shadharat-dhahab vol. 6 p. 188-189} Ia mengatakan, mengutip 'Al-Ibar,' bahwa Ibn Tumart melompat ke arahnya, lalu sahabatnya Abd al-Mu'min, dan ia meninggal di Rajab pada usia enam puluh satu tahun, dan setelahnya, putranya Tashfin mengambil alih. {cite:shadharat-dhahab vol. 6 p. 189} Diceritakan dari Ibn al-Ahdal bahwa ia termasuk di antara pemimpin terkemuka dalam pengetahuan dan praktik. {cite:shadharat-dhahab vol. 6 p. 189}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengidentifikasi Abu al-Hasan Ali ibn Yusuf ibn Tashfin sebagai sultan Berber, raja Almoravid, dan penguasa Maghreb. Kartu tersebut menyatakan bahwa ia lahir pada tahun 477 dan menggantikan ayahnya pada tahun 500 H. Kartu tersebut menggambarkannya sebagai pemberani, tekun, adil, serta menghormati dan berkonsultasi dengan para cendekiawan, dan mencatat kematiannya pada tahun 537 {cite:islamenc 108/10337}.
+## In the Shadharat al-Dhahab
+Ibn al-Imad enters him among the events of 537 AH, the year in which al-Zirikli also dates his death; he calls him Amir al-Muslimin and lord of the Maghrib, who returned to justice, religion, devotion and good intent, and showed great preference for the devout. {cite:shadharat-dhahab vol. 6 p. 188-189} He says, citing *al-'Ibar*, that Ibn Tumart rose against him, and then his companion Abd al-Mu'min, and that he died in Rajab aged sixty-one, and his son Tashfin succeeded him. {cite:shadharat-dhahab vol. 6 p. 189} He quotes Ibn al-Ahdal that he was among the leaders of guidance in knowledge and in practice. {cite:shadharat-dhahab vol. 6 p. 189}

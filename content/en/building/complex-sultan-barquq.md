@@ -2,18 +2,23 @@
 id: building/complex-sultan-barquq
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/complex-sultan-barquq.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/yeomans-islamic-cairo-2006, pp. 199-202"
 ---
-## Ringkasan
-Kontribusi terpenting [[person/barquq|Al-Zahir Barquq]], sultan pertama Mamluk Circassian, dalam arsitektur Kairo, khanqah dan sekolahnya (1384-1386 M) di Jalan Al-Mu'izz di sebelah [[building/madrasa-of-al-nasir-muhammad|Sekolah Al-Nasser Muhammad]] و [[building/qalawun-complex|Kompleks Qalawun]]. {cite:yeomans-islamic-cairo-2006 p.200} Tata letaknya mirip dengan tetangga maritimnya, tetapi halaman dan empat iwannya menghadap air mancur, gerbangnya dengan tutup muqarnas tiga, dan koridor berkubah tinggi lebih dekat ke [[building/masjid-sultan-hasan|Masjid Sultan Hassan]]. {cite:yeomans-islamic-cairo-2006 p.200} Kubah ini menggabungkan keempat aliran tersebut dan khanqah-nya, yang menurut Youmanz menunjukkan apresiasi Barquq terhadap para Sufi, yang membuatnya percaya bahwa ia seharusnya dimakamkan di dekat para sheikh mereka di pemakaman timur, sehingga kubah tersebut menjadi tempat pemakaman ayah, saudara perempuan, dan anak-anaknya. {cite:yeomans-islamic-cairo-2006 p.200}
+## Overview
+The chief contribution to Cairo of [[person/barquq|al-Zahir Barquq]], first of the Burji (Circassian) Mamluk sultans, is his khanqah-madrasa (1384-1386) on al-Mu'izz street beside the [[building/madrasa-of-al-nasir-muhammad|madrasa of al-Nasir Muhammad]] and the [[building/qalawun-complex|Qalawun complex]]. {cite:yeomans-islamic-cairo-2006 p.200} Its plan resembles its Bahri neighbours, but the symmetry of its court and four iwans facing the fountain, the trilobed muqarnas portal and the tall domed vestibule relate it more closely to [[building/masjid-sultan-hasan|Sultan Hasan's mosque]]. {cite:yeomans-islamic-cairo-2006 p.200} It combines a madrasa for the four schools with a khanqah, a sign in Yeomans's view of Barquq's esteem for the Sufis, which in the end led him to choose burial near the Sufi shaykhs of the Eastern Cemetery; the mausoleum became the tomb of his father, sister and children. {cite:yeomans-islamic-cairo-2006 p.200}
 
-## wakaf
-Youmans mengutip Michael Rogers yang mengatakan bahwa aneksasi kubah ke institusi keagamaan menyenangkan para sarjana yang tidak menyukai makam besar, dan bahwa sistem tersebut [[concept/waqf|wakaf]], yang Yumans atribusikan kepada lembaga amal Bizantium, menjelaskan menurut Rogers kelimpahan bangunan ini dan kualitas arsitektur Mamluk. {cite:yeomans-islamic-cairo-2006 p.201}
+## The waqf
+Yeomans cites Michael Rogers: attaching mausolea to religious foundations appeased ulama who disapproved of ostentatious tombs, and the [[concept/waqf|waqf]] system, which Yeomans traces to Byzantine pious foundations, explains in Rogers's view the number of such institutions and the excellence of Mamluk architecture. {cite:yeomans-islamic-cairo-2006 p.201}
 
-## Fasad dan menara
-Fasadnya lebih tinggi daripada yang tetangga, dengan balkon berbentuk bunga lily, dibagi oleh gerbang menjadi enam ceruk berbentuk persegi, dengan jendela kayu menggantikan plester, dan bar gaya di atas jendela lantai dua. {cite:yeomans-islamic-cairo-2006 p.201} Menara memiliki tiga poros oktagonal, dan di menara kedua terdapat relief lingkaran yang saling terkait dan batu berinlay, yang disiapkan Youmanz sebagai pendahuluan penguasaan ukiran batu pada akhir abad ke-15, dan kubahnya merupakan rekonstruksi bata dari abad ke-19 dari asal kayu. {cite:yeomans-islamic-cairo-2006 p.201}
+## Façade and minaret
+The façade, taller than its neighbours, is crowned with fleur-de-lis crenellation and divided by the portal and six square-headed recesses; its oculi have wooden ("matchwood") rather than stucco grilles, and the tiraz band runs above the second-storey windows. {cite:yeomans-islamic-cairo-2006 p.201} The minaret has three octagonal shafts, the second carved in high relief with interlaced circles and inlaid stone, which Yeomans sees as anticipating late fifteenth-century virtuosity; the dome is a nineteenth-century brick rebuilding of the wood and plaster original. {cite:yeomans-islamic-cairo-2006 p.201}
 
 ## Interior
-Qibla iwan Hanafiyah, yang terbesar, dibagi seperti basilika dengan pilaster tiga di atas kolom granit Firaun mawar dari Memphis yang diambil dari reruntuhan Istana Al-Saleh di Al-Rawdah. Istana ini ditutupi dengan atap datar yang dicat emas, sementara iwan-iwan lainnya dikubur dengan inlay batu zigzag dua warna. {cite:yeomans-islamic-cairo-2006 p.201} {cite:yeomans-islamic-cairo-2006 p.202} Di dinding qibla dan mihrab terdapat marmer berwarna dengan cangkang, kacang tanah biru yang bermartabat, dan pasta kaca. Rogers melihat ini sebagai alternatif marmer karena kelangkaannya pada masa itu, yang menjadi sumber keahlian dekorasinya. {cite:yeomans-islamic-cairo-2006 p.202} Kubah dapat diakses melalui pintu mashrabiya, yang menampilkan zizar marmer berwarna dalam tiga baris, frieze kayu berlapis emas bergaya Naskh, dan muqarna kayu yang menopang garis leher dengan enam belas sisi. {cite:yeomans-islamic-cairo-2006 p.202}
+The qibla iwan, the Hanafis' and the largest, is divided basilica-fashion by triple arcades on Pharaonic pink granite columns from Memphis, salvaged from the ruins of al-Salih's palace on Rawda, and covered by a painted, gilded flat roof; the other iwans are vaulted with zigzag two-coloured stone. {cite:yeomans-islamic-cairo-2006 p.201} {cite:yeomans-islamic-cairo-2006 p.202} The qibla wall and mihrab combine polychrome marble with mother-of-pearl, blue faience, bitumen and glass paste, substitutes for marble in a time of shortage that, Rogers argues, explain the building's decorative ingenuity. {cite:yeomans-islamic-cairo-2006 p.202} The mausoleum, entered by a mashrabiyya door, has a three-register polychrome marble dado, a gilded Naskhi frieze and wooden muqarnas pendentives carrying a sixteen-sided drum. {cite:yeomans-islamic-cairo-2006 p.202}

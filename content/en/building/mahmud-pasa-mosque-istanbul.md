@@ -2,18 +2,17 @@
 id: building/mahmud-pasa-mosque-istanbul
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/mahmud-pasa-mosque-istanbul.md}
+translators: []
 ---
 
 ## Summary
-Masjid Mahmud Pasha di Istanbul adalah masjid menteri tertua dari era penakluk, terletak di distrik pasar di pantai bukit kedua; masjid ini dibangun oleh Wazir Agung Mahmud Pasha pada tahun 1462 M, sembilan tahun setelah penaklukan. Ini adalah salah satu contoh terbaik dari 'gaya Bursi' dan salah satu dari dua contoh yang sama di kota ini {cite:freely-ottoman-architecture-2011 p.138-139}.
+Mahmut Pasha Camii is the earliest of Istanbul's three veziral mosques from Mehmet the Conqueror's time, in the market quarter on the Second Hill's shore; the grand vezir Mahmut Pasha built it in 1462, nine years after the Conquest, and it is one of only two 'Bursa style' mosques in the city {cite:freely-ottoman-architecture-2011 p.138-139}.
 
-## Model Bursa Saham
-Masjid ini memiliki portiko lima bagian yang rusak akibat restorasi yang gagal sehingga kolomnya diganti dengan delapan penyangga Barok, dan pintu masuknya mengarah ke portiko depan — fitur langka yang hanya ditemukan di sini dan di Masjid Bayezid Kedua {cite:freely-ottoman-architecture-2011 p.139}. Denahnya mirip dengan rencana Masjid Khodavandkar di Bursa: sebuah aula persegi panjang yang dibagi oleh lengkungan tengah menjadi dua ruangan persegi dengan kubah yang sama, dan di kedua sisi dua koridor bangku yang mengarah ke tiga ruangan kecil yang dulunya adalah pondok para dervish {cite:freely-ottoman-architecture-2011 p.139}. Masjid ini ditinggalkan di sebuah pemakaman kecil dengan makam Delapan Pendiri, bertanggal 1474 M — tahun eksekusi Mahmoud Pasha — yang di luar dilapisi mosaik ubin biru dan turkis. {cite:freely-ottoman-architecture-2011 p.140}. Penakluk mengeksekusi wazir pada tahun 1474 M, menganggapnya bertanggung jawab atas kematian putranya Pangeran Mustafa, menurut Freli tentang Cretofulus, yang sangat memuji wazir tersebut {cite:freely-ottoman-architecture-2011 p.138-139}.
+## The Bursa style
+A five-bayed porch — its original columns replaced by ungainly baroque octagonal piers in restoration — leads through a portal into a narthex, a rare feature found only here and in Beyazit II's mosque {cite:freely-ottoman-architecture-2011 p.139}. The plan closely resembles Bursa's Hüdavendigâr: a rectangular hall divided by an arch into two square chambers under equal domes, flanked by barrel-vaulted passages giving access to three small dervish-hospice rooms on each side {cite:freely-ottoman-architecture-2011 p.139}. Behind the mosque in a small graveyard stands the founder's octagonal türbe, dated 1474 — the year Mahmut Pasha was executed — its exterior encased in blue and turquoise tile mosaic {cite:freely-ottoman-architecture-2011 p.140}. The Conqueror put his vezir to death in 1474, holding him responsible for the death of his son Prince Mustafa; Freely quotes the contemporary historian Kritovoulos's glowing portrait of the man {cite:freely-ottoman-architecture-2011 p.138-139}.
 
 ## For young visitors
-Hanya sembilan tahun setelah Istanbul ditaklukkan, menteri Sultan Agung membangun sebuah masjid bergaya Bursa lama — yang masih berdiri di distrik pasar hingga hari ini.
+Just nine years after conquering Istanbul, the sultan's chief minister built a mosque in the old Bursa style — it still stands in the market quarter today.
 
 ## Curatorial notes
-- المصدر المقروء: Freely, A History of Ottoman Architecture (2011)، ص138-140 ⁦(Mahmut Pasha Camii وتربته)⁩.
+- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 138–140 (Mahmut Pasha Camii and its türbe).

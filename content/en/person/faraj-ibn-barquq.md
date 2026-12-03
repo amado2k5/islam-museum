@@ -2,14 +2,14 @@
 id: person/faraj-ibn-barquq
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/faraj-ibn-barquq.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Raja Al-Nasir Faraj bin Barquq adalah seorang sultan Mamluk Circassia. Ia diangkat menggantikan ayahnya di Kesultanan ketika ia wafat pada Shawwal 801 H, dan diberi gelar Al-Nasir. Dalam Rabi' al-Awwal tahun 808 H, ia digulingkan, dan saudaranya Abdul Aziz diangkat dengan gelar Al-Mansur. Kemudian Abdulaziz digulingkan di Jumada al-Akhirah, dan Al-Nasir Faraj diangkat kembali. {cite:tarikh-khulafa-minhaj-1434 p.761}
 
-## Akhir Hidupnya
-Ia pergi melawan Emir Sheikh, dikalahkan dan dibunuh. Khalifah Al-Musta'in bersumpah setia kepada Kesultanan dan bergabung dengan kekhalifahan. {cite:tarikh-khulafa-minhaj-1434 p.765}
+## Overview
+Al-Malik al-Nasir Faraj ibn Barquq, a Circassian Mamluk sultan. He was set up in his father's place in the sultanate when his father died in Shawwal 801 AH, and was given the title al-Nasir. In Rabi' al-Awwal 808 AH he was deposed, and his brother Abd al-Aziz was set up and given the title al-Mansur. Abd al-Aziz was then deposed in Jumada al-Akhira, and al-Nasir Faraj was restored. {cite:tarikh-khulafa-minhaj-1434 p.761}
 
-## Di Yomans
-Faraj mengambil alih saat masih kecil dan menghadapi pemberontakan para pangeran Levant. Ketika aliansi Ottoman Mamluk runtuh, Timur menduduki Aleppo, Hama, Homs, dan Damaskus. Selama pendudukan ini, Ibn Khaldun mengunjungi Timur di Damaskus pada tahun 1401 M ditemani Faraj. {cite:yeomans-islamic-cairo-2006 p.208} Kemudian perang menghancurkan ekonomi Mesir dan Levant, dan Mesir dilanda wabah serta kelaparan. Faraj akhirnya tewas, dan selama dua hari ia dianggap sebagai yang terakhir mewarisi kesultanan. {cite:yeomans-islamic-cairo-2006 p.208} dan membangun [[building/farag-ibn-barquq-complex|biara]] Di Pemakaman Timur (1400-1411 M), ngarai terbesar di Kairo, tempat jenazah ayahnya dipindahkan. {cite:yeomans-islamic-cairo-2006 p.202} {cite:yeomans-islamic-cairo-2006 p.204}
+## His end
+He went out to fight Amir Shaykh, was defeated and killed, and the caliph al-Musta'in was given the sultanate together with the caliphate. {cite:tarikh-khulafa-minhaj-1434 p.765}
+
+## In Yeomans
+Faraj came to the throne as a boy and at once faced the revolt of the Syrian amirs; when the Mamluk-Ottoman alliance broke down Tamerlane occupied Aleppo, Hama, Homs and Damascus, and during this occupation Ibn Khaldun, in Faraj's company, visited Tamerlane at Damascus in 1401. {cite:yeomans-islamic-cairo-2006 p.208} War ruined the economies of Egypt and Syria, plague and famine followed, and Faraj was eventually assassinated; Yeomans counts him the last sultan to come to power by heredity. {cite:yeomans-islamic-cairo-2006 p.208} He built [[building/farag-ibn-barquq-complex|his khanqah]] in the Eastern Cemetery (1400-1411), the largest in Cairo, and moved his father's body there. {cite:yeomans-islamic-cairo-2006 p.202} {cite:yeomans-islamic-cairo-2006 p.204}

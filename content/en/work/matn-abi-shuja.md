@@ -2,19 +2,18 @@
 id: work/matn-abi-shuja
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/matn-abi-shuja.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
-## Ringkasan
-Ghiyadat al-Ikhtiras, dikenal sebagai Matin Abu Shuja', dalam Fiqhurusan Shafi'i oleh Ahmad ibn al-Husayn al-Isfahani Abu Shuja' (meninggal sekitar tahun 593 H) — Panduan prosa yang mengumpulkan bab-bab tentang fiqhnya yang murni hingga para jin itu sendiri; pengantar Shafi'i yang paling terkenal untuk pemula {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+## Summary
+Ghayat al-Ikhtisar, known as Matn Abi Shuja', in Shafi'i fiqh by Ahmad ibn al-Husayn al-Asfahani Abu Shuja' (d. ca. 593 AH) — a prose manual gathering the fiqh chapters from tahara to jinayat; the best-known Shafi'i primer for beginners {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## Penulis
-Penulis: Abu Shuja' al-Isfahani, Syafi'i dari aliran pemikiran dari Isfahan, menetap di Basra sebagai hakim.
+## The author
+المؤلف: أبو شجاع الأصفهاني شافعي المذهب من أهل أصفهان واستقر بالبصرة قاضياً.
 
-## Komentar dan Pengajaran
-Ia memiliki banyak komentar, termasuk Fath al-Gharib karya Ibn Qasim al-Ghazi, Kanz al-Raghibin lil-Jalawi, dan A'inaat al-Talibin {cite:al-mutun-al-ilmiyya-azhar}.
+## Commentaries and teaching
+عليه شروح كثيرة منها فتح القريب لابن قاسم الغزي وكنز الراغبين للجلوي وإعانة الطالبين {cite:al-mutun-al-ilmiyya-azhar}.
 
-## For young visitors
-Mateen Abi Shuja adalah buku firihprudential Shafi'i pertama yang ditujukan untuk pemula, dengan banyak penjelasan.
+## For younger visitors
+Matn Abi Shuja' is the first Shafi'i fiqh book for beginners, with many commentaries.
 

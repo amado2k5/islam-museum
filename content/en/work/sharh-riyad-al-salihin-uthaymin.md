@@ -2,19 +2,18 @@
 id: work/sharh-riyad-al-salihin-uthaymin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/sharh-riyad-al-salihin-uthaymin.md}
+translators: []
 ---
-## Ringkasan
-"Sharh Riyadh al-Salihin" oleh Sheikh Muhammad bin Salih al-Uthaymeen ([[person/muhammad-ibn-salih-al-uthaymin|Terjemahannya]]). [eos]A commentary on 'Riyadh al-Salihin' by al-Nawawi, tracing his hadiths chapter by chapter. {cite:uthaymin-sharh-riyad-vol5 p. 1}
+## Summary
+*Sharh Riyad al-salihin* is Muhammad ibn Salih al-Uthaymin's commentary on al-Nawawi's *Riyad al-salihin* ([[person/muhammad-ibn-salih-al-uthaymin|his biography]]). It follows the hadiths of al-Nawawi's collection chapter by chapter. {cite:uthaymin-sharh-riyad-vol5 p. 1}
 
-## Volume Lima dan Bagiannya
-Jilid kelima mencakup Kitab Doa dari bab-bab Riyadh, kemudian Kitab Puasa, hingga I'tikaf dan awal Kitab Haji. Bab-bab dimulai dengan judul tertulis dalam buku, seperti "Kitab Doa, Bab tentang Rekomendasi Berbicara Seperti Muezzin" pada halaman 39, "Kitab Masjid dan Tempat Doa, Bab tentang Kebajikan Shalat Fajr dan Asar" pada halaman 55, dan "Kitab Jumat, Bab tentang Kewajiban Ghusl untuk Jumat" pada halaman 167. {cite:uthaymin-sharh-riyad-vol5 p. 39}، {cite:uthaymin-sharh-riyad-vol5 p. 55}، {cite:uthaymin-sharh-riyad-vol5 p. 167}
+## Volume five and its chapters
+Volume five covers the book of prayer in al-Nawawi's collection, then the book of fasting, then i'tikaf and the opening of the book of pilgrimage. Each chapter opens with its heading as printed: "Book of Prayer, chapter on saying what the caller says" at scan page 39, "Book of mosques and places of prayer, chapter on the merit of the dawn and afternoon prayers" at page 55, and "Book of Friday, chapter on the obligation of the Friday bath" at page 167. {cite:uthaymin-sharh-riyad-vol5 p. 39}, {cite:uthaymin-sharh-riyad-vol5 p. 55}, {cite:uthaymin-sharh-riyad-vol5 p. 167}
 
-Buku tentang puasa dalam volume ini terkait dengan bab-bab seperti "Kebajikan Bulan Ramadan," "Kewajiban Berpuasa Ramadan untuk Melihat Bulan Sabit," "Kebajikan Suhoor," dan "Penjelasan Waktu Mengakhiri Puasa." Buku ini dimulai pada halaman 211 dengan "Larangan berpuasa selamanya bagi mereka yang dirugikan olehnya." Kemudian Kitab I'tikaf muncul di halaman 315, diikuti oleh Kitab Haji di halaman 317. {cite:uthaymin-sharh-riyad-vol5 p. 211}، {cite:uthaymin-sharh-riyad-vol5 p. 273}، {cite:uthaymin-sharh-riyad-vol5 p. 315}، {cite:uthaymin-sharh-riyad-vol5 p. 317}
+The fasting section includes chapters on the merit of Ramadan, on the obligation of fasting when the new moon is seen, on the merit of suhur and on the time the fast ends. It opens at scan page 211 with a chapter on forbidding perpetual fasting for one who is harmed by it. The book of i'tikaf appears at page 315 and the book of pilgrimage at page 317. {cite:uthaymin-sharh-riyad-vol5 p. 211}, {cite:uthaymin-sharh-riyad-vol5 p. 273}, {cite:uthaymin-sharh-riyad-vol5 p. 315}, {cite:uthaymin-sharh-riyad-vol5 p. 317}
 
-## Volume Empat dan Final
-Jilid keempat dan terakhir edisi ini membahas Kitab Jihad dari bab-bab Riyadh, dimulai dengan bab "Kewajiban Jihad dan Kebajikan Pagi dan Keberangkatan" (Hadis 234) pada halaman 5. Kemudian dilanjutkan dengan bab tentang kebajikan pembebasan dan kebaikan kepada Mamluk (halaman 67 dan 69), kebajikan kemurahan hati dalam membeli dan menjual (halaman 75), kebajikan pengetahuan (halaman 95), kewajiban bersyukur (halaman 127), kemudian Kitab Berkat Kiriman kepada Rasul Allah (halaman 134), kebajikan ingatan, cukur, permohonan, dan kenangan. {cite:uthaymin-sharh-riyad-vol4 p. 5}، {cite:uthaymin-sharh-riyad-vol4 p. 67}، {cite:uthaymin-sharh-riyad-vol4 p. 95}، {cite:uthaymin-sharh-riyad-vol4 p. 134}، {cite:uthaymin-sharh-riyad-vol4 p. 225}
+## Volume four, the last volume
+The last volume of this set covers the book of jihad in al-Nawawi's collection. It opens with the chapter "The obligation of jihad and the merit of going out early and returning" (hadith 234) at scan page 5. It then takes the chapters on the merit of freeing slaves and of kindness to the enslaved (pages 67 and 69), the merit of generosity in buying, selling and paying (page 75), the merit of knowledge (page 95), the obligation of gratitude (page 127), the book of prayer upon the Prophet (page 134), and chapters on remembrance, gatherings of remembrance and supplication. {cite:uthaymin-sharh-riyad-vol4 p. 5}, {cite:uthaymin-sharh-riyad-vol4 p. 67}, {cite:uthaymin-sharh-riyad-vol4 p. 95}, {cite:uthaymin-sharh-riyad-vol4 p. 134}, {cite:uthaymin-sharh-riyad-vol4 p. 225}
 
-## Catatan tentang sumber
-Judul dan nomor dalam catatan ini seperti yang muncul dalam survei, dan nomor halaman adalah nomor halaman survei. Tanggal edisi pertama edisi ini adalah 1427 AH menurut halaman hak, dan buku ini pertama kali diterbitkan pada 1415 H. {cite:uthaymin-sharh-riyad-vol5 p. 4}
+## A note on the source
+The headings and numbers in this record are as they appear on the scan. Page numbers are scan pages. The cover's copyright page says the work was first published in 1415 AH and gives 1427 AH as the first edition of this printing. {cite:uthaymin-sharh-riyad-vol5 p. 4}

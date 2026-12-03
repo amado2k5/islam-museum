@@ -2,24 +2,23 @@
 id: person/khosrow-i-anushirvan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khosrow-i-anushirvan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Khosrow Anushirwan Malak [[polity/sasanian-empire|Orang Persia]] yang menggantikan Qubad ibn Fairuz; ia sangat membenci aliran Mazdaki dan dibunuh [[person/mazdak|Mazdak]] Banyak yang mengutuk doktrinnya dan telah menegakkan kembali [[person/al-mundhir-ibn-ma-al-sama|Al-Mundhir bin Ma' Al-Sama]] kepada negara [[place/al-hira|Kebingungan]] {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
+## Overview
+Khosrow I Anushirvan, king of the [[polity/sasanian-empire|Persians]], who succeeded Kavad ibn Firuz. He strongly disliked the Mazdakite doctrine, and killed [[person/mazdak|Mazdak]] and many who professed his doctrine. He restored [[person/al-mundhir-ibn-ma-al-sama|al-Mundhir ibn Ma al-Sama]] to the governorship of [[place/al-hira|al-Hira]]. {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}
 
-## Al, Harith Al, Kindi
-Permintaan Khosrow [[person/al-harith-ibn-amr-al-kindi|Al-Harith bin Amr Al-Kindi]] yang keras kepala dan bingung, tetapi ia melarikan diri ke rumah seekor anjing dan tinggal di sana sampai meninggal {cite:mubarakpuri-raheeq p.26}.
+## Al-Harith al-Kindi
+Khosrow sought [[person/al-harith-ibn-amr-al-kindi|al-Harith ibn Amr al-Kindi]], whom Kavad had appointed over al-Hira, but he escaped to the lands of the Banu Kalb and remained among them until he died. {cite:mubarakpuri-raheeq p.26}
 
-## Apa yang tidak disebutkan di sini
-Apa yang disebutkan al-Tabari tentang pemerintahannya dalam rincian entri ini; dan Khosrow, yang memenjarakan al-Nu'man ibn al-Mundhir, raja lain yang tidak ia sebut nektar.
+## What is not stated here
+The reports of al-Tabari about his reign are not given in this entry, and the Ar-Raheeq does not name the other king who imprisoned al-Nu'man ibn al-Mundhir.
 
-## Untuk pengunjung muda
-Anushirwan, raja Persia, terkenal di kalangan Arab karena keadilannya; ia membunuh Mazdak dan mengembalikan raja al-Hirah ke posisinya.
+## For young visitors
+Anushirvan was a king of Persia known to the Arabs for justice. He killed Mazdak and restored the king of al-Hira to his place.
 
-## Nama
-Anushirwan dalam bahasa Arab adalah gelar Khosrow I, yang dalam bahasa Persia berarti 'pemilik jiwa abadi,' lalu 'Nushirwan' berarti 'pemilik roh manis.' Beberapa Muslim dinamai menurut namanya, termasuk Ibn Manushehr dan putri Mahmud dari Ghaznavi, yang menjadi gubernur Jurjan dari tahun 420 H (1029 M) hingga 434 H (1042 M). {cite:encyclopaedia-of-islam-2 vol. 1 p. 546}
+## Name
+In Arabic the name Anushirwan is the form of the surname of Chosroes I, from a Persian word meaning 'possessed of an immortal soul', later read as Nushirvan, 'possessed of a sweet soul'. Several Muslims bore it, among them a son of Manuchihr and of a daughter of Mahmud of Ghazni, who was amir of Jurjan from 420/1029 to 434/1042. {cite:encyclopaedia-of-islam-2 vol. 1 p. 546}
 
 ## In al-Dinawari
-Sebutan [[person/abu-hanifa-al-dinawari|Al-Dinawari]] Anushirwan membunuh Mazdak dan rekan-rekannya serta membagi kerajaannya menjadi empat kali empat oleh dua Asbahdd. {cite:akhbar-tiwal-amir p. 67} Ia menyelesaikan survei, menetapkan perkiraan pajak, dan membagi jizya menjadi tingkatan yang dibebaskan dari para besar, orang kepercayaan, gelang, juru tulis, pelayan raja, dan mereka yang berusia di bawah dua puluh hingga lebih dari lima puluh. Ia menulis tiga salinan diwan dan melakukan pembayaran dalam tiga kategori. {cite:akhbar-tiwal-amir p. 71} Ia memerintah selama empat puluh delapan tahun, dan Al-Dinawari menempatkan kelahiran Nabi pada akhir masa pemerintahannya. {cite:akhbar-tiwal-amir p. 74} {cite:akhbar-tiwal-amir p. 75}
+[[person/abu-hanifa-al-dinawari|Al-Dinawari]] says Anushirvan killed Mazdak and his followers and divided his realm into four quarters under four governors. {cite:akhbar-tiwal-amir p. 67} He completed the survey and fixed the land tax, set the jizya in classes, exempting nobles, marzbans, cavalry officers, scribes, royal servants and those under twenty or over fifty, had the register written in three copies, and made payment due in three instalments. {cite:akhbar-tiwal-amir p. 71} He reigned forty-eight years, and al-Dinawari places the Prophet's birth at the end of his reign. {cite:akhbar-tiwal-amir p. 74} {cite:akhbar-tiwal-amir p. 75}

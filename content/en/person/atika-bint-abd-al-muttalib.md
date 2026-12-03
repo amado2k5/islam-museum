@@ -2,14 +2,13 @@
 id: person/atika-bint-abd-al-muttalib
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/atika-bint-abd-al-muttalib.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-[[person/atika-bint-abd-al-muttalib|Attica]] Kriminal [[person/abd-al-muttalib|Abd El, Muttalib]], bibi [[person/muhammad|Sang Nabi]]; Dia adalah istri Abu Umayyah ibn al-Mughira, ayah dari [[person/umm-salama|Um Salama]] istri Nabi, dan ia melahirkan Abdullah, seorang kerabat, dan lainnya {cite:ibn-hajar-isaba p. 1921}.
+## Summary
+[[person/atika-bint-abd-al-muttalib|Atika]] bint [[person/abd-al-muttalib|Abd al-Muttalib]], aunt of [[person/muhammad|the Prophet]]; she was the wife of Abu Umayya ibn al-Mughira, father of [[person/umm-salama|Umm Salama]] the Prophet's wife, and bore him Abdullah and Qurayba among others {cite:ibn-hajar-isaba p. 1921}.
 
-## Mimpi sebelum Badr
-Ibn Ishaq menceritakan dalam biografi bahwa Atiqa, tiga malam sebelum kedatangan Damdam ibn Amr, melaporkan dari Abu Sufyan, seorang pria di punggung unta berdiri di samping unta sambil berteriak: "Keluarlah, wahai rumah pengkhianat, menuju kematianmu dalam pertempuran dalam tiga bagian!" Dalam mimpinya, dia mengambil sebuah batu dan melemparkannya dari puncak gunung, yang pecah — tidak ada rumah atau tempat tinggal Quraisy yang tersisa, tetapi sebagian masuk {cite:ibn-hajar-isaba p. 1921}. Dalam cerita itu, Abu Jahl menegur Abbas; kemudian Damdam datang dengan semangat Quraysh dan mereka pergi untuk [[event/battle-of-badr|Badr]] {cite:ibn-hajar-isaba p. 1921}.
+## The dream before Badr
+Ibn Ishaq relates in the Sira that Atika saw, three nights before Damdam ibn Amr arrived with news of Abu Sufyan, a man on a camel who stood at al-Abtah crying: "come forth, house of treachery, to your battle-deaths in three!" And in her dream he took a rock, hurled it from the mountaintop and it shattered — no house nor dwelling of Quraysh remained but some of it entered {cite:ibn-hajar-isaba p. 1921}. In the story is Abu Jahl's rebuke of al-Abbas; then Damdam came rousing Quraysh, and they marched out to [[event/battle-of-badr|Badr]] {cite:ibn-hajar-isaba p. 1921}.
 
-## Apakah kamu sudah menjadi Muslim?
+## Did she become Muslim?

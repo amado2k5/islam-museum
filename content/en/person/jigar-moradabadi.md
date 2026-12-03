@@ -2,25 +2,24 @@
 id: person/jigar-moradabadi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jigar-moradabadi.md}
+translators: []
 ---
 
 # Jigar Moradabadi
 
-**Jigar Moradabadi** (6 April 1890 – 9 September 1960), yang nama aslinya adalah **Ali Sikandar**, adalah seorang penyair cinta Urdu India yang dianggap sebagai salah satu penyair Urdu paling populer pada masanya. Ia menerima Penghargaan Sahitya Akademi pada tahun 1958 untuk kumpulan puisinya "Atash Gul."{cite:wikipedia-jigar-moradabadi-en}{cite:wikipedia-jigar-moradabadi-ur}
+**Jigar Moradabadi** (6 April 1890 – 9 September 1960), born **Ali Sikandar**, was an Indian Urdu ghazal poet, among the most popular Urdu poets of his age; he received the Sahitya Akademi Award in 1958 for his collection Atish-e-Gul.{cite:wikipedia-jigar-moradabadi-en}{cite:wikipedia-jigar-moradabadi-ur}
 
-## Kehidupan Awal dan Pelatihan
+## Early life and formation
 
-Jigar lahir di Moradabad dalam keluarga sastra: ayahnya adalah penyair Ali Nazar dan pamannya adalah penyair Ali Zafar. Ia adalah murid muda Rampuri Rasa dan melakukan perjalanan ke seluruh India dalam karyanya, dan hubungannya dengan penyair Asghar Gondoi semakin erat, yang tinggal bersamanya di Gonda.{cite:wikipedia-jigar-moradabadi-ur}{cite:wikipedia-jigar-moradabadi-en}
+Jigar was born at Moradabad into a literary family: his father Ali Nazar and his uncle Ali Zafar were poets. He was a disciple in his youth of Rasa Rampuri, travelled across India for his work, and formed a close friendship with the poet Asghar Gondvi, at whose home in Gonda he stayed.{cite:wikipedia-jigar-moradabadi-ur}{cite:wikipedia-jigar-moradabadi-en}
 
-## Puisi dan Ketenaran
+## Poetry and fame
 
-Jigar menjadi terkenal karena puisi dan pembacaan puisinya, menjadi salah satu penyair paling dicari pada zamannya dan guru penyair Majruh Sultanpuri. Di antara koleksinya adalah "Dagh Jigar," "Shu'la Tur," dan "Atash Gul," serta mengumpulkan puisinya dalam "Kulliyat Jigar."{cite:wikipedia-jigar-moradabadi-en}{cite:wikipedia-jigar-moradabadi-ur}
+Jigar became famous for his ghazals and his recitation at mushairas, becoming one of the most sought-after poets of his time, and he was a mentor of the poet Majrooh Sultanpuri. His collections include Dagh-e-Jigar, Shola-e-Toor and Atish-e-Gul, and his verse was gathered in the Kulliyat-e-Jigar.{cite:wikipedia-jigar-moradabadi-en}{cite:wikipedia-jigar-moradabadi-ur}
 
 ## Death
 
-Ia meninggal di Gonda pada 9 September 1960.{cite:wikipedia-jigar-moradabadi-en}{cite:wikidata-jigar-moradabadi}
+Jigar died at Gonda on 9 September 1960.{cite:wikipedia-jigar-moradabadi-en}{cite:wikidata-jigar-moradabadi}
 
 ## Sources
 

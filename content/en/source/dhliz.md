@@ -2,12 +2,10 @@
 id: source/dhliz
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/dhliz.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Dhliz.com", Dhliz. Data referensi — halaman web — dalam bahasa Arab. Basis data Aljazair tentang sinema dan televisi dalam bahasa Arab, Prancis, dan Inggris; digunakan sebagai indeks sekunder untuk karya Arab, pengenalnya, dan data penciptanya.
+## Overview
+Dhliz.com, Dhliz. A reference database. An Algerian database of cinema and television in Arabic, French and English. It is used as a second index for Arabic works, their identifiers and their makers' details. Reference data, webpage, in Arabic.
 
 ## Reliance on it
-Sumber ini dikutip dalam 3 catatan museum. Tautan: https://dhliz.com (Akses terbuka).
+This source is cited in 3 museum records. Link: https://dhliz.com (open access).

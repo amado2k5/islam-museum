@@ -1,22 +1,21 @@
 ---
 id: concept/badj
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/badj.md}
+source_lang: en
+translators: []
 ---
-## Ringkasan
-Lencana adalah bentuk Arab dari kata Persia bash dari era Islam. {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Frasa bazh u säw bukanlah hal yang langka; istilah bazh-i rüm digunakan untuk merujuk pada upeti dan kompensasi yang dibayarkan oleh para penguasa Kekaisaran Romawi Timur kepada Persia yang menang {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Penyair Al-Haznawi menggunakan Bahromi Pash, sementara penyair kelima belas menggunakan Papa Vigani Al-Badi {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Kata-kata bäshbän, bazhkh ah, dan bäzhdăr dijelaskan sebagai keinginan untuk memberlakukan bea atau bea cukai {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Dalam Burhan Katsi, disebutkan bahwa istilah ini digunakan untuk uang dan hadiah selain makna persepuluhan dan bea cukai {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Kata ini kini menjadi istilah teknis dan finansial di kalangan Turki karena beberapa negara Turki didirikan di wilayah Persia, dimulai dengan Ghaznavid dan Seljuk, serta karena pemerintahan Saldiyuk mempertahankan tradisi Samanid dan Ghaznavid {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Bahasa Persia adalah bahasa resmi Asia Kecil selama periode Seldjuk dan Ilkhanate {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Dokumen menunjukkan bahwa kata tersebut digunakan untuk mencakup berbagai bentuk pajak selain penggunaannya untuk pajak secara umum {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Nasir al-Din Tusi mengirimkan surat yang memuat pandangannya tentang politik dan keuangan kepada Ilkhanate Abka {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Yaltakaya menerjemahkan istilah itu menjadi bea cukai dalam sebuah bagian misterius {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Minorski menunjukkan bahwa badan yang dimaksud dalam konteks tersebut haruslah Pajak Perlindungan Pelancong atau Vandari yang dikenakan di Dominion Alkhanid untuk menjaga perdamaian dan keamanan di rute karavan dan danau {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Kata ini juga digunakan untuk merujuk pada pajak sepertiga saat membahas reformasi pertanian di Ghazan {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Teks legislatif lebih berguna untuk menentukan makna kata ini, tetapi teks tertua yang relevan dalam Ak Quinlo tidak termasuk dalam bentuk aslinya {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Hukum-hukum ini pertama kali dibahas oleh E. H. {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+## Summary
+BADJ is the Arabicised form of the Persian bäsh from the Islamic period {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+The phrase bazh u säw is not infrequent and the expression bazh-i rüm is used in reference to the tribute and indemnity paid to the victorious Persians by the rulers of the Eastern Roman empire {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+The Chaznawid poet Bahråmi uses bash while the 15th-century poet Babā Fighäni uses bădi {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+The words bäshbän, bazhkh ah and bäzhdăr are explained as desiring toll or customs-levied {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+In Burhăn-i Kați, the term is stated to have been applied to money and gifts in addition to the meanings of tithe and customs-dues {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+The word became a current fiscal technical term among the Turks because several Turkish states were founded in the Persian area starting with the Ghaznawids and Saldjüks and because the Saldiük administration preserved Samänid and Ghaznawid traditions {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Persian was the official language of Asia Minor under the Saldjüks and Ilkhänids {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Documents show that the word was applied to various forms of tax as well as being used for tax in general {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Naşir al-Din Tüsi presented a risăla containing his views on politics and finance to the Ilkhanid Abäkă {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Yaltkaya translates the term as customs-dues in an ambiguous passage {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Minorsky shows that the bådi referred to in context must be the vandari or traveller's protection tax levied in the Ilkhänid dominions for maintaining peace and security on caravan-routes and lakes {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+The word is also used to refer to a tax of one-third when discussing Ghazãn's agricultural reforms {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Legislative texts are more useful for establishing the sense of such a word, but the oldest relevant ones of the Ak Koyünlü have not come down in their original forms {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+These laws were first discussed by I. H. {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.

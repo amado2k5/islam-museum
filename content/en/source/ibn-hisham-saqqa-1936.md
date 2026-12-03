@@ -2,12 +2,10 @@
 id: source/ibn-hisham-saqqa-1936
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/ibn-hisham-saqqa-1936.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Biografi Nabi Ibn Hisham" — Ibn Hisham, Mustafa Al-Babi Al-Halabi and Sons Press, Mesir. Sumber utama — Buku — dalam bahasa Arab. Biografi Nabi Ibn Hisham dari Ibn Ishaq, disunting oleh Mustafa Al-Saqqa, Ibrahim Al-Abyari, dan Abdul Hafiz Shalabi, Mustafa Al-Babi Al-Halabi Press, Mesir, 1355 AH / 1936 M (Bagian Empat dari edisi disetujui di Museum).
+## Overview
+Al-Sira al-Nabawiyya by Ibn Hisham, transmitted from Ibn Ishaq, edited by Mustafa al-Saqqa, Ibrahim al-Abyari and Abd al-Hafiz Shalabi, Mustafa al-Babi al-Halabi Press, Egypt, 1355 AH / 1936 CE (part four of the edition used by the museum). Primary source, book, in Arabic.
 
 ## Reliance on it
-Sumber ini dikutip dalam 7 catatan museum.
+This source is cited in 7 museum records.

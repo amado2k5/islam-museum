@@ -2,30 +2,29 @@
 id: person/tayeb-el-oqbi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tayeb-el-oqbi.md}
+translators: []
 ---
 
-# Al-Tayeb Al-Aqbi
+# Tayeb el-Oqbi
 
-## Ringkasan
+## Summary
 
-Tayeb Al-Aqbi (sekitar 1890–1961) adalah seorang cendekiawan dan jurnalis asal Aljazair, anggota pendiri Asosiasi Cendekiawan Muslim Aljazair, serta salah satu pendukung reformasi paling menonjol di Aljazair kolonial.{cite:wikipedia-tayeb-el-oqbi-fr}{cite:wikipedia-tayeb-el-oqbi-ar}
+Tayeb el-Oqbi (about 1890–1961) was an Algerian Muslim scholar and journalist, a founding member of the Association of Algerian Muslim Ulama and one of the best-known reform preachers of colonial Algeria.{cite:wikipedia-tayeb-el-oqbi-fr}{cite:wikipedia-tayeb-el-oqbi-ar}
 
-## Kelahiran dan pendidikan di Hijaz
+## Birth and education in the Hijaz
 
-Al-Uqbi menceritakan dalam otobiografinya, seperti yang dilaporkan dalam artikel Arab, kelahirannya di Sidi Uqba dekat Biskra pada malam pertengahan Shawwal 1307 AH — sekitar Juni 1890 — dengan menambahkan bahwa mungkin sekitar setahun kemudian karena tidak ada catatan akurat tentang kelahirannya.{cite:wikipedia-tayeb-el-oqbi-ar} Ia bermigrasi bersama keluarganya ke Hijaz pada usia lima atau enam tahun, di mana ia mempelajari ilmu Islam di Masjid Nabi di Madinah, kemudian menjadi penasihat di Mekah bagi Sharif Hussein, yang mengangkatnya sebagai manajer surat kabar reformis "Al-Qibla."{cite:wikipedia-tayeb-el-oqbi-fr} Pemuda Turki mencurigainya atas artikel-artikelnya yang condong ke Islam dan Arab, sehingga ia ditempatkan di bawah tahanan rumah di Anatolia selama Perang Dunia I, dan dibebaskan dengan intervensi temannya Shakib Arslan.{cite:wikipedia-tayeb-el-oqbi-fr}
+In his own autobiography, quoted by the Arabic article, el-Oqbi gives his birth at Sidi Okba near Biskra as the night of mid-Shawwal 1307 AH — about June 1890 — adding that it may have been a year later, as no birth record exists.{cite:wikipedia-tayeb-el-oqbi-ar} He moved with his family to the Hijaz at the age of five or six, studied religious sciences at the Prophet's Mosque in Medina, and then in Mecca became an adviser to Sharif Hussein, who put him in charge of the reformist newspaper al-Qibla.{cite:wikipedia-tayeb-el-oqbi-fr} Suspected by the Young Turks for his pan-Islamic and pan-Arab articles, he was placed under house arrest in Anatolia during the First World War and freed through the intervention of his friend Shakib Arslan.{cite:wikipedia-tayeb-el-oqbi-fr}
 
-## Da'wah dan Reformasi di Aljazair
+## Reform work in Algeria
 
-Al-Uqbi kembali ke Aljazair pada tahun 1920, di mana ia berdoa di kafe dan tempat umum, melawan buta huruf, dan menentang ekses beberapa tarekat Sufi Almoravid, yang menyebabkan sensor oleh otoritas kolonial.{cite:wikipedia-tayeb-el-oqbi-fr} Sejak tahun 1929, Klub Al-Tarqi di ibu kota memimpin Forum Asosiasi Reformis. Pada tahun 1931, Ben Badis dan lainnya berpartisipasi dalam pendirian Asosiasi Ulama Muslim Aljazair, dan pada tahun 1933, pihak berwenang melarangnya berkhotbah di masjid.{cite:wikipedia-tayeb-el-oqbi-fr} Ia ditangkap pada tahun 1936 setelah pembunuhan Mufti Ben Dali, diadili dan dibebaskan pada Juni 1939, sebuah kasus yang dilaporkan Albert Camus ke pers Prancis.{cite:wikipedia-tayeb-el-oqbi-fr} Selama Perang Dunia II, ia menentang tindakan diskriminatif Vichy terhadap orang Yahudi dan mengeluarkan fatwa yang melarang pembunuhan dan penyitaan properti mereka.{cite:wikipedia-tayeb-el-oqbi-fr} Ia menerbitkan surat kabarnya "Al-Islah" dan menulis dalam "Al-Shihab" dan "Al-Basaer" sebagai bahasa asosiasi tersebut.{cite:wikipedia-tayeb-el-oqbi-fr}{cite:wikipedia-tayeb-el-oqbi-ar}
+Back in Algeria in 1920, he preached in cafés and other public places, fought illiteracy, and campaigned against the excesses of some maraboutic Sufi confréries, drawing colonial surveillance.{cite:wikipedia-tayeb-el-oqbi-fr} From 1929 he presided over the Cercle du Progrès in Algiers, a gathering point of the reform associations, and in 1931 he joined Ben Badis and others in founding the Association of Algerian Muslim Ulama; in 1933 the colonial authorities forbade him to preach in mosques.{cite:wikipedia-tayeb-el-oqbi-fr} Arrested in 1936 after the assassination of the mufti Bendali, he was acquitted at his trial in June 1939, a case Albert Camus reported in the francophone press.{cite:wikipedia-tayeb-el-oqbi-fr} During the Second World War he opposed Vichy's discriminatory measures against Jews and issued a fatwa forbidding their murder and the confiscation of their property.{cite:wikipedia-tayeb-el-oqbi-fr} He founded his own newspaper, El-Islah, and wrote for the Association's al-Shihab and al-Basa'ir.{cite:wikipedia-tayeb-el-oqbi-fr}{cite:wikipedia-tayeb-el-oqbi-ar}
 
-## Kematiannya
+## Death
 
-Artikel berbahasa Arab dan Wikidata mencatat kematiannya pada 21 Mei 1961; artikel Prancis mencantumkan Mei 1960 dan menganggap tempat kematiannya tidak diketahui.{cite:wikipedia-tayeb-el-oqbi-ar}{cite:wikidata-tayeb-el-oqbi}{cite:wikipedia-tayeb-el-oqbi-fr} Wanita Prancis itu menambahkan bahwa pemakamannya dihadiri oleh kerumunan besar.{cite:wikipedia-tayeb-el-oqbi-fr}
+The Arabic article and Wikidata date his death to 21 May 1961; the French article gives May 1960 and marks the place of death unknown.{cite:wikipedia-tayeb-el-oqbi-ar}{cite:wikidata-tayeb-el-oqbi}{cite:wikipedia-tayeb-el-oqbi-fr} The French article adds that a large crowd attended his funeral.{cite:wikipedia-tayeb-el-oqbi-fr}
 
-## Referensi
+## References
 
-- Wikipedia Arab, "Al-Tayyib Al-Aqbi".{cite:wikipedia-tayeb-el-oqbi-ar}
-- Wikipedia Prancis, "Tayeb el-Oqbi".{cite:wikipedia-tayeb-el-oqbi-fr}
+- French Wikipedia, "Tayeb el-Oqbi".{cite:wikipedia-tayeb-el-oqbi-fr}
+- Arabic Wikipedia, "الطيب العقبي".{cite:wikipedia-tayeb-el-oqbi-ar}
 - Wikidata, Q617525.{cite:wikidata-tayeb-el-oqbi}

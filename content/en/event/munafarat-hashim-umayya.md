@@ -2,15 +2,14 @@
 id: event/munafarat-hashim-umayya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/munafarat-hashim-umayya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Perselisihan antara [[person/umayya-ibn-abd-shams|Umayya ibn Abd Shams]] و [[person/hashim-ibn-abd-manaf|Hashim bin Abd Manaf]] Lebih dari lima puluh hukuman dan lebih dari sepuluh tahun pengasingan. Dalam novel Baldouri, ini adalah permusuhan pertama mereka. {cite:ansab-al-ashraf p.61-62}
+A dispute between [[person/umayya-ibn-abd-shams|Umayya ibn Abd Shams]] and [[person/hashim-ibn-abd-manaf|Hashim ibn Abd Manaf]] over fifty camels and over exile for ten years. In Al-Baladhuri's account it was the first enmity between them. {cite:ansab-al-ashraf p.61-62}
 
 ## The account
-Orang buta huruf itu mencoba melakukan apa yang dilakukan Hashim dengan memberi makan Quraisy di Rafdah tetapi gagal. Beberapa orang Quraisy menyalahkannya dan mengejeknya. Ia marah dan menantang Hashim untuk dibantai di Mekah selama lima puluh hukuman bermata hitam dan diasingkan selama sepuluh tahun. {cite:ansab-al-ashraf p.61-62}
+Umayya tried to do what Hashim did in feeding Quraysh with the Rifada, and failed. Some people of Quraysh blamed him and mocked him. He became angry and challenged Hashim on fifty black-eyed camels to be slaughtered in Mecca, and on exile for ten years. {cite:ansab-al-ashraf p.61-62}
 
-Mereka dijadikan hakim. [[person/kahin-asfan-al-khuzai|Al-Araf Al-Khuza'i]], yang tinggal di Assfan dan memerintah untuk Hashim. Hashim menyembelih unta dan memberi dagingnya kepada yang hadir. Al-Umayyah pergi ke Suriah dan tinggal di sana selama sepuluh tahun. {cite:ansab-al-ashraf p.61-62}
+They made as their judge [[person/kahin-asfan-al-khuzai|the Khuza'i soothsayer]], who lived at Usfan, and he judged for Hashim. Hashim slaughtered the camels and fed their meat to those who were present. Umayya went out to Syria and stayed there ten years. {cite:ansab-al-ashraf p.61-62}
 
-Tanggalnya diperkirakan, sekitar satu generasi sebelum leluhur Nabi dan Muawiyah, dan tidak ada tanggal pasti yang disebutkan.
+The date is approximate, about a generation before the grandfathers of the Prophet and Mu'awiya, and no firm date is given.

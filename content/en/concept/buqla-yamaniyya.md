@@ -2,15 +2,14 @@
 id: concept/buqla-yamaniyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/buqla-yamaniyya.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Dioscorides dikutip mengatakan bahwa herbal Yamani sama sekali tidak digunakan secara medis. Herbal ini berair seperti scapula, tidak berasa, dan rasanya lebih enak daripada sayuran lain {cite:canon-ibn-sina-print-v1 p.391}. Minyak ini lebih banyak menghidrasi daripada selada atau labu, memiliki nilai gizi yang kecil, dan prosesnya melalui tubuh tidak cepat karena tidak memiliki chorus burax {cite:canon-ibn-sina-print-v1 p.391}.
+Dioscorides is quoted as saying that the yamani herb has no medicinal use at all. It is watery like the qitf, has no taste, and is more so than any other vegetable {cite:canon-ibn-sina-print-v1 p.391}. It moistens more than lettuce or gourd, its food value is small, and its passage through the body is not quick, since it has none of the boraxy quality {cite:canon-ibn-sina-print-v1 p.391}.
 
 ## Temperament and actions
-Galen dikutip mengatakan bahwa cuacanya dingin dan lembap tingkat kedua {cite:canon-ibn-sina-print-v1 p.391}.
+Galen is quoted as saying that it is cold and moist in the second degree {cite:canon-ibn-sina-print-v1 p.391}.
 
 ## Uses by organ
-Bengkak: sebagai kompresor untuk pembengkakan panas {cite:canon-ibn-sina-print-v1 p.391}. Luka dan luka: Akarnya diaplikasikan pada borok jenis yang disebut 'shahdiyya' {cite:canon-ibn-sina-print-v1 p.391}. Kepala: Jus mawar yang dicampur minyak mawar membantu mengatasi sakit kepala {cite:canon-ibn-sina-print-v1 p.391}. Dada: Membantu dan menenangkan batuk, terutama merebus dengan minyak almond dan jus delima manis, serta meredakan dahaga panas. {cite:canon-ibn-sina-print-v1 p.391}.
+Swellings: a poultice for hot swellings {cite:canon-ibn-sina-print-v1 p.391}. Wounds and ulcers: its root is applied to ulcers of the type called shahdiyya {cite:canon-ibn-sina-print-v1 p.391}. Head: its juice mixed with rose oil helps headache {cite:canon-ibn-sina-print-v1 p.391}. Chest: it helps and calms cough, especially as a decoction with almond oil and sweet pomegranate juice, and it likewise calms hot thirst {cite:canon-ibn-sina-print-v1 p.391}.

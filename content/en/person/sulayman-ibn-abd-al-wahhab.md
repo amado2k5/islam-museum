@@ -2,11 +2,10 @@
 id: person/sulayman-ibn-abd-al-wahhab
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sulayman-ibn-abd-al-wahhab.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Suleiman bin Abdul Wahhab bin Suleiman Al-Tamimi Al-Najdi adalah saudara dari Sheikh Muhammad bin Abdul Wahhab, pemimpin gerakan reformasi. Al-Zarkali mengumumkan kematiannya sekitar tahun 1210 H, sekitar tahun 1795 M, dan tidak menyebutkan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 130}.
+Sulayman ibn Abd al-Wahhab ibn Sulayman al-Tamimi al-Najdi was a brother of Shaykh Muhammad ibn Abd al-Wahhab, the leader of the reform movement. Al-Zirikli gives his death as about 1210 AH, about 1795 CE, and no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 130}.
 
-## Sikapnya terhadap panggilan saudaranya
-Al-Zarqali mengatakan ia menentang saudaranya dalam panggilan itu dan menulis surat tentang hal itu, termasuk tanggapan kepada Muslim kafir dengan mengucapkan sumpah kepada saya selain Allah, dalam sebuah manuskrip di antara perpustakaan abadi di Baghdad dengan nomor 6805 {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 130}. Ia kemudian mengatakan bahwa Suleiman kembali dan menyebutkan namanya, dan Ali Jawad Al-Tahir menyebutkan bahwa ia memiliki surat tercetak tentang hal ini {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 130}.
+## His stand on his brother's call
+Al-Zirikli says he opposed his brother in the call and wrote treatises on the matter, among them al-Radd ala man Kaffara al-Muslimin bi-Sabab al-Nadhr li-Ghayr Allah, in manuscript among the endowment libraries of Baghdad under number 6805 {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 130}. He then says that Sulayman returned and expressed regret, and reports from Ali Jawad al-Tahir that he has a printed treatise on this {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 130}.

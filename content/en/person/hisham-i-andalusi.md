@@ -2,12 +2,12 @@
 id: person/hisham-i-andalusi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hisham-i-andalusi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Hisham I ibn Abd al-Rahman al-Dakhil adalah pangeran Umayyah kedua di Cordoba ([[place/cordoba|Córdoba]]), dan memerintah dari tahun 172 hingga 180 H. Ia lahir di Shawwal pada tahun 139 H, dan meninggal pada tahun 180 H pada usia empat puluh tahun. {cite:nafh-tib-maqqari p. 374}
 
-Al-Maqri menyebutkan bahwa ketika ia menjabat, ia mengangkat Al-Munjm al-Dhubbi dan memberitahukan masa jabatannya sekitar delapan tahun. Ia berkata: Jika masa ini sujud kepada Allah, aku akan kurang taat kepada-Nya. Ia telah menegaskan diri di dunia ini dan berkomitmen pada perbuatan yang benar. {cite:nafh-tib-maqqari pp. 372–373}
+## Overview
+Hisham I ibn Abd al-Rahman al-Dakhil, the second Umayyad emir in Cordoba ([[place/cordoba|Cordoba]]), who ruled from 172 to 180 AH. He was born in Shawwal 139 AH, and died in 180 AH at the age of forty. {cite:nafh-tib-maqqari p. 374}
 
-Di antara jasanya menurut Al-Maqri adalah menyelesaikan pembangunan Masjid Cordoba, yang dimulai oleh ayahnya, dan merenovasi jembatan Cordoba. Konon orang-orang mengatakan ia hanya membangunnya untuk berburu di sana, sehingga ia memutuskan untuk tidak berjalan di atasnya dan belum melewatinya. Al-Musaddaq dikirim untuk mengumpulkan zakat sesuai Kitab dan Sunnah. Ia menggambarkannya sebagai salah satu orang yang baik dan benar, sering terlibat dalam pertempuran dan jihad. {cite:nafh-tib-maqqari p. 374}
+Al-Maqqari reports that when he came to power he summoned the astrologer al-Dabbi, who told him that his term would be about eight years. He said: "If this period were in a prostration to God, I would say it was obedience to Him." He renounced worldly things and kept to acts of piety. {cite:nafh-tib-maqqari pp. 372–373}
+
+Among his virtues in al-Maqqari's account is that he completed the building of the great mosque of Cordoba, which his father had begun, and renewed the bridge of Cordoba. It is said that people said he had built it only so that he could ride over it to his hunting, so he swore not to cross it, and he never passed by it again. He sent out collectors to take the alms according to the Book and the Sunna. He is described as a man of goodness and piety, much given to raids and holy war. {cite:nafh-tib-maqqari p. 374}

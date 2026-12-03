@@ -2,11 +2,10 @@
 id: person/nusayb-al-shair
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nusayb-al-shair.md}
+translators: [ai]
 ---
-## Ringkasan
-Bagian penyair itu adalah budak kulit hitam untuk seorang pria dari Wadi al-Qura; ia menulis kontrak untuk pembelian pribadi, lalu memuji Abdul Aziz bin Marwan, yang membeli kesetiaannya. Alam semestanya adalah bapak para penjahat, seperti yang dikatakan Abu Majan. {cite:wafayat-ayan}
+## Summary
+Nusayb the poet was a black slave belonging to a man of Wadi'l-Qura; he wrote a contract of self-purchase, then praised 'Abd al-'Aziz ibn Marwan, who bought his loyalty. His kunya was Abu'l-Hajna', also said Abu Muhjan. {cite:wafayat-ayan}
 
-## Sebelum Salomo
-Ia menghadiri bersama Al-Farazdaq di hadapan Sulayman ibn Abd al-Malik, yang saat itu menjadi khalifah. Al-Farazdaq mengikuti memuji ayahnya, dan Suleiman berbalik seolah tidak puas; kemudian Nasib bertemu untuk menyelesaikan rima yang sama, dan Suleiman bertanya kepada Al-Farazdaq: Bagaimana pendapatmu? Ia berkata: Ia adalah penyair terbesar di jenisnya. {cite:wafayat-ayan}
+## Before Sulayman
+He attended with al-Farazdaq before Sulayman ibn 'Abd al-Malik, then caliph. Al-Farazdaq recited in praise of his father and Sulayman turned from him as if displeased; Nusayb then recited a completion in the same rhyme, and Sulayman asked al-Farazdaq: how do you find him? He said: he is the greatest poet of his color. {cite:wafayat-ayan}

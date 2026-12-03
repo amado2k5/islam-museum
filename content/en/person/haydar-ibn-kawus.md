@@ -2,14 +2,13 @@
 id: person/haydar-ibn-kawus
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/haydar-ibn-kawus.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Haidar ibn Kawus, dikenal sebagai Al-Afshin. Al-Baldhuri menceritakan bahwa wali ayahnya sering menyalahkannya dan berbicara kasar tentang dirinya. Ia melompat ke arahnya dan membunuhnya di gerbang kota mereka, lalu melarikan diri ke Hashim ibn Mahmoud al-Khattali. {cite:futuh-buldan-maarif-1407}
+Haydar ibn Kawus, known as al-Afshin. Al-Baladhuri reports that the steward of his father used to blame him and speak ill of him. He leapt upon him and killed him at the gate of their town, and fled to Hashim ibn Mahwad al-Khutali. {cite:futuh-buldan-maarif-1407}
 
-## Datang ke Baghdad
-Ketika ia mendengar apa yang dilakukan ayahnya, ia menyatakan Islam dan berangkat menuju Kota Damai. Ia menceritakan kepada al-Ma'mun betapa mudahnya bekerja dengan Osharsana dan jalan terpendek ke sana, sehingga ia menjadi penguasa setelah ayahnya. {cite:futuh-buldan-maarif-1407}
+## Coming to Baghdad
+When he heard what his father had done, he showed Islam and set out for the City of Peace. He described to al-Ma'mun the ease of the affair of Ushrusana and a shorter road to it, and al-Ma'mun made him its ruler after his father. {cite:futuh-buldan-maarif-1407}
 
-Nama asli Al-Khattali yang tersimpan dalam data museum adalah "Dihapus," dan hal ini harus diverifikasi dengan sumbernya.
+The name of al-Khutali in the original preserved in the museum's data is "Mahwad", and this needs to be checked against the source.

@@ -2,17 +2,16 @@
 id: concept/zanjafr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zanjafr.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Alam: Beberapa mengatakan kekuatannya selamat, sementara yang lain mengatakan itu adalah kekuatan kesedihan. {cite:canon-ibn-sina-print-v1 p.461}
-Temperamen: Pandangan paling akurat adalah bahwa suhu panas dan kering, hampir di akhir derajat kedua; apa pun yang dikatakan sebaliknya adalah ketidaktahuan. {cite:canon-ibn-sina-print-v1 p.461}
+Nature: some say its power is that of isfidaj, and others that it is that of sadanj. {cite:canon-ibn-sina-print-v1 p.461}
+Temperament: the most correct view is that it is hot and dry, about the end of the second degree; anything said otherwise is from ignorance of it. {cite:canon-ibn-sina-print-v1 p.461}
 
-## Kata kerja dan Properti
-Kata kerja: Menurut sebagian orang, penjepitnya lebih kuat daripada gravitasi; menurut yang lain, gaya gravitasi lebih kuat daripada cengkeramannya. {cite:canon-ibn-sina-print-v1 p.461}
+## Actions
+Actions: according to some, its astringency is stronger than its drawing power; according to others, its drawing power is stronger than its astringency. {cite:canon-ibn-sina-print-v1 p.461}
 
 ## Uses by organ
-Luka dan luka: Mereka menyembuhkan luka, daging tumbuh menjadi luka, dan mencegah luka bakar akibat api dan luka bakar yang disebut buku ini sebagai 'Husaf'. {cite:canon-ibn-sina-print-v1 p.461}
-Organ kepala: Mencegah erosi gigi. {cite:canon-ibn-sina-print-v1 p.461}
+Wounds and ulcers: it heals wounds, grows flesh in ulcers, and prevents burns from fire and the burn the book calls hasaf. {cite:canon-ibn-sina-print-v1 p.461}
+Head organs: it prevents the teeth from wearing away. {cite:canon-ibn-sina-print-v1 p.461}

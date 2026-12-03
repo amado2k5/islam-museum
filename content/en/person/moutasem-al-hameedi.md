@@ -2,25 +2,24 @@
 id: person/moutasem-al-hameedi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/moutasem-al-hameedi.md}
+translators: []
 ---
-# Moatasem Al-Humaidi
+# Moutasem Al-Hameedi
 
 ## Summary
-Moatasem Al-Humaidi adalah seorang dosen dan penulis Islam yang rekaman kuliahnya dalam bahasa Inggris tersebar luas. Seri podcast Muslim Central menggunakan namanya dengan kuliahnya sejak 2015, mencapai ratusan episode, dan IslamWeb mengindeks koleksi lain dari pelajaran rekamannya. {cite:listennotes-moutasem-al-hameedi} {cite:islamway-moutasem-al-hameedi}
+Moutasem Al-Hameedi is an Islamic lecturer and author whose recorded lectures circulate widely in English. Muslim Central's podcast series under his name has carried his lectures since 2015 and runs to several hundred episodes, and Islamway catalogues a further body of his recorded lessons. {cite:listennotes-moutasem-al-hameedi} {cite:islamway-moutasem-al-hameedi}
 
-## Pendidikan dan Posisi
-Biografi yang diterbitkannya menyebutkan bahwa ia belajar di bawah bimbingan murid-murid terkemuka Al-Albani: Mashhoor Hassan (Hadis dan Prinsip Fiqh, Hussein Al-Awasheh (Yurisprudensi dan Etika), Abu Suhaib, yang merupakan imam di Wise Islamic Center di Inggris, Ayman al-Sadiq (tata bahasa dan morfologi), dan Malik Shaaban (Kredo dan Tafsir). Kegiatan misinya, seperti yang disebutkan dalam biografi, meliputi: menjadi imam dan dosen di Masjid Ibn Taymiyyah di London serta di Da'wah Center for Islam di Luton, memberikan kuliah tentang Islam di universitas dan sekolah Inggris, serta menjadi pembawa acara program televisi dan seri kuliah di Huda Channel. {cite:listennotes-moutasem-al-hameedi}
+## Studies and posts
+His published biography says he studied under prominent students of al-Albani: Mashhoor Hasan (hadith and the principles of jurisprudence), Hussain al-Awaaysha (jurisprudence and manners), Abu Suhaib, an imam at the Wise Islamic Centre in the UK, Ayman as-Saadiq (Arabic grammar and morphology), and Malik Sha'ban (creed and Qur'an commentary). His dawah work, as the biography lists it, includes serving as imam and lecturer at the Ibn Taymiyyah Mosque in London and at the Call to Islam Islamic Center in Luton, lecturing on Islam at British universities and schools, and hosting television shows and lecture series on Huda TV. {cite:listennotes-moutasem-al-hameedi}
 
-## Karya-karyanya
-Di antara bukunya adalah 'Reach the Sweetness of Prayer,' yang diterbitkan oleh Arritz di Malaysia pada tahun 2019. {cite:tadabburbooks-moutasem-al-hameedi}
+## Writings
+He is the author of Reach the Sweetness of Prayer, published by Tertib Publishing in Malaysia in 2019. {cite:tadabburbooks-moutasem-al-hameedi}
 
 ## Positions and faith
-Bacalah bagian ini sebagai penyajian tentang apa yang dikatakan sumber, bukan sebagai penilaian dari museum.
+Read this section as the report of the sources, not as a museum ruling.
 
-Tidak ada sumber yang meninjau nama sekolah yurisprudensi atau afiliasi doktrin pribadi dengannya. Biografinya menyebutkan guru-gurunya, dan para profesor bukanlah dokumenter tentang sekolah. Oleh karena itu, ia mencatat imannya secara anonim. {cite:listennotes-moutasem-al-hameedi}
+No consulted source names a legal school or theological affiliation for him personally. His biography names his teachers, and teachers are not a school attestation. His faith is therefore recorded as unknown. {cite:listennotes-moutasem-al-hameedi}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas dapat diidentifikasi, dan tercantum dalam `data/source/`.
-- Terjemahan dan suntingan selanjutnya pada artikel ini memerlukan tinjauan berkala dengan tanggal yang jelas.
+## References
+- The sources named by identifier above, recorded under `data/source/`.
+- Later translations and amendments of this article to be reviewed periodically with explicit dates.

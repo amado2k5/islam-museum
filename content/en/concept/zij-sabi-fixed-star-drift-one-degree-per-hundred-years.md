@@ -2,11 +2,10 @@
 id: concept/zij-sabi-fixed-star-drift-one-degree-per-hundred-years
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-fixed-star-drift-one-degree-per-hundred-years.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Jarak antara dua nada
-Teks menyatakan bahwa pengamatan Ptolemaios menyebabkan pergeseran satu derajat setiap seratus tahun, dan bahwa interval antara pengamatan Ptolemaios dan yang dibandingkan terlalu singkat untuk menunjukkan perubahan yang jelas dalam pergerakan tersebut. Jarak antara pengamatan Ptolemaios dan pengamatan komparatif sekitar dua ratus tahun, dan seiring waktu pergeseran muncul satu derajat setiap enam puluh enam tahun. Perbedaan antara kedua laju tersebut menjelaskan kelebihan ini. {cite:zij-sabi-nallino-byblion pp.195-196}
+## The distance between the two observations
+The text says that Ptolemy's observations gave a drift of one degree every hundred years, and that the interval between Ptolemy's observations and those they were compared with was too short to show a clear change in such a motion. The gap between Ptolemy's observation and the one compared with it was about two hundred years, and as time lengthened the drift showed as one degree in every sixty-six years. The difference between the two rates accounts for the excess. {cite:zij-sabi-nallino-byblion pp.195-196}
 
-## Alasan perbedaan
-Teks tersebut mengaitkan perbedaan antara tarif pada fakta bahwa usulan tersebut tidak muncul dalam jangka waktu singkat, dan bahwa disparitas meningkat seiring waktu. {cite:zij-sabi-nallino-byblion p.196}
+## The reason for the difference
+The text puts the difference between the two rates down to the fact that the motion does not show over a short interval, and that the discrepancy grows with time. {cite:zij-sabi-nallino-byblion p.196}

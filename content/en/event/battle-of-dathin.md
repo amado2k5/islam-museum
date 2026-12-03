@@ -2,13 +2,12 @@
 id: event/battle-of-dathin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/battle-of-dathin.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhuri menceritakan bahwa konfrontasi pertama antara Muslim dan musuh mereka terjadi di sebuah desa di Gaza bernama Dathin, melawan Patriarkat di Gaza, dan terjadi sebelum Khalid ibn al-Walid tiba di Suriah. Setelah pertempuran sengit, umat Muslim menang. {cite:futuh-buldan-maarif-1407 p.151} Kota ini terletak di wilayah Palestina, di mana emirnya pernah [[person/amr-ibn-al-as|Amr ibn al-As]], dan termasuk dalam [[event/conquest-of-syria|Invasi Suriah]].
+al-Baladhuri relates that the first encounter between the Muslims and their enemy was in a village of the villages of Gaza called Dathin, against the patrician of Gaza, and that it was before Khalid ibn al-Walid came to Syria. After hard fighting the Muslims won. {cite:futuh-buldan-maarif-1407 p.151} It is in the district of Palestine, whose amir was [[person/amr-ibn-al-as|Amr ibn al-As]], and it belongs to the [[event/conquest-of-syria|conquest of Syria]].
 
-## Laporan lain
-Abu Hafs al-Shami menceritakan dari para sheikh rakyat Suriah bahwa pertempuran pertama adalah Pertempuran Al-Araba, dan bahwa umat Muslim belum pernah bertempur sebelumnya sejak meninggalkan Hijaz. {cite:futuh-buldan-maarif-1407 p.151}
+## Another report
+Abu Hafs al-Shami related from elders of the people of Syria that the first battle was the battle of al-Araba, and that the Muslims had not fought before it since they left the Hijaz. {cite:futuh-buldan-maarif-1407 p.151}
 
-Tanggal perkiraan 13 H diturunkan.
+The approximate date of 13 AH is derived.

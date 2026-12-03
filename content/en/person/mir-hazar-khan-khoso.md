@@ -2,27 +2,26 @@
 id: person/mir-hazar-khan-khoso
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mir-hazar-khan-khoso.md}
+translators: []
 ---
-## Ringkasan
-Mir Hazar Khan Khasu (30 September 1929 – 26 Juni 2021), yang gelar bahasa Inggrisnya ditulis sebagai 'Khosa', adalah seorang hakim Pakistan yang menjabat sebagai Perdana Menteri sementara Pakistan dari 25 Maret hingga 5 Juni 2013. Ia ditunjuk oleh Komisi Pemilihan untuk melaksanakan pemilihan umum 2013. Sebelumnya, ia menjabat sebagai Ketua Mahkamah Agung Balochistan, Gubernur Balochistan dua kali untuk dua masa jabatan singkat, dan Ketua Mahkamah Legislatif Federal. {cite:wikipedia-mir-hazar-khan-khoso-en} {cite:wikipedia-mir-hazar-khan-khoso-ar}
+## Summary
+Mir Hazar Khan Khoso (30 September 1929 – 26 June 2021), spelled "Khosa" in the English article, was a Pakistani jurist who served as caretaker prime minister of Pakistan from 25 March to 5 June 2013, appointed by the Election Commission to conduct the 2013 general elections. Before that he had been chief justice of the Balochistan High Court, twice briefly governor of Balochistan, and chief justice of the Federal Shariat Court. {cite:wikipedia-mir-hazar-khan-khoso-en} {cite:wikipedia-mir-hazar-khan-khoso-ar}
 
-## Kehidupan Awal dan Pendidikan
-Ia lahir pada 30 September 1929 di desa Ghat Azam Khan di distrik Jafarabad, Balochistan, dan berasal dari etnis Baloch. Di masa mudanya, ia aktif berpartisipasi dalam gerakan Pakistan, dan Muhammad Ali Jinnah dianggap sebagai sumber inspirasinya. Ia mendaftar di Sindh University pada tahun 1950 dan lulus dengan gelar sarjana pada tahun 1954. Dua tahun kemudian, ia meraih gelar hukum dari University of Karachi. {cite:wikipedia-mir-hazar-khan-khoso-en} {cite:wikidata-mir-hazar-khan-khoso}
+## Early life and education
+He was born on 30 September 1929 at Goth Azam Khan village in the Jaffarabad District of Balochistan, of Baloch ethnicity. In his youth he took an active part in the Pakistan Movement and counted Muhammad Ali Jinnah as his inspiration. He attended the University of Sindh from 1950 and graduated with a BA in 1954, and two years later secured a law degree from the University of Karachi. {cite:wikipedia-mir-hazar-khan-khoso-en} {cite:wikidata-mir-hazar-khan-khoso}
 
-## Karier Kehakiman
-Ia mulai berpraktik hukum pada tahun 1957 sebagai pengacara di cabang Karachi Pengadilan Tinggi Pakistan Barat, dan menjadi pengacara Pengadilan Tinggi pada tahun 1980. Ia menjadi jaksa agung di Jacobabad dari tahun 1966 hingga 1976 dan belajar di Government Law College di Quetta. Ia diangkat sebagai hakim di Pengadilan Tinggi Balochistan pada tahun 1977, menjabat selama dua tahun, lalu kembali sebagai hakim tambahan pada Maret 1985, dikukuhkan sebagai hakim tetap pada tahun 1987, dan dipromosikan menjadi presiden Pengadilan Tinggi Balochistan pada tahun 1989. Ia memerintah Balochistan dua kali untuk masa jabatan singkat, dari 25 Juni hingga 12 Juli 1990, dan dari 13 Maret hingga 13 Juli 1991. Setelah pensiun dari peradilan regional, ia bergabung dengan Pengadilan Syariah Federal pada tahun 1991 dan menjabat sebagai presidennya dari 1992 hingga 1994; artikel tersebut juga menyebutkan pengangkatannya sebagai hakim Mahkamah Agung Pakistan dari 1994 hingga 1996, keanggotaannya di Komisi Pelayanan Publik Pakistan dari 1986 hingga 2001, serta kepemimpinannya di Balochistan Zakat Board. {cite:wikipedia-mir-hazar-khan-khoso-en}
+## Judicial career
+He began practice in 1957 as a lawyer of the Karachi bench of the West Pakistan High Court and became a Supreme Court lawyer in 1980. He was a public prosecutor at Jacobabad from 1966 to 1976 and taught at the Government Law College in Quetta. Appointed a judge of the Balochistan High Court in 1977, he served two years, returned as an additional judge in March 1985, was confirmed a permanent judge in 1987, and was elevated to chief justice of the Balochistan High Court in 1989. He twice governed Balochistan briefly, from 25 June to 12 July 1990 and from 13 March to 13 July 1991. On retirement from the provincial bench he joined the Federal Shariat Court in 1991 and was its chief justice from 1992 to 1994; the article also records his selection as a judge of the Supreme Court of Pakistan from 1994 to 1996, his membership of the Pakistan Public Service Commission from 1986 to 2001, and his chairmanship of the Balochistan Zakat Council. {cite:wikipedia-mir-hazar-khan-khoso-en}
 
-## Kantor Perdana Menteri Sementara
-Pada 24 Maret 2013, Komisi Pemilihan Pakistan mengangkatnya sebagai Perdana Menteri sementara, memilihnya dari empat kandidat dari pemerintahan yang dibubarkan dan oposisi, dan ia dilantik pada 25 Maret 2013. Sebagai menteri sementara, ia hanya memiliki kekuasaan terbatas dan ditugaskan untuk mengadakan pemilihan dalam beberapa bulan; pemerintahan sementaranya yang terdiri dari empat belas menteri dilantik pada 2 April 2013, dan ia tetap menjabat hingga pemerintahan terpilih mulai menjabat pada 5 Juni 2013. {cite:wikipedia-mir-hazar-khan-khoso-en}
+## Caretaker premiership
+On 24 March 2013 the Election Commission of Pakistan appointed him caretaker prime minister, choosing him from four nominees of the dissolved government and the opposition, and he took the oath on 25 March 2013. As caretaker he held limited power and was tasked only with holding elections within a few months; his fourteen-member cabinet was sworn in on 2 April 2013, and he served until the elected government took office on 5 June 2013. {cite:wikipedia-mir-hazar-khan-khoso-en}
 
 ## Death
-Ia meninggal dunia pada 26 Juni 2021, pada usia 91 tahun; infobox artikel bahasa Inggris dan Wikidata menempatkan kematiannya di Kuwait. {cite:wikipedia-mir-hazar-khan-khoso-en} {cite:wikidata-mir-hazar-khan-khoso}
+He died on 26 June 2021 at the age of 91; the English article's infobox and Wikidata place his death at Quetta. {cite:wikipedia-mir-hazar-khan-khoso-en} {cite:wikidata-mir-hazar-khan-khoso}
 
-## Apa yang diberikan sumber tentang agamanya
-Tidak ada teks yang disebut agama atau aliran pemikiran. Kotak info artikel Arab menyebutkan "Islam" secara umum, dan nilai Wikidata untuk agama juga "Islam" secara umum—hanya nilai-nilai struktural. Kepresidenannya di Pengadilan Syariah Federal adalah posisi yudisial, bukan kesaksian doktrin pribadi. Oleh karena itu, afiliasinya dicatat secara tidak diklasifikasikan. {cite:wikipedia-mir-hazar-khan-khoso-ar} {cite:wikidata-mir-hazar-khan-khoso} {cite:wikipedia-mir-hazar-khan-khoso-en}
+## What the sources give for his religion
+No text names a religion or school for him. The Arabic article's infobox gives Islam in general, and Wikidata's religion claim is likewise Islam in general — structured values only. His chief justiceship of the Federal Shariat Court was judicial office, not an attestation of a personal school. His faith is therefore recorded as unclassified. {cite:wikipedia-mir-hazar-khan-khoso-ar} {cite:wikidata-mir-hazar-khan-khoso} {cite:wikipedia-mir-hazar-khan-khoso-en}
 
-## Referensi
-- Entitas sumber yang disebutkan di atas, tercantum dalam `data/source/`.
-- Setiap ulasan artikel ini harus memiliki tanggal dan menyebutkan sumber yang mengubah setiap kejadian.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

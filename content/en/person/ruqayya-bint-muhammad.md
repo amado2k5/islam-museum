@@ -2,29 +2,27 @@
 id: person/ruqayya-bint-muhammad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ruqayya-bint-muhammad.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-[[person/ruqayya-bint-muhammad|Ruqayyah]] Gadis [[person/muhammad|Sang Nabi]] dan suami [[person/uthman-ibn-affan|Othman bin Affan]] Dan ibu dari putranya Abdullah {cite:ibn-hajar-isaba p.1872}.
+## Summary
+[[person/ruqayya-bint-muhammad|Ruqayya]], daughter of [[person/muhammad|the Prophet]], wife of [[person/uthman-ibn-affan|Uthman ibn Affan]], and mother of his son Abdullah {cite:ibn-hajar-isaba p.1872}.
 
-## Pengaturan putri-putri Nabi
-Ibn Hajar melaporkan dari Abu Umar bahwa tidak ada perbedaan pendapat yang diketahui bahwa Zaynab adalah putri sulung Nabi, dan bahwa perselisihan itu berkaitan dengan Ruqayyah, Fatimah, dan um Kulthum, dan sebagian besar dalam urutan ini. {cite:ibn-hajar-isaba p.1872}. Disebutkan dari Al-Jurjani bahwa Ruqayyah adalah yang termuda di antara mereka, dan dikatakan Fatimah adalah yang termuda {cite:ibn-hajar-isaba p.1872}.
+## The order of the Prophet's daughters
+Ibn Hajar relays from Abu Umar that he knows of no disagreement that Zaynab was the eldest of the Prophet's daughters. The dispute concerns Ruqayya, Fatima and Umm Kulthum, and the majority follow this order {cite:ibn-hajar-isaba p.1872}. He mentions, relaying from al-Jurjani, that Ruqayya was the youngest of them, though it is also said that Fatima was {cite:ibn-hajar-isaba p.1872}.
 
-## Pernikahannya
-Ruqayyah awalnya bersama Utbah ibn Abi Lahab, dan ketika Nabi mengirim perintah [[person/abu-lahab|Abu Lahab]] Putranya menceraikannya, sehingga Othman menikahinya. {cite:ibn-hajar-isaba p.1872}. Ibn Hisham berkata: Uthman menikahi Ruqayyah dan bermigrasi bersamanya ke Abyssinia, di mana Abdullah memberinya julukan {cite:ibn-hajar-isaba p.1872}. Adapun klaim Qatadah bahwa ia tidak melahirkannya, Abu Umar menggambarkannya sebagai salah, dan kemungkinan Qatadah merujuk pada saudara perempuannya, um Kulthum {cite:ibn-hajar-isaba p.1872}.
+## Her marriage
+Ruqayya was first married to Utba ibn Abi Lahab. When the Prophet was sent, [[person/abu-lahab|Abu Lahab]] ordered his son to divorce her, and Uthman married her {cite:ibn-hajar-isaba p.1872}. Ibn Hisham said: Uthman married Ruqayya and emigrated with her to Abyssinia, where she bore him Abdullah, after whom he was known by his kunya {cite:ibn-hajar-isaba p.1872}. As for Qatada's statement that she bore him no children, Abu Umar calls it a mistake, and suggests that Qatada meant her sister Umm Kulthum {cite:ibn-hajar-isaba p.1872}.
 
-Ibn Saad mengatakan bahwa ia bersumpah setia kepada Rasul Allah bersama saudara-saudarinya {cite:ibn-hajar-isaba p.1872}.
+Ibn Sa'd says that she pledged allegiance to the Messenger of God, she and her sisters {cite:ibn-hajar-isaba p.1872}.
 
-## Kematiannya
-Ruqayyah jatuh sakit di Madinah ketika Nabi pergi ke [[event/battle-of-badr|Badr]] Uthman menggantikannya dari Badr, dan dia meninggal pada hari Zayd ibn Haritha tiba membawa kabar gembira Pertempuran Badr; dan dikatakan: dia tiba saat dia dimakamkan. {cite:ibn-hajar-isaba p.1872}.
+## Her death
+Ruqayya fell ill in Medina when the Prophet set out for [[event/battle-of-badr|Badr]], and Uthman stayed behind from Badr to attend her. She died on the day Zayd ibn Haritha arrived bringing news of the victory at Badr. It is also said that he arrived as she was being buried {cite:ibn-hajar-isaba p.1872}.
 
-Ibn Sa'd menceritakan dari Ibn Abbas bahwa Nabi berkata ketika ia wafat: "Bergabunglah dengan pendahulu kita Uthman ibn Maz'oon." Para wanita menangis, dan Umar datang untuk memukul mereka. Nabi berkata: "Apa pun yang berasal dari mata dan hati, itu dari Allah dan rahmat; apa pun yang berasal dari tangan dan lidah, itu dari Setan." Al-Waqidi berkomentar bahwa ini adalah delusi, dan mungkin ia adalah salah satu putrinya, karena telah dipastikan bahwa Ruqayyah meninggal di Badr {cite:ibn-hajar-isaba p.1872}.
+Ibn Sa'd relates from Ibn Abbas that when she died the Prophet said: "Join our forerunner Uthman ibn Maz'un." The women wept, and Umar came to strike them. The Prophet said: "Whatever comes from the eye and the heart is from God and mercy; whatever comes from the hand and the tongue is from Satan." Al-Waqidi comments that this is an error, and that perhaps it was another of his daughters, since it is established that Ruqayya died at Badr {cite:ibn-hajar-isaba p.1872}.
 
-## Narasi lemah tentang migrasi ke Abyssinia
-Ibn Mandah menceritakan dengan rantai lemah dari Asma bint Abi Bakr kisah migrasi Utsman dan Ruqayyah. Ibn Hajar mengatakan ada celaan dalam konteks ini, dan yang disetujui para penulis biografi adalah bahwa Utsman kembali ke Mekah dari Abyssinia dan kemudian bermigrasi bersama keluarganya ke Madinah {cite:ibn-hajar-isaba p.1872}.
+## A weak report about the emigration to Abyssinia
+Ibn Manda relates, with a feeble chain, from Asma' bint Abi Bakr, a story of the emigration of Uthman and Ruqayya. Ibn Hajar says that this account contains an objectionable element (nakara). The position of the scholars of the biographies is that Uthman returned to Mecca from Abyssinia, and then emigrated with his household to Medina {cite:ibn-hajar-isaba p.1872}.
 
-
-## Bab Pernikahan dengan Khadijah (Al-Raheeq Al-Makhtum, hlm. 61)
-Nektar yang tersegel diatur oleh putra-putra Nabi dari [[person/khadija|Khadija]]: Al-Qasim, kemudian Zainab, kemudian Ruqayyah, um Kulthum, Fatima, dan Abdullah. Disebutkan bahwa semua putri memeluk Islam, memeluk Islam, dan bermigrasi ke Islam, dan kematian berlalu selama hidupnya kecuali Fatimah. {cite:mubarakpuri-raheeq p.61} {cite:ibn-hisham-sira 1/190-191} {cite:fath-al-bari 7/507}.
+## In the chapter on the marriage to Khadija (*The Sealed Nectar*, p. 61)
+*The Sealed Nectar* lists the Prophet's children by [[person/khadija|Khadija]] as al-Qasim, then Zaynab, Ruqayya, Umm Kulthum, Fatima and Abdullah. It states that the daughters all lived to see Islam, embraced it and emigrated, and that death reached them during his lifetime, except Fatima {cite:mubarakpuri-raheeq p.61} {cite:ibn-hisham-sira 1/190-191} {cite:fath-al-bari 7/507}.

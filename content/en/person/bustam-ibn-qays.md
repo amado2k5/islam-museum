@@ -2,16 +2,15 @@
 id: person/bustam-ibn-qays
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bustam-ibn-qays.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Bastam bin Qays bin Mas'ud Al-Shaybani (alam semesta ayah Para Sahabat), dikenal sebagai Dhu al-Jidyan, seorang guru [[group/banu-shayban|Bani Shaiban]] Pada era pra-Islam. {cite:kamil-ibn-al-athir p.461}
+Bustam ibn Qays ibn Mas'ud al-Shaybani, kunya Abu al-Sahba', called Dhu al-Jaddayn, lord of the [[group/banu-shayban|Banu Shayban]] in the pre-Islamic age. {cite:kamil-ibn-al-athir p.461}
 
-## Laporannya
-Ibn al-Athir mengatakan ia menyerang Banu al-Dibba dan menangkap Jamal Malik ibn al-Muttafaq. {cite:kamil-ibn-al-athir p.461}
+## His reports
+Ibn al-Athir says that he raided the Banu Dabba and took the camels of Malik ibn al-Muntafiq. {cite:kamil-ibn-al-athir p.461}
 
-Ia tewas pada Hari Saudari, ketika ia berada di belakang orang-orang yang melindungi rekan-rekannya dengan kuda hitamnya yang disebut Zafran. Banyak puisi ditulis tentangnya, dan rakyat biasa berkata: "Pada hari kebangkitan, mereka dikenakan segel." {cite:kamil-ibn-al-athir p.461}
+He was killed on the day of al-Shaqiqa, when he was at the back of the people protecting his companions on his dark horse called al-Za'faran. Much poetry was composed about him, and the common people said: "On the day of al-Ifaqa, they submitted Bustam." {cite:kamil-ibn-al-athir p.461}
 
 ## Notes
-- Data tersebut tidak mencatat tahun kelahiran atau kematian mereka, yang memerlukan sumber tambahan.
+- The data do not record his birth or death years, which need an additional source.

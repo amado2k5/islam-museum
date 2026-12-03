@@ -2,21 +2,20 @@
 id: person/cahit-arf
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/cahit-arf.md}
+translators: []
 ---
-## Ringkasan
-Jahit Arif (1910–1997) adalah seorang matematikawan Turki yang dikenal sebagai Thabet Arif, dikenal sebagai teorema Haase–Aref, cincin Aref, dan pseudo-grup. Ia lahir di Thessaloniki dan belajar di Paris dan Göttingen, menjadi salah satu pilar matematika modern di Turki: profesor di Universitas Istanbul dan Universitas Teknik Timur Tengah, direktur pendiri Dewan Riset Ilmiah dan Teknis Turki (TOPITAC), serta pemilik gambar pada makalah Lira Turki sepuluh lira yang diterbitkan pada tahun 2009. {cite:wikipedia-cahit-arf-en}
+## Summary
+Cahit Arf (1910–1997) was a Turkish mathematician whose name is carried by the Arf invariant, the Hasse–Arf theorem, and Arf rings and semigroups. Born in Thessaloniki and educated in Paris and Göttingen, he became one of the central figures of modern mathematics in Turkey: a professor at Istanbul University and the Middle East Technical University, the founding director of the Turkish Scientific and Technical Research Council (TÜBİTAK), and the face on the Turkish ten-lira note issued in 2009. {cite:wikipedia-cahit-arf-en}
 
-## Kehidupan Awal dan Pendidikan
-Ia lahir di Thessaloniki, yang saat itu merupakan bagian dari Kekaisaran Ottoman, pada tahun 1910 — artikel Turki dan teks artikel bahasa Inggris tercantum sebagai 11 Oktober 1910, sedangkan pengantar artikel berbahasa Inggris tercantum pada 24 Oktober, yang sesuai dengan Gregorian pada hari yang sama. Keluarganya pindah selama masa kecilnya ke Istanbul dan kemudian ke Izmir. Ia dikirim dengan beasiswa ke Paris di mana ia belajar di École Normale Supérieure, kemudian ke Göttingen di mana ia menyelesaikan doktornya pada tahun 1938 di bawah bimbingan Helmut Hase. {cite:wikipedia-cahit-arf-en} {cite:wikipedia-cahit-arf-tr}
+## Early life and education
+He was born in Thessaloniki, then in the Ottoman Empire, in 1910 — the Turkish article and the English article's body give 11 October 1910, while the English article's lead gives 24 October, the Gregorian equivalent of the same day. His family moved to Istanbul and then to Izmir during his childhood. A scholarship took him to Paris, where he studied at the École Normale Supérieure, and then to Göttingen, where he completed his doctorate in 1938 under Helmut Hasse. {cite:wikipedia-cahit-arf-en} {cite:wikipedia-cahit-arf-tr}
 
-## Karya
-Penelitian doktoralnya menghasilkan apa yang sekarang dikenal sebagai Aref Stable dari bentuk kuadrat, dan bersama Hesse, teori Hase–Aref dalam teori bidang kelas; karya selanjutnya meluas ke pseudogrup Aref dan lingkarannya. Setelah meraih gelar doktoral, ia belajar di Galatasaray High School dan Universitas Istanbul, dan menghabiskan tahun 1964–1966 di Institute for Advanced Study di Princeton. Pada tahun 1963, ia menjadi direktur pendiri TOPITAC, organisasi yang mengorganisir dukungan negara untuk ilmu pengetahuan di Turki. Ia kemudian bergabung dengan Middle East Technical University di Ankara dan mengajar di sana hingga pensiun pada tahun 1980, membimbing generasi matematikawan Turki. {cite:wikipedia-cahit-arf-en}
+## Work
+His doctoral work produced what is now called the Arf invariant of a quadratic form, and with Hasse the Hasse–Arf theorem in class field theory; his later work extended to Arf semigroups and rings. After his doctorate he taught at Galatasaray and at Istanbul University, and spent 1964–66 at the Institute for Advanced Study in Princeton. In 1963 he became the founding director of TÜBİTAK, the body that organised state support for science in Turkey. He joined the Middle East Technical University in Ankara and taught there until his retirement in 1980, training a generation of Turkish mathematicians. {cite:wikipedia-cahit-arf-en}
 
 ## Death and legacy
-Ia meninggal pada 26 Desember 1997 di Bebek, Istanbul, dan dimakamkan di Pemakaman Zincirli Koyu di kota tersebut. Turki menempatkan gambarnya di surat kabar sepuluh lira tahun 2009, dan patung tersebut memuat namanya, sebuah forum matematikawan dan institusi di Turki; simbol konstan yang menyandang namanya tetap menjadi alat fundamental dalam topologi dan aljabar. {cite:wikipedia-cahit-arf-en} {cite:wikipedia-cahit-arf-tr}
+He died on 26 December 1997 at Bebek in Istanbul, and was buried in the city's Zincirlikuyu Cemetery. Turkey placed his portrait on the ten-lira note of 2009, and his name is carried by a mathematics symposium and by institutions in Turkey; the invariant that bears his name remains a standard tool in topology and algebra. {cite:wikipedia-cahit-arf-en} {cite:wikipedia-cahit-arf-tr}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

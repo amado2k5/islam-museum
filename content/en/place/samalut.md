@@ -1,12 +1,12 @@
 ---
 id: place/samalut
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/samalut.md}
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/place/samalut.md}
 ---
-## Ringkasan
-Institut Arkeologi Jerman mencatat Samalot sebagai situs yang dihuni, dan asal-usul sistem ini berasal dari provinsi Minya. {cite:idai-gazetteer 2777626}
+## Summary
+The German Archaeological Institute catalog records Samalut as an inhabited site, with the origin of that order in the Minya Governorate. {cite:idai-gazetteer 2777626}
 
 ## In the iDAI.gazetteer
-Indeks iDAI.gazetteer dari Institut Arkeologi Jerman mencatat tempat ini dihuni oleh nomor 2777626, dan nama pilihannya adalah "Samalot," yang merupakan terjemahan harfiah dari bahasa Arab. Asal-usulnya dalam urutan ini adalah unit administratif "Minya (Al-Muhafat)". Tidak ada nama terdaftar lain untuk tempat ini yang tercatat, dan tempat ini terkait dengan nomor 349717 dalam GeoNames. {cite:idai-gazetteer 2777626}
+The iDAI.gazetteer index from the German Archaeological Institute records this place as inhabited by the number 2777626, and its preferred name is "Samalut," which is a literal translation from Arabic. Its origin in this order is the administrative unit "al-Minyā (Muhāfazat)". No other names are recorded for this place, and this place is related to the 349717 number in GeoNames. {cite:idai-gazetteer 2777626}

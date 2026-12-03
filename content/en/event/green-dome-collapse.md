@@ -2,13 +2,12 @@
 id: event/green-dome-collapse
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/green-dome-collapse.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Suyuti menyebutkan dalam "Tarikh al-Khulafa" bahwa pada masa al-Muttaqqi, Kubah Hijau di kota al-Mansur di Baghdad runtuh. Kubah ini dibangun oleh al-Mansur, dan sumber menyebutnya sebagai mahkota Baghdad dan kemuliaan Abbasiyah. {cite:tarikh-khulafa-minhaj-1434 p.608}
+Al-Suyuti, in "History of the Caliphs", reports that in the days of al-Muttaqi the Green Dome in the City of al-Mansur at Baghdad collapsed. It had been built by al-Mansur, and the sources describe it as the crown of Baghdad and a glory of the Abbasids. {cite:tarikh-khulafa-minhaj-1434 p.608}
 
-## Deskripsi
-Tingginya delapan puluh hasta, dan di bawahnya terdapat aula berukuran dua puluh hasta kali dua puluh. Di puncaknya terdapat patung seorang ksatria yang memegang tombak, dan jika menghadap ke arah tertentu, diketahui bahwa seseorang dari luar akan muncul dari sana. {cite:tarikh-khulafa-minhaj-1434 p.608}
+## Its description
+It was eighty cubits high, and beneath it was a vestibule twenty cubits by twenty. On its top was a statue of a horseman with a spear in his hand, and if it faced a direction, it was known that someone from outside would appear from there. {cite:tarikh-khulafa-minhaj-1434 p.608}
 
-Puncaknya jatuh di malam yang hujan dan guntur. {cite:tarikh-khulafa-minhaj-1434 p.608}
+Its top fell on a night of rain and thunder. {cite:tarikh-khulafa-minhaj-1434 p.608}

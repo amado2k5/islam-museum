@@ -1,15 +1,15 @@
 ---
 id: concept/add
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/add.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/add.md}
 ---
-## Ringkasan
-Dalam kamus, kata tambah berarti memegang sesuatu di antara gigi dan membawanya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648}.
+## Summary
+In the lexicon, add means to grasp something between the teeth and hold it {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648}.
 
-## Tanggung jawab dalam kasus gigitan yang tidak beralasan
-Siapa pun yang menggigit orang lain tanpa haknya dan menyebabkan cedera harus membayar kompensasi yang ditentukan oleh para ahli dengan jumlah yang wajar {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648}.
+## Liability in case of unjustified bite
+Anyone who bites another without their right to do so and causes injury must pay compensation the fair amount of which is determined by experts {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648}.
 
-## Ketika korban melepaskan diri dan gigitan kehilangan giginya
-Sebagian besar ahli hukum percaya bahwa kompensasi tidak layak dalam kasus ini, dengan mengandalkan putusan ramalan yang dikeluarkan dalam kasus serupa. Syafi'i membatasi aturan ini pada kasus di mana korban menggunakan cara pelarian yang paling mudah; pandangan yang disukai oleh Maliki adalah kompensasi {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11649}.
+## When the victim frees themselves and the biter loses their teeth
+Most jurists believe that no compensation is due in this case, relying on a prophetic judgment rendered in a similar case. The Shafi'is limit this rule to cases where the victim has used the easiest means of escape; the preferred opinion among the Malikites requires compensation {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11648} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11649}.

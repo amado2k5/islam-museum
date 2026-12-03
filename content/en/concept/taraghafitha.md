@@ -2,18 +2,17 @@
 id: concept/taraghafitha
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/taraghafitha.md}
+translators: [ai]
 ---
 
 ## Nature
-Dioscorides menggambarkan akar yang lebar dan kasar, yaitu duri tracanth. Ia mengeluarkan batang pendek dan kuat dengan banyak daun tipis, dan di antara daunnya berdiri duri putih yang lembut berdiri tegak. Catatan editor menunjukkan bahwa tanaman ini adalah trajacanth. {cite:canon-ibn-sina-print-v1 p.507}
+Dioscorides describes a broad, rough root, the thorn of tragacanth. It sends up short, strong stems with many thin leaves, and among the leaves a fine, white, stiff thorn standing upright. The editor's note identifies the plant as tragacanth. {cite:canon-ibn-sina-print-v1 p.507}
 
-## Permen karet
-Saat memotong akar, kelembapan muncul di lokasi pemotongan dan berubah menjadi getah. {cite:canon-ibn-sina-print-v1 p.508}
+## Gum
+When the root is cut, a moisture appears at the place of the cut and turns into gum. {cite:canon-ibn-sina-print-v1 p.508}
 
-## Dada dan Pernapasan
-Uleni dengan madu dan letakkan di bawah lidah, membantu meredakan batuk dan kekasaran dada. Saat meleleh dan larut, minum dalam minuman manis. Pengukuran tidak termasuk. {cite:canon-ibn-sina-print-v1 p.508}
+## Chest and breath
+Kneaded with honey and placed under the tongue, it helps cough and roughness of the chest. When it is melted and dissolved, it is drunk in a sweet drink. The measure is left out. {cite:canon-ibn-sina-print-v1 p.508}
 
 ## Excretory organs
-Ketika dicampur dengan tanduk rusa yang terbakar dan dicuci, atau sedikit alumni Yaman, ini membantu meredakan nyeri ginjal dan terbakar kandung kemih. {cite:canon-ibn-sina-print-v1 p.508}
+Mixed with burnt and washed deer horn, or a little Yemeni alum, it helps kidney pain and burning of the bladder. {cite:canon-ibn-sina-print-v1 p.508}

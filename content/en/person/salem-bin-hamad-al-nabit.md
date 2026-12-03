@@ -2,17 +2,16 @@
 id: person/salem-bin-hamad-al-nabit
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salem-bin-hamad-al-nabit.md}
+translators: []
 ---
 
 ## Summary
 
-Salem Al-Nabit adalah seorang letnan jenderal staf Qatar (pilot) yang telah memimpin staf Angkatan Bersenjata Qatar sejak Oktober 2021 {cite:gbp-salem-al-nabit-appointment} {cite:qna-salem-al-nabit-legion-of-honour}.
+Salem Al Nabit is a Qatari pilot-general who has been Chief of Staff of the Qatar Armed Forces since October 2021 {cite:gbp-salem-al-nabit-appointment} {cite:qna-salem-al-nabit-legion-of-honour}.
 
-## Karya-karyanya
+## Work
 
-Letnan Jenderal (Pilot) Salem bin Hamad bin Mohammed bin Aqil Al Nabit mengambil alih posisi Kepala Staf Angkatan Bersenjata Qatar pada Oktober 2021 melalui pengumuman dari Pangeran Tamim bin Hamad Al Thani {cite:gbp-salem-al-nabit-appointment}. Pada 1 Maret 2024, ia menerima Legion of Honor Prancis dengan pangkat Komandan di Paris dari Kepala Staf Angkatan Darat Prancis, Jenderal Thierry Borcard, sebagai pengakuan atas perannya dalam memperkuat hubungan militer antara Qatar dan Prancis. Setelah itu, kedua presiden membahas aspek kerja sama militer {cite:qna-salem-al-nabit-legion-of-honour}. Tidak ada tanggal lahir yang didokumentasikan secara publik untuk hal ini, juga tidak ada artikel Wikipedia atau item Wikidata tentang hal ini; ini adalah catatan singkat berdasarkan laporan resmi negara {cite:qna-salem-al-nabit-legion-of-honour} {cite:gbp-salem-al-nabit-appointment}. Tidak ada teks yang dibaca dari catatan ini yang disebut agama untuk penciptanya sendiri, sehingga catatan agamanya tidak diketahui {cite:qna-salem-al-nabit-legion-of-honour} {cite:gbp-salem-al-nabit-appointment}.
+Staff Lieutenant General (Pilot) Salem bin Hamad bin Mohammed bin Aqeel Al Nabit took over as Chief of Staff of the Qatar Armed Forces in October 2021, the announcement made by Emir Tamim bin Hamad Al Thani {cite:gbp-salem-al-nabit-appointment}. On 1 March 2024, in Paris, he received the French National Order of the Legion of Honour with the rank of Commander from the French Army's chief of staff, General Thierry Burkhard, in appreciation of his role in strengthening military relations between Qatar and France; the two chiefs then discussed military cooperation {cite:qna-salem-al-nabit-legion-of-honour}. No birth date for him is publicly attested, and he has neither a Wikipedia article nor a Wikidata item, so this is a minimal record resting on official Qatari reporting {cite:qna-salem-al-nabit-legion-of-honour} {cite:gbp-salem-al-nabit-appointment}. No text read for this record names a faith for Al Nabit himself, so his faith is recorded as unknown {cite:qna-salem-al-nabit-legion-of-honour} {cite:gbp-salem-al-nabit-appointment}.
 
 ## Sources
 

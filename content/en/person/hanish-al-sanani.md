@@ -2,17 +2,16 @@
 id: person/hanish-al-sanani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hanish-al-sanani.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Hanash ibn Abdullah al-San'ani, penerusnya yang bersama Ali di Kufa, datang ke Mesir setelah pembunuhan Ali dan dianggap sebagai salah satu orang Mesir, seperti yang disebutkan oleh al-Maqri dalam "Nafh al-Tib." {cite:nafh-tib-maqqari p.314}.
+Hanash ibn Abd Allah al-San'ani, a Successor who was with Ali in Kufa, then came to Egypt after Ali's killing and was counted among the Egyptians, as al-Maqqari mentions in "Nafh al-Tib". {cite:nafh-tib-maqqari p.314}.
 
-## Posisinya
-Ia termasuk di antara mereka yang memberontak bersama Ibn al-Zubayr melawan Abd al-Malik ibn Marwan, dan Abd al-Malik mengampuni dia. {cite:nafh-tib-maqqari p.314}.
+## His stances
+He was among those who rose with Ibn al-Zubayr against Abd al-Malik ibn Marwan, and Abd al-Malik pardoned him. {cite:nafh-tib-maqqari p.314}.
 
 ## Al-Andalus
-Dikatakan bahwa ia adalah khalifah ketiga yang memasuki al-Andalusia. Orang-orang Zaragoza mengklaim bahwa ia meninggal di antara mereka dan tidak kembali ke Timur, dan makamnya di sana sangat dikenal dan ia mencari berkat. {cite:nafh-tib-maqqari p.314}.
+It is said that he was the third of the Successors who entered al-Andalus. The people of Saragossa claim that he died among them and did not return to the East, and his grave there is well known and sought for blessing. {cite:nafh-tib-maqqari p.314}.
 
-Laporan-laporan ini disajikan dalam format "diduga" dan "diklaim", dan sumber tambahan diperlukan.
+These reports are given in the form "it is said" and "they claim", and need an additional source.

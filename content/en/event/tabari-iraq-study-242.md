@@ -2,11 +2,10 @@
 id: event/tabari-iraq-study-242
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/tabari-iraq-study-242.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 ## Overview
-Al-Tabari pergi dari Rayy ke Baghdad sebelum berusia tujuh belas tahun, berharap belajar dengan Ahmad ibn Hanbal—harapan yang terhenti karena kematian Ibn Hanbal. Pada tahun 242/856-7, ia pindah ke Irak selatan, di mana ia belajar dengan para ulama terkemuka dari wilayah tengah, Basra, dan Kufa—termasuk Muhammad ibn Abd al-'Ala al-San'ani, Muhammad ibn Bashar (al-Bandar), dan Abu Kurayb—lalu kembali ke Baghdad selama dua tahun lagi selama delapan tahun lagi {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
+Al-Tabari went from Rayy to Baghdad before he was seventeen, hoping to study with Ahmad ibn Hanbal — a hope cut short by Ibn Hanbal's death. By 242/856-7 he had moved to southern Iraq, studying with the leading scholars of Wasit, Basra and Kufa — among them Muhammad ibn Abd al-A'la al-San'ani, Muhammad ibn Bashshar (Bundar) and Abu Kurayb — then returned to Baghdad within two years for a further eight {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
 
-## Seorang guru untuk anak seorang pendeta
-Selama periode ini, ia diangkat menjadi guru bagi Ibn Ubayd Allah ibn Yahya ibn Khaqan, menteri al-Mutawakkil, antara tahun 244/858-248 dan 248—posisi yang bisa membuka jalan menuju posisi tersebut jika ia menginginkan {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
+## Tutor to a vizier's son
+During this period he was made tutor to a son of Ubayd Allah ibn Yahya ibn Khaqan, vizier of al-Mutawakkil, sometime between 244/858-9 and 248 — a post that could have opened the way to office had he wanted it {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.

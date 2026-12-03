@@ -2,17 +2,16 @@
 id: concept/asb-al-fahl
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asb-al-fahl.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam kamus, asb adalah perkawinan induk betina, yaitu penutup betina; ini juga dapat berarti sperma atau biaya kawin {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}.
+## Summary
+In the lexicon, asb is the mating of a stallion, that is its covering of a female; it may also mean its semen or the fee for mating {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}.
 
-## Penjualan layanan pejantan
-Para ahli hukum sepakat bahwa menjual layanan pejantan tidak diperbolehkan karena larangan yang bersifat ramalan, dan mereka menjelaskan bahwa layanan tersebut belum ada saat kontrak ditandatangani {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11601}.
+## Sale of a stallion's service
+The jurists agree that selling a stallion's service is not permitted, because of the prophetic prohibition, and they explain that the service does not yet exist when the contract is made {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11601}.
 
-## Menyewa Kuda untuk Kawin
-Mayoritas Hanafi, yang merupakan pendapat paling dihormati di antara para Shafi'i dan posisi utama Hanbali, melarang hal ini {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11601}. Keluarga Malili mengizinkan ini untuk periode tertentu atau jumlah terbatas, tetapi tidak sampai wanita hamil; Hanbal hanya mengizinkannya dalam kasus kebutuhan ketika tidak ada yang menyediakan layanan secara gratis {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
+## Hiring a stallion for mating
+The majority of Hanafis, the sounder view among the Shafi'is and the basic Hanbali position forbid it {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11601}. The Malikis allow it for a fixed time or a fixed number of times, but not until the female conceives; the Hanbalis allow it in cases of need when no one provides the service free {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
 
-## Lokasi Pencarian
-Ketenagakerjaan diatur dengan 'upah' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
+## Where to look further
+Hiring is treated under «ijara» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.

@@ -2,23 +2,22 @@
 id: person/kazi-zafarullah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kazi-zafarullah.md}
+translators: []
 ---
-# Qazi Zafarullah
+# Kazi Zafarullah
 
 ## Summary
-Qazi Zafarullah (lahir April 1947) adalah seorang industrialis dan politisi Bangladesh, anggota kepemimpinan Partai Awami League dan mantan Anggota Parlemen untuk konstituensi Faridpur-5. Ia berasal dari keluarga Qazi di Tongibara di Gobhang, suami dari anggota parlemen dan bankir Nilofar Zafar, serta kakak dari administrator akademik Qazi Shaheedullah. {cite:wikipedia-kazi-zafarullah-en}
+Kazi Zafarullah (born April 1947) is a Bangladeshi industrialist and politician, a presidium member of the Awami League and a former member of parliament for Faridpur-5. A member of the Kazi family of Tungipara in Gopalganj, he is the husband of the MP and banker Nilufer Zafar and the elder brother of the academic administrator Kazi Shahidullah. {cite:wikipedia-kazi-zafarullah-en}
 
-## Kehidupan Awal dan Pendidikan
-Zafarullah lahir pada April 1947, putra sulung dari Qazi Mahbubullah dan Begum Zaboun Al-Nassa. Ia menempuh pendidikan di St. Gregory School dan Dhaka College, serta meraih gelar sarjana dan magister dalam bidang sejarah dari Universitas Dhaka. {cite:wikipedia-kazi-zafarullah-en}
+## Early life and education
+Zafarullah was born in April 1947, the eldest son of Kazi Mahbubullah and Begum Zebunnessa. He was educated at St. Gregory's High School and Dhaka College, and took bachelor's and master's degrees in history from the University of Dhaka. {cite:wikipedia-kazi-zafarullah-en}
 
 ## Career
-Zafarullah terpilih sebagai deputi untuk Faridpur-5 dan naik ke presidium beranggotakan dua belas orang, badan eksekutif pusat Liga Awami. Ia terluka parah dalam serangan bom pada 21 Agustus 2004, dalam pertemuan pemimpin partai Sheikh Hasina. Selama keadaan darurat yang didukung militer, ia ditangkap pada April 2007 dan ditahan atas tuduhan pemerasan dan tuduhan lainnya. Ia dibebaskan dengan jaminan dan berulang kali ditahan hingga dibebaskan pada Januari 2008. Pada September 2008, Komisi Anti-Korupsi menuduhnya memiliki kekayaan melebihi penghasilan yang diketahui, lalu membebaskan dia, istrinya, dan dua putra mereka dari tuduhan tersebut pada Februari 2009. Ia kehilangan kursinya pada 2014 dari kandidat independen Nixon Chowdhury, dan kalah lagi pada 2018 di Faridpur-4 meskipun kampanye Sheikh Hasina mendukungnya. Laporan dari 2013 menggambarkan jaringan perusahaan offshore di Kepulauan Virgin Inggris yang didirikan oleh keluarganya antara 2006 dan 2008, menyebut namanya dan istrinya dalam bocoran Panama Papers pada 2016. {cite:wikipedia-kazi-zafarullah-en}
+Zafarullah was elected to parliament from Faridpur-5 and rose to the twelve-member presidium, the Awami League's central executive body. He was critically injured in the grenade attack of 21 August 2004 on a rally of the party leader, Sheikh Hasina. During the military-backed state of emergency he was arrested in April 2007, held on extortion and other cases, and repeatedly bailed and re-arrested before his release in January 2008. The Anti-Corruption Commission charged him in September 2008 with holding wealth beyond his known income, then cleared him, his wife and his sons of the charges in February 2009. He lost his seat in 2014 to the independent candidate Nixon Chowdhury, and lost again to the same opponent in 2018 in Faridpur-4, despite campaigning by Sheikh Hasina on his behalf. In 2013 reporting described a network of offshore companies in the British Virgin Islands set up by his family in 2006–08, and he and his wife were named in the Panama Papers leak of 2016. {cite:wikipedia-kazi-zafarullah-en}
 
 ## Personal life
-Istrinya, Niloufar Zafar, adalah Anggota Parlemen dan Ketua Midland Bank. Adik laki-lakinya, Qazi Ikramollah, seorang industrialis dan direktur Midland Bank, meninggal dunia pada tahun 2022. {cite:wikipedia-kazi-zafarullah-en}
+His wife, Nilufer Zafar, is a member of parliament and chairman of Midland Bank. His younger brother Kazi Ekramullah, an industrialist and Midland Bank director, died in 2022. {cite:wikipedia-kazi-zafarullah-en}
 
 ## Sources
-- Entitas sumber yang diidentifikasi di atas, disimpan dalam `data/source/`.
-- Revisi artikel ini harus bertanggal dan mencantumkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

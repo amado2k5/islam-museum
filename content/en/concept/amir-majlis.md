@@ -1,13 +1,13 @@
 ---
 id: concept/amir-majlis
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/amir-majlis.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/amir-majlis.md}
 ---
 
-## Fungsi Seljuk
-Emir Majlis, pembawa pertemuan atau upacara, adalah salah satu tokoh paling bergengsi di antara Seljuk di Asia Kecil. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
+## Seljuk function
+The amir majlis, master of audiences or ceremonies, was one of the highest dignitaries of the Seljuks of Asia Minor. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
 
-## Fungsi Mamluk
-Di kerajaan Mamluk, dewan pangeran bertanggung jawab atas dokter, dokter mata, dan praktisi serupa lainnya. Sumber tidak menjelaskan mengapa peran ini terkait dengan pangkat ini. Pada awal periode Mamluk, pangkat ini lebih tinggi daripada pangkat Emir of Arms, tetapi keduanya tidak terlalu penting; pada periode Circassian, Dewan Emir, yang lebih rendah dari Pangeran Salaha, adalah pangeran tertinggi ketiga di kerajaan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
+## Mamluk function
+In the Mamluk kingdom, the amir majlis was responsible for doctors, ophthalmologists, and other similar practitioners. Sources do not explain why this task was attached to this rank. At the beginning of the Mamluk period, this rank was above that of the amir silah, but neither was of great importance; in the Circassian period, the amir majlis, inferior to the amir silah, was the third highest amirs of the kingdom. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}

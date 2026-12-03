@@ -2,17 +2,16 @@
 id: person/al-mansur-ibn-buluggin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mansur-ibn-buluggin.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Mansur ibn Balujin ibn Ziri al-Sanhaji, penguasa kedua Zuraidid di Afrika. Ia menggantikan ayahnya sebagai gubernur Fatimiyah. {cite:tarikh-ibn-khaldun-ibar}
+Al-Mansur ibn Buluggin ibn Ziri al-Sanhaji, the second of the Ziridid rulers in Ifriqiya. He succeeded his father as governor of the Fatimids. {cite:tarikh-ibn-khaldun-ibar}
 
-## Perang Melawan Manusia Keledai
-Ia memimpin perang melawan Abu Yazid Mikhlad ibn Qaid, yang dijuluki Manusia Keledai, ketika ia memberontak melawan negara Fatimiyah dan mengepungnya di ibu kotanya. Novel ini berakhir dengan kemenangan yang diberikan kepada Al-Mansur, yang kemudian ia bunuh. {cite:tarikh-ibn-khaldun-ibar}
+## The war against the man of the donkey
+He led a war against Abu Yazid Makhlad ibn Kaydad, titled the man of the donkey, when he rose against the Fatimid state and besieged it in its seat. The report ends with the victory going to al-Mansur, who killed him. {cite:tarikh-ibn-khaldun-ibar}
 
-## Keadaan Asidosis
-Ia mengangkat saudaranya Hammad sebagai pemimpin Ashir dan M'sila, yang menjadi asal mula negara Hammad di barat tengah. {cite:tarikh-ibn-khaldun-ibar}
+## The Hammadid state
+He appointed his brother Hammad over Ashir and al-Masila, and that was the origin of the state of the Banu Hammad in the central Maghrib. {cite:tarikh-ibn-khaldun-ibar}
 
-## Catatan untuk Peneliti
-- Sumbernya adalah "The Walls" karya Ibn Khaldun. Data tersebut tidak mencatat halaman persis dalam ringkasan, juga tidak ada tanggalnya. Sumber tambahan diperlukan.
+## Notes for researchers
+- The source is Ibn Khaldun's "al-Ibar". The data do not record the exact page in the summary, and no dates are given. It needs an additional source.

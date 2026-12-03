@@ -2,21 +2,17 @@
 id: concept/tayyib
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tayyib.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Kebaikan adalah gambaran tentang apa yang Allah terima dari perbuatan, kekayaan, kata-kata, dan kepercayaan, sedangkan yang tidak murni adalah tidak murni. {cite:ibn-rajab-jami-ulum-hikam p.239}
+## Overview
+*Tayyib* (good) is a description of what God accepts of deeds, wealth, words, and beliefs, and its opposite is *khabith* (corrupt). {cite:ibn-rajab-jami-ulum-hikam p.239}
 
-## Tafsir Ibn Rajab
-Ibn Rajab al-Tayyib menjelaskan dalam hadits Abu Huraira: "Sesungguhnya, Allah itu baik; Dia hanya menerima apa yang baik," yang berarti murni, sehingga Allah disucikan, bebas dari cacat dan cacat. {cite:ibn-rajab-jami-ulum-hikam p.239}
+## Ibn Rajab's explanation
+Ibn Rajab explains *tayyib* in the hadith of Abu Hurayra, "God is good and accepts only what is good," as meaning pure, so that God is holy and free from defects and imperfections. {cite:ibn-rajab-jami-ulum-hikam p.239}
 
-## Dua pembacaan untuk penerimaan
-Yang pertama khusus untuk amal, di mana hanya barang yang sah yang diterima, seperti dalam hadis: "Tidak seorang pun boleh memberi sedekah dari orang yang menghasilkan dengan baik, dan Allah hanya menerima apa yang baik." Yang kedua lebih umum, menjadikan perbuatan suci dari faktor korupsi seperti pamer dan memanjakan diri, dan untuk kekayaan dengan bersifat taat. {cite:ibn-rajab-jami-ulum-hikam p.240}
+## Two readings of acceptance
+The first concerns charity: that nothing is accepted from it but what is lawful, as in the hadith "No one gives a charity from good earnings, and God accepts only what is good." The second is more general, making goodness a condition of deeds through their purity from what corrupts them, such as ostentation and self-admiration, and of wealth through its being lawful. {cite:ibn-rajab-jami-ulum-hikam p.240}
 
-Perlu disebutkan bahwa tindakan, kata-kata, dan kepercayaan semuanya dibagi menjadi baik dan jahat. Jadi, dalam Al-Qur'an, kata baik digunakan sebagai pohon baik dan kata buruk sebagai pohon jahat, dan Nabi digambarkan sebagai jahat yang sah dan terlarang. {cite:ibn-rajab-jami-ulum-hikam p.240}
+He notes that deeds, words, and beliefs all divide into good and corrupt. The Qur'an speaks of it in the doubling of the good word, like a good tree, and the corrupt word, like a corrupt tree, and the Messenger is described as one who makes good things lawful and corrupt things unlawful. {cite:ibn-rajab-jami-ulum-hikam p.240}
 
-Kontak [[concept/halal-haram|Halal dan Haram]].
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mendefinisikan nama "Al-Tayyib" sebagai yang suci, bebas dari segala cacat dan cacat, dan mengutip Ibn al-Qayyim dan Ibn Rajab mengenai maknanya. Kartu tersebut menyatakan bahwa sekelompok ulama adalah musuhnya dalam nama-nama terindah, di antaranya Ibn Mandah, Ibn al-Arabi, Ibn Taymiyyah, Ibn al-Qayyim, dan Ibn Uthaymeen {cite:islamenc 104/1622}.
+It is connected with [[concept/halal-haram|the lawful and the unlawful]].

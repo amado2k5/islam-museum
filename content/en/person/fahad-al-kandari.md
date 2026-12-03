@@ -2,23 +2,22 @@
 id: person/fahad-al-kandari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fahad-al-kandari.md}
+translators: []
 ---
-## Ringkasan
-Fahd bin Salem bin Ali Al-Kandari (lahir di Kuwait pada 28 Juni 1982) adalah seorang pembaca Al-Qur'an Kuwait dan imam Masjid Agung di Kota Kuwait, masjid terbesar di Kuwait, serta berbagai program televisi Al-Qur'an yang dikenal oleh audiens Arab selama lebih dari satu dekade. {cite:wikipedia-fahad-al-kandari-ar}
+## Summary
+Fahad bin Salem bin Ali Al-Kandari (born in Kuwait on 28 June 1982) is a Kuwaiti Qur'an reciter, imam of the Grand Mosque in Kuwait City — the largest mosque in Kuwait — and a presenter of Qur'an television programmes known to Arab audiences for more than a decade. {cite:wikipedia-fahad-al-kandari-ar}
 
-## Masa kecil dan Imamate
-Ia mulai memimpin shalat pada usia empat belas tahun di masjid yang bersebelahan dengan rumah ayahnya, dan menyelesaikan hafalan Al-Qur'an pada usia lima belas tahun di bawah Sheikh Rashad bin Muhammad Sayyid Ahmed Allam. Ia diangkat menjadi imam di Masjid Al-Umair di daerah Yarmouk dari tahun 1999 hingga 2001, kemudian pindah ke Masjid Al-Kulaib di wilayah Cordoba, di mana ia kini menjadi imam Masjid Agung di ibu kota. Ia memimpin shalat Tahajjud di Masjid Muhammad bin Abdul Wahhab di Doha pada malam Ramadan tahun 1433 H / 2012. {cite:wikipedia-fahad-al-kandari-ar}
+## Upbringing and imamate
+He began leading worshippers in prayer at the age of fourteen, in the mosque next to his father's house, and completed memorising the Qur'an at fifteen under Shaykh Rashad ibn Muhammad Sayyid Ahmad Alam. He was appointed imam of Al-Omair Mosque in Yarmouk from 1999 to 2001, then moved to Al-Kolaib Mosque in Qortuba, and he is today imam of the Grand Mosque in the capital. In Ramadan 1433 AH / 2012 he led the tahajjud prayer at the Muhammad ibn Abd al-Wahhab Mosque in Doha. {cite:wikipedia-fahad-al-kandari-ar}
 
-## Program TV
-Ia membawakan serangkaian program televisi: "Traveler with the Quran" (2012 dan 2013), yang direkam di Turki, Mesir, Maroko, Mauritania, Chechnya, dan lainnya, yang menampilkan metode menghafal dan menguasai Al-Quran; "I Was Guided by the Quran" (2014–2016), di mana ia bertemu Muslim baru yang menceritakan perjalanan mereka ke Islam, yang direkam di Inggris, Belgia, Prancis, dan Spanyol; kemudian "So See" (2017–2019), "Qudwa" (2020 dan 2023), "The Order of the Quran" (2021 dan 2022), dan "Masra" (2024). {cite:wikipedia-fahad-al-kandari-ar}
+## Television programmes
+He has presented a series of television programmes: Musafir ma'a al-Qur'an (Traveller with the Qur'an, 2012 and 2013), filmed in Turkey, Egypt, Morocco, Mauritania, Chechnya and elsewhere and presenting the methods of memorising the Qur'an; Bil-Qur'an Ihtadayt (Guided by the Qur'an, 2014–2016), in which he meets new Muslims who tell the stories of their journeys to Islam, filmed in Britain, Belgium, France and Spain; then Fasiru (2017–2019), Qudwa (2020 and 2023), Wisam al-Qur'an (2021 and 2022) and Masra (2024). {cite:wikipedia-fahad-al-kandari-ar}
 
-Kuwait Finance House menyebutkan bahwa, dalam kemitraan strategis dengannya, mereka terus tampil di program harian 'Wisam Al-Quran,' yang tayang di TV Kuwait dan saluran YouTube-nya. {cite:kfh-fahad-al-kandari}
+Kuwait Finance House records that, in a strategic partnership with him, he continues his Ramadan appearances in the daily programme Wisam al-Qur'an, broadcast on KTV and on his YouTube channel. {cite:kfh-fahad-al-kandari}
 
-## Channel YouTube-nya dan dampaknya
-Saluran YouTube resminya, yang menyebut dirinya sebagai saluran resmi Sheikh Fahd Al-Kandari, dimulai pada tahun 2012 dan mempublikasikan pembacaan serta programnya; situs statistik saluran tersebut mencatat sekitar 1.930.000 pelanggan, 218.062.307 penayangan, dan 1.008 video per Oktober 2026, angka dari platform yang sudah usang dan terus berubah. {cite:youtube-fahad-alkandari}
+## His YouTube channel and reach
+His official YouTube channel, which describes itself as the official channel of Sheikh Fahad Alkandari, began in 2012 and publishes his recitations and programmes; channel-statistics sites recorded about 1,930,000 subscribers, 218,062,307 views and 1,008 videos for it in October 2026 — dated platform figures that change constantly. {cite:youtube-fahad-alkandari}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## References
+- The defined sources cited above, registered in `data/source/`.
+- Later translations and edits of this article need periodic review with clear update dates.

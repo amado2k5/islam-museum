@@ -2,11 +2,10 @@
 id: work/al-thulathiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-thulathiyya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Trilogi Naguib Mahfouz (Antara Kasserine, Qasr Al-Shouq, dan Al-Sukkaria, 1956–1957), yang menceritakan tiga generasi sebuah keluarga Mesir di distrik Al-Hussein, Kairo, dari revolusi 1919 hingga 1940-an. {cite:wikidata}
+## Overview
+Naguib Mahfouz's trilogy (Palace Walk, Palace of Desire, Sugar Street, 1956–1957), which narrates three generations of an Egyptian family in the Husayn quarter of Cairo, from the 1919 revolution to the 1940s. {cite:wikidata}
 
-## Dampak
-Tempat ini menjadi fondasi Hadiah Nobel Mahfouz pada tahun 1988; menjadi rumah pertama bagi pembaca Arab untuk memperkenalkan Kairo modern kepada rumah, keluarga, serta diskusi agama dan politik. {cite:wikidata}
+## Legacy
+The foundation of Mahfouz's Nobel Prize in 1988; for the Arab reader it became the first home in which modern Cairo is known as houses, families and religious and political debates. {cite:wikidata}

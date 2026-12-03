@@ -2,14 +2,13 @@
 id: place/al-ruha
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/al-ruha.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Edessa, menurut Al-Baladhuri, adalah salah satu kota terbesar di Semenanjung Efrat, dan [[place/jazira|Al Jazeera]]. {cite:futuh-buldan-maarif-1407 p.236-237}
+## Overview
+al-Ruha (Edessa): one of the greatest cities of the Euphrates Jazira, according to al-Baladhuri, and it is part of [[place/jazira|the Jazira]]. {cite:futuh-buldan-maarif-1407 p.236-237}
 
-## Rekonsiliasi
-Itu adalah hal pertama yang ditaklukkan Iyad ibn Ghanam dari pulau itu. Al-Baladhuri menceritakan bahwa ia berdiri di gerbangnya dengan kuda Kumayth, dan rakyat berdamai dengannya dengan syarat kuil dan lingkungan mereka tetap ada untuk mereka, bahwa mereka tidak akan mendirikan gereja kecuali milik mereka, dan membantu umat Muslim melawan musuh mereka. Jika mereka meninggalkan semua itu, mereka tidak akan bertanggung jawab. Penduduk pulau itu melakukan rekonsiliasi mereka. Lihat [[event/conquest-of-ruha|Penaklukan Edessa]]. {cite:futuh-buldan-maarif-1407 p.236-237}
+## The agreement
+It was the first place of the Jazira that Iyad ibn Ghanm conquered. al-Baladhuri reports that he stood at its gate on a dun-coloured horse, and its people made peace with him on terms that their temple and what surrounds it should remain theirs, that they should not build any church beyond what they already had, and that they should help the Muslims against their enemy. If they gave up any of this, they would have no protection. The people of the Jazira entered into this peace. See [[event/conquest-of-ruha|the conquest of al-Ruha]]. {cite:futuh-buldan-maarif-1407 p.236-237}
 
-## Saputangan
-Ibn al-Jawzi menyebutkan bahwa dalam janji yang berisi sapu tangan yang dikatakan milik Yesus, wajahnya diusap dengan sapu tangan itu, dan gambar wajahnya muncul di dalamnya. Raja Bizantium memintanya pada tahun 331 H untuk membebaskan tahanan Muslim, dan Al-Muttaqi menyerahkannya. {cite:muntazam-ibn-al-jawzi p.623-624}
+## The handkerchief
+Ibn al-Jawzi reports that in a church there was a handkerchief said to have belonged to Isa, with which he wiped his face, and the likeness of his face became fixed in it. The Byzantine king sought it in the year 331 AH in exchange for releasing Muslim captives, and al-Muttaqi handed it over. {cite:muntazam-ibn-al-jawzi p.623-624}

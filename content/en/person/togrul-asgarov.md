@@ -2,20 +2,21 @@
 id: person/togrul-asgarov
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/togrul-asgarov.md}
+translators: []
 ---
 
-# Togrol Asgarov
+# Togrul Asgarov
 
-## Ringkasan
+## Summary
 
-Tughril Shahryaroglu Aşagrov (lahir 17 September 1992 di Kanja, Azerbaijan) adalah pegulat gaya bebas asal Azerbaijan, juara Olimpiade, dan juara Eropa.{cite:wikipedia-togrul-asgarov-ar}
+Togrul Shahriyar oglu Asgarov (born 17 September 1992, Ganja, Azerbaijan) is an Azerbaijani freestyle wrestler, an Olympic and European champion.{cite:wikipedia-togrul-asgarov-en}
 
 ## Career
 
-Ia memenangkan medali emas di Olimpiade Musim Panas 2012 di London kategori 60 kg, mengalahkan Pesek Kudokhov dari Rusia, medali perak di Olimpiade Rio 2016 kategori 65 kg, dan medali emas di European Games pertama tahun 2015.{cite:wikipedia-togrul-asgarov-ar}{cite:wikipedia-togrul-asgarov-en} Awalnya ia mulai berlatih judo, lalu beralih ke gulat pada tahun 2005 di bawah bimbingan pelatih Elshin Zenilov, dan belajar di Akademi Pendidikan Jasmani dan Olahraga Negara Azerbaijan dari tahun 2009 hingga 2013.{cite:wikipedia-togrul-asgarov-ar} Pada Mei 2017, ia diskors selama satu tahun karena melanggar aturan stimulan (hygienamine).{cite:wikipedia-togrul-asgarov-en}
+At the London Olympics of 2012 he won the gold medal in the men's 60 kg freestyle, beating Besik Kudukhov of Russia (1–0, 5–0).{cite:wikipedia-togrul-asgarov-en} At Rio 2016 he took silver in the 65 kg class, and he won gold at the 2012 European Championships and at the 2015 European Games in Baku.{cite:wikipedia-togrul-asgarov-en}{cite:wikipedia-togrul-asgarov-ar} The Arabic article records that he began with judo, took up wrestling in 2005 under the coach Elchin Zeynalov, and studied at the Azerbaijan State Academy of Physical Education and Sport from 2009 to 2013.{cite:wikipedia-togrul-asgarov-ar}
 
-## Referensi
+In May 2017 he was disqualified for one year for a doping-rules violation involving higenamine.{cite:wikipedia-togrul-asgarov-en}
 
-{{cite:wikipedia-togrul-asgarov-ar}} {{cite:wikipedia-togrul-asgarov-en}} {{cite:wikipedia-togrul-asgarov-az}} {{cite:wikidata-togrul-asgarov}}
+## References
+
+{{cite:wikipedia-togrul-asgarov-en}} {{cite:wikipedia-togrul-asgarov-az}} {{cite:wikipedia-togrul-asgarov-ar}} {{cite:wikidata-togrul-asgarov}}

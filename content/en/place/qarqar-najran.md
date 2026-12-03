@@ -2,11 +2,10 @@
 id: place/qarqar-najran
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/qarqar-najran.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-"Qarqar" adalah tempat di mana Al-Hadi berkemah bersama pasukannya "dekat desa Al-Hajar" {cite:sira-hadi-ila-al-haqq p.292}, dan dalam menggambarkan tempat berkumpulnya Banu al-Harith, dikatakan bahwa mereka berada "di desa Al-Hajjar dan di Manas, dengan satu Qarqar di antara mereka." {cite:sira-hadi-ila-al-haqq p.292}.
+"Qarqar" is a place where al-Hadi camped with his army "near the village of al-Hajar" {cite:sira-hadi-ila-al-haqq p.292}, and in the description of where Banu al-Harith gathered they are said to be "in the village of al-Hajar and at Minas, with Qarqar between them" {cite:sira-hadi-ila-al-haqq p.292}.
 
 ## Detail
-Dari sana, kelompok tentara akan keluar setiap hari untuk bertempur dengan rakyat Al-Hijr, membawa kembali gadis yang telah diambil dari kargo dari Al-Jawf sebelum dia kembali {cite:sira-hadi-ila-al-haqq p.292} {cite:sira-hadi-ila-al-haqq p.293}. Buku ini tidak menyediakan koordinat di sini, juga editor tidak menambahkan catatan, sehingga tidak ada lokasi yang ditebak; buku catatan mencatat kebutuhan akan catatan geografis. Lihat [[event/the-camp-at-qarqar-the-cutting-of-palms-and-the-razing-of-markets-292|Kamp di Qarqar]] و [[event/the-ambush-of-the-harithi-party-from-al-jawf-and-the-girl-returned-292|penyergapan]].
+From it parties of the army rode out each day to skirmish with the people of al-Hajar, and to it was brought the girl taken from the load coming from al-Jawf before she was sent back {cite:sira-hadi-ila-al-haqq p.292} {cite:sira-hadi-ila-al-haqq p.293}. The book gives no coordinates here and the editor adds no note on it, so no position is guessed; the ledger records the need for a gazetteer. See [[event/the-camp-at-qarqar-the-cutting-of-palms-and-the-razing-of-markets-292|the camp at Qarqar]] and [[event/the-ambush-of-the-harithi-party-from-al-jawf-and-the-girl-returned-292|the ambush]].

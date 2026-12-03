@@ -2,28 +2,28 @@
 id: work/al-muqtabis-ibn-hayyan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-muqtabis-ibn-hayyan.md}
+translators: ["Claude Code (OCR-harvest worker K), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
+status: { review: published }
+provenance: { generated_by: "Claude Code (OCR-harvest worker K)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "al-Muqtabis, ed. al-Hajji, Dar al-Thaqafa, Beirut: foreword and introduction pp. 9–18" }
 ---
-## Ringkasan
-"Al-Muqtabas" adalah buku terpenting [[person/ibn-hayyan-abu-marwan|Abu Marwan ibn Hayyan al-Qurtubi]] (377–469 H), tentang sejarah al-Andalus dari penaklukan Islam hingga masa penulis pada era Taifa, dalam sepuluh jilid. Dengan demikian, ketenaran dan pengetahuan Ibn Hayyan tentang dirinya bergantung padanya, karena sebagian karyanya masih bertahan. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 12-13} Dan dia menyebutnya [[person/ibn-hazm|Ibn Hazm]] "The Great History Book," menggambarkannya sebagai "sebuah buku yang ditulis dalam arti ini." {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 13}
+## Summary
+*Al-Muqtabis* is the most important work of [[person/ibn-hayyan-abu-marwan|Abu Marwan Ibn Hayyan al-Qurtubi]] (377–469 AH). It is a history of al-Andalus from the Islamic conquest to the author's own time in the age of the taifas, in ten parts. Ibn Hayyan's fame and what we know of him rest on it, since parts of it are what survive of his works. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 12-13} [[person/ibn-hazm|Ibn Hazm]] called it "the Great History" and "among the finest books written on the subject". {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 13}
 
-## Bagian-bagian lainnya
-Editor Abdul Rahman Al-Hajji menyusun bagian-bagian lain dari buku ini: {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 13-14}
-- **Bagian Tiga**: Masa Pemerintahan Pangeran Abdullah bin Muhammad dari tahun 275 hingga 298 H, diterbitkan oleh Pastor Melchor Antonia di Paris pada tahun 1937 dari manuskrip Perpustakaan Bodleian di Oxford.
-- **Bagian Dua**, tidak lengkap: Masa pemerintahan Abd al-Rahman II (tengah) dan sebagian besar masa putranya Pangeran Muhammad, dalam sebuah manuskrip di perpustakaan penduduk Fez yang ditemukan oleh Lévy-Provençal.
-- Bagian yang dikatakan ditemukan di Maroko, selama tiga puluh tahun pertama pemerintahan Abd al-Rahman al-Nasir.
-- **Fragmen sekitar lima tahun yang tidak lengkap dari masa al-Hakam al-Mustansir** (360–364 H / 970–974 M), yang diterbitkan oleh al-Hajji. Diperkirakan merupakan volume ketujuh dalam rangkaian sepuluh volume. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 14-15}
+## Its surviving parts
+The editor 'Abd al-Rahman al-Hajji lists what remains: {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 13-14}
+- **Part three**: the reign of the amir 'Abd Allah ibn Muhammad, 275–298 AH, published by Fr. Melchor Antuña in Paris in 1937 from the Bodleian manuscript in Oxford.
+- **Part two**, incomplete: the reign of 'Abd al-Rahman II and most of that of his son the amir Muhammad, in a manuscript at the Qarawiyyin library in Fez found by Lévi-Provençal.
+- A part said to have been found in Morocco, on the first thirty years of 'Abd al-Rahman al-Nasir.
+- **A section on five incomplete years of the reign of al-Hakam al-Mustansir** (360–364 AH/970–974 CE), the one al-Hajji published. He thinks it most likely the seventh of the ten parts. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 14-15}
 
-## Karya Al-Hukm Al-Mustansir
-- Pada halaman terakhirnya, buku ini berjudul "Al-Muqtasib fi Akhbar Balad al-Andalus." Editor mengatakan bahwa orang paling penting yang diandalkan Ibn Hayyan dalam buku ini adalah keluarga Al-Razi, terutama Isa. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 15}
-- Buku ini memiliki satu salinan di Perpustakaan Akademi Sejarah di Madrid, dari koleksi Kodera. Ia menyalinnya pada tahun 1300 H / 1888 M dari sebuah manuskrip di perpustakaan ahli waris Sidi Hammouda di Konstantinus, ketika Kodera melakukan misi ke Tunisia dan Aljazair untuk mencari manuskrip Andalusia. Kemudian naskah aslinya hilang, dan sepuluh folio pertamanya aus. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 15-16}
-- Salinan ini terdiri dari 135 halaman, setiap halaman berisi 16 baris, dalam aksara Maroko, berisi kata-kata yang sulit dibaca dan ruang kosong. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 17}
-- Laporan tersebut memuat berita tentang kedutaan yang datang dari negara-negara Spanyol utara ke Cordoba, dan penyelidik telah berhati-hati untuk mengomentari mereka. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 18}
+## The section on al-Hakam al-Mustansir
+- Its last page gives the title "al-Muqtabis fi Akhbar Balad al-Andalus". The editor says Ibn Hayyan's main sources in it are the Razi family, especially 'Isa. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 15}
+- It survives in a single copy in the Library of the Royal Academy of History in Madrid, in the Codera collection. A copyist named al-Makki al-Fakkun made it in 1300 AH/1888 from a manuscript in the library of the heirs of Sidi Hamuda in Constantine, when Codera led a mission to Tunisia and Algeria in search of Andalusi manuscripts. The original was later lost; its first ten leaves were damaged. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 15-16}
+- The copy has 135 leaves of 16 lines a page in Maghribi script, with words hard to read and blank gaps. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 17}
+- It records embassies from the Christian states of northern Spain to Cordoba, on which the editor comments at length. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 18}
 
-## Metodenya
-Peneliti Ibn Hayyan menggambarkan laporan-laporan tersebut dengan presisi, sehingga ia tidak hanya menyebutkan hari kejadian tetapi menyebutkan jam, kadang-kadang memberikan tanggal Hijri dan kalender Gregorian yang sesuai. Ia mengatakan ia mengutip sejarawan besar yang karyanya hilang, seperti Al-Razi dan Muawiyah ibn Hisham Al-Shabinsi. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 12}
+## His method
+The editor stresses Ibn Hayyan's precision: he gives not only the day of an event but the hour, and sometimes both the Hijri and the Christian date. He also quotes great historians whose works are lost, such as al-Razi and Mu'awiya ibn Hisham al-Shabinsi. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 12}
 
-## Buletin Ini
-Karya ini diverifikasi langsung oleh Abdul Rahman Ali Al-Hajji dari versi akademi, dan diterbitkan oleh Dar Al-Thaqafa di Beirut di Perpustakaan Andalusia. Ihsan Abbas menulis kata pengantar pada 20 Mei 1965, menyebutkan bahwa ia telah mengatur ulang halaman manuskrip yang tidak terorganisir dan menambahkan anotasi yang ditandai dengan huruf (S). {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 9-10} {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 17}
+## This edition
+'Abd al-Rahman 'Ali al-Hajji edited it directly from the Academy copy, and Dar al-Thaqafa in Beirut published it in the series al-Maktaba al-Andalusiyya. Ihsan 'Abbas wrote a foreword dated 20 May 1965. In it he explains that he reordered the manuscript's disordered leaves and added notes marked (s). {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 9-10} {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 17}

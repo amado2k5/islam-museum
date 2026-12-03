@@ -1,12 +1,12 @@
 ---
 id: concept/zij-sabi-venus-and-mercury-mean-motion-equals-the-suns
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-venus-and-mercury-mean-motion-equals-the-suns.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-venus-and-mercury-mean-motion-equals-the-suns.md}
 ---
-## Ringkasan
-Al-Battani berpendapat bahwa rata-rata gerak Venus dan Merkurius sama dengan rata-rata gerakan matahari; gerak mereka diambil dari sisa gerakan matahari setelah garis bujur rata-rata planet selesai. Apogee masing-masing sedikit lebih tinggi daripada yang disebutkan dalam Kitab Ptolemaeus. {cite:zij-sabi-nallino-byblion p.99}.
+## Summary
+Al-Battani argues that the mean motion of Venus and Mercury is the same as the mean motion of the Sun; their motion is taken from what remains of the Sun's motion once the planet's mean longitude is completed. The apogee of each is slightly higher than that given in Ptolemy's book. {cite:zij-sabi-nallino-byblion p.99}.
 
-## Jumlah diskon
-Ia mengklaim bahwa puncak Venus melampaui matahari terbenam Ptolemaios sekitar empat setengah bagian, dan puncak Merkurius sekitar dua setengah bagian; ia mengurangi nilai-nilai ini antara waktu dan pengamatan Ptolemaios serta menambahkan bagian harian. {cite:zij-sabi-nallino-byblion p.99}.
+## The amount of the deductible
+He claims that Venus' apogee exceeds Ptolemy's setting by about four and a half parts, and that of Mercury by about two and a half parts; he reduced these values between Ptolemy's time and his own observations and added the daily part. {cite:zij-sabi-nallino-byblion p.99}.

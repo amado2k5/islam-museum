@@ -2,13 +2,12 @@
 id: person/sharaf-yaqub-hajj-amir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sharaf-yaqub-hajj-amir.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pangeran Sharaf Yaqub bin Muhammad Al-Mesili. Ia tinggal di Suriah dan naik ke posisi tinggi di sana {cite:kamil-ibn-al-athir p.438}.
+Amir Sharaf Ya'qub ibn Muhammad al-Mawsili. He stayed in Syria and rose to high standing there {cite:kamil-ibn-al-athir p.438}.
 
-## Pemimpin Haji
-Pada tahun 620 H, ia menjadi komandan para peziarah di Suriah. Orang Arab berkumpul dalam kerumunan besar berniat menghalangi jalan menuju mereka, dan mereka dibunuh dengan campuran hasrat dan ketakutan. Kemudian ia menenangkan mereka dengan uang dan pakaian. Ia memberikan semuanya dari kekayaannya sendiri, tetapi tidak mengambil apa pun dari para peziarah, bahkan satu dirham pun. {cite:kamil-ibn-al-athir p.438}.
+## Commander of the pilgrimage
+In the year 620 AH he was amir over the pilgrims of Syria. The Arabs gathered in a great crowd, intending to cut the road to them, and he restrained them with a mixture of desire and fear. Then he placated them with money and garments. He gave all of them from his own wealth, and took nothing from the pilgrims, not a single dirham {cite:kamil-ibn-al-athir p.438}.
 
-Ibn al-Athir mengatakan bahwa ia melakukan perbuatan mulia, memiliki pengetahuan besar, dan kembali ke agama yang sehat {cite:kamil-ibn-al-athir p.438}.
+Ibn al-Athir says that he did a noble deed, that he had a great deal of learning, and that he returned to a sound religion {cite:kamil-ibn-al-athir p.438}.

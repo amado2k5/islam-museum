@@ -2,22 +2,21 @@
 id: person/mohammad-reza-pahlavi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mohammad-reza-pahlavi.md}
+translators: []
 ---
 # Mohammad Reza Pahlavi
 
-Mohammad Reza Pahlavi (26 Oktober 1919 – 27 Juli 1980) adalah Shah terakhir Iran, memerintah dari tahun 1941 hingga Revolusi Iran menggulingkan monarki Pahlavi pada tahun 1979. {cite:wikipedia-pahlavi-en}
+Mohammad Reza Pahlavi (26 October 1919 – 27 July 1980) was the last shah of Iran, reigning from 1941 until the Iranian Revolution overthrew the Pahlavi monarchy in 1979. {cite:wikipedia-pahlavi-en}
 
-## Kebijaksanaan
-Ia lahir di Teheran sebagai putra Reza Shah dan naik takhta pada tahun 1941 ketika ayahnya terpaksa turun tahta. Masa pemerintahannya menyaksikan reformasi 'Revolusi Putih,' yang didanai oleh pendapatan minyak dan bersekutu dengan Amerika Serikat, serta perselisihan yang semakin melebar dengan kalangan agama dan pasar, seperti yang digambarkan oleh artikel Persia sebagai penentang programnya. {cite:wikipedia-pahlavi-en} {cite:wikipedia-pahlavi-fa}
+## Reign
+Born in Tehran, the son of Reza Shah, he came to the throne in 1941 when his father was forced to abdicate. His reign brought the White Revolution reforms, financed by oil revenues and aligned with the United States, and widening conflict with the clerical establishment and the bazaar, whose opposition the Persian article describes. {cite:wikipedia-pahlavi-en} {cite:wikipedia-pahlavi-fa}
 
-## Pengasingan dan Kematiannya
-Ia meninggalkan Iran pada Januari 1979 saat revolusi meningkat, berpindah antara Mesir, Maroko, Bahama, Meksiko, Amerika Serikat—di mana ia menerima perawatan—dan Panama, lalu kembali ke Mesir, di mana Presiden Anwar Sadat melindunginya. Ia meninggal karena limfoma di Kairo pada 27 Juli 1980, dan dimakamkan di Masjid Rifai di sana. {cite:wikipedia-pahlavi-en} {cite:wikipedia-pahlavi-fa}
+## Exile and death
+He left Iran in January 1979 as the revolution gathered force, and moved through Egypt, Morocco, the Bahamas, Mexico, the United States — where he received medical treatment — and Panama, before returning to Egypt, where President Anwar Sadat gave him refuge. He died of lymphoma in Cairo on 27 July 1980 and was buried in the al-Rifa'i Mosque there. {cite:wikipedia-pahlavi-en} {cite:wikipedia-pahlavi-fa}
 
 ## Religion
-Ia mencatat agamanya sebagai tidak diketahui. Kotak artikel dalam bahasa Inggris menyatakan agamanya kepada Islam Syiah Dua Belas, dan kotak artikel Arab memberikan doktrinnya dalam bentuk yang sama dan memiliki nilai yang sama seperti Wikidata — tetapi bidang dan gema struktural kotak tersebut adalah satu keluarga sumber, dan tidak ada teks dalam edisi mana pun yang menyebutkan afiliasi pribadinya: teks bahasa Inggris mengutip sumpahnya sebagai saksi perlindungan Islam Syiah, yang merupakan tindakan negara, dan menceritakan kisah seorang biografer tentang mimpi masa kecilnya bersama Dua Belas Imam. Tidak ada satupun dari ini yang merupakan kesaksian tekstual tentang sekte pribadi. {cite:wikipedia-pahlavi-en} {cite:wikipedia-pahlavi-ar} {cite:wikidata-pahlavi}
+His faith is recorded as unknown. The English infobox gives his religion as Twelver Shia Islam and the Arabic infobox gives the same school, and Wikidata carries the same value — but infobox fields and their structured echo are a single source family, and no text in any of the four editions names his personal affiliation: the English text quotes the oath he swore as shah to protect Shia Islam, a state act, and reports a biographer's account of his childhood dreams of the Twelve Imams. Neither is a textual attestation of a personal school. {cite:wikipedia-pahlavi-en} {cite:wikipedia-pahlavi-ar} {cite:wikidata-pahlavi}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

@@ -2,15 +2,14 @@
 id: person/yamar-ibn-awf
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yamar-ibn-awf.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Yamar bin Awf dari Bani Bakr adalah penguasa yang [[person/qusayy-ibn-kilab|Al-Qusai]], [[group/khuzaa|biopsi]] Banu Bakr berpaling setelah pertempuran sengit mereka. Memutuskan bahwa Al-Qusa memiliki hak terbaik atas Ka'bah dan urusannya [[place/mecca|Mekah]] di biopsi. Sejak hari itu, Shadakh disebut "penghancur." {cite:mubarakpuri-raheeq p.30} {cite:ibn-hisham-sira 1/123-124}.
+## Summary
+Yamar ibn Awf, of Banu Bakr, was the arbiter to whom [[person/qusayy-ibn-kilab|Qusayy]], [[group/khuzaa|Khuza'a]] and Banu Bakr turned after their fierce fighting. He ruled that Qusayy had the better right to the Ka'ba and to the affairs of [[place/mecca|Mecca]] over Khuza'a. From that day he was named al-Shaddakh, "the Crusher" {cite:mubarakpuri-raheeq p.30} {cite:ibn-hisham-sira 1/123-124}.
 
-## Putusan
-Yamar memutuskan bahwa Al-Qusai memiliki hak yang lebih tinggi atas Ka'bah dan urusan Mekah. Ia memutuskan bahwa setiap darah yang ditumpahkan oleh Al-Qusayr di antara mereka tidak sah, sehingga ia menghancurkannya di bawah kakinya. Yang dialami Khuza'a dan Banu Bakr hanyalah uang darah. Tujuannya Al-Qusayh akan dibiarkan bebas untuk Ka'bah. Nama Al-Shadakh berasal dari penghancuran darahnya {cite:mubarakpuri-raheeq p.30} {cite:ibn-hisham-sira 1/123-124}. lihat [[event/qusayy-takes-mecca|Penaklukan Mekah oleh Al-Qusay]].
+## The ruling
+Yamar ruled that Qusayy had the better right to the Ka'ba and to the affairs of Mecca. He ruled that every blood that Qusayy had shed among them was void, which he crushed under his feet. Whatever Khuza'a and Banu Bakr had suffered carried blood-money. Qusayy was to be left free to the Ka'ba. The name al-Shaddakh comes from his crushing of the bloods {cite:mubarakpuri-raheeq p.30} {cite:ibn-hisham-sira 1/123-124}. See [[event/qusayy-takes-mecca|Qusayy's seizure of Mecca]].
 
 ## For young visitors
-Yamar adalah seorang hakim suku yang memutuskan dalam perselisihan besar mengenai hak penjagaan Ka'bah dan memberikannya kepada Al-Qusay.
+Yamar was a tribal judge who ruled in the great dispute over guarding the Ka'ba, and he gave it to Qusayy.

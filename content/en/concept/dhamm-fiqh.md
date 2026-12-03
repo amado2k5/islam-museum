@@ -2,17 +2,16 @@
 id: concept/dhamm-fiqh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/dhamm-fiqh.md}
+translators: []
 ---
-## Ringkasan
-Al-Daham adalah kebalikan dari pujian; dalam keputusan, menyakiti orang lain melalui ucapan, seperti fitnah, penghinaan, dan membawa hukuman subjektif serta diskresi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8478}
-Menyalahkan Allah atau Rasul-Nya adalah salah satu bahaya paling berat dan dianggap sebagai ketidakpercayaan, serta kata-kata keras terhadap pria dan wanita yang beriman dilarang. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8479}
+## Summary
+Dhamm is the opposite of praise; in the rulings it is harm done to another by speech, such as slander, abuse and insult, and it carries the hadd and discretionary penalties. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8478}
+Blaming God or His Messenger is among the gravest injuries and amounts to disbelief, and cruel speech against believing men and women is forbidden. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8479}
 
-## Ironi dan julukan
-Undang-undang melarang ejekan, ejekan, dan julukan yang merendahkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8479} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8480}
-Ahli hukum mengizinkan gelar yang menggambarkan sifat yang tidak bisa dihilangkan atau tidak disukai seseorang, seperti pincang atau bungkuk. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8480}
+## Mockery and nicknames
+The law forbids mockery, sneering, and calling people by insulting nicknames. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8479} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8480}
+The jurists allow a nickname that describes a trait the person cannot help and does not resent, such as lame or hunchbacked. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8480}
 
-## Menyalahkan para inovator, para pendosa, dan para kafir
-Undang-undang ini berusaha menyalahkan para inovator dan inovasi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8480} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8481}
-Al-Qur'an menyalahkan dosa, kafir, dan munafik; tidak diperbolehkan mengutuk berhala orang kafir jika itu membawa mereka ke kutukan Allah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8481}
+## Blaming innovators, sins and unbelievers
+Blaming innovators and innovations is sought in the law. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8480} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8481}
+The Qur'an blames sins, disbelievers and hypocrites; the idols of unbelievers may not be cursed if that leads them to curse God. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8481}

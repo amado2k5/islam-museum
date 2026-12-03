@@ -2,60 +2,59 @@
 id: person/cheikh-anta-diop
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/cheikh-anta-diop.md}
+translators: []
 ---
-## Ringkasan
-Sheikh Anta Diop (29 Desember 1923 – 7 Februari 1986) adalah seorang sejarawan, fisikawan, antropolog, dan politisi Senegal. Ia lahir dalam keluarga Muslim aristokrat yang termasuk dalam keluarga Wolof yang termasuk dalam ordo Muridi. Melalui karya-karyanya, ia menjadi salah satu sejarawan Afrika paling kontroversial pada abad kedua puluh, karena ia membela bahwa Mesir kuno adalah peradaban Afrika kulit hitam dan bahwa budaya Afrika adalah sebuah kesatuan yang berkelanjutan. {cite:wikipedia-cheikh-anta-diop-en} {cite:wikidata-cheikh-anta-diop}
+## Summary
+Cheikh Anta Diop (29 December 1923 – 7 February 1986) was a Senegalese historian, physicist, anthropologist and politician, born into an aristocratic Muslim Wolof family of the Mouride brotherhood. His works made him one of the most controversial historians of the twentieth century: he argued that ancient Egypt was a Black African civilisation and that African culture formed a connected unity. {cite:wikipedia-cheikh-anta-diop-en} {cite:wikidata-cheikh-anta-diop}
 
-Universitas utama di Dakar kini bernama Universitas Cheikh Anta Diop. {cite:wikipedia-cheikh-anta-diop-en}
+The main university of Dakar now bears his name: Cheikh Anta Diop University. {cite:wikipedia-cheikh-anta-diop-en}
 
-## Kehidupan Awal dan Pendidikan
-Diop lahir di kota Tietou di wilayah Diorbel, Senegal, menerima pendidikan Islam tradisional di negaranya, dan meraih gelar sarjana Prancis setara di Senegal sebelum pergi ke Paris. {cite:wikipedia-cheikh-anta-diop-en} {cite:wikipedia-cheikh-anta-diop-ar}
+## Early life and education
+Diop was born at Thieytou in the Diourbel Region of Senegal and was educated in a traditional Islamic school; he obtained the colonial equivalent of the French baccalauréat in Senegal before moving to Paris. {cite:wikipedia-cheikh-anta-diop-en} {cite:wikipedia-cheikh-anta-diop-ar}
 
-## Belajar di Paris
-Diop melakukan perjalanan ke Paris pada tahun 1946 pada usia dua puluh tiga tahun, mulai mempelajari matematika tingkat lanjut, kemudian beralih ke filsafat, meraih gelar sarjana pada tahun 1948, dan kemudian meraih dua gelar kimia pada tahun 1950. {cite:wikipedia-cheikh-anta-diop-en}
+## Studies in Paris
+Diop went to Paris in 1946, aged twenty-three, enrolling first in higher mathematics and then in philosophy, in which he took his licence in 1948, followed by two diplomas in chemistry in 1950. {cite:wikipedia-cheikh-anta-diop-en}
 
-Pada tahun 1948, bersama profesor sejarah seni Madeleine Rousseau, ia mengedit edisi khusus majalah "The Living Museum" untuk memperingati seratus tahun penghapusan perbudakan di koloni Prancis, di mana ia menerbitkan artikelnya "Kapan Kita Bisa Berbicara tentang Renaisans Afrika?" yang mengusulkan agar budaya Afrika dibangun kembali di atas fondasi Mesir kuno, sama seperti budaya Eropa dibangun di atas warisan Yunani dan Romawi. {cite:wikipedia-cheikh-anta-diop-en}
+In 1948 he co-edited, with the art historian Madeleine Rousseau, a special issue of the journal Musée vivant for the centenary of the abolition of slavery in the French colonies, contributing the article "When will we be able to speak of an African Renaissance?", which proposed rebuilding African culture on the basis of ancient Egypt as European culture had been built on Greece and Rome. {cite:wikipedia-cheikh-anta-diop-en}
 
-Diop merekam tesis doktoral berturut-turut dengan profesor seperti Gaston Bachelard dan Marcel Greuille, yang sejak 1957 mengkhususkan diri dalam fisika nuklir di laboratorium Collège de France dan Institut Pierre dan Marie Curie, serta menerjemahkan sebagian teori relativitas Einstein ke dalam bahasa ibunya, Wolverine. {cite:wikipedia-cheikh-anta-diop-en}
+He registered successive doctoral thesis topics under professors including Gaston Bachelard and Marcel Griaule, and from 1957 specialised in nuclear physics at the laboratories of the Collège de France and the Institut Pierre et Marie Curie; he translated parts of Einstein's theory of relativity into his native Wolof. {cite:wikipedia-cheikh-anta-diop-en}
 
-Pada tahun 1954, ia menerbitkan tesis aslinya dalam buku 'Negro Nations and Culture,' yang membela bahwa penduduk Mesir kuno adalah kulit hitam dan bahwa bahasa serta budaya Mesir kemudian menyebar ke Afrika Barat, menjadikannya salah satu sejarawan paling kontroversial pada masanya. {cite:wikipedia-cheikh-anta-diop-en}
+In 1954 he published his thesis as Nations nègres et culture (Negro Nations and Culture), arguing that ancient Egypt had been populated by Black people and that Egyptian language and culture had later spread to West Africa, which made him one of the most controversial historians of his time. {cite:wikipedia-cheikh-anta-diop-en}
 
-Diop meraih gelar doktor pada tahun 1960 dengan tesis yang membandingkan sistem politik dan sosial di Eropa dan Afrika sejak zaman kuno hingga pembentukan negara-negara modern. {cite:wikipedia-cheikh-anta-diop-en}
+He obtained his doctorate in 1960 with a comparative study of the political and social systems of Europe and Africa from antiquity to the formation of modern states. {cite:wikipedia-cheikh-anta-diop-en}
 
-## Karya ilmiah dan UNESCO
-Diop kembali ke Senegal dan mendirikan laboratorium penanggalan radiokarbon di Institut Dasar Afrika Hitam. Artikel berbahasa Arab tersebut mendokumentasikan minatnya dalam mempelajari arkeologi Afrika dan mendirikan laboratorium khusus di bidang tersebut. {cite:wikipedia-cheikh-anta-diop-ar} {cite:wikipedia-cheikh-anta-diop-en}
+## Scientific work and UNESCO
+Back in Senegal, Diop founded a radiocarbon dating laboratory at the Institut fondamental d'Afrique noire; the Arabic article likewise records his interest in African archaeology and the specialised laboratory he established. {cite:wikipedia-cheikh-anta-diop-ar} {cite:wikipedia-cheikh-anta-diop-en}
 
-Ia menjadi anggota Komite Ilmiah Internasional UNESCO untuk menyusun 'Sejarah Umum Afrika,' di mana ia menulis bab pembuka tentang asal-usul orang Mesir kuno dan mempresentasikan bukti antropologis dan sejarahnya tentang hubungan erat antara orang Mesir kuno dan masyarakat Afrika sub-Sahara pada simposium Kairo tahun 1974. {cite:wikipedia-cheikh-anta-diop-en}
+He served on UNESCO's International Scientific Committee for the Drafting of a General History of Africa and wrote its opening chapter on the origins of the ancient Egyptians, presenting at the 1974 Cairo symposium his anthropological and historical evidence for a close affinity between the ancient Egyptians and Sub-Saharan African peoples. {cite:wikipedia-cheikh-anta-diop-en}
 
-Kesimpulannya dalam seminar tersebut mendapat respons mulai dari keberatan keras hingga dukungan antusias, dan tinjauan multidisipliner yang dilakukan UNESCO pada 2025 menyimpulkan bahwa data yang terkumpul selama beberapa dekade terakhir mendekati aspek penting dari posisi Diop. {cite:wikipedia-cheikh-anta-diop-en}
+His conclusions at the symposium met responses from strong objection to enthusiastic support; a UNESCO multidisciplinary review in 2025 concluded that the data accumulated over the following three decades had aligned in important respects with Diop's views. {cite:wikipedia-cheikh-anta-diop-en}
 
-## Aktivitas politiknya
-Diop memasuki politik Senegal sebagai rival Presiden Léopold Sédar Senghor, dan berkontribusi dalam mendirikan blok politik oposisi termasuk Front Nasional dan Rally Demokrat Nasional, seperti yang tercatat dalam artikel Arab. {cite:wikipedia-cheikh-anta-diop-ar}
+## Political activity
+Diop was active in Senegalese politics as a rival of President Léopold Sédar Senghor, and helped found opposition political blocs including the National Front and the National Democratic Rally, as the Arabic article records. {cite:wikipedia-cheikh-anta-diop-ar}
 
-Buku-bukunya tentang persatuan budaya Afrika Hitam dan fondasi negara bagian federal Afrika yang membanggakan tetap menjadi bagian dari program politiknya sekaligus karya ilmiah. {cite:wikipedia-cheikh-anta-diop-en}
+His books on the cultural unity of Black Africa and on the foundations of a future African federal state were part of his political programme as much as scholarly works. {cite:wikipedia-cheikh-anta-diop-en}
 
 ## Death
-Diop meninggal di Dakar pada 7 Februari 1986, sebagaimana tercatat oleh Wikidata dan artikel berbahasa Inggris. {cite:wikipedia-cheikh-anta-diop-en} {cite:wikidata-cheikh-anta-diop}
+Diop died at Dakar on 7 February 1986, as Wikidata and the English article record. {cite:wikipedia-cheikh-anta-diop-en} {cite:wikidata-cheikh-anta-diop}
 
-## Posisi dan Kritik
-Bagian ini menyajikan pandangan yang umum ditemukan dalam sumber sebagai opini dari penulisnya, bukan sebagai penilaian dari museum.
+## Positions and criticism
+This section sets out positions as reported in the sources. It is not a verdict by the museum.
 
-**Pendukung.** Sejarawan Afrika Amerika John Henrique Clark menggambarkan Diop sebagai "salah satu sejarawan terbesar yang muncul di dunia Afrika abad kedua puluh," dan sejarawan seperti Bethuil Augott melihat Diop sebagai merebut peradaban Mesir dari para Egyptolog dan mengembalikannya ke arah sejarah Afrika. {cite:wikipedia-cheikh-anta-diop-en}
+**Supporters.** The African-American historian John Henrik Clarke called Diop "one of the greatest historians to emerge in the African world in the twentieth century", and historians such as Bethwell Ogot held that Diop wrested Egyptian civilisation from the Egyptologists and restored it to the mainstream of African history. {cite:wikipedia-cheikh-anta-diop-en}
 
-Diop dianugerahi Penghargaan Pemikir Afrika Paling Berpengaruh bersama W. E. B. Du Bois pada World Black Arts Festival pertama tahun 1966. {cite:wikipedia-cheikh-anta-diop-en}
+Diop was awarded, jointly with W. E. B. Du Bois, the prize for the most influential African intellectual at the first World Festival of Black Arts in 1966. {cite:wikipedia-cheikh-anta-diop-en}
 
-**Kritikus.** Sejarawan lain umumnya membantah karyanya, dengan beberapa menggambarkannya sebagai sejarah pseudo-Afrika yang bersentris. Ahli bahasa dan sejarawan klasik mengkritik metodenya dalam membandingkan bahasa dan menggunakan sumber kuno, menganggap sistem intelektualnya terikat pada model etnis kuno. {cite:wikipedia-cheikh-anta-diop-en}
+**Critics.** Other historians have held that his work has generally been discredited, some characterising it as Afrocentric pseudohistory; linguists and classicists criticised his method in comparing languages and his use of classical sources, and his framework has been described as trapped within dated models of racial classification. {cite:wikipedia-cheikh-anta-diop-en}
 
-## Karya-karyanya
-Di antara karya-karya Diop adalah: "Negro Nations and Culture" (1954), "The Cultural Unity of Black Africa" (1959), "Black Africa before Colonization" (1960), "The Precedence of Negro Civilizations: Myth or Historical Truth?" (1967), "The African Origin of Civilization: Myth or Truth" dalam bahasa Inggris (1974), dan "Civilization or Barbarism" (sekitar 1981). {cite:wikipedia-cheikh-anta-diop-en}
+## Writings
+His works include Nations nègres et culture (1954), L'unité culturelle de l'Afrique noire (1959), L'Afrique noire pré-coloniale (1960), Antériorité des civilisations nègres: mythe ou vérité historique? (1967), The African Origin of Civilization: Myth or Reality in English (1974), and Civilisation ou barbarie (c. 1981). {cite:wikipedia-cheikh-anta-diop-en}
 
-## Dampak dan Audiens
-Karya-karya Diop tetap menjadi fondasi intelektual bagi teori sentralisme Afrika, meskipun ia tidak pernah menggambarkan dirinya sebagai orang Afrika Tengah, dan pertanyaannya tentang bias budaya memengaruhi penelitian ilmiah pada titik balik pascakolonial dalam studi peradaban Afrika. {cite:wikipedia-cheikh-anta-diop-en}
+## Legacy and reach
+Diop's work is considered foundational to the theory of Afrocentricity, though he never described himself as an Afrocentrist, and his questions about cultural bias in scientific research contributed greatly to the postcolonial turn in the study of African civilisations. {cite:wikipedia-cheikh-anta-diop-en}
 
-Universitas Dakar telah menggunakan namanya sejak berganti nama menjadi Universitas Cheikh Anta Diop, menjadikan namanya hadir secara konstan dalam kehidupan sehari-hari ibu kota negaranya. {cite:wikipedia-cheikh-anta-diop-en}
+The University of Dakar was renamed Cheikh Anta Diop University in his honour, carrying his name into the daily life of his country's capital. {cite:wikipedia-cheikh-anta-diop-en}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, tercatat dalam `data/source/`.
-- Setiap tinjauan selanjutnya terhadap artikel ini harus memiliki tanggal yang jelas dan menyebutkan sumber yang mengubah setiap kejadian.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

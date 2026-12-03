@@ -2,10 +2,10 @@
 id: person/ibn-aybak-al-dawadari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-aybak-al-dawadari.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Abu Bakr ibn Abdullah ibn Aybak al-Dawdari, sejarawan dan penulis, penulis ensiklopedia sejarah "Kanz al-Durar wa Jami' al-Ghurar." {cite:mawsuat-a3lam-ulama-adaba}
 
-Ensiklopedianya membahas sejarah Mesir dan negara-negara Islam, menggabungkan berita politik, kisah sastra, dan puisi. Ia lahir sekitar tahun 685 H (1286 M) dan meninggal pada 737 H (1336 M) sebagai sebuah novel. {cite:mawsuat-a3lam-ulama-adaba}
+## Overview
+Abu Bakr ibn Abdallah ibn Aybak al-Dawadari, a historian and secretary, author of the historical encyclopaedia *Kanz al-Durar wa Jami' al-Gharar* (The Treasure of Pearls and the Compendium of Rarities). {cite:mawsuat-a3lam-ulama-adaba}
+
+His encyclopaedia deals with the history of Egypt and the Islamic states, and combines political reports, literary anecdotes and poetry. He was born around 685 AH (1286 CE) and died in 737 AH (1336 CE), according to report. {cite:mawsuat-a3lam-ulama-adaba}

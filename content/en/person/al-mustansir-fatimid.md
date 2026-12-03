@@ -2,19 +2,18 @@
 id: person/al-mustansir-fatimid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mustansir-fatimid.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Mustansir Billah Ma'ad ibn al-Zahir, penguasa kedelapan negara budak menurut rumusan Al-Suyuti, yaitu negara Fatimiyah. {cite:tarikh-khulafa-minhaj-1434 p.643-644}
+Al-Mustansir billah Ma'add ibn al-Zahir, the eighth of the rulers of the Ubaydid state in al-Suyuti's phrasing, that is the Fatimid state. {cite:tarikh-khulafa-minhaj-1434 p.643-644}
 
-## Durasi pemerintahannya
-Ia dilantik pada tahun 428 H pada usia tujuh tahun, dan tetap berada di kekhalifahan selama enam puluh tahun empat bulan. Al-Dhahabi mengatakan, seperti yang dikutip Al-Suyuti, bahwa ia tidak mengenal siapa pun dalam Islam, khalifah, atau sultan selama waktu itu. {cite:tarikh-khulafa-minhaj-1434 p.643-644}
+## Length of his rule
+He was installed in 428 AH at the age of seven, and remained in the caliphate sixty years and four months. Al-Dhahabi, as al-Suyuti quotes him, says he knew of no one in Islam, caliph or sultan, who remained that long. {cite:tarikh-khulafa-minhaj-1434 p.643-644}
 
-## Kelaparan dan Pesaceri
-Pada masanya, terjadi kelaparan di Mesir yang belum pernah terjadi sejak zaman Yusuf. Kelaparan itu berlangsung tujuh tahun sampai orang-orang saling makan. {cite:tarikh-khulafa-minhaj-1434 p.643-644}
+## The famine and al-Basasiri
+In his days there was famine in Egypt, the like of which had not been known since the time of Joseph. It lasted seven years, until people ate one another. {cite:tarikh-khulafa-minhaj-1434 p.643-644}
 
-Ia dibawa untuk salat di Masjid Mansur di Baghdad pada tahun 450 H, ketika al-Bassari mengambil uangnya. {cite:tarikh-khulafa-minhaj-1434 p.643-644}
+He was prayed for in the Mansur mosque in Baghdad in 450 AH, when al-Basasiri took it with his money. {cite:tarikh-khulafa-minhaj-1434 p.643-644}
 
-## Khotbah di Maroko
-Pada tahun 443 H, Al-Mu'izz ibn Badis menyelesaikan khotbah kepada orang Putih di Maroko dan memberikannya kepada Abbasiyah. {cite:tarikh-khulafa-minhaj-1434 p.644}
+## The khutba in the Maghrib
+In 443 AH al-Mu'izz ibn Badis ended the khutba for the Ubaydids in the Maghrib and gave it for the Abbasids. {cite:tarikh-khulafa-minhaj-1434 p.644}

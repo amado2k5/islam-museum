@@ -2,19 +2,18 @@
 id: concept/kashim
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/kashim.md}
+translators: [ai]
 ---
 
-## Alam dan Temperamen
-Sebuah tanaman adalah Ingdan Romawi, menurut catatan editor. Alam: Benih dan akarnya hangat dan kering dari orde ketiga. {cite:canon-ibn-sina-print-v1 p.526}
+## Nature and temperament
+A plant that is the Roman inj'dan, according to the editor's note. Nature: its seed and root warm and dry in the third degree. {cite:canon-ibn-sina-print-v1 p.526}
 
-## Sifat dan Pencernaan
-Ia mengeluarkan angin, membuka dan melarutkan. Organ pencernaan: Ia memasak, membantu pencernaan, melarutkan angin, terutama di lambung, dan memperkuatnya. {cite:canon-ibn-sina-print-v1 p.526}
+## Properties and digestion
+It expels wind, opens and resolves. Organs of digestion: it ripens and aids digestion and dissolves wind, especially in the stomach, and strengthens it. {cite:canon-ibn-sina-print-v1 p.526}
 
 ## Excretory organs (labelled book listing, held for the founder's ruling)
-Organ tingkat ekskret (diberi judul dalam daftar buku, disimpan untuk penilaian pendiri): Buku ini mengatakan bahwa berat sebuah dirham membersihkan cacing (berat adalah berat buku, bukan nasihat), dan bahwa biji labu beserta bijinya sangat menyebabkan menstruasi. {cite:canon-ibn-sina-print-v1 p.526}
+Excretory organs (labelled book listing, held for the founder's ruling): the book says that a dirham's weight of it purges worms (the weight is the book's, not advice), and that gourd seed and its kernel bring on the menses strongly. {cite:canon-ibn-sina-print-v1 p.526}
 
-## toksin
-Buku mengatakan bahwa itu membantu melawan setiap gigitan, seperti yang dikatakan. {cite:canon-ibn-sina-print-v1 p.526}
+## Poisons
+The book says it helps against every sting, as is said. {cite:canon-ibn-sina-print-v1 p.526}
 

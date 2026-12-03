@@ -2,30 +2,29 @@
 id: concept/mawizaj
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mawizaj.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Kismis gunung, biji hitam yang berkerut seperti kacang arab hitam {cite:canon-ibn-sina-print-v1 p.564}.
+The mountain raisin, a black wrinkled grain like the black chickpea {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## Temperament
-Panas dan kering kelas tiga {cite:canon-ibn-sina-print-v1 p.564}.
+Hot and dry in the third degree {cite:canon-ibn-sina-print-v1 p.564}.
 
-## Kata kerja dan Properti
-Ia terbakar, ia makan, ia menjadi kesepian dan kesepian {cite:canon-ibn-sina-print-v1 p.564}.
+## Actions and properties
+Burning, eating, sharp and acrid {cite:canon-ibn-sina-print-v1 p.564}.
 
-## Ornamen
-Obat ini membunuh kutu, terutama dengan arsenik. {cite:canon-ibn-sina-print-v1 p.564}.
+## Cosmetic uses
+It kills lice, especially with arsenic {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## Wounds and ulcers
-Dengan arsenik atau sendiri, pada sisik dan kerak {cite:canon-ibn-sina-print-v1 p.564}.
+With arsenic or alone, on scab and scaling {cite:canon-ibn-sina-print-v1 p.564}.
 
-## Organ kepala
-Kunyah untuk mengeluarkan dahak dan kelembapan dari otak; direbus dengan cuka dan digunakan sebagai bilasan untuk mengobati sakit gigi dan kelembapan gusi, dan dengan madu, obat ini menyembuhkan luka mulut yang buruk. {cite:canon-ibn-sina-print-v1 p.564}.
+## Head, ears and teeth
+It is chewed so that phlegm and humidity run from the brain; boiled in vinegar it is used as a rinse for toothache and humidity of the gums, and with honey it heals bad mouth sores {cite:canon-ibn-sina-print-v1 p.564}.
 
-## Organ makanan
-Ketika diberikan bersama air dari kedua benua, hal ini menyebabkan orang tersebut muntah menjadi bentuk lengket; jumlah yang disebutkan di sini tidak disalin {cite:canon-ibn-sina-print-v1 p.564}.
+## Digestion and the organs of nourishment
+Given with the water of qaratin it makes one vomit sticky chyme; the quantity named is not copied here {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## Excretory organs
-Minumnya berbahaya karena menyebabkan tukak lambung; dengan koreksi sedang, buku tersebut mengatakan bahwa itu memurnikannya {cite:canon-ibn-sina-print-v1 p.564}.
+Drinking it is dangerous, for it ulcerates the bladder; with correctives and in a moderate measure the book says it cleansed it {cite:canon-ibn-sina-print-v1 p.564}.

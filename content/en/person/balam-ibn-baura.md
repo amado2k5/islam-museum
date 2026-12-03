@@ -2,20 +2,19 @@
 id: person/balam-ibn-baura
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/balam-ibn-baura.md}
+translators: ["Claude Sonnet, draft translation"]
 ---
-## Ringkasan
-Balaam adalah seorang ulama di antara para ulama Anak-anak Israel seperti yang disebutkan oleh Sheikh Omar Abd al-Kafi {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:07:30}. Sheikh mengatakan bahwa ia menempuh perjalanan panjang dalam pengetahuan dan bimbingan, dan ketika ia menyimpang, penyimpangannya juga panjang {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:08:00}.
+## Summary
+Bal'am was one of the scholars of Bani Israel, as Sheikh Omar Abdelkafy mentions him {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:07:30}. The Sheikh says that he travelled a long road in knowledge and guidance, so that when he deviated his deviation was equally long {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:08:00}.
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Tafsir Al-Qur'an (Episode 03)
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 03)
 
-Sheikh menyebutkan bahwa ayat yang dibahasnya muncul setelah kisah Balaam, yang merupakan salah satu sarjana Anak-anak Israel {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:07:30}.
+The Sheikh mentions that the verse he is discussing came after the story of Bal'am, one of the scholars of Bani Israel {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:07:30}.
 
-Ia mengatakan bahwa Balaam menempuh perjalanan panjang dalam pengetahuan dan bimbingan, dan ketika ia menyimpang, penyimpangannya juga panjang, meskipun Allah memberinya ruang pengetahuan dan bimbingan yang luas {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:08:00}.
+He says that Bal'am travelled a long road in knowledge and guidance, so that when he deviated his deviation was equally long, even though God had given him a wide share of knowledge and guidance {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:08:00}.
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penjelasan Kitab Manfaat
+## From Sheikh Omar Abdelkafy's lectures on Sharh Kitab al-Fawa'id
 
-Sheikh menyebutkan kisah Balaam ibn Ba'oura sebagai peringatan agar tidak tertipu oleh pengetahuannya, mengatakan bahwa ia membangkang Tuhan dan tetap tinggal di bumi ⁦(needs_source: قصة يرويها الشيخ دون مصدر في الدرس)⁩. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 01:27:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 01:27:30}
+The Sheikh cites the story of Bal'am ibn Ba'ura as a warning that knowledge can deceive its holder, and says that he disobeyed God and stayed on the earth (needs_source: a story the lecture gives without a source). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 01:27:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 01:27:30}
 
-Sheikh mengatakan bahwa kisah tersebut disebutkan dalam Al-Qur'an, dengan mengutip ayat yang tidak ia sebutkan. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 01:27:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 01:27:30}
+He says the story is in the Qur'an, and he quotes a verse, not named by him. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 01:27:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 01:27:30}

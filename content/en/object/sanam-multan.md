@@ -2,16 +2,15 @@
 id: object/sanam-multan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/sanam-multan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Patung rumah di [[place/multan|Multan]]. Dikatakan bahwa rumah ini adalah salah satu dari tujuh rumah. {cite:fihrist-ibn-al-nadim p.485}
+The idol of the house at [[place/multan|Multan]]. It is said that this house is one of the seven houses. {cite:fihrist-ibn-al-nadim p.485}
 
 ## Description
-Di dalamnya terdapat patung besi setinggi tujuh hasta, terletak di tengah kubah. Ia memegang balok balok dari semua sisi dengan kekuatan yang sama. Konon ia membungkuk ke samping karena penyakit yang dideritanya. {cite:fihrist-ibn-al-nadim p.485}
+Inside it is an iron idol seven cubits tall, in the middle of the dome. It is held by lodestones on all sides with equal forces. It is said that it leaned to one side because of a blight that befell it. {cite:fihrist-ibn-al-nadim p.485}
 
-Rumah ini terletak di kaki sebuah gunung, sebuah kubah setinggi seratus delapan puluh hasta. {cite:fihrist-ibn-al-nadim p.485}
+The house stands at the foot of a mountain, and it is a dome one hundred and eighty cubits high. {cite:fihrist-ibn-al-nadim p.485}
 
-## Ziarah ke sana
-Orang India melakukan ziarah ke sana dari sudut terjauh tanah mereka, baik darat maupun laut, dan rute ke sana dari Balkh lurus. Dikatakan tidak ada satu jam pun berlalu tanpa ada orang yang datang ke sana. Di puncak gunung dan di kakinya, terdapat rumah bagi para pertapa dan pemuja, serta tempat untuk pengorbanan dan persembahan. {cite:fihrist-ibn-al-nadim p.485}
+## Pilgrimage to it
+Indians make pilgrimage to it from the far ends of their lands, by land and by sea, and the road to it from Balkh is straight. It is said that never an hour passed without a people coming to it. On the summit of the mountain and at its foot are houses for ascetics and devotees, and places for sacrifices and offerings. {cite:fihrist-ibn-al-nadim p.485}

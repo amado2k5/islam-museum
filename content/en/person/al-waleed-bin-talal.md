@@ -2,21 +2,20 @@
 id: person/al-waleed-bin-talal
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-waleed-bin-talal.md}
+translators: []
 ---
 
 ## Summary
 
-Pangeran Alwaleed bin Talal bin Abdulaziz Al Saud (lahir 1955) adalah seorang pengusaha Saudi dan investor miliarder dari keluarga kerajaan, pendiri Kingdom Holding Company dan pemilik 95 persen dari keluarga tersebut. Majalah Time mencatatnya sebagai salah satu dari 100 orang paling berpengaruh pada tahun 2008. {cite:wikipedia-al-waleed-bin-talal-en} {cite:wikipedia-al-waleed-bin-talal-ar}. Time memanggilnya 'Warren Buffett Arab' {cite:wikipedia-al-waleed-bin-talal-en}.
+Prince Al Waleed bin Talal Al Saud (born 1955) is a Saudi Arabian billionaire businessman, investor and royal, founder and 95 percent owner of the Kingdom Holding Company, listed on Time magazine's Time 100 in 2008 {cite:wikipedia-al-waleed-bin-talal-en} {cite:wikipedia-al-waleed-bin-talal-ar}. Time has called him the 'Arabian Warren Buffett' {cite:wikipedia-al-waleed-bin-talal-en}.
 
-## Kehidupannya
+## Life
 
-Al-Waleed lahir di Jeddah pada 7 Maret 1955, dari pasangan Pangeran Talal bin Abdulaziz dan Mona Al-Solh, putri Riyad Al-Solh, Perdana Menteri pertama Lebanon, dan cucu Raja Abdulaziz {cite:wikipedia-al-waleed-bin-talal-en} {cite:wikipedia-al-waleed-bin-talal-ar}. Setelah orang tuanya berpisah, ia tinggal bersama ibunya di Lebanon dan belajar di sekolah-sekolah di Beirut dan Riyadh. Ia meraih gelar sarjana dari Menlo College di California pada tahun 1979 dan gelar magister dari Syracuse University pada tahun 1985 {cite:wikipedia-al-waleed-bin-talal-en}.
+Al Waleed was born in Jeddah on 7 March 1955 to Prince Talal bin Abdulaziz and Mona El Solh, daughter of Riad Al Solh, Lebanon's first prime minister; he is a grandson of King Abdulaziz {cite:wikipedia-al-waleed-bin-talal-en} {cite:wikipedia-al-waleed-bin-talal-ar}. After his parents separated he lived with his mother in Lebanon, studied at schools in Beirut and Riyadh, and took a bachelor's degree at Menlo College in California in 1979 and a master's at Syracuse University in 1985 {cite:wikipedia-al-waleed-bin-talal-en}.
 
-## Karya-karyanya
+## Work
 
-Alwaleed memulai dengan tiga puluh ribu dolar yang disediakan oleh ayahnya, kemudian membangun Kingdom Holding melalui merger perbankan Saudi dan kemudian akuisisi global, terutama penyelamatan Citicorp dengan menginvestasikan 590 juta dolar pada tahun 1991, serta saham di Apple, News Corp., Four Seasons, Hotel George V, dan Plaza {cite:wikipedia-al-waleed-bin-talal-en} {cite:wikipedia-al-waleed-bin-talal-ar}. Pada 4 November 2017, ia ditangkap selama kampanye Mohammed bin Salman dan ditahan di Ritz-Carlton di Riyadh hingga dibebaskan pada 27 Januari 2018, setelah penyelesaian keuangan {cite:wikipedia-al-waleed-bin-talal-en}. Tidak ada teks yang dibaca dari catatan ini yang menyebutkan sekte atau afiliasi dengan Al-Walid sendiri, sehingga catatan agamanya tidak diketahui {cite:wikipedia-al-waleed-bin-talal-en} {cite:wikipedia-al-waleed-bin-talal-ar} {cite:wikidata-al-waleed-bin-talal}.
+From a 30,000-dollar start provided by his father, Al Waleed built Kingdom Holding through Saudi banking mergers and then global stakes, most famously rescuing Citicorp with a 590 million dollar investment in 1991 and holding positions in Apple, News Corporation, Four Seasons and the George V and Plaza hotels {cite:wikipedia-al-waleed-bin-talal-en} {cite:wikipedia-al-waleed-bin-talal-ar}. On 4 November 2017 he was arrested in Mohammed bin Salman's anti-corruption purge and held at the Ritz-Carlton in Riyadh until his release on 27 January 2018 after a financial settlement {cite:wikipedia-al-waleed-bin-talal-en}. No text read for this record names a school or affiliation for Al Waleed himself, so his faith is recorded as unknown {cite:wikipedia-al-waleed-bin-talal-en} {cite:wikipedia-al-waleed-bin-talal-ar} {cite:wikidata-al-waleed-bin-talal}.
 
 ## Sources
 

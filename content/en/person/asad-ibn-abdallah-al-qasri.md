@@ -2,17 +2,16 @@
 id: person/asad-ibn-abdallah-al-qasri
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/asad-ibn-abdallah-al-qasri.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Asad bin Abdullah Al-Qasri, saudara [[person/khalid-ibn-abdallah-al-qasri|Khalid bin Abdullah Al-Qasr]], yang merupakan gubernur Khorasan. {cite:salabi-umayyad-state-2020 p.483}
+Asad ibn Abd Allah al-Qasri, brother of [[person/khalid-ibn-abdallah-al-qasri|Khalid ibn Abd Allah al-Qasri]], who was governor of Khurasan. {cite:salabi-umayyad-state-2020 p.483}
 
-## Kekuasaannya atas Khorasan
-Al-Selbi mengatakan bahwa Khalid mengangkat saudaranya Asad sebagai Khorasan pada tahun 106 H. Kemudian [[person/hisham-ibn-abd-al-malik|Hisham]] Ia turun tangan dan mengangkat Ashras ibn Abdullah al-Salami. Al-Asad tetap menjadi gubernur Khurasan hingga wafat pada Rabi' al-Awwal tahun 120 H. {cite:salabi-umayyad-state-2020 p.483}
+## His governorship of Khurasan
+Al-Salabi says that Khalid appointed his brother Asad over Khurasan in 106 AH. Then [[person/hisham-ibn-abd-al-malik|Hisham]] intervened and appointed Ashras ibn Abd Allah al-Sulami. Asad remained governor of Khurasan until he died in Rabi al-Awwal 120 AH. {cite:salabi-umayyad-state-2020 p.483}
 
-## Pasar Singa
-Al-Baldhhouri mengatakan bahwa Asad mengambil alih desa yang dikenal sebagai Souq Asad, mendirikan pasarnya, dan memindahkan orang-orang ke sana. Kemahnya, ketika ia memulai sebagai gubernur Khurasan, berada di pasar ini. {cite:futuh-buldan-maarif-1407 p.402}
+## Suq Asad
+Al-Baladhuri says that Asad took the village known as Suq Asad, founded its market and moved people to it. His camp, when he set out as governor of Khurasan, was at this market. {cite:futuh-buldan-maarif-1407 p.402}
 
 ## Notes
-- Urutan masa jabatan gubernurnya (pengangkatan, intervensi Hisham, dan kelanjutan) serta yang negatif memerlukan sumber tambahan.
+- The sequence of his governorship (his appointment, Hisham's intervention, and his continuation) is as al-Salabi gives it; it needs an additional source.

@@ -2,40 +2,39 @@
 id: person/aziz-mian
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/aziz-mian.md}
+translators: []
 ---
 
-# Mian yang terhormat
+# Aziz Mian
 
 ## Summary
 
-Aziz Mian Qawwal (1942 – 6 Desember 2000) adalah seorang qawwal Pakistan yang terkenal karena menyanyikan puisi ghazal dengan gaya qawwali uniknya. Ia dianggap sebagai salah satu qawwali terbesar di Asia Selatan, dan dijuluki 'Shahanshah dari Qawwali,' 'Qawwal Militer,' dan 'Qawwal Nietzschean.' {cite:wikipedia-aziz-mian-en} {cite:wikidata-aziz-mian}
+Aziz Mian Qawwal (1942 – 6 December 2000) was a Pakistani qawwal famous for singing ghazals in his own style of qawwali, counted among the greatest qawwals of South Asia and known as 'Shahenshah-e-Qawwali', the 'military qawwal' and 'the Nietzschean qawwal'. {cite:wikipedia-aziz-mian-en} {cite:wikidata-aziz-mian}
 
-## Generator dan Permintaan
+## Birth and study
 
-Ia lahir di Meerut, Uttar Pradesh; Wikidata dan surat kabar Dawn menyediakan tanggal 17 April 1942, tanggal artikel utama 27 Juli 1942, dan museum menyebutkan kedua tanggal tersebut. Setelah tahun 1947, ia bermigrasi ke Lahore dan meraih dua gelar magister dari Universitas Punjab dalam bidang sastra Urdu serta studi dan filsafat Islam. {cite:wikipedia-aziz-mian-en} {cite:wikidata-aziz-mian}
+He was born at Meerut in Uttar Pradesh; Wikidata and Dawn give 17 April 1942, the article's text 27 July 1942, and the museum gives both. After 1947 he moved to Lahore and took two master's degrees from the University of the Punjab, in Urdu literature and in Islamic studies and philosophy. {cite:wikipedia-aziz-mian-en} {cite:wikidata-aziz-mian}
 
 ## Career
 
-Ia mulai menyanyikan naat sejak kecil di makam Raja Data Bakhsh di Lahore, kemudian menjadi salah satu qawwali paling terkenal. Suaranya serak dan kuat, dan ia adalah satu-satunya qawwal terkemuka yang menulis lirik qawwali-nya, meskipun ia membawakan puisi orang lain, termasuk [[person/muhammad-iqbal|Mohammad Iqbal]] Qamar Jalalavi, Jakar Moradabadi, dan Shafai Martyr. Ia adalah sezaman dan rival dari [[group/sabri-brothers|Saudara Sabri]]. {cite:wikipedia-aziz-mian-en}
+He began singing naats as a boy at the shrine of Data Ganj Bakhsh in Lahore and rose to the front rank of qawwals with a raspy, powerful voice; he was the only prominent qawwal to write his own lyrics, though he also sang others' poetry, among them [[person/muhammad-iqbal|Muhammad Iqbal]], Qamar Jalalvi, Jigar Moradabadi and Qateel Shifai. He was a contemporary and often a rival of the [[group/sabri-brothers|Sabri Brothers]]. {cite:wikipedia-aziz-mian-en}
 
-Ia dijuluki qawwal militer karena sebagian besar konser awalnya diadakan di barak militer, merilis CD-nya bersama EMI Pakistan, dan meraih ketenaran pada tahun 1970-an dengan tampil di televisi Pakistan. Ia memegang rekor qawwali komersial terpanjang, "Hashr ke Roz Yeh Askun Ga," sekitar 115 menit. Nadeem Farooq Bracha menulis dalam Down (2015) bahwa ia sengaja membawa audiensnya ke keadaan di mana banyak orang kehilangan kendali, menjelaskannya sebagai ambang menuju koneksi spiritual langsung. {cite:wikipedia-aziz-mian-en}
+He was called the military qawwal because most of his early concerts were in army barracks; he recorded for EMI Pakistan and became widely known on Pakistan Television in the 1970s. He holds the record for the longest commercially released qawwali, 'Hashr Ke Roz Yeh Poochhunga', at just over 115 minutes. Nadeem F. Paracha wrote in Dawn (2015) that he deliberately worked his audiences into a state in which many lost all control, which he explained as a threshold to a direct spiritual connection. {cite:wikipedia-aziz-mian-en}
 
-## Penghargaan
+## Honours
 
-Menerima medali [[award/pride-of-performance|Performa yang baik]] dari pemerintah Pakistan pada tahun 1989, dan sebuah jembatan di dekat makamnya di Multan dinamai menurut namanya. {cite:wikipedia-aziz-mian-en}
+The Government of Pakistan gave him the [[award/pride-of-performance|Pride of Performance]] in 1989, and a bridge near his shrine in Multan bears his name. {cite:wikipedia-aziz-mian-en}
 
 ## Death
 
-Ia meninggal di Qom, Iran, pada 6 Desember 2000, karena gagal hati setelah konser tur terakhirnya di sana. Jenayahnya dipindahkan, doa pemakaman dilakukan di Rawalpindi, lalu di Multan, dan ia dimakamkan di Multan di sebelah makam sheikh-nya. Putra-putranya, termasuk Tabriz dan Imran Aziz Mian, melanjutkan perjalanannya. {cite:wikipedia-aziz-mian-en} {cite:wikidata-aziz-mian}
+He died at Qom in Iran on 6 December 2000 of liver failure after the last concert of a tour there; his body was brought home, prayed over in Rawalpindi and again in Multan, and buried in Multan beside the shrine of his spiritual master. His sons, among them Tabraiz and Imran Aziz Mian, carry on his style. {cite:wikipedia-aziz-mian-en} {cite:wikidata-aziz-mian}
 
 ## Footprint
 
-Ia memiliki artikel dalam dua belas edisi Wikipedia menurut Wikidata per 6 November 2026 (sebelas bahasa dan Bahasa Inggris Sederhana), termasuk Urdu, Inggris, Persia, Bengali, Jerman, dan Prancis. {cite:wikidata-aziz-mian}
+Wikidata listed articles on him in twelve Wikipedia editions on 6 November 2026 (eleven languages plus Simple English), among them Urdu, English, Persian, Bengali, German and French. {cite:wikidata-aziz-mian}
 
-## Referensi
+## References
 
-- Artikel Wikipedia bahasa Inggris, ditinjau 2 Oktober 2026. {cite:wikipedia-aziz-mian-en}
+- English Wikipedia article, revision of 2 October 2026. {cite:wikipedia-aziz-mian-en}
 
-- Elemen Wikidata Q562440. {cite:wikidata-aziz-mian}
+- Wikidata item Q562440. {cite:wikidata-aziz-mian}

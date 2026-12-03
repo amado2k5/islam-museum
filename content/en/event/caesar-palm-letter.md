@@ -2,15 +2,14 @@
 id: event/caesar-palm-letter
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/caesar-palm-letter.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Novel ini mengatakan bahwa Caesar menulis kepada [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]] Ia bertanya tentang pohon yang diceritakan oleh utusannya, dan Umar menjawab. {cite:tarikh-khulafa-minhaj-1434}
+The account relates that Caesar wrote to [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] asking about a tree that his envoys had described to him, and that Umar answered him. {cite:tarikh-khulafa-minhaj-1434}
 
-## Dua surat
-Dalam suratnya, Caesar menggambarkan sebuah pohon yang tumbuh seperti bengkak keledai, lalu membelah seperti mutiara, berubah menjadi hijau seperti zamrud dan merah seperti rubi, kemudian matang manis sesuai selera, mengering, dan menjadi sumber makanan bagi penghuni maupun pelancong. Dia mengatakan dia hanya mengenalnya sebagai pohon dari Surga, jika utusannya tulus. {cite:tarikh-khulafa-minhaj-1434}
+## The two letters
+In his letter Caesar described a tree that comes out like the ears of donkeys, then splits like pearls, turns green like emeralds and red like rubies, then ripens sweet to the taste, then dries and becomes provision for the resident and the traveller. He said he knew it only as a tree of Paradise, if his envoys were telling the truth. {cite:tarikh-khulafa-minhaj-1434}
 
-Omar menulis dalam jawabannya bahwa utusannya berkata jujur, dan pohon ini, seperti yang mereka kenal, adalah pohon yang Tuhan ciptakan untuk Maria saat ia melahirkan Yesus. Ia memanggilnya untuk takut kepada Tuhan dan tidak menganggap Yesus sebagai Tuhan. {cite:tarikh-khulafa-minhaj-1434}
+Umar wrote in his reply that his envoys had told the truth, and that this tree, as they knew it, was the one that God caused to grow for Mary when she gave birth to Jesus. He called him to the fear of God and not to take Jesus as a god. {cite:tarikh-khulafa-minhaj-1434}
 
-Sumber tidak menyebutkan nomor halaman atau seri laporan. Sumber tambahan diperlukan.
+The source gives neither a page number nor the chain of the report. It needs an additional source.

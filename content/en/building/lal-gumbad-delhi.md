@@ -2,18 +2,23 @@
 id: building/lal-gumbad-delhi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/lal-gumbad-delhi.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/nath-history-of-mughal-architecture-1-1982, printed pp. 193-195"
 ---
 ## Overview
-Makam persegi di taman [[building/humayun-tomb|Makam Humayun]] Delhi dibangun dari batu pasir merah dengan kuarsa abu-abu lokal, yang populer dikenal sebagai 'Kuil Sang Tukang Cukur,' dan Nath percaya tidak ada yang mendukung nama ini, sehingga menyarankan agar disebut 'Lal Gonbad' (kubah merah) karena warna batunya yang ada. {cite:nath-history-of-mughal-architecture-1-1982 p. 193} {cite:nath-history-of-mughal-architecture-1-1982 p. 195}
+A square tomb in the garden of [[building/humayun-tomb|Humayun's tomb]] at Delhi, built of red sandstone with local grey quartzite, popularly known as the "Barber's Tomb"; Nath finds nothing to support that name and proposes calling it the Lal Gumbad, the Red Dome, after its stone. {cite:nath-history-of-mughal-architecture-1-1982 p. 193} {cite:nath-history-of-mughal-architecture-1-1982 p. 195}
 
-## Bangunannya
-Setiap fasad memiliki iwan tengah dengan dua lengkungan yang saling tumpang tindih yang dikelilingi oleh kisi-kisi, kecuali yang selatan, yang merupakan pintu masuk, dan iwan barat memiliki panel kecil yang menunjukkan qibla. {cite:nath-history-of-mughal-architecture-1-1982 p. 193} Lengkungan pada bukaan bersifat dekoratif: sebuah lempengan batu tunggal yang diukir membentuk kalung, dengan beban horizontal. {cite:nath-history-of-mughal-architecture-1-1982 p. 193} Kubah dikelilingi oleh empat chitria persegi dengan kolom ramping, dan kubah ganda bertumpu pada leher tinggi dengan enam belas sisi di setiap sudut, sehingga kubah ini terletak di antara empat chitri dan dua puluh delapan sharafa. {cite:nath-history-of-mughal-architecture-1-1982 p. 193}
+## The building
+Each side has a central portal with two arches one above the other, closed by jalis except on the south where the lower arch is the entrance; a small panel cut into the western jali marks the qibla. {cite:nath-history-of-mughal-architecture-1-1982 p. 193} The arches over the openings are ornamental: a single slab carved to look like an arch, so that the load rests horizontally. {cite:nath-history-of-mughal-architecture-1-1982 p. 193} Four square chhatris on slender pillars flank the dome, and the double dome rises on a high sixteen-sided drum with a pinnacle at each angle, so that it sits among four chhatris and twenty-eight pinnacles. {cite:nath-history-of-mughal-architecture-1-1982 p. 193}
 
-## Atap
-Atapnya dibangun dengan cara yang sebelumnya belum pernah ada di wilayah ini: kubahnya menopang empat lengkungan batu yang saling berpotongan di sisi berlawanan, beberapa saling terkait, dan ditopang oleh delapan kolom, sehingga tidak menyisakan zona transisi dalam arti artistik. {cite:nath-history-of-mughal-architecture-1-1982 p. 193} {cite:nath-history-of-mughal-architecture-1-1982 p. 194} Nath percaya bahwa arsitektur Gol Gonbad di Bijapur, sekitar satu abad kemudian, mungkin menginspirasi gagasan rangka lengkung salib daripada ceruk dan muqarna, terlepas dari skala dan material. {cite:nath-history-of-mughal-architecture-1-1982 p. 194}
+## Its roofing
+The roof uses a system hitherto unknown in the region: the dome is carried on four intersecting arches of stone ribs that cross to the opposite side and interlock, resting on eight pillars, so that there is technically no zone of transition. {cite:nath-history-of-mughal-architecture-1-1982 p. 193} {cite:nath-history-of-mughal-architecture-1-1982 p. 194} Nath suggests that the architect of the Gol Gumbaz at Bijapur, about a century later, may have taken from it the idea of a frame of intersecting arches in place of squinches or stalactites, though at a vastly greater scale and in brick. {cite:nath-history-of-mughal-architecture-1-1982 p. 194}
 
-## Sejarahnya
-Buku ini tidak memuat prasasti Persia, dan terdapat dua batu nisan marmer seorang pria dan seorang wanita yang diukir dengan ayat-ayat, dan pada batu nisan wanita tersebut terdapat angka 999, yang mungkin 999 AH (1590–1591). {cite:nath-history-of-mughal-architecture-1-1982 p. 195} Nath secara gaya menempati tanggalnya sekitar tahun 1570, dan kemungkinan pria itu adalah teman atau kerabat Mayun, yang menjabat bersama Haji Beg, dan istrinya meninggal setelah dia serta dimakamkan di sampingnya. {cite:nath-history-of-mughal-architecture-1-1982 p. 195}
+## Date
+It has no Persian inscription; inside are two marble tombstones, a man's and a woman's, inscribed with Qur'anic verses, the woman's bearing the figure 999, perhaps AH 999 (1590-91). {cite:nath-history-of-mughal-architecture-1-1982 p. 195} Nath dates it on style to about 1570 and suggests that the man was a friend or relative of Humayun held in esteem by Haji Begum, and that his wife died later and was buried beside him. {cite:nath-history-of-mughal-architecture-1-1982 p. 195}

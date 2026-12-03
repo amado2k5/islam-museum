@@ -2,8 +2,7 @@
 id: person/al-tawzi-abd-allah-ibn-muhammad-ibn-harun
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-tawzi-abd-allah-ibn-muhammad-ibn-harun.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Abdullah ibn Muhammad ibn Harun al-Tuzi, seorang ahli bahasa. Ia memiliki biografi tentang buku-buku Tabaqat dan menyebutkan sebagian besar karyanya, yang sebagian besar telah hilang. Ia meninggal pada tahun 230 H (844 M). {cite:mawsuat-a3lam-ulama-adaba p.694}
+## Overview
+Abd Allah ibn Muhammad ibn Harun al-Tawzi, a philologist. Books of classes give his biography and mention writings of his, most of which were lost. He died in 230 AH (844 CE). {cite:mawsuat-a3lam-ulama-adaba p.694}

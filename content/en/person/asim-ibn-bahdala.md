@@ -2,16 +2,15 @@
 id: person/asim-ibn-bahdala
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/asim-ibn-bahdala.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Asim ibn Bahdalah, Kunyat Abu Bakr, yang dikenal sebagai Ibn Abi al-Najud, adalah rekan Banu al-Judaymah ibn Malik ibn Nasr ibn al-Qayyin. {cite:fihrist-ibn-al-nadim p.74}
+Asim ibn Bahdala, kunya Abu Bakr, known as Ibn Abi al-Najud, a client of the Banu Judayma ibn Malik ibn Nasr ibn Qa'in. {cite:fihrist-ibn-al-nadim p.74}
 
-## Dalam Ibn al-Nadeem
-Ibn al-Nadim menganggapnya sebagai derajat ketiga Kufan setelah Yahya ibn Wathab, dan mengatakan bahwa ia meninggal pada tahun 128 H. Ia belajar dengan Abu Abd al-Rahman al-Salami dan Wazir ibn Hubaysh. {cite:fihrist-ibn-al-nadim p.74}
+## In Ibn al-Nadim
+Ibn al-Nadim counts him in the third class of the Kufans after Yahya ibn Wathhab, and says that he died in 128 AH. He read with Abu Abd al-Rahman al-Sulami and Zirr ibn Hubaysh. {cite:fihrist-ibn-al-nadim p.74}
 
-Abu Bakr ibn 'Aysh dan Hafs ibn Sulayman al-Bazzaz menceritakan darinya. Cerita tersebut menyatakan bahwa bacaan yang diterimanya dari Asim berasal dari Ali ibn Abi Talib melalui riwayat Abu Abd al-Rahman al-Sulami. {cite:fihrist-ibn-al-nadim p.74}
+Abu Bakr ibn Ayyash and Hafs ibn Sulayman al-Bazzaz related from him. The report says that the reading he took from Asim goes back to Ali ibn Abi Talib through the report of Abu Abd al-Rahman al-Sulami. {cite:fihrist-ibn-al-nadim p.74}
 
 ## Notes
-- Sumber ini mencampuradukkan tanggal kematian Abu Bakr ibn Ish (193 H) dengan konteks kematian Asim; ini tidak tercatat di sini dan memerlukan sumber tambahan.
+- The source mixes the death date of Abu Bakr ibn Ayyash (193 AH) into the context of Asim's death; this has not been recorded here, and it needs an additional source.

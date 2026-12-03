@@ -2,20 +2,19 @@
 id: person/umi-laila
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umi-laila.md}
+translators: []
 ---
-## Ringkasan
-Omi Laila — yang nama lengkapnya Ami Laylat Al-Rahma Hadi, dikenal sebagai "Ning Omi Leila" — adalah seorang pengkhotbah dan penyanyi agama muda asal Indonesia, lahir di Surabaya pada 8 Agustus 2000. Dia adalah putri sulung dunia Jawa Timur, semoga Allah mengasihani dia, dan dikenal secara online dengan undangan main-main yang diselingi doa. Dia lulus dari Universitas Islam Negeri Sunenambel di Surabaya pada tahun 2023 dan menjalankan institut ayahnya di Surabaya. {cite:wikipedia-ning-umi-laila-id}
+## Summary
+Umi Laila — full name Ummi Lailatul Rahmah Hadi, known as Ning Umi Laila — is a young Indonesian preacher and religious singer, born in Surabaya on 8 August 2000. The eldest daughter of the East Java kiai Edy Rahmatullah, she became a widely followed online preacher through cheerful dakwah interwoven with sholawat singing, graduated from UIN Sunan Ampel Surabaya in 2023, and manages her father's pesantren in Surabaya. {cite:wikipedia-ning-umi-laila-id}
 
-## Kehidupan Awal dan Keluarga
-Dia adalah anak sulung dari tiga bersaudara Eddy Rahmatullah, yang dikenal sebagai 'Kiayi Granat,' sosok dalam Nahdlatul Ulama di Jawa Timur dan direktur Institut 'Rahmatullah', serta istrinya Solastre, yang juga seorang pengkhotbah. Dia belajar di Institut Sunen Kalijaga di Semu, Surabaya selama masa SMA-nya. Pada Januari 2026, Gus Anas Hidayatullah, seorang penyanyi Bangari di institut yang sama, menikah dalam upacara keluarga tertutup di Surabaya, menurut artikel tersebut. {cite:wikipedia-ning-umi-laila-id}
+## Early life and family
+She is the eldest of three children of Edy Rahmatullah, known as "Kyai Granat", a Nahdlatul Ulama figure in East Java and caretaker of the Pondok Pesantren Rahmatullah, and his wife Sulastri, who is also a preacher. She was schooled at the Sunan Kalijaga pesantren at Simo, Surabaya, during her senior-high-school years. In January 2026 she married Gus Anas Hidayatulloh, a Banjari vocalist at the same pesantren, in a closed family ceremony in Surabaya, as the article reports. {cite:wikipedia-ning-umi-laila-id}
 
-## Pendidikan
-Ia lulus dari Sunenambel State Islamic University (UINSA) di Surabaya, di College of Da'wah dan Program Komunikasi, Komunikasi Islam, dan Da'wah (KPI); ia termasuk di antara lulusan yang dikonfirmasi pada upacara kelulusan ke-104 universitas pada tahun 2023. {cite:wikipedia-ning-umi-laila-id}
+## Education
+She graduated from the State Islamic University Sunan Ampel (UINSA) Surabaya, in the Faculty of Dakwah and Communication, programme of Islamic Communication and Broadcasting (KPI); she was among the graduates confirmed at the university's 104th graduation in 2023. {cite:wikipedia-ning-umi-laila-id}
 
-## Advokasi dan masyarakat
-Seruannya memadukan kata-kata pendek dengan doa, sebuah gaya yang dengan cepat menyebar di media sosial. Dia telah memiliki saluran YouTube sejak 2018; artikel ini memiliki sekitar 227.000 pelanggan, sekitar 14,9 juta penayangan, dan sekitar satu juta pengikut di Instagram pada saat penulisan. Studi "Virtual Spaces for Islamic Da'wah" (2025), yang dibaca untuk panen museum November 2026, mencatat sekitar 1,6 juta pengikut di TikTok, 1,1 juta di Instagram, dan sekitar 512.000 pelanggan di YouTube (angka dari platform lama yang tidak diandalkan museum sebagai fakta). Studi ini juga berpartisipasi dalam program keagamaan di televisi Indonesia, termasuk program "Flowers of Hearts" di RCTI. {cite:wikipedia-ning-umi-laila-id}
+## Preaching and audience
+Her preaching mixes short talks with sung sholawat, a style that spread quickly on social media. She has run a YouTube channel since 2018; the article records about 227,000 subscribers and some 14.9 million views, and about one million Instagram followers, at its writing. The 2025 study "Virtual Spaces of Islamic Preaching", read for the museum's November 2026 harvest, counted about 1.6 million TikTok followers, 1.1 million on Instagram and about 512,000 YouTube subscribers (dated platform figures, not museum-verified facts). She also fills religious programming on Indonesian television, including RCTI's "Bunga-Bunga Hati". {cite:wikipedia-ning-umi-laila-id}
 
-## Referensi
-- Wikipedia Indonesia, "Ning Omi Leila," diakses pada 4 November 2026. {cite:wikipedia-ning-umi-laila-id}
+## References
+- Indonesian Wikipedia, "Ning Umi Laila", as read on 4 November 2026. {cite:wikipedia-ning-umi-laila-id}

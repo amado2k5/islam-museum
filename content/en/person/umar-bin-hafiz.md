@@ -2,28 +2,27 @@
 id: person/umar-bin-hafiz
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umar-bin-hafiz.md}
+translators: []
 ---
 
-# Omar bin Hafeez
+# Umar bin Hafiz
 
 ## Summary
 
-Omar bin Mohammed bin Salem bin Hafeez (lahir 27 Mei 1963, sesuai dengan 4 Muharram 1383 H) adalah seorang guru Yaman dari Tarim, Hadhramaut dan pendiri Dar Al-Mustafa, yang menarik murid dari seluruh dunia Islam.{cite:wikipedia-umar-bin-hafiz-ar} Ia menempati peringkat teratas 500 Muslim pada edisi 2024 dan menempati posisi kedua pada edisi 2025.{cite:wikipedia-umar-bin-hafiz-en}
+Umar bin Hafiz (born 27 May 1963) is a Yemeni teacher of Tarim in Hadhramaut and the founder of Dar al-Mustafa, a seminary that draws students from across the Muslim world.{cite:wikipedia-umar-bin-hafiz-en} The Muslim 500 ranked him first in its 2024 edition and second in its 2025 edition.{cite:wikipedia-umar-bin-hafiz-en}
 
-## Keluarga dan Tetua
+## Family and teachers
 
-Ia lahir di Tarim dari keluarga Baalawi dari suku Sayyid; ayahnya, Muhammad bin Salem bin Hafiz, adalah Mufti Tarim dan menghilang selama rezim Yaman Selatan pada tahun 1970-an, dan diyakini ia dibunuh.{cite:wikipedia-umar-bin-hafiz-en} Ia belajar di bawah ayahnya, kemudian dari Muhammad ibn Abdullah al-Haddar di ribat al-Bayda, dan dari Zain ibn Sumayt, Ibrahim ibn Aqil ibn Yahya, Mufti Taiz, Abd al-Qadir ibn Ahmad al-Saqqaf, Ahmad Mashhoor al-Haddad, dan dari para sheikh di Hijaz, termasuk al-Atas al-Habashi.{cite:wikipedia-umar-bin-hafiz-ar}{cite:wikipedia-umar-bin-hafiz-en} Ia mulai mengajar pada usia lima belas tahun.{cite:wikipedia-umar-bin-hafiz-en}
+He was born in Tarim to the Ba 'Alawi family of sayyids; his father, Muhammad bin Salim bin Hafiz, was the mufti of Tarim and disappeared under the South Yemen regime in the 1970s, presumed killed.{cite:wikipedia-umar-bin-hafiz-en} He studied with his father and then with Muhammad bin Abd-Allah al-Haddar at Ribat al-Bayda, with Zain bin Sumait, with Ibrahim bin Aqil bin Yahya, the mufti of Taiz, with Abdul Qadir bin Ahmad al-Saqqaf and Ahmed Mashur al-Haddad, and with teachers in the Hejaz including Attas al-Habashi.{cite:wikipedia-umar-bin-hafiz-en}{cite:wikipedia-umar-bin-hafiz-ar} He began teaching at the age of fifteen.{cite:wikipedia-umar-bin-hafiz-en}
 
 ## Dar al-Mustafa
 
-Ia mendirikan Dar Al-Mustafa di Tarim — artikel bahasa Inggris mencatat pendiriannya pada tahun 1993 dan artikel bahasa Arab bertanggal pada tahun 1414 H, yang sesuai dengan tahun 1994 — dan menjabat sebagai dekannya.{cite:wikipedia-umar-bin-hafiz-en}{cite:wikipedia-umar-bin-hafiz-ar}
+He founded Dar al-Mustafa in Tarim — the English article dates the founding to 1993, the Arabic article to 1414 AH, corresponding to 1994 — and heads it as its dean.{cite:wikipedia-umar-bin-hafiz-en}{cite:wikipedia-umar-bin-hafiz-ar}
 
-## Doktrin dan Metode
+## School and tradition
 
-Daftar lima ratus Muslim yang menjadi dasar artikel bahasa Inggris ini mengaitkannya dengan Islam Sunni, mazhab Shafi'i, kredo Ash'ari, dan tarekat Sufi Ba'alawi, serta memberikan kotak artikel Arab kemerdekaan baik dari aliran maupun kepercayaan.{cite:wikipedia-umar-bin-hafiz-en}{cite:wikipedia-umar-bin-hafiz-ar} Kata pengantar artikel Arab memasangnya sebagai salah satu tokoh paling menonjol dalam ilmu perilaku, terutama dalam metode Ba'alawi.{cite:wikipedia-umar-bin-hafiz-ar}
+The Muslim 500, cited by the English article, associates him with Sunni Islam, the Shafi'i school of law, the Ash'ari creed and the Ba 'Alawiyya Sufi tradition, and the Arabic infobox independently gives the same school and creed.{cite:wikipedia-umar-bin-hafiz-en}{cite:wikipedia-umar-bin-hafiz-ar} The Arabic article's lead places him among the foremost in the science of spiritual wayfaring, especially in the Ba 'Alawi path.{cite:wikipedia-umar-bin-hafiz-ar}
 
-## Referensi
+## References
 
 {{cite:wikipedia-umar-bin-hafiz-en}} {{cite:wikipedia-umar-bin-hafiz-ar}} {{cite:wikipedia-umar-bin-hafiz-ur}} {{cite:wikidata-umar-bin-hafiz}}

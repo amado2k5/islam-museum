@@ -2,17 +2,16 @@
 id: question/what-is-hijra
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/what-is-hijra.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Jawaban singkatnya
-Hijrah adalah migrasi Nabi Muhammad dan para sahabatnya dari Mekah ke Madinah pada tahun 622 M. Kalender Hijri dihitung dari sana.
+## Short answer
+The Hijra was the move of the Prophet Muhammad and his companions from Mecca to Medina in 622 CE. The Hijri calendar is counted from it.
 
-## Jawaban rinci
-Hijrah adalah migrasi Nabi Muhammad dan umat Muslim bersamanya dari Mekah ke Madinah. Peristiwa ini terjadi pada tahun 622 M, dan kalender Hijriyah dihitung dari sana. Pendahuluan [[event/hijra|Migrasi]] Menyajikan ini.
-Ini adalah peristiwa penting dalam biografi. Setelah itu, komunitas Muslim menjadi komunitas di kota dengan organisasi sendiri, seperti di pintu masuk [[place/medina|Kota]] Hadiah.
-Menyajikan detail dan narasi perjalanan dalam konteks sejarahnya. Untuk deskripsi keberangkatan, lihat [[event/hijra-departure|Keberangkatan Migrasi]].
+## Detailed answer
+The Hijra was the move of the Prophet Muhammad and the Muslims with him from Mecca to Medina. It took place in 622 CE, and the Hijri calendar is counted from it. The entry on [[event/hijra|the Hijra]] presents this.
+It is a pivotal event in the biography. After it, the Muslim community became a society in Medina with its own organisation, as the entry on [[place/medina|Medina]] presents.
+The details of the journey and its telling are presented in their historical context. For the account of the departure, see [[event/hijra-departure|the departure of the Hijra]].
 
-## Apa yang tidak disebutkan di sini
-Detail dan ketidaksesuaian ditambahkan dalam entri terkait.
+## Not covered here
+The details and the disagreements are added in their related entries.

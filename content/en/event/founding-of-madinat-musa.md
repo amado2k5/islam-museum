@@ -2,17 +2,16 @@
 id: event/founding-of-madinat-musa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/founding-of-madinat-musa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhuri menceritakan bahwa ketika Musa al-Hadi datang kepada Ray, ia pergi ke [[place/qazwin|Qazvin]] Ia memerintahkan pembangunan sebuah kota di atas tanahnya, yang dikenal sebagai Kota Musa. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri reports that when Musa al-Hadi came to Rayy, he went to [[place/qazwin|Qazvin]] and ordered a city built on its land, known as the City of Musa. {cite:futuh-buldan-maarif-1407}
 
-## Wakaf dan Penguasa
-Ia membeli tanah yang disebut Rostamabad dan menjadikannya dana abadi untuk kebutuhan kota. Agennya Amr al-Rumi memerintahnya, diikuti oleh Muhammad ibn Amr. {cite:futuh-buldan-maarif-1407}
+## Endowment and governors
+He bought land called Rustambadh and made it an endowment for the city's needs. His client Amr al-Rumi governed it, and after him Muhammad ibn Amr. {cite:futuh-buldan-maarif-1407}
 
-## Kota Al-Mubarak
-Al-Mubarak si Turki membangun sebuah benteng bernama Kota Mubarak, tempat tinggal sekelompok kliennya. {cite:futuh-buldan-maarif-1407}
+## The City of al-Mubarak
+Al-Mubarak al-Turki built a fortress that was called the City of al-Mubarak, and a group of his clients lived in it. {cite:futuh-buldan-maarif-1407}
 
-## Apa yang tidak disebutkan di sini
-Data tidak menyebutkan tahun pembangunan. Sumber tambahan diperlukan. Hubungan berbagi ini terkait dengan pengenal "Musa Al-Hadi," yang belum memiliki file.
+## What is not covered here
+The data does not give the year of building. An additional source is needed. The relation of participation was linked with the identifier "Musa al-Hadi", for which there is no file yet.

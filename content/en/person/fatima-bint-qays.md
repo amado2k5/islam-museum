@@ -2,27 +2,23 @@
 id: person/fatima-bint-qays
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fatima-bint-qays.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-[[person/fatima-bint-qays|Fatima bint Qais]] ibn Khalid al-Qurashiyyah al-Fihriyyah, saudari al-Dahhak ibn Qays, yang lebih tua darinya, dan ibunya adalah Umaymah bint Rabi'ah dari Banu Kinana {cite:ibn-hajar-isaba p.1938}.
+## Summary
+[[person/fatima-bint-qays|Fatima bint Qays]] ibn Khalid al-Qurashiyya al-Fihriyya, sister of al-Dahhak ibn Qays and elder than he; her mother Umayma bint Rabi'a of Banu Kinana {cite:ibn-hajar-isaba p. 1938}.
 
-## Migrasi dan Pernikahannya
-Abu Umar berkata: Dia termasuk di antara para emigran pertama, memiliki kecantikan dan kecerdasan. Dia bersama Abu Bakr ibn Hafs al-Makhzumi, yang menceraikannya, dan setelah itu, dia menikah dengan Usama ibn Zayd {cite:ibn-hajar-isaba p.1938}.
+## Her hijra and marriage
+Abu Umar said she was among the first emigrants, a woman of beauty and sense; she was under Abu Bakr ibn Hafs al-Makhzumi, who divorced her, and after him she married Usama ibn Zayd {cite:ibn-hajar-isaba p. 1938}.
 
-## Berita Tunjangan
-Ibn Hajar menyebutkan bahwa dia diberitahu tentang hal ini dalam Sahih ketika dia meminta tunjangan dari agen suaminya. Nabi berfirman: 'Dia melewati batas dengan um Sharik,' lalu berkata: 'Kepada putra um Maktum.' Ketika dia melamar, dia menyebutnya sebagai Usama ibn Zayd, yang merupakan cerita yang terkenal {cite:ibn-hajar-isaba p.1938}.
+## The maintenance affair
+Ibn Hajar notes her account in the Sahih: when she sought maintenance from her husband's agent, the Prophet said "observe your waiting-period at Umm Sharik's", then "at Ibn Umm Maktum's"; when she was sought he counselled her toward Usama ibn Zayd — a famous story {cite:ibn-hajar-isaba p. 1938}.
 
-## spionase
-Ia menceritakan kisah Jassasa secara panjang lebar dan hanya diceritakan secara eksklusif. Al-Shaabi menceritakannya dari dirinya ketika ia datang ke Kufa kepada saudaranya, yang merupakan pangeran {cite:ibn-hajar-isaba p.1938}.
+## The Jassasa
+She is the one who related the story of the Jassasa at length, alone with its long form; al-Sha'bi related it from her when she came to Kufa to her brother, its governor {cite:ibn-hajar-isaba p. 1938}.
 
-## Rumahnya dan Dewan Shura
-Abu Umar berkata: Di rumahnya, orang-orang Dewan Syura berkumpul saat Umar dibunuh. Dikatakan bahwa dia sepuluh tahun lebih tua dari Al-Dahhak {cite:ibn-hajar-isaba p.1938}.
+## Her house and the shura
+Abu Umar said: in her house the men of the shura gathered when Umar was killed. It is said she was ten years older than al-Dahhak {cite:ibn-hajar-isaba p. 1938}.
 
-## Kebingungan dengan pemilik lain
-Ibn Hajar memberikan biografi singkat tentang 'Fatimah bint Qays' lainnya, yang dikatakan sebagai putri Abu Hubaysh, dan bahwa nama Abu Hubaysh adalah Qays {cite:ibn-hajar-isaba p.1938}.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyatakan bahwa Fatimah bint Qays al-Fihriya adalah Fatimah bint Qays ibn Khalid al-Akbar ibn Wahb dan saudara perempuan al-Dahhak ibn Qays. Kartu tersebut menggambarkannya sebagai sahabat mulia yang menceritakan hadits dari Nabi, dan menyebutkan bahwa ia meninggal saat kekhalifahan Muawiyah {cite:islamenc 108/10233}.
+## Confusion with another namesake
+Ibn Hajar gives a short entry for another "Fatima bint Qays", said to be a daughter of Abu Hubaysh — Abu Hubaysh's name being Qays {cite:ibn-hajar-isaba p. 1938}.

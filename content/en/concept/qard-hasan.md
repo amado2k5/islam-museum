@@ -2,43 +2,42 @@
 id: concept/qard-hasan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/qard-hasan.md}
+translators: ["Claude (Haiku 5.5), draft translation"]
 ---
-## Ringkasan
-Al-Shaarawi, dalam kata-katanya dalam Al-Baqarah 245, menyajikan bahwa pengeluaran di jalan Allah adalah pinjaman bagi Allah. Ia percaya bahwa pinjaman yang baik berasal dari kekayaan yang sah, dan ganjarannya dikalikan oleh ukuran Allah, bukan oleh kita {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1040} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1041}.
+## Summary
+On al-Baqara 245, Sha'rawi holds that spending in God's cause is a loan to God. He takes a good loan to be one made from lawful money, and says its reward is multiplied by God's measure, not ours {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1040} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1041}.
 
-## Mengapa disebut pinjaman?
-Al-Shaarawi mengatakan bahwa dalam bahasa, 'pinjaman' berarti menggigit sesuatu dengan taring, dan Tuhan menyebut istilah 'pinjaman' karena Dia tahu betapa sulitnya mengambil uang dari diri sendiri. Pemberi pinjaman memberikan uangnya dengan harapan mengembalikannya, dan Tuhan bertanggung jawab atas pelunasan yang dikalikan {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1040}.
+## Why it is called a loan
+Sha'rawi says that the word for loan means biting off a piece with the teeth. God uses the word because He knows how hard it is for a person to part with wealth. The lender hands over money hoping for its return, and God undertakes to repay it many times over {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1040}.
 
-## Siapa yang meminjamkan
-Al-Shaarawi mengatakan bahwa siapa pun yang memberi seseorang yang membutuhkan seolah-olah ia telah meminjamkan kepada Tuhan, karena Tuhan adalah Yang memanggil setiap hamba ke keberadaan dan mengurus nafkahnya, dan menghabiskan dana dalam jihad adalah langsung untuk Tuhan karena Ia tidak memberi kepada siapa pun tetapi memberikan hutang publik {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1040}.
+## To whom the loan is made
+Sha'rawi says that giving to a needy person is in effect a loan to God, since God calls each servant into being and undertakes his provision. In spending for the cause, he says, the giver gives to God directly, not to a named person but to the general cause {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1040}.
 
-## Pinjaman berbunga baik dan amal
-Al-Shaarawi menyebutkan bahwa pinjaman yang baik berasal dari kekayaan yang sah, dan bahwa ucapan mereka: Saya berharap dia tidak berzinah maupun memberi amal, berlaku bagi wanita yang memberi amal dari kekayaan yang tidak sah. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1041}. Ia menyampaikan pernyataan bahwa imbalan atas pinjaman lebih besar daripada amal, karena amal diberikan sekaligus, sedangkan pinjaman melekat pada jiwa, sehingga perbuatan baik diulang dengan sabar, dan karena peminjam hanya membutuhkan {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1041}. Al-Shaarawi tidak mengaitkan pernyataan ini dengan pembicara tertentu.
+## The good loan and charity
+He says the good loan comes from lawful money, and cites the saying about a woman who gave in charity from unlawful earnings: would that she had neither sinned nor given {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1041}. He reports a view that the loan's reward is greater than charity's, because charity is given once and lost, while the loan keeps the self attached and each act of patience brings a good deed. He does not name who holds this view {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1041}.
 
-## Pengeluaran dari mata pencaharian
-Dalam 254 Al-Baqarah, Al-Shaarawi percaya bahwa pengeluaran adalah bagian dari penyediaan Tuhan, dan bahwa manusia bertindak dengan akal yang diciptakan oleh Allah dan anggota tubuh-Nya, dan bahwa materi diciptakan untuk Tuhan. Ia tidak memiliki apa yang ia belanjakan secara murni dan harus ingat bahwa kemiskinan mungkin menimpanya {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1083}. Ia membedakan antara komoditas, yang merupakan manfaat langsung darinya, dan harga, yang tidak langsung menguntungkan, dengan mengatakan bahwa emas tidak memuaskan yang kelaparan {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1084}. Kemudian ia menjelaskan bahwa pada Hari Kebangkitan, tidak akan ada penjualan, tidak ada kasih suci, dan tidak ada syafaat kecuali dengan izin Allah, jadi pengeluaran wajib sebelum itu. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1085}.
+## Spending from what God gave
+On al-Baqara 254 he holds that one spends from God's provision: the mind, the limbs and the material all belong to God, and the poor may one day be oneself {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1083}. He distinguishes goods used directly from the price, which is not used directly, and says gold does not feed the hungry {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1084}. He then says that on the Day there is no sale, no close friendship and no intercession except by God's leave, so spending must come before it {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1085}.
 
 ## Not yet checked
-Ini adalah bacaan Al-Shaarawi, dan ia tidak mengulas yurisprudensi atau interpretasi klasik mengenai makna pinjaman yang baik, maupun pendapat akademis, maupun pendapat lain selain Ahl al-Sunnah. Tidak ada yang dikaitkan dengan siapa pun selain Al-Qur'an.
+These are Sha'rawi's readings. The classical jurists' and exegetes' discussion of the good loan, the academic view and any non-Sunni view have not been checked, so none is attributed to them.
 
-## Meminjamkan kepada Tuhan dan uang itu telanjang
-Sheikh mengutip sebuah ayat tentang meminjamkan pinjaman yang baik kepada Tuhan, dan menyebutkan hadits di mana seorang malaikat memanggil setiap hari kepada yang membalas pengeluaran dan kepada yang mempertahankan kerugian. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:29:30}
-Sheikh mengatakan bahwa para cendekiawan menyebut dunia sebagai pinjaman yang dikembalikan seperti buku pinjaman, dan bahwa Tuhan meminjamkan kita umur panjang, kekayaan, dan kesehatan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:07:30}
-Dia mengatakan bahwa Tuhan memiliki kesehatan dan kekayaan manusia sebagai properti sementara, dan siapa pun yang benar-benar percaya pada kedaulatan Tuhan telah mengatakan demikian. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:12:30}
-Dia mengatakan bahwa uang dipinjam dan dikembalikan, dan dipertukarkan di antara manusia, dan siapa pun yang menghormati seseorang hanya karena uangnya tidak menghormatinya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:13:00}
+## Lending to God and wealth as a loan
+The Sheikh cites a verse on lending God a goodly loan, and mentions a hadith in which an angel calls each day for a return for the giver and loss for the one who withholds. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:29:30}
+He says that scholars called the world a loan to be returned, like a borrowed book, and that God lends us our lives, wealth and health. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:07:30}
+He says that God owns a person's health and wealth for a time, and that a person who truly believes in God's ownership says so. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:12:30}
+He says that wealth is lent and returned, that it passes between people, and that whoever respects a person only for his wealth does not respect him. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:13:00}
 
-## Pendapat Sheikh: Menjual ada di tangan Allah
-Sheikh mengutip sebuah ayat yang menyebutkan bahwa Tuhan membeli nyawa dan kekayaan para mukmin sebagai imbalan atas Surga, menggambarkan ini sebagai pertanyaan serius tentang kepemilikan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:13:00}
-Ia mengatakan bahwa penjualan membutuhkan dua pihak, dan ia bertanya-tanya bagaimana Tuhan bisa membeli apa yang telah Ia berikan, dan percaya bahwa hal ini membutuhkan klarifikasi. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:13:30}
+## The speaker's view: buying from God
+The Sheikh cites a verse stating that God bought from believers their selves and their wealth in exchange for paradise, and calls this a serious question of ownership. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:13:00}
+He says that a sale implies two sides, asks how God could buy back what He gave, and holds that this needs explanation. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:13:30}
 
-## Abu Dahdah
-Sang Sheikh menceritakan tanggapan Abu al-Dahdah ketika ayat yang berkaitan dengan pinjaman baik hati diungkapkan, menyebutkan bahwa ia memberikan amal di tamannya dan memindahkan keluarganya dari sana ⁦(needs_source: رواية القصة لم تُسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:15:30}
+## Abu al-Dahdah
+The Sheikh recounts Abu al-Dahdah's response when the verse on the good loan was revealed: he gave away his garden and moved his family out of it (needs_source: the account of the story is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:15:30}
 
-## tunjangan bulanan
-Sheikh menggambarkan tekadnya untuk mengalokasikan sejumlah uang bulanan kepada kerabat dan utang, kecil namun terkait. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:25:00}
-Dia memberikan contoh potongan seratus dari gaji dua ribu setiap bulan, dan mengatakan ini adalah keputusan yang tulus ⁦(needs_source: الأرقام في المثال لم تُسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:25:30}
+## A monthly sum
+The Sheikh describes a resolve to set aside a monthly sum for relatives and for debts, small but steady. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:25:00}
+He gives the example of setting aside a hundred from a salary of two thousand each month, and says this is a true resolve (needs_source: the figures in the example are not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:25:30}
 
-## Prinsip Perdagangan dan Pinjaman dengan Tuhan
-Sheikh berkata bahwa prinsip perdagangan dengan Tuhan adalah mencintai-Nya, lalu mencintai Nabi, lalu menunggu ganjaran-Nya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:37:30}
+## Principles of trade and lending with God
+The Sheikh says that the principle of trade with God is love for Him, then love for the Prophet, then waiting for His reward. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:37:30}

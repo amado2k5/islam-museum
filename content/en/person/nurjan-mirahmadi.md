@@ -2,22 +2,21 @@
 id: person/nurjan-mirahmadi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nurjan-mirahmadi.md}
+translators: []
 ---
-# Nurjan Mir Ahmadi
+# Nurjan Mirahmadi
 
 ## Summary
-Noorjan Mir Ahmadi adalah seorang guru Sufi yang tinggal di Vancouver, Kanada. Saluran YouTube-nya, The Muhammadan Way, menyiarkan sesi langsung mingguannya, dan deskripsi saluran tersebut disajikan sebagai saluran resmi. {cite:youtube-muhammadan-way} Biografi profesionalnya menyatakan bahwa ia telah menjadi pembimbing spiritual ordo Sufi Naqshbandi sejak tahun 1995 dan pendiri Association of Sufi Meditation Centres di Vancouver pada tahun 2007. {cite:nurmuhammad-nurjan-mirahmadi-resume}
+Nurjan Mirahmadi is a Naqshbandi Sufi teacher based in Vancouver, Canada. His YouTube channel, The Muhammadan Way, carries his weekly live discourses, and his own descriptions present it as his official channel. {cite:youtube-muhammadan-way} His resume records that he has served as a spiritual guide of the Naqshbandi Sufi Order since 1995 and founded the Sufi Meditation Centers Society in Vancouver in 2007. {cite:nurmuhammad-nurjan-mirahmadi-resume}
 
-## Karyanya
-Mir Ahmadi belajar administrasi bisnis di University of Southern California dan lulus pada tahun 1990, kemudian beralih ke studi agama dan pelayanan; biografinya menyebutkan studinya tentang Islam klasik dan Sufisme pada tahun 1995 di Haqqani Institute di Lufka, Siprus, serta lisensi tertulis dari Muhammad Nazem al-Haqqani, Muhammad Hisham Qabbani, dan Muhammad Adel al-Rabbani. {cite:nurmuhammad-nurjan-mirahmadi-resume} Ia mendirikan Naqshbandi Islamic Center di Vancouver dan Fatima Al-Zahra Charitable Society, membawakan program televisi mingguan Divine Love, serta memiliki buku seperti "A Timeless Reality" (2021) dan "Levels of the Heart" (2017). {cite:nurmuhammad-nurjan-mirahmadi-resume} {cite:shaykh-ai-nurjan-mirahmadi}
+## Work
+Mirahmadi studied business management at the University of Southern California, graduating in 1990, then turned to religious study and service; his resume lists classical Islam and Sufi studies in 1995 at the Haqqani Institute in Lefke, Cyprus, and written ijaza from Muhammad Nazim al-Haqqani, Muhammad Hisham Kabbani and Muhammad Adil ar-Rabbani. {cite:nurmuhammad-nurjan-mirahmadi-resume} He founded the Naqshbandi Islamic Center of Vancouver and the Fatima Zahra Helping Hand charity, hosts the weekly Divine Love television series, and has written books including A Timeless Reality (2021) and Levels of the Heart (2017). {cite:nurmuhammad-nurjan-mirahmadi-resume} {cite:shaykh-ai-nurjan-mirahmadi}
 
 ## Positions and faith
-Bagian ini sebaiknya dibaca sebagai presentasi tentang apa yang diberikan sumber, bukan sebagai penilaian dari museum.
+This section should be read as a presentation of what the sources give, not as a verdict of the museum.
 
-Afiliasi pribadi Sufi beliau didokumentasikan dalam dua sumber yang diterbitkan tentangnya: biografi profesional resminya menggambarkan beliau sebagai ulama Sufi yang diizinkan oleh para pemimpin Naqshbandi untuk mengajar, dengan lisensi tertulis dalam seri Naqshbandi, dan berkas terpisah dari tim Shaykh.ai yang mencatat bahwa beliau memperoleh izin untuk menyampaikan ajaran Sufi, mengajar ilmu Sufi, dan mengelola pusat Sufi penuh waktu di Vancouver; berdasarkan hal ini, beliau mencatat imannya sebagai Sufi. Tidak ada sumber yang aliran jurisprudensinya ditinjau yang disebutkan, maupun nilai sekolah yang dicatat. {cite:nurmuhammad-nurjan-mirahmadi-resume} {cite:shaykh-ai-nurjan-mirahmadi}
+His personal Sufi affiliation is attested by two published sources about him personally: his official resume describes him as a Sufi scholar authorised by Naqshbandi leaders to teach, with written ijaza in the Naqshbandi chain, and the Shaykh.ai team profile independently records that he received ijaza to impart Sufi teachings, teaches the Sufi sciences and operates a full-time Sufi centre in Vancouver; on that basis his faith is recorded as sufi. No source consulted names a legal school (madhhab) for him, so no school value is recorded. {cite:nurmuhammad-nurjan-mirahmadi-resume} {cite:shaykh-ai-nurjan-mirahmadi}
 
-## Referensi
-- Sumber-sumber yang didefinisikan di atas, terdaftar di `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel ini memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## References
+- The defined sources cited above, registered in `data/source/`.
+- Later translations and edits of this article need periodic review with clear update dates.

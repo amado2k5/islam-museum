@@ -2,34 +2,33 @@
 id: concept/sharh-al-sadr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/sharh-al-sadr.md}
+translators: []
 ---
-## Ringkasan
-Sheikh Omar Abdul Kafi membahas makna penjelasan dan perluasan peti, dimulai dengan menyatakan bahwa rahasia dan pintu masuk peti hanya diketahui oleh Penciptanya. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:01:30}
-Episode dibuka dengan mencatat bahwa tragedi di dunia Arab dan Islam menyempitkan hati, mengubah kekhawatiran kecil bagi sebagian orang menjadi depresi. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:00:30}
+## Summary
+Sheikh Omar Abdelkafy takes up the meaning of the expansion of the breast (sharh al-sadr) and its opening, beginning with the point that the secrets of the breast and its inner workings are known to its Creator alone. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:01:30}
+The episode opens with the observation that the calamities of the Arab and Muslim world narrow hearts, so that a small worry can turn into depression for some people. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:00:30}
 
-## Peti itu dijelaskan oleh tangan Penciptanya
-Sang Sheikh mengatakan bahwa orang yang mengetahui rahasia peti dan pintu masuknya adalah Sang Pencipta saja, dan hanya Penciptanya yang mengetahui rahasia Perangkat itu. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:01:30}
-Disebutkan bahwa Allah lebih dekat dengan manusia daripada apa pun yang dekat dengan mereka, mengutip ayat pertama Surah Al-Sharh: [[passage/quran-94-1|Bait pertama Surah Al-Sharh]]. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:01:30}
+## The breast is in its Creator's hand
+He says that whoever knows the secrets of the breast and its entrances is its Creator alone, just as only the maker knows the secrets of a machine. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:01:30}
+He says that God is nearer to a person than any relative, and cites the first verse of Surat al-Sharh: [[passage/quran-94-1|The first verse of Surat al-Sharh]]. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:01:30}
 
-## Dua jenis penjelasan tentang peti
-Sheikh memberikan contoh bahwa suasana hati suami dan istri berubah sesuai dengan kondisi finansial dan psikologis, kemudian ia membedakan antara penjelasan sensorik dan penjelasan spiritual tentang peti, dengan menyebutkan bahwa Allah telah memberikan sifat-Nya kepada Nabi-Nya sifat-sifat ini. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:10:00}
+## Two kinds of expansion
+He gives the example that the moods of husband and wife change with financial and emotional circumstances, then distinguishes the sensory expansion of the breast from the moral expansion, and says that God gave both specifically to His Prophet. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:10:00}
 
-## Kisah sayatan dada saat masa kecil
-Sang Sheikh menceritakan kejadian peti yang terbelah saat masa kecil Nabi, menyebutkan bahwa dua pria datang mengenakan pakaian putih, mengambil sesuatu dari hatinya, dan mencucinya dengan air dalam wadah. Ibunya melihat cahaya saat menggendongnya, dan luka itu tetap di dadanya. Narator cerita tersebut tidak disebutkan dalam rekaman. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:12:30}
-Sheikh mengutip dokter utama dalam konferensi jantung yang mengatakan bahwa intervensi bedah dapat menurunkan kadar darah di beberapa bagian tubuh, menyebabkan seseorang menjadi pucat, mengaitkan hal ini dengan cerita tersebut, tanpa menyebutkan sumber pernyataan tersebut ⁦(needs_source: التفسير الطبي منسوب إلى طبيب لم يُسمَّ في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:14:30}
+## The opening of the breast in childhood
+He recounts the event of the opening of the breast in the Prophet's childhood: two men in white garments came, took something from his heart and washed it in water in a vessel; his mother saw a light at her conception; and the mark of the wound remained on his chest. He does not name the narrator of the account in the recording. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:12:30}
+He reports a remark, from a chief physician at a heart conference, that a surgical intervention may lower the blood in some parts of the body and pale a person's complexion. He links this to the story without identifying the source of the statement (needs_source: the medical explanation is attributed to a physician not named in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:14:30}
 
-## Peti sempit dan membawa undangan
-Seorang pendengar bertanya apakah dada Nabi adalah alasan utama untuk menahan undangan itu, yang dijawab Sheikh bahwa hati yang sempit mengencangkan keluarga dan kerabat, dan bahwa seseorang hanya bisa melihat sesuatu melalui lubang jarum. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:42:00}
+## A narrow breast and the burden of the call
+A listener asked whether the expansion of the Prophet's breast was the main reason he bore the call. The Sheikh answers that a narrow breast becomes tight with family and relatives, and that such a person sees matters only through the eye of a needle. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:42:00}
 
-## Pendapat Sheikh: Kapasitas dada dengan cairan halus
-Sheikh berkata bahwa Nabi adalah manusia yang tidak kebal dari kesalahan, dan bahwa pikiran terbuka membutuhkan kesabaran terhadap penanya yang berulang kali bertanya, dan bahwa Allah marah kepada mereka yang tidak bertanya kepada-Nya. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:04:00}
-Buku ini menuntut adanya iman baik kepada Tuhan dan menghadapi amarah dengan mimpi, serta menganggap keberhasilan dalam pengendalian diri sebagai salah satu pencapaian terbesar. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:04:00}
+## The speaker's view: breadth of heart toward the questioner
+He says that the Prophet was a human being, not preserved from error, that breadth of heart calls for patience with a questioner who repeats his question, and that God is displeased with one who does not ask. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:04:00}
+He calls for good opinion of God and for meeting anger with forbearance, and counts success in self-control among the greatest successes. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:04:00}
 
 :::perspectives
-- **Ahl al-Sunnah: Belum disebutkan sumbernya**: Belum diatribusikan.
-- **Pandangan pembicara (Omar Abdelkafy)**: Sheikh mengaitkan kisah sayatan dada dengan penjelasan medis yang ia kutip dari seorang dokter tanpa nama {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:14:30} ⁦(needs_source: التفسير الطبي غير مسنود إلى مصدر في التسجيل)⁩.
-- **Pandangan akademik: belum ditentukan**: لم يُنسب بعد.
-- **Tampilan lain: belum ditentukan sumber**: لم يُنسب بعد.
+- **Sunni view: not yet sourced**: not yet sourced.
+- **speaker's view (Omar Abdelkafy)**: He links the story of the opening of the breast to a medical reading that he attributes to a physician without naming him {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep11 00:14:30} (needs_source: the medical reading is not tied to a source in the recording).
+- **academic view: not yet sourced**: not yet sourced.
+- **other view: not yet sourced**: not yet sourced.
 :::

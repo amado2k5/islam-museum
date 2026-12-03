@@ -2,11 +2,10 @@
 id: group/banu-yafur
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-yafur.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Al-Yafour adalah sebuah keluarga Yaman yang menyebut nama dalam novel-novel buku tersebut [[person/al-hadi-yahya-al-rassi|Al-Hadi]] Di [[place/sanaa|Sana'a]] Dan Shibam. Abu Al-Atahiya meminta Al-Hadi untuk memenjarakan Al-Yafour dan Al-Turaif; keduanya setuju dan Al-Hadi memerintahkan penahanan mereka. {cite:sira-hadi-ila-al-haqq p.18}
+Al Ya'fur are a Yemeni family named in the book's accounts of [[person/al-hadi-yahya-al-rassi|al-Hadi]] at [[place/sanaa|Sana'a]] and Shibam. Abu al-Atahiya asked al-Hadi to imprison Al Ya'fur and Al Tarif; the two agreed on it and al-Hadi ordered them held. {cite:sira-hadi-ila-al-haqq p.18}
 
-## Dalam perang melawan Hadi
-Seorang pria dari garis keturunan Abu al-Khair ibn Yafur meninggalkan Shepam dan bergabung dengan yang lain dalam aliansi melawan al-Hadi. {cite:sira-hadi-ila-al-haqq p.18} {cite:sira-hadi-ila-al-haqq p.19} Kemudian perang pecah antara Al-Hadi, Al-Yayfur, dan Al-Turaif setelah ia memasuki Sana'a pada Rajab tahun 288 H. Uthman ibn Ahmad ibn Yafuri dan As'ad ibn Abi Yafuri mengambil alih, dan As'a menetap di Shibam, sementara Abdul Hakim ibn Ahmad ibn Yafuri berada di Sana'a. {cite:sira-hadi-ila-al-haqq p.20} lihat [[group/banu-tarif]].
+## In the war against al-Hadi
+A man of the line of Abu al-Khayr ibn Ya'fur left Shibam and joined others in an alliance against al-Hadi. {cite:sira-hadi-ila-al-haqq p.18} {cite:sira-hadi-ila-al-haqq p.19} War then flared between al-Hadi and Al Ya'fur and Al Tarif after he entered Sana'a in Rajab 288 AH; Uthman ibn Ahmad ibn Ya'fur and As'ad ibn Abi Ya'fur took charge, As'ad staying at Shibam, and Abd al-Hakim ibn Ahmad ibn Ya'fur was in Sana'a. {cite:sira-hadi-ila-al-haqq p.20} See [[group/banu-tarif]].

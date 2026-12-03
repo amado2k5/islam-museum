@@ -2,19 +2,18 @@
 id: event/al-mubarak-canal
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-mubarak-canal.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhouri menyebutkan bahwa [[person/khalid-ibn-abdallah-al-qasri|Khalid bin Abdullah Al-Qasr]] Penggalian parit [[place/nahr-al-mubarak|taman]], lalu dia ingin membangun jembatan di atas Tigdala. {cite:futuh-buldan-maarif-1407 p. 408-409}
+al-Baladhuri reports that [[person/khalid-ibn-abdallah-al-qasri|Khalid ibn Abd Allah al-Qasri]] dug the canal of [[place/nahr-al-mubarak|al-Mubarak]], and then wished to build a bridge over the Tigris. {cite:futuh-buldan-maarif-1407 p. 408-409}
 
-## Saluran
-[[person/farazdaq|Al-Farazdaq]] Ia memuji kanal dalam puisinya, mengatakan bahwa Mubarak seperti namanya dan bahwa ia menyiram tanah kegelapan dengan itu. Novel ini mengutip bait-baitnya. {cite:futuh-buldan-maarif-1407 p. 408-409}
+## The canal
+[[person/farazdaq|al-Farazdaq]] praised the canal in his poetry, saying that al-Mubarak was like its name, and that with it he watered the land of al-Sawad. The account quotes his verses. {cite:futuh-buldan-maarif-1407 p. 408-409}
 
-## Jembatan
-Khaled menulis kepada [[person/hisham-ibn-abd-al-malik|Hisham bin Abd al-Malik]] Meminta izin untuk membangun jembatan di atas Sungai Tigris. Hisham menulis bahwa jika itu memungkinkan, orang Persia akan melakukannya terlebih dahulu. Khalid menekan permintaan itu, dan Hisham menulis bahwa jika dia yakin jembatan itu sudah selesai, dia harus membangunnya. {cite:futuh-buldan-maarif-1407 p. 408-409}
+## The bridge
+Khalid wrote to [[person/hisham-ibn-abd-al-malik|Hisham ibn Abd al-Malik]] asking permission to build a bridge over the Tigris. Hisham wrote that if it were possible, the Persians would have done it first. Khalid pressed the request, and Hisham wrote that if he was certain it would be completed, he should build it. {cite:futuh-buldan-maarif-1407 p. 408-409}
 
-Khalid membangunnya dan menghabiskan banyak uang untuk itu, tapi segera memutus air yang berguna. Hisham memaksanya mengembalikan uang yang telah dia keluarkan. {cite:futuh-buldan-maarif-1407 p. 408-409}
+Khalid built it and spent heavily on it, but before long the water cut it. Hisham made him repay what he had spent on it. {cite:futuh-buldan-maarif-1407 p. 408-409}
 
 ## Notes
-Data tidak memberikan tanggal peristiwa; Anda memerlukan sumber tambahan.
+The data gives no date for the event; it needs an additional source.

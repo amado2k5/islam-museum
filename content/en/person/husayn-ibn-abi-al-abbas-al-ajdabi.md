@@ -2,9 +2,8 @@
 id: person/husayn-ibn-abi-al-abbas-al-ajdabi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/husayn-ibn-abi-al-abbas-al-ajdabi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Husayn ibn Abi al-Abbas Abdullah ibn Abd al-Rahman al-Ajdabi, Abu Abdullah. Seorang ahli hukum Maliki, pembaca Al-Qur'an, dan ulama hadis dari Kairouan, berasal dari Ajdabiyyah di Libya. Ia belajar di bawah bimbingan ulama terkemuka dari aliran Kairouan. Ia meninggal pada tahun 432 H (1040 M). {cite:mawsuat-a3lam-ulama-adaba p.289-291}
+## Overview
+Husayn ibn Abi al-Abbas Abd Allah ibn Abd al-Rahman al-Ajdabi, Abu Abd Allah. A Maliki jurist, reader of the Qur'an and transmitter of hadith from Kairouan, whose origin was in Ajdabiya in Libya. He took from the leading figures of the Kairouan school. He died in 432 AH (1040 CE). {cite:mawsuat-a3lam-ulama-adaba p.289-291}

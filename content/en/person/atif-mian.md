@@ -2,26 +2,25 @@
 id: person/atif-mian
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/atif-mian.md}
+translators: []
 ---
-## Ringkasan
-Atef Rehman adalah seorang ekonom Pakistan-Amerika, lahir pada 28 Juni 1975, memegang jabatan John H. LaPorte Jr. Chair (Angkatan 1967) adalah profesor ekonomi, kebijakan publik, dan keuangan di Universitas Princeton, serta memimpin Jules-Rabinovich Center for Public Policy and Finance di Princeton School of Public and International Affairs. Penelitiannya mempelajari hubungan antara keuangan dan makroekonomi. Pada tahun 2014, International Monetary Fund memilihnya di antara dua puluh lima ekonom muda yang diperkirakan dapat membentuk pemikiran ekonomi global, dan ia menerima beasiswa Guggenheim serta terpilih sebagai fellow Econometric Society pada tahun 2021. {cite:wikipedia-atif-mian-en} {cite:wikidata-atif-mian}
+## Summary
+Atif Rehman Mian is a Pakistani-American economist, born on 28 June 1975, who serves as the John H. Laporte Jr. Class of 1967 Professor of Economics, Public Policy and Finance at Princeton University and as director of the Julis-Rabinowitz Center for Public Policy and Finance at the Princeton School of Public and International Affairs. His work studies the connections between finance and the macroeconomy. The International Monetary Fund named him in 2014 among twenty-five young economists expected to shape global economic thinking, and he received a Guggenheim Fellowship and was elected a Fellow of the Econometric Society in 2021. {cite:wikipedia-atif-mian-en} {cite:wikidata-atif-mian}
 
-Pada September 2018, Perdana Menteri Pakistan Imran Khan menunjuk Mian — yang dalam artikel tersebut disebut sebagai "Muslim Ahmadi" — ke dalam Dewan Penasihat Ekonomi Pakistan. Kelompok oposisi yang mewakili minoritas agama dalam pemerintahan melancarkan kampanye menentang pengangkatan tersebut dan memintanya mengundurkan diri setelah seminggu. Dua anggota lain, Asim Ijaz Khawaja dan Imran Rasool, mengundurkan diri dari dewan sebagai bentuk protes, dan ekonom di seluruh dunia mengutuk pemecatannya dalam surat terbuka yang ditandatangani oleh ekonom terkemuka dan peraih Nobel, dan keputusan itu juga dikritik oleh The Economist dan Financial Times. {cite:wikipedia-atif-mian-en} {cite:wikipedia-atif-mian-ur}
+In September 2018 Prime Minister Imran Khan appointed Mian — described in the article's text as "an Ahmadi Muslim" — to Pakistan's Economic Advisory Council. Groups opposed to government representation for religious minorities campaigned against the appointment, and he was asked to resign a week later. Two fellow members, Asim Ijaz Khwaja and Imran Rasul, resigned from the council in protest, and the removal drew condemnation from economists worldwide, including an open letter signed by leading economists and Nobel laureates; The Economist and the Financial Times also criticised the decision. {cite:wikipedia-atif-mian-en} {cite:wikipedia-atif-mian-ur}
 
-## Kehidupan Awal dan Pendidikan
-Mian lahir di Pakistan dari orang tua Ahmadi yang bekerja sebagai dokter pemerintah, dan ia tumbuh serta menerima sebagian besar pendidikan awalnya di Pakistan. Pada usia tujuh belas tahun, ia menerima beasiswa untuk belajar di Massachusetts Institute of Technology, di mana ia mulai belajar teknik lalu melanjutkan ke matematika dan ilmu komputer sebelum akhirnya memilih ekonomi. Ia menyelesaikan gelar sarjananya pada tahun 1996, sempat mendaftar di Princeton, lalu kembali ke institut tersebut untuk meraih gelar PhD pada tahun 2001 dengan tesis tentang perbankan dan tata kelola. {cite:wikipedia-atif-mian-en}
+## Early life and education
+Mian was born in Pakistan to Ahmadi parents who were government physicians, and he grew up and received most of his early education in Pakistan. At seventeen he won a scholarship to the Massachusetts Institute of Technology, where he began in engineering and shifted to mathematics and computer science before turning to economics. He completed his undergraduate degree in 1996, briefly attended Princeton, and returned to MIT to earn his PhD in 2001 with a dissertation on banking and governance. {cite:wikipedia-atif-mian-en}
 
 ## Career
-Sebelum Princeton, Mian belajar di Booth School of Business di University of Chicago dan University of California, Berkeley. Karyanya mengeksplorasi bagaimana keuangan dan utang membentuk ekonomi riil, dan ia adalah salah satu suara terkemuka tentang peran utang rumah tangga dalam resesi. {cite:wikipedia-atif-mian-en}
+Before Princeton, Mian taught at the University of Chicago's Booth School of Business and at the University of California, Berkeley. His research examines how finance and debt shape the real economy, and he is a leading voice on the role of household debt in recessions. {cite:wikipedia-atif-mian-en}
 
-## Karya-karyanya
-Ia menulis bersama Amir Sofi buku House of Debt (University of Chicago Press, 2014), yang berargumen bahwa Resesi Besar disebabkan oleh utang rumah tangga, bukan gagal bayar bank seperti yang didiagnosis oleh pemerintahan Bush dan Obama. Buku ini masuk daftar pendek Financial Times Business Writers of the Year Award dan memenangkan Gordon J. Ling Award dari University of Chicago Press. {cite:wikipedia-atif-mian-en}
+## Writing
+With Amir Sufi he wrote House of Debt (University of Chicago Press, 2014), which argued that the Great Recession was caused by household debt rather than by failing banks, as the Bush and Obama administrations had diagnosed. The book was shortlisted for the Financial Times Business Book of the Year and won the Gordon J. Laing Prize of the University of Chicago Press. {cite:wikipedia-atif-mian-en}
 
-## Kehidupan pribadi
-Mian menikah sekitar tahun 1999 dengan istrinya, Aisha, yang telah ia kenal sejak kecil, dan mereka memiliki tiga anak. {cite:wikipedia-atif-mian-en}
+## Personal life
+Mian married his wife Ayesha, whom he had known since childhood, around 1999; they have three children. {cite:wikipedia-atif-mian-en}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

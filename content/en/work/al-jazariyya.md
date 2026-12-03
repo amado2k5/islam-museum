@@ -2,19 +2,18 @@
 id: work/al-jazariyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-jazariyya.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
-## Ringkasan
-Buku Al-Muqaddimah al-Jazariyya fi al-Tajweed karya Shams al-Din ibn al-Jazari (meninggal 833 H) — sekitar seratus tujuh baris rajaz yang disebut 'Al-Muqaddah'; buku ini mengumpulkan poin pengucapan dan atribut huruf, aturan pembacaan, dan ortografi, teks standar para ahli Tajweed. {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+## Summary
+Al-Muqaddima al-Jazariyya in tajwid by Shams al-Din Ibn al-Jazari (d. 833 AH) — about a hundred and seven rajaz lines, called 'al-Muwqidda'; it gathers the articulation points and qualities of the letters, the recitation rulings and the rasm, the standard text for the masters of tajwid {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## Penulis
-Penulis: Ibn al-Jazari, maestro pembaca pada zamannya dan penulis publikasi dalam sepuluh pembacaan.
+## The author
+المؤلف: ابن الجزري شيخ القراء في عصره وصاحب النشر في القراءات العشر.
 
-## Komentar dan Pengajaran
-Buku ini memiliki banyak komentar, termasuk komentar Al-Jazari sendiri, komentar Zakariya Al-Ansari, dan komentar Sheikh Abdul Fattah Al-Qadi. {cite:al-mutun-al-ilmiyya-azhar}.
+## Commentaries and teaching
+عليها شروح كثيرة منها شرح الجزري نفسه وشرح زكريا الأنصاري وشرح الشيخ عبد الفتاح القاضي {cite:al-mutun-al-ilmiyya-azhar}.
 
-## Untuk pengunjung muda
-Tukang daging adalah puisi Tajawi terpenting yang dihafal oleh para ahli setelah salam Atfal.
+## For younger visitors
+Al-Jazariyya is the major tajwid poem specialists memorise after Tuhfat al-Atfal.
 

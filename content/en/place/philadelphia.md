@@ -1,12 +1,12 @@
 ---
 id: place/philadelphia
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/philadelphia.md}
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/place/philadelphia.md}
 ---
-## Ringkasan
-Menurut katalog Institut Arkeologi Jerman, Philadelphia adalah daerah yang padat penduduk di negara bagian Pennsylvania, Amerika Serikat. {cite:idai-gazetteer 2092977}
+## Abstract
+According to the catalog of the German Archaeological Institute, Philadelphia is a populated area in the state of Pennsylvania, United States. {cite:idai-gazetteer 2092977}
 
 ## In the iDAI.gazetteer
-Katalog Institut Arkeologi Jerman mencantumkan area ini dengan nama pilihannya, "Philadelphia," dengan nomor 2092977; wilayah ini diklasifikasikan sebagai area pemukiman, dan asal tertingginya dalam rantai ini adalah unit administratif yang disebut "Pennsylvania (negara bagian)." Di antara nama-nama yang tercatat adalah "Philadelphia" dalam bahasa Inggris, "Philadelphia" dalam bahasa Italia, dan "Филадельфия" dalam bahasa Rusia. Situs ini terkait dengan nomor 4560349 di Gomez. {cite:idai-gazetteer 2092977}
+The catalog of the German Archaeological Institute lists this area under its preferred name "Philadelphia" under the number 2092977; this area is classified as a settlement area, and its highest origin in the series is the administrative unit called "Pennsylvania (State)." Among the names it records are "Philly" in English, "Philadelphia" in Italian, and "Филадельфия" in Russian. The location is linked to the 4560349 number in Geumiz. {cite:idai-gazetteer 2092977}

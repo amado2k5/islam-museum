@@ -2,16 +2,15 @@
 id: group/banu-hilal
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-hilal.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Banu Hilal ibn Amir ibn Sa'da'. Ibn Khaldun menganggap mereka sebagai salah satu kelompok suku Arab terbesar dalam Islam. {cite:tarikh-ibn-khaldun-ibar}
+Banu Hilal ibn Amir ibn Sa'sa'a. Ibn Khaldun counts them among the greatest Arab tribal groups in Islam. {cite:tarikh-ibn-khaldun-ibar}
 
-## Gerakan mereka
-Pada masa pra-Islam, mereka berada di Najd. Kemudian mereka pindah ke Mesir selama Perang Krimea. Wazir Paris, pada masa kekhalifahan Fatimiyah al-Mustansir, mengirim mereka untuk menyeberang melawan al-Mu'izz ibn Badis, dan mereka merebut pinggiran Afrika. Ibn Hazm, seperti yang disebutkan Ibn Khaldun, mengatakan mereka merusak wilayah itu. {cite:tarikh-ibn-khaldun-ibar}
+## Their movement
+In the pre-Islamic period they were in Najd. Then they moved to Egypt during the wars of the Qaramita. The minister al-Barizi, in the caliphate of al-Mustansir the Fatimid, sent them across to fight al-Mu'izz ibn Badis, and they took the outskirts of Ifriqiya. Ibn Hazm, as Ibn Khaldun reports, said that they corrupted it. {cite:tarikh-ibn-khaldun-ibar}
 
-Kemudian putra-putra Sulaym bersaing dengan mereka dan bergerak ke barat, antara Puna dan Konstantinus ke Samudra Atlantik. {cite:tarikh-ibn-khaldun-ibar}
+Then Banu Sulaym competed with them, and they moved west, between Bona and Constantine to the Atlantic. {cite:tarikh-ibn-khaldun-ibar}
 
-## Silsilah
-Hilal memiliki lima putra: Shu'bah, Nashira, Naheek, Abd Manaf, dan Abdullah. Suku mereka berasal dari Atbaj, Riyah, Zughbah, dan Qari. {cite:tarikh-ibn-khaldun-ibar}
+## Lineages
+Hilal had five sons: Shu'ba, Nashira, Nuhayk, Abd Manaf and Abd Allah. Their tribes go back to Athbaj, Riyah, Zughba and Qari'. {cite:tarikh-ibn-khaldun-ibar}

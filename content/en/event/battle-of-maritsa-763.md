@@ -2,10 +2,9 @@
 id: event/battle-of-maritsa-763
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/battle-of-maritsa-763.md}
+translators: []
 ---
-## Ringkasan
-Pertempuran Sungai Maritsa (Sirmen) selama masa pemerintahan Sultan Murad I. Al-Salabi menyebutkan bahwa raja-raja Balkan—Serbia, Bulgaria, Bosniak, dan lainnya—bersekutu melawan Kekaisaran Ottoman dan mengumpulkan pasukan besar sekitar seratus ribu pejuang yang maju hingga Sungai Maritsa dekat Edirne. Komandan Ottoman Lailah Shahin menyerang mereka pada malam hari sebelum fajar ketika jumlahnya sedikit, memusnahkan orang Kristen sepenuhnya, dan banyak dari mereka tenggelam di sungai {cite:dawlat-uthmaniyya-salabi p. 58-59}.
+## Summary
+The battle of the Maritsa river (Sırpsındığı) in Murad I's reign — al-Sallabi describes a coalition of Balkan kings, Serbs, Bulgarians, Bosnians and others, mustering near a hundred thousand on the river by Edirne, when Lala Şahin's small Ottoman force struck the camp in the dark before dawn and destroyed it, the fleeing soldiery drowning in the river {cite:dawlat-uthmaniyya-salabi p. 58-59}.
 
-Kemenangan ini membuka jalur Balkan bagi Ottoman, dan buku tersebut menyebutkan bahwa berita sampai ke Kairo, di mana umat Muslim mengadakan perayaan selama tujuh hari {cite:dawlat-uthmaniyya-salabi p. 59}.
+The victory opened the Balkans to the Ottomans; the book says its news reaching Cairo was met with seven days of public celebration {cite:dawlat-uthmaniyya-salabi p. 59}.

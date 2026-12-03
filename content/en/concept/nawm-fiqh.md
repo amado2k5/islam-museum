@@ -2,46 +2,45 @@
 id: concept/nawm-fiqh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/nawm-fiqh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Tidur awalnya berarti ketenangan dan ketenangan, yaitu relaksasi saraf otak akibat uap yang naik dari perut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16667} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16668}
+## Summary
+Nawm in the lexical sense is calm and stillness; technically it is the relaxing of the brain's nerves through vapours that rise from the stomach. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16667} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16668}
 
-## Perbedaan antara itu dengan mengantuk, sunnah, dan pingsan
-Mengantuk adalah awal tidur, Sunnah adalah keadaan hangat kuku yang tidak menyebabkan kehilangan akal, dan pingsan adalah hilangnya sensasi dan gerakan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16668}
+## Sleep, drowsiness, stupor and fainting
+Nu'as is the first stage of sleep, sina a drowsiness that does not remove reason, and fainting the loss of sensation and movement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16668}
 
-## Penghakimannya
-Tidur awalnya diperbolehkan, dan dapat menjadi wajib jika memang wajib. Disarankan jika seseorang tidur saat salat atau bacaan, dan dilarang jika tidur setelah waktu doa dimulai dan berlangsung lebih lama. Tidur tidak disukai dalam beberapa kasus, termasuk tidur setelah salat Asar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16668} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16669}
+## Its rulings
+Sleep is permitted in itself; it may be obligatory when a duty depends on it, recommended when one dozes in prayer or recitation, forbidden when one sleeps through the prayer time, and disliked in some cases, such as sleeping after the afternoon prayer. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16668} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16669}
 
-## Itu tidak membosankan sebelum tidur dan saat bangun
-Disarankan untuk mematikan lampu saat tidur, meletakkan pembawa air di atas air, menutup pintu, dan meletakkan tangan kanan di bawah pipi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16670}
-Setelah bangun, bacakan kenangan yang ditentukan dan cuci tangan tiga kali sebelum dimasukkan ke dalam wadah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16671}
+## Recommended conduct before sleep and on waking
+Before sleep one is recommended to put out the lamps, close the water-skin and the door, and lay the right hand under the cheek. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16670}
+On waking one is recommended to recite the prescribed formulas and to wash the hands three times before putting them into a vessel. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16671}
 
-## Tidur dan Wudhu
-Tidur secara umum membatalkan wudhu menurut mayoritas ulama, dan mayoritas mengutip hadits 'mata dan pembengkakan mata.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16672}
+## Sleep and ablution
+Sleep breaks the ablution in general, according to the majority, relying on the saying 'the eyes are the binding of the buttocks'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16672}
 
-## Kata-kata dan Tindakan Sang Tidur
-Pernyataan orang yang sedang tidur mengenai tindakannya tidak bersifat kosong; Ihram mereka tidak ditetapkan, perceraian mereka tidak sah, dan pengakuannya tidak diterima. Ia mengecualikan apa yang tidak memerlukan niat, seperti berdiri di Arafat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16673} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16674}
+## The sleeper's acts
+The sleeper's words in legal acts are void: his consecration, divorce and admission do not take effect, except for what needs no intention, such as standing at Arafat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16673} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16674}
 
-## Kejahatan berat dan penghancuran properti
-Tindakan sleeper dalam kejahatan dianggap sebagai kesalahan; uang darah harus dibayar atas 'aqila dan nebus pada sleeper. Dalam kasus kerusakan properti, sleeper bertanggung jawab seperti yang terjaga. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16675} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16676}
+## Injury and destruction of property
+An injury by a sleeper is treated as an error: the diya falls on his kin and expiation on him; in destruction of property he is liable like one who is awake. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16675} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16676}
 
-## Tidur dalam Pelajaran Sheikh Omar Abdelkafi (Episode Satu, Dua, Sembilan, dan Sepuluh)
-Sheikh menganggap tidur sebagai berkah dan mengatakan bahwa pemborosan-pemborosan dalam hal-hal yang diperbolehkan merugikan seseorang, dan ia memperingatkan agar tidak berlebihan dalam agama (pendapatnya). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:40:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:41:00} Dia mengatakan bahwa jika seseorang tidur saat berdoa, dia harus tidur sampai tidur hilang, karena dia mungkin berdoa untuk dirinya sendiri tanpa menyadarinya. (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 01:09:00}
-Disebutkan bahwa tidur sebelum tengah malam lebih bermanfaat daripada tidur setelahnya, dan hal ini dikaitkan dengan para sarjana tanpa verifikasi (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 01:10:00} Perlu dicatat bahwa tidur terkait dengan hormon pertumbuhan, sebuah klaim yang belum terbukti (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 01:10:30} Dia mendorong tidur lebih awal dan percaya bahwa begadang bisa merusak kesehatan (pendapatnya). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:48:30}
+## Sleep in Sheikh Omar Abdelkafy's lessons (episodes 1, 2, 9 and 10)
+The Sheikh counts sleep among the blessings, says excess in permissible things harms a person, and warns against exaggeration in religion (his view). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:40:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:41:00} He says that if a person dozes in prayer he should sleep until the drowsiness passes, since he may curse himself without noticing (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 01:09:00}
+He says that sleep before midnight is more beneficial than sleep after it, attributing this to scholars without verification (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 01:10:00} He says sleep is linked to growth hormone, a claim that could not be checked (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 01:10:30} He urges early sleep, holding that staying up late wastes health (his view). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:48:30}
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 2)
-Sheikh menjelaskan bahwa tidur adalah tidur, yang berarti ketenangan, kesehatan, dan pembaruan energi, dan malam itu adalah pakaian [[passage/quran-78-9|Al-Naba 9]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:36:00}. Dia mengatakan bahwa dokter tahu bahwa malam terpanjang adalah malam pasien yang khawatir [[passage/quran-78-10|Berita 10]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:36:00}. Malam dianggap sebagai pakaian, dan tidur adalah berkah. Diketahui bahwa siang hari belum memanggil kehidupan [[passage/quran-78-11|Al-Naba 11]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:49:00}. Dan dia berkata bahwa hidup berkaitan dengan akhirat, ketaatan, produksi, dan kebaikan. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:49:00}.
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 2)
+The Sheikh explains that sleep is rest, meaning calm, health and renewed energy, and that the night is a garment [[passage/quran-78-9|An-Naba 9]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:36:00}. He says doctors know that the longest night is that of the sick and worried person [[passage/quran-78-10|An-Naba 10]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:36:00}. He counts the night as a garment and sleep as a blessing, and notes that the day was not called life [[passage/quran-78-11|An-Naba 11]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:49:00}. He says that life belongs to the hereafter, to acts of obedience, to production and to good works {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:49:00}.
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 8)
-Sheikh mengatakan bahwa jiwa yang tidur beristirahat dari tubuh, dan bagian itu naik ke pertemuan tertinggi [[passage/quran-39-42|Al-Zumor 42]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:28:00}. Disebutkan bahwa tubuh berbalik ke kiri dan kanan dan menelan air liur untuk melanjutkan hidup saat tidur {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:28:00}.
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 8)
+The Sheikh says that in sleep the soul rests from the body, and that a part of it rises to the highest assembly [[passage/quran-39-42|Az-Zumar 42]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:28:00}. He notes that the body turns right and left and swallows saliva so that life continues during sleep {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:28:00}.
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 9)
-Sheikh berkata bahwa tidur adalah kematian yang lebih kecil {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:11:30}. Disebutkan bahwa orang mungkin tidur berdampingan, masing-masing melihat apa yang tidak dilihat oleh yang lain; seorang istri mungkin memiliki penglihatan indah saat suaminya tidur tanpa ingatan atau wudhu untuk melihat orang lain {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:12:00}.
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 9)
+The Sheikh says that sleep is the lesser death {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:11:30}. He notes that people may sleep side by side and each see what the other does not: a wife may see a lovely dream while her husband, asleep without remembrance of God or ablution, sees something else {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:12:00}.
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 10)
-Sheikh menjelaskan bahwa 'Al-Sahira' adalah nama untuk tempat di mana tidak ada tidur, dan tidur hanya ada di dunia ini. [[passage/quran-79-14|Al-Nazi'at 14]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:13:00}. Ia percaya bahwa tidur panjang dan singkat diukur dari kelimpahan dan kelangkaan dosa {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:13:00}. Ia mengatakan bahwa siapa pun yang tidur banyak harus tahu bahwa dosanya banyak, dan ia percaya bahwa orang-orang di Surga tidak tidur karena mereka tidak memiliki dosa {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:13:30}. Dia mengatakan bahwa tidur terkait dengan perhatian {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:13:30}.
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 10)
+The Sheikh explains that the Sahira is the name of the place in which there is no sleep, and that sleep belongs to this world [[passage/quran-79-14|An-Nazi'at 14]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:13:00}. He holds that long and short sleep are measured by the abundance and fewness of sins {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:13:00}. He says that whoever sleeps a great deal should know his sins are many, and holds that the people of Paradise do not sleep because they have no sins {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:13:30}. He says that sleep is tied to one's concern {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:13:30}.
 
-## Dalam seri "Peradaban Nabi" karya Zaghloul Al-Najjar
-dia menjelaskan [[person/zaghloul-el-naggar|Zaghloul Al-Najjar]] dalam [[work/el-hadara-el-nabaouia|Peradaban Nabi]] Apa yang diceritakan para Sahabat adalah bahwa Nabi tidak suka tidur sebelum Isha dan berbicara setelahnya kecuali karena kebutuhan, seperti pasukan yang keluar atau tamu datang, dan dia menganggap itu sesuai dengan sifat alami siang dan malam. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep14 00:02:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep14 00:02:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep14 00:09:00} Ia mengatakan bahwa kelenjar pineal mengeluarkan melatonin di malam hari dan pada dini hari, dan bahwa sel cross-fertilitas optik berhenti mengeluarkan melatonin saat cahaya mengenai retina, sehingga waktu tidur terbaiknya adalah dari setelah makan malam hingga fajar. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep14 00:04:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep14 00:05:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep14 00:08:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep14 00:09:30}
+## In Zaghloul El-Naggar's series 'al-Hadara al-Nabawiyya'
+In [[work/el-hadara-el-nabaouia|al-Hadara al-Nabawiyya]], [[person/zaghloul-el-naggar|Zaghloul El-Naggar]] explains the Companions' report that the Prophet disliked sleeping before isha and talking after it except for a need, such as an army setting out or a guest arriving, and sees in it agreement with the natural order of night and day. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep14 00:02:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep14 00:02:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep14 00:09:00} He says the pineal gland secretes melatonin in the dark and in the first hours of the night, and that cells of the optic chiasm stop its secretion when light falls on the retina, so that for him the best hours of sleep run from after isha to dawn. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep14 00:04:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep14 00:05:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep14 00:08:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep14 00:09:30}

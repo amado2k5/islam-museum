@@ -2,13 +2,13 @@
 id: concept/orientalist-claims-on-sharia-and-roman-law
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/orientalist-claims-on-sharia-and-roman-law.md}
+translators: ['Google Gemini (gemini.google.com, Task mode, model shown as Hydrogen, 2026-11-19), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Gemini in the browser, managed by Claude Code)', model: gemini (Hydrogen), run: gemini-en-2026-11-19, source: content/ar/concept/orientalist-claims-on-sharia-and-roman-law.md}
 ---
-## Klaim
+## The Claim
 
-Zaqzaq menunjukkan bahwa sebagian besar orientalis cenderung mengklaim bahwa hukum Islam dipengaruhi oleh hukum Romawi, dengan hanya perbedaan dalam tingkat pengaruh tersebut. {cite:al-istishraq-wal-khalfiyya-azhar p. 144} Di antara mereka yang memegang versi terkuat dari pandangan ini adalah Goldziher, von Kramer, dan Sheldon Amos, yang percaya bahwa Syariah berasal dari hukum Romawi. {cite:al-istishraq-wal-khalfiyya-azhar p. 144} {cite:al-istishraq-wal-khalfiyya-azhar p. 145}
+Zaqzuq notes that most Orientalists incline toward claiming that Islamic law was influenced by Roman law, differing only on the degree of that influence. {cite:al-istishraq-wal-khalfiyya-azhar p. 144} Among those holding the strongest version of this view, he names Goldziher, von Kremer, and Sheldon Amos, who contend that Sharia is derived from Roman law. {cite:al-istishraq-wal-khalfiyya-azhar p. 144} {cite:al-istishraq-wal-khalfiyya-azhar p. 145}
 
-## Balasan penulis
+## The Author's Response
 
-Zaqzaq melihat klaim ini sebagai bagian dari upaya untuk merusak dua sumber utama Islam, Al-Qur'an dan Sunnah, dengan dalih bahwa keraguan yang dilemparkan pada mereka menyebabkan keraguan tentang esensi Islam. {cite:al-istishraq-wal-khalfiyya-azhar p. 144} Buku ini kemudian beralih ke klaim lain yang berkaitan dengan filsafat Islam. {cite:al-istishraq-wal-khalfiyya-azhar p. 145}
+Zaqzuq views this claim as part of attempts to undermine the two foundational sources of Islam, the Quran and the Sunnah, arguing that doubt cast upon them leads to doubt about Islam at its core. {cite:al-istishraq-wal-khalfiyya-azhar p. 144} The book then moves on to another claim concerning Islamic philosophy. {cite:al-istishraq-wal-khalfiyya-azhar p. 145}

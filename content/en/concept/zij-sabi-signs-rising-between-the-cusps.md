@@ -2,11 +2,10 @@
 id: concept/zij-sabi-signs-rising-between-the-cusps
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-signs-rising-between-the-cusps.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Poin dan Promosi
-Mengetahui pengukuran pada zodiak memerlukan pendakian menara di antara tepi: ascendant, resident, mid-sky, dan low. Kenaikan Aries di tengah langit dan di bawah bervariasi sejumlah jam yang sama, dan di antara setiap titik terdapat enam jam yang sama, yaitu jam seperempat hari atau malam. Empat jam bawah tanah adalah jam malam. {cite:zij-sabi-nallino-byblion pp.202-203}
+## The cusps and the risings
+Knowing the measures on the ecliptic requires the risings of the signs between the cusps: the ascendant, the descendant, the midheaven and the nadir. The rising of Aries at the midheaven and at the nadir differs by a stated number of equal hours, and between each cusp and the next there are six equal hours, the hours of one quarter of the day or night. The hours of the quarters below the earth are night hours. {cite:zij-sabi-nallino-byblion pp.202-203}
 
-## Pemberontakan di iklim
-Jumlah yang meningkat di setiap iklim bervariasi tergantung seberapa jauh derajat pertama Aries dari salah satu rak, yang dihitung pada jam yang sama. {cite:zij-sabi-nallino-byblion pp.202-203}
+## The risings in the climes
+The rising amounts differ in each clime according to how far the first degree of Aries lies from one of the cusps, which is computed in equal hours. {cite:zij-sabi-nallino-byblion pp.202-203}

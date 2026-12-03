@@ -2,41 +2,40 @@
 id: concept/al-mulk-wal-tamalluk
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-mulk-wal-tamalluk.md}
+translators: []
 ---
-## Ringkasan
-Sheikh Omar Abdul Kafi membahas dalam seri Al-Naba' Al-Safi tentang monoteisme kepemilikan: bahwa semua kedaulatan milik Allah, dan bahwa segala kekayaan, otoritas, dan kesehatan yang dimiliki orang ada di tangan-Nya. Ia mengatakan bahwa orang berbicara tentang kepemilikan tanah, mobil, dan kekayaan seolah-olah itu milik mereka, dan ini hanyalah pernyataan retoris. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:00:30} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:05:30}
+## Summary
+In the series Al Naba Al Safi, Sheikh Omar Abdelkafy treats the oneness of sovereignty: all sovereignty belongs to God, and what people hold of wealth, authority and health is in His hand. He says that people speak of owning land, cars and wealth as though it were theirs, and that this is a manner of speech. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:00:30} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:05:30}
 
-## Kerajaan milik Allah dan kepemilikan milik manusia
-Sheikh mengatakan bahwa Tuhan adalah pemilik sah kerajaan, dan orang-orang berpikir bahwa kekuasaan dan kekayaan akan tetap bersama mereka selamanya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:00:30}
-Ia membedakan antara kepemilikan dan kepemilikan: pemilik dapat memiliki tetapi tidak menguasai sesuatu, atau pemilik dapat memiliki tetapi tidak memerintah, sedangkan Tuhan memiliki dan memerintah bersama. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:02:00}
-Ia menceritakan dari seorang Arab yang ditanya unta siapa yang ia kendarai, dan ia mengatakan unta itu milik Tuhan. Sheikh menyimpulkan dari sini bahwa uang seseorang dipercayakan kepadanya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:02:30}
-Ia menyebutkan sebuah ayat, tanpa menyebutkan surat, di mana Allah memberikan kedaulatan kepada siapa pun yang Ia kehendaki dan mengambilnya, dan kebaikan ada di tangan-Nya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:03:30} Dalam pelajaran lain, ia mengatakan bahwa seseorang harus tahu bahwa Tuhan adalah Pemilik Raja, memberi dan menerima. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:16:30}
+## Sovereignty belongs to God, ownership to people
+The Sheikh says that God is the true owner of sovereignty, and that people think power and wealth are theirs for ever. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:00:30}
+He distinguishes between reigning and owning: a ruler may reign without owning a thing, and an owner may own without ruling, but God both owns and rules. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:02:00}
+He recounts an Arab who, asked whose camels he was driving, said they belonged to God. The Sheikh concludes that a person's wealth is only entrusted to him. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:02:30}
+He refers to a verse, without naming its sura, which states that God gives sovereignty to whom He wills and takes it away, and that good is in His hand. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:03:30} In another lesson he says that a person must know God as the owner of sovereignty, who gives and takes it. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:16:30}
 
-## Monarki di dunia ini dan akhirat
-Sheikh percaya bahwa kepemilikan manusia di dunia ini bersifat parsial dan sementara, dan bahwa kekuasaan pada Hari Penghakiman hanya milik Tuhan, yang disamakan dengan hak kekayaan intelektual. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:07:00}
-Dia mengatakan bahwa Tuhan memiliki kesehatan dan kekayaan seseorang, dan menyimpannya bersama-Nya untuk sementara waktu, dan siapa pun yang percaya pada kedaulatan Tuhan telah mengatakannya dengan lidahnya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:12:30}
-Sheikh menceritakan bahwa Abu Al-Dahdah datang ke kebunnya ketika ia mendengar sebuah ayat yang menanyakan siapa yang akan meminjamkan pinjaman yang baik kepada Tuhan, maka ia memberikan kebun itu dan membawa penduduknya keluar ⁦(needs_source: القصة لم تُسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:15:30}
+## Ownership in this world and the next
+The speaker's view is that a person's ownership in this world is partial and temporary, that on the Day of Judgment sovereignty belongs to God alone, and that this resembles intellectual property. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:07:00}
+He says that God owns a person's health and wealth and keeps them with him for a term, and that one who truly believes in God's ownership says so. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:12:30}
+He recounts that Abu al-Dahdah, when a verse was recited asking who would lend God a goodly loan, gave his garden and moved his family out of it (needs_source: the story is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:15:30}
 
-## Lemari tidak pernah habis
-Sheikh berkata bahwa harta karun Allah penuh, dan Dia memberi siang dan malam, secara terbuka dan diam-diam, tanpa menanyakan apa yang telah Dia berikan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:30:30}
-Dia berkata bahwa jika Allah menghendaki, Dia akan membuat semua orang lebih kaya, dan bahwa cobaan terjadi di antara yang lain. Dia menyebutkan hadits bahwa kesabaran adalah setengah dari iman. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:13:30}
-Ia menyebutkan pepatah bahwa kedaulatan Allah itu abadi dan harta-Nya tidak pernah habis, dan ia mengatakan bahwa seseorang harus meminta rahmat Tuhan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:29:00} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:21:00}
-Sheikh percaya bahwa iri datang dari anggapan bahwa Tuhan memberi orang lain dan tidak memberikannya kepada saya, meskipun harta-Nya penuh, dan kekayaan bisa datang tanpa kebahagiaan, kesehatan, atau stabilitas keluarga. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep06 00:21:30} Orang yang iri disarankan untuk meminta Tuhan atas apa yang telah Dia berikan kepada orang lain, karena harta mereka tidak pernah habis. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:20:30}
+## The treasuries that do not run out
+The Sheikh says that God's treasuries are full: He gives by night and by day, openly and secretly, and is not asked how much He has given. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:30:30}
+He says that God could have made everyone rich, that trials test people through one another, and he cites a saying that patience is half of faith. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:13:30}
+He cites a saying that God's dominion lasts and His treasuries are never exhausted, and says one should ask God for His bounty. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:29:00} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:21:00}
+On envy, he says it comes from thinking that God gave to someone else and not to me, though God's treasuries are full. Wealth may come without happiness, health or peace in the family. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep06 00:21:30} He advises the envious to ask God for what He gave others, since His treasures do not run out. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:20:30}
 
-## Kejujuran dalam Uang dan Kehidupan
-Sheikh berkata bahwa Allah membeli nyawa dan harta mereka dari orang beriman lalu mengembalikannya sebagai amanah, jadi mereka harus menggunakannya dengan cara yang menyenangkan Dia. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:26:30}
-Ia mengatakan bahwa uang yang pemiliknya tidak diketahui, atau yang pemiliknya telah meninggal, diberikan sebagai amal atas namanya, dan diklaim bahwa hadiah akan sampai ke uang tersebut. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:25:00}
+## Trust over self and property
+He says that God bought the believers' selves and their wealth and returned them as a trust, so the believer must use them only in ways that please God. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:26:30}
+When the owner of money cannot be found or has died, its value is given in charity on his behalf, with a prayer that the reward reaches him. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:25:00}
 
-## Seseorang memiliki dirinya sendiri dan berjuang untuk mencari nafkah
-Sheikh, mengutip para sarjana, mengatakan bahwa hal terbesar yang dimiliki seseorang adalah dengan kehendaknya sendiri, bukan menjadi pengikut pasif, dan membaca kata-kata Yusuf tentang pemerintahan sebagai pengendalian diri. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:04:00}
-Ia mengkritik mereka yang menganggap mata, pikiran, pangkat, dan perdagangannya mendapat kredit, lalu lupa bahwa Tuhan memberikannya kepadanya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep06 00:14:30}
-Disebutkan bahwa pemberi sejati adalah Allah, dan penyediaan itu ada di langit. Jika seseorang berterima kasih kepada manajer atau pejabat, syukur pada dasarnya adalah milik Allah. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep06 00:12:00}
-Ia mengatakan bahwa seseorang mengambil cara untuk mencari nafkah, tetapi kehidupan sudah ditakdirkan, dan berkat bervariasi tergantung perilaku seseorang. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:06:00}
-Dia mengatakan bahwa kelangsungan hidup datang dari takdir, tetapi seseorang harus berusaha dan tidak mengharapkan hasil tanpa usaha. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:35:00}
-Ia mengatakan bahwa siswa harus berusaha keras, tidak berhasil, dan bahwa buah itu ditakdirkan oleh Tuhan pada waktunya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:30:00}
-Ia mengutip sebuah ayat tentang seseorang yang menganggap keinginannya sebagai tuhan, dan mengatakan bahwa manusia mengikuti keinginannya sendiri. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep11 00:14:00}
+## The self, effort and provision
+He cites scholars who say that the best a person can own is himself, with a will of his own and not as a passive follower. He reads Yusuf's words on sovereignty as self-command. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:04:00}
+He criticises those who credit their eyes, reason, degrees and businesses to themselves and forget that God gave them. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep06 00:14:30}
+He says that the real giver is God and that provision is in the heavens. One may thank a boss or an official, but the thanks begin with God. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep06 00:12:00}
+He says that a person takes the means to earn, but sustenance is fixed by God, and that blessing differs between people according to their conduct. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:06:00}
+He says that provision comes as decreed, but a person must still strive and not expect results without effort. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:35:00}
+He says that the student's duty is effort, not success, and that God sets the fruit at the time He wills. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:30:00}
+He cites a verse about one who takes his own desire as his god, and says that people follow their desires. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep11 00:14:00}
 
-## Pendapat Sheikh: Rasa syukur jika terjadi larangan
-Sheikh mengatakan bahwa rasa syukur dipuji ketika seseorang menahan apa yang diinginkan jiwa, seperti kekayaan, anak-anak, dan istana, dan ia percaya bahwa menahan diri bisa bermanfaat. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:19:00}
+## The speaker's view: thanks when denied
+The Sheikh says that the grateful person praises God when he is denied what the soul loves, such as wealth, children or grand houses, and holds that the denial may hold good. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:19:00}

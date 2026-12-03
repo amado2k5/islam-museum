@@ -2,33 +2,32 @@
 id: concept/tabashir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tabashir.md}
+translators: [ai]
 ---
 
 ## Nature
-Akar dari alang-alang berlubang, yang dikatakan terbakar karena ujungnya saling bergesekan saat angin menerimanya; ini terjadi di tanah India. {cite:canon-ibn-sina-print-v1 p.498}
+The roots of perforated cane, said to burn because their tips rub together when the winds blow through them; this happens in the land of India. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## Temperament
-Dingin dari derajat kedua dan kering dari derajat ketiga. {cite:canon-ibn-sina-print-v1 p.498}
+Cold in the second degree and dry in the third. {cite:canon-ibn-sina-print-v1 p.498}
 
-## Kata kerja dan Properti
-Ia memiliki astringen dan pengusir, serta sedikit daya larut. Dinginnya lebih kuat, dan pelarutannya berasal dari sedikit kepahitan di dalamnya; melalui pelarutan dan astringen, kekeringannya meningkat kekuatannya. Kekuatannya tercampur, seperti mawar. {cite:canon-ibn-sina-print-v1 p.498}
+## Actions and properties
+It has astringency and expulsion, and a little dissolving power. Its cooling is stronger, and its dissolving comes from a small bitterness in it; through its dissolving and astringency its drying grows strong. Its powers are mixed, like rose. {cite:canon-ibn-sina-print-v1 p.498}
 
-## Organ kepala
-Kastil membantu, dan membantu negara bagian yang disebut "Tawahosh" dalam buku, yang berarti teror atau kesedihan. {cite:canon-ibn-sina-print-v1 p.498}
+## Organs of the head
+It helps thrush, and it helps the state the book calls tawahhush, a dread or melancholy. {cite:canon-ibn-sina-print-v1 p.498}
 
-## Organ mata
-Membantu meredakan pembengkakan mata yang panas. {cite:canon-ibn-sina-print-v1 p.498}
+## Organs of the eye
+It helps hot swellings of the eye. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## Organs of the chest
-Obat ini memperkuat jantung dan membantu mengatasi palpitasi panas. {cite:canon-ibn-sina-print-v1 p.498}
+It strengthens the heart and helps hot palpitation. {cite:canon-ibn-sina-print-v1 p.498}
 
-## organ pencernaan
-Obat ini membantu mengatasi haus, muntah, gastritis, dan kelemahan, serta mencegah empedu mengalir ke lambung. {cite:canon-ibn-sina-print-v1 p.498}
+## Organs of digestion
+It helps thirst, vomiting and inflammation of the stomach and its weakness, and it prevents yellow bile from pouring into the stomach. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## Excretory organs
-Mencegah rasa humor kuning. {cite:canon-ibn-sina-print-v1 p.498}
+It prevents yellow humour. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## Fevers
-Mencegah demam tinggi. {cite:canon-ibn-sina-print-v1 p.498}
+It prevents acute fevers. {cite:canon-ibn-sina-print-v1 p.498}

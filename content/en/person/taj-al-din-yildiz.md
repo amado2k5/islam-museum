@@ -2,14 +2,13 @@
 id: person/taj-al-din-yildiz
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/taj-al-din-yildiz.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Taj al-Din Yildiz adalah salah satu Mamluk tertua di Shihab al-Din al-Ghuri dan yang paling dihormati. Ia adalah penguasa Kerman, di antara Ghazni dan Dialoguer. {cite:kamil-ibn-al-athir p.304-305}.
+Taj al-Din Yildiz, one of the first mamluks of Shihab al-Din al-Ghuri and the highest in his regard. He was lord of Kirman, between Ghazna and Lahawr {cite:kamil-ibn-al-athir p.304-305}.
 
-## Kematian gurunya
-Ibn al-Athir menyebutkan bahwa tuannya dibunuh pada tahun 602 H. Yildiz pergi menemui anak itu dan mencium tanah seperti kebiasaannya dalam hidup tuannya. Kemudian ia mengangkat penutup tuan, dan ketika melihat tuannya mati, ia merobek pakaiannya, berteriak, dan menangis, membuat orang-orang menangis {cite:kamil-ibn-al-athir p.304-305}.
+## The death of his master
+Ibn al-Athir reports that his master was killed in the year 602 AH. Yildiz went out to meet the litter, and kissed the ground as was his custom in his master's lifetime. Then the cover was lifted, and when he saw him dead, he tore his clothes and cried out and wept, and he made the people weep {cite:kamil-ibn-al-athir p.304-305}.
 
-## Ghazni
-Ia menginginkan pemerintahan Ghazni. Ia merebut kas Shihab al-Din dari wazir Mu'in al-Mulk ketika Turki condong ke arahnya. Ia mengklaim bahwa Ghiyath al-Din Mahmud menjadikannya wakilnya di sana {cite:kamil-ibn-al-athir p.304-305}.
+## Ghazna
+He coveted the rule of Ghazna. He took over the treasury of Shihab al-Din from the vizier Mu'ayyid al-Mulk, when the Turks inclined toward him. He claimed that Ghiyath al-Din Mahmud had made him his deputy there {cite:kamil-ibn-al-athir p.304-305}.

@@ -2,19 +2,18 @@
 id: person/muhammad-al-riquti
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-al-riquti.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Muhammad ibn Ahmad ibn Abi Bakr al-Rukuti al-Mursi, yang prasasti tercantum dalam teks, dibaca sebagai 'al-Qarmati'. {cite:nafh-tib-maqqari p.130}
+Muhammad ibn Ahmad ibn Abi Bakr al-Riquti al-Mursi, whose nisba appears in the text read as "al-Qarmuti". {cite:nafh-tib-maqqari p.130}
 
-## Pembelajaran
-Al-Maqri menggambarkannya sebagai salah satu orang paling berpengetahuan di al-Andalus tentang ilmu kuno: logika, geometri, aritmatika, musik, dan kedokteran. Ia adalah filsuf dan dokter yang terampil yang mengajarkan bahasa kepada orang-orang. {cite:nafh-tib-maqqari p.130}
+## Learning
+Al-Maqqari describes him as one of the most knowledgeable people in al-Andalus of the ancient sciences: logic, geometry, arithmetic, music and medicine. He was a philosopher and a skilled physician who taught peoples in their languages. {cite:nafh-tib-maqqari p.130}
 
-## Penolakan
-Ketika raja Romawi mengambil alih kendali Murcia, ia mengakui haknya dan membangun sekolah untuknya di mana ia mengajar Muslim, Kristen, dan Yahudi. Ketika raja mengundangnya ke agama Kristen dan menggoda dengan pangkat, ia menolak. {cite:nafh-tib-maqqari p.130}
+## His refusal
+When the king of the Romans took Murcia, he recognised his rights and built a school for him, where he taught Muslims, Christians and Jews. When the king invited him to Christianity and tempted him with rank, he refused. {cite:nafh-tib-maqqari p.130}
 
-Laporan itu menceritakan pernyataan dari teman-temannya bahwa dia tidak bisa memberikan apa yang pantas diterima satu dewa, jadi bagaimana jika dia menyembah tiga dewa? {cite:nafh-tib-maqqari p.130}
+The report relays a saying of his companions, to the effect that he was unable to render what is due to one God, so how would he be if he worshipped three. {cite:nafh-tib-maqqari p.130}
 
-Tanggal hidupnya membutuhkan sumber tambahan.
+His dates of life need an additional source.

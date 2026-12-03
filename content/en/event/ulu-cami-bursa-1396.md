@@ -1,12 +1,12 @@
 ---
 id: event/ulu-cami-bursa-1396
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ulu-cami-bursa-1396.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/ulu-cami-bursa-1396.md}
 ---
 ## Overview
-Bayezid I membangun Masjid Agung di Bursa (Ulu Gami) antara tahun 1396 dan 1399 M, berkat rampasan yang ia peroleh dari kemenangannya atas pasukan Tentara Salib di Nicopolis pada 24 September 1396. {cite:freely-ottoman-architecture-2011 p. 42}
+Bayezid I had the great mosque of Bursa (Ulu Cami) built between 1396 and 1399 AD, thanks to resources from the spoils of his victory over the crusader army at Nicopolis on September 24, 1396. {cite:freely-ottoman-architecture-2011 p. 42}
 
-## Masjid terbesar di Anatolia
-Beberapa orang menganggapnya sebagai masjid terbesar dari semua masjid utama yang dibangun di Anatolia selama dua abad sebelum penaklukan Konstantinopel pada tahun 1453; dua belas kolom besar di dalamnya dibagi menjadi dua puluh teluk yang di atasnya terdapat kubah, dan menara-menaranya menjulang dari sudut utara, yang pertama memuat prasasti yang menyebut nama Bayezid I. {cite:freely-ottoman-architecture-2011 p. 42}
+## The largest mosque in Anatolia
+Some consider it the largest of all the great mosques built in Anatolia during the two centuries preceding the conquest of Constantinople in 1453; twelve imposing pillars divide its vast interior into twenty bays topped with domes, and its two minarets rise from the north corners, the first bearing an inscription mentioning the name Bayezid I. {cite:freely-ottoman-architecture-2011 p. 42}

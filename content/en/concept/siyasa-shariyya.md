@@ -2,13 +2,13 @@
 id: concept/siyasa-shariyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/siyasa-shariyya.md}
+translators: ['Google Gemini (gemini.google.com, Task mode, model shown as Hydrogen, 2026-11-19), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Gemini in the browser, managed by Claude Code)', model: gemini (Hydrogen), run: gemini-en-2026-11-19, source: content/ar/concept/siyasa-shariyya.md}
 ---
 ## Overview
-Penulis menempatkan putusan tentang Syariah (politik Syariah) antara teori hukum (prinsip) dan yurisprudensi objektif: hukum ini mengandalkan kepentingan publik (reformasi), preferensi yurisprudensi (mandi), larangan sarana idhara (Saad Al-Dhara'i), dan menghilangkan kesenjangan yang termasuk asalnya, tetapi berbeda dari yurisprudensi rinci karena mengandalkan bukti umum dan prinsip universal {cite:usul-iqtisad-islami-0660 p. 94}.
+The author situates sharia governance (al-siyasah al-shar'iyyah) between legal theory (usul) and substantive jurisprudence (fiqh): it relies on public interest (maslahah), juristic preference (istihsan), blocking the means to harm (sadd al-dhara'i), and removing hardship, which belong to usul, yet it differs from detailed fiqh because it relies on general proofs and universal principles {cite:usul-iqtisad-islami-0660 p. 94}.
 
-## Dari buku Fundamentals of Islamic Independence: Part Two (hlm. 101–200 dari file PDF)
-Penulis percaya bahwa penyimpangan yang tampak dari teks politik bukanlah kontradiksi sejati, memperingatkan agar tidak mencampuradukkan teks politik dengan teks tetap, dan menegaskan bahwa kewenangan penguasa untuk membatasi pegulat adalah bagian dari putusan Syariah {cite:usul-iqtisad-islami-0660 p. 101}.
+## From the Book Usul al-Iqtisad al-Islami: Part Two (pp. 101–200 of the PDF)
+The author holds that apparent divergence from political texts is not a genuine contradiction, warns against confusing a political text with an immutable text, and states that the ruler's authority to restrict the permissible is part of sharia governance {cite:usul-iqtisad-islami-0660 p. 101}.
 
-Penulis menegaskan bahwa pendapat mayoritas mengenai zakat atas uang didasarkan pada keadaan biasa, dan dalam keadaan luar biasa, biaya tambahan dapat dikenakan {cite:usul-iqtisad-islami-0660 p. 116}.
+The author maintains that the majority view on the zakat of money is based on ordinary circumstances, and that in exceptional circumstances additional levies may be imposed {cite:usul-iqtisad-islami-0660 p. 116}.

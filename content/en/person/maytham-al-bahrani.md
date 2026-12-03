@@ -2,16 +2,9 @@
 id: person/maytham-al-bahrani
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-49, source: "al-Zirikli, al-A'lam, vol. 7 p. 336" }
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 ## Overview
-Maytham ibn Ali, Kamal al-Din, known as Maytham al-Bahrani, was a scholar of literature and theology. Al-Zirikli counts him among the jurists of the Imamiyya, that is the Shi'a school that holds the doctrine of the Twelve Imams. He came from Bahrain, visited [[place/iraq|Iraq]] and died in his own country; the entry dates his death to after 681 AH (1282 CE). The next name in his lineage is lost in the extracted text. {cite:al-aalam vol. 7 p. 336}
+Maytham ibn Ali ibn Maytham, Kamal al-Din, known as Maytham al-Bahrani, was a scholar of letters and kalam, of the Imami jurists, of Bahrayn. He visited Iraq and died in his country after 681 AH (1282 CE). {cite:al-aalam v.7 p.335}
 
-## Writings
-- *Sharh Nahj al-Balagha*, a commentary, printed and abridged. {cite:al-aalam vol. 7 p. 336}
-- *Sharh al-Mi'a Kalima*. {cite:al-aalam vol. 7 p. 336}
-- *al-Qawa'id*, on speculative theology (kalam), a manuscript. {cite:al-aalam vol. 7 p. 336}
-- *Istiqsa' al-Nazar fi Imamat al-A'imma al-Ithna Ashar*, on the imamate of the Twelve Imams. {cite:al-aalam vol. 7 p. 336}
-- A treatise on the etiquette of debate (*Adab al-Bahth*). {cite:al-aalam vol. 7 p. 336}
-- *Tajrid al-Balagha*, on rhetoric (ma'ani and bayan), a manuscript, also called *Usul al-Balagha*. {cite:al-aalam vol. 7 p. 336}
+His works include an abridged commentary on Nahj al-Balagha; a commentary on the Hundred Words; al-Qawa'id on kalam; Istiqsa' al-Nazar on the imamate of the twelve imams; a treatise on the etiquette of debate; and Tajrid al-Balagha on the ma'ani and bayan, also called Usul al-Balagha. {cite:al-aalam v.7 p.335}

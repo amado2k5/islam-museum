@@ -2,20 +2,18 @@
 id: concept/iktisab
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/iktisab.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Definisi
-Akuisisi adalah pengejaran penghidupan dan memperoleh kekayaan secara umum. Para ahli hukum menambahkan hal yang menjelaskan putusan tersebut, dengan mengatakan: memperoleh kekayaan dengan cara apa pun yang diperbolehkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234} Pendapatan berbeda dengan itu karena memperoleh hanya bisa dicapai melalui usaha, sedangkan penghasilan bisa dilakukan tanpa usaha, seperti warisan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234}
+## Definition
+Iktisab means seeking livelihood and gaining property in general; the jurists add that it is gaining property by lawful means. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234} Kasb differs in that iktisab requires effort, while kasb can be had without effort, as through inheritance. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234}
 
-## Putusan yang Diwajibkan
-- Penghasilan adalah kewajiban bagi siapa pun yang mampu melakukannya, karena melalui penghasilan tersebut orang yang wajib memenuhi tunjangan wajib untuk dirinya sendiri, istrinya, anak-anak kecil, dan orang tua yang bangkrut, serta untuk jihad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
-- Ibn Muflih menjelaskan keputusannya berdasarkan status pemberi peroleh: Disarankan bagi mereka yang memiliki hak penghasilan yang cukup, dan diperbolehkan untuk meningkatkan kekayaan dan status. Wajib bagi mereka yang tidak memiliki nafkah atau utang, janji, atau penebusan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
-- Al-Mawardi percaya bahwa mencari penghasilan yang cukup adalah kondisi terbaik bagi para siswa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
+## Ruling
+Iktisab is obligatory on a capable person in need, since through it a person meets what is due in upkeep: himself, his wife, his young children, poor parents, and jihad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
+Ibn Muflih divides its ruling by the earner's situation: it is a sunna for one who has enough, permitted for more wealth and status, and obligatory for someone without subsistence or with a debt, a vow or an expiation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235} Al-Mawardi held that seeking earnings only as far as one's needs is the best of the seekers' conditions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
 
-## Siapa yang tidak memerlukan biaya akuisisi
-- Seorang wanita tidak diwajibkan menghasilkan uang untuk menghidupi dirinya sendiri atau orang lain, dan nafkahnya wajib bagi orang lain. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
-- Anak di bawah umur yang tidak mampu mencari nafkah tidak terbebani, dan di antara kualifikasinya adalah kemampuan fisik dan intelektual untuk membedakan antara apa yang sah dan yang tidak sah. Di Muwatta, terdapat laporan dari Uthman tentang hal ini. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
+## Who is not required to earn
+- A woman is not required to earn for herself or others; her upkeep, if she is poor, is due from others. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
+- A child not fit to earn is not required; fitness includes the physical and mental ability to tell lawful from unlawful, and the Muwatta' carries a report from Uthman on this. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
 
-## Metode akuisisi
-Memperoleh hanya melalui pekerjaan, dan pekerjaan tersebut diwajibkan sah; tidak diperbolehkan menghasilkan uang dengan menawarkan alkohol kepada peminumnya. Tidak disukai menghasilkan dari kerajinan rendah dengan pembatasan yang signifikan dalam (profesionalisme). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3236}
+## Ways of earning
+Iktisab requires work, and the work must be lawful; earning by serving wine to drinkers is not allowed. Lowly trades are disliked, with conditions set out under ihtiraf. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3236}

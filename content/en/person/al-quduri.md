@@ -2,11 +2,10 @@
 id: person/al-quduri
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-quduri.md}
+translators: []
 ---
 ## Overview
-Abu al-Husayn Ahmad ibn Muhammad ibn Ahmad ibn Ja'far ibn Hamdan al-Baghdadi al-Quduri, ahli hukum dan sheikh Hanafi Irak; kepemimpinan madhhab berakhir dengan status dan ketenarannya yang meningkat pesat — serta ekspresi puisinya yang sangat baik; ia menulis ringkasan terkenal tentang madhhab dan lainnya, serta membahas ahli hukum Shafi'i Sheikh Abu Hamid al-Isfarayini dengan kehormatan besar. {cite:shadharat-dhahab p. 233-234}
+Abu'l-Husayn Ahmad b. Muhammad b. Ahmad b. Ja'far b. Hamdan al-Baghdadi al-Quduri, the jurist, shaykh of Iraq's Hanafis; the headship of the madhhab ended with him — his standing grew great and his fame far — fine of expression in verse; he wrote the famous Mukhtasar on the madhhab among others, and debated the Shafi'i jurist Shaykh Abu Hamid al-Isfarayini while greatly honouring him. {cite:shadharat-dhahab p. 233-234}
 
-## Kelahiran dan kematian
-Ia lahir pada tahun 362; meninggal di Baghdad, dan dimakamkan pada hari yang sama di rumahnya di Darb Abu Khalaf, kemudian dipindahkan ke sebuah makam di Jalan Mansur dan dimakamkan di sebelah ahli hukum Hanafi Abu Bakr al-Khwarizmi. {cite:shadharat-dhahab p. 233-234}
+## Birth and death
+Born in 362; he died at Baghdad, was buried the same day in his house on Darb Abi Khalaf, then moved to a mausoleum on Mansur Street and buried beside the Hanafi jurist Abu Bakr al-Khwarizmi. {cite:shadharat-dhahab p. 233-234}

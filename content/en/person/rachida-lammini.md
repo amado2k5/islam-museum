@@ -2,21 +2,20 @@
 id: person/rachida-lammini
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rachida-lammini.md}
+translators: []
 ---
-## Ringkasan
-Rachida Lamini adalah seorang guru dan pengkhotbah Maroko yang dikenal sebagai 'Profesor Rachida Lamini.' Ia menawarkan pelajaran agama video singkat, banyak di antaranya ditujukan untuk perempuan, dalam bahasa Darija Maroko dan Arab, tentang refleksi Al-Qur'an dan topik yang berkaitan dengan kehidupan sehari-hari: ketenangan dan kedamaian, kata-kata baik, reformasi diri, dan urusan keluarga. Klip pelajarannya banyak beredar dengan tagar 'Golden Words.' {cite:tiktok-rachida-lammini} {cite:youtube-rachida-lammini}
+## Overview
+Rachida Lammini is a Moroccan teacher and preacher known as Ustadha Rachida Lammini, who gives short recorded religious lessons, many of them addressed to women, in Moroccan Darija and in Arabic, on Qur'an reflection and themes close to daily life: inner peace and tranquillity, the kind word, self-reform and family matters. Clips of her lessons circulate widely under the tag "words of gold" (kalam min dhahab). {cite:tiktok-rachida-lammini} {cite:youtube-rachida-lammini}
 
-Rachida Lamini tidak memiliki artikel Wikipedia atau entri Wikidata, dan belum ditemukan biografi jurnalistik atau institusional untuknya hingga tanggal verifikasi (24 Oktober 2026); oleh karena itu, kartu ini hanya berdasarkan saluran dan akun resminya, sehingga singkat dan tidak memuat fakta yang tidak dibuktikan oleh sumber-sumber tersebut, juga museum tidak menyediakan tanggal lahir atau tempat untuknya.
+No Wikipedia article and no Wikidata item exist for her, and no press or institutional biography was found as of the check date (24 October 2026); this record therefore rests only on her own channel and official account, is deliberately short, attributes to her nothing those sources do not support, and records no birth date or place for her.
 
-## Pelajaran dan Sebaran
-Profil akun TikTok resminya menggambarkan akun tersebut sebagai "saluran resmi Ms. Rashida Lamini," yang menghubungkan saluran YouTube-nya (@rachidalammini) dan akun Instagram-nya dari sana. Kanal YouTube-nya mencatat sekitar 302.000 pelanggan pada Oktober 2026, angka platform yang terus berubah. Akun TikTok-nya memiliki sekitar 104.500 pengikut dan 36 video setelah verifikasi. {cite:tiktok-rachida-lammini} {cite:youtube-rachida-lammini}
+## Lessons and reach
+The bio of her official TikTok account calls it "the official channel of Ustadha Rachida Lammini" and links her YouTube channel (@rachidalammini) and her Instagram account; the founder's harvest recorded about 302,000 subscribers for her YouTube channel in October 2026, a platform figure that changes constantly. Her TikTok account showed about 104,500 followers and 36 videos at the check. {cite:tiktok-rachida-lammini} {cite:youtube-rachida-lammini}
 
-Di antara pelajaran yang banyak beredar: merenungkan Ayat al-Kursi dengan judul "Bagaimana Hidup Damai dengan Ayat al-Kursi?", pelajaran "Kebahagiaan Sejati" dalam Surah Taha, "Rencana untuk Hidup dalam Damai dan Tentrem," khotbah "Kembalilah kepada Dirimu Sendiri, wahai Manusia," dan doa tercatat untuk para pengikutnya dari Rawdah yang mulia di Madinah. {cite:tiktok-rachida-lammini}
+Among the titles of her circulating lessons are a reflection on Ayat al-Kursi titled "How to live in peace with Ayat al-Kursi?", a lesson on "true happiness" in Surah Ta-Ha, "A plan to live in peace and tranquillity", an exhortation "Return to yourself, O human being", and a filmed supplication for her followers from al-Rawda in Madinah. {cite:tiktok-rachida-lammini}
 
-Klip-klipnya juga tersebar melalui akun penggemar yang memposting ulang pelajarannya, sehingga sulit untuk menghitung jangkauan mereka sepenuhnya, dan museum hanya merekam nomor akun resminya. {cite:tiktok-rachida-lammini}
+Her clips also spread through fan accounts that repost her lessons, which makes her total reach hard to delimit; the museum records the figures of her official accounts only. {cite:tiktok-rachida-lammini}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## References
+- The defined sources cited above, registered in `data/source/`.
+- Later translations and edits of this article need periodic review with clear update dates.

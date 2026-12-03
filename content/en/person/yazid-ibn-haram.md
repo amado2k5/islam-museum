@@ -2,23 +2,23 @@
 id: person/yazid-ibn-haram
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yazid-ibn-haram.md}
+translators:
+- "Devin (SWE-2 Medium)"
 ---
 
-## Ringkasan
-Yazid ibn Haram adalah seorang pria dari era awal Sadr yang dianggap oleh para penulis biografi sebagai salah satu yang menyaksikan Badr, dan Ibn Hibban melaporkan bahwa ia menjadi martir di sana. {cite:ibn-hajar-isaba p.1586}.
+## Summary
+Yazid ibn Haram, a man of the earliest community counted by the biographers among those who witnessed Badr; Ibn Hibban reports that he was killed there {cite:ibn-hajar-isaba p.1586}.
 
-## Terjemahannya dalam Al-Isabah
-Ibn Hajar berkata dalam Al-Isabah di bawah biografi 'Yazid ibn Haram': Musa ibn Uqbah menyebutkannya dari Ibn Shihab mengenai mereka yang menyaksikan Badr, begitu juga Ibn Ishaq {cite:ibn-hajar-isaba p.1586}. Ibn Hibban berkata: Ia menjadi martir di Badr, melemparkan kurma ke tangannya, dan bertempur hingga tewas {cite:ibn-hajar-isaba p.1586}.
+## His entry in al-Isaba
+Ibn Hajar writes in al-Isaba under "Yazid ibn Haram": Musa ibn Uqba, citing Ibn Shihab, counted him among those who witnessed Badr, and so did Ibn Ishaq {cite:ibn-hajar-isaba p.1586}. Ibn Hibban said: he was martyred at Badr — he threw down dates that were in his hand and fought until he was killed {cite:ibn-hajar-isaba p.1586}.
 
-## Subjeknya menurut para biografer
-Biografinya tidak tercatat secara independen dalam 'Al-Isabah bil-Nasab'; apa yang ditetapkan Ibn Hajar untuknya dikutip dari buku-buku Maghazi wa al-Tabaqat: Musa ibn Uqbah dan Ibn Ishaq menganggapnya sebagai salah satu suku Badr, dan narasi Ibn Hibban menggambarkan dia bertempur pada Hari Badr, melemparkan kurma ke tangannya untuk bertempur sampai dia tewas. {cite:ibn-hajar-isaba p.1586}.
+## His material in the sira books
+The Isaba entry does not give his full lineage; what Ibn Hajar transmits comes from the maghazi and tabaqat works: Musa ibn Uqba and Ibn Ishaq list him among the men of Badr, and Ibn Hibban's report pictures him fighting there after casting aside the dates in his hand, until he was killed {cite:ibn-hajar-isaba p.1586}.
 
-## Untuk pengunjung muda
-Yazid ibn Haram berasal dari masyarakat Badr yang dibunuh di sana. Buku biografi menyebutkan bahwa ia melempar tanggal yang harus ia lakukan untuk bertarung sampai terluka.
+## For younger visitors
+Yazid ibn Haram was one of the men of Badr who were killed in it; the biographical books say he threw away the dates in his hand so that he could fight until he fell.
 
-## Catatan untuk Peneliti
-- Al-Isabah fi Tamyiz al-Sahabah, biografi 9328 (Survei 20200217, hlm. 1586).
-- Terjemahannya singkat dan tidak memberikan garis keturunan lengkap; perbedaan antara terjemahan tersebut dan mereka yang setuju dengannya dalam nama dibaca dari urutan bentuk itu sendiri.
-- Ungkapan Ibn Hibban "Dia melemparkan kurma ke tangannya" disampaikan seperti dalam survei tersebut.
+## Notes for researchers
+- Al-Isaba fi tamyiz al-sahaba, entry 9328 (scan 20200217, p. 1586).
+- The entry is short and gives no full lineage; distinguishing him from homonymous men rests on the Isaba's own ordering.
+- Ibn Hibban's phrase "he threw down dates in his hand" is transmitted as it stands in the scan.

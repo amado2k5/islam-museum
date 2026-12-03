@@ -2,29 +2,28 @@
 id: person/josh-malihabadi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/josh-malihabadi.md}
+translators: []
 ---
 
 # Josh Malihabadi
 
-**Josh Malihabadi** (5 Desember 1898 – 22 Februari 1982), yang nama aslinya adalah **Shabbir Hassan Khan**, adalah seorang penyair Urdu terkemuka dari anak benua India, dijuluki **Penyair Revolusi** (Penyair Revolusi) karena puisinya "Hussain and the Revolution."{cite:wikipedia-josh-malihabadi-en}{cite:wikipedia-josh-malihabadi-ar}
+**Josh Malihabadi** (5 December 1898 – 22 February 1982), born **Shabbir Hasan Khan**, was a leading Urdu poet of the subcontinent, titled **Shayar-e-Inqalab** (Poet of the Revolution) for his poem 'Hussain aur Inquilab'.{cite:wikipedia-josh-malihabadi-en}{cite:wikipedia-josh-malihabadi-ar}
 
-## Kehidupan Awal dan Pelatihan
+## Early life and formation
 
-Josh lahir di Malihabad dekat Lucknow dalam keluarga Muslim berbahasa Urdu keturunan Afridi Pashtun. Ia mulai menulis puisi pada usia sebelas tahun, belajar di Lucknow dan Universitas Visva Bharati di bawah bimbingan Rabindranath Tagore, dan masuk dinas negara bagian Hyderabad di Mutjaramja.{cite:wikipedia-josh-malihabadi-en}
+Josh was born at Malihabad near Lucknow to an Urdu-speaking Muslim family of Afridi Pashtun origin. He began composing poetry at eleven, studied at Lucknow and at Rabindranath Tagore's Visva-Bharati, and entered the service of Hyderabad State as a translator.{cite:wikipedia-josh-malihabadi-en}
 
-## Pengasingan dan 'Hari Ini Semua'
+## Exile and Aaj-Kal
 
-Josh diasingkan dari Hyderabad pada tahun 1925 karena sebuah puisi menentang rezim, sehingga ia pindah ke Delhi dan menerbitkan majalah 'Kaleem'. Pada tahun 1940-an, ia mengedit majalah 'Aaj Kal' yang diterbitkan oleh Departemen Publikasi Pemerintah, di mana ia mengumpulkan para elit sastra Urdu di Delhi, namun ia meninggalkannya karena sikap pro-Inggris selama Perang Dunia II.{cite:wikipedia-josh-malihabadi-en}
+Exiled from Hyderabad State in 1925 over a poem against the Nizam, Josh moved to Delhi and founded the magazine Kaleem. In the 1940s he edited the government Publications Division's magazine Aaj-Kal, gathering Delhi's Urdu literary circle around it, and left over its pro-British wartime line.{cite:wikipedia-josh-malihabadi-en}
 
-## Migrasi dan Warisan
+## Migration and legacy
 
-Josh bermigrasi ke Pakistan pada tahun 1956 meskipun mendapat penolakan dari Jawaharlal Nehru, bekerja di Dewan Taraqqi-e-Adab di Lahore, mengedit surat kabar harian 'Jank', dan dianugerahi Medali Hilal-e-Imtiaz secara anumerta oleh Pakistan pada tahun 2013. Ia meninggal di Islamabad pada 22 Februari 1982.{cite:wikipedia-josh-malihabadi-en}{cite:wikidata-josh-malihabadi}
+Josh migrated to Pakistan in 1956 despite Jawaharlal Nehru's opposition, worked at the Board for the Advancement of Literature in Lahore and edited the daily Jang; Pakistan awarded him the Hilal-i-Imtiaz posthumously in 2013. He died at Islamabad on 22 February 1982.{cite:wikipedia-josh-malihabadi-en}{cite:wikidata-josh-malihabadi}
 
-## Catatan tentang afiliasi
+## A note on affiliation
 
-Artikel Josh dalam edisi manapun tidak menyebutkan sekte atau denominasi dalam isinya; artikel bahasa Inggris menyebutkan keluarga Muslimnya yang berasal dari Afridi, dan klaim "Islam Syiah" hanya ada di Wikidata sebagai nilai struktural tunggal dan dalam klasifikasi artikel Urdu sebagai "Syiah Pakistan," yang merupakan klasifikasi depositari. Adapun elegi Husayni-nya, artikel-artikel tersebut memperlakukannya sebagai karya sastra.{cite:wikipedia-josh-malihabadi-en}{cite:wikipedia-josh-malihabadi-ur}{cite:wikidata-josh-malihabadi}
+No edition of Josh's articles names a branch or school in its text: the English article gives his Muslim family of Afridi origin, and the Shia reading stands only in Wikidata's single structured value and in the Urdu article's 'Pakistani Shia' category, a filing. His Husayn elegies are treated by the articles as literary works.{cite:wikipedia-josh-malihabadi-en}{cite:wikipedia-josh-malihabadi-ur}{cite:wikidata-josh-malihabadi}
 
 ## Sources
 

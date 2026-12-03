@@ -2,44 +2,43 @@
 id: person/pervez-musharraf
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/pervez-musharraf.md}
+translators: []
 ---
-## Ringkasan
-Pervez Musharraf (11 Agustus 1943 – 5 Februari 2023) adalah seorang jenderal dan politisi Pakistan yang memerintah Pakistan dari kudeta Oktober 1999 hingga pengunduran dirinya pada Agustus 2008, pertama sebagai Kepala Eksekutif dan kemudian sebagai Presiden Republik. Selama masa pemerintahannya, wajah Pakistan menjadi kehadiran harian di layar dunia: seorang pemimpin militer yang fasih berbahasa Inggris, bersumpah setia kepada Washington setelah serangan 11 September, membuka negaranya untuk puluhan saluran televisi swasta, dan mengakhiri pemerintahannya di tengah gerakan pengacara yang mengguncang negara serta persidangan pengkhianatan yang mengikutinya hingga kematiannya. {cite:wikipedia-pervez-musharraf-en} {cite:wikipedia-pervez-musharraf-ar}
+## Overview
+Pervez Musharraf (11 August 1943 – 5 February 2023) was a Pakistani general and politician who ruled Pakistan from the October 1999 coup until his resignation in August 2008, first as chief executive and then as president. Under him, Pakistan's face was on the world's screens daily: a military ruler fluent in English who allied his country with Washington after the September 11 attacks, opened it to dozens of private television channels, and saw his rule end amid a lawyers' movement that shook the country and a treason trial that followed him to his death. {cite:wikipedia-pervez-musharraf-en} {cite:wikipedia-pervez-musharraf-ar}
 
-## Kehidupan Awal dan Pendidikan
-Musharraf lahir di Delhi, India Britania, dari keluarga penutur bahasa Urdu, dan ayahnya adalah seorang diplomat di dinas sipil. Ia berusia empat tahun ketika Pakistan didirikan pada tahun 1947, dan keluarganya bermigrasi ke sana hanya beberapa hari sebelum kemerdekaan. Mereka pindah ke Ankara pada tahun 1949 dalam misi diplomatik di mana ia belajar bahasa Turki. Ia kemudian kembali ke Pakistan dan mendaftar di St. Patrick's School di Karachi serta Forman Christian College di Lahore, sebelum masuk Akademi Militer Pakistan di Kakul pada tahun 1961 pada usia delapan belas tahun. {cite:wikipedia-pervez-musharraf-en} {cite:wikidata-pervez-musharraf}
+## Early life and education
+Musharraf was born in Delhi, British India, to an Urdu-speaking family; his father was a diplomat in the civil service. He was four when Pakistan was created in 1947, and his family left for Pakistan days before independence. The family moved to Ankara in 1949 on a diplomatic posting, where he learned Turkish; he returned to Pakistan, attended Saint Patrick's School in Karachi and Forman Christian College in Lahore, and entered the Pakistan Military Academy at Kakul in 1961, aged eighteen. {cite:wikipedia-pervez-musharraf-en} {cite:wikidata-pervez-musharraf}
 
-## Awal Mula dan Karier
-Musharraf naik pangkat di angkatan darat Pakistan hingga ia menjadi Kepala Staf pada Oktober 1998, diangkat oleh Perdana Menteri Nawaz Sharif. Setelah konflik Kargil pada tahun 1999, Sharif mencoba memberhentikannya dan mencegah pesawatnya mendarat di Karachi, tetapi militer merespons dengan kudeta 12 Oktober 1999 yang menggulingkan pemerintah dan membawa Musharraf berkuasa. {cite:wikipedia-pervez-musharraf-en}
+## Beginnings and career
+Musharraf rose through the ranks of the Pakistan Army to become chief of army staff in October 1998, appointed by Prime Minister Nawaz Sharif. After the 1999 Kargil conflict, Sharif attempted to dismiss him and to prevent his aircraft from landing at Karachi; the army answered with the coup of 12 October 1999, which removed the government and brought Musharraf to power. {cite:wikipedia-pervez-musharraf-en}
 
-## Kesimpulan: Aliansi dengan Washington dan Keterbukaan
-Musharraf memerintah sebagai Chief Executive Officer, kemudian mengangkat dirinya sebagai Presiden pada 20 Juni 2001, setelah pengunduran diri Presiden Rafik Tarrar. Setelah serangan 11 September 2001, pemerintahannya bersekutu dengan Amerika Serikat dalam perang di Afghanistan, meliberalisasi media, menggandakan saluran swasta, memperkenalkan reformasi dalam pemerintahan lokal, dan negara mengalami pertumbuhan ekonomi yang pesat di tahun-tahun awalnya. {cite:wikipedia-pervez-musharraf-en}
+## Rule: the American alliance and the opening
+Musharraf ruled as chief executive, then appointed himself president on 20 June 2001 after President Rafiq Tarar's resignation. After the September 11 attacks his government allied Pakistan with the United States in its Afghan war; he liberalised the media, as private channels multiplied, introduced local-government reforms, and his early years saw rapid economic growth. {cite:wikipedia-pervez-musharraf-en}
 
-Sebaliknya, menurut artikel tersebut, pemerintahannya menyaksikan manipulasi konstitusi, pembatasan yudisial, penghilangan paksa, dan pemberontakan bersenjata yang meningkat di barat laut negara. Ketika Ketua Hakim Iftikhar Chaudhry diberhentikan pada Maret 2007, gerakan pengacara dan protes luas meletus, kemudian keadaan darurat diberlakukan pada November 2007, mengikis basis pendukungnya hingga ia mengumumkan pengunduran diri pada 18 Agustus 2008 untuk menghindari pemakzulan parlemen. {cite:wikipedia-pervez-musharraf-en}
+His rule also saw, according to the article, constitutional manipulation, curbs on the judiciary, enforced disappearances and a growing insurgency in the North-West Frontier Province. When he dismissed Chief Justice Iftikhar Chaudhry in March 2007, a lawyers' movement and wide protests erupted; he then imposed a state of emergency in November 2007, his support eroded, and on 18 August 2008 he announced his resignation to avoid impeachment. {cite:wikipedia-pervez-musharraf-en}
 
-## Pengasingan, Pengadilan, dan Kematian
-Setelah 2008, Musharraf hidup dalam pengasingan, berpindah antara London dan Dubai. Pada 2010, ia mendirikan 'All Pakistan Muslim League,' yang tidak mencapai hasil signifikan dalam pemilihan berikutnya. Ia kemudian kembali ke Pakistan pada 2013 dan menghadapi beberapa kasus, terutama kasus pengkhianatan terkait keadaan darurat 2007. Pada 17 Desember 2019, pengadilan khusus menjatuhkan hukuman mati secara in absentia karena pengkhianatan karena menangguhkan konstitusi, kemudian Pengadilan Tinggi Lahore membatalkan putusan tersebut pada 13 Januari 2020, memutuskan bahwa pembentukan pengadilan khusus tersebut tidak konstitusional. {cite:wikipedia-pervez-musharraf-en} {cite:wikipedia-pervez-musharraf-ar}
+## Exile, trial and death
+Musharraf lived in exile after 2008, between London and Dubai, and in 2010 founded the All Pakistan Muslim League, which won no significant seats in later elections. He returned to Pakistan in 2013 and faced several cases, chief among them the treason case over the 2007 emergency. On 17 December 2019 a special court declared him a traitor and sentenced him in absentia to death for suspending the constitution; on 13 January 2020 the Lahore High Court annulled the sentence, ruling that the special court had been formed unconstitutionally. {cite:wikipedia-pervez-musharraf-en} {cite:wikipedia-pervez-musharraf-ar}
 
-Mushrif meninggal dunia di Dubai pada 5 Februari 2023, pada usia 79 tahun setelah sakit yang panjang. {cite:wikipedia-pervez-musharraf-en} {cite:wikidata-pervez-musharraf}
+Musharraf died in Dubai on 5 February 2023, aged 79, after a prolonged illness. {cite:wikipedia-pervez-musharraf-en} {cite:wikidata-pervez-musharraf}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sumber, bukan sebagai penilaian museum, karena evaluasi sangat terbagi menurut artikel.
+## Positions and criticism
+This section presents differing views as reported in the sources; it is not the museum's verdict. Assessments of his legacy are sharply divided, according to the article.
 
-**Mereka yang mendukungnya:** Para pendukungnya mengaitkan stabilitas ekonomi, pembebasan sosial, liberalisasi media, dan pertumbuhan kelas menengah pada tahun-tahun awal pemerintahannya. {cite:wikipedia-pervez-musharraf-en}
+**His supporters** credit him with economic stabilisation and social liberalisation, with freeing the media and with middle-class growth in his early years. {cite:wikipedia-pervez-musharraf-en}
 
-**Mereka yang mengkritiknya:** Para pengkritiknya menuduhnya merusak institusi demokrasi, menekan peradilan, dan merugikan 'perang melawan teror' di dalam Pakistan. Lembaga peradilan memvonisnya dalam kasus pengkhianatan sebelum vonis dibatalkan karena cacat dalam pembentukan pengadilan. {cite:wikipedia-pervez-musharraf-en}
+**His critics** highlight the erosion of democratic institutions, the curbs on the judiciary, and the human cost of the War on Terror inside Pakistan; the judiciary convicted him of treason before the conviction was annulled for a defect in the court's formation. {cite:wikipedia-pervez-musharraf-en}
 
-## Publikasi
-Musharraf menerbitkan memoarnya "In the Line of Fire" pada tahun 2006, di mana ia mengulas kembali masa kecilnya, dinas militer, dan tahun-tahun pemerintahannya. {cite:wikipedia-pervez-musharraf-en}
+## Writings
+Musharraf published his memoir "In the Line of Fire" in 2006, recounting his upbringing, military service and years in power. {cite:wikipedia-pervez-musharraf-en}
 
 ## Personal life
-Ia tumbuh dalam keluarga diplomatik yang berpindah-pindah antara Turki dan Pakistan, dan berbicara bahasa Turki bersama Urdu dan Inggris. Museum ini tidak mempublikasikan detail keluarga selain yang diperlukan untuk memahami karier publiknya. {cite:wikipedia-pervez-musharraf-en}
+He grew up in a diplomatic family that moved between Turkey and Pakistan, and spoke Turkish alongside Urdu and English. The museum publishes no family detail beyond what understanding his public career needs. {cite:wikipedia-pervez-musharraf-en}
 
-## Dampak dan Audiens
-Musharraf meninggalkan jejak ganda: media yang lebih terbuka dan beradab, serta preseden yudisial yang menjadikannya penguasa militer pertama di Pakistan yang diadili atas tuduhan melanggar konstitusi. {cite:wikipedia-pervez-musharraf-ar} {cite:wikipedia-pervez-musharraf-en}
+## Impact and audience
+Musharraf left a double mark: a more open media landscape and changed cities, and a judicial precedent that made him the first military ruler in Pakistan to be tried for subverting the constitution. {cite:wikipedia-pervez-musharraf-ar} {cite:wikipedia-pervez-musharraf-en}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## References
+- The defined sources cited above, registered in `data/source/`.
+- Later translations and edits of this article require periodic review with clear update dates.

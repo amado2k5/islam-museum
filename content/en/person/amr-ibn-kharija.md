@@ -2,11 +2,10 @@
 id: person/amr-ibn-kharija
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amr-ibn-kharija.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Rafiq mendengar nabi di Arafat selama [[event/farewell-sermon-at-arafat|Haji Perpisahan]], dan mengucapkan beberapa kata dari khotbahnya. {cite:ibn-hisham-saqqa 4/252}
+A Companion who heard the Prophet at Arafat during [[event/farewell-sermon-at-arafat|the Farewell Pilgrimage]], and related some words of his sermon. {cite:ibn-hisham-saqqa 4/252}
 
-## Laporannya
-Ibn Ishaq menceritakan dari Layth ibn Abi Sulaym, Shahr ibn Hawshab al-Ash'ari, dan dari Amr ibn Khuraijah, bahwa Atab ibn al-Sayyid mengirimnya kepada Nabi dalam misi saat Nabi berdiri di Arafat. Dia menyampaikan pesan itu, lalu berdiri di bawah unta Nabi, dan buihnya jatuh ke kepalanya, dan dia mendengar dia berkata: "Wahai umat manusia, Allah telah memberikan hak kepada setiap orang, dan tidak ada kehendak untuk pewaris. Anak adalah untuk tempat tidur, dan orang yang berzina menerima batu itu; dan siapa pun mengaku berasal dari orang lain selain ayahnya atau mengikuti orang lain selain tuannya, kutukan Allah, malaikat, dan semua orang adalah atasnya." {cite:ibn-hisham-saqqa 4/252} {cite:ibn-hisham-saqqa 4/253} Editor menggambarkan "milikku" sebagai busa yang keluar dari mulut unta. {cite:ibn-hisham-saqqa 4/252}
+## His report
+Ibn Ishaq relates from Layth ibn Abi Sulaym, from Shahr ibn Hawshab al-Ash'ari, from Amr ibn Kharija, that Utab ibn Usayd sent him to the Prophet on some business while the Prophet was standing at Arafat. He delivered the message, then stood under the Prophet's camel, its foam falling on his head, and heard him say: "O people, God has given every person with a right his right, and there is no bequest to an heir, the child belongs to the bed and the adulterer gets the stone; and whoever claims to be of other than his father, or follows other than his masters, the curse of God, the angels and all the people is upon him." {cite:ibn-hisham-saqqa 4/252} {cite:ibn-hisham-saqqa 4/253} The editors explain "al-Lugham" as the foam that comes out of a camel's mouth. {cite:ibn-hisham-saqqa 4/252}

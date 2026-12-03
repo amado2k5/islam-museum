@@ -2,18 +2,17 @@
 id: event/death-of-al-mansur
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-of-al-mansur.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada tahun 158 H, ia memerintahkan [[person/al-mansur|Al, Mansur]] Wakilnya di Mekah sedang dipenjara [[person/sufyan-al-thawri|Sufyan al-Thawri]] dan 'Abbad ibn Kathir, sehingga mereka dipenjara. Orang-orang takut dia akan membunuh mereka jika Haji datang. {cite:tarikh-khulafa-minhaj-1434 p. 426}
+## Overview
+In 158 AH [[person/al-mansur|al-Mansur]] ordered his deputy in Mecca to imprison [[person/sufyan-al-thawri|Sufyan al-Thawri]] and Abbad ibn Kathir, and they were imprisoned. People feared that he would kill them when the pilgrimage arrived. {cite:tarikh-khulafa-minhaj-1434 p. 426}
 
-## Death
-Al-Suyuti menyebutkan bahwa Al-Mansur datang dalam keadaan sakit, meninggal karena perutnya di Dhu al-Hijjah, dan dimakamkan di antara Al-Hajun dan Bir Maimun di dekat [[place/mecca|Mekah]]. {cite:tarikh-khulafa-minhaj-1434 p. 426}
+## The death
+al-Suyuti says that al-Mansur came back sick, and died of a bowel complaint in Dhu al-Hijja, and was buried between al-Hajun and the Well of Maymun, near [[place/mecca|Mecca]]. {cite:tarikh-khulafa-minhaj-1434 p. 426}
 
-## Catatan
-Tanggal Gregorian (sekitar Oktober 775 M) dihitung dengan konversi, dan berita berasal dari satu sumber saja. Sumber tambahan diperlukan.
+## Note
+The Gregorian date (around October 775 CE) is derived by conversion, and the account comes from a single source. It needs an additional source.
 
 ## In al-Ya'qubi
-dia mengairi [[person/al-yaqubi|Al, Yacoubi]] Abu Ja'far al-Mansur mendapat penglihatan di mana ia melihat Nabi mengikat panji, maka saudaranya Abu al-Abbas mengangkatnya dan melangkah sebelum ia jatuh. Kemudian ia mengambilnya dan melangkah dengan menghitungnya, lalu berkata bahwa kesalahan telah berakhir dan ia meninggal hari itu. Ia mengatakan ia meninggal tiga hari sebelum Dhu al-Hijjah pada tahun 158 H, dimakamkan di Bir Maymun, dan putranya Salih memimpin doa pemakaman untuknya. Pemerintahannya berlangsung dua puluh dua tahun. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 470}
-Disebutkan bahwa ia meninggalkan putra-putranya Muhammad al-Mahdi, Saleh, Ya'qub, dan lainnya, serta putra sulungnya Ja'fara meninggal selama hidupnya. Tokoh dominan adalah Abu Ayyub al-Khuzī, yang mengambil otoritasnya tetapi marah kepadanya dan membunuhnya. Tidak diketahui apakah ada yang menggantikannya. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 470}
+[[person/al-yaqubi|Al-Ya'qubi]] relates that Abu Ja'far al-Mansur told of a dream in which the Prophet tied a banner: his brother Abu al-Abbas took it, walked a few steps and fell; then he himself took it and walked a number of steps he had counted. Those steps, he said, were now spent, and he would die that day. Al-Ya'qubi says he died on 3 Dhu al-Hijja 158 AH and was buried at Bi'r Maymun; his son Salih led the funeral prayer, and his reign had lasted twenty-two years. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 470}
+His sons included Muhammad al-Mahdi, Salih and Ya'qub; his eldest son Ja'far had died in his lifetime. The man who held most sway over him was Abu Ayyub al-Khuzi, whom he made his vizier and later, angered, put to death; no one, al-Ya'qubi adds, is known to have held sway over him after that. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 470}

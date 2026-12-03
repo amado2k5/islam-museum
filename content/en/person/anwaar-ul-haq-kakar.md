@@ -2,23 +2,22 @@
 id: person/anwaar-ul-haq-kakar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/anwaar-ul-haq-kakar.md}
+translators: []
 ---
 ## Summary
-Anwar-ul-Haq Kakar (lahir 15 Mei 1971) adalah seorang politikus Pakistan dari Balochistan yang menjabat sebagai Perdana Menteri interim kedelapan Pakistan dari 14 Agustus 2023 hingga 4 Maret 2024, masa jabatan terlama Perdana Menteri sementara. Ia telah menjadi anggota Senat Pakistan untuk Balochistan sejak 2018, setelah masa jabatan menteri sementaranya berakhir. {cite:wikipedia-anwaar-ul-haq-kakar-en} {cite:wikipedia-anwaar-ul-haq-kakar-ur}
+Anwaar-ul-Haq Kakar (born 15 May 1971) is a Pakistani politician from Balochistan who served as the eighth caretaker prime minister of Pakistan, from 14 August 2023 to 4 March 2024 — the longest tenure of any caretaker premier. He has sat in the Senate of Pakistan for Balochistan since 2018, with a break for the caretaker premiership. {cite:wikipedia-anwaar-ul-haq-kakar-en} {cite:wikipedia-anwaar-ul-haq-kakar-ur}
 
-## Masa kecil dan pendidikannya
-Kakar lahir di Muslim Bagh, di daerah Qala-e-Saifullah, Balochistan, dari suku Pashtun Kakar, dan memulai karier profesionalnya sebagai guru. Ia meraih gelar magister ilmu politik dan sosiologi dari Universitas Balochistan, mencoba belajar hukum di Birkbek College, Universitas London, tetapi tidak menyelesaikannya, dan kembali ke Pakistan pada tahun 2005. Artikel berbahasa Urdu menambahkan bahwa ia belajar di Sekolah St. Francis di Kuwait dan di Kohat Military College. {cite:wikipedia-anwaar-ul-haq-kakar-en} {cite:wikipedia-anwaar-ul-haq-kakar-ur}
+## Early life and education
+Kakar was born at Muslim Bagh, in the Qilla Saifullah district of Balochistan, into the Kakar Pashtun tribe, and began his working life as a teacher. He took a master's degree in political science and sociology from the University of Balochistan, and attempted a law degree at Birkbeck, University of London, which he did not complete; he returned to Pakistan in 2005. The Urdu article adds his schooling at St Francis school in Quetta and at Cadet College Kohat. {cite:wikipedia-anwaar-ul-haq-kakar-en} {cite:wikipedia-anwaar-ul-haq-kakar-ur}
 
-## Karier politiknya
-Kakar menjabat sebagai juru bicara resmi pemerintahan Balochistan dari 2015 hingga 2017. Pada 2016, ia mendirikan LSM 'Voice of Balochistan,' dan pada 2018, ia berpartisipasi dalam pendirian Partai Awami Balochistan serta masuk Senat. Pada Agustus 2023, ia mengundurkan diri dari majelis dan partai untuk menjaga netralitas posisi sementara, mengucapkan sumpah sebagai Perdana Menteri sementara pada 14 Agustus 2023, kemudian menyerahkan jabatan kepada Shehbaz Sharif pada 4 Maret 2024, dan kembali ke Senat pada April 2024. {cite:wikipedia-anwaar-ul-haq-kakar-en} {cite:wikipedia-anwaar-ul-haq-kakar-ar}
+## Political career
+He served as spokesperson of the Government of Balochistan from 2015 to 2017. In 2016 he founded the NGO Voice of Balochistan, and in 2018 he co-founded the Balochistan Awami Party and entered the Senate. In August 2023 he resigned from both the Senate and the party, for the neutrality of the caretaker office, and was sworn in as caretaker prime minister on 14 August 2023. He handed over to Shehbaz Sharif on 4 March 2024 and returned to the Senate in April 2024. {cite:wikipedia-anwaar-ul-haq-kakar-en} {cite:wikipedia-anwaar-ul-haq-kakar-ar}
 
-## Pemerintahan Sementara
-Pemerintahan sementara beliau menghadapi kritik yang tercatat dalam artikel tersebut sebagai kontroversi tanpa hasil yang terbukti secara pribadi: mereka menunda pemilihan umum yang seharusnya selama masa jabatannya, dan dikatakan bahwa skandal impor gandum 2024 menyebabkan kerugian yang diduga melebihi 300 miliar rupee. {cite:wikipedia-anwaar-ul-haq-kakar-en}
+## The caretaker government
+His caretaker government drew criticism, which the article records as controversy rather than as findings against him personally: the general election due under its watch was postponed, and the 2024 wheat-import affair was said to have caused losses alleged at more than Rs 300 billion. {cite:wikipedia-anwaar-ul-haq-kakar-en}
 
-## Daftar Utang
-Tidak ada dari tiga artikel yang dibaca dalam catatan ini — Inggris, Arab, atau Urdu — yang disebutkan sebagai agama Kakir, baik dalam teks maupun di infobox. Menurut aturan museum bahwa doktrin hanya dicatat jika dua sumber independen menyebutkannya, dan bahwa garis keturunan suku tidak membuktikan apa pun, kepercayaannya dicatat secara anonim. {cite:wikipedia-anwaar-ul-haq-kakar-en} {cite:wikipedia-anwaar-ul-haq-kakar-ar} {cite:wikipedia-anwaar-ul-haq-kakar-ur}
+## Faith record
+None of the three articles read for this record — English, Arabic or Urdu — names a religion for Kakar, in text or infobox. Under the museum's rule that a school is recorded only when two independent sources name it, and that tribal descent never attests, his faith is recorded as unknown. {cite:wikipedia-anwaar-ul-haq-kakar-en} {cite:wikipedia-anwaar-ul-haq-kakar-ar} {cite:wikipedia-anwaar-ul-haq-kakar-ur}
 
 ## Sources
 - The defined source entities cited above, recorded in `data/source/`.

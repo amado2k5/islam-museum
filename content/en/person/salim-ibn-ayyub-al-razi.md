@@ -2,13 +2,12 @@
 id: person/salim-ibn-ayyub-al-razi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salim-ibn-ayyub-al-razi.md}
+translators: []
 ---
 ## Overview
-Sulaym ibn Ayyub ibn Sulaym, Imam Islam dan Sheikh Abu al-Fath al-Razi al-Shafi'i, lahir pada abad kelima, lahir sekitar tahun 366 H. {cite:siyar-alam-nubala-ideas-house p.1889}
+Salim ibn Ayyub ibn Salim, the imam and shaykh al-Islam Abu al-Fath al-Razi al-Shafi'i, a memoriser of the fifth century, born around 366 AH. {cite:siyar-alam-nubala-ideas-house p.1889}
 
-## Perjalanan dan Status
-Narator dari Muhammad ibn Abd al-Malik al-Jufa'i, Muhammad ibn Ja'far al-Tamimi, Hafiz Ahmad ibn Muhammad ibn al-Basur al-Razi, dan dua sahabat Ibn Abi Hatim, Abu al-Husayn Ahmad ibn Faris al-Mu'jam, dan Abu Ahmad al-Farad. Ia menerima fiksi dari Sayyid Abu Hamid al-Isfarayni; ia menetap di Suriah sebagai budak perbatasan yang menyebarkan pengetahuan dengan harapan mendapatkan imbalan. {cite:siyar-alam-nubala-ideas-house p.1889}
+## Travels and standing
+He narrated from Muhammad ibn 'Abd al-Malik al-Ju'fi, Muhammad ibn Ja'far al-Tamimi, the hafiz Ahmad ibn Muhammad ibn al-Busayr al-Razi, the two companions of Ibn Abi Hatim, Abu al-Husayn Ahmad ibn Faris the lexicographer and Abu Ahmad al-Faradi, and took fiqh from the master Abu Hamid al-Isfarayini; he settled in Syria as a frontier devotee spreading knowledge in hope of reward. {cite:siyar-alam-nubala-ideas-house p.1889}
 
-Al-Khatib al-Baghdadi, al-Katani, Nasr al-Maqdisi, dan lainnya menceritakan darinya; al-Naseeb menggambarkannya sebagai seorang yang dapat dipercaya, seorang ahli hukum, guru pembacaan, dan seorang tradisional. Ia meninggal pada tahun 447 H. {cite:siyar-alam-nubala-ideas-house p.1889}
+Al-Khatib al-Baghdadi, al-Kattani, Nasr al-Maqdisi and others narrated from him; al-Nasib described him as trustworthy, a jurist, a teacher of recitation and a traditionist. He died in 447 AH. {cite:siyar-alam-nubala-ideas-house p.1889}

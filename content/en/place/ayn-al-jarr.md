@@ -1,13 +1,12 @@
 ---
 id: place/ayn-al-jarr
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ayn-al-jarr.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
-## Lokasi dan Nama
-Ain al-Jar adalah situs kuno penting di Bekaa, di mana pernah ada pemukiman Umayyah. Nama Arabnya, yang diucapkan saat ini di Andajar, sesuai dengan bahasa Yunani 'Jira' dan bahasa Suryani 'In Giro'. Sumber utama Sungai Litani berada di kaki Gunung Lebanon di Lebanon timur, tidak jauh dari rute modern dari Beirut ke Damaskus. Untuk waktu yang lama, danau ini tetap menjadi danau rawa yang membentang hingga Kirk-e Nuh, yang tidak sepenuhnya kering kecuali selama era Mamluk. Desa Majdal Anjar saat ini diawasi oleh sisa-sisa sebuah kuil yang kemudian diubah menjadi benteng kecil, yang tanpa diragukan lagi menunjukkan lokasi Khalqis di Lebanon kuno, ibu kota sebuah negara yang membentang dari Quile, Suriah, hingga Ituria sebelum dianeksasi oleh Romawi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 836}
+## Site and name
+'Ayn al-Jarr, an ancient and important site in the Biqa' and an Umayyad residence, bears an Arabic name now pronounced 'Andjar, which corresponds to the Greek Gerrha and the Syriac In Gero. The main source of the Litani rises at the foot of the Anti-Lebanon, not far from the modern road from Beirut to Damascus. For a long time it formed a swampy lake stretching to Karak Nuh, which was only finally drained in the Mamluk period. The remains of a temple, later converted into a small fort, still dominate the modern village of Majdal 'Anjar, and doubtless mark the site of ancient Chalcis of Lebanon, the capital of a state that extended from Coele-Syria to Ituraea before it was annexed to the Roman Empire. {cite:encyclopaedia-of-islam-2 vol. 1 p. 836}
 
-## Kota Umayyah
-Jean Sauvage mengidentifikasi peninggalan arkeologi di dalam tembok lebar dengan menara sebagai kota Umayyah yang didirikan oleh Khalifah al-Walid ibn Abd al-Malik sekitar tahun 95-96 H (714-715 M), dibangun dengan batu dari tambang di Bekaa dan kerja paksa, sebagaimana dibuktikan oleh prasasti dan papirus Aphrodit. Aliran air kontemporer dari reruntuhan menunjukkan bahwa ini adalah pemukiman pertanian, dan tidak diketahui kapan kota itu benar-benar ditinggalkan. Sumber Arab pertama kali menyebutkannya ketika Marwan ibn Muhammad mengalahkan pasukan Sulayman ibn Hisham di sana pada Safar 127 H (November 744 M), tetapi hanya sesekali disebutkan tanpa menjelaskan kondisi kota tua pada masa itu. {cite:encyclopaedia-of-islam-2 vol. 1 p. 836-837}
+## The Umayyad town
+The archaeological remains inside a vast enclosure with towers were identified by J. Sauvaget with the Umayyad town founded about 95-96 AH (714-715) by the caliph al-Walid b. 'Abd al-Malik. It was built with stone from the quarries of Kamid in the Biqa' and by forced labour, as inscriptions and the Aphrodito papyri attest. Hydraulic works contemporary with the ruins suggest that it was an agricultural settlement, but the date of its complete abandonment is not known. The Arabic texts first mention it when Marwan b. Muhammad defeated the troops of Sulayman b. Hisham there in Safar 127 AH (November 744), and they continue to mention it only in passing, without saying what state the old town was in. {cite:encyclopaedia-of-islam-2 vol. 1 p. 836-837}

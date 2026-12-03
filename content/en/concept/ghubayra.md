@@ -1,21 +1,21 @@
 ---
 id: concept/ghubayra
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ghubayra.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/ghubayra.md}
 ---
 ## Temperament
-Dingin di awal derajat pertama, dan kering di akhir derajat kedua {cite:canon-ibn-sina-print-v1 p.722}
+Cold at the beginning of the first degree, dry at the end of the second {cite:canon-ibn-sina-print-v1 p.722}
 
-## Kata kerja dan Properti
-Ia menghentikan semua aliran dan kurang astringen serta astringen dibandingkan Zaurur, karena menghambat aliran empedu ke dalam isi perut dan ketika dikonsumsi sebagai permen, memperlambat keracunan. {cite:canon-ibn-sina-print-v1 p.722}
+## Actions and properties
+It stops all flow and is less astringent and astringent than za'rur, it suppresses bile that flows into the viscera and, when taken as a dessert, it slows poisoning {cite:canon-ibn-sina-print-v1 p.722}
 
 ## Organs of the chest
-Berguna untuk batuk panas {cite:canon-ibn-sina-print-v1 p.723}
+It is beneficial for hot cough {cite:canon-ibn-sina-print-v1 p.723}
 
-## Nutrisi organ
-Ini menghentikan muntah. {cite:canon-ibn-sina-print-v1 p.723}
+## Nourishing organs
+This stops vomiting {cite:canon-ibn-sina-print-v1 p.723}
 
 ## Excretory organs
-Obat ini bermanfaat dalam kasus disentri empedu, seperti ketegangan lambung, dan muntah. Demikian pula, Zarur bermanfaat dalam kasus buang air kecil berlebihan, dan tepungnya kurang ketat untuk lambung dibandingkan Zarur; keduanya mengencang perut tetapi tidak keduanya dalam urin {cite:canon-ibn-sina-print-v1 p.723}
+It is beneficial in cases of biliary dysentery and tightens the stomach and vomiting, and likewise za'rur is beneficial in cases of excessive urination, and its flour is less tight for the stomach than za'rur; both tighten the stomach and neither tightens urine {cite:canon-ibn-sina-print-v1 p.723}

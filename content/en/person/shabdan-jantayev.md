@@ -2,27 +2,26 @@
 id: person/shabdan-jantayev
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shabdan-jantayev.md}
+translators: []
 ---
 
-# Shebdan Jantaev
+# Shabdan Jantayev
 
-Shebdan Jantayev (29 Oktober 1839 – 6 April 1912), dikenal sebagai Shebdan Batyr, adalah seorang penduduk asli Kyrgyz dari suku Sarigachish yang menjadi komandan militer dan sipil dalam dinas Rusia di Smyriche. {cite:wikipedia-shabdan-jantayev-ru}.
+Shabdan Jantayev (29 October 1839 – 6 April 1912), known as Shabdan Baatyr, was a Kyrgyz manap of the Sarybagysh tribe who became a military and civil leader in Russian service in Semirechye {cite:wikipedia-shabdan-jantayev-ru}.
 
-## Dari sandera menjadi perwira Rusia
+## From Kokand hostage to Russian officer
 
-Ia lahir di Lembah Chung Kamin, putra dari gentalist Jantai Karabkov, mengirim seorang anak laki-laki sebagai sandera ke istana Khan Khokand, bertempur di Uzun Agach pada tahun 1860, dan diangkat menjadi beka oleh Sultan Turkestan atas keberaniannya dalam mempertahankan Tashkent {cite:wikipedia-shabdan-jantayev-ru}. Setelah aneksasi Rusia atas Kyrgyzstan utara, ia masuk dinas kekaisaran dan menyelamatkan kepala wilayah Tokmak Zagrizsky dari serangan mendadak malam. Ia dianugerahi medali, pangkat Cossack setara kolonel pada tahun 1883, dan kursi di antara delegasi Smerichye pada penobatan Alexander III {cite:wikipedia-shabdan-jantayev-ru}. Ia menjabat sebagai Superior Tokmak dari tahun 1883 hingga wafatnya.
+Born in the Chong-Kemin valley, the son of the manap Jantay Karabekov, Shabdan was sent as a boy hostage to the court of the Kokand khan, fought at Uzun-Agach in 1860, and was made bek of Hazret-i Sultan (Turkestan) for his bravery in defending Tashkent {cite:wikipedia-shabdan-jantayev-ru}. After the Russian annexation of northern Kyrgyzstan he entered imperial service, rescued the Tokmak district chief Zagryazhsky from a night ambush, and was rewarded with medals, a Cossack rank equivalent to colonel in 1883, and a place among the Semirechye delegates at the coronation of Alexander III {cite:wikipedia-shabdan-jantayev-ru}. He held the Tokmak senior office from 1883 until his death.
 
-## Mediasi dan sekolahnya
+## Mediation and schools
 
-Shebdan secara luas diakui sebagai penengah dalam rekonsiliasi tahun 1876 antara otoritas Rusia dan Karamanjan Datka, serta berhasil memperjuangkan pembebasan lebih dari seratus warga Kyrgyz dan Kazakh yang dijatuhi hukuman mati {cite:wikipedia-shabdan-jantayev-ru}. Meskipun pendidikannya terbatas, ia mempromosikan pendidikan rakyatnya: ia mengirim anak-anak Kirgiz ke sekolah tata bahasa Rusia di Verny, meminta Tsar untuk mendirikan dewan Islam, sekolah, dan sekolah agama yang diajarkan di Kyrgyz, dan pada tahun 1909 mendirikan sekolah agama swasta di Kamni, tempat guru-guru terkenal Asia Tengah belajar {cite:wikipedia-shabdan-jantayev-ru}. Ia meninggal di daerah Tokmak pada 6 April 1912, dalam keadaan miskin menurut catatan resmi. {cite:wikipedia-shabdan-jantayev-ru}.
+Shabdan is widely credited with mediating the 1876 reconciliation between the Russian authorities and Kurmanjan Datka, and with petitioning successfully for the release of more than a hundred Kyrgyz and Kazakhs condemned to death {cite:wikipedia-shabdan-jantayev-ru}. Despite his own limited schooling he promoted education among his people: he sent Kyrgyz children to the Russian grammar school at Verny, petitioned the emperor for Muslim assemblies and for madrasas and schools teaching in Kyrgyz, and in 1909 opened a private madrasa at Kemin staffed by noted Central Asian teachers {cite:wikipedia-shabdan-jantayev-ru}. He died in the Tokmak district on 6 April 1912, in poverty according to the official record {cite:wikipedia-shabdan-jantayev-ru}.
 
-## Agama
+## Faith
 
-Tidak ada sumber yang dapat dibaca menyebut agama Shabdan: artikel Rusia — satu-satunya artikel tentangnya dalam bahasa apa pun — tidak mencantumkan kolom agama dalam infobox maupun klaim afiliasinya dalam kontennya, dan Wikidata tidak memiliki nilai bagi agama {cite:wikipedia-shabdan-jantayev-ru} {cite:wikidata-shabdan-jantayev}. Permohonannya untuk dewan dan sekolah Islam, serta pendirian sekolah perbuatan, adalah tindakan kehati-hatian, bukan sertifikat afiliasi. Oleh karena itu, agamanya dicatat sebagai 'tidak diketahui' tanpa peringatan: tidak ada pembacaan sekolah di mana pun.
+No source read names Shabdan's religion: the Russian article — the only article on him in any language — has no religion field in its infobox and no statement of his affiliation in its text, and Wikidata carries no religion value {cite:wikipedia-shabdan-jantayev-ru} {cite:wikidata-shabdan-jantayev}. His petitions for Muslim assemblies and madrasas and his founding of a madrasa are patronage, not attestation. His faith segment is therefore recorded as unknown, unflagged: no school reading exists anywhere.
 
 ## Sources
 
-- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

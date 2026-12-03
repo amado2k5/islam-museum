@@ -2,12 +2,17 @@
 id: building/baba-adams-mosque
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/baba-adams-mosque.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/hasan-mosque-architecture-pre-mughal-bengal-1979, printed pp. 138-140"
 ---
 ## Overview
-Masjid Baba Adam, wali pelindung wilayah ini, terletak di situs Hindu kuno Rampal di wilayah Dhaka, tempat Raja Bilal Sena membangun istananya, yang terletak setengah mil di utara Bilal Bari. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138} Ia menuliskannya dalam aksara Naskh dalam dua baris dalam bahasa Arab, dimulai dengan ayat "Dan masjid milik Allah" dan hadits tentang pembangunan masjid, kemudian mencatat bahwa Raja Al-Mu'azzam Raja Kafur membangun masjid agung ini pada masa pemerintahan Sultan Jalal al-Dunya wa al-Din Abu al-Muzaffar Fath Shah, putra Mahmoud Shah, pada pertengahan Rajab 888 H (Agustus 1483). {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138}
+The mosque of Baba Adam, the patron saint of the locality, stands at the ancient Hindu site of Rampal in Dhaka district, where Raja Ballal Sena built his palace, half a mile north of the Ballalbari. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138} Its two-line Arabic inscription in naskh opens with the verse "the mosques belong to God" and the hadith on building mosques, then records that the exalted Malik Kafur built this congregational mosque in the time of Sultan Jalal al-Dunya wa al-Din Abu al-Muzaffar Fath Shah, son of Mahmud Shah, in mid-Rajab 888 (August 1483). {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138}
 
-## Bangunannya
-Sebuah struktur sederhana dan sederhana yang lebih kecil dari masjid dengan sepuluh kubah, dibagi oleh deretan tiga lengkungan menjadi dua portiko dan tiga ceruk, ditutupi oleh enam kubah hemisfer yang telah direnovasi secara ekstensif di masa modern. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138} Dimensi luarnya adalah 43 × 36 kaki dan bagian dalamnya 34 × 22 kaki. Memiliki kolom batu yang dipahat oleh kerajinan Hindu, berdiameter 20 inci, dengan dasar oktagonal berisi enam puluh tubuh, yang disebut Asutosh Gupta sebagai 'klub Bilal Sena.' {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138} Di dinding qibla terdapat tiga mihrab, dihiasi di tengah dengan lengkungan berlobus pada kolom ukiran dan roset di kwashat-nya. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 140} Penulis percaya bahwa ia membuka jalan bagi enam masjid berkubah di Sailkupa di Jesore dan Satgaon di Hooghly. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 140}
+## The building
+It is a simple, unassuming building, smaller than the ten-domed mosques, divided by a three-arched colonnade into two aisles and three bays and roofed by six hemispherical domes much renovated in recent times. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138} It measures 43 by 36 feet outside and 34 by 22 inside and reuses carved stone pillars of Hindu workmanship, 20 inches across, octagonal at the base and sixteen-sided above, which Asutosh Gupta called the "clubs" of Ballal Sena. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138} The qibla wall has three mihrabs, the central one the most ornate, with a multi-cusped arch on carved pillars and rosettes in its spandrels. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 140} The author sees it as anticipating the six-domed mosques at Sailkuppa in Jessore and Satgaon in Hooghly. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 140}

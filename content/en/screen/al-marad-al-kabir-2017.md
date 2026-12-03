@@ -2,11 +2,10 @@
 id: screen/al-marad-al-kabir-2017
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/al-marad-al-kabir-2017.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-"Pasien Besar" adalah film komedi yang dirilis pada tahun 2017, diproduksi di Amerika Serikat, dan disutradarai oleh [[person/michael-showalter|Michael Showalter]]. Salah satu penampil paling menonjol di dalamnya [[person/zoe-kazan|Zoe Kazan]], [[person/holly-hunter|Holly Hunter]], [[person/ray-romano|Ray Romano]], [[person/kumail-nanjiani|Camille Nanjiani]] و [[person/adeel-akhtar|Adeel Akhtar]]. Sebuah komedi-drama yang disutradarai oleh Kamil Nanjiani, berdasarkan kisah cinta sejatinya dengan Emily Gordon di tengah ekspektasi pernikahan tradisional keluarga Pakistan-Amerika; film ini dinominasikan untuk Academy Award kategori Skenario Asli Terbaik. {cite:wikidata} {cite:imdb}
+"The Big Sick" is a comedy film released in 2017, produced in the United States, directed by [[person/michael-showalter|Michael Showalter]]. Its leading performers include [[person/zoe-kazan|Zoe Kazan]], [[person/holly-hunter|Holly Hunter]], [[person/ray-romano|Ray Romano]], [[person/kumail-nanjiani|Kumail Nanjiani]] and [[person/adeel-akhtar|Adeel Akhtar]]. A comedy-drama by Kumail Nanjiani about his real love story with Emily Gordon amid the traditional marriage expectations of a Pakistani-American family; nominated for the Oscar for Best Original Screenplay. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-Karya tersebut tercantum dalam indeks ruang ujian beserta data dan tautan eksternalnya.
+The work is listed in the screening room index with its data and external links.

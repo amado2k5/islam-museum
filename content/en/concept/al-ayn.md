@@ -2,18 +2,17 @@
 id: concept/al-ayn
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-ayn.md}
+translators: []
 ---
 
-## Ringkasan
-Mata jahat itu nyata, seperti yang dikatakan hadits; ia menyerang orang yang iri, jika Tuhan menghendaki, tanpa menyentuh mereka, terlepas dari kemurnian dan ingatan.
+## Summary
+The evil eye is real, as the hadith states; it strikes the envied by God's leave without touch, repelled by ruqya and remembrance.
 
 ## In the texts
-[[passage/quran-113-1|Aku mencari perlindungan pada Tuhan fajar]] · [[passage/quran-68-51|Mereka hampir saja menabrakmu dengan tatapan mereka.]]
+[[passage/quran-113-1|seek refuge in the Lord of daybreak]] · [[passage/quran-68-51|they would nearly trip you with their eyes]]
 
-## Catatan
-Dalam riwayat Amir ibn Rabi'ah dan Sahl ibn Hunayf, seseorang dibawa ke kematian; perlindungan adalah kenangan dan permohonan untuk berkat.
+## Note
+In the account of Amir ibn Rabi'a and Sahl ibn Hunayf it brought a man near death; protection is dhikr and prayers for blessing.
 
 ## In The Oxford Dictionary of Islam
-Oxford Dictionary of Islam memperlakukan mata jahat sebagai kepercayaan umum: siapa pun yang melihat atau menatap properti orang lain, karena iri pada keberuntungan mereka, dapat menyakiti, menyakiti, atau merusak mereka. {cite:oxford-dictionary-of-islam e597}
+The Oxford Dictionary of Islam treats the evil eye as a popular belief: someone who looks or stares at another person's treasured possession, out of envy at that person's good fortune, can harm, damage or ruin it. {cite:oxford-dictionary-of-islam e597}

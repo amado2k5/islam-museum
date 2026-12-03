@@ -2,17 +2,16 @@
 id: person/asha-hamdan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/asha-hamdan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-A'sha Hamdan adalah seorang penyair. Ia berada dalam pasukan yang dikirim oleh Salm ibn Ziyad ke Khujanda, dan mereka dikalahkan. {cite:futuh-buldan-maarif-1407}
+## Overview
+Al-A'sha of Hamdan, a poet. He was in the army that Salm ibn Ziyad sent to Khujanda, and they were defeated. {cite:futuh-buldan-maarif-1407}
 
-## Puisinya
-Ia membacakan ayat-ayat tentang kejadian itu di mana ia meratapi kudanya dan menyebutkan kematiannya. {cite:futuh-buldan-maarif-1407}
+## His poetry
+He said verses on that battle, lamenting his horse and describing its death. {cite:futuh-buldan-maarif-1407}
 
 ## Notes
-- Satu-satunya sumber adalah 'Conquests' karya Al-Baladhuri, tanpa nomor halaman dalam data; sumber ini membutuhkan sumber tambahan.
+- The only source is al-Baladhuri's "Futuh al-Buldan", without a page number in the data; it needs an additional source.
 
-## Ensiklopedia Islam: Perjalanan Asha Hamdan
-A'sha Hamdan, yang nama lengkapnya Abd al-Rahman ibn Abdullah, adalah seorang penyair Arab yang tinggal di Kufa pada paruh kedua abad pertama H (abad ketujuh M). Awalnya, ia adalah seorang ulama hadis dan pembaca Al-Qur'an, dan ia menikahi saudara perempuan ahli hukum populer, yang menikah dengan saudara perempuan al-A'sha. Kemudian ia beralih ke puisi dan kadang-kadang berbicara atas nama kelompok Yaman. Ia ikut serta dalam perang di provinsi al-Hajjaj dan jatuh sakit selama kampanye melawan Makran. Ia berperan dalam kampanye Abd al-Rahman ibn al-Ash'ath melawan Turki, ditangkap dan selamat dengan bantuan seorang wanita Turki yang terpesona olehnya. Ketika Ibn al-Ash'ath berbalik melawan al-Hajjaj, lidah penyair tajam itu membantunya dengan satire. Setelah kekalahan Biara Tengkorak, Ibn al-Ash'ath melarikan diri, menangkap al-A'sha, dan dibawa ke al-Hajjaj, di mana ia mengenang beberapa satirnya, namun pujian improvisasi tidak membantunya, sehingga ia langsung dieksekusi pada tahun 83 H (702 M). Puisi-puisi yang bertahan mencerminkan petualangan dan perasaan politiknya, dan puisinya, yang tetap jauh dari modernitas aliran sipil, memiliki kekuatan besar dalam puisi partisan dan garis keturunan tradisionalnya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 739}
+## Encyclopaedia of Islam: the career of A'sha Hamdan
+A'sha Hamdan, properly 'Abd al-Rahman ibn 'Abd Allah, was an Arab poet who lived in Kufa in the second half of the first/seventh century. In his early career he was a traditionist and Qur'an reader; he married a sister of the theologian al-Sha'bi, who had married a sister of al-A'sha. Later he turned to poetry and sometimes spoke for the Yamanite faction. He took part in the wars of al-Hajjaj's governorship and his health seems to have suffered on an expedition into Mukran. He took part in the campaign of 'Abd al-Rahman ibn al-Ash'ath against the Turks, was taken captive, and escaped with the help of a Turkish woman who had fallen for him. When Ibn al-Ash'ath turned against al-Hajjaj, the poet's sharp tongue helped him with satires. After the defeat at Dayr al-Jamajim Ibn al-Ash'ath fled, and A'sha was led prisoner before al-Hajjaj, who recalled some of his satires; his improvised flattery availed him nothing, and the sentence of death was carried out on the spot in 83 AH (702). The verses of his that survive reflect his adventures and political feelings; his poetry, unaffected by the modernism of the Medinese school, has considerable force in both its partisan and its conventional erotic verse. {cite:encyclopaedia-of-islam-2 vol. 1 p. 739}

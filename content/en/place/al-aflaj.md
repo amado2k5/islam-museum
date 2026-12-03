@@ -1,15 +1,14 @@
 ---
 id: place/al-aflaj
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/al-aflaj.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
 ## Summary
-Al-Aflaj adalah sebuah wilayah di bagian selatan Najd, dengan ibu kotanya Layla. Kota ini dikenal karena mata air Al-Saih dan kanal irigasi kuno yang menjadi asal namanya.
+Al-Aflaj is a district of southern Nejd, whose capital is Layla. It is known for the spring-fed pools of 'Uyun al-Sayh and for its old underground aqueducts, which give the district its name.
 
 ## Encyclopaedia of Islam account
-Ensiklopedia Islam (edisi kedua, ditandatangani oleh G. Rentz dan W. E. Mulligan) menggambarkan aflaj sebagai sebuah wilayah di Najd selatan yang membentang di tepi besar Gunung Tuwaiq, dibatasi di utara oleh Wadi Barak, di timur oleh Dataran Putih, di selatan oleh Wadi al-Makran, dan di barat oleh pasir Al-Dahi. Oasis berpenghuni terbesar di sini saat ini, dan ibu kotanya adalah Layla. Oasis ini berisi mata air Al-Sayh, yaitu kolam yang diberi makan oleh mata air, yang terbesar sepanjang sekitar satu kilometer, dan sisa-sisa sistem kanal yang dulu mengairi tanah yang lebih makmur. Nama ini berasal dari falaj (jamak aflaj), yaitu saluran bawah tanah dengan bukaan di permukaan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 255}
+The Encyclopaedia of Islam (2nd ed.), signed G. Rentz and W. E. Mulligan, describes al-Aflaj (al-Afladj) as a district in southern Nejd athwart the great cuesta of Tuwayq, bounded by Wadi Birk to the north, the plain of al-Bayad to the east, Wadi al-Makran to the south and the sands of al-Dahy to the west. Its most populous oasis and present capital is Layla. The district has the spring-fed pools of 'Uyun al-Sayh, the largest nearly a kilometre long, and remains of a system of channels that once irrigated a more prosperous land. The name comes from falaj (pl. aflaj), the underground aqueduct with surface apertures. {cite:encyclopaedia-of-islam-2 vol. 1 p. 255}
 
-Jutham adalah suku terkuat pada masa munculnya Islam, memeluk Islam pada tahun 9 H (630–631 M), dan Nabi menegaskan statusnya di wilayah tersebut. Setelah tiga abad, Jutham tetap menjadi suku pertama, dengan pusat utamanya adalah pasar Aflaj. Ketika Nasir Khusraw mengunjungi wilayah ini pada tahun 443 H (1051 M), ia mendapati wilayah tersebut hancur akibat konflik internal. Pada era abad pertengahan, Jamila menjadi suku terkuat, dan keluarga Al Sabah dan Al Khalifa, yang kemudian menjadi penguasa Kuwait dan Bahrain, bermigrasi dari perbatasan di bawah tekanan dari suku Dawasir. Penduduk wilayah ini bergabung dengan gerakan Wahhabi pada tahun 1199 H (1785 M), dan Abdulaziz Al Saud mengeksekusi para pemimpin pemberontakan Hazazni di Layla pada tahun 1328 H (1910 M). Tanggal aflaj menjadi terkenal, dan Nasir Khusraw menganggapnya lebih berkualitas daripada yang ada di Basra. {cite:encyclopaedia-of-islam-2 vol. 1 p. 256}
+At the dawn of Islam the dominant tribe was Dja'da, which embraced Islam in 9/630–1 and had its position confirmed by the Prophet. Three centuries later Dja'da remained the foremost tribe, with its chief centre at Suq al-Aflaj. In 443/1051 Nasir-i Khusraw found the district in virtual ruin from internal dissension. In the medieval age the Djumayla became the leading power, and the Al Sabah and Al Khalifa, later rulers of Kuwait and Bahrain, emigrated from al-Haddar under pressure from the Dawasir. In 1199/1785 the people of the district adhered to the Wahhabi cause, and in 1328/1910 'Abd al-'Aziz Al Sa'ud executed the rebel leaders of the Hazazina at Layla. The dates of al-Aflaj were famous, and Nasir reckoned them better than those of Basra. {cite:encyclopaedia-of-islam-2 vol. 1 p. 256}

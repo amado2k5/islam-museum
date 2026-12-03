@@ -2,22 +2,21 @@
 id: person/jalaluddin-khalji
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jalaluddin-khalji.md}
+translators: []
 ---
 
-## Sinopsis
+## Summary
 
-Jalaluddin Firuz al-Khalji (sekitar 1220 – 19 Juli 1296) adalah pendiri negara Khaliji di Delhi dan sultan pertamanya {cite:wikipedia-jalaluddin-khalji-ar}. Artikel dalam bahasa Inggris menyebutkan kelahirannya sekitar tahun 1220 {cite:wikipedia-jalaluddin-khalji-en}. Ia memerintah Kesultanan Delhi dari tahun 1290 hingga dibunuh pada tahun 1296 oleh keponakannya, Alauddin Khalji. {cite:wikipedia-jalaluddin-khalji-en}. Tidak ada teks teks yang disebut sebagai sekolah atau metode yurisprudensi sendiri, sehingga agamanya tetap tidak disebutkan dalam catatan ini {cite:wikipedia-jalaluddin-khalji-en}.
+Jalal al-Din Firuz Khalji (c. 1220 - 19 July 1296) was the founder of the Khalji dynasty of Delhi {cite:wikipedia-jalaluddin-khalji-en}. The English article gives his birth as circa 1220 {cite:wikipedia-jalaluddin-khalji-en}. He ruled the Delhi Sultanate from 1290 until his assassination in 1296 by his nephew Alauddin Khalji {cite:wikipedia-jalaluddin-khalji-en}. No prose text read names a legal school or an order for the sultan himself, so this record leaves his faith unattributed {cite:wikipedia-jalaluddin-khalji-en}.
 
-## Dari Regency ke Kesultanan
+## From regent to sultan
 
-Ia melayani negara Mamluk sebagai perwira dan naik pangkat hingga menjadi wali dari anak Sultan Kyumarth. {cite:wikipedia-jalaluddin-khalji-en}. Pada tahun 1290, Kiumars digulingkan, mengambil gelar Firuz Shah, dan mendirikan negara Khalij {cite:wikipedia-jalaluddin-khalji-en}. Artikel dalam bahasa Urdu menyebutkan bahwa ia berusia sekitar tujuh puluh tahun saat naik tahta. {cite:wikipedia-jalaluddin-khalji-ur}.
+He had served the Mamluk dynasty as an officer and rose to become regent for the child sultan Kayumars {cite:wikipedia-jalaluddin-khalji-en}. In 1290 he deposed Kayumars, took the regnal name Firuz Shah, and founded the Khalji dynasty {cite:wikipedia-jalaluddin-khalji-en}. The Urdu article notes that he was about seventy years old at his accession {cite:wikipedia-jalaluddin-khalji-ur}.
 
-## Perjanjian
+## His reign
 
-Ia digambarkan sebagai sosok yang lembut secara alami dan enggan menumpahkan darah, sifat yang juga memberikan kekuatan bagi revolusi selama masa pemerintahannya {cite:wikipedia-jalaluddin-khalji-ur}. Mereka berhasil menangkis invasi Mughal, dan setelahnya, sekelompok Mughal yang memeluk Islam menetap di dekat Delhi {cite:wikipedia-jalaluddin-khalji-en}. Ia menaklukkan Mandawar dan Jahayn, sementara upayanya merebut Ranthambore gagal. {cite:wikipedia-jalaluddin-khalji-en}. Ia menunjuk keponakannya dan saudara iparnya, Aladdin, sebagai penguasa karena ada kebencian di kamarnya. {cite:wikipedia-jalaluddin-khalji-ur}.
+Contemporaries described him as mild-mannered and reluctant to shed blood, a temper that also let rebellions gather strength in his reign {cite:wikipedia-jalaluddin-khalji-ur}. He repelled a Mongol invasion, after which a body of Mongols who had accepted Islam settled near Delhi {cite:wikipedia-jalaluddin-khalji-en}. He captured Mandawar and Jhain, while his attempt on Ranthambore failed {cite:wikipedia-jalaluddin-khalji-en}. He appointed his nephew and son-in-law Alauddin governor of Kara in Awadh {cite:wikipedia-jalaluddin-khalji-ur}.
 
-## Kematiannya
+## Death
 
-Kampanye Aladdin yang kaya di Deogiri pada tahun 1296 menimbulkan kecurigaan dan harapan Sultan {cite:wikipedia-jalaluddin-khalji-en}. Pada 19 Juli 1296, Aladdin membunuh pamannya di Kara dan naik tahta. {cite:wikipedia-jalaluddin-khalji-en}. Artikel Arab menghitung kematian sebagai 4 Ramadan 694 AH / 18 Juli 1295, yaitu satu tahun sebelum artikel berbahasa Inggris dan Wikidata tercantum; tahun itu tidak tercatat dalam catatan ini. {cite:wikipedia-jalaluddin-khalji-ar}.
+Alauddin's rich raid on Devagiri in 1296 raised the sultan's suspicions and his hopes at once {cite:wikipedia-jalaluddin-khalji-en}. On 19 July 1296, at Kara, Alauddin had his uncle assassinated and took the throne {cite:wikipedia-jalaluddin-khalji-en}. The Arabic article converts the death to 4 Ramadan 694 AH / 18 July 1295, a year earlier than the English article and Wikidata give; that year is not followed in this record {cite:wikipedia-jalaluddin-khalji-ar}.

@@ -2,11 +2,10 @@
 id: person/sayf-al-din-ibn-qudama
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sayf-al-din-ibn-qudama.md}
+translators: []
 ---
 ## Overview
-Saif al-Din ibn Qudma, Hafiz al-Hanbali — putra Sheikh al-Islam Muwaffaq al-Din ibn Qudma; lahir di pegunungan, ia banyak mendengar dari kakeknya dan Abu al-Yaman al-Kindi. Ia melakukan perjalanan dan mendengar kabar darinya di Baghdad. Ia banyak menulis dengan tulisan tangannya sendiri dan menulis karya-karya sendiri. {cite:shadharat-dhahab p. 225}
+Sayf al-Din Ibn Qudama, the Hanbali hafiz — son of Shaykh al-Islam Muwaffaq al-Din Ibn Qudama; born at al-Jabal, he heard much from his grandfather and from Abu'l-Yumn al-Kindi, travelled and heard at Baghdad, wrote much in his hand and composed. {cite:shadharat-dhahab p. 225}
 
-## Pujian kepada Al-Dhahabi
-Al-Dhahabi mengatakan bahwa ia "dapat dipercaya, penghafal yang cerdas, waspada, dengan tangan terampil, bekerja dengan pengaruh, memerintah kebenaran dan berkata jujur — dan jika hidupnya panjang, ia akan memimpin sezamannya dalam pengetahuan dan perbuatan"; ia menulis sebuah buku besar di mana ia membantah penghafal Muhammad ibn Tahir al-Maqdisi, dengan izin Yang Maha Kuasa. {cite:shadharat-dhahab p. 225}
+## Al-Dhahabi's praise
+Al-Dhahabi said he was "trustworthy, a hafiz, intelligent, alert, of a fine hand, working by the athar, commanding the right and speaking truth — had his life been long he would have led his contemporaries in knowledge and works"; he composed a large volume refuting the hafiz Muhammad b. Tahir al-Maqdisi's permission of sama'. {cite:shadharat-dhahab p. 225}

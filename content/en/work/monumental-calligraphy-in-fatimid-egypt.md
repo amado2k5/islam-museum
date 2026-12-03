@@ -2,15 +2,21 @@
 id: work/monumental-calligraphy-in-fatimid-egypt
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/monumental-calligraphy-in-fatimid-egypt.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/okane-monumental-calligraphy-fatimid-egypt scan pp. 1, 2, 5, 10"
+  translator_of: content/ar/work/monumental-calligraphy-in-fatimid-egypt.md
 ---
-## Ringkasan
-Bab untuk [[person/bernard-okane|Bernard O'Kane]] Subjudulnya adalah "Menulis di Batu, Plester, dan Kayu." Buku ini dimulai dengan [[concept/floriated-kufic|Kopi berdaun]] Ini bukan penemuan Fatimiyah, maka menelusuri tulisan bangunan Fatimiyah di Kairo secara berurutan. {cite:okane-monumental-calligraphy-fatimid-egypt p. 1}
+## Summary
+A chapter by [[person/bernard-okane|Bernard O'Kane]] subtitled "Epigraphy in Stone, Stucco, and Wood". It begins by observing that [[concept/floriated-kufic|floriated Kufic]] was not a Fatimid invention and then follows the inscriptions of Fatimid Cairo in order. {cite:okane-monumental-calligraphy-fatimid-egypt p. 1}
 
-## Jalur
-Ia pertama kali menampilkan contoh pra-Fatimiyah: batu nisan yang diukir oleh Mubarak al-Makki (Dhu al-Hijjah 243 H / Maret 858 M) di Museum Seni Islam, prasasti makam Khadijah al-Taraifiyyah di al-Qarafa al-Sughra sebelum penaklukan Fatimiyah, dan lukisan wazir Ikhshidi ibn al-Furat di lingkungan al-Sulaybah (355 H / 966 M). Kemudian prasasti plester di [[building/al-azhar|Masjid Al-Azhar]] (selesai tahun 972 M), dan prasasti batu serta plester di [[building/mosque-of-al-hakim|Masjid Al-Hakim]] (selesai tahun 1013 M), lalu struktur-struktur [[person/badr-al-jamali|Badr Al-Jamali]]: Makam al-Jiyushi di Mokattam (487 H), dan mihrab putranya Al-Aftal di Masjid Ibn Tusun, serta prasasti Gerbang Kairo [[building/bab-al-futuh|Bab al-Futuh]] و [[building/bab-al-nasr|Bab al-Nasr]] Dan pintu kesuksesan; lalu sebuah topeng [[building/al-aqmar-mosque|Masjid Al-Qamar]] (519 AH / 1125–1126 M) sebagai program tertulis paling komprehensif di bagian depan hingga saat itu. {cite:okane-monumental-calligraphy-fatimid-egypt p. 1} {cite:okane-monumental-calligraphy-fatimid-egypt p. 2} {cite:okane-monumental-calligraphy-fatimid-egypt p. 5} {cite:okane-monumental-calligraphy-fatimid-egypt p. 10}
+## Its course
+It first presents pre-Fatimid examples: a tombstone carved by Mubarak al-Makki (Dhu'l-Hijja 243/March 858) in the Museum of Islamic Art, the tomb inscription of Khadija al-Tara'ifi in the Lesser Qarafa shortly before the Fatimid conquest, and the panel of the Ikhshidid vizier Ibn al-Furat in the Saliba district (355/966). Then the stucco inscriptions of [[building/al-azhar|al-Azhar]] (completed 972), the stone and stucco of the [[building/mosque-of-al-hakim|Mosque of al-Hakim]] (completed 1013), and the works of [[person/badr-al-jamali|Badr al-Jamali]]: the Mashhad al-Juyushi on the Muqattam (487/1085), his son al-Afdal's mihrab in the Mosque of Ibn Tulun, and the inscriptions of the Cairo gates [[building/bab-al-futuh|Bab al-Futuh]], [[building/bab-al-nasr|Bab al-Nasr]] and Bab al-Tawfiq; finally the facade of the [[building/al-aqmar-mosque|Aqmar Mosque]] (519/1125–6), the most comprehensive scheme of facade inscriptions to that date. {cite:okane-monumental-calligraphy-fatimid-egypt p. 1} {cite:okane-monumental-calligraphy-fatimid-egypt p. 2} {cite:okane-monumental-calligraphy-fatimid-egypt p. 5} {cite:okane-monumental-calligraphy-fatimid-egypt p. 10}
 
-## Catatan penting
-Penulis mencatat bahwa prasasti pada pintu Badr al-Jamali memberikan gelarnya ruang lebih luas dibandingkan gelar Khalifah al-Mustansir, 'sebagai penghormatan kepada otoritas sebenarnya,' dan bahwa baris keempat prasasti Bab al-Nasr—yang memuat syahid dalam bentuk Syiah—terukir pada simbal kalung penyangga dan lebih panjang dari tiga baris di atas, menunjukkan bahwa itu adalah tambahan yang tergesa-gesa. Dalam prasasti 'al-Aqmar', prasasti dasar dengan nama Khalifah dan wazirnya al-Ma'mun diulang dua kali di fasad; di atasnya terdapat daun, dan bagian bawahnya tidak dihias di atas selembar kertas, dengan nama khalifah ditempatkan di tengah tepat di atas pintu. {cite:okane-monumental-calligraphy-fatimid-egypt p. 10}
+## Notable observations
+The author notes that on Badr al-Jamali's gates his titles take up much more space than those of the caliph al-Mustansir, "a nod to the real holder of power", and that the fourth line at Bab al-Nasr — the Shi'i form of the shahada — is carved on the voussoirs of the relieving arch and is longer than the three lines above, evidence of a hasty afterthought. At al-Aqmar the foundation inscription in the names of the caliph and his vizier al-Ma'mun appears twice on the facade, the upper floriated and the lower plain against a foliate scroll, with the caliph's name placed exactly in the middle above the doorway. {cite:okane-monumental-calligraphy-fatimid-egypt p. 10}

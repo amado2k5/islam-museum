@@ -2,16 +2,15 @@
 id: place/afshana
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/afshana.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Afshana: sebuah desa terdekat [[place/bukhara|Bukhari]], di mana [[person/ibn-sina|Anak tahun ini]] Lahir.
+Afshana: a village near [[place/bukhara|Bukhara]], where [[person/ibn-sina|Ibn Sina]] was born.
 
-Sumber tambahan diperlukan: data lokasi tidak memiliki sumber untuk informasi ini.
+An additional source is needed: the place data does not carry a source for this information.
 
 ## In Yaqut's Mu'jam al-buldan
 
-Yaqut memberikan nama dengan fatha di hamza, Sukun di alfa, fatha di kaki dengan titik, dan biarawati terakhir serta al-h. Ia menempatkan Afshna di antara desa-desa Bukhara. {cite:mujam-al-buldan-sader-1995 1 p.231}
+Yaqut gives the name with a fatha on the hamza, a sukun on the fa, a fatha on the shin with a dot, and a final nun and ha. He places Afshana among the villages of Bukhara. {cite:mujam-al-buldan-sader-1995 1 p.231}
 
-Pintu masuk ke Yaqut sangat singkat. Tidak ada deskripsi lebih lanjut tentang desa yang diberikan, sehingga rincian kelahiran anak berusia satu tahun berasal dari catatan yang ada dan sumber mereka sendiri, bukan dari Yaqt. {cite:mujam-al-buldan-sader-1995 1 p.231}
+Yaqut's entry is this short. He gives no further description of the village, so the detail about Ibn Sina's birth comes from the existing record and its own sources, not from Yaqut. {cite:mujam-al-buldan-sader-1995 1 p.231}

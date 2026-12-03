@@ -2,14 +2,13 @@
 id: group/maghrawa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/maghrawa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Magharwa berasal dari Zanat, dan menurut Ibn Khaldun, mereka termasuk suku kelas satu terbesar di Maroko. {cite:tarikh-ibn-khaldun-ibar p.1813} lihat [[group/zanata|Alzanata]].
+Maghrawa are of the Zanata, among the greatest tribes of the first rank in the Maghrib, according to Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar p.1813} See [[group/zanata|the Zanata]].
 
-## Keluarga Khazar
-Pemimpin mereka adalah keluarga Khazar: Muhammad ibn Khazar, para pengkhotbah al-Nasir, saudaranya Mabad, dan putranya al-Khayr. Mereka adalah agen negara Umayyah di Maroko hingga Bulqin ibn Ziri menyingkirkan al-Khair pada tahun 361 H dan menumpas para pezina. {cite:tarikh-ibn-khaldun-ibar p.1813}
+## The family of Khazar
+Their head was the family of Khazar: Muhammad ibn Khazar, the propagandist of al-Nasir, his brother Ma'bad, and his son al-Khayr. They were the clients of the Umayyad state in the Maghrib, until Buluggin ibn Ziri finished off al-Khayr in the year 361 AH and subdued the Zanata. {cite:tarikh-ibn-khaldun-ibar p.1813}
 
-## Setelah itu
-Raja mereka bersekutu dengan keluarga Ziri ibn Atiyah dan mendirikan negara Fez di bawah komando al-Mansur ibn Abi Amir, hingga negara Murabitab mengakhirinya. {cite:tarikh-ibn-khaldun-ibar p.1816}
+## Afterwards
+Their king allied himself with the family of Ziri ibn Atiyya, and he established the state of Fez under obedience to al-Mansur ibn Abi Amir, until the Almoravid state brought it to an end. {cite:tarikh-ibn-khaldun-ibar p.1816}

@@ -2,11 +2,10 @@
 id: work/tahrir-al-majisti
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/tahrir-al-majisti.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-"Tahrir al-Majesty" (Ulasan tentang al-Majassi) oleh [[person/nasir-al-din-al-tusi|Nasir al-Din al-Tusi]], ulasan dan komentar tentang "Al-Majsi" untuk [[person/batlamus|Ptolemy]]. Buku ini berisi tiga belas huruf yang dibagi menjadi bab-bab, dengan bagan dan tabel {cite:tahrir-majisti-bl-add-23392 p.1}.
+## Summary
+"Tahrir al-Majisti" (The Revision of the Almagest) by [[person/nasir-al-din-al-tusi|Nasir al-Din al-Tusi]], a revision and commentary on the "Almagest" of [[person/batlamus|Ptolemy]]. It has thirteen treatises divided into chapters, with diagrams and tables {cite:tahrir-majisti-bl-add-23392 p.1}.
 
-## Versi digital
-Perpustakaan Inggris memelihara naskah buku ini dengan nomor Add MS 23392. Naskah ini diterbitkan secara digital oleh Perpustakaan Nasional Qatar dan tersedia untuk dilihat secara gratis. Nada naskah menunjukkan bahwa rencananya selesai di Qazvin in Jumada al-Thani 956 AH. Ini adalah tanggal penyalinan, bukan tanggal penyusunan buku. {cite:tahrir-majisti-bl-add-23392 p.3}.
+## The digitised copy
+The British Library holds a manuscript of the book under the number Add MS 23392. Qatar National Library has published it digitally, and it can be consulted free of charge. The colophon of the manuscript states that the completion of its diagrams took place in Qazvin in Jumada II 956 AH. This is the date of copying, not the date of the book's composition {cite:tahrir-majisti-bl-add-23392 p.3}.

@@ -2,11 +2,10 @@
 id: concept/zij-sabi-year-between-equinox-or-solstice-returns
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-year-between-equinox-or-solstice-returns.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Al-Battani menyebutkan bahwa tahun adalah waktu dari matahari meninggalkan titik tetap di bola hingga bola kembali ke sana, baik dari salah satu dari dua titik ekuinoks ke titik yang sama, atau dari salah satu titik titik balik matahari ke titik yang sama, karena tidak ada awal zodiak yang lebih baik dari dua titik ini {cite:zij-sabi-nallino-byblion p.65}.
+## Summary
+Al-Battani states that the year is the time from the Sun's leaving an immovable point of the sphere until it returns to it, either from one of the two equinox points to the same point, or from one of the two solstice points to the same, since no beginnings on the zodiac are better than these points {cite:zij-sabi-nallino-byblion p.65}.
 
-## Mengapa poin-poin ini
-Teks membenarkan pilihan tersebut dengan mengatakan bahwa titik-titik ini adalah awal alami dari zodiak: mereka membagi musim, dan kembali ke sana adalah siklus musim itu sendiri. Inilah ukuran yang ia berikan [[concept/zij-sabi-year-ancients-fixed-star-return-rejected|Tahun yang dihitung dengan kembali ke bintang tetap]], dan melalui dirinya dimulailah pengamatan Al-Batani, Ptolemy, dan Hyperchus (Archus dalam buku; definisinya dibaca dari nama) {cite:zij-sabi-nallino-byblion p.65}.
+## Why these points
+The text justifies the choice by saying that these points are the natural beginnings of the zodiac: they divide the seasons, and the return to them is the cycle of the seasons itself. This is the measure he sets against [[concept/zij-sabi-year-ancients-fixed-star-return-rejected|the year counted by the return to a fixed star]], and from it the observations of al-Battani, Ptolemy and Hipparchus (the book's Arkhus; the identification is read from the name) begin {cite:zij-sabi-nallino-byblion p.65}.

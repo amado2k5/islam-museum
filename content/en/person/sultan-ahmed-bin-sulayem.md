@@ -2,21 +2,20 @@
 id: person/sultan-ahmed-bin-sulayem
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sultan-ahmed-bin-sulayem.md}
+translators: []
 ---
 
 ## Summary
 
-Sultan Ahmed bin Sulayem (lahir 1955) adalah seorang pengusaha Emirat dari Dubai yang membangun Zona Bebas Jebel Ali pada tahun 1985 dan mengubah DP World, sebagai ketua, kemudian ketua, dan CEO, menjadi salah satu operator pelabuhan terbesar di dunia. Ia mengundurkan diri dari posisinya di DP World pada 13 Februari 2026, setelah menerbitkan korespondensinya dengan Jeffrey Epstein, dan pada Juli 2026 menjadi CEO MMC Ports Malaysia. {cite:wikipedia-sultan-ahmed-bin-sulayem-en} {cite:wikipedia-sultan-ahmed-bin-sulayem-ar}
+Sultan Ahmed bin Sulayem (born 1955) is an Emirati businessman from Dubai who built the Jebel Ali Free Zone from 1985 and, as chairman and later group chairman and CEO of DP World, turned it into one of the world's largest port operators. He resigned his DP World posts on 13 February 2026 after his correspondence with Jeffrey Epstein was made public, and in July 2026 became executive chairman of Malaysia's MMC Ports. {cite:wikipedia-sultan-ahmed-bin-sulayem-en} {cite:wikipedia-sultan-ahmed-bin-sulayem-ar}
 
 ## Life
 
-Bin Sulaym lahir pada tahun 1955 di Dubai, yang saat itu merupakan bagian dari Kerajaan Trucial; ia tidak memberikan teks yang dibaca berdasarkan hari atau bulan. {cite:wikipedia-sultan-ahmed-bin-sulayem-en} {cite:wikidata-sultan-ahmed-bin-sulayem} Ia belajar ekonomi di Temple University di Amerika Serikat dan lulus dengan gelar sarjana. {cite:wikipedia-sultan-ahmed-bin-sulayem-en} Ayahnya adalah penasihat utama bagi Wangsa Maktoum yang berkuasa di Dubai. {cite:wikipedia-sultan-ahmed-bin-sulayem-en} Putranya, Ahmed Sultan bin Sulayem, memimpin Dubai Multi Commodities Centre, dan saudaranya Mohammed bin Sulayem adalah pejabat balap yang memimpin International Automobile Federation; keduanya tidak tercatat di museum, sehingga hubungan di sini hanya dalam prosa. {cite:wikipedia-sultan-ahmed-bin-sulayem-en}
+Bin Sulayem was born in 1955 in Dubai, then in the Trucial States; no text read gives a day or month. {cite:wikipedia-sultan-ahmed-bin-sulayem-en} {cite:wikidata-sultan-ahmed-bin-sulayem} He studied economics at Temple University in the United States, graduating with a BSc. {cite:wikipedia-sultan-ahmed-bin-sulayem-en} His father was a key advisor to Dubai's ruling House of Maktoum. {cite:wikipedia-sultan-ahmed-bin-sulayem-en} His son Ahmed Sultan bin Sulayem chairs the Dubai Multi Commodities Centre, and his brother Mohammed Ben Sulayem is the racing administrator who heads the FIA; neither has a record in the museum, so the ties are carried here in prose. {cite:wikipedia-sultan-ahmed-bin-sulayem-en}
 
 ## Work
 
-Bin Sulayem telah memimpin Otoritas Zona Bebas Jebel Ali sejak 1985 dan Korporasi Pelabuhan, Bea Cukai, dan Zona Bebas. Ia menjadi Ketua DP World pada 2007 dan Ketua serta CEO Grup pada 2016, memimpin pertumbuhannya menjadi salah satu operator pelabuhan terbesar di dunia; ia juga menjabat sebagai ketua non-eksekutif Virgin Hyperloop sejak 2018. {cite:wikipedia-sultan-ahmed-bin-sulayem-en} Pada 13 Februari 2026, ia mengundurkan diri dari posisinya di DP World setelah dokumen Departemen Kehakiman AS menerbitkan korespondensinya dengan Jeffrey Epstein; tidak ada tuntutan pidana yang diajukan terhadapnya terkait Epstein, dan catatan menyatakan masalah tersebut sepenuhnya dikutip oleh sumber berita yang dikutip. {cite:wikipedia-sultan-ahmed-bin-sulayem-en} {cite:wikipedia-sultan-ahmed-bin-sulayem-ar} Pada Juli 2026, ia menjadi CEO MMC Ports, operator pelabuhan terbesar di Malaysia. {cite:wikipedia-sultan-ahmed-bin-sulayem-en}
+Bin Sulayem chaired the Jebel Ali Free Zone Authority from 1985 and the Ports, Customs and Free Zone Corporation, and became chairman of DP World in 2007 and its group chairman and CEO in 2016, leading its growth into one of the world's largest port operators; he was also non-executive chairman of Virgin Hyperloop from 2018. {cite:wikipedia-sultan-ahmed-bin-sulayem-en} On 13 February 2026 he resigned his DP World posts after United States Justice Department documents made his correspondence with Jeffrey Epstein public; he has not been charged with a crime in connection with Epstein, and the record presents the matter exactly as the cited news sources do. {cite:wikipedia-sultan-ahmed-bin-sulayem-en} {cite:wikipedia-sultan-ahmed-bin-sulayem-ar} In July 2026 he became executive chairman of MMC Ports, Malaysia's largest port operator. {cite:wikipedia-sultan-ahmed-bin-sulayem-en}
 
 ## Sources
 

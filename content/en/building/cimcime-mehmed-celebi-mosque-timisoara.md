@@ -2,12 +2,17 @@
 id: building/cimcime-mehmed-celebi-mosque-timisoara
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/cimcime-mehmed-celebi-mosque-timisoara.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023, printed pp. 662"
 ---
 ## Overview
-Masjid Çimcime terletak di dalam tembok Timișoara di lingkungan yang menjadi asal namanya; masjid ini dibangun sebelum tahun 1569 oleh bendahara Timișoara, Muhammad Çelebi, yang menyumbangkan dua pabrik dan tujuh toko untuk memenuhi penghasilannya. Arsip yayasan menyimpan catatan bertanggal 1587. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 662} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 663}
+The Cimcime Mosque stood within the walls of Timişoara in the quarter named after it; it was built before 1569 by the Timişoara treasurer Mehmed Çelebi, who endowed it with two mills and seven shops for its income, and the foundations archive holds a record of it dated 1587. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 662} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 663}
 
-## Nasibnya
-Setelah Ottoman meninggalkan Timișoara, masjid ini diberikan pada tahun 1716 kepada para imam Jesuit dan digunakan untuk sementara waktu sebagai tempat penyimpanan; masjid ini menjadi gereja pada tahun 1718, dipugar pada tahun 1754, dan tetap menjadi gereja hingga tahun 1913, ketika akhirnya dibongkar sepenuhnya. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 662} Potret Timișoara yang dilukis oleh H. Ottendorf pada tahun 1663 selama periode Ottoman juga muncul. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 663}
+## Its fate
+After the Ottomans left Timişoara the mosque was given in 1716 to Jesuit priests and used for a time as a storehouse; it became a church in 1718, was repaired in 1754, and remained a church until 1913, when it was entirely demolished. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 662} A view of Timişoara drawn by H. Ottendorf in 1663 shows it in the Ottoman period. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 663}

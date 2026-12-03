@@ -2,44 +2,43 @@
 id: place/mutah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/mutah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ikhtisar
-Sebuah desa di selatan Yordania, dekat tempat Muslim melawan tentara Bizantium pada tahun 629 M.
+## Summary
+A village in southern Jordan, near whose site the Muslims fought a Byzantine army in 629 CE.
 
-## Lokasi
-Koordinat perkiraannya adalah 31.0925 N dan 35.6944 E {cite:geonames-gazetteer}.
+## Location
+Its approximate coordinates are 31.0925 N and 35.6944 E {cite:geonames-gazetteer}.
 
 ## In the museum
-Materi museum tentang tempat ini meliputi: peristiwa yang terjadi di sana: 5, Mereka yang meninggal di sana: 8.
+The museum's material on this place includes events that took place here: 5; people who died here: 8.
 
-### Peristiwa yang terjadi di sana
-- [[event/battle-of-mutah|Pertempuran Mutah]] ⁦(629م)⁩
-- [[event/mutah-khalid-command-withdrawal|Kepemimpinan Khalid ibn al-Walid dan penarikan pasukan]] ⁦(629م)⁩
-- [[event/mutah-martyrdom-of-ibn-rawaha|Kemartiran Abdullah bin Rawaha setelah keraguannya]] ⁦(629م)⁩
-- [[event/mutah-martyrdom-of-jafar|Kemartiran Ja'far ibn Abi Talib dan tusukan kudanya]] ⁦(629م)⁩
-- [[event/mutah-martyrdom-of-zayd|Kemartiran Zaid bin Haritha sebagai Komandan Pertama]] ⁦(629م)⁩
+### Events that took place here
+- [[event/battle-of-mutah|The Battle of Mu'ta]] (629 CE)
+- [[event/mutah-khalid-command-withdrawal|Khalid ibn al-Walid's command and the army's withdrawal]] (629 CE)
+- [[event/mutah-martyrdom-of-ibn-rawaha|The martyrdom of Abd Allah ibn Rawaha after his hesitation]] (629 CE)
+- [[event/mutah-martyrdom-of-jafar|The martyrdom of Jafar ibn Abi Talib, and his hamstringing of his horse]] (629 CE)
+- [[event/mutah-martyrdom-of-zayd|The martyrdom of Zayd ibn Haritha as the first commander]] (629 CE)
 
-### Mereka yang meninggal di dalamnya
-- [[person/jafar-ibn-abi-talib|Ja'far ibn Abi Talib]]
-- [[person/zayd-ibn-haritha|Zaid bin Haritha]]
-- [[person/abd-allah-ibn-rawaha|Abdullah bin Rawaha]]
-- [[person/abbad-ibn-qays-mutah|Abbad bin Qais]]
-- [[person/al-harith-ibn-al-numan-mutah|Al-Harith bin Al-Nu'man bin Asaf]]
-- [[person/masud-ibn-al-aswad-mutah|Mas'ud bin Al-Aswad bin Haritha]]
-- [[person/suraqa-ibn-amr-mutah|Suraqa bin Amr bin Atiyah]]
-- [[person/wahb-ibn-sad-ibn-abi-sarh|Wahb ibn Saad ibn Abi Sarh]]
+### People who died here
+- [[person/jafar-ibn-abi-talib|Jafar ibn Abi Talib]]
+- [[person/zayd-ibn-haritha|Zayd ibn Haritha]]
+- [[person/abd-allah-ibn-rawaha|Abd Allah ibn Rawaha]]
+- [[person/abbad-ibn-qays-mutah|Abbad ibn Qays]]
+- [[person/al-harith-ibn-al-numan-mutah|al-Harith ibn al-Nu'man ibn Usaf]]
+- [[person/masud-ibn-al-aswad-mutah|Mas'ud ibn al-Aswad ibn Haritha]]
+- [[person/suraqa-ibn-amr-mutah|Suraqa ibn Amr ibn Atiyya]]
+- [[person/wahb-ibn-sad-ibn-abi-sarh|Wahb ibn Sa'd ibn Abi Sarh]]
 
 ## What this page covers
-Halaman ini lengkap untuk peristiwa, orang, dan bangunan yang terhubung museum dengan tempat tersebut; ini bukan deskripsi sejarah lengkap; deskripsi tentang tempat dan sejarahnya dari sumber asli akan ditambahkan pada bagian mendatang.
+This page gathers what the museum links to the place: events, people and buildings. It is not a full historical description of the place. A description of the place and its history will be added from primary sources in the coming batches.
 
 ## For Sprouts
-Mu'tah adalah sebuah desa di selatan Yordania, dekat tempat Muslim melawan tentara Bizantium pada tahun 629 M.
+Mu'tah, a village in southern Jordan, near whose site the Muslims fought a Byzantine army in 629 CE.
 
 ## For Explorers
-Mu'tah adalah sebuah desa di selatan Yordania, dekat tempat Muslim melawan tentara Bizantium pada tahun 629 M. Koordinatnya kira-kira 31.0925 utara dan 35.6944 timur.
+Mu'tah, a village in southern Jordan, near whose site the Muslims fought a Byzantine army in 629 CE. Its rough coordinates are 31.0925 north, 35.6944 east.
 
 ## For Scholars
-Mu'tah adalah sebuah desa di selatan Yordania, dekat tempat Muslim melawan tentara Bizantium pada tahun 629 M. Koordinatnya kira-kira 31.0925 utara dan 35.6944 timur.
+Mu'tah, a village in southern Jordan, near whose site the Muslims fought a Byzantine army in 629 CE. Its rough coordinates are 31.0925 north, 35.6944 east.

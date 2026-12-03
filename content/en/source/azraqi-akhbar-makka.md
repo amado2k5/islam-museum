@@ -2,12 +2,10 @@
 id: source/azraqi-akhbar-makka
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/azraqi-akhbar-makka.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Berita Mekah dan Jejak-jejak yang Terkandung di dalamnya" — Al-Azraqi. Sumber utama — Buku — dalam bahasa Arab. Berita Mekah oleh Al-Azraqi (wafat setelah 250 H), salah satu buku tertua tentang sejarah dan keanekarangan Mekah. Nomor yang disebutkan adalah nomor halaman naskah yang dipindai; dan catatan kaki yang dikaitkan dengan editor mungkin sezaman dengan teks, bukan penulis.
+## Overview
+Akhbar Makka wa ma Ja'a fiha min al-Athar by al-Azraqi (d. after 250 AH), one of the oldest books on the reports and monuments of Mecca. The page numbers given are the scanner's page numbers for this copy. Notes attributed to the editor may be contemporary with the editor rather than the author. Primary source, book, in Arabic.
 
 ## Reliance on it
-Sumber ini dikutip dalam 6 catatan museum. (Akses terbuka).
+This source is cited in 6 museum records. (Open access.)

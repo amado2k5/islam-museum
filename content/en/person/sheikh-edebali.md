@@ -2,16 +2,21 @@
 id: person/sheikh-edebali
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sheikh-edebali.md}
+translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker F)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "sicill-i-osmani vol. 2 PDF p. 106"
 ---
 
-## Ringkasan
-Sheikh Idbali adalah salah satu ulama Konya yang paling terkenal, dan juga [[person/mehmed-sureyya|Mohammed Syria]] Ia menggambarkannya dalam [[work/sicill-i-osmani|Sisilia Ottoman]], dan Uthman Ghazi termasuk di antara pengikutnya. {cite:sicill-i-osmani vol. 2 PDF p. 106} Ia juga pernah memegang posisi dalam tarekat Sufi. {cite:sicill-i-osmani vol. 2 PDF p. 106}
+## Summary
+Shaykh Edebali was one of the famous scholars of Konya, as [[person/mehmed-sureyya|Mehmed Süreyya]] describes him in the [[work/sicill-i-osmani|Sicill-i Osmani]], and Osman Gazi was among his devotees. {cite:sicill-i-osmani vol. 2 PDF p. 106} He also had standing in the Sufi path. {cite:sicill-i-osmani vol. 2 PDF p. 106}
 
-## Hubungannya dengan Osman Ghazi
-Wanita Suriah itu mencatat bahwa ketika Othman Ghazi masih seorang pangeran muda, ia biasa menghadiri pertemuan Sheikh, mendapatkan persetujuannya, dan menikahi putrinya Malhoun Khatun. {cite:sicill-i-osmani vol. 2 PDF p. 106}
+## His bond with Osman Gazi
+Süreyya records that Osman Gazi, as a young prince, frequented the shaykh's lodge, won his favour, and married his daughter Malhun Hatun. {cite:sicill-i-osmani vol. 2 PDF p. 106}
 
-## Kematian dan Status
-Ia meninggal pada tahun 726 H (1326 H), empat bulan sebelum Sultan; al-Sarriya menggambarkannya sebagai seorang penafsir Al-Qur'an, tradisional, ahli hukum, dan salah satu wali yang dianggap sebagai yang pertama. {cite:sicill-i-osmani vol. 2 PDF p. 106} Entri-entri tersebut merujuk pada edisi pertama, volume satu, hlm. 312. {cite:sicill-i-osmani vol. 2 PDF p. 106}
+## Death and standing
+He died in 726 AH (1326), four months before the sultan; Süreyya calls him a Qur'an commentator, traditionist and jurist, and one of those counted among the saints. {cite:sicill-i-osmani vol. 2 PDF p. 106} The entry refers to the first edition, vol. I p. 312. {cite:sicill-i-osmani vol. 2 PDF p. 106}

@@ -2,30 +2,29 @@
 id: person/zekeriyazade-yahya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zekeriyazade-yahya.md}
+translators: []
 ---
 
-# Zakaria Zadeh Yahya Effendi
+# Zekeriyazade Yahya Efendi
 
-Zakaria Zadeh Yahya Effendi (1561–1644 M), yang dikenal hanya sebagai Sheikh al-Islam Yahya, adalah seorang cendekiawan, ahli hukum, dan penyair Ottoman dari Diwan Ottoman yang memegang jabatan agama tertinggi di negara bagian tersebut sebanyak tiga kali.
+Zekeriyazade Yahya Efendi (1561–1644), known simply as Shaykh al-Islam Yahya, was an Ottoman scholar, jurist and divan poet who held the empire's highest religious office three times.
 
-## Kehidupannya
+## Life
 
-Ia lahir di Istanbul — dan Sunnah ini diperdebatkan, karena beberapa sumber menyebutkan 960 H/1552 M dan lainnya 969 H/1561 M, dan kesaksian sezamannya mendukung 1561 M — ia adalah putra Bayramzadeh Zakaria Effendi, Sheikh al-Islam pada masa pemerintahan Murad III, dan ibunya adalah Ruqayyah. Namanya dikaitkan dengan ayahnya: Zakaria Zada, yang berarti 'anak Zakariya.' Setelah menerima pendidikan sekolah yang luar biasa, ia menjalani ibadah Haji bersama ayahnya pada tahun 994 AH / 1586 M dan naik pangkat sebagai ulama: sebagai guru di sekolah Atiq Ali Pasha dan Khaske Sultan, kemudian sebagai hakim di Aleppo, Damaskus, Bursa, dan Edirne, sebagai hakim Istanbul pada tahun 1603, sebagai hakim militer Anatolia pada tahun 1605, dan sebagai hakim tentara Rumelian sebanyak tiga kali.
+He was born in Istanbul — the year is debated, some sources giving 960/1552 and others 969/1561, with the testimony of contemporaries favouring 1561 — the son of Bayramzade Zekeriya Efendi, himself Shaykh al-Islam under Murad III, and of Rukiye. His name is simply his father's: Zekeriyazade, "son of Zekeriya". After a brilliant medrese education he made the Hajj with his father in 994/1586 and climbed the learned hierarchy rung by rung: professor at the Atik Ali Pasha and Haseki Sultan medreses, then qadi of Aleppo, Damascus, Bursa and Edirne, qadi of Istanbul in 1603, kazasker of Anatolia in 1605, and kazasker of Rumelia three times.
 
-Pada tahun 1622, Mustafa I mengangkatnya sebagai Grand Vizier Islam, tetapi perselisihan dengan Grand Vizier Kamankesh Ali Pasha mengangkatnya dalam waktu satu tahun. Ia diangkat kembali pada tahun 1625 selama masa pemerintahan Murad IV, bertahan selama tujuh tahun hingga revolusi Februari 1632, ketika massa menuntut eksekusinya di antara tujuh belas nama, dan Grand Vizier Hafiz Ahmed Pasha Ghila dibunuh; Yahya mengundurkan diri, dan diceritakan bahwa sultan muda berkata kepadanya: "Mereka menyingkirkanmu, dan aku tidak menggulingkanmu; pergilah ke peternakanmu dan doakan kami, karena ketika sultan menjadi sultan, kamu akan dianggap mufti seperti dulu." Ia kembali pada tahun 1634 M untuk masa jabatan ketiga dan mendampingi Murad IV dalam kampanye Yerevan dan Baghdad atas namanya, tetap menjabat hingga kematiannya, meskipun pada hari-hari terakhirnya pengaruh Genji Khoja disembunyikan oleh Sultan Ibrahim. Total tiga masa jabatan gubernurnya mencapai delapan belas tahun, dua bulan, dan dua puluh lima hari.
+In 1622 Mustafa I made him Shaykh al-Islam; a clash with the grand vizier Kemankes Ali Pasha cost him the post within a year. Restored in 1625 under Murad IV, he held it seven years until the revolt of February 1632, when a mob demanded his execution among seventeen names and the grand vizier Hafiz Ahmed Pasha was lynched; Yahya resigned, and the young sultan is reported to have told him, "They deposed you, but I did not — go to your farm and pray for us; when the sultan is truly sultan, you will be mufti again." In 1634 he returned for a third term, accompanied Murad IV on the Revan and Baghdad campaigns as a bringer of luck, and held the office until his death, though Cinci Hoca's hold over Sultan Ibrahim eclipsed him at the end. His three terms totalled eighteen years, two months and twenty-five days.
 
-Ia meninggal di Istanbul pada 18 Dhu al-Hijjah 1053 H, yang bertepatan dengan 27 Februari 1644 M, setelah melewati usia delapan puluh tahun; penduduk Madinah membawa peti matinya di tangan mereka, dan ia dimakamkan di sebelah sekolah ayahnya di bawah Sultan Selim. Ia tidak menikah maupun memiliki anak.
+He died in Istanbul on 18 Dhu'l-Hijja 1053 / 27 February 1644, past eighty years old; the city's people carried his coffin on their hands, and he was buried beside his father's medrese at Sultan Selim. He never married and left no children.
 
-## Puisi dan Karyanya
+## Poetry and works
 
-Puisinya memberinya ketenaran kedua. Kumpulan puisinya sebagian besar adalah puisi ghazal — lembut dalam kata, cerdas, dan intim dalam nada, dipimpin oleh deskripsi Wasaqi Nama dan Khamis — dan orientalis Inggris Gibb menempatkannya di jalur yang menghubungkan Baqi dan Nadeem; entri TEIS mencatat bahwa sezamannya seperti Sayyid Rida menyebutnya "Sultan Para Penyair Era itu," dan bahkan satir utilitarian yang keras pun tidak menyapakannya. Di antara karya ilmiahnya terdapat komentar tentang Sayyid Rida siraj al-Din al-Sajjawandi "Fara'id," Thakhmis tentang "Burda" karya al-Busiri, "Negaristan" dengan gaya Nizami "Makhzan al-Asrar," dan fatwa yang dikumpulkannya. Adapun "Insiden Sultan Osman" saat kejatuhan Osman II, itu bukan miliknya: itu karya Bustan Zada Yahya Effendi, sezamannya yang menggunakan nama yang sama dan diduga sebagai sezamannya.
+Poetry made his second fame. His *Divan* is almost all ghazals — refined, witty and intimate in diction, with a na't, a sakiname and a tahmis at its head — and the English Turkologist Gibb placed him on the line that joins Baki to Nedim; the TEIS entry records that contemporaries such as Seyyid Riza called him "sultan of the poets of the age", and that even the savage satirist Nef'i left him alone. His scholarly works include a commentary on the inheritance treatise (*Fara'iz*) of Siraj al-Din al-Sajawandi, a tahmis on al-Busiri's *Burda*, the *Nigaristan* modelled on Nizami's *Makhzan al-Asrar*, and his collected fatwas. The *Vak'a-i Sultan Osman*, an account of Osman II's fall, is not his: it belongs to Bostanzade Yahya Efendi, a contemporary namesake with whom he is easily confused.
 
-## sekte
+## Faith
 
-Tidak ada teks yang dibaca dalam catatan ini yang menyebut Yahya Effendi sebagai madhhab pribadi. Ia memimpin Dewan Ulama sebuah negara yang sekolah resminya adalah Hanafi dan Mufti Agungnya adalah Sheikh al-Islam; namun posisi tersebut bukanlah kesaksian, dan aturan museum adalah bahwa sebuah sekolah hanya dicatat jika sebuah teks membuktikannya melawan orang itu sendiri, sehingga bidang data tetap "tidak diketahui," dan kebenaran institusional disebutkan di sini sebagai gantinya.
+No text read for this record names a madhhab for Yahya Efendi personally. He headed the learned hierarchy of an empire whose official school was Hanafi, and the Shaykh al-Islam was its chief mufti; but office is not attestation, and the museum's rule records faith only where a text attests it for the man himself, so the data field stands as unknown and the institutional fact is stated here instead.
 
-## Sumber dan Metodologi
+## Sources and method
 
-Halaman ini didasarkan pada entri TEIS (Kamus Nama Sastra Turki, Universitas Ahmet Yesoy) dan artikel Wikipedia dalam bahasa Turki dan Jerman. Buku ini telah dibaca sepenuhnya dan sumber untuk kartu tersebut telah dicatat; buku Ali Al-Sallabi "Negara Ottoman" mempertahankan indeks yang tidak dapat dibaca. Dua tahun kelahiran yang bersaing disimpan dalam kartu data.
+This page rests on the TEIS biographical entry (Türk Edebiyatı İsimler Sözlüğü, Ahmet Yesevi University) and the Turkish and German Wikipedia articles, read in full and registered as the entity's sources; Ali al-Salabi's *al-Dawla al-Uthmaniyya* is retained as an unread pointer. The rival birth years are preserved in the data record.

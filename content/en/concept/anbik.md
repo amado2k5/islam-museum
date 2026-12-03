@@ -1,13 +1,12 @@
 ---
 id: concept/anbik
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/anbik.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
 ## Overview
-Al-Anbiq adalah nama Yunani untuk kepala penyuling, juga disebut kepala atau topi. Nama ini muncul pada abad ke-10 dalam terjemahan oleh Dioscorides, dalam 'Fields of Sciences,' dan dalam Al-Razi. Ia sering digambarkan sebagai salah satu penyuling air mawar. {cite:encyclopaedia-of-islam-2 vol. 1 p. 509}
+The anbik, from the Greek word for a head or cap, is the part of the distilling apparatus also called the head or cap. Al-anbik appears as early as the tenth century in a translation of Dioscorides, in the Majalih al-'Ulum and in al-Razi. Writers often describe it as one of the apparatus used for distilling rose-water. {cite:encyclopaedia-of-islam-2 vol. 1 p. 509}
 
-## Perangkat
-Perangkat distilasi lengkap terdiri dari tiga bagian: lotere (qir'a), kepala atau topi (anbiq), dan penerima (bidan). Penyuling modern menggabungkan kepala dan lotere menjadi satu bagian. Gambar perangkat Arab dalam buku Damesus "Tentang Alam Semesta" tetap terjaga, di mana lotere diletakkan di depan kepala, bukan di bawah; dalam kasus ini, kepala lotere menyerupai cangkir cangkir cangkir. Nama ini sering merujuk pada tabung keran yang dipasang hanya di atas kepala, dan anbiq juga disebut "kepala dari lot." Di antara jenis khususnya adalah anbiq buta tanpa cerat, dan anbiq berparuh. {cite:encyclopaedia-of-islam-2 vol. 1 p. 509}
+## The apparatus
+The complete distilling apparatus had three parts: the cucurbit (qar'a), the cap or head (anbik), and the receiver (qabila). Modern retorts combine the cap and the cucurbit into one. Illustrations of Arabic apparatus survive in al-Dimashqi's cosmography, where the cucurbit is placed in front of the cap rather than under it. In that case the cap resembles a cupping-glass. Often the name refers only to the faucet-pipe that fits onto the cap, and the anbik is also called the head (ra's) of the cucurbit. Special kinds include the blind anbik, without a faucet, and the anbik with a beak. {cite:encyclopaedia-of-islam-2 vol. 1 p. 509}

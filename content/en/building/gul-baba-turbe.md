@@ -2,15 +2,14 @@
 id: building/gul-baba-turbe
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/gul-baba-turbe.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
-## Ringkasan
-Makam Gul Baba berada di sebuah bukit di Buden (Budapest), Hungaria; makam ini dibangun oleh Yahya Pasha Zada Muhammad Pasha Baklerbeki Buden antara tahun 1543-1548 M, dan bergaya klasik Ottoman dengan denah kubah segi delapan {cite:yilmaz-ottoman-architecture-hungary-2024 pp.26-27}.
+## Overview
+The Tomb of Gül Baba stands on a hill in Buda (Budapest), Hungary; it was built by Yahyâ Pashazâde Mehmed Pasha, governor of Buda in 1543-48, in the classical Ottoman style — an octagonal domed structure {cite:yilmaz-ottoman-architecture-hungary-2024 pp.26-27}.
 
-## pemilik tanah
-Ghoul Baba Darwish Bakdashi adalah pengikut Tekyeh Wali Baba di Isparta. Ia ikut serta dalam kampanye Boudin atas undangan Suleiman yang Agung. Ia meninggal setelah salat Jumat pertama di Boudin pada 2 September 1541 M; Suleiman membawa peti matinya, dan hakim militer Rumeli Abu al-Saud Effendi memimpin pemakamannya, dan ia dimakamkan di bukit tempat ia dimakamkan hingga kini. {cite:yilmaz-ottoman-architecture-hungary-2024 pp.26-27}.
+## The man
+Gül Baba was a Bektashi dervish of the Veli Baba Lodge in Isparta who joined the Buda campaign at Süleyman the Magnificent's invitation and died on 2 September 1541 after the first Friday prayer in Buda; Süleyman carried his coffin, the Rumelian chief judge Ebussuud Efendi led the funeral prayer, and he was buried on the hill where the tomb now stands {cite:yilmaz-ottoman-architecture-hungary-2024 pp.26-27}.
 
-## Nasib
-Di dekat Al-Turba, sebuah Tekkadiya besar bernama Gul Baba didirikan, yang dihancurkan pada akhir pemerintahan Ottoman di Budin. Turbe diubah menjadi kapel (Kapel), sehingga menyelamatkannya dari kepunahan. Kemudian, Turba dipugar setelah kunjungan Sultan Abdulaziz ke Eropa pada tahun 1867; dipugar pada tahun 1996 dan 2018 oleh tim ahli Turki-Hungaria, tetap menjadi simbol persahabatan Turki-Hungaria. {cite:yilmaz-ottoman-architecture-hungary-2024 p.27}.
+## Fate
+A large Bektashi lodge erected beside the tomb was demolished after Ottoman rule in Buda ended, while the tomb itself, converted into a chapel, thereby survived; it became a tomb again after Sultan Abdülaziz's 1867 visit to Europe, was renovated in 1996 and 2018 by joint Turkish-Hungarian expert teams, and remains a symbol of Turkish-Hungarian friendship {cite:yilmaz-ottoman-architecture-hungary-2024 p.27}.

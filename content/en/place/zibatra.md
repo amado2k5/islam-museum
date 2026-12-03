@@ -2,18 +2,13 @@
 id: place/zibatra
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/zibatra.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Zabtra adalah benteng perbatasan Romawi kuno. Al-Baladhuri menceritakan sejarahnya melalui beberapa era. {cite:futuh-buldan-maarif-1407 p. 270} Lihat [[event/sack-of-zibatra|Serangan ke Zabara]].
+## Overview
+Zibatra is an ancient Roman fortress among the frontier posts. Al-Baladhuri relates its history across several periods. {cite:futuh-buldan-maarif-1407 p. 270} See [[event/sack-of-zibatra|The raid on Zibatra]].
 
-## Penaklukan, kehancuran, dan pembangunan berlangsung secara berurutan
-Benteng ini direbut oleh Habib ibn Maslama bersama dengan benteng Hadath lama pada masa pemerintahan Umar. Benteng ini dihancurkan oleh Bizantium pada masa pemerintahan al-Walid ibn Yazid, kemudian saat kekacauan Marwan ibn Muhammad. Al-Mansur membangunnya kembali, tetapi Romawi merusaknya, sehingga al-Rashid memulihkannya di tangan Muhammad ibn Ibrahim dan memperkuatnya. Al-Ma'mun memulihkannya dan memperkuatnya setelah melakukan serangan ke gurun rakyatnya. {cite:futuh-buldan-maarif-1407 p. 270}
+## The succession of conquest, ruin and building
+Habib ibn Maslama conquered it together with the ancient fortress of al-Hadath in the days of Umar. The Byzantines ruined it in the days of al-Walid ibn Yazid, and then in the strife of Marwan ibn Muhammad. Al-Mansur built it, and the Byzantines damaged it again. Al-Rashid restored it through Muhammad ibn Ibrahim and garrisoned it. Al-Ma'mun repaired and fortified it after a raid on the herds of its people. {cite:futuh-buldan-maarif-1407 p. 270}
 
-## Dalam Suksesi Al-Mu'tasim
-Al-Baladhuri menyebutkan bahwa orang Romawi pergi kepadanya selama kekhalifahan al-Mu'tasim, membunuh pria, menangkap wanita, dan menghancurkannya. Inilah alasan ekspedisi al-Mu'tasim ke Amorium. Kemudian ekspedisi itu dibangun kembali, diperkuat, dan dikirim, tetapi Romawi mengalahkannya, namun mereka tidak mampu mengalahkannya. {cite:futuh-buldan-maarif-1407 p. 270}
-
-Julius menyebutkan bahwa Zabtra, yang namanya dibaca sebagai Zabtra dan Zabtra, adalah benteng antara Malatya dan Sumisat, dan bahwa Romawi merebutnya pada tahun 223 H selama kekhalifahan al-Mu'tasim, kemudian Muslim merebutnya kembali. {cite:farghani-elements-astronomy p. 510} {cite:farghani-elements-astronomy p. 511}
-
-Ia menyebutkan bahwa Basil yang Agung mengirim satu pasukan dan merebutnya serta Semesat kemudian, dan seorang ahli geografi dari era Suleiman Ottoman menggambarkannya sebagai reruntuhan. {cite:farghani-elements-astronomy p. 511}
+## In the caliphate of al-Mu'tasim
+Al-Baladhuri mentions that the Byzantines came out against it in the caliphate of al-Mu'tasim, killed the men, took the women captive, and ruined it. That was the reason for al-Mu'tasim's expedition to Amorium. Then it was rebuilt, fortified and garrisoned, and the Byzantines sought to attack it but could not. {cite:futuh-buldan-maarif-1407 p. 270}

@@ -2,18 +2,17 @@
 id: question/why-fast-in-ramadan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/why-fast-in-ramadan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Jawaban singkatnya
-Puasa di bulan Ramadan adalah kewajiban dan dimulai dari [[concept/five-pillars|Lima tiang Islam]] {cite:sahih-al-bukhari 8}. Al-Qur'an mengaitkannya dengan kesalehan dalam [[passage/quran-2-183|Al-Baqarah 183]], dan disebutkan dalam [[passage/quran-2-185|Al-Baqara 185]] Dan bahwa bulan adalah bulan ketika Al-Qur'an diwahyukan.
+## Short answer
+Fasting in the month of Ramadan is obligatory, and it is one of the [[concept/five-pillars|five pillars of Islam]] {cite:sahih-al-bukhari 8}. The Qur'an links it to taqwa in [[passage/quran-2-183|Al-Baqara 183]], and mentions in [[passage/quran-2-185|Al-Baqara 185]] that the month is the one in which the Qur'an was revealed.
 
-## Jawaban rinci
-Puasa adalah menahan diri dari makanan, minuman, dan segala hal lain yang memutus puasa, dari fajar hingga matahari terbenam. Tindakan ibadah ini memiliki dimensi sosial dan spiritual, seperti amal dan doa malam, yang termasuk [[practice/sawm-ramadan|Puasa di Ramadan]] Dia menjelaskan.
+## Detailed answer
+Fasting is abstaining from food, drink and all other things that break the fast, from dawn until sunset. This act of worship has social and spiritual dimensions, such as charity and night prayer, which the entry [[practice/sawm-ramadan|Fasting in Ramadan]] explains.
 
-## Pertanyaan yang Sering Diajukan
-- Para ahli berbeda pendapat tentang bagaimana menentukan awal bulan. Ini adalah salah satu poin ketidaksepakatan yurisprudensi yang tidak dinilai oleh entri ini.
+## Common questions
+- Scholars differ over how the beginning of the month is established. This is one of the points of jurisprudential disagreement that this entry does not rule on.
 
-## Apa yang tidak disebutkan di sini
-Nantinya, buku yurisprudensi akan mencakup pengecualian puasa, apa yang dikecualikan darinya, dan putusan rinci dalam yurisprudensi.
+## Not covered here
+The concessions for fasting and who is exempt from it, and its detailed rulings in the schools of law, will be added later from the books of jurisprudence.

@@ -2,12 +2,11 @@
 id: person/mirdas-ibn-nahik
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mirdas-ibn-nahik.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Seorang pria yang pedas maag [[group/juhayna|Johina]], sekutu [[group/banu-murra|Nyonya]]. Narasi Ibn Ishaq tentang dirinya tidak menyebutkan apa pun kecuali bahwa ia dibunuh pada [[event/raid-of-ghalib-on-banu-murra|Serangan Ghalib bin Abdullah ke tanah Banu Mara]]. {cite:ibn-hisham-saqqa 4/271} [[person/usama-ibn-zayd|Osama bin Zaid]] Seorang pria dari Ansar menangkapnya. Ketika mereka membawa pedang mereka melawannya, dia berkata: "Aku bersaksi bahwa tidak ada tuhan selain Allah," maka mereka membunuhnya. Nabi menolak dan bertanya kepada Usama: "Siapa yang akan memberi kesaksian kepadamu bahwa 'Tidak ada Tuhan selain Allah'?" {cite:ibn-hisham-saqqa 4/271}
+A man of the Huraqa of [[group/juhayna|Juhayna]], an ally of [[group/banu-murra|the Banu Murra]]. Ibn Ishaq's account says nothing of him except that he was killed in [[event/raid-of-ghalib-on-banu-murra|the raid of Ghalib ibn Abdallah on the land of the Banu Murra]]. {cite:ibn-hisham-saqqa 4/271} [[person/usama-ibn-zayd|Usama ibn Zayd]] and a man of the Ansar overtook him. When they drew their swords on him he said: "I bear witness that there is no god but God", and they killed him. The Prophet disapproved of this and asked Usama: "Who will vouch for you with 'there is no god but God'?" {cite:ibn-hisham-saqqa 4/271}
 
-## Tanda Baru
-- Garis keturunannya dikaitkan dengan pembakaran Juhayna karya Ibn Hisham dari Abu Ubaydah, dan para editor menunjukkan adanya ketidakteraturan dalam penyusunan beberapa salinan. {cite:ibn-hisham-saqqa 4/271}
+## Notes on the report
+- The attribution of his lineage to the Huraqa of Juhayna is given by Ibn Hisham from Abu Ubayda, and the editors point to disorder in the wording in some copies. {cite:ibn-hisham-saqqa 4/271}

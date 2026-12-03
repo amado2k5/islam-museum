@@ -2,18 +2,24 @@
 id: practice/deccani-marbled-drawings
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/deccani-marbled-drawings.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/zebrowski-deccani-painting-1983 scan pp. 13, 132, 134, 135"
+  translator_of: content/ar/practice/deccani-marbled-drawings.md
 ---
-## Ringkasan
-Pada tahun 1912, F. R. Martin menerbitkan tiga gambar di atas kertas iris dan mengaitkannya dengan Turki Ottoman. Ia menyarankan bahwa teknik fragmentasi ini berasal dari Tabriz setidaknya sejak abad kelima belas dan kemudian pindah ke Turki pada abad keenam belas, dan warna-warna diterapkan saat kertas masih lembap. Ia menggambarkan harmoni warna-warnanya dan garis emas yang mendefinisikan ciri-cirinya, serta apresiasi para ahli Turki terhadap kertas berwarna langka dan mahal ini. {cite:zebrowski-deccani-painting-1983 p. 132}
+## Summary
+In 1912 F. R. Martin published three marbled drawings and attributed them to Ottoman Turkey, suggesting that marbling began in Tabriz at least by the fifteenth century and reached Turkey in the sixteenth, the colours applied while the paper was wet. He praised their harmonious colours and the gold lines that define their outlines, and noted how Turkish connoisseurs prized this costly, rare coloured paper. {cite:zebrowski-deccani-painting-1983 p. 132}
 
-## Teknologi
-Deskripsi paling awal tentang cat ini oleh Lord Bacon dalam 'Silva Selvarum' (1627 M) adalah bahwa orang Turki menaruh tetesan cat minyak di atas air, mengaduk air sedikit, lalu membasahi kertas tipis dengan cat itu yang keluar bergelombang dan berurat seperti marmer. {cite:zebrowski-deccani-painting-1983 p. 134} Lihat juga [[practice/manuscript-paper-and-gold-sprinkling|Pengolahan kertas naskah]].
+## The technique
+The earliest description is Lord Bacon's in Sylva Sylvarum (1627): the Turks put drops of various oiled colours on water, stir it lightly and wet thin paper with it, so that the paper comes out "waved and veined like chamolet or marble". {cite:zebrowski-deccani-painting-1983 p. 134} See also [[practice/manuscript-paper-and-gold-sprinkling|manuscript paper preparation]].
 
-## Argumen Asal-usul Deccan
-Mark Zabrovsky percaya bahwa banyak lukisan yang masih bertahan dibuat di Deccan daripada di Iran atau Turki: beberapa yang terbaik ada dalam koleksi Deccan atau diperoleh di Deccan, dan wajah serta kostum karakternya unik Bejapuri, dekat periode akhir [[person/ibrahim-adil-shah-ii|Ibrahim Adel Shah II]] dan janji [[person/muhammad-adil-shah-bijapur|Mohammad Adil Shah]], dan awan ungu, biru, dan kuning yang berputar dalam lukisan Deccan meniru efek kertas yang terfragmentasi, seperti dalam 'Deer Hunt' Bijapur. Kertas yang terfragmentasi itu sendiri digunakan dalam manuskrip Deccan sebagai daun pinggir dan catatan kaki untuk gambar. {cite:zebrowski-deccani-painting-1983 p. 134}
+## The case for a Deccani origin
+Mark Zebrowski argues that many surviving marbled drawings were made in the Deccan, not Iran or Turkey: some of the best are in Deccani collections or were acquired there; their faces and costumes are distinctly Bijapuri, close to the late years of [[person/ibrahim-adil-shah-ii|Ibrahim Adil Shah II]] and the reign of [[person/muhammad-adil-shah-bijapur|Muhammad Adil Shah]]; and the swirling mauve, blue and yellow clouds of Deccani paintings imitate marbled paper, as in the Bijapuri Deer Hunt. Marbled paper itself served in Deccani manuscripts as end-papers and painting borders. {cite:zebrowski-deccani-painting-1983 p. 134}
 
-## Topik-topiknya
-Di antaranya adalah "The Dervish and His Cat" di Museum Salar Jung, "The Kneeling Dervish" dalam koleksi Penny, dan kuda-kuda lapar yang Martin lihat diambil dari prasasti kematian Eropa, yang Annemarie Schimmel anggap sebagai simbol keinginan duniawi yang dialami Sufi untuk mencapai wahyu. {cite:zebrowski-deccani-painting-1983 p. 134} {cite:zebrowski-deccani-painting-1983 p. 135}
+## Subjects
+They include a Dervish and Pet Cat in the Salar Jang Museum, a Kneeling Dervish in the Binney Collection, and starving horses, which Martin derived from European engravings of Death and which Annemarie Schimmel reads as the lower instincts a mystic must starve to reach enlightenment. {cite:zebrowski-deccani-painting-1983 p. 134} {cite:zebrowski-deccani-painting-1983 p. 135}

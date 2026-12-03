@@ -2,11 +2,10 @@
 id: person/yaqtin-ibn-musa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yaqtin-ibn-musa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Yuqteen ibn Musa, yang dikirim Khalifah Mansur kepada Abu Muslim setelah kemenangan atas pasukan Abdullah ibn Ali, untuk mengambil harta karun {cite:muruj-al-dhahab p. 279}.
+Yaqtin ibn Musa, whom the caliph al-Mansur sent to Abu Muslim after his victory over the army of Abd Allah ibn Ali, to take the treasuries {cite:muruj-al-dhahab p. 279}.
 
 ## The report
-Ketika Abu Muslim mengatakan bahwa ia bisa dipercaya dengan darah tetapi tidak dapat dipercaya dengan harta, Yaqtin bersumpah dengan menceraikan istrinya tiga kali bahwa wajahnya hanya berubah menjadi ucapan selamat atas kemenangannya. Abu Muslim memeluknya dan mengatakan ia tahu telah menceraikan istrinya, tetapi ia setia kepada pendampingnya {cite:muruj-al-dhahab p. 279}.
+When Abu Muslim said that he could be trusted with blood but could not be trusted with property, Yaqtin swore by the divorce of his wife three times that his face had not been turned for any purpose other than congratulating him on his victory. Abu Muslim embraced him, and said that he knew he had divorced his wife, but that he had been faithful to his companion {cite:muruj-al-dhahab p. 279}.

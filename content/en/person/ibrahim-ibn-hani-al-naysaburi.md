@@ -2,11 +2,10 @@
 id: person/ibrahim-ibn-hani-al-naysaburi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-ibn-hani-al-naysaburi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Abu Ishaq Ibrahim ibn Hani al-Naysburi melakukan perjalanan mencari ilmu pengetahuan ke Baghdad, Mesir, dan Mekah, lalu menetap di Baghdad. Ia adalah orang yang dapat dipercaya dan jujur, dan Ahmad ibn Hanbal bersembunyi bersamanya selama masa Inkuisisi. {cite:muntazam-ibn-al-jawzi p. 50-51}
+## Summary
+Abu Ishaq Ibrahim ibn Hani al-Naysaburi travelled in search of knowledge to Baghdad, Egypt and Mecca, and settled in Baghdad. He was a trustworthy and righteous man, and Ahmad ibn Hanbal was in hiding with him during the time of the inquisition. {cite:muntazam-ibn-al-jawzi p. 50-51}
 
-## Adegan kematiannya
-Ahmad ibn Hanbal berkata kepada putranya Ishaq: "Aku tidak tahan dengan penyembahan yang ditawarkan ayahmu." Ia juga berkata: "Jika ada seorang pengganti di Baghdad, itu adalah Abu Ishaq al-Nasbari." Setelah kematiannya, ia berkata kepada putranya yang haus: "Bawakan air." Ketika ia berkata, "Matahari telah terbenam," ia berkata: "Siapkanlah," lalu mereka mengucapkan [[passage/quran-37-61|Al-Qur'an 37:61]]. Jiwanya pergi pada musim semi kebaikan tahun 265 H. {cite:muntazam-ibn-al-jawzi p. 50-51}
+## The scene at his death
+Ahmad ibn Hanbal said to his son Ishaq: "I cannot bear the worship that your father bears." He also said: "If there is a man among the substitutes (abdal) in Baghdad, it is Abu Ishaq al-Naysaburi." At his death, he said to his son, who was thirsty, "Bring water." When it was said, "The sun has set," he said, "Then return it," and then recited [[passage/quran-37-61|Qur'an 37:61]]. His soul departed in Rabi al-Akhir of the year 265 AH. {cite:muntazam-ibn-al-jawzi p. 50-51}

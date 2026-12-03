@@ -2,14 +2,15 @@
 id: person/ibn-nabbata
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-nabbata.md}
+translators:
+  - ai:swe-2
+provenance: { generated_by: "Claude Code (OCR-harvest worker K)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "diwan-khutab-ibn-nubata-beirut-1319 pp. front 14–16 (section added; earlier text by its original authors)" }
 ---
-## Ringkasan
-Abu Yahya ibn Nabatah, orator para pengkhotbah, Abd al-Rahim ibn Muhammad ibn Ismail ibn Nabatah al-Fariqi al-Lakhmi al-Asqalani, lahir di Mesir, diangkat sebagai pengkhotbah Aleppo oleh Sayf al-Dawla. Khotbahnya menjadi bukti pengetahuan, keluasan, dan kejeniusannya yang kuat. Secara bulat disepakati bahwa ia tidak pernah bertindak seperti khotbahnya. Ia mendorong Sayf al-Dawla untuk memperluas khotbahnya tentang jihad, dan ia mendengar beberapa diwan Al-Mutanabbi; kelahiran dan kematiannya berjarak dua ratus tahun. {cite:shadharat-dhahab p. 83-84}
+## Summary
+Abu Yahya Ibn Nabbata, the khatib of khatibs 'Abd al-Rahim ibn Muhammad ibn Isma'il ibn Nabbata al-Fariqi al-Lakhmi — 'Asqalan-born, Egyptian by domicile; he held the khitaba of Aleppo for Sayf al-Dawla, his sermons showing his power of knowledge, breadth and ready talent, and all agree none ever made sermons like his; it was he whose sermons spurred Sayf al-Dawla to expand in jihad; he heard part of his diwan from al-Mutanabbi; born and died at Mayyafariqin. {cite:shadharat-dhahab p. 83-84}
 
-## Dalam Pendahuluan 'Diwan al-Khutb' (Beirut 1319 H)
-- Navigasi Pengantar [[work/diwan-khutab-ibn-nubata|"Diwan Al-Khattab"]] Biografinya berasal dari Sejarah Ibn Khallikan. Dikatakan bahwa ia adalah imam ilmu sastra, dari masyarakat Miafariq, dan seorang pengkhotbah di Aleppo, di mana ia bertemu Abu al-Tayyib [[person/al-mutanabbi|Al-Mutanabbi]] Siap melayani Anda [[person/sayf-al-dawla|Saif al-Dawla bin Hamdan]] Mereka mengatakan bahwa ia pernah mendengar beberapa diwannya tentang dirinya. Dikatakan bahwa Sayf al-Dawla sering dikampanyekan, dan pengkhotbahnya sering menyampaikan khotbah tentang jihad untuk mendorong orang agar melakukannya, dan bahwa ia adalah orang yang benar. {cite:diwan-khutab-ibn-nubata-beirut-1319 front 14}
-- Buku ini memuat laporan "Khotbah Mimpi" yang dinarasikan oleh Taj al-Din al-Kindi beserta rangkaian transmisinya: Ia melihat Nabi di antara makam-makam dalam mimpi dekat Miafariq, sehingga ia menyebutnya "orator para orator." Laporan tersebut disajikan sebagai sebuah narasi. {cite:diwan-khutab-ibn-nubata-beirut-1319 front 14-15}
-- Komentator mengatakan bahwa tidak ada sejarawan yang menyebutkan kelahiran atau kematiannya kecuali Ibn al-Azraq al-Fariqi dalam sejarahnya: ia lahir pada tahun 335 H, wafat pada tahun 374 H, di Miyyafariqin, dan dimakamkan di sana, hidup selama tiga puluh sembilan tahun. Ia menulis beberapa khotbahnya saat berusia enam belas tahun, dan itu adalah khotbah yang ia sampaikan pada tahun 351 H. {cite:diwan-khutab-ibn-nubata-beirut-1319 front 15}
-- Diceritakan dari Al-Baha' al-Amili bahwa al-Sharif al-Radi dan saudaranya al-Murtada belajar di bawah bimbingan beliau sejak kecil. {cite:diwan-khutab-ibn-nubata-beirut-1319 front 16}
+## In the preface to the Diwan al-Khutab (Beirut, 1319 AH)
+- The preface to [[work/diwan-khutab-ibn-nubata|the Diwan of his sermons]] gives his notice from Ibn Khallikan. He was a master of the literary sciences, from Mayyafariqin, and preacher of Aleppo. There he met Abu al-Tayyib [[person/al-mutanabbi|al-Mutanabbi]] in the service of [[person/sayf-al-dawla|Sayf al-Dawla ibn Hamdan]], and he is said to have heard part of al-Mutanabbi's diwan from him. Because Sayf al-Dawla campaigned often, the preacher composed many sermons on jihad to urge people to it; he was a righteous man. {cite:diwan-khutab-ibn-nubata-beirut-1319 front 14}
+- It gives the story of "the Dream Sermon", in Taj al-Din al-Kindi's report with his chain: he saw the Prophet in a dream among the graves outside Mayyafariqin, and the Prophet called him "preacher of preachers". The story is given as a report. {cite:diwan-khutab-ibn-nubata-beirut-1319 front 14-15}
+- The commentator says he found no historian who gave his birth and death except Ibn al-Azraq al-Fariqi in his history. According to Ibn al-Azraq he was born in 335 AH and died in 374 AH at Mayyafariqin, where he was buried, so he lived thirty-nine years. He composed some sermons at sixteen, those he delivered in 351 AH. {cite:diwan-khutab-ibn-nubata-beirut-1319 front 15}
+- He quotes al-Baha' al-'Amili that al-Sharif al-Radi and his brother al-Murtada studied with him as boys. {cite:diwan-khutab-ibn-nubata-beirut-1319 front 16}

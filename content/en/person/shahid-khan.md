@@ -2,21 +2,20 @@
 id: person/shahid-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shahid-khan.md}
+translators: []
 ---
 
 ## Summary
 
-Tonton Rafiq Khan (lahir 1950) adalah seorang pengusaha Pakistan-Amerika yang memiliki Jacksonville Jaguars di American Soccer League, Fulham di Inggris, dan suku cadang Flex-in-Gate. Dia muncul di sampul Forbes pada 2012 sebagai wajah American Dream {cite:wikipedia-shahid-khan-en} {cite:wikipedia-shahid-khan-ar}.
+Shahid Rafiq Khan (born 1950) is a Pakistani-American businessman who owns the Jacksonville Jaguars of the NFL, Fulham F.C. of the Premier League and the Flex-N-Gate auto-parts company, and appeared on the cover of Forbes in 2012 as the face of the American Dream {cite:wikipedia-shahid-khan-en} {cite:wikipedia-shahid-khan-ar}.
 
-## Kehidupannya
+## Life
 
-Khan lahir pada 18 Juli 1950 di Lahore dari keluarga Muslim Punjabi kelas menengah yang bekerja di bidang konstruksi; ayahnya memiliki toko peralatan survei dan ibunya adalah guru matematika {cite:wikipedia-shahid-khan-en} {cite:wikipedia-shahid-khan-ar}. Ia pindah ke Amerika Serikat pada tahun 1967 pada usia enam belas tahun untuk belajar di University of Illinois di Urbana-Champaign, di mana ia pertama kali bekerja sebagai pencuci piring, lulus dari jurusan teknik industri pada tahun 1971 dan memperoleh kewarganegaraan Amerika pada tahun 1991 {cite:wikipedia-shahid-khan-en}.
+Khan was born on 18 July 1950 in Lahore to a middle-class Punjabi Muslim family in the construction industry; his father ran a survey-equipment shop and his mother was a professor of mathematics {cite:wikipedia-shahid-khan-en} {cite:wikipedia-shahid-khan-ar}. He moved to the United States in 1967 at sixteen to study at the University of Illinois at Urbana-Champaign, worked his first job washing dishes, graduated in industrial engineering in 1971, and became a naturalised citizen in 1991 {cite:wikipedia-shahid-khan-en}.
 
-## Karya-karyanya
+## Work
 
-Khan mendirikan Bamper Works pada tahun 1978 dan membeli Flex-in-Gate, mantan operatornya, pada tahun 1980, mengembangkannya hingga menjadi pemasok bagi Tiga Besar dan Toyota di seluruh Amerika Serikat {cite:wikipedia-shahid-khan-en} {cite:wikipedia-shahid-khan-ar}. Ia membeli Jacksonville Jaguars seharga $770 juta, dan para pemilik liga secara bulat menyetujui pada Desember 2011, menjadi pemilik tim minoritas ras pertama di liga, dan membeli Fulham dari Mohamed Al-Fayed pada Juli 2013 {cite:wikipedia-shahid-khan-en}. Ia dan putranya Tony adalah investor utama di First Elite Wrestling Federation. {cite:wikipedia-shahid-khan-en}. Khan menggambarkan dirinya dengan kata-katanya sendiri sebagai seorang Muslim, sebuah deskripsi yang tidak menyebutkan sekte, sehingga catatan agamanya tidak diketahui, meskipun pernyataannya disimpan di catatan kaki {cite:wikipedia-shahid-khan-en} {cite:wikipedia-shahid-khan-ar} {cite:wikidata-shahid-khan}.
+Khan started Bumper Works in 1978 and bought Flex-N-Gate, his former employer, in 1980, growing it into a supplier to the Big Three and to Toyota across the United States {cite:wikipedia-shahid-khan-en} {cite:wikipedia-shahid-khan-ar}. He bought the Jacksonville Jaguars for 770 million dollars, approved unanimously by NFL owners in December 2011, becoming the first ethnic-minority owner of an NFL team, and bought Fulham from Mohamed Al-Fayed in July 2013 {cite:wikipedia-shahid-khan-en}. With his son Tony he is a lead investor in All Elite Wrestling {cite:wikipedia-shahid-khan-en}. Khan has described himself in his own words as a Muslim, which names no school, so his faith is recorded as unknown with his statements preserved in the data note {cite:wikipedia-shahid-khan-en} {cite:wikipedia-shahid-khan-ar} {cite:wikidata-shahid-khan}.
 
 ## Sources
 

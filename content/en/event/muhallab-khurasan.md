@@ -2,17 +2,16 @@
 id: event/muhallab-khurasan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/muhallab-khurasan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhuri menceritakan dalam "Futuh al-Buldan" bahwa al-Hajjaj ibn Yusuf memberikan jabatan gubernur Khorasan bersama dengan orang Irak, dan mengangkat [[person/al-muhallab-ibn-abi-sufra|Al-Mahlaba ibn Abi Safra]] Dan di atasnya pada tahun 99 H. Nama tempat ini adalah Zalim ibn Suraq dari Al-Azd, dan namanya Abu Sa'id. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri relates in "Futuh al-Buldan" that al-Hajjaj ibn Yusuf was given the governorship of Khurasan along with the two Iraqs, and he appointed [[person/al-muhallab-ibn-abi-sufra|al-Muhallab ibn Abi Sufra]] over it in 99 AH. Al-Muhallab's name was Zalim ibn Sarraq, of the Azd, and his kunya was Abu Sa'id. {cite:futuh-buldan-maarif-1407}
 
-## Kampanye-kampanyenya
-Ia melancarkan banyak kampanye, menduduki Al-Khotal, yang kemudian memberontak, dan menduduki Khojenda. Bangsa Sogdian membayar upeti kepadanya, dan ia menyerang Kush dan Nasaf. {cite:futuh-buldan-maarif-1407}
+## His campaigns
+He undertook many campaigns, and conquered al-Khutal, which had rebelled, and conquered Khujanda. The Soghdians paid him tribute, and he raided Kush and Nasaf. {cite:futuh-buldan-maarif-1407}
 
-## Kematiannya
-Ia kembali dan meninggal di Zaghoul di Marw Al-Rawd di Al-Shousha. Awal penyakitnya disebabkan oleh kesedihan atas putranya [[person/al-mughira-ibn-al-muhallab|Al-Mughira ibn al-Mahlub]]. {cite:futuh-buldan-maarif-1407}
+## His death
+He returned and died at Zaghul in Marw al-Rudh at al-Shawsha. The beginning of his illness was grief for his son [[person/al-mughira-ibn-al-muhallab|al-Mughira ibn al-Muhallab]]. {cite:futuh-buldan-maarif-1407}
 
-## Apa yang tidak disebutkan di sini
-Data tersebut tidak mencakup nomor halaman. Tahun yang disebutkan (99 AH) memerlukan sumber sekunder, karena data tersebut tidak menyediakan catatan peristiwa yang bertanggal.
+## What is not covered here
+The data includes no page number. The year mentioned (99 AH) needs a second source, since the data gives no dated record of the event.

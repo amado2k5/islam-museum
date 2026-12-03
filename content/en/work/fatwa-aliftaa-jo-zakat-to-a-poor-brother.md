@@ -2,22 +2,21 @@
 id: work/fatwa-aliftaa-jo-zakat-to-a-poor-brother
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-aliftaa-jo-zakat-to-a-poor-brother.md}
+translators: []
 ---
 
-## Ringkasan
+## Summary
 
-Sebuah pertanyaan tentang memberikan zakat dan zakat al-fitr kepada saudara miskin, di mana [[group/general-iftaa-department-jordan|Administrasi Penjualan Umum di Yordania]] Ia menjawab bahwa hal ini diperbolehkan karena seorang saudara miskin termasuk di antara mereka yang berhak menerima zakat. {cite:aliftaa-jo fatwa 4211}
+A question about giving zakat and zakat al-fitr to a poor brother, in which [[group/general-iftaa-department-jordan|Jordan's General Iftaa Department]] answered that it is permitted because a poor brother is among those eligible to receive zakat. {cite:aliftaa-jo fatwa 4211}
 
 ## The question
 
-Penanya bertanya tentang memberikan zakat dan zakat al-fitr kepada saudara miskin. {cite:aliftaa-jo fatwa 4211}
+The questioner asked about giving zakat and zakat al-fitr to a poor brother. {cite:aliftaa-jo fatwa 4211}
 
 ## The answer
 
-Pemerintahan menanggapi bahwa zakat dan al-fitr dapat diberikan kepada saudara miskin. {cite:aliftaa-jo fatwa 4211} Ia menjelaskan bahwa ia termasuk dalam kategori orang yang dapat menerima zakat. {cite:aliftaa-jo fatwa 4211}
+The Department answered that zakat and zakat al-fitr may be given to a poor brother. {cite:aliftaa-jo fatwa 4211} It explained that he belongs to the categories of people who may receive zakat. {cite:aliftaa-jo fatwa 4211}
 
 ## About this record
 
-Departemen Iftaa Jenderal Yordania menerbitkan fatwa ini pada aliftaa.jo No. 4211, tertanggal 10 Februari 2026. {cite:aliftaa-jo fatwa 4211} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan badan atau cendekiawan yang menerbitkannya; tidak ada putusan khusus yang dikeluarkan mengenainya.
+Jordan's General Iftaa Department published this fatwa on aliftaa.jo as no. 4211, dated 10 February 2026. {cite:aliftaa-jo fatwa 4211} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.

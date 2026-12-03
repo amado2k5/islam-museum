@@ -2,10 +2,9 @@
 id: person/baha-al-din-al-irbili
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/baha-al-din-al-irbili.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Ali ibn Isa ibn Abi al-Fath al-Irbali, Baha' al-Din: utusan pendiri, seorang penyair. Ia menulis untuk penguasa Erbil, kemudian bertugas di Baghdad pada Diwan al-Insha', dan ayahnya adalah gubernur Erbil. Ia meninggal pada tahun 692 H (1293 M). {cite:al-aalam v.4 p.318}
+## Overview
+Ali ibn Isa ibn Abi al-Fath al-Irbili, Baha' al-Din, was an ornate prose-writer and one of the poets. He wrote for the governor of Irbil, then served in Baghdad in the chancery; his father had been governor of Irbil. He died in 692 AH (1293 CE). {cite:al-aalam v.4 p.318}
 
-Ia menulis karya sastra, termasuk 'Empat Maqamat,' 'Risalat al-Taif,' 'Kashf al-Ghumma bi Ma'rifat al-A'immah,' dan 'Kehidupan Imam Zain al-Abidin dan Muhammad al-Baqir.' {cite:al-aalam v.4 p.318}
+His literary works include al-Maqamat al-Arba', Risalat al-Tayf, Kashf al-Ghumma fi Ma'rifat al-A'imma, and Hayat al-Imamayn Zayn al-'Abidin wa-Muhammad al-Baqir. {cite:al-aalam v.4 p.318}

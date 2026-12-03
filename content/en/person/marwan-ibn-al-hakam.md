@@ -2,24 +2,24 @@
 id: person/marwan-ibn-al-hakam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/marwan-ibn-al-hakam.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Marwan ibn al-Hakam ibn Abi al-As ibn Umayyah dari [[group/banu-umayya|Umayyah]] Ia mengambil alih kekuasaan setelah kematian Muawiya ibn Yazid dan pemberontakan Ibn al-Zubayr. {cite:muruj-al-dhahab p.84-85}
 
-## Di Tentara Ifriqiya
-Dia pernah bergabung dengan tentara yang memperluasnya [[person/uthman-ibn-affan|Osman]] kepada Ifriqiya yang dipimpin oleh Abdullah ibn Sa'd ibn Abi Sarh, bersama saudaranya Al-Harith ibn Al-Hakam. Ini terkait dengan berita tersebut [[event/first-raid-on-ifriqiya|Ekspedisi Afrika Pertama]]. {cite:futuh-buldan-maarif-1407}
+## Overview
+Marwan ibn al-Hakam ibn Abi al-As ibn Umayya, of the [[group/banu-umayya|Banu Umayya]]. He took power after the death of Mu'awiya ibn Yazid and the strife of Ibn al-Zubayr. {cite:muruj-al-dhahab p.84-85}
 
-## Hari Unta
-Al-Mas'udi melaporkan bahwa pada hari unta, ketika Al-Zubayr dan Talha kembali, ia tidak peduli dari mana ia melemparkan jarinya, sehingga Talha melemparkan pergelangan kakinya dan membunuhnya. {cite:muruj-al-dhahab p.658}
+## In the army of Ifriqiya
+He was in the army that [[person/uthman-ibn-affan|Uthman]] sent to Ifriqiya under the command of Abdallah ibn Sa'd ibn Abi Sarh, together with his brother al-Harith ibn al-Hakam. This connects to the account of [[event/first-raid-on-ifriqiya|the first raid on Ifriqiya]]. {cite:futuh-buldan-maarif-1407}
 
-## Suksesi dan Kematiannya
-Al-Mas'udi menyebutkan bahwa ia memindahkan sumpah setia dari Khalid ibn Yazid kepada putranya Abd al-Malik. Ada dua catatan mengenai kematiannya: dikatakan bahwa istrinya adalah seorang gadis, um Khalid, yang meletakkan bantal di wajahnya hingga ia meninggal, dan dikatakan bahwa istrinya memberinya susu beracun. Ia berusia sembilan bulan dan meninggal pada usia enam puluh tiga tahun. {cite:muruj-al-dhahab p.84-85}
+## The day of the Camel
+Al-Mas'udi relates that on the day of the Camel, when al-Zubayr and Talha withdrew, he said that he did not mind from which direction he shot. He shot Talha in his elbow, and killed him. {cite:muruj-al-dhahab p.658}
 
-## Karyanya untuk Khalifa bin Khayyat
-dia stempel [[person/khalifa-ibn-khayyat|Khalifa bin Khayyat]] Berita dari era ini mengenai penamaan pekerja dan pemegang jabatan. Ia mengutip mereka di sini sesuai urutannya, bersama dengan baris-baris yang dikoreksi editor dari sumber-sumber berikutnya untuk memperjelasnya. {cite:tarikh-khalifa-umari-1985 p. 263}
+## His succession and death
+Al-Mas'udi says that he turned the oath of allegiance from Khalid ibn Yazid to his son Abd al-Malik. There are two reports of his death: it is said that his wife Fakhita, the mother of Khalid, placed a cushion over his face until he died, and it is said that she gave him poisoned milk to drink. His days were nine months, and he died aged sixty-three. {cite:muruj-al-dhahab p.84-85}
 
-- **Kondisi:** Yahya bin Qais Al-Ghassani {cite:tarikh-khalifa-umari-1985 p. 263}
-- **Penulis:** [[person/sarjun-ibn-mansur|Sargon bin Mansur al-Roumi]] {cite:tarikh-khalifa-umari-1985 p. 263}
-- **Al-Hajib:** Abu Sahl Al-Aswad adalah budaknya yang telah dibebaskan (awalnya 'Abu Nahshal', dikoreksi dari catatan kaki) {cite:tarikh-khalifa-umari-1985 p. 263}
+## His officials in Khalifa ibn Khayyat
+[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] closes his account of this reign by naming its governors and office-holders. They are given here in his order; lines the editor restored from later authors are marked as such. {cite:tarikh-khalifa-umari-1985 p. 263}
+
+- **Police:** Yahya ibn Qays al-Ghassani {cite:tarikh-khalifa-umari-1985 p. 263}
+- **Secretary:** [[person/sarjun-ibn-mansur|Sarjun ibn Mansur al-Rumi]] {cite:tarikh-khalifa-umari-1985 p. 263}
+- **Chamberlain:** Abu Sahl al-Aswad, his mawla (the manuscript has «Abu Nahshal»; corrected from the margin) {cite:tarikh-khalifa-umari-1985 p. 263}

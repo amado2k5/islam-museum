@@ -2,13 +2,12 @@
 id: person/al-rabi-ibn-yunus
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-rabi-ibn-yunus.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Rabi' ibn Yunus, hamba Khalifah al-Mansur, menurut al-Balduri. Dia adalah al-Rabi' ibn Yunus ibn Muhammad ibn Abi Farwah Abd al-Rahman ibn al-Aswad, yang termasuk di antara tawanan dan yang dibeli Uthman untuk menggali makam. {cite:futuh-buldan-maarif-1407}
+Al-Rabi' ibn Yunus, chamberlain of the caliph al-Mansur, according to al-Baladhuri. He is al-Rabi' ibn Yunus ibn Muhammad ibn Abi Farwa Abd al-Rahman ibn al-Aswad, who was among the captives, and whom Uthman bought to dig graves. {cite:futuh-buldan-maarif-1407}
 
-## Di Al-Masoudi
-Al-Mas'udi menceritakan bahwa ia membawa kabar kepergian Muhammad ibn Abdullah kepada Al-Mansur pada tengah hari saat Al-Mansur sedang tidur. Al-Mansur memerintahkan Hammad Al-Turki untuk membuka pintu, dan ia mendengarnya, sehingga ia bangkit untuk membukanya sendiri. Ia mengirimkannya bersama kepala Ibrahim kepada ayahnya Abdullah di penjara. {cite:muruj-al-dhahab p. 286-288}
+## In al-Mas'udi
+Al-Mas'udi relates that he brought al-Mansur the report of the coming out of Muhammad ibn Abd Allah at the time of midday, while al-Mansur was asleep. Al-Mansur ordered Hammad al-Turki to open the door, and heard, and got up to open it himself. He sent him with the head of Ibrahim to his father Abd Allah in prison. {cite:muruj-al-dhahab p. 286-288}
 
-Tahun kematian tidak tercantum dalam data, dan mengaitkan garis keturunannya dengan keluarga yang disebutkan di sini hanya bergantung pada Beldouri dan memerlukan konfirmasi.
+The death year is not in the data, and the link of his lineage to the captivity mentioned here rests on al-Baladhuri alone, and needs confirmation.

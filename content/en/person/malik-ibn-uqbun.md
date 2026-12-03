@@ -2,17 +2,16 @@
 id: person/malik-ibn-uqbun
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/malik-ibn-uqbun.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Malik ibn Uqboun, salah satu Sabian dari Harran. Al-Mas'udi menyebutnya sebagai penerjemah tulisan Siria di gerbang Kompleks Sabian. {cite:muruj-al-dhahab p.542-543}
+Malik ibn Uqbun, one of the Harranian Sabians. Al-Mas'udi mentions him as the interpreter of a Syriac writing at the door of the Sabians' assembly. {cite:muruj-al-dhahab p.542-543}
 
-## Tulisan di pintu
-Al-Mas'udi melihat sebuah prasasti Siria di pintu Asosiasi Sabian, yang dikatakan Plato: "Siapa pun yang mengenal dirinya sendiri menjadi ilahi." Malik ibn Uqboun dan lainnya menjelaskan hal ini. {cite:muruj-al-dhahab p.546}
+## The writing on the door
+Al-Mas'udi saw on the knocker of the door of the Sabians' assembly a writing in Syriac, a saying of Plato: "Whoever knows himself becomes divine." Malik ibn Uqbun and others explained it. {cite:muruj-al-dhahab p.546}
 
-## Pertukaran dengan Almasoudi
-Al-Mas'udi berbicara kepadanya dengan beberapa hal yang telah ia pelajari tentang keadaan mereka. Ia mengakui sebagian hal ini dan menyangkal beberapa yang dikatakan tentang pengorbanan tersebut. {cite:muruj-al-dhahab p.542-543}
+## His exchange with al-Mas'udi
+Al-Mas'udi addressed him with some of what had reached him about their conditions. He acknowledged some of it and denied some of what was said about the sacrifices. {cite:muruj-al-dhahab p.542-543}
 
-Al-Masoudi menyebutkan pertemuan di Jurjan di satu tempat, dan data tersebut membingungkan "Jarran" dan "Jurjan"; sumbernya perlu ditinjau.
+Al-Mas'udi mentions the assembly at Jurjan in one place, and the data confuse "Jaran" with "Jurjan"; the source needs review.

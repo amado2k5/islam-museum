@@ -2,27 +2,24 @@
 id: person/said-ibn-jubayr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/said-ibn-jubayr.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation", "Devin (SWE-2 Medium)"]
 ---
-## Ringkasan
-Sa'id ibn Jubayr dibunuh oleh al-Hajjaj. Al-Tabari menyebutkan pembunuhannya pada tahun sembilan puluh empat. {cite:tabari-tarikh-abu-al-fadl p.487} Adapun al-Shirazi di Tabaqat al-Fuqaha, ia mengatakan ia meninggal pada tahun sembilan puluh lima, dan perselisihan tersebut tercatat dalam data museum dan belum terselesaikan. {cite:tabaqat-fuqaha-abbas-1981 p.44}
+## Overview
+Sa'id ibn Jubayr was killed on the orders of al-Hajjaj. al-Tabari reports his death in the year ninety-four AH {cite:tabari-tarikh-abu-al-fadl p.487}. Al-Shirazi, in Tabaqat al-Fuqaha', says that he died in the year ninety-five {cite:tabaqat-fuqaha-abbas-1981 p.44}. The difference is recorded in the museum's data and has not been settled.
 
-Al-Mas'udi menceritakan percakapan antara dirinya dan Al-Hajjaj ketika ia memenangkan Al-Hajjaj, bahwa ia tertawa saat hampir dibunuh, dan berdoa agar Tuhan tidak membiarkan Al-Hajjaj menggantikan siapa pun setelahnya. Ia kemudian mengatakan bahwa Al-Hajjaj hanya hidup lima belas malam setelahnya. {cite:muruj-al-dhahab p.154-155}
+## His last words
+Al-Mas'udi narrates a dialogue between him and al-Hajjaj when al-Hajjaj took him captive. He laughed as he was turned to be killed, and prayed that God would not give al-Hajjaj power over anyone after him. Al-Mas'udi says that al-Hajjaj lived after him only fifteen nights {cite:muruj-al-dhahab p.154-155}.
 
-## Biografinya di Taqrib al-Tahdhib
-Ibn Hajar berkata: Sa'id ibn Jubayr al-Asadi, budak mereka yang dibebaskan di Kufi, dapat dipercaya, seorang ahli hukum yang dapat diandalkan, sejak tahun ketiga, dan riwayatnya dari Aisha, Abu Musa, dan lainnya adalah riwayat mursal. Ia dibunuh sebelum al-Hajjaj pada tahun sembilan puluh lima H dan tidak menyelesaikan lima puluh tahun H {cite:taqrib-al-tahdhib p.223}. Dan dalam Kashif al-Dhahabi al-Mudhamim dalam edisi: Ia menceritakan dari Ibn Abbas dan Abdullah ibn Mughaffal, dan al-A'mash serta Abu Bishr menceritakan darinya, dan dikatakan bahwa ia dibunuh sebagai syahid dalam Sha'ban {cite:taqrib-al-tahdhib p.223}.
+## His entry in Taqrib al-Tahdhib
+Ibn Hajar writes: Sa'id ibn Jubayr al-Asadi, their mawla, of Kufa — trustworthy, firmly established, a jurist, of the third layer; his narrations from 'A'isha and Abu Musa and the like are mursal; he was killed at the hands of al-Hajjaj in 95 AH before completing fifty years of age {cite:taqrib-al-tahdhib p.223}. The Kashif al-Dhahabi material embedded in this edition adds: he narrated from Ibn Abbas and Abd Allah ibn Mughaffal; al-A'mash and Abu Bishr narrated from him, and it is said he was killed in Sha'ban as a martyr {cite:taqrib-al-tahdhib p.223}.
 
-## Di headsetnya
-Ibn Hajar menyampaikan pertanyaan para ulama tentang Sa'id mendengar dari para sahabat: Abu Dawood mengatakan ia mendengar dari Amr ibn Harith, tetapi tidak ada bukti bahwa ia mendengar dari Abdullah ibn Mughaffal, maupun dari Abu Huraira, maupun dari Abu Musa; dan ia melaporkan dari Ahmad bahwa riwayatnya dari Aisha adalah mursal {cite:taqrib-al-tahdhib p.223}.
+## On whom he heard
+Ibn Hajar reports the scholars' questions about whom Sa'id heard from the Companions: Abu Dawud said he heard from Amr ibn Hurayth, but hearing was not established for him from Abd Allah ibn Mughaffal, Abu Hurayra or Abu Musa; Ahmad is cited that his narration from 'A'isha is mursal {cite:taqrib-al-tahdhib p.223}.
 
-## Untuk pengunjung muda
-Sa'id ibn Jubayr adalah salah satu ahli hukum besar Kufa pada generasi Tabi'in. Ia menceritakan dari Ibn Abbas dan sahabat-sahabat lainnya, dan dibunuh oleh al-Hajjaj ibn Yusuf sekitar tahun sembilan puluh lima H {cite:taqrib-al-tahdhib p.223}.
+## For younger visitors
+Sa'id ibn Jubayr was one of the great jurists of Kufa in the generation after the Companions. He narrated from Ibn Abbas and other Companions, and was killed by al-Hajjaj ibn Yusuf around the year 95 of the Hijra {cite:taqrib-al-tahdhib p.223}.
 
-## Catatan untuk Peneliti
-- Taqrib al-Tahdhib, biografi 2278 (Survei Koleksi Buku, hlm. 223).
-- Dalam kematiannya: Al-Taqrib dan Al-Shirazi pada tahun 95 H, dan di Al-Tabari pada tahun 94 H; perselisihan ini tercatat dalam data catatan dan belum terselesaikan.
-- 'Thabat' dalam mendeskripsikan berarti presisi dan sering menghafal.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengidentifikasinya sebagai Abu Muhammad al-Walabi, mantan mereka al-Asadi al-Kufi, imam, penghafal, pembaca, dan penafsir di antara para pengikut, lahir pada tahun 45 H. Diceritakan bahwa ia berada di Isfahan, di mana ia tidak berbicara (narasi), lalu kembali ke Kufa dan menceritakan narasi, mengatakan ia menyebarkan pengetahuannya di mana pun ia tahu, dan bahwa Ibn Abbas biasa merujuk orang-orang Kufa kepadanya jika mereka berkonsultasi dengannya {cite:islamenc 108/10185}.
+## Notes for researchers
+- Taqrib al-Tahdhib, entry 2278 (Majmu'at al-kutub scan, p. 223).
+- On his killing: al-Taqrib and al-Shirazi give 95 AH; al-Tabari gives 94 — the divergence is recorded in the data and unsettled.
+- "Thabat" in al-Taqrib's description means precision and strong retention.

@@ -2,39 +2,38 @@
 id: person/mustafa-haji-ismail
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mustafa-haji-ismail.md}
+translators: []
 ---
 
-## Ringkasan
+## Summary
 
-Mustafa Haji Ismail Haroon adalah seorang cendekiawan dan pengkhotbah Somalia, yang digambarkan oleh The Somali Guardian pada Januari 2026 sebagai "cendekiawan agama paling terkemuka di Somalia."{cite:somaliguardian-mustafe-2026} Kuliah dan pelajarannya didengar dalam bahasa Somalia di Somalia dan diaspora: Jumlah pelanggan saluran YouTube pribadinya, 'Sheekh Mustafe Official Channel,' mencapai 452.000 pelanggan, dengan 38.987.658 penayangan di 295 klip. Statistik saluran tersebut dibaca pada 4 November 2026.{cite:youtubers-me-sheekh-mustafe} Ia dikenal di Somalia sebagai 'Shiikh Mustafe Xaaji Ismaaciil Xaaji Haaruun,' dan item Wikidata-nya (Q124099593) berjudul 'Mustafe Haji Ismail Harun' dan digambarkan sebagai 'seorang cendekiawan dan filsuf Somalia Norwegia.'{cite:wikidata-mustafa-haji-ismail}
+Mustafa Haji Ismail Harun is a Somali scholar and preacher whom Somali Guardian described in January 2026 as "Somalia's most prominent religious scholar".{cite:somaliguardian-mustafe-2026} His lectures and lessons in the Somali language are heard in Somalia and across the diaspora: his own YouTube channel, Sheekh Mustafe Official Channel, counted 452,000 subscribers, and its 295 videos had been viewed 38,987,658 times, as the channel's statistics were read on 4 November 2026.{cite:youtubers-me-sheekh-mustafe} In Somali he is named "Shiikh Mustafe Xaaji Ismaaciil Xaaji Haaruun", and his Wikidata item (Q124099593) carries the label "Mustafe Haji Ismail Harun" and the description "Norwegian-Somali ulama and philosopher".{cite:wikidata-mustafa-haji-ismail}
 
-## Kehidupan Awal dan Pendidikan
+## Early life and education
 
-Satu-satunya sumber naratif yang tersedia untuk biografinya adalah biografi yang diterbitkan di Medium pada Desember 2024 tanpa sumber yang dikutip; oleh karena itu, materinya diceritakan di sini sebagai atribusi kepada Medium tersebut, dan hanya yang sesuai dengan deskripsi elemen Wikidata yang menyebutkan studinya di Universitas Nasional Somalia yang dijadikan acuan.{cite:medium-mustafa-biography}{cite:wikidata-mustafa-haji-ismail} Menurut biografi, ia lahir di pedesaan Burao dari keluarga yang pernah tinggal di Aden untuk sementara waktu. Ayahnya dan beberapa kakek adalah sheikh, sehingga ia menerima pendidikan Al-Qur'an pertamanya di sekolah 'Doksi', kemudian melanjutkan sekolah dasar di Burau dan mendaftar di sebuah institusi teknik di sana.{cite:medium-mustafa-biography} Ringkasan tersebut menyebutkan bahwa ia meraih gelar sarjana teknik elektro dari Universitas Nasional Somalia pada tahun 1980 dan mempelajari ilmu Islam di bawah bimbingan para sheikh di negara tersebut.{cite:medium-mustafa-biography} Biografi juga menyebutkan tahun 1956 sebagai tanggal lahirnya, namun tidak ditemukan sumber terpercaya yang mengonfirmasi tanggal lahir tersebut, karena tidak ada tanggal lahir yang tercatat dalam data catatan ini.{cite:medium-mustafa-biography}
+The only narrative source available for his life is a biography published on Medium in December 2024 with no sources cited; its material is therefore related here as its account, and relied on only where it agrees with the description on the Wikidata item, which records his education at Somali National University.{cite:medium-mustafa-biography}{cite:wikidata-mustafa-haji-ismail} According to the sketch, he was born in the countryside of Burao to a family that lived for a time in Aden; his father and several of his grandparents were sheikhs; he received his first Qur'anic schooling in a dugsi, then attended primary school in Burao and a technical institute there.{cite:medium-mustafa-biography} The sketch relates that he earned a BSc in electrical engineering at Somali National University in 1980 and studied Islamic sciences with sheikhs in the country.{cite:medium-mustafa-biography} The sketch also gives 1956 as his birth year, but no other, trusted source was found confirming any birth date, so no birth date is recorded in this record's data.{cite:medium-mustafa-biography}
 
-## Awal Mula dan Karier
+## Beginnings and career
 
-Setelah lulus, menurut biografi, ia bekerja sebagai guru di sekolah teknik di Burau, dan setelah sekitar satu setengah tahun mengajar, ia berulang kali dipenjara oleh rezim militer Somalia dan tetap di penjara selama bertahun-tahun.{cite:medium-mustafa-biography} Ia kemudian menetap di Norwegia, yang sejalan dengan deskripsi elemen Wikidata-nya sebagai orang Norwegia Somalia dan apa yang disebutkan oleh kategori Wikimedia Commons yang terkait dengannya sebagai memiliki kewarganegaraan Somalia dan Norwegia.{cite:wikidata-mustafa-haji-ismail} Ringkasan tersebut menceritakan bahwa ia mendapatkan penghormatan dari komunitas Muslim Somalia di Somalia dan Norwegia, mendukung pembangunan masjid dan pusat pendidikan, serta memberikan ratusan kuliah tentang topik keagamaan, sosial, dan budaya.{cite:medium-mustafa-biography}
+After graduating he worked, according to the sketch, as a teacher at Burao Technical School, and about a year and a half after he began teaching the Somali military regime imprisoned him repeatedly and he remained in prison for years.{cite:medium-mustafa-biography} He later settled in Norway, which agrees with the Wikidata item's description of him as Norwegian-Somali and with the Somali and Norwegian citizenships recorded in the linked Wikimedia Commons category.{cite:wikidata-mustafa-haji-ismail} The sketch relates that he earned the respect of Somali Muslim communities in Somalia and Norway, supported the building of mosques and educational centres, and delivered hundreds of lectures on religious, social and cultural topics.{cite:medium-mustafa-biography}
 
-## Saluran dan Distribusi
+## Channel and distribution
 
-Saluran YouTube miliknya sendiri, 'Sheekh Mustafe Official Channel,' menampilkan pidato, kuliah, dan sesi tanya jawabnya di mana ia menjawab pertanyaan publik, dengan total 295 klip menurut statistik November 2026.{cite:youtubers-me-sheekh-mustafe} Kuliahnya tidak terbatas pada salurannya: rumah produksi Somalia Hadaf Production, yang berbasis di Kenya — yang memiliki 521.000 pelanggan menurut statistik sejak 3 November 2026 — memiliki perpustakaan yang menampilkan kuliah darinya, termasuk kuliah "Taariikhda iyo Burburkii Falastiin" (Sejarah Palestina dan Kehancurannya) pada Desember 2023.{cite:vidiq-hadaf-production} Rumah ini merupakan saluran distribusi eksternal dan tidak dimiliki maupun menjadi bagian dari salurannya.{cite:vidiq-hadaf-production}
+His own YouTube channel, Sheekh Mustafe Official Channel, carries his sermons, lectures and question-and-answer sessions, and held 295 videos by the statistics of November 2026.{cite:youtubers-me-sheekh-mustafe} His lectures are not confined to his own channel: the Kenya-based Somali production house Hadaf Production — 521,000 subscribers by the statistics of 3 November 2026 — lists lectures of his in its catalogue, among them "Taariikhda iyo Burburkii Falastiin" (The History and Destruction of Palestine) of December 2023.{cite:vidiq-hadaf-production} That house is an external distribution channel, not his property and not part of his channel.{cite:vidiq-hadaf-production}
 
-## Posisi dan Kritik
+## Positions and criticism
 
-Insiden-insiden berikut dikaitkan dengan sumbernya, dan bukan merupakan penilaian museum terhadap pemiliknya: Pada Januari 2026, saat berbicara di Somaliland, ia memperingatkan bahwa museum mengkhianati sejarahnya dengan berinteraksi dengan Israel, membandingkannya dengan penindasan tahun 1988 yang mengungsi penduduk Hargeisa dan Burao serta mencemarkan reputasi negara tersebut.{cite:somaliguardian-mustafe-2026} Laporan independen kedua pada kesempatan yang sama menyatakan bahwa ia menyampaikan pidato di masjid Bahrgisa, menggambarkannya sebagai salah satu ulama agama paling terkemuka di Somalia.{cite:axadle-mustafe-2026}
+The following positions are related as their sources attribute them; they are not the museum's verdict on their subject: in January 2026, speaking in Somaliland, he warned that Somaliland was betraying its own history by engaging Israel, and drew a parallel with the 1988 crackdown that displaced the people of Hargeisa and Burao and left the country's reputation scarred.{cite:somaliguardian-mustafe-2026} A second, independent report of the same occasion adds that he spoke at a mosque in Hargeisa and describes him as one of Somalia's leading religious scholars.{cite:axadle-mustafe-2026}
 
-## Dampak dan Audiens
+## Impact and audience
 
-Dampaknya diukur dari audiens kuliahnya dalam bahasa Somalia: 452.000 pelanggan di saluran pribadinya dan sekitar 39 juta penayangan klipnya, yang didistribusikan oleh rumah produksi Somalia di luar saluran mereka sendiri.{cite:youtubers-me-sheekh-mustafe}{cite:vidiq-hadaf-production} Angka-angka ini tetap menjadi figur platform yang bertanggal tanggal pembacaan (November 2026), bukan fakta yang diverifikasi oleh museum.{cite:youtubers-me-sheekh-mustafe}
+His impact is measured by the audience for his Somali-language lectures: 452,000 subscribers on his own channel and about 39 million views of its videos, with Somali production houses carrying his lectures beyond it.{cite:youtubers-me-sheekh-mustafe}{cite:vidiq-hadaf-production} These figures remain dated platform counts, as read in November 2026, not facts the museum verifies.{cite:youtubers-me-sheekh-mustafe}
 
-## Referensi
+## References
 
-- Wikidata, item "Mustafe Haji Ismail Harun" (Q124099593), seperti yang dibaca pada 4 November 2026. {cite:wikidata-mustafa-haji-ismail}
-- youtubers.me, statistik dari 'Sheekh Mustafe Official Channel,' seperti yang dibacakan pada 4 November 2026. {cite:youtubers-me-sheekh-mustafe}
-- "Somali Guardian," "Tokoh Terkemuka Sarjana Agama Somalia Mengatakan Somaliland Mengkhianati Sejarahnya dengan Berinteraksi dengan Israel," 24 Januari 2026. {cite:somaliguardian-mustafe-2026}
-- Ali Musa, Oxadl Times, "Cendekiawan Agama Somalia Berpengaruh Memperingatkan Somaliland Agar Tidak Mencari Hubungan dengan Israel," 24 Januari 2026. {cite:axadle-mustafe-2026}
-- Sundus Yassin, "Biografi Sheikh Mustafa Haji Ismail Haroun," Medium, 18 Desember 2024 (biografi tanpa sumber, hanya digunakan sebagai bukti). {cite:medium-mustafa-biography}
-- vidIQ, Statistik saluran produksi Haaf, diperbarui pada 3 November 2026. {cite:vidiq-hadaf-production}
+- Wikidata, item "Mustafe Haji Ismail Harun" (Q124099593), as read on 4 November 2026. {cite:wikidata-mustafa-haji-ismail}
+- youtubers.me, statistics of the channel "Sheekh Mustafe Official Channel", as read on 4 November 2026. {cite:youtubers-me-sheekh-mustafe}
+- Somali Guardian, "Top Somali cleric says Somaliland betrays its own history by engaging Israel", 24 January 2026. {cite:somaliguardian-mustafe-2026}
+- Ali Musa, Axadle Times, "Influential Somali cleric cautions North Western State of Somalia against pursuing ties with Israel", 24 January 2026. {cite:axadle-mustafe-2026}
+- Sundus Yaasiin, "Biography of Sheekh Mustafe Haji Ismail Harun", Medium, 18 December 2024 (an unsourced sketch, used as a lead only). {cite:medium-mustafa-biography}
+- vidIQ, statistics of the channel "Hadaf Production", updated 3 November 2026. {cite:vidiq-hadaf-production}

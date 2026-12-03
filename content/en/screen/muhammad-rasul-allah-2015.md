@@ -2,11 +2,10 @@
 id: screen/muhammad-rasul-allah-2015
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/muhammad-rasul-allah-2015.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-"Muhammad: Messenger of God" adalah film drama sejarah yang dirilis pada tahun 2015, diproduksi dan disutradarai di Iran [[person/majid-majidi|Majid Majdi]]. Salah satu penampil paling menonjol di dalamnya [[person/alireza-shoja-nouri|Ali Reza Shuja Nouri]], [[person/sareh-bayat|Sarah Bayat]], [[person/mahdi-pakdel|Mahdi Bakadel]], [[person/mina-sadati|Tidak ada apa-apa]] و [[person/mohsen-tanabandeh|Mohsen Tanabandeh]]. Film epik Iran yang disutradarai oleh Majid Majidi tentang masa kecil Nabi di Mekah; menampilkan karakter dari belakang dan dari tangannya, tanpa fitur wajah, dan seharusnya menjadi bagian pertama dari trilogi. {cite:wikidata} {cite:imdb}
+"Muhammad: The Messenger of God" is a historical drama film released in 2015, produced in Iran, directed by [[person/majid-majidi|Majid Majidi]]. Its leading performers include [[person/alireza-shoja-nouri|Alireza Shoja Nouri]], [[person/sareh-bayat|Sareh Bayat]], [[person/mahdi-pakdel|Mahdi Pakdel]], [[person/mina-sadati|None]] and [[person/mohsen-tanabandeh|Mohsen Tanabandeh]]. An epic Iranian film by Majid Majidi about the childhood of the Prophet in Mecca; the character appears from behind and by the hands, without facial features, and it was intended to be the first part of a trilogy. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-Karya ini membahas [[person/muhammad|Muhammad]], [[period/pre-islamic-arabia|Semenanjung Arab sebelum Islam]]، و [[place/mecca|Mekah]]. Nabi muncul di dalamnya tanpa fitur wajah. Ia menimbulkan keberatan dari Al-Azhar dan para sarjana Saudi, seperti yang dilaporkan dalam liputan pers. {cite:wikidata}
+This work deals with [[person/muhammad|Muhammad]], [[period/pre-islamic-arabia|pre-Islamic Arabia]], and [[place/mecca|Mecca]]. The Prophet appears in it without facial features. It provoked objections from al-Azhar and Saudi scholars, reported in press coverage. {cite:wikidata}

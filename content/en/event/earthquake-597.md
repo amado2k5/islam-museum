@@ -2,13 +2,12 @@
 id: event/earthquake-597
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/earthquake-597.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-"Pecahan Emas" (Shadhrat al-Dhahab) mencatat kelaparan parah dan kematian di Mesir pada tahun 597 H, diikuti oleh gempa bumi besar di Sha'ban, yang dikatakan telah menyebar ke sebagian besar dunia. {cite:shadharat-dhahab p. 809}
+The "Fragments of Gold" (Shadharat al-Dhahab) records for 597 AH a severe famine and death in the land of Egypt, then a great earthquake in Sha'ban, which it is said spread over most of the world. {cite:shadharat-dhahab p. 809}
 
-## Apa yang dibawa oleh serpihan peluru itu?
-Ibn al-Imad menceritakan bahwa kelaparan berlangsung hingga pertengahan tahun, dan daging manusia dijual. Abu Shama menyebutkan bahwa sepuluh orang meninggal di bawah pasir, dan Nablus hancur. Ia kemudian mengatakan bahwa jumlah orang yang meninggal tahun itu mencapai seribu hingga seribu orang. {cite:shadharat-dhahab p. 809}
+## What the Fragments transmits
+Ibn al-Imad reports that the famine lasted to the middle of the year, and that human flesh was sold. He reports from Abu Shama that a tenth of the people died under the sand, and that Nablus was destroyed. He then says that the number of those who died that year was counted at eleven hundred thousand. {cite:shadharat-dhahab p. 809}
 
-Ini adalah angka yang disediakan oleh sumber sebagaimana adanya, dan metode penghitungannya tidak diketahui. Sumber tambahan diperlukan.
+These are figures the source gives as they stand, and the method of counting them is not known. An additional source is needed.

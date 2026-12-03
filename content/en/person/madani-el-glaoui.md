@@ -2,24 +2,23 @@
 id: person/madani-el-glaoui
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/madani-el-glaoui.md}
+translators: []
 ---
 
-# Al-Madani Al-Kalawi
+# Madani El Glaoui
 
-## Ringkasan
+## Summary
 
-Al-Madani Al-Mazowari Al-Kalawi (1860–1918) adalah seorang komandan Makhzeni Maroko yang diangkat oleh Sultan Hassan I sebagai penerusnya di beberapa provinsi di Maroko selatan. Ia membangun pengaruh keluarga Al-Kalawi di Maroko.{cite:wikipedia-madani-el-glaoui-ar} {cite:wikipedia-madani-el-glaoui-en}
+Si El Madani El Glaoui (1860 – 1918), born Madani El Mezouari El Glaoui and nicknamed "the Faqih" ("the Literate"), was a Moroccan statesman of the late 19th and early 20th centuries who was largely responsible for establishing the Glaoui family's power in Morocco.{cite:wikipedia-madani-el-glaoui-en}
 
-## Asal-usul dan kebangkitannya
+## Rise in the south
 
-Keluarga Al-Kalawi menelusuri garis keturunan mereka ke layanan Makhzen sejak era Moulay Ismail, dan ayah kota ini adalah pemimpin Mohamed Ouhamo, yang dikenal sebagai 'Tibibit', pemimpin pembacaan tersebut.{cite:wikipedia-madani-el-glaoui-en} Setelah kematian kakak laki-lakinya, Si Mohamed, pada tahun 1886, Al-Madani mengambil alih kepemimpinan keluarga, dan Hassan I mengangkatnya sebagai khalifah atas provinsi luas di selatan dari Tafilalet hingga Souss.{cite:wikipedia-madani-el-glaoui-ar} {cite:wikipedia-madani-el-glaoui-en}
+The Glaoui family, in the service of the Moroccan Makhzen since the reign of Moulay Ismail, rose under Muhammad IV and his successors.{cite:wikipedia-madani-el-glaoui-en} Madani's father was Mohammed Ou Hammou, known as Tibibit, qaid of Telouet, and his mother was Zouhra Oum El Khaïr.{cite:wikipedia-madani-el-glaoui-en} When his elder brother Si M'hammed died in 1886, Madani took charge of the family.{cite:wikipedia-madani-el-glaoui-en} Sultan Hassan I invested him as his khalifa over several southern provinces, a region stretching from Tafilalt to the Sous.{cite:wikipedia-madani-el-glaoui-ar} {cite:wikipedia-madani-el-glaoui-en}
 
-## Hafidisme dan Kepemimpinan Besar
+## The Hafidiya and the grand vizierate
 
-Pada musim panas 1907, Al-Madani Al-Kalawi memimpin kudeta Abdelhafid di Marrakech melawan saudaranya, Sultan Abd al-Aziz.{cite:wikipedia-madani-el-glaoui-ar} Artikel Prancis mencatat bahwa program Hafidiya mencakup pembatalan konferensi Algeciras, mengakhiri sistem perlindungan, menghapus pajak pajak, dan membela utang, serta pemerintah sipil adalah dukungan politik dan militer utama Moulay Hafid.{cite:wikipedia-madani-el-glaoui-fr} Setelah penaklukan Fez pada Mei 1908, ia diangkat menjadi Menteri Perang (Al-Allaf Al-Kabir), yang saat itu menjadi Grand Vizier pada masa Abdelhafid, sebelum diberhentikan pada tahun 1911 atas tekanan dari Prancis yang menentang pengaruhnya yang semakin besar dalam urusan Maroko.{cite:wikipedia-madani-el-glaoui-en}
+In the summer of 1907 Madani led the movement at Marrakech that raised Moulay Abdelhafid against his brother Sultan Abdelaziz.{cite:wikipedia-madani-el-glaoui-ar} The French article records that the Hafidiya's programme included abolishing the Act of Algeciras, ending the protection regime and the maqs tax, and defending religion, and that Si El Madani was Moulay Hafid's principal political and military support.{cite:wikipedia-madani-el-glaoui-fr} After Fez was taken in May 1908 he was appointed Minister of War (allaf al-kebir), and then Grand Vizier under Abdelhafid.{cite:wikipedia-madani-el-glaoui-en} He was dismissed in 1911 at the urging of France, whose increasing influence in Moroccan affairs he had opposed.{cite:wikipedia-madani-el-glaoui-en}
 
-## Kematiannya
+## Death
 
-Ia meninggal di Marrakech pada tahun 1918; artikel bahasa Prancis diberikan pada 14 Agustus 1918, sedangkan artikel bahasa Inggris terbatas pada Juli tahun itu.{cite:wikipedia-madani-el-glaoui-fr} {cite:wikipedia-madani-el-glaoui-en}
+He died at Marrakech in 1918; the French article gives 14 August 1918, while the English article gives only July of that year.{cite:wikipedia-madani-el-glaoui-fr} {cite:wikipedia-madani-el-glaoui-en}

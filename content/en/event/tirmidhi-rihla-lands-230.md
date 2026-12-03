@@ -2,11 +2,10 @@
 id: event/tirmidhi-rihla-lands-230
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/tirmidhi-rihla-lands-230.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 ## Overview
-Al-Tirmidhi melakukan perjalanan melintasi wilayah Khorasan, Irak, dan Hijaz, mendengarkan dan berkumpul dengan melimpah {cite:mawsuat-a3lam-ulama-adaba p. 450}. Ia melakukan perjalanan luas untuk mencari tradisi di seluruh Khorasan, Irak, dan Hijaz {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}.
+Al-Tirmidhi ranged on his scholarly journey through the lands of Khurasan, Iraq and the Hijaz, hearing and gathering copiously {cite:mawsuat-a3lam-ulama-adaba p. 450}. He travelled widely in search of traditions through Khurasan, Iraq and the Hijaz {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}.
 
-## Guru
-Ia berlatih di bawah bimbingan al-Bukhari, al-Muslim, Abu Dawud al-Sijistani, dan rekan-rekan mereka. Guru-gurunya yang paling penting adalah di antara kedua sheikh dan sheikh yang telah mereka temui {cite:mawsuat-a3lam-ulama-adaba p. 450-451}. Sembilan sheikh berpartisipasi bersama lima Imam, termasuk Muhammad ibn Bashar Bandar (meninggal 252), Muhammad ibn al-Muthanna (meninggal 257), al-Abbas ibn Abd al-Azim al-Anbari (meninggal 246), dan Nasr ibn Ali al-Jahdami (meninggal 250) {cite:mawsuat-a3lam-ulama-adaba p. 451}.
+## His teachers
+He apprenticed under al-Bukhari, Muslim and Abu Dawud al-Sijistani and their peers, his most important masters being men of the two Shaykhs' layer and elders they had reached {cite:mawsuat-a3lam-ulama-adaba p. 450-451}. He shared nine shaykhs with the five imams, among them Muhammad ibn Bashshar Bundar (d. 252), Muhammad ibn al-Muthanna (d. 257), al-Abbas ibn Abd al-Azim al-Anbari (d. 246) and Nasr ibn Ali al-Jahdami (d. 250) {cite:mawsuat-a3lam-ulama-adaba p. 451}.

@@ -2,15 +2,14 @@
 id: concept/mafhum
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: []
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mafhum.md}
 ---
-## Ringkasan
-Dalam teori hukum, makna implisit (mafumum) adalah apa yang dimaksud dalam formulasi tanpa berada di tempat di mana ia diucapkan: sebuah putusan untuk sesuatu yang tidak disebutkan, atau keadaan dari itu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843}
+## Summary
+In the usage of legal theory, the implied meaning (mafhum) is what a wording indicates without being in the place where it is spoken: a ruling for something not mentioned, or a state of it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843}
 
-## Konvensi (Pemahaman Rekonsiliasi)
-Ini adalah petunjuk yang sejalan dengan penilaian yang diucapkan dan diterima secara bulat. Ini disebut makna yang lebih kuat (substansi wacana) ketika diterapkan lebih kuat, dan makna yang sama (bagi mereka) berlaku secara sama. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}
+## Agreement (mafhum al-muwafaqa)
+This is an implication that agrees with the spoken ruling and is accepted by consensus. It is called a stronger implication (fahwa al-khitab) when it applies more strongly, and an equal implication (lahn al-khitab) when it applies equally. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}
 
-## Oposisi (konsep Kekhalifahan)
-Ini memberikan keputusan yang berlawanan dengan apa yang tidak diucapkan, dan juga disebut referensi terhadap pidato tersebut. Sebagian besar ahli hukum menerimanya kecuali hanya dalam nama, yang diterima oleh beberapa orang. Sebagian besar Hanafi menolaknya hanya dalam kata-kata Syariah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}
+## Contrariety (mafhum al-mukhalafa)
+This gives the opposite ruling to what is unspoken, and is also called the indication of the speech. Most jurists accept it except the implication from a name alone, which some accept. Most Hanafis reject it in the speech of the Lawgiver only. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}

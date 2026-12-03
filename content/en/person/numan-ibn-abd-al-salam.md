@@ -2,15 +2,15 @@
 id: person/numan-ibn-abd-al-salam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/numan-ibn-abd-al-salam.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b83, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/389" }
 ---
-## Ringkasan
-Al-Nu'man ibn Abd al-Salam Abu al-Mundhir, salah satu ulama awal dari Isfahan dalam kelas ulama dan narator hadits. Biografi beliau [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesepuluh "[[work/hilyat-al-awliya|Ornamen para santo]]» (Terjemahan cetak 661) pada halaman 389, seri 662. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/389}
+## Summary
+al-Nu'man ibn Abd al-Salam, Abu al-Mundhir, one of the early people of Isfahan in the classes of the transmitters. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 661, sequence 662, on page 389. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/389}
 
-## Asketisme dan kebersamaannya
-Abd al-Salam, ayah al-Nu'man, memimpin sultan, sehingga ia meninggal karena tanah berharga dan kekayaan Jam, sehingga ia meninggalkan semua itu dan menginginkan pertapa darinya. Ia menemani Sufyan al-Thawri dan Malik ibn Anas. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/389}
+## His father's estate and his companions
+His father, Abd al-Salam, held the ruler's affairs and died leaving a fine estate and much wealth; al-Nu'man left all of it, turning from it in asceticism. He kept company with Sufyan al-Thawri and Malik ibn Anas. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/389}
 
-## Visi Kota
-Abu Muhammad ibn Hayyan menceritakan, dari Abu Abdullah al-Kisai, bahwa ia mendengar seorang pria melihat malaikat dalam mimpi berkata kepada yang lain, saat ia berada di tembok Madinah: Berbaliklah. Ia berkata: Bagaimana aku bisa berbalik ketika al-Nu'man ibn Abd al-Salam sedang berdiri dan berdoa? Tidak ada laporan lain dari mimpi itu selain itu. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/389}
+## The dream about Medina
+Abu Muhammad ibn Hayyan relates from Abu Abd Allah al-Kisa'i that he was told a man saw in a dream an angel on the wall of Medina telling another to turn over. The other asked: how can I turn when al-Nu'man ibn Abd al-Salam is standing in prayer? Nothing more of the dream is given. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/389}

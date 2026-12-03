@@ -2,16 +2,15 @@
 id: person/umm-jamal-ud-din
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umm-jamal-ud-din.md}
+translators: []
 ---
-# um Jamal al-Din
+# Umm Jamal ud-Din
 
-## Ringkasan
-um Jamal Al-Din (Mona Parkin) adalah seorang ulama dan pengajar Australia di Sydney, dikenal dengan julukannya. Ia telah mengajar ilmu Islam dan Al-Qur'an kepada perempuan selama lebih dari dua puluh tahun, dan secara daring sejak 2020. Ia termasuk salah satu ulama perempuan pertama yang memenuhi syarat di Dewan Nasional Imam di Australia. {cite:ummjamaaluddin-about} {cite:humanitix-umm-jamaal-ud-din-bio}
+## Summary
+Umm Jamal ud-Din (Mouna Parkin) is an Australian scholar and teacher based in Sydney, known by her kunya, who has taught Shariah sciences and the Quran to women for over twenty years and online since 2020. She is among the first qualified female scholars at the Australian National Imams Council (ANIC). {cite:ummjamaaluddin-about} {cite:humanitix-umm-jamaal-ud-din-bio}
 
-## Jalannya menuju ilmu pengetahuan
-Ia memeluk Islam pada tahun 1989 — dan dalam wawancara audio ia menceritakan bahwa orang tuanya mengenalnya dengan nama lahir Michel dan ia dikenal sebagai Mina — lalu menghabiskan lebih dari dua puluh lima tahun mencari pengetahuan di Sydney dan Arab Saudi. Kualifikasinya meliputi gelar magister dalam bidang hukum, gelar sarjana dalam bidang hukum dan prinsip-prinsipnya, gelar sarjana seni bahasa yang mengkhususkan diri dalam bahasa Arab, lisensi dalam bahasa Tajweed dalam narasi Hafs, dan lisensi dalam hadis. Ia telah menghafal Al-Quran. Ia mempelajari teks tradisional dalam bidang firih, kepercayaan, ilmu Al-Qur'an, hadis, dan prinsip fiksi di bawah bimbingan ulama seperti Saad Al-Khathlan, Khalid Al-Musleh, dan Abdullah Al-Sulami. {cite:ummjamaaluddin-about} {cite:humanitix-umm-jamaal-ud-din-bio}
+## Path to knowledge
+She embraced Islam in 1989 — a podcast interview records that her parents know her by her birth name, Michelle, and that she is known as Mouna — and then spent more than twenty-five years seeking knowledge in Sydney and Saudi Arabia. Her qualifications are a Master's in Fiqh, a Bachelor in Fiqh and Usul al-Fiqh, a BA in Languages majoring in Arabic, an ijazah in Tajweed in the recitation of Hafs, and an ijazah in Hadith; she has memorised the Quran. She studied traditional texts across fiqh, creed, Quran sciences, hadith and usul al-fiqh with scholars including Sa'd al-Khathlan, Khalid al-Muslih and Abdullah as-Silmi. {cite:ummjamaaluddin-about} {cite:humanitix-umm-jamaal-ud-din-bio}
 
-## Pendidikannya
-Pada tahun 2020, ia mulai mengajar pelajaran agamanya secara daring dan menjangkau perempuan di seluruh Australia dan luar negeri; program semesternya, yang sesuai dengan kelas sekolah New South Wales, mencakup dua mata pelajaran setiap semester — Yurisprudensi Puasa, Iman, Empat Puluh Prinsip Nuklir, dan aturan pernikahan — bersama dengan mata kuliah otodidak tentang Haji dan Umrah serta perintah Surah Al-Baqarah. Ia memberikan kuliah di masjid dan pusat di Sydney serta diundang ke negara bagian lain, dan kuliah rekamannya didistribusikan secara luas melalui arsip kuliah dan platform. Ia adalah istri dan ibu dari lima anak. {cite:ummjamaaluddin-about} {cite:humanitix-umm-jamaal-ud-din-bio}
+## Teaching
+In 2020 she began teaching her Shariah classes online, reaching women across Australia and beyond; her term programme, following the New South Wales school terms, teaches two subjects at a time — among them the fiqh of fasting, creed, the forty hadith of al-Nawawi and the rulings of marriage — alongside self-paced courses on Hajj and Umrah and on the commands of Surat al-Baqarah. She lectures at mosques and centres in Sydney and is invited interstate, and her recorded lectures circulate through lecture archives and her own platforms. She is a wife and mother of five. {cite:ummjamaaluddin-about} {cite:humanitix-umm-jamaal-ud-din-bio}

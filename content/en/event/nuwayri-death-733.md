@@ -2,11 +2,10 @@
 id: event/nuwayri-death-733
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/nuwayri-death-733.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Al-Nuwayri wafat di Kairo pada 21 Ramadan 733 / 5 Juni 1333 pada usia lima puluh enam tahun, setelah menulis Kehidupan Orang Arab dalam seni sastra—9.000 halaman dalam tiga puluh satu jilid yang ditulis antara tahun 714 dan 731—yang menyajikan keahlian dan budayanya kepada generasi mendatang dalam bentuk seorang surga {cite:encyclopaedia-of-islam-2 vol. 8 p. 159} {cite:durar-kamina-jil-1993 1/197}.
+## Summary
+Al-Nuwayri died at Cairo on 21 Ramadan 733/5 June 1333, aged fifty-six, having composed the Nihayat al-Arab fi Funun al-Adab — 9,000 pages in thirty-one volumes written between 714 and 731 — bequeathing his experience and culture to posterity in the form of a summa {cite:encyclopaedia-of-islam-2 vol. 8 p. 159} {cite:durar-kamina-jil-1993 1/197}.
 
-## Penutupan
-Ibn Hajar menggambarkannya sebagai tampan, menawan, dan ramah, serta menunjukkan bahwa sebuah salinan sejarah panjangnya dengan tulisan tangannya terjual seharga dua ribu dirham dalam tiga puluh jilid; tanggal ini menutup karyanya pada tahun 731, dua tahun sebelum kematiannya, dan catatan terakhir buku tersebut dibaca sebagai catatan untuk revisi selanjutnya yang tersimpan setelah kematian {cite:durar-kamina-jil-1993 1/197} {cite:encyclopaedia-of-islam-2 vol. 8 p. 159}.
+## Closing
+Ibn Hajar describes him as good-looking, charming and companionable, and notes that a copy of his ample history in his own hand sold for two thousand dirhams, in thirty volumes; the historical fann of his work closes at 731, two years before his death, and its last annals read like notes set down for later revision which death forestalled {cite:durar-kamina-jil-1993 1/197} {cite:encyclopaedia-of-islam-2 vol. 8 p. 159}.

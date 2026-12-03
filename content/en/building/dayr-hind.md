@@ -2,13 +2,12 @@
 id: building/dayr-hind
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/dayr-hind.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Biara India dibangun oleh Al-Nu'man ibn Al-Mundhir untuk putrinya Hind, agar ia dapat disembah di sana. {cite:umari-masalik-1924 p. 322-323}
+The Monastery of Hind was built by al-Nu'man ibn al-Mundhir for his daughter Hind, so that she could worship in it. {cite:umari-masalik-1924 p. 322-323}
 
-## Deskripsi Al-Omari
-Hind meninggalkan istana ayahnya dan menghabiskan setahun di jalan, berkemah di hutan belantara dan berburu, pada jarak sekitar satu farsakh. Bishr ibn Farwan menggali sebuah saluran dari Sungai Efrat, yang terus mengalir hingga biara itu hancur. {cite:umari-masalik-1924 p. 322-323}
+## Al-Umari's description
+Hind went out to it from her father's palace and stayed a year on the way, camping in leisure and hunting, a distance of about a farsakh. Bishr ibn Farwan dug a canal from the Euphrates, which kept flowing until the monastery fell into ruin. {cite:umari-masalik-1924 p. 322-323}
 
-Al-Nu'man berdoa di sana, mendekati Tuhan, dan menggantung lima ratus lampu emas dan perak di tempat sucinya. Di sana, kisah terkenal terjadi antara al-Nu'man, Uday ibn Zayd, dan istri Hakam ibn Amr al-Khumi. {cite:umari-masalik-1924 p. 322-323}
+Al-Nu'man prayed in it and drew near to God there, and he hung five hundred lamps of gold and silver in its sanctuary. It was there that the well-known story took place between al-Nu'man, Adi ibn Zayd and the wife of Hukm ibn Amr al-Lakhmi. {cite:umari-masalik-1924 p. 322-323}

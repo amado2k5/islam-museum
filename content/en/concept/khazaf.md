@@ -2,23 +2,22 @@
 id: concept/khazaf
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/khazaf.md}
+translators: [ai]
 ---
-## Kata kerja dan Properti
-Pengeringan dan pembersihan, terutama tembikar tungku, yang paling presisi adalah keramik kepiting, dan genteng atap adalah jenis karung pasir {cite:canon-ibn-sina-print-v1 p.711}
+## Actions and properties
+Drying and cleansing, especially the khazaf of the oven, the subtlest of the khazaf being that of the sea crab, and the roof tiles are in the nature of sanbadhaj {cite:canon-ibn-sina-print-v1 p.711}
 
-## Ornamen
-Keramik pada kepiting laut mengering dan menghilangkan bintik-bintik serta noda {cite:canon-ibn-sina-print-v1 p.711}
+## Cosmetics
+The khazaf of the sea crab is drying and clears freckles and blotches {cite:canon-ibn-sina-print-v1 p.711}
 
 ## Swellings and pustules
-Ia membuat biji-bijian dari pembuat tembikar untuk Scrofola dan memberikan manfaatnya. {cite:canon-ibn-sina-print-v1 p.711}
+A cerate is made of khazaf for scrofula and benefits it {cite:canon-ibn-sina-print-v1 p.711}
 
 ## Wounds and ulcers
-Salep yang dibuat dari tembikar kuat dalam penyembuhan, bermanfaat untuk tukak lambung, dan menghilangkan belalang, terutama tembikar kepiting laut {cite:canon-ibn-sina-print-v1 p.711}
+The ointment made of khazaf is strong in healing, benefits ulcers and clears mange, especially the khazaf of the sea crab {cite:canon-ibn-sina-print-v1 p.711}
 
-## Organ mata
-Buku tersebut menyatakan bahwa tembikar Cina Al-Adair, yang digiling, menghilangkan lesung pipit kronis, dan bahwa pembuat tembikar kepiting laut dengan garam ekstrak menguntungkan mur dan menghilangkan warna putih akibat luka yang sembuh; metode pencampuran masih digunakan {cite:canon-ibn-sina-print-v1 p.711}
+## Ocular organs
+The book says that the Chinese khazaf of al-'ada'ir, pounded, removes chronic pterygium, and that the khazaf of the sea crab with excavated salt benefits al-murra and removes the whiteness that comes from the healing of an ulcer; the ways of mixing are left out {cite:canon-ibn-sina-print-v1 p.711}
 
 ## Joints
-Oleskan tembikar di oven untuk asam urat {cite:canon-ibn-sina-print-v1 p.711}
+The khazaf of the oven is applied on gout {cite:canon-ibn-sina-print-v1 p.711}

@@ -2,11 +2,10 @@
 id: person/ibn-al-salus
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-salus.md}
+translators: []
 ---
 ## Overview
-Ibn al-Salus, penulis pedagang, memegang saham di Damaskus dan berperilaku baik, meskipun orang-orang memegang posisi di bawahnya—ia segera menjadi wazir, memasuki Damaskus dalam prosesi yang berbeda darinya. {cite:shadharat-dhahab p. 740}
+Ibn al-Salus the merchant-scribe; he held the hisba of Damascus and conducted himself well, though people held the office beneath him — and soon he held the vizierate, entering Damascus in a procession the like of which was not known. {cite:shadharat-dhahab p. 740}
 
-## Akhir Hidupnya
-Sebelumnya, ia sering berpuasa dan banyak mengenang; dan ketika menjadi menteri, ia menjadi sombong terhadap orang-orang, terutama para pangeran, dan menyakiti orang yang mengangkatnya menjadi sultan. Ketika Raja Al-Ashraf dibunuh, ia diculik dan kekayaan serta keluarganya dipindahkan; surat peringatan ditulis kepadanya terhadap "Adah al-Shuja'i," yang berlanjut hingga kematiannya. {cite:shadharat-dhahab p. 740}
+## His end
+Before that he had fasted and made much dhikr; once vizier he grew arrogant toward people, the amirs above all, and wronged the man who had raised him to the sultan. When al-Malik al-Ashraf was killed he was seized and his wealth and kin uprooted; a warning letter had been written to him against the "Shuja'i's bite," and it afflicted him until he died. {cite:shadharat-dhahab p. 740}

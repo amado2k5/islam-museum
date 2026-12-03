@@ -2,30 +2,29 @@
 id: group/banu-hamdan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-hamdan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Hamdan adalah yang pertama menyiapkan nektar segel dari perut paling terkenal [[group/kahlan|Kahlan]] Al-Qahtaniyah di Yaman {cite:mubarakpuri-raheeq p.16} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/11-13}.
+## Summary
+Hamdan is the first of the most famous clans of [[group/kahlan|Kahlan]], of the Qahtanite line in Yemen, that *The Sealed Nectar* counts {cite:mubarakpuri-raheeq p.16} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/11-13}.
 
-## Bersaing dengan Donkeys
-Selama kekacauan yang dimulai pada tahun 300 M, bangsa Romawi memasuki Aden, dan dengan bantuan mereka, bangsa Abyssinia menduduki Yaman untuk pertama kalinya pada tahun 340 M, memanfaatkan persaingan antara suku Hamdan dan [[group/himyar|Keledai]], dan pendudukan mereka berlanjut hingga tahun 378 M {cite:mubarakpuri-raheeq p.24} {cite:tafhim-al-quran 4/195-198}. lihat [[event/first-abyssinian-occupation-of-yemen|Pendudukan Abyssinia Pertama di Yaman]].
+## Rivalry with Himyar
+In the period of disturbance that the author dates from 300 CE, the Romans entered Aden. With their help, the Abyssinians occupied Yemen for the first time in 340 CE, exploiting the rivalry between the tribes of Hamdan and [[group/himyar|Himyar]]. Their occupation continued until 378 CE {cite:mubarakpuri-raheeq p.24} {cite:tafhim-al-quran 4/195-198}. See [[event/first-abyssinian-occupation-of-yemen|the first Abyssinian occupation of Yemen]].
 
-## Dalam Biografi Ibn Hisham (Bagian Empat)
-Hamdan memukul [[group/murad|Tujuan]] Sebelum Islam [[event/battle-of-al-radm|Hari Pengisian Kembali]], dipimpin oleh Al-Ajda' ibn Malik menurut Ibn Ishaq atau Malik ibn Harim menurut Ibn Hisham. {cite:ibn-hisham-saqqa 4/228} dan diajukan [[event/delegation-of-hamdan|Delegasinya]] Nabi telah kembali dari Tabuk: [[person/malik-ibn-al-namt|Malik bin Al-Namab]] Dhu al-Mas'har, Malik ibn Ayfa', Dhammam ibn Malik al-Salmani, dan 'Umayrah ibn Malik al-Kharafi, dari wilayah Khalaf, Yam dan Shakir, demikianlah Nabi menulis kepada mereka [[work/letter-to-hamdan|Pesan]]. {cite:ibn-hisham-saqqa 4/244} {cite:ibn-hisham-saqqa 4/245} Kitab raja-raja Himyar menyebutkan al-Nu'man, dikatakan sebagai Dhu Ra'in, Ma'afir, dan Hamdan. {cite:ibn-hisham-saqqa 4/235}
+## In Ibn Hisham's Sira (volume four)
+Shortly before Islam, Hamdan struck [[group/murad|Murad]] at [[event/battle-of-al-radm|the Day of al-Radm]]. They were led by al-Ajda' ibn Malik according to Ibn Ishaq, or by Malik ibn Harim according to Ibn Hisham {cite:ibn-hisham-saqqa 4/228}. Their [[event/delegation-of-hamdan|delegation]] came to the Prophet on his return from Tabuk: [[person/malik-ibn-al-namt|Malik ibn al-Namt]], known as Dhu al-Mish'ar, Malik ibn Ayfa', Dimam ibn Malik al-Salmani, and 'Umayra ibn Malik al-Kharifi, from the districts of Kharif, Yam and Shakir. The Prophet wrote for them a [[work/letter-to-hamdan|letter]] {cite:ibn-hisham-saqqa 4/244} {cite:ibn-hisham-saqqa 4/245}. It also mentions the letter of the kings of Himyar: al-Nu'man, qayl of Dhu Ru'ayn, Ma'afir and Hamdan {cite:ibn-hisham-saqqa 4/235}.
 
-## Apa yang tidak disebutkan di sini
-Tidak ada nektar yang lebih dari ini dalam laporan Hamdan; dan konversinya ke Islam oleh Ali dalam nektar tertutup.
+## What is not covered here
+*The Sealed Nectar* adds nothing more to this on the accounts of Hamdan. Its conversion at the hands of Ali is recorded in *The Sealed Nectar*.
 
-## Untuk pengunjung muda
-Hamdan adalah suku Yaman yang besar; perselisihan mereka dengan Himyar membantu Abyssinia menduduki Yaman untuk pertama kalinya.
+## For young visitors
+Hamdan is a large Yemeni tribe. Its rivalry with Himyar helped the Abyssinians occupy Yemen for the first time.
 
 ## For Sprouts
-Hamdan, klan paling terkenal dari Qahtani Kahlan di Yaman, membawa delegasinya kepada Nabi Marja dari Tabuk dan menulis surat kepada mereka.
+Hamdan, the best-known of the Qahtani tribe Kahlan's branches in Yemen; its delegation came to the Prophet on his return from Tabuk and he wrote them a letter.
 
 ## For Explorers
-Hamdan adalah klan Qahtani paling terkenal di Yaman untuk nektar tersegel. Selama kekacauan tahun 300 M, bangsa Romawi memasuki Aden, dan dengan bantuan mereka, bangsa Abyssinia pertama kali menduduki Yaman pada tahun 340 M, memanfaatkan persaingan antara Hamadan dan Himyar, dan pendudukan berlanjut hingga tahun 378 M. Hamadan menyerang Muradan sebelum Islam pada Hari Kehancuran, dipimpin oleh Al-Ajda' ibn Malik di bawah Ibn Ishaq atau Malik ibn Huraym dengan Ibn Imam Hisham. Delegasi mereka datang kepada Nabi dengan referensi dari Tabuk—Malik ibn al-Nt'wab Dhu al-Musha'ar, Malik ibn Ayfa', Dhamam ibn Malik al-Salmani, dan Umayrah ibn Malik al-Kharafi dari wilayah Kharef, Yayam, dan Shakir. Nabi menulis surat kepada mereka; ia menyebutkan kitab raja-raja Himyar al-Nu'man, Dhu Ra'in, Ma'afir, dan Hamdan.
+Hamdan, first of the famous Qahtani Kahlan branches in Yemen named by al-Raheeq. In the era of troubles the author opens at 300 CE the Romans entered Aden and, with their help, the Abyssinians occupied Yemen in 340 CE for the first time, exploiting the rivalry between Hamdan and Himyar — the occupation lasting to 378 CE. Before Islam Hamdan routed Murad on the Day of al-Radm, led by al-Ajda' ibn Malik per Ibn Ishaq or Malik ibn Huraym per Ibn Hisham. Its delegation came to the Prophet on his return from Tabuk — Malik ibn al-Namt of the marks, Malik ibn Ayfa', Dimam ibn Malik al-Salmani and Umayra ibn Malik al-Kharifi of the Kharif, Yam and Shakir districts — and the Prophet wrote them a letter; the kings of Himyar numbered al-Nu'man Qayl Dhu Ra'in, Ma'afir and Hamdan.
 
 ## For Scholars
-Hamdan adalah yang pertama menganggap nektar tersegel sebagai salah satu suku Qahtani Kahlan paling terkenal di Yaman. Selama kekacauan yang dimulai penulis pada tahun 300 M, orang Romawi memasuki Aden, dan dengan bantuan mereka, orang Abyssinia menduduki Yaman untuk pertama kalinya pada tahun 340 M, memanfaatkan persaingan antara suku Hamdan dan Himyar, dan pendudukan mereka berlanjut hingga tahun 378 M. Hamdan menyerang Muradan di hadapan Islam pada Hari Pembongkaran, dipimpin oleh Al-M ajda' ibn Malik di bawah Ibn Ishaq atau Malik ibn Harim di bawah Ibn Hisham. Delegasi mereka datang kepada Nabi dengan referensi dari Tabuk: Malik ibn al-Nt'nayab Dhu al-Musha'ar, Malik ibn Ayfa', Dhammam ibn Malik al-Salmani, dan Umayrah ibn Malik al-Kharafi dari wilayah Khalifah, Yayam, dan Shakir. Nabi menulis surat kepada mereka. Kitab raja-raja Himyar menyebutkan al-Nu'man, dikatakan bahwa Dhu Ra'in, Ma'afir, dan Hamdan diajak masuk Islam oleh Ali dalam nektar yang disegel.
+Hamdan, first of the famous Qahtani Kahlan branches in Yemen named by al-Raheeq. In the era of troubles the author opens at 300 CE the Romans entered Aden and, with their help, the Abyssinians occupied Yemen in 340 CE for the first time, exploiting the rivalry between Hamdan and Himyar — the occupation lasting to 378 CE. Before Islam Hamdan routed Murad on the Day of al-Radm, led by al-Ajda' ibn Malik per Ibn Ishaq or Malik ibn Huraym per Ibn Hisham. Its delegation came to the Prophet on his return from Tabuk — Malik ibn al-Namt of the marks, Malik ibn Ayfa', Dimam ibn Malik al-Salmani and Umayra ibn Malik al-Kharifi of the Kharif, Yam and Shakir districts — and the Prophet wrote them a letter. The kings of Himyar numbered al-Nu'man Qayl Dhu Ra'in, Ma'afir and Hamdan; its entry into Islam was at Ali's hands in al-Raheeq.

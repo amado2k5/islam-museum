@@ -2,16 +2,15 @@
 id: person/charlemagne-malik-al-ifranj
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/charlemagne-malik-al-ifranj.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Charla ibn Tabin, Raja bangsa Franka, dalam daftar raja mereka yang disajikan oleh Al-Mas'udi. Dalam sejarah Latin, ia dikenal sebagai Charlemagne. {cite:muruj-al-dhahab p.358}
+Qarla ibn Tabin, king of the Franks in the list of their kings that al-Mas'udi gives. In the Latin histories he is known as Charlemagne. {cite:muruj-al-dhahab p.358}
 
-## Dalam daftar raja
-Al-Mas'udi mengatakan daftar tersebut berasal dari Armaz, Uskup Jarbada, dan bahwa uskupnya berlangsung selama dua puluh enam tahun, serta tanggalnya bertepatan dengan era para penguasa, penguasa Al-Andalus. {cite:muruj-al-dhahab p.358}
+## In the list of kings
+Al-Mas'udi says that the list came from Armaz, bishop of Jarbada, that his episcopate lasted twenty-six years, and that its dates coincided with the reign of al-Hakam, ruler of al-Andalus. {cite:muruj-al-dhahab p.358}
 
-Menurut daftar ini, putra-putranya kemudian bertengkar satu sama lain, dan bangsa Frank hancur karena mereka. {cite:muruj-al-dhahab p.359}
+According to this list, after him his sons quarrelled with one another, and the Franks were destroyed because of them. {cite:muruj-al-dhahab p.359}
 
 ## Notes
-- Mengidentifikasi Charlemagne didasarkan pada data bacaan untuk tanggal Latin. Diperlukan sumber tambahan.
+- The identification with Charlemagne rests on the data's reading of the Latin dates. It needs an additional source.

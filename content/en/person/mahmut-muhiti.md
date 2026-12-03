@@ -2,29 +2,28 @@
 id: person/mahmut-muhiti
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mahmut-muhiti.md}
+translators: []
 ---
 
-# Mahmoud Muheti
+# Mahmut Muhiti
 
 ## Summary
-Mahmoud Muhiti (1887–1944, kedua tanggal diperdebatkan) adalah seorang komandan militer Uyghur dari Turban yang naik ke posisi panglima tertinggi pasukan pemberontak Khoja Niaz dalam pemberontakan Kumul, memerintah wilayah militer Kashgar di bawah Sheng Shicai dari tahun 1934 hingga 1937, dan kemudian memimpin pemberontakan Islam melawannya pada tahun 1937. Julukannya 'Shi Chang' adalah gelar militer Tiongkok untuk seorang komandan divisi. {cite:wikipedia-mahmut-muhiti-en} {cite:wikipedia-mahmut-muhiti-zh}
+Mahmut Muhiti (1887 – 1944, both dates debated) was a Uyghur military commander from Turpan who rose as the chief commander of Khoja Niyaz's insurgent forces in the Kumul Rebellion, held the Kashgar military region under Sheng Shicai from 1934 to 1937, and then led the Islamic rebellion of 1937 against him. His byname "Shizhang" is the Chinese military styling for a division commander. {cite:wikipedia-mahmut-muhiti-en} {cite:wikipedia-mahmut-muhiti-zh}
 
-Ada juga artikel berbahasa Arab; artikel bahasa Inggris sesuai dengan kelahirannya pada tahun 1887 tetapi menyebutkan kematiannya hanya pada tahun 1945, berbeda dengan artikel berbahasa Inggris dan Tiongkok serta Wikidata yang menyebutkan tahun 1944. {cite:wikipedia-mahmut-muhiti-ar}
+An Arabic article also exists; it agrees with the English article on his birth in 1887 but gives his death in 1945, against the English and Chinese articles and Wikidata, which give 1944. {cite:wikipedia-mahmut-muhiti-ar}
 
-## Asal Usul dan Pemberontakan Kumul
-Ia lahir di Turpan dalam keluarga pedagang kaya — artikel bahasa Inggris, berdasarkan Klimsch dan Brophy, pada tahun 1887; artikel Tiongkok "1887 1880s?" — dan ia telah lama menjadi pengikut gerakan Jadidis. Ketika Pemberontakan Komul pecah, ia berbaris bersama para komandannya ke Turban, di mana sekitar dua puluh ribu orang memberontak; setelah Turpan jatuh ke tangan pasukan Sheng Shicai, ia menjadi komandan militer tertinggi pasukan wilayah tersebut, dan pada Agustus 1933 berbaris ke Kashgar bersama Khoja Niyaz. {cite:wikipedia-mahmut-muhiti-en} {cite:wikipedia-mahmut-muhiti-zh}
+## Origins and the Kumul Rebellion
+He was born at Turpan to a rich merchant family — the English article, citing Klimeš and Brophy, gives 1887; the Chinese article gives "1880s, 1887?" — and was a long-time follower of the Jadidist movement. When the Kumul Rebellion broke out he marched with its leaders to Turpan, where some 20,000 people rose; after Turpan fell to Sheng Shicai's forces he became chief military commander of the area's troops, and in August 1933 marched on Kashgar with Khoja Niyaz. {cite:wikipedia-mahmut-muhiti-en} {cite:wikipedia-mahmut-muhiti-zh}
 
 ## Kashgar, 1934–1937
-Setelah menyerbu Kashgar pada Februari 1934, ia meninggalkan jabatan komandan di kota tua ketika Khoja Niyaz pergi, lalu Sheng Shicai menjabat sebagai komandan militer Kashgar dan sejak 1935 sebagai komandan Divisi Uyghur ke-6. Ia tetap menunggu di Kashgar sepanjang tahun 1936 sementara pengaruh Soviet dan Tiongkok tumbuh di sekitarnya. Konsul Jenderal Inggris menemuinya dan menggambarkannya sebagai sangat religius dan sangat Turki—sebuah deskripsi yang merupakan tanda kesalehannya, bukan kesaksian dari sekte manapun. {cite:wikipedia-mahmut-muhiti-en}
+After the storming of Kashgar in February 1934 he was left in command in the Old City while Khoja Niyaz departed, then served Sheng Shicai as Kashgar military commander and, from 1935, as commander of the 6th Uyghur Division. Kept waiting in Kashgar through 1936 while Soviet and Chinese influence grew around him, he met the British consul general, who described him as "a zealous Mohammedan" and "intensely Turk-minded" — a visitor's description of his piety, not an attestation of any school. {cite:wikipedia-mahmut-muhiti-en}
 
-## Pemberontakan dan Pengasingan 1937
-Pada April 1937, ia mengorganisir pemberontakan Islam melawan Sheng: divisinya memberontak di Kashgar dan Yarakand, tetapi pemberontakan itu runtuh di bawah serangan balik Sheng dengan bantuan Soviet, sehingga ia melarikan diri melalui koridor ke India Inggris, dan awalnya beredar rumor bahwa ia telah tewas. Dari India, ia pindah ke Tiongkok yang diduduki Jepang, di mana Jepang berusaha sia-sia menggunakannya melawan nasionalis Tiongkok; ia meninggal di Beijing pada tahun 1944 — akibat pendarahan otak, menurut artikel berbahasa Inggris yang dibasat pada Toncher — dan dimakamkan di pemakaman Muslim di sana. Artikel berbahasa Arab saja mencantumkan tahun 1945, dan Wikidata setuju pada 1887 dan 1944, dan tahun kelahiran 1895, yang muncul dalam daftar panen di sumber yang mudah dibaca, mengikuti catatan museum 1887 dan 1944, dan kedua tanggal tersebut diperdebatkan — kelahiran karena artikel Tiongkok sendiri mempertanyakan tahun, dan kematian disebabkan oleh eksklusivitas artikel Arab pada 1945. {cite:wikipedia-mahmut-muhiti-en} {cite:wikipedia-mahmut-muhiti-ar} {cite:wikidata-mahmut-muhiti}
+## The 1937 rebellion and exile
+In April 1937 he organised the Islamic rebellion against Sheng: his division rose at Kashgar and Yarkand, but the revolt collapsed under counterattack by Sheng's forces with Soviet help, and he fled over the passes to British India, at first reported killed. From India he moved to Japanese-occupied China, where the Japanese tried without success to use him against the Chinese Nationalists; he died at Beijing in 1944 — of a brain hemorrhage, the English article says, citing Tuncer — and was buried in a Muslim cemetery there. The Arabic article alone gives 1945 instead; Wikidata agrees with the articles on 1887 and on 1944, and the harvest queue's birth year of 1895 appears in no source read. The museum record follows 1887 and 1944 and carries both dates as debated — the birth because the Chinese article itself questions the year, the death because of the Arabic article's lone 1945. {cite:wikipedia-mahmut-muhiti-en} {cite:wikipedia-mahmut-muhiti-ar} {cite:wikidata-mahmut-muhiti}
 
 ## Faith
-Ia merekam doktrinnya secara anonim tanpa spanduk. Tidak ada sumber yang menyebutnya sebagai sekolah atau metode yurisprudensi — dan artikel berbahasa Inggris menyebutnya sebagai yang baru sejak lama disebut gerakan reformasi, bukan sekte, dan menggambarkan konsulnya sebagai Muslim yang sangat religius yang menggambarkan kesalehan daripada rasa memiliki; dan nilai Wikidata untuk agama "Islam" secara umum. Kepemimpinannya oleh tentara Muslim dan pemberontakan yang disebut Islam adalah fakta militer dan politik, bukan kesaksian. {cite:wikipedia-mahmut-muhiti-en} {cite:wikidata-mahmut-muhiti}
+His faith is recorded as unknown, unflagged. No source names a legal school or order for him — the English article's "long-time Jadidist" names a reform movement, not a school, and a consul's description of him as a zealous Muslim describes piety, not affiliation; Wikidata's religion value is "Islam" in general. His command of Muslim troops and his leadership of a rebellion styled Islamic are military and political facts, not attestations. {cite:wikipedia-mahmut-muhiti-en} {cite:wikidata-mahmut-muhiti}
 
 ## Sources
-- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

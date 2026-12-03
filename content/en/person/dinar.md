@@ -2,14 +2,13 @@
 id: person/dinar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dinar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Dinar, tokoh terkemuka (tokoh terkemuka di tanah tersebut) dari Nahavand, dicatat oleh Al-Baldhuri dalam "Penaklukan Tanah." {cite:futuh-buldan-maarif-1407 p.429}
+Dinar, a dihqan (landed notable) of Nihawand, whose story is recorded by al-Baladhuri in "The Conquests of the Lands". {cite:futuh-buldan-maarif-1407 p.429}
 
-## Pemukiman
-Menurut Al-Baldhouri, ia meminta jalan aman untuk Samak bin Ubaid Al-Absi setelah Samak membunuh delapan rekannya. Ia meminta untuk menemui pemimpin mereka guna mencapai kesepakatan mengenai tanah dan membayar pajak surat suara. {cite:futuh-buldan-maarif-1407 p.429}
+## The settlement
+According to al-Baladhuri, he asked for safe conduct for Simak ibn Ubayd al-Absi after Simak had killed eight of his companions. He asked to go to their commander to reach a settlement with him over the land and to pay the poll tax. {cite:futuh-buldan-maarif-1407 p.429}
 
-Hudhayfa membuat kesepakatan dengannya mengenai pajak tanah dan pajak wol, memberikan keamanan bagi penduduk kotanya. Nihwand kemudian disebut Mah Dinar, dan ia biasa pergi ke Simek untuk membawa hadiah dan menunjukkan kebaikan. {cite:futuh-buldan-maarif-1407 p.429}
+Hudhayfa made a settlement with him over the land tax and the poll tax, and granted safety to the people of his city. Nihawand came to be called Mah Dinar, and he would go to Simak to bring him gifts and show him kindness. {cite:futuh-buldan-maarif-1407 p.429}

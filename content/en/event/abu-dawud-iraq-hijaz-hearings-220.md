@@ -2,11 +2,10 @@
 id: event/abu-dawud-iraq-hijaz-hearings-220
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/abu-dawud-iraq-hijaz-hearings-220.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 ## Overview
-Pada tahun 2000, Abu Dawood berdoa di atas Affan di Baghdad, lalu memasuki Basra sementara mereka mengatakan bahwa Uthman ibn al-Haytham telah meninggal sehari sebelumnya — ia meninggal di Rajab tahun itu — dan Abu Amr mendengar al-Durair dalam satu sesi di sana {cite:tarikh-islam-dhahabi p. 358}.
+In the year twenty and two hundred, Abu Dawud prayed over 'Affan at Baghdad, then entered Basra as they were saying that 'Uthman ibn al-Haytham the mu'adhdhin had died the day before — he had died in Rajab of that year — and heard Abu 'Amr al-Darir in a single session there {cite:tarikh-islam-dhahabi p. 358}.
 
-## Sesi dengar pendapat di Mekah selama masa Haji
-Selama Haji di tahun yang sama, Al-Qana'bi, Sulayman ibn Harb, dan lainnya mendengar tentang hal ini di Mekah {cite:tarikh-islam-dhahabi p. 358} Di Basra, ia mendengar Muslim ibn Ibrahim, Ubayd Allah ibn Raja, Abu al-Walid, Abu Salama al-Tabudhakki, dan sekelompok guru {cite:tarikh-islam-dhahabi p. 358}.
+## Hearings at Mecca in the pilgrimage days
+In the pilgrimage days of the same year he heard al-Qa'nabi, Sulayman ibn Harb and others at Mecca {cite:tarikh-islam-dhahabi p. 358}, and at Basra he heard Muslim ibn Ibrahim, 'Ubaydallah ibn Raja', Abu al-Walid, Abu Salama al-Tabudhaki and a circle of teachers {cite:tarikh-islam-dhahabi p. 358}.

@@ -2,11 +2,10 @@
 id: person/sinan-ibn-salama
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sinan-ibn-salama.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Sinan ibn Salama ibn al-Muhabbak al-Hadali, seorang komandan yang digambarkan oleh al-Baldhuri sebagai pria yang berbudi luhur dan religius, dan merupakan yang pertama membuat tentara bersumpah cerai. Ia menduduki Makran dengan paksa, mendirikan kota militernya, menetap di sana, mengamankan tanah, dan meninggal di Qasdar. {cite:futuh-buldan-maarif-1407}.
+Sinan ibn Salama ibn al-Muhabbiq al-Hudhali, a commander whom al-Baladhuri describes as a virtuous and devout man, and as the first to make the troops swear by divorce. He conquered Makran by force, founded its garrison town, settled there, secured the land, and died at Qasdar {cite:futuh-buldan-maarif-1407}.
 
-## Perselisihan atas penaklukan Makran
-Al-Baldhuri melaporkan dari Ibn al-Kalbi bahwa Hakim ibn Jabala adalah orang yang menyerang Makran, dan bahwa ia mengambil alih kepemimpinan rakyat setelah Rashid ibn Amr, serta mengangkat Ziyad sebagai pengganti perbatasan selama dua tahun. Kedua narasi tersebut berasal dari sumber yang sama, dan tidak ada preferensi di antara keduanya di sini. {cite:futuh-buldan-maarif-1407}.
+## Disagreement over the conquest of Makran
+al-Baladhuri transmits from Ibn al-Kalbi that Hakim ibn Jabala was the one who conquered Makran, and that he took charge of the people after Rashid ibn Amr, and Ziyad appointed him over the frontier for two years. The two accounts are in the same source, and no preference between them is given here {cite:futuh-buldan-maarif-1407}.

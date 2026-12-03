@@ -1,15 +1,14 @@
 ---
 id: person/muhammad-ibn-al-jayyib-al-alami
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-al-jayyib-al-alami.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 ## Overview
-Muhammad bin Al-Jib Al-Alami adalah seorang penyair dan tokoh sastra Maroko dari cabang para ulama Al-Nashra, keturunan dari wali Maroko Abd al-Salam bin Al-Mashsh. {cite:encyclopaedia-of-islam-2 vol. 1 p. 374}
+Muhammad ibn al-Jayyib al-'Alami was a Moroccan poet and man of letters of the branch of the Shurafa' 'Alamiyyun, the descendants of the Moroccan saint Abd al-Salam ibn Mashish. {cite:encyclopaedia-of-islam-2 vol. 1 p. 374}
 
 ## Life
-Ia lahir dan dididik di Fez serta sempat tinggal di Meknes, di istana Moulay Ismail. Ia meninggal di Kairo dalam perjalanan ke Semenanjung Arab untuk melakukan ziarah, pada tahun 1134 atau 1135 H (1721–23 M). {cite:encyclopaedia-of-islam-2 vol. 1 p. 374}
+He was born and educated at Fez and lived for a while at Meknes, at the court of Mawlay Isma'il. He died at Cairo, on his way to Arabia to perform the pilgrimage, in 1134 or 1135 AH (1721–23 CE). {cite:encyclopaedia-of-islam-2 vol. 1 p. 374}
 
-## Pilihan Karyanya
-Karyanya, "Teman Penyanyi dengan Keinginan Maroko," adalah antologi puisi dan kompilasi tentang topik teknis tertentu. Karya ini memuat banyak informasi tentang kehidupan sastra Maroko pada awal abad kedua belas dan kedelapan belas, dan dilukis di sebuah batu di Fez pada tahun 1315 H. {cite:encyclopaedia-of-islam-2 vol. 1 p. 374}
+## His anthology
+His work, al-Anis al-mutrib bi-man laqituhu min udaba' al-Maghrib, is both an anthology of poetry and a compilation on certain technical subjects. It contains much information on Moroccan literary life at the beginning of the 12th/18th century, and was lithographed at Fez in 1315 AH. {cite:encyclopaedia-of-islam-2 vol. 1 p. 374}

@@ -2,11 +2,10 @@
 id: place/tuz-khormato
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/tuz-khormato.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Tuz Khurmatu adalah sebuah kota di Irak. Kota ini tidak muncul dalam dua volume pertama buku Jacob "Majma' al-Buldan," sehingga halaman ini mempertahankan apa yang tercatat dalam Pleiades Register. {cite:pleiades 320150993}
+Tuz Khormato is a city in Iraq. It did not turn up in the first two volumes of Yaqut's Mu'jam al-buldan, so this page keeps to what the Pleiades gazetteer records. {cite:pleiades 320150993}
 
 ## In the Pleiades gazetteer
-Pleiades, denah terbuka situs kuno, mencantumkan tempat ini dengan judul 'Tuz Khurmatu' (Pleiades No. 320150993), dan diklasifikasikan sebagai tempat yang harus ditemukan. Tempat ini mencatat satu nama dalam bentuk 'Tuz Khurmatu' dan 'Tuz Khurmatu' dari tahun 1700 hingga 2100 M, batas atas terbuka untuk periode modern. Deskripsinya hanya menyatakan bahwa ini adalah tempat di mana prasasti paku ditemukan. Lokasinya didasarkan pada dua sumber: OpenStreetMap dan data CIGS. {cite:pleiades 320150993}
+Pleiades, the open gazetteer of ancient places, lists this place under the title «Ṭūz Khūrmātū» (Pleiades no. 320150993), classed as a findspot. It records one name in the forms «Ṭūz Khūrmātū» and «طوز خورماتو», from 1700 to 2100 CE, an open upper bound for the modern period. Its description says only that this is the find place of a cuneiform inscription. Its location rests on two sources, OpenStreetMap and CIGS data. {cite:pleiades 320150993}

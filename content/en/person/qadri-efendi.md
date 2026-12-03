@@ -2,10 +2,9 @@
 id: person/qadri-efendi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qadri-efendi.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Abdul Qadir ibn Yusuf, dikenal sebagai Qadri Effendi: penulis buku 'Waqitu' al-Muftin, dikenal karena Fatwa dan Fatwa Qadiriyya Qadri. Ia meninggal pada tahun 1083 H (1672 M). {cite:al-aalam v.4 p.48}
+## Overview
+Abd al-Qadir ibn Yusuf, known as Qadri Efendi, is the author of Waqi'at al-Muftin, famous as the Fatawa Qadri or al-Fatawa al-Qadiriyya. He died in 1083 AH (1672 CE). {cite:al-aalam v.4 p.48}
 
-Ia adalah pemedar fatwa di bawah Mufti Yahya ibn Zakariya di Konstantinopel, dan pekerjaannya terbatas pada mengumpulkan pertanyaan yang jawabannya dikeluarkan oleh Rumah Fatwa dan membagikannya kepada pemiliknya pada hari tertentu setiap minggu. Setelah itu, ia bertugas sebagai mufti lain, kemudian diangkat sebagai hakim militer dan hakim Konstantinopel dan meninggal di sana. {cite:al-aalam v.4 p.48}
+He was the fatwa-distributor of the mufti Yahya ibn Zakariya at Istanbul, his work confined to collecting the questions answered by the fatwa office and delivering them to their owners on a set day each week; he served two later muftis, then rose to hold the judgeship of the army and of Istanbul, where he died. {cite:al-aalam v.4 p.48}

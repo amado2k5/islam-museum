@@ -2,19 +2,17 @@
 id: person/nuri-al-said
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nuri-al-said.md}
+translators: []
 ---
-# Nouri al-Said
+# Nuri al-Said
 
-Nuri al-Said (Desember 1888 – 15 Juli 1958) adalah seorang politikus Irak yang mendominasi kehidupan politik monarki Irak, menjabat sebagai Perdana Menteri sebanyak empat belas kali antara tahun 1930 dan 1958. Ia lahir di Baghdad dan merupakan seorang perwira Ottoman, tokoh dalam Pemberontakan Arab, serta salah satu pendiri tentara Irak sebelum menjadi negarawan terkemuka dalam monarki. {cite:wikipedia-nuri-al-said-ar} {cite:wikipedia-nuri-al-said-en}
+Nuri al-Said (December 1888 – 15 July 1958) was an Iraqi politician who dominated the political life of Hashemite Iraq, serving fourteen terms as prime minister between 1930 and 1958. Born in Baghdad, he had been an Ottoman officer, a figure of the Arab Revolt and a founder of the Iraqi army before becoming the monarchy's indispensable statesman. {cite:wikipedia-nuri-al-said-en} {cite:wikipedia-nuri-al-said-ar}
 
 ## Career
-Pemerintahannya mengejar pendekatan erat dengan Inggris, merundingkan kesepakatan untuk membagi keuntungan minyak secara adil pada awal 1950-an, mendirikan Dewan Rekonstruksi, dan memasukkan Irak ke dalam Pakta Baghdad pada tahun 1955. Para lawannya melihat bahwa campuran nasionalisme Irak, konservatisme, orientasi Barat, dan anti-komunisme yang ia miliki tidak sejalan dengan perubahan masyarakat, sehingga pada akhir 1950-an, ia menjadi tidak disukai oleh sebagian besar negara. {cite:wikipedia-nuri-al-said-en}
+Nuri's governments pursued close alignment with Britain, negotiated the fifty-fifty oil profit-sharing agreement of the early 1950s, created the Iraqi Development Board and brought Iraq into the Baghdad Pact of 1955. To his detractors his blend of Iraqi nationalism, conservatism, pro-Western policy and anti-communism failed to adapt to a changing society, and by the late 1950s he was deeply unpopular with several segments of it. {cite:wikipedia-nuri-al-said-en}
 
-## Pembunuhannya
-Ketika kudeta 14 Juli 1958 menggulingkan monarki, Nouri mencoba melarikan diri dari negara, ditangkap di Baghdad, dan dibunuh pada 15 Juli 1958. {cite:wikipedia-nuri-al-said-ar} {cite:wikipedia-nuri-al-said-en} {cite:wikidata-nuri-al-said}
+## Death
+When the coup of 14 July 1958 overthrew the monarchy, Nuri attempted to flee the country. He was captured in Baghdad and killed on 15 July 1958. {cite:wikipedia-nuri-al-said-en} {cite:wikipedia-nuri-al-said-ar} {cite:wikidata-nuri-al-said}
 
 ## Religion
-Ia mencatat agamanya sebagai tidak diketahui. Artikel dalam bahasa Inggris atau Arab tidak menyebutkan agamanya dalam teks maupun dalam infobox; Wikidata saja memegang nilai-nilai agama, Islam secara umum dan Islam Sunni, dalam satu elemen. Satu sumber struktural tunggal tidak memenuhi tingkat sumber independen yang dibutuhkan museum untuk menyebutkan sebuah sekte.
-{cite:wikidata-nuri-al-said}
+His faith is recorded as unknown. Neither the English nor the Arabic article names any religion for him in text or infobox; Wikidata alone carries religion values, Islam in general and Sunni Islam, on a single item. One structured source does not meet the museum's two-source bar for naming a school. {cite:wikidata-nuri-al-said}

@@ -2,15 +2,14 @@
 id: event/death-of-ibrahim
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-of-ibrahim.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-[[person/ibrahim-ibn-muhammad|Ibrahim]], putra Nabi sebelumnya [[person/maria-al-qibtiyya|Maria si Koptik]], meninggal di kota awal pada 28 atau 29 Shawwal 10 AH {cite:mubarakpuri-raheeq p. 475}.
+## Summary
+[[person/ibrahim-ibn-muhammad|Ibrahim]], the Prophet's son by [[person/maria-al-qibtiyya|Maria the Copt]], died in Medina in infancy on 28 or 29 Shawwal 10 AH {cite:mubarakpuri-raheeq p. 475}.
 
 ## The account
-Maria Koptik melahirkan Nabi, putranya Abraham, yang meninggal saat kecil di Madinah pada 28 atau 29 Shawwal 10 H, yang setara dengan 27 Januari 632 M {cite:mubarakpuri-raheeq p. 475}. Nabi berdiri di makamnya dengan air mata di matanya dan berkata: Mata menangis dan hati berduka, dan kami hanya berkata apa yang berkenanku Tuhan kami; dan kami sedih untukmu, Abraham. {cite:sahih-al-bukhari}. Ibrahim adalah putra terakhir yang meninggal selama hidupnya; ia tidak memiliki anak lagi {cite:mubarakpuri-raheeq pp. 473, 475}.
+Maria the Copt bore the Prophet his son Ibrahim, who died in infancy at Medina in his lifetime on 28 or 29 Shawwal 10 AH, corresponding to 27 January 632 CE {cite:mubarakpuri-raheeq p. 475}. The Prophet stood at his grave with tears in his eyes and said: the eye weeps and the heart grieves, and we say nothing but what pleases our Lord; and we are grieved for you, Ibrahim {cite:sahih-al-bukhari}. Ibrahim was the last of his children to die in his lifetime; no child of his remained {cite:mubarakpuri-raheeq pp. 473, 475}.
 
 ## For young visitors
-Abraham, putra Nabi, meninggal saat masih muda. Dia menangis untuknya dan berkata bahwa mata menangis dan hati berduka, tetapi kita hanya berkata apa yang berkenanku Tuhan.
+Ibrahim, the Prophet's son, died while still small. He wept for him and said the eye weeps and the heart grieves, but we say only what pleases God.

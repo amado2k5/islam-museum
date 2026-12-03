@@ -2,21 +2,20 @@
 id: person/sameera-moussa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sameera-moussa.md}
+translators: []
 ---
 
 ## Summary
 
-Samira Moussa (3 Maret 1917 – Agustus 1952) adalah seorang fisikawan Mesir, ilmuwan atom Mesir pertama dan wanita pertama yang bekerja di Universitas Kairo, serta pelopor dalam penelitian radiasi pengion dan aplikasi medisnya. Dia mengorganisir konferensi 'Atoms for Peace' dan menjadi utusan Mesir pertama di bidang energi atom ke Amerika Serikat, di mana dia tewas dalam kecelakaan mobil pada tahun 1952 di tengah tuduhan pembunuhan yang belum terbukti {cite:wikipedia-sameera-moussa-ar} {cite:wikipedia-sameera-moussa-en}.
+Sameera Moussa (3 March 1917 – August 1952) was an Egyptian physicist, Egypt's first woman nuclear physicist and the first woman to work at Cairo University, a pioneer of ionising-radiation research and its medical uses; she organised the Atomic Energy for Peace conference and was killed in a car crash in the United States in 1952, amid unproven assassination claims {cite:wikipedia-sameera-moussa-en} {cite:wikipedia-sameera-moussa-ar}.
 
 ## Life
 
-Samira Moussa lahir di desa Sanbo Al-Kubra di distrik Zefta, Gubernur Gharbia, dari seorang ayah yang dikenal sebagai aktivis politik terkenal. Ia menghafal bagian-bagian Al-Qur'an saat masa kecilnya, lalu pindah bersama ayahnya ke Kairo dan berprestasi dalam studinya hingga ia bergabung dengan Fakultas Sains di Universitas Fouad I, di mana ia meraih gelar sarjana radiologi pada tahun 1939, kemudian PhD dalam sinar-X dari Inggris, dan diangkat sebagai asisten pengajar pertama di Fakultas Sains. {cite:wikipedia-sameera-moussa-ar} {cite:wikipedia-sameera-moussa-en}. Tidak ada aliran hukum yang dikaitkan dengannya dalam teks tertulis manapun; ia menghafal Al-Qur'an sejak kecil dan terinspirasi oleh ulama Muslim awal sebagai keahliannya, dan agamanya tetap tidak diketahui dalam catatan ini. {cite:wikipedia-sameera-moussa-ar} {cite:wikipedia-sameera-moussa-en} {cite:wikidata-sameera-moussa}.
+Moussa was born in the village of Sanbo El-Kobra in the Zefta district of Gharbia Governorate, the daughter of a prominent political activist; the Arabic article records that she memorised parts of the Qur'an as a child. She moved with her father to Cairo, excelled at school, took a BSc in radiology at Fouad I University in 1939 and a doctorate on X-ray radiation in Britain, and became the Faculty of Sciences' first woman lecturer {cite:wikipedia-sameera-moussa-ar} {cite:wikipedia-sameera-moussa-en}. No text read names a faith or school for her: the Qur'an memorisation is upbringing, and the earlier Muslim scientists she admired are her field's history, so her faith is recorded as unknown {cite:wikipedia-sameera-moussa-ar} {cite:wikipedia-sameera-moussa-en} {cite:wikidata-sameera-moussa}.
 
-## Karya-karyanya
+## Work
 
-Moussa meneliti radiasi pengion dan sifat-sifatnya, berusaha menggunakan energi atom untuk pengobatan kanker dengan biaya terjangkau, mengorganisir konferensi 'Atoms for Peace' di Kairo, dan termasuk yang pertama menganjurkan pembatasan energi atom hanya untuk penggunaan damai serta membentuk badan pengawas internasional atasnya {cite:wikipedia-sameera-moussa-en} {cite:wikipedia-sameera-moussa-ar}. Pada Agustus 1952, ia melakukan perjalanan ke Amerika Serikat dalam misi ilmiah dan tewas dalam kecelakaan mobil di dekat Sheridan, Wyoming, ketika mobil tersebut berbelok dan jatuh; narasi rinci dalam artikel berbahasa Inggris dan Arab menempatkan kecelakaan pada 15 Agustus 1952, sementara artikel Arab dan data Wikidata menempatkannya pada 5 Agustus. Tanggal kematiannya dalam catatan ini didasarkan pada narasi rinci dan masih diperdebatkan hingga hari ini. Sumber melaporkan tuduhan yang dikaitkan dengan Mossad sebagai tuduhan yang belum terbukti {cite:wikipedia-sameera-moussa-en} {cite:wikipedia-sameera-moussa-ar} {cite:wikidata-sameera-moussa}.
+She researched ionising radiation and pressed for atomic energy to be used peacefully, above all for affordable cancer treatment, organised the Atomic Energy for Peace conference in Cairo, and called for international oversight of atomic energy {cite:wikipedia-sameera-moussa-en} {cite:wikipedia-sameera-moussa-ar}. In August 1952 she travelled to the United States on a scientific mission and was killed when the car she was riding in left the road near Sheridan, Wyoming; the detailed narratives of both articles date the crash to 15 August 1952, while the Arabic article's lead and Wikidata give 5 August, so her death is built on the narrative date with the day marked debated; claims attributing her death to a Mossad assassination are reported as claims, not fact {cite:wikipedia-sameera-moussa-en} {cite:wikipedia-sameera-moussa-ar} {cite:wikidata-sameera-moussa}.
 
 ## Sources
 

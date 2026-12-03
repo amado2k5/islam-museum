@@ -2,13 +2,12 @@
 id: event/building-of-al-mughitha
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/building-of-al-mughitha.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhuri menceritakan bagaimana Suleiman bin Ali memperbaiki perairan Basra dengan membangun Al-Mughitha. {cite:futuh-buldan-maarif-1407}
+al-Baladhuri relates how Sulayman ibn Ali improved the water of Basra by building al-Mughitha. {cite:futuh-buldan-maarif-1407}
 
 ## The account
-Air yang mencapai Shaab [[place/basra|Basra]] Tempat ini jarang, dan sebagian besar air dari Al-Badha mengalir melalui Sungai Deir. Orang-orang mendapatkan air manis dari Abula. {cite:futuh-buldan-maarif-1407}
+The water that came to the people of [[place/basra|Basra]] was scarce, and most of the water of al-Bitiha went down the Nahr al-Dayr. The people used to draw sweet water from al-Ubulla. {cite:futuh-buldan-maarif-1407}
 
-Ketika [[person/sulayman-ibn-ali|Suleiman bin Ali]] Ia datang dan membangun Al-Mughitha serta membangun saluran-salurannya di atas Al-Bayhah. Ia mempertahankan air Sungai Deir dan mengubahnya menjadi Sungai Ibn Umar, menghabiskan satu juta dirham untuk itu. Penduduk Basra mengeluh tentang asin air dan masuknya air laut, sehingga tepi berpasir itu dibendung dan airnya kembali segar. {cite:futuh-buldan-maarif-1407}
+When [[person/sulayman-ibn-ali|Sulayman ibn Ali]] came, he built al-Mughitha and made its sluices on al-Bitiha. He held back the water from the Nahr al-Dayr and turned it to the Nahr Ibn Umar, and spent a million dirhams on it. The people of Basra complained of the saltiness of the water and of the entry of sea water, so the sandbank was dammed and their water was made sweet again. {cite:futuh-buldan-maarif-1407}

@@ -2,14 +2,13 @@
 id: concept/azima
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/azima.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam kamus, bentuk adalah usaha dan keseriusan dalam suatu perkara, dan kewajiban Allah adalah tugas-Nya. Sebagai istilah teknis, itu adalah penilaian seseorang dalam keadaan pembenalan, sementara penyebab penghalang masih ada {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11598} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11599}.
+## Summary
+In the lexicon, azima is effort and earnestness in a matter, and God's azima is His obligation. As a technical term it is the ruling for the person in a case of excuse, while the forbidding cause still exists {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11598} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11599}.
 
-## Departemen
-Hanafi membagi kebesaran menjadi kewajiban, kebutuhan, Sunnah, dan voluntaryah. Al-Qarafi membatasinya pada tindakan wajib dan direkomendasikan, sementara Al-Baydawi percaya bahwa kelima aturan berlaku untuknya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11599}.
+## Divisions
+The Hanafis divide azima into obligation, necessity, sunna and voluntary. Al-Qarafi restricts it to the obligatory and the recommended, while al-Baydawi holds that all five rulings apply to it {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11599}.
 
-## Memilih antara penilaian asli dan hak istimewa
-Kadang-kadang hukum memperluas ruang lingkup sehingga seseorang dapat memilih antara putusan asli dan pemberian (pembebasan). Para ahli hukum berbeda pendapat tentang mana yang mereka sukai. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11599} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}. Diskusi lengkap tersedia dalam lampiran teoretis hukum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}.
+## Choosing between the original ruling and the concession
+Sometimes the law lifts hardship, so that the person may choose between the original ruling and the concession (rukhsa). The jurists differ on which to prefer {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11599} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}. The full discussion is in the legal theory appendix {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}.

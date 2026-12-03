@@ -2,11 +2,10 @@
 id: concept/zij-sabi-true-conjunction-from-the-lead-of-the-moon
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-true-conjunction-from-the-lead-of-the-moon.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Al-Battani menjelaskan bagaimana konjungsi sejati ditemukan dari rata-rata: seseorang melihat perbedaan antara posisi matahari dan bulan. Jika posisi tersebut bertepatan dengan satu menit, maka itu adalah waktu nyata dari pasangan tersebut; jika berbeda, perbedaan derajat dan menit diambil dengan perbedaan keenam dan kedelapan, mana yang lebih besar. {cite:zij-sabi-nallino-byblion p.141}.
+## Summary
+Al-Battani explains how the true conjunction is found from the mean: one looks at the difference between the places of the Sun and the Moon. If they coincide to within one minute, that is the true time of conjunction; if they differ, the difference in degrees and minutes is taken, with its sixth and eighth, depending on which is greater. {cite:zij-sabi-nallino-byblion p.141}.
 
-## Menyesuaikan anomali oleh tim
-Seperenam dan seperdelapan dari perbedaan ditambahkan atau diambil dari anomali bulan, tergantung apakah perbedaan itu milik matahari atau bulan; hasilnya masuk ke tabel persamaan, dan persamaan tunggal ditambahkan atau diambil ke gerakan di lintang. {cite:zij-sabi-nallino-byblion p.141}.
+## Adjusting the anomaly by the difference
+A sixth and an eighth of the difference are added to or taken from the Moon's anomaly, according to whether the difference belongs to the Sun or the Moon; the result enters the equation tables, and the single equation is added to or taken from the motion in latitude. {cite:zij-sabi-nallino-byblion p.141}.

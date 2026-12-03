@@ -1,15 +1,14 @@
 ---
 id: concept/anniyya
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/anniyya.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 ## Overview
-Kata 'ani' hanyalah istilah yang berasal dari gabungan 'an' atau 'i,' yang berarti 'itu,' yang merupakan terjemahan harfiah dari frasa Aristoteles 'bahwa ia ada,' yang berarti sesuatu itu ada, dan padanan itu adalah apa yang ada. {cite:encyclopaedia-of-islam-2 vol. 1 p. 537}
+Anniyya is an abstract term formed from the conjunction 'an or 'anna, 'that'. It is the literal translation of Aristotle's to hoti esti, 'the fact that a thing is', its 'thatness'. {cite:encyclopaedia-of-islam-2 vol. 1 p. 537}
 
-## Menurut Aristoteles dan terjemahan bahasa Arab
-Aristoteles menggunakan istilah ini dalam "Analisis Kedua" (II.1), dan perbedaannya adalah antara keberadaan suatu benda dan pertanyaan tentang apa asal mula diskusi selanjutnya tentang keberadaan dan esensi. Makna terpentingnya bagi filsuf Muslim adalah keberadaan nyata suatu benda tertentu, berbeda dengan esensi (esensi). Al-Ghazali menggunakan kedua istilah tersebut dalam "Maqasid al-Falasifah" saat menjelaskan doktrin mereka tentang kesatuan keberadaan dan esensi dalam Tuhan. Keabadian juga digunakan untuk keberadaan yang tidak ada: terjemahan "Metafisika" (Buku Kesembilan) mengekspresikan keberadaan kebenaran dan kebohongan, dan dalam "Etologi Aristoteles" dan "Buku Kebaikan Murni," konsep keberadaan diterjemahkan sebagai egoisme, dan identitas sebagai identitas. {cite:encyclopaedia-of-islam-2 vol. 1 p. 537-538}
+## In Aristotle and the Arabic translations
+Aristotle uses the term in the Posterior Analytics II.1, where his distinction between the fact that a thing is and what it is is the source of the later debate on existentia and essentia. In Muslim philosophy the most important sense of anniyya is existentia, the real existence of an individual, set against essentia, its nature, which is called mahiyya (quidditas). Ghazali, in his Maqasid al-falasifa, uses both terms when he expounds the doctrine that in God existence and essence are one. Anniyya was also used for non-existential being: the Arabic translation of Metaphysics IX renders the being of truth and falsehood with it, and in the neoplatonic Theology of Aristotle and the Liber de causis the category of being is rendered by anniyya and identity by huwiyya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 537-538}
 
-## Penurunan
-Derivasi imajiner dari 'ego' dari 'saya,' seperti yang dinyatakan oleh beberapa mistikus Persia dan beberapa peneliti Eropa modern, tidak benar secara tata bahasa. Ibn Sina sering menggunakan istilah ini, tetapi tidak muncul dalam 'The Incoherence of the Philosophers' karya Al-Ghazali atau dalam 'The Incoherence of the Incoherence' oleh Ibn Rushd. {cite:encyclopaedia-of-islam-2 vol. 1 p. 538}
+## Derivations
+The fanciful derivation of anniyya from ana, 'I', given by some Persian mystics and by modern scholars, cannot be sustained on grammatical grounds. Avicenna uses the term often, though it is not found in Ghazali's Tahafut or in Averroes' Tahafut al-tahafut. {cite:encyclopaedia-of-islam-2 vol. 1 p. 538}

@@ -2,11 +2,10 @@
 id: place/t-touan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/t-touan.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Tiwan adalah tempat terdaftar dalam register Jerman. Tempat ini tidak muncul dalam dua volume pertama buku Jacob "Compiler of Countries," sehingga halaman ini mempertahankan apa yang dicatat oleh iDAI.gazetteer.
+Tétouan is a place recorded in the German gazetteer. It did not turn up in the first two volumes of Yaqut's Mu'jam al-buldan, so this page keeps to what the iDAI.gazetteer records.
 
 ## In the iDAI.gazetteer
-iDAI.gazetteer mencantumkan tempat ini dengan nomor 2770734 dengan nama pilihan 'Tatwane' dan mengklasifikasikannya sebagai tempat berpenduduk; nama induk dalam hierarki adalah 'Maruko' (unit administratif). Di antara nama terdaftarnya adalah 'Tatwan' dan 'Titouan', serta bentuk Arab 'Tetouan'. Tidak ada pengenal eksternal yang tercatat untuk entri ini. {cite:idai-gazetteer 2770734}
+The iDAI.gazetteer lists this place under no. 2770734 with the preferred name «Tatuan», classed as a populated place; its parent in the hierarchy is «Marokko» (an administrative unit). Among its recorded names are «Tétouan» and «tiṭwān» and the Arabic-script form «تطوان». It records no external identifiers for this entry. {cite:idai-gazetteer 2770734}

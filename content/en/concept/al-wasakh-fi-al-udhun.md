@@ -2,10 +2,9 @@
 id: concept/al-wasakh-fi-al-udhun
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-wasakh-fi-al-udhun.md}
+translators: [ai]
 ---
-## Perlakuan ringannya
-Untuk perawatan ringan, harus meneteskan apa yang sudah diketahui terutama di malam hari, masuk ke kamar mandi, meletakkan telinga di lantai panas untuk melarutkan kotoran, dan mungkin meniup apa yang diketahui di dalamnya (nama obat tidak memilikinya) {cite:canon-ibn-sina-print-v2 p.229}
-## Sumbu dan muntah
-Beberapa digunakan sebagai sumbu yang ditempatkan di telinga dan diangkat pada hari ketiga, disertai dengan banyak kotoran diikuti dengan ringan yang jelas. Beberapa dituangkan, beberapa dilarutkan, diteteskan, dan diaplikasikan dengan sabar selama satu jam sebelum dicuci. Sumbu kuat hanya digunakan setelah muntah; beberapa mengklaim bahwa kamper sangat bermanfaat untuk tuli dan menyerupai kantong empedu, dan apa yang diuji dengan minyak kalajengking menyembuhkan tuli (nama obat dan sumbu serta jumlahnya tidak diterima, dan klaim serta pengalaman disampaikan seperti pendapat yang dikaitkan) {cite:canon-ibn-sina-print-v2 p.229}
+## Its light treatment
+The light treatment of it: the known oil is dropped in, especially at night, the bath entered and the ear laid on the hot ground so the dirt melts; blowing the known into it may also help ⁦(drug names are not carried)⁩ {cite:canon-ibn-sina-print-v2 p.229}
+## Tents and what follows evacuation
+Of them some is made into a tent set in the ear and drawn out on the third day bringing much dirt and a clear lightness after; some is poured, some dissolved and dropped and left an hour then the place washed. The strong tents are used only after evacuation. Some have claimed camphor is strongly beneficial in hardness of hearing, likely for the bilious kind; scorpion oil, when tried, cures deafness ⁦(drug and tent names and measures are not carried; the claim and the trial are transmitted as attributed sayings)⁩ {cite:canon-ibn-sina-print-v2 p.229}

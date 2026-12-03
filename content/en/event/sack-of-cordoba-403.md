@@ -2,15 +2,14 @@
 id: event/sack-of-cordoba-403
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/sack-of-cordoba-403.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Maqri berkata dalam "Nafi al-Tayyib" [[person/sulayman-al-mustain-cordoba|Suleiman Al-Musta'een]] Dan para Berber ikut masuk bersamanya [[place/cordoba|Córdoba]] Dengan kekuatan pada tahun 403 AH setelah pengepungan. {cite:nafh-tib-maqqari p.464-465}
+Al-Maqqari in "Nafh al-Tib" says that [[person/sulayman-al-mustain-cordoba|Sulayman al-Musta'in]] and the Berbers with him entered [[place/cordoba|Cordoba]] by force in 403 AH after a siege. {cite:nafh-tib-maqqari p.464-465}
 
 ## What happened
-Al-Maqri menggambarkan pengepungan tersebut sebagai penghancuran desa dan tanah terbuka di sekitar Córdoba, dan bahwa semua layanan hilang. Hisham al-Mu'ayyad diam-diam dibunuh, dan rumah-rumah di Cordoba mengalami apa yang dianggap al-Maqri sebagai aib bagi wanita dan anak-anaknya. {cite:nafh-tib-maqqari p.464-465}
+Al-Maqqari describes the siege as having destroyed the villages and open country around Cordoba, and that all the services were lost. Hisham al-Mu'ayyad was killed in secret, and the houses of Cordoba suffered what al-Maqqari considers a disgrace to their women and children. {cite:nafh-tib-maqqari p.464-465}
 
-Kemudian bangsa Berber dan budak mengambil alih administrasi dan menguasai kota-kota besar, termasuk Badas ibn Habus. {cite:nafh-tib-maqqari p.464-465}
+Then the Berbers and the slaves took control of the administration, and held large cities, among them Badis ibn Habus. {cite:nafh-tib-maqqari p.464-465}
 
-Tanggal tergantung pada satu akun dan memerlukan sumber tambahan.
+The date rests on a single account and needs an additional source.

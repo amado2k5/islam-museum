@@ -2,15 +2,20 @@
 id: building/wakala-of-al-ghuri
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/wakala-of-al-ghuri.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/yeomans-islamic-cairo-2006, pp. 230-231"
 ---
-## Ringkasan
-Agensi [[person/qansuh-al-ghawri|Al-Ghori]] Kawasan ini (1504-1505 M) adalah lembaga dan kawasan yang paling terawat di Kairo, sebuah blok kubik megah yang menghadap ke Jalan Mohamed Abdo yang sempit di antara [[building/al-azhar|Al, Azhar]] و [[building/madrasa-of-sultan-al-ghuri|Sekolah Al-Ghuri]] Dan biaranya. {cite:yeomans-islamic-cairo-2006 p.230} Agen ini adalah hostel bagi para pedagang di kota, dan kawasan tersebut adalah gedung apartemen. {cite:yeomans-islamic-cairo-2006 p.224} {cite:yeomans-islamic-cairo-2006 p.231}
+## Overview
+[[person/qansuh-al-ghawri|Al-Ghuri]]'s wakala and rab' (1504-1505) is the best preserved in Cairo, an imposing cubic mass on the narrow Sharia Muhammad Abduh linking [[building/al-azhar|al-Azhar]] with [[building/madrasa-of-sultan-al-ghuri|al-Ghuri's madrasa]] and khanqah. {cite:yeomans-islamic-cairo-2006 p.230} A wakala is an urban caravanserai for merchants; a rab' is an apartment building. {cite:yeomans-islamic-cairo-2006 p.224} {cite:yeomans-islamic-cairo-2006 p.231}
 
-## Konstruksi
-Di tengah fasad terdapat gerbang tiga dengan kubah bersilang dan muqarna, dikelilingi oleh deretan jendela dengan penutup jendela, jendela, dan mashrabiya untuk kawasan di lantai atas. {cite:yeomans-islamic-cairo-2006 p.230} Jalan ini mengarah ke halaman yang dikelilingi oleh was dengan lengkungan runcing di atas penyangga oktagonal di lantai atas, dengan dua lantai di belakangnya: ruang penyimpanan di lantai dasar dan kediaman pedagang di lantai kedua. Di atas lantai pertama, balkon mashrabiya yang terhubung memanjang ke atas. {cite:yeomans-islamic-cairo-2006 p.230} Apartemen tiga lantai di kuartal ini tidak memiliki duplex seperti di agen Qaitbay; di bawahnya terdapat toilet, area toilet, dan aula resepsi, dan di atasnya terdapat kamar tidur dan atap pribadi. {cite:yeomans-islamic-cairo-2006 p.230} {cite:yeomans-islamic-cairo-2006 p.231}
+## The building
+A central trilobed portal with a groin-vaulted hood and muqarnas squinches is flanked by rows of shuttered windows, grilles and mashrabiyyas of the rab' above. {cite:yeomans-islamic-cairo-2006 p.230} It leads to a court ringed by pointed arcades on octagonal ablaq piers, behind which are two storeys: storage on the ground floor and merchants' rooms on the second, with a continuous mashrabiyya balcony above the first floor. {cite:yeomans-islamic-cairo-2006 p.230} The rab' apartments are triplex, unlike the duplexes of Qaytbay's wakalas, with latrines, water-jug niches and a reception hall below and sleeping rooms and a private roof above. {cite:yeomans-islamic-cairo-2006 p.230} {cite:yeomans-islamic-cairo-2006 p.231}
 
-## Kehidupan di Kawasan
-Yeomans mengutip deskripsi Edward Lane tentang kuartal pada abad kesembilan belas: hunian terpisah yang disewakan kepada keluarga yang tidak mampu memiliki rumah penuh, masing-masing dengan satu atau dua kamar, sering kali dapur dan toilet, masuk melalui pintu masuk dan tangga bersama, dan biasanya tidak dihuni oleh perkebunan, sehingga mereka menggunakan agensi. {cite:yeomans-islamic-cairo-2006 p.231} Behrens Abu Seif mengenang bahwa apartemen-apartemen ini sering kali tidak memiliki dapur karena harga bahan bakar yang tinggi, sehingga orang mengandalkan makanan siap saji dari toko dan pedagang kaki lima, yang juga didukung oleh Lin. {cite:yeomans-islamic-cairo-2006 p.231}
+## Life in the rab'
+Yeomans quotes E. W. Lane's nineteenth-century description: separate lodgings let to families who cannot rent a whole house, each with one or two rooms and usually a kitchen and latrine, reached by a shared entrance and stair; single men were seldom allowed and lodged instead in a wakala. {cite:yeomans-islamic-cairo-2006 p.231} Behrens-Abouseif notes that such apartments usually had no kitchens because fuel was dear, so people relied on take-away food from cook-shops and street vendors, as Lane also observed. {cite:yeomans-islamic-cairo-2006 p.231}

@@ -1,14 +1,14 @@
 ---
 id: person/sulayman-ibn-jammaz
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sulayman-ibn-jammaz.md}
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/sulayman-ibn-jammaz.md}
 ---
-## Ringkasan
+## Abstract
 
-Abu al-Rabi' Sulayman ibn Muslim ibn Jami' al-Zuri, Abduh al-Muharrar al-Madani, [[person/abu-jafar-al-qari|]] Ibn Wardan [[person/isa-ibn-wardan-al-hadhdha|Salah satu narator pembacaan Abu Ja'far dengan]] Ia adalah salah satu dari mereka. Ia meninggal tak lama setelah tahun 170 H. {cite:nashr-dahman-damascus-1345-v1 p. 189}
+Abu al-Rabi' Sulayman ibn Muslim ibn Jammaz al-Zurri, his freed slave al-Madani, [[person/abu-jafar-al-qari|]] Ibn Wardan [[person/isa-ibn-wardan-al-hadhdha|One of the narrators of Abu Ja'far's recitation with]] He was one of them. He died shortly after the year 170 Hijri. {cite:nashr-dahman-damascus-1345-v1 p. 189}
 
 ## Status
 
-Ibn al-Jazari menggambarkannya sebagai Shivabar yang terhormat dan berpendidikan tinggi, pembaca yang mulia dan berniat baik dalam pembacaan Abu Ja'far dan Nafi, dan ia keliru mengutip tambahan ini dari mereka. {cite:nashr-dahman-damascus-1345-v1 p. 189} Ismail ibn Ja'far al-Ansari juga memberinya (otobiografi) [[person/ismail-ibn-jafar-al-ansari|]] Ishmael juga membacakan bacaan kepada Nafi dan Shaybah ibn Nasah. {cite:nashr-dahman-damascus-1345-v1 p. 183} {cite:nashr-dahman-damascus-1345-v1 p. 188}
+Ibn al-Jazari described him as a distinguished and well-educated Shivabar, a noble and well-intentioned reader in the recitations of Abu Ja'far and Nafi, and he accidentally transmitted this addition from them. {cite:nashr-dahman-damascus-1345-v1 p. 189} Ismail ibn Ja'far al-Ansari (biography) also gave him [[person/ismail-ibn-jafar-al-ansari|]] and Ismail was also recited to Nafi and Shaybah ibn Nasah. {cite:nashr-dahman-damascus-1345-v1 p. 183} {cite:nashr-dahman-damascus-1345-v1 p. 188}

@@ -2,11 +2,10 @@
 id: person/bardawil-al-ifranji
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bardawil-al-ifranji.md}
+translators: []
 ---
-## Ringkasan
-Baldwin al-Phreni, penguasa Yerusalem, Acre, Jaffa, dan beberapa kota di pesisir Suriah — yang mengambil tanah itu dari Muslim; menargetkan Mesir untuk merebutnya, menyerang pertanian, masuk, membakarnya, masjid dan masjidnya, membunuh rakyatnya, membunuh seorang pria pincang, dan membantai putrinya di dada. {cite:wafayat-ayan}
+## Summary
+Baldwin the Frank, lord of Jerusalem, Acre, Jaffa and several towns of Syria's coast — he who took those lands from the Muslims; he aimed at Egypt to seize it, struck at al-Farama, entered it, burned it and its mosque and mosques, and killed its people, slaying a lame man and slaughtering his daughter upon his breast. {cite:wafayat-ayan}
 
-## Akhir Hidupnya
-Ia meninggalkannya sakit dan meninggal di jalan sebelum sampai di Arish; teman-temannya mengiris perutnya dan membuang ususnya di sana — dan baunya masih tersisa hingga hari ini — dan jenazahnya dibawa untuk dikuburkan bersama tulangnya; Sorkha Baldwin dinamai di tengah pasir di jalan Suriah menurut namanya, dan orang-orang mengatakan tentang batu-batu yang dilempar Sorkha ke sana. {cite:wafayat-ayan}
+## His end
+He left it sick and perished on the road before reaching al-'Arish; his companions slit his belly and cast out his entrails there — its stench lingers to this day — and bore his corpse to bury it with his bones; the Sarkha of Baldwin in mid-sands on the Syrian road is named for him, and of the stones cast there people say. {cite:wafayat-ayan}

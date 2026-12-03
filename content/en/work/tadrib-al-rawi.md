@@ -2,21 +2,45 @@
 id: work/tadrib-al-rawi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/tadrib-al-rawi.md}
+translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker F)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "tadrib-rawi-awwama-v5 pp. 1, 4, 5, 148, 171, 185–187, 199, 211–223, 238"
 ---
 
 ## Overview
-"Melatih Narator dalam Penjelasan Taqrib Al-Nawawi," sebuah komentar oleh Al-Hafiz Jalal Al-Din Al-Suyuti (849–911 H) tentang "[[work/al-taqrib-wal-taysir|Pendekatan dan Fasilitasi]] oleh Al-Nawawi, di mana ia merangkum buku tersebut [[work/muqaddimat-ibn-al-salah|Ibn al-Salah]]. Ia mengikuti enam puluh lima jenis secara berurutan, mencampur istilah 'nawawi' dengan penjelasan. {cite:tadrib-rawi-awwama-v5 p. 1} {cite:tadrib-rawi-awwama-v5 p. 5}
+*Tadrib al-Rawi fi Sharh Taqrib al-Nawawi* is a commentary by the hafiz Jalal al-Din al-Suyuti (849–911 AH) on al-Nawawi's [[work/al-taqrib-wal-taysir|al-Taqrib wa-l-Taysir]], itself an abridgement of [[work/muqaddimat-ibn-al-salah|Ibn al-Salah]]'s book. It follows the sixty-five types in order and blends al-Nawawi's wording with the commentary. {cite:tadrib-rawi-awwama-v5 p. 1} {cite:tadrib-rawi-awwama-v5 p. 5}
 
-## Metode penjelasan
-Al-Suyuti memulai tipe dengan mengutip kata-kata Ibn al-Salah dan kemudian setelahnya; pada tipe ketiga puluh, ia mengutip pernyataan Ibn al-Salah bahwa makna ketenaran dipahami, sehingga ia cukup dengan itu melampaui batasnya, kemudian al-Balqaini dan para ulama prinsip mendefinisikan yang terkenal melalui lebih dari tiga sumber, kemudian definisi Ibn Hajar. {cite:tadrib-rawi-awwama-v5 p. 5} Dalam isu yang diperdebatkan, pendapat, pembicaranya, dan tempat asalnya dimasukkan, seperti dalam isu [[question/awwal-man-aslama|Yang pertama memeluk Islam]] Di mana ia menyajikan sekitar sepuluh pendapat sebelum mengutip kumpulan yang dipilih oleh Ibn al-Salah dan al-Nawawi. {cite:tadrib-rawi-awwama-v5 p. 211} {cite:tadrib-rawi-awwama-v5 p. 222}
+## Method
+Al-Suyuti opens each type with Ibn al-Salah's words and then those of later scholars. The thirtieth type shows the pattern:
+- he quotes Ibn al-Salah's remark that the meaning of "well-known" is self-evident, so he gave no definition;
+- then the definition of al-Bulqini and of the legal theorists, a report whose transmitters number more than three;
+- then Ibn Hajar's definition.
+{cite:tadrib-rawi-awwama-v5 p. 5}
 
-Ia secara eksplisit menyatakan apa yang ditambahkan al-Nawawi kepada Ibn al-Salah, seperti pernyataannya tentang Khadijah: "Ini adalah pandangan yang benar menurut sekelompok verifiator," dan ia menilai beberapa pendapat, seperti yang ia katakan mengenai pendapat yang bertentangan dengan keadilan Para Sahabat, yang tidak semuanya benar. {cite:tadrib-rawi-awwama-v5 p. 217} {cite:tadrib-rawi-awwama-v5 p. 186}
+On disputed questions he gathers the positions, their holders and where they are found. On [[question/awwal-man-aslama|who first accepted Islam]] he sets out about ten views before reporting the reconciliation chosen by Ibn al-Salah and al-Nawawi. {cite:tadrib-rawi-awwama-v5 p. 211} {cite:tadrib-rawi-awwama-v5 p. 222}
 
-## Mengenal Para Pendamping
-Tipe ketiga puluh sembilan, 'Pengetahuan tentang Para Sahabat,' menempati sekitar sembilan puluh halaman dari jilid kelima edisi Awama. Al-Nawawi mengatakan tentang itu bahwa ini adalah ilmu yang besar dan bermanfaat, yang menghubungkan dari mursal diketahui. Al-Suyuti menyebutkan di antara bukunya Kitab Para Sahabat karya Ibn Hibban dan kitab Ibn Mandah. {cite:tadrib-rawi-awwama-v5 p. 148} {cite:tadrib-rawi-awwama-v5 p. 238} Buku ini juga mencakup isu: keadilan para Companions (lihat [[concept/adalat-al-sahaba|Keadilan Para Sahabat]]), dan yang terbaik di antara mereka, yang pertama memeluk Islam, dan yang terakhir meninggal, dan ia [[person/abu-al-tufayl-amir-ibn-wathila|Abu al-Tufail]]. {cite:tadrib-rawi-awwama-v5 p. 171} {cite:tadrib-rawi-awwama-v5 p. 199} {cite:tadrib-rawi-awwama-v5 p. 223}
+He marks what al-Nawawi added to Ibn al-Salah. An example is al-Nawawi's remark on Khadija: "this is correct according to a group of verifiers". {cite:tadrib-rawi-awwama-v5 p. 217} He also passes judgement on views, as when he says that the views dissenting from the uprightness of the Companions are all incorrect. {cite:tadrib-rawi-awwama-v5 p. 186}
 
-## Edisi bekas
-Edisi oleh Muhammad Awama (Dar Al-Minhaj, Jeddah, edisi pertama 1437 H / 2016 M), bersama dengan catatan pinggir Ahmad ibn Ahmad ibn al-Ajami (1014–1086 H). Edisi ini merinci di halaman teks "Al-Taqrib," komentar Al-Suyuti, catatan pinggir Ibn al-Ajmi, dan catatan luas dari editor, di mana ia kadang-kadang mengomentari komentator, seperti deskripsi Al-Suuti tentang pendapat mereka yang tidak setuju tentang keadilan Para Sahabat sebagai "tidak benar" dalam kelonggarannya. {cite:tadrib-rawi-awwama-v5 p. 1} {cite:tadrib-rawi-awwama-v5 p. 4} {cite:tadrib-rawi-awwama-v5 p. 186}
+## The knowledge of the Companions
+The thirty-ninth type, the knowledge of the Companions, fills about ninety pages of volume 5 in Awwama's edition. Al-Nawawi calls it a great and very useful science, by which the connected chain is told apart from the hurried (mursal) one. Among its books al-Suyuti names those of Ibn Hibban and Ibn Manda. {cite:tadrib-rawi-awwama-v5 p. 148} {cite:tadrib-rawi-awwama-v5 p. 238}
+
+Its points include:
+- the uprightness of the Companions (see [[concept/adalat-al-sahaba|the uprightness of the Companions]]);
+- which of them was most excellent;
+- who first accepted Islam;
+- who was the last of them to die: [[person/abu-al-tufayl-amir-ibn-wathila|Abu al-Tufayl]].
+{cite:tadrib-rawi-awwama-v5 p. 171} {cite:tadrib-rawi-awwama-v5 p. 199} {cite:tadrib-rawi-awwama-v5 p. 223}
+
+## The edition used
+The edition used is Muhammad Awwama's (Dar al-Minhaj, Jeddah, first edition, 1437 AH / 2016), with the gloss of Ahmad ibn Ahmad ibn al-Ajami (1014–1086 AH). Each page separates four layers:
+- al-Nawawi's base text;
+- al-Suyuti's commentary;
+- Ibn al-Ajami's gloss;
+- the editor's extensive notes.
+
+In those notes the editor sometimes answers the commentator. For example, he finds al-Suyuti's description of the dissenting views on the Companions' uprightness as merely "incorrect" too soft. {cite:tadrib-rawi-awwama-v5 p. 1} {cite:tadrib-rawi-awwama-v5 p. 4} {cite:tadrib-rawi-awwama-v5 p. 186}

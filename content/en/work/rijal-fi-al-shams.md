@@ -2,11 +2,10 @@
 id: work/rijal-fi-al-shams
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/rijal-fi-al-shams.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Novel Ghassan Kanafani (1963) tentang tiga orang Palestina—Abu Qais, Asaad, dan Marwan—yang bersembunyi di dalam tangki air kosong untuk menyeberangi gurun ke Kuwait, namun akhirnya meninggal karena sesak napas di perbatasan karena sopirnya terlambat bertanya. {cite:wikidata}
+## Overview
+The novel by Ghassan Kanafani (1963) about three Palestinians, Abu Qais, As'ad and Marwan, who hide in an empty water tank to cross the desert to Kuwait, and die of suffocation at the border because the driver was late in asking. {cite:wikidata}
 
-## Dampak
-Salah satu teks Arab paling terkenal tentang Nakba dan konsekuensinya adalah pertanyaan terakhirnya: "Mengapa mereka tidak mengetuk dinding waduk?" menjadi kata ganti novel Arab ini. {cite:wikidata}
+## Legacy
+Among the best-known Arabic texts on the Nakba and its consequences; its final question, 'why did they not knock on the walls of the tank?', became the conscience of the Arabic novel. {cite:wikidata}

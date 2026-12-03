@@ -2,14 +2,13 @@
 id: concept/qissat-al-baqara
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/qissat-al-baqara.md}
+translators: [draft, machine-assisted, not yet reviewed]
 ---
-## Ringkasan
-Al-Sharawi percaya bahwa nama sapi diambil dari kisah sapi itu: seorang pria yang dibunuh yang terkena bagian sapi, lalu berdiri dan menandai pembunuhnya, yang dianggapnya sebagai bukti kebangkitan. Ia mengutip ayat dalam [[passage/quran-2-73|Al-Bugara 73]]. {cite:tafsir-sharawi-khawatir-scan p.95} {cite:tafsir-sharawi-khawatir-scan p.96}
+## Summary
+Sha'rawi holds that al-Baqara takes its name from the story of the cow: a murdered man, struck with part of the cow, rose and named his killer, which he takes as proof of resurrection. He cites the verse at [[passage/quran-2-73|Al-Baqara 73]]. {cite:tafsir-sharawi-khawatir-scan p.95} {cite:tafsir-sharawi-khawatir-scan p.96}
 
-## Orang Baik
-Al-Sha'rawi menceritakan dari seorang orang benar yang mempercayakan sapinya kepada Tuhan; putranya yang tumbuh, menemukannya, menjualnya dengan berat emasnya, dan mengikatnya ke dinding di Al-Kahf. Detailnya adalah narasi yang sama dari Al-Sha'rawi itu sendiri, bukan teks ayat-ayatnya. {cite:tafsir-sharawi-khawatir-scan p.96} {cite:tafsir-sharawi-khawatir-scan p.97}
+## The righteous man
+Sha'rawi tells of a righteous man who entrusted his cow to God; his son, grown up, found it and sold it for its hide's weight in gold, and he links this to the wall in al-Kahf. The details are Sha'rawi's own narration, not the text of the verses. {cite:tafsir-sharawi-khawatir-scan p.96} {cite:tafsir-sharawi-khawatir-scan p.97}
 
-## Pendapat Penulis
-Ini adalah bacaan Al-Shaarawi dan dikaitkan dengannya. Survei tidak memberikan laporan yang mengomentari rincian pria yang dibunuh, sapi, atau orang benar, dan tidak ada yang diperiksa.
+## Author's view
+This is Sha'rawi's reading and is attributed to him. The scan gives no commentary reports on the details of the murdered man, the cow or the righteous man, and none has been checked.

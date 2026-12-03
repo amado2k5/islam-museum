@@ -2,24 +2,20 @@
 id: person/asma-bint-yazid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/asma-bint-yazid.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-[[person/asma-bint-yazid|Nama-nama]] Putri Yazid ibn al-Sakan al-Ansariyyah al-Awsi al-Ashhaliyya. Ibn al-Sakan berkata: Dia adalah sepupu Mu'adh ibn Jabal, dan dia dikenal sebagai um Salamah, dan dia disebut 'Khatiba al-Nisa' {cite:ibn-hajar-isaba p.1814}.
+## Summary
+[[person/asma-bint-yazid|Asma']] bint Yazid ibn al-Sakan al-Ansariyya al-Awsiyya al-Ashhaliyya. Ibn al-Sakan said she was Mu'adh ibn Jabal's cousin; her kunya was Umm Salama and she was called "the women's orator" {cite:ibn-hajar-isaba p. 1814}.
 
-## The Novel
-Dia menceritakan tentang [[person/muhammad|Rasulullah]] Beberapa hadits, dan Abu Dawood menceritakan dengan rantai yang baik dari mereka: "Jangan diam-diam membunuh anak-anakmu, karena kavaleri menangkap penunggang kuda dan membuatnya tersandung dari kudanya." {cite:ibn-hajar-isaba p.1814}. Keponakannya Mahmoud ibn Amr al-Ansari, Muhajir ibn Abi Muslim mantan izinnya, dan Shahr ibn Hawshab menceritakan dari beliau. Ibn al-Sakan berkata: Dia adalah yang paling banyak diceritakan darinya. {cite:ibn-hajar-isaba p.1814}.
+## Transmission
+She related several hadiths from [[person/muhammad|the Messenger of God]]; Abu Dawud records from her with a good chain: "do not kill your children in secret, for the ghayl overtakes the horseman and throws him from his mount" {cite:ibn-hajar-isaba p. 1814}. From her relate her nephew's son Mahmud ibn Amr al-Ansari, her client Muhajir ibn Abi Muslim, and Shahr ibn Hawshab — Ibn al-Sakan says he is the most copious transmitter from her {cite:ibn-hajar-isaba p. 1814}.
 
-## Kesetiaan
-Dalam beberapa hadits bersama Ahmad dan Ibn Sa'd, disebutkan bahwa dia bersumpah setia kepada Nabi di antara wanita, dan dalam itu dia berkata: "Aku tidak berjabat tangan dengan wanita." {cite:ibn-hajar-isaba p.1814}.
+## The pledge
+In some of her hadiths in Ahmad and Ibn Sa'd she pledged to the Prophet among women, and in it he said: "I do not shake women's hands" {cite:ibn-hajar-isaba p. 1814}.
 
-## Apa yang diceritakan al-Tirmidhi dari um Salamah al-Ansariyyah
-Al-Tirmidhi menceritakan dari Shahr ibn Hawshab yang berkata: um Salamah al-Ansariyyah berkata kepada kami: Seorang wanita dari para wanita yang bersumpah setia kepada Nabi berkata: "Apa alasan ini agar kami tidak membangkang kepadamu?" Jawaban Nabi adalah: "Tidak." {cite:ibn-hajar-isaba p.1814}. Abd ibn Humayd berkata: um Salamah al-Ansariyyah adalah Asma' bint Yazid ibn al-Sakan {cite:ibn-hajar-isaba p.1814}.
+## What al-Tirmidhi relates from Umm Salama al-Ansariyya
+Al-Tirmidhi relates from Shahr ibn Hawshab: Umm Salama al-Ansariyya told us — a woman of the women who pledged the Prophet said: "what is this exemption in which it is not fit for us to disobey you?" — and the Prophet's answer was "no" {cite:ibn-hajar-isaba p. 1814}. Abd ibn Humayd said: Umm Salama al-Ansariyya is Asma' bint Yazid ibn al-Sakan {cite:ibn-hajar-isaba p. 1814}.
 
-## Yarmouk
-Abd ibn Humayd berkata: Asma' menyaksikan Yarmouk, dan pada hari itu sembilan orang Romawi dibunuh oleh tiang Fastat-nya, dan setelah itu dia hidup lama {cite:ibn-hajar-isaba p.1814}.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyatakan bahwa dia adalah seorang Ansariyah, seorang Ashiliyya Sahabi yang dikenal karena kefasihannya, disebut tunangan wanita, dan bahwa dia menyaksikan pertempuran di Parit dan Khaybar {cite:islamenc 108/10330}.
+## The Yarmuk
+Abd ibn Humayd said: Asma' witnessed the Yarmuk, killed nine of the Romans that day with her tent-pole, and lived on a while after {cite:ibn-hajar-isaba p. 1814}.

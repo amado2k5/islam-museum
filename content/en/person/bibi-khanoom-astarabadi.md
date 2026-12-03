@@ -2,30 +2,29 @@
 id: person/bibi-khanoom-astarabadi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bibi-khanoom-astarabadi.md}
+translators: []
 ---
 
-# Bibi Khanum Astarabadi
+# Bibi Khanoom Astarabadi
 
-Bibi Khanum Astrabadi (sekitar 1858/1859–1921) adalah seorang penulis Iran dan pelopor dalam pendidikan perempuan, terkenal dengan satirnya "Men's Faults" dan karena mendirikan salah satu sekolah perempuan pertama di Iran, Teheran. {cite:wikipedia-bibi-khanoom-astarabadi-fa}
+Bibi Khanoom Astarabadi (c. 1858/59–1921) was an Iranian writer and pioneer of women's education, best known for the satire Ma'ayib al-Rijal and for founding one of Iran's first schools for girls in Tehran. {cite:wikipedia-bibi-khanoom-astarabadi-en}
 
 ## Life
 
-Ia lahir di Astrabad (sekarang Gorgan) dalam keluarga yang melayani istana: ayahnya, Muhammad Baqir Khan, menjabat sebagai Ishik Aghasi Bashi, dan ibunya, Khadija Khanum, putri dari Mujtahid Mazandarani Mulla Kazim, mengelola Sekolah Kerajaan Andron. Ia dididik oleh guru-guru di rumah, dan pada usia sekitar tiga belas tahun menikah dengan Musa Khan Vaziri, seorang perwira dari Kaukasus, dan memiliki tujuh anak. {cite:wikipedia-bibi-khanoom-astarabadi-fa}{cite:wikipedia-bibi-khanoom-astarabadi-en}
+She was born in Astarabad (present-day Gorgan) into a family in royal service: her father, Mohammad Baqer Khan, held the court office of ishik aqasi bashi, and her mother Khadijeh Khanom, a daughter of the Mazandarani mojtahed Molla Kazem, ran the school of the royal andarun. Taught by tutors at home, she married Musa Khan Vaziri, a military officer from the Caucasus, at about thirteen, and had seven children. {cite:wikipedia-bibi-khanoom-astarabadi-en}{cite:wikipedia-bibi-khanoom-astarabadi-fa}
 
-## "Kekurangan Pria"
+## The Failings of Men
 
-Pada tahun 1894/1895, ia menulis bukunya "Men's Faults," sebuah tanggapan sarkastik paragraf demi paragraf terhadap buku "Disciplining Women" karya penulis anonim yang mengajarkan perempuan ketaatan buta. Tanggapannya menyerang poligami, kekerasan dalam rumah tangga, dan kurangnya pendidikan perempuan, dan karyanya dianggap sebagai salah satu karya feminis tertua di Iran. {cite:wikipedia-bibi-khanoom-astarabadi-en}
+In 1894/95 she wrote Ma'ayib al-Rijal (The Failings of Men), a point-by-point satirical reply to the anonymous Ta'dib al-Nisvan (The Chastisement of Women), which had instructed women in unquestioning obedience. Her answer attacked polygamy, domestic violence and the denial of education to women, and the work is counted among the earliest feminist writings in Iran. {cite:wikipedia-bibi-khanoom-astarabadi-en}
 
-## Sekolah Putri
+## The School for Girls
 
-Pada tahun 1907, ia membuka 'Sekolah Putri' di rumahnya di Teheran, mengajarkan sastra Persia dan Arab, aritmatika, sejarah, dan geografi kepada para gadis. Para sarjana agama menyerang sekolah tersebut—bahkan sebuah fatwa yang ia nyatakan murtad—namun ia sendiri membelanya di hadapan Menteri Pendidikan, dan sekolah itu tetap berjalan. Ia meninggal di Teheran pada tahun 1921. {cite:wikipedia-bibi-khanoom-astarabadi-fa}{cite:wikipedia-bibi-khanoom-astarabadi-en}
+In 1907 she opened the School for Girls (Madreseh-ye Dokhtaran) in her own Tehran home, teaching girls a curriculum that included Persian literature, Arabic, arithmetic, history and geography. Religious scholars attacked the school — one fatwa declared her an apostate — but she defended it in person before the minister of education, and it continued. She died in Tehran in 1921. {cite:wikipedia-bibi-khanoom-astarabadi-en}{cite:wikipedia-bibi-khanoom-astarabadi-fa}
 
-## Memiliki
+## Affiliation
 
-Tidak ada sumber yang dikutip yang menyebutkan doktrin pribadinya: artikel bahasa Inggris tidak menyebutkan agamanya, Wikidata tidak memiliki nilai bagi agamanya, dan artikel Persia hanya menyebutkan status kakeknya sebagai mujtahid serta fatwa yang dikeluarkan terhadap sekolahnya. Oleh karena itu, catatan afiliasinya tidak diketahui. {cite:wikipedia-bibi-khanoom-astarabadi-en}{cite:wikidata-bibi-khanoom-astarabadi}
+No cited source names a school for her personally: the English article is silent on her religion, Wikidata carries no religion value for her, and the Persian article records only her grandfather's standing as a mojtahed and the fatwas issued against her school. Her affiliation is therefore recorded as unknown. {cite:wikipedia-bibi-khanoom-astarabadi-en}{cite:wikidata-bibi-khanoom-astarabadi}
 
 ## Sources
 
-Artikel ini didasarkan pada catatan sumber yang dikutip dalam catatan sumber museum (data/sumber/). Fakta hanya disebutkan sebagai sumber yang dikutip; jika sumber tidak disebutkan, artikel tetap diam.
+This entry is built from the cited source records in the museum's source registry (data/source/). Facts are stated only as the cited sources give them; where a source is silent, the entry is silent.

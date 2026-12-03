@@ -2,22 +2,21 @@
 id: person/asaf-ud-daula
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/asaf-ud-daula.md}
+translators: []
 ---
 
 ## Summary
 
-Asif al-Dawla (23 September 1748 – 21 September 1797) adalah wakil keempat Oude, memerintah dari 26 Januari 1775 hingga 21 September 1797. Ia adalah putra dari Shuja al-Dawla dan Bahu Bekum. {cite:wikipedia-asaf-ud-daula-ar}.
+Asaf-ud-Daula (23 September 1748 – 21 September 1797) was the fourth Nawab of Awadh, reigning from 26 January 1775 to 21 September 1797, a son of Shuja-ud-Daula and Bahu Begum {cite:wikipedia-asaf-ud-daula-en}.
 
-## Tapi sang imam dan Imam Bara
+## Lucknow and the Imambara
 
-Ia menggantikan ayahnya di Faizabad dengan dukungan Inggris setelah menumpas pemberontakan adik laki-lakinya, lalu memindahkan ibu kota pada tahun 1775 ke Lucknow, menjauhkan diri dari pengaruh Bekim di Faizabad dan menjadikan kota itu sebagai pusat istananya {cite:wikipedia-asaf-ud-daula-en}. Ia membangun sebuah bangunan terkenal di sana: Istana Dawlat Khaneh, Gerbang Rumi, dan di atas segalanya adalah Imam Bara besar yang dikenal sebagai Asifiya Hussainiya, yang ia mulai pada tahun 1784 sebagai bantuan bagi masyarakat Ouda yang sedang kelaparan. Gedung ini dianggap sebagai salah satu aula lengkung terbesar di dunia {cite:wikipedia-asaf-ud-daula-en}. Ia adalah pelindung tokoh sastra Urdu dan Persia, penyair dwibahasa, dan seorang diwan. Ia dibawa ke istananya di Lahore Lakhnu oleh para penyair Delhi, Suda, dan Mir {cite:wikipedia-asaf-ud-daula-ur}. Ia meninggal di Lucknow pada 21 September 1797, dan dimakamkan di aula utama Imam Bartha {cite:wikipedia-asaf-ud-daula-ar}.
+He succeeded at Faizabad with British support against his younger brother's mutiny, and in 1775 moved his capital to Lucknow, escaping the dominance of the begums at Faizabad and making the city his court's seat {cite:wikipedia-asaf-ud-daula-en}. There he built on a famed scale — the Daulat Khana palace, the Rumi Darwaza gateway, and above all the Bara Imambara, begun in 1784 as famine relief work for his subjects and counted among the largest arched halls in the world {cite:wikipedia-asaf-ud-daula-en}. He was a patron of Urdu and Persian letters and a poet in both languages, with a diwan to his name; the Delhi poets Sauda and Mir came to his Lucknow court {cite:wikipedia-asaf-ud-daula-ur}. He died at Lucknow on 21 September 1797 and was buried in the central hall of his own Imambara {cite:wikipedia-asaf-ud-daula-ar}.
 
 ## Faith
 
-Ia mencatat doktrinnya sebagai Syiah Dua Belas dan mendokumentasikan. Artikel Arab menyatakan bahwa agamanya adalah Muslim Syiah. {cite:wikipedia-asaf-ud-daula-ar}, dan artikel tentang negara bagian Oude di Inggris, yang mengutip Ensiklopedia Islam, menyatakan bahwa para deputi Oude adalah Muslim Syiah yang menjadikan Syiah sebagai agama resmi negara {cite:wikipedia-oudh-state-en}; dan praktik yang terdokumentasi ini sejalan dengan konteks Dua Belas — Imam Bara Al-Kabira mendirikan Hussainiya untuk melaksanakan ritual Muharram dan dimakamkan di sana {cite:wikipedia-asaf-ud-daula-ar}. Menurut aturan pendiri pada 1 November 2026, sertifikat-sertifikat ini membuktikan nilai "Syiah Dua Belas"; nilai kategori Wikidata dan artikel adalah data struktural yang tidak dihitung.
+His faith is recorded as Shia Twelver, documented. The Arabic article gives his religion as Shia Muslim {cite:wikipedia-asaf-ud-daula-ar}, and the English Oudh State article states, citing the Encyclopaedia of Islam, that the Nawabs of Oudh were Shia Muslims who promoted Shia as the state religion {cite:wikipedia-oudh-state-en}; his own documented practice matches the Twelver context — he founded the Bara Imambara, a Husainiya for the Muharram rites, and was buried in it {cite:wikipedia-asaf-ud-daula-ar}. Under the founder's mapping of 1 November 2026 these attestations settle shia-twelver; Wikidata's religion value and the article's category filings are structured data and were not counted.
 
-## Catatan untuk Peneliti
+## Notes for researchers
 
-Artikel dalam bahasa Inggris, Arab, dan Wikidata sepakat tentang tanggal harian tepat kelahirannya (23 September 1748, yang dalam bahasa Arab sesuai dengan 29 Ramadan 1161 H) dan kematiannya (21 September 1797, yang bertepatan dengan 29 Rabi' al-Awwal 1212 H) {cite:wikipedia-asaf-ud-daula-en} {cite:wikipedia-asaf-ud-daula-ar} {cite:wikidata-asaf-ud-daula}. Faizabad atau Lakhnu belum memiliki tempat di museum, sehingga tidak ada hubungan spasial yang tercatat. Hubungannya dengan ayahnya, Shuja' al-Dawla, tercatat dalam catatan ini, dalam berkas putranya.
+The English article, the Arabic article and Wikidata agree at day precision on both his birth (23 September 1748, paired in Arabic with 29 Ramadan 1161 AH) and his death (21 September 1797, paired with 29 Rabi al-awwal 1212 AH) {cite:wikipedia-asaf-ud-daula-en} {cite:wikipedia-asaf-ud-daula-ar} {cite:wikidata-asaf-ud-daula}. Faizabad and Lucknow have no museum place records yet, so no place edges are recorded. His edge to his father Shuja-ud-Daula stands in this record, in the son's file.

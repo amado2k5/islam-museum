@@ -2,12 +2,17 @@
 id: building/musa-celebi-mosque-feres
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/musa-celebi-mosque-feres.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/yilmaz-kiliseye-cevrilen-turk-eserleri-3-2023, printed pp. 1034"
 ---
 ## Overview
-Masjid ini dibangun di Vercik (Viris), di perbatasan Turki-Yunani, oleh Musa Çelebi, putra Sultan Bayezid I, antara tahun 1410 dan 1413 ketika ia aktif di Trakia Barat. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-3-2023 p. 1034} Evliya Çelebi menyebutnya saat berkeliling wilayah tersebut pada tahun 1667 sebagai 'Masjid Sultan Musa Çelebi, putra Yıldırım Bayezid Khan.' {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-3-2023 p. 1034} Penulis menganggapnya sebagai salah satu bangunan awal Ottoman, dan citra satelit menunjukkan bahwa bangunan ini menghadap ke qibla. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-3-2023 p. 1034}
+This mosque at Feres (Ferecik), on the Turkish-Greek border, was built by Musa Çelebi, son of Sultan Bayezid I, between 1410 and 1413, when he was active in Western Thrace. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-3-2023 p. 1034} Evliya Çelebi, touring the region in 1667, records it as the mosque of Sultan Musa Çelebi son of Yıldırım Bayezid Khan. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-3-2023 p. 1034} The author counts it among the early Ottoman buildings and notes from satellite images that it is aligned to the qibla. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-3-2023 p. 1034}
 
-## Konversi
-Setelah pertukaran penduduk pada tahun 1923 di sekitar sebuah gereja, dan pada upacara peresmian Gereja St. Nicholas tahun 1925, fasadnya tampak seperti batu yang belum diplester. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-3-2023 p. 1034} Awalnya, menara ini memiliki menara dan atap pelana tanpa kubah, namun fitur-fiturnya berubah selama transformasi, terutama fasadnya. Bentuk atap diperbarui, menara menara dibongkar, dan menara lonceng ditambahkan. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-3-2023 p. 1034}
+## Conversion
+After the population exchange of 1923 it was made a church; a photograph of the dedication of the church of St Nicholas in 1925 shows its facades of bare cut stone. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-3-2023 p. 1034} Originally it had a minaret and a gabled roof without a dome; the conversion altered its features, especially the facades, renewed the roof, demolished the minaret and added a bell tower. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-3-2023 p. 1034}

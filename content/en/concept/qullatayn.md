@@ -2,32 +2,32 @@
 id: concept/qullatayn
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/qullatayn.md}
+translators: ["Claude Code (OCR-harvest worker K), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
+status: { review: published }
+provenance: { generated_by: "Claude Code (OCR-harvest worker K)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "Sunan Abi Dawud with Ma'alim al-Sunan, Dar Ibn Hazm 1997 vol. 1 pp. 43–47" }
 ---
-## Ringkasan
-"Al-Qaltan" adalah jumlah air, dan disebutkan dalam hadis [[person/abdullah-ibn-umar|Abdullah bin Omar]] Siapa yang menyutradarainya [[person/abu-dawud-al-sijistani|Abu Dawood]] Dalam bab "Apa yang Menghalangi Air": Nabi ditanya tentang air dan apa yang dibawanya dari hewan dan binatang, dan ia berkata: "Jika air itu dua jumlah kecil, maka air itu tidak membawa kekotoran." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43} Dan hadis awalnya menjadi milik orang yang membatasi air melimpah yang tidak menjadi najis hanya dengan bertemu [[concept/najasa|Ketidakmurnian]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43}
+## Summary
+"The two qullas" is a measure of water named in the report of [[person/abdullah-ibn-umar|'Abd Allah ibn 'Umar]] that [[person/abu-dawud-al-sijistani|Abu Dawud]] gives in the "chapter on what makes water impure": the Prophet was asked about water and the animals and beasts of prey that come to it, and said, "When the water is two qullas it does not carry impurity." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43} The report became the basis for those who set a limit to the large body of water that is not made impure merely by contact with [[concept/najasa|impurity]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43}
 
-## Hadis dan metodenya menurut Abu Dawood
-- Cerita ini diceritakan oleh Abu Usama dari Al-Walid ibn Kathir dari Muhammad ibn Ja'far ibn Al-Zubayr dari Abdullah ibn Abdullah ibn Umar dari ayahnya (Hadits 63). Abu Dawood mengatakan bahwa Uthman dan Al-Hasan ibn Ali berkata: dari Muhammad ibn Abbad ibn Ja'far, "dan ini adalah pandangan yang benar." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43-44}
-- Muhammad ibn Ishaq menceritakannya dari Muhammad ibn Ja'far dari Ubayd Allah ibn Abdullah ibn Umar dari ayahnya, di air itu berada di padang gurun (Hadis 64). {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 44}
-- Cerita ini diceritakan oleh Asim ibn al-Mundhir dengan kata-kata: "karena ia tidak menjadi najis" (Hadis 65), dan Abu Dawud mengatakan bahwa Hammad ibn Zayd yang menganugerahkannya dari Asim. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 44-45}
+## The report and its chains in Abu Dawud
+- Abu Usama relates it from al-Walid ibn Kathir, from Muhammad ibn Ja'far ibn al-Zubayr, from 'Abd Allah ibn 'Abd Allah ibn 'Umar, from his father (report 63); Abu Dawud notes that 'Uthman and al-Hasan ibn 'Ali said "from Muhammad ibn 'Abbad ibn Ja'far", "and that is correct". {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43-44}
+- Muhammad ibn Ishaq relates it from Muhammad ibn Ja'far, from 'Ubayd Allah ibn 'Abd Allah ibn 'Umar, from his father, about water in open country (report 64). {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 44}
+- 'Asim ibn al-Mundhir relates it with the wording "it does not become impure" (report 65), and Abu Dawud notes that Hammad ibn Zayd transmitted it from 'Asim as Ibn 'Umar's own saying. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 44-45}
 
-## Penjelasan Al-Khattabi
-- **Makna 'dia tidak membawa kejahatan'**: dia membelanya untuk dirinya sendiri, seperti yang dikatakan: si anu tidak bisa menanggung ketidakadilan. Al-Khattabi membantah pandangan mereka yang menafsirkannya sebagai melemahkan membawa kejahatan dan menjadi tidak murni, karena jika itu terjadi, tidak akan ada perbedaan antara apa yang sampai ke dua qlah dan apa yang tidak. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43}
-- **Arti dari panci kecil**: Bisa jadi wadah kecil tempat seseorang minum seperti kendi, atau bisa berupa kendi besar; makna hadits adalah 'yang besar,' karena pertanyaannya tentang air orang felat di pabrik dan pengkhianatan. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 44}
-- **Qalal Hajar**: Al-Khattabi menceritakan dari Abd al-Razzaq dari Ibn Jurayj sebuah tambahan 'qalaal hajr,' dan mengatakan bahwa hal ini terkenal dalam keahlian tangan, diukur dalam jumlah, tidak berbeda seperti ukuran, dan bahwa ini adalah yang terbesar dari qalaal. Bentuk ganda menunjukkan bahwa makna yang dimaksud adalah yang terbesar. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 44-45}
-- **Kuantitas**: Para ahli memperkirakannya sekitar lima perkiraan, dan beberapa memperkirakan sekitar lima ratus pon. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 45}
-- **Isnad**: Disebutkan bahwa beberapa orang membicarakan rantainya karena perbedaan narator antara Abdullah dan Ubaydullah, serta antara Muhammad ibn Ja'far ibn al-Zubayr dan Muhammad ibn 'Abbad ibn Ja'far. Mereka menjawab bahwa Abdullah dan Ubayd Allah menceritakannya bersama, dan kesalahan dalam salah satu riwayat ditinggalkan, sementara pandangan yang benar diterima. "Cukup sebagai bukti keasliannya bahwa bintang-bintang bumi di antara hadis mengotentifikasinya dan mengucapkannya." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43-44}
-- **Binatang Liar**: Disebutkan bahwa beberapa orang menggunakan hadis sebagai bukti atas ketidakmurnian hewan liar, dan mungkin pertanyaannya karena ketika air masuk, hewan-hewan masuk dan buang air kecil di dalamnya, dan ada anjing di dalamnya. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 44}
+## Al-Khattabi's explanation
+- **"Does not carry impurity"**: it repels it, as one says of a man that he does not bear injustice. Al-Khattabi rejects the reading "is too weak to bear it and so becomes impure", since then there would be no difference between water that reaches two qullas and water that does not. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43}
+- **The qulla**: it can be a small drinking vessel such as a jug, or a large jar; the report means the large one, since the question concerned water standing in open country in cisterns and pools. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 44}
+- **The jars of Hajar**: al-Khattabi relates through 'Abd al-Razzaq from Ibn Jurayj the addition "by the qullas of Hajar", and says these were of well-known make and fixed size, like standard measures, and the largest of jars; the dual shows that the largest is meant. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 44-45}
+- **The quantity**: scholars estimated the two qullas at five waterskins; some put them at five hundred ratls. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 45}
+- **The chain**: some faulted the chain because transmitters differ between 'Abd Allah and 'Ubayd Allah, and between Muhammad ibn Ja'far ibn al-Zubayr and Muhammad ibn 'Abbad ibn Ja'far; al-Khattabi answers that 'Abd Allah and 'Ubayd Allah both related it, that the faulty version is set aside and the correct one used, and that "it is witness enough to its soundness that the stars of the earth among the people of hadith declared it sound and held by it". {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43-44}
+- **What beasts leave behind**: some used the report to argue that water left by beasts of prey is impure; al-Khattabi allows that the question may have been asked because beasts wade into water and urinate in it, dogs among them. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 44}
 
-## Hubungannya dengan hadits sumur barang dan air tergenang
-Al-Khattabi menggabungkan hadis dari dua qulatan dan hadis [[place/bir-budaa|Sumur barang]] "Air itu murni dan tidak ada yang mengganggunya": air dari sumur digunakan untuk mencapai dua qilah; salah satu hadis sejalan dengan yang lain, dan hadis spesifik menghilangkan yang umum dan menjelaskannya, bukan membatalkannya. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 45-46} Ia mengatakan dalam hadits yang melarang urin dalam air permanen bahwa air hanya menjadi najis oleh urin jika jumlahnya kurang dari dua qulah, dan air mengalir berbeda dengan air tergenang karena menolak kotoran oleh apa yang terjadi setelahnya. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 47}
+## Its link to the well of Buda'a and to standing water
+Al-Khattabi reconciles the report of the two qullas with that of [[place/bir-budaa|the well of Buda'a]], "water is pure, nothing makes it impure": the well's water reached two qullas, so each report agrees with the other, and the particular rules over the general and explains it without abrogating it. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 45-46} On the report forbidding urinating in standing water he says that water becomes impure through urine only when it is less than two qullas, and that running water differs from standing water because what follows carries the impurity away. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 47}
 
 :::perspectives
-**Ahl al-Sunnah (Shafi'i): Al-Khattabi dalam Ma'alim al-Sunan.** Hadis adalah batas yang menentukan: Apa yang telah mencapai dua kategori tidak menjadi najis saat bersentuhan dengan kemurnian, dan apa pun di bawahnya menjadi najis, dan inilah yang dia katakan [[person/al-shafii|Al-Shafi'i]] و [[person/ahmad-ibn-hanbal|Ahmed]] و [[person/ishaq-ibn-rahwayh|Isaac]] Dan Abu Ubaid, Abu Thawr, serta sekelompok ulama hadis di antara mereka. [[person/ibn-khuzayma|Ibn Khuzaymah]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43}
+**Sunni (Shafi'i): al-Khattabi in Ma'alim al-Sunan.** The report is a dividing line: water of two qullas is not made impure by contact with impurity, and less than that is; this was held by [[person/al-shafii|al-Shafi'i]], [[person/ahmad-ibn-hanbal|Ahmad]], [[person/ishaq-ibn-rahwayh|Ishaq]], Abu 'Ubayd, Abu Thawr and a group of hadith scholars including [[person/ibn-khuzayma|Ibn Khuzayma]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 43}
 :::
 
-## Apa yang tidak disebutkan di sini
-Al-Khattabi tidak merujuk pada mereka yang tidak setuju dalam halaman-halaman ini dengan dua qilah, maupun bukti mereka; pendapat Maliki dan Hanafi mengenai batas air sangat banyak, dan studi modern tentang kuantitas qalah yang belum dilengkapi dengan lebih banyak.
+## Not covered here
+In these pages al-Khattabi names neither those who rejected the two-qulla limit nor their arguments; the Maliki and Hanafi views on what counts as a large body of water, and modern studies of the size of the qulla, are still to be added from their own sources.

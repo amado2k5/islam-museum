@@ -2,12 +2,10 @@
 id: source/sifat-jazirat-al-arab
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/sifat-jazirat-al-arab.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Deskripsi Semenanjung Arab" — al-Hamdani. Sumber primer — buku — dalam bahasa Arab. Deskripsi Semenanjung Arab oleh Al-Hasan ibn Ahmad ibn Ya'qub al-Hamdani (wafat 334 H), disunting oleh David Heinrich Müller (Leiden, 1884 M) — menyelesaikan geografi Semenanjung Arab yang masih ada sebelum dan sesudah Islam; salinan digital yang dipindai di perpustakaan Al-Hassad lokal yang dibaca mesin menggunakan Apple Vision.
+## Overview
+Sifat Jazirat al-Arab by al-Hasan ibn Ahmad ibn Ya'qub al-Hamdani (d. 334 AH), edited by David Heinrich Muller (Leiden, 1884 CE). The most complete surviving geography of the Arabian Peninsula before and after Islam. Digitised scan from the local al-Hasad library, read by automated OCR (Apple Vision). Primary source, book, in Arabic.
 
 ## Reliance on it
-Sumber ini dikutip dalam 33 catatan museum.
+This source is cited in 33 museum records.

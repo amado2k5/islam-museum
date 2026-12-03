@@ -1,12 +1,12 @@
 ---
 id: concept/ahmad
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ahmad.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
-## Ringkasan
-Ahmad adalah salah satu nama Nabi, dan nama yang tepat untuk menyebut umat Muslim. Ini adalah bentuk 'pujian' yang diutamakan, dan dikaitkan dalam Al-Qur'an dengan kabar bahagia Yesus sebagai utusan bernama Ahmad. {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}
+
+## Summary
+Ahmad is one of the names of the Prophet and a personal name used by Muslims. It is an elative of hamd, "praise", and the Qur'an links it with the announcement by Jesus of a messenger named Ahmad.
 
 ## Encyclopaedia of Islam account
-Ahmad awalnya merupakan bentuk preferensi dari 'Mahmoud' atau 'Hamid,' yang berarti 'yang paling layak dipuji.' Ini adalah ilmu yang berbeda dari bentuk serupa seperti Muhammad. Dasarnya dalam Islam adalah sebuah ayat dalam Al-Qur'an di mana Yesus putra Maria memberikan kabar gembira tentang seorang nabi yang dinamai Ahmad, dan tidak ada padanan yang jelas dalam Perjanjian Baru. Beberapa peneliti mengatakan bahwa Ahmad adalah distorsi dari kata Yunani 'Baraclitus' (penghibur) dalam Injil Yohanes, tetapi artikel tersebut menganggap hal ini mustahil dalam konteks sejarah teks tersebut. Muslim menerapkan kabar gembira 'Al-Farqlit' kepada Nabi sebelum pertengahan abad kedua H, sementara nama Mahmoud, Hamid, dan Hamid digunakan pada abad pertama. Ahmad tidak digunakan sebagai nama khusus untuk orang hingga sekitar tahun 125 H/740 M, dan artikel tersebut menjelaskan keraguan umat Muslim dalam menggunakannya sebagai bentuk preferensi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}
+Formally Ahmad is the elative of Mahmud or Hamid, meaning "more, or most, worthy of praise". As a personal name it is distinct from related forms such as Muhammad. The basis of its use in Islam is a verse of the Qur'an in which Jesus, son of Mary, announces a messenger after him whose name is Ahmad. There is no obvious parallel in the New Testament. Some suggested that Ahmad is a corruption of the Greek paraklētos, "the Paraclete" of John's Gospel, but the article judges this impossible on textual grounds. Muslims did apply the prophecy of the Paraclete to Muhammad before the middle of the second century AH, while the names Mahmud, Hamid and Humayd were in use in the first century. The use of Ahmad as a personal name appears only from about 125/740, and the hesitation over the name is explained by its form as an elative. {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}

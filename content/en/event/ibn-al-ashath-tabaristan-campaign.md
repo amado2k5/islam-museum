@@ -2,15 +2,14 @@
 id: event/ibn-al-ashath-tabaristan-campaign
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-al-ashath-tabaristan-campaign.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ain Ubaydullah bin Ziyad [[person/muhammad-ibn-al-ashath-al-kindi|Muhammad bin Al-Ash'ath bin Qays Al-Kindi]] Di atas [[place/tabaristan|Tabaristan]], menurut Beldouri. {cite:futuh-buldan-maarif-1407}
+Ubayd Allah ibn Ziyad appointed [[person/muhammad-ibn-al-ashath-al-kindi|Muhammad ibn al-Ash'ath ibn Qays al-Kindi]] over [[place/tabaristan|Tabaristan]], according to al-Baladhuri. {cite:futuh-buldan-maarif-1407}
 
 ## The account
-Muhammad berdamai dengan rakyatnya dan membuat perjanjian dengan mereka. Kemudian mereka memberinya waktu untuk masuk, merebut lorong-lorong melawannya, dan membunuh putranya Abu Bakr. Muhammad melarikan diri. {cite:futuh-buldan-maarif-1407}
+Muhammad made peace with its people and drew up a covenant with them. Then they gave him time until he entered, and they seized the passes against him, and killed his son Abu Bakr. Muhammad escaped. {cite:futuh-buldan-maarif-1407}
 
-Setelah itu, Muslim melanjutkan serangan ke perbatasan tersebut, takut akan serangan mendalam ke wilayah musuh. {cite:futuh-buldan-maarif-1407}
+After that the Muslims continued to raid that frontier, wary of pushing deep into enemy land. {cite:futuh-buldan-maarif-1407}
 
-Gubernur yang mengangkatnya adalah [[person/ubayd-allah-ibn-ziyad|Ubayd Allah bin Ziyad]]. Tanggal tidak disebutkan dalam data: sumber tambahan diperlukan.
+The governor who appointed him was [[person/ubayd-allah-ibn-ziyad|Ubayd Allah ibn Ziyad]]. The date is not given in the data: an additional source is needed.

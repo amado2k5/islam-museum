@@ -2,17 +2,17 @@
 id: person/umm-al-aswad-bint-zayd-al-adawiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umm-al-aswad-bint-zayd-al-adawiyya.md}
+translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
+provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sifat-al-safwa-tartusi-2012 p.705, 710" }
 ---
-## Ringkasan
-um al-Aswad bint Zaid al-Adawiya adalah seorang pemuja dari Bani Uday bersama masyarakat [[place/basra|Basra]], Ibn al-Jawzi menerjemahkannya dalam [[work/sifat-al-safwa|Karakteristik elit]] (Terjemahan 591), dan itu [[person/muadha-al-adawiyya|Muadha Al-Adawiya]] Saya menyusui dia. {cite:sifat-al-safwa-tartusi-2012 p.710}
+## Summary
+Umm al-Aswad bint Zayd al-Adawiyya was a devout woman of Banu Adi in [[place/basra|Basra]]; Ibn al-Jawzi gives her entry in [[work/sifat-al-safwa|Sifat al-Safwa]] (no. 591), noting that [[person/muadha-al-adawiyya|Mu'adha al-Adawiyya]] had nursed her. {cite:sifat-al-safwa-tartusi-2012 p.710}
 
-## Wasiat Muadh
-Dinawayatkan dari Abu Abd al-Rahman al-Sulami bahwa Mu'adhah berkata kepadanya: Jangan rusak menyusui saya dengan makan makanan yang tidak sah, karena aku sudah berusaha keras saat menyusui kamu sampai aku makan dengan sah. Jadi usahakan untuk tidak makan kecuali yang sah, mungkin kamu berhasil melayani tuanmu dan puas dengan keputusannya. um al-Aswad biasa berkata: Aku tidak pernah makan keraguan kecuali aku melewatkan suatu tindakan wajib atau sepotong mawar dari hatiku. {cite:sifat-al-safwa-tartusi-2012 p.710}
+## Mu'adha's charge
+From Abu Abd al-Rahman al-Sulami: Mu'adha told her, "Do not spoil my nursing of you by eating what is unlawful; I strove hard while nursing you to eat only what was lawful, so strive to eat only what is lawful, that you may be granted the service of your Lord and contentment with His decree." Umm al-Aswad used to say: "I never ate anything doubtful but that I missed an obligatory prayer or one of my regular devotions." {cite:sifat-al-safwa-tartusi-2012 p.710}
 
-## Rawya untuk Muadha News
-Dia adalah orang yang diceritakan oleh Imran ibn Khalid setelah pembunuhan Abu al-Sahba dan putranya, bahwa dia tidak suka tinggal di dunia ini demi kesenangan hidup atau demi jiwa angin, melainkan untuk mendekatkan diri kepada Tuhannya dengan harapan Dia akan menyatukan dia dan mereka di Surga. {cite:sifat-al-safwa-tartusi-2012 p.705}
+## A transmitter of Mu'adha's words
+It is from her that Imran ibn Khalid reports Mu'adha's words after Abu al-Sahba' and her son were killed: that she did not love remaining in the world for its pleasures or its breezes, but to draw near to her Lord, hoping He would unite her with them in Paradise. {cite:sifat-al-safwa-tartusi-2012 p.705}
 
-## Untuk pengunjung muda
-um al-Aswad adalah seorang putri dari Basra yang merawatnya dan dirawat oleh seorang wanita benar bernama Muadha, yang menasihatinya untuk selalu makan secara legal, dengan alasan bahwa makanan yang mencurigakan melemahkan ibadahnya.
+## For young visitors
+Umm al-Aswad was a girl of Basra nursed by a devout woman named Mu'adha, who told her always to eat lawful food; she later said that doubtful food weakened her worship.

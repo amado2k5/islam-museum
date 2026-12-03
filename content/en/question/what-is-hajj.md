@@ -2,18 +2,17 @@
 id: question/what-is-hajj
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/what-is-hajj.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Jawaban singkatnya
-Haji adalah tujuan mengunjungi Rumah Suci di Mekah untuk melaksanakan ritual tertentu. Ini adalah salah satu dari [[concept/five-pillars|Lima tiang Islam]] {cite:sahih-al-bukhari 8}. Itu adalah kewajiban, kewajiban yang harus diberikan kepada Tuhan yang dapat melakukan perjalanan itu, seperti dalam [[passage/quran-3-97|Al Omran 97]].
+## Short answer
+Hajj is the intention to visit the Sacred House in Mecca to perform specific rites. It is one of the [[concept/five-pillars|five pillars of Islam]] {cite:sahih-al-bukhari 8}. It is a duty owed to God by whoever is able to make the journey, as in [[passage/quran-3-97|Al 'Imran 97]].
 
-## Jawaban rinci
-[[passage/quran-22-27|Surah Al-Haji 27]] Ritual ini menuntut pengumuman Haji di antara masyarakat. Ritual dilakukan pada hari-hari tertentu, dan Haji berbeda dengan ibadah umrah. Rincian Haji tersedia di pintu masuk pada [[practice/hajj|Haji]].
+## Detailed answer
+[[passage/quran-22-27|Surat al-Hajj 27]] calls for proclaiming the pilgrimage among the people. The rites are performed on specific days, and Hajj is distinguished from the umra. Its details are in the entry on [[practice/hajj|Hajj]].
 
-## Pertanyaan Lanjutan
-- Haji adalah kewajiban sekali seumur hidup bagi mereka yang mampu. Kapasitas mencakup kemampuan fisik dan kemampuan finansial.
+## Follow-up questions
+- Hajj is obligatory once in a lifetime for whoever is able. Ability includes physical capacity and financial capacity.
 
-## Apa yang tidak disebutkan di sini
-Ritual, ritual, dan kewajiban Haji, serta perbedaan antar aliran di sekitarnya, akan ditambahkan kemudian dari buku fiksi dan biografi.
+## Not covered here
+The rites of Hajj, its pillars and obligations, and the differences of the schools on them will be added later from books of jurisprudence and biography.

@@ -2,26 +2,25 @@
 id: person/lansana-conte
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/lansana-conte.md}
+translators: []
 ---
 
-# Lansana Conte
+# Lansana Conté
 
-Lansana Conté (30 November 1934 – 22 Desember 2008) adalah seorang jenderal dan politisi Guinea, yang menjabat sebagai Presiden Guinea kedua dari tahun 1984 hingga wafatnya pada tahun 2008. {cite:wikipedia-lansana-conte-en} {cite:wikidata-lansana-conte}
+Lansana Conté (30 November 1934 – 22 December 2008) was a Guinean general and politician who served as the second president of Guinea from 1984 until his death in 2008. {cite:wikipedia-lansana-conte-en} {cite:wikidata-lansana-conte}
 
-## Kehidupan Awal dan Dinas Militer
+## Early life and military service
 
-Conte lahir di Musaiah Lumbaya dekat Dobrica, dan ia berasal dari suku Suso serta seorang Muslim; artikel berbahasa Inggris menyebutkan bahwa ia sendiri memperkirakan tanggal lahirnya tetapi tidak mengetahui secara pasti. {cite:wikipedia-lansana-conte-en} {cite:wikipedia-lansana-conte-ar} Ia belajar di sekolah Al-Qur'an lokal dan di Sekolah Dasar Dobrika, kemudian di sekolah persiapan militer di Bingerville dan Saint-Louis. {cite:wikipedia-lansana-conte-en} Ia bergabung dengan tentara Prancis pada tahun 1955 dan bertugas di Aljazair, kemudian bergabung dengan Angkatan Darat New Guinea setelah merdeka pada tahun 1958 dan melanjutkan ke sekolah perwiranya; pada tahun 1980, ia ikut serta dalam ziarah resmi partai penguasa ke Mekah sebagai bagian dari delegasi pemerintah. {cite:wikipedia-lansana-conte-en}
+Conté was born at Moussayah Loumbaya, near Dubréka, a member of the Susu people; the English article notes that he estimated his own birth date and never knew it exactly. {cite:wikipedia-lansana-conte-en} {cite:wikipedia-lansana-conte-ar} He was educated at a local Qur'anic school and at Dubréka primary school, then at military preparatory schools in Bingerville and Saint-Louis. {cite:wikipedia-lansana-conte-en} He enlisted in the French Army in 1955 and served in Algeria, then joined the new Guinean army at independence in 1958, rising through its officer schools; in 1980 he took part in the ruling party's official pilgrimage to Mecca as a head of delegation in his government capacity. {cite:wikipedia-lansana-conte-en}
 
-## Kudeta dan Pemerintahan 1984
+## The 1984 coup and rule
 
-Presiden Ahmed Sekou Touré wafat pada 26 Maret 1984, dan setelah masa transisi singkat di bawah Perdana Menteri, Conté memimpin kudeta pada 3 April 1984, dan dinyatakan sebagai presiden pada 5 April, menggantikan Touré dan presiden kedua Guinea. {cite:wikipedia-lansana-conte-en} Ia mengutuk pelanggaran terhadap rezim hak asasi manusia rezim Touré, membebaskan tahanan politik, dan menutup Camp Boiru. {cite:wikipedia-lansana-conte-en} Pemerintahannya bergerak menuju liberalisasi ekonomi, dan pada awal 1990-an mulai beralih ke politik multi-partai, memenangkan pemilihan tahun 1993, 1998, dan 2003 di tengah tuduhan penipuan dari oposisi; rezimnya tetap otoriter, meskipun lebih ringan dibandingkan rezim Tory. {cite:wikipedia-lansana-conte-en} Ia meninggal saat menjabat di Conakry pada 22 Desember 2008. {cite:wikipedia-lansana-conte-en} {cite:wikidata-lansana-conte}
+President Ahmed Sékou Touré died on 26 March 1984, and after a brief interim under the prime minister, Conté led the military coup of 3 April 1984 and was proclaimed president on 5 April, succeeding Touré as Guinea's second president. {cite:wikipedia-lansana-conte-en} He denounced the Touré regime's human rights abuses, released political prisoners and closed the Camp Boiro detention centre. {cite:wikipedia-lansana-conte-en} His government pursued economic liberalisation, and in the early 1990s he began a transition to multiparty rule, winning the presidential elections of 1993, 1998 and 2003 amid opposition fraud allegations; his regime remained authoritarian though milder than Touré's. {cite:wikipedia-lansana-conte-en} He died in office in Conakry on 22 December 2008. {cite:wikipedia-lansana-conte-en} {cite:wikidata-lansana-conte}
 
-## Catatan dalam catatan
+## A note on the record
 
-Artikel Arab secara eksplisit menyatakan bahwa Conte adalah seorang Muslim; artikel bahasa Inggris hanya menyebutkan studinya di sekolah Al-Qur'an dan partisipasinya dalam ziarah resmi ke Mekah, mengklasifikasikannya di antara Muslim Guinea, dan Wikidata memiliki satu nilai: "Islam." {cite:wikipedia-lansana-conte-ar} {cite:wikipedia-lansana-conte-en} {cite:wikidata-lansana-conte} Tidak ada sumber yang menyebutkan sekte atau cabangnya, sehingga museum mencatat agamanya sebagai 'tidak diketahui' dan menyimpan sertifikat tersebut dalam file data.
+The Arabic article states in text that Conté was of the Muslim religion; the English article records only his Qur'anic schooling and his part in an official party pilgrimage to Mecca, and files him under Guinean Muslims, while Wikidata carries the single value Islam. {cite:wikipedia-lansana-conte-ar} {cite:wikipedia-lansana-conte-en} {cite:wikidata-lansana-conte} No source names a school or branch for him, so the museum records his faith as unknown and preserves the attestation in the data file.
 
-## Referensi
+## Sources
 
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- The defined source entities cited above, recorded in `data/source/`.

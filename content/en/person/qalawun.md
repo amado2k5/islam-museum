@@ -2,20 +2,20 @@
 id: person/qalawun
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qalawun.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Sultan al-Mansur Saif al-Din Qalawun. Ia adalah Atabeg Raja Badr al-Din Salamash yang adil dan berusia tujuh tahun ketika ia menggulingkan saudaranya Raja al-Saeed dan berbaris ke Karak. Kemudian Salamesh dicopot dari kesultanan tanpa sengketa pada Rajab 678 H, dan Qalawun mengambil alih kekuasaan serta diberi gelar Raja al-Mansur. {cite:tarikh-khulafa-minhaj-1434 p.729-730}
 
-Pada tahun 680 H, tentara Tatar mencapai Levant, dan mereka keluar untuk melawan, dengan kemenangan bagi Muslim. Pada tahun 688 H, Tripoli direbut oleh pedang, yang telah berada di bawah kendali Franka sejak 503 H. Ia meninggal di Dhu al-Qi'dah pada 689 H, dan putranya, Raja al-Ashraf Salah al-Din Khalil, mengambil alih kekuasaan. {cite:tarikh-khulafa-minhaj-1434 p.729-730}
+## Overview
+al-Sultan al-Mansur Sayf al-Din Qalawun. He was atabeg to al-Malik al-Adil Badr al-Din Salamish, who was seven years old, when his brother al-Malik al-Sa'id was deposed and sent to Karak. Salamish was then removed from the sultanate without dispute in Rajab 678 AH, and Qalawun took the sultanate and was titled al-Malik al-Mansur. {cite:tarikh-khulafa-minhaj-1434 p.729-730}
 
-## Di Al-Maqrizi
-Al-Maqrizi menyebutkan bahwa Mansouri Mansion dan kompleksnya dibangun di lokasi istana kecil di barat, dan di dalam kompleks terdapat Mansouri Dome, yang berisi makam para raja. {cite:khitat-maqrizi-1998 p.1061}
+In 680 AH Tatar troops reached Syria; he went out to fight them, and victory went to the Muslims. In 688 AH he took Tripoli by the sword; it had been in Frankish hands since 503 AH. He died in Dhu al-Qa'da 689 AH, and his son al-Malik al-Ashraf Salah al-Din Khalil became sultan. {cite:tarikh-khulafa-minhaj-1434 p.729-730}
 
-Disebutkan bahwa Raja Al-Mansur Qalawun mulai membangun maristan, sekolah, dan tanah di sana, dan pembangunannya dilakukan oleh Pangeran Alam al-Din Sanjar al-Shuja'i, administrator kerajaan. {cite:khitat-maqrizi-1998 p.1249}
+## According to al-Maqrizi
+Al-Maqrizi says that the Mansuri hospital and its complex were built on the site of the small western palace, and that inside the complex stands the Mansuri dome, in which the kings are buried. {cite:khitat-maqrizi-1998 p.1061}
 
-Perlu disebutkan bahwa Sekolah Nasiriyah bersebelahan dengan menara Mansouriya Dome. {cite:khitat-maqrizi-1998 p.1062}
+He also says that al-Malik al-Mansur Qalawun began building the hospital, a madrasa and a mausoleum there, and that the works were overseen by the amir Ala' al-Din Sanjar al-Shuja'i, administrator of the realms. {cite:khitat-maqrizi-1998 p.1249}
 
-## Di Yomans
-Yomanz menyebutkan bahwa Qalawun (1280-1290 M) menggulingkan putra-putra Baybars dan mendirikan dinasti yang memerintah selama seratus tahun melalui warisan dan pengangkatan sebagian, sehingga menegakkan stabilitas. {cite:yeomans-islamic-cairo-2006 p.130} Ia mengalahkan Mongol di Homs dan menandatangani gencatan senjata yang bertahan hingga akhir pemerintahannya. Ia merebut benteng Al-Marqab dan Tripoli dari bangsa Franka, menjalin hubungan baik dengan Kaisar Konstantinopel, Rudolf Habsburg, raja-raja Prancis, Kastilia, dan Sisilia, hubungan dagang dengan Genoa, bahkan aliansi militer dengan Kastilia dan Sisilia. {cite:yeomans-islamic-cairo-2006 p.130} Yomans percaya bahwa beberapa ikatan ini dengan Barat tercermin dalam [[building/qalawun-complex|Koleksi]] Di Jalan Al-Mu'izz (1284-1285 M) dengan universitas, sekolah, rumah sakit, dan kubahnya. {cite:yeomans-islamic-cairo-2006 p.130} {cite:yeomans-islamic-cairo-2006 p.132}
+He says that the al-Nasiriyya madrasa stands beside the minaret of the Mansuri dome. {cite:khitat-maqrizi-1998 p.1062}
+
+## In Yeomans
+Yeomans writes that Qalawun (1280-1290) deposed Baybars's sons and founded a dynasty that lasted a hundred years through a succession partly hereditary and partly appointed, inaugurating a period of stability. {cite:yeomans-islamic-cairo-2006 p.130} He routed the Mongols at Homs and secured a truce for the rest of his reign, took Marqab and Tripoli from the Franks, and kept good relations with the emperor at Constantinople, Rudolph of Habsburg and the kings of France, Castile and Sicily, with trade links to Genoa and even military alliances with Castile and Sicily. {cite:yeomans-islamic-cairo-2006 p.130} Yeomans sees something of this contact with the West in [[building/qalawun-complex|his complex]] on al-Mu'izz street (1284-1285), with its mosque, madrasa, maristan and mausoleum. {cite:yeomans-islamic-cairo-2006 p.130} {cite:yeomans-islamic-cairo-2006 p.132}

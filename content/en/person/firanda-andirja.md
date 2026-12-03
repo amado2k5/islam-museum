@@ -2,24 +2,23 @@
 id: person/firanda-andirja
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/firanda-andirja.md}
+translators: []
 ---
-## Ringkasan
-Veranda Andirja (nama lengkap Veranda Andirja Abdeen) adalah seorang ulama dan pengkhotbah Indonesia, lahir di Surabaya pada 28 Oktober 1979. Ia belajar di Universitas Islam di Madinah hingga meraih gelar PhD dalam Iman, dan memberikan pelajaran agama dalam bahasa Indonesia di Masjid Nabi antara tahun 2012 dan 2018. Ia adalah tokoh terkemuka di Radio dan Televisi Rudja dan telah menerbitkan puluhan buku. {cite:wikipedia-firanda-andirja-id}
+## Summary
+Firanda Andirja (full name Firanda Andirja Abidin) is an Indonesian scholar and preacher, born in Surabaya on 28 October 1979. He studied at the Islamic University of Madinah through a doctorate in aqidah, delivered the Indonesian-language religious studies at the Prophet's Mosque in Madinah from 2012 to 2018, and is a regular teacher on Radio Rodja and Rodja TV, with dozens of published books. {cite:wikipedia-firanda-andirja-id}
 
-## Kehidupan Awal dan Pendidikan
-Veranda lahir di Rumah Sakit Dr. Sutomo di Surabaya; ayahnya Abedin Bughisi berasal dari Sangkang dan ibunya dari Sunda dari Surabaya. Seminggu setelah kelahirannya, keluarganya pindah ke Surong di wilayah yang sekarang menjadi Papua Barat Daya, tempat ia menghabiskan masa kecil dan studinya. Setelah lulus SMA, ia bergabung dengan Departemen Teknik Kimia di Universitas Gadja Mada, dan keluar setelah sekitar satu tahun untuk belajar agama di Institut Jameel Rahman di Bantol selama sekitar satu setengah tahun. Pada tahun 2000, ia lulus kursus penerimaan yang diadakan oleh Universitas Islam Madinah di Lombok dan pergi ke Madinah pada Agustus 2001. Setelah satu tahun belajar bahasa Arab, ia meraih gelar sarjana di College of Hadits dengan predikat tinggi, kemudian gelar master dalam kredo — tesisnya adalah verifikasi jawaban Ibn Taymiyyah atas keraguan rinci tentang penghambatan dalam atribut diri — kemudian gelar doktor dalam kredo pada September 2016 dengan predikat kehormatan, untuk tesis yang membantah argumen para pendukung pluralisme agama berdasarkan teks hukum. Di antara gurunya adalah Abdul Razzaq Al-Badr Al-Abbad, yang membimbing tesis masternya. {cite:wikipedia-firanda-andirja-id}
+## Early life and education
+Firanda was born at Dr Soetomo Hospital, Surabaya; his father Abidin was a Bugis from Sengkang and his mother Suenda a Surabayan. A week after his birth the family moved to Sorong, in what is now Southwest Papua, where he spent his childhood and schooling. After high school he entered the chemical engineering programme at Gadjah Mada University, leaving after about a year to study religion at the Jamilurrahman pesantren in Bantul for about a year and a half. In 2000 he passed the Islamic University of Madinah's admission daurah in Lombok, and in August 2001 he left for Madinah. After a year of Arabic he completed a bachelor's degree in the Faculty of Hadith with cum laude honours, then a master's in aqidah — his thesis edited Ibn Taymiyya's answers to detailed objections against the divine attributes — and in September 2016 a doctorate in aqidah, with summa cum laude honours, on a dissertation refuting the scriptural arguments of advocates of religious pluralism. Among his teachers was Abd al-Razzaq al-Badr al-Abbad, who supervised his master's thesis. {cite:wikipedia-firanda-andirja-id}
 
 ## Career
-Antara tahun 2012 dan 2018, pemerintah Saudi menugaskannya untuk memberikan pelajaran bahasa Indonesia di Masjid Nabi di Madinah, yang ditujukan kepada para jamaah, pelaku Umrah, dan penduduk Indonesia. Di Indonesia, ia menjadi dosen reguler di Radio Rodja dan saluran Dakwah lainnya, serta mengajar di College of Islamic Studies of Imam Al-Shafi'i (STDI) di Jamber, di mana ia menanggapi debat. Pada tahun 2017, ia menjadi ketua Dewan Fatwa di Asosiasi Bimbingan, lalu mengundurkan diri dan meninggalkan asosiasi tersebut pada 12 Desember 2018. {cite:wikipedia-firanda-andirja-id}
+From 2012 to 2018 the Saudi government entrusted Firanda with the Indonesian-language studies at the Prophet's Mosque in Madinah, addressed to Indonesian Hajj and Umrah pilgrims and residents. In Indonesia he is a regular resource person on Radio Rodja and other dakwah channels, has taught at the Imam Shafi'i College of Islamic Studies (STDI) in Jember, and writes columns answering polemics. In 2017 he became chairman of the Fatwa Council of Perhimpunan Al-Irsyad; he resigned and left the organisation on 12 December 2018. {cite:wikipedia-firanda-andirja-id}
 
-## Publikasi
-Ia menulis lebih dari empat puluh buku, sebagian besar diterbitkan oleh Dar Nashr al-Sunnah dan kantor pribadinya, termasuk tesis magister dan doktoral dalam bahasa Arab, serta "Penjelasan Kitab Monoteisme," "Penjelasan Iman Wasitiyyah," jilid "Tafsir al-Taysir" untuk beberapa bab dan bagian, serta "Biografi Kenabian" dalam enam jilid. Ia juga menulis tentang kehidupan keluarga dan ibadah seperti "Persediaan Puasa," "Persediaan Zakat," dan "Persediaan Ziarah." {cite:wikipedia-firanda-andirja-id}
+## Books
+His more than forty books, mostly published by Nashirus Sunnah and his own office, include his master's thesis and doctoral dissertation in Arabic, Syarah Kitab Tauhid, Syarah Al-Aqidah Al-Wasithiyah, Tafsir At-Tasysir volumes on several surahs and juz', Sirah Nabawiyah in six volumes, and works on family life and worship such as Bekal Puasa, Bekal Zakat and Bekal Haji. {cite:wikipedia-firanda-andirja-id}
 
-## Penonton
-Saluran YouTube resminya (@firandaandirjaofficial) memiliki sekitar 853.000 pelanggan pada saat pengambilan hasil panen Juni 2026 — jumlah yang berasal dari platform sejarawan yang tidak diandalkan oleh museum. {cite:wikipedia-firanda-andirja-id}
+## Audience
+His official YouTube channel, @firandaandirjaofficial, had about 853,000 subscribers when read for the museum's harvest in June 2026 — a dated platform figure, not a museum-verified fact. {cite:wikipedia-firanda-andirja-id}
 
-## Referensi
-- Wikipedia bahasa Indonesia, "Veranda Andirga," diakses pada 4 November 2026. {cite:wikipedia-firanda-andirja-id}
-- Situs web Benguitahuan, "Biografi Profesor Veranda Andirga," dibaca pada 4 November 2026. {cite:pengetahuan-firanda-andirja}
+## References
+- Indonesian Wikipedia, "Firanda Andirja", as read on 4 November 2026. {cite:wikipedia-firanda-andirja-id}
+- Pengetahuan, "Biografi Ustadz Firanda Andirja", as read on 4 November 2026. {cite:pengetahuan-firanda-andirja}

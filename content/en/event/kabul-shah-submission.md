@@ -2,13 +2,12 @@
 id: event/kabul-shah-submission
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/kabul-shah-submission.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhari mengatakan bahwa raja Kabul, Kabul Shah, membayar jizya dan kemudian menyerah [[person/abd-allah-al-mamun|Al-Ma'mun]] Dia mengirim pasukan melawannya. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri says that the king of Kabul, Kabul Shah, paid the tribute and submitted to obedience after [[person/abd-allah-al-mamun|al-Ma'mun]] sent an army against him. {cite:futuh-buldan-maarif-1407}
 
 ## The account
-Ketika al-Ma'mun berhasil, ia menyerang Sogd, Asharsan, dan Fergana, menekan mereka dengan serangan saat ia berada di Khorasan. Ia menulis kepada mereka mengajak mereka berpegang pada Islam dan ketaatan. Ia mengirim pasukan melawan [[place/kabul|Kabul]] Shah; membayar jizya dan menyerah. Surat sampai padanya membawa merogalan segar. {cite:futuh-buldan-maarif-1407}
+When al-Ma'mun succeeded, he raided Sughd, Ushrusana and Farghana, and pressed them with raids while he was in Khurasan. He wrote to them calling them to Islam and obedience. He sent an army against [[place/kabul|Kabul]] Shah; he paid the tribute and submitted. The post reached it so that fresh myrobalan was carried from it. {cite:futuh-buldan-maarif-1407}
 
-Tidak ada tanggal yang disebutkan: Sumber tambahan diperlukan.
+The date is not given: an additional source is needed.

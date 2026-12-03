@@ -2,25 +2,21 @@
 id: concept/ghayba
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ghayba.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Okkultasi di kalangan mazhab Imami adalah kepercayaan bahwa Imam dapat disembunyikan dari pandangan tanpa kehadirannya berhenti. Okultasi yang disebutkan dalam artikel ini adalah okultasi Imam kedua belas, yaitu Mahdi. {cite:duha-islam p.857}
+## Overview
+The *ghayba* (occultation) in the Imamiyya belief is the conviction that the Imam may be hidden from sight without his existence ceasing. The occultation meant in this article is that of the Twelfth Imam, al-Mahdi. {cite:duha-islam p.857}
 
-## Seperti yang dilaporkan oleh Imamiyyah
-Ahmad Amin melaporkan dalam "Duha al-Islam" bahwa Imam kedua belas memiliki okultasi dan bahwa dia adalah Mahdi yang memenuhi bumi dengan keadilan dan kesetaraan. Al-Khan menjelaskan dalam Surah At-Takwir bahwa dia adalah Imam para Khan pada zamannya dan kemudian muncul seperti meteorit yang terbakar dalam gelapnya malam. {cite:duha-islam p.857}
+## As the Imamiyya transmit it
+Ahmad Amin, in *Duha al-Islam*, relates that the Twelfth Imam has an occultation, and that he is the Mahdi who will fill the earth with justice and equity. The *khunnas* in Surat al-Takwir were interpreted as an imam who withdraws in his time and then appears like a blazing meteor in the darkness of night. {cite:duha-islam p.857}
 
-Berdasarkan kepercayaan ini, dibentuk panggilan imam tersembunyi, yang menyebarkan para pengkhotbah ke seluruh provinsi. {cite:duha-islam p.877}
+On this belief were built the calls of the concealed Imams, who dispatched missionaries to the cities. {cite:duha-islam p.877}
 
-## Perspektif Sunni
-Di antara Sunni, kredo Imam tersembunyi tidak ditetapkan secara eksplisit. Bagi mereka, Imamate adalah bentuk konsultasi tanpa teks yang jelas dan spesifik. {cite:duha-islam p.850-852}
+## The Sunni view
+For the people of the Sunna, the belief in a hidden imam who was designated by explicit text is not established. For them the imamate is a matter of consultation, without a clear and fixed text. {cite:duha-islam p.850-852}
 
-## Sudut pandang Imami
-Kredo yang dilaporkan oleh al-Kulayni: seorang imam yang tidak suci pada zamannya lalu muncul seperti meteor yang bersinar. {cite:duha-islam p.857}
+## The Imami view
+The belief as transmitted by al-Kulayni: an imam who withdraws in his time and then appears like a blazing meteor. {cite:duha-islam p.857}
 
 ## In the context of the unseen
-Cacian orang percaya adalah dosa lidah yang tidak mengenal yang tak terlihat — jangan campur dengan yang tak terlihat, yang merupakan pintu dari browser ini.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan bahwa fitnah adalah moral yang tercela yang dilarang oleh Syariah dan telah dipermalukan oleh pemiliknya, sampai-sampai setara dengan memakan daging saudara Muslimnya saat ia sudah meninggal. {cite:islamenc 114/22506}
+Backbiting is a sin of the tongue, not unseen knowledge — do not confuse it with the ghayb this browser opens.

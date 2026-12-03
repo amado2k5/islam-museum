@@ -2,16 +2,15 @@
 id: person/mutammim-ibn-nuwayra
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mutammim-ibn-nuwayra.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Muttamam bin Nuwayrah, penyair Banu Hanzala bin Malik dari Tamim, dan saudara [[person/malik-ibn-nuwayra|Malik bin Nuwaira]]. Ia menjadi terkenal karena mengeluh kepada saudaranya, dan ia masuk ke [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]] Setelah kematiannya. {cite:futuh-buldan-maarif-1407 p.137-138}
+Mutammim ibn Nuwayra, a poet of Banu Hanzala ibn Malik of Tamim, and the brother of [[person/malik-ibn-nuwayra|Malik ibn Nuwayra]]. He became known for lamenting his brother, and entered upon [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] after his killing. {cite:futuh-buldan-maarif-1407 p.137-138}
 
-## Bersama Omar
-Al-Baldhuri menceritakan bahwa Umar menanyakan kesedihannya, dan ia menjawab bahwa ia telah menangis untuk saudaranya selama setahun. Ia kemudian menggambarkan saudaranya sebagai dermawan dan membacakan elegi kepada Umar yang dimulai dengan "Kami seperti teman kusta." {cite:futuh-buldan-maarif-1407 p.137-138}
+## With Umar
+Al-Baladhuri relates that Umar asked him about his grief, and he answered that he had wept for his brother for a year. Then he described his brother as generous, and recited to Umar his elegy, which begins "We were like the companions of Jadhima". {cite:futuh-buldan-maarif-1407 p.137-138}
 
-Ketika Umar berkata bahwa jika ia pandai dalam puisi, ia akan berduka atas saudaranya Zaid, Mutamim menjawab bahwa kedua kasus itu tidak sama. Umar mengatakan bahwa tidak ada yang menghiburnya lebih baik daripada Mutamim. {cite:futuh-buldan-maarif-1407 p.137-138}
+When Umar said that if he had been good at poetry he would have lamented his brother Zayd, Mutammim replied that the two situations are not equal. Umar said that no one had consoled him better than Mutammim. {cite:futuh-buldan-maarif-1407 p.137-138}
 
-Membunuh saudaranya adalah topik. [[event/killing-of-malik-ibn-nuwayra|Malik bin Nuwayra tewas]].
+The killing of his brother is the subject of [[event/killing-of-malik-ibn-nuwayra|the killing of Malik ibn Nuwayra]].

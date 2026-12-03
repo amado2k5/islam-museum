@@ -2,17 +2,16 @@
 id: event/kabul-revolt-yazid-death
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/kabul-revolt-yazid-death.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhouri menceritakan pelanggaran terhadap rakyat [[place/kabul|Kabul]], dan dibunuh [[person/yazid-ibn-ziyad-ibn-abihi|Yazid ibn Ziyad]] Dalam melawan mereka. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri relates the breach of the people of [[place/kabul|Kabul]], and the killing of [[person/yazid-ibn-ziyad-ibn-abihi|Yazid ibn Ziyad]] in fighting them. {cite:futuh-buldan-maarif-1407}
 
-## Terobosan dan pertempuran
-Rakyat Kabul melanggar janji mereka dan mengambil [[person/abu-ubayda-ibn-ziyad|Abu Ubaidah ibn Ziyad]] Ditawan. Yazid ibn Ziyad berbaris melawan mereka dan bertempur di Gonza; ia dan banyak rekannya tewas, dikalahkan, dan seluruh rakyat lainnya dikalahkan. {cite:futuh-buldan-maarif-1407}
+## The breach and the battle
+The people of Kabul broke their word and took [[person/abu-ubayda-ibn-ziyad|Abu Ubayda ibn Ziyad]] captive. Yazid ibn Ziyad marched against them and fought them at Junza; he was killed, with many of those with him, and the rest of the people were routed. {cite:futuh-buldan-maarif-1407}
 
-## Ransom dan Sang Penguasa
-Salim bin Ziyad mengirim [[person/talha-ibn-abdallah-al-khuzai|Penerbangan Perceraian]], yang menebus Abu Ubaidah dengan lima ratus ribu dirham. Talha pergi ke Sistan sebagai gubernur atas nama Salim dan meninggal di sana. {cite:futuh-buldan-maarif-1407}
+## Ransom and governorship
+Salm ibn Ziyad sent [[person/talha-ibn-abdallah-al-khuzai|Talha al-Talhat]], who ransomed Abu Ubayda for five hundred thousand dirhams. Talha went to Sistan as governor on behalf of Salm, and died there. {cite:futuh-buldan-maarif-1407}
 
-## Setelah itu
-Setelah menunjuk seorang pria dari Banu Yashkur sebagai penerusnya, muncul perpecahan faksi, dan setiap bangsa mengambil kota mereka sendiri, dengan Ratbil menjadi ambisi mereka. {cite:futuh-buldan-maarif-1407}
+## Afterwards
+After he appointed a man from the Banu Yashkur as his successor, factionalism arose, each people took its own city, and Ratbil became ambitious for them. {cite:futuh-buldan-maarif-1407}

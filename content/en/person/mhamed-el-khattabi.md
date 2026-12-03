@@ -2,32 +2,31 @@
 id: person/mhamed-el-khattabi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mhamed-el-khattabi.md}
+translators: []
 ---
 
-# Muhammad bin Abdul Karim Al-Khattabi
+# M'hamed el-Khattabi
 
-## Ringkasan
+## Summary
 
-Mohamed bin Abdul Karim Al-Khattabi (1892 – 17 Desember 1967) adalah seorang pemimpin militer dan politik pedesaan, adik dari Abdul Karim Al-Khattabi, yang dikenal sebagai perencana militer utama Republik Rif (1921–1926), wakil presidennya, dan komandan tertinggi tentaranya.{cite:wikipedia-mhamed-el-khattabi-fr} {cite:wikipedia-mhamed-el-khattabi-es} Artikel dalam bahasa Spanyol mencatat bahwa beberapa sumber menyebutkan kelahirannya pada tahun 1897, tetapi tahun 1892 kemungkinan besar karena usianya sepuluh tahun lebih muda dari saudaranya.{cite:wikipedia-mhamed-el-khattabi-es}
+M'hamed ben Abdelkrim El Khattabi (1892 – 17 December 1967) was a Riffian military and political leader, the younger brother of Abd el-Krim.{cite:wikipedia-mhamed-el-khattabi-fr} He is known above all as the principal military strategist of the Republic of the Rif (1921–1926), of which he was vice-president and supreme chief of the army.{cite:wikipedia-mhamed-el-khattabi-fr} {cite:wikipedia-mhamed-el-khattabi-es} The Spanish article notes that some sources give his birth year as 1897, though 1892 is the more accepted figure, he being ten years younger than his brother.{cite:wikipedia-mhamed-el-khattabi-es}
 
-## Asal-usul dan komposisi
+## Origins and formation
 
-Ia lahir di Ajdir dari suku Ait Khattab, yang termasuk dalam Ait Ourayaghl, salah satu suku Rif utama; ayahnya, Abdelkrim Al-Khattabi, adalah hakim regional dan awalnya bekerja sama dengan otoritas kolonial Spanyol dengan harapan membawa kemajuan dan modernisasi.{cite:wikipedia-mhamed-el-khattabi-fr} Artikel dalam bahasa Spanyol menyebutkan bahwa hakim mengirim kedua putranya ke pendidikan universitas: Muhammad ke Fez untuk belajar Syariah di Al-Qarawiyyin, dan Muhammad pertama ke Essaouira, lalu dengan beasiswa dari pemerintah Spanyol pada tahun 1917, ke Sekolah Pertambangan di Madrid.{cite:wikipedia-mhamed-el-khattabi-es} Kemudian sang ayah memanggil kedua putranya pada tahun 1918, kecewa dengan perilaku orang Spanyol, sehingga Abdul Karim kembali pada bulan Desember dan Mohamed pada Januari 1919. Setelah kematian ayahnya di Tafarsit pada 7 Agustus 1920, Abdel Karim mengambil alih komando operasional dan Mohamed sebagai wakilnya.{cite:wikipedia-mhamed-el-khattabi-es}
+He was born at Ajdir into the Ait Khattab clan of the Ait Ouriaghel, an important Riffian tribe; his father, Abdelkrim El Khattabi, qadi of the region, initially collaborated with the Spanish colonial authorities hoping they would bring progress and modernisation.{cite:wikipedia-mhamed-el-khattabi-fr} The Spanish article describes the father as the youngest son's first formation being arranged by the qadi, who sent his two sons for university education: Muhammad to Fez for Islamic law at al-Qarawiyyin, and M'hamed first to Essaouira and then, on a Spanish government scholarship in 1917, to the School of Mines in Madrid.{cite:wikipedia-mhamed-el-khattabi-es} The father, disappointed with the Spanish advance, recalled his sons in 1918; Abd el-Krim arrived in December and M'hamed in January 1919, and after the father's death at Tafersit on 7 August 1920, Abd el-Krim took operational command with M'hamed as his lieutenant.{cite:wikipedia-mhamed-el-khattabi-es}
 
-## Perang Rif
+## The Rif War
 
-Mulai tahun 1919, Imhamed bersama saudaranya mengorganisir perlawanan Rif melawan kemajuan Spanyol di Maroko utara, dan memainkan peran besar dalam Pertempuran Anoual pada tahun 1921, di mana pasukan Rif memberikan kekalahan telak kepada tentara Spanyol.{cite:wikipedia-mhamed-el-khattabi-fr} Beberapa sejarawan menganggapnya sebagai cetak biru militer gerakan tersebut, dan penulis Spanyol Lorenzo Silva mengatakan bahwa dalam banyak kesempatan ia menunjukkan bahwa ia adalah seorang ahli strategi yang lebih unggul dari para jenderal Spanyol.{cite:wikipedia-mhamed-el-khattabi-fr} Artikel Spanyol tersebut mengatributkan kepadanya memimpin kampanye Barat, termasuk penaklukan Chefchaouen dan pengepungan Tetouan pada tahun 1925, serta kemenangan Rifi atas Prancis di Lembah Ouargha.{cite:wikipedia-mhamed-el-khattabi-es}
+From 1919, alongside his brother, M'hamed organised the Riffian resistance against the Spanish advance in northern Morocco and played a major role at the Battle of Annual in 1921, where the Riffian forces inflicted a heavy defeat on the Spanish army.{cite:wikipedia-mhamed-el-khattabi-fr} He is considered by several historians the military strategist of the movement; the Spanish writer Lorenzo Silva remarked that he showed himself on numerous occasions a tactician superior to the Spanish generals.{cite:wikipedia-mhamed-el-khattabi-fr} The Spanish article credits him with directing the western campaigns, including the taking of Chefchaouen and the 1925 siege of Tetouan, where his assault on the Gorgues defences was stopped only at Kudia Tahar, and with the Riffian victories over the French at the Ouergha in 1925.{cite:wikipedia-mhamed-el-khattabi-es}
 
-## Republik Rif
+## The Republic of the Rif
 
-Setelah kemenangan Anwal, suku-suku Rif bersatu di bawah kepemimpinan saudara Khattabi dan mendeklarasikan Republik Rif pada 18 September 1921, dengan Mohamed diangkat sebagai Panglima Tertinggi Tentara Rif dan Wakil Perdana Menteri.{cite:wikipedia-mhamed-el-khattabi-fr} {cite:wikipedia-mhamed-el-khattabi-es} Antara tahun 1921 dan 1925, ia memimpin beberapa kampanye melawan pasukan Spanyol, terutama penaklukan Chefchaouen dan pengepungan Tetouan, dan pada tahun 1925, pasukan Rif menghadapi tentara Prancis dalam Pertempuran Warga.{cite:wikipedia-mhamed-el-khattabi-fr}
+After the victory of Annual the Riffian tribes united under the Khattabi brothers and proclaimed the Republic of the Rif on 18 September 1921; M'hamed was named supreme chief of the Riffian army and vice-president of the government.{cite:wikipedia-mhamed-el-khattabi-fr} {cite:wikipedia-mhamed-el-khattabi-es} Between 1921 and 1925 he led several campaigns against the Spanish troops, notably the taking of Chefchaouen and the siege of Tetouan, and in 1925 the Riffian troops also faced the French army at the Battle of the Ouergha.{cite:wikipedia-mhamed-el-khattabi-fr}
 
-## Kekalahan, pengasingan, dan kematian
+## Defeat, exile and death
 
-Menghadapi aliansi Prancis-Spanyol dan jatuhnya Al Hoceima pada September 1925, republik runtuh, dan Abd al-Karim menyerah kepada Prancis di Tragest pada 26 Mei 1926.{cite:wikipedia-mhamed-el-khattabi-fr} Keluarga tersebut diasingkan ke Pulau Réunion hingga tahun 1947, kemudian menetap di Kairo, di mana Mohamed merawat keluarga sementara saudaranya melanjutkan aktivitas politiknya.{cite:wikipedia-mhamed-el-khattabi-fr} {cite:wikipedia-mhamed-el-khattabi-es} Artikel dalam bahasa Spanyol menyebutkan bahwa pada tahun 1964 ia memutuskan untuk kembali ke Maroko dan menetap di Rabat.{cite:wikipedia-mhamed-el-khattabi-es} Setelah kematian Abdel Karim pada tahun 1963, Mohamed kembali ke Maroko pada tahun 1967 dan meninggal di Rabat pada tahun yang sama—artikel Spanyol menyatakan bahwa ia meninggal karena serangan jantung pada 17 Desember 1967, saat berencana kembali ke pedesaan Rif—dan dimakamkan di Ajdir dengan penghormatan militer.{cite:wikipedia-mhamed-el-khattabi-fr} {cite:wikipedia-mhamed-el-khattabi-es}
+Faced with the Franco-Spanish coalition and the Alhucemas landing of September 1925, the Republic collapsed, and on 26 May 1926 Abd el-Krim surrendered to the French at Targuist.{cite:wikipedia-mhamed-el-khattabi-fr} The family was exiled to the island of Réunion until 1947, then settled in Cairo, where M'hamed looked after the family while his brother resumed political activity.{cite:wikipedia-mhamed-el-khattabi-fr} {cite:wikipedia-mhamed-el-khattabi-es} The Spanish article says he decided in 1964 to return to Morocco and settled in Rabat.{cite:wikipedia-mhamed-el-khattabi-es} After Abd el-Krim's death in 1963, M'hamed returned to Morocco in 1967 and died at Rabat the same year — the Spanish article specifies a heart attack on 17 December 1967, as he planned his return to the Rif — and he was buried at Ajdir with military honours.{cite:wikipedia-mhamed-el-khattabi-fr} {cite:wikipedia-mhamed-el-khattabi-es}
 
-## Referensi
+## References
 
-Entitas sumber yang diidentifikasi di atas, disimpan dalam `data/source/`.
+The defined source entities cited above, recorded in `data/source/`.

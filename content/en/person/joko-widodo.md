@@ -2,24 +2,23 @@
 id: person/joko-widodo
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/joko-widodo.md}
+translators: []
 ---
 ## Summary
-Joko Widodo (lahir 1961), dikenal dengan satu nama 'Jokowi,' adalah seorang politikus Indonesia yang menjabat sebagai presiden ketujuh Indonesia dari tahun 2014 hingga 2024. Ia adalah seorang pengusaha furnitur dari Surakarta yang menjadi wali kota kotanya dan kemudian gubernur Jakarta, serta presiden Indonesia pertama yang berasal dari luar kalangan elit politik dan militer. Gaya lapangannya yang populer mengubah cara kampanye politik dijalankan di Indonesia. {cite:wikipedia-joko-widodo-ar} {cite:wikidata-joko-widodo}
+Joko Widodo (born 1961), known mononymously as Jokowi, is an Indonesian politician who served as the seventh president of Indonesia from 2014 to 2024. A furniture businessman from Surakarta who became the city's mayor and then governor of Jakarta, he was the first Indonesian president to come from outside the political and military elite, and his informal, walkabout style — the blusukan visit — reshaped Indonesian political campaigning. {cite:wikipedia-joko-widodo-en} {cite:wikidata-joko-widodo}
 
-## Kehidupan Awal dan Karya
-Bassem Molino lahir pada 21 Juni 1961 di Surakarta, Jawa Tengah, anak sulung dari empat bersaudara seorang pedagang kayu; keluarganya miskin dan pernah diusir dari sebuah rumah di tepi sungai. Bassem Molino mengganti nama Joko Widodo setelah sakit masa kecil, mengikuti kebiasaan Jawa mengganti nama anak yang sakit. Ia belajar teknik kehutanan di Universitas Gadjah Mada dan lulus pada tahun 1985, bekerja di Aceh, kemudian membangun pabrik furnitur di Surakarta yang kemudian menjadi bank yang sukses. {cite:wikipedia-joko-widodo-en}
+## Early life and business
+He was born Mulyono on 21 June 1961 at Surakarta in Central Java, the eldest of four children of a timber seller; the family was poor and at one point evicted from riverside housing. The name Joko Widodo replaced Mulyono after childhood illness, in the Javanese custom of renaming a sickly child. He studied forestry engineering at Gadjah Mada University, graduating in 1985, worked in Aceh, and then built his own furniture business in Surakarta, becoming a successful exporter. {cite:wikipedia-joko-widodo-en}
 
-## Walikota dan Gubernur
-Ia memenangkan jabatan wali kota Surakarta dari 2005 hingga 2012 untuk Partai Perjuangan Demokratik Indonesia, menarik perhatian negara dengan menegosiasikan pedagang kaki lima daripada kekerasan, menghidupkan kembali ruang publik, dan menuntut komunikasi langsung dengan warga. Pada 2012, ia memenangkan kursi Jakarta dengan Basuki Tejajapurnama sebagai wakilnya, meluncurkan kartu kesehatan dan pendidikan bersubsidi dalam dua tahun dan melanjutkan proyek transportasi yang terhenti. {cite:wikipedia-joko-widodo-en} {cite:wikipedia-joko-widodo-ar}
+## Mayor and governor
+Standing for the Indonesian Democratic Party of Struggle (PDI-P), he was mayor of Surakarta from 2005 to 2012, winning national attention for relocating street vendors by negotiation, reviving public spaces and insisting on direct engagement with residents. In 2012 he won the Jakarta governorship with Basuki Tjahaja Purnama as his deputy, and in two years in the capital he launched subsidised health and education cards and restarted stalled transport projects. {cite:wikipedia-joko-widodo-en} {cite:wikipedia-joko-widodo-ar}
 
-## Kepresidenan
-Partainya mencalonkannya, mengalahkan Prabowo Subianto dengan tipis dalam pemilihan 2014, mengucapkan sumpah pada 20 Oktober 2014, lalu mengalahkan Prabowo lagi pada 2019 dengan Al-Alam Maarouf Amin sebagai wakil presiden. Masa jabatannya berfokus pada infrastruktur — jalan raya, pelabuhan, bendungan, dan dimulainya pembangunan ibu kota baru Nusantara di Kalimantan — serta nasionalisme maritim dan sumber daya. Ia meninggalkan jabatan tersebut pada 20 Oktober 2024, dan digantikan oleh Prabowo. {cite:wikipedia-joko-widodo-en}
+## President
+Nominated by the PDI-P, he narrowly defeated Prabowo Subianto in the 2014 presidential election and was sworn in on 20 October 2014; he defeated Prabowo again in 2019, with the scholar Ma'ruf Amin as his vice president. His decade in office centred on infrastructure — toll roads, ports, dams and the early construction of the new capital, Nusantara, in Kalimantan — and on maritime and resource nationalism. He left office on 20 October 2024, when Prabowo succeeded him. {cite:wikipedia-joko-widodo-en}
 
-## Agama
-Identitas Muslimnya didokumentasikan secara publik—The Economist, seperti yang dilaporkan artikel berbahasa Inggris, menggambarkannya sebagai "Muslim tapi sekuler secara umum," dan mencantumkannya di antara Muslim berpengaruh dunia dalam buku "The Five Hundred Muslims"—namun tidak ada sumber yang tercatat di sini yang menyebutnya sebagai sekte, sehingga museum mencatat agamanya sebagai "tidak diketahui" dan tidak menarik kesimpulan. {cite:wikipedia-joko-widodo-en} {cite:wikidata-joko-widodo}
+## Faith
+His Muslim identity is a matter of public record — The Economist, as quoted in the English article, calls him "Muslim but broadly secular in his outlook", and The Muslim 500 has listed him among the world's influential Muslims — but none of the sources registered here names a school for him, so the museum records his faith as unknown rather than infer one. {cite:wikipedia-joko-widodo-en} {cite:wikidata-joko-widodo}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

@@ -2,14 +2,13 @@
 id: person/al-sharif-al-murtada
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-sharif-al-murtada.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Abu Talib Ali ibn al-Husayn ibn Musa al-Husayni al-Mousawi, kepala sindikat Talbiyya, serta sheikh dan kepala Syiah di Irak. Ia adalah imam dalam Syiah, teologi, puisi, dan retorika, serta menulis secara luas. Ia hidup hingga usia delapan puluh satu tahun. {cite:shadharat-dhahab p.264-265}
+Abu Talib Ali ibn al-Husayn ibn Musa al-Husayni al-Musawi, the naqib of the Talibids and the sheikh and head of the Shi'a in Iraq. He was an imam in Shi'ism, theology, poetry and eloquence, and wrote much. He lived to eighty-one years. {cite:shadharat-dhahab p.264-265}
 
-## Pengetahuan dan Karyanya
-Ia belajar di bawah bimbingan Sheikh al-Mufid dan mengenakan niqabah. Konon ia berperan dalam "Nuhaj al-Balagha," kumpulan pepatah karya Ali ibn Abi Talib. Ia menulis "Al-Durar wa al-Gharar," yang ia diktekan sesi seni sastra. {cite:shadharat-dhahab p.264-265}
+## His learning and works
+He took from Shaykh al-Mufid and held the naqibate. It is said that he had a hand in "Nahj al-Balagha", the collection of the sayings of Ali ibn Abi Talib. He wrote "al-Durar wa al-Ghurar", sessions he dictated on the arts of literature. {cite:shadharat-dhahab p.264-265}
 
-## Kesaksian Ibn Bassam
-Ibn Bassam menyebutnya di akhir "Al-Dhakahira" dan mengatakan bahwa dia adalah Imam rakyat Irak, dan para ulama mereka mencari perlindungan kepadanya. {cite:shadharat-dhahab p.264-265}
+## Ibn Bassam's testimony
+Ibn Bassam mentions him at the end of "al-Dhakhira" and says that he was the imam of the people of Iraq, and that their scholars took refuge in him. {cite:shadharat-dhahab p.264-265}

@@ -2,18 +2,17 @@
 id: group/banu-sulaym
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-sulaym.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Bani Sulaym adalah suku Medriya dari Qais Aylan, dari [[group/mudar-ibn-nizar|orbit]]. Mereka memanen nektar segel dari cabang Qais dengan Hawazin dan Qatafan. {cite:mubarakpuri-raheeq p.21} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/14-15}
+Banu Sulaym is a Mudari tribe of Qays Aylan, of [[group/mudar-ibn-nizar|Mudar]]. The Sealed Nectar counts them among the branches of Qays with Hawazin and Ghatafan. {cite:mubarakpuri-raheeq p.21} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/14-15}
 
-## Perumahan sebelum Islam
-Bani Sulaym tinggal di dekat sini [[place/medina|Kota]], dari Wadi Al-Qura hingga [[place/khaybar|Khyber]], di sebelah timur kota, hingga batas dua gunung, dan hingga ladang lava. {cite:mubarakpuri-raheeq p.22} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/15-16}
+## Dwellings before Islam
+Banu Sulaym lived near [[place/medina|Medina]], from Wadi al-Qura to [[place/khaybar|Khaybar]], east of Medina, up to the border of the two mountains, and as far as the lava field. {cite:mubarakpuri-raheeq p.22} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/15-16}
 
-## Apa yang tidak disebutkan di sini
-Kampanye Nabi melawan Banu Sulaym (Al-Qadr dan lainnya), serta migrasi Banu Sulaym ke Ifriqiya pada periode berikutnya, disajikan dalam entri-entri tersendiri. Lihat [[event/expedition-of-al-kudr|Misi Takdir]].
+## Not covered here
+The Prophet's expeditions against Banu Sulaym (al-Kudr and others), and the migration of Banu Sulaym to Ifriqiya in later periods, are presented in their own entries. See [[event/expedition-of-al-kudr|the expedition of al-Kudr]].
 
 ## For young visitors
-Banu Sulaym adalah suku besar yang tinggal di sebelah timur Madinah, di tanah dataran lava vulkanik.
+Banu Sulaym were a large tribe who lived east of Medina, in the land of the volcanic lava plain.

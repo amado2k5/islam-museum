@@ -2,14 +2,13 @@
 id: event/founding-of-mutawakkiliyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/founding-of-mutawakkiliyya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Laporan Beladori menyebutkan bahwa [[person/al-mutawakkil|Al-Mutawakkil]] Ia diangkat menjadi khalifah pada Dhu al-Hijrah tahun 232 H, tinggal di Al-Harouni, membangun banyak properti, dan kemudian mendirikan sebuah kota yang dinamai Al-Mutawakkil di dekatnya [[place/samarra|Samarra]]. {cite:futuh-buldan-maarif-1407 p.418}
+Al-Baladhuri reports that [[person/al-mutawakkil|al-Mutawakkil]] was installed as caliph in Dhu al-Hijja 232 AH, lodged at al-Haruni and built a great deal, then founded a city he named al-Mutawakkiliyya near [[place/samarra|Samarra]]. {cite:futuh-buldan-maarif-1407 p.418}
 
-## Bangunan
-Ia memberikan tanah kepada rakyat di tembok tempat al-Mu'tasim membangun tembok. Ia membangun masjid komunal, menghancurkan banyak menara, dan mendirikan menara agar dapat terlihat dari beberapa farsakh. Kemudian al-Mutawakkil mendirikan garis antara Al-Karkh, yang dikenal sebagai Fairuz, dan Al-Qatwal, yang dikenal sebagai Kasra. {cite:futuh-buldan-maarif-1407 p.418}
+## The building
+He granted people estates in the enclosure that al-Mu'tasim had fenced off. He built a congregational mosque, on which he spent a great deal, and raised its minaret until it could be seen from several farsakhs. Then he founded al-Mutawakkiliyya between al-Karkh, known as Firuz, and al-Qatul, known as Kisra. {cite:futuh-buldan-maarif-1407 p.418}
 
-## Tempat tinggal dan kematiannya
-Ia tinggal di sana pada awal tahun 246 H dan meninggal di sana di Shawwal pada 247 H. Ia digantikan [[person/al-muntasir|Al-Muntasir]], yang kemudian pindah ke Samarra. {cite:futuh-buldan-maarif-1407 p.418}
+## His residence and death
+He lodged in it at the beginning of 246 AH, and died in it in Shawwal 247 AH. He was succeeded by [[person/al-muntasir|al-Muntasir]], who moved away from it to Samarra. {cite:futuh-buldan-maarif-1407 p.418}

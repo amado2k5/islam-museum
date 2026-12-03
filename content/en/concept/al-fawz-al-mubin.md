@@ -2,31 +2,30 @@
 id: concept/al-fawz-al-mubin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-fawz-al-mubin.md}
+translators: []
 ---
-## Ringkasan
-Sheikh Omar Abdul Kafi menyajikan serial "Al-Fawz Al-Mubin" sebagai jalan praktis menuju kemenangan dengan solusi sederhana, percaya bahwa orang meremehkan solusi mudah dan percaya bahwa kesuksesan seperti itu hanya dapat dicapai melalui perbuatan besar seperti para Sahabat. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep01 00:01:00}
-Sheikh membuka salah satu episode seri dengan membacakan bait tentang ketakutan akan hukuman dan tentang keselamatan, serta mengumumkan bahwa tema seri ini adalah kemenangan yang jelas. [[passage/quran-6-16|Ayat 16 Surah Al-An'am]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:00:00}
+## Summary
+Sheikh Omar Abdelkafy presents the series "al-Fawz al-Mubin" (The Manifest Triumph) as a practical path to that triumph through simple solutions. He holds that people undervalue simple solutions and think this triumph is reached only through great deeds, such as those of the Companions. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep01 00:01:00}
+In one episode he opens with a recitation of a verse about the fear of punishment and about salvation, and announces that the theme of the series is the manifest triumph. [[passage/quran-6-16|Verse 16 of Sura al-An'am]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:00:00}
 
-## Cinta yang tidak dicintai nabi
-Sheikh menyerukan kepada setiap Muslim untuk merenungkan apa yang dicintai Nabi dalam kata-kata, tindakan, dan tindakannya, dan mengingatnya, agar cintanya terhadap hal-hal ini menjadi sarana menuju keberhasilan yang jelas. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:01:00}
+## Loving what the Prophet loved
+The Sheikh calls every Muslim to reflect on what the Prophet loved in his sayings, deeds and dealings, and to keep it before the eyes, so that loving those things becomes a means to the manifest triumph. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:01:00}
 
-## Pendapat Sheikh: Menetapkan Tujuan
-Sheikh percaya bahwa siapa pun yang menginginkan kemenangan jelas harus menetapkan tujuan yang jelas, dan ia menyebutkan bahwa Nabi telah menjelaskan kepada kita apa yang ia cintai. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:12:30}
+## The speaker's view: setting a goal
+The Sheikh holds that whoever wants the manifest triumph needs a clear goal, and he notes that the Prophet explained to us what he loved. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:12:30}
 
-## Pendapat Sheikh: Menang di dua dunia
-Sheikh menyimpulkan bahwa memenuhi kepercayaan, kejujuran dalam ucapan, dan kebaikan kepada tetangga adalah hal-hal yang dicintai Nabi, dan bahwa siapa pun yang mencintai apa yang dicintainya berada di jalan menuju kesuksesan yang jelas. Ia percaya bahwa keberhasilan ini menggabungkan kemenangan dunia ini dengan perbuatan baik, dan kemenangan akhirat dengan akhir yang baik dan Surga. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:34:00}
+## The speaker's view: triumph in both abodes
+The Sheikh concludes that fulfilling trusts, truthfulness in speech and good conduct toward neighbours are among the things the Prophet loved, and that whoever loves what he loved steps toward the manifest triumph. He holds that this triumph joins success in this world through good deeds with success in the next through a good ending and Paradise. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:34:00}
 
-## Pendapat Sheikh: Hak dan senyuman adalah jalan menuju kemenangan
-Sheikh menyatakan bahwa hilangnya hak menghalangi kemenangan yang jelas, dan ia mencatat bahwa orang menuntut hak mereka daripada menuntut kewajiban, serta melihat kemudahan agama sebagai salah satu ciri paling menonjol. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep08 00:00:30}
-Ia percaya bahwa senyuman, kebersihan, dan aroma yang menyenangkan adalah bagian dari kasih sayang antar pasangan, dan ia mengagumi bahwa pasangan melupakan senyuman, menganggapnya sebagai salah satu kunci kemenangan yang jelas. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep08 00:47:30}
+## The speaker's view: rights, smiling and the path
+The Sheikh states that the loss of rights prevents the manifest triumph. He observes that people demand their rights without looking for their duties, and he holds that the ease of the religion is one of its most striking features. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep08 00:00:30}
+He holds that smiling, cleanliness and a pleasant scent are part of the affection between spouses. He is surprised that spouses forget to smile, and he counts it among the keys to the manifest triumph. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep08 00:47:30}
 
-## Pendapat Sheikh: Peta Jiwa yang Sehat
-Sheikh menggambarkan jiwa yang sehat sebagai jiwa yang mengikuti jalan kemenangan yang tampak dalam hati, dan menyebutkan penderitaan yang berlawanan seperti kemunafikan, kesombongan, kemarahan, dan mengonsumsi hal-hal terlarang. Ia membandingkan seperti apa para Sahabat dan apa yang dilakukan Muslim hari ini dengan sifat-sifat yang ia sebutkan ⁦(needs_source: النسب لم تُسند في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:43:30}
+## The speaker's view: the sound soul
+The Sheikh describes the sound soul as the one that travels by the map of the manifest triumph within the heart. He lists the diseases that oppose it, such as showing off, pride, anger and eating what is unlawful. He compares what the Companions were like with what Muslims are like today, using percentages he gives (needs_source: the percentages were not sourced in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:43:30}
 
-## Memenangkan episode lain
-Sheikh mendefinisikan subjek episode ketiga belas sebagai pemeriksaan mereka yang meraih kemenangan jelas dengan rahmat Tuhan dan mengikuti jalan-Nya meskipun menghadapi kesulitan. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep13 00:01:00}
-Dalam episode yang sama, Sheikh menyebutkan bahwa mereka yang mengibarkan panji kemenangan jelas membuat jalan menjadi jelas dan mudah, dan bahwa agama itu mudah, tetapi orang-orang memperumit dan menyimpang dari realitas mereka. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep13 00:42:00}
-Ia menjelaskan bahwa hambatan pertama yang jelas untuk kemenangan adalah kehadiran seseorang yang kebaikannya tidak diharapkan, dengan mengutip anjing yang menemani orang-orang gua, mengingatkan bahwa seseorang dipengaruhi oleh mereka yang menemaninya. [[passage/quran-18-18|Ayat 18 Surah Al-Kahf]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep13 00:43:00}
-Dalam episode lain, Sheikh membacakan sebuah ayat tentang memberikan nyawa dan kekayaan dalam jalan Tuhan sebagai imbalan Surga, dan menyatakan bahwa ia akan hidup dengannya dalam cahaya kemenangan yang jelas. [[passage/quran-9-111|Ayat 111 Surah At-Tawbah]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:01:00}
+## The series in other episodes
+In the thirteenth episode the Sheikh defines its subject as looking at those who reached the manifest triumph by God's grace and followed its path despite the difficulties they met. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep13 00:01:00}
+In the same episode he says that those who raised the banners of the manifest triumph made the path clear and easy, that the religion is easy, but that people made matters complicated and moved away from their realities. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep13 00:42:00}
+He identifies the first obstacle to the manifest triumph as the company of someone whose good is not hoped for. He cites the dog that accompanied the People of the Cave and reminds that a person is influenced by those he keeps company with. [[passage/quran-18-18|Verse 18 of Sura al-Kahf]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep13 00:43:00}
+In another episode he recites a verse about giving one's self and wealth in God's way in exchange for Paradise, and announces that he will live with it in the light of the manifest triumph. [[passage/quran-9-111|Verse 111 of Sura al-Tawba]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:01:00}

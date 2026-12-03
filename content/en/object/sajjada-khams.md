@@ -2,21 +2,21 @@
 id: object/sajjada-khams
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/sajjada-khams.md}
+translators: ["Devin subagent (prose-gaps object-31), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-31)", model: "Devin", run: devin-object-31, source: "\"Five Medallion Carpet\", probably Cairo, Egypt, ca. 1500; Metropolitan Museum of Art 1970.105; Met Open Access API" }
 ---
 ## Overview
-Sebuah karpet berjudul 'Karpet Lima Medali', kemungkinan dibuat di Kairo, Mesir, bertanggal 'ca. 1500' (sekitar 1500 M), disimpan di Metropolitan Museum of Art dengan nomor pelestarian 1970.105 {cite:met-open-access}.
+A carpet titled "Five Medallion Carpet", probably made in Cairo, Egypt, dated "ca. 1500", held in the Metropolitan Museum of Art under accession 1970.105 {cite:met-open-access}.
 
 ## Description
-Metropolitan Register mencatat karya ini dengan judul "Karpet Lima Medali," bernama "Karpet," diklasifikasikan sebagai "Seni Islam," diklasifikasikan sebagai "Karpet Tekstil," bertanggal "ca. 1500" (sekitar 1500 M), dan nomor pelestarian "1970.105" (tahun pelestarian 1970) {cite:met-open-access}.
+The Met record titles the piece "Five Medallion Carpet", names it "Carpet", types its department "Islamic Art", its classification "Textiles-Rugs", its date "ca. 1500", and accession "1970.105" (accession year 1970) {cite:met-open-access}.
 
-Bidang geografi kota tercatat sebagai 'kemungkinan Kairo' dan negara 'Mesir'; dan bahan 'Wol (lungsi, pakan, dan tumpukan'); tumpukan simpul asimetris' (wol untuk lungsi, pakan, dan bulu; simpul asimetris), dan pengukuran dimulai dengan 'Karpet:' {cite:met-open-access}.
+The geography fields record city "probably Cairo", country "Egypt"; the medium is "Wool (warp, weft, and pile); asymmetrically knotted pile"; and the dimensions begin "Rug:" {cite:met-open-access}.
 
-## Latar Belakang
-Baris kredit menyebutkan "Fletcher Fund, 1970" (Fletcher Fund, 1970); karya ini merupakan landmark museum (isHighlight), dan domain publik (isPublicDomain). {cite:met-open-access}.
+## Background
+The credit line reads "Fletcher Fund, 1970"; the record is flagged isHighlight and is in the public domain {cite:met-open-access}.
 
 ## Curatorial notes
-- Sumber yang dapat dibaca: Metropolitan Open Register untuk Blok 452100 melalui API.
-- Tanggal museum 'sekitar 1500' sesuai dengan catatan data '1500' (sekitar 1500); atribusi produksi 'kemungkinan Kairo' dipertahankan sebagai probabilitas seperti yang dicatat oleh museum.
+- Source read: the Met open-access record for object 452100 via its API.
+- The museum date "ca. 1500" agrees with the repository's "1500"; the production attribution "probably Cairo" is kept as the museum's stated possibility.

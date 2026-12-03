@@ -2,10 +2,9 @@
 id: concept/al-darba-ala-al-udhun-wa-hikkatuha
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-darba-ala-al-udhun-wa-hikkatuha.md}
+translators: [ai]
 ---
-## Penyakit Telinga Insidental dan Trauma
-Adapun Hippocrates, dia percaya bahwa tidak ada yang boleh diobati, dan yang terjadi setelahnya adalah mereka mengambil apa yang sudah diketahui dan menggunakannya sebagai noda (pendapat ini disampaikan sebagai Hippocrates, dan nama-nama obat-obatan tidak mencantumkannya) {cite:canon-ibn-sina-print-v2 p.230}
-## Telinga gatal
-Pada rasa gatal di telinga, apa yang diketahui diambil dan dituangkan bersama beberapa minyak atau direbus dengan lemak dan diteteskan (nama obat tidak disertakan). {cite:canon-ibn-sina-print-v2 p.230}
+## The ailment befalling the ear and the blow
+Hippocrates holds it should be treated with nothing; those after him treat it by taking the known and making smears of it ⁦(the view is transmitted as attributed to Hippocrates; drug names are not carried)⁩ {cite:canon-ibn-sina-print-v2 p.230}
+## The ear's itch
+For the ear's itch the known is taken and poured in with some oils, or boiled in oil and dropped ⁦(drug names are not carried)⁩ {cite:canon-ibn-sina-print-v2 p.230}

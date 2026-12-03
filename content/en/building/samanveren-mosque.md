@@ -2,12 +2,11 @@
 id: building/samanveren-mosque
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/samanveren-mosque.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
 ## Overview
-Masjid Samanferin Kami, yang disebut "Masjid Inspektur Jerami," terletak di bukit atas Agzlikı Sokağı di Istanbul; dibangun oleh seorang pria bernama Sinan Agha, yang merupakan petugas jerami pada masa Mehmed Sang Penakluk, sehingga namanya demikian {cite:freely-ottoman-architecture-2011 pp.130-131}.
+Samanveren Camii, the "Mosque of the Inspector of Straw", stands uphill from Ağızlıkçı Sokağı in Istanbul; it was erected by a certain Sinan Ağa, who in Mehmet the Conqueror's time was inspector of straw, whence its name {cite:freely-ottoman-architecture-2011 pp.130-131}.
 
-## Arsitektur
-Ini adalah bangunan tua dari bata dan batu dengan dekorasi bata eksotis seperti daun pada sisa mausoleum aslinya; menara saat ini, yang menggantikan loggia lengkung muezzin, merupakan bagian dari restorasi modern {cite:freely-ottoman-architecture-2011 p.131}. Masjid ini sendiri terletak di lantai pertama di atas lantai dasar berkubah dan merupakan kembar dari Masjid Teymurtaş yang bersebelahan; keduanya berasal dari era Fatih, meskipun tanggal pastinya tidak diketahui {cite:freely-ottoman-architecture-2011 pp.131-132}.
+## Architecture
+It is a quaint building of brick-and-stone construction with curious leaf-like brick decorations on what survives of its original minaret; the present minaret, whose arcaded loggia for the müezzin replaces a şerefe, is part of a modern restoration {cite:freely-ottoman-architecture-2011 p.131}. The mosque itself sits on the first floor over a vaulted ground storey, and is a near-twin of the neighbouring Timurtaş Camii; both belong to the age of Fatih, though the exact date of neither is known {cite:freely-ottoman-architecture-2011 pp.131-132}.

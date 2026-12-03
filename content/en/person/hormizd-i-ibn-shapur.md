@@ -2,14 +2,13 @@
 id: person/hormizd-i-ibn-shapur
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hormizd-i-ibn-shapur.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Hormizd ibn Shapur, raja Persia Sasanian. Al-Tabari menyebutnya dengan judul "Masa Pemerintahan Hormizd ibn Shapur." {cite:tabari-tarikh-abu-al-fadl j.2 p.51}
+Hormizd ibn Shapur, a king of the Sasanian Persians. Al-Tabari mentions him under the heading "The reign of Hormizd ibn Shapur". {cite:tabari-tarikh-abu-al-fadl j.2 p.51}
 
-Pada tahap ini, al-Tabari menyajikan apa yang dikatakan tentang tahun-tahun pemerintahannya dan urusannya. Rincian pemerintahannya memerlukan sumber tambahan.
+Al-Tabari, at this point, gives what is said about the years of his rule and his affairs. The details of his government need an additional source.
 
 ## In al-Dinawari
-[[person/abu-hanifa-al-dinawari|Al-Danawari]] Ia mengatakan bahwa Hormizd, putra Shapur, menangkap Mani, mengulitinya, mengisinya dengan jerami, dan menggantungnya di Gerbang Gondaisapur, yang masih disebut Gerbang Mani, mengejar dan membunuh para pengikutnya, dan memerintah selama tiga puluh tahun. {cite:akhbar-tiwal-amir p. 47} Editor mencatat di margin bahwa Mané dieksekusi selama masa pemerintahan Bahram. {cite:akhbar-tiwal-amir p. 47}
+[[person/abu-hanifa-al-dinawari|Al-Dinawari]] says Hormizd son of Shapur caught Mani, flayed him, stuffed him with straw and hung him on the gate of Jundaysabur, which is still called the Gate of Mani, hunted down and killed his followers, and reigned thirty years. {cite:akhbar-tiwal-amir p. 47} The editor notes in a footnote that Mani was put to death under Bahram. {cite:akhbar-tiwal-amir p. 47}

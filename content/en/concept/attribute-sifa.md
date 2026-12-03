@@ -2,15 +2,14 @@
 id: concept/attribute-sifa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/attribute-sifa.md}
+translators: []
 ---
 
-## Definisi
-Dalam bahasa, pedang adalah hiasan atau deskripsi. Menurut aturan, pedang adalah kata benda yang mengekspresikan keadaan sesuatu; bagi ahli hukum, pedang adalah deskripsi tetap sehingga hanya perbedaan kecil yang tersisa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10403}
+## Definition
+In language sifa is an adornment or description. For grammarians it is a noun showing a state of the thing; for jurists it is a description so fixed that only a slight variation remains after it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10403}
 
-## Mengenai mandat
-Untuk usulis, sifa adalah pembatasan sebuah kata dengan makna ganda oleh kata spesifik lainnya; sifa tidak hanya berarti kata sifat gramatikal. Konsepnya melibatkan pengaitan suatu aturan dengan sesuatu dengan salah satu atributnya, seperti dalam pepatah bahwa kawanan yang dikuasai oleh gembala bebas berhutang zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10403} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10404}
+## For the usulis
+For the usulis, sifa is the restriction of a word with several meanings by another, specific word; they do not mean only the grammatical adjective. Its concept includes attaching a ruling to a thing by one of its qualities, as in the saying that a free-grazing flock owes zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10403} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10404}
 
-## Dampaknya terhadap kontrak
-Deskripsi mencakup syarat damai dan penjualan dalam deskripsi. Jika kualitas yang dijelaskan tidak ditemukan, pembeli memiliki opsi atribut yang hilang. Atribut tersebut tidak memiliki bagian dari harga karena mengikuti kontrak dan masuk tanpa menyebutkan nama. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10404}
+## Its effect on contracts
+Description enters the conditions of salam and of sale on description. If the described quality is not found, the buyer has the option of the lost attribute. The attribute has no share of the price, since it follows the contract and enters without being named. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10404}

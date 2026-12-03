@@ -2,17 +2,16 @@
 id: person/barquq
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/barquq.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Yang pertama memerintah dari bangsa Circassian adalah pada Ramadan tahun 784 H dan diberi gelar Al-Zahir. {cite:tarikh-khulafa-minhaj-1434 p.760-761}
+## Overview
+The first of the Circassian Mamluks to take the sultanate. He took it in Ramadan 784 AH and was titled al-Zahir. {cite:tarikh-khulafa-minhaj-1434 p.760-761}
 
-## Berkuasaan
-Khalifah al-Mutawakkil ditangkap, digulingkan, dan dipenjara di Qala'at al-Jabal pada tahun 785 H. Al-Wathiq Umar dan kemudian al-Musta'sim Zakariya diikrarkan setia. Ia kemudian menyesalinya, sehingga al-Mutawakkil mengusirnya dan mengembalikannya ke kekhalifahan. Ia dipenjara di Karak ketika al-Salih Haji dikembalikan, kemudian diusir pada tahun 792 H, dan kembali ke kerajaannya. Ia tetap berkuasa hingga wafat di Shawwal pada tahun 801 H, dan putranya Faraj diangkat kembali. {cite:tarikh-khulafa-minhaj-1434 p.760-761}
+## In his rule
+He seized the caliph al-Mutawakkil, deposed him, and imprisoned him in the citadel of the mountain in 785 AH. Al-Wathiq Umar and then al-Musta'sim Zakariya were given the allegiance. Then he regretted it, brought out al-Mutawakkil and restored him to the caliphate. He himself was imprisoned at al-Karak when al-Salih Hajji was restored, then brought out in 792 AH and returned to his kingdom. He continued until he died in Shawwal 801 AH, and his son Faraj was set up. {cite:tarikh-khulafa-minhaj-1434 p.760-761}
 
-## Dalam pecahan emas
-Disebutkan bahwa ia adalah Barquq ibn Anas al-Jarkasi, yang dibeli oleh Yalbugha yang Tua. Disebutkan bahwa ia adalah pria yang berani, berwibawa, mencintai orang miskin, banyak beramal, dan menghapus banyak pajak selama pemerintahannya. Di antara karyanya adalah Madrasa yang didirikan antara Kasserine di Kairo. {cite:shadharat-dhahab}
+## In "Shadharat al-Dhahab"
+It says that he was Barquq ibn Anas the Circassian, bought by Yalbugha al-Kabir. It describes him as valiant, brave and awe-inspiring, loving the poor and giving much charity, and that in his rule he abolished many tolls. Among his works is the madrasa standing between the two palaces in Cairo. {cite:shadharat-dhahab}
 
-## Di Yomans
-Yumanz menyebutkan bahwa Al-Zahir Barquq, sultan pertama Mamluk Burji Circassian, menggulingkan angkatan laut terakhir, Salih Haji II, saat masih kecil pada tahun 1382 M, lalu dikalahkan di Levant setelah tujuh tahun dan Haji diangkat kembali. Ketika Barquq mengumpulkan para pendukungnya setahun kemudian dalam pengasingan, ia kembali menggulingkannya. {cite:yeomans-islamic-cairo-2006 p.198} {cite:yeomans-islamic-cairo-2006 p.199} Selama masa pemerintahannya, ia menghadapi pemberontakan Suriah dan ancaman Timur, sehingga ia tetap teguh dalam aliansi, termasuk aliansi dengan Ottoman yang dipimpin oleh Bayezid I. {cite:yeomans-islamic-cairo-2006 p.199} Dan bangunan terpentingnya [[building/complex-sultan-barquq|Biara dan Sekolahnya]] di Jalan Al-Mu'izz (1384-1386 M), dan ia merekomendasikan agar ia dimakamkan di dekat para sheikh Sufi di Pemakaman Timur, sehingga putranya Faraj memindahkan jenazahnya ke [[building/farag-ibn-barquq-complex|biara]] Nah. {cite:yeomans-islamic-cairo-2006 p.200} {cite:yeomans-islamic-cairo-2006 p.202} Dan dialah yang menunjuk [[person/ibn-khaldun|Ibn Khaldun]] Sebagai hakim Malikiyya. {cite:yeomans-islamic-cairo-2006 p.150}
+## In Yeomans
+Yeomans writes that al-Zahir Barquq, first of the Burji (Circassian) sultans, overthrew the last Bahri, the child al-Salih Hajji II, in 1382; seven years later a defeat in Syria restored Hajji, and after a year in exile Barquq gathered support and ousted him again. {cite:yeomans-islamic-cairo-2006 p.198} {cite:yeomans-islamic-cairo-2006 p.199} Both reigns faced Syrian revolts and the threat of Tamerlane, which he held off through alliances, including one with the Ottomans under Bayezid I. {cite:yeomans-islamic-cairo-2006 p.199} His chief building is [[building/complex-sultan-barquq|his khanqah-madrasa]] on al-Mu'izz street (1384-1386); he wished to be buried near the Sufi shaykhs of the Eastern Cemetery, and his son Faraj moved his body to [[building/farag-ibn-barquq-complex|his khanqah]] there. {cite:yeomans-islamic-cairo-2006 p.200} {cite:yeomans-islamic-cairo-2006 p.202} It was he who made [[person/ibn-khaldun|Ibn Khaldun]] Maliki chief judge. {cite:yeomans-islamic-cairo-2006 p.150}

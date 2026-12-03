@@ -2,17 +2,16 @@
 id: polity/artuqid-dynasty
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/artuqid-dynasty.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Negara bagian Artule, negara bagian Beni [[person/artuq-ibn-aksak|Arteq bin Aksk]], Sultan Mamluk Malik Shah. Ibn Khaldun menyebutkan bahwa mereka memerintah Mardin dan Diyarbakir. {cite:tarikh-ibn-khaldun-ibar}
+## Overview
+The Artuqid state is the dynasty of [[person/artuq-ibn-aksak|Artuq ibn Aksak]], a mamluk of the sultan Malik Shah. Ibn Khaldun says that they ruled Mardin and Diyar Bakr. {cite:tarikh-ibn-khaldun-ibar}
 
-## Berita mereka
-Artuq wafat pada tahun 483 H di Yerusalem (sekitar tahun 1090 M, perpindahan ini diturunkan). Ia digantikan oleh putra-putranya Abu al-Ghazi dan Saqman, yang memiliki Edessa dan Sarouj. {cite:tarikh-ibn-khaldun-ibar}
+## Their history
+Artuq died in Jerusalem in 483 AH (about 1090 CE; the conversion is derived). He was succeeded by his two sons, Abu al-Ghazi and Sukman, who held al-Ruha and Sarudj. {cite:tarikh-ibn-khaldun-ibar}
 
-Ketika bangsa Franka memerintah Antiokhia pada tahun 491 H, Saqman memegang status yang dipuji dalam jihad mereka, menurut Ibn Khaldun. Ia kemudian merebut Mardin setelah kematian putranya Yaquti, yang tetap berada di bawah pemerintahannya bersama dengan benteng-benteng Kifa dan Nisibis. {cite:tarikh-ibn-khaldun-ibar}
+When the Franks took Antioch in 491 AH, Sukman had, in Ibn Khaldun's phrase, a praiseworthy position in their jihad against them. He then took Mardin after the killing of his son Yaqti, and it remained in his rule together with the fortress of Kifa and Nisibis. {cite:tarikh-ibn-khaldun-ibar}
 
-Mereka bercabang ke Mardin, benteng Kifa, dan Harran, hingga raja Mardin berasal dari dinasti Ayyub. {cite:tarikh-ibn-khaldun-ibar}
+They branched out in Mardin, the fortress of Kifa and Harran, until the rule of Mardin passed to the Banu Ayyub. {cite:tarikh-ibn-khaldun-ibar}
 
-Butuh sumber tambahan: Al-Tawarik, dan sumber kedua selain Ibn Khaldun.
+A second source is needed: the dates, and a second source other than Ibn Khaldun.

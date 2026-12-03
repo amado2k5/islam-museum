@@ -2,11 +2,10 @@
 id: person/faris-al-din-aqtay
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/faris-al-din-aqtay.md}
+translators: []
 ---
-## Ringkasan
-Faris al-Din al-Aqtay, pangeran terkenal; seorang penguasa Mamluk berusia tujuh ratus orang, dipercaya memiliki pedang tak tertandingi dan pejuang pemberani. Shaqar al-Durr, Raja al-Mu'izz, dan timnya sepakat bahwa niatnya jahat, mengatakan bahwa hanya kecerdikan yang bisa mengusirnya dari Mesir. {cite:shadharat-dhahab}
+## Summary
+Faris al-Din Aqtay, the renowned amir; master of seven hundred mamluks, his estate feared — a peerless sword and a valiant slayer. Shajar al-Durr, al-Malik al-Mu'izz and their party agreed his intent was ill, saying only guile could remove him from Egypt. {cite:shadharat-dhahab}
 
-## Pembunuhan
-Al-Mu'izz memanggilnya ke benteng, membawanya ke samping, memukulinya, dan membawanya kembali dengan memar di wajahnya—dia meracuni dan meninggal dalam kesakitan; atau, katanya, dia dihancurkan oleh tombak, yang kematiannya dikaitkan dengan Abd ibn Abd al-Rahman al-Sulami, hakim kotanya. Kematiannya dianggap terkait dengan kejatuhan negara mereka; dia memiliki sebuah puisi yang memuji Nabi. {cite:shadharat-dhahab}
+## His killing
+Al-Mu'izz called him to the Citadel, took him aside, beat him and returned him bruised with the marks of ill on his face — poison was slipped him and he died in agony; or, it was said, run through with a lance, he witnessed his fay' assigned to 'Abda b. 'Abd al-Rahman al-Sulami, qadi of his town. His death was reckoned the herald of their state's fall; he has an ode praising the Prophet. {cite:shadharat-dhahab}

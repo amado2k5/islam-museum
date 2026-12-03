@@ -2,15 +2,14 @@
 id: person/murad-v-uthmani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/murad-v-uthmani.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Sultan Murad V, putra [[person/abd-al-majid-i-uthmani|Abd al-Majid I]] Ia lahir pada 25 Rajab 1256 H (1840 M). Ia bergabung dengan kekhalifahan pada 7 Jumada al-Ula 1293 H setelah pamannya [[person/abd-al-aziz-uthmani|Abd El, Aziz]] Ia digulingkan, tetapi pemerintahannya hanya berlangsung sembilan puluh tiga hari. {cite:dawlat-uthmaniyya-salabi p. 395}
+Sultan Murad V, son of [[person/abd-al-majid-i-uthmani|Abd al-Majid I]], born on 25 Rajab 1256 AH (1840 CE). He came to the caliphate on 7 Jumada al-Ula 1293 AH after his uncle [[person/abd-al-aziz-uthmani|Abd al-Aziz]] was deposed, but his rule lasted only ninety-three days. {cite:dawlat-uthmaniyya-salabi p. 395}
 
-## Kepribadian dan pemecatan
-Al-Passive menggambarkannya sebagai cerdas dan berbudaya dalam budaya Turki dan Barat, mengunjungi Eropa, dan condong pada konstitusi. Ia mengatakan ia mengalami gangguan saraf setelah malam pamannya diberhentikan, dan Sheikh al-Islam menyatakan pemecatannya melalui fatwa pada tahun 1876 M. {cite:dawlat-uthmaniyya-salabi p. 395}
+## Character and deposition
+Al-Salabi describes him as intelligent and cultured in both Turkish and Western culture, who visited Europe and inclined toward the constitution. He says that he suffered a nervous disorder after the night of his uncle's deposition, and the Shaykh al-Islam declared him deposed by a fatwa in 1876 CE. {cite:dawlat-uthmaniyya-salabi p. 395}
 
-## Setelah itu
-Ia pulih setelah digulingkan dan menghabiskan sisa hidupnya di Istana Crajan hingga meninggal pada usia sekitar enam puluh empat tahun. Tahun kematiannya menurut data kira-kira (sekitar 1904 M). {cite:dawlat-uthmaniyya-salabi p. 395}
+## Afterwards
+He recovered after his deposition, and spent the rest of his life in the palace of Cragan until he died at about sixty-four years of age. The year of his death in the data is approximate (around 1904 CE). {cite:dawlat-uthmaniyya-salabi p. 395}

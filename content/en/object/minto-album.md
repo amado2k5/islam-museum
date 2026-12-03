@@ -2,15 +2,21 @@
 id: object/minto-album
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/minto-album.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/beach-grand-mogul-1978 scan pp. 68, 72, 138"
+  translator_of: content/ar/object/minto-album.md
 ---
-## Ringkasan
-"Manto Album" adalah salah satu dari tiga grup utama yang tersisa dari [[practice/mughal-muraqqa-album|Album]] [[person/shah-jahan-mughal|Shah Jahan]], dinamai menurut Earl Manto, yang menjabat sebagai Gubernur Jenderal India antara tahun 1807 dan 1813, dan mungkin memperoleh album tersebut selama periode tersebut. {cite:beach-grand-mogul-1978 p. 68} Karya ini dijual dari koleksi Earl Mento di Sotheby's pada tahun 1925, berisi empat puluh dokumen ganda, sembilan belas di antaranya berada di Perpustakaan Chester Beatty di Dublin, dan sisanya berada di Museum Victoria and Albert di London. {cite:beach-grand-mogul-1978 p. 72}
+## Summary
+The Minto Album is one of three large surviving assemblages of [[person/shah-jahan-mughal|Shah Jahan]]'s [[practice/mughal-muraqqa-album|albums]], named after the Earl of Minto, Governor General of India from 1807 to 1813, when it may have been acquired. {cite:beach-grand-mogul-1978 p. 68} It was sold from the Minto collection at Sotheby's in 1925; of its forty double-sided pages, nineteen are in the Chester Beatty Library, Dublin, and the rest in the Victoria and Albert Museum, London. {cite:beach-grand-mogul-1978 p. 72}
 
-## nilainya
-Milo Cleveland Beach percaya bahwa buku ini berisi serangkaian foto yang luar biasa dengan tanda tangan atau atribusi marginal kepada sebagian besar fotografer besar pada masa itu, dan membandingkannya dengan karya lain mengonfirmasi keaslian prasasti tersebut, karena halaman-halamannya menjadi dasar katalog karya terdokumentasinya. Sebaliknya, album ini berisi album Produced dan Kevorkian dengan sebagian besar gambar yang lebih baru, kemungkinan dibuat sekitar tahun 1800 M. {cite:beach-grand-mogul-1978 p. 68}
+## Its value
+For Milo Cleveland Beach it holds a brilliant series of paintings with signatures or marginal attributions to almost every major painter of the period, inscriptions confirmed as reliable by comparison with other works, so its pages underpin his lists of authentic works. The Wantage and Kevorkian Albums, by contrast, mostly hold late paintings he dates to about 1800. {cite:beach-grand-mogul-1978 p. 68}
 
-## Dari halaman-halamannya
-Di antaranya: "Timur, Babur, dan Humayun" oleh [[person/govardhan-painter|Gordhan]], dan "Pangeran Khurram di Dua Puluh Lima" oleh [[person/abu-al-hasan-nadir-al-zaman|Abu al-Hasan]], dan Shah Jahan pada tahun 1631 serta Asif Khan [[person/bichitr|Lebih kecil]], dan 'Shah Jahan menunggang bersama Dara Shikuh' untuk Gordhan, dan 'Dara Shikuh pada tahun 1645' untuk [[person/chitarman|Chatterman]], dan 'Malak Anbar' oleh [[person/hashim-painter|Hashim]], dan 'Zebra' oleh [[person/ustad-mansur|Mansour]] ⁦(1621م)⁩. {cite:beach-grand-mogul-1978 p. 72} {cite:beach-grand-mogul-1978 p. 138}
+## Some of its pages
+They include Timur, Babur and Humayun by [[person/govardhan-painter|Govardhan]]; Prince Khurram in his twenty-fifth year by [[person/abu-al-hasan-nadir-al-zaman|Abu'l Hasan]]; Shah Jahan in 1631 and Asaf Khan by [[person/bichitr|Bichitr]]; Shah Jahan riding with Dara Shikoh by Govardhan; Dara Shikoh in 1645 by [[person/chitarman|Chitarman]]; Malik Ambar by [[person/hashim-painter|Hashim]]; and a Zebra by [[person/ustad-mansur|Mansur]] (1621). {cite:beach-grand-mogul-1978 p. 72} {cite:beach-grand-mogul-1978 p. 138}

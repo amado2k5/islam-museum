@@ -2,18 +2,17 @@
 id: group/banu-umayya-ibn-zayd
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-umayya-ibn-zayd.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Sebuah klan dari mana putra Ishaq dinamai Thalaba bin Hatib dan Wadi'ah bin Thabit. {cite:ibn-hisham-saqqa 4/174}
+## Summary
+A clan from which Ibn Ishaq names Tha'laba ibn Hatib and Wadi'a ibn Thabit. {cite:ibn-hisham-saqqa 4/174}
 
-## Dalam batch ini
-Karya Ibn Ishaq [[person/thalaba-ibn-hatib|Thalba ibn Hatab]] kepada "Banu Umayyah ibn Zayd," dan [[person/wadia-ibn-thabit|Wadi'ah bin Thabit]] kepada "Banu Umayyah [ibn Zayd], kerabat Abu Lubaba ibn Abd al-Mundhir." {cite:ibn-hisham-saqqa 4/174}
+## In this batch
+Ibn Ishaq traces [[person/thalaba-ibn-hatib|Tha'laba ibn Hatib]] to "Banu Umayya ibn Zayd", and [[person/wadia-ibn-thabit|Wadi'a ibn Thabit]] to "Banu Umayya [ibn Zayd], kin of Abu Lubaba ibn Abd al-Mundhir". {cite:ibn-hisham-saqqa 4/174}
 
 ## Source notes and markers of doubt
-- Penambahan "[Ibn Zayd]" dalam silsilah Wadi'ah berasal dari naskah (A), menurut para editor (hlm. 174, catatan 2).
+- The addition "[ibn Zayd]" in Wadi'a's lineage comes from manuscript (a), according to the editors (p. 174, note 2).
 
 ## Asma bint Marwan
-Di antaranya [[person/asma-bint-marwan|Asma bint Marwan]], yang menikah dengan Yazid ibn Zayd al-Khatami. Ia menulis ayat-ayat yang menghina Islam dan rakyatnya, dan Umayr ibn 'Adi dibunuh. Lihat [[event/killing-of-asma-bint-marwan|Laporkan dan salin]]. {cite:ibn-hisham-saqqa 4/285}
+Among them was [[person/asma-bint-marwan|Asma bint Marwan]], who was married to Yazid ibn Zayd al-Khatmi. She composed verses disparaging Islam and its people, and Umayr ibn Adi killed her. See [[event/killing-of-asma-bint-marwan|the report and its variants]]. {cite:ibn-hisham-saqqa 4/285}

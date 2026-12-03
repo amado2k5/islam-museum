@@ -2,23 +2,13 @@
 id: person/sahl-ibn-hunayf
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sahl-ibn-hunayf.md}
+translators: [Devin]
 ---
-## Ringkasan
-Sahl ibn Hunayf ibn Wahib al-Ansari al-Awsi, yang dikenal sebagai Abu Sa'd dan juga disebut Abu Sa'id, menyaksikan Badr dan semua pertempuran dengan Rasulullah. Ia tetap teguh pada hari Uhud ketika rakyat dikalahkan, dan saat itu ia telah bersumpah setia hingga mati. Ia melemparkan panah ke arah Rasulullah. {cite:usd-al-ghaba p.364-365}
+## Overview
+Sahl ibn Hunayf ibn Wahib al-Ansari al-Awsi, kunya Abu Sa'd — also given as Abu Sa'id; he witnessed Badr and every later campaign with the Messenger of God, stood firm at Uhud when the people fled — he had given the pledge unto death that day — and shot arrows in defence of the Prophet. {cite:usd-al-ghaba p.364-365}
 
-## Kisah Mata
-Abu Umamah ibn Sahl menceritakan dari ayahnya bahwa ia bersama Rasul Allah dalam serangan, melewati sungai, dan mandi di dalamnya. Ia adalah pria yang tampan. Amir ibn Rabi'ah melihatnya dan berkata: Aku belum pernah melihat hari seperti hari ini, juga cambukan tersembunyi. Ia dipukuli dan dipukul. Nabi membawanya dan berkata kepadanya: Apakah ada di antara kalian yang sengaja membunuh saudaranya? Lalu ia berkata: Jika salah satu dari kalian melihat dari saudaranya apa yang disukainya dalam dirinya atau kekayaannya, biarlah memberkatinya, karena tatapan jahat itu benar. {cite:usd-al-ghaba p.365}
+## The evil-eye story
+Abu Umama ibn Sahl transmitted from his father that on a campaign with the Prophet he passed a river and bathed in it — he was a man of fine physique — and Amir ibn Rabi'a saw him and said: I have never seen anything like today, nor a hidden skin so fair. Sahl was struck down on the spot; he was brought to the Prophet, who said to him: would one of you deliberately kill his brother? Then he said: when one of you sees in his brother, in himself or his property, something that pleases him, let him bless it — for the evil eye is real. {cite:usd-al-ghaba p.365}
 
-## Dengan Ali dan kematiannya
-Ia menemani Ali ibn Abi Talib dan sangat murah hati kepadanya. Ketika ia membawanya dari Madinah ke Basra, ia menunjuknya sebagai wakilnya atas Madinah, berperang bersamanya di Siffin, dan mengangkatnya atas Persia. Rakyatnya mengusirnya, dan Ziyad ibn Abi mengangkatnya sebagai pemimpin, sehingga mereka berdamai dan membayar pajak. Sahl meninggal di Kufa pada tahun tiga puluh delapan. Ali berdoa untuknya, membaca takbir (Takbir enam), dan berkata: Ia adalah Badri. Dua putranya, Abu Umamah, Abd al-Malik, Ubayd al-Sabiq, Abu Wa'il, Abd al-Rahman ibn Abi Layla, dan lainnya, menceritakan darinya. {cite:usd-al-ghaba p.365}
-
-## Persaudaraan dengan Ali (Al-Sallabi)
-Nabi adalah saudara dari Sahl ibn Hunayf dan Ali ibn Abi Talib di Madinah. {cite:sallabi-ali-vol1 p. 75}. Buku ini dikutip setelah diskusi tentang persaudaraan di Mekah dan secara umum ([[event/brotherhood-of-muhajirun-and-ansar|Persaudaraan antara Muhajirun dan Ansar]]) {cite:sallabi-ali-vol1 p. 75}.
-
-## Kepemimpinannya atas Levant dalam Narasi Kitab (dari buku Al-Sallabi)
-Buku tersebut menyebutkan bahwa di antara gubernur yang diangkat oleh Ali adalah Sahl ibn Hunayf atas Levant, dan bahwa ia adalah sahabat yang menyaksikan Badr, Uhud, Parit, dan semua medan perang bersama Nabi {cite:sallabi-ali-vol1 p. 356}. Dalam daftar gubernur, buku tersebut menyebutkan dia tentang Madinah dalam klausul pertamanya {cite:sallabi-ali-vol1 p. 357}, ini adalah kontradiksi dalam buku yang memerlukan verifikasi sumber sebelum mengandalkan salah satu dari kedua sumber tersebut.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyatakan bahwa ia adalah seorang Ansari dari Awsi, Kunya Abu Saad atau Abu Abdullah, salah satu orang awal dan rakyat Badr. Ia tetap teguh pada hari Uhud ketika rakyat terungkap dan bersumpah setia hingga mati. Ia melemparkan panah untuk membela Nabi, menyaksikan parit dan semua medan perang, dan Ali mengangkatnya sebagai wakilnya di Basra setelah Pertempuran Unta, lalu ikut serta bersamanya di Siffin. Kematiannya diperkirakan pada tahun 38 {cite:islamenc 108/10192}.
+## With Ali, and his death
+He kept close company with Ali ibn Abi Talib, who showed him great regard; when Ali marched him from Medina to Basra he left him in charge of Medina, and Sahl fought beside him at Siffin. Ali appointed him over the land of Fars but its people expelled him, so Ali put Ziyad ibn Abihi over it and they made terms and paid the kharaj. Sahl died in Kufa in 38 AH; Ali prayed over him and pronounced six takbirs, saying: he was a man of Badr. His sons Abu Umama and Abd al-Malik, Ubayd al-Sabbaq, Abu Wa'il, Abd al-Rahman ibn Abi Layla and others transmitted from him. {cite:usd-al-ghaba p.365}

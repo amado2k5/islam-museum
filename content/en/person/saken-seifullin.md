@@ -2,17 +2,16 @@
 id: person/saken-seifullin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/saken-seifullin.md}
+translators: []
 ---
-## Ringkasan
+## Summary
 
-# penduduk Sevolin
+# Saken Seifullin
 
-Sevolin (lahir dengan nama Sadoqaqas; 15 Oktober 1894 – 25 April 1938) adalah seorang penyair dan penulis Kazakh, pelopor dan pendiri sastra Kazakh modern, serta negarawan di republik Soviet awal Kazakhstan. Ia lahir di pemukiman Badui di wilayah Akmolinsk, yang sekarang menjadi wilayah Karaganda, belajar di sekolah Rusia-Kazakh di pabrik tembaga di Sabask dan Akmola, serta belajar bahasa Rusia di sekolah Islam. Pada tahun 1913, ia mendaftar di Institut Pendidikan Omsk, di mana ia menerbitkan artikel pertamanya di majalah iKab.{cite:wikipedia-saken-seifullin-en}{cite:wikipedia-saken-seifullin-ru}
+Saken Seifullin (born Saduaqas; 15 October 1894 – 25 April 1938) was a Kazakh poet and writer, a pioneer and founder of modern Kazakh literature, and a statesman of the early Soviet Kazakh republics. He was born in a nomadic settlement in Akmolinsk Uezd, in what is today Karaganda Region, studied in a Russian-Kazakh school at the Spassk brass works and at Aqmola, taught Russian at a Muslim madrasa, and in 1913 entered the Omsk teaching seminary, where his first article appeared in the journal Ay Qap.{cite:wikipedia-saken-seifullin-en}{cite:wikipedia-saken-seifullin-ru}
 
-Pada tahun 1914, ia membantu memimpin Asosiasi Pemuda Kazakh Birlik (Persatuan) di Omsk dan menerbitkan buku puisi pertamanya berjudul "Hari-hari Yang Telah Lewat"; pada tahun 1917, ia mendirikan Asosiasi Jas Kazakh (Pemuda Kazakhstan). Setelah Revolusi Oktober, ia terpilih di Uni Soviet Alkmola dan diangkat sebagai Komisaris Rakyat untuk Pendidikan. Ia diterima di Partai Komunis pada Februari 1918, selamat dari penangkapan orang kulit putih dan "kereta kematian" Kolchak, dan naik pangkat menjadi ketua Dewan Komisaris Rakyat Republik Otonom Soviet Kirgizstan. Ia mendirikan dan pertama kali memimpin Serikat Penulis Kazakhstan.{cite:wikipedia-saken-seifullin-en}{cite:wikipedia-saken-seifullin-ru}
+In 1914 he helped head the Kazakh youth society Bırlık (Unity) at Omsk and published his first book of poetry, "Past Days"; in 1917 he founded the society Jas Qazaq (Young Kazakh). After the October Revolution he was elected to the Aqmola soviet and appointed people's commissar of education, was admitted to the Communist Party in February 1918, survived arrest by the Whites and Kolchak's "death carriage", and rose to chair the Council of People's Commissars of the Kirghiz ASSR. He founded and first headed the Union of Writers of Kazakhstan.{cite:wikipedia-saken-seifullin-en}{cite:wikipedia-saken-seifullin-ru}
 
-Sivolin ditangkap oleh NKVD dan dieksekusi di Almaty pada 25 April 1938, dan dianggap sebagai ancaman bagi masyarakat dan nasionalisme; ia direhabilitasi setelah kematiannya pada tahun 1957. Wikidata juga memiliki nilai kematian yang sporadis untuk tahun 1939, yang tidak terjadi setelahnya.{cite:wikipedia-saken-seifullin-en}{cite:wikipedia-saken-seifullin-ru}{cite:wikidata-saken-seifullin}
+Seifullin was arrested by the NKVD and executed at Almaty on 25 April 1938, deemed a threat to society and a nationalist; he was posthumously rehabilitated in 1957. Wikidata also carries a stray death value of the year 1939, which is not followed.{cite:wikipedia-saken-seifullin-en}{cite:wikipedia-saken-seifullin-ru}{cite:wikidata-saken-seifullin}
 
-Mengenai agama, Wikidata menyebutkan agamanya sebagai Islam secara umum — nilai dari satu organisasi yang tidak menyebutkan sekolah mana pun — sementara tidak ada teks artikel yang menyebutkan sekolah atau afiliasi: kategori artikel bahasa Inggris "Kazakh Muslims" dan "Muslim socialists" adalah berkas, posisinya sebelum revolusioner mengajar bahasa Rusia di sekolah agama adalah pekerjaan, dan keanggotaan partainya adalah politik, yang sendiri tidak berpartisipasi dalam asosiasi pengacara ateis — sehingga imannya tercatat sebagai tidak diketahui.
+On faith, Wikidata gives his religion as Islam in general — a single structured value naming no school — while no article text names a school or affiliation for him: the English article's categories "Kazakhstani Muslims" and "Muslim socialists" are filings, his pre-revolution post teaching Russian at a madrasa is a job, and his party membership is politics, which by itself does not engage the atheist bar — so his faith is recorded as unknown.

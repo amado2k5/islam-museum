@@ -1,13 +1,12 @@
 ---
-id: event/ibn-al-fadls-four-agents-are-killed-in-makka-and-among-bani-hubaysh-in-300-ah
+id: "event/ibn-al-fadls-four-agents-are-killed-in-makka-and-among-bani-hubaysh-in-300-ah"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-al-fadls-four-agents-are-killed-in-makka-and-among-bani-hubaysh-in-300-ah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Ibn al-Fadl mengirim dua orang ke Mekah dan dua ke tanah Banu Habish. Keempatnya dibunuh; dua di antaranya dicambuk dan disalibkan di Mekah pada tahun 300 H.
+Ibn al-Fadl sends two men to Makka and two to the land of Bani Hubaysh. All four are killed; two of them are flogged to death and crucified at Makka, in 300 AH.
 
 ## Detail
-Ibn al-Fadl mengirim Muhammad ibn Dirham al-Jishani dan Hasan ibn Abi al-Mutalhiyah al-Sanmani ke Mekah. Seorang pria bernama Ajn ibn Hajj menangkap mereka, mencambuk mereka hingga mati, menyalibkan mereka, dan penulis berterima kasih atas hal itu. Abd al-Rahman ibn Dirham dan Ibn Harun juga dikirim ke tanah Banu Habish untuk memicu korupsi di antara rakyatnya; keduanya dibunuh. Tempat itu dicetak dengan nama Mekah, dan klip tersebut tidak menjelaskan apakah merujuk pada kota suci.
+Ibn al-Fadl sends Muhammad ibn Dirham al-Jayshani and Hasan ibn Abi al-Mutalhif al-Sanamani to Makka. A man named Ajj ibn Hajj catches them, flogs them to death and crucifies them, and the author gives thanks for it. He also sends Abd al-Rahman ibn Dirham and Ibn Harun to the land of Bani Hubaysh, to stir corruption among its people; both are killed. The place is printed as Makka, and the passage does not make clear whether the holy city is meant.

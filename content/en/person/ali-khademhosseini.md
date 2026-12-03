@@ -2,25 +2,24 @@
 id: person/ali-khademhosseini
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-khademhosseini.md}
+translators: []
 ---
-# Ali Khadem Hosseini
+# Ali Khademhosseini
 
-Ali Khadem Hosseini (lahir 30 Oktober 1975) adalah seorang insinyur biomedis kelahiran Iran yang merupakan warga Kanada-Amerika. Karyanya di bidang biomaterial dan rekayasa jaringan menjadikannya salah satu peneliti yang paling banyak dikutip di bidangnya. Tidak ada edisi dalam bahasa Arab atau Urdu dari artikelnya; baik teks ini maupun teks Urdu ditulis dari sumber yang sama. {cite:wikipedia-khademhosseini-en} {cite:wikipedia-khademhosseini-fa} {cite:wikidata-khademhosseini}
+Ali Khademhosseini (born 30 October 1975) is an Iranian-born Canadian-American biomedical engineer whose work in biomaterials and tissue engineering has made him one of the most cited researchers in his field. Neither an Arabic nor an Urdu edition of his article exists; this file's companion Arabic and Urdu texts are written from the same sources. {cite:wikipedia-khademhosseini-en} {cite:wikipedia-khademhosseini-fa} {cite:wikidata-khademhosseini}
 
-## Masa kecil dan pendidikannya
+## Early life and education
 
-Ia lahir di Teheran dan pindah bersama keluarganya ke Kanada pada tahun 1987, tumbuh besar di Toronto. Ia meraih gelar sarjana (1999) dan magister (2001) di bidang teknik kimia dari University of Toronto, bekerja di laboratorium Michael Sefton dan Peter Zandstra, serta meraih gelar PhD di bioengineering dari Massachusetts Institute of Technology pada tahun 2005 di bawah bimbingan Robert Langer. {cite:wikipedia-khademhosseini-en}
+Born in Tehran, he moved with his family to Canada in 1987 and grew up in Toronto. He took his bachelor's (1999) and master's (2001) degrees in chemical engineering at the University of Toronto, working in the laboratories of Michael Sefton and Peter Zandstra, and his doctorate in bioengineering at MIT in 2005 under Robert Langer. {cite:wikipedia-khademhosseini-en}
 
 ## Career
 
-Ia menjadi anggota fakultas di Harvard Medical School dan Weiss Institute dari 2005 hingga 2017, kemudian menjadi profesor di University of California, Los Angeles di mana ia mengelola Center for Minimally Invasive Therapies, dan kemudian CEO Terrasaki Institute for Biomedical Innovation di Los Angeles; sejak itu, ia ikut mendirikan perusahaan di bidang kecerdasan buatan dan sains. Penelitiannya mencakup sekitar seribu makalah tentang karya dasar pada gel GelMA, platform organ pada chip dengan sensor terintegrasi, penutup bedah, dan patch luka pintar. Ia ikut mendirikan Obsidio, yang diakuisisi oleh Boston Scientific untuk teknologi blocking-nya pada tahun 2022, dan mendirikan Umit Cultured Meats. Dana esai bahasa Inggris ini termasuk Mustafa Award di antara penghargaan yang dimilikinya. {cite:wikipedia-khademhosseini-en} {cite:wikipedia-khademhosseini-fa}
+He was a faculty member at Harvard Medical School and the Wyss Institute from 2005 to 2017, then a professor at UCLA, where he directed the Center for Minimally Invasive Therapeutics, and afterwards chief executive of the Terasaki Institute for Biomedical Innovation in Los Angeles; he has since co-founded a company in AI and science. His roughly one thousand papers include foundational work on GelMA hydrogels, organ-on-a-chip platforms with integrated sensors, surgical sealants and smart wound patches. He co-founded Obsidio, whose embolic technology was acquired by Boston Scientific in 2022, and founded the cultivated-meat company Omeat. The English infobox lists the Mustafa Prize among his awards. {cite:wikipedia-khademhosseini-en} {cite:wikipedia-khademhosseini-fa}
 
 ## Religion
 
-Ia mencatat agamanya sebagai tidak diketahui, tanpa sertifikat: tidak ada teks artikel, tidak ada kategori, dan tidak ada nilai di Wikidata yang menyebutnya sebagai agama, dan memasukkan Penghargaan Mustafa dalam penghargaan — yang merupakan penghargaan tanpa deklarasi afiliasi — adalah yang paling mendekati sumber-sumbernya. {cite:wikipedia-khademhosseini-en} {cite:wikipedia-khademhosseini-fa} {cite:wikidata-khademhosseini}
+His faith is recorded as unknown, on absence of attestation: no article text, category filing or Wikidata value names a religion for him, and the Mustafa Prize listing in his awards — a prize listing, not a statement of affiliation — is the nearest any source comes. {cite:wikipedia-khademhosseini-en} {cite:wikipedia-khademhosseini-fa} {cite:wikidata-khademhosseini}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

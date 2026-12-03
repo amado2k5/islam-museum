@@ -2,16 +2,15 @@
 id: event/ashari-persecution-khurasan-1053
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ashari-persecution-khurasan-1053.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Sumber-sumber menceritakan bahwa kutukan Rafidah, kemudian Ash'aris, dijatuhkan pada mimbar Khorasan pada era Seljuk. {cite:shadharat-dhahab p. 310}
+## Overview
+The sources report that the cursing of the Rafida, and then of the Ash'aris, was imposed on the pulpits of Khurasan in the Seljuk period. {cite:shadharat-dhahab p. 310}
 
-## Narasi Ibn al-Imad
-Menyampaikan kepada Menteri [[person/al-kunduri-amid-al-mulk|Dekan Raja Al-Kandari]] Sultan [[person/alp-arslan|Alp Arslan]] dengan mengutuk Rafidah di mimbar Khorasan, maka ia diizinkan dan Ash'ari ditambahkan. Para Imam Khorasan, di antara mereka, tidak senang dengan hal ini. [[person/al-qushayri-abu-l-qasim|Abu al-Qasim al-Qushayri]] و [[person/imam-al-haramayn-al-juwayni|Imam Dua Masjid Suci Al-Juwayni]], sehingga mereka meninggalkan Khorasan. Al-Juwayni tinggal di Mekah selama empat tahun dan disebut sebagai Imam Dua Masjid Suci. Ketika negara Nizam tiba, Nizam al-Mulk membawa mereka yang telah menjauh dan menghormati mereka. {cite:shadharat-dhahab p. 310}
+## Ibn al-Imad's account
+The vizier [[person/al-kunduri-amid-al-mulk|Amid al-Mulk al-Kunduri]] petitioned the sultan [[person/alp-arslan|Alp Arslan]] about cursing the Rafida from the pulpits of Khurasan, and he granted permission, adding the Ash'aris to the curse. The imams of Khurasan, among them [[person/al-qushayri-abu-l-qasim|Abu al-Qasim al-Qushayri]] and [[person/imam-al-haramayn-al-juwayni|Imam al-Haramayn al-Juwayni]], took this badly and left Khurasan. al-Juwayni stayed in Mecca for four years, and was called Imam al-Haramayn from then on. When the Nizamiyya state came, Nizam al-Mulk brought back those who had withdrawn and honoured them. {cite:shadharat-dhahab p. 310}
 
-## Narasi Ibn al-Jawzi
-Ibn al-Jawzi menyebutkan bahwa kutukan diumumkan di Nishapur pada tahun 445 H selama masa pemerintahan Tughril Beg. Ia mengatakan bahwa al-Qushayri menulis surat mengeluh tentang kaum Sunni. Jawaban Sultan diceritakan bahwa yang mengutuk adalah al-Ash'ari, yang mengatakan barang-barang yang diserahkan kepadanya; jika tidak diucapkan, maka tidak ada yang terlutut. {cite:muntazam-ibn-al-jawzi j.8 p.107-108}
+## Ibn al-Jawzi's account
+Ibn al-Jawzi says that the cursing was proclaimed in Nishapur in 445 AH, in the reign of Tughril Beg. He says that al-Qushayri wrote a letter complaining on behalf of the people of the Sunna. He relates the sultan's reply: that the one cursed is the Ash'ari who holds the opinions brought before him, and if they do not hold them, nothing falls on them. {cite:muntazam-ibn-al-jawzi j.8 p.107-108}
 
-Kedua catatan tersebut berbeda selama era tersebut (Alp Arslan menurut Ibn al-Imad, Tughralbuk menurut Ibn al-Jawzi), dan tanggal dalam data tersebut diperkirakan; sumber tambahan diperlukan.
+The two accounts differ over the reign (Alp Arslan in Ibn al-Imad, Tughril Beg in Ibn al-Jawzi), and the date in the data is approximate. It needs an additional source.

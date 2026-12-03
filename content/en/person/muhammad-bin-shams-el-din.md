@@ -2,27 +2,26 @@
 id: person/muhammad-bin-shams-el-din
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-bin-shams-el-din.md}
+translators: []
 ---
-## Ringkasan
-Mohammed bin Shams al-Din adalah seorang pengkhotbah Suriah yang tinggal di Jerman, pemilik saluran YouTube utama yang mempublikasikan pelajaran tentang kredo, hadis, dan fijerinya, serta siaran dialognya, dan pendiri platform 'Talib al-Ilm' serta Sekolah Ilmu Syariah 'Shams al-Din' di internet. {cite:youtube-mshmsdin}
+## Summary
+Muhammad Bin Shams El-Din is a Syrian preacher resident in Germany, owner of a main YouTube channel carrying his lessons in creed, hadith and fiqh and his live discussion streams, and founder of the Talib al-Ilm platform and the online Shams al-Din School for Islamic Sciences. {cite:youtube-mshmsdin}
 
-Ensiklopedia Tokoh Kontemporer (Al-Siyar) — sebuah ensiklopedia yang ditulis oleh para pengkritiknya — menyatakan bahwa ia lahir di Gubernur Deir ez-Zor di Suriah timur pada tahun 1988 M (1408 H), dan dikatakan sekitar tahun 1989 M, dan nama lamanya adalah Muhammad Al-Suleiman. {cite:alsiyar-muhammad-bin-shams-el-din} Sebuah terjemahan yang diterbitkan di situs web Alam Al-Najah menyatakan bahwa asal-usulnya berasal dari Pulau Efrat di timur laut Suriah, bahwa ia berasal dari suku Baqara, memiliki gelar sarjana Syariah, dan mencatat bahwa tidak ada data pasti yang dipublikasikan mengenai tanggal lahirnya. {cite:aelmalnjah-muhammad-bin-shams-el-din}
+Al-Siyar, an encyclopedia of contemporary figures written by his critics, records that he was born in Deir ez-Zor province in eastern Syria in 1988 (1408 AH) — 'it is also said, about 1989' — and that his former name was Muhammad al-Sulayman. {cite:alsiyar-muhammad-bin-shams-el-din} A biography published by Aelm Al-Najah gives his origin as the Euphrates Jazira in north-eastern Syria, his tribe as al-Baggara, and a bachelor's degree in Sharia, and notes that no precise published data exists on his birth date. {cite:aelmalnjah-muhammad-bin-shams-el-din}
 
 ## Career
-Muhammad ibn Shams al-Din terutama dikenal dari layarnya: saluran YouTube utamanya menyiarkan pelajaran dan siaran langsungnya di mana ia membahas isu-isu kepercayaan, yurisprudensi, dan hadits serta menanggapi lawan-lawannya. Beberapa pelajaran rekaman yang ia tampilkan telah melebihi dua juta penayangan. {cite:youtube-mshmsdin}
+He is known essentially from his screen: his main YouTube channel publishes his lessons and live streams, in which he discusses questions of creed, fiqh and hadith and answers opponents, and some of his recorded lessons have passed two million views. {cite:youtube-mshmsdin}
 
-Selain saluran utama, mereka mengelola saluran untuk tanggapan ilmiah, klip singkat, audio, dan saluran 'Kashf al-Talbees'. Situs resminya (mshmsdin.com) mengumpulkan tautan ke akun resminya, termasuk saluran Telegram, platform 'Talib al-Ilm', dan Sekolah Ilmu Syariah 'Shams al-Din'. {cite:youtube-mshmsdin}
+Alongside the main channel he runs channels for scholarly responses, short clips and audio, and a channel called Kashf al-Talbis; his official website (mshmsdin.com) collects his official account links, among them his Telegram channels, the Talib al-Ilm platform and the Shams al-Din School for Islamic Sciences. {cite:youtube-mshmsdin}
 
-## Karya
-Karya-karya yang diterbitkannya berpusat pada pendidikan digital: serangkaian pelajaran tentang kredo, hadis, dan fijeri, termasuk seri yang mengajarkan prinsip-prinsip Islam dari awal, seri tentang sejarah sekte, dan seri tentang "Kepribadian," dengan siaran debat dan dialog dengan lawan dari berbagai sekte dan orientasi. {cite:youtube-mshmsdin}
+## Works
+His published work is digital teaching: lesson series in creed, hadith and fiqh, among them a series teaching the principles of Islam from the beginning, a 'History of the Sects' series and a 'Personalities' series, and live debates and dialogues with opponents of several schools and persuasions. {cite:youtube-mshmsdin}
 
-## Posisi dan Kritik
-Bagian ini sebaiknya dibaca sebagai presentasi tentang apa yang disampaikan sumber-sumber, bukan sebagai penilaian dari museum.
+## Positions and criticism
+This section sets out what the sources report; it is not a verdict by the museum.
 
-Ia menggambarkan dirinya dengan menggambarkan salurannya sebagai "seorang Muslim yang mengikuti jejak Ahl al-Athar yang tidak tergabung dalam sekte atau kelompok manapun," yang merupakan presentasi dirinya. {cite:youtube-mshmsdin} Biografi yang diterbitkan di Alam Al-Najah menyatakan bahwa sekolahnya adalah 'Ahl al-Sunnah wa al-Jama'ah,' yang merupakan deskripsi afiliasi umum daripada nama sekolah hukum. {cite:aelmalnjah-muhammad-bin-shams-el-din} Sebaliknya, Ensiklopedia Biografi mengklasifikasikannya dalam apa yang disebut 'Pandai Besi Baru' dan menuduhnya mengarahkan panahnya ke imam-imam besar yang berwarisan dengan inovasi dan takfir; ini adalah klasifikasi dan tuduhan dari lawan-lawannya yang disampaikan ensiklopedia sebagai posisinya, bukan sebagai fakta yang disepakati. {cite:alsiyar-muhammad-bin-shams-el-din} Untuk variasi ini, tidak ada doktrin khusus yang tercatat dalam data museum.
+In his channel description he presents himself as 'a Muslim on the way of Ahl al-Athar, belonging to no sect or group' — his own self-presentation. {cite:youtube-mshmsdin} The Aelm Al-Najah biography gives his madhhab as 'Ahl al-Sunna wa'l-Jama'a', a generic affiliation label, not the name of a school of law. {cite:aelmalnjah-muhammad-bin-shams-el-din} Against this, Al-Siyar files him under what it calls 'al-Haddadiyya al-jadida' (the neo-Haddadiyya) and accuses him of directing his attacks at major imams of the tradition, declaring them innovators and unbelievers; that classification and accusation are its authors' position, reported as such, not an agreed fact. {cite:alsiyar-muhammad-bin-shams-el-din} Because the sources diverge in this way, no school is recorded for him in the museum's data.
 
-## Referensi
-- Saluran YouTube utamanya (@MShmsDin) dan halaman tautan resminya; terjemahannya di Ensiklopedia Tokoh Kontemporer (alsiyar.com), yang merupakan sumber saingan yang dibaca demikian; serta terjemahannya di situs web Alam Al-Najah.
-- Sumber didefinisikan dalam `data/source/`.
+## References
+- His main YouTube channel (@MShmsDin) and his official links page; his biography in the Al-Siyar encyclopedia (alsiyar.com), an opponents' source read as such; and his biography on the Aelm Al-Najah site.
+- Sources are defined in `data/source/`.

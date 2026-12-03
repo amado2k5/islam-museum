@@ -2,15 +2,14 @@
 id: person/khan-bahadur-khan-rohilla
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khan-bahadur-khan-rohilla.md}
+translators: []
 ---
 # Khan Bahadur Khan Rohilla
 
 ## Summary
-Khan Bahadur Khan Rohilla (1823 – 24 Februari 1860) adalah seorang pemimpin Roheli dari Bareilly dan cucu Hafiz Rahma Khan, wakil Kerajaan Rohilli India dari tahun 1749 hingga 1774. Selama Revolusi India tahun 1857, ia membentuk pemerintahan di Bareilly. Ketika Inggris merebut Bareilly, ia melarikan diri ke Nepal, di mana tentara Nepal menangkapnya dan menyerahkannya kepada Inggris; ia diadili, dijatuhi hukuman mati, dan digantung di Kotwali, Bareilly pada 24 Februari 1860. {cite:wikipedia-khan-bahadur-khan-rohilla-en} {cite:wikipedia-khan-bahadur-khan-rohilla-ur} {cite:wikidata-khan-bahadur-khan-rohilla}
+Khan Bahadur Khan Rohilla (1823 – 24 February 1860) was a Rohilla leader of Bareilly and a grandson of Hafiz Rahmat Khan, the regent of the Kingdom of Rohilkhand from 1749 to 1774. During the Indian Rebellion of 1857 he formed a government in Bareilly. When Bareilly was captured by the British he escaped to Nepal, where the Nepalese army captured him and turned him over to the British; he was tried, sentenced to death, and hanged at the Kotwali police station in Bareilly on 24 February 1860. {cite:wikipedia-khan-bahadur-khan-rohilla-en} {cite:wikipedia-khan-bahadur-khan-rohilla-ur} {cite:wikidata-khan-bahadur-khan-rohilla}
 
-Deskripsi singkat dalam artikel bahasa Inggris keliru menyebutnya "Deputi Kerajaan Rohil India dari 1749 hingga 1774": wakil tersebut milik kakeknya Hafiz Rahma Khan, seperti yang ditunjukkan oleh teks artikel itu sendiri. Ada catatan tentang kakeknya di museum ini, tetapi hubungan kekerabatan tersebut disebutkan di sini dalam prosa karena catatan hubungan museum tidak mencakup hubungan leluhur apapun. Tidak ada artikel Arab tentang dirinya di Wikipedia; teks Arab ini ditulis di museum berdasarkan artikel bahasa Inggris dan Urdu. {cite:wikipedia-khan-bahadur-khan-rohilla-en}
+The English article's short description mislabels him "Regent of the Kingdom of Rohilkhand from 1749 to 1774": that regency belongs to his grandfather Hafiz Rahmat Khan, as the article's own text makes clear. His grandfather's record exists in this museum, but the relation is recorded here in prose, since the museum's predicate registry has no grandparent relation. {cite:wikipedia-khan-bahadur-khan-rohilla-en}
 
-## sekte
-Museum ini mencatat doktrinnya: Anonim. Kedua artikel yang dibaca tidak menyebutkan apa pun tentang agamanya, juga tidak memiliki nilai agama sama sekali. Asal-usulnya adalah Ruhaili dan kepemimpinannya atas pemerintahan revolusioner Bareilly dalam konteks, tidak ada kesaksian afiliasi pribadi atau sekte, dan tidak ada sekte yang tercatat. {cite:wikipedia-khan-bahadur-khan-rohilla-en} {cite:wikipedia-khan-bahadur-khan-rohilla-ur} {cite:wikidata-khan-bahadur-khan-rohilla}
+## Faith
+His faith is recorded in this museum as unknown. Neither article read makes any statement about his religion, and his Wikidata item carries no religion value at all. His Rohilla descent and his leadership of the Bareilly rebel government are context, not an attestation of a personal affiliation or school, and no school is recorded. {cite:wikipedia-khan-bahadur-khan-rohilla-en} {cite:wikipedia-khan-bahadur-khan-rohilla-ur} {cite:wikidata-khan-bahadur-khan-rohilla}

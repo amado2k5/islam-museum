@@ -2,17 +2,16 @@
 id: person/chaghatay-ibn-genghis
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/chaghatay-ibn-genghis.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Shaghtai ibn Genghis Khan, yang oleh Ibn Khaldun disebut "Kadai" di antara mereka, putra [[person/genghis-khan|Genghis Khan]] dan saudara laki-laki [[person/jochi-ibn-genghis|Gucci]]. {cite:tarikh-ibn-khaldun-ibar p.1536}
+Chaghatay ibn Genghis Khan, whom Ibn Khaldun calls "Kadai" among them, son of [[person/genghis-khan|Genghis Khan]] and brother of [[person/jochi-ibn-genghis|Jochi]]. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
-## Bagiannya dalam kerajaan-kerajaan
-Ayahnya mempercayakan kepadanya tanah antara wilayah Uyghur, Samarkand, Bukhara, dan Nuqra selatan. {cite:tarikh-ibn-khaldun-ibar p.1536}
+## His share of the kingdoms
+His father assigned him the lands between the Uyghur country, Samarqand, Bukhara and Transoxiana. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
-## Setelah kematiannya
-Ibn Khaldun menceritakan bahwa ia meninggal tanpa menyelesaikan hubungannya, sehingga Mengu Timur menunjuk putra-putranya ke seberang sungai, mengeksekusi warisan Genghis Khan dari ayah mereka. Kerajaan tetap berada di tangan keturunannya di Samarkand dan wilayahnya. {cite:tarikh-ibn-khaldun-ibar p.1536}
+## After his death
+Ibn Khaldun relates that he died without his affair being settled, so Mengu-Timur appointed his sons over Transoxiana, in fulfilment of Genghis Khan's bequest to their father. The kingdom remained in his descendants in Samarqand and its districts. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
 ## Notes
-- Data tersebut tidak mencatat tahun kelahiran dan kematiannya, sehingga memerlukan sumber tambahan.
+- The data do not record his years of birth and death, which need an additional source.

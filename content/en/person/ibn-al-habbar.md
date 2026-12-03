@@ -2,13 +2,12 @@
 id: person/ibn-al-habbar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-habbar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Yahya ibn Abd al-Malik al-Ghafiqi, Abu al-Hasan, dikenal sebagai Ibn al-Hibr, seorang Andalusia dari Murcia dan delegasi bersama komunitas. Ibn Khaldun menyebutkan dalam Al-'Abr bahwa ia mahir menulis. Ia naik dari pelayanan Ibn Abi al-Husayn hingga menjadi gubernur Diwan, kemudian menjadi ulama al-Wathiq. {cite:tarikh-ibn-khaldun-ibar}
+## Overview
+Yahya ibn Abd al-Malik al-Ghafiqi, Abu al-Hasan, known as Ibn al-Habbar, an Andalusian from the districts of Murcia who came over with the community of exiles. Ibn Khaldun in *al-Ibar* says that he wrote well. He rose from service to Ibn Abi al-Husayn to the office of the diwan, and then to writing the mark of al-Wathiq. {cite:tarikh-ibn-khaldun-ibar}
 
-Ibn Khaldun mengatakan bahwa ia tiran terhadap negara dan otoritas, dan bahwa Ibn Abi al-Husayn meninggal sebagai hukuman pada Dhu al-Hijjah 676 H, serta mengambil sekitar enam ratus ribu dinar dari harta bensnya. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun says that he took control of the state and the rule, that Ibn Abi al-Husayn died in agony in Dhu al-Hijja 676 AH, and that about six hundred thousand dinars were dug up from beneath his house. {cite:tarikh-ibn-khaldun-ibar}
 
-Ia dibunuh oleh para mullah pada tanggal pertama Dhu al-Qi'dah tahun 677 H di kediamannya dekat Bab al-Sultan, menurut catatan yang sama. Tanggal Gregorian (1279 M) dikonversi melalui perhitungan dan tidak secara eksplisit disebutkan dalam sumber. {cite:tarikh-ibn-khaldun-ibar}
+According to the same account, the notables killed him on the first of Dhu al-Qa'da 677 AH, in his seat at the sultan's gate. The Gregorian equivalent (1279 CE) is calculated and is not stated in the source. {cite:tarikh-ibn-khaldun-ibar}

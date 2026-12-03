@@ -2,13 +2,12 @@
 id: event/badr-qaratikin-qarmasin-377
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/badr-qaratikin-qarmasin-377.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pertempuran ini, yang terjadi pada tahun 377 H, disebutkan dalam "Sejarah Ibn Khaldun" (Al-Ibar). Ketika Musharraf al-Dawla menetap di Baghdad, komandannya Karatkin al-Jahshiyari mengendalikan negaranya, yang sangat membebani dirinya, sehingga ia melengkapi Dawla dengan pasukan untuk melawan Badr ibn Hasnawiya al-Kurdi. {cite:tarikh-ibn-khaldun-ibar}
+This battle of 377 AH is recorded in "Tarikh Ibn Khaldun" (al-Ibar). When Musharrif al-Dawla was settled in Baghdad, his commander Qaratikin al-Jahshiyari controlled his state, and this weighed on him, so he equipped him with armies to fight Badr ibn Hasanawayh the Kurd. {cite:tarikh-ibn-khaldun-ibar}
 
-## Alur Pertempuran
-Kedua pasukan bertemu di Wadi Qarmasin, mengalahkan Badr, dan bersembunyi, sementara pasukan Qaratakin menetap di tenda mereka. Kemudian Badr menyerang lagi, menangkap mereka sebelum mereka sempat mendaki, membunuh banyak dari mereka dan merebut apa yang mereka miliki. Qaratkin melarikan diri ke Jembatan Nahrawan. Setelah itu, Badr menguasai daerah pegunungan. {cite:tarikh-ibn-khaldun-ibar}
+## The course of the battle
+The two armies met in the valley of Qarmisin, Badr was routed and went into hiding, and the troops of Qaratikin settled into their tents. Then Badr charged again, catching them before they could mount, killed many of them and seized what they had. Qaratikin escaped to the bridge of al-Nahrawan. Badr afterwards took control of the districts of the Jibal. {cite:tarikh-ibn-khaldun-ibar}
 
-Satu-satunya sumber data adalah Ibn Khaldun, tanpa nomor halaman. Sumber tambahan diperlukan.
+The only source in the data is Ibn Khaldun, without a page number. It needs an additional source.

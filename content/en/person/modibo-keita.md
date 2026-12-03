@@ -2,30 +2,29 @@
 id: person/modibo-keita
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/modibo-keita.md}
+translators: []
 ---
 
-# Modibo Keita
+# Modibo Keïta
 
-Modibo Keita (4 Juni 1915 – 16 Mei 1977) adalah seorang politikus Mali dari Bamako yang memimpin Mali menuju kemerdekaan dan menjadi presiden pertamanya dari tahun 1960 hingga 1968. {cite:wikipedia-modibo-keita-en} {cite:wikidata-modibo-keita}
+Modibo Keïta (4 June 1915 – 16 May 1977) was a Malian politician from Bamako who led Mali to independence and served as its first president from 1960 to 1968. {cite:wikipedia-modibo-keita-en} {cite:wikidata-modibo-keita}
 
-## Kehidupan Awal dan Pendidikan
+## Early life and teaching
 
-Keita lahir dan besar di Bamako, ibu kota Sudan Prancis pada waktu itu, dan memulai karier mengajarnya pada tahun 1936 di bawah pemerintahan kolonial Prancis. {cite:wikipedia-modibo-keita-en} Artikel berbahasa Inggris menyatakan bahwa keluarganya adalah Muslim Mali yang mengklaim garis keturunan langsung Keita, pendiri Kekaisaran Mali abad pertengahan — klaim tentang keluarganya yang menjaga catatan tetap berbeda dari kesaksian tentang pria itu sendiri. {cite:wikipedia-modibo-keita-en} Artikel berbahasa Arab mengatakan hal yang sama tentang keluarganya. {cite:wikipedia-modibo-keita-ar}
+Keïta was born and raised in Bamako, then the capital of French Sudan, and began a career as a teacher in 1936 under French colonial rule. {cite:wikipedia-modibo-keita-en} The English article records that his family were Malian Muslims who claimed direct descent from the Keita dynasty, the founders of the medieval Mali Empire — a statement about his family, which the record keeps distinct from any attestation about the man himself. {cite:wikipedia-modibo-keita-en} The Arabic article says the same of his family. {cite:wikipedia-modibo-keita-ar}
 
-## Memasuki dunia politik
+## Entering politics
 
-Pada tahun 1945, Keita berpartisipasi dalam pendirian Sudanese Union bersama Mamadou Konate, dan tahun berikutnya, serikat tersebut bergabung dengan African Democratic Rally untuk menjadi Sudanese Union-African Democratic Rally. {cite:wikipedia-modibo-keita-en} Kehadiran politiknya berkembang pada tahun 1950-an hingga ia menjadi Perdana Menteri Uni Mali pada tahun 1959, persatuan singkat antara Mali dan Senegal. {cite:wikipedia-modibo-keita-en}
+In 1945 Keïta co-founded the Sudanese Union with Mamadou Konaté, which the following year joined the African Democratic Rally to form the US-RDA. {cite:wikipedia-modibo-keita-en} His political prominence grew through the 1950s, and in 1959 he became prime minister of the Mali Federation, the short-lived federation of Mali and Senegal. {cite:wikipedia-modibo-keita-en}
 
-## Kepala Keuangan
+## President of Mali
 
-Ketika persatuan runtuh pada tahun 1960 dan Mali menjadi negara merdeka, Keita menjadi presiden pertama negara baru tersebut. {cite:wikipedia-modibo-keita-en} Ia menjadikan partainya satu-satunya partai resmi dan menerapkan kebijakan sosialis berdasarkan nasionalisasi luas, sebuah sosialisme Afrika yang artikel tersebut gambarkan sebagai menggabungkan gagasan kiri dan tradisi politik nasional serta Islam — sebuah program politik, bukan afiliasi pribadi. {cite:wikipedia-modibo-keita-en} Dalam kebijakan luar negeri, ia mendukung Gerakan Non-Blok dan memainkan peran penting dalam penyusunan piagam Organisasi Persatuan Afrika, merundingkan Perjanjian Bamako tahun 1963 yang mengakhiri Perang Pasir antara Maroko dan Aljazair, seperti yang juga diceritakan dalam artikel berbahasa Arab. {cite:wikipedia-modibo-keita-en} {cite:wikipedia-modibo-keita-ar}
+When the federation collapsed in 1960 and Mali became an independent state, Keïta became the new country's inaugural president. {cite:wikipedia-modibo-keita-en} He established the US-RDA as the only official party and implemented socialist policies based on extensive nationalisation, an African socialism whose synthesis the article describes as drawing on leftist ideas, national traditions and Islamism. {cite:wikipedia-modibo-keita-en} In foreign affairs he supported the Non-Aligned Movement, played an important role in drafting the charter of the Organisation of African Unity, and negotiated the 1963 Bamako Accords that ended the Sand War between Morocco and Algeria, which the Arabic article also recounts. {cite:wikipedia-modibo-keita-en} {cite:wikipedia-modibo-keita-ar}
 
-## Penggulingan dan kematian
+## Overthrow and death
 
-Pada akhir 1960-an, ketidakpuasan atas kemunduran ekonomi dan penindasan meningkat, dan ia digulingkan oleh Moussa Traoré dalam kudeta 19 November 1968. {cite:wikipedia-modibo-keita-en} Traoré mengirimnya ke penjara, di mana ia meninggal di penjara pada 16 Mei 1977, dan infobox artikel berbahasa Inggris menyebutkan tempat kematian Bamako. {cite:wikipedia-modibo-keita-en} {cite:wikidata-modibo-keita}
+Dissatisfaction with economic decline and repression grew in the late 1960s, and on 19 November 1968 Moussa Traoré overthrew him in a coup d'état. {cite:wikipedia-modibo-keita-en} Traoré sent him to prison, where he died, still a prisoner, on 16 May 1977; the article's infobox gives the place as Bamako. {cite:wikipedia-modibo-keita-en} {cite:wikidata-modibo-keita}
 
-## Referensi
+## Sources
 
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- The defined source entities cited above, recorded in `data/source/`.

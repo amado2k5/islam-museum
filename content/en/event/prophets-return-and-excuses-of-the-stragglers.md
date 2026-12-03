@@ -2,21 +2,20 @@
 id: event/prophets-return-and-excuses-of-the-stragglers
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/prophets-return-and-excuses-of-the-stragglers.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Para pengikut Nabi datang setelah kepulangannya untuk bersumpah dan meminta maaf, sehingga ia menerima status publik mereka dan mempercayakan rahasia mereka kepada Allah, menurut kisah Ka'b ibn Malik menurut Ibn Ishaq. {cite:ibn-hisham-saqqa 4/175, 177}
+## Summary
+Those who stayed behind came to the Prophet after his return, swearing oaths and excusing themselves; he accepted their outward show and left their innermost thoughts to God — per Ka'b ibn Malik's account in Ibn Ishaq. {cite:ibn-hisham-saqqa 4/175, 177}
 
-## The Novel
-Ka'b bersabda: Nabi akan bangun di Madinah pada pagi hari, dan ketika kembali dari perjalanan, dia akan memulai di masjid, berdoa dua rak'ah di sana, lalu duduk bersama orang-orang. Kemudian mereka yang tinggal datang kepadanya dan mulai bersumpah serta meminta maaf. Ada sekitar delapan puluh orang, dan dia menerima sumpah dan sumpah publik mereka, memohon ampun, dan mempercayakan rahasia mereka kepada Allah. {cite:ibn-hisham-saqqa 4/177}
+## The account
+Ka'b said: the Prophet entered Medina in the morning; his custom when arriving from a journey was to begin at the mosque, praying two rak'as, then sit for the people. Those who had stayed behind came swearing oaths and excusing themselves — eighty-odd men — and he accepted their outward words and oaths, asked forgiveness for them and left their inner selves to God. {cite:ibn-hisham-saqqa 4/177}
 
-## Penyusunan menurut Ibn Ishaq
-Ibn Ishaq menyatakan dalam teks bahwa mereka adalah sekelompok munafik yang datang kepadanya, mengucapkan sumpah, dan meminta maaf, "maka Rasul Allah mengampuni mereka." {cite:ibn-hisham-saqqa 4/175}
+## Ibn Ishaq's phrasing
+In the main text Ibn Ishaq describes these as a band of hypocrites who came, swore and made excuses — "and the Messenger of God forgave them". {cite:ibn-hisham-saqqa 4/175}
 
-## Ayat
-Ibn Ishaq mengakhiri dengan riwayat Ka'b dua ayat dari Surah At-Tawbah tentang mereka yang menyangkal dan membela diri: [[passage/quran-9-95|Pertobatan 95]] و [[passage/quran-9-96|Pertobatan 96]], menurut Kaab. {cite:ibn-hisham-saqqa 4/181}
+## The verses
+At the end of Ka'b's account Ibn Ishaq conveys two verses of Sura al-Tawba on those who lied and excused themselves: [[passage/quran-9-95|al-Tawba 95]] and [[passage/quran-9-96|al-Tawba 96]], as Ka'b mentioned. {cite:ibn-hisham-saqqa 4/181}
 
 ## Source notes and markers of doubt
-- "About Eighty Men": angkanya berasal dari kata-kata Ka'b, bukan dari Ibn Ishaq (hlm. 177).
-- Menggambarkan para pembela sebagai kemunafikan dalam ungkapan narator bukanlah penilaian museum.
+- "Eighty-odd men": the number is Ka'b's words, not Ibn Ishaq's (p. 177).
+- Describing the excusers as hypocrites is the narrator's phrasing, not the museum's judgement.

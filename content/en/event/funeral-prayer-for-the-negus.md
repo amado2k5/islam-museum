@@ -2,15 +2,14 @@
 id: event/funeral-prayer-for-the-negus
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/funeral-prayer-for-the-negus.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-[[person/negus-of-aksum|Negus Ashama]], Raja Abyssinia, wafat pada tahun 9 H, dan Nabi memimpin doa untuk mereka yang tidak hadir. {cite:mubarakpuri-raheeq p.439}
+## Summary
+[[person/negus-of-aksum|The Negus Ashama]], king of Abyssinia, died in 9 AH, and the Prophet offered the prayer for the absent over him. {cite:mubarakpuri-raheeq p.439}
 
-## Doa untuk yang Absen
-Orang Nagus telah melindungi para migran pertama ke Abyssinia, memperlakukan mereka dengan baik, dan melindungi mereka dari delegasi Quraisy. Ia menjadi Muslim melalui Ja'far dan para sahabatnya. Ketika kabar kematiannya sampai kepada Nabi, ia pergi bersama umat dan berdoa agar Nabi diutus untuk yang tidak hadir, sebagai kehormatan baginya. {cite:mubarakpuri-raheeq p.439}
+## The prayer for the absent
+The Negus had sheltered the first emigrants to Abyssinia, treated them well and protected them from the delegations of Quraysh. He became a Muslim at the hands of Ja'far and his companions. When the news of his death reached the Prophet, he went out with the people and prayed over him the prayer for the absent, as an honour to him. {cite:mubarakpuri-raheeq p.439}
 
 ## For young visitors
-Raja Abyssinia, yang dalam riwayat digambarkan sebagai adil, wafat dan melindungi Muslim awal di tanahnya. Nabi dari Madinah berdoa khusus untuk mereka yang meninggal jauh dari mereka.
+The king of Abyssinia, whom the accounts describe as just, who protected the early Muslims in his land, died. The Prophet prayed over him from Medina a special prayer for one who dies far away from them.

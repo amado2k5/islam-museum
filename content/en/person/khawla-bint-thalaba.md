@@ -2,34 +2,33 @@
 id: person/khawla-bint-thalaba
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khawla-bint-thalaba.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-[[person/khawla-bint-thalaba|Khawla bint Tha'laba]] Seorang teman dari Ansar, istri [[person/aws-ibn-al-samit|Aws bin Al-Samit]], dan penulis insiden di mana bait-bait pertama dari [[passage/quran-58-1|Surah Al-Mujadila]] {cite:nisa-hawl-alrasul ص304}، {cite:usd-al-ghaba ص1508-1509}.
+## Overview
+[[person/khawla-bint-thalaba|Khawla bint Thalaba]], a Companion from the Ansar, wife of [[person/aws-ibn-al-samit|Aws ibn al-Samit]], and the woman in whose case the first verses of [[passage/quran-58-1|Surat al-Mujadila]] were revealed. {cite:nisa-hawl-alrasul p.304}, {cite:usd-al-ghaba p.1508-1509}.
 
-## Pernikahan dan Islam
-Dia menikah dengan Aws ibn al-Samit, salah satu sepupunya, dan mereka hidup dalam kondisi terbaik untuk sementara waktu. Kemudian Aws dan Khawla memeluk Islam bersama, dan Khawla dipahami dengan baik serta sering mengunjungi rumah Aisha {cite:nisa-hawl-alrasul ص305}.
+## Marriage and Islam
+Aws ibn al-Samit married her; he was one of her paternal cousins, and the two lived for a time in the best of conditions. Then Aws and Khawla became Muslims together. Khawla was of good understanding, and she used to visit the house of Aisha. {cite:nisa-hawl-alrasul p.305}
 
-## Al-Zihar dan keluhannya
-Suatu hari, Aws menjadi sangat marah, sehingga mereka bertengkar, dan dia berkata kepadanya: "Kamu seperti punggung ibuku kepadaku," sebuah ungkapan yang pada era pra-Islam berarti perceraian. Kemudian mereka semua menyesalinya, dan Aws berkata: "Kebenaran ada padamu, Khawla. Aku hanya melihatmu sebagai sesuatu yang dilarang bagiku." Dia menjawab bahwa dia tidak menyebutkan perceraian dan memintanya untuk bertanya kepada Nabi, tetapi dia malu untuk bertanya langsung, jadi dia pergi kepada Nabi {cite:nisa-hawl-alrasul ص306}، {cite:nisa-hawl-alrasul ص307}.
+## The zihar and her complaint
+Aws once grew very angry, and they quarrelled, and he said to her: "You are to me like the back of my mother", a phrase which in the pre-Islamic period meant divorce. Then they both regretted it, and Aws said: "The right is with you, Khawla; I see only that you have become forbidden to me." She answered that he had not spoken of divorce, and asked him to put the question to the Prophet. He was too shy to ask him himself, so she went to the Prophet. {cite:nisa-hawl-alrasul p.306}, {cite:nisa-hawl-alrasul p.307}
 
-Khawla pergi kepada Nabi dan mengeluh tentang kondisinya dan kondisinya, mengatakan bahwa ia hanya menginginkan kebaikan, sehingga wahyu penghakiman pun turun {cite:nisa-hawl-alrasul ص308}. Ibn al-Athir menceritakan kisah yang sama dari Yusuf ibn Abdullah ibn Salam, di mana Khawla mengatakan bahwa ayat-ayat tentang dirinya dan suaminya telah diwahyukan, dan bahwa dia menolak ketika dia ingin mendekatkannya. Nabi berkata kepadanya: "Wahai Khuwaila, sepupumu sudah tua, maka takulah Allah tentang dia." {cite:usd-al-ghaba ص1508}.
+Khawla went to the Prophet and complained of his state and hers, saying that she sought only good, and the revelation came down with the ruling. {cite:nisa-hawl-alrasul p.308} Ibn al-Athir relates the same report from Yusuf ibn Abdallah ibn Salam, in which Khawla says that the verses were revealed about her and her husband, that she refused him when he wanted to approach her, and that the Prophet said to her: "O Khuwayla, your cousin is an old man, so fear God regarding him." {cite:usd-al-ghaba p.1508}
 
-## Penebusan
-Ibn al-Athir menyebutkan bahwa Nabi memerintahkan Awsa untuk membebaskan seorang budak; jika tidak menemukannya, ia harus berpuasa selama dua bulan berturut-turut. Jika tidak bisa, ia harus memberi makan enam puluh orang miskin. Khawla berkata ia tidak menemukan apa pun untuk dibebaskan dan bahwa ia adalah orang tua yang tidak bisa berpuasa. Nabi berkata ia akan membantunya dengan sepotong kurma, dan Nabi berkata akan membantunya dengan darah lain. Nabi mengatakan bahwa Awsa telah berbuat baik dan memerintahkan Khawla untuk memberinya sedekah atas namanya {cite:usd-al-ghaba ص1508}.
+## Expiation
+Ibn al-Athir relates that the Prophet commanded Aws to free a slave; if he could not find one, to fast two consecutive months; and if he could not, to feed sixty poor people. Khawla said that he could not find anything to free and that he was an old man who could not fast. The Prophet said that he would help him with a basket of dates. She said she would help him with another basket, and he said she had done well, and ordered her to give it in charity on his behalf. {cite:usd-al-ghaba p.1508}
 
-## Sebuah cerita bersama Omar
-Ibn al-Athir menceritakan bahwa Umar ibn al-Khattab melewati seorang wanita tua dan terus berbicara dengannya, dan seorang pria memberitahunya bahwa orang-orang telah dipenjara karena wanita tua itu. Umar menjawab, 'Dialah yang keluhannya didengar Tuhan dari atas tujuh langit, dan dia adalah Khawlah bint Tha'labah, dan jika dia berdiri sampai malam, dia tidak akan meninggalkannya kecuali untuk salat {cite:usd-al-ghaba ص1509}.
+## A story with Umar
+Ibn al-Athir relates that Umar ibn al-Khattab passed an old woman and began talking with her, and she talked with him. A man said to him that he had held the people back on account of this old woman. Umar said: "She is the one whose complaint God heard from above the seven heavens; it is Khawla bint Thalaba, and if she had stood until night, I would not have left her except for prayer." {cite:usd-al-ghaba p.1509}
 
-## Catatan untuk Peneliti
-- Buku 'Women About the Prophet' digunakan di sini untuk peristiwa dan referensi, dan tidak diubah kata-katanya.
-- Apa yang disebutkan dalam narasi tentang Aisha pada saat wahyu diambil dari Kitab dan belum dibantah oleh kedua Sahih.
-- Tanggal lahir dan kematiannya tidak disebutkan dalam halaman yang dibaca.
-- Ada perbedaan pendapat mengenai garis keturunannya: Ibn al-Athir menyebutkan bahwa dia adalah Khawlah bint Tha'labah ibn Malik ibn Tha'laba ibn Asram ibn Fihr ibn Tha'labah ibn Ghanam ibn Awf; di tempat lain, dia menyebutkan garis keturunan yang terkait dengan Banu Malik ibn al-Dakhsham, dan sebuah buku tentang wanita tentang Nabi melaporkan bahwa dia berasal dari Banu Amr ibn Awf. Kami tidak mempertimbangkan antara riwayat di sini.
-- Namanya juga dikatakan 'Khuwailah,' 'Jamila,' dan 'Khawlah bint Dulayj.' Ibn al-Athir mengatakan yang pertama lebih otentik dan dua yang terakhir belum ditetapkan.
-- Beberapa cerita mengaitkan kisah Zihar dengan 'Khawla bint al-Samit,' dan Ibn al-Athir juga menggambarkannya sebagai peristiwa yang sama; kita belum menyelesaikan hal ini di sini.
+## Notes for researchers
+- The book *Nisa' Hawl al-Rasul* is used here for events and references, and has not been rewritten.
+- What the report says about Aisha at the time of the revelation is taken from the book, and has not yet been checked against the two Sahihs.
+- Her date of birth and death are not given in the pages read.
+- Her lineage is disputed: Ibn al-Athir gives one lineage, Thalaba ibn Malik ibn Thalaba ibn Asram ibn Fahr ibn Thalaba ibn Ghanm ibn Awf; elsewhere he gives a lineage linked to the Banu Malik ibn al-Dakhshum; and *Nisa' Hawl al-Rasul* says she was of the Banu Amr ibn Awf. We have not chosen between the reports here.
+- Other names given for her are "Khuwayla", "Jamila" and "Khawla daughter of Dulayj"; Ibn al-Athir says the first is the most correct and that the last two are not established.
+- Some reports attribute the account of the zihar to "Khawla daughter of al-Samit", and Ibn al-Athir takes her to be the same woman; we have not settled that here.
 
-## Khawla dalam pelajaran Sheikh Omar Abdul Kafi (Episode Satu)
-Sang Sheikh menceritakan kisah seorang wanita yang mengeluh kepada suaminya kepada Nabi, sehingga Al-Qur'an diwahyukan dalam Surah Al-Mujadila, yang mengatakan bahwa Allah mendengar apa yang tidak didengar Nabi, dan bahwa wanita itu biasa berbicara kepada Nabi dari depan pintu (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:55:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:56:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:57:00} [[passage/quran-58-1|Surah Al-Mujadila, di mana putusan diungkapkan.]]
+## Khawla in Sheikh Omar Abdelkafy's lessons (episode 1)
+The Sheikh tells of the woman who complained to the Prophet about her husband, and says that the surah named after pleading was revealed; he says God heard what the Prophet did not hear, and that the woman spoke to the Prophet from the threshold (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:55:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:56:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:57:00} [[passage/quran-58-1|the surah of the Pleading (Al-Mujadila), in which the ruling was revealed]]

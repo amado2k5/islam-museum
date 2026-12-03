@@ -2,11 +2,10 @@
 id: event/ibn-al-nafis-studies-dakhwar-628
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-al-nafis-studies-dakhwar-628.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Ibn al-Nafis belajar kedokteran di bawah bimbingan Sheikh Muhib al-Din al-Dakhwar, sheikh kedokteran di Damaskus, dan unggul dalam keahlian dan pengobatan {cite:tarikh-islam-dhahabi s.a. 687 p. 312}; Al-Dakhur meninggal pada tahun 628/1230, sehingga masa pelatihan kejuruan terjadi sebelum tahun itu {cite:encyclopaedia-of-islam-2 vol. 3 p. 897} {cite:shadharat-dhahab p. 127-128}.
+## Summary
+Ibn al-Nafis studied medicine under shaykh Muhadhdhib al-Din al-Dakhwar, Damascus's shaykh of medicine, and excelled in the craft and in treatment {cite:tarikh-islam-dhahabi s.a. 687 p. 312}; al-Dakhwar died in 628/1230, so the apprenticeship predates that year {cite:encyclopaedia-of-islam-2 vol. 3 p. 897} {cite:shadharat-dhahab p. 127-128}.
 
-## Novel Para Pencipta
-Tariq Al-Suwaidan menceritakan bahwa demam yang ditangani dokter dengan buruk menyerangnya pada tahun 629 AH pada usia dua puluh dua tahun, yang membuatnya berbalik melawan para dokter dan menekuni dunia kedokteran. Ayahnya menolak, lalu mendaftarkannya di Rumah Sakit Nuri di Damaskus, di mana ia belajar di bawah pengawasan Mohib al-Din Abd al-Rahim dan Imran al-Isra'ili {cite:assabile-tareq-al-suwaidan al-mubdioune/ep17 00:05:30} {cite:assabile-tareq-al-suwaidan al-mubdioune/ep17 00:07:30}.
+## The al-Mubdi'un account
+Tariq al-Suwaydan relates that a fever mishandled by physicians struck him in 629 AH at the age of twenty-two; it turned him against the doctors and set him on medicine. His father objected, then enrolled him at the Nuri hospital in Damascus, where he studied under Muhadhdhib al-Din Abd al-Rahim and Imran al-Isra'ili {cite:assabile-tareq-al-suwaidan al-mubdioune/ep17 00:05:30} {cite:assabile-tareq-al-suwaidan al-mubdioune/ep17 00:07:30}.

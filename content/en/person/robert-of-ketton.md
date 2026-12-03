@@ -2,18 +2,24 @@
 id: person/robert-of-ketton
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/robert-of-ketton.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/nallino-albatenii-opus-astronomicum scan pp. 43, 58–59"
+  translator_of: content/ar/person/robert-of-ketton.md
 ---
-## Ringkasan
-Robert dari Cuttons adalah seorang biarawan Inggris yang terkenal sebagai orang pertama yang meneruskan makna Al-Qur'an ke dalam bahasa Latin pada tahun 1143 M, dan ia juga bekerja di bidang astronomi Arab. Carlo Nalino menyebutnya 'Robert dari Ratini' atau 'Chester,' dan disebutkan bahwa ia berasal dari Inggris, hidup pada tahun 1141 dan 1143 M, dan meninggal pada tahun [[place/pamplona|balon]] Di Spanyol. {cite:nallino-albatenii-opus-astronomicum p. 59}
+## Summary
+Robert of Ketton was an English monk best known as the first to render the meaning of the Qur'an into Latin, in 1143, and he also worked on Arabic astronomy. Carlo Nallino calls him "Robertus Retinensis" or "Cestrensis", and says he was English by birth, alive in 1141 and 1143, and died at [[place/pamplona|Pamplona]] in Spain. {cite:nallino-albatenii-opus-astronomicum p. 59}
 
-## Terjemahannya oleh Zeij al-Betani
-Rudolf al-Burugi menyebutkan dalam terjemahannya atas Flattening the Sphere karya Ptolemy (pada tahun 1143 atau 1144 M) bahwa terjemahan tersebut [[work/al-zij-al-sabi|Zig al-Betani]] "Sangat Menyenangkan," yang dibuat oleh penulisnya Robert, memperkaya harta bahasa Latin. {cite:nallino-albatenii-opus-astronomicum p. 58} Tidak ada yang tersisa dari terjemahan ini, jadi tidak diketahui apakah itu untuk seluruh buku atau sebagian darinya. {cite:nallino-albatenii-opus-astronomicum p. 59}
+## His translation of al-Battani's Zij
+Rudolph of Bruges, in his translation of Ptolemy's Planisphaerium (1143 or 1144), wrote that the "most fitting translation" of [[work/al-zij-al-sabi|al-Battani's Zij]] by the industry of "my Robert" had enriched the treasury of Latin. {cite:nallino-albatenii-opus-astronomicum p. 58} Nothing of this version survives, so it is not known whether it covered the whole work or a part. {cite:nallino-albatenii-opus-astronomicum p. 59}
 
-## Hukumnya pada tengah hari di London
-Robert menetapkan 'hukum tentang pergerakan benda langit di tengah hari di London' menurut tabel [[person/al-battani|al-Betani]] Nalino menyimpulkan dari ini bahwa Robert memegang seluruh kitab al-Battani beserta bab dan tabelnya. {cite:nallino-albatenii-opus-astronomicum p. 43} {cite:nallino-albatenii-opus-astronomicum p. 59}
+## His canons for the meridian of London
+Robert composed "Canons on the motions of the celestial bodies for the meridian of the city of London" from [[person/al-battani|al-Battani]]'s tables, from which Nallino infers that Robert had the whole of al-Battani's work, chapters and tables, in hand. {cite:nallino-albatenii-opus-astronomicum p. 43} {cite:nallino-albatenii-opus-astronomicum p. 59}
 
-## Catatan
-Berita tentang terjemahan Al-Qur'an atau tahun kematiannya yang tersimpan dalam catatan ini dari kartu sebelumnya belum diverifikasi di halaman; apa yang disebutkan di sini tentang jenazah diambil dari pengantar Nalino. {cite:nallino-albatenii-opus-astronomicum p. 59}
+## Note
+The report of his Qur'an translation and the death year kept in this record from an earlier card are not yet checked on the page; what is said here about astronomy comes from Nallino's preface. {cite:nallino-albatenii-opus-astronomicum p. 59}

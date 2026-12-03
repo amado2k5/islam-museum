@@ -2,29 +2,31 @@
 id: person/ma-fuxiang
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ma-fuxiang.md}
+translators: []
 ---
 
-# Ma Fuxian
+# Ma Fuxiang
 
-## Ringkasan
-Ma Fuxiang (4 Februari 1876 – 19 Agustus 1932) adalah seorang cendekiawan, jenderal, dan politisi Muslim dari Hui di Linxia di Gansu: putra Ma Qianling, adik Lama Fuluo, dan ayah dari Ma Hongkui. Ia memerintah Ningxia dari tahun 1912 hingga 1920 dan Suyuan dari tahun 1921 hingga 1925, kemudian memimpin Komite Urusan Mongol dan Tibet. Ia mendirikan Asosiasi Islam Tiongkok, mendanai sekolah dan penerbitan Islam, serta mengambil sikap terbuka menentang sistem Munhuan dan sektarianisme agama. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh} {cite:wikipedia-ma-fuxiang-ur}
+## Summary
+Ma Fuxiang (4 February 1876 – 19 August 1932) was a Hui Muslim scholar, general and politician from Linxia in Gansu: a son of Ma Qianling, the younger brother of Ma Fulu and the father of Ma Hongkui. He governed Ningxia from 1912 to 1920 and Suiyuan from 1921 to 1925, and later chaired the Mongolian and Tibetan Affairs Commission. He founded the China Islamic Association, financed Muslim schools and publishing, and took a public stance against the menhuan system and religious sectarianism. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh} {cite:wikipedia-ma-fuxiang-ur}
 
-Tidak ada artikel berbahasa Arab tentang hal ini, meskipun ada artikel dalam bahasa Urdu; halaman ini didasarkan pada artikel dalam bahasa Inggris, Cina, dan Urdu seperti yang tercantum dalam sumbernya. Artikel dalam bahasa Urdu adalah terjemahan dari bahasa Inggris dan memiliki satu keluarga sumber.
+There is an Urdu article on him but no Arabic one; this page rests on the English, Chinese and Urdu articles, as stated in its sources. The Urdu article is a translation of the English and is one source family with it.
 
-## Masa Kecil dan Keluarganya
-Ia lahir di Linxia (Hezhou) pada 4 Februari 1876, tanggal yang disepakati oleh artikel Inggris, Cina, dan Wikidata. Ia mempelajari Al-Qur'an sejak kecil — kata bahasa Tionghoa: di masjid — dan naik di dunia militer yang dibangun oleh ayah dan saudara-saudaranya di barat laut. Artikel berbahasa Inggris yang didasarkan pada Lippmann menyebut saudara-saudaranya yang lebih tua: Ma Fuxu, Ma Fulu, dan Ma Futsai; kedua pasal tersebut berbeda hanya karena ia adalah putra ketiga Ma Qianling, ibu keempat. Ketika Ma Fuluo tewas di Beijing pada tahun 1900, Ma Fuxiang menggantikannya sebagai komandan dan mewarisi pasukannya. Putranya Ma Hongkui juga mewarisi pasukan itu dan memerintah Ningxia. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh}
+## Early life and family
+He was born at Linxia (Hezhou) on 4 February 1876, a date on which the English and Chinese articles and Wikidata agree. He studied the Qur'an as a child — the Chinese article says at a mosque — and rose in the military world his father and brothers had built in the northwest. The English article, citing Lipman, names his elder brothers as Ma Fushou, Ma Fulu and Ma Fucai; the two articles differ only on whether he was Ma Qianling's third or fourth son. When Ma Fulu was killed at Peking in 1900, Ma Fuxiang succeeded to his brother's command and inherited his army. His son Ma Hongkui later inherited that army in turn and ruled Ningxia. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh}
 
-## Penguasa dan Tokoh Nasional
-Ia memerintah di bawah Republik Ningxia dari tahun 1912 hingga 1920 dan Suyuan dari 1921 hingga 1925, dan di tahun-tahun terakhirnya memimpin Komite Urusan Mongol dan Tibet. Selain posisinya, ia bekerja sebagai editor dan pelindung pengetahuan: ia mengedit kamus geografis 'Shuofang Daoqi' dan mendukung sekolah Islam, imam, serta penerbitan. Ia mendirikan Asosiasi Islam Tiongkok dan organisasi Islam lain yang disponsori oleh Kuomintang, menyediakan alat untuk pendidikan dan persatuan nasional bagi Muslim Tiongkok. Sikap publiknya membedakannya dari dunia Mukhwan di Barat Laut: ia menentang sektarianisme agama dan sistem Muhanyuan, yang dianggapnya sebagai penyebab kekerasan, serta menyerukan pendidikan dan persatuan antar sekte Islam di Tiongkok daripada mendukung sekte atau imam tertentu; Tiongkok juga dikenal karena keahliannya dalam memediasi antara kelompok etnis dan denominasi agama. Ia adalah musuh pemimpin Jahri, Ma Yuanchang. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh}
+## Governor and national figure
+Under the Republic he governed Ningxia from 1912 to 1920 and Suiyuan from 1921 to 1925, and in his later years chaired the Mongolian and Tibetan Affairs Commission. Alongside office he worked as an editor and patron of learning: he edited the Shuofang Daozhi gazetteer and supported Muslim schools, imams and publishing. He founded the China Islamic Association and other Kuomintang-sponsored Islamic organisations, presenting them as instruments of education and national unity for China's Muslims. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh}
 
-## Kematiannya
-Ia meninggal pada 19 Agustus 1932, pada usia 56 tahun. Sumber menyebutkan tempat kematian dalam tiga pembacaan berturut-turut yang direkam di sini tanpa rekonsiliasi buatan: artikel Tiongkok dan kotak info menempatkan kematian di Beibin (Beijing); artikel bahasa Inggris menyatakan bahwa ia meninggal di dekat Liangxiang saat bepergian ke Beijing untuk perawatan; dan artikel Tiongkok tentang putranya Ma Hongkui menyebutkan ia jatuh sakit saat perjalanan untuk putranya dan meninggal di Liuelhe, Chuzhou dalam perjalanan. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh} {cite:wikipedia-ma-hongkui-zh}
+## Above the orders
+His public position set him apart from the menhuan world of the northwest. He opposed religious sectarianism and the menhuan system itself, which he held to be a cause of violence, and promoted education and unity between the sects of Islam in China rather than backing any one sect or imam; the Chinese article likewise notes his skill at mediating between ethnic groups and between religious sects. He was an enemy of the Jahriyya leader Ma Yuanzhang. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh}
 
-## Iman
-Rekam jejak kepercayaannya "tidak diketahui." Sumber menampilkan seorang tokoh Muslim publik — yang mengajar Al-Quran sejak kecil, mendirikan organisasi Islam, dan mensponsori sekolah serta imam — dengan sengaja menempatkan dirinya di atas jalan-jalan yang diinginkan, menentang sistem sektarian dan perpecahan sektarian; tidak ada sumber yang dapat dibaca yang menyebutkan sekte atau afiliasi tertentu, juga tidak membawa Wikidata dengan nilai religius. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh} {cite:wikipedia-ma-fuxiang-ur} {cite:wikidata-ma-fuxiang}
+## Death
+He died on 19 August 1932, aged 56. The sources carry the place in three related readings, recorded here together rather than harmonised: the Chinese article and both infoboxes place the death at Beiping (Beijing); the English article's text says he died near Liangxiang while travelling to Beijing for medical treatment; and the Chinese article on his son Ma Hongkui says he fell ill on a journey undertaken for his son's sake and died at Liulihe, Zhuozhou, on the way. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh} {cite:wikipedia-ma-hongkui-zh}
+
+## Faith
+His faith is recorded as unknown. The sources present a Muslim public figure — educated in the Qur'an as a child, founder of Islamic organisations, patron of schools and imams — who deliberately placed himself above the orders, opposing the menhuan system and sectarian division; no source read names a school or an order as his own affiliation, and Wikidata carries no religion value for him. {cite:wikipedia-ma-fuxiang-en} {cite:wikipedia-ma-fuxiang-zh} {cite:wikipedia-ma-fuxiang-ur} {cite:wikidata-ma-fuxiang}
 
 ## Sources
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

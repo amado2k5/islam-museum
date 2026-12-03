@@ -2,11 +2,10 @@
 id: screen/al-insulat-2017
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/al-insulat-2017.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-"Insult" adalah film tentang kehidupan Islam kontemporer, dirilis pada tahun 2017, diproduksi di Lebanon dan Prancis, serta disutradarai oleh [[person/ziad-doueiri|Terlalu jauh.]]. Salah satu penampil paling menonjol di dalamnya [[person/adel-karam|Adel Karam]], [[person/kamel-el-basha|Kamel Al, Basha]], [[person/rita-hayek|Rita Hayek]] و [[person/julia-kassar|Julia Cassar]]. Film Ziad Douri tentang konflik antara seorang Kristen Lebanon dan seorang pengungsi Palestina berubah menjadi persidangan yang mengungkap luka perang saudara Lebanon; film Lebanon pertama yang dinominasikan untuk Oscar. {cite:wikidata} {cite:imdb}
+"The Insult" is a film about contemporary Muslim life, released in 2017, produced in Lebanon and France, directed by [[person/ziad-doueiri|Ziad Doueiri]]. Its leading performers include [[person/adel-karam|Adel Karam]], [[person/kamel-el-basha|Kamel El Basha]], [[person/rita-hayek|Rita Hayek]] and [[person/julia-kassar|Julia Kassar]]. Ziad Doueiri's film about a dispute between a Lebanese Christian and a Palestinian refugee that becomes a trial exposing the wounds of the Lebanese civil war; the first Lebanese film nominated for an Oscar. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-Karya tersebut tercantum dalam indeks ruang ujian beserta data dan tautan eksternalnya.
+The work is listed in the screening room index with its data and external links.

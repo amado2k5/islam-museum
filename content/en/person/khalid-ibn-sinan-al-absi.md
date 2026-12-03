@@ -2,14 +2,13 @@
 id: person/khalid-ibn-sinan-al-absi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khalid-ibn-sinan-al-absi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Al-Mas'udi menceritakan dari Ibn Abbas bahwa ia adalah nabi Abbasiyah pada masa antara Yesus dan Muhammad. {cite:muruj-al-dhahab p. 527-528}
+Al-Mas'udi relates from Ibn Abbas that he was a prophet of the Banu Abs in the interval between Jesus and Muhammad. {cite:muruj-al-dhahab p. 527-528}
 
-## Kisahnya
-Dikatakan bahwa ia berdoa melawan burung phoenix, dan Tuhan memutuskan keturunannya. Ketika kematian datang kepadanya, ia memerintahkan umat-Nya dikuburkan di bukit pasir dan menjaga makamnya. Kemudian mereka melihatnya, dan ketika keledai yang ia gambarkan muncul, anak-anaknya menolak menggali makamnya, agar mereka tidak malu menjadi anak-anak manusia yang bangkit. {cite:muruj-al-dhahab p. 527-528}
+## His story
+He is said to have prayed against the phoenix (al-'anqa'), and God cut off its offspring. When death came to him he charged his people to bury him in a sand dune and guard his grave. They then watched it, and when the donkey he had described appeared, his children refused to exhume him, so that they would not be shamed by being the sons of the exhumed man. {cite:muruj-al-dhahab p. 527-528}
 
-Kisah yang sama menyebutkan bahwa putrinya datang kepada Nabi, yang menghormatinya dan berkata: "Selamat datang pada putri seorang nabi yang diabaikan oleh umatnya." Ini adalah laporan dari Al-Mas'udi saja dan memerlukan sumber tambahan.
+The same report says that his daughter came to the Prophet, who honoured her and said: "Welcome to the daughter of a prophet whom his people neglected." This is a report from al-Mas'udi alone, and it needs an additional source.

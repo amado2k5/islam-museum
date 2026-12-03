@@ -2,24 +2,29 @@
 id: person/ibn-abbad-al-rundi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abbad-al-rundi.md}
+translators: ["Claude Code (OCR-harvest worker G), translation from the Arabic"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker G)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/hikam-ibn-abbad-haykal-ahram-1988 pp. 27-37"
 ---
-## Ringkasan
-Ibn Abbad al-Nafzi al-Rundi, seorang Sufi Andalusia dari abad kedelapan H, yang digambarkan oleh Muhammad Abd al-Maqsoud Haikal, merangkum penelitian Abu al-Wafa al-Taftazani, menyatakan bahwa ia adalah perwakilan aliran Shadhili di al-Andalus, dan doktrinnya memengaruhi mistisisme Timur dan Barat. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 27} Namanya di antara para penulis biografi adalah Muhammad ibn Ibrahim ibn Abi Bakr ibn Abdullah ibn Malik ibn Ibrahim ibn Muhammad ibn Ibrahim ibn Yahya, dikenal sebagai Ibn Abbad, keturunan Himyari, dan merupakan kota kaya. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 28}
+## Summary
+Ibn 'Abbad al-Nafzi al-Rundi was an Andalusian Sufi of the eighth century AH whom Muhammad 'Abd al-Maqsud Haykal, summarising Abu al-Wafa al-Taftazani's study, describes as the representative of the Shadhili school in al-Andalus, whose teaching influenced the Sufism of East and West. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 27} His biographers give his name as Muhammad ibn Ibrahim ibn Abi Bakr ibn 'Abd Allah ibn Malik ibn Ibrahim ibn Muhammad ibn Ibrahim ibn Yahya, known as Ibn 'Abbad, of Himyarite lineage and from Ronda. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 28}
 
-## Masa kecilnya dan pencarian ilmu pengetahuan
-Ibn Abbad lahir pada [[place/ronda|Randa]] Di al-Andalus selatan pada tahun 733 H, ia tumbuh dalam keluarga terhormat. Ia menghafal Al-Qur'an dari ayahnya pada usia tujuh tahun, belajar linguistik dari pamannya, dan belajar di bawah pengkhotbah Abu al-Hasan Ali ibn al-Hasan al-Rundi. Ia kemudian melakukan perjalanan ke Maroko dan menetap di Tlemcen dan Fez. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 28} Ia termasuk dalam mazhab Maliki, membaca 'Al-Tahdhib' dan 'Mukhtasar Ibn al-Hajib' tentang fiqh, 'Al-Muwatta' dan Sahih Muslim tentang hadits, 'Al-Irshad' oleh Al-Juwayni, serta kredo Ibn al-Hajib dalam teologi. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 29}
+## Upbringing and studies
+Ibn 'Abbad was born in [[place/ronda|Ronda]] in southern al-Andalus in 733 AH into an old family; he memorised the Qur'an with his father by the age of seven, learned the language sciences from his maternal uncle, studied at Ronda with the jurist and preacher Abu al-Hasan 'Ali ibn al-Hasan al-Rundi, and then travelled in the Maghrib, staying in Tlemcen and Fez. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 28} He belonged to the Maliki school, reading al-Tahdhib and the Mukhtasar of Ibn al-Hajib in law, the Muwatta' and Sahih Muslim in hadith, and al-Juwayni's al-Irshad and Ibn al-Hajib's creed in theology. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 29}
 
-## Perilaku jalan
-Ibn Abbad kemudian beralih ke tasawuf, mengutipnya ketika Sheikh Ibn Ashir dan para sahabatnya pergi ke Salé: "Saya pergi kepada mereka untuk mencari perlindungan bersama mereka." {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 29} Ia belajar di bawah Ahmad ibn Umar ibn Muhammad ibn Ashir (wafat 763 H). Haikal menyatakan bahwa keterlibatannya dengan tarekat Shadhili terjadi terlambat, ketika para sahabatnya menyarankan agar ia mengomentari 'Al-Hikam' karya Ibn Ata Allah, bukan melalui penerimaan atau rantai transmisi, melainkan dengan mendedikasikan dirinya untuk mempelajarinya. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 30} Heikal percaya bahwa penghargaan atas pelestarian warisan Shadhiliyya diberikan kepada [[person/ibn-ata-allah-al-iskandari|Ibn Ata Allah]] yang mengumpulkan perkataan al-Shadhili dan al-Mursi, serta kepada Ibn Abbad, yang menerbitkan pendapat mereka di Maghreb dan al-Andalus beserta komentarnya. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 31}
+## Taking the path
+He then turned to Sufism; of his going to Shaykh Ibn 'Ashir and his companions at Salé he is reported to have said, "I sought them to find safety with them". {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 29} He studied with Ahmad ibn 'Umar ibn Muhammad ibn 'Ashir (d. 763 AH); Haykal thinks his attachment to the Shadhili way came late, when companions asked him to comment on Ibn 'Ata' Allah's Hikam, so that it came not through initiation and chain but through studying them. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 30} Haykal credits the preservation of the Shadhili heritage to [[person/ibn-ata-allah-al-iskandari|Ibn 'Ata' Allah]], who collected the sayings of al-Shadhili and al-Mursi, and to Ibn 'Abbad, whose commentary spread their views in the Maghrib and al-Andalus. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 31}
 
-## Kehidupan pribadi dan kariernya
-Penerjemah menyebutkan bahwa ia tidak pernah menikah dan melayani dirinya sendiri. Haikal mengutip al-Taftazani yang mengatakan bahwa ini adalah tindakan pribadi, dan banyak sheikh Shadhiliya menikah. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 31} {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 32} Ia bukanlah seorang Sufi yang terpisah; sebaliknya, ia memimpin dan berkhotbah di masjid [[building/qarawiyyin|penduduk desa]] di Fez selama lima belas tahun hingga kematiannya, dan ia dihormati oleh Sultan. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 33}
+## Private life and office
+His biographers say he never married and served himself; Haykal quotes al-Taftazani that this was a personal choice and that many Shadhili shaykhs married. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 31} {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 32} He was no secluded recluse: he was imam and preacher of the [[building/qarawiyyin|Qarawiyyin]] mosque in Fez for fifteen years until his death, esteemed by the sultan. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 33}
 
-## Kematian dan Murid-muridnya
-Para penulis biografi sepakat bahwa kematiannya terjadi pada Rajab 792 H, dan Abu Zakariya al-Sarraj mencatatnya sebagai hari Jumat, tanggal tiga Rajab, setelah shalat Asar. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 33} Makamnya masih ada di [[place/fez|Fez]] Maksudnya. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 34} Dan dari murid-muridnya [[person/abu-zakariya-al-sarraj-yahya|Yahya al-Sarraj]] (wafat 805 H) dan Ibn al-Sakkak (wafat 818 H), dan kami dimakamkan bersamanya. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 34}
+## Death and pupils
+His biographers agree that he died in Rajab 792 AH; Abu Zakariyya al-Sarraj specifies Friday 3 Rajab after the afternoon prayer. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 33} His tomb in [[place/fez|Fez]] is still visited. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 34} Among his pupils were [[person/abu-zakariya-al-sarraj-yahya|Yahya al-Sarraj]] (d. 805 AH) and Ibn al-Sakkak (d. 818 AH), both buried with him. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 34}
 
-## Karya-karyanya
-Yang pertama [[work/ghayth-al-mawahib-al-aliyya|Ghaith al-Mawahib al-'Aliyya dengan penjelasan tentang al-Hikam al-Ati'iyah]] Dikatakan bahwa ia juga menulis puisi, dan menulis "Surat-surat Agung" yang didedikasikan untuk Yahya al-Sarraj, "Surat-surat Kecil," "Verifikasi Ulama dalam Putusan Imamat," kumpulan khotbah, doa yang diatur menurut Nama-nama Indah, tanggapan tentang isu-isu ilmu pengetahuan, risalah tentang "Qut al-Qulub," dan "Fath al-Tuhfa wa Ildathah al-Shurfa" dalam ilmu hadis. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 35} {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 36} {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 37}
+## Works
+First among them is [[work/ghayth-al-mawahib-al-aliyya|Ghayth al-Mawahib al-'Aliyya bi-Sharh al-Hikam al-'Ata'iyya]]; he is also said to have versified the Hikam; he wrote the Greater Epistles, dedicated to Yahya al-Sarraj, the Lesser Epistles, Tahqiq al-'Alama fi Ahkam al-Imama, a collection of sermons, prayers arranged on the Beautiful Names, answers on questions of the sciences, epistles on Qut al-Qulub, and Fath al-Tuhfa wa-Ida'at al-Sharfa on hadith. {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 35} {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 36} {cite:hikam-ibn-abbad-haykal-ahram-1988 p. 37}

@@ -2,16 +2,15 @@
 id: event/bayah-yazid-56
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/bayah-yazid-56.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada tahun 56 H, ia memanggil [[person/muawiya-ibn-abi-sufyan|Muawiyah ibn Abi Sufyan]] Untuk janji setia kepada putranya [[person/yazid-ibn-muawiya|Yazid]] kepada Putra Mahkota, atas arahan Al-Mughira bin Shu'ba. {cite:bakr-umayyad-state-1134715 p.146}
+## Overview
+In 56 AH [[person/muawiya-ibn-abi-sufyan|Mu'awiya ibn Abi Sufyan]] called for the oath of allegiance to his son [[person/yazid-ibn-muawiya|Yazid]] as heir apparent, on the advice of al-Mughira ibn Shu'ba. {cite:bakr-umayyad-state-1134715 p.146}
 
-## Keberatan keras
-Buku tersebut menyebutkan bahwa Ziyad ibn Abihi tidak menyukai hal ini karena ia mengetahui permainan Yazid dan semangatnya untuk berburu, sehingga ia mengirim surat kepada Muawiya untuk membujuknya. Kemudian ia menyelesaikan masalah tersebut setelah kematian Ziyad. {cite:bakr-umayyad-state-1134715 p.146}
+## Ziyad's objection
+The book says that Ziyad ibn Abihi disliked this, because of what he knew of Yazid's frivolity and his devotion to hunting, and he sent to Mu'awiya to dissuade him. The matter was settled after Ziyad's death. {cite:bakr-umayyad-state-1134715 p.146}
 
-## yang abstain
-Dalam perjalanannya dari Mekah ke Suriah, Muawiya memanggil mereka yang menolak mengaku setia, yaitu Abd al-Rahman ibn Abi Bakr, Abdullah ibn Umar, Abdullah ibn al-Zubayr, Husayn ibn Ali, dan Ibn Abbas. Abd al-Rahman adalah yang paling garang di antara mereka. Muawiyah menyampaikan khotbah di Madinah saat mereka berada di bawah mimbar, sehingga ia bersumpah setia kepada Yazid tanpa perselisihan. {cite:bakr-umayyad-state-1134715 p.147}
+## Those who refused
+On his way from Mecca to Syria, Mu'awiya summoned those who refused the oath: Abd al-Rahman ibn Abi Bakr, Abd Allah ibn Umar, Abd Allah ibn al-Zubayr, al-Husayn ibn Ali and Ibn Abbas. Abd al-Rahman was the most vehement in refusing. Mu'awiya gave a sermon in Medina while they were under the pulpit, and the people gave their allegiance to Yazid without showing any dissent. {cite:bakr-umayyad-state-1134715 p.147}
 
-Tanggal Gregorian tidak diubah. Ada catatan lain tentang peristiwa ini dalam "Janji kepada Yazid sebagai Putra Mahkota" ([[event/baya-wilayat-ahd-yazid|Sumpah setia kepada Yazid]]) bervariasi menurut tahun.
+The Gregorian date has not been converted. There is another account of the event, [[event/baya-wilayat-ahd-yazid|the oath to Yazid as heir apparent]], which differs in the year.

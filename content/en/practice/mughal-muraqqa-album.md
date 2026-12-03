@@ -2,15 +2,21 @@
 id: practice/mughal-muraqqa-album
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/mughal-muraqqa-album.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/beach-grand-mogul-1978 scan pp. 23, 25, 40, 43, 68"
+  translator_of: content/ar/practice/mughal-muraqqa-album.md
 ---
-## Ringkasan
-Ternyata tidak [[person/jahangir-mughal|Jahangir]] Di Milo Cleveland Beach, seperti ayahnya, ia tertarik pada manuskrip sejarah bergambar; ia bahkan memesan gambar-gambar individu tentang orang, peristiwa, atau objek yang menarik rasa penasarannya, untuk ditempatkan dalam album kekaisaran (patch) bersama karya-karya yang ia kumpulkan di luar tradisi Mughal. Album-album ini menjadi dokumen lengkap sesuai seleranya. Album-album ini berisi foto dan ilustrasi Persia, Mongol, dan Deccani, cetakan Eropa, setidaknya satu lukisan Eropa, serta salinan dan kutipan Mughal dari semuanya; penulis menyoroti ketiadaan karya Rajput dan Hindu. {cite:beach-grand-mogul-1978 p. 40}
+## Summary
+For Milo Cleveland Beach, [[person/jahangir-mughal|Jahangir]] was less interested than his father in illustrated histories and instead commissioned single pictures of personalities, events or objects that aroused his curiosity; these went into the imperial albums (muraqqas) beside the works he collected from outside the Mughal tradition, so that the albums are complete documents of his taste. They hold Persian, Mughal and Deccani paintings and drawings, European prints, at least one European painting, and Mughal copies and adaptations of all these; Rajput and other Hindu works are conspicuously absent. {cite:beach-grand-mogul-1978 p. 40}
 
-## Susunan dan catatan kakinya
-Saat membalik album, dua halaman foto yang berlawanan berisi dua halaman tulisan tangan, dan semua halaman dikelilingi oleh margin berlapis emas: catatan kaki dengan karakter untuk halaman garis, dan catatan vegetatif atau foliar untuk halaman foto. {cite:beach-grand-mogul-1978 p. 40} Penulis percaya bahwa fotografer Mughal dalam catatan pinggir ini berada pada tingkat inovasi tertinggi, dan banyak potret Mongol terbesar di dalamnya ditandatangani oleh fotografer terkemuka di antara mereka [[person/aqa-riza-jahangiri|Tuan Reza]] و [[person/daulat-painter|Pemerintahan]] و [[person/balchand-painter|Balchand]] و [[person/govardhan-painter|Gordhan]] و [[person/bishan-das|Bishan Das]]. {cite:beach-grand-mogul-1978 p. 23} {cite:beach-grand-mogul-1978 p. 43}
+## Arrangement and borders
+Turning the pages, two facing illustrations were followed by two pages of calligraphy, and every folio had a border painted mainly in gold — figural borders for calligraphy pages, floral or arabesque ones for paintings. {cite:beach-grand-mogul-1978 p. 40} Beach sees Mughal artists at their most inventive in these borders, and many of the greatest Mughal portraits are found there, with signed margins by [[person/aqa-riza-jahangiri|Aqa Riza]], [[person/daulat-painter|Daulat]], [[person/balchand-painter|Balchand]], [[person/govardhan-painter|Govardhan]] and [[person/bishan-das|Bishan Das]]. {cite:beach-grand-mogul-1978 p. 23} {cite:beach-grand-mogul-1978 p. 43}
 
-## Album Jahangir dan Shah Jahan
-Sisa album Jahangir berisi volume besar: [[object/muraqqa-e-gulshan|Tambal sulam Golshan]] di Teheran, dan volume tersebut disimpan di Berlin (karya tertanggal 1609–1618). {cite:beach-grand-mogul-1978 p. 40} Adapun album-albumnya [[person/shah-jahan-mughal|Shah Jahan]] Tema-temanya berkurang, dan sebagian besar halamannya digambarkan oleh tokoh Mongolia kontemporer, dengan dekorasi bunga yang diulang di pinggirnya, sehingga hanya menyisakan tiga koleksi utama: [[object/minto-album|Manto Album]] Album Wantagh dan Kevorkian berisi banyak salinan sekitar tahun 1800 M. {cite:beach-grand-mogul-1978 p. 25} {cite:beach-grand-mogul-1978 p. 68} Penulis mencatat bahwa Iran merupakan koridor utama untuk membubarkan operasi Mongol sejak penjarahan tersebut [[person/nadir-shah-afshar|Nader Shah]] Delhi pada tahun 1739 M. {cite:beach-grand-mogul-1978 p. 68}
+## The albums of Jahangir and Shah Jahan
+Two large volumes of Jahangir's albums survive: the [[object/muraqqa-e-gulshan|Gulshan Album]] in Tehran and the Berlin volume (work dated 1609–18). {cite:beach-grand-mogul-1978 p. 40} [[person/shah-jahan-mughal|Shah Jahan]]'s albums show a narrower repertoire — mostly single contemporary Mughal portraits, with repeated floral borders — and three large assemblages survive: the [[object/minto-album|Minto]], Wantage and Kevorkian Albums, the last two holding many copies made around 1800. {cite:beach-grand-mogul-1978 p. 25} {cite:beach-grand-mogul-1978 p. 68} Beach notes that Iran was a major dispersal point for Mughal works from [[person/nadir-shah-afshar|Nadir Shah]]'s sack of Delhi in 1739. {cite:beach-grand-mogul-1978 p. 68}

@@ -2,16 +2,15 @@
 id: event/anti-fatimid-manifesto-444
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/anti-fatimid-manifesto-444.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pada tahun 444 H, catatan ditulis dalam Diwan Khalifah di Baghdad yang menyebutkan nama-nama penguasa Mesir dan leluhurnya dengan frasa-frasa yang menimbulkan keraguan tentang garis keturunan mereka yang diklaim. {cite:muntazam-ibn-al-jawzi j.8 p.149-150}
+In 444 AH, records were written in the caliphal diwan in Baghdad that named the ruler of Egypt and his predecessors in terms that cast doubt on the lineage they claimed. {cite:muntazam-ibn-al-jawzi j.8 p.149-150}
 
-## Apa yang tertulis dalam catatan
-Menurut Ibn al-Jawzi, catatan menyangkal hubungan mereka dengan Rasul Allah, Ali, dan Fatimah. Mereka mengaitkan keluarga tersebut dengan Disaniyya di kalangan Majus, dan Qadhahiya di antara orang Yahudi, dengan klaim bahwa mereka telah meninggalkan Islam. Segel tokoh-tokoh terkemuka, hakim, saksi, dan ulama diambil dari mereka. {cite:muntazam-ibn-al-jawzi j.8 p.149-150}
+## What the records said
+According to Ibn al-Jawzi, the records denied their connection to the Messenger of God, Ali and Fatima. They attributed the family to the Daysaniyya among the Magians and to the Qaddahiyya among the Jews, and said they had left Islam. The seals of the notables, judges, witnesses and scholars were taken on them. {cite:muntazam-ibn-al-jawzi j.8 p.149-150}
 
-Disebutkan bahwa hal serupa terjadi pada masa Al-Qadir. {cite:muntazam-ibn-al-jawzi j.8 p.149-150}
+He mentions that something similar had happened in the days of al-Qadir. {cite:muntazam-ibn-al-jawzi j.8 p.149-150}
 
-## Apa yang tidak disebutkan di sini
-Ini adalah narasi Ibn al-Jawzi saja. Narasi Fatimiyah tidak ditambahkan di sini, begitu pula sudut pandang studi modern tentang garis keturunan ini. Sumber tambahan diperlukan.
+## What is not recorded here
+This is Ibn al-Jawzi's account alone. The Fatimid account is not added here, nor the view of modern studies on the lineage. It needs an additional source.

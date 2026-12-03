@@ -2,17 +2,16 @@
 id: concept/upkeep-imara
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/upkeep-imara.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam kamus, imara adalah apa yang membuat sesuatu berkembang, dan juga berarti membangun. Sebagai istilah, imara adalah tindakan melakukan sesuatu yang menjaga tanah atau bangunan tetap dalam kondisi baik, seperti merevitalisasi tanah dan memperbaiki bangunan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11805}.
+## Summary
+In the lexicon, imara is what a thing is made to flourish by, and it also means building. As a term it is the doing of what keeps land or a building in good condition, such as reviving land and repairing a building {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11805}.
 
-## Tugas pemeliharaan
-Pengawas dana abadi harus menjaga properti tersebut tetap baik dari penghasilan atau sesuai dengan yang ditentukan pendiri; wali harus menjaga properti eksekutor dalam kondisi baik; orang yang terikat harus menjaga properti mereka tetap dalam kondisi baik. Orang dewasa bebas tidak diwajibkan untuk menjaga propertinya tetap dalam perbaikan, meskipun mengabaikan reruntuhan tidak disukai {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11806}.
+## Duty of upkeep
+The supervisor of an endowment must keep it in repair from its income or from what the founder stipulated; a guardian must keep his ward's real estate in repair; a restrained person must keep his property in repair. A free adult is not obliged to keep his property in repair, though neglecting a ruin is disliked {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11806}.
 
-## Masjid
-Pemeliharaan masjid adalah tugas kolektif, yang dipenuhi melalui ibadah, pendidikan, dan pembersihan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11806}.
+## The mosque
+Upkeep of mosques is a communal duty, kept by worship, teaching and cleaning {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11806}.
 
-## Lokasi Pencarian
-Masjid diperlakukan sebagai 'masjid' dan dana abadi di bawah 'wakaf' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11806}.
+## Where to look further
+Mosques are treated under «masjid» and endowments under «waqf» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11806}.

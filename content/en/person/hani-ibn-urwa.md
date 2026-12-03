@@ -2,14 +2,13 @@
 id: person/hani-ibn-urwa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hani-ibn-urwa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Hani ibn Urwah al-Maradi dari Kufa, yang memberikan perlindungan kepada Muslim ibn Aqil di rumahnya. Sumber menyebutkan bahwa ia kemudian dibunuh oleh salah satu agen Ubayd Allah ibn Ziyad di pasar. {cite:tabari-tarikh-abu-al-fadl j.5 p.362} {cite:tabari-tarikh-abu-al-fadl j.5 p.379}.
+Hani ibn Urwa al-Muradi of Kufa, who gave protection to Muslim ibn Aqil in his house. The sources report that he was afterwards killed by a client of Ubayd Allah ibn Ziyad in the market. {cite:tabari-tarikh-abu-al-fadl j.5 p.362} {cite:tabari-tarikh-abu-al-fadl j.5 p.379}.
 
-## Melindungi Muslim bin Aqil
-Al-Mas'udi menceritakan bahwa Ibn Ziyad menanyakan tentang Muslim, tetapi ia menyangkal mengenalnya, sehingga Ibn Ziyad berbicara dengan kasar. Hani mengatakan bahwa Ziyad, ayah Ibn Ziyad, memiliki hak atas dirinya dan ingin membalas budi, sehingga ia menawarkan izin Muslim itu pergi kepada rakyat Suriah. Ibn Ziyad memukul wajahnya dengan tongkat hingga hidungnya patah. {cite:muruj-al-dhahab p.56}.
+## Sheltering Muslim ibn Aqil
+Al-Mas'udi reports that Ibn Ziyad asked him about Muslim, and he denied knowing him, so Ibn Ziyad spoke harshly to him. Hani said that Ziyad, Ibn Ziyad's father, had a good claim upon him, and that he wished to repay it, and he offered that Muslim should depart to the people of Syria. Ibn Ziyad struck his face with a staff until his nose was broken. {cite:muruj-al-dhahab p.56}.
 
-Shurayh bersaksi kepada rakyat Hani bahwa ia masih hidup dan tidak dibunuh, sehingga mereka pergi. {cite:muruj-al-dhahab p.56}.
+Shurayh bore witness to Hani's people that he was alive and had not been killed, and they went away. {cite:muruj-al-dhahab p.56}.

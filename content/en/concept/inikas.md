@@ -2,16 +2,15 @@
 id: concept/inikas
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/inikas.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Definisi
-Enix secara harfiah adalah pembalikan dari kebalikan, yaitu pembalikan awal sesuatu hingga akhirnya. Di antara ossulis, analogi invers (ukuran invers) adalah bukti penilaian berlawanan dari sesuatu yang serupa, karena keduanya terbalik dalam sebabnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+## Definition
+Inikas is lexically the reflexive of 'aks, which is turning the beginning of a thing back on its end. Among the usulis the reverse analogy (qiyas al-'aks) is the establishment of the reverse of a ruling for a like thing, because the two are reversed in their cause. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
 
-## di antara eusulis
-Inix adalah tidak adanya putusan karena tidak adanya penyebab, di mana larangan anggur berakhir dengan berakhirnya mabuk. Kebalikannya adalah impor. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+## Among the usulis
+Inikas is the absence of a ruling through the absence of its cause, as the prohibition of wine ends with the end of its intoxication. Its opposite is ittirad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
 
-## Status sebagai sarana untuk mengetahui alasannya
-- Sebagian besar pengguna percaya bahwa pembalikan dengan Etrides adalah cara untuk mengetahui alasannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
-- Hanafi dan banyak Ash'ari, termasuk Al-Ghazali dan Al-Umaydi, tidak menganggap mereka termasuk. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
-- Beberapa orang percaya bahwa kambuh adalah kondisi untuk penyebab, sementara yang lain tidak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+## Status as a way of knowing the cause
+- Most usulis hold that inikas together with ittirad is a way of knowing the cause. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+- The Hanafis and many Ash'aris, including al-Ghazali and al-Amidi, do not count it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}
+- Some hold that inikas is a condition of the cause, and others do not require it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3512}

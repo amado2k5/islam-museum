@@ -1,18 +1,13 @@
 ---
 id: concept/asma-al-batin
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-batin.md}
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-02, source: content/id/concept/asma-al-batin.md}
 ---
 
-## Ringkasan
-Al-Batin: Mengetahui sisi batin segalanya, dekat dengan ciptaan-Nya melalui pengetahuan-Nya. Dia adalah nama ketujuh puluh enam dalam daftar nama Allah yang paling indah yang disebutkan dalam hadis Abu Huraira menurut Al-Tirmidhi. {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah mendedikasikan satu bab untuk menjelaskan nama-nama ini dalam "Jalala" al-Afham {cite:jala-afham-ibn-qayyim}.
+## Summary
+Al-Batin: knowledge of the inner aspect of everything, close to His creation through His knowledge. He is the 76th name in the list of the Most Beautiful Names of Allah mentioned in the hadith of Abu Huraira according to Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in 'Jala' al-Afham {cite:jala-afham-ibn-qayyim}.
 
-## Per tahun
-Mereka menceritakan dalam hadits Abu Harira: "Allah memiliki sembilan puluh sembilan nama, seratus kecuali satu; dan siapa pun yang mengingatnya akan masuk Surga." {cite:sahih-muslim}.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mendefinisikan nama "Al-Batin" sebagai nama yang tanpa itu tidak ada apa-apa, dan mengutip Ibn Taymiyyah dan Sa'di mengenai maknanya, menyatakan bahwa nama ini termasuk nama yang mapan dari Allah Yang Maha Kuasa, meskipun sebagian besar orang yang menulis tentang Nama-nama Terindah menyebutkannya {cite:islamenc 104/1584}.
-
-Nama ini disebutkan di antara tempat-tempat nama dalam Al-Qur'an: [[passage/quran-57-1|57:1]] {cite:islamenc 104/1584}.
+## Per year
+He is narrated in the hadith of Abu Huraira: "Indeed, Allah has ninety-nine names, one hundred except one; whoever mentions them will enter Paradise." {cite:sahih-muslim}.

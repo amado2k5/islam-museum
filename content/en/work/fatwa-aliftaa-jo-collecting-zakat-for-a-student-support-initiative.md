@@ -2,22 +2,21 @@
 id: work/fatwa-aliftaa-jo-collecting-zakat-for-a-student-support-initiative
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-aliftaa-jo-collecting-zakat-for-a-student-support-initiative.md}
+translators: []
 ---
 
-## Ringkasan
+## Summary
 
-Sebuah pertanyaan tentang mengumpulkan zakat dan sedekah untuk inisiatif mendukung siswa yang membutuhkan, jawabnya [[group/general-iftaa-department-jordan|Departemen Fatwa Jenderal Yordania]] bahwa tidak ada salahnya mengumpulkan sedekah sukarela untuk inisiatif (Dinar) untuk mendukung siswa, sementara zakat hanya dikumpulkan dengan syarat tertentu: zakat harus sampai kepada siswa yang layak dengan memberikan kepemilikan, memisahkan badan amal dari rekening terpisah, dan tidak menunda pembayaran cicilan bulanan. {cite:aliftaa-jo fatwa 3713}
+A question about collecting zakat and charity for a needy-student initiative, in which [[group/general-iftaa-department-jordan|Jordan's General Iftaa Department]] answered that there is no objection to collecting voluntary charity for the "Dinar" initiative supporting students, but zakat may be collected for it only under conditions: it must reach eligible students as their property, be kept in a separate account from voluntary charity, and not be held back to pay out in monthly instalments. {cite:aliftaa-jo fatwa 3713}
 
 ## The question
 
-Penanya menanyakan tentang putusan pengumpulan zakat dan sedekah sukarela dari inisiatif (Dinar) untuk mendukung siswa yang membutuhkan dalam memenuhi kebutuhan belajar mereka. {cite:aliftaa-jo fatwa 3713}
+The questioner asked about collecting zakat and voluntary charity for the "Dinar" initiative, which supports needy students with the costs of their studies. {cite:aliftaa-jo fatwa 3713}
 
 ## The answer
 
-Departemen menanggapi bahwa Islam mendorong inisiasi kebaikan, termasuk menciptakan ide-ide yang mendorong orang untuk melakukannya, mengutip sebuah hadits yang ia ceritakan [[person/muslim-ibn-al-hajjaj|Muslim]] Ini berarti siapa pun yang menetapkan Sunnah yang baik dalam Islam akan mendapatkan ganjaran dan ganjaran dari mereka yang melakukannya setelahnya. Dia mengatakan tidak ada salahnya memulai inisiatif mengumpulkan amal sukarela demi kepentingan sekelompok murid. {cite:aliftaa-jo fatwa 3713} Adapun pengumpulan zakat untuk inisiatif, hanya diperbolehkan dalam kondisi tertentu: yang pertama adalah relawan yang mengumpulkan dan membagikannya bertindak sebagai agen atas nama pemberi zakat dan dipercayakan atas apa yang dibayarkan kepadanya. Oleh karena itu, dana harus sampai kepada pelajar Muslim yang layak dan memenuhi syarat menerima zakat, dengan memberikan kepemilikan. {cite:aliftaa-jo fatwa 3713} Yang kedua adalah kewajiban memisahkan zakat dari amal sukarela dengan rekening terpisah untuk masing-masing, karena dilarang menunda zakat setelah menjadi wajib sambil tetap mampu membayarnya untuk membayar cicilan bulanan kepada mahasiswa. Siapa pun yang melakukan ini adalah merebut hak orang miskin. Dilaporkan dari [[work/mughni-al-muhtaj|Penyanyi dari yang membutuhkan]] (2/129) Zakat harus segera dibayarkan, dan siapa pun yang lain berdosa dan bertanggung jawab jika kekayaan hilang. {cite:aliftaa-jo fatwa 3713} Departemen memperingatkan perlunya memberi tahu para donatur sedekah sukarela tentang tujuan pengumpulan dan bagaimana penggunaannya. {cite:aliftaa-jo fatwa 3713}
+The Department answered that Islam encourages taking the initiative in good works, including devising ideas that encourage others to do good, citing a hadith narrated by [[person/muslim-ibn-al-hajjaj|Muslim]] whose meaning is that whoever establishes a good practice in Islam has its reward and the reward of those who act on it after him; there is no objection to launching the initiative to collect voluntary charity for a group of students. {cite:aliftaa-jo fatwa 3713} Collecting zakat for the initiative, however, is permitted only under conditions. First, the volunteer who collects and distributes it is the agent of those paying zakat and holds what he receives in trust, so the money must reach Muslim students who are eligible to receive zakat, by being transferred to their ownership. {cite:aliftaa-jo fatwa 3713} Second, zakat and voluntary charity must be kept apart, each in a separate account, since it is forbidden to deliberately delay zakat once due and payable in order to pay it to students in monthly instalments; whoever does so usurps the right of the poor. It quoted [[work/mughni-al-muhtaj|Mughni al-Muhtaj]] (2/129) that zakat must be paid at once, and whoever delays it sins and is liable if the wealth perishes. {cite:aliftaa-jo fatwa 3713} The Department stressed that donors of voluntary charity must be told the purpose of the collection and how it will be spent. {cite:aliftaa-jo fatwa 3713}
 
 ## About this record
 
-Departemen Fatwa Jenderal Yordania mempublikasikan fatwa ini di situs webnya aliftaa.jo nomor 3713 pada 19 Juni 2022. {cite:aliftaa-jo fatwa 3713} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.
+Jordan's General Iftaa Department published this fatwa on aliftaa.jo as no. 3713, dated 19 June 2022. {cite:aliftaa-jo fatwa 3713} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.

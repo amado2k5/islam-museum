@@ -2,13 +2,12 @@
 id: place/hadiqat-al-mawt
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/hadiqat-al-mawt.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Taman Maut adalah sebuah kebun buah di Al-Yamamah yang disebut Abad. Para politeis dan dewa berlindung di sana pada hari Pertempuran Al-Yamamah tahun 12 H, dan Musaylimah tewas di sana. Taman ini kemudian disebut Taman Maut karena banyaknya korban di sana. Taman ini termasuk dalam [[place/al-yamama|Al Yamamah]]. {cite:futuh-buldan-maarif-1407 p.121}
+The Garden of Death was an orchard in al-Yamama called Abad. The polytheists took refuge in it on the day of the battle of al-Yamama in 12 AH, and Musaylima was killed in it. It was then named the Garden of Death because of the number killed in it. It belongs to [[place/al-yamama|al-Yamama]]. {cite:futuh-buldan-maarif-1407 p.121}
 
-## Setelah pertempuran
-Al-Baldhuri menyebutkan bahwa Ishaq ibn Abi Khamisa, salah satu agen Qais, membangun masjid komunal di sana pada masa al-Ma'mun. {cite:futuh-buldan-maarif-1407 p.127}
+## After the battle
+Al-Baladhuri reports that Ishaq ibn Abi Khumaysa, a client of Qays, built a congregational mosque in it in the days of al-Ma'mun. {cite:futuh-buldan-maarif-1407 p.127}
 
-Di antara benteng-benteng Al-Yamamah terdapat benteng yang disebut Qasr Al-Warda, yang dikaitkan dengan Al-Ward bin Samin bin Ubaid Al-Hanafi, dan Benteng Mu'taq, dinamai demikian karena kekuatannya. Di antara mata airnya terdapat Al-Ri'a'ah. {cite:futuh-buldan-maarif-1407}
+Among the fortresses of al-Yamama is the one he calls the Palace of the Rose, attributed to al-Ward ibn Sumayn ibn Ubayd al-Hanafi, and the fortress of Mu'taq, named for its strength. Among its springs is al-Riyya. {cite:futuh-buldan-maarif-1407}

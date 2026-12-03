@@ -2,34 +2,32 @@
 id: journey/baghdad-to-damascus-jubayr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/journey/baghdad-to-damascus-jubayr.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
+## Overview
+A stage of [[person/ibn-jubayr-muhammad|Ibn Jubayr's journey]] from [[place/baghdad|Baghdad]] northward to [[place/mosul|Mosul]] and then [[place/nasibin|Nasibin]]. From there he travelled westward through [[place/ras-al-ayn|Ras al-Ayn]], [[place/manbij|Manbij]], [[place/aleppo|Aleppo]], [[place/hama|Hama]] and [[place/homs|Homs]] to [[place/damascus|Damascus]] {cite:rihla-ibn-jubayr-1907 pp.164–192}.
 
-## Ringkasan
-Tahap [[person/ibn-jubayr-muhammad|Perjalanan Ibn Jubayr]] Siapa itu [[place/baghdad|Baghdad]] utara ke [[place/mosul|Mosul]] maka [[place/nasibin|Nasibib]], dan dari sana ke barat melalui [[place/ras-al-ayn|Ras Al Ain]] و [[place/manbij|Manbij]] و [[place/aleppo|Aleppo]] و [[place/hama|Hama]] و [[place/homs|Hummus]] Ke [[place/damascus|Damaskus]] {cite:rihla-ibn-jubayr-1907 pp.164–192}.
+## The route
+He left Baghdad after the afternoon prayer on Monday, the fifteenth of Safar 580, having stayed there thirteen days {cite:rihla-ibn-jubayr-1907 p.192}. He reached Mosul at sunrise on Tuesday, the twenty-third of Safar {cite:rihla-ibn-jubayr-1907 p.188}.
 
-## Jalur
-Ia meninggalkan Baghdad setelah shalat Asr pada hari Senin, tanggal lima belas bulan Safar, tahun 580 H, setelah tinggal di sana selama tiga belas hari. {cite:rihla-ibn-jubayr-1907 p.192}, dan Mosul tiba pada fajar hari tinggi pada hari Selasa, tanggal dua puluh tiga Safar. {cite:rihla-ibn-jubayr-1907 p.188}.
+He stayed in Mosul four days, then left on Friday, the twenty-sixth of Safar, and spent the night at the rubat of Yunus near Tall al-Tawba {cite:rihla-ibn-jubayr-1907 pp.186, 184}. He reached Nasibin at the beginning of Rabi' al-Awwal {cite:rihla-ibn-jubayr-1907 p.184}. From Nasibin he reached Dunaysir on Thursday, the third of Rabi' al-Awwal, stayed there until Friday prayer, then went on to Ras al-Ayn, which he entered shortly before noon on Saturday, the fifth of Rabi' al-Awwal {cite:rihla-ibn-jubayr-1907 pp.181–180}.
 
-Ia tinggal di Mosul selama empat hari, lalu berangkat pada hari Jumat, tanggal dua puluh enam Safar, dan menginap di Rabat Yunus dekat Tell al-Tawbah {cite:rihla-ibn-jubayr-1907 pp.186, 184}, dan tiba di Nisibiyin pada awal Rabi' al-Awwal {cite:rihla-ibn-jubayr-1907 p.184}. Dari Nisibin, Deniser tiba pada hari Kamis, tanggal tiga Rabi' al-Awwal, dan tinggal di sana hingga salat Jumat, kemudian melanjutkan ke Ras al-Ain dan masuk sebelum tengah hari Sabtu, tanggal lima Rabi' al-Awwal {cite:rihla-ibn-jubayr-1907 pp.181–180}.
+From Ras al-Ayn he set out toward Harran and then the Euphrates. He stayed on its bank on Thursday, the tenth of Rabi' al-Awwal, passed Raqqa on his left, and reached Manbij in the morning of Friday, the eleventh {cite:rihla-ibn-jubayr-1907 p.176}. Then came Buza'a at mid-morning on Saturday, the twelfth, and Aleppo at mid-morning on Sunday, the thirteenth {cite:rihla-ibn-jubayr-1907 pp.175–174}.
 
-Dari Ras al-Ain, ia berbaris menuju Harran dan kemudian Sungai Efrat, tetap berada di tepinya pada hari Kamis, tanggal sepuluh Rabi' al-Awwal, melewati Raqqa di sebelah kirinya, dan tiba di Manbij pada pagi hari Jumat, tanggal sebelas {cite:rihla-ibn-jubayr-1907 p.176}. Kemudian Baza'a Dahwa pada Sabtu tanggal dua belas, dan Aleppo Dahwa pada hari Minggu tanggal tiga belas {cite:rihla-ibn-jubayr-1907 pp.175–174}.
+He left Aleppo and reached Qinnasrin shortly before the afternoon on Thursday, the seventeenth of Rabi' al-Awwal. He reached Hama in the late morning of Saturday, the nineteenth {cite:rihla-ibn-jubayr-1907 pp.170–169}. He left Hama in the evening of that Saturday, crossed the Orontes by a stone bridge near Rastan, and reached Homs at sunrise on Sunday, the twentieth {cite:rihla-ibn-jubayr-1907 p.167}.
 
-Ia berangkat dari Aleppo, tiba di Qinnasreen tepat sebelum shalat Asr pada hari Kamis, tanggal tujuh belas Rabi' al-Awwal, lalu tiba di Hama pada fajar tertinggi Sabtu, tanggal 19 {cite:rihla-ibn-jubayr-1907 pp.170–169}. Ia meninggalkan Hama pada Sabtu malam, menyeberangi jembatan Orontes dekat Rastan, dan tiba di Homs saat matahari terbit pada hari Minggu tanggal dua puluh {cite:rihla-ibn-jubayr-1907 p.167}.
+From Homs he set out at early noon on Monday, the twenty-first, passing al-Mash'ar, al-Qara and al-Nabk. He reached the Khan of the Sultan built by Saladin, then crossed the pass of al-Iqab and stopped at al-Qusayr. He reached Damascus in the late morning of Thursday, the twenty-fourth of Rabi' al-Awwal {cite:rihla-ibn-jubayr-1907 pp.165–164}.
 
-Dari Homs, ia berangkat pada awal siang hari Senin, tanggal dua puluh satu, melewati Al-Musha'ar, Al-Qarah, dan Al-Nabk, tiba di Khan al-Sultan yang dibangun oleh Salah al-Din, lalu melewati Theniyat al-'Uqab dan menetap di Al-Qusayr, tiba di Damaskus pada fajar hari Kamis, tanggal dua puluh empat Rabi' al-Awwal {cite:rihla-ibn-jubayr-1907 pp.165–164}.
+## Notes on pagination and dates
+The page numbers follow the scanned file of the 1907 edition, not the printed page numbers. Some pages of this part appear in reverse order, so the description of a town or a night may come before the one that precedes it in the journey.
 
-## Catatan tentang Penomoran dan Tanggal
-Nomor-nomor tersebut diberi nomor dalam file scan tahun 1907, bukan nomor halaman yang dicetak. Halaman-halaman dalam bagian ini kadang-kadang disusun secara terbalik, sehingga deskripsi kota atau malam sebelum malam lain mendahului perjalanan ke sana.
+Hijri dates are taken from the text, and the year 580 is stated in it. Gregorian dates the text mentions (such as "June" and "July") were not calculated or listed.
 
-Tanggal Hijriyah diambil dari teks, dan tahun 580 disebutkan di dalamnya. Tanggal Gregorian yang disebutkan dalam teks (seperti "Juni" dan "Yuliyy") tidak dihitung maupun dimasukkan.
+On pages 182–184 the arrival at Nasibin is dated in two conflicting ways: p.184 gives the beginning of Rabi' al-Awwal, while pp.182–183 give the second of Rabi' al-Awwal after Sinjar. Here we followed p.184 alone.
 
-Pada halaman 182–184, tanggal Nisibin tampak bertentangan: hal.184 menyebutkan mencapai tanggal pertama Rabi' al-Awwal, dan hlm.182–183 menyebutkan mencapai Nisibin setelah Sinjar pada tanggal kedua. Di sini, kita hanya mengandalkan hal.184.
+The sequence between Ras al-Ayn, Manbij and Aleppo (pp.176–175), and between Aleppo and Hama (p.170), needs review, because the distances and days stated do not fully match the stages between the stations.
 
-Urutan antara Ras al-Ayn, Manbij, dan Aleppo (hlm. 175–176) serta antara Aleppo dan Hama (hlm. 170) perlu ditinjau kembali, karena jarak dan hari yang disebutkan tidak sepenuhnya sesuai dengan tahap antar stasiun.
-
-Rute dari Damaskus ke Acre tidak dimasukkan dalam berkas ini karena bagian yang dibaca tidak menjelaskan rute yang teratur antara Damaskus dan Acre.
+The road from Damascus to Acre is not included in this file, because the passage that was read does not describe an ordered route between Damascus and Acre.
 
 ## Sources
 - {cite:rihla-ibn-jubayr-1907}

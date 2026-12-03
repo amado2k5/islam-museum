@@ -2,17 +2,16 @@
 id: person/trenggana
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/trenggana.md}
+translators: []
 ---
 ## Summary
-Terenggana (memerintah 1521–1546), juga dikenal sebagai Terenggunu, adalah Sultan Damac ketiga menggantikan Patti Onos, dan dikenang sebagai penguasa terbesar kerajaan Islam pertama di Jawa. Sunen Gonongjati, salah satu dari sembilan wali yang menyebarkan Islam di Jawa, memperluas Kesultanan Damak ke Jawa tengah dan timur. {cite:wikipedia-trenggana-en}
+Trenggana (reigned 1521–1546), also called Trenggono, was the third sultan of Demak, succeeding Pati Unus, and is remembered as the third and greatest ruler of Java's first Islamic kingdom. Crowned by Sunan Gunungjati, one of the Wali Songo who spread Islam in Java, he carried Demak's power across central and eastern Java. {cite:wikipedia-trenggana-en}
 
-## Garis keturunan dan kampanye Benten
-Terenggana adalah putra Radin Sang Penakluk, pendiri Damac, dan ibunya, menurut artikel Indonesia, adalah Dewi Murtasma, putri Sunen Ambel; gelar 'Sultan' sendiri kemudian diberikan kepadanya oleh generasi. Ketika aliansi Portugis-Sunda melawan Damac terungkap, ia memerintahkan pada tahun 1527 invasi Benten dan Sunda Kelapa, pelabuhan-pelabuhan Kerajaan Sunda, dan penggantian nama Sunda Kelapa diubah menjadi Jayakarta, dan tanah terbuka menjadikan Kesultanan Benten yang baru, negara vasal Damac di bawah pemerintahan Hasan al-Din. {cite:wikipedia-trenggana-en} {cite:wikipedia-trenggana-id}
+## Rise and the Banten expedition
+Trenggana was a son of Raden Patah, the founder of Demak, and his mother is given by the Indonesian article as Dewi Murthasimah, a daughter of Sunan Ampel. The “sultan” title itself was applied to him only by later generations. After the discovery of the Portuguese–Sundanese alliance directed against Demak, Trenggana ordered the invasion of Banten and Sunda Kelapa, ports of the kingdom of Sunda, in 1527; Sunda Kelapa was renamed Jayakarta, and the conquered territories were made the new sultanate of Banten, a vassal state of Demak under Hasanuddin. {cite:wikipedia-trenggana-en} {cite:wikipedia-trenggana-id}
 
-## Penaklukan Timur dan Kematiannya
-Terenggana memperluas pengaruh Damac ke timur dan menaklukkan sisa-sisa Majapahit, negara Buddha Hindu besar terakhir di Jawa, membawa amunisinya ke Damac, menjadikannya harta kerajaan, mengubah pelabuhan Jawa Timur menjadi Islam dan menaklukkannya. Kampanyenya berakhir dengan pembunuhannya di Banarukan, Jawa Timur pada tahun 1546 — artikel Indonesia mencatat kematiannya pada 1 Mei 1546, dan kelahirannya di Damac pada tahun 1483, keduanya tidak ada dalam artikel bahasa Inggris, dan dua nilai Wikidata yang berbeda (lahir 1522 dan wafat 1548) tidak didukung oleh keduanya. Ia dimakamkan di Bintōro, Damac. {cite:wikipedia-trenggana-en} {cite:wikipedia-trenggana-id} {cite:wikidata-trenggana}
+## Conquest of the east and death
+Trenggana spread Demak's influence eastwards and conquered the remains of Majapahit, the last great Javanese Hindu-Buddhist state; its heirlooms were brought to Demak and adopted as royal treasures of the kraton. Demak Islamised and subjugated the major ports of East Java. His campaigns ended when he was killed at Panarukan in East Java in 1546 — the Indonesian article dates the death to 1 May 1546 and gives his birth, at Demak, in 1483; neither date is in the English article, and Wikidata's divergent values (born 1522, died 1548) are supported by neither. He was buried at Bintoro, Demak. {cite:wikipedia-trenggana-en} {cite:wikipedia-trenggana-id} {cite:wikidata-trenggana}
 
 ## Religion
-Artikel Indonesia mencantumkan sektenya sebagai 'Sunni' dalam kotaknya, sehingga bidang yurisprudensi kosong, dan tidak ada sumber yang membaca catatan ini yang menyebutkan aliran pemikiran yurisprudensialnya. Dokumenter ini adalah seorang raja yang menyebarkan Islam: Sunen Gunongjati pergi ke Jawa Pedalaman Hindu Buddha dan memeluk Islam, serta mendirikan Kesultanan Binten di barat. {cite:wikipedia-trenggana-id} {cite:wikipedia-trenggana-en}
+The Indonesian article's infobox gives his denomination as Sunni, with the jurisprudence field left blank; no source read for this record names a legal school for him. His documented career is that of an Islamising king: crowned by Sunan Gunungjati, he conquered and Islamised the Hindu-Buddhist powers of Java's interior and planted the Banten sultanate in the west. {cite:wikipedia-trenggana-id} {cite:wikipedia-trenggana-en}

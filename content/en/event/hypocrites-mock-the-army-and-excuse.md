@@ -2,29 +2,28 @@
 id: event/hypocrites-mock-the-army-and-excuse
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/hypocrites-mock-the-army-and-excuse.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Sekelompok 'munafik', termasuk Wadi'ah ibn Thabit dan Makhshan ibn Himyar al-Ashja'i, sedang berjalan menuju Nabi saat ia menuju Tabuk. Mereka berkata bahwa melawan Banu al-Asfar tidak sama seperti melawan orang Arab dan besok mereka akan diikat bersama dengan tali. Nabi mengutus Ammar ibn Yasir untuk bertanya kepada mereka, dan mereka pamit karena sedang bertarung dan bermain, dan Allah mewahyukan sebuah ayat dari Surah At-Tawbah tentang mereka. {cite:ibn-hisham-saqqa 4/168-169}
+## Summary
+A band of the "hypocrites" — Wadi'a ibn Thabit and Makhshan ibn Humayr al-Ashja'i among them — came toward the Prophet as he set out for Tabuk, saying that fighting the Byzantines was not like fighting Arabs and that the Muslims would be bound in ropes the next day. The Prophet sent Ammar ibn Yasir to question them; they excused themselves that they had only been talking idly and jesting, and God sent down a verse of Sura al-Tawba about them. {cite:ibn-hisham-saqqa 4/168-169}
 
-## The Novel
-Menurut Ibn Ishaq, ada sekelompok munafik, termasuk Wadi'ah ibn Thabit, saudara Banu Amr ibn Awf, dan Makhshan ibn Himyar al-Ashja'i, sekutu Banu Salama, yang berjalan menuju Nabi saat ia menuju Tabuk. {cite:ibn-hisham-saqqa 4/168}
+## The account
+A band of the hypocrites, in Ibn Ishaq's account — among them Wadi'a ibn Thabit, brother of Banu Amr ibn Awf, and Makhshan ibn Humayr al-Ashja'i, ally of Banu Salama — came toward the Prophet as he set out for Tabuk. {cite:ibn-hisham-saqqa 4/168}
 
-Beberapa dari mereka berkata satu sama lain: Apakah kalian pikir tentara Banu al-Asfar seperti orang Arab yang saling bertarung? Demi Allah, kami akan bertemu kalian besok terikat tali; Ibn Ishaq mengatakan mereka mengatakan itu sebagai peringatan dan peringatan bagi orang beriman. {cite:ibn-hisham-saqqa 4/168}
+They said to one another: do you think battling the Byzantines is like Arabs fighting one another? By God, it is as if we see you tomorrow trussed in ropes — which, Ibn Ishaq says, they said as agitation to frighten the believers. {cite:ibn-hisham-saqqa 4/168}
 
-Mukhshin ibn Himyar mengatakan ia berharap masing-masing dari mereka akan dicambuk seratus cambukan dan tidak ada Al-Qur'an yang diungkapkan terhadap mereka karena pernyataan ini. {cite:ibn-hisham-saqqa 4/168}
+Makhshan ibn Humayr said he wished each man of them could be lashed a hundred lashes rather than that Qur'an should come down about them for this saying of theirs. {cite:ibn-hisham-saqqa 4/168}
 
-Nabi berfirman, seperti yang disampaikan Ibn Ishaq, kepada Ammar ibn Yasir: Orang-orang yang tertangkap karena mereka telah dibakar, maka tinggalkan apa yang mereka katakan. Jika mereka keberatan, katakanlah: Ya, kamu berkata ini dan itu. {cite:ibn-hisham-saqqa 4/168}
+The Prophet, in what reached Ibn Ishaq, said to Ammar ibn Yasir: catch up with the men, for they have been scorched; ask them what they said, and if they deny it, say: rather, you said such and such. {cite:ibn-hisham-saqqa 4/168}
 
-Maka Ammar datang kepada mereka dan menyampaikan hal ini. Mereka datang kepada Nabi untuk meminta maaf, dan Wadi'ah ibn Thabit, sambil memegang pelana unta betinanya, berkata: Wahai Rasulullah, kami hanya bercanda dan bermain; maka ayat 65 Surah At-Tawbah diwahyukan menurut Ibn Ishaq. {cite:ibn-hisham-saqqa 4/168-169}
+Ammar went to them and said that to them; they came to the Prophet making excuses, Wadi'a ibn Thabit holding the girth of his she-camel saying: Messenger of God, we were only talking idly and jesting — and verse 65 of Sura al-Tawba came down, in Ibn Ishaq's account. {cite:ibn-hisham-saqqa 4/168-169}
 
-Mukhshan ibn Himyar berkata: Wahai Rasulullah, namaku dan nama ayahku tetap bersama aku. Dialah yang diampuni dalam ayat ini menurut Ibn Ishaq, sehingga ia disebut Abd al-Rahman, dan ia memohon kepada Allah agar membunuhnya sebagai syahid yang keberadaannya tidak diketahui. Ia dibunuh pada hari Yamama, dan tidak ditemukan jejaknya. {cite:ibn-hisham-saqqa 4/169}
+Makhshan ibn Humayr said: Messenger of God, my name and my father's name have held me back. He was the one pardoned in that verse, in Ibn Ishaq's account; he took the name Abd al-Rahman and asked God to let him be killed as a martyr whose place would be unknown — and he was killed on the day of al-Yamama, no trace of him found. {cite:ibn-hisham-saqqa 4/169}
 
-## Apa yang diposting dalam acara tersebut
-- [[passage/quran-9-65|Al-Qur'an 9:65]]: Terungkap tentang kelompok yang berkata, 'Kami hanya bermain dan bermain,' menurut Ibn Ishaq (hlm. 169).
+## What was revealed in the event
+- [[passage/quran-9-65|Qur'an 9:65]]: revealed about the band who said "we were only talking idly and jesting", in Ibn Ishaq's account (p. 169).
 
 ## Markers of weakness and doubt
-- Ibn Hisham berkata: "Dan disebut Mukhshi" bukan "Makhshan" atas nama Mukhshan bin Himyar (hlm. 168).
-- Ibn Ishaq mengatakan "dalam apa yang telah saya capai" dalam 'Sending Ammar' (hlm. 168); dan menilai mereka sebagai kemunafikan didasarkan pada pernyataan Ibn Ishaq, dan museum tidak menetapkan keputusan.
-- Pengampunan terhadap seorang makhshan dikaitkan oleh Ibn Ishaq dengan puisi tersebut; ini adalah interpretasi yang dikaitkan kepadanya oleh museum, bukan teks bait.
+- Ibn Hisham said: "and it is said Makhshi" in place of "Makhshan" in Makhshan ibn Humayr's name (p. 168).
+- Ibn Ishaq said "in what reached me" for the sending of Ammar (p. 168); judging them hypocrites is Ibn Ishaq's wording, and the museum reaches no verdict.
+- Ibn Ishaq tied Makhshan's pardon to the verse; the museum attributes this interpretation to him, not to the verse's text.

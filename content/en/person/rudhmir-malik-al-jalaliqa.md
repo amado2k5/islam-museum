@@ -2,15 +2,14 @@
 id: person/rudhmir-malik-al-jalaliqa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rudhmir-malik-al-jalaliqa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Rudemir, raja bangsa Galcia hingga tahun 332 H. Sebelum dia, tahta berada di bawah Ordoño, dan sebelumnya Edafonso, seperti yang disebutkan Al-Mas'udi {cite:muruj-al-dhahab p.359-360}.
+Rudhmir, king of the Galicians until 332 AH. Before him the kingship was held by Ordoño, and before him by Adefonso, as al-Mas'udi reports {cite:muruj-al-dhahab p.359-360}.
 
-## Menteri
-Ia mengangkat Umayyah ibn Ishaq sebagai wazirnya dan saudara dari menteri Abd al-Rahman al-Nasir yang terbunuh, dan Umayyah menunjukkan kelemahan umat Muslim kepadanya {cite:muruj-al-dhahab p.359-360}.
+## His vizier
+He made Umayya ibn Ishaq his vizier, the brother of the vizier of Abd al-Rahman al-Nasir who was killed, and Umayya showed him the weak points of the Muslims {cite:muruj-al-dhahab p.359-360}.
 
-## Pertempuran Simancas
-Pertempuran terjadi antara dia dan Abd al-Rahman, penguasa al-Andalus, di Simancas, Shawwal tahun 327 H. Menurut al-Mas'udi, sekitar lima puluh ribu Muslim tewas di sana setelah menyeberangi parit {cite:muruj-al-dhahab p.359-360}.
+## The battle of Simancas
+The battle between him and Abd al-Rahman, lord of al-Andalus, took place at Simancas in Shawwal 327 AH. According to al-Mas'udi, about fifty thousand Muslims were killed there after they had crossed the trench {cite:muruj-al-dhahab p.359-360}.

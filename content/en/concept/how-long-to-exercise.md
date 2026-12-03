@@ -2,14 +2,13 @@
 id: concept/how-long-to-exercise
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/how-long-to-exercise.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Sina mendefinisikan skala latihan berdasarkan tiga hal: warna saat membaik, gerakan yang ringan, dan kondisi serta pembengkakan anggota tubuh selama pertumbuhan; ketika organ-organ ini mulai terlepas dan uap keringat berubah menjadi cairan yang mengalir, latihan harus dihentikan {cite:canon-ibn-sina-print-v1 pp.224-225}.
+## Summary
+Ibn Sina fixes the measure of exercise by three things: the colour while it keeps improving, the movements while they are light, and the state of the organs and their swelling while it keeps growing; when these begin to fall off and the steamy sweat turns into a running ooze, exercise should stop {cite:canon-ibn-sina-print-v1 pp.224-225}.
 
-## Tiga Tanda
-Tiga hal dipantau pada skala latihan: pertama, warna, yang meskipun membaik, berarti masih dini; kedua, gerakan, yang meskipun ringan, berarti masih dini; ketiga, kondisi dan pembengkakan organ, yang meskipun sudah tumbuh, masih berarti organ tersebut masih prematur {cite:canon-ibn-sina-print-v1 p.224}.
+## The three signs
+Three things are watched in the measure of exercise: first the colour, which while it improves means it is still early; second the movements, which while light mean it is still early; third the state of the organs and their swelling, which while it grows means it is still early {cite:canon-ibn-sina-print-v1 p.224}.
 
-## Kapan ini berhenti?
-Ketika kondisi ini mulai memudar dan keringat uap berubah menjadi cairan, Anda sebaiknya berhenti berolahraga {cite:canon-ibn-sina-print-v1 pp.224-225}.
+## When to stop
+When these states begin to fall off and the steamy sweat becomes a running ooze, exercise should be stopped {cite:canon-ibn-sina-print-v1 pp.224-225}.

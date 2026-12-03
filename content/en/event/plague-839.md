@@ -2,13 +2,12 @@
 id: event/plague-839
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/plague-839.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn al-Imad mencatat dalam *Shadhara al-Dhahab* gelombang wabah yang meluas pada tahun 839 H. Gelombang ini dimulai dengan wabah besar di Persia yang berlangsung selama empat bulan, kemudian wabah itu menyebar ke tanah Oman. {cite:shadharat-dhahab}
+## Summary
+Ibn al-Imad, in *Shadharat al-Dhahab*, records a wide wave of plague for 839 AH. It began with a great plague in Persia that lasted four months, and then the epidemic reached the land of Oman. {cite:shadharat-dhahab}
 
-## Distribusi
-Wabah tersebut menyebar di Herat, dan sumber mengatakan bahwa delapan ratus ribu orang meninggal di sana. Wabah kemudian menyebar ke seluruh Yaman, wilayah Berber, dan Abyssinia. {cite:shadharat-dhahab}
+## Spread
+The plague spread in Herat, and the source says it was said that eight hundred thousand people died there. The epidemic then spread through all of Yemen, the lands of the Berbers and Abyssinia. {cite:shadharat-dhahab}
 
-Tanggal peristiwa diambil dari tahun Hijriah. Sumber yang dikutip di sini tidak menyebutkan halaman tertentu; sumber tambahan diperlukan.
+The date of the event is derived from the Hijri year. The source cited here does not name a specific page; it needs an additional source.

@@ -2,11 +2,10 @@
 id: place/budapest
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/budapest.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Budapest adalah ibu kota dan kota terbesar di Hungaria. Halaman ini tidak tercantum dalam volume Kompleks Negara-negara Liaquat yang dibaca museum ini, sehingga halaman ini hanya mengandalkan apa yang tercatat dalam catatan Jerman.
+Budapest is the capital and largest city of Hungary. It does not appear in the two volumes of Yaqut's Mu'jam al-buldan read for this museum, so this page rests only on what the German gazetteer records.
 
 ## In the iDAI.gazetteer
-iDAI.gazetteer dari Institut Arkeologi Jerman mencantumkan tempat ini dengan nomor 2061547 sebagai tempat berpenduduk, dengan nama pilihan 'Budapest.' Nama induk dalam hierarki adalah register bernama 'Ostungarn.' Register ini mencatat nama-nama dalam bahasa Inggris, Jerman, Latin ('Aquincum'), dan Yunani, serta dalam bahasa Arab sebagai 'Budapest', menghubungkan tempat ini dengan nomor geom 3054643, pengenal tempat di Arakny 474, dan catatan Perpustakaan Nasional Jerman 4008684-7. {cite:idai-gazetteer 2061547}
+The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2061547 as a populated place, with the preferred name «Budapest». Its parent in the hierarchy is a record named «Ostungarn». It records names in English, German, Latin («Aquincum») and Greek, and in Arabic the form «بودابست», and it links the place to GeoNames no. 3054643, to the Arachne place identifier 474 and to the German National Library authority record 4008684-7. {cite:idai-gazetteer 2061547}

@@ -2,17 +2,16 @@
 id: concept/isaba
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/isaba.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam kamus, kata 'isaba' berasal dari 'asb', yang merupakan pembatasan ketat; kata ini digunakan untuk turban atau yang menghubungkan luka {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638}.
+## Summary
+In the lexicon, isaba comes from 'asb, a tight binding; the word is used for a turban and for what binds a wound {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638}.
 
-## Survei Turban
-Menurut laporan Al-Mughira ibn Shu'bah, Hanbal dan Malik mengizinkan penghapusan sorban selama ritual, dengan Malik memberlakukan syarat tertentu. Hanafi tidak mengizinkan menghapusnya; mereka mengangkatnya dan mengelap kepala {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638}.
+## Wiping over the turban
+The Hanbalis and Malikis allow wiping over the turban in ablution, on the report of al-Mughira ibn Shu'ba, with the Malikis imposing conditions. The Hanafis do not allow wiping over it; they lift it and wipe the head {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638}.
 
-## Sujud di atas sorban
-Sujud atas lipatan sorban tidak disukai oleh Hanafi, Maliki, dan Hanbal kecuali ada alasan; Shafi'i tidak mengizinkannya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11639}.
+## Prostration on the turban
+Prostration on the fold of the turban is disliked by the Hanafis, Malikis and Hanbalis unless there is an excuse; the Shafi'is do not allow it {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11639}.
 
-## Apa yang menghubungkan luka
-Dalam kasus kebutuhan, ahli hukum mengizinkan mengelap perban, plester, atau gips daripada mencuci atau mencuci kering {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11639}.
+## What binds a wound
+In cases of need, the jurists permit wiping over a dressing, plaster or splint in place of washing or dry ablution {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11639}.

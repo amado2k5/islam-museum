@@ -1,13 +1,13 @@
 ---
 id: concept/ahl-i-waris
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ahl-i-waris.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/ahl-i-waris.md}
 ---
 
-## Ringkasan
-Istilah Perang umum digunakan di kalangan Muslim di Indonesia, yang berarti pewaris Arab, yang berarti "ahli waris." Istilah ini berasal dari penggunaan bahasa Persia dan mencapai kepulauan Hindia Timur.
+## Summary
+The expression ahl-i waris is commonly used among the Muslim populations of Indonesia, in the sense of the Arabic wārith, meaning "heir." Originating from Persian usage, it has reached the East India archipelago.
 
-## Dalam Ensiklopedia Islam
-Ensiklopedia Islam (edisi kedua) menunjukkan bahwa istilah ini umum digunakan di kalangan Muslim di Indonesia yang berarti pewaris Arab. Istilah ini dipinjam dari penggunaan bahasa Persia dan sampai ke kepulauan. Daftar referensi dalam artikel tersebut merujuk pada studi tentang peminjaman dari bahasa Melayu ke bahasa Arab. {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}
+## In the Encyclopedia of Islam
+The Encyclopedia of Islam (2nd ed.) notes that the expression is commonly used among the Muslim populations of Indonesia in the sense of the Arabic wārith. It is borrowed from Persian usage and thus reached the archipelago. The article's bibliography refers to a study of the borrowings from Malay to Arabic. {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}

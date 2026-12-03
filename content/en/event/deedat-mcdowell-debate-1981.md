@@ -2,18 +2,17 @@
 id: event/deedat-mcdowell-debate-1981
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/deedat-mcdowell-debate-1981.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Debat Durban 1981 antara Ahmed Deedat dan Josh McDowell dalam "Is Christ Crucifixed?". {cite:answering-islam-debates-index}
+## Summary
+The 1981 Durban debate between Ahmed Deedat and Josh McDowell on 'Was Christ Crucified?'. {cite:answering-islam-debates-index}
 
-## Tema Debat
-Deidat mengutip teks Al-Qur'an dalam An-Nisa, 157, dan perselisihan naratif dalam narasi penyaliban, dan MacDowell berargumen dengan kesaksian nubuat dan sumber sejarah. Terjemahan teks dari perdebatan ini tetap menjadi salah satu teks yang paling banyak beredar dalam perdebatan tersebut.
+## The axis of the debate
+Deedat argued from the Qur'anic text of al-Nisa 157 and from the narrative discrepancies in the crucifixion accounts; McDowell argued from the Gospel testimony and historical sources. Its text translation remains one of the most circulated debate texts.
 
 ## The exchange — what each side said
-- **Deedat**: Baja tidak ditetapkan secara Quran — [[passage/quran-4-157|Wanita 157]] Ia menyangkal pembunuhan dan penyaliban mereka serta mengatakan "itu mirip dengan mereka," karena sikap asli Islam menyangkal peristiwa tersebut; ia membacakan laporan kabar baik dalam bacaan yang mempertanyakan korespondensi antara penyaliban, kematian, pemakaman, dan kemunculan.
-- **McDowell**: Membela penyaliban sebagai fakta sejarah — kesaksian dari evangelis Kristen awal dan kesaksian sejarah Kristen awal, serta prinsip "kebenaran sejarah yang paling masuk akal."
-- **Deedat (Tanggapan)**: Narasi Para Penyiar Baik bertentangan dengan detail yang seharusnya tidak bertentangan jika itu adalah wahyu yang dilestarikan; dan ia menyajikan bacaan Al-Qur'an tentang nasib Kristus.
-- **McDowell (balasan)**: Ia membela konsistensi narasi secara esensi dan keberatan dari sumber non-Alkitab.
-- **Bab**: Pertanyaannya tetap menjadi pertanyaan: Wahyu dari kedua belah pihak mengatakan dua pendapat berbeda, dan perdebatan sejarah tidak dapat diselesaikan sendirian. {cite:answering-islam-debates-index}
+- **Deedat**: the crucifixion is not established — [[passage/quran-4-157|al-Nisa 157]] denies their killing and crucifying him and says 'it was made to appear so to them', so Islam's baseline is denial of the event; he read the Gospel passion accounts for their internal mismatches between cross, death, burial and appearances.
+- **McDowell**: defended the crucifixion as historical fact — Gospel testimony, early Christian witnesses, and the 'most reasonable historical explanation' argument.
+- **Deedat (rebuttal)**: the accounts conflict in details they should not conflict on were they preserved revelation; he set out the Qur'anic reading of Christ's fate.
+- **McDowell (rebuttal)**: defended the accounts' essential harmony and the non-biblical source warrants.
+- **The verdict**: the question remained a question: the two scriptures say two different things, and the historical argument alone does not settle it. {cite:answering-islam-debates-index}

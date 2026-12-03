@@ -2,11 +2,10 @@
 id: person/najashi-al-harithi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/najashi-al-harithi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Najashi al-Harithi, seorang penyair yang minum alkohol selama Ramadan. Ali dicambuk delapan puluh cambukan dan dipenjara. {cite:sallabi-ali-vol1 p.306}.
+Al-Najashi al-Harithi, a poet who drank wine during Ramadan. Ali had him flogged eighty lashes and imprisoned him {cite:sallabi-ali-vol1 p.306}.
 
-## Anggur di Ramadan
-Dalam bagian tentang hukuman karena minum alkohol, Al-Negative menyebutkan bahwa Ali memukul penyair Negus Al-Harthi delapan puluh cambukan karena minum alkohol selama Ramadan, lalu memenjarakannya {cite:sallabi-ali-vol1 p.306}. Keesokan harinya, Ali membawanya keluar dan memberinya dua puluh cambukan lagi, mengatakan bahwa cambukan itu karena keberaniannya melawan Tuhan dan memutus puasa di Ramadan {cite:sallabi-ali-vol1 p.306}. Buku ini menyampaikan laporan Ata, berdasarkan otoritas ayahnya {cite:sallabi-ali-vol1 p.306}.
+## Wine in Ramadan
+In the section on the punishment for drinking wine, al-Sallabi reports that Ali flogged the poet al-Najashi al-Harithi eighty lashes for drinking wine during Ramadan, and then jailed him {cite:sallabi-ali-vol1 p.306}. The next day Ali brought him out and gave him twenty more lashes, telling him that the flogging was for his boldness against God and for breaking the fast in Ramadan {cite:sallabi-ali-vol1 p.306}. The book transmits the report from Ata, on the authority of his father {cite:sallabi-ali-vol1 p.306}.

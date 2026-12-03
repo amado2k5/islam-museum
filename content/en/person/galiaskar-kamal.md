@@ -2,17 +2,16 @@
 id: person/galiaskar-kamal
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/galiaskar-kamal.md}
+translators: []
 ---
-## Ringkasan
+## Summary
 
-# Galyaskar Kamal
+# Galiaskar Kamal
 
-Galyaskar Kamal (Galyaskar Kemal; 6 Januari 1879 – 16 Juni 1933) adalah seorang penulis dan dramawan Tatar, yang dianggap sebagai pendiri drama Tatar modern dan karya klasik sastra Tatar. Ia lahir di Kazan dalam keluarga pengrajin bulu, menghabiskan sebagian masa kecilnya di desa ibunya, Nizhnyaya Masra, dan belajar di sekolah Kazan Gusmaniya dan Mukhmadiya antara tahun 1889 dan 1897, bersama dengan sekolah kota Rusia.{cite:wikipedia-galiaskar-kamal-en}{cite:wikipedia-galiaskar-kamal-ru}
+Ğaliäsğar Kamal (Galiaskar Kamal; 6 January 1879 – 16 June 1933) was a Tatar writer, dramatist and playwright, regarded as the founder of modern Tatar drama and a classic of Tatar literature. He was born in Kazan in the family of a furrier craftsman, spent part of his childhood in his mother's village of Nizhnyaya Masra, and studied in the Kazan madrasas Ğosmaniyä and Möxämmädiyä in 1889–1897, alongside a Russian municipal school.{cite:wikipedia-galiaskar-kamal-en}{cite:wikipedia-galiaskar-kamal-ru}
 
-Drama pertamanya, "The Unlucky Young Man," diterbitkan pada tahun 1900, dan ia dianggap sebagai bagian dari sejarah teater Tatar melalui pertunjukan dramanya "The Miserable." Ia aktif bekerja di kelompok Sayar sebagai aktor dan penulis drama, dan setelah tahun 1905, terpengaruh oleh Revolusi Rusia Pertama, tulisannya berkembang dengan drama seperti "The First Theater" dan "The Broke."{cite:wikipedia-galiaskar-kamal-en}
+His first play, "The Unlucky Youth", was published in 1900, and Tatar theatre history is counted from the staging of his play "The Pitiful". He worked actively in the Säyyär troupe as both actor and playwright, and after 1905, impressed by the first Russian revolution, his writing widened in scope with plays such as "The First Theater" and "The Bankrupt".{cite:wikipedia-galiaskar-kamal-en}
 
-Pada Juni 1923, ia dianugerahi gelar pahlawan karya tersebut, dan tak lama kemudian dianugerahi gelar Penulis Drama Rakyat Republik Soviet Tatar Otonom. Ia meninggal di Kazan pada tahun 1933 dan dimakamkan di Pemakaman Pratskoy di kota tersebut. Teater akademik Tatar terkemuka di Kazan masih menggunakan namanya hingga kini.{cite:wikipedia-galiaskar-kamal-ru}{cite:wikipedia-galiaskar-kamal-tt}
+In June 1923 he was awarded the title Hero of Labour, and soon after that of People's Dramatist of the Tatar ASSR. He died at Kazan in 1933 and was buried in the city's Bratskoye cemetery. The leading Tatar theatre in Kazan, the Tatar Academic Theatre, bears his name today.{cite:wikipedia-galiaskar-kamal-ru}{cite:wikipedia-galiaskar-kamal-tt}
 
-Sumber menyebutkan kelahirannya dalam bentuk bertanggal ganda, 25 Desember 1878 menurut kalender Julian, yang di sini disimpan sebagai 6 Januari 1879; terkait kematiannya, infobox artikel Rusia, artikel Tatar, dan Wikidata sepakat pada 16 Juni 1933, sementara pengantar artikel Rusia merujuk pada 8 Juni, pengecualian yang tidak diikuti. Tidak ada sumber yang menyebutkan agama atau sekolahnya — tidak ada artikel yang memuat bidang agama dan Wikidata tidak memiliki nilai agama — dan pendidikannya di sekolah agama adalah pembentukan, bukan dokumentasi, sehingga imannya tercatat sebagai tidak diketahui.
+The sources give his birth in dual-dated form, 25 December 1878 by the Julian calendar, carried here as 6 January 1879; for his death the Russian article's infobox, the Tatar article and Wikidata agree on 16 June 1933, while the Russian article's lead gives 8 June, an outlier not followed. None of the sources names a religion or school for him — no article has a religion field and Wikidata carries no religion value — and his madrasa schooling is formation, not attestation, so his faith is recorded as unknown.

@@ -2,14 +2,13 @@
 id: event/al-hadi-takes-the-fortress-of-the-muhdithin-and-razes-their-houses-286
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-takes-the-fortress-of-the-muhdithin-and-razes-their-houses-286.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Setelah rakyat diusir ke benteng mereka {cite:sira-hadi-ila-al-haqq p.144} [[person/al-hadi-yahya-al-rassi|Al-Hadi]] Ia pergi ke benteng, dan ketika mereka melihatnya berkumpul bersama pasukannya, mereka berteriak kepadanya dan meminta jalan aman; ia kembali ke kemahnya malam itu dan menginap di sana. {cite:sira-hadi-ila-al-haqq p.144}
+After the people were driven back to their fortress {cite:sira-hadi-ila-al-haqq p.144} [[person/al-hadi-yahya-al-rassi|al-Hadi]] went to the fortress and, seeing him with his army gathered, they shouted to him and asked for safe-conduct; he went back to his camp that evening and spent the night there. {cite:sira-hadi-ila-al-haqq p.144}
 
-## menyerah
-Keesokan paginya, ia kembali menemui mereka, dan semua orang keluar dan meminta jalan aman, jadi ia memberikannya; mereka mendengarkan, mematuhi, dan ikut bersamanya ke rumah para "pembuat masalah." {cite:sira-hadi-ila-al-haqq p.144}
+## The surrender
+Next morning he went to them again and they all came out and asked for safe-conduct, which he gave; they heard him and obeyed and went with him to the houses of the "troublemakers". {cite:sira-hadi-ila-al-haqq p.144}
 
-## Pembongkaran dan Kondisi
-Ia memerintahkan pembongkaran rumah-rumah tersebut, dan hal itu pun dilakukan; ia tegas kepada mereka dan mengatakan bahwa jika mereka kembali ke negara mereka, ia akan meminta pertanggungjawaban, sehingga mereka bertanggung jawab dan kembali ke [[place/athafit|Athaviet]]. {cite:sira-hadi-ila-al-haqq p.144} Narasi adalah Zaydi, dinarasikan oleh para pengikut Imam; dan ini diikuti oleh [[event/al-hadi-and-the-wadi-fight-against-the-muhdithin-286]] dan mengarah pada [[event/al-hadi-at-hawth-and-al-ghubayb-and-the-return-to-khiwan-on-1-dhu-al-qada-286]].
+## The demolition and the condition
+He ordered the houses pulled down and they were; he was firm with them over the matter and told them that if they came back to their country he would call them to account for it, and they undertook that and he turned back to [[place/athafit|Athafit]]. {cite:sira-hadi-ila-al-haqq p.144} The account is Zaydi, told by the imam's followers; it follows [[event/al-hadi-and-the-wadi-fight-against-the-muhdithin-286]] and leads to [[event/al-hadi-at-hawth-and-al-ghubayb-and-the-return-to-khiwan-on-1-dhu-al-qada-286]].

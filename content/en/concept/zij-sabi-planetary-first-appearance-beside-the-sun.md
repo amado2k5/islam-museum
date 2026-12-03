@@ -2,11 +2,10 @@
 id: concept/zij-sabi-planetary-first-appearance-beside-the-sun
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-planetary-first-appearance-beside-the-sun.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Keluar dari matahari
-Penampakan pagi pertama Saturnus, Jupiter, dan Mars di timur adalah kemunculan pertama mereka dari sinar matahari setelah matahari melewati mereka. Untuk setiap planet, anomali yang dikoreksi diperiksa: pada nilai tertentu, planet muncul di pagi hari, dan pada nilai lain ditetapkan di malam hari, ketika didominasi oleh matahari dan tertutup oleh sinarnya. Venus dan Merkurius dihitung dengan cara yang sama pada keempat keadaan mereka. {cite:zij-sabi-nallino-byblion p.181}
+## Emerging from under the rays
+The first morning appearance of Saturn, Jupiter and Mars in the east is the first time they emerge from the sun's rays after the sun has passed them. For each planet the corrected anomaly is checked: at a stated value the planet has appeared in the morning, and at another value it sets in the evening, when the Sun overtakes it and hides it with its rays. Venus and Mercury are reckoned in the same way for their four cases. {cite:zij-sabi-nallino-byblion p.181}
 
-## Nilai Off-Text
-Anomali yang disebutkan pada tahap ini diblurkan dalam teks, sehingga tidak diulang; anomali tersebut harus diverifikasi secara awal. {cite:zij-sabi-nallino-byblion p.181}
+## The anomaly values in the text
+The anomaly values given at this point are garbled in the text, so they are not reproduced; they must be checked in the original. {cite:zij-sabi-nallino-byblion p.181}

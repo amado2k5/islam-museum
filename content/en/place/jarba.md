@@ -2,13 +2,12 @@
 id: place/jarba
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/jarba.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Gerba adalah tempat di mana rakyatnya datang kepada nabi [[place/tabuk|Tabuk]] Ia memberinya pajak hak suara, menurut Ibn Ishaq. {cite:ibn-hisham-saqqa}
+Jarba is a place whose people came to the Prophet at [[place/tabuk|Tabuk]] and gave him the poll tax, according to Ibn Ishaq. {cite:ibn-hisham-saqqa}
 
-Tidak ada koordinat untuk lokasi ini, karena lokasi pastinya tidak pasti.
+No coordinates are given for this place, because its identification is not certain.
 
 ## In Yaqut's Mu'jam al-Buldan
-Yaqub mengatakan bahwa Djerba terbaca seolah-olah itu adalah Ajrib yang feminin, dan bahwa itu adalah sebuah tempat di wilayah Amman, Balqa, Suriah, dekat Pegunungan Sarat di sisi Hejaz, sebuah desa yang termasuk dalam Adhrouh. {cite:mujam-al-buldan-sader-1995 2 p.118} Ia menambahkan bahwa di antara kedua tempat tersebut, terjadi masalah antara dua hakim, Amr ibn al-As dan Abu Musa al-Ash'ari. {cite:mujam-al-buldan-sader-1995 2 p.118} Ia juga menyebutkan Jarbah kedua, yaitu sumur Banu Sa'd ibn Zayd Manat di Tamim antara Basra dan Al-Yamama. {cite:mujam-al-buldan-sader-1995 2 p.118}
+Yaqut says al-Jarba reads like the feminine of al-ajrab, and that it is a place in the district of 'Amman in al-Balqa' in Syria, near the Sarat mountains on the Hijaz side, a village belonging to Adhruh. {cite:mujam-al-buldan-sader-1995 2 p.118} He adds that between the two places took place the matter of the two arbiters, 'Amr ibn al-'As and Abu Musa al-Ash'ari. {cite:mujam-al-buldan-sader-1995 2 p.118} He also lists a second al-Jarba, a well of Banu Sa'd ibn Zayd Manat of Tamim between Basra and al-Yamama. {cite:mujam-al-buldan-sader-1995 2 p.118}

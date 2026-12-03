@@ -2,13 +2,12 @@
 id: event/banu-amir-sack-basra-588
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/banu-amir-sack-basra-588.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pada Safar 588 H, Banu Amir berkumpul dalam jumlah besar di bawah pimpinan seorang putri dan maju pada bulan Maret [[place/basra|Basra]]. Pangeran mereka adalah Muhammad ibn Ismail, yang merupakan wakil dari pemegang provinsi, Pangeran Taghril, dan dimiliki oleh Khalifah al-Nasir. Mereka tiba pada hari Sabtu, tanggal enam Safar. {cite:kamil-ibn-al-athir p. 214-215}
+In Safar 588 AH the Banu Amir gathered in a great number under the leadership of Umayra and marched on [[place/basra|Basra]]. Its amir was Muhammad ibn Isma'il, deputising for its iqta' holder, the amir Tughril, a mamluk of the caliph al-Nasir. They arrived on Saturday, the sixth of Safar. {cite:kamil-ibn-al-athir p. 214-215}
 
-## Pertarungan dan penjarahan
-Pangeran Muhammad keluar untuk menemui mereka, dan pertempuran berlanjut di jalan menuju arena hingga akhir hari. Orang Arab menembus tembok pada malam hari, masuk ke kota, dan menjarah penginapan serta beberapa lingkungan. Kemudian pasukan yang dikumpulkan pangeran dari Basra dan pedesaan dikalahkan. Orang Arab memasuki Basra, menjarah, dan rakyatnya pergi. Orang-orang kembali ke sana kemudian. {cite:kamil-ibn-al-athir p. 214-215}
+## Fighting and plunder
+The amir Muhammad went out to them, and the fighting took place at the Square Road until the end of the day. The Arabs breached the wall by night and entered the town, and plundered the inns and some quarters. Then the forces the amir had gathered from the people of Basra and the countryside were routed. The Arabs entered Basra and plundered it, and its people left it. The people later returned to it. {cite:kamil-ibn-al-athir p. 214-215}
 
-Ibn al-Athir mengatakan ia melihat kisah yang sama pada tahun 593 H. {cite:kamil-ibn-al-athir p. 214-215}
+Ibn al-Athir says that he saw this very same story in the year 593 AH. {cite:kamil-ibn-al-athir p. 214-215}

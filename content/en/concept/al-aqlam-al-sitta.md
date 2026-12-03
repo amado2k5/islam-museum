@@ -2,18 +2,24 @@
 id: concept/al-aqlam-al-sitta
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-aqlam-al-sitta.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/ekhtiar-how-to-read-islamic-calligraphy-2018 scan pp. 25, 26"
+  translator_of: content/ar/concept/al-aqlam-al-sitta.md
 ---
-## Ringkasan
-"Aksara yang diatributkan" adalah teori di mana bentuk huruf ditentukan oleh serangkaian proporsi yang telah dihitung, dan Maryam Ikhtiyar pertama kali mengaitkannya dengan wazir Abbasiyah, seorang kaligrafer [[person/ibn-muqla|Abu Ali Muhammad bin Muqla]] (886–940 M). Dan bersamanya [[person/ibn-al-bawwab|Anak penjaga pintu]] ⁦(ت 1022م)⁩ و [[person/yaqut-al-mustasimi|Yaqut al-Musta'simi]] (wafat 1298 M), dan ketiganya menjadi panutan dalam karakter dan tulisan tangan yang baik bagi generasi kaligrafer. Dengan penularan metode mereka kepada murid-murid, studi kaligrafi dimulai pada abad kesepuluh, menunjukkan pentingnya hubungan antara guru dan murid. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 25}
+## Summary
+"Proportional script" (al-khatt al-mansub) is the theory by which the shapes of letters are calibrated and controlled through a series of ratios; Maryam Ekhtiar credits it first to the Abbasid vizier and calligrapher [[person/ibn-muqla|Abu Ali Muhammad ibn Muqla]] (886–940). With [[person/ibn-al-bawwab|Ibn al-Bawwab]] (d. 1022) and [[person/yaqut-al-mustasimi|Yaqut al-Musta'simi]] (d. 1298) he became a model of character and fine penmanship for later generations; the passing of their styles to pupils was the basis of calligraphic study from the tenth century on, showing the weight of the master–pupil bond. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 25}
 
-## Yayasan Teknik
-Ibn Muqla membangun sistemnya dalam dua bentuk: lingkaran dengan diameter seribu, dan titik spesifik yang dibentuk oleh satu goresan stylus. Di antara prinsip-prinsip tersebut adalah kodifikasi enam pena: [[concept/naskh-script|Transkripsi]] و [[concept/thuluth-script|Ketiga]] و [[concept/muhaqqaq-script|Penyelidik]] و [[concept/rayhan-script|Kemangi]] و [[concept/tawqi-script|Tanda Tangan]] و [[concept/riqa-script|Patch]]. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 25}
+## Geometric basis
+Ibn Muqla built his system on two shapes: a circle whose diameter is the alif, and a rhomboid dot made by one stroke of the reed pen's nib. From these he canonised the six pens: [[concept/naskh-script|naskh]], [[concept/thuluth-script|thuluth]], [[concept/muhaqqaq-script|muhaqqaq]], [[concept/rayhan-script|rayhan]], [[concept/tawqi-script|tawqi']] and [[concept/riqa-script|riqa']]. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 25}
 
-## Pasangan dan fungsinya
-Kadang-kadang keenam tersebut disajikan sebagai pasangan lengkap dari aksara mulia dan tepat: Thuluth dan Naskh, Muhaqqaq dan Rayhan, tanda tangan dan Ruqaʿ, masing-masing dengan tujuan sendiri: menyalin untuk buku biasa dan Al-Qur'an kecil, Muhaqqaq dan Thuluth untuk Al-Qur'an besar, dan Thuluth untuk menghias artefak dan bangunan juga. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 25} Kemangi, tanda tangan, dan lembar untuk dokumen bea cukai, segel, serta dekorasi sampul dan halaman yang dihias. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 26}
+## Pairs and uses
+The six were sometimes presented as complementary pairs of large and small — thuluth–naskh, muhaqqaq–rayhan, tawqi'–riqa' — each suited to a purpose: naskh for ordinary books and small Qur'ans, muhaqqaq and thuluth for large Qur'ans, and thuluth also for objects and buildings. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 25} Rayhan, tawqi' and riqa' served chancery documents, colophons, book covers and carpet pages. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 26}
 
-## Tajweed setelah Ibn Muqla
-Ibn al-Bawwab menambahkan dimensi estetika pada sistem ini, dan hanya sebuah Al-Qur'an kecil yang ditulis di Baghdad pada tahun 1000–1001 M yang tersisa dalam tulisan tangannya (Perpustakaan Chester Beatty, Dublin, MS 1431) dalam salinan yang ditumpuk dengan jelas. Kemudian ia sangat murah hati dengan rubi, dan Qadi Ahmad menyebutkan bahwa ia adalah yang pertama memotong pena dengan sudut, huruf-huruf terpisah dan ketebalannya bervariasi, dan ia melatih banyak di antaranya [[person/ahmad-al-suhrawardi|Ahmad ibn al-Suhrawardi]]. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 26} Lihat [[concept/aqlam-al-kitaba|Pulpen tulis menurut Ibn al-Nadim]].
+## Refinement after Ibn Muqla
+Ibn al-Bawwab added an aesthetic dimension; the only extant work in his hand is a small Qur'an copied at Baghdad in 1000–1001 (Chester Beatty Library, Dublin, MS 1431), in a clear, compact naskh. Yaqut refined the system further; Qadi Ahmad credits him with first cutting the nib at an angle, which gave letters refinement and varied line. He trained many, among them [[person/ahmad-al-suhrawardi|Ahmad ibn al-Suhrawardi]]. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 26} See also [[concept/aqlam-al-kitaba|the pens of writing in Ibn al-Nadim]].

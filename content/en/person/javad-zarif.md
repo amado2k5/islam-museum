@@ -2,25 +2,24 @@
 id: person/javad-zarif
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/javad-zarif.md}
+translators: []
 ---
-# Mohammad Jawad Zarif
+# Mohammad Javad Zarif
 
-Mohammad Javad Zarif (lahir 7 Januari 1960) adalah seorang diplomat dan akademisi Iran, yang menjabat sebagai Menteri Luar Negeri negaranya dari tahun 2013 hingga 2021 dalam pemerintahan Hassan Rouhani, dan sebelumnya sebagai duta besar untuk Perserikatan Bangsa-Bangsa. Artikel Persia mencantumkan tanggal lahirnya sebagai 17 Januari 1338 H, dan artikel ini mencantumkan 7 Januari 1960, berdasarkan biografi Kementerian Luar Negeri, sementara artikel berbahasa Inggris secara eksklusif mencantumkan 8 Januari 1960; tanggal resmi di sini adalah 7 Januari, dan perbedaan tersebut tercatat dalam catatan datanya. {cite:wikipedia-zarif-fa} {cite:wikipedia-zarif-ar} {cite:wikipedia-zarif-en} {cite:wikidata-zarif}
+Mohammad Javad Zarif (born 7 January 1960) is an Iranian career diplomat and academic, foreign minister of Iran from 2013 to 2021 in the government of Hassan Rouhani, and earlier his country's ambassador to the United Nations. The Persian article gives his birth on 17 Dey 1338 and the Arabic article gives 7 January 1960, citing the foreign ministry biography, while the English article alone gives 8 January 1960; the day carried here is 7 January, and the variant is recorded on his data record. {cite:wikipedia-zarif-fa} {cite:wikipedia-zarif-ar} {cite:wikipedia-zarif-en} {cite:wikidata-zarif}
 
-## Masa kecil dan pendidikannya
+## Early life and education
 
-Ia lahir di Teheran dalam keluarga pedagang kaya — yang dalam artikel Persia dan Arab digambarkan sebagai religius dan konservatif, sebuah gambaran tentang masa kecilnya daripada afiliasi pribadinya. Ia bermigrasi ke Amerika Serikat pada usia tujuh belas tahun, belajar di San Francisco State University, kemudian meraih gelar master dan doktor kedua dalam hukum internasional dan politik dari University of Denver pada tahun 1988 dengan tesis tentang bela diri dalam hukum internasional. {cite:wikipedia-zarif-en} {cite:wikipedia-zarif-fa} {cite:wikipedia-zarif-ar}
+Zarif was born in Tehran into a wealthy merchant family — the Persian and Arabic articles describe the family as religious and conservative, a description of his background rather than of his own affiliation. Sent to the United States at seventeen, he studied at San Francisco State University and took a second master's and a doctorate in international law and policy at the University of Denver, completed in 1988 with a thesis on self-defence in international law. {cite:wikipedia-zarif-en} {cite:wikipedia-zarif-fa} {cite:wikipedia-zarif-ar}
 
 ## Career
 
-Ia menjabat sebagai Wakil Menteri Luar Negeri untuk Urusan Hukum dan Internasional dari 1992 hingga 2002, dan Perwakilan Tetap untuk Perserikatan Bangsa-Bangsa dari 2002 hingga 2007. Sebagai Menteri Luar Negeri dari 15 Agustus 2013 hingga 25 Agustus 2021, ia memimpin pihak Iran dalam negosiasi dengan kelompok P5+1 yang menghasilkan Rencana Aksi Komprehensif Bersama pada 14 Juli 2015. Pengunduran dirinya ditolak pada Februari 2019, sehingga ia tetap menjabat. Pada Agustus 2024, ia kembali ke pemerintahan sebagai Wakil Presiden Urusan Strategis dalam pemerintahan Pezeshkian dan meninggalkan posisi tersebut pada Maret 2025. {cite:wikipedia-zarif-en} {cite:wikipedia-zarif-fa}
+He served as deputy foreign minister for legal and international affairs from 1992 to 2002 and as permanent representative to the United Nations from 2002 to 2007. As foreign minister from 15 August 2013 to 25 August 2021 he led the Iranian side of the negotiations with the P5+1 that produced the Joint Comprehensive Plan of Action of 14 July 2015. His February 2019 resignation was rejected and he remained in post. In August 2024 he returned to government as vice president for strategic affairs under President Pezeshkian, leaving that post in March 2025. {cite:wikipedia-zarif-en} {cite:wikipedia-zarif-fa}
 
 ## Religion
 
-Ia mencatat agamanya sebagai tidak diketahui. Tidak ada teks dalam artikel apa pun yang menyebutnya sebagai sekte atau afiliasi: deskripsi dalam artikel Persia tentang keluarganya sebagai religius adalah latar belakang keluarga, dan frasa "fanatik agama" dikutip dalam judul artikel opini tahun 2014. Kotak artikel mencantumkan agama Islam dan sekte Syiahnya secara umum, kotak artikel Urdu mencantumkan Syiah Dua Belas, dan hanya memuat Wikidata Syiah secara umum — ini adalah satu keluarga kotak dan data yang terorganisir, tidak dicatat sesuai aturan sumber museum; bacaan tersebut disimpan dalam catatan datanya. {cite:wikipedia-zarif-ar} {cite:wikipedia-zarif-ur} {cite:wikidata-zarif} {cite:wikipedia-zarif-fa}
+His faith is recorded as unknown. No article text names a school or affiliation for him: the Persian text's description of his family as religious is family background, and the "religious zealot" phrase it cites is the headline of a 2014 opinion piece. The Arabic infobox gives his religion as Islam and his sect as the Shia in general, the Urdu infobox gives Twelver Shia, and Wikidata carries Shia Islam in general only — a single infobox and structured-data family, which under the museum's two-source rule does not record a value; the readings are preserved on his data record. {cite:wikipedia-zarif-ar} {cite:wikipedia-zarif-ur} {cite:wikidata-zarif} {cite:wikipedia-zarif-fa}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

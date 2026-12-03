@@ -2,21 +2,20 @@
 id: person/azad-moopen
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/azad-moopen.md}
+translators: []
 ---
 
 ## Summary
 
-Azad Mobin (lahir 1953) adalah seorang dokter dan pengusaha kesehatan asal India dari Kalpakancherry, distrik Malappuram, Kerala. Ia adalah pendiri dan ketua AsterDM Healthcare Group, sebuah kelompok yang ia dirikan dengan klinik satu dokter di Dubai pada tahun 1987 dan dibangun hingga menjadi salah satu penyedia layanan kesehatan swasta terbesar di Teluk dan India, dengan lebih dari 377 fasilitas. Ia menerima Pravasi Bharatiya Saman Medal pada tahun 2010 dan Padma Shri Medal pada tahun 2011. {cite:wikipedia-azad-moopen-en} {cite:wikidata-azad-moopen}
+Azad Moopen (born 1953) is an Indian physician and healthcare entrepreneur from Kalpakanchery in Malappuram district, Kerala, the founder and chairman of Aster DM Healthcare, the Dubai-based group he began with a single-doctor clinic in 1987 and built into one of the largest private healthcare providers in the Gulf and India, with more than 377 facilities. He received the Pravasi Bharatiya Samman in 2010 and the Padma Shri in 2011. {cite:wikipedia-azad-moopen-en} {cite:wikidata-azad-moopen}
 
 ## Life
 
-Mobin lahir pada tahun 1953 di Kalpakancherry, Kerala; artikelnya menyebutkan ulang tahunnya dalam dua format: infobox dan teks biografi awal yang diberikan pada 28 Juli 1953, sementara pengantar dan Wikidata memberikan 15 April 1953, kedua versi tersebut tersimpan dalam catatannya. {cite:wikipedia-azad-moopen-en} {cite:wikidata-azad-moopen} Ia meraih gelar Sarjana Kedokteran dengan Medali Emas dan menyelesaikan pelatihan pascasarjana di Government Medical College di Kozhikode, kemudian pindah ke Dubai pada tahun 1987. {cite:wikipedia-azad-moopen-en} Ayahnya, Mandayaborath Ahmed Oni Mobin, menikah dengan Nasira Azad, dan anak-anaknya adalah Alicia Mobin, yang bekerja di kelompok tersebut. {cite:wikipedia-azad-moopen-en} Dalam kehidupan publik, ia adalah presiden pendiri Indian Muslim Association di UEA dan wakil presiden Safi, dua rotasi yang terdokumentasi di sini sebagai aktivitas publik yang terdokumentasi. {cite:wikipedia-azad-moopen-en}
+Moopen was born in 1953 at Kalpakanchery in Kerala; his article gives the day twice over, its infobox and early-life text giving 28 July 1953 and its lead and Wikidata giving 15 April 1953, and both readings are preserved in his record. {cite:wikipedia-azad-moopen-en} {cite:wikidata-azad-moopen} He took his MBBS as a gold medallist, and his postgraduate training, at the Government Medical College in Kozhikode, and moved to Dubai in 1987. {cite:wikipedia-azad-moopen-en} His father was Mandayapurath Ahmed Unni Moopen; he is married to Naseera Azad, and their children include Alisha Moopen, who works in the group. {cite:wikipedia-azad-moopen-en} In community life he is the founding chairman of the Association of Indian Muslims in the UAE and a vice chairman of SAFI, roles recorded here as his documented public activity. {cite:wikipedia-azad-moopen-en}
 
 ## Work
 
-Mobin mendirikan Aster di Dubai pada tahun 1987, sebuah klinik untuk satu dokter. {cite:wikipedia-azad-moopen-en} Perusahaan ini berkembang menjadi Aster DM Healthcare, yang mengoperasikan rumah sakit, klinik, dan apotek dengan nama Aster dan Medicare di negara-negara Teluk dan India, dengan lebih dari 377 fasilitas di tujuh negara menurut artikel tersebut. {cite:wikipedia-azad-moopen-en} Pravasi Bharatiya Saman menerima Penghargaan India Overseas India pada tahun 2010 dan Medali Padma Shri pada tahun 2011. {cite:wikipedia-azad-moopen-en}
+Moopen founded Aster in Dubai in 1987 as a single-doctor clinic. {cite:wikipedia-azad-moopen-en} It grew into Aster DM Healthcare, operating hospitals, clinics and pharmacies under the Aster and Medcare names across the Gulf states and India, with more than 377 facilities in seven countries at the article's count. {cite:wikipedia-azad-moopen-en} He received the Pravasi Bharatiya Samman, India's award for overseas Indians, in 2010, and the Padma Shri in 2011. {cite:wikipedia-azad-moopen-en}
 
 ## Sources
 

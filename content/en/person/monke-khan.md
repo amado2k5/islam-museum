@@ -2,14 +2,13 @@
 id: person/monke-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/monke-khan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Mongke Khan putra Tului putra Genghis Khan, Khan Agung. Menggantikan Oceidi. Ia adalah saudara dari [[person/hulagu|Hulagu]] و [[person/qubilay-khan|Kupilai]]. {cite:tarikh-ibn-khaldun-ibar p.1536}
+Mongke Khan ibn Tolui ibn Genghis Khan, the Great Khan. He succeeded Ogedei. He was the brother of [[person/hulagu|Hulagu]] and [[person/qubilay-khan|Qubilai]]. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
-## Dalam narasi Ibn Khaldun
-Anak-anak Shaghtai menunjuk paman dari pihak ayah mereka ke tanah di belakang Sungai Oxus, sesuai dengan wasiat Genghis Khan kepada ayah mereka. Saudaranya Birke, raja Kabshaq, mendesaknya untuk merebut tanah kekhalifahan dan memberikan izin untuk melakukannya. {cite:tarikh-ibn-khaldun-ibar p.1536}
+## In Ibn Khaldun's account
+The sons of Chaghatai appointed their paternal uncle over the lands beyond the Oxus, in execution of Genghis Khan's testament to their father. His brother Berke, king of the Qipchaq, urged him to seize the lands of the caliphate, and he gave permission. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
-Ia mengetahui perintah Ismaili, mengirim saudaranya Hulagu untuk melawan mereka, dan mengirim seorang pria suku untuk menyerang wilayah Khitay. Hulagu menyerang Ismaili, merebut benteng mereka, lalu berbaris ke Baghdad. {cite:tarikh-ibn-khaldun-ibar p.1536}
+He learned of the affair of the Isma'ilis, and sent his brother Hulagu to fight them, and sent Qubilai to raid the lands of Khitai. Hulagu struck the Isma'ilis and took their fortresses, and then marched to Baghdad. {cite:tarikh-ibn-khaldun-ibar p.1536}

@@ -2,41 +2,40 @@
 id: person/ali-dawah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-dawah.md}
+translators: []
 ---
-## Ringkasan
-Ali Dawah adalah seorang pengkhotbah dan pembuat konten YouTube asal Inggris, dikenal karena debat-debatnya di Speakers' Corner di Hyde Park, London, yang merupakan tempat tradisional untuk debat terbuka publik. {cite:islamicinfocenter-ali-dawah} {cite:youtube-ali-dawah}
+## Overview
+Ali Dawah is a British Muslim YouTuber and street preacher, known for his debates and conversations at Speakers' Corner in London's Hyde Park, the traditional open-air venue for public debate. {cite:islamicinfocenter-ali-dawah} {cite:youtube-ali-dawah}
 
-Biografi yang diterbitkan menyebutkan bahwa nama aslinya adalah Erdi Kilic, dan bahwa ia tumbuh besar di London dalam keluarga Kurdi yang berasal dari Kayseri, Turki. Masa kecilnya sebagian besar tidak beragama, dan masa remajanya penuh masalah di sekolah serta terlibat dalam geng lokal, menurut kisahnya sendiri. {cite:islamicinfocenter-ali-dawah}
+Published biographies give his birth name as Erdi Kılıç and record that he grew up in London in a Kurdish family with roots in Kayseri, Turkey; by his own account his upbringing was largely non-religious and his teenage years involved trouble at school and involvement with local gangs. {cite:islamicinfocenter-ali-dawah}
 
-Menurut apa yang ia gambarkan sebagai dirinya sendiri, ia memeluk Islam sekitar tahun 2012, menggambarkannya sebagai titik balik setelah itu ia meninggalkan gaya hidup lamanya, lalu keluar ke jalan dengan kamera pada tahun 2013 untuk berbagi apa yang ia pelajari kepada orang lain. {cite:islamicfinder-ali-dawah} {cite:islamicinfocenter-ali-dawah}
+By his own account he embraced Islam around 2012, describing it as the turning point at which he gave up his previous lifestyle; in 2013 he stepped onto the streets with a camera to share what he had learned. {cite:islamicfinder-ali-dawah} {cite:islamicinfocenter-ali-dawah}
 
-Biografi yang diterbitkan bertentangan dengan tanggal dan tempat lahirnya, sehingga museum tidak mencatat tanggal lahirnya.
+The published biographies conflict on his birth date and birthplace, so the museum records no birth date for him.
 
-## Karier dan Karya
-Ia meluncurkan channel YouTube-nya pada September 2013 dengan video rekaman di Preachers' Corner, membangun kontennya di dialog jalanan, debat agama, dan menjawab pertanyaan serta keraguan umum tentang Islam, dengan gaya yang memadukan humor dengan diskusi serius dan khususnya ditujukan untuk penonton muda. {cite:islamicinfocenter-ali-dawah}
+## Career and work
+He launched his YouTube channel in September 2013 with videos recorded at Speakers' Corner, building his content around street interviews, religious debates, and answers to common questions and misconceptions about Islam, in a style mixing humour with serious discussion and aimed particularly at younger viewers. {cite:islamicinfocenter-ali-dawah}
 
-Menurut sensus Oktober 2026, jumlah pelanggan salurannya mencapai sekitar 1,36 juta, angka yang terus berubah di antara platform. {cite:youtube-ali-dawah}
+His channel had about 1.36 million subscribers as of October 2026, a platform figure that changes constantly. {cite:youtube-ali-dawah}
 
-Ia ikut mendirikan "Salam Initiative," sebuah proyek yang bertujuan mengajarkan orang-orang di seluruh dunia cara melakukan shalat, wudhu, dan membaca Al-Qur'an. Entitas yang menerbitkan profilnya mencatat bahwa proyek ini telah mengajarkan puluhan ribu orang cara berdoa. {cite:islamicfinder-ali-dawah}
+He co-founded the Salam Initiative, a project whose goal is teaching people across the globe how to perform Salah, Wudu, and read the Quran; the profile publishing this records that the project has taught tens of thousands of people how to pray. {cite:islamicfinder-ali-dawah}
 
-Ia mengatakan bahwa ia tidak pernah dibayar atas pekerjaan misinya dan ia melakukannya secara gratis, menurut profilnya. {cite:islamicfinder-ali-dawah}
+He maintains that he has never taken a payment for his dawah work and does it completely for free, according to the profile. {cite:islamicfinder-ali-dawah}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sumber, bukan sebagai penilaian oleh museum.
+## Positions and criticism
+This section should be read as a presentation of different positions reported by the sources, not as a verdict of the museum on them.
 
-Salah satu profil menggambarkan Ali Da'wah sebagai sosok yang terpolarisasi dan sering menjadi bahan diskusi di dalam maupun di luar komunitas Muslim. Dilaporkan bahwa perdebatan sengit antara dia dan aktivis Tommy Robinson mendapat liputan luas, dengan beberapa penonton memujinya karena menghadapi Robinson secara langsung, sementara yang lain merasa konfrontasi itu justru memperdalam ketegangan daripada mendorong dialog. {cite:islamicinfocenter-ali-dawah}
+One profile describes Ali Dawah as a polarising figure who is frequently discussed and disputed, inside and outside Muslim communities, and reports that a widely shared, heated exchange with the activist Tommy Robinson drew split reactions: some viewers praised him for directly challenging Robinson, while others felt the confrontation deepened tensions rather than encouraging dialogue. {cite:islamicinfocenter-ali-dawah}
 
-Posisinya dalam isu seperti hak-hak gay, feminisme, dan poligami telah memicu reaksi keras, termasuk kritik dari komunitas Muslim yang melihat beberapa posisinya sebagai sesuatu yang memecah belah secara tidak perlu, sementara para pendukungnya melihatnya sebagai penyampai posisi Islam tradisional tanpa permintaan maaf, menurut sumber yang sama. {cite:islamicinfocenter-ali-dawah}
+His statements on subjects including LGBTQ+ rights, feminism and polygamy have drawn significant backlash, including from within Muslim communities, with critics arguing that some of his positions are needlessly divisive, while supporters counter that he is articulating traditional Islamic positions without apology, according to the same source. {cite:islamicinfocenter-ali-dawah}
 
-Sebuah ensiklopedia komunitas YouTuber (Wikipedia) merekam kontroversi atas pernyataan yang ia buat di bagian orator pada tahun 2018 dan 2020, di mana ia menjawab pertanyaan tentang pernikahan bagi mereka yang sudah mencapai masa pubertas. Jawabannya memicu kritik luas dan didokumentasikan di sini sesuai dengan laporan sumber. {cite:wikitubia-ali-dawah}
+A community wiki for YouTubers (Wikitubia) records controversy over answers he gave at Speakers' Corner in 2018 and 2020 when asked about marriage for a girl who has reached puberty, answers that drew wide criticism; they are documented here as that source reports them. {cite:wikitubia-ali-dawah}
 
-Para kritikus menuduhnya secara selektif mengedit dialog dan salah menggambarkan supervisor mereka, dan profil tersebut menggambarkan tuduhan tersebut sebagai fakta yang diperdebatkan daripada fakta yang sudah ditetapkan, serta melaporkan bahwa ia secara terbuka membela rekam jejaknya. {cite:islamicinfocenter-ali-dawah}
+Critics have also accused him of selectively editing conversations and mischaracterising people he has debated; the profile describes these as contested claims rather than settled facts, and reports that he has defended his record publicly. {cite:islamicinfocenter-ali-dawah}
 
 ## Personal life
-Al-Seer menyebutkan bahwa ia telah menikah sejak 2017 dan memiliki anak, tanpa detail keluarga yang dikonfirmasi, dan museum tidak akan menerbitkan apa pun lebih dari itu. Ali Daawa secara terbuka berbicara tentang infeksi retinitis pigmentosa-nya, penyakit yang secara bertahap membuatnya kehilangan penglihatan, mengatakan ia sedang menyesuaikan diri dengan sisa penglihatannya dan terus bekerja, menurut profil yang ia kutip di salah satu podcast. {cite:islamicinfocenter-ali-dawah} {cite:islamicfinder-ali-dawah}
+Biographies record that he married in 2017 and has children, without consistently confirmed family details, and the museum publishes nothing further. Ali Dawah has spoken publicly about living with retinitis pigmentosa, a condition that is gradually taking his eyesight, saying that he is adapting to the sight he still has and remains determined to continue his work, according to a profile reporting his podcast remarks. {cite:islamicinfocenter-ali-dawah} {cite:islamicfinder-ali-dawah}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## References
+- The defined sources cited above, registered in `data/source/`.
+- Later translations and edits of this article need periodic review with clear update dates.

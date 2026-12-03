@@ -2,23 +2,20 @@
 id: person/hamzah-al-kufi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hamzah-al-kufi.md}
+translators:
+- "Devin (SWE-2 Medium)"
 ---
 
-## Ringkasan
-Hamza ibn Habib al-Zayyat, sang pembaca, Abu 'Amara al-Kufi al-Taymi, mantan mereka, pembaca Kufa dan salah satu dari tujuh pembaca, seorang pertapa yang jujur di antara para ulama kritik dan otentik sejak generasi ketujuh. Ia wafat pada tahun 156 H dan lahir pada tahun 80 H. {cite:taqrib-al-tahdhib p.165}.
+## Summary
+Hamza ibn Habib al-Zayyat al-Qari', Abu Umara al-Kufi al-Taymi, their client — the reader of Kufa and one of the seven canonical qurra'; a truthful ascetic (saduq zahid) in the judgement of the rijal critics, of the seventh layer, who died in 156 or 158 AH having been born in 80 AH {cite:taqrib-al-tahdhib p.165}.
 
-## Biografinya di Taqrib al-Tahdhib
-Ibn Hajar berkata: Hamza ibn Habib al-Zayyat, sang pembaca, Abu 'Amara al-Kufi al-Taymi, orang yang telah dibebaskan: benar, pertapa atau mungkin kesalahan, sejak tahun ketujuh tahun itu, meninggal pada tahun lima puluh enam atau lima puluh delapan, dan lahir pada tahun delapan puluh {cite:taqrib-al-tahdhib p.165}. Dan dalam Kashif al-Dhahabi al-Mudhil tentang perkiraan: Ia membaca dengan beberapa sumber, dan mendengar Talhah ibn Musarrif dan Habib ibn Abi Thabit, dan dari dia Yahya ibn Adam dan Hajjaj al-A'war, dan Ibn Ma'in mempercayainya {cite:taqrib-al-tahdhib p.165}.
+## His entry in Taqrib al-Tahdhib
+Ibn Hajar writes: Hamza ibn Habib al-Zayyat al-Qari', Abu Umara al-Kufi al-Taymi, their client: truthful, ascetic, occasionally erring, of the seventh layer; he died in the year six or eight and fifty and a hundred, and was born in year eighty {cite:taqrib-al-tahdhib p.165}. In al-Dhahabi's Kashif appended to the Taqrib: he recited to several masters and heard Talha ibn Musarrif and Habib ibn Abi Thabit; Yahya ibn Adam and Hajjaj al-A'war transmit from him; Ibn Ma'in declared him trustworthy {cite:taqrib-al-tahdhib p.165}.
 
-## Untuk pengunjung muda
-Hamza al-Zayyat al-Kufi adalah seorang pembaca terkenal dari masyarakat Kufa. Orang-orang mempelajari pembacaannya darinya, menjadikannya salah satu bacaan mutawatir. Selain kepemimpinannya, ia adalah pertapa yang dapat dipercaya menurut para ulama hadits.
+## For younger visitors
+Hamza al-Zayyat al-Kufi was a famous reciter of Kufa whose reading people took from him until it became one of the transmitted readings; alongside his imamate in recitation he was an ascetic and a reliable authority for the hadith scholars.
 
-## Catatan untuk Peneliti
-- Biografinya dalam Taqrib al-Tahdhib, wafat 1518 (Survei Koleksi Buku, hlm. 165); judul "Al-Qari" dan keterlibatannya sebagai salah satu penulis bacaan tersebut secara eksplisit dinyatakan dalam teks yang sama.
-- Ada dua kisah kematiannya: pada tahun lima puluh enam atau lima puluh delapan seratus (156 H/158 H); kelahirannya adalah pada tahun 80 H menurut teks.
-- "Saduq Zahid, mungkin delusi," teks perkiraan dalam gelarnya; disahkan oleh Ibn Ma'in dari Kashif al-Dhahabi pada halaman yang sama.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengidentifikasinya sebagai Hamza ibn Habib al-Zayyat, Abu Amara al-Taymi, klien mereka di Kufa, imam teladan dan ahli pembacaan. Ia lahir pada tahun 1980. Ia biasa membawa minyak dari Kufa ke Helwan, lalu membawa keju dan kenari dari sana. Ia digambarkan sangat taat dan dihormati sebagai imam Kitab Allah. {cite:islamenc 108/10290}.
+## Notes for researchers
+- Taqrib al-Tahdhib entry t. 1518 (Majmu'at al-Kutub scan, p. 165); the epithet "al-Qari'" and his place among the readers are explicit in the text itself.
+- Two death-year reports: 156 or 158 AH; birth in 80 AH per the text.
+- "Saduq, ascetic, occasionally erring" is the Taqrib's own grading; Ibn Ma'in's authentication comes from Kashif al-Dhahabi on the same page.

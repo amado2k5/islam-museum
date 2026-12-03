@@ -2,14 +2,13 @@
 id: event/badr-qulayb
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/badr-qulayb.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-Al-Qalb: Sebuah sumur tertutup di tanah Badr tempat mayat para musyrik yang telah meninggal dibuang [[event/battle-of-badr|Pertempuran]], dan Nabi akan berdiri di atasnya memanggil mereka {cite:mubarakpuri-raheeq p. 225}.
+## Summary
+The Qulayb: a covered well in the land of Badr into which the bodies of the slain polytheists were cast after [[event/battle-of-badr|the battle]], and the Prophet stood over it calling to them {cite:mubarakpuri-raheeq p. 225}.
 
 ## What happened
-Ketika pertempuran berakhir, ia memerintahkan para politeis yang mati dilemparkan ke dalam pot; lalu Nabi berdiri di lantai dan memanggil mereka dengan nama: "Wahai putra si anu, dan putra si anu, apakah kamu dari suku Mardi kepada Nabimu? Apakah kamu menegaskan bahwa Allah lebih setia pada janji-Nya kepadamu?" {cite:mubarakpuri-raheeq p. 225} {cite:mishkat-al-masabih}.
+When the battle ended, the polytheist dead were ordered thrown into the Qulayb; then the Prophet stood at its edge calling them by name: "O so-and-so son of so-and-so, and so-and-so son of so-and-so, were you ill tribesmen to your Prophet? Do you confirm that God fulfilled His promise to you?" {cite:mubarakpuri-raheeq p. 225} {cite:mishkat-al-masabih}.
 
-[[person/umar-ibn-al-khattab|usia]] Dia bertanya kepadanya: Apakah kamu berbicara kepada orang mati yang tidak bisa mendengar? Dia menjawab bahwa mereka mendengar apa yang dia katakan, tidak kurang dari apa yang mereka dengar; Kitab Suci mengatakan bahwa pidato itu adalah teguran dan pernyataan, bukan pertanyaan yang menunggu jawaban {cite:mubarakpuri-raheeq p. 225}.
+[[person/umar-ibn-al-khattab|Umar]] asked him: do you speak to the dead, who cannot hear? He answered that they hear what he says no less than they do; the book says the address was rebuke and declaration, not a question expecting an answer {cite:mubarakpuri-raheeq p. 225}.

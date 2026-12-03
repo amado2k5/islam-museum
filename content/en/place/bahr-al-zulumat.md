@@ -2,8 +2,7 @@
 id: place/bahr-al-zulumat
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/bahr-al-zulumat.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Laut Kegelapan (laut yang mengelilingi Andalusia barat): Laut yang mengelilingi Andalusia barat dan tanah-tanah Inggris. Penulis menyebutkan bahwa pasang surut di sana mengikuti waktu tertentu siang dan malam, dan hal ini dikaitkan dengan angin kencang yang disertai matahari, dan bahwa masyarakat Maghreb menyaksikan hal ini {cite:nuzhat-al-mushtaq-2002 p.93}.
+## Overview
+The Sea of Darkness (the ocean that surrounds the west of al-Andalus): the ocean lying west of al-Andalus and the land of Britain. The author reports that its ebb and flow follow fixed times of the day and night, and he explains this by the stirring of the wind together with the sun, and that the people of the Maghrib witnessed it. {cite:nuzhat-al-mushtaq-2002 p.93}.

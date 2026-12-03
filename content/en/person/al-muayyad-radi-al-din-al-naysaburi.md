@@ -2,11 +2,10 @@
 id: person/al-muayyad-radi-al-din-al-naysaburi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-muayyad-radi-al-din-al-naysaburi.md}
+translators: []
 ---
 ## Overview
-Abu al-Hasan al-Mu'ayyad ibn Muhammad ibn Ali — dari Tus, dari Nishapur, dari tanah air — dijuluki Baradi al-Din; Ia adalah salah satu penyalur hadis tertinggi di antara orang-orang berikutnya, yang bertemu dengan sekelompok tokoh terkemuka dan belajar di antara mereka. {cite:wafayat-ayan}
+Abu'l-Hasan al-Mu'ayyad b. Muhammad b. 'Ali — of Tus by origin, of Nishapur by home — surnamed Radi al-Din; a muhaddith of the highest isnad among the later men, he met a company of notables and took from them. {cite:wafayat-ayan}
 
-## reputasi
-Sahih Muslim mendengar dari ahli hukum Ibn al-Fadl al-Farawi — sahabat terakhir yang masih hidup — Muwatta fi Raya Abu Mus'ab dari Hibat Allah ibn Suwaid al-Sindi, dan tafsir Abu Ishaq al-Thalabi dari al-Abbasa; banyak yang mewariskan kepadanya, dan orang-orang dari Ahwam datang; Ibn Khallikan memegang izin darinya dari Khursan, yang diminta ayahnya pada tahun 610. {cite:wafayat-ayan}
+## His hearing
+He heard Sahih Muslim from the jurist Ibn al-Fadl al-Farawi — last survivor of his companions — the Muwatta in Abu Mus'ab's riwaya from Hibatallah b. Suwayd al-Sindi, and the Qur'an tafsir of Abu Ishaq al-Tha'labi from 'Abbasa; he transmitted much and men journeyed to him from the quarters; Ibn Khallikan holds an ijaza from him out of Khurasan, sought by his father in 610. {cite:wafayat-ayan}

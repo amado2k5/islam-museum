@@ -2,27 +2,27 @@
 id: person/ali-ibn-sahl-al-isfahani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-sahl-al-isfahani.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b109, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/404-405" }
 ---
-## Ringkasan
-Abu al-Hasan Ali ibn Sahl al-Isfahani sang Sufi, tinta dengan hubungan yang tersimpan dalam kebajikan, berjuang untuk menyempurnakan dirinya, menahan diri dari makan selama berhari-hari dan begadang hingga larut malam. Biografi dirinya [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Dalam "[[work/hilyat-al-awliya|Ornamen para santo]]» (Biografi cetak 687) pada halaman 404 dan 405 volume sepuluh. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
+## Summary
+Abu al-Hasan Ali ibn Sahl al-Isfahani al-Sufi, a scholar joined to God and preserved in virtue, who disciplined his own self until he refined it, went for days without food, and spent nights standing. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in [[work/hilyat-al-awliya|Hilyat al-Awliya]] (printed number 687, pages 404 and 405). {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
 
-## Perjuangannya
-Abu Hamid Ahmad ibn Rustam menceritakan bahwa Ali termasuk di antara mereka yang mendukung penolakan diri, karena disiplin dirinya memurnikan dirinya setelah ia tumbuh dalam berkah dan kemewahan. Hal ini mungkin mencegahnya makan selama dua puluh hari, di mana ia akan bermalam berdiri di tempat lain. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
+## His discipline
+Abu Hamid Ahmad ibn Rustam, who is cited as the source, says that Ali was among those helped to oppose the self. He had been raised in luxury and comfort, and his discipline refined him; it sometimes kept him from food for twenty days, during which he stood through the night. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
 
-## Peradilan dan Kesaksian
-Diceritakan dari Abu Abdullah Ahmad ibn Ishaq al-Shammar bahwa ia mendengar Ali ibn Sahl berkata: Saya tidak pernah menjadi penengah kecuali dengan urin saya dan dua saksi; dalam frasa ini, terdapat kata-kata yang tidak jelas dalam survei yang tidak dilaporkan secara rinci. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
+## Judgement and witnesses
+He is reported, through Abu Abd Allah Ahmad ibn Ishaq al-Shammar, to have said that he never submitted a matter to judgement except with a guardian and two witnesses. The sentence has words unclear in the scan, so its full wording is not given. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
 
-## Visi
-Dikatakan bahwa kerinduan menguasainya di awal urusannya, mengalihkan perhatiannya dari makanan dan pekerjaan. Dalam tidurnya, dia melihat bahwa dia telah memasuki Surga, dan dia melihat sebuah istana besar dan tinggi yang dikatakan milik Muhammad ibn Yusuf, lalu istana lain di mana dia diberitahu: 'Untukmu, wahai Abu al-Hasan.' Kemudian seorang wanita muncul kepadanya, yang wajahnya cerah menutupi segalanya, dan wanita itu berbalik, mengatakan dia tidak menginginkan mereka. Kemudian dia mendengar suara yang membacakan bait puisi yang kata-katanya tidak dikutip di sini. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
+## The dream
+He tells that longing overcame him early in his path, distracting him from food and work, and in a doze he saw himself enter Paradise. He saw a great lofty palace, said to belong to Muhammad ibn Yusuf (the figure of printed 686), then another palace in which he was told: this is yours, Abu al-Hasan. A woman whose light overpowered everything appeared, then turned away, saying that he did not desire them. He then heard a voice reciting a line of verse, which he took as addressed to him; the line is not quoted here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
 
-## Suratnya kepada Al-Junaid
-Ali ibn Harun, sahabat Abu al-Qasim al-Junayd, melaporkan bahwa ia membacakan buku Ali ibn Sahl kepada al-Junayd, yang berisi doa besar untuk keberhasilan, persatuan, dan kepuasan, tetapi ia tidak meneruskan seluruh kitab tersebut. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/405}
+## His letter to al-Junayd
+Ali ibn Harun, a companion of Abu al-Qasim al-Junayd, relates that he read a letter that Ali ibn Sahl wrote to al-Junayd, which opens with a long prayer for success, union with God and contentment. The letter is not given in full. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/405}
 
-## Bunuh dia
-Putranya menceritakan bahwa ia mendengar para sahabat Ali ibn Sahl berkata bahwa ia biasa berkata: Kematianku tidak seperti kematianmu karena penyakit dan penyakit, melainkan darah (kata itu tidak jelas dalam penghapusan itu) dan sebuah jawaban. Suatu hari, saat duduk dalam kelompok, ia berkata: 'Labbayk,' dan ia jatuh meninggal. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/405}
+## His death
+His son relates that he heard companions of Ali ibn Sahl say that he used to say: my death will not be like yours, through ailments and sicknesses; it will come by a call that is answered. The first word of this phrase is unclear in the scan, and is not read here. One day, while seated among a company, he said: at your service, and fell dead. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/405}
 
-## Hadis Anas
-Cerita ini diceritakan dari Sulayman ibn Ahmad, dari Ali ibn Sahl al-Sufi al-Isfahani, dari Ibn Mahdi, dari Ali ibn Salih, dari al-Qasim, dari Humayd al-Tawil, dari Anas, sebuah hadis tentang saudara yang mendukung apakah ia penindas atau tertindas, dan bahwa ia mendukung penindas dengan mencegahnya melakukan kesalahan. Kata-katanya tidak dikutip di sini. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/405}
+## A report from Anas
+He relates, through Sulayman ibn Ahmad, from Ali ibn Sahl al-Sufi al-Isfahani, from Ibn Mahdi, from Ali ibn Salih, from al-Qasim, from Humayd al-Tawil, from Anas, a report about helping one's brother whether he is an oppressor or oppressed; helping an oppressor means restraining him from oppression. The wording is not given here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/405}

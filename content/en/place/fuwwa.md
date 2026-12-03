@@ -2,13 +2,12 @@
 id: place/fuwwa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/fuwwa.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Pintu masuk sebuah kota Mesir di cabang Rosetta dari Sungai Nil, dan kartunya menyatakan bahwa Ibn Battuta menyebutkannya dalam perjalanannya ke Damietta; lokasinya belum diverifikasi dalam salinan hasil scan edisi 1958. {cite:rihla-ibn-battuta-1958}
+## Summary
+Fuwwa is an Egyptian town on the Rosetta branch of the Nile. Its record states that Ibn Battuta mentioned it on his way to Damietta, a passage not yet verified in the scanned 1958 edition. {cite:rihla-ibn-battuta-1958}
 
 ## Details
-Fowa terletak di Delta Mesir di cabang Rosetta, dan koordinat yang tercatat pada kartu museum diambil dari basis data GeoNames kota modern dengan nama yang sama. {cite:geonames-gazetteer}
+Fuwwa lies in the Egyptian Delta on the Rosetta branch; the coordinates recorded for it in the museum's card come from the GeoNames entry for the modern town of the same name. {cite:geonames-gazetteer}
 
-Kartu tersebut mencatat bahwa itu adalah tempat yang dilalui Ibn Battuta selama perjalanannya ke Damietta; dan saat meninjau teks Arab Perjalanan Ibn Battuta dalam edisi Perpustakaan Komersial Besar (Kairo, 1958) tidak menampilkan nama tersebut di tempat yang mudah dibaca, sehingga menyebutkannya dalam perjalanan memerlukan verifikasi pada halaman atau sumber tambahan untuk mendukungnya. {cite:rihla-ibn-battuta-1958}
+The card also records it as a place Ibn Battuta passed on his way to Damietta; a review of the Arabic text of the Maktaba Tijariyya al-Kubra edition (Cairo, 1958) has not surfaced the name in the passages read, so its mention in the rihla still needs verification on the page, or an additional supporting source. {cite:rihla-ibn-battuta-1958}

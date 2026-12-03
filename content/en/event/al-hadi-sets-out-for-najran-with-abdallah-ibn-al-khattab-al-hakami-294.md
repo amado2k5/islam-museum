@@ -2,11 +2,10 @@
 id: event/al-hadi-sets-out-for-najran-with-abdallah-ibn-al-khattab-al-hakami-294
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-sets-out-for-najran-with-abdallah-ibn-al-khattab-al-hakami-294.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Hadi berangkat ke Najran di Rajab 294 AH bersama pasukan dan pendukungnya dari Hamdan dan Khawlan, serta bersama Abdullah ibn Al-Khattab Al-Hakami, yang datang kepadanya.
+Al-Hadi set out for Najran in Rajab 294 AH with his troops and supporters from Hamdan and Khawlan, and with Abdallah ibn al-Khattab al-Hakami, who had come to him.
 
 ## Detail
-Ketika al-Hadi memanggil Khawlan dan memerintahkan persiapan perjalanan, ia berangkat bersama seluruh pasukan dan pendukungnya dari Hamdan dan Khawlan. Abdullah ibn al-Khattab al-Hakkami datang kepadanya bersama sekelompok penunggang kuda dan pria, melarikan diri karena takut pada sepupunya al-Futaif ibn Muhammad al-Ahj. Narator menggambarkan al-Futaif sebagai tiran korup yang membenci kebenaran dan rakyatnya; deskripsi ini adalah deskripsi narator dan tidak diulang di sini. Keberangkatan terjadi dalam sepuluh hari terakhir Rajab 294 H.
+When al-Hadi called out to Khawlan and ordered preparations for the journey, he set out with all his troops and his supporters from Hamdan and Khawlan. Abdallah ibn al-Khattab al-Hakami had come to him with a band of horsemen and men, fleeing for fear of his cousin al-Futayf ibn Muhammad al-Ashajj. The narrator calls al-Futayf a corrupt tyrant who hated the truth and its people; that description is the narrator's and is not repeated here. The departure was on the ten days that remained of Rajab 294 AH.

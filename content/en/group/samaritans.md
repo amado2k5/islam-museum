@@ -2,16 +2,12 @@
 id: group/samaritans
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/samaritans.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Menurut Balduri, orang Samaria adalah Yahudi, dan mereka terbagi dua jenis: Konstitusi dan Kushan. {cite:futuh-buldan-maarif-1407 p.215-216}
+According to al-Baladhuri, the Samaritans are Jews, and they are of two kinds: the Dustan and the Kushan. {cite:futuh-buldan-maarif-1407 p.215-216}
 
-## Perdamaian dan Kehormatan
-Abu Ubaidah berdamai dengan mereka di Yordania dan Palestina, dengan syarat mereka menjadi mata-mata dan pemandu bagi Muslim, sebagai imbalan mengenakan pajak atas kepala mereka dan memberi makan tanah mereka. Lihat [[event/treaty-with-samaritans|Perjanjian dengan Orang Samaria]]. {cite:futuh-buldan-maarif-1407 p.215-216}
+## Peace and tribute
+Abu Ubayda made peace with them in Jordan and Palestine, on condition that they be spies and guides for the Muslims, in return for a poll tax on their heads and feeding of their land. See [[event/treaty-with-samaritans|the treaty with the Samaritans]]. {cite:futuh-buldan-maarif-1407 p.215-216}
 
-Al-Baldhuri mengatakan bahwa Yazid ibn Muawiya mengenakan pajak tanah atas tanah mereka dan menetapkan lima dinar per kepala. Tanah mereka kemudian menjadi bagian dari kepemilikan kekhalifahan setelah Wabah Besar Al-Rashid, dan sebagian pajak tanah dicabut dari mereka pada tahun 246 H. {cite:futuh-buldan-maarif-1407 p.215-216}
-
-## In the Encyclopedia of Islamic Content
-Kartu Samaria mengidentifikasi mereka sebagai sekte agama Yahudi yang dinamai menurut Samaria, menyebutkan bahwa mereka hanya mengakui Pentateukh bersama Kitab Yosua dan para Hakim, bahwa Taurat mereka bertentangan dengan versi Yahudi, bahwa mereka adalah sisa-sisa dari mereka yang menetap di Shemik, bahwa qibla mereka adalah Gunung Gerizim antara Yerusalem dan Nablus, bahwa mereka membatalkan semua nubuat di antara bangsa Israel setelah Musa dan Yosua, bahwa mereka menyebut diri mereka Shomrim, yang berarti penjaga hukum, dan bahwa sumber Yahudi tradisional memandang mereka sebagai campuran. Asal-usul mereka menelusuri kembali ke pembagian kerajaan Salomo menjadi dua kerajaan: utara dengan Samaria sebagai ibu kota dan selatan sebagai ibu kotanya Yerusalem {cite:islamenc 109/10462}.
+Al-Baladhuri says that Yazid ibn Mu'awiya set the land tax on their lands and placed five dinars on each head. Their land later entered the estates of the caliphate after the great plague of al-Rashid, and some of the land tax was lifted from them in the year 246 AH. {cite:futuh-buldan-maarif-1407 p.215-216}

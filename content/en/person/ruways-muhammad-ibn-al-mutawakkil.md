@@ -2,13 +2,12 @@
 id: person/ruways-muhammad-ibn-al-mutawakkil
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ruways-muhammad-ibn-al-mutawakkil.md}
+translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
 
-Muhammad bin Al-Mutawakkil Al-Luli Al-Basri, yang dikenal sebagai Al-Ra'is, adalah salah satu Merlin yang menyampaikan pembacaan tersebut [[person/yaqub-al-hadrami|Yaqub al-Hadrami]], dengan [[person/rawh-ibn-abd-al-mumin|Hilang]]. Ia meninggal di Basra pada tahun 238 H. {cite:nashr-dahman-damascus-1345-v1 p. 197}
+Muhammad ibn al-Mutawakkil al-Lu'lu'i al-Basri, known as Ruways, is one of the two transmitters of the reading of [[person/yaqub-al-hadrami|Ya'qub al-Hadrami]], with [[person/rawh-ibn-abd-al-mumin|Rawh]]. He died in Basra in 238 AH. {cite:nashr-dahman-damascus-1345-v1 p. 197}
 
-## Statusnya
+## His standing
 
-Ibn al-Jazari menggambarkannya sebagai imam pembacaan, teguh dalam pembacaan, terampil, tepat, terkenal, dan terampil. Ia mengutip Al-Dani yang mengatakan bahwa ia adalah salah satu sahabat Ya'qub yang paling terampil di belakangnya. {cite:nashr-dahman-damascus-1345-v1 p. 197} Al-Tamr, yang meninggal tak lama setelah 300 H dan menjadi pembaca Basra serta sheikhnya dalam pembacaan, membacakan empat puluh tujuh bacaan lengkap untuknya, diikuti oleh Al-Nakkhas yang meninggal pada tahun 368. {cite:nashr-dahman-damascus-1345-v1 p. 197} Ibn al-Jazari memasang empat puluh satu jalur transmisi dari Ruis. {cite:nashr-dahman-damascus-1345-v1 p. 193}
+Ibn al-Jazari calls him an imam of the reading, firm in it, skilled, exact, famous and adroit, and quotes al-Dani that he was among the most adroit of Ya'qub's companions. {cite:nashr-dahman-damascus-1345-v1 p. 197} Al-Tammar, who died shortly after 300 AH and was the reader of Basra and its shaykh in the reading, read forty-seven complete recitations to him, and then al-Nakhkhas, who died in 368. {cite:nashr-dahman-damascus-1345-v1 p. 197} Ibn al-Jazari sets out forty-one lines of transmission from Ruways. {cite:nashr-dahman-damascus-1345-v1 p. 193}

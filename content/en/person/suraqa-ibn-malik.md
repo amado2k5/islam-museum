@@ -2,22 +2,19 @@
 id: person/suraqa-ibn-malik
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/suraqa-ibn-malik.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Suraqa bin Malik bin Ja'shm Al-Mudlaji, pemilik lokasi pengejaran dan keselamatan di jalur migrasi {cite:mubarakpuri-raheeq pp.168-169}.
+## Summary
+Suraqa ibn Malik ibn Juashum al-Mudlaji is known for the pursuit and the grant of safe conduct on the road of the Hijra. {cite:mubarakpuri-raheeq pp.168-169}.
 
-## The Chase
-Seorang pria dari kaumnya mengatakan bahwa ia melihat seekor unta betina hitam di pantai yang Muhammad dan teman-temannya kira milik Qadid, jadi mereka menyalakannya dan kemudian pergi dengan tombaknya untuk meminta hadiah seratus unta betina; atas hak mereka — untuk menambah penyediaan kebangkitan — mereka adalah dua pendaki dari Qadid pada hari ketiga setelah keberangkatan mereka {cite:mubarakpuri-raheeq pp.168-169} {cite:zad-al-maad}.
+## The pursuit
+A man from his own people told him that he had seen some dark shapes on the coast, which he thought were Muhammad and his companions. Suraqa put him off, then took his spear and set out to claim the prize of one hundred camels. He caught up with the two travellers, as the Zad al-Maad adds, on the third day after they had left, while they were climbing up from Qudayd. {cite:mubarakpuri-raheeq pp.168-169} {cite:zad-al-maad}.
 
-Kudanya tersandung padanya, lalu dia meletakkan tangannya di tanah sampai mencapai lututnya. Dia bersumpah demi para pelayan, dan yang tidak dia sukai keluar. Dia memanggil mereka ke tempat aman, dan mereka berhenti {cite:mubarakpuri-raheeq p.168}. Ia memberitahu mereka bahwa umatnya telah menaruh uang darah di antara mereka, dan ia menawarkan persediaan dan harta, tetapi mereka tidak menahannya. Mereka berkata: 'Lebih ringan dari kami.' Jadi ia meminta surat jaminan, dan Nabi memerintahkan [[person/amir-ibn-fuhayra|Amer bin Fuhaira]] Jadi dia menuliskannya untuknya dalam sebuah karya Adam {cite:mubarakpuri-raheeq p.169}.
+His horse stumbled, and its forelegs sank into the ground up to the knees. He cast lots with the arrows and the result was the one he disliked. He then called out to them for safe conduct, and they stopped. {cite:mubarakpuri-raheeq p.168}. He told them that his people had set a blood-money on them. He offered them provisions and goods, but they did not take anything from him. They said, “Keep this from us.” He asked them for a letter of safe conduct, and the Prophet ordered [[person/amir-ibn-fuhayra|Amir ibn Fuhayra]] to write it for him on a piece of leather. {cite:mubarakpuri-raheeq p.169}.
 
-## "Penjaga mereka"
-Dia kembali dan menemukan orang-orang yang sedang mencari dan mulai berkata: Aku sudah memberitahu kabar itu untukmu, kamu sudah cukup dengan apa yang ada di sini; dan dia menjadi penjaga mereka di awal dan akhir hari {cite:mubarakpuri-raheeq p.169} {cite:zad-al-maad}. Disebutkan dalam warisan bahwa penampilannya dalam wujudnya adalah apa yang dilihat Quraysh sebagai jaminan mereka di hadapan Badr — seperti yang diceritakan dalam laporan yang diceritakan {cite:mubarakpuri-raheeq pp.168-169}.
+## “A guard for them both”
+Suraqa went back and found the people still searching. He told them, “I have settled the matter for you; I have taken care of what is here.” He had been working hard against the travellers at the beginning of the day, and at the end of it he was guarding them. {cite:mubarakpuri-raheeq p.169} {cite:zad-al-maad}. The tradition holds that his appearance, in the form in which Quraysh saw him, gave them reassurance before Badr, as a narrated report. {cite:mubarakpuri-raheeq pp.168-169}.
 
-
-
-## Persahabatannya dengan Nabi dalam Migrasi (Al-Raheeq Al-Makhutum, hlm. 168–169)
-Ia bergabung dengan Nabi dan Abu Bakr, berharap mendapat hadiah. Ketika mendengar bacaan Nabi, ia mengangkat tangan kudanya ke tanah, meminta perlindungan, dan Nabi menulis surat perlindungan di atas sepotong Adam. Kemudian ia kembali dan memberitahu rakyat bahwa ia telah cukup dengan apa yang ada di sini.[[event/hijra-journey-to-medina|Perjalanan Migrasi]]) {cite:mubarakpuri-raheeq p.168} {cite:mubarakpuri-raheeq p.169}.
+## Joining the Prophet during the Hijra
+He joined the Prophet and Abu Bakr, hoping for the reward. When he heard the Prophet recite, his horse's forelegs sank into the ground. He asked for safe conduct, and the Prophet wrote him a letter of safe conduct on a piece of leather. He then went back and told the people that he had taken care of what was there. ([[event/hijra-journey-to-medina|the Hijra journey]]) {cite:mubarakpuri-raheeq p.168} {cite:mubarakpuri-raheeq p.169}.

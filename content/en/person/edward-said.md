@@ -2,73 +2,72 @@
 id: person/edward-said
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/edward-said.md}
+translators: []
 ---
-## Ringkasan
-Edward Said (1 November 1935 – 25 September 2003) adalah seorang profesor sastra Palestina-Amerika di Universitas Columbia, pendiri studi pascakolonial, dan penulis buku "Orientalism" (1978), yang mungkin merupakan karya terkenalnya. {cite:wikipedia-edward-said-en}
+## Summary
+Edward Said (1 November 1935 – 25 September 2003) was a Palestinian-American professor of literature at Columbia University, a founder of postcolonial studies, and the author of Orientalism (1978), probably the best-known of his works. {cite:wikipedia-edward-said-en}
 
-Britannica menggambarkannya sebagai 'Kristen Arab,' merangkum pencapaiannya dalam satu kalimat: Ia menunjukkan dalam 'Orientalism' bagaimana dunia Barat secara historis membangun gambaran yang terdistorsi tentang 'Timur' untuk membenarkan kolonialisme dan bentuk penindasan politik lainnya. {cite:britannica-edward-said}
+Britannica calls him "an Arab Christian" and summarises his achievement in one sentence: in Orientalism he "showed how the Western world had historically constructed distorted images of 'the Orient' to justify colonialism and other forms of political subjugation". {cite:britannica-edward-said}
 
-Ia juga seorang pianis dan kritikus musik, pembela vokal negara Palestina, serta mitra bersama Daniel Barenboim dalam mendirikan East-West Diwan Orchestra. {cite:wikipedia-edward-said-en}
+He was also a pianist and music critic, a public advocate of Palestinian statehood, and, with Daniel Barenboim, a co-founder of the West-Eastern Divan Orchestra. {cite:wikipedia-edward-said-en}
 
-## Kehidupan Awal dan Pendidikan
-Said lahir pada 1 November 1935 di Yerusalem, yang saat itu merupakan Palestina Mandat, dalam keluarga Kristen Palestina; ia memiliki kewarganegaraan Amerika dari ayahnya, Wadi' "William" Said, seorang pengusaha Palestina yang bertugas di Infanteri AS selama Perang Dunia I dan mendirikan perusahaan alat tulis di Kairo pada tahun 1919. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
+## Early life and education
+Said was born on 1 November 1935 in Jerusalem, then in Mandatory Palestine, into a family of Palestinian Christians; he held American citizenship through his father, Wadie "William" Said, a Palestinian businessman who had served in the United States Expeditionary Forces in the First World War and founded a Cairo stationery company in 1919. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
 
-Ibunya, Hilda Said, yang nama gadisnya Musa, berasal dari keturunan Palestina sebagian dan sebagian Lebanon, dan ia dibesarkan di Nazaret; keduanya adalah Kristen Arab dari denominasi Protestan, sehingga Edward tumbuh sebagai Protestan dan memulai pendidikannya di Sekolah St. George yang berafiliasi dengan Gereja Episkopal Anglikan di Yerusalem. {cite:wikipedia-edward-said-en}
+His mother, Hilda Said, née Musa, was of part-Palestinian, part-Lebanese descent and was raised in Nazareth; both of his parents were Arab Christians adhering to Protestantism, and Said was raised Protestant, first attending the Anglican diocese's St George's School in Jerusalem. {cite:wikipedia-edward-said-en}
 
-Keluarga tersebut meninggalkan Yerusalem menuju Kairo saat pecahnya Perang Palestina 1947–1949. Di Kairo, ia mendaftar di Victoria College, di mana artikel berbahasa Inggris menyebutkan ia dikeluarkan pada tahun 1951 karena kenakalan; ia kemudian dikirim ke Northfield Mount Hermon School di Massachusetts, di mana ia meraih peringkat pertama atau kedua dari kelas yang berisi 160 siswa, dan fasih berbahasa Inggris, Prancis, dan Arab. {cite:wikipedia-edward-said-en}
+The family left Jerusalem for Cairo at the onset of the 1947–49 Palestine war, and in Cairo Said attended Victoria College, from which, the English article records, he was expelled in 1951 for troublemaking; he was sent on to Northfield Mount Hermon School in Massachusetts, where he ranked first or second in a class of 160, and he was fluent in English, French and Arabic. {cite:wikipedia-edward-said-en}
 
-Di Princeton, ia meraih gelar AB pada tahun 1957 dan menulis tesisnya bersama André Gide dan Graham Greene. Di Harvard, ia meraih gelar master pada tahun 1960 dan gelar doktor pada tahun 1964. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
+At Princeton he took his AB in 1957, writing his senior thesis on André Gide and Graham Greene, and at Harvard his MA in 1960 and his PhD in 1964. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
 
-## Profesor Columbia
-Pada tahun 1963, Said bergabung dengan departemen Bahasa Inggris dan Sastra Perbandingan di Columbia University, menjadi profesor penuh pada tahun 1969, profesor kursi bar pada tahun 1977, lalu "profesor universitas" pada tahun 1992, peringkat akademik tertinggi di sana. Ia tetap di Columbia hingga wafat, mengajar di lebih dari dua ratus universitas, memegang posisi tamu di Harvard, Stanford, dan Johns Hopkins, serta menjabat sebagai presiden Modern Language Society. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said} {cite:wikipedia-edward-said-ar}
+## The Columbia scholar
+Said joined Columbia University's departments of English and comparative literature in 1963, became a full professor in 1969, the Parr Professor in 1977, and in 1992 a University Professor, the university's highest academic rank; he remained at Columbia until his death, in between holding visiting posts at Harvard, Stanford and Johns Hopkins, lecturing at more than two hundred universities, and serving as president of the Modern Language Association. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said} {cite:wikipedia-edward-said-ar}
 
-Buku pertamanya, Joseph Conrad and the Fiction of Autobiography (1966), berasal dari tesis Harvard-nya, dan bukunya "Beginnings: Intent and Method" (1974) memenangkan Lionel Trilling Prize perdana pada tahun 1976, yang merupakan Trilling Award pertama dari dua Penghargaan Trilling. {cite:wikipedia-edward-said-en}
+His first book, Joseph Conrad and the Fiction of Autobiography (1966), grew out of his Harvard dissertation, and Beginnings: Intention and Method (1974) won the inaugural Lionel Trilling Book Award in 1976, the first of his two Trilling Awards. {cite:wikipedia-edward-said-en}
 
-Pada tahun 1993, ia memberikan kuliah di BBC berjudul "Representasi Intelektual," menyerukan peran intelektual adalah mengatakan kebenaran kepada otoritas. {cite:wikipedia-edward-said-en}
+In 1993 he delivered the BBC Reith Lectures, published as Representations of the Intellectual, arguing that the intellectual's role is to speak truth to power. {cite:wikipedia-edward-said-en}
 
-## 'Orientalisme' dan Intelektual Umum
-Buku "Orientalism," yang diterbitkan pada tahun 1978, berargumen bahwa studi Barat tentang dunia Arab dan Islam dimulai dari gambaran buatan tentang Timur—sebuah sistem bias Eropa Tengah terhadap bangsa Islam Arab dan budaya mereka—dan bahwa studi ini berasal dari agenda politik yang melayani ambisi kolonial; buku ini menetapkan bidang studi pascakolonial, yang dianggap Britannica sebagai salah satu teks akademik paling berpengaruh sejak Perang Dunia II. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
+## Orientalism and the public intellectual
+Orientalism, published in 1978, argued that Western study of the Arab and Islamic world proceeded from a fabricated image of the Orient — a body of Eurocentric prejudice against Arab-Islamic peoples and their culture — and that this scholarship sprang from a political agenda serving colonial ambition; the book founded the field of postcolonial studies, and Britannica counts it among the most influential academic texts published after the Second World War. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
 
-Buku ini memicu perdebatan terkenal dengan sejarawan Bernard Lewis, yang mengkritik Said karena bias orientalisnya. Lewis menanggapi dengan mempertanyakan ilmu pengetahuan Said sendiri, sementara Terry Eagleton menggambarkan karya Said—seperti yang dinyatakan dalam artikel Inggris—sebagai salah satu interpretasi paling subur dan toleran dari citra parsial. {cite:wikipedia-edward-said-en}
+The book drew a famous polemic with the historian Bernard Lewis, whom Said criticised for Orientalist bias; Lewis replied by questioning Said's own scholarship, and Terry Eagleton's more sympathetic verdict — quoted by the English article — calls Said's work "one of the most fertile and most charitable" elucidations of a partial picture. {cite:wikipedia-edward-said-en}
 
-Buku-buku berikutnya membawa argumen ini ke bidang yang lebih luas: "The Palestinian Cause" (1979), "Covering Islam" (1981), "The World, the Text, and the Critic" (1983), "Culture and Imperialism" (1993), yang memperluas analisis ke budaya perlawanan di kalangan penjajah, dan memoar "Out of Place" (1999), yang menceritakan pembentukannya "antara dua identitas yang tidak dapat diterima." {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
+His later books carried the argument outward: The Question of Palestine (1979), Covering Islam (1981), The World, the Text, and the Critic (1983), Culture and Imperialism (1993) — which extended the analysis to the resistance cultures of the colonised — and the memoir Out of Place (1999), which recounts his formation "between two unacceptable identities". {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
 
-Perang Juni 1967 mendorongnya ke politik publik: artikelnya "Taspicing the Arab" (1968) meluncurkan kampanye selama puluhan tahun menentang representasi Arab oleh media Barat, dan dari 1977 hingga 1991 ia menjabat sebagai anggota independen Dewan Nasional Palestina dan mengundurkan diri sebagai protes terhadap Perjanjian Oslo, yang ia kecam sebagai alat penyerahan Palestina. {cite:wikipedia-edward-said-en}
+The June 1967 war turned him toward public politics: his essay "The Arab Portrayed" (1968) opened a lifelong campaign against Western media representation of Arabs, and from 1977 to 1991 he sat as an independent member of the Palestine National Council, resigning over the Oslo Accords, which he denounced as an instrument of Palestinian surrender. {cite:wikipedia-edward-said-en}
 
-Artikelnya tahun 1979, "Zionisme dari Perspektif Korbannya," menegaskan legitimasi tanah air Yahudi dan hak Palestina untuk menentukan nasib sendiri bersama-sama; setelah bertahun-tahun mendukung solusi dua negara, ia berargumen sejak 1999 bahwa hanya solusi satu negara binasional yang dapat mencapai perdamaian sejati. {cite:wikipedia-edward-said-en}
+His 1979 essay "Zionism from the Standpoint of Its Victims" affirmed both the legitimacy of a Jewish homeland and the Palestinian right to self-determination; for years a supporter of a two-state solution, from 1999 he argued that only a binational one-state solution could bring a true peace. {cite:wikipedia-edward-said-en}
 
-Kritiknya terhadap Yasser Arafat menyebabkan Otoritas Palestina melarang bukunya pada tahun 1995, lalu mencabut larangan setelah Arafat memujinya di Camp David pada tahun 2000; saat di sisi terakhir kalinya, ia mengecam invasi Irak tahun 2003 dalam artikel "Resources of Hope" (Al-Ahram Weekly, 2 April 2003), dan berpartisipasi dalam pendirian Inisiatif Nasional Palestina pada tahun terakhirnya. {cite:wikipedia-edward-said-en}
+His criticism of Yasser Arafat led the Palestinian Authority to ban his books in 1995, yet after Arafat praised him at Camp David in 2000 the ban was lifted; while terminally ill he condemned the 2003 invasion of Iraq in "Resources of Hope" (Al-Ahram Weekly, 2 April 2003), and he co-founded the Palestinian National Initiative in his last year. {cite:wikipedia-edward-said-en}
 
-## Kontroversi tentang dilempari batu
-Pada 3 Juli 2000, saat mengunjungi Garis Biru di Lebanon selatan, Saeed direkam saat melempar batu ke menara pengawas Israel, yang memicu liputan luas dan kritik tajam — majalah Commentary menyebutnya "profesor terorisme," pers Arab melaporkan seorang saksi Lebanon bersaksi bertentangan dengan ceritanya, dan Freud Society di Wina membatalkan kuliah yang dijadwalkan akan ia berikan pada 2001. {cite:wikipedia-edward-said-en}
+## The stone-throwing controversy
+On 3 July 2000, visiting the Blue Line in southern Lebanon, Said was photographed throwing a stone toward an Israeli guardhouse, an act that drew wide coverage and sharp criticism — Commentary dubbed him a "Professor of Terror", a Lebanese witness quoted in the Arabic press gave an account at odds with his, and the Freud Society in Vienna cancelled a lecture he was to give in 2001. {cite:wikipedia-edward-said-en}
 
-Interpretasi Said sendiri, seperti yang tercatat dalam artikel yang sama, adalah bahwa penembakan itu adalah kontes keterampilan antara seorang ayah dan anaknya serta "simbol kegembiraan di akhir pendudukan" di Lebanon selatan, dan bahwa itu adalah "kerikil; tidak ada siapa-siapa," dan bahwa ia tidak membahayakan siapa pun; dan Dekan Akademisi Columbia Jonathan Cole menanggapi para pengkritiknya dengan surat lima halaman yang menganggap tindakan itu di bawah hukuman dan membela kebebasan akademisnya, tanpa tindakan disipliner. {cite:wikipedia-edward-said-en}
+Said's own explanation, recorded in the same article, was that the throw was a father-and-son contest of skill and "a symbol of joy at the end of the occupation" of southern Lebanon, that it was "a pebble; there was nobody there", and that no one was endangered; Columbia's provost Jonathan Cole answered his critics with a five-page letter that treated the act as falling short of sanctionable conduct and defended his academic freedom, and no disciplinary action followed. {cite:wikipedia-edward-said-en}
 
-Museum mencatat insiden tersebut dengan kritik dan respons, keduanya dikaitkan dengan sumber-sumber. {cite:wikipedia-edward-said-en}
+The museum records the episode with both the criticism and his reply attributed, as the sources give them. {cite:wikipedia-edward-said-en}
 
-## Musik dan Orkestra Diwan
-Musik mengiringi sastra sepanjang hidup Said: seorang pianis terampil, ia menulis kritik musik untuk majalah The Nation dan menulis "Musical Variations" (1991), "Parallels and Paradoxes" (2002, bersama Daniel Barenboim), dan "In the Late Style" (2006, secara anumerta). {cite:wikipedia-edward-said-en}
+## Music and the Divan Orchestra
+Music ran beside literature through Said's whole life: an accomplished pianist, he wrote music criticism for The Nation and the books Musical Elaborations (1991), Parallels and Paradoxes (2002, with Daniel Barenboim), and the posthumous On Late Style (2006). {cite:wikipedia-edward-said-en}
 
-Pada tahun 1999, bersama Barenboim, ia mendirikan East-West Diwan Orchestra, yang mempertemukan musisi muda Arab dan Israel untuk tampil di seluruh dunia, diikuti oleh Barenboim–Said Foundation di Sevilla; dan pada tahun 2002, kedua pria tersebut berbagi Penghargaan Pangeran Asturias untuk Accord. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
+In 1999 he and Barenboim co-founded the West-Eastern Divan Orchestra, which brings young Arab and Israeli musicians together to perform across the world, followed by the Barenboim–Said Foundation in Seville; in 2002 the two men shared the Prince of Asturias Award for Concord. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
 
-Di antara banyak penghargaan yang ia miliki adalah Penghargaan Sultan Al Owais (1996–1997) — orang Amerika pertama yang menerimanya — Lannan Lifetime Achievement Award pada tahun 2001, dan sekitar dua puluh gelar doktor kehormatan. {cite:wikipedia-edward-said-en}
+Among his many honours were the Sultan Owais Prize for 1996–97 — he was its first American recipient — the Lannan Literary Award for Lifetime Achievement in 2001, and some twenty honorary degrees. {cite:wikipedia-edward-said-en}
 
-## Agama dan Rasa Memiliki
-Bagian ini menyajikan sumber yang tercatat tentang Din Saeed, tanpa penilaian dari museum.
+## Belief and affiliation
+This section reports what the sources record of Said's belief, without a verdict from the museum.
 
-Edward Said bukan Muslim, dan catatan ini tidak menggambarkannya sebagai Muslim. Dua sumber independen membuktikan latar belakang dan latar belakang Kristennya: artikel Wikipedia berbahasa Inggris mencatat bahwa ia lahir dalam keluarga Kristen Palestina, bahwa orang tuanya adalah Kristen Arab dari denominasi Protestan, bahwa ia dibesarkan sebagai Protestan dan pertama kali dididik di sekolah Anglikan di Yerusalem, serta dimakamkan di pemakaman Protestan di Lebanon; dan Encyclopaedia Britannica secara eksplisit menggambarkannya sebagai "Kristen Arab." {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
+Edward Said was not a Muslim, and this record does not present him as one. Two independent sources attest his Christian background and upbringing: the English Wikipedia article records that he was born into a family of Palestinian Christians, that both of his parents were Arab Christians adhering to Protestantism, that he was raised Protestant and educated first at an Anglican school in Jerusalem, and that he was buried in a Protestant cemetery in Lebanon; Encyclopaedia Britannica calls him, in terms, "an Arab Christian". {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
 
-Artikel bahasa Inggris yang sama mencatat posisinya saat dewasa: "Meskipun tumbuh sebagai Protestan, dia menjadi bahagia di La Adria di tahun-tahun terakhirnya," dan para peneliti yang dikutip artikel itu menggambarkannya sebagai "berasal dari latar belakang Kristen, saya tidak tahu pasti, dan mungkin bahkan seorang ateis." {cite:wikipedia-edward-said-en}
+The same English article records his adult position: "although raised Protestant, Said became an agnostic in his later years", and scholars quoted in its references describe him as "of Christian background, a confirmed agnostic, perhaps even an atheist". {cite:wikipedia-edward-said-en}
 
-Ia hadir di museum ini, di antara daftar tokoh berpengaruh di dunia Muslim modern para pendiri, sebagai pemikir Palestina besar yang karyanya membentuk ulang cara dunia Muslim dipelajari dan direpresentasikan — tercatat di sini dengan identitas terdokumentasinya, bukan dengan agama yang tidak ia anut. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
+He stands in this museum, on the founder's list of influential figures of the modern Muslim world, as a major Palestinian intellectual whose work has reshaped how the Muslim world is studied and represented — recorded here under his own documented identity, not under a faith he did not hold. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
 
 ## Death and legacy
-Said meninggal di New York pada 25 September 2003, pada usia 67 tahun, setelah berjuang selama dua belas tahun melawan leukemia limfositik kronis; ia meninggalkan janda Maryam, putranya Wadieh, dan putrinya Njala, dan ia dimakamkan di pemakaman Protestan di Barmana, Lebanon. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
+Said died in New York on 25 September 2003, aged 67, after a twelve-year struggle with chronic lymphocytic leukaemia; he was survived by his wife Mariam, his son Wadie and his daughter Najla, and was buried in the Protestant Cemetery at Brummana in Lebanon. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
 
-Saat ini, sekolah ini menggunakan namanya sebagai Edward Said Chair for Modern Arabic Studies di Columbia, Edward Said National Institute of Music di Palestina (berganti nama menjadi Birzeit University School of Music pada tahun 2004), dan Barenboim–Said Academy di Berlin, yang dibuka pada tahun 2012. {cite:wikipedia-edward-said-en}
+His name now marks the Edward Said Chair of Modern Arab Studies at Columbia, the Edward Said National Conservatory of Music in Palestine (renamed from Birzeit University's music school in 2004), and the Barenboim–Said Academy in Berlin, opened in 2012. {cite:wikipedia-edward-said-en}
 
-## Referensi
-- Artikel Wikipedia bahasa Inggris "Edward Said" (ulasan 1381190735); artikel Wikipedia Arab "Edward Said" (ulasan 77032882); artikel Wikipedia Urdu "Edward Said" (ulasan 9113683); elemen Wikidata Q201538; entri Britannica "Edward Said" (diedit 15 Oktober 2026).
-- Perbedaan yang belum terselesaikan yang tercatat: Tanggal kematian menurut artikel Arab dan Britannica, dan batu nisan yang disebutkan dalam artikel bahasa Inggris adalah 25 September, dan di awal artikel yang sama serta awal artikel Urdu adalah 24 September—diikuti oleh 25 September. Ia meraih gelar PhD Harvard pada tahun 1964 dalam bidang bahasa Inggris dan Britannica, dan pada tahun 1963 dalam bahasa Arab. Kelas sekolahnya dalam bahasa Inggris adalah di Victoria College di Kairo pada tahun 1951, dan dalam bahasa Arab di Victoria College di Alexandria pada tahun 1950.
+## References
+- English Wikipedia article "Edward Said" (revision 1381190735); Arabic Wikipedia article «إدوارد سعيد» (revision 77032882); Urdu Wikipedia article «ایڈورڈ سعید» (revision 9113683); Wikidata item Q201538; Encyclopaedia Britannica entry "Edward Said" (revised 15 October 2026).
+- Conflicts recorded, not resolved: the death date is given as 25 September by the Arabic article, Britannica and the gravestone the English article reports, but as 24 September in the English article's own lead and the Urdu article's lead — 25 September is followed. The Harvard PhD year is 1964 in the English article and Britannica, 1963 in the Arabic article. The school expulsion is placed at Victoria College, Cairo, in 1951 by the English article, but at Victoria College, Alexandria, in 1950 by the Arabic article.

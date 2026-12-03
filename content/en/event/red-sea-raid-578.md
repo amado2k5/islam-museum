@@ -2,17 +2,16 @@
 id: event/red-sea-raid-578
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/red-sea-raid-578.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada tahun 578 H, Arnat, pemilik Karak, membangun ([[person/raynald-de-chatillon|Renault de Châtillon]]) sebuah armada, dan ia membawa bagian-bagian ke Laut Ayla lalu mengumpulkan dan memuat dengan jet tempur. Pasukannya bergerak dalam dua divisi. {cite:kamil-ibn-al-athir p. 117-118}
+## Overview
+In 578 AH Arnat, lord of Karak ([[person/raynald-de-chatillon|Reynald of Châtillon]]), built a fleet; its parts were carried to the Red Sea of Aila, assembled and loaded with fighting men. His forces set out in two divisions. {cite:kamil-ibn-al-athir p. 117-118}
 
-## Serangan
-Salah satu dari dua kelompok mengepung benteng Ayla dan mencegah penduduknya mencapai perairan. Kelompok lainnya bergerak menuju 'Aydhab, menjarah pantai dan merebut kapal-kapal Islam beserta pedagangnya. Orang-orang tersebut tidak pernah mengenal orang Frank di laut ini. Ibn al-Athir menyebutkan bahwa mereka berniat memasuki Hijaz, Mekah, Madinah, dan kemudian Yaman. {cite:kamil-ibn-al-athir p. 117-118}
+## The raid
+One division besieged the fortress of Aila and prevented its people from reaching the water. The second made for Aydhab, plundered the coasts, and seized the Muslim ships and their merchants. People had not known a Frank on this sea before. Ibn al-Athir says they intended to enter the Hijaz, Mecca and Medina, and then Yemen. {cite:kamil-ibn-al-athir p. 117-118}
 
-## Balas
-Siapkan [[person/al-malik-al-adil-ayyub|Raja yang Adil]], wakil saudaranya Salah al-Din di Mesir, armada yang dipimpin oleh [[person/husam-al-din-lulu|Hussam Eddin Lulu]]. Ia menyerang orang-orang Ayla, membunuh beberapa dan menangkap sisanya. Ia kemudian mengejar kelompok lain hingga menangkapnya di pesisir Gemini dekat Rabigh, bertarung di lembah, membunuh sebagian besar, dan menangkap sisanya. Beberapa dikirim ke Mina, di mana mereka dibantai, dan sisanya kembali ke Mesir dan dibunuh. {cite:kamil-ibn-al-athir p. 117-118}
+## The response
+[[person/al-malik-al-adil-ayyub|Al-Malik al-Adil]], the deputy of his brother Salah al-Din in Egypt, equipped a fleet under [[person/husam-al-din-lulu|Husam al-Din Lu'lu]]. He attacked the people of Aila, killed some of them and captured the rest. Then he pursued the other division until he overtook it on the shore of al-Jawza' near Rabigh, fought them in the ravines, killed most of them and took the rest captive. Some of them were sent to Mina and slaughtered there, and he returned with the rest to Egypt, where they were killed. {cite:kamil-ibn-al-athir p. 117-118}
 
-## Catatan
-Narasi berasal dari Ibn al-Athir saja; laporan ini memerlukan sumber tambahan.
+## Note
+The report comes from Ibn al-Athir alone, and needs an additional source.

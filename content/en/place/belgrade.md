@@ -2,11 +2,10 @@
 id: place/belgrade
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/belgrade.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Beograd adalah kota benteng di pertemuan sungai Sava dan Danube; museum menempatkannya pada 44,804 derajat utara dan 20,465 derajat timur. {cite:geonames-gazetteer} Catatan museum mencakup pengepungan Mehmed II pada tahun 1456, yang dipegang teguh oleh kota [[event/siege-of-belgrade-1456|Pengepungan Beograd, 1456]]; Pengepungan dan penaklukan berikutnya memiliki kartu tersendiri. Tidak ada sumber tentang kota itu sendiri yang membaca halaman ini kecuali apa yang ditunjukkan oleh kartu-kartu tersebut.
+Belgrade is a fortress city at the confluence of the Sava and the Danube; the museum places it at 44.804 degrees north and 20.465 degrees east. {cite:geonames-gazetteer} The museum's records include Mehmed II's siege of it in 1456, which the city withstood, set out on the card [[event/siege-of-belgrade-1456|Siege of Belgrade, 1456]]; later sieges and captures have cards of their own. No source on the city itself was read for this page beyond what those cards cite.
 
 ## In Nomisma
-Kosakata moneter Numisma mengaitkan entri ini dengan konsep 'Beograd'; tidak ada mata uang atau jenis mata uang di akhir yang menyebutnya sebagai sumber, otoritas, pencetakan uang (mint), atau wilayah, sehingga ini hanya konsep kosakata saja. {cite:nomisma belgrade}
+The Nomisma numismatic vocabulary links this entry to the concept «belgrade»; no coin or coin type in its endpoint names it as issuer, authority, mint or region, so it is a vocabulary concept only. {cite:nomisma belgrade}

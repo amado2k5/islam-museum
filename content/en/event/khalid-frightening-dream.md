@@ -2,15 +2,14 @@
 id: event/khalid-frightening-dream
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/khalid-frightening-dream.md}
+translators: ["Devin (SWE-2 High), draft translation"]
 ---
 
 ## The story
-Saya menerima dari Yahya ibn Sa'id bahwa Khalid ibn al-Walid berkata kepada Rasulullah: Aku takut dalam mimpiku. Rasulullah berkata kepadanya: Katakanlah: Aku mencari perlindungan dalam firman Allah yang sempurna dari murka dan hukuman-Nya, dari kejahatan para hamba-Nya, dan dari hasutan serta kehadiran iblis. Peneliti menyebutkan bahwa hadis sudah dikenal baik baik terkait maupun terpisah {cite:muwatta-maruf-1997} [[passage/muwatta-31-2737|Moata 31:2737]].
+It reached me from Yahya ibn Sa'id that Khalid ibn al-Walid said to the Messenger of God: I am frightened in my dreams. The Messenger of God said to him: say: I seek refuge in God's perfect words from His wrath and punishment and the evil of His servants, and from the promptings of the devils and their presence. The muhaqqiq notes the hadith is well-known both connected and disconnected {cite:muwatta-maruf-1997} [[passage/muwatta-31-2737|Muwatta 31:2737]].
 
-## Makna
-Dalam laporan ini, mimpi bisa menakutkan, disebabkan oleh motivasi setan, dan solusi hukumnya adalah mencari perlindungan dalam firman Tuhan yang penuh {cite:muwatta-maruf-1997}.
+## The meaning
+In this report dreams can be frightening, their cause being the devils' promptings, and the legislated remedy is seeking refuge in God's perfect words {cite:muwatta-maruf-1997}.
 
 ## Notes
-Browser ini menggabungkan bagian Mimpi dan Iblis; browser ini menampilkan hal tersebut di kedua bagian tersebut {cite:muwatta-maruf-1997}.
+Joins the dreams and devils sections; this browser shows it in both {cite:muwatta-maruf-1997}.

@@ -2,15 +2,20 @@
 id: object/chandayana-prince-of-wales-museum
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/chandayana-prince-of-wales-museum.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/welch-india-art-and-culture-1985, printed pp. 136-137"
 ---
 ## Overview
-"Lor Chanda" atau "Chandayan" (Kisah Chanda) adalah sebuah cerita yang disusun olehnya [[person/mulla-daud|Mulla Dawood]] dalam dialek Odea Hindi pada tahun 1377–1378, dan menghadiahkannya kepada Jahan Shah, menteri Sultan [[person/firuz-shah-tughluq|Feroz Shah menutup]] Di Delhi. {cite:welch-india-art-and-culture-1985 p. 136} Ini membuktikan popularitasnya bahwa sebagian dari setidaknya lima salinan foto dari era pra-Mughal masih bertahan, di bidang di mana warisan sangat langka. {cite:welch-india-art-and-culture-1985 p. 136} Museum Prince of Wales of the West Indies di Bombay memperoleh enam puluh delapan eksemplar versi Bhopal ini pada tahun 1957. {cite:welch-india-art-and-culture-1985 p. 136}
+The *Laur Chanda* or *Chandayana* (The Story of Chanda) is a romance composed in the Avadhi dialect of Hindi in 1377-78 by [[person/mulla-daud|Mulla Da'ud]], who dedicated it to Jahan Shah, vizier of Sultan [[person/firuz-shah-tughluq|Firuz Shah Tughluq]] of Delhi. {cite:welch-india-art-and-culture-1985 p. 136} Its popularity shows in the survival of parts of at least five illustrated pre-Mughal copies, in a field noted for scarcity. {cite:welch-india-art-and-culture-1985 p. 136} The Prince of Wales Museum of Western India in Bombay acquired sixty-eight miniatures from this copy from Bhopal in 1957. {cite:welch-india-art-and-culture-1985 p. 136}
 
-## Gambar Lorre bertarung di hutan
-Salah satu gambar menunjukkan pahlawan Lor dan Kinda tercintanya beristirahat di bawah pohon tempat Lor menggantung tombaknya, dan mereka diserang oleh sekelompok tentara. {cite:welch-india-art-and-culture-1985 p. 136} Welch percaya kekerasan jarang digambarkan dalam lirik ini: peristiwa di bawah langit sekumpulan daun kecil dan pohon yang mekar dengan burung berkicau, bunga-bunga yang tersebar mengikuti irama seperti dentuman genderang, seolah-olah sang pelukis telah melupakan dunia sehari-hari lebih dari seni Iran. {cite:welch-india-art-and-culture-1985 p. 136}
+## Laur fighting in the forest
+One picture shows the hero Laur and his beloved Chanda resting beneath a tree on which Laur has hung his buckler, when a gang of soldiers attacks them. {cite:welch-india-art-and-culture-1985 p. 136} For Welch, violence has rarely been painted more lyrically: the action unfolds beneath a sky of arabesques and a tree flowering with songbirds, the flowers are scattered as rhythmically as drumbeats, and the artist seems even more oblivious to the everyday world than the Iranian painters whose style his grew from. {cite:welch-india-art-and-culture-1985 p. 136}
 
-## Sejarah dan Tempatnya
-Pendapat berbeda pada masanya, dan Walsh percaya bahwa ini berasal dari tahun 1535–1540. {cite:welch-india-art-and-culture-1985 p. 136} Elemen Iran di sana, seperti batang pohon yang terpelintir yang berasal dari Turkmen, kini hanya menjadi peninggalan, dan penggambaran wanita dengan gaya yang mirip dengan seri 'Gurpanchashka' yang berasal dari pertengahan abad ke-16. {cite:welch-india-art-and-culture-1985 p. 137} Mandu, Malwa, Delhi, dan Jaunpur telah menyarankan tempat pembuatannya, dan di mana pun mereka berada, mereka menunjukkan seorang pelanggan yang menyukai buku komik dan kesenangan seni lainnya. {cite:welch-india-art-and-culture-1985 p. 137}
+## Date and place
+Opinions on its date vary; Welch thinks it cannot be far from 1535-40. {cite:welch-india-art-and-culture-1985 p. 136} Its Iranian elements, such as the curved tree trunk that looks back to Turkman precursors, are only vestigial, and the women are painted in a style related to the Chaurapanchasika series of the mid-sixteenth century. {cite:welch-india-art-and-culture-1985 p. 137} Mandu, Malwa, Delhi and Jaunpur have all been proposed as its place of origin; wherever it was made, it implies a patron devoted to illustrated books and to other artistic pleasures. {cite:welch-india-art-and-culture-1985 p. 137}

@@ -2,32 +2,32 @@
 id: work/al-jami-al-saghir-suyuti
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-jami-al-saghir-suyuti.md}
+translators: ["Claude Code (OCR-harvest worker A), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
+status: { review: published }
+provenance: { generated_by: "Claude Code (OCR-harvest worker A)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "Sahih al-Jami al-Saghir wa-Ziyadatuh, al-Maktab al-Islami 3rd ed. 1408/1988, prefaces pp. 12–37" }
 ---
-## Ringkasan
-Buku "Al-Jami' al-Saghir min Hadith al-Bashir al-Nadhir" [[person/al-suyuti|Jalal al-Din al-Suyuti]] Dalam Hadits-hadits ringkas, ia menggambarkannya dalam khotbahnya sebagai telah menyisipkan ribuan kata-kata kenabian di dalamnya, membatasi dirinya pada hadits pendek, menyusunnya secara alfabet, memperhatikan awal dan apa yang terjadi setelahnya, dan ia menamainya demikian karena merupakan bagian singkat dari kitab besarnya "Jami' al-Jawami'," seperti yang juga ia kutip [[person/yusuf-al-nabhani|Al-Nabhani]]. {cite:sahih-jami-saghir-maktab-islami-1988 p. 34-35} Al-Nabhani menyebutkan bahwa Al-Suyuti menyebutkan di akhir bahwa ia menyelesaikannya pada tahun 907 H, bahwa karya itu diterima dan para komentatornya sangat banyak. {cite:sahih-jami-saghir-maktab-islami-1988 p. 35-36}
+## Summary
+*Al-Jami' al-Saghir min Hadith al-Bashir al-Nadhir* is [[person/al-suyuti|Jalal al-Din al-Suyuti]]'s collection of short hadiths. In his preface, as [[person/yusuf-al-nabhani|al-Nabhani]] quotes it, he says he put thousands of the Prophet's sayings into it, kept to the brief ones, arranged them alphabetically by the opening of each hadith and what follows, and gave it this name because it was excerpted from his large *Jam' al-Jawami'*. {cite:sahih-jami-saghir-maktab-islami-1988 p. 34-35} Al-Nabhani reports that al-Suyuti wrote at its end that he finished it in 907 AH, and that it was widely received and much commented upon. {cite:sahih-jami-saghir-maktab-islami-1988 p. 35-36}
 
-## Simbol dan Ekor
-Al-Suyuti menandakan narator setiap hadis dengan huruf-huruf, termasuk (Kh) untuk Al-Bukhari, (M) untuk Muslim, (Q) untuk keduanya, (4) untuk penulis Empat Sunan, (Hamim) untuk Ahmad, (K) untuk Al-Hakim, (Tab) untuk Al-Tabarani dalam Al-Kabir, (Hub) untuk Al-Bayhaqi dalam Shu'ab al-Iman, dan (Khat) untuk Al-Khatib. {cite:sahih-jami-saghir-maktab-islami-1988 p. 35} Kemudian ia menambahkan lampiran bernama 'Ziyad al-Jami', dengan simbol dan susunan yang mirip dengan miliknya, dan al-Nabhani menggabungkannya dalam [[work/al-fath-al-kabir|Penaklukan Besar]]. {cite:sahih-jami-saghir-maktab-islami-1988 p. 36} Dan jelaskan [[person/abd-al-rauf-al-manawi|Abd al-Raouf al-Manawi]] dalam [[work/fayd-al-qadir|Fayd al-Qadeer]]. {cite:sahih-jami-saghir-maktab-islami-1988 p. 14}
+## Sigla and supplement
+Al-Suyuti marks the compilers of each hadith with letters, among them *kh* for al-Bukhari, *m* for Muslim, *q* for both, *4* for the four Sunan, *hm* for Ahmad, *k* for al-Hakim, *tb* for al-Tabarani's large Mu'jam, *hb* for al-Bayhaqi's Shu'ab al-Iman and *kht* for al-Khatib. {cite:sahih-jami-saghir-maktab-islami-1988 p. 35} He then wrote a supplement, *Ziyadat al-Jami'*, with the same sigla and order, and al-Nabhani merged the two in [[work/al-fath-al-kabir|al-Fath al-Kabir]]. {cite:sahih-jami-saghir-maktab-islami-1988 p. 36} [[person/abd-al-rauf-al-manawi|'Abd al-Ra'uf al-Munawi]] commented on it in [[work/fayd-al-qadir|Fayd al-Qadir]]. {cite:sahih-jami-saghir-maktab-islami-1988 p. 14}
 
-## Kalender
+## Assessments
 :::perspectives
-- **Sunni: Al-Suyuti dalam khotbahnya**: Ia mengatakan ia melebih-lebihkan dalam menyempurnakan autentikasi dan 'melewatinya dari apa yang ia pilih, hilang, atau bohong.' {cite:sahih-jami-saghir-maktab-islami-1988 p. 35}
-- **Sunni: Al-Manawi**: Ia menganggap keaslian ini sebagai 'Ghalibi atau Al-Ada'i,' dan bahwa Al-Suyuti lebih menonjol daripada lemah, serta tanda-tanda keaslian, kebaikan, dan kelemahan dalam beberapa salinan tidak dapat diandalkan karena distorsi penyalin. {cite:sahih-jami-saghir-maktab-islami-1988 p. 21} {cite:sahih-jami-saghir-maktab-islami-1988 p. 27-28}
-- **Sunni: Al-Albani**: Ia percaya bahwa buku ini berisi ribuan barang lemah dan penyangkalan serta ratusan barang palsu, dan simbol-simbolnya tidak dapat diandalkan. Ia menjelaskan dengan mengatakan bahwa Al-Suyuti yang menyusunnya tetapi tidak dapat mencarinya, sehingga ia membagi "Al-Fath al-Kabir" menjadi otentik dan lemah. {cite:sahih-jami-saghir-maktab-islami-1988 p. 13} {cite:sahih-jami-saghir-maktab-islami-1988 p. 28} {cite:sahih-jami-saghir-maktab-islami-1988 p. 32}
+- **Sunni: al-Suyuti in his preface**: he says he took great care over the citations and "kept it free of what a forger or liar alone transmitted". {cite:sahih-jami-saghir-maktab-islami-1988 p. 35}
+- **Sunni: al-Munawi**: holds that this claim is "mostly true, or only claimed", that al-Suyuti included many weak hadiths, and that the sigla for sound, good and weak in some copies cannot be trusted because of copyists' corruptions. {cite:sahih-jami-saghir-maktab-islami-1988 p. 21} {cite:sahih-jami-saghir-maktab-islami-1988 p. 27-28}
+- **Sunni: al-Albani**: holds that it contains thousands of weak and objectionable hadiths and hundreds of fabricated ones and that its sigla cannot be relied on, explaining that al-Suyuti gathered but could not sift; he therefore divided al-Fath al-Kabir into sound and weak. {cite:sahih-jami-saghir-maktab-islami-1988 p. 13} {cite:sahih-jami-saghir-maktab-islami-1988 p. 28} {cite:sahih-jami-saghir-maktab-islami-1988 p. 32}
 :::
 
-Al-Albani juga percaya bahwa urutan suratnya tidak ketat, dan ia memberikan contoh dari 'Bab Kan'. {cite:sahih-jami-saghir-maktab-islami-1988 p. 12-13}
+Al-Albani also finds its alphabetical order not strictly kept, giving examples from the chapter on "kana". {cite:sahih-jami-saghir-maktab-islami-1988 p. 12-13}
 
-## Dalam edisi Charity Press
-Masjid Kecil dicetak di Charity Press di Kairo, milik Bapak Omar Hussein Al-Khashab, dan di sela-sela [[work/kunuz-al-haqaiq|Harta Fakta]] Al-Manawi, dan Al-Ta'ib menunjukkan bahwa simbol Sahih, Hasan, dan Da'if (S.A.D., H, Ḥād) diletakkan di salib mengikuti narator hadis dalam tanda kurung. {cite:jami-saghir-khayriyya-v1 p. 5} Dalam edisi ini, hadits "Tindakan hanya berdasarkan niat" muncul di akhir khotbah Al-Suyuti, setelah menjelaskan simbol-simbol yang dikaitkan dengan simbol (Q4) kepada Umar ibn Al-Khattab, kemudian kepada Abu Sa'id dan lainnya. {cite:jami-saghir-khayriyya-v1 p. 6-7} Hal ini sejalan dengan pengamatan Zuhair Al-Shawish bahwa beberapa naskah masjid mengonfirmasi hal tersebut di akhir pengantar, sementara yang lain tidak menyebutkannya. {cite:sahih-jami-saghir-maktab-islami-1988 p. 9-10}
+## In the Khayriyya printing
+Al-Jami' al-Saghir was printed by al-Matba'a al-Khayriyya in Cairo, owned by al-Sayyid 'Umar Husayn al-Khashshab, with al-Munawi's [[work/kunuz-al-haqaiq|Kunuz al-Haqa'iq]] in the margin; the printer notes that the sigla for sound, good and weak (s, h, d) are placed in the main text between brackets after the transmitters. {cite:jami-saghir-khayriyya-v1 p. 5} In this printing the hadith "Actions are only by intentions" stands at the end of al-Suyuti's preface, after the list of sigla, cited with the siglum "q 4" to 'Umar b. al-Khattab and then to Abu Sa'id and others. {cite:jami-saghir-khayriyya-v1 p. 6-7} This fits Zuhayr al-Shawish's observation that some manuscripts of the Jami' place it at the end of the preface and others omit it. {cite:sahih-jami-saghir-maktab-islami-1988 p. 9-10}
 
-## Jumlahnya dan ketentuan hadit-haditnya menurut Al-Nabhani
-Sebutan [[person/yusuf-al-nabhani|Al-Nabhani]] Dalam Pendahuluan [[work/al-fath-al-kabir|Penaklukan Besar]] Para komentator menyebutkan bahwa hadits Al-Jami' Al-Saghir adalah tahun 10934, dan ia sendiri menghitungnya serta menemukan bahwa itu adalah sepuluh ribu hadits, sedikit lebih banyak dari sepuluh, dan ia percaya bahwa mereka adalah pengikut Al-Manawi. {cite:fath-kabir-halabi-v1 p. 6}
+## Al-Nabhani on its count and grades
+In the preface to [[work/al-fath-al-kabir|al-Fath al-Kabir]], [[person/yusuf-al-nabhani|al-Nabhani]] says the commentators give al-Jami' al-Saghir 10,934 hadiths, but that he counted them himself and found ten thousand and about ten more, thinking they had all followed al-Munawi. {cite:fath-kabir-halabi-v1 p. 6}
 
 :::perspectives
-- **Sunni: Yusuf Al-Nabhani**: Ia percaya bahwa pemilihan Masjid Kecil oleh Al-Suuji adalah [[work/jam-al-jawami-suyuti|Koleksi masjid]] Ia memutuskan bahwa ia tidak menyebutkan hadits lemah, karena sebagian besar haditnya berkisar antara otentik dan baik, dan narasi lemah sangat sedikit, meskipun narasi lemah dijadikan berdasarkan kebajikan perbuatan yang telah ditetapkan olehnya. {cite:fath-kabir-halabi-v1 p. 5}
+- **Sunni: Yusuf al-Nabhani**: holds that, since al-Suyuti selected al-Jami' al-Saghir from [[work/jam-al-jawami-suyuti|Jam' al-Jawami']], he included no very weak hadiths, so most of it is sound or good and the weak are few — and that weak hadith is in any case acted upon in the merits of deeds, as he takes to be settled. {cite:fath-kabir-halabi-v1 p. 5}
 :::
-Pandangan ini berbeda dengan pandangan Al-Manawi dan Al-Albani yang disebutkan di atas.
+This view stands against those of al-Munawi and al-Albani given above.

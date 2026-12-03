@@ -2,11 +2,10 @@
 id: event/jem-sultan-bursa-886
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/jem-sultan-bursa-886.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 ## Overview
-Dalam perang saudara, setelah kematian Mehmed II pada tahun 886/1481, penduduk Bursa mendukung Pangeran Cim, yang tetap tinggal di kota sebagai sultan selama delapan belas hari dan mencetak koin atas namanya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}
+In the civil war after Mehmed II's death in 886/1481 the people of Bursa sided with Prince Jem, who held the town as sultan for eighteen days and struck coins in his name. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}
 
-## delapan belas hari
-Al-Salbi menulis bahwa Cem tinggal di Bursa ketika kabar kematian ayahnya sampai kepadanya, dan ia mendapatkan kesetiaan penduduk kota; ia mengusulkan pembagian kekaisaran—Eropa untuk Bayezid, dan Asia untuk dirinya sendiri—namun Bayezid menolak prinsip yang sama, lalu membawa pasukan menuju Bursa, dan menyerang, membawa Cem ke Sultan Mamluk Qitbay di Mesir. {cite:dawlat-uthmaniyya-salabi p. 163} Cım berencana memerintah Anatolia setidaknya dengan Bursa sebagai ibu kotanya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}
+## Eighteen days
+Al-Salabi writes that Jem was resident at Bursa when news of his father's death reached him, and took the townspeople's allegiance; he proposed dividing the empire — Europe for Bayezid, Asia for himself — but Bayezid refused the very principle, marched an army on Bursa and attacked, and Jem fled to the Mamluk sultan Qaytbay in Egypt. {cite:dawlat-uthmaniyya-salabi p. 163} Jem had planned to rule at least Anatolia with Bursa as his capital. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}

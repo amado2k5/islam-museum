@@ -2,43 +2,39 @@
 id: concept/kahana
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/kahana.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Orang-orang yang tidak tahu percaya pada kisah para pendeta, peramal, dan astrolog {cite:mubarakpuri-raheeq p.38} {cite:mirqat-al-mafatih 2/2-3}.
+## Summary
+The people of the Jahiliyya believed the reports of soothsayers, seers and astrologers {cite:mubarakpuri-raheeq p.38} {cite:mirqat-al-mafatih 2/2-3}.
 
-## Pendeta, peramal, dan astrolog
-Peramal adalah seseorang yang memberi informasi tentang makhluk masa depan dan mengaku mengetahui rahasia; di antara peramal ada mereka yang mengaku memiliki pengikut dari jin yang menyampaikan kabar kepadanya, beberapa mengaku mengetahui yang tak terlihat melalui pemahaman yang Dia berikan, dan beberapa mengaku mengetahui sesuatu berdasarkan premis dan alasan untuk menyimpulkan lokasi mereka dari kata-kata, tindakan, atau keadaan penanya. Tipe ini disebut peramal, seperti seseorang yang mengaku mengetahui barang curian dan lokasi pencurian, barang hilang, dan sejenisnya {cite:mubarakpuri-raheeq p.38} {cite:mirqat-al-mafatih 2/2-3}. Seorang astrolog adalah seseorang yang melihat bintang-bintang, yaitu planet-planet, dan menghitung pergerakan serta waktu mereka untuk mengetahui kondisi dunia dan peristiwa-peristiwa yang akan terjadi di masa depan {cite:mubarakpuri-raheeq p.38}.
+## Soothsayer, seer and astrologer
+A kahin (soothsayer) is one who undertakes to report future events and claims to know secrets. Some soothsayers claim to have a jinn companion who casts news to them. Others claim to perceive the unseen through an understanding given to them. Others claim to know things through premises and causes, by which they infer where things are from the speech, act or state of the one asking them. This last kind is called an 'arraf, such as one who claims to know what was stolen, where the theft took place, where a lost animal is, and the like {cite:mubarakpuri-raheeq p.38} {cite:mirqat-al-mafatih 2/2-3}. A munajjim (astrologer) is one who looks at the stars, meaning the heavenly bodies, and calculates their courses and times, in order to know by them the conditions of the world and the events that will happen in the future {cite:mubarakpuri-raheeq p.38}.
 
-## Astrologi dan Cuaca
-Penulis percaya bahwa mempercayai laporan para astrolog sebenarnya adalah kepercayaan pada bintang-bintang, dan di antara kepercayaan mereka pada bintang adalah kepercayaan pada [[concept/anwa|Al-Anwaa]] {cite:mubarakpuri-raheeq p.38} {cite:sharh-sahih-muslim-al-nawawi 1/59}.
+## Astrology and the anwa'
+The author holds that believing the reports of astrologers is, in reality, faith in the stars. Among their faith in the stars was faith in the [[concept/anwa|anwa']] {cite:mubarakpuri-raheeq p.38} {cite:sharh-sahih-muslim-al-nawawi 1/59}.
 
-## Apa yang tidak disebutkan di sini
-Hadits yang melarang peramal dan aturan ramalan dalam fiksi dibahas dalam entri-entrinya; para peramal disebutkan dalam biografi (imam Quraisy, Shaq dan Satih) sebagai gantinya.
+## Not covered here
+The hadith forbidding going to soothsayers and the rulings on soothsaying in jurisprudence will be presented under their own entries. The mentions of soothsayers in the sira (the soothsayer of Quraysh, Shiq and Satih) will be presented in their places.
 
-## Untuk pengunjung muda
-Para peramal pada era pra-Islam mengklaim mengenal yang tak terlihat melalui jin dan bintang, sehingga Islam melarang meminta dan mempercayainya.
+## For young visitors
+The soothsayers of the Jahiliyya claimed to know the unseen through jinn and stars. Islam forbade asking them and believing them.
 
-## Pendapat Sheikh: Sosicist dan peramal di media
-Sheikh berbicara tentang peramal yang membeli ruang iklan dengan jutaan uang untuk menyesatkan orang ⁦(needs_source: الرقم لم يُسنَد من التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:03:30} Ia percaya bahwa saluran astrologi dan ramalan harus ditutup karena kerugiannya, bahwa Muslim tidak boleh terlibat dengan mereka, dan bahwa dunia maju dalam penelitian sementara Muslim tertinggal. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30}
+## The speaker's view: fortune-tellers in the media
+The speaker describes fortune-tellers who buy advertising, with sums in the millions, to mislead people (needs_source: the figure of millions is not sourced from the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:03:30} He holds that channels of astrology and fortune-telling should be shut because of the harm they do, that Muslims should not engage with them, and that the world advances in research while Muslims lag behind. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30}
 
-## Hadis tentang Konfirmasi Imam
-Sheikh menyebutkan hadits tentang seseorang yang datang kepada imam dan mempercayainya, dan ia menganggap pembacaan cawan, pembacaan tapak palem, dan pembacaan menara sebagai bagian dari bab ini, dan ia menekankan keberatan terhadap hal tersebut. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:04:30} Hadits lain disebutkan tentang seseorang yang datang kepada imam, dan doanya tidak diterima selama empat puluh malam. ⁦(needs_source: العدد ومصدر الحديث لم يُذكرا في المقطع)⁩. Sheikh mengatakan bahwa sebagian besar jawaban mereka salah dan memperingatkan agar tidak perlu mencari jawaban tersebut. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:16:30}
+## On believing the soothsayer
+The speaker recalls a hadith about the one who goes to a soothsayer and believes him, and counts cup-reading, palm-reading and the reading of horoscopes as belonging to this category; he stresses the severity of the warning. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:04:30} He recalls another hadith about the one who goes to a soothsayer, and says that his prayer is not accepted for forty nights (needs_source: the number and the source of the hadith were not stated in the passage). He says that the answers of such people are mostly false, and warns of what it costs to seek them. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:16:30}
 
-## Pendapat Sheikh: Alasan untuk beralih kepada mereka
-Sheikh percaya bahwa pengetahuan yang lemah, pendidikan agama yang buruk, dan ketidakhadiran masjid mendorong orang menuju orang-orang ini, dan bahwa mereka membebani sahabatnya dengan dunia ini dan akhirat, dan bahwa obat sejati adalah kesalehan dan kejujuran. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:28:00}
+## The speaker's view: why people turn to them
+The speaker says that weak knowledge, weak religious upbringing and absence from mosques push people towards such figures, who cost them this world and the next; the real remedy, he says, is taqwa and righteousness. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:28:00}
 
-## Pandangan tentang Ramalan dan Ramalan
+## Perspectives on soothsaying and augury
 :::perspectives
-- **Ahl al-Sunnah (belum disumberkan)**: Posisi Ahl al-Sunnah dalam isu ini belum dijelaskan.
-- **Pendapat Sheikh Omar Abdel Kafi (pendapat pribadi)**: Sheikh percaya bahwa pergi ke peramal dan mempercayai mereka merugikan orang, bahwa saluran astrologi harus ditutup, dan bahwa siapa pun yang beralih kepada mereka kehilangan dunia ini dan akhirat. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:28:00}
-- **Opini akademik atau pendapat lain (belum diatribusikan)**: Pendapat akademik dan lainnya belum diatribusikan.
+- **Sunni view (not yet sourced)**: The Sunni position on this question has not yet been sourced.
+- **The speaker's view (personal opinion)**: The speaker holds that going to fortune-tellers and believing them harms people, that fortune-telling channels should be shut, and that those who turn to them lose this world and the next. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:28:00}
+- **Academic or other views (not yet sourced)**: Academic and other views have not yet been sourced.
 :::
 
-## Dalam seri "Peradaban Nabi" karya Zaghloul Al-Najjar
-Sebutan [[person/zaghloul-el-naggar|Zaghloul Al-Najjar]] dalam [[work/el-hadara-el-nabaouia|Peradaban Nabi]] Hadis tentang seseorang yang datang kepada peramal dan bertanya serta mempercayainya, hadis seseorang yang meminjam ilmu dari bintang-bintang karena meminjam cabang sihir, dan hadis tentang firman yang diculik jin dan walinya mencampuradukkannya dengan seratus kebohongan. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:05:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:10:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:10:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:11:00} Ia membedakan antara astrologi, yang mengklaim tanda zodiak mengendalikan sifat bayi baru lahir, yang ia anggap sebagai mitos, dan studi astronomi, yang dicintai Islam, dan berpendapat bahwa matahari adalah bintang terdekat pada jarak 150 juta kilometer, dan bentuk zodiak hanya muncul dari Bumi. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:06:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:07:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:08:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:08:30} Ia mengkritik halaman horoskop di surat kabar Muslim, pembacaan cangkir dan kertas, serta iklan para astrolog di media. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:06:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:11:30}
-
-## In the Encyclopedia of Islamic Content
-Kartu ramalan, ramalan, dan astrologi dianggap sebagai dosa besar yang merusak kepercayaan mereka, karena mereka mengklaim mengetahui yang tak terlihat atau mengaitkan materi dengan bintang-bintang. Peramal didefinisikan sebagai orang yang mengumumkan yang tidak terlihat di masa depan, dan dikatakan bahwa dia mengungkapkan apa yang ada dalam hati nurani. {cite:islamenc 114/22485}
+## In Zaghloul El-Naggar's series 'al-Hadara al-Nabawiyya'
+In [[work/el-hadara-el-nabaouia|al-Hadara al-Nabawiyya]], [[person/zaghloul-el-naggar|Zaghloul El-Naggar]] cites the hadith on whoever goes to a diviner, asks him and believes him, the hadith that whoever takes knowledge from the stars takes a branch of sorcery, and the hadith of the word a jinn snatches, which his ally mixes with a hundred lies. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:05:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:10:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:10:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:11:00} He distinguishes astrology, the claim that the zodiac governs the temperament of those born under it, which he calls a superstition, from the study of astronomy, which Islam favours, arguing that the sun, the nearest star, is 150 million kilometres away and that the shapes of the constellations appear only from the earth. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:06:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:07:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:08:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:08:30} He criticises the horoscope pages of Muslim newspapers, cup-reading, card-reading and astrologers' advertisements in the media. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:06:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep16 00:11:30}

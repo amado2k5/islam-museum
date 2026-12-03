@@ -2,45 +2,44 @@
 id: person/ebru-gundes
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ebru-gundes.md}
+translators: []
 ---
-## Ringkasan
-Abru Gündeş adalah penyanyi, aktris, dan tokoh televisi pop folk dan arabesque, lahir di Istanbul pada 12 Oktober 1974. {cite:wikipedia-ebru-gundes-en} {cite:wikidata-ebru-gundes} Album pertamanya, 'Tanri Misaferi' (Tamu), dirilis pada tahun 1993 dan meraih kesuksesan besar, terjual sebanyak 1.250.000 kopi di seluruh Turki, dan citranya muncul di papan reklame di seluruh Istanbul. {cite:wikipedia-ebru-gundes-en}
+## Summary
+Ebru Gündeş is a Turkish pop-folk and arabesque singer, actress and television personality, born in Istanbul on 12 October 1974. {cite:wikipedia-ebru-gundes-en} {cite:wikidata-ebru-gundes} Her debut album Tanrı Misafiri was released in 1993 and sold 1,250,000 copies nationwide, with her picture on billboards all over Istanbul. {cite:wikipedia-ebru-gundes-en}
 
-Album-album suksesnya berlangsung selama dua dekade, mencapai lima belas album studio hingga "Ashiq" (2019). Ia membawakan program televisi dan berpartisipasi dalam kompetisi menyanyi besar, termasuk "Popstar Alatürka" dan "Os Sis Turkey" (versi Turki dari The Voice). {cite:wikipedia-ebru-gundes-en}
+Her albums continued to succeed over two decades — fifteen studio albums up to Âşık (2019) — and her television work includes hosting popular shows and judging on Popstar Alaturka and O Ses Türkiye, the Turkish version of The Voice. {cite:wikipedia-ebru-gundes-en}
 
-## Kehidupan Awal dan Pendidikan
-Ebru Gündeş lahir di Istanbul; artikel bahasa Inggris dan Wikidata menyebutkan 12 Oktober 1974, sementara artikel Arab menyebutkan 12 Juni 1974, dan tanggal yang disepakati antara bahasa Inggris dan Wikidata dijadikan acuan. {cite:wikipedia-ebru-gundes-en} {cite:wikipedia-ebru-gundes-ar} {cite:wikidata-ebru-gundes} Sumber tidak memberikan rincian rinci tentang asal-usul dan pendidikannya, dan museum tidak akan menambahkan apa pun yang tidak disebutkan oleh sumbernya.
+## Early life and education
+Ebru Gündeş was born in Istanbul; the English article and Wikidata give 12 October 1974, while the Arabic article gives 12 June 1974, and the date on which the English article and Wikidata agree is used here. {cite:wikipedia-ebru-gundes-en} {cite:wikipedia-ebru-gundes-ar} {cite:wikidata-ebru-gundes} The sources consulted give no extended account of her upbringing or schooling, and the museum adds nothing they do not state.
 
-## Awal Mula dan Karier
-Album pertamanya, "Tanri Misavi," dirilis pada tahun 1993, di mana ia diperkenalkan sebagai gadis polos yang mengenakan pakaian putih. Ia memenangkan penghargaan Artis Musik Klasik Turki Terbaik dari Kral pada tahun 1994, 1995, dan 1996. {cite:wikipedia-ebru-gundes-en}
+## Beginnings and career
+Her debut album Tanrı Misafiri (1993) presented her as a sweet, innocent-looking singer dressed in white, and she won Kral TV's Best Turkish Classical Music Artist award in 1994, 1995 and 1996. {cite:wikipedia-ebru-gundes-en}
 
-Album kelimanya, "Sin Elhan Bir Lotfosen," dirilis pada tahun 1998, dan pada 5 April 1998, masuk dalam daftar lima puluh album terlaris oleh Audio Producers Association (Mo-YAP), lalu mencapai posisi kedua dalam daftar penjualan pop pada akhir April dan awal Mei. {cite:wikipedia-ebru-gundes-en}
+Her fifth studio album Sen Allah'ın Bir Lütfusun was released in 1998; on 5 April 1998 it ranked among the top 10 on MÜ-YAP's list of the 50 best-selling albums, and by late April and early May it had risen to second place on the pop sales lists of the Megavizyon and Mephisto music markets. {cite:wikipedia-ebru-gundes-en}
 
-Dia mengalami masalah kesehatan serius. Dia mengalami pendarahan otak pada Desember 1999 saat merekam album "Don no Ölür," menjalani dua operasi, dan kemudian kembali dalam kondisi sehat sepenuhnya. Album tersebut menjadi salah satu album terlaris dalam sejarah Turki. {cite:wikipedia-ebru-gundes-en}
+She suffered serious health problems: a cerebral haemorrhage in December 1999 while recording Dön Ne Olur, after which two operations restored her to full health, and the album became one of the best-selling albums of all time in Turkey. {cite:wikipedia-ebru-gundes-en}
 
-## Karya
-Album-albumnya berikutnya: "Ahdim Olson" (2001), "Shahana" (2003), "Biza de Bo Yakshir" (2004), "Kachak" (2006), "Yvet" (2008), lalu "Beaz" (White, 2011), yang terjual sedikit lebih dari 100.000 kopi, dan album "13.5" (2012), yang berisi lagu-lagu lama yang telah diremaster dan mendapat ulasan kritis, diikuti oleh "Arafatim" (2014), yang terjual lebih dari 100.000 kopi. {cite:wikipedia-ebru-gundes-en}
+## Works
+Her albums continued with Ahdım Olsun (2001), Şahane (2003), Bize de Bu Yakışır (2004), Kaçak (2006) and Evet (2008). Beyaz ("White", 2011) sold just over 100,000 copies, and 13.5 (2012), consisting only of covers of old popular songs, met a disappointed critical reception as 'repetition', while Araftayım (2014) sold more than 100,000 copies. {cite:wikipedia-ebru-gundes-en}
 
-Album kelima belasnya, "Ashiq," dirilis pada 31 Januari 2019 oleh Blue Music. Menurut data Apple Music, album ini menjadi album terlaris dan terunduh di Turki pada hari rilisnya, dan lagu "Ashiq" memecahkan rekor lagu terbanyak diunduh pada hari rilis di Turki. {cite:wikipedia-ebru-gundes-en}
+Her fifteenth studio album Âşık was released by Blue Music on 31 January 2019; according to Apple Music data it became the best-selling and most-downloaded album in Turkey on its day of release, and the title song broke the record for the most downloaded song on its day of publication in Turkey. {cite:wikipedia-ebru-gundes-en}
 
-## Program TV
-Ebru Gündeş tampil di ratusan program televisi di Turki sebagai penyanyi dan aktris dalam serial komedi 'Imakansiz Eşek' (Cinta Mustahil), membawakan program 'Mega Show,' yang merupakan salah satu acara Turki paling terkenal, serta berpartisipasi dalam 'Popstar Alatürka' bersama Bülent Ersoy dan Orhan Gengbay, serta menjadi anggota 'Os Sis Turkey' dari 2013 hingga 2016 dan kemudian dari 2021 hingga 2022. {cite:wikipedia-ebru-gundes-en}
+## Television
+Gündeş has made hundreds of television appearances in Turkey as a singer and as an actress in the comedy series İmkansız Aşk (Impossible Love); she hosted Mega Show, one of Turkey's most popular television shows, judged on Popstar Alaturka alongside Bülent Ersoy and Orhan Gencebay, and was a judge on O Ses Türkiye from 2013 to 2016 and again from 2021 to 2022. {cite:wikipedia-ebru-gundes-en}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sumber, bukan sebagai penilaian oleh museum.
+## Positions and criticism
+This section should be read as a presentation of differing positions reported by the sources, not as a verdict of the museum.
 
-Penyair Ataval Bahramoğlu mengajukan gugatan terhadap Gündüş dan produser program serta saluran TV-nya setelah ia membawakan lagu di acaranya pada tahun 2010 yang didasarkan pada bait puisinya "There Is Something I Learned from What I Lived" tanpa izin atau pembayaran hak cipta, dan ia menuntut kompensasi atas kerugian materiil dan moral. {cite:wikipedia-ebru-gundes-en}
+The poet Ataol Behramoğlu filed a lawsuit against Gündeş, her programme's producer and its broadcaster after she repeatedly performed, on a television programme in 2010, a song based on verses from his poem Yaşadıklarımdan öğrendiğim bir şey var without permission or payment, seeking compensation for material and moral damages. {cite:wikipedia-ebru-gundes-en}
 
-Dalam kehidupan pribadinya, suaminya saat itu, pengusaha Reza Zarrab, ditangkap pada 17 Desember 2013 di Istanbul atas skandal korupsi di mana ia menuduh beberapa anggota Partai Keadilan dan Pembangunan membayar suap sebesar $63 juta kepada menteri atau rekan dekat mereka, dan pernikahan mereka berakhir dengan perceraian final pada 7 Mei 2021. {cite:wikipedia-ebru-gundes-en}
+Her then husband, the businessman Reza Zarrab, was arrested in Istanbul on 17 December 2013 in a corruption scandal in which some members of the AKP were accused of giving bribes totalling 63 million dollars to government ministers or their proxies; their marriage ended in a finalised divorce on 7 May 2021. {cite:wikipedia-ebru-gundes-en}
 
 ## Personal life
-Artikel tersebut menyebutkan bahwa ia menikah dengan Hamdi Vardar pada usia enam belas tahun, kemudian pengacara Omar Durak pada tahun 2002, kemudian pengusaha Iran-Azerbaijan Reza Zurab pada tahun 2010 dan memiliki seorang putri dengannya, kemudian pengusaha Murat Osman Ozdemir pada Februari 2024 di Dubai, dan mereka berpisah pada September 2025. {cite:wikipedia-ebru-gundes-en} {cite:wikipedia-ebru-gundes-ar} Museum tidak akan menerbitkan detail keluarga selain yang diperlukan untuk memahami kehidupan publiknya.
+The article records that she married Hamdi Vardar at the age of 16, the lawyer Ömer Durak in 2002, the Iranian Azerbaijani businessman Reza Zarrab in 2010 — with whom she has one daughter — and the businessman Murat Osman Özdemir in February 2024 in Dubai, divorcing him in September 2025. {cite:wikipedia-ebru-gundes-en} {cite:wikipedia-ebru-gundes-ar} The museum does not publish family detail beyond what understanding her public life requires.
 
-## Dampak dan Audiens
-Ketenarannya meluas melalui penjualan awal rekaman, album yang terjual ratusan ribu kopi bahkan setelah pasar rekaman menurun, serta kehadiran televisi yang terus-menerus sebagai penyanyi, pembawa acara, dan juru bicara di acara kompetisi Turki paling terkenal. {cite:wikipedia-ebru-gundes-en} Artikel berbahasa Arab menyebutkan bahwa ketenarannya tidak terbatas di Turki tetapi mencapai status global, dan pada tahun 2000 ia membawakan versi Turki dari lagu penyanyi Arab Diana Haddad. {cite:wikipedia-ebru-gundes-ar}
+## Impact and audience
+Her reach ran through record early sales, albums that continued to sell in the hundreds of thousands as the record market shrank, and a constant television presence as singer, host and judge on Turkey's best-known contest shows. {cite:wikipedia-ebru-gundes-en} The Arabic article adds that her fame was not limited to Turkey but reached the world, and that in 2000 she recorded a Turkish version of a song by the Arab singer Diana Haddad. {cite:wikipedia-ebru-gundes-ar}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## References
+- The defined sources cited above, registered in `data/source/`.
+- Later translations and edits of this article need periodic review with clear update dates.

@@ -2,11 +2,10 @@
 id: event/dhimmi-dress-edict-429
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/dhimmi-dress-edict-429.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada akhir Rajab 429, dekret Khalifah dikeluarkan [[person/al-qadir-billah|Al-Qadir Billah]] Teks tersebut diterbitkan yang mewajibkan para pelindung (dhimmi) untuk mengganti pakaian luar yang mereka kenali saat melihatnya. Teks ini diterbitkan di markas Kalifal di Baghdad, di hadapan bangsawan, hakim, saksi, ahli hukum, Katolik dari Kristen, dan kepala pengasingan (Ras al-Jalot) orang Yahudi. {cite:muntazam-ibn-al-jawzi j.8 p.438-439}
+## Summary
+At the end of Rajab in the year 429, the decree of the caliph [[person/al-qadir-billah|al-Qadir Billah]] was issued requiring the protected people (dhimmis) to change the outward dress by which they are recognised on sight. It was issued at the Caliphal Residence in Baghdad, in the presence of the nobles, judges, witnesses, jurists, the Catholicos of the Christians and the Exilarch (Ra's al-Jalut) of the Jews. {cite:muntazam-ibn-al-jawzi j.8 p.438-439}
 
-## Membaca
-Bacaan tersebut menyebutkan bahwa khalifah pembimbing menetapkan batasan khusus pada protektorat yaitu penyerahan, kerendahan hati, penyerahan, dan perbedaan dari Muslim dalam pakaian. Laporan itu menambahkan bahwa ketika kelompok ini mengabaikan batasan tersebut, mereka mengadopsi citra Muslim dalam pakaian mereka; oleh karena itu, pemimpin umat beriman memerintahkan semua pelindung untuk menunjukkan apa yang membedakan mereka. {cite:muntazam-ibn-al-jawzi j.8 p.438-439}
+## The reading
+The reading stated that the rightly guided caliphs had imposed on the protected people fixed limits of subordination, humility and submissiveness, and of distinction from the Muslims in dress. It added that when this group became careless about these limits, they took on the likeness of the Muslims in their dress; so the Commander of the Faithful saw fit to instruct all protected people to display what distinguishes them. {cite:muntazam-ibn-al-jawzi j.8 p.438-439}

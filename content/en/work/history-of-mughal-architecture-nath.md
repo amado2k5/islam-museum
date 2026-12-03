@@ -2,15 +2,20 @@
 id: work/history-of-mughal-architecture-nath
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/history-of-mughal-architecture-nath.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/nath-history-of-mughal-architecture-1-1982, printed pp. vii-xii, 77-244"
 ---
 ## Overview
-"Sejarah Arsitektur Mughal" adalah seri empat jilid karya R. Nath, yang volume pertamanya (Abhinava, New Delhi, 1982) mengkaji gaya arsitektur Mughal pada tahap awalnya: masjid, tempat suci, kebun buah, dan istana yang dibangun oleh Babur dan Humayun, serta apa yang dibangun di Delhi selama dua dekade pertama pemerintahan Akbar mengikuti tradisi yang sama, dari tahun 933 H/1526 M hingga 978 H/1570 M. {cite:nath-history-of-mughal-architecture-1-1982 p. vii} Rencana seri ini adalah agar yang kedua membahas bangunan yang lebih besar di Accra dan Fatehpur Sikri, yang ketiga adalah masa transisi selama era Jahangir, dan yang keempat adalah masa keemasan Shah Jahan bersama dengan Taj Mahal. {cite:nath-history-of-mughal-architecture-1-1982 p. viii}
+*History of Mughal Architecture* is a four-volume series by R. Nath; its first volume (Abhinav, New Delhi, 1982) is a stylistic study of Mughal architecture in its formative period: the mosques, tombs, gardens and palaces of Babur and Humayun, and the buildings raised at Delhi in the same tradition during the first two decades of Akbar's reign, from AH 933/1526 to 978/1570. {cite:nath-history-of-mughal-architecture-1-1982 p. vii} The plan of the series gives the second volume to Akbar's buildings at Agra and Fatehpur Sikri, the third to the transitional phase under Jahangir and the fourth to the golden age of Shah Jahan and the Taj Mahal. {cite:nath-history-of-mughal-architecture-1-1982 p. viii}
 
-## Metodologi
-Penulis memberikan latar belakang rinci tentang monumen Tomar di Gwalior untuk mengukur apa yang diwarisi arsitektur Mughal dari yang sebelumnya, menyatakan bahwa ia merujuk pada sumber kontemporer dan semi-kontemporer dalam bahasa Persia, Sanskerta, dan Hindi, serta literatur perjalanan, memoar, dan prasasti. {cite:nath-history-of-mughal-architecture-1-1982 p. vii} Ia menyesal karena tidak ada satu pun teks arsitektur dalam bahasa Arab atau Persia, sehingga ia mencoba merumuskan "teori" seni ini pada tahap awalnya. {cite:nath-history-of-mughal-architecture-1-1982 p. vii} Buku ini dihiasi dengan empat peta, 55 diagram, dan 169 lukisan. {cite:nath-history-of-mughal-architecture-1-1982 p. vii}
+## Method
+The author provides a detailed background on the Tomara monuments of Gwalior to gauge Mughal architecture's debt to its predecessors, and says he examined contemporary and near-contemporary sources in Persian, Sanskrit and Hindi, travel accounts, memoirs and inscriptions. {cite:nath-history-of-mughal-architecture-1-1982 p. vii} He regrets that not a single architectural text survives in Arabic or Persian and attempts to write down a "theory" of the art at its first stages. {cite:nath-history-of-mughal-architecture-1-1982 p. vii} The book is illustrated with 4 maps, 55 figures and 169 plates. {cite:nath-history-of-mughal-architecture-1-1982 p. vii}
 
-## Pintu-pintunya
-Setelah latar belakang sejarah muncul bab-bab: "Inovasi Babur" (kebun buah di Accra, Dholpur, pemandian dingin, dan juburj), "Proyek arsitektur Humayun" (Masjid Din Panah, Sher Mandal, dan Qala-e-Kohna), "Makam Besar Delhi," "Makam Sheikh Muhammad Ghauth di Gwalior," "Masjid Tiga Lengkung di Delhi," dan "Makam Humayun," diikuti dengan penutup. {cite:nath-history-of-mughal-architecture-1-1982 p. x} {cite:nath-history-of-mughal-architecture-1-1982 p. xi} Di antara pendapat menonjolnya adalah rasio [[building/purana-qila-delhi|Kastil Tua]] dan yang ada di dalamnya adalah milik Humayun, bukan Sher Shah, dan preferensinya adalah bahwa [[building/chauburj-agra|Al-Chuburj]] Di Accra terdapat makam Babur I. {cite:nath-history-of-mughal-architecture-1-1982 p. 136} {cite:nath-history-of-mughal-architecture-1-1982 p. 119}
+## Chapters
+After the historical background come "Babur's Innovations" (the gardens at Agra and Dholpur, the cold bath, the Chauburj), "Architectural Projects of Humayun" (Din-panah, the Sher Mandal, the Qila-i-Kuhna mosque), "Sepulchres of the Grand Necropolis of Delhi", "Tomb of Sheikh Muhammad Ghauth at Gwalior", "Trimukhi Mosques of Delhi" and "Tomb of Humayun", then an epilogue. {cite:nath-history-of-mughal-architecture-1-1982 p. x} {cite:nath-history-of-mughal-architecture-1-1982 p. xi} Among its distinctive arguments are the attribution of the [[building/purana-qila-delhi|Purana Qila]] and its buildings to Humayun rather than Sher Shah, and the suggestion that the [[building/chauburj-agra|Chauburj]] at Agra was Babur's first tomb. {cite:nath-history-of-mughal-architecture-1-1982 p. 136} {cite:nath-history-of-mughal-architecture-1-1982 p. 119}

@@ -2,10 +2,9 @@
 id: person/al-shab-al-zarif
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-shab-al-zarif.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Muhammad ibn Sulayman ibn Ali ibn Abdullah al-Tilmisani, Shams al-Din, dikenal sebagai Pemuda Lembut, juga disebut Ibn al-'Afif: seorang penyair halus yang diterima dalam puisi, dan ia juga putra Afif al-Din al-Tilmisani, sang penyair. {cite:al-aalam v.6 p.149}
+## Overview
+Muhammad ibn Sulayman ibn Ali ibn Abd Allah al-Tilimsani, Shams al-Din, known as al-Shab al-Zarif and also called Ibn al-'Afif, was a poet of delicate, well-received verse, the son of the poet 'Afif al-Din al-Tilimsani. {cite:al-aalam v.6 p.149}
 
-Ia lahir di Kairo ketika ayahnya masih seorang Sufi di khanqah Sa'id al-Sa'da', dan ia diangkat menjadi gubernur perbendaharaan di Damaskus serta meninggal di sana pada tahun 688 H (1289 M). Ia memiliki kumpulan puisi dan 'Maqamat al-Ashaq' (Stasiun-Kekasih), sebuah risalah dalam dua folio. {cite:al-aalam v.6 p.149}
+He was born in Cairo while his father lived as a Sufi in the Sa'id al-Su'ada' khanqah, served as keeper of the treasury in Damascus, and died there in 688 AH (1289 CE). He left a diwan of poetry and Maqamat al-'Ushshaq, a two-leaf epistle. {cite:al-aalam v.6 p.149}

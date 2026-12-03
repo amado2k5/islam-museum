@@ -2,15 +2,14 @@
 id: event/himyari-founds-ahmadiyya-609
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/himyari-founds-ahmadiyya-609.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Mahmoud bin Muhammad al-Himyari merebut Mirbat, Dhofar, dan tempat-tempat lain di Hadhramaut. Awalnya, ia memiliki kapal yang disewakannya kepada para pedagang, kemudian menjadi menteri Sayyid Mirbat. {cite:kamil-ibn-al-athir p.293}
+Mahmud ibn Muhammad al-Himyari seized Mirbat, Dhofar and other places in Hadramawt. At first he was the owner of a ship that he hired to merchants, then he became the vizier of the lord of Mirbat. {cite:kamil-ibn-al-athir p.293}
 
-Ketika Sayyid Merbat meninggal, ia memerintah kota setelahnya. Rakyat menaatinya karena cinta atas kemurahan hati dan perilakunya, menurut Ibn al-Athir. {cite:kamil-ibn-al-athir p.293}
+When the lord of Mirbat died, he ruled the city after him. The people obeyed him out of love for his generosity and his conduct, according to Ibn al-Athir. {cite:kamil-ibn-al-athir p.293}
 
-## Pendirian Ahmadiyya
-Pada tahun 619 H, ia menghancurkan Mirbat dan Dhofar, mendirikan kota baru di pesisir dekat Mirbat, dan membawanya ke kota dengan mata air segar. Ia membangun tembok dan parit air di sekelilingnya, memperkuatnya, dan menamainya Al-Ahmadiyah. Ia mencintai puisi dan memberinya hadiah yang murah hati. {cite:kamil-ibn-al-athir p.293}
+## Founding of al-Ahmadiyya
+In 619 AH he ruined Mirbat and Dhofar, and founded a new city on the coast near Mirbat, with a fresh spring he led into the city. He built a wall and a moat around it, fortified it, and named it al-Ahmadiyya. He loved poetry and gave generous rewards for it. {cite:kamil-ibn-al-athir p.293}
 
-Sumber tambahan diperlukan: data bertentangan, karena tanggal 609 ada di kolom tanggal dan 619 di teks perhitungan.
+An additional source is needed: the data conflicts, with the date 609 in the date field and 619 in the text of the account.

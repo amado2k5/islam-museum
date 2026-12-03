@@ -2,13 +2,12 @@
 id: person/al-shaykhi-ali-ibn-muhammad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-shaykhi-ali-ibn-muhammad.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Ala al-Din Abu al-Muhasin Ali ibn Muhammad ibn Ibrahim al-Shihi al-Baghdadi adalah seorang ulama Baghdadi di antara para ahli hukum dan hadis abad kedelapan H {cite:mawsuat-a3lam-ulama-adaba}.
+## Overview
+Ala al-Din Abu al-Mahasin Ali ibn Muhammad ibn Ibrahim al-Shaykhi al-Baghdadi, a Baghdadi scholar of jurisprudence and hadith in the eighth century AH. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Apa yang disebutkan dalam ensiklopedia
-Ia lahir pada tahun 678 H (1279 M) dan meninggal pada 741 H (1339 M) {cite:mawsuat-a3lam-ulama-adaba}.
+## Dates
+The encyclopaedia gives his birth as 678 AH (1279 CE) and his death as 741 AH (1339 CE). {cite:mawsuat-a3lam-ulama-adaba}
 
-Membutuhkan sumber tambahan: guru, murid, dan tulisan-tulisannya.
+His teachers, pupils and works need an additional source.

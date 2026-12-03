@@ -2,16 +2,15 @@
 id: building/haykal-al-sin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/haykal-al-sin.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Sebuah kuil di ujung jauh Tiongkok, yang digambarkan oleh Abu Ubaid al-Bakri seperti yang disebutkan oleh Ibn Fadlallah al-Umari. {cite:umari-masalik-1924 p. 226}
+A temple at the far end of China, described by Abu Ubayd al-Bakri as reported by Ibn Fadl Allah al-Umari. {cite:umari-masalik-1924 p. 226}
 
 ## Description
-Ini adalah rumah berbentuk lingkaran dengan tirai dan pintu. Di dalamnya terdapat kubah besar tujuh sisi. {cite:umari-masalik-1924 p. 226}
+It is a round house with curtains and doors. Inside it is a great seven-sided dome. {cite:umari-masalik-1924 p. 226}
 
-Ada sebuah sumur dengan mulut berbentuk tujuh sisi. Deskripsinya mengatakan bahwa siapa pun yang membungkuk akan tertarik kepadanya. Di atas mulutnya terdapat semacam kalung yang ditulis dengan aksara tradisional, yang menurutnya mengarah ke penyimpanan buku-buku paling awal, sejarah dunia, ilmu langit, dan harta semua keinginan dunia ini. {cite:umari-masalik-1924 p. 226}
+In it is a well with a seven-sided mouth. The description says that whoever bends over its mouth will be drawn into it. Over its mouth is a kind of collar, written in Sindhi script, which says that it leads to the store of the first books, the history of the world, the sciences of the heavens and the treasuries of all the desires of this world. {cite:umari-masalik-1924 p. 226}
 
-## Apa yang membutuhkan sumber
-Lokasi dan sejarah pasti kuil serta segala sesuatu yang mendukung deskripsi ini: sumber tambahan diperlukan.
+## What needs a source
+The exact site of the temple, its date, and anything that supports this description: an additional source is needed.

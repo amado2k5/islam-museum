@@ -2,18 +2,17 @@
 id: listing/tajbank
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/listing/tajbank.md}
+translators: []
 ---
 
-## Ringkasan
-TAJBank Limited adalah bank kedua tanpa bunga di Nigeria, beroperasi sesuai prinsip perbankan Islam dan berkantor pusat di Abuja, ibu kota. {cite:wikipedia-tajbank-en}
+## Summary
+TAJBank Limited is Nigeria's second non-interest bank, operating under Islamic banking principles and headquartered in Abuja, the capital. {cite:wikipedia-tajbank-en}
 
-## Aset
-Bank ini didirikan pada tahun 2019; pada 3 Juli 2019, bank ini memperoleh lisensi dari Bank Sentral Nigeria untuk beroperasi sebagai bank regional, dan pada 2 Desember 2019, mulai beroperasi dengan kantor dan cabang di Abuja. {cite:wikipedia-tajbank-en} Perusahaan ini membuka cabang keduanya di Kano pada 12 Desember 2019, memperluas ke kota-kota lain. {cite:wikipedia-tajbank-en}
+## Origins
+It was founded in 2019; on 3 July 2019 it received a Central Bank of Nigeria licence to operate as a regional bank, and on 2 December 2019 it began business with offices and branches in Abuja. {cite:wikipedia-tajbank-en} It opened its second branch, in Kano, on 12 December 2019 as it expanded to other cities. {cite:wikipedia-tajbank-en}
 
 ## Sukuk
-Pada tahun 2020, perusahaan ini berpartisipasi dalam pengumuman penerbitan sukuk pemerintah Nigeria senilai 150 miliar naira. {cite:wikipedia-tajbank-en}
+In 2020 it took part in announcing an issue of N150 billion in Nigerian government sukuk. {cite:wikipedia-tajbank-en}
 
-## Referensi
-- Wikipedia bahasa Inggris, "TAJBank", 1376869804 ulasan. {cite:wikipedia-tajbank-en}
+## References
+- English Wikipedia, "TAJBank", revision 1376869804. {cite:wikipedia-tajbank-en}

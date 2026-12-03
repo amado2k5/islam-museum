@@ -2,10 +2,9 @@
 id: event/chess-match-al-suli-and-al-mawardi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/chess-match-al-suli-and-al-mawardi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada awal masa dinas Abu Bakr al-Suli bersama al-Muktafi, ia bermain bersama Al-Mawardi, sang pemain, dan Al-Mawardi berada di depan khalifah, mengagumi permainannya. Al-Suli jelas mengalahkan lawannya, sehingga khalifah mengubah keinginannya, mengatakan kepada Al-Mawardi bahwa air mawarmu telah menjadi urine. {cite:muruj-al-dhahab p. 677}
+## Overview
+At the start of Abu Bakr al-Suli's service under al-Muktafi, he played al-Mawardi, a chess player the caliph favoured and watched. Al-Suli beat him decisively, the caliph's favour shifted, and he remarked to al-Mawardi that his rosewater had turned to urine. {cite:muruj-al-dhahab p. 677}
 
-Acara ini terkait dengan penerus [[person/al-muktafi-billah|Al-Muqtfi bil-Allah]] Dan Balnadeem [[person/al-suli|Soli]]. Peristiwa ini tidak dicatat tanggal dalam teks dan ditempatkan pada masa kekhalifahan al-Muktafi (289–295 H) {cite:muruj-al-dhahab p. 634}.
+The event is tied to the caliph [[person/al-muktafi-billah|al-Muktafi]] and to [[person/al-suli|al-Suli]]. The text does not date the match; it is placed within al-Muktafi's reign (289–295 AH) {cite:muruj-al-dhahab p. 634}.

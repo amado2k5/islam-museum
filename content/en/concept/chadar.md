@@ -2,12 +2,17 @@
 id: concept/chadar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/chadar.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/brookes-gardens-of-paradise-1987, pp. 141-147"
 ---
-## Definisi
-Chadar adalah lereng batu miring di Taman Mughal yang menghubungkan dua beranda, di sekitarnya air mengalir deras, dan permukaannya dipenuhi ukiran atau tonjolan untuk meningkatkan riak dan kilau. Dengan air terjun yang terus-menerus, ini menjadi salah satu cara menghubungkan tingkat-tingkat Taman Kashmir. {cite:brookes-gardens-of-paradise-1987 p.141}
+## Definition
+The chadar is a sloping stone ramp in the Mughal garden linking two terraces, down which water rushes, its surface broken with carving or ridges to increase the rippling and sparkle. With unbroken cascades it was one of the means of joining the levels of the terraced gardens of Kashmir. {cite:brookes-gardens-of-paradise-1987 p.141}
 
-## Contoh
-[[person/john-brookes|Brooks]] Hal ini diamati dalam [[building/shalimar-bagh-srinagar|Shalimar Bagh]]; dalam [[building/nishat-bagh|Neshat Bagh]], di mana setiap perubahan tingkat memiliki chadar berantai atau mengalir; dan pada [[building/chashma-shahi|Chashma Shahi]], di mana air menetes melalui kanopi yang sangat curam dan sempit seperti seluncuran. {cite:brookes-gardens-of-paradise-1987 p.141} {cite:brookes-gardens-of-paradise-1987 p.144} {cite:brookes-gardens-of-paradise-1987 p.147} Brooks percaya bahwa tradisi aliran air India ini kemudian menyebar ke kebun air di Zand dan kemudian ke Qajar di Persia. {cite:brookes-gardens-of-paradise-1987 p.122}
+## Examples
+[[person/john-brookes|Brookes]] notes it at the [[building/shalimar-bagh-srinagar|Shalimar Bagh]]; at the [[building/nishat-bagh|Nishat Bagh]], where every change of level has a cascade or a rushing chadar; and at the [[building/chashma-shahi|Chashma Shahi]], where the water drops down a steep chadar as narrow as a slide. {cite:brookes-gardens-of-paradise-1987 p.141} {cite:brookes-gardens-of-paradise-1987 p.144} {cite:brookes-gardens-of-paradise-1987 p.147} Brookes holds that this Indian tradition of rushing water was later carried back to the water gardens of the Zands and then the Qajars in Persia. {cite:brookes-gardens-of-paradise-1987 p.122}

@@ -2,11 +2,10 @@
 id: event/revolt-of-yahya-ibn-umar-al-talibi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/revolt-of-yahya-ibn-umar-al-talibi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pada tahun 250 H, Yahya ibn Umar al-Talibi muncul dan memasuki Kufa, lalu dibunuh. {cite:tabari-tarikh-abu-al-fadl j.9 p.266} {cite:tabari-tarikh-abu-al-fadl j.9 p.268} {cite:tabari-tarikh-abu-al-fadl j.9 p.270} Di tempat yang sama, al-Tabari menyebutkan kemunculan al-Hasan ibn Zayd al-Alawi. {cite:tabari-tarikh-abu-al-fadl j.9 p.271}
+In 250 AH Yahya ibn Umar al-Talibi appeared and entered Kufa, and then he was killed. {cite:tabari-tarikh-abu-al-fadl j.9 p.266} {cite:tabari-tarikh-abu-al-fadl j.9 p.268} {cite:tabari-tarikh-abu-al-fadl j.9 p.270} In the same place al-Tabari mentions the appearance of al-Hasan ibn Zayd al-Alawi. {cite:tabari-tarikh-abu-al-fadl j.9 p.271}
 
-## Al-Mas'udi Novel
-Al-Mas'udi mengatakan hubungannya dimulai dengan menahan diri dari pertumpahan darah dan noda di properti rakyat, dan bahwa dia menunjukkan keadilan. Kemudian dia dibunuh, kepalanya diangkat ke Baghdad, dan dia dijebak, dan orang-orang mulai berteriak. Abu Hashim al-Ja'fari mengatakan kepada Muhammad ibn Tahir bahwa dia senang atas pembunuhan seorang pria. Jika Rasul Allah masih hidup, itu akan menjadi belasungkawanya. Al-Mas'udi mengatakan pemberontakannya disebabkan oleh penghinaan yang dialaminya dan penghinaan al-Mutawakkil serta Turki. {cite:muruj-al-dhahab p. 530-531}
+## Al-Mas'udi's account
+Al-Mas'udi says that his affair began with his restraint from bloodshed and his scrupulousness about people's property, and that he showed justice. He was then killed, and his head was carried to Baghdad and set up, and the people wailed. Abu Hashim al-Ja'fari said to Muhammad ibn Tahir that he was pleased with the killing of a man who, had the Messenger of God been alive, would have been condoled over. Al-Mas'udi says that his rising was because of the humiliation that had come upon him and the disdain of al-Mutawakkil and the Turks. {cite:muruj-al-dhahab p. 530-531}

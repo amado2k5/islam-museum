@@ -2,12 +2,11 @@
 id: person/khalid-ibn-safwan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khalid-ibn-safwan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Khalid bin Safwan al-Tamimi, yang digambarkan al-Mas'udi sebagai orator bangsa Arab. Pada pertemuan para suffragette, beberapa putra al-Qahtan membanggakan anak-anak Nizar, yang dibalas Khalid dengan kata-kata yang menyinggung mereka. Kemudian ia melanjutkan ke kisah pengambilalihan kekuasaan oleh Ethiopia dan Persia menyelamatkan mereka. {cite:muruj-al-dhahab p. 491}
+Khalid ibn Safwan al-Tamimi, whom al-Mas'udi describes as the orator of the Arabs. At the gathering of al-Saffah, some sons of Qahtan boasted over the sons of Nizar, and Khalid answered them with words that disparaged them. Then he went on to the story of the Abyssinians taking power and the Persians rescuing them. {cite:muruj-al-dhahab p. 491}
 
-## Bersama Um Salama
-Al-Mas'udi juga menceritakan sebuah laporan tentang dirinya bersama Abu al-Abbas. Ia menggambarkan wanita dan kesamaannya, dan ketika kata-katanya sampai kepada um Salama, ia menjadi marah. Ketika ia mengetahui bahwa Um Salama mendengarkan dari balik tirai, ia mulai menggambarkan penderitaan para istri, sehingga Salama mengirimkan sepuluh ribu dirham dan hadiah. {cite:muruj-al-dhahab p. 247-250}
+## With Umm Salama
+Al-Mas'udi also relates a report of him with Abu al-Abbas. He described women and their kinds to him, and when his words reached Umm Salama she was angry. When he learned that she was listening from behind the curtain, he turned to describing the harm of co-wives, and she sent him ten thousand dirhams and gifts. {cite:muruj-al-dhahab p. 247-250}

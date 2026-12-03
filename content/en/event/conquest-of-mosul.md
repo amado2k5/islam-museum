@@ -2,13 +2,12 @@
 id: event/conquest-of-mosul
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/conquest-of-mosul.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhouri menceritakan bahwa Omar Ain [[person/utba-ibn-farqad|Utbah bin Farqad Al-Salami]] di Mosul pada tahun 20 H, dan melawan rakyat Niniwe. Ia merebut benteng timur dengan paksa dan menyeberangi Sungai Tigri, dan penduduk benteng lainnya berdamai dengannya di Jiziyya dengan izin bagi yang ingin pergi. {cite:futuh-buldan-maarif-1407}
+al-Baladhuri relates that Umar appointed [[person/utba-ibn-farqad|Utba ibn Farqad al-Sulami]] over Mosul in 20 AH, and the people of Nineveh fought him. He took its eastern fort by force and crossed the Tigris, and the people of the other fort made peace with him on the jizya and on permission for those who wished to leave. {cite:futuh-buldan-maarif-1407}
 
 ## After the conquest
-Ia menemukan biara di Mosul dan mendamaikan rakyat mereka dengannya dengan pembayaran upeti. Kemudian ia merebut al-Marj, desa-desanya, dan benteng-benteng Kurdi. Umar menurunkan ambang dan mengangkat [[person/harthama-ibn-arfaja|Harthama bin Arafa Al-Barqi]], yang mendirikan kota, menempatkan orang Arab di rumah mereka, dan membangun masjid komunal. Said bin Abdul Malik membangun temboknya, yang kemudian dihancurkan oleh Al-Rashid. {cite:futuh-buldan-maarif-1407}
+He found monasteries in Mosul, and its people made peace with him on the jizya. Then he took al-Marj and its villages and the strongholds of the Kurds. Umar dismissed Utba and appointed [[person/harthama-ibn-arfaja|Harthama ibn Arfaja al-Bariqi]], who founded the city, settled the Arabs in their dwellings and built the congregational mosque. Sa'id ibn Abd al-Malik built its wall, which al-Rashid demolished. {cite:futuh-buldan-maarif-1407}
 
-Dua tokoh tersebut adalah Utbah ibn Farqad dan Harthama ibn Arafa.
+The figures are Utba ibn Farqad and Harthama ibn Arfaja.

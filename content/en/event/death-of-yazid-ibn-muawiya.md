@@ -2,17 +2,16 @@
 id: event/death-of-yazid-ibn-muawiya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-of-yazid-ibn-muawiya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-[[person/yazid-ibn-muawiya|Yazid ibn Muawiya]] Ia meninggal di pertengahan Rabi' al-Awwal pada tahun 64 H, saat pasukannya mengepung Ibn al-Zubayr di Mekah. {cite:tarikh-khulafa-minhaj-1434 p.345}
+[[person/yazid-ibn-muawiya|Yazid ibn Mu'awiya]] died in the middle of Rabi' al-Awwal 64 AH, while his army was besieging Ibn al-Zubayr in Mecca. {cite:tarikh-khulafa-minhaj-1434 p.345}
 
-## Dampak terhadap Blokade
-Al-Suyuti mengatakan berita itu muncul saat pertempuran masih berlangsung. Ibn al-Zubayr memanggil rakyat Suriah bahwa "tiran" mereka telah mati, dan tentara pun bubar dalam kehinaan. Deskripsi dalam panggilan itu adalah Ibn al-Zubayr, bukan museum. {cite:tarikh-khulafa-minhaj-1434 p.345}
+## The effect on the siege
+al-Suyuti says that the news came while the fighting was still going on. Ibn al-Zubayr called out to the people of Syria that their "tyrant" had perished, so the army dispersed, humiliated. The description in the call is Ibn al-Zubayr's, not the museum's. {cite:tarikh-khulafa-minhaj-1434 p.345}
 
-## Hakam Al Dhahabi
-Al-Suyuti mengutip Al-Dhahabi bahwa ketika Yazid melakukan apa yang ia lakukan kepada rakyat Madinah, termasuk minum anggur dan melakukan perbuatan jahat, orang-orang menjadi bermusuhan kepadanya, dan lebih dari satu memberontak terhadapnya, tetapi Allah tidak memberkatinya. Ini adalah putusan Al-Dhahabi, seperti yang dikutip Al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p.345}
+## al-Dhahabi's judgement
+al-Suyuti quotes al-Dhahabi that when Yazid did to the people of Medina what he did, along with his drinking of wine and his committing of abominations, the people became hostile to him, and more than one rose against him, and God did not bless his life. This is al-Dhahabi's judgement as quoted by al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p.345}
 
-## Sejarah
-Tanggal Gregorian (sekitar November 683 M) berasal dari kalender Hijriah. {cite:tarikh-khulafa-minhaj-1434 p.345}
+## Dating
+The Gregorian date (around November 683 CE) is derived from the Hijri date. {cite:tarikh-khulafa-minhaj-1434 p.345}

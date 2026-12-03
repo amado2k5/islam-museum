@@ -2,11 +2,10 @@
 id: concept/zij-sabi-whole-day-arc-night-arc-and-night-hours-of-a-star
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-whole-day-arc-night-arc-and-night-hours-of-a-star.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Setengah busur dikalikan untuk mendapatkan busur siang penuh bintang di atas Bumi, dan diambil dari tiga ratus enam puluh sehingga seluruh busur malam berada di bawah tanah. Jam cahaya siang diambil dari tiga puluh, sehingga waktu malam berada di bawah tanah. Bintang tanpa lintang memiliki busur siang hari hingga derajat berhentinya. {cite:zij-sabi-nallino-byblion p.53}.
+## Summary
+The half arc is doubled to give the whole day arc of the star above the earth, and this is taken from three hundred and sixty to leave its whole night arc below the earth. The times of its day hours are taken from thirty, leaving the times of its night hours below the earth. A star that has no latitude has the day arc of the degree it stands in. {cite:zij-sabi-nallino-byblion p.53}.
 
-## Mengapa jalur gelar itu sendiri
-Teks tersebut menyebutkan alasan mengapa bintang tanpa lintang bergerak persis seperti matahari, pada zodiak yang sama, sehingga matahari terbit dan terbenamnya tidak berbeda dari derajatnya. {cite:zij-sabi-nallino-byblion p.53}.
+## Why the degree's own arc
+The text gives as the reason that a star without latitude runs exactly as the Sun does, on the ecliptic itself, so that its rising and setting do not differ from those of its degree. {cite:zij-sabi-nallino-byblion p.53}.

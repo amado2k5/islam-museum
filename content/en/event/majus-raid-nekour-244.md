@@ -2,13 +2,12 @@
 id: event/majus-raid-nekour-244
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/majus-raid-nekour-244.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ibn Khaldun menceritakan bahwa pada tahun 244 H, orang Majus menyerang sebuah kota [[place/nekour|Nakor]] Di pantai jauh Maroko dengan armada mereka. Mereka menaklukkannya dan menjarah selama delapan hari. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
+Ibn Khaldun relates that in 244 AH the Majus attacked the city of [[place/nekour|Nekour]] on the coast of the Far Maghrib with their fleets. They overcame it and plundered it for eight days. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
 
-## Perlawanan rakyat
-Pasukan bantuan dari Berber berkumpul melawan Said ibn Salih, raja Nakur dari Banu Salih ibn Mansur, dan maju melawan para Majus. Ibn Khaldun mengatakan ia menghancurkan kelompok mereka dan membunuh pemimpin mereka, dan urusannya berlanjut hingga kematiannya. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
+## The people's resistance
+A relief force of Berbers gathered to Sa'id ibn Salih, king of Nekour, of the Banu Salih ibn Mansur, and they advanced against the Majus. Ibn Khaldun says that he broke up their band and killed their leader, and his affairs were set right until he died. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
 
-Tahun kematian Said yang disebutkan dalam teks asli adalah 188 H, yang tampaknya tidak sesuai dengan tahun serangan 244 H. Sumbernya harus diverifikasi.
+The year of Sa'id's death in the source text is given as 188 AH, which does not appear to match the year of the raid, 244 AH. The source needs to be checked.

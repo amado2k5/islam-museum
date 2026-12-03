@@ -2,19 +2,18 @@
 id: event/uthmaniyya-entry-yaman-945
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/uthmaniyya-entry-yaman-945.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Al-Salabi menggambarkan masuknya Ottoman ke Yaman, dimulai dengan kesetiaan penguasa Mamluk dan kemudian kampanye Salman Pasha pada tahun 945 H / 1538 M. {cite:dawlat-uthmaniyya-salabi p.191-192}
+## Overview
+Al-Salabi describes the entry of the Ottomans into Yemen, beginning with the submission of the Mamluk ruler and then the campaign of Sulayman Pasha in 945 AH / 1538 CE. {cite:dawlat-uthmaniyya-salabi p.191-192}
 
-## Awal Mula
-Setelah kekalahan Mamluk, penguasa Mamluk Yaman, Iskandar, mengirim delegasi kepada Sultan Selim untuk menyatakan kesetiaan, tetapi ia tetap mempertahankan posisinya. Kontrol Ottoman awalnya lemah karena konflik kepemimpinan, pengaruh Imamat Zaydi di pegunungan, dan ancaman Portugis di pesisir. {cite:dawlat-uthmaniyya-salabi p.191-192}
+## The beginning
+After the defeat of the Mamluks, the Mamluk ruler of Yemen, Iskandar, sent a delegation to Sultan Selim declaring his submission, and he left him in his post. Ottoman control was weak at first because of the rivalries of the commanders, the influence of the Zaydi imamate in the mountains, and the Portuguese danger on the coasts. {cite:dawlat-uthmaniyya-salabi p.191-192}
 
-## Kampanye
-Sultan Suleiman mengirim kampanye Salman Pasha al-Arnaouti, yang melibatkan 74 kapal dan dua puluh ribu pesawat tempur. Tujuannya adalah menduduki Aden dan menutup Bab al-Mandab dari kapal-kapal Portugis. {cite:dawlat-uthmaniyya-salabi p.191-192}
+## The campaign
+Sultan Suleiman sent the campaign of Sulayman Pasha the Albanian, with seventy-four ships and twenty thousand fighters. Its aim was to occupy [[place/aden|Aden]] and close the Bab al-Mandab to Portuguese ships. {cite:dawlat-uthmaniyya-salabi p.191-192}
 
-Ottoman masuk [[place/aden|Aden]] pada tahun 946 H / 1539 M, dan di Taiz pada 952 H / 1545 M, dan kota ini jatuh [[place/sanaa|Sana'a]] Pada tahun 954 H / 1547 M. Salman merebut pelabuhan-pelabuhan Hadramaut seperti Al-Shihr dan Mukalla, kemudian pantai Abyssinia, Suakin, dan Maswa pada tahun 964 H / 1557 M. {cite:dawlat-uthmaniyya-salabi p.191-192}
+The Ottomans entered Aden in 946 AH / 1539 CE, Ta'izz in 952 AH / 1545 CE, and [[place/sanaa|Sanaa]] fell in 954 AH / 1547 CE. Sulayman seized the ports of Hadramawt such as al-Shihr and al-Mukalla, then the Abyssinian coast, Suakin and Massawa in 964 AH / 1557 CE. {cite:dawlat-uthmaniyya-salabi p.191-192}
 
-## Setelah itu
-Yaman tetap dipersengketakan selama masa penaklukan (1538-1635 M) antara Ottoman dan imam Zaydi. Al-Salabi percaya bahwa Ottoman tidak menjamin kendali yang nyata. {cite:dawlat-uthmaniyya-salabi p.191-192}
+## Afterwards
+Yemen remained, in the period of submission (1538–1635 CE), contested between the Ottomans and the Zaydi imams. Al-Salabi holds that the Ottomans never secured real control. {cite:dawlat-uthmaniyya-salabi p.191-192}

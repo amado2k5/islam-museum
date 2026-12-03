@@ -2,15 +2,14 @@
 id: concept/hujna-fiqh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hujna-fiqh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam bahasa, hibrida berarti rasa malu dan keburukan, dan kuda hibrida adalah yang mereka lahirkan bersama kuda, sedangkan hibrida adalah di antara orang dengan ayah Arab dan ibu non-Arab. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16447}
+## Summary
+Hujna is defect and ugliness in the lexical sense. The hajin among horses is the foal of a non-Arab mare by a stallion; among people it is one born of an Arab father and a non-Arab mother. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16447}
 
-## Etiket Bicara
-Ini adalah soal etiket bagi pembicara untuk menghindari mengungkapkan apa yang menyinggung, jadi saya menolak kesalahan yang tidak menyenangkan dengan frasa indah yang membantu memahami tujuannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16448}
+## Speech etiquette
+Good speech avoids naming disgusting things outright and uses euphemism that conveys the meaning. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16448}
 
-## Anak Panah Kuda Hibrida dari Booty
-Hanafi, Maliki, dan Shafi'i berpendapat bahwa hibrida Persia memberikan kontribusi yang setara dengan Persia Arab. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16448}
-Hanbal berbeda: penunggang kuda Arab (yang tua) memiliki tiga anak panah, dan hibrida, maqrf, serta bardun memiliki dua anak panah: satu untuk dirinya dan satu untuk kudanya. Mereka mengandalkan hadits Khalid ibn Ma'dan, yang merupakan mursal yang diceritakan oleh Abu Dawud di Marasil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16449}
+## The spoils share of a hybrid horse
+The Hanafis, Malikis and Shafi'is give a hybrid horse the same share as an Arab horse. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16448}
+The Hanbalis distinguish: a rider on an Arab horse (ateeq) gets three shares; on a hajin, a muqraf or a birdhawn he gets two, one for himself and one for the horse. They rely on a report from Khalid ibn Ma'dan, transmitted as mursal in Abu Dawud's Marasil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16449}

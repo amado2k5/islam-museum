@@ -1,17 +1,17 @@
 ---
 id: event/mustakfi-qus-exile-737
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mustakfi-qus-exile-737.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/mustakfi-qus-exile-737.md}
 ---
 ## Overview
-Pada tahun 736 H, terjadi perselisihan antara Khalifah [[person/al-mustakfi-billah|Mustakfi]] dan sang sultan [[person/al-nasir-muhammad-ibn-qalawun|Al-Nasir Muhammad bin Qalawun]]. Khalifah ditangkap dan dipenjara di menara, serta dilarang bertemu siapa pun. {cite:tarikh-khulafa-minhaj-1434 p.736,739}
+In 736 H, a dispute broke out between the caliph [[person/al-mustakfi-billah|al-Mustakfi]] and the sultan [[person/al-nasir-muhammad-ibn-qalawun|al-Nasir Muhammad ibn Qalawun]]. The caliph was arrested and imprisoned in a tower, and was forbidden to meet anyone. {cite:tarikh-khulafa-minhaj-1434 p.736,739}
 
-## Pengasingan di seorang imam
-Pada Dhu al-Hijjah 737 H, ia diasingkan ke istana bersama anak-anak dan keluarganya, yang berjumlah hampir seratus orang, dan pengaturan dibuat untuk menjamin penghidupan mereka. {cite:tarikh-khulafa-minhaj-1434 p.736,739}
+## Exile in Qus
+In Dhu al-Hijja 737 H, he was exiled to Qus with his children and family, nearly a hundred people, and arrangements were made to ensure their subsistence. {cite:tarikh-khulafa-minhaj-1434 p.736,739}
 
-## Penyebab konflik
-Al-Suyuti mengaitkan perselisihan ini dengan rekayasa yang disebarkan oleh keponakan khalifah, Ibrahim. {cite:tarikh-khulafa-minhaj-1434 p.736,739}
+## The reasons for the dispute
+Al-Suyuti attributes this quarrel to slanders spread by the caliph's nephew, Ibrahim. {cite:tarikh-khulafa-minhaj-1434 p.736,739}
 
-Al-Mustakfi tetap tinggal di istana hingga wafat pada Sha'ban 740 H, tempat ia dimakamkan. {cite:tarikh-khulafa-minhaj-1434 p.736,739}
+Al-Mustakfi remained in Qus until his death in Sha'ban 740 H, and he was buried there. {cite:tarikh-khulafa-minhaj-1434 p.736,739}

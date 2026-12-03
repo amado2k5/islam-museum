@@ -2,61 +2,50 @@
 id: person/sulis
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sulis.md}
+translators: []
 ---
-## Ikhtisar
-Solis — nama panggung Solis Zahra — adalah penyanyi Indonesia yang lahir di Pulau Lombok pada tahun 1990 dan telah menjadi suara kesayangan dalam pop religius Indonesia sejak kecil; Muslim menganggapnya sebagai salah satu dari lima ratus artis Muslim berpengaruh. {cite:muslim500-sulis} {cite:wikipedia-sulis}
+## Summary
+Sulis — the stage name of Sulis Zehra — is an Indonesian singer born on the island of Lombok in 1990, beloved as a voice of Indonesian devotional pop since childhood; The Muslim 500 lists her among influential Muslim artists. {cite:muslim500-sulis} {cite:wikipedia-sulis}
 
-## Ketenaran masa kecil
-Ia menemukan dirinya sebagai mahasiswa dalam bernyanyi, dan pada akhir 1990-an ia dipasangkan dengan penyanyi Haddad Alawi dalam serangkaian album Islam yang ditujukan untuk anak-anak—termasuk Cinta Rasul (Cinta Nabi)—yang meraih penjualan signifikan di Indonesia dan Malaysia yang bertetangga. {cite:wikipedia-sulis}
+## Child stardom
+Discovered singing as a schoolgirl, she was paired in the late 1990s with the nasheed singer Haddad Alwi on a series of Islamic albums aimed at children — including Cinta Rasul ⁦(Love of the Messenger)⁩ — that became bestsellers in Indonesia and neighbouring Malaysia. {cite:wikipedia-sulis}
 
 ## Career
-Rashida telah merilis album khusus pop Islam dan arus utama, berkolaborasi dengan penulis Indonesia, memperkenalkan repertoar keagamaan kepada audiens nasional, dan tetap terkait dengan genre yang ia bantu populerkan. {cite:wikipedia-sulis}
+As an adult she released her own albums of Islamic and mainstream pop, collaborated with Indonesian composers, and performed religious repertoire for national audiences, remaining identified with the genre she helped popularise. {cite:wikipedia-sulis}
 
-## Resepsi
-Duetnya dengan Haddad Alawi di media Indonesia dikaitkan dengan penciptaan genre ibadah keluarga di saat media keagamaan sedang berkembang; ia tetap menjadi suara referensi bagi generasi yang dibesarkan dengan rekaman tersebut. {cite:wikipedia-sulis} {cite:muslim500-sulis}
+## Reception
+Her duets with Haddad Alwi were credited in the Indonesian press with creating a family-friendly devotional genre at a moment when religious media was expanding; she remains a reference voice for a generation raised on those recordings. {cite:wikipedia-sulis} {cite:muslim500-sulis}
 
-## Apresiasi
-Perjalanan Solis menunjukkan bagaimana lagu kebangsaan di Asia Tenggara beralih dari rak kaset ke hiburan arus utama; komentar atas karyanya selalu hangat dan pengaruhnya pada penyanyi agama muda Indonesia diakui. {cite:wikipedia-sulis}
+## Assessment
+Sulis's career shows how devotional song in Southeast Asia moved from cassette stalls to mainstream entertainment; commentary on her work is uniformly warm and her influence on younger Indonesian religious singers is acknowledged. {cite:wikipedia-sulis}
 
 
-## Tahun-tahun Berkabung Alawi
-Album anak-anak bersama Haddad Alwi — Cinta Rasul dan sekuelnya — terjual ratusan ribu kopi pada pergantian milenium dan dianggap sebagai pencipta pasar lagu kebangsaan Indonesia untuk anak-anak; bagi satu generasi orang Indonesia, suara mereka adalah suara masa kecil religius. {cite:wikipedia-sulis}
+## The Haddad Alwi years
+The children's albums with Haddad Alwi — Cinta Rasul and its sequels — sold in the hundreds of thousands at the turn of the millennium and are credited with creating the Indonesian children's nasheed market; for a generation of Indonesians her voice is the sound of religious childhood. {cite:wikipedia-sulis}
 
-## Perjalanan Bijaksana
-Rashida berpindah antara lagu pop Islam dan lagu romantis arus utama, merilis album solo dan duet serta membawakan repertoar musim Ramadan di televisi nasional, mempertahankan statusnya di antara suara-suara bakti Indonesia yang terkenal. {cite:wikipedia-sulis}
+## Adult career
+As an adult she moved between Islamic pop and mainstream ballads, releasing solo albums and duets and performing Ramadan-season repertoire on national television, keeping her place among Indonesia's recognised devotional voices. {cite:wikipedia-sulis}
 
 ## Legacy
-Penyanyi agama Indonesia yang lebih muda menyebut rekaman Alwi–Solis sebagai bentuk yang membentuk; model media Islam keluarga duo ini mendahului pembuatan konten devosi Indonesia berikutnya. {cite:wikipedia-sulis} {cite:muslim500-sulis}
+Younger Indonesian religious singers routinely cite the Alwi–Sulis recordings as formative; the duo's model of family-friendly Islamic media anticipated Indonesia's later devotional-content industry. {cite:wikipedia-sulis} {cite:muslim500-sulis}
 
-## Aset
-Solis Zahra lahir di Jakarta pada tahun 1990 dan mulai bernyanyi di kelompok keagamaan masa kecil sebelum album duo tersebut bersama Haddad Alwi — pada usia sembilan tahun — menjadikannya salah satu suara anak-anak paling terkenal dalam musik Indonesia. {cite:wikipedia-sulis}
+## Origins
+Born Sulis Zehra in Jakarta in 1990, she began singing in childhood religious groups before the Haddad Alwi duet albums made her, at nine years old, one of the best-known children's voices in Indonesian music. {cite:wikipedia-sulis}
 
-## Fenomena Sinta Rasul
-Album-album Cinta Rasul — lagu-lagu pengabdian untuk anak-anak tentang biografi Nabi — menjadi peristiwa industri: pers arus utama Indonesia meliput penjualan dan peran mereka dalam menetapkan musik anak-anak Islam sebagai kategori komersial. {cite:wikipedia-sulis}
+## The Cinta Rasul phenomenon
+The Cinta Rasul albums — devotional songs for children on the Prophet's life — were an industry event: mainstream Indonesian press covered their sales and their role in establishing Islamic children's music as a commercial category. {cite:wikipedia-sulis}
 
-## Perjalanan yang terus berlangsung
-Rekam jejaknya mencakup album solo dan kolaborasi di berbagai spektrum pop Islam, dan ia tetap menjadi sosok yang dikenal dalam siaran Ramadan serta televisi hiburan religius. {cite:wikipedia-sulis} {cite:muslim500-sulis}
+## Continuing career
+Her adult catalogue spans solo albums and collaborations across the Islamic-pop spectrum, and she remains a familiar presence on Ramadan broadcasting and religious-variety television. {cite:wikipedia-sulis} {cite:muslim500-sulis}
 
-## Pasar Lagu Kebangsaan Anak-anak
-Karya Solis bersama Haddad Alawi menciptakan pasar lagu kebangsaan anak-anak Indonesia sebagai kategori komersial: album Cinta Rasul — lagu devosi anak-anak tentang biografi Nabi — terjual ratusan ribu kopi pada pergantian milenium, menciptakan industri yang dibangun oleh artis dan merek berikutnya. Suaranya untuk satu generasi Muslim Indonesia adalah suara masa kecil religius — sebuah warisan yang menjadikannya penyanyi devosi anak-anak paling terkenal di zamannya. {cite:wikipedia-sulis}
+## The children's nasheed market
+Sulis's work with Haddad Alwi created the Indonesian children's nasheed market as a commercial category: the Cinta Rasul albums — devotional songs for children on the Prophet's life — sold in the hundreds of thousands at the turn of the millennium, generating an industry that later artists and labels built upon. For a generation of Indonesian Muslims her voice is the sound of religious childhood — a legacy that makes her the country's most-recognised children's devotional singer of her era. {cite:wikipedia-sulis}
 
-## Daftar Muslim 500
-Muslim 500 menempatkannya di antara Muslim paling berpengaruh di bidang seni, dengan menyebutkan perannya sebagai suara fondasi musik keagamaan anak-anak Indonesia dan kehadirannya yang berkelanjutan dalam kalender penyiaran agama di negara tersebut. {cite:muslim500-sulis}
-
-
-
-## Status di bidang
-
-Solis berdiri di dalam musik devosi Indonesia dari album anak-anak Cinta Rasul yang membangun pasar genre — posisi yang menjelaskan tingkat perhatian publik yang diterima oleh pawai ini. Inklusi Muslim 500 Solis di antara Muslim paling berpengaruh generasi saat ini di bidang ini, mencerminkan besarnya audiens yang dijangkau karya ini dan sejauh mana karakter ini telah menjadi perwakilan di luar lingkaran khusus. {cite:muslim500-sulis}
+## The Muslim 500 listing
+The Muslim 500 lists her among the most influential Muslims in arts, citing her role as a foundational voice of Indonesian children's devotional music and her continuing presence in the country's religious-broadcast calendar. {cite:muslim500-sulis}
 
 
-## Warisan dan Dampak
 
-Saat ini, nama Solis tercatat di antara tokoh-tokoh Muslim yang membentuk ciri musik devosi Indonesia dalam beberapa dekade terakhir; karya dan visibilitasnya bertambah hingga ia menjadi referensi yang banyak digunakan di kalangan masyarakat umum, bukan hanya para ahli. Pemilihan Muslim 500 dalam daftar Muslim paling berpengaruh mencerminkan posisi ini, karena daftar tersebut didasarkan pada pengaruh keseluruhan kepribadian di bidangnya, bukan pada satu kriteria tunggal. {cite:muslim500-sulis}
+## Standing in the field
 
-
-## Gema di audiens yang lebih luas
-
-Yang mencolok dari karier Solis adalah dampaknya melampaui audiens musik devosi Indonesia yang khusus ke lingkaran yang lebih luas; namanya mulai muncul dalam liputan media publik setiap kali bidang ini berkembang dan berkembang. Hal ini membuat pencatatan Muslim 500 menjadi salah satu tokoh paling berpengaruh sesuai dengan angka dan catatan lanjutan. {cite:muslim500-sulis}
+Within Indonesian devotional music, Sulis stands as the voice of the Cinta Rasul children’s albums that built the genre’s market — a position that explains the scale of public attention the career has attracted. The Muslim 500's listing places Sulis among the most influential Muslims of the present generation in this field, reflecting both the size of the audience the work reaches and the extent to which the figure has come to represent it beyond specialist circles. {cite:muslim500-sulis}

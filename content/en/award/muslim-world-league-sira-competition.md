@@ -2,19 +2,18 @@
 id: award/muslim-world-league-sira-competition
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/award/muslim-world-league-sira-competition.md}
+translators: []
 ---
 
-## Ringkasan
-Kompetisi global dalam penulisan biografi Nabi diumumkan oleh Liga Dunia Muslim pada konferensinya di Pakistan pada tahun 1396 H, dengan partisipasi penulis dari berbagai negara. {cite:wikipedia-raheeq-ar} {cite:wikipedia-raheeq-en}
+## Summary
+A worldwide competition for writing the Prophet's biography, announced by the Muslim World League at one of its conferences in Pakistan in 1396 AH; writers from many countries took part. {cite:wikipedia-raheeq-ar} {cite:wikipedia-raheeq-en}
 
-## Bagaimana hasilnya
-Sebanyak 171 makalah penelitian diajukan ke kompetisi, hasilnya diumumkan dalam Sha'ban 1398 AH, dan penghargaan diberikan pada konferensi Asosiasi di Mekah pada tahun 1399 AH (1979 M). Sekretariat Jenderal berkomitmen untuk mencetak dan menerbitkan makalah penelitian pemenang dalam beberapa bahasa. {cite:wikipedia-raheeq-ar} Artikel berbahasa Inggris menyebutkan bahwa hadiah pertama adalah lima puluh ribu riyal. {cite:wikipedia-raheeq-en}
+## How it ran
+171 studies were submitted; the results were announced in Shaban 1398 AH, and the prizes were handed over at the League's conference in Mecca in 1399 AH (1979), the secretariat undertaking to print the winning studies and publish them in several languages. {cite:wikipedia-raheeq-ar} The English article gives the first prize as 50,000 riyals. {cite:wikipedia-raheeq-en}
 
-## Pemenang Museum
-Memenangkan juara pertama [[work/ar-rahiq-al-makhtum|"Nektar tersegel"]] Oleh Safi Al-Rahman Al-Mubarakfouri. {cite:wikipedia-raheeq-ar}
+## Winners in the museum
+First place went to [[work/ar-rahiq-al-makhtum|*al-Raheeq al-Makhtum*]] by Safiur Rahman Mubarakpuri. {cite:wikipedia-raheeq-ar}
 
-## Referensi
-- Wikipedia Arab, "Sealed Nectar (buku)," ulasan 76191490. {cite:wikipedia-raheeq-ar}
-- Wikipedia Bahasa Inggris, "Ar-Raheeq Al-Makhtum," ulasan 1379913395. {cite:wikipedia-raheeq-en}
+## References
+- Arabic Wikipedia, «الرحيق المختوم (كتاب)», revision 76191490. {cite:wikipedia-raheeq-ar}
+- English Wikipedia, "Ar-Raheeq Al-Makhtum", revision 1379913395. {cite:wikipedia-raheeq-en}

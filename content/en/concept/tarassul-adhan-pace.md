@@ -2,19 +2,18 @@
 id: concept/tarassul-adhan-pace
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tarassul-adhan-pace.md}
+translators: []
 ---
-## Ringkasan
-Mengirim adalah kelambatan dan pertimbangan dalam panggilan doa, dengan satu hentian di antara setiap dua kalimat yang memuaskan jawaban pendengar, tanpa memperpanjang. Itu adalah Sunnah dalam panggilan shalat, dan mempercepat (al-hidr) adalah Sunnah dalam iqamah, dan tidak disukai dalam panggilan shalat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4961} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4962}
+## Summary
+Tarassul is a measured, unhurried pace in the call to prayer, with a pause between each two sentences long enough for a listener to answer, and without drawn-out elongation. It is a sunna in the call; hadr, speeding up, is a sunna in the iqama and disliked in the call. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4961} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4962}
 
-## Definisi dan Definisi
-Dalam bahasa ini, 'tarsal' berarti sabar, penuh pertimbangan, dan menghindari terburu-buru. Di antaranya adalah pepatah Umar: 'Ketika kamu memanggil adhan, usirlah.' 'Hadr' berarti percepatan dalam pembacaan, yaitu adhan, dan iqamah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4961}
-Dan 'al-hadr' adalah Sunnah dalam iqamah, yang tidak disukai saat panggilan shalat, seperti dalam hadits Jabir: 'Ya Bilal, ketika kamu memanggil adhan, kirimkanlah; dan setelah kamu menetapkan, turunkanlah.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4961}
+## Definition and hadr
+In the language, tarassul is taking one's time and not hurrying; Umar is reported to have said, "when you call, take your time". Its opposite is hadr, speeding up in reading, calling or the iqama. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4961}
+Hadr is a sunna in the iqama and disliked in the call, on the hadith of Jabir: "Bilal, when you call, take your time; when you give the iqama, speed up". {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4961}
 
-## Status dan Kebijaksanaannya
-Mengirim pesan dalam doa adalah tradisi, yang ditandai dengan muezzin yang berhenti di antara setiap dua kalimat yang memuaskan jawaban pendengar, tanpa meregangkan diri, tanpa memanjang berlebihan, atau melodi. Dinawayatkan dari Ibn Umar bahwa ia berkata kepada orang yang dicintainya demi Allah: Kamu bernyanyilah di telingamu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4962}
-Mengirim pesan saat tinggal di rumah tidak disukai, karena Sunnah melibatkan percepatan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4962}
+## Manner and ruling
+The measured pace is a sunna in the call: a pause between sentences long enough for a hearer to answer, without drawling, excessive elongation or melody. Ibn Umar is reported to have told a man who loved him for God's sake that he sang in his call. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4962}
+Measured pace in the iqama is disliked, since the sunna there is speed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4962}
 
-## Faktor Perbedaan
-Adhan diwajibkan untuk memberi tahu kedatangan waktu, memberi tahu yang tidak hadir, dan mengundang mereka untuk shalat. Mengirimkan panggilan salat lebih efektif untuk memberi tahu mereka, dan iqamah ditetapkan untuk memberi tahu yang hadir tentang kesiapan shalat, sehingga tidak perlu shalat. Oleh karena itu, adhan ditunda dan iqamah didedikasikan kembali. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4962}
+## Reason for the difference
+The call is to announce the time and summon those who are absent to prayer, so measured pace makes it more effective. The iqama is to tell those present to stand ready, so measure is not needed there. This is why the call is said in pairs and the iqama once, with the two phrases of the iqama repeated. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4962}

@@ -2,29 +2,28 @@
 id: person/muhammadu-attahiru-ii
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammadu-attahiru-ii.md}
+translators: []
 ---
 
-# Mohammed Taher II
+# Muhammadu Attahiru II
 
-## Ringkasan
+## Summary
 
-Mehmed al-Tahir II (meninggal 1915) adalah sultan ketiga belas dari Khalifah Sokto di Afrika Barat, memerintah dari tahun 1903 hingga 1915. Ia adalah cucu dari Osman bin Foudi, pendiri kekhalifahan, dan putra Sultan keempat, Ali Baba bin Balu. Inggris mengangkatnya sebagai Sultan setelah pendudukan mereka di Sokto, menjadikannya sultan pertama pada era kolonial. Tidak ada sumber yang menyebutkan tahun kelahirannya.{cite:wikipedia-muhammadu-attahiru-ii-en}{cite:wikidata-muhammadu-attahiru-ii}
+Muhammadu Attahiru II (died 1915) was the thirteenth Sultan of the Sokoto Caliphate, reigning from 1903 to 1915. A great-grandson of Usman dan Fodio, the Caliphate's founder, and a son of the fourth Sultan, Ali Babba bin Bello, he was appointed Sultan by the British after their conquest of Sokoto, and so became the first Sultan of the colonial period. No source consulted records the year of his birth.{cite:wikipedia-muhammadu-attahiru-ii-en}{cite:wikidata-muhammadu-attahiru-ii}
 
-## Pengangkatan
+## Appointment
 
-Setelah kematian Sultan kesebelas Abdur Rahman Atiku pada tahun 1902, Tahir II menjadi saingan utama Muhammad Tahir I untuk pencalonan tersebut, sehingga Tahir I dipilih menggantikannya. Dikatakan bahwa setelah kalah dalam pilihan itu, Tahir II menjadi sebagian besar tidak tertarik pada urusan kekhalifahan. Pada tahun 1903, pasukan Inggris menduduki Soctu, dan Tahir I melarikan diri dari kota bersama banyak pendukungnya. Komandan Frederick Lugard mengangkat Muhammad Al-Tahir II sebagai Sultan baru Soccto pada 21 Maret 1903, tetapi pada saat yang sama, ia mencabut sebagian besar kekuasaan politik sultan.{cite:wikipedia-muhammadu-attahiru-ii-en}
+On the death of the eleventh Sultan, Abdur Rahman Atiku, in 1902, Attahiru II was the primary challenger to the candidacy of Muhammadu Attahiru I, who was selected instead. After losing that selection, it is claimed that Attahiru II became largely uninterested in the affairs of the Caliphate. In 1903 British forces conquered Sokoto, and Attahiru I fled the city with many supporters. Commander Frederick Lugard appointed Muhammadu Attahiru II the new Sultan of Sokoto on 21 March 1903 — but at the same time stripped much of the political power from the office of Sultan.{cite:wikipedia-muhammadu-attahiru-ii-en}
 
-## Pemerintahannya di bawah pemerintahan kolonial
+## Reign under colonial rule
 
-Pemerintahannya didasarkan pada keseimbangan antara melayani rakyatnya dengan menenangkan otoritas kolonial Inggris. Pada tahun 1906, pemberontakan Mahdis pecah di luar Sekto di desa Satero, mengirim anggota Royal West African Frontier Force untuk menumpasnya; ketika Al-Tahir mendengar kabar itu, ia mengirim pasukan campuran tiga ratus kavaleri dan infanteri Sukto yang dipimpin oleh Malam Isa untuk bergabung dengan mereka. Kedua pasukan berhasil menumpas pemberontakan bersama-sama, dan artikel tersebut menggambarkan ini sebagai perlawanan bersenjata terakhir terhadap pemerintahan Inggris di wilayah tersebut. Pemerintahannya bertahan hingga kematiannya pada tahun 1915, di Sukto menurut infobox artikel dan Wikidata, dan ia digantikan oleh Muhammad Maitorari.{cite:wikipedia-muhammadu-attahiru-ii-en}{cite:wikidata-muhammadu-attahiru-ii}
+His reign consisted of balancing his need to serve the people he ruled and to satisfy the British colonial authorities. In 1906 a Mahdist rebellion broke out outside Sokoto in the village of Satiru. Elements of the Royal West African Frontier Force were dispatched to suppress it; on hearing the news, Attahiru sent a mixed force of 300 Sokoto cavalry and infantry, led by Mallam Isa, to join them. The combined force suppressed the rebellion, which the article describes as the last instance of armed resistance to British rule in the region. He reigned until his death in 1915, at Sokoto according to the article's infobox and Wikidata, and was succeeded by Muhammadu Maiturare.{cite:wikipedia-muhammadu-attahiru-ii-en}{cite:wikidata-muhammadu-attahiru-ii}
 
-## Apa yang tidak dikatakan sumber
+## What the sources do not say
 
-Sumber mengidentifikasi Tahir II berdasarkan garis keturunan dan posisinya: cucu dari cucu pendiri, putra Sultan, dan Sultan ketiga belas itu sendiri. Baik artikel bahasa Inggris maupun Wikidata tidak menyebutkan sekte, sekolah, atau cabang secara pribadi, dan Wikidata juga tidak memberikan nilai religius pada elemennya. Garis keturunan dari Uthman ibn Fudi dan posisi Sultan adalah garis keturunan dan posisi, yang tidak menunjukkan adanya sekolah, sehingga kepercayaannya tercatat dalam register data sebagai tidak diketahui.{cite:wikipedia-muhammadu-attahiru-ii-en}{cite:wikidata-muhammadu-attahiru-ii}
+The sources identify Attahiru II by his descent and his office: great-grandson of the founder, son of a Sultan, thirteenth Sultan himself. Neither the English article nor Wikidata names a school, madhhab or branch for him personally, and Wikidata carries no religion value for him. Descent from Usman dan Fodio and the Sultan's office are lineage and office, which never attest a school, so his faith is recorded as unknown in the data record.{cite:wikipedia-muhammadu-attahiru-ii-en}{cite:wikidata-muhammadu-attahiru-ii}
 
 ## Sources
 
-- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

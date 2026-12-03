@@ -2,16 +2,15 @@
 id: person/hanzala-ibn-abi-amir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hanzala-ibn-abi-amir.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-[[person/hanzala-ibn-abi-amir|Hanzala ibn Abi Amir al-Ansari al-Ussi]], dikenal sebagai "Al-Ghashir," salah satu dari mereka yang bertempur di [[event/battle-of-uhud|Pertempuran Uhud]]. {cite:mubarakpuri-raheeq p.262}. Ayahnya, Abu Amir, adalah seorang biksu yang dijuluki "Si Pendosa." {cite:mubarakpuri-raheeq p.262}.
+[[person/hanzala-ibn-abi-amir|Hanzala ibn Abi Amir al-Ansari al-Awsi]], known as "the Washer", one of those who fought at [[event/battle-of-uhud|the battle of Uhud]]. {cite:mubarakpuri-raheeq p.262}. His father Abu Amir was the monk who was called "the Sinner". {cite:mubarakpuri-raheeq p.262}.
 
-## Di perbatasan
-Hanzala baru saja menikah. Ketika ia mendengar teriakan perang bersama istrinya, ia menarik diri dari pelukannya dan bangkit untuk bertarung, mulai menembus barisan hingga mencapai medan perang. {cite:mubarakpuri-raheeq p.262}.
+## At Uhud
+Hanzala had only recently married. When he heard the war cry while he was with his wife, he pulled himself out of her embrace and rose to fight, and he began to cut through the ranks until he reached the field of battle. {cite:mubarakpuri-raheeq p.262}.
 
-## Catatan untuk Peneliti
-- Kisah yang dikaitkan kepadanya tentang kemartiran dan dicuci oleh malaikat belum pernah dibaca dalam sumber lokal; oleh karena itu, tidak disebutkan di sini sebelum diverifikasi dengan telapak tangan dan sumber asli.
-- Peristiwa di atas berasal dari pria yang disegel; harus dibandingkan dengan biografi Ibn Hisham dan Ibn Ishaq sebelum disetujui untuk pendaftaran.
+## Notes for researchers
+- What is attributed to him about his martyrdom and the washing by the angels has not yet been read in the local sources; so it is not given here before it has been checked against al-Rahiq and the original sources.
+- The events above are from al-Rahiq al-Makhtum; they should be compared with the Sira of Ibn Hisham and Ibn Ishaq before the entry is approved.

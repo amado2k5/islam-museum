@@ -2,13 +2,12 @@
 id: place/heliopolis
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/heliopolis.md}
+translators: []
 ---
-## Ringkasan
-Menurut kisah Yaqub, Ain Shams adalah kota Firaun Musa di Mesir, terletak tiga farsakh dari Fustat, antara Belbeis dan dekat Matariyya, dan bukan di tepi Sungai Nil. {cite:mujam-al-buldan-sader-1995 4 p.178} Kota utama berada di wilayah Atarab, dan pada masa Yaqut kota itu sudah hancur. {cite:mujam-al-buldan-sader-1995 4 p.178}
+## Summary
+In Yaqut's account, Ayn Shams is the city of Pharaoh of Moses in Egypt, three farsakhs from Fustat, between Belbeis and near al-Matariyya, and not on the bank of the Nile. {cite:mujam-al-buldan-sader-1995 4 p.178} It was the chief town of the district of Atrib, and by Yaqut's time it was in ruins. {cite:mujam-al-buldan-sader-1995 4 p.178}
 
-Ada peninggalan kuno dan kolom tinggi yang disebut orang biasa sebagai obelisk Firaun. {cite:mujam-al-buldan-sader-1995 4 p.178} Yaqub menceritakan kata-kata Al-Hasan ibn Ibrahim al-Masri, yang menggambarkannya sebagai kuil matahari dan menggambarkan dua kolom berukuran sekitar lima puluh hasta yang dibangun di atas tanah tanpa fondasi, dengan sosok manusia di atas hewan yang airnya menetes saat Sungai Nil naik. {cite:mujam-al-buldan-sader-1995 4 p.179}
+Ancient remains stood there, and tall columns that the common people called the obelisks of Pharaoh. {cite:mujam-al-buldan-sader-1995 4 p.178} Yaqut reports the words of al-Hasan ibn Ibrahim al-Misri, who called it the temple of the sun and described two columns of about fifty cubits built on the ground without foundations, with the figure of a man on an animal, from which water dripped when the Nile rose. {cite:mujam-al-buldan-sader-1995 4 p.179}
 
-## Definisi
-Catatan tersebut menempatkan entri dalam Heliopolis (Heliopolis) dari elemen Wikidata. Yaqut menggambarkan kota tua Ain Shams, bukan distrik modern.
+## Identification
+The record places the entry at Heliopolis (Masr al-Jadida) from its Wikidata item. Yaqut describes the ancient city of Ayn Shams, not the modern district.

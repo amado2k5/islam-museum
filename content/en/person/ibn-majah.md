@@ -2,17 +2,14 @@
 id: person/ibn-majah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-majah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Abu Abdullah Muhammad ibn Yazid al-Qazwini, ulama hadis Qazvin, penulis [[work/sunan-ibn-majah|Sunnah]]. Ia dianggap oleh sebagian besar sarjana kemudian sebagai buku keenam dari enam buku tersebut. Ia meninggal pada tahun 273 H. {cite:sunan-ibn-majah}
 
-## Perjalanan dan Buku
-Ia melakukan perjalanan mengejar hadits ke Irak, Hijaz, Levant, dan Mesir. Bukunya dikenal karena hadits-hadits tentang asketisme dan kesulitan, serta keunikannya dari kedua Sahih. {cite:sunan-ibn-majah}
+## Overview
+Abu Abdallah Muhammad ibn Yazid al-Qazwini, hadith scholar of Qazvin, author of the [[work/sunan-ibn-majah|Sunan]]. Most later scholars count it the sixth of the six books. He died in 273 AH. {cite:sunan-ibn-majah}
+
+## The journey and the book
+He travelled in search of hadith to Iraq, the Hijaz, Syria and Egypt. His book is distinguished by hadiths on asceticism and tribulations, and by material he alone transmits, not found in the two Sahihs. {cite:sunan-ibn-majah}
 
 ## In The Oxford Dictionary of Islam
-Oxford Dictionary of Islam menyebutkan Ibn Majah, yang meninggal pada tahun 886, seorang ulama hadis Sunni dari Qazvin di Iran, dan penulis 'Kitab al-Sunan,' yang berisi sekitar empat ribu hadis dan dianggap sebagai salah satu dari enam kumpulan hadis Sunni yang berwibawa. Ia mengatakan bahwa beberapa orang sangat memujinya, dan bahwa ia dikritik karena memuat banyak hadits yang meragukan yang ia sebut 'lemah.' Ia menceritakan bahwa buku tersebut memperoleh status yang dapat dipercaya pada awal abad kedua belas, tetapi pengakuan luas tertunda sekitar satu abad, dan bahwa ulama seperti al-Nawawi, yang meninggal pada 1277, dan Ibn Khaldun, yang meninggal pada 1405, tidak menganggap koleksinya cukup dapat diandalkan untuk dijadikan referensi. {cite:oxford-dictionary-of-islam e949}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengidentifikasi Ibn Majah sebagai Abu Abdullah Muhammad ibn Yazid al-Qazwini sebagai penghafal besar, penulis Sunnah, imam dalam hadis, dan ulama yang berpengetahuan tentang ilmunya. Kartu tersebut menyatakan bahwa yang menurunkan pangkat Sunan adalah yang memuat beberapa topik memalukan dan beberapa rekayasa, dan menandai kematiannya pada tahun 273 {cite:islamenc 108/10401}.
+The Oxford Dictionary of Islam names Ibn Majah, who died in 886, as a Sunni scholar of hadith born in Qazvin in Iran. His Kitab al-sunan contains roughly four thousand sayings and ranks among the six canonical Sunni hadith collections. The Dictionary notes that some admire it greatly while others fault it for including numerous doubtful, or weak, reports. It dates the book's acceptance as an authoritative text to around the start of the 1100s, with general recognition coming only about a hundred years afterwards; al-Nawawi, who died in 1277, and Ibn Khaldun, who died in 1405, among others, judged it not trustworthy enough to carry authority. {cite:oxford-dictionary-of-islam e949}

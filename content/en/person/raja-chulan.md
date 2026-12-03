@@ -2,14 +2,13 @@
 id: person/raja-chulan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/raja-chulan.md}
+translators: []
 ---
-## Ringkasan
-Raja Cholan bin Sultan Abdullah Muhammad Shah II (1 Juli 1869 – 10 April 1933) adalah seorang pangeran dari keluarga kerajaan Perak dan seorang administrator dalam bahasa Melayu Britania. Ia adalah putra kedua Sultan Abdullah Muhammad Shah II; ia pernah bertugas dalam administrasi negara bagian Perak, berpartisipasi dalam pembentukan Negara Melayu Bersatu pada tahun 1896, dan diangkat sebagai 'Raja de Helier Perak' pada tahun 1920. Tidak ada artikel berbahasa Arab tentang beliau di Wikipedia, sehingga artikel ini didasarkan pada artikel berbahasa Inggris dan Melayu serta elemen Wikidata. {cite:wikipedia-raja-chulan-en} {cite:wikipedia-raja-chulan-ms} {cite:wikidata-raja-chulan}
+## Summary
+Raja Chulan ibni Almarhum Sultan Abdullah Muhammad Shah II Habibullah (1 July 1869 – 10 April 1933) was a member of the Perak royal family and an administrator in British Malaya. The second son of Sultan Abdullah Muhammad Shah II, he served the Perak state administration, took part in forming the Federated Malay States in 1896, and was installed as Raja Di-Hilir Perak in 1920. {cite:wikipedia-raja-chulan-en} {cite:wikipedia-raja-chulan-ms} {cite:wikidata-raja-chulan}
 
-## Kehidupan dan Karier Awal
-Ia lahir di Tanjung Brambang Bakrian, belajar di Raffles Institute di Singapura, lalu di Sekolah Menengah Malaka. Ayahnya diasingkan ke Seychelles saat masih kecil setelah pembunuhan penduduk Inggris pertama di Perak, sehingga ia mengunjungi keluarganya di pengasingan pada tahun 1889. Ia bekerja di negara asalnya di sekretariat negara di Kuala Kangsar, sebagai pejabat pemukiman, dan sebagai hakim, serta berpartisipasi bersama penguasa Perak, Selangor, Negri Sembilan, dan Pahang dalam mendirikan Negara Melayu Bersatu pada 1 Juli 1896. {cite:wikipedia-raja-chulan-en}
+## Early life and career
+He was born at Tanjung Brambang, Krian, and educated at Raffles Institution in Singapore and at Malacca High School. His father was exiled to the Seychelles when Chulan was a boy, after the killing of the first British Resident of Perak, J. W. W. Birch; Chulan visited his family in exile in 1889. At home he worked in the State Secretariat at Kuala Kangsar and as a settlement officer and magistrate, and he joined the rulers of Perak, Selangor, Negeri Sembilan and Pahang in forming the Federated Malay States on 1 July 1896. {cite:wikipedia-raja-chulan-en}
 
-## Raja de Helier dan Tahun-Tahun Akhirnya
-Pada 1 Desember 1920, Sultan Iskandar memberinya gelar 'Raja de Heller Perak' setelah Inggris mencabut sanksi terhadap keturunan ayahnya. Sejak 1920, ia bersama penguasa Melayu lainnya memimpin menuntut Kantor Kolonial membentuk resimen infanteri Melayu lokal, kampanye yang kemudian menghasilkan resimen Melayu Kerajaan. Pada tahun 1924, ia duduk di Komite Legislatif Federal. Ia meninggal di Kuala Kangsar pada 10 April 1933, dan dimakamkan keesokan harinya di mausoleum kerajaan di Phuket Chandan. Ia memiliki sebuah jalan di Kuala Lumpur dan stasiun kereta yang masih menggunakan namanya hingga kini. {cite:wikipedia-raja-chulan-en} {cite:wikipedia-raja-chulan-ms}
+## Raja Di-Hilir and later years
+On 1 December 1920 Sultan Iskandar conferred on him the title Raja Di-Hilir Perak, after the British lifted the sanctions placed on his father's line. From 1920 he and other Malay rulers urged the Colonial Office to raise an infantry regiment of local Malays, the campaign that eventually produced the Royal Malay Regiment, and in 1924 he sat on the Federal Law Committee. He died at Kuala Kangsar on 10 April 1933 and was buried the next day in the royal mausoleum at Bukit Chandan. A street in Kuala Lumpur, Jalan Raja Chulan, and its monorail station carry his name. {cite:wikipedia-raja-chulan-en} {cite:wikipedia-raja-chulan-ms}

@@ -1,12 +1,12 @@
 ---
 id: event/franks-tripoli-503
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/franks-tripoli-503.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/franks-tripoli-503.md}
 ---
 ## Overview
-Dalam karyanya yang berjudul "Sejarah Khalifah," Al-Suyuti menyebutkan bahwa bangsa Franka merebut Tripoli di Suriah pada tahun 503 H, setelah pengepungan yang berlangsung selama beberapa tahun. {cite:tarikh-khulafa-minhaj-1434 p.660}
+In his work entitled "History of the Caliphs," al-Suyuti states that the Franks took Tripoli, Syria, in 503 H, after a siege that had lasted several years. {cite:tarikh-khulafa-minhaj-1434 p.660}
 
-## Tahun berikutnya
-Tahun berikutnya, kesulitan yang dihadapi Muslim di tangan Frank meningkat, dan mereka yakin bahwa Frank akan menguasai sebagian besar Suriah. Muslim meminta gencatan senjata, tetapi Frank menolak, lalu berdamai dengan mereka dengan imbalan beberapa ribu dinar. Buku tersebut menceritakan bahwa Frank tidak menepati komitmen mereka setelah itu. {cite:tarikh-khulafa-minhaj-1434 p.660}
+## The following year
+The following year, the difficulties faced by the Muslims at the hands of the Franks intensified, and they were convinced that the Franks would take control of most of Syria. The Muslims requested an armistice, the Franks refused, then made peace with them in exchange for several thousand dinars. The book recounts that the Franks did not honor their commitment afterward. {cite:tarikh-khulafa-minhaj-1434 p.660}

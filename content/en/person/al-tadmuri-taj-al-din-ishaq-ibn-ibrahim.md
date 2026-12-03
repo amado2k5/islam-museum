@@ -2,10 +2,9 @@
 id: person/al-tadmuri-taj-al-din-ishaq-ibn-ibrahim
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-tadmuri-taj-al-din-ishaq-ibn-ibrahim.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Taj al-Din Ishaq ibn Ibrahim ibn Ahmad al-Tadmari adalah seorang ulama dan ahli hukum yang buku-buku biografi Maliki Tabaqat diterbitkan. Ia meninggal pada tahun 833 H (1430 M). {cite:mawsuat-a3lam-ulama-adaba}.
+## Overview
+Taj al-Din Ishaq ibn Ibrahim ibn Ahmad al-Tadmuri, a scholar and jurist whose biography appears in the books of the Maliki classes. He died in 833 AH (1430 CE). {cite:mawsuat-a3lam-ulama-adaba}
 
-Butuh sumber tambahan: negaranya, guru, dan tulisan-tulisannya, serta tahun kematiannya dari sumber sekunder.
+His birthplace, teachers and works need an additional source, and his year of death needs a second source.

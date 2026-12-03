@@ -2,11 +2,10 @@
 id: place/daraa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/daraa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Daraa: Tanah desa-desa yang terhubung dan tidak dikelilingi tembok atau parit. Penduduknya menanam henna dan membawanya ke mana-mana. Menurut Al-Idrisi, ada empat tahap dari Daraa ke tanah Sous Al-Aqsa. {cite:nuzhat-al-mushtaq-2002 p.227}
+Draa: a land of connected villages that is not enclosed by a wall or a ditch. Its people grow henna and carry it to all parts. From Draa to the land of Sus al-Aqsa is four stages, according to al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p.227}
 
 ## In Yaqut's Mu'jam al-Buldan
-Yaqut menggambarkan Daraa sebagai kota kecil di barat Maroko, di barat daya, terletak empat farsakh dari Sijilmasa dan di baratnya; ia mengatakan sebagian besar pedagangnya adalah Yahudi. {cite:mujam-al-buldan-sader-1995 2 p.451} Diketahui bahwa produk utamanya adalah tebu yang sangat kering, yang akan terurai menjadi bubuk saat digiling. {cite:mujam-al-buldan-sader-1995 2 p.451} Ia menyebutkan dua orang dari Nabat al-Dar'i: Abu Zayd Nasr ibn Ali ibn Muhammad, yang mendengar Sa'd ibn Ali al-Zanjani di Mekah, dan ahli hukum Abu al-Hasan al-Dar'i. {cite:mujam-al-buldan-sader-1995 2 p.451}
+Yaqut describes Daraa as a small town in the Maghrib, to the south-west, four farsakhs from Sijilmasa, lying to its west; most of its merchants, he says, are Jews. {cite:mujam-al-buldan-sader-1995 2 p.451} He states that its chief produce is very dry cane, which crumbles to powder when pounded. {cite:mujam-al-buldan-sader-1995 2 p.451} He names two men with the nisba al-Dar'i: Abu Zayd Nasr ibn Ali ibn Muhammad, who heard Sa'd ibn Ali al-Zanjani in Mecca, and the jurist Abu al-Hasan al-Dar'i. {cite:mujam-al-buldan-sader-1995 2 p.451}

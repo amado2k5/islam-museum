@@ -2,15 +2,14 @@
 id: work/tarikh-al-rusul-wa-al-muluk
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/tarikh-al-rusul-wa-al-muluk.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-"Sejarah Para Rasul dan Raja" adalah sejarah umum yang ditulis oleh Muhammad ibn Jarir al-Tabari, yang wafat pada tahun 310 H. Disusun menurut tahun-tahun Hijri dari awal penciptaan hingga tahun 302 H. {cite:tabari-tarikh-abu-al-fadl}
+## Overview
+"Tarikh al-Rusul wal-Muluk" (History of the Messengers and Kings), a general history by Muhammad ibn Jarir al-Tabari, who died in 310 AH. It is arranged by Hijri years from the beginning of creation to the year 302 AH. {cite:tabari-tarikh-abu-al-fadl}
 
-Buku ini dimulai dengan kisah para nabi, bangsa-bangsa kuno, dan raja-raja Persia. Kemudian menelusuri kekhalifahan, penaklukan, dan kesulitan tahun demi tahun. {cite:tabari-tarikh-abu-al-fadl}
+It begins with reports of the prophets, the ancient peoples and the kings of Persia. It then follows the caliphate, the conquests and the civil strife year by year. {cite:tabari-tarikh-abu-al-fadl}
 
-## Gadis itu
-Edisi Dar al-Ma'arif terdiri dari sebelas jilid. Jilid pertama dan kedua membahas berita pra-Islam tanpa tanda tahun. Tahun-tahun Hijriyah dimulai dari jilid ketiga (7 hingga 15 H) dan berakhir pada jilid kesepuluh tahun 302 H. {cite:tabari-tarikh-abu-al-fadl}
+## Structure
+The Dar al-Ma'arif edition runs to eleven volumes. The first and second volumes cover the reports of the period before Islam, without year markers. The Hijri years begin in the third volume (7 to 15 AH), and end in the tenth volume at the year 302 AH. {cite:tabari-tarikh-abu-al-fadl}
 
-Batas tahun di setiap bagian diambil dari tanda 'Saya masuk satu tahun' dengan pembacaan mesin untuk dipindai dan memerlukan tinjauan teks cetak. Tidak ditemukan tanda untuk tahun 66 hingga 80 AH pada volume keenam.
+The year boundaries in each volume were extracted from the "dakhalat sanat" (the year has begun) markers by machine reading of the scan, and they need checking against the printed text. No year markers were found for the years 66 to 80 AH in the sixth volume.

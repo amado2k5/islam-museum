@@ -2,14 +2,13 @@
 id: concept/wujub-fiqh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/wujub-fiqh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Kewajiban dalam arti leksikal adalah sebuah penegasan dan kewajiban; bagi ahli hukum, ini adalah pemenuhan kewajiban oleh pemegang melalui kewajiban tersebut, sedangkan bagi para sarjana Usuli, ini adalah hubungan perintah dengan tindakan orang yang bertanggung jawab. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623}
+## Summary
+Wujub in the lexical sense is affirmation and binding; for the jurists it is the occupation of the duty-bearer's obligation by the duty, and for the usuli scholars the link of the command to the acts of the responsible person. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623}
 
-## Kepemimpinan dan Tugas
-Perintah (jab) adalah permintaan untuk tindakan yang mencegah pengabaian; kewajiban adalah tindakan orang itu sendiri. Keputusan disebut hijab ketika diberikan kepada legislator, dan kewajiban adalah ketika orang tersebut menjadi kecanduan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}
+## Command and obligation
+Command (iljab) is the demand of an act with a prohibition of leaving it; the obligatory is the act of the person himself. A ruling is called iljab when attributed to the lawgiver and wujub when attributed to the person. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}
 
-## Kewajiban dan kewajiban adda
-Al-Shafi al-Zarkashi tidak berbeda antara kewajiban dan kewajiban kerugian; sebagian besar Hanafi membedakan keduanya: kewajiban adalah utang yang dikenakan pada seseorang, dan kewajiban adalah tuntutan pembayaran utang tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}
+## Wujub and wujub al-ada
+The Shafi'i Zarkashi holds no difference between wujub and wujub al-ada; most Hanafis distinguish them: wujub is the debt laid on the person, and wujub al-ada is the demand to discharge it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}

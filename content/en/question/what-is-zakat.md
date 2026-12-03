@@ -2,17 +2,16 @@
 id: question/what-is-zakat
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/what-is-zakat.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Jawaban singkatnya
-Zakat adalah amal wajib yang dapat dibayar oleh Muslim dalam kondisi tertentu. Ini adalah salah satu pilar Islam, dan Al-Qur'an menyebutkannya bersamaan dengan doa.
+## Short answer
+Zakat is an obligatory charity owed by a Muslim who is able to pay it, under specific conditions. It is one of the pillars of Islam, and the Qur'an mentions it alongside prayer.
 
-## Jawaban rinci
-Zakat adalah amal wajib. Ini adalah salah satu dari [[concept/five-pillars|Lima tiang Islam]] {cite:sahih-al-bukhari 8}, dan Al-Qur'an menyebutkan hal ini bersamaan dengan shalat di banyak tempat.
-Zakat diberikan kepada mereka yang berhak atas integritas sesuai kategori yang ditentukan dalam Al-Qur'an dalam ayat mengenai amal, termasuk "mereka yang hatinya harus didamaikan." Pendahuluan [[practice/zakat|Zakat]] Menjelaskan syarat komitmen dan kategori penerima manfaat.
-Amal berbeda dengan zakat: zakat wajib jika syaratnya terpenuhi, sedangkan amal dalam Islam lebih luas daripada sekadar kekayaan, sebagai pendahuluan [[concept/sadaqa|Amal]] Dia menjelaskan.
+## Detailed answer
+Zakat is obligatory charity. It is one of the [[concept/five-pillars|five pillars of Islam]] {cite:sahih-al-bukhari 8}, and the Qur'an mentions it alongside prayer in many places.
+Zakat is given to those entitled to it, according to the categories the Qur'an sets out in the verse on charities, among them "those whose hearts are to be reconciled". The entry [[practice/zakat|Zakat]] explains the conditions of obligation and the categories of recipients.
+Sadaqa differs from zakat: zakat is obligatory when its conditions are met, while sadaqa in Islam is broader than money, as the entry [[concept/sadaqa|Sadaqa]] explains.
 
-## Apa yang tidak disebutkan di sini
-Rincian dan sengketa hukum ditambahkan dalam entri terkait.
+## Not covered here
+Details and jurisprudential disagreements are added in the related entries.

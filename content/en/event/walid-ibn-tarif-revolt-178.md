@@ -2,13 +2,12 @@
 id: event/walid-ibn-tarif-revolt-178
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/walid-ibn-tarif-revolt-178.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pada tahun 178 H [[person/al-walid-ibn-tarif-al-shari|Al-Waleed bin Tarif Al-Shari]] Ia bangkit di pulau itu, dan kekuasaannya semakin besar; Harun al-Rashid mengirim Yazid ibn Mayzid al-Shaybani melawannya. {cite:duha-islam p.951-952}
+In 178 AH [[person/al-walid-ibn-tarif-al-shari|al-Walid ibn Tarif al-Shari]] rose in al-Jazira, and his affair grew great; Harun al-Rashid sent against him Yazid ibn Mazyad al-Shaybani. {cite:duha-islam p.951-952}
 
-## Konfrontasi
-Al-Rashid diberitahu bahwa Yazid ragu terhadap al-Walid karena hubungan kekerabatan mereka. Yazid memberitahu teman-temannya bahwa mereka adalah Kharijit dan telah diserang, jadi mereka harus menahan diri, dan ketika serangan berakhir, mereka harus menyerang, karena ketika mereka dikalahkan, mereka tidak kembali. {cite:duha-islam p.951-952}
+## The confrontation
+It was said to al-Rashid that Yazid was reluctant against al-Walid because of the kinship between them. Yazid told his companions that they were the Kharijites and had a charge, so they should hold firm, and when their charge had spent itself they should charge against them, for when they are defeated they do not return. {cite:duha-islam p.951-952}
 
-Al-Walid tewas dan pemberontakannya berakhir. Saudarinya yang unik mengungkapkan penyesalannya dalam puisi, termasuk puisinya yang terkenal. {cite:duha-islam p.951-952, 957}
+Al-Walid was killed and his revolt ended. His sister al-Farida lamented him in poems, among them her famous ode. {cite:duha-islam p.951-952, 957}

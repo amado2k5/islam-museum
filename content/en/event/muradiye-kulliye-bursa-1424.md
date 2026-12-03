@@ -2,11 +2,10 @@
 id: event/muradiye-kulliye-bursa-1424
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/muradiye-kulliye-bursa-1424.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Murad II membangun Al-Muradiya College antara tahun 1424-1426 M, kompleks terakhir Kesultanan yang dibangun di Bursa. {cite:freely-ottoman-architecture-2011 p. 49}
+## Overview
+Murad II built the Muradiye külliye in 1424-1426 CE, the last imperial mosque complex erected in Bursa. {cite:freely-ottoman-architecture-2011 p. 49}
 
-## Kompleks
-Perguruan tinggi ini mencakup masjid, sekolah, dapur (emirat), makam pendiri, dan makam yang kemudian ditambahkan; Freeli dianggap sebagai sekolah terindah yang bertahan di masanya. {cite:freely-ottoman-architecture-2011 p. 49}
+## The complex
+Besides the mosque it included a medrese, an imaret, the founder's türbe and later tombs; Freely calls the Muradiye medrese the most beautiful to survive from its era. {cite:freely-ottoman-architecture-2011 p. 49}

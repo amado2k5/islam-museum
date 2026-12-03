@@ -2,15 +2,14 @@
 id: person/hurqus-ibn-al-numan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hurqus-ibn-al-numan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Harqas ibn al-Nu'man al-Bahrani dari Bahra' ibn Hilal di Qadda. Ia berada di tepi air al-Sawa, yang merupakan air milik Kalb, di antara kelompok yang minum dan bernyanyi, ketika [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] Ia menyerang dan membunuhnya dalam perjalanan ke Suriah. {cite:futuh-buldan-maarif-1407 p.153}
+Hurqus ibn al-Numan al-Bahrani, of Bahra' ibn Hilal of Qudaa'a. He was at the water of Suwa, a water belonging to Kalb, in a group who were drinking and singing, when [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] raided them on his way to Syria, and killed him. {cite:futuh-buldan-maarif-1407 p.153}
 
-## Sebelum membunuhnya
-Buku itu menyebutkan bahwa sebelum ia dibunuh, ia biasa berkata: "Berikan aku minuman di depan pasukan Abu Bakr." Buku itu menyebutkan bahwa darahnya mengalir ke dalam wadah tempat minumannya berada, dan menambahkan bahwa "dikatakan kepalanya juga jatuh ke dalamnya." {cite:futuh-buldan-maarif-1407 p.153}
+## Before his killing
+The book reports that he used to say before he was killed: "Give me drink before the army of Abu Bakr." It reports that his blood flowed into the bowl in which his drink was, and adds that "it is said" his head also fell into it. {cite:futuh-buldan-maarif-1407 p.153}
 
-## Waktu Acara
-Data menempatkan pembunuhan menipu pada Rabi' al-Khair 13 AH dalam perjalanan Khalid, dan hal ini terkait dengan [[event/khalid-march-to-syria|Pawai Khaled ke Suriah]]. Sejarah Gregorian berasal dan bergantung pada satu sumber, sehingga diperlukan sumber tambahan. {cite:futuh-buldan-maarif-1407 p.153}
+## The time of the event
+The data places his killing in Rabi' al-Akhir 13 AH, on Khalid's march, and it is connected with [[event/khalid-march-to-syria|Khalid's march to Syria]]. The Gregorian date is derived, and it rests on a single source, so it needs an additional source. {cite:futuh-buldan-maarif-1407 p.153}

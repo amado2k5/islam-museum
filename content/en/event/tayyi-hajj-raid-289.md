@@ -2,13 +2,12 @@
 id: event/tayyi-hajj-raid-289
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/tayyi-hajj-raid-289.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Suyuti mengatakan bahwa Al-memberontak melawan karavan peziarah Irak pada tahun 287 H untuk merebutnya. Pemimpin karavan, Abu al-Aghar, Khalifa ibn al-Mubarak, bertempur selama sehari dan malam; [[person/salih-ibn-madrak|Saleh, Emir Arab]], ia dibunuh dan banyak rakyatnya ditangkap. Al-Hajjaj membawa tawanan dan kepala tombak. {cite:tarikh-khulafa-minhaj-1434 p.575-576}
+Al-Suyuti says that the Tayy rose against the Iraqi pilgrim caravan in 287 AH to seize it. The amir of the caravan, Abu al-Aghar Khalifa ibn al-Mubarak, fought them for a day and a night; [[person/salih-ibn-madrak|Salih, the amir of the Arabs]], was killed, and a great number of his people were taken captive. The pilgrims brought in the captives and the heads on lances. {cite:tarikh-khulafa-minhaj-1434 p.575-576}
 
-## Pendakian 289
-Pada tahun 289 H, suku bangkit di bawah pemerintahan emir mereka. [[person/salih-ibn-madrak|Saleh bin Mudrak]] Mereka menjarah konvoi Irak. Para peziarah kehilangan barang senilai satu juta mithqal. {cite:tarikh-khulafa-minhaj-1434 p.575-576}
+## The rising of 289
+In 289 AH the Tayy rose under their amir [[person/salih-ibn-madrak|Salih ibn Madrak]] and plundered the Iraqi caravan. Goods worth a million mithqals were lost to the pilgrims. {cite:tarikh-khulafa-minhaj-1434 p.575-576}
 
-[[person/abu-al-agharr|Abu al-Aghar]] Ia adalah pemimpin karavan dalam kasus pertama. Teks Al-Ciuti mengatakan "tahun ketujuh," dan penjelasan kontrak membutuhkan sumber tambahan.
+[[person/abu-al-agharr|Abu al-Aghar]] was the caravan's amir in the first affair. Al-Suyuti's text says "the year seven", and fixing the decade needs an additional source.

@@ -2,11 +2,10 @@
 id: person/subuktakin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/subuktakin.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Subtakin, pelayan Izz al-Dawla Bakhtiyar ibn Mu'izz al-Dawla. Al-Suyuti menceritakan bahwa ketika al-Muta'i lumpuh dan lidahnya menjadi berat, ia berdoa bersamanya untuk turun tahta dan menyerahkan kepemimpinan kepada putranya al-. Ia melakukannya pada tahun 363 H. {cite:tarikh-khulafa-minhaj-1434 p.624}.
+Subuktakin, chamberlain of Izz al-Dawla Bakhtiyar ibn Mu'izz al-Dawla. al-Suyuti reports that when al-Muti' was struck with paralysis and his tongue grew heavy, he called on him to depose himself and hand over the command to his son al-Ta'i. He did so in the year 363 AH {cite:tarikh-khulafa-minhaj-1434 p.624}.
 
-## Setelah Notifikasi
-Keesokan harinya, Al-memberinya jubah kerajaan, memberinya panji, dan memberinya gelar Nasr al-Dawla. Kemudian terjadi perselisihan antara dia dan Izz al-Dawla. Dia memanggil orang Turki ke istana mereka, yang meresponsnya, dan perang pecah di antara mereka {cite:tarikh-khulafa-minhaj-1434 p.626}.
+## After the deposition
+The next day al-Ta'i bestowed on him the robes of the sultanate, gave him the banner, and gave him the title Nasr al-Dawla. Then a dispute arose between him and Izz al-Dawla. He called the Turks to himself, they answered him, and wars took place between them {cite:tarikh-khulafa-minhaj-1434 p.626}.

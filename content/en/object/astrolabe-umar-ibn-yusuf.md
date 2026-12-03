@@ -2,18 +2,16 @@
 id: object/astrolabe-umar-ibn-yusuf
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/astrolabe-umar-ibn-yusuf.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ringkasan
-Astrolabe tembaga dibangun pada tahun 690 H / 1291 M oleh Umar ibn Yusuf ibn Umar ibn Ali ibn Rasul, Sultan Apostolik Yaman, dan ia sendiri yang membuat Yaman; astrolabe tertua yang masih ada yang dibuat oleh seorang raja yang diketahui. Disimpan di Museum Seni Metropolitan. {cite:met-open-access}
+## Overview
+A brass astrolabe dated 690 AH / 1291 CE, made by Umar ibn Yusuf ibn Umar ibn Ali ibn Rasul, the Rasulid sultan of Yemen, who made it himself, Yemen; the oldest surviving astrolabe made by a known king. Held at the Metropolitan Museum of Art. {cite:met-open-access}
 
 ## For Sprouts
-Mesin kuningan yang presisi dibuat oleh pengrajin terampil untuk menentukan waktu shalat, arah qibla, dan posisi bintang di langit.
+A precise brass instrument made by a skilled artisan to tell prayer times, the Qibla direction, and star positions in the sky.
 
 ## For Explorers
-Astrolab sejarah yang khas dibuat di Yaman oleh Pangeran Umar bin Yusuf pada tahun 690 H. Astrolab ini adalah komputer astronomi portabel yang digunakan untuk menghitung waktu, memantau pergerakan matahari dan bintang, serta menentukan qibla. Astrolab ini menunjukkan keterampilan para ulama Muslim dalam menggabungkan ketelitian ilmiah dengan keindahan artistik.
+A historic astrolabe crafted in Yemen by Prince Umar ibn Yusuf in the year 690 AH. The astrolabe functioned as a portable astronomical computer used to calculate time, track the sun and stars, and determine the Qibla, demonstrating the mastery of Muslim artisans in uniting scientific precision with artistic elegance.
 
 ## For Scholars
-Astrolab tembaga unik yang berasal dari tahun 690 H (1291 M), dibuat oleh Umar ibn Yusuf ibn Umar ibn Rasul, yang kemudian menjadi sultanat negara Rasulid di Yaman. Astrolab ini dianggap sebagai salah satu astrolab Islam tertua yang tersimpan dalam lempeng lengkapnya, dibedakan oleh presisi garis astronomi dan pembagian matematika untuk menghitung lintang, menentukan waktu shalat dan qibla, serta mengamati benda-benda langit. Mahakarya ini merupakan contoh langka dari penyatuan kerajaan, pengetahuan, dan keahlian presisi dalam warisan ilmiah Islam.
+A remarkable brass astrolabe dated 690 AH (1291 CE), crafted personally by Umar ibn Yusuf ibn Rasul, who later reigned as the Rasulid Sultan of Yemen. Recognized as one of the oldest fully intact Islamic astrolabes, it features finely engraved plates and astronomical scales designed to compute latitude, local solar time, prayer hours, the Qibla, and celestial coordinates. It stands as an exceptional artifact illustrating the confluence of royal patronage, scientific scholarship, and metalworking craft.

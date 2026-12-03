@@ -2,14 +2,13 @@
 id: event/death-of-walid-ibn-abd-al-malik
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-of-walid-ibn-abd-al-malik.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Khalifah Umayyah al-Walid ibn Abd al-Malik meninggal pada pertengahan Jumada al-Akhirah 96 H pada hari Sabtu, menurut al-Nalibi. {cite:salabi-umayyad-state-2020 p.140-141}
+The Umayyad caliph al-Walid ibn Abd al-Malik died in the middle of Jumada al-Akhira 96 AH, on Saturday, according to al-Sallabi. {cite:salabi-umayyad-state-2020 p.140-141}
 
-## Durasi dan Usia Suksesinya
-Al-Tabari menyajikan berbagai catatan tentang durasi kekhalifahannya dan eranya. {cite:tabari-tarikh-abu-al-fadl j.6 p.495} Al-Suyuti mengatakan ia meninggal pada usia lima puluh satu tahun. Dinarasikan dari Al-Dhabi bahwa jihad hidup pada masa-masanya, dan penaklukan besar terjadi di sana, seperti pada masa Umar ibn al-Khattab. {cite:tarikh-khulafa-minhaj-1434 p.369}
+## The length of his caliphate and his age
+al-Tabari gives different accounts of the length of his caliphate and his age. {cite:tabari-tarikh-abu-al-fadl j.6 p.495} al-Suyuti says that he died aged fifty-one. He quotes al-Dhahabi that jihad lived in his days, and that great conquests were made in them as in the days of Umar ibn al-Khattab. {cite:tarikh-khulafa-minhaj-1434 p.369}
 
-## Masalah suksesi
-Al-Nasbi mengatakan bahwa Al-Walid ingin menggulingkan saudaranya Sulayman dan mengangkat putranya Abdulaziz, tetapi Sulayman menolak. Hanya Al-Hajjaj, Qutaibah, dan orang-orang terdekatnya yang bersumpah melawan Abdulaziz, dan Umar ibn Abd al-Aziz menolak memberikannya. {cite:salabi-umayyad-state-2020 p.140-141}
+## The question of succession
+al-Sallabi says that al-Walid wanted to depose his brother Sulayman and appoint his son Abd al-Aziz, but Sulayman refused. Only al-Hajjaj, Qutayba and close associates gave the oath to Abd al-Aziz, and Umar ibn Abd al-Aziz refused to give it. {cite:salabi-umayyad-state-2020 p.140-141}

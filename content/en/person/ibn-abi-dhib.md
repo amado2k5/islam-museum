@@ -2,17 +2,14 @@
 id: person/ibn-abi-dhib
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abi-dhib.md}
+translators: ["Devin (SWE-2 Medium), batch 26"]
+provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: claude-sonnet-5-5, run: prose-gaps-person-2, source: "Ibn Khallikan, Wafayat al-A'yan, entry 566 (OpenITI text)" }
 ---
-## Ringkasan
-Muhammad ibn Abd al-Rahman ibn al-Mughira, Abu al-Harith ibn Abi Dheeb, wafat di Kufa pada tahun seratus lima puluh sembilan pada masa al-Mahdi. {cite:muruj-al-dhahab p. 313}.
+## Overview
+Muhammad ibn Abd al-Rahman ibn al-Mughira, Abu'l-Harith Ibn Abi Dhib; he died at Kufa in 159 AH in the days of al-Mahdi. {cite:muruj-al-dhahab}
 
-## Biografinya menurut Ibn Khallikan
-Ibn Khallikan menulis tentang beliau sebagai Abu al-Harith Muhammad ibn Abd al-Rahman ibn al-Mughira ibn al-Harith ibn Abi Dhi'b, al-Qurashi al-Amiri al-Madani, salah satu imam terkenal. {cite:wafayat-ayan vol. 4 p. 183} Dia bilang dia adalah teman Malik, dan ada kasih sayang serta kasih sayang tertentu di antara mereka. {cite:wafayat-ayan vol. 4 p. 183} Diceritakan bahwa ketika Malik datang kepada Abu Ja'far al-Mansur, ia menanyakan siapa saja yang masih tinggal di Madinah di antara para sheikh, dan ia menyebut Ibn Abi Dhi'b, Ibn Abi Salamah, dan Ibn Abi Subrah. {cite:wafayat-ayan vol. 4 p. 183}
+## In Ibn Khallikan's entry
+Ibn Khallikan presents him as Abu al-Harith Muhammad ibn Abd al-Rahman ibn al-Mughira ibn al-Harith ibn Abi Dhib, of Quraysh and the clan of Amir, of Medina, one of the well-known imams. {cite:wafayat-ayan vol. 4 p. 183} He says he was a companion of Malik, and that there was close familiarity and genuine affection between them. {cite:wafayat-ayan vol. 4 p. 183} He relates that when Malik came to Abu Jafar al-Mansur and was asked who remained of the elders of Medina, he named Ibn Abi Dhib, Ibn Abi Salama and Ibn Abi Sabra. {cite:wafayat-ayan vol. 4 p. 183}
 
 ## Birth and death
-Ia meninggal pada tahun 159 H, atau beberapa orang mengatakan 158 H, di Kufa. {cite:wafayat-ayan vol. 4 p. 183} Ia lahir di Muharram pada tahun 81 H, dan beberapa orang mengatakan 80 H, yaitu tahun banjir Al-Juhaf. {cite:wafayat-ayan vol. 4 p. 183}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengidentifikasi Ibn Abi Dhi'b sebagai Abu al-Harith Muhammad ibn Abd al-Rahman al-Qurashi al-Amiri al-Madani sebagai seorang ulama hadis dan ahli hukum, lahir pada tahun 80. Kartu tersebut menggambarkannya sebagai narator yang jujur dan sezaman dengan Malik, namun ia mendahului kematiannya. Kematiannya diperkirakan pada tahun 158, dan beberapa orang mengatakan 159. {cite:islamenc 108/10384}.
+He died in 159 AH, or 158 on another report, in Kufa. {cite:wafayat-ayan vol. 4 p. 183} He was born in Muharram 81 AH, or 80 on another report, the year of the flood of al-Juhaf. {cite:wafayat-ayan vol. 4 p. 183}

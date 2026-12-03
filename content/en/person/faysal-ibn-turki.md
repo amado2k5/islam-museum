@@ -2,12 +2,11 @@
 id: person/faysal-ibn-turki
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/faysal-ibn-turki.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Faisal bin Turki bin Abdullah bin Muhammad bin Saud, salah satu pangeran Najd, yang meninggal pada tahun 1865 M. Al-Zarkali menceritakan bahwa ia memberontak melawan Al-Mishari bin Abdul Rahman pada tahun 1249 H, membunuhnya, dan mengambil alih emirat, menjadikan Riyadh pusat pemerintahannya. {cite:al-aalam tarjama}
+Faysal ibn Turki ibn Abd Allah ibn Muhammad ibn Saud, one of the princes of Najd, who died in 1865 CE. Al-Zirikli reports that he rebelled against Mishari ibn Abd al-Rahman in 1249 AH, killed him, and took up the emirate, making Riyadh the seat of his rule. {cite:al-aalam tarjama}
 
-## Tangkapan dan Pengembalian
-Sepupunya Khalid ibn Saud memberontak melawannya dengan pasukan Mesir dan merebutnya di benteng Kharaj setelah banyak pertempuran. Ia dikirim ke Mesir pada tahun 1250 H dan tetap menjadi tawanan hingga 1259 H. Ia kemudian melarikan diri dan kembali ke Najd, di mana ia taat hingga meninggal di Riyadh. {cite:al-aalam tarjama}
+## Captivity and return
+His cousin Khalid ibn Saud rose against him with an Egyptian army, and seized him at the fortress of al-Kharj after many wars. He was sent to Egypt in 1250 AH and remained a prisoner until 1259 AH. He then escaped and returned to Najd, where he was obeyed until he died in Riyadh. {cite:al-aalam tarjama}

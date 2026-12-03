@@ -2,25 +2,26 @@
 id: person/ali-al-hadi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-al-hadi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Abu al-Hasan Ali ibn Muhammad ibn Ali ibn Musa ibn Ja'far, dikenal sebagai Ali al-Hadi. {cite:muruj-al-dhahab p.480}
+## Overview
+Abu al-Hasan Ali ibn Muhammad ibn Ali ibn Musa ibn Ja'far, known as Ali al-Hadi. {cite:muruj-al-dhahab p.480}
 
-Al-Mas'udi menceritakan bahwa ia mencari Al-Mutawakkil bersamanya, dan dikatakan bahwa ada senjata dan buku di rumahnya. Mereka menyerangnya pada malam hari dan menemukannya sendirian di sebuah rumah yang dipenuhi rambut berzirah, hanya dengan pasir dan kerikil, sambil melantunkan bait-bait janji dan peringatan. {cite:muruj-al-dhahab p.480}
+## His arrest
+Al-Mas'udi relates that he was reported to al-Mutawakkil, and it was said that there were weapons and books in his house. They attacked his house at night and found him alone in a room wearing a rough woollen garment, with nothing in the room but sand and pebbles, chanting verses of promise and threat. {cite:muruj-al-dhahab p.480}
 
-Ia dibawa ke Al-Mutawakkil, yang menghormatinya dan mendudukkannya di sampingnya. Ia bertanya apa yang dikatakan putra ayahnya tentang Abbas ibn Abdul Muttalib, dan ia menjawab bahwa ia diperintahkan membayar seratus ribu dirham setelahnya. {cite:muruj-al-dhahab p.480}
+He was brought to al-Mutawakkil, who honoured him and seated him beside himself. He asked him what the sons of his father said about al-Abbas ibn Abd al-Muttalib, and his answer led al-Mutawakkil to order him a hundred thousand dirhams. {cite:muruj-al-dhahab p.480}
 
-Menurut al-Mas'udi, ia meninggal pada hari Senin, empat hari sebelum Jumada al-Akhirah pada tahun 254 H, pada usia empat puluh tahun, dan dimakamkan di rumahnya di Samarra. Disebutkan bahwa Yahya ibn Harthamah, orang paling terkemuka dari Madinah, menggeledah rumahnya, dan tidak menemukan apa-apa selain Al-Qur'an dan sebuah doa. {cite:muruj-al-dhahab p.549-550}
+## His death
+Al-Mas'udi says that he died on Monday, four nights before the end of Jumada al-Akhira 254 AH, aged forty, and was buried in his house in Samarra. He relates that Yahya ibn Harthama had him brought from Medina, and that they searched his house and found in it only a copy of the Qur'an and a supplication. {cite:muruj-al-dhahab p.549-550}
 
-## Ensiklopedia Islam: Kelahiran, Imamat, dan Tahun di Samarra
-Ali al-Hadi, Abu al-Hasan Ali ibn Muhammad, yang dikenal sebagai al-Naqi dan al-Hadi, dianggap sebagai Imam kesepuluh oleh Imamiyya Dua Belas. Ia adalah putra dari Imam kesembilan, Muhammad ibn Ali al-Ridha, dan lahir di Madinah. Sebagian besar ulama Imami menempatkan kelahirannya pada Rajab tahun 214 H (September 829 M), sementara yang lain mengatakan itu terjadi pada Dhu al-Hijjah tahun 212 atau 213 H (Februari dan Maret 828 atau 829 M). Ibunya kadang-kadang disebut sebagai um al-Fadl bint al-Ma'mun, dan di lain waktu sebagai budak perempuan Maroko di antara ibu dari anak-anak bernama Samana atau Sawsan. Kisah kedua lebih mungkin karena pernikahan dengan um al-Fadl dikatakan belum selesai. {cite:encyclopaedia-of-islam-2 vol. 1 p. 762}
+## Encyclopaedia of Islam: birth, succession and the years in Samarra
+'Ali al-Hadi, Abu '1-Hasan 'Ali ibn Muhammad, is commonly known as al-Naqi and al-Hadi, and the Twelver Shi'a count him the tenth imam. He was the son of the ninth imam, Muhammad ibn 'Ali al-Rida, and was born at Medina. Most Shi'i authorities give his birth as Rajab 214 AH (September 829); others place it in Dhu '1-Hijja 212 or 213 AH (February-March 828 or 829). His mother is given either as Umm al-Fadl, a daughter of al-Ma'mun, or as a Maghribi umm walad called Sumana or Susan, and the second account is the more likely, since the marriage to Umm al-Fadl is said not to have been consummated. {cite:encyclopaedia-of-islam-2 vol. 1 p. 762}
 
-Ayahnya meninggal pada tahun 220 H (835 M), dan ia menjadi imam di usia muda, yang memicu masalah doktrinal yang dibahas dalam buku-buku Syiah. Ia hidup damai di Madinah hingga Al-Mutawakkil mengambil alih, dan kebijakan anti-Alawite yang dihadapinya menyebabkan masalah yang segera menimpanya. Pada tahun 233 atau 234 H (847-849 M), setelah khalifah mengetahui bahwa Abu al-Hasan merencanakan hasutan, ia mengirim Yahya ibn Harthama ke Madinah untuk membawanya ke Samarra. Di sana, ia mendapatkan rasa hormat dari khalifah dan tetap aman selama tetap diawasi, serta sangat dihargai karena kesalehan dan kerendahan hatinya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 762}
+His father died in 220 AH (835), and he became imam while still a small child, which gave rise to doctrinal problems that Shi'i theological works discuss. He lived quietly in Medina until the accession of al-Mutawakkil, whose anti-'Alid policy soon brought him trouble. In 233 or 234 AH (847-849), after reports reached the caliph that he was engaged in sedition, Yahya ibn Harthama was sent to Medina to bring him to Samarra. There he won the caliph's respect and, though kept under surveillance, was not molested, and he was esteemed for his piety and modesty. {cite:encyclopaedia-of-islam-2 vol. 1 p. 762}
 
-## Kematian dan Pemakaman
-Ia tinggal di Samarra hingga wafat di Jumada al-Akhirah atau Rajab 254 H (Juni-Juli 868 M), dan dimakamkan di rumahnya di kota itu. Garis keturunannya sebagai 'al-Askari' dikaitkan dengan pasukan Samarra. Imamiyyah menceritakan bahwa khalifah yang menamainya, meskipun buku 'Maqatil al-Talibiyyin' karya Abu al-Faraj tidak menganggapnya sebagai salah satu martir Alawiyah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 762}
+## Death and burial
+He remained in Samarra until his death in Jumada II or Rajab 254 AH (June-July 868), and was buried in his house in that town; his nisba al-'Askari derives from Samarra's garrison (Askar Samarra). Shi'i tradition holds that the caliph poisoned him, although the Talibiyyin of Abu '1-Faraj does not list him among the 'Alid martyrs. {cite:encyclopaedia-of-islam-2 vol. 1 p. 762}
 
-## Setelah dia
-Putranya adalah Abu Muhammad al-Hasan, juga dikenal sebagai al-Askari, yang diakui oleh Imam Dua Belas sebagai Imam kesebelas. Materi tersebut menyebutkan sebuah sekte yang percaya bahwa putranya Muhammad, yang meninggal sebelum dia, adalah Imam tersembunyi. Dokumen ini juga menyebutkan Bab al-Umari (wafat 304 atau 305 H, 916-918 M), yang ayahnya Uthman ibn Sa'id adalah wakil Imam kedelapan dan kesembilan. Muhammad ibn Nusayr al-Nimeiri, yang mengaitkan keilahian kepada Ali al-Naqi dan mengaku sebagai ayah dan nabinya, dianggap sebagai pendiri Nusayri. {cite:encyclopaedia-of-islam-2 vol. 1 p. 762}
+## The line after him
+His son Abu Muhammad al-Hasan, also called al-'Askari, is recognised by the Twelver Shi'a as the eleventh imam. A group that held his son Muhammad, who died before him, to be the hidden imam is also recorded. The entry notes the bab 'Amri (died 304 or 305 AH, 916-918), whose father 'Uthman ibn Sa'id had been the agent of the eighth and ninth imams. Possibly connected with the same circle was Muhammad ibn Nusayr al-Namiri, who attributed divine status to 'Ali al-Naqi and claimed to be his bab; he is regarded as the founder of the Nusayriyya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 762}

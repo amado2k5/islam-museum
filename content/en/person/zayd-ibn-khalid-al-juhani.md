@@ -2,17 +2,13 @@
 id: person/zayd-ibn-khalid-al-juhani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zayd-ibn-khalid-al-juhani.md}
+translators: [Devin]
 ---
 ## Overview
-Zayd ibn Khalid al-Juhani, salah satu sahabatnya yang dikenal sebagai Abu Zurah, Abu Abd al-Rahman, dan Abu Talha. {cite:ibn-hajar-isaba p.515}
+Zayd ibn Khalid al-Juhani, a Companion whose kunya is variously given as Abu Zur'a, Abu Abd al-Rahman and Abu Talha. {cite:ibn-hajar-isaba p.515}
 
-## Publikasi dan kampanyenya
-Ia diteruskan dari Nabi dan dari Uthman Abu Talha dan Aisha; putra-putranya Khalid dan Abu Harb, editornya Abu Umrah, Ubayd Allah ibn Abdullah ibn Utbah, Abu Salama, dan lainnya yang meneruskan dari beliau. Ia menyaksikan Hudaybiyyah dan membawa panji Juhaynah pada hari penaklukan; hadits beliau ditemukan di dua Sahih dan tempat lain. {cite:ibn-hajar-isaba p.515}
+## His transmission and campaigns
+He transmitted from the Prophet and from Uthman, Abu Talha and A'isha; his sons Khalid and Abu Harb, his freedman Abu Umra, Ubaydallah ibn Abdallah ibn Utba, Abu Salama and others transmitted from him. He witnessed al-Hudaybiyya, carried the banner of Juhayna on the day of the Conquest, and his hadith is in the two Sahihs and elsewhere. {cite:ibn-hajar-isaba p.515}
 
-## Kematiannya
-Ibn al-Barqi dan lainnya mengatakan bahwa ia meninggal pada tahun 78 H di Madinah pada usia delapan puluh lima tahun; juga dikatakan pada tahun 68 H, dan juga dikatakan bahwa ia meninggal lebih awal selama kekhalifahan Muawiya di Madinah. {cite:ibn-hajar-isaba p.515}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyatakan bahwa kunya beliau adalah Abu Zur'ah, Abu Abd al-Rahman, atau Abu Talha, dan bahwa ia menceritakan dari Nabi, menyaksikan Hudaybiyyah, dan bersamanya sebagai panji Juhayna pada hari penaklukan. Hadisnya ditemukan dalam dua Sahih dan lainnya, dan kematiannya diperkirakan pada tahun 78 {cite:islamenc 108/10178}.
+## His death
+Ibn al-Barqi and others said he died in 78 AH in Medina at the age of eighty-five; it was also said in 68, and it was said he died earlier in Mu'awiya's caliphate in Medina. {cite:ibn-hajar-isaba p.515}

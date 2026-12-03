@@ -2,18 +2,17 @@
 id: listing/alizz-islamic-bank
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/listing/alizz-islamic-bank.md}
+translators: []
 ---
 
-## Ringkasan
-Izz Islamic Bank adalah bank Islam yang sepenuhnya terintegrasi yang beroperasi di Kesultanan Oman, diluncurkan pada 30 September 2013. {cite:wikipedia-alizz-islamic-bank-en}
+## Summary
+Alizz Islamic Bank is a full-fledged Islamic bank operating in the Sultanate of Oman, launched on 30 September 2013. {cite:wikipedia-alizz-islamic-bank-en}
 
-## Aset
-Lembaga ini didirikan melalui Keputusan Kerajaan No. 69/2012, yang mengubah Undang-Undang Perbankan untuk memasukkan layanan perbankan Islam di bank berlisensi, baik melalui bank khusus maupun unit independen di bank komersial yang sudah ada. {cite:wikipedia-alizz-islamic-bank-en}
+## Origins
+It was established under Royal Decree No. 69/2012, which amended the banking law to include Islamic banking at licensed banks, either through specialised banks or independent units of existing commercial banks. {cite:wikipedia-alizz-islamic-bank-en}
 
-## Modal
-Modal yang disetorkan adalah 100 juta Riyal Oman, dengan 40% publik berada di penawaran umum dan 60% promotornya; ini adalah perusahaan saham tertutup. {cite:wikipedia-alizz-islamic-bank-en}
+## Capital
+Its paid-up capital is 100 million Omani rials, 40% raised from the public in the IPO and 60% from its promoters; it is a closed joint-stock company. {cite:wikipedia-alizz-islamic-bank-en}
 
-## Referensi
-- Wikipedia bahasa Inggris, "Izz Islamic Bank," 1375928747 ulasan. {cite:wikipedia-alizz-islamic-bank-en}
+## References
+- English Wikipedia, "Alizz Islamic Bank", revision 1375928747. {cite:wikipedia-alizz-islamic-bank-en}

@@ -2,12 +2,17 @@
 id: building/celebi-sultan-mehmed-mosque-giurgiu
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/celebi-sultan-mehmed-mosque-giurgiu.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023, printed pp. 674-675"
 ---
 ## Overview
-Masjid Çelebi milik Sultan Mehmet terletak di kawasan pelabuhan tua kota Yerguğı (Giorgu), di tempat yang sekarang menjadi Mirça Çel Patrin. Kartu buku tersebut mengaitkannya dengan Sultan Mehmed I (Çelebi) dan menempati tanggalnya pada abad ke-15. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 674} Bangunan ini digambarkan di samping kastil oleh plakat bertanggal 1824. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 675}
+The Çelebi Sultan Mehmed Mosque stood in the old port quarter of Giurgiu, in today's Mircea cel Bătrân street; the book's entry ascribes it to Sultan Mehmed I (Çelebi) and dates it to the fifteenth century. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 674} A view of 1824 shows it with the castle. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 675}
 
-## Konversi
-Setelah Yergugi diserahkan kepada Rusia setelah Perang Rusia-Ottoman 1828–1829 (1830), masjid ini didedikasikan untuk Santo Nikolas dan diubah menjadi gereja Ortodoks. Altar setengah lingkaran dan menara lonceng kayu ditambahkan dalam konversi tersebut. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 674} Bangunan ini rusak dalam perang tahun 1877 dan tetap menjadi gereja. Kastil ini dipugar pada tahun 1905 dengan batu-batu kastil yang hancur. Bangunan ini rusak parah akibat pengeboman Jerman pada tahun 1944, dan dipugar secara ekstensif oleh arsitek Dobrisco pada tahun 1945. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 674}
+## Conversion
+After Giurgiu was ceded to the Russians following the Ottoman-Russian war of 1828-29 (in 1830), the mosque was dedicated to St Nicholas and made an Orthodox church, gaining a semicircular apse and a wooden bell tower. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 674} Damaged in the war of 1877, it remained a church, was repaired in 1905 with stones from the ruined castle, was badly damaged by German bombing in 1944 and was extensively restored by the architect Dobrescu in 1945. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 674}

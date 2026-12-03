@@ -2,22 +2,21 @@
 id: person/ali-ibn-sahl-al-tabari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-sahl-al-tabari.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Abu al-Hasan Ali ibn Sahl al-Tabari, yang menulis surat kepada al-Haziyar ibn al-Quraiń. Ketika ia menjadi Muslim di bawah al-Mu'tasim, ia semakin dekat dengannya, dan keunggulannya di istana menjadi jelas. {cite:fihrist-ibn-al-nadim p.412}
+Abu al-Hasan Ali ibn Sahl al-Tabari, who wrote for al-Hazyar ibn Qarin. When he became a Muslim at the hand of al-Mu'tasim, he drew near, and his excellence became manifest at the court. {cite:fihrist-ibn-al-nadim p.412}
 
-## Kehidupannya
-Al-Mutawakkil memasukkannya sebagai salah satu sahabat baiknya, dan ia memegang posisi penting dalam sastra. {cite:fihrist-ibn-al-nadim p.412}
+## His life
+Al-Mutawakkil included him among his boon companions, and he was of standing in literature. {cite:fihrist-ibn-al-nadim p.412}
 
-## Buku
-- "Firdaws al-Hikmah": tujuh jenis, berisi tiga puluh risalah dan tiga ratus enam puluh bab.
-- "Haftat al-Muluk".
-- "Conish si Tua."
-- "Manfaat Makanan, Minuman, dan Perjudian" (tentang manfaat makanan, minuman, dan obat-obatan).
+## His books
+- "Firdaws al-Hikma": seven kinds, containing thirty treatises, and in it three hundred and sixty chapters.
+- "Tuhfat al-Muluk".
+- "Kunnash al-Hadra".
+- "Manafi' al-At'ima wa al-Ashriba wa al-Maqaqir" (on the benefits of foods, drinks and drugs).
 
 {cite:fihrist-ibn-al-nadim p.412}
 
-## Catatan untuk Peneliti
-- Informasi ini diambil dari "Al-Mahli" saja dan memerlukan sumber tambahan.
+## Notes for researchers
+- The information is from the "Fihrist" alone and needs an additional source.

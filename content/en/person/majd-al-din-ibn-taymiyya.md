@@ -2,14 +2,10 @@
 id: person/majd-al-din-ibn-taymiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/majd-al-din-ibn-taymiyya.md}
+translators: []
 ---
-## Ringkasan
-Majd al-Din Ibn Taymiyyah, Shaykh al-Islam al-Hanbali dan kakek dari Shaykh al-Islam Taqi al-Din Ibn Taymiyyah; ia lahir di Bahran dan menghafal Al-Qur'an di sana. Ia belajar dari pamannya al-Khatib Fakhr al-Din dan hafiz Abd al-Qadir al-Rahhawi. Ia melakukan perjalanan ke Baghdad pada tahun 603 H bersama sepupunya Saif al-Din Abd al-Ghani, di mana ia tinggal selama enam tahun, belajar hukum di bawah bimbingan Abu Bakr ibn Ghanimah dan Fakhr Ismail, serta menguasai bahasa Arab, aritmatika, aljabar, dan kontra-analisis. {cite:shadharat-dhahab}
+## Overview
+Majd al-Din Ibn Taymiyya, the Hanbali shaykh al-islam, grandfather of Shaykh al-Islam Taqi al-Din Ibn Taymiyya; born at Harran where he memorised the Qur'an, he heard his uncle the khatib Fakhr al-Din and the hafiz 'Abd al-Qadir al-Ruhawi, journeyed to Baghdad in 603 with his cousin Sayf al-Din 'Abd al-Ghani and stayed six years, studied fiqh under Abu Bakr ibn Ghunayma and al-Fakhr Isma'il, and mastered Arabic, arithmetic and algebra. {cite:shadharat-dhahab}
 
-## Sertifikat dan Klasifikasinya
-Al-Dhahabi berkata dari Sheikh Taqi al-Din bahwa kakeknya membesarkan anak yatim; dan Jamal al-Din ibn Malik berkata kepada Al-Majd: 'Fiqh itu lembut bagimu seperti besi bagi Daud.' Ibn Rajab berkata kadang-kadang ia mengeluarkan fatwa bahwa tiga perceraian gabungan hanya berlaku untuk satu orang; di antara karyanya adalah Al-Muntaṣāḥ min Ahadith al-Ahkam, al-Muharrar fi al-Fiqh, Muntaha al-Ghaya fi Sharh al-Hidayah, dan 'Rafāt Ahdith al-Tafsir wa al-Ahkam.' {cite:shadharat-dhahab}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengidentifikasi Majd al-Din Abu al-Barakat Abd al-Salam ibn Abdullah al-Harrani ibn Taymiyyah sebagai ahli hukum Hanbali yang lahir pada tahun 590 H dan memegang kepemimpinan dalam bidang fiqh. Kartu tersebut menyatakan bahwa ia mengetahui bacaan tersebut dan menulis sebuah puisi di dalamnya. Kartu tersebut juga mengutip cucunya, Shaykh al-Islam Ibn Taymiyyah, yang dulu sering dikatakan oleh Jamal al-Din Ibn Malik bahwa ia kini mendukung Majd dalam bidang hukum sama seperti ia mendukung Dawud al-Hadid. Kematiannya diperkirakan pada tahun 652 {cite:islamenc 108/10311}.
+## Testimonies and works
+Al-Dhahabi reports of his grandson that "his grandfather raised orphans"; Jamal al-Din ibn Malik told him "fiqh was made pliant for you as iron was made pliant for Dawud"; Ibn Rajab notes he sometimes gave the fatwa that a triple divorce uttered at once counts as one only; his works include al-Muntaqa of the legal hadiths, al-Muharrar in fiqh, Muntaha'l-ghaya, a sharh of the Hidaya, and the atraf of the hadiths of tafsir and ahkam. {cite:shadharat-dhahab}

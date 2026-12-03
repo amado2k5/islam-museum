@@ -2,13 +2,12 @@
 id: concept/waqf-al-nasab-inda-maadd
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/waqf-al-nasab-inda-maadd.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Mas'udi menyebutkan bahwa Nabi melarang menjarah melebihi Mu'ad ibn Adnan, sehingga orang-orang berhenti di titik ini. Hal ini dijelaskan oleh jarak garis keturunan dan keragaman pendapat selama periode yang panjang. {cite:muruj-al-dhahab p.565-566}
+Al-Masudi mentions that the Prophet forbade going beyond Ma'add ibn Adnan in lineage, so people stopped there. He explains this by the distance of lineages and the multiplicity of opinions over a long period. {cite:muruj-al-dhahab p.565-566}
 
-## Perselisihan tentang apa yang ada di atas sisa
-Al-Mas'udi mengatakan bahwa para ahli silsilah berbeda pendapat mengenai apa yang ada di atas Ma'ad. Ia menyebutkan berbagai riwayat: versi Ibn Hisham dari Ibn Ishaq, versi lain, narasi Ibn al-Arabi dari Hisham al-Kalbi, dan kitab Baruch ibn Nariya. {cite:muruj-al-dhahab p.565-566}
+## The dispute over what lies above Ma'add
+Al-Masudi says that the genealogists disagreed about what lies above Ma'add. He mentions different reports: the version of Ibn Hisham from Ibn Ishaq, another version, the report of Ibn al-A'rabi from Hisham al-Kalbi, and the book of Baruch ibn Naria. {cite:muruj-al-dhahab p.565-566}
 
-Kecuali tercatat di sini: Rantai tempat suci Nabi dan tingkatnya. Butuh sumber tambahan.
+What is not recorded here: the chain of the Prophet's prohibition and its grade. It needs a further source.

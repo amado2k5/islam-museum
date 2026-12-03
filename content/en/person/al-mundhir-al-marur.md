@@ -2,14 +2,13 @@
 id: person/al-mundhir-al-marur
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mundhir-al-marur.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Mundhir, dijuluki Al-Ma'rour, raja terakhir [[group/banu-lakhm|Beni Lehem]] Di atas [[place/al-hira|Kebingungan]]. Khosrow kemudian mengangkat Persia sebagai gubernur atas Al-Hira [[person/iyas-ibn-qabisa|Iyas bin Al-Qubaisa]] Pada tahun 632 M, monarki kembali ke Banu al-Khumm, dan al-Mundhir al-Ma'rur diangkat di antara mereka. Pemerintahannya tidak lebih dari delapan bulan sebelum Khalid ibn al-Walid membawa pasukan Muslim melawannya. {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}
+Al-Mundhir, titled al-Ma'rur, the last of the kings of the [[group/banu-lakhm|Banu Lakhm]] over [[place/al-hira|al-Hira]]. Kisra appointed a Persian governor over al-Hira after [[person/iyas-ibn-qabisa|Iyas ibn Qabisa]], and in 632 CE the kingship returned to the Banu Lakhm, and al-Mundhir al-Ma'rur was appointed from among them. His rule did not exceed eight months before Khalid ibn al-Walid came against him with the armies of the Muslims. {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}
 
-## Apa yang tidak ditampilkan di sini
-Fatah Al-Hira dan kesepakatan Khalid dengan rakyatnya dalam [[event/conquest-of-al-hira|Buka kebingungan]].
+## What is not set out here
+The conquest of al-Hira and Khalid's agreement with its people are in [[event/conquest-of-al-hira|the conquest of al-Hira]].
 
 ## For young visitors
-Al-Mundhir al-Ma'rur adalah raja Arab terakhir di al-Hirah. Ia memerintah hanya delapan bulan sebelum kedatangan tentara Islam.
+Al-Mundhir al-Ma'rur was the last Arab king in al-Hira. He ruled only eight months before the Muslim army came.

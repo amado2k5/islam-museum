@@ -2,20 +2,16 @@
 id: person/al-tahawi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-tahawi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Abu Ja'far Ahmad ibn Muhammad ibn Salama al-Tahawi al-Azdi al-Hanafi al-Masri, seorang ulama hadis dan ahli hukum terkemuka, penulis "Mushkil al-Athar," "Ma'ani al-Athar," dan "Al-Aqidah al-Tahwiyya." {cite:aqida-tahawiyya}
+Abu Ja'far Ahmad ibn Muhammad ibn Salama al-Tahawi al-Azdi al-Hanafi al-Misri, a leading hadith scholar and jurist, author of "Mushkil al-Athar", "Ma'ani al-Athar" and "al-Aqida al-Tahawiyya". {cite:aqida-tahawiyya}
 
-## Ajari dia
-Dikatakan bahwa ia meminjam pengetahuan dari sekitar tiga ratus sheikh. {cite:aqida-tahawiyya}
+## His learning
+It is said he took knowledge from about three hundred shaykhs. {cite:aqida-tahawiyya}
 
-## Faith
-Dalam pengantar kredonya, ia menyatakan bahwa ia mengandalkan keyakinan para ahli hukum kelompok tersebut, Abu Hanifa, Abu Yusuf, dan Muhammad ibn al-Hasan. {cite:aqida-tahawiyya}
+## His creed
+In the introduction to his creed he declares that he is upon the belief of the jurists of the community, Abu Hanifa, Abu Yusuf and Muhammad ibn al-Hasan. {cite:aqida-tahawiyya}
 
-## Penunjukannya
-Ia lahir pada tahun 239 H dan meninggal di Mesir pada tahun 321 H, menurut biografi singkat dalam edisi Dar bin Hazim. Ini adalah satu sumber, sehingga kedua tanggal membutuhkan sumber kedua. {cite:aqida-tahawiyya}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengidentifikasinya sebagai Abu Ja'far Ahmad ibn Muhammad ibn Salama al-Tahawi, lahir pada tahun 239 H, seorang ulama hadis dan ahli hukum Mesir, salah satu ahli hukum Hanafi terkemuka, serta salah satu ulama terkemuka pada zamannya dalam bidang firisprudensi, hadis, perbedaan ulama, bahasa, dan tata bahasa. {cite:islamenc 108/10327}.
+## His dates
+He was born in 239 AH and died in Egypt in 321 AH, according to the concise biography in the Dar Ibn Hazm edition. This is one source, so the two dates need a second source. {cite:aqida-tahawiyya}

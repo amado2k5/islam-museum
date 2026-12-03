@@ -2,13 +2,12 @@
 id: event/conquest-of-rayy-qumis
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/conquest-of-rayy-qumis.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhouri menceritakan, berdasarkan otoritas Abu Mikhnaf, bahwa [[person/umar-ibn-al-khattab|usia]] Ditulis kepada [[person/ammar-ibn-yasir|Ammar bin Yasser]], gubernurnya di atas Kufa, dua bulan setelah Pertempuran Nahavand. memerintahkannya untuk mengirim [[person/urwa-ibn-zayd-al-khayl|Urwah bin Zayd, Al-Khayal Al-]] Ke [[place/rayy|Opini]] dan Dastappa dengan delapan ribu orang. {cite:futuh-buldan-maarif-1407 p.443}
+al-Baladhuri relates, on the authority of Abu Mikhnaf, that [[person/umar-ibn-al-khattab|Umar]] wrote to [[person/ammar-ibn-yasir|Ammar ibn Yasir]], his governor over Kufa, two months after the battle of Nihawand. He ordered him to send [[person/urwa-ibn-zayd-al-khayl|Urwa ibn Zayd al-Khayl al-Ta'i]] to [[place/rayy|al-Rayy]] and Dastaba with eight thousand men. {cite:futuh-buldan-maarif-1407 p.443}
 
-## Pertempuran
-Al-Daylam berkumpul untuknya, dan orang-orang berpendapat menguatkan mereka dan melawannya. Tuhan memberinya keunggulan atas mereka dan membunuh mereka. Kemudian dia meninggalkan saudaranya [[person/hanzala-ibn-zayd|Hanzala bin Zaid]] Ia pergi ke Ammar meminta agar dikirim ke Omar untuk membawa kabar baik. {cite:futuh-buldan-maarif-1407 p.443}
+## The fighting
+The Daylam gathered for him, and the people of al-Rayy reinforced them and fought him. God gave him the upper hand over them and he killed them. He then left his brother [[person/hanzala-ibn-zayd|Hanzala ibn Zayd]] in charge and came to Ammar, asking him to send him to Umar to bring him the good news. {cite:futuh-buldan-maarif-1407 p.443}
 
-Ketika Umar melihatnya, ia berkata: "Tentu saja kita milik Allah dan kepada-Nya kita akan kembali." Urwa berkata: "Sebaliknya, puji Tuhan, karena Dia telah memberikan kita kemenangan." Umar menggambarkannya sebagai "pembawa kabar baik." {cite:futuh-buldan-maarif-1407 p.443}
+When Umar saw him he said: "Surely to God we belong and to Him we return." Urwa said: "Rather, praise God, for He has given us victory." Umar named him "the bringer of good news". {cite:futuh-buldan-maarif-1407 p.443}

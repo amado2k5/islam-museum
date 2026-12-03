@@ -2,15 +2,14 @@
 id: person/ibn-yaish
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-yaish.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Muwaffaq al-Din Abu al-Baqa Ya'ish ibn Ali ibn Ya'shar al-Asadi, seorang ahli tata bahasa yang dikenal sebagai Ibn al-Sa'i. Berasal dari Mosul, ia lahir di Aleppo. {cite:wafayat-ayan p.46-47}
+Muwaffaq al-Din Abu al-Baqa Ya'ish ibn Ali ibn Ya'ish al-Asadi, a grammarian known as Ibn al-Sa'igh. Of Mosul origin, he was born in Aleppo. {cite:wafayat-ayan p.46-47}
 
-## Pembelajaran
-Ia belajar tata bahasa dengan para pemuda Aleppo dan Narwazi Maroko. Pada awal hidupnya, ia melakukan perjalanan dari Aleppo ke Baghdad untuk bertemu Ibn al-Anbari. Ketika tiba di Mosul, ia mengetahui bahwa Ibn al-Anbari telah meninggal, sehingga ia tinggal di sana lalu kembali ke Aleppo. {cite:wafayat-ayan p.46-47}
+## Learning
+He studied grammar with Fityan al-Halabi and al-Maghribi al-Nirwazi. In the early part of his life he travelled from Aleppo to Baghdad to meet Ibn al-Anbari. When he reached Mosul he learned that Ibn al-Anbari had died, so he stayed there and then returned to Aleppo. {cite:wafayat-ayan p.46-47}
 
-## Di Damaskus
-Ia bertemu al-Kindi di Damaskus dan menanyakan penafsiran sebuah bagian yang disebutkan al-Hariri dalam maqam Rahbiyya. Ibn Khalikan mengatakan jawabannya ambigu bagi al-Kindi. {cite:wafayat-ayan p.46-47}
+## In Damascus
+He met al-Kindi in Damascus, and asked him about the parsing of a passage that al-Hariri had mentioned in the Rahbiyya maqama. Ibn Khallikan says that the answer was obscure to al-Kindi. {cite:wafayat-ayan p.46-47}

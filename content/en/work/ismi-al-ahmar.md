@@ -2,11 +2,10 @@
 id: work/ismi-al-ahmar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/ismi-al-ahmar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Novel Orhan Pamuk (1998); Istanbul 1591: Pelukis miniatur Ottoman saling membunuh karena sebuah buku rahasia karya Sultan yang melanggar aturan seni Islam dari perspektif Barat. {cite:wikidata}
+## Overview
+The novel by Orhan Pamuk (1998): Istanbul in 1591, where Ottoman miniaturists are killed one after another over a secret book of the sultan that breaks the rules of Islamic art with Western perspective. {cite:wikidata}
 
-## Dampak
-Salah satu novel yang paling banyak diterjemahkan dalam bahasa Turki modern, novel ini menjadikan seni Islam sebagai isu filosofis: Siapa yang memandang dunia dan melalui mata apa? {cite:wikidata}
+## Legacy
+Among the most translated novels in modern Turkish; it makes Islamic art a philosophical question: who looks at the world, and with what eye? {cite:wikidata}

@@ -2,15 +2,14 @@
 id: event/marzuq-ispahbadh-ruse
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/marzuq-ispahbadh-ruse.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhuri menceritakan bahwa rakyat [[place/tabaristan|Tabaristan]] Mereka melanggar perjanjian mereka selama kekhalifahan Al-Mansur, dan [[person/marzuq-abu-al-khasib|Murzuq Abu Al-Khasib]] Ia menggunakan trik hingga Muslim merebut kota tersebut. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri relates that the people of [[place/tabaristan|Tabaristan]] broke their covenant in the caliphate of al-Mansur, and [[person/marzuq-abu-al-khasib|Marzuq Abu al-Khasib]] used a stratagem until the Muslims took the city. {cite:futuh-buldan-maarif-1407}
 
 ## The story
-Al-Mansur mengirim [[person/khazim-ibn-khuzayma|Khadim bin Khuzaymah]] و [[person/rawh-ibn-hatim|Rouh bin Hatim]] Marzouk, agennya, termasuk di antara mereka. Ketika hubungan itu berlangsung, Marzouk meminta mereka untuk memukulnya dan mencukur kepala serta janggutnya, dan mereka melakukannya. Ia kemudian melarikan diri ke Al-Isfahbad, mengatakan bahwa mereka telah memperlakukannya dengan buruk, dan berjanji akan menunjukkan kelemahan orang Arab. Al-Isfahbad memakainya, memberinya hadiah, dan mempercayainya. {cite:futuh-buldan-maarif-1407}
+Al-Mansur sent [[person/khazim-ibn-khuzayma|Khazim ibn Khuzayma]] and [[person/rawh-ibn-hatim|Rawh ibn Hatim]], with Marzuq, his client, among them. When the affair dragged on, Marzuq asked them to beat him and shave his head and beard, and they did. He then fled to the ispahbadh and said that they had mistreated him, and he promised to show him the weaknesses of the Arabs. The ispahbadh clothed him, gave him gifts and trusted him. {cite:futuh-buldan-maarif-1407}
 
-Murzuq menulis kepada para komandan dengan apa yang mereka butuhkan dan mengatur pembukaan sebuah gerbang hingga pintu itu terbuka. Orang Muslim memasuki kota dan menyebar ke seluruh negeri. {cite:futuh-buldan-maarif-1407}
+Marzuq wrote to the two commanders with what they needed, and contrived the opening of a gate until it was opened. The Muslims entered the city and spread through the land. {cite:futuh-buldan-maarif-1407}
 
-Sejarah membutuhkan sumber tambahan.
+The date needs an additional source.

@@ -1,13 +1,12 @@
 ---
-id: event/al-qasim-is-defeated-at-qatwan-by-the-men-of-akanit-in-rabi-i-326-ah
+id: "event/al-qasim-is-defeated-at-qatwan-by-the-men-of-akanit-in-rabi-i-326-ah"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-qasim-is-defeated-at-qatwan-by-the-men-of-akanit-in-rabi-i-326-ah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Sebuah pertempuran terjadi di timur Hamdan, dekat Akant, di tempat bernama Qatwan. Orang-orang Akanith berkemah melawan al-Qasim ibn Ahmad, dan pasukannya mengalahkan serta membunuh banyak orang, sehingga ia kembali berperang.
+A battle takes place in eastern Hamdan, near Akanit, at a place called Qatwan. The people of Akanit camp against al-Qasim ibn Ahmad, his men are routed and many are killed, and he returns to Warwar.
 
 ## Detail
-Buku ini menyebutkan bahwa sebuah pertempuran terjadi di timur Hamdan, dekat Akant, di tempat bernama Qatwan. Bangsa Akkanit berkemah melawan al-Qasim ibn Ahmad, mengalahkan pasukan mereka, membunuh banyak dari mereka, sehingga mereka kembali ke perang dan tinggal di sana. Ini terjadi dalam Rabi' al-Awwal tahun 326 H. Buku ini tidak menyebutkan jumlah korban kecuali jumlahnya.
+The book says a battle took place in eastern Hamdan, near Akanit, at a place called Qatwan. The people of Akanit camped against al-Qasim ibn Ahmad, his men were routed, many of them were killed, and he returned to Warwar and stayed there. This was in Rabi I 326 AH. The book gives no number for the dead beyond saying many.

@@ -2,15 +2,14 @@
 id: journey/return-from-abyssinia-by-sea
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/journey/return-from-abyssinia-by-sea.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Perjalanan Migran dari Abyssinia ke [[person/muhammad|Sang Nabi]] Di [[place/khaybar|Khyber]], pada dua kapal yang disediakan oleh Negus, bersama dengan [[person/amr-ibn-umayya-al-damri|Amr ibn Umayyah al-Damari]], setelah Hudaybiyyah {cite:ibn-hisham-saqqa}.
+The journey of the emigrants from the land of Abyssinia to the [[person/muhammad|Prophet]] at [[place/khaybar|Khaybar]], in two ships which the Negus provided, with [[person/amr-ibn-umayya-al-damri|Amr ibn Umayya al-Damri]], after al-Hudaybiyya {cite:ibn-hisham-saqqa}.
 
-Di antara para pelancong, [[person/jafar-ibn-abi-talib|Ja'far ibn Abi Talib]] Disebutkan {cite:ibn-hisham-saqqa}.
+Among the travellers, [[person/jafar-ibn-abi-talib|Ja'far ibn Abi Talib]] is mentioned {cite:ibn-hisham-saqqa}.
 
-## Batas Laporan
-Ibn Ishaq tidak menyebutkan pelabuhan atau jalan. Ia mengatakan mereka tiba saat Nabi berada di Khaybar. Museum mengidentifikasi titik awal dari [[place/aksum|Exum]], sebagai lokasi spesifik untuk tanah Abyssinia. Ini adalah pilihan organisasi, bukan pernyataan sumber {cite:ibn-hisham-saqqa}.
+## The limits of the report
+Ibn Ishaq does not name the port or the route. He says that they arrived while the Prophet was at Khaybar. The museum has set the starting point at [[place/aksum|Aksum]], as the defined location of the land of Abyssinia. That is an organizing choice, not a statement of the source {cite:ibn-hisham-saqqa}.
 
-Peristiwa yang sama dijelaskan sebagai [[event/emigrants-carried-in-two-ships|Mengangkut migran dengan dua kapal]].
+The same event is described as [[event/emigrants-carried-in-two-ships|the carrying of the emigrants in two ships]].

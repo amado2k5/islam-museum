@@ -1,19 +1,16 @@
 ---
 id: concept/asma-al-awwal
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-awwal.md}
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/concept/asma-al-awwal.md}
 ---
 
-## Ringkasan
-Pertama: Yang pertama, yang tidak didahului oleh apa pun yang lain. Ini adalah nama ketujuh puluh tiga dalam daftar nama Allah yang paling indah, seperti yang disebutkan dalam hadis Abu Huraira dari Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah mendedikasikan satu bab untuk menjelaskan nama-nama ini dalam Jalal al-Afham {cite:jala-afham-ibn-qayyim}.
+## Summary
+The first: the first, which is not preceded by anything. This is the 73rd name on the list of the Most Beautiful Names of Allah, as mentioned in the hadith of Abu Huraira by Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in Jala al-Afham {cite:jala-afham-ibn-qayyim}.
 
 ## In the Qur'an
-Nama ini muncul dalam ayat-ayat, termasuk: [[passage/quran-50-15|50:15]], [[passage/quran-57-3|57:3]].
+This name appears in verses, including: [[passage/quran-50-15|50:15]], [[passage/quran-57-3|57:3]].
 
-## Per tahun
-Mereka menceritakan dalam hadits Abu Harira: "Allah memiliki sembilan puluh sembilan nama, seratus kecuali satu; dan siapa pun yang mengingatnya akan masuk Surga." {cite:sahih-muslim}. Di antara novel yang memuat nama ini: [[passage/muwatta-1-174|1.174]].
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mendefinisikan nama 'First' sebagai nama yang sebelumnya tidak ada apa pun sebelumnya, dan mengutip Ibn Taymiyyah, putra Al-Qayyim, dan Sa'di, menyatakan bahwa nama itu termasuk nama yang mapan dari Allah Yang Maha Kuasa, meskipun sebagian besar penulis tentang Nama-nama Indah menyebutkannya {cite:islamenc 104/1581}.
+## Per year
+He is narrated in the hadith of Abu Huraira: "Indeed, Allah has ninety-nine names, one hundred except one; whoever mentions them will enter Paradise." {cite:sahih-muslim}. Among the narrations containing that name: [[passage/muwatta-1-174|1.174]].

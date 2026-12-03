@@ -2,27 +2,26 @@
 id: person/alaa-hamed
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/alaa-hamed.md}
+translators: []
 ---
-## Ringkasan
-Alaa Hamed adalah seorang pengkhotbah Islam Mesir, dikenal karena menerbitkan konten pendidikan agama yang disederhanakan di platform digital yang cocok untuk masyarakat umum maupun non-spesialis. {cite:nastafed-alaa-hamed}
+## Summary
+Alaa Hamed is an Egyptian Islamic preacher known for publishing simplified educational religious content on digital platforms, suited to general audiences and non-specialists. {cite:nastafed-alaa-hamed}
 
-Beberapa sumber, menurut artikel pengantar, menunjukkan bahwa ia adalah lulusan Fakultas Teknik, yang menjelaskan julukan 'Insinyur Alaa Hamed' yang menjadi ciri khasnya. {cite:nastafed-alaa-hamed}
+Some sources, according to a profile article about him, describe him as an engineering graduate, which explains the title "Engineer Alaa Hamed" by which he is known. {cite:nastafed-alaa-hamed}
 
-## Pelajaran dan Kursus
-Alaa Hamed menawarkan kursus dan pelajaran tentang kredo, hukum, biografi Nabi dari awal hingga akhir, serta pemurnian, menghubungkan teks-teks agama dengan realitas kontemporer serta menyederhanakan konsep agama bagi non-spesialis. {cite:nastafed-alaa-hamed} {cite:youtube-3laahamed}
+## His lessons and courses
+Alaa Hamed presents courses and lessons on creed, jurisprudence, the Prophet's biography from beginning to end, and self-purification, linking the religious texts to contemporary life and simplifying religious concepts for non-specialists. {cite:nastafed-alaa-hamed} {cite:youtube-3laahamed}
 
-Di antara karyanya adalah program remaja berjudul 'I Learned from Joseph,' yang direkam di Tiongkok dan disiarkan di salurannya. {cite:nastafed-alaa-hamed}
+Among his works is a youth programme titled "I Learned from Yusuf", filmed in China and shown on his channel. {cite:nastafed-alaa-hamed}
 
-Salurannya menampilkan kursus populer seperti "Cahaya Gua," "Penyakit dan Pengobatan," dan "Kisah Al-Quran." Ia menggunakan halaman Facebook dan saluran Telegram untuk berbagi pelajaran dan diskusi, serta memiliki podcast di aplikasi mendengarkan yang menampilkan berbagai pelajaran tentang kredo dan hadits. {cite:youtube-3laahamed} {cite:nastafed-alaa-hamed}
+His channel carries widely circulated courses such as "Anwar al-Kahf", "Al-Da' wa'l-Dawa'" and "Qasas al-Quran"; he uses his Facebook page and Telegram channel to publish lessons and discussions, and he has a podcast on listening apps with a varied series of lessons on creed and hadith. {cite:youtube-3laahamed} {cite:nastafed-alaa-hamed}
 
-## Dampak dan Audiens
-Ketenarannya didasarkan pada penyebaran digital pelajarannya melalui saluran YouTube, platform media sosial, dan podcast. {cite:nastafed-alaa-hamed}
+## Reach and audience
+His reputation rests on the digital spread of his lessons through his YouTube channel, social platforms and podcasts. {cite:nastafed-alaa-hamed}
 
-Audit statistik salurannya (ID saluran UCwLgnvgp32d8bHtQljXqWeQ) mencatat 1.340.000 pelanggan, 108.540.606 penayangan, dan 1.452 klip pada entri tertanggal 27 September 2026. Ini adalah nomor platform yang sudah bertanggal lama, bukan fakta tetap. {cite:speakrj-alaa-hamed}
+A statistical audit of his channel (channel ID UCwLgnvgp32d8bHtQljXqWeQ) recorded, in its entry dated 27 September 2026, 1,340,000 subscribers, 108,540,606 views and 1,452 videos — dated platform figures, not fixed facts. {cite:speakrj-alaa-hamed}
 
-## Referensi
-- Channel YouTube-nya (@3laaHamed) dan deskripsi klipnya, diverifikasi pada 25 Oktober 2026.
-- Artikel pengantar di situs Nishafid berjudul "Dari Layar ke Hati: Bagaimana Sheikh Alaa Hamed Mengubah Kehidupan Pengikutnya?", diverifikasi pada 25 Oktober 2026.
-- Halaman audit statistik SPEAKRJ untuk saluran YouTube-nya, diverifikasi pada 25 Oktober 2026.
+## References
+- His YouTube channel (@3laaHamed) and his video descriptions, checked 25 October 2026.
+- The Nastafed profile article "From the Screen to the Heart: How Does Sheikh Alaa Hamed Change His Followers' Lives?", checked 25 October 2026.
+- The SPEAKRJ statistical audit page for his YouTube channel, checked 25 October 2026.

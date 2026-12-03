@@ -1,17 +1,17 @@
 ---
 id: event/silves-recovery-586
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/silves-recovery-586.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/silves-recovery-586.md}
 ---
 ## Overview
-Al-Maqri menyebutkan bahwa pada tahun 586 H, kabar sampai ke Ya'qub al-Mansur al-Muwahhidi bahwa bangsa Frank telah merebutnya [[place/silves|hutan]]. Dia sendiri pergi ke sana, mengepungnya, dan menangkapnya kembali. {cite:nafh-tib-maqqari p. 384}
+Al-Maqqari reports that in 586 H, news reached Ya'qub al-Mansur al-Muwahhidi that the Franks had taken [[place/silves|Forests]]. He went there personally, besieged it, and retook it. {cite:nafh-tib-maqqari p. 384}
 
-## Pemulihan
-Al-Mansur segera mengirim pasukan yang terdiri dari Almohad dan Arab yang merebut kembali empat kota yang telah direbut oleh bangsa Franka dari Muslim empat puluh tahun sebelumnya. {cite:nafh-tib-maqqari p. 384}
+## The reconquest
+Al-Mansur immediately sent an army composed of Almohads and Arabs, which retook four cities that the Franks had taken from the Muslims forty years earlier. {cite:nafh-tib-maqqari p. 384}
 
-## Gencatan Senjata
-Karena takut pada otoritasnya, Sayyid Toledo meminta gencatan senjata, dan gencatan senjata lima tahun disepakati antara mereka. {cite:nafh-tib-maqqari p. 384}
+## The truce
+The lord of Toledo, fearing his power, requested a truce, and a five-year truce was concluded between them. {cite:nafh-tib-maqqari p. 384}
 
-Pemimpinnya adalah [[person/yaqub-al-mansur-al-muwahhidi|Yaqub al-Mansur]]. Tanggal diubah dengan diskon.
+The commander is [[person/yaqub-al-mansur-al-muwahhidi|Ya'qub al-Mansur]]. The date is converted by deduction.

@@ -2,15 +2,14 @@
 id: concept/ibrisam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ibrisam.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Sutra dianggap sebagai salah satu obat yang merangsang jantung {cite:canon-ibn-sina-print-v1 p.374}. Jenis mentah adalah yang terbaik; tipe yang direbus dapat digunakan jika tidak diwarnai, dan jenis yang sudah didegum lebih disukai daripada yang dibakar {cite:canon-ibn-sina-print-v1 p.374}.
+Ibrisam is silk, counted among the heart-exhilarating drugs {cite:canon-ibn-sina-print-v1 p.374}. The raw kind is best; the boiled kind may be used if it is not dyed, and the degummed kind is preferred to the burnt {cite:canon-ibn-sina-print-v1 p.374}.
 
 ## Temperament and actions
-Panas dari kelas satu dan kering di dalamnya {cite:canon-ibn-sina-print-v1 p.374}. Tanaman ini menipis, mengering, dan terasa bersemangat berkat sifat khususnya {cite:canon-ibn-sina-print-v1 p.374}. Kekeringannya melonggarkan keseimbangan temperamen; ini adalah salah satu obat yang memperkuat jiwa dan perut untuk pencernaan, dan tidak diberi bobot {cite:canon-ibn-sina-print-v1 p.375}.
+Hot in the first degree and dry in it {cite:canon-ibn-sina-print-v1 p.374}. It thins, dries and exhilarates by a property of its own {cite:canon-ibn-sina-print-v1 p.374}. Its dryness is tempered by the balance of its temperament; it is among the medicines that strengthen the spirit and the stomach for digesting food, and no weight is given {cite:canon-ibn-sina-print-v1 p.375}.
 
 ## Uses by organ
-Organ nutrisi: Buku ini menyatakan bahwa organ ini membantu memperkuat paru-paru dengan membuatnya pahit, menjadi coklat, menipis, dan mengering tanpa terbakar, serta dengan mengeringkan secara sedang; tidak ada jenis spesifik yang dibedakan {cite:canon-ibn-sina-print-v1 p.374}. Mata: Dibuat dengan bentuk kohl, membantu mencegah air mata dan mengeringkan luka mata {cite:canon-ibn-sina-print-v1 p.374} {cite:canon-ibn-sina-print-v1 p.375}.
+Food organs: the book says it helps hardness of the lung, through its bitterness and tanning, thinning and drying without burning, and its moderate dryness; no particular kind is singled out {cite:canon-ibn-sina-print-v1 p.374}. Eyes: made into a kohl, it helps, prevents tearing and dries the sores of the eye {cite:canon-ibn-sina-print-v1 p.374} {cite:canon-ibn-sina-print-v1 p.375}.

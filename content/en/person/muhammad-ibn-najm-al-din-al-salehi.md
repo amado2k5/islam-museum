@@ -1,12 +1,12 @@
 ---
 id: person/muhammad-ibn-najm-al-din-al-salehi
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-najm-al-din-al-salehi.md}
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-01, source: content/es/person/muhammad-ibn-najm-al-din-al-salehi.md}
 ---
 ## Overview
-Muhammad ibn Najm al-Din ibn Muhammad al-Salihi al-Hilali adalah seorang penyair dan salah satu wali, serta seorang pria dari Damaskus. Al-Zarkali menyatakan bahwa ia lahir pada tahun 956 H (1549 M) dan meninggal pada 1012 H (1603 M). {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 123}.
+Muhammad ibn Najm al-Din ibn Muhammad al-Salihi al-Hilali was a poet and one of the secretaries, a man from Damascus. Al-Zirikli indicates that he was born in the year 956 of the Hijra (1549 AD) and died in the year 1012 of the Hijra (1603 AD). {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 123}.
 
-## Karya
-Al-Zarkali menyebutkan rima merpati dalam long of the best of the anam, kumpulan puisi cetak yang memuji Nabi; Safna al-Salhi, sebuah manuskrip, kumpulan sastra, kuliah, dan biografi; serta buku Al-Sawaniyya al-Afra' wa al-Qariyya fi Gharar al-Ashir wa al-Mada'i'i', dalam sebuah manuskrip {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 123}.
+## Works
+Al-Zirikli lists his Saj' al-Hamam fi Madh Khayr al-Anam, a printed diwan of poems in praise of the Prophet; Safinat al-Salihi, manuscript, a collection of literature, lectures, and biographies; and Sawanih al-Afkar wa-l-Qara'ih fi Ghurar al-Ash'ar wa-l-Madaih, in manuscript {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 123}.

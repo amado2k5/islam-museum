@@ -2,14 +2,14 @@
 id: person/mahmud-i-uthmani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mahmud-i-uthmani.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Sultan Mahmud I bin Mustafa II memerintah dari tahun 1143 H hingga 1168 H (1730–1754 M), dan menggantikan [[person/ahmed-iii-uthmani|Ahmed III]]. {cite:dawlat-uthmaniyya-salabi p.313}
 
-## Pada zamannya
-Al-Salabi menyebutkan bahwa ia membawa penasihat militer Eropa-Prancis pertama, Alexandre Count (Bonval). {cite:dawlat-uthmaniyya-salabi p.313}
+## Overview
+Sultan Mahmud I ibn Mustafa II, who ruled from 1143 AH to 1168 AH (1730–1754 CE), and was succeeded by [[person/ahmed-iii-uthmani|Ahmed III]]. {cite:dawlat-uthmaniyya-salabi p.313}
 
-## Perjanjian Beograd
-Ketika Rusia dan Austria menyatakan perang terhadap Polandia dan Rusia mendudukinya, mereka bertempur melawan Kekaisaran Ottoman. Al-Salabi menyebutkan bahwa Ottoman menghentikan kemajuan Rusia di Baghdan dan Austria di Bosnia, Serbia, dan Alavikia, mengalahkan tentara Serbia dan Austria yang mundur. Austria meminta perdamaian melalui Prancis dan menandatangani Perjanjian Beograd pada tahun 1152 H (1739 M), menyerahkan Beograd, Serbia, dan Levalian. Rusia berjanji tidak akan membangun kapal di Laut Hitam atau menghancurkan benteng-benteng pelabuhan Azov. {cite:dawlat-uthmaniyya-salabi p.313}
+## In his time
+Al-Salabi says that he summoned the first European French adviser for military affairs, Alexander, the Count (Bonneval). {cite:dawlat-uthmaniyya-salabi p.313}
+
+## The Treaty of Belgrade
+When Russia and Austria declared war on Poland and Russia occupied it, they fought the Ottoman state. Al-Salabi says that the Ottomans halted the advance of the Russians in Moldavia and the advance of Austria in Bosnia, Serbia and Wallachia, and defeated the Serbs and the Austrian armies, which withdrew. Austria then asked for peace through France, and the Treaty of Belgrade was signed in 1152 AH (1739 CE), in which it gave up Belgrade and the lands of Serbia and Wallachia. Russia pledged not to build ships on the Black Sea and to demolish the fortresses of the port of Azov. {cite:dawlat-uthmaniyya-salabi p.313}

@@ -2,13 +2,12 @@
 id: event/mali-giraffe-embassy-762
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mali-giraffe-embassy-762.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ibn Khaldun menceritakan bahwa misi raja Mali, Mansa Suleiman, dicapai [[place/fez|Fez]] Pada Safar 762 H, dengan hadiah dari sultan mereka, seekor jerapah. Hadiah itu adalah tanggapan atas hadiah dari Sultan Abu al-Hasan. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun relates that the embassy of the king of Mali, Mansa Sulayman, reached [[place/fez|Fez]] in Safar 762 AH with a gift from their sultan, a giraffe. The gift was a return for a gift from the sultan Abu al-Hasan. {cite:tarikh-ibn-khaldun-ibar}
 
-## Hari Kedutaan Besar
-Sultan duduk di depan pertemuan umum di Menara Emas, dan orang-orang berkumpul untuk melihat jerapah mengagumi penampilannya, dan para penyair melafalkan bait-bait pujian. Kedutaan menyambut Sultan dengan menaburkan debu di kepala mereka. {cite:tarikh-ibn-khaldun-ibar}
+## The day of the embassy
+The sultan sat for a public audience in the Golden Tower, and people crowded to see the giraffe in admiration of its form, and poets recited verses of praise. The embassy greeted the sultan by throwing dust on their heads. {cite:tarikh-ibn-khaldun-ibar}
 
-Mereka menganggap penundaan hadiah tersebut disebabkan oleh perjuangan raja-raja Mali untuk kekuasaan setelah kematian Mansa Suleiman. {cite:tarikh-ibn-khaldun-ibar}
+They excused the delay in the gift by the struggles of the kings of Mali for power after the death of Mansa Sulayman. {cite:tarikh-ibn-khaldun-ibar}

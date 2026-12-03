@@ -2,38 +2,34 @@
 id: work/mirat-al-mafatih
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/mirat-al-mafatih.md}
+translators: []
 ---
 
-## Ringkasan
-"Pertimbangan Penjelasan Utama Mishkat Al-Masabih" adalah penjelasan rinci dari buku "Mishkat Al-Masabih," yang ditulis oleh Sheikh Ubayd Allah Muhammad Abdul Salam Al-Mubarakfuri, yang membahas setiap hadis dengan rantai narasi, teks, bahasa, makna, dan yurisprudensi. {cite:mirat-al-mafatih-qabas-v10 p.1}
+## Summary
+Mir'at al-Mafatih, a commentary on the Mishkat al-Masabih, was written by Ubayd Allah Muhammad Abd al-Salam al-Mubarakfuri. It takes each hadith in turn, with its isnad and matn, and explains its language, meanings and jurisprudence. {cite:mirat-al-mafatih-qabas-v10 p.1}
 
-## Struktur dan Metodologi
-Setiap bab dimulai dengan judul bernomor, kemudian menyajikan penyajian linguistik dari kata-kata yang terkandung di dalamnya, dan kemudian membahas hadits dan keputusannya. Editor telah mengutip banyak pernyataan dari ahli bahasa dan komentator, menyebutkan pada bab pagi dan malam kata-kata Al-Raghib Al-Isfahani dan penulis Al-Qamus, kemudian menggabungkannya dan memberinya kebaikan, kemudian mengutip dari Al-Nawawi dalam Adhkar dan menyajikan ayat-ayat yang disebutkan dalam peringatan pada pagi dan sore tanpa menyebutkannya secara eksplisit di sini. {cite:mirat-al-mafatih-qabas-v10 p.6}
+## Structure and method
+Each chapter opens with its numbered heading and then gives the commentary on the words used in it, followed by the discussion of the hadith and its rulings. The editor draws on lexicographers and earlier commentators. In the chapter on the morning and evening, for instance, he sets out what al-Raghib al-Isfahani and the Qamus say about the words for morning and evening, compares them, and gives his preference. He then quotes al-Nawawi in al-Adhkar and sets out the Qur'anic passages on remembrance at morning and evening without reproducing their text here. {cite:mirat-al-mafatih-qabas-v10 p.6}
 
-Pada jilid kesepuluh, kelanjutan Kitab Permohonan, kemudian Kitab Manasik, dan penomoran hadits dalam edisi ini dimulai dari tahun 2404 dan berakhir pada tahun 2584. {cite:mirat-al-mafatih-qabas-v10 p.1}
+This volume, the tenth, continues the Book of Supplications and then covers the Book of Rites. Its hadith numbers, as the edition gives them, run from 2404 to 2584. {cite:mirat-al-mafatih-qabas-v10 p.1}
 
-## Topik dalam folder ini
-- **Bab tentang apa yang dikatakan di pagi, malam, dan tidur:** Ini adalah bab keenam dalam kelanjutan doa. Peneliti menyajikan makna pagi dan sore: Ia menetapkan bahwa malam adalah dari matahari terbenam, mengutip narasi yang disampaikan dari Ibn Abbas dalam interpretasinya atas kata-kata lima doa. {cite:mirat-al-mafatih-qabas-v10 p.6}
-- **Kutipan dari komentar Hadis:** Editor mengutip sumber-sumber hadis, seperti Al-Bukhari dalam Al-Da'wat, Abu Dawood dalam Al-Adab, dan Al-Tirmidhi, dengan menempatkan angka mereka dalam tanda kurung pada setiap hadis. {cite:mirat-al-mafatih-qabas-v10 p.10}
-- **Penjelasan Kata-kata:** Dalam hadits yang mencakup doa saat tidur, penulis menjelaskan istilah pemenuhan, pengekangan, dan pengiriman serta apa yang diperlukan untuk menghafal. {cite:mirat-al-mafatih-qabas-v10 p.15}
+## Topics in this volume
+- **Chapter 6, what is said at morning, evening and bedtime:** the editor explains that evening begins at sunset, and cites the report from Ibn Abbas that explains the words for the five prayers. {cite:mirat-al-mafatih-qabas-v10 p.6}
+- **Cross-references to the sources:** the editor gives the numbers of parallel reports in al-Bukhari, Abu Dawud and al-Tirmidhi beside each hadith. {cite:mirat-al-mafatih-qabas-v10 p.10}
+- **Explanation of words:** in the hadith about the prayer at sleep, the commentary explains the words for taking the soul, mercy, and the request for protection. {cite:mirat-al-mafatih-qabas-v10 p.15}
 
-## Edisi Disetujui
-Edisi pertama Dar Al-Qabas untuk Penerbitan dan Distribusi di Riyadh pada tahun 1438 H (2017 M), dalam empat belas jilid menurut katalog Perpustakaan Nasional. Jilid kesepuluh telah diverifikasi dan haditsnya diedit oleh Muhammad Suleiman Amin. {cite:mirat-al-mafatih-qabas-v10 p.3}
+## The edition used
+First edition, Riyadh: Dar al-Qabas for Publishing and Distribution, 1438 AH (2017 CE). The cataloguing record gives fourteen volumes. Muhammad Sulayman Amin edited this volume and carried out the takhrij of its hadiths. {cite:mirat-al-mafatih-qabas-v10 p.3}
 
-## Bagian Sembilan dalam edisi lain
+## Volume 9 in another printing
 
-Juga terdapat bagian kesembilan dari edisi awal buku ini, tanpa halaman judul, dimulai dari buku 'Al-Manasik' dengan bab tentang kisah Ziarah Perpisahan dan penjelasan hadits panjang Jabir (No. 2579). {cite:mirat-al-mafatih-v9-jabir p.1} Metodologi komentator sangat jelas: ia menjelaskan kata-kata biografi secara linguistik, lalu mengutip pernyataan Al-Nawawi, Iyad, Al-Dhahabi, Ibn Kathir, dan Al-Abi mengenai nilai hadits, kemudian menjelaskan kalimat hadits demi kata-kata, membandingkan istilah "Mishkat" dengan kata-kata "Al-Masabih" dan "Sahih Muslim," serta menunjukkan apa yang ditambahkan oleh riwayat Ahmad, Al-Nasa'i, Ibn Al-Jarud, dan Al-Bayhaqi, serta mengutip kata-kata Qari, Al-Sindi, dan Al-Albani. {cite:mirat-al-mafatih-v9-jabir p.1} {cite:mirat-al-mafatih-v9-jabir p.2} {cite:mirat-al-mafatih-v9-jabir p.3} lihat [[event/farewell-pilgrimage|Alasan Perpisahan]].
+The museum's archive also holds volume 9 of an older printing of the book, without a title page, opening the Book of the Rites of Pilgrimage with the chapter on the Farewell Pilgrimage and the commentary on Jabir's long hadith (no. 2579). {cite:mirat-al-mafatih-v9-jabir p.1} It shows the commentator's method: he explains the chapter heading linguistically, quotes al-Nawawi, Iyad, al-Dhahabi, Ibn Kathir and al-Ubbi on the hadith's worth, then explains it phrase by phrase, comparing the Mishkat's wording with that of al-Masabih and Sahih Muslim, noting additions in the transmissions of Ahmad, al-Nasa'i, Ibn al-Jarud and al-Bayhaqi, and quoting al-Qari, al-Sindi and al-Albani. {cite:mirat-al-mafatih-v9-jabir p.1} {cite:mirat-al-mafatih-v9-jabir p.2} {cite:mirat-al-mafatih-v9-jabir p.3} See [[event/farewell-pilgrimage|the Farewell Pilgrimage]].
 
-## Untuk pengunjung muda
-'Ma'rat al-Mafatih' adalah sebuah buku besar yang menjelaskan hadis Mishkat al-Masabih dalam hadits dan hadis (dengan cara yang sama), menjelaskan kata tersebut, memperjelas maknanya, dan menyebutkan firisprudensi. Volume ini berisi penjelasan tentang kenangan di pagi dan sore serta saat tidur, serta aturan Haji dan ritual.
+## For young visitors
+Mir'at al-Mafatih is a long book that explains the hadiths of the Mishkat al-Masabih one by one. It explains the words, the meaning and the rulings. This volume explains the remembrances for morning, evening and sleep, and the rules of the pilgrimage.
 
-## Catatan untuk Peneliti
-- Kitab ini merupakan penjelasan berdasarkan teks Mishkat al-Masabih, dan hadits-hadits tersebut dikutip dengan nomor Mishkat yang dinomori dalam edisi, yang bukan nomor Sahih atau Sunan dalam kitab asli.
-- Pernyataan editor mengenai autentikasi hadits dan referensi ke sumber dikaitkan dengan dia, bukan penulisnya.
-- Volume ini berisi banyak ayat yang menjelaskan peringatan tersebut, dan teks Al-Qur'an dalam artikel ini tidak ditulis, sehingga layak merujuk pada edisinya.
-
-## Doa
-- [[work/mirqat-al-mafatih|Pemegang kunci]] Komentar lain tentang Mishkat, dan keduanya dapat dibandingkan di tempat-tempat yang saling berpotongan.
-
+## Research notes
+- The text is a commentary on the Mishkat, and the hadiths are cited by the Mishkat's numbering as the edition prints it. Those numbers are not the numbers of the original collections.
+- Takhrij and cross-references are the editor's and should be attributed to him, not to the author.
+- The commentary quotes many Qur'anic verses on remembrance. This article does not reproduce them; check the edition.
+- Compare with [[work/mirqat-al-mafatih|Mirqat al-Mafatih]], another commentary on the Mishkat, in the places where they overlap.

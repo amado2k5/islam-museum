@@ -2,17 +2,16 @@
 id: person/jasas-ibn-murra
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jasas-ibn-murra.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Jasas bin Marra bin Dhuhl bin Shayban al-Bakri, pembunuh Kulayb bin Rab'ah. {cite:kamil-ibn-al-athir p.391-392}
+Jasas ibn Murra ibn Dhuhl ibn Shaybān al-Bakri, the killer of Kulayb ibn Rabi'a. {cite:kamil-ibn-al-athir p.391-392}
 
-## Kill clip
-Ibn al-Athir menceritakan bahwa Kulayb menembak ambing unta betina milik tetangga bibi dari pihak ibu Jassas [[person/al-basus-bint-munqidh|Albasos]], yang berteriak, "Oh, penghinaanku!" Jasas mengerti bahwa Kleeb membawa kematian ke dadanya, jadi dia melihat celah di Kleb sampai dia menemukannya dan menusuknya. {cite:kamil-ibn-al-athir p.391-392}
+## The killing of Kulayb
+Ibn al-Athir relates that Kulayb shot the udder of a she-camel belonging to a neighbour of Jasas's maternal aunt [[person/al-basus-bint-munqidh|al-Basus]], who cried out "Oh, my humiliation!" Jasas understood that Kulayb had brought death upon his own chest, so he watched for an opening in Kulayb until he came upon him and stabbed him. {cite:kamil-ibn-al-athir p.391-392}
 
-Ketika dia menegurnya, dia pernah mengatakan kepada ayahnya bahwa itu adalah luka tikaman di mana anak-anak Wael akan berkumpul besok untuk menari. {cite:kamil-ibn-al-athir p.391-392}
+When he was reproached, he once said to his father that it was a stab for which the Banu Wa'il would gather to dance tomorrow. {cite:kamil-ibn-al-athir p.391-392}
 
-## Perang Bassos
-Perang Basus pecah antara Bakr dan Taghlib karena pembunuhan Bakr dan berlangsung selama empat puluh tahun. Dialah yang satu [[group/bakr-ibn-wail|Bakr bin Wael]]. {cite:kamil-ibn-al-athir p.391-392}
+## The war of al-Basus
+The war of al-Basus between Bakr and Taghlib blazed up over his killing and lasted forty years. He is from [[group/bakr-ibn-wail|Bakr ibn Wa'il]]. {cite:kamil-ibn-al-athir p.391-392}

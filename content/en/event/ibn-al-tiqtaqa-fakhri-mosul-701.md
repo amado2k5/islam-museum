@@ -2,11 +2,10 @@
 id: event/ibn-al-tiqtaqa-fakhri-mosul-701
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-al-tiqtaqa-fakhri-mosul-701.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Antara Jumada al-Thani dan Shawwal 701 (Februari hingga awal Juni 1302), selama tinggal di Mosul dalam perjalanan ke Tabriz, Ibn al-Taqtaq menulis sejarah kehormatan Fakhr al-Din Isa ibn Ibrahim dari Mosul {cite:encyclopaedia-of-islam-2 vol. 3 p. 988}.
+## Summary
+Between Jumada II and Shawwal 701 (February to early June 1302), during a stay in Mosul on the way to Tabriz, Ibn al-Tiqtaqa wrote his history al-Fakhri for Fakhr al-Din Isa ibn Ibrahim of Mosul {cite:encyclopaedia-of-islam-2 vol. 3 p. 988}.
 
-## Format buku
-Karya ini terdiri dari sebuah buku singkat tentang Fürstenspiegel yang diikuti oleh biografi khalifah hingga akhir masa kematian, masing-masing diikuti oleh biografi para menteri khalifah tersebut; kisah-kisah yang dipilih dengan cermat dan pendekatan kontemplatif membuatnya langka, menyenangkan, dan berguna dalam historiografi ilmiah pada Abad Pertengahan {cite:encyclopaedia-of-islam-2 vol. 3 p. 988}.
+## Shape of the book
+The work consists of a brief Furstenspiegel followed by biographies of the caliphs down to al-Musta'sim, each followed by the biographies of that caliph's viziers; its skilfully chosen anecdotes and reflective approach make it enjoyable and instructive to a degree uncommon in medieval scholarly historiography {cite:encyclopaedia-of-islam-2 vol. 3 p. 988}.

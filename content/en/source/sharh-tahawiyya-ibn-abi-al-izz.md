@@ -2,12 +2,10 @@
 id: source/sharh-tahawiyya-ibn-abi-al-izz
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/sharh-tahawiyya-ibn-abi-al-izz.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Penjelasan tentang Al-Tahawiyya dalam Ajaran Salafi" — Ibn Abi Al-Izz Al-Hanafi, Dar Al-Hadith, Kairo (1421 H, 2000 M). Sumber utama — Buku — dalam bahasa Arab. Komentar Ibn Abi Al-Izz Al-Hanafi (731 hingga 792 H) atas Kredo Al-Tahawiyyah dalam edisi Dar Al-Hadith di Kairo tahun 1421 H (2000 M), di mana ia menyampaikan dan membahas pendapat masyarakat tentang setiap isu.
+## Overview
+Sharh al-Tahawiyya fi al-Aqida al-Salafiyya by Ibn Abi al-Izz al-Hanafi (731 to 792 AH), Dar al-Hadith, Cairo (1421 AH / 2000 CE). Primary source, book, in Arabic. Ibn Abi al-Izz al-Hanafi's commentary (731–792 AH) on al-Tahawi's creed, in the Dar al-Hadith edition, Cairo, 1421 AH (2000 CE). In it he reports the views of the people on each question and discusses them.
 
 ## Reliance on it
-Sumber ini dikutip dalam 14 catatan museum.
+This source is cited in 14 museum records.

@@ -2,13 +2,12 @@
 id: person/taimiyyah-zubair
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/taimiyyah-zubair.md}
+translators: []
 ---
-# Taymiyyah Zubair
+# Taimiyyah Zubair
 
-## Ringkasan
-Taymiyyah Zubair adalah pengajar studi Al-Quran dan Hadis di Institut Al-Huda. Dia adalah putri dari Dr. Idris Zubair dan Dr. Farhat Hashimi, pendiri Al-Huda International, dan kuliah rekamannya disiarkan di Al-Muslim Central dalam lebih dari empat ribu episode. {cite:listennotes-taimiyyah-zubair}
+## Summary
+Taimiyyah Zubair is a teacher of Qur'an and Hadith studies at the AlHuda Institute. She is the daughter of Dr Idrees Zubair and Dr Farhat Hashmi, the founders of Al Huda International, and her recorded lectures are carried by Muslim Central in a feed of more than four thousand episodes. {cite:listennotes-taimiyyah-zubair}
 
-## Pelatihan dan Pendidikan
-Ia menyelesaikan studi pertamanya tentang terjemahan dan interpretasi Al-Qur'an pada masa remaja pertengahan, di bawah bimbingan orang tuanya, kemudian secara resmi mempelajari tata bahasa Arab, hukum, sejarah, dan tafsir, kembali di bawah pengawasan orang tuanya. Katalog kuliahnya sebagian diatur berdasarkan teks Al-Qur'an, bersama dengan seri tematik. {cite:podcastapp-taimiyyah-zubair} Dia adalah ibu dari dua anak. {cite:listennotes-taimiyyah-zubair}
+## Formation and teaching
+She completed her first study of the translation and tafseer of the Qur'an in her mid teens, under the supervision of her parents, and then formally studied Arabic grammar, fiqh, history and tafseer, again under her parents. Her lecture catalogue is organised around the text of the Qur'an, part by part, together with topical series. {cite:podcastapp-taimiyyah-zubair} She is the mother of two children. {cite:listennotes-taimiyyah-zubair}

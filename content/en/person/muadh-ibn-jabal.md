@@ -2,53 +2,49 @@
 id: person/muadh-ibn-jabal
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muadh-ibn-jabal.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ikhtisar
-Muadh ibn Jabal adalah seorang pemuda Medina yang bersumpah setia kepada Nabi di Aqabah—dan secara tradisional dianggap paling berpengetahuan di bangsa tentang apa yang sah dan melanggar hukum.
+## Brief
+Mu'adh ibn Jabal was a young man of Medina who pledged allegiance to the Prophet at Aqaba, and became the man whom tradition counts the most knowledgeable of the community in what is lawful and unlawful.
 
 ## Life
-anak laki-laki dari [[group/khazraj|Khazraj]], Islam dalam [[event/pledges-of-aqaba|Ikrar Kedua Aqaba]] Pada tahun 621 M, usianya sekitar delapan belas tahun {cite:ibn-sad-tabaqat-bewley}. Saksi [[event/battle-of-badr|Badra]] dan tahun-tahun berikutnya di kota tersebut.
+A youth of the [[group/khazraj|Khazraj]], Mu'adh embraced Islam at the [[event/pledges-of-aqaba|second Pledge of Aqaba]] in 621 CE, at about eighteen years of age {cite:ibn-sad-tabaqat-bewley}. He witnessed [[event/battle-of-badr|Badr]] and the other battles of the Medinan years.
 
-Dan sebelum akhir, Nabi mengirimnya ke Yaman — mengajar Islam, mengumpulkan sedekah, dan menghabiskan uang di antara rakyat. {cite:ibn-ishaq-guillaume}. Narasi itu mempertahankan perpisahan mereka: Dia bertanya apa keputusannya. Dia berkata, "Demi Kitab Allah; jika saya tidak menemukannya, maka dengan Sunnah Rasul-Nya; jika saya tidak menemukannya, saya akan berusaha mendapatkan pendapat saya." — Frasa yang masih diceritakan oleh sekolah hukum {cite:ibn-sad-tabaqat-bewley}.
+Near the end of the Prophet's life, the Prophet sent him to Yemen to teach Islam, collect the alms and judge between people {cite:ibn-ishaq-guillaume}. The account preserves their farewell exchange. The Prophet asked him by what he would judge. He answered: "By the Book of God; if I do not find it there, by the Sunna of His Messenger; and if I do not find it there, I will exert my own reasoning." It is a formula that the schools of law still recite {cite:ibn-sad-tabaqat-bewley}.
 
-Ia kembali ke Madinah dan kemudian pergi bersama pasukan ke Levant, di mana ia meninggal pada tahun 639 M akibat wabah Amwas. {cite:ibn-sad-tabaqat-bewley}.
+He was brought back to Medina, then went out with the armies to Syria, and died there in 639 CE in the plague of Amwas {cite:ibn-sad-tabaqat-bewley}.
 
-## Dampak
-Tanggapannya kepada Nabi — sebuah kitab Sunnah dan ijtihad — menjadi struktur utama dalam fiqhologi Islam: temukan bab "sumber keputusan" di setiap teks.
+## Legacy
+His answer to the Prophet, which set out the Book, then the Sunna, then independent reasoning, became the skeleton of Islamic jurisprudence. It is the ancestor of the chapter on the sources of rulings that appears in every textbook.
 
-## Untuk pengunjung muda
-Nabi Mu'adh dikirim untuk mengajar seluruh negeri saat masih muda — dan jawabannya tentang cara menilai telah menjadi aturan yang dipelajari oleh umat Muslim hingga hari ini.
+## For young visitors
+The Prophet sent Mu'adh, while he was still young, to teach a whole country. His answer about how to judge became a rule Muslims still study.
 
-## Dalam biografi Ibn Hisham
-Dia menyebutnya [[work/letter-to-the-kings-of-himyar|Kitab Nabi untuk Raja-raja Himyar]] sebagai pemimpin kepada utusannya kepada mereka: "Dan pemimpin mereka Mu'adh ibn Jabal, agar mereka tidak berpaling kecuali dengan sukarela." {cite:ibn-hisham-saqqa 4/236} Ibn Ishaq menceritakan dari Abdullah ibn Abi Bakr nasihat Nabi kepadanya ketika ia diutus: Permudahlah dan tidak sulitkan, berikan kabar bahagia dan jangan tinggalkan. Jawaban dari Umat Kitab ketika ditanya tentang kunci Surga adalah: lihat [[event/mission-of-muadh-to-yemen|Muadh dikirim ke Yaman]]. {cite:ibn-hisham-saqqa 4/237}
+## In Ibn Hisham's Sira
+The Prophet's letter to the kings of Himyar names him as the commander of its envoys to them: "Their commander is Mu'adh ibn Jabal, and he shall not return except content" {cite:ibn-hisham-saqqa 4/236}. Ibn Ishaq relates, on the authority of Abdullah ibn Abi Bakr, the Prophet's instruction to him when he sent him: make things easy and do not make them hard; give good news and do not drive people away; and the answer to give the People of the Book when they ask about the key to Paradise. See [[event/mission-of-muadh-to-yemen|Mu'adh's mission to Yemen]] {cite:ibn-hisham-saqqa 4/237}.
 
 ## From Sheikh Omar Abdelkafy's lecture series Al Dinu Al Qayem
 
-Sang Sheikh menceritakan bahwa Nabi menggambarkan Muadh memiliki iman yang begitu kuat sehingga hatinya tidak pernah hilang. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:07:00}.
+Sheikh Omar Abdelkafy recounts that the Prophet described Mu'adh as filled with faith to the marrow of his heart {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:07:00}.
 
-Sheikh menyebutkan bahwa ketika Muadh ibn Jabal kembali dari Persia, ia membungkuk di hadapan Rasul Allah, dan Sheikh secara pribadi berkomentar bahwa seseorang hanya tunduk kepada Tuhan, dan ini adalah kebanggaan orang beriman {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 01:08:30}.
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan bahwa ia adalah seorang Ansari dari Khazraji, menggambarkannya sebagai pemimpin para ahli hukum, harta para ulama, dan yang paling berpengetahuan di negara tentang apa yang sah dan tidak sah. Ia menyaksikan Aqaba, Badr, dan semua pertempuran. Ia termasuk pendukung muda terbaik dalam hal kesabaran, kerendahan hati, dan kemurahan hati. Kartu ini juga menunjukkan bahwa beberapa hadis menyebutkan kebajikannya {cite:islamenc 108/10266}.
-
+He recounts that Mu'adh, on returning from Persia, bowed before the Prophet, and Sheikh Omar Abdelkafy holds, as his own opinion, that only God is to be bowed to, which is the dignity of the believer {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 01:08:30}.
 ## For Sprouts
-Mu'adh ibn Jabal adalah seorang pemuda dari Ansar yang memeluk Islam sejak muda dan mencintai Al-Qur'an hingga ia menjadi salah satu Sahabat yang paling berpengetahuan. Nabi mengirimnya sebagai guru ke Yaman, dan ia terlibat dalam penaklukan di Levant hingga ia meninggal muda karena wabah.
+Mu'adh ibn Jabal was a young man of the Ansar who accepted Islam early and loved the Qur'an until he became among the most learned Companions. The Prophet sent him as a teacher to Yemen, and he served in the conquests in Syria until he died young of the plague.
 
 ## For Explorers
-Mu'adh ibn Jabal ibn Amr al-Awsi al-Khazraji dari Ansar, memeluk Islam sejak usia muda selama Ikhkh Kedua Aqabah, dan menyaksikan Badr, Uhud, dan semua makam. Ia terkenal karena pengetahuannya tentang Al-Qur'an, baik yang sah maupun yang tidak sah, sehingga Nabi berkata bahwa ia adalah yang paling berpengetahuan di bangsanya tentang apa yang sah dan tidak sah, dan ia termasuk di antara para ahli kitab wahyu. Nabi mengirimnya sebagai guru dan hakim ke Yaman, dan selama penaklukan, ia menjadi salah satu komandan dan ulama tentara Levant. Ia meninggal dalam wabah Amwas pada tahun 18 H pada usia tiga puluh delapan tahun dan dimakamkan di Yordania.
+Mu'adh ibn Jabal ibn Amr al-Awsi al-Khazraji of the Ansar accepted Islam young at the second pledge of Aqaba and witnessed Badr, Uhud and every event. He was famed for his knowledge of the Qur'an and the lawful and unlawful — the Prophet said he was the most learned of his community in halal and haram — and he was among the scribes of revelation. The Prophet sent him to Yemen as teacher and judge; in the conquests he was among the leaders and scholars of the Syrian armies, and he died in the plague of Amwas in 18 AH, a young man of about thirty-eight, and was buried in Jordan.
 
 ## For Scholars
-Muadh ibn Jabal ibn Amr al-Awsi al-Khazraji adalah salah satu Ansar paling terkenal dalam ilmu pengetahuan. Ia memeluk Islam sebagai pemuda selama Ikhkh Aqabah Kedua dan termasuk saksi termudanya. Ia menyaksikan Badr, Uhud, dan semua saksi, serta termasuk di antara para ahli wahyu dan penyusun Al-Qur'an pada masa Nabi. Statusnya dalam ilmu pengetahuan menjadi terkenal: Nabi berkata ia mengajarkan bangsanya apa yang sah dan tidak sah, dan Nabi memerintahkannya untuk mengajar masyarakat Sana'a dan orang-orang di sekitarnya. Ia dikirim ke Yaman sebagai guru, hakim, dan kolektor, di mana ia belajar dan mengadili di emiratnya. Biografi terkenal menyebutkan misinya dan apa yang ia laporkan tentang doa malam. Selama penaklukan, ia termasuk di antara ulama dan pemimpin besar Levant. Ia meninggal dalam wabah Amwas pada tahun 18 H sekitar tiga puluh delapan H dan dimakamkan di sebuah lembah di Yordania. Buku-buku al-Tabaqat menyebutkan biografi, karya, dan kebajikan beliau secara rinci.
+Mu'adh ibn Jabal ibn Amr al-Awsi al-Khazraji is among the most learned of the Ansar: he accepted Islam young at the second pledge of Aqaba, among its youngest witnesses, and witnessed Badr, Uhud and every event; he was among the scribes of revelation and those who collected the Qur'an in the Prophet's era. His standing in knowledge is famous — the Prophet called him the most learned of his community in the lawful and unlawful — and the Prophet sent him to Sanaa and its neighbours to teach. He was sent to Yemen as teacher, judge and collector, and he taught, judged and collected in his charge; the sira books preserve the famous account of his dispatch and his reports on the night prayer. In the conquests he was among the senior scholars and leaders of Syria; he died in the plague of Amwas in 18 AH, about thirty-eight, and was buried in a Jordan valley — the biographical works give his life, reports and virtues in detail.
 
-## Dalam program "Our Families" oleh Abdulrahman Mansour
-Sebutan [[person/abd-al-rahman-mansour|Abd El, Rahman Mansour]] Mu'adha dua kali dalam programnya [[work/ahaleena|"Ahalina"]] Contoh ekspresi cinta secara eksplisit: Nabi mengatakan bahwa dia mencintainya, terbagi sesuai dengan itu. {cite:assabile-abd-al-rahman-mansour ahaleena/ep03 00:11:30} {cite:assabile-abd-al-rahman-mansour ahaleena/ep05 00:10:30} {cite:assabile-abd-al-rahman-mansour ahaleena/ep05 00:11:00} Dia mengatakan bahwa jika seseorang diberitahu oleh profesor universitas atau sheikh bahwa dia mencintainya, dia akan terbang pergi dengan sukacita, jadi bagaimana bisa? Dia menjadikan ini dasar bagi seorang ayah untuk menyatakan cintanya kepada putranya. {cite:assabile-abd-al-rahman-mansour ahaleena/ep03 00:12:00} {cite:assabile-abd-al-rahman-mansour ahaleena/ep05 00:11:00}
+## In Abd al-Rahman Mansour's programme 'Ahalina'
+[[person/abd-al-rahman-mansour|Abd al-Rahman Mansour]] mentions Mu'adh twice in his programme [[work/ahaleena|'Ahalina']] as an example of declaring love: the Prophet told him, swearing to it, that he loved him. {cite:assabile-abd-al-rahman-mansour ahaleena/ep03 00:11:30} {cite:assabile-abd-al-rahman-mansour ahaleena/ep05 00:10:30} {cite:assabile-abd-al-rahman-mansour ahaleena/ep05 00:11:00} If a university professor or a teacher told a man he loved him, he says, the man would fly with joy, so how much more this; he makes it the ground for a father declaring his love to his child. {cite:assabile-abd-al-rahman-mansour ahaleena/ep03 00:12:00} {cite:assabile-abd-al-rahman-mansour ahaleena/ep05 00:11:00}
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penjelasan Kitab Manfaat (Episode 7)
+## From Sheikh Omar Abdelkafy's Sharh Ketab Al-Fawaed lectures (episode 7)
 
-Sheikh menyebutkan bahwa Nabi berkata kepada Muadh, 'Demi Tuhan, aku mencintaimu,' lalu mengajarinya untuk mencari pengampunan, ingatan, dan ucapan syukur. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep07 00:30:30} ⁦(needs_source: صياغة التسجيل مضطربة)⁩
+The Sheikh says the Prophet told Mu'adh "by God, I love you", then taught him seeking forgiveness, remembrance and gratitude. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep7 00:30:30} ⁦(needs_source: the recording wording is partly garbled)⁩
 
-## Al-Suyuti menyebutkannya dalam Al-Jami'in dan di antara para narator surat-surat
+## Named by al-Suyuti among the collectors and the narrators of the ahruf
 
-Al-Suyuti mengutip Al-Bukhari bahwa Anas ibn Malik menghitung Muadh ibn Jabal sebagai salah satu dari empat Ansar yang menyusun Al-Qur'an pada masa Nabi, bersama Ubayy ibn Ka'b, Zayd ibn Thabit, dan Abu Zayd. Ia kemudian menyampaikan pandangan Al-Mazari bahwa count ini tidak memberikan pencatatan yang sebenarnya. {cite:itqan-suyuti-calcutta-1852 p. 167} Al-Suyuti dianggap sebagai Mu'adh di antara dua puluh satu sahabat yang menceritakan hadis: "Al-Qur'an diwahyukan dalam tujuh huruf." {cite:itqan-suyuti-calcutta-1852 p. 106}
+Al-Suyuti, citing al-Bukhari, reports that Anas ibn Malik counted Mu'adh ibn Jabal among the four Ansar who had collected the Qur'an in the Prophet's lifetime, with Ubayy ibn Ka'b, Zayd ibn Thabit and Abu Zayd, and then sets out al-Mazari's point that this count does not prove that nobody else had done so. {cite:itqan-suyuti-calcutta-1852 p. 167} He also counts Mu'adh among the twenty-one Companions who narrated the hadith that the Qur'an was sent down in seven ahruf. {cite:itqan-suyuti-calcutta-1852 p. 106}

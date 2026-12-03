@@ -2,14 +2,13 @@
 id: person/ibrahim-al-dasuqi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-al-dasuqi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Ibrahim al-Dasqi al-Hashimi al-Shafi'i al-Qurashi, sheikh tarekat Burhama, dan dalam lingkaran kaumnya, penulis *Al-Mahdara al-Qudsiya*. Ia meninggal pada tahun 676 H. {cite:shadharat-dhahab p.359}
+Ibrahim al-Dasuqi al-Hashimi al-Shafi'i al-Qurashi, shaykh of the Burhamiyya order, and in his people's circle the author of *al-Muhadarat al-Qudsiyya*. He died in 676 AH. {cite:shadharat-dhahab p.359}
 
-## Apa yang dilaporkan tentang dirinya
-Ibn al-Imad mengatakan dalam *Shadharat al-Dhahab* bahwa kepemimpinan berbicara atas pikiran orang datang kepadanya. Ia menyebutkan keajaiban yang diceritakan darinya sebagai seorang tetua: bahwa ia berbicara semua bahasa, menguasai bahasa binatang dan burung, dan berpuasa saat masih di buaian. {cite:shadharat-dhahab p.359}
+## What is reported of him
+Ibn al-Imad in *Shadharat al-Dhahab* says that the leadership of speech on the thoughts of people came to him. He mentions the wonders reported of him as a shaykh: that he spoke all languages, knew the languages of beasts and birds, and that he fasted while still in the cradle. {cite:shadharat-dhahab p.359}
 
-Laporan-laporan ini disajikan dengan frasa "disebutkan tentang," dan verifikasi memerlukan sumber tambahan.
+These reports are given with "it was mentioned of him", and checking them needs an additional source.

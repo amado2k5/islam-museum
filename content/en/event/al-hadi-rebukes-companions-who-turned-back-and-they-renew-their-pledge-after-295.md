@@ -1,13 +1,12 @@
 ---
-id: event/al-hadi-rebukes-companions-who-turned-back-and-they-renew-their-pledge-after-295
+id: "event/al-hadi-rebukes-companions-who-turned-back-and-they-renew-their-pledge-after-295"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-rebukes-companions-who-turned-back-and-they-renew-their-pledge-after-295.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Setelah kematian Yusuf, Al-Hadi menegur para sahabat yang melarikan diri, yang meminta maaf, memperbarui janji mereka, dan dengan lantang menyatakan penyesalan mereka.
+After Yusuf's killing, al-Hadi rebukes the companions who fled, and they apologise, renew the pledge and make their repentance sound.
 
 ## Detail
-Ketika ia membawa jenazah Yusuf, Al-Hadi keluar meskipun sakit, dan melihat para sahabatnya melarikan diri. Dan ia menegur mereka. Ia berkata ia pergi dari mereka selama satu jam dan menemukan musuh di dalam, dan mereka tidak kembali untuk saudara mereka yang terluka di antara mereka, dan ini adalah akibat niat korup, kelelahan tersembunyi akibat perang suci, dan kepastian yang lemah. Mereka mengatakan kesalahan dilakukan terhadap mereka karena apa yang telah mereka lakukan, dan teguran serta argumennya terhadap mereka terus berlanjut hingga mereka memperbarui perjanjian dan menunjukkan pertobatan yang teguh. Kemudian Al-Hadi berkata bahwa orang-orang kembali hanya karena ada ketidaktaatan di antara mereka, dan ia mulai menceritakan kisah yang diceritakan Al-Qur'an tentang umat Musa dan Balam anak Ba'ura. Catatan tidak mengutip kisah itu. Kalimat yang dicetak berakhir di bagian bawah halaman dan berlanjut di halaman 385.
+When Yusuf's body was brought in, al-Hadi came out although he was sick and saw his companions in flight. He rebuked them. He said that he had been away from them for one hour and the enemy found an entry, and that they had not turned back for their wounded brother who was hit among them, and that this was the fruit of corrupt intentions, a hidden weariness of holy war and weak certainty. They said that the fault had fallen on them for what they did, and that his rebuke and his arguments against them went on until they renewed the pledge and made their repentance sound. Al-Hadi then said that people turn back only because of some disobedience among them, and began to tell them the story the Qur'an tells of the people of Moses and of Bal'am ibn Ba'ura. The record does not quote that story. The printed sentence breaks off at the foot of the page and continues on page 385.

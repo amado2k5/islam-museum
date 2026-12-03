@@ -2,17 +2,16 @@
 id: event/al-falalij-and-tustar-jaban
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-falalij-and-tustar-jaban.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhouri menceritakan bahwa Khalid datang ke Al-Falaj dalam perjalanan pulang dari Benqia, lalu mengirim pasukan ke sebuah gunung di [[place/tustar|Tostar]], dan Jaban melarikan diri darinya. {cite:futuh-buldan-maarif-1407 p. 343-344}
+al-Baladhuri reports that Khalid came to al-Falalij on his way back from Banaqiya, and then sent an army to Jaban at [[place/tustar|Tustar]], and Jaban fled from it. {cite:futuh-buldan-maarif-1407 p. 343-344}
 
-## The Fleege
-Khalid tiba di Al-Fallaj dalam perjalanan pulang dari Banqiyah. Ada sekelompok orang Persia, tetapi mereka bubar, dan ia tidak menghadapi perlawanan. Kemudian ia kembali ke Al-Hirah. {cite:futuh-buldan-maarif-1407 p. 343-344}
+## Al-Falalij
+Khalid came to al-Falalij on his way back from Banaqiya. A gathering of Persians had been there, but they dispersed, and he met no resistance. He then returned to al-Hira. {cite:futuh-buldan-maarif-1407 p. 343-344}
 
-## Jepang di Tostar
-Kabar sampai ke Khaled bahwa [[person/jaban|Jepang]] Dia berada di Tostar dengan tuan rumah yang hebat. Dikirim [[person/al-muthanna-ibn-haritha|Al-Muthanna bin Harthi]] Al-Shaibani dan [[person/hanzala-al-katib|Hanzala bin Al-Rabi']] Al-Asadi berasal dari Banu Tamim, yang disebut Hanzala Al-Katib. Ketika mereka sampai di rumahnya, ia melarikan diri. {cite:futuh-buldan-maarif-1407 p. 343-344}
+## Jaban at Tustar
+News reached Khalid that [[person/jaban|Jaban]] was at Tustar with a great host. He sent [[person/al-muthanna-ibn-haritha|al-Muthanna ibn Haritha]] al-Shaybani and [[person/hanzala-al-katib|Hanzala ibn al-Rabi']] al-Asadi of Banu Tamim, who is called Hanzala the Scribe. When they reached him, he fled. {cite:futuh-buldan-maarif-1407 p. 343-344}
 
 ## Notes
-Data menempatkan peristiwa ini dalam perjalanan Khalid, sekitar tahun 12 H. Tanggalnya diturunkan dan memerlukan sumber tambahan.
+The data places the event in Khalid's march, around 12 AH. The date is derived and needs an additional source.

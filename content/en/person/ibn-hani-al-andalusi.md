@@ -2,11 +2,11 @@
 id: person/ibn-hani-al-andalusi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-hani-al-andalusi.md}
+translators:
+  - ai:swe-2
 ---
-## Ringkasan
-Abu al-Qasim Muhammad ibn Hani al-Azdi al-Andalusi, penyair terkenal; lahir dan besar di Sevilla, ia menghafal puisi dan legenda Arab serta terhubung dengan penguasa Sevilla; raja menuduhnya dengan doktrin filsuf dan menyarankan agar ia bersembunyi—jadi ia pergi ke Maghreb, bertemu dengan esensi pemimpin, memujinya, lalu pergi ke Jaafar dan Yahya, putra-putra Ali, di M'sila. {cite:wafayat-ayan}
+## Summary
+Abu'l-Qasim Muhammad ibn Hani' al-Azdi al-Andalusi, the famous poet; born and raised in Seville, memorising the verse and lore of the Arabs and attached to Seville's ruler; accused of the philosophers' creed, the king advised him to disappear — he left for the Maghreb, met Jawhar the Commander and praised him, then travelled on to Ja'far and Yahya, the sons of 'Ali, at al-Masila. {cite:wafayat-ayan}
 
-## Di istana kambing
-Kabar tentangnya sampai kepada Al-Mu'izz ibn Al-Mansur Al-Ubaidi, yang memanggilnya dan memberinya keistimewaan; ia menemaninya ke Mesir, lalu kembali ke keluarganya, singgah di Cyrenaica, dan dibunuh di sana. Pujiannya untuk Al-Mu'izz sangat melimpah dan indah. {cite:wafayat-ayan}
+## At al-Mu'izz's court
+Word of him reached al-Mu'izz ibn al-Mansur al-'Ubaydi, who summoned and favoured him; he escorted him toward Egypt, then turned back for his family, stopped at Barqa, and was killed there; his panegyrics on al-Mu'izz are many and fine. {cite:wafayat-ayan}

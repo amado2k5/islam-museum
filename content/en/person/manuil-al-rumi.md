@@ -2,14 +2,13 @@
 id: person/manuil-al-rumi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/manuil-al-rumi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Manuel si Romawi, seorang kasim yang dikirim oleh Konstantinus putra Heraclius dengan tiga ratus kapal yang dimuat pesawat tempur. Ia masuk [[place/alexandria|Alexandria]] Pada tahun 25 H, dan dikatakan bahwa 23 H, mereka yang berada di sana dari garnisun Islam dibunuh, kecuali mereka yang melarikan diri. {cite:futuh-buldan-maarif-1407 p.310}
+Manuel the Roman, a eunuch whom Constantine ibn Heraclius sent in three hundred ships loaded with fighters. He entered [[place/alexandria|Alexandria]] in 25 AH, and it is said 23 AH, and killed those among the Muslim garrison who were there, except those who escaped by flight. {cite:futuh-buldan-maarif-1407 p.310}
 
-## Jawaban Amr
-[[person/amr-ibn-al-as|Amr ibn al-As]] Ia berbaris melawannya dengan lima belas ribu orang dan mengalahkan mereka hingga Alexandria. Mereka berlindung di sana dan memasang katapel, dan Amr memasang mesin pengepungan hingga ia merebut temboknya. Kemudian ia masuk dengan pedang dan membunuh Manuel. {cite:futuh-buldan-maarif-1407 p.310}
+## Amr's answer
+[[person/amr-ibn-al-as|Amr ibn al-As]] marched against him with fifteen thousand men and defeated them as far as Alexandria. They took refuge in it and set up catapults, and Amr set up siege engines until he took its walls. He then entered it by the sword and killed Manuel. {cite:futuh-buldan-maarif-1407 p.310}
 
-lihat [[event/roman-recapture-of-alexandria|Restorasi Romawi di Alexandria]].
+See [[event/roman-recapture-of-alexandria|the Roman recapture of Alexandria]].

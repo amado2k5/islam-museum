@@ -2,14 +2,13 @@
 id: person/ibn-mishad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-mishad.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Seorang sheikh dari masyarakat Denver, dikenal di antara mereka karena kerendahan hati, mistisisme, dan asketisme. {cite:muruj-al-dhahab p.726}
+A shaykh from the people of Dinawar, known among them for his modesty, Sufism and asceticism. {cite:muruj-al-dhahab p.726}
 
-## Insiden
-Al-Mas'udi menceritakan bahwa ia pergi kepada Ibn Allan al-Qazwini sambil memegang salinan Al-Qur'an yang terbuka di tangannya dan berkata: "Bersembunyilah dari Allah dan angkat pedang dari umat Muslim ini, karena mereka tidak berbuat dosa." Ibn al-'Alan memerintahkan agar salinan itu diambil dari tangannya dan memukul wajahnya dengan salinan itu, lalu memerintahkan agar salinan itu disembelih. {cite:muruj-al-dhahab p.726}
+## The incident
+Al-Mas'udi relates that he went out to Ibn Allan al-Qazwini with an open copy of the Qur'an in his hand, and said: "Fear God, and lift the sword from these Muslims, for they have committed no sin." Ibn Allan ordered that the copy be taken from his hand and struck across his face with it, and then ordered him slaughtered. {cite:muruj-al-dhahab p.726}
 
-Tanggal kejadian, nama lengkapnya, dan tahun kematian memerlukan sumber tambahan.
+The date of the incident, his full name and the year of his death need an additional source.

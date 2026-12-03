@@ -2,12 +2,10 @@
 id: source/subul-huda-salihi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/subul-huda-salihi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Jalan Panduan dan Panduan dalam Biografi Ibadah Terbaik" — Al-Salihi Al-Shami, al-Salihi al-Shami. Sumber utama — Buku — dalam bahasa Arab. Jalan Panduan dan Panduan dalam Biografi Terbaik Ibadah oleh Muhammad ibn Yusuf Al-Salihi Al-Shami (wafat 942 H), disunting oleh Adel Ahmad Abdul Mawjood dan Ali Muhammad Mu'awwad, Jilid Satu.
+## Overview
+Subul al-Huda wa al-Rashad fi Sirat Khayr al-Ibad by al-Salihi al-Shami, Muhammad ibn Yusuf al-Salihi al-Shami (d. 942 AH), edited by Adil Ahmad Abd al-Mawjud and Ali Muhammad Mu'awwad, volume one. Primary source, book, in Arabic.
 
 ## Reliance on it
-Sumber ini dikutip dalam 2 catatan museum.
+This source is cited in 2 museum records.

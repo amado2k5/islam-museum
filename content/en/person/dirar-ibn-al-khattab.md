@@ -2,23 +2,23 @@
 id: person/dirar-ibn-al-khattab
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dirar-ibn-al-khattab.md}
+translators:
+- "Devin (SWE-2 Medium)"
 ---
 
-## Ringkasan
-Dhirar ibn al-Khattab ibn Mizdas ibn Kathir ibn Amr ibn Shayban ibn Muharib ibn Fihr, al-Fihri al-Qurashi, seorang ksatria dan penyair yang disebutkan oleh Ibn Hibban di antara mereka yang memiliki teman {cite:ibn-hajar-isaba p.712}.
+## Summary
+Dirar ibn al-Khattab ibn Mizdas ibn Kathir ibn Amr ibn Shayban ibn Muharib ibn Fihr, al-Fihri al-Qurashi, a horseman and poet whom Ibn Hibban counted among those with companionship {cite:ibn-hajar-isaba p.712}.
 
-## Persentase dan Status
-Ibn Hibban berkata: Ia memiliki teman, seorang ksatria dan penyair, dan ayahnya adalah kepala Banu Fihr pada masanya, menurut Al-Zubayri. Ia adalah seorang dhirar di antara para ksatria, dan tidak ada yang lebih puitis dalam Quraisy darinya, dan setelahnya, Ibn Al-Zubayri {cite:ibn-hajar-isaba p.712}. Ibn Sa'd berkata: Dia biasa bertempur bersama Muslim dalam pertempuran paling sengit, dan dia sering berkata: Aku menikahkan sepuluh sahabat Nabi dengan Houri mata, dan dia disebutkan dalam Uhud dan Parit {cite:ibn-hajar-isaba p.712}. Al-Tabarani menceritakan melalui rantai transmisinya bahwa ia memiliki seribu unta yang dikemudikan oleh para penggembala, sehingga ia meninggalkannya. Nabi bersabda: "Ia mendapat keuntungan dari penjualan itu," dan dikatakan bahwa ia memeluk Islam dalam penaklukan dan dibunuh sebagai syahid di Al-Yamama {cite:ibn-hajar-isaba p.712}.
+## His nasab and standing
+Ibn Hibban says he had companionship and was a horseman-poet; his father was the chief of Banu Fihr in his day, as al-Zubayri states, and Dirar was among the knights — Quraysh had no poet above him except, after him, Ibn al-Ziba'ra {cite:ibn-hajar-isaba p.712}. Ibn Sa'd says he fought with the Muslims in the battles in the hardest of the fighting and used to say "I married ten of the Prophet's companions to the houris"; he is mentioned at Uhud and the Trench {cite:ibn-hajar-isaba p.712}. Al-Tabarani transmits from him that he had a thousand grazing camels which he gave up, and the Prophet said "profitable was the sale"; it is said he embraced Islam at the Conquest and was killed a martyr at al-Yamama {cite:ibn-hajar-isaba p.712}.
 
-## Perbedaan pendapat tentang kematiannya dan pengalaman dengan um Jameel
-Al-Khatib berkata: Sebaliknya, ia hidup sampai ia menghadiri penaklukan kota dan menetap di Levant. {cite:ibn-hajar-isaba p.713}. Ibn Manda berkata dalam biografinya: Ia memiliki sebutan laki-laki tetapi tidak ada hadis {cite:ibn-hajar-isaba p.713}. Al-Dhahli menceritakan dalam 'Al-Zuhriyat' dari Al-Sa'ib ibn Yazid bahwa Umar ibn Al-Khattab meminta untuk menyanyikan puisi Dirar ibn Al-Khattab {cite:ibn-hajar-isaba p.713}. Abu Ubaidah berkata: Yang membuat um Jamil al-Dusiyah terkenal adalah bahwa Hisham ibn al-Walid ibn al-Mughira membunuh Abu Azizhar al-Dusi. Kaumnya bergegas menemui Dhirar ibn al-Khattab untuk membunuhnya, sehingga ia masuk ke rumah um Jamil dan mencari perlindungan bersamanya. {cite:ibn-hajar-isaba p.713}.
+## Dispute over his death and the Umm Jamil episode
+Al-Khatib says rather that he lived to attend the conquest of al-Mada'in and settled in Syria {cite:ibn-hajar-isaba p.713}. Ibn Manda says of him: he has a mention but no hadith {cite:ibn-hajar-isaba p.713}. Al-Dhahli transmits in al-Zuhriyyat from al-Sa'ib ibn Yazid that Umar ibn al-Khattab asked to be entertained with Dirar ibn al-Khattab's poetry {cite:ibn-hajar-isaba p.713}. Abu Ubayda relates the affair that made Umm Jamil al-Dawsiyya's protection famous: Hisham ibn al-Walid ibn al-Mughira killed Abu Uzayhir al-Dawsi, his people leapt on Dirar ibn al-Khattab to kill him, and he entered Umm Jamil's house and took refuge with her {cite:ibn-hajar-isaba p.713}.
 
-## Untuk pengunjung muda
-Dirar ibn Al-Khattab adalah seorang ksatria dan penyair dari Quraysh dari Banu Fihr. Buku biografi menyebutnya di antara para ksatria pada zamannya dan di antara penyair terkenalnya. Dalam catatannya, terdapat kisah menjual seribu unta di jalan Tuhan, dan Nabi berkata: "Penjualan itu menguntungkan."
+## For younger visitors
+Dirar ibn al-Khattab was a Qurashi horseman and poet of Banu Fihr; the biographical books remember him among the knights and leading poets of his age, and tell how he sold a thousand camels for God's cause, whereupon the Prophet said "profitable was the sale".
 
-## Catatan untuk Peneliti
-- Biografinya dalam Al-Isabah No. 4215 (Survei Perpustakaan Modern, hlm. 712–713).
-- Kematiannya diperdebatkan seperti yang dilaporkan oleh Al-Issabah: ia dibunuh di Al-Yamamah sebagai syahid, atau hidup hingga penaklukan Al-Mada'in dan menetap di Al-Sham (Al-Khatib); dan di antara keduanya, mereka adalah yang dikaitkan dengan kemartiran selama kekhalifahan Abu Bakar, yang disahkan oleh Ibn Hajar sendiri.
-- Hadisnya: 'Ia menyebutkan tetapi tidak memiliki hadis,' menurut Ibn Mandah, beserta riwayat Al-Tabarani. Ia memiliki laporan tentang unta dan penjualan.
+## Notes for researchers
+- Al-Isaba entry no. 4215 (al-Maktaba al-Asriyya scan, pp. 712–713).
+- His death is disputed as transmitted by al-Isaba: martyred at al-Yamama, or alive to the conquest of al-Mada'in and resident in Syria (al-Khatib); Ibn Hajar himself corrects a report placing his martyrdom in Abu Bakr's caliphate.
+- On his hadith: Ibn Manda says "a mention but no hadith", while al-Tabarani does transmit the report of the camels and the sale.

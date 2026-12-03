@@ -2,17 +2,16 @@
 id: person/irbad-ibn-sariya-al-fazari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/irbad-ibn-sariya-al-fazari.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Yang ketujuh dari tangisan itu, dari Fazara; Ibn Ishaq menyebutnya di antara mereka yang meminta kuda kepada Nabi selama kampanye Tabuk ketika dia tidak menemukan apa pun untuk dibawa. {cite:ibn-hisham-saqqa 4/161}
+## Summary
+The seventh of the Weepers, of Fazara; Ibn Ishaq names him among those who asked the Prophet for mounts on the Tabuk expedition when he found nothing to carry them on. {cite:ibn-hisham-saqqa 4/161}
 
 ## In the Tabuk expedition
-Ibn Ishaq ditunjuk oleh orang ketujuh, yang menangis dari Al-Fazara, di antara tujuh pria yang datang untuk meminta kuda kepada Nabi — ia berkata tidak menemukan apa pun untuk membawa mereka, sehingga mereka berbalik dan mata mereka berlinang air mata. {cite:ibn-hisham-saqqa 4/161}
+Ibn Ishaq names him seventh of the Weepers, of Fazara, among the seven men who came asking the Prophet for mounts — he said he found nothing to carry them on, and they turned back with eyes overflowing with tears. {cite:ibn-hisham-saqqa 4/161}
 
 ## Tribe
-Ibn Ishaq menyebutkan garis keturunannya: dari Fazara. {cite:ibn-hisham-saqqa 4/161}
+Ibn Ishaq gives his lineage: of Fazara. {cite:ibn-hisham-saqqa 4/161}
 
 ## Source notes and markers of doubt
-- Para editor menunjuk pada perselisihan mengenai nama-nama beberapa orang yang menangis (catatan hlm. 161).
+- The editors note a disagreement on some of the Weepers' names (note p. 161).

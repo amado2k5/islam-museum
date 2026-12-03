@@ -2,69 +2,68 @@
 id: person/imam-shamil
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/imam-shamil.md}
+translators: []
 ---
-## Ringkasan
-Imam Shamil (26 Juni 1797 – 1871) adalah Imam ketiga dari Imamat Kaukasus, pemimpin politik, militer, dan spiritual perlawanan Kaukasus Utara melawan Kekaisaran Rusia selama Perang Kaukasus, serta seorang sheikh dalam tarekat Sufi Naqshbid; ia dijuluki 'Elang Kaukasus.' {cite:wikipedia-imam-shamil-en} {cite:britannica-shamil}
+## Overview
+Imam Shamil (26 June 1797 – 1871) was the third Imam of the Caucasian Imamate, the political, military and spiritual leader of the North Caucasian resistance to Imperial Russia during the Caucasian War, and a sheikh of the Naqshbandi Sufi order; he was nicknamed the "Caucasian Eagle". {cite:wikipedia-imam-shamil-en} {cite:britannica-shamil}
 
-Ia lahir di desa Ghimri di Dagestan dalam keluarga Muslim Afrika, dan selama seperempat abad ia membangun negara terorganisir yang memerintah Dagestan dan Chechnya menurut Syariah serta menyatukan suku-suku saingan hingga ia menyerah kepada Rusia pada tahun 1859, kemudian diberikan izin untuk melaksanakan Haji pada tahun 1869. Ia meninggal di Madinah dan dimakamkan di Al-Baqi'. {cite:wikipedia-imam-shamil-en} {cite:wikipedia-imam-shamil-ar}
+Born in the aul of Gimry in Dagestan to an Avar Muslim family, he built over a quarter of a century an organised state that ruled Dagestan and Chechnya by Sharia and united quarrelsome tribes, until he surrendered to the Russians in 1859; he was then permitted to perform the Hajj in 1869 and died at Medina, where he was buried in Jannat al-Baqi. {cite:wikipedia-imam-shamil-en} {cite:wikipedia-imam-shamil-ar}
 
-## Kehidupan Awal dan Pendidikan
-Shamil lahir di desa kecil Gimri di Dagestan (di Rusia saat ini) dari keluarga Avaria, dan beberapa sejarawan menyebutkan bahwa ia memiliki asal etnis dari pihak ayahnya. {cite:wikipedia-imam-shamil-en} {cite:wikipedia-imam-shamil-ar}
+## Family and early life
+Shamil was born in the small village of Gimry (in present-day Dagestan, Russia) into an Avar Muslim family; some sources state that he had a paternal Kumyk lineage. {cite:wikipedia-imam-shamil-en} {cite:wikipedia-imam-shamil-ar}
 
-Nama lahirnya adalah Alia, sehingga ia mengubahnya menjadi Shmuel (padanan Arab dari Samuel) ketika jatuh sakit, mengikuti tradisi lokal; nama tersebut diucapkan 'Shamil' di Kaukasus, dan ia sendiri selalu menulis bentuk 'Shmuel'. {cite:wikipedia-imam-shamil-en}
+He was originally named Ali, but following local tradition his name was changed to Shamuyil (the Arabic equivalent of Samuel) when he became ill; the name is pronounced Shamil in the Caucasus, and in his own writings he always used the form Shamuyil. {cite:wikipedia-imam-shamil-en}
 
-Ayahnya, Dingao (Dingao Muhammad, wafat 1828), adalah salah satu pemilik tanah bebas, yang memungkinkan Shamil dan sahabat dekatnya Ghazi Muhammad mempelajari banyak ilmu, termasuk bahasa Arab dan logika. {cite:wikipedia-imam-shamil-en} {cite:wikipedia-imam-shamil-ar}
+His father Dengau (Dengau Muhammad, d. 1828) was a free landlord, a position that allowed Shamil and his close friend Ghazi Muhammad to study many subjects, including Arabic and logic. {cite:wikipedia-imam-shamil-en} {cite:wikipedia-imam-shamil-ar}
 
-Shamil tumbuh pada masa ketika Kekaisaran Rusia sedang berkembang dengan mengorbankan wilayah Ottoman dan Iran Qajar, dan banyak bangsa Kaukasus bersatu untuk melawan ekspansi ini dalam apa yang kemudian dikenal sebagai Perang Kaukasus (1817–1864). {cite:wikipedia-imam-shamil-en}
+Shamil grew up while the Russian Empire was expanding into the territories of the Ottoman Empire and Qajar Iran, and many Caucasian peoples united in resistance in what became the Caucasian War (1817–1864). {cite:wikipedia-imam-shamil-en}
 
-## Magang dan Metode
-Pada tahun 1830, Shamil bergabung dengan para murid, yang menurut Encyclopaedia Britannica adalah anggota Sufi Ikhwan, dan menjadi murid serta penasihat Ghazi Muhammad, imam pertama sekaligus sahabat masa kecilnya. {cite:britannica-shamil} {cite:wikipedia-imam-shamil-en}
+## Discipleship and the Sufi path
+In 1830 Shamil joined the Muridis, a Sufi brotherhood, as Encyclopaedia Britannica records, and he became the disciple and counsellor of Ghazi Muhammad, the first Imam and his childhood friend. {cite:britannica-shamil} {cite:wikipedia-imam-shamil-en}
 
-Murid-muridnya dalam tarekat Khalidi Naqshbadi di Dagestan berlanjut melalui Sheikh Jamal al-Din al-Ghazi Gomuki dan Sheikh Muhammad al-Yaraghi, hingga ia sendiri menjadi sheikh dari ordo Naqshbid. {cite:wikipedia-imam-shamil-en}
+His initiation ran in the Dagestani Naqshbandi-Khalidi line through Sheikh Jamal al-Din al-Ghazi-Ghumuqi and Sheikh Muhammad al-Yaraghi, and he himself became a sheikh of the Naqshbandi order. {cite:wikipedia-imam-shamil-en}
 
-## Perang melawan Rusia
-Pada tahun 1832, Ghazi Muhammad tewas dalam Pertempuran Gemri. Shamil adalah salah satu dari hanya dua murid yang selamat. Ia terluka parah saat ditusuk tombak di dada; artikel Inggris menceritakan bahwa ia merebut tombak dari tubuhnya, membunuh pemiliknya, melompati tembok, dan menghilang ke dalam kegelapan. Orang Rusia dan pengikutnya mengira ia telah mati, lalu keluar dari tempat persembunyiannya setelah sembuh dan bergabung dengan Imam kedua, Hamza Bey. {cite:wikipedia-imam-shamil-en}
+## War against Russia
+In 1832 Ghazi Muhammad died at the battle of Gimry, and Shamil was one of only two murids to escape, severely wounded: the English article recounts that he was bayoneted deep in the chest, seized the bayonet, pulled it out of his own flesh, cut down the man, and leaped clear over the wall into the darkness; both Russians and murids assumed him dead, and once recovered he emerged and rejoined the murids under the second Imam, Hamzat Bek. {cite:wikipedia-imam-shamil-en}
 
-Ketika Hamza Bey tewas pada tahun 1834, Shamil mengambil posisinya sebagai pemimpin pertama perlawanan Kaukasus dan Imam ketiga Dagestan; artikel Arab mencatat imamate Chechnya dan Dagestan dari tahun 1834, sementara artikel Inggris mengisahkan periode imamat Kaukasusnya dari 1840 hingga 1859. {cite:wikipedia-imam-shamil-en} {cite:wikipedia-imam-shamil-ar}
+When Hamzat Bek was killed in 1834, Shamil took his place as the prime leader of the Caucasian resistance and third Imam of Dagestan; the Arabic article dates his imamate of Chechnya and Dagestan from 1834, while the English article dates the Caucasian Imamate phase 1840–1859. {cite:wikipedia-imam-shamil-en} {cite:wikipedia-imam-shamil-ar}
 
-Pada musim panas 1839, Shamil dan pengikutnya—sekitar empat ribu pria, wanita, dan anak-anak—dikepung di benteng gunung Akholgo. Ia menyerahkan putranya Jamal al-Din sebagai sandera dengan itikad baik selama negosiasi, tetapi menolak tuntutan Jenderal Ghorabeh untuk menyerah dan mengasingkan. Rusia menyerang benteng dan merebutnya setelah dua hari pertempuran. Shamil melarikan diri pada malam serangan pertama ke Chechnya, di mana ia dengan cepat memperluas pengaruhnya di antara suku-suku tersebut. {cite:wikipedia-imam-shamil-en}
+In June–August 1839 Shamil and some 4,000 followers were besieged in the mountain stronghold of Akhoulgo; complying with General Grabbe's demands for a sign of good faith he gave his son Jamaldin as a hostage, but he rejected the demand to surrender and accept exile, and when the Russian army stormed and took the stronghold after two days of fighting, Shamil escaped on the first night and fled to Chechnya, quickly extending his influence over its clans. {cite:wikipedia-imam-shamil-en}
 
-Shamil berhasil menyatukan suku-suku Kaukasus yang bersaing melalui karisma, kesalehan, dan keadilannya dalam menerapkan Syariah, dan ia secara efektif menggunakan perang gerilya melawan tentara reguler Rusia yang besar; pada tahun 1845, pasukannya mengepung karavan Count Vorontsov yang berjumlah delapan hingga sepuluh ribu tentara di hutan Chechnya dan menghancurkannya, menggagalkan rencana Vorontsov untuk memisahkan Chechnya dari Imamat. {cite:wikipedia-imam-shamil-en}
+Shamil united the quarrelsome Caucasian tribes by his charisma, piety and fairness in applying Sharia law, and used guerrilla tactics effectively against the large regular Russian army: in 1845 his forces surrounded and destroyed Count Vorontsov's 8,000–10,000-strong column in the Chechen forests, defeating the attempt to cut Chechnya away from the Imamate. {cite:wikipedia-imam-shamil-en}
 
-Kekuasaannya meningkat setelah Haji Murad memisahkan diri dari Rusia dan bergabung dengan mereka pada tahun 1841, saat ia menggandakan pertempuran di pihaknya tiga kali dalam waktu singkat; namun Haji Murad berbalik melawannya satu dekade kemudian, menurut artikel tersebut, karena kecewa karena ia tidak ditunjuk sebagai penerusnya, yang dinamai Ibn Shamil yang Tua. Sebuah dewan rahasia menuduhnya melakukan pengkhianatan dan menjatuhkan hukuman mati, sehingga ia melarikan diri kembali ke Rusia. {cite:wikipedia-imam-shamil-en}
+His strength grew after Hadji Murad defected from the Russians to him in 1841 and tripled the area under his control in a short time; a decade later Hadji Murad turned against him — apparently disappointed at not being named successor, the honour having gone to Shamil's elder son — was accused of treason in a secret council and sentenced to death, and redefected to the Russians on learning of the judgement. {cite:wikipedia-imam-shamil-en}
 
-Shamil menunggu bantuan dari Inggris, Prancis, atau Kekaisaran Ottoman dengan sia-sia; setelah Perang Krimea, Rusia menggandakan upayanya dan sangat mengurangi wilayah pasukannya, hingga Shamil menyerah pada September 1859 di Gunung Gunib—Britannica menjadwalkan penyerahan pada 25 Agustus (6 September waktu baru) 1859. {cite:wikipedia-imam-shamil-en} {cite:britannica-shamil}
+Shamil hoped in vain for British, French or Ottoman help; after the Crimean War Russia redoubled its efforts and severely reduced the Imamate's territory, and in September 1859 Shamil surrendered at Mount Gunib — Britannica dates the surrender 25 August (6 September New Style) 1859. {cite:wikipedia-imam-shamil-en} {cite:britannica-shamil}
 
-## Tahun-tahun Terbaru
-Setelah penangkapannya, Shamil dikirim ke Saint Petersburg untuk bertemu Tsar Alexander II, yang saat itu diasingkan ke Kaluga dekat Moskow. Mengeluhkan iklim di situ, ia diizinkan pada Desember 1868 untuk pindah ke Kiev, di mana ia ditugaskan di sebuah istana di Jalan Alexandrovskaya dan hidup di bawah pengawasan 'ketat namun tidak memberatkan'. Gaya hidup mewah tampak cocok baginya, seperti yang dibuktikan oleh surat-suratnya dari Kiev. {cite:wikipedia-imam-shamil-en}
+## Last years
+After his capture Shamil was sent to Saint Petersburg to meet Tsar Alexander II, then exiled to Kaluga near Moscow; complaining of the climate, he received permission in December 1868 to move to Kyiv, where he was given a mansion in Aleksandrovskaya Street and kept under "strict but not overly burdensome surveillance"; his letters from Kyiv show he liked the city and his comfortable detainment. {cite:wikipedia-imam-shamil-en}
 
-Pada tahun 1859, ia menulis kepada salah satu putranya: "Atas kehendak Tuhan, penguasa mutlak, aku telah jatuh ke tangan orang yang tidak percaya"; "Kaisar agung telah menempatkan aku di sini"; "Di sebuah rumah tinggi yang luas dengan karpet dan segala kebutuhan"—seperti yang dilaporkan artikel Inggris tentangnya. {cite:wikipedia-imam-shamil-en}
+In 1859 he wrote to one of his sons: "By the will of the Almighty, the Absolute Governor, I have fallen into the hands of unbelievers … the Great Emperor … has settled me here … in a tall spacious house with carpets and all the necessities." {cite:wikipedia-imam-shamil-en}
 
-Pada tahun 1869, ia mendapat izin untuk melakukan ziarah ke Mekah: ia melakukan perjalanan dari Kyiv ke Odessa, kemudian berlayar ke Istanbul, di mana Sultan Abdulaziz menyambutnya dan tinggal sebagai tamu di Istana Topkapi. Di Mekah, ia bertemu Emir Abdelkader Al-Jazairi dan mereka berbicara selama ibadah haji. {cite:wikipedia-imam-shamil-en}
+In 1869 he was given permission to perform the Hajj: he travelled from Kyiv to Odesa and sailed to Istanbul, where Sultan Abdulaziz received him and he stayed briefly as a guest at Topkapı Palace, and in Mecca, during the pilgrimage, he met and conversed with Emir Abdelkader. {cite:wikipedia-imam-shamil-en}
 
 ## Death
-Shamil meninggal di Madinah pada tahun 1871 saat berkunjung setelah ziarahnya, dan dimakamkan di Jannat al-Baqi', pemakaman bersejarah yang menjadi tempat banyak tokoh terkemuka dalam sejarah Islam. {cite:wikipedia-imam-shamil-en} {cite:wikidata-imam-shamil}
+Shamil died in Medina in 1871, while visiting the city after his pilgrimage, and was buried in Jannat al-Baqi, the historic cemetery where many prominent figures of Islamic history are interred. {cite:wikipedia-imam-shamil-en} {cite:wikidata-imam-shamil}
 
-Sumber berbeda mengenai tanggal dan bulan kematiannya: Wikipedia dan Wikidata bahasa Inggris mencatat 4 Februari 1871, sementara Wikipedia Arab dan Britannica mencatat Maret 1871 — dan Britannica dengan tanda tanya — sehingga catatan museum tercatat hari ini menurut dua sumber pertama dengan catatan ketidaksetujuan. {cite:wikipedia-imam-shamil-en} {cite:wikidata-imam-shamil} {cite:wikipedia-imam-shamil-ar} {cite:britannica-shamil}
+The sources disagree on the day and month: English Wikipedia and Wikidata give 4 February 1871, while the Arabic article and Britannica give March 1871 — Britannica with a question mark — so the museum record follows the first two and records the conflict. {cite:wikipedia-imam-shamil-en} {cite:wikidata-imam-shamil} {cite:wikipedia-imam-shamil-ar} {cite:britannica-shamil}
 
-## Keluarga
-Shamil memiliki beberapa istri, termasuk Shwant, yang lahir di Rusia dengan nama Anna Ivanovna Ulukhanova (1828–1877). Dia ditangkap dalam sebuah serangan pada tahun 1840 dan menikah dengannya enam tahun kemudian setelah memeluk Islam saat remaja. Dia tetap setia kepadanya setelah ditangkap dan diasingkan, kemudian pindah ke Kekaisaran Ottoman setelah kematiannya, di mana Sultan memberinya gaji. {cite:wikipedia-imam-shamil-en}
+## Family
+Shamil had multiple wives, among them Shuanet, born in Russia as Anna Ivanovna Ulukhanova (1828–1877), captured in a raid in 1840, who had converted to Islam as a teenager, married him six years later, and remained loyal to him through his capture and exile before moving to the Ottoman Empire, where the Sultan assigned her a pension. {cite:wikipedia-imam-shamil-en}
 
-Ia meninggalkan putra sulungnya, Jamal al-Din dan Muhammad Shafi, di Rusia agar ia dapat berhaji, dan mereka menjadi perwira di tentara Rusia. Putra-putra bungsunya, Muhammad Ghazi dan Muhammad Kamel, bertugas di tentara Turki. Di antara cucu-cucunya adalah Said Shamil, salah satu pendiri Republik Pegunungan Kaukasus Utara pada tahun 1917. {cite:wikipedia-imam-shamil-en}
+His two elder sons, Cemaleddin (Jamaldin) and Muhammed Şefi, whom he had to leave in Russia to gain permission for the Hajj, became officers in the Russian army, while two younger sons, Muhammed Gazi and Muhammed Kamil, served in the Turkish army; his grandson Said Shamil became one of the founders of the Mountainous Republic of the Northern Caucasus in 1917. {cite:wikipedia-imam-shamil-en}
 
-## Keyakinan dan Metode
-Bagian ini menyampaikan apa yang dicatat sumber tentang kepercayaan dan afiliasi yang komprehensif, tanpa penilaian dari museum.
+## Belief and affiliation
+This section reports what the sources record of Shamil's belief and affiliation, without a verdict from the museum.
 
-Infobox artikel bahasa Inggris menggambarkan agamanya sebagai "Islam Sunni (Ash'ari, Shafi'i, Naqshbandi)," dan Wikidata mencatat agamanya sebagai Islam Sunni; museum mencatat "Sunni" berdasarkan dua sumber independen ini, dan mempertahankan kredo Ash'ari dan aliran Shafi'i yang disebutkan di sini hanya karena sumber kedua tidak menyebutkan aliran tersebut. {cite:wikipedia-imam-shamil-en} {cite:wikidata-imam-shamil}
+The English article's infobox describes his religion as "Sunni Islam (Ash'ari, Shafi'i, Naqshbandi)", and Wikidata records his religion as Sunni Islam; the museum therefore records "Sunni" on those two independent sources, keeping the Ash'ari creed and the Shafi'i jurisprudence stated here only, because no second source fetched names the madhhab. {cite:wikipedia-imam-shamil-en} {cite:wikidata-imam-shamil}
 
-Adapun sufismenya, dokumentasi ini terdokumentasi secara independen: pengantar artikel Inggris menyebutnya sebagai sheikh dalam ordo Sufi Naqshbid, dan Britannica mencatat keanggotaannya pada tahun 1830 sebagai murid, persaudaraan Sufi yang menjadi dasar gerakan Imamate di Dagestan. {cite:wikipedia-imam-shamil-en} {cite:britannica-shamil}
+His Sufism is attested independently of that infobox: the English article's lead names him a sheikh of the Naqshbandi Sufi order, and Britannica records his joining the Muridis, a Sufi brotherhood, in 1830 — the movement on which the Dagestani imamate was built. {cite:wikipedia-imam-shamil-en} {cite:britannica-shamil}
 
-## Dampak
-Shamil dianggap sebagai pahlawan di antara bangsa-bangsa Kaukasus Utara, dan ia memperoleh rasa hormat dari lawan-lawannya dari Rusia sendiri; Tsar Alexander II secara terbuka mengagumi perlawanannya, dan banyak topik kemudian dinamai menurut namanya dalam studi Rusia, termasuk kupu-kupu malam besar yang dinamai menurut seorang ahli entomologi reformis yang dinamai menurut namanya. {cite:wikipedia-imam-shamil-en}
+## Legacy
+Shamil is considered a hero by the peoples of the Northern Caucasus, and he won the respect of his Russian opponents: Tsar Alexander II openly admired his resistance, and a Russian entomologist named a large swift moth after him. {cite:wikipedia-imam-shamil-en}
 
-Biografinya masuk ke dalam sastra dunia melalui novel Leo Tolstoy "Haji Murad" (1904), yang mengambil wakil pembangkangnya sebagai protagonis, serta melalui studi akademis, terutama buku Moshe Gammer "Muslim Resistance to the Tsar" (2003). {cite:wikipedia-imam-shamil-en}
+His story entered world literature through Leo Tolstoy's novella Hadji Murat (1904), built around his defected lieutenant, and through academic studies such as Moshe Gammer's Muslim Resistance to the Tsar (2003). {cite:wikipedia-imam-shamil-en}
 
-## Referensi
-- Artikel Wikipedia bahasa Inggris tentang Imam Shamil (ulasan 1375215666); artikel Wikipedia Arab "Shamil al-Dagestani" (ulasan 74258705); entri Wikidata Q244742; entri ke Ensiklopedia Britannica "Shamil" (1998). Sumber berbeda pada bulan kematiannya (Februari di Wikipedia dan Wikidata bahasa Inggris, Maret dalam bahasa Arab dan Britannica) serta awal Imamate (1834 dalam bahasa Arab dan Britannica, serta periode "Imamat Kaukasus" 1840–1859 dalam bahasa Inggris).
+## References
+- English Wikipedia article on Imam Shamil (revision 1375215666); Arabic Wikipedia article «شامل الداغستاني» (revision 74258705); Wikidata item Q244742; Encyclopaedia Britannica entry "Shamil" (1998). The sources conflict on the month of his death (February in English Wikipedia and Wikidata; March in the Arabic article and Britannica) and on the start of his imamate (1834 in the Arabic article and Britannica; the "Caucasian Imamate" phase dated 1840–1859 in the English article).

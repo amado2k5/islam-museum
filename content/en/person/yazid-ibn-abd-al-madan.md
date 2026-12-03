@@ -2,11 +2,10 @@
 id: person/yazid-ibn-abd-al-madan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yazid-ibn-abd-al-madan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Yazid bin Abdul Madan, dari delegasi [[group/banu-al-harith-ibn-kab|Banu al-Harith ibn Ka'b]] Dia yang datang kepada Nabi pada tahun 10 H. Dialah yang menjawab Nabi untuk keempat kalinya, berkata: "Kami adalah yang maju ketika mereka mendorong." Dia berkata kepadanya: "Kami tidak memuji-Mu maupun Khalid; kami telah memuliakan Allah, yang membimbing kami melalui kamu." {cite:ibn-hisham-saqqa}.
+Yazid ibn Abd al-Madan, of the delegation of the [[group/banu-al-harith-ibn-kab|Banu al-Harith ibn Ka'b]] who came to the Prophet in the year 10 AH. He is the one who answered the Prophet on the fourth occasion, saying: "We are those who, when they are driven, advance." He also said to him: "We did not praise you, nor did we praise Khalid; we praised God, who guided us through you" {cite:ibn-hisham-saqqa}.
 
-## Islam miliknya
-Biografi tersebut menyebutkan bahwa ia memeluk Islam bersama kaumnya di tangan Khalid pada tahun 10 H, dan termasuk dalam delegasi mereka (Ibn Hisham, hlm. 240). Di antara mereka disebutkan [[event/mission-of-khalid-to-banu-al-harith|Misi Khalid ke Bani Al-Harith]] {cite:ibn-hisham-saqqa p.240}.
+## His Islam
+The Sira reports that he embraced Islam with his people at the hands of Khalid in the year 10 AH, and came in their delegation (Ibn Hisham, p.240). He is mentioned among [[event/mission-of-khalid-to-banu-al-harith|Khalid's mission to the Banu al-Harith]] {cite:ibn-hisham-saqqa p.240}.

@@ -2,11 +2,10 @@
 id: event/arslan-arghun-killed-490
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/arslan-arghun-killed-490.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada tahun 490 H, Arslan Argun, putra Sultan Alp Arslan dan gubernur Merv, Balkh, Nashapur, dan Ramz, dibunuh oleh salah satu budaknya di Damghan {cite:shadharat-dhahab p. 394}.
+## Summary
+In 490 AH Arslan Arghun, son of the sultan Alp Arslan and ruler of Merv, Balkh, Nishapur and Termez, was killed by one of his slaves at Damghan {cite:shadharat-dhahab p. 394}.
 
-## Konsekuensi
-Barkiyaruk mengirim pasukan yang dipimpin oleh saudaranya Sanjar untuk melawan paman mereka. Ketika kabar pembunuhan itu sampai kepada mereka, Barkiyarq merebut Nishapur dan Balkh tanpa perlawanan dan menyampaikan khotbah kepadanya di Samarkand. Sanjar ditinggalkan memimpin Khorasan. Muhammad ibn Anushtakin, pembebas Pangeran Mikhail si Seljuk, diangkat menjadi Khwarazm dan diberi gelar Khwarazmshah {cite:shadharat-dhahab p. 394-395}.
+## Consequences
+Barkiyaruq had sent an army under his brother Sanjar to fight their uncle. When news of the killing reached them, Barkiyaruq took Nishapur and Balkh without a fight, and the khutba was read for him in Samarkand. Sanjar was left in charge of Khurasan. Muhammad ibn Anushtakin, a freedman of the amir Mikail the Seljuq, was placed over Khwarazm and given the title Khwarazmshah {cite:shadharat-dhahab p. 394-395}.

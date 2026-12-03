@@ -2,27 +2,26 @@
 id: person/syed-hasan-imam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/syed-hasan-imam.md}
+translators: []
 ---
 
-# Sayed Hassan Imam
+# Syed Hasan Imam
 
-Syed Hassan Imam (31 Agustus 1871 – 19 April 1933) adalah seorang pengacara dan politisi India yang menjabat sebagai Presiden Indian National Congress dan terpilih pada September 1918 {cite:wikipedia-syed-hasan-imam-en}. Ia adalah Muslim keempat yang memimpin Kongres, setelah Badruddin Tayebji, Rahmatullah M. Sayani, dan wakil suku Syed Muhammad Bahadur {cite:wikipedia-syed-hasan-imam-en}.
+Syed Hasan Imam (31 August 1871 – 19 April 1933) was an Indian barrister and politician who served as President of the Indian National Congress, elected in September 1918 {cite:wikipedia-syed-hasan-imam-en}. He was the fourth Muslim to head the Congress, after Badruddin Tyabji, Rahimtulla M. Sayani and Nawab Syed Muhammad Bahadur {cite:wikipedia-syed-hasan-imam-en}.
 
-## Karier hukum dan politiknya
+## Law and political career
 
-Hassan Imam, putra Syed Imdad Imam dan adik Sir Ali Imam, lahir di desa Neura di distrik Patna, Bihar pada 31 Agustus 1871 {cite:wikipedia-syed-hasan-imam-en}. Ayahnya adalah profesor sejarah di Patna College, dan salah satu leluhurnya adalah guru privat Kaisar Aurangzeb {cite:wikipedia-syed-hasan-imam-en}. Setelah berulang kali terganggu oleh sakit, ia pergi ke Inggris pada Juli 1889, bergabung dengan Middle Temple, di mana ia mendukung Dadabhai Naoruji dalam pemilihan tahun 1891, dan diterima sebagai pengacara pada tahun 1892 {cite:wikipedia-syed-hasan-imam-en}.
+Hasan Imam, son of Syed Imdad Imam and younger brother of Sir Ali Imam, was born at Neora village, Patna district, Bihar, on 31 August 1871 {cite:wikipedia-syed-hasan-imam-en}. His father was a professor of history at Patna College, and one of his ancestors had been a private tutor to the emperor Aurangzeb {cite:wikipedia-syed-hasan-imam-en}. After schooling frequently interrupted by ill-health, he left for England in July 1889, joined the Middle Temple, campaigned there for Dadabhai Naoroji in the 1891 general election, and was called to the Bar in 1892 {cite:wikipedia-syed-hasan-imam-en}.
 
-Ia berpraktik hukum di Pengadilan Tinggi Calcutta dan menjadi hakim di sana pada tahun 1912; ketika Pengadilan Tinggi Patna didirikan pada Maret 1916, ia mengundurkan diri dari dunia peradilan dan berpraktik di Patna {cite:wikipedia-syed-hasan-imam-en}. Ia dianggap oleh pengacara seperti Chitharanjan Das dan W. Dr. Bose sebagai pengacara terbaik di India Britania. {cite:wikipedia-syed-hasan-imam-en}. Pada Oktober 1909, ia terpilih sebagai presiden Komite Kongres Bihar, dan pada November 1917, ia termasuk di antara para pemimpin India yang bertemu dengan Menteri Negara Edwin Montagu, yang ia anggap sebagai salah satu 'raksasa sejati kehidupan politik India' {cite:wikipedia-syed-hasan-imam-en}.
+He practised at the Calcutta High Court and became its judge in 1912; when the Patna High Court was established in March 1916 he resigned the judgeship and practised at Patna {cite:wikipedia-syed-hasan-imam-en}. Barristers such as Chittaranjan Das and H. D. Bose considered him the best barrister in British India {cite:wikipedia-syed-hasan-imam-en}. In October 1909 he was elected president of the Bihar Congress Committee, and in November 1917 he was among the Indian leaders who called on Secretary of State Edwin Montagu, who listed him among "the real giants of the Indian Political World" {cite:wikipedia-syed-hasan-imam-en}.
 
-Ia memimpin sesi khusus Indian National Congress di Bombay pada tahun 1918, yang diadakan untuk membahas reformasi Montagu–Chelmsford, dan berperan sebagai moderat dalam sesi yang sangat terpecah {cite:wikipedia-syed-hasan-imam-en}. Ia adalah seorang konstitusionalis yang teguh dan menentang ideologi Gerakan Non-Kerjasama {cite:wikipedia-syed-hasan-imam-en}. Ia meninggal pada 19 April 1933 {cite:wikipedia-syed-hasan-imam-en}.
+He presided over the special session of the Indian National Congress at Bombay in 1918, convened to consider the Montagu–Chelmsford reforms, playing a moderating role in a sharply divided session {cite:wikipedia-syed-hasan-imam-en}. A staunch constitutionalist, he opposed the ideology of the Non-Cooperation movement {cite:wikipedia-syed-hasan-imam-en}. He died on 19 April 1933 {cite:wikipedia-syed-hasan-imam-en}.
 
-## Agamanya sebagaimana dibuktikan oleh sumber-sumber
+## Faith, as the sources attest it
 
-Artikel berbahasa Inggris secara langsung membuktikan bahwa pria itu sendiri: "Seorang Muslim Syiah secara iman, berasal dari keluarga kerajaan terpelajar yang terhormat." {cite:wikipedia-syed-hasan-imam-en}. Data agama di Wikidata juga menyediakan Islam Syiah {cite:wikidata-syed-hasan-imam}, namun pernyataan terstruktur tersebut bukanlah tekstual, dan tidak ditemukan teks independen lain yang membuktikan keyakinan Syiah miliknya—tradisi kamus Siri yang menjadi dasar kalimat tersebut terbatas pada perjalanannya sendiri—sehingga doktrinnya tetap tidak diketahui dalam catatan data museum, sebagai tanda pendiri, sambil tetap mempertahankan kesaksian Syiah persis seperti yang dinyatakan dalam artikel tersebut. Artikel tersebut tidak menyebut doktrin Urdu sebagai doktrin apapun {cite:wikipedia-syed-hasan-imam-ur}.
+The English article attests the man himself directly: "A Shia Muslim by faith, he belonged to a distinguished, educated landed family" {cite:wikipedia-syed-hasan-imam-en}. Wikidata's structured religion statements also give Shia Islam {cite:wikidata-syed-hasan-imam}, but structured data is not a text, and no second independent text attesting his Shia faith has been found — the biographical-dictionary tradition behind the sentence keeps to his career — so the museum's data record leaves his school unknown, flagged for the founder, with the Shia attestation preserved exactly as the article gives it. The Urdu article names no school {cite:wikipedia-syed-hasan-imam-ur}.
 
 ## Sources
 
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

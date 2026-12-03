@@ -2,59 +2,55 @@
 id: concept/mayyit
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mayyit.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Definisi
-Dalam linguistik, 'meninggal' berarti 'yang telah meninggal,' dan 'mayt' serta 'mayt' memiliki makna yang sama. 'Al-mitt' dengan shadda adalah seseorang yang dianggap 'mati' dan bukan 'mayt'. Dalam terminologi, 'mayt' adalah orang yang telah meninggal, dan yang hidup yang ditandai dengan kehidupan adalah kebalikannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15380} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15381}
+## Definition
+In the lexicon, mayyit is one who has left life; mayyit with a doubled y is one who is in the state of the dead but not dead. In law, the dead is one who has left life, and the living is the opposite. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15380} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15381}
 
-## Mencium wajah orang mati dan menutup matanya
-Hanafi, syafi'i, dan Hanbalis mengizinkan mencium wajah almarhum, dengan alasan Nabi mencium Uthman ibn Maz'oon setelah kematiannya, dan Abu Bakr mencium wajahnya. Al-Subki merekomendasikan ini untuk keluarga almarhum, sementara syafi'i hanya mengizinkan untuk almarhum yang benar. Para ahli hukum sepakat pada rekomendasi untuk menutup mata setelah kematian dikonfirmasi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15381} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15382}
+## Kissing the face and closing the eyes
+The Hanafis, Shafi'is and Hanbalis allow kissing the face of the dead, citing the Prophet's kiss on Uthman ibn Maz'un after his death and Abu Bakr's kiss. Al-Subki recommends it for the kin, and the Shafi'is limit it to the righteous dead. All agree that closing the eyes once death is certain is recommended. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15381} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15382}
 
-## Menghilangkan janabah dan menstruasi serta perdarahan pasca melahirkan dan mengindoktrinasi almarhum
-Hanafi secara eksplisit menyarankan agar orang yang meninggal dan junub tidak berada di hadapan almarhum, sementara Malili menyarankan untuk menghindari wanita menstruasi, menstruasi pasca melahirkan, dan junub ketika tanda-tanda kematian muncul. Hanbal tidak suka mendekatkan wanita yang sedang menstruasi dan janabah yang telah meninggal. Para ahli hukum berbeda pendapat mengenai ajaran kepada almarhum setelah kematian untuk 'Tidak ada tuhan selain Allah.' Beberapa mengizinkan, sementara yang lain melarangnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15382} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383}
+## Removing the impure and prompting the testimony
+The Hanafis recommend removing a woman after childbirth and a person in major impurity from the presence of the dead; the Malikis recommend keeping menstruating and impure persons away when death approaches; the Hanbalis dislike a menstruating or impure person approaching the body. The jurists differ on prompting the dead with the words there is no god but God after death. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15382} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383}
 
-## Mencuci sisi dan menstruasi wanita untuk almarhum
-Hanafi, Shafi'i, dan Hanbal berpendapat bahwa diperbolehkan mencuci janabah atau wanita yang sedang menstruasi tanpa rasa tidak suka, karena tujuannya adalah pemurnian, yang dicapai oleh keduanya. Umat Malik tidak suka mencuci janabah dengan sekitar jumlah minyak jika pelunakannya berhenti, dan diceritakan dari Abu Yusuf bahwa tidak disukai bagi wanita yang sedang menstruasi untuk mencuci yang meninggal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383}
+## Washing by a person in major or menstrual impurity
+The Hanafis, Shafi'is and Hanbalis allow a person in major or menstrual impurity to wash the dead without disapproval, since the aim is purification, which these persons can achieve. The Malikis dislike washing with grease if softening needs it, and a view reported from Abu Yusuf dislikes a menstruating woman washing the dead. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383}
 
-## Mengencangkan jenggot dan melunakkan sendi
-Para ahli hukum sepakat dengan rekomendasi untuk mengikat rahang almarhum dengan pita lebar di atas kepala agar mulut tidak tetap terbuka, dan disarankan untuk melunakkan sendi sebelum mencuci dan menutupi. Hanbalis mengatakan untuk meninggalkan pelunakan jika tidak memungkinkan agar anggota tubuh tidak patah yang menyebabkan mutilasi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15384}
+## Tying the jaw and softening the joints
+All agree that the jaw should be bound with a broad band over the head so the mouth does not stay open, and that the joints should be softened before washing and shrouding. The Hanbalis drop the softening if it may break the limbs and cause mutilation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15384}
 
-## Mengarahkan almarhum ke Qibla
-Para ahli hukum sepakat dengan rekomendasi untuk mengarahkan almarhum ke arah qibla, tetapi berbeda pendapat tentang caranya: Hanafi mengarahkan almarhum ke kanan seperti di makam; jika itu tidak memungkinkan, ia harus berbaring telentang dan mengangkat kepalanya sedikit. Para Malik berada di sebelah kanannya, lalu kiri, lalu punggungnya. Para Shafi'i berada di sisi kanan seperti di makam, lalu di kiri, lalu di posisi berbaring. Para Hanbal berada di sisi kanan sesuai pandangan yang benar terhadap sekolah, atau berbaring. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15384} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15385}
+## Turning the body to the qibla
+All agree it is recommended to turn the body towards the qibla, but they differ on how. The Hanafis lay it on its right side as in the grave, or on its back with the head raised slightly. The Malikis use the right side, then the left, then the back. The Shafi'is use the right side as in the niche, then the left, then the back. The Hanbalis use the right side in the sounder school view, or the back. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15384} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15385}
 
-## Menutupi jenazah almarhum saat mencuci
-Para ahli hukum merekomendasikan menutupi almarhum saat mencuci, tetapi berbeda pendapat mengenai ukuran yang disembunyikan: Hanafi menutupi bagian pribadi yang besar, Maliki menutupi area antara pusar dan lutut, Shafi'i menutupi seluruh tubuh dengan pakaian ringan kecuali dilarang, dan Hanbalis menutupi area antara pusar dan lutut. Hakim mengatakan bahwa pakaian harus dicuci dengan kemeja tipis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15384} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15385} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386}
+## Covering the body while washing
+The jurists recommend covering the body during washing, and differ on the part to cover: the Hanafis cover the heavy awra, the Malikis cover from the navel to the knee, the Shafis cover the whole body with a light cloth except for one in the state of pilgrimage, and the Hanbalis cover from the navel to the knee. Al-Qadi says the body should be washed in a thin shirt. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15384} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15385} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386}
 
-## Membaca Al-Qur'an di Kematian
-Hanafi dan Malik secara eksplisit menyatakan bahwa tidak suka membaca Al-Qur'an di atas almarhum setelah kematian dan sebelum mencuci mereka, sementara Hanbal berpendapat bahwa disarankan untuk membaca Surah Yaseen dan Al-Fatiha menurut mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386}
+## Reading the Qur'an beside the dead
+The Hanafis and Malikis dislike reading the Qur'an beside the dead before washing; the Hanbalis recommend reading the chapter of Ya Sin and the opening chapter beside the dead. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386}
 
-## Kewajiban komunal: mencuci, menutupi, kehamilan, dan pemakaman
-Para ahli hukum sepakat bahwa mencuci seorang Muslim adalah kewajiban kolektif menurut mayoritas, begitu juga dengan menutupi, menggendongnya, dan menguburnya. Mereka berbeda pendapat mengenai metode membawa dan jumlah pembawa anak, dan keputusan tentang pemakaman ditentukan berdasarkan lokasi spesifik mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386}
+## Washing, shrouding, carrying and burying as collective duties
+The majority hold that washing a Muslim is a collective obligation, and the same is true of shrouding, carrying and burying; the manner of carrying and the number of bearers differ. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386}
 
-## Penggalian makam dan pemindahan korban
-Para ahli hukum telah setuju untuk melarang penggalian makam kecuali untuk alasan dan tujuan yang sah, seperti jika tanah atau kain kafan diambil alih atau properti jatuh ke dalamnya. Hanafi, Shafi'i, dan Hanbal secara mutlak melarang pemindahan jenazah setelah pemakaman, dan Malili mengizinkannya dengan syarat tertentu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15387}
+## Exhumation and moving the dead
+The jurists forbid digging up a grave except for a valid reason, such as land or a shroud taken unlawfully or property that has fallen into the grave. The Hanafis, Shafi'is and Hanbalis forbid moving a body after burial in all cases; the Malikis allow it on conditions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15387}
 
-## Melempar orang mati
-Mayoritas ahli hukum berpendapat bahwa siapa pun yang melempar orang mati akan dikenai hukuman, dan mereka berbeda pendapat mengenai siapa yang berhak menuntut hukuman: menurut Hanafi, prinsip dan cabangnya adalah mereka yang garis keturunannya dapat difitnah; menurut Maliki, anak meskipun masih muda; ayah jika dia tinggi; kemudian ahli waris; menurut Syafi'i, ada perbedaan pendapat dalam menentukan ahli waris; dan menurut Hanbali, anak laki-laki adalah jika ibunya diusir setelah kematiannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15387} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15388}
+## Slander of the dead
+Most jurists hold that whoever slanders the dead is liable to the hadd penalty. The Hanafis give the claim to the lineal kin whose descent is touched; the Malikis give it to the children, however far down, and the father, however far up, then to the agnates; the Shafi'is give it to the heirs, with differences over who; the Hanbalis give the son the claim when his mother is slandered after her death. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15387} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15388}
 
-## Mencukur rambut orang mati dan memangkas kukunya
-Para ahli hukum memiliki aturan rinci tentang mencukur rambut almarhum, menyisirnya, atau mengepang rambut wanita, dan mereka berbeda pendapat mengenai aturan pemotongan kuku, serta rincian yang ditentukan di lokasinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15388}
+## Shaving and nails
+The jurists differ on shaving or combing the dead, plaiting a woman's hair, and trimming the nails; these are treated under their own entries. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15388}
 
-## Keguguran dan Doa untuk Orang Mati di Masjid
-Para ahli hukum sepakat bahwa keguguran terjadi jika ghusl dimulai dengan shalat atasnya, tetapi ada perbedaan pendapat tentang hal lain. Hanafi dan Malik tidak suka membawa almarhum ke masjid dan berdoa untuk mereka, dan Shafi'i serta Hanbalis mengizinkannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15388} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15389}
+## Miscarriage and prayer in the mosque
+All agree that a miscarriage which cries out is washed and prayed over; beyond that there is difference. The Hanafis and Malikis dislike bringing the dead into a mosque and praying there; the Shafi'is and Hanbalis allow it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15388} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15389}
 
-## Kemurnian tubuh orang mati
-Mayoritas Hanafi berpendapat bahwa orang yang telah meninggal menjadi tidak murni dengan darah yang tertumpah, dan dikatakan bahwa kemurniannya adalah baru. Hanafi menceritakan sebuah hadis bahwa seorang mukmin tidak najis hidup maupun mati, dan Muhammad ibn Shuja' al-Thalji berpendapat bahwa ia tidak menjadi najis. Para Malik dalam Al-Mu'tamid, Syafi'i dalam Al-Azhar, dan Hanbalis dalam Sahih berpendapat bahwa orang yang telah meninggal seseorang disucikan, dengan mengutip ayat yang menghormati anak-anak Adam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15389} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15390}
+## Purity of the body
+Most Hanafis hold that the dead becomes impure by death, through the flowing blood; some say the impurity is one of ritual state, and Muhammad ibn Shuja' al-Thalji holds that the human corpse is not made impure. The Malikis (in the adopted view), the Shafi'is (in the sounder view) and the Hanbalis (in the sound view) hold the corpse of a human pure, citing the verse on the honour of the children of Adam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15389} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15390}
 
-## Putusan tentang apa yang jelas dari manusia
-Mayoritas ahli hukum berpendapat bahwa apa yang jelas dari manusia dianggap sebagai kemurnian atau ketidakmurnian. Hanafi menganggap rambut yang tidak dicabut murni adalah murni tulang, saraf, gigi, dan kuku; Maliki menganggapnya murni dalam pandangan relian; Shafi'i menganggapnya mati dalam kemurnian; dan Hanbal memasukkannya secara keseluruhan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15391}
+## Parts cut from the body
+Most jurists hold that a part cut from a human takes the rule of the whole. The Hanafis hold unplucked hair pure, while bone, sinew, tooth and nail are pure; the Malikis hold such parts pure; the Shafi'is and Hanbalis follow the rule of the whole. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15391}
 
-## Mencuci apa yang ditemukan dari almarhum dan mendoakan mereka
-Syafi'i dan Hanbalis menyatakan bahwa jika ditemukan orang yang telah meninggal, mereka harus melakukan ritual mencuci dan berdoa di atasnya. Mereka menggunakan doa Umar di atas tulang di Levant. Hanafi juga menyatakan bahwa jika ditemukan kepala atau belah, seseorang tidak boleh mencuci atau berdoa di atasnya kecuali lebih dari setengahnya hadir. Umat Malik mengatakan bahwa kurang dari dua pertiga tubuh tidak boleh dicuci. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15391} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15392}
+## Washing and praying over part of a body
+The Shafi'is and Hanbalis wash and pray over a found part of the dead, citing reports about bones and heads in the time of the Companions. The Hanafis wash and pray only when more than half the body is present, and the Malikis require two thirds. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15391} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15392}
 
-## Perjuangan antara yang mati dan yang hidup
-Para ahli hukum sepakat bahwa jika air milik salah satu dari mereka, maka ia lebih berhak mendapatkannya. Jika diperbolehkan, para Hanafi menentukan antara janabah (janab), yang baru diinovasi, dan yang telah meninggal. Dalam Miliki, almarhum lebih diutamakan daripada ulama hadis yang masih hidup, dan menurut syafi'i, yang telah meninggal lebih diutamakan jika air diperbolehkan karena itu adalah akhir dari penyucian. Dalam sebuah riwayat dari Ahmad, yang hidup lebih diutamakan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15392} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15393}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan bahwa di antara hak terbesar yang harus dipenuhi adalah hak mereka yang telah meninggal, dan di antara hak almarhum terhadap Muslim adalah pembacaan, pencucian, pembantaian, doa untuknya, pemakaman, ucapan belasungkawa, memenuhi kehendaknya, dan mengambil inisiatif untuk melunasi hutangnya. {cite:islamenc 114/22444}
+## Competing claims to water
+When a dead person, a person in major impurity, a menstruating woman and a person in minor impurity share water that is not enough for all, the owner has first claim. Where the water is free, the Hanafis give the major-impure first, the Malikis give the dead priority over a living person, and the Shafi'is give the dead priority, as the closing act of purity; a view of Ahmad gives priority to the living. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15392} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15393}

@@ -2,11 +2,10 @@
 id: person/ibn-al-sarraj
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-sarraj.md}
+translators: []
 ---
-## Ringkasan
-Abu Bakr Muhammad ibn al-Sari ibn Sahil, yang dikenal sebagai Ibn al-Sarraj al-Nahawiyya, mempelajari sastra dari Abu al-Abbas al-Mubarrad dan lainnya, dan dari dirinya ia mengambil sejumlah tokoh terkemuka—termasuk Abu Sa'id al-Sirafi dan Ali ibn Isa al-Rumani—sementara al-Jawahiri mengutip banyak ayat darinya dalam Siha. {cite:wafayat-ayan}
+## Summary
+Abu Bakr Muhammad b. al-Sarri b. Sahl, known as Ibn al-Sarraj the grammarian; he took adab from Abu'l-'Abbas al-Mubarrad and others, and a company of notables took from him — Abu Sa'id al-Sirafi and 'Ali b. 'Isa al-Rummani among them — while al-Jawhari transmitted many passages from him in the Sihah. {cite:wafayat-ayan}
 
-## Karya
-Karya-karya tata bamatikalnya yang terkenal meliputi *Kitab al-Usul* — salah satu karya terbaik yang ia tulis di bidang ini dan tempat yang mengalami kekacauan — *Jamal al-Asl*, *Al-Majalla*, *Al-Ishtiqaq*, sebuah komentar atas kitab Sabbawiyyas, *Ihtijaj al-Qarah*, *Al-Shir wa al-Sha'ara*, serta risalah tentang angin, udara, api, keindahan, dan keterkaitan; ia berbicara tentang horor. {cite:wafayat-ayan}
+## Works
+His famed grammatical works include the *Kitab al-Usul* — among the finest composed in this field and the resort when transmission is disturbed — *Jumal al-usul*, *al-Mujaz*, *al-Ishtiqaq*, a commentary on Sibawayh's book, *Ihtijaj al-qurra'*, *al-Shi'r wa'l-shu'ara'*, and treatises on wind, air, fire, camels and interconnections; he lisped the ra'. {cite:wafayat-ayan}

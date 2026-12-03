@@ -2,19 +2,18 @@
 id: work/bad-al-amali
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/bad-al-amali.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
-## Ringkasan
-Badd al-'Ummali fi 'Ilm al-Mu'tiqad, sebuah puisi pendidikan yang dikaitkan dengan Ali ibn Uthman al-Ashi al-Farghani al-Hanafi (meninggal sekitar tahun 575 H) — seratus tujuh puluh empat baris al-Rajaz yang merangkum gelar-gelar kredo Hanafi yang matang; salah satu murid awal al-Mutaween {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+## Summary
+Bad' al-Amali in the science of creed, a didactic poem attributed to Ali ibn Uthman al-Ushi al-Farghani al-Hanafi (d. ca. 575 AH) — a hundred and seventy-four rajaz lines summing the headings of Maturidi Hanafi belief; one of the first student mutun {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## Penulis
-Penulis: Awal cerita dikaitkan dengan Al-Washi al-Farghani, dan ada diskusi di antara para ulama mengenai atribusinya kepadanya.
+## The author
+المؤلف: ينسب البدء إلى الأوشي الفرغاني وفي نسبته إليه كلام عند المحققين.
 
-## Komentar dan Pengajaran
-Buku ini memuat komentar, termasuk komentar oleh Mulla Ali al-Qari tentang 'Cahaya Orang Berbudi Luhur' dan komentar atas catatan pinggir dari para sarjana kemudian. {cite:al-mutun-al-ilmiyya-azhar}.
+## Commentaries and teaching
+عليها شروح منها شرح الملا علي القاري «ضوء المعالي» وشروح حواشي المتأخرين {cite:al-mutun-al-ilmiyya-azhar}.
 
-## For young visitors
-Bad al-Amali adalah puisi Hanafi profesional yang dihafal di sekolah-sekolah.
+## For younger visitors
+Bad' al-Amali is the Hanafi creed poem memorised in the schools.
 

@@ -2,10 +2,9 @@
 id: person/muhriz-ibn-nadhla
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhriz-ibn-nadhla.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Muharraz ibn Nadhlah ibn Abdullah ibn Murrah, dari Banu Ghanam dari Asad ibn Khuzaymah, yang dikenal sebagai Al-Akhram al-Asadi, dan kunya Abu Nadhlah, adalah sahabatnya, salah satu yang paling berani mereka, yang menyaksikan Badr. {cite:al-aalam v.5 p.284}
+## Overview
+Muhriz ibn Nadhla ibn Abd Allah ibn Murra, of the Banu Ghanm of Asad ibn Khuzayma, known as al-Akhram al-Asadi with the kunya Abu Nadhla, was a Companion and one of their valiant, present at Badr. {cite:al-aalam v.5 p.284}
 
-Ia tewas oleh Abd al-Rahman ibn 'Uyaynah al-Fazari dalam Pertempuran Dhi Qard pada tahun 6 H (627 M). {cite:al-aalam v.5 p.284}
+He was killed by Abd al-Rahman ibn 'Uyayna al-Fazari at the raid of Dhu Qarad in 6 AH (627 CE). {cite:al-aalam v.5 p.284}
