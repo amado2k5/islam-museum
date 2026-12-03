@@ -2,21 +2,21 @@
 id: concept/inheritance-of-prophethood
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/inheritance-of-prophethood.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/inheritance-of-prophethood.md}
 ---
 
 ## Résumé
-Dans son commentaire du verset relatif à l'alliance du leadership [[passage/quran-2-124|Al Baqara 124]], Sha'rawi s'interroge sur l'héritage du leadership religieux : se transmet-il par descendance ou par application de la loi ? Il soutient qu'il s'agit ici d'un héritage fondé sur les actes {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1529}.
+Al-Shaarawi discute dans l'interprétation du verset de l'Imamat ([[passage/quran-2-124|Al-Baqarah 124]]) Question sur qui hérite de l'Imamat en religion : Est-ce hérité par le sang et la descendance, ou par l'application d'une méthodologie ? Il estime qu'ici l'héritage est l'héritage des actions {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1529}.
 
-## La requête d'Abraham et sa réponse
-Sha'rawi rapporte qu'Abraham a pleinement accompli son devoir et que Dieu l'a établi chef du peuple. Abraham a alors demandé que le leadership soit transmis à sa descendance. La réponse fut que l'alliance ne s'étend pas aux injustes parmi eux, car le leadership ne se transmet pas comme un bien. Il revient à celui qui applique la loi avec rigueur {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1530}.
+## La demande d'Ibrahim et sa réponse
+Al-Shaarawi a dit qu'Ibrahim a accompli ses devoirs de la meilleure façon, donc Allah l'a nommé imam pour le peuple, et il a donc demandé que l'imam reste avec ses descendants. La réponse est que l'alliance ne nuit pas aux oppresseurs issus des descendants, car le sacerdoce n'est pas hérité comme un héritage de richesse, mais transmis par ceux qui appliquent pleinement cette méthodologie {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1530}.
 
-## Salman et la famille
-Sha'rawi cite les paroles du Prophète à Salman al-Farisi, selon lesquelles Salman est « des nôtres, de la famille ». Il interprète ces paroles comme signifiant que le Prophète inscrit Salman dans l'héritage prophétique, c'est-à-dire l'application de la loi, plutôt que dans une nation ou une lignée {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1530}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1531}. Il précise que ce hadith figure dans le Mustadrak d'al-Hakim et le Mu'jam al-Kabir d'al-Tabarani ; ces références n'ont toutefois pas encore été vérifiées par rapport aux textes originaux (needs_source).
+## Salman et sa famille
+Al-Shaarawi cita la déclaration du Prophète à Salman al-Farsi selon laquelle il « venait de nous, Ahl al-Bayt », et expliqua que le Prophète la reliait à l'héritage prophétique, à savoir l'application de la méthodologie, et non de l'ethnie ou de la lignée {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1530}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1531}. Il est mentionné que ce hadith se trouve dans Al-Mustadrak et Al-Mu'jam Al-Kabir, et cette référence n'a pas été vérifiée à partir de la source originale (needs_source).
 
 ## Le fils de Noé
-Sha'rawi note que Noé demanda que son fils soit sauvé et qu'il lui fut répondu que ce dernier n'était pas de sa famille, car ses actes n'étaient pas justes. Dieu ne déclara pas qu'il n'était pas juste, mais attribua la situation à ses actions. Il en conclut qu'appartenir à un prophète se fait en suivant sa loi {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1531}.
+Al-Shaarawi a dit que Noé cherchait le salut de son fils, et la réponse lui vint : son fils était indigne parce que ses actes étaient erronés, et que la vérité ne disait pas qu'il était un travailleur injuste, mais liait plutôt la question à l'œuvre. De cela, il conclut que l'affiliation aux prophètes se fait par l'action selon leurs lois {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1531}.
 
-## Note concernant cette entrée
-Il s'agit de l'interprétation de Sha'rawi uniquement, tirée d'une copie numérisée dont l'édition n'est pas encore vérifiée, et présentée sous son nom. Les points de vue qui lient le leadership à la lignée, ainsi que les analyses académiques du leadership dans l'islam primitif, n'ont pas été ajoutés et nécessitent des sources citées (needs_source). Voir également [[person/ibrahim|Abraham]] et [[person/nuh|Noé]].
+## Note d'entrée
+Ce n'est que la lecture d'Al-Shaarawi, tirée d'une photocopie dont l'édition n'a pas été vérifiée, et qui lui est présentée avec attribution. Aucune présentation n'a été ajoutée pour ceux qui pensent que l'Imamat descendait par lignée, ni pour une lecture académique, car ces aspects nécessitent une référence particulière (needs_source). Voir aussi [[person/ibrahim|Ibrahim]]، و [[person/nuh|Noah]].

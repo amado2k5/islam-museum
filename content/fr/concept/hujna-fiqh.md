@@ -2,15 +2,15 @@
 id: concept/hujna-fiqh
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/hujna-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/hujna-fiqh.md}
 ---
 ## Résumé
-Hujna signifie défaut et laideur au sens lexical. Chez les chevaux, le hajin est le poulain d'une jument non arabe et d'un étalon ; chez les humains, il s'agit d'un enfant né d'un père arabe et d'une mère non arabe. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16447}
+En termes de langage, hybride signifie honte et mal, et cheval hybride est un cheval avec lequel ils naissent, tandis que les hybrides sont entre des personnes ayant un père arabe et des mères non arabes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16447}
 
-## étiquette du discours
-Un bon discours évite de nommer ouvertement les choses dégoûtantes et utilise des euphémismes qui en transmettent le sens. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16448}
+## Étiquette de la parole
+C'est une question d'étiquette pour le locuteur d'éviter de révéler ce qui est offensant, donc je rejette les erreurs désagréables avec de belles phrases qui aident à comprendre le but. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16448}
 
-## La part du butin d'un cheval hybride
-Les hanafites, les malikites et les chaféites attribuent à un cheval hybride la même part qu'à un cheval arabe. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16448}
-Les Hanbalites font la distinction suivante : un cavalier sur un cheval arabe (ateeq) reçoit trois parts ; sur un hajin, un muqraf ou un birdhawn, il en reçoit deux, une pour lui et une pour le cheval. Ils se fondent sur un récit de Khalid ibn Ma'dan, transmis comme mursal dans le Marasil d'Abu Dawud. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16449}
+## Flèches hybrides de cheval de Booty
+Hanafi, Maliki et Shafi'i soutiennent que l'hybride persan contribue à égalité avec la Perse arabe. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16448}
+Hanbal est différent : les anciens cavaliers arabes ont trois flèches, et les hybrides, maqrf et bardun en ont deux : une pour eux-mêmes et une pour leur cheval. Ils s'appuient sur le hadith de Khalid ibn Ma'dan, qui est un mursal narré par Abu Dawud en marasil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16449}

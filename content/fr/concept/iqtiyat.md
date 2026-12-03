@@ -2,18 +2,19 @@
 id: concept/iqtiyat
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/iqtiyat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/iqtiyat.md}
 ---
 ## Définition
-Iqtiyat signifie consommer les aliments de base (qut), ceux qui permettent à une personne de survivre, comme le blé ou le riz. Les aliments de base sont ceux qui sont aptes à nourrir le corps de façon régulière, contrairement à ceux qui ne le nourrissent qu'occasionnellement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
+Le langage de la nutrition est la nourriture, et la nourriture est ce qui est consommé pour soutenir le bétail, comme le blé et le riz. Les choses durables sont celles qui valent la peine d'être nourries en permanence, contrairement à ce qui devient la nourriture corporelle, qui n'est pas toujours le cas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
 
-Les juristes utilisent le mot dans son sens lexical. Al-Dusuqi définit un aliment de base comme ce qui permet au corps de survivre et d'éviter la décomposition lorsqu'on ne s'en nourrit que de façon limitée. Les aliments en général constituent une catégorie plus large. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
+Les spécialistes du droit utilisent « al-iqtiyat » dans son sens linguistique, tel que défini par al-Dusuqi comme ce que les structures utilisent afin qu'elles ne se détériorent pas si elles sont limitées à cela. La nourriture est plus large qu'une simple nécessité de la vie. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
 
-## Là où les juristes le traitent
-- Zakat : il n’y a pas de désaccord sur le fait que la zakat est due sur les récoltes et les fruits qui sont des aliments de base et qui peuvent être stockés. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
-- Vente de biens usuraires : la plupart des juristes ne considèrent pas le fait d’être un aliment de base comme une cause d’usure ; les Malikites considèrent à la fois les aliments de base et les aliments stockables comme une cause d’usure. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
-- Accumulation abusive : les juristes s’accordent à dire que l’accumulation abusive de produits de première nécessité est interdite, la plupart la jugeant illégale, et la plupart estiment que l’accumulation abusive ne s’applique qu’aux produits de première nécessité. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
+## Rechercher l'emplacement
+Les experts juridiques discutent de la vie en trois endroits :
 
-Les détails concernant l'accumulation compulsive se trouvent dans l'article correspondant. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
+- Zakat : Il n'y a pas de divergence d'opinion concernant son obligation envers les plantes et les fruits s'ils proviennent de la nourriture et sont stockés pour la nourriture. Quant aux non-aliments, certains types d'aliments sont considérés comme du zakat selon certains juristes mais pas d'autres. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
+- Vente de l'usure : La majorité des experts juridiques ne considèrent pas l'usure comme une raison d'usure, tandis que l'école Maliki considère l'usure comme une pratique de l'usure et de l'épargne. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
+- Monopole : Les experts juridiques s'accordent sur l'interdiction des monopoles alimentaires, la plupart étant interdits, tandis que la plupart estiment que les monopoles ne s'appliquent qu'aux aliments. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
+
+Le monopole a été expliqué en détail à sa place, et voir (Monopole). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}

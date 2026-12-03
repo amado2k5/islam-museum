@@ -2,14 +2,14 @@
 id: concept/how-long-to-exercise
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/how-long-to-exercise.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/how-long-to-exercise.md}
 ---
 ## Résumé
-Ibn Sina fixe la mesure de l'exercice par trois choses : la couleur pendant qu'elle continue de s'améliorer, les mouvements pendant qu'ils sont légers et l'état des organes et leur gonflement pendant qu'il continue de croître ; lorsque ceux-ci commencent à tomber et que la sueur chaude se transforme en une suintement continu, l'exercice doit s'arrêter {cite:canon-ibn-sina-print-v1 pp.224-225}.
+Ibn Sina définissait l'échelle de l'exercice en fonction de trois choses : la couleur à mesure qu'elle s'améliore, le léger mouvement, ainsi que l'état et le gonflement des membres pendant la croissance ; lorsque ces organes commencent à se détacher et que la vapeur de la sueur se transforme en liquide écoulant, l'exercice doit être interrompu {cite:canon-ibn-sina-print-v1 pp.224-225}.
 
-## Les trois signes
-Trois choses sont surveillées dans la mesure de l'exercice : premièrement la couleur, qui, tant qu'elle s'améliore, signifie qu'il est encore tôt ; deuxièmement les mouvements, qui, tant qu'ils sont légers, signifient qu'il est encore tôt ; troisièmement l'état des organes et leur gonflement, qui, tant qu'il augmente, signifie qu'il est encore tôt {cite:canon-ibn-sina-print-v1 p.224}.
+## Trois signes
+Trois éléments ont été suivis sur l'échelle d'entraînement : premièrement, la couleur, qui, bien qu'en amélioration, signifie qu'il est encore tôt ; deuxièmement, le mouvement, qui, bien que léger, signifie qu'il est encore tôt ; troisièmement, l'état et le gonflement de l'organe, qui, bien que déjà développé, signifie encore que l'organe est encore prématuré {cite:canon-ibn-sina-print-v1 p.224}.
 
-## Quand s'arrêter
-Lorsque ces états commencent à disparaître et que la sueur chaude se transforme en un écoulement fluide, l'exercice doit être arrêté {cite:canon-ibn-sina-print-v1 pp.224-225}.
+## Quand est-ce que ça va s'arrêter ?
+Lorsque cette condition commence à s'estomper et que la vapeur de sueur se transforme en liquide, vous devriez arrêter de faire de l'exercice {cite:canon-ibn-sina-print-v1 pp.224-225}.

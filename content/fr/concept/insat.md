@@ -2,17 +2,17 @@
 id: concept/insat
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/insat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/insat.md}
 ---
 ## Définition
-Lexicalement et dans l'usage, Insat signifie le silence destiné à l'écoute ; certains le définissent simplement comme le silence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3505}
+Les sciences humaines, en termes d'admiration et d'usage, sont silencieuses pour être entendues ; certaines personnes le définissent simplement comme le silence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3505}
 
-## Termes associés
-- Istima' : l'intention d'écouter afin de comprendre ou de tirer profit de ce qui est entendu. Insat est le silence accompagné de cette intention. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3505}
-- Sama' : l'ouïe, qui ne requiert pas d'intentionnalité envers ce qui est entendu, contrairement à insat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
+## Termes connexes
+- « Estima » : l'intention d'écouter afin de comprendre ou de tirer profit de ce qui est entendu. L'humanité est silencieuse face à cette intention. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3505}
+- Al-Sama : Écouter, ce qui ne nécessite pas d'intention quant à ce qui est entendu, tandis que les femmes le font. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
 
-## Là où l'insat s'applique
-- Le sermon du vendredi : la majorité considère qu’une attention silencieuse est obligatoire pour ceux qui y assistent ; la question est sujette à controverses et comporte des détails. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
-- Les sermons de l'Aïd : les hanafites et les chaféites les considèrent comme le sermon du vendredi ; les malikites les recommandent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
-- Récitation du Coran : la loi exige un silence attentif, tant pendant la prière lorsque l’imam récite à haute voix qu’en dehors, sur la base de la sourate al-A’raf (7:204). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
+## Si l'assurance s'applique
+- Sermon du vendredi : La majorité accorde une attention silencieuse aux personnes présentes ; ce problème implique des disputes et des détails. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
+- Sermon de l'Aïd al-Fitr : Hanafi et Shafi'i le traitent comme un sermon du vendredi ; Maliki considère cela comme une recommandation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
+- Récitation du Coran : Faites attention au silence qui recherche la charia, tant pendant la prière lorsque l'imam récite à voix haute qu'en dehors de la charia, selon la sourate Al-'Arf (7:204). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}

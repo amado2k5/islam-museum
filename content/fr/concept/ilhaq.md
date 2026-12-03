@@ -2,23 +2,23 @@
 id: concept/ilhaq
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/ilhaq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ilhaq.md}
 ---
 ## Définition
-Le terme « ilhaq », au sens lexical, signifie : « Je l’y ai attaché » signifie que je l’ai fait suivre jusqu’à ce qu’il rattrape le tout. Les juristes et les usulis l’utilisent pour rattacher des branches à des racines par analogie, et, employé seul, il désigne généralement l’attribution de la lignée d’un enfant. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3319}
+En langage, « al-ihaq » signifie suivre ; on dit : « Je l'attache à lui » si vous le suivez jusqu'à ce qu'il l'atteigne. Les juristes et juristes utilisent la « connexion » des branches avec ces principes comme analogie, et le terme « al-i'tihaq » est employé comme généralisation pour désigner la relation des enfants dans la lignée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3319}
 
-## Deux sens
-- Analogie : attacher une branche à une racine par une cause commune, de sorte que la décision s'applique à ses conditions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3320}
-- L'attribution d'une personne de lignée inconnue à celui qui la revendique, selon les conditions énoncées sous la rubrique « lignée ». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3320}
+## Signification
+- Analogie : Attacher une branche à l'original parce qu'il existe une cause commune qui fait que la décision dépasse sa condition, à savoir imposer quelque chose à une autre personne en appliquant la décision pour un but commun. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3320}
+- Lier une personne à un parent inconnu au demandeur, conformément aux conditions connues dans le chapitre sur la généalogie. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3320}
 
-## Deux méthodes d'analogie
-La première méthode supprime la différence qui influe sur la décision, de sorte que le cas non mentionné est couvert sans que la cause soit précisée ; les spécialistes divergent quant à savoir s’il s’agit d’une analogie. La seconde méthode nomme la cause commune et démontre son existence au sein de la branche concernée ; il est généralement admis qu’il s’agit d’une analogie. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3320}
+## Deux façons de mesurer
+Premièrement : Éliminer les différences influentes dans les décisions, afin d'inclure ce qui n'est pas dit sans avoir à mentionner des causes universelles, et il y a un désaccord sur le fait de le nommer par analogie. Deuxièmement : il mentionne l'universel et clarifie son existence dans des branches, qui sont connues nommées par analogie. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3320}
 
-## Exemples
-- Le fœtus d'un animal abattu rejoint sa mère s'il est complètement formé et meurt lors de l'abattage de celle-ci ; c'est l'avis des Malikites, des Chafi'ites, des Hanbalites et des deux compagnons d'Abou Hanifa, qui affirment que « l'abattage du fœtus équivaut à l'abattage de sa mère ». Abou Hanifa et Zufar sont d'un avis contraire et exigent que le fœtus soit trouvé vivant et abattu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3320}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3321}
-- Les jeunes animaux d'élevage sont inclus dans la zakat des adultes lorsqu'ils sont avec eux et qu'une année s'est écoulée ; si tous les animaux sont jeunes, les juristes divergent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3321}
-- Accessoires d'une vente : le fœtus suit sa mère lors de la vente et n'est pas vendu seul ; le droit de passage et les droits d'eau suivent la terre ; le veau d'une vache laitière suit sa mère ; les arbres suivent la terre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3321}
+## Exemple
+- Associer un fœtus femelle à sa mère si elle est pleinement formée et meurt en abattant sa mère est l'opinion des Maliki, Shafi'i, Hanbali et des Compagnons, basée sur le hadith : « La zakat du fœtus est la naissance de sa mère. » Abu Hanifa n'était pas d'accord et expira que le fœtus n'est pas considéré comme valide à moins d'être trouvé vivant et abattu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3320}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3321}
+- Donner de petits leviers aux adultes concernant l'obligation de zakat s'ils les rejoignent et que l'année lunaire se termine, et si tous les enfants sont mineurs, les juristes divergent quant à l'obligation de zakat envers eux. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3321}
+- Attribution des biens à vendre : Le fœtus est inclus dans la vente de la mère en fonction des personnes à charge, non exclu ; le droit de circuler et de boire est inclus dans la vente du terrain ; les veaux achetés pour le lait sont inclus dans la vente parentale ; et le planteur est inclus dans la vente du terrain. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3321}
 
-## Lieux associés
-L'Ilhaq est traité par analogie, par vente (rattachement du fruit à l'arbre et du fruit non mûr au fruit mûr), par lignée et par religion lorsque les parents ont des croyances différentes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3321}
+## Rechercher l'emplacement
+L'accent est examiné de manière analogue, dans les ventes (ajouter des fruits à l'arbre, et des fruits dont la compatibilité n'a pas été aussi bien prouvée qu'il n'en paraît), dans la lignée, et dans la religion si les parents sont de confessions différentes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3321}
