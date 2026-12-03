@@ -2,16 +2,17 @@ id: person/ibn-al-khayyat
 class: person
 label: { ar: "ابن الخياط", en: "Ibn al-Khayyat", es: "Ibn al-Khayyat", fr: "Ibn al-Khayyat", ur: "ابن الخیاط" }
 summary:
-  ar: "أبو عبد الله أحمد بن محمد بن علي بن يحيى بن صدقة التغلبي، المعروف بابن الخياط الشاعر الدمشقي الكاتب؛ كان من الشعراء المجيدين، طاف البلاد وامتدح الناس ودخل بلاد العجم، واجتمع بأبي الفتح بن حيوس ببعلبك فعرض عليه شعره فدلّه على موضع إجادته {cite:wafayat-ayan}."
-  en: "Ibn al-Khayyat al-Dimashqi — katib-poet who toured the lands for patrons and showed his verse to Ibn Hayyus at Baalbek {cite:wafayat-ayan}."
-  es: "Ibn al-Khayyat al-Dimashqi - poeta katib que recorrió las tierras en busca de patrocinadores y mostró sus versos a Ibn Hayyus en Baalbek {cite:wafayat-ayan}."
-  fr: "Ibn al-Khayyat al-Dimashqi - poète katib qui a parcouru les terres pour trouver des mécènes et a montré ses vers à Ibn Hayyus à Baalbek {cite:wafayat-ayan}."
-  ur: "ابن الخیاط الدمشقی - کاتب شاعر جس نے سرپرستوں کے لیے زمینوں کی سیر کی اور بعلبک میں ابن حیوس کو اپنی آیت دکھائی۔"
-  tr: "Ebu Abdullah Ahmed ibn Muhammed ibn Ali ibn Yahya ibn Sadaqah al-Taghlibi, Şamlı şair ve yazar olarak bilinen İbn al-Khayyat; seçkin şairlerden biriydi. Topraklarda dolaştı, halkı övdü, Arap olmayanların topraklarına girdi ve Baalbek'te Ebu el-Feth ibn Hayyus ile buluştu; o da şiirlerini sundu ve onu ustalık yerine yönlendirdi {cite:wafayat-ayan}."
-  id: "Abu Abdullah Ahmad ibn Muhammad ibn Ali ibn Yahya ibn Sadaqah al-Taghlibi, dikenal sebagai Ibn al-Khayyat, penyair dan penulis Damaskus; ia adalah salah satu penyair terkemuka. Ia menjelajahi negeri-negeri, memuji rakyat, memasuki tanah non-Arab, dan bertemu dengan Abu al-Fath ibn Hayyus di Baalbek, yang membawakan puisinya kepadanya dan membimbingnya ke tempat penguasaannya {cite:wafayat-ayan}."
+  ar: "أبو عبد الله أحمد بن محمد بن علي بن يحيى بن صدقة التغلبي، المعروف بابن الخياط الشاعر الدمشقي الكاتب؛ كان من الشعراء المجيدين، طاف البلاد وامتدح الناس ودخل بلاد العجم، واجتمع بأبي الفتيان ابن حيوس بحلب فعرض عليه شعره فقال له إن هذا الشاب قد نعاه إلى نفسه {cite:wafayat-ayan vol. 1 p. 145}."
+  en: "Ibn al-Khayyat al-Dimashqi, a poet and secretary of Damascus who toured the lands praising patrons and showed his verse to Ibn Hayyus at Aleppo {cite:wafayat-ayan vol. 1 p. 145}."
+  es: "Ibn al-Khayyat al-Dimashqi, poeta y secretario de Damasco que recorrió las tierras elogiando a mecenas y mostró sus versos a Ibn Hayyus en Alepo {cite:wafayat-ayan vol. 1 p. 145}."
+  fr: "Ibn al-Khayyat al-Dimashqi, poète et secrétaire de Damas qui a parcouru les terres en louant des mécènes et a montré ses vers à Ibn Hayyus à Alep {cite:wafayat-ayan vol. 1 p. 145}."
+  ur: "ابن الخیاط الدمشقی، دمشق کے شاعر اور کاتب جنھوں نے ممدوحین کی مدح کرتے ہوئے ملکوں کی سیر کی اور حلب میں ابن حیوس کو اپنا کلام دکھایا۔"
+  tr: "Ebu Abdullah Ahmed ibn Muhammed ibn Ali ibn Yahya ibn Sadaqah al-Taghlibi, Şamlı şair ve yazar olarak bilinen İbn al-Khayyat; seçkin şairlerden biriydi. Topraklarda dolaştı, halkı övdü, Arap olmayanların topraklarına girdi ve Halep'te Ebu'l-Fityan ibn Hayyus ile buluştu, ona şiirlerini sundu; İbn Hayyus ona bu gencin kendi ölümünü kendisine haber verdiğini söyledi {cite:wafayat-ayan vol. 1 p. 145}."
+  id: "Abu Abdullah Ahmad ibn Muhammad ibn Ali ibn Yahya ibn Sadaqah al-Taghlibi, dikenal sebagai Ibn al-Khayyat, penyair dan penulis Damaskus; ia adalah salah satu penyair terkemuka. Ia menjelajahi negeri-negeri, memuji rakyat, memasuki tanah non-Arab, dan bertemu dengan Abu al-Fityan ibn Hayyus di Aleppo, kepada siapa ia membacakan puisinya; Ibn Hayyus berkata bahwa pemuda ini telah mengabarkan kematiannya sendiri kepadanya {cite:wafayat-ayan vol. 1 p. 145}."
 gender: male
 wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
+born: { edtf: "1058/1059", hijri: "0450", calendar: julian, precision: year, status: tradition, derived: true, note: "450 AH in Damascus (Wafayat vol. 1 p. 147); the Gregorian years are derived from the Hijri year.", sources: [source/wafayat-ayan] }
 died:
   edtf: "1123-10~"
   hijri: "0517-09"
@@ -19,10 +20,11 @@ died:
   precision: month
   status: tradition
   derived: true
-  note: "توفي في رمضان سنة سبع عشرة وخمسمائة بدمشق {cite:shadharat-dhahab p. 535}؛ التحويل مشتق."
-  sources: [source/shadharat-dhahab]
+  note: "توفي في رمضان سنة سبع عشرة وخمسمائة بدمشق {cite:shadharat-dhahab p. 535}؛ وعند ابن خلكان في حادي عشر رمضان، وقيل في السابع عشر، والأول أصح {cite:wafayat-ayan vol. 1 p. 147}؛ التحويل مشتق."
+  sources: [source/shadharat-dhahab, source/wafayat-ayan]
 relations:
-  - { type: lived_in, target: place/baalbek, confidence: low, note: "Associated with Baalbek per the record's own summary text; relation type pending review.", sources: [source/wafayat-ayan] }
+  - { type: born_in, target: place/damascus, note: "Born in Damascus in 450 AH (Wafayat vol. 1 p. 147).", sources: [source/wafayat-ayan] }
+  - { type: died_in, target: place/damascus, note: "Died in Damascus in Ramadan 517 AH (Wafayat vol. 1 p. 147).", sources: [source/wafayat-ayan, source/shadharat-dhahab] }
 provenance:
   layer: own-research
   source: "وفيات الأعيان لابن خلكان — المسح المحلي المقروء بآبل فيجن ⁦(الجزء الأول)⁩"

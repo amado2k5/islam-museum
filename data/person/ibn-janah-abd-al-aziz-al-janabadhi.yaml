@@ -6,8 +6,8 @@ names:
 gender: male
 roles: [muhaddith, jurist]
 traditions: [sunni]
-born: { edtf: "1129", hijri: "0524", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1214", hijri: "0611", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1129", hijri: "0524", calendar: julian, precision: year, status: tradition, note: "ولد يوم الخميس ثامن عشر رجب سنة 524 ببغداد {cite:shadharat-dhahab vol. 7 p. 86}", sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab] }
+died: { edtf: "1214", hijri: "0611", calendar: julian, precision: year, status: tradition, note: "توفي ليلة السبت سادس شوال سنة 611 ودفن بمقبرة باب حرب {cite:shadharat-dhahab vol. 7 p. 87}", sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab] }
 summary:
   ar: "محدّث وفقيه بغدادي، من أهل جنابذ، وتعرف عائلته بالعلم في بغداد."
   en: "A hadith scholar and jurist of Baghdad, of the Janabadh family, known for learning in Baghdad."
@@ -23,8 +23,8 @@ regions: [levant-iraq]
 story_roles:
   - { role: transmitter, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
-  - { type: lived_in, target: place/baghdad, confidence: low, note: "Associated with بغداد per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+  - { type: lived_in, target: place/baghdad, confidence: medium, note: "Born in Baghdad and buried at Bab Harb (Shadharat vol. 7 pp. 86-87).", sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab] }
+sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
