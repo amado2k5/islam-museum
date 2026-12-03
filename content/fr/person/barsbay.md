@@ -2,19 +2,19 @@
 id: person/barsbay
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/barsbay.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/barsbay.md}
 ---
-## Vue d'ensemble
-Un sultan mamelouk circassien. Il renversa al-Salih Muhammad ibn Tatar et le déposa, et le calife al-Mu'tadid lui confia le sultanat à Rabi al-Akhir en 825 H. {cite:tarikh-khulafa-minhaj-1434 p.769}
+## Résumé
+Un sultan mamelouk circassien. Il attaqua al-Salih Muhammad ibn Tatar, le renversa et le nomma calife du sultanat al-Mu'tadid à Rabi' al-Thani en 825 H. {cite:tarikh-khulafa-minhaj-1434 p.769}
 
-Il continua jusqu'à sa mort à Dhu al-Hijja en 841 H, lorsque son fils Yusuf fut investi et titré al-Aziz, et Jaqmaq fut nommé son régent. {cite:tarikh-khulafa-minhaj-1434 p.769}
+Il resta jusqu'à sa mort à Dhu al-Hijjah en 841 H, après quoi il imita son fils Yusuf et lui donna le titre d'Al-Aziz, faisant de Jaqmaq son système. {cite:tarikh-khulafa-minhaj-1434 p.769}
 
-## Dans « Shadharat al-Dhahab »
-Il est dit qu'il s'agissait de Barsbay al-Daqmaqi al-Zahiri al-Circassian, qui fut retiré des terres des Circassiens et vendu en Crimée, puis transmis à Barquq, qui le libéra. À son époque, des conquêtes furent menées, parmi lesquelles Chypre, dont le roi Janus fut capturé puis libéré après l'imposition de la jizya. {cite:shadharat-dhahab p.247}
+## En fractions d'or
+Il est mentionné que Barsbay al-Duqmaqi al-Zahiri al-Circassian prit des terres circassiennes et les vendit en Crimée, puis devint Barquq et les libéra. Durant son règne, des conquêtes furent ouvertes, notamment Chypre, et son roi Jinus fut capturé et libéré après qu'on lui eut imposé la jizya. {cite:shadharat-dhahab p.247}
 
-## Dans al-Daw' al-Lami d'al-Sakhawi
-[[person/al-sakhawi|Al-Sakhawi]] donne une entrée pour Barsbay al-Duqmaqi al-Zahiri, al-Ashraf Abu al-Nasr : Duqmaq, gouverneur de Hama, l'envoya en cadeau à al-Zahir Barquq ; il devint sultan le 8 Rabi' al-Akhir 825, et durant son règne, Chypre fut conquise au Ramadan 829 et son roi capturé. {cite:daw-lami-jil-1992 3/8} Il partit pour Amid en Rajab 836. {cite:daw-lami-jil-1992 3/9} Ses bâtiments comprennent sa grande madrasa et sa mosquée à Khanqah Siryaqus. Il mourut l'après-midi du samedi 13 Dhu al-Hijja 841. {cite:daw-lami-jil-1992 3/9} Al-Sakhawi cite un verdict sévère à son encontre par al-Maqrizi, attribué à al-Maqrizi. {cite:daw-lami-jil-1992 3/9} {cite:daw-lami-jil-1992 3/10}
+## À Sakhawi, sous une lumière vive
+Il traduit [[person/al-sakhawi|Al-Sakhawi]] Il est mentionné que Duqmaq al-Zahiri, Ashraf Abu al-Nasr, était le représentant de Hama, qui l'a remis à al-Zahir Barquq, qui monta sur tron le huitième de Rabi' al-Thani en 825. Chypre fut conquise pendant le Ramadan 829 et il captura son roi. {cite:daw-lami-jil-1992 3/8} Il partit pour Rajab en 836 afin d'être envoyé à Amad. {cite:daw-lami-jil-1992 3/9} Parmi ses bâtiments figuraient sa grande école et sa mosquée dans le Khanqah de Syryakos. Il mourut l'après-midi du samedi treizième de Dhu al-Hijjah, 841 H. {cite:daw-lami-jil-1992 3/9} Al-Sakhawi attribua la punition sévère à Al-Maqrizi contre lui, qui fut attribuée à Al-Maqrizi. {cite:daw-lami-jil-1992 3/9} {cite:daw-lami-jil-1992 3/10}
 
-## In Yeomans
-Al-Ashraf Barsbay (1422-1438) régna seize ans et apporta une certaine stabilité, mais selon les Yeomans, son avidité commerciale sema les graines du déclin économique de l'Égypte. {cite:yeomans-islamic-cairo-2006 p.210} Il mena campagne contre les Turcomans de Mésopotamie et du sud de l'Anatolie, et une campagne navale contre la piraterie fit de Chypre un tributaire mamelouk, le seul gain territorial de la période Burji. {cite:yeomans-islamic-cairo-2006 p.210} Il resserra son emprise sur le Hijaz, développa Djeddah et établit des monopoles gouvernementaux sur le poivre, le sucre, le papier et le bois, si bien que les droits de douane pesant sur les Européens à Alexandrie devinrent exorbitants, la Castille et l'Aragon protestant les plus bruyamment ; Yeomans relie cela à la commission de Colomb en 1492 visant à rechercher une autre voie vers l'Inde. {cite:yeomans-islamic-cairo-2006 p.210} Il construisit une [[building/al-ashraf-barsbay-complex|madrasa sur la rue al-Mu'izz]] ainsi qu'un [[building/khanqah-mausoleum-of-sultan-barsbay|complexe au cimetière de l'Est]] (1432). {cite:yeomans-islamic-cairo-2006 p.210}
+## Say Yomans
+Al-Ashraf Barsbay (1422-1438 apr. J.-C.) régna pendant seize ans, apportant peu de stabilité, mais Youmanz estimait que sa cupidité commerciale avait semé les graines du déclin économique de l'Égypte. {cite:yeomans-islamic-cairo-2006 p.210} Il dirigea sa campagne contre les Turkmènes en Jazira et en Anatolie méridionale, ainsi que sa campagne navale visant à piller les mers chypriotes sous domination mamelouk, marquant la seule expansion régionale de l'ère circassienne. {cite:yeomans-islamic-cairo-2006 p.210} Il resserra son emprise sur le Hedjaz, développa le port de Djeddah et établit un monopole gouvernemental sur le poivre, le sucre, le papier et le bois, ce qui pesait sur les Européens d'Alexandrie. Les rois de Castille et d'Aragon comptaient parmi les plus farouches opposants ; Yomans associa cela à l'expédition de Colomb en 1492 qui demandait une autre route vers l'Inde. {cite:yeomans-islamic-cairo-2006 p.210} et construction [[building/al-ashraf-barsbay-complex|École sur la rue Al-Muizz]] و [[building/khanqah-mausoleum-of-sultan-barsbay|Un complexe au cimetière de l'Est]] ⁦(1432م)⁩. {cite:yeomans-islamic-cairo-2006 p.210}

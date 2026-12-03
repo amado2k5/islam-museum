@@ -2,35 +2,35 @@
 id: person/belal-muhammad
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/belal-muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/belal-muhammad.md}
 ---
 
-# Belal Muhammad
+# Bilal Mohammed
 
 ## Résumé
 
-Belal Muhammad est un artiste martial professionnel américain d'origine palestinienne, né à Chicago le 9 juillet 1988. {cite:wikipedia-belal-muhammad-en} {cite:wikidata-belal-muhammad}
-Il a remporté le titre des poids welters de Titan FC puis, en juillet 2024, le championnat UFC des poids welters, devenant ainsi le premier champion UFC d'ascendance palestinienne ; il a perdu le titre en mai 2025. {cite:wikipedia-belal-muhammad-en}
-Il est connu pour son style de combat basé sur la lutte et pour son soutien déclaré à la Palestine. {cite:wikipedia-belal-muhammad-en}
+Bilal Mohammed est un artiste martial mixte professionnel américain d'origine palestinienne, né à Chicago le 9 juillet 1988. {cite:wikipedia-belal-muhammad-en} {cite:wikidata-belal-muhammad}
+Il a remporté le titre des poids moyens de Titan FC, puis celui des poids moyens de l'UFC en juillet 2024, devenant le premier champion UFC originaire de Palestine, mais a perdu ce titre en mai 2025. {cite:wikipedia-belal-muhammad-en}
+Il est connu pour son style de combat basé sur la lutte et son soutien public à la Palestine. {cite:wikipedia-belal-muhammad-en}
 
 ## Contexte et carrière
 
-Muhammad est né et a grandi à Chicago de parents palestiniens et a lutté au lycée de Bogan ; il est diplômé de l'Université de l'Illinois à Urbana-Champaign avec un diplôme en droit. {cite:wikipedia-belal-muhammad-en} {cite:wikipedia-belal-muhammad-ar}
-Professionnel depuis 2012, il a battu Steve Carl en 2016 pour remporter le titre de champion des poids welters de Titan FC avec un bilan de 9–0, et a fait ses débuts à l'UFC en juillet de la même année, perdant face à Alan Jouban. {cite:wikipedia-belal-muhammad-en}
-Le 27 juillet 2024, lors de l'UFC 304, il a battu Leon Edwards par décision unanime pour remporter le championnat UFC des poids welters, devenant le premier combattant d'origine palestinienne à remporter un titre UFC. {cite:wikipedia-belal-muhammad-en}
-Sa première défense prévue contre Shavkat Rakhmonov à l'UFC 310 a échoué lorsqu'il a développé une infection osseuse au pied, et le 10 mai 2025, à l'UFC 315, il a perdu le titre face à Jack Della Maddalena par décision unanime. {cite:wikipedia-belal-muhammad-en}
-Il a également combattu en lutte libre avec Real American Freestyle, battant l'ancien combattant UFC Ben Askren en juillet 2026 et perdant contre Colby Covington en septembre. {cite:wikipedia-belal-muhammad-en}
+Mohammed est né et a grandi à Chicago de parents palestiniens, a fréquenté le lycée de Bogan et a obtenu un diplôme de droit à l'Université de l'Illinois à Urbana-Champaign. {cite:wikipedia-belal-muhammad-en} {cite:wikipedia-belal-muhammad-ar}
+Il est professionnel depuis 2012 ; il a battu Steve Karl en 2016 pour remporter le titre des poids moyens du Titan FC avec un bilan de 9 victoires sans défaite. Il a fait ses débuts à l'UFC en juillet de la même année et a perdu face à Alan Joban. {cite:wikipedia-belal-muhammad-en}
+Le 27 juillet 2024, lors de l'UFC 304, il a battu Leon Edwards par décision unanime pour remporter le titre UFC des poids moyens, devenant ainsi le premier combattant palestino-américain à remporter ce titre UFC. {cite:wikipedia-belal-muhammad-en}
+Sa première défense programmée contre Shavkat Rahmanov à l'UFC 310 a échoué en raison d'une infection osseuse à la jambe, et le 10 mai 2025, à l'UFC 315, il a perdu le titre par décision unanime face à Jack Della Maddalena. {cite:wikipedia-belal-muhammad-en}
+Il a également participé au freestyle avec Real American Freestyle, battant Ben Askren en juillet 2026 et perdant face à Colby Covington en septembre de la même année. {cite:wikipedia-belal-muhammad-en}
 
-## Positions et critiques
+## Position et critiques
 
-Cette section expose différentes positions telles qu'elles sont rapportées dans les sources. Ce n'est pas un verdict du musée.
-L'article anglais décrit Muhammad comme « un fervent partisan du peuple palestinien », sensibilisant aux attaques contre eux, portant le drapeau palestinien aux pesées et conférences de presse, et prenant la parole pour Gaza pendant la guerre de Gaza ; il consigne les critiques de journalistes et de camarades combattants à l'encontre de ses postes après les attentats du 7 octobre. {cite:wikipedia-belal-muhammad-en}
-Sur la question de la foi, l'article anglais indique « Muhammad est musulman » et l'article arabe en dit autant, tandis que Wikidata présente sa religion comme islam de manière générique ; aucune source consultée ne nomme une école pour lui. {cite:wikipedia-belal-muhammad-en} {cite:wikipedia-belal-muhammad-ar} {cite:wikidata-belal-muhammad}
-Comme aucune source ne nomme personnellement une école (sunnite) pour lui, son école est mentionnée dans les données du musée comme inconnue, suivant la même lecture appliquée à Amr Khaled. {cite:wikipedia-belal-muhammad-en} {cite:wikidata-belal-muhammad}
+Cette section présente diverses situations telles que rapportées par des sources, et non comme une évaluation muséale.
+L'article en anglais décrivait Mohammed comme un « fervent partisan du peuple palestinien », sensibilisant aux attaques contre eux, portant des drapeaux palestiniens lors des cérémonies de pesée et conférences de presse, prenant la parole en défense de Gaza pendant la guerre de Gaza, ainsi que formulant des critiques de journalistes et combattants pour ses publications après les attentats du 7 octobre. {cite:wikipedia-belal-muhammad-en}
+Quant à la question religieuse, l'article anglais indique que « Muhammad est musulman », et l'article arabe mentionne la même chose. Wikidata donne sa religion « l'islam » sous une forme générale ; aucune source examinée ne mentionne sa doctrine. {cite:wikipedia-belal-muhammad-en} {cite:wikipedia-belal-muhammad-ar} {cite:wikidata-belal-muhammad}
+Et puisqu'aucune source ne mentionne sa propre doctrine (sunnite), les archives du musée sont inconnues, selon la même lecture appliquée à Amr Khaled. {cite:wikipedia-belal-muhammad-en} {cite:wikidata-belal-muhammad}
 
 ## Références
 
-- Belal Muhammad — Wikipédia{cite:wikipedia-belal-muhammad-en} en anglais
-- Belal Muhammad — Wikipédia arabe{cite:wikipedia-belal-muhammad-ar}
-- Belal Muhammad — Wikidata Q27068531{cite:wikidata-belal-muhammad}
+- Bilal Mohammed — Wikipédia en anglais {cite:wikipedia-belal-muhammad-en}
+- Bilal Mohammed — Wikipédia arabe {cite:wikipedia-belal-muhammad-ar}
+- Bilal Mohammed — Wikidata Q27068531 {cite:wikidata-belal-muhammad}

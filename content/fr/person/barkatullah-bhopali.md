@@ -2,31 +2,31 @@
 id: person/barkatullah-bhopali
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/barkatullah-bhopali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/barkatullah-bhopali.md}
 ---
 
-# Barkatullah Bhopali
+# Que Dieu bénisse Al-Bahubali
 
-Abdul Hafiz Mohamed Barakatullah (7 juillet 1854 – 20 septembre 1927), connu sous le nom de Maulana Barkatullah Bhopali, était un révolutionnaire indien et une figure majeure du mouvement de libération indien anti-britannique {cite:wikipedia-barkatullah-en}. « Barakatullah » fait partie de son nom complet sur Wikidata {cite:wikidata-barkatullah}, et l'article en ourdou donne le même nom complet et les mêmes dates {cite:wikipedia-barkatullah-ur}.
+Abdul Hafiz Muhammad Barkatullah (7 juillet 1854 – 20 septembre 1927), connu sous le nom de Maulana Barkatullah Bhubali, était un révolutionnaire indien et l'une des figures les plus marquantes du mouvement indépendantiste de l'Inde contre les Britanniques {cite:wikipedia-barkatullah-en}. Et « Barakat Allah » fait partie de son nom complet sur Wikidata {cite:wikidata-barkatullah}, et l'article en ourdou donne le nom complet ainsi que les deux dates {cite:wikipedia-barkatullah-ur}.
 
 ## Bhopal, Angleterre et Amérique
 
-Il naquit le 7 juillet 1854 à Itawra Mohalla à Bhopal {cite:wikipedia-barkatullah-en}. Il vint en Angleterre et se mit dans les cercles des révolutionnaires indiens londoniens ; lors des réunions de 1897 de la Muslim Patriotic League, il protesta contre le traitement réservé aux musulmans par le gouvernement {cite:wikipedia-barkatullah-en}. En 1906, il centralisa les groupes révolutionnaires indiens dispersés en Amérique et fonda l'Association Pan-Aryenne à New York avec Samuel Joshi et d'autres {cite:wikipedia-barkatullah-en}. En 1907, il écrivit une lettre en ourdou Mualla appelant hindous et musulmans à s'unir, dénonçant les deux principales responsabilités des musulmans à cette époque {cite:wikipedia-barkatullah-en}.
+Il est né le 7 juillet 1854 dans le district d'Ithaura, à Bhopal {cite:wikipedia-barkatullah-en}. Il vint en Angleterre et fréquenta le cercle révolutionnaire indien à Londres ; lors de la réunion de la Ligue nationale musulmane de 1897, il protesta contre le traitement réservé par le gouvernement aux musulmans {cite:wikipedia-barkatullah-en}. En 1906, il unit des groupes révolutionnaires indiens dispersés à travers l'Amérique et fonda la All Aryan Society à New York avec Samuel Joshi et d'autres {cite:wikipedia-barkatullah-en}. En 1907, il écrivit un traité en « ourdou de Ma'la » appelant à l'unité entre hindous et musulmans, mentionnant les deux principaux devoirs des musulmans à cette époque {cite:wikipedia-barkatullah-en}.
 
-## Professeur à Tokyo, et le Parti Ghadar
+## Un professeur à Tokyo et un groupe rusé
 
-En février 1904, il fut nommé professeur d'hindoustani à l'Université impériale de Tokyo {cite:wikipedia-barkatullah-en}. Sa nomination au Japon dura jusqu'au 31 mars 1914, date à laquelle elle fut levée ; pendant son séjour, il publia le journal El Islam, que le gouvernement britannique interdit en Inde le 22 mars 1913 {cite:wikipedia-barkatullah-en}. On dit qu'il convertit trois Japonais à l'islam à Tokyo en décembre 1911, devenant les premiers Japonais à professer l'islam {cite:wikipedia-barkatullah-en}. En 1913, il fut l'un des fondateurs du Parti Ghadar, fondé à San Francisco {cite:wikipedia-barkatullah-en}.
+En février 1904, il fut nommé professeur d'études indiennes à l'Université impériale de Tokyo {cite:wikipedia-barkatullah-en}. Sa position au Japon continua jusqu'au 31 mars 1914, date à laquelle elle prit fin ; là, il publia le journal « Islam », interdit par le gouvernement britannique en Inde le 22 mars 1913 {cite:wikipedia-barkatullah-en}. On raconte qu'il a embrassé l'islam à travers trois Japonais à Tokyo en décembre 1911, devenant ainsi le premier Japonais à se convertir à l'islam {cite:wikipedia-barkatullah-en}. En 1913, il devint l'un des fondateurs du Parti traître fondé à San Francisco {cite:wikipedia-barkatullah-en}.
 
-## Premier ministre à Kaboul, et dernières années
+## Premier ministre à Kaboul et ses dernières années
 
-Pendant la Première Guerre mondiale, il atteignit Kaboul, et le 1er décembre 1915, le gouvernement provisoire de l'Inde y fut proclamé, avec Raja Mahendra Pratap comme président et Barkatullah comme premier premier ministre {cite:wikipedia-barkatullah-en}. Il poursuivit ses voyages contre l'alliance britannique et, dans ses années ultérieures, poursuivit ses écrits et ses activités d'organisation depuis son exil {cite:wikipedia-barkatullah-en}. Il mourut à San Francisco le 20 septembre 1927 et fut enterré au cimetière de la Vieille Ville à Sacramento, Californie {cite:wikipedia-barkatullah-en}. En 1988, l'Université de Bhopal fut rebaptisée Université Barkatullah en sa mémoire {cite:wikipedia-barkatullah-en}.
+Pendant la Première Guerre mondiale, il arriva à Kaboul, et le 1er décembre 1915, le gouvernement provisoire de l'Inde, dirigé par le roi Mahendra Pratap et Barkatullah, y déclara son premier gouvernement. {cite:wikipedia-barkatullah-en}. Il continua à voyager contre la coalition britannique et continua à écrire et à s'organiser depuis son exil durant ses dernières années. {cite:wikipedia-barkatullah-en}. Il mourut à San Francisco le 20 septembre 1927 et fut enterré au cimetière Old City à Sacramento, en Californie {cite:wikipedia-barkatullah-en}. En 1988, l'Université de Bhopal a été nommée en son honneur {cite:wikipedia-barkatullah-en}.
 
-## Son affiliation, comme le rapportent les sources
+## Son affiliation telle que mentionnée par la source
 
-Les textes attestent d'un acteur politique musulman — les réunions de la Muslim Patriotic League, le journal El Islam, la conversion des trois Japonais, et la catégorie classée sous la catégorie Musulmans indiens du XXe siècle {cite:wikipedia-barkatullah-en} — mais aucune source ne nomme une dénomination ou une école juridique pour lui : la boîte d'information des responsables de bureau en anglais ne contient aucun champ religieux, la boîte d'information en ourdou est vide {cite:wikipedia-barkatullah-ur}, et Wikidata ne donne que l'islam {cite:wikidata-barkatullah}. Le registre des données du musée laisse donc son école non enregistrée selon la règle des deux sources, la configuration simple du Khan.
+Ces textes témoignent d'un acteur politique musulman — la réunion de la Muslim National League, du journal « islamique », des musulmans japonais, et de la classification parmi les musulmans indiens au XXe siècle {cite:wikipedia-barkatullah-en} — Cependant, il n'existe aucune source qui l'appelle secte ou faculté de droit : article de la boîte d'information en anglais sans religion, article de l'infobox en ourdou vide {cite:wikipedia-barkatullah-ur}, et Wikidata ne fournit que l'islam {cite:wikidata-barkatullah}. Par conséquent, le registre des données du musée reste non enregistré selon les règles de source, dans la collection explicite du khanat.
 
 ## Sources
 
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`. L'article arabe de cet homme est rédigé à partir des articles en anglais et en ourdou ; aucun article Wikipédia en arabe n'existe à son sujet.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités de ressources définies ci-dessus sont listées dans `data/source/`. L'article sur cet homme est rédigé en arabe à partir des articles en anglais et en ourdou ; il n'existe aucun article arabe pour lui sur Wikipédia.
+- Cette révision de l'article doit être datée et citer des sources qui modifient chaque fait.

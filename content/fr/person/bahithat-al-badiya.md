@@ -2,12 +2,12 @@
 id: person/bahithat-al-badiya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/bahithat-al-badiya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/bahithat-al-badiya.md}
 ---
-## Vue d'ensemble
-Malak, fille de Hifni Nasif (1886–1918 ap. J.-C.), connue sous le nom de « Bahithat al-Badiya » (la chercheuse du désert). Écrivaine et poétesse, que al-Zirikli décrit comme la plus excellente des femmes musulmanes de son époque. Elle est née et est morte au Caire. {cite:al-aalam}
+## Résumé
+Malik bint Hafni Nasif (1886–1918 apr. J.-C.), connu sous le nom de « Bahajita des Bédouins ». Écrivaine et poétesse, décrite par Al-Zarkali comme une femme musulmane vertueuse de son époque. Elle est née et est morte au Caire. {cite:al-aalam}
 
-Elle fut éduquée dans des écoles égyptiennes, obtint le certificat supérieur en 1331 H, travailla comme enseignante dans les écoles publiques pour filles, puis épousa Abd al-Sattar al-Basil. {cite:al-aalam}
+Elle étudia dans des écoles égyptiennes et obtint un certificat supérieur en 1331 H. Elle travailla comme enseignante dans une école noble pour filles, puis épousa Abdul Sattar Al-Basel. {cite:al-aalam}
 
-Elle publia de nombreux articles dans « al-Jarida », qu'elle rassembla dans un livre, « al-Niswiyyat », en deux volumes. Elle commença par écrire « Huquq al-Nisa » mais mourut avant de l'achever. {cite:al-aalam}
+Elle publia de nombreux articles dans le journal, qu'elle rassembla plus tard en deux parties dans le livre « Les droits des femmes ». Elle commença à écrire le livre « Les droits des femmes » mais mourut avant de le terminer. {cite:al-aalam}
