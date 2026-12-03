@@ -2,10 +2,11 @@
 id: person/ibn-al-taj-baghdadi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-taj-baghdadi.md}
 ---
-## Summary
-Al-'Ala' Ibn al-Taj al-Baghdadi, the Shafi'i imam, muhaddith, exact and abundant — musnid of Baghdad in his time; born 793, he heard in it from al-Hasani and al-Qasri, in his youth from Abu Hurayra Ibn al-Dhahabi, and at Cairo and Damascus from a company. {cite:shadharat-dhahab}
+## Ringkasan
+Al-Alaa ibn Taj al-Baghdadi, Imam Shafi'i, ulama hadis, yang tepat dan melimpah — sosok indah Baghdad pada zamannya; lahir pada tahun 793 H, ia belajar di bawah bimbingan Al-Hasani dan Al-Qusri, di masa mudanya dari Abu Huraira ibn Al-Dhahabi, dan di Kairo serta Damaskus dari sebuah kelompok. {cite:shadharat-dhahab}
 
-## His standing
-A righteous, good man preferring the matters of the hereafter, abundant in transmission, constant in devotions, attached to the iqra' session, greatly respected for teaching and fatwa, heading a company in many arts — they called him the Muqri'; al-Dhahabi said he was illustrious; he died in 867 and was buried at the Bab Nasr cemetery. {cite:shadharat-dhahab}
+## Statusnya
+Seorang pria benar yang lebih menyukai hal-hal akhirat, kaya dalam transmisi, teguh dalam ibadah, terhubung dengan sesi pembacaan, sangat dihormati dalam pengajaran dan mengeluarkan fatwa, serta memimpin kelompok dalam banyak seni—mereka memanggilnya al-Maqari; al-Dhahabi mengatakan dia terkenal; dia meninggal pada tahun 867 dan dimakamkan di pemakaman Bab Nasr. {cite:shadharat-dhahab}

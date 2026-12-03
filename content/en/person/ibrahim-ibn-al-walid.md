@@ -2,22 +2,23 @@
 id: person/ibrahim-ibn-al-walid
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-ibn-al-walid.md}
 ---
 
-## Overview
-Ibrahim ibn al-Walid ibn Abd al-Malik, known by the kunya Abu Ishaq, son of [[person/al-walid-ibn-abd-al-malik|al-Walid ibn Abd al-Malik]] and brother of [[person/yazid-ibn-al-walid|Yazid ibn al-Walid]]. He was given the oath of allegiance to the caliphate after his brother's death, and was deposed about seventy nights later. {cite:tarikh-khulafa-minhaj-1434 p.410-411}
+## Ringkasan
+Ibrahim ibn al-Walid ibn Abd al-Malik, yang kunya adalah Abu Ishaq, ibn [[person/al-walid-ibn-abd-al-malik|Al-Walid bin Abd al-Malik]] dan saudara laki-laki [[person/yazid-ibn-al-walid|Yazid ibn al-Walid]]. Ia bersumpah setia kepada kekhalifahan setelah kematian saudaranya, lalu digulingkan setelah sekitar tujuh puluh malam. {cite:tarikh-khulafa-minhaj-1434 p.410-411}
 
-## The oath
-Al-Suyuti says it was said that Yazid had designated him as successor, and it was said that he did not. He relays from Bard ibn Sinan that Qutn fabricated a document of designation in Yazid's name, had people witness it, and that Yazid designated no one. {cite:tarikh-khulafa-minhaj-1434 p.410-411}
+## Kesetiaan
+Al-Suyuti menyebutkan bahwa dikatakan Yazid dipercayakan kepadanya, dan dikatakan tidak. Diceritakan dari Bard ibn Sinan bahwa Qatna memalsukan kitab perjanjian atas nama Yazid, dan beberapa orang bersaksi kepadanya, dan Yazid tidak dipercayakan apa pun. {cite:tarikh-khulafa-minhaj-1434 p.410-411}
 
-## The deposition
-He remained in the caliphate for seventy nights. He was deposed on Monday, fourteen nights into Safar 127 AH, when Marwan ibn Muhammad rose against him. {cite:tarikh-khulafa-minhaj-1434 p.410-411}
+## Khul'
+Ia tetap berada di kekhalifahan selama tujuh puluh malam. Ia digulingkan pada hari Senin, tanggal keempat belas sebelum Safar, 127 H, ketika Marwan ibn Muhammad memberontak melawannya. {cite:tarikh-khulafa-minhaj-1434 p.410-411}
 
-Al-Suyuti relays from al-Mada'ini that his position was never settled: some greeted him as caliph, some as amir, and some refused to give him their allegiance. The motto of his seal was "Ibrahim trusts in God." {cite:tarikh-khulafa-minhaj-1434 p.410-411}
+Al-Suyuti melaporkan dari Al-Mada'ini bahwa urusannya tidak stabil: beberapa menyambutnya dengan khalifah, yang lain dengan kepemimpinan, dan yang lain menolak bersumpah setia kepadanya. Tulisan pada cincinnya berbunyi: "Ibrahim percaya kepada Tuhan." {cite:tarikh-khulafa-minhaj-1434 p.410-411}
 
-## Last years
-He lived until 132 AH and was killed among those of the Umayyads who were killed in the battle of al-Saffah. {cite:tarikh-khulafa-minhaj-1434 p.410}
+## Kehidupan kemudian
+Ia hidup hingga tahun 132 H dan gugur di antara orang-orang Banu Umayyah dalam Pertempuran Al-Saffah. {cite:tarikh-khulafa-minhaj-1434 p.410}
 
-## Note for the editor
-The date of death (132 AH) has one source in the museum's data. It needs an additional source.
+## Catatan untuk Editor
+Tanggal kematian (132 AH) adalah satu sumber dalam data entitas. Sumber tambahan diperlukan.

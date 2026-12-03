@@ -2,9 +2,10 @@
 id: person/ibn-qadi-al-jabal
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-qadi-al-jabal.md}
 ---
-## Overview
-Ahmad ibn al-Hasan ibn Abd Allah ibn Qudama, Jamal al-Islam Sharaf al-Din, known as Ibn Qadi al-Jabal, was the shaykh of the Hanbalis in his time; his origin was Jerusalem and he was born and died at Damascus in 771 AH (1370 CE), knowing twenty thousand lines of verse by heart. {cite:al-aalam v.1 p.111}
+## Ringkasan
+Ahmad ibn al-Hasan ibn Abdullah ibn Qudamah, Jamal al-Islam Sharaf al-Din, dikenal sebagai Ibn Qadi al-Jabal: Syekh Hanbal pada zamannya, berasal dari Yerusalem, lahir dan meninggal di Damaskus pada tahun 771 H (1370 M), dan ia menghafal dua puluh ribu bait puisi. {cite:al-aalam v.1 p.111}
 
-He went to Egypt and taught at the Sultan Hasan madrasa, then returned to Damascus and held its judgeship from 767 AH until he died in office. His works include al-Fa'iq on the branches of fiqh and an unfinished Usul al-Fiqh. {cite:al-aalam v.1 p.111}
+Ia berusaha ke Mesir, belajar di sekolah Sultan Hasan, kembali ke Damaskus, dan diangkat menjadi hakim di sana pada tahun 767 H. Ia meninggal saat masih menjadi hakim. Ia menulis karya-karya, termasuk "Al-Fa'iq" tentang cabang hukum, dan "Usul al-Fiqh," yang tidak ia selesaikan. {cite:al-aalam v.1 p.111}

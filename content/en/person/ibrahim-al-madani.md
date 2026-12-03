@@ -2,37 +2,38 @@
 id: person/ibrahim-al-madani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-al-madani.md}
 ---
 
-# Ibrahim ibn Adil al-Madani
+# Ibrahim bin Adel Al-Madani
 
 ## Summary
 
-Ibrahim ibn Adil ibn Hamza al-Madani (1974 – 21 September 2026) was a Saudi muezzin and teacher, a muezzin of the [[building/masjid-al-haram|Masjid al-Haram]] from 2018 until his death. {cite:wikipedia-ibrahim-al-madani-ar} {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
+Ibrahim bin Adel bin Hamza Al-Madani (1974 – 21 September 2026) adalah seorang muezzinn dan guru asal Saudi, salah satu muezzin [[building/masjid-al-haram|Masjid Agung]] Dari tahun 2018 hingga kematiannya. {cite:wikipedia-ibrahim-al-madani-ar} {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
 
-## Early life
+## Asal Usul
 
-He was born in [[place/medina|Medina]] in 1974 into a religious household, shaped above all by his grandfather, a hafiz of the Qur'an; he studied the Qur'anic sciences and took a university degree in Qur'anic studies. {cite:wikipedia-ibrahim-al-madani-ar}
+Lahir pada [[place/medina|Madinah]] Pada tahun 1974, ia tumbuh di keluarga religius, dan kakeknya, seorang penghafal Al-Qur'an, sangat memengaruhinya. Ia mempelajari ilmu Al-Qur'an dan meraih gelar universitas dalam studi Al-Qur'an. {cite:wikipedia-ibrahim-al-madani-ar}
 
-At fifteen he began calling the adhan at his neighbourhood mosque in Medina, taking turns with three neighbours until he finished university; after a break while he taught outside the city he returned in 1428 AH/2007 as muezzin of the Maddah Mosque in Medina, where he stayed until he moved to the Haram. {cite:wikipedia-ibrahim-al-madani-ar}
+Ia mulai memanggil adhan pada tanggal lima belas di masjid lingkungan Madinah, bergantian dengan tiga tetangganya hingga menyelesaikan studi universitasnya. Ia kemudian mengambil jeda dari mengajar di luar kota, dan kembali pada tahun 1428 H/2007 M sebagai muezzin di Masjid Al-Maddah di Madinah hingga ia pindah ke Haram. {cite:wikipedia-ibrahim-al-madani-ar}
 
-## At the Masjid al-Haram
+## Di Masjid Agung
 
-He was formally appointed a muezzin of the Masjid al-Haram on 14 May 2018 in a group of new muezzins and gave his first adhan there on Tuesday 6 Ramadan 1439 AH, becoming one of about twenty-four principal muezzins, six of whom share the five daily calls and the first dawn call each day. {cite:wikipedia-ibrahim-al-madani-ar} {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
+Ia secara resmi diangkat sebagai muezzin di Masjid Agung pada 14 Mei 2018, sebagai bagian dari kelompok muezzin baru, dan panggilan doa pertamanya diangkat pada hari Selasa, 6 Ramadan 1439 H, menjadi salah satu dari sekitar dua puluh empat muezzin utama, enam di antaranya bergiliran setiap hari untuk lima shalat harian dan panggilan doa Fajr pertama. {cite:wikipedia-ibrahim-al-madani-ar} {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
 
-His charge was the dawn adhan and the takbirat, and he served as a relayer (muballigh), repeating the imam's calls and movements to the congregation during the prayer. {cite:wikipedia-ibrahim-al-madani-ar}
+Tugasnya adalah mengangkat panggilan salat Fajr dan takbir, dan ia ikut serta dalam menyampaikan pesan, yaitu takbir imam dan gerakannya kepada para jamaah selama shalat. {cite:wikipedia-ibrahim-al-madani-ar}
 
 ## Death
 
-He died before dawn on Monday 10 Rabi' II 1448, 21 September 2026, aged about 51; he was prayed over after the afternoon prayer at the Masjid al-Haram and buried at al-Ma'la cemetery in [[place/mecca|Mecca]]. {cite:wikipedia-ibrahim-al-madani-ar}
+Ia meninggal dunia sebelum fajar pada hari Senin, 10 Rabi' al-Thani 1448 H, yang bertepatan dengan 21 September 2026, pada usia sekitar lima puluh satu tahun. Shalat pemakaman diadakan setelah shalat Asr di Masjid Agung, dan ia dimakamkan di Pemakaman Al-Ma'la pada [[place/mecca|Mekah]]. {cite:wikipedia-ibrahim-al-madani-ar}
 
 ## Footprint
 
-An article on him existed in Arabic Wikipedia only on 6 November 2026. {cite:wikipedia-ibrahim-al-madani-ar}
+Ia memiliki artikel di Wikipedia bahasa Arab saja pada 6 November 2026. {cite:wikipedia-ibrahim-al-madani-ar}
 
-## References
+## Referensi
 
-- Arabic Wikipedia article, revision of 19 October 2026. {cite:wikipedia-ibrahim-al-madani-ar}
+- Artikel Wikipedia Arab, revisi 19 Oktober 2026. {cite:wikipedia-ibrahim-al-madani-ar}
 
-- List of the muezzins of the Two Holy Mosques, revision of 23 September 2026. {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
+- Daftar Muezzin dari Dua Masjid Suci, direvisi, 23 September 2026. {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}

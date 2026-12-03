@@ -2,17 +2,21 @@
 id: person/ibn-nujaym
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-nujaym.md}
 ---
 
-## Summary
+## Ringkasan
 
-Shaykh Zayn al-Din ibn Ibrahim al-Misri al-Hanafi, known as Ibn Nujaym. Ibn al-Imad described him as "the imam, the learned scholar, the ocean of understanding, unique of his age, rare of his time, the pillar of working scholars, the model of the excellent and skilled, and the seal of the researchers and the issuers of opinions." He took from the scholar Qasim ibn Qutlubugha, al-Burhan al-Karaki, al-Amin ibn Abd al-'Al and others. {cite:shadharat-dhahab p. 358}.
+Sheikh Zain al-Din ibn Ibrahim al-Masri al-Hanafi, yang terkenal sebagai Ibn Najim, berkata tentang dirinya bahwa Ibn al-Imad adalah 'sarjana, sarjana, lautan pemahaman, unik pada zamannya dan unik pada zamannya, pemimpin para ulama yang bertaat, teladan dari yang berbudi luhur, terampil, dan cap para penyelidik serta mufti.' Ia belajar di bawah bimbingan ulama Qasim ibn Qutlubgha, al-Burhan al-Karaki, al-Amin ibn Abd al-Aal, dan lainnya. {cite:shadharat-dhahab p. 358}.
 
-## Works
+## Publikasi
 
-From the beginning of his career he wrote treatises, cases and incidents in Hanafi jurisprudence. Among his works that resounded in the school are: a commentary on the Kanz, which he called al-Bahr al-Ra'iq, sharh Kanz al-Daqa'iq, carried to the end of the book of hire; the book al-Ashbah wal-Naza'ir; a commentary on al-Manar in the foundations of law; Lubb al-Usul, an abridgement of Tahrir al-Usul by Ibn al-Humam; al-Fawa'id al-Zayniyya in Hanafi jurisprudence, in which he reached more than a thousand rules; a gloss on al-Hidaya; and a commentary on Jami' al-Fusulayn. {cite:shadharat-dhahab p. 358}.
+Ia menulis risalah, kejadian, dan peristiwa dalam bidang hukum Hanafi sejak awal karyanya. Di antara karya-karyanya yang beredar di sekolah ini adalah: Sharh al-Kanz, yang ia sebut Al-Bahr al-Raiq, Sharh Kanz al-Daqa'iq, yang mencapai akhir kitab Ijarah, buku persamaan dan paralel, buku Sharh al-Manar dalam prinsip, buku 'Lub al-Usul,' yang merupakan ringkasan pembebasan prinsip oleh Ibn al-Humam, buku 'Al-Fawa'id al-Zainiya' dalam hukum Hanafi, di mana ia mencapai seribu prinsip dan lebih, komentar tentang bimbingan dan komentar marginal tentang Jami' al-Fusulayn. {cite:shadharat-dhahab p. 358}.
 
-## Death
+## Kematiannya
 
-He died in the forenoon of a Wednesday in Rajab 970 AH. {cite:shadharat-dhahab p. 358}.
+Ia meninggal pada pagi hari Rabu Rajab tahun sembilan ratus tujuh puluh {cite:shadharat-dhahab p. 358}.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa ia adalah Zain al-Din ibn Ibrahim al-Masri al-Hanafi, yang dikenal sebagai Ibn Najim, seorang ahli hukum Hanafi. Di antara karyanya adalah Al-Ashbah wa al-Naza'ir dalam prinsip fiksi fiksi Fiqh, Al-Bahr al-Ra'iq dalam Sharh Kanz al-Daqa'iq fi al-Fiqh, dan Fath al-Ghaffar bi Sharh al-Manar fi Usul al-Fiqh {cite:islamenc 108/10294}.

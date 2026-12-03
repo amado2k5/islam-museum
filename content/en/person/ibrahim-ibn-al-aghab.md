@@ -2,14 +2,15 @@
 id: person/ibrahim-ibn-al-aghab
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-ibn-al-aghab.md}
 ---
 
 ## Overview
-Ibrahim ibn al-Aghlab, founder of the Aghlabid rule in Ifriqiya, according to *Futuh al-Buldan*. He was among the notables of the army of Egypt. {cite:futuh-buldan-maarif-1407 p.327}
+Ibrahim ibn al-Aghlab, pendiri pemerintahan mayoritas di Afrika, menurut *Futuh al-Buldan*. Ia adalah salah satu tokoh senior tentara Mesir. {cite:futuh-buldan-maarif-1407 p.327}
 
-## His rise
-Al-Baladhuri relates that he sprang up with twelve men, and they took from the treasury only the amount of their stipends, and fled to the Zab. He then gained leadership over the soldiers of that region. He won over [[person/harthama-ibn-ayan|Harthama ibn A'yan]], who appointed him over his district. {cite:futuh-buldan-maarif-1407 p.327}
+## Kenaikannya
+Al-Baldhuri menceritakan bahwa ia tumbuh bersama dua belas orang, yang hanya menerima gaji setara dari perbendaharaan, lalu melarikan diri. Ia kemudian mengambil alih komando tentara di wilayah tersebut. Menguasai [[person/harthama-ibn-ayan|Harthama bin Ayyan]], yang ia tunjuk atas wilayahnya. {cite:futuh-buldan-maarif-1407 p.327}
 
-## Rule over the Maghrib
-Harthama advised [[person/harun-al-rashid|al-Rashid]] to win him over, and al-Rashid pardoned him and appointed him over the lands of the Maghrib as a favour. He governed them and kept them in order. {cite:futuh-buldan-maarif-1407 p.327} See [[event/ibrahim-ibn-al-aghab-maghreb|his rule over the Maghrib]].
+## Kekuasaan Maroko
+Harthama memberi saran [[person/harun-al-rashid|Al-Rasheed]] untuk mendapatkannya, dan Al-Rashid mengabaikannya dan mengarahkan pandangannya ke tanah Maroko sebagai sebuah kebaikan. Dia memerintahnya dan menjaga ketertibannya. {cite:futuh-buldan-maarif-1407 p.327} lihat [[event/ibrahim-ibn-al-aghab-maghreb|Pemerintahannya atas Maroko]].

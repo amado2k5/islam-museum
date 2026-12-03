@@ -2,10 +2,11 @@
 id: person/ibn-hayy-al-tujibi-al-hasan-ibn-muhammad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-hayy-al-tujibi-al-hasan-ibn-muhammad.md}
 ---
 
-## Overview
-Al-Hasan ibn Muhammad ibn al-Husayn ibn Hayy al-Tujibi al-Qurtubi. Of the Tujib branch of Kinda, he became known as Ibn Hayy, and is called al-Qurtubi because he was from Córdoba. He died in 456 AH (1063 CE). {cite:mawsuat-a3lam-ulama-adaba p.403}
+## Ringkasan
+Al-Hasan ibn Muhammad ibn al-Husayn ibn Hayy al-Tujibi al-Qurtubi. Dari klan Tajib Kindah, ia dikenal sebagai Ibn Hayy, dan disebut al-Qurtubi karena berasal dari Cordoba. Ia meninggal pada tahun 456 H (1063 M). {cite:mawsuat-a3lam-ulama-adaba p.403}
 
-The data need an additional source for his life and learning.
+Dia membutuhkan sumber tambahan untuk berita dan pengetahuannya.

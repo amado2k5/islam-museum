@@ -2,9 +2,10 @@
 id: person/ibn-zunbul
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-zunbul.md}
 ---
-## Overview
-Ahmad ibn Ali ibn Ahmad ibn Zunbul was a historian of Egypt. He practised geomancy and astrology and was called al-Rammal, then served as a clerk in the army's chancery; he died after 980 AH (1572 CE). {cite:al-aalam v.1 p.179}
+## Ringkasan
+Ahmad ibn Ali ibn Ahmad ibn Zanbal: Seorang sejarawan dari Mesir. Ia biasa memandang pasir dan al-najamah, dan disebut 'al-ral'. Ia kemudian bertugas sebagai pegawai direktorat militer, dan meninggal setelah tahun 980 H (1572 M). {cite:al-aalam v.1 p.179}
 
-His books include Fath Misr; Sirat al-Sultan Salim; Tuhfat al-Muluk fi 'Aja'ib al-Barr wa-l-Bahr; al-Maqalat fi-l-Sihr wa-l-Raml; and Qanun al-Najama. {cite:al-aalam v.1 p.179}
+Ia menulis "Penaklukan Mesir," "Biografi Sultan Selim," "Hadiah Raja-raja di Keajaiban Darat dan Laut," "Artikel tentang Sihir dan Pasir," dan "Hukum Suksesi." {cite:al-aalam v.1 p.179}

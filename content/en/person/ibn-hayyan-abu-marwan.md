@@ -2,16 +2,16 @@
 id: person/ibn-hayyan-abu-marwan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker K)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa pp. 11–14 (section added; earlier text by its original authors)" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-hayyan-abu-marwan.md}
 ---
 
-## Overview
-Abu Marwan Hayyan ibn Khalaf ibn Husayn ibn Hayyan al-Qurtubi, an Andalusian historian from Córdoba (377–469 AH), author of *al-Muqtabas* (The Borrowed Fire) on the history of al-Andalus. {cite:mawsuat-a3lam-ulama-adaba p.396}
+## Ringkasan
+Abu Marwan Hayyan ibn Khalaf ibn Husayn ibn Hayyan al-Qurtubi, seorang sejarawan Andalusia dari Cordoba (377-469 H), penulis buku "Al-Muqtabas" tentang sejarah al-Andalus. {cite:mawsuat-a3lam-ulama-adaba p.396}
 
-He may be the same person as [[person/ibn-hayyan-al-qurtubi|Ibn Hayyan the Andalusian historian]] mentioned in *Nafh al-Tib*, but the data do not state this. It needs an additional source.
+Mungkin juga sama [[person/ibn-hayyan-al-qurtubi|Ibn Hayyan, sejarawan Andalusia]] disebutkan dalam 'Nafh al-Tib,' dan pernyataannya tidak menyatakan hal ini. Perlu sumber tambahan.
 
-## In al-Hajji's introduction to al-Muqtabis
-- He was Abu Marwan Hayyan ibn Khalaf ibn Husayn ibn Hayyan ibn Muhammad ibn Hayyan al-Qurtubi. He was born in Cordoba in 377 AH/987 CE and died on a Sunday in Rabi' al-Awwal 469 AH/30 October 1076. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 11}
-- He was called "the shaykh of letters and of the historians of al-Andalus". The editor praises his fluent style, free of ornament, and notes that he gives the hour of an event, not only its day. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 11-12}
-- His works were many; some put them at fifty, and most are lost. They include [[work/al-muqtabis-ibn-hayyan|al-Muqtabis]] in ten parts, al-Matin in sixty parts (surviving only in quotations), al-Batsha al-Kubra on the Amirid state, and Intikhab min Akhbar al-Qudat. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 12-14}
+## Dalam pengenalan Al-Hajji kepada Al-Muqtabas
+- Ia adalah Abu Marwan Hayyan ibn Khalaf ibn Husayn ibn Hayyan ibn Muhammad ibn Hayyan al-Qurtubi. Ia lahir di Cordoba pada tahun 377 H / 987 M dan meninggal pada hari Minggu, Rabi' al-Awwal 469 H / 30 Oktober 1076 M. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 11}
+- Judul 'Sheikh Sastra dan Sejarawan di Andalusia,' editor menggambarkan gaya musiknya sebagai halus dan bebas dari hiasan, mengatakan ia menyebutkan momen insiden tersebut, bukan hanya harinya. {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 11-12}
+- Beberapa karyanya banyak, beberapa mencapai lima puluh, dan sebagian besar ia kehilangan. Di antaranya [[work/al-muqtabis-ibn-hayyan|"Al-Muqtabis"]] dalam sepuluh volume, "Al-Mutin" dalam enam puluh jilid yang hanya ada salinannya, "The Great Bullying" tentang negara Amir, dan "An Election from the Reports of Judges." {cite:al-muqtabis-ibn-hayyan-hajji-dar-al-thaqafa p. 12-14}
