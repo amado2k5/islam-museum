@@ -8,7 +8,7 @@ status:
 provenance: { generated_by: "translator subagent (claude-vast-7, machine translation)", model: claude-haiku-5-5, run: claude-vast-7-translate, source: "content/ar/person/muhammad-ibn-abd-allah-bulayhid.md" }
 ---
 ## Ringkasan
-Muhammad bin Abdullah bin Utsman bin Sa'ud bin Bulayhid, seorang ulama Saudi dari keluarga Bulayhid di Najd. Lahir pada 1310 H (1892 M) dan wafat pada 1377 H (1957 M). {cite:mawsuat-a3lam-ulama-adaba p.111}
+Muhammad bin Abdullah bin Utsman bin Sa'ud bin Bulayhid, seorang ulama Saudi dari keluarga Bulayhid di Najd. Menurut az-Zirikli ia lahir pada 1300 H (1883 M) dan wafat pada 1377 H (1957 atau 1958 M). {cite:al-aalam v.6 p.246-247}
 
 ## Menurut az-Ziriklī: «al-A'lām»
 Az-Ziriklī mencatat Muhammad bin Abdullah bin Bulayhid dan menempatkan hidupnya antara 1300 dan 1377 H (1883 hingga 1958 M). Ia menyebut bahwa Bulayhid berasal dari suku Bani Khalid, yang termasuk Qahtan; Bani Khalid adalah kumpulan beberapa suku yang bersekutu, di antaranya ada yang berasal dari Qahtan. Ia menyebutnya ahli jalur-jalur di jantung Semenanjung Arab, yang menggubah syair klasik dan syair kolokial, lahir di Dzat Ghasl, salah satu desa di al-Washm, Najd, tempat ia belajar membaca dan menulis serta menyukai syair Nabati; ia banyak membaca kitab sastra, menelusuri kabar suku-suku masa kini dan masa lampau, mencoba menggubah syair klasik, dan mengembara di gurun-gurun Semenanjung sebagai pejuang, pedagang, pemungut pajak, dan pemandu, sehingga menguasai pengetahuan tentang persinggahan, lembah, dataran, gunung, dan sumber airnya. {cite:al-aalam vol. 6 p. 246}

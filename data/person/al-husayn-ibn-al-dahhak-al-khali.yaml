@@ -6,8 +6,8 @@ names:
 gender: male
 roles: [poet]
 traditions: [sunni]
-born: { edtf: "0773~", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "0864", hijri: "0251", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "0778/0779", hijri: "0162", calendar: julian, precision: year, status: tradition, derived: true, note: "Born 162 AH according to al-Khatib (as quoted by Ibn Khallikan, Wafayat vol. 2 p. 168) and al-A'lam (162-250 AH = 779-864 CE); the Mawsu'at a'lam al-ulama wa-l-udaba estimates about 773", sources: [source/wafayat-ayan, source/al-aalam, source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "0864/0865", hijri: "0250", calendar: julian, precision: year, status: tradition, derived: true, note: "Died 250 AH, nearly a hundred years old, according to Ibn Khallikan (Wafayat vol. 2 p. 168) and al-Zirikli (al-A'lam: 864 CE); the Mawsu'at a'lam al-ulama wa-l-udaba gives 251 AH", sources: [source/wafayat-ayan, source/al-aalam, source/mawsuat-a3lam-ulama-adaba] }
 summary:
   ar: "شاعر بصري المولد والمنشأ، أصله من خراسان، ويلقب بالخليع الأشقر."
   en: "A poet born and raised in Basra, of Khurasani origin, known as al-Khali' al-Ashqar."
@@ -22,7 +22,7 @@ periods: [period/abbasid-early]
 regions: [levant-iraq]
 story_roles:
   - { role: poet, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan, source/al-aalam]
 status:
   review: published
   completeness: 3

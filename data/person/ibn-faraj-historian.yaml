@@ -17,11 +17,12 @@ summary:
   tr: "Adı Abdülkadir bin Ahmed bin Muhammed bin Ferec'tir; Zirikli onu Hicaz'ın limanı Cidde'nin fâdıl bir kişisi olarak tanımlar, orada doğup orada vefat etti ve caminin hatibiydi. {cite:al-aalam vol. 4 p. 36}"
   id: "Namanya Abd al-Qadir bin Ahmad bin Muhammad bin Faraj. Al-Zirikli menggambarkannya sebagai orang berilmu dari Jeddah, pelabuhan Hijaz, tempat ia lahir dan wafat, serta khatib masjidnya. {cite:al-aalam vol. 4 p. 36}"
 wings: [people]
-regions: [maghreb]
+regions: [arabia]
 periods: [period/gunpowder-empires]
 died: { edtf: "1602", hijri: "1010", calendar: gregorian, precision: year, note: "From Wikidata Q129394030 (P570, a statement with a reference: P248=Q113504685), item revision 2533518608, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 relations:
-  - { type: lived_in, target: place/lamta-maghreb, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
+  - { type: born_in, target: place/jeddah, confidence: high, note: "al-Zirikli: born at Jeddah, the port of the Hejaz, where he was also the preacher of its mosque (vol. 4 p. 36). The earlier Maghreb region and the link to Lamta were wrong.", sources: [source/al-aalam] }
+  - { type: died_in, target: place/jeddah, confidence: high, sources: [source/al-aalam] }
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q129394030

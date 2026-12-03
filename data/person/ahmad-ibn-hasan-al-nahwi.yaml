@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/gunpowder-empires]
-died: { edtf: "1769", calendar: gregorian, precision: year, note: "From Wikidata Q56707627 (P570, a statement with a reference: P248=Q111309344), item revision 2544691963, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+died: { edtf: "1769/1770", hijri: "1183", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli (al-A'lam) gives 1183 AH = 1770 CE; Wikidata gives 1769. The Hijri year 1183 runs from 24 May 1769 to 12 May 1770 (Gregorian), so both fit. Wikidata statement: Q56707627 (P570, a statement with a reference: P248=Q111309344), item revision 2544691963, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata, source/al-aalam] }
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q56707627
