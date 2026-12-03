@@ -7,3 +7,10 @@ if [ -n "$changed" ]; then
   echo "$changed" >&2
   exit 1
 fi
+
+# Refuse any commit that adds a path Windows, macOS or Linux cannot all hold (nul, aux, con..., bad characters,
+# case-only twins; founder instruction of the laptop lane, 3 Dec 2026). Reads path names only; takes a second.
+if ! node --import tsx scripts/check-filenames.ts --staged; then
+  echo "Refusing to commit: rename the path above (docs/agents/workflow.md, 'Reserved file names')." >&2
+  exit 1
+fi
