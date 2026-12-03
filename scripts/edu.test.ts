@@ -219,9 +219,10 @@ describe("education: leveled reading (E2 step 2)", () => {
   const full = (id: string, texts: Record<string, [string, string, string]>) => Object.entries(texts).map(([l, t]) => proseOf(id, l, `## x\nbody\n\n## ${H[l as "ar"][0]}\n${t[0]}\n\n## ${H[l as "ar"][1]}\n${t[1]}\n\n## ${H[l as "ar"][2]}\n${t[2]}\n`));
   const ok = { ar: ["نص قصير.", "نص أطول قليلًا.", "نص للدارسين."], en: ["Short.", "A bit longer.", "For scholars."], ur: ["مختصر۔", "تھوڑا لمبا۔", "طالبِ علم کے لیے۔"] } as Record<string, [string, string, string]>;
 
-  it("Urdu gets its measured word factor (1.6), every other language the plain cap", () => {
+  it("Urdu (1.6) and Indonesian (1.3) get their measured word factors, every other language the plain cap", () => {
     const [sprouts, explorers, scholars] = levels();
     expect([sprouts, explorers, scholars].map((l) => levelWordLimit(l, "ur"))).toEqual([128, 256, 480]);
+    expect([sprouts, explorers, scholars].map((l) => levelWordLimit(l, "id"))).toEqual([104, 208, 390]);
     for (const lang of ["ar", "en", "fr"]) expect([sprouts, explorers, scholars].map((l) => levelWordLimit(l, lang))).toEqual([80, 160, 300]);
   });
 

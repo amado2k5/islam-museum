@@ -25,9 +25,10 @@ export function prosePerspectiveIssues(body: string): Omit<Issue, "file">[] {
     const frenchSunni = labels.length > 0 && /\bsunnites?\b/u.test(labels[0]) && !/\bnon[\s\-‐‑]+sunnites?\b/u.test(labels[0]);
     const spanishSunni = labels.length > 0 && /(?<![\p{L}])sunn?í(?:es)?(?![\p{L}])/u.test(labels[0]) && !/(?<![\p{L}])no[\s\-‐‑]+sunn?í/u.test(labels[0]);
     const turkishSunni = labels.length > 0 && /sünn[ei]/iu.test(labels[0]);
-    // Urdu: اہل السنۃ / اہل السنہ / اهل السنة / اہلِ سنت (any ta marbuta or ha form, with or without ال) and سنی (Urdu ya)
-    const urduSunni = labels.length > 0 && /^(?:[اأ][ہه]لِ?\s*(?:ال)?سن(?:ة|ۃ|ہ|ه|ت)|سنی)(?![\p{L}])/u.test(labels[0]) && !/^غیر/u.test(labels[0]);
     const indonesianSunni = labels.length > 0 && /(?<![\p{L}])(?:sunnah|ahl[\s\-‐‑]?(?:al[\s\-‐‑]?)?sunnah|ahlussunnah)(?![\p{L}])/iu.test(labels[0]);
+    // Urdu (two parallel fixes of 3 Dec 2026 merged): اہل السنۃ / اہل السنہ / اهل السنة / إهل السنى / اہلِ سنت, with or
+    // without ال, any ta marbuta, ha or alif maqsura ending, and سنی / سنى / سني; never a "غیر" (non-) label
+    const urduSunni = labels.length > 0 && /^(?:[اأإ][ههہ]لِ?\s*(?:ال)?سن(?:ة|ۃ|ه|ہ|ى|ت)|سني|سنی|سنى)(?![\p{L}])/u.test(labels[0]) && !/^غیر/u.test(labels[0]);
     if (labels.length && !(labels[0].startsWith("sunni") || labels[0].includes("أهل السنة") || labels[0].startsWith("سني") || frenchSunni || spanishSunni || turkishSunni || indonesianSunni || urduSunni)) {
       issues.push({ level: "error", msg: "the perspectives block must start with the Sunni entry (docs/scope.md)" });
     }
