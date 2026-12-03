@@ -2,12 +2,11 @@
 id: screen/maarakah-al-jazair-1966
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/screen/maarakah-al-jazair-1966.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/screen/maarakah-al-jazair-1966.md}
 ---
-
-## Ringkasan
-"Pertempuran Aljir" adalah film drama sejarah yang dirilis pada tahun 1966, diproduksi oleh Aljazair dan Italia, disutradarai oleh [[person/gillo-pontecorvo|Gillo Pontecorvo]]. Aktor paling menonjolnya [[person/jean-martin|antara lain Jean Martin]], [[person/saadi-yacef|Youssef Saadi]], [[person/brahim-hadjadj|Ibrahim Haggag]], [[person/larbi-zekkal|Al-Arabi Zakal]], dan [[person/fusia-el-kader|None]]. Film Gillo Pontecorvo tentang Pertempuran Aljir 1956–1957 antara Front Pembebasan dan kolonialisme Prancis adalah salah satu film paling terkenal dari gerakan pembebasan, mendokumentasikan awal dan perjuangan Kawasan Arab. {cite:wikidata} {cite:imdb}
+## Ikhtisar
+"Pertempuran Aljir" adalah film drama sejarah yang dirilis pada tahun 1966, diproduksi di Aljazair dan Italia, serta disutradarai oleh [[person/gillo-pontecorvo|Gillo Pontecorvo]]. Salah satu penampil paling menonjol di dalamnya [[person/jean-martin|John Martin]], [[person/saadi-yacef|Yasif Saadi]], [[person/brahim-hadjadj|Ibrahim Haggag]], [[person/larbi-zekkal|Larbi Zakal]] و [[person/fusia-el-kader|Tidak ada apa-apa]]. Film Gillo Pontecorvo tentang Pertempuran Aljir tahun 1956–1957 antara Front Pembebasan Nasional dan kolonialisme Prancis; salah satu film paling terkenal tentang gerakan pembebasan, menelusuri awal dan perjuangan Kawasan Arab. {cite:wikidata} {cite:imdb}
 
 ## Konteks dan penerimaan
-Karya ini membahas [[place/algiers|Aljazair]] dan [[period/colonial-era|era kolonial]]. Di antara penghargaan dan kehormatan yang telah diterimanya adalah: Singa Emas. {cite:wikidata}
+Karya ini membahas [[place/algiers|Algeria]] و [[period/colonial-era|Era kolonial]]. Di antara penghargaan dan kehormatan yang dicatat untuknya adalah: Singa Emas. {cite:wikidata}
