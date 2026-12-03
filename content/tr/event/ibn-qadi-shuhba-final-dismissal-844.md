@@ -2,11 +2,11 @@
 id: event/ibn-qadi-shuhba-final-dismissal-844
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/ibn-qadi-shuhba-final-dismissal-844.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/ibn-qadi-shuhba-final-dismissal-844.md}
 ---
-## Özet
-844 Hicri yılının Muharrem ayının on ikinci Pazartesi günü, Sirajdin Ömer el-Humsi görevden alındı ve İbn Kadi Şahba'nın yerine Şam'daki yargıya geri getirildi; el-Homsi Kahire'ye gelmişti; bazı devlet yetkilileri ona baktı, yargıya geri getirilene kadar ve Kahire'den ayrılarak Şam'daki valiliğini devraldı. {cite:suluk-maqrizi p. 1201-1202}
+## Genel Bakış
+Muharrem 844 H. 12 Pazartesi günü, Sirajeddin Ömer el-Hamsi cübbesini giydi ve Şam'daki başyargıç olarak görevine geri döndü; Kadi Şahba'nın oğlunun yerine geçti; el-Hamsi Kahire'ye gitti, yetkililer orada ilgilendi, ardından görevine iade edilerek Şam'a döndü. {cite:suluk-maqrizi p. 1201-1202}
 
-## İzolasyondan sonra
-İşten çıkarıldıktan sonra İbn Kadı Şahba işsiz kaldı, bu yüzden yıllarca fetva yayımlayarak ve öğretmenlik yaptı; Şam'daki çoğu öğrenciye fayda sağladı ve ölümüne kadar faydalı eserler yazdı. {cite:nujum-zahira 15/523} {cite:shadharat-dhahab p. 269}
+## İşten çıkarıldıktan sonra,
+Kadi Şabaa'nın oğlu sonrasında işsiz kaldı; yıllarca fetvalar vermeye, öğretmeye ve faydalı eserler yazmaya adadı. Şam'daki çoğu öğrenci, ölümüne kadar onun öğretilerinden faydalandı. {cite:nujum-zahira 15/523} {cite:shadharat-dhahab p. 269}

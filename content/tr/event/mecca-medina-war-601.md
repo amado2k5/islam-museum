@@ -2,14 +2,14 @@
 id: event/mecca-medina-war-601
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/mecca-medina-war-601.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/mecca-medina-war-601.md}
 ---
-## Özet
-601 Hicri yılında, Mekke Emiri [[person/qatada-ibn-idris-al-alawi|Katadah al-Husayni]] ile Medine Emiri [[person/salim-ibn-qasim|Salim ibn Kasim el-Hüseyni]] arasında birçok toplantı yaşandı. {cite:kamil-ibn-al-athir p. 245}
+## Genel Bakış
+601 Hicri yılında, Mekke Emiri arasında bir savaş çıktı, [[person/qatada-ibn-idris-al-alawi|Qatadah Al-Husseini]], ve Medine Emiri, [[person/salim-ibn-qasim|Salim bin Kasım El-Hüseyini]], her biri büyük güçle. {cite:kamil-ibn-al-athir p. 245}
 
-## Şehre yürüyerek
-Katadah [[place/medina|Medine'yi]] kuşatmak ve ele geçirmek için gitti. Salim, Peygamber'in Odası'nı ziyaret ettikten sonra Zulüleyfe'de onunla buluştu, orada namaz kıktı ve dua etti. Katadah yenildi ve Salim onu takip ederek Mekke'ye gidip kuşattı. {cite:kamil-ibn-al-athir p. 245}
+## Şehre doğru yürüyüş
+Liderler yola çıktı [[place/medina|Şehir]] kuşatıp ele geçirmek. Süleym, Peygamber'in odasını ziyaret ettikten sonra Zulü-Huleyfe'de onunla karşılaştı ve orada dua etti. Kateda'yı yendi, Süleym'i takip ederek Mekke'ye gitti ve orada kuşattı. {cite:kamil-ibn-al-athir p. 245}
 
 ## Darbe
-İbn al-Athir, Katadah'ın Salim'le birlikte olan prenslere gönderdiğini, ancak onları yozlaştırdığını, bunun üzerine onların ona yöneldiğini ve onunla ittifak kurduğunu anlatır. Salim Medine'ye dönerek ayrıldı ve Katadah'ın komutası güçlendi. {cite:kamil-ibn-al-athir p. 245}
+İbn el-Athir, el-Katadah'ın Süleym ile birlikte komutanlara gönderip onları ona karşı çevirdiğini anlatır. Onlar onun yanında durdu ve onunla ittifak kurdu. Süleym Medine'ye döndü ve el-Katadah'ın konumu yeniden güçlendi. {cite:kamil-ibn-al-athir p. 245}

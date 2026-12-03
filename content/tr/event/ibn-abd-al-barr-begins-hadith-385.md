@@ -2,8 +2,8 @@
 id: event/ibn-abd-al-barr-begins-hadith-385
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/ibn-abd-al-barr-begins-hadith-385.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/ibn-abd-al-barr-begins-hadith-385.md}
 ---
 ## Konuşma Görevi
 İbn Abd al-Barr, Hafız Ebu Bekir el-Hatib'in doğumundan bir yıl önce, 'üç yüz seksen' yaşında hadis araştırmalarına başladı ve bu alanda, kendisinden önceki Endülüslüleri aşan takıntılı bir bağlılıkla devam etti {cite:tarikh-islam-dhahabi p. 137} {cite:tarikh-islam-dhahabi p. 141}.

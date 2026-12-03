@@ -2,14 +2,14 @@
 id: event/iyad-incursion-into-armenia
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/iyad-incursion-into-armenia.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/iyad-incursion-into-armenia.md}
 ---
-## Özet
-Al-Baladhuri, [[person/iyyad-ibn-ghanm|İyad bin Ghanam]] tarafından 19 Hicri yılında ve Muharrem döneminde Jazire ve Ermenistan'ın çevresinde [[event/conquest-of-jazira|fethedilen toprakları listeler. Adanın fethi]] sürecinin bir parçasıdır. {cite:futuh-buldan-maarif-1407 p.242}
+## Genel Bakış
+Al-Baldhuri, aşağıdaki toprakları listeler. [[person/iyyad-ibn-ghanm|Iyad bin Ghanam]] 19 Hicri'de ve 20 Hicri'de Muharrem sırasında adaya ve Ermenistan sınırlarına saldırı yapılmıştır. [[event/conquest-of-jazira|Fath Al Jazeera]]. {cite:futuh-buldan-maarif-1407 p.242}
 
 ## fetihler
-Amed ve Mayafariqin'i Edessa Antlaşması'nda olduğu gibi savaşmadan fethetti. Savaşarak Nisibin'i, ardından Tur Abdin, Mardin ve Dara'yı fethetti. Ona Al-Zawzan üzerinden geldi ve fidye üzerine barış yaptı. {cite:futuh-buldan-maarif-1407 p.241}
+Amid ve Miafriqin'i savaşmadan, aynı manevi koşullar altında ele geçirdi. Savaştan sonra Nisibiyyin'i ele geçirdi, ardından Mardin ve Dara adında iki köle yetiştirdi. Patrik Zazan'da ona geldi ve haraç karşılığında barış yaptı. {cite:futuh-buldan-maarif-1407 p.241}
 
-## Bir blender'a doğru
-Arzan'a yürüdü, şehri fethetti, yoldan girdi, Bitlis'e ulaştı ve yol boyunca Khalat ve Salih'e verdi. Sonra geri döndü ve Badris sahibi Khalat'tan bir haraç aldı. Rakka'ya, ardından Hums'a gitti ve 20 Hicri yılında orada öldü. {cite:futuh-buldan-maarif-1407 p.242}
+## Asetata doğru
+Arzan'a yürüdü, onu aldı, geçide girdi, Badlis'e ulaştı, ardından Khalat'a geçti ve oradaki soylularla barıştı. Sonra geri döndü. Badalus'un Seyyidi, Khalat'ın topraklarından vergi alınmasını garanti etti. Rakka'ya, ardından Homs'a döndü ve 20 Hile yılında orada öldü. {cite:futuh-buldan-maarif-1407 p.242}
