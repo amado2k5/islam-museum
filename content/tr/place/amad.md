@@ -2,11 +2,11 @@
 id: place/amad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/amad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/amad.md}
 ---
-## Özet
-El-Amadiyya, Musul'un kuzeyinde bulunan tahkimatlı bir kaledir. 537 yılında İmadeddin Zengi tarafından inşa edilmiştir. Yaqut, Mu'jam al-Buldan'da bahseder. {cite:mujam-al-buldan-sader-1995 4 p.149}
+## Genel Bakış
+El-Amadiyya, Musul'un kuzeyinde ve mahallelerinden birinde yer alan güçlü bir kaledir ve 537 Hicri yılında İmam eddin Zanji tarafından inşa edilmiştir. Bu, Ülkeler Sözlüğü'nde belgelenmiştir. {cite:mujam-al-buldan-sader-1995 4 p.149}
 
 ## Ülkeler sözlüğünde
-Yaqut, Amadiyya'yı kuzey Musul'da tahkim edilmiş bir kale olarak ve eserleri arasında tanımlar. Imad al-Din Zangi ibn Aq Sunqur'un 537 Hicri yılında yaşadığı ve ondan önce Kürtler için bir kale olduğu ve büyüklüğü nedeniyle kaleyi yıktıkları, bu yüzden Zengi'nin onu restore edip onun adını verdiği belirtilir. İlk kalenin Ashb olarak adlandırıldığı belirtilir. {cite:mujam-al-buldan-sader-1995 4 p.149}
+Yaqub, İmadiyesi'yi, Musul'un kuzeyinde kendi bağımlılıkları arasında güçlü, güvenli ve büyük bir kale olarak tanımlar. İmadeddin Zanci bin Ak Sunqur'un 537'de burayı yeniden inşa ettiğini, ondan önce ise büyüklüğü nedeniyle yıkılan Kürtler için bir kale olduğunu, Zanqi'nin ise onu restore edip onun adını verdiğini söyler. Eski kaleye Eşab denir. {cite:mujam-al-buldan-sader-1995 4 p.149}
