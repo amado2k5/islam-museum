@@ -2,11 +2,12 @@
 id: event/banu-al-harith-choose-twenty-men-from-each-branch-for-an-ambush-by-the-village-295
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/banu-al-harith-choose-twenty-men-from-each-branch-for-an-ambush-by-the-village-295.md}
 ---
 
 ## Overview
-On the night of Friday Banu al-Harith gathered in their camp and took counsel. They agreed to send twenty men from each of their branches to form an ambush at one side of the village, and they did so.
+On Friday night, the Banu al-Harith gathered in their camp and consulted. They agreed to send twenty men from each branch to set up an ambush on one side of the village, and they did so.
 
 ## Detail
-On the night of Friday Banu al-Harith gathered in their camp and took counsel, and their judgement settled on sending twenty men from each of their branches to form an ambush at one side of the village; they did so. The record ends here at the foot of page 369, where the narration continues on page 370 with Aqil ibn Abdallah's warning to Abu Ja'far, which belongs to the next packet.
+On Friday night, Banu al-Harith gathered in their camp and consulted, and their decision was to send twenty men from each branch to set up an ambush on one side of the village; they did so. The record ends here at the bottom of page 369, where the narration continues on page 370 with a warning from Aqil ibn Abdullah to Abu Ja'far, who belongs to the next bundle.

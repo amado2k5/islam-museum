@@ -2,10 +2,11 @@
 id: concept/zij-sabi-converting-conjunction-hours-to-seasonal-hours
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-converting-conjunction-hours-to-seasonal-hours.md}
 ---
 ## Summary
-Al-Battani turns the equated conjunction hours into seasonal hours by dividing them by the lengths of the day or night hours; the count of seasonal hours from sunrise or sunset comes out, and the remainder is a fraction of an hour. The result is then moved to another place by the difference in longitude divided by fifteen. {cite:zij-sabi-nallino-byblion p.143}.
+Albattane converts the equal conjunction hours into seasonal hours by dividing them by the length of day or night hours; the number of seasonal hours is taken from sunrise or sunset, and the rest is part of the hour. Then the result is moved to another location by the difference in longitude divided by fifteen. {cite:zij-sabi-nallino-byblion p.143}.
 
 ## Before or after midnight
-If the conjunction falls before midnight in seasonal hours it is before midnight, and if after it is after; the amount it precedes or follows midnight is counted to find the exact time at night. {cite:zij-sabi-nallino-byblion p.144}.
+If the pairing occurs before midnight during seasonal hours, it is before midnight; if after, the amount before or after midnight is calculated to determine the exact time of night. {cite:zij-sabi-nallino-byblion p.144}.

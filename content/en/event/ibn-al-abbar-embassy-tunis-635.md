@@ -2,8 +2,9 @@
 id: event/ibn-al-abbar-embassy-tunis-635
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-al-abbar-embassy-tunis-635.md}
 ---
 
-## Overview
-When James I of Aragon besieged Valencia in Ramadan 635 (April–May 1238), Ibn al-Abbar was sent with a deputation to the Hafsid sovereign Abu Zakariyya' of Tunis to beg assistance; he recited before him his qasida rhyming in sin on 4 Muharram, painting a moving picture of his besieged native city {cite:encyclopaedia-of-islam-2 vol. 3 p. 705}. The sultan hastened to aid its people, loading fleets with money, provisions and clothing {cite:nafh-tib-maqqari p. 464}.
+## Summary
+When James I, King of Aragon, besieged Valencia in Ramadan 635 AH (April–May 1238 AD), Ibn al-Abar sent a delegation to the Hafsid Sultan of Ifriqiya, Abu Zakariya, seeking help; he recited his Sinai poem on the fourth of Muharram, in which he painfully depicted his besieged city {cite:encyclopaedia-of-islam-2 vol. 3 p. 705}, so the Sultan hastened to assist its people and recharge the fleets with reinforcements of money, provisions, and clothing {cite:nafh-tib-maqqari p. 464}.

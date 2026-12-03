@@ -2,11 +2,12 @@
 id: event/death-ibn-fadl-allah-umari-749
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-ibn-fadl-allah-umari-749.md}
 ---
 
 ## Summary
-Shihab al-Din Ahmad ibn Fadl Allah died at Damascus of a quartan fever on the Day of Arafa, 9 Dhu al-Hijja 749 (1 March 1349), leaving Masalik al-Absar, al-Ta'rif bi'l-Mustalah al-Sharif, essays and verse; al-Dhahabi records his many literary works and long reach in the two crafts and skill in the two rhetorics {cite:durar-kamina-jil-1993 1/333} {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}.
+Shihab al-Din Ahmad ibn Fadlallah died in Damascus with a fever of a quarter on the Day of Arafah, 9 Dhu al-Hijjah 749 (March 1, 1349), leaving behind the paths of the eyes, the method known as al-Mustallah al-Sharif, essays, and poetry; al-Dhahabi records many of his literary works and his influence on the two crafts and the two skills in rhetoric {cite:durar-kamina-jil-1993 1/333} {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}.
 
 ## Details
-Obstinate and outspoken, quick to make enemies, he served less time in the diwan than his father or brothers — yet outshone them all as a writer, the family's true glory being the encyclopedist rather than the official {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791} {cite:durar-kamina-jil-1993 1/332}.
+Stubborn and frank, quick to make enemies, served less time in the diwan compared to his father or siblings — but surpassed them all as a writer, and the true glory of the family was the encyclopedia more than the official {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791} {cite:durar-kamina-jil-1993 1/332}.

@@ -2,10 +2,11 @@
 id: event/ali-ibn-al-rabi-al-madani-is-held-in-chains-at-al-hijr-for-twelve-days-294
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ali-ibn-al-rabi-al-madani-is-held-in-chains-at-al-hijr-for-twelve-days-294.md}
 ---
 ## Overview
-Al-Hadi ordered Ali ibn al-Rabi' al-Madani held in irons for twelve days at al-Hijr, as the book reports.
+Al-Hadi ordered Ali ibn al-Rabi' al-Madani to be imprisoned in chains for twelve days in exile, as mentioned in the book.
 
 ## Detail
-When al-Hadi reached al-Hijr, a village of Najran, he alighted there and ordered his companions to alight. On the second day after his arrival he ordered Ali ibn al-Rabi' al-Madani put in prison and irons. The book calls him one of the people of corruption and sedition against the imam, and he stayed in confinement for twelve days. The word of corruption is the narrator's; the museum records the imprisonment and gives no verdict on the man.
+When al-Hadi arrived at Al-Hajr, a village in Najran, he camped there and ordered his companions to disembark. On the second day of his arrival, he ordered the imprisonment and shackles of Ali ibn al-Rabi' al-Madani. The book describes him as corrupt and inciting against the Imam, and he remained in detention for twelve days. The word 'corruption' comes from the narrator; the museum records the prison and does not issue a verdict against the man.

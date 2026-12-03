@@ -2,10 +2,11 @@
 id: event/dar-al-ilm-waqf-382
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/dar-al-ilm-waqf-382.md}
 ---
-## Overview
-In 382 AH the vizier Abu Nasr [[person/sabur-ibn-ardashir|Sabur ibn Ardashir]] bought a house in al-Karkh in Baghdad, built it up and named it the House of Knowledge. He then endowed it for the scholars and placed many books in it as an endowment. {cite:tarikh-khulafa-minhaj-1434 p. 635}
+## Summary
+In the year 382 AH, the minister Abu Nasr bought [[person/sabur-ibn-ardashir|Sapur bin Ardeshir]] He held a house in Al-Karkh, Baghdad, and built it and named it Dar al-Ilm. Then endowed it with scholars and wrote many books there. {cite:tarikh-khulafa-minhaj-1434 p. 635}
 
 ## Note
-This account comes from al-Suyuti's "Tarikh al-Khulafa" alone. The Gregorian year (around 992 CE) is derived by conversion. The date needs an additional source.
+This report is from Al-Suyuti's 'Tarikh al-Khulafa' alone. The Gregorian date (around 992 AD) is calculated by conversion. The date requires an additional source.
