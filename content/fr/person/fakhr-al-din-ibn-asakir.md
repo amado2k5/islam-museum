@@ -16,3 +16,6 @@ Il était le fils du frère du hafiz Abu al-Qasim Ali Ibn Asakir, auteur du Tari
 
 ## Naissance et décès
 Ibn Khallikan affirme qu'il est né en 550 H, ajoutant que l'homme lui-même a écrit de sa propre main que sa naissance avait eu lieu cette année-là ; il ne nomme pas le lieu de naissance {cite:wafayat-ayan vol. 3 p. 135}. Il mourut mercredi 10 Rajab 620 H à Damas, et Ibn Khallikan affirme avoir visité sa tombe à de nombreuses reprises dans les cimetières soufis près de Damas {cite:wafayat-ayan vol. 3 p. 135}.
+
+## Ce que dit Ibn al-Athir
+Ibn al-Athir le décrit comme abondant en savoir, versé dans l'école, très adonné à la vertu, à l'ascèse et au bien, et l'appelle Abd al-Rahman ibn Hibat Allah ibn Asakir. {cite:kamil-ibn-al-athir p. 438} Ibn al-Athir place sa mort en ramadan de la même année, tandis qu'Ibn Khallikan donne le 10 rajab ; cette page suit Ibn Khallikan pour le mois et le jour. Hibat Allah figure dans sa généalogie comme un ancêtre, non comme son père. {cite:kamil-ibn-al-athir p. 438} {cite:wafayat-ayan vol. 3 p. 135}

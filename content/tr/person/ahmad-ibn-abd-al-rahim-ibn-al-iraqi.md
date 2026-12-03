@@ -2,11 +2,18 @@
 id: person/ahmad-ibn-abd-al-rahim-ibn-al-iraqi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ahmad-ibn-abd-al-rahim-ibn-al-iraqi.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: 'translator subagent', model: claude-haiku-5-5, run: claude-vast-3-translate, source: 'content/ar/person/ahmad-ibn-abd-al-rahim-ibn-al-iraqi.md'}
+status: {review: published}
 ---
 ## Özet
-Ahmed ibn Abd al-Rahim, Ebu Zur'ah Veli el-Irak adıyla bilinir, döneminde Mısır'ın önde gelen Şafi âlimlerinden biriydi. Kahire'de doğdu ve orada öldü. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2050}
+Ahmed b. Abdurrahim b. el-Hüseyn, Ebû Zür'a Velîyyüddîn, İbnü'l-Irâkî diye bilinir. Asıl olarak Kürt olup Kâhire'de doğdu ve orada vefat etti; çağında Mısır'ın Şâfiî imamlarından biriydi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2050}
 
-## Yayınlar
-Eserleri arasında "Al-Bayan wa al-Tawdih liman 'Ajrud li Ha'ar Li Ha'ar wa Ba'ar Min al-Tajreh" ve 826 Hicri'de ölen "Akhbar al-Mudallisin" bulunmaktadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2050}
+## Eserleri
+Eserleri arasında «el-Beyân ve't-tevdîh li-men ahrace leh fî's-sahîh ve kad messe bi-darbin mine't-tecrîh» ve «Ahbârü'l-müdelliseyn» yer alır; h. 826'da vefat etti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2050}
+
+## Zirikli'de: kadılığı
+Ez-Zirikli, «el-A'lâm»da adını Ahmed b. Abdurrahim b. el-Hüseyn el-Kürdî er-Râziyânî sonra el-Mısrî, Ebû Zür'a Velîyyüddîn olarak verir; hayatını h. 762-826 (M. 1361-1423) olarak gösterir ve onu Mısır kadılarının kadısı olarak niteler; doğum ve ölümü Kâhire'dedir. {cite:al-aalam vol. 1 p. 148-149} Babası Hâfız el-Irâkî'nin onu Şam'a götürüp orada okuttuğunu, sonra Mısır'a dönerek konumunun yükseldiğini ve h. 824'te el-Calâl el-Bulkînî'den sonra kadılığa getirildiğini; hâlinin övüldüğünü, ancak devlet adamlarına yaltaklanmadığı için ilk yılı dolmadan görevinden alındığını anlatır. {cite:al-aalam vol. 1 p. 148-149}
+
+## Zirikli'de: eserleri
+Eserleri arasında «el-Beyân ve't-tevdîh li-men ahrace leh fî's-sahîh ve kad messe bi-darbin mine't-tecrîh», «Faşlü'l-Haylî», el-Mizzî'nin «el-İtrâf bi-evhâmi'l-etrâf»ı üzerine «el-İtrâf bi-evhâmi'l-etrâf», «Rüvâtü'l-merâsîl», «el-Keşşâf» üzerine bir haşiye, «Ahbârü'l-müdelliseyn», birkaç cilt halinde bir «Tezkire» ve doğum yılından h. 793'e kadar vefatları içeren bir «Zeyl» sayar. {cite:al-aalam vol. 1 p. 148-149} «Mubhemâtü'l-esânîd»in Ezher kütüphanesinde el yazması olarak bulunduğunu, ayrıca el yazması olarak «Tahrîrü'l-fetâvâ» ve başka eserleri olduğunu, nazım ve nesir olarak çok şey bıraktığını söyler. {cite:al-aalam vol. 1 p. 148-149}

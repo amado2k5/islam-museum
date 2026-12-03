@@ -16,3 +16,6 @@ O, 'Tarih Dimashq' kitabının yazarı hafız Ebu el-Kasım Ali bin Asakir'in ye
 
 ## Doğumu ve Ölümü
 İbn Hallikan, 550 Hicri (550 Hicri) yılında doğduğunu ve kendi el yazısıyla o yıl doğduğunu yazdığını, ancak doğum yerini {cite:wafayat-ayan vol. 3 p. 135} belirtmediğini söyler. 620 H Recep'in onuncusu Çarşamba günü Şam'da vefat etti. İbn Hallikan, Zahir Dimashq {cite:wafayat-ayan vol. 3 p. 135} Sufi mezarlıklarındaki mezarını birkaç kez ziyaret ettiğini belirtir.
+
+## İbnü'l-Esîr'in anlatımı
+İbnü'l-Esîr onu çok bilgili, mezhebe hâkim, salâh, zühd ve hayırda çok ileri biri olarak tanımlar ve adını Abdurrahman b. Hibetullah b. Asâkir diye verir. {cite:kamil-ibn-al-athir p. 438} İbnü'l-Esîr ölümünü aynı yılın Ramazan ayına koyarken İbn Hallikân 10 Receb'i verir; bu sayfa ay ve gün için İbn Hallikân'ı izler. Hibetullah, nesebinde bir atadır; babası değildir. {cite:kamil-ibn-al-athir p. 438} {cite:wafayat-ayan vol. 3 p. 135}

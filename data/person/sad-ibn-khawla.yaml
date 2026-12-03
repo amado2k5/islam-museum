@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/prophetic-era]
-sources: [source/al-aalam, source/ibn-hajar-isaba]
+sources: [source/al-aalam, source/ibn-hajar-isaba, source/usd-ghaba]
 died: { edtf: "0632", hijri: "0010", calendar: julian, precision: year, status: tradition, derived: true, note: "Died at Mecca during the Farewell Pilgrimage, 10 AH, leaving his wife Subay'a bint al-Harith pregnant (al-Isaba p. 553); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
 relations:
   - { type: lived_in, target: place/medina, confidence: low, note: "Companion in the Prophet-era Medinan community (regions: arabia).", sources: [source/al-aalam] }
@@ -35,5 +35,5 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0070
 status:
-  review: draft
+  review: published
   completeness: 1

@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/prophetic-era]
-sources: [source/al-aalam, source/taqrib-al-tahdhib, source/ibn-hajar-isaba, source/tdv-amir-b-rebia]
+sources: [source/al-aalam, source/taqrib-al-tahdhib, source/ibn-hajar-isaba, source/tdv-amir-b-rebia, source/usd-ghaba]
 died: { edtf: "0656~", hijri: "0037~", calendar: julian, precision: year, status: debated, derived: true, note: "Mus'ab al-Zubayri gives 32 AH, Abu Ubayda prefers 37 AH, al-Waqidi has his death days after Uthman's killing (al-Isaba p. 750); CE year converted from the Hijri. The TDV İslâm Ansiklopedisi article 'ÂMİR b. REBÎA' by Mustafa Fayda (https://islamansiklopedisi.org.tr/amir-b-rebia, read 1 December 2026) prints 35/656; the value here is kept and the article's reading is recorded beside it.", sources: [source/ibn-hajar-isaba] }
 relations:
  - { type: lived_in, target: place/jazirat-al-arab, note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam, source/taqrib-al-tahdhib], confidence: low }

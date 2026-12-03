@@ -2,8 +2,17 @@
 id: person/ahmad-ibn-arus
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ahmad-ibn-arus.md}
+translators: ["Claude Haiku 5.5 translator subagent (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-4-translate, source: "translated from content/en/person/ahmad-ibn-arus.md" }
+status: { review: published }
 ---
-## Visión general
-Ahmad b. 'Arus del Magreb, de Túnez; al-Manawi dice en Tabaqat al-awliya' que fue uno de los más grandes santos de Túnez del pueblo jadhb: prodigios manifiestos, estados deslumbrantes: las aves silvestres se posaban sobre él y comían de su mano, y cuando una gran compañía de pobres estaba con él, extendía las manos al aire y les traía suficiente alimento; muy temido —no todos podían encontrarse con él, el cuerpo temblaba al verlo— se sentaba en el techo de un funduq en Túnez día y noche, y así permaneció hasta su muerte alrededor del año 871. {cite:shadharat-dhahab p. 311}
+## Resumen
+Ahmad ibn 'Arus al-Maghribi, de Túnez; al-Manawi dice en Tabaqat al-awliya' que estaba entre los más grandes santos de Túnez, de la gente del jadhb: prodigios manifiestos y estados deslumbrantes — las aves silvestres descendían sobre él y comían de su mano; cuando una gran compañía de pobres estaba con él, extendía las manos al aire y les proveía lo suficiente para vivir; era muy temido — no todos podían encontrarlo, el cuerpo se estremecía al verlo — se sentaba en la azotea de un funduq de Túnez de noche y de día, y así permaneció hasta su muerte hacia 871. {cite:shadharat-dhahab p. 311}
+
+## En al-Zirikli: al-A'lam
+En al-A'lam, al-Zirikli registra a Ahmad (Abu al-Tara'ir) ibn 'Arus como sufí tunecino y fecha su muerte en 868 AH (1464 EC), sin año de nacimiento. Dice que dejó versos impresos como un diwan de ocho páginas, y que permaneció en la azotea de un funduq en Túnez noche y día hasta su muerte. {cite:al-aalam vol. 1 p. 169}
+
+Añade que Umar ibn Ali al-Jaza'iri escribió un libro impreso sobre sus virtudes, Ibtisam al-'arus wa-washy al-turus fi manaqib qutb al-aqtab Ahmad ibn 'Arus, y que en su nota remite al Shadharat (7 : 311) y a al-Daw' al-lami' (2 : 259). {cite:al-aalam vol. 1 p. 169}
+
+## En Ibn al-Imad: el año de la muerte
+Ibn al-Imad sitúa la muerte de Ahmad ibn 'Arus al-Maghribi al-Tunisi en los anales de 871 AH con la fórmula «en sus inmediaciones», es decir, hacia ese año; por tanto su estimación difiere de los 868 AH de al-Zirikli. {cite:shadharat-dhahab vol. 9 p. 462}

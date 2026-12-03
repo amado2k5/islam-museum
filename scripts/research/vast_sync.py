@@ -15,6 +15,7 @@ Mirroring back: from-vast/results/*.json -> prose-gaps/vast/results/; from-vast/
 (the file's own `to:` line); status/vast.md -> comms/status/vast.md. Mailbox messages for vast (comms/to-vast/*.md)
 are copied to to-vast/msg/ once (state in vast-bridge/mirrored.txt). Text only: no keys, no tokens, no source books.
 """
+import glob
 import json
 import os
 import re
@@ -118,6 +119,51 @@ def draft_orders(slugs, ns):
     print(f"{k} draft orders written")
 
 
+def judge_orders(limit):
+    """Judge orders: a second model (gemma3:27b) marks every sentence of each passing v2 draft SUPPORTED / UNSUPPORTED / WRONG / ATTRIBUTION
+    against the dossier facts. Hints only: the Sonnet verifier still re-derives every sentence from the source."""
+    out = os.path.join(BR, "to-vast", "work")
+    k = 0
+    for f in sorted(glob.glob(os.path.join(RES, "*draft*.json"))):
+        r = json.load(open(f, encoding="utf8"))
+        if r.get("prompt") != "v2" or not r.get("ok") or r.get("job") == "judge":
+            continue
+        oid = r["id"].replace("__draft-", "__judge-")
+        fp = os.path.join(out, oid + ".json")
+        src = os.path.join(out, r["id"] + ".json")
+        if os.path.exists(fp) or not os.path.exists(src):
+            continue
+        o = json.load(open(src, encoding="utf8"))
+        json.dump({"id": oid, "job": "judge", "to": r["to"], "model": "gemma3:27b", "facts": o["facts"], "draft": r["text"]}, open(fp, "w", encoding="utf8"), ensure_ascii=False)
+        k += 1
+        if k >= limit:
+            break
+    print(f"{k} judge orders written")
+
+
+def retry_orders(ns):
+    """Re-queue the draft orders whose last result failed the server's own checks (a fresh attempt, new id)."""
+    out = os.path.join(BR, "to-vast", "work")
+    k = 0
+    for f in sorted(glob.glob(os.path.join(RES, "*draft*.json"))):
+        r = json.load(open(f, encoding="utf8"))
+        if r.get("prompt") != "v2" or r.get("ok"):
+            continue
+        src = os.path.join(out, r["id"] + ".json")
+        if not os.path.exists(src):
+            continue
+        o = json.load(open(src, encoding="utf8"))
+        parts = r["id"].split("__")
+        nid = f"{ns}__{parts[1]}__{parts[2]}"
+        fp = os.path.join(out, nid + ".json")
+        if os.path.exists(fp):
+            continue
+        o["id"] = nid
+        json.dump(o, open(fp, "w", encoding="utf8"), ensure_ascii=False)
+        k += 1
+    print(f"{k} retry orders written")
+
+
 def report():
     wd = os.path.join(BR, "to-vast", "work")
     total = len([f for f in os.listdir(wd) if f.endswith(".json")]) if os.path.isdir(wd) else 0
@@ -137,6 +183,10 @@ if __name__ == "__main__":
         orders(a[1], n, sk)
     elif a[:1] == ["draft-orders"] and len(a) >= 3:
         draft_orders(a[2:], a[1])
+    elif a[:1] == ["judge-orders"]:
+        judge_orders(int(a[1]) if len(a) > 1 else 1000)
+    elif a[:1] == ["retry-orders"] and len(a) >= 2:
+        retry_orders(a[1])
     elif a[:1] == ["report"]:
         report()
     else:

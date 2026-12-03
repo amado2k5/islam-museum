@@ -9,13 +9,13 @@ label:
 roles: [sultan]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي بكر بن فارس، السلطان المريني؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu Bakr ibn Faris, the Marinid sultan; his entry is not yet checked on the page."
-  es: "Ficha preliminar para Abu Bakr ibn Faris, el sultán mariní; su entrada aún no ha sido verificada en la página."
-  fr: "Fiche de candidature d'Abu Bakr ibn Faris, sultan mérinide; son inscription n'est pas encore cochée sur la page."
-  ur: "ابوبکر ابن فارس، مرینیڈ سلطان کے لیے ڈرافٹ کارڈ؛ اس کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Marinid Sultanı Ebu Bekir ibn Faris'e ait ön taslak kart; sayfadaki biyografisi henüz incelenmemiştir."
-  id: "Kartu pendahuluan untuk Abu Bakr ibn Faris, Sultan Marinid; biografinya di halaman tersebut belum ditinjau."
+  ar: "أبو بكر بن فارس، السلطان السعيد بالله من ملوك بني مرين في المغرب، أخذت له البيعة في فاس وهو طفل في الخامسة من عمره سنة 759 هـ، ومدة حكمه تسعة أشهر عند الزركلي. {cite:al-aalam vol. 2 p. 68}"
+  en: "Abu Bakr ibn Faris, the sultan al-Sa'id bi-Allah, one of the Marinid kings in the Maghreb, to whom allegiance was pledged in Fes at the age of five in 759 AH; al-Zirikli gives his reign as nine months. {cite:al-aalam vol. 2 p. 68}"
+  es: "Abu Bakr ibn Faris, el sultán al-Sa'id bi-Allah, uno de los reyes meriníes del Magreb, a quien se prestó juramento en Fez a la edad de cinco años en 759 AH; al-Zirikli le atribuye un reinado de nueve meses. {cite:al-aalam vol. 2 p. 68}"
+  fr: "Abu Bakr ibn Faris, le sultan al-Sa'id bi-Allah, l'un des rois mérinides du Maghreb, pour qui l'allégeance fut prêtée à Fès à l'âge de cinq ans en 759 AH ; al-Zirikli lui donne un règne de neuf mois. {cite:al-aalam vol. 2 p. 68}"
+  ur: "ابو بکر بن فارس، مغرب میں بنو مرین کے بادشاہوں میں سے سلطان السعید باللہ، جن کی بیعت فاس میں پانچ سال کی عمر میں 759 ھ میں ہوئی؛ زرکلی کے مطابق ان کی حکومت نو ماہ رہی۔ {cite:al-aalam vol. 2 p. 68}"
+  tr: "Ebu Bekir ibn Faris, Mağrip'te Benî Merîn hükümdarlarından Sultan es-Saîd Billâh; 759 H. yılında beş yaşındayken Fas'ta kendisine biat alındı. Ez-Ziriklî saltanat süresini dokuz ay olarak verir. {cite:al-aalam vol. 2 p. 68}"
+  id: "Abu Bakr bin Faris, Sultan al-Sa'id bi-Allah, salah satu raja Dinasti Marinid di Maghrib; baiat kepadanya diambil di Fes pada usia lima tahun tahun 759 H, dan menurut al-Zirikli masa pemerintahannya sembilan bulan. {cite:al-aalam vol. 2 p. 68}"
 wings: [people]
 regions: [maghreb]
 periods: [period/crusades-ayyubid-mamluk]
@@ -31,7 +31,7 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-wave2
 status:
-  review: draft
+  review: published
   completeness: 1
 relations:
   - { type: lived_in, target: place/maghreb, note: "Only the record-level region (maghreb) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }

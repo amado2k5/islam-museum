@@ -2,10 +2,14 @@
 id: person/ibn-al-yasamin
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-al-yasamin.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-6-translate, source: "Az-Zirikli, Al-A'lam (teks terekstrak)" }
+status: { review: published }
 ---
 ## Ringkasan
-Abdullah ibn Muhammad ibn Hajjaj, Abu Muhammad, dikenal sebagai Ibn al-Yasmin: seorang sarjana aritmatika, juru tulis, salah satu penguasa Maghreb, yang awalnya berber dari Marrakesh, meninggal di sana sebagai korban di rumahnya pada tahun 601 H (1204 M). {cite:al-aalam v.4 p.124}
+Abdullah bin Muhammad bin Hajjaj, Abu Muhammad, dikenal sebagai Ibnu Al-Yasamin: ahli hitung dan juru tulis, termasuk pejabat sultan di Maghrib, berasal dari suku Barbar dan penduduk Marrakesh. Ia wafat di sana pada tahun 601 H ⁦(1204 M)⁩ dalam keadaan disembelih di rumahnya. {cite:al-aalam v.4 p.124}
 
-Ia menulis puisi tentang "Aljabar dan Lawan," yang mencakup komentar dari Sibt al-Mardini, dan puisi tentang "Karya Akar." {cite:al-aalam v.4 p.124}
+Ia memiliki urjuzah tentang «Al-Jabr wa Al-Muqabalah» yang disyarahi oleh cucu Al-Mardini, dan urjuzah tentang «A'mal Al-Judzur». {cite:al-aalam v.4 p.124}
+
+## Dalam Az-Zirikli: lanjutan
+Az-Zirikli menyebut urjuzah tentang «Al-Jabr wa Al-Muqabalah» dan urjuzah tentang «A'mal Al-Judzur» sebagai naskah tulisan tangan. Dalam catatan kaki biografinya ia menyebut bahwa kitab Ibnu Qunfudz (naskah tulisan tangan) menyebutkan karyanya berjudul «Al-Umdah», dan bahwa «Fihrist Al-Kutubkhanah» (5: 214 dan 215) menamainya «Abdullah bin Hajjaj yang dikenal sebagai Ibnu Al-Yasamni» serta menetapkan wafatnya pada tahun 600 H, berbeda dengan 601 H yang disebut Az-Zirikli. {cite:al-aalam vol. 4 p. 124}
