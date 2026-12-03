@@ -2,14 +2,14 @@
 id: place/tarabulus-sham
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/tarabulus-sham.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/tarabulus-sham.md}
 ---
-## Özet
-Trablus (Levant), surlu bir sura sahip büyük bir şehirdir ve zeytin, meyve ve çeşitli ürünlere sahiptir. El-İdrisi, burayı Levant kıyısındaki İslam'ın kalelerinden biri olarak tanımlar. {cite:nuzhat-al-mushtaq-2002 p.372}
+## Genel Bakış
+Trablus (Levant), sağlam bir duvara sahip büyük bir şehirdir. Zeytinler, meyveler ve çeşitli ürünler barındırır. Al-İdrisi, burayı Levant kıyısındaki İslam kalelerinden oluşan bir kalesi olarak tanımlar. {cite:nuzhat-al-mushtaq-2002 p.372}
 
 ## Numisma'da
-Numisma Para Dizeksi'ndeki bu giriş, "tripolis_phoenicia" kavramıyla ilgilidir ve indeks, bu girişe ihraççı, otorite veya darphane olarak atfedilen birbirine bağlı koleksiyonlarında 38 darphane veya türlerini listeler. {cite:nomisma tripolis_phoenicia}
+Numisma para sözlüğü, bu girdiyi "tripolis_phoenicia" kavramıyla ilişkilendirir ve ihraççı, otorite veya darphane tarafından adlandırılan 38 madeni para veya para türünden oluşan bağlantılı setleri kaydeder. {cite:nomisma tripolis_phoenicia}
 
 ## Yaqut'un ülkeler sözlüğünde
-'Trablus el-Şam' girişinde Yaqut, bölgelerdeki konumu ve koordinatlarıyla sınırlıdır: dördüncü bölgede yer alır, uzunluğu altmış derece otuz beş dakika, genişliği ise otuz dört derecedir. {cite:mujam-al-buldan-sader-1995 4 p.26}
+"Trablus'a el-Şem" girişinde, Yaqut sadece iklimler ve koordinatlar arasında yerini alır: dördüncü iklimde, altmış beş derece boylam ve otuz beş dakika boylamda ve enlemde otuz dört derece bulunur. {cite:mujam-al-buldan-sader-1995 4 p.26}

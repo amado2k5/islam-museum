@@ -2,11 +2,11 @@
 id: work/aqida-tahawiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/aqida-tahawiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/work/aqida-tahawiyya.md}
 ---
-## Özet
-"Al-Aqeedah al-Tahawiyyah", Ebu Ca' fer [[person/al-tahawi|el-Tahavi tarafından yazılmış, Ehl-el-Sünnet ve Cema'ah mezhebi üzerine özlü bir]] risaledir. Burada bunun mezhebin hukukçuları Ebu Hanifa, Ebu Yusuf ve Muhammed ibn el-Hasan'ın inancı olduğunu açıklar. {cite:aqida-tahawiyya}
+## Genel Bakış
+"Yemek İnancı", Ebu Ca'far tarafından yazılan Ehl-sünnet ve el-Cema'ah inancı üzerine kısa bir risale [[person/al-tahawi|El-Tahavi]]. Topluluğun hukukçuları Ebu Hanifa, Ebu Yusuf ve Muhammed ibn el-Hasan'ın inancı olduğu belirtilir. {cite:aqida-tahawiyya}
 
-## İnşa ettim
-Onaylanmış baskı, 7'den 32'ye kadar olan sayfalar arasında yaklaşık 134 numaralı bölüm içerir. Üç hukukçunun isimlerini içeren bir girişle başlar. Ardından tek tanrıcılık, Kur'an, Tanrı'nın vizyonu, kader, iman, Ahiret, Sahabeler ve Halifelik üzerine bölümler yer alır. Mezheb, Mu'taziller, Camiye, Cebriye ve Kadariye gibi isimlendirilmiş mezheplerle ilgili bir açıklamayla sona erer. {cite:aqida-tahawiyya}
+## Yapı
+Kabul edilen baskıda, 7'den 32'ye kadar sayfalarda numaralandırılmış yaklaşık 134 makale bulunmaktadır. Üç hukukçudan bahseden bir girişle başlar. Sonra ilahi birlik, Kur'an, Tanrı'nın vizyonu, kader, iman, ahiret, Sahabeler ve Halifelik üzerine makaleler gelir. Enkarnasyonlar, Mu'taziller, Jahmiyye, Jabriyya ve Kadiriler dahil olmak üzere isimlendirilmiş tarikatlar hakkında bir açıklamayla sona erer. {cite:aqida-tahawiyya}
