@@ -2,14 +2,17 @@
 id: concept/hidayat-al-quran
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/hidayat-al-quran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/hidayat-al-quran.md}
 ---
 ## Résumé
-Selon [[person/rashid-rida|Muhammad Rashid Rida]], le premier objectif de l'exégèse est que le Coran soit compris comme une religion de guidance qui conduit les hommes au bonheur dans ce monde et dans l'autre. Il l'affirme dans l'introduction de son commentaire et précise que l'étude de la rhétorique, de la grammaire, des récits, de la jurisprudence et de la théologie découle de cet objectif ou le sert {cite:tafsir-manar-v01 p.21}.
+Le premier objectif d'interprétation, à mon avis, [[person/rashid-rida|Mohammad Rashid Reda]], c'est-à-dire comprendre le Coran comme une religion de conseils qui conduit les gens à leur bonheur dans ce monde et dans l'au-delà. Il mentionne cela dans l'introduction de son commentaire, et affirme que les discussions sur la rhétorique, les règles, les récits, la jurisprudence et la théologie suivent ou servent cette finalité {cite:tafsir-manar-v01 p.21}.
 
-## Le type d'exégèse voulu
-Rida distingue une exégèse aride qui vise uniquement à résoudre le sens des mots et à analyser les phrases, et une exégèse qui réunit les conditions nécessaires pour atteindre son but, qui est de transmettre le sens voulu et la sagesse de la législation de manière à inciter à l'action. Il considère cette seconde exégèse comme une obligation collective {cite:tafsir-manar-v01 p.25} {cite:tafsir-manar-v01 p.26}.
+## Le type d'interprétation en question
+Reda distingue entre l'interprétation sèche, qui vise uniquement à résoudre le sens des mots et à analyser les phrases, et l'interprétation, qui combine les conditions nécessaires à l'accomplissement de son objectif, à savoir transmettre le sens voulu et la sagesse législative d'une manière qui appelle à l'action. Le second type est considéré comme l'engagement collectif {cite:tafsir-manar-v01 p.25} {cite:tafsir-manar-v01 p.26}.
 
-## Le point de vue de Muhammad Abduh
-Rida cite son professeur [[person/muhammad-abduh|Muhammad Abduh]] selon lequel être guidé par le Coran est le but principal de la lecture de l'exégèse {cite:tafsir-manar-v01 p.26}.
+## Le point de vue de Mohamed Abdu
+Reza cita son maître [[person/muhammad-abduh|Mohamed Abdu]] La guidance coranique est le principal objectif de la lecture du Tafsir {cite:tafsir-manar-v01 p.26}.
+
+## Dans l'Encyclopédie du contenu islamique
+Cette carte présente le Coran comme combinant le pouvoir de l'éloquence avec la perfection de la guidage, nous rappelant que le Coran répond à des questions telles que d'où nous venons, pourquoi nous vivons et où se trouve notre destinée, tout en établissant des règles morales et législatives valables tant pour la vie mondaine que pour l'au-delà. {cite:islamenc 115/35841}

@@ -2,22 +2,22 @@
 id: concept/hajah
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/hajah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/hajah.md}
 ---
 
 ## Vue d'ensemble
 
-Hajah signifie « besoin » en langue hébraïque ; en tant que terme technique, il désigne ce dont les gens ont besoin pour surmonter une difficulté. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6706}
+Le mot Hajah signifie « besoin » en hébreu ; en tant que terme technique, il désigne ce dont les gens ont besoin pour surmonter les difficultés. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6706}
 
-## Là où le besoin compte
+## Là où les besoins essentiels
 
-Les besoins sont pris en compte dans le culte, comme en témoignent les règles assouplies pour les malades et les voyageurs, ainsi que dans les coutumes, les transactions et les infractions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6709}
+Les besoins sont pris en compte dans le culte, comme en témoignent des règles flexibles pour les patients et les voyageurs, ainsi que dans les douanes, les transactions et les infractions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6709}
 
-## Exemples
+## Exemple
 
-Le besoin autorise ce qui serait interdit sans lui, comme la vente de dattes fraîches en échange de dattes séchées sur l'arbre, ou le plaquage d'argent sur un récipient pour celui qui en a besoin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6716}
+La nécessité permet quelque chose d'interdit sans ces dates, comme vendre des dattes fraîches en échange de dattes séchées sur un sapin, ou déposer de l'argent dans un bol pour ceux dans le besoin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6716}
 
-## Le besoin comme base
+## Les besoins comme base
 
-Les écoles divergent quant à savoir si le besoin constitue un critère en soi, indépendamment du texte. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6708}
+Les écoles diffèrent quant à savoir si le besoin en soi constitue une norme, quel que soit le texte. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6708}

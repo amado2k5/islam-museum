@@ -2,17 +2,17 @@
 id: concept/dhukura-fiqh
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/dhukura-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/dhukura-fiqh.md}
 ---
 ## Résumé
-La masculinité est l'opposé de la féminité, et les juristes la considèrent comme une condition dans plusieurs décisions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8474}
-Les Malikites l'exigent pour diriger la prière, et la majorité interdit à une femme de diriger les hommes ; les Hanbalites et d'autres autorisent une femme à diriger les femmes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8474} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475}
-Être un homme est une condition requise pour l'obligation de la prière du vendredi et du combat saint ; par conséquent, ni une femme ni une personne intersexuée de sexe incertain n'y sont soumises. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8476}
+La masculinité est l'opposé de la féminité, et les experts juridiques la traitent comme un cas dans plusieurs arrêts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8474}
+Malik exige cela pour la prière, et la majorité interdit aux femmes de diriger les hommes ; Hanbal et d'autres permettent aux femmes de diriger les femmes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8474} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475}
+La masculinité est une exigence obligatoire pour les prières du vendredi et la guerre sainte, donc ni les femmes ni les personnes bisexuelles de genre incertain n'existent pas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8476}
 
-## Gouvernance
-Les juristes s'accordent à dire que la masculinité est une condition de l'imamat suprême. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8477}
-La majorité exige un juge masculin, tandis que les Hanafites autorisent une femme à juger dans les affaires sans peine de hadd. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8477}
+## Gouvernement
+Les experts juridiques s'accordent à dire que la masculinité est une condition pour le plus haut sacerdoce. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8477}
+La majorité exigeait des juges masculins, tandis que les hanafites permettaient aux femmes de trancher les affaires sans sanctions sévères. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8477}
 
 ## Mariage
-La majorité des écoles exigent un tuteur masculin, de sorte qu'une femme ne peut pas contracter son propre mariage, tandis que les Hanafites autorisent une femme majeure à contracter son propre mariage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8476}
+La majorité exige un tuteur masculin, donc les femmes ne sont pas autorisées à se marier seules, tandis que la loi hanafite permet aux femmes adultes de se marier seules. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8476}

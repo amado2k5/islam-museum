@@ -2,106 +2,155 @@
 id: concept/habs
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/habs.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/habs.md}
 ---
 
-## Vue d'ensemble
+## Résumé
 
-Le terme « habs », au sens technique, désigne le fait de retenir une personne, de l'empêcher d'agir par elle-même et de vaquer à ses occupations. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6741}
+La retenue, en un certain sens, est un frein dissuasif pour quelqu'un et l'empêche d'agir de manière autonome et de se rendre sur son lieu de travail. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6741}
 
-## Signification et termes associés
+## Significations et termes connexes
 
-Habs signifie retenue et interdiction ; le mot désigne également une prison et l’acte de détenir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6742}
+Dans le langage, détention signifie interdiction et restriction, détention à la place, et arrestation à cause de celles-ci. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6742}
 
-Habs diffère de waqf : habs s’applique aux personnes, tandis que waqf s’applique aux biens. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6743}
+Le Waqf diffère de la dotation car la dotation s'applique aux particuliers, tandis que la dotation concerne les actifs tangibles. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6743}
 
-Le terme « habs » diffère également de « hajr » (incapacité légale), qui prive une personne de son pouvoir d'agir, tandis que « habs » maintient la personne elle-même sous sa tutelle. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6742}
+La détention diffère de la détention parce qu'elle empêche toute action, tandis que la détention constitue un obstacle contre la personne elle-même. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6742}
 
-## Régularité
+## Sa légitimité
 
-Les juristes s'accordent à dire que la détention illégale est légale, citant des textes et des jurisprudences, notamment la pratique consistant à détenir un meurtrier jusqu'à sa mort, mentionnée dans certains rapports, et à détenir un homme soupçonné. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6743} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6744} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6745}
+Les experts juridiques s'accordent entièrement sur sa légitimité, citant des versets, des hadiths et des incidents, notamment l'emprisonnement à mort de meurtriers dans certains récits, ainsi que la détention d'un homme pour de telles accusations. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6743} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6744} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6745}
 
-## La détention comme punition
+## Détention avec intention de punir
 
-La détention comme peine s'applique aux infractions pour lesquelles aucune peine fixe (hadd) n'est prévue. La plupart des juristes la considèrent comme une branche de la peine discrétionnaire (ta'zir) ; les ouvrages classiques recensent cinq cas, dont la détention d'une personne qui refuse de s'acquitter d'un droit qui lui est dû. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6746}
+La détention avec intention de punir s'applique aux crimes non exigés par les hudud, et le principe initial est que cette punition est une branche de la punition discrétionnaire. Les livres mentionnent cinq cas où l'emprisonnement était désigné comme une punition discrétionnaire, y compris l'emprisonnement pour quelqu'un qui refuse de payer ce droit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6746}
 
-La détention peut être combinée à d'autres peines, comme la flagellation, et la loi laisse ce choix au juge car la dissuasion varie d'une personne à l'autre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6746} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6747}
+Il est permis de combiner l'emprisonnement avec d'autres peines comme le fouet, et la loi islamique délègue cela au souverain car les sentiments de dégoût des gens varient. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6746} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6747}
 
-## Durée
+## Durée des peines de prison basées sur les peines discrétionnaires
 
-Selon certains, la peine minimale est d'un seul jour. La plupart des juristes ne fixent pas de limite supérieure et laissent cette décision au juge ; certains shafi'ites fixent six mois, d'autres un an. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6747}
+Selon certains experts juridiques, la durée minimale est d'une journée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6747}
 
-Les juristes font la distinction entre une détention de courte durée (moins d'un an) et une détention de longue durée (un an ou plus). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6747}
+La majorité ne précise pas la durée maximale et la délègue au juge. Les Shafi'i divergent ; certains disent six mois, d'autres disent un an. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6747}
 
-## Détention à durée indéterminée et à perpétuité
+Les experts juridiques distinguent la détention courte, qui est inférieure à la Sunnah, et la longue emprisonnement, qui est Sunnah ou plus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6747}
 
-Un juge peut laisser la peine indéterminée et conditionner la libération au repentir, comme pour un homme qui vend du vin jusqu'à ce qu'il se repente, ou pour des rebelles jusqu'à ce que leur repentir soit connu. La détention à vie est également mentionnée : Uthman fit détenir Dabi ibn al-Harith jusqu'à sa mort, et Ali ordonna que celui qui détenait un autre homme pour meurtre soit détenu jusqu'à la mort. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6748} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6749}
 
-## Fin de la détention
+## Prison à vie et durée indéterminée
 
-La détention prend fin au décès. Si une personne sombre dans la folie après l'infraction, la plupart des juristes y mettent fin ; les Hanbalites, non. Le pardon accordé par la personne lésée met fin à la détention pour un droit privé, et l'intercession est permise avant ou après l'ordonnance si elle ne cause aucun préjudice. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6749} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6750}
+Il est permis d'obscurcir la durée de l'emprisonnement et de retarder son achèvement par la repentance et la réforme, comme emprisonner quelqu'un qui vend de l'alcool jusqu'à ce qu'il se repente, et des travailleuses du sexe jusqu'à ce que sa repentance soit connue. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6748}
 
-## La détention comme sanction et comme garantie
+Les livres mentionnent la prison à vie ; Uthman emprisonna Dhaba ibn al-Harith jusqu'à sa mort, et condamna Ali à la prison pour quiconque surprendrait quelqu'un en train de tuer un autre à mort. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6748} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6749}
 
-La détention constitue une mesure de dissuasion pure en vertu du ta'zir et n'expie pas l'infraction, contrairement aux peines fixes qui expient leurs auteurs. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6750}
+## Fin de l'emprisonnement
 
-La détention pour des raisons de sécurité englobe les soupçons, les mesures de précaution et l'exécution d'une autre peine. La plupart des juristes autorisent la détention d'un suspect lorsqu'il existe des preuves solides, et une personne non identifiée peut être détenue jusqu'à ce que son cas soit établi. Les juristes divergent quant à savoir si le magistrat seul ou également le juge peut ordonner une telle détention. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6751} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6752} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6753}
+La détention se termine par la mort du prisonnier et ne s'arrête pas lorsqu'aucune place n'est disponible. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6749}
 
-## Détention pour des raisons de sécurité
+La détention est suspendue pour la majorité si la folie survient après le crime, alors que selon Hanbali, la peine n'est pas sursise. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6749}
 
-La détention préventive protège le public d'un danger potentiel si la personne est laissée en liberté et ne nécessite aucun soupçon. Par exemple, on peut détenir une personne dont le mauvais œil nuit aux autres, ou encore les femmes et les enfants des rebelles. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6754}
+Si la détention est un droit humain, ce droit sera alors retiré avec une grâce du propriétaire légitime. La médiation est autorisée avant et après l'exécution s'il n'y a aucun danger, et le juge peut la rétablir si cela n'est pas dans l'intérêt supérieur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6749} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6750}
 
-L'exécution peut être suspendue en cas de maladie, de grossesse, d'accouchement ou d'allaitement, et un suspect en fuite peut être maintenu en détention. Un meurtrier peut être maintenu en détention tant que les héritiers de la victime comprennent un mineur ou une personne absente, jusqu'à la naissance de l'héritier absent ou la majorité du mineur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6754} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6755}
+Il n'y a pas de délai fixe pour la conversion d'un prisonnier, et cette estimation est basée sur des preuves, et des experts juridiques ont fixé ce délai pour le juge. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6750}
 
-## La liste d'Al-Qarafi
+## Différences entre Ta'zir et Hudud
 
-Al-Qarafi énumère huit motifs de détention, parmi lesquels la détention de l'auteur du crime en l'absence du tuteur de la victime, la détention d'un esclave fugitif, la détention d'une personne qui refuse un droit légitime et la détention d'une personne dont le cas est ambigu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6755} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6756}
+L'emprisonnement pur est ta'zir pour prévenir et ne signifie pas expiation du péché, contrairement au hudud qui est l'expiation du propriétaire légitime. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6750}
 
-## Tueurs et accessoires
+## Détention pour vérification et mise en accusation
 
-Les juristes divergent quant au sort d'un meurtrier gracié par les héritiers de sa victime. La majorité ne le détient pas, tandis que les Malikis le font fouetter et l'emprisonnent pendant un an. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6757}
+La certitude est la dissuasion d'une personne suspecte d'agir tant que le problème n'est pas clarifié, ou de s'assurer qu'elle ne s'enfuit pas. Les experts juridiques divisent ce type en prison pour inculpation, prison pour action préventive, et prison pour l'exécution d'autres peines. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6750} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6751}
 
-## Prisonniers et lieux de détention
+La majorité des experts juridiques considèrent la légitimité pour des accusations d'emprisonnement s'il existe des preuves solides, et des personnes inconnues sont détenues jusqu'à ce que leurs dossiers soient révélés, tandis que celles sans preuves sont emprisonnées. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6752} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6753}
 
-Les juristes assignent aux femmes un lieu de détention séparé, gardé par des femmes ou par un homme de confiance là où il n'existe pas de prison pour femmes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6776} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6777}
+Les experts juridiques divergent sur qui mérite d'être emprisonné pour ces accusations : certains ne disent que gouverneur, d'autres affirment gouverneur et juge. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6753}
 
-Un détenu dont le statut est ambigu (khuntha mushkil) est détenu seul ou avec un mahram, et non avec des hommes ou des femmes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6776}
+La durée minimale de détention pour les charges n'est pas précisée, et la plus longue est basée sur la décision du juge lui-même jusqu'à ce que l'état de l'accusé soit révélé. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6753}
 
-Concernant les mineurs : les écoles malikite, chaféite et une certaine école hanafite estiment qu’un mineur n’est pas emprisonné pour dettes, mais sanctionné ; une minorité d’hanafites autorise la détention lorsque le mineur était autorisé à vendre et a causé un préjudice à autrui. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6777} Certains préconisent la détention d’un mineur apostat jusqu’à son repentir, et celle des mineurs rebelles jusqu’à la fin de la guerre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6778}
+## Détention comme mesure préventive
 
-Les juristes distinguent les personnes détenues pour dettes de celles détenues pour crimes, et classent les prisonniers criminels en trois catégories : les immoraux, les voleurs et les coupables d’infractions physiques. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6778} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6779}
+La détention pour des raisons préventives est défendue dans l'intérêt public pour ceux qui s'attendent à ce que le danger se poursuive sans inculpation. Des exemples incluent l'emprisonnement de témoins qui nuisent directement à des personnes, et l'emprisonnement des épouses et des enfants des travailleuses du sexe. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6754}
 
-La détention est normalement collective, mais un juge peut isoler un détenu dans une pièce si cela se justifie. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6779} La détention à domicile est autorisée, notamment pour empêcher une personne qui jette le mauvais œil de nuire à autrui à son domicile. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6779}
+## Prison pour purger la peine
 
-## Prisonniers malades, culte et travail
+L'exécution de la peine sera reportée pour les femmes malades, enceintes, en post-partum, allaitantes, soupçonnées de grossesse, de blessure et d'intoxication jusqu'à ce que ces motifs soient retirés, et celles qui craignent de fuir seront emprisonnées. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6754} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6755}
 
-Un prisonnier malade pouvant être soigné en prison n'est pas libéré. Lorsqu'un traitement en prison est impossible, trois options sont envisagées : la libération pour préserver la vie du détenu, la libération sous caution, ou le traitement en prison. Umar ibn Abd al-Aziz a insisté sur la nécessité de prendre soin des prisonniers malades. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6780}
+Les meurtriers sont emprisonnés si le tuteur est absent, mineur ou fou jusqu'à ce que l'absent soit présent, que le mineur atteigne un certain âge ou que la personne folle se réveille. Ceux condamnés à la vengeance sont emprisonnés jusqu'à ce que la punition soit exécutée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6755}
 
-Concernant la possibilité pour un détenu de sortir pour les prières du vendredi et de l'Aïd, les avis divergent ; si les conditions requises pour la prière du vendredi sont réunies à l'intérieur de la prison, celle-ci peut y être célébrée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6780} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6781} Quant au travail, les écoles chaféite et hanbalite l'autorisent, tandis que l'école hanafite, largement acceptée, l'interdit, préservant ainsi la force de la détention. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6781}
+## Règlements de détention à Al-Qarafi
 
-## Transactions des prisonniers
+Al-Qarafi a mentionné huit critères de détention, notamment la détention des auteurs sans la présence du tuteur de la victime, la détention des survivants, la détention de ceux qui refusent de remplir leurs droits, la détention de personnes difficiles à détenir, l'emprisonnement des auteurs comme moyen dissuasif du péché, et la détention de quelqu'un qui refuse d'accomplir des tâches qui ne relèvent pas des procureurs. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6755} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6756}
 
-La détention n'entraîne pas la perte de la capacité juridique : un détenu peut acheter et vendre, et une vente effectuée sous la contrainte peut être annulée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6781} Abu Hanifa a jugé qu'un gage fait par un détenu peut être maintenu, la majorité estimant que cela dépend du juge et des créanciers. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6782} Un legs fait par un condamné à mort n'est valable qu'à hauteur d'un tiers. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6783}
+Certains experts ajoutent que l'objet du litige doit être maintenu jusqu'à ce que les résultats du procès soient révélés. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6756}
 
-## conjoint, pension alimentaire, serment d'abstinence et imprécation
+## Arrestation des tueurs et des auteurs de crimes
 
-Les avis divergent quant à la possibilité pour un mari détenu d'avoir des relations sexuelles avec son épouse. La détention n'empêche pas un mari de subvenir aux besoins de son épouse, mais les avis divergent quant à savoir si cette dernière a droit à une pension alimentaire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6783} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6784} La détention pour un droit que le mari peut exercer est prise en compte dans le serment d'abstinence (ila'), contrairement à la détention de l'épouse ; les règles relatives à l'imprécation (li'an) exigent un refus immédiat, la détention étant une excuse valable pour le retard. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6784} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6785}
+Les écoles divergent d'opinion concernant l'emprisonnement des tueurs graciés ; la majorité ne l'emprisonne pas, tandis que Malikis le fouette cent fois et l'emprisonne pendant un an. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6757}
 
-## Comparution devant le tribunal et en tant que témoin
+Quiconque capture quelqu'un pour le tuer sera tenu responsable du meurtrier, et le capteur sera emprisonné par la société. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6757}
 
-Une partie détenue, assignée en justice pour une réclamation, peut désigner un représentant pour répondre lorsqu'elle ne peut comparaître ; de même, un témoin détenu peut désigner une personne pour témoigner à sa place. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6785} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6786}
+L'auteur de l'infraction sera emprisonné pour moins d'une peine à vie si la représailles n'est pas possible, et le témoin sera emprisonné et sanctionné dans sa prison ou son domicile. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6757} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6758}
 
-## Des formes de discipline interdites
+## Al-Qasama
 
-La discipline vise la correction, non l'humiliation ou la destruction. Sont interdits : la mutilation, les coups au visage, les chaînes au cou, les brûlures, l'étranglement ou la noyade, la privation de nourriture, l'exposition à des températures extrêmes (chaud ou froid), le déshabillage, l'interdiction des ablutions ou de la prière, les insultes et le lâcher d'animaux sur la victime. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6786} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6787} La torture par l'huile, les insectes ou l'exposition au soleil est interdite ; la discipline s'exerce par le fouet ou l'emprisonnement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6787}
+Ceux qui sont tenus de prêter serment de qasama sont emprisonnés s'ils refusent de jurer selon les écoles hanafite, Maliki et shafi'i, et certains juristes estiment que la détention n'est pas autorisée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6758}
+
+## Détention et lieux de détention
+
+Les experts juridiques placent les femmes en prison séparément des hommes, sous la garde de femmes comme eux ou d'hommes hétéros si cela n'est pas possible. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6776} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6777}
+
+Les hermaphrodites problématiques ne se limitent pas aux hommes ou aux femmes ; ils sont plutôt confinés seuls ou avec un mahram. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6776}
+
+Concernant la détention des mineurs : les écoles Maliki et Shafi'i défendent la vision hanafite selon laquelle les non-adultes ne sont pas emprisonnés pour dettes, mais pour la discipline. Certains hanafites disent qu'une personne devrait être emprisonnée en punition si on lui permet de vendre et d'être traitée injustement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6777} Certains estiment que les enfants apostats doivent être emprisonnés jusqu'à ce qu'ils se repentent, et que les enfants de prostituées qui se battent devraient être emprisonnés jusqu'à la fin de la guerre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6778}
+
+Les experts juridiques distinguent ceux emprisonnés dans des transactions telles que la religion et ceux emprisonnés pour des crimes, classant les détenus en prison criminelle en personnes qui commettent de l'immoralité, des individus voyeuristes et des personnes qui commettent des crimes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6778} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6779}
+
+Les défauts de détention sont collectifs, et les juges peuvent isoler les prévenus et les détenir eux-mêmes s'il y a un intérêt. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6779}
+
+Il est permis de les placer en résidence surveillée, y compris en détenant la personne à domicile et en empêchant tout contact social. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6779}
+
+## Patients, traitement et culte en prison
+
+Si le détenu tombe malade et peut être soigné en prison, il ne doit pas être libéré. Si le traitement n'est pas possible, les experts juridiques ont trois avis : libérer pour eux-mêmes, ou libérer uniquement sous caution, ou encore être soigné en prison. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6780} Umar ibn Abd al-Aziz recommanda que les malades soient emprisonnés. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6780}
+
+Il existe deux avis concernant l'empêchement des prisonniers de prier les prières du vendredi et de l'Aïd al-Fitr : il est plus probable que cela les empêche si le juge les juge bénéfiques, et l'autre avis ne les empêche pas. Si les conditions de la prière du vendredi sont remplies en prison, la prière y a lieu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6780} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6781}
+
+Il existe deux opinions concernant le travail des prisonniers : les Shafi'i et les Hanbali le permettent parce qu'il implique de régler des allocations et des dettes, tandis que les autorités hanafites dépendantes l'interdisent, de sorte que la détention n'est pas légère. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6781}
+
+## Actions et évaluation des prisonniers
+
+La prison n'annule pas la capacité d'agir ; les prisonniers peuvent vendre et acheter avec leur argent. S'ils sont contraints de retenir leurs ventes ou achats, ils peuvent les révoquer une fois la contrainte terminée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6781} Quiconque payait pour libérer un prisonnier était autorisé à le rendre à Ibn Taymiyyah, même sans sa permission. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6781}
+
+La décision initiale vise à empêcher une personne emprisonnée en faillite de vendre ou de mettre en gage ses biens, et la majorité soutient que cela dépend de la décision du souverain et du débiteur. Abu Hanifa a déclaré qu'il n'est pas interdit de mettre en gage ou de faire quoi que ce soit d'autre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6782} Si le déposant ne rend pas la caution au prisonnier, il doit la remettre à la personne qui garde habituellement les biens du propriétaire, ou au souverain, ou à une fiducie avec témoins. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6782}
+
+Le transfert d'un prisonnier condamné à meurtre sa propriété à une autre personne n'est valable que d'un tiers selon le consensus des experts juridiques. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6783}
+
+## Épouse, allocation, lāʿā et serment
+
+Il existe trois avis concernant la possibilité de permettre à un prisonnier d'avoir des relations sexuelles avec sa femme : c'est permis si le lieu n'est pas gardé (les Hanbali et la plupart des Hanafis), c'est interdit (Malik et certains Hanafi et Shafi'i), et la règle par défaut est que c'est permis et interdit selon la politique du juge. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6783}
+
+L'emprisonnement n'empêche pas le mari de soutenir sa femme, et si le mari refuse ses droits, l'allocation sera libérée selon certaines écoles shafi'i et hanbali, mais pas selon les écoles Maliki et hanafite. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6784} Si l'épouse est endettée, elle n'est pas tenue de payer la pension alimentaire selon les écoles hanafite, shafi'i et hanbali, tandis que la famille Maliki a le droit de fournir une pension alimentaire si elle ne retarde pas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6784}
+
+La détention fondée sur les droits est comptée à partir de la durée d'Ila', tandis que la détention de l'épouse n'est pas comptée pour une période de quatre mois. La catégorie des détenus lésés est prise en compte avec des promesses verbales si les rapports sexuels ne sont pas possibles. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6784} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6785} Une détention immédiate est requise comme raison de retard. Si la période de détention est prolongée, un adjoint est envoyé pour témoigner contre lui, et si cela n'est pas possible, je peux témoigner contre lui. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6785}
+
+## Libération des prisonniers pour des affaires et des témoignages
+
+Si le juge invoque le droit de répondre en son nom et si sa libération n'est pas possible, il est permis de déléguer quelqu'un pour qu'il réponde selon sa préférence. De même, s'il est interdit de témoigner devant le juge, il peut nommer quelqu'un pour témoigner en son nom. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6785} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6786}
+
+## Qu'est-ce qui n'est pas permis de discipliner ceux qui sont en prison ?
+
+La discipline est régie pour la correction, non pour l'insulte ou le préjudice. Parmi les actions qui ne doivent pas être punies pour les prisonniers figurent : mutiler le corps, comme couper le nez et les oreilles, frapper le visage et la position des combattants, mettre des menottes autour du cou, torturer au feu, étouffer ou plonger dans l'eau, mourir de faim, les exposer à une chaleur ou un froid extrêmes, les dépouiller de leurs vêtements, les empêcher d'effectuer des ablutions, prier et uriner, ainsi que les maudire et les maudire de manière obscène. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6786} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6787} On dit que la torture à l'huile ou aux insectes est interdite, mais la sanction par flagellation ou emprisonnement est la seule punition. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6787}
+
+Il est également interdit de le punir en restant sous le soleil, en lui versant de l'huile sur la tête, en se rasant la barbe ou en tentant les animaux qui lui font du mal, et la punition n'est pas autorisée dans le but de lui faire du mal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6787}
 
 ## Folie et évasion
 
-Un prisonnier devenu fou est libéré tant que dure sa folie (Malikis, Hanafites et Shafiites) ; les Hanbalites considèrent que la folie n’empêche pas la discipline. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6787} Un prisonnier qui agresse un gardien est traité comme un agresseur : il reçoit d’abord un avertissement, puis est maîtrisé avec la force minimale nécessaire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6788}
+Si le prisonnier devient fou, il est libéré de prison parce qu'il ignore la souffrance prévue ; s'il reprend connaissance, il retourne en prison. Hanbal soutient que la folie n'empêche pas le ta'zir (punition judicieusement décidée). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6787} Si le prisonnier souhaite s'évader et prier son garde, il est traité comme s'il était un râleur, réprimandant encore et encore ; s'il ne refuse pas, il paie de la manière la plus simple. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6788}
 
-## Le geôlier et la surveillance de l'État
+## Gardes de prison et supervision de la prison
 
-Un geôlier doit être digne de confiance, avisé, pieux et doux ; la piété est d'autant plus importante dans les prisons pour femmes. Ali aurait employé les Sababija, hommes réputés pour leur force, comme gardiens à Bassora. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6788} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789} L'État doit superviser les prisons et leurs conditions de détention ; Abou Youssef estimait que le premier devoir d'un juge, dès sa prise de fonctions, est d'examiner les prisons. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
+Honnêteté, politesse, véracité et douceur étaient exigées des gardiens de prison, tandis que lors de la détention directe des femmes, la vérité était davantage mise en avant. On raconte qu'Ali employait des hommes de Sabijja, un groupe connu pour leur corps fort, pour garder la prison de Bassorah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6788} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
 
-L'article se termine à la rubrique suivante, « Habl al-Habla », à la page 6789. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
+Il incombe à l'État de surveiller et de réformer les prisons. Abu Yusuf a déclaré que les détenus doivent être surveillés et que leurs conditions doivent être examinées équitablement. Les experts juridiques s'accordent à dire que la première mission d'un juge lorsqu'il supervise les conditions de prison et des détenus est de surveiller leur état. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
+
+Cette entrée se termine par l'intitulation suivante : « Corde » à la page 6789, répondant ainsi aux critères connus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}

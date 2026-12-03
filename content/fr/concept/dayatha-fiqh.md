@@ -2,17 +2,20 @@
 id: concept/dayatha-fiqh
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/dayatha-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/dayatha-fiqh.md}
 ---
 ## Résumé
-Dans le lexique, dayatha désigne l'absence de jalousie envers sa famille et ses proches. Le dayyuth est l'homme dépourvu de cette jalousie ; les juristes ajoutent qurtuban et qarnan comme équivalents. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8304}
-Dayatha est un péché grave, et un rapport indique que les adeptes de dayatha comptent parmi ceux qui n'entreront pas au Paradis. Lorsqu'il est répandu, il peut être considéré comme une forme de corruption dans le pays. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8304} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
+En linguistique, « diyath » signifie ne pas envier la famille ni les proches parents, et « diyath » est quelqu'un qui n'envie pas sa famille. De même, parmi les juristes du Coran et d'Al-Qarnan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8304}
+Le diyat est l'un des principaux péchés, et il existe un hadith qui consiste à considérer ceux qui sont trahis comme ceux qui n'entrent pas au Paradis. Si le diyat est général, on peut le considérer comme une source de corruption sur terre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8304} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
 
-## Termes associés
-Qiyada désigne le fait de procurer des relations illicites entre un homme et une femme ; c'est l'acte du proxénète, comme dayatha désigne l'acte du dayyuth, et les deux termes sont proches en signification. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8304}
+## Termes connexes
+Le leadership est un acte immoral entre un homme et une femme, qui est l'action d'un proxénète, et les actions d'un cocu sont aussi celles d'un cocu, et les deux ont des significations similaires. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8304}
 
-## Des règles qui en dépendent
-Les juristes estiment que la dayatha fait partie des éléments qui entraînent ou accompagnent le divorce, avec une divergence quant à savoir si elle rend le divorce obligatoire ou recommandé. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
-Celui qui insulte autrui en le traitant de « dayyuth » est puni selon le pouvoir discrétionnaire du juge et non selon la peine de hadd, car il lui a porté préjudice en le diffamant, et l'analogie n'a pas sa place dans les peines de hadd. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
-Les chaféites et les hanbalites considèrent la dayatha comme faisant partie des éléments qui discréditent un témoin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
+## Dispositions relatives au coucou
+Les experts juridiques soutiennent que l'argent du sang est l'une des conditions et des motifs du divorce, avec des avis divergents quant à sa obligation ou à la recommandation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
+Quiconque insulte un autre en disant « Ô cocu » est puni et non puni, parce qu'il lui fait du mal en lui attachant « shīn ». Il n'y a pas d'introduction à l'analogie dans le chapitre sur le hudud. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
+Shafi'i et Hanbal considèrent la diyah comme l'une des choses qui excluent la justice dans le témoignage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8305}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte « didah » est considérée comme l'un des grands péchés, définie comme quelqu'un qui admet que sa famille a commis une immoralité ou une initiation, donc il approuve cela et s'en sent satisfait. Un cocu est quelqu'un qui ne ressent aucune envie envers sa famille. {cite:islamenc 114/22541}

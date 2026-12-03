@@ -2,21 +2,21 @@
 id: concept/hamam
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/hamam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/hamam.md}
 ---
 
 ## Nature
-Un oiseau bien connu. {cite:canon-ibn-sina-print-v1 p.492}
+Oiseau célèbre. {cite:canon-ibn-sina-print-v1 p.492}
 
 ## Tempérament
-Les oisillons bénéficient de chaleur et d'un surplus d'humidité ; les oiseaux qui ont pris leur envol sont plus légers ; leurs œufs sont très chauds. {cite:canon-ibn-sina-print-v1 p.492}
+Les poussins ont une chaleur et une humidité excessives ; les oiseaux qui y poussent sont plus légers ; et leurs œufs sont très chauds. {cite:canon-ibn-sina-print-v1 p.492}
 
-## Actes
-Dans les oisillons, l'humidité excédentaire est importante. {cite:canon-ibn-sina-print-v1 p.492}
+## Verbes et propriétés
+Chez les jeunes enfants, l'humidité excessive est dense. {cite:canon-ibn-sina-print-v1 p.492}
 
-## Utilisations par organe
-Organes de la tête : le sang de colombe arrête le saignement de nez provenant des méninges. {cite:canon-ibn-sina-print-v1 p.492}
-Organes digestifs : les oiseaux adultes digèrent plus facilement et sont de meilleure humeur que les oisillons ; les personnes colériques doivent les manger avec du raisin vert, de la coriandre et de la pulpe de concombre, selon le livre ; ses œufs sont lourds. {cite:canon-ibn-sina-print-v1 p.492}
-Organes de l'œil : les excréments de pigeon aident à atténuer la tache blanche qui apparaît après la cicatrisation d'un ulcère de la cornée. {cite:canon-ibn-sina-print-v1 p.492}
+## Utilisations par l'orgue
+Organe cranien : Le sang de pigeon arrête les saignements de nez causés par les membranes cérébrales. {cite:canon-ibn-sina-print-v1 p.492}
+Organes digestifs : Les oiseaux vides digèrent-ils plus légèrement et produisent un meilleur mélange que les jeunes ; les oiseaux au tempérament chaleureux les mangent avec des raisins non mûrs, de la coriandre et de la chair de concombre, comme indiqué dans le livre ; les œufs sont lourds. {cite:canon-ibn-sina-print-v1 p.492}
+Organes oculaires : Les déchets du bain aident à traiter les taches blanches qui apparaissent après la guérison de l'ulcère cornéen. {cite:canon-ibn-sina-print-v1 p.492}
 

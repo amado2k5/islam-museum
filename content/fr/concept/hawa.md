@@ -2,31 +2,31 @@
 id: concept/hawa
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/hawa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/hawa.md}
 ---
-## Vue d'ensemble
-Dans le quarante et unième hadith des Quarante, le terme *Hawa* (désir) désigne l'inclination de l'âme qui doit se conformer à la révélation. Le hadith dit : « Nul d'entre vous ne croit véritablement tant que son désir ne se conforme pas à ce que J'ai apporté. » {cite:ibn-rajab-jami-ulum-hikam p.824}
+## Résumé
+Le désir dans le quarante-unième des quarante hadiths est l'inclination de l'âme, qui doit suivre la révélation. Hadith : « Aucun d'entre vous ne croit vraiment tant que son désir ne suit pas ce que vous avez apporté. » {cite:ibn-rajab-jami-ulum-hikam p.824}
 
 ## Dans le commentaire d'Ibn Rajab
-Ibn Rajab démontre que suivre ses désirs est l'inverse de suivre le Messager. Il pose comme condition de [[concept/iman|foi]] que les inclinations de l'âme soient soumises à la Loi, et non à son maître. {cite:ibn-rajab-jami-ulum-hikam p.824}
+Ibn Rajab explique que suivre des désirs est l'opposé de suivre le Messager. Il en fit une condition [[concept/iman|Foi]] Que la tendance de l'âme est de suivre la charia, pas de la suivre. {cite:ibn-rajab-jami-ulum-hikam p.824}
 
-Il remarque que certains désirs engendrent l'arbitraire dans les opinions et la préférence pour l'appétit plutôt que pour les preuves. {cite:ibn-rajab-jami-ulum-hikam p.824}
+Il convient de noter que le désir engendre la tyrannie par l'opinion et privilégie le désir au détriment des preuves. {cite:ibn-rajab-jami-ulum-hikam p.824}
 
-## Sha'rawi sur le désir et la guidance divine
-Sha'rawi remarque que les juifs et les chrétiens ne seront satisfaits du Prophète que lorsqu'il suivra leur croyance, et que chacune des deux communautés rejette l'autre, de sorte qu'elles ne partagent pas une même satisfaction. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.561} Il soutient que la guidance est uniquement divine, tandis que la guidance humaine se divise en de nombreux chemins selon le désir, et que le désir correspond à ce que l'ego souhaite lorsqu'il est faux et éloigné de la vérité. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.562}
+## Paroles alshaarawi dans l'amour et la guidance de Dieu
+Al-Shaarawi mentionna que Juifs et chrétiens ne seraient pas satisfaits du Prophète tant qu'il n'aurait pas suivi leur propre religion, et que chacune de leurs sectes s'était éliminée mutuellement, donc ils n'étaient pas d'accord sur le même accord. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.561} Il croit que la guidance n'est que la guidance d'Allah, tandis que la guidance humaine est divisée et ramifiée selon le désir, et que le désir est ce que l'âme désire en vain, loin de la vérité. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.562}
 
-## Extrait des conférences Sharh Ketab Al Fawaed du cheikh Omar Abdelkafy (épisode 2)
+## Extrait de la leçon du cheikh Omar Abdul Kafi : Explication du Livre des Bénéfices (Épisode 2)
 
-Le cheikh dit que le désir obscurcit le cœur, tandis que la foi, la piété, le souvenir de Dieu et les cercles de la connaissance l'illuminent {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 00:31:30}.
+Le cheikh disait que le désir assombrit le cœur, et que la foi, la piété, la mémoire et l'accumulation de connaissances l'illuminent {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 00:31:30}.
 
-## Extrait des conférences Sharh Ketab Al Fawaed du cheikh Omar Abdelkafy (épisode 5)
+## Extrait de la leçon du cheikh Omar Abdul Kafi : Explication du Livre des Bénéfices (Épisode 5)
 
-Le cheikh dit qu’un cœur vide d’amour pour Dieu et de désir pour Lui est rempli par le désir {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:57:30}.
+Sheikh a dit que le cœur vide de l'amour de Dieu et de son désir pour Lui est rempli de passion {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:57:30}.
 
-## Extrait des conférences Sharh Ketab Al Fawaed du cheikh Omar Abdelkafy (épisode 6)
+## Extrait de la leçon du cheikh Omar Abdul Kafi : Explication du Livre des Bénéfices (Épisode 6)
 
-Le cheikh compte le désir parmi les quatre ennemis d'une personne, avec Satan, le monde et le soi-même, et dit qu'ils sont tous ses ennemis {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep06 00:16:00}.
+Cheikh Al-Hawa est considéré comme l'un des quatre ennemis de l'humanité, mentionnant Satan, le monde et lui-même, et affirmant qu'ils sont tous Ses ennemis {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep06 00:16:00}.
 
 ## Extrait de l'émission Bustan al-Amal d'Omar Abdelkafy
-Le cheikh compare la baleine de Yunus à nos désirs qui nous assaillent et nous entourent jusqu'à devenir une sorte de religion, et dont le désir aveugle celui qui le nourrit, l'empêchant de voir la vérité comme vérité et le mensonge comme mensonge. {cite:assabile-omar-abdelkafy bustan-el-amal/ep04 00:04:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep04 00:04:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep04 00:05:00}
+Cheikh Hout compare Jonah à nos désirs qui nous entourent jusqu'à ce qu'ils deviennent semblables à la religion. Il voit que la passion aveugle et place des obstacles devant son propriétaire, et il ne voit donc pas la vérité comme vérité ou fausseté. {cite:assabile-omar-abdelkafy bustan-el-amal/ep04 00:04:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep04 00:04:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep04 00:05:00}

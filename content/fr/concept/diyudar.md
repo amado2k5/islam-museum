@@ -2,19 +2,19 @@
 id: concept/diyudar
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/diyudar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/diyudar.md}
 ---
 
 ## Nature et sélection
-Nature : une espèce de pin appelée pin indien, dont les tiges ressemblent à celles du zarnabad ; il est légèrement piquant. Son lait est chaud, âcre et désaltérant. {cite:canon-ibn-sina-print-v1 p.440}
-Tempérament : sa sécheresse, au troisième degré, est supérieure à sa chaleur. {cite:canon-ibn-sina-print-v1 p.440}
+Naturel : Un type de pin appelé pin indien. Son tronc ressemble à celui de Zarnabad ; il présente une légère acuité. Le lait est chaud et perméable, ce qui provoque soif. {cite:canon-ibn-sina-print-v1 p.440}
+Tempérament : Sécheresse, niveau trois, supérieur à la température. {cite:canon-ibn-sina-print-v1 p.440}
 
-## Actes
-Son lait a une saveur piquante et brûlante, et son essence émétique est astringente. {cite:canon-ibn-sina-print-v1 p.440}
+## Verbes et propriétés
+Son lait a une pénétration brûlante, et son essence est le vomi d'un conteur. {cite:canon-ibn-sina-print-v1 p.440}
 
-## Utilisations par organe
-Articulations : bon pour la laxité nerveuse, la paralysie et la paralysie faciale ; le livre affirme qu’il n’y a rien de mieux pour ces affections. {cite:canon-ibn-sina-print-v1 p.440}
-Tête : bon pour les maladies cérébrales liées au froid. {cite:canon-ibn-sina-print-v1 p.440}
-Appareil digestif : son lait provoque la soif. {cite:canon-ibn-sina-print-v1 p.440}
-Organes excréteurs : elle dissout les calculs rénaux et vésicaux, resserre les intestins et élimine le relâchement anal lorsqu’on s’assoit dans sa décoction. {cite:canon-ibn-sina-print-v1 p.440}
+## Utilisations par l'orgue
+Articulations : Bon pour les troubles nerveux, la paralysie et la paralysie faciale ; ce livre dit que rien n'est meilleur pour ces affections. {cite:canon-ibn-sina-print-v1 p.440}
+Mal de tête : Utile pour la grippe dans le cerveau. {cite:canon-ibn-sina-print-v1 p.440}
+Organes digestifs : Son lait provoque la soif. {cite:canon-ibn-sina-print-v1 p.440}
+Organes excrétaux : Ils décomposent les calculs des reins et de la vessie, lient les intestins et éliminent l'affaissement anal lorsqu'ils sont en furoncle. {cite:canon-ibn-sina-print-v1 p.440}

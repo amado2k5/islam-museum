@@ -2,13 +2,13 @@
 id: concept/hawatif
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/hawatif.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/hawatif.md}
 ---
 ## Vue d'ensemble
-Les *Hawatif* (voix) sont des sons perçus sans corps visible. Al-Masudi note qu'ils étaient nombreux chez les Arabes, et plus fréquents encore à l'époque de la naissance du Prophète et au début de sa mission. {cite:muruj-al-dhahab p.473}
+*Hawatif* (voix) est un son entendu sans corps visible. Al-Mas'udi montre que ce son était courant chez les Arabes et survenait le plus souvent au moment de la naissance du Prophète et du début de Son message. {cite:muruj-al-dhahab p.473}
 
-## Comment les gens les ont expliqués
-Al-Masudi rapporte que les gens se disputaient à leur sujet. Un groupe soutenait qu'elles provenaient de la solitude du désert et de l'isolement des vallées. Lorsqu'une personne est seule, elle réfléchit, et lorsqu'elle a peur, de faux soupçons et la mélancolie l'envahissent, de sorte qu'elle imagine des voix et des figures, comme cela arrive à ceux qui sont affligés de pensées obsessionnelles. {cite:muruj-al-dhahab p.473}
+## Comment les gens expliquent-ils cela ?
+Al-Mas'udi a rapporté que des gens se promenaient autour d'eux. Un groupe pensait venir de la solitude dans la nature sauvage et de la solitude dans la vallée. Quand quelqu'un est seul, il médite, et lorsqu'il craint que le faux doute et la tristesse ne l'envahissent, il imagine des sons et des formes, comme cela arrive à ceux qui ont des pensées obsessionnelles. {cite:muruj-al-dhahab p.473}
 
-Voici ce qu'al-Masudi transmet de ce groupe. Ce qui n'est pas consigné ici : les explications des autres écoles. Il faut une source supplémentaire.
+C'est ce qu'Al-Mas'udi a transmis de ce groupe. Sauf si cela est consigné ici : des explications provenant d'autres écoles. Des sources supplémentaires sont nécessaires.

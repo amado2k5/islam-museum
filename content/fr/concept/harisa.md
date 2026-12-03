@@ -2,20 +2,20 @@
 id: concept/harisa
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/harisa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/harisa.md}
 ---
 
 ## Vue d'ensemble
 
-L'harisa est une plaie superficielle à la tête qui érafle et fend légèrement la peau sans faire saigner. On l'appelle aussi plaie par éraflure ou plaie par décollement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6722}
+Harissa est une plaie superficielle à la tête qui gratte la peau et se fissure légèrement sans saignement. On l'appelle aussi plaie démangeaise ou écailleuse. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6722}
 
-## La décision
+## Verdict
 
-Les Shafi'ites et les Hanbalites, ainsi qu'une opinion hanafite, estiment qu'il n'y a pas de représailles à ce titre et qu'une juste évaluation est due car aucune somme fixe n'est établie par révélation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6723}
+Le Shafiyyun, le Hanbali et une opinion hanafite estiment qu'il n'y a aucune réaction à cela, et qu'un jugement équitable est justifié car il n'établit pas un montant fixe par révélation divine. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6723}
 
-Les Malikites, et la position apparente des Hanafites, exigent une riposte mesurée en longueur, en largeur et en profondeur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6723}
+Les Maliks, et ce regard ressemblant à un robinet qui ressemble à un robinet, exigent une vengeance mesurée par la longueur, la largeur et la profondeur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6723}
 
-## Blessures connexes
+## Blessures apparentées
 
-La daamiya, la baadiha, la mutalahima et la simhaq sont des blessures qui partagent la même règle générale d'une juste évaluation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6722}
+Les sanglants, intelligents, métaphoriques et tordus sont des chirurgiens qui partagent la même règle générale, qui est une évaluation juste. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6722}

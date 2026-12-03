@@ -2,11 +2,11 @@
 id: concept/four-degrees-of-drugs
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/four-degrees-of-drugs.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/four-degrees-of-drugs.md}
 ---
 ## Résumé
-Ibn Sina rapporte que les rangs des médicaments ont été fixés à quatre, selon leur action par qualité {cite:canon-ibn-sina-print-v1 p.133}.
+Ibn Sina a noté que la classification des médicaments est déterminée en quatre niveaux selon leur type {cite:canon-ibn-sina-print-v1 p.133}.
 
-## Les rangs
-Au premier degré, l'effet de la substance sur l'organisme est imperceptible, de par sa nature même ; il provoque une sensation de chaleur ou de froid si légère qu'elle n'est perceptible qu'en cas de consommation répétée ou importante. Au deuxième degré, l'effet est plus marqué, mais n'altère pas clairement les fonctions et ne modifie leur cours naturel que de façon incidente, ou en cas de consommation répétée et abondante. Au troisième degré, l'effet, par sa nature, cause un dommage manifeste sans toutefois entraîner la destruction. Au quatrième degré, il conduit à la destruction et à la ruine, ce qui est la marque des drogues toxiques {cite:canon-ibn-sina-print-v1 p.133}.
+## Grade
+Au premier niveau, l'effet sur l'organisme n'est pas visible en raison de sa qualité, comme cela se produit lorsqu'il est chauffé ou refroidi si peu qu'il ne se ressent que s'il est répété ou consommé en grande quantité. Au deuxième niveau, l'effet est plus fort mais ne nuit pas clairement à sa fonction et ne change sa direction naturelle qu'occasionnellement ou s'il est répété et fréquemment. Au troisième stade, cet effet cause naturellement des dommages évidents sans aboutir à la destruction. Au quatrième stade, cet effet provoque destruction et destruction, ce qui est un signe d'un médicament toxique {cite:canon-ibn-sina-print-v1 p.133}.

@@ -2,18 +2,18 @@
 id: concept/far
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/far.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/far.md}
 ---
 
-## Produits de beauté
-Son sang coupe les verrues, et les excréments de souris sont bénéfiques sur l'alopécie areata, surtout enduits de miel et surtout brûlés {cite:canon-ibn-sina-print-v1 p.635}
+## Ornements
+Son sang coupe les verrues, et les crottes de rat lors des punctions d'alopécie sont très bénéfiques, surtout appliquées avec du miel, en particulier lors des brûlures {cite:canon-ibn-sina-print-v1 p.635}
 
-## Organes de la tête
-On dit que grillé, séché et donné à manger à un enfant, il arrête de saliver de sa bouche {cite:canon-ibn-sina-print-v1 p.635}
+## Orgue de tête
+On dit que la salive peut être rôtie et séchée, puis donnée aux enfants pour qu'ils mangent, afin que la salive ne sorte pas de la bouche {cite:canon-ibn-sina-print-v1 p.635}
 
 ## Organes excréteurs
-On dit que les excréments de souris bu avec de l'encens et du vin-miel brisent les calculs, que leur suppositoire détend les intestins d'un enfant et que cuits dans l'eau et ingérés par une personne ayant des difficultés à uriner, ils sont bénéfiques {cite:canon-ibn-sina-print-v1 p.635}
+On dit que les crottes de rat imbibées d'encens et de miel alcoolisé décomposent les pierres, leurs suppositoires éclaircissent les intestins de l'enfant, et cuisiner et s'asseoir dedans sont bénéfiques pour ceux qui ont du mal à uriner {cite:canon-ibn-sina-print-v1 p.635}
 
-## Poisons et morsures
-Les gens s'accordent à dire que, fendu et placé sur le dard d'un scorpion, cela lui est bénéfique {cite:canon-ibn-sina-print-v1 p.635}
+## toxine
+Les gens s'accordent à dire que le diviser et le placer sur une piqûre de scorpion est bénéfique {cite:canon-ibn-sina-print-v1 p.635}

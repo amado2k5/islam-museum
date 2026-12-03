@@ -2,27 +2,27 @@
 id: concept/fashrastin
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/fashrastin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/fashrastin.md}
 ---
 
 ## Nature
-Il s'agit d'une plante du genre Fashra, avec une feuille semblable à celle du grand lierre, et sa racine est noire à l'extérieur et jaune à l'intérieur {cite:canon-ibn-sina-print-v1 p.628}
+C'est une plante du genre Vachara, avec des feuilles ressemblant à de grandes feuilles et des racines noires à l'extérieur et jaunes à l'intérieur {cite:canon-ibn-sina-print-v1 p.628}
 
-## Actions et propriétés
-Comme Fashra dans ses actions, mais un peu plus faible {cite:canon-ibn-sina-print-v1 p.628}
+## Verbes et propriétés
+Comme Vachera dans ses actions, mais un peu plus faible {cite:canon-ibn-sina-print-v1 p.628}
 
 ## Articulations
-Cela est également très bénéfique pour la paralysie {cite:canon-ibn-sina-print-v1 p.628}
+C'est également très utile pour la paralysie. {cite:canon-ibn-sina-print-v1 p.628}
 
-## Organes de la tête
-Son cœur, consommé dès sa première apparition, agit sur l'épilepsie comme le fait le fashra {cite:canon-ibn-sina-print-v1 p.628}
+## Orgue de tête
+Son cœur, qu'elle avait dévoré depuis sa première apparition, agissait sur l'épilepsie tout comme Vashra. {cite:canon-ibn-sina-print-v1 p.628}
 
-## Organes de la poitrine
-Il purifie la poitrine {cite:canon-ibn-sina-print-v1 p.628}
+## Organes du thorax
+purifier la poitrine {cite:canon-ibn-sina-print-v1 p.628}
 
 ## Organes excréteurs
-Son cœur, consommé dès sa première apparition, favorise la diurèse, et il fait ce que fait le fashra dans tout cela {cite:canon-ibn-sina-print-v1 p.628}
+Son cœur, qui avait été épuisé depuis son apparition, a amélioré la perception de l'urine et a fait ce que Vashira avait fait dans tout cela {cite:canon-ibn-sina-print-v1 p.628}
 
-## Utérus, menstruations, fœtus et désir (liste de livres étiquetés, réservée à la décision du fondateur)
-Le livre indique que son cœur, consommé dès sa première apparition, provoque les menstruations {cite:canon-ibn-sina-print-v1 p.628}
+## Utérus, menstruation, fœtus et désir (liste des livres étiquetés, à la discrétion du fondateur)
+Le livre mentionne que son cœur, qui est mangé depuis son apparition, provoque les règles {cite:canon-ibn-sina-print-v1 p.628}

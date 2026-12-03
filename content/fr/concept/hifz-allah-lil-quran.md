@@ -2,14 +2,14 @@
 id: concept/hifz-allah-lil-quran
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/hifz-allah-lil-quran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/hifz-allah-lil-quran.md}
 ---
 ## Résumé
-Sha'rawi soutient que Dieu a préservé Sa parole afin qu'elle soit une preuve pour les hommes, et qu'aucun fait de l'univers ne peut entrer en conflit avec le Coran, car celui qui a créé l'univers est celui qui l'a prononcé {cite:tafsir-sharawi-khawatir-scan p.233}.
+Al-Shaarawi croit qu'Allah maintient Sa parole comme preuve pour les humains, et qu'il n'existe aucune vérité universelle qui puisse contredire le Coran, car c'est le Créateur de l'univers qui la prononce {cite:tafsir-sharawi-khawatir-scan p.233}.
 
-## L'argument
-Il remarque que certains affirment avoir reçu le Coran et l'avoir mémorisé. Il répond que Celui qui l'a préservé est Dieu, et que, puisque Dieu a préservé Sa parole, Il sait que l'existence entière ne sera pas en contradiction avec elle {cite:tafsir-sharawi-khawatir-scan p.233}. Il cite le verset qui parle de la préservation du rappel {cite:tafsir-sharawi-khawatir-scan p.233}.
+## Argument
+Il a souligné que certaines personnes disent accepter le Coran et le mémoriser. Il est répondu que celui qui le mémorise est Allah, et parce qu'Allah a préservé Sa parole, Il sait que toute existence ne le contredira pas {cite:tafsir-sharawi-khawatir-scan p.233}. Il a cité un verset qui parle de la tenue de rappels {cite:tafsir-sharawi-khawatir-scan p.233}.
 
 ## Pas encore vérifié
-Il s'agit de l'interprétation de Sha'rawi. Aucune étude historique du texte écrit ni de sa transmission, ni aucun point de vue issu d'autres traditions, n'est présenté ici et aucun n'a été vérifié. L'édition n'est pas vérifiée.
+C'est la lecture d'Al-Sha'arawi. Il n'y a aucune étude de l'histoire du texte écrit ni de sa prononciation, ni de points de vue issus d'autres traditions, et elle n'est pas vérifiée. Cette édition n'est pas documentée.

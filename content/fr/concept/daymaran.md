@@ -2,23 +2,23 @@
 id: concept/daymaran
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/daymaran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/daymaran.md}
 ---
 ## Nature
-Il est dit que c'est shahsfarm al-hamahim; et dans la note de bas de page de l'éditeur daymaran est habaq al-ma' {cite:canon-ibn-sina-print-v1 p.721}
+On dit qu'il est le souverain de la colombe ; et du côté de l'éditeur, Daimaran écrivit : « L'amour est ensemble. » {cite:canon-ibn-sina-print-v1 p.721}
 
 ## Tempérament
-Ibn Masawayh a dit : il y a de la chaleur en lui et il est sec au deuxième degré ; beaucoup de gens disent qu'il est froid car aucun tempérament chaud n'a été affecté par sa chaleur, plutôt al-hamam, froid au premier degré (comme le mot est imprimé) ; l'avis le plus sain est que sa puissance est composée de chaleur et de froid, et il se peut que le froid y prédomine {cite:canon-ibn-sina-print-v1 p.721}
+Ibn al-Maswat a dit : Il a une chaleur et une sécheresse du deuxième degré ; beaucoup disent qu'il est froid parce que sa chaleur n'est influencée par aucun tempérament thermique, mais par le tempérament thermique, qui est froid dans le premier cas (comme le mot utilisé) ; l'opinion la plus contestée est que sa force est mêlée à la chaleur et au froid, et que le froid peut être le facteur dominant {cite:canon-ibn-sina-print-v1 p.721}
 
-## Actions et propriétés
-Bénéfique pour les personnes au tempérament chaud, surtout lorsqu'on y verse de l'eau de rose {cite:canon-ibn-sina-print-v1 p.721}
+## Verbes et propriétés
+Bénéfique pour les personnes au tempérament colérique, surtout lorsqu'on le vaporise avec de l'eau de rose {cite:canon-ibn-sina-print-v1 p.721}
 
-## ulcères
-Il est appliqué en cataplasme sur la brûlure {cite:canon-ibn-sina-print-v1 p.721}
+## Ulcère d'estomac
+Appliquez en compresse lors de la brûlure {cite:canon-ibn-sina-print-v1 p.721}
 
-## Organes de la tête
-Très bénéfique pour le qala' et l'al-hamahim, et pour l'ouverture des obstructions du cerveau {cite:canon-ibn-sina-print-v1 p.721}
+## Orgue de tête
+Très bénéfique pour les grogs et les pigeons, et il permet d'ouvrir les blocages cérébraux {cite:canon-ibn-sina-print-v1 p.721}
 
 ## Organes excréteurs
-Ses graines sont données pour la diarrhée chronique ; la manière de les préparer et les quantités ne sont pas indiquées {cite:canon-ibn-sina-print-v1 p.721}
+Les graines sont données pour la diarrhée chronique ; les méthodes et quantités de préparation ne sont pas spécifiées {cite:canon-ibn-sina-print-v1 p.721}

@@ -2,8 +2,8 @@
 id: concept/dhahab
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/dhahab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/dhahab.md}
 ---
 ## Nature
 Une substance noble {cite:canon-ibn-sina-print-v1 p.719}
@@ -12,13 +12,13 @@ Une substance noble {cite:canon-ibn-sina-print-v1 p.719}
 Subtil et équilibré {cite:canon-ibn-sina-print-v1 p.719}
 
 ## Actions et propriétés
-Ses dépôts entrent dans les médicaments contre la mélancolie, et la cautérisation la meilleure et la plus rapide est celle faite avec un fer à cautériser en or {cite:canon-ibn-sina-print-v1 p.719}
+Ses dépôts sont inclus dans les médicaments contre la mélancolie, et la cautérisation la plus rapide et la plus efficace est réalisée avec un fer cautérisant en or {cite:canon-ibn-sina-print-v1 p.719}
 
 ## Produits de beauté
-Le fait de le garder dans la bouche élimine la mauvaise haleine, et ses particules entrent dans les médicaments pour da' al-tha'lab et da' al-hayya, en application et dans leurs boissons {cite:canon-ibn-sina-print-v1 p.719}
+Le garder dans la bouche élimine la mauvaise haleine, et ses particules pénètrent dans les médicaments de da' al-tha'lab et da' al-hayya, tant en application que dans leurs boissons {cite:canon-ibn-sina-print-v1 p.719}
 
 ## Organes oculaires
-Il renforce l'œil comme le khôl {cite:canon-ibn-sina-print-v1 p.719}
+Il renforce l'œil comme le kohl {cite:canon-ibn-sina-print-v1 p.719}
 
-## Organes de la poitrine
-Il soulage grandement les douleurs cardiaques, les palpitations et les maux de cœur {cite:canon-ibn-sina-print-v1 p.719}.
+## Organes du thorax
+Il soulage grandement les douleurs cardiaques, les palpitations et les peines {cite:canon-ibn-sina-print-v1 p.719}.

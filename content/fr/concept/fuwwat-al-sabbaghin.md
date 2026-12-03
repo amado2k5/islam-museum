@@ -2,30 +2,30 @@
 id: concept/fuwwat-al-sabbaghin
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/fuwwat-al-sabbaghin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/fuwwat-al-sabbaghin.md}
 ---
 
 ## Nature
-Son goût est astringent, il a le goût de la galle de chêne {cite:canon-ibn-sina-print-v1 p.625}
+Son goût astringant, comme l'amertume du bois de chêne {cite:canon-ibn-sina-print-v1 p.625}
 
-## Actions et propriétés
-Il nettoie modérément {cite:canon-ibn-sina-print-v1 p.625}
+## Verbes et propriétés
+nettoyage modéré {cite:canon-ibn-sina-print-v1 p.625}
 
-## Produits de beauté
-Appliqué avec du vinaigre sur la teigne, il la guérit, enduit de vinaigre sur le vitiligo blanc, il le guérit aussi, et il nettoie la peau de toute marque {cite:canon-ibn-sina-print-v1 p.625}
+## Ornements
+Appliqué avec du vinaigre sur des feuilles de palmier, la forme est similaire, et appliqué avec du vinaigre sur le vitiligo blanc, cela guérit et nettoie également la peau de toute tache. {cite:canon-ibn-sina-print-v1 p.625}
 
 ## Articulations
-Administré avec l'eau de qaratin, il est bénéfique pour la sciatique et la paralysie qui s'accompagne d'une altération de la sensation, et il est administré avec de la rhubarbe chinoise pour un coup ou une chute {cite:canon-ibn-sina-print-v1 p.625}
+Ce médicament est administré conjointement avec de l'eau provenant des deux continents, car il est bénéfique pour la sciatique et la paralysie due à la faiblesse sensorielle, et est administré conjointement avec la rhubarbe chinoise pour les accidents vasculaires vasculaires cérébraux ou les chutes. {cite:canon-ibn-sina-print-v1 p.625}
 
-## La digestion et les organes de la nutrition
-Son fruit est donné avec de l'oxymel pour les gonflements de la rate, et il purifie le foie et ouvre les obstructions des deux, ce qui est sa propriété particulière {cite:canon-ibn-sina-print-v1 p.625}
+## Organes d'alimentation
+Le fruit est administré avec l'Oxymil pour traiter le gonflement de la rate, nettoyer le foie et ouvrir les bouchons dans les deux types, qui sont des propriétés particulières. {cite:canon-ibn-sina-print-v1 p.625}
 
 ## Organes excréteurs
-Il favorise fortement la miction, au point de provoquer même des saignements, et celui qui le boit doit se laver tous les jours, dit le livre {cite:canon-ibn-sina-print-v1 p.626}
+Ce médicament améliore considérablement la miction, au point qu'il peut provoquer des saignements, et ceux qui le prennent devraient se baigner quotidiennement, selon le livre {cite:canon-ibn-sina-print-v1 p.626}
 
-## Poisons et morsures
-Ses branches et ses feuilles profitent aux morsures de vermine {cite:canon-ibn-sina-print-v1 p.626}
+## toxine
+Ses branches, ainsi que ses feuilles, sont utiles pour les piqûres de nuisibles {cite:canon-ibn-sina-print-v1 p.626}
 
-## Utérus, menstruations et désir (liste de livres étiquetée, réservée à la décision du fondateur)
-Le livre le mentionne, pris sous forme de suppositoire, comme favorisant les menstruations et faisant descendre le fœtus {cite:canon-ibn-sina-print-v1 p.626}
+## Utérus, menstruations et désir (étiqueté liste de livres, réservé pour la décision du fondateur)
+Ce livre mentionne cela, comme suppositoire, comme raison d'encourager les menstruations et la fausse couche {cite:canon-ibn-sina-print-v1 p.626}

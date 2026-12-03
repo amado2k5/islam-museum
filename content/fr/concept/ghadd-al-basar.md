@@ -2,58 +2,61 @@
 id: concept/ghadd-al-basar
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/ghadd-al-basar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ghadd-al-basar.md}
 ---
 ## Résumé
-Le cheikh Omar Abdelkafy soutient que baisser le regard préserve la perspicacité et que de nombreux incidents débutent par un simple regard. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:31:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:30:00}
+Cheikh Omar Abdul Kafi croyait que baisser le regard revient à préserver sa perspicacité, et de nombreux incidents commencent par un seul regard. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:31:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:30:00}
 
-## Le commandement coranique
-Le cheikh cite le commandement coranique aux croyants de baisser leur regard et de préserver leur chasteté, dans [[passage/quran-24-30|le verset de la sourate An-Nur]]. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:30:30}
+## Les commandements du Coran
+Le cheikh mentionna le commandement coranique selon lequel les croyants doivent quitter leur regard et protéger leurs parties intimes, et qu'ils sont dans [[passage/quran-24-30|La place du verset dans la sourate An-Nur]]. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:30:30}
 
-## Un regard innocent
-Le cheikh raconte l'histoire d'un homme dont le regard innocent est resté inaperçu jusqu'à ce qu'il heurte un mur et se blesse. Il en tire la leçon qu'un simple regard peut avoir des conséquences dramatiques. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:30:00}
+## Polos Tatapan
+Le cheikh raconta l'histoire d'un homme pris par un regard innocent, mais ne s'en rendit compte que lorsqu'il heurta un mur, faisant couler son sang, et il tira la leçon que le regard est plus large que ce regard. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:30:00}
 
-## Le regard nécessite une certaine perspicacité
-Le cheikh soutient qu'un regard altère la perspicacité de celui qui regarde, et que de nombreux incidents commencent par un regard. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:31:00}
+## L'apparence exige de la perspicacité
+Sheikh pensait que ce regard venait de la perspicacité du propriétaire, et de nombreux événements commençaient de ce regard. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:31:00}
 
-## Rejeter la pensée passagère
-Le cheikh soutient qu'une pensée passagère doit être rejetée d'emblée. Si on la laisse se développer, elle devient une intention, puis un acte. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:31:30}
+## Ramène cette pensée à la surface
+Le cheikh croyait que lorsqu'une pensée vient, elle est rejetée dès le départ ; si elle est abandonnée, elle devient intention puis action. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:31:30}
 
-## Perspicacité du cœur
-Le cheikh dit que quiconque baisse son regard, Dieu lui accorde la perspicacité (needs_source: the saying is not sourced in the recording). {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:30:30}
+## Heart Insight
+Cheikh a dit que quiconque baisse les yeux, Dieu libère Sa perspicacité ⁦(needs_source: القول لم يُسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:30:30}
 
-## Garder le regard parmi les paroles, les pas et les pensées
-Le cheikh explique que les savants ont mis en garde contre quatre choses : la parole, le regard, les pas et les pensées. Il cite le hadith du voyage nocturne, où l’on voit un grand taureau sortir du chas d’une aiguille et ne plus pouvoir en revenir, et affirme qu’une parole prononcée est irrévocable. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:24:00}
+## Garder un œil entre les mots, les pas et les pensées
+Le cheikh a mentionné que les érudits ont mis en garde sur quatre choses : la parole, le regard, les pas et la réflexion. Il a cité le hadith d'Al-Isra, où il a vu un gros taureau sortir de l'œil d'une aiguille et ne pouvait pas revenir, et a déclaré que les mots prononcés ne peuvent être restaurés. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:24:00}
 
-## Baisser le regard, c'est faire preuve de perspicacité et de confiance
-Le cheikh fait référence au commandement coranique enjoignant aux croyants de baisser le regard, et précise que ce regard doit éviter ce qui est interdit et ne doit pas servir à mépriser autrui. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:15:00}
-Il affirme que baisser le regard apporte la perspicacité et le sentiment de la présence de Dieu, et note que le message coranique s'adresse aux croyants et aux croyantes. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:15:30}
-Il cite un hadith sur le vol commis pendant la prière et affirme que baisser le regard est aussi une forme de dépôt. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:05:30}
+## Baisser le regard est une croyance et une intuition
+Le cheikh mentionna le commandement coranique pour les croyants de détourner le regard, et disait que regarder devait éviter ce qui est interdit et ne pas regarder les autres avec mépris. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:15:00}
+Il a dit que baisser le regard apporte une lucidité et un sentiment d'observation divine, et a mentionné que le discours coranique inclut des hommes et des femmes croyants. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:15:30}
+Il a mentionné un hadith sur le vol des prières et a dit que baisser le regard est aussi une forme de croyance. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:05:30}
 
-## Regarder les gens et leurs défauts
-Le cheikh critique le mépris envers autrui en raison de sa classe, de son rang ou de son statut. Il affirme que l'islam égalise les hommes et que seule la piété les distingue. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:12:30}
-Il cite un verset qui met en garde contre le fait de s'attacher aux biens matériels que possèdent les autres, et affirme que la providence divine est meilleure et plus durable. Il déclare que quiconque est ébloui par la richesse a perdu les deux tiers de sa foi (needs_source: the fraction given by the speaker is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:13:00}
-Il cite les sages : celui qui veut un ami sans défaut doit vivre seul, et puisque chacun a des défauts, il faut juger les gens selon l’équilibre. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:27:30}
-Il cite un hadith concernant un homme qui regardait à travers une fente dans une porte à l'intérieur d'une maison, et le hadith montre une forte désapprobation de son acte. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:35:30}
+## Voir les gens et leurs faiblesses
+Cheikh critiquait la vision méprisante des gens en raison de leur classe, de leur rang ou de leur statut, et disait que l'islam équivaut les humains, et que seule la piété les distingue. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:12:30}
+Il citait des versets interdisant une attention excessive pour les plaisirs mondains des autres, croyait que la provision de Dieu était meilleure et plus durable, et disait que quiconque impressionnait les riches avait perdu les deux tiers de sa foi ⁦(needs_source: الكسر المذكور لم يُسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:13:00}
+Le cheikh cite un dicton sage : Quiconque veut un ami sans défauts vit seul, et tout le monde a des défauts, donc les gens doivent être jugés à l'angle. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:27:30}
+Il a mentionné un hadith sur un homme qui a regardé dans une maison à travers un trou dans une porte, et il y a un fort déni de ses actes. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:35:30}
 
-## Écrans et regard
-Le cheikh critique les enfants qui passent des heures devant la télévision. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:17:00} Il affirme que les ophtalmologues estiment qu'une heure passée devant un écran équivaut à huit heures de lecture. (needs_source: the speaker attributes this figure to doctors and it is not sourced in the recording) {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:17:00}
-Il affirme que les yeux doivent être utilisés à bon escient, met en garde les enfants contre le gaspillage de leur regard sur Internet et soutient que l'utilisation d'informations utiles est une forme d'obéissance. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:16:30}
+## Affichage de l'écran
+Sheikh critiquait les enfants qui restaient assis devant la télévision pendant longtemps. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:17:00} Il a ajouté que les ophtalmologistes estiment qu'une heure devant un écran équivaut à huit heures de lecture ⁦(needs_source: الرقم ينسبه الشيخ إلى الأطباء ولم يُسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:17:00}
+Il a dit que les yeux sont utilisés pour des choses bénéfiques, et il a mis en garde les enfants de ne pas gaspiller leur attention sur Internet, et de voir les bienfaits de l'information utile comme l'obéissance. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:16:30}
 
-## Le point de vue de l'orateur : le regard porté sur le foyer et sur l'extérieur
+## L'avis du cheikh : vérifier à la maison et sortir
 :::perspectives
-- **Point de vue sunnite (source non encore citée)** : La position sunnite sur cette question n’a pas encore été sourcée.
-- **Point de vue de l'orateur (opinion personnelle)** : Il critique le mari qui regarde d'autres femmes devant sa femme, ainsi que celui qui menace de prendre une autre épouse. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:28:30} Il exhorte les hommes à baisser le regard, affirme qu'une femme devrait s'habiller modestement lorsqu'elle sort et soutient que le regard de chacun est une confiance. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:06:00}
-- **Points de vue académiques ou autres (non encore sourcés)** : Les points de vue académiques et autres n’ont pas encore été sourcés.
+- **Ahl al-Sunnah (sans source)** : La position d'Ahl al-Sunnah sur cette question n'a pas été expliquée.
+- **L'opinion du cheikh Omar Abdelkafi (opinion personnelle)** : Il critique les maris qui regardent les femmes devant leurs épouses et les maris qui menacent d'épouser d'autres femmes. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:28:30} Elle invitait les hommes à baisser les yeux, disait que les femmes devaient porter des vêtements modestes lorsqu'elles sortaient, et croyait que le regard de chacun était une confiance. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:06:00}
+- **Opinions académiques ou autres (non encore attribuées)** : Les opinions académiques et autres n'ont pas été attribuées.
 :::
 
 ## Extrait de la série d'Omar Abdelkafy sur le Hikam d'Ibn Ata Allah
-Omar Abdelkafy suggère qu'un serviteur s'accorde une semaine pour s'entraîner à détourner le regard de ce que Dieu a interdit, et affirme que celui qui s'habitue à baisser son regard voit avec les yeux de son cœur ce que les autres ne voient pas. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep11 00:07:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep11 00:07:30}
+Omar Abdelkafi suggère qu'un serviteur passe une semaine à s'exercer à baisser le regard vers ce que Dieu a interdit, et il dit que quiconque a l'habitude de baisser le regard voit dans son cœur ce que les autres ne voient pas. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep11 00:07:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep11 00:07:30}
 
-## Extrait de l'émission Wa Nafsin wa ma Sawwaha d'Omar Abdelkafy
-Le cheikh soutient que l'injonction de baisser le regard ne se limite pas à ce qui est interdit, mais inclut le fait de détourner le regard des fautes d'autrui : mari envers femme et femme envers mari, frère envers frère, voisin envers voisin, employé envers collègue, un abaissement du regard délibérément fermé et du pardon indu, afin que les péchés d'autrui ne soient pas scrutés à la loupe. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:07:00}
+## Extrait du programme d'Omar Abdelkafy Wa Nafsin wa ma Sawwaha
+Sheikh estime que fermer les yeux ne se limite pas aux actes interdits, mais inclut aussi fermer les yeux sur les erreurs des autres : mari à femme, épouse à mari, frère à frère, voisin à voisin, employé à collègue, sans négliger ni pardonner, et sans mettre les péchés des autres sous le microscope. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:07:00}
 
-## Extrait de l'émission Wa Nafsin wa ma Sawwaha d'Omar Abdelkafy
-## Baisser le regard et la perspicacité du cœur
-Le cheikh raconte que Hatim al-Asamm fréquenta la maison de son maître [[person/shaqiq-al-balkhi|Shaqiq al-Balkhi]] pendant trente ans, et que l'épouse de ce dernier le croyait aveugle tant il gardait le regard baissé. Il en conclut, à l'intention des jeunes d'aujourd'hui, que quiconque baisse le regard, Dieu libère son discernement, et critique le fait de zapper entre des chaînes interdites (needs_source: the story is the Sheikh's narration). {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep17 00:03:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep17 00:03:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep17 00:04:00} Il affirme que certains amplifient les défauts d'autrui et minimisent les leurs. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep17 00:04:00}
+## Extrait du programme d'Omar Abdelkafy Wa Nafsin wa ma Sawwaha
+## Baissant le regard et la lucidité du cœur
+Le cheikh raconta qu'Hatima Al-Asam avait visité la maison de son maître [[person/shaqiq-al-balkhi|Saudara Al-Balkhi]] Il y a trente ans, la femme de son frère pensait qu'il était aveugle parce qu'il était très aveugle et conclut aux jeunes que quiconque baisse le regard, Dieu a libéré son intuition et critique le transfert entre les canaux interdits ⁦(needs_source: القصة من رواية الشيخ)⁩. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep17 00:03:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep17 00:03:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep17 00:04:00} Il croyait que certaines personnes mettaient les défauts de quelqu'un sous une loupe, et que leurs défauts étaient également observés. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep17 00:04:00}
+
+## Dans l'Encyclopédie du contenu islamique
+Détourner le regard est l'une des plus grandes façons organisées par Dieu pour bloquer le chemin de l'immoralité. Il est clair que le regard est à la racine de nombreuses choses qui arrivent à une personne. Le regard provoque un danger, puis une idée, puis un désir, puis une volonté, puis une détermination. {cite:islamenc 114/22457}
