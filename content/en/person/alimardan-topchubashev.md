@@ -2,31 +2,32 @@
 id: person/alimardan-topchubashev
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/alimardan-topchubashev.md}
 ---
 
-# Alimardan bey Topchubashov
+# Alimardanbek Topchubashov
 
-## Summary
-Alimardan bey Alakbar bey oghlu Topchubashov (4 May 1862 – 8 November 1934) was an Azerbaijani politician and lawyer. He led the Muslim faction in Russia's First State Duma in 1906, chaired the early All-Russian Muslim congresses that founded the Ittifaq al-Muslimin party, and after 1918 served the Azerbaijan Democratic Republic as foreign minister and then as speaker of its parliament, heading its delegation to the Paris Peace Conference. {cite:wikipedia-alimardan-topchubashev-en} {cite:wikipedia-alimardan-topchubashev-az}
+## Ringkasan
+Alimardan Beg Ali Akbar Bek Tobchubasho (4 Mei 1862 – 8 November 1934) adalah seorang politikus dan pengacara Azerbaijan. Ia memimpin blok Muslim di Duma, Negara Rusia Pertama, pada tahun 1906, memimpin konferensi pertama Muslim Muslim yang mendirikan partai Muslim Accord, kemudian melayani Republik Demokratik Azerbaijan sebagai Menteri Luar Negeri dan Ketua parlemennya, serta memimpin delegasinya ke Konferensi Perdamaian Paris. {cite:wikipedia-alimardan-topchubashev-ar} {cite:wikipedia-alimardan-topchubashev-en}
 
-His birth year is genuinely disputed: the Azerbaijani article's lead and the English article's lead give 4 May 1862, while the English article's biography reports that archival data gives 4 May 1863, the Russian article's lead agrees on 1863, and 1859 and 1865 are also claimed by some authors. This record follows 1862, with the split stated rather than merged. {cite:wikipedia-alimardan-topchubashev-en} {cite:wikipedia-alimardan-topchubashev-ru}
+Tahun kelahirannya memang diperdebatkan: artikel Azerbaijan dan edisi artikel Inggris mencatat 4 Mei 1862, sementara teks artikel Inggris menyatakan bahwa data arsip mencatat 4 Mei 1863, editor artikel Rusia setuju dengan 1863, dan beberapa penulis juga mengklaim 1859 dan 1865. Label ini diikuti pada tahun 1862 dengan deklarasi ketidaksetujuan, bukan penggabungan. {cite:wikipedia-alimardan-topchubashev-en} {cite:wikipedia-alimardan-topchubashev-ru}
 
-## Early life and legal career
-He was born at Tiflis into a family originally from Ganja, lost both parents as a small child, and was raised by his grandmother. After the Tiflis Gymnasium he studied law at St Petersburg University, graduating in 1888; during his studies he was expelled for involvement in secret student organisations and then reinstated after the intervention of professors. The English article records that he was offered the chance to remain at the university and teach law if he would convert to Christianity, and that he refused and returned to Tiflis, where he worked as a clerk, investigator and judge at the district court. {cite:wikipedia-alimardan-topchubashev-en}
+## Kehidupan awal dan karier hukumnya
+Ia lahir di Tbilisi dari keluarga asal Kanja, dan kehilangan orang tuanya saat masih kecil dan dibesarkan oleh neneknya. Setelah lulus SMA, ia belajar hukum di Universitas St. Petersburg dan lulus pada tahun 1888; selama studinya, ia dipecat karena ikut serta dalam asosiasi mahasiswa rahasia dan kemudian diangkat kembali melalui keputusan setelah intervensi para profesor. Artikel berbahasa Inggris menyebutkan bahwa ia ditawari untuk tetap di universitas mengajar hukum dengan syarat ia memeluk agama Kristen, namun ia menolak dan kembali ke Tbilisi, di mana ia bekerja sebagai juru tulis, penyelidik, dan hakim di pengadilan distrik. {cite:wikipedia-alimardan-topchubashev-en}
 
-He married Pari Malikova, daughter of Hasan bey Zardabi, the founder of the first Azerbaijani newspaper. In 1897 the oil magnate Zeynalabdin Taghiyev bought the Kaspi newspaper and made Topchubashov its editor-in-chief, and from the Baku City Duma, where he sat from 1902 to 1905, he became one of the leading political voices of the Muslims of the Russian Empire, campaigning for the political equality of all subjects of the Crown and an end to discrimination against Turkic and Muslim peoples. {cite:wikipedia-alimardan-topchubashev-en}
+Ia menikah dengan Bari Malikova, putri Hasan Bek Zardabi, pendiri surat kabar Azerbaijan pertama. Pada tahun 1897, taipan minyak Zain al-Abidin membeli surat kabar 'Kaspi' dan menjadikannya pemimpin redaksi. Dari Dewan Kota Baku, tempat ia menjabat dari tahun 1902 hingga 1905, ia menjadi salah satu suara politik paling menonjol bagi umat Muslim Kekaisaran Rusia, menyerukan kesetaraan politik bagi semua subjek Mahkota dan mengakhiri diskriminasi terhadap bangsa Turki dan Muslim. {cite:wikipedia-alimardan-topchubashev-en}
 
-## The Duma and the Muslim movement
-At the first All-Russian Muslim Congress of August 1905 he helped found the Union of the Muslims of Russia, Ittifaq al-Muslimin, and he presided over its second congress in January 1906, which adopted the union's regulations. When the First State Duma opened on 27 April 1906, the Muslim faction in it was led by Topchubashov. After the Tsar dissolved the Duma, he was among the deputies who signed the protest manifesto at Vyborg; he was arrested for three months, stripped of his right to sit in parliament, and removed from the Baku municipality and from Kaspi. Iran later invited him to head a department of its Ministry of Justice and reform its judiciary, an offer he declined in order to continue his work in Russia. {cite:wikipedia-alimardan-topchubashev-en}
+## Duma dan Gerakan Muslim
+Pada Kongres Muslim Rusia pertama pada Agustus 1905, ia berpartisipasi dalam pendirian 'Perjanjian Muslim' dan memimpin kongres keduanya pada Januari 1906, yang menyetujui sistemnya. Ketika Duma membuka negara pertamanya pada 27 April 1906, Topchubashev memimpin blok Muslim di sana. Setelah Tsar membubarkan Duma, ia termasuk di antara deputi yang menandatangani pernyataan protes di Vyborg; ia ditahan selama tiga bulan, kehilangan hak duduk di parlemen, dan dikeluarkan dari kotamadya Baku serta dari Kaspi. Kemudian, Iran mengundangnya untuk memimpin sebuah departemen di Kementerian Kehakiman dan Reformasi Peradilan, tetapi ia menolak tawaran untuk melanjutkan pekerjaannya di Rusia. {cite:wikipedia-alimardan-topchubashev-en}
 
-After the February Revolution of 1917 he chaired the Congress of the Muslims of the Caucasus at Baku in April 1917, the first such national congress in a century, as he said in his opening address. {cite:wikipedia-alimardan-topchubashev-en}
+Setelah revolusi Februari 1917, ia memimpin Konferensi Muslim Kaukasus di Baku pada April 1917, konferensi nasional pertama semacam ini dalam satu abad, seperti yang ia katakan dalam pidato pembukaannya. {cite:wikipedia-alimardan-topchubashev-en}
 
-## The Azerbaijan Democratic Republic and exile
-When the Azerbaijan Democratic Republic was proclaimed on 28 May 1918, Topchubashov became its ambassador to Armenia, Georgia and the Ottoman Empire and was sent to Istanbul; he was then made minister of foreign affairs in the second cabinet, and on 7 December 1918 he was elected head of the parliament in absentia, becoming the republic's second head of state after Mammed Amin Rasulzade. He left Istanbul for Paris to head the Azerbaijani delegation at the Versailles conference, met President Woodrow Wilson, and achieved de facto recognition of the republic in January 1920. {cite:wikipedia-alimardan-topchubashev-en} {cite:wikipedia-alimardan-topchubashev-az}
+## Republik Demokratik Azerbaijan dan pengasingan
+Ketika Republik Demokratik Azerbaijan dideklarasikan pada 28 Mei 1918, Topchubashov menjadi duta besar untuk Armenia, Georgia, dan Negara Tinggi serta dikirim ke Istanbul; kemudian ia diangkat sebagai Menteri Luar Negeri dalam pemerintahan kedua, dan pada 7 Desember 1918, ia terpilih sebagai ketua parlemen yang absen, menjadi orang kedua di negara tersebut setelah Mohammad Amin Rasulzadeh. Ia meninggalkan Istanbul menuju Paris untuk memimpin delegasi Azerbaijan di Konferensi Versailles, bertemu Presiden Woodrow Wilson, dan meraih pengakuan de facto atas republik tersebut pada Januari 1920. {cite:wikipedia-alimardan-topchubashev-en} {cite:wikipedia-alimardan-topchubashev-az}
 
-After the Bolshevik takeover he could not return home. He stayed in Paris, publishing books, brochures and journals to present Azerbaijan to foreign readers, and died there on 8 November 1934. He was buried in the communal cemetery of Saint-Cloud, near Paris, beside his wife Pari, who died in 1947. {cite:wikipedia-alimardan-topchubashev-en}
+Setelah pengambilalihan Bolshevik, ia tidak dapat kembali ke tanah kelahirannya, sehingga ia tetap tinggal di Paris, menerbitkan buku, buletin, dan majalah untuk memperkenalkan pembaca asing ke Azerbaijan. Ia meninggal di sana pada 8 November 1934, dan dimakamkan di pemakaman massal Saint-Cloud dekat Paris bersama istrinya Barry, yang meninggal pada tahun 1947. {cite:wikipedia-alimardan-topchubashev-en}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

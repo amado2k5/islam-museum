@@ -2,16 +2,17 @@
 id: person/arslan-arghun
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/arslan-arghun.md}
 ---
-## Overview
-Arslan Arghun b. Sultan Alp Arslan the Seljuk — lord of Marw, Balkh, Nishapur and Tirmidh; a tyrannical and stubborn man. {cite:shadharat-dhahab p. 394}
+## Ringkasan
+Arslan Argun ibn Sultan Alp Arslan dari Seljuk, penguasa Merv, Balkh, Nishapur, dan Termez; ia adalah sosok yang perkasa dan keras kepala. {cite:shadharat-dhahab p. 394}
 
-## His murder
-A mamluk of his killed him at Damghan in 490, and his nephew Barkiyaruq took Khurasan without a fight. {cite:shadharat-dhahab p. 394}
+## Pembunuhannya
+Ia dibunuh oleh seorang budaknya di Damghan pada tahun 490 H, dan keponakannya Barkiyaruq dari Khorasan menyerah tanpa perlawanan. {cite:shadharat-dhahab p. 394}
 
-## Encyclopaedia of Islam: the seizure of Khurasan and his death
-Arslan-Arghun, a brother of Malikshah, seized Khurasan and the province of Balkh when Malikshah died. He defeated and killed another brother, Buribars, who had been sent against him in 488 AH (1095). He earned hatred for his punitive measures against the supporters of his defeated brother, and for destroying, as a precaution, the ramparts of Marw, Nishapur, Sarakhs and Sabzawar. He was killed in 490 AH by one of his slaves. His young son, aged seven, was easily swept aside by Sanjar, brother and lieutenant of the sultan Barkyaruk. {cite:encyclopaedia-of-islam-2 vol. 1 p. 711}
+## Ensiklopedia Islam: Penaklukan Khorasan dan Kematiannya
+Arslan Argun, saudara Malikshah, merebut Khorasan dan wilayah Balkh setelah kematian Malikshah, mengalahkan saudaranya yang lain, Buribers, yang mengirim surat melawannya pada tahun 488 H (1095 M) dan membunuhnya. Ia dibenci karena hukumannya terhadap pendukung saudaranya yang kalah, serta karena merobohkan tembok Merv, Nishapur, Sarakhs, dan Sabzewar sebagai tindakan pencegahan. Ia dibunuh pada tahun 490 H oleh salah satu Mamluknya. Ia dengan mudah mengalahkan putranya yang berusia tujuh tahun, Sanjar, saudara dan wakil Sultan Barkiyariq. {cite:encyclopaedia-of-islam-2 vol. 1 p. 711}
 
-## Encyclopaedia of Islam: the identity of the prince
-Ibn al-Athir, and the author of the Akhbar al-Dawla al-Saljukiyya, speak of an Arslan-Arghun, a brother of Alp Arslan, who was given the government of Khwarazm when Malikshah was proclaimed heir. The Akhbar calls him the son of Alp Arslan and so identical with Malikshah's brother; but Imad al-Din al-Bundari, followed by Ibn al-Athir, says that Malikshah's brother was twenty-six at his death and held only a small iqta in western Persia when Malikshah died. Nothing else is known of a brother of Alp Arslan of this name, so the entry concludes that two people of the name existed. Descendants of Malikshah's brother were still living at Marw in the middle of the sixth/twelfth century. {cite:encyclopaedia-of-islam-2 vol. 1 p. 711}
+## Identitas Pangeran
+Ibn al-Athir, penulis 'Akhbar al-Dawla al-Seljukiya,' menyebut Arslan Argun, saudara Alp Arslan, yang diberikan oleh Malikshah untuk memerintah Khwarezm setelah deklarasi suksesinya. Penulis laporan menyebutnya Ibn Alp Arslan, menjadikannya saudara Malikshah, tetapi Imad al-Din al-Bandari, yang kemudian diikuti oleh Ibn al-Athir, mengatakan bahwa saudara Malikshah berusia dua puluh enam tahun saat kematiannya, dan pada saat kematian saudaranya, ia hanya memiliki sebuah fief kecil di Persia barat. Tidak ada nama lain yang diketahui tentang saudara Alp Arslan, sehingga entri menyimpulkan bahwa ada dua orang dengan nama ini. Keturunan saudara Malikshah tetap tinggal di Merv hingga pertengahan abad ke-6 H (abad ke-12 M). {cite:encyclopaedia-of-islam-2 vol. 1 p. 711}

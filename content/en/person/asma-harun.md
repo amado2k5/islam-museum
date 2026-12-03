@@ -2,39 +2,40 @@
 id: person/asma-harun
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/asma-harun.md}
 ---
 
-# Asma' Harun
+# Asma Haroun
 
-## Summary
+## Ringkasan
 
-Asma' Harun is a Malaysian preacher and author, one of the country's two most-followed celebrity ustazahs in ISEAS's 2025 study, with 1.1 million Instagram followers. {cite:source/iseas-perspective-2025-81-ustazahs} A graduate of Al-Azhar University in Egypt, she worked at the Negeri Sembilan State Islamic Religious Department from 2008 to 2017 and leads the Perkampungan Al-Hijrah (Hijrah Village) boarding complex and the Sahabat Hijrah community. {cite:source/iseas-perspective-2025-81-ustazahs}
+Asma Haroun, seorang pengkhotbah dan penulis asal Malaysia, adalah salah satu pengkhotbah yang paling banyak diikuti di media sosial negara ini menurut studi ISEAS Institute 2025, dengan pengikutnya di Instagram mencapai 1,1 juta. {cite:source/iseas-perspective-2025-81-ustazahs} Ia adalah lulusan Universitas Al-Azhar di Mesir dan bekerja sebagai pegawai di Departemen Urusan Islam di negara bagian Nigeri Sembilan antara tahun 2008 dan 2017. Ia memimpin kompleks pendidikan "Perkampungan Al-Hijrah" dan komunitas "Migration Companions". {cite:source/iseas-perspective-2025-81-ustazahs}
 
-## Family and early life
+## Kehidupan Awal dan Pendidikan
 
-Asma' Harun descends from a scholarly family in Terengganu: her grandfather was the scholar Awang Abu Bakar and her great-grandfather was Haji Abbas. {cite:source/iseas-perspective-2025-81-ustazahs} Her early education was at a PASTI preschool founded by the Islamist party PAS, followed by a school in Kelantan founded by PAS leader Nik Aziz Nik Mat. {cite:source/iseas-perspective-2025-81-ustazahs} She studied at Al-Azhar University in Egypt. {cite:source/iseas-perspective-2025-81-ustazahs}
+Asma Haroun berasal dari keluarga ulama di Negara Bagian Terengganu: kakeknya adalah ulama Awang Abu Bakr, dan kakeknya adalah Haji Abbas. {cite:source/iseas-perspective-2025-81-ustazahs} Ia menerima pendidikan awalnya di Basti Kindergarten, yang didirikan oleh partai Islam BAS, kemudian di sebuah sekolah di Clinton yang didirikan oleh pemimpin PAS Nick Aziz Nick Met. {cite:source/iseas-perspective-2025-81-ustazahs} Ia belajar di Universitas Al-Azhar di Mesir. {cite:source/iseas-perspective-2025-81-ustazahs}
 
-## Career
+## Awal Mula dan Karier
 
-Asma' Harun worked at the Negeri Sembilan State Islamic Religious Department from 2008, resigning in 2017 to preach full-time, according to the ISEAS study. {cite:source/iseas-perspective-2025-81-ustazahs} Through her short clips and online lessons she built a wide audience in Malaysia and beyond, with a following in neighbouring Singapore, where she is invited to Islamic festivals. {cite:source/iseas-perspective-2025-81-ustazahs}
+Asma Haroun bekerja di Departemen Urusan Islam di Negara Bagian Nigeri Sembilan sejak 2008, kemudian mengundurkan diri pada 2017 untuk mendedikasikan diri pada dakwah menurut studi ISEAS. {cite:source/iseas-perspective-2025-81-ustazahs} Melalui klip pendek dan pelajaran panggungnya, dia telah membangun audiens yang luas di dalam dan luar Malaysia, serta memiliki kehadiran publik di Singapura yang berdekatan, di mana dia diundang ke festival Islam. {cite:source/iseas-perspective-2025-81-ustazahs}
 
 ## Projects and initiatives
 
-She leads Perkampungan Al-Hijrah (Hijrah Village), a modern boarding complex built on the pondok model, and the Sahabat Hijrah community, which collects monthly donations (infaq) supporting her work. {cite:source/iseas-perspective-2025-81-ustazahs} Through her platforms she also markets tahfiz and pondok schools and product lines she endorses. {cite:source/iseas-perspective-2025-81-ustazahs}
+Asma Haroun memimpin kompleks "Migration Village", sebuah kompleks hunian pendidikan modern dengan sistem sekolah asrama tradisional (Bonduk) yang sudah berkembang, dan mensponsori komunitas "Migration Companions" yang mengumpulkan donasi bulanan untuk mendukung kegiatannya. {cite:source/iseas-perspective-2025-81-ustazahs} Melalui platformnya, perusahaan memasarkan sekolah hafalan, sekolah agama asrama, dan lini produk yang menggunakan atau mempromosikan namanya. {cite:source/iseas-perspective-2025-81-ustazahs}
 
-## Positions and criticism
+## Posisi dan Kritik
 
-What follows are positions attributed to their sources, not verdicts of the museum. The ISEAS study describes the celebrity-ustazah model as blending preaching with commerce — what critics call penunggang agama, "selling religion" — and records that Asma' Harun criticised women wearing perfume and then promoted a "Wangian Kasturi" perfume, an inconsistency her followers pointed out. {cite:source/iseas-perspective-2025-81-ustazahs} The study also records her defence of promoting "The Noor" sandals, her public criticism of the singer Ifa Raziah's dress after umrah, her "10 reasons" campaign against attending a Coldplay concert, and the study's reading of her content as indirectly encouraging votes for a scholar-led party. {cite:source/iseas-perspective-2025-81-ustazahs}
+Berikut adalah posisi yang dikaitkan dengan sumbernya, bukan penilaian yang diadopsi oleh museum. Studi ISEAS menggambarkan model pengkhotbah terkenal sebagai mencampur khotbah dengan perdagangan dalam apa yang disebut kritikus sebagai "menunggang agama" (penunggang agama), dan studi tersebut mencatat bahwa Asma Haroun mengkritik parfum wanita dan kemudian mempromosikan parfum "Wangian Kasturi," yang membuat para pengikutnya sadar akan kontradiksi tersebut. {cite:source/iseas-perspective-2025-81-ustazahs} Studi ini juga mencatat pembelaannya terhadap promosi sepatu "The Noor", kritik publik terhadap pakaian penyanyi Eva Razia setelah Umrah, "Sepuluh Alasan" yang tidak disukai untuk menghadiri konser Coldplay, dan pembacaan para peneliti terhadap isi studi sebagai dorongan tidak langsung untuk memilih partai yang dipimpin oleh ilmuwan. {cite:source/iseas-perspective-2025-81-ustazahs}
 
-## Books
+## Publikasi
 
-Her books include Kembara Menuju Allah ("Journey Towards Allah") and 150 Tip Menjadi Wanita Dambaan Syurga ("150 Tips to Become a Woman Longed for in Paradise"). {cite:source/iseas-perspective-2025-81-ustazahs}
+Di antara buku-buku karya Asma Haroon adalah: "Kembara Menuju Allah" dan "150 Tips untuk Menjadi Wanita yang Diinginkan di Surga" (150 Tips Menjadi Wanita Dambaan Syurga). {cite:source/iseas-perspective-2025-81-ustazahs}
 
-## Influence and audience
+## Dampak dan Audiens
 
-The ISEAS study places Asma' Harun and Norhafizah Musa at the head of Malaysia's celebrity ustazahs as "micro-celebrities" who combine preaching with personal brand-building, with the dated figure of 1.1 million Instagram followers for Asma' Harun at the time of the study. {cite:source/iseas-perspective-2025-81-ustazahs}
+Studi ISEAS menempatkan nama Haroon dan Noor Hafiza Musa di garis depan pengkhotbah perempuan Malaysia sebagai "mikro-selebriti" yang menggabungkan khotbah dan membangun merek pribadi, dengan jumlah tercatat 1,1 juta pengikut Instagram Asmaa Haroon pada saat studi dilakukan. {cite:source/iseas-perspective-2025-81-ustazahs}
 
-## References
+## Referensi
 
 - {cite:source/iseas-perspective-2025-81-ustazahs}

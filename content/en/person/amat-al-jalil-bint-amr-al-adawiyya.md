@@ -2,14 +2,14 @@
 id: person/amat-al-jalil-bint-amr-al-adawiyya
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sifat-al-safwa-tartusi-2012 p.713" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amat-al-jalil-bint-amr-al-adawiyya.md}
 ---
-## Summary
-Amat al-Jalil bint Amr al-Adawiyya was a devout woman of Banu Adi in [[place/basra|Basra]]; Ibn al-Jawzi gives her entry in [[work/sifat-al-safwa|Sifat al-Safwa]] (no. 598) and describes her as utterly withdrawn from long striving. {cite:sifat-al-safwa-tartusi-2012 p.713}
+## Ringkasan
+Bangsa Galilea bint Amr Al-Adawiya adalah seorang pemuja dari Bani Uday bersama rakyat [[place/basra|Basra]], Ibn al-Jawzi menerjemahkannya dalam [[work/sifat-al-safwa|Karakteristik elit]] (Terjemahan 598) dan menggambarkannya sebagai sangat terputus dari panjang penalaran independen (penalaran independen). {cite:sifat-al-safwa-tartusi-2012 p.713}
 
-## The question of sainthood
-Ibn al-Jawzi relates, from a book in Muhammad ibn al-Husayn's own hand, from Misma' ibn Asim, that the devotees of Basra disagreed about sainthood (wilaya): some said that a servant who deserved it would attain whatever he set his mind on, in religion or the world; another said that the friend of God does not sin, but attains what he wants of the world only by seeking it, not by mere resolve; others said that one who deserves sainthood is not exposed to any loss of his share in the hereafter. They agreed to go to her; she admitted them, and they put their disagreement to her. {cite:sifat-al-safwa-tartusi-2012 p.713} She said: "The friend of God's hours are hours busy away from the world; the friend of God has no need in the world." Then she turned to one of them, Kilab, and said, "Whoever tells you that His friend has any concern but Him, do not believe him." Misma' said: "After that I heard nothing but people crying out from the corners of the house." {cite:sifat-al-safwa-tartusi-2012 p.713}
+## Isu perwalian
+Ibn al-Jawzi menceritakan dari kitab Muhammad ibn al-Husayn, dengan tulisan tangannya sendiri, dari Masma' ibn Asim, bahwa para penyembah di Basra berbeda pendapat mengenai hak asuh: beberapa mengatakan bahwa ketika seorang hamba pantas mendapatkannya, ia tidak peduli pada apa pun kecuali bahwa ia mendapatkannya melalui agama atau urusan duniawi; yang lain mengatakan bahwa penjaga tidak membangkang, tetapi tidak memperoleh apa yang diinginkan dari dunia ini melalui ambisinya melainkan melalui pencariannya; yang lain mengatakan bahwa orang yang berhak atas wali tidak dapat dikurangi haknya di akhirat. Mereka setuju untuk datang, sehingga mereka meminta izin, dan ia diizinkan serta menyampaikan apa yang mereka katakan. {cite:sifat-al-safwa-tartusi-2012 p.713} Dia berkata: Jam-jam penjaga adalah jam-jam pengalihan dari dunia; penjaga tidak membutuhkan di dunia ini. Lalu aku menoleh ke salah satu dari mereka, Kalab, dan berkata kepadanya: Siapa pun yang memberitahumu bahwa wali itu punya urusan lain, jangan percayalah. Mas'a berkata: Aku hanya mendengar satu yang berteriak dari sekitar rumah. {cite:sifat-al-safwa-tartusi-2012 p.713}
 
-## For young visitors
-Amat al-Jalil was a devout woman of Basra; learned men came to ask her who a friend of God is, and she said: someone whom nothing in the world distracts from his Lord.
+## Untuk pengunjung muda
+Bangsa Galilea adalah seorang wanita taat dari Basra. Para ulama datang kepadanya dan bertanya: Siapakah sahabat Allah? Dia berkata: Dialah yang tidak terganggu oleh apa pun di dunia ini dari Tuhan-Nya.

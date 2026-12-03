@@ -2,15 +2,16 @@
 id: person/asad-al-din-shirkuh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/asad-al-din-shirkuh.md}
 ---
 ## Overview
-Asad al-Din Shirkuh, amir of Nur al-Din. He equipped him with two thousand horsemen for Egypt in 562 AH. {cite:tarikh-khulafa-minhaj-1434 p.679-680}
+Asad al-Din Sharkuh, Emir Nur al-Din. Ia memberinya dua ribu penunggang kuda untuk Mesir pada tahun 562 H. {cite:tarikh-khulafa-minhaj-1434 p.679-680}
 
-## His two campaigns in Egypt
-He fought the Egyptians and the Franks and was victorious despite the smallness of his army, and killed thousands of the Franks, and collected the land-tax of Upper Egypt. {cite:tarikh-khulafa-minhaj-1434 p.679-680}
+## Kamu membawanya di Mesir
+Ia bertempur melawan Mesir dan Franka dan menang meski pasukannya kecil, membunuh ribuan orang Frank, dan memungut pajak tanah di Mesir Hulu. {cite:tarikh-khulafa-minhaj-1434 p.679-680}
 
-He then came with his armies in 564 AH, and al-Adid appointed him vizier. He died sixty-five days later, and his nephew Salah al-Din succeeded him. {cite:tarikh-khulafa-minhaj-1434 p.679-680}
+Ia kemudian datang bersama pasukannya pada tahun 564 H dan diangkat oleh Al-'Aqid sebagai wazir. Ia meninggal enam puluh lima hari kemudian, dan digantikan oleh keponakannya, Salah al-Din. {cite:tarikh-khulafa-minhaj-1434 p.679-680}
 
 ## Notes
-- The source here is al-Suyuti's "History of the Caliphs"; it needs an additional source, including the "Wafayat al-A'yan" listed in the sources without a page.
+- Sumber di sini adalah "Sejarah Khalifah" oleh Al-Suyuti; sumber ini membutuhkan sumber tambahan, termasuk "Wafayat al-Ayan" yang tercantum dalam sumber yang tidak memiliki halaman.
