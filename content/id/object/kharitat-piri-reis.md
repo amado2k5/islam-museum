@@ -2,9 +2,15 @@
 id: object/kharitat-piri-reis
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/object/kharitat-piri-reis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/object/kharitat-piri-reis.md}
 ---
+## نظرة عامة
+«خريطة بيري ريس العالمية» لسنة 1513 قطعة من خريطة عالمية بأسلوب البورتولان أنتجها الأميرال والجغرافي العثماني بيري ريس، ومحفوظة الآن في مكتبة متحف قصر طوب قابي حيث أُعيد اكتشافها سنة 1929 {cite:unesco-mow-piri-reis}. وقد قدّمتها تركيا إلى سجل ذاكرة العالم لليونسكو سنة 2016 وسُجلت سنة 2017 ضمن نوع المجموعة «خرائط» {cite:unesco-mow-piri-reis}.
 
-## Ringkasan
-Peta dunia yang digambar pada kulit gazel dari tahun 1513 M oleh pelaut Ottoman Perry Reis; bagian lainnya disimpan di Tubkapi dan merupakan salah satu peta Ottoman yang paling terkenal. {cite:wikidata}
+## Deskripsi
+تسجل اليونسكو أن الخريطة صُنعت حين كان تحديد مواقع الأماكن المكتشفة حديثاً شبه مستحيل تقنياً، ومع ذلك أنتج بيري ريس تصويراً مفصلاً ودقيقاً إلى حد كبير لسواحل ومناطق المناطق المكتشفة حديثاً، مكوّناً خريطة دائرية مصممة على مركز افتراضي برسوم توضيحية غنية؛ وهي تمثل أقدم سجل خرائطي لرحلات كولومبوس المحيطية ومن أوائل الأعمال التي تظهر «تيرا أوستراليس»، وأول خريطة تصوّر حيوانها الفريد {cite:unesco-mow-piri-reis}. وتُظهر القطعة الباقية سواحل إسبانيا والبرتغال وغرب أفريقيا والساحل الشرقي للأمريكتين؛ وكان من مصادرها خرائط قديمة وصلته من الشرق والغرب مع خريطة كريستوفر كولومبوس {cite:tdv-piri-reis}.
+
+## الخلفية
+خدم بيري ريس قبطاناً للسفن في الأسطول تحت كابتان دريا جافر بك أثناء حملة السلطان سليم العثماني على مصر، وقدّم أول خريطة عالمية له لسنة 919/1513 للسلطان سنة 923/1517 {cite:tdv-piri-reis}. وشارك لاحقاً في حملة رودس سنة 1522، وفي 1524 خدم دليلاً في أسطول الصدر الأعظم مقبل إبراهيم باشا المبعوث بحراً إلى مصر لقمع ثورة أحمد باشا الخائن {cite:tdv-piri-reis}. وتقوم شهرته أساساً على خريطتيه العالميتين — الثانية لسنة 935/1528 قُدمت إلى القانوني سليمان {cite:tdv-piri-reis}. ورأت خريطة سنة 935/1528 ⁦(الثانية)⁩ العالَمة جانبي المحيط الأطلسي وشواطئ أمريكا الشمالية والوسطى، ورأت خريطة بحريته — البورتولان المتوسطي — عدد خرائطها يرتفع من 134 كحد أقصى في الطبعة الأولى إلى 223 في الثانية {cite:tdv-piri-reis}. وقطعة الخريطة الباقية لسنة 1513 رُسمت في غليبول وتُظهر سواحل إسبانيا والبرتغال وغرب أفريقيا مع الساحل الشرقي للأمريكتين {cite:tdv-piri-reis}.
