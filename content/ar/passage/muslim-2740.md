@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-muslim|صحيح مسلم]]. يذكر [[person/muhammad|محمد]]، و[[person/usama-ibn-zayd|أسامة بن زيد]]، و[[person/said-ibn-zayd|سعيد بن زيد]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-muslim|صحيح مسلم]]، ومرجعه في سجلاته 2740. {cite:sahih-muslim 2740} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-muslim 2740} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-muslim 2740}

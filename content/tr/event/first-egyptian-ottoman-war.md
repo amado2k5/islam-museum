@@ -1,0 +1,19 @@
+---
+id: event/first-egyptian-ottoman-war
+lang: tr
+source_lang: ar
+translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/event/first-egyptian-ottoman-war.md}
+---
+## Özet
+Türk İslam Ansiklopedisi'ndeki (TDV) "KAVALALI MEHMED ALİ PAŞA" maddesi, Mısır valisi [[person/muhammad-ali-pasha|Muhammed Ali Paşa]]'nın biyografisidir ve [[place/syria|Suriye]]'ye karşı 1831 ile 1833 arasındaki seferini anlatır. {cite:tdv-kavalali-mehmed-ali-pasa web entry} Giriş bölümünde bu çatışmaya "Birinci Mısır-Osmanlı Savaşı" denmiyor, bunun yerine adamın biyografisi ve yayılmacı politikasına dahil ediliyor. {cite:tdv-kavalali-mehmed-ali-pasa web entry}
+
+## Haberler
+Kayıtta, Muhammed Ali'nin 1827 yılının sonlarında Mora seferindeki kayıplarının karşılığı olarak Suriye'nin kendisine verilmesini Osmanlı İmparatorluğu'ndan talep ettiği, ancak olumlu bir yanıt alamadığı belirtiliyor. {cite:tdv-kavalali-mehmed-ali-pasa web entry} Bunun üzerine kendisiyle vali Abdullah Paşa arasında bir anlaşmazlık çıktı. [[place/akka|Dönüm]] Bir bahane olarak, önderliğindeki bir orduyu gönderdi. [[person/ibrahim-pasha-misri|İbrahim Paşa El-Mesri]] 2 Kasım 1831'de Suriye'ye. {cite:tdv-kavalali-mehmed-ali-pasa web entry} Mısır kuvvetleri Kudüs, Nablus, Sur, Sidon, Beyrut ve Trablus'u ele geçirdi. {cite:tdv-kavalali-mehmed-ali-pasa web entry}
+
+Bunun üzerine Muhammed Ali ve oğlu fetva ile isyancı ilan edildi ve Mısır, Girit, Cidde ve Sidon eyaletleri Ağa Hüseyin Paşa'ya verildi. {cite:tdv-kavalali-mehmed-ali-pasa web entry} İki ordu ilk kez 14 Nisan 1832'de Zara'a'da karşılaştı ve Mısırlılar Osmanlıları mağlup etti. {cite:tdv-kavalali-mehmed-ali-pasa web entry} Akka, altı aylık bir kuşatmanın ardından 27 Mayıs 1832'de teslim oldu. {cite:tdv-kavalali-mehmed-ali-pasa web entry} İbrahim, Halep valisi Muhammed Paşa komutasındaki Osmanlı öncü birliklerini yendi ve ardından 29 Temmuz'da Beilan'da (Belen) Hüseyin Paşa'nın ordusunu mağlup etti. {cite:tdv-kavalali-mehmed-ali-pasa web entry} Ve ilerlemeye devam etti. [[place/konya|Konya]] Hiçbir direnişle karşılaşmadı ve 21 Aralık 1832'de Sadrazam Raşid Muhammed Paşa'nın ordusu yenilgiye uğradı. {cite:tdv-kavalali-mehmed-ali-pasa web entry}
+
+Osmanlı Devleti, 30 Mart 1833'te Reşid Bey'i Kütahya'daki İbrahim Paşa'ya yeni talimatlarla gönderdi. {cite:tdv-kavalali-mehmed-ali-pasa web entry} Raşid Bey talimatlarını aştı ve Halep ve Şam'a ek olarak Adana'nın da İbrahim'e verilmesini kabul etti, ancak [[person/mahmud-ii-uthmani|II. Mahmud]] bunu reddetti. {cite:tdv-kavalali-mehmed-ali-pasa web entry} Avrupa ülkelerinin baskısı ve Rus güçlerinin konuşlandırılması nedeniyle [[place/istanbul|İstanbul]] Mahmud'dan önce, 3 Mayıs 1833'te verildi. [[place/adana|Adana]] İbrahim vergi tahsildarı olarak atandı ve bu yönde bir kararname 5-6 Mayıs'ta yazılarak Kütahya'ya gönderildi. {cite:tdv-kavalali-mehmed-ali-pasa web entry}
+
+## Giriş bölümünde bahsedilenler ve bahsedilmeyenler
+Kayıtta anlaşmadan "Kütahya Antlaşması" olarak bahsedilmiyor, imzadan da söz edilmiyor; bunun yerine "bu anlaşma" olarak adlandırılıyor ve Kütahya'ya gönderilen bir kararnameden bahsediliyor; bu kararnamede Muhammed Ali'ye bırakılan bölgelerin geleceğini garanti altına alan hiçbir antlaşmanın yapılmadığı belirtiliyor. {cite:tdv-kavalali-mehmed-ali-pasa web entry} İbrahim'in memleketi olan Kütahya'da savaşmaktan bahsetmiyor. {cite:tdv-kavalali-mehmed-ali-pasa web entry} Asker sayısını veya kayıpları belirtmiyor. {cite:tdv-kavalali-mehmed-ali-pasa web entry} Sonuç olarak, Muhammed Ali, Mısır tarihinin yeni bir döneminin başlangıcı olarak kabul edilir ve bu, giriş bölümünün kendisinin de vardığı sonuçtur. {cite:tdv-kavalali-mehmed-ali-pasa web entry}

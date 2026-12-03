@@ -1,0 +1,19 @@
+---
+id: event/anglo-bruneian-war
+lang: tr
+source_lang: ar
+translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/event/anglo-bruneian-war.md}
+---
+## Özet
+W. H. Treacher'ın "Britanya Borneo'su" (1891) adlı kitabında, Kraliyet Donanması'na ait bir filonun nehir yukarı çıktığı anlatılır. [[place/brunei|Brunei]] 1846'da, James Brooke o yılın Nisan ayında Sultan'ın haberini aldıktan sonra [[person/omar-ali-saifuddien-ii|Ömer Ali Saif Al-Din II]] Kitapta, Raja Moda Hashim ve akrabalarının öldürülmesi emrini verdiği ve şehrin bataryalarının yıkımının 19 Temmuz 1846'da gerçekleştiği belirtiliyor. {cite:british-borneo-27547 Gutenberg text} Kitap, öldürme ve yakalama olaylarını tek bir olay olarak ele alıyor. {cite:british-borneo-27547 Gutenberg text}
+
+## Haberler
+Brooke'un Sarawak'ı ilk kez 1839'da ziyaret ettiğini ve orada Brunei'den bir Rajah ve Sultan'ın amcası olan Moda Hashim'e karşı isyan halinde olduğunu, Sultan'ın ise "zayıf ve tereddütlü" bir kral olduğunu gördüğünü söylüyor. {cite:british-borneo-27547 Gutenberg text} Nisan 1846'da, Sultan'ın önceki Aralık veya Ocak aylarında amcasının öldürülmesini emrettiğini ve yaklaşık on üç Raca ile onların birçok takipçisinin öldürüldüğünü öğrendi. {cite:british-borneo-27547 Gutenberg text} Haşim bir barut fıçısını ateşledi ve ardından başına ateş ederek intihar etti; kardeşi Benjiran Budrudin de kendini barutla öldürdü. {cite:british-borneo-27547 Gutenberg text}
+
+Amiral Thomas Cochrane sekiz gemiyle geldi ve altı yüz adam nehir yukarı çıktı. {cite:british-borneo-27547 Gutenberg text} Birkaç atıştan sonra iki İngiliz askeri öldü, bu yüzden bataryalar terk edildi ve Sultan ormana kaçtı. {cite:british-borneo-27547 Gutenberg text} Mundy ve Brooke, Sultan'dan beş yüz adam istediler, ancak ona ulaşamadılar. {cite:british-borneo-27547 Gutenberg text} 19 Temmuz 1846'da, Başbakan Bengiran Momim ile yapılan görüşmelerin ardından bataryalar konusunda anlaşmaya varıldı ve Cochrane, Sultan'ın geri dönmesi, adaletli bir şekilde yönetmesi, korsanlığı durdurması ve İngiliz hükümetine verdiği sözlere saygı göstermesi halinde çatışmaların durdurulacağını, aksi takdirde filonun geri dönüp başkenti yakacağını duyurdu. {cite:british-borneo-27547 Gutenberg text} Filo aynı gün yola çıktı ve ertesi yıl bir anlaşma imzalandı. {cite:british-borneo-27547 Gutenberg text}
+
+Kitap, Kaptan Rodney Mundy tarafından düzenlenip 1848'de John Murray tarafından yayınlanan Brooke'un günlüklerinden bir pasaj alıntılıyor, ancak bu alıntı saldırı anlatımında değil, Moda Hashim'in 1841'de Sarawak yönetiminden feragat etmesiyle ilgili anlatımda yer alıyor. {cite:british-borneo-27547 Gutenberg text}
+
+## Kitabın söyledikleri ve söylemedikleri
+Bu, saldırganların internet sitesinden alınan, İngiliz sömürge dönemine ait bir haber olup, krallığı "yozlaşmış" ve halkını "dejenere" olarak nitelendiriyor ve bu haberde Sultan, Haşim, Budrudin ve Mumim dışında Brunei'nin hiçbir liderinden bahsedilmiyor. {cite:british-borneo-27547 Gutenberg text} Bu pasajda, çatışmalardan önce yapılan taleplerden değil, bataryaların imha edilmesi üzerine Amiral'in yaptığı açıklamanın şartlarından bahsedilmektedir. {cite:british-borneo-27547 Gutenberg text} 1845 yılını, İngilizlerin Osman'a karşı Marudu Körfezi'nde düzenlediği saldırı için veriyor, Brunei şehrine yönelik saldırı için değil; Brunei şehrinin bataryalarını ise 19 Temmuz 1846'ya tarihlendiriyor. {cite:british-borneo-27547 Gutenberg text} “Anglo-Brunia Savaşı” ve “Brunei Şehri Muharebesi (1845)” kartları bu tek olayı anlatmaktadır. {cite:british-borneo-27547 Gutenberg text}

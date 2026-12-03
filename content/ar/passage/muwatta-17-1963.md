@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، كتاب البيوع]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/yahya-ibn-yahya-al-laythi|يحيى بن يحيى الليثي]]، و[[person/malik-ibn-anas|مالك بن أنس]]، و[[person/abu-al-zinad|عبد الله بن ذكوان أبو الزناد]]، و[[person/busr-ibn-said|busr ibn said]]، و[[person/ubayd-abu-salih|ubayd abu salih]]، و[[person/zayd-ibn-thabit|زيد بن ثابت]]. ويُبنى عليه في أبواب [[concept/riba|riba]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1963. {cite:muwatta-maruf-1997 1963} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1963}

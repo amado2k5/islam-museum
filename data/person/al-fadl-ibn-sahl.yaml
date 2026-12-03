@@ -23,7 +23,7 @@ inventions:
     note: "Ibn al-Nadim's Fihrist reports that Dhu al-Riyasatayn al-Fadl ibn Sahl 'invented a pen, the finest of pens, known as al-Riyasi', which branched into several pens; the claim is bounded to that attributed chancery pen-style and its listed variants, not to Arabic script or calligraphy in general."
     sources: [source/fihrist-ibn-al-nadim, source/tdv-fazl-b-sehl]
 external_ids: { wikidata: "Q292178", viaf: "6187156317466902350001" }
-sources: [source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab, source/wikidata, source/fihrist-ibn-al-nadim, source/tdv-fazl-b-sehl]
+sources: [source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab, source/wikidata, source/fihrist-ibn-al-nadim, source/tdv-fazl-b-sehl, source/wafayat-ayan, source/al-aalam, source/shadharat-dhahab]
 provenance:
   layer: own-research
   generated_by: "Claude (Haiku 5.5) from Apple Vision OCR of Tabari, batch 5; faith block and inventions tie added by Devin drafter w2-10"
@@ -31,9 +31,9 @@ provenance:
   model: "SWE-2"
   run: inventions-w2-10-drafting
 status: { review: draft, completeness: 2, generated_by: "body pages read; Claude (Haiku 5.5); faith/inventions added by Devin drafter w2-10" }
-born: { edtf: "770", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / al-Tabari Agrees with Wikidata Q292178 (P569, a statement without a reference), item revision 2562784041, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "818", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / al-Tabari Agrees with Wikidata Q292178 (P570, a statement without a reference), item revision 2562784041, read on 13 November 2026.", sources: [source/wikidata] }
+born: { edtf: "770", hijri: "0154", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / al-Tabari Agrees with Wikidata Q292178 (P569, a statement without a reference), item revision 2562784041, read on 13 November 2026. Al-Zirikli, al-A'lam vol. 5 p. 149: 154 AH = 771 CE.", sources: [source/wikidata, source/al-aalam] }
+died: { edtf: "818", hijri: "0202", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / al-Tabari Agrees with Wikidata Q292178 (P570, a statement without a reference), item revision 2562784041, read on 13 November 2026. Al-Zirikli, al-A'lam vol. 5 p. 149: 202 AH = 818 CE.", sources: [source/wikidata, source/al-aalam, source/shadharat-dhahab] }
 relations:
-  - { type: born_in, target: place/sarakhs, note: "Wikidata Q765536 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
-  - { type: died_in, target: place/sarakhs, note: "Wikidata Q765536 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
+  - { type: born_in, target: place/sarakhs, note: "Wikidata Q765536 (P19); corroboration recommended. Al-Zirikli, al-A'lam vol. 5 p. 149: born at Sarakhs.", sources: [source/wikidata, source/al-aalam], confidence: medium }
+  - { type: died_in, target: place/sarakhs, note: "Wikidata Q765536 (P20); corroboration recommended. Ibn Khallikan, Wafayat al-A'yan vol. 4 p. 42: killed in a bath at Sarakhs.", sources: [source/wikidata, source/wafayat-ayan, source/al-aalam], confidence: medium }
   - { type: lived_in, target: place/abbasid-caliphate, note: "Wikidata Q12536 (P27); corroboration recommended.", sources: [source/wikidata], confidence: medium }

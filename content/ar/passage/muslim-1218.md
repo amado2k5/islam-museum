@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-muslim|صحيح مسلم]]. يذكر [[person/jabir-ibn-abdullah|جابر بن عبد الله]]، و[[person/muhammad|محمد]]، و[[person/abbas-ibn-abd-al-muttalib|العباس بن عبد المطلب]]، و[[event/farewell-pilgrimage|حجة الوداع]]، و[[place/arafat|عرفات]]. ويُبنى عليه في أبواب [[event/farewell-pilgrimage|حجة الوداع]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-muslim|صحيح مسلم]]، ومرجعه في سجلاته 1218. {cite:sahih-muslim 1218} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-muslim 1218} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-muslim 1218}

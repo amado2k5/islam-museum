@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-12-aqiqa|الموطأ، كتاب العقيقة]]. مصدره [[work/muwatta-malik|الموطأ]]. ويُبنى عليه في أبواب [[practice/aqiqa|aqiqa]]، و[[practice/dhabh|dhabh]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1448. {cite:muwatta-maruf-1997 1448} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1448}

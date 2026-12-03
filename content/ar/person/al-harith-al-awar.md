@@ -1,14 +1,17 @@
 ---
 id: person/al-harith-al-awar
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-harith-al-awar.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-42, source: "ابن العماد، شذرات الذهب، ج1 ص290" }
 ---
 ## نظرة عامة
-الحارث العوار الحمداني، فقيه من الكوفة. {cite:tabaqat-fuqaha-abbas-1981 p.43}
+الحارث الأعور الهمداني، من فقهاء الكوفة. {cite:tabaqat-fuqaha-abbas-1981 p.43}
 
-## مكانته بين فقهاء الكوفة
-قال أبو إسحاق إنه لا يوجد في الكوفة أحد أكثر معرفة بقانون الميراث من عبيدة وحارث العوار. ذكر ابن سيرين أربعة فقهاء من الكفة في زمنه: الحارث، العبيدة، القمة، والشريحة. تختلف طريقة الحارث وعبيدة في النقل. {cite:tabaqat-fuqaha-abbas-1981 p.43}
+## منزلته بين فقهاء الكوفة
+قال أبو إسحاق إنه لم يكن بالكوفة أحد أعلم بالفريضة من عبيدة والحارث الأعور. وذكر ابن سيرين أربعة من فقهاء الكوفة في زمانه هم الحارث وعبيدة وعلقمة وشريح، واختلف ترتيب الحارث وعبيدة في الرواية. {cite:tabaqat-fuqaha-abbas-1981 p.43}
 
-وفقا للسجل المعروف في نفس الكتاب، كان من بين تلاميذ [[person/abdullah-ibn-masud|عبد الله بن مسعود]]. {cite:tabaqat-fuqaha-abbas-1981 p.43} هذا الاتصال يعتمد على مصدر واحد ويحتاج إلى مصدر إضافي. الصفحة لا تعطي تواريخ.
+وهو بحسب الكتاب نفسه من تلاميذ [[person/abdullah-ibn-masud|عبد الله بن مسعود]]. {cite:tabaqat-fuqaha-abbas-1981 p.43}
+
+## في ترجمة ابن العماد
+يورد ابن العماد في وفيات سنة 65هـ الحارث بن عبد الله الهمداني الكوفي الأعور، صاحب علي وابن مسعود، ويقول إنه كان متهماً بالكذب، وإن حديثه في «السنن» الأربعة. {cite:shadharat-dhahab vol. 1 p. 290} ويذكر ابن العماد ذلك دون أن يسمي مصدره، ويُثبت هنا على أنه قوله ودون حكم، إلى جانب ثناء الفقهاء المذكور أعلاه.

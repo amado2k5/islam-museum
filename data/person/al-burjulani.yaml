@@ -10,7 +10,7 @@ summary:
   tr: "Muhammed ibn el-Hüseyin adıyla bilinen ve lakabı Ebu Cafer olan El-Barjalani, zühd ve takva üzerine kitapların yazarlarından biridir. Arkadaşlık, tutkunlar, cömertlik ve asalet, hırs, sabır ve itaat üzerine kitapları vardır. {cite:fihrist-ibn-al-nadim s. 262}"
   id: "Al-Barjalani, yang bernama lengkap Muhammad ibn al-Husayn dan dijuluki Abu Ja`far, adalah salah satu penulis buku-buku tentang asketisme dan kesalehan. Ia memiliki buku tentang persahabatan, buku tentang orang-orang yang tergila-gila, buku tentang kemurahan hati dan kemuliaan, buku tentang ambisi, buku tentang kesabaran, dan buku tentang ketaatan. {cite:fihrist-ibn-al-nadim p. 262}."
 wings: [people]
-sources: [source/fihrist-ibn-al-nadim]
+sources: [source/fihrist-ibn-al-nadim, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -20,6 +20,6 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch17
-died: { edtf: "852", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh Baghdad" }
+died: { edtf: "0852", hijri: "0238", calendar: gregorian, precision: year, status: tradition, note: "Al-Zirikli, al-A'lam vol. 6 p. 97: 238 AH = 852 CE, birth year not given.", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/baghdad, note: "Author of the zuhd books listed by Ibn al-Nadim; the ascetic-literature milieu inferred as Baghdad.", sources: [source/fihrist-ibn-al-nadim], confidence: low }

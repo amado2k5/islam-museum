@@ -6,11 +6,12 @@ names:
   - { kind: laqab, lang: ar, value: "علاء الدين" }
   - { kind: nisba, lang: ar, value: "البصروي" }
   - { kind: nisba, lang: ar, value: "الدمشقي" }
+  - { kind: alternate, lang: ar, value: "علي بن يوسف بن علي بن أحمد، علاء الدين الدمشقي العاتكي البصروي" }
 gender: male
 roles: [jurist, scholar]
 traditions: [sunni]
-born: { edtf: "1438~", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1499", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1438~", hijri: "0842", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
+died: { edtf: "1499", hijri: "0905", calendar: gregorian, precision: year, status: tradition, note: "Al-Zirikli, al-A'lam vol. 5 p. 34, prints 905 AH = 1500 CE; the year 905 AH spans 1499 and 1500.", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
   ar: "فقيه شافعي من دمشق، لازم شيخ الإسلام رضي الدين الغزي وبرع في الفقه، ونُسب إلى بصرى الشام، وتوفي سنة 1499م."
   en: "Shafi'i jurist of Damascus, a student of Shaykh al-Islam Radi al-Din al-Ghazzi, named after Busra al-Sham; died 1499 CE."
@@ -25,7 +26,7 @@ periods: [period/mongol-post-mongol]
 regions: [levant-iraq]
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3

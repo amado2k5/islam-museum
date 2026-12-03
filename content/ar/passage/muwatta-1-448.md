@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abu-salama-ibn-abd-al-rahman|abu salama ibn abd al rahman]]، و[[person/abu-al-nadr-salim-ibn-abi-umayya|abu al nadr salim ibn abi umayya]]، و[[person/malik-ibn-anas|مالك بن أنس]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.448. {cite:muwatta-maruf-1997 1.448} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.448}

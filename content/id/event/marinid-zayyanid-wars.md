@@ -1,0 +1,17 @@
+---
+id: event/marinid-zayyanid-wars
+lang: id
+source_lang: ar
+translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-12-03, source: content/ar/event/marinid-zayyanid-wars.md}
+---
+## Ringkasan
+Berikut adalah entri untuk "MERÎNÎLER" dalam Ensiklopedia Islam Turki (TDV). [[polity/marinid-dynasty|Negara Marinid]] Dia menggambarkan perjuangannya dengan [[polity/zayyanid-tlemcen|Negara Banu Abd al-Wad]] Pemilik [[place/tlemcen|Tlemcen]]. {cite:tdv-meriniler web entry} Diriwayatkan bahwa Abu Yusuf Yaqub mengalahkan pasukan Abd al-Wad di dekat Kaldaman. {cite:tdv-meriniler web entry} Dia mengalahkan mereka pada tahun 666/1268 di lembah Telagh ketika mereka memasok kebutuhan Almohad. {cite:tdv-meriniler web entry} Dan bahwa bangsa Marinid berhasil mengalahkan mereka di celah tersebut. [[place/taza|Taza]] Tahun 670/1271-72. {cite:tdv-meriniler web entry} Mereka merebut kembali Sijilmasa dari mereka pada tahun 673/1274-75. {cite:tdv-meriniler web entry}
+
+## Berita
+Kemudian ia menyebutkan bahwa Abu Yaqub tidak memaafkan Uthman ibn Yaghmurasen atas persekutuannya dengan Sultan Nasrid Muhammad al-Faqih dan Sancho IV melawannya, sehingga ia memutuskan untuk mengakhiri negara Abd al-Wad. {cite:tdv-meriniler web entry} Dia menduduki beberapa kota mereka dan mengepung Tlemcen selama delapan tahun tiga bulan. {cite:tdv-meriniler web entry} Ketika dia hampir jatuh, salah satu kasimnya membunuhnya pada tahun 706/1306-07. {cite:tdv-meriniler web entry} Kemudian Abu Thabit mencabut pengepungan dan berdamai dengan mereka. {cite:tdv-meriniler web entry}
+
+Setelah pengepungan selama dua tahun, Abu al-Hasan Ali memasuki Tlemcen pada tahun 737/1337. {cite:tdv-meriniler web entry} Wilayah itu direbut kembali oleh Bani Abd al-Wad pada tahun 749/1348 setelah sepuluh tahun pemerintahan Marinid. {cite:tdv-meriniler web entry} Abu Inan memasuki Tlemcen pada tahun 752/1351 dan mengakhiri pemerintahan singkat kedua mereka. {cite:tdv-meriniler web entry} Pada tahun 761/1360, kampanye Abu Salim di Maghreb tengah tidak membuahkan hasil, dan wilayah Abd al-Wad terlepas dari kekuasaan Marinid. {cite:tdv-meriniler web entry} Kemudian Abu Faris memasuki Tlemcen pada tahun 772/1370-71. {cite:tdv-meriniler web entry} Abu al-Abbas II mendukung Abu Tashfin II dalam perang saudara mereka, sehingga Tlemcen menerima dukungannya dan mengakui kekuasaan Marinid serta upeti tahunan. {cite:tdv-meriniler web entry}
+
+## Apa yang tertulis di pintu masuk dan apa yang tidak tertulis di sana
+Pendahuluan ini menyajikan sejarah sebuah dinasti, bukan sejarah perang tunggal; pendahuluan ini menyebar kisah pertempuran di berbagai biografi para sultan dan tidak mengumpulkannya dalam satu bab tunggal. {cite:tdv-meriniler web entry} Lawannya memanggilnya “Abd al-Wadiya” bukan “Ziyaniya,” dan “Ziyan” adalah salah satu nama di antara nama-nama sultan Marinid. {cite:tdv-meriniler web entry} Dia mencatat bentrokan pertamanya dengan mereka pada tahun 666/1268, jadi dia tidak menyebutkan perang yang dimulai pada tahun 1250 dan berlanjut hingga tahun 1411. {cite:tdv-meriniler web entry} Dia tidak menyebutkan jumlah pasukan dari kedua belah pihak, maupun syarat-syarat perdamaian, kecuali upeti tahunan yang diterima Abu Tashfin. {cite:tdv-meriniler web entry}

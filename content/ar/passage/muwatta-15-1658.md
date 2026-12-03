@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، كتاب الطلاق]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/yahya-ibn-said-al-ansari|يحيى بن سعيد بن قيس الأنصاري]]، و[[person/bukayr-ibn-abdallah-ibn-al-ashajj|bukayr ibn abdallah ibn al ashajj]]، و[[person/numan-ibn-abi-ayyash|numan ibn abi ayyash]]، و[[person/ata-ibn-yasar|عطاء بن يسار]]، و[[person/abdullah-ibn-amr-ibn-al-as|عبد الله بن عمرو بن العاص]]. ويُبنى عليه في أبواب [[concept/talaq|talaq]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1658. {cite:muwatta-maruf-1997 1658} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1658}

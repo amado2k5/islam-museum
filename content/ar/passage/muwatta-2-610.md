@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abu-hurayra|أبو هريرة]]، و[[person/said-ibn-al-musayyab|سعيد بن المسيب]]، و[[person/yahya-ibn-said-al-ansari|يحيى بن سعيد بن قيس الأنصاري]]. ويُبنى عليه في أبواب [[practice/salat-al-janaza|salat al janaza]]، و[[concept/adhab-al-qabr|adhab al qabr]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 610. {cite:muwatta-maruf-1997 610} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 610}

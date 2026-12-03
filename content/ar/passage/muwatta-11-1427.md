@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-11-sayd|الموطأ، كتاب الصيد]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/nafi-al-madani|نافع المدني]]، و[[person/abd-al-rahman-ibn-abi-hurayra|abd al rahman ibn abi hurayra]]، و[[person/abdullah-ibn-umar|عبد الله بن عمر بن الخطاب]]. ويُبنى عليه في أبواب [[practice/sayd|sayd]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1427. {cite:muwatta-maruf-1997 1427} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1427}

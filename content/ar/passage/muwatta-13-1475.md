@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-13-faraid|الموطأ، كتاب الفرائض]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/ali-zayn-al-abidin|علي بن الحسين السجاد]]، و[[person/umar-ibn-uthman-ibn-affan|umar ibn uthman ibn affan]]، و[[person/usama-ibn-zayd|أسامة بن زيد]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]. ويُبنى عليه في أبواب [[concept/faraid|faraid]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1475. {cite:muwatta-maruf-1997 1475} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1475}

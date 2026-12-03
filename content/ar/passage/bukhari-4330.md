@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-al-bukhari|صحيح البخاري]]. يذكر [[group/ansar|الأنصار]]، و[[event/distribution-of-hunayn-spoils|قسمة غنائم حنين وعطايا المؤلفة بالجعرانة]]، و[[event/battle-of-hunayn|غزوة حنين]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-al-bukhari|صحيح البخاري]]، ومرجعه في سجلاته 4330. {cite:sahih-al-bukhari 4330} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-al-bukhari 4330} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-al-bukhari 4330}

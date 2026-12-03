@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/said-ibn-al-musayyab|سعيد بن المسيب]]، و[[person/al-bara-ibn-azib|البراء بن عازب]]، و[[place/jerusalem|القدس]]، و[[place/medina|المدينة المنورة]]، و[[event/change-of-qibla|تحويل القبلة]]، و[[event/battle-of-badr|غزوة بدر الكبرى]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.525. {cite:muwatta-maruf-1997 1.525} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.525}

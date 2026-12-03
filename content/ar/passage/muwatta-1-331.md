@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abdullah-ibn-abbas|عبد الله بن عباس]]، و[[person/ubada-ibn-al-samit|عبادة بن الصامت]]، و[[person/al-qasim-ibn-muhammad|القاسم بن محمد]]، و[[person/abdallah-ibn-amir-ibn-rabia|abdallah ibn amir ibn rabia]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.331. {cite:muwatta-maruf-1997 1.331} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.331}

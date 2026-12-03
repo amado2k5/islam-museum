@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-12-aqiqa|الموطأ، كتاب العقيقة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/rabia-ibn-abi-abd-al-rahman|rabia ibn abi abd al rahman]]، و[[person/muhammad-ibn-ibrahim-ibn-al-harith-al-taymi|muhammad ibn ibrahim ibn al harith al taymi]]. ويُبنى عليه في أبواب [[practice/aqiqa|aqiqa]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1445. {cite:muwatta-maruf-1997 1445} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1445}

@@ -582,3 +582,7 @@ devin-place-7 (train 12, PR 8864)
 - dossier backlog: 521 places + 149 objects (group C) still need dossiers; batches C/G in flight
 - - 2026-12-03 packet devin-object-25: 15 entities; ar/en drafted; fr/es/ur/tr/id translation debt per founder 2-Dec rule (stubs remain in repo).
 - - 2026-12-03 packet devin-place-20: 20 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
+- - 2026-12-03 packet devin-object-26: 20 entities + 1 source record; ar/en drafted; fr/es/ur/tr/id translation debt per founder 2-Dec rule (stubs remain in repo).
+- - 2026-12-03 packet devin-object-27: 20 entities; ar/en drafted; fr/es/ur/tr/id translation debt per founder 2-Dec rule (stubs remain in repo).
+- - 2026-12-03 packet devin-object-28: 20 entities; ar/en drafted; fr/es/ur/tr/id translation debt per founder 2-Dec rule (stubs remain in repo).
+- - 2026-12-03 packet devin-object-27: 20 entities; ar/en drafted; fr/es/ur/tr/id translation debt per founder 2-Dec rule (stubs remain in repo).

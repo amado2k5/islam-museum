@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/anas-ibn-malik|أنس بن مالك]]، و[[person/ishaq-ibn-abdallah-ibn-abi-talha|ishaq ibn abdallah ibn abi talha]]، و[[group/banu-amr-ibn-awf|بنو عمرو بن عوف]]، و[[place/quba|قباء]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.10. {cite:muwatta-maruf-1997 1.10} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.10}

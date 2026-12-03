@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، كتاب الطلاق]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abd-al-rahman-ibn-al-qasim|عبد الرحمن بن القاسم]]، و[[person/al-qasim-ibn-muhammad|القاسم بن محمد]]، و[[person/marwan-ibn-al-hakam|مروان بن الحكم]]. ويُبنى عليه في أبواب [[concept/talaq|talaq]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1594. {cite:muwatta-maruf-1997 1594} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1594}

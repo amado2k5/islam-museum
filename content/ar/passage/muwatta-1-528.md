@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/abu-hurayra|أبو هريرة]]، و[[person/abu-said-al-khudri|أبو سعيد الخدري]]، و[[person/khubayb-ibn-abd-al-rahman|khubayb ibn abd al rahman]]، و[[person/hafs-ibn-asim-ibn-umar|hafs ibn asim ibn umar]]، و[[building/prophets-mosque|المسجد النبوي]]، و[[person/ibn-abd-al-barr|ابن عبد البر]]، و[[person/al-bukhari|محمد بن إسماعيل البخاري]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.528. {cite:muwatta-maruf-1997 1.528} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.528}

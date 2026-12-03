@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-al-bukhari|صحيح البخاري]]. يذكر [[person/khalid-ibn-al-walid|خالد بن الوليد]]، و[[event/mutah-khalid-command-withdrawal|قيادة خالد بن الوليد وانسحاب الجيش]]، و[[event/battle-of-mutah|غزوة مؤتة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-al-bukhari|صحيح البخاري]]، ومرجعه في سجلاته 4265. {cite:sahih-al-bukhari 4265} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-al-bukhari 4265} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-al-bukhari 4265}

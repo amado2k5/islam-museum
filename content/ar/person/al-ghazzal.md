@@ -1,19 +1,22 @@
 ---
 id: person/al-ghazzal
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-ghazzal.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-42, source: "الزركلي، الأعلام، ج8 ص143" }
 ---
 ## نظرة عامة
 يحيى بن الحكم الغزال، شاعر أندلسي. {cite:nafh-tib-maqqari p.259}
 
 ## السفارة
-أرسله الأمير كمبعوث إلى أراضي المجوس عندما اقترب من الخمسين. سألته ملكة الملك عن عمره، فقال مازحا: "عشرون." أجابها أجاب أسعدها. {cite:nafh-tib-maqqari p.259}
+أرسله الأمير سفيراً إلى بلاد المجوس وقد قارب الخمسين، فسألته زوجة الملك عن سنه فقال مداعباً: عشرون، ثم أجابها بكلام أعجبها. {cite:nafh-tib-maqqari p.259}
 
-كما أرسل إلى ملك الرومان، الذي أعجب بحديثه، وألقى أبيات عن جمال الملكة. {cite:nafh-tib-maqqari p.259}
+وبعثه أيضاً إلى ملك الروم فأعجبه حديثه، وأنشد في جمال الملكة. {cite:nafh-tib-maqqari p.259}
 
-## المنفى
-يقول المقري إنه كتب سخرية مريرة ضد [[person/ziryab|زريب]]، وأن عبد الرحمن بن الحكم أمر بنفيه، فذهب إلى العراق. {cite:nafh-tib-maqqari p.262}
+## النفي
+يذكر المقري أنه أقذع في هجاء [[person/ziryab|زرياب]]، فأمر عبد الرحمن بن الحكم بنفيه، فدخل العراق. {cite:nafh-tib-maqqari p.262}
 
-عاش أربعة وتسعين سنة وتوفي حوالي عام 250 ه. {cite:nafh-tib-maqqari p.262}
+وعاش أربعاً وتسعين سنة، وتوفي في حدود سنة 250هـ. {cite:nafh-tib-maqqari p.262}
+
+## عند الزركلي
+يذكر الزركلي أن سنيه من 156 إلى 250هـ الموافقة 773 إلى 864م، واسمه يحيى بن الحكم البكري الجياني، المعروف بالغزال. ويصفه بأنه شاعر مطبوع من أهل الأندلس، امتاز نظمه الجيد الحسن بالفكاهة المستملحة، وكان جليل القدر مقرباً من أمراء الأندلس وملوكها من بني أمية، أرسله بعضهم رسولاً إلى ملك الروم. وعرفه ابن دحية بشاعر عبد الرحمن بن الحكم بن هشام، ووصفه بحدة الخاطر وبديهة الرأي وحسن الجواب والنجدة والإقدام و«الدخول والخروج من كل باب». وله «ديوان شعر» في «بغية الملتمس» مختارات منه. {cite:al-aalam vol. 8 p. 143}
