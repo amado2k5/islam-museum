@@ -2,14 +2,14 @@
 id: place/ambon
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/ambon.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/ambon.md}
 ---
 ## Ikhtisar
-Ambon adalah sebuah pulau di Kepulauan Maleku, Indonesia, di mana populasi Muslim membentuk sekitar setengah dari populasi, sekitar 25.000 orang, terutama di bagian utaranya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}
+Ambon adalah sebuah pulau di Kepulauan Maluku, Indonesia. Hampir setengah dari populasinya, sekitar 25.000 orang, adalah Muslim, terutama di bagian utara. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}
 
-## Pengenalan Islam
-Islam telah memasuki 'Hito,' sebuah stasiun perdagangan rempah-rempah di Jawa Timur, sebelum kedatangan Portugis pada tahun 1512 M, kemudian menyebar ke desa-desa lain. Legenda lokal mengatakan bahwa para pemimpin yang melakukan perjalanan ke Jawa Timur, Pasay, dan Mekah menyebarkannya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}
+## Kedatangan Islam
+Islam diperkenalkan ke Hitu, sebuah stasiun pasokan rempah-rempah di Jawa Timur, sebelum kedatangan Portugis pada tahun 1512, dan menyebar ke desa-desa lain. Menurut tradisi lokal, hal ini dilakukan oleh para pemimpin yang melakukan perjalanan ke Jawa Timur, Pasay, dan Mekah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}
 
 ## Sejarah Selanjutnya
-Setelah masa-masa penuh gejolak abad keenam belas dan ketujuh belas, Muslim tetap menjadi kelompok yang menetap, terabaikan, namun makmur, mempertahankan bahasa asli mereka dan banyak gaya lama mereka. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}
+Setelah masa-masa penuh gejolak pada abad keenam belas dan ketujuh belas, umat Muslim tetap menjadi masyarakat yang stabil dan terabaikan namun makmur, dengan bahasa asli dan sebagian besar pakaian lama tetap dipertahankan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}
