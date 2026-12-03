@@ -1,0 +1,19 @@
+---
+id: event/abu-rakwa-revolt
+lang: fr
+source_lang: en
+translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents)', model: google-translate, run: gt-docs-fr-2026-12-03, source: content/en/event/abu-rakwa-revolt.md}
+---
+## Vue d'ensemble
+La source date la mention d' [[person/abu-rakwa|Abu Rakwa al-Walid al-Umawi]] de l'an 397 de l'Hégire, date à laquelle [[person/al-hakim-bi-amr-allah|al-Hakim bi-Amr Allah Mansur ibn al-Aziz]] le vainquit. {cite:islamweb-abu-rakwa web entry} Elle fait suite à son serment à [[place/barqa|Barqa (Cyrénaïque)]], sa marche vers [[place/misr|Misr (Égypte)]] et sa défaite face à al-Hakim. {cite:islamweb-abu-rakwa web entry}
+
+## L'avis
+Son nom était al-Walid ; le surnom (kunya) provenait d'une rakwa, une petite outre à eau, qu'il emportait lors de ses voyages. {cite:islamweb-abu-rakwa web entry} Il descendait d'Hisham ibn Abd al-Malik ibn Marwan et était un proche parent d'al-Mu'ayyad Hisham, souverain d'al-Andalus. {cite:islamweb-abu-rakwa web entry} Lorsqu'al-Mansur ibn Abi Amir captura et cacha al-Mu'ayyad, il poursuivit sa famille et ceux qui étaient aptes à régner, en tuant certains et en mettant les autres en déroute. {cite:islamweb-abu-rakwa web entry} Abu Rakwa s'enfuit alors, âgé de plus de vingt ans, atteignit l'Égypte et écrivit des hadiths, se rendit à [[place/mecca|La Mecque]] et [[place/yemen|au Yémen]], puis revint en appelant al-Qa'im, et les Banu Qurra lui répondirent. {cite:islamweb-abu-rakwa web entry}
+
+Le document indique qu'al-Hakim avait commis des excès en Égypte, faisant exécuter des commandants, les emprisonnant et s'emparant de leurs biens. {cite:islamweb-abu-rakwa web entry} Abou Rakwa se rendit chez les Banu Qurra, enseigna l'écriture aux garçons, afficha une piété et une ascétisme ostentatoires et dirigea leurs prières. {cite:islamweb-abu-rakwa web entry} Les Banu Qurra et les Zanata acceptèrent alors son engagement et le nommèrent imam. {cite:islamweb-abu-rakwa web entry} Il marcha sur Barqa, convenant qu'un tiers du butin lui reviendrait et les deux tiers aux Banu Qurra. {cite:islamweb-abu-rakwa web entry} Le gouverneur sortit ; l'armée d'al-Hakim fut mise en déroute et Abou Rakwa prit Barqa. {cite:islamweb-abu-rakwa web entry}
+
+Al-Hakim envoya environ cinq mille cavaliers sous le commandement de Yanal al-Tawil ; cette armée fut mise en déroute, Yanal fut capturé et tué, et la plupart de ses troupes furent faites prisonnières. {cite:islamweb-abu-rakwa web entry} Al-Hakim envoya ensuite al-Fadl ibn Abd Allah avec douze mille cavaliers et fantassins, ainsi que des Arabes ; le récit indique que des milliers d'hommes d'Abu Rakwa furent tués à al-Sabkha, et qu'il s'enfuit en Nubie. {cite:islamweb-abu-rakwa web entry} Al-Fadl l'apprit et en informa le seigneur de la forteresse nubienne où il s'était arrêté ; le seigneur de la forteresse en informa le roi, qui ordonna sa livraison. {cite:islamweb-abu-rakwa web entry} Il fut conduit hors du [[place/cairo|Caire]] pour être crucifié, mais mourut avant d'y arriver ; sa tête fut alors tranchée et crucifiée. {cite:islamweb-abu-rakwa web entry}
+
+## Ce que la source dit et ne dit pas
+La notice ne précise ni date de début ni année, mais se situe en 397 H. {cite:islamweb-abu-rakwa web entry} Elle ne nomme aucun compilateur et ne cite aucun ouvrage antérieur. {cite:islamweb-abu-rakwa web entry} Elle mentionne son ascendance omeyyade, mais n'indique jamais que le qa'im qu'il a convoqué était omeyyade. {cite:islamweb-abu-rakwa web entry} Elle donne l'effectif initial de la première armée d'al-Hakim à environ cinq mille cavaliers, mais ne donne aucun total pour l'armée d'Abu Rakwa. {cite:islamweb-abu-rakwa web entry}

@@ -1,0 +1,19 @@
+---
+id: event/anglo-bruneian-war
+lang: fr
+source_lang: en
+translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents)', model: google-translate, run: gt-docs-fr-2026-12-03, source: content/en/event/anglo-bruneian-war.md}
+---
+## Vue d'ensemble
+L'ouvrage « British Borneo » (1891), de W.H. Treacher, relate comment une escadre de la Royal Navy remonta le fleuve [[place/brunei|Brunei]] en 1846, après que James Brooke eut appris en avril de la même année que le sultan, [[person/omar-ali-saifuddien-ii|Omar Ali Saifuddien II]], avait ordonné l'assassinat du Rajah Muda Hashim et de ses proches ; il date la destruction des batteries de la ville du 19 juillet 1846. {cite:british-borneo-27547 Gutenberg text} Il traite le meurtre et la prise de contrôle comme un seul et même épisode. {cite:british-borneo-27547 Gutenberg text}
+
+## L'avis
+Il est dit que Brooke visita le Sarawak pour la première fois en 1839 et le trouva en rébellion contre son souverain, Muda Hashim, un raja de Brunei et l'oncle du sultan, et que ce dernier était un souverain d'un tempérament « faible et indécis ». {cite:british-borneo-27547 Gutenberg text} En avril 1846, il apprit que le sultan avait ordonné l'assassinat de son oncle en décembre ou janvier précédent, treize rajas et de nombreux partisans ayant été tués. {cite:british-borneo-27547 Gutenberg text} Hashim mit le feu à un baril de poudre puis se suicida d'une balle, et son frère, Pangeran Budrudin, se donna la mort avec de la poudre à canon. {cite:british-borneo-27547 Gutenberg text}
+
+L'amiral Thomas Cochrane arriva avec huit navires et six cents hommes remontèrent le fleuve. {cite:british-borneo-27547 Gutenberg text} Après quelques coups de feu, deux Britanniques furent tués, les batteries furent désertées et le sultan s'enfuit dans la jungle. {cite:british-borneo-27547 Gutenberg text} Mundy et Brooke le poursuivirent avec cinq cents hommes, mais ne parvinrent pas à le rattraper. {cite:british-borneo-27547 Gutenberg text} Le 19 juillet 1846, après des pourparlers avec le Premier ministre Pangeran Mumim, les batteries furent rasées et Cochrane proclama que les hostilités cesseraient si le sultan revenait, gouvernait en toute légalité, réprimait la piraterie et respectait ses engagements envers le gouvernement britannique ; dans le cas contraire, l'escadre reviendrait et incendierait la capitale. {cite:british-borneo-27547 Gutenberg text} L'escadre partit le jour même et un traité fut signé l'année suivante. {cite:british-borneo-27547 Gutenberg text}
+
+L'ouvrage cite également un passage du Journal de Brooke, édité par le capitaine Rodney Mundy et publié par John Murray en 1848, mais il le cite à propos du transfert du gouvernement du Sarawak de Muda Hashim en 1841, et non à propos de l'attaque. {cite:british-borneo-27547 Gutenberg text}
+
+## Ce que le livre dit et ne dit pas
+Ce récit colonial britannique, du point de vue des assaillants, qualifie l'État du royaume de « pourri » et son peuple de « dégénéré », et ne cite, dans cet épisode, aucun dirigeant brunéien autre que le sultan, Hashim, Budrudin et Mumim. {cite:british-borneo-27547 Gutenberg text} Il ne mentionne aucune revendication formulée avant les combats, seulement les conditions de l'amiral lors de la destruction des batteries. {cite:british-borneo-27547 Gutenberg text} L'année 1845 correspond à l'attaque britannique de la baie de Marudu contre Osman, et non à la ville de Brunei, dont les batteries sont datées du 19 juillet 1846. {cite:british-borneo-27547 Gutenberg text} Les fiches « Guerre anglo-brunéenne » et « Bataille de la ville de Brunei (1845) » décrivent un seul et même épisode. {cite:british-borneo-27547 Gutenberg text}

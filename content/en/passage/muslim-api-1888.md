@@ -1,0 +1,18 @@
+---
+id: passage/muslim-api-1888
+lang: en
+source_lang: ar
+translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents)', model: google-translate, run: gt-docs-en-2026-12-03, source: content/ar/passage/muslim-api-1888.md}
+---
+## Summary
+The Prophet gathered his companions to recite a third of the Quran to them. When they had gathered, he went out and recited Surah Al-Ikhlas to them, then went back inside. Some of them thought that revelation had come to him from heaven. Then he came out and told them that he had recited to them what he had promised them, and that this surah is equivalent to a third of the Quran. {cite:hadeethenc 65263 v1.8.0}
+
+## What the encyclopedia explains
+The encyclopedia explains that this surah is equivalent to one-third of the Quran in terms of reward and merit, and highlights the virtues of Surah Al-Ikhlas and the ease and leniency of Islamic law as among its benefits. {cite:hadeethenc 65263 v1.8.0}
+
+## Grade and classification according to the encyclopedia
+The Encyclopedia of Translated Prophetic Hadiths describes this hadith as authentic, citing its chain of transmission as "narrated by Muslim," and mentioning it in its references as Sahih Muslim, number 812; this is the encyclopedia's own statement, not the museum's ruling. {cite:hadeethenc 65263 v1.8.0} Its number in Muhammad Fuad Abd al-Baqi's numbering is 812, which is the number the encyclopedia cites in its references. {cite:hadeethenc 65263 v1.8.0} {cite:hadith-api-fawazahmed0 Muslim 1888}
+
+## Place in the museum
+Its source is [[work/sahih-muslim|Sahih Muslim]]. The wording of this passage matches that of Hadith No. 65263 in the Encyclopedia of Translated Prophetic Hadiths, from which the above explanation was taken. {cite:hadeethenc 65263 v1.8.0}
