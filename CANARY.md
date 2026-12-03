@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Fixed
+- The automatic checks on every proposed change (Validate) ran out of memory on every pull request, because the museum's graph now needs more than the 8 GB they were allowed; the limit is raised to 12 GB, the value the test runner and the language builds already use on the same machines, so the checks can finish and report real results again.
 - The translation importer crashed with a NameError on any record whose numbers were compared, because the digit-script comparison added on 3 December used the unicodedata module without importing it. The import line now includes it; no page content changes.
 
 ### Data
