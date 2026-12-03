@@ -2,24 +2,20 @@
 id: person/abd-allah-ibn-jubayr
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-allah-ibn-jubayr.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-allah-ibn-jubayr.md}
 ---
 
-## Vue d'ensemble
-[[person/abd-allah-ibn-jubayr|Abd Allah ibn Jubayr]] des Aws. Il assista à Aqaba avec les soixante-dix, prit part à Badr et à Uhud, et tomba en martyr à Uhud à la tête des archers. {cite:siyar-alam-nubala-abyari p.239}
+## Résumé
+[[person/abd-allah-ibn-jubayr|Abdullah bin Jubair]] depuis l'Aws, il assista à Aqaba avec les Soixante-dix, assista à Badr et Uhud, et fut martyrisé à Uhud alors qu'il était commandant des archers {cite:siyar-alam-nubala-abyari ص239}.
 
-## Le commandement des archers à Uhud
-Le Prophète le plaça à la tête des archers à Uhud, au nombre de cinquante, et leur ordonna de se tenir sur les deux collines, une crête du mont Uhud. {cite:siyar-alam-nubala-abyari p.239} Il fut tué ce jour-là et mutilé, et c'est Ikrima ibn Abi Jahl qui le tua. {cite:siyar-alam-nubala-abyari p.239}
+## L'Émirat des Archers à Uhud
+Le Prophète le nomma le jour d'Uhud à la tête des archers, et il y avait cinquante hommes, et il leur ordonna de se tenir à Ayn, qui est un plateau du mont Uhud {cite:siyar-alam-nubala-abyari ص239}. Il fut martyrisé ce jour-là et mutilé, et Ikrimah ibn Abi Jahl le tua {cite:siyar-alam-nubala-abyari ص239}.
 
-Lorsque les archers virent les musulmans ramasser le butin, Ibn Jubayr leur rappela les ordres du Prophète et dit : « Avez-vous oublié ce que le Messager de Dieu vous a dit ? » La plupart n'y prêtèrent pas attention, et une quarantaine d'entre eux quittèrent leurs positions sur la montagne, si bien qu'il ne resta avec Ibn Jubayr que neuf de ses compagnons, qui tinrent leurs positions. {cite:mubarakpuri-raheeq p.264} Khalid ibn al-Walid saisit l'occasion, tourna jusqu'à atteindre l'arrière de l'armée musulmane, et anéantit Ibn Jubayr et ses compagnons. {cite:mubarakpuri-raheeq p.264}
+Lorsque les archers virent que les musulmans recueillaient des butins, Ibn Jubayr leur rappela les ordres du Prophète et dit : « Avez-vous oublié ce que vous a dit le Messager d'Allah ? » La plupart ne prêtèrent pas attention, et environ quarante d'entre eux quittèrent leurs positions sur la montagne, ne laissant que neuf de ses compagnons avec Ibn Jubayr qui restèrent à leurs postes {cite:mubarakpuri-raheeq ص264}. Khalid ibn al-Walid saisit l'occasion et fit demi-tour jusqu'à atteindre l'arrière de l'armée islamique, où Ibn Jubayr et ses compagnons furent anéantis {cite:mubarakpuri-raheeq ص264}.
 
 ## Pour les jeunes visiteurs
-Abd Allah ibn Jubayr était le chef des archers à Uhud ; il tomba en martyr ce jour-là, et fut parmi les soixante-dix qui assistèrent à Aqaba.
+Abdallah ibn Jubayr était le commandant des archers à Uhud. Il fut martyrisé ce jour-là et faisait partie des soixante-dix qui assistèrent à Aqaba.
 
-## Notes pour la recherche
-- La remarque d'al-Dhahabi sur son ordre aux archers de tenir bon est résumée ici. Le détail du départ des archers de leurs positions est tiré du « Nectar cacheté » d'al-Mubarakfuri (p. 255 et 264), et n'a pas encore été comparé avec la biographie d'Ibn Hisham.
+## Notes pour les chercheurs
+- La déclaration d'al-Dhahabi sur son ordre aux archers de rester fidèles est brièvement mentionnée ici ; les détails du départ des archers de leurs positions sont tirés du nectar scellé (pp. 255 et 264), et nous ne l'avons pas encore rencontré dans la biographie d'Ibn Hisham.

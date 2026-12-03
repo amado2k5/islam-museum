@@ -2,16 +2,12 @@
 id: person/abd-allah-ibn-dawud-sindila
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-allah-ibn-dawud-sindila.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-allah-ibn-dawud-sindila.md}
 ---
-
 ## Résumé
-Abd Allah ibn Dawud al-Sindila était l'un des adorateurs, bon et excellent, dont la prière était exaucée ; il transmit beaucoup. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] lui consacre une notice dans le dixième volume de la [[work/hilyat-al-awliya|Hilyat al-Awliya]], numéro imprimé 671, rang 672, à la page 392. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}
+Abdallah ibn Dawud al-Sandila faisait partie des fidèles justes et distingués, et leurs prières furent exaucées ; beaucoup ont raconté leur témoignage. [[person/abu-nuaym-al-asbahani-ahmad|Abu Oui]] Il lui donne un préavis dans le tome dix de [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], numéro d'impression 671, numéro de série 672, à la page 392. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}
 
-## Transmettant d'al-Husayn ibn Hafs
-Il transmit d'al-Husayn ibn Hafs. Muhammad ibn Yahya ibn Mandah rapporte d'Abd Allah ibn Dawud : parmi les signes de la vérité est la haine de ceux qui suivent la passion ; qui aime la vérité doit haïr les gens de la passion, c'est-à-dire ceux qui se détournèrent des traditions et suivirent les opinions. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}
+## Une narration d'Al-Husayn ibn Hafs
+Il a narré d'après Al-Husayn ibn Hafs. Muhammad ibn Yahya ibn Mandah raconte d'Abdullah ibn Dawud : Parmi les signes de vérité figure la haine de ceux qui suivent les désirs ; celui qui aime la vérité hait les gens du désir, c'est-à-dire ceux qui s'écartent des traditions et suivent l'opinion. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}

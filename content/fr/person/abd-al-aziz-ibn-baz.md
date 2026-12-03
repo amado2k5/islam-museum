@@ -2,30 +2,28 @@
 id: person/abd-al-aziz-ibn-baz
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-al-aziz-ibn-baz.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-al-aziz-ibn-baz.md}
 ---
-
 ## Résumé
 
-Abd al-Aziz ibn Baz (1912–1999) fut grand mufti d'Arabie saoudite, président du Conseil des grands oulémas et de la Présidence générale des recherches savantes et de l'ifta, parmi les savants les plus influents sur la politique religieuse saoudienne au XXe siècle ; il perdit la vue jeune.{cite:wikipedia-abd-al-aziz-ibn-baz}
+Abdulaziz bin Baz (1912–1999) était le Grand Mufti d'Arabie Saoudite et chef du Conseil des Chercheurs Seniors ainsi que du Département de la Recherche Scientifique et des Fatwas. Il fut l'un des érudits les plus influents de la politique religieuse saoudienne au XXe siècle, et il perdit la vue lorsqu'il était jeune homme.{cite:wikipedia-abd-al-aziz-ibn-baz}
 
-## Vie et formation
+## Sa vie et sa formation
 
-Né à Riyad, il mémorisa le Coran et étudia auprès des savants du Najd, fut juge à al-Kharj, puis vice-président et président de l'Université islamique de Médine, et mufti du Royaume de 1993 jusqu'à sa mort.{cite:wikipedia-abd-al-aziz-ibn-baz}
+Il est né à Riyad, a mémorisé le Coran, étudié auprès des érudits du Najd, a travaillé comme juge à Al-Kharj, puis comme vice-président de l'Université islamique de Médine, puis comme son président, et plus tard comme Mufti du Royaume de 1993 jusqu'à sa mort.{cite:wikipedia-abd-al-aziz-ibn-baz}
 
-## Œuvres et méthode
+## Ses travaux et sa méthodologie
 
-Ses œuvres les plus connues sont Majmu' Fatawa wa Maqalat Mutanawwi'a (30 volumes) et son émission radiophonique Nur 'ala al-Darb, où il répondit à des milliers de questions. Ses fatwas reposent sur le Coran, la Sunna et la compréhension des salaf, et il était connu pour ses réponses contre certaines croyances et innovations et pour ses appels au tawhid.{cite:wikipedia-abd-al-aziz-ibn-baz}
+Ses œuvres les plus célèbres sont « Majmu' Fatawa wa Maqalat Mu'ta'una » (30 volumes) et son émission radiophonique « Lumière sur le chemin », dans laquelle il répondit à des milliers de questions. Il fonda ses fatwas sur le Coran et la Sunna ainsi que sur la compréhension des premières générations, et était connu pour avoir réfuté les écoles de pensée et les innovations et pour plaider au monothéisme.{cite:wikipedia-abd-al-aziz-ibn-baz}
 
-## Controverse et place
+## Controverse et son statut
 
-On se souvient de lui comme de la plus haute référence en matière de fatwa et de la norme officielle de l'Arabie saoudite ; certains avis furent critiqués dans d'autres milieux islamiques — comme l'autorisation de troupes étrangères pendant la crise du Golfe et certains avis sociaux — ; le musée consigne les deux sans verdict.{cite:wikipedia-abd-al-aziz-ibn-baz}
+Il est noté qu'il est la plus haute autorité et l'autorité officielle en fatwa en Arabie Saoudite ; certaines de ses fatwas — telles que l'autorisation d'entrer des forces étrangères dans la crise du Golfe et certaines décisions sociales — ont été critiquées dans d'autres cercles islamiques ; le musée consigne ces deux descriptions sans jugement.{cite:wikipedia-abd-al-aziz-ibn-baz}
 
-## Aussi dans l'Encyclopédie des savants et des lettrés
+## Extrait de l'encyclopédie des érudits et écrivains remarquables
 
-Abd al-Aziz ibn Abdallah ibn Abd al-Rahman ibn Muhammad ibn Abdallah Al Baz, un érudit saoudien né à Riyad en 1330 H (1912 apr. J.-C.). Une maladie affecta ses yeux durant ses premières études. {cite:mawsuat-a3lam-ulama-adaba}
+Abdulaziz bin Abdullah bin Abdulrahman bin Muhammad bin Abdullah Al Baz, un érudit saoudien né à Riyad en 1330 H (1912 AD). Il souffrit de maladies oculaires durant ses premières études. {cite:mawsuat-a3lam-ulama-adaba}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique qu'il s'agit d'Abdulaziz bin Abdullah bin Baz, un érudit de son époque, né en 1330 H, et qui fut mufti du royaume d'Arabie Saoudite de 1413 H jusqu'à sa mort et chef du Conseil des Grands Érudits. {cite:islamenc 108/10424}.

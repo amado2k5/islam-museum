@@ -2,15 +2,10 @@
 id: person/abd-al-aziz-al-halwani
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-al-aziz-al-halwani.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-al-aziz-al-halwani.md}
 ---
+## Résumé
+Abdul Aziz ibn Ahmad ibn Nasr ibn Salih al-Halwani al-Bukhari, Abu Muhammad, surnommé « Shams al-A'immah » : un juriste hanafite, attribué à la pratique d'al-Halwa, et parfois appelé « al-Halwa'i ». Il fut le principal érudit de l'opinion à Boukhara à son époque, mourut en 448 H (1056 ap. J.-C.) à Kish et fut enterré à Boukhara. {cite:al-aalam v.4 p.13}
 
-## Vue d'ensemble
-Abd al-Aziz ibn Ahmad ibn Nasr ibn Salih al-Hulwani al-Bukhari, Abu Muhammad, dit Shams al-A'imma : juriste hanafite nommé d'après le métier de confiseur de halwa, d'où son autre nom d'al-Hulwa'i. Il fut le savant le plus éminent de l'école du ra'y à Boukhara en son temps, et mourut en 448 H (1056 ap. J.-C.) à Kishsh ; il fut inhumé à Boukhara. {cite:al-aalam v.4 p.13}
-
-Ses œuvres comprennent al-Mabsut en jurisprudence, al-Nawadir sur les branches du droit, al-Fatawa, et un commentaire de l'Adab al-Qadi d'Abu Yusuf. {cite:al-aalam v.4 p.13}
+Parmi ses livres figurent « Al-Mabsut » en jurisprudence, « Al-Nawadir » sur les branches, « Fatwas » et « Sharh Adab al-Qadi » d'Abu Yusuf. {cite:al-aalam v.4 p.13}

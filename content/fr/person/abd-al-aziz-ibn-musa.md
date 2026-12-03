@@ -2,17 +2,12 @@
 id: person/abd-al-aziz-ibn-musa
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-al-aziz-ibn-musa.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-al-aziz-ibn-musa.md}
 ---
+## Résumé
+Abdul Aziz bin Musa bin Nusayr ibn [[person/musa-ibn-nusayr|Musa ibn Nusayr]], il prit le contrôle de l'Andalousie après le retour de son père, faisant de Séville sa capitale. Il contrôla son autorité, ferma ses frontières, conquit de nombreuses villes et fut l'un des meilleurs gouverneurs, bien que son mandat fût court. {cite:nafh-tib-maqqari p.317}
 
-## Vue d'ensemble
-Abd al-Aziz ibn Musa ibn Nusayr, fils de [[person/musa-ibn-nusayr|Musa ibn Nusayr]]. Il prit en charge al-Andalus après le retour de son père et fit de Séville son siège. Il y affermit l'autorité, en garda les frontières et conquit de nombreuses villes, et il fut parmi les meilleurs de ses gouverneurs, bien que son mandat n'ait pas duré longtemps. {cite:nafh-tib-maqqari p.317}
+Les soldats se jetèrent sur lui et le tuèrent après l'an 95 H, sous le califat de Solimane, pour des raisons qu'ils lui détestaient, notamment en affirmant qu'il avait épousé l'épouse de Dhurayq nommée um Asim, et que sa tête fut apportée à Sulayman. {cite:nafh-tib-maqqari p.335} Al-Sallabi mentionna que le peuple de Séville se révolta pendant le siège de Marda par Musa, si bien que son fils la reconquit puis reconquit Labla et Waba. {cite:salabi-umayyad-state-2020 p.76} Et que certains de ses soldats l'ont tué injustement au début de Rajab en l'an 97 H. {cite:salabi-umayyad-state-2020 p.83}
 
-L'armée se retourna contre lui après 95 H, sous le califat de Sulayman, et le tua pour des griefs qu'elle nourrissait contre lui. Parmi eux, elle prétendait qu'il avait épousé la femme de Rodrigue, appelée Umm Asim, et sa tête fut apportée à Sulayman. {cite:nafh-tib-maqqari p.335} Al-Salabi note que les habitants de Séville se soulevèrent pendant le siège de Mérida par son père, et que son fils la reprit puis conquit Lablah et Wabba. {cite:salabi-umayyad-state-2020 p.76} Il dit aussi que certains de ses propres soldats le tuèrent par traîtrise au début de rajab 97 H. {cite:salabi-umayyad-state-2020 p.83}
-
-Les deux récits diffèrent sur l'année de sa mort (95 H ou 97 H), ce qui demande une source supplémentaire.
+Il y a une différence entre les deux récits concernant l'année de son meurtre (95 H ou 97 H), et cela nécessite une source supplémentaire.

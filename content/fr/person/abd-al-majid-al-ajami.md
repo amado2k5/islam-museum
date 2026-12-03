@@ -2,22 +2,18 @@
 id: person/abd-al-majid-al-ajami
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-al-majid-al-ajami.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-al-majid-al-ajami.md}
 ---
 
-## Vue d'ensemble
-Abu al-Qasim Abd al-Majid ibn al-Ajami al-Halabi, ami d'Ibn al-Athir. {cite:kamil-ibn-al-athir p.439}
+## Résumé
+Abu al-Qasim Abd al-Majid ibn al-Ajmi al-Halabi, un ami d'Ibn al-Athir. {cite:kamil-ibn-al-athir p.439}
 
 ## À Alep
-Ibn al-Athir mentionne que lui et sa maison comptaient parmi les figures de premier plan des sunnites d'Alep, et qu'il était un homme d'une grande générosité et d'un bon caractère. {cite:kamil-ibn-al-athir p.439}
+Ibn al-Athir mentionne que lui et sa famille étaient les sunnites les plus importants d'Alep, et qu'il était un homme de grande intégrité et de bonne moralité. {cite:kamil-ibn-al-athir p.439}
 
 ## Sa mort
-Il mourut le douze rabi' al-awwal 628 H (vers février 1231 ap. J.-C., la conversion est dérivée). {cite:kamil-ibn-al-athir p.439}
+Il mourut le douzième jour de Rabi' al-Awwal en l'an 628 H (environ février 1231 apr. J.-C., et le transfert est dérivé). {cite:kamil-ibn-al-athir p.439}
 
-## Notes pour la recherche
-- La date provient du seul Ibn al-Athir. Une seconde source est nécessaire.
+## Notes pour les chercheurs
+- L'histoire vient uniquement d'Ibn al-Athir ; une source secondaire est nécessaire.
