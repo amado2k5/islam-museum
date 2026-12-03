@@ -2,13 +2,14 @@
 id: concept/tatbiq-hands-in-bowing
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tatbiq-hands-in-bowing.md}
 ---
-## خلاصہ
-تطبیق یہ ہے کہ نمازی رکوع میں ایک ہتھیلی کا باطن دوسری کے باطن پر رکھ کر دونوں کو گھٹنوں اور رانوں کے درمیان رکھے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5305}
+## جائزہ
+تاتیپیک ایک عبادت گزار ہے جو ہتھیلی کے اندرونی حصے کو دوسری طرف کے اندرونی حصے پر رکھتا ہے اور اسے گھٹنوں اور رانوں کے درمیان موڑ دیتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5305}
 
-## حکم
-جمہور فقہاء اسے مکروہ کہتے ہیں، اور مصعب بن سعد کی روایت سے استدلال کرتے ہیں کہ وہ اپنے والد کے پہلو میں نماز پڑھتے ہوئے ہتھیلیاں ملا رہے تھے تو والد نے منع فرمایا: «ہم یہ کرتے تھے تو ہمیں منع کیا گیا، اور حکم دیا گیا کہ ہاتھ گھٹنوں پر رکھیں»۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5306}
+## فیصلہ
+زیادہ تر فقہاء انہیں پسند نہیں کرتے، انہوں نے مصعب بن سعد کا حوالہ دیا، جو اپنے والد کے ساتھ نماز پڑھتے تھے، ان کے ہاتھ باندھتے تھے اور منع کرتے تھے، کہتے تھے: "ہم ایسا کرتے تھے اور ممنوع ہیں، اور میں نے حکم دیا کہ ہمارے ہاتھ گھٹنوں پر رکھیں۔" {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5306}
 
-## جنہوں نے اسے سنت کہا
-ابن مسعود اور ان کے شاگرد علقمہ اور اسود اسے سنت کہتے تھے، اور ابراہیم نخعی اور ابو عبیدہ نے بھی اسی پر عمل کیا، اور نووی نے ان کے عمل کی علت بیان کی کہ ان تک ناسخ حدیث نہیں پہنچی تھی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5306}
+## وہ لوگ جو انہیں سنی سمجھتے تھے
+ابن مسعود اور اس کے ساتھی، دونوں لمبے اور سیاہ فام، التبوق کو سنت سمجھتے تھے؛ النخاعی اور ابو عبیدہ نے اسے قبول کیا۔ النووی وضاحت کرتے ہیں کہ ابھی تک انہیں باطل نہیں ہوا تھا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5306}

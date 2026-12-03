@@ -2,10 +2,11 @@
 id: concept/zij-sabi-where-distances-between-stars-are-used
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-where-distances-between-stars-are-used.md}
 ---
 ## خلاصہ
-باب کا عنوان اعلان کرتا ہے کہ ان فاصلوں سے چاند کے عرض کے لحاظ سے سورج سے چاند کا حقیقی بعد معلوم ہوتا ہے، اور البتانی اس کے آخر میں کہتے ہیں کہ اس باب کی سب سے زیادہ ضرورت مواليد کے کام میں پڑتی ہے، یعنی ولادت سے متعلق امور میں؛ اس سے پہلے کا ایک لفظ اصل میں اسکین کی وجہ سے بگڑ گیا ہے۔ باب اپنے طریقے میں نظری اور دو مقاصد کے لیے عملی ہے: سورج سے چاند کا مرئی بعد، اور مواليد کا حساب۔ {cite:zij-sabi-nallino-byblion pp.61-65}۔
+باب کے عنوان میں کہا گیا ہے کہ یہ فاصلے چاند اور سورج کے حقیقی فاصلے کو چاند کے عرض بلد کے مطابق ظاہر کرتے ہیں، اور الباطانی آخر میں کہتے ہیں کہ یہ باب پیدائش کے مسائل پر کام کرنے کے لیے سب سے زیادہ ضروری ہے؛ اس سے پہلے کا ایک لفظ اسکیننگ میں خراب ہو گیا تھا۔ یہ باب نظریاتی طریقہ کار پر مبنی ہے اور دو مقاصد کے لیے عملی ہے: چاند کا سورج سے مرئی فاصلہ، اور اصلیت حاصل کرنا۔ {cite:zij-sabi-nallino-byblion pp.61-65}.
 
-## باب کا اختتام
-باب اس غرض کے اشارے پر ختم ہوتا ہے، پھر ستائیسواں باب سال کے ازمان کی مقدار اور اس میں سورج کی چال سے شروع ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.65}۔
+## سمسٹر کا اختتام
+باب اس مقصد کے بارے میں اس لہجے کے ساتھ ختم ہوتا ہے، پھر باب 27 سال کی لمبائی اور اس میں سورج کی حرکت سے شروع ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.65}.

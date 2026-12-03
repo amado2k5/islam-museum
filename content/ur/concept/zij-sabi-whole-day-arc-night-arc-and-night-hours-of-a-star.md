@@ -2,10 +2,11 @@
 id: concept/zij-sabi-whole-day-arc-night-arc-and-night-hours-of-a-star
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-whole-day-arc-night-arc-and-night-hours-of-a-star.md}
 ---
 ## خلاصہ
-نصف قوس کو دوگنا کیا جائے تو زمین کے اوپر ستارے کی پوری قوسِ نہار بنتی ہے، اسے تین سو ساٹھ میں سے گھٹائیں تو زمین کے نیچے اس کی پوری قوسِ شب باقی رہتی ہے۔ اس کی دن کی ساعتوں کے ازمان کو تیس میں سے گھٹائیں تو زمین کے نیچے اس کی رات کی ساعتوں کے ازمان رہ جاتے ہیں۔ جس ستارے کا عرض نہ ہو اس کی قوسِ نہار اسی درجے کی قوسِ نہار ہے جس میں وہ ہے۔ {cite:zij-sabi-nallino-byblion p.53}۔
+آدھا قوس ضرب دیا جاتا ہے تاکہ زمین کے اوپر ستارے کا پورا دن کا قوس بن جائے، اور اسے تین سو ساٹھ سے لے کر پورا رات کا قوس زمین کے نیچے چھوڑ دیا جاتا ہے۔ دن کے گھنٹے تیس سے لے کر رات کے اوقات زمین کے نیچے رہ جاتے ہیں۔ ایک ستارہ جس کا عرض بلد نہ ہو، اس کے رکنے کی حد تک دن کی روشنی کا قوس ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.53}.
 
-## درجے ہی کی قوس کیوں
-متن اس کی وجہ یہ بتاتا ہے کہ جس ستارے کا عرض نہ ہو وہ بالکل سورج کی طرح چلتا ہے، یعنی فلک البروج ہی پر، اس لیے اس کا طلوع و غروب اس کے درجے کے طلوع و غروب سے مختلف نہیں ہوتا۔ {cite:zij-sabi-nallino-byblion p.53}۔
+## ڈگری ٹریک خود کیوں
+متن میں اس وجہ کا ذکر ہے کہ ایک ستارہ بغیر عرض بلد کے بالکل سورج کی طرح حرکت کرتا ہے، ایک ہی برج پر، تاکہ اس کا طلوع آفتاب اور غروب اس کے درجات سے مختلف نہ ہو۔ {cite:zij-sabi-nallino-byblion p.53}.

@@ -2,10 +2,11 @@
 id: concept/zij-sabi-star-distance-from-the-equator-by-its-rising-azimuth
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-star-distance-from-the-equator-by-its-rising-azimuth.md}
 ---
 ## خلاصہ
-چوبیسواں باب ستارے کا فلک معدل النہار سے بعد اور وسط السماء میں اس کے ساتھ آنے والا جزء، اس کے طلوع و غروب کی سمت سے جاننے سے شروع ہوتا ہے، جب یہ سمت پیمائش سے معلوم ہو۔ اس شہر میں حمل کے آغاز کے ارتفاع کے وتر کو ستارے کے طلوع یا غروب کی سمت کے وتر سے ضرب دی جاتی ہے، نصف قطر پر تقسیم کیا جاتا ہے، اور حاصل کی قوس سمت کی جہت میں ستارے کا معدل النہار سے بعد ہے۔ {cite:zij-sabi-nallino-byblion p.58}۔
+باب 24 ستارے کے خط استوا سے فاصلے اور اس کے چڑھتے یا غروب ہونے والے ازیموت کے حصے کو معلوم کرنے سے شروع ہوتا ہے، جسے تشبیہ سے معلوم کیا جاتا ہے۔ اس جگہ پر پہلے حمل کی اونچائی کو ستارہ اٹھنے یا غروب ہونے پر ایزیمتھ کورڈ سے ضرب دیا جاتا ہے اور اسے رداس سے تقسیم کیا جاتا ہے، اور نتیجہ خیز قوس ستارے کا خط استوا سے جادو کی سمت میں فاصلہ ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.58}.
 
-## متن جیسا ہے
-یہ صیغہ متن کے مطابق بغیر کسی حکم کے بیان کیا گیا ہے؛ اس کے ایک حصے میں اسکین کی عبارت اوتار کی صورت بدلتی معلوم ہوتی ہے، اس لیے یہاں اس سے زیادہ دعویٰ نہیں کیا گیا جو پڑھا گیا۔ {cite:zij-sabi-nallino-byblion p.58}۔
+## الفاظ جیسا ہیں ویسا ہی
+یہ فارمولا متن میں بغیر کسی فیصلے کے ویسا ہی رپورٹ کیا جاتا ہے؛ جزوی طور پر، معائنے کے الفاظ میں تاروں کی شکلیں بدل جاتی ہیں، اس لیے یہاں صرف وہی کہا جاتا ہے جو پڑھا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.58}.
