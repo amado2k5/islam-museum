@@ -3,7 +3,19 @@ id: object/loha-balat-rum
 lang: ar
 source_lang: ar
 translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-19)", model: "Devin", run: devin-object-19, source: "Mosaic tilework fragments, earthenware glazed in black and turquoise, hexagonal tiles and borders, Turkey (Konya), 1200-1250; V&A object O205880 (accession 343-1906); V&A Collections API" }
 ---
+## نظرة عامة
+شظايا من بلاط فسيفسائي من قطع خزفية أرضية مزجّجة بالأسود والأزرق الفيروزي، من تركيا ⁦(قونية)⁩، مؤرخة 1200–1250؛ ومحفوظة في متحف فيكتوريا وألبرت بلندن برقم الحفظ 343-1906 {cite:vam-collection}.
 
-## موجز
-لوحة بلاط لاجوردية سلجوقية رومية؛ 1200–1250، كربلاء التقنية الكاشية إلى الأناضول. في متحف فيكتوريا وألبرت، لندن. {cite:vam-collection}
+## الوصف
+يسجّل سجل فيكتوريا وألبرت القطعة بعنوان «Mosaic tilework fragments, earthenware, glazed in black and turquoise, with hexagonal tiles and borders, Turkey (Konya), 1200-1250» ⁦(شظايا بلاط فسيفسائي، فخّار أرضي مزجّج بالأسود والأزرق الفيروزي، بقطع سداسية الأضلاع وأطواق، تركيا ⁦(قونية)⁩، 1200–1250)⁩؛ وموضع الصنع «Turkey (made)» ⁦(تركيا ⁦(صُنع هناك)⁩)⁩، و«Konya» ⁦(قونية)⁩ مسجَّلة ارتباطاً وموضعَ صنع؛ والفئات «Ceramics, Tiles» ⁦(خزفيات، بلاط)⁩ {cite:vam-collection}.
+
+ويصف الوصف المادي لوحة فسيفساء من الفخّار الأرضي مغطّاة بمينا زرقاء فيروزية وبنفسجية من منغنيز؛ والتصميم مؤلَّف من سداسيات زرقاء فيروزية تفصل بينها قطع مربعة أرجوانية. والمواد المسجلة «earthenware, enamels» ⁦(فخّار أرضي، مينا)⁩، وتقنية الصنع «Earthenware, mosaic, glazed» ⁦(فخّار أرضي، فسيفسائي، مزجّج)⁩ {cite:vam-collection}. والقياسات: الطول 40.6 سم، والعرض 22.9 سم {cite:vam-collection}.
+
+## الخلفية
+لا يسجّل سجل المتحف سطر ائتمان ولا تاريخاً للقطعة؛ سنة الاقتناء المسجلة 1906 {cite:vam-collection}.
+
+## ملاحظات للمحققين
+سجل البيانات يصف الكيان بأنه «لوحة بلاط» ⁦(tile panel)⁩ بينما يسجّل المتحف «fragments» ⁦(شظايا)⁩ من بلاط فسيفسائي — واتُّبع سجل المتحف. أما الملخص العربي في سجل البيانات فيحمل عبارات غير مترابطة ⁦(عن كربلاء وتقنية كاشية)⁩ لا تنسجم مع المصدر، فينبغي مراجعته عند استكمال الترجمات.
