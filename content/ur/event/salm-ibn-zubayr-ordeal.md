@@ -2,12 +2,13 @@
 id: event/salm-ibn-zubayr-ordeal
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/salm-ibn-zubayr-ordeal.md}
 ---
-## خلاصہ
-بلاذری کے مطابق جب یزید بن معاویہ کی وفات ہوئی تو لوگ [[person/sallam-ibn-ziyad|سلم بن زیاد]] کے گرد سے بکھر گئے، اور وہ خراسان سے [[person/abdullah-ibn-al-zubayr-ibn-abd-al-muttalib|عبد اللہ بن زبیر]] کی طرف چلا گیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدھوری روایت کرتے ہیں کہ جب یزید بن معاویہ کا انتقال ہوا تو لوگ منتشر ہو گئے [[person/sallam-ibn-ziyad|سالم ابن زیاد]]، اور خراسان چھوڑ دیا [[person/abdullah-ibn-al-zubayr-ibn-abd-al-muttalib|عبداللہ بن الزبیر]]. {cite:futuh-buldan-maarif-1407}
 
 ## آزمائش
-ابن زبیر نے اس پر چار ہزار ہزار درہم کا جرمانہ عائد کیا اور اسے قید کر دیا۔ سلم یہ خواہش کرتا تھا کہ کاش وہ شام آ جاتا اور اپنے بھائی عبید اللہ بن زیاد کی خدمت میں رہتا۔ {cite:futuh-buldan-maarif-1407}
+ابن الزبیر نے اسے چار ملین درہم جرمانہ کیا اور قید کر دیا۔ سلام چاہتا تھا کہ وہ شام چلا جاتا اور اپنے بھائی عبید اللہ ابن زیاد کی خدمت میں رہتا۔ {cite:futuh-buldan-maarif-1407}
 
-وہ مکہ میں اس وقت تک رہا جب تک [[person/al-hajjaj-ibn-yusuf|حجاج]] نے ابن زبیر کا محاصرہ نہ کیا، پھر اس نے جیل کی دیوار میں نقب لگائی اور حجاج کے پاس، پھر عبد الملک کے پاس پہنچ گیا۔ عبد الملک نے اسے خراسان کا حاکم بنایا، مگر جب وہ بصرہ پہنچا تو وہیں وفات پا گیا۔ {cite:futuh-buldan-maarif-1407}
+وہ مکہ میں بھی رہے [[person/al-hajjaj-ibn-yusuf|زائرین]] ابن الزبیر نے اس کا محاصرہ کیا؛ اس نے قید پر حملہ کیا اور الحجاج گیا، پھر عبدالملک کے پاس گیا۔ عبدالملک نے اسے خراسان کا گورنر مقرر کیا، اور جب وہ بصرہ آیا تو وہیں فوت ہو گیا۔ {cite:futuh-buldan-maarif-1407}

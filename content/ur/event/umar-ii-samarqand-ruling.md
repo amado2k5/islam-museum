@@ -2,15 +2,16 @@
 id: event/umar-ii-samarqand-ruling
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/umar-ii-samarqand-ruling.md}
 ---
-## خلاصہ
-[[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]] کے خلیفہ بننے کے بعد [[place/samarqand|سمرقند]] کے کچھ لوگ ان کے پاس آئے اور شکایت کی کہ قتیبہ ان کے شہر میں داخل ہوئے اور دھوکے سے مسلمانوں کو وہاں آباد کر دیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+جب [[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]] وہ ایک گروپ کے جانشین بنے [[place/samarqand|سمرقند]] وہ اس کے پاس آیا اور شکایت کی کہ قطیبہ نے ان کے شہر میں داخل ہو کر مسلمانوں نے غداری کے ذریعے وہاں آباد کیا ہے۔ {cite:futuh-buldan-maarif-1407}
 
 ## فیصلہ
-عمر نے اپنے عامل کو لکھا کہ ان کے لیے ایک قاضی مقرر کیا جائے جو ان کی شکایت پر فیصلہ کرے، اور اگر وہ مسلمانوں کو نکالنے کا فیصلہ کرے تو انہیں نکال دیا جائے۔ چنانچہ [[person/jumay-ibn-hadir|جمیع بن حاضر الباجی]] کو مقرر کیا گیا، انہوں نے فیصلہ دیا کہ مسلمان نکالے جائیں، اس شرط پر کہ فریقین برابری کی سطح پر ایک دوسرے کو نوٹس دیں گے۔ {cite:futuh-buldan-maarif-1407}
+عمر نے اپنے گورنر کو خط لکھا کہ ایک جج مقرر کیا جائے تاکہ وہ ان باتوں کی جانچ کرے جو انہوں نے ذکر کی تھی؛ اگر وہ فیصلہ کرتا کہ مسلمان چلے جائیں گے تو وہ چلے جائیں گے۔ مسلمانوں کی تقرری [[person/jumay-ibn-hadir|جمائی بن حادر البحیلی]]، جس نے حکم دیا کہ مسلمانوں کو اس بنیاد پر ملک بدر کیا جائے کہ وہ انہیں برابر مسترد کریں گے۔ {cite:futuh-buldan-maarif-1407}
 
 ## نتیجہ
-اہل سمرقند کو جنگ ناپسند آئی اور انہوں نے مسلمانوں کو باقی رہنے دیا، تو وہ ان کے درمیان آباد رہے۔ {cite:futuh-buldan-maarif-1407}
+سمرقند کے لوگ جنگ سے نفرت کرتے تھے اور مسلمانوں کو تسلیم کرتے تھے، اس لیے وہ ان کے درمیان رہے۔ {cite:futuh-buldan-maarif-1407}
 
-تاریخ ادارے کے ڈیٹا میں درج نہیں، اس کے لیے کسی اضافی ماخذ کی ضرورت ہے۔
+تاریخ ڈیٹا میں ذکر نہیں کی گئی اور اس کے لیے اضافی ماخذ درکار ہے۔

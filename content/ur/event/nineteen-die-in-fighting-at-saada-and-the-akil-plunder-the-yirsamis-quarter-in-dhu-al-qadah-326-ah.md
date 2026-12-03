@@ -1,12 +1,13 @@
 ---
-id: "event/nineteen-die-in-fighting-at-saada-and-the-akil-plunder-the-yirsamis-quarter-in-dhu-al-qadah-326-ah"
+id: event/nineteen-die-in-fighting-at-saada-and-the-akil-plunder-the-yirsamis-quarter-in-dhu-al-qadah-326-ah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/nineteen-die-in-fighting-at-saada-and-the-akil-plunder-the-yirsamis-quarter-in-dhu-al-qadah-326-ah.md}
 ---
 
-## خلاصہ
-دونوں فریقوں کی لڑائی میں انیس آدمی مارے جاتے ہیں۔ ذوالقعدہ 326ھ کی پانچ تاریخ کو پیر کے دن اکیلی یرسمیوں کے محلے میں داخل ہو کر اسے برباد اور لوٹ لیتے ہیں، پھر ابن الضحاک ریدہ واپس چلا جاتا ہے۔
+## جائزہ
+دونوں طرف کی لڑائی میں انیس افراد ہلاک ہوئے۔ پیر کو، ذو القاعدہ 326 ہجری کے پانچ دن بعد، العقیل نے الیرسمین کے علاقے میں داخل ہو کر اسے تباہ کر دیا اور لوٹ لیا۔ پھر ابن الدحاق الریدہ کی طرف واپس چلا گیا۔
 
 ## تفصیل
-کتاب کے مطابق دونوں فریقوں کی لڑائی میں دونوں طرف کے انیس آدمی مارے گئے۔ قاسم کے کچھ ساتھی دشمن سے جا ملے اور وہ صعدہ کی عشّہ کی طرف بھاگ گیا۔ اکیلی اسی سال ذوالقعدہ کی پانچ تاریخ کو پیر کے دن یرسمیوں کے محلے میں داخل ہوئے، اسے برباد کیا اور لوٹا۔ حسن غیل گیا، ابن الضحاک اپنے ساتھیوں سمیت ریدہ لوٹ گیا، اور قاسم صعدہ واپس آ کر وہاں اور غیل میں ٹھہرا۔
+کتاب کے مطابق، دونوں طرف کی لڑائی میں دونوں طرف کے انیس مرد مارے گئے۔ ان میں سے کچھ القاسم کے ساتھ داخل ہوئے اور العاشہ کے صعدہ فرار ہو گئے۔ عقیل پیر کو یرسمین کے محلے میں داخل ہوا، جو اسی سال ذو القاعدہ کے پانچ دن بعد تھا، اور اسے تباہ اور لوٹ لیا۔ الحسن الغائل گیا، اور ابن الضحاق اور اس کے آدمی الریدہ واپس چلے گئے، اور القاسم صعدہ واپس گیا اور وہیں اور الغالب میں ٹھہرا۔

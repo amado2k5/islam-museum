@@ -2,12 +2,13 @@
 id: event/tripoli-rising-against-normans
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/tripoli-rising-against-normans.md}
 ---
-## خلاصہ
-جب [[person/roger-of-sicily|روجر صاحب صقلیہ]] نے افریقہ میں [[place/tarabulus-gharb|طرابلس]] پر قبضہ کیا تو اس نے وہاں کے مسلمانوں کو اپنے حکم میں رہنے دیا۔ ابن خلدون بیان کرتے ہیں کہ [[person/abu-yahya-ibn-matruh|ابو یحییٰ بن مطروح]]، جو شہر کی بڑی شخصیات میں سے تھے، نے شہر کے معززین کو نصرانیوں کو قتل کرنے کی ترغیب دی، تو انہوں نے ان پر حملہ کیا اور انہیں جلا دیا۔ {cite:tarikh-ibn-khaldun-ibar p.1638}
+## جائزہ
+جب [[person/roger-of-sicily|راجر سسلی]] لے لو [[place/tarabulus-gharb|طرابلس]] افریقہ میں، انہوں نے مسلمانوں کو اپنے حکمرانی میں چھوڑ دیا۔ ابن خلدون بیان کرتے ہیں کہ [[person/abu-yahya-ibn-matruh|ابو یحییٰ ابن مطروح]] شہر کے ایک اشرافیہ نے رہنماؤں کو مسیحیوں پر حملہ کرنے کی دعوت دی، تو انہوں نے ان کے خلاف بغاوت کی اور انہیں جلا دیا۔ {cite:tarikh-ibn-khaldun-ibar p.1638}
 
-## بغاوت کے بعد
-ابن مطروح طرابلس کے والی رہے یہاں تک کہ 555 ہجری میں عبدالمومن نے یہ شہر ان کے سپرد کیا، تو انہوں نے انہیں وہاں بھیجا اور وہاں کے لوگوں کو بھی واپس بھیج دیا۔ {cite:tarikh-ibn-khaldun-ibar p.1638}
+## انتفاضہ کے بعد
+ابن مطروح طرابلس کے گورنر رہے یہاں تک کہ عبدالمعین نے انہیں 555 ہجری میں مقرر کیا، وہاں بھیجا اور وہاں کے لوگوں کو بحال کیا۔ {cite:tarikh-ibn-khaldun-ibar p.1638}
 
-تاریخ تقریباً 548 ہجری ہے، اور تبدیلی اخذ شدہ ہے۔ اس کے لیے تاریخ کا دوسرا ماخذ درکار ہے۔
+تاریخ تقریبا 548 ہجری کے قریب ہے، اور اس کی تبدیلی اخذ کی گئی۔ تاریخ کے لیے دوسرا ماخذ درکار ہے۔

@@ -2,17 +2,18 @@
 id: event/uhud-khalid-flanking
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/uhud-khalid-flanking.md}
 ---
-## خلاصہ
-جب مسلمانوں کی پشت سے تیرانداز ہٹ گئے تو [[person/khalid-ibn-al-walid|خالد بن الولید]] تیزی سے گھوم کر [[place/uhud|احد]] میں مسلمانوں کے لشکر کے عقب تک پہنچ گئے۔ {cite:mubarakpuri-raheeq p.264}
+## جائزہ
+جب میں نے مسلمانوں کی پشت بغیر تیر اندازوں کے چھوڑ دی، [[person/khalid-ibn-al-walid|خالد ابن الولید]] وہ تیزی سے مڑا یہاں تک کہ وہ مسلم فوج کے پچھلے حصے تک پہنچا [[place/uhud|اتوار]]. {cite:mubarakpuri-raheeq p.264}
 
-## گھیراؤ
-خالد نے پہاڑ پر [[person/abd-allah-ibn-jubayr|عبداللہ بن جبیر]] اور ان کے نو ساتھیوں کو ختم کیا، پھر پیچھے سے مسلمانوں پر جھپٹ پڑے۔ {cite:mubarakpuri-raheeq p.264}
+## لپیٹنا
+خالد دمار [[person/abd-allah-ibn-jubayr|عبداللہ بن جبیر]] پھر اس کے نو ساتھی پہاڑ پر دوڑے، اور پیچھے سے مسلمانوں پر حملہ کیا۔ {cite:mubarakpuri-raheeq p.264}
 
-## مشرکین کی واپسی
-مشرکین نے خالد کے گھڑ سواروں کا نعرہ سنا تو مسلمانوں کی طرف پلٹ پڑے۔ عمرہ بنت علقمہ الحارثیہ نامی ایک عورت نے گرے ہوئے مشرکین کا جھنڈا اٹھایا، تو مشرکین اس کے گرد جمع ہو گئے۔ {cite:mubarakpuri-raheeq p.264}
+## مشرقی لوگوں کی واپسی
+مشرکین نے خالد کے گھڑ سواروں کی پکاریں سنی اور مسلمانوں کے خلاف ہو گئے۔ ایک عورت جس کا نام عمری بنت القامہ الحارثیہ تھا، نے مشرکوں کا گرے ہوئے جھنڈا بلند کیا، اور مشرکین اس کے گرد جمع ہو گئے۔ {cite:mubarakpuri-raheeq p.264}
 
-مسلمان پیچھے سے خالد کے گھڑ سواروں اور آگے سے پلٹنے والے قریش کے لشکر کے درمیان آ گئے۔ {cite:mubarakpuri-raheeq p.264}
+مسلمان خالد کے گھڑ سواروں کے پیچھے سے اور قریش کی فوج کے درمیان تھے جو محاذ سے پیچھے ہٹ رہی تھی۔ {cite:mubarakpuri-raheeq p.264}
 
-یہ واقعہ [[event/battle-of-uhud|غزوۂ احد]] کا حصہ ہے، اور تیراندازوں کے اپنی جگہ چھوڑنے کے فوراً بعد پیش آیا، مبارکپوری کے مطابق شوال 3 ہجری کی سات تاریخ کو۔ {cite:mubarakpuri-raheeq p.264}
+یہ ایونٹ [[event/battle-of-uhud|معرکہ احد]]. یہ جنگ فورا اس وقت ہوئی جب تیر اندازوں نے اپنی پوزیشن چھوڑ دی، شوال ہجری کی ساتویں تاریخ 3 ہجری کو، المبارک فری کے مطابق۔ {cite:mubarakpuri-raheeq p.264}

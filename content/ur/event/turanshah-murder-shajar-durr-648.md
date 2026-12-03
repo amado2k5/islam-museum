@@ -2,13 +2,14 @@
 id: event/turanshah-murder-shajar-durr-648
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/turanshah-murder-shajar-durr-648.md}
 ---
-## خلاصہ
-سیوطی بیان کرتے ہیں کہ 647 ہجری میں فرنگیوں نے دمیاط پر قبضہ کیا، جب سلطان الملک الصالح بیمار تھے، اور شعبان کے وسط میں ان کا انتقال ہو گیا۔ ان کی لونڈی [[person/shajar-al-durr|شجر الدر]] نے ان کی موت کو چھپایا اور ان کے بیٹے [[person/turanshah|توران شاہ]] کو خبر بھیجی۔ {cite:tarikh-khulafa-minhaj-1434 p.709}
+## جائزہ
+السیوطی بیان کرتا ہے کہ فرانکوں نے 647 ہجری میں دمیاطہ پر قبضہ کیا جب سلطان الملک الصالح بیمار تھے اور وسط شعبان میں انتقال کر گئے۔ خادمہ [[person/shajar-al-durr|فرش پر لڑائی]] اس نے اپنی موت چھپائی اور اپنے بیٹے کو بھیج دی [[person/turanshah|تورنشاہ]]. {cite:tarikh-khulafa-minhaj-1434 p.709}
 
-## توران شاہ کا قتل
-توران شاہ 648 ہجری کے محرم میں قتل ہوئے، ان پر ان کے والد کے غلاموں نے حملہ کیا۔ انہوں نے شجر الدر کو حکمران بنایا، اور ترکوں نے ان کے اور ان کے نائب [[person/izz-al-din-aybak|عز الدین ایبک]] کے ساتھ وفاداری کا حلف اٹھایا۔ {cite:tarikh-khulafa-minhaj-1434 p.709}
+## تورنشاہ کا قتل
+تورنشاہ محرم 648 ہجری میں مارا گیا۔ مملوکوں نے اس کے والد کے خلاف بغاوت کی۔ انہوں نے دور کی جنگ لڑی، اور ترکوں نے اس اور اس کے نائب سے وفاداری کا حلف اٹھایا [[person/izz-al-din-aybak|عزالدین ایبک]]. {cite:tarikh-khulafa-minhaj-1434 p.709}
 
 ## اس کے بعد
-عز الدین نے ربیع الآخر میں سلطنت پر خود مختاری حاصل کی اور «الملک المعز» کا لقب اختیار کیا۔ پھر لشکر نے آٹھ سال کے ملک الاشرف کے لیے حلف لیا، اور عز الدین ان کے اتابک رہے۔ 652 ہجری میں معز نے الاشرف کا نام ختم کر دیا اور خود مختار ہو گئے۔ {cite:tarikh-khulafa-minhaj-1434 p.709}
+عز الدین نے ربیع الآخر میں سلطان کے طور پر خود کو قائم کیا اور بادشاہ المعز کا خطاب اختیار کیا۔ فوج نے پھر آٹھ سال کے بادشاہ الاشرف سے بیعت کی اور عزالدین اس کے اختیار میں رہا۔ 652 ہجری میں، المعز نے نام الشریف ختم کر کے آزاد ہو گیا۔ {cite:tarikh-khulafa-minhaj-1434 p.709}
