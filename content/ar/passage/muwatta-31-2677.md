@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/ayyub-ibn-habib-mawla-said|ayyub ibn habib mawla said]]، و[[person/abu-al-muthanna-al-juhani|abu al muthanna al juhani]]، و[[person/marwan-ibn-al-hakam|مروان بن الحكم]]، و[[person/abu-said-al-khudri|أبو سعيد الخدري]]. ويُبنى عليه في أبواب [[concept/adab|الأدب النبوي]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2677. {cite:muwatta-maruf-1997 2677} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2677}

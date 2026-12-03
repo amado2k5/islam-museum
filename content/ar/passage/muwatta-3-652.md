@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/abu-said-al-khudri|أبو سعيد الخدري]]، و[[person/amr-ibn-yahya-al-mazini|amr ibn yahya al mazini]]، و[[person/al-bukhari|محمد بن إسماعيل البخاري]]. ويُبنى عليه في أبواب [[practice/zakat|الزكاة]]، و[[concept/nisab|nisab]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 652. {cite:muwatta-maruf-1997 652} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 652}

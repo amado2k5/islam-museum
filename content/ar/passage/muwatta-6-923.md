@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/kathir-ibn-al-salt|kathir ibn al salt]]، و[[person/malik-ibn-anas|مالك بن أنس]]، و[[place/al-sharaba|al sharaba]]. ويُبنى عليه في أبواب [[practice/ihram|ihram]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 923. {cite:muwatta-maruf-1997 923} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 923}

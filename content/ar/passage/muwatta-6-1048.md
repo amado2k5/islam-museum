@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/sulayman-ibn-yasar|سليمان بن يسار]]، و[[person/yahya-ibn-said-al-ansari|يحيى بن سعيد بن قيس الأنصاري]]، و[[person/abdallah-ibn-zubayr|abdallah ibn zubayr]]، و[[person/marwan-ibn-al-hakam|مروان بن الحكم]]، و[[person/abdullah-ibn-umar|عبد الله بن عمر بن الخطاب]]. ويُبنى عليه في أبواب [[practice/hajj|الحج]]، و[[practice/umrah|umrah]]، و[[practice/hady|hady]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1048. {cite:muwatta-maruf-1997 1048} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1048}

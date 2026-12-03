@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/jabir-ibn-abdullah|جابر بن عبد الله]]، و[[person/jafar-al-sadiq|جعفر بن محمد الصادق]]، و[[person/muhammad-al-baqir|محمد بن علي بن الحسين بن علي بن أبي طالب ⁦(الباقر)⁩]]، و[[person/muslim-ibn-al-hajjaj|مسلم بن الحجاج]]. ويُبنى عليه في أبواب [[practice/tawaf|tawaf]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1057. {cite:muwatta-maruf-1997 1057} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1057}

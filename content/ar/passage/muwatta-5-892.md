@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-05-itikaf|الموطأ، كتاب الاعتكاف]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/abdallah-ibn-dinar|abdallah ibn dinar]]، و[[person/abdullah-ibn-umar|عبد الله بن عمر بن الخطاب]]، و[[person/al-bukhari|محمد بن إسماعيل البخاري]]. ويُبنى عليه في أبواب [[concept/laylat-al-qadr|ليلة القدر وألف شهر]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 892. {cite:muwatta-maruf-1997 892} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 892}

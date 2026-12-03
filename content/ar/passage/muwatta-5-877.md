@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-05-itikaf|الموطأ، كتاب الاعتكاف]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/al-qasim-ibn-muhammad|القاسم بن محمد]]، و[[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. ويُبنى عليه في أبواب [[concept/itikaf|itikaf]]، و[[practice/sawm-ramadan|صيام رمضان]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 877. {cite:muwatta-maruf-1997 877} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 877}

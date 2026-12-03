@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-23-wasiyya|الموطأ، كتاب الوصية]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/abdallah-ibn-abi-bakr-hazm|عبد الله بن أبي بكر بن حزم]]، و[[person/abu-bakr-ibn-hazm|أبو بكر بن حزم]]، و[[person/amr-ibn-sulaym-al-zurqi|amr ibn sulaym al zurqi]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]. ويُبنى عليه في أبواب [[concept/wasiyya|wasiyya]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2216. {cite:muwatta-maruf-1997 2216} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2216}

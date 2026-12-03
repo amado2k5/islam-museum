@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-24-itq|الموطأ، كتاب العتق والولاء]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/said-al-maqburi|said al maqburi]]، و[[person/abu-hurayra|أبو هريرة]]. ويُبنى عليه في أبواب [[concept/itq|itq]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2253. {cite:muwatta-maruf-1997 2253} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2253}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-08-nudhur|الموطأ، كتاب النذور والأيمان]]. مصدره [[work/muwatta-malik|الموطأ]]. ويُبنى عليه في أبواب [[concept/nadhr|nadhr]]، و[[practice/hajj|الحج]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1361. {cite:muwatta-maruf-1997 1361} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1361}

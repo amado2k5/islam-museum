@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[place/uhud|جبل أحد]]. ويُبنى عليه في أبواب [[practice/dafn|dafn]]، و[[practice/jihad|jihad]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1348. {cite:muwatta-maruf-1997 1348} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1348}

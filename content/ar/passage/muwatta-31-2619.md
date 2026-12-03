@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/ziyad-ibn-saad|ziyad ibn saad]]، و[[person/amr-ibn-muslim|عمرو بن مسلم الباهلي]]، و[[person/tawus-al-yamani|tawus al yamani]]، و[[person/abdullah-ibn-umar|عبد الله بن عمر بن الخطاب]]. ويُبنى عليه في أبواب [[concept/qadar|القدر]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2619. {cite:muwatta-maruf-1997 2619} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2619}

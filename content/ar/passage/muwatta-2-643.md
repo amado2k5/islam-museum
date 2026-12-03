@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/kaab-ibn-malik|كعب بن مالك الأنصاري]]، و[[person/abd-al-rahman-ibn-kab-ibn-malik|abd al rahman ibn kab ibn malik]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]. ويُبنى عليه في أبواب [[concept/akhira|الآخرة: القبر والبعث والحساب]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 643. {cite:muwatta-maruf-1997 643} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 643}

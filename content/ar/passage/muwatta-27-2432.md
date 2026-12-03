@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/yahya-ibn-said-al-ansari|يحيى بن سعيد بن قيس الأنصاري]]، و[[person/muhammad-ibn-yahya-ibn-hibban|muhammad ibn yahya ibn hibban]]، و[[person/rafi-ibn-khadij|رافع بن خديج]]، و[[person/marwan-ibn-al-hakam|مروان بن الحكم]]، و[[person/malik-ibn-anas|مالك بن أنس]]. ويُبنى عليه في أبواب [[concept/sariqa|sariqa]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2432. {cite:muwatta-maruf-1997 2432} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2432}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-05-itikaf|الموطأ، كتاب الاعتكاف]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/sumayy-mawla-abi-bakr|sumayy mawla abi bakr]]، و[[person/abu-bakr-ibn-abd-al-rahman-ibn-al-harith|abu bakr ibn abd al rahman ibn al harith]]، و[[person/khalid-ibn-al-walid|خالد بن الوليد]]، و[[person/malik-ibn-anas|مالك بن أنس]]. ويُبنى عليه في أبواب [[concept/itikaf|itikaf]]، و[[practice/salat-al-id|salat al id]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 878. {cite:muwatta-maruf-1997 878} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 878}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/zayd-ibn-aslam|zayd ibn aslam]]، و[[person/khalid-ibn-aslam|khalid ibn aslam]]، و[[person/malik-ibn-anas|مالك بن أنس]]. ويُبنى عليه في أبواب [[concept/qada-al-sawm|qada al sawm]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 837. {cite:muwatta-maruf-1997 837} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 837}

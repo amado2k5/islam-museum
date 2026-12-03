@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abd-allah-ibn-abd-al-rahman-ibn-maamar|abd allah ibn abd al rahman ibn maamar]]، و[[person/ata-ibn-yasar|عطاء بن يسار]]. ويُبنى عليه في أبواب [[practice/jihad|jihad]]، و[[practice/zakat|الزكاة]]، و[[practice/salah|الصلاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1286. {cite:muwatta-maruf-1997 1286} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1286}

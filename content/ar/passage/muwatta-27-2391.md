@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/nafi-al-madani|نافع المدني]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]. ويُبنى عليه في أبواب [[concept/zina|zina]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2391. {cite:muwatta-maruf-1997 2391} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2391}

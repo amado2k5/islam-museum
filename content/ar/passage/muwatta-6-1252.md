@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/ata-al-khurasani|عطاء الخراساني]]، و[[person/kab-ibn-ujra|كعب بن عجرة]]، و[[person/abd-al-rahman-ibn-abi-layla|abd al rahman ibn abi layla]]. ويُبنى عليه في أبواب [[practice/halq|halq]]، و[[concept/kaffara|kaffara]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1252. {cite:muwatta-maruf-1997 1252} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1252}

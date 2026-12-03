@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/humayd-ibn-qays-al-makki|humayd ibn qays al makki]]، و[[person/mujahid-ibn-jabr|مجاهد بن جبر]]، و[[person/ubayy-ibn-kab|أبي بن كعب، وعند ابن النديم أن تأليف السور في قراءته كان بالبصرة في قرية الأنصار عند محمد بن عبد الملك الأنصاري وأن مصحفه مائة وست عشرة سورة فيها سورتا الخلع والحفد وأن جميع آي القرآن في قوله ستة آلاف ومائتان وعشر آيات {cite:fihrist-ibn-al-nadim p. 67-68}]]، و[[place/mecca|مكة المكرمة]]. ويُبنى عليه في أبواب [[concept/kaffara|kaffara]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 844. {cite:muwatta-maruf-1997 844} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 844}

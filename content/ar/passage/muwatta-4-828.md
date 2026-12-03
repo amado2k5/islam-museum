@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/abu-hurayra|أبو هريرة]]، و[[person/abd-al-rahman-ibn-hormoz-al-araj|عبد الرحمن بن هرمز الأعرج]]، و[[person/abu-al-zinad|عبد الله بن ذكوان أبو الزناد]]. ويُبنى عليه في أبواب [[concept/wisal|wisal]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 828. {cite:muwatta-maruf-1997 828} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 828}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/abu-bakr|أبو بكر الصديق]]، و[[person/asma-bint-umays|أسماء بنت عميس]]، و[[person/abd-al-rahman-ibn-al-qasim|عبد الرحمن بن القاسم]]. ويُبنى عليه في أبواب [[concept/qat-al-yad|qat al yad]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2418. {cite:muwatta-maruf-1997 2418} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2418}

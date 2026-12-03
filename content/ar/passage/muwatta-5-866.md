@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-05-itikaf|الموطأ، كتاب الاعتكاف]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/aisha|عائشة بنت أبي بكر]]، و[[person/urwa-ibn-al-zubayr|عروة بن الزبير]]، و[[person/amra-bint-abd-al-rahman|amra bint abd al rahman]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]، و[[person/al-tirmidhi-muhammad-ibn-isa|الترمذي محمد بن عيسى]]. ويُبنى عليه في أبواب [[concept/itikaf|itikaf]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 866. {cite:muwatta-maruf-1997 866} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 866}

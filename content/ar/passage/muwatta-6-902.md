@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/yala-ibn-munya|yala ibn munya]]، و[[person/ata-ibn-abi-rabah|عطاء بن أبي رباح]]، و[[person/humayd-ibn-qays-al-makki|humayd ibn qays al makki]]. ويُبنى عليه في أبواب [[practice/ghusl|ghusl]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 902. {cite:muwatta-maruf-1997 902} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 902}

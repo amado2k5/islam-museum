@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/abu-al-nadr-al-sulami|abu al nadr al sulami]]، و[[person/abu-bakr-ibn-hazm|أبو بكر بن حزم]]، و[[person/muhammad-ibn-abi-bakr-ibn-hazm|muhammad ibn abi bakr ibn hazm]]. ويُبنى عليه في أبواب [[concept/ihtisab|ihtisab]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 632. {cite:muwatta-maruf-1997 632} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 632}

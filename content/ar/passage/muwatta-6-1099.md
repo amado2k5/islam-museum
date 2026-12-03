@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/umm-al-fadl-lubaba|أم الفضل لبابة بنت الحارث]]، و[[place/arafat|عرفات]]، و[[person/al-bukhari|محمد بن إسماعيل البخاري]]، و[[person/muslim-ibn-al-hajjaj|مسلم بن الحجاج]]. ويُبنى عليه في أبواب [[practice/sawm-tatawwu|sawm tatawwu]]، و[[practice/hajj|الحج]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1099. {cite:muwatta-maruf-1997 1099} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1099}

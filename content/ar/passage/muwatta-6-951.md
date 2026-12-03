@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/muhammad-ibn-abi-bakr-al-thaqafi|muhammad ibn abi bakr al thaqafi]]، و[[person/anas-ibn-malik|أنس بن مالك]]، و[[place/mina|منى]]، و[[place/arafat|عرفات]]، و[[person/al-bukhari|محمد بن إسماعيل البخاري]]، و[[person/muslim-ibn-al-hajjaj|مسلم بن الحجاج]]. ويُبنى عليه في أبواب [[concept/talbiya|talbiya]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 951. {cite:muwatta-maruf-1997 951} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 951}

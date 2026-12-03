@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abd-rabbihi-ibn-said|abd rabbihi ibn said]]، و[[person/amr-ibn-shuayb|amr ibn shuayb]]، و[[place/hunayn|hunayn]]، و[[place/al-jiranah|al jiranah]]. ويُبنى عليه في أبواب [[concept/ghanima|ghanima]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1319. {cite:muwatta-maruf-1997 1319} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1319}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-05-itikaf|الموطأ، كتاب الاعتكاف]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/said-ibn-al-musayyab|سعيد بن المسيب]]، و[[person/malik-ibn-anas|مالك بن أنس]]. ويُبنى عليه في أبواب [[concept/laylat-al-qadr|ليلة القدر وألف شهر]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 897. {cite:muwatta-maruf-1997 897} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 897}

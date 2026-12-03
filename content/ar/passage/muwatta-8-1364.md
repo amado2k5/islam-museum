@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-08-nudhur|الموطأ، كتاب النذور والأيمان]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/al-qasim-ibn-muhammad|القاسم بن محمد]]، و[[person/abdullah-ibn-abbas|عبد الله بن عباس]]، و[[person/yahya-ibn-said-al-ansari|يحيى بن سعيد بن قيس الأنصاري]]. ويُبنى عليه في أبواب [[concept/kaffara|kaffara]]، و[[concept/nadhr|nadhr]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1364. {cite:muwatta-maruf-1997 1364} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1364}
