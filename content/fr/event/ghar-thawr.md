@@ -2,21 +2,22 @@
 id: event/ghar-thawr
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/ghar-thawr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ghar-thawr.md}
 ---
 
 ## Résumé
-Le Prophète et [[person/abu-bakr|Abou Bakr]] se cachèrent dans la [[place/ghar-thawr|grotte de Thawr]] pendant trois nuits, vendredi, samedi et dimanche, tandis que les Qurayshites fouillaient le pays et offraient une récompense de cent chameaux pour chacun d'eux. {cite:mubarakpuri-raheeq pp.165-166}
+Le Prophète se cacha et [[person/abu-bakr|Abu Bakr]] dans [[place/ghar-thawr|La grotte de Thor]] Trois nuits — vendredi, samedi et dimanche — et les Quraysh fouillèrent la terre et offrirent une récompense de cent chameaux pour chacune {cite:mubarakpuri-raheeq pp.165-166}.
 
-## Dans la grotte
-Abou Bakr insista pour entrer dans la grotte avant le Prophète, afin que si quelque chose à l'intérieur pouvait lui nuire, ce soit à Abou Bakr en premier. Il la vida et en boucha l'entrée avec sa ceinture. Il fut alors piqué au pied et resta immobile, de peur de réveiller le Prophète. {cite:mubarakpuri-raheeq p.164}
+## À l'intérieur des feuilles de laurier
+Abu Bakr insista pour entrer dans la grotte avant le Prophète afin que rien ne se passe ; il balaia la grotte et en couvrit le trou de ses vêtements, puis se mordit le pied et ne bougea pas, craignant de réveiller le Prophète {cite:mubarakpuri-raheeq p.164}.
 
-[[person/abdullah-ibn-abi-bakr|Abdullah ibn Abi Bakr]] passait la nuit avec eux et partait avant l'aube, de sorte qu'au matin il se trouvait parmi les Qurayshites, comme s'il avait dormi parmi eux. Tout ce qu'il entendait concernant les complots ourdis contre eux deux, il le mémorisait et le leur rapportait la nuit. [[person/amir-ibn-fuhayra|Amir ibn Fuhayra]] leur faisait paître un troupeau de vaches laitières, et tous deux passaient la nuit à se nourrir de leur lait. Il faisait ensuite passer son troupeau sur les traces d'Abdullah pour les effacer. {cite:mubarakpuri-raheeq p.165}
+Et il l'était [[person/abdullah-ibn-abi-bakr|Abdullah bin Abi Bakr]] Il passait la nuit avec eux, prenait des mantras, puis passait la nuit chez Quraysh lors des nuits difficiles. Chaque fois qu'il entendait quelque chose pour lequel ils se battaient, il ne le remarquait pas et le leur apportait la nuit ; et il le faisait [[person/amir-ibn-fuhayra|Amer bin Fuhaira]] Il fit paître les moutons sur eux, et dans deux maisons avec ses moutons, et suivit les traces d'Abdallah avec ses brebis pour lui pardonner {cite:mubarakpuri-raheeq p.165}.
 
-## La chasse
-Les Qurayshites frappèrent Ali, le traînèrent jusqu'à la Kaaba et le retinrent pendant une heure. Ils frappèrent également [[person/asma-bint-abi-bakr|Asma]] à la joue, lui faisant perdre sa boucle d'oreille, lorsqu'elle nia savoir où se trouvait son père. Ils offrirent une récompense de cent chameaux à quiconque ramènerait l'un ou l'autre des deux hommes, vivant ou mort. {cite:mubarakpuri-raheeq p.165} Les poursuivants atteignirent l'entrée de la grotte, et Abou Bakr dit : « Ô Messager de Dieu, si l'un d'eux baissait les yeux, il nous verrait. » Le Prophète dit : « Que pensez-vous de deux personnes dont le troisième est Dieu ? » {cite:mubarakpuri-raheeq p.166} {cite:sahih-al-bukhari} Puis, au bout de trois jours, la poursuite s'apaisa et ils se préparèrent à partir. {cite:mubarakpuri-raheeq p.166}
+## Commandes
+Les Quraysh battaient Ali, le traînèrent jusqu'à la Ka'bah, l'emprisonnèrent pendant une heure et le giflèrent [[person/asma-bint-abi-bakr|Noms]] Sur sa joue jusqu'à ce que ses boucles d'oreilles s'envolent lorsqu'il nia connaître la localisation de son père ; et il vit cent chameaux pour quiconque ramenait l'un des deux hommes, vivant ou mort. {cite:mubarakpuri-raheeq p.165}. Les poursuivants atteignirent la porte de la grotte, et Abu Bakr dit : Ô Prophète d'Allah, si seulement l'un d'eux baissait les yeux, il les verrait ; il dit : « Qu'en penses-tu, Abu Bakr, à propos des deux tiers de Dieu ? » {cite:mubarakpuri-raheeq p.166} {cite:sahih-al-bukhari}. Puis l'esprit de la demande s'estompa après trois jours, alors il se prépara à partir {cite:mubarakpuri-raheeq p.166}.
 
 
-## Sur l'Hégire (Le Nectar Scellé pp.164–166)
-Le Prophète et Abou Bakr y restèrent trois nuits après avoir quitté La Mecque dans la nuit du 27 Safar, jusqu'à ce que la poursuite des Qurayshites cesse ([[event/hijra-night-escape|le Prophète quitta sa maison et se cacha dans la grotte]]). {cite:mubarakpuri-raheeq p.164} {cite:mubarakpuri-raheeq p.166}
+
+## Sur la migration (Le nectar scellé, pp. 164–166)
+Le Prophète et Abu Bakr y restèrent trois nuits après avoir quitté La Mecque la nuit du vingt-septième Safar, jusqu'à ce que les exigences des Quraysh s'apaisent ([[event/hijra-night-escape|Le départ du Prophète de sa maison et sa réfugiation dans une grotte]]) {cite:mubarakpuri-raheeq p.164} {cite:mubarakpuri-raheeq p.166}.

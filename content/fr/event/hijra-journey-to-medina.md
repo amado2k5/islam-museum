@@ -2,27 +2,28 @@
 id: event/hijra-journey-to-medina
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/hijra-journey-to-medina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/hijra-journey-to-medina.md}
 ---
-## Vue d'ensemble
-Le [[person/muhammad|Prophète]] et [[person/abu-bakr|Abou Bakr]] quittèrent la [[place/ghar-thawr|grotte de Thawr]] avec leurs guides Abd Allah ibn Uraiqit et Amir ibn Fuhayra, et empruntèrent la route côtière plutôt que la route habituelle, jusqu'à leur arrivée à Quba le lundi 8 Rabi al-Awwal, de la première année de l'Hégire. {cite:mubarakpuri-raheeq p.167} {cite:mubarakpuri-raheeq p.170}
 
-## Sur la route
-Ils passèrent près d' [[person/umm-maabad|Umm Ma'bad]] al-Khuza'iyya, qui les nourrit et traita sa chèvre pour eux. [[person/suraqa-ibn-malik|Suraqa ibn Malik]] les suivit dans l'espoir d'une récompense, et les deux pattes avant de son cheval s'enfoncèrent dans le sol jusqu'aux genoux ; il demanda un sauf-conduit, et le Prophète lui écrivit un document de sécurité sur un morceau de cuir. {cite:mubarakpuri-raheeq p.168} {cite:mubarakpuri-raheeq p.169} Le Prophète rencontra Abu Burayda sur la route, qui se convertit à l'islam avec soixante-dix hommes de son peuple, et le Prophète fit alors de son turban un étendard. {cite:mubarakpuri-raheeq p.170} Al-Zubayr rencontra une caravane de marchands musulmans revenant de Syrie, et le vêtit, ainsi qu'Abu Bakr, de vêtements blancs. {cite:mubarakpuri-raheeq p.170} {cite:sahih-al-bukhari 1/555}
+## Résumé
+Sortie [[person/muhammad|Le Prophète]] و [[person/abu-bakr|Abu Bakr]] Qui est-ce ? [[place/ghar-thawr|La grotte de Thor]] Avec les guides Abdullah ibn Ariqat et Amir ibn Fahira, ils empruntèrent la route côtière depuis la route connue, jusqu'à leur arrivée à Quba le lundi, le huitième jour de Rabi' al-Awwal, la première année de la Hijra. {cite:mubarakpuri-raheeq p.167} {cite:mubarakpuri-raheeq p.170}.
 
-## Quba
-Le Prophète séjourna quatre jours à Quba avec [[person/kulthum-ibn-al-hidm|Kulthum ibn al-Hidm]], y fonda la mosquée et y pria. {cite:mubarakpuri-raheeq p.171} {cite:mubarakpuri-raheeq p.172} Un Juif posté dans la forteresse entendit sa voix et s'écria : « Ô Arabes, voici votre grand-père que vous attendiez ! » Les musulmans se précipitèrent alors sur leurs armes. {cite:mubarakpuri-raheeq p.171}
+## En route
+Il passa devant um Ma'bad al-Khuza'iyah, les nourrit et traita leur miel ([[person/umm-maabad|Temple Mère]]) {cite:mubarakpuri-raheeq p.169}. Et il les poursuit [[person/suraqa-ibn-malik|Suraqa bin Malik]] Avide de ce cadeau, il tendit la main de son cheval sur le sol jusqu'à atteindre ses genoux. Il demanda la sécurité, et le Prophète écrivit une lettre de protection sur l'avion d'Adam {cite:mubarakpuri-raheeq p.168} {cite:mubarakpuri-raheeq p.169}. Le Prophète rencontra Abou Buraidah au cours du voyage, et il embrassa l'islam avec soixante-dix personnes de son peuple, puis porta un turban comme bannière {cite:mubarakpuri-raheeq p.170}. Al-Zubair rencontra un groupe de commerçants musulmans venus du Levant, alors lui et Abu Bakr l'habillèrent en blanc {cite:mubarakpuri-raheeq p.170} {cite:sahih-al-bukhari 1/555}.
 
-## Entrée à Médine
-Un vendredi, le Prophète, accompagné d'Abou Bakr, partit en pèlerinage chez ses oncles maternels, les Banu al-Najjar. La prière du vendredi le rejoignit parmi les Banu Salim ibn Awf, qu'il dirigea, puis il entra à Médine. Les ruelles résonnaient des takbirs et des louanges, et les Compagnons souhaitaient ardemment qu'il loge chez eux. La chamelle marcha jusqu'à s'agenouiller devant la Mosquée du Prophète, et [[person/abu-ayyub-al-ansari|Abou Ayyub al-Ansari]] l'accueillit alors dans sa maison. {cite:mubarakpuri-raheeq p.172} {cite:mubarakpuri-raheeq p.173} {cite:sahih-al-bukhari 1/556}
+## Dôme
+Le Prophète descendit avec un sourire [[person/kulthum-ibn-al-hidm|Kulthum ibn al-Haddam]], et y resta quatre jours, fonda la mosquée Quba et pria là-bas {cite:mubarakpuri-raheeq p.171} {cite:mubarakpuri-raheeq p.172}. Les Juifs entendirent sa voix bruyamment : Ô Arabes, voici votre grand-père qui attend, alors les musulmans se sont soulevés armés. {cite:mubarakpuri-raheeq p.171}.
+
+## Entrer dans la ville
+Vendredi, le Prophète et Abu Bakr montèrent sur ses rênes et envoyèrent son oncle maternel à Banu al-Najjar. Vendredi, il le rencontra à Banu Salim ibn Awf, les rassembla puis entra dans Médine, où les ruelles tremblaient de takbir et de tributs, et l'Ansar espérait qu'il y descendrait. La chameau marcha jusqu'à ce qu'elle soit bénie à l'emplacement de la mosquée du Prophète, puis elle descendrait [[person/abu-ayyub-al-ansari|Abu Ayyub al-Ansari]] Chez lui {cite:mubarakpuri-raheeq p.172} {cite:mubarakpuri-raheeq p.173} {cite:sahih-al-bukhari 1/556}.
 
 ## Famille et fièvre
-Quelques jours plus tard, [[person/sawda-bint-zama|Sawda]], ses filles [[person/fatima|Fatima]] et [[person/umm-kulthum-bint-muhammad|Umm Kulthum]], [[person/usama-ibn-zayd|Usama ibn Zayd]] et [[person/umm-ayman|Umm Ayman]] le rejoignirent, et Abd Allah ibn Abi Bakr partit avec la famille d'Abu Bakr. [[person/zaynab-bint-muhammad|Zaynab]] resta auprès de son époux Abu al-As jusqu'à son émigration après Badr. {cite:mubarakpuri-raheeq p.173} La fièvre frappa Abu Bakr et Bilal. Lorsqu'Abu Bakr fut pris de fièvre, il récita un verset disant que la mort était plus proche de lui que la lanière de sa sandale ; lorsque la fièvre le quitta, Bilal aspira à La Mecque et à ses eaux. {cite:mubarakpuri-raheeq p.173} {cite:sahih-al-bukhari 1/589} Le Prophète pria pour que Dieu leur rende Médine aussi chère que La Mecque, voire plus, et qu'Il guérisse sa fièvre. {cite:mubarakpuri-raheeq p.174}
+Après quelques jours, je l'ai contacté [[person/sawda-bint-zama|Noir]] et sa fille [[person/fatima|Fatima]] و [[person/umm-kulthum-bint-muhammad|um Kulthum]] و [[person/usama-ibn-zayd|Oussama ben Zaid]] و [[person/umm-ayman|Euh Ayman]], et Abdallah ibn Abi Bakr les accompagna avec les enfants d'Abu Bakr, et [[person/zaynab-bint-muhammad|Zainab]] Avec son mari Abu Al-As jusqu'à ce qu'elle migre après Badr {cite:mubarakpuri-raheeq p.173}. La fièvre frappa Abu Bakr et Bilal. Quand la fièvre le frappait, Abu Bakr récitait un verset disant que la mort était plus proche que le piège de ses sandales. Lorsque la fièvre se calma, Bilal aspira à La Mecque et à son eau {cite:mubarakpuri-raheeq p.173} {cite:sahih-al-bukhari 1/589}. Le Prophète pria pour qu'Allah aime Médine pour eux autant qu'ils aimaient La Mecque, voire plus intensément, et qu'Il guérisse la fièvre {cite:mubarakpuri-raheeq p.174}.
 
-## Notes pour les chercheurs
-- Le nombre de jours passés à Quba varie selon les sources ; le livre indique qu’Ibn Ishaq retient quatre jours, chiffre retenu par al-Mansuri, tandis qu’al-Bukhari avance d’autres durées. {cite:mubarakpuri-raheeq p.172}
-- Le livre soutient que les versets récités par les Auxiliaires lors de son entrée à Médine furent prononcés lors de sa première arrivée, et que certains pensent qu'ils furent prononcés à son retour de Tabuk. {cite:mubarakpuri-raheeq p.172}
+## Note aux chercheurs
+- Il existe une divergence d'opinion entre les récits concernant l'ordre des jours à Quba. Le livre mentionne qu'Ibn Ishaq en vit quatre jours, également choisis par Al-Mansuri, et qu'Al-Bukhari possède d'autres chiffres {cite:mubarakpuri-raheeq p.172}.
+- Le livre indique que les vers récités par Ansar à son entrée à Médine se trouvaient à l'entrée de la ville, et certains pensent que ces vers furent récités à son retour de Tabuk {cite:mubarakpuri-raheeq p.172}.
 
 ## Pour les jeunes visiteurs
-Le Prophète quitta La Mecque avec Abou Bakr et ils se cachèrent dans une grotte pendant trois jours, puis parcoururent une longue route détournée. Ils s'arrêtèrent à Quba puis entrèrent à Médine, où ses habitants l'accueillirent avec joie et le takbir, et la ville prit alors le nom de Médine al-Munawwara.
+Le Prophète quitta La Mecque avec Abu Bakr, se cacha dans une grotte pendant trois jours, puis poursuivit le long voyage. Ils restèrent à Quba puis entrèrent en Médine, où le peuple l'accueillit avec joie et takbir, et son nom devint Médine.

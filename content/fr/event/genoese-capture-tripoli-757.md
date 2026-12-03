@@ -2,13 +2,13 @@
 id: event/genoese-capture-tripoli-757
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/genoese-capture-tripoli-757.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/genoese-capture-tripoli-757.md}
 ---
 ## Vue d'ensemble
-Ibn Khaldoun, dans son ouvrage intitulé « Les Leçons » (al-Ibar), rapporte que, dans les années 50 du VIIIe siècle H, Tripoli du Maghreb était une ville frontalière isolée, éloignée de la capitale, et que des marchands venus du sud la visitaient et en prenaient connaissance des points faibles. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun mentionna dans son livre « Al-Darous » (Al-Ibar) que Tripoli, au Maroc, était une ville frontalière isolée loin de la capitale dans les années 1950, et que des commerçants venus des terres du sud la visitaient souvent pour en apprendre davantage sur les faiblesses. {cite:tarikh-ibn-khaldun-ibar}
 
-## L’attaque
-Leur héraut lança alors un appel aux armes, les hommes étant déjà équipés, et la population fut prise de panique. En les apercevant sur les remparts, les habitants ne pensèrent qu’à se sauver. Leur chef, Thabit ibn Umar, s’enfuit vers al-Hilla et rejoignit son frère dans les régions les plus éloignées d’Ifriqiya. {cite:tarikh-ibn-khaldun-ibar}
+## Attaque
+Puis leurs missionnaires appelèrent à la guerre, et les hommes étaient déjà armés, et la population fut terrifiée. Quand ils les virent sur les murs, les gens ne se souciaient que de se sauver eux-mêmes. Leur chef, Thabit ibn Umar, s'enfuit vers Hilla et rejoignit son frère dans le coin le plus éloigné de l'Afrique. {cite:tarikh-ibn-khaldun-ibar}
 
-Les chrétiens prirent possession de la ville jusqu’à ce que les musulmans la reconquèrent. La date, estimée à environ 757 H, est basée sur le récit d’Ibn Khaldoun, et cette estimation doit être confirmée. Une deuxième source est nécessaire. {cite:tarikh-ibn-khaldun-ibar}
+Les chrétiens conservèrent la ville jusqu'à sa reconquête par les musulmans. La date est approximativement (vers 757 H) selon les archives d'Ibn Khaldun, et la conversion à la religion est conclue. Une seconde source est nécessaire. {cite:tarikh-ibn-khaldun-ibar}

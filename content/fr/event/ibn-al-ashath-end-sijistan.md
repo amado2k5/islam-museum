@@ -2,14 +2,14 @@
 id: event/ibn-al-ashath-end-sijistan
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/ibn-al-ashath-end-sijistan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ibn-al-ashath-end-sijistan.md}
 ---
 ## Vue d'ensemble
-[[person/abd-al-rahman-ibn-muhammad-ibn-al-ashath|Abd al-Rahman ibn Muhammad ibn al-Ash'ath]] rompit l'allégeance d'Abd al-Malik ibn Marwan et d'al-Hajjaj, se rendit au [[place/sijistan|Sistan]], et son histoire prit fin là, selon al-Baladhuri. {cite:futuh-buldan-maarif-1407}
+[[person/abd-al-rahman-ibn-muhammad-ibn-al-ashath|Abd al-Rahman bin Muhammad bin al-As'ath]] séparé de la loyauté d'Abd al-Malik ibn Marwan et d'al-Hajjaj, se rendit ensuite à [[place/sijistan|Sistan]], et la relation s'est terminée là, selon Beldouri. {cite:futuh-buldan-maarif-1407}
 
-## Le compte
-Ibn al-Ash'ath conclut une trêve avec [[person/rutbil|Rutbil]] et se rendit auprès de lui. Rutbil le livra alors, craignant les représailles d'al-Hajjaj, qui lui avait adressé des menaces par écrit. Ibn al-Ash'ath se jeta du haut d'une montagne, ou, selon la version, d'un toit. Ceux qui le gardaient, enchaînés à lui, périrent dans la chute et il mourut. Sa tête fut apportée à al-Hajjaj. {cite:futuh-buldan-maarif-1407}
+## Le récit
+Ibn al-Shaath a conclu un cessez-le-feu avec [[person/rutbil|Rotbel]] Ils s'approchèrent de lui. Puis Ratbil le livra, par peur d'Al-Hajjaj, qui lui avait écrit une lettre le menaçant à ce sujet. Ibn al-Ashath fut jeté de la montagne, ou dit du toit, et ses gardes tombèrent après s'être attachés à lui et moururent. Il apporta sa tête à Al-Hajjaj. {cite:futuh-buldan-maarif-1407}
 
-## La paix
-Al-Hajjaj a fait la paix avec Rutbil à la condition de ne pas le piller pendant sept ans, ou neuf selon certaines sources, après quoi il verserait chaque année neuf cent mille dirhams en marchandises. {cite:futuh-buldan-maarif-1407}
+## Paix
+Al-Hajjaj fit la paix avec Ratbil à condition qu'il ne l'attaque pas pendant sept ans, ou idéalement neuf ans, puis paie neuf cent mille dirhams par an sous forme de biens. {cite:futuh-buldan-maarif-1407}

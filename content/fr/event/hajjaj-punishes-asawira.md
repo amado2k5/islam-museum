@@ -2,13 +2,13 @@
 id: event/hajjaj-punishes-asawira
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/hajjaj-punishes-asawira.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/hajjaj-punishes-asawira.md}
 ---
 ## Vue d'ensemble
-La source indique que les Asawira (cavalerie persane au service des musulmans) n’ont pas combattu aux côtés des musulmans lors de la bataille du Chameau ou à Siffin, ni lors d’aucune de leurs autres batailles jusqu’au jour de Mas’ud. Ils ont cependant participé aux combats qui ont suivi, à al-Rabadha, et ont pris part à l’affaire impliquant Ibn al-Ash’ath avec [[person/al-hajjaj-ibn-yusuf|al-Hajjaj]]. {cite:futuh-buldan-maarif-1407}
+Les sources mentionnent qu''Asiwirah (le chevalier persan servant les musulmans) ne combattit pas aux côtés des musulmans lors de la bataille de Camel ou de Siffin, ni dans leurs batailles jusqu'au jour de Mas'ud. Ils combattirent ensuite à Rabada et participèrent à la lutte d'Ibn al-As'ath contre [[person/al-hajjaj-ibn-yusuf|Pèlerins]]. {cite:futuh-buldan-maarif-1407}
 
-## La punition
-Al-Hajjaj fit démolir les maisons des [[group/asawira|Asawira]], réduisit leurs allocations et en expulsa certains. Il leur aurait dit, selon la source : « Votre accord stipulait que vous ne vous soutiendriez pas mutuellement contre nous. » Cet événement se déroula à [[place/basra|Basra]]. {cite:futuh-buldan-maarif-1407}
+## Punition
+Démolition de la Maison des Pèlerins [[group/asawira|Essaouira]], en réduisant leurs salaires et en licenciant certains d'entre eux. Il leur a dit, selon des sources : « C'était votre accord de ne pas vous aider mutuellement contre nous. » Cela s'est produit en [[place/basra|Bassorah]]. {cite:futuh-buldan-maarif-1407}
 
-Ce qui n’est pas traité ici : la date de l’événement n’est pas précisément établie ; une source supplémentaire serait nécessaire.
+Sauf discussion ici : les dates d'événement ne sont pas fixes ; des sources supplémentaires sont nécessaires.

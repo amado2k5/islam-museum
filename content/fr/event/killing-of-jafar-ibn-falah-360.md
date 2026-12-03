@@ -2,14 +2,14 @@
 id: event/killing-of-jafar-ibn-falah-360
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/killing-of-jafar-ibn-falah-360.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/killing-of-jafar-ibn-falah-360.md}
 ---
 ## Résumé
-En 360 H, Ja’far ibn Falah al-Kutami, le gouverneur ubaydide de Syrie, fut tué par al-Hasan ibn Ahmad al-Qarmati, connu sous le nom d’al-A’sam {cite:shadharat-dhahab p. 29}.
+En 360 H, Ja'far ibn Falah al-Qatami, gouverneur d'Ubaydi en Syrie, fut tué par al-Hasan ibn Ahmad al-Qarmati, connu sous le nom d'al-Asam {cite:shadharat-dhahab p. 29}.
 
-## La bataille au bord de la rivière Yazid
-Ja’far établit son camp sur la colline surplombant la rivière Yazid, aux environs de Damas. Al-A’sam vint à sa rencontre. Ja’far sortit à sa rencontre alors qu’il était malade, et les Qarmates le capturèrent et le tuèrent, ainsi que de nombreux de ses compagnons. Cet événement se produisit un jeudi, le 6 du mois de Dhu al-Qa’da {cite:shadharat-dhahab p. 29}.
+## La bataille de la rivière Yazid
+Ja'far campa sur une colline au-dessus du fleuve Yazide près de Damas. 'Asim se porta contre lui. Ja'far partit le rencontrer lorsqu'il était malade, capturé par Qarmati, le tua, et nombre de ses compagnons moururent. Cela se produisit le jeudi 6 Dhu al-Qi'dah. {cite:shadharat-dhahab p. 29}.
 
-## Le premier gouverneur fatimide
-Ja’far fut le premier gouverneur que les Ubaydides nommèrent à la tête de Damas. Il prit Ramla en Dhu al-Hijja 358 H, puis Damas en Muharram 359 H, après avoir combattu ses habitants {cite:shadharat-dhahab p. 29}.
+## Les premiers souverains fatimides
+Ja'far fut le premier gouverneur nommé par Ubaydi au-dessus de Damas. Il captura Al-Raml à Dhu al-Hijjah en 358 H, puis Damas à Muharram en 359 H, après avoir combattu contre son peuple {cite:shadharat-dhahab p. 29}.

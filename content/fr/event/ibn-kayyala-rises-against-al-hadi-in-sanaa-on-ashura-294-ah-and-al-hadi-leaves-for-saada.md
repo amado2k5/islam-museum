@@ -2,12 +2,12 @@
 id: event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada.md}
 ---
 
 ## Vue d'ensemble
-Le jour d’Ashura, 294 H, Ibn Kayyala se mobilise contre al-Hadi à Sanaa. Al-Hadi ne l’affronte pas et quitte la ville pour Sa’da, et Ibn Kayyala reste à Sanaa.
+Le jour de l'Achura 294 H, Ibn Kayali se rassembla contre al-Hadi à Sana'a. al-Hadi ne s'opposa pas à lui et quitta Médine pour Sa'dah, tandis qu'Ibn Kayyali resta à Sana'a.
 
-## Détail
-Le livre situe Asad ibn Abi Ya’fur loin, dans la région de Hamdan, où il séjourne à Warwar, au moment où, le jour d’Ashura, 294 H, Ibn Kayyala se mobilise contre al-Hadi à Sanaa. Al-Hadi ne l’affronte pas ; il quitte la ville pour Sa’da et Ibn Kayyala y reste. L’année est 294 H, comme l’indique la page. Les dates utilisées dans le livre sont des dates de l’Hégire.
+## Détails
+Ce livre situe Asad ibn Abi Ya'four loin dans la région de Hamdan, où il survécut à la guerre, le jour d'Achura 294 H, la mobilisation d'Ibn Kayyali contre al-Hadi à Sana'a. Al-Hadi ne le combattit pas ; il quitta Médine pour Sa'da, et Ibn al-Kayyali y resta. L'année utilisée est 294 H, comme indiqué à la page. Les dates utilisées dans ce livre sont des dates hijries.

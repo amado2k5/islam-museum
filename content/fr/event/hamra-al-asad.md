@@ -2,22 +2,30 @@
 id: event/hamra-al-asad
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/hamra-al-asad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/hamra-al-asad.md}
 ---
-## Vue d'ensemble
-Le dimanche matin du 8 Shawwal de l'an 3 de l'Hégire, le [[person/muhammad|Prophète]] appela le peuple à suivre les Quraysh après [[event/battle-of-uhud|Uhud]], et il dit : « Nul ne sort avec nous sauf ceux qui ont participé au combat. » {cite:mubarakpuri-raheeq p.284}
+## Résumé
+Le dimanche matin, huitième jour de Shawwal, dans la 3e année de l'AH, il fut nommé [[person/muhammad|Le Prophète]] Ceux qui suivirent les Quraysh après [[event/battle-of-uhud|Dimanche]]. Il a dit : Seuls ceux qui ont assisté à la bataille viendront avec nous. {cite:mubarakpuri-raheeq p.284}
 
-## La marche
-Malgré leurs blessures, les musulmans ripostèrent. Ils atteignirent [[place/hamra-al-asad|Hamra al-Asad]], à huit milles de [[place/medina|Médine]], et y établirent leur campement. {cite:mubarakpuri-raheeq p.284}
+## Sortie
+Les musulmans répondent aux blessures qu'ils souffrent. Ils atteignent [[place/hamra-al-asad|Lion Red]] À huit miles de [[place/medina|Ville]] Ils campèrent donc. {cite:mubarakpuri-raheeq p.284}
 
-## La guerre psychologique
-Le Prophète envoya Ma'bad ibn Abi Ma'bad al-Khuza'i auprès d' [[person/abu-sufyan-ibn-harb|Abu Sufyan]]. Il lui rapporta que Muhammad était sorti avec une armée d'une puissance sans pareille, animée d'une fureur incontrôlable. La détermination de l'armée mecquoise s'effondra et elle poursuivit sa retraite vers La Mecque. Abu Sufyan dépêcha un groupe de cavaliers d'Abd al-Qays pour porter une menace aux musulmans, mais cela ne fit que renforcer leur foi. {cite:mubarakpuri-raheeq p.284}
+## Guerre psychologique
+Nabi Ma'bad ibn Abi Ma'bad Al-Khuza'i diutus ke [[person/abu-sufyan-ibn-harb|Abu Sufyan]]. On lui dit que Muhammad était parti avec un groupe différent de lui qui les avait incendiés. La détermination des forces mecquoises s'effondra et elles continuèrent à se replier vers La Mecque. Abou Sufyan envoya la cavalerie d'Abd al-Qays pour informer les musulmans de la menace, mais cela ne fit que renforcer leur foi. {cite:mubarakpuri-raheeq p.284}
 
-## Le retour
-Le Prophète resta trois jours puis revint le mercredi. Il avait fait mettre à mort [[person/abu-azza-al-jumahi|Abou Azza al-Jumahi]], qui avait rompu son pacte. {cite:mubarakpuri-raheeq p.286}
+## Retour
+Le Prophète resta trois jours et revint mercredi. Il fut exécuté [[person/abu-azza-al-jumahi|Abu Azza Al-Jumahi]] Celui qui a rompu sa promesse. {cite:mubarakpuri-raheeq p.286}
 
-Le Sahih rapporte que le verset concernant ceux qui ont répondu à l'appel a été révélé à propos de soixante-dix hommes partis à la poursuite des polythéistes, parmi lesquels Abou Bakr et al-Zubayr. {cite:sahih-al-bukhari}
+Dans ce livre authentique, le verset sur ceux qui ont répondu est révélé celui de ceux qui ont élevé soixante-dix personnes en suivant les polythéistes, dont Abu Bakr et Al-Zubayr. {cite:sahih-al-bukhari}
 
-## Dans l'émission "Ish al-Lahza" de Mustafa Hosny
-«[[work/ich-allahda|Ish al-Lahza]]», [[person/mustafa-hosny|Mustafa Hosny]] relate l'expédition de Hamra' al-Asad, à un moment de doute : après la défaite d'Uhud et la mort de soixante-dix de ses Compagnons, le Prophète appela ses Compagnons, morts ou blessés, à partir à la poursuite de l'armée qui les avait vaincus. {cite:assabile-mustafa-hosny ich-allahda/ep12 00:25:30} {cite:assabile-mustafa-hosny ich-allahda/ep12 00:26:00} Il cite [[person/kaab-ibn-malik|Ka'b ibn Malik]] se relevant avec plus de dix blessures, et un Compagnon dont le nom est transcrit « أسد بن حضير » se relevant avec neuf blessures, appuyé sur deux hommes. {cite:assabile-mustafa-hosny ich-allahda/ep12 00:26:00} Il qualifie cette expédition de « totalement insignifiante », rapporte que lorsque les polythéistes virent l'armée vaincue les suivre, ils se retirèrent, et que le Prophète entendait par là restaurer la confiance de ses Compagnons afin que la défaite de la veille ne les brise pas. {cite:assabile-mustafa-hosny ich-allahda/ep12 00:26:30} Son récit de la sortie des musulmans malgré leurs blessures concorde avec celui d'« al-Raheeq al-Makhtum ». {cite:mubarakpuri-raheeq p.284}
+## Par Merah Singa (Al-Salabi)
+Ce livre considère la bataille de Hamra al-Asad comme une continuation d'Uhud ; Les musulmans revinrent le samedi soir, le quinzième jour de Syayaw, puis le muezzin du Prophète le matin appela à préparer la poursuite, et seuls eux virent quelqu'un sortir. Les gens partirent blessés et épuisés, avec le Prophète en première ligne, portant [[person/ali-ibn-abi-talib|Ali]] Le général de division Ohd lui-même {cite:sallabi-ali-vol1 p.95}. Le Prophète n'autorisa pas Abdallah ibn Ubayy à l'accompagner {cite:sallabi-ali-vol1 p.95}.
+
+Le livre mentionne que le Prophète avait l'intention de mener une guerre psychologique en partant : il resta avec ses troupes pendant trois jours et ordonna que le feu soit allumé jusqu'à ce que ceux qui le virent pensent que l'armée était grande et que les Quraysh ne pouvaient pas la soutenir, alors ils se retirèrent {cite:sallabi-ali-vol1 p.96}. Ce livre cite Ibn Sa'd qui disait que les musulmans allument cinq cents feux ces nuits-là {cite:sallabi-ali-vol1 p.96}.
+
+## Note aux chercheurs
+- Le nombre d'incendies rapportés par Ibn Sa'd, tel que mentionné par Al-Sallabi (Al-Tabaqat, 2/49), n'a pas été vérifié dans la source ici.
+
+## Programme de Di Mostafa Hosni « Live the Moment »
+Il est jaloux [[person/mustafa-hosny|Mostafa Hosni]] La Bataille du Lion Rouge dans le douzième épisode de l'émission [[work/ich-allahda|« Donne vie au moment »]], concernant un moment de faible confiance, il dit qu'après la défaite d'Uhud et la mort de soixante-dix de ses partisans, le Prophète appela ses compagnons à venir derrière les forces qui les avaient vaincus, qui furent finalement tuées ou blessées. {cite:assabile-mustafa-hosny ich-allahda/ep12 00:25:30} {cite:assabile-mustafa-hosny ich-allahda/ep12 00:26:00} Il a cité [[person/kaab-ibn-malik|B bin Malik]] Il a subi plusieurs blessures, et un compagnon nommé Al-Tafrigh nommé « Asad ibn Hudayr » a déclaré qu'il en avait subi neuf blessures alors qu'il s'appuyait sur deux jambes. {cite:assabile-mustafa-hosny ich-allahda/ep12 00:26:00} Il a dit que c'était une « bataille sans aucun moyen », et lorsque les polythéistes virent les troupes les suivre après sa défaite, elles se sont repliées en reculant. Le Prophète avait l'intention de restaurer la confiance de ses compagnons afin que la défaite d'hier ne les détruise pas. {cite:assabile-mustafa-hosny ich-allahda/ep12 00:26:30} Ce qu'il raconte sur les musulmans qui ressortent avec leurs blessures est cohérent avec ce qu'il contient dans le « nectar scellé ». {cite:mubarakpuri-raheeq p.284}

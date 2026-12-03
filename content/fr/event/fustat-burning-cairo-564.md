@@ -2,13 +2,13 @@
 id: event/fustat-burning-cairo-564
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/fustat-burning-cairo-564.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/fustat-burning-cairo-564.md}
 ---
 ## Vue d'ensemble
-Al-Suyuti, dans son ouvrage intitulé « Histoire des califes », rapporte que les Francs se dirigèrent vers l’Égypte en 564 H avec une importante armée, prirent Bilbays et assiégèrent Le Caire. Son gouverneur fit incendier [[place/al-fustat|Foustat]] par crainte qu’ils ne l’attaquent. {cite:tarikh-khulafa-minhaj-1434 p.680}
+Al-Suyuti rapporte dans « L'Histoire du califat » que les Francs arrivèrent en Égypte en 564 H avec une grande armée, prirent Balbay et assiégèrent Le Caire. Son gouverneur fut incendié [[place/al-fustat|fossa]] Peur d'eux. {cite:tarikh-khulafa-minhaj-1434 p.680}
 
-## Le vizirat
-Le secrétaire du souverain d’Égypte fit appel au sultan Nour ad-Din pour obtenir de l’aide, et [[person/asad-al-din-shirkuh|Asad ad-Din Shirkuh]] arriva avec ses armées. Les Francs quittèrent Le Caire à la nouvelle de son arrivée. [[person/al-adid-fatimid|Al-Adid]] le nomma vizir, mais il décéda soixante-cinq jours plus tard. {cite:tarikh-khulafa-minhaj-1434 p.680}
+## Ministre
+Secrétaire de Sayyid M. Sultan Nur al-Din, et [[person/asad-al-din-shirkuh|Asad al-Din Shirkoh]] Il vint avec ses troupes et quitta Le Caire lorsque les Francs apprirent son arrivée. [[person/al-adid-fatimid|Beaucoup]] Il l'ordonna prêtre et mourut soixante-cinq jours plus tard. {cite:tarikh-khulafa-minhaj-1434 p.680}
 
-Par la suite, Al-Adid nomma à sa place son neveu [[person/salah-al-din-yusuf-ibn-ayyub|Salah ad-Din Youssouf ibn Ayyoub]], et lui conféra le titre d’« al-Malik an-Nasir ». Al-Suyuti décrit son exercice du pouvoir comme étant complet à tous égards. {cite:tarikh-khulafa-minhaj-1434 p.680}
+Al-Aqid nomma alors son neveu pour le remplacer [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din Yusuf ibn Ayyub]], et lui donna le titre de « Roi d'Al-Nasir ». Al-Suyuti décrivit le sultanat comme complet à tous égards. {cite:tarikh-khulafa-minhaj-1434 p.680}

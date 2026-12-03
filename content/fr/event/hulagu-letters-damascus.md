@@ -2,16 +2,16 @@
 id: event/hulagu-letters-damascus
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/hulagu-letters-damascus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/hulagu-letters-damascus.md}
 ---
 ## Vue d'ensemble
-[[person/hulagu|Houlagou]] envoya des lettres menaçant [[person/al-nasir-yusuf|al-Nasir]], souverain de Damas, vers 656 H, selon ce que rapporte al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
+[[person/hulagu|Hulagu]] Envoyer des messages de menace [[person/al-nasir-yusuf|Al-Nasser]], Sayyid de Damas, vers l'an 656 H, comme mentionné par Al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
 
-## La première lettre
-Hulagu lui dit que lorsque son armée partit pour l’Irak, des troupes s’opposèrent à lui et qu’il les vainquit, et que le seigneur de cette ville vint se soumettre à lui, puis l’a trahi et mérita ainsi la mort. Il invite al-Nasir à lui répondre et affirme que les forteresses de Syrie ne l’arrêteront pas. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
+## Premier message
+Hulagu lui expliqua que lorsqu'il partit pour l'Irak, leurs soldats se retournèrent contre lui et les tuèrent, et que le souverain de la ville alla le servir, puis mentit et mérita de mourir. Il appela Al-Nasir pour qu'il réponde, disant que les forteresses syriennes ne l'arrêteraient pas. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
 
-## Les deuxième et troisième lettres
-Dans le second, il évoque la conquête de Bagdad et la fin de son règne, et promet la sécurité à quiconque répondra à son appel. Dans le troisième, il décrit les terres et les peuples qu’il a détruits, et annonce qu’ils se dirigent vers la Syrie, et que les destinataires peuvent fuir, mais qu’ils seront poursuivis. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
+## Deuxième et troisième lettres
+Dans la seconde, il mentionne la conquête de Bagdad et la fin de son règne, promettant un passage sûr à ceux qui répondront à son appel. Dans la troisième, il décrit la terre et les peuples qu'il a détruits, annonçant qu'ils viendront en Syrie, et que ceux qui lui sont envoyés pourront fuir et seront poursuivis. {cite:tarikh-khulafa-minhaj-1434 p. 718-719}
 
-Voici les propos de Hulagu tels que les rapporte al-Suyuti, et non l’interprétation du musée.
+Ce sont les paroles de Hulago racontées par Al-Ciuti, et non l'évaluation du musée.

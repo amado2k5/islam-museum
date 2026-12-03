@@ -2,14 +2,14 @@
 id: event/killing-of-abu-firas-361
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/killing-of-abu-firas-361.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/killing-of-abu-firas-361.md}
 ---
 ## Vue d'ensemble
-En rabia’ al-akhir 361 H, [[person/abu-firas-al-hamdani|Abu Firas al-Hamdani]] fut tué à Badi, un village situé à la limite du désert près de Homs, selon Ibn al-Athir. {cite:kamil-ibn-al-athir p.433}
+Dans la Rage of Kindness, 361 H, [[person/abu-firas-al-hamdani|Abu Firas Al-Hamdani]] Il fut tué à Badi, un village situé à la lisière du désert près de Homs, selon Ibn al-Athir. {cite:kamil-ibn-al-athir p.433}
 
-## Cause
-Une dispute éclata entre lui et son neveu, Abu al-Ma’ali ibn Sayf al-Dawla, et Abu al-Ma’ali rassembla des Bédouins de la tribu des Banu Kilab. Qarghuwayh le rattrapa, et les compagnons d’Abu Firas se rendirent et se mêlèrent à l’ennemi. {cite:kamil-ibn-al-athir p.433}
+## Causes
+Un différend éclata entre lui et son neveu Abu al-Ma'ali ibn Saif al-Dawla, et Abu al-Ma'ali rassembla les Bédouins de la tribu Banu Kalb. Qaraghawa le suivit, mais Abu Firas se rendit et rejoignit l'ennemi. {cite:kamil-ibn-al-athir p.433}
 
-## Le meurtre
-Qarghuwayh ordonna à l’un de ses esclaves de le tuer. Il emporta sa tête, et son corps resta là jusqu’à ce que des Bédouins l’enterrent. {cite:kamil-ibn-al-athir p.433}
+## Crimes
+Qarghawayh ordonna à l'un de ses esclaves de le tuer. Il lui prit la tête, et son corps y resta jusqu'à ce que les Bédouins l'enterrent. {cite:kamil-ibn-al-athir p.433}

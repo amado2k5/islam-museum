@@ -2,13 +2,13 @@
 id: event/killing-of-ibn-aisha
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/killing-of-ibn-aisha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/killing-of-ibn-aisha.md}
 ---
 ## Vue d'ensemble
-En 210 H, le calife al-Ma’mun captura Ibn Aisha et ses compagnons, puis Ibn Aisha fut tué et crucifié. {cite:tabari-tarikh-abu-al-fadl j.8 p.602} {cite:tabari-tarikh-abu-al-fadl j.8 p.603}
+En 210 H, le calife al-Ma'mun captura Ibn Aïcha et ses partisans, puis tua Ibn Aïcha et le crucifia. {cite:tabari-tarikh-abu-al-fadl j.8 p.602} {cite:tabari-tarikh-abu-al-fadl j.8 p.603}
 
-## Le récit d’al-Mas’udi
-Selon al-Mas’udi, al-Ma’mun se rendit au prison la nuit jusqu’à ce qu’Ibn Aisha soit tué, et il fut le premier Abbasside à être crucifié dans l’Islam. Muhammad ibn Ibrahim al-Ifriqi fut tué avec lui. Il cite un verset que al-Ma’mun aurait récité lorsqu’il l’a tué. {cite:muruj-al-dhahab p.428}
+## Romans Al-Mas'udi
+Selon al-Mas'adi, al-Ma'mun fut emprisonné la nuit jusqu'à ce qu'Ibn Aïcha soit tué, et il fut le premier Abbasside à être crucifié en islam. Muhammad ibn Ibrahim al-Ifriqi fut tué avec lui. Il cita un verset qu'al-Ma'mun récita lorsqu'il le tua. {cite:muruj-al-dhahab p.428}
 
-Ce qui n’est pas traité ici : les raisons de son arrestation et les détails des accusations portées contre lui. Cela nécessite une source supplémentaire.
+Ce qui n'est pas abordé ici : la raison de son arrestation et les détails des chefs d'accusation portés contre lui. Cela nécessite des sources supplémentaires.

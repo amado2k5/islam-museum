@@ -2,12 +2,12 @@
 id: event/isa-ibn-ahmad-ibn-al-dahhak-dies-on-sunday-4-shaban-327-ah
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/isa-ibn-ahmad-ibn-al-dahhak-dies-on-sunday-4-shaban-327-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/isa-ibn-ahmad-ibn-al-dahhak-dies-on-sunday-4-shaban-327-ah.md}
 ---
 
 ## Vue d'ensemble
-Isa ibn Ahmad ibn al-Dahhak décède à Rayda, le dimanche 4 Sha’ban 327 H. Son père l’y avait établi comme son représentant, et il y est enterré. Le père quitte Saada le samedi 10 du mois, lorsque la nouvelle lui parvient.
+Isa ibn Ahmad ibn al-Dahak mourut à Al-Raydah le dimanche 4 Sha'ban 327 H. Son père le nomma son représentant là-bas, et il y fut enterré. Son père quitta Sa'dah le samedi 10 de ce mois-là, lorsque la nouvelle lui parvint.
 
-## Détail
-Le livre indique qu’Isa ibn Ahmad ibn al-Dahhak est tombé malade à Rayda, où son père l’avait établi comme son représentant. Il y décède le dimanche 4 Sha’ban de la même année et y est enterré. La nouvelle parvient à son père, qui quitte Saada le samedi 10 de ce mois. Le nom du lieu est imprimé « bi-Rayda » (le texte numérisé indique la ville de Rayda, que le livre orthographie Rayda ailleurs dans la page) ; le père se trouvait à Saada et l’a quittée après avoir reçu la nouvelle.
+## Détails
+Le livre mentionne qu'Isa ibn Ahmad ibn al-Dahhak tomba malade à Raydah, et son père le nomma ainsi son successeur. Il mourut le dimanche 4 Sha'ban de la même année, et y fut enterré. La nouvelle parvint à son père, qui quitta Sa'dah le samedi 10 de ce mois. Le nom du lieu était imprimé « Bi-Raidah » (le texte de l'étude est écrit « Madinat Raydah », écrit « Raydah » ailleurs sur la page) ; son père était à Sa'dah et quitta le lieu après avoir entendu la nouvelle.

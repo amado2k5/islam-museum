@@ -2,13 +2,13 @@
 id: event/kabul-islam-mamun
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/kabul-islam-mamun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/kabul-islam-mamun.md}
 ---
 ## Vue d'ensemble
-Al-Baladhuri rapporte que Kabul fut conquise et que son roi fit profession d’islam et se soumit à l’autorité pendant le règne d’al-Ma’mun, alors qu’il se trouvait au Khorasan. {cite:futuh-buldan-maarif-1407}
+Al-Balduri raconte que Kaboul fut conquise et que son roi fit preuve d'islam et d'obéissance durant le temps d'al-Ma'mun au Khorasan. {cite:futuh-buldan-maarif-1407}
 
 ## Le récit
-Les gouverneurs d’al-Mahdi et d’al-Rashid avaient déjà perçu un tribut de Ratbil de Sistan, en fonction de sa puissance et de sa faiblesse. Lorsque al-Ma’mun se trouvait au Khorasan, le tribut lui fut versé, doublé, et Kabul fut conquise. Son gouverneur y entra et le service postal y fut établi, et il lui fit parvenir de nouvelles baies de myrobalan. La situation s’est ensuite stabilisée pour un certain temps. {cite:futuh-buldan-maarif-1407}
+Les souverains d'al-Mahdi et d'al-Rashid collectaient le tribut auprès de Ratbil al-Sistan en fonction de leurs forces et faiblesses. Lorsque al-Ma'mun fut au Khorasan, son tribut fut doublé et Kaboul fut conquise. Son gouverneur entra et atteignit cette position, envoyant un nouveau Merubain à son encontre. La situation fut alors temporairement réformée. {cite:futuh-buldan-maarif-1407}
 
-Localisation : [[place/kabul|Kabul]]. La date n’est pas précisée : une source supplémentaire est nécessaire.
+Localisation : [[place/kabul|Kaboul]]. Aucune date mentionnée : sources supplémentaires nécessaires.

@@ -2,14 +2,14 @@
 id: event/isfahan-caliphal-591
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/isfahan-caliphal-591.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/isfahan-caliphal-591.md}
 ---
 ## Vue d'ensemble
-En 591 H, l’armée du calife al-Nasir li-Din Allah entra à Ispahan, après que le chef des Chafi’ites de la ville eut proposé de rendre la ville. {cite:kamil-ibn-al-athir p.238}
+En 591 H, les forces du calife al-Nasir Li al-Din entrèrent à Ispahan après que le chef shafi'i de la ville eut proposé de capituler la ville. {cite:kamil-ibn-al-athir p.238}
 
 ## Le récit
-Le calife équipa une armée sous le commandement de Sayf al-Din Toghril pour Ispahan. Elle comprenait des troupes du Khwarazm-chah et de son fils, mais leur présence déplaisait à la population. [[person/sadr-al-din-al-khujandi|Sadr al-Din al-Khujandi]], chef des Chafi’ites, écrivit à la cour de Bagdad pour proposer la reddition de la ville. {cite:kamil-ibn-al-athir p.238}
+Le calife prépara une armée dirigée par Sayf al-Din Tughril pour Ispahan. Il y avait une force de Khwarezm Shah accompagnée de son fils, et le peuple était mécontent. [[person/sadr-al-din-al-khujandi|Sadr al-Din al-Khujandi]], le chef de Shafi'i a écrit une lettre à la cour de Bagdad annonçant la reddition de Médine. {cite:kamil-ibn-al-athir p.238}
 
-## L’entrée
-L’armée de la cour arriva aux abords de la ville, et les Khwarazmiens se retirèrent vers le Khorasan ; certains éléments de leur arrière-garde furent capturés. L’armée du calife entra et prit le contrôle d’Ispahan. {cite:kamil-ibn-al-athir p.239}
+## Entrée
+Les forces du palais atteignirent la périphérie de la ville, et Khwarazmian mit la route vers le Khorasan ; certains de leurs partisans et prisonniers furent capturés. Les forces du calife entrèrent à Ispahan et le prirent. {cite:kamil-ibn-al-athir p.239}

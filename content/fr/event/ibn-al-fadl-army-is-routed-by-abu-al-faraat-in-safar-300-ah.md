@@ -2,12 +2,12 @@
 id: event/ibn-al-fadl-army-is-routed-by-abu-al-faraat-in-safar-300-ah
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ibn-al-fadl-army-is-routed-by-abu-al-faraat-in-safar-300-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ibn-al-fadl-army-is-routed-by-abu-al-faraat-in-safar-300-ah.md}
 ---
 
 ## Vue d'ensemble
-Ali ibn al-Fadl envoie son armée contre Abu al-Faraat. Le texte indique que Dieu a donné la victoire à Abu al-Faraat contre eux, et que de nombreux soldats de l’armée ont été tués à Safar 300 H.
+Ali ibn al-Fadl envoya ses troupes contre Abu al-Fara'at. Le livre affirme que Dieu donna la victoire à Abu al-Fara'at sur eux et tua de nombreux soldats à Safar en l'an 300 H.
 
-## Détail
-Le texte indique qu’Ibn al-Fadl envoya son armée contre Abu al-Faraat, qui les affronta, les mit en déroute et obtint la victoire grâce à Dieu ; de nombreux soldats de l’armée furent tués à Safar 300 H. Une note de l’éditeur précise que le texte original et l’autre copie utilisaient le verbe au pluriel, ce que l’éditeur considère comme une erreur et corrige au singulier. Ceci achève la phrase commencée en bas de la page 400.
+## Détails
+Le livre mentionne qu'Ibn al-Fadl envoya ses troupes contre Abu al-Furat, qui les combattit, les vainquit et leur donna la victoire ; de nombreux militaires moururent en Safar 300 H. Les notes de l'éditeur indiquent que tant l'original que les autres versions lisent le verbe au pluriel, ce que l'éditeur considéra comme une seule erreur. Cela complète la phrase qui commence en bas de la page 400.

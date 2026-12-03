@@ -2,12 +2,12 @@
 id: event/ibrahim-ibn-khalaf-is-killed-at-tuhrani-after-setting-out-for-mount-bayt-dhakhar-in-292-ah
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ibrahim-ibn-khalaf-is-killed-at-tuhrani-after-setting-out-for-mount-bayt-dhakhar-in-292-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ibrahim-ibn-khalaf-is-killed-at-tuhrani-after-setting-out-for-mount-bayt-dhakhar-in-292-ah.md}
 ---
 
 ## Vue d'ensemble
-Ibrahim ibn Khalaf part d’al-Kudra’ en Muharram 292 H pour la montagne Bayt Dhakhar. Les serviteurs d’Adnan, le seigneur du lieu, le tuent à Tuhrani et sa tête est envoyée à ses mawali.
+Ibrahim ibn Khalaf quitta Al-Qadir à Muharram en 292 H en direction de Jabal Bayt Dhakhar. Il fut tué par les serviteurs d'Adnan, un propriétaire terrien à Téhéran, et sa tête fut envoyée au mawali.
 
-## Détail
-Ibrahim ibn Khalaf part au début de Muharram 292 H d’al-Kudra’ en direction de la montagne Bayt Dhakhar. Lorsqu’il atteint le pied de la montagne, à un endroit appelé Tuhrani, les serviteurs (‘ubayd) d’Adnan, le seigneur du lieu, le rencontrent et le tuent. Ses compagnons s’enfuient et sa tête est envoyée à ses mawali. Conversion dérivée : le 1er Muharram 292 H correspond approximativement à novembre 904 apr. J.-C. (calendrier tabulaire). L’identité d’Ibrahim ibn Khalaf n’est pas clairement établie dans les sources disponibles, et aucune fiche personnelle n’est donc créée.
+## Détails
+Ibrahim ibn Khalaf partit au début de Muharram 292 H depuis Al-Qadra vers le mont Beit Dhakhr. Lorsqu'il atteignit le flanc de la montagne à un endroit appelé Tehrani, il fut accueilli par les serviteurs d'Adnan, le seigneur du lieu, qui le tuèrent. Ses disciples s'enfuirent et envoyèrent la tête à son maître. Transformation dérivée : 1 Muharram 292 H tombe autour de novembre 904 apr. J.-C. (tableau du calendrier). L'identité d'Ibrahim ibn Khalaf n'est mentionnée dans aucune source pendant le voyage, donc rien n'est enregistré.

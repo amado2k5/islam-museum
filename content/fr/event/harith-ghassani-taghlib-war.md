@@ -2,16 +2,16 @@
 id: event/harith-ghassani-taghlib-war
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/harith-ghassani-taghlib-war.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/harith-ghassani-taghlib-war.md}
 ---
 ## Vue d'ensemble
-Le raid de [[person/al-harith-ibn-abi-shamir|al-Harith ibn Abi Shamir al-Ghassani]], surnommé « le Boiteux », contre les [[group/banu-taghlib|Taghlib]]. Le roi de [[group/ghassan|Ghassan]] en Syrie passa près de plusieurs groupes Taghlibites qui ne lui firent pas les honneurs qui lui étaient dus. {cite:kamil-ibn-al-athir p.403}
+Attaque [[person/al-harith-ibn-abi-shamir|Al-Harith ibn Abi Shamir al-Ghassani]], appelé « Faible », contre [[group/banu-taghlib|Dominance]]. Roi [[group/ghassan|Ghassan]] En Syrie, certains groupes Tashlibi sont passés par là et ne l'ont pas acceptée. {cite:kamil-ibn-al-athir p.403}
 
-## L’échange
-Al-Harith les menaça d’un raid qui les maintiendrait en état d’alerte jusqu’à son retour. [[person/amr-ibn-kulthum|Amr ibn Kulthum]] répondit que les gens n’avaient toujours réagi qu’à la justesse de leur jugement et à la force de leur groupe. Al-Harith menaça de détruire leur lignée. {cite:kamil-ibn-al-athir p.403}
+## Échange
+Al-Harith les menaça d'attaques qui les maintiendraient en alerte face à ses attaques. [[person/amr-ibn-kulthum|Amr ibn Kulthum]] Ils répondirent que le peuple venait tout juste de se réveiller à la dureté de leur règne et à la force de leurs gangs. Al-Harith menaça d'engloutir leur richesse. {cite:kamil-ibn-al-athir p.403}
 
-## Le combat
-Ils se battirent avec acharnement, et al-Harith et les Banu Ghassan furent mis en déroute. Un frère d’al-Harith fut tué, ainsi qu’un grand nombre d’autres. Selon Ibn al-Athir, Amr ibn Kulthum composa à cette occasion sa célèbre ode. {cite:kamil-ibn-al-athir p.403}
+## Bataille
+Ils se battirent farouchement, Al-Harith et Banu Ghassan furent vaincus, et l'un des frères d'Al-Harith mourut parmi tant d'autres. Amr ibn al-Kulthum écrivit son célèbre poème à ce sujet, selon Ibn al-Athir. {cite:kamil-ibn-al-athir p.403}
 
-Une source supplémentaire serait nécessaire : la date est approximative et provient de la tradition.
+Des sources supplémentaires sont nécessaires : la date est approximative et provient de la tradition.

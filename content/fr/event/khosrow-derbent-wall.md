@@ -2,18 +2,18 @@
 id: event/khosrow-derbent-wall
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/khosrow-derbent-wall.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/khosrow-derbent-wall.md}
 ---
-## Vue d'ensemble
-Al-Baladhuri rapporte, d'après des personnes érudites en affaires arméniennes, que le commandant de [[person/qubad-ibn-firuz|Qubad ibn Firuz]] traversa le pays d'Arran, puis que Qubad le rejoignit, y construisit des villes et combla l'espace entre le pays de Shirvan et la porte de Lan. {cite:futuh-buldan-maarif-1407 p.273-276}
+## Résumé
+Al-Baladhuri rapporta parmi les spécialistes des affaires arméniennes que le dirigeant [[person/qubad-ibn-firuz|Qabad bin Fairuz]] Il traversa le pays d'Aran, puis Qavad le rejoignit, construisant la ville et le barrage de Susu entre le pays de Shirwan et Bab al-Laan. {cite:futuh-buldan-maarif-1407 p.273-276}
 
-## Le bâtiment d'Anushirvan
-Son fils [[person/khosrow-i-anushirvan|Anushirvan]] lui succéda. Il fit construire la ville de [[place/bab-al-abwab|la Porte]] et d'autres villes, forteresses et châteaux, et y installa des hommes valeureux venus de la Siyasija. Il conquit les territoires arméniens occupés par les Romains et reconstruisit Dabil. {cite:futuh-buldan-maarif-1407 p.273-276}
+## Fumier d'Anusherwan
+Son fils était encore roi. [[person/khosrow-i-anushirvan|Anushrawan]], alors il a construit une ville [[place/bab-al-abwab|Portes et portes]] Il construisit également des villes, des forts et des fortifications, ainsi que des fortifications dotées d'un fort pouvoir politique. Il conquit les territoires tenus par l'Arménie et Umar Dabil par les Romains. {cite:futuh-buldan-maarif-1407 p.273-276}
 
-## L'histoire du mur
-Le récit rapporte qu'Anushirvan écrivit au roi des Turcs pour lui demander une trêve et lui proposer la main de sa fille. Le roi lui envoya une femme qu'une de ses épouses avait adoptée. Ils se rencontrèrent et burent ensemble, et pendant le festin, un incendie se déclara dans le camp. Anushirvan proposa alors de construire un mur entre eux, percé d'une porte. {cite:futuh-buldan-maarif-1407 p.273-276}
+## Roman mural
+Le récit raconte qu'Anushirwan écrivit une lettre au roi turc demandant pardon et faisant sa demande en mariage à sa fille. Il envoya une femme adoptée par l'une de ses épouses comme sa fille. Ils se rencontrèrent alors et se sentirent en paix, et le feu de camp fut discuté entre eux. Anushirwan proposa de construire un mur entre eux avec une porte. {cite:futuh-buldan-maarif-1407 p.273-276}
 
-Côté mer, il la fit construire en pierre et en plomb, large de trois cents coudées, et l'avança de trois milles dans la mer. Il fit installer des portes de fer à son entrée et y posta une centaine de cavaliers pour la garder. Le récit rapporte que le Khaqan apprit plus tard qu'il avait été trompé et qu'on lui avait donné une autre femme que sa fille. {cite:futuh-buldan-maarif-1407 p.273-276}
+Il la construisit depuis le rivage avec de la pierre et de l'étain, large de trois cents coudées, et s'étendait sur trois miles au-delà de la mer. Il suspendit des grilles en fer à l'entrée et assigna cent cavaliers. Le récit raconte que Khagan fut plus tard informé qu'il l'avait trompée et mariée à une autre princesse. {cite:futuh-buldan-maarif-1407 p.273-276}
 
-La date est approximative (aux alentours de 542 après J.-C.) et nécessite une source supplémentaire.
+Sa date est estimée (vers 542 apr. J.-C.) et nécessite des sources supplémentaires.
