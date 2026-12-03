@@ -24,7 +24,7 @@ died: { edtf: "0931", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: born_in, target: place/nishapur, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/mecca, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/islamenc]
 external_ids:
   wikidata: Q6419122
 provenance:

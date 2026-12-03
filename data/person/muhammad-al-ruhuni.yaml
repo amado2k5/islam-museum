@@ -22,7 +22,7 @@ roles: [jurist]
 wings: [people]
 relations:
   - { type: lived_in, target: place/morocco, sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam]
 status:
   review: published
   completeness: 3

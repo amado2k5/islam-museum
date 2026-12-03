@@ -2,10 +2,18 @@
 id: person/hizir-bey
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hizir-bey.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-8-translate, source: "الزركلي، الأعلام ⁦(نص مستخرج)⁩" }
 ---
 ## Özet
-Hanefi Roma özgür adamı Khidr ibn Jalal al-Din ibn Ahmad, Khidr Beg olarak bilinir: Konstantinopolis'in fethinden sonra yargıyı ilk kez elinde tutan kişidir. Siuri Hisar kasabasında doğup büyüdü ve ünü arttı, bu yüzden Fatih Sultan Mehmed onu Brosa'ya çağırdı ve büyükbabasının okulunu verdi. Konstantinopolis'e girdiğinde yargıç olarak atandı. 863 Hicri (1459 M.S.) yılında öldü. {cite:al-aalam v.2 p.306}
+Hızır ibn Celâlüddîn ibn Ahmed, Rûmî Hanefî mevlâ, Hızır Bey adıyla tanınır: Fetihten sonra İstanbul'un ilk kadısı. Sivrihisar kasabasında doğup büyüdü; şöhreti artınca Sultan Mehmed Fâtih onu Bursa'ya çağırdı ve orada dedesinin medresesini verdi; İstanbul'u fethedince onu şehrin kadısı yaptı. 863 hicri (1459 miladi) yılında vefat etti. {cite:al-aalam v.2 p.306}
 
-Arapça, Türk ve Fars edebiyatında yetkindi ve üç dilde de şiirler yazdı. Arapça şiirleri arasında, Sultan'a gönderdiği 'İnançların Mücevherleri' adlı tek tanrıcılık üzerine bir Nuniyya şiiri ve iki dizeyle birlikte gönderdi: 'Ey Sultan, bir ya da iki gece acele et' adlı şiir 'İki Gecenin Acelesi' adını taşıyordu. El-Kaşşaf'ın al-Taftazani'nin yorumuna kenar notları ve 'Bir Nesil Şiir' dahil olmak üzere iki kitap yazdı. {cite:al-aalam v.2 p.306}
+Arap, Türk ve Fars edebiyatına derin vukuf sahibiydi ve üç dilde de şiir söylerdi. Arapça şiirlerinden biri, tevhid konusunda nûniyye bir kaside olan «Cevâhirü'l-Akâid»'dir; bunu sultana iki beytle birlikte gönderdi; ikinci beyti şudur: «Ey sultan, nazmım bir ya da iki gecelik acelemdir»; bu yüzden «Acâletü leylteyn» adıyla anılır. Eserleri arasında Taftazânî'nin Keşşâf haşiyesine haşiyeler ve aruz hakkında bir ürcûze vardır. {cite:al-aalam v.2 p.306}
+
+## Zirikli'de: «el-A'lâm»
+
+Ziriklî, Hızır ibn Celâlüddîn ibn Ahmed, Rûmî Hanefî mevlâ, Hızır Bey adıyla tanınan kişi için bir madde verir; hayatını 810 ile 863 hicri (1407 - 1459 miladi) arasına yerleştirir ve onu fetihten sonra İstanbul'un kadılığına ilk gelen kişi olarak tanımlar. Sivrihisar kasabasında doğup büyüdüğünü, şöhretinin artmasıyla Murad oğlu Sultan Mehmed Fâtih'in onu Bursa'ya çağırıp orada dedesinin medresesini verdiğini, sultanın İstanbul'a girince onu kadı yaptığını söyler. {cite:al-aalam vol. 2 p. 306}
+
+Arap, Türk ve Fars edebiyatına derin vukufu olduğunu ve üç dilde de şiir söylediğini ekler. Arapça şiirlerinden «Cevâhirü'l-Akâid» (basılmış), sultana iki beytle gönderdiği tevhid konulu nûniyye bir kasidedir; ikinci beyti: «Ey sultan, nazmım bir ya da iki gecelik acelemdir» olup, bu yüzden «Acâletü leylteyn» diye adlandırılmıştır; aynı kafiye üzerine bir kaside daha yazmıştır. Kitapları arasında Taftazânî'nin Keşşâf haşiyesine haşiyeler ve aruz hakkında bir ürcûze vardır. {cite:al-aalam vol. 2 p. 306}
+
+Dipnotunda «Osmanlı Müellifleri» (1: 290), «el-Fevâidü'l-Behiyye» (70), Sarkîs (824) ve «ed-Dav'ü'l-lâmi'» (3: 178) kaynaklarına atıf yapar. {cite:al-aalam vol. 2 p. 306}

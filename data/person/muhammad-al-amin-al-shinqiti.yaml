@@ -24,7 +24,7 @@ story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
   - { type: lived_in, target: place/mauritania, sources: [source/wikidata], confidence: low, note: "Mauritanian scholar of the Shinqit region per the record text." }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/islamenc]
 status:
   review: published
   completeness: 3

@@ -2,10 +2,16 @@
 id: person/ibn-abd-al-razzaq-efendi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-abd-al-razzaq-efendi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), translator subagent, machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent (Claude Haiku 5.5)", model: claude-haiku-5-5, run: claude-vast-9-translate, source: "الزركلي، الأعلام ⁦(نص مستخرج)⁩" }
+status: { review: published }
 ---
 ## Özet
-Abd al-Rahman ibn İbrahim ibn Ahmad, İbn Abd al-Razzaq olarak bilinir: Şam'dan bir Hanefi hukukçu olan Al-Sananiyya Camii'nin vaiziydi. 1138 Hicri (1726 M.S.) yılında öldü. {cite:al-aalam v.3 p.293}
+Abdurrahman b. İbrâhîm b. Ahmed, İbn Abdürrezzâk diye meşhur: Hanefi fakih, Şam ehlinden, Sinâniyye Camii'nin hatibi. Hicri 1138 yılında (1726) öldü. {cite:al-aalam v.3 p.293}
 
-Miras yasaları ve bunların yorumları üzerine yaklaşık dört yüz ayet içeren "Qala'id al-Manzum", el-Dürr el-Mukhtar'ın açıklamasında "Mafatih al-Asrar", bir şiir koleksiyonu, bir vaazlar koleksiyonu ve "An'fi Fada'il al-Sham'ın Bahçeleri"ni kaleme aldı. {cite:al-aalam v.3 p.293}
+Eserleri arasında miras üzerine yaklaşık dört yüz beyitlik «Kalâidü'l-manzûm» ve onun şerhi, «ed-Dürrü'l-muhtâr» şerhi olan «Mefâtîhu'l-esrâr», bir şiir divanı, bir hutbe divanı ve «Hedâiku'l-in'âm fî fedâili'ş-Şâm» vardır. {cite:al-aalam v.3 p.293}
+
+## Zirikli'de: «el-A'lâm»
+Zirikli, Abdurrahman b. İbrâhîm b. Ahmed'in tercümesini yazar; bu kişi İbn Abdürrezzâk diye bilinir. Hayatını 1075 ile 1138 hicri arasına, yani 1665 ile 1726 miladi yıllarına tarihlendirir ve onu Şam'dan Hanefi bir fakih, Sinâniyye Camii'nin hatibi olarak tanımlar. {cite:al-aalam vol. 3 p. 293}
+
+Eserlerinin, miras hukukunda yaklaşık 400 beyitlik «Kalâidü'l-manzûm» ve onun şerhi, «ed-Dürrü'l-muhtâr»a şerh olan «Mefâtîhu'l-esrâr» (yazma; birinci cildi Dârü'l-kütüb'te), bir şiir divanı, bir hutbe divanı ve Beyrut'ta el-Câvîş'in yanında yazma olarak bulunan «Hedâiku'l-enâm fî fedâili'ş-Şâm» olduğunu söyler. Dipnotunda «Silkü'd-dürer» (c. 2, s. 266-274) ve «Dârü'l-kütüb» (c. 1, s. 464) eserlerine atıf yapar. {cite:al-aalam vol. 3 p. 293}

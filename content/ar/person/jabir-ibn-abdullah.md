@@ -26,3 +26,6 @@ translators: []
 
 ## من سلسلة «قصة و عبرة» لعمر عبد الكافي
 يعيد في الحلقة السابعة عشرة قصته في غزوة [[event/battle-of-the-trench|الخندق]]: رأى النبي جائعًا شديدًا — «خمصًا» — فجاء إلى امرأته فقال لها ليس إلا صاع من شعير وبهيمة داجن، فذبحا الشاه وطحنا الشعير، وأتى النبي فقال «أنت وعشرة في بيتي على الطعام» لأن الخندق حوصر أكثر من شهر. {cite:assabile-omar-abdelkafy silsilat-qissa-wa-ebra/ep17 00:00:30} {cite:assabile-omar-abdelkafy silsilat-qissa-wa-ebra/ep17 00:01:00} {cite:assabile-omar-abdelkafy silsilat-qissa-wa-ebra/ep17 00:01:30} {cite:assabile-omar-abdelkafy silsilat-qissa-wa-ebra/ep17 00:02:00} ثم قال «يا أهل الخندق إن جابرًا قد صنع طعامًا فهي على بابكم» — يعني على بابكم كلكم — ووضع يده في العجين، فكانت البركة في بيت جابر وأكل الجيش كله عشرة عشرة حتى فرغ الطعام. {cite:assabile-omar-abdelkafy silsilat-qissa-wa-ebra/ep17 00:02:30} {cite:assabile-omar-abdelkafy silsilat-qissa-wa-ebra/ep17 00:03:00} {cite:assabile-omar-abdelkafy silsilat-qissa-wa-ebra/ep17 00:03:30}
+
+## في موسوعة المحتوى الإسلامي
+تسمّيه البطاقة الأنصاري السلمي، وتعدّه من المكثرين عن النبي، وتقول إن له ولأبيه صحبة، وإنه كان فيمن شهد العقبة كما في الصحيح، وتنقل عنه أن النبي غزا إحدى وعشرين غزوة بنفسه شهد هو منها تسع عشرة {cite:islamenc 108/10150}.

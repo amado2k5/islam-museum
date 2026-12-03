@@ -62,3 +62,6 @@ translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 
 ## من سلسلة شرح الحكم العطائية لعمر عبد الكافي
 يروي عمر عبد الكافي أن عمر بن الخطاب مرّ بصبيان يلعبون ففرّوا منه إلا عبد الله بن الزبير، فلما سأله عمر لماذا لم يفرّ قال إنه لم يرتكب ذنبًا يخاف منه، ولم يكن الطريق ضيّقًا فيوسّع له. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:38:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:39:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:40:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:40:30}
+
+## في موسوعة المحتوى الإسلامي
+تذكر البطاقة أنه أسدي قرشي ابن الزبير بن العوام وأمه أسماء بنت أبي بكر، وُلد عام 2 وكان فارس قريش في زمانه، ولي الخلافة تسع سنوات حتى قُتل عام 73 {cite:islamenc 108/10245}.

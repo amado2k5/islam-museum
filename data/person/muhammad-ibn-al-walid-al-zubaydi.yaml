@@ -17,7 +17,7 @@ regions: [levant-iraq]
 died: { hijri: "0148", edtf: "0765~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات سنة ثمان وأربعين ومائة. الرقم قُرئ من صورة الصفحة؛ يحتاج إلى مصدر ثان ⁦(PDF ص41)⁩.", sources: [source/tabaqat-fuqaha-abbas-1981] }
 relations:
   - { type: lived_in, target: place/damascus, sources: [source/tabaqat-fuqaha-abbas-1981] }
-sources: [source/tabaqat-fuqaha-abbas-1981]
+sources: [source/tabaqat-fuqaha-abbas-1981, source/al-aalam]
 provenance:
   layer: "own-research"
   source: "طبقات الفقهاء ⁦(تحقيق إحسان عباس)⁩ PDF ص41–43"
