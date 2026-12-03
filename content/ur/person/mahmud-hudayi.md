@@ -2,10 +2,11 @@
 id: person/mahmud-hudayi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/mahmud-hudayi.md}
 ---
 ## جائزہ
-محمود، جنہیں عزیز محمود بھی کہا جاتا ہے، بن فضل اللہ بن محمود رومی قسطنطینی ہدائی اسکداری، اناطولیہ کے حنفی واعظ اور جلوتیہ کے مشائخ میں سے تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}۔ زرکلی ان کی وفات 1038ھ بمطابق 1628ء بتاتے ہیں اور سالِ ولادت نہیں دیتے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}۔ انہوں نے عربی اور ترکی دونوں میں تصانیف لکھیں، اور اسکدار کی جلوتیہ خانقاہ ان سے منسوب ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}۔
+المحمود، جنہیں عزیز محمود کے نام سے بھی جانا جاتا ہے، فضل اللہ ابن محمود الرومی القسطنطنینی الہدائی الاسکداری کے بیٹے تھے، اناطولیہ میں حنفی مبلغ اور جالوتیہ کے بزرگوں میں سے ایک تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}. الزرکالی نے ان کی وفات 1038 ہجری، 1628 عیسوی میں ذکر کی، لیکن ان کا سال پیدائش شائع نہیں کیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}. انہوں نے عربی اور ترکی زبانوں میں لکھا، اور انہیں اسکودار میں گیلوٹیا فورم کا کریڈٹ دیا جاتا ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}.
 
 ## تصانیف
-زرکلی ان کی کتابوں میں «خلاصۃ الاخبار فی احوال النبی المختار» کا ذکر کرتے ہیں جو مختصر مخطوط ہے اور شسٹر بیٹی کے ذخیرے میں ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}۔ «حیاۃ الارواح ونجاۃ الاشباح» مخطوط {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}۔ «جامع الفضائل وقامع الرذائل» مخطوط {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}۔ «کشف القناع عن وجہ السماع» مخطوط {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}۔
+ان کی کتابوں میں، الزرقیلی نے "خلصہ الاخبار فی احل النبی المختار" کا ذکر کیا ہے، جو چیسٹر بیٹی کے مجموعے میں ایک مختصر مسودہ ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}. اس میں رسی کی زندگی اور بھوتوں کی نجات کا ذکر ایک مسودے میں کیا گیا ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}. مسجد آف اسپیس اور کھڑا ستون ایک مخطوطے میں ذکر ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}. القینہ 'وجھ السما' کے نزول کا ذکر ایک مخطوطے میں ملتا ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 180}.

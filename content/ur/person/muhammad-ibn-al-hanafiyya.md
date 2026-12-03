@@ -2,8 +2,8 @@
 id: person/muhammad-ibn-al-hanafiyya
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/muhammad-ibn-al-hanafiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/muhammad-ibn-al-hanafiyya.md}
 ---
 ## خلاصہ
 ابن علی ابن ابی طالب بنی حنیفہ کی ایک خاتون تھیں۔ ان کی وفات کے بعد، ان کے والد نے انہیں اپنے دو بھائیوں، حسن اور حسین کی عزت کرنے کا مشورہ دیا اور انہیں حکم دیا کہ وہ انہیں تلوار کی طرح اور ان کے والد کے بیٹے کی طرح سمجھیں۔ {cite:muruj-al-dhahab p.703}

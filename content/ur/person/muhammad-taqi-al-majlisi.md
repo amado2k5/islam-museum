@@ -2,13 +2,14 @@
 id: person/muhammad-taqi-al-majlisi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/muhammad-taqi-al-majlisi.md}
 ---
 ## جائزہ
-محمد تقی بن مقصود علی اصفہانی مجلسی امامی فقیہ تھے، یعنی اثنا عشری شیعہ، اہلِ سنت میں سے نہیں، اور اہلِ بیت کے آثار کے احیاء میں مشغول رہے۔ زرکلی ان کی وفات 1070ھ بمطابق 1660ء بتاتے ہیں اور سالِ ولادت نہیں دیتے {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 62}۔
+محمد تقی ابن مقصود علی الاصفہانی المجلسی ایک امامی فقیہ تھے، یعنی بارہ عشری شیعہ، سنی نہیں، اور اہل بیت کی میراث کو زندہ کرنے کے لیے وقف تھے۔ الزرکلی ان کی وفات 1070 ہجری، 1660 عیسوی میں ذکر کرتے ہیں، بغیر پیدائش کے سال کے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 62}.
 
 ## ان کی زندگی
-وہ بہاء الدین عاملی، صاحبِ کشکول، کے شاگرد تھے۔ ان کی پیدائش اور وفات اصفہان میں ہوئی۔ وہ علامہ محمد باقر مجلسی کے والد تھے جن کا ترجمہ الاعلام میں پہلے آ چکا ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 62}۔
+وہ بہاء الدین العاملی کے شاگرد تھے، جو کاشقول کے مصنف تھے۔ وہ اصفہان میں پیدا ہوئے اور وہیں وفات پائی۔ وہ عالم محمد باقر المجلسی کے والد تھے، جو پہلے دنیا میں نظر آ چکے تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 62}.
 
-## تصانیف
-زرکلی ان کی تصانیف میں ذکر کرتے ہیں: عربی اور فارسی میں شعر و نثر کا ایک مخطوط انتخاب جو تہران میں سید نصیری کے کتب خانے میں ہے اور جس کے بعض صفحات پر ان کے اپنے ہاتھ کے حواشی ہیں؛ روضۃ المتقین؛ اور احیاء الاحادیث {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 62}۔
+## ان کے کام
+اسماء الزرکلی: تہران میں سید نصیری کی لائبریری میں عربی اور فارسی میں شاعری اور نثر کا مسودہ، کچھ صفحات پر ان کے اپنے ہاتھ سے نوٹس کے ساتھ؛ 'روضۃ المتقان'؛ اور 'احادیث کو زندہ کرنا' {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 62}.

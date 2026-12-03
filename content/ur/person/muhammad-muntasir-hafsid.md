@@ -2,14 +2,15 @@
 id: person/muhammad-muntasir-hafsid
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/muhammad-muntasir-hafsid.md}
 ---
 
 ## جائزہ
-محمد المنتصر بن محمد المنصور بن ابی فارس عزوز بن احمد الحفصی تیونس کی حفصی سلطنت کے حکمرانوں میں سے تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}۔
+محمد المنتصر ابن محمد المنصور ابن ابی فارس عزوز ابن احمد الحفصسی تیونس میں حفصید ریاست کے حکمرانوں میں سے ایک تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}.
 
-## بیعت اور وفات
-ان کے دادا عزوز کی وفات کے بعد 837ھ میں ان کی بیعت ہوئی، اس وقت وہ طرابلس الغرب میں تھے، پھر وہ تیونس منتقل ہوئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}۔ ایک سخت بیماری ان کے ساتھ رہی یہاں تک کہ وہ سانیۃ باردو میں انتقال کر گئے، اور ان کا دورِ حکومت ایک سال اور 71 دن رہا {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}۔ ترجمے کی سرخی ان کی وفات 839ھ بمطابق 1435ء بتاتی ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}۔
+## تخت نشینی اور موت
+انہیں اپنے دادا عزوز کی وفات کے بعد 837 ہجری میں تسلیم کیا گیا، جب وہ طرابلس میں تھے، پھر وہ تیونس منتقل ہو گئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}. وہ شدید بیمار رہے یہاں تک کہ وہ سنیات بارڈو میں انتقال کر گئے، اور ان کی حکومت ایک سال اور 71 دن تک جاری رہی {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}. ان کی وفات کی تاریخ 839 ہجری، یعنی 1435 عیسوی کی ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}.
 
-## کردار اور آثار
-زرکلی ان کی سیرت کو قابلِ تعریف بتاتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}۔ ان کے آثار میں تیونس کے سوق الفلقہ میں مدرسہ منتصریہ کی تعمیر کا آغاز ہے، جسے ان کے بعد ان کے بھائی [[person/uthman-hafsid|ابو عمرو عثمان]] نے مکمل کیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}۔
+## شخصیت اور کام
+الزرقیلی اپنے رویے کو قابل تعریف قرار دیتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}. اپنے کاموں میں، انہوں نے تیونس کے سوق الفقہ میں المنتصیریہ اسکول کا آغاز کیا، جو ان کے بھائی نے قائم کیا تھا [[person/uthman-hafsid|ابو عمر عثمان]] اس کے پیچھے چلتے رہو {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 46}.
