@@ -2,8 +2,8 @@
 id: concept/asma-al-muqaddim
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/asma-al-muqaddim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-muqaddim.md}
 ---
 
 ## خلاصہ
@@ -11,3 +11,8 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## سنت میں
 انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں نام "المقدم - المعاخر" کو اس طرح بیان کیا گیا ہے کہ وہ چیزوں کو ان کی جگہ پر لاتا ہے، جو چاہے پیش کرتا ہے اور جو چاہے تاخیر کرتا ہے۔ اس میں الزجاج اور ابن تیمیہ کا حوالہ دیا گیا ہے، اور کہا گیا ہے کہ یہ اللہ تعالیٰ کے معروف ناموں میں شامل ہے، حالانکہ خوبصورت ناموں کے بارے میں لکھنے والوں میں سے زیادہ تر نے اس کا ذکر کیا {cite:islamenc 104/1621}.
+
+کارڈ میں 'المقدم' کا نام اس طرح بیان کیا گیا ہے کہ وہ چیزوں کو ان کی جگہ پر لے آتا ہے، جو چاہے پیش کرتا ہے اور جو چاہے تاخیر کرتا ہے۔ یہ ابن تیمیہ، ابن القائم، اور السعدی کے اقوال بیان کرتا ہے {cite:islamenc 104/36284}.

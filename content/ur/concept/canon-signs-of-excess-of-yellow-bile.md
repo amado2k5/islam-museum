@@ -2,13 +2,14 @@
 id: concept/canon-signs-of-excess-of-yellow-bile
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/canon-signs-of-excess-of-yellow-bile.md}
 ---
 ## خلاصہ
-ابن سینا صفراء کے غلبے کی علامات رنگ، منہ، زبان، پیاس، سانس، قے، دست اور خوابوں میں گنواتے ہیں {cite:canon-ibn-sina-print-v1 p.165}۔
+ابن سینا یرقان کی نمایاں علامات رنگ، منہ، زبان، پیاس، سانس، قے، پاخانہ اور خوابوں میں درج کرتے ہیں {cite:canon-ibn-sina-print-v1 p.165}.
 
 ## علامات
-جلد اور آنکھوں کی زردی، منہ کی کڑواہٹ، زبان کا کھردرا اور خشک ہونا، نتھنوں کی خشکی، ٹھنڈی ہوا سے لذت، شدید پیاس، تیز سانس، کھانے کی رغبت کی کمی، متلی، زرد اور سبز صفراوی قے، جلانے والے دست، اور سوئیاں چبھنے جیسی کپکپی {cite:canon-ibn-sina-print-v1 p.165}۔
+جلد اور آنکھوں کا پیلا ہونا، منہ میں کڑواہٹ، زبان کی کھردری اور خشکی، خشک نتھن، ٹھنڈی ہوا میں خوشی، شدید پیاس، تیز سانسیں، کمزور بھوک، متلی، پیلا پیلا اور سبز قے، کاٹنا اور ڈھیلا پاخانا، اور سوئیوں جیسی سردی {cite:canon-ibn-sina-print-v1 p.165}.
 
-## قرائن اور خواب
-پچھلی تدبیر، عمر، مزاج، عادت، شہر، موسم اور پیشہ بھی دیکھے جاتے ہیں، اور وہ خواب جن میں آگ اور زرد جھنڈے نظر آئیں، بے زرد چیزیں زرد دکھائی دیں، اور سوزش یا حمام یا دھوپ کی گرمی محسوس ہو {cite:canon-ibn-sina-print-v1 p.165}۔
+## اشارے اور خواب
+پچھلا نظام، عمر، مزاج، عادت، ملک، موسم اور تجارت بھی تولے جاتے ہیں، اور خواب جن میں آگ اور پیلے جھنڈے دکھائی دیتے ہیں، اور پیلے رنگ کے بغیر چیزیں پیلی نظر آتی ہیں، اور سوزش اور نہانے یا سورج کی گرمی نظر آتی ہے {cite:canon-ibn-sina-print-v1 p.165}.

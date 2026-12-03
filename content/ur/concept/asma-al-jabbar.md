@@ -2,8 +2,8 @@
 id: concept/asma-al-jabbar
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/asma-al-jabbar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-jabbar.md}
 ---
 
 ## خلاصہ
@@ -14,3 +14,8 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## سنت میں
 انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+یہ کارڈ 'الجبار' نام کو اپنی مخلوق میں سب سے بلند کے طور پر بیان کرتا ہے، جو سب کچھ قابو پاتا ہے، جو اس کے سامنے سر تسلیم خم کرتا ہے اور اس کے سامنے سر تسلیم خم کرتا ہے، اور جو دوسروں کو اس کی طرف رجوع کرنے پر مجبور کرتا ہے۔ یہ ابن تیمیہ، القائیم اور السعدی کے بیٹے کی اقوال بھی بیان کرتا ہے اور کہتا ہے کہ وہ اللہ تعالیٰ کے معروف ناموں میں شامل ہیں، حالانکہ زیادہ تر لوگ جنہوں نے سب سے خوبصورت ناموں کے بارے میں لکھا ہے، ان کا ذکر کرتے ہیں {cite:islamenc 104/1613}.
+
+قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-59-23|59:23]] {cite:islamenc 104/1613}.

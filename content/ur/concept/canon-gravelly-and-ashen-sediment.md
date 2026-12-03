@@ -2,8 +2,8 @@
 id: concept/canon-gravelly-and-ashen-sediment
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/canon-gravelly-and-ashen-sediment.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/canon-gravelly-and-ashen-sediment.md}
 ---
 ## خلاصہ
 ابن سینا کہتے ہیں کہ بھاری ذخائر ہمیشہ بنے ہوئے یا بننے یا گلنے کے عمل میں ظاہر ہوتے ہیں، جبکہ سرمئی ذخائر زیادہ تر باقی رہ جانے والے رس یا پیپ کی صورت میں ظاہر ہوتے ہیں جو رنگ بدلتے ہیں اور ٹکڑوں میں ٹوٹ جاتے ہیں۔ {cite:canon-ibn-sina-print-v1 p.195}.

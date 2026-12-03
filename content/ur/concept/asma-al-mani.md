@@ -2,8 +2,8 @@
 id: concept/asma-al-mani
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/asma-al-mani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-mani.md}
 ---
 
 ## خلاصہ
@@ -11,3 +11,8 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## سنت میں
 انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں 'دینے والا - روکنے والا' کا نام اس کے طور پر بیان کیا گیا ہے جو واقعی دینے میں ماہر ہو، اس لیے جو وہ دیتا ہے اس پر کوئی اعتراض نہیں اور نہ ہی دینے والا جو روکتا ہے؛ اور روکنے والا وہ ہے جو جسموں اور مذاہب میں تباہی اور کمی پیدا کرتا ہے، اپنے اولیاء کو گھیرے رکھتا ہے اور اس کے پاکوں کی حمایت کرتا ہے۔ اس بارے میں ابن تیمیہ، ابن القائم، اور السعدی کی اقوال ملتی ہیں، جن میں کہا گیا ہے کہ ایک گروہ علماء ان کے دشمن ہیں خوبصورت ناموں میں، جن میں ابن مندا، القرطوبی، السعدی، الشربسی، اور نور الحسن خان شامل ہیں {cite:islamenc 104/1630}.
+
+قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-108-1|108:1]]، [[passage/quran-20-50|20:50]] {cite:islamenc 104/1630}.
