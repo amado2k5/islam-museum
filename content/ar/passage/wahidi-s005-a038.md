@@ -12,3 +12,6 @@ translators: []
 
 ## موضعه في المتحف
 المصدر [[work/asbab-nuzul-wahidi|«أسباب نزول القرآن» للواحدي]]، سورة المائدة الآية 38. الآية [[passage/quran-5-38|5-38]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/asbab-al-nuzul-wahidi|أسباب نزول القرآن ⁦(أسباب النزول)⁩]]، ومرجعه في سجلاته 5:38. {cite:asbab-nuzul-wahidi-shamela-11314 5:38} ويصنفه سجل المتحف بأنه مقطع من كتاب. {cite:asbab-nuzul-wahidi-shamela-11314 5:38}

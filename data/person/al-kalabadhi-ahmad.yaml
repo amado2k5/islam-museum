@@ -1,15 +1,20 @@
 id: person/al-kalabadhi-ahmad
 class: person
 label: { ar: "الكلاباذي الحافظ", en: "al-Kalabadhi", es: "al-Kalabadhi", fr: "al-Kalabadhi", ur: "الکلابادی" }
-died: { edtf: "1007~", hijri: "0398", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي في جمادى الآخرة سنة ثمان وتسعين وثلاثمائة على ذكر السمعاني، وقيل سبعين ومولده سنة ستين، والأمر بالعكس على الظاهر {cite:wafayat-ayan}." }
+died: { edtf: "1008-03~", hijri: "0398-06", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي لسبع بقين من جمادى الآخرة سنة ثمان وتسعين وثلاثمائة على ذكر السمعاني {cite:wafayat-ayan vol. 4 p. 210}؛ ومولده سنة 460هـ عند السمعاني وهو غلط عند ابن خلكان؛ ويذكر الزركلي 323 و398هـ {cite:al-aalam vol. 1 p. 210}.", sources: [source/wafayat-ayan, source/al-aalam] }
+born: { edtf: "0935~", hijri: "0323", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة 323هـ على ما يذكر الزركلي {cite:al-aalam vol. 1 p. 210}.", sources: [source/al-aalam] }
+names:
+  - { value: "أبو نصر أحمد بن محمد بن الحسن بن الحسين بن علي بن رستم الكلاباذي", kind: full, lang: ar }
+  - { value: "أبو نصر", kind: kunya, lang: ar }
+  - { value: "الكلاباذي", kind: nisba, lang: ar }
 summary:
-  ar: "أبو نصر أحمد بن محمد بن علي بن رستم الكلاباذي الحافظ المتقن؛ كان أحد أئمة الحديث وكان ثقة، وكلاباذ محلة ببخارا؛ قال ابن خلكان إن الحافظ أبا سعد السمعاني أخّر تاريخ مولده عن تاريخ وفاته فصحّفه من جهات عديدة {cite:wafayat-ayan}."
-  en: "Abu Nasr Ahmad ibn Muhammad ibn Ali ibn Rustam al-Kalabadhi, the precise hafiz, one of the leading imams of hadith and a trustworthy transmitter. Kalabadh is a quarter of Bukhara. Ibn Khallikan says that the hafiz Abu Sa'd al-Sam'ani put the date of his birth after the date of his death and garbled it in several respects {cite:wafayat-ayan}."
-  es: "Abu Nasr Ahmad ibn Muhammad ibn Ali ibn Rustam al-Kalabadhi, el hafiz preciso, uno de los imanes más importantes del hadiz y un transmisor fidedigno. Kalabadh es un barrio de Bujará. Ibn Khallikan dice que el hafiz Abu Sa'd al-Sam'ani puso la fecha de su nacimiento después de la de su muerte y la distorsionó en varios aspectos {cite:wafayat-ayan}."
-  fr: "Abu Nasr Ahmad ibn Muhammad ibn Ali ibn Rustam al-Kalabadhi, le hafiz précis, l'un des plus grands imams du hadith et un transmetteur digne de confiance. Kalabadh est un quartier de Boukhara. Ibn Khallikan rapporte que le hafiz Abu Sa'd al-Sam'ani a placé sa date de naissance après celle de son décès et l'a déformée à plusieurs égards {cite:wafayat-ayan}."
-  ur: "ابو نصر احمد بن محمد بن علی ابن رستم الکلابادی، قطعی حافظ، حدیث کے سرکردہ اماموں میں سے ایک اور ثقہ نقل کرنے والے۔ کالابدھ بخارا کا چوتھائی حصہ ہے۔ ابن خلقان کہتے ہیں کہ حافظ ابو سعد السمانی نے ان کی تاریخ وفات کے بعد اس کی تاریخ پیدائش لگا دی اور اس میں کئی حوالوں سے گڑبڑ کی ہے۔"
-  tr: "Ebu Nasr Ahmed ibn Muhammed ibn Ali ibn Rustam el-Kalabadhi, ezberci ve titiz biriydi; önde gelen hadis alimlerinden ve güvenilir biriydi. Kalabadh, Buhara'da bir ilçeydi; İbn Hallikan, ezberci Ebu Sa'd el-Sam'ani'nin doğum tarihini ölümünden sonra ertelediğini, bu yüzden el yazmalarını birçok kaynaktan yazdığını {cite:wafayat-ayan} söylemiştir."
-  id: "Abu Nasr Ahmad ibn Muhammad ibn Ali ibn Rustam al-Kalabadhi, seorang penghafal dan teliti; ia adalah salah satu ulama hadis terkemuka dan dapat dipercaya. Kalabadh adalah sebuah distrik di Bukhara; Ibn Khallikan mengatakan bahwa pengapal Abu Sa'd al-Sam'ani menunda tanggal kelahirannya dari kematiannya, sehingga ia menulis manuskripnya dari banyak sumber {cite:wafayat-ayan}."
+  ar: "أبو نصر أحمد بن محمد بن الحسن بن الحسين بن علي بن رستم الكلاباذي، الحافظ المتقن من أهل بخارى، أحد أئمة الحديث وكان ثقة؛ نسبته إلى كلاباذ، وهي محلة ببخارا؛ يذكر ابن خلكان وفاته سنة 398هـ ويعدّ ما ذكره السمعاني من مولده سنة 460هـ غلطاً، ويذكر الزركلي سنتي 323 و398هـ {cite:wafayat-ayan vol. 4 p. 210} {cite:al-aalam vol. 1 p. 210}."
+  en: "Abu Nasr Ahmad ibn Muhammad al-Kalabadhi of Bukhara, a precise hafiz, a leading imam of hadith and trustworthy; his nisba is to Kalabadh, a quarter of Bukhara. Ibn Khallikan gives his death as 398 AH and calls the birth in 460 AH given by al-Sam'ani an error, since it falls after his death; al-Zirikli gives 323 to 398 AH {cite:wafayat-ayan vol. 4 p. 210} {cite:al-aalam vol. 1 p. 210}."
+  es: "Abu Nasr Ahmad ibn Muhammad al-Kalabadhi de Bujará, hafiz preciso, imán destacado del hadiz y de confianza; su nisba procede de Kalabadh, un barrio de Bujará. Ibn Khallikan sitúa su muerte en 398 AH y considera un error el nacimiento en 460 AH que da al-Sam'ani, pues cae después de su muerte; al-Zirikli da 323 a 398 AH {cite:wafayat-ayan vol. 4 p. 210} {cite:al-aalam vol. 1 p. 210}."
+  fr: "Abu Nasr Ahmad ibn Muhammad al-Kalabadhi, de Boukhara, hafiz rigoureux, grand imam du hadith et digne de confiance ; sa nisba renvoie à Kalabadh, un quartier de Boukhara. Ibn Khallikan place sa mort en 398 AH et tient pour une erreur la naissance en 460 AH donnée par al-Sam'ani, puisqu'elle tombe après sa mort ; al-Zirikli donne 323 à 398 AH {cite:wafayat-ayan vol. 4 p. 210} {cite:al-aalam vol. 1 p. 210}."
+  ur: "ابو نصر احمد بن محمد الکلاباذی، بخارا کے حافظ متقن، حدیث کے ائمہ میں سے اور ثقہ؛ ان کی نسبت کلاباذ سے ہے جو بخارا کا ایک محلہ ہے۔ ابن خلکان ان کی وفات 398ھ بتاتے ہیں اور سمعانی کے ذکر کردہ سنِ ولادت 460ھ کو غلط قرار دیتے ہیں کیونکہ وہ وفات کے بعد آتا ہے؛ زرکلی 323 تا 398ھ لکھتے ہیں {cite:wafayat-ayan vol. 4 p. 210} {cite:al-aalam vol. 1 p. 210}۔"
+  tr: "Buharalı Ebu Nasr Ahmed ibn Muhammed el-Kelabâzî, titiz bir hafız, hadis imamlarından ve güvenilir biri; nisbesi Buhara'nın bir mahallesi olan Kelabâz'a dayanır. İbn Hallikân ölümünü 398 H. olarak verir ve Sem'ânî'nin verdiği 460 H. doğum tarihini ölümden sonraya düştüğü için hata sayar; Zirikli 323-398 H. verir {cite:wafayat-ayan vol. 4 p. 210} {cite:al-aalam vol. 1 p. 210}."
+  id: "Abu Nasr Ahmad ibn Muhammad al-Kalabadhi dari Bukhara, hafiz yang cermat, salah satu imam hadis dan terpercaya; nisbahnya merujuk pada Kalabadh, sebuah permukiman di Bukhara. Ibn Khallikan menyebut wafatnya pada 398 H dan menganggap kelahiran 460 H yang disebut al-Sam'ani sebagai kesalahan karena jatuh setelah wafatnya; al-Zirikli menyebut 323 sampai 398 H {cite:wafayat-ayan vol. 4 p. 210} {cite:al-aalam vol. 1 p. 210}."
 gender: male
 wings: [people]
 periods: [period/abbasid-fragmentation]
@@ -19,7 +24,7 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch95
-sources: [source/wafayat-ayan]
+sources: [source/wafayat-ayan, source/al-aalam]
 status:
   review: published
   completeness: 3

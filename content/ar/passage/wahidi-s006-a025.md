@@ -12,3 +12,6 @@ translators: []
 
 ## موضعه في المتحف
 المصدر [[work/asbab-nuzul-wahidi|«أسباب نزول القرآن» للواحدي]]، سورة الأنعام الآية 25. الآية [[passage/quran-6-25|6-25]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/asbab-al-nuzul-wahidi|أسباب نزول القرآن ⁦(أسباب النزول)⁩]]، ومرجعه في سجلاته 6:25. {cite:asbab-nuzul-wahidi-shamela-11314 6:25} ويصنفه سجل المتحف بأنه مقطع من كتاب. {cite:asbab-nuzul-wahidi-shamela-11314 6:25}

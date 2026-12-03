@@ -12,3 +12,6 @@ translators: []
 
 ## موضعه في المتحف
 المصدر [[work/asbab-nuzul-wahidi|«أسباب نزول القرآن» للواحدي]]، سورة الحج الآية 39. الآية [[passage/quran-22-39|22-39]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/asbab-al-nuzul-wahidi|أسباب نزول القرآن ⁦(أسباب النزول)⁩]]، ومرجعه في سجلاته 22:39. {cite:asbab-nuzul-wahidi-shamela-11314 22:39} ويصنفه سجل المتحف بأنه مقطع من كتاب. {cite:asbab-nuzul-wahidi-shamela-11314 22:39}
