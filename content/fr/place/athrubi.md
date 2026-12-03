@@ -2,8 +2,20 @@
 id: place/athrubi
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/athrubi.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-10)", model: "SWE-2", run: "devin-place-10-mt", source: "content/en/place/athrubi.md" }
 ---
-## Vue d'ensemble
-Athrubi : une ville située à quarante milles à l’est de Nisu, selon al-Idrisi. Une rivière provenant des montagnes serbes coule à proximité et se jette dans la rivière Morava. {cite:nuzhat-al-mushtaq-2002 p.893}
+
+## Résumé
+Atrobi est une ville à quarante milles à l'est de Nisu ; un petit fleuve vient des montagnes serbes et passe la ville par son côté oriental, puis se jette dans la Morava et continue jusqu'à la rivière Dnu près de la terre d'Apretisfa, et sur cette rivière se trouvent des moulins à eau, des jardins et des vignobles ; d'Atrobi à la ville d'Atralisa il y a quarante milles.
+
+## Localisation et contexte
+Al-Idrisi la mentionne dans le Nuzhat al-Mushtaq dans la quatrième section du sixième climat, en décrivant la terre de Mukdunia et les terres de Rumaniya.
+
+## Dans les textes
+Il dit : « De la ville de Nisu à la ville d'Atrobi, il y a quarante milles vers l'est, et un petit fleuve vient des montagnes serbes en passant par la ville d'Atrobi sur son côté oriental » {cite:nuzhat-al-mushtaq-2002 scan p. 893}. « Il se jette dans la rivière Morava et les deux ne font plus qu'une, puis cette rivière continue jusqu'à se jeter dans la rivière Dnu près de la terre d'Apretisfa, et sur cette rivière se trouvent des moulins à eau, des jardins et des vignobles » {cite:nuzhat-al-mushtaq-2002 scan p. 893}. « De la ville d'Atrobi à la ville d'Atralisa, déjà mentionnée dans la cinquième section, il y a quarante milles, et Atralisa est une magnifique ville » {cite:nuzhat-al-mushtaq-2002 scan p. 893}.
+
+## Notes pour les vérificateurs
+- Source lue : Nuzhat al-Mushtaq d'al-Idrisi, édition du Caire 2002, texte OCR du scan ; les numéros de page sont des indices de scan.
+- Les coordonnées de la fiche sont un positionnement régional approximatif ; le site exact n'est pas localisé et nécessite une identification.
