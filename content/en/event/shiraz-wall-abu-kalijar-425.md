@@ -2,10 +2,11 @@
 id: event/shiraz-wall-abu-kalijar-425
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/shiraz-wall-abu-kalijar-425.md}
 ---
 ## Summary
-The Buyid ruler [[person/abu-kalijar|Abu Kalijar]] built the wall of the city of [[place/shiraz|Shiraz]], which Ibn al-Athir records under the events of 425; it ran twelve thousand cubits long and eight cubits wide, with eleven gates, and was finished about 440. {cite:tarikh-islam-hasan-ibrahim p. 15}
+Ruler of the Boyids [[person/abu-kalijar|Abu Kalijar]] City wall construction [[place/shiraz|Shiraz]], which was recorded by Ibn al-Athir in the events of 425; it was twelve thousand cubits long and eight cubits wide, with eleven gates, and was completed around 440. {cite:tarikh-islam-hasan-ibrahim p. 15}
 
 ## A wall of eleven gates
-Ibn al-Athir records under the events of 425 AH that Abu Kalijar the Buyid restored Mamdhan's estates and built the wall of the city of Shiraz; the wall measured twelve thousand cubits in length and eight cubits in width, had eleven gates, and its construction was completed about 440 AH. {cite:tarikh-islam-hasan-ibrahim p. 15}
+Ibn al-Athir records in the events of 425 AH that Abu Kalijar al-Buwi restored the properties of al-Mamdan and built the wall of Shiraz; the wall was twelve thousand cubits long and eight cubits wide, containing eleven gates, and its construction was completed around 440 AH. {cite:tarikh-islam-hasan-ibrahim p. 15}

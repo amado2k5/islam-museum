@@ -1,12 +1,13 @@
 ---
-id: "event/ibn-dhi-al-tawq-is-killed-by-abd-allah-ibn-abi-al-faraat-in-dhu-al-hijja-299-ah"
+id: event/ibn-dhi-al-tawq-is-killed-by-abd-allah-ibn-abi-al-faraat-in-dhu-al-hijja-299-ah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-dhi-al-tawq-is-killed-by-abd-allah-ibn-abi-al-faraat-in-dhu-al-hijja-299-ah.md}
 ---
 
 ## Overview
-On Friday, thirteen days into Dhu al-Hijja 299 AH, Abd Allah ibn Abi al-Faraat catches Ibn Dhi al-Tawq al-Jayshani with one companion and kills them both. Their heads are sent to Mulahiz ibn Abd Allah.
+On Friday, thirteen days after Dhu al-Hijjah 299 AH, Abdullah ibn Abi al-Furat ibn Dhi al-Tawuq captured the army with one of his companions and killed them together. He sent their heads to Malhaz ibn Abdullah.
 
 ## Detail
-The book says Abd Allah ibn Abi al-Faraat caught Ibn Dhi al-Tawq al-Jayshani and killed him and one man with him, and sent their heads to Mulahiz ibn Abd Allah. The author calls Ibn Dhi al-Tawq a man of great trouble who showed unbelief and apostasy; that is the author's judgement, recorded as his. The sentence ends at the foot of p. 400 with 'and he sent', and continues on p. 401, where Ibn al-Fadl sends his army against Abu al-Faraat.
+The book states that Abdullah ibn Abi al-Furat captured Ibn Dhi al-Tawq al-Jaishani and killed him and one of his men, and sent their heads to Malahiz ibn Abdullah. The author describes Ibn Dhi al-Tawuq as a troublemaker who openly declared disbelief and apostasy; this is the author's ruling, recorded as his own. The sentence ends at the end of page 400 with the phrase 'and sent,' and continues on page 401, where Ibn al-Fadl sends his army against Abu al-Fara'at.

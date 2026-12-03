@@ -2,15 +2,16 @@
 id: place/abyssinia
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/abyssinia.md}
 ---
 ## Overview
-Abyssinia (Axum): the kingdom beyond the Red Sea; Yemen's occupier twice, author of the Elephant campaign, and later shelter of the Muslim emigrants.
+Abyssinia (Axum): The kingdom behind the Red Sea; Yemen was occupied twice, author of the Elephant Campaign, and later a refuge for Muslim immigrants.
 
-## The place
-The Abyssinians first occupied Yemen in 340 CE, exploiting the rivalry between Hamdan and Himyar, and their occupation lasted until 378 CE {cite:tafhim-al-quran}.
+## Location
+The Abyssinians first occupied Yemen in 340 AD, exploiting the rivalry between Hamdan and Himyar, and their occupation continued until 378 AD {cite:tafhim-al-quran}.
 
-Then they occupied it again in 525 CE with seventy thousand soldiers under Aryat and a Roman fleet; among their governors was Abraha, author of the Elephant campaign against Mecca {cite:mubarakpuri-raheeq}.
+They then recaptured it again in 525 AD with seventy thousand soldiers under the command of Arya and a Roman fleet; among their rulers was Ibraha, author of the Elephant Campaign against Mecca {cite:mubarakpuri-raheeq}.
 
 ## For young visitors
-Abyssinia is a great African kingdom facing Yemen; it ruled Yemen for a time, and from it came the famous Elephant campaign.
+Abyssinia is a great African kingdom facing Yemen; it ruled Yemen for a period, and through it came the famous Elephant Campaign.

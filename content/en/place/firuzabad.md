@@ -2,10 +2,11 @@
 id: place/firuzabad
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/firuzabad.md}
 ---
 ## Overview
-Firuzabad is a town in the province of Fars in the vicinity of Shiraz; the birthplace of Imam Abu Ishaq al-Shirazi in 393/1003, from which he took the nisba al-Firuzabadi. {cite:encyclopaedia-of-islam-2 vol. 9 p. 494}
+Firuzabad is a city in Fars Province near Shiraz; the birthplace of Imam Abu Ishaq Shirazi in 393/1003, where he took over the Firuzabadi nisab. {cite:encyclopaedia-of-islam-2 vol. 9 p. 494}
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Firuzabad» (Pleiades no. 922643), classed as a bridge, a settlement, a modern settlement and a monument, with activity attested from 330 BCE to 2100 CE, an open upper bound for the modern period. It records no names and one location, dated 1700 to 2100 CE. The Barrington Atlas Directory note in it reads: two rock reliefs and a bridge. {cite:pleiades 922643}
+The Book of the Pleiades, the open record of ancient sites, lists this place under the title 'Firuzabad' (Pleiades No. 922643), classified as a bridge, settlement, modern settlement, and monument, with documented activity from 330 BC to 2100 AD, and it is an open upper boundary for the modern period. No names or single site dated between 1700 and 2100 AD are recorded. Note: The Barrington Atlas Guide states: two rock inscriptions and a bridge. {cite:pleiades 922643}

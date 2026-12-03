@@ -2,10 +2,11 @@
 id: place/bal-kesir
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/bal-kesir.md}
 ---
 ## Overview
-Bal-Kesir is a city in Turkey, written «Balıkesir» in Turkish. The two volumes of Yaqut's Mu'jam al-buldan read for this museum contain no entry for it, so this page rests only on what the German gazetteer records.
+Bal-Kısir is a city in Turkey, written as 'Balıkşır' in Turkish. The two volumes of Yaqub's book "The Mosque of Countries," which was read for this museum, do not contain any entrance, so this page relies solely on what was recorded in the German plan.
 
 ## In the iDAI.gazetteer
-The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2223108 as a populated place, with the preferred name «Balıkesir». Its parent in the hierarchy is the administrative unit «Balıkesir (Provinz)». It records names in German, English, Turkish and Greek, and in Arabic the form «بالِق أسير», and it links the place to GeoNames no. 322165 and to Pleiades no. 550560. {cite:idai-gazetteer 2223108}
+iDAI.gazetteer, affiliated with the German Archaeological Institute, lists this place under number 2223108 as inhabited, with the preferred name 'Balikesir.' The parent unit in the hierarchy is the administrative unit 'Balikesir (Provens).' The name is recorded in German, English, Turkish, and Greek, and in Arabic as 'Balaq Asir,' and the place is linked to geomes number 322165 and to liads number 550560. {cite:idai-gazetteer 2223108}

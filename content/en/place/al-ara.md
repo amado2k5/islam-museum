@@ -1,11 +1,12 @@
 ---
 id: place/al-ara
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/al-ara.md}
 ---
 ## Overview
-Al-'Ara is a place on the southern shore of Yemen, west of Aden, in Subayhi territory, between Umayra and Sukayya (Khor Omeira). {cite:encyclopaedia-of-islam-2 vol. 1 p. 548}
+Al-'Arrah is a place located on the southern coast of Yemen, west of Aden, in the lands of Al-Subaihi, between Amira and Sukayya (Khor Amira). {cite:encyclopaedia-of-islam-2 vol. 1 p. 548}
 
 ## History
-Ibn al-Mujawir, writing about 600/1200, makes it the starting point of several routes. Al-Sharji (d. 893/1488) still calls it the headquarters of the Banu Mushammir, 'a big village'. As the caravan trade diminished, it declined steadily. It still appears on von Maltzan's map, about two miles from the coast, but the name now survives only in Ras al-'Ara, the southernmost point of Arabia, the Promontorium Ammonii of the ancients. {cite:encyclopaedia-of-islam-2 vol. 1 p. 548}
+Ibn al-Majr, who wrote around 600/1200, considers it a starting point for several routes. Al-Sharji (died 893/1488) still describes it as the seat of Banu al-Mishmir, a "large village." As caravan trade declined, it steadily declined. It still appears on the map of von Maltzan, about two miles from the coast, but the name still exists only in Ras al-'Arrah, the southernmost point of the Arabian Peninsula, which is the Ammoni Promontorium of the Ancients. {cite:encyclopaedia-of-islam-2 vol. 1 p. 548}
