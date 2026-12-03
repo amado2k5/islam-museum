@@ -24,8 +24,8 @@ occupations:
     kind: primary
     status: historical
     note: "merge-map link from role 'linguist', Job Browser linking wave 48"
-    sources: [source/al-aalam, source/wikidata]
-died: { edtf: "1154-11-11", hijri: "0549-09-03", calendar: julian, precision: day, derived: true, note: "From Wikidata Q55997606 (P570, a statement with a reference: P248=Q60909659), item revision 2533163242, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
+    sources: [source/al-aalam, source/shadharat-dhahab, source/wikidata]
+died: { edtf: "1155/1156", hijri: "0550", calendar: julian, precision: year, status: tradition, derived: true, note: "al-Zirikli (al-A'lam vol. 1 p. 259) and Ibn al-Imad (Shadharat vol. 6 p. 255, entry under the year 550 AH) give 550 AH; Wikidata Q55997606 (P570, revision 2533163242) gave 3 Ramadan 549 AH (11 November 1154), which no source on the drive supports. 550 AH runs from March 1155 to February 1156 (Julian), CE years converted from the Hijri", sources: [source/al-aalam, source/shadharat-dhahab, source/wikidata] }
 relations:
   - { type: died_in, target: place/qus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 sources: [source/al-aalam, source/wikidata]

@@ -13,7 +13,7 @@ gender: male
 roles: [traveler, writer]
 traditions: [sunni]
 born: { edtf: "1304", hijri: "0703", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1374", hijri: "0776", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1377", hijri: "0779", calendar: julian, precision: year, status: debated, derived: true, note: "al-Zirikli (al-A'lam vol. 6 p. 235: 703-779 AH = 1304-1377 CE) and the encyclopedia card of islamenc.com give 779 AH; the Encyclopaedia of Islam (vol. 3 p. 767) leaves 770 or 779 open; Ibn Marzuq, quoted by Ibn Hajar (al-Durar al-kamina 3/481), has him living until 770; the Mawsu'at a'lam al-ulama wa-l-udaba gives 776, which the museum record carried before this correction and which no other source supports. 779 AH runs from May 1377 to April 1378 (Julian)", sources: [source/al-aalam, source/encyclopaedia-of-islam-2, source/durar-kamina-jil-1993, source/mawsuat-a3lam-ulama-adaba] }
 summary:
   ar: "رحّالة مغربي من طنجة، زار أقطارا كثيرة في العالم الإسلامي، وألّف رحلته المشهورة. ولد بطنجة سنة 703هـ، وتذكر دائرة المعارف الإسلامية أن أسفاره جرت في ثماني مراحل من سنة 725هـ إلى 754هـ، وصلت إلى الهند والمالديف والصين وبلاد النيجر. أملى رحلته على ابن جزي بأمر أبي عنان المريني، فأتمّ التدوين سنة 756هـ، ويناقش كاتب المقالة ما في النص من تصرف أدبي وما قد يكون فيه من خيال."
   en: "A Moroccan traveller from Tangier who visited many lands of the Islamic world and wrote his famous travelogue. Born at Tangier in 703 AH, he travelled in eight stages between 725 and 754 AH, according to the Encyclopaedia of Islam, reaching India, the Maldives, China and the Niger country. He dictated the Rihla to Ibn Juzayy at the order of the Marinid Abu Inan, and the writing was finished in 756 AH; the article's author discusses the literary editing and possible imagination in the text."
@@ -39,7 +39,7 @@ relations:
 story_roles:
   - { role: traveller-observer, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 external_ids: { wikidata: "Q7331", biblissima: Q12201, viaf: "90635782" }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/durar-kamina-jil-1993, source/rihla-ibn-battuta-khayriyya-1904, source/rihla-ibn-battuta-ihya-al-ulum-1987, source/encyclopaedia-of-islam-2, source/biblissima, source/wikidata]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam, source/durar-kamina-jil-1993, source/rihla-ibn-battuta-khayriyya-1904, source/rihla-ibn-battuta-ihya-al-ulum-1987, source/encyclopaedia-of-islam-2, source/biblissima, source/wikidata]
 education:
   did_you_know:
     ar: "ابن بطوطة رحّالة من طنجة جاب أقطار العالم الإسلامي، وخلّدت رحلته خبر بلاد وعادات أهلها في القرن الرابع عشر."

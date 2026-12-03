@@ -8,4 +8,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 ## Visión general
 Abu Ali Muhammad ibn al-Hasan ibn al-Muzaffar al-Hatimi al-Baghdadi, filólogo y escritor. Tomó literatura de Abu Umar al-Zahid, cliente de Tha'lab, y un grupo tomó de él, entre ellos el juez al-Tanukhi. {cite:shadharat-dhahab p. 137}
 
-Escribió la "Epístola Hatimiyya", donde explica lo sucedido entre él y al-Mutanabbi respecto a los plagios y las faltas de sus versos. "Shadharat" sitúa su muerte alrededor del año 390 de la Hégira. {cite:shadharat-dhahab p. 137}
+Escribió la "Epístola Hatimiyya", donde explica lo sucedido entre él y al-Mutanabbi respecto a los plagios y las faltas de sus versos. "Shadharat" lo incluye entre los fallecidos del año 388 de la Hégira, igual que Ibn Jallikan y al-Zirikli. {cite:shadharat-dhahab p. 137}
