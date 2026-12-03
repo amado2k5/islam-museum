@@ -2,17 +2,17 @@
 id: event/al-harith-qiqan-42
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/al-harith-qiqan-42.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/al-harith-qiqan-42.md}
 ---
-## Ringkasan
-Al-Harith ibn Murrah al-Abdi [[person/al-harith-ibn-murra|secara sukarela pergi]] ke perbatasan India atas izin Ali, menangkap rampasan dan tawanan, lalu dibunuh bersama sebagian besar rekannya di tanah [[place/qiqan|Al-Qayqan]] pada tahun 42 H. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+[[person/al-harith-ibn-murra|Al-Harith bin Mara Al-Abdi]] Ia berangkat sebagai sukarelawan ke perbatasan India, dengan izin Ali. Ia mengumpulkan rampasan dan tawanan, lalu dibunuh bersama sebagian besar rekan-rekannya di negeri itu [[place/qiqan|Puyuh]] Pada tahun 42 AH. {cite:futuh-buldan-maarif-1407}
 
-## Invasi
-Al-Harith menangkap dan merebut rampasan, dan dalam satu hari ia membagi seribu kepala. {cite:futuh-buldan-maarif-1407}
+## Serangan
+Al-Harith menang, mengambil rampasan dan tawanan, serta membagi seribu kepala tawanan dan ternak dalam satu hari. {cite:futuh-buldan-maarif-1407}
 
-## Pembunuhannya
-Al-Harith dan rekan-rekannya dibunuh di tanah Qayqan kecuali untuk waktu singkat, yaitu pada tahun 42. Qayqan berasal dari tanah Sindh, yang dekat Khorasan. {cite:futuh-buldan-maarif-1407}
+## Kematiannya
+Al-Harith dan rekan-rekannya tewas, kecuali beberapa orang, pada tahun 42. Qaqan berasal dari tanah Sindh di sisi yang menghadap Khorasan. {cite:futuh-buldan-maarif-1407}
 
 ## Catatan
-Tahun 42 dari teks sumber; data tidak mencakup tanggal rinci, sehingga sumber tambahan diperlukan.
+Tahun 42 diambil dari teks asli. Data tidak memuat tanggal rinci, jadi Anda memerlukan sumber tambahan.

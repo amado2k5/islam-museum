@@ -2,12 +2,12 @@
 id: event/asad-ibn-abi-yafur-besieges-al-mudhaykhira-from-rajab-303-ah-and-takes-it-in-rajab-304-ah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/asad-ibn-abi-yafur-besieges-al-mudhaykhira-from-rajab-303-ah-and-takes-it-in-rajab-304-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/asad-ibn-abi-yafur-besieges-al-mudhaykhira-from-rajab-303-ah-and-takes-it-in-rajab-304-ah.md}
 ---
 
-## Ringkasan
-As'ad ibn Abi Ya'far mengepung Al-Mudhaykhirah dari Rajab pada tahun 303 H, lalu memaksa masuk ke sana pada Rajab tahun 304 H dan memasuki Sana'a di Shawwal.
+## Ikhtisar
+Asad ibn Abi Yafur mengepung Al-Mutadhayhira dari Rajab 303 H, merebutnya dengan paksa pada Rajab 304 H, dan memasuki Sana'a di Shawwal.
 
 ## Detail
-As'ad ibn Abi Ya'far meninggalkan Sana'a pada hari Kamis, tanggal sembilan Rajab, 303 H, hingga tiba di Dhamar, kemudian tiba di Kahlan, kemudian ke kekhalifahan Ja'far, di mana orang-orang berkumpul dan bersumpah setia kepadanya, melawan kafir di benteng-benteng dengan usaha besar, memasuki benteng, membunuh banyak orang, dan berlindung di rumah al-Mudhaykhirah dan mengepung mereka di sana. Ketika hari Kamis, tanggal sembilan Rajab, 304 H, dia masuk ke rumah dengan paksa, menangkap orang-orang kafir, dan merebut isinya. Kemudian dia memasuki Sana'a pada hari Idul Fitri di awal Shawwal tahun 304 H.
+Asad bin Abi Yafur meninggalkan Sana'a pada hari Kamis, sembilan malam setelah Rajab 303 H, menuju Dhamar, lalu Kahlan, dan akhirnya ke daerah Ja'far, di mana orang-orang berkumpul dan bersumpah kepadanya. Dia bertarung dengan orang-orang yang disebut kafir dalam Kitab di benteng mereka untuk waktu yang lama, masuk ke benteng-benteng, dan kitab menyebutkan bahwa dia membunuh banyak orang. Dia mendorong mereka ke Al-Mutadhhira dan mengepung mereka di sana. Pada hari Kamis, setelah sembilan malam Rajab 304 H, dia masuk ke rumah dengan paksa, mengambil tawanan, dan mengambil semua yang ada di sana. Dia masuk ke Sana'a untuk festival Iftar pada awal Shawwal 304 H. Kitab menyebutkan hari dan tanggal yang sama, Kamis, tanggal sembilan Rajab, di kedua tahun tersebut.

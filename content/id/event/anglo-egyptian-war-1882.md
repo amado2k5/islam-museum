@@ -1,0 +1,19 @@
+---
+id: event/anglo-egyptian-war-1882
+lang: id
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/anglo-egyptian-war-1882.md}
+---
+## Ringkasan
+Halaman Museum Tentara Nasional Inggris 'Mesir dan Sudan' menampilkan pendudukan Inggris [[place/misr|Mesir]] pada tahun 1882, mereka menyebutnya 'invasi' dan 'pendudukan,' menempatkan kepentingan Inggris sebagai prioritas utama dalam [[place/suez-canal|Terusan Suez]] yang dibuka pada tahun 1869. {cite:nam-egypt-sudan web page, article body} dan tempat-tempat [[person/ahmad-urabi|Ahmed Orabi]] di pusat revolusi yang dimulai pada Mei 1882, diikuti oleh pengeboman laut yang terus-menerus [[place/alexandria|Alexandria]] Dan pendaratan pasukan India Inggris di [[place/ismailia|Ismailia]] Bahkan bukit besar dan pintu masuk [[place/cairo|Kairo]]. {cite:nam-egypt-sudan web page, article body}
+
+## Berita
+Halaman tersebut menyatakan bahwa kepentingan Inggris di Mesir meningkat setelah pembukaan kanal, bahwa pemerintah membeli saham di perusahaan kanal pada tahun 1875, dan bahwa Mesir berutang loyalitas nominal kepada Kekaisaran Ottoman, yang diperintah oleh Khedive, wakil raja Sultan di Istanbul. {cite:nam-egypt-sudan web page, article body} Ia menambahkan bahwa Mesir secara efektif bangkrut pada tahun 1878, bahwa Inggris dan Prancis mengendalikan keuangan dan mengelola negara, serta kemarahan orang Mesir semakin meningkat dengan keputusan Khedive untuk memberhentikan perwira di Tafsafar. {cite:nam-egypt-sudan web page, article body}
+
+Dikatakan bahwa pada Mei 1882, Orabi menggulingkan Khedive dan memimpin revolusi melawan apa yang ia dan pendukungnya anggap campur tangan asing yang tidak beralasan, dengan janji reformasi sosial. {cite:nam-egypt-sudan web page, article body} Ia menambahkan bahwa pemerintah Inggris melihat intervensi militer sebagai sesuatu yang tak terelakkan untuk melindungi kepentingannya, sehingga pengeboman laut terhadap Alexandria dimulai pada Juli 1882, dan bulan berikutnya, pasukan Indian Inggris sebanyak 35.000 orang yang dipimpin Letnan Jenderal Garnet Wolseley memasuki Terusan Suez dan mendarat di Ismailia. {cite:nam-egypt-sudan web page, article body}
+
+Pada 10 September 1882, Orabi memimpin pasukan Mesir melawan Inggris di Kassasin barat Ismailia untuk merebut kanal, dan masalah ini tetap belum terselesaikan hingga bala bantuan Inggris tiba dan menang pada malam hari. {cite:nam-egypt-sudan web page, article body} Pada 13 September 1882, Wolseley mengejutkan orang Mesir setelah perjalanan malam di Tel el-Kebir dan mengusir mereka dari parit. Ketika ia memasuki Kairo keesokan harinya, Orabi dan pasukannya menyerah, otoritas Khedive dipulihkan, dan Inggris tetap berada di Mesir. {cite:nam-egypt-sudan web page, article body}
+
+## Apa yang dikatakan dan apa yang tidak tertulis di halaman
+Halaman tersebut adalah pameran Museum Angkatan Darat Inggris, yang menggambarkan kampanye tersebut sebagai invasi dan pendudukan serta menjelaskan motifnya dengan istilah seperti "melindungi" kepentingan finansial dan strategis, yang merupakan kata-kata museum tersebut. {cite:nam-egypt-sudan web page, article body} Dokumen ini tidak menyebutkan jumlah pasukan Mesir maupun kerugian Tel al-Kabir, juga tidak menyebutkan Khedive atau pemimpin Mesir lain selain wali baptis. {cite:nam-egypt-sudan web page, article body} Ia tidak menyebut peristiwa itu sebagai "perang Anglo-Mesir," melainkan menjadikannya bab dalam kisah Inggris di Mesir dan Sudan dan beralih ke Perang Mahdi. {cite:nam-egypt-sudan web page, article body} Kartu tersebut tercatat pada tahun 1882, di Tel Kebir, dan selama masa pendudukan. {cite:nam-egypt-sudan web page, article body}

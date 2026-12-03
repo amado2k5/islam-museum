@@ -2,11 +2,11 @@
 id: event/ata-inheritance-cases
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/ata-inheritance-cases.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/ata-inheritance-cases.md}
 ---
-## Ringkasan
-Novel ini mengumpulkan peristiwa tentang pemberian orang yang telah meninggal, ahli waris, dan bayi yang baru lahir. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Laporan ini mengumpulkan kasus-kasus terkait tunjangan (ATA') untuk almarhum, ahli waris, dan bayi baru lahir. {cite:futuh-buldan-maarif-1407}
 
-## Fakta
-[[person/zubayr-ibn-al-awwam|Al-Zubayr ibn Al-Awwam]] berkata kepada [[person/uthman-ibn-affan|Uthman]] setelah kematian [[person/abdullah-ibn-masud|Abdullah ibn Mas'ud]]: Berikan aku hadiah Abdullah, karena keluarganya lebih berhak mendapatkannya daripada kas negara. Al-Zubayr adalah pelaksana wasiat Ibn Mas'ud, jadi ia memberinya lima belas ribu. Umar ibn Abdul Aziz biasa memberikan ahli waris kepada mereka yang pantas menerima hadiahnya tetapi kemudian meninggal. Ia memberikan kepada seorang pria yang meninggal setelah delapan bulan dua pertiga dari hadiahnya. Ali dibawa ke Mandudh, yang menetapkan keberatan. Umar ibn Abd al-Aziz mengonfirmasi Marwan ibn Shuja' saat ia Fatim dengan sepuluh dinar. Al-Husayn ibn Ali atau Al-Hasan ditanya kapan bagian bayi baru lahir jatuh tempo, dan ia berkata: Jika itu dimulai. {cite:futuh-buldan-maarif-1407}
+## Masalah
+Secara anumerta [[person/abdullah-ibn-masud|Abdullah bin Masoud]], [[person/zubayr-ibn-al-awwam|Al-Zubair bin Al-Awwam]] Dia berkata kepada [[person/uthman-ibn-affan|Osman]]: "Berikan aku pengganti Abdullah, karena Yang Mulia memiliki hak lebih besar atas uang tersebut daripada perbendaharaan." Al-Zubayr adalah pelaksana wasiat bin Mas'ud, dan Uthman memberinya lima belas ribu. Umar bin Abdul Aziz biasa memberikan ahli waris seorang pria yang menerima gaji lalu meninggal. Dia memberikan dua pertiga tunjangan kepada seorang pria yang meninggal setelah delapan bulan. Ali membawa seorang anak untuk didaftarkan pada usia seratus tahun. Umar bin Abdul Aziz mendaftarkan Marwan bin Shuja' saat dia masih disapih dengan sepuluh dinar. Al-Husayn bin Ali atau Al-Hasan ditanya kapan bagian bayi baru lahir jatuh tempo, dan dia berkata: "Ketika dia menjerit." {cite:futuh-buldan-maarif-1407}

@@ -2,16 +2,16 @@
 id: event/bedouin-excuse-makers
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/bedouin-excuse-makers.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/bedouin-excuse-makers.md}
 ---
 ## Ringkasan
-Para Badui yang dimaafkan datang dan meminta maaf kepada Nabi, tetapi menurut Ibn Ishaq, Tuhan tidak membenarkan mereka, dan ia menyebutkan bahwa mereka adalah kelompok dari Banu Ghafar. {cite:ibn-hisham-saqqa 4/162}
+Orang Badui datang dan menyampaikan alasan mereka kepada Nabi, tetapi Allah tidak menerima mereka, menurut kata-kata Ibn Ishaq; ia menyebutkan bahwa mereka berasal dari kelompok Banu Ghaffar. {cite:ibn-hisham-saqqa 4/162}
 
-## The Novel
-Para Badui yang dimaafkan datang dan meminta maaf kepadanya, tetapi Allah Yang Maha Kuasa tidak membenarkan mereka menurut pernyataan Ibn Ishaq. {cite:ibn-hisham-saqqa 4/162}
+## Akun
+Para penuntut berasal dari bangsa Badui dan memberinya alasan, tetapi Tuhan tidak menerima mereka — menurut ungkapan Ibn Ishaq. {cite:ibn-hisham-saqqa 4/162}
 
-Ibn Ishaq berkata: Dikatakan kepada saya bahwa mereka adalah kelompok dari Banu Ghafar. {cite:ibn-hisham-saqqa 4/162}
+Ibn Ishaq berkata: Dikatakan kepada saya bahwa mereka berasal dari kelompok Banu Ghaffar. {cite:ibn-hisham-saqqa 4/162}
 
 ## Tanda-tanda keperawatan dan keraguan
-- Ibn Ishaq berkata: "Dikatakan kepada saya bahwa mereka adalah kelompok dari Banu Ghafar"; frasa 'Tanur' (hal. 162).
+- Ibn Ishaq berkata: "Ia menyebutkan kepada saya bahwa mereka berasal dari kelompok Banu Ghafr" — yang merupakan tanda penularan yang lemah (hal. 162).

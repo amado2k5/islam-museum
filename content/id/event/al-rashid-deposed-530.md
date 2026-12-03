@@ -2,11 +2,11 @@
 id: event/al-rashid-deposed-530
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/al-rashid-deposed-530.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/al-rashid-deposed-530.md}
 ---
 ## Ringkasan
-Pada tahun 530 H, terjadi perselisihan antara Sultan Mas'ud dan Khalifah Al-Rashid Billah, sehingga pasukan dikumpulkan dan khalifah pergi ke Mosul {cite:shadharat-dhahab p. 574}.
+Pada tahun 530 H, terjadi konflik antara Sultan Mas'ud dan Khalifah al-Rashid Billah. Pasukan dikumpulkan, dan penerusnya pergi ke Mosul {cite:shadharat-dhahab p. 574}.
 
-## Khul' dan Kesetiaan
-Sultan Mas'ud memasuki Baghdad dan menguasai rumah kekhalifahan. Garis keturunan ayah khalifah disampaikan bahwa siapa pun yang meninggalkan Baghdad untuk melawan sultan telah turun tahta. Para ahli hukum mengeluarkan fatwa untuk menggulingkannya, sehingga ia digulingkan pada hari Senin, tanggal enam belas Dhu al-Qi'dah, oleh keputusan penguasa dan para ahli hukum. Pamannya al-Muqtafi li-Amr Allah dipanggil, dan ia diikrarkan setia kepada kekhalifahan dalam satu hari, dan orang-orang terkejut dengan hal ini {cite:shadharat-dhahab p. 574}.
+## Pemecatan dan Loyalitas
+Sultan Mas'ud memasuki Baghdad dan merebut istana kekhalifahan. Ia membawa dokumen dari ayah khalifah al-Mustarshid yang menyatakan bahwa siapa pun yang meninggalkan Baghdad untuk melawan sultan telah turun tahta. Beberapa ahli hukum mengeluarkan putusan, dan Rashid diberhentikan pada hari Senin, tanggal 16 Dhu al-Qi'dah, atas keputusan hakim dan pendapat para ahli hukum. Pamannya al-Muqtafi li Amr Allah dipanggil dan diberikan kekhalifahan pada hari yang sama, yang mengejutkan rakyat {cite:shadharat-dhahab p. 574}.
