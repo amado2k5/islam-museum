@@ -12,5 +12,5 @@ Abd al-Masih ibn Amr ibn Qays ibn Hayyan ibn Buqayla. El nombre de Buqayla era a
 ## Negociando por el pueblo de al-Hira
 Al-Baladhuri dice que estaba de edad avanzada cuando fue a ver a Khalid ibn al-Walid para negociar en nombre del pueblo de al-Hira, y tuvo lugar un conocido intercambio entre ellos. Acordaron que se pagarían cien mil cada año, y fue el primer dinero transportado de Irak a Medina, en el año 12 H. {cite:futuh-buldan-maarif-1407 p.339} Véase [[event/conquest-of-al-hira|la conquista de al-Hira]].
 
-## Notas para investigadores
-- Puede que sea la misma persona que la entrada sobre [[person/abd-al-masih-ibn-buqayla|Abd al-Masih ibn Buqayla]], o un duplicado de ella. Esto necesita ser revisado.
+## Guiándolo a la tierra de Kufa
+Al-Baladhuri relata que llegó a Sa'd y le dijo que le mostraría un terreno que descendía del desierto y se elevaba sobre la llanura. Luego le mostró el emplazamiento de la actual Kufa, que se llamaba Sursistán. {cite:futuh-buldan-maarif-1407 p.388}

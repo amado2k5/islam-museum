@@ -14,4 +14,7 @@ Al-Maqqari raconte qu'al-Nasir était dévoué à la construction jusqu'à ce qu
 
 Al-Maqqari raconte qu'al-Nasir était en colère contre Mundhir et jura de ne pas prier la prière du vendredi derrière lui, mais qu'il refusa de le congédier lorsque son fils al-Hakam le lui demanda, disant qu'il avait honte devant Dieu de perdre un intercesseur comme lui dans sa piété et sa sincérité. {cite:nafh-tib-maqqari p. 606-607}
 
-Note : le musée conserve une autre inscription dédiée à cette personne, [[person/mundhir-ibn-said-al-balluti|Mundhir ibn Sa'id al-Balluti]], et les deux doivent être examinés pour fusion.
+## L'ambassade de Constantinople de l'an 336 AH
+Mundhir ibn Sa'id al-Balluti, juge et prédicateur de Cordoue à l'époque d'al-Nasir. Al-Maqqari raconte qu'al-Nasir célébra l'arrivée des envoyés du seigneur de Constantinople en 336 H et ordonna aux prédicateurs de prêcher, mais ils trébuchairent. Mundhir se leva sans se préparer, prêcha et récita un long poème qu'il improvisa. {cite:nafh-tib-maqqari p. 401}
+
+Al-Maqqari raconte que les gens s'émerveillaient de lui, et qu'al-Nasir fut impressionné par lui puis le fit juger. Il ajoute que son sermon de ce jour-là est transmis dans les livres d'Ibn Hayyan et d'autres. {cite:nafh-tib-maqqari p. 401}
