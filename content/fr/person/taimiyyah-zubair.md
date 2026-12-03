@@ -2,13 +2,13 @@
 id: person/taimiyyah-zubair
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/taimiyyah-zubair.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/taimiyyah-zubair.md}
 ---
-# Taimiyyah Zubair
+# Taymiyyah Zubair
 
 ## Résumé
-Taimiyyah Zubair est enseignante en études du Coran et des Hadiths à l'Institut AlHuda. Elle est la fille du Dr Idrees Zubair et du Dr Farhat Hashmi, fondateurs d'Al Huda International, et ses conférences enregistrées sont diffusées par Muslim Central dans un flux de plus de quatre mille épisodes. {cite:listennotes-taimiyyah-zubair}
+Taymiyyah Zubair est chargée de cours en études coraniques et de hadith à l'Institut Al-Huda. Elle est la fille du Dr Idris Zubair et du Dr Farhat Hashimi, fondateurs d'Al-Huda International, et ses conférences enregistrées sont diffusées sur Al-Muslim Central en plus de quatre mille épisodes. {cite:listennotes-taimiyyah-zubair}
 
-## Formation et enseignement
-Elle a achevé sa première étude de la traduction et du tafseer du Coran à l'adolescence, sous la supervision de ses parents, puis a étudié formellement la grammaire arabe, le fiqh, l'histoire et le tafseer, à nouveau auprès de ses parents. Son catalogue de conférences est organisé autour du texte du Coran, partie par partie, accompagnée de séries thématiques. {cite:podcastapp-taimiyyah-zubair} Elle est mère de deux enfants. {cite:listennotes-taimiyyah-zubair}
+## Formation et éducation
+Il a terminé ses premières études de traduction et d'interprétation coraniques au milieu de son adolescence, sous la direction de ses parents, puis a officiellement étudié la grammaire, le droit, l'histoire et le tafsir arabes, avant de revenir sous la supervision de ses parents. Son catalogue de conférences est en partie organisé à partir de textes coraniques, ainsi que de séries thématiques. {cite:podcastapp-taimiyyah-zubair} Elle est mère de deux enfants. {cite:listennotes-taimiyyah-zubair}

@@ -2,39 +2,39 @@
 id: person/tahar-haddad
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/tahar-haddad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/tahar-haddad.md}
 ---
 
-# Tahar Haddad
+# Taher Haddad
 
 ## Résumé
 
-Tahar Haddad (1899–1935) était un auteur, syndicaliste, érudit et réformateur tunisien, diplômé de la Zitouna, qui devint une figure majeure du mouvement ouvrier tunisien et, surtout, un pionnier du féminisme tunisien. {cite:wikipedia-tahar-haddad-en}
+Tahar Al-Haddad (1899–1935) était un écrivain, syndicaliste, chercheur et réformateur tunisien. Il fut diplômé de la mosquée Al-Zaytuna en 1920. Il fut l'un des leaders du mouvement syndical tunisien en pleine expansion et est principalement connu comme un pionnier dans la défense des droits des femmes tunisiennes.{cite:wikipedia-tahar-haddad-en}
 
-## Éducation
+## Jeunesse et éducation
 
-Né à Tunis le 4 décembre 1899 dans une famille modeste originaire d'El Hamma, dans le sud — certaines sources attribuent à tort El Hamma lui-même comme lieu de naissance — Haddad fut éduqué dans une école traditionnelle pendant six ans avant d'entrer à la Zitouna en 1911 ; il fut diplômé en 1920, après avoir étudié le droit islamique. {cite:wikipedia-tahar-haddad-fr} {cite:wikipedia-tahar-haddad-en} Il devint notaire mais abandonna cette carrière. {cite:wikipedia-tahar-haddad-en}
+Al-Haddad est né à Tunis, la capitale, le 4 décembre 1899, dans une famille modeste originaire d'Al-Hamma dans le sud — et certaines sources attribuent à tort Al-Hamma à son propre lieu de naissance — il étudia dans une école traditionnelle pendant six ans, puis rejoignit la mosquée Al-Zaytuna en 1911 et en obtint son diplôme en 1920 après avoir étudié la charia.{cite:wikipedia-tahar-haddad-fr}{cite:wikipedia-tahar-haddad-ar} Il travailla comme notaire (notaire témoin) mais quitta ensuite cette profession.{cite:wikipedia-tahar-haddad-en}
 
-## Le mouvement ouvrier
+## Mouvement syndical
 
-Haddad rejoignit le parti Destour dès sa fondation et prit en charge sa propagande, mais partit rapidement, insatisfait de sa direction et de son attitude envers le mouvement ouvrier. {cite:wikipedia-tahar-haddad-fr} {cite:wikipedia-tahar-haddad-en} Avec Mohamed Ali El Hammi, il fonda l'Association de coopération économique en juin 1924 et contribua à la création de la Confédération générale des travailleurs tunisiens (CGTT) en décembre de la même année. {cite:wikipedia-tahar-haddad-fr} En 1927, il publia Les Travailleurs tunisiens et l'émergence du mouvement ouvrier, un programme visant à améliorer les conditions de travail des travailleurs. {cite:wikipedia-tahar-haddad-fr} {cite:wikipedia-tahar-haddad-ar}
+Haddad rejoignit le Parti constitutionnel libre lors de sa fondation et commença à y mener de la propagande, mais il partit bientôt insatisfait de son leadership et de son attitude envers le mouvement ouvrier.{cite:wikipedia-tahar-haddad-fr}{cite:wikipedia-tahar-haddad-en} Il fonda l'Association de coopération économique avec Mohamed Ali Al-Hami en juin 1924 et participa à la fondation de l'Union monétaire commune tunisienne en décembre de la même année.{cite:wikipedia-tahar-haddad-fr}{cite:wikipedia-tahar-haddad-ar} En 1927, il publia son livre « Les travailleurs tunisiens et l'émergence du mouvement syndical », un programme visant à améliorer les conditions de travail des travailleurs.{cite:wikipedia-tahar-haddad-fr}{cite:wikipedia-tahar-haddad-ar}
 
-## Nos femmes dans la charia et la société
+## « Nos femmes dans la charia et la société »
 
-Son livre le plus célèbre, publié en 1930, plaidait, à partir de citations du Coran, pour l'émancipation des femmes tunisiennes : protection contre la répudiation, droit de refuser la polygamie et de choisir un mari, éducation, et même égalité dans les parts d'héritage. {cite:wikipedia-tahar-haddad-fr} L'article français décrit sa méthode comme une lecture moderniste du Coran et un appel à revenir à l'ijtihad, s'appuyant sur ce qui correspond à la charia ; l'article anglais, citant Qantara, le présente comme un érudit islamique « loyal au Coran ». {cite:wikipedia-tahar-haddad-fr} {cite:wikipedia-tahar-haddad-en} Le livre provoqua un tollé : l'establishment de Zitouna et les conservateurs de Destour menèrent une campagne de diffamation contre lui, Mohamed Salah Ben Mrad rédigea une réfutation cinglante, et des fatwas furent émises le déclarant hérétique, certaines allant jusqu'à le déclarer apostat — des verdicts consignés ici comme les jugements de ses opposants, et non ceux du musée. {cite:wikipedia-tahar-haddad-en} {cite:wikipedia-tahar-haddad-fr}
+Dans son livre le plus célèbre, publié en 1930, Haddad, qui s'appuyait sur des textes coraniques, appelait à la libération des femmes tunisiennes : leur protection contre le divorce arbitraire, leur droit de rejeter la polygamie, de choisir un mari, de les éduquer, et même l'égalité en matière d'héritage.{cite:wikipedia-tahar-haddad-fr} L'article français décrit son approche comme une lecture moderniste du Coran et un appel à la relance de l'ijtihad en fonction de ce qui est en accord avec la charia, tandis que l'article anglais le décrit en citant le site Qantara comme « un chercheur islamique dévoué au Coran ».{cite:wikipedia-tahar-haddad-fr}{cite:wikipedia-tahar-haddad-en} Ce livre provoqua un énorme tollé : la fondation constitutionnelle Zaytuna, conservatrice et conservatrice, lança une campagne de diffamation contre lui, Muhammad Saleh ibn Murad rédigea une réponse cinglante, et une fatwa fut émise le déclarant apostat — c'est la décision de ses opposants, ici consignée comme la leur, et non celle du musée.{cite:wikipedia-tahar-haddad-en}{cite:wikipedia-tahar-haddad-fr}
 
-## Dernières années et décès
+## Ses dernières années et sa mort
 
-Haddad fut rejeté, insulté dans la rue, interdit de poursuivre ses études de droit et de se marier, et se retira de la vie publique. {cite:wikipedia-tahar-haddad-en} {cite:wikipedia-tahar-haddad-fr} Il mourut le 7 décembre 1935 ; les textes anglais et français indiquent qu'il mourut en exil après avoir quitté la Tunisie, tandis que les propres catégories de l'article français indiquent son lieu de décès inconnu et placent son inhumation au cimetière de Djellaz à Tunis.{cite:wikipedia-tahar-haddad-en}{cite:wikipedia-tahar-haddad-fr}
+Il refusa de faire son deuil, fut insulté dans la rue, et il lui fut interdit de poursuivre ses études de droit et de se marier, si bien qu'il se retira de la vie publique.{cite:wikipedia-tahar-haddad-en}{cite:wikipedia-tahar-haddad-fr} Il mourut le 7 décembre 1935 ; Des articles anglais et français indiquent qu'il mourut en exil après avoir quitté la Tunisie, tandis que la classification française elle-même indique que le lieu de décès est inconnu et place son inhumation au cimetière de Jelaz en Tunisie.{cite:wikipedia-tahar-haddad-en}{cite:wikipedia-tahar-haddad-fr}
 
-## Héritage
+## L'impact
 
-Quelques années après sa mort, Haddad fut réhabilité. Ses idées influencèrent les rédacteurs du Code du statut civil tunisien de 1956, la réforme emblématique de Habib Bourguiba, qui interdisait la polygamie et la répudiation et sécularisait le droit de la famille. {cite:wikipedia-tahar-haddad-en} {cite:wikipedia-tahar-haddad-fr} Il fut nommé à titre posthume Grand Officier de l'Ordre de la République lors du quatre-vingtième anniversaire de sa mort. {cite:wikipedia-tahar-haddad-en}
+Le deuil fut rétabli des années après sa mort, et ses idées influencèrent les auteurs du Code tunisien du statut personnel en 1956, la réforme la plus marquante d'Habib Bourguiba, qui interdisait la polygamie et le divorce arbitraire et sécularisa le droit de la famille.{cite:wikipedia-tahar-haddad-en}{cite:wikipedia-tahar-haddad-fr} Il fut promu à titre posthume au rang de Grand Officier de l'Ordre de la République lors du quatre-vingtième anniversaire de sa mort.{cite:wikipedia-tahar-haddad-en}
 
 ## Références
 
-- Wikipédia en anglais, « Tahar Haddad ». {cite:wikipedia-tahar-haddad-en}
-- Wikipédia arabe, « Al-Tahir al-Haddad ». {cite:wikipedia-tahar-haddad-ar}
-- Wikipédia français, « Tahar Haddad ». {cite:wikipedia-tahar-haddad-fr}
-- Wikidata, Q969533. {cite:wikidata-tahar-haddad}
+- Wikipédia arabe, « Al-Taher al-Haddad ».{cite:wikipedia-tahar-haddad-ar}
+- Wikipédia en anglais, « Tahar Haddad ».{cite:wikipedia-tahar-haddad-en}
+- Wikipedia Prancis, « Tahar Haddad ».{cite:wikipedia-tahar-haddad-fr}
+- Wikidata, Q969533.{cite:wikidata-tahar-haddad}

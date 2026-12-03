@@ -2,20 +2,22 @@
 id: person/suraqa-ibn-malik
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/suraqa-ibn-malik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/suraqa-ibn-malik.md}
 ---
 
 ## Résumé
-Suraqa ibn Malik ibn Juashum al-Mudlaji est connu pour la poursuite et l'octroi de sauf-conduit sur la route de l'Hijra. {cite:mubarakpuri-raheeq pp.168-169}.
+Suraqa bin Malik bin Ja'shm Al-Mudlaji, propriétaire du site de poursuite et de sécurité sur la route migratoire {cite:mubarakpuri-raheeq pp.168-169}.
 
-## La poursuite
-Un homme de son propre peuple lui dit qu'il avait aperçu des formes sombres sur la côte, qu'il pensait être celles de Muhammad et de ses compagnons. Suraqa le repoussa, puis prit sa lance et partit réclamer le prix de cent chameaux. Il rattrapa les deux voyageurs, comme l'ajoute le Zad al-Maad, le troisième jour après leur départ, alors qu'ils montaient de Qudayd. {cite:mubarakpuri-raheeq pp.168-169} {cite:zad-al-maad}.
+## La Poursuite
+Un homme de son peuple raconta avoir vu une chameau noire sur la plage que Muhammad et ses compagnons pensaient appartenir à Qaid, alors ils l'allèrent puis allèrent avec leurs lances demander une récompense de cent chameaux ; de leur droit — pour ajouter à la provision de la résurrection — ils furent les deux grimpeurs de Qaid, le troisième jour suivant leur départ {cite:mubarakpuri-raheeq pp.168-169} {cite:zad-al-maad}.
 
-Son cheval trébucha, et ses pattes avant s'enfoncèrent dans le sol jusqu'aux genoux. Il jeta au sort avec les flèches et le résultat fut celui qu'il n'aimait pas. Il leur demanda alors un sauf-conduit, et ils s'arrêtèrent. {cite:mubarakpuri-raheeq p.168}. Il leur dit que son peuple avait mis un sang d'argent sur eux. Il leur offrit des provisions et des biens, mais ils ne lui prirent rien. Ils répondirent : « Gardez cela de nous. » Il leur demanda une lettre de sauf-conduit, et le Prophète ordonna [[person/amir-ibn-fuhayra|à Amir ibn Fuhayra]] de la rédiger pour lui sur un morceau de cuir. {cite:mubarakpuri-raheeq p.169}.
+Son cheval trébucha sur lui, et il posa sa main sur le sol jusqu'à ce qu'elle atteigne ses genoux. Il jura sur les serviteurs, et ceux qu'il n'aimait pas sortirent. Il les appela à l'abri, et ils s'arrêtèrent {cite:mubarakpuri-raheeq p.168}. Il leur dit que son peuple avait placé de l'argent sanglant parmi eux, et qu'il offrit des provisions et des richesses, mais ils ne les retenirent pas. Ils répondirent : « Plus légers que nous. » Alors il demanda une garantie, et le Prophète ordonna [[person/amir-ibn-fuhayra|Amer bin Fuhaira]] Alors il l'a écrit pour elle dans un texte d'Adam {cite:mubarakpuri-raheeq p.169}.
 
-## « Un garde pour eux deux »
-Suraqa retourna et trouva les gens encore en train de chercher. Il leur dit : « J'ai réglé l'affaire pour vous ; Je me suis occupé de ce qui est ici. » Il avait travaillé dur contre les voyageurs au début de la journée, et à la fin il les gardait. {cite:mubarakpuri-raheeq p.169} {cite:zad-al-maad}. La tradition veut que son apparence, telle que Quraysh le voyait, leur apportait du rassurement devant Badr, sous forme de récit narratif. {cite:mubarakpuri-raheeq pp.168-169}.
+## « Leurs tuteurs »
+Il revint, trouva les gens qui cherchaient et commença à dire : Je vous ai annoncé la nouvelle, vous en avez assez de ce qu'il y a ici ; et il devint leur gardien au début et à la fin de la journée {cite:mubarakpuri-raheeq p.169} {cite:zad-al-maad}. Il est mentionné dans l'héritage que son apparition sous sa forme était ce que Quraysh considérait comme leur garantie devant Badr — comme le rapporte le rapport rapporté {cite:mubarakpuri-raheeq pp.168-169}.
 
-## Rejoindre le Prophète pendant l'Héjra
-Il rejoignit le Prophète et Abu Bakr, espérant la récompense. Lorsqu'il entendit le Prophète réciter, les pattes avant de son cheval s'enfoncèrent dans le sol. Il demanda un sauf-conduit, et le Prophète lui écrivit une lettre de sauf-conduit sur un morceau de cuir. Il retourna ensuite et dit au peuple qu'il s'était occupé de ce qui s'y trouvait. ([[event/hijra-journey-to-medina|le voyage de l'Hijra]]) {cite:mubarakpuri-raheeq p.168} {cite:mubarakpuri-raheeq p.169}.
+
+
+## Son amitié avec le Prophète pendant la migration (Al-Raheeq Al-Makhutum, pp. 168–169)
+Il rejoignit le Prophète et Abu Bakr, espérant recevoir une récompense. En entendant la récitation du Prophète, il leva la main de son cheval au sol, demanda protection, et le Prophète écrivit une lettre de protection sur un fragment d'Adam. Puis il revint et dit au peuple qu'il en avait assez de ce qui se trouvait ici.[[event/hijra-journey-to-medina|Migration Journey]]) {cite:mubarakpuri-raheeq p.168} {cite:mubarakpuri-raheeq p.169}.

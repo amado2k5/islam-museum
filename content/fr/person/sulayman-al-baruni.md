@@ -2,28 +2,28 @@
 id: person/sulayman-al-baruni
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/sulayman-al-baruni.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sulayman-al-baruni.md}
 ---
 
-# Sulayman al-Baruni
+# Suleiman al-Barouni
 
 ## Résumé
 
-Sulayman al-Baruni (vers 1870 – 1er mai 1940) était un érudit, poète et homme d'État libyen ibadi originaire du Jabal Nafusa, figure majeure de la résistance libyenne à l'invasion italienne et par la suite ministre à Oman. {cite:wikipedia-sulayman-al-baruni-en}
+Suleiman Al-Barouni (vers 1870 – 1er mai 1940) était un érudit libyen, poète et homme d'État ibadi originaire du mont Nafusa, l'un des leaders les plus éminents de la résistance contre l'invasion italienne de la Libye, et devint plus tard ministre des Finances à Oman.{cite:wikipedia-sulayman-al-baruni-ar}
 
 ## Éducation
 
-Né vers 1870 au Jabal Nafusa — Wikidata et les catégories de l'article arabe précisent Jadu — dans une famille de savants ibadis, il étudia à Zitouna à Tunis, à al-Azhar au Caire, et au M'zab auprès du savant mozavite ibadi Muhammad ibn Yusuf Atfayyash. {cite:wikipedia-sulayman-al-baruni-en} Au Caire, il dirigea une maison d'édition et publia la revue al-Asad al-Islami. {cite:wikipedia-sulayman-al-baruni-ar}
+Il est né vers 1870 à Jabal Nafusa (Wikidata et les catégories d'articles arabes sont définies comme Jado) dans une famille ibadi instruite. Il étudia à la mosquée Al-Zaytuna en Tunisie et à la mosquée Al-Azhar au Caire, puis à Mzab sous la direction du savant ibadi Muhammad ben Yusuf Atfish. Il établit une imprimerie au Caire et publia le journal « Lion de l'Islam ».{cite:wikipedia-sulayman-al-baruni-ar}
 
 ## Politique et guerre
 
-Après la révolution des Jeunes-Turcs de 1908, il siégea à la Chambre des députés ottomane pour le Jabal Gharbi. {cite:wikipedia-sulayman-al-baruni-en} Lorsque l'Italie envahit la Libye en 1911, il combattit dans la résistance ; vaincu à al-Asaba'a en mars 1913, il revint plus tard comme wali de Tripolitaine nommé par les Ottomans et fut l'un des quatre représentants de la République tripolitaine proclamée en novembre 1918. {cite:wikipedia-sulayman-al-baruni-en}
+Après la Jeunesse Révolution turque de 1908, il devint député des Hautes Terres occidentales au Conseil des envoyés ottomans. Lorsque l'Italie envahit la Libye en 1911, il combattit sur le front de la résistance, et après la défaite des Doigts en mars 1913, il quitta le pays et revint comme gouverneur ottoman de Tripoli à l'Ouest, devenant l'un des quatre représentants de la République tripolitaine déclarée en novembre 1918.{cite:wikipedia-sulayman-al-baruni-en}
 
 ## Exil et décès
 
-Contraint à l'exil définitif en 1921, il s'installa à Oman, où il fut ministre des finances, et mourut à Mumbai le 1er mai 1940 alors qu'il voyageait avec le sultan d'Oman. {cite:wikipedia-sulayman-al-baruni-en} Ses restes furent ramenés en Libye en 1970 et enterrés à Tripoli. {cite:wikipedia-sulayman-al-baruni-en}
+Il fut contraint à son exil final en 1921, s'installant à Amman où il prit la direction du ministère des Finances. Il mourut à Mumbai le 1er mai 1940 (1359 H) alors qu'il voyageait avec le sultan d'Oman. Ses restes furent ramenés en Libye en 1970 et enterrés à Tripoli.{cite:wikipedia-sulayman-al-baruni-en}
 
 ## Références
 
-{{cite:wikipedia-sulayman-al-baruni-en}} {{cite:wikipedia-sulayman-al-baruni-fr}} {{cite:wikipedia-sulayman-al-baruni-ar}}
+{{cite:wikipedia-sulayman-al-baruni-ar}} {{cite:wikipedia-sulayman-al-baruni-en}} {{cite:wikipedia-sulayman-al-baruni-fr}}
