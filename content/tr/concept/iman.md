@@ -2,8 +2,8 @@
 id: concept/iman
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/concept/iman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/iman.md}
 ---
 
 ## Özet
@@ -107,67 +107,70 @@ Bu giriş, Sahih al-Buhari'den doğrulananları, Tahavi inancı, inancın parlak
 
 Şeyh, inancının sarsılmaması konusunda uyarır; bir hizmetkârın bir mektup üzerinden Tanrı'ya ibadet etmesinin ona fayda sağlamadığını söyler {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:18:30}.
 
-Şeyh, ailelerde tanıdık bir örnek verir: namaz kılmayan bir adam ve başörtüsü takmayı reddeden bir kadın, ama yine de büyük ahlakları vardır {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:41:30}. Merak ediyor: İyi karakter, dua ve başörtüsüyle yeter mi? {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:41:30}.
+Şeyh, ailelerde tanıdık bir örnek verir: namaz kılmayan bir adam ve başörtüsü takmayı reddeden bir kadın, ama yine de büyük ahlakları vardır {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:41:30}. ويتساءل: هل يغنيهما حسن الخلق عن الصلاة والحجاب؟ {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:41:30}.
 
-Şeyh, bunu, belirli dersleri reddettiği için okuldan atılan bir öğrenciye benzetir ve bir inananın tüm dini aldığını söyler {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:42:00}. İsrailoğulları'nın Kur'an'ı Kitap'ın bir kısmına inanıp bazılarına inanmadığı için eleştirdikleri belirtilir; sanki biri iki sayfaya inanır, üçüncüsüne inanmazken, biz tüm Kitap'a inanıyoruz {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:42:00}.
+ويشبه الشيخ ذلك بطالب يُفصل من المدرسة لأنه يرفض بعض المواد، ويقول إن المؤمن يأخذ الدين كاملا {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:42:00}. ويذكر أن بني إسرائيل عابَ عليهم القرآن أنهم آمنوا ببعض الكتاب وكفروا ببعضه، فكأن أحدهم يؤمن بصفحتين ويكفر بالثالثة، أما نحن فنؤمن بالكتاب كله {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:42:00}.
 
-## Şeyh Ömer Abdul Kafi'nin dersinden: Yararlar Kitabı'nın Açıklaması (3. Bölüm)
+## من درس الشيخ عمر عبد الكافي: شرح كتاب الفوائد ⁦(الحلقة 3)⁩
 
-Şeyh, inancın hem dışsal hem de gizli anlamları olduğunu söyler: dış formu dilin konuşması ve uzuvların eylemleridir; içsel anlamı ise kalbin inancıdır {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:42:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:43:00}.
+يقول الشيخ إن للإيمان ظاهرا وباطنا: فظاهره قول اللسان وعمل الجوارح، وباطنه تصديق القلب {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:42:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:43:00}.
 
-Şeyh, her müminin Müslüman olduğunu, her Müslümanın inanan olmadığını söyler ve adını vermediği bedeviler hakkında bir ayet aktarır {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:41:30}.
+يقول الشيخ إن كل مؤمن مسلم، وليس كل مسلم مؤمنا، ويستشهد بآية في الأعراب لم يسمّها {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:41:30}.
 
-Şeyh, iç benliğin yalnızca dışa görünür, ancak bazı durumlarda, örneğin kendisi için zorlama ve korku gibi durumlarda ortaya çıkar {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:52:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:53:00}.
+يرى الشيخ أن الباطن لا يظهر إلا بالظاهر إلا في بعض الحالات، كالإكراه والخوف على النفس {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:52:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:53:00}.
 
-Dışa dönük çalışmayı engelsiz bırakmanın iç benliğin yozlaştığının kanıtı olduğuna inanır {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:53:30}.
+ويرى أن ترك العمل الظاهر مع عدم وجود المانع دليل على فساد الباطن {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:53:30}.
 
-Şeyh, itaatin inancı artırdığını, günahın ise onu azalttığını ve sahibini harekete geçirmeye teşvik etmeyen herhangi bir inancın şüpheye açık olduğunu söyler {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:55:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:56:00}.
+يقول الشيخ إن الطاعة تزيد الإيمان والمعصية تنقصه، وإن كل إيمان لا يبعث صاحبه على العمل يكون موضع شك {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:55:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:56:00}.
 
-## Şeyh Ömer Abdul Kafi'nin dersinden: Yararlar Kitabı'nın Açıklaması (6. Bölüm)
+## من درس الشيخ عمر عبد الكافي: شرح كتاب الفوائد ⁦(الحلقة 6)⁩
 
-Şeyh der ki, iman artar, azalır; itaat artırır, günah azaltır {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep06 01:11:30}.
+يقول الشيخ إن الإيمان يزيد وينقص، فالطاعة تزيده والمعصية تنقصه {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep06 01:11:30}.
 
 :::perspectives
-- **Ehl-sünnet: Henüz kaynağı yok**: Henüz atfedilmedi.
-- **Konuşmacının görüşü (Ömer Abdelkafi)**: Şeyh, inancın artıp azaldığına; itaatin onu artırdığına, günahkarlığın ise azalttığına inanır. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep06 01:11:30}.
-- **Akademik görüş: henüz kaynak yok**: لم يُنسب بعد.
-- **Diğer görüş: henüz kaynak verilmedi**: لم يُنسب بعد.
+- **أهل السنة: لم يُصدر بعد (not yet sourced)**: لم يُنسب بعد.
+- **speaker's view (Omar Abdelkafy)**: يرى الشيخ أن الإيمان يزيد وينقص، تزيده الطاعة وتنقصه المعصية {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep06 01:11:30}.
+- **academic view: not yet sourced**: لم يُنسب بعد.
+- **other view: not yet sourced**: لم يُنسب بعد.
 :::
 
 ## Şeyh Ömer Abdul Kafi'ye Öğreten Kişi: Değerli Din
 
-Şeyh, inancın altmıştan fazla dalı olduğunu, en yüksek dalı 'Allah'tan başka tanrı yoktur' ifadesinin ise yolun zararını kaldırmak olduğunu ve alçakgönüllülüğün bunun bir dalı olduğunu söyler ⁦(needs_source: العدد)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:05:30}. Müslüman topluluğun inançlı insanlara dönmesi gerektiğine, bunların ilkinin şehitlik olduğuna ve Ebu Cahl'in bunun anlamını anladığına inanıyor {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:39:00}.
+يتناول الشيخ شُعَب الإيمان، فيقول إن الإيمان بضعٌ وستون شعبة، أعلاها قول «لا إله إلا الله»، وأدناها إماطة الأذى عن الطريق، وإن الحياء شعبة منه ⁦(needs_source: العدد)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:05:30}. ويرى أن المجتمع المسلم يحتاج أن يعود إلى شعب الإيمان، وأن أولاها الشهادة، وأن أبا جهل فهم معناها {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:39:00}.
 
-Şeyh, inancın sadece görünmeyende var olduğunu, bu yüzden gözlerinin önünde gördüklerine 'İnanıyorum' demek uygun değildir der. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:03:30}. İnancı, bir kabı dolduran ışığa benzetir ve Peygamber'in Muadh'ı kalbinin parıltısına kadar kendisiyle dolu bir iman olarak tanımladığı belirtilir {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:07:00}. İnancın ilk adımının, bir kişinin Rabbini sevmesi olduğuna inanır çünkü O'nun sevgiye daha layık olduğunu ve inancın bu dünyada bir kişi için bir güvenlik olduğunu, ahirette de devam ettiğini düşünür {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:09:00}.
+ويقول الشيخ إن الإيمان لا يكون إلا بالغيب، فلا يصح لغةً أن يقول المرء «أؤمن» بما يراه أمام عينيه {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:03:30}. ويشبّه الإيمان بالنور الذي يملأ الإناء، ويذكر أن النبي وصف معاذا بأن الإيمان امتلأ به إلى مشاشة قلبه {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:07:00}. ويرى أن أول خطوات الإيمان أن يحب الإنسان ربه لأنه أولى بالمحبة، وأن الإيمان أمن للإنسان في الدنيا فيستمر في الآخرة {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:09:00}.
 
-Şeyh, inanç dengesini Şeriata dışsal itaat ile içsel olarak Allah'ın emri ve emrine teslim olmak arasında tutar {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 01:07:30}, ve inancın sadece dış görünüş değil, kalpte yerleşen ve samimiyetle hareket edilen şey olduğunu söyler {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:53:00}. O, ve bu onun kişisel görüşüdür ki, en soylu insanların en sadık kalplere sahip olduğuna ve inananın kalbinin hassas olduğuna inanır {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep04 00:49:30}.
+ويجعل الشيخ ميزان الإيمان في امتثال الشرع ظاهرا والاستسلام لقضاء الله وقدره باطنا {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 01:07:30}، ويقول إن الإيمان ليس مظهرا، وإنما ما استقر في القلب وصدق فيه العمل {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:53:00}. ويرى، وهذا رأي شخصي له، أن أرقى الناس أفئدةً أكثرُهم إيمانا، وأن قلب المؤمن رقيق {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep04 00:49:30}.
 
 :::perspectives
-- **Ehl-sünnet: Henüz kaynağı yok**: Henüz atfedilmedi.
-- **Konuşmacının görüşü (görüşü)**: Şeyh, inanç ile eylem arasındaki ayrımı, yani günahın imanı zarar vermediği iddiasını eleştirir, bunu erteleme düşüncesi olarak tanımlar ve ertelemeyi Müslümanları kafa karışıklığına sürükleyen engellerden biri olarak görür {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:06:30}.
-- **Akademik görüş: henüz kaynak yok**: لم يُنسب بعد.
-- **Diğer görüş: henüz kaynak verilmedi**: لم يُنسب بعد.
+- **أهل السنة: لم يُصدر بعد (not yet sourced)**: لم يُنسب بعد.
+- **speaker's view (opinion)**: ينتقد الشيخ الفصل بين الإيمان والعمل، أي القول بأن المعصية لا تضر مع الإيمان، ويصفه بأنه فكر إرجائي، ويعدّ الإرجاء من العقبات التي أدخلت المسلمين في التيه {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:06:30}.
+- **academic view: not yet sourced**: لم يُنسب بعد.
+- **other view: not yet sourced**: لم يُنسب بعد.
 :::
 
-## Ahmed Farid'in "Tekne" derslerinde
-tahsis eder [[person/ahmad-farid|Ahmed Farid]] Kısa derslerinin ilk on dört dersi [[work/the-boat-ahmad-farid|"Tekne"]] iman için. Bunu, Allah tarafından müminlere bahşedilen büyük bir nimet ve hizmetkârın doğru işlerinden faydalanması için bir şart olarak tanımlar: kim ebeveynlerine saygı gösterir ya da imansız olarak sadaka verirse, Kıyamet Günü'nde bundan fayda görmez; inancını kaybeden ise tüm eylemleri boşa çıkar. {cite:assabile-ahmad-farid the-boat/ep01 00:01:30} {cite:assabile-ahmad-farid the-boat/ep01 00:03:30} {cite:assabile-ahmad-farid the-boat/ep01 00:04:00} Bir hizmetkâr, iki inanç tanıklığıyla İslam'a girer, sonra doğru amallarla iman seviyesine yükselir; bedevilere inancın henüz kalplerine girmediğini bildiren ayeti anlar, iman için umut bırakır. {cite:assabile-ahmad-farid the-boat/ep02 00:02:00} {cite:assabile-ahmad-farid the-boat/ep02 00:02:30} {cite:assabile-ahmad-farid the-boat/ep02 00:03:00}
+## في دروس أحمد فريد «القارب»
+يخصّص [[person/ahmad-farid|أحمد فريد]] الدروس الأربعة عشر الأولى من دروسه القصيرة [[work/the-boat-ahmad-farid|«القارب»]] للإيمان. فيصفه بأنه نعمة عظيمة امتنّ الله بها على المؤمنين، وشرط لانتفاع العبد بأعماله الصالحة: فمن برّ والديه أو تصدّق وهو فاقد للإيمان لا ينتفع بذلك يوم القيامة، ومن فقد الإيمان حبط عمله كله. {cite:assabile-ahmad-farid the-boat/ep01 00:01:30} {cite:assabile-ahmad-farid the-boat/ep01 00:03:30} {cite:assabile-ahmad-farid the-boat/ep01 00:04:00} ويدخل العبد الإسلام بالشهادتين ثم يرتفع بالعمل الصالح إلى رتبة الإيمان، ويفهم الآية التي أخبرت الأعراب أن الإيمان لم يدخل قلوبهم بعد بأنها تترك رجاء دخوله. {cite:assabile-ahmad-farid the-boat/ep02 00:02:00} {cite:assabile-ahmad-farid the-boat/ep02 00:02:30} {cite:assabile-ahmad-farid the-boat/ep02 00:03:00}
 
-Merkezi formu, Kur'an'daki iyi söz alegori ağacıdır: kökleri inancın altı temel ilkesidir, kökleri samimiyet ve azimdir, dalları Allah'a yükselen doğru amallardır ve meyveleri kalpte olgunlaşır; bu yüzden sadece kalbi meyve veren kişi imanın tatlılığını tadar. {cite:assabile-ahmad-farid the-boat/ep03 00:01:30} {cite:assabile-ahmad-farid the-boat/ep03 00:02:00} {cite:assabile-ahmad-farid the-boat/ep03 00:02:30} {cite:assabile-ahmad-farid the-boat/ep03 00:03:00} {cite:assabile-ahmad-farid the-boat/ep03 00:04:00} İman, onun için inananların sığınağıdır: korkuda, nimetlerde, sınavlarda, itaatten sonra ve günahtan sonra. {cite:assabile-ahmad-farid the-boat/ep05 00:01:30} {cite:assabile-ahmad-farid the-boat/ep05 00:02:00} Ağacın büyümesinin nedenleri arasında bahsettiği nedenler şunlardır: Allah'ı tanımak, Kur'an'ı düşünmek, gönüllü namaz kılmak, doğrularla oturmak, Peygamber'i tanımak, İslam'ın erdemlerini bilmek, yaz ağacının yazın çiçek açıp kışın solması gibi iman ortamında yaşamak ve yaratıkları düşünmek yer alır. {cite:assabile-ahmad-farid the-boat/ep09 00:00:30} {cite:assabile-ahmad-farid the-boat/ep10 00:00:30} {cite:assabile-ahmad-farid the-boat/ep10 00:03:30} {cite:assabile-ahmad-farid the-boat/ep11 00:01:00} {cite:assabile-ahmad-farid the-boat/ep13 00:00:30} {cite:assabile-ahmad-farid the-boat/ep14 00:00:30} {cite:assabile-ahmad-farid the-boat/ep14 00:01:00} {cite:assabile-ahmad-farid the-boat/ep14 00:01:30}
+وصورته المركزية شجرة المثل القرآني للكلمة الطيبة: جذورها أصول الإيمان الستة، وساقها الإخلاص والمتابعة، وفروعها الأعمال الصالحة الصاعدة إلى الله، وثمارها تينع في القلب، فلا يذوق حلاوة الإيمان إلا من أثمرت في قلبه. {cite:assabile-ahmad-farid the-boat/ep03 00:01:30} {cite:assabile-ahmad-farid the-boat/ep03 00:02:00} {cite:assabile-ahmad-farid the-boat/ep03 00:02:30} {cite:assabile-ahmad-farid the-boat/ep03 00:03:00} {cite:assabile-ahmad-farid the-boat/ep03 00:04:00} والإيمان عنده ملاذ المؤمنين أيضًا: في الخوف وفي النعمة وفي البلاء وبعد الطاعة وبعد المعصية. {cite:assabile-ahmad-farid the-boat/ep05 00:01:30} {cite:assabile-ahmad-farid the-boat/ep05 00:02:00} ومن أسباب نماء الشجرة التي يذكرها: معرفة الله، وتدبر القرآن، والنوافل، ومجالسة الصالحين، ومعرفة النبي، ومعرفة محاسن الإسلام، والعيش في أجواء الإيمان كما يزدهر شجر الصيف في الصيف ويذبل في الشتاء، والتفكر في المخلوقات. {cite:assabile-ahmad-farid the-boat/ep09 00:00:30} {cite:assabile-ahmad-farid the-boat/ep10 00:00:30} {cite:assabile-ahmad-farid the-boat/ep10 00:03:30} {cite:assabile-ahmad-farid the-boat/ep11 00:01:00} {cite:assabile-ahmad-farid the-boat/ep13 00:00:30} {cite:assabile-ahmad-farid the-boat/ep14 00:00:30} {cite:assabile-ahmad-farid the-boat/ep14 00:01:00} {cite:assabile-ahmad-farid the-boat/ep14 00:01:30}
 
 ## Tomurcuklar için
-İslam'a inanç, inananın Allah'a, Meleklerine, kitaplarına, elçilerine, Ahiret Gün'e ve fermana inanmasıdır. Cebrail, Peygamber'e iman hakkında soru sordu ve o da bu sütunlarla cevap verdi; bunlar bir Müslümanın hayatında yaptığı her şeyin temelini oluşturur.
+الإيمان في الإسلام أن يصدق المؤمن بالله وبملائكته وكتبه ورسله وباليوم الآخر والقدر. سأل جبريل النبي عن الإيمان فأجابه بهذه الأركان، وهي أساس كل ما يعمله المسلم في حياته.
 
 ## Kaşifler için
-Ünlü Cebrayıl hadisinde, melek Peygamber'e iman hakkında sormuş, şöyle demiştir: "Allah'a, Meleklerine, Kitabına, Görüşmesine ve Elçilerine inanmak ve ahiretin dirilişine inanmak." Müslümanlar için iman Kur'an ve Sünnet'te bahsedilen altı sütundan oluşur: Allah'a, Meleklerine, kitaplarına, Elçilerine, Ahiret Gün'e ve kader, hem iyi hem kötü olanlara inanç. Âlimler uzun süredir eylemin inanç kategorisine girip girmediği veya onunla ilişkilendirilip bağlantılı olmadığı konusunda anlaşmazlık içindedir: Sünnilerin çoğu inancın söz ve eylemin artan ve azalan bir şey olduğunu, Murji'ahların ise eylemleri kendi isimlerinden ertelediğini ve Haricilerin bunu vurguladığını söyler. Teologlar arasındaki inanç, aynı hadisteki üç din kategorisi olan İslam ve İhsan'la ilişkilidir.
+في حديث جبريل المشهور سأل الملك النبي عن الإيمان فقال: «أن تؤمن بالله وملائكته وكتابه ولقائه ورسله، وتؤمن بالبعث الآخر». فالإيمان عند المسلمين ستة أركان مذكورة في القرآن والسنة: الإيمان بالله، وملائكته، وكتبه، ورسله، واليوم الآخر، والقدر خيره وشره. وقد اختلف العلماء قديمًا هل العمل داخل في مسمى الإيمان أم مقرون به: فجمهور أهل السنة قالوا الإيمان قول وعمل يزيد وينقص، والمرجئة أخّروا العمل عن مسماه، والخوارج شددوا فيه. ويرتبط الإيمان عند المتكلمين بالإسلام والإحسان وهي أقسام الدين الثلاثة في الحديث نفسه.
 
 ## Öğrenenler İçin
-İslami mirasa inanç, Cebrail hadisinde üç dinin dalından biridir—İslam, iman ve mükemmellik—ve Peygamber bunun altı sütununu açıklar: Allah'a, Meleklerine, kitaplarına, Elçilerine, Kıyamet Günü'ne ve Buhari, Müslüman ve İbn Huzım'ın anlattığı iyi ve kötü kader. Teologlar doğası açısından farklılık göstermiştir: Murji'ah bunun kalbe inanç olduğunu söyler, eylemi geciktirirler. Hadisâlimler ve hukukçular, inancın söz, eylem, eylem, eylem ve inanç olduğunu, birçok kişi için itaati artırdığını ve günahı azalttığını yanıtlarken, Havari ve Mu'tazilciler bunun büyük inancın geçersiz kılınmasını gerektirdiğini — birincisinden sapma ve ikinci sırada iki rütbe arasında bir statü olarak — belirtirler. Konu, inanç istisnası olan 'tam mümin, orijinal münafık ve orijinal kâfir' terimi üzerinde anlaşmazlığa yol açtı, ve Tahawiyyah, Wasitiya ve Lum'ah gibi inanç kitaplarında önemli bir bölüm haline geldi. İnanç dallarının hadisleri — yetmiş beş daldan oluşan — günlük çalışma fikıhına dahil edilir: alçakgönüllülük, dua ve zararı ortadan kaldırmak inancın dallarıdır.
+الإيمان في التراث الإسلامي أحد أقسام الدين الثلاثة في حديث جبريل — الإسلام والإيمان والإحسان — وبيّن النبي أركانه الستة: الإيمان بالله وملائكته وكتبه ورسله واليوم الآخر والقدر خيره وشره، كما في روايات البخاري ومسلم وابن خزيمة. واختلفت فرق المتكلمين في ماهيته: قالت المرجئة إنه التصديق بالقلب وأخّروا العمل، وردّ أهل الحديث والفقهاء بأن الإيمان قول وعمل وقول وعمل واعتقاد يزيد بالطاعة وينقص بالمعصية عند كثير منهم، بينما قالت الخوارج والمعتزلة ما يقتضي انفساخ الإيمان بالكبيرة — خروجًا عند الأولى ومنزلة بين المنزلتين عند الثانية. وتفرعت المسألة إلى خلاف في الاستثناء بالإيمان، وفي مسمى الإيماني الكامل والمنافق والكافر الأصلي، وصارت بابًا كبيرًا في كتب الاعتقاد كالطحاوية والواسطية واللمعة. وتدخل أحاديث شعب الإيمان — التي تعدّ فروعه بضعًا وسبعين — في فقه العمل اليومي: الحياء والصلاة وإماطة الأذى كلها شعب من الإيمان.
 
-## El-Taberi'nin Tafsir'inde: "Görünmeyene inananlar"
-El-Taberi, yorumcuların 'inanırlar' ifadesinin anlamıyla ilgili görüşlerini belirtir: İbn Abbas'tan 'doğru' olmak anlamına geldiğini, El-Rabi' ibn Anes'ten 'korkmak' anlamına geldiğini, El-Zuhri'den inancın eylem olduğunu ve Abdullah ibn Mes'ud'dan imanın inanç olduğunu anlatır. {cite:tafsir-tabari-shakir-v01 p. 234} {cite:tafsir-tabari-shakir-v01 p. 235}
-El-Taberi, Arap dilindeki inancın inanç anlamına geldiğini ortaya koyar: inanan kişiye inandığını söyleyerek söylenir ve inanan kişi eylemiyle inanan olduğunu belirtir. Allah korkusu, eylem sözüne olan inanç anlamına girebilir. Yusuf'un hikayesinden bir ayet alıntı yapar ve bu ayet ifadedeki inanca atıfta bulunur. {cite:tafsir-tabari-shakir-v01 p. 235}
-Al-Taberi, inancın anlamlarını, Tanrı'yı, kitaplarını ve elçilerini kabul etmenin "kapsamlı bir kelime" olduğunu ve ardından bu kabulü gerçekten teyit etmenin bir ifadesinde birleştirir. Ayetin daha iyi yorumunun, insanları söz, inanç ve eylemde görünmeyenin içine inanan olarak tanımlamak olduğuna inanır; çünkü Tanrı, onların inancı anlamsız anlamla sınırlamamıştır. {cite:tafsir-tabari-shakir-v01 p. 235}
+## في تفسير الطبري: «الذين يؤمنون بالغيب»
+يذكر الطبري أقوال المفسرين في معنى «يؤمنون»: فيُروى عن ابن عباس أنه بمعنى «يصدّقون»، وعن الربيع بن أنس أنه بمعنى «يخشون»، وعن الزهري أن الإيمان العمل، وعن عبد الله بن مسعود أن الإيمان التصديق. {cite:tafsir-tabari-shakir-v01 p. 234} {cite:tafsir-tabari-shakir-v01 p. 235}
+ويقرر الطبري أن الإيمان في كلام العرب التصديق، فيُقال للمصدِّق بالقول إنه مؤمن به، ويُقال للمصدِّق قولَه بفعله إنه مؤمن، وأن الخشية من الله قد تدخل في معنى الإيمان الذي هو تصديق القول بالعمل، ويستشهد بآية من قصة يوسف يُراد بها تصديق القول. {cite:tafsir-tabari-shakir-v01 p. 235}
+ويجمع الطبري معاني الإيمان في قوله إنه «كلمة جامعة» للإقرار بالله وكتبه ورسله، ثم تصديق هذا الإقرار بالفعل. ويرى أن الأولى بتأويل الآية وصف القوم بالتصديق بالغيب قولاً واعتقاداً وعملاً، لأن الله لم يحصر وصفهم بالإيمان في معنى دون معنى. {cite:tafsir-tabari-shakir-v01 p. 235}
 
-## Şeyh Ömer Abdul Kafi'nin dersinden: Faydalar Kitabı'nın Açıklaması (Bölüm 10)
+## من درس الشيخ عمر عبد الكافي: شرح كتاب الفوائد ⁦(الحلقة 10)⁩
 
-Şeyh hadisi şöyle anıyor: "Kim 'Allah'tan başka bir tanrı yoktur, cennete girer' derse, üç soru soran Ebu Zerr'in hikayesini anlatır. Kalbinde bir atom kadar kirlilik taşıyan hiç kimsenin Cennete girmeyeceğini belirtir." {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep10 00:19:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep10 00:17:30} ⁦(needs_source: صياغة التسجيل مضطربة)⁩
+يذكر الشيخ حديث «كل من قال لا إله إلا الله يدخل الجنة» وقصة أبي ذر الذي سأل ثلاثًا، ويذكر أنه لا يدخل الجنة من كان في قلبه مثقال ذرة من خبث. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep10 00:19:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep10 00:17:30} ⁦(needs_source: صياغة التسجيل مضطربة)⁩
+
+## İslami İçerik Ansiklopedisi'nde
+تقسم البطاقة الإيمان بالله أقسامًا أولها الإيمان بربوبيته وهو توحيد الله بأفعاله كالخلق والرزق والإحياء والإماتة، وتذكر في بطاقة أخرى أن كل خير في الدنيا والآخرة متوقف على تحقق الإيمان الصحيح وأن به يحيا العبد حياة طيبة. {cite:islamenc 114/20754} {cite:islamenc 114/22463}

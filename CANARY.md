@@ -22,6 +22,7 @@ open a new block on top with the new version and today's date.
 ### Data
 - 150 pages in Turkish (concept), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 150 pages in Turkish (concept), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 150 pages in Turkish (concept), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 150 pages in Turkish (concept, person), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 150 pages in Turkish (person), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 150 pages in Turkish (person), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.

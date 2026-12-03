@@ -2,11 +2,11 @@
 id: concept/ijmal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ijmal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ijmal.md}
 ---
 ## Özet
-İcmal, teologlar arasında usul âlimleri arasında yalnızca anlamında nettir ve Hanefilere göre, ne kastedildiği ancak genel açıdan umut dolu bir açıklamayla bilinir, bu yüzden gizli anlamı sadece düşünceyle bilinmez. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1700} Özet sözler ve eylemlerde görülür ve örnek, Peygamber'in iki rekâtı selamlaması sırasında unutkanlık ile kısalma arasında gerçekleşen eylemdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1700} Sonraki açıklama, uzlaşma yoluyla genellemeye dahil edilmez. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1700}
+Müslümanlar arasındaki ilahiyatçılar için cemaat, anlamı netleşmemiş bir şeydir. Hanefiler ise ancak konuşmacının yorumuyla anlaşılabilir, bu yüzden sadece düşünceyle bulunamaz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1700} Belirsizlik sözlerde veya eylemlerde olabilir; bir eyleme örnek, Peygamber'in iki rekât sonrası söylediği ve namazın kısaltıp kısalmadığı belirsizken söylendiği bir eylemdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1700} Anlaşmayla belirsizlik bırakan her türlü açıklama. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1700}
 
-## Related term: mushkil
-For the Hanafis, if the meaning can be reached by reflection, the word is not mujmal but mushkil, which is a different category. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1700}
+## İlgili terim: Sorun
+Hanefiler için, anlamı düşünmeyle ulaşılabilirse, kelime genel değil, sorunludur ve farklı bir kategoridir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1700}

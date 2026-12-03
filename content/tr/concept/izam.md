@@ -2,27 +2,27 @@
 id: concept/izam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/izam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/izam.md}
 ---
 
 ## Fiiller ve Özellikler
-Yanmış kemikler çürüyür ve kurudur {cite:canon-ibn-sina-print-v1 p.622}
+Yanmış kemikler erir ve kurur {cite:canon-ibn-sina-print-v1 p.622}
 
 ## Süslemeler
-Domuz topuğunun, bir cüzzam üzerine boyandığında faydalı olduğu söylenir {cite:canon-ibn-sina-print-v1 p.622}
+Domuzun topuk kemiğinin vitiligo üzerine yerleştirildiğinde fayda sağladığı söylenir {cite:canon-ibn-sina-print-v1 p.622}
 
 ## Eklem makineleri
-İnsanların kemiklerini sulamanın eklem ağrısına faydalı olduğu söylenir ve bu, Kur'an'da belirtilen bir özelliktir, rehberlik değil {cite:canon-ibn-sina-print-v1 p.622}
+İnsan kemiklerinin içmek için verildiğinde eklem ağrısından faydalandığı söylenir; bu kitapta belirtilen bir iddiadır, tavsiye değil {cite:canon-ibn-sina-print-v1 p.622}
 
 ## Baş organları
-İnsanların kemiklerinin epilepsiyi iyileştirdiği söylenir ve Galen, bir adamın gizlice insanları epilepsilerini gidermek için suladığını ve o kişinin bunu fark ettiğini söylemiştir. Bu sözler rehberliğe değil, Kutsal Yazı'ya atfedilir {cite:canon-ibn-sina-print-v1 p.622}
+İnsan kemiklerinin epilepsiyi iyileştirdiği söylenir ve Gallian, bir adamın gizlice epilepsiyi iyileştirmek için insanlara verdiğini ve o kişinin keşfedildiğini söylemiştir. Bunlar kitaba atfedilen raporlardır, tavsiye değildir {cite:canon-ibn-sina-print-v1 p.622}
 
 ## Gıda organları
-Keçinin topuğunun iki yılanla birlikte dalağı erittiği söylenir {cite:canon-ibn-sina-print-v1 p.622}
+Oksimilde bulunan keçi topuk kemiğinin dalağı çözdüğü söylenir {cite:canon-ibn-sina-print-v1 p.622}
 
 ## Üyelerin Tartışılması
-Yanmış sığır pazarının kanamayı, dizanteri ve karın sıkışmasını durdurduğu söylenir {cite:canon-ibn-sina-print-v1 p.622}
+Yanmış bir boğa bacağının kan akışını, dizanteri ve gevşek bağırsakları durdurduğu söylenir {cite:canon-ibn-sina-print-v1 p.622}
 
 ## Rahim, adet ve paah (kurucunun kararının askıya alınmış başlıklı raporu)
-Keçinin topuğunun Baha'yı rahatsız ettiği söylenirdi {cite:canon-ibn-sina-print-v1 p.622}
+Keçinin topuğunun kemiğinin arzu uyandırdığı söylenir {cite:canon-ibn-sina-print-v1 p.622}

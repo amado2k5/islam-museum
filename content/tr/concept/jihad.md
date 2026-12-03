@@ -2,8 +2,8 @@
 id: concept/jihad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/jihad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/jihad.md}
 ---
 
 ## Özet
@@ -25,3 +25,6 @@ Müslümanlar evlerine girerse, kâfirler onlarla savaşmadan önce İslam'a ça
 ## Kuşatma ve Ateşkes
 
 İmam bir kaleyi kuşattığında, ailesi teslim olana kadar, para verene veya doğru bir hüküm kabul edene kadar onu savunmak zorundadır. Uzlaşma ancak belirli bir süre için izin verilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6612} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6613} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6623}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, cihadı kâfirlerle mücadele etmek için tüm çabayı göstermek olarak tanımlar; ya Allah'ın dinine girip Allah'ın sözünü yüceltmek, ya da onları Müslümanları ve topraklarını ihlal etmekten uzaklaştırmak ve onları inançlı insanlar arasında saymak. {cite:islamenc 114/22401}

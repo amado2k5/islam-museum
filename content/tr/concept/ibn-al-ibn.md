@@ -2,14 +2,14 @@
 id: concept/ibn-al-ibn
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ibn-al-ibn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ibn-al-ibn.md}
 ---
 ## Özet
-Oğlun oğlu, soy ve emzirme açısından oğlun ilk dalından gelen erkektir, ona torun denir ve 'oğul' terimi mecazi olarak kullanılır. O, en büyük oğul tarafından saklanan ve başkalarından saklanan bir 'asib'dir (oğul) ve kendisine bitişik olan kız kardeşleri ve kuzenlerinin oğludur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1458} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459}
+Oğlun oğlu, kan yoluyla ya da tefecilikle olsun, bir oğulun ilk erkek çocuğudur. Ona torun denir ve 'oğul' kelimesi mecazi anlamda kullanılır. O, bir annenin oğludur: en büyük oğul onu, altındakileri dışlar ve baba tarafındaki kız kardeşlerini ve kuzenlerini kendisiyle aynı seviyede durmaya zorlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1458} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459}
 
 ## Genel Değerlendirme
-Hukukçular, oğlun oğlunun 'Asba'at' (yakın akrabalık) ailesinden olduğunu kabul ettiler. Büyükannesinin evliliği nedeniyle vasiliği konusunda farklı görüşler yaşadılar; çoğunluk onun kendisine ait olduğunu kabul etti ve Şafi'i okuluna karşı çıktı. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459}
+Hukukçular, oğlun oğlunun evlilik olarak kabul edildiği konusunda hemfikirdir. Büyükannesiyle evlenmesinin izinli olup olmadığı konusunda görüş ayrılığı yaparlar: çoğunluk bu hakkın ona sahip olduğuna inanırken, Şafiyetler ona katılmaz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459}
 
 ## Arama Konumları
-Miras bölümünde asabit mirası konusundan, evlilikte vasilik meselesinden bahsetmek, evliliğin varisi tartışılırken evlilikteki vasilik meselesi ve asabit verme konularını doğru bağlamda belirtmek. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459}
+Miras payı, ailelere ulaştığında sabit paylar altında değerlendirilir; velayet sahibi olanlarla evlenme hakkı; ve onların bulunduğu yerlerde dışlama kuralları. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459}
