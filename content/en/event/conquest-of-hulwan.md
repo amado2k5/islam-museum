@@ -2,13 +2,14 @@
 id: event/conquest-of-hulwan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/conquest-of-hulwan.md}
 ---
 ## Overview
-al-Baladhuri relates that after the battle of Jalula, Hashim ibn Utba added dense horsemen to [[person/jarir-ibn-abd-allah-al-bajali|Jarir ibn Abd Allah al-Bajali]] to stand between the Muslims and their enemy. Then Sa'd ordered him to advance on Hulwan with about three thousand men. {cite:futuh-buldan-maarif-1407 p.423}
+Al-Baldhouri menceritakan bahwa setelah Pertempuran Jalula, Hashim ibn Utbah menambah kavaleri berat ke [[person/jarir-ibn-abd-allah-al-bajali|Jarir bin Abdullah Al-Bajali]] berdiri di antara Muslim dan musuh mereka. Kemudian Sa'd memerintahkannya maju menuju Helwan dengan sekitar tiga ribu orang. {cite:futuh-buldan-maarif-1407 p.423}
 
 ## The conquest
-When Jarir came near, Yazdegerd fled toward Isfahan. Jarir took [[place/hulwan|Hulwan]] by treaty, and granted its people safety for their lives and property, and that whoever wished to flee should not be molested. {cite:futuh-buldan-maarif-1407 p.423}
+Saat Garir mendekat, Yazdegerd melarikan diri menuju Isfahan. Garir ditangkap [[place/hulwan|Holwan]] Melalui perjanjian, rakyatnya diberikan jaminan atas nyawa dan harta benda mereka, dan mereka yang ingin melarikan diri tidak boleh menjadi korban pelecehan. {cite:futuh-buldan-maarif-1407 p.423}
 
 ## After the conquest
-Jarir left [[person/uzra-ibn-qays-al-bajali|Uzra ibn Qays al-Bajali]] at Hulwan and went toward Dinawar, but did not conquer it. He took Qarmasin on terms like those of Hulwan. Then, on Umar's order, he marched to Abu Musa al-Ash'ari in 19 AH, as al-Baladhuri relates. {cite:futuh-buldan-maarif-1407 p.423}
+Jarrier pergi [[person/uzra-ibn-qays-al-bajali|Ezra bin Qais Al-Bajali]] di Helwan dan menuju Danur, namun ia tidak menyelesaikannya. Ia merebut Qarmasin dalam kondisi yang mirip dengan Helwan. Kemudian, atas perintah Umar, ia berbaris ke Abu Musa al-Ash'ari pada tahun 19 H, seperti yang diceritakan oleh al-Balduri. {cite:futuh-buldan-maarif-1407 p.423}

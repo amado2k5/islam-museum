@@ -2,21 +2,22 @@
 id: event/demolition-of-masjid-al-dirar
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/demolition-of-masjid-al-dirar.md}
 ---
-## Summary
-When the Prophet halted at Dhi Awan returning from Tabuk, news of the mosque reached him; he called Malik ibn al-Dukhshum and Ma'n ibn Adi (or his brother Asim) and ordered them to demolish and burn it. {cite:ibn-hisham-saqqa 4/173-174}
+## Ringkasan
+Ketika Nabi tiba di Dhu Awan dengan sebuah karavan dari Tabuk, ia menerima kabar tentang masjid tersebut. Ia memanggil Malik ibn al-Dakhsham dan Ma'n ibn 'Adi (atau saudaranya 'Asim) dan memerintahkan mereka untuk membongkar dan membakarnya. {cite:ibn-hisham-saqqa 4/173-174}
 
-## The account
-The Prophet halted at Dhi Awan, a place an hour's daylight from Medina. {cite:ibn-hisham-saqqa 4/173} When news of the mosque reached him he called Malik ibn al-Dukhshum, brother of Banu Salim ibn Awf, and Ma'n ibn Adi or his brother Asim ibn Adi, brother of Banu al-Ajlan, and said: go to this mosque whose people are wrongdoers, demolish it and burn it. {cite:ibn-hisham-saqqa 4/174}
+## The Novel
+Nabi tinggal di Dhu Awan, sebuah kota di antara dia dan Madinah, selama satu jam dalam sehari. {cite:ibn-hisham-saqqa 4/173} Ketika ia mendengar kabar tentang masjid itu, ia memanggil Malik ibn al-Dakhsham, saudara Banu Salim ibn Awf, dan Ma'n ibn 'Adi atau saudaranya Asim ibn 'Adi, saudara Banu al-Ajlan, dan berkata: Pergilah ke masjid yang tidak adil ini, bersama penduduknya, hancurkan, dan bakarlah. {cite:ibn-hisham-saqqa 4/174}
 
-## The execution
-They went out swiftly until they reached Banu Salim ibn Awf, Malik's people; Malik said to Ma'n: wait for me while I bring you fire from my family — he took palm fronds, set them alight, and the two went out quickly until they entered the mosque with its people inside, burned it, demolished it, and they scattered from it. {cite:ibn-hisham-saqqa 4/174}
+## Implementasi
+Mereka segera pergi hingga tiba di Banu Salim ibn Awf, yang merupakan suku Malik. Malik berkata kepada Ma'n: Perhatikan aku agar aku bisa membawakan api dari keluargaku. Dia mengambil daun palem dari pohon palem dan membakarnya. Kemudian mereka keluar dengan ganas sampai masuk ke masjid bersama penduduknya, membakarnya, menghancurkannya, dan bersebar dari sana. {cite:ibn-hisham-saqqa 4/174}
 
-## The verse
-Ibn Ishaq said: "and there came down upon them of the Qur'an what came down," citing the verse's opening and then "to the end of the story". The verse is at [[passage/quran-9-107|al-Tawba 107]] and [[passage/quran-9-108|108]] (see the note). {cite:ibn-hisham-saqqa 4/174}
+## Puisi
+Ibn Ishaq berkata: "Dan apa pun yang diwahyukan dari Al-Qur'an telah diwahyukan kepada mereka," dan ia menyebutkan pembukaan ayat itu, lalu "hingga akhir cerita." Dan ayat itu ada di [[passage/quran-9-107|Pertobatan 107]] و [[passage/quran-9-108|108]] (Lihat catatan). {cite:ibn-hisham-saqqa 4/174}
 
 ## Source notes and markers of doubt
-- "Ma'n ibn Adi, or his brother Asim ibn Adi" (p. 174): hesitation over identifying the second man.
-- The museum established 9:107 from the opening expressly cited; 9:108 is inferred from the phrase "to the end of the story" (needs_source).
-- Those who built it are, in the account, "its people" who were in the mosque when it was burned; Ibn Ishaq does not detail what happened to them after they scattered.
+- "Dan Ma'n ibn 'Adi, atau saudaranya Asim ibn 'Adi" (hlm. 174): Ia ragu-ragu untuk menunjuk orang kedua.
+- Museum mencapai ayat 9:107 dari pembukaan eksplisitnya; sedangkan 9:108, diambil dari frasa "hingga akhir cerita." (needs_source).
+- Mereka yang membangunnya dalam narasi adalah keluarganya yang berada di masjid saat masjid dibakar; Ibn Ishaq tidak merinci apa yang terjadi pada mereka setelah mereka dibubarkan.

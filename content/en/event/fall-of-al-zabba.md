@@ -2,14 +2,15 @@
 id: event/fall-of-al-zabba
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/fall-of-al-zabba.md}
 ---
 ## Overview
-Al-Mas'udi relates how al-Zabba, queen of Syria up to the Euphrates, killed [[person/jadhima-al-abrash|Jadhima al-Abrash]], and how she herself fell by the trick of Qasir. {cite:muruj-al-dhahab p. 409-412}
+Al-Mas'udi menceritakan bagaimana ia membunuh Al-Zaba, ratu Suriah, hingga ke Sungai Efrat, [[person/jadhima-al-abrash|Kakek buyut mereka]], dan bagaimana dia sendiri jatuh dengan trik singkat itu. {cite:muruj-al-dhahab p. 409-412}
 
 ## The account
-Al-Mas'udi says that al-Zabba led Jadhima to desire her until he was killed. Then Qasir dug a tunnel under her bed, and came in to her inside a chest carried on a camel, and came out upon her with his sword drawn. Some say that she sucked a ring that contained poison, and said: "By my hand, not by the hand of 'Amr." The city was ruined and the children taken captive. {cite:muruj-al-dhahab p. 409-412}
+Al-Mas'udi mengatakan bahwa Al-Zabba memimpin kakek mereka sesuai keinginannya sampai ia terbunuh. Kemudian ia menggali terowongan di bawah tempat tidurnya, memasukkannya ke dalam kotak yang membawa unta, dan keluar dengan pedang terhunus. Beberapa mengatakan dia menyerap cincin beracun, berkata: "Dengan tanganku, bukan tangan Amr." Kota itu hancur dan anak-anak ditangkap. {cite:muruj-al-dhahab p. 409-412}
 
-He reports that she did to Marid, the fortress of Dumat al-Jandal, and to al-Ablaq, the fortress of Tayma, what she did, until they were beyond her reach. {cite:muruj-al-dhahab p. 409-412}
+Perlu disebutkan bahwa dia melakukan apa yang dia lakukan pada Marid, benteng Dumat al-Jandal, dan wangi benteng Tema, sampai mereka di luar jangkauannya. {cite:muruj-al-dhahab p. 409-412}
 
-This is an account from the pre-Islamic reports, and it rests on the source alone.
+Ini adalah laporan pra-Islam dan hanya mengandalkan sumbernya.
