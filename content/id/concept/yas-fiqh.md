@@ -2,24 +2,22 @@
 id: concept/yas-fiqh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/yas-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/yas-fiqh.md}
 ---
 ## Ringkasan
 
-Keputusasaan
+Yas (Keputusasaan). Kamus, ini adalah nama harfiah dari "Yasa," yang berarti putus asa, kebalikan dari harapan, atau kehilangan harapan; ini juga merujuk pada usia di mana menstruasi berakhir, dan wanita mandul disebut Yasa. Dalam satu dialek, itu berarti pengetahuan. Secara teknis, itu berarti melepaskan harapan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17965}
 
-Definisi: Keputusasaan secara linguistik adalah kata benda verbal 'yaas' yang berarti keputusasaan, berbeda dengan harapan atau penghentian harapan. Istilah ini merujuk pada masa menopause ketika menstruasi berhenti bagi seorang wanita, dan jika seorang wanita menjadi mandul, dia dianggap sebagai keputusasaan. Yas berasal dalam bahasa 'al-nakh'a' dalam bahasa 'al-nakh'. Secara teknis, keputusasaan berarti berakhirnya harapan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17965}
+Keputusasaan atas belas kasihan Tuhan dilarang dan termasuk dosa besar, seperti yang disebutkan dalam ayat Surah Yusuf (ayat 87). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17966}
 
-Putusan tentang keputusasaan atas rahmat Allah: itu adalah hal yang dilarang dan termasuk dosa besar, yang dibuktikan oleh firman Allah dalam Surah Yusuf (ayat 87). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17966}
+Keputusasaan atas air adalah alasan untuk menutup keempat aliran tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17966}
 
-Keputusasaan ketersediaan air: Hanafi, Maliki, Shafi'i, dan Hanbal berpendapat bahwa keputusasaan atas air adalah salah satu penyebab tayammum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17966}
+Pertobatan dari Keputusasaan: Mayoritas (Maliki, Syafi'i, dan pendapat Hanafi) percaya bahwa pertobatan orang yang melihat tanda-tanda kematian tidak diterima, menurut ayat dari Surah An-Nisa (ayat 18). Hanbal menerima pertobatan sampai suara kematian menurut hadits Ibn Umar, dan Ibn Rajab menjelaskan bahwa angin adalah jiwa yang meninggalkan hati, tanpa meninggalkan niat. Sudut pandang Hanbali kedua menerimanya sampai ia melihat malaikat, yaitu penglihatan Hasan dan Mujahid; mereka menyebutkan riwayat Abu Musa dan Ali, dan penilaian Al-Busiri atas hadis Abu Musa lemah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17966} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}
 
-Pertobatan dari keputusasaan: Para ahli hukum berbeda pendapat dalam menerima pertobatan seseorang yang menyaksikan tanda-tanda kematian dan kehilangan harapan dalam hidup. Mayoritas ahli hukum (Maliki, Shafi'i, dan Hanafi menurut pendapat) berpendapat bahwa pertobatan tidak diterima, berdasarkan ayat dalam Surah An-Nisa (ayat 18). Para Hanbal menyatakan bahwa pertobatan diterima selama tidak berkumur, artinya jiwa mencapai tenggorokan, berdasarkan hadis Ibn Umar. Ibn Rajab mengatakan bahwa jiwa meninggalkan hati saat berkumur, tanpa meninggalkan niat. Hanbal memiliki pendapat kedua: menerima apa yang tidak disaksikan malaikat, yaitu pandangan al-Hasan dan Mujahid. Ini disampaikan dari hadis Abu Musa, Ali, dan Ibn Umar, dan al-Busiri menyatakan hadis Abu Musa lemah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17966} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}
+Hanafi (menurut pendapat yang disukai), Hanbalis (menurut aliran pemikiran), dan beberapa Malik percaya bahwa pertobatan seorang mukmin berdosa diterima bahkan pada saat kematian, berbeda dengan keputusasaan mereka yang tidak percaya pada kematian; namun, pandangan Hanbali mengizinkan pertobatan sementara orang tetap sehat secara mental, yang lebih disukai oleh Mutawadiyyah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}
 
-Hanafi dalam Al-Mukhtar, Hanbal dalam aliran pemikiran, dan beberapa Malik berpendapat bahwa pertobatan seorang mukmin yang tidak taat diterima bahkan dalam kasus berkumur, berbeda dengan iman orang yang putus asa yang tidak menerimanya. Mereka mengutip firman Allah dalam Surah Ash-Shura (ayat 25). Hanbalis mengatakan dalam pendapat lain bahwa itu diterima selama orang tersebut bertanggung jawab, dan Al-Mardawi lebih memilih bahwa pandangan yang benar adalah menerimanya selama pikirannya teguh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}
+Era menopause: Para ahli hukum berbeda pendapat apakah ada usia tertentu di mana seorang wanita tidak mengalami menstruasi; beberapa mengatakan tidak ada, sementara yang lain percaya usia tertentu mengakhirinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}
 
-Menopause: Para ahli hukum berbeda pendapat dalam penentuannya; beberapa berpendapat bahwa tidak ada batasan spesifik, sementara yang lain mengatakan seorang wanita memiliki usia tertentu saat mencapai pubertas dan tidak menstruasi setelahnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}
-
-Masa tunggu wanita menopause: Para ahli hukum berpendapat bahwa masa tunggu bagi wanita yang sedang menstruasi karena usianya yang sudah lanjut, dan masa tunggu bagi wanita muda yang belum mengalami menstruasi dan dapat berhubungan seksual adalah tiga bulan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}
+Masa tunggu: Masa tunggu bagi wanita yang telah melewati menstruasinya karena usia, dan bagi gadis yang belum menstruasi dan mampu berhubungan seks, yaitu tiga bulan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17967}

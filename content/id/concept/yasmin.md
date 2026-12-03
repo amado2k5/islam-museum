@@ -2,21 +2,21 @@
 id: concept/yasmin
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/yasmin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/yasmin.md}
 ---
 
 ## Alam dan Temperamen
-Putih lebih panas daripada kuning, dan kuning lebih dari ungu. Umumnya dikatakan panas, kering per detik, seperti yang dikatakan. {cite:canon-ibn-sina-print-v1 p.511}
+Tipe putih lebih panas dari kuning, dan kuning lebih panas dari ungu. Secara keseluruhan, menurut buku ini panas dan kering dengan derajat kedua. {cite:canon-ibn-sina-print-v1 p.511}
 
 ## Sifat-sifat
-Minyak ini menenangkan kelembapan dan memberikan manfaat bagi para sheikh dengan minyaknya. {cite:canon-ibn-sina-print-v1 p.512}
+Melarutkan campuran. Minyaknya bermanfaat bagi lansia saat digunakan. {cite:canon-ibn-sina-print-v1 p.512}
 
-## Ornamen
-Melasma menghilangkan kelembapan dan kekeringan jika wajah dicuci dengan melasma di kamar mandi. Penyakit kuning mewarisi bau berlebihan, yang merupakan pandangan yang dilaporkan seperti yang dilaporkan. {cite:canon-ibn-sina-print-v1 p.512}
+## Dekorasi
+Mencuci wajah dengan freckles di kamar mandi, baik basah maupun kering, menghilangkan bintik-bintik bintik. Buku ini menambahkan bahwa baunya yang sering menyebabkan kulit menguning, klaim yang telah dicatat seperti yang disebutkan. {cite:canon-ibn-sina-print-v1 p.512}
 
 ## Mesin sambungan
-Minyaknya bermanfaat untuk penyakit saraf dingin. {cite:canon-ibn-sina-print-v1 p.512}
+Minyaknya membantu mengobati flu saraf. Sisa garis menjadi buram dalam teks dan telah dihapus. {cite:canon-ibn-sina-print-v1 p.512}
 
-## Organ kepala
-Bau retak, tapi tetap bisa mengatasi sakit kepala yang terbakar seperti yang bisa dibuat. {cite:canon-ibn-sina-print-v1 p.512}
+## Kepala
+Baunya menyebabkan sakit kepala, tetapi menurut buku itu menghilangkan sakit kepala panas saat tercium baunya. {cite:canon-ibn-sina-print-v1 p.512}

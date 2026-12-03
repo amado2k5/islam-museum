@@ -2,11 +2,11 @@
 id: concept/zij-sabi-where-distances-between-stars-are-used
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zij-sabi-where-distances-between-stars-are-used.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/zij-sabi-where-distances-between-stars-are-used.md}
 ---
 ## Ringkasan
-Judul bab ini menyatakan bahwa mengetahui dimensi-dimensi ini sebenarnya berarti mengetahui jarak bulan dari matahari sesuai dengan lintang bulan. Al-Battani menyimpulkan dengan mengatakan bahwa sebagian besar yang dibutuhkan adalah bab ini dalam hal-hal yang berkaitan dengan kelahiran, yaitu yang berkaitan dengan kelahiran, dan kata sebelumnya yang awalnya digunakan dalam pemindaian adalah korupsi. Bab ini bersifat teoretis dalam metodenya, dan praktis dalam dua tujuan: jarak bulan yang terlihat dari matahari dan perhitungan kelahiran. {cite:zij-sabi-nallino-byblion pp.61-65}.
+Judul bab ini menyatakan bahwa jarak ini memberikan jarak sebenarnya bulan dari matahari sesuai dengan lintang bulan, dan Al-Battani menyimpulkan dengan mengatakan bahwa bab ini sangat dibutuhkan dalam mengerjakan kelahiran, yaitu masalah kelahiran; sebuah kata sebelumnya awalnya rusak dalam pemindaian. Bab ini bersifat teoretis dalam metodologinya dan praktis untuk dua tujuan: jarak yang terlihat bulan dari matahari, dan menarik keaslian. {cite:zij-sabi-nallino-byblion pp.61-65}.
 
-## Ujung pintu
-Bab ini berakhir pada titik ini menuju tujuan, lalu bab kedua puluh tujuh dimulai dengan panjang waktu tahun dan pergerakan matahari selama tahun tersebut. {cite:zij-sabi-nallino-byblion p.65}.
+## Akhir Semester
+Bab ini diakhiri dengan nada tentang tujuan tersebut, lalu bab 27 dimulai dengan panjang tahun dan pergerakan matahari di dalamnya. {cite:zij-sabi-nallino-byblion p.65}.

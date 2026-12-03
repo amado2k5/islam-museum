@@ -2,11 +2,11 @@
 id: concept/zij-sabi-shape-of-the-crescent-drawn-by-its-tips
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zij-sabi-shape-of-the-crescent-drawn-by-its-tips.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/zij-sabi-shape-of-the-crescent-drawn-by-its-tips.md}
 ---
 ## Ringkasan
-Al-Battani menggambarkan bulan sabit ini diamati melalui elevasi kedua sisinya dan kemiringannya dari ekliptika, serta jumlah cahaya yang terkandung. Ia menggambar lingkaran bulan dan segmen cahayanya sesuai jaraknya dari matahari secara berbagian, dan mendefinisikan kemiringan kedua sisi sepanjang ekuinoks. {cite:zij-sabi-nallino-byblion p.135}.
+Al-Battani menjelaskan cara menggambar bulan sabit sesuai pandangannya: stabilitas ujungnya, kemiringannya dari sabuk zodiak, dan jumlah cahaya. Ia menggambar bulan dan bagian yang bercahaya di dalamnya sesuai jarak dari matahari pada beberapa bagian, dan menemukan kemiringan kedua ujung sepanjang ekuinoks. {cite:zij-sabi-nallino-byblion p.135}.
 
-## Layanan Bantuan
-Al-Battani membagi lingkaran menjadi dua diagonal dan menggambar garis vertikal dari cakrawala, kemudian menunjukkan bahwa posisi yang dicapai oleh bulan sabit ditentukan oleh titik perpotongan garis-garis tersebut dengan keliling lingkaran, sehingga menentukan jumlah cahaya pada setiap bagian. {cite:zij-sabi-nallino-byblion p.136}.
+## Pedoman
+Lingkaran dibagi oleh dua diagonal dan garis vertikal digambar dari cakrawala; titik yang dicapai bulan sabit tetap di tempat garis-garis ini bertemu dengan lautan, dan jumlah cahaya dibaca pada setiap hitungan bagian. {cite:zij-sabi-nallino-byblion p.136}.
