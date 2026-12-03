@@ -2,12 +2,16 @@
 id: concept/nayruz
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/nayruz.md}
 ---
-## Overview
-Nawruz, according to al-Masudi, is the first day of Farwardin, the first month of the Persians. It lies one hundred and seventy-four days from Mihragan, and among the Persians it is a day of much gladness and festivity, as he describes. {cite:muruj-al-dhahab p.507}
+## Summary
+According to al-Mas'udi, Nowruz is the first day of Farvardimah, the first month of the Persians. There are one hundred seventy-four days between it and the festival, during which they enjoy the joy and festivals mentioned. {cite:muruj-al-dhahab p.507}
 
-## The Mu'tadidi Nawruz
-Ibn al-Jawzi relates that in the year 282 AH al-Mu'tadid ordered that the officials be written to, to stop beginning the collection of the land tax at the Nawruz of the non-Arabs, and to delay it until the eleventh day of June. It was therefore called the Mu'tadidi Nawruz. He notes that the aim was to give people ease and to be gentle with them. {cite:muntazam-ibn-al-jawzi p.153-154}
+## Al-Nayrouz Al-Mu'tadidi
+Ibn al-Jawzi narrates that al-Mu'tadid ordered in 282 AH to write to the governors to abandon the opening of the kharaj in the Persian New Year and to delay it until the eleventh day of June, which was named al-Mu'tadidi Nowruz. It is mentioned that he wanted to entertain and be kind to the people. {cite:muntazam-ibn-al-jawzi p.153-154}
 
-The cause, as they relate it, was that al-Mutawakkil saw green crops in a hunting ground of his, and was told that the Persians had asked permission to collect the tax while the crops had not yet been harvested. He ordered the Nawruz fixed, and appointed an astrologer to take charge of it, but al-Mutawakkil was killed before this was completed. When al-Mu'tadid came to power, he ordered the intercalation, and delayed Nawruz to the eleventh of June to fix it. {cite:muntazam-ibn-al-jawzi p.153-154}
+According to reports, the reason for this was that al-Mutawakkil saw a green crop in his hunting ground, and it was said that the non-Arabs sought permission to collect taxes but crops that had not yet been harvested. He ordered the appointment of Niruz and appointed a miner in charge, but al-Mutawakkil was killed before that was completed. When al-Mu'tadid took charge of the leap year, he delayed the Niruz until the eleventh of June to control it. {cite:muntazam-ibn-al-jawzi p.153-154}
+
+## From pages 201 to 388: Golius's Notes on Nowruz
+Julius mentions from Al-Qazwini that King Jamshid V, one of the Persian kings, was the first to make the beginning of the year a festival, because light and movement began among the Persians on that day {cite:farghani-elements-astronomy p. 265}. On the sixth day of Nowruz, the king would receive gifts, and astrologers would present him with the annals of the year, from which the books giving gifts were called 'grants' or 'Almankh' {cite:farghani-elements-astronomy p. 266}. People used to sprinkle water on the morning of Nowruz, and the text tells the story of the man entering the kingdom after dawn {cite:farghani-elements-astronomy p. 267}.

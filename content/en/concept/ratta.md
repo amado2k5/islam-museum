@@ -2,23 +2,24 @@
 id: concept/ratta
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ratta.md}
 ---
 
 ## Nature
-It is the Indian hazelnut, a fruit in a rattling shell of the hazelnut, which splits open on a seed like the coconut {cite:canon-ibn-sina-print-v1 p.662}
+It is the hazelnut, a fruit with a tense hazelnut shell that splits onto a seed like a coconut {cite:canon-ibn-sina-print-v1 p.662}
 
 ## Temperament
-Hot and dry {cite:canon-ibn-sina-print-v1 p.662}
+hot and dry {cite:canon-ibn-sina-print-v1 p.662}
 
 ## Swellings and pustules
-Smeared on scrofula with vinegar it benefits it {cite:canon-ibn-sina-print-v1 p.662}
+When you brush it on sacrofola with vinegar, it benefits it. {cite:canon-ibn-sina-print-v1 p.662}
 
 ## Wounds and ulcers
-It benefits scab and itching {cite:canon-ibn-sina-print-v1 p.662}
+Benefits scabs and itching {cite:canon-ibn-sina-print-v1 p.662}
 
 ## Joints
-It breaks the harmful winds in the back {cite:canon-ibn-sina-print-v1 p.662}
+Breaks the harmful winds in the rear {cite:canon-ibn-sina-print-v1 p.662}
 
-## Organs of the head
-It is used as a snuff for facial palsy and the benefit of it is great, and likewise it benefits migraine and headache, and is a useful snuff for vertigo, epilepsy, madness and melancholia; its snuff has been tried for facial palsy and moisture and much phlegm ran from the nostrils; and the book says the one with palsy must keep to a dark house {cite:canon-ibn-sina-print-v1 p.662}
+## Head organs
+It is used as a pool to treat facial paralysis, and its benefits are great. It also benefits migraines and headaches. It is a useful pool for dizziness, epilepsy, madness, and depression. I have tried a nista to treat facial paralysis and moisture, and there was a lot of phlegm coming out of the nostrils. The book states that a person with paralysis should stay in a dark house {cite:canon-ibn-sina-print-v1 p.662}

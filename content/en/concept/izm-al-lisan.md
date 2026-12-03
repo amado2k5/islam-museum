@@ -2,11 +2,12 @@
 id: concept/izm-al-lisan
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/izm-al-lisan.md}
 ---
-## Its cause
-The tongue's enlargement may come from prevailing blood or from a great phlegmy relaxing irritating moisture; it may grow so great it leaves the mouth and the mouth cannot hold it; this greatness is given its own mention apart from the tumour chapter for the distinction proper to it {cite:canon-ibn-sina-print-v2 p.257}
-## Its treatment
-The sanguine one and the one from hot matter is treated by keeping up its rubbing with the cutting sour astringents of this kind; the one from moistures by keeping up rubbing of this kind after evacuations, until it returns to its size and the protruding part goes back in (the drug names are left out) {cite:canon-ibn-sina-print-v2 p.257} {cite:canon-ibn-sina-print-v2 p.258}
-## The boys' relaxation
-When the tongue's relaxation occurs in boys, the important task is the diet and feeding on birds and light meats {cite:canon-ibn-sina-print-v2 p.258}
+## Cause
+Tongue enlargement may result from dominant blood or from a large phlegm that soothes the annoying moisture; it may grow to the point where it leaves the mouth and cannot retain it; this bone recalls itself, except for separating the tumor for proper identification {cite:canon-ibn-sina-print-v2 p.257}
+## Processing it
+As for hematological and other hot substances, they are treated by continuing to rub against them using this type of sour clutches; the moisture solution continues to friction after evacuation until it returns to its size and the protruding part returns inward (drug names are left outside the drug). {cite:canon-ibn-sina-print-v2 p.257} {cite:canon-ibn-sina-print-v2 p.258}
+## Relaxation for boys
+When the tongue relaxes in males, the main task is diet and feeding on birds and light meats {cite:canon-ibn-sina-print-v2 p.258}

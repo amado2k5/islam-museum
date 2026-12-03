@@ -2,20 +2,21 @@
 id: concept/mamitha
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mamitha.md}
 ---
 
 ## Nature and selection
-Lumps yellow in colour to black, easily broken, with bitterness and a watery and an earthy substance; the coolness of its wateriness is not severe but like pond water; its origin is a herb at Manbij with a strong scent, a bitter taste and a saffron-coloured juice {cite:canon-ibn-sina-print-v1 p.567}.
+Clusters ranging from yellow to black, easy to break, with bitterness and a watery and earthy substance; its water is not very cold but like pond water; originally from a herb in Manbij with a strong smell, a bitter taste, and its juice is saffron-colored. {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## Temperament
-Cold and dry in the first degree {cite:canon-ibn-sina-print-v1 p.567}.
+Cold and dry first-class {cite:canon-ibn-sina-print-v1 p.567}.
 
-## Actions and properties
-Astringent to a sound degree {cite:canon-ibn-sina-print-v1 p.567}.
+## Verbs and Properties
+Volume clutch {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## Swellings and pustules
-Helpful for thick hot swellings, and it cures erysipelas that is not strong or great in hard bodies, but not the small ones nor in soft bodies, because it over-dries them {cite:canon-ibn-sina-print-v1 p.567}.
+Useful for dense hot swellings, and treats scarlets that are not strong or good in hard bodies, but not small or soft ones, because they dry them out too much {cite:canon-ibn-sina-print-v1 p.567}.
 
-## Eyes
-It helps in remedies for ophthalmia at its onset {cite:canon-ibn-sina-print-v1 p.567}.
+## Eye organs
+Helps treat eye inflammation at its onset {cite:canon-ibn-sina-print-v1 p.567}.

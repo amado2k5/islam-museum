@@ -2,17 +2,12 @@
 id: concept/iwan
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yeomans-islamic-cairo-2006, pp. 116-117"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/iwan.md}
 ---
-## Overview
-The iwan is a vaulted hall open on one side to a courtyard, an ancient architectural feature going back to pre-Islamic Parthian and Sassanian times. {cite:yeomans-islamic-cairo-2006 p.116} Yeomans writes that the introverted plan of iwans facing one another across a court derives from Persia. {cite:yeomans-islamic-cairo-2006 p.116}
+## Summary
+The iwan is a vaulted hall open on one side on a courtyard, an ancient architectural element dating back to Parthian and Sassanian architecture before Islam. {cite:yeomans-islamic-cairo-2006 p.116} Youmans says that the self-contained plan, i.e., iwans meeting around a courtyard, is of Persian origin. {cite:yeomans-islamic-cairo-2006 p.116}
 
-## In the madrasa
-Teaching took place in the iwans: at the [[building/al-madrasa-al-salihiyya-cairo|Salihiyya]] in Cairo (1242) each court had two iwans, on the qibla and north-west sides, with student rooms on the other two; in the northern wing the north-west iwan served the Malikis and the qibla iwan the Shafi'is. {cite:yeomans-islamic-cairo-2006 p.116} {cite:yeomans-islamic-cairo-2006 p.117} Yeomans notes that the Salihiyya was not the first madrasa to bring the iwan courtyard to Egypt but is the earliest surviving one, with great influence on later Cairene architecture; the asymmetry of its plan comes from reconciling existing public streets with the direction of Mecca. {cite:yeomans-islamic-cairo-2006 p.116} {cite:yeomans-islamic-cairo-2006 p.117}
+## At school
+Teaching was conducted in iwans, for in [[building/al-madrasa-al-salihiyya-cairo|Al-Salihiyah School]] In Cairo (1242 AD), each courtyard is dominated by two iwans on the Qibla and northwest sides, with student rooms on the other two sides. The northwestern iwan is designated for the Maliki family, and the qibla iwan is for the Shafi'is in the northern wing. {cite:yeomans-islamic-cairo-2006 p.116} {cite:yeomans-islamic-cairo-2006 p.117} Youmans believes that Al-Salihiya was not the first school to introduce the iwan courtyard into Egypt, but it is the oldest surviving school, and its installation had a profound impact on later Cairo architecture; the asymmetry in its plan is due to the harmony between existing public roads and the direction of the Qibla. {cite:yeomans-islamic-cairo-2006 p.116} {cite:yeomans-islamic-cairo-2006 p.117}

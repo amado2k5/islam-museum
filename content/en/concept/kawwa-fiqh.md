@@ -2,11 +2,12 @@
 id: concept/kawwa-fiqh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/kawwa-fiqh.md}
 ---
 ## Summary
-Kawwa, in lexicon, is a hole in a wall, plural kawat or kuwa, also called rawshan; in law it is an opening made in the wall of a house for light, or a recess cut into it without passing through, for setting goods; some jurists explain it as a niche {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13547}.
+In the dictionary, 'kawa' is a hole in the wall, plural 'kawat' or 'kawa', also called 'roshan'; in the law, it is an opening made in the wall of a house for light, or a hole cut through it without passing through it, for placing goods; some jurists interpret it as a gap {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13547}.
 
-## The general ruling
-Jurists differ on whether a man may act on his own property in a way that harms his neighbour, such as opening a window that looks into the neighbour's house. Some allow it, some forbid it, and others distinguish; the detail is in the entries on neighbourly rights, the wall, use of property and overlooking {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13547}.
+## General Governance
+Jurists differ on whether a man is permitted to dispose of his property in a way that harms his neighbor, such as opening a window overlooking the neighbor's house. Some allow it, some forbid it, and others distinguish; details are found in the entries on neighbor's rights, the wall, the use of the property, and the view {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13547}.
 
