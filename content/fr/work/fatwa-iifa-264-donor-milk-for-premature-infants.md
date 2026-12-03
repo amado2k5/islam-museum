@@ -2,22 +2,22 @@
 id: work/fatwa-iifa-264-donor-milk-for-premature-infants
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/fatwa-iifa-264-donor-milk-for-premature-infants.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/fatwa-iifa-264-donor-milk-for-premature-infants.md}
 ---
 
 ## Résumé
 
-Résolution collective de l'Académie internationale de jurisprudence islamique (Fiqh) sur l'alimentation des nourrissons prématurés avec du lait maternel donné, en mettant en balance les besoins du nourrisson et les règles de parenté liées au lait. {cite:iifa resolution 264}
+La décision collective de l'Académie internationale islamique de Fiqh concernant l'allaitement des bébés prématurés avec du lait de donneur équilibre les besoins de l'enfant en maintenant l'approvisionnement en mahram. {cite:iifa resolution 264}
 
-## Le sujet
+## Arbre de décision
 
-Le conseil de l'Académie a examiné les recherches et les délibérations concernant l'alimentation des nourrissons prématurés avec du lait provenant de donneuses connues ou inconnues. {cite:iifa resolution 264}
+Le Conseil examine les recherches et discussions concernant les bébés prématurés allaités à partir de produits laitiers de donneurs connus ou inconnus. {cite:iifa resolution 264}
 
-## Ce que l'Académie a résolu
+## Ce que la Chambre a décidé
 
-L'Académie a réaffirmé sa résolution 6 (6/2) relative aux lactariums et a défini l'allaitement comme l'ingestion de lait maternel par un enfant de moins de deux ans, que ce soit par le sein ou par voie orale ou nasale. {cite:iifa resolution 264} Elle a défini un enfant prématuré comme un enfant né avant la trente-septième semaine de grossesse et a statué que nourrir un enfant est un devoir familial d'autant plus important pour un enfant prématuré en raison de ses besoins, ce qui implique que les moyens légaux de le nourrir doivent être respectés. {cite:iifa resolution 264} Elle a autorisé les donneuses à exiger la non-publication de toute information les concernant, condition qui doit être respectée ; elle a exigé des entreprises fabriquant des médicaments à base de lait maternel de donneuses pour les enfants prématurés qu'elles informent les familles des enfants de l'identité des donneuses, afin de préserver les liens de parenté ; elle a appelé les autorités à réglementer le don de lait ; et elle a recommandé aux autorités sanitaires d'encourager les initiatives de lactation. {cite:iifa resolution 264}
+L'Assemblée a confirmé la décision n° 6 (6/2) sur les banques de lait, qui définissait l'allaitement comme l'arrivée du lait maternel d'une femme dans l'utérus de l'enfant durant les deux premières années en le sucant du sein ou en le versant dans la bouche ou le nez. {cite:iifa resolution 264} Un bébé prématuré est défini comme une personne née avant d'atteindre trente-sept semaines de grossesse, et il est décidé que l'allaitement est une obligation pour la famille et que les droits des bébés prématurés sont confirmés selon leurs besoins, conservant ainsi des méthodes d'allaitement légitimes. {cite:iifa resolution 264} Cette loi permet aux donneurs de demander que les informations à leur sujet ne soient pas publiées, mais cela doit être respecté, et exige que les entreprises produisant des médicaments issus de donneurs de lait pour bébés prématurés connaissent leur famille afin de tenir le donneur informé. Il a appelé les autorités compétentes à appliquer la réglementation sur les donneurs et a recommandé que les autorités sanitaires encouragent les initiatives en matière d'allaitement. {cite:iifa resolution 264}
 
-## À propos de ce disque
+## À propos de ce record
 
-L'Académie internationale de jurisprudence islamique (IIQ), organe de l'Organisation de la coopération islamique, a adopté cette résolution (n° 264) lors de sa 26e session à Doha (6-10 Dhu al-Qa'da 1446, soit du 4 au 8 mai 2025) et l'a publiée sur iifa-aifi.org. {cite:iifa resolution 264} Le musée conserve ce texte comme document historique attribué à l'organisme ou au savant qui l'a émis ; il n'émet aucune décision juridique propre.
+L'Académie internationale de Fiqh islamique, affiliée à l'Organisation de la coopération islamique, a publié la résolution n° 264 lors de sa 26e session à Doha (6–10 Dhu al-Qi'dah 1446 H, correspondant au 4–8 mai 2025), et l'a publiée sur son site internet iifa-aifi.org. {cite:iifa resolution 264} Le musée consigne ce texte comme un document historique attribué à son auteur et n'émet pas de fatwa.

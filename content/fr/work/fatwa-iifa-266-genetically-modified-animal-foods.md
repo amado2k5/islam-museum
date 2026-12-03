@@ -2,22 +2,22 @@
 id: work/fatwa-iifa-266-genetically-modified-animal-foods
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/fatwa-iifa-266-genetically-modified-animal-foods.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/fatwa-iifa-266-genetically-modified-animal-foods.md}
 ---
 
 ## Résumé
 
-Résolution collective de l'Académie internationale de jurisprudence islamique autorisant les aliments génétiquement modifiés d'origine animale sous trois conditions. {cite:iifa resolution 266}
+Une décision collective de l'Académie internationale de Fiqh islamique autorise la consommation d'aliments animaux génétiquement modifiés selon trois règlements. {cite:iifa resolution 266}
 
-## Le sujet
+## Arbre de décision
 
-Le conseil de l'Académie a examiné les recherches et les délibérations sur les aliments génétiquement modifiés d'origine animale. {cite:iifa resolution 266}
+Le Conseil du Complexe examine les recherches et discussions sur les aliments génétiquement modifiés dérivés d'animaux. {cite:iifa resolution 266}
 
-## Ce que l'Académie a résolu
+## Ce que la Chambre a décidé
 
-L’Académie a défini ces aliments comme des produits issus d’animaux vivants dont le matériel génétique a été modifié par génie génétique, par insertion de gènes provenant d’autres animaux ou par suppression, modification ou réarrangement de gènes. {cite:iifa resolution 266} Elle a noté que ces modifications visent à rendre l’animal plus résistant aux maladies, à améliorer sa valeur nutritionnelle, à accélérer sa croissance ou à l’adapter à des environnements particuliers. {cite:iifa resolution 266} Elle a autorisé leur consommation sous certaines conditions : la modification est effectuée par des méthodes sûres qui ne contreviennent pas à la charia et ne nuisent pas à la santé ; elle a lieu entre deux animaux dont la consommation est licite ; et les informations nécessaires concernant l’aliment modifié et son mode de production sont divulguées. {cite:iifa resolution 266}
+Ce complexe définit cet aliment comme un produit extrait d'animaux vivants dont le matériel génétique a été génétiquement modifié, en introduisant des gènes provenant d'autres animaux ou en supprimant, modifiant ou réarrangeant des gènes. {cite:iifa resolution 266} Il a déclaré que le but de la modification est d'augmenter la résistance des animaux aux parasites, d'améliorer leur valeur nutritionnelle et d'accélérer leur croissance ou leur adaptation à certains environnements. {cite:iifa resolution 266} Ce rapport autorise sa consommation sous certaines conditions : que la transformation soit effectuée en toute sécurité sans enfreindre la charia ni mettre en danger la santé, qu'elle soit entre deux animaux autorisés à consommer, et que les informations nécessaires sur l'aliment transformé et ses méthodes de préparation soient divulguées. {cite:iifa resolution 266}
 
-## À propos de ce disque
+## À propos de ce record
 
-L'Académie internationale de jurisprudence islamique (IIQ), organe de l'Organisation de la coopération islamique, a adopté cette résolution (n° 266) lors de sa 26e session à Doha (6-10 Dhu al-Qa'da 1446, soit du 4 au 8 mai 2025) et l'a publiée sur iifa-aifi.org. {cite:iifa resolution 266} Le musée conserve ce texte comme document historique attribué à l'organisme ou au savant qui l'a émis ; il n'émet aucune décision juridique propre.
+L'Académie internationale de Fiqh islamique, affiliée à l'Organisation de la coopération islamique, a publié la décision n° 266 lors de la vingt-sixième session à Doha (6–10 Dhu al-Qi'dah 1446 H, correspondant au 4–8 mai 2025), et l'a publiée sur son site internet iifa-aifi.org. {cite:iifa resolution 266} Le musée consigne ce texte comme un document historique attribué à son auteur et n'émet pas de fatwa.
