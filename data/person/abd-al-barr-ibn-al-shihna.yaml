@@ -3,6 +3,7 @@ class: person
 label: { ar: "عبد البر ابن الشحنة", en: "'Abd al-Barr Ibn al-Shihna", fr: "'Abd al-Barr Ibn al-Shihna", es: "'Abd al-Barr Ibn al-Shihna", ur: "عبد البر ابن الشہنہ" }
 names:
   - { kind: full, lang: ar, value: "قاضي القضاة بهاء الدين عبد البر بن بهاء الدين ابن الشحنة الحنفي الحلبي" }
+  - { kind: full, lang: ar, value: "قاضي القضاة سري الدين أبو البركات عبد البر بن محمد بن محمد ابن الشحنة الحنفي" }
 gender: male
 roles: [judge, jurist]
 traditions: [sunni]
@@ -25,7 +26,8 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch68
-sources: [source/shadharat-dhahab]
+born: { edtf: "1447/1448", hijri: "0851", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد بحلب سنة إحدى وخمسين وثمانمائة {cite:shadharat-dhahab vol. 10 p. 142}؛ وعند الزركلي 851 = 1448 {cite:al-aalam vol. 3 p. 273}؛ التحويل مشتق.", sources: [source/shadharat-dhahab, source/al-aalam] }
+sources: [source/shadharat-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -42,3 +44,5 @@ occupations:
     sources: [source/shadharat-dhahab]
 relations:
   - { type: lived_in, target: place/aleppo, note: "Place association from the person's nisba/name ⁦(الحلبي)⁩; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
+  - { type: born_in, target: place/aleppo, confidence: high, note: "Born in Aleppo in 851 AH. {cite:shadharat-dhahab vol. 10 p. 142} {cite:al-aalam vol. 3 p. 273}", sources: [source/shadharat-dhahab, source/al-aalam] }
+  - { type: lived_in, target: place/cairo, confidence: medium, note: "Moved to Cairo and later became judge of Cairo. {cite:shadharat-dhahab vol. 10 p. 142} {cite:al-aalam vol. 3 p. 273}", sources: [source/shadharat-dhahab, source/al-aalam] }

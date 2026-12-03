@@ -10,7 +10,7 @@ summary:
   tr: "Mu'tezile teologu ve Şafiî fıkıhçısı Ebu el-Hasan, Hicri 325 civarında doğmuş, Hicri 367/Miladi 978 yılında Rey'e çağrılmış ve Hicri 415/Miladi 1025 yılında vefat etmiştir. Çoğu günümüze ulaşan \"El-Muğni\" ve \"Tathbit Dala'il al-Nubuwwah\" (Peygamberliğin Delillerini Belirtme) adlı eserlerin yazarıdır. {cite:encyclopaedia-of-islam-2 vol. 1 p. 78}"
   id: "Abu al-Hasan, seorang teolog Mu'tazilah dan ahli hukum Syafi'i, lahir sekitar tahun 325 H, dipanggil ke Rayy pada tahun 367 H/978 M, dan wafat pada tahun 415 H/1025 M. Ia menulis kitab \"Al-Mughni,\" yang sebagian besar masih ada hingga kini, dan \"Tathbit Dala'il al-Nubuwwah\" (Menetapkan Bukti-Bukti Kenabian). {cite:encyclopaedia-of-islam-2 vol. 1 p. 78}"
 gender: male
-roles: [theologian]
+roles: [theologian, judge]
 wings: [people]
 born:
   edtf: "0937"
@@ -27,8 +27,8 @@ died:
   precision: year
   status: historical
   derived: false
-  note: "EI gives 415/1025."
-sources: [source/encyclopaedia-of-islam-2]
+  note: "EI gives 415/1025. Al-Zirikli (al-A'lam vol. 3 p. 273) gives 415 AH = 1025 CE, and Ibn al-Imad (Shadharat al-Dhahab vol. 5 p. 78), quoting Ibn Kathir, the month of Dhu al-Qa'da of 415."
+sources: [source/encyclopaedia-of-islam-2, source/al-aalam, source/shadharat-dhahab]
 provenance:
   layer: own-research
   source: "Encyclopaedia of Islam, 2nd ed. (Brill), vol. 1, PDF pp. 78–79; read from Apple Vision OCR"
@@ -43,3 +43,4 @@ occupations:
     sources: [source/encyclopaedia-of-islam-2]
 relations:
   - { type: lived_in, target: place/hamadan, note: "Place association from the person's nisba/name ⁦(الهمذاني)⁩; denotes association, not proven residence.", sources: [source/encyclopaedia-of-islam-2], confidence: low }
+  - { type: died_in, target: place/rayy, confidence: medium, note: "Held the judgeship of Rayy and died there. {cite:al-aalam vol. 3 p. 273}", sources: [source/al-aalam] }

@@ -3,7 +3,7 @@ id: person/aban-ibn-uthman
 lang: ar
 source_lang: ar
 translators: []
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sahih-sira-umari-ulum-hikam-1994 PDF pp. 53", note: "section added to earlier prose" }
+provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sahih-sira-umari-ulum-hikam-1994 PDF pp. 53", note: "section added to earlier prose", enriched_by: "Claude Code subagent (prose-gaps person), claude-sonnet-5-5, run prose-gaps-vast-23: الزركلي، الأعلام، ج1 ص27" }
 ---
 ## موجز
 أبان بن عثمان بن عفان، الإمام الفقيه الأمير أبو سعيد الأموي المدني، بن أمير المؤمنين عثمان بن عفان؛ سمع أباه وزيد بن ثابت، وحدّث عنه عمرو بن دينار والزهري وأبو الزناد وجماعة. {cite:siyar-alam-nubala-ideas-house p.640}
@@ -17,3 +17,9 @@ provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-
 ## في «السيرة النبوية الصحيحة» للعمري
 يضع [[person/akram-diya-al-umari|أكرم ضياء العمري]] أبان بن عثمان بن عفان ⁦(ت 101–105هـ)⁩ أول رواد كتابة السيرة من التابعين في قائمته، ويحكم عليه بأنه «محدث ثقة من التابعين»، ويرى أن تبكير التابعين في كتابة السيرة والصحابة أحياء لم ينكروا عليهم يعطي كتبهم قيمة علمية كبيرة. {cite:sahih-sira-umari-ulum-hikam-1994 p.53}
 
+## عند الزركلي: «الأعلام»
+يترجم له الزركلي ⁦(ت 105هـ = 723م)⁩ باسم أبان بن عثمان بن عفان الأموي القرشي، ويصفه بأنه أول من كتب في السيرة النبوية، وهو ابن الخليفة [[person/uthman-ibn-affan|عثمان]]، ومولده ووفاته في المدينة. {cite:al-aalam vol. 1 p. 27}
+
+ويذكر أنه شارك في [[event/battle-of-the-camel|وقعة الجمل]] مع [[person/aisha|عائشة]]، ثم تقدّم عند خلفاء بني أمية فوُلي إمارة المدينة من سنة 76 إلى سنة 83، وكان من رواة الحديث الثقات ومن فقهاء المدينة أهل الفتوى. ويقول إنه دوّن ما سمعه من أخبار السيرة النبوية والمغازي وسلّمها إلى [[person/sulayman-ibn-abd-al-malik|سليمان بن عبد الملك]] في حجة سنة 82، فأتلفها سليمان. {cite:al-aalam vol. 1 p. 27}
+
+ويضيف أن فيه دعابةً أورد صاحب «الأغاني» حكايات منها، وأنه أصيب بالفالج مع شيء من الصمم، فكان يؤتى به إلى المسجد محمولاً في محفة. {cite:al-aalam vol. 1 p. 27} وتوافق مدة إمارته عند الزركلي، وهي سبع سنين، ما نقله الواقدي في القسم السابق من هذه الصفحة.

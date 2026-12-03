@@ -6,8 +6,8 @@ names:
 gender: male
 roles: [scholar, activist]
 traditions: [sunni]
-born: { edtf: "1889", hijri: "1307", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1940", hijri: "1359", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1889", hijri: "1307", calendar: gregorian, precision: year, status: tradition, note: "al-Zirikli, al-A'lam vol. 3 p. 289, gives 1305 AH = 1887 CE {cite:al-aalam vol. 3 p. 289}; the year 1889 is kept from the earlier source and the two are not reconciled here.", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
+died: { edtf: "1940", hijri: "1359", calendar: gregorian, precision: year, status: tradition, note: "al-Zirikli gives 1359 AH = 1940 CE, at Constantine, in his father's lifetime {cite:al-aalam vol. 3 p. 289}.", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
   ar: "عالم جزائري وقائد الحركة الإصلاحية، ولد بقسنطينة سنة 1889م وتوفي سنة 1940م."
   en: "An Algerian scholar and leader of the reform movement, born in Constantine in 1889 and died in 1940."
@@ -22,7 +22,7 @@ periods: [period/modern-era]
 regions: [maghreb]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/oxford-dictionary-of-islam]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/oxford-dictionary-of-islam, source/al-aalam]
 status:
   review: published
   completeness: 3

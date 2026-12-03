@@ -26,7 +26,7 @@ provenance:
   generated_by: "Claude Haiku 5.5"
   model: claude-haiku-5-5
   run: mawsua-w05-batch3
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam]
 status:
   review: draft
   completeness: 1
@@ -37,6 +37,6 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
-died: { edtf: "1266", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tabaqat al-Shafi'iyya al-Kubra (al-Subki: al-Hawi al-Saghir" }
+died: { edtf: "1266", hijri: "0665", calendar: gregorian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 31: 665 AH = 1266 CE; his footnote adds that the manuscript Ghirbal al-Zaman gives 667 AH {cite:al-aalam vol. 4 p. 31}. An earlier date-enrichment pass named al-Subki's Tabaqat al-Shafi'iyya al-Kubra as its source (its note is cut short).", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/qazwin, note: "Place association from the person's nisba/name ⁦(القزويني)⁩; denotes association, not proven residence.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: low }

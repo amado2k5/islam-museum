@@ -36,3 +36,4 @@ status:
   completeness: 3
 relations:
   - { type: lived_in, target: place/baghdad, note: "Place association from the person's nisba/name ⁦(البغدادي)⁩; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
+  - { type: died_in, target: place/baghdad, confidence: high, note: "Died on the fourth of Jumada II at Baghdad. {cite:shadharat-dhahab vol. 6 p. 457}", sources: [source/shadharat-dhahab] }

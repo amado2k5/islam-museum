@@ -12,7 +12,7 @@ summary:
 periods: [period/rashidun, period/umayyad]
 wings: [people]
 external_ids: { wikidata: "Q4165460" }
-sources: [source/futuh-buldan-maarif-1407, source/sahih-sira-umari-ulum-hikam-1994]
+sources: [source/futuh-buldan-maarif-1407, source/sahih-sira-umari-ulum-hikam-1994, source/al-aalam]
 importance: 2
 status: { review: published, completeness: 1 }
 provenance:
@@ -21,6 +21,10 @@ provenance:
   layer: own-research
   generated_by: "Devin (SWE-2 High)"
   extraction_flow: "Apple Vision OCR -> manual extraction"
-died: { edtf: "723", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal (al-Mizzi: d. 105 AH) Confirmed on 13 November 2026 against Wikidata Q4165460 (P570, a statement with a reference), item revision 2544525411.", sources: [source/wikidata] }
+died: { edtf: "723", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal (al-Mizzi: d. 105 AH) Confirmed on 13 November 2026 against Wikidata Q4165460 (P570, a statement with a reference), item revision 2544525411. Al-Zirikli (al-A'lam vol. 1 p. 27) gives the same year, 105 AH = 723 CE.", sources: [source/wikidata, source/al-aalam] }
 relations:
   - { type: lived_in, target: place/medina, note: "From text: من فقهاء المدينة وكان عليها يوماً", sources: [source/futuh-buldan-maarif-1407, source/sahih-sira-umari-ulum-hikam-1994], confidence: low }
+  - { type: born_in, target: place/medina, confidence: medium, note: "Born and died in Medina. {cite:al-aalam vol. 1 p. 27}", sources: [source/al-aalam] }
+  - { type: died_in, target: place/medina, confidence: medium, note: "Born and died in Medina. {cite:al-aalam vol. 1 p. 27}", sources: [source/al-aalam] }
+  - { type: ruler_of, target: place/medina, confidence: medium, note: "Governor of Medina from 76 to 83 AH. {cite:al-aalam vol. 1 p. 27}", sources: [source/al-aalam] }
+  - { type: participated_in, target: event/battle-of-the-camel, confidence: medium, note: "Took part in the Battle of the Camel with Aisha. {cite:al-aalam vol. 1 p. 27}", sources: [source/al-aalam] }

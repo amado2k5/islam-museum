@@ -13,6 +13,7 @@ summary:
   id: "Abu al-Hasan Abd al-Ghafir ibn Ismail al-Farisi, seorang penghafal dan ulama, penulis Sejarah Nishapur, penyusun Majma’ al-Ghara’ib, dan penyusun al-Mufhim fi Sharh Muslim, adalah seorang imam dalam bidang hadits, bahasa, sastra, dan retorika, seorang ahli hukum mazhab Syafi'i. Ia meriwayatkan hadits dari kakeknya dari pihak ibu, Abu al-Qasim al-Qushayri, dan para ulama sezamannya, dan Abu Muhammad al-Jawhari serta ulama lainnya memberinya izin untuk meriwayatkan hadits. Ia belajar fiqih dengan Imam Dua Masjid Suci, tinggal bersamanya selama empat tahun dan belajar darinya perbedaan pendapat dan fiqih. Ia melakukan perjalanan secara luas, bertemu dengan para ulama, kemudian kembali ke Nishapur dan menjabat sebagai pendakwah di sana. Ia belajar tafsir dan prinsip-prinsip dari paman-pamannya dari pihak ibu, Abu Sa’id Abd Allah dan Abu Sa’id Abd al-Wahid, putra-putra Abu al-Qasim al-Qushayri. Beliau wafat pada tahun 529 Hijriah di Nishapur pada usia tujuh puluh delapan tahun. {cite:shadharat-dhahab p. 573}"
 gender: male
 wings: [people]
+born: { edtf: "1059-05/1059-06", hijri: "0451-04", calendar: julian, precision: month, status: tradition, derived: true, note: "ولد في شهر ربيع الآخر سنة إحدى وخمسين وأربعمائة {cite:wafayat-ayan vol. 3 p. 225}؛ وعند الزركلي 451 = 1059 {cite:al-aalam vol. 4 p. 31}؛ التحويل مشتق.", sources: [source/wafayat-ayan, source/al-aalam] }
 roles: [historian, scholar, jurist]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
@@ -28,13 +29,16 @@ relations:
   - { type: traveled_to, target: place/nishapur, note: "From text: returned to Nishapur", sources: [source/shadharat-dhahab] }
   - { type: student_of, target: person/imam-al-haramayn-al-juwayni, sources: [source/shadharat-dhahab] }
   - { type: died_in, target: place/nishapur, sources: [source/shadharat-dhahab] }
+  - { type: student_of, target: person/al-qushayri-abu-l-qasim, confidence: high, note: "His maternal grandfather; he heard a great deal of hadith from him. {cite:wafayat-ayan vol. 3 p. 225}", sources: [source/wafayat-ayan] }
+  - { type: traveled_to, target: place/ghazna, confidence: high, note: "Went from Khwarazm to Ghazna. {cite:wafayat-ayan vol. 3 p. 225}", sources: [source/wafayat-ayan, source/al-aalam] }
+  - { type: traveled_to, target: place/india, confidence: high, note: "Went from Ghazna to India, where he narrated hadith. {cite:wafayat-ayan vol. 3 p. 225}", sources: [source/wafayat-ayan, source/al-aalam] }
 provenance:
   layer: own-research
   source: "شذرات الذهب لابن العماد — الجزء الرابع، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch105
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/wafayat-ayan, source/al-aalam]
 status:
   review: published
   completeness: 3

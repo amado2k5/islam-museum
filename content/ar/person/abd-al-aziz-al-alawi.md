@@ -1,12 +1,14 @@
 ---
 id: person/abd-al-aziz-al-alawi
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abd-al-aziz-al-alawi.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: claude-sonnet-5-5, run: prose-gaps-vast-23, source: "الزركلي، الأعلام، ج4 ص16" }
 ---
 ## نظرة عامة
-عبد العزيز بن الحسن بن محمد الحسني العلوي ⁦(أبو فارس)⁩، كان سلطان المغرب وابن سلطانها، وأخو السلطان الشرعي مولاي يوسف بن الحسن. يعطي الزركلي ولادته في عام 1298 ه، 1881 م، ووفاته في عام 1363 ه، وطبعت في عام 1944 ميلادي {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 16}.
+عبد العزيز بن الحسن بن محمد الحسني العلوي، أبو فارس، سلطان مراكش وابن سلطانها، وأخو السلطان الشرعي المولى يوسف بن الحسن. يذكر الزركلي ولادته سنة 1298هـ ووفاته سنة 1363هـ، ويقابلهما بالميلادي 1881 و1944م. {cite:al-aalam vol. 4 p. 16}
 
-## أعماله
-حصل على الولاء بعد وفاة والده في عام 1311 ه وأسس دار للآثار في فاس؛ وكان أول من جلب الضوء الكهربائي إلى المدينة {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 16}. تخلى عن العرش في عام 1326 ه. ونفه الفرنسيون في عام 1333 ه إلى بو، حيث أقام لفترة، ثم استعاد حريته وعاش في طنجة وتوفي هناك {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 16}.
+## حكمه ونفيه
+بويع له بعد وفاة أبيه سنة 1311هـ، وفي هامش الزركلي عن معجم زامباور أن ولايته كانت في الرابع من ذي الحجة سنة 1312هـ، فالمصدران يختلفان في السنة ولا يرجّح النص أحدهما. {cite:al-aalam vol. 4 p. 16} وأنشأ داراً للآثار بفاس، وهو أول من أدخل نور الكهرباء إليها. {cite:al-aalam vol. 4 p. 16}
+
+ونزل عن الملك عام 1326هـ، ونفاه الفرنسيون سنة 1333هـ إلى بو ⁦(Pau)⁩ فأقام فيها زمناً، ثم أعيدت إليه حريته فسكن طنجة وتوفي بها. {cite:al-aalam vol. 4 p. 16}
