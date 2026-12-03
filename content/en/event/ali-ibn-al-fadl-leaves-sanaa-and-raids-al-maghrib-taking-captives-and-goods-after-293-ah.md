@@ -1,12 +1,13 @@
 ---
-id: "event/ali-ibn-al-fadl-leaves-sanaa-and-raids-al-maghrib-taking-captives-and-goods-after-293-ah"
+id: event/ali-ibn-al-fadl-leaves-sanaa-and-raids-al-maghrib-taking-captives-and-goods-after-293-ah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ali-ibn-al-fadl-leaves-sanaa-and-raids-al-maghrib-taking-captives-and-goods-after-293-ah.md}
 ---
 
 ## Overview
-Ibn al-Fadl left Sanaa for the place called Qadam, then went to Shiban, then to al-Maghrib, where his men plundered, took women captive and seized property.
+Ibn al-Fadl left Sana'a for a place called Qadam, then headed to Shayban, and then to Morocco, where his men plundered, took women, and seized property.
 
 ## Detail
-Ibn al-Fadl held back his men from plunder on Sunday, five days before the end of Muharram, and left Sanaa that day for the place called Qadam. He fought there for about fifty days without winning, and the people there did not come close to him. Ibn al-Yafi'i was killed at Qadam with a group of his men. Ibn al-Fadl then went to Shiban, met his companion there, and stayed with him about a month. Then he went to al-Maghrib and camped at Bayt Khawlan, and his men plundered al-Maghrib, took women captive and seized property. The printed phrase for the day gives five nights before the end of Muharram; the record keeps it as printed.
+Ibn al-Fadl stopped his men from looting on Sunday, five days before the end of Muharram, and left Sana'a that day to a place called Qadam. He fought there for about fifty days without victory, and no people there approached him. Ibn al-Yafi was killed at Qadam along with a group of his men. Then Ibn al-Fadl went to Shayban, met his companion there, and stayed with him for about a month. He then went to Morocco and camped in Beit Khawlan, where his men plundered Morocco, took women, and seized property. The printed phrase for the day is given five nights before the end of Muharram; the record is kept as printed.

@@ -2,10 +2,11 @@
 id: event/conquest-shaqif-578
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/conquest-shaqif-578.md}
 ---
 ## Overview
-In Safar 578 AH the Muslims took al-Shaqif, known as Habs Jaldak, which is in the districts of Tiberias. Ibn al-Athir relates that when the Franks learned of Salah al-Din's march from Egypt to Syria, they gathered at al-Karak, and their lands were emptied on the side of Syria. {cite:kamil-ibn-al-athir p.110}
+In Safar 578 AH, the Muslims captured Al-Shaqif, known as Habs Hildak, located in the Tiberias region. Ibn al-Athir narrates that when the Franks learned of Salah al-Din's march from Egypt to Syria, they gathered in Karak, and their lands were evacuated alongside Syria. {cite:kamil-ibn-al-athir p.110}
 
 ## The conquest
-[[person/izz-al-din-farrukhshah|Izz al-Din Farrukhshah]] gathered the armies of Syria and raided the lands of the Franks, plundered Dabburiyya and its surroundings, and took al-Shaqif. The Muslims had suffered great harm from it, so they rejoiced at it. He sent to Salah al-Din with the good news. {cite:kamil-ibn-al-athir p.111}
+[[person/izz-al-din-farrukhshah|Ezzedine Farakhshshah]] He gathered the Syrian armies and invaded the Frankish lands, plundered Daburiyya and its surroundings, and captured Al-Shaqif. The Muslims suffered great losses because of this, and they rejoiced in it. He sent good news to Salah al-Din. {cite:kamil-ibn-al-athir p.111}

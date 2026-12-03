@@ -2,10 +2,11 @@
 id: event/daylam-islam-utrush-302
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/daylam-islam-utrush-302.md}
 ---
-## Overview
-In 302 AH the Daylam, who had been Magians, became Muslims at the hand of al-Hasan ibn Ali al-Alawi al-Utrush, as al-Suyuti relates. {cite:tarikh-khulafa-minhaj-1434 p. 588} For the missionary's own page, see [[person/hasan-al-utrush|al-Hasan al-Utrush]].
+## Summary
+In the year 302 AH, the Daylamites converted to Islam, and they were Magians, at the hands of Al-Hasan ibn Ali Al-Alawi Al-Atrush, as mentioned by Al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p. 588} The caller has his own page: [[person/hasan-al-utrush|Al-Hassan Al-Atrush]].
 
 ## Note
-The account comes from a single source, and the Gregorian year (around 914 CE) is derived by conversion. It needs an additional source.
+The news comes from a single source, and the Gregorian date (around 914 AD) is calculated by conversion. An additional source is needed.

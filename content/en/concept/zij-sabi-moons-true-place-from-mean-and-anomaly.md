@@ -2,10 +2,11 @@
 id: concept/zij-sabi-moons-true-place-from-mean-and-anomaly
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-moons-true-place-from-mean-and-anomaly.md}
 ---
 ## Summary
-To find the Moon's true place on the zodiac at any time, one takes the mean Sun, the mean Moon and the Moon's anomaly for the day and hour sought. The mean Sun is subtracted from the mean Moon, the remainder is the Moon's mean elongation, and the tables then give the equation. {cite:zij-sabi-nallino-byblion p.111}.
+To find the true position of the moon in the zodiac signs at any time, we take the mean sun, the mean moon, and the moon's anomaly for the desired day and hour. The average sun is subtracted from the average moon, the rest is the average elongation of the moon, then the equation tables are given. {cite:zij-sabi-nallino-byblion p.111}.
 
-## Entering the anomaly and the elongation
-The anomaly is entered in the two rows of numbers of the lunar equation tables; its counterpart is taken in the third table and the matching minutes in the fourth, each carried separately. What the third table gives is the equation of the anomaly. {cite:zij-sabi-nallino-byblion p.112}.
+## Entering into deviance and extension
+The anomaly is introduced in the two rows of numbers in the lunar equation tables; its counterpart is taken in Table Three and the corresponding minutes in the Fourth, each carried separately. What Table Three provides is the anomaly equation. {cite:zij-sabi-nallino-byblion p.112}.

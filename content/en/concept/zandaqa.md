@@ -2,15 +2,19 @@
 id: concept/zandaqa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zandaqa.md}
 ---
-## Overview
-*Zandaqa* (heresy), as Ahmad Amin presents it, was an accusation that circulated on the tongues in the early Abbasid period, and people were attributed to it rightly and wrongly. {cite:duha-islam p.136-137}
+## Summary
+Heresy, as presented by Ahmed Amin, is an accusation that was repeated during the early Abbasid era, and people attributed to it both truth and falsehood. {cite:duha-islam p.136-137}
 
-## The accusation and public opinion
-Ahmad Amin says that people would hear a poet's verse and look into it to accuse him of heresy. {cite:duha-islam p.136-137}
+## Accusation and Public Opinion
+Ahmed Amin mentions that people would listen to the poet's poetry and pay attention to what was in it, accusing him of heresy. {cite:duha-islam p.136-137}
 
-## The conflict between doubt and faith
-Ahmad Amin describes the conflict between doubt, atheism, and pure faith in that age as a raging war. He notes that trickery, secret methods, the sword, gatherings, and arguments were used in it. He says that the historians did not take care to record it as they recorded political wars, so the researcher finds only scattered fragments. {cite:duha-islam p.136-137}
+## The Struggle Between Doubt and Faith
+Ahmed Amin describes the conflict between doubt, atheism, and pure faith in that era as a raging war. He mentions that it involved cunning, secret means, swords, councils, and arguments. He says that historians did not care to record it as they did to record political wars, so the researcher finds only scattered fragments. {cite:duha-islam p.136-137}
 
-What is not recorded here: the juristic definition of heresy and the views of the scholars on it. It needs a further source.
+What is not mentioned here: the jurisprudential definition of heresy and the scholars' opinions on it. Needs an additional source.
+
+## In the Encyclopedia of Islamic Content
+The card defines heretics as those who manifest Islam and conceal disbelief, and explains that heresy is manifesting Islam and its pillars such as prayer, fasting, pilgrimage, and the like, while hiding disbelief inwardly, whether it is atheism, Magian belief, eternal belief, or otherwise, and whether the heretic is inwardly Jewish, Christian, or polytheist. It is mentioned that the term appears in jurisprudence in books of endowment, sale, and hudud in the chapter of apostasy, and in creed it means not being religious in religion. It is said in language that the word is Arabized from Persian, and it is said that its origin is from distress {cite:islamenc 109/10430}.
