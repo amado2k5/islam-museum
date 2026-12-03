@@ -1,0 +1,13 @@
+---
+id: work/khutba-islamenc-17104
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/khutba-islamenc-17104.md}
+---
+
+## Résumé
+Le sermon du vendredi dans l'Encyclopédie du contenu islamique intitulé La vertu de la connaissance et des érudits se compose de deux sermons, chacun s'ouvrant par une introduction, avec un texte d'environ 2080 mots. La carte ne mentionne ni noms, ni dates, ni lieux, et le musée ne transfère pas non plus de textes de sermons, et le sujet est associé à l'encyclopédie. Cette encyclopédie, avec la voix de son sermon, indique qu'il s'agit d'un sermon sur ce sujet.
+
+## Dans l'Encyclopédie du contenu islamique
+Le sermon du vendredi dans l'Encyclopédie du contenu islamique intitulé La vertu de la connaissance et des érudits se compose de deux sermons, chacun s'ouvrant par une introduction, avec un texte d'environ 2080 mots. La carte ne mentionne ni noms, ni dates, ni lieux, et le musée ne transfère pas non plus de textes de sermons, et le sujet est associé à l'encyclopédie. Cette encyclopédie, avec la voix de son sermon, indique qu'il s'agit d'un sermon sur ce sujet. {cite:islamenc 116/17104}

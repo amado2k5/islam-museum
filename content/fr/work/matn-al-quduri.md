@@ -2,19 +2,19 @@
 id: work/matn-al-quduri
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/matn-al-quduri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/matn-al-quduri.md}
 ---
 
 ## Résumé
-Mukhtasar al-Quduri en fiqh hanafite par Ahmad ibn Muhammad al-Quduri de Bagdad (d. 428 H) — un manuel en prose d'environ douze mille mas'alas rassemblant les dispositions de l'étudiant en matière de fiqh de l'école ; l'un des grands mutun d'enseignement hanafite sur lesquels le shuruh et le hawashi sont construits {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+Mukhtasar al-Quduri fi Fiqh Hanafi d'Ahmad ibn Muhammad al-Quduri de Bagdad (mort en 428 H) — Un guide en prose pour environ douze mille femmes âgées qui rassemblaient des élèves pour le droit scolaire ; c'est l'un des plus grands enseignants hanafites qui devint la base du commentaire et de l'al-Hawshi. {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## L'auteur
-المؤلف: القدوري فقيه الحنفية وعميد مدرسة بغداد في قرنه.
+## Auteur
+Auteur : Al-Quduri, érudit hanafite et doyen de l'école de Bagdad à son époque.
 
-## Commentaires et enseignement
-عليه شروح منها شرح اللكشمي وشرح ابن مودود? لا — عليه شروح المدرسة الحنفية الكبرى وهو عمدة تدريس الحنفية {cite:al-mutun-al-ilmiyya-azhar}.
+## Commentaire et enseignement
+Il a des commentaires à ce sujet, notamment ceux d'Al-Lakshmi et ceux d'Ibn Mawdud ? Non — Il a des commentaires sur la Grande École Hanafi et est la principale autorité sur l'enseignement hanafite {cite:al-mutun-al-ilmiyya-azhar}.
 
 ## Pour les jeunes visiteurs
-Matn al-Quduri est le texte d'enseignement hanafite le plus connu — il résume tous les chapitres de fiqh.
+Mutan al-Quduri est le texte pédagogique le plus célèbre de l'école hanafite — tous les chapitres du droit en bref.
 

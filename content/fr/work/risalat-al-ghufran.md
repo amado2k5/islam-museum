@@ -2,8 +2,8 @@
 id: work/risalat-al-ghufran
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/risalat-al-ghufran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/risalat-al-ghufran.md}
 ---
-## Vue d'ensemble
-Un traité bien connu d'Abu al-Ala al-Ma'arri ([[person/abu-l-ala-al-maarri|sa biographie]]). Il relate le voyage du poète dans l'au-delà et sa rencontre avec les plus grands poètes et philologues. {cite:shadharat-dhahab p. 288}
+## Résumé
+Sourate célèbre d'Abu al-Alaa al-Ma'arri ([[person/abu-l-ala-al-maarri|Traduction]]). Il raconte le voyage du poète vers l'au-delà et sa rencontre avec les grands poètes et linguistes qui y vivent. {cite:shadharat-dhahab p. 288}

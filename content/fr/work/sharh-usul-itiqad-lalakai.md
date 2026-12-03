@@ -2,53 +2,32 @@
 id: work/sharh-usul-itiqad-lalakai
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/sharh-usul-itiqad-lalakai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/sharh-usul-itiqad-lalakai.md}
 ---
 ## Résumé
-*Sharh Usul I'tiqad Ahl al-Sunna wa-al-Jama'a min al-Kitab wa-al-Sunna wa-Ijma' al-Sahaba wa-al-Tabi'in wa-man ba'dahum* (« Exposition des principes de la croyance des Ahl al-Sunna wa-al-Jama'a d'après le Livre, la Sunna et le consensus des Compagnons, des Successeurs et de ceux qui les ont suivis ») est un ouvrage transmis oralement sur la croyance des savants du hadith. Son auteur est le maître du hadith shafi'ite Abu al-Qasim Hibat Allah ibn al-Hasan [[person/al-lalakai|al-Lalaka'i]], et selon la chaîne de transmission initiale, il l'a dicté à Bagdad en Rabi' I 416 AH. {cite:sharh-usul-itiqad-basira p. 1} {cite:sharh-usul-itiqad-basira p. 31}
+« Explication des principes du Credo d'Ahl al-Sunnah wa al-Jama'ah min al-Kitab wa al-Sunnah wa Ijma' al-Sahabah, Tabi'in, and Followers wa wa Abiha » est un livre musnad sur les enseignements de la communauté des hadiths, écrit par le mémorisateur Abu al-Qasim Hibatullah ibn al-Hasan [[person/al-lalakai|Lalakai]] Al-Shafi'i, et il l'a narré à Bagdad dans Rabi' al-Awwal en 416 H, tel qu'écrit dans une chaîne authentique au début. {cite:sharh-usul-itiqad-basira p. 1} {cite:sharh-usul-itiqad-basira p. 31}
 
-## Pourquoi ce livre a été écrit et quel est son objectif
-Al-Lalaka'i rapporte que des érudits l'ont sollicité à maintes reprises pour exposer « la doctrine des écoles de savants du hadith », ce à quoi il a consenti, y voyant un intérêt. Cela était d'autant plus important, dit-il, à une époque où les savants avaient oublié les fondements de la voie sunnite et se consacraient à des sciences nouvellement inventées. Il souhaitait raviver cette voie afin que ses significations et ses preuves soient connues. {cite:sharh-usul-itiqad-basira p. 44} Il ouvre son ouvrage en affirmant que le premier devoir de chacun est de connaître la doctrine de la religion. Les preuves les plus importantes, selon lui, sont le Livre de Dieu, puis les paroles du Messager et de ses Compagnons, et enfin les consensus des premières générations. {cite:sharh-usul-itiqad-basira p. 32}
+## Raisons de la composition et de l'objectif
+Al-Lalakai mentionna que les érudits lui demandaient à plusieurs reprises d'expliquer « la croyance en les écoles de pensée au sein de la communauté hadith », et il répondit, voyant les avantages, notamment lorsqu'il disait que ses érudits avaient oublié les règles de l'école Ahl al-Sunnah et se concentraient sur les connaissances qu'ils introduisaient. Il voulait mettre à jour cette méthode pour en comprendre le sens et l'argumentation. {cite:sharh-usul-itiqad-basira p. 44} Il ouvre le livre en affirmant que la chose la plus essentielle qu'une personne doit savoir est la foi en la religion, et la preuve la plus grande est le Livre d'Allah, suivi des paroles du Prophète et de ses compagnons, puis de ce sur quoi les premières générations s'entendaient. {cite:sharh-usul-itiqad-basira p. 32}
 
-## Méthode
-Al-Lalaka'i rapporte qu'avant de commencer, il a étudié la plupart des ouvrages des imams antérieurs. Il a ensuite exposé les questions litigieuses une à une, en précisant pour chacune la date d'apparition de la controverse et son initiateur, afin de démontrer que cette doctrine n'avait aucun fondement au sein de la première génération. {cite:sharh-usul-itiqad-basira p. 45} Il argumente ensuite à partir du Coran et des hadiths. À défaut, il se réfère aux paroles des Compagnons, et à défaut, à celles des Successeurs, et il s'appuie sur leurs consensus. {cite:sharh-usul-itiqad-basira p. 45} Au début de l'ouvrage, il cite les personnes dont il faut suivre la voie, afin qu'elles soient connues et que l'on prie pour elles. {cite:sharh-usul-itiqad-basira p. 45} Ses chapitres sont intitulés « Récit de ce qui est rapporté sur… », et il y relate des hadiths et des récits avec ses propres chaînes de transmission. {cite:sharh-usul-itiqad-basira p. 1600}
+## Méthodologie
+Al-Lalakai a déclaré avoir examiné les livres généraux des imams précédents avant de commencer, puis détaillé les questions où les différends survenaient, et expliqué dans la biographie de chaque édition quand les divergences survenaient et qui les avait introduites, sachant ainsi que cet article n'avait aucune base dans l'édition originale. {cite:sharh-usul-itiqad-basira p. 45} Puis il utilisa le Coran et les Hadith comme preuves ; s'il ne pouvait pas les trouver, alors par les déclarations des compagnons ; sinon, alors sur la base des déclarations des Disciples, en s'appuyant sur ce sur quoi ils s'étaient mis d'accord. {cite:sharh-usul-itiqad-basira p. 45} Au début du livre, les noms de ceux qui sont à l'origine de ce chemin sont mentionnés afin qu'ils puissent être connus et priés. {cite:sharh-usul-itiqad-basira p. 45} Ses parties sont présentées sous la forme de « le contexte de ce qui a été narré dans... » et où le hadith et la tradition sont narrés le long de leur chaîne de transmission. {cite:sharh-usul-itiqad-basira p. 1600}
 
-## Son point de vue sur ses adversaires
-Dans son introduction, il loue les savants du hadith, les reconnaissants d'avoir préservé les principes de la Sunna. Chaque école, dit-il, porte le nom de son fondateur, à l'exception des savants du hadith, dont le maître est le Messager. {cite:sharh-usul-itiqad-basira p. 42} Il s'en prend aux [[group/mutazila|Mu'tazilites]], citant al-Nazzam, al-Allaf, al-Jubba'i et son fils. Il réfute leur accusation selon laquelle les sunnites seraient des imitateurs aveugles et des littéralistes, et soutient que les doctrines des innovateurs n'ont prévalu qu'avec le soutien d'un dirigeant coercitif. {cite:sharh-usul-itiqad-basira p. 34} {cite:sharh-usul-itiqad-basira p. 35} {cite:sharh-usul-itiqad-basira p. 36} Tels sont les jugements de l'auteur, tels que présentés par le musée.
+## Son attitude envers les contrevenants
+Dans son introduction, il loua les érudits des hadiths comme ceux qui défendent les principes de la Sunnah, et affirma que toute école de pensée est associée à son fondateur sauf les érudits des hadiths, car l'auteur de leur doctrine est le Messager d'Allah. {cite:sharh-usul-itiqad-basira p. 42} et attaques [[group/mutazila|La Mu'tazila]] Il mentionna Al-Nizam, Al-'Alaf, Al-Jiba'i et ses fils, et les critiqua pour avoir accusé Ahl al-Sunnah d'imiter et de viser des superstitions, estimant que les articles d'innovateurs ne paraissaient qu'avec une autorité solide. {cite:sharh-usul-itiqad-basira p. 34} {cite:sharh-usul-itiqad-basira p. 35} {cite:sharh-usul-itiqad-basira p. 36} Voici l'évaluation de l'auteur, exposée par le musée qui lui est associé.
 
-## Contenu
-L'éditeur énumère les sujets abordés dans le livre :
-- les personnes désignées comme imams de la Sunna après le Messager ;
-- S'en tenir au Livre et à la Sunna;
-- les noms et les attributs de Dieu;
-- le Coran;
-- prédestination;
-- prophétie;
-- foi;
-- ce qui vient après la mort et les signes de l'Heure ;
-- les vertus des Compagnons ;
-- Les miracles des saints. {cite:sharh-usul-itiqad-basira p. 16}
+## Le sujet
+Le gardien de ce livre énumère le sujet : mentionner ceux nommés prêtres dans la Sunna après le Prophète, encourager l'obéissance au Livre et à la Sunna, les noms et attributs, le Coran, le destin, la prophétie, la foi, ce qui vient après la mort, les signes des Heures, les vertus des compagnons et les miracles des saints. {cite:sharh-usul-itiqad-basira p. 16} Selon son index, les chapitres incluent : que le nom et le nom ne font qu'un, déclarant ceux qui se tiennent dans le Coran comme des incroyants, des croyants voyant leur Seigneur à travers des récits de plusieurs compagnons, interdisant la contemplation de l'essence d'Allah, que la prédestination est la première forme de polythéisme apparue dans l'islam, et que Qadariyyah affirme qu'Allah n'a pas créé les actions de Ses serviteurs, la vertu et les miracles du Prophète, l'obéissance aux imams et princes, ainsi que le califat d'Abu Bakr puis d'Uthman. {cite:sharh-usul-itiqad-basira p. 1601} {cite:sharh-usul-itiqad-basira p. 1603} {cite:sharh-usul-itiqad-basira p. 1606} {cite:sharh-usul-itiqad-basira p. 1608} {cite:sharh-usul-itiqad-basira p. 1611} {cite:sharh-usul-itiqad-basira p. 1612} {cite:sharh-usul-itiqad-basira p. 1613} {cite:sharh-usul-itiqad-basira p. 1618} {cite:sharh-usul-itiqad-basira p. 1619}
 
-Son index comprend les chapitres suivants :
-- que le nom et celui qui est nommé ne font qu'un ;
-- l'incroyance de celui qui suspend le jugement sur le Coran ;
-- la vision qu'ont les croyants de leur Seigneur, dans les récits de plusieurs Compagnons ;
-- l'interdiction de réfléchir à l'essence de Dieu ;
-- La prédestination comme premier polythéisme à apparaître dans l'Islam ;
-- L'affirmation des Qadariyya selon laquelle Dieu n'a pas créé les actes humains ;
-- Les vertus et les miracles du Prophète ;
-- obéissance aux imams et aux dirigeants ;
-- L'ordre des califats d'Abou Bakr puis d'Othman. {cite:sharh-usul-itiqad-basira p. 1601} {cite:sharh-usul-itiqad-basira p. 1603} {cite:sharh-usul-itiqad-basira p. 1606} {cite:sharh-usul-itiqad-basira p. 1608} {cite:sharh-usul-itiqad-basira p. 1611} {cite:sharh-usul-itiqad-basira p. 1612} {cite:sharh-usul-itiqad-basira p. 1613} {cite:sharh-usul-itiqad-basira p. 1618} {cite:sharh-usul-itiqad-basira p. 1619}
+## Le Coran est la parole de Dieu
+Parmi ses lieux célèbres figure la liste de ceux qui affirment que le Coran est la parole de Dieu, et non la création, puis Sa déclaration : Il s'agit de cinq cent cinquante âmes ou plus des Disciples et de leurs prêtres, sans compter les Compagnons, parmi lesquels il y avait environ cent Imams, et il brièvement brisa la chaîne de transmission. {cite:sharh-usul-itiqad-basira p. 256} Il est mentionné qu'il n'y a pas de divergence d'opinion parmi les oummas quant à la première personne à prononcer la création du Coran [[person/jad-ibn-dirham|Al-Jaad bin Dirham]] À vingt ans à cette époque [[person/jahm-ibn-safwan|Al-Jahm bin Safwan]]. {cite:sharh-usul-itiqad-basira p. 256} voir [[concept/khalq-al-quran|La création du Coran]].
 
-## Le Coran comme parole de Dieu
-Un de ses passages les plus connus énumère les noms de ceux qui ont affirmé que le Coran est la parole de Dieu et incréé. Il précise ensuite qu'il s'agit de 550 successeurs, voire plus, leurs disciples et imams, sans compter les Compagnons, parmi lesquels une centaine d'imams environ, et qu'il a omis les chaînes de transmission par souci de concision. {cite:sharh-usul-itiqad-basira p. 256} Il indique que la communauté s'accorde à dire que le premier à avoir déclaré que le Coran est créé fut [[person/jad-ibn-dirham|al-Ja'd ibn Dirham]], « aux alentours de l'an 20 », selon ses termes (sans préciser le siècle), puis [[person/jahm-ibn-safwan|al-Jahm ibn Safwan]]. {cite:sharh-usul-itiqad-basira p. 256} Voir [[concept/khalq-al-quran|la question de la création du Coran]].
+## Mukjizat Para Santo
+À la fin du livre, « Les Miracles des Compagnons d'Allah », il contient des chapitres sur les miracles de Husayn ibn Ali, Abdallah ibn Umar et Abdullah ibn al-Zubayr, les miracles des disciples de La Mecque et du Levant, ainsi que les miracles du peuple de Bagdad tels que Ma'ruf al-Karkhi et Bishr al-Hafi. {cite:sharh-usul-itiqad-basira p. 1621} {cite:sharh-usul-itiqad-basira p. 1624} {cite:sharh-usul-itiqad-basira p. 1625} {cite:sharh-usul-itiqad-basira p. 1626}
 
-## Les miracles des saints
-Le livre se termine par *Karamat Awliya' Allah*. Il contient des chapitres sur les miracles d'al-Husayn ibn Ali, d'Abd Allah ibn Umar et d'Abd Allah ibn al-Zubayr, des Successeurs de La Mecque et de Syrie, et des habitants de Bagdad tels que Ma'ruf al-Karkhi et Bishr al-Hafi. {cite:sharh-usul-itiqad-basira p. 1621} {cite:sharh-usul-itiqad-basira p. 1624} {cite:sharh-usul-itiqad-basira p. 1625} {cite:sharh-usul-itiqad-basira p. 1626}
+## Édition au musée
+Des copies complètes de ses hadiths furent réalisées et commentées par Abu Ya'qub Nasha'at ibn Kamal al-Masri, supervisé par le bureau Dar Al-Basira à Alexandrie, ainsi que par Dar Al-Athar à Sana'a. Au début, on trouve une introduction d'Al-Mu'ta'tani datée du 14 Jumada al-Akhirah 1422 H (2 septembre 2001 ap. J.-C.), ainsi qu'une biographie de l'auteur. {cite:sharh-usul-itiqad-basira p. 1} {cite:sharh-usul-itiqad-basira p. 2} {cite:sharh-usul-itiqad-basira p. 16} Al-Mu'tahani mentionne que ce livre possède une abréviation manuscrite d'un auteur inconnu nommée « Kashif al-Ghumma », qui rompt la chaîne de transmission et préserve le texte. {cite:sharh-usul-itiqad-basira p. 21}
 
-## L'édition au musée
-Il s'agit d'un texte complet, avec références aux hadiths et notes, d'Abu Ya'qub Nash'at ibn Kamal al-Misri, préparé sous l'égide de Dar al-Basira à Alexandrie, en collaboration avec Dar al-Athar à Sanaa. Il s'ouvre sur l'introduction de l'éditeur, datée du Caire, le 14 Jumada II 1422 H (2 septembre 2001), et une biographie de l'auteur. {cite:sharh-usul-itiqad-basira p. 1} {cite:sharh-usul-itiqad-basira p. 2} {cite:sharh-usul-itiqad-basira p. 16} L'éditeur signale un abrégé manuscrit d'un auteur inconnu, *Kashif al-Ghumma*, qui supprime les chaînes de transmission mais conserve le texte intégral. {cite:sharh-usul-itiqad-basira p. 21}
-
-## Non traité ici
-Les chapitres du livre n'ont pas encore été lus, à l'exception du passage sur le Coran. Les positions ash'arites et maturidites sur la parole de Dieu, ainsi que les interprétations des historiens concernant l'inquisition sur le Coran créé, nécessitent des sources distinctes.
+## Ce qui n'est pas mentionné ici
+Les chapitres du livre lui-même n'ont pas été lus sauf dans le contexte du Coran ; les affirmations d'Ash'ari et de Maturidis sur la parole de Dieu, ainsi que les lectures des historiens sur les épreuves de la création du Coran, en requièrent les sources.

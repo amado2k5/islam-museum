@@ -2,35 +2,38 @@
 id: work/mirat-al-mafatih
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/mirat-al-mafatih.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/mirat-al-mafatih.md}
 ---
 
 ## Résumé
-Le Mir'at al-Mafatih, commentaire du Mishkat al-Masabih, a été écrit par Ubayd Allah Muhammad Abd al-Salam al-Mubarakfuri. Il examine chaque hadith tour à tour, avec son isnad et son matn, et explique sa langue, ses significations et sa jurisprudence. {cite:mirat-al-mafatih-qabas-v10 p.1}
+« Main Explanation Considerations of Mishkat Al-Masabih » est une explication détaillée tirée du livre « Mishkat Al-Masabih », écrit par Sheikh Ubayd Allah Muhammad Abdul Salam Al-Mubarakfuri, qui traite chaque hadith avec une chaîne de récits, de textes, de langue, de sens et de jurisprudence. {cite:mirat-al-mafatih-qabas-v10 p.1}
 
-## Structure et méthode
-Chaque chapitre s'ouvre sur son titre numéroté, suivi d'un commentaire des mots qui y sont employés, puis d'une discussion du hadith et de ses règles. L'éditeur s'appuie sur des lexicographes et des commentateurs antérieurs. Dans le chapitre consacré au matin et au soir, par exemple, il expose les propos d'al-Raghib al-Isfahani et du Qamus sur les termes désignant le matin et le soir, les compare et donne son interprétation préférée. Il cite ensuite al-Nawawi dans al-Adhkar et présente les passages coraniques relatifs à l'invocation du matin et du soir sans en reproduire le texte ici. {cite:mirat-al-mafatih-qabas-v10 p.6}
+## Structure et méthodologie
+Chaque chapitre commence par un titre numéroté, puis présente une présentation linguistique des mots qu'il contient, et discute ensuite du hadith et de ses décisions. L'éditeur a cité de nombreuses déclarations de linguistes et de commentateurs, mentionnant dans les chapitres du matin et du soir les paroles d'Al-Raghib Al-Isfahani et de l'auteur d'Al-Qamus, puis les combinant pour leur donner de la bonté, citant ensuite Al-Nawawi dans l'Adhkar et présentant des versets mentionnés dans les avertissements du matin et du soir sans les mentionner explicitement ici. {cite:mirat-al-mafatih-qabas-v10 p.6}
 
-Ce dixième volume poursuit le Livre des Supplications et aborde ensuite le Livre des Rites. Ses numéros de hadiths, tels qu'indiqués dans l'édition, vont de 2404 à 2584. {cite:mirat-al-mafatih-qabas-v10 p.1}
+Dans le dixième volume, la continuation du Livre des demandes, puis du Livre de Manasik, et la numérotation des hadiths dans cette édition commencèrent en 2404 et se terminèrent en 2584. {cite:mirat-al-mafatih-qabas-v10 p.1}
 
-## Sujets abordés dans ce volume
-- **Chapitre 6, ce qui est dit le matin, le soir et au coucher :** l’éditeur explique que le soir commence au coucher du soleil et cite le hadith d’Ibn Abbas qui explique les paroles des cinq prières. {cite:mirat-al-mafatih-qabas-v10 p.6}
-- **Références croisées aux sources :** l’éditeur indique le nombre de hadiths rapportés dans al-Bukhari, Abu Dawud et al-Tirmidhi à côté de chaque hadith. {cite:mirat-al-mafatih-qabas-v10 p.10}
-- **Explication des termes :** Dans le hadith relatif à la prière avant de dormir, le commentaire explique les termes employés pour invoquer la miséricorde divine et demander protection. {cite:mirat-al-mafatih-qabas-v10 p.15}
+## Sujets dans ce dossier
+- **Chapitre sur ce qui est dit le matin, la nuit et le sommeil :** C'est le sixième chapitre de la suite de la prière. Le chercheur présente le sens du matin et du soir : Il établit que la nuit est à partir du coucher du soleil, en citant un récit d'Ibn Abbas dans son interprétation des paroles des cinq prières. {cite:mirat-al-mafatih-qabas-v10 p.6}
+- **Citation du commentaire des hadiths :** L'éditeur cite des sources de hadith, telles qu'Al-Bukhari dans Al-Da'wat, Abu Dawood dans Al-Adab, et Al-Tirmidhi, en plaçant leurs numéros entre parenthèses sur chaque hadith. {cite:mirat-al-mafatih-qabas-v10 p.10}
+- **Explication des mots :** Dans le hadith qui inclut les prières pendant le sommeil, l'auteur explique les termes accomplissement, retenue et délivrance ainsi que ce qu'il faut mémoriser. {cite:mirat-al-mafatih-qabas-v10 p.15}
 
-## L'édition utilisée
-Première édition, Riyad : Dar al-Qabas pour l’édition et la distribution, 1438 H (2017). La notice cataloguée indique quatorze volumes. Muhammad Sulayman Amin a édité ce volume et procédé à la révision (takhrij) de ses hadiths. {cite:mirat-al-mafatih-qabas-v10 p.3}
+## Édition approuvée
+La première édition de Dar Al-Qabas pour publication et distribution à Riyad en 1438 h (2017 ap. J.-C.), en quatorze volumes selon le catalogue de la Bibliothèque nationale. Le dixième volume a été vérifié et son hadith édité par Muhammad Suleiman Amin. {cite:mirat-al-mafatih-qabas-v10 p.3}
 
-## Volume 9 dans une autre édition
+## Partie Neuf dans une autre édition
 
-Les archives du musée conservent également le volume 9 d'une ancienne édition du livre, sans page de titre, qui ouvre le Livre des Rites du Pèlerinage par le chapitre consacré au Pèlerinage d'Adieu et au commentaire du long hadith de Jabir (n° 2579). {cite:mirat-al-mafatih-v9-jabir p.1} Ce volume illustre la méthode du commentateur : il explique linguistiquement le titre du chapitre, cite al-Nawawi, Iyad, al-Dhahabi, Ibn Kathir et al-Ubbi sur la valeur du hadith, puis l'explique phrase par phrase, comparant la formulation du Mishkat avec celle d'al-Masabih et du Sahih Muslim, relevant les ajouts dans les transmissions d'Ahmad, d'al-Nasa'i, d'Ibn al-Jarud et d'al-Bayhaqi, et citant al-Qari, al-Sindi et al-Albani. {cite:mirat-al-mafatih-v9-jabir p.1} {cite:mirat-al-mafatih-v9-jabir p.2} {cite:mirat-al-mafatih-v9-jabir p.3} Voir [[event/farewell-pilgrimage|le pèlerinage d'adieu]].
+Il y a aussi la neuvième partie de l'édition ancienne de ce livre, sans page de titre, commençant par le livre « Al-Manasik » avec un chapitre sur l'histoire du Pèlerinage d'adieu et une explication du long hadith de Jabir (n° 2579). {cite:mirat-al-mafatih-v9-jabir p.1} La méthodologie du commentateur est très claire : il explique les mots biographiques linguistiquement, cite ensuite des affirmations d'Al-Nawawi, Iyad, Al-Dhahabi, Ibn Kathir et Al-Abi concernant la valeur des hadiths, puis explique la phrase du hadith mot par mot, compare le terme « Mishkat » avec les mots « Al-Masabih » et « Sahih Muslim », et montre ce qui a été ajouté par les récits d'Ahmad, Al-Nasa'i, Ibn Al-Jarud et Al-Bayhaqi, et cite les mots Qari, Al-Sindi, et Al-Albani. {cite:mirat-al-mafatih-v9-jabir p.1} {cite:mirat-al-mafatih-v9-jabir p.2} {cite:mirat-al-mafatih-v9-jabir p.3} voir [[event/farewell-pilgrimage|La raison de la séparation]].
 
 ## Pour les jeunes visiteurs
-Mir'at al-Mafatih est un ouvrage volumineux qui explique un à un les hadiths du Mishkat al-Masabih. Il en détaille le sens, les règles et les prescriptions. Ce volume expose les invocations du matin, du soir et du coucher, ainsi que les règles du pèlerinage.
+« Ma'rat al-Mafatih » est un ouvrage majeur qui explique le hadith Mishkat al-Masabih dans les hadiths et les hadiths (de la même manière), explique le mot, clarifie sa signification et mentionne la phyrisprudence. Ce volume contient des explications sur les souvenirs du matin et du soir ainsi que pendant le sommeil, ainsi que les règles du Hajj et des rituels.
 
-## Notes de recherche
-- Ce texte est un commentaire de la Mishkat, et les hadiths sont cités selon la numérotation de la Mishkat telle qu'elle apparaît dans cette édition. Ces numéros ne correspondent pas à ceux des recueils originaux.
-- Les références croisées et les corrections sont l'œuvre de l'éditeur et doivent lui être attribuées, et non à l'auteur.
-- Le commentaire cite de nombreux versets coraniques relatifs au souvenir. Cet article ne les reproduit pas ; veuillez consulter l’édition.
-- Comparez avec [[work/mirqat-al-mafatih|Mirqat al-Mafatih]], un autre commentaire sur le Mishkat, aux endroits où ils se chevauchent.
+## Note aux chercheurs
+- Ce livre est une explication basée sur le texte Mishkat al-Masabih, et ces hadiths sont cités avec des numéros Mishkat numérotés dans des éditions, qui ne sont pas des numéros Sahih ou Sunan dans le livre original.
+- La déclaration de l'éditeur concernant l'authentification des hadiths et les références aux sources lui est attribuée, pas à l'auteur.
+- Ce volume contient de nombreux versets expliquant cet avertissement, et le texte coranique de cet article n'est pas écrit, il vaut donc la peine de se référer à son édition.
+
+## Prière
+- [[work/mirqat-al-mafatih|Détenteur de clés]] Encore une remarque à propos de Mishkat, et les deux peuvent être comparés aux endroits où ils se croisent.
+

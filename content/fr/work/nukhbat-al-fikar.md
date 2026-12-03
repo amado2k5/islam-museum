@@ -2,19 +2,19 @@
 id: work/nukhbat-al-fikar
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/nukhbat-al-fikar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/nukhbat-al-fikar.md}
 ---
 
 ## Résumé
-Nukhbat al-Fikar dans la terminologie du folklore des hadiths par Ibn Hajar al-Asqalani (mort en 852 H) — quelques pages de prose rassemblant les règles de la science des hadiths ; l'auteur l'a commenté lui-même dans 'Nuzhat al-Nazar', le texte intermédiaire de la mustalah {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+Nisfat al-Fiqar fi Musalihat al-Folklore al-Hadithi par Ibn Hajar al-Asqalani (décédé en 852 H) — Plusieurs pages de prose qui compilent les règles de la science des hadiths ; l'auteur lui-même les commente dans « Nuzhat al-Nazar », un texte d'al-Musta'il {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## L'auteur
-المؤلف: ابن حجر العسقلاني شيخ الإسلام وصاحب فتح الباري.
+## Auteur
+Auteurs : Ibn Hajar al-Asqalani, Shaykh al-Islam et l'auteur Fath al-Bari.
 
-## Commentaires et enseignement
-عليها شروح كثيرة منها شرح المؤلف «نزهة النظر» وشرح الملا علي القاري وشروح المتأخرين {cite:al-mutun-al-ilmiyya-azhar}.
+## Commentaire et enseignement
+Ce livre contient de nombreux commentaires, dont le commentaire de l'auteur sur « Nuzhat al-Nazar », le texte de Mulla Ali al-Qari, ainsi que des commentaires de chercheurs ultérieurs {cite:al-mutun-al-ilmiyya-azhar}.
 
 ## Pour les jeunes visiteurs
-Nukhbat al-Fikar est le petit-grand livre de science du hadith, étudié après la Bayquniyya.
+Nukhbat al-Fiqar est un ouvrage majeur en sciences des hadiths, étudié après Bayquniyya.
 
