@@ -2,14 +2,14 @@
 id: person/safwan-ibn-hudhayfa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/safwan-ibn-hudhayfa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/safwan-ibn-hudhayfa.md}
 ---
-## Ringkasan
-Ibn [[person/hudhayfa-ibn-al-yaman|Hudhayfah ibn al-Yaman]]. Ia gugur sebagai martir di Siffin pada tahun 36 H bersama saudaranya [[person/sad-ibn-hudhayfa|Sa'd]]. {cite:muruj-al-dhahab p.675}
+## Ikhtisar
+Anak [[person/hudhayfa-ibn-al-yaman|Hudhayfah ibn al-Yaman]]. Ia dibunuh sebagai martir di Siffin pada tahun 36 H bersama saudaranya [[person/sad-ibn-hudhayfa|Saad]] {cite:muruj-al-dhahab p.675}.
 
-## Wasiat ayahnya
-Al-Mas'udi menceritakan bahwa ayah dan saudaranya memanggilnya di ranjang sakit untuk menjadi martir bersama [[person/ali-ibn-abi-talib|Ali]]. Dia berkata kepada mereka: Bawalah aku dan bersama-Nya, karena dia akan menghadapi perang yang akan menyebabkan orang binasa. Maka mereka berusaha menjadi martir bersamanya, karena dia berpegang pada kebenaran. Jadi mereka semua menjadi martir di Siffin. {cite:muruj-al-dhahab p.675}
+## Penasihat ayahnya
+Al-Masoudi menceritakan bahwa ayah mereka mengundang dia dan saudaranya ke ranjang kematiannya dan mendesak mereka untuk menjadi martir bersama Saraka [[person/ali-ibn-abi-talib|Ali]]. Dia berkata kepada mereka: "Bawalah aku dan tetaplah bersama-Nya, karena akan ada perang di mana banyak yang akan gugur. Berusahalah untuk menjadi martir bersama-Nya, karena Dia benar." Keduanya menjadi martir di Siffin {cite:muruj-al-dhahab p.675}.
 
 ## Catatan untuk Peneliti
-- Putusan bahwa Ali 'berdasarkan kebenaran' adalah pernyataan Hudhayfah yang dinarasikan oleh al-Mas'udi, bukan pernyataan Museum. Perlu sumber tambahan.
+- Penilaian bahwa Ali "berdasarkan kebenaran" adalah kata-kata Hudhayfah yang dinarasikan oleh Al-Mas'udi, bukan sudut pandang museum. Perlu sumber tambahan.
