@@ -2,22 +2,22 @@
 id: event/mongol-sweep-jibal-617
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/mongol-sweep-jibal-617.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/mongol-sweep-jibal-617.md}
 ---
-## Vue d'ensemble
-En 617 H, les Mongols atteignirent [[place/rayy|al-Rayy]] à la poursuite du Khwarezm Shah, s'en emparèrent et la pillèrent, profitant de l'inattention de ses habitants. Ils poursuivirent ensuite leur route vers [[place/hamadan|Hamadhan]], Zanjan et Qazvin, puis l'Azerbaïdjan et les territoires géorgiens. Ibn al-Athir relate cet événement dans son ouvrage « al-Kamil ». {cite:kamil-ibn-al-athir p. 409-410}
+## Résumé
+En 617 H, les Tatars atteignirent [[place/rayy|Arrosage]] à la demande inattendue de Khwarazm Shah de son peuple, ils prirent alors le contrôle et le pillèrent. Ils continuèrent ensuite [[place/hamadan|également]] Zangjan et Qazvin, puis l'Azerbaïdjan et la région de Karaj. Cela est raconté par Ibn al-Athir dans « Al-Kamil ». {cite:kamil-ibn-al-athir p. 409-410}
 
-## D'al-Rayy à Qazvin
-Ils pillèrent chaque ville et village sur leur passage. Le chef d'Hamadhan sortit avec de l'argent, des vêtements et des animaux, demandant un sauf-conduit ; celui-ci lui fut accordé, puis ils les quittèrent. Ils se rendirent à Zanjan, puis à Qazvin, dont les habitants résistèrent et les combattirent, et ils s'emparèrent de la ville par la force. Ibn al-Athir dénombre plus de quarante mille morts parmi les habitants de Qazvin. {cite:kamil-ibn-al-athir p. 409-410}
+## Irrigation jusqu'à Qazvin
+Ils pillèrent chaque ville et chaque village sur leur chemin. Le chef de Hamadhan sortit chercher refuge avec argent, vêtements et bétail, mais ils furent protégés puis abandonnés. Ils marchèrent jusqu'à Zanjan, puis à Qazvin, où les habitants prirent refuge et combattirent contre eux, les forçant à entrer dans la ville. Ibn al-Athir de Qazvin compta plus de quarante mille morts. {cite:kamil-ibn-al-athir p. 409-410}
 
-## L'Azerbaïdjan et les Géorgiens
-À l'arrivée de l'hiver, ils se rendirent en Azerbaïdjan et atteignirent Tabriz, où son seigneur, Uzbek Ibn al-Bahlawan, conclut la paix avec eux en leur offrant de l'argent, des vêtements et des animaux. Ibn al-Athir rapporte qu'il s'adonnait à la boisson. Ils se dirigèrent ensuite vers les terres des Géorgiens, où environ dix mille d'entre eux les combattirent et furent mis en déroute. {cite:kamil-ibn-al-athir p. 409-410}
+## Azerbaïdjan et Karaj
+Quand l'hiver arriva, ils marchèrent jusqu'en Azerbaïdjan, atteignant Tabriz, et son propriétaire, l'Ouzbek ibn al-Bahlwan, fit la paix avec eux au sujet de richesses, de vêtements et de bétail. Ibn al-Athir mentionna qu'il était accro à l'alcool. Ils s'enfuirent ensuite vers la terre de Karaj, où environ dix mille personnes combattirent contre eux et furent vaincues. {cite:kamil-ibn-al-athir p. 409-410}
 
-Un esclave turc, lui-même esclave d'Ouzbeks et nommé Aqush, rejoignit les Mongols, rassemblant Turkmènes et Kurdes. Il marcha à leur tête vers la Géorgie. Les Géorgiens se rassemblèrent près de [[place/tiflis|Tiflis]] et furent mis en déroute à Dhu al-Qa'da. {cite:kamil-ibn-al-athir p. 409-410}
+Un Mamelouk turc issu des Mamelouks ouzbèks nommé Aqush rejoignit les Tatars, rassemblant Turkmènes et Kurdes. Il marcha en première ligne vers Karaj. Karaj se rassembla près [[place/tiflis|Tbilissi]] Et ils furent vaincus à Dhu al-Qi'dah. {cite:kamil-ibn-al-athir p. 409-410}
 
-## La remarque d'Ibn al-Athir
-Ibn al-Athir affirme qu'il ne doute pas que quiconque viendra après eux, avec le temps, aura du mal à croire cet événement et le niera. {cite:kamil-ibn-al-athir p. 409-410}
+## Ucapan Ibn al-Athir
+Ibn al-Athir a déclaré qu'il ne faisait aucun doute que ceux qui vinrent après le traité excluraient et nieraient cet événement. {cite:kamil-ibn-al-athir p. 409-410}
 
-## Date
-617 H, avec un équivalent grégorien (vers 1220 apr. J.-C.) qui en est dérivé. {cite:kamil-ibn-al-athir p. 409}
+## Histoire
+En 617 H, et durant la période grégorienne correspondante (vers 1220 apr. J.-C.), une transformation dérivée eut lieu en provenance. {cite:kamil-ibn-al-athir p. 409}

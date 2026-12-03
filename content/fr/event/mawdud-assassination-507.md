@@ -2,13 +2,13 @@
 id: event/mawdud-assassination-507
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/mawdud-assassination-507.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/mawdud-assassination-507.md}
 ---
 ## Vue d'ensemble
-En 507 H, [[person/mawdud|Mawdud]], seigneur de Mossoul, fut assassiné dans la grande mosquée de [[place/damascus|Damas]] par un assassin Batini. {cite:tarikh-khulafa-minhaj-1434 p. 661}
+En 507 H [[person/mawdud|Étendu]] Un professeur de Mossoul tué dans la Grande Mosquée. [[place/damascus|Damas]] Par le tueur intérieur. {cite:tarikh-khulafa-minhaj-1434 p. 661}
 
 ## Événements
-Mawdud avait mené une armée pour combattre le roi des Francs à Jérusalem, et une bataille eut lieu entre eux. Puis, il retourna à Damas, et alors qu’il était en prière pour la prière du vendredi dans la mosquée, un Batini se jeta sur lui et le blessa, et il mourut le jour même. {cite:tarikh-khulafa-minhaj-1434 p. 661}
+Mawdud mena des troupes pour combattre le roi franc à Jérusalem, et une bataille éclata entre eux. Il retourna ensuite à Damas et, alors qu'il priait le vendredi dans la mosquée, Patini l'attaqua, le blessa et mourut le même jour. {cite:tarikh-khulafa-minhaj-1434 p. 661}
 
-Al-Suyuti rapporte que le roi des Francs écrivit au seigneur de Damas qu’un groupe avait tué leur chef, le jour de leur fête, dans leur lieu de culte, et que Dieu les détruise. {cite:tarikh-khulafa-minhaj-1434 p. 661}
+Al-Suyuti raconta que le roi franc écrivit au souverain de Damas qu'une nation avait tué son chef le jour de la fête de culte, et que Dieu devait les détruire. {cite:tarikh-khulafa-minhaj-1434 p. 661}

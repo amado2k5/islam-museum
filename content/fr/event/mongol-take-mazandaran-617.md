@@ -2,17 +2,17 @@
 id: event/mongol-take-mazandaran-617
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/mongol-take-mazandaran-617.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/mongol-take-mazandaran-617.md}
 ---
-## Vue d'ensemble
-Lorsqu'un groupe de Mongols désespéra d'atteindre le Khwarezm Shah dans sa forteresse maritime, ils rebroussèrent chemin et se dirigèrent vers les terres du Mazandaran, qu'ils conquirent très rapidement malgré la force de leurs adversaires et la difficulté d'accès. Ibn al-Athir relate cet événement dans son ouvrage « al-Kamil ». {cite:kamil-ibn-al-athir p. 408}
+## Résumé
+Quand un groupe de Tatars désespéra la conquête de leur forteresse en mer par Khwarezm Shah, ils revinrent et se dirigèrent vers le Mazandaran, le capturant aussi rapidement que possible même si la forteresse n'était pas à l'abri et difficile d'entrer. C'est ce qu'Ibn al-Athir raconta dans « Al-Kamil ». {cite:kamil-ibn-al-athir p. 408}
 
-## La force de la terre
-Ibn al-Athir rapporte que le Mazandaran est resté longtemps invaincu, tant par le passé que récemment. Lorsque les musulmans s'emparèrent des terres des rois perses, de l'Irak jusqu'aux confins du Khorasan, ses districts continuèrent de payer l'impôt foncier sans que les musulmans n'y pénètrent, jusqu'à sa conquête sous le règne de Sulayman ibn Abd al-Malik en 90 AH. {cite:kamil-ibn-al-athir p. 408}
+## Immunité nationale
+Ibn al-Athir mentionne que Mazandaran est resté réservé, tant dans le passé que dans le présent. Lorsque les musulmans gouvernaient la région d'Aksari de l'Irak jusqu'aux confins du Khorasan, leurs revenus continuaient d'être imposés sans aller aux musulmans, jusqu'à ce que ce gouvernement passe sous la direction de Sulayman ibn Abd al-Malik en 90 H. {cite:kamil-ibn-al-athir p. 408}
 
-## Conquête et la mère du Shah du Khwarezm
-Selon la source, les Mongols massacrèrent, réduisirent en esclavage, pillèrent et incendièrent Mazandaran. Ils se dirigèrent ensuite vers al-Rayy et tombèrent sur la mère du Shah de Khwarezm, ses femmes, ainsi que leurs biens et leurs trésors ; elle avait quitté Khwarezm pour se réfugier à al-Rayy, puis à Ispahan. Ils les envoyèrent tous à [[person/genghis-khan|Gengis Khan]] à Samarcande. {cite:kamil-ibn-al-athir p. 408}
+## Le pillage et le trésor d'um Khwarazm Shah
+Selon les sources, les Tatars furent tués au Mazandaran, capturés, pillés et incendiés. Ils se rendirent ensuite à Rayy et rencontrèrent la mère de Khwarezmshah, sa femme, leur richesse et leurs possessions. Il quitta Khwarezm, se dirigea vers Ray, puis Ispahan pour se renforcer. Ils partirent donc tous [[person/genghis-khan|Gengis Khan]] De Samarcande. {cite:kamil-ibn-al-athir p. 408}
 
-## Date
-617 H, avec un équivalent grégorien (vers 1220 apr. J.-C.) qui en est dérivé. {cite:kamil-ibn-al-athir p. 408}
+## Histoire
+En 617 H, et durant la période grégorienne correspondante (vers 1220 apr. J.-C.), une transformation dérivée eut lieu en provenance. {cite:kamil-ibn-al-athir p. 408}

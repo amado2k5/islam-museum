@@ -2,34 +2,34 @@
 id: event/mihna-of-the-quran
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/mihna-of-the-quran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/mihna-of-the-quran.md}
 ---
-## Vue d'ensemble
-La Mihna était l'épreuve par laquelle le calife al-Ma'mun examinait les juges et les savants sur la question de la création du Coran, à partir de 218 AH. Elle est relatée par al-Tabari et al-Suyuti, et son récit se poursuit jusqu'à l'époque d'al-Mutawakkil. {cite:tabari-tarikh-abu-al-fadl j.8 p.631} {cite:tarikh-khulafa-minhaj-1434 p. 489-490}
+## Résumé
+Cette épreuve devint un test pour le calife al-Ma'mun pour les juges et les érudits concernant la création du Coran, à partir de l'an 218 H. Cette histoire fut racontée par al-Tabari et al-Suyuti, et ses rapports datent de l'ère d'al-Mutawakkil. {cite:tabari-tarikh-abu-al-fadl j.8 p.631} {cite:tarikh-khulafa-minhaj-1434 p. 489-490}
 
-## Début du test
-En 218 H, al-Ma'mun écrivit à Ishaq ibn Ibrahim lui ordonnant d'interroger les juges et les transmetteurs de hadiths, et fit amener plusieurs d'entre eux à al-Raqqa. Al-Ma'mun mourut la même année. {cite:tabari-tarikh-abu-al-fadl j.8 p.631} {cite:tabari-tarikh-abu-al-fadl j.8 p.646}
+## Commencer l'examen
+En 218 H, al-Ma'mun écrivit à Ishaq ibn Ibrahim pour lui ordonner d'interroger des juges et des érudits des hadiths, et il ordonna à un groupe d'entre eux de se rendre à Raqqa. Al-Ma'mun mourut la même année. {cite:tabari-tarikh-abu-al-fadl j.8 p.631} {cite:tabari-tarikh-abu-al-fadl j.8 p.646}
 
-## Le récit d'Al-Suyuti
-Al-Suyuti rapporte qu'al-Ma'mun ordonna de les interroger sur la création du Coran, et que quiconque ne confesserait pas en être l'auteur ne verrait pas son témoignage accepté ni ne serait pris en compte dans aucun ouvrage. Il fit venir sept personnes, parmi lesquelles Ibn Sa'd, secrétaire d'al-Waqidi, et Yahya ibn Ma'in. Il les interrogea et, face à leurs réponses dissimulées, il les renvoya à Bagdad. Il ordonna ensuite à Ishaq de faire venir ceux qui refusaient, parmi lesquels [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]]. {cite:tarikh-khulafa-minhaj-1434 p. 489-490}
+## Le récit d'al-Suuji
+Al-Suyuti mentionna qu'Al-Ma'mun ordonna qu'ils soient testés dans la création du Coran, et quiconque ne reconnaissait pas qu'il avait été créé ne recevait pas son témoignage ni ne pouvait être digne de confiance dans aucune œuvre. Il écrivit avec sept personnes, dont Ibn Sa'd, le scribe d'Al-Waqidi, et Yahya ibn Ma'in. Il les testa, et ils répondirent par des mesures préventives, alors il les renvoya à Bagdad. Ishaq ordonna à ceux qui refusaient d'être amenés, notamment [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]]. {cite:tarikh-khulafa-minhaj-1434 p. 489-490}
 
-Al-Suyuti rapporte qu'Ahmad, interrogé, répondit : « C'est la parole de Dieu ; je n'y ajoute rien. » Sajjada, Muhammad ibn Nuh al-Ajli et al-Qawariri refusèrent de se joindre à lui, et Ishaq les fit enchaîner. Sajjada et al-Qawariri finirent par céder, et Ahmad et Ibn Nuh furent envoyés, enchaînés, vers les territoires byzantins. Cependant, la nouvelle de la mort d'al-Ma'mun leur parvint avant leur arrivée. {cite:tarikh-khulafa-minhaj-1434 p. 491-493}
+Al-Suyuti dit qu'on avait demandé à Ahmad et il répondit : C'est la parole d'Allah ; Je n'en ajouterai rien de plus. Sajjada, Muhammad ibn Nuh al-'Ajli et al-Qawariri, leur défunt Ishaq, refusèrent. Alors Sajada et al-Qawariri répondirent, et Ahmad et Ibn Nuh envoyèrent des sources fiables sur le territoire romain, et ils furent informés de la mort d'al-Ma'mun avant leur arrivée. {cite:tarikh-khulafa-minhaj-1434 p. 491-493}
 
-## Les règnes d'al-Mu'tasim et d'al-Mutawakkil
-Al-Suyuti rapporte qu'al-Mu'tasim a suivi la voie qu'al-Ma'mun avait empruntée jusqu'à la fin de sa vie, et qu'il a écrit aux régions pour en informer les habitants et a ordonné aux enseignants de l'enseigner aux enfants. Cela a causé des souffrances à la population, et l'imam Ahmad a été battu en l'an 220. {cite:tarikh-khulafa-minhaj-1434 p. 522}
+## C'était Al-Mu'tasim dan Al-Mutawakkil
+Al-Suyuti mentionna qu'Al-Mu'tasim suivit ce qu'Al-Ma'mun avait fait à la fin de sa vie, alors il écrivit à l'État à ce sujet et ordonna aux enseignants de l'enseigner aux enfants. Les gens en souffirent énormément, et l'imam Ahmad fut battu en l'an 20. {cite:tarikh-khulafa-minhaj-1434 p. 522}
 
-En 231 H, Al-Mutawakkil ordonna l'examen des imams et des muezzins de Bassora, puis revint sur sa décision à la fin de son mandat. {cite:tarikh-khulafa-minhaj-1434 p. 529} Al-Suyuti rapporte les éloges d'al-Buhturi à l'égard d'al-Mutawakkil pour avoir levé l'examen. {cite:tarikh-khulafa-minhaj-1434 p. 549}
+En 231 H, al-Mutawakkil ordonna l'examen des imams et muezzins de Bassorah, puis retira son ordre. {cite:tarikh-khulafa-minhaj-1434 p. 529} Al-Suyuti a également transmis les louanges d'Al-Buhturi à Al-Mutawakkil pour le soulagement du procès. {cite:tarikh-khulafa-minhaj-1434 p. 549}
 
-## Ce qui n'est pas abordé ici
-Les points de vue des universitaires sur la question elle-même, ainsi que les analyses des chercheurs contemporains concernant les motivations du procès, ne figurent pas sur cette page. Il est nécessaire de consulter une source supplémentaire.
+## Ce qui n'est pas mentionné ici
+Ce que pensent les universitaires sur ce même sujet, et ce que les chercheurs contemporains disent des motivations derrière l'événement, ne sont pas mentionnés dans les données de la page. Des sources supplémentaires sont nécessaires.
 
 
 
 ## L'échange — ce que chaque partie a dit
-- **Al-Ma'mun (dans sa lettre à Ishaq ibn Ibrahim, 218 H)** : a ordonné la mise à l'épreuve des juges et des hommes de hadith sur la création du Coran — la position officielle : le Coran est créé, et quiconque ne le professe pas voit son témoignage refusé et sa fonction non certifiée — ordonnant l'envoi de sept hommes, parmi lesquels Ibn Sa'd (le secrétaire d'al-Waqidi) et Yahya ibn Ma'in.
-- **Les sept** : Ishaq les mit à l'épreuve et ils répondirent sous couvert de dissimulation — professant extérieurement la formule officielle — et il les renvoya à Bagdad.
-- **Ahmad ibn Hanbal (la réponse rapportée)** : interrogé, il dit : « C'est la parole de Dieu — je n'y ajoute rien » — ramenant la question au texte même de la révélation, ni démenti ni affirmation selon les termes des mutakallim.
-- **Sajjada, Muhammad ibn Nuh al-Ijli et al-Qawariri** : refusèrent, Ahmad et Ishaq les enchaînèrent ; puis Sajjada et al-Qawariri répondirent, tandis qu'Ahmad et Ibn Nuh furent envoyés enchaînés vers les terres byzantines jusqu'à ce que la nouvelle de la mort d'al-Ma'mun leur parvienne.
-- **Al-Mu'tasim (suite)** : a suivi ce sur quoi al-Ma'mun a terminé sa vie — en rédigeant la doctrine officielle pour les provinces et en ordonnant aux enseignants de l'inculquer aux enfants ; Ahmad a été fouetté dans la vingtième année.
-- **Al-Mutawakkil (la fin)** : a mis à l’épreuve les imams de Bassora en 231 H, puis a annulé cette décision à la fin de son règne ; l’inquisition officielle a été dissoute. {cite:tabari-tarikh-abu-al-fadl j.8 p.631-646} {cite:tarikh-khulafa-minhaj-1434 p.489-529}
+- **Al-Ma'mun (dans sa lettre à Ishaq ibn Ibrahim, 218 H)** : Il ordonna l'évaluation des juges et des érudits des hadiths lors de la création du Coran — la position officielle : le Coran fut créé, et quiconque ne le reconnaît pas ne peut être nommé ni ne peut être compté sur lui pour ses actes — et il ordonna la nomination de sept personnes, dont Ibn Sa'd, le scribe d'al-Waqidi, et Yahya ibn Ma'in.
+- **Les Sept** : Ishaq les teste, et ils réagissent prudemment — ils reconnaissent ouvertement les déclarations officielles, puis les renvoient à Bagdad.
+- **Ahmad ibn Hanbal (réponse enregistrée)** : On lui a demandé, et il a dit : « C'est la parole d'Allah ; Je n'ai rien ajouté de plus que cela » — la question fut renvoyée aux paroles de l'Apocalypse elle-même, non pas comme un déni ou une confirmation selon les termes des théologiens.
+- **Sajjada, Muhammad ibn Nuh al-'Ajli et al-Qawariri** : Ils s'abstinrent d'Ahmad, leur défunt Ishaq ; puis Sajjadah et al-Qawariri répondirent, et Ahmad et Ibn Nuh restèrent dignes de confiance sur les terres romaines jusqu'à la mort d'al-Ma'mun.
+- **Al-Mu'tasim (Continuer)** : Il suivit ce qu'al-Ma'mun avait fait pour mettre fin à sa vie — il écrivit à l'État avec des enseignements officiels et ordonna aux enseignants de l'enseigner aux enfants ; Ahmad fut battu en l'an vingt.
+- **Al-Mutawakkil (Conclusion)** : Il passa l'examen de l'imam Basra en 231 H, puis retourna à son poste final — à la fin de l'examen officiel. {cite:tabari-tarikh-abu-al-fadl j.8 p.631-646} {cite:tarikh-khulafa-minhaj-1434 p.489-529}

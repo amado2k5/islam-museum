@@ -2,14 +2,14 @@
 id: event/murcia-surrender-643
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/murcia-surrender-643.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/murcia-surrender-643.md}
 ---
 ## Vue d'ensemble
-Le récit d’Al-Maqqari indique que l’ennemi a pris Murcie à la suite d’un accord conclu le jeudi, le dixième jour de Shawwal. {cite:nafh-tib-maqqari p.476}
+Les archives d'al-Mqari indiquent que l'ennemi a pris Murcie par accord jeudi le dixième de Shawwal. {cite:nafh-tib-maqqari p.476}
 
 ## Le rapport
-Ahmad ibn Muhammad ibn Hud, fils du gouverneur de Murcie, s’est présenté avec un groupe d’importants notables chrétiens, et ils ont remis la ville à ces derniers à la suite d’un accord. Le père, [[person/ibn-hud-al-judhami|Ibn Hud al-Judhami]], est associé à cet événement selon les données du musée. {cite:nafh-tib-maqqari p.476}
+Ahmad ibn Muhammad ibn Hud, fils du souverain de Murcie, vint avec un groupe de figures chrétiennes importantes et leur donna la ville par accord. Son père, [[person/ibn-hud-al-judhami|Ibn Hud al-Jadhami]], lié à l'événement dans les données du musée. {cite:nafh-tib-maqqari p.476}
 
-## Date
-Le texte transmis ne précise pas l’année. Le rapport se situe après la mention de Murcie par Ibn Hud en 626 H, et avant la conquête de Séville en 646 H. La date est donc estimée à environ 1243 apr. J.-C. (641 H), ce qui est une déduction considérée comme incertaine et nécessite une source supplémentaire.
+## Histoire
+Le texte envoyé ne mentionne pas l'année. Ce rapport apparaît après avoir mentionné Murcie par Ibn Hud en 626 H, et avant la conquête de Séville en 646 H. Par conséquent, la date est autour de 1243 AD (641 H), qui a été révélée et marquée comme contestée, et nécessite des sources supplémentaires.

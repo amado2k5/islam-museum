@@ -2,13 +2,13 @@
 id: event/nafi-walking-grant
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/nafi-walking-grant.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/nafi-walking-grant.md}
 ---
 ## Résumé
-Selon les récits, [[person/ziyad-ibn-abi-sufyan|Ziyad]] aurait ordonné à Abd al-Rahman ibn Tabi al-Himyari, qui était chargé de la gestion de ses propriétés, d’accorder à [[person/nafi-ibn-al-harith|Nafi ibn al-Harith al-Thaqafi]] des terres correspondant à la distance qu’il pourrait parcourir à pied. {cite:futuh-buldan-maarif-1407}
+Le rapport montre que [[person/ziyad-ibn-abi-sufyan|Ziad]] Abdul Rahman bin Tabi Al-Himari, responsable de ses biens, ordonna l'octroi des biens [[person/nafi-ibn-al-harith|Nafi bin al-Harith al-Thakafi]] Atterrissant aussi loin qu'il le pouvait. {cite:futuh-buldan-maarif-1407}
 
 ## Le récit
-Nafi marcha jusqu’à ce que la sangle de sa sandale se brise, puis il s’assit. Abd al-Rahman lui dit : « C’est suffisant. » Nafi répondit : « Si j’avais su, j’aurais marché jusqu’à al-Ubulla. » Il demanda alors l’autorisation de lancer sa sandale, et il la lança jusqu’à ce qu’elle atteigne le bac à laver. Cet endroit se trouve à [[place/basra|Basra]]. {cite:futuh-buldan-maarif-1407}
+Nafi marcha jusqu'à ce que sa ceinture de sandales soit cassée, puis il s'assit. Abdul Rahman lui dit : « Assez. » Nafi répondit : « Si je savais, j'irais à Ablula. » Puis il demanda la permission de jeter ses sandales, et il les jeta jusqu'à atteindre la basine. Sa place était [[place/basra|Bassorah]]. {cite:futuh-buldan-maarif-1407}
 
-Les données disponibles ne mentionnent aucune date pour ce récit ; une source supplémentaire est nécessaire.
+Les données ne fournissent pas de date pour ce rapport ; des sources supplémentaires sont nécessaires.

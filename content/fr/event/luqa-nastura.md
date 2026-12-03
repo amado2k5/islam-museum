@@ -2,13 +2,13 @@
 id: event/luqa-nastura
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/luqa-nastura.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/luqa-nastura.md}
 ---
 ## Vue d'ensemble
-Selon Al-Mas’udi, le Prophète s’est rendu en Syrie pour les affaires commerciales de Khadija, accompagné de son serviteur Maysara. Le moine Nestor l’observa depuis son ermitage, alors qu’un nuage le protégeait du soleil, et affirma qu’il s’agissait d’un prophète et du dernier des prophètes. {cite:muruj-al-dhahab p. 569-570}
+Selon Al-Mas'udi, le Prophète se rendit en Syrie pour le commerce de Khadijah, accompagné de son serviteur Maysara. Le moine Nestor veilla sur elle depuis l'exil tandis que les nuages la protégeaient du soleil, affirmant qu'elle était la prophète et la dernière prophète. {cite:muruj-al-dhahab p. 569-570}
 
 ## Chronologie
-Al-Mas’udi situe cet événement quatre ans, neuf mois et six jours après la guerre d’al-Fujjar, et avant la construction de la Ka’ba. {cite:muruj-al-dhahab p. 569-570}
+Al-Mas'udi situe cet événement quatre ans, neuf mois et six jours après la bataille de Fajr, et avant la construction de la Ka'bah. {cite:muruj-al-dhahab p. 569-570}
 
-Il s’agit d’un récit qu’Al-Mas’udi rapporte. Le musée le présente tel qu’il l’a transmis, mais il nécessite une source supplémentaire.
+C'est l'histoire racontée par Al-Masoudi. Le musée présente l'histoire telle qu'elle est racontée, mais nécessite des sources supplémentaires.

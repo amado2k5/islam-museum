@@ -2,11 +2,11 @@
 id: event/kulayni-moves-baghdad
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/kulayni-moves-baghdad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/kulayni-moves-baghdad.md}
 ---
 ## Résumé
-À une date inconnue, peut-être au cours de la première décennie du 4e siècle H (913-923), [[person/al-kulayni|al-Kulayni]] s’est installé à [[place/baghdad|Bagdad]] {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.
+dans une histoire inconnue, possiblement dans la première décennie du IVe siècle de l'A.-K. (913–923 ap. J.-C.), il mourut [[person/al-kulayni|Al-Kulayni]] Le [[place/baghdad|Bagdad]] {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.
 
-## Darb al-Silsila
-Il y vécut et y enseigna, à Darb al-Silsila, près de la porte Bab al-Kufa, sur la rive ouest du Tigre, et c’est là qu’il acheva son œuvre majeure, al-Kafi {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.
+## Chemin de chaîne
+Il vécut à Bagdad et étudia à Darb al-Silsila près de Bab al-Kufa sur la rive ouest du Tigre, où il acheva son livre principal « Al-Kafi » {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.

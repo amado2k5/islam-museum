@@ -2,14 +2,14 @@
 id: event/muayyad-accession-815
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/muayyad-accession-815.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/muayyad-accession-815.md}
 ---
 ## Vue d'ensemble
-En 815 H, le Shaykh al-Mahmudi prit le pouvoir, reçut le titre d’al-Mu’ayyad et fut appelé Abu Nasr. Cela fit suite au renversement d’al-Nasir Faraj, au renversement du calife al-Musta’in, et à l’exécution d’al-Nasir Faraj. C’est ce que rapporte l’ouvrage intitulé « Shadharat al-Dhahab ». {cite:shadharat-dhahab p. 108}
+En 815 H, le cheikh al-Mahmudi s'empara du sultanat et reçut le titre d'« Al-Mu'id », et fut nommé Abu Nasr. Cela se produisit après la renversation d'al-Nasir Faraj, la destitution du sultanat et du calife al-Musta'in, et la mort d'al-Nasir Faraj. C'est ce que raconte « Shadhrat al-Dhahab ». {cite:shadharat-dhahab p. 108}
 
-## Ce que rapporte la source
-La source présente les événements de la manière suivante : un renversement, puis une exécution, puis al-Mu’ayyad prit le pouvoir. Les données ne précisent ni le lieu du couronnement, ni les détails du serment d’allégeance, et ces informations nécessitent une source supplémentaire.
+## Ce que dit la source
+Les sources organisent l'événement ainsi : la prolongation, puis l'assassinat, puis al-Mu'ayyad s'emparant du sultanat. La déclaration ne mentionne ni le lieu du couronnement ni les détails du serment d'allégeance, qui nécessite des sources supplémentaires.
 
-## Date
-815 H, ce qui correspond à environ 1412 apr. J.-C. {cite:shadharat-dhahab p. 108}.
+## Histoire
+en 815 H, avec la version grégorienne (vers 1412 AD) révélée. {cite:shadharat-dhahab p. 108}

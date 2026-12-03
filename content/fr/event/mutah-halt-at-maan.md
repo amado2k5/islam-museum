@@ -2,11 +2,11 @@
 id: event/mutah-halt-at-maan
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/mutah-halt-at-maan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/mutah-halt-at-maan.md}
 ---
 ## Vue d'ensemble
-L’armée de Mu’tah s’est campée à [[place/maan|Ma’an]], en territoire syrien, dans le cadre de [[event/battle-of-mutah|la bataille de Mu’tah]]. On leur fit savoir que Héraclius était descendu à Mab, dans la région d’al-Balqa’, avec cent mille Romains, et que des troupes similaires s’étaient jointes à lui en provenance de Lakhm, de Judham, d’al-Qayn, de Bahra’ et de Bali. {cite:ibn-hisham-saqqa}
+Je campe un soldat têtu en [[place/maan|Ma mère]], sur le territoire syrien, dans le cadre de [[event/battle-of-mutah|La bataille de Mutah]]. Ils rapportèrent qu'Héraclius avait débarqué à Map, dans la région de Balqa, avec cent mille Romains, et que des forces similaires l'avaient rejoint depuis Lachem, Yehudham, Al-Qin, Buhra et Bali. {cite:ibn-hisham-saqqa}
 
-## Le discours
-Pendant deux jours, les soldats hésitèrent quant à la possibilité de demander des renforts. [[person/abd-allah-ibn-rawaha|Abd Allah ibn Rawaha]] les encouragea et les exhorta à poursuivre leur route afin d’obtenir l’une des deux bonnes choses : la victoire ou le martyre. {cite:ibn-hisham-saqqa}
+## Discours
+Les soldats hésitèrent pendant deux jours à l'idée de demander des renforts. [[person/abd-allah-ibn-rawaha|Abdullah bin Al-Rawaha]] Encouragez-les et encouragez-les à poursuivre leur chemin pour atteindre l'une de deux bonnes choses : la victoire ou le martyre. {cite:ibn-hisham-saqqa}

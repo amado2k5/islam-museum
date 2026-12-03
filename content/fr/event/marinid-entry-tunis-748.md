@@ -2,16 +2,16 @@
 id: event/marinid-entry-tunis-748
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/marinid-entry-tunis-748.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/marinid-entry-tunis-748.md}
 ---
 ## Vue d'ensemble
-Le sultan [[person/abu-al-hasan-al-marini|Abu al-Hasan al-Marini]] partit pour l’Ifriqiya en Safar 748 H, et entra à [[place/tunis|Tunis]] en Jumada al-Akhira de la même année. {cite:tarikh-ibn-khaldun-ibar}
+Sultan [[person/abu-al-hasan-al-marini|Abu al-Hasan al-Marini]] Il partit pour l'Ifriqiya, à Safar, en 748 H, et y entra [[place/tunis|Tunisie]] Le dernier vendredi de la même année. {cite:tarikh-ibn-khaldun-ibar}
 
-## Motifs et campagne
-Il partit après avoir reçu la nouvelle du décès du sultan Abu Bakr des Hafsides et de son héritier. Les habitants des régions frontalières le rencontrèrent à Oran et lui firent allégeance. {cite:tarikh-ibn-khaldun-ibar}
+## Case et son parcours
+Il partit après avoir reçu la nouvelle de la mort du sultan Abu Bakr de la part de Hafsid et de ses héritiers. Les habitants de la frontière le rencontrèrent à Oran et lui jurèrent loyauté. {cite:tarikh-ibn-khaldun-ibar}
 
-## Arrivée
-Il entra à Tunis dans une atmosphère de fête. Béjaïa et Constantine se soumirent à son autorité, et il renvoya leurs princes hafside au Maghreb avec leurs fiefs. Ses soldats poursuivirent l’émir Abu Hafs en fuite jusqu’à ce qu’ils le rattrapent dans la région d’al-Hamma, où ils le tuèrent et lui coupèrent la tête, qu’ils lui envoyèrent. {cite:tarikh-ibn-khaldun-ibar}
+## Entrée
+Il entra en Tunisie pour célébrer. Il le subjugea à Bajaa et Constantin, et envoya leurs princes hafsides au Maroc avec leurs territoires. Ses soldats poursuivirent le prince fugitif Abu Hafs jusqu'à ce qu'ils le capturent sur le pays de Hama, le tuent et le décapitent. {cite:tarikh-ibn-khaldun-ibar}
 
-La date du calendrier grégorien est dérivée de la date du calendrier hégirien.
+L'histoire de la période grégorienne trouve son origine dans le calendrier hijri.

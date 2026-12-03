@@ -2,12 +2,12 @@
 id: event/mulahiz-dies-at-zabid-in-early-rabi-i-303-ah-and-the-city-passes-to-ibn-abi-al-faraat-then-al-harmali
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/mulahiz-dies-at-zabid-in-early-rabi-i-303-ah-and-the-city-passes-to-ibn-abi-al-faraat-then-al-harmali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/mulahiz-dies-at-zabid-in-early-rabi-i-303-ah-and-the-city-passes-to-ibn-abi-al-faraat-then-al-harmali.md}
 ---
 
 ## Vue d'ensemble
-Mulahiz décède à Zabid au début du mois de Rabi’ I 303 H, et la ville passe sous le contrôle d’Ibn Abi al-Faraat, puis d’al-Harmali.
+Malhaz mourut à Zabid au début de Rabi' al-Awwal en 303 H, et la ville était sous le contrôle d'Ibn Abi al-Fara'at, alors connu sous le nom d'al-Harmali.
 
 ## Détails
-Mulahiz décède à Zabid au début du mois de Rabi’ I 303 H. Abd Allah ibn Abi al-Faraat contrôle la ville pendant cinquante jours. Ensuite, Ibrahim ibn Muhammad al-Harmali, l’un des commandants du Sultan qui servait sous les ordres de Mulahiz, prend le commandement et s’installe à Zabid. Vers la fin du mois de Rabi’ II de la même année, il se replie sur Ibn Abi al-Faraat, dans cette dernière ville. La phrase est conservée telle qu’elle a été imprimée.
+Malahiz mourut à Zabid au début de Rabi' al-Awwal 303 H. Abdullah ibn Abi al-Furat contrôla la ville pendant cinquante jours. Puis Ibrahim ibn Muhammad al-Hirmili, l'un des commandants du sultan servant sous le commandement de Muslih, prit le commandement et s'installa à Zabid. Vers la fin de Rabi' al-Thani la même année, il se retira auprès d'Ibn Abi al-Furat dans la ville. La phrase fut conservée telle qu'elle fut imprimée.

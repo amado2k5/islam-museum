@@ -2,13 +2,14 @@
 id: event/mansa-musa-hajj-724
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/mansa-musa-hajj-724.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/mansa-musa-hajj-724.md}
 ---
-## Vue d'ensemble
-Ibn Khaldoun décrit le voyage de [[person/mansa-musa|Mansa Musa]], roi du Mali, vers le Hedjaz en 724 H, un cortège qui stupéfia les habitants d’Égypte et du Hedjaz. {cite:tarikh-ibn-khaldun-ibar}
 
-## Le cortège
-comptait plus de douze mille personnes dans son entourage, vêtues de brocart et de soie yéménite. Il offrait des aliments et des sucreries de choix aux habitants à chaque étape de son voyage, et l’Égypte se souvint ensuite de sa générosité et de la grandeur du roi du Mali. {cite:tarikh-ibn-khaldun-ibar}
+## Résumé
+Ibn Khaldun, Raja Mali [[person/mansa-musa|Le Roi de Moïse]] Ils mentionnent un voyage vers le Hijaz en 724 H, qui accompagna une procession qui surprit les habitants d'Égypte et du Hijaz. {cite:tarikh-ibn-khaldun-ibar}
 
-Il ajoute qu’il souhaitait construire une demeure au centre de son royaume, une demeure bien construite et recouverte de chaux. {cite:tarikh-ibn-khaldun-ibar}
+## Procession
+Ses concubines étaient plus de douze mille, portant des abaya en soie et en soie yéménites. Il offrait de la nourriture et des friandises délicieuses aux habitants de chaque étage, et depuis, en Égypte, la générosité et la noblesse du roi mallien ont été mentionnées. {cite:tarikh-ibn-khaldun-ibar}
+
+Ibn Khaldun expliqua également qu'il avait l'intention de construire un bâtiment solide au centre de son royaume, décoré de chaux. {cite:tarikh-ibn-khaldun-ibar}

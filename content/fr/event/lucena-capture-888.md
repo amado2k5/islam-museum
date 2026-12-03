@@ -2,11 +2,11 @@
 id: event/lucena-capture-888
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/lucena-capture-888.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/lucena-capture-888.md}
 ---
 ## Vue d'ensemble
-Au mois de Rabi’ al-Awwal 888 H, Abu Abd Allah, fils du sultan Abu al-Hasan, seigneur de Grenade, apprit que son oncle à Malaga avait pris du butin aux dépens des chrétiens. Il partit alors mener une expédition de pillage avec les habitants de Grenade et de l’Est, jusqu’à atteindre les régions de Lucena, où il fit des prisonniers, en fit d’autres et prit du butin. {cite:nafh-tib-maqqari p. 519}
+En Rabi' al-Awwal 888 H, Abu Abdallah, fils du sultan Abu al-Hasan, souverain de Grenade, apprit que son oncle à Malaga avait pris des butins aux chrétiens. Il lança une attaque avec les habitants de Grenade et de l'est, atteignant Lucina, où il fut tué, capturé et prit le butin. {cite:nafh-tib-maqqari p. 519}
 
-## Le combat et la capture
-Les chrétiens des régions environnantes s’assemblèrent pour l’affronter, avec le seigneur de Qabra parmi eux, et ils coupèrent les musulmans de leurs terres, les acculant dans les montagnes et sur un terrain difficile. L’armée fut défait ; beaucoup furent capturés et d’autres furent tués. Parmi les captifs se trouvait le sultan [[person/boabdil-muhammad-xii|Abu Abd Allah]], et il n’a pas été reconnu immédiatement. Le seigneur de Lucena finit par apprendre qui il était, et le seigneur de Qabra voulut le lui prendre. Il s’enfuit alors avec lui, de nuit, vers le seigneur de Castille, et obtint ainsi son estime. {cite:nafh-tib-maqqari p. 519}
+## Batailles et captures de batailles
+Des chrétiens des régions voisines se rassemblèrent contre lui, dont un seigneur juste, et coupèrent les musulmans de leurs terres parmi les montagnes et le terrain accidenté. Les troupes furent vaincues ; beaucoup furent capturés et d'autres moururent. Parmi les prisonniers se trouvait le sultan [[person/boabdil-muhammad-xii|Abu Abdullah]], et il ne l'a pas reconnu au début. Puis le seigneur de Lucena a découvert son existence, et le seigneur du tombeau a voulu l'enlever, alors il s'est enfui avec lui la nuit vers le seigneur de Castille, obtenant ainsi une place auprès de lui au fil de ce processus. {cite:nafh-tib-maqqari p. 519}

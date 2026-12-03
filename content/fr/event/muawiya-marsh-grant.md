@@ -2,14 +2,14 @@
 id: event/muawiya-marsh-grant
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/muawiya-marsh-grant.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/muawiya-marsh-grant.md}
 ---
 ## Vue d'ensemble
-Al-Baladhuri rapporte dans son ouvrage intitulé « Futuh al-Buldan » que l’île située entre les deux fleuves était une zone marécageuse et que [[person/muawiya-ibn-abi-sufyan|Mu’awiya]] en fit don à l’un de ses neveux. Lorsque le jeune homme vint inspecter les lieux, [[person/ziyad-ibn-abi-sufyan|Ziyad]] ordonna qu’on y fasse affluer l’eau. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri raconta dans « Futuh al-Buldan » que l'île située entre les deux rivières était un marais salé, et [[person/muawiya-ibn-abi-sufyan|Muawiya]] Il le donna à l'un de ses neveux. Quand le jeune homme vint le voir, [[person/ziyad-ibn-abi-sufyan|Ziad]] Il ordonna qu'on lui envoie de l'eau. {cite:futuh-buldan-maarif-1407}
 
-## L’acquisition
-Le jeune homme fit remarquer que le chef des croyants lui avait donné une zone marécageuse dont il n’avait aucun besoin. Ziyad l’acheta pour deux cent mille dirhams, fit creuser des canaux et distribua des terres. {cite:futuh-buldan-maarif-1407}
+## Achat
+Le jeune homme dit que le chef des fidèles lui donna un marais dont il n'avait en réalité pas besoin. Ziyad acheta des terres auprès de lui pour deux cent mille dirhams, creusa le chenal et en donna des terres. {cite:futuh-buldan-maarif-1407}
 
-## Lieu et date
-Les données indiquent que l’événement s’est produit près de [[place/basra|Basra]]. Aucune date n’est mentionnée dans les données, et aucun numéro de page n’est indiqué ; une source supplémentaire est donc nécessaire.
+## Lieu et histoire
+Les données de page placent les événements près de [[place/basra|Bassorah]]. Aucune date d'événement n'est mentionnée dans les données, ni de numéros de page ; cela nécessite des sources supplémentaires.

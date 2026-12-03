@@ -2,12 +2,12 @@
 id: event/news-reaches-najran-that-al-musawwid-has-come-from-mecca-to-saada-294
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/news-reaches-najran-that-al-musawwid-has-come-from-mecca-to-saada-294.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/news-reaches-najran-that-al-musawwid-has-come-from-mecca-to-saada-294.md}
 ---
 
 ## Vue d'ensemble
-En Dhu al-Hijja, des pèlerins venus de La Mecque ont rapporté des nouvelles de Najah, que le livre désigne sous le nom d’al-Musawwid, et ont indiqué qu’il était arrivé à Sa’da depuis La Mecque. Les agitateurs fondaient leurs espoirs sur son arrivée.
+À Dhu al-Hijjah, des pèlerins apportèrent des nouvelles de La Mecque au sujet de Najah, qu'il appela le Livre de la Justice, et leur expliquèrent qu'elle était arrivée à Sa'ad depuis La Mecque. Les fauteurs de troubles placèrent leurs espoirs en son arrivée.
 
 ## Détails
-Le livre indique qu’en Dhu al-Hijja, des pèlerins sont venus de La Mecque avec des nouvelles de Najah, que le livre appelle al-Musawwid, et qu’il avait voyagé de La Mecque à Sa’da. Une note du rédacteur précise que Najah était l’homme que le calife abbasside al-Muktafi avait désigné pour gouverner le Yémen, et qu’il avait destitué les Al Ya’fur de ce poste ; qu’il avait d’abord décidé de venir en personne, puis qu’il avait changé d’avis. La révolte des Banu al-Harith et des Ya’am, décrite ci-dessous, repose sur l’espoir de son soutien. L’identification d’al-Musawwid avec Najah repose sur la note du rédacteur et n’est pas confirmée par le texte lui-même.
+Le livre indique qu'à Dhu al-Hijjah, des pèlerins venaient de La Mecque apportant des nouvelles sur Najah, appelée al-Masawi, et qu'elle voyagea de La Mecque à Saada. La note marginale de l'éditeur indique que s'il réussissait, il serait celui nommé par le calife abbasside al-Muqtafi sur le Yémen, qui expulsa ensuite al-Ya'fur de là-bas ; il décida d'abord de venir en personne, puis changea ensuite d'intentions. La renaissance des Banu al-Harith et d'al-Ya'am, comme indiqué ci-dessous, reposait sur l'espoir de leur soutien. L'identification d'al-Musawidi à Najjah reposait sur l'observation de l'éditeur et n'était pas décidée dans le texte.

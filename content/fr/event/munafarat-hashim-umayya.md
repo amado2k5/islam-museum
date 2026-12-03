@@ -2,15 +2,15 @@
 id: event/munafarat-hashim-umayya
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/munafarat-hashim-umayya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/munafarat-hashim-umayya.md}
 ---
 ## Vue d'ensemble
-Un différend opposa [[person/umayya-ibn-abd-shams|Umayya ibn Abd Shams]] et [[person/hashim-ibn-abd-manaf|Hashim ibn Abd Manaf]] au sujet de cinquante chameaux et de l’imposition d’un exil de dix ans. Selon le récit d’Al-Baladhuri, il s’agirait de la première animosité entre eux. {cite:ansab-al-ashraf p.61-62}
+Différends entre [[person/umayya-ibn-abd-shams|Umayya ibn Abd Shams]] و [[person/hashim-ibn-abd-manaf|Hashim bin Abd Manaf]] Plus de cinquante châtiments et plus de dix ans d'exil. Dans le roman de Baldouri, c'est leur première hostilité. {cite:ansab-al-ashraf p.61-62}
 
 ## Le récit
-Umayya tenta d’imiter Hashim en offrant le Rifada aux membres de la tribu Quraysh, mais il échoua. Certains membres de Quraysh le blâmèrent et se moquèrent de lui. Il s’irrita et lança un défi à Hashim : il proposa de sacrifier cinquante chameaux aux yeux noirs à La Mecque, et de s’imposer un exil de dix ans. {cite:ansab-al-ashraf p.61-62}
+L'homme illettré tenta de faire ce qu'avait fait Hashim en nourrissant les Quraysh à Rafdah, mais échoua. Certains Quraysh le blâmèrent et se moquèrent de lui. Il fut en colère et défia Hashim à être massacré à La Mecque pour cinquante châtiments aux yeux noirs et exilé pendant dix ans. {cite:ansab-al-ashraf p.61-62}
 
-Ils choisirent [[person/kahin-asfan-al-khuzai|un devin de la tribu Khuza’i]] qui résidait à Usfan, pour qu’il les juge, et il rendit son jugement en faveur de Hashim. Hashim sacrifia les chameaux et distribua leur viande aux personnes présentes. Umayya se rendit en Syrie et y resta pendant dix ans. {cite:ansab-al-ashraf p.61-62}
+Ils ont été nommés juges. [[person/kahin-asfan-al-khuzai|Al-Araf Al-Khuza'i]], qui vivait à Assfan et régnait pour les hashim. Hashim massacra les chameaux et donna leur viande aux présents. Al-Umayyah se rendit en Syrie et y resta dix ans. {cite:ansab-al-ashraf p.61-62}
 
-La date est approximative, et se situe environ une génération avant les grands-pères du Prophète et de Mu’awiya, aucune date précise n’étant indiquée.
+La date est estimée à environ une génération avant les ancêtres du Prophète et de la Muawiyah, et aucune date exacte n'est mentionnée.

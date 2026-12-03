@@ -2,16 +2,16 @@
 id: event/qalat-busr
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/qalat-busr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/qalat-busr.md}
 ---
 ## Résumé
-al-Baladhuri, dans *Futuh al-Buldan*, rapporte que [[person/uqba-ibn-nafi|Uqba ibn Nafi]] envoya [[person/busr-ibn-abi-artat|Busr ibn Abi Artat]] à une forteresse près de Kairouan. Il la conquit, tuant et faisant des prisonniers. Elle est aujourd’hui connue sous le nom de [[place/qalat-busr|la forteresse de Busr]], près d’une ville appelée Mujana, à proximité d’une mine d’argent. {cite:futuh-buldan-maarif-1407}
+Al-Balduri, dans *La Conquête de l'État*, mentionne que [[person/uqba-ibn-nafi|Uqba bin Nafi]] Envoyer [[person/busr-ibn-abi-artat|Basr bin Abi Artat]] vers un fort près de Kairouan. Il le captura, tuait et captura des prisonniers. Le fort est désormais connu sous le nom de [[place/qalat-busr|Forteresse de Basr]], près d'une ville appelée Majna, à côté d'une mine d'argent. {cite:futuh-buldan-maarif-1407}
 
-## Une autre source l’indique
-al-Baladhuri affirme avoir entendu dire, par l’intermédiaire d’une personne, que c’était Musa ibn Nusayr qui avait envoyé Busr, et que Busr avait alors quatre-vingt-deux ans. {cite:futuh-buldan-maarif-1407}
+## Autres rapports
+Al-Baldhuri a dit avoir entendu quelqu'un mentionner que Musa ibn Nusayr était celui qui avait envoyé Bisar, et que Bos avait quatre-vingt-deux ans. {cite:futuh-buldan-maarif-1407}
 
-## Concernant Busr
-L’auteur indique que Busr serait né un an avant la mort du Prophète. Il ajoute qu’une autre source, autre qu’al-Waqidi, affirme qu’il aurait rapporté des propos du Prophète, et l’auteur conclut en disant : « et Dieu en sait plus. » {cite:futuh-buldan-maarif-1407}
+## À propos de la vision
+L'auteur affirme que Basar est né un an avant la mort du Prophète. Il ajoute que quelqu'un d'autre qu'Al-Waqidi prétend avoir narré à partir du Prophète, et l'auteur conclut par la phrase « Et Allah sait mieux. » {cite:futuh-buldan-maarif-1407}
 
-La date est sujette à débat, et se situe entre le mandat d’Uqba et celui de Musa ibn Nusayr ; les sources ne fournissent aucune référence précise à ce sujet.
+La date est contestée entre le souverain d'Uqba et celui de Musa ibn Nusayr, et les données ne mentionnent pas de page spécifique pour cette date.

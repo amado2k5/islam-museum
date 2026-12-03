@@ -2,11 +2,11 @@
 id: event/nasai-beating-damascus-303
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/nasai-beating-damascus-303.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/nasai-beating-damascus-303.md}
 ---
 ## Résumé
-Al-Nasa’i entra à Damas après avoir composé son ouvrage, le *Khasa’is*, qui mettait en avant les vertus d’Ali ibn Abi Talib, dans l’espoir que Dieu guiderait, grâce à cet ouvrage, ceux qui s’étaient éloignés de lui, car à cette époque, beaucoup de personnes à Damas s’opposaient à Ali {cite:tazkirat-al-huffaz j.2 p. 618}.
+Al-Nasa'i entra à Damas après avoir écrit son poème sur les vertus d'Ali ibn Abi Talib, espérant que Dieu guiderait ceux qui étaient séparés de lui, car il y avait de nombreux opposants à Ali {cite:tazkirat-al-huffaz j.2 p. 618}.
 
-## Voici ce qui se passa
-Lorsqu’on lui demanda son avis sur Mu’awiya et les récits qui mettaient en avant ses qualités, il répondit : « N’est-il pas satisfait d’être confronté directement, sans qu’on lui accorde une préférence ? » — et, selon un autre récit : « Je ne connais aucune de ses qualités, si ce n’est « puisse Dieu ne jamais satisfaire sa faim » ; après quoi, ils ne cessèrent de le frapper à l’aine jusqu’à ce qu’il soit sorti de la mosquée à bout de forces, puis transporté jusqu’à al-Ramla {cite:tarikh-islam-dhahabi p. 109} {cite:wafayat-ayan i p. 26}.
+## Que s'est-il passé
+Interrogé sur Muawiyah et le récit de ses vertus, il répondit : « N'était-il pas content de sortir face à face sans être privilégié ? » — Dans un autre rapport : « Je ne sais rien de sa vertu, si ce n'est que 'Dieu ne remplit pas son ventre' ; ils continuèrent donc à le donner des coups de pied dans la partie des cuisses jusqu'à ce qu'on le sorte de la mosquée, puis qu'on le conduise au sable {cite:tarikh-islam-dhahabi p. 109} {cite:wafayat-ayan i p. 26}.

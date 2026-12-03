@@ -2,11 +2,11 @@
 id: event/muradiye-kulliye-bursa-1424
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/muradiye-kulliye-bursa-1424.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/muradiye-kulliye-bursa-1424.md}
 ---
-## Vue d'ensemble
-Murad II fit construire le complexe Muradiye en 1424-1426 apr. J.-C., le dernier ensemble architectural impérial de mosquée érigé à Bursa. {cite:freely-ottoman-architecture-2011 p. 49}
+## Résumé
+Murad II construisit le collège Al-Muradiya entre 1424 et 1426 apr. J.-C., le dernier complexe du sultanat construit à Bursa. {cite:freely-ottoman-architecture-2011 p. 49}
 
-## Le complexe
-Outre la mosquée, il comprenait une médersa, un *imaret*, le *türbe* du fondateur et, plus tard, des tombeaux. Freely qualifie la médersa Muradiye de l’ensemble le plus remarquable qui soit parvenu jusqu’à nos jours de cette époque. {cite:freely-ottoman-architecture-2011 p. 49}
+## Complexe
+Ce collège comprend une mosquée, une école, une cuisine (émirat), le tombeau du fondateur et des tombeaux qui furent ajoutés par la suite ; Freeli est considérée comme la plus belle école ayant survécu à son époque. {cite:freely-ottoman-architecture-2011 p. 49}
