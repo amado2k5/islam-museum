@@ -2,23 +2,18 @@
 id: building/farag-ibn-barquq-complex
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yeomans-islamic-cairo-2006, pp. 202-208"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/farag-ibn-barquq-complex.md}
 ---
-## Overview
-The khanqah of [[person/faraj-ibn-barquq|Faraj ibn Barquq]] (1400-1411) in the [[place/eastern-cemetery-cairo|Eastern Cemetery]] is the largest in Cairo; Faraj moved the body of his father [[person/barquq|Barquq]] there, fulfilling his wish to lie near the Sufi shaykhs. {cite:yeomans-islamic-cairo-2006 p.202} {cite:yeomans-islamic-cairo-2006 p.204} It began the urbanisation of the northern end of the necropolis and set the precedent for mausolea, madrasas and khanqahs there throughout the fifteenth century. {cite:yeomans-islamic-cairo-2006 p.202}
+## Ringkasan
+biara [[person/faraj-ibn-barquq|Faraj bin Barquq]] (1400-1411 M) pada [[place/eastern-cemetery-cairo|Pemakaman Timur]] Khanqah terbesar di Kairo, tempat Faraj memindahkan jenazah ayahnya [[person/barquq|plum]] Untuk memenuhi keinginannya dimakamkan di dekat para sheikh Sufi. {cite:yeomans-islamic-cairo-2006 p.202} {cite:yeomans-islamic-cairo-2006 p.204} Tepi utara pemakaman mulai dibangun di sana, dan pembangunan kubah, sekolah, serta ngarai mulai dimulai sepanjang abad kelima belas. {cite:yeomans-islamic-cairo-2006 p.202}
 
-## Site and function
-The site had been a hippodrome under Baybars; the desert setting allowed a free-standing symmetrical building unlike the cramped ones of al-Mu'izz street, and Faraj meant to add a hospice, market, baths and bakeries. {cite:yeomans-islamic-cairo-2006 p.204} Forty Sufis were appointed with lodgings, but whether it was also a madrasa is uncertain, since madrasa and khanqah merged in the Burji period. {cite:yeomans-islamic-cairo-2006 p.204} Yeomans notes that the domes of Cairo's khanqahs are dynastic tombs of sultans and amirs rather than shaykhs, which Rogers reads as a sign of state control over the orders. {cite:yeomans-islamic-cairo-2006 p.205}
+## Posisi dan fungsi
+Lokasi ini adalah alun-alun pada era Baybars, sehingga ruang gurun memungkinkan bangunan simetris yang berdiri sendiri, berbeda dengan bangunan yang padat di Jalan Al-Muizz. Faraj ingin menambahkan ribat, pasar, pemandian, dan toko roti ke dalamnya. {cite:yeomans-islamic-cairo-2006 p.204} Empat puluh Sufi diangkat di sana di tempat tinggal mereka, dan lokasi pasti sekolah juga tidak diketahui, karena sekolah dan khanqah digabungkan selama era Circassian. {cite:yeomans-islamic-cairo-2006 p.204} Yomans mencatat bahwa kubah di ngarai Kairo adalah makam keluarga untuk sultan dan pangeran, bukan untuk para sheikh, dan Rogers melihat ini sebagai bukti kontrol negara atas jalan-jalan tersebut. {cite:yeomans-islamic-cairo-2006 p.205}
 
-## Façade and minarets
-The north-west façade is flanked by two [[concept/sabil-kuttab|sabil-kuttabs]], and behind it rise two 52-metre minarets of three shafts: rectangular, cylindrical, and an open eight-columned pavilion with a bulbous finial. {cite:yeomans-islamic-cairo-2006 p.205} The entrance has alternating courses and a trilobed muqarnas hood framed by arabesque on a blue ground. {cite:yeomans-islamic-cairo-2006 p.205}
+## Fasad dan menara-menara
+Artefak Fasad Barat Laut [[concept/sabil-kuttab|Dua Spiels dan Dua Buku]] Di belakangnya menjulang dua menara setinggi 52 meter dengan tiga batang utama: persegi panjang, silinder, lengkungan terbuka dengan delapan kolom, dan puncak yang membulat. {cite:yeomans-islamic-cairo-2006 p.205} Pintu masuknya menampilkan maqar dan muqarna tiga lobus yang bergantian dibingkai arabesque di lantai biru. {cite:yeomans-islamic-cairo-2006 p.205}
 
-## Interior and domes
-The plan is hypostyle: a prayer hall of seven tall arcades three bays deep under shallow brick domes, cells on the ground floor and lodgings above, and a three-bay arcade opposite the prayer hall recalling the suffa of the Prophet's mosque. {cite:yeomans-islamic-cairo-2006 p.205} {cite:yeomans-islamic-cairo-2006 p.207} The courtyard is plain, its only ornament Qaytbay's carved stone minbar. {cite:yeomans-islamic-cairo-2006 p.207} The two stone domes flanking the prayer hall, with crisp herring-bone patterns, are the largest in Cairo (over 14 metres across), and Yeomans sees them as opening a new stage in dome building and decoration; the men of the family lie in the eastern tomb and the women in the western. {cite:yeomans-islamic-cairo-2006 p.207} Inside are white marble dados, mihrabs framed in joggled voussoirs, gilded friezes on blue and stained glass. {cite:yeomans-islamic-cairo-2006 p.207} {cite:yeomans-islamic-cairo-2006 p.208}
+## Interior dan Kubah-kubah
+Denah ini memiliki arcade: aula doa dengan tujuh vagon tinggi di atas tiga genteng beratap yang dilapisi kubah bata dangkal, ruang di lantai dasar dan kediaman di atasnya, serta portiko di seberang aula salat dengan kedalaman tiga genteng, mengingatkan pada fitur di Masjid Nabi. {cite:yeomans-islamic-cairo-2006 p.205} {cite:yeomans-islamic-cairo-2006 p.207} Halaman rumahnya sederhana, hanya dihiasi dengan mimbar batu Qaitbay. {cite:yeomans-islamic-cairo-2006 p.207} Dua kubah batu di kedua sisi aula doa dengan tulisan zigzag menyerupai tulang ikan adalah kubah terbesar di Kairo (lebih dari empat belas meter diameter). Hari-hari ini menandai awal perkembangan penting dalam pembangunan dan dekorasi kubah. Pria dimakamkan di Sharqiya dan wanita di Gharbia. {cite:yeomans-islamic-cairo-2006 p.207} Karya-karya ini menampilkan izar marmer putih, ceruk simbal yang saling menganyam, frieze berlapis emas di lantai biru, dan kaca patri. {cite:yeomans-islamic-cairo-2006 p.207} {cite:yeomans-islamic-cairo-2006 p.208}

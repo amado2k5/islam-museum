@@ -2,17 +2,18 @@
 id: event/sunni-apologists-vs-tovia-singer
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/sunni-apologists-vs-tovia-singer.md}
 ---
-## Summary
-Digital encounters between Sunni speakers and Orthodox rabbis such as Tovia Singer — the Muslim–Jewish debate's return to the network. {cite:youtube-sunni-jewish-debate}
+## Ringkasan
+Konfrontasi digital antara pengkhotbah Sunni dan rabi Ortodoks seperti Tovia Singer — kembalinya debat Islam–Yahudi ke jaringan tersebut. {cite:youtube-sunni-jewish-debate}
 
-## Themes
-The Talmud and Oral Torah, Masoretic textual integrity, the scope of prophecy, and Deuteronomy 18:18 — the axes of two strict monotheisms, unlike the Trinity-centred Christian debates.
+## Kapak
+Talmud dan Taurat Lisan, integritas teks Masoretik, universalitas nubuat, dan Ulangan 18:18 — Tema monoteistik yang serupa berbeda dengan perdebatan dengan orang Kristen.
 
 ## The exchange — what each side said
-- **The Sunni interlocutors (Hijab, Rashid, Ali Dawah and others)**: carried Deuteronomy 18:18 — 'a prophet like you from among their brothers' — to the nations at large, not Israel alone, demanding a measure that admits a prophet from outside the line; and they queried the Masoretic text's transmission soundness.
-- **Singer**: 'their brothers' in Deuteronomy's context is Israel itself — the near context's comparison concerns Israelites, and the promised prophet stands inside the covenant; and he defended the Oral Torah as parallel revelation preserving text and interpretation.
-- **The Sunni interlocutors**: the Oral Torah is itself a late-redacted text — they put the question of an unwritten chain against the Qur'anic reading of scripture.
-- **Singer**: late redaction does not erase ancient tradition — the difference is the date of writing, not of origin — and the Masoretic text is the most exact in letter.
-- **The verdict**: a continuing textual-transmission exchange across platforms — Deuteronomy 18:18 and the Oral Torah question are its file's two headings. {cite:youtube-sunni-jewish-debate
+- **Lawan bicara Sunni (Hijab, Rashid, Ali Dawah, dan lainnya)**: Mereka membawa isu Ulangan 18:18 — "nabi seperti kamu di antara saudara-saudara mereka" — kepada bangsa-bangsa umum, bukan khususnya Anak-anak Israel, dan menuntut panji yang menerima nabi dari luar garis keturunan; dan mempertanyakan keakuratan teks Masuri dalam penyampaiannya.
+- **Penyanyi**: "Saudara-saudara mereka" dalam konteks Ulangan adalah orang Israel sendiri — perbandingan dalam teks terbaru berkaitan dengan bangsa Israel dan nabi yang dijanjikan dalam perjanjian; ia membela Taurat lisan sebagai wahyu paralel dengan menghafal dan menafsirkan teksnya.
+- **Lawan Bicara Sunni**: Taurat Lisan Itu Sendiri adalah Teks Akhir — Mereka mengajukan pertanyaan tentang rantai transmisi yang tidak tercatat versus pembacaan teks dalam Al-Quran.
+- **Penyanyi**: Dokumentasi terlambat tidak menghilangkan keaslian tradisi — perbedaannya adalah waktu penulisan, bukan waktu asal, dan teks Masoret lebih akurat ditranskripsikan dalam suratnya.
+- **Bab**: Perdebatan teks-transmisi yang sedang berlangsung di berbagai platform — Ulangan 18:18 dan pertanyaan Taurat Lisan sebagai judul file-nya. {cite:youtube-sunni-jewish-debat

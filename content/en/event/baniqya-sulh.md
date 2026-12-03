@@ -2,18 +2,19 @@
 id: event/baniqya-sulh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/baniqya-sulh.md}
 ---
-## Overview
-al-Baladhuri relates that Khalid ibn al-Walid sent [[person/bashir-ibn-sad-al-ansari|Bashir ibn Sa'd al-Ansari]] to [[place/baniqya|Baniqya]], where he met a force of non-Arabs under [[person/farrukhbandadh|Farrukhbandadh]]. He defeated them and killed Farrukhbandadh, and he was wounded by a wound from which he died at 'Ayn al-Tamr. {cite:futuh-buldan-maarif-1407}
+## Ringkasan
+Al-Baladhuri menceritakan bahwa Khalid ibn al-Walid mengirim [[person/bashir-ibn-sad-al-ansari|Bashir bin Saad Al-Ansari]] Ke [[place/baniqya|Banqia]], dan aku menemukannya menunggang kuda orang asing di atasnya [[person/farrukhbandadh|Farkhbandath]]. Ia mengalahkan mereka dan membunuh Farrakhbandhadh, yang terluka dan meninggal akibat mata kurma. {cite:futuh-buldan-maarif-1407}
 
-## The peace
-Khalid sent [[person/jarir-ibn-abd-allah-al-bajali|Jarir ibn Abd Allah al-Bajali]] to the people of Baniqya. [[person/busbuhra-ibn-saluba|Busbuhra ibn Saluba]] came out to him, offered an apology and proposed peace. Jarir made peace with him for a thousand dirhams and a tayalisan (a shawl). {cite:futuh-buldan-maarif-1407}
+## Rekonsiliasi
+Baath Khalid [[person/jarir-ibn-abd-allah-al-bajali|Jarir bin Abdullah Al-Bajali]] kepada rakyat Banqia, maka ia pergi menemuinya [[person/busbuhra-ibn-saluba|Basbahri bin Saluba]] Dia meminta maaf dan menawarkan untuk berdamai. Jarir mendamaikannya dengan seribu dirham dan satu tilsan. {cite:futuh-buldan-maarif-1407}
 
-## The shawl
-Khalid sent the tayalisan and the thousand dirhams to Abu Bakr, and he gave the tayalisan to [[person/husayn-ibn-ali|al-Husayn ibn Ali]]. {cite:futuh-buldan-maarif-1407}
+## Al-Tilsan
+Khalid mengirimkan Al-Tailsan dan seribu dirham kepada Abu Bakr, yang kemudian memberikan Al-Tailsan kepada [[person/husayn-ibn-ali|Al-Hussein bin Ali]]. {cite:futuh-buldan-maarif-1407}
 
-## Differing reports
-al-Baladhuri says that some said Ibn Saluba came to Khalid himself. Some people deny that Jarir came to Iraq except in the caliphate of Umar, while Abu Mikhnaf and al-Waqidi said that he came twice. {cite:futuh-buldan-maarif-1407}
+## Perbedaan dalam Narasi
+Al-Baladhuri menyebutkan bahwa beberapa orang mengatakan Ibn Salub secara pribadi membawa Khalid. Dan beberapa orang menyangkal kedatangan Jarir dari Irak kecuali selama kekhalifahan Umar, sementara Abu Mikhnaf dan Al-Waqidi mengatakan dia menyampaikannya dua kali. {cite:futuh-buldan-maarif-1407}
 
-The date is around 12 AH, on Khalid's march, according to the estimate in the data (al-Baladhuri, p. 342).
+Tanggalnya sekitar tahun 12 H, dalam perjalanan Khalid, menurut perkiraan data (Al-Baladhuri, hlm. 342).

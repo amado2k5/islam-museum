@@ -2,30 +2,25 @@
 id: question/is-human-evolution-compatible-with-islam
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker G), translation from the Arabic"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker G)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 pp. 124-132; source/mm-lughz-al-hayat-awda-1986 pp. 88-91"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/is-human-evolution-compatible-with-islam.md}
 ---
-## Summary
-The question concerns the relation between the theory of evolution and what the Qur'an relates about the creation of humans, and people hold different views on it. So far this entry presents the view of the writer [[person/mostafa-mahmoud|Mostafa Mahmoud]] in his book [[work/hiwar-ma-sadiqi-al-mulhid|Hiwar ma'a Sadiqi al-Mulhid]]; other views are not yet documented with a defined source. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 124}
+## Ringkasan
+Buku ini menimbulkan pertanyaan tentang hubungan antara teori evolusi dan apa yang diceritakan Al-Qur'an tentang penciptaan manusia, dan orang-orang memiliki pendapat tentangnya. Pendahuluan ini menyajikan pendapat penulis sejauh ini [[person/mostafa-mahmoud|Mostafa Mahmoud]] Seperti dalam bukunya [[work/hiwar-ma-sadiqi-al-mulhid|"Dialog dengan Teman Ateis Saya"]], dan pendapat lain belum didokumentasikan dengan sumber yang diketahui. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 124}
 
-## The objection as he frames it
-Mostafa Mahmoud has his atheist friend say that the sciences of evolution contradict Adam's being made at once from clay, and see humans as the last of a chain of animal stages, with apes as their "cousins", on the evidence of anatomical resemblance. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 124}
+## Keberatan sebagaimana dirumuskan
+Mustafa Mahmoud membuat temannya yang ateis mengatakan bahwa ilmu evolusi bertentangan dengan Adam yang diciptakan dari tanah liat, dan bahwa mereka melihat manusia sebagai tahap terakhir dalam serangkaian tahapan hewan, dan monyet sebagai "sepupunya," yang dibuktikan oleh kemiripan struktur anatomi. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 124}
 
 :::perspectives
-- **Ahl al-Sunna: Mostafa Mahmoud (a modern writer's view).** He holds that the Qur'an tells not of instant creation but of creation "in stages and phases over a long divine time": from clay, then an extract, then fashioning and forming, then the breathing of the spirit; he holds that "then" in divine time may mean millions of years, citing [[passage/quran-23-12|al-Mu'minun 12]], [[passage/quran-71-14|Nuh 14]], [[passage/quran-71-17|Nuh 17]] and [[passage/quran-32-7|al-Sajda 7]]. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 124} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 125} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 126} He accepts anatomical resemblance as evidence of one Creator, but not as necessary evidence that all species descend from one ancestor. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 126} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 127} He says Darwin was right in his anatomical premise and in affirming evolution, and wrong to explain ascent by the struggle for survival alone, which cannot explain the beauty of peacock feathers and butterfly wings; that random mutation cannot explain the design he sees in creation; and that each species' distinct chromosome map is a third obstacle. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 129} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 130} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 131} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 132} He concludes that evolution is a fact, "stated in explicit words in the Qur'an", but its stages and manner "are still a riddle". {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 132} In [[work/lughz-al-hayat|Lughz al-Hayat]] he writes that Darwin's theory "is not scientific certainty, at most a mere preponderance", that its error was to make the causes of evolution internal, with no "guiding hand", and that "the ape ancestor is still missing" {cite:mm-lughz-al-hayat-awda-1986 p. 88} {cite:mm-lughz-al-hayat-awda-1986 p. 89} {cite:mm-lughz-al-hayat-awda-1986 p. 91}.
-- **Ahl al-Sunna: other scholars' views** (including those who reject applying evolution to humans): not yet documented with a defined source in this entry.
-- **Scientific and academic view:** not yet documented with a defined source in this entry.
+- **Ahl al-Sunnah: Mustafa Mahmoud (Pendapat Penulis Kontemporer).** Ia percaya bahwa Al-Qur'an tidak menceritakan ciptaan yang tersebar melainkan ciptaan "dalam tahap, fase, dan waktu ilahi yang panjang": dari tanah liat, lalu garis keturunan, kemudian perataan dan gambaran, lalu nafas jiwa. Ia percaya bahwa "dulu" dalam waktu ilahi dapat berarti jutaan tahun, dan mengutip [[passage/quran-23-12|Al-Mu'minun 12]] و [[passage/quran-71-14|Nuh 14]] و [[passage/quran-71-17|Nuh 17]] و [[passage/quran-32-7|Sujud 7]]. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 124} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 125} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 126} Ia menerima kesamaan anatomi sebagai bukti kesatuan Sang Pencipta dan tidak melihatnya sebagai bukti yang diperlukan bahwa semua spesies berasal dari satu ayah tunggal. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 126} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 127} Ia mengatakan bahwa Darwin benar dalam pengantar anatomi dan klaimnya tentang evolusi, dan keliru dalam menafsirkan evolusi sebagai perjuangan untuk bertahan hidup semata, karena ia tidak menjelaskan keindahan bulu merak dan sayap kupu-kupu, dan teori mutasi acak tidak menjelaskan pengelolaan yang ia lihat dalam penciptaan, dan bahwa perbedaan peta kromosom untuk setiap spesies adalah hambatan ketiga. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 129} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 130} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 131} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 132} Ia menyimpulkan bahwa evolusi adalah kenyataan dan bahwa evolusi "secara eksplisit dinyatakan dalam Al-Qur'an," tetapi tahapan dan metodenya "tetap menjadi misteri." {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 132} Dan dalam bukunya [[work/lughz-al-hayat|Misteri Kehidupan]] Ia percaya bahwa teori Darwin 'bukanlah kepastian ilmiah' Sebaliknya, teori ini paling banyak hanyalah hipotesis,' dan bahwa kesalahannya membuat faktor evolusi menjadi internal tanpa 'tangan penuntun,' serta bahwa 'nenek moyang monyet masih hilang.' {cite:mm-lughz-al-hayat-awda-1986 p. 88} {cite:mm-lughz-al-hayat-awda-1986 p. 89} {cite:mm-lughz-al-hayat-awda-1986 p. 91}.
+- **Ahl al-Sunnah: Pendapat para ulama lain** (termasuk beberapa yang menolak penerapan evolusi pada manusia): Belum didokumentasikan dengan sumber pasti dalam entri ini.
+- **Opini Ilmiah dan Akademik:** Belum didokumentasikan dengan sumber yang diketahui dalam entri ini.
 :::
 
-## For young visitors
-Some people ask: does the Qur'an agree with what scientists say about evolution? The writer Mostafa Mahmoud had a view on this, and scholars have other views that will be added to this page.
+## Untuk pengunjung muda
+Beberapa orang bertanya: Apakah Al-Qur'an setuju dengan apa yang dikatakan para ilmuwan tentang evolusi? Penulis Mustafa Mahmoud memiliki pendapat tentang hal ini, dan para ulama juga memiliki pendapat lain yang akan ditambahkan ke halaman ini.
 
-## Notes for researchers
-- This entry so far presents a single view and gives no verdict.
-- In the Dar al-Awda edition, printed page = scan page + 8.
+## Catatan untuk Peneliti
+- Entri ini sejauh ini hanya menyajikan satu opini, dan kemungkinan besar tidak akan terjadi.
+- Dicetak dalam edisi Dar Al-Awda = survei + 8.

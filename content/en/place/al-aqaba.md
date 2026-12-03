@@ -1,14 +1,14 @@
 ---
 id: place/al-aqaba
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/al-aqaba.md}
 ---
-
-## Summary
-Al-'Aqaba is the only seaport of Jordan, at the head of the gulf of 'Aqaba on the Red Sea. It succeeded the town of Ayla, and its name means the pass of Ayla.
+## Ringkasan
+Aqaba adalah satu-satunya pelabuhan dari Kerajaan Hasyemite Yordania, terletak di ujung Teluk Aqaba di Laut Merah, dan dikenal sebagai Ayala, dengan namanya berarti 'Jalur Ayla.' {cite:encyclopaedia-of-islam-2 vol. 1 p. 336}
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.), unsigned article, describes al-'Aqaba as the sole seaport of the Hashemite Kingdom of Jordan, on the eastern side of the head of the Gulf of 'Aqaba at the foot of Jabal Umm Nusayla. It is the successor of Ayla, and its name is a shortened form of 'Aqabat Ayla, the pass of Ayla, through Jabal Umm Nusayla on the route to Ma'an. The pass was improved under the Tulunid Khumarawayh (884–95) and gave its name to the town. Ibn Battuta still knew the place as 'Aqabat Ayla, and by the sixteenth century it had its present name. {cite:encyclopaedia-of-islam-2 vol. 1 p. 336}
+Materi dalam Ensiklopedia Islam (edisi kedua), yang tidak bertanda tangan, menggambarkan Aqaba sebagai satu-satunya pelabuhan Kerajaan Hasyemit Yordania, terletak di sisi timur ujung Teluk Aqaba di bawah Gunung um Nusaylah. Kota ini adalah khalifah Ailah, dan namanya merupakan singkatan dari 'Aqbat Ailah,' yang berarti Jalur Ayla yang melintasi Gunung um Nusaylah dalam perjalanan menuju Ma'an. Al-Tuluni Khumarawayh memperbaiki jalur ini antara tahun 884 dan 895 M, sehingga kota ini menjadi namanya. Ibn Battuta terus mengenalnya sebagai Uqbat Aila, dan pada abad keenam belas kota ini menjadi nama yang sekarang. {cite:encyclopaedia-of-islam-2 vol. 1 p. 336}
 
-At the very end of the Mamluk period, in 920/1514–15, Sultan Qansuh al-Ghawri built through his architect Khayr Bey a fortified khan at al-'Aqaba to protect the pilgrims from raiders. Under Ottoman rule the town had shrunk by the early twentieth century to a village of some fifty huts, and the Suez Canal and the Hijaz railway had deprived it of traffic. Ottoman troops held it as a frontier garrison. During a naval bombardment, it was taken by Anglo-Arab forces on 6 July 1917. It became part of the Hijaz, and in 1925 it was annexed to Transjordan with the district of Ma'an. After 1948 it grew rapidly, and in 1954 it was planned as Jordan's outlet on the Red Sea. {cite:encyclopaedia-of-islam-2 vol. 1 p. 337}
+Pada akhir era Mamluk, pada tahun 920 H / 1514–1515 M, Sultan Qansuh al-Ghuri, melalui insinyurnya Khair Bey al-Ala'i, membangun sebuah penginapan berbenteng di Aqaba untuk melindungi para peziarah dari serangan. Selama era Ottoman, kota ini menyusut menjadi sekitar lima puluh pondok pada awal abad kedua puluh, dan pembukaan Terusan Suez (1869) serta Jalur Kereta Hejaz (1908) membuatnya kehilangan lalu lintas. Pada 6 Juli 1917, pasukan Anglo-Arab merebutnya setelah pengeboman laut. Setelah perang, kota ini menjadi bagian dari Hejaz, lalu dianeksasi ke Yordania Timur pada tahun 1925 bersama dengan wilayah Ma'an. Kota ini berkembang setelah tahun 1948, dan direncanakan pada tahun 1954 sebagai gerbang Yordania menuju Laut Merah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 337}

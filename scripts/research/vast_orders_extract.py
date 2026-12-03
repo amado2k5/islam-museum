@@ -246,6 +246,16 @@ def candidates():
                 continue  # this script's own identity floor: both death years known and within one year
             out.append({"record": r["id"], "kind": r["book"], "line": int(r["entry_line"]), "page": r["page"], "page_bytes": sz,
                         "register": reg.get(BOOKS[r["book"]][2], "")})
+    ident_ok = os.path.join(PG, "claude", "triage", "ident-confirmed.tsv")  # pairs the server's identity step answered 'yes' with a verified quote
+    if os.path.exists(ident_ok):
+        for r in csv.DictReader(open(ident_ok, encoding="utf8"), delimiter="\t"):
+            if r["book"] not in BOOKS or not r.get("entry_line", "").isdigit():
+                continue
+            cls, slug = r["id"].split("/", 1)
+            if not record(r["id"]) or has_dossier(slug) or page_size(cls, slug) >= SMALL:
+                continue
+            out.append({"record": r["id"], "kind": r["book"], "line": int(r["entry_line"]), "page": r["page"], "page_bytes": page_size(cls, slug),
+                        "register": reg.get(BOOKS[r["book"]][2], "")})
     seen, uniq = set(), []
     for c in out:
         if c["record"] not in seen:
@@ -371,7 +381,7 @@ def gate(f, text_file, hits):
 
 def ingest(prefix):
     wd = os.path.join(BR, "to-vast", "work")
-    files = sorted(glob.glob(os.path.join(wd, f"{prefix}-ext__*.json")))
+    files = sorted(glob.glob(os.path.join(wd, f"{prefix}-ext__*.json")) + glob.glob(os.path.join(BR, "to-vast2", "work", f"{prefix}-ext__*.json")))  # the balancer moves orders to the second server
     rows, summary = [], []
     allfacts = {}
     for of in files:
@@ -379,6 +389,8 @@ def ingest(prefix):
         rf = os.path.join(RES, os.path.basename(of))
         if not os.path.exists(rf):
             rf = os.path.join(BR, "from-vast", "results", os.path.basename(of))
+        if not os.path.exists(rf):
+            rf = os.path.join(BR, "from-vast2", "results", os.path.basename(of))
         if not os.path.exists(rf):
             summary.append((order["record"], "waiting", 0, 0, 0))
             continue

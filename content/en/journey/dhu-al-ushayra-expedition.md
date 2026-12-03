@@ -2,15 +2,16 @@
 id: journey/dhu-al-ushayra-expedition
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/journey/dhu-al-ushayra-expedition.md}
 ---
 ## Overview
-In Jumada al-Ula of the 2nd year AH, the [[person/muhammad|Prophet]] set out with one hundred and fifty of the emigrants, or it is said two hundred, to intercept the Quraysh caravan returning from Syria. He reached Dhu al-Ushayra and found that the caravan had passed it by several days {cite:mubarakpuri-raheeq pp.199-200}.
+Pada hari Jumat Al-Ula tahun kedua AH, [[person/muhammad|Sang Nabi]] Ia berangkat bersama seratus lima puluh emigran, atau dikatakan dua ratus, untuk mencegat karavan Quraisy yang kembali dari Suriah. Ia tiba di Dhu al-Ashira dan mendapati bahwa karavan telah melewati sana selama beberapa hari {cite:mubarakpuri-raheeq pp.199-200}.
 
-## The route
-They were on thirty camels, which they rode in turns. Dhu al-Ushayra lies in the area of Yanbu' {cite:mubarakpuri-raheeq pp.199-200}.
+## Jalur
+Mereka menunggang tiga puluh tiga unta secara bergantian. Dhu al-Ishra terletak di wilayah Yanbu {cite:mubarakpuri-raheeq pp.199-200}.
 
-## Outcome
-In this expedition he concluded a treaty of non-aggression with Banu Mudlij and Damra. This caravan is the one that became the reason for the Battle of Badr the Great {cite:mubarakpuri-raheeq pp.199-200}.
+## Hasil
+Dalam kampanye ini, ia menandatangani perjanjian non-agresi dengan Banu Madlij dan Damra. Karavan ini menjadi alasan terjadinya Pertempuran Badr al-Kabir {cite:mubarakpuri-raheeq pp.199-200}.
 
-The same event is described as [[event/expedition-of-dhu-al-ushayra|the expedition of Dhu al-Ushayra]].
+Peristiwa yang sama dijelaskan sebagai [[event/expedition-of-dhu-al-ushayra|Kampanye Dhu al-Ashira]].

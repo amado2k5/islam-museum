@@ -2,13 +2,14 @@
 id: event/muawiya-prayer-belly
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/muawiya-prayer-belly.md}
 ---
 ## Overview
-Al-Baladhuri relates in "Futuh al-Buldan" that [[person/muawiya-ibn-abi-sufyan|Mu'awiya]] wrote for [[person/muhammad|the Prophet]] in the year of the conquest. One day the Prophet invited him while he was eating, and he was slow to come, so the Prophet said: "God not satisfy his belly." {cite:futuh-buldan-maarif-1407}
+Al-Baldhouri menceritakan dalam "Penaklukan Negara" bahwa [[person/muawiya-ibn-abi-sufyan|Muawiya]] Ditulis untuk [[person/muhammad|Sang Nabi]] Pada tahun penaklukan. Suatu hari, Nabi memanggilnya saat sedang makan, tetapi dia terlambat hadir, maka Nabi berkata: "Semoga Allah tidak memuaskan perutnya." {cite:futuh-buldan-maarif-1407}
 
-## The effect of the prayer
-Mu'awiya used to say: the prayer of the Messenger of God has overtaken me. According to this account he used to eat seven meals in a day, sometimes more and sometimes less. {cite:futuh-buldan-maarif-1407}
+## Dampak doa
+Muawiya biasa berkata: Doa Rasulullah telah menguasai diriku. Menurut riwayat ini, ia makan tujuh kali sehari, kadang lebih banyak dan kadang kurang. {cite:futuh-buldan-maarif-1407}
 
-## What is not covered here
-The data includes neither the chain of the report nor a page number, nor the view of the scholars of hadith on it. This needs an additional source.
+## Apa yang tidak disebutkan di sini
+Data tersebut tidak mencakup seri laporan, nomor halaman, atau sudut pandang para ulama hadis di dalamnya. Ini memerlukan sumber tambahan.

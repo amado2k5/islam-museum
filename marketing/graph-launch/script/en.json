@@ -1,0 +1,115 @@
+{
+  "title": "The Living Archive: the museum's knowledge graph, opened",
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "note": "`say` is the narration for a voice; `show` is the caption on screen. `kind` is card (a title card drawn by the recorder), still (one photograph of a page, held with a slow move) or motion (a recording of the page while something happens). `path` is on the museum site; the recorder adds the address of the graph service when it is not the live one.",
+  "scenes": [
+    {
+      "id": "problem",
+      "kind": "card",
+      "seconds": 6,
+      "say": "Fourteen centuries of scholarship are online. Mostly as separate pages. Who taught whom, who answered whom, which city a book was written in: the connections are in the sources, but you have to know them already to find them.",
+      "show": "Fourteen centuries of scholarship are online.",
+      "card": {
+        "style": "title",
+        "lines": [
+          "Fourteen centuries of scholarship are online.",
+          "Mostly as separate pages."
+        ],
+        "small": "Who taught whom? Who answered whom? In which city was a book written?"
+      }
+    },
+    {
+      "id": "archive",
+      "kind": "still",
+      "seconds": 7,
+      "path": "/en/graph/workbench/",
+      "focus": ".wb-body",
+      "say": "This is The Living Archive at islam.museum: the museum's knowledge graph, opened as a workbench. It starts on a finished exhibit, the four Sunni imams, their teachers and their students.",
+      "show": "The Living Archive: the museum's knowledge graph, opened as a workbench."
+    },
+    {
+      "id": "connection",
+      "kind": "still",
+      "seconds": 9,
+      "path": "/en/graph/workbench/?mode=trace&from=person/malik-ibn-anas&to=person/ahmad-ibn-hanbal&pm=scholarly_chain&view=chain",
+      "focus": ".wb-body",
+      "say": "Ask how two scholars are connected, and it answers with the road, step by step, and the source of each step where the record gives one.",
+      "show": "Ask how two scholars are connected. It answers step by step, with its sources."
+    },
+    {
+      "id": "arabic",
+      "kind": "still",
+      "seconds": 6,
+      "path": "/ar/graph/workbench/?mode=explore&root=person/malik-ibn-anas&depth=1&layout=tree",
+      "focus": ".wb-body",
+      "say": "In Arabic it reads right to left, as it should. The workbench speaks seven languages.",
+      "show": "In Arabic it reads right to left, as it should. Seven interface languages."
+    },
+    {
+      "id": "generations",
+      "kind": "still",
+      "seconds": 7,
+      "path": "/en/graph/views/timeline/",
+      "focus": "[data-graph-view]",
+      "say": "Lay a scholar's teachers and students along the Hijri years of their lives.",
+      "show": "A scholar's teachers and students, along the Hijri years of their lives."
+    },
+    {
+      "id": "threed",
+      "kind": "motion",
+      "seconds": 6,
+      "path": "/en/graph/views/3d/",
+      "focus": "[data-graph-view]",
+      "action": "spin",
+      "say": "Turn a neighbourhood in three dimensions.",
+      "show": "Turn a neighbourhood in three dimensions."
+    },
+    {
+      "id": "whole",
+      "kind": "motion",
+      "seconds": 8,
+      "path": "/en/graph/views/galaxy/?size=2000",
+      "focus": "[data-graph-view]",
+      "action": "find:Baghdad",
+      "say": "Or see the best-connected records all at once, and fly to a name.",
+      "show": "The best-connected records at once. Type a name and fly to it."
+    },
+    {
+      "id": "positions",
+      "kind": "still",
+      "seconds": 7,
+      "path": "/en/graph/workbench/?mode=viewpoints&topic=concept/adalat-al-sahaba",
+      "focus": ".wb-body",
+      "say": "Where scholars disagreed, each position is shown with who held it and where it is written. The museum gives no verdict.",
+      "show": "Where scholars disagreed: each position, who held it, where it is written. No verdict."
+    },
+    {
+      "id": "agents",
+      "kind": "card",
+      "seconds": 8,
+      "say": "An AI agent can ask the same graph through six tools, and it gets the sources back with the answer.",
+      "show": "AI agents can ask the same graph, and get the sources back with the answer.",
+      "card": {
+        "style": "terminal"
+      }
+    },
+    {
+      "id": "end",
+      "kind": "card",
+      "seconds": 7,
+      "say": "Open data, open code. A knowledge graph kept in git, projected into Neo4j AuraDB and served from a Cloudflare Worker. islam.museum.",
+      "show": "islam.museum",
+      "card": {
+        "style": "end",
+        "lines": [
+          "islam.museum"
+        ],
+        "small": "Open data (CC0) · open code (MIT) · a graph kept in git, projected into Neo4j AuraDB, served from a Cloudflare Worker"
+      }
+    }
+  ]
+}

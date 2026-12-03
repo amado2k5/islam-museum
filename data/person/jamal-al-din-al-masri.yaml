@@ -9,22 +9,26 @@ label:
 roles: [judge]
 gender: male
 summary:
-  ar: "بطاقة أولية لجمال الدين المصري؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Jamal al-Din al-Masri; the entry is not yet checked on the page."
+  ar: "يونس بن بدران بن فيروز بن صاعد الشيبي القرشي، أبو الوليد، جمال الدين المصري ⁦(555 - 623هـ)⁩، قاضي القضاة بدمشق؛ ولد بمصر وأخذ عن السلفي، وولي الوكالة السلطانية بالشام، وترسل عن الملك العادل، واختصر «الأم» للشافعي، وولي قضاء القضاة سنة 619هـ {cite:al-aalam vol. 8 p. 260}."
+  en: "Yunus ibn Badran ibn Firuz al-Shaybi al-Qurashi, Abu al-Walid, Jamal al-Din al-Masri (555-623 AH / 1160-1226 CE), chief judge of Damascus; born in Egypt, a pupil of al-Silafi, holder of the sultan's agency in Syria and envoy for al-Malik al-Adil, he abridged al-Shafi'i's al-Umm and became chief judge in 619 AH {cite:al-aalam vol. 8 p. 260}."
   es: "Ficha preliminar para Jamal al-Din al-Masri; la entrada aún no ha sido revisada en la página."
   fr: "Fiche de candidature de Jamal al-Din al-Masri; l'entrée n'est pas encore cochée sur la page."
   ur: "جمال الدین المصری کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
   tr: "Cemaleddin el-Masri için ön hazırlık kartı; çevirisi henüz sayfada incelenmemiştir."
   id: "Kartu pendahuluan untuk Jamal al-Din al-Masri; terjemahannya belum ditinjau di halaman tersebut."
 wings: [people]
-regions: [egypt-nile]
+regions: [egypt-nile, levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
 born: { edtf: "1160", calendar: julian, precision: year, note: "From Wikidata Q22933910 (P569, a statement with a reference: P248=Q122197128), item revision 2554050787, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
+  - { type: born_in, target: place/misr, confidence: medium, note: "The entry says he was born in Misr (Egypt).", sources: [source/al-aalam] }
+  - { type: died_in, target: place/damascus, sources: [source/al-aalam] }
+  - { type: student_of, target: person/al-silafi, sources: [source/al-aalam] }
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q22933910
+died: { edtf: "1226", hijri: "0623", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
 provenance:
   layer: own-research
   source: "Wikidata candidate; entry not yet read on the page in a book source"

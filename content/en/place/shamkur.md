@@ -2,9 +2,10 @@
 id: place/shamkur
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/shamkur.md}
 ---
-## Overview
-Shamkur (al-Mutawakkiliyya) is an ancient city in Arran, which belongs to [[place/armenia|Armenia]] according to the book Futuh al-Buldan. A man of the men of Salman ibn Rabi'a conquered it, and then the Sawardiyya ruined it. {cite:futuh-buldan-maarif-1407}
+## Ringkasan
+Shamkur (Al-Mutawakkiliya) adalah sebuah kota kuno di Aran, yang berafiliasi dengan [[place/armenia|Armenia]] Menurut buku 'Penaklukan Negara.' Kota ini ditaklukkan oleh seorang pria dari Salman bin Rabi'ah, lalu dihancurkan oleh Sawaridiya. {cite:futuh-buldan-maarif-1407}
 
-Then Bugha, client of al-Mu'tasim, rebuilt it in the year 240 AH, settled in it a group of Khazars who had sought safety and desired Islam, and transferred to it merchants of Barda'a. He named it al-Mutawakkiliyya. {cite:futuh-buldan-maarif-1407}
+Kemudian Bugha, bekas hamba al-Mu'tasim, menetapkannya pada tahun 240 H, dan menempatkan sekelompok Khazar yang mencari perlindungan dalam Islam, dan para pedagang dari Bardha'a memindahkannya ke sana, menamainya al-Mutawakkiliya. {cite:futuh-buldan-maarif-1407}

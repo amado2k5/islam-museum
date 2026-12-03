@@ -3,8 +3,8 @@ class: person
 label: { ar: "العكوك", en: "al-Ukuk", fr: "al-Ukuk", es: "al-Ukuk", ur: "العکوک" }
 born: { edtf: "0776~", hijri: "0160~", calendar: julian, precision: year, status: tradition, derived: true, note: "مولده سنة ستين ومائة على ما ورد {cite:wafayat-ayan}." }
 summary:
-  ar: "أبو الحسن علي بن جبلة بن مسلم بن عبد الرحمن الشاعر المشهور المعروف بالعكوك؛ ظُفر به في الشامات فأُخذ وحُمل مقمّداً إلى المأمون فلما صار بين يديه قال: هات؛ وكان ذلك في سنة ثلاث عشرة ومائتين ببغداد {cite:wafayat-ayan}."
-  en: "Abu al-Hasan Ali b. Jabala, 'al-Ukuk' (b. c. 160) — the famous poet dragged bound before al-Ma'mun in 213 {cite:wafayat-ayan}."
+  ar: "أبو الحسن علي بن جبلة بن مسلم بن عبد الرحمن، المعروف بالعكوك، الشاعر المشهور، من الموالي ومن فحول الشعراء، مدح أبا دلف العجلي وحميد بن عبد الحميد الطوسي؛ وفي رواية ابن المعتز أن المأمون أمر به فقُتل سنة 213هـ ببغداد، ومولده سنة 160هـ {cite:wafayat-ayan vol. 3 p. 353}."
+  en: "Abu al-Hasan Ali ibn Jabala, known as al-Ukuk, the famous poet, a mawla and one of the outstanding masters of verse, who praised Abu Dulaf al-Ijli and Humayd al-Tusi; in Ibn al-Mu'tazz's account al-Ma'mun ordered him put to death in Baghdad in 213 AH; his birth is given as 160 AH {cite:wafayat-ayan vol. 3 p. 353}."
   fr: "Abu al-Hasan Ali b. Jabala, 'al-Ukuk' (né vers 160) – le célèbre poète traîné devant al-Ma'mun en 213 {cite:wafayat-ayan}."
   es: "Abu al-Hasan Ali b. Jabala, 'al-Ukuk' (160 a. C.): el famoso poeta arrastrado atado ante al-Ma'mun en 213 {cite:wafayat-ayan}."
   ur: "ابو الحسن علی بی۔ جبالہ، 'العقوک' ⁦(ق م 160)⁩ - مشہور شاعر المامون کے سامنے 213 میں گھسیٹا گیا۔"
@@ -21,5 +21,7 @@ provenance:
   run: lib-wafayat-batch-20
 relations:
   - { type: lived_in, target: place/baghdad, note: "Poet dragged bound before al-Ma'mun at Baghdad in 213; court milieu.", sources: [source/wafayat-ayan], confidence: low }
+  - { type: died_in, target: place/baghdad, note: "Ibn Khallikan vol. 3 p. 353: in Ibn al-Mu'tazz's account the execution was at Baghdad in 213 AH.", sources: [source/wafayat-ayan], confidence: medium }
 sources: [source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+died: { edtf: "828", hijri: "0213", calendar: julian, precision: year, status: tradition, derived: true, note: "ثلاث عشرة ومائتين ببغداد {cite:wafayat-ayan vol. 3 p. 353}.", sources: [source/wafayat-ayan] }

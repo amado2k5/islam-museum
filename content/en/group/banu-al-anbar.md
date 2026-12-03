@@ -2,11 +2,12 @@
 id: group/banu-al-anbar
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-al-anbar.md}
 ---
 
 ## Overview
-A branch of [[group/banu-tamim|Banu Tamim]]: al-Anbar ibn Amr ibn Tamim, as Ibn Hisham gives the lineage. {cite:ibn-hisham-saqqa 4/270} [[person/uyayna-ibn-hisn|Uyayna ibn Hisn]] raided them on the Prophet's orders, killing and taking captives. Then a delegation of Banu Tamim rode after them, and the Prophet freed some of the captives and ransomed others. See [[event/sariyya-of-uyayna-to-banu-tamim|the expedition]]. {cite:ibn-hisham-saqqa 4/269} {cite:ibn-hisham-saqqa 4/270}
+Cabang dari [[group/banu-tamim|Bani Tamim]]: Al-Anbar ibn Amr ibn Tamim, sebagaimana Ibn Hisham menyebutkan garis keturunan. {cite:ibn-hisham-saqqa 4/270} [[person/uyayna-ibn-hisn|Uyayna bin Hisn]] Mereka menyerang atas perintah Nabi, membunuh mereka, dan menangkap tawanan. Kemudian delegasi dari Banu Tamim mengikuti, dan Nabi membebaskan beberapa tahanan serta menebus yang lain. Lihat [[event/sariyya-of-uyayna-to-banu-tamim|Misi]]. {cite:ibn-hisham-saqqa 4/269} {cite:ibn-hisham-saqqa 4/270}
 
-## Those named by Ibn Ishaq
-Among their dead were Abd Allah and his two brothers, the sons of Wahb, Shaddad ibn Faras, and Hanzala ibn Darim. Among their captives were Asma bint Malik, Kas bint Ari, Najwa bint Nahd, Jumay'a bint Qays, and Umra bint Matar. Among them was Adi ibn Jandab, whom [[person/salma-bint-attab|Salma bint Attab]] mourned in an elegy. {cite:ibn-hisham-saqqa 4/270}
+## Yang disebutkan oleh Ibn Ishaq
+Di antara yang tewas adalah Abdullah dan dua saudaranya, putra Wahb, Shaddad ibn Faris, dan Hanzalah ibn Darim. Di antara tahanan keluarga tersebut adalah Asma bint Malik, Kas bint Ari, Najwa bint Nahd, Jumi'ah bint Qais, dan Amra bint Matar. Di antara mereka adalah Uday ibn Jundub, yang [[person/salma-bint-attab|Salma bint Attab]] Ia meratapi dirinya dalam sebuah elegi. {cite:ibn-hisham-saqqa 4/270}

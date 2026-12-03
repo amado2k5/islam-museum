@@ -1,12 +1,13 @@
 ---
 id: place/adidabiya
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/adidabiya.md}
 ---
 
 ## Summary
-Adidabiya is a town of Cyrenaica on the coast, now in the district of Benghazi. It was once a military station and a great commercial centre at the gate of the desert.
+Ajdabiya adalah sebuah kota di pesisir Cyrenaica, yang kini terletak di wilayah Benghazi. Dulunya merupakan stasiun militer dan pasar komersial besar di Gerbang Gurun.
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.), unsigned, describes Adidabiya as a town of Cyrenaica that was conquered and subjected to poll-tax, and that became during the following three centuries a military station and a great centre of commercial traffic. It stood at the gate of the desert on stony ground, whence the Arabic name "the sterile" is probably derived. In the 5th/11th century it had a citadel and a substantial mosque, built about 300/912 by the Fatimid prince Abu 'l-Qasim, son of 'Ubayd Allah al-Mahdi, with a fine octagonal minaret. Wells cut in the rock gave good water, and the town had orchards and houses built as brick vaults, supplied from the hinterland, especially the Jabal Akhdar. Its small port, six miles away on the Gulf of the Great Syrtis, served ships bound for the town. The inhabitants were mainly Luwata Berbers, with Arab settlers such as the Azd and Lakhm after the conquest. Its prosperity was lost after the great Hilali and Sulami invasion of the 5th/11th century, and travellers in later centuries describe it as a long-ruined town. {cite:encyclopaedia-of-islam-2 vol. 1 p. 226}
+Ensiklopedia Islam (edisi kedua, tidak bertandatangan) menggambarkan Ajdabiya sebagai sebuah kota di Cyrenaica yang ditaklukkan dan tunduk pada jizya. Selama tiga abad berikutnya, kota ini menjadi stasiun militer dan pusat perdagangan utama. Kota ini terletak di Gerbang Gurun di atas tanah batu, dan nama Arabnya kemungkinan 'Ajdabiya,' yang berarti tanah tandus. Pada abad kelima H, kota ini memiliki benteng dan masjid besar yang dibangun sekitar tahun 300 H (912 M) oleh pangeran Fatimiyah Abu al-Qasim ibn Ubayd Allah al-Mahdi, serta menara berbentuk segi delapan. Ada sumur yang digali di batu yang memasok air yang baik, kebun buah, dan rumahnya berkubah dari bata, disuplai pasokan dari dalam, terutama dari Gunung Hijau. Kota ini memiliki pelabuhan kecil enam mil jauhnya di Teluk Sirt Besar, melayani kapal-kapal yang menuju ke sana. Penduduknya sebagian besar adalah Latifan Berber, dengan unsur Arab seperti Azd dan Lakhm setelah penaklukan. Kota ini kehilangan kemakmurannya setelah invasi Hilali dan Salemi pada abad kelima H, dan para pelancong kemudian menggambarkannya sebagai kota yang hancur sejak lama. {cite:encyclopaedia-of-islam-2 vol. 1 p. 226}

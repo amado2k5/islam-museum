@@ -2,12 +2,13 @@
 id: event/death-of-shabib-the-kharijite
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-of-shabib-the-kharijite.md}
 ---
 ## Overview
-al-Tabari mentions the death of Shabib the Kharijite in 77 AH, according to the account of Hisham ibn Muhammad, and in 78 AH according to others. {cite:tabari-tarikh-abu-al-fadl j.6 p.279} The year is therefore disputed.
+Al-Tabari menyebutkan kematian Shabib al-Khuriji pada tahun 77 H, menurut kisah Hisham ibn Muhammad, dan pada tahun 78 H menurut yang lain. {cite:tabari-tarikh-abu-al-fadl j.6 p.279} Oleh karena itu, Sunnah diperdebatkan.
 
-## al-Mas'udi's account
-al-Mas'udi relates that Shabib's horse bolted with him onto the bridge of Dujayl while he wore armour and a helmet, and threw him into the water dead. He relates that al-Hajjaj slit open his belly and took out his heart, and it was like a stone. He slit it, and inside it was a small heart like a ball, and he slit that, and there was a clot of blood. {cite:muruj-al-dhahab p. 130}
+## Al-Mas'udi Novel
+Al-Mas'udi menceritakan bahwa kuda Shabib berlari bersamanya ke Jembatan Dujail mengenakan baju zirah dan helm, lalu melemparkannya ke air. Ia menceritakan bahwa Al-Hajjaj membelah perutnya dan menarik hatinya keluar seperti batu. Ia membelahnya, dan di dalamnya ada hati kecil seperti bola, yang membelahnya, dan terdapat gumpalan darah. {cite:muruj-al-dhahab p. 130}
 
-This is the account of al-Mas'udi alone here, and it needs an additional source.
+Ini adalah narasi Al-Masudi saja di sini, dan sumber tambahan diperlukan.

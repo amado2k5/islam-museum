@@ -1,10 +1,10 @@
 id: person/al-qadi-al-muhadhdhab-ibn-al-zubayr
 class: person
 label: { ar: "القاضي المهذب بن الزبير", en: "al-Qadi al-Muhadhdhab ibn al-Zubayr", fr: "al-Qadi al-Muhadhdhab ibn al-Zubayr", es: "al-Qadi al-Muhadhdhab ibn al-Zubayr", ur: "القادی المحدث ابن الزبیر" }
-died: { edtf: "1166", hijri: "0561", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي بالقاهرة سنة إحدى وستين وخمسمائة في رجب {cite:wafayat-ayan}." }
+died: { edtf: "1166", hijri: "0561", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي بالقاهرة سنة إحدى وستين وخمسمائة في رجب {cite:wafayat-ayan vol. 1 p. 161}.", sources: [source/wafayat-ayan, source/al-aalam] }
 summary:
-  ar: "القاضي المهذب أبو علي أحمد بن الحسن بن علي؛ أخو القاضي الرشيد بن الزبير؛ كانا مجيدين في نظمهما ونثرهما وله ديوان شعر؛ أول شعر قاله سنة ست وعشرين وخمسمائة؛ وهو أشعر من الرشيد والرشيد أعلم منه في سائر العلوم؛ ذكره العماد الكاتب في «السل والذيل» {cite:wafayat-ayan}."
-  en: "Al-Qadi al-Muhadhdhab Ahmad b. al-Hasan (d. 561, Cairo) — brother of al-Rashid b. al-Zubayr; diwan poet whose first verse dates to 526, judged the better poet and lesser scholar of the two {cite:wafayat-ayan}."
+  ar: "القاضي المهذب أبو محمد الحسن بن علي بن إبراهيم ابن الزبير الغساني الأسواني، شاعر من أهل أسوان، أخو القاضي الرشيد بن الزبير؛ له ديوان شعر وتفسير في خمسين جزءاً، وأول شعر قاله سنة 526هـ، وتوفي بالقاهرة سنة 561هـ {cite:al-aalam vol. 2 p. 202} {cite:wafayat-ayan vol. 1 p. 161}."
+  en: "Al-Qadi al-Muhadhdhab Abu Muhammad al-Hasan ibn Ali ibn Ibrahim ibn al-Zubayr al-Ghassani al-Aswani, a poet from Aswan and brother of al-Qadi al-Rashid ibn al-Zubayr; he left a diwan and a commentary in fifty parts, composed his first verse in 526 AH and died in Cairo in 561 AH {cite:al-aalam vol. 2 p. 202} {cite:wafayat-ayan vol. 1 p. 161}."
   fr: "Al-Qadi al-Muhadhdhab Ahmad b. al-Hasan (mort en 561, Le Caire) – frère d’al-Rashid b. al-Zubayr ; poète diwan dont le premier verset date de 526, a jugé le meilleur poète et le moindre érudit des deux {cite:wafayat-ayan}."
   es: "Al-Qadi al-Muhadhdhab Ahmad b. al-Hasan (m. 561, El Cairo) — hermano de al-Rashid b. al-Zubayr; poeta diwan cuyo primer verso data de 526, considerado el mejor poeta y el menos erudito de los dos {cite:wafayat-ayan}."
   ur: "القادی المحدثاب احمد بی۔ الحسن ⁦(متوفی 561، قاہرہ)⁩ - الرشید بن کے بھائی۔ الزبیر؛ دیوان شاعر جس کی پہلی آیت 526 کی ہے، نے دونوں میں سے بہتر شاعر اور کم علمی کا فیصلہ کیا۔"
@@ -19,8 +19,8 @@ provenance:
   source: "وفيات الأعيان لابن خلكان — الجزء الأول ⁦(عارضة 6 داخل ترجمة الرشيد بن الزبير)⁩، طبعة إحسان عباس، النص المقروء آلياً (djvu) من archive.org"
   generated_by: "Devin (SWE-2 High) from djvu OCR text"
   run: lib-wafayat-batch-17
-sources: [source/wafayat-ayan]
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+sources: [source/wafayat-ayan, source/al-aalam]
+status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 occupations:
   - job: job/qadi
     kind: secondary
@@ -29,3 +29,8 @@ occupations:
     sources: [source/wafayat-ayan]
 relations:
   - { type: died_in, target: place/cairo, note: "From text: توفي بالقاهرة سنة إحدى وستين وخمسمائ", sources: [source/wafayat-ayan] }
+  - { type: sibling_of, target: person/al-rashid-ibn-al-zubayr, note: "Brother; al-Zirikli, al-A'lam vol. 2 p. 202, and Ibn Khallikan, vol. 1 p. 161.", sources: [source/al-aalam, source/wafayat-ayan], confidence: high }
+names:
+  - { kind: full, lang: ar, value: "الحسن بن علي بن إبراهيم ابن الزبير الغساني الأسواني" }
+  - { kind: kunya, lang: ar, value: "أبو محمد" }
+  - { kind: laqab, lang: ar, value: "المهذب" }

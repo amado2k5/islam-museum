@@ -2,12 +2,13 @@
 id: work/fath-al-bari
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fath-al-bari.md}
 ---
-## Summary
-Fath al-Bari is Ibn Hajar al-Asqalani's commentary on Sahih al-Bukhari, among the fullest commentaries on the Sahih: it explains vocabulary and chains, the jurisprudence of each hadith, and the views of scholars. {cite:fath-al-bari}
+## Ringkasan
+Fath al-Bari menjelaskan Sahih al-Bukhari oleh Ibn Hajar al-Asqalani, salah satu komentar paling komprehensif dan komprehensif tentang Sahih: di mana ia menjelaskan kata-kata, rantai transmisi, yurisprudensi hadits, dan kata-kata para ulama. {cite:fath-al-bari}
 
 ## Details
-Ibn Hajar al-Asqalani (d. 852 AH) wrote this commentary on the Sahih of Imam al-Bukhari after a lifetime in the service of hadith and its sciences, making it an encyclopedia of hadith jurisprudence: he explains rare words, reviews chains and routes of transmission, draws the law out of each text, transmits the opinions of scholars on the questions, and sometimes weighs between them. {cite:fath-al-bari}
+Ibn Hajar al-Asqalani (wafat 852 H) menulis komentar ini tentang Sahih al-Imam al-Bukhari setelah lama melayani hadits dan ilmunya, menjadikannya ensiklopedia dalam yurisprudensi hadis: ia menjelaskan kata-kata langka, mengulas rantai transmisi dan metode narasi, mengekstrak yurisprudensi dari teks, menyampaikan pendapat para ulama tentang isu-isu, dan kadang-kadang memilih di antara keduanya seperti yang terlihat. {cite:fath-al-bari}
 
-It became the first reference for readers of Sahih al-Bukhari in later centuries — hardly a reading is pursued without consulting it. Its printings include that of al-Matba'a al-Salafiyya and its library at al-Rawda, Cairo. {cite:fath-al-bari}
+Karya ini menjadi referensi utama bagi mereka yang membaca Sahih al-Bukhari pada abad-abad berikutnya, karena jarang membaca narasi darinya tanpa pembaca merujuk pada komentarnya; di antara edisinya adalah edisi Salafi Press dan perpustakaannya di Al-Rawdah, Kairo. {cite:fath-al-bari}

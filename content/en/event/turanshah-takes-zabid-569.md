@@ -2,12 +2,13 @@
 id: event/turanshah-takes-zabid-569
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/turanshah-takes-zabid-569.md}
 ---
 ## Overview
-Ibn al-Athir relates that Salah al-Din and his family asked Nur al-Din for permission to send [[person/shams-al-dawla-turanshah|Shams al-Dawla Turanshah]] to Yemen to attack [[person/abd-al-nabi-sahib-zabid|Abd al-Nabi]], lord of [[place/zabid|Zabid]], because he had cut off the Abbasid khutba. Nur al-Din gave permission. {cite:kamil-ibn-al-athir p.52-53}
+Ibn al-Athir menceritakan bahwa Salah al-Din dan keluarganya meminta izin kepada Nur al-Din untuk mengirim [[person/shams-al-dawla-turanshah|Shams al-Dowla Turanshah]] Ke Yaman untuk serangan [[person/abd-al-nabi-sahib-zabid|Abd El, Nabi]], Sayed [[place/zabid|Zabid]], karena ia menyela khotbah Abbasiyah. Nur al-Din memberikan izin. {cite:kamil-ibn-al-athir p.52-53}
 
-## The campaign
-He mentions that a Yemeni poet called Umara, who was in Egypt, decorated for him the aim of Yemen. He marched from Egypt at the start of Rajab 569 AH to Mecca and then Zabid. Abd al-Nabi came out to him with his army, and the people of Zabid were routed. The Muslims took the city by force and plundered it. {cite:kamil-ibn-al-athir p.52-53}
+## Kampanye
+Disebutkan bahwa seorang penyair Yaman bernama Umrah berada di Mesir, dan ia menghiasi tujuan Yaman. Ia berbaris dari Mesir pada awal Rajab 569 H ke Mekah dan kemudian ke Zabad. Abdul Nabi berjalan ke arahnya bersama pasukannya dan mengalahkan rakyat Zabid. Umat Muslim merebut kota itu dengan paksa dan menjarahnya. {cite:kamil-ibn-al-athir p.52-53}
 
-Abd al-Nabi and his wife were taken captive, then the Abbasid khutba was set up in Zabid. {cite:kamil-ibn-al-athir p.52-53}
+Abd al-Nabi dan istrinya ditangkap, lalu khotbah Abbasiyah diadakan di Zabid. {cite:kamil-ibn-al-athir p.52-53}

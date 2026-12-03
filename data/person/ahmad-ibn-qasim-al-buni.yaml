@@ -9,18 +9,19 @@ label:
 roles: [writer]
 gender: male
 summary:
-  ar: "بطاقة أولية لأحمد بن قاسم البوني، مؤلف عثماني العصر؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ahmad ibn Qasim al-Buni, an Ottoman-era author; the source entry is not yet checked on the page."
+  ar: "أحمد بن قاسم بن محمد ساسي التميمي البوني، عالم بالحديث كثير التصانيف ⁦(1063-1139هـ، 1653-1726م)⁩، ولد وتوفي ببونة بالجزائر، له نحو مئة كتاب منها «نظم الخصائص النبوية» و«الدرة المصونة في علماء وصلحاء بونة» {cite:al-aalam vol. 1 p. 199}."
+  en: "Ahmad ibn Qasim ibn Muhammad Sasi al-Tamimi al-Buni, a hadith scholar and prolific author (1063-1139 AH, 1653-1726 CE), born and died in Bona in Algeria; he wrote about a hundred books, among them Nazm al-Khasa'is al-Nabawiyya and al-Durra al-Masuna fi Ulama' wa-Sulaha' Bona {cite:al-aalam vol. 1 p. 199}."
   es: "Ficha preliminar de Ahmad ibn Qasim al-Buni, autor de la época otomana; la fuente aún no ha sido verificada en la página."
   fr: "Fiche provisoire d'Ahmad ibn Qasim al-Buni, auteur de l'époque ottomane; la source n'est pas encore vérifiée sur la page."
   ur: "عثمانی دور کے مصنف احمد بن قاسم البونی کے لیے ڈرافٹ کارڈ؛ صفحہ پر سورس کا اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
   tr: "Osmanlı dönemi yazarı Ahmed ibn Kasım el-Buni'nin ön tanıtım profili; biyografik kitaplarda adı geçmektedir, ancak biyografisi henüz bu sayfada incelenmemiştir."
   id: "Profil awal Ahmad ibn Qasim al-Buni, seorang penulis era Ottoman; ia disebutkan dalam buku-buku biografi, tetapi biografinya belum diulas di halaman ini."
+died: { edtf: "1726", hijri: "1139", calendar: gregorian, precision: year, status: historical, derived: false, note: "al-Zirikli, al-A'lam, vol. 1 p. 199: 1139 AH = 1726 CE as printed in the entry.", sources: [source/al-aalam] }
 wings: [people]
-regions: [anatolia-balkans]
+regions: [maghreb]
 periods: [period/gunpowder-empires]
 born: { edtf: "1653", hijri: "1063", calendar: gregorian, precision: year, note: "From Wikidata Q16119152 (P569, a statement with a reference: P248=Q113504685, P854=https://islamansiklopedisi.org.tr/buni-ahmed-b-kasim), item revision 2574441391, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
-sources: [source/dawlat-uthmaniyya-salabi, source/wikidata]
+sources: [source/dawlat-uthmaniyya-salabi, source/wikidata, source/al-aalam]
 external_ids:
   wikidata: Q16119152
 provenance:
@@ -33,4 +34,4 @@ status:
   review: draft
   completeness: 1
 relations:
-  - { type: lived_in, target: place/anatolia, note: "From text: Ottoman (nationality adjective); broad association, flagged for review.", sources: [source/dawlat-uthmaniyya-salabi], confidence: low }
+  - { type: lived_in, target: place/annaba, note: "al-Zirikli, al-A'lam, vol. 1 p. 199: born and died in Bona (now Annaba), Algeria.", sources: [source/al-aalam], confidence: high }

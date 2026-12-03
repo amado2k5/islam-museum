@@ -2,20 +2,21 @@
 id: polity/salghurid-atabegs
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/salghurid-atabegs.md}
 ---
-## Overview
-The atabegate of Fars, known as the Salghurid state, ruled the province of Fars for a century and a half from Shiraz. Sankar ibn Mawdud seized Fars in 543 AH (1148 CE), and their affair died out in 686 AH (1287 CE). {cite:tarikh-islam-hasan-ibrahim p.95-96}
+## Ringkasan
+Atabeg dari Persia, yang dikenal sebagai negara Selgaria, memerintah wilayah Persia selama satu setengah abad dari Shiraz. Sanqur ibn Mawdud mengambil alih Fars pada tahun 543 H (1148 M), dan pemerintahan mereka berakhir pada 686 H (1287 M). {cite:tarikh-islam-hasan-ibrahim p.95-96}
 
-## Name and origin
-The state is named after Salghur, the commander of one of the Turkmen tribes that attacked Khurasan. Salghur joined Tughril, who appointed him at his court. {cite:tarikh-islam-hasan-ibrahim p.95-96}
+## Nama dan Asal Usul
+Negara ini dikaitkan dengan Selaghar, pemimpin salah satu suku Turkmen yang menyerang Khorasan. Selaghar bergabung dengan Tughrilbeg dan mengangkatnya di istananya. {cite:tarikh-islam-hasan-ibrahim p.95-96}
 
-## The rulers
-Sankar ibn Mawdud founded the state, extended his influence over Kerman, and made Shiraz the seat of his kingdom. {cite:tarikh-islam-hasan-ibrahim p.95-96}
+## Para penguasa
+Sunqur ibn Maudud mendirikan negara tersebut, memperluas pengaruhnya atas Kerman, dan menjadikan Shiraz sebagai ibu kota kerajaannya. {cite:tarikh-islam-hasan-ibrahim p.95-96}
 
-Sa'd ibn Zangi seized Isfahan and extended his influence over Iraq Ajam. He met the armies of Khwarazmshah at al-Ray and was defeated, but Khwarazmshah honoured him and sent him back to his lands, satisfied with the khutba being given in his name. {cite:tarikh-islam-hasan-ibrahim p.95-96}
+Sa'd ibn Zangi merebut Isfahan dan memperluas pengaruhnya ke Irak non-Arab. Ia bertemu dengan pasukan Khwarazmshah di Rayy dan dikalahkan, sehingga Khwarazmshah menghormatinya dan mengembalikannya ke tanah airnya, diyakinkan oleh khotbah tersebut. {cite:tarikh-islam-hasan-ibrahim p.95-96}
 
-His son Abu Bakr then extended the territory to Bahrain and the islands of the Gulf. He sent gifts to Genghis Khan, and Genghis Khan did not harm his lands. {cite:tarikh-islam-hasan-ibrahim p.95-96}
+Kemudian putranya Abu Bakr memperluas wilayah negara itu ke Bahrain dan pulau-pulau Teluk. Ia memberikannya kepada Genghis Khan dan tidak merugikan negaranya. {cite:tarikh-islam-hasan-ibrahim p.95-96}
 
-## Not covered here
-A second source is needed: the data rely on a single source for both dates.
+## Apa yang tidak disebutkan di sini
+Membutuhkan sumber tambahan: sumber kedua untuk kedua tanggal, karena data bergantung pada satu sumber.

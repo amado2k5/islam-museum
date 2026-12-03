@@ -2,10 +2,11 @@
 id: event/nuwayri-shaqhab-702
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/nuwayri-shaqhab-702.md}
 ---
-## Summary
-Al-Nuwayri took part in a battle against the Mongols on 29 Sha'ban 702/18 April 1303 alongside the amir Ala' al-Din Mughultay, and so could describe the war against the Mongols and the victory of Shaqhab as an eyewitness in the historical section of his encyclopaedia {cite:encyclopaedia-of-islam-2 vol. 8 p. 157}.
+## Ringkasan
+Al-Nuwayri ikut serta dalam pertempuran melawan Mongol pada 29 Sha'ban 702 / 18 April 1303 bersama pangeran Mongol Aladdin Aladdin. Untuk ini, ia menggambarkan perang melawan Mongol dan kemenangan Shaggab sebagai saksi mata dalam bagian sejarah ensiklopedianya {cite:encyclopaedia-of-islam-2 vol. 8 p. 157}.
 
-## The victory of Shaqhab
-Shaqhab — near Damascus in early Ramadan 702 — was the battle that broke the last great Ilkhanid thrust into Mamluk Syria; Ibn Taymiyya was also present. The diwan official's fighting beside Mughultay let him narrate its details from observation rather than hearsay {cite:encyclopaedia-of-islam-2 vol. 8 p. 157}.
+## Intisar Shaqab
+Shahfar — dekat Damaskus pada awal Ramadan 702 — adalah pertempuran yang mematahkan serangan besar terakhir Ilkhanat terhadap Mamluk Suriah; Ibn Taymiyyah juga hadir. Pejabat Diwan yang bertempur bersama Mongol memungkinkannya menceritakan detail melalui pengamatan, bukan desas-desus {cite:encyclopaedia-of-islam-2 vol. 8 p. 157}.

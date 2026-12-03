@@ -2,17 +2,12 @@
 id: building/ketchaoua-mosque-algiers
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023, printed pp. 222"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/ketchaoua-mosque-algiers.md}
 ---
 ## Overview
-The Ketchaoua Mosque in [[place/algiers|Algiers]] was built in 1612 and named Keçiova ("goat plain") from its nearness to the goat market. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 222} In 1794 Hasan Pasha repaired and enlarged it, making it one of the finest mosques of Algiers; it has a rectangular plan with a central dome. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 222} The book's entry box names its builder as Hasan Pasha of Daghestan, Dey of Algiers. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 222}
+Masjid Ketchaoua di [[place/algiers|Algeria]] Bangunan ini dibangun pada tahun 1612 dan dinamai (Kçü Öh, "Dataran Kambing") karena kedekatannya dengan pasar kambing. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 222} Pada tahun 1794, Hassan Pasha memulihkan dan memperluasnya, menjadikannya salah satu masjid terindah di Aljazair, sebuah masjid persegi panjang dengan kubah di tengahnya. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 222} Kartu dalam buku ini menyebut Bané sebagai 'Dey Aljazair, Hassan Pasha Dagestani.' {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 222}
 
-## Conversion and return
-After the French occupation this central mosque was turned in 1832 into the Cathedral of St Philippe; its Islamic fittings were removed, its architectural form altered and most of its inscriptions destroyed, while two surviving inscriptions were taken to the museum together with its carved wooden door, two leaves of five panels each, which the author calls a masterpiece of woodwork. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 222} After Algerian independence it became a mosque again, and it was restored by Türkiye in 2014. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 222}
+## Transfer dan pengembalian
+Setelah pendudukan Prancis, masjid pusat ini diubah pada tahun 1832 menjadi Katedral Santo Filipus. Barang antik Islam dihapus, bentuk arsitekturnya diubah, sebagian besar prasasti dihancurkan, dan dua prasasti yang tersisa dipindahkan ke museum, bersama dengan pintu kayu ukirnya, yang merupakan penutup lima panel yang dianggap oleh penulis sebagai mahakarya ukiran kayu. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 222} Setelah kemerdekaan Aljazair, sebuah masjid dipulihkan, dan Turki memulihkannya pada tahun 2014. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 222}

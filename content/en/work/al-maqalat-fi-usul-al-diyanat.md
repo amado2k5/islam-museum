@@ -2,10 +2,11 @@
 id: work/al-maqalat-fi-usul-al-diyanat
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-maqalat-fi-usul-al-diyanat.md}
 ---
-## Overview
-"Al-Maqalat fi Usul al-Diyanat" (Doctrines on the Foundations of Religions), a book by al-Mas'udi ([[person/al-masudi|al-Mas'udi]]), as he mentions it in "Muruj al-Dhahab". {cite:muruj-al-dhahab p. 210}
+## Ringkasan
+"Artikel tentang Dasar-dasar Agama" adalah sebuah buku karya Al-Mas'udi ([[person/al-masudi|Al-Masoudi]]), seperti yang disebutkan dalam 'Muruj al-Dhahab'. {cite:muruj-al-dhahab p. 210}
 
-## Its content
-It covers all the views of the Mu'tazila and of the other sects of the community, including the Kharijites, the Murji'a, the Rafida, the Zaydis and the Hashwiyya, on their principles, their branches and their sayings. {cite:muruj-al-dhahab p. 210}
+## Dijamin
+Dalam surat itu, ia menyampaikan pendapat Mu'tazilit dan sekte lain dari Ummah, termasuk Kharijit, Murji'ah, Rafidah, Zaydi, dan Hashwiyya, mengenai prinsip, cabang, dan pepatah mereka. {cite:muruj-al-dhahab p. 210}

@@ -2,16 +2,17 @@
 id: group/zutt
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/zutt.md}
 ---
 ## Overview
-The Zutt are a people of Sind who were in the army of the Persians, among those the Persians had taken captive and paid stipends to. Before Islam they were on the coasts and in the lowlands, following pasture. {cite:futuh-buldan-maarif-1407}
+Zut adalah suku dari Sindh yang bertugas di tentara Persia, dan termasuk mereka yang menangkap orang Persia dan membayar gaji mereka. Sebelum Islam, mereka tinggal di pesisir dan dataran rendah, mengikuti padang rumput. {cite:futuh-buldan-maarif-1407}
 
-## In Islam
-When they heard of the affair of the Asawira, they embraced Islam and came to Abu Musa, who settled them in Basra among Banu Hanzala. {cite:futuh-buldan-maarif-1407}
+## Dalam Islam
+Ketika mereka mendengar tentang As-Sawira, mereka memeluk Islam dan datang kepada Abu Musa, yang menetap di Basra di antara Banu Hanzala. {cite:futuh-buldan-maarif-1407}
 
-Then al-Hajjaj brought a large number of the Zutt of Sind, with their families and their water buffalo, and settled them in the lowest parts of Kaskar. {cite:futuh-buldan-maarif-1407}
+Kemudian para peziarah membawa banyak Zut Indus, bersama keluarga mereka dan kerbau air, dan menetap di daerah terendah Kascar. {cite:futuh-buldan-maarif-1407}
 
-They took over the marshes and cut the roads in the days of al-Ma'mun. Ajif ibn Anbasa took them to al-Mu'tasim, and dispersed them in Khanaqin, Ayn Zarba and the frontier posts. {cite:futuh-buldan-maarif-1407}
+Mereka merebut rawa-rawa dan memutus jalan pada masa al-Ma'mun. Ajif ibn Anbasa membawa mereka ke al-Mu'tasim dan mengusir mereka di Khanaqin, Ain Zarbah, dan titik-titik perbatasan. {cite:futuh-buldan-maarif-1407}
 
-A second source is needed: the source cited gives no page numbers in the entity data.
+Sumber kedua diperlukan: sumber yang direferensikan tidak menyediakan nomor halaman dalam data entitas.

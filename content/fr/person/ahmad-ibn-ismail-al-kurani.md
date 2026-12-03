@@ -2,18 +2,20 @@
 id: person/ahmad-ibn-ismail-al-kurani
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/ahmad-ibn-ismail-al-kurani.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ahmad-ibn-ismail-al-kurani.md}
 ---
-## Présentation
-Ahmad ibn Ismail al-Kurani était le savant pieux que Murad II chargea d'instruire son fils Mehmed, futur Conquérant, alors que le prince gouvernait Manisa.
+## Vue d'ensemble
+Ahmad ibn Ismail al-Kurani, le savant pieux que Murad II confia d'enseigner à son fils Mehmed — plus tard le Conquérant — pendant que le prince gouvernait Manisa.
 
-## La baguette
-Le prince avait défié ses précédents précepteurs et n'avait jamais achevé une récitation du Coran ; le sultan demanda donc un homme imposant et sévère. Al-Kurani fut désigné et reçut une baguette pour le frapper s'il désobéissait. Il entra, baguette en main, annonçant que son père l'envoyait enseigner et le battre en cas de désobéissance. Le prince rit ; le savant le battit durement lors de cette séance, et le garçon acheva peu après le Coran {cite:dawlat-uthmaniyya-salabi p. 90-91}.
+## La tige
+Le prince avait défié les précepteurs précédents et n'avait jamais terminé une récitation du Coran, alors le sultan demanda un homme d'admiration et de sévérité ; al-Kurani fut nommé, et reçut une baguette pour le frapper s'il désobéissait. Il entra, bâton en main : « Ton père m'a envoyé pour enseigner — et pour te battre si tu désobéis. » Le prince rit ; le savant le battit sévèrement à cette séance, et le garçon termina le Coran peu après {cite:dawlat-uthmaniyya-salabi p. 90-91}.
 
-## Son rang
-Al-Salabi lui attribue une vertu accomplie : il déchirait un ordre sultanien contraire à la charia, appelait le sultan par son nom et ne lui baisait jamais la main ; c'était plutôt le sultan qui baisait la sienne {cite:dawlat-uthmaniyya-salabi p. 91}. Au conseil de guerre précédant l'assaut, il soutint avec Aq Shams al-Din l'appel de Zaganos Pacha à poursuivre le combat {cite:dawlat-uthmaniyya-salabi p. 106}.
+## Sa position
+Al-Salabi le décrit comme d'une vertu complète — quelqu'un qui a déchiré un ordre sultanique ayant violé la charia, appelé le sultan par son nom et ne lui a jamais embrassé la main ; au contraire, le sultan a embrassé la sienne {cite:dawlat-uthmaniyya-salabi p. 91}. Lors du conseil de guerre avant l'assaut, lui et Aq Shams al-Din soutinrent l'appel de Zaganos Pacha à continuer de combattre {cite:dawlat-uthmaniyya-salabi p. 106}.
+
+## À al-Zirikli
+
+Al-Zirikli l'introduit sous le nom d'Ahmad ibn Ismail ibn Uthman, Shihab al-Din, un Shafi'i puis un Hanazi, et donne sa vie entre 813 et 893 H (1410-1488 ap. J.-C.). {cite:al-aalam vol. 1 p. 97} Il le qualifie de commentateur du Coran, d'origine kurde, originaire de Shahrazur, qui étudia en Égypte et se rendit dans les terres turques, où le sultan Murad ibn Uthman lui confia l'enseignement de son héritier Muhammad al-Fatih ; il occupa la fonction de juge à l'époque du Conquérant, mourut à Constantinople, et le sultan Bayezid pria pour lui. {cite:al-aalam vol. 1 p. 98}
+
+Parmi ses livres, al-Zirikli énumère Ghayat al-Amani fi Tafsir al-Sab' al-Mathani (manuscrit, fragment de 151 feuilles), al-Durar al-Lawami' fi Sharh Jam' al-Jawami' d'al-Subki sur la théorie juridique, al-Kawthar al-Jari (en manuscrit, dont il note la troisième partie), un commentaire sur al-Bukhari en plusieurs volumes, et un commentaire grammatical sur al-Kafiya d'Ibn al-Hajib. {cite:al-aalam vol. 1 p. 98} Une note de bas de page ajoute que sa mort est également indiquée en 894 et 892 H. {cite:al-aalam vol. 1 p. 98}

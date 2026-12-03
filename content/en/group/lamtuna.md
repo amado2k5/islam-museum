@@ -2,10 +2,11 @@
 id: group/lamtuna
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/lamtuna.md}
 ---
-## Overview
-Lamtuna are the greatest branch of the veiled Sanhaja of the desert ([[group/sanhaja|Sanhaja]]), and the Almoravid state came out of them, according to Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar p.1645}
+## Ringkasan
+Lamoutuna adalah perut terbesar di gurun Sanhaja ([[group/sanhaja|Sanhaja]]), dan dari situ lahirlah negara Almoravid, menurut Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar p.1645}
 
-## Their leadership
-Their leadership was in Banu Wartantaq, the house of their emir Yahya ibn Ibrahim al-Jaddali. He made the pilgrimage and brought them the jurist Abd Allah ibn Yasin. Among their emirs were Yahya ibn Umar, his brother Abu Bakr, and their cousin [[person/yusuf-ibn-tashfin|Yusuf ibn Tashfin]]. {cite:tarikh-ibn-khaldun-ibar p.1645}
+## Kepresidenan mereka
+Kepemimpinan mereka berada di Banu Wartantuq, rumah pangeran mereka Yahya ibn Ibrahim al-Jadali. Ia melaksanakan Haji dan membawa ahli hukum Abdullah ibn Yasin. Di antara mereka adalah para emir mereka Yahya ibn Umar, saudaranya Abu Bakr, dan sepupu mereka [[person/yusuf-ibn-tashfin|Yusuf bin Tashfin]]. {cite:tarikh-ibn-khaldun-ibar p.1645}

@@ -7,7 +7,11 @@
 //   GET  /v1/graph/path              how two records are connected
 //   GET  /v1/graph/lexicon-bridge    a term, and the texts, schools and scholars around it
 //   GET  /v1/graph/viewpoints        the recorded positions on a contested matter
+//   GET  /v1/graph/lineage           a scholar's teachers and students, level by level
+//   GET  /v1/graph/backbone          the best-connected records and the relations among them
+//   GET  /v1/graph/shape             what the graph is made of: classes, relation types, centuries
 //   GET  /v1/graph/export            a selection as JSON-LD, GraphML, CSV or BibTeX
+//   GET  /v1/graph/files/<t>.<ext>   the same export at an address that ends in its format
 //   POST /v1/graph/mcp               the same questions as Model Context Protocol tools
 //
 // The museum's pages do not need this Worker: they are static files and read without it. It answers the questions a
@@ -24,7 +28,14 @@ import { LICENSE, SITE, STATIC_API } from "./shape.js";
 const BASE = "/v1/graph";
 const ROUTES = {
   neighborhood: H.neighborhood, path: H.path, "lexicon-bridge": H.lexiconBridge, viewpoints: H.viewpoints, search: H.search, lineage: H.lineage,
+  backbone: H.backbone, shape: H.shape,
 };
+/**
+ * /v1/graph/files/<queryHash>.<ext>: an export whose address ends in its format. Programs that open a graph by its
+ * address read the format from the end of it (Gephi Lite does, for .graphml), and a query string hides that.
+ */
+const FILE = /^files\/([A-Za-z0-9_-]{8,3000})\.(graphml|jsonld|csv|bib)$/;
+const FILE_FORMAT = { graphml: "graphml", jsonld: "json-ld", csv: "csv", bib: "bibtex" };
 /** The parameters each endpoint reads. Anything else in a query string is ignored and is not part of the cache key. */
 const PARAMS = {
   neighborhood: ["slug", "depth", "relTypes", "nodeTypes", "minYearAH", "maxYearAH", "includeUndated", "limit", "detail", "lang"],
@@ -33,6 +44,8 @@ const PARAMS = {
   viewpoints: ["topicSlug", "lang"],
   search: ["q", "nodeTypes", "limit", "lang"],
   lineage: ["scholar", "direction", "depth", "limit", "lang"],
+  backbone: ["limit", "nodeTypes", "relTypes", "includeMentions", "lang"],
+  shape: ["lang"],
   export: ["slugs", "queryHash", "format", "part", "lang"],
 };
 
@@ -105,9 +118,12 @@ const index = (env, origin) => ({
     neighborhood: `${origin}${BASE}/neighborhood?slug=person/al-shafii&depth=2&lang=en`,
     path: `${origin}${BASE}/path?from=person/al-shafii&to=person/ahmad-ibn-hanbal&lang=en`,
     lineage: `${origin}${BASE}/lineage?scholar=person/al-shafii&direction=students&lang=en`,
+    backbone: `${origin}${BASE}/backbone?limit=500&lang=en`,
+    shape: `${origin}${BASE}/shape?lang=en`,
     "lexicon-bridge": `${origin}${BASE}/lexicon-bridge?termSlug=concept/ijma&depth=2&lang=ar`,
     viewpoints: `${origin}${BASE}/viewpoints?topicSlug=concept/adalat-al-sahaba&lang=en`,
     export: `${origin}${BASE}/export?slugs=person/al-shafii,person/ahmad-ibn-hanbal&format=json-ld`,
+    files: `${origin}${BASE}/files/<queryHash>.graphml`,
     mcp: `${origin}${BASE}/mcp`,
   },
   mcp: { transport: "streamable-http", protocolVersions: [...mcp.MODERN, ...mcp.LEGACY], tools: mcp.TOOLS.map((t) => t.name) },
@@ -128,7 +144,9 @@ export async function handleRequest(request, env, ctx, deps = {}) {
   const url = new URL(request.url);
   if (!url.pathname.startsWith(BASE)) return json(env, 404, { error: { status: 404, message: `The graph API lives under ${BASE}/.` } }, { "cache-control": "no-store" });
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: baseHeaders(env) });
-  const name = url.pathname.slice(BASE.length).replace(/^\/+|\/+$/g, "");
+  let name = url.pathname.slice(BASE.length).replace(/^\/+|\/+$/g, "");
+  const file = name.match(FILE);
+  if (file) name = "export";
 
   try {
     if (name === "mcp") {
@@ -152,6 +170,7 @@ export async function handleRequest(request, env, ctx, deps = {}) {
     // The cache key: the revision synced, the endpoint, and the parameters it reads, in a fixed order.
     const input = {};
     for (const k of PARAMS[name]) { const v = url.searchParams.get(k); if (v !== null && v !== "") input[k] = v; }
+    if (file) { delete input.slugs; input.queryHash = file[1]; input.format = FILE_FORMAT[file[2]]; }
     const state = await stateOf(env, d);
     const cache = edgeCache();
     const canonical = new URLSearchParams(Object.entries(input).sort(([a], [b]) => a.localeCompare(b))).toString();

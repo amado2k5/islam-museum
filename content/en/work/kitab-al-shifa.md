@@ -2,17 +2,18 @@
 id: work/kitab-al-shifa
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/kitab-al-shifa.md}
 ---
 
-## Summary
-Al-Shifa' ("The Cure") is Avicenna's great philosophical encyclopedia, covering logic, natural philosophy and metaphysics; Ibn Khallikan lists it among Ibn Sina's works alongside al-Najat, al-Isharat and al-Qanun, in an output approaching a hundred long and short treatises {cite:tarikh-islam-hasan-ibrahim p.393}.
+## Ringkasan
+"Al-Shifa" adalah ensiklopedia kebijaksanaan utama karya Ibn Sina, yang memuat bab-bab tentang logika, naturalisme, dan teologi; Ibn Khallikan menyebutnya di antara karya-karya Ibn Sina bersama dengan "Al-Najat," "Al-Isharat," dan "The Canon," dalam sekitar seratus karya, baik yang panjang maupun yang diringkas. {cite:tarikh-islam-hasan-ibrahim p.393}.
 
-## Place among Avicenna's works
-Hasan Ibrahim Hasan, citing Ibn Khallikan, calls Ibn Sina the prodigy of his age in learning, intellect and authorship, naming al-Shifa' on hikma together with al-Najat, al-Isharat and al-Qanun among nearly a hundred works {cite:tarikh-islam-hasan-ibrahim p.393}. In the same chapter he notes that Ibn Sina wrote on logic following the lead of Abu Nasr al-Farabi, for whom logic was the gateway to philosophy {cite:tarikh-islam-hasan-ibrahim p.392-393}.
+## Posisinya di antara karya-karya Ibn Sina
+Hassan Ibrahim Hassan menceritakan dari Ibn Khallikan bahwa Ibn Sina langka dalam pengetahuan, kecerdasan, dan tulisan zamannya, dan bahwa ia menulis 'Al-Shifa' dengan kebijaksanaan, 'Al-Najat', 'Al-Isharat', 'Al-Qanun', dan karya lain oleh hampir seratus orang {cite:tarikh-islam-hasan-ibrahim p.393}. Dalam bab tentang ilmu rasional, disebutkan bahwa Ibn Sina menulis logika mengikuti jejak Abu Nasr al-Farabi, dan logika dalam aliran Peripatetik adalah pengantar filsafat {cite:tarikh-islam-hasan-ibrahim p.392-393}.
 
-## For young visitors
-Kitab al-Shifa' is Avicenna's largest philosophical book, gathering logic, physics and metaphysics in the Peripatetic manner.
+## Untuk pengunjung muda
+Kitab Penyembuhan adalah buku terbesar Ibn Sina dalam filsafat, di mana ia menyusun bab-bab logika, alam, dan teologi dengan cara para filsuf Peripatetik.
 
-## Research notes
-- Cited from Hasan Ibrahim Hasan's Tarikh al-Islam (cultural volume, first Abbasid age), pp. 392-393, quoting Ibn Khallikan 2/152-153; a description of the book's sections and volumes needs a specialist source (the Fihrist or the Shifa's own introduction) before it is added.
+## Catatan untuk Peneliti
+- Referensi ke 'Sejarah Islam' oleh Hassan Ibrahim Hassan (Bagian Kebudayaan, Era Abbasiyah Pertama) hlm. 392-393, mengutip Ibn Khallikan, jilid 2, hlm. 152-153; deskripsi bab dalam buku dan jumlah jilid memerlukan sumber spesifik (Al-Fihrist atau Muqaddimat al-Shifa) sebelum ditambahkan.

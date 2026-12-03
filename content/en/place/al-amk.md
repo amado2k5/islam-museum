@@ -1,23 +1,24 @@
 ---
 id: place/al-amk
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/al-amk.md}
 ---
 ## Overview
-Al-'Amk is a large alluvial plain of northern Syria, north-east of Antioch, lying in the tectonic depression between the Amanus (Elma Dagh) and the Kurd Dagh, and stretching towards the lower spurs of the Taurus. {cite:encyclopaedia-of-islam-2 vol. 1 p. 468}
+Kedalamannya adalah dataran banjir yang luas di utara Suriah, timur laut Antiokhia, terletak di depresi tektonik antara Pegunungan Alma-Dag dan Kurd Dgh, yang membentang hingga ke tepi Pegunungan Taurus bagian bawah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 468}
 
-## The lake and the marsh
-Most of the plain is covered by a lake fringed with marshes, called Buhayrat Antakiyya ('the lake of Antioch') or Buhayrat Yaghra, and in Turkish Ak Deniz. It is fed from the north by the 'Afrin and the Kara Su, and its waters flow towards the Orontes. The marsh supports buffalo and fishing (eels and silurus), which is why it is also called Buhayrat al-Sillawr, the name that appears as Casal Sellorie in Crusader sources. The areas that stay flooded around the marsh are cultivated for cereals. {cite:encyclopaedia-of-islam-2 vol. 1 p. 468}
+## Danau dan semak-semak
+Sebagian besar dataran ini ditutupi oleh sebuah danau yang dikelilingi hutan, disebut 'Danau Antiokhia' atau 'Danau Yagra,' dan dalam bahasa Turki 'Ak Deniz.' Danau ini diberi makan dari utara oleh Afrin dan Karasu, dan airnya mengalir menuju Sungai Orontes. Kerbau hidup di hutan, dan ikan seperti belut dan kucing ditangkap di sana, itulah sebabnya juga disebut 'Danau Kucing,' nama yang ditemukan dalam sumber-sumber Tentara Salib. Biji-bijian dibudidayakan di lahan yang tetap terendam di sekitar hutan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 468}
 
-## Antiquity
-Assyrian inscriptions of about the ninth century BC point to a kingdom centred on the plain, named 'Unki. The toponym Cami, Semitic in origin and attested in the Aramaic stele of King Zakir, derives from a common noun meaning depression. In the Hellenistic era, under the name Amykes Pedion, the plain was the site of important battles. {cite:encyclopaedia-of-islam-2 vol. 1 p. 468}
+## Zaman kuno
+Prasasti Asyur, sekitar abad kesembilan SM, menunjukkan sebuah kerajaan yang berpusat di dataran bernama 'Anki.' Nama 'Kami,' yang diberikan kepadanya, berasal dari bahasa Semit dan tercatat dalam prasasti Aram Raja Zekir, berasal dari nama umum yang berarti 'rendah.' Pada era Helenistik, dengan nama 'Amykes Bedion,' dataran ini menjadi lokasi pertempuran penting. {cite:encyclopaedia-of-islam-2 vol. 1 p. 468}
 
-## The frontier
-After the Muslim conquest the plain was part of the zone disputed between Arabs and Byzantines, and by the treaty of 359/969 it was given to the Byzantines. Forts such as Artah, Imm, Harim and Tizin cut it off from the Syrian hinterland. The Muslims reoccupied it for a time, then ceded it to the Crusaders; Nur al-Din finally recovered it in 543/1149 after a battle near Yaghra, north of the lake. Sultan Kaytbay later camped there during his tour of the Syrian territories. {cite:encyclopaedia-of-islam-2 vol. 1 p. 468}
+## Stomatum
+Setelah penaklukan Islam, dataran ini menjadi bagian dari wilayah sengketa antara Arab dan Bizantium, dan sebuah perjanjian pada tahun 359 H (969 M) memberikannya kepada Bizantium. Dataran ini diperkuat oleh benteng-benteng seperti Artah, Em, Harim, dan Tzin, sehingga terisolasi dari dalam Suriah. Muslim mendudukinya kembali untuk sementara waktu, kemudian menyerahkannya kepada Tentara Salib, dan Nur al-Din akhirnya merebutnya kembali pada tahun 543 H (1149 M) setelah pertempuran di dekat Yagra di utara danau. Kemudian, Sultan Qaitbay tinggal di sana selama kunjungannya ke wilayah Suriah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 468}
 
-## Mamluk and Ottoman periods
-The 'Amk formed part of the province of Aleppo. The routes from Antioch to Aleppo (via Djisr al-Hadid, south of the lake) and from Antioch to Mar'ash crossed it, and the post road Ayas-Baghras-Aleppo passed north of the marsh after crossing the Amanus by the Baylan pass. {cite:encyclopaedia-of-islam-2 vol. 1 p. 468}
+## Era Mamluk dan Ottoman
+Al-Amq merupakan bagian dari provinsi Aleppo. Jalan-jalan melintasinya dari Antiokhia ke Aleppo (melalui Jembatan Besi di selatan danau), dari Antakya ke Marash, dan melalui jalan pos Ayas-Bagras-Aleppo di utara Al-Ahrash setelah menyeberangi Al-Amanus Pass. {cite:encyclopaedia-of-islam-2 vol. 1 p. 468}
 
-## Modern period
-Projects under the French mandate to raise the value of the plain and to drain the lake all failed. The return of the sanjak of Alexandretta, which included the 'Amk, to Turkey in 1939 ended the plain's role as a corridor region, which explains its neglected state since. {cite:encyclopaedia-of-islam-2 vol. 1 p. 468-469}
+## Modern Era
+Proyek yang ditetapkan oleh Mandat Prancis untuk meningkatkan nilai dataran dan mengeringkan danau gagal. Kembalinya distrik Iskenderun, yang merupakan bagian dari Land, ke Turki pada tahun 1939 mengakhiri perannya sebagai koridor regional, dan sejak itu tetap terabaikan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 468-469}

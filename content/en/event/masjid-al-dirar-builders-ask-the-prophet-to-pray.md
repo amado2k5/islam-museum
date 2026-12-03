@@ -2,26 +2,27 @@
 id: event/masjid-al-dirar-builders-ask-the-prophet-to-pray
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/masjid-al-dirar-builders-ask-the-prophet-to-pray.md}
 ---
-## Summary
-The mosque's builders came to the Prophet while he was preparing for Tabuk and asked him to pray for them in a mosque they had built; he excused himself with the journey and put them off until his return. {cite:ibn-hisham-saqqa 4/173}
+## Ringkasan
+Para sahabat masjid Nabi datang ke Tabuk saat ia sedang bersiap dan memintanya untuk berdoa di masjid putra-putranya. Ia meminta izin untuk kepergiannya dan menunda kepulangannya. {cite:ibn-hisham-saqqa 4/173}
 
-## The account
-Ibn Ishaq said the people of the Dirar mosque had come to the Prophet as he prepared for Tabuk, saying: we have built a mosque for the sick and needy and for the rainy night and the wintry night, and we would love you to come and pray for us in it. {cite:ibn-hisham-saqqa 4/173}
+## The Novel
+Ibn Ishaq berkata bahwa para sahabat Masjid Al-Darar telah datang kepada Nabi saat ia sedang bersiap untuk Tabuk, dan mereka berkata: Kami telah membangun masjid untuk mereka yang sakit dan membutuhkan, dan pada malam hujan serta malam Shatiya, dan kami ingin kalian datang kepada kami dan berdoa untuk kami di sana. {cite:ibn-hisham-saqqa 4/173}
 
-## The Prophet's answer
-He said: I am on the wing of a journey and a state of business — "or as he said" — and if God will, when we return we will come to you and pray for you in it. {cite:ibn-hisham-saqqa 4/173} The building is [[building/masjid-dirar|Masjid al-Dirar]], and the report of what happened later is in [[event/demolition-of-masjid-al-dirar|the demolition event]].
+## Jawaban Nabi
+Dia berkata: Aku sedang dalam perjalanan dan sibuk, "atau seperti yang dia katakan." Dan jika kami tiba, insya Allah, kami akan datang kepadamu dan berdoa untukmu selama itu. {cite:ibn-hisham-saqqa 4/173} Dan bangunannya adalah [[building/masjid-dirar|Masjid Al-Darrar]], dan kabar tentang apa yang terjadi kemudian [[event/demolition-of-masjid-al-dirar|Acara Pembongkaran]].
 
 ## Source notes and markers of doubt
-- "Or as he said" (p. 173): Ibn Ishaq conveys the sense of the Prophet's words, not their wording with certainty.
-- The book's text does not say anyone was given leave to pray in the mosque before the journey.
+- "Atau seperti yang dikatakan" (hlm. 173): Ibn Ishaq menyampaikan makna dari kata-kata Nabi, bukan kata-katanya dengan pasti.
+- Teks buku tersebut tidak menyebutkan bahwa ada yang mengizinkannya salat di masjid sebelum bepergian.
 
 ## For Sprouts
-The builders of the Dirar mosque asked the Prophet, as he prepared for Tabuk, to pray for them in the mosque they had built; he excused himself by the journey and deferred them to his return. The building is the Dirar mosque, and what came later is the demolition event.
+Para pemilik Masjid Al-Darar meminta Nabi saat bersiap pergi ke Tabuk untuk memimpin mereka di masjid putra-putranya, tetapi Nabi meminta maaf atas kepergiannya dan menunda kembalinya. Bangunan itu adalah Masjid Al-Dirar, dan kabar tentang apa yang terjadi kemudian dalam peristiwa pembongkaran tersebut.
 
 ## For Explorers
-The builders of the Dirar mosque came to the Prophet while he was preparing for Tabuk and asked him to pray for them in the mosque they had built. Ibn Ishaq records them saying: 'We built a mosque for the sick and the needy and the rainy night and the wintry night, and we would love you to come and pray in it.' The Prophet excused himself — he was on the wing of a journey and busy, 'or as he said' — and if they returned, God willing, they would come and pray in it. The building is the Dirar mosque; what came later is its demolition, and the text does not say anyone was permitted to pray in it before the journey.
+Para pemilik masjid datang kepada Nabi saat ia sedang mempersiapkan Tabuk dan memintanya untuk berdoa di masjid anak-anaknya. Ibn Ishaq berkata mereka berkata: Kami telah membangun masjid untuk mereka yang memiliki alasan dan kebutuhan serta malam hujan dan malam penuh obrolan, dan kami ingin Anda datang dan berdoa untuk kami di sana. Nabi meminta izin bahwa ia sedang dalam perjalanan dan sibuk — "atau seperti yang dikatakan" — dan jika mereka datang, insya Allah, mereka akan datang dan berdoa di sana untuk mereka. Bangunan itu adalah Masjid Harm, dan kabar tentang apa yang terjadi kemudian setelah pembongkarannya telah disebarkan; tidak disebutkan bahwa ada yang mengizinkan beliau shalat di sana sebelum bepergian.
 
 ## For Scholars
-The builders of the Dirar mosque came to the Prophet while he was preparing for Tabuk and asked him to pray for them in the mosque they had built. Ibn Ishaq records that the Dirar mosque's people had come to the Prophet saying: 'We built a mosque for the sick and the needy and the rainy night and the wintry night, and we would love you to come and pray in it.' He said he was on the wing of a journey and busy — 'or as he said', Ibn Ishaq conveying the sense of the Prophet's words rather than their exact wording — and if they returned, God willing, they would come and pray in it. The building is the Dirar mosque, and what came later is the demolition event; the text does not say anyone was permitted to pray in it before the journey.
+Para sahabat Masjid Harmar datang kepada Nabi saat ia sedang mempersiapkan Tabuk dan memintanya berdoa untuk mereka di masjid anak-anaknya. Ibn Ishaq berkata bahwa para sahabat Masjid Dirar telah datang kepada Nabi saat ia sedang mempersiapkan Tabuk dan berkata: Kami telah membangun masjid untuk mereka yang sakit dan membutuhkan, dan kami ingin Engkau datang kepada kami dan berdoa untuk kami di sana. Ia berkata: Saya sedang dalam perjalanan dan sibuk — "atau seperti yang beliau katakan," artinya Ibn Ishaq menyampaikan makna dari kata-kata Nabi, bukan kata-katanya dengan pasti — dan jika kami tiba, insya Allah, kami akan datang dan berdoa untuk Anda di sana. Bangunan itu adalah Masjid Harmar, dan kisah tentang apa yang terjadi kemudian dalam peristiwa pembongkaran; teks kitab tidak menyebutkan bahwa ada yang mengizinkannya shalat di masjid sebelum bepergian.

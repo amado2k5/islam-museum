@@ -1,12 +1,13 @@
 ---
 id: place/ayvalik
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ayvalik.md}
 ---
 
-## Name and setting
-Ayvalık, Greek Kydonia, is a small town on the Aegean coast of western Anatolia. It lies on a peninsula in the Gulf of Edremit, opposite the island of Mytilene (Midilli). It is the capital of the kaza of the same name in the vilayet of Balıkesir. In 1945 it had 13,650 inhabitants; V. Cuinet gave 20,974 for the end of the nineteenth century, a population largely Greek Orthodox. A small group of islands in the gulf, the Yunt Adaları, was known in antiquity as Hekatonnesoi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}
+## Nama dan Lokasi
+Aywalek, yang nama Yunaninya Kidonia, adalah sebuah kota kecil di pesisir Aegea di Anatolia barat. Kota ini terletak di sebuah semenanjung di Teluk Adremit, berseberangan dengan pulau Mytilene (Midli). Kota ini adalah ibu kota distrik yang dinamai di provinsi Balkesir. Populasinya berjumlah 13.650 jiwa pada tahun 1945, dan Koeni memperkirakan populasinya sebanyak 20.974 pada akhir abad kesembilan belas, sebagian besar adalah Ortodoks Yunani. Sekelompok kecil pulau di teluk ini, yang disebut Yunt Adalari, dikenal pada zaman kuno sebagai Hekatonisoi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}
 
-## Destruction and the exchange of populations
-Ayvalık was completely destroyed in the Greek War of Independence (1236/1821), but it soon regained its prosperity. Under the agreement between Turkey and Greece of 30 January 1923 to exchange minorities, the Greek population, which had formed most of the inhabitants, left; it was replaced by returning Turks from Midilli, Crete and Macedonia. Today the population is entirely Turkish and Muslim. {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}
+## Penghancuran dan pertukaran penduduk
+Ayvalk sepenuhnya hancur dalam Perang Kemerdekaan Yunani (1236 H/1821 M), namun segera kembali makmur. Menurut perjanjian antara Turki dan Yunani pada 30 Januari 1923, mengenai pertukaran minoritas, penduduk Yunani yang merupakan mayoritas meninggalkan wilayah dan digantikan oleh orang Turki yang kembali dari Medalli, Kreta, dan Makedonia. Saat ini, penduduknya seluruhnya adalah Muslim Turki. {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}

@@ -2,14 +2,15 @@
 id: event/forelock-in-shaytans-hand
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/forelock-in-shaytans-hand.md}
 ---
 
 ## The story
-Al-Muwatta relates from Abu Hurayra that the Prophet said: 'whoever raises his head and lowers it before the imam — his forelock is only in a shaytan's hand' [[passage/muwatta-1-245|Muwatta 245]].
+Al-Muwatta menceritakan dari Abu Huraira bahwa Nabi berkata: "Siapa pun yang mengangkat kepalanya dan menundukkannya di hadapan Imam—dahinya hanya berada di tangan Setan." [[passage/muwatta-1-245|Moata 245]].
 
-## The meaning
-The Prophet warned against raising the head before the imam in prayer; raising it and leaning toward the imam before him is among the faults of prayer, and he made the shaytan the holder of the forelock of whoever does it {cite:muwatta-maruf-1997}. The books of fiqh cite this hadith in the chapters of imamate and raising the hands {cite:muwatta-maruf-1997}.
+## Makna
+Nabi memperingatkan agar tidak mengangkat kepala di depan imam saat shalat; mengangkat kepala dan mencondongkan badan ke imam di depannya adalah salah satu kekurangan dalam shalat, dan Iblis menjadikan pembawa dahi bagi mereka yang melakukan ini {cite:muwatta-maruf-1997}. Kitab-kitab hukum menyebutkan hadis ini dalam bab-bab Imamate dan mengangkat tangan {cite:muwatta-maruf-1997}.
 
 ## Notes
-This hadith is among the warnings against the shaytan in prayer; this browser gathers it with the rest of the reports of jinn and devils dealing with human beings {cite:muwatta-maruf-1997}.
+Hadis ini adalah salah satu peringatan terhadap Setan saat shalat; ini dikombinasikan dengan laporan lain tentang jin dan iblis yang berurusan dengan manusia. {cite:muwatta-maruf-1997}.

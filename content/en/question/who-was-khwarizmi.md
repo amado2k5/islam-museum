@@ -2,7 +2,9 @@
 id: question/who-was-khwarizmi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/who-was-khwarizmi.md}
 ---
-## Overview
-Muhammad ibn Musa al-Khwarizmi (c. 780–850) was a scholar of the House of Wisdom. He established algebra as an independent science, and the word algorithm in modern science derives from his name. {cite:wikidata}
+
+## Ringkasan
+Muhammad ibn Musa al-Khwarizmi (sekitar 780–850) adalah seorang ulama Bayt al-Hikma; ia mendirikan aljabar sebagai ilmu yang independen, dan dari namanya lahir 'al-Khwarizmiyya' dalam ilmu pengetahuan modern. {cite:wikidata}

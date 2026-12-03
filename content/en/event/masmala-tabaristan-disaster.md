@@ -2,12 +2,13 @@
 id: event/masmala-tabaristan-disaster
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/masmala-tabaristan-disaster.md}
 ---
 ## Overview
-Al-Baladhuri relates that Mu'awiya appointed [[person/masmala-ibn-hubayra|Masmala ibn Hubayra]] over [[place/tabaristan|Tabaristan]], and he and his army perished. {cite:futuh-buldan-maarif-1407}
+Al-Baldhari menceritakan bahwa Muawiya melihatnya [[person/masmala-ibn-hubayra|Masmala bin Hubayra]] Di atas [[place/tabaristan|Tabaristan]], dan dia beserta pasukannya tewas. {cite:futuh-buldan-maarif-1407}
 
-## The destruction
-He was given ten thousand men, or it is said twenty thousand. The enemy outwitted him and let him see their strength until he went deep into the land. When they had crossed the passes, the enemy seized the way behind them and rolled rocks down on their heads, and the whole army perished with Masmala. People made a proverb of him: "until Masmala returns from Tabaristan." {cite:futuh-buldan-maarif-1407}
+## Penghancuran
+Ia diberi sepuluh ribu orang, atau dikatakan dua puluh ribu. Musuh menipunya dan membiarkannya melihat kekuatan mereka sampai ia terjun jauh ke dalam tanah. Ketika mereka menyeberangi celah, musuh mengambil jalan di belakang mereka dan menggulirkan batu di atas kepala mereka, dan seluruh pasukan tewas bersama Masmala. Rakyat melakukan hal yang sama: "Sampai ia mengembalikan Masmala dari Tabra." {cite:futuh-buldan-maarif-1407}
 
-The date needs an additional source.
+Sejarah membutuhkan sumber tambahan.

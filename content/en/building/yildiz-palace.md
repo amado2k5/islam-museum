@@ -2,14 +2,15 @@
 id: building/yildiz-palace
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/yildiz-palace.md}
 ---
 
-## Overview
-Yıldız Sarayı, the "Palace of the Star", occupies an enormous strip of land running from the Bosphorus shore up into the hills; most of its surviving buildings date from the reign of Abdül Hamit II {cite:freely-ottoman-architecture-2011 p.413}.
+## Ringkasan
+Istana Yildiz, yang dikenal sebagai 'Istana Bintang,' membentang di atas sebidang tanah luas dari pantai Bosphorus hingga perbukitan yang menghadapnya; sebagian besar bangunannya masih ada dari masa pemerintahan Abdul Hamid II. {cite:freely-ottoman-architecture-2011 p.413}.
 
-## History of the site
-The gardens here were originally known as Çırağan, first mentioned under Murat IV, who bestowed them on his daughter Kaya Sultan and her husband Melek Ahmet Pasha before they reverted to the sultan; Ahmet III gave them to his son-in-law, the grand vezir Nevşehirli Damat Ibrahim Pasha, who hosted the sultan's most extravagant spring fêtes of the Tulip Period here {cite:freely-ottoman-architecture-2011 p.413}. The present palace began to take form under Mahmut II (r. 1808-39), and its visible buildings date from his reign through Abdül Hamit II's (r. 1876-1909), mostly the latter; they spread over the upper part of a large park, the last extensive stretch of greenery on the European shore of the lower Bosphorus {cite:freely-ottoman-architecture-2011 pp.413-414}.
+## Sejarah Situs
+Kebun buah di sini awalnya dikenal sebagai Jargan, dan pertama kali disebutkan pada masa pemerintahan Murad IV, yang memberikannya kepada putrinya Kaya Sultan dan suaminya Malik Ahmed Pasha, lalu dipulangkan kepada Sultan; Ahmed III memberikannya kepada menantunya, Wazir Agung Nuşehirli Damat Ibrahim Pasha, yang menjamu Sultan dan rombongannya dalam perayaan musim semi paling mewah selama era Tulip {cite:freely-ottoman-architecture-2011 p.413}. Istana yang ada mulai terbentuk pada masa pemerintahan Mahmud II (1808-1839 M), dan bangunannya masih terlihat hingga kini dari masa pemerintahannya hingga era Abdul Hamid II (1876-1909 M), sebagian besar berasal dari masa Abdul Hamid II; bangunan istana tersebar di bagian atas taman luas yang membentang dari pantai hingga puncak bukit, dengan area hijau terakhir membentang di sepanjang pantai Eropa ke bawah Bosphorus {cite:freely-ottoman-architecture-2011 pp.413-414}.
 
-## Buildings
-Several kiosks and greenhouses have been restored as cafés — Malta Köşkü, Çadır Köşkü and the conservatories — while the grandest and most interesting structure is the Şale, named for its resemblance to a Swiss chalet {cite:freely-ottoman-architecture-2011 pp.413-414}.
+## Bangunan
+Di antara sorotan istana ini adalah pondok-pondok yang telah dipugar, seperti kios Malta, kios Jajar, dan rumah kaca; bangunan terbesar dan paling layak dilihat adalah chalet, yang dinamai karena kemiripannya dengan chalet Swiss. {cite:freely-ottoman-architecture-2011 pp.413-414}.

@@ -2,20 +2,21 @@
 id: group/banu-khatma
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-khatma.md}
 ---
-## Overview
-A branch of [[group/al-aws|al-Aws]]; Khatma is Abd Allah ibn Jusham ibn Malik ibn al-Aws. {cite:samhudi-wafa-al-wafa p.209-210}
+## Ringkasan
+perut [[group/al-aws|Al-Aws]]; dan Khatmah adalah Abdullah bin Jashm bin Malik bin Al-Aws. {cite:samhudi-wafa-al-wafa p.209-210}
 
-## Their homes
-They built fortified houses and planted palm trees. They lived scattered among their fortified houses, and no one lived in the main quarter of their homes. Al-Mutari considers, according to the data, that their homes were in al-'Awali east of the Mosque of the Sun. {cite:samhudi-wafa-al-wafa p.209-210}
+## Rumah
+Mereka membangun pohon dan menanam pohon palem. Mereka tersebar di pohon-pohon mereka, dan tidak ada yang tinggal di alang-alang rumah mereka. Al-Matari menyatakan bahwa rumah mereka berada di Al-Awali, sebelah timur Masjid Al-Shams, menurut data tersebut. {cite:samhudi-wafa-al-wafa p.209-210}
 
-When Islam came, they built their mosque, and a man of theirs who lived beside it was asked about every morning, for fear that a wild beast would attack him. They grew in number until they were called "Gaza", after Gaza in Syria. {cite:samhudi-wafa-al-wafa p.209-210}
+Kemudian Islam datang, dan mereka mengambil masjid mereka sebagai tempat sendiri, dan seorang pria tinggal bersamanya, menanyakan tentangnya setiap pagi karena takut tujuh orang akan menyusulnya. Kemudian mereka bertambah banyak sehingga menamainya 'Gaza' dengan analogi dengan Gaza Levant. {cite:samhudi-wafa-al-wafa p.209-210}
 
-Among their fortified houses was "Sa'b Dhara'", near the branch known as Dhara'. {cite:samhudi-wafa-al-wafa p.209-210}
+Di antara belenggu mereka terdapat 'Saab Dhra'' di dekat perut, yang dikenal sebagai Dhra'. {cite:samhudi-wafa-al-wafa p.209-210}
 
-## The people of God's Aws
-They were among "the Aws of God", together with Banu Umayya ibn Zayd, Wa'il and Waqif. Abu Qays ibn al-Aslat held them back from Islam until Badr, Uhud and the Trench had passed, and then they all embraced Islam. {cite:samhudi-wafa-al-wafa p.239-240}
+## Awsallah
+Mereka termasuk di antara 'Aws Allah' bersama Banu Umayyah ibn Zayd, Wa'il, dan Waqif. Abu Qays ibn al-Salt berdiri bersama mereka sejak Islam hingga Badr, Uhud, dan Parit lewat, lalu semuanya memeluk Islam. {cite:samhudi-wafa-al-wafa p.239-240}
 
-## Asma bint Marwan and the strengthening of Islam among them (Ibn Hisham's biography)
-[[person/asma-bint-marwan|Asma bint Marwan]] was married to a man of theirs called Yazid ibn Zayd, and [[person/umayr-ibn-adi-al-khatmi|Umayr ibn Adi]] of their tribe killed her. {cite:ibn-hisham-saqqa 4/285} Ibn Ishaq says that many of Banu Khatma had been set against her, and that those among them who had embraced Islam concealed it. When Umayr declared the killing and defied them, that day was the first time Islam became strong in their homes, and the first to embrace Islam among them were Umayr ibn Adi, Abd Allah ibn Aws and [[person/khuzayma-ibn-thabit|Khuzayma ibn Thabit]]. {cite:ibn-hisham-saqqa 4/287} See [[event/killing-of-asma-bint-marwan|the account and its parallels]].
+## Asma' bint Marwan dan kebanggaan Islam di antara mereka (Biografi Ibn Hisham)
+Itu [[person/asma-bint-marwan|Asmaa bint Marwan]] di bawah salah satu dari mereka bernama Yazid ibn Zayd, dan ia melawannya [[person/umayr-ibn-adi-al-khatmi|Umair bin Uday]] Dari mereka. {cite:ibn-hisham-saqqa 4/285} Ibn Ishaq mengatakan bahwa Banu Khatmah sangat memperhatikan hal itu, dan mereka yang memeluk Islam menyembunyikan Islam mereka; ketika Umair mengumumkan pembunuhan mereka dan menantang mereka, hari itu adalah pertama kalinya Islam ditegakkan di tanah air mereka, dan yang pertama memeluk Islam adalah Umair ibn Adi, Abdullah ibn Aws, dan [[person/khuzayma-ibn-thabit|Khuzaymah ibn Thabit]]. {cite:ibn-hisham-saqqa 4/287} lihat [[event/killing-of-asma-bint-marwan|Berita dan perspektifnya]].

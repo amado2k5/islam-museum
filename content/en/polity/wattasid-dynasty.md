@@ -2,17 +2,18 @@
 id: polity/wattasid-dynasty
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/wattasid-dynasty.md}
 ---
 
-## Summary
-In Ibn Khaldun's material the Wattasids are the chiefs of the Banu Wattas among the Marinid tribes; he reports that "they held their lineage to be grafted onto the Banu Marin, and that they descend from the stock of Ali ibn Yusuf ibn Tashfin, having joined the nomads and settled among the Banu Wattas until their roots sank in and they wore their skin" {cite:tarikh-ibn-khaldun-ibar p.1935}.
+## Ringkasan
+Wattasis, dalam artikel Ibn Khaldun, adalah pemimpin Banu Wattas dari suku-suku Banu Marin; disebutkan bahwa mereka "menganggap garis keturunan mereka asing bagi Banu Marin, dan mereka adalah keturunan Ali ibn Yusuf ibn Tashfin, yang bergabung dengan Badui dan menetap di antara Banu Wata, dan urat mereka tertanam hingga mereka mengenakan kulit mereka sendiri." {cite:tarikh-ibn-khaldun-ibar p.1935}.
 
-## Their eminence under the Marinids
-Ibn Khaldun describes their chiefs as having pride seated between their eyes and lordship high at their noses, ever seeking to strike at the Marinid princes of the Banu Abd al-Haqq but unable to. He recounts how the brothers Umar and Amir, sons of Yahya ibn al-Wazir, seized the fortress of Tazuta from the Rif side in 691 AH, and how the sultan brought it down from them after a siege {cite:tarikh-ibn-khaldun-ibar p.1935}. Among their later notices in his work: when Abu Inan took Bijaya he appointed over it Umar ibn Ali al-Wattasi, "the shaykh of the Banu Wattas among the Banu al-Wazir, their shaykhs", whom some reckless Sanhaja conspired to kill {cite:tarikh-ibn-khaldun-ibar p.2056}.
+## Kepresidenan mereka di negara bagian Banu Marin
+Ibn Khaldun menggambarkan para pemimpin mereka sebagai memiliki 'Al-Sarw' yang berdiri teguh di depan mata mereka, dengan kepemimpinan yang diangkat tinggi di hidung mereka. Mereka berniat menyerang para pangeran dari putra-putra Abd al-Haqq, tetapi mereka tidak bisa mentolerirnya; ia menceritakan kisah Umar ibn Yahya ibn al-Wazir dan saudaranya Amir merebut benteng Tazuta dari pihak Rif pada tahun 691 H, dan penaklukan mereka oleh Sultan setelah pengepungan {cite:tarikh-ibn-khaldun-ibar p.1935}. Di antara laporan mereka kepadanya adalah bahwa ketika Abu Anan memerintah Bejaia, ia mengangkat Umar ibn Ali al-Wattasi sebagai 'sheikh Banu Watas dari Banu al-Wazir, para sheikh mereka,' sehingga beberapa orang bodoh dari Sanhaja bergabung dengannya untuk membunuhnya. {cite:tarikh-ibn-khaldun-ibar p.2056}.
 
-## For young visitors
-The Banu Wattas were a great family of the Marinid tribes in Morocco who became viziers and emirs under the Marinid sultans, and later ruled Morocco after them.
+## Untuk pengunjung muda
+Banu Watas adalah keluarga besar dari suku Banu Marinid di Maroko yang menjadi menteri dan pangeran di negara Marinid, dan kemudian memerintah Maroko setelah mereka.
 
-## Research notes
-- Ibn Khaldun (d. 808 AH) portrays the Banu Wattas as viziers and emirs under the Marinids (Ibar, Heliopolis edition, pp. 1935 and 2056); their seizure of the sultanate of Fez in 877/1472 and their rule until the Sa'dis overthrew them in 961/1554 postdate him, and are carried on the card from the filed Bosworth reference — a later Moroccan chronicle (such as Nuzhat al-Hadi) is still needed when one is extracted.
+## Catatan untuk Peneliti
+- Ibn Khaldun (wafat 808 H) menggambarkan Banu Watas sebagai menteri dan pangeran di bawah Marinid (Al-Ibar, edisi Haliupolis, hlm. 1935 dan 2056); adapun perebutan Kesultanan Fez pada 877 H/1472 M dan pemerintahan mereka hingga jatuhnya ke Saadids pada 961 H/1554 M, yang lebih lambat dari zamannya dan diambil dari referensi Bosworth yang tercantum di sana, diperlukan sumber sejarah Maroko yang lebih baru (seperti 'Nuzhat al-Hadi') jika tersedia.

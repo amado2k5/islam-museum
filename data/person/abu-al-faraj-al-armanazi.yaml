@@ -9,13 +9,15 @@ label:
 roles: [scholar, historian]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي الفرج الأرمنازي، عالم ومؤرخ شامي القرن الثاني عشر، توفي سنة ١١١٥م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu al-Faraj al-Armanazi, the twelfth-century Levantine scholar and historian, d. 1115; the biographical entry is not yet checked on the page."
+  ar: "غيث بن علي الأرمنازي، أبو الفرج، خطيب صور وكاتب مشهور بجودة الخط ⁦(443-509هـ، 1051-1115م)⁩، زار دمشق وبيت المقدس والقاهرة والإسكندرية وصنف تاريخاً لصور لم يتمّه، وتوفي بدمشق {cite:al-aalam vol. 5 p. 123}."
+  en: "Ghayth ibn Ali al-Armanazi, Abu al-Faraj, preacher of Tyre and a scribe famed for his handwriting (443-509 AH, 1051-1115 CE); he travelled to Damascus, Jerusalem, Cairo and Alexandria, wrote an unfinished history of Tyre and died in Damascus {cite:al-aalam vol. 5 p. 123}."
   es: "Ficha de borrador para Abu al-Faraj al-Armanazi, erudito e historiador levantino del siglo XII, fallecido en 1115; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche provisoire d'Abu al-Faraj al-Armanazi, érudit et historien levantin du XIIe siècle, mort en 1115; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "ابو الفراج الارمانازی کے لیے ڈرافٹ کارڈ، جو بارہویں صدی کے لیونٹین اسکالر اور مورخ، ڈی۔ 1115; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
   tr: "12. yüzyılda Levant bölgesinde yaşamış, 1115 yılında vefat etmiş bir bilgin ve tarihçi olan Ebu el-Faraj el-Armanazi'nin ön profili; biyografik sözlüklerde adı geçmektedir, ancak biyografisi bu sayfada henüz incelenmemiştir."
   id: "Profil pendahuluan Abu al-Faraj al-Armanazi, seorang cendekiawan dan sejarawan dari Levant pada abad ke-12, yang meninggal pada tahun 1115 M; ia disebutkan dalam kamus biografi, tetapi biografinya belum diulas di halaman ini."
+born: { edtf: "1051", hijri: "0443", calendar: julian, precision: year, status: historical, derived: false, note: "al-Zirikli, al-A'lam, vol. 5 p. 123: 443 AH = 1051 CE as printed in the entry.", sources: [source/al-aalam] }
+died: { edtf: "1115", hijri: "0509", calendar: julian, precision: year, status: historical, derived: false, note: "al-Zirikli, al-A'lam, vol. 5 p. 123: 509 AH = 1115 CE as printed in the entry.", sources: [source/al-aalam] }
 wings: [people]
 regions: [levant-iraq]
 periods: [period/buyid-seljuk-fatimid-era]
@@ -34,3 +36,5 @@ status:
   completeness: 1
 relations:
   - { type: lived_in, target: place/al-sham, note: "Place association from the person's nisba/name ⁦(شامي)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
+  - { type: lived_in, target: place/tyre, note: "al-Zirikli, al-A'lam, vol. 5 p. 123: preacher of Tyre and one of its people.", sources: [source/al-aalam], confidence: medium }
+  - { type: died_in, target: place/damascus, note: "al-Zirikli, al-A'lam, vol. 5 p. 123: moved to Damascus in his last years, settled and died there.", sources: [source/al-aalam], confidence: medium }

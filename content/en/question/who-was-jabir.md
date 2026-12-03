@@ -2,7 +2,9 @@
 id: question/who-was-jabir
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/who-was-jabir.md}
 ---
-## Overview
-Jabir ibn Hayyan (c. 721–815) of Kufa, known as the father of chemistry, is credited with a vast body of work in chemistry, medicine and philosophy, and with the first description of laboratory equipment. {cite:wikidata}
+
+## Ringkasan
+Jabir ibn Hayyan (sekitar 721–815), bapak Kufi dalam bidang kimia; ia dikaitkan dengan warisan besar dalam kimia, kedokteran, filsafat, dan merupakan orang pertama yang mendeskripsikan alat laboratorium. {cite:wikidata}

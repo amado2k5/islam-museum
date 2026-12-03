@@ -1,12 +1,12 @@
 ---
 id: event/zubayr-tomb-basra-386
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/zubayr-tomb-basra-386.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/zubayr-tomb-basra-386.md}
 ---
-## Summary
-In Muharram 386 H, the inhabitants of [[place/basra|Basra]] reported having discovered an ancient tomb in which they had found a fresh body, dressed in his clothes and carrying his sword. It was claimed that it was [[person/zubayr-ibn-al-awwam|al-Zubayr ibn al-ʿAwwam]]. {cite:muntazam-ibn-al-jawzi j.7 p.185}
+## Ringkasan
+Pada Muharram 386 H, populasi [[place/basra|Basra]] Ia melaporkan bahwa mereka menemukan sebuah makam lama di mana mereka menemukan mayat baru, mengenakan pakaian dan membawa pedangnya. Dikatakan bahwa itu [[person/zubayr-ibn-al-awwam|Al-Zubair bin Al-Awwam]]. {cite:muntazam-ibn-al-jawzi j.7 p.185}
 
 ## The scene
-The body was exhumed, wrapped in a shroud, and buried at al-Mirbad, between the two roads. The emir had a structure built there and transformed the site into a mosque; lamps, equipment, carpets and pillars, as well as guards and officials, were installed, and pious donations (awqaf) were made there. {cite:muntazam-ibn-al-jawzi j.7 p.185}
+Jenadunya digali ulang, dibungkus kain kafan, dan dikubur di kain kafan di antara dua jalan tersebut. Pangeran membangun sebuah bangunan di sana dan mengubah lokasi tersebut menjadi masjid; lampu, peralatan, karpet, dan kolom dipasang, selain penjaga dan pejabat, serta sumbangan keagamaan (wakaf) diberikan di sana. {cite:muntazam-ibn-al-jawzi j.7 p.185}

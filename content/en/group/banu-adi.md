@@ -2,23 +2,24 @@
 id: group/banu-adi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-adi.md}
 ---
 
-## Summary
-Ibn Ishaq presents this clan in the lists of the emigrants to Abyssinia under its lineage, "Adi ibn Ka'b ibn Lu'ayy" {cite:ibn-hisham-saqqa 4/5} {cite:ibn-hisham-saqqa 4/9}.
+## Ringkasan
+Ibn Ishaq mencantumkan klan ini dalam daftar emigran ke Abyssinia berdasarkan garis keturunan mereka: "Adi ibn Ka'b ibn Lu'ayy" {cite:ibn-hisham-saqqa 4/5} {cite:ibn-hisham-saqqa 4/9}.
 
-## Members of this clan in the chapter on the emigrants to Abyssinia
-**Those carried in the two ships:**
-- [[person/mamar-ibn-abdullah|Ma'mar ibn Abdullah ibn Nadla]] {cite:ibn-hisham-saqqa 4/5}
+## Anggota klan ini dalam pemisahan migran ke Abyssinia
+**Yang dibawa oleh kedua kapal:**
+- [[person/mamar-ibn-abdullah|Muammar bin Abdullah bin Al-Nadalah]] {cite:ibn-hisham-saqqa 4/5}
 
-**Among the rest of the emigrants to Abyssinia:**
-- [[person/urwa-ibn-abd-al-uzza|Urwa ibn Abd al-Uzza]] {cite:ibn-hisham-saqqa 4/9}
-- [[person/adi-ibn-nadla|Adi ibn Nadla]] {cite:ibn-hisham-saqqa 4/9}
-- [[person/al-numan-ibn-adi|al-Nu'man ibn Adi]] {cite:ibn-hisham-saqqa 4/9}
+**Di antara para emigran yang tersisa ke Abyssinia:**
+- [[person/urwa-ibn-abd-al-uzza|Urwah ibn Abd al-Azza]] {cite:ibn-hisham-saqqa 4/9}
+- [[person/adi-ibn-nadla|Uday bin Al-Nadala]] {cite:ibn-hisham-saqqa 4/9}
+- [[person/al-numan-ibn-adi|Al-Nu'man ibn al-'Adi]] {cite:ibn-hisham-saqqa 4/9}
 
-**Women emigrants to Abyssinia:**
-- [[person/layla-bint-abi-hathma|Layla bint Abi Hathma]] {cite:ibn-hisham-saqqa 4/11}
+**Wanita Migran ke Abyssinia:**
+- [[person/layla-bint-abi-hathma|Laila bint Abi Hathama]] {cite:ibn-hisham-saqqa 4/11}
 
-## On the alliances and the Alliance of al-Fudul (The Sealed Nectar, p.60)
-The Sealed Nectar counts this clan among the "alliances" against whom the wronged al-Zubaydi appealed when [[person/al-as-ibn-wail|al-As ibn Wa'il]] withheld his right. They were Abd al-Dar, Makhzum, Jumah, Sahm and Adi, and they paid him no heed. That was the cause of the [[event/hilf-al-fudul|Alliance of al-Fudul]], which Banu Hashim, Banu al-Muttalib, Asad, Zuhra and Taym formed {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}.
+## Tentang aliansi dan aliansi segelintir orang (The Sealed Nectar, hlm. 60)
+Nektar tersegel menganggap klan ini sebagai salah satu "aliansi" yang menjadi sandaran Zubaidi yang tertindas ketika [[person/al-as-ibn-wail|Al-As bin Wael]] Hak-haknya dicabut. Mereka adalah Abd al-Dar, Al-Mukhazam, Jumaa, Sahm, dan Adi, dan mereka tidak memperhatikannya. Inilah alasannya [[event/hilf-al-fudul|Aliansi Fedool]], yang dibentuk oleh Banu Hashim, Banu Muttalib, Asad, Zahra, dan Taym {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}.

@@ -2,10 +2,11 @@
 id: event/jahiz-mutawakkil-audience
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/jahiz-mutawakkil-audience.md}
 ---
 ## Overview
-Al-Jahiz was mentioned to al-Mutawakkil as a tutor for one of his sons; when the caliph saw him he was repelled by his looks, granted him ten thousand dirhams and dismissed him {cite:muruj-al-dhahab p. 486-487} {cite:wafayat-ayan p. 404}.
+Ia menyebutkan yang telah disiapkan kepada agen sebagai guru bagi salah satu putranya; ketika khalifah melihatnya, ia melirik ke arahnya, memberinya sepuluh ribu dirham, dan mengusirnya {cite:muruj-al-dhahab p. 486-487} {cite:wafayat-ayan p. 404}.
 
-## Al-Jahiz's own account
-Al-Jahiz himself records an interview he claims to have had with al-Mutawakkil, who was anxious to entrust him with the education of his children but finally dismissed him because of his ugliness. The story falls within al-Mutawakkil's caliphate (232-247/847-861), when al-Jahiz was dividing his residence between Baghdad and Samarra {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
+## Novel Siap
+Al-Jahid sendiri merekam wawancara yang ia klaim telah dilakukan dengan Al-Mutawakkil, yang sangat ingin dipercaya untuk mendidik anak-anaknya namun akhirnya mengusirnya karena keburukannya. Cerita ini berlangsung selama masa kekhalifahan Al-Mutawakkil (232-247/847-861), ketika Al-Jahid membagi kediamannya antara Baghdad dan Samra {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.

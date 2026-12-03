@@ -2,13 +2,14 @@
 id: event/harb-samir
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/harb-samir.md}
 ---
 ## Overview
-Ibn al-Athir describes it as the first dispute and war to break out among the Helpers, that is among [[group/al-aws|the Aws]] and [[group/al-khazraj|the Khazraj]]. {cite:kamil-ibn-al-athir p.488}
+Ibn al-Athir menggambarkannya sebagai konflik dan perang pertama yang pecah antara para asisten, yaitu antara [[group/al-aws|The Oz]] و [[group/al-khazraj|Al, Khazraj]]. {cite:kamil-ibn-al-athir p.488}
 
-## The cause
-Ka'b ibn al-Ajlan al-Tha'labi had settled with Malik ibn al-Ajlan al-Salimi and made an alliance with him. A dispute arose in the market of the Banu Qaynuqa' over a horse, and Ka'b boasted, so Samir, a man of the Aws, grew angry and insulted him. Then Samir killed him in the market at Quba. {cite:kamil-ibn-al-athir p.488}
+## Alasannya
+Ka'b ibn al-Ajlan al-Thalabi telah berdamai dengan Malik ibn al-Ajlan al-Sulaymi dan membentuk aliansi dengannya. Terjadi perselisihan di pasar Banu al-Qaynuqa tentang seekor kuda, dan Ka'b membanggakan diri, yang membuat Samir marah, seorang pria dari Aws, dan menghina semua orang. Kemudian Samir membunuhnya di pasar Quba. {cite:kamil-ibn-al-athir p.488}
 
-## The blood-money and arbitration
-The Banu Amr ibn Awf offered the blood-money, but Malik would accept only the full blood-money, and among them the blood-money of an ally was half that of a kinsman. They fought, and the clans of the Helpers joined in. Then they made [[person/al-mundhir-ibn-haram|al-Mundhir ibn Haram al-Khazraji]] their arbiter, and he judged the blood-money of a free kinsman and a return to their old custom. They accepted this, but the enmity remained between them. {cite:kamil-ibn-al-athir p.488}
+## Uang darah dan arbitrase
+Banu Amr ibn Awf menawarkan uang darah itu, tetapi Malik hanya menerima uang darah penuh, termasuk darah sekutu setengah dari uang yang hampir dimiliki. Mereka bertempur, dan suku Musaadin bergabung. Kemudian mereka bergabung. [[person/al-mundhir-ibn-haram|Al-Mundhir ibn Haram Al-Khazraji]] Mereka dijatuhi hukuman, dan uang darah kerabat merdeka dikutuk dan dikembalikan ke adat lama mereka. Mereka menerima hal itu, tetapi permusuhan tetap ada di antara mereka. {cite:kamil-ibn-al-athir p.488}

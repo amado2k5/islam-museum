@@ -2,20 +2,15 @@
 id: building/khanqah-mausoleum-of-sultan-barsbay
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yeomans-islamic-cairo-2006, pp. 210-213"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/khanqah-mausoleum-of-sultan-barsbay.md}
 ---
-## Overview
-The khanqah-madrasa of [[person/barsbay|al-Ashraf Barsbay]] in the [[place/eastern-cemetery-cairo|Eastern Cemetery]] (1432) belongs to one of Cairo's most striking ensembles, with the tomb of Ganibak al-Ashrafi (1432) and the tomb of the amir Qurqumas (1511) moved there in 1983. {cite:yeomans-islamic-cairo-2006 p.210} What strikes the eye is the gathering of domes whose geometric patterns extend from the dome surfaces to the faceted, stepped cubes that carry them. {cite:yeomans-islamic-cairo-2006 p.210}
+## Ringkasan
+Khanqah dan Sekolah [[person/barsbay|Ashraf Barsbay]] dalam [[place/eastern-cemetery-cairo|Pemakaman Timur]] (1432 M) merupakan bagian dari kelompok arsitektur paling menonjol di Kairo, bersama dengan Kubah Janbak Ashrafi (1432 M) dan Kubah Pangeran Qarqmas (1511 M), yang dipindahkan ke sana pada tahun 1983 M. {cite:yeomans-islamic-cairo-2006 p.210} Yang menarik perhatian adalah akumulasi kubah dengan pola geometrisnya, yang tidak terbatas pada permukaan kubah tetapi juga meluas ke kubus yang membawa sisi dan anak tangganya. {cite:yeomans-islamic-cairo-2006 p.210}
 
-## The star domes
-Three of the four domes survive: Barsbay's own, the eastern one for his relatives, and the free-standing tomb of Ganibak to the north. {cite:yeomans-islamic-cairo-2006 p.211} Following Behrens-Abouseif's analysis, Barsbay's dome moves from rows of eight-pointed stars at the base to seven-pointed in the middle and six-pointed towards the apex, like a fine net; the eastern dome runs twelve-, eight-, twelve- and seven-pointed stars; Ganibak's starts with bisected twelve-pointed stars and turns to ten-pointed stars. {cite:yeomans-islamic-cairo-2006 p.211} For Yeomans the placing of these masses and the balance of solid and void make this one of the most satisfying groupings in Cairo. {cite:yeomans-islamic-cairo-2006 p.213}
+## Kubah Bintang
+Tiga dari empat kubah masih ada: Kubah Brassbay, kubah timur milik kerabatnya, dan kubah berdiri sendiri di sisi utara Anda. {cite:yeomans-islamic-cairo-2006 p.211} Menurut analisis Behrens Abu Saif, prasasti Kubah Persebay bergerak dari bintang segi delapan di bagian bawah ke bintang segi empat di tengah dan bintang heksagonal ke puncak seolah-olah membentuk kisi tipis. Di kubah timur, bintang-bintang adalah dua belas dek, delapan, kemudian dua belas, dan hepta, dan di kubah di sebelah Anda, bintang dua belas desimal terbagi di dasar lalu desimal. {cite:yeomans-islamic-cairo-2006 p.211} Youmanz percaya bahwa distribusi blok-blok ini dan keseimbangan antara yang padat dan kosong menjadikannya salah satu koleksi arsitektur paling menyenangkan di Kairo. {cite:yeomans-islamic-cairo-2006 p.213}
 
-## The khanqah
-A double flight of steps leads to the portal, and a small vestibule to a rectangular prayer hall of three aisles parallel to the qibla under a painted ceiling, with reused polychrome marble on floor and dado; the original mihrab is lost, but a wooden minbar (1451) made for the mosque of al-Ghamri survives. {cite:yeomans-islamic-cairo-2006 p.213} The mausoleum keeps its original mihrab of polychrome mosaic inlaid with mother-of-pearl, with the cenotaph before it. {cite:yeomans-islamic-cairo-2006 p.213} The ruins to the south held two-storey apartments for Sufis and their families, and across the road stood a zawiya for the Rifa'i order; Behrens-Abouseif notes that khanqahs were generally independent of particular orders while zawiyas served one shaykh's tariqa. {cite:yeomans-islamic-cairo-2006 p.213}
+## Khanqah
+Ia menaiki dua anak tangga menuju gerbang dan membawa koridor kecil menuju sebuah rumah doa berbentuk persegi panjang dengan tiga ubin sejajar dengan qibla, memiliki atap yang dicat, dengan lantai dan pinggang yang terbuat dari marmer berwarna yang digunakan ulang; mihrab asli hilang, dan hanya mimbar kayu (1451 M) yang dibuat untuk Masjid Al-Ghamri yang tersisa. {cite:yeomans-islamic-cairo-2006 p.213} Di dalam kubah terdapat mihrab asli dengan mosaik berwarna yang dihiasi kerang, dengan sarkofagus di depannya. {cite:yeomans-islamic-cairo-2006 p.213} Di reruntuhan di selatan, terdapat kediaman dua lantai untuk para Sufi dan keluarga mereka, dan di sisi seberang terdapat zawiya dari ordo Rifa'i; Bahrnaz Abu Saif mencatat bahwa khanaq terpisah dari jalan, sementara zawiya melayani jalan seorang sheikh tertentu. {cite:yeomans-islamic-cairo-2006 p.213}

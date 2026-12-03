@@ -2,14 +2,15 @@
 id: place/atil
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/atil.md}
 ---
-## Overview
-Atil: the city of the Khazars and their capital, according to al-Idrisi. It is two cities on the two banks of the river: the king lives in the western city and the people in the eastern city, about two miles apart, and a strong wall surrounds both. {cite:nuzhat-al-mushtaq-2002 p.834}
+## Ringkasan
+Menurut al-Idrisi, kota Khazar dan kasbahnya dihuni. Mereka adalah dua kota di kedua tepi sungai; raja barat tinggal dan penduduk timur tinggal sekitar dua mil terpisah, dikelilingi tembok kuat. {cite:nuzhat-al-mushtaq-2002 p.834}
 
-## Encyclopaedia of Islam: the Khazar capital on the Volga
-Atil, or Itil, also Khazaran Atil, was the Khazar capital, a double town on the lower Volga. The exact site is unknown. Al-Mas'udi says that the capital was moved to Atil from Samandar, in the Caucasus region, in the time of Sulayman ibn Rabi'a al-Bahili, about 30 AH (650), though elsewhere he says that Samandar was the original capital. {cite:encyclopaedia-of-islam-2 vol. 1 p. 787}
+## Ensiklopedia Islam: Ibu Kota Khazar di Volga
+Ital, atau Atl, juga disebut Khazran Atl, adalah ibu kota Khazar, sebuah kota ganda di hulu Volva, dan lokasi pastinya tidak diketahui. Al-Mas'udi menyebutkan bahwa ibu kota dipindahkan ke Itl dari Samandar, di wilayah Kaukasus, pada masa Suleiman ibn Rabi'ah al-Bahili, sekitar tahun 30 H (650 M), meskipun di tempat lain ia mengatakan bahwa Samandar adalah ibu kota pertama. {cite:encyclopaedia-of-islam-2 vol. 1 p. 787}
 
-Al-Istakhri describes the western bank, the larger part, as a straggling town of felt tents with a few clay houses, several miles in extent and surrounded by a wall. The Khazars proper, the Judaised ruling class, the army and the royal castle of brick stood on this bank. Most of the Muslims, estimated at 10,000 in all, lived on the east bank, which was the commercial part with markets, baths and mosques. There was also a considerable Christian population, and a colony of pagan Saqaliba and Rus. The correct naming appears to be Khazaran for the west bank and Atil for the east. {cite:encyclopaedia-of-islam-2 vol. 1 p. 787}
+Al-Istakhri menggambarkan Tepi Barat, yang terbesar, sebagai kota yang dipenuhi tenda Macan Tutul dengan beberapa rumah lumpur, membentang bermil-mil dan dikelilingi tembok. Di tepi ini terdapat Khazar sendiri, kelas penguasa yang di-Yahudi, tentara, dan istana raja yang dibangun dari bata. Sebagian besar Muslim, diperkirakan berjumlah sepuluh ribu, tinggal di tepi timur, yang merupakan bagian komersial dengan pasar, pemandian, dan masjidnya. Kota ini juga memiliki komunitas Kristen yang besar dan koloni Slavia pagan serta Rusia. Sepertinya nama yang benar adalah Khazran untuk Tepi Barat dan Etl untuk Provinsi Timur. {cite:encyclopaedia-of-islam-2 vol. 1 p. 787}
 
-As the modern Astrakhan would later be, Atil was an important entrepot. Furs from the north passed through the Khazar capital; contact was made with Kievan Russia to the west and with Khwarazm to the east, and the slave trade seems to have been important. In the 960s the Rus destroyed the capital, and it never recovered its former prosperity, although the Rus withdrew and attempts were made to rebuild it. After that Khazaran Atil ceases to be mentioned. {cite:encyclopaedia-of-islam-2 vol. 1 p. 787-788}
+Atel, seperti yang kemudian menjadi Astrakhan, adalah pusat perdagangan penting; bulu dari utara melewati ibu kota Khazar, dan hubungannya dengan Kiev Rusia di barat dan Khwarezm di timur. Tampaknya perdagangan budak sangat signifikan. Pada tahun 1660-an M, kota ini dihancurkan oleh Rusia dan tidak kembali makmur, meskipun Rusia mundur dan orang-orang mencoba membangunnya kembali. Setelah itu, Khazran Atl tidak disebutkan lagi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 787-788}

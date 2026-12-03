@@ -2,14 +2,15 @@
 id: event/killing-of-jafar-and-the-barmakids
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/killing-of-jafar-and-the-barmakids.md}
 ---
 ## Overview
-In 187 AH the downfall of Ja'far and the Barmakids came at the hand of the caliph Harun al-Rashid. Al-Tabari says that the reason was that al-Rashid could not bear to be apart from Ja'far and from his sister Abbasa bint al-Mahdi. {cite:tabari-tarikh-abu-al-fadl j.8 p.294}
+Pada tahun 187 H, Ja'far dan Barmasid jatuh di tangan Khalifah Harun al-Rashid. Al-Tabari mengatakan alasannya adalah karena al-Rashid tidak sanggup berpisah dari Ja'far dan saudara perempuannya Abbasa bint al-Mahdi. {cite:tabari-tarikh-abu-al-fadl j.8 p.294}
 
-## Al-Mas'udi's account
-Al-Mas'udi relates that al-Rashid sent his servant Yasir, who took Ja'far's head on Saturday night. He gives the length of the Barmakids' rule, from Harun's accession to the killing of Ja'far, as seventeen years, seven months and fifteen days. {cite:muruj-al-dhahab p.364-369}
+## Al-Mas'udi Novel
+Al-Mas'udi menceritakan bahwa al-Rashid mengirim pelayannya Yasser, yang memenggal Ja'far pada Sabtu malam. Ia menyebutkan masa pemerintahan Barmakid, dari Harun mengambil alih kekuasaan hingga kematian Ja'far, selama tujuh belas tahun, tujuh bulan, dan lima belas hari. {cite:muruj-al-dhahab p.364-369}
 
-He says that poets mourned them, among them Ashja al-Sulami and Di'bil al-Khuza'i. After their downfall al-Rashid used to recite verses on the outcome of arrogance. {cite:muruj-al-dhahab p.364-369}
+Ia mengatakan para penyair meratapi mereka, termasuk Ashja Al-Salami dan Dabil Al-Khuza'i. Setelah kejatuhan mereka, Al-Rashid akan membacakan bait-bait tentang konsekuensi kesombongan. {cite:muruj-al-dhahab p.364-369}
 
-What is not covered here: other historians' accounts of the causes. This needs an additional source.
+Yang tidak dibahas di sini: catatan sejarawan lain tentang penyebabnya. Ini membutuhkan sumber tambahan.

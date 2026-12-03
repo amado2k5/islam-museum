@@ -2,13 +2,14 @@
 id: work/tarikh-khalifa-ibn-khayyat
 lang: en
 source_lang: ar
-translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/tarikh-khalifa-ibn-khayyat.md}
 ---
-## Overview
-The History is the book of [[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] of Basra (d. 240 AH). Its editor, Akram Diya' al-Umari, calls it the oldest annalistic history to have reached us, since the books of annals written before it are lost. {cite:tarikh-khalifa-umari-1985 intro p. 3} He sees its value in its accuracy and its careful choice of reports, each preceded by a chain of transmission in the manner of the hadith scholars, to whose school Khalifa belonged. {cite:tarikh-khalifa-umari-1985 intro p. 3}
+## Ringkasan
+"History" adalah sebuah buku [[person/khalifa-ibn-khayyat|Khalifa bin Khayyat]] Al-Basri (wafat 240 H), dan editornya Akram Diya' Al-Omari menganggap ini sebagai sejarah Hawali tertua yang sampai kepada kita, karena catatan sejarah yang ditulis sebelum beliau telah hilang. {cite:tarikh-khalifa-umari-1985 intro p. 3} Editor menganggap pentingnya adalah ketepatan dan pemilihan riwayatnya yang sangat baik, yang disajikan melalui rantai transmisi, mengikuti metodologi para ulama hadis yang menjadi bagian Khalifah. {cite:tarikh-khalifa-umari-1985 intro p. 3}
 
-## Contents
-The book moves year by year from the Hijra to the events of 232 AH. {cite:tarikh-khalifa-umari-1985 intro p. 14} Khalifa takes care to give tables of the governors and officials at the end of each reign and to name the martyrs of the campaigns and civil wars, and he alone preserves certain reports on the battles of al-Harra and al-Zawiya. {cite:tarikh-khalifa-umari-1985 intro p. 3}
+## Materinya
+Buku ini berlangsung dari tahun setelah Hijrah hingga peristiwa tahun 232 H. {cite:tarikh-khalifa-umari-1985 intro p. 14} Khalifa sangat antusias menyusun daftar nama gubernur dan pejabat di akhir setiap era, menyebutkan nama-nama martir dalam serangan internal dan hasutan, dan ia secara eksklusif memberikan informasi tentang pertempuran Al-Harra dan Al-Zawiya. {cite:tarikh-khalifa-umari-1985 intro p. 3}
 
-## The manuscript
-The book reached us in the transmission of Baqi ibn Makhlad of Cordoba from Khalifa. {cite:tarikh-khalifa-umari-1985 intro p. 7} It was found in the zawiya of Tamgrout in Morocco and later moved to the General Library in Rabat, no. 199: a unique copy of 336 pages in Maghribi script, copied by Ahmad ibn Muhammad al-Ash'ari in 477 AH. {cite:tarikh-khalifa-umari-1985 intro p. 3} {cite:tarikh-khalifa-umari-1985 intro p. 34} It was first printed in Iraq in 1386/1967, then in Damascus in 1397/1977. {cite:tarikh-khalifa-umari-1985 intro p. 4}
+## Versi
+Kitab ini disampaikan melalui riwayat Baqi ibn Mukhlid al-Qurtubi dari seorang Khalifah. {cite:tarikh-khalifa-umari-1985 intro p. 7} Buku ini ditemukan di Zawiya Tamkrout di Maroko, kemudian ditambahkan ke Perpustakaan Umum di Rabat dengan nomor 199. Ini adalah salinan unik dengan 336 halaman dalam aksara Maroko, disalin oleh Ahmad ibn Muhammad al-Ash'ari pada tahun 477 H. {cite:tarikh-khalifa-umari-1985 intro p. 3} {cite:tarikh-khalifa-umari-1985 intro p. 34} Edisi pertamanya diterbitkan di Irak pada tahun 1386 H / 1967 M, dan yang kedua di Damaskus pada 1397 H / 1977 M. {cite:tarikh-khalifa-umari-1985 intro p. 4}

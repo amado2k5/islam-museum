@@ -2,24 +2,18 @@
 id: object/mingana-lewis-palimpsest
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/mingana-lewis-leaves-from-three-ancient-qurans-1914 scan pp. 6, 7, 9, 10, 33, 34"
-  translator_of: content/ar/object/mingana-lewis-palimpsest.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/mingana-lewis-palimpsest.md}
 ---
-## Summary
-A palimpsest — vellum whose first text was erased and written over — bought by [[person/agnes-smith-lewis|Agnes Smith Lewis]] at Suez in 1895. Its upper script is Arabic homilies of Church Fathers, dated by Cowley of Oxford and Ellis of the British Museum to the very end of the ninth or the beginning of the tenth century. Beneath are eighty-four leaves of Syriac in two columns of Estrangelo, a leaf of the Greek Septuagint of Genesis, and leaves of the Syriac Old Testament palimpsested twice, so that some pages carry three crossing scripts. {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 6}
+## Ringkasan
+Sebuah manuskrip Tarsi (yaitu, perkamen yang teks pertamanya dihapus dan ditulis ulang) saya beli [[person/agnes-smith-lewis|Agnes Smith Lewis]] di Suez pada tahun 1895. Tulisannya adalah Arabic Sermons to the Church Fathers, yang direkam oleh Cowley dari Oxford dan Ellis dari British Museum pada akhir abad kesembilan atau awal abad kesepuluh. Di bawahnya terdapat delapan puluh empat halaman teks Siria dalam Strangle dalam dua kolom, lembar dari terjemahan Yunani Septuaginta dari Kejadian, dan halaman-halaman dari Siria Perjanjian Lama yang dilipat, dengan tiga tulisan silang di beberapa halaman. {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 6}
 
-## The Qur'anic leaves
-Among the Syriac quires are six Arabic ones: some forty-four leaves of Kufic lying crossways to the upper script, so that the lines running along the margins read more easily. The leaves measure about 20 × 12 cm, but those of "Qur'an A" were larger and were trimmed by the later scribe to match their neighbours; they form the last two quires (fols 147–161). The vellum of B and C is thinner and beginning to split, having been rubbed hard with pumice to erase the text. Because the scribe folded and turned the original pages, every Qur'an page carries two numbers. {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 7} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 9} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 10}
+## Dokumen Al-Qur'an
+Di antara buku catatan Suryani, terdapat enam buku catatan Arab: sekitar empat puluh empat halaman dalam aksara Kufik yang berpotongan dengan aksara atas, sehingga garis-garisnya tampak lebih jelas di pinggir. Halaman-halamannya sekitar 20×12 cm, tetapi halaman "Mushaf A" lebih besar dan dipotong oleh juru tulis berikutnya agar sesuai dengan tetangganya. Mereka membentuk dua buku catatan terakhir (folio 147–161); daun "B" dan "C" lebih tipis dan mulai retak, karena sebelumnya digoreskan dengan batu apung untuk menghapus teks. Karena juru tulis melipat dan memutar halaman asli, setiap halaman Al-Qur'an memiliki dua angka. {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 7} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 9} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 10}
 
-## Conservation
-After the 1902 publication Lewis gave it to the binders Eyre and Spottiswoode, who set the leaves within strong paper ones and mended torn leaves with fine transparent gauze — somewhat hindering decipherment but saving pages that would otherwise be lost. Some pages are now illegible; the editors marked missing text with dots and, where a word was certainly present but unreadable, supplied it in square brackets from the standard text. {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 10}
+## Simpan
+Setelah diterbitkan pada tahun 1902, Lewis menyerahkannya ke volume 'Eyre and Spotswood', yang kemudian menempatkan kertas tersebut ke dalam lembaran yang kokoh dan memperbaiki yang robek dengan kain kasa putih transparan, yang agak menghambat pembacaan, tetapi ia menyimpan kertas yang seharusnya hilang. Beberapa halaman menjadi tidak terbaca, sehingga penerbit menunjukkan titik-titik yang hilang dan menempatkannya dalam tanda kurung dari teks yang beredar di mana mereka mengonfirmasi keberadaan kata yang belum dibaca. {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 10}
 
-## Attribution
-[[person/alphonse-mingana|Mingana]] divided its Qur'anic writing into three kinds (A, B, C), likening the first to eighth-century hands; the editors thought the leaves possibly pre-Uthmanic — their view as set out in [[work/leaves-from-three-ancient-qurans|their book]], not the museum's judgement. {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 9} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 33} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 34}
+## Rasionnya
+Divisi [[person/alphonse-mingana|Mangana]] Aksara Al-Qur'an dibagi menjadi tiga jenis (A, B, C), yang pertama mendekati aksara abad kedelapan; para penerbit percaya bahwa halaman-halamannya mungkin mendahului Mushaf Ottoman — yang merupakan pandangan mereka yang disajikan dalam [[work/leaves-from-three-ancient-qurans|Buku mereka]], bukan keputusan museum. {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 9} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 33} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 34}

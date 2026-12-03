@@ -9,13 +9,15 @@ label:
 roles: [muhaddith, poet]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي الحسن الدريني، عالم ومحدث وشاعر عراقي القرن الثاني عشر، توفي سنة ١١٥٤م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu al-Hasan al-Durayni, the twelfth-century Iraqi scholar, muhaddith and poet, d. 1154; the biographical entry is not yet checked on the page."
+  ar: "علي بن محمد بن يحيى الدريني الأنباري، أبو الحسن، من أدباء الأعيان ببغداد ⁦(475-549هـ، 1082-1154م)⁩، زوج شهدة الكاتبة وخصيص المقتفي لأمر الله، بنى مدرسة للشافعية على دجلة ورباطاً للصوفية ووقف عليهما {cite:al-aalam vol. 4 p. 329}."
+  en: "Ali ibn Muhammad ibn Yahya al-Durayni al-Anbari, Abu al-Hasan, a notable man of letters of Baghdad (475-549 AH, 1082-1154 CE), husband of Shuhda the scribe and close to al-Muqtafi li-Amr Allah; he built a Shafi'i madrasa on the Tigris and a Sufi ribat beside it and endowed them {cite:al-aalam vol. 4 p. 329}."
   es: "Ficha de borrador para Abu al-Hasan al-Durayni, erudito, muhaddith y poeta iraquí del siglo XII, fallecido en 1154; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche de projet pour Abu al-Hasan al-Durayni, érudit, muhaddith et poète irakien du XIIe siècle, mort en 1154; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "بارہویں صدی کے عراقی عالم، محدث اور شاعر ابو الحسن الدرینی کے لیے ڈرافٹ کارڈ۔ 1154; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
   tr: "12. yüzyılda yaşamış Iraklı âlim, hadis rivayetçisi ve şair Ebu el-Hasan el-Darini'nin (1154 yılında vefat etmiştir) ön profili; biyografik sözlüklerde adı geçmektedir, ancak biyografisi bu sayfada henüz incelenmemiştir."
   id: "Profil pendahuluan Abu al-Hasan al-Darini, seorang cendekiawan, perawi hadits, dan penyair Irak abad ke-12, yang meninggal pada tahun 1154 M; ia disebutkan dalam kamus biografi, tetapi biografinya belum diulas di halaman ini."
+born: { edtf: "1082", hijri: "0475", calendar: julian, precision: year, status: historical, derived: false, note: "al-Zirikli, al-A'lam, vol. 4 p. 329: 475 AH = 1082 CE as printed in the entry.", sources: [source/al-aalam] }
+died: { edtf: "1154", hijri: "0549", calendar: julian, precision: year, status: historical, derived: false, note: "al-Zirikli, al-A'lam, vol. 4 p. 329: 549 AH = 1154 CE as printed in the entry.", sources: [source/al-aalam] }
 wings: [people]
 regions: [levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]

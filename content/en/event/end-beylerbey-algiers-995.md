@@ -2,13 +2,14 @@
 id: event/end-beylerbey-algiers-995
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/end-beylerbey-algiers-995.md}
 ---
-## Summary
-Ottoman Algiers shifts from the beylerbey system to the pasha system, 995/1587 {cite:dawlat-uthmaniyya-salabi p. 272-273}.
+## Ringkasan
+Kekuasaan Aljazair Ottoman bergeser dari Baylerbek ke Pasha pada tahun 995 H / 1587 M {cite:dawlat-uthmaniyya-salabi p. 272-273}.
 
-## The end and the reason
-With [[person/kilic-ali-pasha|Uluj Ali]]'s death ended the beylerbey system that had made Algiers' governors near-sovereigns; it was replaced by the pasha system as in Tunis and Tripoli — a salaried pasha sent from Istanbul for three years with no local base. Al-Salabi explains the change as the sultan's fear that strong beylerbeys, with the navy weakened, would drift toward independence {cite:dawlat-uthmaniyya-salabi p. 272-273}.
+## Akhir dan Alasan
+Setelah kematian [[person/kilic-ali-pasha|Dia sudah cerita tentang]] Sistem Baylerbek, yang menjadikan penguasa Aljazair raja dengan kekuatan dan pengaruh besar, telah berakhir, digantikan oleh sistem pasha seperti di Tunis dan Tripoli: seorang Pasha yang diangkat oleh Istanbul selama tiga tahun tanpa dukungan lokal — dan Al-Salabi menjelaskan perubahan ini karena ketakutan Sultan bahwa Baylerbek akan bergerak dengan kekuatan mereka dan kelemahan angkatan laut menuju kemerdekaan {cite:dawlat-uthmaniyya-salabi p. 272-273}.
 
-## Context
-After Lepanto (978/1571) Ottoman North Africa split from a single beylerbey at Algiers into three ordinary wilayas — Tripoli, Tunis and Algiers; and after 997/1588 the soldiers and seamen overshadowed the pashas' authority, though the khutba in the sultan's name, the annual money and acceptance of Istanbul's pasha remained the marks of Ottoman sovereignty {cite:dawlat-uthmaniyya-salabi p. 273}.
+## Konteks
+Setelah Lepanto (978 H / 1571 M), Afrika Utara dibagi dari Baylerbek dan satu di Aljazair menjadi tiga provinsi biasa: Tripoli, Tunis, dan Aljir; setelah 997 H / 1588 M, tentara dan angkatan laut merebut otoritas Pasha di sana, sementara khotbah tetap atas nama Sultan, mengumpulkan kekayaan, dan Pasha Istanbul menerima simbol kedaulatan Ottoman {cite:dawlat-uthmaniyya-salabi p. 273}.

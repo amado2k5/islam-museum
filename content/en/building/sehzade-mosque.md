@@ -2,17 +2,18 @@
 id: building/sehzade-mosque
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/sehzade-mosque.md}
 ---
 
-## Overview
-Şehzade Camii, the "Mosque of the Prince", is a great complex on Istanbul's Third Hill that Süleyman the Magnificent ordered in memory of his eldest son Mehmet, who died of smallpox in 1543 aged twenty-one; Sinan was commissioned and built it between 1544 and 1548 {cite:freely-ottoman-architecture-2011 p.222}.
+## Ringkasan
+Masjid Şahzade, yang disebut 'Masjid Pangeran,' adalah sebuah perguruan tinggi megah di bukit ketiga di Istanbul, yang dipesan oleh Suleiman yang Agung, untuk mengenang putra sulungnya Muhammad, yang meninggal karena cacar pada tahun 1543 pada usia dua puluh satu tahun; semua arsiteknya adalah Sultan Sinan, yang memulainya pada tahun 1544 M dan menyelesaikannya pada tahun 1548 M {cite:freely-ottoman-architecture-2011 p.222}.
 
-## The külliye
-An outer precinct wall encloses the mosque together with a medrese, an imaret, a primary school, a tabhane (hostel) and the türbe of Prince Mehmet, around which later tombs were built; Sinan himself called the mosque his "apprentice work", yet it was his first imperial mosque on a truly monumental scale {cite:freely-ottoman-architecture-2011 pp.222-223}.
+## Perguruan Tinggi
+Kompleks ini dikelilingi oleh tembok luar yang menampung masjid, sekolah, emirat, kantor, penginapan, dan makam Shahzada Muhammad, di sekitarnya makam-makam berikutnya dibangun; Sinan menamai masjid ini 'karya murid-muridnya,' dan ini adalah masjid kerajaan pertamanya dengan skala sebesar ini {cite:freely-ottoman-architecture-2011 pp.222-223}.
 
-## Architecture
-The mosque is preceded by a courtyard equal in area to the building itself, bordered by porticoes of five domed bays on each side, with an octagonal şadırvan at its centre that Evliya Çelebi says was a gift of Murat IV; the two minarets at the courtyard's inner corners carry geometrical relief sculpture and terra-cotta inlay {cite:freely-ottoman-architecture-2011 p.224}. Inside, Sinan expanded the prayer hall with four semidomes rather than two, so the dome rests on four great piers in a space without columns or galleries — an experiment he never repeated {cite:freely-ottoman-architecture-2011 p.225}.
+## Arsitektur
+Di depan masjid terdapat halaman yang ukurannya sama dengan masjid itu sendiri, dikelilingi oleh arcade dengan lima bagian berkubah di setiap sisi, dan di tengahnya terdapat shadderan oktagonal yang dikaitkan dengan Uliya Çelebi sebagai hadiah dari Murad IV; dua menara berdiri di sudut dalam halaman, dihiasi dengan tulisan geometris dan balok bata yang menonjol {cite:freely-ottoman-architecture-2011 p.224}. Di dalam, Sinan memperluas aula doa dengan empat setengah kubah, bukan dua, sehingga kubah itu membawa empat penyangga besar di ruang tanpa kolom atau sayap, sebuah ujian yang tidak ia ulangi setelahnya {cite:freely-ottoman-architecture-2011 p.225}.
 
-## The tombs
-Behind the mosque a walled graveyard garden holds türbes of such varied dates that their tilework surveys the two best ages of the Iznik kilns together with some Tekfursaray ware; the largest and grandest is the octagonal türbe of Şehzade Mehmet himself, built by Sinan {cite:freely-ottoman-architecture-2011 pp.225-226}.
+## Kuil
+Di belakang masjid terdapat taman berdinding untuk pemakaman, dan makamnya berubah tanggal hingga dekorasi keramiknya menjadi museum yang memamerkan tembikar Izznik terbaik dan beberapa tembikar Takfur Saray; yang terbesar dan paling mewah adalah makam segi delapan Pangeran Muhammad yang dibangun oleh Sinan {cite:freely-ottoman-architecture-2011 pp.225-226}.

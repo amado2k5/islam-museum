@@ -2,26 +2,27 @@
 id: work/awn-al-mabud
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/awn-al-mabud.md}
 ---
-## Summary
-*Awn al-Ma'bud* is a commentary on Abu Dawud's [[work/sunan-abi-dawud|Sunan]] by [[person/muhammad-ashraf-al-azimabadi|Muhammad Ashraf al-Azimabadi]]. He wrote it as a shorter companion to his larger commentary, *Ghayat al-maqsud*, to give students the meanings of hard passages, the sense of rare words and the grammar of difficult phrases, without long digression. {cite:awn-al-mabud-fayha-vol1-2013 p. 14}
+## Ringkasan
+"Awn al-Ma'bud" adalah komentar atas "Sunan Abi Dawood" ([[work/sunan-abi-dawud|Sunnah]]) disiapkan oleh [[person/muhammad-ashraf-al-azimabadi|Mohammad Ashraf Al-Azimabadi]]. Penulisnya bermaksud sebuah catatan pinggir yang akan mendekatkan komentar utama "Ghayat al-Maqsood" kepada murid, membatasinya pada penyelesaian makna yang sulit, mengungkap hal-hal aneh, memperjelas struktur ungkapan, dan menghindari panjang lebar. {cite:awn-al-mabud-fayha-vol1-2013 p. 14}
 
-## The book and its author
-The editor notes that scholars have disagreed about who wrote the commentary. Some name Abu al-Tayyib Shams al-Haq al-Azimabadi, author of *Ghayat al-maqsud*; the title page of the Indian printing names his younger brother Muhammad Ashraf. The editor quotes the author saying the shorter work was requested by his elder brother, who helped him at most points. This printing follows the name on the title page. {cite:awn-al-mabud-fayha-vol1-2013 p. 14} {cite:awn-al-mabud-fayha-vol1-2013 p. 15}
+## Buku dan penulisnya
+Editor menunjukkan bahwa atribusi komentar tersebut telah membingungkan di kalangan peneliti, bahkan beberapa menyarankan bahwa penulisnya adalah Abu al-Tayyib Shams al-Haq al-Azim Abadi, penulis 'Ghayat al-Maqsood,' dan nama adik laki-lakinya Muhammad Ashraf tercatat di sampul edisi India. Editor mengutip penulis yang sama yang meminta komentar singkat itu oleh kakak laki-lakinya, dan bahwa kakak laki-laki itu membantunya dalam sebagian besar kasus. Dengan demikian, atribusi kepada Muhammad Ashraf adalah yang menjadi dasar edisi ini. {cite:awn-al-mabud-fayha-vol1-2013 p. 14} {cite:awn-al-mabud-fayha-vol1-2013 p. 15}
 
-## The method
-The first volume opens with an introduction that quotes Abu Dawud on his own book: he says he chose it from about five hundred thousand reports and kept some four thousand eight hundred, including sound reports and reports close to sound, and that he marked the very weak ones. {cite:awn-al-mabud-fayha-vol1-2013 p. 5} The introduction says the Sunan collects only the traced-back reports on rulings and leaves out works on asceticism and the merits of deeds, and that its chapters begin with acts of worship. {cite:awn-al-mabud-fayha-vol1-2013 p. 6} {cite:awn-al-mabud-fayha-vol1-2013 p. 8}
+## Metodologi Penjelasan
+Bagian pertama dimulai dengan pengantar yang mengutip apa yang dikatakan Abu Dawood tentang bukunya: bahwa ia memilih Sunnah dari sekitar lima ratus ribu hadis dan mengumpulkan sekitar empat ribu delapan ratus hadits, menyebutkan yang otentik dan yang terdekat, serta menjelaskan yang lemah dan sangat lemah. {cite:awn-al-mabud-fayha-vol1-2013 p. 5} Pendahuluan menjelaskan bahwa "Sunan" mengumpulkan hadits tentang keputusan-keputusan tinggi tanpa kitab asketisme atau kebajikan perbuatan, dan bab-babnya dimulai dengan ibadah dan kemudian berkembang secara bertahap. {cite:awn-al-mabud-fayha-vol1-2013 p. 6} {cite:awn-al-mabud-fayha-vol1-2013 p. 8}
 
-The editor sets out Abu Dawud's conditions on narrators and continuity, and the grades he used. He reports criticisms that the book includes weak reports it does not mark, and the replies: Ibn al-Jawzi's charge of fabrication against three of them was contested, and al-Nawawi and Ibn Hajar held that silence in the Sunan does not mean approval. {cite:awn-al-mabud-fayha-vol1-2013 p. 7} {cite:awn-al-mabud-fayha-vol1-2013 p. 10} {cite:awn-al-mabud-fayha-vol1-2013 p. 11}
+Editor memaparkan kondisi Abu Dawood terkait narator, komunikasi, dan kategori hadits menurutnya, menyebutkan keberatan yang diajukan kepadanya karena hadits yang tidak ia bicarakan, serta tanggapan para ulama terhadapnya, termasuk pernyataan Al-Nawawi dan verifikasi Ibn Hajar bahwa diam tidak dianggap sebagai koreksi. {cite:awn-al-mabud-fayha-vol1-2013 p. 7} {cite:awn-al-mabud-fayha-vol1-2013 p. 10} {cite:awn-al-mabud-fayha-vol1-2013 p. 11}
 
-The introduction then names the transmitters who carried the book on from Abu Dawud and ranks their versions, placing al-Lu'lu'i's version first and the one used most widely today. {cite:awn-al-mabud-fayha-vol1-2013 p. 12} {cite:awn-al-mabud-fayha-vol1-2013 p. 13}
+Adapun narasi dalam buku ini, editor mencantumkan narator paling terkenal dari Abu Dawud, dan lebih memilih narasi Al-Lu'lu'i, yang dianggap sebagai salah satu yang terbaik dan paling banyak beredar. {cite:awn-al-mabud-fayha-vol1-2013 p. 12} {cite:awn-al-mabud-fayha-vol1-2013 p. 13}
 
-## Volume one: the Book of Purification
-Volume one opens the Book of Purification at scan page 29 and covers hadiths 1 to 339. It includes the chapters on relieving oneself and its etiquette, on urinating standing, on istibra' (clearing the last drops), on cleaning with water and with stones, and then on the siwak, the obligatory parts of ablution, and on what makes water impure. {cite:awn-al-mabud-fayha-vol1-2013 p. 29} {cite:awn-al-mabud-fayha-vol1-2013 p. 67} {cite:awn-al-mabud-fayha-vol1-2013 p. 82}
+## Bagian Satu: Kitab Pemurnian
+Bagian pertama dimulai dengan Kitab Pemurnian dari halaman 29 survei dan mencakup hadis dari 1 hingga 339. Bagian ini mencakup bab tentang wudhu dan buang air kecil, etiket buang air kecil, pembersihan, membersihkan diri dengan air dan batu, lalu miswak dan kewajiban wudhu serta apa yang memurnikan air. {cite:awn-al-mabud-fayha-vol1-2013 p. 29} {cite:awn-al-mabud-fayha-vol1-2013 p. 67} {cite:awn-al-mabud-fayha-vol1-2013 p. 82}
 
-## Volume eight: from sacrifice to funerals
-Volume eight covers hadiths 2810 to 3202. It begins with the Book of Sacrifices at scan page 5, then the Book of Slaughter, which takes up the ritual slaughter, the aqiqah and the slaughter of People of the Book. The Book of Hunting starts at page 35, the Book of Bequests at page 47 and the Book of Inheritance at page 70. {cite:awn-al-mabud-fayha-vol8-2009 p. 5} {cite:awn-al-mabud-fayha-vol8-2009 p. 35} {cite:awn-al-mabud-fayha-vol8-2009 p. 47} {cite:awn-al-mabud-fayha-vol8-2009 p. 70}
+## Bagian Delapan: Dari Pengorbanan ke Pemakaman
+Jilid kedelapan memuat hadis dari tahun 2810 hingga 3202, dimulai dengan Kitab Pengorbanan di halaman lima, kemudian Kitab Pengorbanan yang membahas zakat, aqiqah, dan pengorbanan Orang-orang dalam Kitab, kemudian Kitab Berburu mulai halaman 35, Kitab Wasiat di halaman 47, dan akhirnya Kitab Warisan di halaman 70. {cite:awn-al-mabud-fayha-vol8-2009 p. 5} {cite:awn-al-mabud-fayha-vol8-2009 p. 35} {cite:awn-al-mabud-fayha-vol8-2009 p. 47} {cite:awn-al-mabud-fayha-vol8-2009 p. 70}
 
-## A note on the source
-Headings and numbers here are as they appear on the scan; page numbers are scan pages. These are printings of the Dar al-Fayha edition. The Indian printing used in another source is a different edition. {cite:awn-al-mabud-fayha-vol1-2013 p. 4} {cite:awn-al-mabud-fayha-vol8-2009 p. 4}
+## Catatan tentang sumber
+Nomor dan judul di sini adalah seperti yang tercantum dalam survei, dan nomor halaman adalah nomor halaman dari survei. Kedua edisi ini berasal dari edisi Dar Al-Fayha'a, dan edisi India, yang didasarkan pada sumber lain di Al-Nahiq, adalah edisi yang berbeda. {cite:awn-al-mabud-fayha-vol1-2013 p. 4} {cite:awn-al-mabud-fayha-vol8-2009 p. 4}

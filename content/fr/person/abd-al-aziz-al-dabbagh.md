@@ -2,11 +2,11 @@
 id: person/abd-al-aziz-al-dabbagh
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/abd-al-aziz-al-dabbagh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-al-aziz-al-dabbagh.md}
 ---
 ## Vue d'ensemble
-Abdul Aziz bin Mas'ud, Abu Faris, tanneur, était un soufi parmi la noblesse hasani. Il est né et est décédé à Fès. Il est né en 1095 H, ce qui correspond à 1684 AD, et est mort en 1132 H, ce qui équivaut à 1720 AD {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 28}.
+Abd al-Aziz ibn Mas'ud, Abu Faris, dont l'entrée à al-A'lam porte la référence al-Dabbagh, était un soufi issu des sharifs hasanides, né et mort à Fès. Al-Zirikli indique sa naissance en 1095 H et sa mort en 1132 H, qu'il traduit comme 1684 et 1720 ap. J.-C. {cite:al-aalam vol. 4 p. 28}
 
-## Ce qu'Al-Zarkali a dit de lui-même
-Il était analphabète, ne lisait ni n'écrivait, et ses disciples exagéraient ses louanges et racontaient des histoires extraordinaires à son sujet. Ahmad ibn Mubarak al-Lamti écrivit le livre « Al-Ibriz min Kalam Sidi Abd al-Aziz », imprimé en deux volumes, couvrant ses caractéristiques et les dialogues entre eux {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 28}.
+## Ce que dit al-Zirikli de sa vie
+Il était illettré et ne savait ni lire ni écrire, et ses partisans le louaient avec extravagance et lui transmettaient des récits d'actes extraordinaires qui lui étaient attribués. Ahmad ibn Moubarak al-Lamti compila al-Ibriz min kalam Sayyidi Abd al-Aziz, imprimé en deux parties, sur ses qualités et les conversations qui s'entreliaient. {cite:al-aalam vol. 4 p. 28}

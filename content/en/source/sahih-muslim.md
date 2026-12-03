@@ -2,10 +2,12 @@
 id: source/sahih-muslim
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/sahih-muslim.md}
 ---
-## Overview
-Al-Musnad al-Sahih (Sahih Muslim) by Muslim, al-Maktaba al-Rashidiyya, Delhi, India. Sahih Muslim by Muslim ibn al-Hajjaj al-Qushayri al-Nisaburi (d. 261 AH), al-Maktaba al-Rashidiyya edition, Delhi, India, 1376 AH. Primary source, book, in Arabic.
+
+## Ikhtisar
+"Al-Musnad Sahih (Sahih Muslim)" — Muslim, Muslim, Perpustakaan Al-Rashidiyya, Delhi, India. Sumber primer — Buku — dalam bahasa Arab. Sahih Muslim oleh Muslim bin Al-Hajjaj Al-Qushayri Al-Nisaburi (wafat 261 H); Edisi Al-Maktaba Al-Rashidiyya, Delhi, India, 1376 H.
 
 ## Reliance on it
-This source is cited in 978 museum records.
+Sumber ini dikutip dalam 978 catatan museum.

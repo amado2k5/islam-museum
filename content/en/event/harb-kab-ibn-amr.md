@@ -2,15 +2,16 @@
 id: event/harb-kab-ibn-amr
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/harb-kab-ibn-amr.md}
 ---
 ## Overview
-A war between the Banu Jahjaba of the Aws and the Banu Mazin ibn al-Najjar of the Khazraj, according to Ibn al-Athir. {cite:kamil-ibn-al-athir p.488-489}
+Perang antara Banu Jahjaba dari Al-'Aws dan Banu Mazin ibn Al-Najjar dari Al-Khazraj, menurut Ibn Al-Athir. {cite:kamil-ibn-al-athir p.488-489}
 
-## The cause
-Ka'b ibn Amr al-Mazini had married a woman of the Banu Salim, and used to visit her. [[person/uhayha-ibn-al-julah|Uhayha ibn al-Julah]], lord of the Banu Jahjaba, sent a group who lay in wait for him and killed him. {cite:kamil-ibn-al-athir p.488-489}
+## Alasannya
+Ka'b ibn Amr al-Muzayni telah menikahi seorang wanita dari Banu Sulaym dan sering mengunjunginya. [[person/uhayha-ibn-al-julah|Lingkungan Bin Al-Joula]], sang penguasa Banu Jahjaba, mengirim sekelompok orang menunggunya dan membunuhnya. {cite:kamil-ibn-al-athir p.488-489}
 
-## The fighting
-Asim ibn Amr, the brother of the slain man, prepared with his people and told the Banu Jahjaba of the war. They met at al-Rahaba and fought fiercely; the Jahjaba were routed, and Uhayha fled with them. Asim caught up with Uhayha as he entered his fortress, shot him with an arrow, and killed a brother of his. {cite:kamil-ibn-al-athir p.488-489}
+## Pertempuran
+Asim ibn Amr, saudara dari yang terbunuh, bersiap bersama rakyatnya dan memberitahu Banu Jahjaba tentang perang tersebut. Mereka bertemu di Al-Rahba dan bertempur dengan ganas; Al-Jajaba dikalahkan, dan Ahihah melarikan diri bersama mereka. Asim berhasil menyusul Ahihah saat ia memasuki bentengnya, menembaknya dengan panah, dan membunuh salah satu saudaranya. {cite:kamil-ibn-al-athir p.488-489}
 
-The two sides were [[group/al-aws|the Aws]] and [[group/al-khazraj|the Khazraj]].
+Kedua pihak tersebut adalah [[group/al-aws|The Oz]] و [[group/al-khazraj|Al, Khazraj]].

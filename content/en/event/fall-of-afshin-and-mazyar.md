@@ -2,15 +2,16 @@
 id: event/fall-of-afshin-and-mazyar
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/fall-of-afshin-and-mazyar.md}
 ---
 ## Overview
-In 225 AH Mazyar ibn Qarin, lord of Tabaristan, was brought as a captive to Samarra, and al-Afshin died in prison, as al-Mas'udi relates. {cite:muruj-al-dhahab p. 450-451}
+Pada tahun 225 H, Mazar ibn Qarin, penguasa Tabaristan, dibawa sebagai tawanan ke Samarra, dan Afshin meninggal di penjara, seperti yang diceritakan oleh al-Mas'udi. {cite:muruj-al-dhahab p. 450-451}
 
-## The fate of Mazyar
-Al-Mas'udi says that al-Hasan ibn al-Husayn ibn Mus'ab skirmished with him and then he was carried off as a captive. Mazyar admitted that al-Afshin had sent him to rebel, on behalf of one of the Manichaean or Magian doctrines. He was beaten with a whip until he died, and crucified beside Babak. {cite:muruj-al-dhahab p. 450-451}
+## Nasib Mazyar
+Al-Mas'udi mengatakan bahwa Al-Hasan ibn al-Husayn ibn Mus'ab bertarung dengannya dan kemudian ditangkap sebagai tawanan. Al-Miziyar mengakui bahwa Al-Afshin mengirimnya untuk memberontak atas nama salah satu agama Manikhean atau Magi. Ia dicambuk hingga meninggal, lalu disalibkan di samping ayahmu. {cite:muruj-al-dhahab p. 450-451}
 
-## The fate of al-Afshin
-Al-Afshin died in prison, and was crucified at the gate of the common people. Idols were thrown on him, said to be the ones that had been carried to him, and fire was set to them, and it consumed everything. {cite:muruj-al-dhahab p. 450-451}
+## Nasib Afshin
+Al-Afshin meninggal di penjara dan disalibkan di gerbang umum. Patung-patung yang dikatakan telah dibawa kepadanya dilemparkan ke arahnya, lalu dibakar, dan semuanya dihabiskan. {cite:muruj-al-dhahab p. 450-451}
 
-This is al-Mas'udi's account. An additional source is needed.
+Ini adalah narasi Al-Mas'udi. Sumber tambahan diperlukan.

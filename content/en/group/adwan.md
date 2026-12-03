@@ -2,16 +2,17 @@
 id: group/adwan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/adwan.md}
 ---
 ## Overview
-Adwan was a tribe that, under the rule of [[group/khuzaa|Khuza'a]] over Mecca, had the right of departure (ifada) from Jam' to [[place/mina|Mina]] on the morning of the sacrifice. It was the second of three privileges that remained to the tribes of [[group/mudar-ibn-nizar|Mudar]] alongside the right of [[group/sufa|Sufa]] and the postponement of the sacred months by Banu Tamim ibn Adi. {cite:mubarakpuri-raheeq p.29} {cite:ibn-hisham-sira 1/119-122}
+Adwan adalah suku di bawah kekuasaan [[group/khuzaa|biopsi]] di atas Mekah, dan ia berhak untuk meninggalkan (sebagai keuntungan) dari hubungan seks untuk [[place/mina|Mina]] Pada pagi hari pengorbanan. Itu adalah hak istimewa kedua dari tiga yang tersisa bagi suku-suku. [[group/mudar-ibn-nizar|orbit]] Bersama sayap kanan [[group/sufa|sofa]] Dan penundaan bulan-bulan suci oleh Banu Tamim ibn Adi. {cite:mubarakpuri-raheeq p.29} {cite:ibn-hisham-sira 1/119-122}
 
-## In the time of Qusayy
-[[person/qusayy-ibn-kilab|Qusayy]] confirmed the Nasa'a, the family of Safwan, Adwan and Murra ibn Awf in the offices they held, because he regarded this as a religious matter in itself that should not be changed. {cite:mubarakpuri-raheeq p.30} {cite:ibn-hisham-sira 1/124-125} See [[concept/manasib-quraysh|the offices of Quraysh]].
+## Pada masa Al-Qusay
+[[person/qusayy-ibn-kilab|Al-Qusai]] Al-Nasaa, keluarga Safwan, dan Mara Ben Auf menegaskan posisi yang mereka pegang, menganggap ini sebagai masalah agama yang tidak boleh diubah. {cite:mubarakpuri-raheeq p.30} {cite:ibn-hisham-sira 1/124-125} lihat [[concept/manasib-quraysh|Kantor Quraish]].
 
-## Not covered here
-The lineage of Adwan (from Qays Aylan according to the genealogists) is not given by The Sealed Nectar at this point.
+## Apa yang tidak disebutkan di sini
+Garis keturunan Adwan (dari Qais Aylan menurut para ahli silsilah) tidak disebutkan dalam nektar tersegel pada tahap ini.
 
 ## For young visitors
-Adwan was a tribe that led the pilgrims in the morning from Muzdalifa to Mina in the pre-Islamic period.
+Adwan adalah suku yang dulu memimpin para peziarah di pagi hari dari Muzdalifah ke pelabuhan pada masa pra-Islam.

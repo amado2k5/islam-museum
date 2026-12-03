@@ -2,21 +2,15 @@
 id: work/al-hidaya-min-al-dalala-qalyubi
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/bibalex-azhar-astronomy-manuscripts-2006 scan pp. 36, 37"
-  translator_of: content/ar/work/al-hidaya-min-al-dalala-qalyubi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-hidaya-min-al-dalala-qalyubi.md}
 ---
-## Summary
-*Al-Hidaya min al-dalala fi ma'rifat al-waqt wal-qibla wa-ma yata'allaq bihima min ghayr ala*, also known as *Muqaddima fi ilm al-waqt wal-qibla* (al-Azhar Library no. 6/1942), is by Shihab al-Din Abu al-Abbas Ahmad ibn Ahmad ibn Salama al-Qalyubi (d. late Shawwal 1069/1658), whom the book describes as combining the religious and rational sciences, skilled in medicine, and in the habit of repeating explanations for his students. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 36}
+## Ringkasan
+"Panduan dari Kekeliruan dalam Mengetahui Waktu dan Qibla serta Apa yang Berkaitan dengan Itu Tanpa Alat," juga dikenal sebagai "Pengantar Ilmu Waktu dan Qibla" (Perpustakaan Al-Azhar No. 6/1942), oleh Shihab al-Din Abu al-Abbas Ahmad ibn Ahmad ibn Salama al-Qalyubi (wafat akhir Shawwal 1069 H/1658 M), yang digambarkan dalam buku ini sebagai master komprehensif ilmu Islam dan rasional, ahli dalam kedokteran, mengulang penjelasan masalah bagi para siswa. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 36}
 
-## Contents
-- It deals with determining times such as prayer times, the Hijri and Coptic years, and finding leap and common years, with linguistic and juristic definitions of time, month and year. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 36} {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 37}
-- In his introduction he says he included what is easy to learn and depends on no particular instrument, time or place. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 37}
-- He ends with the observation that he examined most mihrabs in the cemeteries of Egypt and found them misaligned, so that in his view they may not be relied on; the book says modern research has confirmed this for some mihrabs. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 37}
-- It has an introduction, twelve chapters and a conclusion, copied by Abu al-Su'ud al-Rifa'i al-Shafi'i in 1078 AH. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 37}
+## Isinya
+- Buku ini membahas identifikasi waktu seperti waktu shalat, tahun Hijriyah dan Koptik, serta pengambilan tahun lompat dan sederhana, bersama dengan terminologi linguistik dan yurisprudensial mengenai makna waktu, bulan, dan tahun. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 36} {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 37}
+- Ia mengatakan dalam pengantar bahwa ia membuatnya mudah dihafal, tidak bergantung pada mesin dan tidak terbatas pada waktu atau tempat. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 37}
+- Ia menyimpulkannya dengan mencatat bahwa ia telah mencari sebagian besar mihrab di makam Mesir dan menemukan mereka menyimpang, sehingga tidak diperbolehkan baginya untuk bergantung pada mereka. Buku tersebut menyatakan bahwa penelitian terbaru telah membuktikan hal ini pada beberapa mihrab. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 37}
+- Buku ini terdiri dari pengantar, dua belas bab, dan sebuah kesimpulan, dan disalin oleh Abu al-Saud al-Rifa'i al-Shafi'i pada tahun 1078 H. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 37}

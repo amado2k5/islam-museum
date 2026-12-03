@@ -2,10 +2,11 @@
 id: event/ayn-zarba-massacre-347
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ayn-zarba-massacre-347.md}
 ---
 ## Overview
-In 347 AH the Byzantines, with the Domestic (al-Dimastuq), camped at 'Ayn Zarba, according to Ibn al-Athir. {cite:kamil-ibn-al-athir p. 398-399}
+Pada tahun 347 H, bangsa Bizantium bersama dengan Demistoq (Damastoq), mendirikan kamp mereka di Ain Zarba, menurut Ibn al-Athir. {cite:kamil-ibn-al-athir p. 398-399}
 
 ## The account
-His troops climbed the mountain overlooking the town and took it. Its people asked for safe-conduct and opened the gates. He then ordered that whoever was found in the houses be killed, took those in the mosque out of the town, and demolished the wall. The Domestic stayed twenty-one days in Muslim territory and took fifty-four forts around 'Ayn Zarba. The account says that he ordered four hundred men from one of the forts killed after an incident involving an Armenian. {cite:kamil-ibn-al-athir p. 398-399}
+Pasukannya mendaki gunung yang menghadap kota dan merebutnya. Penduduknya meminta jalan aman dan membuka gerbang. Ia kemudian memerintahkan pembunuhan mereka yang ditemukan di rumah, mengusir mereka yang berada di masjid dari kota, dan merobohkan tembok. Al-Mahalli tetap berada di tanah Islam selama dua puluh satu hari dan merebut lima puluh empat benteng di sekitar Ain Zarba. Narasi mengatakan ia memerintahkan pembunuhan empat ratus orang dari salah satu benteng setelah insiden yang melibatkan Armenia. {cite:kamil-ibn-al-athir p. 398-399}

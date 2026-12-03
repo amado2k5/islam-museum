@@ -2,10 +2,12 @@
 id: source/musnad-ahmad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/musnad-ahmad.md}
 ---
-## Overview
-Musnad of Imam Ahmad ibn Muhammad ibn Hanbal al-Shaybani (d. 241 AH). The catalogue of this edition records the date as 164 AH, which is a mistaken reading in the copy; Imam Ahmad died in 241 AH. Primary source, book, in Arabic.
+
+## Ikhtisar
+"Al-Musnad" — Ibn Hanbal. Sumber utama — Buku — dalam bahasa Arab. Musnad Imam Ahmad ibn Muhammad ibn Hanbal al-Shaybani (wafat 241 H; kitab ini tercatat sebagai "164 H," yang merupakan kesalahan umum dalam naskah — wafat Imam Ahmad 241 H).
 
 ## Reliance on it
-This source is cited in 10 museum records.
+Sumber ini dikutip dalam 10 catatan museum.

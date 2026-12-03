@@ -2,10 +2,12 @@
 id: source/tanzil-quran
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/tanzil-quran.md}
 ---
-## Overview
-Tanzil Quran Text (Uthmani and Simple Clean), version 1.1, Tanzil Project. Reference data, webpage, in Arabic.
+
+## Ikhtisar
+"Tanzil Quran Text (Uthmani dan Simple Clean), versi 1.1," Tanzil Project. Data referensi — halaman web — dalam bahasa Arab.
 
 ## Reliance on it
-This source is cited in 6432 museum records. Link: https://tanzil.net/download/ (open access).
+Sumber ini dikutip dalam 6432 catatan museum. Tautan: https://tanzil.net/download/ (Akses terbuka).

@@ -2,10 +2,12 @@
 id: source/ibn-hisham-wustenfeld-1858
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/ibn-hisham-wustenfeld-1858.md}
 ---
-## Overview
-Al-Sira al-Nabawiyya by Ibn Hisham, edited by Ferdinand Wustenfeld, F. A. Brockhaus, Leipzig, 1858–1860 CE, in three volumes. The database uses the digital copy from the Halle library (MENAdoc), with the scanner's page numbers. Primary source, book, in Arabic.
+
+## Ikhtisar
+"Biografi Nabi" — Ibn Hisham, F. A. Brockhaus, Leipzig (ed. Ferdinand Wustenfeld). Sumber primer — buku — dalam bahasa Arab. Biografi Nabi Ibn Hisham, disunting oleh Furstenfeld, Leipzig 1858-1860, dalam tiga volume. Kode ini menggunakan versi digital dari Perpustakaan Halle (MENAdoc) untuk memindai penomoran halaman.
 
 ## Reliance on it
-This source is cited in 4 museum records. (Open access.)
+Sumber ini dikutip dalam 4 catatan museum. (Akses terbuka).

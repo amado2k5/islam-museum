@@ -160,6 +160,49 @@ MATCH (s:Entity) WHERE s.id IN $ids
 RETURN s{.id, .title, .author, .issued_year, .publisher, .url, .source_type, .language, .edition, .isbn, .doi, .kind, .reliability_note,
   label: coalesce(s['label_' + $lang], s.label_en, s.label_ar, s.title, s.slug)} AS source`;
 
+/**
+ * The shape of the whole graph, in three counts: the records of each class, the relations of each type from one
+ * class to another, and the dated records of each class in each Hijri century. Only relations between two records
+ * are counted; the positions on contested matters and the bookkeeping nodes are not records. No parameters.
+ */
+export const SHAPE_CLASSES = `
+MATCH (n:Entity)
+RETURN n.class AS class, count(n) AS records, sum(CASE WHEN n.stub = true THEN 1 ELSE 0 END) AS stubs
+ORDER BY records DESC, class`;
+export const SHAPE_RELATIONS = `
+MATCH (a:Entity)-[r]->(b:Entity)
+RETURN a.class AS from, toLower(type(r)) AS type, b.class AS to, count(r) AS relations
+ORDER BY relations DESC, from, type, to`;
+export const SHAPE_CENTURIES = `
+MATCH (n:Entity) WHERE n.century_ah IS NOT NULL AND coalesce(n.stub, false) = false
+RETURN n.century_ah AS century_ah, n.class AS class, count(n) AS records
+ORDER BY century_ah, class`;
+
+/**
+ * The records of the asked classes that have the most relations of the asked types to one another, and those
+ * relations: the graph seen whole, at a size a browser can draw. A record is ranked by the ties this picture can
+ * draw, not by everything on record about it (a book that quotes a thousand verses would otherwise crowd out the
+ * people it is about, and stand alone on the map). One pass over the relations of the asked types.
+ * Parameters: classes, types, limit, lang.
+ */
+export const BACKBONE = `
+MATCH (n:Entity)-[r]-(m:Entity)
+WHERE type(r) IN $types AND n.class IN $classes AND m.class IN $classes AND n <> m
+  AND coalesce(n.stub, false) = false AND coalesce(m.stub, false) = false
+WITH n, count(r) AS ties ORDER BY ties DESC, n.id LIMIT $limit
+WITH collect({n: n, ties: ties}) AS rows
+WITH rows, [x IN rows | x.n] AS ns
+CALL (ns) {
+  UNWIND ns AS a
+  MATCH (a)-[r]->(b:Entity)
+  WHERE type(r) IN $types AND b IN ns AND a <> b
+  RETURN collect({from: a.id, to: b.id, type: toLower(type(r)), verified: r.verified}) AS edges
+}
+RETURN [x IN rows | {id: x.n.id, class: x.n.class, kind: x.n.kind, degree: x.n.degree, century_ah: x.n.century_ah, lat: x.n.lat, lon: x.n.lon,
+  label_ar: x.n.label_ar, label_en: x.n.label_en, ties: x.ties,
+  label: coalesce(x.n['label_' + $lang], x.n.label_en, x.n.label_ar, x.n.slug),
+  label_lang: CASE WHEN x.n['label_' + $lang] IS NOT NULL THEN $lang WHEN x.n.label_en IS NOT NULL THEN 'en' WHEN x.n.label_ar IS NOT NULL THEN 'ar' ELSE null END}] AS nodes, edges`;
+
 /** What the database stands for and how full it is. The counts come from Neo4j's count store, not from a scan. */
 export const HEALTH = `
 MATCH (n) WITH count(n) AS nodes

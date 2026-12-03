@@ -1,15 +1,15 @@
 ---
 id: event/ramhurmuz-betrayal
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/ramhurmuz-betrayal.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ramhurmuz-betrayal.md}
 ---
 ## Overview
-Al-Baladhuri reports that Abu Musa concluded a truce with the inhabitants of [[place/ramhurmuz|Ramhurmuz]]. When the truce ended, he sent [[person/abu-maryam-al-hanafi|Abu Maryam al-Hanafi]] against them, and he made peace with them. Subsequently, they violated this agreement, and Abu Musa took the city by force toward the end of his life. {cite:futuh-buldan-maarif-1407}
+Al-Baldhouri menyebutkan bahwa Abu Musa telah membuat gencatan senjata dengan penduduk [[place/ramhurmuz|Ramhorms]]. Ketika gencatan senjata berakhir, ia mengirim [[person/abu-maryam-al-hanafi|Abu Maryam al-Hanafi]] melawan mereka, maka perdamaian pun terjalin dengan mereka. Kemudian, mereka melanggar perjanjian ini, dan Abu Musa merebut kota itu dengan paksa menjelang akhir hayatnya. {cite:futuh-buldan-maarif-1407}
 
-## This is what the source reports
-Peace had been concluded for eight hundred thousand dirhams, or nine hundred thousand. Subsequently, the inhabitants of Ramhurmuz broke the agreement, and the final conquest was achieved by force. {cite:futuh-buldan-maarif-1407}
+## Inilah yang disebutkan oleh sumber tersebut
+Perdamaian dicapai dengan harga delapan ratus ribu dirham, atau sembilan ratus ribu. Kemudian, penduduk Ramhormez melanggar kesepakatan, dan penaklukan terakhir dilakukan dengan paksa. {cite:futuh-buldan-maarif-1407}
 
-## Note
-This story comes from a single source and requires an additional source.
+## Catatan
+Cerita ini berasal dari satu sumber dan membutuhkan sumber tambahan.

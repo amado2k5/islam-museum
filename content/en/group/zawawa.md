@@ -2,14 +2,15 @@
 id: group/zawawa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/zawawa.md}
 ---
 ## Overview
-Zawawa are among the branches of Kutama, and Kutama is one of the greatest branches of the Berbers. Ibn Khaldun says that their homelands were the towering mountains and the rough country around Bejaia as far as Tadlis. {cite:tarikh-ibn-khaldun-ibar}
+Zawawa adalah cabang dari Katama, dan Kotama adalah salah satu cabang terbesar dari bangsa Berber. Ibn Khaldun mengatakan tanah asal mereka adalah pegunungan tinggi dan tanah terjal di sekitar Ja'iyat sampai akhirnya terdelusi. {cite:tarikh-ibn-khaldun-ibar}
 
-## Their history
-They have many branches. Ibn Khaldun describes them as people of fervour and fierce might in the strife of the Maghrib. {cite:tarikh-ibn-khaldun-ibar}
+## Sejarah mereka
+Mereka memiliki banyak cabang. Ibn Khaldun menggambarkan mereka sebagai orang-orang yang penuh semangat dan kuat yang terlibat dalam konflik Maroko. {cite:tarikh-ibn-khaldun-ibar}
 
-They contended with the kings of Banu Hammad at al-Qal'a, with the Zirids, and with Banu Abd al-Wad. Their affairs were settled in their mountains in the manner of mountain peoples until Ibn Khaldun's time. {cite:tarikh-ibn-khaldun-ibar}
+Mereka bersaing dengan raja-raja Banu Hammad di benteng, serta dengan Zurayyyin dan Banu Abd al-Wad. Urusan mereka dijalankan di pegunungan mereka dengan cara masyarakat pegunungan hingga era Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
 
-A second source is needed: the dates, and a second source other than Ibn Khaldun.
+Sumber kedua diperlukan: tanggal, dan sumber lain selain Ibn Khaldun.

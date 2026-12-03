@@ -2,13 +2,14 @@
 id: event/kairouan-disaster-748
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/kairouan-disaster-748.md}
 ---
 ## Overview
-Ibn Khaldun records the battle of Qayrawan in 748 AH, and counts it among the greatest events of the Marinid state. {cite:tarikh-ibn-khaldun-ibar p.1761}
+Ibn Khaldun mencatat Pertempuran Kairouan pada tahun 748 H, menganggapnya sebagai salah satu peristiwa terbesar di negara Marinid. {cite:tarikh-ibn-khaldun-ibar p.1761}
 
 ## The account
-The Arabs of Ifriqiya from the sons of Muhalhil, the Ka'ub and the Banu Sulaym rose against the armies of the sultan [[person/abu-al-hasan-al-marini|Abu al-Hasan al-Marini]], and set Ahmad ibn Hamza over them. The sultan advanced against them from Tunis at the time of the pilgrimage, met them at al-Thaniyya before Qayrawan, and defeated them. {cite:tarikh-ibn-khaldun-ibar p.1761}
+Ifriqiya Arab dari putra-putra Mahalhil, Al-Ka'oub, dan Bani Sulaym memberontak melawan pasukan Sultan. [[person/abu-al-hasan-al-marini|Abu al-Hasan al-Marini]], dan Ahmad ibn Hamza menempatkan mereka melawan mereka. Sultan maju melawan mereka dari Tunis saat Haji, bertemu mereka di Thenia sebelum Kairouan, dan mengalahkan mereka. {cite:tarikh-ibn-khaldun-ibar p.1761}
 
-## The reversal
-Then they broke their word again and surrounded him in Qayrawan. His battle line collapsed and his camp was plundered. He reached Sousse and boarded his fleets to Tunis. The Arabs besieged Tunis until the sultan withdrew to the Maghrib, when his son [[person/abu-inan-faris|Abu Inan]] rose up to seize the kingdom. {cite:tarikh-ibn-khaldun-ibar p.1762}
+## Kudeta
+Kemudian mereka kembali melanggar janji dan mengepung Kairouan. Barisan pertempurannya runtuh dan kampnya dijarah. Ia tiba di Souss dan menaiki armadanya ke Tunis. Orang Arab mengepung Tunis hingga Sultan mundur ke Maroko ketika putranya [[person/abu-inan-faris|Abu Anan]] Dia bangkit untuk merebut kerajaan. {cite:tarikh-ibn-khaldun-ibar p.1762}

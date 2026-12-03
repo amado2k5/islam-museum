@@ -3,14 +3,15 @@ class: person
 label: { ar: "الإربلي أبو المعالي", en: "al-Irbili, Abu al-Ma'ali", es: "al-Irbili, Abu al-Ma'ali", fr: "al-Irbili, Abu al-Ma'ali", ur: "العربیلی، ابو المعالی" }
 names:
   - { kind: full, lang: ar, value: "أبو المعالي بدر شمس الدين محمد بن علي بن أحمد الإربلي الموصلي" }
+  - { kind: alternate, lang: ar, value: "ابن الخطيب الإربلي" }
 gender: male
 roles: [scholar]
 traditions: [sunni]
 born: { edtf: "1287", hijri: "0686", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 died: { edtf: "1354", hijri: "0755", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 summary:
-  ar: "عالم من الموصل في القرن الثامن الهجري، من أهل العلم الشرعي والأدب."
-  en: "Scholar of Mosul in the eighth century AH, active in religious learning and letters."
+  ar: "بدر الدين محمد بن علي بن أحمد الإربلي ثم الموصلي الشافعي، أبو المعالي، المعروف بابن الخطيب ⁦(686 - بعد 729هـ)⁩، عالم بالموسيقى ومن أعيان النحاة الفقهاء؛ له «شرح الكافية الشافية» و«أرجوزة الأنغام» التي نظمها سنة 729هـ، وقدم مصر رسولاً من ملك الموصل {cite:al-aalam vol. 6 p. 284}."
+  en: "Badr al-Din Muhammad ibn Ali ibn Ahmad al-Irbili and later al-Mawsili, Abu al-Ma'ali, known as Ibn al-Khatib (686 to after 729 AH), a scholar of music and leading grammarian-jurist; he wrote Sharh al-Kafiya al-Shafiya and Urjuzat al-Anghan, composed in 729 AH, and came to Egypt as an envoy from the ruler of Mosul {cite:al-aalam vol. 6 p. 284}."
   es: "Erudito de Mosul en el siglo VIII de la Hégira, activo en el estudio de la religión y las letras."
   fr: "Érudit de Mossoul au VIIIe siècle de l'Hégire, actif dans les études religieuses et les lettres."
   ur: "آٹھویں صدی ہجری میں موصل کے اسکالر، مذہبی تعلیم اور خطوط میں سرگرم۔"
@@ -24,7 +25,7 @@ story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
   - { type: lived_in, target: place/mosul, confidence: low, note: "Associated with الموصل per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3

@@ -2,21 +2,22 @@
 id: work/fatwa-aliftaa-jo-a-canteen-manager-taking-supplier-bonuses
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-aliftaa-jo-a-canteen-manager-taking-supplier-bonuses.md}
 ---
 
-## Summary
+## Ringkasan
 
-A question about a school canteen manager taking supplier bonuses, in which [[group/general-iftaa-department-jordan|Jordan's General Iftaa Department]] answered that a school canteen is run as a partnership and profit-sharing arrangement (mudaraba) and its manager is an agent holding it in trust, so he may not take supplier bonuses or gifts for himself and must return anything he has taken to the canteen. {cite:aliftaa-jo fatwa 3688}
+Sebuah pertanyaan tentang eksploitasi kantin sekolah untuk keuntungan pribadi, di mana dia menjawab [[group/general-iftaa-department-jordan|Departemen Fatwa Jenderal Yordania]] Bahwa kantin sekolah didasarkan pada partisipasi dan spekulasi, dan pejabatnya adalah agen yang tangannya dapat dipercaya. Dia tidak diizinkan mengambil kenaikan gaji atau hadiah pedagang untuk dirinya sendiri, dan dia harus mengembalikan apa yang dibawa ke kafetaria. {cite:aliftaa-jo fatwa 3688}
 
 ## The question
 
-The questioner asked about exploiting a school canteen for personal gain. {cite:aliftaa-jo fatwa 3688}
+Penanya menanyakan tentang putusan eksploitasi kantin sekolah untuk keuntungan pribadi. {cite:aliftaa-jo fatwa 3688}
 
 ## The answer
 
-The Department answered that school canteens are, in legal terms, a partnership and profit-sharing (mudaraba) contract: the contributors pool the capital and then appoint someone to run the canteen and its affairs, with the profits set as known shares in the contract. {cite:aliftaa-jo fatwa 3688} It said the managing partner is like an agent whom the owners of the capital have chosen to trade on their behalf, so he holds the property in trust and must safeguard the interests of those who appointed him, citing a hadith narrated by [[person/al-bukhari|al-Bukhari]] whose meaning is that each of you is a shepherd responsible for his flock, and quoting al-Shihab [[person/shihab-al-din-al-ramli|al-Ramli]]'s gloss on [[work/asna-al-matalib|Asna al-Matalib]] (2/257) that a partner is like an agent and must act in the interest of the others. {cite:aliftaa-jo fatwa 3688} It said the canteen manager may not take suppliers' extra allowances (bonuses) or accept gifts for his own benefit; otherwise he betrays his trust and consumes what is unlawful, and his sin is greater if he raised prices for the pupils, citing [[passage/quran-4-29|Surat al-Nisa' 4:29]]. {cite:aliftaa-jo fatwa 3688} It concluded that whoever has taken any of this must return it to the canteen, and the manager must be trustworthy and act in good faith toward those he works for so that he is free of liability. {cite:aliftaa-jo fatwa 3688}
+Departemen menanggapi bahwa kafetaria sekolah didasarkan pada klasifikasi yurisprudensi berdasarkan kontrak kemitraan dan spekulasi; pemegang saham berbagi modal dan kemudian menunjuk seseorang untuk mengelola kafetaria, dan keuntungan diketahui berdasarkan saham biasa dalam kontrak. {cite:aliftaa-jo fatwa 3688} Dia mengatakan bahwa spekulan seperti agen yang dipilih oleh pemilik kekayaan untuk diperdagangkan; dia memegang tangan yang dapat dipercaya dan harus menjaga kepentingan mereka yang mempercayakannya. Dia mengutip sebuah hadits yang diceritakan oleh dia [[person/al-bukhari|Al-Bukhari]] Artinya setiap orang adalah gembala dan bertanggung jawab atas kawanan dombanya, dan saya mengutip Al-Shihab [[person/shihab-al-din-al-ramli|Sandy]] Dalam rombongannya pada [[work/asna-al-matalib|Tuntutan tertinggi]] (2/257) Mitra bertindak sebagai agen demi kepentingan pihak. {cite:aliftaa-jo fatwa 3688} Dia mengatakan bahwa manajer kafetaria tidak diperbolehkan mengambil bonus dari pedagang atau menerima hadiah untuk keuntungan pribadinya; jika tidak, dia adalah pengkhianat bagi trust dan konsumen barang terlarang, dan dosanya lebih besar jika harga naik bagi para mahasiswa. Dia mengutip [[passage/quran-4-29|Surah An-Nisa 4:29]]. {cite:aliftaa-jo fatwa 3688} Kesimpulan tersebut menyimpulkan bahwa siapa pun yang mengambil semua ini harus mengembalikannya ke kafetaria, dan spekulan harus dapat dipercaya serta memberi nasihat kepada mereka yang bekerja sampai tanggung jawab mereka terlucut. {cite:aliftaa-jo fatwa 3688}
 
 ## About this record
 
-Jordan's General Iftaa Department published this fatwa on aliftaa.jo as no. 3688, dated 27 February 2022. {cite:aliftaa-jo fatwa 3688} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.
+Departemen Fatwa Jenderal Yordania mempublikasikan fatwa ini di situs webnya aliftaa.jo nomor 3688 tertanggal 27 Februari 2022. {cite:aliftaa-jo fatwa 3688} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.

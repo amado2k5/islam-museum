@@ -2,13 +2,14 @@
 id: place/jabal-al-nur
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/jabal-al-nur.md}
 ---
 ## Overview
-Jabal al-Nur is a mountain about two miles from [[place/mecca|Mecca]], on which is the [[place/ghar-hira|Cave of Hira]], where the [[person/muhammad|Prophet]] used to spend the month of Ramadan in seclusion before his mission. The first revelation came down to him there ([[event/first-revelation|the beginning of the revelation]]). {cite:mubarakpuri-raheeq p.65} {cite:rahma-lil-alamin 1/47}.
+Gunung Noor adalah sebuah gunung sekitar dua mil dari [[place/mecca|Mekah]], dan di mana ia sedang [[place/ghar-hira|Gua Hira]], di mana [[person/muhammad|Sang Nabi]] Ia menghabiskan bulan Ramadan dalam isolasi sebelum misinya. Wahyu pertama sampai kepadanya di sana ([[event/first-revelation|Awal dari wahyu]]). {cite:mubarakpuri-raheeq p.65} {cite:rahma-lil-alamin 1/47}.
 
-## What is not covered here
-The book does not describe the mountain, its height or the reason for its name. What the books of places say, that its old name was Hira, needs a source that can be read and quoted.
+## Apa yang tidak disebutkan di sini
+Buku ini tidak menjelaskan gunung, ketinggiannya, atau alasan namanya. Apa yang dikatakan dalam buku-buku tempat—bahwa nama lamanya adalah Hera—membutuhkan sumber yang bisa dibaca dan dikutip.
 
 ## For young visitors
-Jabal al-Nur is a mountain near Mecca, with the Cave of Hira at its top, where the Prophet used to worship.
+Jabal al-Nur adalah sebuah gunung dekat Mekah, dan di puncaknya terdapat Gua Hirah, tempat Nabi (salam sejahtera ke atasnya) biasa beribadah.

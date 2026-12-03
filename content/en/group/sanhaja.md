@@ -2,12 +2,13 @@
 id: group/sanhaja
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/sanhaja.md}
 ---
 ## Overview
-Sanhaja is, according to Ibn Khaldun, one of the three greatest Berber peoples, with Lamta and Hawwara. It is among the [[group/berbers|Berbers]]. Its homeland is the desert and its mountains. {cite:tarikh-ibn-khaldun-ibar p.1645}
+Menurut Ibn Khaldun, Senhaja adalah salah satu dari tiga suku Berber terbesar, bersama dengan Lamta dan Hawara. Mereka termasuk di antara [[group/berbers|Berber]]. Tanah kelahirannya adalah gurun dan pegunungannya. {cite:tarikh-ibn-khaldun-ibar p.1645}
 
-## Their branches
-Among them are the veiled ones: the tribes of Lamtuna, Jaddala and Masufa, who were the people of the Almoravid state. Among them are the Banu Ziri and the Banu Hammad, kings of Ifriqiya and al-Qal'a. Ibn Khaldun says that their remnants in the desert were still in their first condition until his time. {cite:tarikh-ibn-khaldun-ibar p.1657}
+## Cabang-cabang mereka
+Di antara mereka terdapat suku Lamtuna, Jadala, dan Soufa, yang berasal dari negara Almoravid. Di antara mereka adalah Banu Ziri dan Banu Hammad, raja Ifriqiya dan Qala'a. Ibn Khaldun mengatakan bahwa sisa-sisa mereka di gurun tetap dalam keadaan asli hingga zamannya. {cite:tarikh-ibn-khaldun-ibar p.1657}
 
-See [[group/lamtuna|Lamtuna]] and [[group/masufa|Masufa]].
+lihat [[group/lamtuna|Lamtuna]] و [[group/masufa|Berpakaian]].

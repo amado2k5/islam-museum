@@ -2,18 +2,12 @@
 id: work/risalat-al-mizzi-fi-al-asturlab
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/bibalex-azhar-astronomy-manuscripts-2006 scan pp. 20, 21"
-  translator_of: content/ar/work/risalat-al-mizzi-fi-al-asturlab.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/risalat-al-mizzi-fi-al-asturlab.md}
 ---
-## Summary
-*Risalat al-Mizzi fi al-asturlab* (al-Azhar Library no. 476/65513) is one of the manuscripts on observational instruments, the field in which its author excelled. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 21}
+## Ringkasan
+*Risalat al-Mizzi fi al-Istirlab* (Perpustakaan Al-Azhar No. 476/65513) adalah salah satu manuskrip tentang alat observasi, bidang di mana penulisnya unggul. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 21}
 
-## Contents
-The Bibliotheca Alexandrina book says the treatise explains the names of the markings on the astrolabe, how to take altitudes, the two shadows, declination, distance and the latitudes of towns, the arcs of night and day, the hour-angle by night and day, maximum altitude, prayer times, the risings of the zodiacal signs, the azimuth for each altitude, the qibla azimuth and its deviation, the times of rising and setting of stars, and some surveying, such as finding the height of columns and mountains and the depth of wells. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 21}
+## Isi
+Bibliotheca Alexandrina menyatakan bahwa risalah tersebut menjelaskan nama-nama tanda-tanda astrolabe, cara menghitung ketinggian, bayangan, kemiringan, jarak dan lintang kota, busur siang dan malam, sudut jam siang dan malam, elevasi maksimum, waktu doa, tinggi menara, azimut untuk setiap ketinggian, lengkungan bar dan kemiringannya, waktu matahari terbit dan terbenam bintang, serta beberapa survei seperti penentuan tinggi kolom dan gunung serta kedalaman sumur. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 21}

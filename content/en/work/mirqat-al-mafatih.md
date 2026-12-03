@@ -2,19 +2,20 @@
 id: work/mirqat-al-mafatih
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/mirqat-al-mafatih.md}
 ---
-## Summary
-*Mirqat al-mafatih sharh Mishkat al-masabih* is Ali ibn Sultan Muhammad al-Qari's (d. 1014 AH) commentary on the *Mishkat al-masabih* of al-Khatib al-Tibrizi ([[person/ali-al-qari|his biography]]). For each hadith it gives the wording, explains the meaning, and reports the scholars' views. {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 5}
+## Ringkasan
+"Mirqat al-Mafatih Sharh Mishkat al-Masabih" oleh Ali bin Sultan Muhammad al-Qari (wafat 1014 H) ([[person/ali-al-qari|Terjemahannya]]). [eos]A commentary on 'Mishkat al-Masabih' by Al-Khatib al-Tabrizi, in which each hadith is mentioned and then its words, meanings, and statements of scholars are explained. {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 5}
 
-## Volume seven
-The Dar al-Kitab al-Islami volume seven opens with the book of manumission: the chapter on freeing a man or woman (scan page 7), the chapter on freeing a jointly owned slave and buying a relative (page 11), the chapter on oaths and vows (page 26), a chapter on vows (page 38), and the chapter on what is not liable in injuries (page 93). {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 7}, {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 11}, {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 26}, {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 38}, {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 93}
+## Bagian Tujuh
+Jilid ketujuh Dar al-Kitab al-Islami dimulai dengan Kitab Emansipasi, bab tentang pembebasan pria dan wanita, kemudian bab tentang pembebasan budak bersama (halaman 11), kemudian bab tentang iman dan sumpah (halaman 26), bab tentang sumpah (halaman 38), dan kemudian bab tentang kejahatan yang tidak menjamin (halaman 93). {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 7}، {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 11}، {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 26}، {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 38}، {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 93}
 
-## Volume eleven
-The Dar al-Kitab al-Islami volume eleven opens with the chapter on the beginning of creation and the prophets (page 6), the chapter on the virtues of the Master of the Messengers (page 47), and the chapter on revelation and the end of the prophetic route (page 54). {cite:mirqat-al-mafatih-dar-kitab-vol11 p. 6}, {cite:mirqat-al-mafatih-dar-kitab-vol11 p. 47}, {cite:mirqat-al-mafatih-dar-kitab-vol11 p. 54}
+## Bagian Sebelas
+Jilid kesebelas Dar al-Kitab al-Islami dimulai dengan bab tentang permulaan penciptaan dan penyebutan para nabi, damai ke atas mereka (halaman 6), kemudian bab tentang kebajikan Guru Para Rasul (halaman 47), dan akhirnya bab tentang wahyu dan pemotongan jalan kenabian (halaman 54). {cite:mirqat-al-mafatih-dar-kitab-vol11 p. 6}، {cite:mirqat-al-mafatih-dar-kitab-vol11 p. 47}، {cite:mirqat-al-mafatih-dar-kitab-vol11 p. 54}
 
-## The Jamal Itani edition
-In the edition by Shaykh Jamal Itani, the chapters read from the Qur'an onward. They include the chapter on the etiquette of recitation and the study of the Qur'an (page 71), the chapter on the variant readings and the collection of the Qur'an (page 89), and the chapter on the remembrance of God and drawing near to Him (page 137). The first chapter in the readable part is on the Prophet's ascent (page 31). {cite:mirqat-al-mafatih-jamal-itani-2019 p. 31}, {cite:mirqat-al-mafatih-jamal-itani-2019 p. 71}, {cite:mirqat-al-mafatih-jamal-itani-2019 p. 89}, {cite:mirqat-al-mafatih-jamal-itani-2019 p. 137}
+## Edisi Jamal Aitani
+Dalam edisi Sheikh Jamal Aitani, bab-bab yang dibacakan dimulai dengan kebajikan Al-Qur'an: bab tentang etiket pembacaan dan pelajaran Al-Qur'an (halaman 71), bab tentang perbedaan bacaan dan penyusunan Al-Qur'an (halaman 89), lalu bab tentang mengenang Allah Yang Maha Kuasa dan mendekat-Nya (halaman 137). Bab pertama edisi bacaan ini adalah Kenaikan Nabi (halaman 31). {cite:mirqat-al-mafatih-jamal-itani-2019 p. 31}، {cite:mirqat-al-mafatih-jamal-itani-2019 p. 71}، {cite:mirqat-al-mafatih-jamal-itani-2019 p. 89}، {cite:mirqat-al-mafatih-jamal-itani-2019 p. 137}
 
-## A note on the source
-The three volumes are separate printings. The volume number of the Itani edition is not read from its title page. Page numbers are scan pages. {cite:mirqat-al-mafatih-jamal-itani-2019 p. 5}
+## Catatan tentang sumber
+Ketiga volume tersebut adalah salinan dari edisi yang berbeda, dan nomor volume edisi Jamal Aitani tidak dibaca dari halaman judul. Dan nomor halaman adalah halaman survei. {cite:mirqat-al-mafatih-jamal-itani-2019 p. 5}

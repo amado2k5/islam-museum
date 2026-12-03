@@ -2,19 +2,21 @@
 id: event/change-of-qibla
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/change-of-qibla.md}
 ---
-## Summary
-In Sha'ban 2 AH (February 624 CE), sixteen or seventeen months after the Hijra to [[place/medina|Medina]], the divine command came down to change the qibla of prayer from Bayt al-Maqdis (Jerusalem) to the Ka'ba in [[place/mecca|Mecca]] {cite:mubarakpuri-raheeq p.203}.
+## Ringkasan
+pada bulan Sha'ban tahun 2 H (Februari 624 M) — enam belas atau tujuh belas bulan setelah Hijrah hingga [[place/medina|Madinah]] — Perintah ilahi diwahyukan untuk mengubah Qibla dalam doa dari Yerusalem menjadi Ka'bah yang Dihormati pada [[place/mecca|Mekah]]. {cite:mubarakpuri-raheeq p.203}
 
-## The Prophet's expectation and the revelation
-The Prophet loved to be turned toward the qibla of Abraham. He kept turning his face toward the horizon of the sky, awaiting revelation, until the verse on the change of the qibla came down: [[passage/quran-2-144|البقرة 144]] {cite:mubarakpuri-raheeq p.203} {cite:sahih-al-bukhari 1/65}.
+## Antisipasi Nabi dan Turunnya Wahyu
+Nabi suka menghadapi kibla Ibrahim, dan ia akan menoleh ke cakrawala langit menantikan wahyu, hingga ayat perubahan qibla, yaitu [[passage/quran-2-144|Al-Baqarah 144]]. {cite:mubarakpuri-raheeq p.203} {cite:sahih-al-bukhari 1/65}
 
-## Religious and social effect
-The change of the qibla was a decisive test. It distinguished sincere believers from the hesitant, and it exposed the hypocrites among those who doubted. It declared the independence of the Islamic community and its doctrinal and spiritual distinctiveness, and it announced a new phase in which the Muslims looked forward to cleansing the Sacred Mosque of idols {cite:mubarakpuri-raheeq p.203}.
+## Dampak Agama dan Sosial
+Perubahan Qibla merupakan ujian yang menentukan; ia membedakan orang beriman yang tulus dari mereka yang ragu-ragu, mengungkapkan munafik di antara yang meragukan, menyatakan kemerdekaan bangsa Islam serta perbedaan ideologis dan spiritualnya, serta menandai awal fase baru di mana umat Muslim bercita-cita memurnikan Masjid Suci dari berhala. {cite:mubarakpuri-raheeq p.203}
 
-## In The Sealed Nectar (pp.202-203)
-In Sha'ban of the second year, the qibla was changed from Bayt al-Maqdis to the Sacred Mosque. This exposed the weak Muslims and the Jewish hypocrites who had entered their ranks to stir up confusion, and the ranks of the Muslims were cleansed of people of treachery and betrayal {cite:mubarakpuri-raheeq p.203}.
 
-## Sha'rawi on the change of qibla
-Sha'rawi holds that the change was a ruling fixed in God's knowledge for a set term, not a response to circumstances, and that the Ka'ba became the qibla because God chose it as His house, not because the place has sanctity in itself. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.509}{cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.510} He treats the change as an example of abrogation by an equal ruling, since the effort of facing either direction is the same, and the test lies in the command coming from God. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.513} He also says the night journey to Jerusalem was to establish its sanctity in Islam, which is why prayer was first faced there. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.511}
+## Dalam Nektar Tersegel (hlm. 202–203)
+Pada Sha'ban tahun kedua, Qibla diubah dari Yerusalem menjadi Masjid Suci, memperlihatkan orang Yahudi yang lemah dan munafik yang bergabung dengan mereka untuk menimbulkan kekacauan, dan barisan Muslim dibersihkan dari orang-orang pengkhianatan dan pengkhianatan {cite:mubarakpuri-raheeq p.203}.
+
+## Pernyataan Al-Shaarawi tentang perubahan Qibla
+Al-Shaarawi percaya bahwa perubahan kibla adalah aturan yang telah ditentukan dengan pengetahuan Tuhan untuk periode yang diketahui, bukan sebagai respons terhadap suatu keadaan, dan bahwa Ka'bah menjadi kibla karena Allah memilihnya sebagai rumah-Nya, bukan karena esensinya suci. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.509}{cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.510} Konversi adalah contoh penyalinan dengan analogi, di mana usaha berada di satu arah, dan ujiannya adalah bahwa perintah itu berasal dari Tuhan. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.513} Disebutkan bahwa Isra ke Yerusalem bertujuan untuk menegakkan kesuciannya dalam Islam, sehingga doa kepada Israel menjadi yang pertama. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.511}

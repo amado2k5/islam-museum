@@ -2,12 +2,14 @@
 id: person/hamza-al-nashiri
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hamza-al-nashiri.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+provenance: { generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-48, source: "al-Zirikli, al-A'lam, vol. 2 p. 278" }
 ---
-## Ringkasan
-Hamza ibn Abdullah ibn Muhammad al-Nashiri, Abu al-Abbas al-Yamani al-Shafi'i, Taqi al-Din: Ahli botani, sejarah, dan sastra. Ia lahir di telapak tangan Wadi Zubid, tumbuh besar, dan meninggal di Zabid pada tahun 926 H (1520 M), dan sering bepergian ke Mekah. {cite:al-aalam v.2 p.277}
+## Overview
+Hamza ibn Abd Allah ibn Muhammad al-Nashiri, Abu al-Abbas al-Yamani al-Shafi'i, Taqi al-Din, was learned in botany, history and letters. He was born in 833 AH (1430 CE) at Nakhl in the Zabid valley, grew up at Zabid and died there in 926 AH (1520 CE). {cite:al-aalam vol. 2 p. 278}
 
-Ia bertemu dengannya di Mekah pada tahun 886 H, dan berkata: Ia menulis kepada saya beberapa komponisnya dan memberikan ringkasan singkat tentang biografi penduduk kotanya, dan bukunya tidak pernah berhenti bersama saya. Ia menggambarkan Stiles sebagai sosok yang baik, ceria, dan sangat cocok. {cite:al-aalam v.2 p.277}
+## Travels and contacts
+He went often to Mecca, where al-Sakhawi met him in 886 AH. Al-Zirikli quotes al-Sakhawi as saying that Hamza wrote out some of his verse for him, passed on a short note on the biographies of the people of his home town, and that his letters never stopped reaching him. Al-Sakhawi called him gentle, cheerful and fond of marriage. {cite:al-aalam vol. 2 p. 278}
 
-Di antara bukunya adalah 'Memanfaatkan Peluang dalam Berburu dan Berburu,' 'Al-Bustan al-Zahir fi Tabaqat Ulama Al-Nashir,' 'Kisah Idhras dalam Puisi Terpilih dan Tersalah,' 'Alfiyyah fi Gharib al-Qur'an,' 'Majmu' Hamza' dari Fatwa Ulama Yaman, dan 'Taman Riyadh' tentang tumbuhan. {cite:al-aalam v.2 p.277}
+## Works
+His books include Intihaz al-Furas fi al-Sayd wa-al-Qanas, on hunting, which survives in manuscript and is mentioned by Ahmad Ubayd; al-Bustan al-Zahir fi Tabaqat Ulama Al Nashir; Salifat al-Udhar fi al-Shi'r al-Madhmum wa-al-Mukhtar; an alfiyya on gharib al-Qur'an; and Majmu Hamza, a collection of fatwas of the scholars of Yemen. He also wrote a book on plants, which he called Hada'iq al-Riyad. {cite:al-aalam vol. 2 p. 278}

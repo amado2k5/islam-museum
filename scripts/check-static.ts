@@ -2,6 +2,10 @@
 // Scans the built site (dist/) and fails if any page or script of ours makes a runtime call to a non-static or cross-origin endpoint.
 // Allowed: fetch of same-origin static files (.json, .js, .wasm, .txt, .xml, Pagefind chunks). Not allowed: absolute http(s) URLs in fetch/XHR,
 // WebSocket, EventSource, sendBeacon, or same-origin paths that are not static files. The vendored Pagefind bundle (dist/pagefind) is exempt: it only reads its own index files.
+// One page is the exception, by ADR 0003 (founder, 3 December 2026): the workbench at /<lang>/graph/workbench/ calls the
+// museum's own graph service, /v1/graph/ on the API host. Its script is a plain file (site/public/shell/workbench.js),
+// which this scan does not read; scripts/workbench.test.ts holds it to that one address, with no credentials, no
+// cookie and nothing stored. Any other page that reaches for a non-static endpoint still fails here.
 // Run: npm run check:static  (after npm run build)
 import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";

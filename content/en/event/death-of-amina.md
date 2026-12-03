@@ -2,21 +2,22 @@
 id: event/death-of-amina
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-of-amina.md}
 ---
 
-## Summary
-[[person/amina-bint-wahb|Amina bint Wahb]] set out from Mecca for Yathrib to visit her husband's grave. With her were her son [[person/muhammad|Muhammad]], then six years old, her servant [[person/umm-ayman|Umm Ayman]], and her guardian [[person/abd-al-muttalib|Abd al-Muttalib]]. She stayed a month and then turned back. Sickness struck her early on the way, and she died at [[place/al-abwa|al-Abwa]] between Mecca and Medina {cite:mubarakpuri-raheeq p.57} {cite:ibn-hisham-sira 1/168} {cite:talqih-fuhum-ahl-al-athr p.7}.
+## Ringkasan
+Aku keluar [[person/amina-bint-wahb|Amina bint Wahb]] Dari Mekah ke Yathrib, dia mengunjungi makam suaminya, ditemani oleh putranya [[person/muhammad|Muhammad]] Ia berusia enam tahun dan menjadi pelayannya [[person/umm-ayman|Um Ayman]] dan nilai-nilainya [[person/abd-al-muttalib|Abdul Muttalib]], dia tinggal selama sebulan lalu menutup operasi, dan penyakit datang di awal perjalanan dan dia meninggal pada [[place/al-abwa|Orang tua]] Antara Mekah dan Madinah {cite:mubarakpuri-raheeq p.57} {cite:ibn-hisham-sira 1/168} {cite:talqih-fuhum-ahl-al-athr p.7}.
 
-## The journey
-Out of loyalty to the memory of her late husband, Amina decided to visit his grave in Yathrib, and she left Mecca on a journey that the author estimates at five hundred kilometres {cite:mubarakpuri-raheeq p.57} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/63}. With her were her orphaned son Muhammad, her servant Umm Ayman, and her guardian Abd al-Muttalib. She stayed in Yathrib a month {cite:mubarakpuri-raheeq p.57} {cite:ibn-hisham-sira 1/168} {cite:fiqh-al-sira-al-ghazali p.50}.
+## Perjalanan
+Amina ingin mengunjungi makamnya di Yathrib karena kesetiaan pada kenangan mendiang suaminya, sehingga ia meninggalkan Mekah dan memulai perjalanan yang diperkirakan oleh penulis sejauh lima ratus kilometer {cite:mubarakpuri-raheeq p.57} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/63}. Ia ditemani oleh putranya yang yatim piatu, Muhammad, pelayannya um Ayman, dan walinya Abdul Muttalib, sehingga ia tinggal di Yathrib selama sebulan {cite:mubarakpuri-raheeq p.57} {cite:ibn-hisham-sira 1/168} {cite:fiqh-al-sira-al-ghazali p.50}.
 
 ## Death
-On her return journey, the illness pursued her and grew severe early on the way, and she died at al-Abwa between Mecca and Medina {cite:mubarakpuri-raheeq p.57} {cite:ibn-hisham-sira 1/168} {cite:talqih-fuhum-ahl-al-athr p.7}. Abd al-Muttalib took the boy back to Mecca. The boy had suffered a fresh loss that reopened old wounds, and his grandfather showed him a tenderness he had shown to none of his other children ([[event/death-of-abd-al-muttalib|death of Abd al-Muttalib]]) {cite:mubarakpuri-raheeq p.57}.
+Saat ia kembali, penyakit mengikutinya dan terus berlanjut di awal perjalanan, sehingga ia meninggal di samping orang tuanya antara Mekah dan Madinah {cite:mubarakpuri-raheeq p.57} {cite:ibn-hisham-sira 1/168} {cite:talqih-fuhum-ahl-al-athr p.7}. Abdul Muttalib membawanya kembali ke Mekah, dan anak itu mengalami luka baru yang menyembuhkan luka lama. Kakeknya memberikan kelembutan yang tidak pernah ia rasakan untuk anak-anaknya ([[event/death-of-abd-al-muttalib|Kematian Abdul Muttalib]]) {cite:mubarakpuri-raheeq p.57}.
 
-## Notes for researchers
-- The book does not give the year of her death. The event card derives it from the boy being six in the Year of the Elephant.
-- The distance of five hundred kilometres is the author's own estimate.
+## Catatan untuk Peneliti
+- Buku ini tidak menyebutkan tahun kematian; kartu acara ini berasal dari fakta bahwa anak laki-laki itu berusia enam tahun pada Tahun Gajah.
+- Jaraknya adalah lima ratus kilometer, menurut perkiraan penulis sendiri.
 
-## For young visitors
-When the Prophet was six years old, his mother Amina took him to Yathrib to visit his father's grave. On the way back she fell ill and died in a place called al-Abwa. His grandfather Abd al-Muttalib then took him back to Mecca.
+## Untuk pengunjung muda
+Ketika Nabi berusia enam tahun, ibunya Amina ikut pergi ke Yathrib untuk mengunjungi makam ayahnya. Dalam perjalanan pulang, ibunya jatuh sakit dan meninggal di tempat bernama Al-Abwa, sehingga kakeknya Abdul Muttalib membawanya kembali ke Mekah.

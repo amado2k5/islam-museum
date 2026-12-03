@@ -1,12 +1,12 @@
 ---
 id: place/bergen-op-zoom
 lang: en
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/place/bergen-op-zoom.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/bergen-op-zoom.md}
 ---
-## Summary
-Bergen op Zoom is a city in the northern Brabant region of the Netherlands. {cite:idai-gazetteer 2085508}
+## Ringkasan
+Bergen op Zumme adalah sebuah kota yang terletak di bagian utara wilayah Brabant di Belanda. {cite:idai-gazetteer 2085508}
 
 ## In the iDAI.gazetteer
-The iDAI.gazetteer index from the German Archaeological Institute lists this location with 2085508 number under its chosen name, "Bergen op Zoom," which classifies it as the actual place, with its origin from the administrative hierarchy "Noord-Brabant." Among its listed names are "Bergen op Zoom" in Dutch, English, French, and German, as well as "Берген-оп-Зом" in Russian. The site associates it with the 2759145 number in GeoNames. {cite:idai-gazetteer 2085508}
+Indeks iDAI.gazetteer yang diterbitkan oleh Institut Arkeologi Jerman mencantumkan situs ini dengan nomor 2085508 di bawah nama pilihannya, "Bergen op Zoom," yang mengklasifikasikannya sebagai tempat fisik, berasal dari hierarki administratif "Nord-Brabant." Di antara nama-nama yang tercantum adalah "Bergen op Zoom" dalam bahasa Belanda, Inggris, Prancis, dan Jerman, selain "Bergen op-Zoom" dalam bahasa Rusia. Situs ini menghubungkannya dengan nomor 2759145 dalam GeoNames. {cite:idai-gazetteer 2085508}

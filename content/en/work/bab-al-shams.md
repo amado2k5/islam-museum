@@ -2,10 +2,11 @@
 id: work/bab-al-shams
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/bab-al-shams.md}
 ---
-## Overview
-The novel by Elias Khoury (1998): the story of Yunis, a Palestinian fighter, and his wife Nahila in the cave of 'Bab al-Shams' between two mountains, narrating the Nakba through the language of love and memory. {cite:wikidata}
+## Ringkasan
+Novel Elias Khoury (1998); biografi Younes, pejuang Palestina, dan istrinya Nahila di gua 'Bab al-Shams' antara dua gunung, menceritakan Nakba dalam bahasa cinta dan kenangan. {cite:wikidata}
 
-## Legacy
-One of the greatest Arabic novels about Palestine; it became a film in 2004, and its title became the name of a village of resistance founded by Palestinians in 2013. {cite:wikidata}
+## Dampak
+Salah satu novel Arab terbesar tentang Palestina; novel ini menjadi film pada tahun 2004 dan menjadi nama sebuah desa yang didirikan oleh orang Palestina pada tahun 2013. {cite:wikidata}

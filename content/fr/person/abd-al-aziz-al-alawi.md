@@ -2,16 +2,13 @@
 id: person/abd-al-aziz-al-alawi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-al-aziz-al-alawi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-al-aziz-al-alawi.md}
 ---
-
 ## Vue d'ensemble
-Abd al-Aziz ibn al-Hasan ibn Muhammad al-Hasani al-Alawi, Abu Faris, fut sultan du Maroc et fils de son sultan, et frère du sultan légitime, Moulay Youssef ibn al-Hasan. Al-Zirikli donne sa naissance en 1298 H, 1881 ap. J.-C., et sa mort en 1363 H, imprimée 1944 ap. J.-C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 16}.
+Abd al-Aziz ibn al-Hasan ibn Muhammad al-Hasani al-Alawi, Abu Faris, était le sultan du Maroc et le fils de son sultan, et frère du sultan légitime, Mawlay Yusuf ibn al-Hasan. Al-Zirikli indique sa naissance en 1298 H et sa mort en 1363 H, qu'il traduit comme 1881 et 1944 apr. J.-C.. {cite:al-aalam vol. 4 p. 16}
 
-## Ses réalisations
-Il fut investi après la mort de son père en 1311 H et créa une maison des antiquités à Fès ; il fut le premier à introduire l'éclairage électrique dans la ville {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 16}. Il renonça au trône en 1326 H ; les Français l'exilèrent en 1333 H à Pau, où il resta un temps, puis sa liberté lui fut rendue et il vécut à Tanger, où il mourut {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 16}.
+## Règne et exil
+Il reçut le serment d'allégeance après la mort de son père en 1311 H ; une note de bas de page d'al-Zirikli ajoute que le manuel de Zambaur situe son accession au tron le quatrième jour de Dhu al-Hijja 1312 H, si bien que les deux sources diffèrent d'un an et que le texte ne fait pas de choix entre elles. {cite:al-aalam vol. 4 p. 16} Il installa une maison d'antiquités à Fès, et fut le premier à apporter de la lumière électrique dans la ville. {cite:al-aalam vol. 4 p. 16}
+
+Il abandonna le trône en 1326 H. Les Français l'exilièrent en 1333 H à Pau, où il séjourna un temps ; sa liberté fut ensuite rétablie et il s'installa à Tanger, où il mourut. {cite:al-aalam vol. 4 p. 16}

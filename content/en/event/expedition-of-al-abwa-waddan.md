@@ -2,16 +2,18 @@
 id: event/expedition-of-al-abwa-waddan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/expedition-of-al-abwa-waddan.md}
 ---
-## Summary
-The expedition of al-Abwa (also called Waddan) was the first expedition that the Prophet joined in person. It took place in Safar 2 AH (August 623 CE) with seventy men of the [[group/muhajirun|Muhajirun]], and he left [[person/sad-ibn-ubada|Sa'd ibn Ubada]] in charge of [[place/medina|Medina]] {cite:mubarakpuri-raheeq p.198}.
+## Ringkasan
+Pertempuran Para Leluhur (juga disebut Wuddan) adalah pertempuran pertama di mana Nabi sendiri keluar pada bulan Safar tahun 2 H (Agustus 623 M) dengan tujuh puluh orang dari [[group/muhajirun|Imigran]], dan menunjuk Ali sebagai penerusnya [[place/medina|Madinah]] [[person/sad-ibn-ubada|Saad bin Obada]]. {cite:mubarakpuri-raheeq p.198}
 
-## The march and the banner
-The banner of the expedition was white, carried by [[person/hamza|Hamza ibn Abd al-Muttalib]]. The Prophet set out to intercept a Quraysh caravan, reaching the place of Waddan and [[place/al-abwa|al-Abwa]], but he met no hostile force and no fighting {cite:mubarakpuri-raheeq p.198} {cite:zad-al-maad 2/84}.
+## Peserta pawai dan jenderal
+Brigade tempur itu berwarna putih yang membawanya [[person/hamza|Hamza ibn Abd al-Muttalib]], maka Nabi pergi untuk mencegat kafilah Quraisy sampai ia tiba di tempat bernama Wadan dan sebuah tempat [[place/al-abwa|Orang tua]], ia tidak mengalami konspirasi atau perang apapun. {cite:mubarakpuri-raheeq p.198} {cite:zad-al-maad 2/84}
 
-## The treaty with Banu Damra
-On this expedition the Prophet concluded a treaty of alliance and truce with [[person/amr-ibn-makhshi-al-damri|Amr ibn Makhshi al-Damri]], chief of [[group/banu-damra|Banu Damra]]. It guaranteed that the Prophet would not raid Banu Damra and they would not raid him, that they would not help anyone against him, and that he would not help anyone against their enemy. The Prophet's absence lasted fifteen nights, and then he returned to Medina {cite:mubarakpuri-raheeq p.198} {cite:ibn-hisham-sira 1/591}.
+## Perjanjian Banu Damra
+Nabi membuat perjanjian kesetiaan dan kesetiaan dalam pertempuran ini dengan [[person/amr-ibn-makhshi-al-damri|Amr bin Makhshi Al-Damri]], Sayed [[group/banu-damra|Bani Damra]], menjamin bahwa Nabi tidak akan menyerang Banu Damrah atau menyerangnya, dan tidak ada yang akan dibantu melawannya atau didukung melawan musuh mereka. Ketidakhadiran Nabi berlangsung lima belas malam sebelum dia dikurung di Madinah. {cite:mubarakpuri-raheeq p.198} {cite:ibn-hisham-sira 1/591}
 
-## In The Sealed Nectar (pp.197-200)
-In Safar of the second year, the Prophet went out himself with seventy men of the Muhajirun to intercept a Quraysh caravan. He reached Waddan without meeting any opposition, and there he made an alliance with Banu Damra and their chief Amr ibn Makhshi. It was the first expedition he undertook himself, and he left Sa'd ibn Ubada in charge of Medina {cite:mubarakpuri-raheeq p.198}.
+
+## Dalam Nektar Tertutup (hlm. 197–200)
+Di Safar tahun kedua, Nabi sendiri berangkat bersama tujuh puluh orang dari Muhajirun untuk mencegat seekor unta dari Quraish hingga mencapai dua lembah. Ia tidak menghadapi konspirasi dan membuat aliansi dengan Banu Damrah dan pemimpin mereka Amr ibn Makhshi. Pertempuran pertama yang dilancarkan Nabi sendiri terjadi di medan perang, dengan mengangkat Sa'd ibn Ubadah sebagai wakil Madinah {cite:mubarakpuri-raheeq p.198}.

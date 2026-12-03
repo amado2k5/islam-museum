@@ -2,10 +2,11 @@
 id: screen/salman-al-farisi-2023
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/salman-al-farisi-2023.md}
 ---
 ## Overview
-"Salman al-Farsi" is a historical drama series released in 2023, produced in Iran, directed by [[person/davood-mir-bagheri|Davood Mirbagheri]]. Its leading performers include [[person/alireza-shoja-nouri|Alireza Shoja Nouri]], [[person/mohammad-yaromtaghloo|Mohammad Yaromtaghloo]], [[person/farhad-aslani|Farhad Aslani]], [[person/setareh-eskandari|Setareh Eskandari]] and [[person/shahram-haghighatdoost|None]]. An Iranian series by Davood Mirbagheri about Salman al-Farsi and his journey from Persia to Islam and his meeting with the Prophet; one of the largest Iranian religious dramas in recent years. {cite:wikidata} {cite:imdb}
+"Salman si Kuda" adalah serial drama sejarah yang dirilis pada tahun 2023, diproduksi dan disutradarai di Iran [[person/davood-mir-bagheri|Davood Mirbagheri]]. Salah satu penampil paling menonjol di dalamnya [[person/alireza-shoja-nouri|Ali Reza Shuja Nouri]], [[person/mohammad-yaromtaghloo|Mehmet Yarmatglu]], [[person/farhad-aslani|Farhad Aslani]], [[person/setareh-eskandari|Bintang Alexandria]] و [[person/shahram-haghighatdoost|Tidak ada apa-apa]]. Sebuah serial Iran yang ditulis oleh Davood Mirbagheri tentang Salman al-Farsi dan perjalanannya dari Persia ke Islam serta pertemuannya dengan Nabi; salah satu drama keagamaan Iran terbesar dalam beberapa tahun terakhir. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-This work deals with [[person/muhammad|Muhammad]], [[period/prophetic-era|the Prophetic era]], and [[place/medina|Medina]]. It does not show the Prophet in person.
+Karya ini membahas [[person/muhammad|Muhammad]], [[period/prophetic-era|Era Kenabian]]، و [[place/medina|Kota]]. Nabi tidak muncul secara pribadi.

@@ -2,10 +2,11 @@
 id: event/al-ashari-studies-jubbai-basra
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-ashari-studies-jubbai-basra.md}
 ---
 ## Overview
-Abu al-Hasan al-Ash'ari learned kalam from Abu Ali al-Jubba'i, shaykh of the Mu'tazila and the leading theologian of his age at Basra, and was one of his best pupils, near to succeeding him {cite:wafayat-ayan} {cite:siyar-alam-nubala 15/85} {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}. From this period comes the report of his question to his master about three brothers, one pious, one an unbeliever, and one who died young; when al-Jubba'i answered on Mu'tazilite premises al-Ash'ari pressed him with questions until he was silenced, a debate counted among the preliminaries of his break with the Mu'tazila {cite:wafayat-ayan} {cite:siyar-alam-nubala 15/86}.
+Abu al-Hasan al-Ash'ari belajar kalam dari Abu Ali al-Juba'i, sheikh Mu'tazilites dan ulama agama terkemuka pada masanya di Basra. Ia adalah salah satu murid terbaiknya dan hampir menggantikannya {cite:wafayat-ayan} {cite:siyar-alam-nubala 15/85} {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}. Dari periode ini, pertanyaannya kepada gurunya datang tentang tiga saudara, satu saleh, satu kafir, dan satu lagi yang meninggal muda; ketika al-Juba'i menjawab di markas Mu'tazilite, al-Sha'ari menekannya dengan pertanyaan sampai ia dibungkam, diskusi yang dianggap sebagai salah satu pendahuluan pemisahannya dari Mu'tazilite {cite:wafayat-ayan} {cite:siyar-alam-nubala 15/86}.
 
-## His other teachers
-Al-Dhahabi records that al-Ash'ari also took from Abu Khalifa al-Jumhi, Zakariyya al-Saji and Sahl ibn Nuh and their contemporaries, transmitting from them with isnad extensively in his tafsir {cite:siyar-alam-nubala 15/85}.
+## Guru-gurunya yang Lain
+Al-Dhahabi menyebutkan bahwa Al-Ash'ari juga mengambil dari Abu Khalifa Al-Jumahi, Zakariya Al-Saji, Sahl ibn Nuh, dan rekan-rekannya, dan saya telah banyak menyampaikan dari mereka dengan rantai transmisi dalam tafsirnya {cite:siyar-alam-nubala 15/85}.

@@ -2,13 +2,14 @@
 id: event/tughril-entry-baghdad-447
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/tughril-entry-baghdad-447.md}
 ---
 ## Overview
-Al-Salabi says that [[person/tughril-beg|Tughril Beg]] ended the influence of the Buyids in [[place/baghdad|Baghdad]] in 447 AH. When he entered the seat of the caliphate, the caliph [[person/al-qaim-billah|al-Qa'im bi-Amr Allah]] received him with great honour. {cite:dawlat-uthmaniyya-salabi p.28-29}
+Negatifnya mengatakan bahwa [[person/tughril-beg|Tughril Bey]] mengakhiri pengaruh Buyid pada [[place/baghdad|Baghdad]] Pada tahun 447 H, ketika ia memasuki markas khalifah, khalifah tersebut [[person/al-qaim-billah|Al-Qa'im Ba'umallah]] Saya menyambutnya dengan kehormatan besar. {cite:dawlat-uthmaniyya-salabi p.28-29}
 
-## His titles
-The caliph robed him, seated him beside himself, and gave him the title Sultan Rukn al-Din; he ordered his name struck on the coinage and mentioned in the khutba of the mosques of Baghdad and elsewhere. From then on the Seljuqs replaced the Buyids in authority in Baghdad. {cite:dawlat-uthmaniyya-salabi p.28-29}
+## Gelar-gelarnya
+Khalifah berpakaian, duduk di sampingnya, dan memberinya gelar Sultan Rukn al-Din; ia memerintahkan namanya dicetak di koin dan disebutkan dalam khotbah di masjid-masjid Baghdad dan tempat lain. Sejak saat itu, Seljuk telah menggantikan Buyid yang berkuasa di Baghdad. {cite:dawlat-uthmaniyya-salabi p.28-29}
 
-## Intermarriage
-The caliph married a daughter of Jaghri Beg, brother of Tughril Beg, in 448 AH, and Tughril Beg married a daughter of the caliph in Sha'ban 454 AH. He died in Ramadan 455 AH at the age of seventy. {cite:dawlat-uthmaniyya-salabi p.28-29}
+## Pernikahan campuran
+Khalifah menikahi putri Jaghri Beg, saudara Tughril Bagh, pada tahun 448 H, dan Tughril Bagh menikahi putri khalifah pada Sha'ban 454 H. Ia meninggal pada Ramadan 455 H pada usia tujuh puluh tahun. {cite:dawlat-uthmaniyya-salabi p.28-29}

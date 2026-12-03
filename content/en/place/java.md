@@ -2,15 +2,16 @@
 id: place/java
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/java.md}
 ---
-## Overview
-Java is the largest of the islands of the East Indian archipelago, known today as Indonesia. Shakib Arslan describes it in a chapter on "Islam in Java and its neighbours", drawing on a lecture and Dutch books. {cite:stoddard-arslan-hadir-1923}
+## Ringkasan
+Jawa adalah pulau terbesar di kepulauan India Timur, yang kini dikenal sebagai Indonesia. Jawa dijelaskan oleh Shakib Arslan dalam bab "Islam di Jawa dan Sekitarnya," mengutip sebuah kuliah dan buku-buku Belanda. {cite:stoddard-arslan-hadir-1923}
 
-## What Arslan reports
-He reports that before Islam its people followed Brahmanism and Buddhism, and that Islam spread there through trade and navigation. He counts the tomb of Malik Ibrahim at Gresik among the oldest known Muslim graves there. {cite:stoddard-arslan-hadir-1923}
+## Apa yang disebutkan Arslan
+Perlu disebutkan bahwa penghuninya mempraktikkan Brahminisme dan Buddhisme sebelum Islam, dan Islam menyebar ke sana melalui perdagangan dan navigasi. Makam Malik Ibrahim di Grisik dianggap sebagai salah satu makam Islam tertua yang diketahui di sana. {cite:stoddard-arslan-hadir-1923}
 
-He presents population and Muslim figures as they appear in statistics he cites from Dutch sources. He holds that the Dutch government limited the spread of Islam, and regulated the affairs of Muslims as far as served its authority. {cite:stoddard-arslan-hadir-1923}
+Ia menyajikan angka populasi dan Muslim sebagaimana dilaporkan dalam statistik yang dikutip oleh sumber Belanda. Ia percaya bahwa pemerintah Belanda membatasi penyebaran Islam dan mengatur urusan Muslim sebanyak itu melayani otoritasnya. {cite:stoddard-arslan-hadir-1923}
 
-## A note
-This page rests on one source. Its figures are taken from Dutch statistics of the 1920s, and the date of Malik Ibrahim's death (822 AH) is Arslan's statement. All of this needs an additional source.
+## Peringatan
+Halaman ini mengandalkan satu sumber, dan angkanya diambil dari statistik Belanda tahun 1920-an, serta tanggal kematian Malik Ibrahim (822 H) dilaporkan oleh Arslan. Semua ini memerlukan sumber tambahan.

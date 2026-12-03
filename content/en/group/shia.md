@@ -2,17 +2,21 @@
 id: group/shia
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/shia.md}
 ---
-## Overview
-The Shi'a is the name for those who followed Ali when Talha and al-Zubayr opposed him and insisted on seeking vengeance for the blood of Uthman, and Ali set out to fight them until they returned to God's command. So Ibn al-Nadim relates, and he is the only source cited here. {cite:fihrist-ibn-al-nadim p.249}
+## Ringkasan
+Syiah adalah nama bagi mereka yang mengikuti Ali ketika Talha dan Al-Zubayr menentangnya dan bersikeras mencari darah Uthman, dan Ali mengirim mereka untuk melawan sampai mereka kembali ke perintah Tuhan. Beginilah cara Ibn al-Nadim bercerita, dan dia adalah satu-satunya sumber yang disebutkan di sini. {cite:fihrist-ibn-al-nadim p.249}
 
-## Names
-Ali used to say "my Shi'a". They were also called the chosen ones, the friends, the "shurta al-khamis" (the guards of the Thursday), and the companions. {cite:fihrist-ibn-al-nadim p.249}
+## Nama-nama
+Ali biasa berkata, 'Syiahku.' Dia juga menyebut mereka Yang Murni, Para Santo, Polisi Kamis, dan Para Pendamping. {cite:fihrist-ibn-al-nadim p.249}
 
-Ibn al-Nadim explains "shurta al-khamis" by Ali's words to them that he made a bargain with them for Paradise, not for gold or silver. {cite:fihrist-ibn-al-nadim p.249}
+Ibn al-Nadim menjelaskan 'Polisi Kamis' dengan mengatakan bahwa Ali menjadikan mereka sebagai syarat surga, bukan emas atau perak. {cite:fihrist-ibn-al-nadim p.249}
 
-## The doctrine of the imamate
-Ibn al-Nadim says that the first to speak on the doctrine of the imamate was Ali ibn Isma'il ibn Maytham al-Tammar. He mentions Hisham ibn al-Hakam, and says that he opened up discussion of the imamate and refined the doctrine. {cite:fihrist-ibn-al-nadim p.249}
+## Sekolah Imamate
+Ibn al-Nadim menyebutkan bahwa orang pertama yang berbicara tentang doktrin Imamate adalah Ali ibn Ismail ibn Maytham al-Tammar. Ia menyebut Hisham ibn al-Hakam, mengatakan bahwa ia fasih dalam doktrin Imamate dan menyempurnakan doktrin tersebut. {cite:fihrist-ibn-al-nadim p.249}
 
-Not covered here: the Shi'a's own view of how their name arose, and the academic view. A second source is needed.
+Yang tidak disebutkan di sini: pendapat Syiah sendiri tentang asal nama mereka, dan pendapat akademis. Perlu sumber tambahan.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa istilah Syiah memiliki dua makna: sebuah sekte yang secara eksplisit dan sebagai wasiat menyatakan Imamate dan kekhalifahan Ali, dan bahwa Imamate tidak berasal dari keturunannya, serta nama bagi siapa pun yang lebih memilih Ali daripada Khalifah yang Dibimbing dengan Tepat sebelumnya dan percaya keluarganya lebih layak untuk kekhalifahan. Ia dianggap sebagai kelompok Syiah Zaydi, Kaysan, Nusayri, dan Druze, dan disebut Imamiyyah karena menjadikan Imamate sebagai tujuan utama dan Imam Dua Belas karena klaim dua belas Imam. Kehadirannya saat ini terkonsentrasi di Iran dan meluas ke Irak, Pakistan, dan Lebanon. Dalam bahasa tertulis bahwa Syiah berarti sekte dan kelompok, serta pengikut dan pendukung seorang pria {cite:islamenc 109/10465}. Kartu ini mengatur kelompok ini berdasarkan keputusan yang dikeluarkan dari perspektif Salafi Sunni yang kritis; kartu ini dikaitkan dengan kartu tersebut dan tidak diadopsi oleh museum, dan tidak dilaporkan di sini. {cite:islamenc 109/10465}

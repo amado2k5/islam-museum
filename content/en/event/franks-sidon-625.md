@@ -2,10 +2,11 @@
 id: event/franks-sidon-625
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/franks-sidon-625.md}
 ---
-## Summary
-In 625 AH large numbers of Franks set out from their countries in the west to their holdings in Syria, and they began rebuilding the city of Sidon. {cite:kamil-ibn-al-athir p. 477}
+## Ringkasan
+Pada tahun 625 H, banyak orang Frank meninggalkan tanah mereka di barat untuk tanah mereka di Levant dan mulai membangun kota Sidon. {cite:kamil-ibn-al-athir p. 477}
 
 ## Details
-Ibn al-Athir reports that many Franks left their western countries that year — Sicily and the lands beyond it — bound for their Syrian possessions of Acre, Tyre and the other places on the Syrian coast, so their numbers grew. {cite:kamil-ibn-al-athir p. 477} Another group had set out before these, he notes, though circumstances had prevented them from acting; as he presents it, this shows the continued arrival of Frankish reinforcements on the Syrian coast and their growing strength there in those years. {cite:kamil-ibn-al-athir p. 477}
+Ibn al-Athir menyebutkan bahwa banyak orang Frank meninggalkan wilayah mereka di sebelah barat Sisilia dan sekitarnya, pada tahun itu, ke tanah mereka di Levant, Acre, Tyre, dan daerah pesisir lainnya, sehingga jumlah pengumpulan mereka meningkat. {cite:kamil-ibn-al-athir p. 477} Kelompok lain juga telah pergi sebelum mereka, tetapi mereka tidak dapat memindahkannya. Hal ini, seperti yang digambarkan oleh Ibn al-Athir, menunjukkan kedatangan pasokan Franka yang terus berlanjut ke pantai Levant selama tahun-tahun tersebut dan jumlah mereka yang terus meningkat di sana. Salah satu konsekuensi dari hal ini ditunjukkan oleh judul utama: legislatif mereka untuk membangun dan memperbaiki kota pesisir Sidon, yang telah mengalami kehancuran dalam perang sebelumnya, sehingga menjadi salah satu wilayah mereka di Levant tempat mereka menetap dan menetap. {cite:kamil-ibn-al-athir p. 477} {cite:kamil-ibn-al-athir p. 477}

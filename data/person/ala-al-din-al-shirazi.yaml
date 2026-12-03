@@ -9,8 +9,8 @@ label:
 roles: [jurist, sufi, mufassir]
 gender: male
 summary:
-  ar: "بطاقة أولية لعلاء الدين الشيرازي، الفقيه والصوفي والمفسر والنحوي، توفي سنة ١٤٥٧م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ala al-Din al-Shirazi, the jurist, Sufi, exegete and grammarian, d. 1457; the biographical entry is not yet checked on the page."
+  ar: "علي بن أحمد بن محمد، علاء الدين الشيرازي: متصوف من فقهاء الشافعية له اشتغال بالتفسير، شيرازي الأصل ولد ببغداد، وجاور بمكة بعيد سنة 830هـ وتوفي بها سنة 861هـ، ومن كتبه «جواهر المعاني في تفسير السبع المثاني» {cite:al-aalam vol. 4 p. 257}."
+  en: "Ali ibn Ahmad ibn Muhammad, Ala al-Din al-Shirazi: a Sufi among the Shafi'i jurists who also worked on Qur'anic commentary, of Shirazi origin and born in Baghdad; he settled at Mecca shortly after 830 AH and died there in 861 AH; author of Jawahir al-Ma'ani fi Tafsir al-Sab' al-Mathani {cite:al-aalam vol. 4 p. 257}."
   es: "Ficha preliminar de Ala al-Din al-Shirazi, jurista, sufí, exégeta y gramático, fallecido en 1457; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche provisoire d'Ala al-Din al-Shirazi, juriste, soufi, exégète et grammairien, mort en 1457; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "فقیہ، صوفی، مفسر اور گرامر کے لیے علاء الدین الشیرازی کے لیے مسودہ کارڈ۔ 1457; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
@@ -30,7 +30,7 @@ provenance:
   run: wikidata-import-0085
 status:
   review: draft
-  completeness: 1
+  completeness: 2
 occupations:
   - job: job/faqih
     kind: secondary
@@ -39,3 +39,7 @@ occupations:
     sources: [source/al-aalam]
 relations:
   - { type: lived_in, target: place/shiraz, note: "Place association from the person's nisba/name ⁦(الشيرازي)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
+  - { type: born_in, target: place/baghdad, note: "al-Zirikli, al-A'lam vol. 4 p. 257.", sources: [source/al-aalam], confidence: medium }
+  - { type: died_in, target: place/mecca, note: "al-Zirikli, al-A'lam vol. 4 p. 257: he settled at Mecca after 830 AH and died there.", sources: [source/al-aalam], confidence: medium }
+born: { edtf: "1386", hijri: "0788", calendar: julian, precision: year, status: tradition, derived: true, note: "788 - 861 AH = 1386 - 1457 CE as printed by al-Zirikli, al-A'lam vol. 4 p. 257.", sources: [source/al-aalam] }
+died: { edtf: "1457", hijri: "0861", calendar: julian, precision: year, status: tradition, derived: true, note: "Died at Mecca; al-Zirikli, al-A'lam vol. 4 p. 257.", sources: [source/al-aalam] }

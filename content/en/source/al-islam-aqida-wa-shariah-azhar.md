@@ -2,7 +2,8 @@
 id: source/al-islam-aqida-wa-shariah-azhar
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/al-islam-aqida-wa-shariah-azhar.md}
 ---
 ## Overview
-A book by Imam Mahmud Shaltut, former shaykh of al-Azhar, on Islam as creed and shari'a: an introduction to Islam's nature, the basic doctrines, the way doctrine is established, and worship and transactions; introduced and annotated by Dr Muhammad 'Imara in the Islamic Research Academy's edition (1439/2018), 204 pages, under the Academy secretary-general's supervision.
+Buku Imam Mahmoud Shaltut, mantan Sheikh Al-Azhar, tentang Islam sebagai sebuah kredo dan hukum: Pengantar Hakikat Islam, Kepercayaan Dasar, dan Jalan untuk Menegakkan Iman, Ibadah, dan Transaksi; diperkenalkan dan dikomentari oleh Dr. Muhammad Amara dalam edisi Akademi Riset Islam dalam seri ilmiahnya (1439 H / 2018 M) dalam 204 halaman, diawasi oleh Sekretaris Jenderal Akademi.

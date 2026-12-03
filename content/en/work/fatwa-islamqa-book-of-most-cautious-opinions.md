@@ -2,21 +2,22 @@
 id: work/fatwa-islamqa-book-of-most-cautious-opinions
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-islamqa-book-of-most-cautious-opinions.md}
 ---
 
-## Summary
+## Ringkasan
 
-A question on whether a fiqh book gives the most cautious view on every disputed question, in which IslamQA answered that it knows of no such book. {cite:islamqa answer 614445}
+Sebuah pertanyaan tentang sebuah buku yurisprudensi yang menyebutkan pendapat paling hati-hati pada setiap isu yang diperdebatkan, di mana situs Islam menjawab dalam sesi tanya jawab bahwa mereka tidak mengetahui adanya buku semacam itu. {cite:islamqa answer 614445}
 
 ## The question
 
-The questioner said that on some questions with a recognised disagreement it is better to take the course that leaves the disagreement behind, and that taking the most cautious view has conditions a lay person may find hard to grasp. {cite:islamqa answer 614445} He asked whether any fiqh book sets out the evidence on every question together with the most cautious view, not only the preferred one. {cite:islamqa answer 614445}
+Penanya menyebutkan bahwa lebih baik menghindari perbedaan pendapat dalam beberapa hal di mana terdapat perbedaan yang signifikan, dan bahwa pendekatan kehati-hatian memiliki kondisi yang mungkin sulit dipahami oleh orang awam. {cite:islamqa answer 614445} Ia bertanya: Apakah ada buku yurisprudensi yang menyajikan bukti dalam setiap isu dengan pendapat yang lebih hati-hati, bukan hanya pendapat yang paling diutamakan? {cite:islamqa answer 614445}
 
 ## The answer
 
-IslamQA answered that acting on caution is not always meritorious, nor always required. {cite:islamqa answer 614445} It said it knows of no single book that gives the most cautious view on every question of fiqh. {cite:islamqa answer 614445} It quoted al-Jurjani's definition of caution in al-Ta'rifat and a passage from Ibn Taymiyya on legitimate scrupulousness. {cite:islamqa answer 614445}
+Situs tersebut menanggapi bahwa bekerja dengan cadangan bukanlah kebajikan dan tidak selalu diperlukan. {cite:islamqa answer 614445} Ia menyebutkan bahwa ia tidak mengetahui satu pun buku yang menyebutkan pendapat paling hati-hati tentang setiap isu hukum. {cite:islamqa answer 614445} Al-Jurjani memberikan definisi kehati-hatian dalam 'Al-Ta'rifat,' dan kata-kata Ibn Taymiyyah tentang kesalehan yang sah. {cite:islamqa answer 614445}
 
 ## About this record
 
-IslamQA published this answer as no. 614445, dated 17 Jumada al-Ula 1448 (28 October 2026). {cite:islamqa answer 614445} The museum records this answer as a historical text attributed to its author; it issues no ruling of its own.
+Situs web Islam menerbitkan jawaban tanya jawab ini dengan nomor 614445 tanggal 17 Jumada al-Awwal 1448 (28 Oktober 2026). {cite:islamqa answer 614445} Museum mencatat tanggapan ini sebagai teks sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.

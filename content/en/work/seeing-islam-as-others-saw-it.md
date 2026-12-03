@@ -2,14 +2,14 @@
 id: work/seeing-islam-as-others-saw-it
 lang: en
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art3b"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art3b", source: "content/ar/work/seeing-islam-as-others-saw-it.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/seeing-islam-as-others-saw-it.md}
 ---
-## Summary
+## Ringkasan
 
-*Seeing Islam as Others Saw It: A Survey and Evaluation of Christian, Jewish and Zoroastrian Writings on Early Islam* is a book by Robert G. Hoyland, published by the Darwin Press in Princeton in 1997 in 872 pages. {cite:openlibrary-seeing-islam-as-others-saw-it-1997}
+*Melihat Islam seperti yang Dilihat Orang Lain: Survei dan Evaluasi Tulisan Kristen, Yudais, dan Zoroaster tentang Islam Awal* adalah sebuah buku karya Robert G. Hoiland, diterbitkan oleh Darwin Press di Princeton pada tahun 1997 dengan 872 halaman. {cite:openlibrary-seeing-islam-as-others-saw-it-1997}
 
 ## Publication and editions
 
-Its introduction opens with the Byzantine emperor Heraclius' victory over Persia and closes with the caliph al-Mahdi (775–785), the span the book studies. Part I sets out the historical background and the nature of the sources; the next part begins with incidental references to Islam in Greek sources such as Sophronius, patriarch of Jerusalem, and Maximus the Confessor. {cite:archive-org-seeing-islam-as-others-saw-it-scan}
+Pengantarnya dimulai dengan kemenangan Kaisar Bizantium Heraclius atas Persia dan berakhir dengan Khalifah al-Mahdi (775–785), sebuah perpanjangan yang dipelajari oleh buku tersebut. Bagian pertama menyajikan latar belakang sejarah dan sifat sumber-sumber tersebut; bagian berikutnya dimulai dengan referensi sesekali tentang Islam dalam sumber-sumber Yunani seperti Sophronius, Patriark Yerusalem, dan Maximus Sang Pengaku. {cite:archive-org-seeing-islam-as-others-saw-it-scan}

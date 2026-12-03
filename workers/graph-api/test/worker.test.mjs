@@ -14,7 +14,7 @@ test("the front door lists the endpoints and the MCP tools", async () => {
   const res = await ask(db, "/v1/graph/");
   assert.equal(res.status, 200);
   const body = await res.json();
-  assert.deepEqual(Object.keys(body.endpoints), ["health", "search", "neighborhood", "path", "lineage", "lexicon-bridge", "viewpoints", "export", "mcp"]);
+  assert.deepEqual(Object.keys(body.endpoints), ["health", "search", "neighborhood", "path", "lineage", "backbone", "shape", "lexicon-bridge", "viewpoints", "export", "files", "mcp"]);
   assert.equal(body.mcp.tools.length, 6);
   assert.equal(db.calls.length, 0, "the front door does not touch the database");
   assert.equal((await ask(db, "/v1/graph")).status, 200);
@@ -202,4 +202,112 @@ test("the scheduled run makes the keep-alive write, waits for it, and logs what 
   assert.match(db.calls[0].statement, /MERGE \(h:Heartbeat/);
   assert.equal(waited.length, 1);
   assert.deepEqual(JSON.parse(logged[0]), { event: "neo4j-heartbeat", environment: "test", cron: "17 3 * * *", ok: true, lastPing: 1796300000000 });
+});
+
+// ---------- the views' endpoints: the backbone, the shape of the graph, and exports addressed as files ----------
+
+const BACKBONE = (nodes, edges) => ({ "AS ties": [{ nodes, edges }] });
+const dot = (slug, cls, ties, extra = {}) => ({ id: `${cls}/${slug}`, class: cls, degree: ties * 3, ties, label: slug, label_lang: "en", label_en: slug, ...extra });
+
+test("the backbone is the best-connected records and the relations among them, without mentions unless asked", async () => {
+  const db = fakeNeo4j(BACKBONE(
+    [dot("al-shafii", "person", 40, { century_ah: 3 }), dot("malik-ibn-anas", "person", 30, { century_ah: 2 }), dot("al-umm", "work", 12)],
+    [
+      { from: "person/al-shafii", to: "person/malik-ibn-anas", type: "student_of", verified: true },
+      { from: "person/al-shafii", to: "person/malik-ibn-anas", type: "student_of", verified: true },
+      { from: "person/al-shafii", to: "work/al-umm", type: "authored", verified: null },
+      { from: "person/al-shafii", to: "person/someone-tied-at-the-floor", type: "influenced", verified: null },
+      { from: "work/al-umm", to: "work/al-umm", type: "influenced", verified: null },
+    ],
+  ));
+  const res = await ask(db, "/v1/graph/backbone?limit=500&lang=en");
+  assert.equal(res.status, 200);
+  const body = await res.json();
+  assert.equal(body.endpoint, "backbone");
+  assert.deepEqual(body.counts, { nodes: 3, edges: 2 }, "a repeated relation, a self-loop and a relation to a record outside the list are dropped");
+  assert.deepEqual(body.edges, [
+    { from: "person/al-shafii", to: "work/al-umm", type: "authored" },
+    { from: "person/al-shafii", to: "person/malik-ibn-anas", type: "student_of", verified: true },
+  ]);
+  assert.deepEqual(body.relations, { authored: "Authored", student_of: "Studied under" });
+  assert.equal(body.nodes[0].url, "https://islam.museum/en/person/al-shafii/");
+  assert.deepEqual(body.nodes.map((n) => n.ties), [40, 30, 12], "each record says how many ties ranked it");
+  assert.equal(body.truncated, false);
+  assert.deepEqual(body.histogram.buckets.map((b) => [b.century_ah, b.count]), [[2, 1], [3, 1]]);
+  const call = db.calls.find((c) => c.statement.includes("AS ties"));
+  assert.equal(call.parameters.limit, 500);
+  assert.ok(!call.parameters.types.includes("MENTIONS") && !call.parameters.types.includes("ABOUT"), "relations that only mention are left out by default");
+  assert.ok(call.parameters.types.includes("STUDENT_OF"));
+  assert.ok(!call.parameters.classes.includes("passage") && !call.parameters.classes.includes("source"), "verses, sources and media are not part of the default picture");
+  assert.equal(call.maxExecutionTime, 15);
+
+  forgetState();
+  const withMentions = fakeNeo4j(BACKBONE([dot("al-shafii", "person", 40)], []));
+  await ask(withMentions, "/v1/graph/backbone?includeMentions=true&nodeTypes=person");
+  const c2 = withMentions.calls.find((c) => c.statement.includes("AS ties"));
+  assert.ok(c2.parameters.types.includes("MENTIONS"));
+  assert.deepEqual(c2.parameters.classes, ["person"]);
+  assert.equal(c2.parameters.limit, 1000, "the default size");
+});
+
+test("the backbone checks its size and its filters", async () => {
+  const db = fakeNeo4j(BACKBONE([], []));
+  for (const [q, param] of [["limit=50", "limit"], ["limit=3001", "limit"], ["nodeTypes=dragon", "nodeTypes"], ["relTypes=not_a_relation", "relTypes"], ["includeMentions=maybe", "includeMentions"]]) {
+    const res = await ask(db, `/v1/graph/backbone?${q}`);
+    assert.equal(res.status, 400, q);
+    assert.equal((await res.json()).error.param, param, q);
+  }
+  assert.ok(!db.calls.some((c) => c.statement.includes("AS ties")), "a refused request never reaches the database");
+  const empty = await (await ask(db, "/v1/graph/backbone")).json();
+  assert.deepEqual(empty.counts, { nodes: 0, edges: 0 });
+});
+
+test("the shape of the graph is three counts, named in the reader's language", async () => {
+  const db = fakeNeo4j({
+    "AS stubs": [{ class: "person", records: 120, stubs: 20 }, { class: "work", records: 40, stubs: 0 }],
+    "AS relations": [{ from: "person", type: "student_of", to: "person", relations: 30 }, { from: "person", type: "authored", to: "work", relations: 25 }, { from: "work", type: "mentions", to: "person", relations: 60 }],
+    "n.century_ah AS century_ah": [{ century_ah: 2, class: "person", records: 7 }, { century_ah: 3, class: "person", records: 9 }],
+  });
+  const res = await ask(db, "/v1/graph/shape?lang=ar");
+  assert.equal(res.status, 200);
+  const body = await res.json();
+  assert.equal(body.endpoint, "shape");
+  assert.equal(body.dir, "rtl");
+  assert.deepEqual(body.counts, { classes: 2, records: 140, stubs: 20, relation_types: 3, relations: 115 });
+  assert.deepEqual(body.classes[0], { class: "person", label: "شخص", records: 100, stubs: 20 }, "wanted stubs are counted apart from records");
+  assert.deepEqual(body.types.map((t) => [t.type, t.count]), [["mentions", 60], ["student_of", 30], ["authored", 25]]);
+  assert.equal(body.relations[0].label, "تتلمذ على");
+  assert.deepEqual(body.centuries, [{ century_ah: 2, class: "person", records: 7 }, { century_ah: 3, class: "person", records: 9 }]);
+  assert.equal(db.calls.filter((c) => !c.statement.includes("vocabulary")).every((c) => Object.keys(c.parameters).length === 0), true, "the three counts take no parameters at all");
+});
+
+test("an export has an address that ends in its format, for programs that read the format from the address", async () => {
+  const rows = RINGS(person("al-shafii"), [person("ahmad-ibn-hanbal")], [{ from: "person/ahmad-ibn-hanbal", to: "person/al-shafii", type: "student_of", verified: true, sources: ["source/a"] }]);
+  const db = fakeNeo4j(rows);
+  const first = await (await ask(db, "/v1/graph/neighborhood?slug=person/al-shafii&depth=1&lang=en")).json();
+  const res = await ask(db, `/v1/graph/files/${first.queryHash}.graphml`);
+  assert.equal(res.status, 200);
+  assert.match(res.headers.get("content-type"), /graphml/);
+  assert.equal(res.headers.get("access-control-allow-origin"), "*", "another site's page may load the file");
+  const xml = await res.text();
+  assert.match(xml, /<graphml/);
+  assert.match(xml, /person\/ahmad-ibn-hanbal/);
+  assert.match((await ask(db, `/v1/graph/files/${first.queryHash}.csv`)).headers.get("content-type"), /text\/csv/);
+  assert.match((await ask(db, `/v1/graph/files/${first.queryHash}.jsonld`)).headers.get("content-type"), /ld\+json/);
+  assert.match((await ask(db, `/v1/graph/files/${first.queryHash}.bib`)).headers.get("content-type"), /bibtex/);
+  assert.equal((await ask(db, `/v1/graph/files/${first.queryHash}.exe`)).status, 404, "only the four formats");
+  assert.equal((await ask(db, "/v1/graph/files/bm90LWEtdG9rZW4.graphml")).status, 400, "a token this service did not issue");
+});
+
+test("a lineage and a backbone can be exported by their token", async () => {
+  const db = fakeNeo4j({ ...RINGS(person("al-shafii"), [person("malik-ibn-anas")], [{ from: "person/al-shafii", to: "person/malik-ibn-anas", type: "student_of", verified: true, sources: ["source/a"] }]),
+    ...BACKBONE([dot("al-shafii", "person", 40), dot("malik-ibn-anas", "person", 30)], [{ from: "person/al-shafii", to: "person/malik-ibn-anas", type: "student_of", verified: true }]) });
+  const lineage = await (await ask(db, "/v1/graph/lineage?scholar=person/al-shafii&lang=en")).json();
+  const a = await ask(db, `/v1/graph/files/${lineage.queryHash}.graphml`);
+  assert.equal(a.status, 200);
+  assert.match(await a.text(), /person\/malik-ibn-anas/);
+  const backbone = await (await ask(db, "/v1/graph/backbone?lang=en")).json();
+  const b = await ask(db, `/v1/graph/export?queryHash=${backbone.queryHash}&format=csv`);
+  assert.equal(b.status, 200);
+  assert.match(await b.text(), /Studied under/, "a backbone's bare relations are named in the file");
 });

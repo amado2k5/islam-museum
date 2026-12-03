@@ -9,8 +9,8 @@ label:
 roles: [linguist]
 gender: male
 summary:
-  ar: "بطاقة أولية لعلي الفصيحي، لغوي القرن الثاني عشر، توفي سنة ١١٢٣م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ali al-Fusayhi, the twelfth-century linguist, d. 1123; the biographical entry is not yet checked on the page."
+  ar: "أبو الحسن علي بن أبي زيد محمد بن علي النحوي، المعروف بالفصيحي الإستراباذي؛ أخذ النحو عن عبد القاهر الجرجاني، وقدم بغداد واستوطنها ودرّس النحو بالمدرسة النظامية، وتوفي ببغداد سنة 516هـ {cite:wafayat-ayan vol. 3 p. 337}."
+  en: "Abu al-Hasan Ali ibn Abi Zayd Muhammad ibn Ali, the grammarian known as al-Fusayhi al-Istarabadhi, who took grammar from Abd al-Qahir al-Jurjani, settled in Baghdad, taught grammar at the Nizamiyya and died there in 516 AH {cite:wafayat-ayan vol. 3 p. 337}."
   es: "Ficha preliminar de Ali al-Fusayhi, lingüista del siglo XII, fallecido en 1123; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche de candidature d'Ali al-Fusayhi, linguiste du XIIe siècle, mort en 1123; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "بارہویں صدی کے ماہر لسانیات علی الفصیحی کے لیے ڈرافٹ کارڈ۔ 1123; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/crusades-ayyubid-mamluk]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/wafayat-ayan]
 external_ids:
   wikidata: Q43806985
 provenance:
@@ -39,3 +39,6 @@ occupations:
     sources: [source/al-aalam]
 relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
+  - { type: died_in, target: place/baghdad, note: "Ibn Khallikan vol. 3 p. 337.", sources: [source/wafayat-ayan], confidence: high }
+  - { type: lived_in, target: place/baghdad, note: "Ibn Khallikan vol. 3 p. 337: he came to Baghdad and settled there.", sources: [source/wafayat-ayan], confidence: high }
+died: { edtf: "1123", hijri: "0516", calendar: julian, precision: year, status: tradition, derived: true, note: "ثالث عشر ذي الحجة سنة ست عشرة وخمسمائة ببغداد {cite:wafayat-ayan vol. 3 p. 337}.", sources: [source/wafayat-ayan] }

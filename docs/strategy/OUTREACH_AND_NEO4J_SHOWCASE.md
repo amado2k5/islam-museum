@@ -1,0 +1,264 @@
+# Outreach for the graph service and The Living Archive
+
+A plan and a set of drafts, written on 3 December 2026 at the founder's request. **Nothing in this file has been
+sent, posted or submitted.** The founder sends outreach himself (`docs/outreach/marketing-and-outreach-register-2026.md`,
+standing rules); each send is checked against that register first and logged there afterwards.
+
+This file is public text about the museum, so it is bound by "Truth in every public claim" (`AGENTS.md`) and by the
+claims ledger (`docs/audit/public-claims-audit-2026-11-15.md`). Every figure below was read on 3 December 2026 and
+must be read again on the day a text goes out.
+
+## 1. The gate: what must be true before anything goes out
+
+The graph service is built and tested but **not live**. On 3 December 2026
+`https://api.islam.museum/v1/graph/health` and `https://islam.museum/en/graph/workbench/` answer 404. No outreach
+below is sent until every line here is ticked, by the founder or with evidence he can check:
+
+- [ ] Both instance passwords rotated (they appeared in screenshots on 3 December) and the four `NEO4J_*` values set
+      in the `uat` and `production` GitHub Environments.
+- [ ] The Worker deployed to UAT, then to production; the site deployed with the workbench page.
+- [ ] `GET /v1/graph/health` answers 200 on the production address, with the node and relationship counts expected.
+- [ ] The five benchmark requests timed at the edge, cached and uncached, and written into the runbook with the date.
+- [ ] The keep-alive seen to run for seven days (the `Heartbeat` time in `/health` moves every day).
+- [ ] The workbench and the views opened in all seven languages on the live site, on a phone and on a desktop.
+- [ ] The views' strings translated into Urdu, French, Spanish, Turkish and Indonesian (they show English until then),
+      or the texts below say "in Arabic and English" for the views.
+- [ ] The film re-captured from the live site (section 6), or its end card left saying it was recorded from a local
+      build.
+- [ ] Figures re-read: `https://api.islam.museum/api/v1/meta/counts.json`, `/v1/graph/health`,
+      `python3 scripts/report/claims_audit.py`.
+- [ ] `llms.txt` and the OpenAPI file updated to list the service (held until it is live, so they never list an
+      address that does not answer).
+
+## 2. The description to work from
+
+One paragraph that every text below is cut from. Figures are of 3 December 2026.
+
+> islam.museum is a free, open museum of Islam published as a static website from a knowledge graph kept in git. Its
+> graph service puts that same graph in a Neo4j AuraDB database, re-synced from git, behind a read-only Cloudflare
+> Worker. It answers multi-hop questions (a record's neighbourhood, the road between two records, the positions on a
+> contested question) with the sources of every record, and offers the same answers to AI agents through six MCP
+> tools. The Living Archive is the page that uses it: five curated exhibits, a step-by-step Chain of Evidence view, a
+> Hijri-century filter, a map of journeys, and a researcher's canvas with exports, in seven interface languages. Five
+> further views draw the same graph with open-source libraries: in three dimensions, along the Hijri years, as a grid,
+> by what it is made of, and whole; each opens in Gephi Lite with one press. The graph holds 93,517 nodes and 130,565
+> relationships. The service runs no AI model. The records themselves were
+> drafted by AI agents under one person's direction, from sources each record names; about three in four are drafts
+> not yet read by a human editor, and the site says so on each page. Data is CC0, prose CC BY-SA 4.0, code MIT.
+
+**Say this, not that.** The full table with reasons is in
+`docs/architecture/COMPETITIVE_LANDSCAPE_AND_BREAKTHROUGH_DESIGN.md`, section 4. In short:
+
+| Do not say | Say |
+|---|---|
+| "the world's first …" | "we found no other project that joins these domains in one open graph with a reader's interface in seven languages" |
+| "54,000+ entries", "108,000+ pages" | the live figure with its date: 89,380 records with a page of their own on 3 December 2026, drafts and source records included |
+| "hallucination-free", "verified", "authenticated" | "returns what the records state, with their sources and their draft status; the service runs no model" |
+| "every edge is cited" | "every record names its sources; a link shows its own source where the record gives one" |
+| "sub-150 ms" | a measured edge figure with its date, once there is one |
+| "partner of Neo4j", "Neo4j case study" | "built on Neo4j AuraDB Free and Cloudflare Workers" (a fact about the stack; no endorsement is implied) |
+| "isnad authentication", "tabaqat validation" | "a chain-of-learning search that refuses a teacher born after the student died" |
+| "museum robots" | "any MCP client" |
+
+Neo4j, AuraDB and Cypher are trademarks of Neo4j, Inc.; Cloudflare and Workers of Cloudflare, Inc. Name them as the
+tools used. Use no logo without permission.
+
+## 3. Who to tell, what to offer, what to ask
+
+### 3.1 Neo4j developer relations and community
+
+*Why they might care.* An open-source cultural-heritage graph on the Free tier, queried from the edge over the HTTPS
+Query API with no driver, with a capacity gate, a keep-alive and an MCP endpoint, all reproducible from a public
+repository. Neo4j's Graphs4Good page already carries one heritage case study (the Rijksmuseum), read 3 December 2026.
+
+*What is honest to offer.* A small, complete, reproducible example: 93,517 nodes is 46.8% of the Free tier's node
+limit. It is not a large deployment and should not be pitched as one. The interesting parts for a Neo4j audience are
+in `docs/developers/GRAPH_SCHEMA_AND_INGESTION.md`: git as the source of truth with content hashes for incremental
+sync, registered predicates as relationship types, positions on contested questions modelled as nodes, a two-tier path
+search that prefers typed links over mentions, and a revision-keyed edge cache.
+
+*Channels seen on neo4j.com on 3 December 2026 (check each again on the day).*
+
+| Channel | Ask | Note |
+|---|---|---|
+| The community forum | A post showing the project and the repository | Lowest cost; do this first and link to it afterwards |
+| "This Week in Neo4j", the developer newsletter | A mention | Usually picks up community posts and articles |
+| NODES AI 2027 (15 April 2027), call for papers shown as open | A talk proposal: "A museum's knowledge graph in git, served from AuraDB Free at the edge, with MCP" | The deadline was not read; check it |
+| Graphs4Good | To be considered among its stories | The page shows no submission form; ask through developer relations |
+| Neo4j Ninjas programme | Nothing yet | A community programme for regular contributors; relevant only if the founder wants that role |
+
+*Sequence.* Forum post → a short technical article on the museum's own site or the founder's LinkedIn → the talk
+proposal → a note to developer relations that links to all three. One contact per channel; log each in the register.
+
+### 3.2 Digital humanities and Islamic studies
+
+*Why they might care.* CC0 data with stable identifiers, exports a researcher already uses (GraphML for Gephi and
+Cytoscape, JSON-LD, CSV, BibTeX), a shareable address for any view, and a local mirror a class can run.
+
+*What to say plainly.* The graph is broad, not deep in transmission data: 689 teacher-student relations against the
+77,797 narrator links of Multi-IsnadSet for one book. Most records are AI-drafted and unread by a human editor. It is
+a finding aid and a teaching tool with sources attached, not an authority.
+
+*Who.*
+
+| Group | Offer | Check first |
+|---|---|---|
+| Islamicate Digital Humanities Network (resource list at idhn.org) and the Digital Islamic Humanities Project (resource list at islamichumanities.org) | A listing among their resources | Whether either was already contacted (register) |
+| The Digital Orientalist | A short piece on how the graph is built and where it is weak | Their submission guidelines |
+| Access to Mideast and Islamic Resources (AMIR) | A listing as an open-access resource | The register: AMIR may already list the museum |
+| H-Net lists | Nothing new unless the earlier announcement has run its course | The register records three H-Net submissions in November; do not repeat |
+| University courses in Islamic history or digital humanities | A one-session exercise (section 5) and the local mirror | The education rows of the register |
+| Peer projects: quran-graph (its Itqan community thread), Muhaddithat Networks, the SemanticHadith authors, KITAB | A collegial note proposing shared identifiers (muslimscholars.info narrator ids as `external_ids`), not a comparison | Each project's licence and stated terms before any data is linked |
+
+### 3.3 Builders of AI agents
+
+*Why they might care.* A hosted MCP endpoint over plain HTTP with six tools that return structured subgraphs and the
+sources behind them, with no key and no local install, plus a static API as the fallback.
+
+*What to say plainly.* Six tools, fixed queries, no model, no free-form Cypher. The answers are only as good as the
+records, and the records carry their draft status. An agent that quotes the museum should quote the source the record
+names and say when a record is a draft. Rate limits apply.
+
+*Where.* The public MCP server directories current on the day (verify each; none was read on 3 December), the
+museum's own `llms.txt` once the service is live, and a short demonstration transcript in the developer guide
+(`docs/developers/MULTI_HOP_API_AND_MCP_GUIDE.md`).
+
+### 3.4 Teachers, museums and general readers
+
+*Why they might care.* A page that opens on a finished exhibit, not on an empty search box: the four Sunni imams and
+their teachers, philosophy from Baghdad to Cordoba, the lexicographers, women scholars of hadith, the polymaths of
+al-Andalus. A view can be shared as a link or saved as an image that carries its own citation line.
+
+*What to say plainly.* It needs JavaScript and the graph service; when either is missing the page still lists the
+exhibits and their records, and the Connections explorer works without the service. Records are drafts unless marked
+otherwise.
+
+*Who.* The education contacts already in the register (no second pitch to the same desk), and the museum's own
+channels: the home page, the Explore menu when the founder adds the entry, the Education Explorer.
+
+## 4. Order of work
+
+1. Go live and pass the gate (section 1).
+2. The founder's LinkedIn post with the film (draft in section 7), and the forum post for the Neo4j community.
+3. One week later, with measured edge timings and a week of keep-alive: the technical article and the talk proposal.
+4. The digital-humanities listings and the piece for The Digital Orientalist.
+5. MCP directories, after `llms.txt` and the OpenAPI file list the service.
+6. Peer projects, one note each, when there is a concrete identifier proposal to make.
+
+## 5. A classroom exercise to offer
+
+One session, no install, for a course in Islamic intellectual history or digital humanities:
+
+1. Open the exhibit "The Four Sunni Imams and Their Teachers". Switch between the tree and the table. Ask: which
+   links carry their own source, and which rest on the record's sources?
+2. Trace a connection between two scholars of the students' choice. Read the Chain of Evidence. Open each record's
+   full entry and find the cited page.
+3. Find a missing link: a teacher-student relation the students know from their reading that the graph does not
+   hold. Write down the source and page. (This is the honest centre of the exercise: the graph holds what its
+   sources state so far.)
+4. Export the view as GraphML, open it in Gephi or Cytoscape, and compare with one narrator network from
+   Multi-IsnadSet. What does each data set make visible, and what does each leave out?
+
+## 6. The film
+
+`marketing/graph-launch/` holds the script, the storyboard, the capture and render scripts and the list of every claim
+in the film with its source. The finished file is not in git. As first rendered on 3 December 2026 it was recorded
+from a local build of the same code against a local mirror of the same graph, and its end card says so; re-capture
+it from the live site before posting (`README.md` there gives the command).
+
+## 7. Drafts
+
+Drafts, not sent. Each is cut from section 2. Re-read every figure on the day.
+
+### 7.1 LinkedIn post, to go with the film
+
+```text
+Fourteen centuries of scholarship are online. Mostly as separate pages.
+
+Who taught whom, who answered whom, which city a book was written in: the connections are in the sources, but you
+have to already know them to find them.
+
+islam.museum is an open, free museum of Islam, published from a knowledge graph kept in git. This week that graph got
+a second door: The Living Archive.
+
+• Pick two scholars and ask how they are connected. You get the road, step by step, with the source behind each record.
+• Slide through the Hijri centuries and watch the network change.
+• Where scholars disagreed, each position is shown with who held it and where it is written. The museum gives no verdict.
+• Seven interface languages; Arabic and Urdu read right to left.
+• AI agents can ask the same graph through six MCP tools, and get the sources back with the answer.
+
+How it is built: git stays the single source of truth. A script projects the graph into Neo4j AuraDB (93,517 nodes,
+130,565 relationships, on the Free tier). A read-only Cloudflare Worker runs fixed queries against it. No AI model
+runs in the service, and every page of the museum still works without it.
+
+What it is not: finished, or an authority. The records were drafted by AI agents under my direction from sources each
+record names, and about three in four are drafts no human editor has read yet. The teacher-student network is thin
+(689 links so far). The site says all of this on the page.
+
+Data CC0, prose CC BY-SA 4.0, code MIT. Links in the comments.
+```
+
+First comment: the workbench address, the repository, `docs/developers/MULTI_HOP_API_AND_MCP_GUIDE.md`.
+
+### 7.2 Post for the Neo4j community forum
+
+```text
+Title: A museum's knowledge graph in git, projected into AuraDB Free and served from a Cloudflare Worker (open source)
+
+islam.museum is an open museum of Islam built as a static site from a knowledge graph in git (YAML records, CC0).
+We added a query service beside it and would value this community's eyes on the model.
+
+- Projection: one script compiles the repository and writes a property graph: one :Entity node per record plus its
+  class label, relationship types taken from a registered predicate list, and each recorded position on a contested
+  question as its own node. 93,517 nodes and 130,565 relationships, 46.8% and 32.6% of the Free tier.
+- Sync: content hashes on nodes make the sync incremental; a full reconcile is a flag; a guard refuses a run that
+  would delete more than 2% of the graph; a capacity gate warns at 90% and trims to a priority subgraph past 100%.
+- Serving: a Cloudflare Worker calls the Query API over HTTPS with fixed, parameterised Cypher only, caches at the
+  edge with the sync revision in the cache key, and keeps the Free instance awake with a daily write.
+- MCP: six tools over stateless HTTP on the same Worker.
+
+Repository: (link). Schema and sync: docs/developers/GRAPH_SCHEMA_AND_INGESTION.md. Questions we have: (1) path
+search that prefers typed relationships over generic "mentions" links without a second query; (2) full-text search
+across seven label fields.
+```
+
+### 7.3 Note to a digital-humanities list or resource page
+
+```text
+islam.museum, an open museum of Islam (data CC0, prose CC BY-SA 4.0, code MIT), has opened its knowledge graph as a
+research workbench, The Living Archive: (address).
+
+It joins people, works, places, events, groups and concepts in one graph (93,517 nodes on 3 December 2026) and lets a
+reader explore a record's neighbourhood, trace the road between two records, filter by Hijri century, and export the
+view as GraphML, JSON-LD, CSV or BibTeX. Any view has a stable address.
+
+Its limits, stated plainly: the records were drafted by AI agents from sources each record names, and most have not
+been read by a human editor; the teacher-student network is thin (689 relations); it is a finding aid with sources
+attached, not an authority. Corrections are welcome through the repository.
+```
+
+### 7.4 One line for an MCP directory
+
+```text
+islam.museum graph: six read-only tools over a knowledge graph of Islamic history (people, works, places, events,
+concepts), returning subgraphs, paths and attributed positions with the sources each record names. No key. No model.
+```
+
+## 8. What to record afterwards
+
+In the register: date, channel, the exact text sent, the reply. In the runbook: edge timings, keep-alive, the number
+of requests a day from `/health` and the Worker's analytics. In the claims ledger: any new figure a text used, with
+its date. No outcome is reported that the register does not show.
+
+## 9. Costs and risks to state when asked
+
+- **The Free tier.** The instance pauses after three days without a write and is deleted after thirty days paused.
+  The Worker's daily write prevents that once deployed; if it ever pauses, the workbench hides itself and the site
+  is unaffected.
+- **Growth.** At the rate of October to December 2026 the graph reaches the Free tier's node limit in an estimated
+  2.5 to 6 months (`docs/engineering/93-neo4j-graph-api.md`). A paid tier is a separate decision of the founder's;
+  read the price on Neo4j's pricing page on the day and do not quote one from memory.
+- **Two accounts.** The production instance is under the repository owner's account and the UAT instance under the
+  project's account, because a Free account holds one instance.
+- **Attention.** Public pitches will draw readers to records that are drafts. The page says so; the texts above say
+  so too.

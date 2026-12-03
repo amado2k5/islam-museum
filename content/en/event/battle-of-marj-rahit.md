@@ -2,16 +2,17 @@
 id: event/battle-of-marj-rahit
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/battle-of-marj-rahit.md}
 ---
 ## Overview
-At the end of 64 AH a battle was fought at Marj Rahit, east of [[place/damascus|Damascus]], between Marwan ibn al-Hakam and the supporters of the Umayyads on one side, and the supporters of Abd Allah ibn al-Zubayr on the other. Victory went to Marwan. {cite:umayyad-birth-to-fall-2006 p. 30}
+Pada akhir tahun 64 H, terjadi pertempuran di Marj Rahit, sebelah timur [[place/damascus|Damaskus]], antara Marwan ibn al-Hakam dan para pendukung Umayyah di satu sisi, serta pendukung Abdullah ibn al-Zubayr di sisi lain. Kemenangan jatuh ke tangan Marwan. {cite:umayyad-birth-to-fall-2006 p. 30}
 
-The book holds that it was the beginning of the Umayyads' recovery of a state that had been very close to collapse. {cite:umayyad-birth-to-fall-2006 p. 30}
+Buku ini meyakini bahwa ini adalah awal dari pemulihan Umayyah dari sebuah negara yang sangat dekat dengan kehancuran. {cite:umayyad-birth-to-fall-2006 p. 30}
 
-The army of Ibn al-Zubayr in Syria was led by [[person/al-dahhak-ibn-qays-al-fihri|al-Dahhak ibn Qays al-Fihri]]. {cite:bakr-umayyad-state-1134715}
+Ia memimpin tentara Ibn al-Zubair di Suriah [[person/al-dahhak-ibn-qays-al-fihri|Al-Dahak bin Qais Al-Fihri]]. {cite:bakr-umayyad-state-1134715}
 
-The book gives the date in the Hijri calendar, and it has not been converted here.
+Buku tersebut menyebutkan tanggal tersebut dalam kalender Hijriah, dan tidak diubah di sini.
 
 ## In Khalifa ibn Khayyat
-[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] reports from Baqi, from al-Layth, that the battle of Rahit was in Dhu al-Hijja, two nights after the Feast of Sacrifice, 64. {cite:tarikh-khalifa-umari-1985 p. 253} He says they fought for twenty days before al-Dahhak ibn Qays was routed. {cite:tarikh-khalifa-umari-1985 p. 259}
+[[person/khalifa-ibn-khayyat|Khalifa bin Al-Khayyat]] Laporan dari Baqi dan Al-Layth menyatakan bahwa Pertempuran Rahit terjadi di Dhu al-Hijjah, dua malam setelah Pesta Kurban tahun 64. {cite:tarikh-khalifa-umari-1985 p. 253} Ia mengatakan mereka bertempur selama dua puluh hari sebelum Al-Dahak mengalahkan ibn Qays. {cite:tarikh-khalifa-umari-1985 p. 259}

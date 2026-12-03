@@ -2,10 +2,11 @@
 id: event/al-hadi-has-the-people-of-the-fort-make-room-for-his-men-before-adha-286
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-has-the-people-of-the-fort-make-room-for-his-men-before-adha-286.md}
 ---
 ## Overview
-Afterwards the men and companions with [[person/al-hadi-yahya-al-rassi|al-Hadi]] came and complained to him of how much they had ridden and the strain it put on them and their animals; it was the day before Adha. {cite:sira-hadi-ila-al-haqq p.176} He ordered the people of the fort to make room for them, so they emptied their houses and put their women in hair tents, and made room for those with al-Hadi, and he rested his animals for some days. {cite:sira-hadi-ila-al-haqq p.176}
+Setelah itu, para pria dan rekan dengan [[person/al-hadi-yahya-al-rassi|Al-Hadi]] Mereka datang dan mengeluh kepadanya tentang banyaknya perjalanan yang mereka lakukan dan tekanan yang dia berikan pada mereka dan hewan mereka; ini terjadi sehari sebelum Idul Fitri. {cite:sira-hadi-ila-al-haqq p.176} Ia memerintahkan penduduk benteng untuk memberi ruang bagi mereka, sehingga mereka mengosongkan rumah dan menempatkan istri mereka di tenda puisi, serta memberi ruang kepada mereka yang memiliki al-Hadi, yang menidurkan hewan peliharaannya selama beberapa hari. {cite:sira-hadi-ila-al-haqq p.176}
 
-## The marginal note
-The note in the manuscript says he ordered the houses emptied for the army and their people to go out to hair tents. {cite:sira-hadi-ila-al-haqq p.176} The book does not name the fort here; the context puts it in the [[place/najran|Najran]] district. Two poems follow: [[event/al-hadis-verses-of-the-hard-ride-and-the-call-to-banu-al-harith-286]].
+## Catatan pinggiran
+Catatan dalam naskah menyebutkan bahwa ia memerintahkan rumah-rumah dievakuasi agar tentara dan rakyatnya dapat pergi ke tenda puisi. {cite:sira-hadi-ila-al-haqq p.176} Buku ini tidak menyebutkan benteng di sini; konteksnya ditempatkan di dalamnya [[place/najran|Najran]] Lingkungan. Ikuti dua puisi: [[event/al-hadis-verses-of-the-hard-ride-and-the-call-to-banu-al-harith-286]].

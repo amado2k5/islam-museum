@@ -2,13 +2,14 @@
 id: event/jundishapur-aman
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/jundishapur-aman.md}
 ---
 ## Overview
-Al-Baladhuri relates that [[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]] made peace with the people of Jundaysabur on terms of safe conduct. {cite:futuh-buldan-maarif-1407}
+Al-Balduri menceritakan bahwa [[person/abu-musa-al-ashari|Abu Musa Al-Asharari]] Perdamaian tercapai dengan rakyat Gundaisapur dengan syarat perjalanan yang aman. {cite:futuh-buldan-maarif-1407}
 
-## The peace
-Abu Musa went to Jundaysabur, and its people were dismayed and asked for safe conduct. He made peace with them on condition that he would kill no one, take no one captive, and not touch their property, except for weapons. {cite:futuh-buldan-maarif-1407}
+## Perdamaian
+Abu Musa pergi ke Gondaisapur, di mana rakyatnya panik dan meminta jalan aman. Ia berdamai dengan mereka dengan syarat tidak ada yang dibunuh, tidak ada tawanan diambil, dan hanya senjata yang disentuh di properti mereka. {cite:futuh-buldan-maarif-1407}
 
-## Kalbaniyya
-A group of them went to Kalbaniyya, and Abu Musa sent [[person/al-rabi-ibn-ziyad-al-harithi|al-Rabi ibn Ziyad]] against them; he killed them and conquered it. The cavalry sought safe conduct, he granted it, and they became Muslims. {cite:futuh-buldan-maarif-1407}
+## Kalbaniyah
+Sekelompok dari mereka pergi ke Kalbaniyah, dan Abu Musa mengirim [[person/al-rabi-ibn-ziyad-al-harithi|Al-Rabi' bin Ziyad]] melawan mereka; dia membunuh mereka dan menyerbu mereka. Kavaleri mencari jalan aman, memberinya izin, dan mereka menjadi Muslim. {cite:futuh-buldan-maarif-1407}

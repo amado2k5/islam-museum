@@ -2,16 +2,17 @@
 id: event/umrah-of-jirana
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/umrah-of-jirana.md}
 ---
 
-## Summary
-An umra the Prophet performed in Dhu al-Qa'da of year 8 AH (February 630 CE) from [[place/al-jirana|al-Ji'rrana]] by night, after finishing the division of Hunayn's spoils; he circumambulated and ran at the Sacred House, confirmed Attab ibn Asid as governor of [[place/mecca|Mecca]], then turned back with his army to [[place/medina|Medina]] {cite:ibn-hisham-saqqa 4/143}.
+## Ringkasan
+Umrah yang dilakukan oleh Nabi dalam Dhu al-Qi'dah pada tahun 8 H (Februari 630 M) dari [[place/al-jirana|Al-Ja'rana]] Pada malam hari, setelah menyelesaikan pembagian rampasan Hunayn, ia mengelilingi dan Sa'i di Rumah Suci, dan Atab ibn Asid tetap menjadi komandan [[place/mecca|Mekah]], kemudian menutup dan kembali bersama pasukannya ke [[place/medina|Kota]] {cite:ibn-hisham-saqqa 4/143}.
 
-## The rites and the return
-The Prophet entered ihram for the umra from al-Ji'rrana by night, entered Mecca and performed the umra's rites — circumambulation and the run — then departed that same night, returning to al-Ji'rrana in the morning {cite:ibn-hisham-saqqa 4/143}.
+## Ritual dan pengunciannya
+Nabi memasuki Ihram untuk Umrah dari Al-Ja'arana pada malam hari, memasuki Mekah, melaksanakan ritual Umrah oleh Tawaf dan Sa'i, lalu pergi dari malamnya kembali ke Al-Ja'arana seperti Kaba'at. {cite:ibn-hisham-saqqa 4/143}.
 
-He ordered the spoils' remainder held at al-Ji'rrana, appointed Attab ibn Asid ibn Abi al-Is over Mecca and confirmed him as governor of the sanctuary, then the Messenger of God went on homeward to Medina in late Dhu al-Qa'da of year eight {cite:ibn-hisham-saqqa 4/143}.
+Ia memerintahkan sisa-sisa Fay', sehingga ia dipenjara di Majnah, dan menunjuk Atab ibn Asid ibn Abi al-'Ais sebagai penguasa Mekah serta menunjuknya sebagai gubernur Haram. Kemudian Rasulullah melakukan perjalanan dengan kafilah ke Madinah pada akhir Dhu al-Qi'dah pada tahun delapan {cite:ibn-hisham-saqqa 4/143}.
 
-## For young visitors
-After the fighting ended and the spoils were divided, the Prophet put on the ihram garments and visited the honoured Ka'ba in Mecca to perform the umra rites, then returned in peace with his companions to Medina.
+## Untuk pengunjung muda
+Setelah pertempuran berakhir dan kekayaan dibagi, Nabi mengenakan pakaian Ihram dan mengunjungi Ka'bah Suci di Mekah untuk melaksanakan upacara Umrah, lalu kembali dengan selamat bersama para sahabatnya ke Madinah.

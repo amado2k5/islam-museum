@@ -1,12 +1,13 @@
 ---
-id: "event/the-akil-side-deceive-al-qasims-army-with-an-offer-of-twenty-hostages-in-326-ah"
+id: event/the-akil-side-deceive-al-qasims-army-with-an-offer-of-twenty-hostages-in-326-ah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/the-akil-side-deceive-al-qasims-army-with-an-offer-of-twenty-hostages-in-326-ah.md}
 ---
 
 ## Overview
-The Akil side write to al-Qasim that they will hand over twenty captives and that Muslim will leave the town, and they ask the tribes for help. He agrees, his companions scatter, and they then attack him at dawn.
+Pihak 'Akil menulis kepada al-Qasim bahwa mereka akan menyerahkan dua puluh tawanan dan Muslim akan meninggalkan kota, meminta bantuan dari suku-suku tersebut. Al-Qa'im setuju, sehingga para rekannya bubar, lalu menyerangnya saat fajar.
 
 ## Detail
-The book says the Akil side and those with them deceived al-Qasim and his men. They wrote to him that they would hand him twenty captives and that Muslim would leave the town, and they sent to the tribes asking for their help and to stop the strife among them. He agreed, and they schemed against him until those with him scattered; then they attacked him at dawn when his army had broken up, and he fled to al-Ghayl. The book's own words about the deception are not repeated in this record.
+Kitab itu menyebutkan bahwa pihak Aqil dan mereka yang bersama mereka menipu al-Qasim dan pasukannya. Mereka menulis kepadanya bahwa mereka akan menyerahkan dua puluh tawanan dan Muslim akan meninggalkan kota, lalu mereka mengirim surat kepada suku-suku untuk meminta bantuan dan menghentikan konflik. Dia setuju, sehingga mereka bersekongkol melawannya sampai yang bersamanya tercerai-berai; kemudian mereka menyerangnya saat fajar ketika pasukannya bubar, dan dia melarikan diri ke Gael. Kata-kata dalam kitab tentang penipuan tidak diulang dalam catatan ini.

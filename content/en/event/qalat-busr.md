@@ -2,15 +2,16 @@
 id: event/qalat-busr
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/qalat-busr.md}
 ---
-## Summary
-al-Baladhuri, in *Futuh al-Buldan*, reports that [[person/uqba-ibn-nafi|Uqba ibn Nafi]] sent [[person/busr-ibn-abi-artat|Busr ibn Abi Artat]] to a fortress near Kairouan. He took it, killing and taking captives. It is known today as [[place/qalat-busr|the Fortress of Busr]], near a town called Mujana, by a silver mine. {cite:futuh-buldan-maarif-1407}
+## Ringkasan
+Al-Balduri, dalam *Penaklukan Negara*, menyebutkan bahwa [[person/uqba-ibn-nafi|Uqba bin Nafi]] Kirim [[person/busr-ibn-abi-artat|Basr bin Abi Artat]] ke sebuah benteng dekat Kairouan. Ia merebutnya, membunuh, dan menangkap tawanan. Benteng itu dikenal sekarang sebagai [[place/qalat-busr|Benteng Basr]], dekat sebuah kota bernama Majna, di sebelah tambang perak. {cite:futuh-buldan-maarif-1407}
 
-## Another report
-al-Baladhuri says that he heard from someone who mentioned that it was Musa ibn Nusayr who had sent Busr, and that Busr was eighty-two years old. {cite:futuh-buldan-maarif-1407}
+## Laporan lain
+Al-Baldhuri mengatakan ia mendengar dari seseorang yang menyebutkan bahwa Musa ibn Nusayr adalah orang yang mengirim Bisar, dan bahwa Bos berusia delapan puluh dua tahun. {cite:futuh-buldan-maarif-1407}
 
-## About Busr
-The author says that Busr was born a year before the Prophet's death. He adds that someone other than al-Waqidi claims that he narrated from the Prophet, and the author concludes with the words "and God knows best." {cite:futuh-buldan-maarif-1407}
+## Tentang penglihatan
+Penulis mengatakan bahwa Basar lahir setahun sebelum wafatnya Nabi. Ia menambahkan bahwa seseorang selain Al-Waqidi mengklaim telah menceritakan dari Nabi, dan penulis mengakhiri dengan ungkapan "Dan Allah yang paling tahu." {cite:futuh-buldan-maarif-1407}
 
-The date is disputed between the governorship of Uqba and that of Musa ibn Nusayr, and the data give no specific page for it.
+Tanggal tersebut diperdebatkan antara penguasa Uqba dan penguasa Musa ibn Nusayr, dan data tidak menyebutkan halaman khusus untuk tanggal tersebut.

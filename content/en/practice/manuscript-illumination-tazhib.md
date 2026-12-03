@@ -2,21 +2,15 @@
 id: practice/manuscript-illumination-tazhib
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/titley-persian-miniature-painting-1983 scan pp. 228, 232–235"
-  translator_of: content/ar/practice/manuscript-illumination-tazhib.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/manuscript-illumination-tazhib.md}
 ---
-## Summary
-Illumination is the art of decorating title pages, headings, verse divisions, colophons, dedications, borders and book covers; Norah Titley traces its origin to the simple decoration of vowel marks and of the circles separating verses in Qur'ans written by Arab calligraphers in the seventh and eighth centuries. {cite:titley-persian-miniature-painting-1983 p. 228} By the fourteenth century ornate palmettes and sunbursts decorated the borders of Qur'ans, and the arabesque had become inseparable from Islamic decoration. {cite:titley-persian-miniature-painting-1983 p. 228}
+## Ringkasan
+Penugasan emas adalah seni menghias halaman judul, judul, pemisah ayat, akhiran, dedikasi, catatan kaki, dan sampul buku. Nora Titley mengatakan asal-usulnya adalah dekorasi sederhana pada bentuk tanda dan lingkaran yang memisahkan ayat-ayat dalam Al-Qur'an yang ditulis oleh kaligrafer Arab pada abad ketujuh dan kedelapan. {cite:titley-persian-miniature-painting-1983 p. 228} Pada abad keempat belas, pinggiran Al-Quran menghiasi kipas palem dan kacamata hitam, dan noda menjadi bagian tak terpisahkan dari dekorasi Islam. {cite:titley-persian-miniature-painting-1983 p. 228}
 
-## The arabesque
-Titley derives the arabesque from the ornamentation of square Kufic script, when calligraphers added tendrils and scrolls to the tops of vertical letters; it is a design of leaves, and later flowers, always attached by their stalks to a tendril. {cite:titley-persian-miniature-painting-1983 p. 228} Artists of Iran, Turkey, India and Kashmir added their own characteristics to this originally Arab art, using it in religious and secular manuscripts alike. {cite:titley-persian-miniature-painting-1983 p. 228}
+## Sekuritisasi
+Titley percaya bahwa arabesque berasal dari dekorasi aksara Kufic persegi, ketika kaligrafer menambahkan garis dan gulungan pada kepala huruf yang tepat, dan pemetikannya adalah desain daun, lalu bunga, yang selalu ditempelkan pada batangnya dengan garis. {cite:titley-persian-miniature-painting-1983 p. 228} Seniman dari Iran, Turki, India, dan Kashmir menambahkan karakteristik mereka sendiri pada seni asal Arab ini, menghias manuskrip keagamaan dan sekuler dengan karya tersebut. {cite:titley-persian-miniature-painting-1983 p. 228}
 
-## Schools
-Titley notes that the academies of Shiraz under Iskandar Sultan and of Herat under Baysunghur, Shahrukh and Sultan Husayn produced the finest fifteenth-century illumination, Shiraz favouring deep maroon and Herat black. {cite:titley-persian-miniature-painting-1983 p. 233} Herat headings used lapis lazuli grounds; artists fleeing from Herat to Tabriz brought flowers into the arabesque; and Tabriz work passed to India under Humayun and to Istanbul after 1514. {cite:titley-persian-miniature-painting-1983 p. 235} Illumination was not confined to text pages but entered paintings themselves, on architecture, tents, saddlecloths and carpets. {cite:titley-persian-miniature-painting-1983 p. 232} {cite:titley-persian-miniature-painting-1983 p. 233}
+## Sekolah
+Titley mengingat bahwa kompleks Shiraz pada masa pemerintahan Iskandar Sultan dan Herat pada masa Baissinger, Shahrukh, dan Sultan Husayn menghasilkan lapisan emas terindah pada abad kelima belas, dan para dekorator Shiraz menyukai warna marun tua dan ornamen hitam Herat. {cite:titley-persian-miniature-painting-1983 p. 233} Lapis lazuli digunakan sebagai dasar kepala dalam manuskrip Herat, dan para seniman yang melarikan diri dari Herat ke Tabriz membawa bunga ke Tabriz untuk ditukar. Kemudian seni Tabriz pindah ke India selama masa pemerintahan Humayun dan ke Istanbul setelah tahun 1514 M. {cite:titley-persian-miniature-painting-1983 p. 235} Lapisan emas tidak terbatas pada halaman-halaman teks; gambar-gambar itu sendiri dimasukkan ke dalam bangunan, tenda, pelana, dan karpet. {cite:titley-persian-miniature-painting-1983 p. 232} {cite:titley-persian-miniature-painting-1983 p. 233}

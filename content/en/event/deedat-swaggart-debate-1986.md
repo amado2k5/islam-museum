@@ -2,17 +2,18 @@
 id: event/deedat-swaggart-debate-1986
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/deedat-swaggart-debate-1986.md}
 ---
-## Summary
-The 1986 Baton Rouge debate between Ahmed Deedat and Jimmy Swaggart on 'Is the Bible the Word of God?' — the most printed and transcribed debate of the modern era. {cite:answering-islam-debates-index}
+## Ringkasan
+Perdebatan Baton Rouge tahun 1986 antara Ahmed Deedat dan Jimmy Swaggert dalam "Apakah Alkitab Firman Tuhan?" — debat cetak dan transkripsi paling terkenal di era modern. {cite:answering-islam-debates-index}
 
-## Subject and arguments
-Deedat challenged that the Bible in circulation is God's own revelation, arguing from variant versions and textual history; Swaggart defended the inspiration of the two Testaments and the doctrine of Christ. The full transcript and video spread so widely that the debate became the model method on which the next generation of Muslim debaters measured itself.
+## Topik dan Argumen
+Deedat menantang klaim bahwa buku yang beredar di kalangan Kristen adalah wahyu Allah sendiri, dengan mengutip perbedaan dalam penyalinan dan tanggal teks, dan Swaggert membela wahyu dua perjanjian dan doktrin Kristus. Transkripsi lengkap dan rekaman visual menjadi luas, menjadikan debat sebagai metode model yang digunakan oleh generasi debater Muslim setelahnya.
 
 ## The exchange — what each side said
-- **Deedat (opening case)**: the Bible in circulation has no unbroken divine chain: differing versions and contested passages (the longer ending of Mark, the woman taken in adultery), divergent manuscript families — so it is 'the word of God *in* it', not the word of God itself.
-- **Swaggart**: defended the plenary inspiration of both Testaments — God preserved His word through the copyists, and the Bible testifies of itself.
-- **Deedat (rebuttal)**: the textual differences run deeper than translation — content varies between manuscripts, breaking the continuous attestation a claim of revelation requires.
-- **Swaggart (rebuttal)**: affirmed New Testament reliability and the weight of manuscript witnesses, answering the definitional argument: the true text survives in the totality of the evidence.
-- **The public verdict**: no adjudicator; the printed booklet and recording spread so widely the debate itself became the contending text on both sides. {cite:answering-islam-debates-index}
+- **Deedat (Debat Pembuka)**: Tidak ada rantai transmisi ilahi yang terbukti untuk buku yang beredar: salinan yang berbeda dan bagian-bagian yang diperdebatkan (akhir dari Markus yang Terpanjang, Seorang Wanita dalam Perzinahan) dan salinan manuskrip yang bertentangan, sehingga kata-kata itu adalah "kata-kata Tuhan di dalamnya," bukan "firman Tuhan" itu sendiri.
+- **Swagrat**: Dia membela wahyu dua perjanjian secara harfiah, mengklaim bahwa Allah menjaga firman-Nya melalui para ahli Taurat, dan bahwa Kitab itu sendiri menjadi saksi.
+- **Didat (Tanggapan)**: Perselisihan tekstual diperparah bukan oleh perbedaan terjemahan tetapi oleh perbedaan isi antar manuskrip, dan dengan menantang frekuensi atribusi yang diperlukan pada wahyu.
+- **Swaggert (Tanggapan)**: Ia mengonfirmasi keandalan Perjanjian Baru dan banyaknya saksi manuskrip, serta membantah argumen definitif: teks sebenarnya disimpan dalam koleksi bukti.
+- **Pemecatan Publik**: Tidak ada putusan yang diumumkan; brosur dan pendaftaran tersebar, menjadikan 'debat' sebagai teks yang bersaing bagi kedua belah pihak. {cite:answering-islam-debates-index}

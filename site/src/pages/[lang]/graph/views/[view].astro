@@ -1,0 +1,147 @@
+---
+// Views of the graph: one page per way of drawing what the museum's graph service returns (docs/adr/0003,
+// docs/engineering/93 section 13), and one page on taking the graph into a reader's own tools.
+//
+// What is static, and read without JavaScript or the graph service: what the view is for, how to read it, what it
+// does not show, and which open-source library draws it. That part is indexed by search (data-pagefind-body).
+// What needs both: the drawing (site/public/shell/graph-views.js and graph-views.css, plain files loaded by these
+// pages only), which stays hidden until the graph service answers its health check.
+//
+// The one address the script calls is in data-api: /v1/graph/ on the API host. In UAT the site Worker's host rewrite
+// turns it into the UAT API host, like every other link to the API.
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import PageHeader from "../../../../components/PageHeader.astro";
+import { ui, LANGS, type Lang } from "../../../../lib/i18n";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { repoPath } from "../../../../lib/paths";
+import { VIEWS, LIBRARIES, viewKey, SCRIPT_STRINGS, DEFAULTS, API, REPO } from "../../../../lib/graph-views";
+
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => [...VIEWS.map((v) => v.id), "tools"].map((view) => ({ params: { lang, view }, props: { lang, view } })));
+}
+const { lang, view } = Astro.props as { lang: Lang; view: string };
+const T = ui(lang);
+const V = T.views, W = T.workbench;
+const dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
+const key = viewKey(view);
+const title = V[`${key}_title`], lede = V[`${key}_lede`];
+const meta = VIEWS.find((v) => v.id === view);
+// The two plain files are named with a hash of their content, so a page is always run by the script it was built with.
+const assetVersion = (file: string) => createHash("sha256").update(readFileSync(repoPath("site", "public", "shell", file))).digest("hex").slice(0, 10);
+const rel = Object.fromEntries(Object.entries(W).filter(([k]) => k.startsWith("rel_")).map(([k, v]) => [k.slice(4), v]));
+const config = {
+  lang, dir, classes: T.class, rel: { ...rel, other: V.rel_other }, defaults: DEFAULTS,
+  t: Object.fromEntries(SCRIPT_STRINGS.map((k) => [k, V[k]])),
+};
+const picker = (label: string, kinds = "") => ({ label, kinds });
+const crumbs = [{ label: T.nav.home, href: `/${lang}/` }, { label: T.graph.title, href: `/${lang}/graph/` }, { label: V.title, href: `/${lang}/graph/views/` }, { label: title }];
+---
+<BaseLayout lang={lang} title={title} description={lede} path={`/${lang}/graph/views/${view}/`}>
+  <link rel="stylesheet" href={`/shell/graph-views.css?v=${assetVersion("graph-views.css")}`} slot="head" />
+  <PageHeader title={title} lede={lede} crumbs={crumbs} crumbsLabel={T.entity.breadcrumb} />
+
+  <div class="wrap" style="padding-block:20px 30px">
+    {meta && (
+      <Fragment>
+        <p class="ui muted" data-gv-offline hidden role="status">{V.offline} <a href={`/${lang}/graph/`}>{V.open_constellation}</a></p>
+
+        <div class={`gv ui gv-${view}`} data-graph-view={view} data-api={API} hidden data-pagefind-ignore>
+          {meta.controls !== "none" && (
+            <form class="gv-bar" data-gv-form role="search">
+              {meta.controls !== "galaxy" && (
+                <label class="gv-field">
+                  <span>{meta.controls === "scholar" ? V.scholar : V.record}</span>
+                  <input type="text" data-gv-input data-id="" data-kinds={meta.controls === "scholar" ? "person" : ""} dir="auto" autocomplete="off" placeholder={V.search_placeholder} role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="gv-suggest" />
+                  <ul class="gv-suggest" id="gv-suggest" data-gv-suggest role="listbox" aria-label={V.suggestions} hidden></ul>
+                </label>
+              )}
+              {view === "3d" && <label class="gv-field"><span>{V.hops}</span><select data-gv-depth><option value="1" selected>1</option><option value="2">2</option></select></label>}
+              {view === "timeline" && <label class="gv-field"><span>{V.generations}</span><select data-gv-depth><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select></label>}
+              {view === "matrix" && (
+                <label class="gv-field"><span>{V.order}</span>
+                  <select data-gv-order><option value="kind">{V.order_kind}</option><option value="degree">{V.order_degree}</option><option value="century">{V.order_century}</option><option value="name">{V.order_name}</option></select>
+                </label>
+              )}
+              {view === "galaxy" && (
+                <Fragment>
+                  <label class="gv-field"><span>{V.size}</span><select data-gv-size>{[500, 1000, 2000, 3000].map((n) => <option value={n} selected={n === 1000}>{n}</option>)}</select></label>
+                  <label class="gv-check"><input type="checkbox" data-gv-mentions /> {V.with_mentions}</label>
+                  <label class="gv-field"><span>{V.find}</span>
+                    <input type="search" data-gv-find list="gv-names" dir="auto" autocomplete="off" placeholder={V.search_placeholder} />
+                    <datalist id="gv-names" data-gv-names></datalist>
+                  </label>
+                </Fragment>
+              )}
+              <button type="submit" class="btn btn-lapis">{V.go}</button>
+              {view === "3d" && <button type="button" class="gv-mini" data-gv-spin aria-pressed="false">{V.spin}</button>}
+            </form>
+          )}
+          <p class="gv-status" data-gv-status role="status" aria-live="polite"></p>
+          <div class="gv-body">
+            {meta.canvas
+              ? <div class="gv-stage" data-gv-stage role="img" aria-label={V.canvas_label}></div>
+              : <div class="gv-stage" data-gv-stage></div>}
+            <aside class="gv-card" data-gv-card aria-live="polite"><p class="gv-muted">{view === "shape" ? V.shape_card : V.card_empty}</p></aside>
+          </div>
+          <div class="gv-legend" data-gv-legend></div>
+          <div class="gv-tools" data-gv-tools hidden></div>
+          <details class="gv-table" data-gv-table hidden><summary>{V.table_title}</summary><div data-gv-table-body></div></details>
+        </div>
+
+        <section class="gv-about reading ui-body" data-pagefind-body>
+          <h2>{V.what}</h2>
+          <p>{V[`${key}_what`]}</p>
+          <h2>{V.how}</h2>
+          <p>{V[`${key}_how`]}</p>
+          <h2>{V.limits}</h2>
+          <p>{V.limits_body}</p>
+          <p class="gv-credit ui">{V.built_with} {meta.libraries.map((id, i) => { const l = LIBRARIES.find((x) => x.id === id)!; return <Fragment>{i > 0 && ", "}<a href={l.url} rel="noopener">{l.name}</a> {l.version} <span dir="ltr">({l.licence})</span></Fragment>; })}.</p>
+        </section>
+      </Fragment>
+    )}
+
+    {view === "tools" && (
+      <section class="gv-about reading ui-body" data-pagefind-body>
+        <h2>{V.tools_gephi_h}</h2>
+        <p>{V.tools_gephi} <a href="https://lite.gephi.org/" rel="noopener">lite.gephi.org</a></p>
+        <h2>{V.tools_files_h}</h2>
+        <p>{V.tools_files}</p>
+        <h2>{V.tools_neo4j_h}</h2>
+        <p>{V.tools_neo4j}</p>
+        <p class="ui"><a href={REPO} rel="noopener">{V.tools_repo}</a> · <a href={`${REPO}/blob/main/docs/developers/GRAPH_SCHEMA_AND_INGESTION.md`} rel="noopener"><span dir="ltr">docs/developers/GRAPH_SCHEMA_AND_INGESTION.md</span></a> · <span dir="ltr">docker/neo4j/</span></p>
+        <h2>{V.tools_mcp_h}</h2>
+        <p>{V.tools_mcp}</p>
+        <p class="ui"><a href={`${REPO}/blob/main/docs/developers/MULTI_HOP_API_AND_MCP_GUIDE.md`} rel="noopener">{V.tools_guide}</a> · <span dir="ltr">{API}/mcp</span></p>
+        <h2>{V.tools_libs_h}</h2>
+        <p>{V.tools_libs}</p>
+        <table class="gv-t">
+          <thead><tr><th scope="col">{V.library}</th><th scope="col">{V.licence}</th><th scope="col">{V.used_for}</th></tr></thead>
+          <tbody>
+            {LIBRARIES.map((l) => (
+              <tr>
+                <td><a href={l.url} rel="noopener"><span dir="ltr">{l.name} {l.version}</span></a></td>
+                <td><span dir="ltr">{l.licence}</span></td>
+                <td>{l.views.map((v) => v === "workbench" ? V.workbench_title : V[`${viewKey(v)}_title`]).join(lang === "ar" || lang === "ur" ? "، " : ", ")}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <h2>{V.tools_not_h}</h2>
+        <p>{V.tools_not}</p>
+      </section>
+    )}
+
+    <nav aria-label={V.all_views}>
+      <ul class="gv-nav ui">
+        <li><a class="gv-mini" href={`/${lang}/graph/views/`}>{V.all_views}</a></li>
+        <li><a class="gv-mini" href={`/${lang}/graph/workbench/`}>{V.workbench_title}</a></li>
+        {VIEWS.map((v) => <li><a class="gv-mini" href={`/${lang}/graph/views/${v.id}/`} aria-current={v.id === view ? "page" : undefined}>{V[`${viewKey(v.id)}_title`]}</a></li>)}
+        <li><a class="gv-mini" href={`/${lang}/graph/views/tools/`} aria-current={view === "tools" ? "page" : undefined}>{V.tools_title}</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  {meta && <script type="application/json" id="gv-config" set:html={JSON.stringify(config).replace(/</g, "\\u003c")}></script>}
+  {meta && <script is:inline src={`/shell/graph-views.js?v=${assetVersion("graph-views.js")}`} defer></script>}
+</BaseLayout>

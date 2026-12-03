@@ -2,7 +2,9 @@
 id: listing/cambridge-muslim-college
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/listing/cambridge-muslim-college.md}
 ---
-## Overview
-A British college founded in 2009 by Timothy Winter (Abdal Hakim Murad), teaching the Islamic sciences alongside modern subjects. {cite:wikidata}
+
+## Ringkasan
+Perguruan tinggi Inggris yang didirikan oleh Timothy Winter (Abdul Hakim Murad) pada tahun 2009; sekolah ini mengajarkan ilmu Islam bersamaan dengan ilmu pengetahuan modern. {cite:wikidata}

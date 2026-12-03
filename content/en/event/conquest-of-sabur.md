@@ -2,10 +2,11 @@
 id: event/conquest-of-sabur
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/conquest-of-sabur.md}
 ---
 ## Overview
-al-Baladhuri relates that [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As]] came to Sabur in 23 AH, and it is also said 24 AH, and found its people in awe of the Muslims. The brother of Shahrak saw in a dream a man of the Arabs stripping him of his shirt, so he asked for safe-conduct and peace. Uthman made peace with him on condition that no one be killed or taken captive, that he have a dhimma, and that he pay money in advance. {cite:futuh-buldan-maarif-1407}
+Al-Baldhouri menceritakan bahwa [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As]] Ia datang ke Sabour pada tahun 23 H, juga dikatakan pada tahun 24 H, dan mendapati rakyatnya terkejut di antara umat Muslim. Saudara Shahrak melihat dalam mimpi seorang pria Arab melepas bajunya, sehingga ia meminta perjalanan yang aman dan damai. Uthman berdamai dengannya dengan syarat ia tidak akan membunuh atau menangkap siapa pun, memiliki kepercayaan, dan uang itu dibayarkan di muka. {cite:futuh-buldan-maarif-1407}
 
-## The breach and the conquest
-Then the people of Sabur broke the covenant, and [[person/abu-musa-al-ashari|Abu Musa]] took it by force in 26 AH, with Uthman ibn Abi al-As in his vanguard. The city is [[place/sabur|Sabur]]. {cite:futuh-buldan-maarif-1407}
+## Penetrasi dan pembukaan
+Kemudian rakyat Sabor melanggar perjanjian, dan [[person/abu-musa-al-ashari|Abu Musa]] Ia merebutnya dengan paksa pada tahun 26 H, dengan Uthman ibn Abi al-As di garis depan. Madinah adalah [[place/sabur|Sapur]]. {cite:futuh-buldan-maarif-1407}

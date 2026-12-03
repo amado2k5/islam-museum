@@ -202,6 +202,8 @@ The front doors over the one graph, with their status, what each has and what it
 | Inventions Browser | live, 58 inventions | waves of 100, chains and maps |
 | Modern Islam Browser | Phase 1 done | pilot and first deploy, then waves (plan 26 §6) |
 | Companions Browser | live pages, 606 Companions (plan 29) | sourced enrichment from the Companion dictionaries, batches of 25 |
+| The Living Archive (graph workbench, ADR 0003) | built 3 Dec 2026; waits on the founder's deploy of the graph service | the record-page chip and the perspectives link once the service is live; more teacher-student relations from the tabaqat books (689 on record) |
+| Views of the graph (3D, generations timeline, relation grid, shape, whole graph, tools; `docs/engineering/93` section 13) | built 3 Dec 2026; waits on the founder's deploy of the graph service and on translation of its strings into five languages | |
 | Genealogies, Peoples, Butun and Prophets' Tree Browser | built 19 Nov 2026, draft records | human read of drafts; mentions edges on the strongest passages; more tribes/butun waves |
 | Education | E1 live | E2 to E5 on approval |
 

@@ -9,8 +9,8 @@ label:
 roles: [qadi, jurist, teacher]
 gender: male
 summary:
-  ar: "بطاقة أولية لفضيل بن علي الجمالي، القاضي والعالم العثماني، توفي سنة ١٥٨٣م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Fudayl ibn Ali al-Jamali, the Ottoman scholar and qadi, d. 1583; the biographical entry is not yet checked on the page."
+  ar: "فضيل بن علي بن أحمد بن محمد الجمالي، فقيه حنفي من العلماء بالفرائض، تركي الأصل، ولي قضاء بغداد ثم حلب، ومات باستنبول سنة 991هـ؛ من كتبه «الضمانات» في أربعة مجلدات {cite:al-aalam vol. 5 p. 153}."
+  en: "Fudayl ibn Ali ibn Ahmad ibn Muhammad al-Jamali, a Hanafi jurist and scholar of inheritance law of Turkish origin, judge of Baghdad and then of Aleppo, who died in Istanbul in 991 AH; among his books is al-Damanat in four volumes {cite:al-aalam vol. 5 p. 153}."
   es: "Ficha de borrador para Fudayl ibn Ali al-Jamali, el erudito y cadí otomano, fallecido en 1583; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche de candidature pour Fudayl ibn Ali al-Jamali, érudit et cadi ottoman, mort en 1583; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "فضیل بن علی الجمالی، عثمانی عالم اور قاضی کے لیے کارڈ کا مسودہ، ڈی۔ 1583; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
@@ -23,6 +23,7 @@ relations:
   - { type: born_in, target: place/aksaray-q182025, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 sources: [source/al-aalam]
+traditions: [sunni-hanafi]
 external_ids:
   wikidata: Q67463839
 provenance:
@@ -50,3 +51,5 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/al-aalam]
+born: { edtf: "1514", hijri: "0920", calendar: julian, precision: year, status: tradition, derived: true, note: "920 - 991 AH = 1514 - 1583 CE as printed by al-Zirikli, al-A'lam vol. 5 p. 153.", sources: [source/al-aalam] }
+died: { edtf: "1583", hijri: "0991", calendar: julian, precision: year, status: tradition, derived: true, note: "He died in Istanbul; al-Zirikli, al-A'lam vol. 5 p. 153.", sources: [source/al-aalam] }

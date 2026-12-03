@@ -2,7 +2,9 @@
 id: question/who-was-masudi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/who-was-masudi.md}
 ---
-## Overview
-Abu al-Hasan al-Mas'udi (c. 896–956) was a historian and geographer of Baghdad. He wrote Muruj al-Dhahab, and he was among the pioneers of comparative cultural history. {cite:wikidata}
+
+## Ringkasan
+Abu al-Hasan al-Mas'udi (sekitar 896–956) adalah seorang sejarawan dan ahli geografi Baghdadi; pemilik Muruj al-Dhahab dan pelopor sejarah budaya komparatif. {cite:wikidata}

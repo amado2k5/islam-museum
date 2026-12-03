@@ -1,13 +1,13 @@
 ---
 id: building/pest-grand-mosque-inner-city-church
 lang: en
-source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-01, source: content/es/building/pest-grand-mosque-inner-city-church.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/pest-grand-mosque-inner-city-church.md}
 ---
 ## Overview
-The Church of the Blessed Virgin Mary, next to the Isabel Bridge in Pest, was known under the Ottomans as the Kebir (Great) Mosque; a minaret was added after it was converted into a mosque in the name of Suleiman the Magnificent, following his conquest of the castle. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 71}
+Gereja Perawan Maria yang Terberkati, di sebelah Jembatan Isabel di Best, dikenal pada era Ottoman sebagai Masjid Agung (Kabir); sebuah menara masjid ditambahkan setelah diubah menjadi masjid yang dinamai Salomo Agung setelah penaklukan benteng tersebut. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 71}
 
-## History
-When Ottoman rule ended, the minaret was demolished and became a church again; inside there is a mihrab from its time as a mosque and a hand-painted inscription, discovered during the recent restoration, which reads "Allah, Muhammad, Ali." {cite:yilmaz-ottoman-architecture-hungary-2024 p. 71}
+## Sejarah
+Ketika pemerintahan Ottoman berakhir, menara tersebut dihancurkan dan dijadikan gereja kembali; di dalamnya terdapat mihrab dari masa masjid dan sebuah prasasti tangan yang ditemukan selama restorasi modern, bertuliskan "Allah, Muhammad, Ali." {cite:yilmaz-ottoman-architecture-hungary-2024 p. 71}

@@ -2,10 +2,11 @@
 id: event/yaqut-khwarazm-616
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/yaqut-khwarazm-616.md}
 ---
-## Summary
-In 616/1219 Yaqut was forced to leave Marw for fear of the Mongols and their savage treatment of scholars and libraries {cite:mawsuat-a3lam-ulama-adaba p. 278}. He toured Khurasan — Balkh, Marw al-Rudh, Herat — then went to Nasa and on to Khwarazm {cite:encyclopaedia-of-islam-2 vol. 11 p. 265}.
+## Ringkasan
+Pada tahun 616/1219, Yaqut terpaksa meninggalkan Maru karena takut pada Mongol dan perlakuan brutal mereka terhadap para sarjana dan perpustakaan {cite:mawsuat-a3lam-ulama-adaba p. 278}. Ia melakukan tur ke Khorasan — Balkh, Marw al-Rawd, Herat — lalu pergi ke NASA dan kemudian ke Khwarezm {cite:encyclopaedia-of-islam-2 vol. 11 p. 265}.
 
-## The frozen inkwell
-He reached Jurjaniyya in the bitterest cold and tried to write and compose, but could not. He says: 'I strove to write something there, but the frozen inkwell would not let me until I brought it near the fire and thawed it; and when I brought the drinking cup near my lips it stuck to them, frozen' {cite:mawsuat-a3lam-ulama-adaba p. 278}.
+## Tinta beku
+Dia tiba di Georgia dalam cuaca dingin yang parah dan mencoba menulis serta menulis, tapi tidak bisa. Dia berkata: 'Saya mencoba menulis sesuatu di sana, tapi tinta beku tidak mengizinkan sampai saya membawanya ke api dan mencairkannya; dan ketika dia mendekatkan cangkir minum ke bibir saya, itu menempel di bibirnya, membeku.' {cite:mawsuat-a3lam-ulama-adaba p. 278}.

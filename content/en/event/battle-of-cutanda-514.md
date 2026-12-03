@@ -2,12 +2,13 @@
 id: event/battle-of-cutanda-514
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/battle-of-cutanda-514.md}
 ---
 ## Overview
-al-Maqqari mentions the battle of Cutanda in 514 AH. Cutanda is in the district of Dorqa in the lands of Saragossa, in the Upper Frontier. The defeat fell on the Muslims. {cite:nafh-tib-maqqari p.465}
+Al-Maqri menyebutkan Pertempuran Kotanda pada tahun 514 H. Kotanda terletak di wilayah Dorca di tanah Zaragoza, di perbatasan atas. Umat Muslim dikalahkan. {cite:nafh-tib-maqqari p.465}
 
-## The losses
-About twenty thousand of the volunteers were killed in it, and none of the regular army was killed. The Muslims were under the command of the amir Ibrahim ibn Yusuf ibn Tashfin. Among those lost there was [[person/al-sadafi|Abu Ali al-Sadafi]], who had gone out to raid. {cite:nafh-tib-maqqari p.465}
+## Kerugian
+Sekitar dua puluh ribu sukarelawan tewas, dan tidak ada tentara reguler yang tewas. Muslim berada di bawah komando Pangeran Ibrahim ibn Yusuf ibn Tashfin. Di antara yang hilang adalah [[person/al-sadafi|Abu Ali al-Sadafi]], yang keluar untuk menyerang mereka. {cite:nafh-tib-maqqari p.465}
 
-Several have said that the army withdrew to Valencia, and that the judge [[person/abu-bakr-ibn-al-arabi-qadi|Abu Bakr Ibn al-Arabi]] was there. When he was asked about his condition, he answered with a well-known Maghribi proverb whose meaning is that he had lost everything he had. {cite:nafh-tib-maqqari p.465}
+Beberapa orang mengatakan tentara mundur ke Valencia, dan hakim [[person/abu-bakr-ibn-al-arabi-qadi|Abu Bakr ibn al-Arabi]] Dia ada di sana. Ketika ditanya tentang kondisinya, dia menjawab dengan peribahasa Maroko yang terkenal bahwa dia kehilangan semua yang dimilikinya. {cite:nafh-tib-maqqari p.465}

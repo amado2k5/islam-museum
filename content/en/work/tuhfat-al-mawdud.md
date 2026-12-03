@@ -2,9 +2,10 @@
 id: work/tuhfat-al-mawdud
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/tuhfat-al-mawdud.md}
 ---
 
-## Overview
+## Ringkasan
 
-Tuhfat al-Mawdud bi-Ahkam al-Mawlud by Ibn Qayyim al-Jawziyya (d. 751 AH), on the rulings of the newborn — 'aqiqa, naming and the like; Hajji Khalifa lists it under the title 'Ahkam al-Mawlud' {cite:kashf-zunun-furqan p. 215}.
+Tuhfat al-Mawdud bi Ahkam al-Mawlood oleh Ibn Qayyim al-Jawziyyah (wafat 751 H), mengenai putusan al-Walid min 'aqiqah, penamaan, dan sejenisnya; Haji Khalifa menyebutnya 'Ahkam al-Mawlood' {cite:kashf-zunun-furqan p. 215}.

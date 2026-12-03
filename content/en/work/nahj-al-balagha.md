@@ -2,12 +2,13 @@
 id: work/nahj-al-balagha
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/nahj-al-balagha.md}
 ---
 ## Overview
-A collection of the sayings of Ali ibn Abi Talib, and his selected words. {cite:shadharat-dhahab p.264-265}
+Kumpulan kata-kata Ali ibn Abi Talib dan kata-kata pilihannya. {cite:shadharat-dhahab p.264-265}
 
-## The dispute over its compiler
-Scholars disagree about it. It is said that it was compiled by al-Sharif al-Radi, and it is said that it was compiled by al-Sharif al-Murtada. It is also said that it is not the speech of Ali, and that the one who compiled it and attributed it to him is the one who composed it. Ibn Khallikan and Ibn al-Imad report these views as points of disagreement. {cite:shadharat-dhahab p.264-265}
+## Perselisihan mengenai penerjemahnya
+Para ulama berbeda pendapat tentang hal ini. Konon bahwa karya ini disusun oleh al-Sharif al-Radi, dan dikatakan disusun oleh al-Sharif al-Murtada. Dikatakan juga bahwa itu bukan berasal dari Khattab Ali, dan bahwa orang yang menyusun dan mengaitkannya dengannya adalah orang yang menulisnya. Ibn Khallikan dan Ibn al-Imad menyebut pendapat ini sebagai titik perselisihan. {cite:shadharat-dhahab p.264-265}
 
-What is not set out here: the position of modern studies and the position of the Shi'a on its attribution. A further source is needed.
+Yang tidak disebutkan di sini: posisi studi modern dan sikap Syiah terhadap atribusinya. Sumber tambahan diperlukan.

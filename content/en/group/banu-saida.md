@@ -2,18 +2,19 @@
 id: group/banu-saida
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-saida.md}
 ---
 ## Overview
-A branch of [[group/al-khazraj|al-Khazraj]]: Banu Sa'ida ibn Ka'b ibn al-Khazraj al-Akbar, the people of the well-known [[event/saqifa|Saqifa]]. {cite:samhudi-wafa-al-wafa p.220-222}
+Cabang dari [[group/al-khazraj|Al, Khazraj]]: Banu Sa'idah bin Ka'b bin Al-Khazraj adalah yang terbesar, Shu'b yang terkenal [[event/saqifa|gudang]]. {cite:samhudi-wafa-al-wafa p.220-222}
 
-## Their homes
-They were spread across four dwellings in Medina. Banu al-Harith and Banu Tha'laba lived between the market and Banu Damra, east of the market on the side of Syria. There was a village by the well of Bid'a in the middle of their houses. Banu Abi Khuzayma, the kin of [[person/sad-ibn-ubada|Sa'd ibn Ubada]], lived at the Jarar of Sa'd. Banu Waqash and Banu Anan lived in the house of "Banu Tarif", between al-Madda and the Jarar of Sa'd. {cite:samhudi-wafa-al-wafa p.220-222}
+## rumah mereka
+Bunga tersebut dibagi ke empat tempat tinggal di kota. Banu al-Harith dan Banu Dhalba tinggal di antara pasar dan Banu Damra, di sebelah timur pasar di sisi Suriah. Ada sebuah desa di sebelah sumur Bid'ah di tengah rumah mereka. Banu Abi Khuzaymah, dari anak-anak [[person/sad-ibn-ubada|Saad bin Obada]], mereka tinggal di Jarrar Sa'd. Banu Waqsh dan Banu Anan tinggal di rumah "Bani Tarif" di antara Al-Mada dan Jarrar Saad. {cite:samhudi-wafa-al-wafa p.220-222}
 
-Al-Samhudi considers it likely that [[place/saqifat-bani-saida|their Saqifa]] was at the Jarar of Sa'd. {cite:samhudi-wafa-al-wafa p.220-222}
+Al-Samhoudi menganggap kemungkinan besar [[place/saqifat-bani-saida|Gudang mereka]] Ada traktor di traktor Saad. {cite:samhudi-wafa-al-wafa p.220-222}
 
-## The fortress of Mu'arrith
-They built the fortress "Mu'arrith", the last fortified house built in Medina. When the Prophet arrived they were building it, and they asked his leave to finish it, and he gave it. {cite:samhudi-wafa-al-wafa p.220-222}
+## Benteng Al-Ma'arth
+Mereka membangun benteng "Al-Ma'arith," rumah benteng terakhir yang dibangun di kota itu. Ketika Nabi tiba, mereka sedang membangunnya dan meminta izin untuk menyelesaikannya, maka Nabi memberikannya. {cite:samhudi-wafa-al-wafa p.220-222}
 
-## Their rank among the Ansar houses
-In the excellence of the sound report, they are fourth among the houses of the Ansar. {cite:sahih-al-bukhari 3807}
+## Status mereka di antara keluarga pendukung
+Dalam hal kualitas laporan audio, mereka menempati peringkat keempat di antara rumah Ansar. {cite:sahih-al-bukhari 3807}

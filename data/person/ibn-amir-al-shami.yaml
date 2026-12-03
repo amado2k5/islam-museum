@@ -9,8 +9,8 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لعبد الله بن عامر اليحصبي، قارئ الشام وقاضيها من القراء السبعة في القرن الثامن، توفي سنة ٧٣٦م؛ تذكره كتب القراءات والتراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abdallah ibn Amir al-Yahsibi, the reader of Damascus and its judge among the seven canonical readers in the eighth century, d. 736; the biographical entry is not yet checked on the page."
+  ar: "عبد الله بن عامر بن زيد، أبو عمران اليحصبي الشامي ⁦(8 - 118هـ)⁩، أحد القراء السبعة وقاضي دمشق في خلافة الوليد بن عبد الملك، مقرئ الشاميين {cite:al-aalam vol. 4 p. 95}."
+  en: "Abd Allah ibn Amir ibn Zayd, Abu Imran al-Yahsubi al-Shami (8-118 AH / 630-736 CE), one of the seven canonical reciters, judge of Damascus in the caliphate of al-Walid ibn Abd al-Malik, called by al-Dhahabi the reciter of the Syrians {cite:al-aalam vol. 4 p. 95}."
   es: "Ficha preliminar de Abdallah ibn Amir al-Yahsibi, lector de Damasco y juez entre los siete lectores canónicos del siglo VIII, fallecido en 736; la entrada biográfica aún no se ha revisado en la página."
   fr: "Fiche de projet pour Abdallah ibn Amir al-Yahsibi, le lecteur de Damas et son juge parmi les sept lecteurs canoniques au VIIIe siècle, mort en 736; l'entrée biographique n'est pas encore vérifiée sur la page."
   ur: "آٹھویں صدی میں سات اصولی قارئین کے درمیان دمشق کے قاری اور اس کے جج عبداللہ بن عامر ال یحسیبی کے لیے ڈرافٹ کارڈ، ڈی۔ 736; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
@@ -22,9 +22,11 @@ periods: [period/umayyad]
 born: { edtf: "0630", hijri: "0008", calendar: gregorian, precision: year, note: "From Wikidata Q5671436 (P569, a statement with a reference: P248=Q113504685), item revision 2562406177, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/damascus, confidence: low, note: "Associated with Damascus per the record's own summary text; relation type pending review.", sources: [source/al-aalam] }
+  - { type: died_in, target: place/damascus, sources: [source/al-aalam] }
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q5671436
+died: { edtf: "736", hijri: "0118", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
 provenance:
   layer: own-research
   source: "Wikidata candidate; book source: al-Zirikli, al-A'lam — entry not yet read on the page"

@@ -2,13 +2,14 @@
 id: event/khwarazmshah-baghdad-march
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/khwarazmshah-baghdad-march.md}
 ---
 ## Overview
-Al-Suyuti relates that [[person/muhammad-khwarazmshah|Khwarazm Shah]] stopped the Abbasid khutba in his lands and headed for Baghdad, reaching Hamadhan. {cite:tarikh-khulafa-minhaj-1434 p.687,694}
+Al-Suyuti menceritakan bahwa [[person/muhammad-khwarazmshah|Khwarazm Shah]] Ia menghentikan khotbah Abbasiyah di negerinya sendiri dan menuju Baghdad, tiba di Hamadan. {cite:tarikh-khulafa-minhaj-1434 p.687,694}
 
-## The snow
-A great snow fell on them for twenty days out of season. One of his close men told him that it was a wrath from God, because he had marched against the house of prophethood. He also heard that the Turkic peoples had gathered against him, and that was the reason he turned back, and [[person/al-nasir-billah|al-Nasir]] was spared his harm without a battle. {cite:tarikh-khulafa-minhaj-1434 p.687,694}
+## Salju
+Salju lebat turun di atas mereka selama dua puluh hari di luar musim. Salah satu rekan dekatnya mengatakan bahwa ini adalah murka Tuhan karena ia telah melawan Rumah Kenabian. Ia juga mendengar bahwa bangsa Turki telah berkumpul melawannya, dan karena itu ia mundur, dan [[person/al-nasir-billah|Al-Nasser]] Dia diselamatkan dari bahaya tanpa perlawanan. {cite:tarikh-khulafa-minhaj-1434 p.687,694}
 
-## The year 592 AH
-Al-Suyuti mentions that in this year he camped across the Jayhun with fifty thousand men and sent to the caliph asking for the sultanate and the return of the seat of the sultanate. The caliph pulled down the seat of the sultanate and sent his messenger back without an answer. {cite:tarikh-khulafa-minhaj-1434 p.687,694}
+## Tahun 592 AH
+Al-Suyuti menyebutkan bahwa pada tahun itu ia berkemah di seberang Sungai Jihun bersama lima puluh ribu orang dan mengirim surat kepada khalifah untuk meminta kesultanan dan pemulihan markas kesultanan. Khalifah menghancurkan kursi kesultanan dan mengirim utusannya kembali tanpa jawaban. {cite:tarikh-khulafa-minhaj-1434 p.687,694}

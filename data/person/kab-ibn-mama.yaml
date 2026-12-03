@@ -10,10 +10,9 @@ names:
   - { kind: full, lang: ar, value: "كعب بن مامة" }
 gender: male
 roles: [other]
-traditions: [sunni]
 summary:
-  ar: "من إياد في الجاهلية، عُرف بحسن الجوار حتى ضُرب به المثل: 'جار كجار أبي دؤاد'. {cite:nihayat-al-arab-nuwayri-vol3-scan p. 22}"
-  en: "Of the Iyad tribe in pre-Islamic times, known for good neighbourliness so that his name became a proverb: 'a neighbour like the neighbour of Abu Du'ad'. {cite:nihayat-al-arab-nuwayri-vol3-scan p. 22}"
+  ar: "كعب بن مامة بن عمرو بن ثعلبة الإيادي، أبو دؤاد، من إياد في الجاهلية، كريم يضرب به المثل في حسن الجوار: «جار كجار أبي دؤاد» و«أجود من كعب بن مامة»، وصاحب قصة الإيثار «اسق أخاك النمري»، وعدّه أبو عبيدة أحد أجواد العرب الثلاثة {cite:al-aalam vol. 5 p. 229} {cite:nihayat-al-arab-nuwayri-vol3-scan p. 22}."
+  en: "Ka'b ibn Mama ibn Amr ibn Tha'laba al-Ayadi, Abu Du'ad, of the Iyad in pre-Islamic times, a generous man who became a proverb for good neighbourliness - 'a neighbour like the neighbour of Abu Du'ad' and 'more generous than Ka'b ibn Mama' - the subject of the story of preferring another, 'give your brother the Namari a drink', and counted by Abu Ubayda among the three generous men of the Arabs {cite:al-aalam vol. 5 p. 229} {cite:nihayat-al-arab-nuwayri-vol3-scan p. 22}."
   ur: "جاہلیت میں ایاد کے ایک شخص، جو حسنِ ہمسائیگی میں مشہور تھے، یہاں تک کہ ان کا نام مثل بن گیا: 'ابو دؤاد کے ہمسائے جیسا ہمسایہ'۔ {cite:nihayat-al-arab-nuwayri-vol3-scan p. 22}"
   es: "De la tribu Iyad en tiempos preislámicos, conocido por su buena vecindad, tanto que su nombre se convirtió en un proverbio: «un vecino como el vecino de Abu Du'ad». {cite:nihayat-al-arab-nuwayri-vol3-scan p. 22}"
   fr: "Membre de la tribu des Iyades à l'époque préislamique, il était réputé pour sa bienveillance envers son prochain, au point que son nom est devenu un proverbe: « un voisin comme le voisin d'Abu Du'ad ». {cite:nihayat-al-arab-nuwayri-vol3-scan p. 22}"
@@ -23,10 +22,9 @@ wings: [people]
 themes: [literature]
 periods: [period/pre-islamic-arabia]
 regions: [arabia]
-born: { edtf: "590~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam" }
-died: { edtf: "600~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam" }
 relations:
   - { type: lived_in, target: place/hijaz, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/nihayat-al-arab-nuwayri-vol3-scan] }
-sources: [source/nihayat-al-arab-nuwayri-vol3-scan]
+  - { type: member_of, target: group/iyad, sources: [source/al-aalam] }
+sources: [source/nihayat-al-arab-nuwayri-vol3-scan, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Claude Haiku 5.5 (Nihayat vol. 3 proverbs, scan p. 22, from OCR; not image-checked)" }
 provenance: { layer: pd, source: "archive.org nefa03 (Nihayat al-Arab vol. 3), scan p. 22", generated_by: "Claude Haiku 5.5", model: "claude-haiku-5-5", run: "lib-nihayat-vol3-pp19-22" }

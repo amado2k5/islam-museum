@@ -2,10 +2,11 @@
 id: work/aqida-tahawiyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/aqida-tahawiyya.md}
 ---
 ## Overview
-"Al-Aqida al-Tahawiyya" (The Tahawi Creed), a short treatise on the creed of the People of the Sunna and the Community, written by Abu Ja'far [[person/al-tahawi|al-Tahawi]]. In it he states that it is the creed of the jurists of the community, Abu Hanifa, Abu Yusuf and Muhammad ibn al-Hasan. {cite:aqida-tahawiyya}
+"Iman Memasak," sebuah risalah singkat tentang ajaran Ahl al-Sunnah wa al-Jama'ah, ditulis oleh Abu Ja'far [[person/al-tahawi|Al-Tahawi]]. Disebutkan bahwa ini adalah ajaran para ahli hukum komunitas, Abu Hanifa, Abu Yusuf, dan Muhammad ibn al-Hasan. {cite:aqida-tahawiyya}
 
-## Its structure
-In the accepted edition it has about 134 numbered articles, on pages 7 to 32. It begins with an introduction that names the three jurists. Then come articles on the divine unity, the Qur'an, the vision of God, predestination, faith, the afterlife, the Companions and the caliphate. It ends with a statement on named sects, among them the anthropomorphists, the Mu'tazila, the Jahmiyya, the Jabriyya and the Qadariyya. {cite:aqida-tahawiyya}
+## Struktur
+Dalam edisi yang diterima, terdapat sekitar 134 artikel yang diberi nomor pada halaman 7 hingga 32. Artikel ini dimulai dengan pengantar yang menyebutkan tiga ahli hukum. Kemudian ada artikel tentang kesatuan ilahi, Al-Qur'an, visi Tuhan, takdir, iman, kehidupan setelah mati, Para Sahabat, dan Khalifah. Artikel ini diakhiri dengan pernyataan tentang sekte-sekte yang disebutkan, termasuk para inkarnasi, Mu'tazilit, Jahmiyya, Jabriyya, dan Qadiri. {cite:aqida-tahawiyya}

@@ -2,20 +2,21 @@
 id: event/death-of-mutasim
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-of-mutasim.md}
 ---
-## Overview
-[[person/al-mutasim-abi-ishaq|al-Mu'tasim]] died on Thursday, eleven nights before the end of Rabi' al-Awwal 227 AH, according to al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p. 523-524}
+## Ringkasan
+Meninggal [[person/al-mutasim-abi-ishaq|Al-Mu'tasim]] Kamis selama sebelas malam tersisa di Rabi' al-Awwal pada tahun 227 H, menurut Al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p. 523-524}
 
-## His last illness
-al-Suyuti relates that he said in his illness: "The stratagem is gone, and there is no stratagem left." In another account he began to say: "I am being taken from among this creation." {cite:tarikh-khulafa-minhaj-1434 p. 523-524}
+## Dalam penyakit fatalnya
+Al-Suyuti melaporkan bahwa ia berkata tentang penyakitnya: "Trik itu hilang, jadi tidak ada tipu muslihat." Dalam pernyataan lain, ia berkata: "Saya diambil dari antara bangsa ini." {cite:tarikh-khulafa-minhaj-1434 p. 523-524}
 
-al-Suyuti says that he had resolved to march to the far west, to rule the lands that had not entered the rule of the Banu al-Abbas. He said to Ahmad ibn al-Khasib that the Banu Umayya had ruled, and that they had an Umayyad amir in al-Andalus. Then his illness grew severe and he died. {cite:tarikh-khulafa-minhaj-1434 p. 523-524}
+Al-Suyuti menyebutkan bahwa ia bertekad untuk bergerak ke barat jauh guna memerintah wilayah yang belum berada di bawah pemerintahan Abbasiyah. Ia memberitahu Ahmad ibn al-Khasib bahwa Umayyah telah memerintah, dan mereka memiliki gubernur Umayyah di al-Andalus. Kemudian penyakitnya memburuk dan ia meninggal. {cite:tarikh-khulafa-minhaj-1434 p. 523-524}
 
-The Gregorian date is derived from the Hijri date.
+Kalender Gregorian berasal dari kalender Hijriah.
 
 ## In Khalifa ibn Khayyat
-[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] says al-Mu'tasim died on Thursday, eleven nights before the end of Rabi' al-Awwal, 227, and al-Wathiq received the oath. {cite:tarikh-khalifa-umari-1985 p. 478}
+Sebutan [[person/khalifa-ibn-khayyat|Khalifa bin Khayyat]] Al-Mu'tasim wafat pada hari Kamis, sebelas hari setelah bulan Rabi' al-Awwal pada tahun 227 H, dan al-Wathiq disumpah setia. {cite:tarikh-khalifa-umari-1985 p. 478}
 
 ## In al-Ya'qubi
-[[person/al-yaqubi|Al-Ya'qubi]] says al-Mu'tasim died on a Thursday with eleven nights of Rabi' I remaining; his son Harun (al-Wathiq) led the funeral prayer and he was buried in his palace known as al-Jawsaq. His reign lasted eight years, and his sons were Harun al-Wathiq, Ja'far al-Mutawakkil, Muhammad, Ahmad, Ali and al-Abbas. His chamberlains were a group of Turks, among them Wasif. His day (eleven nights before the month's end) differs from those who place the death on the eleventh of the month. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 584}
+mengatakan [[person/al-yaqubi|Al, Yacoubi]] Al-Mu'tasim meninggal pada hari Kamis selama sebelas malam di Rabi' al-Awwal. Putranya Harun (al-Wathiq) memimpin doa pemakaman untuknya, dan ia dimakamkan di istananya yang dikenal sebagai al-Jawsq. Pemerintahannya berlangsung delapan tahun, meninggalkan putra-putra Harun al-Wathiq, Ja'far al-Mutawakkil, Muhammad, Ahmad, Ulya, dan al-Abbas. Disebutkan bahwa para peziarahnya adalah sekelompok orang Turki, termasuk seorang pelayan kedua. Harinya (karena sebelas orang tersisa) berbeda dari mereka yang menetapkannya sebagai hari kesebelas bulan tersebut. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 584}

@@ -2,10 +2,11 @@
 id: screen/al-asiri-al-mutardid-2012
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/al-asiri-al-mutardid-2012.md}
 ---
 ## Overview
-"The Reluctant Fundamentalist" is a film about contemporary Muslim life, released in 2012, produced in the United States and Pakistan, directed by [[person/mira-nair|Mira Nair]]. Its leading performers include [[person/riz-ahmed|Riz Ahmed]], [[person/kate-hudson|Kate Hudson]], [[person/liev-schreiber|Liev Schreiber]], [[person/kiefer-sutherland|Kiefer Sutherland]] and [[person/om-puri|Om Puri]]. Mira Nair's film, based on the novel by Mohsin Hamid, about a Pakistani graduate of Princeton who is questioned after 9/11 about his path from Wall Street to Lahore. {cite:wikidata} {cite:imdb}
+"The Hesitant Fundamentalist" adalah film tentang kehidupan Islam kontemporer, dirilis pada tahun 2012, diproduksi di Amerika Serikat dan Pakistan, serta disutradarai oleh [[person/mira-nair|Mira Nair]]. Salah satu penampil paling menonjol di dalamnya [[person/riz-ahmed|Riz Ahmed]], [[person/kate-hudson|Kate Hudson]], [[person/liev-schreiber|Leif Schreiber]], [[person/kiefer-sutherland|Kiefer Sutherland]] و [[person/om-puri|Om Buri]]. Film Mira Nair, yang diadaptasi dari novel Mohsin Hamid, berpusat pada seorang lulusan Pakistan dari Universitas Princeton yang ditanya setelah peristiwa 11 September tentang perjalanannya dari Wall Street ke Lahore. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-The work is listed in the screening room index with its data and external links.
+Karya tersebut tercantum dalam indeks ruang ujian beserta data dan tautan eksternalnya.

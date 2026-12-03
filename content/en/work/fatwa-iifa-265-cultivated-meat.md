@@ -2,21 +2,22 @@
 id: work/fatwa-iifa-265-cultivated-meat
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-iifa-265-cultivated-meat.md}
 ---
 
-## Summary
+## Ringkasan
 
-A collective resolution of the International Islamic Fiqh Academy permitting the consumption and marketing of cultivated meat under six conditions. {cite:iifa resolution 265}
+Keputusan kolektif oleh Akademi Fiqh Islam Internasional mengizinkan konsumsi dan pemasaran daging budidaya berdasarkan enam peraturan. {cite:iifa resolution 265}
 
-## The subject
+## Pokok Keputusan
 
-The Academy's council considered the research and deliberations on cultivated meat and the ruling on consuming and marketing it. {cite:iifa resolution 265}
+Dewan Kompleks meninjau penelitian dan pertimbangan terkait daging kultur, keputusan konsumsinya, dan pemasarannya. {cite:iifa resolution 265}
 
-## What the Academy resolved
+## Apa yang diputuskan oleh Dewan
 
-The Academy reaffirmed its resolution 198 (4/21) on transformation, dilution and additives in food and medicine, and its resolution 94 (2/10) on human cloning. {cite:iifa resolution 265} It defined cultivated meat as food made from cells usually taken from a living animal and grown in a laboratory over weeks with nutrients such as glucose, vitamins and salts, also called lab-grown or clean meat. {cite:iifa resolution 265} It permitted consuming and marketing it on conditions: the cells come from an animal lawful to eat, either alive or ritually slaughtered; they are not grown in a forbidden medium such as spilled blood, and nothing forbidden such as pork gelatine is added; the whole process runs under a trusted specialist authority; the final product is fit to eat and harmless; it supplements animal meat rather than replacing it; and companies disclose the necessary information to consumers, with supervisory bodies checking compliance. {cite:iifa resolution 265}
+Akademi mengonfirmasi Keputusan No. 198 (4/21) tentang ketidakmungkinan, konsumsi, dan aditif dalam makanan dan obat-obatan, serta Keputusan No. 94 (2/10) tentang kloning manusia. {cite:iifa resolution 265} Daging kultur didefinisikan sebagai makanan yang dibuat dari sel-sel yang sebagian besar diambil dari hewan hidup dan kemudian dibudidayakan di laboratorium selama berminggu-minggu dengan tambahan nutrisi seperti gula, vitamin, dan garam. Ini juga disebut daging hasil laboratorium atau daging bersih. {cite:iifa resolution 265} Konsumsi dan pemasaran sel tersebut diperbolehkan dengan ketentuan berikut: bahwa sel harus diambil dari hewan yang diperbolehkan dimakan, baik dalam keadaan hidup maupun disembelih, sesuai dengan zakat Islam; bahwa sel tersebut tidak boleh tumbuh di lingkungan terlarang seperti darah yang ditenangkan ringan, dan tidak ada zat terlarang seperti gelatin babi yang ditambahkan; bahwa semua pertanian dilakukan di bawah pengawasan otoritas yang kompeten dan dapat dipercaya; bahwa produk harus dapat dimakan dan tidak berbahaya; bahwa produk harus menjadi sumber di samping daging hewan tanpa pengganti; bahwa perusahaan harus mengungkapkan informasi yang diperlukan kepada konsumen; dan bahwa otoritas pengawas memverifikasi kepatuhannya. {cite:iifa resolution 265}
 
 ## About this record
 
-The International Islamic Fiqh Academy, an organ of the Organisation of Islamic Cooperation, adopted this as resolution 265 at its 26th session in Doha (6–10 Dhu al-Qa'da 1446, 4–8 May 2025), and published it on iifa-aifi.org. {cite:iifa resolution 265} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.
+Akademi Fiqh Islam Internasional, yang berafiliasi dengan Organisasi Kerjasama Islam, mengeluarkan resolusi No. 265 ini pada sesi ke-26 di Doha (6–10 Dhu al-Qi'dah 1446 H, sesuai dengan 4–8 Mei 2025), dan mempublikasikannya di situs webnya iifa-aifi.org. {cite:iifa resolution 265} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.

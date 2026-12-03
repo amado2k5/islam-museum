@@ -2,12 +2,13 @@
 id: place/al-tabasayn
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/al-tabasayn.md}
 ---
 ## Overview
-al-Tabasayn: two fortresses, one of which is called Tabas and the other Qarin. They are a mass of land with palm trees in it, and they are the gate of Khurasan. Abd Allah ibn Badil ibn Warqa al-Khuza'i reached them on a raid sent from Abu Musa and took booty. {cite:futuh-buldan-maarif-1407}
+Al-Tabsain: benteng, satu disebut Tabas dan yang lain Qareen. Mereka adalah tanah dengan banyak pohon palem, dan merupakan gerbang menuju Khorasan. Abdullah ibn Badil ibn Waraqa al-Khaza'i sampai di sana melalui serangan yang dikirim oleh Abu Musa dan mengambil rampasan. {cite:futuh-buldan-maarif-1407}
 
-## The peace
-People of the two fortresses came to Umar and made peace with him for sixty thousand, or, it is said, seventy-five thousand, and he wrote them a letter. Abd Allah ibn Amir confirmed their peace when he raided Khurasan. {cite:futuh-buldan-maarif-1407}
+## Perdamaian
+Orang-orang dari kedua benteng itu datang kepada Umar dan membuat perjanjian dengannya sebagai imbalan enam puluh ribu, atau dikatakan tujuh puluh lima ribu, lalu menulis surat kepada mereka. Abdullah ibn Amir menegaskan perdamaian mereka ketika ia menyerang Khorasan. {cite:futuh-buldan-maarif-1407}
 
-An additional source is needed: the entry data does not give the page number.
+Sumber tambahan diperlukan: data input tidak menyediakan nomor halaman.

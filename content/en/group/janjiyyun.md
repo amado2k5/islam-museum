@@ -1,12 +1,12 @@
 ---
 id: group/janjiyyun
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/group/janjiyyun.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/janjiyyun.md}
 ---
 ## Overview
-The Janjiyyun are disciples of Janji al-Jawkhani, who worshipped idols and struck the zanjalij in the house of idolatry, then abandoned this and invented a doctrine, according to Ibn al-Nadim. {cite:fihrist-ibn-al-nadim p.475}
+Genjiyun adalah murid Genji al-Jokhani, yang menyembah berhala dan memukul Zenglij di rumah berhala, lalu meninggalkan itu dan menciptakan doktrin, menurut Ibn al-Nadam. {cite:fihrist-ibn-al-nadim p.475}
 
-## Their doctrine
-Ibn al-Nadim sets out their vision: there was something before light and darkness. In darkness, there are two forms, masculine and feminine. Light appeared to the female, and she was stripped of it, and from her were born the sky, the mountains, and the earth. They affirm that fire is the ruler of the world. {cite:fihrist-ibn-al-nadim p.475}
+## Iman mereka
+Ibn al-Nadim menyajikan visi mereka: Ada sesuatu sebelum terang dan gelap. Dalam kegelapan, ada dua bentuk, maskulin dan feminin. Cahaya muncul kepada wanita, sehingga dia dilucutkan, dan dari dirinya lahirlah langit, gunung, dan bumi. Mereka menegaskan bahwa api adalah penguasa dunia. {cite:fihrist-ibn-al-nadim p.475}

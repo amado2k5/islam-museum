@@ -1,12 +1,12 @@
 ---
 id: event/death-of-majid-bin-said
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/death-of-majid-bin-said.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-of-majid-bin-said.md}
 ---
-## Summary
-[[person/majid-bin-said|Majid bin Said]], the first sultan of [[place/zanzibar|Zanzibar]], died in Zanzibar on October 7, 1870, at the age of 35 or 36. {cite:wikipedia-majid-bin-said-en}
+## Ringkasan
+[[person/majid-bin-said|Majid bin Saeed]], sultan pertama [[place/zanzibar|Zanzibar]] Ia meninggal di Zanzibar pada 7 Oktober 1870, pada usia 35 atau 36 tahun. {cite:wikipedia-majid-bin-said-en}
 
-## Burial and succession
-He was buried in the Makusurani cemetery. Having no sons, his brother [[person/barghash-ibn-said-al-busaidi|Barghash]] succeeded him. {cite:wikipedia-majid-bin-said-en} His reign had begun on October 19, 1856, and during that period, the succession dispute with Thuwaini ended with the Canning Judgment of April 2, 1861, a British arbitration that divided the dominions into two sultanates. This document does not place this judgment in Zanzibar, as sources do not specify that it was pronounced there. {cite:wikipedia-majid-bin-said-en}
+## Pemakaman dan suksesi
+Ia dimakamkan di Pemakaman Makusorani. Karena ia tidak memiliki anak, saudaranya [[person/barghash-ibn-said-al-busaidi|Kutu]] Di belakangnya. {cite:wikipedia-majid-bin-said-en} Pemerintahannya dimulai pada 19 Oktober 1856, dan selama periode itu perselisihan suksesi dengan Thweny berakhir dengan Putusan Canning pada 2 April 1861, sebuah arbitrase Inggris yang membagi Dominion menjadi dua kesultanan. Dokumen ini tidak menempatkan putusan ini di Zanzibar, karena sumber tidak menyebutkan bahwa putusan ini dikeluarkan di sana. {cite:wikipedia-majid-bin-said-en}

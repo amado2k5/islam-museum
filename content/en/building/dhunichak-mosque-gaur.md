@@ -2,17 +2,12 @@
 id: building/dhunichak-mosque-gaur
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/hasan-mosque-architecture-pre-mughal-bengal-1979, printed pp. 126-127"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/dhunichak-mosque-gaur.md}
 ---
 ## Overview
-The Dhunichak mosque stands in the Mahdipur area of Gaur and takes its name from the quarter inhabited by the *dhunis*, cotton carders. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 126} Lambourne ascribed it to Dhanpat Saudagar, brother of Chand Saudagar, under Husain Shah; the author rejects this, since the site does not appear in Cunningham's city plan and the mosque's style belongs to the restored Ilyas Shahi dynasty. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 126}
+Masjid Dhonichak di daerah Mahdipur terletak di Ghor dan mengambil namanya dari lingkungan yang dihuni oleh 'Al-Dahouni,' yang berarti Ndavo si Kapas. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 126} Lambourne mengaitkannya dengan Dehnpat Sudagar, saudara Chand Sudagar, pada masa pemerintahan Husayn Shah, dan penulis mengecualikan hal ini karena lokasi tersebut tidak tercantum dalam rencana Cunningham dan karena gaya masjid ini berasal dari era Elyashahian yang direklama. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 126}
 
-## Description and place
-Ilahi Bakhsh says it had three domes and that he saw a small ruined building north of it, perhaps the tomb of the builder and his family; the List of Ancient Monuments of 1887 records an old front with 31 columns and an interior of carved and coloured bricks. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 126} For the author it is the first example of the single-aisled oblong type, and probably the prototype of the three-domed Mughal mosques of Sherpur in Bogra, such as the Kherua mosque (AH 989/1582), and of the seventeenth-century mosques of Dacca. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 126} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 127}
+## Deskripsi dan Lokasi
+Elahi Bakhsh menyebutkan bahwa ia memiliki tiga kubah dan melihat sebuah bangunan kecil yang rusak di utaranya, kemungkinan makam pembangunnya dan keluarganya. Daftar barang antik tahun 1887 menggambarkannya sebagai fasad tua dengan 31 kolom dan dekorasi interior yang terbuat dari bata berwarna yang diukir. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 126} Menurut penulis, ini adalah contoh paling awal dari gaya persegi panjang dengan satu arcade, dan ia menganggapnya sebagai model masjid era Mughal dengan tiga kubah di wilayah Sherpur, Pogra, seperti Masjid Khairwa (989 H/1582 M), dan masjid-masjid di Dhaka pada abad ketujuh belas. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 126} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 127}

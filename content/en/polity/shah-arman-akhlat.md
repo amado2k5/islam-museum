@@ -2,16 +2,17 @@
 id: polity/shah-arman-akhlat
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/shah-arman-akhlat.md}
 ---
-## Overview
-The Armenian shahs of Akhlat, a state founded by Sukman al-Qutbi in 493 AH (about 1100 CE). It was the strongest of the Seljuk-era Armenian principalities, and it fell in 642 AH at the hands of Hulagu. {cite:tarikh-islam-hasan-ibrahim p.83} {cite:tarikh-islam-hasan-ibrahim p.88-89}
+## Ringkasan
+Shah Armenia di negara campuran yang didirikan oleh Sikman al-Qutbi pada tahun 493 H (sekitar 1100 M). Ini adalah kerajaan Armenia terkuat di kekaisaran Seljuk dan jatuh pada 642 H ke tangan Hulagu. {cite:tarikh-islam-hasan-ibrahim p.83} {cite:tarikh-islam-hasan-ibrahim p.88-89}
 
-## The state and its people
-The source says that most of its people were Armenians, and that it represented only a fifth of the lands of Armenia. {cite:tarikh-islam-hasan-ibrahim p.88-89}
+## Negara Bagian dan Penduduknya
+Sumber tersebut menyebutkan bahwa sebagian besar penduduknya adalah orang Armenia, dan hanya mewakili lima negara Armenia. {cite:tarikh-islam-hasan-ibrahim p.88-89}
 
-## The rulers
-They were succeeded by Zahir al-Din Ibrahim Shah Arman, Ahmad, Nasir al-Din Sukman II, Sayf al-Din Baktamur, and Badr al-Din Aqsunqur. The family of the Banu Sukman died out in 581 AH, and rule passed to the mamluk Bek Timur. {cite:tarikh-islam-hasan-ibrahim p.88-89}
+## Para penguasa
+Wilayah ini secara berturut-turut diperintah oleh Zahir al-Din Ibrahim Shah Arman, Ahmad, Nasir al-Din Sakman II, Saif al-Din Bakhtar, dan Badr al-Din Aqsanqar. Dinasti Banu Sakman punah pada tahun 581 H, dan kekuasaan berpindah ke Bey Mamluk Timur. {cite:tarikh-islam-hasan-ibrahim p.88-89}
 
-## The Ayyubids and the fall
-The Ayyubids took the land in 604 AH. al-Malik al-Adil set his son al-Awhad as emir over Akhlat, then his brother al-Ashraf. Al-Muzaffar Ghazi was the last of the Ayyubid kings there, and the kingdom fell in his time in 642 AH with Hulagu's capture of it. {cite:tarikh-islam-hasan-ibrahim p.88-89}
+## Ayyubiyah dan Jatuhnya Negara
+Bangsa Ayyubiyah merebut tanah tersebut pada tahun 604 H. Raja al-Adil mengangkat putra tunggalnya sebagai emir Akhlat, diikuti oleh saudaranya al-Ashraf. Al-Muzaffar Ghazi adalah raja Ayyubiyah terakhir di sana, dan kerajaan itu jatuh selama pemerintahannya pada tahun 642 H ketika Hulagu mengambil alih wilayah tersebut. {cite:tarikh-islam-hasan-ibrahim p.88-89}

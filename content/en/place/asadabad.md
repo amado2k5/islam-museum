@@ -1,15 +1,16 @@
 ---
 id: place/asadabad
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/asadabad.md}
 ---
 
-## Overview
-Asadabadh is a town in al-Jibal, about seven farsakhs or 54 km south-west of Hamadhan, on the western slope of the Alwand Kuh, at the entrance to a fruitful, well-tilled plain at about 5,659 feet. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734-735}
+## Ensiklopedia Islam: Situs Web
+Asadabad adalah kota pegunungan, sekitar tujuh farsakh atau 54 km barat daya Hamadan, di lereng barat Alvand Koh, di pintu masuk dataran pertanian subur dengan ketinggian sekitar 5.659 kaki. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734-735}
 
-## Identity and the old road
-As a permanent caravan station on the famous ancient highway from Hamadhan (Ecbatana) to Baghdad (or Babylon), it is a settlement reaching back into antiquity. Tomaschek identifies it with probably the Alpardva of Isidore of Charax and the Beltra of the Tabula Peutingeriana. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734-735}
+## Identitas dan cara lama
+Tempat ini merupakan stasiun karavan permanen di jalan tua terkenal dari Hamadan (Ikptana) ke Baghdad (atau Babylon), sebuah pemukiman yang sudah ada sejak zaman kuno. Tomaszek kemungkinan besar mencocokkannya dengan 'Albardva' menurut Isidore the Kharax dan 'Beltra' di Sungai Buttinger. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734-735}
 
-## Medieval prosperity and later notes
-In the Arab Middle Ages, and even into the Mongol period, Asadabadh was a flourishing, thickly populated place with excellent markets; its inhabitants were well off from the rich yield of gardens watered by canals. In 1872 Bellew found it a fine village of some 200 houses, some occupied by Jewish families. Its names in European travellers' accounts include Absadabadh, Sa'idabadh and Sahadabadh. In 514 AH (1120) the two Saljuq sultans Mas'ud of Mosul and Mahmud of Isfahan fought a battle at Asadabadh, which Mahmud won. About three farsakhs away stood Sasanian ruins which the Arabs called Matbakh or Matabikh Kisra, the Kitchens of Chosroes. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734-735}
+## Boom Menengah dan Catatan Selanjutnya
+Pada era Arab abad pertengahan, bahkan selama era Mongol, Asadabad adalah kota yang makmur dan padat penduduk dengan pasar yang sangat baik, dan penduduknya sangat tersinggung oleh buah kebun mereka yang disuplai air melalui kanal irigasi. Pada tahun 1872 M, Belo menemukan desa ini yang indah dengan sekitar 200 rumah, beberapa di antaranya dihuni oleh keluarga Yahudi. Catatan Eropa juga menyebutnya Absadabad, Saeedabad, dan Shad Abad. Pada tahun 514 H (1120 M), terjadi pertempuran di Asadabad antara dua sultan Seljuk, Mas'ud, penguasa Mosul, dan Mahmud, penguasa Isfahan, dengan yang terakhir menang. Sekitar tiga farsakh jauhnya, reruntuhan Sasanian ditemukan oleh orang Arab yang disebut Dapur Khosrow atau Dapur. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734-735}

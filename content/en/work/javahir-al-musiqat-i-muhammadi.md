@@ -2,18 +2,12 @@
 id: work/javahir-al-musiqat-i-muhammadi
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/zebrowski-deccani-painting-1983 scan pp. 62, 63"
-  translator_of: content/ar/work/javahir-al-musiqat-i-muhammadi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/javahir-al-musiqat-i-muhammadi.md}
 ---
-## Summary
-The Javahir al-Musiqat is a manuscript on music and dance in the British Library (Or. 12857), which Mark Zebrowski thinks may date from the reign of [[person/ali-adil-shah-i|Ali Adil Shah I]] of Bijapur, about 1570. Fragmentary, it ends abruptly at folio 214 and has forty-eight paintings in a crude but lively version of the [[work/nujum-al-ulum|Nujum]] style. The text is in Deccani Urdu in a clumsy nasta'liq, written with a thick brush on coarse brown paper. {cite:zebrowski-deccani-painting-1983 p. 62}
+## Ringkasan
+"Permata Musik" adalah sebuah manuskrip musik dan tari di British Library (Or. 12857), yang diyakini oleh Mark Zabrowski berasal dari era [[person/ali-adil-shah-i|Ali Adil Shah I]] Di Bijapur sekitar tahun 1570 M. Karya ini tidak lengkap dan berakhir tiba-tiba pada folio 214, berisi empat puluh delapan gambar kasar namun hidup dalam gaya tersebut [[work/nujum-al-ulum|"Bintang Sains"]]. Bahasa teks ini adalah jubah Deccan, dengan komentar kasar, serta kuas tebal di atas kertas coklat kasar. {cite:zebrowski-deccani-painting-1983 p. 62}
 
-## Link with the Nujum
-The two share a palette — bright orange, moss-green, brownish red and brilliant royal blue — common in later Bijapuri painting, and its third section of single women (dancers?) in arched niches resembles the Nujum's fourth. A perplexing note on folio 4a names [[person/muhammad-adil-shah-bijapur|Muhammad Adil Shah]] (1627–56) as patron; the author thinks it was added later, when the book entered the royal library. {cite:zebrowski-deccani-painting-1983 p. 62} {cite:zebrowski-deccani-painting-1983 p. 63}
+## Keterkaitannya dengan 'Science Stars'
+Kedua manuskrip tersebut berbagi satu palet warna: oranye cerah, hijau lumut, merah-coklat, dan biru kerajaan, warna yang kemudian menjadi lebih umum dalam lukisan Pijaburi. Bagian ketiganya menyerupai gambar wanita tunggal (penari?) di ceruk melengkung, bagian keempat dari "Bintang." Pada folder 4A terdapat catatan pinggir yang membingungkan yang menyebutkan bahwa pelindungnya [[person/muhammad-adil-shah-bijapur|Mohammad Adil Shah]] (1627–1656 M), dan penulis menyarankan bahwa buku ini ditambahkan kemudian ketika buku tersebut masuk ke Perpustakaan Kerajaan. {cite:zebrowski-deccani-painting-1983 p. 62} {cite:zebrowski-deccani-painting-1983 p. 63}

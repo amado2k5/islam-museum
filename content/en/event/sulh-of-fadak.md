@@ -2,13 +2,14 @@
 id: event/sulh-of-fadak
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/sulh-of-fadak.md}
 ---
 ## Overview
-On his return from Khaybar the Prophet sent [[person/muhayyisa-ibn-masud|Muhayyisa ibn Mas'ud al-Ansari]] to the people of [[place/fadak|Fadak]] to call them to Islam. Their chief was Yusha' ibn Nun the Jew, and they made peace with him on half the land with its soil, and he accepted. {cite:futuh-buldan-maarif-1407 p.41-42}
+Setelah kembali dari Khaybar, nabi mengirim [[person/muhayyisa-ibn-masud|Al-Muhaidha bin Masoud Al-Ansari]] untuk rakyat [[place/fadak|Fadak]] mengundang mereka ke Islam. Pemimpin mereka adalah Yosua putra Nun, seorang Yahudi, dan mereka berdamai dengannya atas setengah tanah dan tanahnya, dan dia menerimanya. {cite:futuh-buldan-maarif-1407 p.41-42}
 
-## Another account
-In another account a remnant of the people of Khaybar fortified themselves and asked that their blood be spared and that they be sent away. When the people of Fadak heard that, they agreed to the same terms. {cite:futuh-buldan-maarif-1407 p.41-42}
+## Akun lain
+Dalam catatan lain, sisa-sisa penduduk Khaybar memperkuat diri dan meminta belas kasihan atas darah mereka serta pengusiran mereka. Ketika penduduk Fadak mendengar hal ini, mereka setuju dengan syarat yang sama. {cite:futuh-buldan-maarif-1407 p.41-42}
 
-## The fate of the land
-Half of Fadak became the exclusive property of the Prophet, because it was not taken by horse or riding camel, and he spent what came to him from it on the wayfarers. The event is connected with the chapter on [[concept/fay|the spoils]]. The date is approximate, in 7 AH, and the conversion is derived. {cite:futuh-buldan-maarif-1407 p.41-42}
+## Nasib Bumi
+Setengah dari Fadak menjadi milik eksklusif Nabi karena ia tidak dibawa dengan kuda atau unta, dan ia menghabiskan apa yang diperolehnya untuk perjalanan. Peristiwa ini berkaitan dengan musim [[concept/fay|Rampasan]]. Tanggalnya kira-kira pada tahun 7 H, dan transformasi tersebut diturunkan. {cite:futuh-buldan-maarif-1407 p.41-42}

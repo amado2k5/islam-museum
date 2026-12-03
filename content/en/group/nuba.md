@@ -2,12 +2,13 @@
 id: group/nuba
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/nuba.md}
 ---
 ## Overview
-According to al-Baladhuri, the Nuba were a people who shot arrows at the Muslims until they put out the eyes, and were called "the archers of the eyes". Their homeland is [[place/nuba|Nubia]]. {cite:futuh-buldan-maarif-1407 p.331-332}
+Menurut Balduri, orang Nubia adalah bangsa yang menembakkan panah ke arah Muslim untuk memadamkan mata mereka, dan mereka disebut "Pemanah Mata." Tanah air mereka adalah [[place/nuba|kejang]]. {cite:futuh-buldan-maarif-1407 p.331-332}
 
-## In the Conquests of the Lands
-Al-Baladhuri reports from a shaykh of Himyar who witnessed them his saying that he had never seen a people more keen in war than they were, and that one of them would ask the Muslim where he wished his arrow to land, and would never miss. He mentions that a hundred and fifty eyes put out were counted in a single line. {cite:futuh-buldan-maarif-1407 p.331-332}
+## Dalam penaklukan tanah
+Al-Baldhuri menceritakan dari Sheikh Himyar yang menyaksikan mereka bahwa ia belum pernah melihat bangsa yang lebih antusias dalam perang daripada mereka, dan salah satu dari mereka biasa bertanya kepada seorang Muslim di mana ia ingin menjatuhkan panahnya, dan ia tidak akan pernah salah. Disebutkan bahwa seratus lima puluh mata telah padam, dihitung dalam satu baris. {cite:futuh-buldan-maarif-1407 p.331-332}
 
-Abd Allah ibn Sa'd made a truce with them, a truce without poll tax. {cite:futuh-buldan-maarif-1407 p.331-332}
+Abdullah bin Saad membuat gencatan senjata dengan mereka, gencatan senjata tanpa pajak pemilihan. {cite:futuh-buldan-maarif-1407 p.331-332}

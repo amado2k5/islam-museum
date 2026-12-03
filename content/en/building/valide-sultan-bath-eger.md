@@ -2,17 +2,12 @@
 id: building/valide-sultan-bath-eger
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 164-165"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/valide-sultan-bath-eger.md}
 ---
 ## Overview
-The bath stands in the street at the foot of the town wall by the castle's south gate and was built on the order of Safiye Sultan, wife of Murad III and mother of Mehmed III, the conqueror of Eger. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 165} Its remains show the classical Turkish bath plan of four iwans and four private rooms. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 165}
+Pemandian ini terletak di jalan di dasar tembok kota di gerbang selatan benteng, dan dibangun atas perintah Safiye Sultan, istri Murad III dan ibu Mehmed III, Fatih Iger. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 165} Sisa-sisanya menampilkan tata letak pemandian Turki klasik yang menampilkan empat iwan dan empat kamar pribadi. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 165}
 
-## History
-It stayed in use after Ottoman rule ended, fell into ruin after 1856, and was protected through excavation and restoration between 1958 and 1988: its wall remains were restored under a protective cover and the piping and ventilation beneath the floor uncovered, though its domes are entirely gone. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 165} Its basin and ornamental slab are shown in the castle museum. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 165}
+## Sejarah
+Bangunan ini tetap digunakan setelah berakhirnya pemerintahan Ottoman dan menjadi reruntuhan setelah tahun 1856. Bangunan ini dilindungi melalui penggalian dan restorasi antara tahun 1958 dan 1988: sisa-sisa dindingnya dipulihkan di bawah lapisan pelindung, dan pipa bawah tanah serta ventilasi terpapar, meskipun kubahnya telah benar-benar hilang. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 165} Baskom dan panel dekoratifnya dipamerkan di museum kastil. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 165}

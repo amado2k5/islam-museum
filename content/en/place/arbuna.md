@@ -1,14 +1,15 @@
 ---
 id: place/arbuna
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/arbuna.md}
 ---
 ## Overview
-Arbuna is the name by which the Arab historians designated the town of Narbonne. Early Muslim expeditions reached it. {cite:encyclopaedia-of-islam-2 vol. 1 p. 633}
+Arbonne adalah nama yang diberikan oleh sejarawan Arab untuk kota Narbonne. Kota ini terkait dengan kampanye Islam paling awal. {cite:encyclopaedia-of-islam-2 vol. 1 p. 633}
 
-## Muslim control and the Frankish response
-'Abd al-'Aziz ibn Musa ibn Nusayr took the town in 96/715. It was probably then lost or abandoned, and al-Samh ibn Malik al-Khawlani retook it in 100/719. In 116/734, two years after the battle of Poitiers, the Duke of Provence made a treaty with the governor of Narbonne, Yusuf ibn 'Abd al-Rahman. Under it the governor could occupy a number of places in the Rhone valley, to protect Provence against Charles Martel and to open a new invasion route to the north. Charles Martel reacted at once, took Avignon and besieged Narbonne. {cite:encyclopaedia-of-islam-2 vol. 1 p. 633}
+## Kekuasaan Islam dan Penolakan Franka
+Kota ini direbut oleh Abd al-Aziz ibn Musa ibn Nusayr pada tahun 96 H (715 M). Diperkirakan telah hilang atau ditinggalkan setelahnya, namun direbut kembali oleh al-Samh ibn Malik al-Khawlani pada tahun 100 H (719 M). Pada tahun 116 H (734 M), dua tahun setelah Pertempuran Pengadilan Para Martir (Poitiers), Adipati Provence menandatangani perjanjian dengan gubernur Arbonne, Yusuf ibn Abd al-Rahman, yang memungkinkan gubernur menempati beberapa posisi di Lembah Rhône untuk melindungi Provence dari Charles Martel dan membuka jalur penaklukan baru ke utara. Charles Martel segera merespons, merebut Avignon dan mengepung Arbonne. {cite:encyclopaedia-of-islam-2 vol. 1 p. 633}
 
-## Later campaigns
-The town was finally taken from the Muslims by Pepin the Short in 142/759, after a long siege. In 177/793 'Abd al-Malik ibn Mughith advanced as far as Narbonne, set fire to its outskirts, defeated the Duke of Toulouse not far from the city and withdrew with considerable booty. Another expedition, in 226/840, was unsuccessful. Narbonne kept its links with the Umayyad court, and Jewish merchants were especially active in that trade. {cite:encyclopaedia-of-islam-2 vol. 1 p. 633}
+## Kampanye berikutnya
+Pipin al-Qasir akhirnya merebutnya dari Muslim pada tahun 142 H (759 M) setelah pengepungan panjang. Pada tahun 177 H (793 M), Abd al-Malik ibn Mughith maju hingga Arbonna, membakar pinggirannya, mengalahkan Adipati Toulouse di dekat kota, dan mundur dengan rampasan besar. Kampanye lain gagal pada tahun 226 H (840 M). Arbona mempertahankan hubungannya dengan istana Umayyah, dan pedagang Yahudi adalah pemain paling aktif dalam perdagangan ini. {cite:encyclopaedia-of-islam-2 vol. 1 p. 633}
