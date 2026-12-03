@@ -1,8 +1,9 @@
 id: person/abu-al-bakhtari-ibn-hisham
 class: person
-label: { ar: "أبو البختري بن هشام", en: "abu-al-bakhtari-ibn-hisham", fr: "Abu al-Bakhtari ibn Hisham", es: "abu-al-bakhtari-ibn-hisham", ur: "ابو البختری ابن ہشام" }
+label: { ar: "أبو البختري بن هشام", en: "Abu al-Bakhtari ibn Hisham", fr: "Abu al-Bakhtari ibn Hisham", es: "Abu al-Bakhtari ibn Hisham", ur: "ابو البختری ابن ہشام" }
 names:
   - { kind: full, lang: ar, value: "أبو البختري بن هشام القرشي" }
+  - { kind: full, lang: ar, value: "العاص بن هشام بن الحارث بن أسد بن عبد العزى، أبو البختري" }
 gender: male
 summary:
   ar: "من بني أسد بن عبد العزى؛ قام مع زهير في نقض صحيفة المقاطعة، ومكّن حكيم بن حزام من حمل القمح إلى خديجة."
@@ -15,7 +16,7 @@ summary:
 wings: [people]
 periods: [period/prophetic-era]
 regions: [arabia]
-died: { edtf: "624", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hisham (al-Sirah)" }
+died: { edtf: "624", hijri: "0002", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 3 p. 247: died 2 AH = 624 CE, killed at Badr by al-Mujadhdhar ibn Dhiyad al-Balawi. {cite:al-aalam vol. 3 p. 247}", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/mecca, note: "Place association from the person's nisba/name ⁦(القرشي)⁩; denotes association, not proven residence.", sources: [source/mubarakpuri-raheeq, source/assabile-mustafa-hosny], confidence: low }
   - { type: member_of, target: group/quraysh, sources: [source/mubarakpuri-raheeq] }
@@ -26,5 +27,5 @@ provenance:
   generated_by: "Claude Code"
   model: "claude-haiku-5-5"
   run: "raheeq-prose-batch-9a"
-sources: [source/mubarakpuri-raheeq, source/assabile-mustafa-hosny]
+sources: [source/mubarakpuri-raheeq, source/assabile-mustafa-hosny, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Claude Code (claude-haiku-5-5); al-Raheeq al-Makhtum pp. 110–111" }

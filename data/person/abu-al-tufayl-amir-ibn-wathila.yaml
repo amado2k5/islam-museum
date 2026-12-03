@@ -10,14 +10,15 @@ summary:
   tr: "'Amir ibn Wathila ibn 'Abd Allah ibn 'Amr, Ebu el-Tufayl el-Laythi el-Kinani el-Kureşi, Peygamber Muhammed'in künyesiyle (babasının adıyla) bilinen bir sahabesi olup, Peygamberimizden, Ebu Bekir'den, Ömer'den, Ali'den ve diğerlerinden hadisler rivayet etmiştir. Ali'nin tüm savaşlarına katılmıştır. Kitapta, Hicri 100 yılında vefat ettiği ve ölen son sahabe olduğu belirtilmektedir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 s.7149}"
   id: "'Amir ibn Wathila ibn 'Abd Allah ibn 'Amr, Abu al-Tufayl al-Laythi al-Kinani al-Qurashi, seorang sahabat Nabi Muhammad yang dikenal dengan kunya (nama patronimiknya), meriwayatkan hadits dari Nabi, Abu Bakr, 'Umar, 'Ali, dan lainnya. Ia ikut serta dalam semua pertempuran 'Ali. Kitab tersebut menyatakan bahwa ia meninggal pada tahun 100 H, dan bahwa ia adalah sahabat terakhir yang meninggal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7149}"
 died: { edtf: "0718/0729", hijri: "0100", calendar: julian, precision: year, status: debated, derived: true, note: "مات سنة مئة عند مسلم وفي رواية الحاكم عن خليفة بن خياط؛ وقال خليفة في غيرها إنه تأخر بعد المئة؛ وقال مصعب الزبيري سنة 102؛ وجزم ابن حبان وابن قانع وأبو زكريا ابن منده بسنة 107؛ وروى وهب بن جرير عن أبيه أنه رأى جنازته بمكة سنة 110، وصححه الذهبي؛ والتحويل مشتق ويغطي السنوات 100–110 {cite:tadrib-rawi-awwama-v5 p. 224-225}", sources: [source/tadrib-rawi-awwama-v5] }
+born: { edtf: "0625", hijri: "0003", calendar: julian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam vol. 3 p. 256: born on the day of the battle of Uhud, in 3 AH = 625 CE, the CE year as the author gives it. {cite:al-aalam vol. 3 p. 256}", sources: [source/al-aalam] }
 wings: [people]
 roles: [companion]
 periods: [period/prophetic-era]
 regions: [arabia]
 themes: [scripture-and-its-sciences]
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/tadrib-rawi-awwama-v5]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/tadrib-rawi-awwama-v5, source/al-aalam]
 relations:
-  - { type: lived_in, target: place/mecca, note: "Place association from the person's nisba/name ⁦(القرشي)⁩; denotes association, not proven residence.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/tadrib-rawi-awwama-v5], confidence: low }
+  - { type: lived_in, target: place/mecca, note: "Place association from the person's nisba/name ⁦(القرشي)⁩; denotes association, not proven residence.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/tadrib-rawi-awwama-v5, source/al-aalam], confidence: low }
   - { type: member_of, target: group/sahaba, sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 provenance:
   layer: own-research

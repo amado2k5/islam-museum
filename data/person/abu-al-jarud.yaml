@@ -10,8 +10,8 @@ summary:
   tr: "Ebu el-Cerud Ziyad ibn el-Mundhir el-Abdi, diğer adıyla Ebu el-Necm, Zeydi âlimlerinden biriydi. Cafer ibn Muhammed onun hakkında şöyle sordu: “Ebu el-Cerud ne yaptı? İmam olarak atandıktan sonra halifeliğini erteledi mi? O, ancak bir imamla ölür.” “Allah ona lanet etsin, çünkü o hem kalbi hem de gözü kördür.” dedi. Muhammed ibn Sinan onun hakkında şöyle dedi: “Ebu el-Cerud, sarhoş edici içkiler içip kâfirlerle ittifak kurmadan ölmedi.” {cite:fihrist-ibn-al-nadim s. 253}"
   id: "Abu al-Jarud Ziyad ibn al-Mundhir al-Abdi, juga dikenal sebagai Abu al-Najm, adalah salah satu ulama Zaidi. Ja'far ibn Muhammad bertanya tentangnya, katanya, “Apa yang dilakukan Abu al-Jarud? Apakah dia menunda kekhalifahannya setelah diangkat menjadi imam? Dia tidak meninggal kecuali dengan seorang imam.” Dia berkata, “Semoga Allah melaknatnya, karena dia buta hati dan buta penglihatan.” Muhammad ibn Sinan berkata tentangnya, “Abu al-Jarud tidak meninggal sampai dia meminum minuman keras dan bersekutu dengan orang-orang kafir.” {cite:fihrist-ibn-al-nadim p. 253}"
 wings: [people]
-sources: [source/fihrist-ibn-al-nadim]
+sources: [source/fihrist-ibn-al-nadim, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
-died: { edtf: "767~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi, Mizan al-I'tidal; al-Zirikli, al-A'lam" }
+died: { edtf: "767~", hijri: "0150~", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 3 p. 55: died after 150 AH, which he equates with after 767 CE; the year is a lower bound, not a recorded date. {cite:al-aalam vol. 3 p. 55}", sources: [source/al-aalam] }
 relations:
-  - { type: lived_in, target: place/kufa, note: "Ziyad ibn al-Mundhir, the Zaydi leader of the Jarudiyya, whose following belonged to the Kufan Zaydi milieu. Association inferred.", sources: [source/fihrist-ibn-al-nadim], confidence: low }
+  - { type: lived_in, target: place/kufa, note: "al-Zirikli, al-A'lam vol. 3 p. 55: head of the Jarudiyya among the Zaydis, from the people of Kufa. {cite:al-aalam vol. 3 p. 55}", sources: [source/al-aalam], confidence: medium }

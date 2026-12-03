@@ -16,6 +16,7 @@ roles: [jurist, scholar]
 wings: [people]
 periods: [period/mongol-post-mongol]
 regions: [levant-iraq]
+born: { edtf: "1349", hijri: "0750", calendar: julian, precision: year, status: tradition, derived: true, note: "Ibn al-Imad, quoting Ibn Hajar: born in Rabi' al-Awwal 750 AH; the CE year is converted. {cite:shadharat-dhahab vol. 9 p. 302}", sources: [source/shadharat-dhahab] }
 died: { edtf: "1431~", hijri: "0834", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة 834 {cite:shadharat-dhahab p. 208}", sources: [source/shadharat-dhahab] }
 relations:
   - { type: lived_in, target: place/damascus, note: "Place association from the person's nisba/name ⁦(الدمشقي)⁩; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }

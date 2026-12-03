@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-fragmentation]
-sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/wafayat-ayan, source/shadharat-dhahab]
 external_ids:
   wikidata: Q5883322
 provenance:
@@ -31,6 +31,7 @@ provenance:
 status:
   review: draft
   completeness: 3
-died: { edtf: "992", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar A'lam al-Nubala) Confirmed on 13 November 2026 against Wikidata Q5883322 (P570, a statement with a reference), item revision 2556987504.", sources: [source/wikidata] }
+born: { edtf: "0906-08", hijri: "0293-10", calendar: julian, precision: month, status: tradition, derived: true, note: "Ibn Khallikan: born on a Thursday, the sixteenth night of Shawwal 293 AH; the CE month is converted. {cite:wafayat-ayan vol. 2 p. 84}", sources: [source/wafayat-ayan] }
+died: { edtf: "0993-02", hijri: "0382-12", calendar: julian, precision: month, status: tradition, derived: true, note: "Ibn Khallikan: died on a Friday, seven nights gone of Dhu al-Hijja 382 AH, which falls in February 993 (derived conversion); al-Zirikli, al-A'lam vol. 2 p. 196, and Ibn al-Imad also give 382 AH. The year 992 recorded earlier came from a date-enrichment pass citing Wikidata (Q5883322) and is corrected here. {cite:wafayat-ayan vol. 2 p. 84}", sources: [source/wafayat-ayan, source/shadharat-dhahab, source/alam-zirikli-dar-al-ilm-2002] }
 relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }

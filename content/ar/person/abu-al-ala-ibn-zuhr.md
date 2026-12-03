@@ -1,12 +1,15 @@
 ---
 id: person/abu-al-ala-ibn-zuhr
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-al-ala-ibn-zuhr.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-30, source: "ابن العماد، شذرات الذهب، ج6 ص124، النص المستخرج" }
 ---
 ## نظرة عامة
-أبو العلاء زهر بن عبد الملك الإيادي من إشبيلية، طبيب الأندلس ومؤلف أعمال؛ ورث من والده، نقل من أبو علي الغساني وجماعة، وحصل على رئاسة عالمية واسعة — بشعر جميل — وتعرض متأخرا للضرب من قبل الدولة. {cite:shadharat-dhahab p. 554-555}
+أبو العلاء زهر بن عبد الملك بن محمد بن مروان بن زهر الإيادي الإشبيلي، طبيب الأندلس وصاحب التصانيف. أخذ عن أبيه، وحدّث عن أبي علي الغساني وجماعة، ونال دنيا عريضة ورئاسة كبيرة، وله شعر رائق، ونُكب في آخر عمره من الدولة. {cite:shadharat-dhahab vol. 6 p. 124}
 
 ## مكانته
-قال ابن العبار: شعر جميل، رئاسة عظيمة، ثروة عظيمة؛ أحد شيوخ أبو الخطاب بن ضحية؛ حفظ بيت ذوالرمة — ثلث اللغة — إلى جانب معرفة كاملة بالطب، وكان جميع أهل بيته علماء وزراء. توفي في عام 525. {cite:shadharat-dhahab p. 554-555}
+ينقل ابن العماد عن ابن الأهدل أن له شعراً رائقاً ورئاسة عظيمة وأموالاً عميمة، وأنه أحد شيوخ أبي الخطاب بن دحية، وأنه كان يحفظ شعر ذي الرمة وهو ثلث اللغة، مع معرفة تامة بالطب، وأن أهل بيته كلهم وزراء علماء. {cite:shadharat-dhahab vol. 6 p. 124}
+
+## وفاته
+يدرج ابن العماد ذكره في وفيات سنة خمس وعشرين وخمسمائة، ولا يذكر في هذا الموضع يوم وفاته ولا مكانها. {cite:shadharat-dhahab vol. 6 p. 124}
