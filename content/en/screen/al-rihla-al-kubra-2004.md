@@ -2,10 +2,11 @@
 id: screen/al-rihla-al-kubra-2004
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/al-rihla-al-kubra-2004.md}
 ---
 ## Overview
-"The Great Journey" is a film about contemporary Muslim life, released in 2004, produced in France and Morocco, directed by [[person/isma-l-ferroukhi|Ismaël Ferroukhi]]. Its leading performers include [[person/nicolas-cazale|Nicolas Cazalé]], [[person/mohamed-majd|Mohamed Majd]], [[person/jacky-nercessian|Jacky Nercessian]], [[person/kiril-kavadarkov|Kiril Kavadarkov]] and [[person/nihat-nikerel|Nihat Nikerel]]. Ismaël Ferroukhi's film about a Moroccan father who requires his French son to accompany him, driving from France to Mecca for the hajj; one of the most beautiful fiction films about the hajj. {cite:wikidata} {cite:imdb}
+"The Great Journey" adalah film tentang kehidupan Islam kontemporer, dirilis pada tahun 2004, diproduksi di Prancis dan Maroko, serta disutradarai oleh [[person/isma-l-ferroukhi|Ismail Faroukhi]]. Salah satu penampil paling menonjol di dalamnya [[person/nicolas-cazale|Nicola Casali]], [[person/mohamed-majd|Mohamed Majd]], [[person/jacky-nercessian|Jackie Nerssyan]], [[person/kiril-kavadarkov|Kirill Kavadarkov]] و [[person/nihat-nikerel|Nihat Nekerel]]. Film Ismail Farukhi tentang seorang ayah Maroko yang membutuhkan putranya dari Prancis untuk menemaninya saat mengemudi dari Prancis ke Mekah untuk Haji; ini adalah salah satu film fiksi terindah tentang Haji. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-The work is listed in the screening room index with its data and external links.
+Karya tersebut tercantum dalam indeks ruang ujian beserta data dan tautan eksternalnya.

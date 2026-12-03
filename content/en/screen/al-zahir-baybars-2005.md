@@ -2,10 +2,11 @@
 id: screen/al-zahir-baybars-2005
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/al-zahir-baybars-2005.md}
 ---
 ## Overview
-"Al-Zahir Baybars" is a historical drama series released in 2005, produced in Syria and the UAE, directed by [[person/mohammad-azizia|Mohammad Azizia]]. Its leading performers include [[person/abed-fahed|Abed Fahed]], [[person/suzan-najm-aldeeen|Suzan Najm Eddine]], [[person/bassel-khaiat|Bassel Khayat]], [[person/rafic-ali-ahmad|Rafic Ali Ahmad]] and [[person/saad-mineh|Saad Mineh]]. A large Syrian–Emirati series about Sultan al-Zahir Baybars, from the Mamluks to the defeat of the Mongols at 'Ayn Jalut; one of the largest Arab productions on the Mamluk period. {cite:wikidata} {cite:imdb}
+"Al-Zahir Baybars" adalah serial drama sejarah yang dirilis pada tahun 2005, diproduksi di Suriah dan Uni Emirat Arab, serta disutradarai oleh [[person/mohammad-azizia|Mohamed Aziziya]]. Salah satu penampil paling menonjol di dalamnya [[person/abed-fahed|Abd Fahd]], [[person/suzan-najm-aldeeen|Suzanne Najm al-Din]], [[person/bassel-khaiat|Basil Khayyat]], [[person/rafic-ali-ahmad|Rafiq Ali Ahmed]] و [[person/saad-mineh|Saad Miniyeh]]. Sebuah seri besar Suriah-Emirat tentang Sultan al-Zahir Baybars, dari Mamluk hingga kekalahan Mongol di Ain Jalut; salah satu produksi Arab terbesar pada periode Mamluk. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-This work deals with [[person/baybars|Sultan al-Zahir Rukn al-Din Baybars al-Bunduqdari]], [[place/cairo|Cairo]], and [[period/crusades-ayyubid-mamluk|the Crusades, the Ayyubids and the Mamluks]].
+Karya ini membahas [[person/baybars|Sultan al-Zahir Rukn al-Din Baybars al-Bunduqdari]], [[place/cairo|Kairo]]، و [[period/crusades-ayyubid-mamluk|Perang Salib, Ayyubiyah, dan Mamluk]].

@@ -2,10 +2,11 @@
 id: screen/khuda-kay-liye-2007
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/khuda-kay-liye-2007.md}
 ---
 ## Overview
-"Khuda Kay Liye" is a film about contemporary Muslim life, released in 2007, produced in Pakistan, directed by [[person/shoaib-mansoor|None]]. Its leading performers include [[person/shaan-shahid|Shaan Shahid]], [[person/naseeruddin-shah|Naseeruddin Shah]], [[person/fawad-afzal-khan|Fawad Afzal Khan]], [[person/iman-ali|Iman Ali]] and [[person/hameed-sheikh|Hameed Sheikh]]. Shoaib Mansoor's Pakistani film about two musician brothers who are separated between extremism and moderation after 9/11; it caused a great uproar in Pakistan about religion, music and forced marriage. {cite:wikidata} {cite:imdb}
+"Khuda Ki Li" adalah film tentang kehidupan Islam kontemporer, dirilis pada tahun 2007, diproduksi dan disutradarai di Pakistan [[person/shoaib-mansoor|Tidak ada apa-apa]]. Salah satu penampil paling menonjol di dalamnya [[person/shaan-shahid|Shan Shahid]], [[person/naseeruddin-shah|Nasiruddin Shah]], [[person/fawad-afzal-khan|Fuad Afzal Khan]], [[person/iman-ali|Iman Ali]] و [[person/hameed-sheikh|Hamid Sheikh]]. Film Pakistan 'Shoaib Mansoor' tentang dua saudara musik yang terpecah antara ekstremisme dan moderasi setelah peristiwa 11 September memicu kehebohan besar di Pakistan terkait agama, musik, dan pernikahan paksa. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-The work is listed in the screening room index with its data and external links.
+Karya tersebut tercantum dalam indeks ruang ujian beserta data dan tautan eksternalnya.
