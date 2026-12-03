@@ -18,10 +18,11 @@ wings: [people]
 periods: [period/abbasid-early]
 provenance:
   layer: own-research
-  source: "الكامل في التاريخ لابن الأثير؛ المنتظم في تاريخ الملوك والأمم لابن الجوزي ج7"
-  generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
-  run: lib-kamil-batch-15; lib-muntazam-batch-22
-sources: [source/kamil-ibn-al-athir, source/muntazam-ibn-al-jawzi]
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 5 p. 29; Ibn al-Jawzi, al-Muntazam j.7 pp. 275-276 and v. 14 p. 373; Ibn al-Athir, al-Kamil p. 518"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-53
+sources: [source/kamil-ibn-al-athir, source/muntazam-ibn-al-jawzi, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3

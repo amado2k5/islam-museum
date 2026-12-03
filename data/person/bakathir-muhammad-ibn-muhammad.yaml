@@ -4,6 +4,7 @@ label: { ar: "باكثير", en: "Ba Kathir", es: "Ba Kathir", fr: "Ba Kathir", 
 names:
   - { kind: full, lang: ar, value: "محمد بن محمد بن أحمد باكثير" }
   - { kind: nisba, lang: ar, value: "الحضرمي" }
+  - { kind: nisba, lang: ar, value: "الكندي" }
 gender: male
 roles: [scholar, jurist]
 traditions: [sunni]
@@ -24,17 +25,19 @@ regions: [arabia]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
+  - { type: born_in, target: place/seiyun, sources: [source/al-aalam] }
+  - { type: died_in, target: place/seiyun, sources: [source/al-aalam] }
   - { type: lived_in, target: place/hadramawt, confidence: low, note: "Associated with حضرموت per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
 provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج3 ص145"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch55
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 7 p. 81; Mawsuat A'lam al-Ulama wa-al-Udaba"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-53
 occupations:
   - job: job/faqih
     kind: secondary

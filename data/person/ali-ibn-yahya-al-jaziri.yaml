@@ -22,12 +22,11 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [andalus-europe]
 provenance:
   layer: own-research
-  source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، «تراجم الفقهاء» ⁦(ص 15814 من المسح)⁩"
-  scan_pages: [15814]
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch124
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+  source: "al-Zirikli, al-A'lam, vol. 5 p. 32; Mawsuat al-Fiqh al-Kuwaitiyya p. 15814"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-53
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -37,6 +36,6 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
-died: { edtf: "1190~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Mu'jam al-Buldan / al-Dhahabi" }
+died: { edtf: "1189", hijri: "0585", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam, source/fiqh-mawsua-kuwaitiyya-noor-v3], note: "Al-Zirikli, al-A'lam vol. 5 p. 32: 585 AH = 1189 CE; the earlier card gave about 1190 CE." }
 relations:
   - { type: lived_in, target: place/jazirat-al-khadra, note: "From text: فقيه مالكي نزل الجزيرة الخضراء", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: low }

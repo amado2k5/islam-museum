@@ -6,31 +6,30 @@ label:
   es: "Ghannam al-Najdi"
   fr: "Ghannam al-Najdi"
   ur: "غنم النجدی"
-roles: [scholar]
+roles: [historian, poet, scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لغنام النجدي؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ghannam al-Najdi; the entry is not yet checked on the page."
-  es: "Ficha preliminar para Ghannam al-Najdi; la entrada aún no ha sido revisada en la página."
-  fr: "Fiche de brouillon pour Ghannam al-Najdi; l'entrée n'est pas encore cochée sur la page."
-  ur: "غنم النجدی کے لیے ڈرافٹ کارڈ؛ صفحہ پر ابھی تک اندراج کی جانچ نہیں کی گئی ہے۔"
-  tr: "Ghannam Al-Najdi için ön hazırlık kartı; çevirisi henüz sayfada incelenmemiştir."
-  id: "Kartu awal untuk Ghannam Al-Najdi; terjemahannya belum ditinjau di halaman."
+  ar: "حسين بن غنام النجدي الأحسائي، مؤرخ مالكي المذهب وشاعر، كان عالم الأحساء في عصره؛ ولد في المبرز وأقام بالدرعية وتوفي بها سنة 1225هـ ⁦(1811م)⁩؛ مؤلف «روضة الأفكار والأفهام» المسمى «تاريخ نجد»."
+  en: "Husayn ibn Ghannam al-Najdi al-Ahsa'i, a Maliki historian and poet, the leading scholar of al-Ahsa in his time; born at al-Mubarraz, lived at al-Diriyya and died there in 1225 AH (1811 CE); author of Rawdat al-Afkar wa-al-Afham, also called Tarikh Najd."
 wings: [people]
 regions: [arabia]
 periods: [period/colonial-era]
-born: { edtf: "1790~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Bishr (Tarikh Najd)" }
 relations:
-  - { type: buried_in, target: place/the-cemetery-of-dahdah, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - {type: born_in, target: place/al-mubarraz, note: 'al-Zirikli: born and raised at al-Mubarraz, in al-Ahsa.', sources: [source/al-aalam]}
+  - {type: lived_in, target: place/diriyah, note: 'al-Zirikli: he lived at al-Diriyya, the first capital of the house of Saud.', sources: [source/al-aalam]}
+  - {type: died_in, target: place/diriyah, sources: [source/al-aalam]}
+  - {type: buried_in, target: place/the-cemetery-of-dahdah, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata]}
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q124768890
 provenance:
   layer: own-research
-  source: "Wikidata candidate; entry not yet read on the page in a book source"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: wikidata-import-wave2
+  source: al-Zirikli, al-A'lam, vol. 2 p. 251 (entry read in full from the extracted text); the earlier birth estimate c. 1790 (from Ibn Bishr) was removed as inconsistent with the death in 1811
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-51
 status:
-  review: draft
-  completeness: 1
+  review: published
+  completeness: 3
+traditions: [sunni-maliki]
+died: {edtf: '1811', hijri: '1225', calendar: gregorian, precision: year, status: tradition, derived: true, note: 'al-Zirikli prints 1225 AH = 1811 CE; 1225 AH runs from February 1810 to January 1811, so the printed CE year overlaps only its last weeks, and the pair is stored as printed with no month. {cite:al-aalam vol. 2 p. 251}', sources: [source/al-aalam]}

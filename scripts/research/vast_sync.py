@@ -75,7 +75,10 @@ def balance():
     for f in ext + rest:
         if not heavy(f) and not dedicated(f) and (p2 + moved >= FILL2 or len(p1) - moved <= KEEP1):
             break
-        shutil.move(os.path.join(w1, f), os.path.join(w2, f))
+        try:
+            shutil.move(os.path.join(w1, f), os.path.join(w2, f))
+        except FileNotFoundError:  # a feeder or another sync took it in the meantime
+            continue
         moved += 1
     return moved
 

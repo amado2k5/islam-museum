@@ -9,17 +9,22 @@ summary:
   ur: "موسیٰ بن کعب؛ البلادھوری میں ہے: وہ حران میں جزیرہ کا گورنر تھا جب قسطنطین ظالم نے 133 میں ملاتیا کے لوگوں کا محاصرہ کیا - جزیرہ پھر ہنگامہ خیز تھا - اور ملاتیا کے لوگوں نے جو قاصد اسے بھیجا تھا وہ انہیں راحت پہنچانے میں کامیاب نہ ہوسکا۔"
   tr: "Musa ibn Ka'b; el-Baladhuri'ye göre: Adanın valisi, 133 Hicri yılında zorba Konstantin Malatya halkını kuşattığında Bahran'daydı ve o dönemde ada ele geçirildi, bu yüzden Malatya halkı ona bir elçi gönderdi, ancak o onlara yardım edemedi."
   id: "Musa ibn Ka'b; menurut al-Baladhuri: Gubernur pulau itu berada di Bahran ketika Konstantinus, sang tiran, mengepung rakyat Malatya pada tahun 133 H, dan pada saat itu pulau itu sedang dikuasai, sehingga rakyat Malatya mengirim utusan kepadanya, tetapi ia tidak dapat membantu mereka."
+names:
+  - { kind: full, lang: ar, value: "موسى بن كعب بن عيينة التميمي" }
+  - { kind: kunya, lang: ar, value: "أبو عيينة" }
 wings: [people]
 periods: [period/umayyad]
 regions: [levant-iraq]
-died: { edtf: "758", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (same as musa-ibn-kab-al-tamimi)" }
+died: { edtf: "758", hijri: "0141", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam], note: "Al-Zirikli, al-A'lam vol. 7 p. 327: 141 AH = 758 CE." }
 relations:
-
   - { type: ruler_of, target: place/jazira, sources: [source/futuh-buldan-maarif-1407] }
+  - { type: ruler_of, target: place/sind, sources: [source/al-aalam] }
+  - { type: ruler_of, target: place/misr, sources: [source/al-aalam] }
 provenance:
   layer: own-research
-  source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 263"
-  generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
-  run: lib-futuh-buldan-batch-16
-sources: [source/futuh-buldan-maarif-1407]
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+  source: "al-Zirikli, al-A'lam, vol. 7 p. 327; al-Baladhuri, Futuh al-Buldan p. 263"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-53
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
+status: { review: published, completeness: 3 }

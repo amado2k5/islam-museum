@@ -1,14 +1,13 @@
 id: person/ali-ibn-aybak-dimashqi
 class: person
-label: { ar: "علي بن أيبك الدمشقي الشاعر", en: "Ali ibn Aybak, the Damascene poet", es: "Ali ibn Aybak, the Damascene poet", fr: "Ali ibn Aybak, the Damascene poet", ur: "علی ابن ایبک، دمشقی شاعر" }
+label: {ar: "علي بن أيبك الدمشقي الشاعر", en: "Ali ibn Aybak, the Damascene poet", es: "Ali ibn Aybak, the Damascene poet", fr: "Ali ibn Aybak, the Damascene poet", ur: "علی ابن ایبک، دمشقی شاعر"}
 names:
-  - { value: "علي بن أيبك بن عبد الله الدمشقي الشاعر", kind: full }
-born: { edtf: "1329~", hijri: "0729~", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي عن اثنتين وسبعين سنة {cite:shadharat-dhahab p. 17}." }
-died: { edtf: "1398-11~", hijri: "0801-03-12", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي في ثاني عشر ربيع الأول عن اثنتين وسبعين سنة {cite:shadharat-dhahab p. 17}." }
+  - {value: "علي بن أيبك بن عبد الله الدمشقي الشاعر", kind: full}
+born: {edtf: "1329~", hijri: "0729~", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي عن اثنتين وسبعين سنة {cite:shadharat-dhahab p. 17}."}
+died: {edtf: "1398-11~", hijri: "0801-03-12", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي في ثاني عشر ربيع الأول عن اثنتين وسبعين سنة {cite:shadharat-dhahab p. 17}."}
 summary:
-  ar: "الشاعر الدمشقي؛ اشتهر بالنظم وكان له إلمام بالتاريخ وعلّق تاريخاً لحوادث زمانه، وأجاز له ابن حجر العسقلاني {cite:shadharat-dhahab p. 17}."
-  tr: "Şamlı şair; şiirleriyle ünlüydü, tarih bilgisine sahipti ve zamanının olaylarını yorumluyordu. İbn Hajar al-Askelani ona izin verdi {cite:shadharat-dhahab p. 17}."
-  id: "Penyair Damaskus; ia terkenal dengan puisinya, memiliki pengetahuan sejarah, dan mengomentari peristiwa pada zamannya. Ibn Hajar al-Asqalani memberinya izin {cite:shadharat-dhahab p. 17}."
+  ar: "علي بن أيبك بن عبد الله الدمشقي الشاعر؛ اشتهر بالنظم، وكان له إلمام بالتاريخ وعلّق «تاريخاً» لحوادث زمانه، ويذكر النص إجازة بينه وبين ابن حجر العسقلاني {cite:shadharat-dhahab vol. 9 p. 20}؛ توفي في ربيع الأول سنة 801هـ عن اثنتين وسبعين سنة."
+  en: Ali ibn Aybak ibn Abd Allah al-Dimashqi, the poet, known for his verse, with a grounding in history, who noted down a chronicle of the events of his time; the entry records a licence (ijaza) between him and Ibn Hajar al-Asqalani, its direction to be checked {cite:shadharat-dhahab vol. 9 p. 20}; died on 12 Rabi al-Awwal 801 AH, aged seventy-two.
 gender: male
 roles: [poet, historian]
 wings: [people]
@@ -18,14 +17,14 @@ faith:
   - value: sunni
     basis: tradition
 relations:
-  - { type: died_in, target: place/damascus, sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/damascus, note: Nisba al-Dimashqi; the entry does not say where he died., sources: [source/shadharat-dhahab], confidence: low}
 sources: [source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
 provenance:
   layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ط مثنى، ج7، سنة 801)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch96
+  source: Ibn al-Imad, Shadharat al-Dhahab, vol. 9 p. 20 (entry read in full from the extracted text)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-51

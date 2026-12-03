@@ -1,28 +1,30 @@
 id: person/ibn-al-mandai
 class: person
 label: { ar: "ابن المندائي الواسطي", en: "Ibn al-Manda'i al-Wasiti", es: "Ibn al-Manda'i al-Wasiti", fr: "Ibn al-Manda'i al-Wasiti", ur: "ابن المنداعی الواسطی۔" }
-born: { edtf: "1026", hijri: "0417", calendar: julian, precision: month, status: tradition, derived: true, note: "ولادته في شهر ربيع الآخر سنة سبع عشرة وأربعمائة بواسط {cite:wafayat-ayan}." }
-died: { edtf: "1209", hijri: "0605", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي بواسط في الثامن من شعبان سنة خمس وستمائة {cite:wafayat-ayan}." }
+born: { edtf: "1123", hijri: "0517", calendar: julian, precision: year, status: tradition, derived: true, sources: [source/shadharat-dhahab], note: "Ibn al-Imad (Shadharat vol. 7 p. 33): 517 AH. Ibn Khallikan (Wafayat vol. 4 pp. 67-68): Rabi' al-Akhir 507 AH at Wasit. The earlier card gave 417 AH, which neither source supports." }
+died: { edtf: "1209", hijri: "0605", calendar: julian, precision: day, status: tradition, derived: true, sources: [source/wafayat-ayan, source/shadharat-dhahab], note: "توفي بواسط في الثامن من شعبان سنة خمس وستمائة {cite:wafayat-ayan}." }
 summary:
   ar: "أبو الفتح محمد بن أبي العباس أحمد بن بختيار بن علي بن محمد بن إبراهيم بن جعفر الواسطي، المعروف بابن المندائي؛ أخذ عنه جماعة من الأعيان كالحافظ أبي بكر الحازمي وغيره؛ روى عنه ملحة الإعراب عن الحريري {cite:wafayat-ayan}."
-  en: "Abu al-Fath Ibn al-Manda'i of Wasit (417–605) — traditionist; the hafiz Abu Bakr al-Hazimi and other notables heard from him {cite:wafayat-ayan}."
-  es: "Abu al-Fath Ibn al-Manda'i de Wasit (417–605) — tradicionalista; el hafiz Abu Bakr al-Hazimi y otros notables escucharon de él {cite:wafayat-ayan}."
-  fr: "Abu al-Fath Ibn al-Manda'i de Wasit (417–605) — traditionniste; le hafiz Abu Bakr al-Hazimi et d'autres notables ont entendu parler de lui {cite:wafayat-ayan}."
-  ur: "ابوالفتح ابن المندائ آف وسط (417-605) - روایت دان؛ حافظ ابوبکر الہیثمی اور دیگر معززین نے ان سے سنا۔"
+  en: "Abu al-Fath Ibn al-Manda'i of Wasit (517–605) — traditionist; the hafiz Abu Bakr al-Hazimi and other notables heard from him {cite:wafayat-ayan}."
+  es: "Abu al-Fath Ibn al-Manda'i de Wasit (517–605) — tradicionalista; el hafiz Abu Bakr al-Hazimi y otros notables escucharon de él {cite:wafayat-ayan}."
+  fr: "Abu al-Fath Ibn al-Manda'i de Wasit (517–605) — traditionniste; le hafiz Abu Bakr al-Hazimi et d'autres notables ont entendu parler de lui {cite:wafayat-ayan}."
+  ur: "ابوالفتح ابن المندائ آف وسط (517-605) - روایت دان؛ حافظ ابوبکر الہیثمی اور دیگر معززین نے ان سے سنا۔"
   tr: "Ebu el-Feth Muhammed bin Ebi el-Abbas Ahmed ibn Bakhtiyar ibn Ali ibn Muhammed ibn İbrahim ibn Ca'far al-Wasiti, İbn al-Manda'i olarak bilinir; onun yanında eğitim almış bir grup önemli şahsiyet, örneğin hadis âlimi Ebu Bekir el-Hazmi ve diğerleri; ondan I'rab'ın Aydınlanmasını el-Hariri'den anlatmıştır {cite:wafayat-ayan}."
   id: "Abu al-Fath Muhammad ibn Abi al-Abbas Ahmad ibn Bakhtiyar ibn Ali ibn Muhammad ibn Ibrahim ibn Ja'far al-Wasiti, dikenal sebagai Ibn al-Manda'i; sekelompok tokoh terkemuka yang belajar di bawah bimbingan beliau seperti ulama hadis Abu Bakr al-Hazmi dan lainnya; ia menceritakan dari beliau Illumination of I'rab from al-Hariri {cite:wafayat-ayan}."
 gender: male
+roles: [scholar]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 relations:
-  - { type: lived_in, target: place/wasit, confidence: low, note: "Associated with Wasit per the record's own summary text; relation type pending review.", sources: [source/wafayat-ayan] }
+  - { type: born_in, target: place/wasit, sources: [source/wafayat-ayan] }
+  - { type: died_in, target: place/wasit, sources: [source/wafayat-ayan] }
 provenance:
   layer: own-research
-  source: "وفيات الأعيان لابن خلكان — الجزء الرابع ⁦(عارضة)⁩، طبعة إحسان عباس، النص المقروء آلياً (djvu) من archive.org"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch119
-sources: [source/wafayat-ayan]
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 33; Ibn Khallikan, Wafayat al-A'yan vol. 4 pp. 64-68"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-53
+sources: [source/wafayat-ayan, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3

@@ -13,14 +13,14 @@ gender: male
 wings: [people]
 provenance:
   layer: own-research
-  source: "المسعودي، مروج الذهب وأهل المعاجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch31
-died: { edtf: "820", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Kindi (Wulat Misr)" }
+  source: "al-Mas'udi, Muruj al-Dhahab p. 417; al-Zirikli, al-A'lam, vol. 6 p. 136 (entry of his son)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-53
+died: { edtf: "820", hijri: "0205", calendar: gregorian, precision: year, derived: true, sources: [source/al-aalam], note: "Al-Kindi (Wulat Misr) for 820 CE; al-Zirikli, al-A'lam vol. 6 p. 136 (entry of his son Muhammad ibn al-Sari) puts his father's death in 205 AH, which agrees." }
 relations:
   - { type: ruled_over, target: place/misr, note: "Egypt's governor who prayed over al-Shafi'i.", sources: [source/muruj-al-dhahab], confidence: medium }
-sources: [source/muruj-al-dhahab]
+sources: [source/muruj-al-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3

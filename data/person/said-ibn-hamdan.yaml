@@ -14,11 +14,12 @@ wings: [people]
 periods: [period/abbasid-early]
 provenance:
   layer: own-research
-  source: "الكامل في التاريخ لابن الأثير ⁦(ط تورنبرغ، ليدن)⁩"
-  generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
-  run: lib-kamil-batch-7
-died: { edtf: "935", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Kamil" }
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 4 pp. 120-121 (year 323 AH); Ibn al-Athir, al-Kamil p. 179"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-52
+died: { edtf: "935", hijri: "0323", calendar: gregorian, precision: year, status: tradition, derived: true, note: "Ibn al-Imad reports his killing under the year 323 AH (Shadharat vol. 4 p. 121); the earlier note named al-Kamil.", sources: [source/shadharat-dhahab] }
 relations:
   - { type: traveled_to, target: place/samarra, sources: [source/kamil-ibn-al-athir] }
-sources: [source/kamil-ibn-al-athir]
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+sources: [source/kamil-ibn-al-athir, source/shadharat-dhahab]
+status: { review: published, completeness: 3 }

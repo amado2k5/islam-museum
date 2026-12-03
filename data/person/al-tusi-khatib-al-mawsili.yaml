@@ -16,13 +16,15 @@ wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 provenance:
   layer: own-research
-  source: "وفيات الأعيان لابن خلكان — الجزء السابع ⁦(الواو والياء)⁩، طبعة إحسان عباس، النص المقروء آلياً من archive.org"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch99
-sources: [source/wafayat-ayan]
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 6 p. 431 (year 578 AH); Ibn Khallikan, Wafayat al-A'yan"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-52
+sources: [source/wafayat-ayan, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
 relations:
   - { type: lived_in, target: place/mosul, note: "From text: khatib of Mosul", sources: [source/wafayat-ayan] }
+  - { type: born_in, target: place/baghdad, sources: [source/wafayat-ayan] }
+  - { type: died_in, target: place/mosul, sources: [source/wafayat-ayan] }

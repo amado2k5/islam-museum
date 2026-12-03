@@ -1,35 +1,35 @@
 id: person/ibn-aja-aleppo
 class: person
-label: { ar: "شمس الدين ابن أجا الحلبي", en: "Shams al-Din ibn Aja of Aleppo", es: "Shams al-Din ibn Aja of Aleppo", fr: "Shams al-Din ibn Aja of Aleppo", ur: "حلب کا شمس الدین ابن عجا" }
+label: {ar: "شمس الدين ابن أجا الحلبي", en: "Shams al-Din ibn Aja of Aleppo", es: "Shams al-Din ibn Aja of Aleppo", fr: "Shams al-Din ibn Aja of Aleppo", ur: "حلب کا شمس الدین ابن عجا"}
 names:
-  - { value: "القاضي شمس الدين محمد بن محمود بن خليل الحلبي الحنفي المعروف بابن أجا", kind: full }
+  - {value: "القاضي شمس الدين محمد بن محمود بن خليل الحلبي الحنفي المعروف بابن أجا", kind: full}
 gender: male
 summary:
-  ar: "القاضي شمس الدين ابن أجا الحلبي الحنفي الإمام العالم؛ توفي بحلب في جمادى الآخرة سنة ثمانين وثمانمائة عن ستين سنة {cite:shadharat-dhahab p. 333}."
-  en: "Ibn Aja — Aleppo's Hanafi qadi; died at Aleppo Jumada II 880 at sixty {cite:shadharat-dhahab p. 333}."
-  es: "Ibn Aja, cadí hanafi de Alepo; murió en Alepo el viernes II de 880 a los sesenta años {cite:shadharat-dhahab p. 333}."
-  fr: "Ibn Aja - cadi Hanafi d'Alep; décédé à Alep vendredi II 880 à soixante ans {cite:shadharat-dhahab p. 333}."
-  ur: "ابن اجہ - حلب کے حنفی قاضی؛ حلب میں جمعہ II 880 میں ساٹھ میں وفات پائی۔ 333}۔"
-  tr: "Hakim Şemeddin İbn Aja el-Halabi el-Hanefi, alim imam; sekiz yüz seksen yaşında Halep'te Cemade-Ahira'da öldü {cite:shadharat-dhahab p. 333}."
-  id: "Hakim Shams al-Din Ibn Aja al-Halabi al-Hanafi, imam ulama; ia meninggal di Aleppo di Jumada al-Akhirah pada tahun delapan ratus delapan puluh tahun {cite:shadharat-dhahab p. 333}."
-roles: [jurist]
+  ar: "القاضي شمس الدين محمد بن محمود بن خليل الحلبي الحنفي، المعروف بابن أجا، «الإمام العالم»؛ توفي بحلب في جمادى الآخرة عن ستين سنة، وهو في وفيات سنة 881هـ في الطبعة المقروءة من «شذرات الذهب» {cite:shadharat-dhahab vol. 9 p. 498}."
+  en: "The Hanafi qadi Shams al-Din Muhammad ibn Mahmud ibn Khalil al-Halabi, known as Ibn Aja, 'the imam, the scholar'; died at Aleppo in Jumada al-Akhira, aged sixty, listed among the deaths of 881 AH in the edition read of Shadharat al-Dhahab {cite:shadharat-dhahab vol. 9 p. 498}."
+roles: [qadi, jurist]
 wings: [people]
 themes: [education]
 periods: [period/mongol-post-mongol]
 regions: [levant-iraq]
-died: { edtf: "1475-10~", hijri: "0880-06", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي بحلب جمادى الآخرة 880 عن 60 {cite:shadharat-dhahab p. 333}", sources: [source/shadharat-dhahab] }
+died: {edtf: 1476-10~, hijri: 0881-06, calendar: julian, precision: month, status: tradition, derived: true, note: 'Ibn al-Imad lists him among the deaths of 881 AH, in Jumada al-Akhira, aged sixty ({cite:shadharat-dhahab vol. 9 p. 498}); the earlier card read 880 AH from another printing, and the two printings remain to be compared.', sources: [source/shadharat-dhahab]}
 relations:
-  - { type: lived_in, target: place/aleppo, confidence: low, note: "Associated with Aleppo per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/aleppo, note: Nisba al-Halabi., sources: [source/shadharat-dhahab], confidence: medium}
+  - {type: died_in, target: place/aleppo, note: 'Ibn al-Imad: he died at Aleppo.', sources: [source/shadharat-dhahab]}
 provenance:
   layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ط مكتبة المثنى 1351، ج7، سنة 880)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
-  run: lib-shadharat-batch-141
+  source: Ibn al-Imad, Shadharat al-Dhahab, vol. 9 p. 498 (entry read in full from the extracted text)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-51
 sources: [source/shadharat-dhahab]
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status:
+  review: published
+  completeness: 3
 occupations:
   - job: job/faqih
     kind: primary
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/shadharat-dhahab]
+traditions: [sunni-hanafi]

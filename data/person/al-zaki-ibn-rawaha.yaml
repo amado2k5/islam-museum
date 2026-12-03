@@ -15,13 +15,16 @@ wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 provenance:
   layer: own-research
-  source: "وفيات الأعيان لابن خلكان — الجزء الثالث ⁦(عارضة 109)⁩، طبعة إحسان عباس، النص المقروء آلياً (djvu) من archive.org"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch118
-sources: [source/wafayat-ayan]
+  source: "al-Zirikli, al-A'lam, vol. 8 p. 75; Ibn Khallikan, Wafayat al-A'yan"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-52
+sources: [source/wafayat-ayan, source/al-aalam]
 status:
   review: published
   completeness: 3
 relations:
   - { type: lived_in, target: place/mosul, note: "Place association from the person's nisba/name ⁦(الموصلي)⁩; denotes association, not proven residence.", sources: [source/wafayat-ayan], confidence: low }
+  - { type: died_in, target: place/damascus, sources: [source/al-aalam, source/wafayat-ayan] }
+names:
+  - { value: "هبة الله بن محمد بن عبد الواحد بن رواحة الحموي، أبو القاسم، زكي الدين", kind: full }

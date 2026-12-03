@@ -13,14 +13,14 @@ gender: male
 wings: [people]
 provenance:
   layer: own-research
-  source: "مروج الذهب للمسعودي ⁦(ط الدار الإفريقية/دار التحرير)⁩ ج2 ص 87"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch41
-died: { edtf: "686", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Rusul wa-l-Muluk (al-Tabari)" }
+  source: "al-Zirikli, al-A'lam, vol. 3 pp. 29-30; al-Mas'udi, Muruj al-Dhahab p. 87"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-53
+died: { edtf: "685", hijri: "0066", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam], note: "Al-Zirikli, al-A'lam vol. 3 p. 29: 66 AH = 685 CE; the earlier card gave 686 CE (al-Tabari), within the same Hijri year." }
 relations:
   - { type: traveled_to, target: place/nukhayla, sources: [source/muruj-al-dhahab] }
-sources: [source/muruj-al-dhahab]
+sources: [source/muruj-al-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3

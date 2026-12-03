@@ -5,6 +5,7 @@ names:
   - { kind: full, lang: ar, value: "محمد بن محمد بن أبي بكر التيزيني الحلبي الحنفي" }
   - { kind: nisba, lang: ar, value: "التيزيني" }
   - { kind: nisba, lang: ar, value: "الحلبي" }
+  - { kind: full, lang: ar, value: "محمد بن محمد بن أبي بكر، شمس الدين، التيزيني الدمشقي الحنفي" }
 gender: male
 roles: [astronomer, mathematician]
 traditions: [sunni]
@@ -24,16 +25,16 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
 provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج4 ص745"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch55
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 7 p. 55; Mawsuat A'lam al-Ulama wa-al-Udaba p. 745"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-52
 occupations:
   - job: job/astronomer
     kind: secondary
@@ -42,3 +43,4 @@ occupations:
     sources: [source/mawsuat-a3lam-ulama-adaba]
 relations:
   - { type: lived_in, target: place/aleppo, note: "Place association from the person's nisba/name ⁦(الحلبي)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+  - { type: lived_in, target: place/damascus, note: "Al-Zirikli calls him of Damascus and head of the timekeepers of the Umayyad Mosque.", sources: [source/al-aalam] }

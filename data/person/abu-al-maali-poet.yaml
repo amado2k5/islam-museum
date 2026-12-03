@@ -6,30 +6,30 @@ label:
   es: "Abu al-Maali"
   fr: "Abu al-Maali"
   ur: "ابو المعالی"
-roles: [scholar]
+roles: [sultan, poet, scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبو المعالي؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu al-Maali; the entry is not yet checked on the page."
-  es: "Ficha preliminar para Abu al-Maali; la entrada aún no ha sido verificada en la página."
-  fr: "Fiche de candidature pour Abu al-Maali; l'entrée n'est pas encore cochée sur la page."
-  ur: "ابو المعالی کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "Ebu el-Maali için ön taslak kart; sayfadaki çevirisi henüz incelenmemiştir."
-  id: "Kartu pendahuluan untuk Abu al-Ma'ali; terjemahannya di halaman ini belum ditinjau."
+  ar: "زيدان بن أحمد، أبو المعالي، ابن السلطان المنصور السعدي، من ملوك الدولة السعدية بمراكش؛ أمير تادلا في أيام أبيه، وبويع بعده سنة 1012هـ، ونازعه أخواه ثم استقر له ملك مراكش وأطرافها؛ توفي سنة 1037هـ ⁦(1627م)⁩."
+  en: "Zaydan ibn Ahmad, Abu al-Maali, son of the Saadi sultan al-Mansur and a king of the Saadi dynasty at Marrakesh; emir of Tadla in his father's time, sworn in after him in 1012 AH, challenged by two brothers, then master of Marrakesh and its outlying lands; died 1037 AH (1627 CE)."
 wings: [people]
-regions: [persia-central-asia]
+regions: [maghreb]
 periods: [period/gunpowder-empires]
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q41799422
 provenance:
   layer: own-research
-  source: "Wikidata candidate; entry not yet read on the page in a book source"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: wikidata-import-wave2
+  source: al-Zirikli, al-A'lam, vol. 3 p. 62 (entry read in full from the extracted text)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-51
 status:
-  review: draft
-  completeness: 1
+  review: published
+  completeness: 3
 relations:
-  - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
+  - {type: child_of, target: person/ahmad-al-mansur-al-sadi, note: "al-Zirikli: son of the sultan al-Mansur ibn Muhammad al-Shaykh; the identification with this record of Ahmad al-Mansur is the museum's reading.", sources: [source/al-aalam], confidence: medium}
+  - {type: lived_in, target: place/tadla, note: "al-Zirikli: in his father's days he lived at Tadla as its emir.", sources: [source/al-aalam]}
+  - {type: ruler_of, target: polity/saadi-dynasty, note: 'al-Zirikli: one of the kings of the Saadi dynasty at Marrakesh; sworn in at Fez in 1012 AH, proclaimed at Marrakesh in 1015 AH, master of Marrakesh and its outlying lands until his death.', sources: [source/al-aalam], confidence: medium}
+names:
+  - {value: زيدان بن أحمد، أبو المعالي, kind: full}
+died: {edtf: '1627', hijri: '1037', calendar: gregorian, precision: year, status: tradition, derived: true, note: 'al-Zirikli prints 1037 AH = 1627 CE (the entry gives no birth year). {cite:al-aalam vol. 3 p. 62}', sources: [source/al-aalam]}

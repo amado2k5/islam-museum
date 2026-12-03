@@ -2,26 +2,25 @@ id: person/sultan-sharaf-al-dawla
 class: person
 label: { ar: "السلطان شرف الدولة" }
 summary:
-  ar: "السلطان شرف الدولة، أمير بغداد البويهي، مات سنة ست عشرة وأربعمائة فنُهبت خزائنه وتسلطن جلال الدولة أبو طاهر ولد بهاء الدولة بالبصرة ثم عدل الجند إلى الملك أبي كاليجار {cite:shadharat-dhahab p. 204}."
-  en: "Sultan Sharaf al-Dawla — the Buyid amir of Baghdad whose death in 416 emptied his treasuries to looters and set off the succession scramble between Jalal al-Dawla at Basra and Abu Kalijar at Baghdad {cite:shadharat-dhahab p. 204}."
-  es: "Sultán Sharaf al-Dawla, el emir Buyid de Bagdad cuya muerte en 416 vació sus tesoros en manos de saqueadores y desató la lucha por la sucesión entre Jalal al-Dawla en Basora y Abu Kalijar en Bagdad {cite:shadharat-dhahab p. 204}."
-  fr: "Sultan Sharaf al-Dawla - l'émir Buyid de Bagdad dont la mort en 416 a vidé ses trésors au profit des pilleurs et déclenché la ruée vers la succession entre Jalal al-Dawla à Bassorah et Abu Kalijar à Bagdad {cite:shadharat-dhahab p. 204}."
+  ar: "السلطان شرف الدولة، أمير بغداد البويهي، مات سنة ست عشرة وأربعمائة فنُهبت خزائنه وتسلطن جلال الدولة أبو طاهر ولد بهاء الدولة بالبصرة ثم عدل الجند إلى الملك أبي كاليجار {cite:shadharat-dhahab vol. 5 p. 81}."
+  en: "Sultan Sharaf al-Dawla — the Buyid amir of Baghdad whose death in 416 emptied his treasuries to looters and set off the succession scramble between Jalal al-Dawla at Basra and Abu Kalijar at Baghdad {cite:shadharat-dhahab vol. 5 p. 81}."
+  es: "Sultán Sharaf al-Dawla, el emir Buyid de Bagdad cuya muerte en 416 vació sus tesoros en manos de saqueadores y desató la lucha por la sucesión entre Jalal al-Dawla en Basora y Abu Kalijar en Bagdad {cite:shadharat-dhahab vol. 5 p. 81}."
+  fr: "Sultan Sharaf al-Dawla - l'émir Buyid de Bagdad dont la mort en 416 a vidé ses trésors au profit des pilleurs et déclenché la ruée vers la succession entre Jalal al-Dawla à Bassorah et Abu Kalijar à Bagdad {cite:shadharat-dhahab vol. 5 p. 81}."
   ur: "سلطان شرف الدولہ - بغداد کا بوید امیر جس کی موت نے 416 میں اس کے خزانے لٹیروں کے لیے خالی کر دیے اور بصرہ میں جلال الدولہ اور بغداد میں ابو کلیجار کے درمیان جانشینی کا جھگڑا شروع کر دیا۔ 204}۔"
-  tr: "Bağdat'ın Büyü Emiri Sultan Şeraf el-Devle, dört yüz on altı yaşında öldü, hazineleri yağmalandı, Baha'd-Devla'nın oğlu Celal el-Devle Ebu Tahir Basra'nın kontrolünü ele geçirdi, ardından el-Canand Kral Ebu Kalicar'a devredildi {cite:shadharat-dhahab p. 204}."
-  id: "Sultan Sharaf al-Dawla, Emir Buyid Baghdad, meninggal pada tahun empat ratus enam belas, harta bensannya dijarah, Jalal al-Dawla Abu Tahir, putra Baha al-Dawla, mengambil alih Basra, kemudian al-Janand dipindahkan kepada Raja Abu Kalijar {cite:shadharat-dhahab p. 204}."
+  tr: "Bağdat'ın Büyü Emiri Sultan Şeraf el-Devle, dört yüz on altı yaşında öldü, hazineleri yağmalandı, Baha'd-Devla'nın oğlu Celal el-Devle Ebu Tahir Basra'nın kontrolünü ele geçirdi, ardından el-Canand Kral Ebu Kalicar'a devredildi {cite:shadharat-dhahab vol. 5 p. 81}."
+  id: "Sultan Sharaf al-Dawla, Emir Buyid Baghdad, meninggal pada tahun empat ratus enam belas, harta bensannya dijarah, Jalal al-Dawla Abu Tahir, putra Baha al-Dawla, mengambil alih Basra, kemudian al-Janand dipindahkan kepada Raja Abu Kalijar {cite:shadharat-dhahab vol. 5 p. 81}."
 gender: male
-died: { edtf: "1025~", hijri: "0416", calendar: julian, precision: year, status: tradition, derived: true, note: "مات سنة ست عشرة وأربعمائة {cite:shadharat-dhahab p. 204}." }
+died: { edtf: "1025~", hijri: "0416", calendar: julian, precision: year, status: tradition, derived: true, note: "مات سنة ست عشرة وأربعمائة {cite:shadharat-dhahab vol. 5 p. 81}." }
 roles: [ruler]
 wings: [people]
 periods: [period/abbasid-early]
 provenance:
   layer: own-research
-  source: "شذرات الذهب لابن العماد — الجزء الثالث، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
-  run: lib-shadharat-batch-89
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 5 p. 81 (year 416 AH)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-52
 relations:
-  - { type: born_in, target: place/al-jund, sources: [source/shadharat-dhahab], confidence: low, note: "ar: 'السلطان شرف الدولة، أمير بغداد البويهي، مات سنة ست عشرة وأربعمائة فنُهبت خزائنه وتسلطن جلال الدولة أبو طا" }
-  - { type: born_in, target: place/basra, sources: [source/shadharat-dhahab], confidence: low, note: "ar: 'السلطان شرف الدولة، أمير بغداد البويهي، مات سنة ست عشرة وأربعمائة فنُهبت خزائنه وتسلطن جلال الدولة أبو طا" }
-  - { type: ruler_of, target: place/baghdad, sources: [source/shadharat-dhahab], confidence: low, note: "ar: 'السلطان شرف الدولة، أمير بغداد البويهي، مات سنة ست عشرة وأربعمائة فنُهبت خزائنه وتسلطن جلال الدولة أبو طا" }
+  - { type: ruler_of, target: place/baghdad, sources: [source/shadharat-dhahab], confidence: low, note: "Kept from the earlier card; the extracted text does not name the place he ruled." }
 sources: [source/shadharat-dhahab]
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status: { review: published, completeness: 3 }

@@ -4,12 +4,12 @@ label: { ar: "التدميري أحمد بن عبد الجليل", en: "Al-Tadmi
 names:
   - { kind: full, lang: ar, value: "أبو العباس أحمد بن عبد الجليل بن عبد الله التدميري" }
 gender: male
-roles: [jurist, scholar]
+roles: [jurist, scholar, writer]
 traditions: [sunni]
-died: { edtf: "1160", hijri: "0555", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1160", hijri: "0555", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
-  ar: "من أهل تدمير شرقي قرطبة في الأندلس."
-  en: "From Tudmir, east of Cordoba in al-Andalus."
+  ar: "أبو العباس أحمد بن عبد الجليل التدميري، أديب أندلسي من تدمير شرقي قرطبة، نشأ بالمرية وأدّب أبناء السلطان بمراكش وسكن بجاية؛ من كتبه «التوطئة» و«شفاء الصدور»؛ توفي بفاس سنة 555هـ {cite:al-aalam vol. 1 p. 143}."
+  en: "Abu al-Abbas Ahmad ibn Abd al-Jalil al-Tadmiri, an Andalusian man of letters from Tudmir, east of Cordoba, raised at Almeria, tutor of the sultan's sons at Marrakesh and for a time resident at Bejaia; author of al-Tawti'a and Shifa' al-Sudur; died at Fez in 555 AH {cite:al-aalam vol. 1 p. 143}."
   fr: "De Tudmir, à l'est de Cordoue dans al-Andalus."
   es: "Desde Tudmir, al este de Córdoba, en al-Ándalus."
   ur: "اندلس میں قرطبہ کے مشرق میں تدمیر سے۔"
@@ -21,16 +21,16 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [andalus-europe]
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
 provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج4 ص434"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch54
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 1 pp. 143-144; Mawsuat A'lam al-Ulama wa-al-Udaba vol. 4 p. 434"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-53
 occupations:
   - job: job/faqih
     kind: secondary
@@ -38,4 +38,8 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/mawsuat-a3lam-ulama-adaba]
 relations:
+  - { type: lived_in, target: place/almeria, sources: [source/al-aalam] }
+  - { type: lived_in, target: place/marrakesh, sources: [source/al-aalam] }
+  - { type: lived_in, target: place/bejaia, sources: [source/al-aalam] }
+  - { type: died_in, target: place/fez, sources: [source/al-aalam] }
   - { type: lived_in, target: place/cordoba, note: "From text: من أهل تدمير شرقي قرطبة في الأند", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }

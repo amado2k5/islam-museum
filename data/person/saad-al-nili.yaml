@@ -20,17 +20,18 @@ died:
   edtf: "1196~"
   hijri: "0592"
   calendar: julian
+  sources: [source/al-aalam, source/shadharat-dhahab]
   precision: year
   status: tradition
   derived: true
   note: "توفي سنة اثنتين وتسعين {cite:shadharat-dhahab p. 789}؛ التحويل مشتق."
 provenance:
   layer: own-research
-  source: "شذرات الذهب لابن العماد — الجزء الرابع، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch116
-sources: [source/shadharat-dhahab]
+  source: "al-Zirikli, al-A'lam, vol. 3 p. 83; Ibn al-Imad, Shadharat al-Dhahab p. 789"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-53
+sources: [source/shadharat-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3
