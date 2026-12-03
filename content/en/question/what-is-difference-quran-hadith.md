@@ -2,11 +2,12 @@
 id: question/what-is-difference-quran-hadith
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/what-is-difference-quran-hadith.md}
 ---
-## Short answer
-The Qur'an is the revealed speech of God, recited in worship. Hadith is what was transmitted from the Prophet as saying, action or approval, and it is taken according to the rules of chain and text.
+## The short answer
+The Qur'an is the discourse of God revealed by Him, recited in worship. Hadith is what the Prophet transmitted as a saying, action, or agreement, and is taken according to the rules of chain and text.
 
 ## Detailed answer
-The Qur'an is the revealed [[work/quran|Book of God]]. Hadith is a separate science with its own rules, called the [[concept/al-hadith-al-nabawi|Prophetic hadith]], and it has its own technical discipline, the [[concept/mustalah-al-hadith|terminology of hadith]].
-Some hadith is a [[concept/hadith-qudsi|sacred hadith]], which the Prophet related from his Lord in its own words. It is not counted as Qur'an and is not recited in worship.
+The Quran is revelation [[work/quran|The Book of God]]. Hadith is a separate science with its own rules, called [[concept/al-hadith-al-nabawi|The Prophetic Hadith]], and has his own artistic specialization, [[concept/mustalah-al-hadith|Hadith Terminology]].
+Some of the hadiths are [[concept/hadith-qudsi|The Noble Hadith]], which the Prophet narrated from his Lord in his own words. They are not counted as the Qur'an nor recited in worship.

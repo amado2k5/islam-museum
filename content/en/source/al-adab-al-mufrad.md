@@ -2,10 +2,12 @@
 id: source/al-adab-al-mufrad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/al-adab-al-mufrad.md}
 ---
+
 ## Overview
-Al-Adab al-Mufrad by Muhammad ibn Isma'il al-Bukhari, printed in Istanbul in 1304 AH. Al-Bukhari (d. 256 AH). One of the sources of al-Raheeq al-Makhtum. Secondary source, book, in Arabic.
+"Al-Adab Al-Mufrad" — Muhammad ibn Ismail al-Bukhari, printed in Istanbul 1304 AH. Secondary source — Book — in Arabic. Al-Adab Al-Mufrad by Al-Bukhari (d. 256 AH); from sources of sealed nectar.
 
 ## Reliance on it
-This source is cited in 1 museum record.
+This source is cited in 1 of the museum's records.
