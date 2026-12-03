@@ -2,9 +2,9 @@
 id: concept/adalat-al-sahaba
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/concept/adalat-al-sahaba.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/adalat-al-sahaba.md}
 ---
 
 ## Ringkasan
@@ -39,3 +39,6 @@ Al-Nawawi menyatakan dalam 'Al-Taqrib' bahwa semua Sahabat adalah adil, baik yan
 :::
 
 Peneliti Muhammad Awama berkomentar bahwa putusan Al-Suuti atas pendapat-pendapat ini sebagai "tidak benar" bersifat ringan, dan Al-Zarkashi serta lainnya mengatakan setelah menceritakannya: semuanya salah, dan yang pertama adalah mayoritas pendahulu dan penerus. Dilaporkan dari Al-Abiyari bahwa keadilan mereka bukan berarti menegaskan ketidaksalahan, melainkan menerima narasi mereka tanpa mencari alasan untuk keadilan. {cite:tadrib-rawi-awwama-v5 p. 172} {cite:tadrib-rawi-awwama-v5 p. 186}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa kepercayaan akan keadilan, kebajikan, kasih, dan penghormatan para Sahabat adalah doktrin Ahl al-Sunnah wal-Jama'ah, karena pujian Allah kepada mereka dalam Kitab-Nya dan teks-teks yang terus-menerus dalam pujian mereka. Kartu ini mendefinisikan Sahabat sebagai seseorang yang bertemu Nabi dengan iman kepada-Nya dan meninggal dalam memeluk Islam. {cite:islamenc 114/22388}

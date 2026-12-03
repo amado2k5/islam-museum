@@ -2,15 +2,15 @@
 id: concept/alusin
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/alusin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/alusin.md}
 ---
 
 ## Alam dan Pilihan
-Rumput yang menyerupai lupin, itulah sebabnya dinamakan Turpus {cite:canon-ibn-sina-print-v1 p.376}. Rumput ini dikenal di tanah kita sebagai Alusin, dan sebelumnya dikenal di Levant sebagai Hashisha tempat perlindungan, seperti yang ditunjukkan oleh catatan kaki peneliti {cite:canon-ibn-sina-print-v1 p.376}.
+Sebuah herbal yang menyerupai lupin (istilahnya), itulah asal nama istilah tersebut {cite:canon-ibn-sina-print-v1 p.376}. Catatan editor menunjukkan bahwa di negaranya dikenal sebagai Alucine, dan sebelumnya dikenal di Suriah sebagai tanaman Lajah {cite:canon-ibn-sina-print-v1 p.376}.
 
 ## Temperamen dan Tindakan
-Panas kering di bagian pertama {cite:canon-ibn-sina-print-v1 p.376}. Kering sedang dan membersihkan {cite:canon-ibn-sina-print-v1 p.376}.
+Hangat dan kering bahkan sampai tingkat pertama {cite:canon-ibn-sina-print-v1 p.376}. Keringkan secara sedang dan bersihkan. {cite:canon-ibn-sina-print-v1 p.376}.
 
-## Manfaat oleh Anggota
-Dalam ornamen: melasma mendapat manfaat, dan semuanya diuraikan secara moderat {cite:canon-ibn-sina-print-v1 p.376}. Dalam racun: Galen mengatakan ia sangat bermanfaat dari gigitan anjing, dan telah menyembuhkan kelompok, itulah sebabnya disebut Alusin dalam bahasa Yunani {cite:canon-ibn-sina-print-v1 p.376}.
+## Penggunaan oleh Anggota
+Unta: Dikatakan bermanfaat untuk mengatasi bintik-bintik, yang semuanya dihilangkan dengan gerakan lembut {cite:canon-ibn-sina-print-v1 p.376}. Racun: Galen mengatakan racun sangat berguna melawan gigitan anjing rabies dan telah merekomendasikan beberapa obat; karena itu, disebut alocin dalam bahasa Yunani {cite:canon-ibn-sina-print-v1 p.376}.

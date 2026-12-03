@@ -2,14 +2,14 @@
 id: concept/afal
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/afal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/afal.md}
 ---
 ## Ringkasan
-Dalam bahasa, 'al-afal' adalah daging yang tumbuh di kulup seorang wanita, dan muncul setelah lahir, bukan pada anak sulung {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11673}.
+Dalam kamus, oval adalah pertumbuhan daging di saluran reproduksi wanita yang muncul setelah melahirkan, bukan pada perawan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11673}.
 
-## Perbedaan antara itu dan nistalgia
-Beberapa ahli hukum membedakan antara 'al-'Afl' dan 'al-Ratq'; 'al-Iqbal' muncul setelah kelahiran, sedangkan 'al-Irqah' didasarkan pada asal-usul penciptaan. Keduanya adalah cacat yang menetapkan pilihan dalam pernikahan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11673} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11674}.
+## Perbedaan dari Ratec
+Beberapa ahli hukum membedakan antara 'al-'ifal,' yang terjadi setelah kelahiran, dan 'al-ritt,' yang merupakan kesimpulan masa kini dari penciptaan; keduanya adalah cacat yang memberikan opsi untuk mengakhiri pernikahan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11673} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11674}.
 
-## Kebijaksanaannya dalam pilihan
-Malikis dan Hanbal berpendapat bahwa suami memiliki opsi untuk membatalkan pernikahan, sementara Abu Hanifa dan Abu Yusuf memutuskan bahwa tidak ada pasangan yang memiliki opsi untuk melakukannya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11673} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11674}. Syafi'i menyebutkan bahwa 'ritt' dan 'qarn' adalah beberapa cacat khusus pada wanita yang menetapkan opsi {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11674}.
+## Opsi pembatalan
+Keluarga Malik dan Hanbal percaya bahwa suami diberi pilihan untuk membatalkan pernikahan; namun, Abu Hanifa dan Abu Yusuf percaya bahwa keduanya tidak memiliki pilihan tersebut {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11673} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11674}. Para penyembuh menganggap Ratek dan Al-Qur'an sebagai cacat khusus bagi wanita yang diberi pilihan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11674}.

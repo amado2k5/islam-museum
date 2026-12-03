@@ -2,8 +2,8 @@
 id: concept/ashariyya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/ashariyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/ashariyya.md}
 ---
 
 ## Ensiklopedia Islam: Sejarah Eksternal
@@ -11,3 +11,6 @@ Pada tahun-tahun terakhir kehidupan al-Ash'ari, ia menarik sejumlah murid, sehin
 
 ## Ensiklopedia Islam: Perkembangan Selanjutnya
 Sejak saat itu hingga awal abad kedelapan H (abad keempat belas M), ajaran Ash'ari hampir sama dengan ajaran Sunni. Di antara tokoh-tokoh terkenalnya adalah al-Baqillani, al-Isfarayini, al-Baghdadi, al-Juwayni, al-Ghazali, al-Shahrastani, dan Fakhr al-Din al-Razi; materi tersebut menyebutkan kematian mereka. Sedikit yang diketahui tentang pandangan sekolah ini dalam setengah abad setelah kematian pendirinya; al-Baqillani adalah yang pertama menerima bukunya. Al-Baghdadi dan al-Juwayni memulai atribut fisik seperti tangan, wajah, dan duduk secara metaforis, bertentangan dengan pepatah al-Ash'ari 'tanpa bagaimana.' Al-Ghazali menyerap doktrin Avicenna dan filsuf lain, lalu menyerangnya di tanah mereka sendiri, dan sejak saat itu logika Aristoteles dan sebagian besar metafisika Neoplatonik menjadi bagian dari ajaran Ash'arite. Pendidikan menjadi rasional dalam arti yang buruk, dan memang benar bahwa sekolah itu menghilang dalam cahaya filsafat. {cite:encyclopaedia-of-islam-2 vol. 1 p. 745}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu ini mendefinisikan Ash'ari sebagai mereka yang menelusuri garis keturunan mereka ke Abu al-Hasan Ali ibn Ismail al-Ash'ari, yang meninggal pada tahun 324 H, dan menyebutkan bahwa mereka mengikuti gaya teolog dalam menetapkan kredo dan membantah lawan, serta doktrin mereka muncul pada abad keempat dan setelahnya. Kartu tersebut menyatakan bahwa al-Ash'ari melewati tiga tahap dalam kredonya: gerakan Mu'tazilite, yang ia ambil dari Abu Ali al-Juba'i dan diikuti selama sekitar empat puluh tahun; kemudian Metode Abdullah ibn Sa'id ibn Kilab dalam menegaskan atribut rasional dan meniadakan aktualitasnya, yang menjadi tahap yang dipilih para pengikutnya; dan akhirnya kembali secara umum ke metodologi Salaf. Kartu ini menilai kelompok ini berdasarkan keputusan yang dikeluarkan dari perspektif kritis Sunni Salaf; kartu ini dikaitkan dengan kartu tersebut dan tidak diadopsi oleh museum, dan tidak dilaporkan di sini, dengan catatan bahwa beberapa ulama menyebutnya Ahl al-Sunnah berbeda dengan Syiah karena kesepakatan mereka tentang asal-usul Imamate dan Para Sahabat. Disebutkan dalam bahasa bahwa Ash'ari adalah bentuk jamak dari Ash'ari, dinamai menurut Abu al-Hasan al-Ash'ari, dan bahwa Ash'ar adalah sebuah suku di Yaman {cite:islamenc 109/10435}.
