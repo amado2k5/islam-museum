@@ -2,13 +2,14 @@
 id: person/al-gharur-ibn-al-mundhir
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-gharur-ibn-al-mundhir.md}
 ---
 ## Overview
-Al-Ghurur ibn al-Mundhir ibn al-Nu'man ibn al-Mundhir, from the house of the kings of al-Hira. With him, after the death of the Prophet, those of [[group/abd-al-qays|Abd al-Qays]] who had embraced Islam returned to their former religion. {cite:ibn-hisham-saqqa 4/222}
+Al-Ghurur ibn al-Mundhir ibn al-Nu'man ibn al-Mundhir, from the household of the kings of al-Hirah. With him, after the Prophet's death, he came from [[group/abd-al-qays|Abd al-Qais]] Those who converted to Islam returned to their previous religion. {cite:ibn-hisham-saqqa 4/222}
 
-## In Ibn Hisham's biography
-Ibn Ishaq mentions him in the account of [[person/al-jarud-al-abdi|al-Jarud]]: when those who had embraced Islam returned to their former religion with al-Ghurur ibn al-Mundhir, al-Jarud rose and called to Islam. {cite:ibn-hisham-saqqa 4/222} The editors relate from [[person/al-suhayli|al-Suhayli]] that his name was al-Mundhir, and that he was called al-Ghurur because he deceived his people on the day of the [[event/ridda-wars|Ridda]] wars. {cite:ibn-hisham-saqqa 4/222}
+## In the biography of Ibn Hisham
+Ibn Ishaq mentioned it in a narration [[person/al-jarud-al-abdi|Al Jaroud]]: When those who had embraced Islam returned to their previous religion with al-Ghurur ibn al-Mundhir, al-Jarud rose and called for Islam. {cite:ibn-hisham-saqqa 4/222} Editors contact [[person/al-suhayli|Al-Suhaili]] and that his name is Al-Mundhar, and that he is called arrogance because he deceived his people on one day [[event/ridda-wars|Reza]] Wars. {cite:ibn-hisham-saqqa 4/222}
 
 ## Note
-His relation to [[person/al-numan-ibn-al-mundhir|al-Nu'man ibn al-Mundhir]] is taken from his lineage as printed. The book has nothing more about him than this report.
+His relation to [[person/al-numan-ibn-al-mundhir|Al-Nu'man ibn al-Mundhir]] Taken from his lineage as printed. The book contains nothing more about it except this report.

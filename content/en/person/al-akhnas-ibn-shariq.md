@@ -2,16 +2,19 @@
 id: person/al-akhnas-ibn-shariq
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-akhnas-ibn-shariq.md}
 ---
 
 ## Summary
-Al-Akhnas ibn Shariq al-Thaqafi was a Thaqafi chief, an ally of Banu Zuhra, and their leader in the [[event/battle-of-badr|Badr]] expedition {cite:mubarakpuri-raheeq p.208}.
+Al-Akhnas bin Shuraiq Al-Thaqafi, a Thaqafi leader allied with Banu Zuhra and their leader in Nafir [[event/battle-of-badr|Badr]] {cite:mubarakpuri-raheeq p.208}.
 
-## Turning Banu Zuhra back
-When Abu Sufyan's caravan escaped and Quraysh received his message to turn back, Abu Jahl insisted on going on to Badr. Al-Akhnas saw no need for his people, Banu Zuhra, his allies, to fight now that the caravan was safe. So he turned them all back, about three hundred men {cite:mubarakpuri-raheeq pp.207-208}.
+## Bani Zahra Reply
+When Abu Sufyan's caravan was saved and Quraysh delivered his message to return, Abu Jahl refused to proceed to Badr; Al-Akhnas believed that his people, Banu Zuhrah—his allies—had no need to fight as long as the caravan had survived, so he returned them all, numbering about three hundred men. {cite:mubarakpuri-raheeq pp.207-208}.
 
-No man of Zuhra witnessed Badr, and Banu Zuhra were glad of his judgment afterwards. The book says that he "remained among them obeyed and honoured" {cite:mubarakpuri-raheeq p.208}.
+He did not witness a single Zahra Badr, and the Banu Zuhra were delighted by his opinion; the book says, "He remained obedient and honored among them." {cite:mubarakpuri-raheeq p.208}.
 
-## His withdrawal from Badr with Banu Zuhra (The Sealed Nectar, pp.207–208)
-He advised Quraysh to turn back, and they disobeyed him. He returned with Banu Zuhra, about three hundred men, so no man of Zuhra witnessed Badr. Banu Zuhra were glad of this, and he remained obeyed and honoured among them ([[event/badr-expedition-setup|Preparations before Badr]]) {cite:mubarakpuri-raheeq p.207} {cite:mubarakpuri-raheeq p.208}.
+
+
+## His Return with Banu Zahra from Badr (Al-Raheeq Al-Khatum, pp. 207–208)
+He signaled to Quraysh to return, but they disobeyed him. He and Banu Zuhra returned, numbering about three hundred men. Not a single Zuhri Badr was witnessed, and Banu Zuhrah rejoiced in this, so he remained obedient and honorable there. ([[event/badr-expedition-setup|Packing before the full moon]]) {cite:mubarakpuri-raheeq p.207} {cite:mubarakpuri-raheeq p.208}.
