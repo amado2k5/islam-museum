@@ -2,13 +2,13 @@
 id: place/fuwwa
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/fuwwa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/fuwwa.md}
 ---
 ## Résumé
-Fuwwa est une ville égyptienne située sur le bras de Rosette du Nil. Selon les archives, Ibn Battuta la mentionne lors de son voyage vers Damiette, un passage qui n'a pas encore été vérifié dans l'édition numérisée de 1958. {cite:rihla-ibn-battuta-1958}
+L'entrée d'une ville égyptienne sur la branche de Rosette du Nil, et sa carte indiquent qu'Ibn Battuta l'a mentionnée en chemin vers Damiette ; sa localisation n'a pas été vérifiée dans l'exemplaire scanné de l'édition de 1958. {cite:rihla-ibn-battuta-1958}
 
 ## Détails
-Fuwwa se situe dans le delta du Nil, sur la ligne de Rosette ; les coordonnées indiquées sur la fiche du musée proviennent de l’entrée GeoNames de la ville moderne du même nom. {cite:geonames-gazetteer}
+Fowa est située dans le delta égyptien, sur la branche de Rosette, et les coordonnées enregistrées sur la fiche du musée sont tirées de la base de données GeoNames de la ville moderne du même nom. {cite:geonames-gazetteer}
 
-La fiche mentionne également ce lieu comme étant passé par Ibn Battuta sur son chemin vers Damiette ; l’examen du texte arabe de l’édition Maktaba Tijariyya al-Kubra (Le Caire, 1958) n’a pas permis de faire apparaître ce nom dans les passages consultés, sa mention dans la rihla reste donc à vérifier sur la page ou à l’aide d’une source supplémentaire. {cite:rihla-ibn-battuta-1958}
+La carte indique que c'était l'endroit par lequel Ibn Battuta est passé lors de son voyage vers Damiette ; et lors de la consultation du texte arabe des Voyages d'Ibn Batuta dans l'édition de la Grande Bibliothèque Commerciale (Le Caire, 1958), le nom n'apparaît pas dans un endroit facilement lisible, si bien que le mentionner pendant le voyage nécessite une vérification sur la page ou d'autres sources pour le soutenir. {cite:rihla-ibn-battuta-1958}

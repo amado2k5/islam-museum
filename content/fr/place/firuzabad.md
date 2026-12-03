@@ -2,11 +2,11 @@
 id: place/firuzabad
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/firuzabad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/firuzabad.md}
 ---
 ## Vue d'ensemble
-Firuzabad est une ville de la province de Fars, près de Shiraz ; lieu de naissance de l’imam Abu Ishaq al-Shirazi en 393/1003, d’où il tira la nisba al-Firuzabadi. {cite:encyclopaedia-of-islam-2 vol. 9 p. 494}
+Firuzabad est une ville de la province de Fars près de Shiraz ; le lieu de naissance de l'imam Abu Ishaq Shirazi en 393/1003, où il prit possession du nisab de Firuzabadi. {cite:encyclopaedia-of-islam-2 vol. 9 p. 494}
 
-## Dans le répertoire des Pléiades
-Pléiades, le répertoire géographique ouvert des lieux antiques, répertorie ce site sous le nom de « Firuzabad » (Pléiades n° 922643), classé comme pont, village, village moderne et monument, avec une activité attestée de 330 av. J.-C. à 2100 apr. J.-C., la limite supérieure de la période moderne étant indéterminée. Il ne mentionne aucun nom et indique une localisation, datée de 1700 à 2100 apr. J.-C. La note du Barrington Atlas Directory qui y figure indique : deux bas-reliefs rupestres et un pont. {cite:pleiades 922643}
+## Dans la Gazette des Pléiades
+Le livre des Pléiades, un registre ouvert des sites anciens, énumère ce lieu sous le titre « Firouzabad » (Pléiades n° 922643), classé comme pont, établissement, établissement moderne et monument, avec une activité documentée de 330 av. J.-C. à 2100 apr. J.-C., et constitue la limite supérieure ouverte de la période moderne. Aucun nom ou site unique n'est enregistré entre 1700 et 2100 apr. J.-C. Note : Le Guide de l'Atlas de Barrington indique : deux inscriptions sur pierre et un pont. {cite:pleiades 922643}

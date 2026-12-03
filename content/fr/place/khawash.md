@@ -2,8 +2,8 @@
 id: place/khawash
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/place/khawash.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/khawash.md}
 ---
 ## Résumé
 Khawash et Quzan sont six villes sur la route [[place/sijistan|Direction le Sijistan]]. Al-Baladhuri mentionne qu'Abd al-Rahman ibn Samura vint les voir après avoir traversé la vallée Nasale et les conquit de force. Voir aussi [[place/bust|Bast]]. {cite:futuh-buldan-maarif-1407}

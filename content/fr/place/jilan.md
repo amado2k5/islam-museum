@@ -2,10 +2,21 @@
 id: place/jilan
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/jilan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/jilan.md}
 ---
-## Vue d'ensemble
-Le pays de Gilan se trouve au sud de la mer des Khazars. Al-Baladhuri rapporte qu'[[person/al-bara-ibn-azib|al-Bara ibn Azib]] l'a attaqué depuis Qazvin. {cite:futuh-buldan-maarif-1407}
 
-Il rapporte également qu'[[person/al-walid-ibn-uqba|al-Walid ibn Uqba]] l'a pillée à l'époque d'Uthman avec les Daylam, Muqan, al-Babar et al-Taylasan. {cite:futuh-buldan-maarif-1407}
+## Résumé
+Jilan est une terre au sud de la Caspienne ; al-Walid ibn Uqba la raida dans le califat d'Uthman depuis la direction de Qazwin avec Daylam, Muqan, al-Babar et al-Taylasan, puis se retira.
+
+## Localisation et contexte
+Jilan apparaît à Futuh al-Buldan parmi les expéditions du nord contre les terres Daylam et leurs montagnes ; le registre note également qu'al-Bara' ibn Azib l'a pillée depuis Qazwin, passage non couvert par l'extrait lu ici.
+
+## Dans les textes
+Al-Baladhuri écrit : « Et il a pillé Jilan, Muqan, al-Babar et al-Taylasan, puis s'est retiré » {cite:futuh-buldan-maarif-1407 p. 450}; le pillard ici est al-Walid ibn Uqba, qui avait pillé Daylam et Adharbayjan.
+
+## Notes de conservation
+- Source : Futuh al-Buldan, Ma'arif édition 1407 H, texte OCR scanné ; les numéros de page sont des pages imprimées.
+- Le résumé des archives mentionne le raid d'al-Bara' ibn Azib sur Jilan depuis Qazwin ; l'extrait lu ne couvre que le raid d'al-Walid ibn Uqba — documenter les deux nécessite une lecture plus large.
+- « al-Babar » et « al-Taylasan » sont des noms de régions turques du nord ; leur identification moderne ne figure pas dans le texte.

@@ -2,11 +2,11 @@
 id: place/khosrowshahr
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/khosrowshahr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/khosrowshahr.md}
 ---
 ## Vue d'ensemble
-Khosrowshahr est une ville de la province d'Azerbaïdjan oriental, répertoriée par l'Institut archéologique allemand comme lieu habité et site archéologique. {cite:idai-gazetteer 2733884}
+Khosrowshahr est une ville de la province d'Azerbaïdjan oriental et a été enregistrée par l'Institut archéologique allemand comme site et site archéologique habité. {cite:idai-gazetteer 2733884}
 
 ## Dans le iDAI.gazetteer
-Le répertoire iDAI de l'Institut archéologique allemand recense ce lieu sous le numéro 2733884, sous le nom privilégié de « Khosrowshahr » (persan, translittération latine). Il est classé comme lieu habité et site archéologique ; il est rattaché à la province d'Azerbaïdjan oriental. Il mentionne la forme persane « خسرو شهر » et associe le lieu au GeoNames n° 127219. {cite:idai-gazetteer 2733884}
+iDAI.gazetteer de l'Institut archéologique allemand répertorie ce lieu sous le numéro 2733884 sous le nom choisi « Khosrowshahr » (en persan, traduction latine), et ce lieu est classé comme site habité et archéologique ; son parent dans la hiérarchie est l'unité administrative de la province d'Azerbaïdjan oriental. La forme persane « Khosrowshahr » indique et associe ce lieu au numéro géologique 127219. {cite:idai-gazetteer 2733884}
