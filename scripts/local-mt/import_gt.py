@@ -61,6 +61,7 @@ def tidy(s):
 def from_numbers(s):
     """Numeric scheme: 80000000NN is citation marker NN, 81000000NN / 82000000NN open and close link NN."""
     s = re.sub(r"8[012](?:[ \u00a0\u202f.,]?\d){8}", lambda m: re.sub(r"\D", "", m.group(0)), s)
+    s = re.sub(r"\b(8[012])0{4,}(\d{1,2})\b(?<!\d{10})", lambda m: m.group(1) + m.group(2).rjust(8, "0") if len(m.group(0)) == 9 else m.group(0), s)  # Google sometimes drops one zero
     s = re.sub(r"\(?\b80(\d{8})\b\)?", lambda m: f"[[{int(m.group(1))}]]", s)
     s = re.sub(r"\(?\b81(\d{8})\b\)?[,;]?\s*", lambda m: f"<x{int(m.group(1))}>", s)
     return re.sub(r"\s*\(?\b82(\d{8})\b\)?", lambda m: f"</x{int(m.group(1))}>", s)
@@ -90,6 +91,23 @@ ARABIC = re.compile(r"[\u0600-\u06FF]")
 UR_HONORIFIC = re.compile(r"(صلی اللہ علیہ|علیہ السلام|علیہا السلام|رضی اللہ عن|رحمہ اللہ|رحمۃ اللہ علیہ|ﷺ)")
 
 
+UR_STRIP = re.compile(r"\s*[\(\u2066]*\s*(?:ﷺ|صلی اللہ علیہ و(?:آلہ و)?سلم|علیہ السلام|علیہا السلام|علیہم السلام|رضی اللہ (?:تعالیٰ )?عن(?:ہ|ہا|ہم|ہما)|رحمہ اللہ(?: تعالیٰ)?|رحمۃ اللہ علیہ)\s*[\)\u2069]*")
+
+
+LAT_STRIP = re.compile(r"\s*\((?:s\. ?a\. ?[vw]\.?|saw|s\.a\.w|pbuh|a\.s\.?|r\.a\.?|rah)\)|[,]? ?\(?(?:peace (?:and blessings )?be upon him|paix (?:et salut )?sur lui|la paz sea con (?:él|el)|salla'?llahu 'alaihi wa sallam)\)?", re.I)
+
+
+def strip_lat_honorifics(t):
+    """Same for the Latin-script targets: a blessing formula in brackets after the Prophet's title is the translator's, not the source's."""
+    return re.sub(r" {2,}", " ", LAT_STRIP.sub("", t))
+
+
+def strip_ur_honorifics(t):
+    """Google adds a blessing formula after 'the Prophet' that the museum's source never types (the interface renders it): remove it."""
+    t = UR_STRIP.sub(" ", t)
+    return re.sub(r" +([،۔.,;:!؟?)])", r"\1", re.sub(r" {2,}", " ", t)).strip()
+
+
 def heading_map(src, lang):
     """Section headings the target language already uses for a source heading, learnt from the records that exist
     in both languages (same number of headings, pair seen 20 times or more and nine times in ten)."""
@@ -113,7 +131,7 @@ def check_any(src_body, tr_body, src, lang):
     heads = lambda b: [m.group(1) for m in re.finditer(r"^(#{1,6}) .+$", b, re.M)]
     paras = lambda b: len([x for x in re.split(r"\n\s*\n", b) if x.strip()])
     words = lambda b: len(re.sub(r"\{cite:[^}]*\}|\[\[[^\]|]+\|", "", b).split())
-    if re.search(r"</?[sx]\d+>|\[\[\d+\]\]|\b8[012]\d{8}\b", tr_body): return "internal marker left in the text"
+    if re.search(r"</?[sx]\d+>|\[\[\d+\]\]|\b8[012]?\d{8,9}\b|\b8[012]\d{7}\b", tr_body): return "internal marker left in the text"
     if links(src_body) != links(tr_body): return "wiki-link ids differ"
     if cites(src_body) != cites(tr_body): return "cite markers differ"
     if heads(src_body) != heads(tr_body): return "heading structure differs"
@@ -198,6 +216,9 @@ def main():
                     if "fixed" in l: out.append(l["fixed"]); continue
                     tr, head = next(it), l["prefix"].startswith("#")
                     tr = tidy(from_numbers(tr) if rec.get("scheme") in ("num", "link", "link2") else tr)
+                    if not re.search(r"…|\.\.\.", l["en"]): tr = re.sub(r"\s*(?:…|\.\.\.)", "", tr)  # the museum writes no ellipses; Google adds them
+                    if lang == "ur" and not UR_HONORIFIC.search(l["en"]): tr = strip_ur_honorifics(tr)
+                    elif lang != "ur" and not HONORIFIC.search(l["en"]): tr = strip_lat_honorifics(tr)
                     if head and l["en"].strip() in fixed: out.append(l["prefix"] + fixed[l["en"].strip()]); continue
                     for m in re.finditer(r"(?<!\*)(\*{1,2})([^*\n]{2,80})\1(?!\*)", l["en"]):  # emphasis dropped around a title kept as written: put it back
                         whole, inner = m.group(0), m.group(2)
@@ -225,6 +246,9 @@ def main():
                     out.append(l["prefix"] + done)
                 tr_body = "\n".join(out)
                 problem = check(body, tr_body, lang) if plain_pair else check_any(body, tr_body, a.src, lang)
+                if not problem:  # numbers must come through unchanged (Google once turned "1429" into "149" and swapped the calendar)
+                    dg = lambda x: sorted(re.findall(r"\d+", re.sub(r"\{cite:[^}]*\}|\[\[[^\]|]+", "", x)))
+                    if dg(body) != dg(tr_body): problem = "numbers differ: src-only %s tr-only %s" % (list((collections.Counter(dg(body)) - collections.Counter(dg(tr_body))).elements())[:6], list((collections.Counter(dg(tr_body)) - collections.Counter(dg(body))).elements())[:6])
                 if problem: raise ValueError(problem)
                 who = (f"Google Translate (document translation on translate.google.com, {a.date})", "google-translate", "Google Translate documents", "gt-docs") if a.engine == "google" else \
                       (f"Azure AI Document Translation (async batch API, resource translationregion1/eastus, {a.date})", "azure-ai-translator-nmt", "Azure AI Document Translation", "azdocs") if a.engine == "azure" else \
