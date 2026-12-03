@@ -2,24 +2,27 @@
 id: person/al-daraqutni
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-daraqutni.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-daraqutni.md}
 ---
 ## Özet
-Bağdatlı bir hafız ve döneminin eşsiz figürü olan Ali ibn Ömer Ebu el-Hasan el-Daraqutni (306–385 H) idi; gelenek bilimi ve insan isimleri ile hadislerin nedenleri hakkında uzmanlaşmıştı. {cite:muntazam-ibn-al-jawzi j.7 p.183}
+علي بن عمر أبو الحسن الدارقطني ⁦(306–385هـ)⁩، حافظ بغداد وفريد عصره، الذي انتهى إليه علم الأثر والمعرفة بأسماء الرجال وعلل الحديث. {cite:muntazam-ibn-al-jawzi j.7 p.183}
 
-## Farid Asra
-El-Hakim Ebu Abdullah şöyle derdi: El-Daraqutni kendisi gibi birini hiç görmemiştir. Gençliğinde İsmail el-Saffar'ın toplantısına katıldığı ve yanında olan bir parçayı taklit ettiği rivayet edilir; Şeyh dikte ederken yanında olan bir parçayı taklit ederdi. Kendisine, 'Sizin kopyalamanızı duymak doğru değildir.' denirdi. O da 'Benim dikte anlayışım sizinkinden farklıdır.' diye cevap verdi. Sonra hemen on sekiz hadisi zincirleriyle ve metinleriyle dikte sırasına göre tekrarladı, sonuna kadar sonuna ulaştı ve bu insanları şaşırttı. {cite:muntazam-ibn-al-jawzi j.7 p.184}
+## فريد عصره
+كان الحاكم أبو عبد الله يقول: ما رأى الدارقطني مثل نفسه. وحُكي أنه حضر في حداثته مجلس إسماعيل الصفار وهو ينسخ جزءاً كان معه والشيخ يملي، فقيل له لا يصح سماعك وأنت تنسخ، فقال فهمي للإملاء خلاف فهمك، ثم أعاد من الفور ثمانية عشر حديثاً بأسانيدها ومتونها على ترتيب الإملاء حتى أتى على آخرها فتعجب الناس. {cite:muntazam-ibn-al-jawzi j.7 p.184}
 
-## Onun için buluşmadı
-Hadis bilgisi, okuma bilgisi, dilbilgisi, fıkıh, şiir, dürüstlük, adalet ve sağlam inanç bilgisini birleştirmiştir. Kendisinden rivayet edilen 'İlal' kitabının, el-Barqani tarafından toplantılarında Ebu Mansur bin Hamdan el-Sirafi'ye dikte ettiği yoluyla aktarıldığı söylenir; bu kitap, el-Darakutni'den gelenler tarafından anlatılan 'İlal' kitabıdır. 385 Hicri yılında, Zhu'd-Qi'dah'ın yedinci Salı günü vefat etti ve ünlü bir mezarlığa defnedildi. Yetmiş dokuz yaşında iki günlüktü. {cite:muntazam-ibn-al-jawzi j.7 p.184}
+## ما اجتمع له
+اجتمع له مع علم الحديث المعرفةُ بالقراءات والنحو والفقه والشعر مع الأمانة والعدالة وصحة العقيدة. وقيل إن كتاب «العلل» الذي يُروى عنه إنما نقله البرقاني من إملائه على أبي منصور بن حمدان الصيرفي في مجالسه، فهو كتاب العلل الذي يرويه الناس عن الدارقطني. توفي يوم الثلاثاء سابع ذي القعدة سنة خمس وثمانين وثلثمائة ودفن في مقبرة معروف، وله تسع وسبعون سنة ويومان. {cite:muntazam-ibn-al-jawzi j.7 p.184}
 
-## 'Şarkı Söyleme Yorumu'nun girişinde
-Şems-el-Hak el-Azimabadi [[person/shams-al-haqq-al-azimabadi|, Mughni tefsiri]] girişinde [[work/al-taliq-al-mughni|onun biyografisini yazmış]], 306 Hicri yılında doğduğunu ve Ebu el-Kasım el-Bağhavi, Ebu Bekir ibn Ebi Davud, Yahya ibn Muhammed bin Seyid, İbn Duraid ve Bağdat, Basra, Kufe ve Wasit halklarını dinlediğini belirtmiştir. Daha sonra yaşlılığında Mısır ve Levant'a seyahat etmiştir. {cite:sunan-daraqutni-ibn-hazm-2011 p. 7} Bahsedilen eserleri arasında şunlar vardır: [[work/sunan-al-daraqutni|el-Sunan]], 'El-Mukhtalif ve el-Mu'talif', 'El-İlal' ve 'El-İstidrak 'ala ala Sahihayn'. [[person/al-nawawi|El-Nevavi'den]] bildirilir ki, bu düzeltme bazı hadis âlimlerinin çok zayıf ilkelerine dayanır ve çoğunluğun görüşüne aykırıdır. {cite:sunan-daraqutni-ibn-hazm-2011 p. 7}
+## في مقدمة «التعليق المغني»
+ترجم له [[person/shams-al-haqq-al-azimabadi|شمس الحق العظيم آبادي]] في مقدمة [[work/al-taliq-al-mughni|التعليق المغني]]، فذكر أن مولده سنة 306هـ، وأنه سمع أبا القاسم البغوي وأبا بكر بن أبي داود ويحيى بن محمد بن صاعد وابن دريد وخلائق ببغداد والبصرة والكوفة وواسط، ثم ارتحل في كهولته إلى مصر والشام. {cite:sunan-daraqutni-ibn-hazm-2011 p. 7} ومن تصانيفه التي يذكرها: [[work/sunan-al-daraqutni|السنن]]، و«المختلف والمؤتلف»، و«العلل»، و«الاستدراك على الصحيحين»، وينقل عن [[person/al-nawawi|النووي]] أن هذا الاستدراك مبني على قواعد لبعض المحدثين ضعيفة جداً مخالفة لما عليه الجمهور. {cite:sunan-daraqutni-ibn-hazm-2011 p. 7}
 
-[[person/al-khatib-al-baghdadi-ahmad|El-Hatib'den]] rivayet edilir ki, Şafii fıkıhını Ebu Said el-İstihri yanında öğrenmiş ve Ebu Seyid'in yoldaşı olduğu söylenir; ve Seyyid el-Himyari'nin Diwanı da dahil olmak üzere bir grup şairin eserlerini ezberlediği ve bunun için Şiilere atfedildiği belirtilmiştir. {cite:sunan-daraqutni-ibn-hazm-2011 p. 8} Aldığı övgüler arasında, Hakim Ebu el-Teyyib el-Tabari'nin şu sözü vardır: "El-Daraqutni, hadislerde Müminlerin Komutanıdır" ve Abdul Ghani al-Azdi onu andığında "Öğretmenim" demiştir. {cite:sunan-daraqutni-ibn-hazm-2011 p. 8} 385 Hicri yılının sekizinde öldüğü ve Bağdat'ta büyük bir mahalle olan Dar al-Qatn'a atfedildiği belirtilir. {cite:sunan-daraqutni-ibn-hazm-2011 p. 8}
+وينقل عن [[person/al-khatib-al-baghdadi-ahmad|الخطيب]] أنه بلغه أنه درس فقه الشافعي على أبي سعيد الإصطخري، وقيل: بل على صاحب لأبي سعيد؛ وأنه كان يحفظ دواوين جماعة من الشعراء، ومنها ديوان السيد الحميري، فنُسب إلى التشيع لذلك. {cite:sunan-daraqutni-ibn-hazm-2011 p. 8} ومما ينقله من الثناء عليه قول القاضي أبي الطيب الطبري: «الدارقطني أمير المؤمنين في الحديث»، وأن عبد الغني الأزدي كان إذا ذكره قال: «أستاذي». {cite:sunan-daraqutni-ibn-hazm-2011 p. 8} ويذكر أنه توفي في ثامن ذي القعدة سنة 385هـ، وأن نسبته إلى دار القطن، وكانت محلة كبيرة ببغداد. {cite:sunan-daraqutni-ibn-hazm-2011 p. 8}
 
 :::perspectives
-- **Sünni: Badr al-Din al-Ayni (Hanefi)**: 'Al-Binaya Sharh al-Hidayah' okuma tartışmasında, el-Azim Abadi'nin aktardığı gibi, 'zayıflamayı hak ettiğini' söylemiştir. {cite:sunan-daraqutni-ibn-hazm-2011 p. 9}
-- **Sünni: Şems-Hakk el-Azim Abadi**: El-Ayni'nin sözünü edebiyata saygısızlık olarak görür ve bu saygısızlığı göz ardı edilmemelidir, çünkü Abduğul-Ghani el-Masri, el-Hakim, Ebu el-Teyyib el-Tabari, el-Hatib, el-Azhari ve sonraki alimler arasında el-Sam'ani, İbn el-Athir, el-Dahabi ve el-Nevavi vardır ve ona güvenip övmüşlerdir. {cite:sunan-daraqutni-ibn-hazm-2011 p. 9}
+- **Sunni: بدر الدين العيني ⁦(حنفي)⁩**: قال في «البناية شرح الهداية» في مبحث القراءة إنه «مستحق للتضعيف»، كما ينقله عنه العظيم آبادي. {cite:sunan-daraqutni-ibn-hazm-2011 p. 9}
+- **Sunni: شمس الحق العظيم آبادي**: يرى قول العيني إساءة أدب لا يُلتفت إليها، لأن عبد الغني المصري والحاكم وأبا الطيب الطبري والخطيب والأزهري، ومن المتأخرين السمعاني وابن الأثير والذهبي والنووي، وثّقوه وأثنوا عليه. {cite:sunan-daraqutni-ibn-hazm-2011 p. 9}
 :::
+
+## İslami İçerik Ansiklopedisi'nde
+تعرّف البطاقة الدارقطني أبا الحسن علي بن عمر البغدادي بأنه المقرئ المحدث الحافظ من أهل محلة دار القطن ببغداد، ولد عام 306، وتقول إنه انتهى إليه الحفظ ومعرفة علل الحديث ورجاله مع تقدمه في القراءات وقوة مشاركته في الفقه والمغازي وأيام الناس، وإنه أول من صنّف القراءات وعقد لها أبوابًا قبل فرش الحروف، وتؤرّخ وفاته بعام 385 {cite:islamenc 108/10373}.

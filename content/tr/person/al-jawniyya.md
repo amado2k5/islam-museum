@@ -2,15 +2,15 @@
 id: person/al-jawniyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-jawniyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-jawniyya.md}
 ---
 
 ## Özet
-Kindah'tan bir kadın Peygamber ile evliydi ama onunla evli değildi. Biyografi yazarları onun adı ve hikayesinin detayları konusunda farklı görüşler sergilemektedir {cite:mubarakpuri-raheeq ص475}.
+Kinda'dan bir kadın, Peygamber bunu hiç gerçekleştirmemiş olsa da onunla evlendi; biyografisi onun adı ve hikayesinin detayları açısından farklılık gösteriyor. {cite:mubarakpuri-raheeq p. 475}.
 
-## Haberler
-Al-Hareq al-Makhutum, Peygamber'in on üç kadınla evlendiğini, on bir kadınla birlikte bina yaptığını belirtmiştir. İnşaat yapmadığı iki kadınla ilgili olarak, biri Banu Kilab'dan, diğeri Kindah'tan, yani Al-Juniyyah {cite:mubarakpuri-raheeq ص475} idi. Sözlü isim, aralarındaki farklılıkları ifade ederek, "Detaylandırılmasına gerek olmayan anlaşmazlıklar vardır {cite:mubarakpuri-raheeq ص475}.
+## Onun hesabı
+Mühürlü adam, Peygamber'in on üç kadınla evlendiğini ve bunun on bir kadınla tamamlandığını belirtir; ikisiyle evlenmediği biri, biri Banu Kilab'dan, diğeri Kila'dan — Juniyah olarak bilinir — Kina'dandır {cite:mubarakpuri-raheeq p. 475}. Kaynağın ifadesi bu konudaki anlaşmazlıkları doğruluyor: "Açıklamaya ihtiyaç duymayan farklılıklar var." {cite:mubarakpuri-raheeq p. 475}.
 
 ## Genç ziyaretçiler için
-Peygamber'in sözleşme yoluyla eşleri arasında Kindah kabilesinden Al-Juniyyah adlı bir kadın vardı, ancak evlilik tamamlanmadan sona erdi.
+Peygamber'in eşleri arasında sözleşme gereği Kanda kabilesinden Jouniyya adlı bir kadın da vardı, ancak evlilik tamamlanmadan sona erdi.

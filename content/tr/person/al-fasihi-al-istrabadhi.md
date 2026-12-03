@@ -2,11 +2,11 @@
 id: person/al-fasihi-al-istrabadhi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-fasihi-al-istrabadhi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-fasihi-al-istrabadhi.md}
 ---
-## Özet
-Ebu el-Hasan Ali ibn Abi Zayd bin Muhammed ibn Ali el-Nehvi, etkileyici el-İstrabadhi olarak bilinir; dilbilgisini el-Cemal el-İstrabadhi'nin yazarı Abdül-Kahir'den öğrendi ve zamanının en bilgili öğrencisi olana kadar ustalaştı; Bağdat'a geldi, orada yerleşti ve bir süre Nizamiyye okulunda dil bilgisi okudu, bu da birçok kişiye fayda sağladı. Ondan öğrenenler arasında ustaca dilbilgisi el-Hasan bin Safi de vardı ve Ebu Tahir el-Selefi ondan rivayet etti. {cite:shadharat-dhahab p. 70}
+## Genel Bakış
+Astarabad'da el-Fasihi olarak bilinen Ebu el-Hasan Ali bin Ebey Zayd bin Ebey Zayd bin Ebu Hasan Efendi, Astrabad'ın güzelliğinin yazarı Abdül-Kahir'den dilbilgisi öğrendi ve zamanının en bilgili kişisi olana kadar derinlemesine incelendi; Bağdat'a geldi, yerleşti ve bir süre Nizamiye okulunda dil eğitimi aldı—birçok kişi ondan faydalandı, el-Kave'id ustası el-Hasan bin Safi de dahil olmak üzere—ve Ebu Tahir el-Selefi ondan rivayet etti. {cite:shadharat-dhahab p. 70}
 
 ## Ölümü
-600 Hicri yılının on üçüncü Zulhice'si Çarşamba günü Bağdat'ta vefat etti; İbn Hallikan, bunu klasik Arapçada Tha'lab'ın Al-Fasih kitabına mı yoksa başka bir şeye mi atfettiğini bilmediğini söyledi. {cite:shadharat-dhahab p. 70}
+Çarşamba, 13 Dhu al-Jijah 616'da Bağdat'ta vefat etti; İbn Halikan, klasik iddialı davasının Thalab'ın Al-Fasih kitabına mı atıfta bulunduğunu bilmediğini söyledi. {cite:shadharat-dhahab p. 70}
