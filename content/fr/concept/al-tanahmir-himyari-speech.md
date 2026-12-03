@@ -2,21 +2,17 @@
 id: concept/al-tanahmir-himyari-speech
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-06
-  source: content/en/concept/al-tanahmir-himyari-speech.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-tanahmir-himyari-speech.md}
 ---
-## Vue d’ensemble
-Le *tanahmir* est un trait du parler de certains habitants du Yémen, relevé par [[person/al-hamdani|al-Hamdani]] dans son *Sifat jazirat al-Arab*. {cite:sifat-jazirat-al-arab p.117}
+## Vue d'ensemble
+*Tanahmir* est une caractéristique dans la langue de certains Yéménites, enregistrée par [[person/al-hamdani|Al-Hamdani]] Dans la *Crypte de la péninsule arabique*. {cite:sifat-jazirat-al-arab p.117}
 
-## Ce que rapporte al-Hamdani
-Selon lui, le parler de Saru Himyar et de Ja'da contenait « quelque chose du tanahmir ». Ils allongeaient leur prononciation et élidaient des sons, disant « bi-ibn ma'm » pour « bi-ibn al-amm » (avec le fils de l’oncle paternel) et « simma' » pour « isma' » (écoute). {cite:sifat-jazirat-al-arab p.117}
+## Ce qu'Al-Hamdani a enregistré
+Il a dit que les paroles de Saru de Himyar et de Djeddah contiennent « un peu de tnihmir ». Ils allongent le discours et suppriment la voix, disant « B Ibn Mam » au lieu de « Ben Al-Amom » (avec un cousin du côté paternel), et « Sama » pour « Asma » (écoute). {cite:sifat-jazirat-al-arab p.117}
 
-## L’éloquence des tribus
-Il compte Kinda, Hamdan et une partie des Sadaf parmi les plus éloquents du Hadramaout et de ses environs. Il dit que les Mahra ressemblent aux non-Arabes dans leur manière de parler et que Nahij, Abyan et Dathina étaient les plus éloquents. {cite:sifat-jazirat-al-arab p.117}
+## Famille de la famille de la Rhétorique
+Kinda, Hamdan et certains Al-Sadaf sont considérés parmi les personnes les plus fluentes à Hadramaut et ses environs. Il a dit que les Mahri ressemblent aux non-arabes dans leur langue, et que Nahij, Abyan et Dheena sont les plus fluents. {cite:sifat-jazirat-al-arab p.117}
 
-## La portée du témoignage
-Cette page est considérée comme le plus ancien témoignage détaillé de la survivance de traces du himyarite ancien dans le parler des habitants du IVe siècle. {cite:sifat-jazirat-al-arab p.117}
+## L'importance de
+Cette page est considérée comme la plus ancienne preuve détaillée de la continuité des traces de la langue himyrique ancienne dans la langue de la société du IVe siècle. {cite:sifat-jazirat-al-arab p.117}

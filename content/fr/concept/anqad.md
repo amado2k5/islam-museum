@@ -2,25 +2,20 @@
 id: concept/anqad
 lang: fr
 source_lang: en
-translation_of: ar@ca3ef58c7f065b6e20dc5e2b8a90eb40f335216d
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-13
-  source: content/en/concept/anqad.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/anqad.md}
 ---
 ## Définition
-Anqad est le pluriel de naqd, les décombres d’un bâtiment démoli ; naqd désigne à la fois l’ouvrage démoli et la démolition elle-même. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3538}
+Al-Anqad est la forme plurielle de « naqd », qui signifie l'effondrement d'un bâtiment. Al-naqda' avec kasra sur la lettre 'n' et son damma est le nom d'une structure effondrée, et 'naqd' avec fatha signifie démolition. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3538}
 
-## Décombres des biens de mainmorte
-Les décombres d’un bâtiment constitué en bien de mainmorte (waqf) servent à sa remise en état après un effondrement. S’il est impossible de le rétablir dans son état d’origine, les décombres sont vendus et le produit de la vente est affecté à sa remise en état. Il en va de même pour une mosquée : si elle ne peut être utilisée ni reconstruite, ses décombres ou le produit de leur vente servent à une autre mosquée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3538}
-- Les hanbalites, les hanafites à l’exception de Muhammad, certains malékites et les chaféites partagent cet avis ; les chaféites conservent les décombres inutilisables et ne les vendent pas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3538}
-- Selon Muhammad ibn al-Hasan, les décombres reviennent au constructeur ou aux héritiers ; Khalil et Ulaysh, de l’école malékite, interdisent de vendre les décombres d’un immeuble constitué en bien de mainmorte. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3538}
+## Les ruines du fonds perpétuel
+Ce qui est démoli lors de la construction du waqf bénéficie de ses ruines pendant sa construction ; s'il ne peut être restauré, alors il est vendu et le prix est dépensé pour sa construction. De même, si la mosquée est détruite, si elle n'est pas utilisée ou reconstruite, alors elle bénéficie des ruines ou du prix acheté dans une autre mosquée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3538}
+- Selon les Hanbali, les Hanafi (autres que Muhammad), quelques ruines Maliki, Shafi'i et Shafi'i, les ruines sont préservées si elles ne sont pas utilisées ou vendues. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3538}
+- Selon Muhammad ibn al-Hasan, les ruines appartiennent au constructeur ou aux héritiers, tandis que selon Khalil et Alish de Maliki, il n'est pas permis de vendre les biens waqf après leur démolition. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3538}
 
-## Construction sur le terrain d’autrui
-- Avec l’autorisation du propriétaire : que le prêt soit sans terme fixé ou à durée déterminée, si le propriétaire a stipulé que le bâtiment devait être enlevé à la fin du prêt, l’emprunteur doit l’enlever. En l’absence de stipulation, il ne peut y être contraint. Selon les hanbalites et les chaféites, le propriétaire peut reprendre le bâtiment à sa valeur, le faire enlever avec indemnisation de la moins-value, ou le laisser en place contre un loyer correspondant à sa valeur locative. Les hanafites permettent au propriétaire d’imposer l’enlèvement une fois le terme échu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3539}
-- Sans autorisation : selon les hanafites, les chaféites et les hanbalites, celui qui bâtit sans droit sur le terrain d’autrui doit démolir le bâtiment, remettre le terrain en état et indemniser la perte. Les malékites laissent au propriétaire le choix de reprendre le bâtiment à sa valeur une fois démoli ou d’en ordonner l’enlèvement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3539}
+## Construction sur la propriété d'autrui
+- Avec l'autorisation du propriétaire foncier : si le prêt est inconditionnel ou temporaire, et que la condition de l'emprunteur est de quitter la sortie après la finalisation, l'emprunteur doit annuler ; si cela n'est pas spécifié, l'emprunteur n'est pas contraint. Le prêteur a la possibilité de prendre le bâtiment selon sa valeur et de le démolir avec une compensation garantie, ou de le conserver moyennant un paiement équivalent. C'est l'avis de Hanbalis et Shafi'i. Selon Hanafi, le propriétaire peut contraindre l'emprunteur à partir après le délai imparti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3539}
+- Sans l'autorisation du propriétaire : comme un accrocheur de pouvoir qui construit sur le terrain d'autrui, qui force la démolition des bâtiments, rase le terrain et cache ses lacunes. C'est l'avis des écoles hanafite, shafi'i et hanbali. Selon Maliki, les propriétaires peuvent prendre les bâtiments parce que leur valeur est souillée ou ordonner leur démolition. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3539}
 
-## Construction sur son propre terrain
-Si quelqu’un construit sur son terrain un ouvrage qui nuit à autrui, il doit le démolir, en vertu du hadith selon lequel il ne faut ni causer de tort ni répondre au tort par le tort. Il répond de tout dommage causé par l’effondrement de l’ouvrage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3538}
+## Construire l'autopropriété
+Ce qu'une personne valorise dans sa propriété si elle nuit à autrui doit être annulé, comme dans le dicton : « Aucune perte ni perte n'est remboursée » dans le hadith, et tout ce qui résulte de sa chute est garanti à son propriétaire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3538}

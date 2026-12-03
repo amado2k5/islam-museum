@@ -1,17 +1,13 @@
 ---
 id: concept/al-zill-yawm-al-qiyama
 lang: fr
-source_lang: ar
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-08
-  source: content/ar/concept/al-zill-yawm-al-qiyama.md
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-zill-yawm-al-qiyama.md}
 ---
 
-## Vue d’ensemble
-L’ombre au Jour de la Résurrection est l’honneur que Dieu fait à Ses serviteurs : Il les abrite à Son ombre le jour où il n’y a d’autre ombre que la Sienne {cite:sahih-al-bukhari}.
+## Vue d'ensemble
+L'ombre d'aujourd'hui est l'honneur de Dieu envers ses serviteurs : Il les abrite sous son ombre le jour où il n'y a pas d'ombre que son ombre. {cite:sahih-al-bukhari}.
 
-## Dans le hadith
-Les deux Sahih rapportent d’Abu Hurayra, d’après le Prophète : sept que Dieu abritera à Son ombre le jour où il n’y aura d’autre ombre que la Sienne : le dirigeant juste ; un jeune homme qui a grandi dans l’adoration de Dieu ; un homme dont le cœur est attaché aux mosquées ; deux hommes qui se sont aimés en Dieu, se réunissant pour Lui et se séparant pour Lui ; un homme qu’une femme de rang et de beauté a invité et qui a dit : je crains Dieu ; un homme qui a fait une aumône en la cachant au point que sa main gauche ne sache pas ce que dépense sa main droite ; et un homme qui a évoqué Dieu dans la solitude et dont les yeux ont débordé de larmes {cite:sahih-al-bukhari} {cite:sahih-muslim}.
+## Dans le Hadith
+Deux Sahihs d'Abu Huraira mentionnent que le Prophète a dit : « Les sept ombres d'Allah sont sous Son ombre en Son Jour Sombre, sauf le Sienne » — un souverain juste ; un jeune homme élevé dans l'adoration d'Allah ; un homme dont le cœur est attaché à la mosquée ; deux personnes qui s'aiment pour Allah, se rencontrant et se séparant ; un homme appelé par une femme bien bâtie et belle qui dit : « Je crains Allah » ; un homme qui donne la charité en secret sans savoir ce que sa main droite utilise ; et un homme qui ne se souvient d'Allah que par ses yeux abondants. {cite:sahih-al-bukhari} {cite:sahih-muslim}.

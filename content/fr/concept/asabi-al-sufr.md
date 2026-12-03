@@ -2,19 +2,15 @@
 id: concept/asabi-al-sufr
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-16
-  source: content/en/concept/asabi-al-sufr.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/asabi-al-sufr.md}
 ---
 
-## Nature et choix
-Ibn Sina le décrit comme dur, en forme de poing, tacheté de jaune et de blanc, et légèrement sucré. Il distingue une variété jaune tirant sur le gris, sans taches blanches {cite:canon-ibn-sina-print-v1 p.361}. Une note de bas de page l’identifie au curcuma {cite:canon-ibn-sina-print-v1 p.361}.
+## Nature et sélection
+Ibn Sina la décrivit comme ayant la forme d'un clou, la forme d'un poing, avec des taches jaunes et blanches, et légèrement douce. Cette caractéristique présente un type jaunâtre-gris, sans taches blanches. {cite:canon-ibn-sina-print-v1 p.361}. Les bords sont marqués de curcuma. {cite:canon-ibn-sina-print-v1 p.361}.
 
 ## Tempérament et actions
-Dans le classement humoral du traité, il est chaud et sec, autour du deuxième degré {cite:canon-ibn-sina-print-v1 p.361}.
+Dans la classification de l'ordre phactique, c'est chaud et sec, presque équivalent à un ordre de deuxième ordre {cite:canon-ibn-sina-print-v1 p.361}.
 
-## Usages par organe
-Ibn Sina lui attribue la capacité de dissiper les humeurs très épaisses {cite:canon-ibn-sina-print-v1 p.361}. Sous la rubrique des articulations, le traité le dit particulièrement utile pour les organes nerveux et leurs affections {cite:canon-ibn-sina-print-v1 p.361}. Sous la rubrique de la tête, le traité le dit particulièrement utile contre ce qu’il appelle la folie {cite:canon-ibn-sina-print-v1 p.361}.
+## Utilisations par l'orgue
+Ibn Sina attribua cela à la capacité d'éliminer des mélanges très denses {cite:canon-ibn-sina-print-v1 p.361}. Intitulé « Articulations », le message indique que cela est très bénéfique pour les organes nerveux et leur condition {cite:canon-ibn-sina-print-v1 p.361}. Sous le titre, le message le décrit comme très utile contre ce qu'on appelle la folie. {cite:canon-ibn-sina-print-v1 p.361}.

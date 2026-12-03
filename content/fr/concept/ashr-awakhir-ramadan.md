@@ -2,24 +2,20 @@
 id: concept/ashr-awakhir-ramadan
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/ashr-awakhir-ramadan.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ashr-awakhir-ramadan.md}
 ---
 ## Résumé
-Dans l’usage des juristes, les dix dernières nuits de Ramadan commencent la nuit du vingt-et-un et s’achèvent avec le mois, qu’il compte trente ou vingt-neuf jours {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11623}.
+Selon la coutume des juristes, les dix dernières nuits du Ramadan commencent la nuit du vingt-et-unième et se terminent à la fin du mois, composées soit de trente jours, soit de vingt-neuf jours {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11623}.
 
-## Le culte durant ces nuits
-Les juristes s’accordent à recommander l’effort dans le culte : prière nocturne, davantage d’aumônes, de récitation du Coran et de bonnes œuvres, suivant la pratique du Prophète {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11623} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11624}.
+## Adorer les nuits comme celle-ci
+Les juristes s'accordent à dire que les efforts dans le culte sont fortement recommandés : prières nocturnes, plus d'amour, plus de récitation du Coran et des actes sacrés, et le suivi des pratiques du Prophète {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11623} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11624}.
 
-## La retraite
-La retraite (i'tikaf) est particulièrement recommandée durant ces nuits ; il est recommandé à celui qui l’envisage d’entrer dans la mosquée avant le coucher du soleil de la vingt-et-unième nuit {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11624}.
+## Retrait
+Il est fortement recommandé d'effectuer l'i'tikaf ces nuits ; et quiconque a l'intention de le faire doit entrer dans la mosquée avant le coucher du soleil de la vingt-et-unième nuit {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11624}.
 
-## La Nuit du Destin
-La majorité estime que la Nuit du Destin subsiste et n’a pas été retirée, qu’elle tombe dans les dix dernières nuits de Ramadan et que les nuits impaires de ces dix sont les plus probables {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11624}.
+## Nuit de Force
+La majorité croit que la Nuit de la Force est toujours et l'est toujours ; que la nuit tombe pendant les dix dernières nuits du Ramadan ; et que les nuits étranges parmi ces dix nuits sont les plus susceptibles de se produire {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11624}.
 
-## Pour approfondir
-Les règles de la Nuit du Destin sont traitées sous son propre intitulé, et celles de la retraite sous « i'tikaf » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11624}.
+## Rechercher l'emplacement
+Les règles de la nuit du pouvoir sont régies par un titre distinct, et les règles de retrait sont régies par « l'égalité » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11624}.

@@ -2,52 +2,48 @@
 id: concept/amanat-al-kalima
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-11
-  source: content/en/concept/amanat-al-kalima.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/amanat-al-kalima.md}
 ---
-## Vue d’ensemble
-Le cheikh Omar Abdelkafy présente la parole comme un dépôt et estime que quiconque s’exprime devant les autres aura à répondre de ses propos. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:25:00}
-Une parole a du poids : elle peut élever celui qui la prononce ou l’abaisser. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:00:30}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:19:00}
+## Résumé
+Le cheikh Omar Abdelkafi a présenté ce mot comme une croyance et croyait que ceux qui parlent devant le peuple seront tenus responsables de leurs paroles. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:25:00}
+Un mot a un poids que son propriétaire peut soulever ou abaisser. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:00:30}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:19:00}
 
-## La parole est un dépôt
-Le cheikh dit que la notion de dépôt dépasse la simple garde de l’argent et cite un hadith selon lequel la perte du sens du dépôt est un signe de l’Heure. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:03:00}
-Il évoque un verset sur la charge proposée aux cieux, à la terre et aux montagnes, et que l’être humain a acceptée ; il ne nomme pas la sourate dans l’enregistrement. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:03:30}
-Il dit que la charge est d’adorer Dieu en observant ses commandements et ses interdits, et que les actes de culte, comme les ablutions et l’humilité dans la prière, sont des dépôts. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:04:00}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:05:00}
-Selon l’intervenant, tout ce qui est donné à une personne est un dépôt : il incombe au croyant d’y faire vivre sa religion. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:08:00}
+## Ce mot est une croyance
+Le cheikh a dit que la confiance est plus large que la simple sauvegarde de la richesse, et il a narré un hadith mentionnant que perdre confiance est le signe de ce moment. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:03:00}
+Il mentionna un verset sur l'abandon de la confiance aux cieux, à la terre et aux montagnes, et l'homme l'accepta, tandis que le cheikh ne mentionna aucune sourate dans ce récit. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:03:30}
+Il a dit que la croyance, c'est adorer Dieu à travers ses commandements et ses interdictions, et que les actes d'adoration, tels que l'ablation et l'humilité dans la prière, sont la foi. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:04:00}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:05:00}
+Le cheikh croyait que tout ce qui est donné à quelqu'un est une confiance, et que les croyants sont responsables de remplir leur religion par cette confiance. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:08:00}
 
-## Le poids d’une parole
-Il cite un hadith selon lequel une seule parole peut peser lourd dans la balance d’une personne, en sa faveur ou à son détriment. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:00:30}
-Il dit que la droiture se manifeste par un visage souriant et une parole douce et véridique, et qu’une parole peut élever celui qui la prononce au Paradis ou l’abaisser en l’exposant à la colère de Dieu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:18:30}
-Il cite un hadith selon lequel une seule parole peut hisser une personne aux rangs les plus élevés ou la précipiter dans le Feu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:19:00}
-Il dit que les savants mettaient en garde contre quatre choses : les paroles, les regards, les pas et les pensées. Il cite un hadith du Voyage nocturne qui donne l’image de ce qui ne peut revenir, et dit qu’une parole prononcée ne peut être reprise. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:24:00}
-Il dit qu’une blessure de la langue dure plus longtemps qu’une blessure de l’épée, et que le musulman surveille ses paroles en conséquence. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:25:00}
-Il dit qu’une blessure de lance peut guérir, mais qu’une blessure de la langue peut ne pas guérir. Il invite celui qui a mal parlé à se repentir et à prendre une nouvelle résolution. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:42:30}
+## Le poids du mot
+Il a mentionné un hadith dans lequel il croyait qu'un seul mot peut peser lourdement sur la balance d'une personne, à la fois pour son propre bénéfice et contre celui-ci. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:00:30}
+Il a dit que la vérité est un visage joyeux et un discours sincère, et qu'une parole peut élever son maître au ciel ou le placer dans la colère de Dieu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:18:30}
+Il a récemment été mentionné qu'un seul mot peut atteindre son propriétaire de haut rang ou le jeter dans le feu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:19:00}
+Il a raconté que les érudits mettent en garde contre quatre choses : la parole, le regard, les pas et la pensée. Il a mentionné un hadith sur la nuit d'Isra sous une forme qui ne revient jamais, et a déclaré que les paroles prononcées ne peuvent être corrigées. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:24:00}
+Il a dit que blesser la langue dure plus longtemps que blesser une épée, et qu'un musulman mémorise ses paroles à ce point. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:25:00}
+Il disait que les blessures sur les dents peuvent guérir, et que les blessures sur la langue peuvent ne pas guérir, encourageant ainsi la repentance et renouvelant les alliances lorsqu'on parle de manière incorrecte. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:42:30}
 
-## Médisance et colportage
-Il dit que les savants de sa tradition conseillaient de surveiller sa langue, et que la médisance et le colportage sèment le ressentiment et l’envie entre parents, voisins et collègues. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:01:30}
-Il énumère les péchés de la langue : la médisance, les commérages, le mensonge, le faux témoignage, les propos obscènes et les faux serments. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:17:00}
-Il définit la médisance et les commérages, et dit que les foyers musulmans divulguent désormais les affaires les uns des autres. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:29:00}
-Il cite un hadith sur le croyant qui mange ce qui est bon et ne nuit pas à ce qu’il touche, et un autre selon lequel les pires des gens sont ceux qu’on évite par crainte du mal qu’ils font. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep07 00:25:30}
-Il cite un hadith selon lequel le musulman est celui dont les autres n’ont à craindre ni la langue ni les mains, et demande si les gens sont à l’abri des commérages de ceux qui les écoutent. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep19 00:30:30}
-Il dit que préserver l’argent, les secrets et l’honneur d’autrui protège celui à qui ils sont confiés. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:17:30}
+## Insultes et ragots
+Cheikh a dit que nos érudits conseillent de garder nos paroles, et que la calomnie et les ragots suscitent haine et envie chez les proches, voisins et collègues. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:01:30}
+Parmi les souffrances de la langue, il incluait des paroles dures, des ragots, des mensonges, de faux serments, des discours obscènes et de faux serments. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:17:00}
+Il connaissait les insultes et les ragots, et disait que les foyers musulmans commençaient à diffuser des nouvelles les unes des autres. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:29:00}
+Il mentionna le hadith d'un croyant qui mange une nourriture délicieuse et ne fait de mal à rien qui le touche, ainsi qu'un hadith sur la pire personne qui craint le mal. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep07 00:25:30}
+Il a mentionné un hadith selon lequel un musulman est quelqu'un qui protège les gens de leur langue et de leurs mains, et a demandé s'il était à l'abri des ragots de ses auditeurs. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep19 00:30:30}
+Il a déclaré que garder confiance en l'argent, les secrets et l'honneur des autres protège son propriétaire. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:17:30}
 
-## Les mensonges
-Il critique ceux qui distinguent des mensonges blancs, rouges et verts. Il dit que la langue consigne chaque mot et qu’un mensonge reste un mensonge. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:27:00}
-Il énumère les mensonges qu’il juge permis : en temps de guerre, entre époux pour préserver l’entente, et pour réconcilier des parties en conflit. Il affirme que tous les autres sont interdits. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:28:30}
-Il cite la réponse d’Abu Bakr aux Quraysh comme exemple de mensonge permis pour réconcilier les gens. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:30:30}
-Il raconte qu’un homme refusa de nier sa faute devant le souverain et fut libéré parce qu’il avait dit la vérité (needs_source: the story is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:20:30}
+## Mensonge
+Cheikh critiquait ceux qui divisent les mensonges en blanc, rouge et vert, disant que la langue enregistre chaque mot, et que mentir est un mensonge. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:27:00}
+Il mentionna des mensonges qu'il jugeait permissibles : en temps de guerre, entre partenaires pour maintenir l'harmonie, et en réconciliation entre parties opposées, et il disait que d'autres choses sont interdites. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:28:30}
+Il cita la réponse d'Abu Bakr aux Quraysh comme exemple de mensonges autorisés à résoudre les différends. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:30:30}
+Il raconte l'histoire d'un homme qui a refusé de nier sa culpabilité devant le gouverneur et a été libéré parce qu'il y croyait ⁦(needs_source: الحكاية لم تُسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:20:30}
 
 :::perspectives
-- **Point de vue sunnite (pas encore documenté)** : La position sunnite sur cette question n’a pas encore été documentée.
-- **Point de vue de l’intervenant (avis personnel)** : Le cheikh estime que les mensonges permis sont ceux qu’on dit en temps de guerre, entre époux ou pour réconcilier des personnes en conflit, et que tous les autres sont interdits. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:28:30}
-- **Points de vue universitaires ou autres (pas encore documentés)** : Ces points de vue n’ont pas encore été documentés.
+- **Ahl al-Sunnah (sans source)** : La position d'Ahl al-Sunnah sur cette question n'a pas été expliquée.
+- **L'opinion du cheikh Omar Abdul Kafi (opinion personnelle)** : Le cheikh estime que le mensonge permis, c'est ce qui se passe en temps de guerre, entre époux, et lors de la réconciliation entre parties en conflit, et que d'autres choses sont interdites. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:28:30}
+- **Opinions académiques ou autres (non encore attribuées)** : Les opinions académiques et autres n'ont pas été attribuées.
 :::
 
-## Le point de vue de l’intervenant : parler en public
-L’intervenant estime que celui qui parle en public doit respecter l’intelligence de ses auditeurs et aura à répondre de ses paroles. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:25:00}
-Il tient l’honnêteté dans les médias pour l’une des responsabilités les plus graves. Il estime que celui qui parle en public doit vérifier avant de parler et qu’il vaut mieux ne pas exposer les défauts d’un musulman. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:40:00}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep19 00:31:00}
-Il donne l’exemple d’un père qui a entendu son fils promettre d’étudier alors que sa conduite, au fil des ans, démentait ses paroles. Il dit que le langage des actes parle plus fort que celui des mots. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:26:30}
+## L'opinion du cheikh : Parler devant le public
+Cheikh estime que toute personne qui s'exprime devant les gens doit respecter leurs pensées et assumer la responsabilité de leurs paroles. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:25:00}
+Il estime que la vérité des médias est l'une des plus grandes croyances, qui doit être vérifiée par l'orateur avant de parler, et qu'il vaut mieux masquer les erreurs d'un musulman. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:40:00}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep19 00:31:00}
+Il cita l'exemple d'un père qui entendit son fils promettre d'étudier, mais ses actes contredisaient ses paroles, affirmant que la langue nationale était plus fluente que la langue parlée. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:26:30}

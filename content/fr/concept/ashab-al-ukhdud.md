@@ -2,18 +2,15 @@
 id: concept/ashab-al-ukhdud
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/ashab-al-ukhdud.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ashab-al-ukhdud.md}
 ---
-## Vue d’ensemble
-Ashab al-Ukhdud, « ceux du fossé », est une expression difficile à comprendre au début de la sourate 85 du Coran. Les versets 4-7 évoquent la condamnation des gens du fossé, le feu alimenté de combustible et ceux qui, assis auprès de lui, assistaient à ce qu’ils infligeaient aux croyants. Il s’agit ici d’une description du passage, non d’une transcription de ses versets. {cite:encyclopaedia-of-islam-2 vol. 1 p. 741}
 
-## La lecture traditionnelle
-Les anciens commentateurs et historiens rattachent notamment ce passage à la persécution des chrétiens de Najran par le roi juif d’Arabie du Sud Dhu Nuwas, située, dans la mesure où l’histoire permet de l’établir, en 523. On rapporte que les martyrs chrétiens furent brûlés vifs dans un fossé creusé à cet effet. Le passage est parfois relié à un récit remontant à Daniel III, celui des hommes dans la fournaise. {cite:encyclopaedia-of-islam-2 vol. 1 p. 741}
+## Encyclopédie islamique : Un aperçu
+Le peuple de la Tranchée est une phrase au début de la sourate 85 du Coran, difficile à comprendre. Le sens des versets 4-7 : « Les gens des tranchées furent tués par le feu du combustible alors qu'ils étaient assis, et ils furent témoins de ce qu'ils faisaient aux croyants. » {cite:encyclopaedia-of-islam-2 vol. 1 p. 741}
 
-## La lecture eschatologique
-La notice estime que le passage doit se lire au sens eschatologique, comme Grimme l’a reconnu et Horovitz l’a précisé : il s’agit d’une scène de jugement typique du Coran. Les « gens du fossé » seraient des mécréants qui entreront au feu en châtiment de ce qu’ils infligèrent aux croyants (verset 7). Les objections de K. Ahrens et de R. Blachère à cette lecture ne sont pas décisives. Le mot ukhdud reste difficile à expliquer : A. Moberg envisage, avec de fortes réserves, une influence de l’hébreu Ge Hinnom, l’enfer de Hinnom. Une autre suggestion, selon laquelle les « gens de la fosse » contiendraient une allusion secondaire aux Quraysh tués à Badr, dont les corps furent jetés dans un puits, est également discutable. {cite:encyclopaedia-of-islam-2 vol. 1 p. 741}
+## Interprétation traditionnelle
+Les commentateurs et historiens de l'Antiquité relient ce temple, entre autres, à la persécution des chrétiens de Najran par le roi juif du sud de la Jazira, Dhi Nuwas, rapportée vers 523 apr. J.-C. On raconte que des martyrs chrétiens furent brûlés vifs dans des tranchées spécialement creusées. Parfois, ce passage est lié à l'histoire du Livre de Daniel III, celle des garçons dans le four. {cite:encyclopaedia-of-islam-2 vol. 1 p. 741}
+
+## Lecture eschatologique
+L'article affirme que le passage est compris au sens de la vie après la mort, tel que compris par ses opposants et expliqué en détail par Horowitz, car il s'agit d'une scène de jugement typique du Coran. « Le Peuple de la Tranchée » est composé de mécréants qui entreront en Enfer en punition pour ce qu'ils ont fait aux croyants (verset 7). Les objections d'Ahrens et Blachère à cette interprétation ne sont pas convaincantes. Interpréter le mot « Le Titch » reste difficile : A. Moberg, avec de sérieux doutes, considère l'effet de l'hébreu « Gehnom » (Vallée de Hnom) signifiant enfer. Une autre suggestion demeure que « Le Peuple du Titch » fait également référence à la mort du Quraysh à Badr, dont le corps fut jeté dans un puits, ce qui est également problématique. {cite:encyclopaedia-of-islam-2 vol. 1 p. 741}

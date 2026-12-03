@@ -1,13 +1,9 @@
 ---
 id: concept/al-shams-tashriq
 lang: fr
-source_lang: ar
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-05
-  source: content/ar/concept/al-shams-tashriq.md
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-shams-tashriq.md}
 ---
-## Vue d’ensemble
-Le lever du soleil à l’ouest est l’un des grands signes annonciateurs de l’Heure : il en indique la proximité sans permettre d’en calculer la date. Dans le hadith [[passage/muslim-2759|Muslim 2759]], le Prophète le mentionne explicitement comme le terme du temps laissé au repentir {cite:sahih-muslim}. Al-Tabari l’identifie à l’un des signes évoqués dans le [[passage/quran-6-158|Coran, 6:158]], sans que le verset lui-même le nomme {cite:tanzil-quran} {cite:tafsir-tabari-shakir-v12 p. 266}. Certains savants situent ce signe dans l’au-delà plutôt qu’en ce monde ; selon le sens apparent des textes, il doit se produire en ce monde, avant l’Heure {cite:sunan-abi-dawud}.
+## Résumé
+Le lever du soleil depuis l'ouest est l'un des principaux signes de l'Heure mentionnés par le Prophète dans deux Sahih : Lorsque le soleil apparaît, il ne reste rien du monde à part ce qui s'est passé peu avant son levée, ce qui est un signe de la proximité de l'Heure, et non par le sacrifice du monde. Le Coran mentionne les cieux, la terre et d'autres signes de l'Heure à divers endroits, et les chercheurs s'accordent dans le texte à dire que le lever du soleil depuis l'ouest est l'un des signes de l'Heure qui le précède. Certains chercheurs affirment que le lever du soleil depuis l'ouest ne se produit pas dans ce monde tel que nous le sommes, mais dans l'au-delà. D'après les textes, il apparaît que le soleil était dans ce monde avant l'Heure. {cite:tanzil-quran} {cite:sahih-muslim} {cite:sunan-abi-dawud}

@@ -2,19 +2,15 @@
 id: concept/arazz
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-15
-  source: content/en/concept/arazz.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/arazz.md}
 ---
 
-## Nature et choix
-Une céréale bien connue {cite:canon-ibn-sina-print-v1 p.379}. La longue note sur le plant de riz cite un ouvrage moderne de nutrition et n’est pas utilisée pour cette entrée.
+## Nature et sélection
+Pilules célèbres {cite:canon-ibn-sina-print-v1 p.379}. Une longue note de bas de page sur les plants de riz est citée dans le dernier livre de nutrition et n'est pas utilisée dans cet écrit.
 
 ## Tempérament et actions
-Chaud et sec, avec une sécheresse plus manifeste que sa chaleur ; certains le disent plus chaud que le blé {cite:canon-ibn-sina-print-v1 p.379}{cite:canon-ibn-sina-print-v1 p.380}. Il procure une bonne nourriture qui tend à la sécheresse {cite:canon-ibn-sina-print-v1 p.380}.
+chaud et sec, et la sécheresse est plus perceptible que la chaleur ; certains disent qu'il fait plus chaud que le blé {cite:canon-ibn-sina-print-v1 p.379}{cite:canon-ibn-sina-print-v1 p.380}. Fournit une bonne nutrition et a tendance à être sec {cite:canon-ibn-sina-print-v1 p.380}.
 
-## Usages selon les organes
-Organes de la nutrition : cuit avec du lait et de l’huile d’amande, il nourrit davantage et mieux ; trempé une nuit dans de l’eau de son, ses effets desséchant et astringent s’atténuent ; il possède une qualité détersive et refroidit lentement {cite:canon-ibn-sina-print-v1 p.380}. Organes excréteurs : cuit dans l’eau, il resserre dans une certaine mesure ; cuit dans le lait, il augmente le sperme {cite:canon-ibn-sina-print-v1 p.380}. La mention du sperme est une indication du livre et est consignée dans l’attente d’une décision du fondateur.
+## Utilisations par l'orgue
+Organes alimentaires : cuits avec du lait et de l'huile d'amande, plus nutritifs et meilleurs ; trempés toute la nuit dans de l'eau de son pour réduire la sécheresse et le désordre ; possède des propriétés nettoyantes et refroidit lentement. {cite:canon-ibn-sina-print-v1 p.380}. Excrétion : Lorsqu'ils sont cuits dans l'eau, les deux sont quelque peu apparentés ; la cuisson dans le lait augmente la production de sperme. {cite:canon-ibn-sina-print-v1 p.380}. La lignée de sperme est une liste de livres et est enregistrée pour l'évaluation du fondateur.

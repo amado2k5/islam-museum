@@ -2,19 +2,15 @@
 id: concept/alusin
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-11
-  source: content/en/concept/alusin.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/alusin.md}
 ---
 
-## Nature et choix
-Une herbe qui ressemble au lupin (termus), d’où le nom de termus qu’on lui donne {cite:canon-ibn-sina-print-v1 p.376}. La note de l’éditeur signale que, dans son pays, on la connaît sous le nom d’alusin et qu’elle était autrefois connue en Syrie comme l’herbe d’al-Laja {cite:canon-ibn-sina-print-v1 p.376}.
+## Nature et sélection
+Une herbe qui ressemble au lupin (le terme), d'où vient le nom {cite:canon-ibn-sina-print-v1 p.376}. Les notes de la rédaction indiquent que dans son pays elle est connue sous le nom d'Alucine, et auparavant connue en Syrie sous le nom d'usine de Lajah {cite:canon-ibn-sina-print-v1 p.376}.
 
 ## Tempérament et actions
-Chaude et sèche au premier degré {cite:canon-ibn-sina-print-v1 p.376}. Elle dessèche modérément et nettoie {cite:canon-ibn-sina-print-v1 p.376}.
+Chaud et sec même jusqu'au premier niveau {cite:canon-ibn-sina-print-v1 p.376}. Sécher modérément et nettoyer. {cite:canon-ibn-sina-print-v1 p.376}.
 
-## Usages selon les organes
-Beauté : elle est réputée utile contre les taches de rousseur, qu’elle dissipe toutes avec une action modérée {cite:canon-ibn-sina-print-v1 p.376}. Poisons : Galien la disait particulièrement utile contre la morsure d’un chien enragé et lui attribuait plusieurs guérisons ; c’est pour cette raison qu’elle est appelée alusin en grec {cite:canon-ibn-sina-print-v1 p.376}.
+## Utilisation par les membres
+Chameaux : Réputés être bénéfiques pour traiter les boutons, qui sont tous retirés par des mouvements doux {cite:canon-ibn-sina-print-v1 p.376}. Poison : Galen a dit que le poison est très utile contre les morsures de chien de rage et a recommandé plusieurs médicaments ; c'est pourquoi on l'appelle alocin en grec {cite:canon-ibn-sina-print-v1 p.376}.

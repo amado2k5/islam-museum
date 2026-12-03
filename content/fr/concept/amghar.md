@@ -2,18 +2,14 @@
 id: concept/amghar
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-11
-  source: content/en/concept/amghar.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/amghar.md}
 ---
-## Sens
-Amghar est un mot berbère qui correspond à l’arabe shaykh et signifie « un ancien, par l’âge ou par l’autorité ». {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}
+## Signification
+Amghar est un mot berbère qui correspond au cheikh arabe, signifiant « vieux, selon l'âge ou l'autorité ». {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}
 
-## Chez les Touaregs
-Chez les Touaregs, c’est le chef d’un groupe tribal qui sert d’intermédiaire entre l’amenokal et sa tribu, et parfois le chef d’une confédération. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}
+## Inter-Touaregs
+Parmi les tribus touaregs, les chefs tribaux agissent comme médiateurs entre les Aminoques et leurs tribus, et parfois comme chef de la fédération. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}
 
-## Chez les Kabyles et les Imazighen
-Chez les Kabyles et les Imazighen du Maroc, l’amghar est à la fois le président élu par la jama‘a (l’assemblée) et celui qui exécute ses décisions au sein de la tribu ou des groupes tribaux qui la composent. Chez les Chleuhs du Maroc, le chef élu par l’assemblée porte le titre de maddam ; l’amghar désigne plus particulièrement le chef temporel dont l’autorité repose sur la force plutôt que sur une élection régulière. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455-456}
+## Entre les Kabyles et les Amazigh
+Parmi les tribus et les Amazigh au Maroc, Amghar est le président élu par la communauté (association) et son agent exécutif parmi les tribus ou groupes tribaux qui la composent. Dans le groupe Shila au Maroc, le président élu par l'association porte le titre de « Madame », tandis qu'Amghar est le souverain provisoire dont l'autorité dépend du pouvoir, et non des élections ordinaires. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455-456}

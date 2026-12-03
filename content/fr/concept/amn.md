@@ -2,35 +2,31 @@
 id: concept/amn
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-12
-  source: content/en/concept/amn.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/amn.md}
 ---
 ## Définition
-L’amn est le contraire de la peur : l’absence d’un mal attendu dans le temps à venir, et les juristes conservent le sens lexical. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3409}
-Les termes apparentés sont l’aman, contrat par lequel on s’abstient de combattre des mécréants, temporaire ou permanent, pour un ou plusieurs d’entre eux ; le khawf, la peur ; et l’ihsar, le fait d’être empêché par un ennemi d’achever les rites du hajj ou de la ’umra. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3409}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3410}
+La sécurité est l'opposé de la peur, qui n'anticipe pas le danger futur, et son utilisation par des experts juridiques ne dépasse pas son sens linguistique. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3409}
+Termes connexes : sécurité, qui selon les experts juridiques est un contrat indiquant un refus temporaire ou permanent de ne pas combattre les non-croyants, individuellement ou collectivement ; la peur, qui est la panique ; et le siège, qui est la prévention et la détention pendant le Hajj. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3409}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3410}
 
-## Le besoin de sécurité et le devoir du gouvernant
-La sécurité de la personne, de la communauté et de l’État compte parmi les fondements les plus nécessaires de la vie. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3410} Al-Mawardi tenait que l’imamat consiste à succéder au Prophète dans la garde de la religion et le gouvernement du monde, et énumère les devoirs de l’imam : garder la religion, faire exécuter les jugements, protéger le territoire, appliquer les peines, fortifier les frontières, combattre ceux qui s’opposent à l’islam, percevoir le fay’ et les aumônes, fixer les pensions, nommer des agents dignes de confiance et veiller en personne aux affaires. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3410}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}
+## Le besoin de sécurité de la communauté et l'obligation de l'Imam
+La sécurité des individus, de la société et du pays est l'un des aspects les plus importants de la vie. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3410} Al-Mawardi explique que l'Imam a été créé pour représenter la succession du Prophète dans la sauvegarde de la religion et des affaires mondaines, et que les fonctions de l'Imam incluent : veiller à la religion, exécuter les décisions, protéger l'œuf, fixer des punitions hudud, renforcer les frontières, lutter contre ceux qui s'opposent à l'islam, collecter les actes et les actes, compter les cadeaux, nommer un tuteur et gérer ses propres affaires. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3410}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}
 
-## La sécurité, condition du culte
-La sécurité signifie la sauvegarde de la vie, des biens, de l’honneur, de la religion et de la raison, les nécessités de l’existence. Les juristes s’accordent à dire que la sécurité de la personne est une condition de l’obligation du culte. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}
-- Purification : celui qui craint la mort du fait de l’usage de l’eau, d’un ennemi, d’un voleur, d’une bête, d’une blessure ou d’une maladie fait le tayammum, en s’appuyant sur les versets d’al-Nisa et sur les mots « ne vous tuez pas vous-mêmes ». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}
-- Prière : l’orientation vers la qibla tombe en cas de crainte d’un ennemi ou d’une bête, en s’appuyant sur la parole « si je vous ordonne une chose, faites-en ce que vous pouvez ». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3412}
-- Prière en assemblée : elle tombe en cas de crainte pour la vie, les biens ou l’honneur, en s’appuyant sur le récit d’Ibn Abbas qui fait de la peur et de la maladie des excuses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3412}
-- Pèlerinage : il n’est pas obligatoire pour celui qui craint pour sa vie, ses biens ou son honneur de la part d’un ennemi, d’une bête ou d’un voleur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3412}
+## Requiert la paix dans le culte
+La sécurité fait référence à la sécurité de la vie, de la richesse, de l'honneur, de la religion et de l'intellect, qui sont des éléments essentiels. Les experts juridiques s'accordent à dire que la sécurité d'une personne est une condition préalable à l'obligation d'accomplir le culte. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}
+- Purification : Quiconque craint la destruction en utilisant l'eau, que ce soit pour les ennemis, les voleurs, les lions, les blessures ou les maladies, doit accomplir le tayammum, comme Allah le dit dans la sourate An-Nisa et dans ses paroles : « Et ne se suicide pas. » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}
+- Prière : Affronter la Qibla devient invalide lorsqu'il y a peur des ennemis ou des lions, comme Il l'a dit : « Si je t'ordonne de faire quelque chose, fais tout ce que tu peux. » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3412}
+- Groupe : Causé par la peur de la vie, de la richesse ou de l'honneur d'une personne, comme dans le hadith d'Ibn Abbas : « peur ou maladie ». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3412}
+- Hajj : Ce n'est pas obligatoire pour quiconque craint d'eux-mêmes, de leur richesse ou de leur honneur face aux ennemis, lions ou voleurs. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3412}
 
-## La sécurité dans les transactions et les peines
-- Logement : le mari doit loger son épouse, et le logement doit être sûr pour sa personne et ses biens ; s’il la maltraite, le juge la loge auprès d’un voisin digne de confiance. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3413}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3414}
-- Le talion en deçà du meurtre exige que l’équivalent puisse être pris sans excès ni propagation du dommage ; il est différé en cas de chaleur ou de froid extrêmes, de maladie ou de grossesse. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3414}
-- La flagellation comme peine n’est pas exécutée là où l’on craint la mort ; ni par chaleur ou froid extrêmes, ni sur le malade avant sa guérison, ni sur la femme enceinte avant qu’elle n’accouche. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3414}
-- Voyager avec un capital d’association ou de commandite sur une route peu sûre requiert l’autorisation de l’associé ; pour un dépôt, les hanafites et les hanbalites le tiennent pour interdit sur une route peu sûre, et les chaféites et les malikites exigent la restitution du dépôt à son propriétaire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3415}
-- Le prêt consenti à condition d’être remboursé dans une autre ville, pour éviter le danger de la route, est interdit par la plupart des juristes ; les malikites l’autorisent en cas de danger général, et les hanbalites l’autorisent selon l’avis le plus solide. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3415}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3416}
+## Sécurité dans les transactions et la criminalité grave
+- Logement : Le mari doit fournir un logement à sa femme, et l'une des conditions est qu'il s'assure lui-même et ses biens là-bas. Si le mari la traite mal, le juge doit lui fournir un lieu de vie fiable. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3413}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3414}
+- La rétribution pour ceux qui sont en dessous de la vie : il est nécessaire de remplir des obligations établies sans protection et sécurité supplémentaires face au travail de travail, et la rétribution est retardée par crainte de dangers tels que la chaleur et le froid extrêmes, ou pour les femmes enceintes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3414}
+- Punition par fouet : Ne pas être pratiquée s'il y a peur de la mort, car elle est préventive et non nuisible. Cette punition n'est pas appliquée en période de chaleur et de froid extrêmes, ni sur les malades jusqu'à leur rétablissement, ni sur les femmes enceintes avant l'accouchement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3414}
+- Voyager avec de l'argent de l'entreprise ou spéculer de manière effrayante n'est autorisé que si on autorise un partenaire. Les dépôts sont également calculés par le Hanafi, le Hanbali, le Shafi'i et le Maliki et doivent être remis au propriétaire s'il souhaite voyager. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3415}
+- Exiger que les institutions judiciaires d'autres pays protègent les prêteurs contre les dangers routiers : interdit par la majorité, autorisé par Malili en cas de crainte publique, et autorisé par Hanbalis dans la perspective la plus appropriée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3415}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3416}
 
-## Le sanctuaire et la sécurité des mécréants
-- Le sanctuaire était un lieu de sûreté pour ses habitants et pour ceux qui s’y réfugiaient ; le Prophète le déclara sacré jusqu’au Jour de la Résurrection. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3416}
-- La vie et les biens d’un musulman sont protégés, conformément à la parole « il m’a été ordonné de combattre les gens jusqu’à ce qu’ils disent qu’il n’y a de dieu que Dieu ». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3416}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3417}
-- L’aman accordé aux mécréants est de deux sortes : celui que concède l’imam ou son délégué, soit temporaire comme une trêve, soit permanent comme le pacte de protection moyennant le paiement de la capitation, en s’appuyant sur le verset relatif au combat contre ceux qui ne croient pas jusqu’à ce qu’ils paient la capitation ; et celui qu’accorde un musulman à titre individuel à un nombre limité de personnes, en s’appuyant sur le hadith selon lequel le sang des croyants est égal et que le moindre d’entre eux peut accorder sa protection. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3417}
+## Paix dans le Haram et sécurité pour les non-musulmans
+- Ce lieu sacré est un refuge sûr pour son peuple et pour ceux qui y cherchent refuge, et le Prophète a dit le jour de la conquête que ce lieu est interdit jusqu'au Jour du Jugement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3416}
+- L'innocence d'un musulman en lui-même et en sa richesse, selon le hadith : « On m'a ordonné de m'opposer au peuple jusqu'à ce qu'il dise : 'Il n'y a pas d'autre dieu qu'Allah.' » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3416}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3417}
+- La sécurité pour les mécréants est de deux types : la première est contractée par l'imam ou son adjoint, temporaire comme un cessez-le-feu, ou à vie, comme un contrat de dhimma, à condition que la jizya soit payée, comme dit Allah : « Résistez à ceux qui ne croient pas en Allah. Jusqu'à ce qu'ils paient la jizya. » La seconde est délivrée par un musulman pour un montant limité, basé sur le hadith : « Les croyants auront un sang égal. » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3417}
