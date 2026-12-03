@@ -2,15 +2,16 @@
 id: person/khola-hasan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khola-hasan.md}
 ---
-# Khola Hasan
+# Khawla Hassan
 
 ## Summary
-Khola Hasan is a British writer and broadcaster who serves as Office Director and Counsellor at the Islamic Shariah Council in London. Born in Saudi Arabia and primary-schooled in Kenya, she has spent most of her life in London, and at seventeen she authored The Crumbling Minarets of Spain. {cite:islamic-sharia-khola-hasan}
+Khawla Hassan adalah seorang penulis dan penyiar asal Inggris yang bekerja sebagai manajer kantor dan penasihat di Dewan Syariah Islam di London. Ia lahir di Arab Saudi, bersekolah dasar di Kenya, dan menghabiskan sebagian besar hidupnya di London. Pada usia tujuh belas tahun, ia menulis buku "The Crumbling Minarets of Spain." {cite:islamic-sharia-khola-hasan}
 
-## Writing and public work
-Her books include The Crumbling Minarets of Spain, published by Taha Publishers, and The Medical and Social Costs of Cousin Marriages within the British Mirpuri Community; she also translated The Many Shades of Shirk, published by Darussalam under the supervision of Dr Suhaib Hasan. {cite:darussalam-catalogue-khola-hasan} In 2005 she took part in BBC Radio 4's "Women in Islam" debate alongside Irshad Manji, a programme that won the Sony Gold Prize for Best Speech Programme, and she has been a guest panellist on the Doha Debates, with many further television and radio programmes to her name. {cite:islamic-sharia-khola-hasan}
+## Penulisan dan Pekerjaan Umum
+Di antara bukunya adalah "The Collapsing Menarets of Spain," yang diterbitkan oleh Taha Publishers, dan sebuah buku tentang biaya medis dan sosial dari pernikahan keturunan di komunitas Mariborian Inggris; ia juga menerjemahkan buku "The Multiple Colors of Polytheism," yang diterbitkan oleh Dar Al-Salam di bawah bimbingan Dr. Suhaib Hassan. {cite:darussalam-catalogue-khola-hasan} Pada tahun 2005, ia berpartisipasi dalam debat 'Women in Islam' di BBC Radio 4 bersama Irshad Mangee, sebuah program yang memenangkan Sony Gold Award untuk Acara Talk Show Terbaik. Ia menjadi tamu di debat Doha dan memiliki banyak penampilan televisi serta radio lainnya. {cite:islamic-sharia-khola-hasan}
 
-## Career
-For eight years she worked as a Home Office intervention provider, working with the police, prisons and social services with young Muslim men and women at risk of radicalisation, and she has lectured in primary and secondary schools, universities and prisons. She is pursuing the five-year Alimiyyah course at As Salam Institute; her teachers include Suhaib Hasan Abdul Ghaffar, Muhammad Abdel Haleem, Akram Nadwi and Werner Menski. {cite:islamic-sharia-khola-hasan}
+## Jalur kariernya
+Ia bekerja selama delapan tahun sebagai fasilitator intervensi untuk Kementerian Dalam Negeri Inggris, bekerja sama dengan kepolisian, penjara, dan layanan sosial, bekerja dengan pemuda Muslim yang berisiko ekstremisme, serta pernah memberikan kuliah di sekolah dasar dan menengah, universitas, dan penjara. Ia mengajar program ilmiah lima tahun (Al-Alamiyya) di Institute for Peace; para profesornya termasuk Suhaib Hassan Abdel Ghaffar, Mohamed Abdel Halim, Akram Nadwi, dan Werner Minsky. {cite:islamic-sharia-khola-hasan}

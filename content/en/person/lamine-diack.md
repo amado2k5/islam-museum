@@ -2,30 +2,31 @@
 id: person/lamine-diack
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/lamine-diack.md}
 ---
 
-# Lamine Diack
+# Al-Amin Diak
 
-Lamine Diack (7 June 1933 – 3 December 2021) was a Senegalese athlete, sports administrator and politician from Dakar who presided over world athletics as president of the IAAF from 1999 to 2015.{cite:source/wikipedia-lamine-diack-en}{cite:source/wikipedia-lamine-diack-fr}
+Amine Diack (7 Juni 1933 – 3 Desember 2021) adalah seorang atlet, manajer olahraga, dan politisi Senegal dari Dakar. Ia memimpin World Athletics dan menjabat sebagai Presiden International Association of Athletics Federations dari tahun 1999 hingga 2015.{cite:source/wikipedia-lamine-diack-ar}{cite:source/wikipedia-lamine-diack-fr}
 
-## Athlete, mayor, parliamentarian
+## Atlet, walikota, dan wakil
 
-Diack competed in athletics and played and coached football in Dakar, introducing the flat back-four defensive system as a coach, before moving into sports administration: he led the Senegalese Olympic committee and served as secretary of state for youth and sports in the early 1970s.{cite:source/wikipedia-lamine-diack-fr}{cite:source/wikipedia-lamine-diack-en} In politics he was mayor of Dakar from 1978 to 1980 and a member of Senegal's National Assembly from 1978 to 1993, ending as its senior vice-president.{cite:source/wikipedia-lamine-diack-en}
+Diak berlatih atletik, bermain sepak bola, dan melatih di Dakar, kemudian memperkenalkan sistem pertahanan garis sebagai pelatih sebelum beralih ke manajemen olahraga: ia memimpin Komite Olimpiade Senegal dan menjabat sebagai Sekretaris Negara untuk Pemuda dan Olahraga pada awal 1970-an.{cite:source/wikipedia-lamine-diack-fr}{cite:source/wikipedia-lamine-diack-en} Dalam dunia politik, ia menjabat sebagai walikota Dakar dari tahun 1978 hingga 1980 dan anggota Majelis Nasional Senegal dari tahun 1978 hingga 1993, mengakhiri masa jabatannya sebagai wakil presiden pertama.{cite:source/wikipedia-lamine-diack-en}
 
-## The IAAF presidency and its fall
+## Kepresidenan Federasi Internasional dan kejatuhannya
 
-Diack became president of the IAAF in 1999 and a member of the International Olympic Committee the same year.{cite:source/wikipedia-lamine-diack-en} His tenure ended in scandal: investigators found that he had negotiated a payment of 1.5 million dollars with Russian officials to fund Macky Sall's 2012 presidential campaign in Senegal in exchange for delaying anti-doping procedures against Russian athletes.{cite:source/wikipedia-lamine-diack-en} Under house arrest in Paris from November 2015, he was tried in France and on 16 September 2020 the Paris Criminal Court sentenced him to four years in prison, two of them suspended, with the maximum fine of 500,000 euros; his son Papa Massata Diack was convicted with him.{cite:source/wikipedia-lamine-diack-en} He returned to Senegal in May 2021, when the Dakar club Jaraaf, which he had twice presided over, paid his bail, and he died at home in Dakar on 3 December 2021, aged 88.{cite:source/wikipedia-lamine-diack-fr}
+Diack menjadi presiden Asosiasi Internasional Federasi Atletik pada tahun 1999 dan anggota Komite Olimpiade Internasional pada tahun yang sama.{cite:source/wikipedia-lamine-diack-en} Masa jabatannya berakhir dengan skandal: penyidik menemukan bahwa ia bernegosiasi dengan pejabat Rusia untuk $1,5 juta guna mendanai kampanye presiden Macky Sall tahun 2012 di Senegal sebagai imbalan penundaan langkah anti-doping terhadap atlet Rusia.{cite:source/wikipedia-lamine-diack-en} Setelah menjalani tahanan rumah di Paris sejak November 2015, ia diadili di Prancis, di mana Pengadilan Pidana Paris menjatuhkan hukuman empat tahun penjara pada 16 September 2020, dua di antaranya ditangguhkan, dan denda maksimal 500.000 euro; putranya Papa Masata Diak dihukum bersama dengannya.{cite:source/wikipedia-lamine-diack-en} Ia kembali ke Senegal pada Mei 2021, di mana klub Dakari Graf—yang ia pimpin dua kali—membayar jaminan, dan ia meninggal di rumahnya di Dakar pada 3 Desember 2021, pada usia 88 tahun.{cite:source/wikipedia-lamine-diack-fr}
 
-## A note on the record
+## Catatan tentang rekaman
 
-No Urdu article about Diack exists, so this page is written from the English, Arabic and French articles and from Wikidata.{cite:source/wikipedia-lamine-diack-ar}{cite:source/wikidata-lamine-diack}
+Tidak ada artikel dalam bahasa Urdu tentang Diak, jadi halaman ini ditulis dari artikel Inggris, Arab, Prancis, dan Wikidata.{cite:source/wikipedia-lamine-diack-ar}{cite:source/wikidata-lamine-diack}
 
-On faith, the record is an absence, and the museum records it as one: none of the three article texts mentions his religion at all, no infobox or category files him by it, and his Wikidata item carries no religion value.{cite:source/wikipedia-lamine-diack-en}{cite:source/wikipedia-lamine-diack-fr}{cite:source/wikidata-lamine-diack} With nothing named by any source, his faith is entered as unknown, and nothing is inferred from his Senegalese origin.
+Adapun agama, catatan di sini tidak ada, dan museum mencatatnya secara tidak jelas: tiga artikel tersebut tidak menyebutkan agamanya di mana pun, tidak memuat kotak atau klasifikasi yang dikaitkan dengannya, dan elemen Wikidata-nya tidak memiliki nilai bagi agama.{cite:source/wikipedia-lamine-diack-en}{cite:source/wikipedia-lamine-diack-fr}{cite:source/wikidata-lamine-diack} Karena tidak ada sumber yang menyebutkan apa pun, ia memperkenalkan agamanya sebagai "tidak diketahui," dan tidak ada yang berasal dari asal-usul Senegalnya.
 
 ## Sources
 
-- {cite:source/wikipedia-lamine-diack-en}
 - {cite:source/wikipedia-lamine-diack-ar}
+- {cite:source/wikipedia-lamine-diack-en}
 - {cite:source/wikipedia-lamine-diack-fr}
 - {cite:source/wikidata-lamine-diack}

@@ -2,29 +2,30 @@
 id: person/macky-sall
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/macky-sall.md}
 ---
 
-# Macky Sall
+# Maki Saal
 
-Macky Sall (born 11 December 1961) is a Senegalese politician from Fatick who served as the fourth president of Senegal from 2012 to 2024 — the first Senegalese president born after independence.{cite:source/wikipedia-macky-sall-en}{cite:source/wikipedia-macky-sall-fr}
+Macky Sall (lahir 11 Desember 1961) adalah seorang politikus Senegal dari Vatikan, Presiden Senegal keempat dari tahun 2012 hingga 2024 — dan presiden Senegal pertama yang lahir setelah kemerdekaan.{cite:source/wikipedia-macky-sall-ar}{cite:source/wikipedia-macky-sall-fr}
 
-## Rise under Wade
+## Kebangkitan di era Wadi
 
-Trained as a geologist, Sall advised President Abdoulaye Wade on energy and mines, headed the state petroleum company PETROSEN, and became minister of mines, energy and hydraulics in 2001.{cite:source/wikipedia-macky-sall-en} He was mayor of Fatick from 2002 to 2008, prime minister from 2004 to 2007, and then president of the National Assembly from 2007. The break with Wade came after Sall summoned the president's son Karim Wade to a hearing over the construction sites for a Dakar summit; in November 2008 the Assembly removed Sall from its presidency, he resigned from the PDS, and he founded his own party, the Alliance for the Republic.{cite:source/wikipedia-macky-sall-en}
+Sal menempuh pendidikan di bidang geologi, menjadi penasihat Presiden Abdullah Wade dalam bidang energi dan pertambangan, memimpin perusahaan minyak nasional Petrossen, dan menjadi Menteri Pertambangan, Energi, dan Air pada tahun 2001.{cite:source/wikipedia-macky-sall-en} Ia menjabat sebagai wali kota Vatik dari 2002 hingga 2008, perdana menteri dari 2004 hingga 2007, dan kemudian presiden Majelis Nasional mulai 2007. Perpecahan dengan Wade terjadi setelah Sal, putra presiden, memanggil Karim Wade untuk sidang mengenai proses KTT di Dakar; pada November 2008, majelis memberhentikannya dari jabatan presiden, sehingga ia mengundurkan diri dari Partai Demokrat Senegal dan mendirikan partainya sendiri, Aliansi untuk Republik.{cite:source/wikipedia-macky-sall-en}
 
-## President
+## Ketua
 
-In the 2012 election Sall placed second in the first round, gathered the backing of the other opposition candidates, and defeated Wade in the second round on 25 March 2012.{cite:source/wikipedia-macky-sall-en} He was re-elected in 2019. In July 2023, after months of speculation, he announced that he would not seek a third term, and he left office at the end of his second term in April 2024.{cite:source/wikipedia-macky-sall-en}{cite:source/wikipedia-macky-sall-fr}
+Dalam pemilihan 2012, Sall menempati posisi kedua di putaran pertama, mengumpulkan dukungan dari kandidat oposisi lainnya, dan kalah pada putaran kedua pada 25 Maret 2012.{cite:source/wikipedia-macky-sall-en} Ia terpilih kembali pada tahun 2019. Pada Juli 2023, setelah berbulan-bulan spekulasi, ia mengumumkan bahwa ia tidak akan mencalonkan diri untuk masa jabatan ketiga dan meninggalkan posisi tersebut pada akhir masa jabatan keduanya pada April 2024.{cite:source/wikipedia-macky-sall-en}{cite:source/wikipedia-macky-sall-fr}
 
-## A note on the record
+## Catatan tentang rekaman
 
-On faith, one text names a school for him personally: the English article's religion section states that Sall is a Muslim who follows the Maliki school, citing ACI Africa's report of his audience with Pope Francis, and records his support for a tolerant Islam.{cite:source/wikipedia-macky-sall-en} Everything else is structure echoing that one claim: the French infobox gives "Sunni Maliki Islam", Wikidata's single religion value is Sunni Islam, and the three article versions file him among Senegalese Muslims; the French text quotes his own 2016 statement that homosexuality is contrary to the Muslim religion, which attests his Muslim identity but names no school.{cite:source/wikipedia-macky-sall-fr}{cite:source/wikidata-macky-sall} One attestation is not two under the museum's rule, so his faith is entered as unknown, with the Maliki reading preserved in the record.
+Adapun agama, ada satu teks yang menyebutkan sektenya sendiri: bagian agama dalam artikel bahasa Inggris menyatakan bahwa Sal Muslim mengikuti mazhab Maliki, mengutip laporan badan Assi Afrika tentang pertemuannya dengan Paus Fransiskus, dan menyebutkan dukungannya terhadap Islam yang toleran.{cite:source/wikipedia-macky-sall-en} Segala hal lain dimaksudkan untuk mengulangi klaim tunggal itu: kotak Prancis menyebutkan "Islam Sunni Maliki," dan satu-satunya nilai agama di Wikidata adalah Islam Sunni, dan tiga artikel mengklasifikasikannya di antara Muslim Senegal; teks Prancis mengutip pernyataannya pada 2016 bahwa homoseksualitas bertentangan dengan agama Muslim, dan dia membuktikan identitas Muslimnya tanpa menyebutkan sekte.{cite:source/wikipedia-macky-sall-fr}{cite:source/wikidata-macky-sall} Dan satu kesaksian, bukan dua, menurut aturan museum, sehingga ia mencatat agamanya sebagai "tidak dikenal," sambil menyimpan pembacaan Maliki di daftar.
 
 ## Sources
 
-- {cite:source/wikipedia-macky-sall-en}
 - {cite:source/wikipedia-macky-sall-ar}
+- {cite:source/wikipedia-macky-sall-en}
 - {cite:source/wikipedia-macky-sall-ur}
 - {cite:source/wikipedia-macky-sall-fr}
 - {cite:source/wikidata-macky-sall}

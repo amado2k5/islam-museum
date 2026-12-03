@@ -2,12 +2,12 @@
 id: person/khuzayma-al-abid
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b45, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/130-131" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khuzayma-al-abid.md}
 ---
-## Summary
-Khuzayma Abu Muhammad al-Abid. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 473 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], on pages 130–131; the state that prevailed on him was leaving off his own choice and constant helplessness and need. The nisba in the heading is garbled in the scan and is not recorded. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/130-131}
+## Ringkasan
+Khuzaymah Abu Muhammad al-'Abid. [[person/abu-nuaym-al-asbahani-ahmad|Abu Ya]] Dia memberinya pemberitahuan di volume sepuluh [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], pada halaman 130–131; kondisi yang mengendalikannya membuatnya memiliki pilihan, disabilitas, dan kebutuhan yang terus-menerus. Nesba dalam judul bingung saat memindai dan tidak tercatat. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/130-131}
 
-## The man abandoned in affliction
-Khuzayma ibn Muhammad al-Abid relates that a prophet passed by a man whom his family had abandoned in affliction, and said: my Lord, this is Your servant, and if You were to move him from his state. God revealed to him: ask him whether he would like Me to move him. The prophet said: sir, would you like God to move you from this state of yours to another? The man said: do you choose over God? That is for Him. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
+## Pria yang ditinggalkan dalam penderitaan
+Khuzaymah ibn Muhammad al-'Abid menceritakan bahwa seorang nabi melewati seorang pria yang keluarganya telah meninggalkannya dalam kesusahan, dan dia berkata: Ya Tuhanku, ini hamba-Mu, dan jika Engkau mengganggu kondisinya, Allah telah memberikannya: Tanyakan padanya apakah dia ingin aku memindahkannya. Nabi berkata: Wahai tuanku, apakah kamu ingin Allah memindahkanmu dari satu negara ke negara lain? Orang itu berkata: Apakah engkau memilih untuk berpihak kepada Allah? Ini untuknya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}

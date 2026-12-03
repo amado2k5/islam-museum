@@ -2,14 +2,15 @@
 id: person/kulayb-ibn-rabia
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kulayb-ibn-rabia.md}
 ---
 
 ## Overview
-Kulayb ibn Rabi'a al-Taghlabi, of the [[group/banu-taghlib|Banu Taghlib]]. His name was Wa'il ibn Rabi'a. {cite:kamil-ibn-al-athir p.390-392}
+Kulayb bin Rabi' al-Taghlibi, dari [[group/banu-taghlib|Bani Taghlib]]. Namanya adalah Wael ibn al-Rabi'ah. {cite:kamil-ibn-al-athir p.390-392}
 
-## His title and standing
-He was called Kulayb because he used to take with him a pup of a dog, which he would strike and throw into whatever meadow pleased him, so that no one would approach it. The banner of Rabi'a passed to him, and Mudar gathered only under three men of whom he was the third. He was the commander of Mudar on the day of Khazaz, when he broke the hosts of Yemen. {cite:kamil-ibn-al-athir p.390-392}
+## Gelar dan statusnya
+Ia disebut Kulayb karena ia biasa membawa seekor anjing, memukulnya, dan melemparkannya ke padang rumput mana pun yang ia inginkan agar tidak ada yang mendekatinya. Panji Rabi'ah diserahkan kepadanya, dan Madar hanya berkumpul di bawah tiga orang, di mana ia adalah yang ketiga. Ia menjadi komandan Al-Madar pada hari Al-Khazzaz, ketika ia memecah pasukan Yaman. {cite:kamil-ibn-al-athir p.390-392}
 
-## His death
-He was filled with pride and tyranny until he would guard the places of the clouds. He was killed by Jassas ibn Murra al-Shaybani, when he shot the udder of a she-camel of his neighbour from the Jurm, and this led to the war of al-Basus. He was the brother of [[person/al-muhalhil|al-Muhalhil]]. {cite:kamil-ibn-al-athir p.390-392}
+## Kematiannya
+Ia dipenuhi kebanggaan dan tirani hingga menjaga tempat-tempat berawan. Ia dibunuh oleh Jassas ibn Mara al-Shaybani ketika ia menembak ambing hukuman tetangganya di al-Jurum, yang memicu Perang Basus. Ia adalah saudara dari [[person/al-muhalhil|Al-Mahalheel]]. {cite:kamil-ibn-al-athir p.390-392}
