@@ -1,16 +1,16 @@
 ---
 id: person/ahmad-yasavi
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmad-yasavi.md}
 ---
-
 ## Summary
-Ahmad Yasawi was a Turkish Sufi shaykh of Central Asia, whose tomb at Yasi (later Turkistan) became a place of pilgrimage. The Diwan-i hikmet of Turkish verse is ascribed to him, though the surviving collection is later than his lifetime.
+Ahmed Al-Yasawi was a Turkish Sufi sheikh from Central Asia. His grave was a shrine for kings and princes, and the Turkish "Diwan al-Hikma" is attributed to him, although the preserved Diwan is later than his era. {cite:encyclopaedia-of-islam-2 vol. 1 p. 320}
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.) describes Ahmad Yasawi as a Turkish Sufi shaykh of Central Asia, whose life is wrapped in legend like that of many popular saints. He was the son of Shaykh Ibrahim, born at Sayram (Isfijab) in Turkistan in the second half of the fifth/eleventh century. He lost his father at seven, and the family settled at Yasi. There he is said to have begun his education, perhaps under Arslan Baba, and he later moved to Bukhara and became a disciple of Shaykh Yusuf Hamadhani, whom he succeeded in 555/1160. He returned to Yasi and remained there until his death in 562/1166. {cite:encyclopaedia-of-islam-2 vol. 1 p. 320}
+The Encyclopedia of Islam (second edition) describes him as a Turkish Sufi sheikh from Central Asia, surrounded by legends like other saints of the people. He is the son of Sheikh Ibrahim, born in Siram (Isvijab) in Turkestan in the second half of the fifth century AH. He lost his father when he was seven, and the family settled in Yesi. Accounts mention that he studied there, possibly under Arslan Baba. He then moved to Bukhara and became a disciple of Sheikh Yusuf al-Hamdani, succeeded in 555 AH / 1160 AD. He then returned to Yesi and stayed there until his death in 562 AH / 1166 AD. {cite:encyclopaedia-of-islam-2 vol. 1 p. 320}
 
-His tomb became a place of pilgrimage for kings and princes, and it was especially venerated by the Turks of Central Asia and the Volga region. Timur erected a sumptuous mausoleum at Yasi, later known as Turkistan. Among the Turkish nomads his doctrine was adapted to local trends and was strongly influenced by pre-Islamic Turkish creeds and rituals. His first khalifa was the son of Arslan Baba, Mansur, the great-grandfather of Zengi Ata; the second was Said Ata (d. 615/1218), and the third Hakim Ata (d. 582/1188). Yasawism spread to eastern Turkistan and Transoxania and penetrated into Anatolia through the migration of Yasawi shaykhs, among them Haji Bektash and Sari Saltuk. {cite:encyclopaedia-of-islam-2 vol. 1 p. 320}
+His tomb was a shrine for kings and princes, and was especially revered by the Turks of Central Asia and the Volga region. Timur built a magnificent cemetery in Yesi, which became known as Turkestan. His sect was adapted by the nomadic Turks and influenced by Turkish beliefs and rituals before Islam. His first successor was Ibn Arslan Baba Mansur, ancestor of Zengiata, then Said Ata (died 615 AH/1218 AD), and then Hakim Ata (died 582 AH/1188 AD). The Yasuya spread throughout East Turkestan and Transoxiana, reaching Anatolia through the migration of its sheikhs, including Haji Bektash and Sari Saltuq. {cite:encyclopaedia-of-islam-2 vol. 1 p. 320}
 
-Ahmad wrote vernacular Turkish verse in the old syllabic metre to spread his doctrine. The Diwan-i hikmet attributed to him can hardly be genuine: the original work is lost, and the oldest manuscripts belong to the seventeenth century. But the poems are thought to reproduce his spirit and style, since the verses of mystic leaders were imitated for centuries. They are didactic, express Islamic mysticism in popular language, and gave rise to a genre of mystic folk literature in Turkish. {cite:encyclopaedia-of-islam-2 vol. 1 p. 320}
+Ahmed composed simple Turkish poetry in the meter of 'qasat' to spread his teachings. As for the 'Diwan al-Hikma' attributed to him, it is unlikely to have been authored by him; the original is lost, and the oldest manuscripts date back to the seventeenth century. However, his poems revive the spirit of his style, as followers imitated the poetry of their teachers for centuries. It is educational, expresses Islamic Sufism in a popular language, and has established a type of Turkish popular Sufi literature. {cite:encyclopaedia-of-islam-2 vol. 1 p. 320}

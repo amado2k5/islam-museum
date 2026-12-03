@@ -2,53 +2,61 @@
 id: person/abu-lahab
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-lahab.md}
 ---
 
-## Summary
-Abu Lahab, Abd al-Uzza ibn Abd al-Muttalib, was an uncle of the Prophet who openly turned against him, together with his wife Umm Jamil. The tradition preserves their enmity so clearly that Surat al-Masad names their household.
+## Overview
+Abu Lahab — Abdul Uzza ibn Abd al-Muttalib — the Prophet's uncle, whom he and his wife Umm Jamil publicly turned away from. The narration preserves their enmity until Surah Al-Masad named their house.
 
 ## Life
-A son of [[person/abd-al-muttalib|Abd al-Muttalib]] and brother of [[person/abu-talib|Abu Talib]], Abu Lahab was so close to the Prophet that the account singles him out: the sira records him following Muhammad through the markets of Mecca and telling people not to believe him {cite:ibn-sad-tabaqat-bewley}. During the [[event/boycott-of-banu-hashim|boycott]] he sided against his own clan.
+Son [[person/abd-al-muttalib|Abdul Muttalib]] and brother [[person/abu-talib|Abu Talib]] Abu Lahab was close to the Prophet to the extent that he specified in the report: The biography records that he used to follow Muhammad in the markets of Mecca, telling people not to believe him {cite:ibn-sad-tabaqat-bewley}. And in [[event/boycott-of-banu-hashim|Boycott]] He sided with his own clan.
 
-Surat al-Masad, which commentators agree is about him and his wife, is the only surah in the Book aimed at a named opponent {cite:ibn-sad-tabaqat-bewley}. He died of illness shortly after Badr, and the narrative reads his death as the fulfilment of the surah {cite:ibn-sad-tabaqat-bewley}.
+And Surah Al-Masad — which commentators agree is in it and in its wife — is the only surah in the book intended for the 'Mu'arid' {cite:ibn-sad-tabaqat-bewley}. He died of illness shortly after Badr, and the narration is read in him, and the surah is verified. {cite:ibn-sad-tabaqat-bewley}.
 
-## Legacy
-His story is the museum's sharpest example of a household divided: a nephew proclaiming and an uncle disowning him, within the house of Banu Hashim itself.
+## Impact
+His story is the most accurate example in the exhibition of the division of a single house: a nephew preaching and an uncle disavowing it, within the same house of Banu Hashim.
 
 ## For young visitors
-The Prophet's own uncle stood against him, and the Qur'an has a whole surah about him. Families do not always agree.
+The Prophet's uncle himself stood against him — and there is an entire chapter about him in the Quran. Houses do not always agree.
 
-## In the birth chapter of The Sealed Nectar (p.55)
-The book notes that the first woman to nurse the Prophet after his mother was [[person/thuwayba|Thuwayba]], a freedwoman of Abu Lahab, who used the milk of her own son, named Masruh {cite:mubarakpuri-raheeq p.55} {cite:talqih-fuhum-ahl-al-athr p.4} {cite:mukhtasar-sirat-al-rasul-al-najdi p.13}. The book counts him the sixth of the ten sons of [[person/abd-al-muttalib|Abd al-Muttalib]] {cite:mubarakpuri-raheeq p.52}.
 
-## In open preaching (The Sealed Nectar, pp.79–86)
-Abu Lahab took the lead in confronting the call. He disrupted the first gathering of Banu Hashim, when the Prophet invited his closest kin ([[event/dawat-al-ashira|the call to the closest kin]]), and on al-Safa he said, "Ruin to you for the rest of the day." Surat al-Masad was then revealed ([[event/safa-proclamation|the proclamation on al-Safa]]) {cite:mubarakpuri-raheeq p.79} {cite:mubarakpuri-raheeq p.80}. During the pilgrimage seasons he followed the Prophet to people's encampments, to 'Ukaz, Majanna and Dhu al-Majaz, telling them not to obey him, for he was a renegade liar {cite:mubarakpuri-raheeq p.82}. He used to pelt the Prophet with stones until his heels bled {cite:mubarakpuri-raheeq p.86}. His wife [[person/umm-jamil|Umm Jamil]] was among the fiercest enemies of the Prophet {cite:mubarakpuri-raheeq p.86}.
+## On the Chapter on the Birth of Sealed Nectar (p.55)
+The book mentions that the first to breastfeed the Prophet after his mother [[person/thuwayba|Thuwaiba]] The freedwoman of Abu Lahab, with milk her son named Masrouh {cite:mubarakpuri-raheeq p.55} {cite:talqih-fuhum-ahl-al-athr p.4} {cite:mukhtasar-sirat-al-rasul-al-najdi p.13}. The book considers him the sixth son [[person/abd-al-muttalib|Abdul Muttalib]] The ten {cite:mubarakpuri-raheeq p.52}.
 
-## Missing Badr (The Sealed Nectar, p.206)
-Of the nobles of Quraysh, Abu Lahab alone did not go out to Badr. He sent a man who owed him money in his place ([[event/badr-expedition-setup|Preparations before Badr]]) {cite:mubarakpuri-raheeq p.206}.
 
-## His death after Badr (The Sealed Nectar, pp.225–226)
-When news of the defeat reached him, his wife, Umm al-Fadl, struck him with a pole and split his head. He died seven nights later and was left for three days with no one approaching his body. Then they pushed him into a pit with a stick and pelted him with stones ([[event/badr-aftermath|After Badr]]) {cite:mubarakpuri-raheeq p.226}.
+## On the Call Aloud (Al-Raheeq Al-Makhutum, pp. 79–86)
+Abu Lahab took on the role of leading the mission: he corrupted the first council of Banu Hashim when the Prophet invited his tribe ([[event/dawat-al-ashira|Calling to the Close Ones]]), and He said to Al-Safa: "Curse the rest of the day," so Surah Al-Masad was revealed ([[event/safa-proclamation|The cry of purity]]) {cite:mubarakpuri-raheeq p.79} {cite:mubarakpuri-raheeq p.80}. In the seasons, he used to follow the Prophet in people's homes, and Ukaz, Majnah, and Dhay al-Majaz would say: Do not obey him, for he is a liar and a liar. {cite:mubarakpuri-raheeq p.82}. And the prophet used to throw a stone until his heels bleed. {cite:mubarakpuri-raheeq p.86}. And his wife [[person/umm-jamil|Um Jamil]] One of the most hostile people to the prophet {cite:mubarakpuri-raheeq p.86}.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 06)
 
-The Sheikh mentions Abu Lahab as the man about whom revelation came, reports on the Prophet's tongue a complaint of being hurt through his family, and says that Abu Lahab was the Prophet's uncle and a disbeliever, yet the Prophet did not like to harm anyone (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:34:00}.
+## His Succession from Badr (Al-Raheeq Al-Makhtum, p. 206)
+No one among the nobles of Quraysh was left behind in going to Badr except Abu Lahab, who replaced him with a man who owed him a debt ([[event/badr-expedition-setup|Packing before the full moon]]) {cite:mubarakpuri-raheeq p.206}.
+
+
+## His Death After Badr (Al-Raheeq Al-Makhtum, pp. 225–226)
+When he heard the news of the defeat, his wife, Umm al-Fadl, struck him with a pole and struck him, and he died after seven nights. He stayed for three days, not even approaching his funeral, then they threw him into a pit with a stick and threw stones ([[event/badr-aftermath|After Badr]]) {cite:mubarakpuri-raheeq p.226}.
+
+## From the lesson of Sheikh Omar Abdul Kafi: Quranic Interpretation (Episode 06)
+
+Sheikh mentions Abu Lahab as the man about whom what was revealed, and he expresses his complaint about harm to his family, saying that Abu Lahab was the Prophet's uncle and a disbeliever, but the Prophet did not like to harm anyone (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:34:00}.
 
 ## From Sheikh Omar Abdelkafy's lecture series Al Dinu Al Qayem
 
-Sheikh Omar Abdelkafy recounts remarks by Abu Lahab about the Prophet, and notes that his people had known the Prophet for forty years before the mission (needs_source: the exchange is garbled in the automatic transcript, and Abu Lahab's words are not repeated here) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:12:30}.
+The Sheikh mentions that Abu Lahab spoke about the Prophet, and that Quraysh knew the Prophet forty years before the call ⁦(needs_source: الحوار مشوش في النسخة الآلية، ولا تُنقل ألفاظ أبي لهب هنا)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:12:30}.
 
-He recounts that Abu Lahab, the Prophet's uncle, confronted him sharply; the sheikh describes this as an attack made with heat, which is his own judgement, and the Prophet's reply is not clear in the automatic transcript (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:34:30}.
+He narrates that Abu Lahab, the Prophet's uncle, confronted him sharply in his response. The Sheikh describes this situation as sharp in attack, which is his ruling, and that the Prophet's response to him is not clear in the automatic copy (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:34:30}.
+
+## In the Encyclopedia of Islamic Content
+The card states that his name is Abdul Uzza ibn Abdul Muttalib, that he is one of the uncles of the Messenger of God, that Surah Al-Masad was revealed about him and his wife, and that they died in polytheism according to its expression. {cite:islamenc 108/10334}.
 
 ## For Sprouts
-Abu Lahab — Abd al-Uzza ibn Abd al-Muttalib — was the Prophet's uncle who publicly turned against him, he and his wife Umm Jamil. The sira records him following the Prophet through Mecca's markets telling people not to believe him, and Surat al-Masad names his household. He died shortly after Badr.
+Abu Lahab — Abdul Uzza ibn Abdul Muttalib — the Prophet's uncle, whom he and his wife Umm Jil turned away from. The biography records that he followed the Prophet in the markets of Mecca, telling people not to believe him, and in Surah Al-Masad he and his household are mentioned. He died shortly after Badr.
 
 ## For Explorers
-Abu Lahab — Abd al-Uzza ibn Abd al-Muttalib — son of Abd al-Muttalib and brother of Abu Talib, the Prophet's uncle who publicly turned against him, he and his wife Umm Jamil; the tradition preserves their hostility until Surat al-Masad named their house — the only sura in the Book aimed at an opponent. The sira records him following Muhammad through Mecca's markets telling people not to believe him, and in the boycott of Banu Hashim he sided against his own clan. He died of illness shortly after Badr, and the tradition reads the sura's fulfillment in him. His story is the starkest example of one house divided: a nephew proclaiming and an uncle renouncing, inside Banu Hashim itself.
+Abu Lahab — Abdul Uzza ibn Abdul Muttalib — son of Abdul Muttalib and brother of Abu Talib, the Prophet's uncle who publicly turned away from him along with his wife Umm Jill. The narration preserves their enmity until Surah Al-Musad named their house — the only surah in the book intended as 'Mu'arid'. The biography records that he followed Muhammad in the markets of Mecca, telling people not to believe him, and in the district, he sided with his own tribe. He died of illness shortly after Badr, and the narration is read in him to verify the surah. His story is the most accurate example of the division of a single house: a nephew preaching and an uncle disavowing the same house of Banu Hashim.
 
 ## For Scholars
-Abu Lahab — Abd al-Uzza ibn Abd al-Muttalib — son of Abd al-Muttalib and brother of Abu Talib, the Prophet's uncle who publicly turned against him, he and his wife Umm Jamil; the tradition preserves their hostility until Surat al-Masad named their house — the only sura in the Book aimed at an opponent on the commentators' consensus. The sira records him among those nearest the Prophet yet singled out in the story: he followed Muhammad through Mecca's markets telling people not to believe him, and in the boycott of Banu Hashim he sided against his own clan. He died of illness shortly after Badr, and the tradition reads the sura's fulfillment in him. His story is the starkest example of one house divided: a nephew proclaiming and an uncle renouncing, inside Banu Hashim itself.
+Abu Lahab — Abdul Uzza ibn Abd al-Muttalib — son of Abdul Muttalib and brother of Abu Talib, the Prophet's uncle whom he and his wife Umm Jil publicly distanced. The narration preserves their enmity until Surah Al-Masad named their house — the only surah in the book intended as opposed by commentators. The biography records that he was close to the Prophet until he specified in the report: He followed Muhammad in the markets of Mecca, telling people not to believe him, and in the district of Banu Hashim, he sided with his own tribe. He died of illness shortly after Badr, and the narration is read in him to verify the surah. His story is the most accurate example in the story of the division of a single house: a nephew preaching and an uncle disavowing it, within the same house of Banu Hashim.
 
 ## From Omar Abdelkafy's programme Wa Nafsin wa ma Sawwaha
-The Sheikh holds that the Qur'an pronounced an evil end on Abu Lahab because he persisted in unbelief, that he could have overturned it by embracing Islam, and that no one forced him to disbelieve; he counts this among the Qur'an's miracles. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep27 00:02:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep27 00:02:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep27 00:03:00}
+The Sheikh believes that the Qur'an ruled Abu Lahab to have a bad end because he insisted on his disbelief, and that he could have nullified this by entering Islam, and no one forced him to disbelieve, which is considered a miraculous aspect of the Qur'an. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep27 00:02:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep27 00:02:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep27 00:03:00}

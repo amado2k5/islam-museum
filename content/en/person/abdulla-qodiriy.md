@@ -2,24 +2,25 @@
 id: person/abdulla-qodiriy
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdulla-qodiriy.md}
 ---
 
-# Abdulla Qodiriy
+# Abdullah Qadri
 
-Abdulla Qodiriy (10 April 1894 – 4 October 1938) was an Uzbek playwright, poet, writer and literary translator from Tashkent, one of the most influential Uzbek writers of the twentieth century, who introduced realism into Uzbek literature through his historical novels {cite:wikipedia-qodiriy-en}.
+Abdullah Qadri (April 10, 1894 – October 4, 1938) was an Uzbek playwright, poet, literary writer, and translator from Tashkent. He was one of the most influential Uzbek writers of the twentieth century, introducing realism into Uzbek literature through his historical novels {cite:wikipedia-qodiriy-en}.
 
-## Life
+## His Life
 
-Qodiriy was born in Tashkent on 10 April 1894, the son of Qodirbobo, who was 74 at his birth; after menial jobs a merchant hired him as a book copier, and he turned to writing in the mid-1910s {cite:wikipedia-qodiriy-en}. The Russian article records that he studied first at a Muslim school in 1904–1906 and then at a Russian-native school {cite:wikipedia-qodiriy-ru}. He wrote under several pen names, the most renowned being Julqunboy, and his early works were influenced by the Jadid movement {cite:wikipedia-qodiriy-en}. He was briefly arrested in 1926 over his article "Yigʻindi gaplar", later protected by the Uzbek party leader Akmal Ikramov, and exposed again by Ikramov's arrest in 1937 {cite:wikipedia-qodiriy-en}.
+Qadiri was born in Tashkent on April 10, 1894, the son of Qadir Baba, who was seventy-four at the time of his birth; after a modest job, he hired a book copying merchant, so he turned to writing in the mid-2000s {cite:wikipedia-qodiriy-en}. The Russian article mentions that he first studied at a Muslim school in 1904–1906, then at a local Russian-local school {cite:wikipedia-qodiriy-ru}. He wrote under several pseudonyms, the most famous being 'Gulqunboy,' and his early works were influenced by the New Movement {cite:wikipedia-qodiriy-en}. He was briefly arrested in 1926 because of his article "Yegende Gabblar," then protected by the Uzbek party leader Akmal Ikramov, and was exposed again with Ikramov's arrest in 1937 {cite:wikipedia-qodiriy-en}.
 
-## Work and death
+## His Works and Death
 
-His historical novels Oʻtgan kunlar (Bygone Days, 1922) — the first full-length novel by an Uzbek author — and Mehrobdan chayon (Scorpion in the Pulpit, 1929) made his reputation, alongside satirical stories and plays {cite:wikipedia-qodiriy-en}. Arrested again on 31 December 1937 as an enemy of the people, he was executed at Tashkent on 4 October 1938; the Uzbek article states that he was executed together with like-minded colleagues including Choʻlpon and Abdurauf Fitrat {cite:wikipedia-qodiriy-en} {cite:wikipedia-qodiriy-uz}.
+His two historical novels, "The Past Days" (1922) — the first complete novel by an Uzbek writer — and "Scorpion from the Pulpit" (1929) earned him fame, alongside satirical stories and plays {cite:wikipedia-qodiriy-en}. He was arrested again on December 31, 1937, as an enemy of the people, and was executed in Tashkent on October 4, 1938; the Uzbek article mentions that he was executed along with his like-minded colleagues, including Gulbin and Abdul Rauf Fitrat {cite:wikipedia-qodiriy-en} {cite:wikipedia-qodiriy-uz}.
 
 ## Faith
 
-No source read names a school or order for Qodiriy: the Uzbek infobox records Islam in general, the English and Russian infoboxes carry no religion field, and Wikidata records no religion value {cite:wikipedia-qodiriy-uz} {cite:wikidata-qodiriy}. His Muslim-school attendance is formation and the Jadid influence on his early work a movement descriptor. His faith segment is therefore recorded as unknown under the two-source rule.
+No readable source mentions a school or method of Qadri: the Uzbek infobox records Islam in general, the English and Russian boxes have no religion section, and Wikidata has no religion value {cite:wikipedia-qodiriy-uz} {cite:wikidata-qodiriy}. He learned it at the Muslim Takween school, and his early works were influenced by the new description of movement. Therefore, his creed was recorded as unknown according to the principle of the source sources.
 
 ## Sources
 

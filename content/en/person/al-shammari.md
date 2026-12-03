@@ -2,9 +2,10 @@
 id: person/al-shammari
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-shammari.md}
 ---
-## Overview
-Ibrahim ibn Abd Allah ibn Ibrahim ibn Sayf ibn Abd Allah al-Mashriqi al-Madani al-Shammari, known as al-Faridi, was a scholar of the law of inheritance, a Hanbali of the town of al-Majma'a in the Sudayr district of Najd, of the Shammar tribe. He was born and died at Medina in 1189 AH (1775 CE) and left descendants there; its people called him al-Mashriqi and later al-Faridi. {cite:al-aalam v.1 p.49}
+## Ringkasan
+Ibrahim ibn Abdullah ibn Ibrahim ibn Saif ibn Abdullah al-Mashraqi al-Madani al-Shammari, dikenal sebagai al-Fardi: seorang sarjana hukum warisan, seorang Hanbali dari kota Al-Majma'ah di distrik Sudair, Najd, yang berasal dari suku Shammar. Ia lahir dan meninggal di Madinah pada tahun 1189 H (1775 M), dan meninggalkan keturunan di sana. Ia dikenal di kalangan masyarakat sebagai al-Mashraqi dan kemudian dikenal sebagai al-Fardi. {cite:al-aalam v.1 p.49}
 
-He wrote al-'Adhab al-Fa'id, a two-part commentary on the Alfiyya of inheritance, which is Salih ibn Hasan al-Bahuti's versification 'Umdat Kull Farid. {cite:al-aalam v.1 p.49}
+Ia menulis "Al-Azab Al-Fa'id" sebagai komentar atas Alfiyyah al-Fara'id dalam dua jilid, dan Alfiyya ditulis oleh Saleh ibn Hasan al-Bahuti, yang menyebutnya "Prinsip Setiap Farad." {cite:al-aalam v.1 p.49}

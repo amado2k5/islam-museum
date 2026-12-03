@@ -2,62 +2,63 @@
 id: person/ali-al-mirghani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-al-mirghani.md}
 ---
-## Overview
-Sayyid Ali al-Mirghani (1873–1968) was a Sudanese religious and political leader, head of the Maraghna family, which led the Khatmiyya Sufi order in Egypt, Sudan and Eritrea; on his brother Ahmed's death in 1928 he became the family's religious and political leader, and remained so until his own death forty years later. {cite:wikipedia-ali-al-mirghani-ar} {cite:wikipedia-ali-al-mirghani-en}
+## Ringkasan
+Sayyid Ali Al-Mirghani (1873-1968) adalah seorang pemimpin agama dan politik Sudan, kepala keluarga Maraghna, yang dikenal karena memimpin tarekat Sufi Khatmiyya di Mesir, Sudan, dan Eritrea. Setelah kematian saudaranya Ahmed pada tahun 1928, ia menjadi pemimpin agama dan politik keluarga dan ordo tersebut hingga kematiannya. {cite:wikipedia-ali-al-mirghani-ar} {cite:wikipedia-ali-al-mirghani-en}
 
-His leadership rested first on a long alliance with the Anglo-Egyptian government against the Mahdist state, then on his headship of the "Unity of the Nile Valley" camp that favoured union with Egypt against the Ansar camp of Abd al-Rahman al-Mahdi; when he broke with Ismail al-Azhari he founded the People's Democratic Party in 1956 and brought al-Azhari's government down. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ca}
+Kepemimpinannya didasarkan pada aliansi panjang dengan pemerintah Anglo-Mesir melawan negara Mahdis, pertama melawan negara Mahdis, kemudian memimpin kubu 'Persatuan Lembah Nil', yang mendukung persatuan dengan Mesir melawan kubu Ansar yang dipimpin oleh Abd al-Rahman al-Mahdi. Ketika ia tidak setuju dengan Ismail al-Azhari, ia mendirikan Partai Demokrat Populer pada tahun 1956 dan menggulingkan pemerintahannya. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ca}
 
-## Early life and education
-Ali al-Mirghani was born in 1873, according to the English article and Wikidata — the Arabic article doubts the year itself, mentioning 1870 and 1880 and preferring about 1879, because an intelligence report estimated his age at eleven in 1890 — into the Maraghna family founded by his ancestor Muhammad Uthman al-Mirghani al-Khatim, founder of the Khatmiyya, whose family had settled at Kassala and Suakin; his mother, of the Anqariab tribe of Berber, died when he was seven. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar} {cite:wikidata-ali-al-mirghani}
+## Kehidupan Awal dan Pendidikan
+Ali al-Mirghani lahir pada tahun 1873 menurut artikel berbahasa Inggris dan Wikidata — dan artikel Arab meragukan tahun yang sama, menyebutkan tahun 1870 dan 1880 serta menyelidiki sekitar tahun 1879 karena laporan intelijen memperkirakan usianya sebelas tahun pada tahun 1890 — ia berasal dari keluarga Maraghna yang didirikan oleh kakek buyutnya Muhammad Othman al-Mirghani al-Khattam, pendiri ordo Khatmiyya, yang menetap di Kassala dan Suakin; ibunya berasal dari suku Berber Anqryab dan meninggal pada usia tujuh tahun. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar} {cite:wikidata-ali-al-mirghani}
 
-In 1881 he moved with his father Muhammad Uthman to Kassala, where he attended primary school until the battle of Kassala between the Mahdist Ansar and Italian troops; he then left for Massawa and Suakin with his father, and at Suakin studied fiqh under his uncle, Muhammad Uthman Taj al-Sir al-Mirghani. {cite:wikipedia-ali-al-mirghani-en}
+Pada tahun 1881, ia pindah bersama ayahnya Muhammad Othman ke Kassala, di mana ia tinggal dan belajar sekolah dasar hingga Pertempuran Kassala antara pendukung Mahdis dan pasukan Italia. Ia kemudian pergi ke Maswawa, kemudian ke Suakin bersama ayahnya, di mana ia belajar hukum di bawah pamannya Muhammad Othman Taj Al-Sir Al-Mirghani. {cite:wikipedia-ali-al-mirghani-en}
 
-Meanwhile his father travelled to Egypt seeking support against the Mahdist state, but died there on 15 January 1886, and his grave in Cairo became a Sufi shrine. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+Sementara itu, ayahnya pergi ke Mesir mencari dukungan melawan Mahdia, di mana ia meninggal pada 15 Januari 1886, dan makamnya di Kairo menjadi makam Sufi. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
-## Egyptian and British care
-The family enjoyed the attention of the intelligence services and the Anglo-Egyptian government: Holder Smith, Director of the Red Sea Directorate, wrote to the Sirdar that "the Khatmiyya order still has a strong presence in Sudan, and this boy is expected to be of use to the government". {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+## Sponsor Mesir dan Inggris
+Keluarga tersebut menarik perhatian intelijen dan pemerintah Anglo-Mesir; direktur Direktorat Laut Merah, Holder Smith, menulis kepada Sardar: "Metode Khutami masih memiliki kehadiran kuat di Sudan, dan diharapkan anak ini akan bermanfaat bagi pemerintah." {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
-The government arranged financial allocations for the family, to spend on followers, successors and family members; the head of the family, Muhammad Uthman Taj al-Sir, received the largest share, which passed after him to Ali al-Mirghani. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+Pemerintah mengatur alokasi dana untuk keluarga yang akan digunakan untuk pengikut, khalifah, dan anggota keluarga. Bagian terbesar diberikan kepada kepala keluarga, Muhammad Othman Taj al-Sir, yang kemudian diwariskan kepada Ali al-Mirghani. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
-His uncle was encouraged to send him to Cairo, where he stayed five years, visiting al-Azhar and widening his reading and learning, though he took no official degree from it. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+Ia mendorong pamannya untuk mengirimnya ke Kairo, di mana ia tinggal selama lima tahun, selama itu ia belajar di Al-Azhar dan memperluas pengetahuan serta pembacaannya, namun ia tidak menerima gelar resmi darinya. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
-The historian Abu Salim, as the Arabic article reports, holds that the rumours of al-Mirghani having been an intelligence officer, and of his return with the conquering army, are mere rumours. {cite:wikipedia-ali-al-mirghani-ar}
+Sejarawan Abu Salim — seperti yang dilaporkan artikel Arab — berpendapat bahwa rumor tentang al-Mirghani sebagai perwira intelijen dan kembalinya ke Tentara Penaklukan hanyalah rumor belaka. {cite:wikipedia-ali-al-mirghani-ar}
 
-## Leadership and the rivalry with the Ansar
-As Mahdism declined in eastern Sudan after the fall of Tokar in 1891 and then of Kassala, Ali returned to Suakin, moved to Kassala, and then to Khartoum in 1901 — three years after the Anglo-Egyptian occupation — making his headquarters at Khartoum Bahri. {cite:wikipedia-ali-al-mirghani-en}
+## Kepemimpinan dan Konflik dengan Ansar
+Mahdisme mulai menurun di Sudan timur setelah jatuhnya Tokar pada tahun 1891, kemudian di Kassala. Ali al-Mirghani kembali ke Suakin, kemudian pindah ke Kassala, dan kemudian ke Khartoum pada tahun 1901, setelah tiga tahun pendudukan Anglo-Mesir, dan ia menjadikan Khartoum Bahri. {cite:wikipedia-ali-al-mirghani-en}
 
-He and the rest of the Maraghna cooperated with the British and were rewarded with the facilitation of his requests, continued subsidies, a prominent social and political position, and the recovery and expansion of their lands and of the Khatmiyya's reach; the family divided Sudan's regions among themselves, and the regions under Ali's leadership were Berber, Dongola, Wadi Halfa, Khartoum and Kordofan, while the government also granted lands, including the family's lands on the Gash at Kassala. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+Ia dan Maraghna lainnya bekerja sama dengan Inggris, yang mendapat penghargaan dengan memfasilitasi permintaannya, melanjutkan bantuan, dan memperoleh status sosial serta politik yang menonjol. Keluarga tersebut memulihkan dan memperluas wilayahnya, menyebarkan metodenya. Wilayah Sudan dibagi di antara anggota keluarga, dengan wilayah komando mereka adalah: Berber, Dongola, Wadi Halfa, Khartoum, dan Kordofan. Pemerintah memberinya tanah, termasuk tanah Al-Qash di Kassala. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
-He was decorated: Companion of the Order of St Michael and St George in 1900, Knight Commander of the same order in 1916, and Knight Commander of the Royal Victorian Order in 1919. {cite:wikipedia-ali-al-mirghani-en}
+Ia dianugerahi medali-medali berikut: Companion of the Order of St. Michael and St. George pada tahun 1900, Commander of a Knight dari ordo yang sama pada tahun 1916, dan Commander of a Knight of the Royal Victorian Order pada tahun 1919. {cite:wikipedia-ali-al-mirghani-en}
 
-On his brother Sayyid Ahmed al-Mirghani's death in 1928 — the government having backed Ali in their succession dispute — he became the religious and political leader of the family, in rivalry with the Ansar sect led by Sayyid Abd al-Rahman al-Mahdi; the hostility between Mahdists and Khatmiyya remained fierce. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+Setelah kematian saudaranya Sayyid Ahmad al-Mirghani pada tahun 1928 — dan pemerintah mendukung Ali dalam perselisihan kepemimpinannya — ia menjadi pemimpin agama dan politik keluarga, bersaing dengan sekte Ansar yang dipimpin oleh Sayyid Abd al-Rahman al-Mahdi, dan permusuhan antara Mahdis dan Khatmiyyya tetap tajam. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
-Al-Mirghani stood by the government on all occasions: he supported it in the First World War and fought the Turkish propaganda that traded on Turkey's standing as an Islamic caliphate; he helped marginalise Ali Dinar, Sultan of Darfur, signing a letter drafted by the intelligence services in his name calling on Dinar to withdraw his forces, which enabled the British invasion of Darfur in 1916; he contacted Hussein bin Ali, King of Hejaz, and reconciled him with Muhammad ibn Ali al-Idrisi, and took part in coordinating the Arab Revolt with Reginald Wingate. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+Al-Mirghani merespons dengan selalu mendukung pemerintah: mendukung dalam Perang Dunia I, melawan propaganda Turki berdasarkan status Turki sebagai kekhalifahan Islam, membantu membatasi Ali Dinar, Sultan Darfur, dan menandatangani surat yang disusun oleh intelijen atas namanya yang menyerukan penarikan pasukannya dari perbatasan, membuka jalan bagi invasi Darfur pada tahun 1916. Ia menghubungi Sharif Hussein bin Ali, Raja Hejaz, mendamaikannya dengan Muhammad bin Ali Al-Idrisi, dan berpartisipasi dalam koordinasi Pemberontakan Arab bersama Reginald Wingate. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
-He opposed the 1919 revolution in Egypt in a memorandum issued with several Sudanese political leaders, and condemned the Sudanese White Flag revolution of 1924. {cite:wikipedia-ali-al-mirghani-en}
+Ia menentang revolusi 1919 di Mesir dan berpihak pada Inggris melalui memorandum yang ditandatangani dengan para pemimpin politik Sudan, mengutuk pemberontakan Brigade Putih di Sudan pada tahun 1924. {cite:wikipedia-ali-al-mirghani-en}
 
-## From Nile Valley unity to independence
-After the Graduates' Club was created in 1918 he drew close to its members and promoted the idea of "Unity of the Nile Valley" — union with Egypt under the Egyptian crown, emphasising the two nations' cultural and geographical ties and fearing rule by the Ansar; this led to the Ashiqqa (Brothers) party in 1943, which became the National Unionist Party in 1952, while Abd al-Rahman al-Mahdi promoted "Sudan for the Sudanese" and founded the Umma Party in 1945. {cite:wikipedia-ali-al-mirghani-en}
+## Dari persatuan lembah menuju kemerdekaan
+Setelah berdirinya Klub Lulusan pada tahun 1918, ia semakin dekat dengan anggotanya dan mempromosikan gagasan 'Persatuan Lembah Nil,' menyerukan persatuan dengan Mesir di bawah mahkota Mesir, juga didorong oleh ketakutannya terhadap pemerintahan Ansar. Sebagai hasilnya, Partai Saudara dibentuk pada tahun 1943, kemudian Partai Unionis Nasional pada tahun 1952, sementara Abdul Rahman al-Mahdi mempromosikan slogan 'Sudan untuk orang Sudan' dan mendirikan Partai Umma pada tahun 1945. {cite:wikipedia-ali-al-mirghani-en}
 
-The pro-Egyptian NUP boycotted the 1948 Legislative Assembly elections, then won the 1953 parliamentary elections, but its leader Ismail al-Azhari shifted to support Sudanese independence, which was declared on 1 January 1956. {cite:wikipedia-ali-al-mirghani-en}
+Partai Unionis Nasional pro-Mesir memboikot pemilihan dewan legislatif tahun 1948, kemudian memenangkan pemilihan parlemen tahun 1953, namun pemimpinnya Ismail al-Azhari beralih mendukung kemerdekaan, yang diumumkan pada 1 Januari 1956. {cite:wikipedia-ali-al-mirghani-en}
 
-## The People's Democratic Party and his last years
-Internal divisions between the al-Azhari faction and the Khatmiyya — primarily around al-Azhari's secular policies — produced a split in June 1956, the Khatmiyya founding the People's Democratic Party under Ali al-Mirghani's leadership; the PDP and Umma together removed al-Azhari, whose successor Abdallah Khalil handed power to General Ibrahim Abboud on 17 November 1958, and Abboud outlawed all parties. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ca}
+## Partai Demokrat Rakyat dan Tahun-Tahun Akhirnya
+Perselisihan antara faksi Azhari dan tarekat Khatmiyya, terutama mengenai kebijakan sekuler Azhari, menyebabkan perpecahan pada Juni 1956 di mana Khatmiyya mendirikan Partai Demokratik Populer yang dipimpin oleh Ali al-Mirghani. Partai ini bersekutu dengan Partai Umma dan menggulingkan Partai Azhari, yang digantikan oleh Abdullah Khalil, yang mengatur kudeta terhadap dirinya sendiri pada 17 November 1958, dan menyerahkan kekuasaan kepada Jenderal Ibrahim Abboud, yang melarang semua partai. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ca}
 
-In 1967 the PDP was reunified with the National Unionist Party as the Democratic Unionist Party, in a decision taken at al-Mirghani's own house, according to the Catalan article. {cite:wikipedia-ali-al-mirghani-ca}
+Pada tahun 1967, Partai Demokratik Rakyat bersatu kembali dengan Partai Unionis Nasional menjadi Partai Unionis Demokratik, dan keputusan diambil di Rumah Merghani yang sama, menurut artikel Catalan. {cite:wikipedia-ali-al-mirghani-ca}
 
-## Religion and affiliation
-The museum records the value sufi for him, on the documented basis of his headship of the Khatmiyya order itself: the English article's lead names him "the late leader of the Khatmiyya, a sufi order"; the Arabic article's lead names his family's leadership of "the Sufi Khatmiyya tariqa" and makes him its head; the Catalan article calls him head of the Khatmiyya tariqa of Sudan. These are independent attestations of the affiliation itself — his headship of the order — and not an inference from his descent from its founder, which is family background and is not the basis. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar} {cite:wikipedia-ali-al-mirghani-ca}
+## Agama dan Rasa Memiliki
+Museum tersebut mencatat nilai 'Sufi'-nya secara terdokumentasi dengan baik, yaitu kepemimpinannya atas tarekat Khatmiyya itu sendiri: artikel berbahasa Inggris menggambarkannya di puncak sebagai 'pemimpin almarhum Khatmiyya, tarekat Sufi yang dikenal di Mesir, Sudan, dan Eritrea.' Artikel berbahasa Arab menggambarkan keluarganya dikenal sebagai 'memimpin tarekat Sufi Khatmiyya' dan menjadikannya pemimpinnya, dan artikel Catalan menyebutnya sebagai kepala tarekat Khatmiyya di Sudan; ini adalah kesaksian independen tentang kepemilikannya sendiri—kepemimpinannya atas ordo tersebut—dan bukan berdasarkan garis keturunannya dari pendirinya, karena garis keturunan adalah latar belakang keluarga yang tidak bisa dibangun sendiri. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar} {cite:wikipedia-ali-al-mirghani-ca}
 
-No source names a madhhab for him, so no sunni value is recorded; Wikidata carries no religion statement for him at all. {cite:wikidata-ali-al-mirghani}
+Tidak ada sumber yang menyebutkan aliran yurisprudensialnya, sehingga tidak ada nilai Sunni yang tercatat untuknya; dan Wikidata bahkan tidak memuat pernyataan agama untuknya. {cite:wikidata-ali-al-mirghani}
 
-The long Husayni genealogy the Arabic article sets out for the family, ascribed to al-Zabidi and al-Jabarti, together with the doubts raised against it, is a lineage claim reported by the sources; it is not an attestation of a school and nothing in his record rests on it. {cite:wikipedia-ali-al-mirghani-ar}
+Adapun garis keturunan panjang keluarga Husayni yang disebutkan dalam artikel Arab dengan rantai ke al-Zubaidi dan al-Jabarti, serta keraguan yang muncul tentangnya, itu adalah klaim garis keturunan yang diceritakan oleh sumber, bukan bukti aliran pemikiran, dan tidak ada bukti yang terbukti menentangnya dalam catatannya. {cite:wikipedia-ali-al-mirghani-ar}
 
-## Death
-Al-Mirghani was afflicted with kidney disease and died after surgery on 21 February 1968 at Hillat Khojali, Khartoum Bahri, where he had lived, and was buried in his mosque at Khartoum Bahri; he was succeeded by his son Mohamed Osman al-Mirghani as leader of the Khatmiyya and of the People's Democratic Party. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+## Kematiannya
+Al-Mirghani menderita penyakit ginjal dan meninggal setelah operasi pada 21 Februari 1968 di Hilla Khojali di Khartoum Bahri, tempat ia tinggal. Ia dimakamkan di masjidnya di Khartoum Bahri, dan digantikan oleh putranya Muhammad Othman Al-Mirghani sebagai pemimpin Khatmiya dan Partai Demokratik Rakyat. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
-## References
-- English Wikipedia article on Ali al-Mirghani (revision 1360431323); Arabic Wikipedia article «علي الميرغني» (revision 76674234); Catalan Wikipedia article (revision 38700046); Wikidata item Q11279401.
-- Recorded conflicts: birth year (1873 in the English article and Wikidata; the Arabic article prefers about 1879 on an intelligence report's age estimate); birthplace (Massawa in Wikidata and "Masawa" in the English article; Masawi island in the Arabic); the year Kassala fell to the government (1894 in the English article; 1896 in the Arabic).
+## Referensi
+- Artikel Wikipedia bahasa Inggris tentang Ali Al-Mirghani (ulasan 1360431323); artikel Wikipedia Arab "Ali Al-Mirghani" (ulasan 76674234); artikel Wikipedia Catalan (ulasan 38700046); elemen Wikidata Q11279401.
+- Sengketa yang tercatat: tahun lahir (1873 dalam bahasa Inggris dan Wikidata; artikel Arab menyebutkan sekitar 1879 berdasarkan laporan intelijen); tempat lahir (Maswaa dalam Wikidata dan 'Masawa' dalam bahasa Inggris, Jazira Masawi dalam bahasa Arab); tahun jatuh Kassala ke pemerintahan (1894 dalam bahasa Inggris, 1896 dalam bahasa Arab).

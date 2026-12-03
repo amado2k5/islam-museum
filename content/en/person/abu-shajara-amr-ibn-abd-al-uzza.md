@@ -2,16 +2,17 @@
 id: person/abu-shajara-amr-ibn-abd-al-uzza
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-shajara-amr-ibn-abd-al-uzza.md}
 ---
 ## Overview
-Abu Shajara Amr ibn Abd al-Uzza al-Sulami, a poet and horseman of the Banu Sulaym, and the son of [[person/al-khansa|al-Khansa]]. {cite:futuh-buldan-maarif-1407 p.136}
+Abu Shajara Amr ibn Abd al-Azza al-Sulami, a poet and knight from Banu Sulaym, and the son of [[person/al-khansa|Al-Khansa]]. {cite:futuh-buldan-maarif-1407 p.136}
 
-## In the Ridda wars
-Al-Baladhuri says he commanded a force of the Banu Sulaym at Jaw Qaraqir, or it is said at al-Nuqra, and fought [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] in the [[event/ridda-wars|Ridda]]. One Muslim was killed, and then their force scattered. {cite:futuh-buldan-maarif-1407 p.136}
+## In the wars of contentment
+Al-Baldhuri says he led a force from Banu Sulaym in Jaw Qarqar, or as it is said in Al-Naqra, and fought [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] in [[event/ridda-wars|Reza]]. One Muslim was killed, then their forces dispersed. {cite:futuh-buldan-maarif-1407 p.136}
 
 ## After his conversion
-He then embraced Islam and came to [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] while he was giving to the poor, and asked him for a gift. Umar said to him: "Did you not say: 'I was struck by the wind from Khalid's host, and I hope to live after it'?" and struck him with the whip. He answered: "Islam has erased that, Commander of the Faithful." {cite:futuh-buldan-maarif-1407 p.136}
+Then he converted to Islam and came to [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]] While he was giving to the poor, he asked him for a gift. Umar said to him: "Did you not say: 'The wind from Khalid's army struck me and I wish to live after it'?" He struck him with a whip. He replied: "Islam has erased that, O leader of the believers." {cite:futuh-buldan-maarif-1407 p.136}
 
-## Notes for researchers
-- The data do not record his year of death; a second source is needed.
+## Notes for Researchers
+- The data does not record the year of his death; a second source is needed.

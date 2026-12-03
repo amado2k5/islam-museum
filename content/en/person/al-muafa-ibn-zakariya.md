@@ -2,10 +2,11 @@
 id: person/al-muafa-ibn-zakariya
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-muafa-ibn-zakariya.md}
 ---
 ## Overview
-The qadi Abu'l-Faraj al-Mu'afa b. Zakariya al-Nahrawani; jurist, littérateur, poet, versed in every art — he held Baghdad's judgeship, transmitting from Abu'l-Qasim al-Baghawi, Abu Bakr Ibn Dawud, Yahya b. Sa'id and others; the qadi Abu'l-Tayyib al-Tabari the Shafi'i transmitted from him. {cite:wafayat-ayan}
+Hakim Abu al-Faraj al-Mu'fi ibn Zakariya al-Nahrawani; ahli hukum, tokoh sastra, penyair, ahli dalam segala seni — ia menjabat sebagai hakim di Baghdad, mengutip Abu al-Qasim al-Baghawi Abu Bakr ibn Dawud Yahya ibn Sa'id dan lainnya; Hakim Abu al-Tayyib al-Tabari, dari siapa al-Shafi'i dikutip. {cite:wafayat-ayan}
 
-## His standing
-It was said: when qadi Abu'l-Faraj attends, all the sciences attend; and said: if a man bequeathed a third of his wealth to the most learned of people, it must go to Abu'l-Faraj al-Mu'afa — trustworthy and reliable in transmission; his are the Kitab al-jalis al-anis and other works; Shaykh Abu Ishaq al-Shirazi mentions him in the Tabaqat al-fuqaha and praises him. {cite:wafayat-ayan}
+## Statusnya
+Ia berkata: Ketika hakim Abu al-Faraj muncul, semua ilmu pengetahuan hadir; dan ia berkata: Jika seseorang mewariskan sepertiga hartanya kepada yang paling berpengetahuan, maka kamu harus pergi kepada Abu al-Faraj al-Mu'affa — yang dapat dipercaya dan dapat dipercaya dalam transmisi; buku 'Sahabat Sang Sahabat' dan karya-karya lainnya; dan Sheikh Abu Ishaq al-Shirazi menyebutkannya dalam kalangan ahli hukum dan memujinya. {cite:wafayat-ayan}

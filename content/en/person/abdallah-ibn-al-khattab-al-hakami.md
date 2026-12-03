@@ -2,10 +2,11 @@
 id: person/abdallah-ibn-al-khattab-al-hakami
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdallah-ibn-al-khattab-al-hakami.md}
 ---
 ## Overview
-Of the Hakam, he came to al-Hadi in 294 AH with a band of horsemen and men, fleeing for fear of his cousin al-Futayf ibn Muhammad al-Ashajj, and went with him to Najran.
+From the ruling line, he came to al-Hadi in 294 AH with a group of knights and men, who fled out of fear of his cousin al-Futaif ibn Muhammad al-Ahjj, and went with him to Najran.
 
 ## Detail
-The book says that Abdallah ibn al-Khattab al-Hakami came to al-Hadi with horsemen and men, fleeing for fear of his cousin al-Futayf ibn Muhammad al-Ashajj, and went out with al-Hadi to Najran on the march of Rajab 294 AH. The book calls the cousin corrupt and a tyrant; that is the narrator's description. Nothing more is said of Abdallah in these pages.
+The book says that Abdullah ibn al-Khattab al-Hakkami came to al-Hadi with horsemen and men, fleeing out of fear of his cousin al-Futaif ibn Muhammad al-Asaj, and went with al-Hadi to Najran in the Rajab march of 294 AH. The book describes the cousin as corrupt and tyrannical; this is the narrator's description. Nothing else about Abdullah is mentioned in these pages.

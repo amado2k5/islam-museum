@@ -2,10 +2,11 @@
 id: person/al-fasihi-al-istrabadhi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-fasihi-al-istrabadhi.md}
 ---
 ## Overview
-Abu'l-Hasan 'Ali b. Abi Zayd b. Muhammad b. 'Ali the grammarian, known as al-Fasihi of Istrabadh; he took grammar from 'Abd al-Qahir, author of the Jumal of Istrabadh, and dove deep until he became the most knowledgeable of his age; he came to Baghdad, settled, and taught grammar at the Nizamiyya madrasa for a time — multitudes profited from him, among them the king of grammarians al-Hasan b. Safi — and Abu Tahir al-Silafi transmitted from him. {cite:shadharat-dhahab p. 70}
+Abu al-Hasan Ali ibn Abi Zayd ibn Muhammad ibn Ali, known as al-Fasihi in Astarabad, learned grammar from Abd al-Qahir, the author of the beauty of Astrabad, and delved deeply until he became the most knowledgeable of his time; he came to Baghdad, settled, and studied grammar at a Nizamiyya school for a period—many benefited from him, including the master of al-Qawa'id, al-Hasan ibn Safi—and Abu Tahir al-Salafi narrated from him. {cite:shadharat-dhahab p. 70}
 
-## His death
-He died Wednesday 13 Dhu'l-Hijja 616 at Baghdad; Ibn Khallikan said it was not known whether his nisba al-Fasihi points to Tha'lab's Kitab al-fasih or to something else. {cite:shadharat-dhahab p. 70}
+## His Death
+He died on Wednesday, 13 Dhu al-Jijah 616 in Baghdad; Ibn Khalikan said he does not know whether his classical accusative case refers to the book Al-Fasih by Thalab or to something else. {cite:shadharat-dhahab p. 70}

@@ -2,13 +2,14 @@
 id: person/abdallah-ibn-al-habhab
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdallah-ibn-al-habhab.md}
 ---
 ## Overview
-Abd Allah ibn al-Habhab, client of the Banu Sulayl. Al-Baladhuri says that he was appointed over Ifriqiya after Ubayda ibn Abd al-Rahman al-Qaysi. {cite:futuh-buldan-maarif-1407}
+Abdullah ibn al-Habhab, an agent of Banu al-Sulayl. Al-Baldhuri says he was appointed over Ifriqiya after Ubaydah ibn Abd al-Rahman al-Qaisi. {cite:futuh-buldan-maarif-1407}
 
-## His governorship
-He sent [[person/abd-al-rahman-ibn-habib-al-fihri|Abd al-Rahman ibn Habib al-Fihri]] to raid Sus and the land of the Sudan (see [[event/abd-al-rahman-ibn-habib-sus-raid|the raid on Sus]]). Kulthum ibn Iyad al-Qushayri was appointed after him in 123 AH, according to al-Baladhuri. {cite:futuh-buldan-maarif-1407}
+## His Period of Rule
+Send [[person/abd-al-rahman-ibn-habib-al-fihri|Abd al-Rahman bin Habib al-Fihri]] to attack Souss and the land of Sudan (see [[event/abd-al-rahman-ibn-habib-sus-raid|The raid on Souss]]). Kulthum ibn Iyad al-Qushayri was appointed after him in 123 AH, according to al-Balduri. {cite:futuh-buldan-maarif-1407}
 
 ## In Ibn Abd al-Hakam
-[[person/ibn-abd-al-hakam|Ibn Abd al-Hakam]] says the first to make peace with the Beja was Ubayd Allah ibn al-Habhab, and some elders claim to have read his letter to them, requiring three hundred young camels each year, allowing them into the countryside only as passing traders, not as settlers, and forbidding them to kill any Muslim or protected person. {cite:futuh-misr-amir-1999 p. 255}
+[[person/ibn-abd-al-hakam|Ibn Abd al-Hakam]] He says that the first to make peace with the Beja was Ubayd Allah ibn al-Hibhab, and some sheikhs claim they read his letter to them, which required three hundred small camels annually, and allowed them to enter the countryside only as passing merchants, not settlers, and forbade them from killing any Muslim or protector. {cite:futuh-misr-amir-1999 p. 255}

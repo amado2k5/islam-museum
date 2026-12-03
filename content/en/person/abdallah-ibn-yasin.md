@@ -2,12 +2,13 @@
 id: person/abdallah-ibn-yasin
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdallah-ibn-yasin.md}
 ---
 ## Overview
-Abd Allah ibn Yasin al-Jazuli, a jurist, and the founding missionary of the call of the Almoravids. His death is mentioned as around 451 AH, a derived estimate from the encyclopaedia. {cite:mawsuat-a3lam-ulama-adaba}
+Abdullah ibn Yassin al-Jazuli, a jurist and founder of the Almoravid mission. He died around 451 AH, which is an estimate derived from the encyclopedia. {cite:mawsuat-a3lam-ulama-adaba}
 
 ## The call
-Ibn Khaldun relates that the jurist Wajjaj ibn Zallu al-Lamti sent him from Sijilmasa with a delegation of Lamtuna returning from the pilgrimage, to teach them the Qur'an and establish the religion for them. They found his teaching hard and cast him off. He turned away from them and took to seclusion on an island in the Nile delta with Yahya ibn Umar al-Lamtuni and those who followed them, until they reached a thousand. {cite:tarikh-ibn-khaldun-ibar p.1645}
+Ibn Khaldun narrates that the jurist Wajaj ibn Zlu al-Lamti sent him from Sijilmasa with a delegation of Lamtuna returning from Hajj to teach them the Quran and establish their religion. They found his teaching difficult and expelled him. He distanced himself from them and occupied a secluded island in the Nile Delta with Yahya ibn Umar al-Lamtuni and his followers, until they reached a thousand people. {cite:tarikh-ibn-khaldun-ibar p.1645}
 
-He told them that a thousand would not be defeated for lack of numbers, and that standing for the truth and calling to it was incumbent on them. They went out and fought those among the tribes of Lamtuna, Kadala and Masufa who had resisted, until they returned to the truth. {cite:tarikh-ibn-khaldun-ibar p.1645}
+He told them that a thousand would not be defeated because of their outnumber, and that standing for the truth and calling to it was their duty. They went out and fought from the tribes of Lamtuna, Kadala, and Masufa, who resisted until they returned to the truth. {cite:tarikh-ibn-khaldun-ibar p.1645}

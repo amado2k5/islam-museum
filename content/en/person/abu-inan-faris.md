@@ -2,22 +2,23 @@
 id: person/abu-inan-faris
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-inan-faris.md}
 ---
-## Overview
-Abu Inan Faris ibn Ali al-Marini, a sultan of the Marinids, the son of [[person/abu-al-hasan-al-marini|Abu al-Hasan al-Marini]]. [[person/ibn-khaldun|Ibn Khaldun]] mentions him in "al-Ibar". He died in 759 AH; the Gregorian conversion is derived. {cite:tarikh-ibn-khaldun-ibar}
+## Summary
+Abu Anan Faris ibn Ali al-Marini was a sultan from Banu Marin, and he was the son of [[person/abu-al-hasan-al-marini|Abu al-Hasan al-Marini]], and Ibn Khaldun mentions him in 'Al-Ibar'. He died in 759 AH, and the Gregorian conversion is derived. {cite:tarikh-ibn-khaldun-ibar}
 
-## Taking the affair
-According to Ibn Khaldun he seized the affair while his father was besieged in Qayrawan after the battle of the Arabs in 749 AH, claimed it for himself, and travelled to the Maghrib, and the matter ended with his father's deposition on his return. {cite:tarikh-ibn-khaldun-ibar p. 1762}
+## Take charge
+According to Ibn Khaldun, he jumped at the moment when his father was besieged in Kairouan after the Arab Battle of 749 AH, so he prayed for himself and traveled to Morocco, which ended with his father being deposed upon his return. {cite:tarikh-ibn-khaldun-ibar p. 1762}
 
-## Expansion of his rule
-He took Tlemcen in 753 AH and Ifriqiya in 758 AH, and held all that his predecessors had held. He built the well-known madrasas in Fez and Meknes, and Ibn Khaldun himself taught in them. {cite:tarikh-ibn-khaldun-ibar}
+## Expansion of his queen
+He conquered Tlemcen in 753 AH and Ifriqiya in 758 AH, and ruled over the lands that his ancestors had owned. He built famous schools in Fez and Meknes, where he taught [[person/ibn-khaldun|Ibn Khaldun]] The same. {cite:tarikh-ibn-khaldun-ibar}
 
-## His end
-His vizier killed him in 759 AH according to the common dates. He is among those to whom the [[polity/marinid-dynasty|Marinid state]] is attributed. {cite:tarikh-ibn-khaldun-ibar}
+## His End
+His minister killed him in 759 AH according to the famous histories. He is among those to whom he is attributed. [[polity/marinid-dynasty|The Marinid State]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## Notes for researchers
-- The page numbers for matters other than the account of the deposition need an additional source.
+## What needs a source
+Page numbers for non-khul' news need an additional source.
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.) entry describes Abu 'Inan Faris, the eleventh Marinid sultan of Fez, born in 729/1329. He had himself proclaimed at Tlemcen in 749/1349 when his father, Abu l-Hasan 'Ali, was returning to Morocco as a fugitive after the defeat at Kairouan. Ibn al-Ahmar describes him as very tall and fair, a fearless horseman, and learned in literature and law. Like his father he built extensively: he completed medersas at Fez, Meknes and Algiers, and the Bu 'Inaniyya at Fez is the most monumental of the Maghribi colleges. He took the caliphal title amir al-mu'minin, which his father had not borne, and seized Tlemcen from the 'Abd al-Wadids in 1352, and Bougie in the same year. {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
+The encyclopedia material (second edition) describes Abu Anan Faris, the eleventh ruler of the Banu Marin in Fez, born in 729 AH/1329 AD. He was declared Sultan of Tlemcen in 749 AH/1349 AD, when his father Abu al-Hasan Ali was returning to Morocco on the run after his defeat in Kairouan. Ibn al-Ahmar describes him as tall, fair-skinned, brave in horsemanship, and knowledgeable in literature and jurisprudence. Like his father, he completed schools in Fez, Meknes, and Algiers, and the Bou'ananiya in Fez is considered the largest Moroccan college. He took the title 'Commander of the Faithful,' which his father did not hold, and seized Tlemcen from Banu Abd al-Wad in 1352 AD, and Bejaia in the same year. {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}

@@ -2,16 +2,17 @@
 id: person/abdullah-ibn-sufyan-makhzumi
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdullah-ibn-sufyan-makhzumi.md}
 ---
 ## Summary
-Of Banu Makhzum, brother of Habbar ibn Sufyan; he emigrated to Abyssinia. Ibn Ishaq says he was killed at the Yarmuk — with a note of doubt. {cite:ibn-hisham-saqqa 4/7}
+From Banu Makhzum, brother of Hibbar ibn Sufyan; he emigrated to Abyssinia. Ibn Ishaq says he was killed in Yarmouk — with some doubt. {cite:ibn-hisham-saqqa 4/7}
 
 ## In the Abyssinian emigrants chapter
-Ibn Ishaq names him the brother of Habbar ibn Sufyan, says he was killed at the Yarmuk in Syria under Umar ibn al-Khattab's caliphate, then adds that it is doubted: was he killed there or not? {cite:ibn-hisham-saqqa 4/7}
+Ibn Ishaq calls him the brother of Habbar ibn Sufyan, and says he was killed in Yarmouk in Syria under the caliphate of Umar ibn al-Khattab, then adds that there is doubt: was he killed there or not? {cite:ibn-hisham-saqqa 4/7}
 
 ## Tribe
-He belongs, per Ibn Ishaq, to [[group/banu-makhzum|Banu Makhzum]] {cite:ibn-hisham-saqqa 4/7}
+According to Ibn Ishaq, he belongs to [[group/banu-makhzum|Brown Makhzam]] {cite:ibn-hisham-saqqa 4/7}
 
 ## Source notes and markers of doubt
-- Ibn Ishaq said of Abdullah ibn Sufyan: "it is doubted whether he was killed there or not" (p. 7); unsettled, so his end is recorded as uncertain.
+- Ibn Ishaq said about Abdullah ibn Sufyan: "There is doubt whether he was killed there or not" (p. 7); he is confused, so he records his ending as uncertain.

@@ -2,7 +2,8 @@
 id: person/al-baji-muhammad-al-saghir
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-baji-muhammad-al-saghir.md}
 ---
-## Overview
-Muhammad ibn Muhammad al-Saghir ibn Yusuf al-Baji, a Tunisian historian. The encyclopaedia says that his full name is often misquoted, because he is famous under the kunya "al-Saghir al-Baji". He was born in 1109 AH (1698 CE) and died in 1185 AH (1772 CE). {cite:mawsuat-a3lam-ulama-adaba p.34}
+## Summary
+Muhammad bin Muhammad Al-Saghir bin Yusuf Al-Baji was a Tunisian historian. The encyclopedia mentions that his full name is often misused due to his famous nickname "Al-Saghir Al-Baji." He was born in 1109 AH (1698 AD) and died in 1185 AH (1772 AD). {cite:mawsuat-a3lam-ulama-adaba p.34}

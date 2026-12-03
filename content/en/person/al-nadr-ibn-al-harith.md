@@ -2,22 +2,24 @@
 id: person/al-nadr-ibn-al-harith
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-nadr-ibn-al-harith.md}
 ---
 
-## Brief
-Al-Nadr ibn al-Harith was a Qurashi who travelled to al-Hira and came back with tales of the Persian kings. He offered his storytelling as a counter to the Prophet's recitation. He was taken captive at Badr and executed on the journey home.
+## Ikhtisar
+Al-Nadr ibn al-Harith Qurashi pergi ke al-Hirah dan kembali dengan kabar tentang bangsa Persia di antara para raja — menyampaikan kisahnya sebagai imbalan atas pembacaan Nabi. Ia ditangkap di Badr dan dieksekusi dalam perjalanan pulang.
 
 ## Life
-Wherever the Prophet recited, al-Nadr would recount the Persian cycles of Rustam and Isfandiyar, to hold the gatherings of Quraysh. The exegetical tradition links his name to the Qur'anic verses about a person who buys diverting talk in order to lead others astray from God's path. {cite:ibn-ishaq-guillaume}
+Di tempat Nabi biasa mengucapkan, Al-Nadr akan menceritakan aliran Persia—Rostam dan Isfandiyar—untuk mengadakan konsili Quraisy. Warisan tafsiran mengaitkan namanya dengan ayat-ayat tentang mereka yang membeli 'omong kosong' untuk menyesatkan {cite:ibn-ishaq-guillaume}.
 
-At Badr he fought in the ranks of Mecca and was taken prisoner. Like [[person/uqba-ibn-abi-muayt|Uqba ibn Abi Mu'ayt]], he was one of two captives executed on the return journey. The account says this was by the Prophet's order, because of years of his mockery. {cite:ibn-ishaq-guillaume} {cite:watt-1953-mecca}
+Di Badr, ia bertempur di pihak Mekah dan ditangkap; dan [[person/uqba-ibn-abi-muayt|Uqbah ibn Abi Mu'ayt]] Ia adalah salah satu dari dua tahanan yang dieksekusi saat kembali — riwayat menyebutkan atas perintah Nabi tentang ejekan Sunni terhadapnya {cite:ibn-ishaq-guillaume} {cite:watt-1953-mecca}.
 
-## Legacy
-He is the rival storyteller: two men telling the tales of the peninsula in the same marketplace, until the contest between them was decided. The exhibition presents his fate without comment. The first war was fought in speech before it was fought in blood.
+## Dampak
+Ia adalah pendongeng saingan: dua pria menceritakan kisah-kisah pulau di pasar yang sama, hingga pertarungan di antara mereka diputuskan. Pameran ini menampilkan nasibnya tanpa komentar — perang pertama terjadi dengan kata-kata sebelum berdarah di antara mereka.
 
-## The challenge with Persian tales (The Sealed Nectar p.84)
-The book states that al-Nadr ibn al-Harith tried to counter the Qur'an with Persian legends. Whenever the Prophet sat reminding people of God, al-Nadr would sit behind him and tell them about the kings of Persia, Rustam and Isfandiyar. He is reported to have said that Muhammad's talk was no better than his own. {cite:mubarakpuri-raheeq p.83} {cite:mubarakpuri-raheeq p.84} {cite:ibn-hisham-sira 1/299-300}
+## Untuk pengunjung muda
+Al-Nadr menceritakan petualangan bangsa Persia, bersaing dengan bacaan Nabi. Setelah pertempuran, ia menjadi salah satu dari dua tawanan yang tidak diselamatkan.
 
-## For young visitors
-Al-Nadr told stories of Persian adventures, competing with the Prophet's recitation. After the battle he was one of two prisoners who were not spared.
+
+## Dalam Tantangan Al-Quran dengan Kisah Kuda (Al-Raheeq Al-Khamtum, hlm. 84)
+Kitab itu menyebutkan bahwa Al-Nadr ibn Al-Harith mencoba menentang Al-Qur'an dengan legenda Persia. Ketika Nabi duduk, ia akan mengingatkan umat akan Tuhan di belakangnya, Al-Nadr akan menceritakan tentang raja-raja Persia, Rustam, dan Isfandiyar, berkata: Demi Allah, Muhammad tidak memiliki ucapan yang lebih baik daripada saya. {cite:mubarakpuri-raheeq p.83} {cite:mubarakpuri-raheeq p.84} {cite:ibn-hisham-sira 1/299-300}.

@@ -2,21 +2,21 @@
 id: person/ahmad-ibn-khidruya
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b14, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/41-43" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmad-ibn-khidruya.md}
 ---
 ## Summary
-Ahmad ibn al-Khidr, known as Ibn Khidruya al-Balkhi, was one of the shaykhs of Khurasan. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 459 of [[work/hilyat-al-awliya|Hilyat al-Awliya]], directly after [[person/bayazid-al-bistami|Abu Yazid al-Bistami]], and calls him the shaykh of Khurasan, known for his futuwwa (spiritual chivalry) and his detachment. He is the first of the eastern shaykhs whom Abu Nu'aym says he lists in brief, relying on [[person/al-sulami|al-Sulami]]'s [[work/tabaqat-al-sufiyya-sulami|Tabaqat al-Sufiyya]]. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/41-42}
+Ahmad ibn al-Khidr, known as Ibn Khudruya al-Balkhi, was one of the sheikhs of Khorasan. Biography of him [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] In "[[work/hilyat-al-awliya|The ornament of the saints]]» (Translation 459) After [[person/bayazid-al-bistami|Abu Yazid al-Bastami]] directly, and describes him as the Sheikh of Khorasan, the author of the famous 'Futuwwa' and the commendable abstraction. He was the first to mention him among the Eastern sheikhs whom he mentioned in a concise manner based on "[[work/tabaqat-al-sufiyya-sulami|Sufi Classes]]» ل [[person/al-sulami|Peaceful]]. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/41-42}
 
-## His wife Umm Ali and the visit to Abu Yazid
-His wife, known as Umm Ali, came from a leading family. The notice tells that she released him from her dower on condition that he take her to Abu Yazid al-Bistami, and he took her. When she came in she sat before Abu Yazid with her face uncovered. Ahmad was surprised, and she answered that when she looked at Abu Yazid she lost all thought of her own self, and whenever she looked at her husband it returned. When Ahmad was leaving he asked Abu Yazid for counsel, and Abu Yazid said: learn futuwwa from your wife. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/42}
+## His wife Umm Ali and the visit of Abu Yazid
+His wife, nicknamed Umm Ali, was an adult daughter. The biography tells that she waived her dowry on the condition that he take her to Abu Yazid al-Bastami, who brought her to him. When she entered upon him, she sat before him, her face uncovered. Ahmad was amazed by this and replied that when she looked at Abu Yazid, she had lost her luck, and whenever she looked at her husband, she returned to him. When Ahmad wanted to leave, he asked Abu Yazid for a will, and he said to him: Learn the chivalry from your wife. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/42}
 
-## A saying
-[[person/al-sulami|Al-Sulami]] related to Abu Nu'aym Ahmad's saying that whoever wants God to be with him in every state should keep to truthfulness. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/42}
+## From his words
+he irrigates [[person/al-sulami|peaceful]] Abu Nu'aym narrated from Ahmad that whoever wishes for Allah to be with him in all his circumstances should adhere to truthfulness. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/42}
 
-## His death
-Muhammad ibn Hamid relates that he sat with him in his last moments, when he had reached ninety-five years. He was asked a question and his eyes filled with tears. He said that a door he had knocked at for ninety-five years was opening to him now, and he did not know whether it would open on happiness or on misery, so how could he have time to answer. He owed seven hundred dinars and his creditors were present. He prayed that God would settle the debt for him. A man knocked at the door, asked for the creditors and paid them, and then Ahmad died. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/42}
+## His Death
+Muhammad ibn Hamid narrates that he was sitting with him while he was in the process of removal, and he had reached ninety-five years old. He was asked about a question, and his eyes welled up with tears. He said that a door had been knocking for ninety-five years, opening the Hour for him, and he did not know whether it would be opened with happiness or misery, so how could he have the time to answer? He owed seven hundred dinars in debt, and his debtors were present. He prayed to God to settle his debt, and a man knocked on the door asking about his debtors, and the debt was settled. Then his soul departed. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/42}
 
-## Transmission
-Abu Nu'aym gives a hadith on the pre-dawn meal from Sulayman ibn Ahmad, from "Ahmad ibn al-Khidr al-Marwazi" in Baghdad. He then notes that Sulayman called the man al-Marwazi, and that someone told him this was the Balkhi, a resident of Marw. Abu Nu'aym therefore passes on the attribution of this hadith to the subject of the notice with that reservation. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/42-43}
+## The Novel About Him
+Abu Nu'aym narrates a hadith at Suhoor from Sulayman ibn Ahmad from 'Ahmad ibn al-Khidr al-Marwazi' in Baghdad, then says that Sulayman named him al-Marwazi, and some people mentioned to him that he was al-Balkhi and that he was al-Marwazi al-Dar. Thus, the attribution of this hadith to the biography author is transmitted by Abu Nu'aym with this reservation. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/42-43}

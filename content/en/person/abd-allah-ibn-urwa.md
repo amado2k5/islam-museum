@@ -2,7 +2,8 @@
 id: person/abd-allah-ibn-urwa
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abd-allah-ibn-urwa.md}
 ---
-## Overview
-Abd Allah ibn Urwa ibn al-Zubayr ibn al-Awwam al-Asadi: a successor-generation orator and brave man, who lived from 30 to 126 AH (650–743 CE). He was likened to his grandfather Abd Allah ibn al-Zubayr for his eloquence and boldness, and he composed verse. {cite:al-aalam v.4 p.103}
+## Summary
+Abdullah ibn Urwah ibn al-Zubayr ibn al-Awwam al-Asadi: A Tabi'i and a brave orator, lived between 30 AH and 126 AH (650–743 AD). He resembled his grandfather Abdullah ibn al-Zubayr in both his tongue and skin, and he had poetry. {cite:al-aalam v.4 p.103}

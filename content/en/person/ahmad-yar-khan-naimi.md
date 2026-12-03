@@ -2,31 +2,32 @@
 id: person/ahmad-yar-khan-naimi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmad-yar-khan-naimi.md}
 ---
 
-# Ahmad Yar Khan Naeemi
+# Ahmed Yar Khan Al Nuaimi
 
 ## Summary
 
-Mufti Ahmed Yaar Khan Naeemi was a Sunni Islamic scholar, commentator, jurist and Sufi from the Indian subcontinent, honoured with the title Hakim al-Ummat; he is known above all for Tafsir Naeemi, his comprehensive eleven-volume exegesis of the Qur'an.{cite:wikipedia-ahmad-yar-khan-naimi-en} The Arabic article, drawn from the Royal Aal al-Bayt Institute's Encyclopaedia of Islamic Civilisation, gives his years as 1324–1391 AH / 1904–1971 CE.{cite:wikipedia-ahmad-yar-khan-naimi-ar}
+Ahmad Yar Khan Al-Nuaimi (1324 – 1391 AH / 1904 – 1971 AD) was a mufti and exegete from India, according to the Encyclopedia of Islamic Civilization issued by the Royal Complex for Islamic Civilization Research, which dates his years in Hijri and Gregorian calendars as here.{cite:wikipedia-ahmad-yar-khan-naimi-ar} The English article describes him as a Sunni scholar, exegete, jurist, and Sufi who was nicknamed the Wise of the Nation, and he is famous for his 'Al-Tafsir al-Nuaimi' in eleven volumes.{cite:wikipedia-ahmad-yar-khan-naimi-en}
 
-## Birth and its disputed year
+## His birth and contrary to his tradition
 
-The English article states that he was born in the month of Shawwal in the year 1894 to Muhammad Yar Khan in the district of Budaun, Uttar Pradesh.{cite:wikipedia-ahmad-yar-khan-naimi-en} The Urdu biography is more candid about the muddle: it headlines 1 March 1894 paired with 4 Jumada al-Ula 1324 AH — a Hijri date that converts to 1906, not 1894 — and its birth section records both a Shawwal 1314 AH birth, from Kokab's Hayat-e-Salik, and a 1324 AH / 1906 CE reading supported by three printed biographies.{cite:wikipedia-ahmad-yar-khan-naimi-ur} The record follows the two articles' headline date and preserves all the readings here rather than choosing silently.
+There is a difference in the year of his birth that cannot be concealed: the English article dates him to the month of Shawwal in 1894, and the Urdu article is headlined with March 1, 1894, combined with 4 Jumada al-Awwal 1324 AH, which is a Hijri date corresponding to 1906, not 1894; the Urdu article in the birth section also records a birth in Shawwal 1314 AH from 'The Life of a Seeker' by Abd al-Nabi Kawkab, and the reading of 1324 AH / 1906 AD is based on three printed biographies.{cite:wikipedia-ahmad-yar-khan-naimi-en}{cite:wikipedia-ahmad-yar-khan-naimi-ur} As for the Arabic article, it gives 1324–1391 AH / 1904–1971 AD, and Wikidata agrees on 1904.{cite:wikipedia-ahmad-yar-khan-naimi-ar} He recorded in his record the history of the leading English and Urdu articles (1894), with all readings recorded here.
 
-## Education and career
+## His translation and teaching
 
-He began his education under his father until the age of ten; in 1916 he attended Madrasa Shamsul Uloom in Budaun, studying until 1919, then went to Moradabad and studied at Jamia Naeemia Moradabad under Maulana Qader Bakhsh Budauni and others, meeting Imam Ahmed Raza Khan Barelvi in this period.{cite:wikipedia-ahmad-yar-khan-naimi-en} The Arabic article likewise names his teachers as his father, Qadir Bakhsh al-Badauni at Shamsul Uloom, and Muhammad Naeem al-Muradabadi and Mushtaq Ahmad al-Kanpuri at Jamia Naeemia.{cite:wikipedia-ahmad-yar-khan-naimi-ar} After completing his studies he taught and issued fatwas in India, then moved to Pakistan; the Urdu article traces his teaching at Jamia Naeemia Moradabad, at Dhoraji in Kathiawar, at Kachhocha Sharif, and then in Gujrat, where he taught for some twelve or thirteen years at Darul Uloom Khuddam-us-Sufia and ten years with Anjuman Khuddam-ur-Rasool, and wrote all his books save Ilm al-Miras during his Gujrat years.{cite:wikipedia-ahmad-yar-khan-naimi-ur}
+He was born in the village of Ujhani in the Badayun district of India. He studied under his father, Muhammad Yar Khan, then joined the Shams al-Uloom School in Badayun, where he studied under Qadeer Bakhsh al-Badaewani. Afterwards, he entered Al-Naeemiya University in Moradabad, where he studied under Muhammad Naeem Al-Muradabadi and Mushtaq Ahmad Al-Kanfuri. He then engaged in teaching and issuing fatwas at Al-Naeemiya University and elsewhere, and died in Gujarat.{cite:wikipedia-ahmad-yar-khan-naimi-ar} The Urdu article details his teaching career: Naeemiya University in Moradabad, Dhuraji in Kathiawar, Kajhosha Sharif, then Gujarat in Punjab, where he studied at Dar Uloom Khaddam Al-Sufiya for about twelve or thirteen years, and at Anjamin Khaddam Al-Rasool for ten years. During the years in Gujarat, he wrote all his books except 'Ilm al-Mirath'.{cite:wikipedia-ahmad-yar-khan-naimi-ur}
 
-## Works
+## His Works
 
-His works include Tafsir Naeemi in eleven volumes, the one-volume Tafsir Noor-ul-Irfan, Mirat al-Manajih, his eight-volume commentary on the Mishkat al-Masabih, Naeem al-Bari, his commentary on Sahih al-Bukhari, Ja al-Haq — in which the beliefs and practices of Ahl al-Sunnah wa'l-Jama'ah are presented with scholarly and logical arguments — Fatawa Naeemiya, Ilm al-Miras on inheritance law, Diwan-e-Salik and Saltanat-e-Mustafa.{cite:wikipedia-ahmad-yar-khan-naimi-en} The English article's legacy section states that he was the follower and caliph of Syed Naeem-ud-din Qadri Moradabadi and that he established Madrasa Ghausia Naeemia, teaching there until the end of his life.{cite:wikipedia-ahmad-yar-khan-naimi-en}
+Among his works are: "Al-Tafsir Al-Nu'aymi" titled "Ashraf al-Tafsir" in eleven volumes, "The Bliss of the Creator in Inshirah al-Bukhari," "Mir'at al-Manajih" (explanation of Mishkat al-Masabih), "The Truth Has Come," "The Honor of the Beloved of the Merciful min Ayat al-Qur'an," "Ilm al-Qur'an," "Ilm al-Mirat," "The Sultanate of the Mustafa," "Al-Fatawa al-Nu'aymiyyah," "Light of Irfan," the marginal notes of Kanz al-Iman, and "Diwan of the Seeker."{cite:wikipedia-ahmad-yar-khan-naimi-ar} The English article mentions that he was a follower and successor of Sayyid Na'im al-Din al-Qadiri al-Muradabadi and that he founded the Na'imi Ghausia school and taught there until the end of his life.{cite:wikipedia-ahmad-yar-khan-naimi-en}
 
-## Death
+## His Death
 
-He died on 3 Ramadan 1391 AH, corresponding to 24 October 1971, in Gujrat, Pakistan, where his shrine is located.{cite:wikipedia-ahmad-yar-khan-naimi-en} The Urdu article gives the same date and adds that his grave is in Gujrat city.{cite:wikipedia-ahmad-yar-khan-naimi-ur}
+He passed away on 3 Ramadan 1391 AH, corresponding to October 24, 1971, in Gujarat, Pakistan, and his grave is in the city of Gujarat.{cite:wikipedia-ahmad-yar-khan-naimi-en}{cite:wikipedia-ahmad-yar-khan-naimi-ur}
 
 ## References
 
-{{cite:wikipedia-ahmad-yar-khan-naimi-en}} {{cite:wikipedia-ahmad-yar-khan-naimi-ar}} {{cite:wikipedia-ahmad-yar-khan-naimi-ur}} {{cite:wikidata-ahmad-yar-khan-naimi}}
+{{cite:wikipedia-ahmad-yar-khan-naimi-ar}} {{cite:wikipedia-ahmad-yar-khan-naimi-en}} {{cite:wikipedia-ahmad-yar-khan-naimi-ur}} {{cite:wikidata-ahmad-yar-khan-naimi}}

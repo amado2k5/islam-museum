@@ -2,31 +2,32 @@
 id: person/abdou-diouf
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdou-diouf.md}
 ---
 
-# Abdou Diouf
+# Abdo Diouf
 
-Abdou Diouf (born 7 September 1935) is a Senegalese politician from Louga who served as prime minister of Senegal from 1970 to 1981 and then as its second president, from 1981 to 2000, before leading the Francophonie for over a decade.{cite:source/wikipedia-abdou-diouf-en}{cite:source/wikipedia-abdou-diouf-fr}
+Abdou Diouf (born September 7, 1935) is a Senegalese politician from Luga, Prime Minister of Senegal from 1970 to 1981 and then its second president from 1981 to 2000, before leading the International Organization of La Francophonie for more than a decade.{cite:source/wikipedia-abdou-diouf-ar}{cite:source/wikipedia-abdou-diouf-fr}
 
-## Formation and rise
+## Formation and Promotion
 
-Diouf was born into the Joof family at Louga, to a Toucouleur mother and a Serer father, and was schooled at the Lycée Faidherbe in Saint-Louis before studying law at Dakar and at the Sorbonne in Paris, graduating in 1959.{cite:source/wikipedia-abdou-diouf-en} His 1960 dissertation at the French school for overseas administrators took as its subject Islam and Wolof society.{cite:source/wikipedia-abdou-diouf-fr} Under Léopold Sédar Senghor he rose through regional governorships and ministries to the premiership in 1970, at the head of the government for a decade.{cite:source/wikipedia-abdou-diouf-en}
+Diouf was born into the Goff family in Luga, to a tukular mother and a clinical father. He studied at Viderpe High School in St. Louis before studying law in Dakar and at the Sorbonne in Paris, graduating in 1959.{cite:source/wikipedia-abdou-diouf-en} His thesis was published in 1960 at the French School of Overseas Territories Administration, entitled "Islam and the Wolverine Society."{cite:source/wikipedia-abdou-diouf-fr} During Leopold Sédar Senghor's reign, he progressed through regional governments and ministries until becoming Prime Minister in 1970, leading the government for a full decade.{cite:source/wikipedia-abdou-diouf-en}
 
-## President, and a peaceful handover
+## as chairman, and peacefully handed over
 
-When Senghor resigned at the end of 1980, Diouf succeeded him on 1 January 1981 and went on to win the presidential elections of 1983, 1988 and 1993, the last with 58 per cent of the vote.{cite:source/wikipedia-abdou-diouf-en} In the 2000 election the long-time opposition leader Abdoulaye Wade beat him in the second round on 19 March, 58.5 per cent to 41.5 per cent; Diouf conceded defeat and left office on 1 April 2000, in one of Africa's early peaceful transfers of power between elected rivals.{cite:source/wikipedia-abdou-diouf-en} Elected secretary-general of the Francophonie at its Beirut summit in October 2002, he took office on 1 January 2003, was re-elected in 2006, and served until the end of 2014.{cite:source/wikipedia-abdou-diouf-en}
+When Senghor resigned at the end of 1980, he was succeeded by Diouf on January 1, 1981, and then won the presidential elections in 1983, 1988, and 1993, the latter with 58 percent of the votes.{cite:source/wikipedia-abdou-diouf-en} In the 2000 elections, he was defeated by the historic opposition leader Abdoulaye Wade in the second round on March 19 with 58.5 percent to 41.5 percent; Diouf conceded defeat and left office on April 1, 2000, in one of the first peaceful transfers of power between two elected rivals in Africa.{cite:source/wikipedia-abdou-diouf-en} He was elected Secretary-General of the International Organization of La Francophonie at its summit in Beirut in October 2002, assuming the position on January 1, 2003, and re-elected in 2006, remaining until the end of 2014.{cite:source/wikipedia-abdou-diouf-en}
 
-## A note on the record
+## Note about the record
 
-The article texts give his birthplace as Louga; Wikidata's structured value is Nguer Malal, a commune in the Louga region, and this record follows the articles while keeping the variant.{cite:source/wikipedia-abdou-diouf-en}{cite:source/wikidata-abdou-diouf}
+The articles mention that his birthplace is Luga; the structural value of Wikidata is Nguyre Mellal, a municipality in the Luga region, and this register followed the articles while preserving the other version.{cite:source/wikipedia-abdou-diouf-en}{cite:source/wikidata-abdou-diouf}
 
-On faith, everything the sources offer is structure: Wikidata's single religion value is Sunni Islam, the French infobox gives Islam, the English, Arabic and Urdu articles file him among Senegalese Sunni Muslims, and the Arabic infobox's religion field is empty.{cite:source/wikidata-abdou-diouf}{cite:source/wikipedia-abdou-diouf-fr}{cite:source/wikipedia-abdou-diouf-ar} No article text attests his religion personally, and what the Arabic text praises — his encouragement of Arabic and Islamic education, his Islamic conferences, his 1998 King Faisal International Prize for Service to Islam — is the public record of a head of state, which never counts as personal attestation.{cite:source/wikipedia-abdou-diouf-ar} One structured family only, so his faith is entered as unknown, with the Sunni reading preserved in the record.
+As for religion, all sources present is structured: the only value of religion in Wikidata is Sunni Islam, the French box mentions Islam, English, Arabic, and Urdu articles classify it among Sunni Muslims of Senegal, and the field of religion in the Arabic box is empty.{cite:source/wikidata-abdou-diouf}{cite:source/wikipedia-abdou-diouf-fr}{cite:source/wikipedia-abdou-diouf-ar} No text of my article personally testifies to his religion, nor does the Arabic text praise him—his encouragement of Arab and Islamic education, his Islamic meetings, and his winning of the King Faisal International Prize for Service to Islam in 1998—he is the record of the Head of State of the Year, and it is never counted as a personal testimony.{cite:source/wikipedia-abdou-diouf-ar} Only one structural family, so he entered his religion as 'unknown,' while keeping the Sunni reading in the register.
 
 ## Sources
 
-- {cite:source/wikipedia-abdou-diouf-en}
 - {cite:source/wikipedia-abdou-diouf-ar}
+- {cite:source/wikipedia-abdou-diouf-en}
 - {cite:source/wikipedia-abdou-diouf-ur}
 - {cite:source/wikipedia-abdou-diouf-fr}
 - {cite:source/wikidata-abdou-diouf}

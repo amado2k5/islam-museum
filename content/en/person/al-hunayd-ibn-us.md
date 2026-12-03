@@ -2,12 +2,13 @@
 id: person/al-hunayd-ibn-us
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-hunayd-ibn-us.md}
 ---
 ## Overview
-From the [[group/banu-dula|Dulay']]' of the [[group/judham|Judham]]. He and his son Awaz raided [[person/dihya-al-kalbi|Dihya al-Kalbi]] in the valley of Shinar as he came back from the Caesar with his gifts and garments, and took everything he had. Some of the Dubayb who had embraced Islam under the writing of Rifa'a got it back from them. {cite:ibn-hisham-saqqa 4/260} {cite:ibn-hisham-saqqa 4/261}
+Who is it [[group/banu-dula|Doulay]]' From [[group/judham|Goodham]]. He and his son are the voice of the raids. [[person/dihya-al-kalbi|Al-Kalbi Victim]] In the Valley of Shinnar, when he returned from Caesar with his talents and clothes, he took all he owned. Some of the Dbeibs who converted to Islam through the writing of Rifaa reclaimed it from them. {cite:ibn-hisham-saqqa 4/260} {cite:ibn-hisham-saqqa 4/261}
 
-When Dihya came to the Prophet and asked him for the blood of al-Hunayd and his son, the Prophet sent [[event/raid-of-zayd-on-judham|Zayd ibn Haritha]], who killed al-Hunayd and his son. {cite:ibn-hisham-saqqa 4/261}
+When a sacrifice came to the Prophet and asked him for the blood of Al-Hunayd and his son, the Prophet sent [[event/raid-of-zayd-on-judham|Zaid bin Haritha]], who killed Al-Hunayd and his son. {cite:ibn-hisham-saqqa 4/261}
 
-## Notes for researchers
-- The name of the valley and the attribution of al-Hunayd to the Dulay' come from Ibn Ishaq's text; the editors of the edition note variant readings in the vowelling of "al-Dulay'". {cite:ibn-hisham-saqqa 4/260}
+## Notes for Researchers
+- The name of the valley and the attribution of Al-Hunayd to Al-Duwli came from Ibn Ishaq's text; the editors of the edition note different readings in the pronunciation of "al-dalli." {cite:ibn-hisham-saqqa 4/260}

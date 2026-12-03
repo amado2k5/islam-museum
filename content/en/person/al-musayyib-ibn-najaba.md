@@ -2,15 +2,16 @@
 id: person/al-musayyib-ibn-najaba
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-musayyib-ibn-najaba.md}
 ---
 ## Overview
-Al-Musayyib ibn Najaba al-Fazari, one of the notables of the companions of Ali, who took the banner of the Tawwabin after the killing of Sulayman ibn Sard at Ayn al-Warda. {cite:muruj-al-dhahab p.88}
+Al-Musayyib ibn Najib al-Fazari, salah satu sahabat senior Ali, yang membawa panji kembar setelah pembunuhan Sulayman ibn Sard di Ain al-Warda. {cite:muruj-al-dhahab p.88}
 
 ## In al-Baladhuri
-Al-Baladhuri says that Humran ibn Aban al-Tamimi, a captive of Ayn al-Tamr, was in his possession, and Uthman bought him from him and freed him. Then he sent him to Kufa to ask about his governor, and the governor denied him and expelled him from his protection, so he settled in Basra. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri mengatakan bahwa Hamran ibn Aban al-Tamimi, seorang tahanan Ain al-Tamr, berada di tangannya, sehingga Uthman membelinya darinya dan membocorkan rahasianya. Kemudian ia mengirimnya ke Kufa untuk menanyakan tentang gubernurnya, tetapi penguasa menolak dan mengusirnya dari perlindungannya, sehingga ia menetap di Basra. {cite:futuh-buldan-maarif-1407}
 
-## The banner of the Tawwabin
-In al-Mas'udi's account he charged the enemy while reciting verses of war. {cite:muruj-al-dhahab p.88}
+## Panji Si Kembar
+Dalam catatan Al-Mas'udi, ia menyerang musuh sambil melantunkan bait-bait perang. {cite:muruj-al-dhahab p.88}
 
-The relation of this report to the two accounts and the dates of his life are not clear in the data, and need an additional source.
+Hubungan antara laporan ini, kedua catatan, dan tanggal hidupnya tidak jelas dalam data dan memerlukan sumber tambahan.

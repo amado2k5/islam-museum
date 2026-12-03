@@ -2,13 +2,14 @@
 id: person/al-fayd-ibn-abi-salih
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-fayd-ibn-abi-salih.md}
 ---
 ## Overview
-Al-Fayd ibn Abi Salih Shirawayh al-Farisi, Abu Ja'far, is called by al-Dhahabi the great vizier; he became a Muslim, having been a Christian, and served al-Mahdi as vizier in the last years of his reign {cite:siyar-alam-nubala-ideas-house ص3053}.
+Al-Fayd ibn Abi Salih Sharawih al-Farisi, Abu Ja'far, is called al-Dhahabi the great vizier; he became a Muslim after being a Christian, and the Mahdi served as vizier in the last years of his reign {cite:siyar-alam-nubala-ideas-house ص3053}.
 
-## The vizierate and his character
-Al-Dhahabi says he was generous and open-handed, his generosity a proverb, and that he had an excessive pride which made people forget the pride of the vizier Abu Ubayd Allah {cite:siyar-alam-nubala-ideas-house ص3053}. Al-Suli says he remained vizier until al-Mahdi died, after which al-Fayd held the army bureau until his own death {cite:siyar-alam-nubala-ideas-house ص3053}. Among the sources al-Dhahabi lists for the entry are al-Tabari's history, al-Jahshiyari's book of viziers and scribes, and Wafayat al-A'yan {cite:siyar-alam-nubala-ideas-house ص3053}.
+## The Minister and His Personality
+Al-Dhahabi says he was generous and open-minded, and his generosity was exemplary, and that he had excessive pride that made people forget the pride of Minister Abu Ubaidullah {cite:siyar-alam-nubala-ideas-house ص3053}. Al-Salim says he remained a minister until the death of al-Mahdi, after which Al-Fayd kept the army office until his own death {cite:siyar-alam-nubala-ideas-house ص3053}. Among the sources included by al-Dhahabi for the introduction are the history of al-Tabari, the books of the Wajshiyaris by ministers and scribes, and Wafayat al-'Ayn. {cite:siyar-alam-nubala-ideas-house ص3053}.
 
-## His death
-He died in 173 AH, according to al-Suli as reported by al-Dhahabi {cite:siyar-alam-nubala-ideas-house ص3053}.
+## His Death
+He died in the year 173 AH, according to Al-Salim as reported by Al-Dhahabi. {cite:siyar-alam-nubala-ideas-house ص3053}.

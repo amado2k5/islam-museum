@@ -1,12 +1,12 @@
 ---
 id: person/alexander-vi
 lang: en
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/alexander-vi.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/alexander-vi.md}
 ---
-## Abstract
-VIII. From Innocent [[person/innocent-viii|then Pope Alexander VI]], [[person/bayazid-ii|Bayezid II]] during the period {cite:dawlat-uthmaniyya-salabi p. 164}.
+## Ringkasan
+Kedelapan. Oleh Innocent [[person/innocent-viii|Kemudian Paus Alexander VI]], [[person/bayazid-ii|Bayezid II]] Selama periode tersebut {cite:dawlat-uthmaniyya-salabi p. 164}.
 
-## Death has come and alliance
-Al-Sallabi, Prince [[person/jem-sultan|The predecessor of Cem]] He reports that after his death, he was imprisoned by Alexander VI and did not stay long when he was killed. History books accuse Bayezid II of eliminating his brother's danger—historians state that the book does not verify him according to this accusation {cite:dawlat-uthmaniyya-salabi p. 164}. It is stated that Alexander VI, at the request of the Venetians, formed an alliance against the Ottomans by annexing France and Spain after the Ottomans captured the Bantu people {cite:dawlat-uthmaniyya-salabi p. 173}.
+## Kematian dan aliansi telah datang
+Pasif, Pangeran [[person/jem-sultan|Mantan Jim]] Dicatat bahwa setelah kematiannya, ia dipenjara oleh Alexander VI dan tidak lama tinggal saat ia dibunuh. Buku sejarah menuduh Bayezid II telah menghilangkan bahaya saudaranya—sejarawan mencatat bahwa buku tersebut tidak membuktikan keberadaannya dengan tuduhan ini {cite:dawlat-uthmaniyya-salabi p. 164}. Perlu disebutkan bahwa Alexander VI, atas permintaan orang Venesia, membentuk aliansi melawan Ottoman dengan menganeksasi Prancis dan Spanyol setelah Ottoman menangkap bangsa Bantu {cite:dawlat-uthmaniyya-salabi p. 173}.

@@ -2,10 +2,11 @@
 id: person/ali-ibn-isa-ibn-mahan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-isa-ibn-mahan.md}
 ---
 ## Overview
-Ali ibn Isa ibn Mahan, a commander of al-Amin. Al-Suyuti says al-Amin appointed him over the mountain lands in 195 AH, and he set out with forty thousand men to fight al-Ma'mun. Tahir ibn al-Husayn defeated him with fewer than four thousand men, and he was killed and his head carried to al-Ma'mun. {cite:tarikh-khulafa-minhaj-1434 p.475} He took part in [[event/battle-of-rayy-195|the battle of al-Rayy in 195 AH]] as one of the defeated.
+Ali ibn Isa ibn al-Muhan, komandan al-Amin. Al-Suyuti mengatakan bahwa al-Amin menunjuknya ke tanah pegunungan pada tahun 195 H dan berangkat dengan empat puluh ribu orang untuk melawan al-Ma'mun. Tahir ibn al-Husayn mengalahkannya dengan kurang dari empat ribu orang, membunuhnya, dan membawa kepalanya kepada al-Ma'mun. {cite:tarikh-khulafa-minhaj-1434 p.475} Berpartisipasi dalam [[event/battle-of-rayy-195|Pertempuran Rai pada tahun 195 AH]] Sebagai salah satu yang kalah.
 
-## In al-Mas'udi
-Al-Mas'udi says that he said of Tahir that he was a thorn from its branches and a spark from its fire. When his troops came near al-Rayy he turned aside to a district, where Tahir defeated him, and a man known as Tahir ibn al-Raji slaughtered him. {cite:muruj-al-dhahab p.375-376}
+## Di Al-Masoudi
+Al-Mas'udi mengatakan bahwa ia berkata tentang Tahir bahwa ia adalah duri dari cabangnya dan percikan api dari Tahir itu. Ketika pasukannya mendekati Al-Rai, ia berbalik ke sebuah lingkungan, di mana Tahir mengalahkannya dan membantainya oleh seorang pria bernama Tahir ibn al-Raji. {cite:muruj-al-dhahab p.375-376}

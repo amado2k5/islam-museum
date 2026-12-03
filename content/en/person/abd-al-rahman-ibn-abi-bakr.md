@@ -2,23 +2,23 @@
 id: person/abd-al-rahman-ibn-abi-bakr
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation", "Devin (SWE-2 Medium)"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/rijal-hawl-al-rasul-muqattam-1994 PDF pp. 529–532", note: "section added to earlier prose" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abd-al-rahman-ibn-abi-bakr.md}
 ---
-## Overview
-Abd al-Rahman ibn Abi Bakr, son of [[person/abu-bakr|Abu Bakr al-Siddiq]]. He fought on the side of the polytheists at Badr, then accepted Islam and his Islam was sound. {cite:muruj-al-dhahab p. 597}
+## Summary
+Abd al-Rahman ibn Abi Bakr ibn [[person/abu-bakr|Abu Bakr al-Siddiq]]. He witnessed the Day of Badr with the polytheists, then embraced Islam and improved his Islam. {cite:muruj-al-dhahab p. 597}
 
-## His entry in al-Isaba
-He is Abd al-Rahman ibn Abi Bakr al-Siddiq ibn Abi Quhafa; al-Bukhari listed him in his book, while Muslim listed him among the Successors, so the scholars hold two readings on whether he counted as a Companion or a Successor {cite:ibn-hajar-isaba p.783}. Ibn Hajar notes that the rest of his entry comes elsewhere, in the entry of Abd al-Rahman ibn Abd Allah ibn Uthman {cite:ibn-hajar-isaba p.783}.
+## His translation in Al-Isabah
+He is Abd al-Rahman ibn Abi Bakr al-Siddiq ibn Abi Quhafa; al-Bukhari mentioned him in his book, and Muslim mentioned him among the Tabi'in. There are two opinions among scholars regarding his count among the Companions or the Followers. {cite:ibn-hajar-isaba p.783}. Ibn Hajar pointed out that the rest of his biography appears elsewhere in the biography of Abd al-Rahman ibn Abdullah ibn Uthman {cite:ibn-hajar-isaba p.783}.
 
-## His descendants
-Al-Mas'udi says that he had many descendants, nomads and settled, in the region of the Hijaz on the side of the road toward Iraq, in the place known as al-Safiniyyat and al-Masih. {cite:muruj-al-dhahab p. 597}
+## Aqaba
+Al-Mas'udi mentions that he had many descendants, both nomadic and urban, in the Hijaz region, following the road from the Iraq road, at the place known as Al-Safiniyat and Al-Masah. {cite:muruj-al-dhahab p. 597}
 
-## For younger visitors
-Abd al-Rahman ibn Abi Bakr was the son of the caliph Abu Bakr al-Siddiq; he accepted Islam after Badr and his Islam was sound, and the scholars mention him among the narrators of the Companion generation {cite:ibn-hajar-isaba p.783}.
+## In 'Men Around the Prophet' by Khaled Mohammed Khaled
+they mean [[person/khalid-muhammad-khalid|Khalid Mohammed Khalid]] He was a hero until the end, and it is mentioned that Abdul Rahman remained steadfast in the religion of his people for a long time, going out with the polytheists on the Day of Badr, and on the Day of Uhud, he was at the head of the archers of Quraysh. He called for a duel, and his father rose [[person/abu-bakr|Abu Bakr]] to confront him, but the Prophet caught him. {cite:rijal-hawl-al-rasul-muqattam-1994 p.530} Then he converted to Islam and came to the Prophet, pledging allegiance to him. He did not yet fall behind in a campaign. On the day of Yamama, he suffered a great affliction. The author mentions that he was the one who killed Muhkam ibn al-Tufayl, Musaylimah's mastermind, and the entrance to the fortress was opened through which Muslims flowed. {cite:rijal-hawl-al-rasul-muqattam-1994 p.531} It is narrated that when Marwan ibn al-Hakam read Muawiya's pledge of allegiance to Yazid in the mosque, Abd al-Rahman stood up and said: "By God, what choice did you have for the nation of Muhammad? But you want to make it Heraclius. Whenever Heraclius dies, Heraclius rises." This was supported by a group including Husayn ibn Ali, Abdullah ibn al-Zubayr, and Abdullah ibn Umar; the comment on this is that he saw it as turning consultation into hereditary property, which is the author's view. {cite:rijal-hawl-al-rasul-muqattam-1994 p.532}
 
-## In Khalid Muhammad Khalid's Rijal Hawl al-Rasul
-[[person/khalid-muhammad-khalid|Khalid Muhammad Khalid]] titles his chapter "A hero to the end". He says Abd al-Rahman long held to his people's religion: he fought with the polytheists at Badr and at Uhud led Quraysh's archers, and when he called for single combat his father [[person/abu-bakr|Abu Bakr]] rose to face him, but the Prophet held him back. {cite:rijal-hawl-al-rasul-muqattam-1994 p.530} He later embraced Islam, came to the Prophet and pledged allegiance, and thereafter missed no campaign; at al-Yamama he fought with distinction, and the author says it was he who killed al-Muhakkam ibn al-Tufayl, Musaylima's chief strategist, opening a breach in the fort through which the Muslims poured. {cite:rijal-hawl-al-rasul-muqattam-1994 p.531} He relates that when Marwan ibn al-Hakam read out in the mosque Mu'awiya's letter calling for allegiance to Yazid, Abd al-Rahman rose and said: "By God, it is not choice you want for Muhammad's community — you want to make it Heraclian: whenever a Heraclius dies, a Heraclius rises", and a group supported him, among them al-Husayn ibn Ali, Abd Allah ibn al-Zubayr and Abd Allah ibn Umar. The comment that he saw in this a turning of consultation into hereditary kingship is the author's own. {cite:rijal-hawl-al-rasul-muqattam-1994 p.532}
+## For young visitors
+Abd al-Rahman ibn Abi Bakr, son of the Caliph Abu Bakr al-Siddiq, embraced Islam after Badr, so his conversion was good. Scholars mentioned him in the narrations of the Companions {cite:ibn-hajar-isaba p.783}.
 
-## Notes for researchers
-- al-Isaba fi Tamyiz al-Sahaba, entry 4654 (al-Maktaba al-Asriyya scan, p. 783); al-Bukhari listed him, Muslim placed him among the Successors — the disagreement on his Companionship is recorded.
+## Notes for Researchers
+- Al-Isabah fi Tamyiz al-Sahabah, biography 4654 (Survey of the Modern Library, p. 783); mentioned by Al-Bukhari and mentioned by Muslim in the Followers — the disagreement about his companionship is recorded.

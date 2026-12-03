@@ -2,13 +2,14 @@
 id: person/abu-ishaq-al-saffar-al-bukhari
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-ishaq-al-saffar-al-bukhari.md}
 ---
 ## Overview
-Ibrahim ibn Ismail ibn Ahmad, Abu Ishaq, Rukn al-Islam al-Bukhari al-Saffar, was a Hanafi jurist and ascetic called al-Zahid al-Saffar. Al-Zirikli gives his death as 534 AH, 1139 CE, and leaves the year of birth as a zero {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}.
+Ibrahim ibn Ismail ibn Ahmad, Abu Ishaq, the pillar of Islam al-Bukhari al-Saffar, a Hanafi jurist and ascetic called 'al-Zahid'. Al-Zarkali mentions his death in 534 AH, corresponding to 1139 AD, but does not mention his year of birth. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}
 
-## Career
-He was from Bukhara and died there; he was severe in curbing sultans, and the sultan Sanjar banished him to Marw {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}.
+## His Biography
+He was from Bukhara and died there. He was severe in suppressing the sultans, and Sultan Sanjar exiled him to Marw. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}
 
-## Works
-His writings include Kitab al-Sunna wa-l-jama'a and Talkhis al-adilla li-qawa'id al-tawhid, the latter in manuscript in the Awqaf collection of Baghdad, number 5233, and in al-Azhar, number 3316 {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}.
+## His Works
+Among his works are 'Kitab al-Sunnah wa al-Jama'ah' and 'Talkhis al-Adilah lil-Qawa'id al-Tawhid', the second manuscript in the Awqaf of Baghdad under number 5233 and in Al-Azhar number 3316. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}

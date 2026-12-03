@@ -2,16 +2,17 @@
 id: person/al-idrisi-muhammad-ibn-abd-allah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-idrisi-muhammad-ibn-abd-allah.md}
 ---
 ## Overview
-Abu Abd Allah Muhammad ibn Abd Allah ibn Idris, known as al-Idrisi, was a geographer who wrote the [[work/nuzhat-al-mushtaq|"Nuzhat al-Mushtaq fi ikhtiraq al-afaq"]] for King Roger II of Sicily. {cite:nuzhat-al-mushtaq-2002 p.4}
+Abu Abdullah Muhammad ibn Abdullah ibn Idris, known as al-Idrisi, was a geographer who wrote [[work/nuzhat-al-mushtaq|"The Pleasure of the Longing in Choosing Horizons"]] King Roger II is King of Sicily. {cite:nuzhat-al-mushtaq-2002 p.4}
 
-## The book and the king
-Al-Idrisi opens the book by praising the great king Roger, "the victorious by God's might", whom he calls king of "Sicily and Italy, Ankabarda and Calabria". He says that the king conquered lands to east and west. {cite:nuzhat-al-mushtaq-2002 p.4}
+## The Book and the King
+Al-Idrisi opens the book by praising the great King Roger, "the victorious by the power of God," whom he calls the King of "Sicily, Italy, Ancaparda, and Calabria." He says the king conquered the lands of the East and West. {cite:nuzhat-al-mushtaq-2002 p.4}
 
-## The date of completion
-Al-Idrisi says that the book was finished in the first ten days of the month that corresponds to Shawwal, in the year 548 AH. {cite:nuzhat-al-mushtaq-2002 p.7}
+## Expiration date
+Al-Idrisi says that the book was completed during the first ten days of the month corresponding to Shawwal, in the year 548 AH. {cite:nuzhat-al-mushtaq-2002 p.7}
 
-## Sicily in the book
-After describing the islands, al-Idrisi says that he will describe "Upper Sicily", which he calls "unique in its age for excellence and virtues". {cite:nuzhat-al-mushtaq-2002 p.588}
+## Sicily in the Book
+After describing the islands, Al-Idrisi says he will describe "Upper Sicily," which he describes as "unique in its era in terms of distinction and virtues." {cite:nuzhat-al-mushtaq-2002 p.588}

@@ -2,12 +2,12 @@
 id: person/abu-amr-al-zajjaji
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b14, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/375-376" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-amr-al-zajjaji.md}
 ---
 ## Summary
-Abu Amr Muhammad ibn Ibrahim al-Zajjaji was of Nishapuri origin and lived in [[place/mecca|Mecca]]. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 648 of [[work/hilyat-al-awliya|Hilyat al-Awliya]], among the gnostics whose days he says he reached. He records that al-Zajjaji made close to sixty pilgrimages, that in forty years of living in Mecca he never relieved himself inside the sanctuary, out of reverence for it, and that he died in 348 AH. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/375-376}
+Abu Amr Muhammad ibn Ibrahim al-Zajjaji, originally from Nishapur, resided [[place/mecca|Mecca]]. translate for him [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] In "[[work/hilyat-al-awliya|The ornament of the saints]]" (Biography 648) Among the gnostics whose days he said he met. It is mentioned that he performed Hajj nearly sixty times, stayed in Mecca for forty years without fulfilling his needs inside the Haram out of reverence for him, and that he died in 348. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/375-376}
 
-## Sayings
-Abu Bakr al-Razi relates, through an intermediary, his saying that in the Age of Ignorance people followed what minds and natures found good, and the Prophet brought them back to following revealed laws; a sound mind, for him, is one that finds good what the law finds good and finds ugly what it finds ugly. He used to say that God has allotted mercy to whoever cares about the affairs of his religion. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/376}
+## From his words
+Abu Bakr al-Razi narrates from him through his statement that people in the pre-Islamic era used to follow what their minds and nature desired, so the Prophet returned them to following the laws. The sound reason in his view is the one that approves what the Sharia deems desirable and despises what despises. He used to say that Allah has distributed mercy to those who care about the affairs of their religion. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/376}

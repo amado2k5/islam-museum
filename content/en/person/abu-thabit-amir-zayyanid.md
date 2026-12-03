@@ -2,12 +2,13 @@
 id: person/abu-thabit-amir-zayyanid
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-thabit-amir-zayyanid.md}
 ---
 ## Overview
-Abu Thabit Amir ibn Abd al-Rahman ibn Abi Yahya ibn Yaghmurasan, of the house of Zayyan. He shared with his brother Abu Said in regaining the kingdom of Tlemcen. {cite:tarikh-ibn-khaldun-ibar}
+Abu Thabit Amir bin Abd al-Rahman bin Abi Yahya bin Yaghmersan, from the House of Zayan. He participated with his brother Abu Sa'id in the restoration of the Kingdom of Tlemcen. {cite:tarikh-ibn-khaldun-ibar}
 
-## His career
-Ibn Khaldun says this was after the disaster at Kairouan in 748 AH. He met al-Nasir, the son of Sultan Abu Inan, in wars for which his campaigns are known. He and his brother fought the Maghrawa and seized their lands. The Hafsids then captured him in the region of Bejaia, but his nephew Abu Hammu Musa escaped from among them and reached Tunis. His affair ended when Sultan Abu Inan took Tlemcen and their kingdom there ended. {cite:tarikh-ibn-khaldun-ibar}
+## His Professional Career
+Ibn Khaldun says this happened after the Kairouan disaster in 748 AH. He met Al-Nasir, the son of Sultan Abu Anan, during wars for which his campaigns became famous. He and his brother fought the Magharawa and seized their lands. Then the Hafsids captured him in the Baja'a region, but his nephew Abu Hamu Musa escaped among them and reached Tunisia. His relationship ended when Sultan Abu Anan seized Tlemcen, and their kingdom there ended. {cite:tarikh-ibn-khaldun-ibar}
 
-This page belongs to the [[polity/zayyanid-tlemcen|Zayyanid state of Tlemcen]].
+This page belongs to [[polity/zayyanid-tlemcen|The Zayani State Tlemcen]].

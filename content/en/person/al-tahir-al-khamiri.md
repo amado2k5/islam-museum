@@ -2,9 +2,10 @@
 id: person/al-tahir-al-khamiri
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-tahir-al-khamiri.md}
 ---
-## Overview
-Al-Tahir al-Khamiri (1899–1973 CE), a Tunisian writer and scholar, born in the Bab Suwayqa quarter of the old city of Tunis in 1899. {cite:mawsuat-a3lam-ulama-adaba}
+## Ringkasan
+Tahar Al-Khamiri (1899–1973) adalah seorang penulis dan cendekiawan Tunisia, lahir di lingkungan Bab Souika di kota tua Tunis pada tahun 1899. {cite:mawsuat-a3lam-ulama-adaba}.
 
-His works, his life and his dates of birth and death from a second source need an additional source.
+Butuh sumber tambahan: karya-karyanya, biografi, tanggal lahir dan kematiannya dari sumber sekunder.

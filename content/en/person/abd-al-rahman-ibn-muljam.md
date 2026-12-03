@@ -2,18 +2,22 @@
 id: person/abd-al-rahman-ibn-muljam
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abd-al-rahman-ibn-muljam.md}
 ---
-## Overview
-Abd al-Rahman ibn Muljam al-Muradi, of the Kharijites. With al-Barak ibn Abd Allah he plotted the killing of [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] and [[person/muawiya-ibn-abi-sufyan|Mu'awiya]]. {cite:tabari-tarikh-abu-al-fadl j.5 p.143} {cite:tabari-tarikh-abu-al-fadl j.5 p.144}
+## Summary
+Abd al-Rahman ibn Muljam al-Muradi from the Kharijites. He plotted with al-Birk ibn Abdullah to kill [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] و [[person/muawiya-ibn-abi-sufyan|Muawiya]]. {cite:tabari-tarikh-abu-al-fadl j.5 p.143} {cite:tabari-tarikh-abu-al-fadl j.5 p.144}
 
-## The agreement
-According to al-Suyuti, the three swore in Mecca to kill the commanders on the night of the seventeenth of Ramadan. Ibn Muljam went to [[place/kufa|Kufa]] and struck Ali on the forehead with the sword as he came out calling to the prayer, and he died on Sunday night. {cite:tarikh-khulafa-minhaj-1434 p. 295-296}
+## Agreement
+According to Al-Suyuti, the three in Mecca pledged to kill the princes on the night of the seventeenth of Ramadan. Ibn Muljam then headed to [[place/kufa|Kufa]], and Ali struck his forehead with a sword when he went out to call for prayer, and he died on Sunday night. {cite:tarikh-khulafa-minhaj-1434 p. 295-296}
 
-Al-Suyuti says that he fell in love with a Kharijite woman called Qatam, and gave her three thousand dirhams and a slave and a singing-girl as dowry. {cite:tarikh-khulafa-minhaj-1434 p. 295-296}
+Al-Suyuti mentions that he fell in love with a Kharijite woman named Qatam, so he gave her three thousand dirhams, a slave, and a slave. {cite:tarikh-khulafa-minhaj-1434 p. 295-296}
 
-## According to al-Mas'udi
-Al-Mas'udi says that he was of the Tujib and counted among the Murad, that he chose Ali in the agreement on the three commanders, and that he proposed to Qatam, his cousin's daughter. {cite:muruj-al-dhahab p. 701-704}
+## At Al-Masoudi
+Al-Mas'udi mentions that he was among the Tajibs and their commanders in Murad, and that he chose Ali to agree on the three princes and proposed to Qatam, his cousin. {cite:muruj-al-dhahab p. 701-704}
 
 ## What happened to him
-Al-Suyuti says that his limbs were cut off and he was burned. {cite:tarikh-khulafa-minhaj-1434 p. 295-296} Al-Mas'udi relates the details. {cite:muruj-al-dhahab p. 701-704}
+Al-Suyuti mentions that his limbs were cut off and burned. {cite:tarikh-khulafa-minhaj-1434 p. 295-296} Al-Masoudi recounts the details of this. {cite:muruj-al-dhahab p. 701-704}
+
+## In the Encyclopedia of Islamic Content
+The card mentions that Abd al-Rahman ibn Muljam al-Muradi was the killer of Ali ibn Abi Talib, and it says he reached the pre-Islamic era, migrated during the caliphate of Umar, and studied under Mu'adh ibn Jabal, becoming a reader and a man of jurisprudence and worship. He then witnessed the conquest of Egypt and settled there. He was among Ali's followers and witnessed Siffin with him, then rebelled against him and pledged to kill him. It is narrated that he went to Kufa and sought help from a man named Shabiba al-Ashja'i, and that they ambushed behind the door through which Ali would exit for the dawn prayer on the night of the 17th of Ramadan. Shabib struck him and missed him, and Ibn Muljam struck him, hitting the front of his head. Al-Mughira ibn Nawfal threw a velvet at him and caught him. It says he was killed after killing Ali in 40 AH {cite:islamenc 108/10307}.

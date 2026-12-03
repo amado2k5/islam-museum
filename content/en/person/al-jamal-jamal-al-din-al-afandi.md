@@ -2,13 +2,14 @@
 id: person/al-jamal-jamal-al-din-al-afandi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-jamal-jamal-al-din-al-afandi.md}
 ---
-## Overview
-Abu al-Fuyudat Muhammad ibn Hamid al-Din ibn Mahmud ibn Muhammad ibn Jamal al-Din al-Afandi, a Sufi shaykh from a family of scholars. He followed the Khalwati order and was known as al-Afandi. {cite:mawsuat-a3lam-ulama-adaba}
+## Summary
+Abu al-Fayudat Muhammad ibn Hamid al-Din ibn Mahmoud ibn Muhammad ibn Jamal al-Din al-Afandi was a Sufi sheikh from a scholarly family. He was a follower of the al-Halwatiyya order and was known as al-Afandi. {cite:mawsuat-a3lam-ulama-adaba}
 
 ## Death
-The data of the encyclopaedia give his death as 899 AH (1494 CE). {cite:mawsuat-a3lam-ulama-adaba}
+The encyclopedia's data mentions his death in 899 AH (1494 AD). {cite:mawsuat-a3lam-ulama-adaba}
 
-## What the sources do not give here
-The data of this page give neither his country nor his works. It needs an additional source.
+## What the sources do not mention here
+This page does not include data from his country or his publications. Needs an additional source.

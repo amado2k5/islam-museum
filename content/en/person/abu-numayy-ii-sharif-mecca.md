@@ -2,17 +2,18 @@
 id: person/abu-numayy-ii-sharif-mecca
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-numayy-ii-sharif-mecca.md}
 ---
 
 ## Summary
 
-The Amir Abu Numay Muhammad ibn Barakat II ibn Muhammad ibn Barakat ibn Hasan ibn Ajlan al-Hasani, Amir of Mecca. He was born in 910 AH and remained Amir of Mecca for many years. He shared rule with his father before the latter's death and then ruled alone after him. {cite:shadharat-dhahab p. 424-425}.
+Prince Abu Nu'ma Muhammad ibn Barakat II ibn Muhammad ibn Barakat ibn Hasan ibn Ajlan al-Hasani, Emir of Mecca. He was born in 910 AH and remained Emir of Mecca for many years. He shared power with his father before his death and later ruled alone. {cite:shadharat-dhahab p. 424-425}.
 
-## Command and removal
+## Driving and removal
 
-He was removed from office a year after the reign of Selim began. His cousin Idris shared power with him, and then he returned to the amirate of Mecca until he died on the day of Ashura. {cite:shadharat-dhahab p. 425}.
+He was dismissed from his position a year after Salim's rule began. His cousin Idris shared power with him, then returned to the Mecca emirate until he died on the day of Ashura. {cite:shadharat-dhahab p. 425}.
 
-## His description in al-Nur al-Safir
+## His description in the light the ambassador
 
-The author of al-Nur al-Safir said: "I have not seen in Mecca an amir more eloquent than him, nor more skilled, nor more excellent in eloquence, nor finer in composing verse, nor more lasting in prose, nor more tender of heart, nor of lower repute." He was distinguished by many good qualities. {cite:shadharat-dhahab p. 425}.
+The author of Al-Nur Al-Safir said: "I have never seen in Mecca a prince more eloquent, nor more skillful or eloquent, nor more beautiful in composing poetry, nor more lasting in prose, nor more tender-hearted, nor less of stature." He was distinguished by many good qualities. {cite:shadharat-dhahab p. 425}.

@@ -2,14 +2,18 @@
 id: person/al-miqdad-ibn-amr
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-miqdad-ibn-amr.md}
 ---
 
-## Summary
-Al-Miqdad ibn Amr al-Bahrani, adopted by al-Aswad ibn Abd Yaghuth al-Zuhri so that he became known as al-Miqdad ibn al-Aswad; among the earliest to Islam {cite:tabaqat-ibn-sad} {cite:ibn-hisham-sira}.
+## Ringkasan
+Al-Miqdad ibn Amr al-Bahrani, diadopsi oleh al-Aswad ibn Abd Yaghut al-Zuhri hingga ia dikenal sebagai al-Miqdad ibn al-Aswad; salah satu Islamis awal {cite:tabaqat-ibn-sad} {cite:ibn-hisham-sira}.
 
-## His role at Badr
-He was one of the Islamic army's two horsemen and was given command of the left wing {cite:mubarakpuri-raheeq p. 205}. At the [[event/badr-council|council]] in the valley of Dha Afran he rose after Abu Bakr and Umar and spoke his famous words: we will not tell you as the Children of Israel told Musa "go, you and your Lord, and fight" — but "were you to march with us to Bark al-Ghimad we would fight beside you until you reach it"; the Prophet prayed for good for him {cite:mubarakpuri-raheeq p. 209}.
+## Perannya dalam Badr
+Ia adalah salah satu dari dua ksatria di tentara Islam dan mengambil alih komando sayap kiri {cite:mubarakpuri-raheeq p. 205}. dalam [[event/badr-council|Dewan]] Di Wadi al-Dhu'afran ia berdiri di belakang Abu Bakr dan Umar dan mengucapkan kata-kata terkenalnya: Kami tidak akan memberitahu kalian, seperti yang dikatakan Anak-anak Israel kepada Musa: "Pergilah, kau dan Tuhanmu, dan berperang" — sebaliknya, "Jika kau ikut bersama kami ke Barak al-Ghamad, kami akan bertempur bersama kau sampai kau sampai kepadanya"; Nabi berdoa demi kebaikannya {cite:mubarakpuri-raheeq p. 209}.
 
-## After Badr
-He lived into Uthman's caliphate and died at al-Jurf near Medina in year thirty-three, on the well-known account {cite:tabaqat-ibn-sad}.
+## Setelah Badr
+Ia tinggal di kekhalifahan Uthman dan meninggal di Al-Jurf dekat Madinah pada tahun ketiga puluh tiga, menurut catatan terkenal {cite:tabaqat-ibn-sad}.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyatakan bahwa ia dikenal sebagai Al-Miqdad bin Al-Aswad Al-Kindi karena ia tumbuh di Hajar Al-Aswad bin Abd Yaghuth dan dikaitkan dengannya. Meskipun garis keturunan aslinya adalah Al-Miqdad bin Amr Al-Bahrani, beberapa orang mengatakan Al-Hadrami, dan bahwa ia telah lama memeluk Islam serta menikah dengan Diba'ah bint Al-Zubayr bin Abdul Muttalib. {cite:islamenc 108/10271}.
