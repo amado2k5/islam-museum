@@ -2,8 +2,8 @@
 id: event/conquest-of-ubulla
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/conquest-of-ubulla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/conquest-of-ubulla.md}
 ---
 ## Genel Bakış
 Al-Baldhouri şöyle anlatıyor [[person/utba-ibn-ghazwan|Utbah bin Ghazwan]] mağara [[place/ubulla|Al-Aboula]] Zorla ele geçirdi. Umar'a buranın Bahreyn, Umman, Hindistan ve Çin'in limanı olduğunu yazdı ve mektubu Nafi ibn al-Haris el-Tahafi ile birlikte gönderdi. {cite:futuh-buldan-maarif-1407}

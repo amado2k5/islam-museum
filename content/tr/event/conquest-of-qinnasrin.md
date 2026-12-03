@@ -2,13 +2,13 @@
 id: event/conquest-of-qinnasrin
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/conquest-of-qinnasrin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/conquest-of-qinnasrin.md}
 ---
-## Özet
-Al-Baladhuri, [[person/abu-ubayda-ibn-al-jarrah|Ebu Ubayde']] nin Yarmuk'tan sonra Homs'a, oradan [[place/qinnasrin|da Qinnasrin]]'e yürüdüğünü, [[person/khalid-ibn-al-walid|Halid bin el-Velid liderliğinde anlatır]]. Halkı onunla savaştı, ardından kalelerine sığındılar ve barış aradılar, o da Hums Antlaşması'nda olduğu gibi onları barıştırdı. {cite:futuh-buldan-maarif-1407 p.197}
+## Genel Bakış
+Al-Baldhouri, seni fırlattıktan sonra anlatır [[person/abu-ubayda-ibn-al-jarrah|Abu Ubaida]] Homs'a gitti, sonra da [[place/qinnasrin|Qanasrin]], ile [[person/khalid-ibn-al-walid|Halid bin el-Velid]] Öncülerinin başında. Halkı onunla savaştı, sonra kalelerine sığındı ve barış istedi, böylece Homs'a benzer koşullarda onlarla barış yaptı. {cite:futuh-buldan-maarif-1407 p.197}
 
-## Uzlaşma iptali
-Qinnasrin'de Tanukh'a hazır bulundu. Ebu Ubeyde onları İslam'a davet etti ve bazıları İslam'ı benimsedi. Banu Salih bin Halvan, Hristiyan tarafında Kuda'a'ya yerleşti. Sonra Qinnasrin halkının isyan ettiğini duydu ve [[person/al-simt-ibn-al-aswad|Al-Samt ibn Al-Aswad al-Kindi'yi]] kuşatıp fethetmesi için gönderdi. {cite:futuh-buldan-maarif-1407 p.197}
+## antlaşmanın ihlali
+Kansirin reisi Tanukh'tandı. Ebu Ubeyde onları İslam'a çağırdı ve bazıları onu benimsedi, El-Kaide'den Banu Salih bin Halwan ise Hristiyan kaldı. Sonra Qansirin halkının antlaşmayı ihlal ettiğini öğrendi ve onlara karşı gönderdi [[person/al-simt-ibn-al-aswad|Al-Samt bin Al-Aswad Al-Kindi]], kuşatıp esir aldı. {cite:futuh-buldan-maarif-1407 p.197}
 
-Ebu Ubeyde, günümüz Halep halkını [[concept/jizya|cizye ile]] barıştırdı, ardından İslam'a geçti. Fetih, [[event/conquest-of-syria|Levant'ın fethi kapsamındadır]]. Tarih yaklaşık ve türetilmiştir.
+Abu Ubaida, Halep'e gelen insanlarla barış yaptı [[concept/jizya|Jizya]], ve daha sonra Müslüman oldu. Al-Fath bir parçasıdır [[event/conquest-of-syria|Suriye İşgali]]. Tarih yaklaşık ve türevdir.

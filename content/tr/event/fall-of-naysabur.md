@@ -2,16 +2,16 @@
 id: event/fall-of-naysabur
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/fall-of-naysabur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/fall-of-naysabur.md}
 ---
-## Özet
-Abdullah ibn Amir [[person/abd-allah-ibn-amir|]], Nişapur şehri [[place/nishapur|Abarşehr']] i aylarca kuşattı. Sonra Müslümanlar gece girdi ve yöneticilerini servetle barıştırdı. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+[[person/abd-allah-ibn-amir|عبد الله بن أمير]] محاصرة أبارشهر، وهي مدينة [[place/nishapur|نيشابور]]، لأشهر. ثم دخل المسلمون الشارع ليلا، وأبرم حاكمه السلام معهم من أجل المال. {cite:futuh-buldan-maarif-1407}
 
-## Kuşatma ve giriş
-Şehrin her mahallesinde ona bir adam atanmıştı. Bir mahallenin sahibi, Müslümanların içeri girmesi şartıyla güvenlik istedi ve kendisine bu yardım verildi. Gece onları içeri aldı ve kapıyı açtılar. {cite:futuh-buldan-maarif-1407}
+## الحصار والدخول
+كل حي من المدينة كان عليه رجل يجلس فوقه. طلب سيد أحد الأحياء المرور الآمن مقابل السماح للمسلمين بالدخول، وتم الموافقة. أدخلهم ليلا، وفتحوا البوابة. {cite:futuh-buldan-maarif-1407}
 
-## Uzlaşma
-Marzuban, bir grupla El-Kahanduz'da tahkim edildi, bu yüzden güvenlik aradı. İbn Amir, onu tüm Nişapur ile barıştırarak bir miktar parayla uzlaştırdı: bin dirhem ve buna yedi yüz bin denir. {cite:futuh-buldan-maarif-1407}
+## السلام
+لجأ الحاكم إلى القلعة مع مجموعة وطلب المرور الآمن. عقد ابن أمير السلام معه من أجل جميع سكان نيشابور، على مبلغ يدفع: مليون درهم، ويقال أيضا سبعمائة ألف. {cite:futuh-buldan-maarif-1407}
 
-Kays ibn al-Haytham al-Sulami [[person/qays-ibn-al-haytham|Nişapur'u fethettiğinde İbn Amir vali olarak]] atandı. {cite:futuh-buldan-maarif-1407}
+وعندما استلم ابن أمير الباب، عينه [[person/qays-ibn-al-haytham|قيس بن الهيثم السلامي]] فوق نيشابور. {cite:futuh-buldan-maarif-1407}

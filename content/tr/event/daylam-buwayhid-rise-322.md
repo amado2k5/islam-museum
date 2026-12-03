@@ -2,14 +2,14 @@
 id: event/daylam-buwayhid-rise-322
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/daylam-buwayhid-rise-322.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/daylam-buwayhid-rise-322.md}
 ---
-## Özet
-322 Hicri'de, Mardavij'in sahabeleri, [[person/ali-ibn-buya|Ali bin Beyah komutanları arasında yer alarak İsfahan'a]] girdi. Büyük servet elde etti, ardından halife yardımcısı Muhammed bin Yakut'u yendi ve Persleri ele geçirdi. {cite:tarikh-khulafa-minhaj-1434 p. 598}
+## Genel Bakış
+322 Hicri yılında, erkekler [[person/mardawij-ibn-ziyad|Murdoge]] İsfahan'a girdim ve [[person/ali-ibn-buya|Ali bin Buya]] Ordunun komutanlarından biriydi. Büyük bir para ele geçirdi, ardından halifenin yardımcısı Muhammed bin Ya'qub'u yendi ve Persleri ele geçirdi. {cite:tarikh-khulafa-minhaj-1434 p. 598}
 
-## Haberler
-El-Suyuti, [[person/mardawij-ibn-ziyad|Mardavic'in]] Ali'yi Karkh'tan para koparması için gönderdiğini ve Ali'nin beş yüz bin dirhem kopardığını belirtir. Sonra Hamadhan'a geldi, kapılarını kapattı, onlarla savaştı, zorla fethetti, insanları öldürdü ve ardından Şiraz'a geçti. Horasan ve Pers halifelikten çıkarıldı. {cite:tarikh-khulafa-minhaj-1434 p. 598}
+## Hesap
+Al-Suyuti, Marduj'un Karkh'tan parayı alması için Ali'yi gönderdiğini ve onun beş yüz bin dirhem aldığını söyler. Sonra Hamaden'e geldi, oradaki adam kapıları kapattı, onlarla savaştı, zorla ele geçirdi ve Jamuda'yı öldürdü, ardından Şiraz'a gitti. Halifelik yönetiminden Horasan ve İran. {cite:tarikh-khulafa-minhaj-1434 p. 598}
 
-## Romanlar
-Al-Suyuti, babalarının kökeni ve çocuklarının dünyaya sahip olduğu şeklinde yorumlanan bir vizyon ile Ali'nin Şiraz'da bulduğu hazineler hakkında anlatımlar aktarır. Bunlar tek bir kaynaktan gelen ve ek kaynaklar gerektiren raporlardır. {cite:tarikh-khulafa-minhaj-1434 p. 598}
+## Raporlar
+Al-Suyuti, Buyidlerin kökeniyle ilgili raporlar anlatır; bu rüya, oğullarının dünyaya hükmedeceği anlamına gelir ve Ali'nin Şiraz'da bulduğu hazineler vardır. Bunlar tek bir kaynaktan alınan anlatımlardır ve ek bir kaynak gerektirir. {cite:tarikh-khulafa-minhaj-1434 p. 598}
