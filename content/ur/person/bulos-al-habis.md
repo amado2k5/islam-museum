@@ -2,8 +2,8 @@
 id: person/bulos-al-habis
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/bulos-al-habis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/bulos-al-habis.md}
 ---
 ## خلاصہ
 پال دی ہابس، کاتب راہب، قاہرہ کے قریب پہاڑ حلوان کی ایک غار میں رہتا تھا—کہا جاتا ہے کہ وہ اس دانا کا خزانہ پایا اور اسے غریبوں اور ہر معاشرے میں معزز لوگوں کے ساتھ بانٹا، یہاں تک کہ اس کی شہرت پھیل گئی؛ وہ ضبط کرنے والوں کو چھ لاکھ دینار کی بڑی رقم دیتا تھا، اس کے علاوہ جو وہ غریبوں کو دیتا تھا۔ {cite:wafayat-ayan}

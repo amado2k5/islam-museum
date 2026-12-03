@@ -2,13 +2,14 @@
 id: person/andrea-doria
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/andrea-doria.md}
 ---
 ## خلاصہ
-[[person/charles-v|چارلس پنجم]] کے عہد میں بحیرہ روم کے مسیحی بیڑے کا سردار، صلابی کے قول میں {cite:dawlat-uthmaniyya-salabi p. 216}۔
+بحیرہ روم میں حکمرانی کے تحت مسیحی بیڑے کا کمانڈر [[person/charles-v|چارلس پنجم]]، منفی کے اظہار کے مطابق {cite:dawlat-uthmaniyya-salabi p. 216}.
 
-## قیدیوں کا چال
-جب اسے معلوم ہوا کہ سلطان [[person/sulayman-al-qanuni|سلیمان]] نے اسپین پر حملے کا ارادہ کیا اور [[person/khayr-al-din-barbarossa|خیر الدین]] کو الجزائر سے طلب کیا، تو اس نے الجزائر میں مسیحی قیدیوں میں مشہور کیا کہ ہسپانوی حکومت حملہ کر کے انہیں چھڑائے گی؛ وہ خوش ہوئے اور بغاوت کی — جس پر خیر الدین نے انہیں قتل کرایا، اور صلابی اسے 940ھ/1533ء کے سفر سے پہلے الجزائر محفوظ کرنے کے لیے مفاد عامہ کا کام بتاتا ہے {cite:dawlat-uthmaniyya-salabi p. 216}۔
+## قیدیوں کا جادو
+یہ سنو، سلطان۔ [[person/sulayman-al-qanuni|سلیمان]] اسپین پر حملے کا شیڈول تھا اور اسے بلایا گیا [[person/khayr-al-din-barbarossa|خیرالدین]] الجزائر سے، وہاں کے عیسائی قیدیوں میں ہسپانوی حملے کے بارے میں گردش کرنے لگا تاکہ انہیں آزاد کیا جا سکے؛ وہ خوشی منائے اور بغاوت کی—اور خیر الدین نے انہیں پھانسی دی، جسے الپاسابی نے 940/1533 میں روانگی سے پہلے عوامی مفاد کے لیے احتیاطی اقدام قرار دیا {cite:dawlat-uthmaniyya-salabi p. 216}.
 
-## خیر الدین کے راستے میں
-جب خیر الدین برویز پہنچا تو وہاں کے لوگ خوش ہوئے جنہیں دوریا کے حملے کا خوف تھا — اور دوریا اس کی آمد سن کر دور ہٹ گیا {cite:dawlat-uthmaniyya-salabi p. 216-217}۔
+## خیرالدین کے راستے پر
+جب خیر الدین پریویزا پہنچا، تو اس کے لوگ خوش ہوئے، جتنا کہ ڈوریا کے حملے سے خوفزدہ تھے—جو اپنی آمد کی خبر سن کر پیچھے ہٹ گیا {cite:dawlat-uthmaniyya-salabi p. 216-217}.

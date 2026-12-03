@@ -2,10 +2,11 @@
 id: person/badr-al-mutadidi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/badr-al-mutadidi.md}
 ---
 ## جائزہ
-امیر بدر معتضدی، خلیفہ معتضد کے آزاد کردہ غلام اور اس کے لشکروں کے سالار، صفدی کے بقول 289ھ کو قتل ہوئے جو تقریباً 902ء بنتا ہے ⁦(اخذ کردہ تبدیلی)⁩ {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}۔
+شہزادہ بدر المعتدی، جو خلیفہ المعتدی کے آزاد کنندہ اور اس کی فوجوں کے کمانڈر تھے، 289 ہجری میں، تقریبا 902 عیسوی ⁦(اس کی ماخوذ تبدیلی)⁩ میں مارے گئے، الصفدی کے مطابق {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}.
 
-## سیرت
-صفدی لکھتے ہیں کہ مکتفی نے انہیں طلب کیا تو وہ ڈر گئے، مکتفی نے انہیں امان بھیجی مگر غداری کی اور وہ باندھ کر قتل کیے گئے {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}۔ وہ اپنے آقا کی طرف سے دمشق اور اصبہان کی امارت پر مقرر ہوئے اور عادل اور اچھی سیرت والے تھے {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}۔ صفدی ابو نعیم سے نقل کرتے ہیں کہ وہ نیک اور مستجاب الدعوات تھے {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}۔ ان کے قتل کی خبر وہ مکتفی باللہ علی بن احمد کے ترجمے کے حوالے کرتے ہیں اور کہتے ہیں کہ «البدریہ» اور «باب بدر» انہی کی طرف منسوب ہیں {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}۔
+## زندگی
+الصفدی کہتے ہیں کہ المقتاطفی نے انہیں بلایا اور وہ خوفزدہ ہو گئے۔ المقتفی نے انہیں حفاظت کا وعدہ دیا، پھر انہیں دھوکہ دیا اور سرد خون سے قتل کر دیا گیا {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}. انہوں نے دمشق اور اصفہان پر اپنے آقا کے فائدے کے لیے حکومت کی، اور انصاف پسند اور خوش اخلاق تھے {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}. الصفدی نے ابو نعم کا ذکر کیا، جسے انہوں نے ایک نیک انسان قرار دیا جس کی دعائیں قبول ہوئیں۔ {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}. وہ اپنے قتل کی کہانی کو المقتفی باللہ علی ابن احمد کے داخلی راستے سے منسوب کرتے ہیں اور کہتے ہیں کہ البدریہ اور باب بدر ان کے نام پر رکھے گئے {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}.

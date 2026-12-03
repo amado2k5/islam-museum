@@ -2,15 +2,16 @@
 id: person/eretna
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/eretna.md}
 ---
 
-## خلاصہ
-ارتنا ایک مغل امیر تھے اور روم کی سرزمین میں بنو ارتنا کی سلطنت کے بانی، جیسا کہ ابن خلدون نے «العبر» میں ذکر کیا {cite:tarikh-ibn-khaldun-ibar}۔
+## جائزہ
+ایریٹنا، ایک منگول کمانڈر اور رومی زمینوں میں ایرتند ریاست کے بانی، جیسا کہ ابن خلدون نے "ال-ایبار" میں ذکر کیا ہے۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## سلطنت کا قیام
-وہ بنو ہلاکو کی حکومت کے آخری دور میں روم کے علاقوں کے شحنہ مقرر ہوئے۔ جب ابو سعید کی وفات کے بعد معاملات بگڑے تو انہوں نے قیصریہ اور سیواس میں خودمختاری اختیار کر لی {cite:tarikh-ibn-khaldun-ibar}۔
+## ریاست کا قیام
+ہولاگوئڈ خاندان کے اختتام پر انہیں رومی زمینوں کا شہنا ⁦(فوجی گورنر)⁩ مقرر کیا گیا۔ جب ابو سعید کی موت کے بعد ان کے معاملات میں افراتفری پھیل گئی، تو وہ قیصریہ اور سیواس میں اپنی حکومت میں آزاد ہو گئے۔ {cite:tarikh-ibn-khaldun-ibar}
 
-انہوں نے اس میں اقصرا، ملطیہ اور سمیساط کے علاقے بھی شامل کیے، اور وہ حصے بھی جو انہیں ارمنیوں کی سرزمین سے حاصل ہوئے {cite:tarikh-ibn-khaldun-ibar}۔
+اس نے اکسرے، مالاتیا، اور ساموساتا کی زمینیں شامل کیں، نیز آرمینیا سے حاصل کی گئی زمینیں بھی۔ {cite:tarikh-ibn-khaldun-ibar}
 
-ان کے بعد ان کے بیٹے علاء الدین ارتنا نے حکومت سنبھالی، پھر ان کی اولاد نے، یہاں تک کہ ترکمان ریاستوں کے عروج میں ان کی حکومت ختم ہو گئی {cite:tarikh-ibn-khaldun-ibar}۔
+ان کے بیٹے علاءالدین ارتانا نے ان سے حکومت وراثت میں حاصل کی، اور ان کے پوتے پوتیاں ان کے جانشین بنے یہاں تک کہ ترکمان ریاستوں میں ان کی حکمرانی ختم ہو گئی۔ {cite:tarikh-ibn-khaldun-ibar}

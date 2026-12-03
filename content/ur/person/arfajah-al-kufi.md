@@ -2,14 +2,14 @@
 id: person/arfajah-al-kufi
 lang: ur
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b48, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/135" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/arfajah-al-kufi.md}
 ---
 ## خلاصہ
-عرفجہ کوفی، قانتین میں مشہور اور عابدوں میں معروف، جو رات کو نماز میں جاگتے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو نعیم]] نے «[[work/hilyat-al-awliya|حلیۃ الاولیاء]]» کی دسویں جلد میں ⁦(نمبر 482)⁩ صفحہ 135 پر ان کا ترجمہ لکھا ہے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135}
+عرفات الکوفی، جو مذہبی اور عبادت گزاروں میں جانے جاتے تھے، جو ساری رات نماز پڑھتے تھے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو ہاں]] وہ اسے والیم دس میں نوٹس دیتا ہے [[work/hilyat-al-awliya|العولیہ حلیات]], صفحہ 135 پر۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135}
 
-## بھائیوں کی ملاقات اور والدہ کا خواب
-کوفہ کا ایک جوان، جو عبادت میں لگا رہتا اور جسے عرفجہ کہتے تھے، رات کو نماز پڑھتا تھا۔ ایک رات اس کے کچھ بھائیوں نے اسے ملنے بلایا، تو اس نے اپنی والدہ سے اجازت مانگی اور انہوں نے اجازت دے دی۔ بڑھیا نے کہا: رات ہوئی، میں سو رہی تھی کہ کچھ لوگ میرے پاس کھڑے ہوئے اور کہنے لگے: اے عرفجہ کی ماں، تم نے آج رات ہمارے امام کو کیوں اجازت دی؟ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135}
+## اس کا اپنے بہن بھائیوں سے ملاقات اور اس کی ماں کا خواب
+کوفہ کا ایک نوجوان جو عبادت میں مخلص تھا، جس کا نام عرفہ تھا، رات کو نماز پڑھتا تھا۔ ایک رات، اس کے کچھ بھائیوں نے اسے اپنی زیارت کے لیے مدعو کیا، تو اس نے اپنی ماں سے اجازت مانگی اور اس نے اجازت دی۔ بوڑھی عورت نے کہا: جب رات ہوئی اور میں سو رہی تھی، مرد میرے اوپر کھڑے ہو کر بولے: اے ماں عرفہ، تم نے آج رات امام کیوں دیا؟ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135}
 
-نوٹ: خواب کا بیان اسکین میں یہاں کٹا ہوا ہے، اور اس کے بعد کا جواب صفحہ پر موجود نہیں۔
+نوٹ: خواب کی کہانی اس مرحلے پر اسکین میں کٹ جاتی ہے، اور درج ذیل جواب صفحے پر دستیاب نہیں ہے۔

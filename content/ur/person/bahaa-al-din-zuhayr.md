@@ -2,8 +2,8 @@
 id: person/bahaa-al-din-zuhayr
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/bahaa-al-din-zuhayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/bahaa-al-din-zuhayr.md}
 ---
 ## خلاصہ
 ابو الفضل زہیر ابن محمد بن علی ابن یحییٰ، جنہیں بہاء الدین کہا جاتا تھا؛ شاعر اور مصنف، جنہیں ان کے استاد بہت عزت دیتے تھے، صرف اچھے مقصد کے لیے مداخلت کرتے تھے اور فراخدلانہ ثالثی سے بہت فائدہ اٹھاتے تھے؛ ان کی پہلی تعریف 605 میں دمیاطہ کی بندرگاہ پر ہوئی، اور وہ موصل گئے بطور نمائندہ بادشاہ کے پاس۔ {cite:wafayat-ayan}
