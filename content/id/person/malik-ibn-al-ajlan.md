@@ -2,15 +2,15 @@
 id: person/malik-ibn-al-ajlan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/malik-ibn-al-ajlan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/malik-ibn-al-ajlan.md}
 ---
 
-## Ringkasan
-Malik ibn al-Ajlan al-Salmi al-Khazraji berasal dari [[group/al-khazraj|Khazraj]], dan ia tinggal [[place/medina|di Yathrib]] sebelum Islam. {cite:kamil-ibn-al-athir p.487-488}
+## Ikhtisar
+Malik bin Al-Ajlan Al-Sulaymi Al-Khazraji, dari [[group/al-khazraj|Khazraj]], yang tinggal di [[place/medina|Yathrib]] Sebelum Islam. {cite:kamil-ibn-al-athir p.487-488}
 
 ## Pembunuhan Para Takdir
-Ibn al-Athir menceritakan bahwa ketika saudara perempuannya menikah, ia mengatakan bahwa ia akan memasuki Pittiyun Yahudi sebelum suaminya. Malik menyerangnya dan membunuhnya, lalu melarikan diri ke Levant. {cite:kamil-ibn-al-athir p.487-488}
+Ibn al-Athir menceritakan bahwa ketika saudara perempuannya menikah, ia mengatakan akan masuk ke desa Yahudi Petayoun sebelum suaminya. Malik masuk dan membunuhnya, lalu melarikan diri ke Suriah. {cite:kamil-ibn-al-athir p.487-488}
 
-## Dampaknya
-Abu Jubayla al-Khazraji mencari perlindungan bersamanya dan bersumpah tidak akan menyakiti Tayyib sampai orang Yahudi Yathrib dipermalukan. Ibn al-Athir menganggap pembunuhan Fatinid sebagai kemenangan pertama Ansar atas kota tersebut. {cite:kamil-ibn-al-athir p.487-488}
+## Warisannya
+Abu Jubayla al-Khazraji mencari perlindungan kepadanya dan bersumpah tidak akan menyentuh parfum itu sampai orang Yahudi Yathrib dipermalukan. Ibn al-Athir menganggap pembunuhan orang Fatinit sebagai kemenangan pertama bagi Ansar atas kota tersebut. {cite:kamil-ibn-al-athir p.487-488}

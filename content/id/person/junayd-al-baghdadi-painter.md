@@ -2,12 +2,12 @@
 id: person/junayd-al-baghdadi-painter
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/junayd-al-baghdadi-painter.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/junayd-al-baghdadi-painter.md}
 ---
 ## Ringkasan
-Junayd al-Baghdadi adalah seorang pelukis yang bekerja di [[person/ahmad-jalayir|kompleks Sultan Ahmad al-Jalayiri]], dan Nora Tetli kemungkinan dikaitkan dengan semua [[object/khamsa-khvaju-kirmani-bl-add-18113|naskah gambar puisi Khwaju Kermani]] (Baghdad 1396 M), sebagai prasasti pada salah satu gambar (folio 45b) yang dikaitkan dengan dirinya dan Sultan Ahmad. {cite:titley-persian-miniature-painting-1983 p. 27}
+جنايد البغدادي رسام يعمل في [[person/ahmad-jalayir|مجمع السلطان أحمد الجلاييري]]، ومن المرجح أن نورا تتلي مرتبطة بكل [[object/khamsa-khvaju-kirmani-bl-add-18113|صورة لخواجو كرماني]] ⁦(بغداد 1396 ميلادي)⁩، كنقش على إحدى الصور ⁦(الورقة 45ب)⁩ المرتبطة به وبسلطان أحمد. {cite:titley-persian-miniature-painting-1983 p. 27}
 
-## Apa yang diketahui tentang dia
-Dost Muhammad [[person/dust-muhammad-haravi|menyebutkan]] bahwa Junaida adalah murid fotografer Shams al-Din, yang bekerja di bawah asuhan Owais (wafat 1374 M), dan Titlei mengatakan bahwa tidak ada yang diketahui tentang dirinya kecuali ini. {cite:titley-persian-miniature-painting-1983 p. 27}
+## ما هو معروف عنه
+دوست محمد [[person/dust-muhammad-haravi|ذكرات]] وأن جنايدة كانت تلميذة للمصور شمس الدين، الذي عمل تحت رعاية أويس ⁦(توفي 1374 ميلادي)⁩، ويقول تايتلي إنه لا يعرف عنها سوى هذا. {cite:titley-persian-miniature-painting-1983 p. 27}
