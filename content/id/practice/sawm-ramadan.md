@@ -2,8 +2,8 @@
 id: practice/sawm-ramadan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/practice/sawm-ramadan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/practice/sawm-ramadan.md}
 ---
 ## Ringkasan
 Ramadan adalah nama bulan yang terkenal, dan dikatakan bahwa ketika mereka memindahkan nama bulan, mereka menamainya sesuai dengan waktu kejadian, bertepatan dengan hari-hari panas Ramadan; bulannya dikonfirmasi dengan melihat bulan sabitnya; jika itu tidak memungkinkan, berarti dengan menyelesaikan Sha'ban. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8986}
@@ -93,3 +93,9 @@ dan berkata [[person/muhammad-mutawalli-al-shaarawi|Al, Shaarawi]] Segala perbua
 
 ## Dalam Oxford Dictionary of Islam
 Entri dalam Kamus tentang Pilar adalah puasa Ramadan, bulan kesembilan tahun lunar, sebagai pilar keempat, dan dirumuskan sebagai menahan diri dari makanan, minuman, dan keintiman dari matahari terbit hingga terbenam sepanjang bulan. Puasa dibaca sebagai tanda kesadaran moral dan pengorbanan suci dari keinginan tubuh demi Tuhan, serta pengingat akan kelaparan orang miskin melalui kelaparan. {cite:oxford-dictionary-of-islam e1859}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa di antara syarat puasa Ramadan adalah Islam, pubertas, intelektual, dan kemampuan. Niat wajib dilakukan pada malam sebelum fajar untuk puasa wajib, dan sah untuk berniat puasa sukarela di siang hari. Kartu ini juga membahas pembatalan puasa, termasuk hubungan seksual. Kartu ini menentukan siapa yang diizinkan untuk memutus puasa, termasuk orang sakit dan pelancong, dan harus menebusnya. {cite:islamenc 114/20796} {cite:islamenc 114/20797} {cite:islamenc 114/20798} {cite:islamenc 114/20799}
+
+## Dalam Ensiklopedia Konten Islam: Kartu Lain
+Kartu lain mendefinisikan puasa sebagai penolakan seorang Muslim terhadap apa yang membatalkan puasanya, seperti makan, minum, dan berhubungan seks dari fajar hingga matahari terbenam, dengan tujuan mendekatkan diri kepada Allah. Puasa Ramadan dianggap sebagai pilar besar yang tanpanya pembangunan Islam tidak dapat dibangun dengan baik, dan kartu ini didedikasikan untuk memutus puasa pada hari Ramadan tanpa alasan di antara dosa-dosa besar. {cite:islamenc 114/22414} {cite:islamenc 114/22488}

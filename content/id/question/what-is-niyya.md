@@ -2,17 +2,17 @@
 id: question/what-is-niyya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/question/what-is-niyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/question/what-is-niyya.md}
 ---
 
-## Jawaban Singkat
-Niat adalah niat dari mana tindakan dilakukan, dan dalam hadits yang terkenal, tindakan dinilai berdasarkan niat. Para ulama membedakan antara niat yang digunakan untuk membedakan satu sama lain dari tindakan ibadah, dan niat yang digunakan untuk mengetahui aspek pengabdian.
+## Jawaban singkatnya
+Niat adalah niat dan tujuan dari mana tindakan itu berasal. Hadits terkenal mengatakan bahwa tindakan dibentuk oleh niat. Para ulama membedakan antara niat, yang membedakan suatu tindakan ibadah dari yang lain, dan niat yang mengetahui tujuan untuk mendekatkan diri kepada Tuhan.
 
-## Jawaban yang sangat rinci
-Niat: niat dan kehendak dari mana suatu tindakan dilakukan. Disebutkan dalam hadits otentik bahwa tindakan dilakukan melalui niat {cite:sahih-al-bukhari 1}, dan maknanya dirinci dalam pengantar [[concept/niyya|niat]].
-Niat menggabungkan ibadah dan ketulusan, dan salah satu maknanya adalah apa yang diperjelas dalam pengantar dengan membedakan tindakan ibadah satu sama lain.
-Siapa pun yang ingin melihat dampaknya dalam tindakan ibadah, seperti shalat dan puasa, memulai dengan awal [[practice/salah|salat]] dan awal [[practice/sawm-ramadan|puasa di Ramadan]].
+## Jawaban rinci
+Niat adalah niat dan kehendak dari mana tindakan itu berasal. Hadis otentik mengatakan bahwa tindakan dibentuk oleh niat {cite:sahih-al-bukhari 1}. Input ke [[concept/niyya|Niat]] Maknanya dijelaskan secara rinci.
+Niat menggabungkan ibadah dan ketulusan. Salah satu maknanya adalah apa yang dijelaskan dalam pengantar tentang membedakan antara tindakan ibadah satu sama lain.
+Siapa pun yang tertarik melihat dampaknya terhadap tindakan ibadah seperti doa dan puasa dapat mulai dengan masuk ke [[practice/salah|Doa]] dan input pada [[practice/sawm-ramadan|Puasa Ramadan]].
 
 ## Apa yang tidak disebutkan di sini
-Detail dan ketidaksepakatan ditambahkan dalam entri yang ditautkan.
+Detail dan ketidaksesuaian ditambahkan dalam entri terkait.

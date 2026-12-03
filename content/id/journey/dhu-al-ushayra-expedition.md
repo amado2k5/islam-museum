@@ -2,16 +2,16 @@
 id: journey/dhu-al-ushayra-expedition
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/journey/dhu-al-ushayra-expedition.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/journey/dhu-al-ushayra-expedition.md}
 ---
-## Ringkasan
-Nabi [[person/muhammad|berangkat]] di Jumada al-Awwal pada tahun 2 H dalam seratus lima puluh tahun, atau dikatakan dua ratus, dari para emigran untuk menghadang bangkai Quraisy yang kembali dari Levant. Ia tiba di suku ini dan mendapati bahwa karavan telah melewatkannya beberapa hari. {cite:mubarakpuri-raheeq p.199-200}
+## Ikhtisar
+Pada hari Jumat Al-Ula tahun kedua AH, [[person/muhammad|Sang Nabi]] Ia berangkat bersama seratus lima puluh emigran, atau dikatakan dua ratus, untuk mencegat karavan Quraisy yang kembali dari Suriah. Ia tiba di Dhu al-Ashira dan mendapati bahwa karavan telah melewati sana selama beberapa hari {cite:mubarakpuri-raheeq pp.199-200}.
 
-## Jalan
-Mereka menunggang tiga puluh unta mengejar mereka. Dan Dhu al-'Ishrah di daerah Yanbu. {cite:mubarakpuri-raheeq p.199-200}
+## Jalur
+Mereka menunggang tiga puluh tiga unta secara bergantian. Dhu al-Ishra terletak di wilayah Yanbu {cite:mubarakpuri-raheeq pp.199-200}.
 
 ## Hasil
-Selama kampanye ini, perjanjian non-agresi dibuat dengan Banu Madlij dan Damra. Karavan ini menjadi penyebab Pertempuran Besar Badr. {cite:mubarakpuri-raheeq p.199-200}
+Dalam kampanye ini, ia menandatangani perjanjian non-agresi dengan Banu Madlij dan Damra. Karavan ini menjadi alasan terjadinya Pertempuran Badr al-Kabir {cite:mubarakpuri-raheeq pp.199-200}.
 
-Peristiwa yang sama terjadi dalam [[event/expedition-of-dhu-al-ushayra|Pertempuran Dhu al-Ashira]].
+Peristiwa yang sama dijelaskan sebagai [[event/expedition-of-dhu-al-ushayra|Kampanye Dhu al-Ashira]].
