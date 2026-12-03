@@ -2,51 +2,61 @@
 id: person/rabia-yalcin
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/rabia-yalcin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/rabia-yalcin.md}
 ---
-## Résumé
-Rabia Yalçın est une créatrice de haute couture turque née à Adana en 1967, l'un des noms les plus reconnus de la couture turque ; Le Muslim 500 la classe parmi les figures influentes des arts et de la culture. {cite:muslim500-rabia-yalcin} {cite:wikipedia-rabia-yalcin}
+## Aperçu
+Rabaa Yalçın est un créateur de haute couture turc né à Adana en 1967. Il est l'un des noms les plus reconnus de la mode de haute couture turque ; Les musulmans le considèrent comme l'une des cinq cents figures influentes de l'art et de la culture. {cite:muslim500-rabia-yalcin} {cite:wikipedia-rabia-yalcin}
 
 ## Carrière
-Elle est entrée dans la mode à Istanbul dans les années 1990, construisant une maison de couture réputée pour ses vêtements de soirée ornés à la main et ses robes de mariée, et exposant des collections en Turquie et à l'étranger ; sa maison a habillé des célébrités, des premières dames et — selon les articles de presse — la regrettée princesse Diana. {cite:wikipedia-rabia-yalcin}
+La mode d'Istanbul a commencé à émerger dans les années 1990, lorsque les maisons de haute couture étaient connues pour leurs robes de soirée et leurs mariées brodées à la main, présentant des collections en Turquie et à l'étranger ; la maison portait des tenues de célébrités et de premières dames, et — selon les rapports de presse — la regrettée princesse Diana. {cite:wikipedia-rabia-yalcin}
 
 ## Style
-Sa signature relie les motifs d'héritage ottoman et anatolien — ornements calligraphiques et floraux, riches broderies — aux silhouettes de haute couture contemporaine, la plaçant dans la tradition turque de la mode héritage-revival. {cite:wikipedia-rabia-yalcin}
+Sa signature mêle décorations d'héritage ottomane et anatolienne — calligraphie, ornements floraux et riches broderies — avec des pièces de haute couture contemporaine, la plaçant dans la tradition de la mode turque qui renouvelle le patrimoine. {cite:wikipedia-rabia-yalcin}
 
-## Rôle public
-Au-delà de l'atelier, elle est apparue comme commentatrice de mode télévisée et juge de concours en Turquie, et sa marque a servi d'ambassadrice de la mode turque lors de présentations internationales. {cite:wikipedia-rabia-yalcin}
+## Rôles généraux
+Avec l'opératrice, elle est apparue comme pendentif de mode et juge dans des émissions de compétition télévisées turques, et sa marque est devenue l'ambassadrice de la mode turque lors de forums internationaux. {cite:wikipedia-rabia-yalcin}
 
-## Évaluation
-On lui attribue le mérite d'avoir maintenu une ligne de couture à influence ottomane à travers des décennies de changements de la mode turque et d'avoir porté la couture turque dans les garde-robes diplomatiques et royales ; le musée rapporte des évaluations attribuées, sans verdict. {cite:wikipedia-rabia-yalcin} {cite:muslim500-rabia-yalcin}
-
-
-## Collections et piste d'atterrissage
-Elle présente des collections de couture à l'international — Paris, Londres, New York et les semaines de la mode du Moyen-Orient — et est reconnue par les profils du secteur pour avoir aidé les semaines de mode grand public à prendre la couture modeste au sérieux en tant que catégorie. {cite:wikipedia-rabia-yalcin}
-
-## Clientèle de célébrités
-Ses robes ont habillé actrices, animateurs et mondains du Golfe ; la couverture médiatique des vêtements modestes sur le tapis rouge la mentionne souvent parmi les créatrices qui ont construit cette niche. {cite:wikipedia-rabia-yalcin}
-
-## Mouvement de la mode modeste
-Elle a rejoint le mouvement modeste de la mode à Istanbul dans les années 1990, exposant aux côtés des noms fondateurs de la couture turque tesettür, et reste l'une de ses ambassadrices les plus voyagées à l'étranger. {cite:wikipedia-rabia-yalcin} {cite:muslim500-rabia-yalcin}
-
-## Origines
-Née à Malatya en 1978, elle a étudié le design de mode et ouvert son atelier à Istanbul dans les années 1990 — faisant partie de la première vague de créateurs à construire une maison de couture autour de la tenue modeste. {cite:wikipedia-rabia-yalcin}
-
-## Le label Rabia Yalçin
-Les robes de soirée et la couture nuptiale de sa marque — silhouettes structurées jusqu'à la surface richement brodées — sont devenues des incontournables des mariages et cérémonies de la haute société du Golfe et de la Turquie. {cite:wikipedia-rabia-yalcin}
-
-## Pionnière de la couture modeste
-Les rétrospectives du secteur la placent parmi les créateurs qui ont prouvé que les tenues de soirée modestes pouvaient atteindre les prix de la haute couture et les scènes de la semaine de la mode, ouvrant la voie au marché mondial de la mode modeste des années 2010. {cite:wikipedia-rabia-yalcin} {cite:muslim500-rabia-yalcin}
-
-## Le domaine de la modeste couture
-La carrière de Rabia Yalçin couvre l'émergence de la haute couture modeste comme catégorie : elle a fait partie de la première vague de créateurs istanbuliens dans les années 1990 à construire une maison de couture autour de la tenue modeste, et les robes de soirée ainsi que la couture nuptiale de sa marque — silhouettes structurées jusqu'au sol richement brodées — sont devenues des incontournables des mariages de la haute société du Golfe et de la Turquie. Les rétrospectives du secteur la placent parmi les créateurs qui ont prouvé que les vêtements de soirée modestes pouvaient atteindre les prix de la haute couture et les étapes de la fashion week, ouvrant la voie au marché mondial de la mode modeste des années 2010. {cite:wikipedia-rabia-yalcin}
-
-## La liste des 500 musulmans
-Le Muslim 500 la classe parmi les musulmans les plus influents dans les arts et la mode, soulignant sa position de pionnière de la couture modeste turque et sa présence sur les podiums internationaux sur trois décennies. {cite:muslim500-rabia-yalcin}
+## Appréciation
+Le musée est reconnu pour la pérennité de la ligne de couture ottomane durant des décennies de transformation de la mode turque, apportant la couture turque aux cabinets diplomatiques et royaux ; le musée présente des évaluations faites sans jugement. {cite:wikipedia-rabia-yalcin} {cite:muslim500-rabia-yalcin}
 
 
+## Plateforme de collection et d'exposition
+La collection de couture a été présentée à l'international — Paris, Londres, New York et les Fashion Weeks du Moyen-Orient — et les profils du secteur ont reconnu soutenir la Fashion Week grand public en prenant la couture au sérieux avec modestie. {cite:wikipedia-rabia-yalcin}
 
-## Debout sur le terrain
+## Clients célèbres
+Ses robes sont portées par des actrices, des présentatrices et des femmes du Golfe ; la couverture médiatique des vêtements simples sur le tapis rouge la mentionne régulièrement comme l'une des créatrices qui ont construit ce domaine. {cite:wikipedia-rabia-yalcin}
 
-Dans la couture modeste, Rabia Yalçin se dresse comme un pionnier de la couture modeste turque, exposant à l'international depuis les années 1990 — une position qui explique l'ampleur de l'attention publique que cette carrière a attirée. La liste des 500 musulmans place Rabia Yalçin parmi les musulmans les plus influents de la génération actuelle dans ce domaine, reflétant à la fois la taille du public atteint par l'œuvre et la mesure dans laquelle la figure l'a représentée au-delà des cercles spécialisés. {cite:muslim500-rabia-yalcin}
+## Mouvements en mode simple
+Elle a rejoint le mouvement modeste de la mode à Istanbul dans les années 1990, posant aux côtés des noms fondateurs de la couture turque et reste l'une des ambassadries les plus souvent itinérantes à l'étranger. {cite:wikipedia-rabia-yalcin} {cite:muslim500-rabia-yalcin}
+
+## Actifs
+Née à Malatya en 1978, elle a étudié le design de mode et ouvert un atelier à Istanbul dans les années 1990 — faisant partie de la première vague de créateurs construisant des maisons de haute couture autour de vêtements simples. {cite:wikipedia-rabia-yalcin}
+
+## Alama Rabia Yalqin
+Sa robe de soirée emblématique et sa couture de mariage — denses broderies, étirées jusqu'au sol et découpées selon la structure — sont devenues une marque de fabrique des mariages et des célébrations dans les sociétés sophistiquées du Golfe et de la Turquie. {cite:wikipedia-rabia-yalcin}
+
+## Un leadership modéré simple
+La reconnaissance de l'industrie l'a placée parmi les créateurs qui avaient prouvé que la tenue de soirée modeste pouvait capter les prix de la haute couture et des podiums, ouvrant la voie au marché mondial de la mode modeste dans les années 2010. {cite:wikipedia-rabia-yalcin} {cite:muslim500-rabia-yalcin}
+
+## Domaine simple de la couture
+Le parcours de Rabia Yalçin s'est poursuivi vers la renaissance de la haute couture modeste dans une catégorie : elle faisait partie de la première vague de créateurs istanbuliens dans les années 1990 à construire des maisons de haute couture autour de robes modestes, et ses robes de soirée emblématiques ainsi que la couture de mariage — brodées denses, longues au niveau du sol et coupées avec la structure — sont devenues une marque de fabrique de la communauté nuptiale haut de gamme du Golfe et de la Turquie. La résurgence de l'industrie la place parmi les créateurs qui ont prouvé que les robes de soirée modestes peuvent conquérir les prix de la haute couture et les podiums de la fashion week, ouvrant la voie au marché mondial de la mode modeste dans les années 2010. {cite:wikipedia-rabia-yalcin}
+
+## Liste des 500 musulmans
+Muslim 500 le place parmi les musulmans les plus influents dans les domaines de l'art et de la mode, soulignant sa position innovante en tant que simple couture turque et sa présence internationale sur la scène depuis trois décennies. {cite:muslim500-rabia-yalcin}
+
+
+
+## Statut dans le domaine
+
+Rabia Yalçín se classe parmi les coutureistes modestes, pionnières de la couture turque modeste qui exposent à l'international depuis les années 1990 — une position qui explique le niveau d'attention du public que cette carrière a reçue. L'entrée de Muslim 500 place Rabia Yalçín parmi les musulmans les plus influents de la génération actuelle dans ce domaine, reflétant le large public atteint par cette œuvre et la mesure dans laquelle ce personnage se représente au-delà du cercle spécial. {cite:muslim500-rabia-yalcin}
+
+
+## Héritage et impact
+
+Le nom de Rabia Yalçin est actuellement enregistré parmi les figures musulmanes qui ont façonné la mode modeste ces dernières décennies ; son travail et sa visibilité ont atteint un point tel qu'elle est devenue une figure largement citée auprès du grand public, et pas seulement parmi les spécialistes. La sélection des 500 musulmans les plus influents de la liste reflète cette position, puisque la liste se base sur l'influence globale des personnalités dans leurs domaines, et non sur un critère unique. {cite:muslim500-rabia-yalcin}
+
+
+## Échos dans un public plus large
+
+Ce qui ressort dans la carrière de Rabia Yalchin, c'est son impact au-delà des simples publics de la haute couture pour atteindre un cercle plus large ; son nom est souvent mentionné dans la couverture médiatique publique à chaque fois que le secteur a grandi et évolué. Cela a fait d'elle l'une des figures les plus influentes du Muslim 500 selon les chiffres et les records ultérieurs. {cite:muslim500-rabia-yalcin}

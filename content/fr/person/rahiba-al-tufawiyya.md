@@ -2,17 +2,17 @@
 id: person/rahiba-al-tufawiyya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/rahiba-al-tufawiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/rahiba-al-tufawiyya.md}
 ---
 ## Résumé
-Rahiba fait partie des ascètes de [[place/basra|Bassorah]] dans [[work/sifat-al-safwa|Sifat al-Safwa]] (n° 609) ; elle était la mère d'Uthman ibn Sawda al-Tufawi, qui rapporte son histoire. {cite:sifat-al-safwa-tartusi-2012 p.716}
+Une nonne parmi les fidèles [[place/basra|Bassorah]] dans [[work/sifat-al-safwa|Caractéristique d'élite]] (Biographie 609), et elle fut la mère d'Uthman ibn Sawda al-Tafawi, qui raconta son histoire. {cite:sifat-al-safwa-tartusi-2012 p.716}
 
-## Sa prière à la mort
-Uthman raconte qu'alors qu'elle mourait, elle leva la tête vers le ciel et dit : « Ô mon trésor et mon réservoir, ô Toi sur qui je compte dans ma vie et, après ma mort, ne m'abandonne pas à la mort, ni ne me laisse seule dans ma tombe » ; puis elle mourut. {cite:sifat-al-safwa-tartusi-2012 p.716}
+## Prières au moment du décès
+Uthman raconta que, lorsqu'il mourait, il leva la tête vers le ciel et dit : Ô ma richesse et mon trésor, ô Toi qui dépends de moi dans ma vie et après ma mort, ne me quitte pas quand je mourrai, et ne me laisse pas seul dans ma tombe ; alors il meurt. {cite:sifat-al-safwa-tartusi-2012 p.716}
 
-## Le rêve de son fils
-Uthman allait à sa tombe chaque vendredi pour prier pour elle et demander pardon pour elle et pour les habitants des tombes ; il la vit en rêve et demanda comment elle allait, et elle répondit que la mort lui apportait une grande angoisse, qu'elle traversait un moment louable (barzakh), et lui ordonna de ne pas cesser de leur rendre visite et de prier pour eux, lui disant qu'elle recevait chaque vendredi la bonne nouvelle de sa venue, ce qui réjouissait elle et les morts autour d'elle. {cite:sifat-al-safwa-tartusi-2012 p.716}
+## La vision de son fils
+Uthman avait l'habitude de venir à sa tombe chaque vendredi pour prier pour lui et demander pardon pour lui et pour les habitants du tombeau. Il le vit en rêve et demanda de son état. Il a dit que la mort est une souffrance lourde et qu'il était au Barzakh loué. Il lui a conseillé de ne pas cesser de venir voir et de prier pour eux, et a dit qu'il se réjouirait de la nouvelle de son arrivée vendredi, afin de se réjouir et de réconforter ceux qui l'entouraient parmi les morts. {cite:sifat-al-safwa-tartusi-2012 p.716}
 
 ## Pour les jeunes visiteurs
-Rahiba était une mère dont le fils venait à sa tombe chaque vendredi pour prier pour elle ; il la vit en rêve, le remerciant et lui demandant de continuer.
+Une religieuse ou son fils venaient visiter sa tombe chaque vendredi et prier pour lui. Elle le voyait en rêve, disant merci et lui demandant de continuer.

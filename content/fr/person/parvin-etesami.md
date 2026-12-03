@@ -2,26 +2,26 @@
 id: person/parvin-etesami
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/parvin-etesami.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/parvin-etesami.md}
 ---
 
-# Parvin E'tesami
+# Parvin Etesami
 
-Parvin E'tesami (1907–1941), né Rakhshandeh E'tesami, était un poète iranien considéré comme la plus célèbre femme poétesse d'Iran, dont la courte vie a donné naissance à un Divan qui occupe une place permanente dans la littérature persane. {cite:wikipedia-parvin-etesami-en} {cite:wikipedia-parvin-etesami-fa}
+Parvin E'tesami (1907–1941), dont le vrai nom était Rakhshandeh E'tesami, était un poète iranien considéré comme l'un des poètes les plus célèbres d'Iran. Il laissa derrière lui un court recueil qui perdure dans la littérature persane. {cite:wikipedia-parvin-etesami-fa}{cite:wikipedia-parvin-etesami-en}
 
 ## Vie
 
-Elle est née à Tabriz le 16 mars 1907 — l'article anglais indique le 17 mars, une division révélée par les archives du musée — fille du journaliste et homme de lettres Yussef E'tesami, et a grandi à Téhéran, formée par son père à la littérature arabe et à la littérature persane classique. Elle fut diplômée de l'école Bethel d'Iran en 1924, refusa une invitation à donner des cours à la reine Pahlavi, et en 1934 épousa un cousin de son père, mariage dissous après dix semaines. Elle refusa une médaille d'État en 1936 et travailla quelques mois à la bibliothèque du Collège de formation des enseignants de Téhéran avant de mourir de la fièvre typhoïde à Téhéran le 4 avril 1941 — Iranica et Wikidata indiquent le 5 avril — et fut enterrée aux côtés de son père à Qom. {cite:wikipedia-parvin-etesami-en} {cite:iranica-parvin-etesami}
+Elle est née à Tabriz le 16 mars 1907 — et l'article anglais mentionne le 17 mars, une différence mentionnée dans les archives du musée — elle était la fille du journaliste et écrivain Yousef E'tesami, élevée à Téhéran, et a étudié la littérature arabe et perse classique auprès de son père. Elle fut diplômée de l'école iranienne Beit El en 1924, refusa une invitation à enseigner à la reine du palais Pahlavi, et en 1934 épousa la cousine de son père et se sépara après dix semaines. Elle refusa la médaille officielle en 1936, travailla pendant des mois à la bibliothèque de la Maison des Enseignants à Téhéran, puis mourut de la fièvre typhoïde à Téhéran le 4 avril 1941 — Iranica et Wikidata le 5 avril — et fut enterrée à côté de son père à Qom. {cite:wikipedia-parvin-etesami-fa}{cite:iranica-parvin-etesami}
 
-## Poésie
+## Ses cheveux
 
-Son Divan, publié pour la première fois en 1935 avec une introduction de Mohammad-Taqi Bahar et élargi après sa mort à 209 compositions et 5 606 distiches, suit des formes classiques. Sa plus grande part est la monazara, le poème de débat, aux côtés de fables et d'anecdotes dans lesquelles animaux, objets et abstractions débattent d'éthique, de connaissance, de justice sociale et de dignité des pauvres ; « Safar-e ashk » (Voyage d'une larme) est compté parmi les plus belles paroles perses. {cite:wikipedia-parvin-etesami-en} {cite:iranica-parvin-etesami}
+Son recueil de poésie fut publié pour la première fois en 1935 avec une préface de Muhammad Taqi Bahar, puis publié en version étendue après sa mort avec 209 poèmes et 5 606 vers sous forme classique. Son chapitre le plus important est le poème « Débat » et les récits symboliques, dans lesquels animaux, objets et objets abstraits dialoguent sur l'éthique, la science, la justice sociale et la dignité des pauvres ; son poème « Safar Ashk » (Le Voyage des larmes) est considéré comme l'un des meilleurs poèmes d'amour persans. {cite:wikipedia-parvin-etesami-fa}{cite:iranica-parvin-etesami}
 
-## Affiliation
+## A
 
-Son affiliation est enregistrée comme inconnue. Aucun des articles Wikipédia ne mentionne sa religion, l'entrée d'Iranica ne mentionne aucune affiliation, et Wikidata n'a aucune valeur religieuse ; les thèmes religieux et moraux du vers sont du répertoire, non de l'attestation. {cite:wikipedia-parvin-etesami-en} {cite:wikipedia-parvin-etesami-fa} {cite:iranica-parvin-etesami} {cite:wikidata-parvin-etesami}
+Ses archives d'affiliation sont inconnues. Un article Wikipédia ne mentionne pas sa religion, l'entrée Iranica ne mentionne aucune affiliation, et Wikidata n'accorde aucune valeur à la religion ; et le contenu religieux et moral de ses poèmes est constitué de produits littéraires, non de témoignages. {cite:wikipedia-parvin-etesami-en}{cite:wikipedia-parvin-etesami-fa}{cite:iranica-parvin-etesami}{cite:wikidata-parvin-etesami}
 
 ## Sources
 
-Cette entrée est construite à partir des archives de sources citées du registre des sources du musée (données/source/). Les faits ne sont énoncés que tels que les sources citées les donnent ; lorsqu'une source est muette, l'entrée est muette.
+Cet article est basé sur les notes de sources citées dans les notes de source du musée (données/source/). Les faits ne sont cités que comme sources ; si les sources ne sont pas citées, l'article reste muet.

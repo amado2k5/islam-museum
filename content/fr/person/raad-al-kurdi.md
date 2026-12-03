@@ -2,27 +2,27 @@
 id: person/raad-al-kurdi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/raad-al-kurdi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/raad-al-kurdi.md}
 ---
 ## Résumé
-Raad Muhammad Abd al-Rahman Salih al-Kurdi est un récitateur et hafiz kurde irakien du Coran, né à Kirkouk le 16 avril 1991. Il est devenu imam de la mosquée Imam al-Shafi'i à Kirkouk à l'âge de quinze ans et en demeure l'imam ; il est invité, notamment pendant le Ramadan, à diriger les prières dans les mosquées des Émirats, et il s'est fait connaître mondialement grâce aux récitations publiées sur sa chaîne YouTube. {cite:wikipedia-raad-al-kurdi-ur} {cite:wikipedia-raad-al-kurdi-ckb} {cite:wikidata-raad-al-kurdi}
+Raad Mohammed Abdul Rahman Saleh Al-Kurdi, lecteur et mémorisateur du Coran kurde irakien, est né à Kirkouk le 16 avril 1991. Il est devenu imam de la mosquée Imam Al-Shafi'i à Kirkouk à l'âge de quinze ans et en demeure l'imam. Il est particulièrement appelé pendant le Ramadan à diriger les prières dans les mosquées à travers les Émirats arabes unis, et il est devenu internationalement célèbre grâce aux lectures publiées sur sa chaîne YouTube. {cite:wikipedia-raad-al-kurdi-ur} {cite:wikipedia-raad-al-kurdi-ckb} {cite:wikidata-raad-al-kurdi}
 
-Aucun article Wikipédia en anglais ou arabe n'existe pour Raad al-Kurdi à la date de vérification (24 octobre 2026) ; cette entrée repose sur les articles Wikipédia en ourdou et sur le kurde sorani ainsi que sur son élément Wikidata — des sources plus minces que celles des autres dans cette voie, et l'entrée est en conséquence plus courte. {cite:wikipedia-raad-al-kurdi-ur} {cite:wikipedia-raad-al-kurdi-ckb}
+Raad Al-Kurdi ne dispose pas encore d'article sur Wikipédia en anglais ou en arabe à la date de vérification (24 octobre 2026) ; cette carte est basée sur des articles Wikipédia en ourdou kurde et sorani ainsi que sur des éléments Wikidata, dont les sources sont plus fines que les autres dans ce domaine, ce qui rend cette carte plus courte. {cite:wikipedia-raad-al-kurdi-ur} {cite:wikipedia-raad-al-kurdi-ckb}
 
-## Éducation et éducation
-Raad al-Kurdi a grandi à Kirkouk, dans la région du Kurdistan en Irak, et y réside. Enfant, il a participé à de nombreux concours du Coran et a remporté la première place dans plusieurs d'entre eux. À quinze ans, il est devenu imam de la mosquée Imam al-Shafi'i à Kirkouk, et il en est toujours l'imam. {cite:wikipedia-raad-al-kurdi-ur} {cite:wikipedia-raad-al-kurdi-ckb}
+## Jeunesse et éducation
+Raad Al-Kurdi a grandi à Kirkouk, dans la région du Kurdistan, en Irak, et y a vécu. Il a participé à de nombreux concours de Coran durant son enfance et a remporté la première place dans plusieurs d'entre eux. À quinze ans, il est devenu imam de la mosquée Imam Al-Shafi'i à Kirkouk et en est resté l'imam. {cite:wikipedia-raad-al-kurdi-ur} {cite:wikipedia-raad-al-kurdi-ckb}
 
-Il tient une ijaza dans la récitation du Coran, ayant récité l'intégralité du Coran au cheikh Ibrahim ibn Fadl al-Mashhadani avec une chaîne de transmission dans les récits de Hafs et de Shu'ba depuis Asim, et il est diplômé de l'Institut des Imams et Prédicateurs à Kirkouk. {cite:wikipedia-raad-al-kurdi-ur}
+Il obtint une licence de récitation coranique après avoir lu l'intégralité du Coran grâce à une série de transmissions du cheikh Ibrahim bin Fadl Al-Mashhadani dans la narration Hafs et Shu'bah d'Asim, et fut diplômé de l'Institut des imams et prédicateurs de Kirkouk. {cite:wikipedia-raad-al-kurdi-ur}
 
-## Imamat et portée
-Aux côtés de son imamat à Kirkouk, Raad al-Kurdi est invité de temps à autre — notamment pendant le Ramadan — à diriger des prières dans les Émirats, à la mosquée Ahmed al-Habbai à Dubaï et à la mosquée Sheikh Zayed à Abou Dhabi, tout en continuant comme imam des mosquées Imam al-Shafi'i et Bahesht (Paradis) à Solaymaniyeh, selon l'article sorani. {cite:wikipedia-raad-al-kurdi-ckb} {cite:wikipedia-raad-al-kurdi-ur}
+## Imamate et diffusion
+En plus de diriger les prières à Kirkouk, Raad Al-Kurdi est parfois appelé — surtout pendant le Ramadan — à diriger des prières aux Émirats arabes unis, dirigeant les prières à la mosquée Ahmed Al-Hubbay à Dubaï et à la mosquée Sheikh Zayed à Abou Dhabi, tout en servant simultanément comme imam de la mosquée Imam Al-Shafi'i et de Behesht (Ciel) à Souleimaniye, selon un article de Kurdi Sorani. {cite:wikipedia-raad-al-kurdi-ckb} {cite:wikipedia-raad-al-kurdi-ur}
 
-Sa voix s'est répandue dans le monde entier grâce à des extraits de récitation sur YouTube, dont certains ont été regardés par des millions selon l'article de Sorani, et le 1er janvier 2021, un film documentaire sur son histoire de vie et son parcours vers la récitation a été publié sur sa chaîne officielle, réalisé par Rawa Jamal. Wikidata enregistre 3,69 millions d'abonnés pour sa chaîne YouTube au 1er octobre 2025, et 2,65 millions d'abonnés avec quelque 344,5 millions de vues au 20 décembre 2020 ; ce sont des chiffres datés de la plateforme. {cite:wikipedia-raad-al-kurdi-ckb} {cite:wikidata-raad-al-kurdi}
+Sa voix s'est répandue dans le monde entier grâce à la lecture de clips sur YouTube, avec des millions de téléspectateurs selon l'article de Sorani. Le 1er janvier 2021, un film documentaire sur son parcours de vie et son parcours de lecture est sorti sur sa chaîne officielle, réalisé par Rawa Jamal. Wikidata comptait 3,69 millions d'abonnés sur sa chaîne YouTube au 1er octobre 2025, soit 2,65 millions d'abonnés et environ 344,5 millions de vues au 20 décembre 2020 ; voici le chiffre historique de la plateforme. {cite:wikipedia-raad-al-kurdi-ckb} {cite:wikidata-raad-al-kurdi}
 
-Sa chaîne YouTube officielle (@RadMohammad) diffuse ses récitations à son public mondial ; le musée a vérifié le 25 octobre 2026 que la chaîne se présente comme « la chaîne officielle du récitateur Raad Muhammad al-Kurdi ». {cite:youtube-radmohammad}
+Sa chaîne YouTube officielle (@RadMohammad) diffuse ses lectures à un public mondial, et le 25 octobre 2026, le musée a vérifié que la chaîne se présente comme la « chaîne officielle des lecteurs de Raad Mohammed Al-Kurdi ». {cite:youtube-radmohammad}
 
 ## Références
-- Wikipédia en ourdou, « رعد محمد الکردی », révision du 13 mars 2025.
-- Wikipédia kurde sorani, « ڕەعد کوردی », révision du 20 février 2023.
-- Wikidata item Q56871542.
+- Article Wikipédia en ourdou « Raad Muhammad Al-Kurdi », examiné le 13 mars 2025.
+- Article Wikipédia Kurdi Sorani « Kurdish Thunder », évalué le 20 février 2023.
+- Un Q56871542 Wikidata.

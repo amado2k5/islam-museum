@@ -2,15 +2,15 @@
 id: person/qadim-al-daylami
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/qadim-al-daylami.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/qadim-al-daylami.md}
 ---
 ## Résumé
-Qadim al-Daylami fréquenta Fudayl ibn Iyad et ses pairs et suivit sa voie d'humilité et de soumission. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] lui donne l'avis 474 dans le dixième volume de [[work/hilyat-al-awliya|Hilyat al-Awliya]], à la page 131. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
+Qadim al-Daylami accompagna al-Fudayl ibn Iyad et ses compagnons, et suivit la voie de l'humilité et du respect. Biographie [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Dans la dixième partie "[[work/hilyat-al-awliya|Ornement pour saint]]» (Traduction 474) à la page 131. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
 
-## Fudayl sur celui qui est content de Dieu
-Qadim dit : J'ai demandé à Fudayl ibn Iyad, qui est satisfait de Dieu. Il a dit : celui qui ne souhaite pas être autre que la place dans laquelle Il l'a placé. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
+## Des paroles de gentillesse dans cet état
+Qadim a dit : J'ai demandé à Al-Fudayl ibn 'Iyad : Qui est satisfait d'Allah ? Il a répondu : Une personne qui n'aime pas être dans une position autre que celle dans laquelle elle est placée. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
 
-## Les paroles du moine
-Un adorateur de Boukhara, connu sous le nom d'Abu al-Hasan, qui vint à eux, raconta : un moine me dit un jour : en vérité, les membres de ceux qui travaillent et cherchent Dieu sont coupés en proportion de leur connaissance de Sa majesté, et en vérité, la peine et la lassitude sont légères pour eux dans ce qu'ils espèrent : l'entrée dans Sa protection et l'espoir d'atteindre Son plaisir. J'ai dit : admonestez-moi. Il dit : les admonestations sont en nous et en vous ensemble, et notre admonition est la faiblesse des corps après la force et l'échéance des cadres après la vigueur. Puis il dit : le changement des états au fil des heures ; et puis vient la fin des temps fixés et l'arrêt des travaux. Puis il pleura. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
+## L'Histoire du moine
+Un dévot vint leur voir à Boukhara, connu sous le nom d'Abu al-Hasan, et lui dit : Un moine me dit un jour : Avec la vérité que les chaînes de ceux qui cherchent Allah ne se sont pas brisées selon leur connaissance de Sa grandeur, et par la vérité de ce que les chercheurs assiduels et fatigués leur ont donné, même s'ils espèrent entrer dans Sa puissance et espérent accomplir Sa volonté. Il dit : Je dis : Réprimandez-moi. Il dit : L'avertissement est en nous et parmi vous ensemble, et si notre avertissement est faible après la force, et les membres faibles après l'épreuve. Puis il dit : Les conditions changent au fil des heures, puis la fin de la vie et la fin des actes. Il pleura. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
