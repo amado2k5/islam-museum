@@ -1,0 +1,38 @@
+id: dec-20261203-479
+kind: decision
+date: 2026-12-03
+expires_at: 2027-12-03
+question_hash: d651dac9cff3
+lane: graph-api
+class: process
+modality: repo
+domain: governance
+mode: conservative
+question: "On 3 December 2026 the validator on main reported 67 errors, all in Urdu pages landed that day by the Word translation batches (content(ur): 150 pages in Urdu via Word, batches 2 to 40), so the Validate workflow failed on every pull request and no site build could succeed. How should main be repaired without waiting for the translation lane: by changing rules, by removing pages, or by restoring earlier text?"
+options:
+  - teach the validator the Urdu spellings of the Sunni label, and put back the earlier Urdu text of each failing section and the fixed heading (chosen)
+  - raise the reading-level word limits for Urdu
+  - remove or revert the failing pages whole
+  - leave main failing until the translation lane repairs its own output
+evidence:
+  - "Full validator run on the branch merged with origin/main (49af15f00f8): 67 errors, all under content/ur/, 7,940 warnings; every failing file was last changed by a 'content(ur): 150 pages in Urdu via Word' commit"
+  - "41 errors 'the perspectives block must start with the Sunni entry': in all of them the Sunni entry is first; the label is only spelled the Urdu way (سنی, اہل السنۃ, اہل السنہ, اهل السنة), which the rule did not know, as it did not know French, Spanish, Turkish or Indonesian until each was added"
+  - "5 errors 'missing required invention headings: مراجع': the page's fixed heading came back from translation as حوالہ جات; every other Urdu invention page writes مراجع"
+  - "18 errors over the reading-level word limits and 3 with a word the children's rule bans (قتل) in a child level: 20 sections in 18 pages. For each, the Urdu text of the same section in the commit before the Word batch is within the limit and has no banned word. The Arabic originals are within the limits (for example 124 of 160 words where the Word text has 228 and the earlier Urdu 115)"
+  - "2 errors from the content-safety check (scripts/check-extremism.ts), seen once the validator itself passed: in content/ur/event/umar-adopts-hijri-calendar.md the Arabic for 'organising the state' had been translated as the name of a blocked organisation, and in content/ur/person/abu-ahmad-al-musawi.md 'the Talibids' (the descendants of Abu Talib) as another. The Urdu text of both sections before the Word batch is correct. One new paragraph of the second page (Ibn Khallikan on the office of naqib) had no earlier Urdu and carried the same mistranslation"
+  - "docs/agents/workflow.md section 6: errors on main that you did not cause are repaired in place by restoring from the last good version, with a clear commit message, without waiting for the original author"
+  - "docs/ai-change-gates.md section 5: never lower a rule to make a failure pass; founder feedback of 7 November 2026: no page is excluded or dropped without the founder"
+  - "Founder instruction of 3 December 2026: translation into Urdu is done only on the Windows laptop with Word; no new Urdu text was written for this repair"
+  - "Not repaired here: the translation batches still merge with failing checks, so new failures can arrive with the next batch; the importer should run these checks before it lands a page. Reported to the founder in chat the same day"
+status: recommended
+step: rule
+decision: "repair main in place: add the Urdu spellings to the Sunni-label rule (with tests); restore the fixed heading مراجع on 5 invention pages; put back the earlier Urdu text of 20 reading-level sections in 18 pages, keeping the rest of each Word translation; put back the earlier Urdu text of the two sections where the translation had produced a blocked name, and leave out the one new paragraph that carried the same mistranslation until it is translated again; no limit raised, no page removed, no Urdu text written"
+confidence: 0.8
+reversible: true
+rationale: "Recorded by hand, so it is not ledger authority: the repair was applied under the standing rule and is open to the founder's audit. A standing rule answers it (workflow section 6: restore from the last good version) and two others bound the choice (no rule is lowered; nothing is dropped without the founder). Recognising a language's own spelling of a label the rule already demands is not lowering it. Restoring 20 sections keeps a valid Urdu text on every page and removes nothing; the Word text of those sections stays in git history (the commits named above) for the translation lane to shorten or reword."
+rule: "docs/agents/workflow.md section 6 (repairing main) + docs/ai-change-gates.md section 5"
+review_sampled: true
+decided_by:
+  agent: Claude Code (Claude Fable 5.2)
+  pipeline: agent judgement, recorded by hand
+  ruleset: docs/agents/workflow.md section 6
