@@ -2,12 +2,12 @@
 id: concept/awwal-ma-yuhasab
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/awwal-ma-yuhasab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/awwal-ma-yuhasab.md}
 ---
 
-## Ringkasan
-Perhitungan pertama seorang hamba pada Hari Penghakiman adalah untuk doanya; jika baik, semua perbuatannya baik, dan jika rusak, maka tidak sah. {cite:jami-al-tirmidhi}.
+## Ikhtisar
+Catatan pertama tentang seorang hamba pada hari itu adalah doanya; jika benar, sisa perbuatannya sah, dan jika tidak sah, sisanya tidak sah. {cite:jami-al-tirmidhi}.
 
 ## Dalam Hadis
-Al-Tirmidhi menceritakan bahwa hal pertama yang akan dipertanggungjawabkan seorang hamba pada Hari Penghakiman atas perbuatannya adalah doanya {cite:jami-al-tirmidhi}. Dalam hadits Ibn Mas'ud menurut Al-Tirmidhi: Kaki putra Adam tidak akan bergerak dari Tuhannya pada Hari Penghakiman sampai dia dipertanyakan tentang lima hal: hidupnya, bagaimana dia menghabiskannya, masa mudanya, bagaimana dia menghabiskannya, di mana dia mendapatkannya, bagaimana dia menghabiskannya, dan apa yang dia lakukan dalam apa yang dia ketahui {cite:jami-al-tirmidhi}. Ibn Majah menyebutkan perhitungan doa mengenai apa yang akan dipertanggungjawabkan hamba pada Hari Kebangkitan {cite:sunan-ibn-majah}.
+Al-Tirmidhi mencatat bahwa hal pertama yang dihitung seorang hamba dalam sehari adalah doanya {cite:jami-al-tirmidhi}. Dalam riwayat Ibn Mas'ud di Al-Tirmidhi, kaki putra Adam tidak bergerak pada hari ia menunggu Tuhannya sampai ia ditanya tentang lima tahun: hidupnya dan bagaimana ia menghabisinya, masa mudanya dan bagaimana ia memakainya, kekayaannya—di mana ia mendapatkannya dan di mana ia menghabiskannya—dan apa yang ia lakukan dengan apa yang ia ketahui {cite:jami-al-tirmidhi}. Ibn Majah memegang akun doa di antara apa yang diminta dari para hamba {cite:sunan-ibn-majah}.

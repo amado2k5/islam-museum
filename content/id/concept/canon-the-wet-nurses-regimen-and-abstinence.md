@@ -2,14 +2,14 @@
 id: concept/canon-the-wet-nurses-regimen-and-abstinence
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/canon-the-wet-nurses-regimen-and-abstinence.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/canon-the-wet-nurses-regimen-and-abstinence.md}
 ---
 ## Ringkasan
-Ibn Sina memerintahkan wanita menyusui untuk berolahraga secara moderat dan makan makanan kimia yang baik, serta tidak melakukan hubungan seksual sama sekali, karena hal itu mengaduk darah menstruasi, merusak bau susu dan mengurangi jumlahnya, serta dia bisa hamil dan membahayakan kedua anak {cite:canon-ibn-sina-print-v1 p.209}.
+Anak yang menyusui merekomendasikan olahraga sedang, makan yang baik, dan tidak pernah berhubungan seks, karena merangsang darah menstruasi, merusak bau susu, mengurangi volumenya, dan dapat menyebabkan kehamilan yang membahayakan kedua bayi {cite:canon-ibn-sina-print-v1 p.209}.
 
-## Olahraga dan Makanan
-Ibu menyusui harus diinstruksikan untuk berolahraga secara moderat dan diberi kima yang baik {cite:canon-ibn-sina-print-v1 p.209}.
+## Olahraga dan Diet
+Ibu yang menyusui harus diminta untuk berolahraga secara moderat dan diberi makanan yang menghasilkan kimia yang baik {cite:canon-ibn-sina-print-v1 p.209}.
 
 ## Hubungan seksual dan kehamilan
-Jangan melakukan hubungan seksual sama sekali, karena hal ini menyebabkan darah menstruasi mengalir dari mereka, merusak bau susu dan mengurangi jumlahnya. Faktanya, dia bahkan bisa hamil, yang menyebabkan kerusakan besar bagi kedua anak. Adapun wanita yang menyusui, susu biasanya dialihkan dari susu ke nutrisi janin, sedangkan janin disebabkan oleh kekurangan nutrisi yang diterima akibat kebutuhan susu {cite:canon-ibn-sina-print-v1 pp.209-210}.
+Anda sebaiknya tidak pernah berhubungan seks, karena itu mengaduk darah menstruasi, yang merusak bau susu dan mengurangi jumlahnya, bahkan Anda mungkin ditoleransi, yang sangat merugikan kedua anak: untuk bayi karena sebagian kecil susu diubah untuk memberi makan janin, dan untuk janin karena menerima sedikit makanan karena bayi lain membutuhkan susu {cite:canon-ibn-sina-print-v1 pp.209-210}.

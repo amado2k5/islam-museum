@@ -2,14 +2,14 @@
 id: concept/canon-causes-of-weak-hard-and-soft-pulse
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/canon-causes-of-weak-hard-and-soft-pulse.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/canon-causes-of-weak-hard-and-soft-pulse.md}
 ---
 ## Ringkasan
-Ibn Sina mencantumkan variabel nadi: mereka melemah, mengeras, atau melunakkan {cite:canon-ibn-sina-print-v1 p.175}.
+Ibn Sina mencantumkan hal-hal yang membuat denyut jantung lemah, keras, atau lunak {cite:canon-ibn-sina-print-v1 p.175}.
 
 ## Kelemahan
-Penyebab denyut nadi lemah meliputi stres, insomnia, muntah, muntah, pencampuran yang buruk, olahraga berlebihan, pergerakan humor, kontak dengan organ yang sangat sensitif di dekat jantung, dan semua yang dianalisis {cite:canon-ibn-sina-print-v1 p.175}.
+Di antara penyebab perubahan denyut nadi yang lemah adalah kesedihan, insomnia, evakuasi, pindah tempat, suasana hati yang buruk, olahraga berlebihan, pergerakan humor dan organ-organ yang bertemu sensasi dan dekat jantung, serta segala sesuatu yang larut {cite:canon-ibn-sina-print-v1 p.175}.
 
-## Kekerasan dan Kelembutan
-Penyebab denyut nadi keras adalah kekeringan massa keringat, tingkat keparahannya, atau intensitas dingin beku. Denyut nadi dapat mengeras pada tukang kayu karena intensitas perjuangan dan perluasan organ ke arah alam. Penyebab kelembutan adalah faktor pelembap alami seperti makanan, atau faktor pelembap patologis seperti tetesan, atau yang tidak alami maupun tidak memuaskan, seperti mandi {cite:canon-ibn-sina-print-v1 p.175}.
+## Kekerasan dan kelembutan
+Penyebab kekerasan meliputi kekeringan bahan wadah, peregangan ekstrem, atau dingin beku yang parah; tukang kayu dapat mengalami denyut nadi kaku akibat usaha kerja mereka dan perpanjangan anggota tubuh mereka ke arah dorongan alam. Penyebab kelembutan adalah penyebab kelembapan alami, seperti makanan, penyebab patologis seperti jatuh, atau alami dan tidak memuaskan, seperti mandi {cite:canon-ibn-sina-print-v1 p.175}.

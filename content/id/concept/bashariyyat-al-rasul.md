@@ -2,14 +2,14 @@
 id: concept/bashariyyat-al-rasul
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/bashariyyat-al-rasul.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/bashariyyat-al-rasul.md}
 ---
 ## Ringkasan
-Al-Shaarawi percaya bahwa kemanusiaan Nabi sangat penting untuk penyelesaian pesan, karena Ia harus setara dengan umatnya agar menjadi teladan yang menerapkan metodologi yang ada di hadapan mereka. {cite:tafsir-sharawi-khawatir-scan p.196} {cite:tafsir-sharawi-khawatir-scan p.197}
+Al-Sharawi percaya bahwa kemanusiaan Nabi sangat penting untuk penyelesaian pesan: ia harus menjadi tipe bangsanya untuk menjadi teladan yang menerapkan metode di hadapan mereka. {cite:tafsir-sharawi-khawatir-scan p.196} {cite:tafsir-sharawi-khawatir-scan p.197}
 
-## Keberatan dari kaum kafir
-Al-Shaarawi menyampaikan keberatan kaum kafir terhadap kemanusiaan Nabi dengan ayat-ayat seperti ucapan-Nya dalam Surah Al-Furqan, menyebutkan bahwa rakyat Mekah mengenalinya atas kejujuran dan kepercayaannya sebelum pesan itu, sehingga keraguan mereka dibuat-buat. {cite:tafsir-sharawi-khawatir-scan p.196} {cite:tafsir-sharawi-khawatir-scan p.197}
+## Keberatan dari orang kafir
+Al-Sha'rawi menyampaikan keberatan kaum kafir terhadap kemanusiaan Nabi, mencatat bahwa Mekah mengenalnya sebagai orang jujur dan dapat dipercaya sebelum misinya, sehingga keraguan mereka dibuat-buat. {cite:tafsir-sharawi-khawatir-scan p.196} {cite:tafsir-sharawi-khawatir-scan p.197}
 
 ## Pendapat Penulis
-Ini adalah interpretasi Al-Shaarawi dan dikaitkan dengan dirinya. Pendapat lain tentang kemanusiaan Nabi belum disampaikan atau ditinjau.
+Ini adalah bacaan Al-Shaarawi dan dikaitkan dengannya. Tidak ada perspektif lain tentang kemanusiaan Nabi dalam halaman-halaman ini, dan belum diverifikasi.
