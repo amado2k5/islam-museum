@@ -1803,4 +1803,16 @@ sources:
       youtube: "not downloaded: the founder ruling of 21 Nov 2026 covers @muftimenkofficial only; a YouTube fallback for this speaker needs its own ruling"
     status: enabled
 
+  islamenc:
+    name: موسوعة المحتوى الإسلامي (islamenc.com) — encyclopedia cards
+    url: https://islamenc.com/ar/enc-cards
+    licence: "all rights reserved (footer); no licence or terms page (read 2 Dec 2026) — facts-only, card text never republished"
+    layer: copyrighted-reference
+    method: polite page reads with the lane script (scripts/harvest/islamenc/harvest_islamenc.py, standard library); the card list is taken from the site's own card sitemap (sitemap/cards-ar.xml), each card fetched once by id; raw HTML to the harvest workspace only
+    limits:
+      pause_seconds: 2.5
+      robots_txt: "read 2 Dec 2026: all allowed except /*/search, /*?q= and two test pages; no crawl delay; sitemap declared and read (2,756 Arabic card URLs, equal to the site's total)"
+      note: 'cite by card as {cite:islamenc <n>/<card id>}; nothing verbatim beyond 40-word quotes; operator of the site not established; founder authorised the harvest 2 Dec 2026'
+    status: enabled
+
 workspace: /Volumes/exmicroSD/islam-museum-harvest (symlinked from ~/islam-museum-harvest)
