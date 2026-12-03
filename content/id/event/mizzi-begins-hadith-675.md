@@ -2,11 +2,11 @@
 id: event/mizzi-begins-hadith-675
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/mizzi-begins-hadith-675.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/mizzi-begins-hadith-675.md}
 ---
 ## Ringkasan
-Al-Mizzi sendiri mencari hadis pada tahun pertama enam ratus tujuh puluh lima H dan berusia sekitar dua puluh satu tahun {cite:tarikh-islam-dhahabi p. 486} {cite:durar-kamina-jil-1993 4/457}. Ia berusia awal dua puluhan ketika mulai mendengarkan hadis dari para sheikh pada zamannya. Di antara teman sekelasnya adalah Taqi al-Din Ibn Taymiyyah, yang tetap menjadi teman seumur hidupnya {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.
+Al-Mizzi mulai meneliti hadits atas inisiatifnya sendiri pada awal tahun 675/1276 H, ketika usianya sekitar dua puluh satu tahun {cite:tarikh-islam-dhahabi p. 486} {cite:durar-kamina-jil-1993 4/457}; Di antara rekan-rekannya adalah Taqi al-Din ibn Taymiyyah, yang tetap menjadi sahabat seumur hidup {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.
 
-## Para Sheikh dan Pendengarnya
-Ia sebagian besar menceritakan dari para sahabat Ibn Tabarzd, Hanbal, Al-Kindi, Ibn al-Khuristani, dan lainnya. Ia juga mendengar buku-buku utama: Musnad, enam kitab, Kamus Agung, Seerah, Muwatta, Asketisme, Hilyat al-Awliya, Sunan al-Bayhaqi, Dalail al-Nubuwwah, dan Tarikh al-Khatib. Di antara buku-buku tersebut terdapat ribuan. Kepemimpinannya berpusat pada alif {cite:tarikh-islam-dhahabi p. 486-488} dan {cite:durar-kamina-jil-1993 4/457}. Ia juga belajar di bawah bimbingan Sheikh Muhyiddin al-Nawawi dan lainnya {cite:durar-kamina-jil-1993 4/457}.
+## Guru dan Ujian
+Ia mendengarkan secara intensif murid-murid Ibn Tabarzad, Hanbal, Al-Kindi, Ibn Al-Khuristani, dan lainnya yang serupa, serta mendengarkan buku-buku utama — Musnad, Enam Kitab, Kamus Agung, Seerah, Muwatta, Asketisme, Hiliyat al-Awliya, Sunnah al-Bayhaqi, Dalal al-Nubuwwah, Sejarah Pengkhotbah, selain ribuan ulama; jumlah gurunya mencapai hampir seribu {cite:tarikh-islam-dhahabi p. 486-488} {cite:durar-kamina-jil-1993 4/457} Di antaranya adalah Mohyeddin al-Nawawi {cite:durar-kamina-jil-1993 4/457}.

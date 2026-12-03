@@ -2,12 +2,12 @@
 id: event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada.md}
 ---
 
-## Ikhtisar
-Pada hari Ashura 294 H, Ibn Kayali berkumpul melawan al-Hadi di Sana'a. al-Hadi tidak melawannya dan meninggalkan Madinah menuju Sa'dah, sementara Ibn Kayyali tetap di Sana'a.
+## نظرة عامة
+في يوم عاشوراء 294 ه، حشد ابن كيالى ضد الهادي في صنعاء. لم يواجهه الهادي وغادر المدينة إلى سعدة، وبقي ابن كيالى في صنعاء.
 
 ## Detail
-Kitab ini menempatkan Asad ibn Abi Ya'four jauh di wilayah Hamdan, di mana ia bertahan selama perang, pada hari Ashura 294 H, mobilisasi Ibn Kayyali melawan al-Hadi di Sana'a. Al-Hadi tidak melawannya; ia meninggalkan Madinah menuju Sa'da, dan Ibn al-Kayyali tetap di sana. Tahun yang digunakan adalah 294 H, seperti yang tertera di halaman. Tanggal-tanggal yang digunakan dalam kitab ini adalah tanggal Hijriah.
+يضع الكتاب أسد بن أبي ياعفور بعيدا في منطقة حمدان، حيث أقام في الحرب الحربية، في ذلك الوقت، في يوم عاشوراء 294ه حشد ابن كيالى ضد الهادي في صنعاء. لم يواجهه الهادي؛ غادر المدينة إلى سعدا وبقي ابن كيالى هناك. السنة هي 294 ه، كما هو موضح في الصفحة. التواريخ المستخدمة في الكتاب هي تواريخ هجري.

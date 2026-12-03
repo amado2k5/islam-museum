@@ -2,14 +2,14 @@
 id: event/mecca-medina-war-601
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/mecca-medina-war-601.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/mecca-medina-war-601.md}
 ---
-## Ringkasan
-Pada tahun 601 H, terjadi perang antara Emir Mekah [[person/qatada-ibn-idris-al-alawi|, Qatadah al-Husayni]], dan Emir Madinah [[person/salim-ibn-qasim|, Salim ibn Qasim al-Husayni]], dengan banyak pertemuan dengan keduanya. {cite:kamil-ibn-al-athir p. 245}
+## Ikhtisar
+Pada tahun 601 H, perang pecah antara Emir Mekah, [[person/qatada-ibn-idris-al-alawi|Qatadah Al-Husseini]], dan Emir Madinah, [[person/salim-ibn-qasim|Salim bin Qasim Al-Husseini]], masing-masing dengan kekuatan besar. {cite:kamil-ibn-al-athir p. 245}
 
-## Berjalan kaki ke kota
-Qatadah pergi [[place/medina|ke Madinah]] untuk mengepung dan merebutnya. Salim menemuinya di Dhu al-Hulayfah, setelah mengunjungi ruang Nabi, berdoa di sana dan memohon. Qatadah dikalahkan, dan Salim mengikutinya ke Mekah dan mengepungnya di sana. {cite:kamil-ibn-al-athir p. 245}
+## Perjalanan menuju kota
+Para pemimpin berangkat ke [[place/medina|Kota]] untuk mengepung dan merebutnya. Sulaym menemuinya di Dhu al-Hulayfah, setelah mengunjungi kamar Nabi, di mana ia berdoa dan berdoa. Ia mengalahkan al-Qatadah, mengikuti Sulaym ke Mekah, dan mengepungnya di sana. {cite:kamil-ibn-al-athir p. 245}
 
 ## Kudeta
-Ibn al-Athir menceritakan bahwa Qatadah mengirim kepada para pangeran yang bersama Salim, tetapi ia merusak mereka, sehingga mereka berbalik kepadanya dan bersekutu dengannya. Salim pergi kembali ke Madinah, dan komando Qatadah menjadi kuat. {cite:kamil-ibn-al-athir p. 245}
+Ibn al-Athir menceritakan bahwa al-Qatadah mengirim surat kepada para komandan bersama Sulaym dan membalikkan mereka melawannya. Mereka berdiri di sisinya dan bersekutu dengannya. Sulaym kembali ke Madinah, dan posisi al-Qatadah kembali diperkuat. {cite:kamil-ibn-al-athir p. 245}

@@ -2,12 +2,12 @@
 id: event/ibrahim-ibn-khalaf-is-killed-at-tuhrani-after-setting-out-for-mount-bayt-dhakhar-in-292-ah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/ibrahim-ibn-khalaf-is-killed-at-tuhrani-after-setting-out-for-mount-bayt-dhakhar-in-292-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/ibrahim-ibn-khalaf-is-killed-at-tuhrani-after-setting-out-for-mount-bayt-dhakhar-in-292-ah.md}
 ---
 
-## Ringkasan
-Ibrahim ibn Khalaf meninggalkan Al-Kadra pada Muharram 292 H untuk mencapai Gunung Beit Dhikhar, tetapi ia dibunuh oleh Ubayd Li Adnan, pemilik tempat itu, saat Tahrani, dan kemudian mengirimkan kepalanya kepada keluarganya.
+## نظرة عامة
+ينطلق إبراهيم بن خلف من القادرة في محرم 292 ه إلى جبل بيت ذخار. يقتله خدم عدنان، سيد المكان، في الطهراني ويرسل رأسه إلى الموالي.
 
 ## Detail
-Ibrahim ibn Khalaf berangkat ke Muharram pada awal tahun 292 H dari suku Kadra, mencari gunung Beit Dhikhar. Ketika ia mencapai tepi gunung di tempat bernama Tahrani, ia bertemu Ubayd dengan Adnan, pemilik tempat itu, dibunuh, dan mereka yang bersamanya dikalahkan. Ia mengirimkan kepalanya kembali kepada para pengikutnya.
+انطلق إبراهيم بن خلف في بداية محرم 292 ه من القدراء نحو جبل بيت ذخر. عندما وصل إلى حافة الجبل في مكان يدعى طهراني، قابله خدم عدنان، سيد ذلك المكان، وقتلوه. هرب رفاقه، وأرسل الرأس إلى موليه. التحول المشتق: 1 محرم 292 ه يقع حوالي نوفمبر 904 م ⁦(التقويم الجدولي)⁩. لم يتم تحديد هوية إبراهيم بن خلف في أي مصدر أثناء الرحلة، لذا لم يسجل أي شخص.

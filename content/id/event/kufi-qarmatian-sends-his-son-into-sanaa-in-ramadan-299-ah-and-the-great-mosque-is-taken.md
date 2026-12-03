@@ -2,12 +2,12 @@
 id: event/kufi-qarmatian-sends-his-son-into-sanaa-in-ramadan-299-ah-and-the-great-mosque-is-taken
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/kufi-qarmatian-sends-his-son-into-sanaa-in-ramadan-299-ah-and-the-great-mosque-is-taken.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/kufi-qarmatian-sends-his-son-into-sanaa-in-ramadan-299-ah-and-the-great-mosque-is-taken.md}
 ---
 
-## Ringkasan
-Ibn al-Fadl meninggalkan sahabatnya Al-Kufi, lalu menulis surat kepadanya dan menghubunginya, lalu mengirim Ibn Al-Kufi bersamanya. Ia memasuki Sana'a pada hari Senin, sembilan malam sebelum Ramadan, tahun 299 H, lalu turun ke Masjid Agung. Penulis menyebutkan tindakan yang terjadi padanya yang ia bantah.
+## Ikhtisar
+Ibn al-Fadl berdamai dengan al-Kufi dan mengirim Ibn al-Kufi bersamanya. Kelompok itu memasuki Sana'a pada hari Senin, sembilan malam Ramadan 299 H, dan merebut Masjid Agung. Penulis melaporkan perbuatan para penghukumnya di sana, yang disebutkan di sini hanya secara umum.
 
 ## Detail
-Kemudian Ibn al-Fadl meninggalkan sahabatnya karena ia tidak mampu mengalahkannya di bentengnya. Ia menulis surat kepadanya, mendekatinya, dan mereka bertemu. Ia mengirim putranya Al-Kufi bersamanya. Ia memasuki Sana'a, di mana Al-Aqra'i dan sekelompok kecil orang dari Sana'a tiba pada hari Senin selama sembilan malam sebelum Ramadan tahun itu. Ia tidak keberatan dengan mereka, pergi ke Masjid Agung, lalu berangkat mencari Mudhakhira.
+Ibn al-Fadl mundur dari temannya, Al-Kufi, yang tidak mampu mengalahkannya di bentengnya. Mereka saling menyurat, saling berhubung, dan Al-Kufi mengirim putranya bersamanya. Tim memasuki Sana'a pada hari Senin, setelah sembilan malam Ramadan 299 H, saat Al-Aqri dan beberapa orang dari Sana'a berada di Madinah. Mereka tidak melawan dan merebut Masjid Agung. Catatan dalam edisi Kufi cetak menyebutkan bahwa dia adalah Al-Mansur Abu Al-Qasim Al-Hasan ibn Faraj ibn Hawshab ibn Zadan Al-Kufi, yang datang ke Yaman bersama Ali ibn Al-Fadl, dan mengutip kitab Hakim Al-Nu'man "Fattah Al-Da'wah." Paket ini tidak memverifikasi kutipan tersebut. Kalimat tentang benteng itu singkat, sehingga entri hanya menyatakan dengan jelas apa yang tertulis di halaman tersebut.

@@ -2,16 +2,16 @@
 id: event/muhammad-ibn-al-baith-revolt
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/muhammad-ibn-al-baith-revolt.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/muhammad-ibn-al-baith-revolt.md}
 ---
-## Ringkasan
-Marand adalah sebuah desa kecil yang dihuni oleh Halbas, Abu al-Ba'ith, kemudian diperkuat oleh al-Ba'ith dan putranya [[person/muhammad-ibn-al-buayth|Muhammad ibn al-Ba'ith]], dan membangun istana di sana. Selama masa kekhalifahan al-Mutawakkil, Muhammad dilawan, dan Bana [[person/buna-al-saghir|al-Saghir]], mantan Komandan Orang Beriman, melawannya hingga ia dikalahkan. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Marand adalah sebuah desa kecil tempat Halbas, ayah Bath, menetap. Bath dan putranya [[person/muhammad-ibn-al-buayth|Muhammad bin Al-Buwayth]] memperkuatnya dan membangun istana di sana. Selama masa kekhalifahan Al-Mutawakkil, Muhammad memberontak, dan [[person/buna-al-saghir|Anak kecilnya]], seorang agen pemimpin para penganut, ia melawannya sampai akhirnya mengalahkannya. {cite:futuh-buldan-maarif-1407}
 
 ## Hasil
-Muhammad membawa kita ke rahasia mereka yang melihat, dan dia menghancurkan [[place/marand|tembok Marand]] dan istana itu. {cite:futuh-buldan-maarif-1407}
+Ia membawa Buna Muhammad ke Samarra, dan merobohkan sebuah tembok [[place/marand|Marand]] Dan itu adalah istana. {cite:futuh-buldan-maarif-1407}
 
 ## Garis Keturunan
-Sumber tersebut menyebutkan bahwa Al-Ba'ith adalah keturunan Utayb ibn Amr ibn Wahb ibn Afsa ibn Da'mi ibn Judaylah ibn Asad ibn Rabi'ah, dan juga menceritakan pernyataan lain: Utayb ibn Awf ibn Sinan. {cite:futuh-buldan-maarif-1407}
+Sumber tersebut mengatakan bahwa Al-Baath adalah keturunan Utayb ibn Amr ibn Wahb ibn Afsi ibn Dimi ibn Judayla ibn Asad ibn Rabi'ah, dan menawarkan pandangan lain: Utayb ibn Awf ibn Sinan. {cite:futuh-buldan-maarif-1407}
 
-Memerlukan sumber tambahan: Tidak ada tanggal yang ditentukan dalam data.
+Sumber kedua diperlukan: data tidak memberikan tanggal spesifik.

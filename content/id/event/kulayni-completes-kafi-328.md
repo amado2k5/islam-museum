@@ -2,8 +2,8 @@
 id: event/kulayni-completes-kafi-328
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/kulayni-completes-kafi-328.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/kulayni-completes-kafi-328.md}
 ---
 ## Ringkasan
 Di Baghdad, [[person/al-kulayni|Al-Kulayni]] Dia menyelesaikan pekerjaan besarnya, [[work/al-kafi|Cukup]] Konon ia mengerjakannya selama dua puluh tahun {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.

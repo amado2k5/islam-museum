@@ -2,12 +2,12 @@
 id: event/ibn-rajab-rihla-hijaz-755
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/ibn-rajab-rihla-hijaz-755.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/ibn-rajab-rihla-hijaz-755.md}
 ---
 
-## Ringkasan
-Abu Ibn Rajab ikut bersamanya saat muda ke Hijaz dan [[place/jerusalem|Yerusalem]] untuk mendengarkan hadis, seperti yang ia lakukan di Mesir; editor 'Jami' al-Ulum wa al-Hikam menyebutkan bahwa ia melakukan perjalanan mencari ilmu pengetahuan ke Mesir, Nablus, Hejaz, Yerusalem, [[place/mecca|Mekah]], dan [[place/medina|Madinah]]. {cite:encyclopaedia-of-islam-2 vol. 3 p. 933} {cite:ibn-rajab-jami-ulum-hikam p. 9}
+## نظرة عامة
+أخذ والد ابن رجب عندما كان صغيرا إلى الحجاز وإلى [[place/jerusalem|القدس]] حتى يستطيع سماع الأحاديث؛ كما سمع الأحاديث في مصر. يذكر الناشر مصر، نابلس، الحجاز، القدس، [[place/mecca|مكة]] و [[place/medina|المدينة]] من بين الأماكن التي زارها لتعميق معرفته. {cite:encyclopaedia-of-islam-2 vol. 3 p. 933} {cite:ibn-rajab-jami-ulum-hikam p. 9}
 
-## Tujuan perjalanan
-Perjalanannya dimulai sejak usia muda ketika ayahnya membawanya dari tempat kelahirannya, Baghdad, ke Damaskus, dan dari sana perjalanannya dimulai dengan mencari pengetahuan dan menerima dari para sheikh, sehingga ia menjadi banyak sheikh. {cite:ibn-rajab-jami-ulum-hikam p. 9}
+## هدف الرحلة
+بدأت رحلاته في وقت مبكر جدا من طفولته، عندما أخذه والده من بغداد، مسقط رأسه، إلى دمشق. ومن هناك بدأت سعيه للمعرفة ورغبته في الاستماع المباشر إلى العلماء ⁦(الشيوخ)⁩، حتى أصبح يعد عددا كبيرا من الشيوخ بين أسياده. {cite:ibn-rajab-jami-ulum-hikam p. 9}

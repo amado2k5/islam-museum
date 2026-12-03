@@ -2,8 +2,8 @@
 id: event/mutah-martyrdom-of-ibn-rawaha
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/mutah-martyrdom-of-ibn-rawaha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/mutah-martyrdom-of-ibn-rawaha.md}
 ---
 ## Ringkasan
 Jafar [[event/battle-of-mutah|Kematian]] Ketika aku menjadi martir, [[person/abd-allah-ibn-rawaha|Abdullah bin Rawaha]] Ia membawa bendera tetapi ragu untuk ikut bertarung. Ia menegur dirinya sendiri dalam sebuah bait puisi lalu jatuh. {cite:ibn-hisham-saqqa}

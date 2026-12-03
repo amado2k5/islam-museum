@@ -2,14 +2,14 @@
 id: event/majus-sack-seville-230
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/majus-sack-seville-230.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/majus-sack-seville-230.md}
 ---
-## Ringkasan
-Al-Maqri menyebutkan bahwa pada masa Abd [[person/abd-al-rahman-ii-andalusi|al-Rahman ibn al-Hakam]], para Majus muncul dan memasuki [[place/seville|Sevilla]] pada tahun 230 H. {cite:nafh-tib-maqqari pp.381-382}
+## Ikhtisar
+Al-Maqri mengatakan bahwa dalam beberapa hari [[person/abd-al-rahman-ii-andalusi|Abd al-Rahman ibn al-Hakam]] Para Majus muncul dan masuk [[place/seville|Sevilla]] Pada tahun 230 H. {cite:nafh-tib-maqqari pp.381-382}
 
 ## Pertempuran
-Pangeran mengirim tentara bersama komandan dari Cordoba. Para Majus turun dari kapal mereka dan bertempur melawan Muslim, tetapi mereka dikalahkan setelah pertempuran sulit, kemudian tentara datang sebagai bala bantuan. Muslim menangkap beberapa kapal mereka dan membakarnya. {cite:nafh-tib-maqqari pp.381-382}
+Pangeran mengirim pasukan bersama komandan dari Cordoba. Para Majus turun dari kapal mereka dan melawan Muslim, tetapi dikalahkan setelah konfrontasi sulit; kemudian bala bantuan tiba. Muslim mengambil beberapa kapal mereka dan membakarnya. {cite:nafh-tib-maqqari pp.381-382}
 
 ## Kepergian mereka
-Para Majus pergi ke Shaduna dan tinggal di sana selama dua hari, lalu ke Latela, di mana mereka menyerang dan menangkap, lalu ke Beja dan Ashbouna. Berita mereka berhenti ketika mereka meninggalkan Ashbouna. Abd al-Rahman memerintahkan perbaikan apa yang telah mereka hancurkan dan membatasi garnisunnya. {cite:nafh-tib-maqqari pp.381-382}
+Para Majus menuju Shadona dan tinggal di sana selama dua hari, lalu ke Latilla di mana mereka melancarkan serangan dan menangkap tawanan, kemudian ke Bija dan Ashbona. Berita mereka terputus ketika mereka berlayar dari Ashbuna. Abd al-Rahman memerintahkan perbaikan dan meninggalkan garnisun di sana. {cite:nafh-tib-maqqari pp.381-382}

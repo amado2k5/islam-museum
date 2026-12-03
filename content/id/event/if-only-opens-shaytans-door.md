@@ -2,15 +2,15 @@
 id: event/if-only-opens-shaytans-door
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/if-only-opens-shaytans-door.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/if-only-opens-shaytans-door.md}
 ---
 
 ## Cerita
-Cerita oleh Muslim dari Abu Huraira bahwa Nabi berkata: Orang yang beriman yang kuat lebih baik dan lebih dikasihi Allah daripada orang yang lemah, dan dalam segala hal yang baik. Perhatikanlah apa yang menguntungkanmu, carilah pertolongan dari Allah, dan janganlah putus asa. Dan jika sesuatu menimpa kamu, janganlah kamu berkata, 'Jika aku melakukan ini dan itu, itu pasti terjadi,' tetapi katakanlah, 'Allah telah menetapkan dan apa yang Dia kehendaki Dia lakukan, karena jika kamu membuka pekerjaan Setan.' {cite:sahih-muslim} [[passage/muslim-2664|Muslim 2664]].
+يروي المسلم من أبو هريرة أن النبي قال: المؤمن القوي أفضل وأحب لدى الله من المؤمن الضعيف، وفي كل الخير؛ انتظر ما يفيد لك، واطلب مساعدة الله ولا تكن عاجزا؛ إذا حدث لك شيء لا تقل "لو كنت قد فعلت كذا وكذا" بل قل "الله أصدر وفعل ما شاء" — لأن "لو فقط" يفتح عمل الشيطان {cite:sahih-muslim} [[passage/muslim-2664|مسلم 2664]].
 
 ## Makna
-Dalam hadits ini, penyesalan atas apa yang telah disebutkan dengan pepatah 'Hukum' adalah bentuk bisikan yang dibuka oleh Setan, dan bahwa kesabaran serta penerimaan terhadap perintah Allah adalah referensi {cite:sahih-muslim}.
+في هذا الحديث، الندم على ما مر عبر عنه ب "لو فقط" هو من نوع الهمس الذي يفتحه الشيطان؛ الصبر والرضا عن مصدره هما الملاذ {cite:sahih-muslim}.
 
 ## Catatan
-Dari hadis predestinasi dalam Sahih Muslim; disajikan oleh Iblis dan Jin Browser dalam bagian Iblis dan Jin {cite:sahih-muslim}.
+من أحاديث القدر للصحيح مسلم؛ يعرض متصفح الجن والشياطين ذلك في قسم الشياطين {cite:sahih-muslim}.
