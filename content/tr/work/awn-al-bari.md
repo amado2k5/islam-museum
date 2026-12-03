@@ -2,12 +2,12 @@
 id: work/awn-al-bari
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/awn-al-bari.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/work/awn-al-bari.md}
 ---
 ## Özet
-"Awn al-Bari li Hall Adilat al-Bukhari", [[person/siddiq-hasan-khan|Ebu el-Tayyib Siddiq ibn Hasan ibn Ali al-Husayni al-Qanouji al-Bukhari]] tarafından [[work/al-tajrid-al-sarih|]] Şihabeddin Ebu el-Abbas Ahmed al-Sharji al-Zubaidi [[person/ahmad-al-sharji-al-zabidi|tarafından al-Jami' al-Sahih'in hadislerinin açıkça soyutlanmasına]] dair bir şerhtir ve el-Şhavkani tarafından 'Nayl al-Awtar [[work/nayl-al-awtar-shawkani|' kitabının kenarında]] basılmıştır. {cite:nayl-awtar-awn-bari-hamish j.5 p. 2}
+*Awn Al-Bari'den Adilah Al-Bukhari salonuna* yorum [[person/siddiq-hasan-khan|Ebu el-Teyib Siddik bin el-Hasan ibn Ali el-Hüseyni el-Kânouji el-Buhari]] üzerinde [[work/al-tajrid-al-sarih|Kapsamlı ve Özgün Hadislerin Açık Soyutlaması]] Yazan [[person/ahmad-al-sharji-al-zabidi|Şihabeddin Ebu el-Abbas Ahmed al-Sharji al-Zubeidi]], Al-Shawqani'nin kitabının kenar kenarında basılmıştır [[work/nayl-al-awtar-shawkani|Neil Al-Awtar]]. {cite:nayl-awtar-awn-bari-hamish j.5 p. 2}
 
-## Kendisi tarafından yazılmıştır
-Yazar, El-Cihad kitabının sonunda, tefsirin 1293 Hicri yılında Şaban'ın ilk gününde Bhopal kasabasında tamamladığını, tefsirin ilk yarısının tamamlandıktan sonra tamamlandığını ve bu bölünmenin parçalanmasının bir parçası olduğunu belirterek, diğer yarısının tamamlanması için çaba gösterilmesini ister. {cite:nayl-awtar-awn-bari-hamish j.5 p. 380}
+## Yazıları
+Cihad Kitabı'nın sonunda yazar, metni 1 Şa'ban 1293 H.E.'de Bhopal'da tamamladığını, tefsirin ilk yarısını tamamladığını ve ikiye bölünmenin ona ait olduğunu, ikinci yarısını tamamlamak için yardım istediğini yazar. {cite:nayl-awtar-awn-bari-hamish j.5 p. 380}

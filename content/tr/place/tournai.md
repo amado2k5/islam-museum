@@ -2,11 +2,11 @@
 id: place/tournai
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/tournai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/tournai.md}
 ---
-## Özet
-Al-Idrisi'ye göre Tournai, Lubban topraklarında ilçeleri, köyleri ve binalarıyla medeni ve güzel bir şehirdir. Bahsetmek gerekir ki, Qant'tan batı ile güney arasında otuz mil {cite:nuzhat-al-mushtaq-2002 p.870} ve Chant Mir'e {cite:nuzhat-al-mushtaq-2002 p.871} on beş mil uzaklıktadır.
+## Genel Bakış
+Al-Idrisi'ye göre Tourni, mahalleleri, köyleri ve binalarıyla Lübnan'da medeni ve güzel bir şehirdir. Kanaldan otuz mil uzakta, batı ile güney arasında yer aldığı belirtilir. {cite:nuzhat-al-mushtaq-2002 p.870} Chant Mer'den on beş mil uzaklıkta. {cite:nuzhat-al-mushtaq-2002 p.871}
 
 ## Alman Arkeoloji Enstitüsü kataloğunda
-Alman Arkeoloji Enstitüsü kataloğu iDAI.gazetteer bu alanı 2075981 rekor sayıda olarak tutuyor, yerleşim yeri olarak sınıflandırıyor, tercih ettiği adı 'Tournai' ve kökeni hiyerarşik sıralama 'Hainaut (Eyalet)'dir. Kayıtlı isimleri arasında Turnacum (Latince), Tournai (Almanca) ve Турне (Rusça) bulunmaktadır. {cite:idai-gazetteer 2075981}
+Alman Arkeoloji Enstitüsü'nün iDAI.gazetteer belgesi, bu yeri kayıtlı bir 2075981 olarak korumuş, nüfuslu yer olarak sınıflandırılmış, tercih edilen adı 'Tournai' ve ana adı 'Haino (ilçe)' olarak hiyerarşik sırayla yer almaktadır. Kayıtlı isimler arasında Tornacom (Latince), Tornay (Almanca) ve турне (Rusça) bulunmaktadır. {cite:idai-gazetteer 2075981}

@@ -2,11 +2,11 @@
 id: place/taranda
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/place/taranda.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/taranda.md}
 ---
-## Özet
-Taranda, Roma topraklarında, Malatya'dan üç aşama uzaklıkta bulunan bir kaledir [[place/malatya|]]. El-Baladhuri'ye göre, Müslümanlar, Abdullah ibn Abd al-Malik'in 83 yılında burayı fethetmesinden sonra buraya yerleşmiş ve orada konutlar inşa etmişlerdir. {cite:futuh-buldan-maarif-1407 p.262}
+## Genel Bakış
+Taranda, Roma topraklarında yer alan ve üç aşamaya yayılan bir kaledir. [[place/malatya|Malatya]]. Müslümanlar, Abdullah ibn Abdül-Malik'in 83 Hicri'de işgalinden sonra buraya yerleşmiş ve orada evler inşa etmiştir, al-Balduri'ye göre. {cite:futuh-buldan-maarif-1407 p.262}
 
-## Malta ve Taranda
-O zamanlar Malatya harabe halindeydi. Yaz aylarında Cezire bölgesinden Müslümanlar gelir ve kar yağıncaya kadar Taranda'da kalır, sonra geri dönerlerdi. Daha sonra Ömer ibn Abdülaziz, halkın güvenliğinden endişe ederek onları zorla ayrılmaya zorladı, böylece sirke ve yağ kaplarını kırdılar. Onları Malatya'ya yerleştirdi ve Taranda'yı yıktı. {cite:futuh-buldan-maarif-1407 p.262}
+## Malatya ve Taranda
+O dönemde Malatya harabe halindeydi. Yazın, Cazire kuvvetlerinden Müslümanlar oraya çıkar, kar yağana kadar Taranda'da kalır ve geri dönerdi. Sonra Ömer bin Abdülaziz, düşmandan korkarak istemedikleri için halkını çok uzaklara taşıdı. Sirke ve yağ kavanozlarını kırıp Malatya'ya yerleşti ve Taranda'yı yok etti. {cite:futuh-buldan-maarif-1407 p.262}
