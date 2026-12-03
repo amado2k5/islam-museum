@@ -2,14 +2,14 @@
 id: concept/tasalluf-advance-payment
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/tasalluf-advance-payment.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/tasalluf-advance-payment.md}
 ---
 ## Özet
-Kredi dilinde kredi anlamına gelirken, işlemlerde fiyatın hızlandırıldığı ve ürünün bilinen bir terim için açıklama ile belirtildiği satışı ifade eder; bu terim çoğunluk tarafından 'salam' olarak kabul edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5082}
+Sözlükte kredi verme, bir şey teklif etmek anlamına gelir. İşlemlerde bir kredi ve fiyatın hemen ödendiği ve tanımda belirtilen malların belirli bir süre için teslim edildiği bir satış da geçer; çoğu kişi buna salam der. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5082}
 
 ## Genel Değerlendirme
-Avanslar Kur'an, Sünnet ve uzlaşma ile kabul edilir. Salam sözleşmesi, insanların yararına ve durumlarını kolaylaştırmak için var olmayan malların satılmasının yasaklanmasından muaftır; çünkü ürün sahipleri ve ticaret sahipleri, meyveler olgunlaşana kadar bakıma ihtiyaç duyar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083} Kredi tavsiye edilir ve borçlu için kabul edilebilir, Müslümanlar da oybirliğiyle kabul edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083}
+Önceki hükümler Kur'an, Sünnet ve uzlaşma ile yasaldır. Hukukçular, barışı, henüz var olmayan şeylerin satılmasının yasaklanmasına istisna olarak kabul ettiler; çünkü çiftçiler ve tüccarlar ürünlerini olgunlaştırana kadar paraya ihtiyaç duyarlar. Bir kredi tavsiye edilir ve borçlanmasına izin verilir, Müslümanlar ise bunun meşruiyeti üzerinde hemfikirdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083}
 
 ## Arama Konumları
-Merdivenin şartnamesi "salam" teriminde, kredi şartnamesi ise "kredi" teriminde görülür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5084}
+Barış detayları "barış" terimiyle, kredi detayları ise "borç" terimi altında ele alınır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5084}

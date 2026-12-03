@@ -2,24 +2,24 @@
 id: concept/shabb
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/shabb.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/shabb.md}
 ---
 
 ## Doğa
-Dioscorides, tıbbi tedavide kullanılan üç alum türü olduğunu ve bunlar arasında üç tür olduğunu söylemiştir: al-Muqṭāṭ, al-Muṭāṭ ve rulon. ṭ, Yemeni türündedir; beyazdan sarıya kadar değişir, büzücü ve asiditesizdir, sanki alümün çatlaması gibidir. Ayrıca, tadı alındığında pıhtılaşmayan ve alüm ile aynı türden olmayan bir taş türü de vardır {cite:canon-ibn-sina-print-v1 p.676}.
+Dioscorides, birçok genç erkek türü olduğunu ve tıbbi tedaviye girenlerin üç kişi olduğunu söyledi: yarık, ıslak olan ve lahana; tıraş Yemenli, sarıya doğru beyaz, asitlikle büzülen, genç adamın çiçeği gibi; ve taşlı tip, tadı olmayan ve genç tipe ait olmayan kayalık tip. {cite:canon-ibn-sina-print-v1 p.676}
 
 ## Baskı
-Saniyede sıcak ve kuru {cite:canon-ibn-sina-print-v1 p.676}
+Sıcak ve kuru ikinci sınıf {cite:canon-ibn-sina-print-v1 p.676}
 
 ## Fiiller ve Özellikler
-Onu önler ve kurutur, tüm kanı atmaya yardımcı olur, dökülmelerin akışını ve dökülmesini engeller ve nöbet kafatası nöbetinden daha fazladır. {cite:canon-ibn-sina-print-v1 p.676}
+Kanı bastırma ve kurutma yeteneğine sahiptir, tüm kanın akışını destekler ve aşırı kanın akışını ve dökülmesini engeller; tutucu pedli tutucudan daha büyüktür {cite:canon-ibn-sina-print-v1 p.676}
 
 ## Süslemeler
-Likenler, bitler, deniz ve koltuk altı dişlerinde asfalt su ile {cite:canon-ibn-sina-print-v1 p.676}
+Bit, bit, bira ve koltuk altı kokusuna katran suyu ile {cite:canon-ibn-sina-print-v1 p.676}
 
 ## Yaralar ve yaralar
-Şarabın şarabıyla, sert ve yenilebilir yaralar için, ateşi yemek ve yakmak için bir dikendir {cite:canon-ibn-sina-print-v1 p.676}
+Şarap kalıntıları için, sert ve yenilebilir ülserler için meşe çapası görevi görür, ayrıca ülserleri ve ateş yanıklarını yemek için de kullanılır. {cite:canon-ibn-sina-print-v1 p.676}
 
 ## Baş organları
-Pişirme işlemi diş ağrısını hafifletmek için durulamanız faydalıdır {cite:canon-ibn-sina-print-v1 p.676}
+Yemi kaynatmak, diş ağrısını tedavi etmek için gargara yaparken faydalıdır {cite:canon-ibn-sina-print-v1 p.676}

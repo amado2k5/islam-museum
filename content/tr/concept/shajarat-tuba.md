@@ -2,12 +2,12 @@
 id: concept/shajarat-tuba
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/shajarat-tuba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/shajarat-tuba.md}
 ---
 
-## Özet
-Yüce Allah şöyle dedi: "İnanıp doğru işler yapanlar - onlar kutsanmıştır ve iyi bir karşılık alırlar" {cite:tanzil-quran}. Bazı rivayetlerde İbn Abbas da dahil olmak üzere erken dönem alimlerden bir grup, cennetteki bir ağacın kutsanmış olduğunu savunmuştur {cite:tafsir-ibn-kathir}.
+## نظرة عامة
+يقول الله: "الذين يؤمنون ويؤدون الأعمال الصالحة — التوبا لهم وهي عودتهم الطيبة." {cite:tanzil-quran}. جادل مجموعة من السلفيين، من بينهم ابن عباس في بعض التقارير، بأن التوبا شجرة في الجنة {cite:tafsir-ibn-kathir}.
 
-## Yorumda
-İbn Abbas'tan rivayet edilir ki, 'Tuba' cennette bir ağaçtır; başlangıçta Allah'ın Elçi'nin evindedir; üzerinde dal yoktur, sadece tepesi cennetten bir adamın meskenidir {cite:tafsir-ibn-kathir}. Diğerleri ise şöyle der: 'Tuba' iyilik ve sevinç anlamına gelir ve cennette de bahsedilir.
+## في التفسير
+يذكر ابن عباس أن التوبة شجرة في الجنة جذعها في منزل النبي، ولا يوجد غصن لا يحتوي طرفه على مسكن أهل الجنة {cite:tafsir-ibn-kathir}. يقرأ آخرون التوبا بمعنى بسيط للخير والفرح — وهو أيضا من الجنة.

@@ -2,8 +2,8 @@
 id: concept/talab-al-halal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/concept/talab-al-halal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/talab-al-halal.md}
 ---
 ## Özet
 Bu kayıt, yasal yiyeceklerin peşinden gitmeyi ve restoranın iyiliğini, yani müzede yasal ve iyi yiyeceklerden yemek, geçim kaynağı ve yasak olanın restoran, içecek ve giysi üzerindeki etkisiyle ilgili kaydedilenleri kapsar. İyi şeyler yemeyi ve geçim aramayı emreden ayetler, Allah'ın iyi olduğunu ve sadece iyiliği kabul ettiğini belirten hadisler, Sahabelerin ve Takipçilerin sözleri ile alimlerin kazanç ve yiyecek hakkında kaydettiklerini derler.
@@ -23,3 +23,6 @@ El-Gazali şöyle anlatıyor: [[passage/ihya-halal-3-414|Din Bilimlerinin Canlan
 
 ## Müzede
 Helal ve Haram tarayıcısı, müzenin kaynaklarındaki bu konuyla ilgili her şeyi ve her metnin kaynağını toplar. Bu bölümün kapsamlı kaydı [[concept/halal-haram|Helal, haram ve şüpheli]].
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Allah'ın hizmetkarlarına iyi şeyler sağladığı, kökeni yasak olan kötü şeylerden (leş, kan ve domuz eti gibi) ya da tefecilik, hırsızlık, zimmete geçirme, rüşvet ve dolandırıcılık gibi yasak kazançlardan yasak olduğu ve yasak kazançların iyiliği çalıp serveti bereketlediği belirtilir. {cite:islamenc 114/22456}

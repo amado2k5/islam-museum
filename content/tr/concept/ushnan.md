@@ -2,15 +2,15 @@
 id: concept/ushnan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ushnan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ushnan.md}
 ---
 
 ## Doğa ve Seçim
-Türleri, en hafif beyaz olanı kuş türü olarak adlandırılır ve bunlardan biri yeşildir {cite:canon-ibn-sina-print-v1 p.361}.
+Türleri: beyaz, serçe gübresi olarak adlandırılır; en keskin olanı yeşildir {cite:canon-ibn-sina-print-v1 p.361}.
 
 ## Mizaç ve Davranışlar
-Kırık bir adamın tahliyesi {cite:canon-ibn-sina-print-v1 p.361}.
+Temizler, temizler ve kilidini açar {cite:canon-ibn-sina-print-v1 p.361}.
 
 ## Üyelerin Faydaları
-Dışlama organlarının bölümlerinde: Yarım dirhem ağırlığında idrar yapmada zorluk yaratır. Kitap, bir kısmının çocuğun canlı ya da ölü olmasına neden olduğunu ve adet görmesini teşvik ettiğini belirtir; bu da kitapta belirtilmiştir ve önerilmez {cite:canon-ibn-sina-print-v1 p.361}. İstika suyunu kolaylaştırır {cite:canon-ibn-sina-print-v1 p.361}. Zehirler hakkında: Kitapta bir kısmının büyük miktarda öldürdüğü ve yeşil dumanın zararlılar tarafından uzaklaştırıldığı belirtilir {cite:canon-ibn-sina-print-v1 p.361}.
+Dışkı organları: küçük ölçülü ağırlık idrar yapma zorluğunu azaltır. Kitap, daha fazla miktarın fetüsü canlı ya da ölü olarak attığını ve adet görmesine neden olduğunu belirtir; bu kitabın listesidir, öneri değildir. Ayrıca su kaybı türüne yardımcı olur {cite:canon-ibn-sina-print-v1 p.361}. Zehirler: Kitapta büyük bir miktarının ölümcül bir zehir olduğu ve yeşil dumanın zararlıları uzaklaştırdığı belirtiliyor. {cite:canon-ibn-sina-print-v1 p.361}.

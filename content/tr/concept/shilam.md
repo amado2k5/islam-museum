@@ -2,33 +2,33 @@
 id: concept/shilam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/shilam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/shilam.md}
 ---
 
 ## Doğa
-Buğday arasında yetişen ot {cite:canon-ibn-sina-print-v1 p.672}
+عشبة تنمو بين القمح {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Baskı
-Birinci derece ısıtma ve ikinci kurutma derecesinin sonunda {cite:canon-ibn-sina-print-v1 p.672} yapılabilir
+يمكن وضعه في بداية الدرجة الأولى من التسخين وفي نهاية الدرجة الثانية من التجفيف {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Fiiller ve Özellikler
-Latif Değerlendirici Analizörü {cite:canon-ibn-sina-print-v1 p.672}
+طائفة وذوبان {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Süslemeler
-Vitiligo ile kükürt ile kaplıydım ve işe yarıyor {cite:canon-ibn-sina-print-v1 p.672}
+يدهن على البهاق بالكبريت والفوائد {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Tümörler ve sivilceler
-Keten tohumu ile tümörleri ve domuzları bozar ve güvercin dışkıları ile keten tohumu {cite:canon-ibn-sina-print-v1 p.672} ile şişirir
+مع بذور الكتان تذيب التورمات والسكروفولا، ومع روث الحمام وبذور الكتان تنفجرها {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Yaralar ve yaralar
-Filizlenen, yaralar üzerine buğday ile kaplanır ve faydalı olması için üzerine serpilir, ayrıca hörgülere uygulanır ve yaralara turp kabuğu ile faydalı olması için uygulanabilir {cite:canon-ibn-sina-print-v1 p.672}
+ما ينمو منه مع القمح يدهن على القرحة ويرش عليها ويعود بذلك، ويدهن على السعفية، وأحيانا يوضع ككمادات على الجروح بقشرة الفجل وفوائد {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Eklem makineleri
-Kutu su ile pişirin ve siyatik {cite:canon-ibn-sina-print-v1 p.672} giydirin
+يطهى في ماء القراطين ويوضع كمادة على عرق النسا {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Baş organları
-Yaskar Wisder {cite:canon-ibn-sina-print-v1 p.672}
+يثير الدهشة ويشعر بالدوار {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Rahim, adet dönemi, fetus ve bah (kurucunun yargısı nedeniyle askıya alınmış başlıklı bir transfer)
-Kitapta, eğer tütsü varsa, özellikle arpa sapları için ipi daha iyi tuttuğunu belirtir {cite:canon-ibn-sina-print-v1 p.672}
+يذكر الكتاب أنه عند استخدامه كمادة تعقيم يساعد في الحمل، خاصة مع وجبة الشعير {cite:canon-ibn-sina-print-v1 p.672}
