@@ -2,10 +2,11 @@
 id: place/rethymno
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/rethymno.md}
 ---
-## خلاصہ
-ریتھیمنو یونان کے جزیرہ کریٹ کا ایک شہر ہے۔ یہ صفحہ جرمن اشاریے کے اندراج پر قائم ہے۔
+## جائزہ
+ریتھمنو یونان کے جزیرے کریٹ پر واقع ایک شہر ہے، اور یہ صفحہ جرمن چارٹ میں درج شدہ چیزوں کے مطابق ہے۔
 
-## آئی ڈی اے آئی اشاریے میں
-جرمن آثاریاتی ادارے کا اشاریہ آئی ڈی اے آئی اس مقام کو نمبر 2764408 کے تحت ترجیحی نام «Rhethymnon» [جرمن] کے ساتھ درج کرتا ہے اور اسے آثاریاتی مقام اور آباد مقام کے درجے میں رکھتا ہے؛ درجہ بندی میں اس کا والد «Rethymno (Regionalbezirk)» ہے جو انتظامی اکائی ہے۔ دیگر ناموں میں «Resmo» [ترکی]؛ «Ρέθυμνο» [یونانی]؛ «Rhithymna» [لاطینی] شامل ہیں۔ اندراج کے ساتھ یہ شناختیں ہیں: جیو نیمز 254352، پلیئیڈس 590028، GND 4274296-1۔ {cite:idai-gazetteer 2764408}
+## جرمن انسٹی ٹیوٹ آف آرکیالوجی کے کیٹلاگ میں
+جرمن آثار قدیمہ انسٹی ٹیوٹ iDAI.gazetteer ⁦(نمبر 2764408)⁩ اس جگہ کو ترجیحی نام "Rhethymnon" [جرمن میں] کے تحت درج کرتا ہے، جسے ایک آثار قدیمہ کی جگہ اور آباد جگہ کے طور پر درجہ بندی کیا گیا ہے؛ درجہ بندی میں اصل نام "Rethymno (Regionalbezirk)" ہے، جو ایک انتظامی اکائی ہے۔ دیگر ناموں میں "Resmo" [ترکی]؛ "Ρέθυμνο" [یونانی]؛ "Rhithymna" [لاطینی] شامل ہیں۔ شناخت کنندگان GeoNames 254352, Pleiades 590028, GND 4274296-1 ہیں۔ {cite:idai-gazetteer 2764408}

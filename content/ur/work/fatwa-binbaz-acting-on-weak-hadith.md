@@ -2,21 +2,22 @@
 id: work/fatwa-binbaz-acting-on-weak-hadith
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/fatwa-binbaz-acting-on-weak-hadith.md}
 ---
 
 ## خلاصہ
 
-ضعیف حدیث پر عمل کے بارے میں ایک مختصر سوال، جس کے جواب میں [[person/abd-al-aziz-ibn-baz|ابن باز]] نے کہا کہ «ضعیف» کے کئی درجے ہیں جن کا حکم الگ الگ ہے۔ {cite:binbaz fatwa 1014}
+کمزور حدیث کی بنیاد پر عمل کرنے کے بارے میں ایک مختصر سوال، جہاں [[person/ibn-baz-abd-al-aziz|ابن باز]] انہوں نے جواب دیا کہ "کمزور" میں وہ گریڈز شامل ہیں جن کے فیصلے مختلف ہوتے ہیں۔ {cite:binbaz fatwa 1014}
 
 ## سوال
 
-سائل نے پوچھا: کیا ضعیف حدیث پر عمل کیا جائے؟ {cite:binbaz fatwa 1014}
+سوال کرنے والے نے پوچھا کہ کیا کمزور حدیث کی بنیاد پر عمل کرنا ممکن ہے۔ {cite:binbaz fatwa 1014}
 
 ## جواب
 
-ابن باز نے ضعیف کہلانے والی روایت کی کئی قسمیں بتائیں۔ {cite:binbaz fatwa 1014} ان کے نزدیک جو روایت حسن ہو اور اس کی سند عمدہ ہو، اس پر عمل کیا جاتا ہے۔ {cite:binbaz fatwa 1014} جو روایت سخت ضعیف ہو، اس پر عمل نہیں کیا جاتا۔ {cite:binbaz fatwa 1014} سخت ضعف کی مثالوں میں انہوں نے سند میں کسی جھوٹے راوی، بہت کمزور حافظے والے راوی یا سند کے انقطاع کا ذکر کیا۔ {cite:binbaz fatwa 1014}
+ابن باز نے کمزور قرار دیے گئے رپورٹس کو کئی اقسام میں تقسیم کیا۔ {cite:binbaz fatwa 1014} ان کی رائے میں، ایک اچھی رپورٹ جس کی اچھی زنجیر ہو، نافذ کی جا رہی ہے۔ {cite:binbaz fatwa 1014} شدید کمزور رپورٹ پر عمل نہیں کیا جاتا۔ {cite:binbaz fatwa 1014} شدید کمزوری کی مثال کے طور پر، زنجیر میں جھوٹا، یادداشت بہت کمزور راوی یا زنجیر میں ٹوٹنا۔ {cite:binbaz fatwa 1014}
 
 ## اس ریکارڈ کے بارے میں
 
-یہ جواب binbaz.org.sa پر، جو ابن باز کے علمی ورثے کی سرکاری ویب سائٹ ہے، فتویٰ نمبر 1014 کے طور پر «الجامع الکبیر» سلسلے میں شائع ہوا ہے۔ {cite:binbaz fatwa 1014} میوزیم اس جواب کو اس کے صاحب کی طرف منسوب ایک تاریخی متن کے طور پر درج کرتا ہے، اور خود کوئی فتویٰ جاری نہیں کرتا۔
+اس کا جواب ابن باز کی میراث کی سرکاری ویب سائٹ binbaz.org.sa پر الجامع الکبیر سیریز میں فتویٰ 1014 کے طور پر شائع کیا گیا ہے۔ {cite:binbaz fatwa 1014} میوزیم اس جواب کو اس کے مصنف سے منسوب تاریخی متن کے طور پر درج کرتا ہے؛ اس کے بارے میں کوئی مخصوص فیصلہ جاری نہیں کیا گیا۔

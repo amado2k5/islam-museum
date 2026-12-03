@@ -2,10 +2,11 @@
 id: work/al-islam-wal-manahij-al-ishtirakiyya
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/al-islam-wal-manahij-al-ishtirakiyya.md}
 ---
 ## موجز
-«الاسلام والمناہج الاشتراکیہ» محمد الغزالی کی کتاب ہے، جس میں مصنف اسلام کے معاشی اصولوں کا موازنہ اپنے زمانے کے اشتراکی طریقوں سے کرتے ہیں۔ کتاب کے دیباچے کے مطابق یہ اس سے پہلے کی کتاب «الاسلام والاوضاع الاقتصادیہ» کا تکملہ ہے۔ {cite:islam-wal-manahij-nahdat-misr-2005 p.2} {cite:islam-wal-manahij-nahdat-misr-2005 p.5}
+كتاب "الإسلام والأساليب الاشتراكية" لمحمد الغزالي، حيث يقارن المؤلف المبادئ الاقتصادية للإسلام بالنهج الاشتراكية المعروفة في عصره. تقول مقدمة الطبعة إنها تكملة لكتاب سابق بعنوان "الإسلام والظروف الاقتصادية" {cite:islam-wal-manahij-nahdat-misr-2005 p.2} {cite:islam-wal-manahij-nahdat-misr-2005 p.5}.
 
-## مصنف کا موقف
-کتاب میں اشتراکیت پر جو تنقید پیش کی گئی ہے وہ صرف مصنف کی اپنی قرائت ہے، اور یہاں اسے اسی حیثیت سے پیش کیا جا رہا ہے، یہ عجائب گھر کا عمومی فیصلہ نہیں۔ اس مواد کو مزید وسیع مطالعے اور دوسرے مأخذ کی ضرورت ہے، اس سے پہلے کہ اس میں وہ دائرہ شامل کیا جائے جو اس قرائت کو فقہ اور سنی معاشی فکر میں اس کی جگہ کے ساتھ متعین کرے۔
+## موقف المؤلف
+نقد الكتاب للاشتراكية هو قراءة المؤلف نفسه، ويعرض هنا بهذه الطريقة، وليس كحكم عام من المتحف. يحتاج المدخل إلى قراءة أوسع للكتاب ومصادر مستقلة قبل أن يمنح الإطار الذي يضع هذه القراءة ضمن الفقه السني والفكر الاقتصادي.

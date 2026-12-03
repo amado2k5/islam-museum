@@ -2,10 +2,11 @@
 id: work/awlad-haratina
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/awlad-haratina.md}
 ---
-## موجز
-نجیب محفوظ کا ناول ⁦(1959ء)⁩، جس نے بیسویں صدی کا سب سے بڑا عربی ادبی تنازع کھڑا کیا۔ یہ علامتی انداز کی کہانی ہے جس میں ایک مصری محلے کے کردار ان قصوں کو دہراتے ہیں جو آدم سے محمد تک انبیاء کے ہیں، موسیٰ اور عیسیٰ کے راستے سے گزرتے ہوئے، یوں مذاہب کی تاریخ ایک زندہ عوامی کہانی کی طرح پڑھی جاتی ہے۔ {cite:wikidata}
+## نظرة عامة
+رواية نجيب محفوظ (1959)، التي أثارت أكبر جدل أدبي عربي في القرن العشرين. تتردد شخصيات رمزية في زقاق مصري قصص الأنبياء من آدم إلى محمد، مرورا بموسى ويسوع، بحيث يقرأ تاريخ الأديان كتاريخ حي شعبي. {cite:wikidata}
 
-## اثر
-مصر میں یہ کتاب بطور کتاب شائع ہونے سے روکی گئی، یہاں تک کہ بیروت میں اور پھر قاہرہ میں چھپی، اور اس کا ترجمہ درجنوں زبانوں میں ہوا۔ آج اسے جدید عربی تخیل میں مذہب اور سیاست کے تعلق کو سمجھنے کی کلید کے طور پر پڑھا جاتا ہے۔ {cite:wikidata}
+## الإرث
+تم حظر نشره ككتاب في مصر حتى طبع في بيروت ثم في القاهرة، وقد ترجم إلى عشرات اللغات؛ واليوم يقرأ كمفتاح للعلاقة بين الدين والسياسة في الخيال العربي الحديث. {cite:wikidata}
