@@ -2,20 +2,21 @@
 id: concept/tariqulyun
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tariqulyun.md}
 ---
 
 ## Nature
-Dioscorides describes a plant of the coasts. When the sea rises it covers the plant, but it is neither under the water nor apart from it. Its leaves resemble those of the plant called atatis, but are thicker, and its stalk is about a span long and split at the top. {cite:canon-ibn-sina-print-v1 p.506}
+Dioscorides describes a coastal plant. When the sea rises, it covers the plant, but it is neither underwater nor separated from it. Its leaves resemble those found in the plant called Atatis, but thicker, with a stem nearly long and branching at the top. {cite:canon-ibn-sina-print-v1 p.506}
 
-## Colour and root
-The book says the plant changes colour three times a day: white in the morning, near purple at midday and bright red in the evening. Its root is white and sweet-smelling, and when tasted it warms the tongue. {cite:canon-ibn-sina-print-v1 p.507}
+## Color and Root
+The book states that the plant changes color three times a day: white in the morning, semi-purple in the middle of the day, and light red in the evening. Its roots are white and fragrant, and when tasted, it warms the tongue. {cite:canon-ibn-sina-print-v1 p.507}
 
 ## Temperament
-It inclines to heat. {cite:canon-ibn-sina-print-v1 p.507}
+It tends to be warm. {cite:canon-ibn-sina-print-v1 p.507}
 
 ## Excretory organs
-A small measure of it taken in wine purges the belly more than water does and increases the urine. The measure itself is left out of this entry. {cite:canon-ibn-sina-print-v1 p.507}
+A small amount when consumed in wine purifies the abdomen more than water and increases urination. This same measurement is excluded in this post. {cite:canon-ibn-sina-print-v1 p.507}
 
-## Poisons
-The book says it is taken to ward off the harm of poisons before other antidotes. {cite:canon-ibn-sina-print-v1 p.507}
+## toxins
+The book says it is taken to avoid the harm of poisons before the other antidote. {cite:canon-ibn-sina-print-v1 p.507}

@@ -2,16 +2,17 @@
 id: concept/rabi-months
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/rabi-months.md}
 ---
-## The naming
-Rabi' al-Awwal and Rabi' al-Akhir are the third and fourth months, named for the spring season in which they fell when the Arab month-names were fixed; they drift out of it as the lunar months advance. {cite:athar-baqiya-thaqafa-2008}
+## Naming
+The first and last springs are the third and fourth months, named after the spring season in which they occurred when the names of the Arabic months were determined; they emerge from it as the lunar months progress. {cite:athar-baqiya-thaqafa-2008}
 
-## The birth in Rabi' al-Awwal
-On the prevalent report the Prophet was born on a Monday in Rabi' al-Awwal in the year of the Elephant; the day is debated — the eighth, the second, and others were said. {cite:mubarakpuri-raheeq}
+## Birth in the spring of the Awwal
+In the prevailing narrative, the Prophet was born on a Monday in Rabi' al-'Awl in the Year of the Elephant; today is a subject of debate — as it is said the eighth, second, and others. {cite:mubarakpuri-raheeq}
 
-## The hijra in it
-The Prophet left Mecca on the hijra in Rabi' al-Awwal and reached Medina on Monday the twelfth, and from it the Muslims later opened their Hijri reckoning in the caliphate of 'Umar. {cite:mubarakpuri-raheeq}
+## Migration in it
+The Prophet left Mecca during the migration of Rabi' al-Awwal and arrived in Medina on Monday the twelfth, from where the Muslims later began their Hijri reckoning under Umar's caliphate. {cite:mubarakpuri-raheeq}
 
-## Rabi' al-Akhir
-Rabi' al-Akhir is the fourth month and follows Rabi' al-Awwal; no special worship is prescribed in it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Spring of good
+Rabi' al-Akhir is the fourth month and follows Rabi' al-Awwal; no special worship is obligatory during it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

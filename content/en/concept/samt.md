@@ -2,13 +2,14 @@
 id: concept/samt
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/samt.md}
 ---
 ## Summary
-In the lexicon samt means a direction or aim, and musamata means facing or being opposite; one who turns toward the qibla is said to face it (sammata al-qibla). The word also means following the truth and guidance, and the bearing of the good; tasmit means invoking blessing on one who sneezes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9822} The technical sense does not depart from the lexical one. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9822}
+In the dictionary, 'sammat' means direction or goal, and 'musma' means facing or facing the opposite; and whoever turns toward the qibla is said to face it (the qibla's poison). The word also means following truth and guidance, carrying good; 'tasma' means seeking blessings upon someone who sneezes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9822} The technical meaning does not stray far from the lexical meaning. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9822}
 
 ## Related terms
-Istiqbal (facing) and muhadhat (being in line with) are synonyms of musamata the qibla. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9823}
+Independence (the face) and al-Muhada (compatibility with) are synonymous with kissing pores. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9823}
 
-## Ruling
-The jurists agree that facing the qibla is a condition for the validity of prayer for one able to do it, on the basis of the verse in al-Baqara (144) directing the face toward the Sacred Mosque. The details are in the entry on facing the qibla. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9823}
+## Judgment
+Jurists agree that facing the Qibla is a condition for the validity of prayer for those who can perform it, based on the verse in Al-Baqarah (144) which directs the face toward the Noble Mosque. Details are available at the entrance facing the Qibla. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9823}

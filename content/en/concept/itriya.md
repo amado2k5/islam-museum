@@ -2,14 +2,15 @@
 id: concept/itriya
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/itriya.md}
 ---
 
 ## Nature and selection
-A cooked food made of dough, called rishta in the author's country, like straps or strands, boiled in water with meat or without {cite:canon-ibn-sina-print-v1 p.380}. The editor's note calls it a flour food like threads {cite:canon-ibn-sina-print-v1 p.380}.
+A cooked food made from dough, called a 'rishta' in the author's country, resembling belts or strings, boiled in water with or without meat {cite:canon-ibn-sina-print-v1 p.380}. Editor's note: It describes them as food threads resembling flour. {cite:canon-ibn-sina-print-v1 p.380}.
 
 ## Temperament and actions
-Hot, and its moisture excessive {cite:canon-ibn-sina-print-v1 p.380}. Slow to digest and to leave the stomach, because it is unleavened bread-dough; some find the version cooked without meat lighter, and the book doubts this {cite:canon-ibn-sina-print-v1 p.380}. With pepper and almond oil its state improves a little, and once digested it gives much nourishment {cite:canon-ibn-sina-print-v1 p.380}.
+Hot and excessively humid {cite:canon-ibn-sina-print-v1 p.380}. It is slow to digest and exit the stomach because it is unleavened bread dough; some find the cooked version without meat lighter, and the authors doubt this {cite:canon-ibn-sina-print-v1 p.380}. With pepper and almond oil, its condition improves slightly, and once digested, it provides a lot of nutrition. {cite:canon-ibn-sina-print-v1 p.380}.
 
 ## Uses by organ
-Respiratory organs: it helps the lung, cough and spitting of blood, especially when cooked with hamqa' greens {cite:canon-ibn-sina-print-v1 p.380}.
+Respiratory organs: Helps with lungs, coughing, and blood spitting, especially when cooked with Bergena vegetables {cite:canon-ibn-sina-print-v1 p.380}.

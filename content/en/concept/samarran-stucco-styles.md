@@ -2,29 +2,24 @@
 id: concept/samarran-stucco-styles
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yeomans-islamic-cairo-2006, pp. 36-39"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/samarran-stucco-styles.md}
 ---
-## Overview
-Stucco is plaster mixed with cement or concrete; it was widely used in pre-Islamic Parthian and Sassanian architecture in Persia and Iraq, valued for its flexibility, ease of handling and speed in covering coarse surfaces such as brickwork with fine decoration. {cite:yeomans-islamic-cairo-2006 p.37} No stucco survives in the mosques of Samarra, but much was excavated in its ruined palaces such as Balkuwara and the Jausaq al-Khaqani; Ernst Herzfeld first classified it, and he and Creswell divided it into three styles that coexisted through the period with no firm chronology. {cite:yeomans-islamic-cairo-2006 p.37} All three are a new synthesis of motifs established in Hellenistic, Byzantine, Sassanian and Umayyad art, built on the vine with its leaves and grapes, with palmettes, rosettes and cornucopia. {cite:yeomans-islamic-cairo-2006 p.37}
+## Summary
+Plaster is a mixture of gypsum and mortar, widely used in Parthian and Sassanian architecture in Persia and Iraq before Islam. It was noted for its flexibility, ease of forming, and speed of covering rough surfaces like brick with fine decoration. {cite:yeomans-islamic-cairo-2006 p.37} Nothing remains of plaster in the mosques of Samarra, but many of it have been found in its ruined palaces such as Balquara and the Khagan Gulsaq. Ernst Herzfeld was the first to compile it, and he and Cresswell divided it into three styles that coexisted throughout the period without a fixed chronological order. {cite:yeomans-islamic-cairo-2006 p.37} All of them are a new synthesis of well-known decorations in Hellenistic, Byzantine, Sassanian, and Umayyad art, centered around the vine, its leaves, and clusters, along with palm fans, rosettes, and abundant horns. {cite:yeomans-islamic-cairo-2006 p.37}
 
-## Style A
-The closest to the Western tradition and the most naturalistic: five-lobed stylised vine leaves with incised veins and drilled "eyes" between the lobes, bound by stalks, scrolling along borders or rolled into six-lobed beaded panels, sometimes alternating with bunches of grapes in hexagonal panels; the carving is dense and deep, leaving leaves and grapes in sharp relief. {cite:yeomans-islamic-cairo-2006 p.37}
+## Model One (A)
+The closest to Western tradition and the most natural: five-lobed grape leaves with patterned veins, with regular holes between the cloves connected by the stems, wrapped in ribbons or hexagonal panels with bead frames, sometimes alternating leaves and clusters in hexagonal plates; the deep intake highlights the leaves and grapes sharply. {cite:yeomans-islamic-cairo-2006 p.37}
 
-## Style B
-Figure and ground are in balance: leaves and palmettes are more abstract, with no stems to link them, and are organised in the surface geometry of polylobes, polygons, squares and rectangles; Yeomans sees here the genesis of the Islamic [[concept/arabesque|arabesque]]. {cite:yeomans-islamic-cairo-2006 p.37} It is the dominant style in the stucco of the [[building/masjid-ibn-tulun|Mosque of Ibn Tulun]], above all in the soffits of the arches facing the sahn. {cite:yeomans-islamic-cairo-2006 p.38} {cite:yeomans-islamic-cairo-2006 p.39}
+## Model II (B)
+The shape and floor are balanced in it; the paper and fans are more abstract, without stems connecting them, and are regular in surface geometry of polygons, squares, rectangles, and polylobes; Yomanz sees that here we are witnessing a generator [[concept/arabesque|arabesque]] Islamic. {cite:yeomans-islamic-cairo-2006 p.37} It is the dominant style in gypsum [[building/masjid-ibn-tulun|Ibn Tulun Mosque]], especially in the belly of the Sahn's necklaces. {cite:yeomans-islamic-cairo-2006 p.38} {cite:yeomans-islamic-cairo-2006 p.39}
 
-## Style C
-Less rich and dense but more radically abstract: open-ended symmetrical repeat patterns over large surfaces, in shallow, undulating, bevelled relief, cast from baked clay moulds so that it could be assembled and installed very quickly. {cite:yeomans-islamic-cairo-2006 p.38} Its motifs are ambiguous, suggesting vases, bottles, spearheads, volutes, palmettes and birds, not framed in compartments, so that figure becomes ground and ground figure. {cite:yeomans-islamic-cairo-2006 p.38}
+## Model III (C)
+Less rich, dense, and more abstract: symmetrical open engravings repeated on wide surfaces, with shallow and wavy beveled pits, plaster poured with grilled clay molds and installed quickly. {cite:yeomans-islamic-cairo-2006 p.38} Its elements are ambiguous, suggesting vases, bottles, spearheads, snails, fans, and birds, which do not separate into frames, so the form becomes earthly and the earth shapes. {cite:yeomans-islamic-cairo-2006 p.38}
 
-## Passage to Egypt
-Yeomans holds that style C had the most enduring influence on the decorative arts of Egypt: stucco fragments from the houses of Fustat in the Museum of Islamic Art, Cairo, show it, and it became a vehicle for decorating pottery, rock crystal and woodwork, lasting into the Ikhshidid and Fatimid eras, so that its bevelled patterns appear more than a century later in the tie-beams and doors of the mosque of al-Hakim. {cite:yeomans-islamic-cairo-2006 p.39}
+## Her move to Egypt
+Youmanz believes that the third style is the most enduring in decorative arts in Egypt, as evidenced by plaster pieces from the Fustat houses in the Museum of Islamic Art in Cairo. It became a tool for decorating ceramics, rock crystal, and wood, and continued through the Ikhshidid and Fatimid eras. You can see its beveled inscriptions on the thresholds and doors of Al-Hakim Mosque after more than a century. {cite:yeomans-islamic-cairo-2006 p.39}
 
-## Geometry in Islamic and Western art
-In this context Yeomans sets out his view that geometric forms in Islamic art are dynamic, open and infinite, and that its vegetal ornament is stylised and two-dimensional, respecting the surface, unlike Hellenistic art with its pull towards naturalism and closed forms; he cites Owen Jones, for whom the leaves of Greek scrollwork grow out of the surface while Islamic design works with it. {cite:yeomans-islamic-cairo-2006 p.39}
+## Engineering between Islam and the West
+In this context, Youmans presents his view that geometric shapes in Islamic art are open, endless movements, and that the floral decorations are two-dimensional patterns that respect the surface, unlike Hellenistic art, which tends toward natural imitation and closed forms; he cites Owen Jones, who said that the leaves of Greek decoration grow out of the surface, whereas Islamic decoration works with it. {cite:yeomans-islamic-cairo-2006 p.39}

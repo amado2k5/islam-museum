@@ -2,10 +2,11 @@
 id: concept/mahmal
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mahmal.md}
 ---
 ## Overview
-An empty, decorated litter carried on a camel in the pilgrimage caravan, symbolising the sovereign's care for the Hijaz. The best known was the Egyptian mahmal until the middle of the twentieth century. {cite:wikidata}
+There was an empty decorated garbage carried on camels in the pilgrimage caravan, symbolizing the king's patronage of the Hijaz. Al-Mahmoud al-Masri was the most famous until the mid-twentieth century. {cite:wikidata}
 
 ## In The Oxford Dictionary of Islam
-The Oxford Dictionary of Islam defines the mahmal as a palanquin that symbolised the protection which the rulers of the Ottoman Empire, Egypt, Syria and Yemen gave to pilgrim caravans travelling from their lands to Mecca. In the years 1266 to 1952, it adds, the mahmal carried the kiswah too, the cloth for covering the Kaaba, usually embroidered with Qur'anic verses and set with gold and jewels, so that the ruler's protection reached the Kaaba and Islam as well. {cite:oxford-dictionary-of-islam e1384}
+The Oxford Dictionary of Islam defines the Mahfila as a gathering symbolizing the protection granted by the rulers of the Ottoman Empire, Egypt, Syria, and Yemen to the caravans of pilgrims traveling from their lands to Mecca. He adds that between 1266 and 1952, Al-Mahmoud also carried the sawwa, a fabric used to cover the Kaaba, usually embroidered with Quranic verses and adorned with gold and jewels, so that the protection of the ruler extended to both the Kaaba and Islam. {cite:oxford-dictionary-of-islam e1384}

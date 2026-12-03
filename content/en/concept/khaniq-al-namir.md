@@ -2,13 +2,14 @@
 id: concept/khaniq-al-namir
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/khaniq-al-namir.md}
 ---
 ## Nature
-The book quotes Dioscorides that it is a plant with thin long stalks hard to crush, a leaf like the ivy leaf but softer and sharper at the tip, heavy in smell and full of a sticky yellow moisture, and a fruit like the pods of the bean, a finger in length, with small hard black seeds inside {cite:canon-ibn-sina-print-v1 p.711}
+The book quotes Dioscorides as a plant with thin, long stems that are hard to crush, a leaf like an ivy leaf but softer and sharper at the tip, a dense smell filled with sticky yellow moisture, and a fruit like bean pods, about a finger long, with small hard black seeds inside {cite:canon-ibn-sina-print-v1 p.711}
 
-## Actions and properties
-The book relates that the leaf of this plant kills wolves, dogs, foxes and the nimr (leopard or tiger) and weakens their strength at the hour they eat it, and it is used neither inside nor outside; the way of giving it to the animals is left out {cite:canon-ibn-sina-print-v1 p.711}
+## Verbs and Properties
+The book narrates that the leaf of this plant kills wolves, dogs, foxes, and leopards (the tiger or leopard), weakens their strength at the hour they eat, and is not used inside or outside animals; however, the method of giving it to animals has been neglected {cite:canon-ibn-sina-print-v1 p.711}
 
-## Poisons
-A deadly poison; it is said that if brought near a scorpion it subdues it; a report attributed to the book {cite:canon-ibn-sina-print-v1 p.711}
+## toxins
+A deadly poison; it is said that if it approaches a scorpion, it subdues it; a report attributed to the book {cite:canon-ibn-sina-print-v1 p.711}
