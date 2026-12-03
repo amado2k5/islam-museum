@@ -2,12 +2,13 @@
 id: place/arjona
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/arjona.md}
 ---
 ## Overview
-Yaqut describes Arjuna as a town in the district of Jayyan in al-Andalus. Shu'ayb ibn Suhayl ibn Shu'ayb al-Arjuni, known as Abu Muhammad, came from it; he took up hadith and opinion, travelled east, and met a number of leading scholars. {cite:mujam-al-buldan-sader-1995 1 p.144}
+Yaqub menggambarkan Arjuna sebagai sebuah kota di wilayah Jayan, Andalusia. Shu'ayb ibn Suhail ibn Shu'ayb al-Arjuni, yang dikenal sebagai Abu Muhammad, berasal dari sana; ia mengadopsi hadits dan pendapat, melakukan perjalanan ke timur, dan bertemu dengan sejumlah ulama terkemuka. {cite:mujam-al-buldan-sader-1995 1 p.144}
 
-## Yaqut's entry
-Yaqut states that Arjuna is a town in the district of Jayyan in al-Andalus, and says that Shu'ayb was a man of understanding in jurisprudence and legal opinion. {cite:mujam-al-buldan-sader-1995 1 p.144}
+## Pintu Masuk Ruby
+Yaqut menyebutkan bahwa Arjuna adalah sebuah kota di wilayah Jayan, Andalusia, dan mengatakan bahwa Shuayb adalah seorang yang berpengetahuan dalam bidang hukum dan pendapat hukum. {cite:mujam-al-buldan-sader-1995 1 p.144}
 
-The entry is short and this page rests on those two reports. The identification with the modern town in the Jaen province is the record's own, not Yaqut's.
+Entri ini singkat, dan halaman ini didasarkan pada dua laporan tersebut. Definisi kota modern di Jain County berasal dari catatan itu sendiri, bukan dari catatan.

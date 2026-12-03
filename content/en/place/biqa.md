@@ -2,14 +2,15 @@
 id: place/biqa
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/biqa.md}
 ---
 ## Overview
-The Biqaʿ is the wide land between Baalbek, Homs and Damascus that Yaqut describes in the Mu'jam al-buldan under the name Biqaʿ Kalb. {cite:mujam-al-buldan-sader-1995 1 p.470}
+Bekaa adalah tanah luas antara Baalbek, Homs, dan Damaskus, yang dijelaskan Yaqub dalam kompleks tanah dengan nama Baqaa Kalb. {cite:mujam-al-buldan-sader-1995 1 p.470}
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut explains the name as the plural of buqʿa, a patch of land, and says a place called Biqaʿ Kalb lies near Damascus: a wide land between Baalbek, Homs and Damascus with many villages and abundant sweet water. {cite:mujam-al-buldan-sader-1995 1 p.470}
+Yaqub menjelaskan nama tersebut sebagai bentuk jamak dari kata 'spot', yang merupakan sebidang tanah, dan mengatakan bahwa sebuah tempat bernama Beqaa Kalb terletak dekat Damaskus: sebuah tanah luas di antara Baalbek, Homs, dan Damaskus dengan banyak desa dan air manis yang melimpah. {cite:mujam-al-buldan-sader-1995 1 p.470}
 
-He says most of the drinking water of these estates comes from a spring that issues from a mountain, called ʿAyn al-Jarr, and that the grave of the prophet Ilyas (Elijah) is in this Biqaʿ, a statement that is Yaqut's own. {cite:mujam-al-buldan-sader-1995 1 p.470}
+Ia mengatakan bahwa sebagian besar air minum di properti ini berasal dari mata air yang berasal dari gunung bernama Ain al-Jar, dan makam nabi Elia (Elijah) terletak di wilayah Bekaa'i ini, sebuah pernyataan yang mencerminkan penilaiannya sendiri. {cite:mujam-al-buldan-sader-1995 1 p.470}
 
-The entry gives no dates and no detail on settlement; it fixes the place, its water and its shrine. {cite:mujam-al-buldan-sader-1995 1 p.470}
+Pintu masuk tidak menyebutkan tanggal atau detail tentang pemukiman; pintu masuk tersebut menyebutkan lokasi, airnya, dan mausoleumnya. {cite:mujam-al-buldan-sader-1995 1 p.470}

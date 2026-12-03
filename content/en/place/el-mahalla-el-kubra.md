@@ -2,10 +2,11 @@
 id: place/el-mahalla-el-kubra
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/el-mahalla-el-kubra.md}
 ---
 ## Overview
-El Mahalla El Kubra is recorded in the German Archaeological Institute's iDAI.gazetteer as a populated place at about 30.97° N, 31.17° E, at an altitude of 17 metres. {cite:idai-gazetteer 2769263}
+Al-Mahalla Al-Kubra terdaftar dalam daftar iDAI.gazetteer dari Institut Arkeologi Jerman sebagai tempat berpenduduk sekitar 30,97° utara, 31,17° timur, pada ketinggian 17 meter. {cite:idai-gazetteer 2769263}
 
 ## In the iDAI.gazetteer
-The German Archaeological Institute's iDAI.gazetteer (no. 2769263) records this place under the preferred name «Mehalla el-Kobra», typed as a populated place, with the further names «al-Mahalla al-Kubra» [Arabic], «المحلة الكبرى» [Arabic]. Its parent unit is «al-Gharbiyya (Muhafazat)», an administrative unit. The record carries the identifiers GeoNames 360829. {cite:idai-gazetteer 2769263}
+Institut Arkeologi Jerman iDAI.gazetteer (nomor 2769263) mencatat tempat ini dengan nama pilihan "Mahallat Cobra," yang diklasifikasikan sebagai tempat berpenduduk, bersama dengan nama lain seperti "Al-Mahalla Al-Kubra" [Arab], "Al-Mahalla Al-Kubra" [Arab]. Unit induknya adalah "Al-Gharbiya (Terjaga)," yang merupakan unit administratif. Register ini mencatat identifikasi GeoNames 360829. {cite:idai-gazetteer 2769263}

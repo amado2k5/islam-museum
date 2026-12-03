@@ -2,16 +2,21 @@
 id: place/al-safa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/al-safa.md}
 ---
-## Overview
-al-Safa: a small hill on the right of someone entering [[place/mecca|Mecca]] from the direction of the Ka'ba. [[person/muhammad|The Prophet]] climbed it, gathered the clans of Quraysh, and called out to them a warning ([[event/safa-proclamation|the proclamation from al-Safa]]). {cite:mubarakpuri-raheeq p.79}.
 
-## In The Sealed Nectar
-The book mentions it in two places: when the Prophet climbed it and called out "O Banu Fihr" and "O Banu Adi", and the tribes gathered to him; and when the house of [[building/dar-al-arqam|al-Arqam ibn Abi al-Arqam]] was on al-Safa, and the Prophet made it the centre of his call and of his gatherings with the Muslims. {cite:mubarakpuri-raheeq p.79} {cite:mubarakpuri-raheeq p.92}. There [[person/hamza|Hamza]] struck Abu Jahl with his bow when he insulted the Prophet in its presence, and he became a Muslim. {cite:mubarakpuri-raheeq p.100}.
+## Ringkasan
+Safa adalah gunung kecil di sebelah kanan bagian dalam [[place/mecca|Mekah]] Dari arah Ka'bah, ia mendakinya [[person/muhammad|Sang Nabi]] Maka ia mengumpulkan perut Quraisy dan berteriak memperingatkan di antara mereka ([[event/safa-proclamation|Seruan kemurnian]]) {cite:mubarakpuri-raheeq p.79}.
 
-## What is not mentioned here
-The book does not describe the hill or the places of circling and running around it; the rulings of jurisprudence about them need their own sources.
+## Dalam nektar tertutup
+Kitab ini menyebutnya di dua tempat: ketika Nabi memanjat dan memanggil 'O Banu Fihr' dan 'O Banu Adi,' suku-suku berkumpul di sekelilingnya, dan ketika rumah itu [[building/dar-al-arqam|Al-Arqam bin Abi Al-Arqam]] dalam kemurnian, maka Nabi menjadikannya pusat panggilan dan perkumpulannya bersama umat Islam. {cite:mubarakpuri-raheeq p.79} {cite:mubarakpuri-raheeq p.92}. Dan memang ada [[person/hamza|Hamza]] Abu Jahl dipukul dengan busur ketika ia menghina Nabi di hadapannya, sehingga ia memeluk Islam {cite:mubarakpuri-raheeq p.100}.
 
-## For young visitors
-Al-Safa is a small hill near the Ka'ba. The Prophet climbed it and called the people of Mecca to hear his message.
+## Apa yang tidak disebutkan di sini
+Buku ini tidak menggambarkan gunung maupun tempat pengelilingi dan perjuangan di atasnya; apa yang ada dalam yurisprudensi mengenai putusannya memerlukan sumbernya.
+
+## Untuk pengunjung muda
+Al-Safa adalah sebuah gunung kecil dekat Ka'bah. Nabi naik ke atasnya dan memanggil orang-orang Mekah untuk mendengarkan pesannya.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa Al-Safa adalah sebuah gunung kecil di sebelah timur Ka'bah di Mekah, dari mana ritual Sa'i dalam Haji atau Umrah dimulai, bahwa namanya muncul dalam Al-Qur'an, bahwa Al-Safa menyaksikan kisah Hagar dan putranya Ismail, serta bahwa Al-Safa terhubung dengan Gunung Abu Qubais hingga akhirnya terputus oleh ekspansi Saudi pada tahun 1375 H {cite:islamenc 103/5313}.

@@ -2,17 +2,18 @@
 id: place/constantinople
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/constantinople.md}
 ---
-## Overview
-Constantinople, on the Bosporus, was made the capital of the Eastern Roman Empire by the emperor Constantine on 11 May 330 and named after him; the Arabs knew it as al-Kustantiniyya and also knew its older name Byzantion. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 570}
+## Ringkasan
+Konstantinopel dijadikan ibu kota Kekaisaran Romawi Timur oleh Kaisar Konstantinus pada 11 Mei 330 M, dan dinamai menurut namanya. Orang Arab juga menyebutnya 'Konstantinopel' dan nama lamanya adalah Bizantium. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 570}
 
-## Facing the Arab campaigns
-Under the Umayyads, Muslim campaigns were directed at the city: a land army appeared before it about 47/667 and a fleet blockaded it in the Sea of Marmora until about 53/673, and in that siege Abu Ayyub al-Ansari fell and was buried before its walls. Maslama ibn Abd al-Malik then led a great expedition whose siege began on 25 August 716 and lasted a whole year until he was forced to withdraw by Bulgar attacks and lack of provisions. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 571}
+## Menghadapi kampanye Arab
+Selama era Umayyah, kampanye Muslim beralih ke sana; tentara darat muncul di hadapannya sekitar tahun 47 H / 667 M dan mengepungnya dengan armada di Laut Marmara hingga sekitar tahun 53 H / 673 M. Selama pengepungan itu, Abu Ayyub al-Ansari jatuh dan dikubur di depan temboknya. Kemudian Maslama ibn Abd al-Malik memimpin kampanye besar yang pengepungannya dimulai pada 25 Agustus 716 M, berlangsung selama satu tahun penuh hingga terpaksa mundur karena serangan Bulgaria dan kekurangan persediaan. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 571}
 
-## From the Franks to the Ottomans
-The Franks seized Constantinople in 601/1204 and expelled the Romans, holding it until 660 when the Romans recovered it. {cite:tarikh-khulafa-minhaj-1434 p. 696}
+## Dari bangsa Frank ke Ottoman
+Bangsa Franka menaklukkan Konstantinopel pada tahun 601 H / 1204 M dan mengusir Romawi darinya, dan kota itu tetap berada di tangan mereka hingga tahun 660 H ketika Romawi merebutnya kembali. {cite:tarikh-khulafa-minhaj-1434 p. 696}
 
-The Ottomans then renewed the attempts: Sultan Bayezid I drew a tight blockade around the city from about 796/1393 until he was forced to lift it to face Timur in 1402, and Sultan Murad II besieged it in 825/1422 before raising the siege. {cite:dawlat-uthmaniyya-salabi p. 68, 89-90} {cite:encyclopaedia-of-islam-2 vol. 7 p. 648-649}
+Kemudian Ottoman memperbarui upaya mereka: Sultan Bayezid I memberlakukan pengepungan ketat terhadap kota itu dari sekitar tahun 796 H / 1393 M hingga ia terpaksa mengangkatnya untuk menghadapi Timur pada 1402 M. Sultan Murad II mengepungnya pada 825 H / 1422 M, kemudian pengepungan dicabut. {cite:dawlat-uthmaniyya-salabi p. 68, 89-90} {cite:encyclopaedia-of-islam-2 vol. 7 p. 648-649}
 
-Sultan Mehmed II finally took it on 20 Jumada al-Akhira 857, corresponding to 29 May 1453, after a siege of about fifty days; it became the Ottoman capital and remained so until 1342/1923, under the name Istanbul. {cite:shadharat-dhahab p. 345} {cite:encyclopaedia-of-islam-2 vol. 4 p. 237}
+Akhirnya, Sultan Mehmed II (Sang Penakluk) menaklukkannya pada tanggal dua puluh Jumada al-Akhirah tahun 857 H, yang bertepatan dengan 29 Mei 1453 M, setelah pengepungan yang berlangsung sekitar lima puluh hari. Kota ini menjadi ibu kota Kekaisaran Ottoman dan tetap demikian hingga tahun 1342 H / 1923 M, dan dikenal sebagai Istanbul. {cite:shadharat-dhahab p. 345} {cite:encyclopaedia-of-islam-2 vol. 4 p. 237}

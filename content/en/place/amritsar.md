@@ -1,14 +1,15 @@
 ---
 id: place/amritsar
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/amritsar.md}
 ---
 ## Overview
-Amritsar is the capital of a district in the Punjab, India. In 1951 the town had 325,747 inhabitants and the district 1,367,047, of whom 4,585 were Muslims; the entry notes that the population of the district declined sharply after Partition. {cite:encyclopaedia-of-islam-2 vol. 1 p. 476}
+Amritsar adalah ibu kota sebuah distrik di Punjab India. Populasi kota pada tahun 1951 adalah 325.747 jiwa, dan populasi distrik ini adalah 1.367.047, di mana 4.585 di antaranya beragama Muslim; ensiklopedia mencatat bahwa populasi distrik ini menurun tajam setelah pemisahan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 476}
 
-## Foundation
-The town was founded by the fourth Sikh guru, Ram Das (1574-1581), on a site granted by the emperor Akbar, where he excavated the holy tank from which the town takes its name (amrita saras, 'pool of immortality'). It was first called Guru ka Chak or Chak Guru, and Ramdaspura. His successor Arjun (1581-1606) completed the Harmandir, the 'Golden Temple', the chief Sikh place of worship. {cite:encyclopaedia-of-islam-2 vol. 1 p. 476}
+## Pendirian
+Kolam ini didirikan oleh Guru Sikh keempat Ramadas (1574–1581 M) di tanah yang diberikan oleh Kaisar Akbar, tempat kolam suci yang menjadi asal nama kota ini digali ('Amrita Sars,' yang berarti 'Kolam Keabadian'). Awalnya disebut 'Guru Ka Chak' atau 'Chak Guru' dan 'Ramadaspura.' Penggantinya, Arjun (1581–1606 M), menyelesaikan pembangunan 'Harmandir,' yang berarti 'Kuil Emas,' yang merupakan tempat ibadah Sikh terpenting. {cite:encyclopaedia-of-islam-2 vol. 1 p. 476}
 
-## Destruction and rule
-In 1762 Ahmad Shah Durrani destroyed the temple and the tank, but the Sikhs rebuilt them quickly. With the establishment of independent Sikh power after 1764 the importance of the town grew, and the Sikh rulers, especially Ranjit Singh, endowed the temple heavily. The town passed under British rule in 1849. For about two centuries it has been important for its entrepot trade. {cite:encyclopaedia-of-islam-2 vol. 1 p. 476}
+## Penghancuran dan Pemerintahan
+Pada tahun 1762, Ahmad Shah Durrani menghancurkan kuil dan kolam tersebut, tetapi para Sikh dengan cepat membangunnya kembali. Dengan berdirinya otoritas Sikh yang merdeka setelah tahun 1764, pentingnya kota ini meningkat, dan para penguasa Sikh yang dipimpin oleh Ranjit Singh dengan murah hati mendanai kuil tersebut. Kota ini berada di bawah kekuasaan Inggris pada tahun 1849. Selama sekitar dua abad, kuil ini tetap menjadi pusat perdagangan transit yang penting. {cite:encyclopaedia-of-islam-2 vol. 1 p. 476}

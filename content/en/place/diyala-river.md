@@ -2,12 +2,13 @@
 id: place/diyala-river
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/diyala-river.md}
 ---
 ## Overview
-The Diyala is a large river near Baghdad that Yaqut identifies in the Mu'jam al-buldan with the great river of Baʿquba and with the river Tamarra. {cite:mujam-al-buldan-sader-1995 2 p.495}
+Diyala adalah sungai besar yang dekat Baghdad, yang dalam kamus negara menghubungkan Yaqub ke Sungai Baqubah yang besar dan Sungai Tamra. {cite:mujam-al-buldan-sader-1995 2 p.495}
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut fixes the name as Dayālā, with a fatḥa on the first letter and imāla on the lām, and calls it a large river near Baghdad, the great river of Baʿquba, which flows beside that town. {cite:mujam-al-buldan-sader-1995 2 p.495}
+Yaqut mengidentifikasi nama itu sebagai Diyala, dengan fatha pada huruf pertama dan imal pada lam, dan ia menyebutnya sebagai sungai besar dekat Baghdad, yaitu Sungai Labquba yang besar yang mengalir di samping kota itu. {cite:mujam-al-buldan-sader-1995 2 p.495}
 
-He says it is the boundary between the Khurasan road and al-Khalis, and that it is the river Tamarra itself, so for him the two names are one river. The entry says nothing more about its course, source or history. {cite:mujam-al-buldan-sader-1995 2 p.495}
+Ia mengatakan bahwa itu adalah perbatasan antara Jalan Khorasan dan Jalan Khalis, dan bahwa itu adalah Sungai Temara itu sendiri, sehingga baginya dua nama itu adalah satu sungai. Pintu masuk tidak menyebutkan lebih lanjut tentang aliran, sumber, atau sejarahnya. {cite:mujam-al-buldan-sader-1995 2 p.495}

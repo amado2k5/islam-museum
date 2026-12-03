@@ -1,14 +1,15 @@
 ---
 id: place/ambon
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ambon.md}
 ---
 ## Overview
-Ambon is an island of the Moluccas (Maluku) in Indonesia. Nearly half of its population, about 25,000 people, are Muslim, especially in the northern part. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}
+Ambon adalah sebuah pulau di Kepulauan Maluku, Indonesia. Hampir setengah dari populasinya, sekitar 25.000 orang, adalah Muslim, terutama di bagian utara. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}
 
-## Arrival of Islam
-Islam had been introduced in Hitu, a supply station for the East Javanese spice trade, before the Portuguese arrived in 1512, and it spread to other villages. According to local tradition, this was done by chiefs who had travelled to East Java, Pasai and Mecca. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}
+## Kedatangan Islam
+Islam diperkenalkan ke Hitu, sebuah stasiun pasokan rempah-rempah di Jawa Timur, sebelum kedatangan Portugis pada tahun 1512, dan menyebar ke desa-desa lain. Menurut tradisi lokal, hal ini dilakukan oleh para pemimpin yang melakukan perjalanan ke Jawa Timur, Pasay, dan Mekah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}
 
-## Later history
-After the turbulent times of the 16th and 17th centuries the Muslims remained a stationary, neglected but prosperous community, in which the original language and much of the old costume are preserved. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}
+## Sejarah Selanjutnya
+Setelah masa-masa penuh gejolak pada abad keenam belas dan ketujuh belas, umat Muslim tetap menjadi masyarakat yang stabil dan terabaikan namun makmur, dengan bahasa asli dan sebagian besar pakaian lama tetap dipertahankan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 455}

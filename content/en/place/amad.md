@@ -2,10 +2,11 @@
 id: place/amad
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/amad.md}
 ---
 ## Overview
-al-Imadiyya is a strong fortress north of Mosul and one of its districts, built up by Imad al-Din Zangi in 537 AH. Yaqut records it in the Mu'jam al-buldan. {cite:mujam-al-buldan-sader-1995 4 p.149}
+Al-Amadiyya adalah benteng kuat di utara Mosul dan salah satu lingkungannya, dibangun oleh Imad al-Din Zanji pada tahun 537 H. Hal ini terdokumentasi dalam Kamus Negara. {cite:mujam-al-buldan-sader-1995 4 p.149}
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut describes al-Imadiyya as a strong, secure and great fortress north of Mosul, within its dependencies. He says that Imad al-Din Zangi son of Aq Sunqur rebuilt it in 537, that before that it was a fortress of the Kurds who had dismantled it because of its size, and that Zangi restored it and named it after himself. He gives the name of the earlier fortress as Ashab. {cite:mujam-al-buldan-sader-1995 4 p.149}
+Yaqub menggambarkan Imadiya sebagai benteng yang kuat, aman, dan besar di utara Mosul, di antara wilayahnya. Ia mengatakan bahwa Imad al-Din Zanji ibn Aq Sunqur membangunnya kembali pada tahun 537, dan sebelumnya benteng ini adalah benteng bagi orang Kurdi yang merobohkannya karena ukurannya, dan Zanqi memulihkannya serta menamainya menurut namanya. Benteng tua itu disebut Ashab. {cite:mujam-al-buldan-sader-1995 4 p.149}

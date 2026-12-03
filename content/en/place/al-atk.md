@@ -1,15 +1,16 @@
 ---
 id: place/al-atk
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/al-atk.md}
 ---
 
-## Course and tributaries
-Al-'Atk is a valley in Nadid, the northernmost of those cutting through the western wall of the Tuwayk escarpment. It is a true wadi with a strong flood whenever there is enough rain. Its head lies in the low ground west of Tuwayk near the oasis of al-Kasab, and it divides the district of Sudayt to the north from al-Mahmal to the south. It cleaves the Tuwayk escarpment by a narrow passage, and the valleys of Urat, Thadik, the main Sudayr valley, 'Ushayra and al-Hisy join it. {cite:encyclopaedia-of-islam-2 vol. 1 p. 796}
+## Sungai dan anak sungai
+Al-Atak adalah sebuah lembah di Nafud, dan merupakan lembah paling komprehensif yang membelah tepi barat tebing Tuwaiq di utara. Ini adalah lembah sejati yang meluap dengan kuat setiap kali hujan cukup deras. Sumbernya berada di dataran rendah di barat Tuwaiq dekat Oasis Al-Kasb, memisahkan wilayah Sudair di utara dan daerah Al-Mahmal di selatan. Tebing Tuwaiq dibagi oleh sebuah jalur sempit, yang dilalui oleh lembah Arit dan Thadik, lembah utama Sudair, lembah Ashira, dan lembah Al-Hasi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 796}
 
-## The wells of Hafar al-'Atk
-Near the valley's end, at Rawdat al-Tanhah just west of the sands of al-Dahna, are the sweet-water wells of Hafar al-'Atk, more than a dozen in number, all lined with stone and about 40 metres deep. Each well has its own name, and the wells mark the western end of Darb al-Kunhuri, a beaten desert trail from al-Jubayl (Aynayn) on the Gulf coast. Popular tradition holds that the first wells were dug by the chiefs of the Banu Khalid. {cite:encyclopaedia-of-islam-2 vol. 1 p. 796}
+## Sumur pengeboran Al-Atak
+Di ujung lembah, di Rawdat Al-Tanha, sebelah barat pasir Dahna, terdapat lebih dari sepuluh sumur Al-Atak, semuanya dilapisi batu, masing-masing sedalam sekitar 40 meter. Setiap sumur memiliki nama sendiri, dan sumur-sumur tersebut mewakili ujung barat Darb al-Kanhauri, sebuah jalan gurun yang dipotong dari Jubail (Al-Ainain) di pesisir Teluk. Tradisi populer mengatakan sumur pertama ini digali oleh para kepala suku Bani Khalid. {cite:encyclopaedia-of-islam-2 vol. 1 p. 796}
 
-## Tribes and names
-The valley lies within the range of the tribes of Subay' and al-Subul. In summer several thousand Bedouins may gather at Hafar al-'Atk. Members of these tribes pronounce the name Satts, while other Bedouins in Nadid say Catsh, linking it with 'atsha, "having many bushes and trees". The written form Batn al-'Atk occurs in al-Hamdani, and Ibn Bishr mentions al-'Atk and Hafar al-'Atk. {cite:encyclopaedia-of-islam-2 vol. 1 p. 796}
+## Suku dan Nama
+Lembah ini berada di bawah yurisdiksi suku Sabei' dan Al-Saboul. Pada musim panas, beberapa ribu Badui berkumpul di penggalian Al-Atak. Putra-putra dari kedua suku ini mengucapkan nama 'Sits,' sementara Badui lain di Nafud mengucapkan 'Ketch,' yang mengaitkannya dengan 'Atsha,' yang berarti melimpah pohon dan duri. Nama tertulis 'Batn Al-Atak' muncul dalam Al-Hamdani, dan Ibn Bishr menyebut Al-Atak dan Hafar Al-Atak. {cite:encyclopaedia-of-islam-2 vol. 1 p. 796}

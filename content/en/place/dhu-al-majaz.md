@@ -2,19 +2,24 @@
 id: place/dhu-al-majaz
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/dhu-al-majaz.md}
 ---
-## Overview
-Dhu al-Majaz was one of the famous markets of the Arabs, held in the sacred months together with [[place/ukaz|Ukaz]], [[place/majanna|Majanna]] and others, because the security needed for trade was lacking in the peninsula except in these months. {cite:mubarakpuri-raheeq p.46}. See [[concept/economic-condition-jahiliyya|the economic condition of the pre-Islamic period]].
 
-## What is not mentioned here
-The site of the market near Arafat, and what the chroniclers report of its events, has not yet been added.
+## Ringkasan
+Dhu al-Majaz adalah salah satu pasar Arab terkenal yang dulu diadakan selama bulan-bulan suci dengan [[place/ukaz|Okaz]] و [[place/majanna|Magnet]] dan lainnya, karena keamanan yang diperlukan untuk perdagangan tidak ada di pulau kecuali selama bulan-bulan tersebut {cite:mubarakpuri-raheeq p.46}. lihat [[concept/economic-condition-jahiliyya|Situasi Ekonomi]].
 
-## For young visitors
-Dhu al-Majaz was an old market near Mecca, where the Arabs gathered in the season of the pilgrimage.
+## Apa yang tidak disebutkan di sini
+Lokasi pasar di dekat Arafat dan apa yang disebutkan oleh sumber berita tentang pasar tersebut belum diumumkan.
+
+## Untuk pengunjung muda
+Dhu al-Majaz adalah pasar tua dekat Mekah tempat orang Arab berkumpul selama musim Haji.
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut records al-Majaz with a fatha and a final zay: one says jaztu al-tariq — jawaz, mijaz, jawz — and al-Majaz means the place, as does al-Majaza. Dhu al-Majaz is a market site at 'Arafa on the side of Kabkab, to the imam's right, a farsakh from 'Arafa, held in the Jahiliyya for eight days; al-Asma'i makes Dhu al-Majaz a water at the base of Kabkab belonging to Hudhayl, behind 'Arafa. He quotes Hassan ibn Thabit's verses addressing Abu Sufyan in the affair of Abu Uzayhir, and al-Mutawakkil al-Laythi's lines "for the beauties at Dhu al-Majaz are traces in Mecca's valley, their covenant old". Al-Majaz is also a place near Yanbu and al-Qusayba. {cite:mujam-al-buldan-sader-1995 5 p.55}
+Yaqut menyebut 'al-Majaz' dengan fatha, diakhiri dengan zāy: dikatakan: 'Aku membuat jalan itu dapat dilalui, secara metaforis, dan diperbolehkan.' Metafora adalah tempat dan juga metafora; Dhu al-Majaz adalah tempat pasar di Arafat dekat Kabkab di sebelah kanan Imam, sebuah farsakh dari Arafat, yang dulu berdiri selama delapan hari pada era pra-Islam. Al-Asma'i mengatakan bahwa metafora ini adalah air dari asal-usul Kabkab dan milik Dhayl di belakang Arafat. Dalam metafora ini, ia mengutip ayat-ayat dari Hassan ibn Thabit yang ditujukan kepada Abu Sufyan mengenai Abu Azizhar, dan ayat-ayat al-Mutawakkil al-Laythi: 'Untuk perempuan Dhi al-Majaz, terdapat gambar di perut Mekah yang zaman kunonya ada di sana.' Al-Majaz juga merupakan tempat dekat Yanbu dan al-Qusaybah. {cite:mujam-al-buldan-sader-1995 5 p.55}
 
 ## The museum's identification
-Yaqut's Dhu al-Majaz is the Jahiliyya fair by 'Arafa a farsakh away, held eight days — the same fair the record counts with 'Ukaz and Majanna; his placing of it and the Hudhayl water at the base of Kabkab fit the market itself, while his second Majaz near Yanbu is another place with no bearing on the record.
+Metafora menurut Yaqut adalah pasar pra-Islam di Arafat, sebuah farsakh yang bertahan delapan hari. Ini adalah pasar kartu yang disiapkan dengan Ukaz dan Majnah; Yaqut menggambarkannya sebagai tempat dan air dari Kabkab Hudhayl, yang sesuai dengan pasar itu sendiri, dan metafora dekat Yanbu adalah tempat lain yang tidak terkait dengan kartu tersebut.
+
+## In the Encyclopedia of Islamic Content
+Kartu ini memperkenalkan metafora ini sebagai tempat di mana terdapat pasar untuk orang Arab di timur Mekah dekat Arafat. Kartu tersebut menyebutkan bahwa ini adalah salah satu pasar Arab pada era pra-Islam di mana karavan pedagang berkumpul selama musim Haji, dan bahwa itu adalah sebuah bangsa yang mengalir dari Kabbak ke barat untuk mengalir ke lembah Arna. Nabi biasa mengunjunginya secara bergantian dari tanggal pertama Dhu al-Hijjah hingga hari kedelapan untuk memperkenalkan Islam kepada suku-suku {cite:islamenc 103/5364}.
