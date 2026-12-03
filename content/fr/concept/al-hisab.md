@@ -2,16 +2,15 @@
 id: concept/al-hisab
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-10
-  source: content/en/concept/al-hisab.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-hisab.md}
 ---
 
 ## Résumé
-Le Jugement des comptes au Jour du Jugement est établi par le Livre et la Sunna : chaque peuple est appelé avec son guide, chacun prend son registre — celui qui le reçoit dans la main droite est jugé d'un compte facile et s'en retourne joyeux ; celui qui le reçoit derrière son dos appelle la destruction.
+La décision sur le règlement de comptes le jour du jugement est établie par le Coran et la Sunnah : chaque nation est appelée avec son guide, chacune enregistrant son compte — celui qui le reçoit à la droite est jugé facilement et revient avec joie ; et celui qui le reçoit par derrière appelle la destruction.
 
 ## Dans les textes
-Dans le hadith, Dieu rapproche le croyant jusqu'à ce qu'il reconnaisse ses péchés, puis lui dit : « Je les ai voilés pour toi dans le monde et je te les pardonne aujourd'hui » — et celui dont le compte est examiné en détail est châtié.
+Dans le hadith, Allah s'approche du croyant pour confesser ses péchés, puis dit : « Je les ai couverts pour vous dans ce monde, et aujourd'hui je vous ai pardonné » — et Il punit ceux qui étudient profondément son histoire.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte de compte définit le jugement comme le moment où quelqu'un se tient devant Dieu pour être interrogé sur ses actes, et où la justice divine se manifeste par des dons au bienfaiteur par sa bonté et aux fauteurs pour ce que leurs mains ont gagné. Cette carte nous rappelle aussi de poser la balance et de voir chaque personne comme le fardeau atomique de son travail. {cite:islamenc 115/35863}

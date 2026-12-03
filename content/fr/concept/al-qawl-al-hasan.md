@@ -2,29 +2,23 @@
 id: concept/al-qawl-al-hasan
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-status:
-  review: published
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-02
-  source: content/en/concept/al-qawl-al-hasan.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-qawl-al-hasan.md}
 ---
-## Vue d’ensemble
-Le cheikh se demande si l’ordre de bien parler aux gens se limite aux personnes que l’on aime, aux musulmans, aux croyants et aux pratiquants, ou s’il englobe aussi la personne qui s’est égarée et celle qui ne croit pas à notre religion. Selon lui, le verset vise tout le monde : il ne s’adresse pas seulement aux croyants ni à ceux qui prient, mais aux gens en général, car le Prophète a été envoyé comme miséricorde pour les mondes. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:01:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:02:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:02:30}
+## Résumé
+Le cheikh demanda : Le commandement de bien parler est-il à ceux que nous aimons spécifiquement, ou aux musulmans, croyants et personnes engagées, ou bien à ceux qui s'écartent du chemin et à ceux qui ne croient pas en notre religion ? Il répondit que le verset est général ; le verset n'est pas dit pour les croyants ou ceux qui prient, mais pour la communauté, car le Prophète a envoyé miséricorde au monde. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:01:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:02:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:02:30}
 
-## Le meilleur mot
-Il rappelle l’ordre donné aux serviteurs de Dieu de dire ce qu’il y a de meilleur. Entre une bonne parole et une meilleure, estime-t-il, on devrait chercher la meilleure : le cœur est un récipient et la langue une louche qui y puise. Si le cœur est plein de miséricorde et d’affection, et lié à Dieu, la langue fait ressortir ces belles dispositions. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:03:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:03:30}
+## Meilleur mot
+Il rappelle aux gens de dire ce qui est le mieux, et il croit qu'il faut chercher entre les bons mots et les meilleurs pour trouver le meilleur, car le cœur est un réceptacle et la langue est la cuillère qui en est la source. Si le cœur est rempli de compassion, de compassion et de connexion avec Dieu, la langue produira ces magnifiques significations. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:03:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:03:30}
 
-## Exemples de courtoisie
-Il raconte que le Commandeur des croyants demanda à [[person/al-asmai|al-Asma‘i]] le pluriel de « miswak ». Pour éviter de dire « masawik », qui signifie aussi « tes défauts », al-Asma‘i répondit par courtoisie : « Le contraire de vos vertus, Commandeur des croyants » (needs_source: the story is the Sheikh's narration). {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:03:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:04:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:04:30} Il raconte aussi qu’interrogé sur lequel, de lui ou du Prophète, était le plus âgé, [[person/abbas-ibn-abd-al-muttalib|al-‘Abbas]] répondit : « Il est plus grand que moi, mais je suis né avant lui. » {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:04:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:05:00}
+## Exemples tirés de la littérature
+On raconte que le Commandant des Fidèles a demandé [[person/al-asmai|Al-Asma'i]] Concernant le pluriel de « miswak », il ne voulait pas dire « miswak », alors il dit : Contrairement à votre bonne nature, ô Commandant des Fidèles, respectueusement ⁦(needs_source: القصة من رواية الشيخ)⁩. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:03:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:04:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:04:30} Il a raconté que [[person/abbas-ibn-abd-al-muttalib|Al-Abbas]] On lui demanda s'il était le fils aîné de la mère du Prophète, et il répondit : Il est plus âgé que moi, et je suis né avant lui. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:04:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:05:00}
 
-## La bonne parole attire les cœurs
-Il compare la bonne parole à l’appât que l’on met au bout d’un hameçon : elle attire les cœurs, les bons et les moins bons. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:05:30} À ses yeux, quand un enfant commet une faute à la maison, il ne faut pas l’y confronter d’emblée, mais parler d’abord de ses qualités : la bonne parole est la meilleure clé pour ouvrir les cœurs et les esprits. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:06:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:06:30}
+## Un bon mot est un sentiment du cœur
+Le mot « bon » est comme un appât placé sur une canne ; il attire les bons cœurs et les mauvais cœurs. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:05:30} Il estime que si un enfant à la maison fait une erreur, il ne devrait pas être d'abord rappelé du bon côté qu'il a, car les paroles aimables sont la plus grande clé du cœur et de l'esprit. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:06:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:06:30}
 
-## Les blessures de la langue
-Il cite la maxime d’un sage arabe selon laquelle les blessures des lances guérissent, mais non celles qu’inflige la langue. Il rappelle le commandement de parler à ses parents avec noblesse, de ne pas les rabrouer et de ne pas leur dire « ouf ». {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:07:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:07:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:08:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:08:30}
+## chirurgien de la langue
+Il cita un proverbe arabe selon lequel une blessure dentaire guérit, mais une blessure à la langue non. Il cite le commandement des nobles paroles des anciens, l'interdiction de leur rivière, et le mot « uff ». {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:07:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:07:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:08:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:08:30}
 
-## Son avis sur les injures à l’écran
-Il voudrait entendre de bonnes paroles entre gouvernants et gouvernés, supérieurs et subordonnés, époux et voisins. Il critique ceux qui insultent sur certaines chaînes satellitaires des personnes, des États, des groupes et des écoles de pensée : à ses yeux, ces personnes n’ont pas écouté l’ordre de bien parler. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:08:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:09:00}
+## Son avis sur les jurons à l'écran
+Il veut entendre des paroles aimables de la part des dirigeants, des dominants, des présidents, des subordonnés, des conjoints et des voisins, ainsi que critiquer ceux qui insultent des gens, des pays, des groupes et des sectes sur certaines chaînes satellites, estimant qu'ils n'obéissent pas aux ordres par des paroles gentilles, et c'est son avis. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:08:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:09:00}

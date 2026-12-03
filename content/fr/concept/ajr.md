@@ -2,18 +2,14 @@
 id: concept/ajr
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-04
-  source: content/en/concept/ajr.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ajr.md}
 ---
 ## Résumé
-Pour les juristes, l’ajr est la contrepartie d’un travail, qu’elle vienne de Dieu ou des êtres humains, même si la récompense divine est une grâce. Le mot désigne aussi le prix de l’usage d’un bien immobilier, par exemple pour loger dans une maison, ou d’un bien mobilier, par exemple pour se déplacer en voiture. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
+Pour les juristes, ajr est la considération pour le travail, qu'il vienne de Dieu ou des êtres humains, même si la récompense divine est une grâce. Le mot désigne aussi le prix d'utilisation d'un bien, par exemple pour loger une maison, ou d'un bien meuble, par exemple, pour voyager en voiture. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
 
 ## Usage coranique
-Le Coran appelle ajr ce qu’on donne à une femme qui allaite, ainsi que le don nuptial d’une femme. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
+Le Coran appelle ajr ce qui est donné à une femme allaitante, ainsi que le cadeau nuptial d'une femme. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
 
-## Où les juristes traitent la question
-Les juristes traitent les questions d’ajr pour un travail ou pour l’usage d’un bien dans le cadre du louage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}
+## Là où les experts juridiques abordent la question
+Les avocats traitent les questions de AJR pour le travail ou pour l'utilisation d'un bien dans le cadre d'un bail. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1592}

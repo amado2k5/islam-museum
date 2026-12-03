@@ -2,15 +2,11 @@
 id: concept/action-by-whole-substance
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-01
-  source: content/en/concept/action-by-whole-substance.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/action-by-whole-substance.md}
 ---
 ## Résumé
-Ce qui agit par sa substance agit par la forme spécifique qui fait qu'il est ce qu'il est, et non par sa qualité. Cette forme apparaît après le tempérament ; elle n'est ni chaleur, ni froid, ni humidité, ni sécheresse, mais ressemble à la couleur, à l'odeur et à l'âme. Ibn Sina appelle cela l'action par la totalité des substances, c'est-à-dire par la forme de l'espèce, et non par les quatre qualités ou par le tempérament qui en résulte {cite:canon-ibn-sina-print-v1 p.132}.
+Ce qui agit en fonction de son essence agit sous une forme spécifique qui le fait ce qu'il est, et non comme une description. Cette forme surgit après la nature, non pas la chaleur, le froid, l'humidité ou la sécheresse, mais ressemble à la couleur, à l'odeur et à l'esprit. Ibn Sunnah appelle cette action par toutes les substances, à savoir la forme type, et non en fonction des quatre attributs ou humeurs qui en sont dérivés {cite:canon-ibn-sina-print-v1 p.132}.
 
-## Effets bénéfiques et nuisibles
-Parmi ses exemples figurent la force d'attraction de l'aimant et la nature que chaque sorte d'animal ou de plante acquiert après le tempérament. Son action sur le corps humain peut être bénéfique, comme celle de la pivoine qui arrête l'épilepsie, ou nuisible, comme la puissance de l'aconit qui corrompt la substance humaine {cite:canon-ibn-sina-print-v1 p.132}.
+## Bénéfique et nuisible
+Parmi les exemples, on trouve l'attraction magnétique et les propriétés de chaque type d'animal et de plante qui acquièrent certains traits. Ses effets sur le corps humain peuvent être bénéfiques, comme stopper l'épilepsie des pivoines, ou dangereux en raison du pouvoir de l'aconit qui endommage la matière humaine {cite:canon-ibn-sina-print-v1 p.132}.

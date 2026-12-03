@@ -2,17 +2,13 @@
 id: concept/abjad-kings-etymology
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-01
-  source: content/en/concept/abjad-kings-etymology.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/abjad-kings-etymology.md}
 ---
 ## Vue d'ensemble
-Al-Masudi rapporte que les lettres de l'abjad, au nombre de vingt-neuf, sur lesquelles repose le calcul des valeurs des lettres (hisab al-jummal), portent les noms des rois du peuple de Shu'ayb, les Banu al-Mahd ibn Jundal ibn Ya'sub ibn Madyan. {cite:muruj-al-dhahab p.459}
+Al-Mas'udi raconta que les lettres de l'alphabet, qui contiennent vingt-neuf lettres et reposent sur le calcul des valeurs des lettres (le nombre total), portent le nom des rois de la tribu Shu'ayb des Banu al-Mahd ibn Jandal ibn Yasab ibn Midian. {cite:muruj-al-dhahab p.459}
 
-## Les noms
-Abjad était roi de La Mecque et de ses environs dans le Hedjaz. Hawwaz et Hutti étaient deux rois du pays de Wajj, qui correspond au territoire d'al-Ta'if et aux régions du Najd qui lui sont rattachées. Kalaman, Sa'fas et Qarashat étaient rois de Madyan, et l'on dit qu'ils se trouvaient au pays d'Égypte. {cite:muruj-al-dhahab p.459}
+## Noms
+Abjad est le roi de La Mecque et de ses environs dans le Hijaz. Hawaz, Hati et Hati sont deux rois dans le pays d'Al-Waj, qui est le pays de Taïf et la partie du Najd qui la fusionne. Kalman, Safa et Qarashat sont les rois de Madian, et on dit qu'ils étaient dans le pays d'Égypte. {cite:muruj-al-dhahab p.459}
 
-Al-Masudi relève qu'il existe d'autres récits sur les lettres, en dehors de celui-ci, que les notices présentées ici n'exposent pas.
+Al-Mas'udi souligne qu'il existe d'autres notes concernant ces sourates en plus de celle-ci, qui ne sont pas expliquées dans les notes ici.

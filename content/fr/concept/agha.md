@@ -2,20 +2,16 @@
 id: concept/agha
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-03
-  source: content/en/concept/agha.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/agha.md}
 ---
 
 ## Résumé
-Agha est un mot turcique désignant un aîné, un maître ou un chef. Il devint un titre porté par de nombreux officiers de l’État ottoman et par les chefs des eunuques du palais ; sa forme persane signifiait parfois « eunuque ».
+Agha est un terme turc désignant un frère aîné, un maître ou un chef tribal. Ce terme devint un titre pour de nombreux fonctionnaires ottomans, en particulier le grand eunuque à la cour, et le terme persan signifie parfois « eunuque ».
 
-## Présentation dans l’Encyclopédie de l’Islam
-En turcique oriental, agha signifiait « frère aîné », souvent opposé à ini, « frère cadet ». En yakoute, il signifiait « père », et en koybal-karaghasi, « grand-père » et « oncle ». Chez les Mongols, c’était déjà un titre honorifique, employé pour les princesses de la famille impériale. En turc ottoman, agha signifiait « chef », « maître », « supérieur » (comme dans le nom du fonctionnaire du marché appelé çarşı aghası) et « propriétaire foncier », et c’était le titre du chef des domestiques d’une maison. {cite:encyclopaedia-of-islam-2 vol. 1 p. 267}
+## Récit de l'Encyclopédie de l'Islam
+En turc oriental, « Agha » signifie « frère aîné » et est souvent appelé « Eni », ce qui signifie frère cadet. Chez les Yakoutes, cela signifie « père », chez les Kirghizes cela signifie « grand-père » et « oncle », et chez Shuvaş, « grande sœur ». Les Mongols l'utilisaient comme un honneur, s'adressant aux filles de la famille impériale. En turc ottoman, ce terme signifie « chef tribal », « seigneur », « riche propriétaire terrien » et « serviteur principal dans la maison », donc « Agha al-Aswaq », qui signifie « chef du marchand ». {cite:encyclopaedia-of-islam-2 vol. 1 p. 267}
 
-Comme titre, jusqu’à la période des réformes et, dans certains cas, au-delà, agha était attribué à de nombreux hommes au service de l’État, surtout dans des postes militaires ou étrangers au secrétariat, par opposition à efendi. Les plus notables étaient le Yeniçeri Aghasi (le commandant des janissaires) et la plupart des officiers de l’armée permanente, les Üzengi ou Rikab aghalari, ainsi que la plupart des officiers des services « intérieur » et « extérieur » de la maison du sultan. Le kethüda du grand vizir était également appelé agha, bien que ses fonctions fussent administratives. Les eunuques du palais avaient à leur tête le Kapı Aghası, chef des eunuques blancs, et le Dar al-Saada Aghası ou Kızlar Aghası, chef des eunuques noirs ; les eunuques attachés à la Valide Sultan et aux princesses étaient eux aussi des agha. Les eunuques au service des fonctionnaires et des personnes aisées étaient ainsi appelés harem ou khadim aghalari. {cite:encyclopaedia-of-islam-2 vol. 1 p. 267}
+Ce titre fut attribué jusqu'à l'époque de la Réforme, et dans certains cas par la suite, à de nombreux fonctionnaires, la plupart occupant des postes militaires ou non cléricaux, contrairement à « Effendi ». Les plus célèbres parmi eux étaient « Yeni Çeri Agası », commandant des janissaires, la plupart des officiers de l'armée régulière, « Azenki » ou « Ağalıri Rider », ainsi que la plupart des officiers des services internes et externes à la cour du sultan. « Katkhuda », le Grand Vizir, également appelé « Agha », bien que son rôle fût administratif. Parmi les serviteurs en chef de cour se trouvaient « Kapi Agası » (eunuque blanc), « Dar al-Sa'ada Agası » ou « Qizlar Agası » (eunuque noir). Les eunuques servant la mère et la fille du sultanat étaient également appelés « Agha ». Ainsi, les eunuques travaillant pour les employés et propriétaires de gauche étaient appelés « agalari' harim ou serviteurs ». {cite:encyclopaedia-of-islam-2 vol. 1 p. 267}
 
-Après l’abolition des janissaires en 1826, et dans les nouveaux Asakir-i Mansure de Mahmud II, les officiers illettrés jusqu’au grade de kaim-makam étaient appelés agha, tandis que les officiers sachant lire et écrire du même grade étaient appelés efendi. Cet usage se maintint dans la population jusqu’à la fin de l’Empire ottoman. Avant la constitution, un grade situé entre yüzbaşı et binbaşı était appelé kol aghasi, « commandant d’une aile ». En persan, agha (également écrit akā) signifiait parfois « eunuque », comme dans le cas du premier Qajar, Agha Muhammad Shah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 267}
+Après l'abolition du janissaire en 1826 et la formation de l'« Armée Mansura » fondée par Mahmud II, les officiers analphabètes jusqu'au grade de « Qaim Maqam » étaient appelés « Agha », et certains érudits les appelaient « effendi ». Cette coutume resta parmi le peuple jusqu'à la fin de l'Empire ottoman. Avant la constitution, il existait un grade entre « Yuzbashi » et « Bekbashi » appelé « Kul Aghasi », ce qui signifie commandant d'aile. En persan, le mot « Agha » (ou « Aka ») signifie parfois « eunuque », comme dans Agha Muhammad Shah, le premier Qajar. {cite:encyclopaedia-of-islam-2 vol. 1 p. 267}

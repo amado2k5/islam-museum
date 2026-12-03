@@ -2,18 +2,12 @@
 id: concept/al-qayh-wa-al-quruh-fi-al-udhun
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-status:
-  review: published
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-02
-  source: content/en/concept/al-qayh-wa-al-quruh-fi-al-udhun.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-qayh-wa-al-quruh-fi-al-udhun.md}
 ---
-## Les premières mesures
-Le Canon place au premier rang l’allègement de l’alimentation, le choix de légumes et de viandes qui produisent une humeur bonne, douce et louable, le retour à un régime de qualité tempérée — avec de l’eau d’orge ou des boissons semblables si le tempérament l’exige —, la réduction de l’exercice et la dérivation de la matière vers le nez et la bouche par les éternuements et les gargarismes. {cite:canon-ibn-sina-print-v2 p.227}
-## Les ulcères perceptibles et les ulcères profonds
-Les ulcères sont soit accessibles aux sens, soit trop profonds pour être perçus. Le texte lave les premiers avec les préparations connues, puis fait insuffler dans l’oreille des substances dessiccatives. Mieux vaut, selon lui, ne ni entraver ni arrêter l’écoulement, sauf s’il est excessif, mais laver et nettoyer avec les substances connues. Parmi les ulcères profonds, les uns sont récents, les autres chroniques. Les premiers relèvent des traitements connus ; les seconds sont très graves et vont parfois jusqu’à mettre l’os à nu, ce que signalent l’élargissement du conduit et l’abondance de pus fétide. Ils demandent les remèdes puissants connus (les noms et les quantités des remèdes, des lavages, des mèches et des composés ne sont pas reproduits ; la mention du lait est signalée pour décision du fondateur). {cite:canon-ibn-sina-print-v2 p.227} {cite:canon-ibn-sina-print-v2 p.228}
-## Ne pas retenir le pus ; une ruse de praticiens
-En somme, selon le texte, il ne faut pas retenir le pus, mais en prévenir la formation et sécher les ulcères. De nombreux praticiens rusés bourrent de chiffons l’oreille qui suppure afin d’arrêter l’écoulement et empêchent le malade de dormir de ce côté. Le pus, ne trouvant pas d’issue, est refoulé vers les chairs molles à la racine de l’oreille. Il s’y forme une tuméfaction qu’ils incisent après maturation et qu’ils traitent jusqu’à ce que l’écoulement cesse (ruse rapportée telle que la présente le livre). {cite:canon-ibn-sina-print-v2 p.228}
+## Ce qu'il offre
+La première chose à proposer est d'adoucir la nourriture et d'utiliser un mélange de légumineuses et de viande fraîches, bonnes et louables, ainsi que d'orienter la gestion vers une modération appropriée. Si le tempérament est nécessaire, il faut boire de l'eau d'orge et des aliments similaires, qui réduisent l'exercice et dirigent les substances vers le nez et la bouche par les éternuements et les rinçages. {cite:canon-ibn-sina-print-v2 p.227}
+## Phénomènes et profondeur
+Ensuite, la plaie ne doit pas être visible ni assez profonde pour être atteinte par la sensation : les plaies visibles doivent être lavées avec ce qui est déjà connu, puis soufflées dans l'oreille pour la sécher. Il vaut mieux ne pas prévenir ou prévenir ce qui est non excessif, mais plutôt laver et rincer comme on le connaît. Pour les plaies profondes, certaines sont brèves, d'autres chroniques, et les médicaments sont liés à ce qui est déjà connu. Pour les plaies chroniques et profondes, très graves, qui peuvent provoquer une exposition osseuse, caractérisée par un élargissement des voies respiratoires et une abondance de pus malodorant, nécessitant donc des médicaments connus pour la puissance (noms de médicaments, détergents, mèches, composés et quantités ne sont pas acceptés, et les lignes de lait sont des lignes marquées considérées comme la règle du fondateur). {cite:canon-ibn-sina-print-v2 p.227} {cite:canon-ibn-sina-print-v2 p.228}
+## Le pus n'est pas piégé et c'est le truc de certains guérisseurs
+En général, le pus ne doit pas être piégé mais empêché de se former et la plaie drainée ; de nombreux faux guérisseurs remplissent l'oreille pus d'un espace qui empêche le pus de s'échapper et empêche la personne malade de dormir de ce côté, afin que le pus ne s'infiltre pas, donc le pus doit s'appuyer contre la chair molle à la base de l'oreille, provoquant un gonflement. Après la cuisson, ils le couvrent et le traitent, en retirant le liquide de l'oreille (un truc transmis dans les livres). {cite:canon-ibn-sina-print-v2 p.228}

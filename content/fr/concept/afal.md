@@ -2,18 +2,14 @@
 id: concept/afal
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-02
-  source: content/en/concept/afal.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/afal.md}
 ---
 ## Résumé
-Dans le lexique, afal désigne une excroissance charnue du canal génital de la femme, qui apparaît après un accouchement et non chez les vierges {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11673}.
+Dans le dictionnaire, ovale est une croissance de chair dans le tractus reproducteur d'une femme qui apparaît après l'accouchement, et non chez une vierge {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11673}.
 
-## Distinction avec le ratq
-Certains juristes distinguent l’afal, qui survient après l’accouchement, du ratq, une occlusion présente dès la naissance. Tous deux sont considérés comme des défauts ouvrant la possibilité de mettre fin au mariage {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11673} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11674}.
+## Différences avec Ratec
+Certains juristes distinguent entre « al-'ifal », qui survient après la naissance, et « al-ritt », qui est la conclusion actuelle de la création ; ce sont deux défauts qui offrent la possibilité de mettre fin au mariage {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11673} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11674}.
 
-## La possibilité d’annuler le mariage
-Les malikites et les hanbalites estiment que l’afal donne à l’époux la possibilité de demander l’annulation du mariage ; pour Abu Hanifa et Abu Yusuf, aucun des conjoints n’a cette possibilité {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11673} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11674}. Les chaféites rangent le ratq et le qaran parmi les défauts propres aux femmes qui ouvrent cette possibilité {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11674}.
+## Options d'annulation
+La famille de Malik et Hanbal croyait que le mari avait la possibilité d'annuler le mariage ; cependant, Abu Hanifa et Abu Yusuf estimaient qu'ils n'avaient pas ce choix {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11673} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11674}. Les guérisseurs considéraient le Ratek et le Coran comme des défauts particuliers pour les femmes ayant le choix {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11674}.

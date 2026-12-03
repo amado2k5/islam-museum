@@ -2,24 +2,23 @@
 id: concept/akl-al-mal-bil-batil
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-05
-  source: content/en/concept/akl-al-mal-bil-batil.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/akl-al-mal-bil-batil.md}
 ---
 ## Résumé
-Al-Sha'rawi lit « ne consommez pas vos biens entre vous de façon illégitime » comme un ordre adressé à chacun de ne pas prendre le bien d’autrui sans droit, et il tient le commerce par consentement mutuel pour la voie licite. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2142}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2143}
+Al-Shaarawi lit : « Ne dépensez pas injustement la richesse des autres », comme un ordre pour que chaque individu ne prenne pas injustement l'argent des autres, et il a fait du commerce par accord mutuel une issue légitime. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2142}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2143}
 
-## Ce qui relève de l’illégitime
-Il cite l’usure, le vol, le détournement, la corruption, la tromperie et les jeux de hasard, et estime que prendre par la force ou par la gêne, sans consentement, n’est pas licite. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2144}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2145}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2146}
+## Ce qui est considéré comme invalide
+Al-Shaarawi mentionne l'usure, le vol, le détournement de fonds, la corruption, la fraude et la facilitation, et précise que la prise forcée ou modeste sans consentement n'est pas autorisée. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2144}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2145}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2146}
 
-## Manger chez les proches et les amis
-Il rapporte que les musulmans se montraient scrupuleux à l’idée de manger chez leurs frères, jusqu’à ce que le verset d’al-Nur lève cette restriction, et il distingue cela de la consommation illégitime des biens. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2144}
+## Manger chez des proches et des amis
+Al-Shaarawi racontait que les musulmans ont honte de manger devant leurs frères, si bien que le verset de lumière a été révélé pour éliminer la honte, en distinguant cela de la consommation illégale de richesses. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2144}
 
-## Protéger la société
-Il estime que protéger le bien de chacun protège le mouvement de la société tout entière, puisque celui qui est assuré du fruit de son travail travaille davantage. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2142}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2143}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2145}
+## Protection communautaire
+Al-Shaarawi croyait que protéger la richesse individuelle permettait à toute la société de fonctionner en ordre, car celui qui gagnait son travail acharné gagnait plus de travail, et l'ordre de ne pas consommer la richesse des autres était de protéger sa propre richesse. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2142}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2143}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2145}
 
-## Non vérifié ici
-Aucune lecture économique ou juridique n’est exposée dans ces pages (needs_source).
+## Ce qui n'est pas montré ici
+Aucune opinion économique ou jurisprudence vérifiée n'est présentée sur ces pages ; cela nécessite des références spécifiques (needs_source).
+
+## Dans l'Encyclopédie du contenu islamique
+Cette carte définit le détournement illégal de fonds d'une personne comme une confiscation sans motif valable, le considère comme un péché majeur, et mentionne des exemples tels que le vol, la corruption, la consommation de biens d'orphelins, l'usure, les jeux d'argent, la prise de contrôle, la fraude, le monopole et la manipulation de la balance. {cite:islamenc 114/22490}

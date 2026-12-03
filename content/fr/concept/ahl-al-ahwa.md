@@ -2,27 +2,26 @@
 id: concept/ahl-al-ahwa
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-03
-  source: content/en/concept/ahl-al-ahwa.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ahl-al-ahwa.md}
 ---
 ## Définition
-Hawa est l’inclination de l’âme à l’encontre de ce qu’exige la Loi. Les gens aux opinions déviantes sont des musulmans qui se sont écartés de la voie médiane, comme les Jabriyya, les Qadariyya, les Mu'attila et les Mushabbiha. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3596}
+Désir : l'inclination de l'âme vers quelque chose qui contredit ce qui est obligatoire par la charia. Et ceux qui désirent se trouvent parmi les musulmans qui se sont écartés du meilleur chemin, comme la coercition, la Qadariyyah, Mu'ta'alihi et la Mashbiha. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3596}
 
-## Ce qui les distingue des non-croyants
-Ils demeurent des musulmans qui croient en Dieu et en Son Prophète, à la différence des athées, des hérétiques et des matérialistes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3596}
+## La différence entre eux et les athées
+Ceux qui le désirent, parmi les musulmans, croient en Allah et en Son Prophète, tandis que les athées, hérétiques et hérétiques ne croient pas en cela. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3596}
 
-## Réfutation et mise à l’écart
-Ils doivent être réfutés par l’argumentation et leurs doutes mis en lumière, et les gens du commun doivent se tenir à l’écart d’eux. La règle veut qu’aucun musulman ne puisse éviter un autre au-delà de trois jours, sauf pour une raison licite, et les premiers savants comptaient l’innovation en matière de croyance parmi ces raisons à l’encontre de celui qui la professe ouvertement ou y appelle. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3597}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}
+## Leur débat et leur négligence
+Les personnes passionnées doivent être considérées comme des preuves et leurs doutes exprimés, et le grand public doit les éviter. Le principe fondamental est qu'il est interdit de quitter un musulman plus de trois fois, sauf pour des raisons légitimes. Les premières générations considéraient l'innovation dans la foi comme une raison d'abandonner quiconque déclarait ouvertement ou appelait à l'innovation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3597}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}
 
-## Repentir et peine
-- Le repentir est refusé aux sectes ésotériques par les hanafites et les chaféites, et accepté pour les autres par la majorité ; Ibn Shaqila estimait qu’il n’était pas accepté. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}
-- Lorsque l’innovation est de celles qui rendent une personne non-croyante, elle est traitée en apostate ; sinon, la peine est discrétionnaire, et les chefs peuvent être mis à mort au titre de la politique du pouvoir, selon les hanafites, certains chaféites, les hanbalites et les malikites. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}
+## Repentance et punition
+- Les Batiniyah rejettent leur repentir selon les hanafites et les shhafi'is, tandis que les non-Batiniyah acceptent leur conversion selon la majorité. Ibn Shaqla a dit : Ce n'est pas accepté. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}
+- Si l'innovation est considérée comme infidèle, ils sont traités comme des apostats ; sinon la rédemption, la punition est une punition discrétionnaire. Les prédicateurs sont punis par des peines atteignant la mort, selon les hanafites et un groupe composé de Shafi'is, Hanbali et Maliki. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}
 
-## Témoignage, transmission et direction de la prière
-- Le témoignage est rejeté par Malik, Ahmad, Sharik et Abu Thawr, et accepté par les hanafites et les chaféites, à l’exception des Khattabiyya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3599}
-- La transmission était refusée par Ibn Sirin, Malik, Ibn Uyayna et d’autres, et permise par Abu Hanifa, al-Shafi'i et d’autres lorsqu’ils étaient connus pour leur véracité ; certains distinguent celui qui appelle à sa doctrine des autres. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3599}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3600}
-- Direction de la prière : les hanbalites interdisent de suivre celui qui professe ouvertement sa position et y appelle ; les malikites exigent de recommencer la prière ; les hanafites et les chaféites l’autorisent avec réprobation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3600}
+## Leurs témoignages, leurs récits et leurs imperfections
+- Témoignage : Cette religion fut acceptée par Malik, Ahmad, Sharik et Abu Thawr, et acceptée par les hanafites et les shhafi'is, à l'exception de Khattabi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3598}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3599}
+- Récit : Ibn Sirin, Malik, Ibn Uyaynah et d'autres l'interdisent, et Abu Hanifa, Al-Shafi'i et d'autres l'acceptent s'ils sont connus pour être honnêtes, tandis que d'autres distinguent entre prédicateurs et autres. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3599}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3600}
+- Imamat : Les hanbales ont invalidé selon l'opinion publique de la personne qui l'a demandé, Maliki a exigé que ce soit répété, et les hanafites et les chafites l'ont autorisé même s'ils ne l'aimaient pas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3600}
+
+## Dans l'Encyclopédie du contenu islamique
+Cette carte définit la personne aspirante comme une secte et une secte qui apparaît parmi les musulmans et les dépeint de son point de vue comme des innovateurs. Cette carte indique qu'ils sont les propriétaires de l'innovation, de la division, de la différence et du doute. Cette carte considère leurs signes comme des preuves fondées sur des choses ambiguës, laissant de côté l'évidence, se séparant de la communauté et considérant les imbéciles comme des maîtres pour les imiter. Cette carte distingue les personnes passionnées, à savoir les personnes douteuses et corrompues, et les personnes immorales, qui suivent des désirs tels que l'infidélité et le vol. Il est mentionné que ce terme apparaît en jurisprudence dans le chapitre sur les détenus dans la prière et le témoignage tiré du Livre de la Justice. {cite:islamenc 109/10433}. Cette carte organise ce groupe en fonction de décisions prises d'un point de vue sunnite salafiste critique ; la carte est associée à la carte et n'a pas été adoptée par le musée, ni rapportée ici. {cite:islamenc 109/10433}

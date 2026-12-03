@@ -2,24 +2,21 @@
 id: concept/ahd-allah
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-03
-  source: content/en/concept/ahd-allah.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ahd-allah.md}
 ---
+
 ## Résumé
-Sha'rawi lit le verset qui menace ceux qui vendent l’alliance de Dieu et leurs serments à vil prix ([[passage/quran-3-77|Al Imran 77]]) comme visant quiconque vend un signe de Dieu pour en tirer profit. Il ne le limite pas à une occasion particulière {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1552}.
+Al-Shaarawi fait une brève pause pour un verset qui menace ceux qui achètent les alliances et serments d'Allah à un faible prix ([[passage/quran-3-77|Al Imran 77]]) Il voit qu'elle s'applique à quiconque vend les versets de Dieu à des fins lucratives, et ne se limite pas à un seul événement {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1552}.
 
-## La circonstance de la révélation
-Sha'rawi rapporte qu’en un temps de sécheresse et de famine, un groupe vint trouver [[person/kab-ibn-al-ashraf|Ka'b ibn al-Ashraf]] pour demander nourriture et vêtements. Il leur dit qu’il souhaitait les nourrir et les vêtir, mais que Dieu les avait privés d’un grand bien parce qu’ils avaient professé leur foi dans le Prophète. Au bout d’un certain temps, ils préférèrent la nourriture et les vêtements à la foi et prétendirent avoir mal lu leurs propres livres à son sujet. Sha'rawi y voit le fait d’acquérir un prix en échange des signes {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1553}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1554}. Il ne nomme aucun recueil pour ce récit, qui a donc besoin d’une source (needs_source).
+## Incident de déclin
+Al-Shaarawi mentionna qu'un groupe de personnes était entré, en période de sécheresse et de famine, [[person/kab-ibn-al-ashraf|Ka'b ibn al-Ashraf]] Ils demandaient de la nourriture et des vêtements, alors Dieu dit que c'était leur responsabilité de nourrir et de s'habiller, mais Dieu leur retira une grande partie de leur bonté parce qu'ils professaient la foi au Prophète. Au bout d'un certain temps, ils préférèrent la nourriture et les vêtements à la foi, disant qu'ils avaient mal lu cela dans leurs livres. Al-Shaarawi pensait que c'était acheter avec des versets {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1553}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1554}. Aucune source spécifique pour ce récit n'est mentionnée ici, car elle nécessite des références (needs_source).
 
-## La leçon réside dans la généralité de la formulation
-Sha'rawi dit que la leçon réside dans le sujet général et non dans la cause particulière. Quiconque fait d’un signe de Dieu un article à vendre pour en tirer un prix tombe sous le coup du texte, que ce soit en modifiant une règle pour paraître moderne ou en suivant ses désirs {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1553}.
+## Leçons générales
+Al-Shaarawi a dit que la leçon réside dans la généralité du sujet, pas dans la raison. Quiconque fait vendre les versets de Dieu pour un prix s'intégrera dans le texte, soit en modifiant les règles pour qu'elles paraissent modernes, soit en exauçant un désir {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1553}.
 
-## Alliance et disposition
-Sha'rawi propose deux lectures de l’alliance : l’alliance de la nature primordiale, ou l’alliance que Dieu prit des Gens du Livre pour qu’ils croient au Prophète s’ils vivaient jusqu’à son époque. Il explique ensuite khuluq comme une disposition établie dans l’âme, dont les actes procèdent aisément, tels que la véracité ou la générosité. Être sans khalaq dans l’au-delà signifie que cette disposition n’apporte aucune part à celui qui la possède {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1554}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1555}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1556}.
+## Alliances et Création
+Al-Shaarawi évoque deux possibilités pour cette alliance : l'alliance de la nature naturelle, ou l'alliance faite par Allah aux habitants du Livre pour qu'elles croient au Prophète s'ils parviennent à le suivre. Il explique ensuite la création comme une capacité solidement établie en une personne, de sorte que des actions en découlent facilement, telles que l'honnêteté et la générosité, et l'absence de création signifie que cette capacité n'a pas sa place chez son propriétaire {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1554}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1555}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1556}.
 
-## Note sur cette entrée
-Il s’agit de la seule lecture de Sha'rawi, tirée d’une copie numérisée dont l’édition n’est pas encore vérifiée, et présentée sous son nom. La circonstance de la révélation nécessite une source nommément identifiée dans les recueils de hadith ou les ouvrages sur les circonstances de la révélation (needs_source). Voir aussi [[concept/amanah|Le dépôt de confiance]] et [[concept/talbis-al-haqq|Mêler le vrai au faux]].
+## Note d'entrée
+Ce n'est que la récitation d'Al-Shaarawi, tirée d'une photocopie dont l'édition n'a pas été vérifiée, et présentée en lui attribuant la réception. L'événement de l'Apocalypse nécessite des références tirées des livres de hadiths ou des raisons de l'Apocalypse (needs_source). Voir aussi [[concept/amanah|Secrétariat]]، و [[concept/talbis-al-haqq|Confusion entre le bien et le mal]].

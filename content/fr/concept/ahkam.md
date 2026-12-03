@@ -2,17 +2,13 @@
 id: concept/ahkam
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-03
-  source: content/en/concept/ahkam.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ahkam.md}
 ---
 ## Résumé
-Ahkam est le pluriel de hukm, jugement ou décision. En droit religieux, il désigne l’ensemble des règles qui qualifient chaque acte humain et, dans un sens plus large, les règles de tout sujet.
+Le jugement est la forme plurielle de « jugement », qui signifie jugement et décision. En charia, elles sont un ensemble de décisions qui décrivent chaque action humaine et, au sens large, elles constituent les règles de chaque sujet. {cite:encyclopaedia-of-islam-2 vol. 1 p. 279}
 
-## Présentation dans l’Encyclopédie de l’Islam
-Dans le Coran, hukm n’apparaît qu’au singulier et s’emploie à propos de Dieu, des prophètes et d’autres hommes. S’agissant de Dieu, il désigne des commandements particuliers et l’ensemble de Son ordonnance. Le jugement dernier appartient à Dieu seul, mais Il donna à Ses prophètes l’autorité de décider, et l’autorité de Muhammad est opposée au règne du paganisme. Ainsi, hukm en vint à signifier à la fois l’autorité du gouvernement islamique et le jugement d’un cadi dans une affaire. {cite:encyclopaedia-of-islam-2 vol. 1 p. 279}
+## Récit de l'Encyclopédie de l'Islam
+Le mot « gouverner » n'apparaît qu'au seul terme dans le Coran et est utilisé pour Dieu, les prophètes et d'autres nations. Le mot vient de Dieu et fait référence aux commandements individuels et à toute Son administration ; le jugement final appartient uniquement à Allah, mais Il a donné l'autorité du jugement à ses prophètes, et l'autorité de Muhammad selon les règles de l'ère préislamique. Ainsi, « jugement » en vient à désigner l'autorité du gouvernement islamique et le jugement des juges dans une affaire. {cite:encyclopaedia-of-islam-2 vol. 1 p. 279}
 
-Du sens judiciaire dérivent le jugement logique, le statut attribué à une chose ou à une personne, ainsi qu’une règle en droit religieux, en grammaire et dans d’autres sciences ; dans tous ces sens, le pluriel est courant. Les « cinq qualifications » (al-ahkam al-khamsa : obligatoire, recommandé, indifférent, répréhensible, interdit) classent chaque acte humain en droit religieux (voir charia). Dans un sens plus large, ahkam désigne les règles relatives à un sujet donné, comme dans les titres al-Ahkam al-awqaf (sur le waqf), al-Ahkam al-sultaniyya (sur le gouvernement), Ahkam al-akhira (sur l’autre monde) et Ahkam al-nujum (astrologie). En droit religieux, ahkam est synonyme de furu', le droit positif par opposition à la théorie juridique (voir fiqh), et s’emploie plus précisément pour l’application des règles juridiques à des cas concrets. {cite:encyclopaedia-of-islam-2 vol. 1 p. 279}
+De la signification judiciaire naissent les décisions logiques, les attributs attribués à quelque chose ou à une personne, ainsi que des principes en charia, en grammaire et dans d'autres sciences, et dans tous ces sens, le pluralisme est généralement utilisé. Les « cinq décisions » (obligatoires, recommandées, permises, détestées et interdites) classent chaque action humaine en charia (voir charia). Au sens large, « statuer » désigne des règles concernant un sujet particulier, comme dans des titres tels que « décision waqf », « décision d'autorité », « décision d'autorité » et « décision étoilée ». En charia, « décision » se rapporte à des branches, à savoir la jurisprudence positive plutôt que les principes jurisprudentiels, et est plus souvent utilisé pour appliquer des règles à certains faits. {cite:encyclopaedia-of-islam-2 vol. 1 p. 279}

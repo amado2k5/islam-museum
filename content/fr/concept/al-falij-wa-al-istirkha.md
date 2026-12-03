@@ -2,18 +2,15 @@
 id: concept/al-falij-wa-al-istirkha
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-08
-  source: content/en/concept/al-falij-wa-al-istirkha.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-falij-wa-al-istirkha.md}
 ---
-## Le terme au sens large et au sens précis
-Falij s’emploie au sens large ou au sens précis établi par l’auteur. Au sens large, il peut désigner le relâchement ; au sens précis, il s’agit d’un relâchement qui touche un côté du corps dans sa longueur {cite:canon-ibn-sina-print-v2 p.136}.
 
-## Les deux formes au sens précis
-Dans une forme, l’atteinte d’un côté commence au cou et épargne le visage ainsi que la tête ; dans l’autre, elle s’étend à tout un côté, de la tête aux pieds. Le mot falij évoque ce sens en arabe : falj peut y désigner une moitié ou une division en deux {cite:canon-ibn-sina-print-v2 p.136}.
+## Le mot est absolu et spécifique
+Le mot « fleej » peut être prononcé à la fois dans un sens absolu et spécifique : le mot « fleej » en usage absolu peut signifier relaxation, tandis que son sens spécifique est une relaxation générale d'un côté du corps longitudinalement {cite:canon-ibn-sina-print-v2 p.136}
 
-## La limite avec l’apoplexie et les atteintes les plus localisées
-Si le falij atteint les organes de la tête, une atteinte de tous ces organes serait une apoplexie ; certaines formes, à l’inverse, se limitent à un seul doigt {cite:canon-ibn-sina-print-v2 p.136}.
+## Une sorte de deux types
+Le type qui commence du côté du cou, où le visage et la tête restent intacts, et celui qui s'étend sur tout le côté de la tête aux pieds ; L'arabe appelle cela « al-falij », car « al-falaj » dans leur langue peut signifier la moitié, c'est-à-dire la moitié {cite:canon-ibn-sina-print-v2 p.136}
+
+## Limitations liées au cours et à sa petite taille
+Si le phleg prend le contrôle de l'organe de la tête, s'il est commun à cet organe, ce sera un AVC ; certains sont limités à un seul doigt {cite:canon-ibn-sina-print-v2 p.136}

@@ -2,14 +2,8 @@
 id: concept/al-qiyamah-kubra
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-status:
-  review: draft
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-02
-  source: content/en/concept/al-qiyamah-kubra.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-qiyamah-kubra.md}
 ---
-## Vue d’ensemble
-La Grande Résurrection est mentionnée dans le Coran et la sunna comme le Jour de la Résurrection, où les gens sont relevés de leurs tombes et conduits au lieu du Rassemblement. C’est un signe de l’Heure et un jour de terreur indescriptible. Des événements qui dépassent l’imagination s’y produisent : on souffle dans la Trompe, les gens sortent de leurs tombes, sont réunis au lieu du Rassemblement et comparaissent pour rendre leurs comptes.
+## Résumé
+La Plus Grande Résurrection est mentionnée dans le Coran et la Sunna : Le Jour de la Résurrection, lorsque les gens ressusciteront de leurs tombes jusqu'au Jour de la Résurrection. Il est mentionné que c'est l'un des signes de l'Heure, et qu'elle contient une peur indescriptible, et qu'Allah ressuscitera ceux qui sont dans les tombes comme Il ressuscitera ceux sur terre. Il est mentionné que la Plus Grande Résurrection est l'un des grands signes de l'Heure, et qu'elle contient des événements inimaginables : le son de la trompette, l'émergence des gens de la tombe, leur rassemblement en vue du Jour de la Résurrection, et leur soumission à la responsabilité. {cite:tanzil-quran} {cite:sahih-al-bukhari} {cite:sahih-muslim}

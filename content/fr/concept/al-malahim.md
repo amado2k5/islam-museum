@@ -2,12 +2,8 @@
 id: concept/al-malahim
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-12
-  source: content/en/concept/al-malahim.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-malahim.md}
 ---
 ## Résumé
-Les grandes batailles (malahim) sont mentionnées dans le Coran et la Sunna comme les grands événements des derniers temps, parmi les épreuves et les guerres — un signe de l’Heure, comprenant des événements dépassant l’imagination, que Dieu décrète. Ils comprennent des événements dépassant l’imagination : le souffle dans la Trompe, la sortie des gens de leurs tombes, leur rassemblement au lieu du Rassemblement et leur présentation à la reddition des comptes.
+Les épopées mentionnées dans le Coran et la Sunna sont des événements majeurs qui surviennent à la fin des temps de tribulation et de guerre. Il est mentionné que les épopées comptent parmi les signes de l'Heure, contenant des événements inimaginables que Dieu décrétera. Il est mentionné que les épopées comptent parmi les grands signes de l'Heure et contiennent des événements inimaginables : le son de la trompette, l'apparition des humains de la tombe, leur rassemblement à la résurrection et leur transmission au jugement. {cite:tanzil-quran} {cite:sahih-al-bukhari} {cite:sahih-muslim}

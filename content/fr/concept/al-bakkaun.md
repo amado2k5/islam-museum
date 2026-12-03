@@ -2,16 +2,12 @@
 id: concept/al-bakkaun
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-06
-  source: content/en/concept/al-bakkaun.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-bakkaun.md}
 ---
 ## Résumé
-Sept hommes, parmi les Ansar et d’autres, vinrent demander au Prophète des montures pour se rendre à Tabuk. Il ne trouva rien pour les transporter et ils s’en retournèrent, les yeux débordant de larmes de chagrin. {cite:ibn-hisham-saqqa 4/161}
+Sept hommes des Ansar et d'autres vinrent voir le Prophète à la recherche de chevaux pour Tabuk ; il ne trouva rien pour les emporter, alors ils se retirèrent, les yeux emplis de larmes de chagrin. {cite:ibn-hisham-saqqa 4/161}
 
-## Dans la Sira d’Ibn Ishaq
-- Ibn Ishaq les appelle « al-Bakka'un » (les Pleureurs) et en compte sept : Salim ibn Umayr, Ulba ibn Zayd, Abu Layla Abd al-Rahman ibn Ka'b, Amr ibn Humam ibn al-Jumuh, Abdullah ibn al-Mughaffal al-Muzani, Harami ibn Abdullah et Irbad ibn Sariya. {cite:ibn-hisham-saqqa 4/161}
-- Les éditeurs, tout comme Ibn Ishaq lui-même, signalent une divergence sur les noms concernant Abdullah ibn al-Mughaffal (ou Abdullah ibn Amr al-Muzani). {cite:ibn-hisham-saqqa 4/161}
+## Dans le livre d'Ibn Ishaq « Biographie »
+- Ibn Ishaq menyebut mereka « Bakayun » dan mencantumkan tujuh : Sulaym ibn Amir, Alba ibn Zayd, Abu Layla Abd al-Rahman ibn Ka'b, Amr ibn Hammam ibn al-Jumuh, Abdullah ibn al-Mufaddal al-Muzzani, al-Harami ibn Abdullah, dan Abd ibn al-Sariyah. {cite:ibn-hisham-saqqa 4/161}
+- Il existe un désaccord d'opinion concernant les noms consignés par les éditeurs, et par Ibn Ishaq lui-même, concernant Abdullah ibn al-Mufaddal (ou Abdullah ibn Amr al-Muzzani). {cite:ibn-hisham-saqqa 4/161}

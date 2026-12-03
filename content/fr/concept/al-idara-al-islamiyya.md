@@ -2,20 +2,16 @@
 id: concept/al-idara-al-islamiyya
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-10
-  source: content/en/concept/al-idara-al-islamiyya.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-idara-al-islamiyya.md}
 ---
 ## Résumé
-Tareq al-Suwaidan présente son projet de « management islamique » : réécrire la science du management à partir de la philosophie du tawhid et du principe de suivre le Prophète, plutôt que de copier des catégories occidentales et d'y coller des versets et des hadiths ; il dit avoir commencé à l'écrire et ne pas l'avoir publié parce qu'il n'a pas encore mûri à ses yeux {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:10:00} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:12:30}.
+Tariq Al-Suwaidan présenta son projet dans « Administration islamique » : réécrire la science administrative fondée sur une philosophie monothéiste et le principe du suivi, non pas en copiant les divisions occidentales et en y attachant des versets et des hadiths ; il a déclaré qu'il avait commencé à écrire à ce sujet mais ne l'avait pas publié car ce n'était pas encore mature pour lui {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:10:00} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:12:30}.
 
-## Sa critique des livres existants (son point de vue)
-Al-Suwaidan estime — c'est son point de vue personnel — que les livres de « management islamique » présents sur le marché sont du management occidental teinté de versets et de hadiths et non bâti sur une philosophie islamique : le management occidental a une philosophie individualiste et matérialiste, et quiconque veut écrire un management islamique doit maîtriser deux domaines — le management en profondeur, sa racine et sa philosophie, et le versant islamique du credo, de la charia, de ses finalités, de la sira et de l'histoire {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:10:30} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:11:00}.
-Il dit que son point de départ est que toute science dite islamique doit procéder du fondement de l'islam, le tawhid ; il se demande donc : quel effet le credo du tawhid a-t-il sur ma gestion en tant que dirigeant musulman ? {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:12:30} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:13:00}.
+## Sa critique des livres existants (son opinion)
+Al-Suwaidan, et c'est son opinion personnelle, estime que les livres sur « l'administration islamique » disponibles sur le marché sont des administrations occidentales teintées de versets et de hadiths, sans être fondés sur la philosophie islamique. Pour lui, l'administration occidentale possède une philosophie individuelle et matérialiste. Quiconque souhaite écrire sur l'administration islamique doit maîtriser deux sciences : la science administrative en profondeur, ses origines et sa philosophie, ainsi que les aspects islamiques de la croyance, du droit, du but, de la biographie et de l'histoire {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:10:30} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:11:00}.
+Il a dit que le point de départ est que toute science appelée islam doit partir du fondement fondamental de l'islam, à savoir le monothéisme. Il a demandé : Quel impact la doctrine du monothéisme a-t-elle sur ma gestion en tant que gestionnaire musulman ? {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:12:30} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:13:00}.
 
-## Son outil : classer les rôles du Prophète
-Dans son projet, il s'appuie sur le livre Af'al al-Rasul wa-Dilalatuha ala al-Ahkam al-Shar'iyya (Les actes du Prophète et leur portée pour les règles juridiques) du Dr Muhammad al-Ashqar — une thèse de doctorat qu'il juge la meilleure jamais écrite sur sa question —, qui classe treize rôles dans lesquels le Prophète agissait, tantôt comme chef d'armée, chef d'État, conseiller ou juge, les Compagnons distinguant entre eux et posant la question lorsqu'ils ne le pouvaient pas {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:13:30} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:14:00}.
-Il relie cela aux usul al-fiqh et aux finalités de la charia pour réécrire le management islamique {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:16:30}.
+## Outils : classification des actions du Prophète
+Son projet reposait sur le livre « Les Actions du Prophète et ses indications de décisions juridiques » du Dr Muhammad Al-Ashqar, qu'Al-Suwaidan considérait comme le meilleur ouvrage écrit sur son sujet ; au sein de celui-ci, le rôle du Prophète était classé en treize rôles, parfois celui de commandant militaire, chef d'État, maréchal de camp ou juge. Les Compagnons avaient l'habitude de distinguer et de demander s'ils ne distinguaient pas {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:13:30} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:14:00}.
+Il a relié cela aux principes de la jurisprudence et à l'objectif de la charia de réécrire l'administration islamique {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:16:30}.

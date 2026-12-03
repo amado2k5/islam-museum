@@ -2,15 +2,11 @@
 id: concept/action-by-element
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-01
-  source: content/en/concept/action-by-element.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/action-by-element.md}
 ---
 ## Résumé
-Pour Ibn Sina, ce qui agit par son élément est ce dont l'élément, transformé à partir de sa substance par une faculté du corps, remplace d'abord ce qui s'est dissous, attise ensuite la chaleur innée en augmentant le sang et, parfois, agit aussi, en troisième lieu, par la qualité qui subsiste en lui {cite:canon-ibn-sina-print-v1 p.132}.
+Pour Ibn Sina, ce qui fonctionne avec son élément est son élément, qui a changé de son essence fortement dans le corps, remplaçant d'abord ce qui s'est dissous, enflammant ensuite la chaleur innée en dehors du sang, et parfois aussi, enfin agissant sur les attributs restants en son sein {cite:canon-ibn-sina-print-v1 p.132}.
 
-## Ce qui subsiste de la qualité
-Quelque chose de ses qualités premières demeure dans l'élément devenu semblable au corps. Le sang formé à partir de laitue conserve une froideur supérieure à celle du tempérament humain, bien qu'il soit devenu du sang apte à faire partie d'un membre ; le sang formé à partir d'ail présente le caractère inverse {cite:canon-ibn-sina-print-v1 p.132}.
+## Qualité restante
+Certaines de ses principales qualités subsistent dans les éléments qui sont devenus semblables au corps. Le sang fabriqué à partir de laitue maintient une meilleure humeur humaine, même s'il est devenu du sang et convient à faire partie d'un membre, tandis que le sang à base d'ail est l'inverse {cite:canon-ibn-sina-print-v1 p.132}.
