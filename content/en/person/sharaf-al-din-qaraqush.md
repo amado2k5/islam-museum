@@ -2,13 +2,12 @@
 id: person/sharaf-al-din-qaraqush
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sharaf-al-din-qaraqush.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Qaraqosh, Mamluk Taqi al-Din Umar dan keponakannya [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]]. Ibn al-Athir menyebutkan bahwa ia berbaris bersama sekelompok orang Turki dari Mesir ke pegunungan Fousa {cite:kamil-ibn-al-athir p.47}.
+Qaraqush, mamluk of Taqi al-Din Umar and nephew of [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]]. Ibn al-Athir reports that he marched with a band of Turks from Egypt to the Nafusa mountains {cite:kamil-ibn-al-athir p.47}.
 
-## Tripoli dan Afrika
-Setuju [[person/masud-ibn-zammam|Masoud bin Zamim Al-Balat]], yang memberontak melawan Abd al-Mu'min dan menduduki Tripoli Barat pada tahun 568 H ([[event/qaraqush-takes-tripoli-568|Penaklukan Tripoli]]). [eos]He settled in his family in their palace and ruled most of Ifriqiya except Mahdia, Sfax, Gafsa, Tunis, and their surroundings {cite:kamil-ibn-al-athir p.47}.
+## Tripoli and Ifriqiya
+He agreed with [[person/masud-ibn-zammam|Mas'ud ibn Zammam al-Balat]], who had revolted against Abd al-Mu'min, and the two of them conquered Tripoli of the West in the year 568 AH ([[event/qaraqush-takes-tripoli-568|the conquest of Tripoli]]). He settled his family in its palace, and he ruled much of the land of Ifriqiya except al-Mahdiyya, Sfax, Gafsa, Tunis and their surroundings {cite:kamil-ibn-al-athir p.47}.
 
-Ia memerintah wilayah tersebut dengan bantuan bangsa Arab dan mengumpulkan kekayaan besar di Jabes. Ia bercita-cita merebut seluruh Ifriqiya karena penguasanya, Abu Yaqub Yusuf ibn Abd al-Mu'min, jauh dari itu {cite:kamil-ibn-al-athir p.47}.
+He ruled those lands with the help of the Arabs, and collected great wealth at Gabes. He aspired to seize all of Ifriqiya, because its ruler, Abu Ya'qub Yusuf ibn Abd al-Mu'min, was far away from it {cite:kamil-ibn-al-athir p.47}.

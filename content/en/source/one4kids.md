@@ -2,12 +2,10 @@
 id: source/one4kids
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/one4kids.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-«One4Kids». Sumber primer — halaman web — dalam bahasa Inggris. Situs resmi studio One For Kids Australia untuk konten anak-anak Muslim, pemilik karakter Zaki; sumber utama untuk karyanya.
+## Overview
+One4Kids, the official website of the Australian studio One4Kids for content for Muslim children, creators of the character Zaki. Primary source of its work. Primary source, webpage, in English.
 
 ## Reliance on it
-Sumber ini dikutip dalam 2 catatan museum. Tautan: https://one4kids.tv (Akses terbuka).
+This source is cited in 2 museum records. Link: https://one4kids.tv (open access).

@@ -2,29 +2,28 @@
 id: concept/buwsir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/buwsir.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Bousir. Catatan kaki editor menunjukkan bahwa itu adalah Barbashka Maroko, atau telinga beruang {cite:canon-ibn-sina-print-v1 p.401}.
+Buwsir. The editor's footnote gives it as the Maghribi barbashka, or bear's ears {cite:canon-ibn-sina-print-v1 p.401}.
 
 ## Temperament and actions
-Meleleh, terutama tipe pink keemasan, dan membersihkan sedang {cite:canon-ibn-sina-print-v1 p.401}.
+Dissolving, especially the golden-flowered kind, and it cleanses moderately {cite:canon-ibn-sina-print-v1 p.401}.
 
 ## Uses by organ
-Dekorasi: Tipe liar dengan bunga emas yang membuat rambutnya memerah {cite:canon-ibn-sina-print-v1 p.401}.
+Adornment: the wild kind with its golden flower reddens hair {cite:canon-ibn-sina-print-v1 p.401}.
 
-Pembengkakan dan jerawat: merebus daunnya membantu mengurangi pembengkakan {cite:canon-ibn-sina-print-v1 p.401}.
+Swellings and pustules: a decoction of its leaf helps swellings {cite:canon-ibn-sina-print-v1 p.401}.
 
-Luka dan tukak lambung: Oleskan madu pada luka dan luka {cite:canon-ibn-sina-print-v1 p.401}.
+Wounds and ulcers: applied with honey to sores and wounds {cite:canon-ibn-sina-print-v1 p.401}.
 
-Sendi: Merebus membantu memar otot {cite:canon-ibn-sina-print-v1 p.401}.
+Joints: a decoction helps bruising of the muscles {cite:canon-ibn-sina-print-v1 p.401}.
 
-Kepala: Berkumur dengan merebus membantu mengatasi sakit gigi {cite:canon-ibn-sina-print-v1 p.401}.
+Head: a gargle with the decoction helps toothache {cite:canon-ibn-sina-print-v1 p.401}.
 
-Mata: Merebus membantu membersihkan mata panas {cite:canon-ibn-sina-print-v1 p.401}.
+Eyes: its decoction helps hot ophthalmia {cite:canon-ibn-sina-print-v1 p.401}.
 
-Organ pernapasan: merebus larutan membantu batuk kronis {cite:canon-ibn-sina-print-v1 p.401}.
+Breath organs: its decoction helps chronic cough {cite:canon-ibn-sina-print-v1 p.401}.
 
-Organ buang: daun tipe putih dan hitam membantu diare {cite:canon-ibn-sina-print-v1 p.401}.
+Excretory organs: the white-leaved and black-leaved kinds help diarrhoea {cite:canon-ibn-sina-print-v1 p.401}.
