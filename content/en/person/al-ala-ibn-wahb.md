@@ -2,15 +2,16 @@
 id: person/al-ala-ibn-wahb
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-ala-ibn-wahb.md}
 ---
 ## Overview
-Al-Ala ibn Wahb ibn Abd ibn Wahban, of the Banu Amir ibn Lu'ayy. {cite:futuh-buldan-maarif-1407}
+Al-Alaa ibn Wahb ibn Abd ibn Wahban, from Banu Amir ibn Lu'i. {cite:futuh-buldan-maarif-1407}
 
-## The governorship of Mah and Hamadhan
-Al-Baladhuri relates that Sa'd ibn Abi Waqqas appointed him over Mah and Hamadhan for Uthman. The people of Hamadhan betrayed and broke their pact, and he fought them until they came down under his judgement. {cite:futuh-buldan-maarif-1407}
+## The rule of what and they are
+Al-Baldhuri narrates that Sa'd ibn Abi Waqqas set his sights on his Mah and Hamadan belong to Uthman. He betrayed the people of Hamadan and broke their pledge, so he fought them until they came under his rule. {cite:futuh-buldan-maarif-1407}
 
-## The peace
-He made peace with them on the land tax, the poll tax on heads, and a hundred thousand dirhams for the Muslims. He stipulated that they should not be harmed in property, honour or children. {cite:futuh-buldan-maarif-1407}
+## Peace
+He made peace with them regarding land tax, the tax on heads of bullets, and one hundred thousand dirhams for the Muslims. It stipulated that they should not be harmed in property, honor, or children. {cite:futuh-buldan-maarif-1407}
 
-The data do not establish the date of these events, which needs an additional source.
+The data does not specify the date of these events, which requires an additional source.

@@ -2,49 +2,50 @@
 id: person/aisha-taymur
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/aisha-taymur.md}
 ---
-## Overview
-Aisha Taymur (1840–1902), in full Aisha E'ismat Taymur, Arabic 'A'isha al-Taymuriyya, was an Egyptian poet and writer who composed in Arabic, Turkish and Persian, and is regarded as one of the pioneers of modern Arabic women's writing. {cite:wikipedia-aisha-taymur-en} {cite:wikipedia-aisha-taymur-ar}
+## Summary
+Aisha Al-Taymouriya (1840–1902), whose full name was Aisha Ismat bint Ismail Pasha Taymur, was an Egyptian poet and writer composed in Arabic, Turkish, and Persian, and is considered one of the pioneers of modern Arabic women's writing. {cite:wikipedia-aisha-taymur-en} {cite:wikipedia-aisha-taymur-ar}
 
-Writing from inside an elite household of state and letters, she argued for women's rights on the ground of rights she held Islam had granted them, mourned her daughter in elegies ranked among the finest of the modern age, and took up her pen against Qasim Amin's call for unveiling. {cite:wikipedia-aisha-taymur-en} {cite:wikipedia-aisha-taymur-ar}
+She wrote poetry and prose from the perspective of an educated woman within a household of the state and literature, defending women's rights based on what she saw as the rights granted to them by Islam. She left her daughter with a legacy considered among the best written in her chapter in the modern era, then opposed Qasim Amin's invitation to open public relations with her pen. {cite:wikipedia-aisha-taymur-en} {cite:wikipedia-aisha-taymur-ar}
 
-## Early life and education
-Taymur was born in a palace in Darb Saada, in Cairo's Darb al-Ahmar — then a quarter of the aristocracy — into an Egyptian family of Turco-Kurdish origin from Iraqi Kurdistan; her father, Isma'il Pasha Taymur, headed the Khedivial diwan's foreign bureau and then the diwan itself, and her mother Mahtab Hanum was a Circassian freed slave. {cite:wikipedia-aisha-taymur-ar} {cite:wikipedia-aisha-taymur-en}
+## Early Life and Education
+Aisha was born in one of the palaces of 'Darb Saada' in the Al-Darb al-Ahmar district of Cairo, the seat of the aristocratic class at that time, to an Egyptian family of Turkish-Kurdish origin originally from Iraqi Kurdistan; her father, Ismail Pasha Timur, was the head of the Persian Empire of the Khedive Court during the reign of Khedive Ismail and then head of the General Court, and her mother, Mahtab Hanem, of Circassian origin, was a freed slave. {cite:wikipedia-aisha-taymur-ar} {cite:wikipedia-aisha-taymur-en}
 
-Her mother tried to teach her embroidery, as girls were taught, but her father understood her bent for reading and brought her two tutors, one for Persian and one for the Arabic sciences; Taymur's own account, quoted in the Arabic article, tells how she fled the embroidery tools "as prey flees the net", loved "the scratching of the pen on paper", and heard her father tell her mother: "Leave this child to paper and pen" — adding that if his daughter Ismat became a writer and poet it would bring him mercy after his death. {cite:wikipedia-aisha-taymur-ar} {cite:wikipedia-aisha-taymur-en}
+Her mother wanted her to teach her weaving and embroidery as girls do, while her father understood her inclination toward reading and brought her two teachers, one for Persian and the other for Arabic sciences. Aisha herself recounts—as the Arabic article reports—that she used to flee from embroidery tools to avoid fishing nets and yearn for the 'creak of the pen in the paper,' and that her father told her mother: 'Call this girl the pen and the pen.' He divided his two daughters between them, saying that if he had a son from Ismat (i.e., Aisha), a writer and poet, it would bring him mercy after his death. {cite:wikipedia-aisha-taymur-ar} {cite:wikipedia-aisha-taymur-en}
 
-Her father educated her in the Quran, Islamic jurisprudence, Arabic, Turkish and Persian, and taught her composition; she voiced her anger at segregation in poems at thirteen, and her education was necessarily confined to the home, as for women of her time in Egypt. {cite:wikipedia-aisha-taymur-en}
+Her father taught her the Quran, Islamic jurisprudence, Arabic, Turkish, and Persian, and taught her poetry. She began her literary journey with poetry in her three languages; she expressed her anger at the exclusion of women from education in poems she composed at the age of thirteen. All her education was at home, as was the case for the girls of her era. {cite:wikipedia-aisha-taymur-en}
 
-## Marriage and bereavement
-At fourteen, in 1854, Taymur married — the Arabic article names him Muhammad Bey Tawfiq al-Islambuli, the English article Mahmud Bey al-Islambuli; the discrepancy is recorded — and moved with him to Istanbul, where she studied with two women teachers learned in grammar, morphology and prosody until she excelled, mastering poetic composition in Arabic alongside her Turkish and Persian. {cite:wikipedia-aisha-taymur-ar} {cite:wikipedia-aisha-taymur-en}
+## Marriage and loss
+Aisha married at the age of fourteen, in 1854, to Muhammad Bey Tawfiq al-Islambouli—whom the English article calls Mahmoud Bey al-Islambouli, but the dispute is documented—and moved with him to Istanbul. In her comfortable life, she summoned two women knowledgeable in morphology, grammar, and prosody, from whom she studied until she excelled and mastered poetry in Arabic alongside Turkish and Persian. {cite:wikipedia-aisha-taymur-ar} {cite:wikipedia-aisha-taymur-en}
 
-She assumed the education of her brother Ahmed Pasha Taymur, whose father had died when he was two; she raised and taught him until he became a leading researcher and novelist of the Arab literary revival, and she was aunt to the playwright Muhammad Taymur and the novelist Mahmud Taymur. {cite:wikipedia-aisha-taymur-ar} {cite:wikipedia-aisha-taymur-en}
+She took on the education of her brother Ahmed Taymour, whose father died when he was two years old, and entrusted him with education until he later became one of the pioneers of the literary renaissance; she was also the aunt of the playwright Mohamed Taymour and the short story writer Mahmoud Taymour. {cite:wikipedia-aisha-taymur-ar} {cite:wikipedia-aisha-taymur-en}
 
-In 1873 her daughter Tawhida died at twelve of an unknown illness; Taymur mourned her for seven years, weeping until her sight weakened and she fell out of poetry and literature, and she burned all her poems except a few; her elegies for Tawhida are considered the best in that genre in modern times. {cite:wikipedia-aisha-taymur-ar} {cite:wikipedia-aisha-taymur-en}
+In 1873, her daughter Tawhida died at the age of twelve from an unknown illness. She mourned for seven years, wept until her eyesight weakened, suffered conjunctivitis, and ceased writing poetry and literature. All her poems were burned except for a few; her elegies for her daughter are considered the best written on this subject in modern times. {cite:wikipedia-aisha-taymur-ar} {cite:wikipedia-aisha-taymur-en}
 
-Her father died in 1882 and her husband in 1885, which prompted her return to Egypt, where she resumed her writing and studied poetic composition with female tutors. {cite:wikipedia-aisha-taymur-en}
+Her father died in 1882, then her husband in 1885, so she returned to Egypt and resumed writing, studying poetry under her teachers. {cite:wikipedia-aisha-taymur-en}
 
 ## Works
-Taymur wrote poetry in Arabic, Turkish and Persian: her Arabic diwan Hilyat al-tiraz [Decorative Embroidery] was published in Cairo in 1884, and she also left a Persian diwan printed in Egypt, Istanbul and Iran. {cite:wikipedia-aisha-taymur-ar} {cite:wikipedia-aisha-taymur-en}
+Aisha composed poetry in Arabic, Turkish, and Persian; her Arabic collection "Hilyat al-Taraz" was printed in Cairo in 1884, and she also has a collection in Persian printed in Egypt, Istanbul, and Iran. {cite:wikipedia-aisha-taymur-ar} {cite:wikipedia-aisha-taymur-en}
 
-Her prose includes Nata'ij al-ahwal fi-l-aqwal wa-al-af'al [The Consequences of Circumstances in Words and Deeds] (1887), printed in Egypt and Tunis, the novel al-Liqa ba'd al-shatat [The Meeting after Dispersion], and another novel left unfinished in her hand. {cite:wikipedia-aisha-taymur-ar} {cite:wikipedia-aisha-taymur-en}
+Among her prose works are "The Results of Conditions in Words and Actions" (1887), printed in Egypt and Tunisia, the novel "Meeting After the Diaspora," and other unfinished works that remain in her handwriting. {cite:wikipedia-aisha-taymur-ar} {cite:wikipedia-aisha-taymur-en}
 
-In her sixteen-page booklet Mir'at al-ta'ammul fi al-umur [The Mirror of Contemplation] (1892), she reinterpreted the Quran to suggest it was markedly less patriarchal in its requirements of Muslims than was traditionally thought. {cite:wikipedia-aisha-taymur-en}
+In her booklet 'Mirror of Reflection on Matters' (1892), sixteen pages, she re-read the Qur'an to suggest that it is less paternalistic in its demands than Muslims than tradition. {cite:wikipedia-aisha-taymur-en}
 
-She deliberately used the word insan, "human being", rather than "man", so that readers would weigh her argument as a human being's and not by her sex, and she used imagery of female solitude to make the life of women in Egypt visible to her readers. {cite:wikipedia-aisha-taymur-en}
+She used the term 'insan' instead of 'man' in her writing so that readers would treat her argument as a human rather than as a woman, and she used images of women's unity to depict the lives of women in Egypt for her readers. {cite:wikipedia-aisha-taymur-en}
 
 ## Positions
-This section reports positions as the sources give them; it is not the museum's verdict.
+This section should be read as a presentation of positions quoted from sources, not as a judgment from the museum.
 
-In articles published in the journals al-Adab and al-Mu'ayyad, Taymur opposed the views of Qasim Amin and his call for unveiling (sufur) — although she was herself among the earliest campaigners for women's rights and education, her pen stood in the opposing camp to Muhammad Abduh's disciple on the question of the veil specifically. {cite:wikipedia-aisha-taymur-ar}
+Aisha published articles in the newspapers 'Al-Adab' and 'Al-Mu'ayyad' opposing Qasim Amin's views and his call for unveiling. She herself was among the earliest advocates for women's rights and education, so her pen was in a camp opposed to the pen of Muhammad Abdu's student specifically regarding the issue of the hijab. {cite:wikipedia-aisha-taymur-ar}
 
-In the assessment of Mervat Fayez Hatem, quoted in the English article, Taymur used fiction, social commentary and poetry to expand the definition of the nation-building process to include different social classes, ethnic groups and women of different generations and nationalities, putting her narrow class roots into the service of the larger community, and so deserved the title "the Finest of Her Class" — one translation of her diwan's title, Hilyat al-tiraz. {cite:wikipedia-aisha-taymur-en}
+Researcher Mervat Fayez Hatim describes her — as the English article conveys — as she used imagination, social commentary, and poetry to expand the definition of nation-building to include social classes, different ethnic groups, and women of multiple generations and nationalities, transforming her narrow class roots into serving the larger society and earning her the title "The Strongest of Her Class," which is one of the translations of her collection's title "The Ornament of the Style." {cite:wikipedia-aisha-taymur-en}
 
-Modern literature calls her the "mother of Egyptian feminism": her works came out amid a socioeconomic transformation in which Egyptian women were realising they were being deprived of some of the rights Islam gave them, and she worked with other female intellectuals and activists to campaign for education, do charitable work and challenge colonialism. {cite:wikipedia-aisha-taymur-en}
+She is nicknamed in modern literature the 'Mother of Egyptian Feminism,' as her writings came during a time of socio-economic transformation when Egyptian women realized they were deprived of some of the rights granted to them by Islam. She worked with intellectuals and activists to advocate for education, charitable work, and anti-colonialism. {cite:wikipedia-aisha-taymur-en}
 
 ## Death
-In 1898 Taymur fell ill with a disease of the brain that lasted four years, until she died in Cairo in 1902. The sources conflict on the day in May: the Arabic article gives 2 May in one passage and 25 May in another, and Wikidata gives 26 May 1902, so the museum record dates the death by year only and records the conflict. {cite:wikipedia-aisha-taymur-ar} {cite:wikidata-aisha-taymur}
+In 1898, Aisha suffered from a brain disease that lasted four years until she died in 1902 in Cairo; sources differ on the date of her death: the Arabic article gives May 2nd and another place the 25th, while Wikidata gives May 26, 1902, so the death is recorded in the museum record as the year only, with the disagreement noted. {cite:wikipedia-aisha-taymur-ar} {cite:wikidata-aisha-taymur}
 
 ## References
-- English Wikipedia article on Aisha Taymur (revision 1368939201); Arabic Wikipedia article (revision 76373228); Wikidata item Q2876220. The two encyclopedias differ on her husband's name (Muhammad Bey Tawfiq al-Islambuli in the Arabic article; Mahmud Bey al-Islambuli in the English), and the Arabic article is internally inconsistent on her day of death. No source names a school of Islam for her, and Wikidata records no religion for her at all.
+- English Wikipedia article about Aisha al-Taymouri (1368939201 review); Arabic Wikipedia article (76373228 review); Wikidata element Q2876220. The two encyclopedias differ in her husband's name (Muhammad Bek Tawfiq al-Islambouli in Arabic, Mahmoud Bek al-Islambouli in English), and the Arabic article internally contradicts her on the day of her death. No source names her as an Islamic sect, and Wikidata does not record any religion for her at all.

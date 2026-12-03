@@ -2,13 +2,14 @@
 id: person/al-dahhak-ibn-khalifa
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-dahhak-ibn-khalifa.md}
 ---
 ## Summary
-Ibn Hisham names him among those in Suwaylim's house when Talha burned it; he broke out through the house's back and his leg broke, and he spoke verses on it. {cite:ibn-hisham-saqqa 4/160}
+Ibn Hisham remembers him among those in the house of Suwaylam when he was burned by the climb; he left the back of the house, broke his leg, and recited verses about it. {cite:ibn-hisham-saqqa 4/160}
 
 ## In the Tabuk expedition
-Ibn Hisham names him in the account of the burning of Suwaylim's house: he broke through the back of the house and his leg broke; his companions broke out and escaped. {cite:ibn-hisham-saqqa 4/160} Verses he spoke on it are ascribed to him, saying he would not do the like again. {cite:ibn-hisham-saqqa 4/160}
+Ibn Hisham mentioned it in the narration of burning the house of Suwaylam: He broke into the back of the house and broke his leg; his companions fled and fled. {cite:ibn-hisham-saqqa 4/160} He attributes verses to him that speak about him, saying he will never do so again. {cite:ibn-hisham-saqqa 4/160}
 
 ## Source notes and markers of doubt
-- The text does not ascribe him to a tribe, nor state here his Islam or hypocrisy beyond the group's general description as "hypocrites" in the report.
+- The text does not attribute him to any tribe, nor does it mention his Islam or hypocrisy except for the general description of the group as "hypocrites" in the report.

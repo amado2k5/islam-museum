@@ -2,13 +2,14 @@
 id: person/al-akwa-muhammad-ibn-ali
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-akwa-muhammad-ibn-ali.md}
 ---
-## Overview
-Muhammad ibn Ali ibn Husayn ibn Ahmad ibn Abd Allah al-Akwa, a scholar of jurisprudence and inheritance, a philologist and a prolific writer. {cite:mawsuat-a3lam-ulama-adaba}
+## Summary
+Muhammad bin Ali bin Hussein bin Ahmad bin Abdullah Al-Akwa', a scholar in jurisprudence and inheritance laws, linguist, and a continuous writer. {cite:mawsuat-a3lam-ulama-adaba}
 
-## His learning
-He had wide knowledge of the history of Yemen in the Islamic age. {cite:mawsuat-a3lam-ulama-adaba}
+## Teach him
+He had extensive knowledge of Yemen's history during the Islamic era. {cite:mawsuat-a3lam-ulama-adaba}
 
-## His life
-The encyclopaedia says he was born in 1321 AH (1903 CE) and died in 1419 AH (1998 CE). {cite:mawsuat-a3lam-ulama-adaba}
+## His Life
+The encyclopedia mentions that he was born in 1321 AH (1903 AD) and died in 1419 AH (1998 AD). {cite:mawsuat-a3lam-ulama-adaba}

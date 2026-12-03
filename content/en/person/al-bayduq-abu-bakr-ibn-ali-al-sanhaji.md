@@ -2,9 +2,10 @@
 id: person/al-bayduq-abu-bakr-ibn-ali-al-sanhaji
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-bayduq-abu-bakr-ibn-ali-al-sanhaji.md}
 ---
-## Overview
-Abu Bakr ibn Ali al-Sanhaji, known as al-Bayduq, from the Sanhaja tribe of the central Maghrib. He was born around 490 AH (1096 CE) and died in 555 AH (1160 CE). {cite:mawsuat-a3lam-ulama-adaba}
+## Summary
+Abu Bakr ibn Ali al-Sanhaji, known as the Pawn, was from the Sanhaja tribe in the central Maghreb. He was born around 490 AH (1096 AD) and died in 555 AH (1160 AD). {cite:mawsuat-a3lam-ulama-adaba}
 
-The birth date is approximate. The dates come from one source and need a second. The rest needs an additional source.
+The date of birth is approximate, and the dates are from one source, so you need a second source. Anything else requires an additional source.

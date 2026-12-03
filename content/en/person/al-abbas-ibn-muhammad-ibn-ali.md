@@ -2,14 +2,15 @@
 id: person/al-abbas-ibn-muhammad-ibn-ali
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-abbas-ibn-muhammad-ibn-ali.md}
 ---
 ## Overview
-Al-Abbas ibn Muhammad ibn Ali ibn Abd Allah ibn al-Abbas, uncle of the two caliphs al-Saffah and al-Mansur. {cite:futuh-buldan-maarif-1407 p.260}
+Al-Abbas bin Muhammad bin Ali bin Abdullah bin Al-Abbas, uncle of the two caliphs Al-Saffah and Al-Mansur. {cite:futuh-buldan-maarif-1407 p.260}
 
-## The siege of Kamkh
-Al-Baladhuri relates that al-Mansur put him in charge of the raiders in 149 AH from Hadithat al-Mawsil, and ordered him to raid Kamkh with them. He went with al-Hasan ibn Qahtaba to Melitene, and they took provisions from there, then camped at Kamkh. {cite:futuh-buldan-maarif-1407 p.260}
+## Siege of Kamkh
+Al-Baldhuri narrates that Al-Mansur appointed him as the commander of the invaders in 149 AH from the Hadith of Al-Musail, and ordered him to attack the Kamkh with them. He went with Al-Hasan ibn Qahtabah to Milatayn, took supplies from there, then camped in Kamkh. {cite:futuh-buldan-maarif-1407 p.260}
 
-Catapults were set up, and the Byzantines killed two hundred Muslims with stones. The Muslims made shelters until they took the fortress. Matar al-Warraq was with him on this raid. {cite:futuh-buldan-maarif-1407 p.260}
+The thrower was set up, and the Byzantines killed two hundred Muslims with stones. The Muslims built shelters until they captured the fortress. Matar-Warraq was with him in this raid. {cite:futuh-buldan-maarif-1407 p.260}
 
-For details, see [[event/conquest-of-kamkh|the conquest of Kamkh]].
+For details, see [[event/conquest-of-kamkh|Invasion of Kamkh]].

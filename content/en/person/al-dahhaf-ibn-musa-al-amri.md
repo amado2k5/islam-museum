@@ -2,11 +2,12 @@
 id: person/al-dahhaf-ibn-musa-al-amri
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-dahhaf-ibn-musa-al-amri.md}
 ---
 
 ## Overview
-A man of Banu al-Harith who raided Yadr of Banu Mazin in Najran on the night of 15 Ramadan 294 AH. Wanted by Muhammad ibn Ubaydallah, he was taken with companions at al-Muwaqqiha and jailed, as the book reports.
+A man from Banu al-Harith raided Yadr Banu Mazin in Najran on the night of 15 Ramadan 294 AH. He was wanted by Muhammad ibn Ubaydullah, and was taken with his companions in Al-Muqiyyah and imprisoned, as mentioned in the book.
 
 ## Detail
-The book says al-Dahhaf ibn Musa al-Amri of Banu al-Harith was sought by Muhammad ibn Ubaydallah after raiding Yadr of Banu Mazin. He escaped the force on the night of 15 Ramadan, and was taken with some companions at al-Muwaqqiha, a village of Najran, and jailed. The book gives no dates of birth or death and does not say what became of him after prison.
+The book states that Al-Dhaff ibn Musa al-Amiri from Banu al-Harith was wanted by Muhammad ibn Ubaydullah after he raided Yadr from Banu Muzayin. He escaped al-Quwa on the night of the 15th of Ramadan, and was taken with some of his companions to Al-Muqahah in the village of Najran and imprisoned. The book does not mention the dates of birth or death, nor what happened to him after imprisonment.

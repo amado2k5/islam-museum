@@ -2,9 +2,10 @@
 id: person/ahmedi-poet
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmedi-poet.md}
 ---
 ## Summary
-Ahmedi: Ottoman poet, linked in the museum's record to Anatolia. The Biblissima record places his life between 1334 and 1413 (the record marks the dates as uncertain). {cite:biblissima Q540} The museum's record card names the Iskandarname as the work most linked to his name.
+Ahmadi: An Ottoman poet, linked in the museum record to Anatolia. The biblical record places his life between 1334 and 1413 (where the record identifies dates as uncertain). {cite:biblissima Q540} The museum card mentions Iskandar's name as the most associated work with his name.
 ## In the sources
-The Biblissima record gives the form of name «Ahmedî» together with the two dates above; it is an open authority record and carries no narrative of his life. His entry in the biographical dictionaries has not yet been read on the page, so no detail of his upbringing, teachers or writings is given here beyond the above; those are to be added from those books. {cite:biblissima Q540}
+The biblical record mentions the form of the name 'Ahmad' with the two previous dates; it is an open reference record and does not contain a narrative of his life. His entry has not yet been read in biographical dictionaries, so there are no details about his upbringing, teachers, or writings here except for the above; these books should be added from those books. {cite:biblissima Q540}

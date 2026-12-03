@@ -2,12 +2,12 @@
 id: person/al-hakam-ibn-aban
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b56, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/140-141" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-hakam-ibn-aban.md}
 ---
 ## Summary
-al-Hakam ibn Aban was diligent in his leadership, and among those who swim he glorified God. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 496, sequence 497, on pages 140 and 141. The scan of the notice breaks off at the foot of page 141. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/140} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/141}
+Al-Hakam ibn Aban was diligent in his leadership, and among the swimmers, there was a glory to God. [[person/abu-nuaym-al-asbahani-ahmad|Abu Yes]] He gives him notice in volume ten of [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], printed number 496, serial 497, on pages 140 and 141. The notice scan ends at the bottom of page 141. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/140} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/141}
 
 ## Sleeping in the sea
-Ishaq ibn al-Dayf relates from elders of the people of Awf that al-Hakam ibn Aban prayed through the night, and when sleep overcame him he cast himself into the sea, saying: I glorify God with the fish. A word describing his position is unclear in the scan and is not given here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/141}
+Ishaq ibn al-Daif, one of the prominent scholars of Awf, narrates that al-Hakam ibn Aban used to pray all night, and when sleep overcame him, he threw himself into the sea, saying: I glorify Allah with fish. A word describing his condition is unclear in the scanning and is not mentioned here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/141}
