@@ -2,14 +2,15 @@
 id: event/siege-vienna-935
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/siege-vienna-935.md}
 ---
 ## Overview
-Al-Salabi relates that the armies of [[person/sulayman-al-qanuni|Sultan Suleiman the Magnificent]] reached the walls of Vienna, capital of the Holy Roman Empire, in 1529 CE, and then withdrew from it. {cite:dawlat-uthmaniyya-salabi p. 202}
+The negative narrates that armies [[person/sulayman-al-qanuni|Sultan Suleiman the Great]] They reached the walls of Vienna, the capital of the Holy Roman Empire, in 1529 AD, then withdrew from it. {cite:dawlat-uthmaniyya-salabi p. 202}
 
-## The siege and the withdrawal
-Al-Salabi holds that the length of the lines of communication made the taking of the capital impossible for Suleiman. He adds that Charles made peace with François so that he could devote himself to fighting the Ottomans and to rescuing the Habsburg capital. {cite:dawlat-uthmaniyya-salabi p. 202}
+## Siege and withdrawal
+Al-Nasbi believes that the long lines of communication made capturing the capital impossible for Suleiman. He adds that Charles made peace with François to dedicate himself to fighting the Ottomans and saving the Habsburg capital. {cite:dawlat-uthmaniyya-salabi p. 202}
 
-The conflict continued afterwards between Suleiman and the European powers that supported the king of Hungary over the control of that kingdom, until Suleiman's death. {cite:dawlat-uthmaniyya-salabi p. 202}
+The conflict then continued between Suleiman and the European powers that supported the King of Hungary in controlling that kingdom until Suleiman's death. {cite:dawlat-uthmaniyya-salabi p. 202}
 
 The date of the event is derived. {cite:dawlat-uthmaniyya-salabi p. 202}

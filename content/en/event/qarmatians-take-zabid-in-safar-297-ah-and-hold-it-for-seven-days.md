@@ -1,12 +1,13 @@
 ---
-id: "event/qarmatians-take-zabid-in-safar-297-ah-and-hold-it-for-seven-days"
+id: event/qarmatians-take-zabid-in-safar-297-ah-and-hold-it-for-seven-days
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/qarmatians-take-zabid-in-safar-297-ah-and-hold-it-for-seven-days.md}
 ---
 
 ## Overview
-In Safar 297 AH the Qarmatian and Ibn Dhi al-Tawq march from al-Mudhaykhira on Zabid, defeat Ibn Hajjaj, sack the city and hold it for seven days before returning to al-Mudhaykhira.
+In Safar 297 AH, the Qarmatian and Ibn Dhi al-Tawuq marched from Al-Madhahira toward Zabid, defeated Ibn al-Hajjaj, plundered the city, and held it for seven days before returning to Al-Mutadhayrah.
 
 ## Detail
-The book says the Qarmatians defeated Ibn Hajjaj, who fled to al-Mahjam. They sacked Zabid and killed a great number. The author gives, as reported to him, thirty-five thousand women taken captive. They stayed seven days and went back to al-Mudhaykhira, leaving Ahmad ibn Ali in Zabid, where Ibn Hajjaj drove him out. The captive figure is the author's report and is not checked against a second source.
+The book says that the Quraysh defeated Ibn al-Hajjaj, who fled to al-Muhajjam. They looted Zabid and killed a large number of them. The author mentions, as reported, thirty-five thousand women captured. They stayed for seven days and then returned to al-Mutadih, leaving Ahmad ibn Ali in Zabid, where Ibn al-Hajjaj expelled him. The captive character is the author's account and cannot be verified by a secondary source.

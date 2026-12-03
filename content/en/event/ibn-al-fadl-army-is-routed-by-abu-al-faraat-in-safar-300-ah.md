@@ -1,12 +1,13 @@
 ---
-id: "event/ibn-al-fadl-army-is-routed-by-abu-al-faraat-in-safar-300-ah"
+id: event/ibn-al-fadl-army-is-routed-by-abu-al-faraat-in-safar-300-ah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-al-fadl-army-is-routed-by-abu-al-faraat-in-safar-300-ah.md}
 ---
 
 ## Overview
-Ali ibn al-Fadl sends his army against Abu al-Faraat. The book says God gave Abu al-Faraat the victory over them, and many of the army were killed in Safar 300 AH.
+Ali ibn al-Fadl sends his army against Abu al-Fara'at. The book says that God granted Abu al-Fara'at victory over them and killed many of the army in Safar in 300 AH.
 
 ## Detail
-The book says Ibn al-Fadl sent his army against Abu al-Faraat, who fought them, routed them, and was given the victory over them by God; many of the army were killed in Safar 300 AH. The editor's note says the original and the other copy read the verb in the plural, which the editor takes to be an error for the singular. This completes the sentence begun at the foot of p. 400.
+The book says that Ibn al-Fadl sent his army against Abu al-Furat, who fought them, defeated them, and granted victory over them; many of the army were killed in Safar 300 AH. The editor's note states that both the original and other versions read the verb in the plural form, which the editor considers a singular error. This completes the sentence that began at the bottom of page 400.

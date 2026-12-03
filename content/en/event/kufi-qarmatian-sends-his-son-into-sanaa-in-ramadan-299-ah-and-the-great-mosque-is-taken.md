@@ -1,12 +1,13 @@
 ---
-id: "event/kufi-qarmatian-sends-his-son-into-sanaa-in-ramadan-299-ah-and-the-great-mosque-is-taken"
+id: event/kufi-qarmatian-sends-his-son-into-sanaa-in-ramadan-299-ah-and-the-great-mosque-is-taken
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/kufi-qarmatian-sends-his-son-into-sanaa-in-ramadan-299-ah-and-the-great-mosque-is-taken.md}
 ---
 
 ## Overview
-Ibn al-Fadl makes peace with the Kufi and sends the Kufi's son with him. The party enters Sanaa on Monday, nine nights into Ramadan 299 AH, and takes the Great Mosque. The author reports acts there that he condemns, given here only in general terms.
+Ibn al-Fadl reconciles with al-Kufi and sends Ibn al-Kufi with him. The group enters Sana'a on Monday, nine nights of Ramadan 299 AH, and seizes the Grand Mosque. The author reports on the deeds of his condemns there, mentioned here only in general terms.
 
 ## Detail
-Ibn al-Fadl pulled back from his companion, the Kufi, who could not overpower him in his fort. They wrote to each other, came to terms, and the Kufi sent his son with him. The party entered Sanaa on Monday, nine nights into Ramadan 299 AH, while al-Aqra'i and a few men of Sanaa were in the city. They offered no resistance and took the Great Mosque. The printed edition's note identifies the Kufi as al-Mansur Abu al-Qasim al-Hasan ibn Faraj ibn Hawshab ibn Zadan al-Kufi, who came to Yemen with Ali ibn al-Fadl, and cites al-Qadi al-Nu'man's Iftitah al-Da'wa. This packet has not checked that citation. The sentence about the fort is terse, so the entry gives only what the page says plainly.
+Ibn al-Fadl retreated from his companion, Al-Kufi, who could not overcome him in his fortress. They wrote to each other, reached out, and Al-Kufi sent his son with him. The team entered Sana'a on Monday, after nine nights of Ramadan 299 AH, while Al-Aqri and a few men from Sana'a were in Medina. They did not resist and seized the Great Mosque. A note in the printed Kufi edition mentions that he was Al-Mansur Abu Al-Qasim Al-Hasan ibn Faraj ibn Hawshab ibn Zadan Al-Kufi, who came to Yemen with Ali ibn Al-Fadl, and cites the book of Judge Al-Nu'man "Fattah Al-Da'wah." This package does not verify that quote. The sentence about the fortress is concise, so the entry only clearly states what the page says.

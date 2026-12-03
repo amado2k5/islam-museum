@@ -1,12 +1,13 @@
 ---
-id: "event/khawlan-pledges-to-ahmad-ibn-yahya-and-his-army-is-routed-by-hassan-ibn-uthman-in-jumada-ii-322-ah"
+id: event/khawlan-pledges-to-ahmad-ibn-yahya-and-his-army-is-routed-by-hassan-ibn-uthman-in-jumada-ii-322-ah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/khawlan-pledges-to-ahmad-ibn-yahya-and-his-army-is-routed-by-hassan-ibn-uthman-in-jumada-ii-322-ah.md}
 ---
 
 ## Overview
-Khawlan pledges to Ahmad ibn Yahya, and his army is routed by Hassan ibn Uthman in Jumada II 322 AH.
+Khawlan pledged allegiance to Ahmad ibn Yahya, and his army was defeated by Hasan ibn Uthman in the Second Friday of 322 AH.
 
 ## Detail
-A group of Khawlan who had not come to him come to Ahmad ibn Yahya, ask him to rise, and pledge to him and swear. Letters from Hamdan and from the Ahlaf at Najran call him, and on Wednesday, thirteen nights into Jumada I 322 AH, he sets out, reaches the Ahlaf, camps at Raha, and falls seriously ill. On Thursday, five nights into Jumada II, a battle takes place between him and Hassan. His army has no commander, the men scatter and are routed, and al-Hasan ibn al-Hadi ila al-Haqq is killed with a number of others, as the book states.
+A group of Khawlans who did not come to him came to Ahmad ibn Yahya, asked him to rise, pledged to him, and swore an oath. Letters from Hamdan and the Al-Half were called in Najran. On Wednesday, thirteen nights after Jumada al-Awwal 322 AH, he set out, reached the Al-Ahlaf, camped in Rahah, and fell seriously ill. On Thursday, five nights after Jumada al-Thani, a battle took place between him and Hasan. His army had no leader, the men scattered and were defeated, and Al-Hasan ibn al-Hadi was killed except Al-Haqq along with several others, as the book mentions.
