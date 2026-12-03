@@ -2,8 +2,8 @@
 id: practice/udhiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/practice/udhiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/practice/udhiyya.md}
 ---
 ## Özet
 Hamza üzerinde damma veya kasra bulunan kurban, el-díye olarak adlandırılır ve çoğulu el-adhahi ve el-dahahidir; Şeriatta: kurban günlerinde Allah'a yaklaşmak için yakılan şey ve kurban günü onun adını taşır. Satış veya yemek için yakılan hiçbir şey yoktur, o günler dışında ne yakılan, ne akikah ne de riidelerin ödülü vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2864}
@@ -16,11 +16,14 @@ Akikah, yeni doğan bir bebeğin doğumu için şükran olarak yanan şeydir ve 
 
 ## Al-Nawawi'ye göre toplam kurban kararı
 
-[[person/al-nawawi|Al-Nawawi]], "[[work/al-majmu-sharh-al-muhadhdhab|Al-Majmu"da]] âlimlerin kurban hakkındaki düşünce okullarını sunar:
+Sergiler [[person/al-nawawi|Nükleer]] " içinde [[work/al-majmu-sharh-al-muhadhdhab|Toplam]]» Bilginlerin Kurban Üzerine Düşünce Okulları:
 
 :::perspectives
 - **Ehl-i Sünnet, Şafii ve çoğunluk: Zenginler için onaylanmış ve zorunlu olmayan bir sünnet**: Çoğu alim bunu söylemiştir; bunlar arasında Ebu Bekir, Ömer, Bilal, Ebu Mesud el-Bedri, Seyid bin Musayyib, Ata, Alkama, el-Esvad, Malik, Ahmed, Ebu Yusuf, İshak, Ebu Savr, el-Muzani, Davud ve İbn el-Mundhir de vardır. {cite:majmu-irshad-v8 p.358}
 - **Ehl-sünnet, Hanefiler ve onlarla aynı fikirdeler: zenginlere zorunludur**: Rabi'ah, El-Leys ibn Sa'd, Ebu Hanife ve El-Avzei, Mina'daki hacı hariç; ve Muhammed ibn El-Hasan şöyle der: Şehirlerde yaşayanlara zorunludur; ve Ebu Hanife'nin bilinen rivayetine göre, nisab sahibi sakin için zorunludur. {cite:majmu-irshad-v8 p.359}
 :::
 
-El-Nevavi, en zorunlu kanıtlardan bahseder: [[passage/quran-33-21|El-Ahzab 21'de Peygamber'in kendisini örnek almasını emrederken sunduğu]] kurban; Ebu Ramla bin Mihnaf'ın hadisi: 'Her hanede bir kurban ve her hane için bir 'Atirah' (kurban ve 'Tara) vardır.' El-Tirmidi, Tahsin ve El-Hatti'ye Ebu Ramla'nın bilinmemesi nedeniyle yolda zayıf olduğunu bildirir; Cundub'un namaz öncesi katliam edenlerin geri dönmesi emriyle ilgili hadisleri; ve Ebu Hureyre'nin hadisleri: 'Bolluk bulup kurban vermeyen namaza katılmamalıdır.' Ayrıca El-Tirmidi'den El-Beyhaki'den doğru görüşün Ebu Hureyre'yi askıya alması olduğunu bildirir. {cite:majmu-irshad-v8 p.359}
+El-Nawawi, en zorunlu kanıtlardan bahseder: Peygamber'in fedakarlığı, kendisini örnek almasını emrederken [[passage/quran-33-21|El-Ahzab 21]], ve Ebu Ramla bin Mihnaf'ın hadisleri: 'Her evde bir kurban ve 'Atirah' (kurban ve 'Atirah' vardır.' Tahsin el-Tirmidi ondan ve el-Hattabi'nin çıkış yolunun zayıf olduğu çünkü Ebu Ramla'nın bilinmediği sözünden, namaz öncesi katliam edenlerin geri dönmesi emriyle ilgili Jundub hadisinden ve Ebu Hureyre'nin 'Kim bolca imkân bulup kurban vermezse, namaz kılmamalıdır.' Ehsin el-Tirmidi'den al-Bayhaqi'den de rivayet eder ki, doğru hüküm Ebu Huraira'nın askıya alınmasıdır. {cite:majmu-irshad-v8 p.359}
+
+## İslami İçerik Ansiklopedisi'nde
+Kurban kartı, Ramazan Bayramı günlerinde yakılan hayvanlar, yani develer, sığırlar ve koyunlar için kullanılan isimdir; bu kart, Bayram günü ve sonrasındaki üç gün ile sınırlıdır ve satış için kesilen, yenilen veya misafirleri onurlandırmak için kullanılanları hariç tutar. Dilde, Kurban Günü sabahı kesilen şeyin adı olduğu belirtilir {cite:islamenc 105/1643}.

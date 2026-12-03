@@ -2,12 +2,11 @@
 id: screen/mat-kilau-2022
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/screen/mat-kilau-2022.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/screen/mat-kilau-2022.md}
 ---
-
-## Özet
-"Matt Kilao", 2022 yılında yayımlanan tarihi bir drama filmidir; Malezya yapımcılığını üstlenmiş, yönetmenliğini [[person/syamsul-yusof|Shamsol Yusuf]] üstlenmiştir. En öne çıkan oyuncuları [[person/adi-putra|arasında None]], [[person/beto-kusyairy|None]], [[person/fattah-amin|None]], [[person/yayan-ruhian|Yayan Ruyan]] ve [[person/wan-hanafi-su|None bulunmaktadır. Bu]], 1890'larda Pahang'da Britanya sömürgeciliğine karşı ayaklanması ve savaşçı Matt Kilao'nun hikayesini konu alan destansı bir Malezya filmidir; ülke tarihindeki en çok hasılat yapan Malezya filmidir. {cite:wikidata} {cite:imdb}
+## Genel Bakış
+"Matt Kilo", 2022 yılında yayınlanan, Malezya'da yapımcılığını ve yönetmenliğini üstlenen, tarihi bir drama filmidir [[person/syamsul-yusof|Siamsul Yusuf]]. En önde gelen oyuncular arasında [[person/adi-putra|Hiçbir şey]], [[person/beto-kusyairy|Hiçbir şey]], [[person/fattah-amin|Hiçbir şey]], [[person/yayan-ruhian|Yayan Ruhian]] و [[person/wan-hanafi-su|Hiçbir şey]]. 1890'larda Pahang'da Britanya sömürgeciliğine karşı dövüşçü Matt Kelao ve devrimi hakkında destansı bir Malezya filmi; ülke tarihinin en çok hasılat yapan Malezya filmi. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
-Eser, verileri ve dış bağlantılarıyla birlikte sergi salonu dizininde kayıtlıdır.
+Çalışma, verileri ve dış bağlantılarıyla birlikte projeksiyon odası dizininde listelenmiştir.

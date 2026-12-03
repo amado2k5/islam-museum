@@ -2,8 +2,8 @@
 id: practice/sawm-ramadan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/practice/sawm-ramadan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/practice/sawm-ramadan.md}
 ---
 ## Özet
 Ramazan ayın bilinen adıdır ve ay isimlerini aktardıklarında, Ramazan'ın sıcak günleriyle çakışan zamanlara göre isimlendirdikleri söylenir; ayının hilal görülmesiyle doğrulanır; eğer bu mümkün değilse, Şaban tamamlanır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8986}
@@ -93,3 +93,9 @@ ve diyor [[person/muhammad-mutawalli-al-shaarawi|Al, Shaarawi]] Oruç dışında
 
 ## Oxford İslam Sözlüğü'nde
 Sütunlar Sözlüğü'ne girilen madde, ay yılının dokuzuncu ayı olan Ramazan'ın dördüncü sütun olarak orucudur ve ay boyunca gün doğumundan gün batımına kadar yiyecek, içecek ve samimiyetten kaçınmak şeklinde formüle edilmiştir. Oruç, ahlaki farkındalığın bir işareti ve Tanrı için bedensel arzuların arındırılmış bir fedakarlığı olarak okunur ve yoksulların açlık yoluyla açlığının bir hatırlatıcısıdır. {cite:oxford-dictionary-of-islam e1859}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Ramazan orucu için koşullar arasında İslam, ergenlik, zekâ ve yetenek olduğu belirtilir. Zorunlu oruç için niyet, sabah öncesi gece zorunludur ve gündüz gönüllü oruç niyeti geçerlidir. Ayrıca orucun geçersiz kılınmaları, cinsel ilişki dahil, ele alınır. Orucu bozmaya izin verilen kişiler, hastalar ve yolcular dahil olmak üzere, belirtilir ve bunların telafisi yapılmalıdır. {cite:islamenc 114/20796} {cite:islamenc 114/20797} {cite:islamenc 114/20798} {cite:islamenc 114/20799}
+
+## İslami İçerik Ansiklopedisi'nde: Başka Bir Kart
+Başka bir kartta orucu, bir Müslümanın orucunu geçersiz kılan şeylerden, örneğin şafaktan gün batımına kadar yemek, içmek ve cinsel ilişki kurmak gibi şeylerden kaçınması ve Allah'a yaklaşma niyeti olarak tanımlar. Ramazan orucu, İslam'ın inşasının düzgün kurulmadığı büyük bir sütun olarak kabul edilir ve bir kart, büyük günahlar arasında mazeretsiz olarak Ramazan gününde orucu bozmaya adanmıştır. {cite:islamenc 114/22414} {cite:islamenc 114/22488}

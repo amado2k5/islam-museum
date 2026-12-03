@@ -2,13 +2,12 @@
 id: question/what-is-difference-quran-hadith
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/question/what-is-difference-quran-hadith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/question/what-is-difference-quran-hadith.md}
 ---
+## Kısa cevap
+Kur'an, Allah'ın O'nun tarafından vahyedilen, ibadet sırasında okunan söylemidir. Hadis, Peygamber'in bir söz, eylem veya anlaşma olarak aktardığı ve zincir ile metin kurallarına göre alınan bir şeydir.
 
-## özlü cevap
-Kur'an, ibadet için Allah'ın vahyettiği sözdür ve hadis, Peygamber'den sözler, eylemler ve onaylarla aktarılan ve zincir ve metin standartlarına uymak için kullanılan sözlerdir.
-
-## Detaylar
-Kur'an, [[work/quran|Allah'ın vahyedilmiş kitabıdır]] ve hadis, kuralları olan Peygamberlik Hadisi [[concept/al-hadith-al-nabawi|olarak adlandırılan başka bir disiplindir]]; bu terimin içinde özel bir terim [[concept/mustalah-al-hadith|vardır]].
-Hadisler arasında, Peygamber'in Rabbi tarafından rivayet edilen ve kendi sözüyle rivayet [[concept/hadith-qudsi|ettiği bir kutsal hadis]] vardır; bu nedenle Kur'an'ın bir parçası olarak kabul edilmez ve okunarak ibadet edilmez.
+## Detaylı cevap
+Kur'an bir vahiydir [[work/quran|Tanrı'nın Kitabı]]. Hadis, kendi kuralları olan ayrı bir bilim bilimidir ve buna adı verilir. [[concept/al-hadith-al-nabawi|Peygamberlik Hadisleri]], ve kendi sanatsal uzmanlığı vardır, [[concept/mustalah-al-hadith|Hadis Terminolojisi]].
+Bazı hadisler şunlardır [[concept/hadith-qudsi|Asil Hadis]], Peygamber'in kendi sözleriyle Rabbinden anlattığı bu ibadet. Bunlar Kur'an olarak sayılmaz ve ibadet sırasında okunmaz.

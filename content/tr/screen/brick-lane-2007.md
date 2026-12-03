@@ -2,12 +2,11 @@
 id: screen/brick-lane-2007
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/screen/brick-lane-2007.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/screen/brick-lane-2007.md}
 ---
-
-## Özet
-"Break Lane", 2007 yılında Britanya'da üretilen ve [[person/sarah-gavron|None]] tarafından yönetilen çağdaş Müslüman yaşamını konu alan bir filmdir. En öne çıkan oyuncuları [[person/tannishtha-chatterjee|arasında Tanishetha Chatterjee]], [[person/satish-kaushik|Satish Kaushik]], [[person/bernard-holley|Bernard Holly]] ve [[person/christopher-simpson|Christopher Simpson]] yer alır. Sarah Gavron'un, Londra'da görev ve arzu arasında çatışma yaşayan Bengal Müslüman bir eş Monica Ali'nin ünlü romanına dayanan İngiliz filmi; çekimleri sırasında Break Lane topluluğunda itirazlara yol açtı. {cite:wikidata} {cite:imdb}
+## Genel Bakış
+"Break Lane", 2007 yılında vizyona giren, Britanya'da üretilen ve yönetimini üstlenen, çağdaş İslam yaşamı hakkında bir filmdir [[person/sarah-gavron|Sarah Gafron]]. En önde gelen sanatçılardan biri [[person/tannishtha-chatterjee|Tanishtha Chatterjee]], [[person/satish-kaushik|Satish Kaushik]], [[person/bernard-holley|Bernard Holly]] و [[person/christopher-simpson|Christopher Simpson]]. Sarah Gavron'un yönettiği ve Monica Ali'nin ünlü romanından uyarlanan bir İngiliz filmi: Londra'da görev ve arzu arasında kalan Bangladeşli Müslüman bir kadın; film, çekimler sırasında Brick Lane topluluğunda protestolara yol açtı. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
-Eser, verileri ve dış bağlantılarıyla birlikte sergi salonu dizininde kayıtlıdır.
+Çalışma, verileri ve dış bağlantılarıyla birlikte sınav odası dizininde listelenmiştir.
