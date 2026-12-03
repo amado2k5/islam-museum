@@ -2,23 +2,23 @@
 id: person/amir-ibn-sad-ibn-abi-waqqas
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/amir-ibn-sad-ibn-abi-waqqas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/amir-ibn-sad-ibn-abi-waqqas.md}
 ---
 
 ## Résumé
-Amir ibn Sa'd ibn Abi Waqqas al-Zuhri de Médine ; un successeur digne de confiance de la troisième couche, transmis de son père, Uthman et Aïcha, et il mourut en 104 H ou un an plus tôt {cite:taqrib-al-tahdhib p.297}.
+Amir ibn Sa'd ibn Abi Waqqas al-Zuhri al-Madani ; un Tabi'i de confiance de la troisième génération, narré par son père, Uthman, et Aïcha. Il mourut en 104, et certains disent auparavant. {cite:taqrib-al-tahdhib p.297}.
 
-## Son entrée à Taqrib al-Tahdhib
-Ibn Hajar écrit dans al-Taqrib : Amir ibn Sa'd ibn Abi Waqqas al-Zuhri, de Médine — digne de confiance, de troisième couche, mourut en l'an cent quatre ; les principales collections racontent de lui {cite:taqrib-al-tahdhib p.297}. Le matériel kashif al-Dhahabi inséré dans cette édition ajoute : de son père, Uthman et Aïsha, et de lui son fils Dawud, Ibn Shihab et un groupe — digne de confiance ; il mourut en 103, on dit aussi 104 {cite:taqrib-al-tahdhib p.297}.
+## Sa biographie dans Taqrib al-Tahdhib
+Ibn Hajar déclara dans Al-Taqrib : Amir ibn Sa'd ibn Abi Waqqas al-Zuhri, al-Madani : on croit qu'à partir de la troisième année, il mourut en 104 H ; la majorité raconte à son sujet {cite:taqrib-al-tahdhib p.297}. Dans l'édition Kashif al-Dhahabi, il est inclus : de son père, Uthman, d'Aïcha, et de son père Dawud, Ibn Shihab, ainsi que de sources fiables, décédés en 103 H, et certains disent 104 H. {cite:taqrib-al-tahdhib p.297}.
 
-## Sa place parmi les Medinans
-Son père Sa'd ibn Abi Waqqas était l'un des Dix Paradis promis et le conquérant de l'Irak, Amir grandit donc dans une maison de savoir et de position à Médine ; il transmit des compagnons seniors parmi lesquels il vivait, ainsi que de son fils Dawud ibn Amir, Ibn Shihab al-Zuhri et un cercle de ses contemporains transmis de lui {cite:taqrib-al-tahdhib p.297}.
+## Son statut auprès des civils
+Son père, Sa'd ibn Abi Waqqas, fut l'un des dix connus sous le nom de Paradis et conquérants de l'Irak. Amir a grandi dans une famille instruite et privilégiée à Médine, comme le racontent des amis proches qui vivaient avec lui, ainsi que de son fils Dawud ibn Amir, Ibn Shihab al-Zuhri et un groupe de ses camarades de classe {cite:taqrib-al-tahdhib p.297}.
 
-## Pour les visiteurs plus jeunes
-Amir ibn Sa'd ibn Abi Waqqas était le fils du grand Compagnon Sa'd ibn Abi Waqqas ; il fut l'un des hommes de savant de Médine, narrant des hadiths de son père et de ses compagnons seniors, et il mourut vers l'an 104 de l'ère Hijra.
+## Pour les jeunes visiteurs
+Amir ibn Sa'd ibn Abi Waqqas, fils du noble compagnon Sa'd ibn Abi Waqqas, faisait partie des érudits de Médine qui narraient des hadiths de son père et de ses principaux compagnons. Il mourut vers l'an 104 H.
 
-## Notes pour les chercheurs
-- Taqrib al-Tahdhib, entrée 3089 (Majmu'at al-kutub scan, p. 297) ; l'entrée suivante, « Amir ibn Sa'd al-Bajali » (3090), est un homme différent.
-- À sa mort : « année cent quatre » dans le texte de l'entrée ; Kashif al-Dhahabi donne 103, également dit 104 — la divergence est indiquée.
-- « De la troisième couche » est le terme utilisé par al-Taqrib pour désigner les Successeurs plus jeunes.
+## Note aux chercheurs
+- Taqrib al-Tahdhib, biographie 3089 (Book Collection Survey, p. 297) ; suivie de la biographie d'« Amir ibn Saad al-Bajali », n° 3090, qui est une personne différente.
+- Concernant sa mort : « Il est mort l'an cent quatre AH » dans le texte, et Kashif al-Dhahabi le situe à 103, certains disent 104 ; la divergence d'opinion est évidente.
+- « Du troisième » est une catégorie d'approche, désignant les jeunes adeptes.

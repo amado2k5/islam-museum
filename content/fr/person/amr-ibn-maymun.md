@@ -2,11 +2,11 @@
 id: person/amr-ibn-maymun
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/amr-ibn-maymun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/amr-ibn-maymun.md}
 ---
-## En bref
-Amr b. Maymun, l'imam Abu Abdallah al-Awdi al-Mudhhaji du Yémen résidant à Koufa ; il arriva à l'époque d'Abu Bakr avec Mu'adh et raconta de lui ainsi que d'Umar, Ali et Ibn Mas'ud, tandis qu'Abu Ishaq, Husayn, Abda b. Abi Lubaba, Muhammad b. Sawqa et d'autres narraient de lui, et Yahya b. Ma'in le déclarèrent fiable. {cite:tazkirat-al-huffaz j.1 p.65}
+## Résumé
+Amr ibn Maymun, Imam Abu Abdullah al-'Awdi al-Madhhaji al-Yamani qui vivait à Koufa ; il arriva pendant le temps qu'Abu Bakr était avec Mu'adh et raconta son œuvre, ainsi que celui d'Umar, Ali et Ibn Mas'ud, tandis qu'Abu Ishaq, Husayn, Abd ibn Abi Lababa, Muhammad ibn Sufa et d'autres en racontaient à partir de lui. Yahya ibn Ma'in déclara qu'il était digne de confiance. {cite:tazkirat-al-huffaz j.1 p.65}
 
-## Pèlerinages et décès
-Abu Ishaq dit qu'il a accompli le hajj et l'umra cent fois et que sa vue lui rappelait Dieu, et Ibrahim dit que, dans la vieillesse, il s'est appuyé contre le mur, et lorsqu'il a entendu quelqu'un se tenir en prière pour Dieu, il a cherché refuge en Lui. On dit qu'il est mort en 75 ou 74 H ; son hadith figure dans les collections, mais pas en abondance. {cite:tazkirat-al-huffaz j.1 p.65}
+## Hajj et mort
+Abu Ishaq a dit qu'il avait accompli le Hajj et l'Omrah cent fois et que les voir lui rappelait Dieu. Ibrahim a dit que, dans sa vieillesse, il avait l'habitude de s'appuyer contre un mur, et lorsqu'il entendait quelqu'un se tenir en train de prier Dieu, il se tournait vers lui. On dit qu'il mourut en 75 ou 74 H. Ses hadiths sont retrouvés dans des collections, mais rarement. {cite:tazkirat-al-huffaz j.1 p.65}
