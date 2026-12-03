@@ -2,19 +2,22 @@
 id: person/baqum
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/baqum.md}
 ---
-## Overview
-[[person/baqum|Baqum]], also said Baqul, the carpenter, a client of the Umayyads. {cite:ibn-hajar-isaba p.129} His entry in the "Isaba" turns on two reports: that he was the maker of the Prophet's pulpit, and that he was the Byzantine who built the Ka'ba.
 
-## The maker of the pulpit
-Abd al-Razzaq relates from Salih, client of al-Tawama, that Baqul, client of al-As ibn Umayya, made the Prophet's pulpit from tamarisk in three steps, and Ibn Hajar judges its chain weak and interrupted. {cite:ibn-hajar-isaba p.129} Abu Nu'aym relates from Salih that "Baqum, client of Sa'id ibn al-As", connected, but it too is weak. {cite:ibn-hajar-isaba p.129} In the sound hadith from Sahl ibn Sa'd, the maker of the pulpit was a slave of an Ansari woman. {cite:ibn-hajar-isaba p.129}
+## Ringkasan
+[[person/baqum|Aku akan bangun]], dan dikatakan bahwa tukang kayu tersebut adalah mantan orang Banu Umayyah {cite:ibn-hajar-isaba p.129}. Terjemahan Al-Isabah oleh Nabi berpusat pada dua narasi: pembuat mimbar Nabi dan pembangun Ka'bah oleh Romawi.
 
-## The builder of the Ka'ba
-Ibn Uyayna relates from Ubayd ibn Umayr that the man who built the Ka'ba for Quraysh was called Baqum, and was a Byzantine who was in a ship held by the wind. Ibn Hajar says that its narrators are trustworthy, though its chain is interrupted, and that the story of the Byzantine's building the Ka'ba is well known. {cite:ibn-hajar-isaba p.130} In the report of Uthman ibn Saj from Ibn Jurayj, a Byzantine called Baqum used to trade to al-Mandab, his ship broke at al-Shu'ayba, and he offered Quraysh timber and a carpenter. {cite:ibn-hajar-isaba p.130} See [[event/rebuilding-of-the-kaaba|the rebuilding of the Ka'ba]].
+## pembuat mimbar
+Abd al-Razzaq menceritakan dari Salih, mantan kota kembar, bahwa Baqul, budak yang dibebaskan dari al-As ibn Umayyah, membentuk mimbar Nabi dari dua cabang tiga derajat, dan Ibn Hajar memutuskan bahwa rantainya lemah dan mursal {cite:ibn-hajar-isaba p.129}. Abu Nu'aym menceritakan dari Salih frasa "Baqom, mantan Sa'id ibn al-Asi," dengan hubungan yang terkait, tetapi juga lemah {cite:ibn-hajar-isaba p.129}. Dan dalam narasi otentik Sahl ibn Sa'd bahwa pembuat mimbar adalah pelayan seorang wanita dari Ansar {cite:ibn-hajar-isaba p.129}.
 
-## Views on the maker of the pulpit
-The views on this matter differ in the Isaba; they are set out in order in the list of views at the top of the page.
+## Pembangun Ka'bah
+Ibn Uyaynah menceritakan dari Ubayd ibn Umair bahwa orang yang membangun Ka'bah untuk Quraisy bernama Baqum, dan dia adalah orang Romawi di kapal yang terperangkap angin. Ibn Hajar mengatakan bahwa pasukannya dapat dipercaya meskipun dia yang mengirimnya, dan kisah Rumi membangun Ka'bah sudah dikenal luas {cite:ibn-hajar-isaba p.130}. Dalam riwayat Uthman ibn Saj dari Ibn Jurayj, dikatakan bahwa Rumiyya, yang bernama Baqum, sedang berdagang dengan Al-Mandab, dan kapalnya rusak di Shu'aybah, sehingga ia menawarkan kayu dan seorang tukang kayu kepada Quraisy. {cite:ibn-hajar-isaba p.130}; lihat [[event/rebuilding-of-the-kaaba|Membangun kembali Ka'bah]].
 
-## In "Al-Rahiq al-Makhtum" (p. 62)
-The Sealed Nectar says that when Quraysh divided the [[building/kaaba|Ka'ba]] among its tribes and began building it, a Byzantine builder called Baqum took charge of the building. {cite:mubarakpuri-raheeq p.62} {cite:ibn-hisham-sira 1/192-197} See [[event/rebuilding-of-the-kaaba|the rebuilding of the Ka'ba]].
+## Pepatah tentang Pencipta Mimbar
+Ada banyak pendapat mengenai masalah ini terkait kejadian tersebut; kami menyajikannya yang tersusun di bagian opini di bagian atas halaman.
+
+
+## Dalam nektar tertutup (hlm.62)
+Nektar yang tersegel menyebutkan bahwa ketika Quraisy terpecah [[building/kaaba|Ka'bah]] Di antara suku-sukunya, dan kota ini diambil alih oleh seorang pembangun Romawi bernama Baqum.[[event/rebuilding-of-the-kaaba|Membangun kembali Ka'bah]]) {cite:mubarakpuri-raheeq p.62} {cite:ibn-hisham-sira 1/192-197}.

@@ -2,16 +2,17 @@
 id: person/bekir-coban-zade
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bekir-coban-zade.md}
 ---
-## Summary
+## Ringkasan
 
-# Bekir Çoban-zade
+# Bakir Choban-Zadeh
 
-Bekir Vaap oğlu Çoban-zade (27 May 1893 – 13 October 1937) was a Crimean Tatar poet and professor of Turkic languages, one of the founders of Turkology in the Soviet East. He was born at Qarasuvbazar in Crimea, the son of a shepherd — çoban — from whom the surname, "son of a shepherd", derives. Sent by his town's Muslim charitable society to Istanbul, he studied at the Galatasaray Lyceum, then took his doctorate at the Pázmány Péter University in Budapest, having reached Hungary as a prisoner of war.{cite:wikipedia-bekir-coban-zade-en}{cite:wikipedia-bekir-coban-zade-ru}
+Bekir Wapıoğlu Çupanzadeh (27 Mei 1893 – 13 Oktober 1937) adalah seorang penyair Tatar keturunan Krimea, profesor bahasa Turki, dan salah satu pendiri ilmu studi Turkik di Timur Soviet. Ia lahir di Kursuvbazar, Krimea, putra seorang gembala bernama Chupan—dari siapa ia mendapat julukan "anak gembala." Asosiasi Khair Islam mengirimnya dari kotanya ke Istanbul, di mana ia belajar di Sekolah Menengah Galataray, kemudian meraih gelar doktor dari Universitas Bazméniopéter di Budapest, setelah tiba di Hungaria sebagai tawanan perang.{cite:wikipedia-bekir-coban-zade-en}{cite:wikipedia-bekir-coban-zade-ru}
 
-Back in Crimea he taught Crimean Tatar language and literature at Simferopol and in 1922 took the chair of Turkology at the Crimean University. In 1924 he moved to Baku as professor of Turkology at Baku State University, where he led the All-Union committee for the new Turkic alphabet and wrote some 150 scholarly works on the Turkic languages and their literatures, many of them the first scientific treatments of their subjects in Azerbaijani.{cite:wikipedia-bekir-coban-zade-ru}
+Ia kembali ke Krimea dan mempelajari bahasa serta sastra Tatar Krimea di Simferopol, dan pada tahun 1922 ia menjabat sebagai ketua studi Turki di Universitas Krimea. Pada tahun 1924, ia pindah ke Baku sebagai profesor studi Turki di Universitas Negeri Baku, di mana ia memimpin Komite Federal Umum untuk Alfabet Turki Baru dan menulis sekitar 150 karya ilmiah tentang bahasa Turki dan sastranya, banyak di antaranya merupakan pembahasan ilmiah pertama tentang subjeknya dalam bahasa Azerbaijan.{cite:wikipedia-bekir-coban-zade-ru}
 
-In January 1937 Çoban-zade was arrested; after a twenty-minute trial he was condemned, and he was executed on 13 October 1937. Some twenty years later, on his wife's appeal, a Soviet military court reversed the verdict and declared the charges baseless.{cite:wikipedia-bekir-coban-zade-en}
+Pada Januari 1937, Chopanzadeh ditangkap; setelah persidangan selama dua puluh menit, ia dijatuhi hukuman mati dan dieksekusi pada 13 Oktober 1937. Sekitar dua puluh tahun kemudian, berdasarkan banding istrinya, pengadilan militer Soviet membatalkan vonis tersebut dan menyatakan dakwaan tersebut tidak berdasar.{cite:wikipedia-bekir-coban-zade-en}
 
-The English and Russian articles agree on his dates and career, and Wikidata carries both forms of his birth date. None of the sources names a religion or school for him — the English article files him only under the category "Muslims from the Russian Empire", a category filing and not attestation — so his faith is recorded as unknown.
+Artikel dalam bahasa Inggris dan Rusia sepakat mengenai tanggal dan kariernya, dan Wikidata menyertakan kedua bentuk tanggal lahirnya. Tidak ada sumber yang menyebutkan agama atau sekolahnya — artikel dalam bahasa Inggris hanya mengklasifikasikannya ke dalam kategori "Muslim Kekaisaran Rusia," yang merupakan klasifikasi bukan kesaksian — sehingga imannya tercatat sebagai tidak diketahui.

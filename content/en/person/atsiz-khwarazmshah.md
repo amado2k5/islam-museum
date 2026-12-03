@@ -1,15 +1,16 @@
 ---
 id: person/atsiz-khwarazmshah
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/atsiz-khwarazmshah.md}
 ---
 
-## Vassal to independence
-Ala al-Din Atsiz, son of Muhammad Anushtegin, was born about 1098 and succeeded his father as Khwarazmshah, first as a vassal of the Saljuq sultan Sanjar from 521 or 522 AH (1127-8). All his life he wanted to make himself independent of Sanjar, to hold his position against the new power of the Kara Khitay, and to bring the northern districts that had earlier been connected with Khwarazm under his rule. He subjected the lands between the Caspian and the Aral Sea, with the peninsula of Mangyshlak, and the country up to the Jaxartes, with Jand as its centre; from 536 AH (1141) he secured Jand against the Kara Khitay by the yearly tribute of 30,000 gold dirhams. {cite:encyclopaedia-of-islam-2 vol. 1 p. 798}
+## Dari ketergantungan ke kemerdekaan
+Ala al-Din Atsiz, putra Muhammad Anushtekin, lahir sekitar tahun 1098 M dan menggantikan ayahnya Khwarazmsha, yang awalnya berada di bawah Sultan Seljuk Sanjar dari tahun 521 atau 522 H (1127-1128 M). Sepanjang hidupnya, ia berusaha merdeka dari Sanjar, mempertahankan posisinya dari kekuasaan baru Karakhtay, dan menganeksasi wilayah utara yang telah terhubung dengan Khwarezm pada abad-abad sebelumnya ke dalam pemerintahannya. Ia menaklukkan wilayah antara Laut Kaspia dan Laut Aral, bersama dengan Semenanjung Mengyshlaq, dan tanah hingga Sehun, dengan Jund sebagai pusatnya. Sejak 536 H (1141 M), Jund melindungi Karakhtai dengan upeti tahunan sebesar 30.000 dinar emas. {cite:encyclopaedia-of-islam-2 vol. 1 p. 798}
 
-## Wars with Sanjar
-After a first rebellion, Sanjar defeated Atsiz at Hazarasp on 15 November 1138 (10 Rabi' I 533 AH); Atsiz's son was taken and executed. Sanjar set his nephew Sulayman ibn Muhammad on the Khwarazmian throne, but in the next year Atsiz drove him out with the help of the townspeople and took Bukhara. He submitted to Sanjar again in 1141, but after Sanjar's defeat by the Kara Khitay at Qatwan (9 September 1141) Atsiz rebelled, took Marw (19 November 1141) and Nishapur (May 1142). By 1143-4 Sanjar forced him to recognise his authority once more, and after a third defection, which included the murder of Sanjar's envoy, the sultan let him keep his position following the capture of Hazarasp in January 1148 and the siege of Gurgenj. {cite:encyclopaedia-of-islam-2 vol. 1 p. 798-799}
+## Konflik dengan Singer
+Setelah pemberontakan pertama, Sanjar mengalahkannya di Hazarasp pada 15 November 1138 M (10 Rabi' al-Awwal 533 H), menangkap putra Atsiz, dan mengeksekusinya. Sanjar menempatkan keponakannya Suleiman ibn Muhammad di takhta Khwarezm, tetapi Atsiz mengusirnya tahun berikutnya dengan bantuan penduduk kota dan merebut Bukhara. Ia kemudian menyerah kembali kepada Sanjar pada 1141 M, tetapi setelah kekalahan Sanjar di Qaraghtai di Qatwan (9 September 1141 M), Atsiz memberontak dan merebut Merv (19 November 1141) dan Nishapur (Mei 1142). Pada tahun 1143-1144 M, Sanjar memaksanya untuk mengembalikan otoritasnya, tetapi setelah pemberontakan ketiganya, yang termasuk pembunuhan utusan Sanjar, Sultan meninggalkannya setelah merebut Hazarasp pada Januari 1148 dan mengepung Gurjanj. {cite:encyclopaedia-of-islam-2 vol. 1 p. 798-799}
 
-## Last years and legacy
-Atsiz remained loyal to Sanjar after the sultan was captured by the Oghuz in 548 AH (1153), and was promised the fortress of Amul (Chardjuy) and others. When Sanjar escaped from captivity, Atsiz sent him a congratulation and appeared before him at Nasa in 551 AH (1156), but died shortly afterwards at Khabushan on the Atrek on 9 Jumada II 551 AH (30 July 1156). Despite his reverses, he secured the power of the Khwarazmian state against the Saljuqs and the Kara Khitay, and laid the foundation of its position as a great power that lasted until the Mongol invasion. {cite:encyclopaedia-of-islam-2 vol. 1 p. 799}
+## Kehidupan kemudian dan warisan
+Atsiz tetap setia kepada Sinjar setelah ia ditangkap oleh Ghuz pada tahun 548 H (1153 M), dan janji-janji dibuat kepadanya di Benteng Amol (Jarjui) dan tempat lain. Ketika Sinjar melarikan diri dari tawanan, Atsiz mengirimkan ucapan selamat hangat kepadanya dan muncul di hadapannya di Nisa pada 551 H (1156 M), namun ia meninggal tak lama kemudian di Khabushan pada Atrak pada 9 Jumada al-Akhirah 551 H (30 Juli 1156 M). Meski mengalami kemunduran, ia tetap mempertahankan otoritas negara Khwarazmian melawan Seljuk dan Karakhtay serta menetapkan statusnya sebagai negara besar yang bertahan hingga invasi Mongol. {cite:encyclopaedia-of-islam-2 vol. 1 p. 799}

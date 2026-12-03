@@ -2,20 +2,21 @@
 id: person/cevdet-yilmaz
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/cevdet-yilmaz.md}
 ---
 
 ## Summary
 
-Cevdet Yılmaz (born 1967) is a Turkish politician who has been Vice President of Turkey since June 2023 {cite:wikipedia-cevdet-yilmaz-en} {cite:wikipedia-cevdet-yilmaz-tr}.
+Cevdet Yilmaz (lahir 1967) adalah seorang politikus Turki yang menjabat sebagai Wakil Presiden sejak Juni 2023. {cite:wikipedia-cevdet-yilmaz-en} {cite:wikipedia-cevdet-yilmaz-tr}.
 
-## Life
+## Kehidupannya
 
-Yılmaz was born on 1 April 1967 in Şabanköy, Bingöl, to a Zaza family; the Turkish article names his parents as Kemal and Fatma {cite:wikipedia-cevdet-yilmaz-en} {cite:wikipedia-cevdet-yilmaz-tr}. He finished high school in Bingöl in 1983, graduated with high honours in public administration from Middle East Technical University in 1988, took a master's in international relations at the University of Denver in 1994 and a doctorate in political science and public administration at Bilkent University {cite:wikipedia-cevdet-yilmaz-en} {cite:wikipedia-cevdet-yilmaz-tr}.
+Yilmaz lahir pada 1 April 1967 di Shabankköy, Pinkel, dari keluarga Zazi; artikel Turki tersebut menyebut orang tuanya Kemal dan Fatma {cite:wikipedia-cevdet-yilmaz-en} {cite:wikipedia-cevdet-yilmaz-tr}. Ia menyelesaikan pendidikan menengahnya di Bingle pada tahun 1983, lulus dengan predikat cum laude di bidang Administrasi Publik dari Middle East Technical University pada tahun 1988, meraih gelar master Hubungan Internasional dari University of Denver pada tahun 1994, dan gelar PhD di bidang Ilmu Politik dan Administrasi Publik dari Bilkent University {cite:wikipedia-cevdet-yilmaz-en} {cite:wikipedia-cevdet-yilmaz-tr}.
 
-## Work
+## Karya-karyanya
 
-Yılmaz joined the State Planning Organization in 1989 and became its Director General of EU Relations in 2003 {cite:wikipedia-cevdet-yilmaz-en}. Elected to parliament for Bingöl in 2007, he became a minister of state in May 2009 and Minister of Development in July 2011, served as deputy prime minister in the interim election government of August to November 2015, and returned to the development ministry until 2016 {cite:wikipedia-cevdet-yilmaz-en} {cite:wikipedia-cevdet-yilmaz-tr}. He chaired parliament's Planning and Budget Commission from 2020, and on 3 June 2023 President Erdoğan appointed him Vice President of Turkey {cite:wikipedia-cevdet-yilmaz-en} {cite:wikipedia-cevdet-yilmaz-tr}. No text read for this record names a faith for Yılmaz himself - his Zaza origin is ancestry, not attestation - so his faith is recorded as unknown {cite:wikipedia-cevdet-yilmaz-en} {cite:wikipedia-cevdet-yilmaz-tr} {cite:wikipedia-cevdet-yilmaz-ar} {cite:wikidata-cevdet-yilmaz}.
+Yilmaz bergabung dengan Otoritas Perencanaan Negara pada tahun 1989 dan menjadi Direktur Jenderal untuk Hubungan Uni Eropa pada tahun 2003 {cite:wikipedia-cevdet-yilmaz-en}. Ia terpilih sebagai deputi untuk Pinkel pada tahun 2007, menjadi Menteri Negara pada Mei 2009, Menteri Pembangunan pada Juli 2011, dan Wakil Perdana Menteri dalam pemerintahan pemilihan dari Agustus hingga November 2015, kemudian kembali ke Kementerian Pembangunan hingga 2016 {cite:wikipedia-cevdet-yilmaz-en} {cite:wikipedia-cevdet-yilmaz-tr}. Ia memimpin Komite Perencanaan dan Anggaran Parlemen sejak 2020, dan pada 3 Juni 2023, Presiden Erdoğan mengangkatnya sebagai Wakil Presiden {cite:wikipedia-cevdet-yilmaz-en} {cite:wikipedia-cevdet-yilmaz-tr}. Tidak ada teks yang dibaca dari catatan ini yang menyebut Lilmaz sendiri sebagai agama — asal-usulnya dari silsilah Zazi, bukan kesaksian — sehingga catatan agamanya tidak diketahui {cite:wikipedia-cevdet-yilmaz-en} {cite:wikipedia-cevdet-yilmaz-tr} {cite:wikipedia-cevdet-yilmaz-ar} {cite:wikidata-cevdet-yilmaz}.
 
 ## Sources
 

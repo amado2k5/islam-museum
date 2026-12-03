@@ -2,7 +2,8 @@
 id: person/batikin-al-armani
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/batikin-al-armani.md}
 ---
 ## Overview
-The amir Shams al-Din Abu'l-Fada'il Batikin the Armenian (d. 640 Baghdad); a mamluk of the mother of Caliph al-Nasir li-Din Allah, he served as deputy of Irbil under al-Mustansir for a long stretch; when the Tatars took Irbil in late 634 he returned to Baghdad and died there {cite:wafayat-ayan}.
+Pangeran Shams al-Din Abu al-Fada'il Batkin si Armenia (wafat 640 H di Baghdad); Mamluk, ibu dari Khalifah Imam al-Nasir li-Din Allah, menjabat sebagai wakil Erbil atas nama al-Mustansir Billah dan tinggal untuk sementara waktu. Ketika Tatar menguasai Erbil pada akhir 634 H, ia kembali ke Baghdad dan meninggal di sana {cite:wafayat-ayan}.

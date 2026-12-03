@@ -2,13 +2,14 @@
 id: person/baltaoghlu
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/baltaoghlu.md}
 ---
 ## Overview
-Baltaoglu, the Ottoman fleet commander at the siege of Constantinople in 857/1453.
+Baltaoglu, komandan armada Ottoman selama pengepungan Konstantinopel pada tahun 857/1453.
 
-## The sea fight
-When European ships tried to reach the gulf, Mehmed sent him word: 'Take those ships or sink them — and if you fail, do not return to me alive.' His fleet could not stop them despite great efforts {cite:dawlat-uthmaniyya-salabi p. 97}.
+## Pertempuran Laut
+Ketika kapal-kapal Eropa mencoba mencapai Teluk, Mohammed mengirimkan pesan: 'Ambil kapal-kapal itu atau tenggelamkan — dan jika gagal, jangan kembali hidup-hidup.' Meski telah berusaha keras, armadanya tidak dapat menghentikan mereka {cite:dawlat-uthmaniyya-salabi p. 97}.
 
-## The dismissal
-The angry sultan dismissed and berated him as a coward; Baltaoglu lifted his turban's edge from his wounded eye: 'I face death steadfastly — but it grieves me to die under such an accusation.' Mehmed saw the man had excuse enough, contented himself with the dismissal, and put Hamza Pasha in his place {cite:dawlat-uthmaniyya-salabi p. 97}.
+## Pemecatan
+Sultan yang marah mengusirnya dan menegurnya sebagai pengecut; Beltaoglu mengangkat tepi sorban dari matanya yang terluka dan berkata: 'Aku menghadapi kematian dengan mantap — tapi aku sedih mati di bawah tuduhan seperti itu.' Mehmed melihat pria itu sudah cukup beralasan, jadi ia memilih untuk memberhentikan dan menempatkan Hamza Pasha di tempatnya {cite:dawlat-uthmaniyya-salabi p. 97}.
