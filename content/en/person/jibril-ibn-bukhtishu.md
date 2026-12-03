@@ -2,13 +2,14 @@
 id: person/jibril-ibn-bukhtishu
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jibril-ibn-bukhtishu.md}
 ---
 
 ## Overview
-Jibra'il ibn Bakhtishu ibn Jurjis, a physician who studied in the hospital of Jundishapur and served the caliphs, among them al-Rashid. He was born and lived in Jundishapur, and died around 215 AH. {cite:mawsuat-a3lam-ulama-adaba}
+Jibril ibn Bakhtisho ibn Jirjis, seorang dokter yang belajar di rumah sakit Gundeshapur dan melayani para khalifah, termasuk Al-Rashid. Ia lahir dan tinggal di Gundeshapur, dan meninggal sekitar tahun 215 H. {cite:mawsuat-a3lam-ulama-adaba}
 
-## The story of the fish
-Al-Mas'udi relates that a fish was brought as a gift to al-Rashid from al-Hira, and Jibra'il prevented him from eating it. He placed pieces of it in three cups: over the first he poured wine, over the second water with ice, and he mixed the third with the colours of food. {cite:muruj-al-dhahab p.332-333}
+## Kisah Ikan
+Al-Mas'udi menceritakan bahwa seekor ikan membawa hadiah kepada Al-Rashid dari Al-Hirah, tetapi Gabriel melarangnya memakannya. Ia menaruh potongan-potongan ikan itu ke dalam tiga cangkir: yang pertama dituangkan dengan anggur, yang kedua dengan es, dan yang ketiga dicampur dengan pewarna makanan. {cite:muruj-al-dhahab p.332-333}
 
-When al-Rashid awoke, he found that the piece over which wine had been poured had broken up, that in the water had swollen, and that the one mixed with food had changed its smell and caused him a lethargy. He sent Jibra'il five thousand dinars and said: "Who would blame me for loving this man?" {cite:muruj-al-dhahab p.332-333}
+Ketika Al-Rashid terbangun, ia mendapati bahwa sepotong anggur yang dituangkan di atasnya telah pecah, yang di air membengkak, dan potongan yang dicampur dengan makanan telah mengubah baunya sehingga membuatnya lesu. Ia mengirimkan Gabriel lima ribu dinar dan berkata, "Siapa yang menyalahkanku karena mencintai pria ini?" {cite:muruj-al-dhahab p.332-333}

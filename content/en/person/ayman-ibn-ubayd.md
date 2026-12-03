@@ -2,16 +2,17 @@
 id: person/ayman-ibn-ubayd
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ayman-ibn-ubayd.md}
 ---
 
-## Summary
-Son of [[person/umm-ayman|Umm Ayman]], the Prophet's nurse, and brother of Usama ibn Zayd by his mother; an Abyssinian-Qurashi Companion who stood firm with the Prophet when the people scattered in the narrows of [[place/wadi-hunayn|Hunayn]], fighting before him until martyred {cite:ibn-hisham-saqqa pp. 88, 101}.
+## Ringkasan
+Anak [[person/umm-ayman|Um Ayman]], pengasuh Nabi dan saudara Usama ibn Zaid dari ibunya; sahabat Abyssinian-Qurashi, yang berdiri teguh bersama Nabi ketika orang-orang tercerai-berai dalam kesusahan [[place/wadi-hunayn|nostalgia]], berjuang di hadapannya hingga ia menjadi martir {cite:ibn-hisham-saqqa pp. 88, 101}.
 
-## His gallantry and martyrdom
-When Hawazin's ambush struck and the people fell back at the battle's start, Ayman ibn Ubayd was among the few who held firm around the Prophet, gathering round him at his mount, and kept defending with his sword until he fell a martyr in the valley of Hunayn {cite:ibn-hisham-saqqa pp. 88, 101}.
+## Keberanian dan kemartiran
+Ketika penyergapan Hawazin terjadi dan rakyat mundur di awal pertempuran, Ayman ibn Ubaid termasuk sedikit orang yang tetap teguh di sekitar Nabi, berkumpul di sekelilingnya di atas kudanya, dan terus bertahan dengan pedangnya hingga ia menjadi martir di Wadi Hunayn {cite:ibn-hisham-saqqa pp. 88, 101}.
 
-Ibn Ishaq names him at the head of that day's martyrs of Banu Hashim and their allies {cite:ibn-hisham-saqqa 4/101}.
+Ibn Ishaq mengenangnya sebagai pemimpin para martir Banu Hashim dan sekutunya pada hari itu. {cite:ibn-hisham-saqqa 4/101}.
 
 ## For young visitors
-The son of the noble nurse Umm Ayman stood like a shield defending the Prophet bravely on the day of Hunayn until he won martyrdom.
+Putra perawat bangsawan um Ayman berdiri sebagai perisai dan dengan gagah berani membela Nabi pada hari Hunayn hingga ia berhasil mengalahkan martir.

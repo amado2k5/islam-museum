@@ -2,9 +2,10 @@
 id: person/lamii-celebi
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/lamii-celebi.md}
 ---
-## Summary
-Lamii Celebi: Ottoman poet, linked in the museum's record to Bursa. The Biblissima record places his life between 1473 and 1532. {cite:biblissima Q10897}
+## Ringkasan
+Lami Çelebi: Penyair Ottoman, terkait dalam catatan Museum Bursa. Catatan Alkitab menempatkan kehidupannya antara tahun 1473 dan 1532. {cite:biblissima Q10897}
 ## In the sources
-The Biblissima record gives the form of name «Mahmud Çelebi Lami'î» together with the two dates above; it is an open authority record and carries no narrative of his life. His entry in the biographical dictionaries has not yet been read on the page, so no detail of his upbringing, teachers or writings is given here beyond the above; those are to be added from those books. {cite:biblissima Q10897}
+Catatan Alkitab memuat nama 'Mahmoud Çelebi Lamie' dengan dua tanggal yang disebutkan di atas; catatan ini adalah referensi terbuka dan tidak memuat catatan tentang kehidupannya. Entri dalam kamus biografi belum pernah dibaca di halaman, sehingga tidak ada rincian tentang masa kecilnya, guru, atau tulisannya di sini kecuali yang di atas; buku-buku ini harus ditambahkan dari buku-buku tersebut. {cite:biblissima Q10897}

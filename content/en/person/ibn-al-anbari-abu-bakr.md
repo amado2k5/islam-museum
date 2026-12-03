@@ -2,15 +2,16 @@
 id: person/ibn-al-anbari-abu-bakr
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-anbari-abu-bakr.md}
 ---
-## Summary
-Abu Bakr Muhammad b. al-Qasim b. Muhammad b. Bashshar al-Anbari the grammarian; the signpost of his time in adab and its greatest memoriser — truthful, trustworthy, devout. {cite:wafayat-ayan}
+## Ringkasan
+Abu Bakr Muhammad ibn al-Qasim ibn Muhammad ibn Bashar al-Anbari, seorang ahli tata bahasa; ia adalah tokoh terkemuka dalam sastra pada zamannya, yang paling dihafal, serta ia jujur dan dapat dipercaya. {cite:wafayat-ayan}
 
-## Works
-His works treat the sciences of the Qur'an, rare hadith, the difficult, waqf and ibtida', a refutation of dissenters from the public mushaf, *al-Zahir*, *Khalq al-insan*, *Khalq al-faras*, *al-Amthal*, *al-Maqsur wa'l-mamdud*, *al-Mu'annath wa'l-mudhakkar*, a *Gharib al-hadith* said to fill 45,000 sheets, a commentary on *al-Kafi* of about a thousand sheets, *al-Iqa'at*, *al-Addad* and *al-Jahiliyyat*. {cite:wafayat-ayan}
+## Karya-karyanya
+Di antara karya-karyanya adalah ilmu Al-Qur'an, hadits langka, kesulitan, jeda, permulaan, penolakan terhadap mereka yang menentang Mushaf rakyat biasa, Kitab al-Zahir, penciptaan manusia, penciptaan kuda, perisalan, al-maqsur, ayat maskulin, feminin dan maskulin, hadis langka yang dikatakan memiliki empat puluh lima ribu halaman, komentar tentang al-Kafi sekitar seribu halaman, ritme, antonim, dan periode pra-Islam. {cite:wafayat-ayan}
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.), in its entry ANBARI, ABU BAKR (by C. Brockelmann), describes him as a disciple both of his father and of Tha'lab. He lectured in the same mosque during his father's lifetime and was famous for a phenomenal memory and for abstemiousness. He died in Dhu 'l-Hijja 328 (October 940). {cite:encyclopaedia-of-islam-2 vol. 1 p. 508}
+Ensiklopedia Islam (edisi kedua), dalam entri "Al-Anbari, Abu Bakr" oleh K. Brockelmann, menggambarkannya sebagai murid baik dari ayahnya maupun si rubah. Ia biasa memberikan pelajaran di masjid sendiri selama masa hidup ayahnya dan terkenal karena hafalan dan asketisisme yang luar biasa. Ia meninggal di Dhu al-Hijjah pada tahun 328 H (Oktober 940 M). {cite:encyclopaedia-of-islam-2 vol. 1 p. 508}
 
-Of his works the following survive: al-Addad, edited by Houtsma (Leiden 1881); al-Zahir; al-Idah fi 'l-Waqf wa 'l-Ibtida'; a treatise on the Qur'anic passages where ta' is written for ha'; al-Mukhtasar fi dhikr al-alifat; and al-Mudhakkar wa 'l-mu'annath. Parts of his commentary on the Mu'allaqat were published by O. Rescher (Tarafa, Istanbul 1911; 'Antara; Zuhayr). Ibn al-Athir names his Gharib al-Hadith among his sources. {cite:encyclopaedia-of-islam-2 vol. 1 p. 508}
+Di antara karya-karya yang masih ada adalah: "Al-Addad" (diterbitkan oleh Hotsma, Leiden 1881), "Al-Zahir," "Al-Idah fi al-Waqf wa al-Ibtida'," sebuah risalah tentang ayat-ayat Al-Qur'an di mana ta' ditulis menggantikan ha, "Al-Mukhtasar fi Dhikr al-Alfat," dan "The Masculine and Feminine." Sebagian komentarnya atas Mu'allaqat diterbitkan oleh Risher (Tarfa, Istanbul 1911; dan Antarah; dan Zuhair). Ibn al-Athir menyebutkan bukunya "Gharib al-Hadith" di antara sumbernya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 508}

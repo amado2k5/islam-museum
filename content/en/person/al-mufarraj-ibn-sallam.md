@@ -2,13 +2,14 @@
 id: person/al-mufarraj-ibn-sallam
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mufarraj-ibn-sallam.md}
 ---
 ## Overview
-Al-Mufarraj ibn Sallam, written in one copy "al-Mufarrakh", who rose in the great land after Khalfun the Berber. {cite:futuh-buldan-maarif-1407 p. 328}
+Al-Mufarrij ibn Al-Sulam, yang menulis dalam satu salinan "Al-Mufrakh," yang muncul di tanah besar setelah khalifah Barbary. {cite:futuh-buldan-maarif-1407 p. 328}
 
-## The conquest and the death
-Al-Baladhuri says that he took twenty-four fortresses and seized them. He wrote to the postal officer in Egypt asking that the imam confirm his governorship over his district, so that he might leave the limits of the usurpers. He built a congregational mosque, then his companions rioted against him and killed him. {cite:futuh-buldan-maarif-1407 p. 328} See [[event/al-mufarraj-fortresses|the fortresses of al-Mufarraj]].
+## Penaklukan dan Kematian
+Al-Baldhuri mengatakan ia merebut dua puluh empat benteng dan merebutnya. Ia menulis surat kepada petugas pos di Mesir, meminta Imam untuk menegaskan pemerintahannya atas wilayahnya agar ia dapat meninggalkan perbatasan para penjajah. Ia membangun masjid komunal, lalu para sahabatnya memberontak dan membunuhnya. {cite:futuh-buldan-maarif-1407 p. 328} lihat [[event/al-mufarraj-fortresses|Benteng Al-Mufarij]].
 
-## Notes for researchers
-- The data give no date for his time, and it needs an additional source.
+## Catatan untuk Peneliti
+- Data tidak memberikan tanggal untuk waktunya dan memerlukan sumber tambahan.

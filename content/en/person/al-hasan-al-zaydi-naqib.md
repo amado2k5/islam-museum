@@ -2,7 +2,8 @@
 id: person/al-hasan-al-zaydi-naqib
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-hasan-al-zaydi-naqib.md}
 ---
-## Overview
-Abu Tammam al-Hasan b. 'Ali b. 'Abd al-Wahhab b. Sulayman al-Zaydi (d. c. 384), naqib of the 'Abbasids and sahib al-salat; the first to combine the salat-office and the niqaba in 380 — his son Abu'l-Hasan, surnamed Nizam al-hadratayn, was appointed over the salat and invested for him. {cite:muntazam-ibn-al-jawzi j.7 p.179}
+## Summary
+Abu Tammam al-Hasan ibn Ali ibn Abd al-Wahhab ibn Sulayman al-Zaydi (d. around 384 AH), the leader of the Abbasids and the master of prayer; he was the first to combine prayer and syndication in the year 380 AH, and his son Abu al-Hasan, nicknamed Nizam al-Hadratain, succeeded him in prayer and removed the position of head of prayer. {cite:muntazam-ibn-al-jawzi j.7 p.179}

@@ -2,11 +2,11 @@
 id: person/irbili-muhammad-ibn-ali
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/irbili-muhammad-ibn-ali.md}
 ---
+## Ringkasan
+Abu al-Ma'ali Badr Shams al-Din Muhammad ibn Ali ibn Ahmad al-Irbili al-Mawsili adalah seorang ulama dari Mosul pada abad kedelapan H, seorang ulama dalam bidang hukum dan sastra Islam. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Overview
-Abu al-Ma'ali Badr Shams al-Din Muhammad ibn Ali ibn Ahmad al-Irbili al-Mawsili, a scholar from Mosul in the eighth century AH, among the people of religious learning and letters. {cite:mawsuat-a3lam-ulama-adaba}
-
-## Dates of life
-The encyclopaedia gives his birth as 686 AH (1287 CE) and his death as 755 AH (1354 CE). The two dates come from one source, so they need a second source. {cite:mawsuat-a3lam-ulama-adaba}
+## Riwayat hidupnya
+Ensiklopedia menyebutkan kelahirannya pada tahun 686 H (1287 M) dan kematiannya pada 755 H (1354 M). Kedua tanggal tersebut berasal dari sumber yang sama, sehingga memerlukan sumber kedua. {cite:mawsuat-a3lam-ulama-adaba}

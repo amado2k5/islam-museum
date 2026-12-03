@@ -2,23 +2,27 @@
 id: person/abdullah-ibn-amr-ibn-al-as
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdullah-ibn-amr-ibn-al-as.md}
 ---
 
 ## Summary
-[[person/abdullah-ibn-amr-ibn-al-as|Abdullah ibn Amr ibn al-As]] ibn Wa'il al-Sahmi al-Qurashi; his kunya per most is Abu Muhammad, or Abu Abd al-Rahman, and Abu Nu'aym tells a saying that it was Abu Nasir {cite:ibn-hajar-isaba p. 922}. His mother was Rayta bint Munabbih ibn al-Hajjaj al-Sahmiyya {cite:ibn-hajar-isaba p. 922}.
+[[person/abdullah-ibn-amr-ibn-al-as|Abdullah bin Amr bin Al-As]] ibn Wa'il al-Sahmi al-Qurashi, his kunya is Abu Muhammad according to most people, and it is also said: Abu Abd al-Rahman. Abu Nu'aym narrated that his kunya is Abu Nusayr {cite:ibn-hajar-isaba p.922}. His mother is Rita bint Munabbih bin Al-Hajjaj Al-Sahmi {cite:ibn-hajar-isaba p.922}.
 
 ## His name
-It is said his name was al-As and the Prophet changed it {cite:ibn-hajar-isaba p. 922}. Abu Zur'a al-Dimashqi relates from Abdullah ibn al-Harith ibn Jaz' that they attended a funeral with the Prophet, who asked each his name; they said: al-As — and he said: "you are servants of God" {cite:ibn-hajar-isaba p. 922}.
+It is said that his name was Al-Aas, so the Prophet changed him {cite:ibn-hajar-isaba p.922}. Abu Zur'ah al-Dimashqi narrates from Abdullah ibn al-Harith ibn Juz' that they attended a funeral with the Prophet. The Prophet asked each of them his name, and they said: Al-As. He said: "You are servants of Allah." {cite:ibn-hajar-isaba p.922}.
 
-## His transmission and writing
-He related much from the Prophet, and from Umar, Abu al-Darda', Mu'adh, Ibn Awf and his father [[person/amr-ibn-al-as|Amr ibn al-As]] {cite:ibn-hajar-isaba p. 922}. In Bukhari from [[person/abu-hurayra|Abu Hurayra]]: "I know none of the Messenger of God's companions more copious in hadith than me — except Abdullah ibn Amr, for he used to write" {cite:ibn-hajar-isaba p. 922}.
+## His Novel and Writing
+He narrated extensively from the Prophet, from Umar, Abu al-Darda, Mu'adh, Ibn Awf, and from his father. [[person/amr-ibn-al-as|Amr ibn al-As]] {cite:ibn-hajar-isaba p.922}. And in Al-Bukhari about [[person/abu-hurayra|Abu Huraira]]: "I find among the companions of the Messenger of Allah more hadith than I do except what was from Abdullah ibn Amr, for he used to write." {cite:ibn-hajar-isaba p.922}.
 
-## His conversion
-Ibn Sa'd said he became Muslim before his father; it is said only twelve years lay between their births. Ibn Yunus asserted twenty years between them, and al-Waqidi said Abdullah became Muslim before his father {cite:ibn-hajar-isaba p. 922}.
+## His Islam
+Ibn Sa'd said: He embraced Islam before his father, and it is said: there were only twelve years between their two children. Ibn Yunus asserted that there were twenty years between them, and al-Waqidi said: Abdullah embraced Islam before his father {cite:ibn-hajar-isaba p.922}.
 
 ## His story in worship
-In the two Sahihs is Abdullah ibn Amr's story with the Prophet: his forbidding him to persist in night prayer and daytime fasting, ordering him to fast alternate days and read the Qur'an every three. In some transmissions: when he grew old he used to say, "would that I had accepted the Messenger of God's concession" {cite:ibn-hajar-isaba p. 922}.
+In the two Sahihs, the story of Abdullah ibn Amr with the Prophet forbidding him from regularly praying at night and fasting during the day, and commanding him to fast day after day and to recite the Qur'an every three days. In some narrations, when he grew older, he would say: "I wish I had accepted the permission of the Messenger of Allah." {cite:ibn-hajar-isaba p.922}.
 
-## His description and death
-Al-Tabari said: it was said he was tall, reddish, thick-calved, white-headed and bearded, and went blind late in life {cite:ibn-hajar-isaba p. 922}. Al-Waqidi said he died in Syria in year sixty-five aged seventy-two {cite:ibn-hajar-isaba p. 923}. The place of his death is disputed — Mecca, or al-Ta'if, or Egypt where he was buried in his house; and Bukhari tells a saying that he died in year sixty-nine {cite:ibn-hajar-isaba p. 923}.
+## Description and Death
+Al-Tabari said: It is said he was tall, red, with great legs, white head and beard, and blind in his later years {cite:ibn-hajar-isaba p.922}. Al-Waqidi said: He died in Syria in the year sixty-five at the age of seventy-two {cite:ibn-hajar-isaba p.923}. There is disagreement about the place of his death: in Mecca, some say in Taif, others in Egypt, and he was buried in his home. Al-Bukhari reported that he died in the year sixty-nine {cite:ibn-hajar-isaba p.923}.
+
+## In the Encyclopedia of Islamic Content
+The card mentions that Abu Muhammad al-Qurashi al-Sahmi was one of the devout scholars, who embraced Islam and emigrated after the year 7, participated in some expeditions, and received much knowledge from the Prophet. His death is dated to the year 65 {cite:islamenc 108/10249}.

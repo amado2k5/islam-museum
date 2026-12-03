@@ -2,19 +2,20 @@
 id: person/abu-burda-ibn-abi-musa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-burda-ibn-abi-musa.md}
 ---
-## Overview
-Abu Burda ibn Abi Musa al-Ash'ari, a Successor who transmitted from his father [[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]] the hadith of the "bit'" and the "muzr", in which every intoxicant is forbidden. It is the forty-sixth hadith of Ibn Rajab's additions to the Forty. {cite:ibn-rajab-jami-ulum-hikam p.881}
+## Summary
+Abu Burda ibn Abi Musa al-Ash'ari Tabi'i, who narrates from his father [[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]] The hadith of Al-Bata' and Al-Mizr, in which every intoxicant is forbidden. It is the forty-sixth hadith among Ibn Rajab's additions to 'Al-Arba'in'. {cite:ibn-rajab-jami-ulum-hikam p.881}
 
-## The hadith
-The entry says that al-Bukhari (4343) and Muslim (1733) transmitted it. In the report he was asked about the "bit'" and said it is honey-wine, and the "muzr" is barley-wine. {cite:ibn-rajab-jami-ulum-hikam p.881}
+## Hadith
+The article mentions that Al-Bukhari (4343) and Muslim (1733) narrated it. In the narration, he was asked about the 'Mut'a' and said it is honey wine, and that 'al-mazar' is barley wine. {cite:ibn-rajab-jami-ulum-hikam p.881}
 
 ## Note
-The summary notes that al-Mas'udi calls him Amir and makes him a Kufan who died in the days of Yazid ibn Abd al-Malik, but "Meadows of Gold" is not among the sources of this entity. This needs an additional source.
+The summary of the data indicates that al-Mas'udi calls him 'Amir and makes him a Kufya'. He died during the days of Yazid ibn Abd al-Malik, but 'Muruj al-Dhahab' is not listed in the sources of this entity. An additional source is needed.
 
-## Encyclopaedia of Islam: the accepted account
-Amir ibn Abi Musa, Abu Burda, is according to the accepted opinion one of the first of Kufa. Apart from being a son of Abu Musa al-Ash'ari, little that can be considered authentic is known of his life and work. As a member of the aristocracy he was appointed to the treasury (Ibn Sa'd). He appears among the notables of Kufa in 51 AH (671), giving evidence against the followers of Hujr ibn 'Adi (printed as Hudir in the scan), and in 76 AH (695-696) doing homage to the Kharijite insurgent Shabib ibn Yazid. He is generally taken to have been qadi of Kufa, but early sources give contradictory reports of the circumstances of his appointment, of his predecessor and successor, and of the length of his tenure. {cite:encyclopaedia-of-islam-2 vol. 1 p. 742-743}
+## Islamic Encyclopedia: The Accepted Narration
+Amir ibn Abi Musa, Abu Burda, is considered one of the earliest scholars of Kufa. Apart from being the son of Abi Musa al-Ash'ari, little is known about him. He was among the nobles and was appointed over the public treasury (Ibn Sa'd). Among the notables of Kufa, in 51 AH (671 CE), he testified against the followers of Hujr ibn 'Adi (mentioned in the survey as 'Hajar'), and in 76 AH (695-696 CE), he pledged allegiance to the outsider Shabib ibn Yazid. It is generally believed that he was the judge of Kufa, but early sources conflict regarding the circumstances of his appointment, his predecessors and successors, and the length of his rule. {cite:encyclopaedia-of-islam-2 vol. 1 p. 742-743}
 
-## Encyclopaedia of Islam: death and the traditional figure
-Abu Burda died in 103 AH (721-722), or, by another account, in 101 AH (722-723), at an advanced age. The entry holds that the traditional biography reflects an absence of positive information, combined with the wish to fit his name into a fictitious picture of the early development of Islamic law and justice. He played no part in forming the doctrine of the school of Kufa. Anecdotes about his judgements, about the Prophet's instructions to Mu'adh and about 'Umar's instructions on justice appear late. His reputation as a traditionist grew because his name was used in "family isnads", which authenticated sayings his father was claimed to have related; his son Bilal became qadi of Basra. {cite:encyclopaedia-of-islam-2 vol. 1 p. 742-743}
+## Islamic Encyclopedia: Death and Traditional Personality
+Abu Burda died in 103 AH (721-722 CE), or 101 AH (722-723 CE), according to another account, at an advanced age. The material considers that the traditional biography reflects the absence of positive information, with a desire to present his name in an imagined image of the development of Islamic jurisprudence and judiciary. He had no role in forming the school of thought among the people of Kufa. The anecdotes attributed to his rulings, the Prophet's advice to Mu'adh, and Umar's judicial advice are late. His status as a hadith narrator grew because his name was used in 'family chains' that document statements he claimed his father had narrated; his son Bilal was a judge in Basra. {cite:encyclopaedia-of-islam-2 vol. 1 p. 742-743}

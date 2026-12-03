@@ -2,19 +2,20 @@
 id: person/dawud-al-antaki
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dawud-al-antaki.md}
 ---
 
-## Overview
-Dawud ibn Umar al-Antaki was an Arab physician from Antioch, called "the blind" because he was blind in one eye, and he lived in the tenth century AH. {cite:mawsuat-a3lam-ulama-adaba}
+## Ringkasan
+Dawud ibn Umar al-Antaki adalah seorang tabib Arab dari Antiokhia, dijuluki 'al-Dareer' karena ia bisu, dan ia hidup pada abad kesepuluh H. {cite:mawsuat-a3lam-ulama-adaba}
 
-## His death
-According to the encyclopaedia, he died in 1008 AH (1600 CE). {cite:mawsuat-a3lam-ulama-adaba}
+## Kematiannya
+Menurut ensiklopedia, ia meninggal pada tahun 1008 H (1600 M). {cite:mawsuat-a3lam-ulama-adaba}
 
-## Note
-The data holds no details of his writings or his teachers; an additional source is needed.
+## Catatan
+Data tersebut tidak memberikan rincian tentang tulisan dan gurunya; sumber tambahan diperlukan.
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.) entry on Dawud al-Antaki, whose heading is garbled in the harvest, describes a physician born at Antioch, son of the 'rais' of the village of Karyat Sidi Habib al-Najjar. Though blind, he undertook long journeys, which took him into Asia Minor, where on a Persian physician's advice he learnt Greek so as to study the sources of medical science in the original texts. He later lived at Damascus and Cairo and died at Mecca in 1008/1599, less than a year after his pilgrimage. {cite:encyclopaedia-of-islam-2 vol. 1 p. 540}
+Ensiklopedia Islam (edisi kedua) menyebutkan Dawud al-Antaki, yang judul entrinya dalam kutipan tersebut dipelintir. Ia adalah seorang dokter yang lahir di Antiokhia, putra dari 'kepala desa' Kiriya Sidi Habib al-Najjar. Meski sudah menjadi paman, ia melakukan perjalanan panjang ke Asia Kecil, di mana ia belajar bahasa Yunani atas saran seorang dokter Persia yang menyembuhkannya dari penyakit panjang, sehingga ia mempelajari sumber kedokteran dalam teks aslinya. Ia kemudian tinggal di Damaskus dan Kairo, dan meninggal di Mekah pada tahun 1008 H (1599 M), kurang dari setahun setelah ziarahnya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 540}
 
-His handbook of medicine, Tadhkirat Uli 'l-albab wa 'l-jami' li 'l-'ajab al-'ujab, follows Ibn al-Bayṭar, and was printed in Cairo in 1890-1891. He also edited, under the title Tazyin al-aswaq, the work on love of Muhammad al-Sarradi (d. 500/1106), since the art of love was then treated as an appendix to medicine. He wrote short monographs, among them on the use of astrology in medicine. {cite:encyclopaedia-of-islam-2 vol. 1 p. 540}
+Bukunya tentang kedokteran, 'Tadhkirat Uli al-Albab wa al-Jami' lil-'Aajab al-'Ajab, mengikuti kisah Ibn al-Baytar dan dicetak di Kairo pada tahun 1308–1309 H (1890–1891 M). Ia mengedit buku 'Al-Hubb karya Muhammad al-Saradi (wafat 500 H / 1106 M' dengan judul 'Tayzin al-Aswaq'), karena seni cinta dianggap sebagai lampiran dalam dunia kedokteran. Ia juga menulis risalah pendek, beberapa di antaranya berkaitan dengan penggunaan astronomi dalam bidang kedokteran. {cite:encyclopaedia-of-islam-2 vol. 1 p. 540}

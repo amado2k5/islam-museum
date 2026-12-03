@@ -2,10 +2,13 @@
 id: person/abd-al-wahid-ibn-ashir
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abd-al-wahid-ibn-ashir.md}
 ---
 ## Overview
-Abd al-Wahid ibn Ahmad ibn Ali ibn Ashir al-Ansari was a jurist who also composed verse. He was of Andalusian origin, grew up in Fez and died there at the age of fifty {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 175}. The entry gives his years as 990 to 1040 AH, 1582 to 1631 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 175}.
 
-## His works
-Al-Zirikli says he left several works, among them 'al-Murshid al-Mu'in ala al-Daruri min Ulum al-Din', printed, a versified text of Maliki jurisprudence; a rhymed poem on 'Amal al-Rub' al-Mujib'; 'Tanbih al-Khillan', printed, on the science of the orthography of the Qur'an; 'Fath al-Mannan', in manuscript, a commentary on 'Mawrid al-Zam'an' on Qur'anic orthography; and 'Shifa' al-Qalb al-Jarih bi-Sharh Burdat al-Madih', in manuscript {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 175}.
+Abd al-Wahid ibn Ahmad ibn Ali ibn Ashir al-Ansari was a jurist of poetry, of Andalusian origin, who grew up in Fez and died there at the age of fifty. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 175} His biography mentions the years of his birth and death in 990 and 1040 AH, corresponding to 1582 and 1631 AD. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 175}
+
+## His Works
+
+Al-Zarkali says he authored several works, including "Al-Murshid Al-Mu'in 'ala al-Zahuri min Ulum al-Din," published, a poem on Maliki jurisprudence; a poem on "Amal al-Ruba' al-Mujib"; "Tanbih al-Khulan," printed in the science of Qur'anic script; "Fath al-Manan," a manuscript, explaining "Mawrid al-Zam'an" on Qur'anic script; and "Shifa' al-Qalb al-Jareeh bi Sharh Burdat al-Madih," manuscript. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 175}

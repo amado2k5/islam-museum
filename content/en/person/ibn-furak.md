@@ -2,11 +2,11 @@
 id: person/ibn-furak
 lang: en
 source_lang: ar
-translators:
-  - ai:swe-2
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-furak.md}
 ---
-## Summary
-The master Abu Bakr Muhammad ibn al-Hasan ibn Furak — usuli, adib, grammarian, preacher of Isfahan; he taught in Iraq then settled in Nishapur, where a madrasa and house were built for him; his works in usul al-fiqh, usul al-din and the meanings of the Qur'an approached one hundred, and he was summoned to Ghazna where many debates were held for him. {cite:wafayat-ayan}
+## Ringkasan
+Guru Abu Bakr Muhammad ibn al-Hasan ibn Firaq — cendekiawan, tokoh sastra, ahli tata bahasa, pengkhotbah dari Isfahan; ia belajar di Irak dan kemudian menetap di Nishapur, di mana sebuah sekolah dan rumah dibangun untuknya. Karya-karyanya dalam kebajikan hukum, prinsip agama, dan makna Al-Qur'an mencapai seratus tahun, sehingga ia dipanggil ke Ghazni, di mana banyak debat diadakan untuknya. {cite:wafayat-ayan}
 
-## His refutations and end
-He was fierce in refuting the Karramiyya; returning to Nishapur he was poisoned on the road, died, and was carried back and buried at the Hanira — rain is sought at his shrine outside Bazar. {cite:wafayat-ayan}
+## Penolakan dan akhirnya
+Ia sangat gigih membantah Karamiyya; setibanya kembali ke Nishapur, ia diracun dalam perjalanan, meninggal, dibawa lagi, dan dikubur di Hanira — di mana ia memohon hujan di kuilnya di luar pasar. {cite:wafayat-ayan}

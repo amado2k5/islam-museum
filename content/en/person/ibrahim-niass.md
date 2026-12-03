@@ -2,24 +2,25 @@
 id: person/ibrahim-niass
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-niass.md}
 ---
-# Ibrahim Niass
+# Ibrahim Anyas Al, Kolkhi
 
-Ibrahim Niass was a Senegalese scholar and Sufi shaykh, bearer of the Tijani Fayda and founder of Medina Baye at Kaolack. He was born at Tayba Ñaseen near Kaolack on 8 November 1900, as the English and French articles and Wikidata give it; the Arabic article dates his birth to Thursday 15 Rajab 1318 AH, which converts to the same day, although its lead gives 7 November.{cite:wikipedia-ibrahim-niass-en}{cite:wikipedia-ibrahim-niass-ar}{cite:wikidata-ibrahim-niass}
+Ibrahim Aeneas Al-Kulkhi adalah seorang ulama Sufi Senegal dan sheikh, penulis Tijaniyya 'Al-Faydah' serta pendiri kota Bay di Kulkh. Ia lahir di Taybah Iniasin dekat Kulkh pada 8 November 1900, seperti disebutkan dalam artikel Inggris, Prancis, dan Wikidata; artikel Arab menyatakan bahwa ia lahir pada hari Kamis, tanggal lima belas Rajab 1318 H, yang bertepatan dengan tanggal yang sama, meskipun pendahuluannya menyebutkan 7 November.{cite:wikipedia-ibrahim-niass-en}{cite:wikipedia-ibrahim-niass-ar}{cite:wikidata-ibrahim-niass}
 
-## Upbringing and study
+## Masa kecilnya dan pencarian ilmu pengetahuan
 
-His father, al-Hajj Abdullah Niass (d. 1922), was the Tijaniyya's main representative in the Saloum region. Ibrahim memorised the Qur'an under him, in the Warsh recitation, studied under no one else, and moved with him to Kaolack, where his father founded the zawiya of Lewna Ñaseen. After his father's death his elder brother Muhammad al-Khalifa succeeded, while Ibrahim taught at Kóosi Mbittéyeen. He received ijazas from several scholars, among them Ahmed Skirej, who authorised him on 23 Safar 1358 AH, and Muhammad Abd al-Hayy al-Kattani.{cite:wikipedia-ibrahim-niass-ar}{cite:wikipedia-ibrahim-niass-en}
+Ayahnya, Hajj Abdullah Inias (meninggal 1922), adalah perwakilan utama tarekat Tijaniyya di wilayah Salum. Ibrahim menghafal Al-Qur'an di bawah bimbingannya sesuai dengan narasi Warsh, dan ia belajar di bawah ayahnya sendiri. Ia kemudian pindah bersamanya ke Kolkh, di mana ia mendirikan zawiyah Luna Aniasin. Setelah ayahnya wafat, ia digantikan oleh kakak laki-lakinya Muhammad the Caliph, dan Ibrahim belajar di Kosi Mpetiyeen. Ia menerima lisensi dari beberapa ulama, termasuk Ahmed Skirk, yang menganugerahkan ijazah pada 23 Safar 1358 H, dan Muhammad Abdul Hay Al-Kettani.{cite:wikipedia-ibrahim-niass-ar}{cite:wikipedia-ibrahim-niass-en}
 
-## The Fayda and Medina Baye
+## Al-Faydah dan Pendirian Kota Bay
 
-In 1929 Niass announced that he had been given the key to the secrets of divine knowledge and had become khalifa of Shaykh Ahmad Tijani in the order — the Fayda, or flood. After a clash with opponents in 1930 he founded a new zawiya at Medina Baye in Kaolack. On his first Hajj in 1937 the Emir of Kano, Abdullahi Bayero, gave him allegiance, bringing most of northern Nigeria's Tijani leaders with him, and his branch, the Niass Tijaniyya, became the largest of the order worldwide. In 1961 he led the Friday prayer at al-Azhar — the first West African to do so — and was styled Shaykh al-Islam; he was vice-president of the Muslim World League and an adviser to several leaders of his time.{cite:wikipedia-ibrahim-niass-en}{cite:wikipedia-ibrahim-niass-fr}
+Pada tahun 1929, Aeneas mengumumkan bahwa ia telah diberikan kunci rahasia pengetahuan dan menjadi penerus Sheikh Ahmad al-Tijani dalam ordo yang dikenal sebagai banjir. Setelah bentrokan dengan lawan-lawannya pada tahun 1930, ia mendirikan zawiya baru di kota Bay di Kolkh. Pada ziarah pertamanya pada tahun 1937, Emir Kano, Abdullah Bayero, bersumpah setia kepadanya, dan sebagian besar sheikh Tijaniyya di Nigeria utara mengikutinya. Cabangnya—Tijaniyya dari Aenias—menjadi cabang terbesar ordo di dunia. Ia memimpin shalat di Masjid Al-Azhar pada tahun 1961, menjadi orang pertama dari Afrika Barat yang melakukannya, dan bergelar Sheikh al-Islam. Ia menjabat sebagai wakil presiden Liga Dunia Muslim dan penasihat bagi beberapa pemimpin pada masanya.{cite:wikipedia-ibrahim-niass-en}{cite:wikipedia-ibrahim-niass-fr}
 
-## Works and travels
+## Tulisan dan Perjalanannya
 
-Niass left some seventy-five books, among them Kashif al-ilbas on the Fayda of the Seal Abu al-Abbas, Ruh al-adab, written at twenty-one, Jawahir al-rasa'il and the Dawawin al-sitta, and he travelled through the Hijaz, Egypt, Morocco, India, Pakistan and elsewhere spreading the order.{cite:wikipedia-ibrahim-niass-ar}
+Aeneas meninggalkan sekitar tujuh puluh lima buku, termasuk "Kashif al-Ilbas 'an Faydat al-Khatm Abu al-Abbas," "Ruh al-Adab" yang ia tulis pada usia dua puluh satu tahun, "Permata Surat," dan "Enam Diwan." Ia melakukan perjalanan ke Hejaz, Mesir, Maroko, India, Pakistan, dan tempat lain sebagai penerbit ordo tersebut.{cite:wikipedia-ibrahim-niass-ar}
 
-## School and death
+## Doktrinnya dan Kematiannya
 
-The French article calls him in its text a renowned Sufi master and a spiritual leader within the Tijani brotherhood, and the English article describes his leadership of the Tijani Sufi order in West Africa. His jurisprudence is named in no article's text: the English infobox, referenced to Brigaglia's 2013 study, gives Maliki jurisprudence and Ash'ari creed, and the Arabic infobox gives Maliki jurisprudence and a creed of Ahl al-Sunna wa'l-Jama'a, the Ash'aris, while Wikidata's value is Islam only. He died in London on 26 July 1975 and was buried at Medina Baye.{cite:wikipedia-ibrahim-niass-fr}{cite:wikipedia-ibrahim-niass-en}{cite:wikipedia-ibrahim-niass-ar}{cite:wikidata-ibrahim-niass}
+Artikel berbahasa Prancis menggambarkannya sebagai guru Sufi terkenal dan pemimpin spiritual dalam komunitas Tijaniyya, sementara artikel berbahasa Inggris menggambarkan kepemimpinannya atas tarekat Sufi Tijaniyya di Afrika Barat. Adapun yurisprudensinya, tidak ada artikel yang menyebutkannya; Infobox Inggris mengaitkan yurisprudensi Maliki dan kredo Ash'ari kepadanya—berdasarkan studi Brigalia (2013)—yurisprudensi Maliki dan kredo Ash'ari, sementara Database Informasi Arab mengaitkan yurisprudensi Maliki dan kredo dari komunitas Sunni Ash'ari, dan Wikidata terbatas pada 'Islam.' Ia meninggal di London pada 26 Juli 1975, dan dimakamkan di kota Bay.{cite:wikipedia-ibrahim-niass-fr}{cite:wikipedia-ibrahim-niass-en}{cite:wikipedia-ibrahim-niass-ar}{cite:wikidata-ibrahim-niass}

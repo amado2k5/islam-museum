@@ -2,16 +2,20 @@
 id: person/al-maqrizi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-maqrizi.md}
 ---
-## Overview
-The historian Taqi al-Din Ahmad ibn Ali al-Maqrizi. He died in the days of the second caliph al-Mustakfi. {cite:tarikh-khulafa-minhaj-1434 p. 774}
+## Ringkasan
+Sejarawan Taqi al-Din Ahmad ibn Ali al-Maqrizi. Ia meninggal pada masa kekhalifahan al-Mustakfi II {cite:tarikh-khulafa-minhaj-1434 p. 774}.
 
-## His death and works
-The data give his death as 845 AH (about 1442 CE; the conversion is derived). {cite:kashf-zunun-furqan p. 625} His works include [[work/imta-al-asma-maqrizi|Imta' al-Asma']] and [[work/ittiaz-al-hunafa|Ittiaz al-Hunafa']]. {cite:kashf-zunun-furqan}
+## Kematian dan Publikasi
+Data menunjukkan kematiannya pada tahun 845 H (sekitar 1442 M, diubah sebagai turunan) {cite:kashf-zunun-furqan p. 625}. Di antara karyanya [[work/imta-al-asma-maqrizi|Kenikmatan telinga]] و [[work/ittiaz-al-hunafa|Tegur keran]] {cite:kashf-zunun-furqan}.
 
-## Notes for researchers
-- The page rests on two sources only. His teachers, his life and his other works need an additional source.
+## Catatan untuk Peneliti
+- Halaman ini hanya didasarkan pada dua sumber; biografinya, para sheikh, dan semua karya lainnya memerlukan sumber tambahan.
 
-## In al-Sakhawi's al-Daw' al-Lami'
-[[person/al-sakhawi|Al-Sakhawi]] gives an entry for Ahmad ibn Ali ibn Abd al-Qadir, Taqi al-Din Abu al-Abbas al-Maqrizi, of a family from Baalbek, of Cairo: born in Cairo after 760, with Ibn Hajar seeing evidence for 766. {cite:daw-lami-jil-1992 2/21} The Encyclopaedia of Islam heads its article 766-845 (1364-1442) but says in the text that he was born "apparently in 765" {cite:encyclopaedia-of-islam-2 vol. 6 p. 213}, and al-Zirikli gives 766 {cite:al-aalam}; the museum records 766 AH and no longer 765. He was first a Hanafi and became a Shafi'i after his father's death, and served several times as market inspector of Cairo, first in 801. {cite:daw-lami-jil-1992 2/22} His works include al-Khitat, al-Suluk, al-Muqaffa and Itti'az al-Hunafa'. {cite:daw-lami-jil-1992 2/22} {cite:daw-lami-jil-1992 2/23} Al-Sakhawi makes critical remarks on some of his books. {cite:daw-lami-jil-1992 2/23} He died on 26 Ramadan 845 in Cairo. {cite:daw-lami-jil-1992 2/25}
+## Di Sakhawi dalam cahaya terang
+dia menerjemahkan [[person/al-sakhawi|Al-Sakhawi]] Oleh Ahmad ibn Ali ibn Abd al-Qadir, Taqi al-Din Abu al-Abbas al-Maqrizi, berasal dari Baalbek, Kairo. Disebutkan bahwa ia lahir di Kairo setelah tahun 766 H, dan Ibn Hajar melihat bukti yang menunjukkan tahun 766. {cite:daw-lami-jil-1992 2/21} Ensiklopedia Islam memberi judul biografinya sebagai 766–845 H (1364–1442 M), tetapi dalam teks menyatakan bahwa ia lahir 'pada apa yang jelas' pada tahun 765 {cite:encyclopaedia-of-islam-2 vol. 6 p. 213}, dan al-Zarkali menandai kelahirannya pada tahun 766 {cite:al-aalam}; dan museum ini berlokasi pada tahun 766 H. Ia adalah seorang Hanafi dan kemudian menjadi Shafi'i setelah kematian ayahnya, serta beberapa kali memegang jabatan Hisbah di Kairo, yang pertama pada tahun 801. {cite:daw-lami-jil-1992 2/22} Di antara bukunya adalah 'Al-Khitat', 'Al-Suluk', 'Al-Muqfa', dan 'It'az al-Hanfa'. {cite:daw-lami-jil-1992 2/22} {cite:daw-lami-jil-1992 2/23} Al-Sakhawi memberikan pengamatan kritis terhadap beberapa bukunya. {cite:daw-lami-jil-1992 2/23} Ia meninggal pada tanggal enam belas Ramadan tahun 845 di Kairo. {cite:daw-lami-jil-1992 2/25}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasinya sebagai Abu al-Abbas Taqi al-Din Ahmad ibn Ali al-Maqrizi al-Hanafi yang kemudian al-Shafi'i, seorang sejarawan Mesir yang lahir pada tahun 766 dan terkenal dalam bidang sastra {cite:islamenc 108/10325}.

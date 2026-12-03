@@ -2,9 +2,10 @@
 id: person/ikrima-al-barbari
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ikrima-al-barbari.md}
 ---
-## Overview
-'Ikrima ibn Abd Allah al-Barbari al-Madani, Abu Abd Allah, the client of Abd Allah ibn 'Abbas, was a Follower reckoned among the most learned in tafsir and the maghazi. He toured the lands and about three hundred men transmitted from him, among them more than seventy Followers. He died at Medina in 105 AH (723 CE) on the same day as the poet Kathir 'Izza, so that it was said: the most learned and the most poetic of men died that day. {cite:al-aalam v.4 p.244}
+## Ringkasan
+Ikrimah ibn Abdullah al-Barbari al-Madani, Abu Abdullah, mantan Abdullah ibn Abbas: seorang Tabi'i, salah satu orang paling berpengetahuan dalam tafsir dan kampanye militer. Ia melakukan perjalanan melintasi negeri-negeri, dan sekitar tiga ratus orang menceritakan tentang dirinya, termasuk lebih dari tujuh puluh Tabi'i. Ia meninggal di Madinah pada tahun 105 H (723 M), bersama Kathir Azza, pada hari yang sama. Dikatakan bahwa orang-orang yang paling berpengetahuan dan puitis meninggal. {cite:al-aalam v.4 p.244}
 
-Al-Zirikli relates that he joined Najda al-Haruri and stayed with him six months, after which he used to transmit Najda's doctrine, and that he went to the Maghrib whose people took the Sufriyya doctrine from him; he then returned to Medina and hid from its amir until he died. {cite:al-aalam v.4 p.244}
+Al-Zurayqi menyebutkan bahwa ia pergi ke Najd al-Haruri dan tinggal di sana selama enam bulan, lalu ia berbicara sesuai pendapat Najda. Ia juga pergi ke Maghreb, di mana penduduknya mengambil pendapat Safriyyah darinya. Ia kembali ke Madinah, di mana gubernurnya memanggilnya, namun ia tetap absen hingga meninggal. {cite:al-aalam v.4 p.244}

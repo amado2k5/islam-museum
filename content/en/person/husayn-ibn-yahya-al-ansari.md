@@ -2,14 +2,15 @@
 id: person/husayn-ibn-yahya-al-ansari
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/husayn-ibn-yahya-al-ansari.md}
 ---
 
 ## Overview
-Husayn ibn Yahya al-Ansari, governor of Saragossa. He took part in [[event/paderborn-pact-160|the Pact of Paderborn]]. {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}
+Hussein bin Yahya al-Ansari, gubernur Zaragoza. Berpartisipasi dalam [[event/paderborn-pact-160|Piagam Paderborn]]. {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}
 
-## The conspiracy
-In 157 AH he conspired with Sulayman ibn Yaqzan al-A'rabi, governor of Barcelona and Girona, and Abd al-Rahman ibn Habib al-Saqlabi, to depose [[person/abd-al-rahman-al-dakhil|Abd al-Rahman al-Dakhil]]. Taqqush reports that the caliph al-Mahdi encouraged them, and he agreed to the plan of making contact with Charlemagne. {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}
+## Konspirasi
+Pada tahun 157 H, ia bersekongkol dengan Suleiman ibn Yaqub al-Arabi, penguasa Barcelona dan Girona, serta Abd al-Rahman ibn Habib al-Saqlabi, untuk menggulingkan [[person/abd-al-rahman-al-dakhil|Abd al-Rahman al-Naqsh]]. Taqvash menyebutkan bahwa Khalifah al-Mahdi mendorong mereka dan menyetujui rencana untuk berkomunikasi dengan Charlemagne. {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}
 
-## The return
-When the Carolingian armies gathered before Saragossa, he refused to carry on with the conspiracy, and closed the city gates against the Carolingian forces. Taqqush holds that the conspirators then realised how grave their error was. {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}
+## Kembali
+Ketika pasukan Carolingian berkumpul di depan Zaragoza, ia menolak melanjutkan rencana dan menutup gerbang kota bagi pasukan Carolingian. Taqush percaya bahwa para konspirator saat itu menyadari besarnya kesalahan mereka. {cite:tarikh-dawla-abbasiyya-taqqush p.80-81}

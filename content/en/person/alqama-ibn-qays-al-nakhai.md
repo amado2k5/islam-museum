@@ -2,18 +2,19 @@
 id: person/alqama-ibn-qays-al-nakhai
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/alqama-ibn-qays-al-nakhai.md}
 ---
 ## Overview
-Abu Shibl Alqama ibn Qays ibn Abd Allah ibn Alqama al-Nakhai, one of the jurists of Kufa among the Successors. {cite:tabaqat-fuqaha-abbas-1981 p.42}
+Abu Shibl al-Qamah ibn Qays ibn Abdullah ibn al-Qamah al-Nakha'i, salah satu ahli hukum sekelas di antara para khalifah. {cite:tabaqat-fuqaha-abbas-1981 p.42}
 
-## His kinship and connections
-He was the paternal uncle of al-Aswad ibn Yazid and Abd al-Rahman ibn Yazid, and the maternal uncle of Ibrahim al-Nakha'i. Ibrahim said that he was better than al-Aswad. He took part in the battle of Siffin. {cite:tabaqat-fuqaha-abbas-1981 p.42}
+## Kekerabatan dan Doa-doanya
+Ia adalah paman dari pihak ayah dari Al-Aswad ibn Yazid dan Abd al-Rahman ibn Yazid dari pihak ayah, serta paman dari pihak ibu dari Ibrahim Al-Nakha'i. Ibrahim mengatakan ia lebih baik daripada Al-Aswad. Ia ikut serta dalam Pertempuran Siffin. {cite:tabaqat-fuqaha-abbas-1981 p.42}
 
-The book says that he was among the companions of [[person/abdullah-ibn-masud|Ibn Mas'ud]]. {cite:tabaqat-fuqaha-abbas-1981}
+Buku itu menyebutkan bahwa ia termasuk di antara para sahabat [[person/abdullah-ibn-masud|Ibn Mas'ud]]. {cite:tabaqat-fuqaha-abbas-1981}
 
-## His death
-Al-Shirazi relates that he died in 62 AH (about 681 CE; the conversion is derived). {cite:tabaqat-fuqaha-abbas-1981 p.42}
+## Kematiannya
+Al-Shirazi menceritakan bahwa ia meninggal pada tahun 62 H (sekitar 681 M); ia memeluk agama. {cite:tabaqat-fuqaha-abbas-1981 p.42}
 
-## Notes for researchers
-- The link with Ibn Mas'ud is taken from the list of his companions in the book; it needs an additional source.
+## Catatan untuk Peneliti
+- Kaitan dengan Ibn Mas'ud diambil dari daftar teman-temannya dalam buku; sumber tambahan diperlukan.

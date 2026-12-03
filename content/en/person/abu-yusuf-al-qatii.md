@@ -2,12 +2,13 @@
 id: person/abu-yusuf-al-qatii
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-yusuf-al-qatii.md}
 ---
 ## Overview
-Abu Yusuf Ishaq al-Qati'i, a Christian, author of a book uncovering the doctrines of the Harranians, who in Ibn al-Nadim's time were known as the Sabians. {cite:fihrist-ibn-al-nadim p.445}
+Abu Yusuf Ishaq al-Qutai'i, Christian, author of a book revealing the creeds of the Harranis, who in the time of Ibn al-Nadim were known as the Sabians. {cite:fihrist-ibn-al-nadim p.445}
 
-## The report of al-Ma'mun
-In it he relates that al-Ma'mun, in the last days of his life, passed through the land of Mudar on his way to the Byzantine lands for a raid. People met him, among them a group of Harranians in a distinctive dress. He asked them whether they were Christians, Jews or Magians, and they said no. He asked whether they had a book or a prophet, and they stammered. He gave them time until his return from the journey to either enter Islam or enter one of the religions mentioned in the Qur'an, or else he would kill them. {cite:fihrist-ibn-al-nadim p.445}
+## Al-Ma'mun's Report
+It is narrated that al-Ma'mun passed through the land of Al-Mawar in the last days of his life on his way to Byzantine lands for a raid. He was met by people, including a group of Harranis dressed in distinctive clothing. He asked them if they were Christians, Jews, or Magians, and they said no. He asked if they had a book or a prophet, and they stammered. He gave them time until he returned from his journey: either to convert to Islam or to one of the religions mentioned in the Quran, or else he would kill them. {cite:fihrist-ibn-al-nadim p.445}
 
-This is al-Qati'i's account as Ibn al-Nadim gives it, and it has not been compared with another source here.
+This is the narration of Al-Qutai'i as presented by Ibn al-Nadim, and it has not been compared to another source here.

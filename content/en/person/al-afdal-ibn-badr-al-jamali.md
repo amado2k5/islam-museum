@@ -1,14 +1,15 @@
 ---
 id: person/al-afdal-ibn-badr-al-jamali
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-afdal-ibn-badr-al-jamali.md}
 ---
 
 ## Summary
-Al-Afdal ibn Badr al-Jamali was a Fatimid vizier who succeeded his father Badr in office and governed Egypt for about twenty-seven years. He was killed by assassins in 515/1121, and his rule was marked by the Crusader conquest of Palestine.
+Al-Afdal ibn Badr al-Jamali was the Fatimid minister succeeding his father in the vizier, ruling Egypt for about twenty-seven years, and was assassinated by the Assassins in 515 AH. During his reign, Palestine fell into the hands of the Crusaders.
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.), unsigned, gives his name as Abu 'l-Qasim Shahanshah, known in history by his vizierial title al-Afdal. He was born about 458 (1066), and an inscription of 482 (1089) shows he was already associated with his father in the vizierate. On Badr's death the army forced the aged caliph al-Mustansir to accept al-Afdal as chief minister. When al-Mustansir died a few months later, al-Afdal raised a younger son, Ahmad, to the throne as al-Musta'li, passing over the heir Nizar, who was imprisoned; Hasan b. al-Sabbah then recognised Nizar as imam and founded the Assassins. Al-Afdal then confined al-Musta'li, who reigned until 495/1101, and placed on the throne a five-year-old son, al-Amir bi-Ahkam Allah. As the caliph grew up he hired assassins, who killed al-Afdal in 515/1121, after he had held office for twenty-seven years. {cite:encyclopaedia-of-islam-2 vol. 1 p. 236}
+The Islamic Encyclopedia (second edition, unsigned) mentions that his name was Abu al-Qasim Shahanshah, and he is historically known by his ministerial title Al-Aftar. He was born around the year 458 AH (1066 AD), and the inscription of the year 482 (1089 AD) indicates that he was a partner with his father in the viziership. When Badr died, the soldiers forced Caliph al-Mustansir al-Sheikh to accept him as vizier, but al-Mustansir died months later. Al-Afdal appointed al-Mustansir's younger son, Ahmad, with the title al-Musta'li, surpassing the heir Nizar, who was imprisoned; Hasan ibn al-Sabbah recognized Nizar as Imam and founded the Hashashin. Al-Afdal kept Al-Musta'li, who ruled until 495 AH (1101 AD), in custody, and appointed his young son Al-Amir bi-Ahkam Allah, who was five years old. When the caliph grew older, he hired assassins who eliminated Al-Afdal in 515 AH (1121 AD) after twenty-seven years in the viziership. {cite:encyclopaedia-of-islam-2 vol. 1 p. 236}
 
-Jerusalem fell to the Crusaders in 492/1099, after the Egyptians had taken it from the Artukid officers in 491/1098. Al-Afdal led an army north of Ascalon, but the army was defeated, and he fled to Ascalon and returned to Cairo. The Franks occupied Palestine in 494/1101, and the population sought refuge in Egypt. His later expeditions went little beyond Ascalon, and in 512/1118 the Franks burnt Farama. The article criticises the luxury of the court and the caliph al-Amir's neglect of the war, and credits al-Afdal with financial reforms that increased the revenues. {cite:encyclopaedia-of-islam-2 vol. 1 p. 237}
+Jerusalem fell to the Crusaders in 492 AH (1099 AD), after the Egyptians recaptured it from the Artudians in 491 AH (1098 AD). Al-Afdal led an army north of Ashkelon, which was defeated, fled to Ashkelon, and then returned to Cairo. The Franks occupied Palestine in 494 AH (1101 AD), so its people sought refuge in Egypt. His subsequent campaigns did not extend beyond the outskirts of Ashkelon, and the Franks burned Al-Farma in 512 AH (1118 AD). The article criticizes court luxury and the caliph's negligence in war, and credits Al-Afdal with financial reforms that increased revenues. {cite:encyclopaedia-of-islam-2 vol. 1 p. 237}

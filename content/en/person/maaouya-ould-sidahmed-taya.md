@@ -2,29 +2,30 @@
 id: person/maaouya-ould-sidahmed-taya
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/maaouya-ould-sidahmed-taya.md}
 ---
 
-# Maaouya Ould Sid'Ahmed Taya
+# Muawiya Ould Sidi Ahmed Taya
 
-Maaouya Ould Sid'Ahmed Taya (born 28 November 1941) is a Mauritanian military officer and politician who was President of Mauritania from 1984 to 2005, the longest-serving holder of the office. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} {cite:wikidata-maaouya-ould-sidahmed-taya}
+Maouya Ould Sidi Ahmed Taya (lahir 28 November 1941) adalah seorang pejabat dan politisi Mauritania yang menjabat sebagai Presiden Mauritania dari tahun 1984 hingga 2005, dan merupakan presiden dengan masa jabatan terlama. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} {cite:wikidata-maaouya-ould-sidahmed-taya}
 
-## Rise
+## Promosi
 
-Taya was born at Atar, studied at a Franco-Arab school and then at a French military school, and fought in the Western Sahara War. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} He became Chief of Army Staff in July 1980 and prime minister in April 1981 under President Mohamed Khouna Ould Haidalla, and on 12 December 1984 he took power in a bloodless military coup. {cite:wikipedia-maaouya-ould-sidahmed-taya-en}
+Tayea lahir di Atar, belajar di sekolah Prancis-Arab, kemudian di sekolah militer Prancis, dan bertempur dalam Perang Sahara Barat. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} Ia menjadi Kepala Staf Angkatan Darat pada Juli 1980 dan Perdana Menteri pada April 1981 di bawah masa Presiden Mohamed Khonah Ould Haydalah. Pada 12 Desember 1984, ia merebut kekuasaan melalui kudeta militer tanpa pertumpahan darah. {cite:wikipedia-maaouya-ould-sidahmed-taya-en}
 
-## Presidency
+## Kepresidenan
 
-Taya held the premiership alongside the presidency until 1992. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} He pursued a strongly Arab nationalist line, established close co-operation with Saddam Hussein's Iraq, and won the 2003 elections amid opposition allegations of fraud; on 28 October 1999 Mauritania joined Egypt, Palestine and Jordan as the fourth Arab League member to officially recognise Israel. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} The last years of his rule were marked by unrest in the military and hostility between the regime and the country's Islamists. {cite:wikipedia-maaouya-ould-sidahmed-taya-en}
+Al-Tayeh mempertahankan jabatan perdana menteri bersamaan dengan jabatan presiden hingga tahun 1992. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} Ia mengikuti garis nasionalis Arab yang kuat dan menjalin kerja sama erat dengan Irak di bawah Saddam Hussein, memenangkan pemilihan 2003 di tengah tuduhan penipuan dari oposisi; pada 28 Oktober 1999, Mauritania menjadi anggota Liga Arab keempat yang secara resmi mengakui Israel setelah Mesir, Palestina, dan Yordania. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} Tahun-tahun terakhirnya berkuasa ditandai dengan gejolak di dalam militer dan permusuhan antara rezim dan kaum Islamis di negara itu. {cite:wikipedia-maaouya-ould-sidahmed-taya-en}
 
-## Overthrow and exile
+## Penggulingan dan Pengasingan
 
-While Taya was out of the country for the funeral of King Fahd of Saudi Arabia, soldiers seized power on 3 August 2005. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} He left Niger for Banjul in the Gambia on 9 August and flew with his family to Qatar, arriving on 22 August 2005; the Arabic article likewise gives his residence as Doha. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} {cite:wikipedia-maaouya-ould-sidahmed-taya-ar} In late 2013 he was appointed a teacher at the Ahmed Bin Mohammad Military School, a military academy in Qatar. {cite:wikipedia-maaouya-ould-sidahmed-taya-en}
+Saat Al-Tayeh berada di luar negeri untuk menghadiri pemakaman Raja Fahd, tentara merebut kekuasaan pada 3 Agustus 2005. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} Ia meninggalkan Niger menuju Banjul, Gambia, pada 9 Agustus, lalu terbang bersama keluarganya ke Qatar, tiba di sana pada 22 Agustus 2005; artikel berbahasa Arab juga menyebutkan kediamannya di Doha. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} {cite:wikipedia-maaouya-ould-sidahmed-taya-ar} Pada akhir 2013, ia diangkat sebagai guru di Akademi Militer Ahmed bin Mohammed, sebuah akademi militer di Qatar. {cite:wikipedia-maaouya-ould-sidahmed-taya-en}
 
-## A note on the record
+## Catatan dalam catatan
 
-No article text in any language consulted says anything about Taya's religion; Wikidata carries Sunni Islam as a single value, the articles file him under Mauritanian Sunni Muslims, and only the French infobox names Islam — the Arabic infobox's religion field is blank — so the museum records his faith as unknown and preserves the Sunni reading in the data file. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} {cite:wikipedia-maaouya-ould-sidahmed-taya-ar} {cite:wikipedia-maaouya-ould-sidahmed-taya-fr} {cite:wikidata-maaouya-ould-sidahmed-taya}
+Tidak ada teks artikel dalam bahasa apa pun yang menyebutkan agama Al-Tayya; jadi Wikidata untuk 'Islam Sunni' memiliki satu nilai, dan kedua artikel mengklasifikasikannya di bawah 'Muslim Sunni Mauritania.' Hanya kotak bahasa Prancis yang mencantumkan Islam sementara kolom agama dalam kotak Arab kosong. Oleh karena itu, museum mencatat agamanya sebagai tidak diketahui dan menyimpan bacaan Sunni dalam file data. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} {cite:wikipedia-maaouya-ould-sidahmed-taya-ar} {cite:wikipedia-maaouya-ould-sidahmed-taya-fr} {cite:wikidata-maaouya-ould-sidahmed-taya}
 
-## Sources
+## Referensi
 
-- The defined source entities cited above, recorded in `data/source/`.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.

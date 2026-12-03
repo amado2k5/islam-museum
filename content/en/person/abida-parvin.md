@@ -2,37 +2,38 @@
 id: person/abida-parvin
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abida-parvin.md}
 ---
 
 # Abida Parveen
 
 ## Summary
 
-Abida Parveen (born 20 February 1954) is a Pakistani singer, composer and musician of Sufi music, as well as a painter and entrepreneur; often called 'the queen of Sufi music', she is one of the highest-paid and most decorated vocalists in Pakistan. {cite:wikipedia-abida-parvin-en} {cite:wikidata-abida-parvin}
+Abida Parveen (born February 20, 1954) is a Pakistani singer, composer, and musician of Sufi music, as well as a painter and artist. She is known as the 'Queen of Sufi Music' and is one of Pakistan's highest-paid and most respected singers. {cite:wikipedia-abida-parvin-en} {cite:wikidata-abida-parvin}
 
-## Early life
+## Origin
 
-She was born and raised at Ali Goharabad in Larkana, Sindh, into a Sindhi Sufi family, and trained with her father, Ustad Ghulam Haider, who ran a music school; she sang with him at the shrines of Sufi saints, and he chose her over his two sons as his musical heir. Later Ustad Salamat Ali Khan of the Sham Chaurasia gharana also taught her. {cite:wikipedia-abida-parvin-en}
+She was born and raised in Ali Goharabad, Larkana, Sindh, to a Sindhi Sufi family. She learned from her father, Ustad Ghulam Haider, who had a music school. She accompanied him in singing at the shrines of saints, and he chose her as the heir to his art over her brothers; later, Ustad Salamat Ali Khan took care of her from Gharana Sham Jurasi. {cite:wikipedia-abida-parvin-en}
 
 ## Career
 
-She sang at dargahs and urs from the early 1970s; her breakthrough came on Radio Pakistan in 1973 with the Sindhi song 'Tuhinje zulfan jay band kamand widha', she became an official Radio Pakistan singer in 1977, and in 1980 she began on 'Awaz-o-Andaz'. She sings ghazal, thumri, khayal, qawwali and above all kafi, in Urdu, Sindhi, Punjabi, Arabic and Persian. {cite:wikipedia-abida-parvin-en}
+She sang at shrines and weddings since the early 1970s, and her debut on Pakistan Radio was in 1973 with the Sindhi song 'Tuhnge Zulfan Jai Band Kamand Wadha.' She was officially recognized as a singer in 1977 and began in 1980 on the program 'Awaz wa Andaz'. She sings ghazal, thumri, khayal, qawwali, and kafi, which is her specialty, in Urdu, Sindhi, Punjabi, Arabic, and Persian. {cite:wikipedia-abida-parvin-en}
 
-She has toured the world since 1993, her first concert abroad being at Buena Park, California; her 1989 concert at Wembley in London was broadcast by the BBC, and she has sung at the Royal Albert Hall (2010) and New York's Sufi Music Festival (2010). She has appeared on Coke Studio since 2010, including 'Chhaap Tilak' with [[person/rahat-fatih-ali-khan|Rahat Fateh Ali Khan]], and the article records her saying she learned 'Man Kunto Maula' from the [[group/sabri-brothers|Sabri Brothers]]. {cite:wikipedia-abida-parvin-en}
+She has toured the world since 1993, with her first concert outside Pakistan at Buena Park, California. Her concert was broadcast at Wembley Hall in London (1989) on the BBC, and she sang at the Royal Albert Hall (2010) and the Sufi Music Festival in New York (2010). She has appeared at Cook Studio since 2010, performing "Tap Talek" with [[person/rahat-fatih-ali-khan|She went Fateh Ali Khan]]. The article mentions that she said she learned 'Whoever I was a master' from [[group/sabri-brothers|Sabri brothers]]. {cite:wikipedia-abida-parvin-en}
 
-The article, citing the Deccan Herald (2010), says she declines offers to sing for films, Bollywood among them, on account of her Sufi faith and its commitments. {cite:wikipedia-abida-parvin-en}
+The article quotes the Deccan Herald (2010) that she refuses singing offers for cinema, including Bollywood ones, due to her Sufi faith and commitments. {cite:wikipedia-abida-parvin-en}
 
-## Honours
+## Honors
 
-She received the [[award/pride-of-performance|Pride of Performance]] in 1984, the Sitara-e-Imtiaz in 2005, the Hilal-e-Imtiaz in 2012 and the Nishan-e-Imtiaz, Pakistan's highest civil award, on 23 March 2021, and was named a SAARC Peace Ambassador in 2017. {cite:wikipedia-abida-parvin-en}
+She received a medal [[award/pride-of-performance|Good performance]] In 1984, the Order of Excellence in 2005, the Crescent of Excellence in 2012, and the Order of Excellence, Pakistan's highest civilian order, on March 23, 2021, and the South Asian Association for Regional Cooperation named her a "Peace Ambassador" in 2017. {cite:wikipedia-abida-parvin-en}
 
 ## Footprint
 
-Wikidata listed articles on her in thirty-one Wikipedia editions on 6 November 2026. {cite:wikidata-abida-parvin}
+She has articles in thirty-one editions of Wikipedia according to Wikidata as of November 6, 2026. {cite:wikidata-abida-parvin}
 
 ## References
 
-- English Wikipedia article, revision of 7 August 2026. {cite:wikipedia-abida-parvin-en}
+- English Wikipedia article, reviewed August 7, 2026. {cite:wikipedia-abida-parvin-en}
 
-- Wikidata item Q2537790. {cite:wikidata-abida-parvin}
+- Wikidata element Q2537790. {cite:wikidata-abida-parvin}

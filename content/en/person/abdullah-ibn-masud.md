@@ -2,56 +2,62 @@
 id: person/abdullah-ibn-masud
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdullah-ibn-masud.md}
 ---
 
-## Summary
-Abdullah ibn Mas'ud was a Meccan shepherd and one of the first six Muslims. According to tradition, he was the first to recite the Qur'an aloud before the people, and afterwards he was the first teacher of Kufa.
+## Overview
+Abdullah ibn Mas'ud was a shepherd of Mecca, one of the first six Muslims — the first to recite the Quran aloud among people according to tradition, and later the first teacher of Kufa.
 
 ## Life
-A slightly built man of the Hudhayl tribe, he herded the sheep of Mecca's nobles. He embraced Islam among the earliest Muslims, around 613 CE {cite:ibn-sad-tabaqat-bewley}. When the small community asked who would recite the Qur'an openly before Quraysh, the tradition relates that he volunteered. He was beaten for it, and went on his way {cite:ibn-sad-tabaqat-bewley}.
+A slender man from Hudhaili who herded the sheep of the nobles of Mecca and converted to Islam from the earliest Muslims around the year 613 AD. {cite:ibn-sad-tabaqat-bewley}. When the small group asked who recited the Quran aloud before Quraysh, the narration says he volunteered — so he struck and went {cite:ibn-sad-tabaqat-bewley}.
 
-He emigrated twice, to Abyssinia and then to Medina, and fought at [[event/battle-of-badr|Badr]] {cite:ibn-sad-tabaqat-bewley}. It is narrated from the Prophet that whoever wishes to hear the Qur'an fresh should hear it from Ibn Mas'ud. Umar sent him to Kufa to teach the Book and rulings, and from his readings and judgments the city's school grew {cite:ibn-sad-tabaqat-bewley}. He died in Medina around 653 CE.
+He emigrated twice — to Abyssinia and then to Medina — and witnessed [[event/battle-of-badr|Badra]] {cite:ibn-sad-tabaqat-bewley}. It is narrated from the Prophet that whoever wishes to hear the Qur'an in a clear form should hear it from Ibn Mas'ud. Umar sent him to Kufa as a teacher of the Book and wisdom, and from his readings and rulings, his school was established {cite:ibn-sad-tabaqat-bewley}. He died in Medina around the year 653 AD.
 
-## Legacy
-Kufa became the capital of early Qur'anic learning and jurisprudence, and its founding teacher was a shepherd who learned by hearing. His own reading was much discussed when Uthman unified the codex.
+## Impact
+Kufa became the capital of early Quranic and jurisprudential study — and its founding sheikh was a shepherd who learned by listening (Sama'). His personal recitation was widely discussed when Uthman unified the Quran.
 
 ## For young visitors
-Ibn Mas'ud was a poor shepherd. Yet he memorised the whole Qur'an from the Prophet's mouth, and became the teacher of an entire city.
+Ibn Mas'ud was a poor shepherd — but he memorized the entire Quran from the Prophet, becoming the teacher of an entire city.
 
-## In the secret call (al-Raheeq al-Makhtum p.76)
-The book counts him among those who followed the first vanguard among the earliest Muslims in the [[event/al-dawa-al-sirriyya|secret call]]. Ibn Hisham counted more than forty men from all the clans of Quraysh among them {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}. The book calls him Abdullah ibn Mas'ud al-Hudhali {cite:mubarakpuri-raheeq p.76}.
 
-## The killing of Abu Jahl (al-Raheeq al-Makhtum p.221)
-He found Abu Jahl with a last breath left in him. He cut off his head and brought it to the Prophet ([[event/death-of-abu-jahl|the killing of Abu Jahl]]) {cite:mubarakpuri-raheeq p.221}.
+## On the Secret Call (Al-Raheeq Al-Maktoum, p. 76)
+The book is considered among those who followed the first generation of the earliest Muslims in [[event/al-dawa-al-sirriyya|The Secret Call]] Among those whom Ibn Hisham counted more than forty from all the clans of Quraysh {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}. And he calls him Abdullah bin Masoud Al-Hudhali {cite:mubarakpuri-raheeq p.76}.
 
-## From Sheikh Omar Abdelkafy's lectures on Sharh Kitab al-Fawa'id
 
-The Sheikh narrates that Ibn Mas'ud sat in a square reciting the Qur'an and that people of the village beat him (needs_source: a narration the lecture gives without a source). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 01:08:00}
+## The Killing of Abu Jahl (Al-Raheeq Al-Makhtum, p. 221)
+He found Abu Jahl with his last breath, so he bowed his head and brought it to the Prophet ([[event/death-of-abu-jahl|The Killing of Abu Jahl]]) {cite:mubarakpuri-raheeq p.221}.
 
-The Sheikh quotes a saying he attributes to Ibn Mas'ud: that if he mocked a dog he would fear becoming one (needs_source: attributed saying with no chain given in the lecture). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:25:30}
+## From the lesson of Sheikh Omar Abdul Kafi: Explanation of the Book of Benefits
+
+The Sheikh narrates that Abdullah bin Mas'ud was sitting in a courtyard reading the Quran, and the villagers beat him ⁦(needs_source: رواية يرويها الشيخ دون مصدر في الدرس)⁩. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 01:08:00}
+
+The Sheikh mentions a saying attributed to Ibn Mas'ud that if he mocked a dog, he feared it might become a dog. ⁦(needs_source: قول منسوب دون إسناد في الدرس)⁩. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:25:30}
 
 ## From Sheikh Omar Abdelkafy's lecture series Al Dinu Al Qayem
 
-Sheikh Omar Abdelkafy names Abdullah ibn Mas'ud in several places. In his list of the fruits of Dar al-Arqam, he names Ibn Mas'ud as the reciter of the Qur'an, truthful to the Book of God {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:14:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:15:00}. He says each Companion had a dominant quality: Abu Bakr self-denial, Umar truth-telling, and Ibn Mas'ud the Qur'an {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:47:30}.
+Sheikh Abdullah bin Mas'ud is mentioned in several places. He is mentioned in the fruits of Dar Al-Arqam as the singer of the Quran and truthful in the Book of Allah {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:14:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:15:00} He says that every companion has a dominant attribute: Abu Bakr has self-denial, Umar has the right to speak, and Ibn Mas'ud has the Qur'an. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:47:30}.
 
-He recounts a saying of the Prophet that whoever wishes to hear the Qur'an as it was revealed should listen to Ibn Mas'ud, and says he was the only Companion permitted to enter the Prophet's presence at any time without asking leave {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:27:00}. He describes Ibn Mas'ud as small in stature and says that on the Day of Judgement he will weigh more than a mountain {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:26:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:27:00} (needs_source).
+The Sheikh narrates a hadith in which the Prophet said that whoever wishes to hear the Qur'an as it was revealed should hear it from Ibn Mas'ud, and he mentions that he was the only companion authorized to enter upon the Prophet at any time without permission {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:27:00}. It is mentioned that Ibn Mas'ud was short in stature and says that on the Day of Judgment he will be weighed on a scale greater than a mountain {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:26:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:27:00} (needs_source).
 
-He attributes to Ibn Mas'ud the saying that he would receive ten or twenty questions for fatwa each day (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:54:00}.
+The Sheikh narrates Ibn Mas'ud's statement in the fatwa: It is attributed to him that he used to hear ten or twenty fatwas a day (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:54:00}.
 
-Sheikh Omar Abdelkafy holds, as his own opinion, that many people speak loudly and issue fatwas without knowledge, and that Ibn Mas'ud and Ibn Abbas would have hesitated many times before answering such questions {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:09:00}.
+The Sheikh personally holds the view that many people speak and issue fatwas without knowledge, and if their issues were presented to Ibn Mas'ud and Ibn Abbas, they would hesitate greatly before issuing fatwas {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:09:00}.
 
-He recounts that some Companions followed Ibn Mas'ud, and that he told them to go back; Ibn Mas'ud is quoted as saying that his followers are a shade of error for them and a trial for him {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:29:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:30:00}. Sheikh Omar Abdelkafy holds, as his own opinion, that a preacher who seeks followers and popularity may mislead people {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:29:30}.
+The Sheikh mentions that some of the Companions followed Ibn Mas'ud, so he ordered them to return, and he narrates his saying that his followers are a shadow of error for them and a trial for him {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:29:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:30:00}. The sheikh, in his personal opinion, believes that a preacher seeking followers and fame may mislead people {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:29:30}.
 
 ## From Omar Abdelkafy's series on the Hikam of Ibn Ata Allah
-Omar Abdelkafy recalls that the Prophet said whoever wishes to hear the Qur'an fresh as it was revealed should hear it from Ibn Umm Abd, that is, Abdullah ibn Mas'ud. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:05:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:05:30}
+Umar Abd al-Kafi mentions that the Prophet said: Whoever wishes to hear the Qur'an as it was revealed, let him hear it from the son of Umm Abd, that is, Abdullah ibn Mas'ud. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:05:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep06 00:05:30}
 
 ## From Omar Abdelkafy's programme Bustan al-Amal
-The Sheikh holds that the Companions achieved 'realistic idealism', giving Ibn Mas'ud as an example: he says he took seventy suras from the Prophet's mouth and knew where each was revealed, and that when the Prophet recited Surat al-An'am, which he says is the only long sura revealed all at once, Ibn Mas'ud asked 'shall I recite it to you?' and recited it without missing a letter (needs_source: these details as the Sheikh tells them). {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:01:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:02:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:02:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:03:00} He relates that Ibn Mas'ud was robbed in the market and told to pray against the thief, and prayed: O God, if he was in need, bless him in it, and if not, make it the last sin he commits. {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:03:00}
+The Sheikh believes that the Companions achieved 'realistic idealism,' and he gives an example with Ibn Mas'ud: he says he took seventy surahs from the mouth of the Prophet and knew where each surah was revealed. When the Prophet recited Surah Al-An'am, which he says is the only long surah revealed all at once, he said: Should I recite it to you? He recited it and did not miss a letter ⁦(needs_source: هذه التفاصيل كما رواها الشيخ)⁩. {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:01:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:02:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:02:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:03:00} It is narrated that he stole in the market and was told, 'Pray against the thief.' He prayed: O Allah, if he is in need, bless him for it; and if he is not in need, make it the last sin he commits. {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:03:00}
 
-## In Ahmad ibn Hanbal's Fada'il al-Sahaba
-The chapter on Ibn Mas'ud in [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]]'s [[work/fadail-al-sahaba-ahmad|Fada'il al-Sahaba]] opens with Urwa ibn al-Zubayr's report that he was the first after the Prophet to recite the Qur'an aloud in Mecca: the Companions gathered and said that Quraysh had never heard it recited openly to them; Ibn Mas'ud said "I will", recited at the Maqam, and they rose and struck his face as he recited; he returned to his companions with the marks on his face {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1056-1057}. The editor grades this report *mursal* with trustworthy transmitters {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1056}. The chapter includes the hadith "Whoever would like to recite the Qur'an fresh as it was revealed, let him recite it in the reading of Ibn Umm Abd", whose chain here the editor grades weak because of Jarir ibn Ayyub {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1058}; and Ali's report "Were I to appoint a successor without consultation I would appoint Ibn Umm Abd", graded weak because of al-Harith al-A'war {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1058-1059}. It also records that when news of Abd Allah's death reached Abu al-Darda' he said, "He left no one like him after him", and that Hudhayfa, asked who was closest to the Messenger of God in bearing, answered "Ibn Umm Abd" — the latter with a sound chain according to the editor {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1060}.
+## On 'The Virtues of the Companions' by Ahmad ibn Hanbal
+The first thing in Ibn Masoud's door [[work/fadail-al-sahaba-ahmad|Virtues of the Companions]] To [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] Narration by Urwah ibn al-Zubayr that he was the first to recite the Quran aloud in Mecca after the Prophet: The companions gathered and said, 'Quraysh did not hear the Qur'an recited aloud to them.' Ibn Mas'ud said: 'I am.' He recited at the shrine, and they stood up to strike his face as he recited, then returned to his companions, who had made a mark on his face {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1056-1057}. The investigator judges this narration as being a trustworthy narrator whose men are trustworthy. {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1056}. Among the chapters is the hadith: "Whoever wishes to recite the Qur'an as it was revealed, let him recite it according to the recitation of Ibn Umm Abd," and the verifier weakened its chain here because of Jarir ibn Ayyub {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1058}. And the hadith of Ali: 'If you appoint someone as successor without consultation, you would succeed the son of Umm Abd,' and the authenticator weakened its chain due to the weakness of al-Harith al-A'war. {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1058-1059}. From this, when Abu al-Darda received the obituary of Abdullah, he said: No one left anything like him after him, and that Hudhayfah was asked about the closest people by name to the Messenger of Allah, and he said: Son of Umm Abd. The verifier authenticated the chain of transmission of Hudhayfah's report {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1060}.
 
-## From Sheikh Omar Abdelkafy's Sharh Ketab Al-Fawaed lectures (episode 7)
+## From the lesson of Sheikh Omar Abdul Kafi: Explanation of the Book of Benefits (Episode 7)
 
-The Sheikh mentions a hadith to the effect that whoever wants to hear the Qur'an while angry as it was revealed should hear it from Abdullah ibn Mas'ud, and counts him among the ten promised Paradise from the four Kufans. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep7 01:02:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep7 01:03:00} He also cites a saying attributed to him that whoever falls ill has his sin lightened and whoever dies meets his Lord. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep7 01:14:00} ⁦(needs_source: the recording wording is partly garbled)⁩
+The Sheikh mentions a hadith stating that whoever wishes to hear the Qur'an angrily as it was revealed should hear it from Abdullah ibn Mas'ud, and he counts him among the ten promised Paradise among the four Kufans. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep07 01:02:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep07 01:03:00} He mentions a saying attributed to him: 'Whoever falls ill, his sin is lightened, and whoever dies meets his Lord.' {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep07 01:14:00} ⁦(needs_source: النسبة والصياغة مضطربتان)⁩
+
+## In the Encyclopedia of Islamic Content
+The card mentions that he is Abu Abd al-Rahman al-Hudhali, who embraced Islam long ago, migrated during both migrations, witnessed Badr and afterward, followed the Prophet, was the owner of sandals, and was among the jurists and reciters of the Companions {cite:islamenc 108/10251}.

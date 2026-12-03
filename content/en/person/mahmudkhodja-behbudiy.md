@@ -2,32 +2,33 @@
 id: person/mahmudkhodja-behbudiy
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mahmudkhodja-behbudiy.md}
 ---
 
-# Mahmudkhodja Behbudiy
+# Mahmoud Khajeh Behboudi
 
-Mahmudkhodja Behbudiy (1875–1919) was an Uzbek writer, publisher and Jadid leader in Russian Turkestan, founder of the magazine Ayina and the newspaper Samarkand, and the author of the first modern play in Central Asia {cite:wikipedia-behbudiy-en}.
+Mahmoud Khawaja Behboudi (1875–1919) adalah seorang penulis dan penerbit asal Uzbekistan, salah satu pemimpin gerakan Jadidi Turkestan Rusia, pendiri majalah "Ayineh" dan surat kabar "Samarkand," serta penulis drama modern pertama di Asia Tengah {cite:wikipedia-behbudiy-en}.
 
-## Life and office
+## Kehidupan dan Posisinya
 
-He was born on 20 January 1875 in the village of Bakhshitepa on the outskirts of Samarkand, into a family of Islamic scholars; the Russian article's infobox gives 30 January against its own lead and every other edition {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru} {cite:wikidata-behbudiy}. He studied at a madrasa in Samarkand, worked as a scribe and secretary to the qadi courts, and himself became a qadi and, in the Russian and Uzbek accounts, mufti of Samarkand {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru} {cite:wikipedia-behbudiy-uz}.
+Ia lahir pada 20 Januari 1875 di desa Bakhshi Tepe di pinggiran Samarkand dalam keluarga ulama Islam; kotak informasi dalam artikel Rusia mencantumkan tanggal 30 Januari, bertentangan dengan teks itu sendiri dan semua edisi lainnya {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru} {cite:wikidata-behbudiy}. Ia belajar di sebuah sekolah di Samarkand, bekerja sebagai juru tulis dan juru tulis di pengadilan hakim, kemudian menjadi hakim — dan mufti Samarkand dalam narasi Rusia dan Uzbekistan {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru} {cite:wikipedia-behbudiy-uz}.
 
-## Publishing and theatre
+## Penerbitan dan Teater
 
-In 1903–1904 he opened one of the first new-method schools at Samarkand, published textbooks such as Mukhtasar-i jugrofiya-yi Rusi, and in 1911 staged his play Padarkush (The Murderer of the Father), the first modern drama in Central Asia {cite:wikipedia-behbudiy-en}. In 1913 he launched the newspaper Samarkand and the magazine Ayina, which carried the debates of the Jadid movement until the wartime closures {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-uz}.
+Pada tahun 1903–1904, ia membuka salah satu sekolah pertama dalam tatanan baru di Samarkand, menulis buku pelajaran termasuk "Geografi Singkat Rusia," dan pada tahun 1911 mempersembahkan dramanya "Padrakush" (Pembunuh Ayah), drama modern pertama di Asia Tengah {cite:wikipedia-behbudiy-en}. Pada tahun 1913, ia menerbitkan surat kabar 'Samarkand' dan majalah 'Ayineh,' yang memuat perdebatan tentang gerakan Jadida hingga penutupan selama perang {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-uz}. Tidak ada edisi Arab dari artikelnya, jadi ia menulis teks Arab ini dari sumber yang tersedia.
 
-## Travels and the hajj
+## Perjalanan dan ziarahnya
 
-He travelled widely: a first journey in 1899 took him to Istanbul, Cairo, Mecca and Medina on the hajj, and he returned via the Caucasus and Iran; a second journey in 1914 to Istanbul and Edirne fed reports in Ayina, and in Syunik in Armenia he founded a school {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru}.
+Ia melakukan perjalanan luas: perjalanan pertamanya pada tahun 1899 membawanya melakukan ziarah ke Istanbul, Kairo, Mekah, dan Madinah, kembali melalui Kaukasus dan Iran; dan perjalanan kedua pada tahun 1914 ke Istanbul dan Edirne memicu laporan tentang 'Ayne'. Di Syunik, Armenia, ia mendirikan sebuah sekolah {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru}.
 
-## Death
+## Kematiannya
 
-After the February Revolution he sat on the Samarkand city council and in April 1917 led the election of the city's Muslim executive committee; in the civil-war years he was seized on a journey south, held and tortured at Qarshi, and executed there on 25 March 1919 on the orders of the last Emir of Bukhara {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru}.
+Setelah Revolusi Februari, ia duduk di dewan kota Samarkand dan memimpin pemilihan Komite Eksekutif Islam di kota tersebut pada April 1917; selama tahun-tahun perang saudara, ia ditangkap dalam perjalanan ke selatan, ditangkap dan disiksa di Qurashi, dan dieksekusi di sana pada 25 Maret 1919 atas perintah pangeran Bukhara lainnya {cite:wikipedia-behbudiy-en} {cite:wikipedia-behbudiy-ru}.
 
 ## Faith
 
-The only school statement for Behbudiy in any of the six editions read stands in the Russian article's infobox — Islam (Hanafi madhhab) — one infobox family referenced to no text; the texts attest his scholarly family, his madrasa education and his offices of qadi and mufti, which do not attest a school, and Wikidata's religion value is Islam in general {cite:wikipedia-behbudiy-ru} {cite:wikipedia-behbudiy-en} {cite:wikidata-behbudiy}. His faith segment is therefore recorded as unknown, flagged, with the Hanafi infobox reading preserved in the record's note.
+Satu-satunya pernyataan tentang sekolah Behboudi dalam enam edisi yang dapat dibaca muncul di infobox artikel Rusia — Islam (aliran Hanafi) — yang merupakan satu keluarga kotak yang tidak dikaitkan dengan teks; teks-teks tersebut menyebutkan keluarga ilmiahnya, studinya di sekolah, dan posisinya sebagai hakim serta mufti, yang semuanya tidak membuktikan adanya sekolah, dan nilai agama di Wikidata adalah Islam secara umum {cite:wikipedia-behbudiy-ru} {cite:wikipedia-behbudiy-en} {cite:wikidata-behbudiy}. Oleh karena itu, kepercayaannya dicatat tidak diketahui, ditandai dengan seorang cendekiawan, dengan bacaan Hanafi tercatat dalam buku catatan.
 
 ## Sources
 

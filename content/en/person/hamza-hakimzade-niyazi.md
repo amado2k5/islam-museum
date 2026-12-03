@@ -2,28 +2,29 @@
 id: person/hamza-hakimzade-niyazi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hamza-hakimzade-niyazi.md}
 ---
 
-# Hamza Hakimzade Niyazi
+# Hamza Hakimzadeh Niazi
 
-Hamza Hakimzade Niyazi (6 March 1889 – 18 March 1929) was an Uzbek poet, playwright, composer and political activist from Kokand, generally considered the first Uzbek playwright and the founder of modern Uzbek musical forms and of Uzbek social realism {cite:wikipedia-hamza-hakimzade-niyazi-en}.
+Hamza Hakimzadeh Niazi (6 Maret 1889 – 18 Maret 1929) adalah seorang penyair, dramawan, komposer, dan aktivis politik Uzbekistan dari Kokand. Ia umumnya dianggap sebagai penulis drama Uzbekistan pertama dan pendiri bentuk musik modern Uzbekistan serta realisme sosial Uzbekistan. {cite:wikipedia-hamza-hakimzade-niyazi-en}.
 
-## Life and schools
+## Kehidupan dan Sekolahnya
 
-He was born in Kokand on 6 March 1889 (New Style; the Russian article and Wikidata give 22 February in the Julian calendar), the youngest of four children of a wealthy apothecary, and was educated at a maktab and then a madrasa for seven years {cite:wikipedia-hamza-hakimzade-niyazi-en} {cite:wikipedia-hamza-hakimzade-niyazi-ru}. He opened free schools for the poor — in Kokand in 1911, and later at Margilan — wrote textbooks and poetry under the pen name Nihoniy, and became one of the first Uzbeks to join the Communist Party {cite:wikipedia-hamza-hakimzade-niyazi-en} {cite:wikipedia-hamza-hakimzade-niyazi-uz}. His works treated women's rights, social inequality and the prevalence of superstition {cite:wikipedia-hamza-hakimzade-niyazi-en}.
+Ia lahir di Kokand pada 6 Maret 1889 (menurut kalender baru; artikel Rusia dan Wikidata mencatat tanggal 22 Februari dalam kalender Julian), anak bungsu dari empat bersaudara dari seorang pembuat parfum kaya. Ia belajar di kantor dan kemudian di sekolah selama tujuh tahun {cite:wikipedia-hamza-hakimzade-niyazi-en} {cite:wikipedia-hamza-hakimzade-niyazi-ru}. Ia membuka sekolah gratis untuk kaum miskin — di Kokand pada tahun 1911 dan kemudian di Mergilan — serta menulis buku pelajaran dan puisi dengan nama samaran "Nihoni," menjadi salah satu orang Uzbek pertama yang bergabung dengan Partai Komunis {cite:wikipedia-hamza-hakimzade-niyazi-en} {cite:wikipedia-hamza-hakimzade-niyazi-uz}. Karya-karyanya membahas hak-hak perempuan, ketimpangan sosial, dan penyebaran mitos. {cite:wikipedia-hamza-hakimzade-niyazi-en}.
 
-## Campaigns and death
+## Kampanye dan kematiannya
 
-Stationed at Shohimardon, Hamza campaigned for the hujum and literacy and held that the shrine of Ali there was not Ali's resting place and that its custodians used it to extort the peasants; the local clergy accused him of promoting atheism, and on 18 March 1929 he was stoned to death {cite:wikipedia-hamza-hakimzade-niyazi-en} {cite:wikipedia-hamza-hakimzade-niyazi-uz}. The Urdu article gives the same date with a different account of the killing — shot by Basmachi gunmen {cite:wikidata-hamza-hakimzade-niyazi}.
+Ketika ia diangkat menjadi Shah Mardan, Hamza menyerukan ziarah dan literasi, percaya bahwa makam Ali di sana bukanlah tempat peristirahatannya dan bahwa mereka yang bertanggung jawab memeras petani atas namanya; para ulama setempat menuduhnya mempromosikan ateisme, dan pada 18 Maret 1929, ia dilempari batu hingga tewas {cite:wikipedia-hamza-hakimzade-niyazi-en} {cite:wikipedia-hamza-hakimzade-niyazi-uz}. Artikel berbahasa Urdu itu sendiri memberikan sejarah dengan kisah berbeda tentang pembunuhan tersebut—dengan menembak ke tangan Basmaji. {cite:wikidata-hamza-hakimzade-niyazi}.
 
-## Afterlife of the portrait
+## Nasib citranya
 
-In the Soviet period Hamza was hailed as a martyr in the struggle against feudalism and religious fanaticism, and streets, a theatre and a state literature prize bore his name {cite:wikipedia-hamza-hakimzade-niyazi-en}. After independence he became significantly less revered in Uzbekistan, and the Russian article records that he has been publicly declared an enemy of the Uzbek people and Islam amid the renaming of places named for him {cite:wikipedia-hamza-hakimzade-niyazi-ru}.
+Selama era Soviet, Hamza dipuji sebagai martir dalam perjuangan melawan feodalisme dan fanatisme agama, serta jalanan, teater, dan penghargaan sastra resmi dinamakan namanya {cite:wikipedia-hamza-hakimzade-niyazi-en}. Setelah kemerdekaan, penghargaannya menurun secara signifikan di Uzbekistan, dan artikel Rusia mencatat bahwa ia secara terbuka menyatakan dirinya sebagai musuh rakyat Uzbek dan Islam di tengah penggantian nama tempat-tempat yang menggunakan namanya {cite:wikipedia-hamza-hakimzade-niyazi-ru}.
 
 ## Faith
 
-The English article's lead states that Hamza, born to a devout Muslim family, became an atheist over time, and Wikidata carries atheism {cite:wikipedia-hamza-hakimzade-niyazi-en} {cite:wikidata-hamza-hakimzade-niyazi}. The Russian and Uzbek articles make no atheist attestation, and that portrait descends substantially from Soviet-era hagiography of an anti-religious campaigner, an interested family, which post-Soviet sources contest rather than corroborate {cite:wikipedia-hamza-hakimzade-niyazi-ru} {cite:wikipedia-hamza-hakimzade-niyazi-uz}. Both readings are preserved in his record's note, and his faith segment is recorded as unknown, flagged for the founder, under the doubt rule.
+Bagian utama artikel berbahasa Inggris menyatakan bahwa Hamza, yang lahir dalam keluarga Muslim yang religius, menjadi ateis seiring waktu, dan Wikidata menganggap ateisme sebagai nilai agamanya {cite:wikipedia-hamza-hakimzade-niyazi-en} {cite:wikidata-hamza-hakimzade-niyazi}. Adapun artikel Rusia dan Uzbek, mereka sama sekali tidak menyebutkan ateisme, dan gambaran itu sebagian besar berasal dari sastra Soviet yang memuliakan kampanye saya melawan agama. Ini adalah keluarga sumber yang menarik, dan sumber pasca-Soviet menantangnya dan tidak mendukungnya {cite:wikipedia-hamza-hakimzade-niyazi-ru} {cite:wikipedia-hamza-hakimzade-niyazi-uz}. Kedua bacaan tersebut dihafal bersama dalam catatan catatannya, dan kredonya dicatat sebagai tidak diketahui, ditandai dengan bendera pendiri, sesuai aturan keraguan.
 
 ## Sources
 

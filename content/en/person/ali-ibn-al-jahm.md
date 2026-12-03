@@ -2,12 +2,13 @@
 id: person/ali-ibn-al-jahm
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-al-jahm.md}
 ---
 ## Overview
-Ali ibn al-Jahm, a poet who was associated with the Abbasid caliphs. Al-Suyuti relates that he entered upon [[person/al-mutawakkil|al-Mutawakkil]] holding two pearls, recited an ode, and was given one of them; then he recited other verses and was given the second. He also praised al-Wathiq in an ode. {cite:tarikh-khulafa-minhaj-1434 p.534,542}
+Ali ibn al-Jahm adalah seorang penyair yang terkait dengan khalifah Abbasiyah. Al-Suyuti menceritakan bahwa ia memasuki [[person/al-mutawakkil|Al-Mutawakkil]] Ia membawa dua mutiara, membacakan sebuah puisi, dan diberikan satu; kemudian ia membacakan bait-bait lain dan diberikan yang kedua. Ia juga memuji Al-Wathiq dalam sebuah puisi. {cite:tarikh-khulafa-minhaj-1434 p.534,542}
 
-## His end
-Al-Mas'udi says that al-Mutawakkil banished him to Khurasan in 232 AH, though it is said 239 AH, and that when he set out in 249 AH the horsemen of the Kalbiyyun met him near Qinnasrin and killed him. He describes him as hostile to Ali, displaying Sunnism, and sweet in his phrasing. {cite:muruj-al-dhahab p.497}
+## Akhir Hidupnya
+Al-Mas'udi mengatakan bahwa Al-Mutawakkil mengasingkannya ke Khurasan pada tahun 232 H, meskipun dikatakan pada tahun 239 H, dan ketika ia berangkat pada tahun 249 H, para ksatria Kalbiyun di dekat Al-Qansarin menemuinya dan membunuhnya. Ia menggambarkan Al-Mutawakkil sebagai musuh terhadap Ali, menunjukkan Sunni, dan ekspresi yang lembut. {cite:muruj-al-dhahab p.497}
 
-Ibn Fadl Allah al-Umari relates another report: that he was crucified at the gate of the palace of al-Shadhiyakh in Nishapur. {cite:umari-masalik-1924 p.233}
+Ibn Fadlallah al-Omari menceritakan kisah lain: Ia disalibkan di gerbang Istana Shahdikh di Nishapur. {cite:umari-masalik-1924 p.233}

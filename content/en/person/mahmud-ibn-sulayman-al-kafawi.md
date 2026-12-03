@@ -2,16 +2,17 @@
 id: person/mahmud-ibn-sulayman-al-kafawi
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mahmud-ibn-sulayman-al-kafawi.md}
 ---
 ## Overview
-Mahmud ibn Sulayman al-Hanafi al-Rumi al-Kafawi was a judge and a scholar of the biographies of the Hanafis, a native of the Turkish town of Kafa. The entry dates his death to about 990 AH, equal to about 1582 CE, and gives no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 172}.
+Mahmoud ibn Suleiman al-Hanafi al-Rumi al-Kafawi adalah seorang hakim dan cendekiawan biografi Hanafi, lahir di kota al-Kifa, Turki. Pintu masuk menandai kematiannya sekitar tahun 990 H, yaitu sekitar tahun 1582 M, dan tidak menyebutkan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 172}.
 
-## Career
-He studied in his town and mastered both Arabic and Turkish letters; he moved to Istanbul, then held the judgeship of Kafa for a time and returned to the capital dismissed, and he died there {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 172}.
+## Karier
+Ia belajar di kotanya dan menguasai sastra Arab serta Turki; ia pindah ke Istanbul, kemudian menjabat sebagai hakim Kef untuk beberapa waktu, kemudian kembali ke ibu kota sebagai komentator, di mana ia meninggal {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 172}.
 
-## Works
-Al-Zirikli names among his books Kata'ib A'lam al-Akhyar min Fuqaha' Madhhab al-Nu'man al-Mukhtar, in manuscript, of 573 leaves, on the men of the Hanafi school; and Sharh Adab al-Bahth, in manuscript {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 172}.
+## Karya
+Di antara bukunya, Al-Zarkali menyebutkan batalyon ulama terakhir dari ilmu hukum aliran Nu'man al-Mukhtar, dalam naskah berisi 573 folio, tentang para pria aliran Hanafi; dan buku 'Sharq Adab al-Bahth,' dalam sebuah naskah {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 172}.
 
 ## Death
-He died in the capital, Istanbul, about 990 AH, equal to about 1582 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 172}.
+Ia meninggal di ibu kota Istanbul sekitar tahun 990 H, yaitu sekitar tahun 1582 M {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 172}.

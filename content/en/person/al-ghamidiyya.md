@@ -2,14 +2,15 @@
 id: person/al-ghamidiyya
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-ghamidiyya.md}
 ---
 
 ## Summary
-The Ghamidi woman, a woman of the tribe of Ghamid who came to the Prophet in year 9 AH and confessed herself guilty of the grave offence {cite:mubarakpuri-raheeq p. 439}.
+The Ghamidiya woman, a woman from the tribe of Ghamid, came to the Prophet in the year 9 AH and confessed herself to the grave sin. {cite:mubarakpuri-raheeq p. 439}.
 
-## Her confession and [[event/stoning-of-al-ghamidiyya|stoning]]
-She came and confessed before the Prophet, who turned her back repeatedly, then deferred her until she bore her son and weaned him; she was stoned after his weaning {cite:mubarakpuri-raheeq p. 439}. The Prophet said of her that she had repented a repentance which, divided among seventy of Medina's people, would have sufficed them {cite:sahih-muslim}.
+## her confessions and [[event/stoning-of-al-ghamidiyya|stoning]]
+She came and confessed before the Prophet, who turned her back repeatedly, then postponed her until she gave birth to her son and weaned him; she was rejected after weaning him {cite:mubarakpuri-raheeq p. 439}. The prophet said about her that she repented from repentance that would have sufficed them if she was divided among seventy people of Medina {cite:sahih-muslim}.
 
 ## For young visitors
-A woman confessed a grave sin before the Prophet and insisted on bearing its punishment after her child had grown; the Prophet described her repentance as truly immense.
+A woman confessed a grave sin before the Prophet and insisted on bearing her punishment after her child grew up; the Prophet described her repentance as truly great.

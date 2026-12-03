@@ -1,15 +1,15 @@
 ---
 id: person/giustiniani
 lang: en
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/giustiniani.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/giustiniani.md}
 ---
-## Summary
-Justinian, the leader of the defenders of Constantinople during the siege of 857 AH/1453 AD, according to al-Sallabi's records.
+## Ringkasan
+Justinianus, komandan para pembela Konstantinopel selama pengepungan tahun 857 H / 1453 M, menurut catatan Pasif.
 
-## Defending vulnerabilities
-She bravely defended the gap opened by the Ottoman defenders in the Likos Valley on April 18, which was narrow and the target of arrows and projectiles heavily aimed at the attackers {cite:dawlat-uthmaniyya-salabi p. 96}.
+## Melindungi kerentanan
+Kapal ini dengan berani mempertahankan celah yang dibuka oleh pembela Ottoman di Lembah Lykos pada 18 April, yang sempit dan menjadi sasaran panah serta peluru yang diarahkan berat ke penyerang {cite:dawlat-uthmaniyya-salabi p. 96}.
 
-## Wounds and withdrawal
-In the final attack, he was severely wounded, so he retreated from the battlefield and boarded a fleeing ship, so that the Emperor [[person/constantine-xi-palaiologos|Constantine himself]] took command of the defenders in his place {cite:dawlat-uthmaniyya-salabi p. 110}.
+## Luka dan penarikan diri
+Dalam serangan terakhir, ia terluka parah, mundur dari medan perang, menaiki kapal yang melarikan diri, dan kaisar [[person/constantine-xi-palaiologos|Konstantinus sendiri]] Ia mengambil alih kepemimpinan para pembela menggantikan dirinya {cite:dawlat-uthmaniyya-salabi p. 110}.

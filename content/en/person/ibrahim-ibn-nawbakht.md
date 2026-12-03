@@ -2,13 +2,14 @@
 id: person/ibrahim-ibn-nawbakht
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-ibn-nawbakht.md}
 ---
 
 ## Overview
-Abu Ishaq Ibrahim ibn Nawbakht, one of the early Shi'i theologians, and author of the book *al-Yaqut* (The Ruby). {cite:duha-islam p.892}
+Abu Ishaq Ibrahim ibn Nawbakht adalah salah satu teolog Syiah awal dan penulis buku *Al-Yaqut* (Al-Yaqut). {cite:duha-islam p.892}
 
-## The book al-Yaqut
-Ahmad Amin, in *Duha al-Islam*, says that he read the book in a rare manuscript that his friend Abu Abdallah al-Zanjani had given him as a gift. He judges it to resemble the books of the Mu'tazili principles except in a few questions, among them the imamate, the imamate of Ali, and the imamate of the eleven after him. He takes this as evidence that the principles of the Shi'a and the Mu'tazila met. This is Ahmad Amin's view. {cite:duha-islam p.892}
+## Kitab Ruby
+Ahmed Amin mengatakan dalam *Klarifikasi Islam*, bahwa ia membaca buku itu dalam manuskrip langka yang diberikan oleh temannya Abu Abdullah al-Zanjani sebagai hadiah. Ia percaya buku itu mirip dengan kitab-kitab prinsip Mu'tazili, kecuali dalam beberapa pertanyaan, termasuk Imamat, Imamate Ali, dan Imamate sebelas sebelas setelahnya. Ini adalah bukti bahwa prinsip-prinsip Syiah dan Mu'tazilite bertemu. Inilah sudut pandang Ahmad Amin. {cite:duha-islam p.892}
 
-The data do not record his year of death. It needs an additional source.
+Data tidak mencatat tahun kematiannya. Sumber tambahan diperlukan.

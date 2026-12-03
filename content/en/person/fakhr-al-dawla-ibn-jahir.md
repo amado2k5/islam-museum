@@ -2,15 +2,16 @@
 id: person/fakhr-al-dawla-ibn-jahir
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fakhr-al-dawla-ibn-jahir.md}
 ---
 
 ## Overview
-Fakhr al-Dawla ibn Jahir, vizier to the two caliphs al-Qa'im and al-Muqtadi. {cite:muntazam-ibn-al-jawzi j.8 p.290-291}
+Fakhr al-Dawla ibn Jahir, menteri khalifah al-Qa'im dan al-Muqtadi. {cite:muntazam-ibn-al-jawzi j.8 p.290-291}
 
-## Al-Qa'im's testament
-When al-Qa'im was dying, he summoned him and told him that he had employed Ibn Ayyub, Ibn al-Maslama, Ibn Darsa and Ibn Jahir in his days. He did not see anyone more fit for the state than Ibn Jahir and his sons. {cite:muntazam-ibn-al-jawzi j.8 p.290-291}
+## Kehendak Qa'im
+Ketika al-Qa'im sekarat, ia memanggilnya dan memberitahu bahwa ia pernah mempekerjakan Ibn Ayyub, Ibn al-Maslama, Ibn al-Darsa, dan Ibn al-Juhair di masa keadaannya. Ia tidak pernah melihat siapa pun yang lebih cocok untuk negara selain Ibn Juhayr dan putra-putranya. {cite:muntazam-ibn-al-jawzi j.8 p.290-291}
 
-He was among the witnesses to the appointment of al-Muqtadi as heir on the night of Sunday, the ninth of Sha'ban 467 AH. {cite:muntazam-ibn-al-jawzi j.8 p.290-291}
+Di antara saksi adalah penunjukan al-Muqtadi sebagai ahli waris pada malam Minggu, tanggal sembilan Sha'ban, 467 H. {cite:muntazam-ibn-al-jawzi j.8 p.290-291}
 
-He was also the one who summoned the Sharif Abu Ja'far to reconcile the Ash'ari in the strife of 469 AH. {cite:muntazam-ibn-al-jawzi j.8 p.306}
+Ia juga yang memanggil Sharif Abu Ja'far untuk berdamai dengan al-Ash'ari dalam konflik tahun 469 H. {cite:muntazam-ibn-al-jawzi j.8 p.306}

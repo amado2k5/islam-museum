@@ -2,12 +2,12 @@
 id: person/abbas-al-majnun
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b60, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/145" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abbas-al-majnun.md}
 ---
 ## Summary
-al-Abbas, known as al-Majnun, was pained with longing and withdrawn from people, watchful for his Beloved and set apart from his own kind. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 508, sequence 509, on page 145. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/145}
+Al-Abbas, known as the madman, was troubled by longing and detached from creation, was a watchful servant of his beloved and a companion to his kind. Biography of him [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] In the tenth part of "[[work/hilyat-al-awliya|The ornament of the saints]]» (Printed translation 508) on page 145, serial 509. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/145}
 
-## Ibn al-Mubarak on Mount Lebanon
-Ibn al-Mubarak relates that he climbed Mount Lebanon and saw a man in a woolen robe with torn sleeves, on which was written: not to be sold or bought. The man wore a hair cloth, a cloak of contentment, and a turban of trust in God. When he saw Ibn al-Mubarak he hid behind a tree, and Ibn al-Mubarak adjured him by God until he appeared. Ibn al-Mubarak said: you servants endure solitude and suffer the loneliness of these deserts. He laughed, put his sleeve on his head, and recited verses of longing for his Beloved, asking Paradise not for its own delights but to see Him. He then vanished. Ibn al-Mubarak watched that spot for a year without seeing him. He met Abu Sulayman al-Darani, described him, and al-Darani wept and said: alas for my longing to see him once more. He said: that is al-Abbas al-Majnun, who eats two meals a month of tree fruit or plants of the earth, and has worshipped for sixty years. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/145}
+## The meeting of the son of Mubarak on Mount Lebanon
+Ibn al-Mubarak narrates that he climbed Mount Lebanon and saw a man wearing a woolen robe with uncut sleeves, with the inscription 'Neither to be bought nor sold.' He was wrapped in an apron of hair, clothed in the cloak of contentment, and turbaned in the turban of reliance. When he saw him, he hid behind a tree, so he prayed to God, and he appeared. He said to him: You are the people of all people, enduring loneliness and enduring hardship in these lonely wastelands. He laughed, put his sleeve on his head, and recited verses about longing for his beloved, asking for paradise not for pleasure but for seeing him. Then he disappeared, so Ibn al-Mubarak took over that place for a year and did not see him. He met Abu Sulayman al-Darani and described his character, so Al-Darani wept and said: I longed for another glance from him. He said: That mad Abbas eats two meals a month from the fruits of trees or plants of the earth, and has been worshipping for sixty years. The word "al-shawa" appears in the description but is unclear in scanning and is confirmed to mean poetry. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/145}

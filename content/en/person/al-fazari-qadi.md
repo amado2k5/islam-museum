@@ -2,9 +2,10 @@
 id: person/al-fazari-qadi
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-fazari-qadi.md}
 ---
-## Overview
-Ibrahim ibn Abd al-Rahman ibn Ibrahim ibn Saba', Abu Ishaq, Burhan al-Din ibn al-Farkah al-Fazari: one of the senior Shafi'is, Egyptian in origin, of a Damascus family of learning, who lived from 660 to 729 AH (1262–1329 CE). He was offered the chief judgeship of Syria and declined it, devoting himself to teaching and worship, and died in Damascus. {cite:al-aalam v.1 p.45}
+## Summary
+Ibrahim ibn Abd al-Rahman ibn Ibrahim ibn Saba', Abu Ishaq, Burhan al-Din Ibn al-Farkahah al-Fazari: one of the prominent Shafi'is, originally Egyptian, from Damascus from a family of knowledge, lived between 660 AH and 729 AH (1262–1329 CE). He was offered the position of judge of the Levant but refused, interrupting teaching and worship, and died in Damascus. {cite:al-aalam v.1 p.45}
 
-His works include Ta'liq ala al-Tanbih in Shafi'i fiqh; Ta'liq ala Mukhtasar Ibn al-Hajib in legal theory; Ba'ith al-Nufus ila Ziyarat al-Quds al-Mahrus on visiting Jerusalem; al-A'lam bi-Fada'il al-Sham on the merits of Syria; al-Mana'ih li-Talib al-Sayd wa-l-Dhaba'ih on hunting and slaughter; and a book of his teachers of which a manuscript fragment survives in the Zahiriyya. {cite:al-aalam v.1 p.45}
+Among his books are "Commentary on Tanbih" on Shafi'i jurisprudence, "Commentary on the Mukhtasar Ibn al-Hajib" on the principles of jurisprudence, "Ba'ith al-Nufus ila Ziyarat al-Quds al-Mahrous," "Al-A'lam bi Fada'il al-Sham," "Al-Mina'ih li Talib al-Sayyid wa al-Dhabi'ih," and the book "His Teachers," of which only a manuscript fragment remains in al-Zahiriyyah. {cite:al-aalam v.1 p.45}

@@ -2,10 +2,11 @@
 id: person/ibn-al-saati
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-saati.md}
 ---
-## Summary
-Ibn al-Sa'ati, the brilliant poet Baha' al-Din 'Ali b. Muhammad b. Rustam; Ibn Khallikan says he has a diwan filling two volumes of consummate mastery, and a delicate one called *Muqatta'at al-Nil* — from it, in fine division: 'the dew on the boughs' threads like moist pearls the breeze shakes till they fall; the bird reads, the stream is a page, the wind writes, and passion is cut.' {cite:shadharat-dhahab}
+## Ringkasan
+Ibn al-Sa'di, penyair cemerlang Baha' al-Din Ali ibn Muhammad ibn Rustam; Ibn Khallikan mengatakan ia memiliki sebuah diwan yang mengisi dua jilid dengan presisi sempurna, dan sebuah jilid yang tepat berjudul *Maqta' al-Nil* — darinya dalam bagian yang tepat: 'Embun ada di dahan' yang dijahit seperti mutiara basah, dan angin bergoyang hingga jatuh; burung itu membaca: 'Aliran adalah halaman, angin menulis, dan gairah terpotong.' {cite:shadharat-dhahab}
 
 ## Death
-His son told him at Cairo that his father died Thursday the twenty-third of Ramadan 604 at Cairo, buried at the Muqattam's foot, aged fifty-one years, six months and twelve days. {cite:shadharat-dhahab}
+Putranya memberitahunya di Kairo bahwa ayahnya meninggal pada hari Kamis, tanggal dua puluh tiga Ramadan 604 di Kairo, dimakamkan di kaki Muqtam, pada usia lima puluh satu tahun, enam bulan, dan dua belas hari. {cite:shadharat-dhahab}

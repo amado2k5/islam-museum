@@ -2,10 +2,11 @@
 id: person/allan-al-shuubi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/allan-al-shuubi.md}
 ---
-## Overview
-Allan al-Shu'ubi, a Persian-origin transmitter of genealogies and reports. Ibn al-Nadim says that he used to copy in the House of Wisdom for al-Rashid, al-Ma'mun and the Barmakids. {cite:duha-islam}
+## Ringkasan
+Allan Al-Sha'ubi adalah seorang ahli silsilah asal Persia. Ia biasa menyalin dalam Bayt al-Hikma oleh al-Rashid, al-Ma'mun, dan al-Barmakid, menurut Ibn al-Nadim. {cite:duha-islam}
 
-## Notes for researchers
-- The recorded source is Ahmad Amin's "Duha al-Islam" (vol. 3, p. 80), citing the "Fihrist"; the "Fihrist" itself has not been checked. This needs an additional source.
+## Catatan untuk Peneliti
+- Sumber yang tercatat adalah "Duha al-Islam" oleh Ahmed Amin (vol. 3, hlm. 80), mengutip "Al-Fihrist"; kami tidak merujuk pada "Al-Fihrist" itu sendiri. Sumber tambahan diperlukan.

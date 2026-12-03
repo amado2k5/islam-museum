@@ -2,34 +2,36 @@
 id: person/al-mutawakkil
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mutawakkil.md}
 ---
-## Overview
-[[person/al-mutawakkil|Al-Mutawakkil ala Allah]], an Abbasid caliph, given the allegiance of the elite at the moment of al-Wathiq's death, and then the allegiance of the common people at the decline of the sun. {cite:tabari-khayyat-part3 scan 98}
 
-## The allegiance
-Al-Tabari says that the allegiance of the elite to al-Mutawakkil was at the moment of al-Wathiq's death, and that the common people gave him the allegiance at the decline of the sun. {cite:tabari-khayyat-part3 scan 98}
+## Ringkasan
+[[person/al-mutawakkil|Al-Mutawakkil Ala Allah]] Khalifah Abbasiyah dijanjikan setia kepadanya melalui janji pribadi pada saat kematian al-Wathiq, lalu dengan janji umum saat matahari terbenam {cite:tabari-khayyat-part3 مسح 98}.
 
-## His sons and the offices
-Al-Mutawakkil appointed his two sons to the posts and districts named in the book, among them prayer, the aides, the judgeship, the grievances and the land-tax. {cite:tabari-khayyat-part3 scan 126}
+## Kesetiaan
+Al-Tabari menyebutkan bahwa janji khusus kepada Al-Mutawakkil terjadi pada saat kematian Al-Wathiq, dan rakyat biasa bersumpah setia kepadanya saat matahari terbenam {cite:tabari-khayyat-part3 مسح 98}.
 
-## Movements
-He went out to al-Mada'in in Jumada al-Ula, after the affair of Ibn al-Bu'ayth had ended. {cite:tabari-khayyat-part3 scan 110}
+## Anak-anak dan bisnisnya
+Al-Mutawakkil menunjuk kedua putranya untuk tugas dan urusan yang disebutkan dalam buku tersebut, termasuk doa, bantuan, peradilan, keluhan, dan perpajakan {cite:tabari-khayyat-part3 مسح 126}.
 
-## His secretaries and men
-He made Ubayd Allah ibn Yahya ibn Khaqan his secretary. He sent his son al-Mu'tazz to visit Ishaq ibn Ibrahim in his illness, together with [[person/bugha-al-shirabi|Bugha al-Shirabi]]. {cite:tabari-khayyat-part3 scan 135} {cite:tabari-khayyat-part3 scan 131}
+## Mobilitas
+Al-Mutawakkil pergi ke Al-Mada'in di Jumada al-Awwal, setelah berakhirnya komando Ibn al-Ba'ith {cite:tabari-khayyat-part3 مسح 110}.
 
-## Notes for researchers
-- The events here are from the first volume of al-Tabari (the third part in Khayyat's edition), extracted by reading the specified pages. Most of the material has not been put in chronological order because the years are not readable in the scanned text.
-- Some reports on garbled pages were left out, among them page 188 (his question to Bugha about the affair), and the page images need to be checked.
-- References are to scan page numbers, not to the printed pagination.
-- The entry is very partial; a full biography of his caliphate was not written because the other pages have not been read.
+## Bukunya dan Orang-orangnya
+Al-Mutawakkil menulis Ubaidullah bin Yahya bin Khaqan {cite:tabari-khayyat-part3 مسح 135}. Ia mengirim putranya Al-Mu'tazz untuk mengunjungi Ishaq ibn Ibrahim selama sakitnya, bersama dengan [[person/bugha-al-shirabi|Bagha Al-Sharabi]] {cite:tabari-khayyat-part3 مسح 131}.
+
+## Catatan untuk Peneliti
+- Peristiwa di sini berasal dari jilid pertama Al-Tabari (bagian ketiga dalam edisi Khayyat), dan diambil dengan membaca halaman-halaman yang ditentukan; sebagian besar materi tidak tersusun secara kronis karena tahun-tahun tersebut tidak dibaca dalam OCR.
+- Saya mengecualikan berita tentang halaman yang membingungkan, termasuk halaman 188 (pertanyaannya tentang masalah ini), dan gambar halaman perlu ditinjau.
+- Referensi dilakukan berdasarkan nomor halaman scan, bukan dengan penomoran cetak.
+- Materi yang diceritakan sangat parsial; tidak ada terjemahan penuh tentang suksesinya yang ditulis karena tidak membaca halaman-halaman lainnya.
 
 ## For Sprouts
-Al-Mutawakkil ala Allah was an Abbasid caliph, acclaimed in a private pledge at the hour of al-Wathiq's death then by the public at midday. He gave his sons charge of the works including prayer, the guard, justice, grievances and the kharaj, and went out to al-Mada'in after the Ibn al-Ba'ith affair ended.
+Al-Mutawakkil 'ala Allah adalah seorang khalifah Abbasiyah. Sumpah pribadi tersebut diikrarkan setia pada saat kematian al-Wathiq, lalu jenderal bersumpah setia kepadanya saat matahari terbenam. Kedua putranya mengambil alih peran sebagai shalat, asisten, yudikatif, keluhan, dan pajak, lalu pergi ke kota-kota setelah berakhirnya dekret Ibn al-Ba'ith.
 
 ## For Explorers
-Al-Mutawakkil ala Allah, an Abbasid caliph, was acclaimed in a private pledge at the hour of al-Wathiq's death and then by the public at midday, as al-Tabari records. He gave his sons charge of the works and districts named in the book — among them prayer, the guard, justice, grievances and the kharaj. He appointed Ubayd Allah ibn Yahya ibn Khaqan as secretary, and sent his son al-Mu'tazz with Bugha al-Sharabi to visit Ishaq ibn Ibrahim in his illness. He went out to al-Mada'in in Jumada al-Ula after the Ibn al-Ba'ith affair ended.
+Al-Mutawakkil 'ala Allah adalah seorang khalifah Abbasiyah; janji khusus diberikan kepadanya pada saat kematian al-Wathiq, lalu janji umum diberikan kepadanya saat matahari terbenam, seperti yang disebutkan oleh al-Tabari. Ia menunjuk kedua putranya untuk peran dan tanggung jawab yang disebutkan dalam kitab tersebut, termasuk doa, bantuan, peradilan, keluhan, dan pajak. Ia menunjuk Ubayd Allah ibn Yahya ibn Khaqan sebagai wali, dan mengirim putranya al-Mu'tazz untuk mengunjungi Ishaq ibn Ibrahim selama sakitnya bersama Bagha al-Sharabi. Ia pergi ke Mada'in di Jumada al-Awwal setelah berakhirnya perintah Ibn al-Ba'ith.
 
 ## For Scholars
-Al-Mutawakkil ala Allah, an Abbasid caliph, was acclaimed in a private pledge at the hour of al-Wathiq's death and then by the public at midday, as al-Tabari records. Al-Mutawakkil gave his sons charge of the works and districts named in the book — among them prayer, the guard, justice, grievances and the kharaj. He appointed Ubayd Allah ibn Yahya ibn Khaqan as secretary, and sent his son al-Mu'tazz with Bugha al-Sharabi to visit Ishaq ibn Ibrahim in his illness. Al-Mutawakkil went out to al-Mada'in in Jumada al-Ula after the Ibn al-Ba'ith affair ended.
+Al-Mutawakkil 'ala Allah adalah seorang khalifah Abbasiyah; janji khusus diberikan kepadanya pada saat kematian al-Wathiq, lalu janji umum diberikan kepadanya saat matahari terbenam, seperti yang disebutkan oleh al-Tabari. Al-Mutawakkil mengangkat kedua putranya dengan tugas dan tanggung jawab yang disebutkan dalam kitab tersebut, termasuk doa, dukungan, peradilan, keluhan, dan pajak. Ia menunjuk Ubayd Allah ibn Yahya ibn Khaqan; ia mengirim putranya al-Mu'tazz untuk mengunjungi Ishaq ibn Ibrahim selama sakitnya bersama Bugha al-Sharabi. Al-Mutawakkil pergi ke Mada'in di Jumada al-Awwal setelah berakhirnya dekret Ibn al-Ba'ith.

@@ -2,55 +2,56 @@
 id: person/devlet-bahceli
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/devlet-bahceli.md}
 ---
-## Summary
-Devlet Bahçeli (born 1 January 1948) is a Turkish politician and economist who is the current chairman of the far-right, ultranationalist Nationalist Movement Party (MHP). Bahçeli has been described as a kingmaker in Turkish politics. He was elected chairman of the MHP in the first congress held after the death of Alparslan Türkeş in 1997 and has led the party ever since. {cite:wikipedia-devlet-bahceli-en} {cite:wikipedia-devlet-bahceli-ar}
+## Ringkasan
+Devlet Bahçeli (lahir 1 Januari 1948) adalah seorang politikus dan akademisi ekonomi Turki, serta pemimpin saat ini dari Partai Gerakan Nasional sayap kanan ekstrem (MHP). Ia telah digambarkan sebagai "pembuat raja" dalam politik Turki. Ia terpilih sebagai ketua partai pada konferensi pertama yang diadakan setelah kematian Alp Arslan Türkeş pada tahun 1997, dan sejak itu tetap berada di garis depan kehidupan partai Turki. {cite:wikipedia-devlet-bahceli-en} {cite:wikipedia-devlet-bahceli-ar}
 
-Bahçeli entered the Grand National Assembly for the first time in the 1999 general election as a deputy from Osmaniye, taking part as deputy prime minister in the DSP-MHP-ANAP coalition between 1999 and 2002. Since 2018 his party has supported President Erdoğan's governments in parliament within the People's Alliance. {cite:wikipedia-devlet-bahceli-en}
+Bahçeli pertama kali masuk Majelis Nasional Agung pada pemilihan tahun 1999 sebagai wakil wakil mewakili Osmaniye, berpartisipasi sebagai wakil perdana menteri dalam koalisi pemerintahan antara tahun 1999 dan 2002, dan sejak 2018 memimpin aliansi elektoral dan parlemen dengan Partai Keadilan dan Pembangunan, di mana partainya mendukung pemerintahan Presiden Recep Tayyip Erdoğan. {cite:wikipedia-devlet-bahceli-en}
 
-## Early life and education
-Devlet Bahçeli was born on 1 January 1948 in the rural district of Bahçe in the province of Osmaniye. According to his own account, he belonged to a well-established Turkmen family known as "Fettahoğulları", and is one of the four children of his family, with two siblings from his father's first marriage. His father, Salih Bahçeli, was one of the well-known farmers and merchants of Osmaniye, and his mother's name was Samiye. {cite:wikipedia-devlet-bahceli-en} {cite:wikipedia-devlet-bahceli-ar}
+## Kehidupan Awal dan Pendidikan
+Devlet Bahçeli lahir pada 1 Januari 1948 di kota Bahce di provinsi Ottoman. Menurut catatannya, ia berasal dari keluarga Turkmen terkemuka yang dikenal sebagai 'Fattah Oğlari,' salah satu dari empat bersaudara dalam keluarganya, dan ia memiliki dua saudara laki-laki dari pernikahan pertama ayahnya. Ayahnya, Saleh Bahçeli, adalah salah satu petani dan pedagang terkemuka di Ottomania, dan ibunya adalah Samia. {cite:wikipedia-devlet-bahceli-en} {cite:wikipedia-devlet-bahceli-ar}
 
-He completed his primary education in his hometown of Osmaniye, attended secondary school with his elder brother Servet in Adana, and lived with relatives in Istanbul for his high school education. He was accepted into Gazi University in 1967 and graduated from its Foreign Trade Department in 1971; among his classmates was his future political rival Kemal Kılıçdaroğlu. {cite:wikipedia-devlet-bahceli-en}
+Ia menyelesaikan pendidikan dasar di kampung halamannya Osmaniye dan melanjutkan sekolah menengah bersama kakaknya Serut di Çukurova College swasta di Adana, kemudian tinggal bersama kerabat di Istanbul untuk pendidikan menengahnya. Ia diterima di Universitas Gazi pada tahun 1967 dan lulus dari Departemen Perdagangan Luar Negeri pada tahun 1971. Di antara teman-teman sekelasnya adalah rival politiknya yang kemudian menjadi Kemal Kılıçdaroğlu. {cite:wikipedia-devlet-bahceli-en}
 
-Bahçeli worked as an assistant in the department of economics at Gazi University and affiliated high schools in 1972, was one of the founders of several professional associations of academics, received his doctorate in economics from Gazi University's Institute of Social Sciences, and continued lecturing in economic policy at the same university until 1987. {cite:wikipedia-devlet-bahceli-en}
+Ia bekerja sebagai asisten di Departemen Ekonomi Universitas Gazi dan sekolah tinggi afiliasinya pada tahun 1972, menjadi salah satu pendiri beberapa asosiasi akademik profesional, meraih gelar PhD di bidang ekonomi dari Institut Ilmu Sosial Universitas Gazi, dan terus mengajar kebijakan ekonomi di Fakultas Ekonomi dan Ilmu Administrasi di universitas yang sama hingga tahun 1987. {cite:wikipedia-devlet-bahceli-en}
 
-## Early political career
-In his youth, Bahçeli attended Alparslan Türkeş's seminars. While he was still a student at Gazi University in 1967, he worked as the founder and manager of the Grey Wolves. He served as the general secretary of the Turkish National Student Union between 1970 and 1971. {cite:wikipedia-devlet-bahceli-en}
+## Awal Mula Politik
+Di masa mudanya, Bahçeli mengikuti seminar Alp Arslan Türkeş, pemimpin partai yang mendahului Partai Gerakan Nasionalis. Saat menjadi mahasiswa di Universitas Gazi pada tahun 1967, ia bekerja sebagai pendiri dan direktur organisasi 'Serigala Abu-abu'. Ia menjabat sebagai Sekretaris Jenderal Serikat Mahasiswa Nasional Turki antara tahun 1970 dan 1971. {cite:wikipedia-devlet-bahceli-en}
 
-After the 1980 coup, Bahçeli defended executives and members of the MHP and other nationalist organisations who were imprisoned. He resigned from his teaching position in 1987, when Türkeş requested his involvement in party politics, and was elected general secretary of the Nationalist Task Party (MÇP) in its 1987 congress, later serving in several positions in the upper echelons of the MÇP and the MHP. {cite:wikipedia-devlet-bahceli-en}
+Setelah kudeta tahun 1980, Behçeli membela para pemimpin Partai Gerakan Nasionalis, anggotanya, dan organisasi nasionalis yang telah dipenjara. Ia mengundurkan diri dari posisi pendidikannya pada tahun 1987 ketika Türkeş meminta keterlibatannya dalam politik partai, terpilih sebagai Sekretaris Jenderal Partai Buruh Nasionalis pada kongresnya tahun itu, dan memegang beberapa posisi kepemimpinan senior di kedua partai pada berbagai waktu. {cite:wikipedia-devlet-bahceli-en}
 
-## Leader of the MHP
-After the death of Alparslan Türkeş in 1997, Bahçeli won a second extraordinary congress against Türkeş's son Tuğrul Türkeş and was elected the new chairman of the MHP. With a new leader, the MHP increased its vote share from 8.18% to 17.98% in the 1999 election, its highest vote rate in its history, and became the second largest party. {cite:wikipedia-devlet-bahceli-en} {cite:wikipedia-devlet-bahceli-ar}
+## Kepemimpinan Partai Gerakan Nasionalis
+Setelah kematian Alp Arslan Türkş pada tahun 1997, Bahçeli memenangkan kongres luar biasa kedua melawan putra Türkş, Tugrul Türkş, dan terpilih sebagai pemimpin baru Partai Gerakan Nasionalis. Dengan kepemimpinan baru, partai ini meningkatkan persentase suaranya dari 8,18% menjadi 17,98% dalam pemilihan tahun 1999, persentase tertinggi dalam sejarahnya, dan menjadi partai terbesar kedua. {cite:wikipedia-devlet-bahceli-en} {cite:wikipedia-devlet-bahceli-ar}
 
-Bahçeli served as deputy prime minister in Bülent Ecevit's coalition government. He announced on 7 July 2002 his withdrawal of support for the government, calling for new elections to be held on 3 November. However, the MHP was expelled from parliament for not passing the 10% electoral threshold in the 2002 election, polling 8%. Bahçeli resigned his chairmanship, announcing "I am the only one responsible for the failure", but was re-elected in the party's 2003 congress. {cite:wikipedia-devlet-bahceli-en}
+Bahçeli menjabat sebagai Wakil Perdana Menteri dalam pemerintahan koalisi Bülent Ecevid dan mengumumkan pada 7 Juli 2002 penarikan dukungannya terhadap pemerintahan, menyerukan pemilihan dini pada 3 November. Dalam pemilihan 2002, partai dikeluarkan dari parlemen karena tidak melebihi ambang batas 10% pemilihan, sehingga Bahceli mengundurkan diri dari kepemimpinan partai, mengklaim bahwa ia bertanggung jawab penuh atas kegagalan tersebut, namun ia terpilih kembali sebagai presiden pada kongres partai tahun 2003. {cite:wikipedia-devlet-bahceli-en}
 
-He and his party re-entered parliament in the 2007 general election and he was repeatedly re-elected chairman. Following the MHP's poor performance in the November 2015 general election, an intra-party crisis erupted: hundreds of delegates demanded an extraordinary congress, Bahçeli refused, and prominent names such as Meral Akşener were expelled and founded the Good Party under her leadership on 25 October 2017. {cite:wikipedia-devlet-bahceli-en}
+Ia kembali ke parlemen bersama partainya dalam pemilihan 2007 dan tetap menjadi presiden partai serta terpilih kembali dalam konferensi partai berturut-turut. Setelah kinerja partai yang buruk pada pemilihan November 2015, terjadi krisis di dalam partai: ratusan delegasi menuntut kongres luar biasa, Behçeli menolak, tokoh-tokoh terkemuka seperti Meral Akşener dikeluarkan dari partai, dan anggota yang dikeluarkan mendirikan 'Partai Baik' yang dipimpin oleh Akşener pada 25 Oktober 2017. {cite:wikipedia-devlet-bahceli-en}
 
-## People's Alliance
-Bahçeli was initially a fierce critic of Recep Tayyip Erdoğan throughout the 2000s and 2010s, until his newfound closeness to Erdoğan after the intra-party crisis. He supported Erdoğan in the 2017 constitutional amendment referendum, and in 2018 an electoral alliance between the AKP and the MHP called the People's Alliance was established. {cite:wikipedia-devlet-bahceli-en}
+## Aliansi Rakyat
+Bahçeli adalah kritikus keras terhadap Recep Tayyip Erdoğan selama dua dekade pertama abad ini, kemudian semakin dekat dengannya setelah krisis internal partainya. Ia mendukung amandemen konstitusi dalam referendum 2017, dan pada 2018, dibentuk aliansi elektoral antara Partai Keadilan dan Pembangunan dengan Partai Gerakan Nasionalis yang disebut 'Aliansi Rakyat.' {cite:wikipedia-devlet-bahceli-en}
 
-Bahçeli stated that he was not running for president and that the MHP would support Erdoğan's candidacy. Erdoğan was re-elected president, and the MHP received 11% of the votes and 49 deputies. The MHP has since given confidence and supply to AKP governments, maintained the alliance in the 2019 local elections, and Bahçeli was re-elected chairman in the congresses of 2018 and 2021. {cite:wikipedia-devlet-bahceli-en}
+Bahçeli menyatakan bahwa ia tidak akan mencalonkan diri sebagai presiden dan partainya akan mendukung pencalonan Erdoğan; Erdoğan terpilih kembali sebagai presiden, dan Partai Gerakan Nasionalis memperoleh 11% suara serta 49 deputi. Sejak saat itu, partai tersebut memberikan kepercayaan dan dukungan parlemen kepada pemerintah Partai Keadilan dan Pembangunan, mempertahankan aliansi dalam pemilihan lokal 2019, dan Bahçeli terpilih kembali sebagai presiden partai pada kongres 2018 dan 2021. {cite:wikipedia-devlet-bahceli-en}
 
-## Positions and criticism
-This section should be read as a presentation of differing positions reported in the sources, not as the museum's verdict on them.
+## Posisi dan Kritik
+Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sumber, bukan sebagai penilaian oleh museum.
 
-**His reported positions:** Bahçeli is critical of the pro-Kurdish Peoples' Democratic Party (HDP), which he demands be banned; when the Constitutional Court turned down an indictment for banning the party, he demanded the closure of the court itself. In October 2024, Bahçeli suggested offering PKK leader Abdullah Öcalan parole if he renounced violence and disbanded his group — a proposal that shocked many, since in 2007 he had thrown a noose at a rally to demand Öcalan's execution. {cite:wikipedia-devlet-bahceli-en}
+**Pendapat yang dikutip:** Bahceli mengkritik Partai Demokratik Rakyat pro-Kurdi dan menyerukan larangan partai. Ketika Mahkamah Konstitusi menolak dakwaan yang melarang partai tersebut, ia menuntut agar pengadilan itu sendiri ditutup. Pada Oktober 2024, Bahceli mengusulkan pembebasan bersyarat kepada pemimpin PKK Abdullah Öcalan jika ia meninggalkan kekerasan dan membubarkan organisasinya, usulan yang mengejutkan banyak orang karena ia menuntut eksekusi Öcalan dalam rapat umum tahun 2007. {cite:wikipedia-devlet-bahceli-en}
 
-**Criticism reported:** The article reports accusations that he incited violence against journalists after assaults in Ankara in January 2021; Bahçeli rejected the claim that he incited the attacks, calling it a cheap provocation. Charges were also filed against him in 2023 by a columnist after an attempted raid on his home. The article also reports his close ties to mafia leader Alaattin Çakıcı, whom he visited in prison and for whom he demanded a general amnesty, a demand Erdoğan denied, and controversial statements concerning Armenians, Greece and minorities, including his 2015 remarks about Koreans and Chinese and his denial that there were genocides in Turkey's history. {cite:wikipedia-devlet-bahceli-en}
+**Kritik yang ditujukan kepadanya:** Artikel tersebut menyampaikan tuduhan terhadapnya menghasut kekerasan terhadap jurnalis setelah serangan Ankara pada Januari 2021, di mana Behçeli membantah menghasut serangan tersebut dan menggambarkan klaim tersebut sebagai provokasi murahan. Keluhan diajukan terhadapnya pada 2023 setelah upaya penggerebekan rumah seorang kolumnis. Artikel tersebut juga melaporkan hubungan dekatnya dengan pemimpin mafia Aladdin Çakıci, yang mengunjunginya di penjara dan menuntut amnesti umum untuknya, permintaan yang ditolak Erdoğan. Artikel tersebut juga melaporkan posisi kontroversial Behçeli terhadap orang Armenia, Yunani, dan minoritas, termasuk pernyataannya tentang Korea dan Tiongkok pada 2015 serta penyangkalannya atas genosida dalam sejarah Turki. {cite:wikipedia-devlet-bahceli-en}
 
-Bahçeli's gaffes during speeches and malapropisms are well known in Turkish politics; one speech during the 2009 local elections campaign, coinciding with the 40th anniversary of the MHP, became a meme. {cite:wikipedia-devlet-bahceli-en}
+Zelat Bahçeli dikenal karena pidatonya dan kesalahan verbalnya dalam politik Turki, terutama pidato selama kampanye pemilihan lokal 2009 yang bertepatan dengan peringatan 40 tahun Partai Gerakan Nasionalis dan menjadi luas beredar. {cite:wikipedia-devlet-bahceli-en}
 
-## Works
-The article credits Bahçeli with a number of political books and manifestos, including works on Turkey's agenda, on democracy, freedom and the constitution, and on power unity for the survival of the nation and the state. {cite:wikipedia-devlet-bahceli-en}
+## Publikasi
+Artikel tersebut mengaitkan sejumlah buku dan pernyataan politik kepada Bahçeli, termasuk buku tentang agenda Turki, demokrasi, kebebasan, konstitusi, dan Persatuan Kekuatan untuk Kelangsungan Bangsa dan Negara. {cite:wikipedia-devlet-bahceli-en}
 
 ## Personal life
-Bahçeli is unmarried, as the article states. He supported the football team Beşiktaş until 2023, but cancelled his membership in the club after fans demanded the government's resignation over its response to the February 2023 earthquake. On 6 February 2025 he was hospitalised for a planned heart valve replacement surgery. {cite:wikipedia-devlet-bahceli-en}
+Behceli tidak menikah, menurut artikel tersebut. Ia adalah pendukung tim sepak bola Beşiktaş hingga tahun 2023, ketika ia membatalkan keanggotaannya setelah para penggemarnya menuntut pengunduran dirinya pasca gempa bumi Februari 2023. Pada 6 Februari 2025, ia dirawat di rumah sakit untuk operasi penggantian katup jantung yang direncanakan. {cite:wikipedia-devlet-bahceli-en}
 
-## Influence and audience
-Bahçeli has led the MHP for more than a quarter of a century and has been described as a "kingmaker": since 2018 his party's parliamentary support has been a pillar of the survival of AKP governments, after he spent years as one of Erdoğan's fiercest critics. {cite:wikipedia-devlet-bahceli-en}
+## Dampak dan Audiens
+Bahçeli telah memimpin Partai Gerakan Nasionalis selama lebih dari seperempat abad dan telah digambarkan sebagai 'pembuat raja,' karena dukungan parlemennya sejak 2018 menjadi pilar pemerintahan Partai Keadilan dan Pembangunan, setelah menjadi salah satu kritikus paling keras Erdoğan selama bertahun-tahun. {cite:wikipedia-devlet-bahceli-en}
 
-## References
-- The defined sources cited above, recorded in `data/source/`.
-- Later translations and edits of this article require periodic review with clear update dates.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

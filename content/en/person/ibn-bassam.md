@@ -2,10 +2,11 @@
 id: person/ibn-bassam
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-bassam.md}
 ---
 ## Overview
-Ali ibn Bassam al-Shantarini al-Andalusi, Abu al-Hasan, was a man of letters, one of the writers who became viziers {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266}. His nisba is from Shantarin, called today Santarem in Portugal {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266}. He died in 542 AH (1147 CE); al-Zirikli gives no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266}.
+Ali ibn Bassam al-Shantarini al-Andalusi, Abu al-Hasan, adalah seorang sastrawan dan salah satu penulis yang menjadi menteri {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266}. Ia berasal dari Chantarín, yang sekarang dikenal sebagai Santarém di Portugal {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266}. Ia meninggal pada tahun 542 H (1147 M); al-Zarkali tidak menyebutkan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266}.
 
-## Al-Dhakhira
-He was famous for his book "al-Dhakhira fi Mahasin Ahl al-Jazira", of which three parts were printed and the rest was prepared for printing; it runs to eight volumes and holds 154 detailed biographies of notables of literature and politics, men who were his contemporaries or lived a little before him {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266}.
+## Persediaan
+Ia menjadi terkenal lewat bukunya "Al-Dhakhira fi Al-Mahasin, Orang-Orang Semenanjung," yang terdiri dari tiga volume dicetak dan sisanya dipersiapkan untuk dicetak; buku ini terdiri dari delapan volume dan berisi 154 biografi rinci tokoh-tokoh terkemuka dalam sastra dan politik, serta orang-orang sezamannya atau yang hidup tak lama sebelum beliau. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 266}.

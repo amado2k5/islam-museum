@@ -2,12 +2,13 @@
 id: person/khalid-ibn-sufyan-al-hudhali
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khalid-ibn-sufyan-al-hudhali.md}
 ---
 
 ## Overview
-A man of [[group/hudhayl|Hudhayl]], of whom the Prophet told Abdallah ibn Unays that he had heard he was gathering people to attack him when he was at Nakhla or at 'Urana. {cite:ibn-hisham-saqqa 4/267} [[person/abdullah-ibn-unays|Abdallah ibn Unays]] went out to him alone, and found him in a litter of women seeking a camp for them. He told him that he was of Khuza'a and had heard of his gathering against Muhammad, and had come to join him. He walked with him until he had the chance, then killed him with the sword and went out. When he came to the Prophet, the Prophet gave him a [[object/staff-of-abdullah-ibn-unays|staff]]. See [[event/killing-of-khalid-ibn-sufyan-al-hudhali|the account]]. {cite:ibn-hisham-saqqa 4/267} {cite:ibn-hisham-saqqa 4/268}
+Pria dari [[group/hudhayl|Hadayel]], yang memberitahu Nabi Abdullah ibn al-Anais bahwa ia mendengar orang-orang berkumpul untuk menyerangnya saat ia berada di Nakhla atau di Orana. {cite:ibn-hisham-saqqa 4/267} [[person/abdullah-ibn-unays|Abdullah bin Ounais]] Ia pergi sendirian dan menemukan Nabi di antara sekelompok wanita yang mencari perkemahan untuk mereka. Ia mengatakan bahwa ia berasal dari Puz'ah dan telah mendengar tentang perkumpulannya melawan Muhammad, jadi ia datang untuk bergabung dengannya. Ia berjalan bersama Nabi sampai ada kesempatan, lalu membunuhnya dengan pedang dan pergi. Ketika ia datang kepada Nabi, Nabi memberinya [[object/staff-of-abdullah-ibn-unays|Staf]]. lihat [[event/killing-of-khalid-ibn-sufyan-al-hudhali|Akun]]. {cite:ibn-hisham-saqqa 4/267} {cite:ibn-hisham-saqqa 4/268}
 
-## Notes on the report
-- "At Nakhla or at 'Urana" is the transmitter's doubt about the place. {cite:ibn-hisham-saqqa 4/267}
-- That he was gathering people against the Prophet is what "reached" the Prophet; Ibn Ishaq does not relay anything about him from his own side.
+## Tanda Baru
+- "Di telapak tangan atau 'orana,' pengirim curiga dengan tempat itu. {cite:ibn-hisham-saqqa 4/267}
+- Dan bahwa ia digunakan untuk mengumpulkan orang melawan Nabi itulah yang "menjangkau" Nabi; Ibn Ishaq tidak menceritakan apa pun darinya dari pihaknya.

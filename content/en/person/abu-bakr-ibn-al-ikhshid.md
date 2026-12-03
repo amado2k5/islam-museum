@@ -2,12 +2,13 @@
 id: person/abu-bakr-ibn-al-ikhshid
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-bakr-ibn-al-ikhshid.md}
 ---
 ## Overview
-Abu Bakr ibn al-Ikhshid, a scholar whose view on the origin of the name of the Mu'tazila Ibn al-Nadim records. {cite:fihrist-ibn-al-nadim p.557}
+Abu Bakr ibn al-Ikhshad, a scholar, recorded his view on the origin of the name Mu'tazila ibn al-Nadim. {cite:fihrist-ibn-al-nadim p.557}
 
-## His view on the origin of the name
-He said that the name "Mu'tazila" came to them in the days of [[person/al-hasan-al-basri|al-Hasan]], as some people reported, and that this was not established in his view. The well-known view among his scholars is that the name arose after al-Hasan. Its cause was that when al-Hasan died and [[person/qatada-ibn-diama|Qatada]] took his session, [[person/amr-ibn-ubayd|Amr ibn Ubayd]] withdrew from it with a group, and Qatada called them the Mu'tazila. {cite:fihrist-ibn-al-nadim p.557}
+## His Perspective on the Origin of the Name
+He said that the name "Mu'tazila" came to them during the days [[person/al-hasan-al-basri|Al-Hassan]], as some people mentioned, and this was not established in his opinion. The well-known opinion among his scholars is that the name originated after al-Hasan. The reason for this was that when al-Hasan and [[person/qatada-ibn-diama|Al-Qatadah]] Held its session, [[person/amr-ibn-ubayd|Amr ibn Ubaid]] He withdrew from it with a group, and the Qatadas called them the Mu'tazilites. {cite:fihrist-ibn-al-nadim p.557}
 
-What is not covered here: his biography and his date of death. A second source is needed.
+What is not addressed here: his biography and date of death. A second source is needed.

@@ -2,23 +2,27 @@
 id: person/jubayr-ibn-mutim
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jubayr-ibn-mutim.md}
 ---
 
-## Summary
-[[person/jubayr-ibn-mutim|Jubayr ibn Mut'im]] ibn Adi ibn Nawfal ibn Abd Manaf al-Qurashi al-Nawfali; he was among Quraysh's grandees and genealogists {cite:ibn-hajar-isaba p. 209}.
+## Ringkasan
+[[person/jubayr-ibn-mutim|Jubeir bin Mut'im]] ibn 'Adi ibn Nawfal ibn Abd Manaf al-Qurashi al-Nawfali, adalah salah satu ulama Quraisy terkemuka dan cendekiawan silsilah {cite:ibn-hajar-isaba p.209}.
 
-## Ransoming the captives of Badr
-He came to the Prophet over the ransom of the captives of [[event/battle-of-badr|Badr]] and heard him recite Surat al-Tur — he said: "that was the first faith that entered my heart". Bukhari related it in the Sahih, and the Prophet told him: "were your father alive and spoke to me for them, I would have given them to him" {cite:ibn-hajar-isaba p. 209}.
+## Penebusan tawanan Badr
+Dia datang kepada nabi untuk menebus para tawanan [[event/battle-of-badr|Badr]], maka ia mendengar Surah At-Tur dibaca, dan berkata: "Itulah pertama kalinya iman masuk ke dalam hatiku." Ini diceritakan oleh Al-Bukhari dalam Sahih, dan Nabi berkata kepadanya: "Jika ayahmu masih hidup dan berbicara kepadaku tentang surah-ku, aku akan memberikannya kepadanya." {cite:ibn-hajar-isaba p.209}.
 
-## His Islam
-He became Muslim between Hudaybiyya and the conquest — or it is said: at the conquest. Al-Baghawi said he became Muslim before Mecca's conquest {cite:ibn-hajar-isaba p. 209}.
+## Islam miliknya
+Dia memeluk Islam antara Hudaybiyyah dan penaklukan, dan dikatakan: selama penaklukan. Al-Baghawi berkata: Dia memeluk Islam sebelum penaklukan Mekah {cite:ibn-hajar-isaba p.209}.
 
-## Genealogy
-Ibn Ishaq mentions that when Umar was given al-Nu'man's lineage he called for Jubayr ibn Mut'im, who was the most knowing of Quraysh in the genealogies of Quraysh and the Arabs. Jubayr said: "I took genealogy from Abu Bakr al-Siddiq, and Abu Bakr was the most knowing of the Arabs in genealogy" {cite:ibn-hajar-isaba p. 209}.
+## silsilah
+Ibn Ishaq menyebutkan bahwa ketika Umar dibawa ke garis keturunan Nu'man, ia menyebut Jubayr ibn Mut'im, dan Quraysh adalah garis keturunan terbanyak di antara Quraisy dan Arab. Jubayr berkata: "Saya mengambil garis keturunan dari Abu Bakr al-Siddiq, dan Abu Bakr adalah garis keturunan terbanyak di antara orang Arab." {cite:ibn-hajar-isaba p.209}.
 
-## His claim in the division
-Sa'id ibn al-Musayyab relates that he and Uthman came to the Prophet and asked him to divide for them as he had divided for Banu Hashim and al-Muttalib — their kinship being one — but he refused, saying: "Banu Hashim and Banu al-Muttalib are one thing" {cite:ibn-hajar-isaba p. 210}.
+## Kebutuhannya di Divisi
+Sa'id ibn al-Musayyib menceritakan darinya bahwa dia dan Uthman datang kepada Nabi dan memintanya untuk membagi bagi bagi mereka seperti yang telah dibagikannya antara Banu Hashim dan Al-Muttalib. Mereka mengatakan hubungan kekerabatan mereka sama, tetapi dia menolak, berkata: "Banu Hashim dan Banu Al-Muttalib adalah satu dan sama." {cite:ibn-hajar-isaba p.210}.
 
-## His death
-He died in Mu'awiya's caliphate, in year fifty-seven, fifty-eight or fifty-nine {cite:ibn-hajar-isaba p. 210}.
+## Kematiannya
+Ia meninggal selama masa kekhalifahan Muawiya, pada tahun tujuh, delapan, atau lima puluh sembilan {cite:ibn-hajar-isaba p.210}.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasinya sebagai seorang Quraishi dari Nofal, salah satu ulama dan ulama Quraysh besar dari garis keturunan, dan disebutkan bahwa ia datang kepada Nabi sebagai tebusan bagi tawanan Badr dan mendengar Nabi mengucapkan Surah At-Tur saat shalat Maghrib, dan ini sesuai dengan kata-katanya sebagai pertama kalinya iman masuk ke dalam hatinya {cite:islamenc 108/10151}.

@@ -2,13 +2,14 @@
 id: person/harthama-ibn-ayan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/harthama-ibn-ayan.md}
 ---
 
 ## Overview
-Harthama ibn A'yan, an Abbasid commander. Al-Tabari reports that after he had finished with the affair of Abu al-Saraya in 200 AH, he set out from Kufa to Khurasan to meet al-Ma'mun, and went on, despite al-Ma'mun's letters ordering him to return to Syria or the Hijaz. {cite:tabari-tarikh-abu-al-fadl j.8 p.542}
+Harthama ibn Ayyan, seorang komandan Abbasiyah. Al-Tabari menceritakan bahwa setelah menyelesaikan masalah Abu al-Saraya pada tahun 200 H, ia berangkat dari Kufa ke Khurasan untuk bertemu al-Ma'mun, dan melanjutkan perjalanan meskipun surat al-Ma'mun memerintahkannya kembali ke Suriah atau Hijaz. {cite:tabari-tarikh-abu-al-fadl j.8 p.542}
 
-## His counsel to al-Amin
-Al-Mas'udi in "Meadows of Gold" reports that al-Amin consulted him about deposing his brother. He said, in substance: "No one who lies to you will advise you; do not embolden the commanders to depose you, lest they depose you, and do not make them break the covenant, lest they break your covenant." {cite:muruj-al-dhahab p.375}
+## Nasihat kepada sekretaris
+Al-Mas'udi menceritakan dalam "Muruj al-Dhahab" bahwa Al-Amin berkonsultasi dengannya tentang cara menggulingkan saudaranya. Ia berkata pada dasarnya: "Tidak ada seorang pun yang berbohong kepadamu akan menasihatimu; jangan dorong para pemimpin untuk menyingkirkanmu, agar tidak mereka menyingkirkanmu, dan jangan biarkan mereka melanggar perjanjian agar tidak melanggar janjimu." {cite:muruj-al-dhahab p.375}
 
-The order of events and the definition of his post need an additional source.
+Urutan peristiwa dan definisi posisinya memerlukan sumber daya tambahan.

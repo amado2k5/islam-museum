@@ -2,14 +2,15 @@
 id: person/al-hurr-ibn-abd-al-rahman-al-thaqafi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-hurr-ibn-abd-al-rahman-al-thaqafi.md}
 ---
 ## Overview
-Al-Hurr ibn Abd al-Rahman al-Thaqafi, governor of al-Andalus in the Umayyad period. {cite:salabi-umayyad-state-2020 p.83}
+Al-Hurr ibn Abd al-Rahman al-Khalfi, ruler of al-Andalus during the Umayyad period. {cite:salabi-umayyad-state-2020 p.83}
 
-## His governorship
-He moved the seat of government from Seville, where Abd al-Aziz ibn Musa had ruled, to Cordoba. He raided the lands of the Franks and the regions of Narbonne, took captives and booty, and returned with the prisoners and the spoils. {cite:salabi-umayyad-state-2020 p.83-84}
+## His Period of Rule
+He moved the government headquarters from Seville, where Abd al-Aziz ibn Musa was ruling, to Cordoba. He attacked Frankish lands and the Narbonne regions, took captives and spoils, and returned with the captives and spoils. {cite:salabi-umayyad-state-2020 p.83-84}
 
-While he was busy with raiding in the north-east, the resistance of the Bulays in the north-west revived, and he returned to fighting them before Umar ibn Abd al-Aziz dismissed him. {cite:salabi-umayyad-state-2020 p.83-84}
+While he was busy with raids in the northeast, Bulaway's resistance in the northwest returned, and he resumed fighting them before Umar ibn Abd al-Aziz expelled him. {cite:salabi-umayyad-state-2020 p.83-84}
 
-The book does not give exact dates for his governorship, which needs an additional source.
+The book does not mention exact dates for his reign, which requires an additional source.

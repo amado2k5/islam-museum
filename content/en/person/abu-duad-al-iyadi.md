@@ -1,11 +1,12 @@
 ---
 id: person/abu-duad-al-iyadi
 lang: en
-source_lang: en
-translators: []
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-duad-al-iyadi.md}
 ---
-## Overview
-Abu Duad al-Iyadi was a pre-Islamic poet of al-Hira, a contemporary of the Lakhmid king al-Mundhir b. Ma' al-Sama' (about 506-554 CE), who put him in charge of his horses. The encyclopaedia's entry, signed by Ch. Pellat, gives his name variously as Djuwayra, Djuwayriyya or Haritha b. al-Hadidiya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 134}
+## Summary
+Abu Du'ad al-Ayadi was a pre-Islamic poet from Al-Hirah, contemporary of Al-Mundhir ibn Ma' al-Sama' (circa 506-554 AD), who appointed him on horseback. The entry was signed by Charles Plas, and the encyclopedia mentions that his name appears in various forms including Juwayrah, Juwayriyah, or Haritha ibn al-Hadiyya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 134}
 
-## Horses and proverbs
-The line "diyar ka-diyar Abi Du'ad" in a verse of Kays b. Zuhayr became proverbial, and it gave rise to traditions that make Abu Du'ad the protégé of a generous patron, who is variously al-Mundhir, al-Harith b. Hammam or Kab. He is famous for his descriptions of horses, and some critics rank him above Tufayl al-Ghanawi and al-Nabigha al-Ja'di in that genre. The lexicographers never collected his poems systematically. Al-Asma'i accused Khalaf al-Ahmar of attributing forty qasidas of his own to Abu Du'ad. {cite:encyclopaedia-of-islam-2 vol. 1 p. 134}
+## Horses and Proverbs
+The saying of Kays ibn Zuhayr became like 'a land like the house of Abu Du'ad,' and narrations have emerged about him that make him a freedman of Karim, who is either al-Mundhir, al-Harith ibn Hammam, or Ka'b. He was famous for describing horses, and some critics prefer him in this art over al-Tufayl al-Ghanawi and al-Nabigha al-Ja'di. Linguists did not collect his poetry in a systematic manner, and al-Asma'i accused Khalaf al-Ahmar of attributing forty of his poems to Abu Du'ad. {cite:encyclopaedia-of-islam-2 vol. 1 p. 134}

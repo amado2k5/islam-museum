@@ -2,25 +2,26 @@
 id: person/beji-caid-essebsi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/beji-caid-essebsi.md}
 ---
 # Beji Caid Essebsi
 
-## Summary
-Mohamed Beji Caid Essebsi (29 November 1926 – 25 July 2019) was a Tunisian lawyer and politician who served as president of Tunisia from 31 December 2014 until his death in office in 2019, the first freely elected president of the republic. Before that he had been prime minister in 2011, in the months after the revolution. {cite:wikipedia-beji-caid-essebsi-en} {cite:wikipedia-beji-caid-essebsi-ar}
+## Ringkasan
+Mohamed Beji Caid Essebsi (29 November 1926 – 25 Juli 2019) adalah seorang pengacara dan politisi Tunisia yang menjabat sebagai Presiden Tunisia dari 31 Desember 2014 hingga wafatnya saat menjabat pada tahun 2019. Sebelumnya, ia menjabat sebagai Perdana Menteri pada tahun 2011 dalam beberapa bulan setelah revolusi. {cite:wikipedia-beji-caid-essebsi-en} {cite:wikipedia-beji-caid-essebsi-ar}
 
-## Early life
-He was born in 1926 in Sidi Bou Said to an elite family originally from Sardinia; the English article recounts that his great-grandfather Ismail, a Sardinian, was kidnapped by Barbary corsairs at the beginning of the nineteenth century, was raised with the ruling family after converting to Islam, and became an important member of the government. Essebsi joined the Neo Destour youth organisation in Hammam-Lif in 1941, went to France in 1950 to study law in Paris, and began his career as a lawyer defending Neo-Destour activists. {cite:wikipedia-beji-caid-essebsi-en}
+## Asal Usul
+Ia lahir pada tahun 1926 di Sidi Bou Said dalam keluarga elit yang berasal dari Sardinia; artikel berbahasa Inggris tersebut menceritakan bahwa kakek buyutnya, Ismail, diculik oleh bajak laut Berber pada awal abad kesembilan belas, tumbuh di bawah keluarga penguasa setelah memeluk Islam, dan menjadi salah satu pejabat pemerintah senior. Pada tahun 1941, Essebsi bergabung dengan pemuda Partai Konstitusional Baru di Hammam Al-Alif, pergi ke Prancis pada tahun 1950 untuk belajar hukum di Paris, dan memulai kariernya sebagai pengacara yang membela aktivis Partai Konstitusi Baru. {cite:wikipedia-beji-caid-essebsi-en}
 
-## A long political career
-Under Bourguiba and Ben Ali he held senior office across five decades, among it minister of foreign affairs from 1981 to 1986 and speaker of the Chamber of Deputies from 1990 to 1991. After the 2011 revolution he became prime minister on 28 February 2011 under the acting president Fouad Mebazaa, and left that office on 24 December 2011, when the new interim president Moncef Marzouki appointed Hamadi Jebali. He then founded the secular Nidaa Tounes party, which won a plurality of seats in the October 2014 parliamentary election. {cite:wikipedia-beji-caid-essebsi-en}
+## Karier politik yang panjang
+Selama masa jabatan Bourguiba dan Ben Ali, ia memegang posisi tinggi selama lima dekade, termasuk Menteri Luar Negeri dari 1981 hingga 1986 dan Ketua Dewan Perwakilan dari 1990 hingga 1991. Setelah revolusi 2011, ia menjadi Perdana Menteri pada 28 Februari 2011, selama masa jabatan Presiden sementara Fouad Mebazza, dan meninggalkan jabatan tersebut pada 24 Desember 2011, ketika Presiden sementara Moncef Marzouki menunjuk Hamadi Jebali sebagai penggantinya. Ia kemudian mendirikan partai Nidaa Tounes, yang memenangkan mayoritas kursi dalam pemilihan legislatif Oktober 2014. {cite:wikipedia-beji-caid-essebsi-en}
 
-## President
-He won the 2014 presidential election and succeeded Moncef Marzouki directly, taking office on 31 December 2014; the press of the time, quoted in the English article, called him the Tunisian secular leader. During his presidency he proposed equal inheritance rights for women and men, a proposal the Arabic article records as having met wide opposition on the ground that it conflicted with Islamic law — a matter of state policy, reported here as the sources state it. No article names a school or personal affiliation for Essebsi himself: the Arabic infobox gives Islam in general, and Wikidata carries both Islam and Sunni Islam values, which no text corroborates. {cite:wikipedia-beji-caid-essebsi-en} {cite:wikipedia-beji-caid-essebsi-ar} {cite:wikidata-beji-caid-essebsi}
+## Presiden Republik
+Ia memenangkan pemilihan presiden 2014 dan langsung menggantikan Moncef Marzouki, mulai menjabat pada 31 Desember 2014; pers saat itu, seperti yang dilaporkan artikel berbahasa Inggris, menggambarkannya sebagai pemimpin sekuler Tunisia. Selama masa kepresidenannya, ia mengusulkan kesetaraan warisan antara perempuan dan laki-laki, sebuah usulan yang disebutkan dalam artikel Arab mendapat penolakan luas karena melanggar hukum Islam — sebuah masalah kebijakan negara yang disajikan sebagaimana dirujuk oleh sumbernya. Tidak ada artikel yang menyebutkan afiliasi sektarian atau pribadi Essebsi sendiri: kategori agama dalam artikel Arab adalah "Islam" secara umum, dan Wikidata memuat nilai-nilai "Islam" dan "Islam Sunni" tanpa bukti eksplisit terhadap keduanya. {cite:wikipedia-beji-caid-essebsi-en} {cite:wikipedia-beji-caid-essebsi-ar} {cite:wikidata-beji-caid-essebsi}
 
-## Illness and death
-On 27 June 2019 he was hospitalised at a military hospital in Tunis with a serious illness, and he died there on 25 July 2019 at the age of 92, still in office. Mohamed Ennaceur, the speaker of parliament, succeeded him as acting president. He was buried in the Jellaz Cemetery in Tunis. {cite:wikipedia-beji-caid-essebsi-en}
+## Penyakit dan Kematian
+Pada 27 Juni 2019, ia dipindahkan ke rumah sakit militer di Tunis karena mengalami masalah kesehatan serius, dan meninggal di sana pada 25 Juli 2019, pada usia sembilan puluh dua tahun, saat menjabat. Ia digantikan oleh Ketua Dewan Perwakilan Rakyat, Mohamed Ennaceur, sebagai presiden sementara. Ia dimakamkan di Pemakaman Jelaz di Tunis. {cite:wikipedia-beji-caid-essebsi-en}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

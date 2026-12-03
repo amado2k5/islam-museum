@@ -2,9 +2,10 @@
 id: person/al-muhaqqiq-al-hilli
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-muhaqqiq-al-hilli.md}
 ---
-## Overview
-Ja'far ibn al-Hasan ibn Yahya ibn al-Husayn Ibn Sa'id al-Hidhli al-Hilli, Najm al-Din Abu al-Qasim, known as al-Muhaqqiq al-Hilli, was a leading Imami jurist of al-Hilla in Iraq, the marja' of the Imami Shi'a in his age; he died at al-Hilla in 676 AH (1277 CE). {cite:al-aalam v.2 p.123}
+## Ringkasan
+Ja'far ibn al-Hasan ibn Yahya ibn al-Husayn ibn Sa'id al-Hudhali al-Hilli, Najm al-Din Abu al-Qasim, dikenal sebagai al-Muhaqqiq al-Hilli: seorang ahli hukum Imami terkemuka dari Hillah di Irak, adalah marja' Syiah Imami pada masanya. Ia meninggal di Hillah pada tahun 676 H (1277 M). {cite:al-aalam v.2 p.123}
 
-He knew letters and composed good verse. His works include Shara'i' al-Islam on the licit and forbidden; al-Nafi', its abridgement; al-Mu'tabar fi Sharh al-Mukhtasar; Usul al-Din; and Nukat al-Nihaya on fiqh, among others. {cite:al-aalam v.2 p.123}
+Ia memiliki pengetahuan tentang sastra dan puisi yang baik. Di antara karya-karyanya adalah "Shara'i al-Islam fi Masa'il al-Halal wa al-Haram," "Al-Nafi'," "Mukhtasar al-Shara'i," "Al-Mu'tabar fi Sharh al-Mukhtasar," "Usul al-Din," "Nukat al-Nihaya" dalam bidang fiqh, dan lainnya. {cite:al-aalam v.2 p.123}

@@ -2,15 +2,16 @@
 id: person/kab-ibn-luayy
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kab-ibn-luayy.md}
 ---
 
-## Summary
-One of the grandees of pre-Islamic Quraysh; he gathered his people on Fridays — hence 'the day of Ka'b' — telling them what he had read in the earlier scriptures about a prophet who would come from his loins, and bidding them follow him {cite:ibn-hisham-sira 1/1-4} {cite:mubarakpuri-raheeq p.48}.
+## Ringkasan
+Salah satu Quraisy agung sebelum Islam; ia biasa mengumpulkan umatnya pada hari Jumat — itulah sebabnya disebut 'Hari Ka'b' — dan menceritakan apa yang pernah ia baca dalam kitab suci sebelumnya tentang seorang nabi yang akan muncul dari tubuhnya dan memerintahkannya untuk mengikutinya {cite:ibn-hisham-sira 1/1-4} {cite:mubarakpuri-raheeq p.48}.
 
-## His place in the lineage
-He would say to the gathered Quraysh: hear, understand, retain and obey, and you shall prosper — for God will honour you with a man who comes from my loins whose affair grows great and whose name is raised high {cite:ibn-hisham-sira 1/1-4}.
+## Statusnya dalam garis keturunan
+Ia biasa berkata kepada umat Quraisy yang hadir: Dengarkan, pahami, tetaplah taat, dan kalian akan berhasil—karena Allah akan menghormati kalian dengan seorang pria yang akan datang dari pinggangku, yang kedudukannya akan tumbuh besar dan namanya dimuliakan {cite:ibn-hisham-sira 1/1-4}.
 
-## For younger visitors
-Ka'b ibn Lu'ayy is one of the Prophet's ancestors in the part of the lineage the genealogists agree on, from Adnan down to Abdullah ibn Abd al-Muttalib.
+## Untuk pengunjung muda
+Ka'b ibn Lu'ayy adalah salah satu leluhur Nabi dalam bagian yang disepakati oleh para ahli silsilah, dari Adnan hingga Abdullah ibn Abd al-Muttalib.
 

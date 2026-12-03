@@ -2,30 +2,31 @@
 id: person/bassirou-diomaye-faye
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bassirou-diomaye-faye.md}
 ---
 
-# Bassirou Diomaye Faye
+# Basiro Diomai Fai
 
-Bassirou Diomaye Faye (born 25 March 1980) is a Senegalese politician and former tax inspector from Ndiaganiao who has served as the fifth president of Senegal since 2 April 2024, the youngest in the country's history.{cite:source/wikipedia-bassirou-diomaye-faye-en}{cite:source/wikipedia-bassirou-diomaye-faye-fr}
+Bassiro Diomai Faye (lahir 25 Maret 1980) adalah seorang politikus Senegal dan mantan inspektur pajak dari Ndiaganyao. Ia adalah presiden kelima Senegal sejak 2 April 2024, dan presiden termuda.{cite:source/wikipedia-bassirou-diomaye-faye-ar}{cite:source/wikipedia-bassirou-diomaye-faye-fr}
 
-## Formation and rise
+## Pembentukan dan Promosi
 
-Faye was born at Ndiaganiao in the M'bour department, into a Serer family; his father was a long-time member of the Socialist Party.{cite:source/wikipedia-bassirou-diomaye-faye-en} He took a master's degree in law at Cheikh Anta Diop University in Dakar, passed into the National School of Administration in 2004, and chose the tax and estates administration, where he befriended Ousmane Sonko, a fellow graduate.{cite:source/wikipedia-bassirou-diomaye-faye-en} In the tax inspectors' union founded by Sonko he campaigned on home ownership for revenue agents, and he rose inside Sonko's party, PASTEF, becoming its general secretary in February 2021 after Sonko's arrest.{cite:source/wikipedia-bassirou-diomaye-faye-en} Detained himself from April 2023 on charges arising from a social-media post, he was still in prison when PASTEF, itself dissolved, endorsed him in November 2023 as its substitute presidential candidate in place of the barred Sonko.{cite:source/wikipedia-bassirou-diomaye-faye-en}
+Fay lahir di Ndiaganyao, Provinsi Mpur, dalam keluarga klinis, dan ayahnya adalah anggota lama Partai Sosialis.{cite:source/wikipedia-bassirou-diomaye-faye-en} Ia meraih gelar master hukum dari Universitas Cheikh Anta Diop di Dakar, bergabung dengan Sekolah Administrasi Nasional pada tahun 2004, dan memilih Departemen Pajak dan Properti, di mana ia berteman dengan Ousmane Sonko, teman sekelasnya.{cite:source/wikipedia-bassirou-diomaye-faye-en} Dalam Serikat Inspektur Pajak yang didirikan oleh Sonko, ia berjuang untuk memfasilitasi kepemilikan perumahan oleh karyawan pendapatan dan naik pangkat dalam partai SONKO "Bastif" hingga ia menjadi sekretaris jenderal pada Februari 2021 setelah penangkapan Sonko.{cite:source/wikipedia-bassirou-diomaye-faye-en} Ia sendiri ditangkap pada April 2023 atas tuduhan yang berasal dari unggahan media sosial, dan masih dipenjara ketika partai Bastiv — partai yang sama yang bubar — mencalonkannya pada November 2023 sebagai kandidat presiden alternatif untuk menggantikan Sonko yang dilarang.{cite:source/wikipedia-bassirou-diomaye-faye-en}
 
-## Election and presidency
+## Pemilihan dan Presiden
 
-Released under an amnesty on 14 March 2024, ten days before the vote, Faye won the election of 24 March with over 54 per cent in the first round — the first opposition candidate to win outright since independence — under the slogan "Diomaye is Sonko".{cite:source/wikipedia-bassirou-diomaye-faye-en} Inaugurated on 2 April, his first act was to appoint Sonko prime minister.{cite:source/wikipedia-bassirou-diomaye-faye-en} His presidency dissolved the National Assembly in September 2024 and won the ensuing snap elections in a landslide, reached a peace agreement with a Casamance separatist faction in February 2025, and worked to keep the military-ruled Sahel states inside ECOWAS.{cite:source/wikipedia-bassirou-diomaye-faye-en} In May 2026, amid a debt crisis and stalled negotiations with the IMF, Faye publicly fell out with Sonko and dismissed him as prime minister, appointing the economist Ahmadou Al Aminou Lo in his place.{cite:source/wikipedia-bassirou-diomaye-faye-en}
+Ia dibebaskan dengan grasi pada 14 Maret 2024, sepuluh hari sebelum pemungutan suara, dan memenangkan pemilihan 24 Maret dengan lebih dari 54 persen putaran pertama — kandidat oposisi pertama yang menang langsung sejak kemerdekaan — dengan slogan "Diomai adalah Sonko."{cite:source/wikipedia-bassirou-diomaye-faye-en} Ia dilantik pada 2 April, dan keputusan pertamanya adalah mengangkat Sonko sebagai Perdana Menteri.{cite:source/wikipedia-bassirou-diomaye-faye-en} Selama masa jabatannya, ia membubarkan Majelis Nasional pada September 2024 dan memenangkan pemilihan awal berikutnya dengan kemenangan telak, mencapai kesepakatan damai dengan faksi separatis Casamance pada Februari 2025, dan berupaya mempertahankan negara-negara Sahel di bawah pemerintahan militer dalam Komunitas Ekonomi Negara-negara Afrika Barat.{cite:source/wikipedia-bassirou-diomaye-faye-en} Pada Mei 2026, di tengah krisis utang dan negosiasi yang terhenti dengan Dana Moneter Internasional, Fay secara terbuka tidak setuju dengan Sonko, memecatnya dari jabatan perdana menteri, dan menunjuk Amadou Amin-Lo sebagai penggantinya.{cite:source/wikipedia-bassirou-diomaye-faye-en}
 
-## A note on the record
+## Catatan tentang rekaman
 
-On faith, everything the sources offer is structure: the French infobox gives his religion as Islam (Sunni), Wikidata's single religion value is Islam, the English article files him among Senegalese Sunni Muslims and the Arabic article among Senegalese Muslims and Senegalese Sunni Muslims.{cite:source/wikipedia-bassirou-diomaye-faye-fr}{cite:source/wikidata-bassirou-diomaye-faye}{cite:source/wikipedia-bassirou-diomaye-faye-ar} No article text attests his religion personally; the French text's account of his household — a first wife who is Christian and a second who is Muslim — records his wives' affiliations, not his, and a campaign pledge quoted there in religious language is political positioning.{cite:source/wikipedia-bassirou-diomaye-faye-fr} One structured family only, so his faith is entered as unknown, with the Sunni reading preserved in the record.
+Adapun agama, semua sumber yang ada bersifat struktural: kotak Prancis menyatakan bahwa agamanya adalah "Islam — Sunni," dan satu-satunya nilai agama di Wikidata adalah Islam. Artikel berbahasa Inggris mengklasifikasikannya di antara Muslim Sunni Senegal, dan Arab sebagai Muslim Sunni Senegal.{cite:source/wikipedia-bassirou-diomaye-faye-fr}{cite:source/wikidata-bassirou-diomaye-faye}{cite:source/wikipedia-bassirou-diomaye-faye-ar} Tidak ada teks dalam artikel saya yang secara pribadi membuktikan agamanya; apa yang disebutkan dalam teks Prancis tentang rumahnya—istri pertama Kristen dan istri kedua Muslim—adalah agama istrinya, bukan agamanya, dan janji elektoral yang disampaikan dalam bahasa agama adalah sikap politik.{cite:source/wikipedia-bassirou-diomaye-faye-fr} Hanya satu keluarga struktural, sehingga ia memasuki agamanya sebagai 'tidak dikenal,' sambil tetap membaca Sunni dalam daftar.
 
-No Urdu Wikipedia article on Faye exists; this record's Urdu text is written from the English, Arabic and French articles.
+Tidak ada artikel tentang Fai di Wikipedia Urdu; teks Urdu untuk catatan ini ditulis dari artikel Inggris, Arab, dan Prancis.
 
 ## Sources
 
-- {cite:source/wikipedia-bassirou-diomaye-faye-en}
 - {cite:source/wikipedia-bassirou-diomaye-faye-ar}
+- {cite:source/wikipedia-bassirou-diomaye-faye-en}
 - {cite:source/wikipedia-bassirou-diomaye-faye-fr}
 - {cite:source/wikidata-bassirou-diomaye-faye}

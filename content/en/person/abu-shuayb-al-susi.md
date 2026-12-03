@@ -2,12 +2,13 @@
 id: person/abu-shuayb-al-susi
 lang: en
 source_lang: ar
-translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-shuayb-al-susi.md}
 ---
 ## Overview
 
-Abu Shu'ayb Salih ibn Ziyad ibn 'Abd Allah ibn Isma'il ibn Ibrahim ibn al-Jarud al-Susi al-Raqqi is one of the two transmitters of the reading of [[person/abu-amr-ibn-al-ala|Abu 'Amr ibn al-'Ala']], beside [[person/abu-umar-al-duri|al-Duri]]. He died at the start of 261 AH, close to ninety years old. {cite:nashr-dahman-damascus-1345-v1 p. 144}
+Abu Shu'ayb Saleh ibn Ziyad ibn Abdullah ibn Ismail ibn Ibrahim ibn al-Jarud al-Susi al-Ruqqi is one of the transmitters of the recitation [[person/abu-amr-ibn-al-ala|Abu Amr ibn al-Alaa]], alongside [[person/abu-umar-al-duri|League]]. He died at the beginning of the year 261 AH at the age of nearly ninety years. {cite:nashr-dahman-damascus-1345-v1 p. 144}
 
-## Chain and lines of transmission
+## Chain and transmission lines
 
-Al-Susi read on Abu Muhammad [[person/yahya-ibn-al-mubarak-al-yazidi|Yahya ibn al-Mubarak al-Yazidi]] from Abu 'Amr; Ibn al-Jazari calls him an exact, careful and reliable reader, one of the most distinguished and senior companions of al-Yazidi. {cite:nashr-dahman-damascus-1345-v1 p. 144} Two great lines of transmission descend from him in the books of the readings, that of Ibn Jarir and that of Ibn Jumhur; from the latter come the paths of al-Shadha'i and of al-Shannabudhi, which Ibn al-Jazari lays out in detail. {cite:nashr-dahman-damascus-1345-v1 p. 142}
+Al-Susi read from Abu Muhammad [[person/yahya-ibn-al-mubarak-al-yazidi|Yahya bin Al-Mubarak Al-Yazidi]] From Abu Amr; Ibn al-Jazari describes him as a precise, precise, and reliable reciter, and one of the most prominent and greatest Yazidi companions. {cite:nashr-dahman-damascus-1345-v1 p. 144} From it emerge two great lines of transmission in the books of readings: Ibn Jarir and Ibn Jumhur; and from the latter come the paths of Al-Shadhahi and Al-Shanabudhi, which Ibn Al-Jazari explains in detail. {cite:nashr-dahman-damascus-1345-v1 p. 142}

@@ -2,10 +2,11 @@
 id: person/ibn-al-bawwab
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-bawwab.md}
 ---
-## Summary
-Abu'l-Hasan 'Ali b. Hilal, known as Ibn al-Bawwab the celebrated calligrapher; none before or after has written like him or come near. Abu 'Ali Ibn Muqla was first to transpose this style from the Kufan script and has the merit of priority — but Ibn al-Bawwab refined and perfected his way and clothed it in grace and splendour. {cite:wafayat-ayan}
+## Ringkasan
+Abu al-Hasan Ali ibn Hilal, yang dikenal sebagai Ibn al-Bawwab, kaligrafer terkenal, tidak ada yang sebelum atau setelahnya menulis sesuatu yang mirip dengannya atau mendekatinya. Abu Ali ibn Muqalla adalah yang pertama mengadopsi gaya ini dari aksara Kafani dan memiliki keunggulan dalam hal keutamaan—tetapi Ibn al-Bawwab menyempurnakan, menyempurnakan gayanya, dan menghias gaya tersebut dengan anggun dan kemegahan. {cite:wafayat-ayan}
 
-## Name and master
-He is also called Ibn al-Sitri, for his father was a bawwab — the keeper of the door's curtain; his master in writing was Ibn Asad the katib, Abu 'Abdallah Muhammad b. Asad, reciter, katib and clothier of Baghdad. {cite:wafayat-ayan}
+## Nama dan Master
+Ia juga disebut Ibn al-Sutri karena ayahnya adalah seorang penjaga pintu—penjaga tirai gerbang; ahli tulisannya adalah juru tulis Ibn Asad, Abu Abdullah Muhammad ibn Asad, seorang pembaca, juru tulis, dan penjaga pakaian di Baghdad. {cite:wafayat-ayan}

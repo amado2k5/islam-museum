@@ -2,21 +2,15 @@
 id: person/al-tayyibi-calligrapher
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/blair-islamic-calligraphy-2006 scan pp. 34, 357, 358, 372, 385"
-  translator_of: content/ar/person/al-tayyibi-calligrapher.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-tayyibi-calligrapher.md}
 ---
-## Summary
-Muhammad ibn Hasan ibn Muhammad ibn Ahmad ibn Umar al-Tayyibi al-Shafi'i compiled on Wednesday 12 Rajab 908/11 January 1503 a very large (47 × 30 cm) but slim volume that is, according to its colophon, the first album of calligraphic specimens to survive from the Arab world. The ex-libris on its opening page shows that he made it for the library of the last Mamluk sultan, [[person/qansuh-al-ghawri|Qansawh al-Ghawri]] (r. 1501–16). {cite:blair-islamic-calligraphy-2006 p. 357}
+## Ringkasan
+Muhammad ibn Hasan ibn Muhammad ibn Ahmad ibn Umar al-Taybi al-Shafi'i mengumpulkan pada hari Rabu, 12 Rajab 908 H / 11 Januari 1503 M, sebuah volume besar dan tipis (47×30 cm), yang merupakan tambalan sulam pertama yang masih ada dari model kaligrafi dunia Arab, seperti yang ditunjukkan oleh keberanian teksnya. Lambang kerajaan di halaman pertamanya menunjukkan bahwa tulisan itu dibuat untuk harta para sultan Mamluk terakhir [[person/qansuh-al-ghawri|Qansuwa al-Ghuri]] (Memerintah 1501–1516 M). {cite:blair-islamic-calligraphy-2006 p. 357}
 
-## Contents
-Its 94-page text recounts the method of writing descended from [[person/ibn-al-bawwab|Ibn al-Bawwab]] down to the author, who credits himself with inventing two scripts. It opens with twelve pages showing how to make the individual letters by Ibn al-Bawwab's method, formed of dots and measured proportionally; pages 16–32 cover the history of writing and the ways of nibbing the pen; sixty-two pages of script samples follow. Illustration outweighs commentary: the finely penned samples fill two-thirds of the volume and show nineteen scripts, though the preface lists only seventeen. For [[person/sheila-blair|Blair]] it is not a how-to manual but a visual encomium meant to display the calligrapher's prowess and win the favour of a sultan who was himself interested in adab and a generous patron. {cite:blair-islamic-calligraphy-2006 p. 357}
+## Isi patch
+Dalam teks yang terdiri dari sembilan puluh empat halaman, sebuah novel dengan gaya penulisan tersebut berasal dari [[person/ibn-al-bawwab|Anak penjaga pintu]] kepada penulis, yang mengakui dirinya sebagai penemu dua pena. Dimulai dengan dua belas halaman yang menunjukkan pembuatan huruf tunggal dalam gaya Ibn al-Bawwab, diukur dengan titik-titik berdasarkan rasio; kemudian halaman 16–32 tentang sejarah penulisan dan metode memotong pena; kemudian enam puluh dua halaman pola pena. Gambar-gambar mendominasi penjelasan: model yang tepat menempati dua pertiga volume, berisi sembilan belas pena, sementara pengantar hanya menyebutkan tujuh belas. Menurut saya buku ini [[person/sheila-blair|Blair]] Bukan buku pengajaran, melainkan pujian visual yang menunjukkan kemampuan kaligrafer dalam mendapatkan persetujuan Sultan, yang tertarik pada sastra dan murah hati dalam mendukung seni. {cite:blair-islamic-calligraphy-2006 p. 357}
 
-## Significance
-Blair calls it the first surviving source to give both names and examples of individual scripts, so that for more than nine hundred years before it no sample of a named script survives. Adam Gacek derived five sizes of script, measured by the height of alif, from its illustrations. Al-Tayyibi uses scripts such as musalsal to make a word stand out, as we use bold type, illustrates muqtarin, a variety of riqa' in paired lines, and shows manthur as a variety of naskh. {cite:blair-islamic-calligraphy-2006 p. 34} {cite:blair-islamic-calligraphy-2006 p. 358} {cite:blair-islamic-calligraphy-2006 p. 372} {cite:blair-islamic-calligraphy-2006 p. 385}
+## Pentingnya
+Blair menganggapnya sebagai sumber pertama yang masih ada yang menggabungkan nama dan tipe tersebut, karena tidak ada contoh pena yang diketahui selama lebih dari sembilan ratus tahun sebelum dia. Adam Gatschek mengambil lima ukuran font dari modelnya, diukur dalam panjang seribu. Al-Taybi menggunakan huruf seperti serial untuk menyorot sebuah kata, sama seperti kita menggunakan huruf tebal saat ini, menggambarkan 'al-muqtarin' dari lembar dalam garis ganda, dan 'al-manthur' sebagai jenis salinan. {cite:blair-islamic-calligraphy-2006 p. 34} {cite:blair-islamic-calligraphy-2006 p. 358} {cite:blair-islamic-calligraphy-2006 p. 372} {cite:blair-islamic-calligraphy-2006 p. 385}

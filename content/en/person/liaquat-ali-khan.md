@@ -2,27 +2,28 @@
 id: person/liaquat-ali-khan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/liaquat-ali-khan.md}
 ---
 
 # Liaquat Ali Khan
 
-## Summary
+## Ringkasan
 
-Liaquat Ali Khan (1 October 1895 – 16 October 1951) was a Pakistani statesman, the first prime minister of Pakistan from independence until his assassination in 1951, and Muhammad Ali Jinnah's principal deputy in the Muslim League and the Pakistan movement.{cite:wikipedia-liaquat-ali-khan-en} He is remembered by the titles Quaid-e-Millat and, after his death, Shaheed-e-Millat.{cite:wikipedia-liaquat-ali-khan-ur}
+Liaquat Ali Khan (1 Oktober 1895 – 16 Oktober 1951) adalah seorang negarawan Pakistan, Perdana Menteri pertama Pakistan sejak kemerdekaan hingga pembunuhannya pada tahun 1951, serta wakil Muhammad Ali Jinnah I di Liga Muslim dan Gerakan Pakistan.{cite:wikipedia-liaquat-ali-khan-ar} Ia dikenal dengan gelar 'Pemimpin Bangsa' dan secara anumerta sebagai 'Martir Bangsa.'{cite:wikipedia-liaquat-ali-khan-ur}
 
-## Early life and education
+## Masa kecil dan pendidikannya
 
-He was born on 1 October 1895 at Karnal in the Punjab, the second of four sons of the landowner Nawab Rustam Ali Khan.{cite:wikipedia-liaquat-ali-khan-en} The English article, citing his published correspondence and his biographer Kazmi, records his childhood religious formation: instructed in the Qur'an and hadith at home, he observed the Ramadan fast from the age of four and took part in — and even organised and led — tazia processions during Muharram.{cite:wikipedia-liaquat-ali-khan-en} That account attests his practice and devotion; it names no school, and no other source names one either.{cite:wikidata-liaquat-ali-khan} He was educated at Aligarh Muslim University and at Oxford, and was called to the bar.{cite:wikipedia-liaquat-ali-khan-ur}
+Ia lahir pada 1 Oktober 1895 di Karnal, Punjab, anak kedua dari empat bersaudara Malik Nawab Rustam Ali Khan.{cite:wikipedia-liaquat-ali-khan-en} Artikel berbahasa Inggris tersebut, berdasarkan korespondensi yang diterbitkan dan biografi Kadhimi, mencatat masa kecilnya dalam masa kecil: ia belajar Al-Qur'an dan hadis di rumah, berpuasa Ramadan sejak usia empat tahun, ikut serta dalam prosesi belasungkawa selama Muharram, bahkan mengorganisir dan memimpin prosesi tersebut.{cite:wikipedia-liaquat-ali-khan-en} Deskripsi ini membuktikan praktik dan religiusitasnya, dan tidak menyebutnya sebagai aliran pemikiran, juga tidak ada sumber lain yang menyebutnya sebagai aliran pemikiran.{cite:wikidata-liaquat-ali-khan} Ia menempuh pendidikan di Aligarh Islamic University dan Oxford, serta diangkat menjadi anggota Asosiasi Pengacara (Bar Association).{cite:wikipedia-liaquat-ali-khan-ur}
 
-## Political career
+## Karier politiknya
 
-In 1933 he and his wife Ra'ana persuaded Jinnah in London to return to India and reorganise the Muslim League; in 1936 he became the League's honorary general secretary and its deputy leader in the central assembly.{cite:wikipedia-liaquat-ali-khan-en} At independence on 15 August 1947 he became Pakistan's first prime minister, holding also the foreign affairs and defence portfolios; his government promulgated the Objectives Resolution of 1949, founded the State Bank and National Bank, and aligned Pakistan with the United States in the opening Cold War.{cite:wikipedia-liaquat-ali-khan-en}
+Pada tahun 1933, ia dan istrinya Raana Jinnah membujuknya di London untuk kembali ke India dan membentuk Liga Muslim; pada tahun 1936, ia menjadi sekretaris jenderal kehormatan asosiasi tersebut dan wakil pemimpinnya di Majelis Pusat.{cite:wikipedia-liaquat-ali-khan-en} Setelah merdeka pada 15 Agustus 1947, ia menjadi Perdana Menteri Pakistan pertama yang mempertahankan portofolio urusan luar negeri dan pertahanan; pemerintahannya mengeluarkan Resolusi Tujuan pada tahun 1949, mendirikan Bank Negara dan Bank Nasional, serta mendekatkan Pakistan dengan Amerika Serikat pada awal Perang Dingin.{cite:wikipedia-liaquat-ali-khan-en}
 
-## Assassination
+## Pembunuhannya
 
-On 16 October 1951 he was shot twice in the chest while addressing a gathering of some 100,000 people at Company Bagh, Rawalpindi; the assassin, Said Akbar Babrak, was killed by police at the scene, and the motive was never established.{cite:wikipedia-liaquat-ali-khan-en} After his funeral he was buried at Mazar-e-Quaid, Jinnah's mausoleum in Karachi, and the park of his assassination was renamed Liaquat Bagh.{cite:wikipedia-liaquat-ali-khan-en}
+Pada 16 Oktober 1951, ia ditembak dua kali di dada saat berbicara di sekitar seratus ribu orang di Kompani Bagh Prawalpindi; pembunuh Saeed Akbar Babrak ditembak mati oleh polisi di tempat kejadian, dan motifnya tidak pernah diketahui.{cite:wikipedia-liaquat-ali-khan-en} Setelah pemakamannya, ia dimakamkan di Makam Quaid, sebuah tempat suci di Jinnah, Karachi, dan taman pembunuhannya dinamai ulang menjadi 'Liaquat Bagh.'{cite:wikipedia-liaquat-ali-khan-en}
 
-## References
+## Referensi
 
-{{cite:wikipedia-liaquat-ali-khan-en}} {{cite:wikipedia-liaquat-ali-khan-ur}} {{cite:wikipedia-liaquat-ali-khan-ar}} {{cite:wikidata-liaquat-ali-khan}}
+{{cite:wikipedia-liaquat-ali-khan-ar}} {{cite:wikipedia-liaquat-ali-khan-en}} {{cite:wikipedia-liaquat-ali-khan-ur}} {{cite:wikidata-liaquat-ali-khan}}

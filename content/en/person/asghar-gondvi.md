@@ -2,34 +2,35 @@
 id: person/asghar-gondvi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/asghar-gondvi.md}
 ---
 
-# Asghar Gondvi
+# Asghar Gondoi
 
-**Asghar Gondvi** (1884–1936), born **Asghar Husain**, was an Indian Urdu poet of Gorakhpur, known for ghazals of philosophical and Sufi cast and for his long editorship of the magazine *Hindustani* at Allahabad.{cite:wikipedia-asghar-gondvi-en}{cite:rekhta-asghar-gondvi}
+**Asghar Gondvi** (1884–1936), yang nama aslinya adalah **Asghar Hussain**, adalah seorang penyair Urdu India dari Gorakhpur, dikenal dengan ghazal filosofis dan sufinya serta pengelolaan panjang majalah "Hindustani" di Allahabad. Ia tidak memiliki artikel di Wikipedia bahasa Arab; teks ini ditulis dari sumber bahasa Inggris dan Urdu yang tercantum di bawah ini.{cite:wikipedia-asghar-gondvi-en}{cite:rekhta-asghar-gondvi}
 
-## Early life and formation
+## Kehidupan Awal dan Pelatihan
 
-Asghar Husain was born in 1884 at Gorakhpur; his father, Munshi Tafazzal Hussain, a law officer, had moved the family to Gonda for his livelihood, and the poet was raised there, taking his pen name Gondvi from the town.{cite:wikipedia-asghar-gondvi-en}{cite:rekhta-asghar-gondvi} His early education was at home and he had little formal schooling, but by private study he achieved mastery of Urdu, Arabic and Persian, and a working knowledge of English.{cite:rekhta-asghar-gondvi} He showed his early verse for correction to Munshi Jalilullah Wajd Bulgarami and to Munshi Amirullah, until his style settled and he no longer needed correction.{cite:wikipedia-asghar-gondvi-en}
+Asghar Hussein lahir pada tahun 1884 di Gorakhpur; ayahnya, Manshi Hussein, adalah seorang pejabat hukum. Keluarganya pindah ke Gonda untuk mencari nafkah, di mana ia tumbuh dan berhubungan dengan penyair tersebut. Pendidikan dasarnya di rumah, dan ia tidak menerima pendidikan formal, namun melalui membaca sendiri, ia menguasai bahasa Urdu, Arab, dan Persia, serta mahir berbahasa Inggris.{cite:wikipedia-asghar-gondvi-en}{cite:rekhta-asghar-gondvi} Awalnya ia akan mempresentasikan puisinya kepada Munshi Jalil Allah, Munshi Bilgrami, dan Munshi Amir Allah untuk mereformasinya, hingga gaya puisinya menjadi solid dan ia menjadi mandiri dari reformasi.{cite:wikipedia-asghar-gondvi-en}
 
 ## Career
 
-He worked at various occupations, traded in optical goods and served in the railway engineering department, before joining Tej Bahadur Sapru's Hindustani Press at Allahabad, where he edited the Urdu magazine *Hindustani* for many years.{cite:wikipedia-asghar-gondvi-en}{cite:rekhta-asghar-gondvi} He was a close associate of the poet Jigar Moradabadi, who guided him in his poetry; the two were also fellow-disciples — the Diwan's description calls them pir-bhai, brothers in discipleship under Abdul Ghani.{cite:archive-org-deewan-asghar-gondvi}
+Ia bekerja di berbagai profesi, kemudian bergabung dengan Hindustani Press milik Tej Bahadur Sabru di Allahabad dan mengedit majalah Urdu 'Hindustani' selama bertahun-tahun.{cite:wikipedia-asghar-gondvi-en}{cite:rekhta-asghar-gondvi} Ia adalah sahabat dekat penyair Jijar Moradabadi, yang membimbingnya dalam puisinya; ia menggambarkan koleksinya sebagai saudara dalam tarekat Pir Bhai di lingkaran Abdul Ghani.{cite:archive-org-deewan-asghar-gondvi}
 
-## Poetry
+## Rambut
 
-His collections are *Nishat-e Rooh* and *Surood-e Zindagi*, and his complete verse survives as the *Kulliyaat Asghar Gondvi*; a selection, *Intikhab-e-Kalam: Asghar Gondvi*, was published by Oxford University Press in 2016.{cite:wikipedia-asghar-gondvi-en}{cite:rekhta-asghar-gondvi} Rekhta describes a poet who was not prolific, who worked at perfecting the ghazal rather than writing incessantly, and whose verse carries metaphysical thought in a soft, melancholic voice.{cite:rekhta-asghar-gondvi}
+Di antara koleksinya adalah "Soul Activity" dan "Songs of Life," dan seluruh puisinya tetap tercantum di "Asghar Gundvi's Colleges." Oxford University Press menerbitkan pilihannya pada tahun 2016 berjudul "Selection of Words: Asghar Gundvi." Rikhta menggambarkannya sebagai tidak produktif tetapi lebih memilih penguasaan puisi cinta daripada tulisan yang produktif, dan puisinya membawa pemikiran metafisik dengan suara lembut dan penuh kesedihan.{cite:wikipedia-asghar-gondvi-en}{cite:rekhta-asghar-gondvi}
 
-## Spiritual life
+## Kehidupan Spiritual
 
-The Urdu article states that he formally took bay'ah — the oath of discipleship — at the hand of Shah Abdul Ghani and remained steeped in tasawwuf, and the published Diwan describes him as a murid (disciple) of Abdul Ghani Manglori.{cite:wikipedia-asghar-gondvi-ur}{cite:archive-org-deewan-asghar-gondvi} His early verse was written under the influence of Sufi poets before he found a voice of his own.{cite:rekhta-asghar-gondvi}
+Artikel dalam bahasa Urdu menyebutkan bahwa ia secara resmi bersumpah setia kepada Shah Abdul Ghani dan tetap dipengaruhi oleh semangat Sufisme. Diwan cetak menggambarkan penulisnya sebagai murid Abdul Ghani al-Mangaluri. Puisi pertamanya ditulis di bawah pengaruh para penyair Sufi sebelum ia mengembangkan suaranya sendiri.{cite:wikipedia-asghar-gondvi-ur}{cite:archive-org-deewan-asghar-gondvi}{cite:rekhta-asghar-gondvi}
 
 ## Death
 
-He died of paralysis in 1936; the English article places his death at Allahabad, while the Urdu article's infobox gives Gonda.{cite:wikipedia-asghar-gondvi-en}{cite:wikipedia-asghar-gondvi-ur}
+Ia meninggal karena kelumpuhan pada tahun 1936; artikel berbahasa Inggris menyatakan kematiannya di Allahabad, sementara infobox artikel Urdu mencatat kematiannya di Gonda.{cite:wikipedia-asghar-gondvi-en}{cite:wikipedia-asghar-gondvi-ur}
 
-## Sources
+## Referensi
 
 - {cite:wikipedia-asghar-gondvi-en}
 - {cite:wikipedia-asghar-gondvi-ur}

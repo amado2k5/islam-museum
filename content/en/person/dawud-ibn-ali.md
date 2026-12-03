@@ -2,16 +2,17 @@
 id: person/dawud-ibn-ali
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dawud-ibn-ali.md}
 ---
 
 ## Overview
-Dawud ibn Ali ibn Abd Allah ibn al-Abbas, of the Abbasid family, mentioned by al-Baladhuri and al-Mas'udi. {cite:futuh-buldan-maarif-1407 p.413} {cite:muruj-al-dhahab p.224}
+Dawud ibn Ali ibn Abdullah ibn al-Abbas, dari keluarga Abbasiyah, disebutkan oleh al-Baldhuri dan al-Mas'udi. {cite:futuh-buldan-maarif-1407 p.413} {cite:muruj-al-dhahab p.224}
 
 ## In al-Baladhuri
-All of the Subayyin were granted as an iqta' when the Umayyad properties were seized in the early Abbasid state. They were later bought back from his heirs with their rights and boundaries, and became part of the caliphate's estates. {cite:futuh-buldan-maarif-1407 p.413}
+Semua orang Sabaean diberikan iqta ketika properti Umayyah di negara Abbasiyah awal disita. Properti tersebut kemudian dibeli dari ahli warisnya beserta hak dan perbatasan mereka, dan menjadi bagian dari kepemilikan kekhalifahan. {cite:futuh-buldan-maarif-1407 p.413}
 
-## In al-Mas'udi
-Al-Mas'udi reports that on the day allegiance was given to Abu al-Abbas, he said from the pulpit of Kufa that the imam who had stood among them after the Messenger of God was Ali ibn Abi Talib, and that this was the one who stood now. {cite:muruj-al-dhahab p.224}
+## Di Al-Masoudi
+Al-Mas'udi menceritakan bahwa pada hari kesetiaan kepada Abu al-Abbas, ia berkata dari mimbar timbangan bahwa Imam yang berdiri di antara mereka setelah Rasul Allah adalah Ali ibn Abi Talib, dan bahwa inilah yang berdiri sekarang. {cite:muruj-al-dhahab p.224}
 
-He also reports that he met them at Dumat al-Jandal on his return from al-Shurat, and feared to make a move in Kufa. Abu al-Abbas appointed him governor of Kufa and its territory. {cite:muruj-al-dhahab p.239}
+Ia juga menyebutkan bahwa ia bertemu mereka di Dumat al-Jandal setelah kembali dari Shurat dan takut pindah ke Kufa. Abu al-Abbas mengangkatnya sebagai gubernur Kufa dan wilayahnya. {cite:muruj-al-dhahab p.239}

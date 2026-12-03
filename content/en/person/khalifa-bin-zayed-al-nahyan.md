@@ -2,30 +2,31 @@
 id: person/khalifa-bin-zayed-al-nahyan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khalifa-bin-zayed-al-nahyan.md}
 ---
 
 # Khalifa bin Zayed Al Nahyan
 
-Sheikh Khalifa bin Zayed Al Nahyan was the second president of the United Arab Emirates and the ruler of Abu Dhabi from 2004 until his death. He was born on 7 September 1948 at Qasr Al-Muwaiji in Al Ain, the eldest son of Zayed bin Sultan Al Nahyan, the federation's founding president, and of Hassa bint Mohammed Al Nahyan; his kunya was Abu Sultan, and he was named for his ancestor Khalifa bin Shakhbut. He died at Abu Dhabi on 13 May 2022 and was buried at Al Bateen Cemetery. {cite:wikipedia-khalifa-bin-zayed-al-nahyan-en} {cite:wikipedia-khalifa-bin-zayed-al-nahyan-ar} {cite:wikipedia-khalifa-bin-zayed-al-nahyan-ur} {cite:wikidata-khalifa-bin-zayed-al-nahyan}
+Sheikh Khalifa bin Zayed Al Nahyan adalah Presiden kedua Uni Emirat Arab dan penguasa Abu Dhabi dari tahun 2004 hingga wafatnya. Ia lahir pada 7 September 1948 di Benteng Al Muwaiji, Al Ain. Ia adalah putra sulung Zayed bin Sultan Al Nahyan, presiden pendiri federasi, dan ibunya adalah Hessa bint Mohammed Al Nahyan, serta kunya yang diangkat adalah 'Abu Sultan.' Ia dinamai sesuai kakek keluarganya, Khalifa bin Shakhbout. Ia meninggal di Abu Dhabi pada 13 Mei 2022, dan dimakamkan di Pemakaman Al Bateen. {cite:wikipedia-khalifa-bin-zayed-al-nahyan-en} {cite:wikipedia-khalifa-bin-zayed-al-nahyan-ar} {cite:wikipedia-khalifa-bin-zayed-al-nahyan-ur} {cite:wikidata-khalifa-bin-zayed-al-nahyan}
 
-## Early life and education
+## Masa kecil dan pendidikannya
 
-Khalifa spent most of his childhood in Al Ain. His early education began with the traditional learning of the tenets of Islam from a religious teacher (mutawa), Sheikh Thani bin Ahmed; his father then arranged a qualified tutor from Muscat and a small school at Muwaiji, and Khalifa went on to the Al Nahyaneia Model School and Alfalah school, and later graduated from the Royal Military Academy Sandhurst. He regularly attended his father's majlis, where he gained experience in leadership. {cite:wikipedia-khalifa-bin-zayed-al-nahyan-en} {cite:wikipedia-khalifa-bin-zayed-al-nahyan-ur}
+Khalifa menghabiskan sebagian besar masa kecilnya di Al Ain. Ia memulai pendidikan awalnya dengan mempelajari prinsip-prinsip Islam tradisional di bawah bimbingan guru agama (mutawa) Sheikh Thani bin Ahmed; kemudian ayahnya mengatur guru yang berkualifikasi dari Muscat dan sebuah sekolah kecil di Al Muwaiji, kemudian ia bergabung dengan Al Nahyaniya Model School dan Al Falah School, dan kemudian lulus dari Royal Military Academy Sandhurst di Inggris. Ia secara rutin menghadiri dewan ayahnya, memperoleh pengalaman kepemimpinan di sana. {cite:wikipedia-khalifa-bin-zayed-al-nahyan-en} {cite:wikipedia-khalifa-bin-zayed-al-nahyan-ur}
 
-## Offices before the presidency
+## Posisinya sebelum menjadi presiden
 
-In 1966, when his father became ruler of Abu Dhabi, Khalifa was appointed at eighteen as the ruler's representative in the Eastern Region and head of its courts. He was named crown prince of Abu Dhabi on 1 February 1969 and chaired its defence department; after the federation he became prime minister of Abu Dhabi in 1971, chaired its Executive Council from 1974, served as deputy prime minister of the UAE in the second federal cabinet (1973–1977), and became deputy supreme commander of the UAE armed forces in May 1976. He later chaired the Supreme Petroleum Council. From the late 1990s, as his father's health declined, he carried out some aspects of the presidency in a de facto capacity. {cite:wikipedia-khalifa-bin-zayed-al-nahyan-en} {cite:wikipedia-khalifa-bin-zayed-al-nahyan-ar} {cite:wikipedia-khalifa-bin-zayed-al-nahyan-ur}
+Ketika ayahnya menjadi penguasa Abu Dhabi pada tahun 1966, ia mengangkat Khalifa pada usia delapan belas tahun sebagai perwakilan penguasa di Provinsi Timur dan kepala pengadilan. Ia diangkat sebagai Putra Mahkota Abu Dhabi pada 1 Februari 1969, dan memimpin Departemen Pertahanan; setelah persatuan tersebut didirikan, ia menjadi Perdana Menteri Abu Dhabi pada tahun 1971, memimpin Dewan Eksekutif sejak 1974, menjabat sebagai Wakil Perdana Menteri di Kabinet Federal kedua (1973–1977), menjadi Wakil Panglima Tertinggi Angkatan Bersenjata pada Mei 1976, dan kemudian memimpin Dewan Tertinggi Perminyakan. Sejak akhir 1990-an, saat kesehatan ayahnya menurun, ia secara efektif memegang beberapa posisi presiden. {cite:wikipedia-khalifa-bin-zayed-al-nahyan-en} {cite:wikipedia-khalifa-bin-zayed-al-nahyan-ar} {cite:wikipedia-khalifa-bin-zayed-al-nahyan-ur}
 
-## President: 2004–2022
+## Ketua: 2004–2022
 
-Khalifa succeeded his father as ruler of Abu Dhabi on 2 November 2004, and the Federal Supreme Council elected him president the following day. As ruler he attracted cultural and academic institutions to Abu Dhabi — the Louvre Abu Dhabi, New York University Abu Dhabi and Sorbonne University Abu Dhabi — and established Etihad Airways; under his presidency the UAE became a regional economic powerhouse and its non-oil economy grew. He was viewed as a pro-Western modernizer who forged closer ties with the United States and Israel. During the 2008 financial crisis he directed billions of dollars in emergency bailout funds into Dubai, and on 4 January 2010 the world's tallest structure, originally Burj Dubai, was renamed Burj Khalifa in his honour. {cite:wikipedia-khalifa-bin-zayed-al-nahyan-en}
+Khalifa menggantikan ayahnya sebagai penguasa Abu Dhabi pada 2 November 2004, dan terpilih sebagai presiden oleh Dewan Tertinggi Uni pada hari berikutnya. Selama masa pemerintahannya, Abu Dhabi menarik institusi budaya dan akademik besar—Louvre Abu Dhabi, New York University Abu Dhabi, dan Sorbonne University Abu Dhabi—dan mendirikan Etihad Airways; UEA menjadi kekuatan ekonomi regional, dan ekonomi non-minyaknya tumbuh. Ia digambarkan sebagai modernis pro-Barat yang memperkuat hubungan dengan Amerika Serikat dan Israel. Selama krisis keuangan tahun 2008, miliaran dolar dana penyelamatan darurat dialokasikan ke Dubai, dan pada 4 Januari 2010, gedung tertinggi di dunia dinamai Burj Dubai, yang dinamai Burj Khalifa untuk menghormatinya. {cite:wikipedia-khalifa-bin-zayed-al-nahyan-en}
 
-## Later years and death
+## Tahun-tahun Akhir dan Kematiannya
 
-In January 2014 Khalifa suffered a stroke and underwent surgery, after which he was reported to be in stable condition. He then assumed a lower profile, retaining ceremonial presidential powers while his half-brother Mohamed bin Zayed carried out the public affairs of the state and the day-to-day decision-making of Abu Dhabi. Forbes named him in its 2018 list of the world's most powerful people. He died on 13 May 2022 and was succeeded by Mohamed bin Zayed. {cite:wikipedia-khalifa-bin-zayed-al-nahyan-en} {cite:wikidata-khalifa-bin-zayed-al-nahyan}
+Pada Januari 2014, Khalifa mengalami stroke dan menjalani operasi, mengumumkan bahwa kondisinya stabil. Penampilan publiknya kemudian menurun dan ia mempertahankan kekuasaan presiden seremonial, sementara saudara tirinya Mohammed bin Zayed memimpin urusan publik negara dan pengambilan keputusan harian di Abu Dhabi. Majalah Forbes menempatkannya di antara tokoh paling berkuasa di dunia pada tahun 2018. Ia meninggal pada 13 Mei 2022, dan digantikan oleh Mohammed bin Zayed. {cite:wikipedia-khalifa-bin-zayed-al-nahyan-en} {cite:wikidata-khalifa-bin-zayed-al-nahyan}
 
-## Sources
+## Referensi
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

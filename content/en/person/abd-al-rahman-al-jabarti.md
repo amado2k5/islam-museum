@@ -2,32 +2,26 @@
 id: person/abd-al-rahman-al-jabarti
 lang: en
 source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Devin (SWE-2 Medium); rewritten by Claude Code (OCR-harvest worker J)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "mawsuat-a3lam-ulama-adaba; source/ajaib-al-athar-moreh-2013-v1 scan pp. 13-28"
-  translator_of: content/ar/person/abd-al-rahman-al-jabarti.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abd-al-rahman-al-jabarti.md}
 ---
 ## Summary
-Abd al-Rahman ibn Hasan al-Jabarti al-Aqili al-Zayla'i al-Hanafi al-Khalwati was an Egyptian historian who recorded the events of Egypt and the lives of its men in the late Mamluk-Ottoman age, the time of the French expedition and the beginning of Muhammad Ali's rule, in his [[work/ajaib-al-athar|Aja'ib al-athar fi al-tarajim wa-l-akhbar]]. {cite:mawsuat-a3lam-ulama-adaba} {cite:ajaib-al-athar-moreh-2013-v1 p.13} He was the son of [[person/hassan-al-jabarti|Hasan al-Jabarti]], Hanafi jurist and mathematician, and inherited his library. {cite:ajaib-al-athar-moreh-2013-v1 p.15}
+Abdul Rahman bin Hassan Al-Jabarti Al-Aqili Al-Zaili Al-Zayli Al-Hanafi Al-Khalouti was an Egyptian historian who documented the events of Egypt and the biographies of its men in the late Ottoman Mamluk era, the French campaign, and the beginning of Muhammad Ali's rule, in his book [[work/ajaib-al-athar|Wonders of Antiquities in Biographies and News]]. {cite:mawsuat-a3lam-ulama-adaba} {cite:ajaib-al-athar-moreh-2013-v1 p.13} He is the son of [[person/hassan-al-jabarti|Hassan Al-Jabarti]] The Hanafi jurist and mathematician and inherited his library. {cite:ajaib-al-athar-moreh-2013-v1 p.15}
 
-## Teachers and sources
-In his youth he attended his teacher [[person/murtada-al-zabidi|Murtada al-Zabidi]] and studied with him; al-Zabidi wrote in his dictionary that al-Jabarti "has compiled a history of his age with excellent things in it" and had helped him with some biographies. After al-Zabidi's death in 1791 al-Jabarti bought his papers from his widow; al-Muradi wrote from Damascus asking for what had been collected, but died soon after, so the biographies he and his teacher had gathered stayed with him. {cite:ajaib-al-athar-moreh-2013-v1 p.14} {cite:ajaib-al-athar-moreh-2013-v1 p.15}
+## His Teachers and His Expropriation
+There must be a Sheikha in his youth [[person/murtada-al-zabidi|Murtada Al-Zubaidi]] He read to him, and Al-Zabidi mentioned him in his dictionary that "he had compiled a history of his era in which he mentioned new things," and that he assisted him with some biographies. After Al-Zabidi's death in 1791 AD, Al-Jabarti purchased his papers from his widow, and Al-Muradi wrote to him from Damascus requesting what he had collected. Then Al-Muradi died, and the biographies he and his teacher collected remained in his possession. {cite:ajaib-al-athar-moreh-2013-v1 p.14} {cite:ajaib-al-athar-moreh-2013-v1 p.15}
 
-## His historical works
-He first wrote on the period of the French in Egypt, then Mazhar al-taqdis, condemning the French and praising the Ottomans, which was well received and ordered to be translated into Turkish; he then felt moved "by an impulse of his own" to write his great history, drawing on Mazhar al-taqdis for its third part and revising his stance after witnessing the Ottoman troops' oppression. {cite:ajaib-al-athar-moreh-2013-v1 p.17} {cite:ajaib-al-athar-moreh-2013-v1 p.18} His editor Shmuel Moreh holds that he sought the causes of Europe's superiority and of the Mamluks' and Ottomans' weakness before it, and criticised what he saw as injustice by the Mamluks, the Ottomans, the French and Muhammad Ali. {cite:ajaib-al-athar-moreh-2013-v1 p.19}
+## His Historical Works
+He first wrote during Francis's time in Egypt, then "The Appearance of Sanctification," criticizing the French and praising the Ottomans, which gained popularity and was ordered translated into Turkish. He then felt "a motivation from himself" to write his great history, so he relied on "The Appearance of Sanctification" in the third part, reconsidering his position after witnessing the oppression of the Ottoman soldiers. {cite:ajaib-al-athar-moreh-2013-v1 p.17} {cite:ajaib-al-athar-moreh-2013-v1 p.18} His researcher Shmuel Moret believes that he tried to understand the reasons for Europe's superiority and the palaces of the Mamluks and Ottomans over it, and that he criticized what he saw as injustice from the Mamluks, Ottomans, French, and Muhammad Ali. {cite:ajaib-al-athar-moreh-2013-v1 p.19}
 
-## His last years
-He continued the fourth part until his son Khalil was killed on the night of 27 Ramadan 1237, after which he lost his sight and wrote no more; but he checked a copy that the copyist Ahmad ibn Hasan al-Rashidi read to him "from beginning to end" on Saturday 14 Rabi' I 1240. {cite:ajaib-al-athar-moreh-2013-v1 p.18} {cite:ajaib-al-athar-moreh-2013-v1 p.23}
+## His last days
+The fourth part continued until his son Khalil was killed on the night of 27 Ramadan 1237 AH, causing him to lose his sight and not continue writing, but he reviewed a copy read to him by the scribe Ahmad ibn Hasan al-Rashidi "from beginning to end" on Saturday, 14 Rabi' al-Awwal, 1240 AH. {cite:ajaib-al-athar-moreh-2013-v1 p.18} {cite:ajaib-al-athar-moreh-2013-v1 p.23}
 
-## The year of his death
-The year of his death is disputed:
-- The Mawsu'at a'lam al-ulama' wa-l-udaba' gives his life as 1167-1237 AH. {cite:mawsuat-a3lam-ulama-adaba}
-- Jurji Zaydan, David Ayalon and others took the copyist's note of 1240 ("in the sight and hearing of its author, may God prolong his life") and placed his death in 1240. {cite:ajaib-al-athar-moreh-2013-v1 p.18}
-- Ahmad ibn Muhammad al-Hadrawi, citing Amin Efendi al-Hulwani of Medina, says he went blind after writing his book, kept teaching at al-Azhar, and died in 1241, being buried at al-Mujawirin. {cite:ajaib-al-athar-moreh-2013-v1 p.27}
-- Moreh favours 24 Ramadan 1240, inferring it from the shari'a court document dated 27 Ramadan 1240 confirming his children Mahfuz and Aman and the two children of their murdered brother Khalil as administrators of his endowments, since such a confirmation usually followed the three days of condolence. {cite:ajaib-al-athar-moreh-2013-v1 p.27} {cite:ajaib-al-athar-moreh-2013-v1 p.28}
-Moreh notes that the copyists did not record the year of his death and that he found no elegy for him by his friend Hasan al-Attar. {cite:ajaib-al-athar-moreh-2013-v1 p.26} {cite:ajaib-al-athar-moreh-2013-v1 p.27}
+## Year of death
+There is disagreement about the year of his death:
+- According to the Encyclopedia of Notables of Scholars and Literati, he lived from 1167 to 1237 AH. {cite:mawsuat-a3lam-ulama-adaba}
+- Jurji Zaidan, David Ayalon, and others adopted the phrase "The scribe" in 1240 AH ("In full view and hearing of its author, may God grant existence with the length of his life") and placed his death in 1240 AH. {cite:ajaib-al-athar-moreh-2013-v1 p.18}
+- Ahmad ibn Muhammad al-Hadrawi, quoting Amin Effendi al-Halwani al-Madani, mentioned that he became blind after writing his book and that he continued to study at Al-Azhar until he died in 1241 AH and was buried in the neighboring area. {cite:ajaib-al-athar-moreh-2013-v1 p.27}
+- Moret suggests that he died on 24 Ramadan 1240 AH, based on a document from the Sharia court dated 27 Ramadan 1240 AH, which granted the guardianship of his sons Mahfouz, Aman, and their two sons, the murdered brother Khalil, over his endowments, since such a declaration is usually issued after three days of condolences. {cite:ajaib-al-athar-moreh-2013-v1 p.27} {cite:ajaib-al-athar-moreh-2013-v1 p.28}
+Moret notes that the scribes did not mention the year of his death, and that no eulogy was found for him from his friend Hassan Al-Attar. {cite:ajaib-al-athar-moreh-2013-v1 p.26} {cite:ajaib-al-athar-moreh-2013-v1 p.27}

@@ -2,13 +2,14 @@
 id: person/husam-al-din-lulu
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/husam-al-din-lulu.md}
 ---
 
 ## Overview
-Husam al-Din Lu'lu' al-Hajib, a chamberlain and the commander of the fleet in Egypt in the time of Salah al-Din. Ibn al-Athir describes him as victorious, brave and generous. {cite:kamil-ibn-al-athir p.117-118}
+Hussam al-Din Lulu' al-Hajib, pelayan dan komandan armada di Mesir pada masa pemerintahan Salah al-Din. Ibn al-Athir menggambarkannya sebagai pemenang, pemberani, dan murah hati. {cite:kamil-ibn-al-athir p.117-118}
 
-## The fleet off the Hijaz coast
-In the year seventy-eight he led the fleet that al-Malik al-Adil sent from Egypt. He caught up with Frankish ships that had raided the Hijaz coast at the shore of al-Jawza'. He landed to fight them, and his horsemen and men fought with some Bedouin horsemen he had taken. According to Ibn al-Athir he was victorious over them, killed most of them and took the rest prisoner. {cite:kamil-ibn-al-athir p.117-118}
+## Armada di lepas pantai Hejaz
+Pada tahun tujuh puluh delapan, ia memimpin armada yang dikirim oleh Raja Al-Adil dari Mesir. Ia bergabung dengan kapal-kapal Franka yang menyerang pantai Hijaz di pesisir Al-Jawza. Ia turun untuk melawan mereka, dan para penunggang kuda serta pasukannya melawan beberapa kavaleri Badui yang telah ia tangkap. Menurut Ibn al-Athir, ia mengalahkan mereka, membunuh sebagian besar, dan menangkap sisanya. {cite:kamil-ibn-al-athir p.117-118}
 
-The data does not say that the year is in the Hijri calendar; an additional source is needed.
+Data tidak menyebutkan bahwa tahun tersebut dimasukkan dalam kalender Hijriah; sumber tambahan diperlukan.

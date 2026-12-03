@@ -2,16 +2,17 @@
 id: person/al-misri-al-zahid
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-misri-al-zahid.md}
 ---
 ## Overview
-Abu al-Hasan Ali ibn Muhammad ibn Ahmad, known as al-Misri al-Zahid. He was originally from Samarra, moved to Egypt, and then returned to Baghdad. {cite:fihrist-ibn-al-nadim p. 263}
+Abu al-Hasan Ali ibn Muhammad ibn Ahmad, dikenal sebagai pertapa Mesir. Ia berasal dari Samarra, pindah ke Mesir, lalu kembali ke Baghdad. {cite:fihrist-ibn-al-nadim p. 263}
 
-## His life
-He was born in Samarra in 257 AH and died in 330 AH. Ibn al-Nadim describes him as pious, ascetic, a jurist and one who knew hadith. {cite:fihrist-ibn-al-nadim p. 263}
+## Kehidupannya
+Ia lahir di Samarra pada tahun 257 H dan meninggal pada tahun 330 H. Ibn al-Nadim menggambarkannya sebagai seorang yang saleh, pertapa, dan seorang ahli hukum, serta ia mengetahui hadis. {cite:fihrist-ibn-al-nadim p. 263}
 
-## His books
-On asceticism he wrote "the Great Book", containing forty books, among them the night prayer, vigilance, silence, fear, repentance, patience and sincerity. On jurisprudence he wrote books on the rites of pilgrimage, purity, prayer, the shares of inheritance, almsgiving and fasting, and a book on the superiority of poverty over wealth. {cite:fihrist-ibn-al-nadim p. 263}
+## Buku
+Ia menulis tentang asketisme, "Kitab Agung," yang berisi empat puluh buku, termasuk shalat malam, kewaspadaan, keheningan, ketakutan, pertobatan, kesabaran, dan kejujuran. Dalam bidang hukum, ia menulis tentang ritual Haji, penyucian, doa, pembagian warisan, amal, dan puasa, serta sebuah buku tentang keunggulan kemiskinan atas kekayaan. {cite:fihrist-ibn-al-nadim p. 263}
 
-## Notes for researchers
-- The single source is the "Fihrist"; the dates need a second source.
+## Catatan untuk Peneliti
+- Satu-satunya sumber adalah "Pertama"; tanggal membutuhkan sumber kedua.

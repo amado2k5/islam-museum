@@ -2,25 +2,26 @@
 id: person/kazim-karabekir
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kazim-karabekir.md}
 ---
 
-# Kâzım Karabekir
+# Kazem Karabakr
 
 ## Summary
-Musa Kâzım Karabekir (1882 – 26 January 1948) was a Turkish general and politician, commander of the Eastern Front in the Turkish War of Independence — remembered in Turkish as Şark Fatihi, "Conqueror of the East" — and founder of the Republic's first opposition party. He ended his career as Speaker of the Grand National Assembly, dying in office. {cite:wikipedia-kazim-karabekir-en}
+Musa Kazim Karabakir (1882 – 26 Januari 1948) adalah seorang jenderal dan negarawan Turki, komandan Front Timur dalam Perang Kemerdekaan Turki — yang dikenal dalam bahasa Turki sebagai 'Sharq Fatihı,' yang berarti Penakluk Timur — dan pendiri partai oposisi pertama di republik tersebut. Ia mengakhiri kariernya sebagai presiden Majelis Nasional Agung dan meninggal saat menjabat. {cite:wikipedia-kazim-karabekir-en}
 
-## Early life and the Great War
-He was born in 1882 in the Kocamustafapaşa quarter of Istanbul, son of the Ottoman general Mehmet Emin Pasha; the Turkish article and one Wikidata value give the full date as 23 July 1882, which this record follows, while the English article gives the year only. After his father's death the family settled in the Zeyrek quarter — he was known as Kâzım Zeyrek until 1911, when he took the ancestral name Karabekir. He graduated from the Military College at the top of his class in 1902, fought in Macedonia and in the Balkan Wars, where he was taken prisoner at Edirne, and in the First World War he served at Gallipoli, shared in the victory at Kut, and rose to command corps on the Caucasus front before taking the XV Corps at Erzurum in May 1918. {cite:wikipedia-kazim-karabekir-en} {cite:wikipedia-kazim-karabekir-tr}
+## Kehidupan Awalnya dan Perang Besar
+Ia lahir pada tahun 1882 di distrik Koca Mustafa Pasha, Istanbul, putra jenderal Ottoman Mehmet Emin Pasha; artikel Turki dan salah satu sumber paling berharga di Wikipedia mencatat tanggal lengkapnya adalah 23 Juli 1882, yang mengikuti catatan ini, sementara artikel dalam bahasa Inggris cukup untuk satu tahun. Setelah kematian ayahnya, keluarga tersebut menetap di distrik Zirk — ia dikenal sebagai Kazim Zirk hingga tahun 1911, ketika ia mengambil nama leluhurnya Karabakir. Ia lulus dari akademi militer pertama di kelasnya pada tahun 1902, bertempur di Makedonia dan Perang Balkan, di mana ia ditangkap di Edirne, bertugas di Gallipoli dan berpartisipasi dalam kemenangan Kut, naik pangkat menjadi komandan korps di front Kaukasus sebelum memimpin Korps ke-15 di Erzurum pada Mei 1918. {cite:wikipedia-kazim-karabekir-en} {cite:wikipedia-kazim-karabekir-tr}
 
-## The Eastern Front and the orphans
-Refusing the Sultan's order to surrender and the Allied demand to demobilise, Karabekir kept the east's only intact army in being, secured Erzurum for the congress that launched the national movement, and in the autumn of 1920 commanded the campaign that retook Sarıkamış, Kars and Alexandropol; he signed the Treaty of Alexandropol with Armenia and, in October 1921, the Treaty of Kars with Soviet Russia, which fixed Turkey's eastern frontier. The English article also records, citing modern historians, that his army's campaign displaced and killed very large numbers of Armenian civilians, with conservative estimates of those killed at about 60,000. In the same years he took thousands of war orphans under his protection in the east, schooling and training them in the organisation remembered as the Gürbüz Çocuklar Ordusu, the "Sturdy Children's Army". {cite:wikipedia-kazim-karabekir-en}
+## Front Timur dan Anak Yatim
+Karabakır menolak perintah Sultan untuk menyerah dan tuntutan Sekutu untuk membubarkan, sehingga ia mempertahankan satu-satunya tentara yang sehat di Timur dan mengamankan Erzurum untuk konferensi yang meluncurkan gerakan nasional. Pada musim gugur 1920, ia memimpin kampanye yang merebut kembali Sarkamesh, Kars, dan Alexandropol; ia menandatangani Perjanjian Alexandropol dengan Armenia; dan pada Oktober 1921, Perjanjian Kars dengan Rusia Soviet, yang menetapkan perbatasan timur Turki. Artikel berbahasa Inggris juga mencatat, mengutip sejarawan kontemporer, bahwa kampanye pasukannya menggusur dan membunuh sejumlah besar warga sipil Armenia, dengan perkiraan konservatif sekitar 60.000 tewas. Pada tahun yang sama, ia mensponsori ribuan anak yatim perang di Timur, mengajar dan melatih mereka dalam organisasi yang dikenal sebagai "Tentara Anak-anak Kuat." {cite:wikipedia-kazim-karabekir-en}
 
-## Opposition, trial and return
-Karabekir differed with Mustafa Kemal over the pace of the reforms, including the timing of the caliphate's abolition. On 17 November 1924 he and Ali Fuat Cebesoy founded the Progressive Republican Party, the Republic's first opposition party; after the Sheikh Said rebellion the party was closed, and Karabekir was tried by an Independence Tribunal and acquitted. He withdrew to write his memoirs until Atatürk's death, returned to parliament in 1939, and was elected Speaker on 5 August 1946. He died of a heart attack in Ankara on 26 January 1948, still in office; his remains were later moved to the Turkish State Cemetery there. {cite:wikipedia-kazim-karabekir-en}
+## Oposisi, Persidangan, dan Kembali
+Karabakır tidak setuju dengan Mustafa Kemal mengenai laju reformasi, termasuk waktu penghapusan kekhalifahan. Pada 17 November 1924, bersama Ali Fuat Ħibsoy, ia mendirikan Partai Republik Progresif, partai oposisi pertama di republik; setelah revolusi Sheikh Said, partai tersebut ditutup, dan Karabakır diadili di hadapan Pengadilan Kemerdekaan serta dibebaskan. Ia mendedikasikan diri untuk menulis memoarnya hingga kematian Atatürk, lalu kembali ke parlemen pada tahun 1939 dan terpilih sebagai presiden pada 5 Agustus 1946. Ia meninggal karena serangan jantung di Ankara pada 26 Januari 1948, saat menjabat; jenazahnya kemudian dipindahkan ke Pemakaman Negara Turki di sana. {cite:wikipedia-kazim-karabekir-en}
 
-No source consulted names a school for him: the English article's text discusses only his political position on the caliphate question, the Turkish infobox's generic Islam value carries its own "citation needed" tag, and Wikidata's generic value is one structured-data family, so his faith is recorded as unknown. {cite:wikipedia-kazim-karabekir-tr} {cite:wikidata-kazim-karabekir}
+Tidak ada sumber yang ditinjau menyebutnya sebuah sekolah: teks artikel bahasa Inggris hanya membahas sikap politiknya tentang isu kekhalifahan, nilai umum "Islam" dalam kotak artikel Turki diberi tag "needs source" dalam artikel yang sama, dan nilai umum Wikidata adalah satu keluarga data, sehingga kepercayaannya dicatat secara anonim. {cite:wikipedia-kazim-karabekir-tr} {cite:wikidata-kazim-karabekir}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

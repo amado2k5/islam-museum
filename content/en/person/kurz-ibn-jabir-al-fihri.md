@@ -2,22 +2,23 @@
 id: person/kurz-ibn-jabir-al-fihri
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kurz-ibn-jabir-al-fihri.md}
 ---
 
-## Summary
-A Companion of Banu Muharib ibn Fihr. He was among the cavalry of [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] on the day Mecca was conquered. He veered off the main road with [[person/khunays-ibn-khalid|Khunays ibn Khalid]], and they met a gathering of resisters at [[place/al-khandama|al-Khandama]]. He fell as a martyr, fighting in Khunays's defence {cite:ibn-hisham-saqqa 4/50}.
+## Ringkasan
+Seorang sahabat dari Banu Muharib ibn Fihr; ia menunggang kuda [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] pada hari Mekah ditaklukkan, maka ia terpisah dari [[person/khunays-ibn-khalid|Khunis bin Khalid]] Dari jalan utama, Falqiya mengumpulkan para pejuang perlawanan di [[place/al-khandama|Al Khandama]], sehingga ia menjadi martir berjuang membelanya {cite:ibn-hisham-saqqa 4/50}.
 
-## His martyrdom
-When Khalid's cavalry entered Mecca, Kurz and Khunays took a side road, and they encountered the resistance of Safwan and Ikrima at al-Khandama. Khunays was struck first, and Kurz stood in his defence, chanting verse:
-"Safra' of Banu Fihr knows: clear of face, clear of breast; today I will surely strike for Abu Sakhr,"
-until he was killed as a martyr {cite:ibn-hisham-saqqa 4/50}.
+## Martirnya
+Ketika kuda Khalid memasuki Mekah, Karaz dan Khunais mengambil jalan samping, menghadapi perlawanan Safwan dan Ikrimah di Al-Khandama. Khunais terluka terlebih dahulu, sehingga Karaz berdiri membelanya, berkata:
+"Aku telah belajar seorang wanita kuning dari Banu Fihr / wajah murni dan dada bersih / untuk menyerang Abu Sakhr hari ini" sampai dia dibunuh sebagai syuhada {cite:ibn-hisham-saqqa 4/50}.
 
-## For young visitors
-A brave horseman who lost his way with his companion on the day Mecca was entered. When the two were encircled, he stood in defence of his wounded friend with complete loyalty until he was martyred.
+## Untuk pengunjung muda
+Seorang ksatria pemberani yang tersesat bersama temannya pada hari memasuki Mekah, dan ketika mereka dikepung, ia tetap setia dan membela rekannya yang terluka hingga ia menjadi martir.
 
-## His expedition to pursue the killers of Yasar
-Ibn Hisham relates that the Prophet sent him after the group from Bujayla who had killed the Prophet's herdsman Yasar and driven off the milch camels. He caught up with them and brought them to the Prophet on the Prophet's return from Dhu Qarad. See [[event/sariyya-of-kurz-ibn-jabir-against-the-killers-of-yasar|the report and its parallels]] {cite:ibn-hisham-saqqa 4/290}.
+## Kerahasiaannya dalam tuntutan pembunuh kiri
+Ibn Hisham menceritakan bahwa Nabi mengirimnya ke antara pasukan dari Bajilah yang membunuh gembanya di sebelah kiri dan mengambil vaksin. Dia mengikuti mereka, dan Nabi membawa mereka dari Dhu Qarad; lihat [[event/sariyya-of-kurz-ibn-jabir-against-the-killers-of-yasar|Berita dan perspektifnya]]. {cite:ibn-hisham-saqqa 4/290}
 
-## His raid on the pastures of Medina (*The Sealed Nectar*, p. 199)
-He raided the pastures of Medina with a light force and seized some livestock. The Prophet went out after him with seventy men, as far as Safwan on the Badr side, but did not catch him, and returned without fighting ([[event/expedition-of-safwan|the expedition of Safwan]]) {cite:mubarakpuri-raheeq p.199}.
+
+## Serangannya ke padang rumput kota (Al-Raheeq Al-Maktoum, hlm. 199)
+Ia menyerang padang rumput kota dengan pasukan ringan dan menjarah beberapa ternak. Sang Nabi berangkat bersama tujuh puluh orang untuk mengejarnya hingga ia tiba di Safwan dari sisi Badr, namun ia tidak berhasil mengejarnya, sehingga ia kembali tanpa perlawanan ([[event/expedition-of-safwan|Pertempuran Safwan]]) {cite:mubarakpuri-raheeq p.199}.

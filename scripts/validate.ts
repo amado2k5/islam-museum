@@ -26,7 +26,9 @@ export function prosePerspectiveIssues(body: string): Omit<Issue, "file">[] {
     const spanishSunni = labels.length > 0 && /(?<![\p{L}])sunn?í(?:es)?(?![\p{L}])/u.test(labels[0]) && !/(?<![\p{L}])no[\s\-‐‑]+sunn?í/u.test(labels[0]);
     const turkishSunni = labels.length > 0 && /sünn[ei]/iu.test(labels[0]);
     const indonesianSunni = labels.length > 0 && /(?<![\p{L}])(?:sunnah|ahl[\s\-‐‑]?(?:al[\s\-‐‑]?)?sunnah|ahlussunnah)(?![\p{L}])/iu.test(labels[0]);
-    const urduSunni = labels.length > 0 && /^(?:[اأإ][ههہ]ل\s+السن[ةۃهہى]|سني|سنی|سنى)/u.test(labels[0]);
+    // Urdu (two parallel fixes of 3 Dec 2026 merged): اہل السنۃ / اہل السنہ / اهل السنة / إهل السنى / اہلِ سنت, with or
+    // without ال, any ta marbuta, ha or alif maqsura ending, and سنی / سنى / سني; never a "غیر" (non-) label
+    const urduSunni = labels.length > 0 && /^(?:[اأإ][ههہ]لِ?\s*(?:ال)?سن(?:ة|ۃ|ه|ہ|ى|ت)|سني|سنی|سنى)(?![\p{L}])/u.test(labels[0]) && !/^غیر/u.test(labels[0]);
     if (labels.length && !(labels[0].startsWith("sunni") || labels[0].includes("أهل السنة") || labels[0].startsWith("سني") || frenchSunni || spanishSunni || turkishSunni || indonesianSunni || urduSunni)) {
       issues.push({ level: "error", msg: "the perspectives block must start with the Sunni entry (docs/scope.md)" });
     }
@@ -188,6 +190,12 @@ export function frozenQuranTextProblem(ref: string, text: string, tanzil: Map<st
 // all three published languages or in none, declared in the record's `education.levels`, and the two child levels obey
 // the kids' rulebook (docs/agents/kids-content.md §2: no fear, no gore, no shaming, no promises; §3: no perspectives).
 export interface LevelDef { id: string; band: string; child: boolean; max_words: number; heading: Record<string, string> }
+/** Words a language needs for the same text, relative to max_words (edu/levels.yaml `word_factor`; default 1). */
+let wordFactors: Record<string, number> | null = null;
+export function levelWordLimit(lvl: LevelDef, lang: string): number {
+  if (!wordFactors) wordFactors = (readYaml(p("edu", "levels.yaml")).word_factor ?? {}) as Record<string, number>;
+  return Math.round(lvl.max_words * (wordFactors[lang] ?? 1));
+}
 let levelDefs: LevelDef[] | null = null;
 export function loadLevels(): LevelDef[] {
   if (!levelDefs) levelDefs = (readYaml(p("edu", "levels.yaml")).levels ?? []) as LevelDef[];
@@ -235,7 +243,8 @@ export function checkLeveledReading(prose: Prose[], loaded: { entity: any; file:
       const body = sec.body.trim();
       if (!body) { err(pr.file, `"## ${sec.heading}" is empty`); continue; }
       const n = levelWordCount(body);
-      if (n > lvl.max_words) err(pr.file, `"## ${sec.heading}" has ${n} words; the ${lvl.id} level allows at most ${lvl.max_words} (edu/levels.yaml)`);
+      const limit = levelWordLimit(lvl, pr.lang);
+      if (n > limit) err(pr.file, `"## ${sec.heading}" has ${n} words; the ${lvl.id} level allows at most ${limit} in ${pr.lang} (edu/levels.yaml)`);
       if (lvl.child) {
         if (/:::perspectives/.test(body)) err(pr.file, `"## ${sec.heading}" is a child level and must not carry a perspectives block (docs/agents/kids-content.md §3)`);
         for (const b of KIDS_BANNED) { const m = body.match(b.re); if (m) err(pr.file, `"## ${sec.heading}" is a child level and contains ${b.what}: "${m[0]}" (docs/agents/kids-content.md §2)`); }

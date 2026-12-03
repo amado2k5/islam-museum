@@ -2,18 +2,19 @@
 id: person/abu-hamza-al-khariji
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-hamza-al-khariji.md}
 ---
-## Overview
-Abu Hamza al-Khariji, one of the Kharijites. He met Abd Allah ibn Yahya Talib al-Haqq in 128 AH, and entered Medina in 130 AH after the battle of Qudayd. {cite:tabari-tarikh-abu-al-fadl j.7 p.348} {cite:tabari-tarikh-abu-al-fadl j.7 p.393}
+## Summary
+Abu Hamza al-Khariji was one of the Kharijites. He met Abdullah ibn Yahya Talib al-Haqq in 128 AH and entered Medina in 130 AH after the Battle of Quddid. {cite:tabari-tarikh-abu-al-fadl j.7 p.348} {cite:tabari-tarikh-abu-al-fadl j.7 p.393}
 
-## Al-Tabari's account
-Al-Tabari places his meeting with Abd Allah ibn Yahya in 128 AH, and his entry into Medina in 130 AH. {cite:tabari-tarikh-abu-al-fadl j.7 p.348} {cite:tabari-tarikh-abu-al-fadl j.7 p.394}
+## Al-Tabari's Narration
+Al-Tabari records his meeting with Abdullah ibn Yahya in the year 128 AH, and his entry into Medina in 130 AH. {cite:tabari-tarikh-abu-al-fadl j.7 p.348} {cite:tabari-tarikh-abu-al-fadl j.7 p.394}
 
-## Al-Mas'udi's account
-According to al-Mas'udi he was al-Mukhtar ibn Awf al-Azdi. He entered Mecca and Medina with Bulkh ibn Uqba in 129 AH, calling to Abd Allah ibn Yahya al-Kindi, Talib al-Haqq. They were met by Abd al-Malik ibn Muhammad ibn Atiyya, who killed Bulkh in Wadi al-Qura and caught up with Abu Hamza and killed him and most of his companions. {cite:muruj-al-dhahab p.228-229}
+## Al-Mas'udi Novel
+According to al-Mas'udi, he is al-Mukhtar ibn Awf al-Azdi. He entered with Balkh ibn Uqbah in Mecca and Medina in 129 AH, calling upon Abdullah ibn Yahya al-Kindi, a seeker of truth. Abd al-Malik ibn Muhammad ibn Atiyyah met them, killed Balkha in the valley of the villages, and followed Abu Hamza, who killed him and many of his companions. {cite:muruj-al-dhahab p.228-229}
 
-Al-Mas'udi mentions another place where he stood, and went out in 129 AH in the days of the amir of the pilgrimage Abd al-Wahid ibn Sulayman ibn Abd al-Malik, and the people spoke to him until Abd al-Wahid got down to lead the people in prayer, and went out to his house. {cite:muruj-al-dhahab p.743}
+Al-Mas'udi mentions another place where he stood and went out in the year 129 AH during the days of the Prince of Hajj, Abd al-Wahid ibn Sulayman ibn Abd al-Malik. The people spoke to him until Abd al-Wahid dismounted to lead the people in prayer and then went out to his house. {cite:muruj-al-dhahab p.743}
 
-## Notes for researchers
-- The two accounts differ in the year (128 then 130 AH in al-Tabari, 129 AH in al-Mas'udi) and in the fate of Abu Hamza; they have not been reconciled here. A second source is needed.
+## Notes for Researchers
+- The two narrations differ in year (128 AH then 130 AH according to al-Tabari, 129 AH according to al-Mas'udi), and regarding the fate of Abu Hamza; they are not successful here. Needs an additional source.

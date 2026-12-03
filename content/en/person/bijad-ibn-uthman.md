@@ -2,14 +2,15 @@
 id: person/bijad-ibn-uthman
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bijad-ibn-uthman.md}
 ---
-## Summary
-One of the twelve men who built the Dirar mosque, per Ibn Ishaq; his lineage: of Banu Dubay'a. {cite:ibn-hisham-saqqa 4/174}
+## Ringkasan
+Salah satu dari dua belas pria yang membangun Masjid Al-Deirar, menurut Ibn Ishaq; garis keturunannya berasal dari Banu Dubay'ah. {cite:ibn-hisham-saqqa 4/174}
 
-## In the Dirar mosque
-Ibn Ishaq named him in the list of those who built the mosque the Prophet ordered demolished on his return from Tabuk. {cite:ibn-hisham-saqqa 4/174} The editors' note points out that Abu Dharr gives the name here with ba and nun, and al-Daraqutni fixed it "Bijad" with ba; the reading is a matter of orthographic dispute (p. 174 note 1). {cite:ibn-hisham-saqqa 4/174}
+## Di Masjid Al-Deirar
+Ibn Ishaq menyebutnya dalam daftar para pendiri masjid yang diperintahkan Nabi untuk dihancurkan setelah kembali dari Tabuk. {cite:ibn-hisham-saqqa 4/174} Catatan editor menunjukkan bahwa nama Abu Dhahr di sini adalah 'B' dan 'Nun', sementara Al-Daraqatni menghubungkannya dengan 'bjad' dengan 'ba'; pembacaan ini diperdebatkan dalam ejaan (hal. 174, catatan 1). {cite:ibn-hisham-saqqa 4/174}
 
 ## Source notes and markers of doubt
-- Ibn Ishaq mentions nothing more of the man here than his lineage and his name among the twelve.
-- Describing the group as "hypocrites" in the book is not attributed here to this man in particular; the verse's descent "among them" is collective (p. 174).
+- Ibn Ishaq tidak menyebutkan apa pun di sini selain garis keturunan dan namanya di antara dua belas orang.
+- Deskripsi kelompok ini sebagai "munafik" dalam buku ini tidak secara khusus dikaitkan dengan pria ini; atribusi ayat "di antara mereka" bersifat kolektif (hlm. 174).

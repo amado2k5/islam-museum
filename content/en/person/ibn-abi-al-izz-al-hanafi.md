@@ -2,17 +2,21 @@
 id: person/ibn-abi-al-izz-al-hanafi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abi-al-izz-al-hanafi.md}
 ---
 
 ## Overview
-Sadr al-Din Ali ibn Muhammad ibn Abi al-Izz al-Hanafi, chief judge and commentator on the Tahawi Creed. The edition describes him as one of the chief judges. {cite:sharh-tahawiyya-ibn-abi-al-izz}
+Sadr al-Din Ali ibn Muhammad ibn Abi al-Izz al-Hanafi, hakim utama dan kafir dari ajaran al-Tahawi. Edisi tersebut menggambarkannya sebagai salah satu hakim besar. {cite:sharh-tahawiyya-ibn-abi-al-izz}
 
-## The commentary
-He is the author of [[work/sharh-aqida-tahawiyya|Commentary on the Tahawi Creed]]. {cite:sharh-tahawiyya-ibn-abi-al-izz}
+## Komentar
+Dia adalah seorang penulis [[work/sharh-aqida-tahawiyya|Komentar atas doktrin Tahawi]]. {cite:sharh-tahawiyya-ibn-abi-al-izz}
 
-## School and dates
-His affiliation to the Hanafi school is established by the title page, and in his commentary he refers to the followers of Abu Hanifa as "our companions". The title page of the Dar al-Hadith edition gives the years 731 and 792 AH. These two dates come from one source, so they need an additional source. {cite:sharh-tahawiyya-ibn-abi-al-izz}
+## Sekolah dan Tanggal
+Ia berasal dari mazhab Hanafi melalui halaman judul, dan dalam komentarnya, ia menyebut para pengikut Abu Hanifa sebagai "sahabat kami." Halaman judul dalam edisi Dar al-Hadith disebutkan pada tahun 731 dan 792 H. Kedua tanggal ini adalah sumber dari sumber yang sama, sehingga memerlukan sumber tambahan. {cite:sharh-tahawiyya-ibn-abi-al-izz}
 
 ## Works in the OpenITI corpus
-The OpenITI corpus holds 4 works under the author identifier 0792SadrDinIbnAbiCizzAdhraci, among them: Ittibac; Sharh Caqida Tahawiyya; Tafsir; Tanbih. {cite:openiti-corpus 0792SadrDinIbnAbiCizzAdhraci}
+Koleksi OpenITI berisi 4 karya di bawah ID penulis 0792 Sadr al-Din Ibn Abi Kiz al-Idrisi, termasuk: Itbak; Qaqadah Street of Content; Tafsir; Tanbih. {cite:openiti-corpus 0792SadrDinIbnAbiCizzAdhraci}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasi Ibn Abi al-Izz al-Hanafi Ali ibn Ali ibn Muhammad al-Dimashqi sebagai hakim dan ahli hukum Hanafi, lahir pada tahun 731 H. Disebutkan bahwa ia diuji karena keberatannya terhadap puisi karya Ibn Aybak al-Dimashqi. Di antara karyanya adalah 'Al-Tanbih 'ala Mushkilat al-Hidayah' dan 'Al-Nur al-Lami' fima 'am'alibi fi al-Jami', yaitu Masjid Umayyah, dan kematiannya diperkirakan pada tahun 792 {cite:islamenc 108/10372}.

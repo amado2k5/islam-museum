@@ -1,16 +1,16 @@
 ---
 id: person/ahmad-i-uthmani
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmad-i-uthmani.md}
 ---
-
 ## Summary
-Ahmed I, the fourteenth Ottoman sultan, was born at Manisa in 998/1590 and succeeded his father in 1012/1603. He is known for the Sultan Ahmed mosque in Istanbul, and he died in 1026/1617.
+Ahmed I, the fourteenth Ottoman sultan, son of Mehmed III, was born in Manisa in 998 AH / 1590 AD, assumed power in 1012 AH / 1603 AD, and was the builder of Sultan Ahmed Mosque in Istanbul and died in 1026 AH / 1617 AD. {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.) describes Ahmed I as the fourteenth Ottoman sultan, the eldest son of Mehmed III, born at Manisa on 22 Jumada I 998/18 April 1590. He succeeded his father on 18 Rajab 1012/22 January 1603, and, contrary to custom, did not put his brother Mustafa to death, although Mustafa later succeeded him. One of his first acts was to confine his grandmother Safiye Sultan in the old palace. {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}
+The Encyclopedia of Islam (second edition) describes him as the fourteenth Ottoman sultan and the eldest son of Mehmed III. He was born in Minissa on 22 Jumada al-Awwal 998 AH / 18 April 1590 AD. He succeeded his father on 18 Rajab 1012 AH / 22 January 1603 AD, and unlike usual, his brother Mustafa was not killed, although Mustafa succeeded him later. One of his first acts was imprisoning his grandmother Safiye Sultan in the old palace. {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}
 
-In the wars, Ahmed sent Cighalezade Sinan Pasha against Shah 'Abbas, who had taken Erivan and Kars; Sinan was defeated at Salmas on 9 September 1605 and died soon after. Lala Mehmed Pasha took Vac in Hungary and, with Stephen Bocskay of Transylvania, stormed Esztergom on 4 November 1605. The treaty of Zsitvatorok, signed on 11 November 1606 with the Austrians, left the Ottomans in possession of their conquests, against an indemnity of 200,000 kara guruş and a promise to give the Austrian ruler the title of emperor. Kuyucu Murad Pasha put down the revolts of the governors and levies of 1607 and 1608. Capitulations were granted to France, and similar ones to the Netherlands in 1612. Ahmed promulgated a kanunname on the administrative and commercial regulations of the empire. {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}
+In the wars, Ahmad Jaghalzadeh sent Sinan Pasha against Shah Abbas, who captured Yerevan and Kars, defeating Sinan at Salmas on September 9, 1605, and died shortly after. Lala Muhammad Pasha took Vács in Hungary, and with Stefan Böchkai, the Prince of Transylvania, he stormed Astrkon on November 4, 1605. The Treaty of Zitvaturok was signed on November 11, 1606, with the Austrians retaining the conquests of the Ottomans, in exchange for compensation of 200,000 kara qirsh and a commitment to grant the Austrian ruler the title of Emperor. Koyugu Murad Pasha suppressed the revolts of governors and conscripts in 1607 and 1608. France granted (capitulation) privileges, and the Netherlands received similar privileges in 1612. Ahmed issued his "Law Letter" regulating the administrative and commercial affairs of the state. {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}
 
-He built the magnificent mosque at the Atmeydani in Istanbul, which bears his name, between 1609 and 1616, and furnished the Ka'ba with gifts. He died on 23 Dhu'l-Qa'da 1026/22 November 1617 after a two-month illness. The article describes him as of a violent and changeable temper, easily swayed, not always able to appreciate the services of his most able ministers, pious, fond of hunting and dress, and interested in poetry. {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}
+He built the magnificent mosque bearing his name in the square of Istanbul between 1609 and 1616 AD, and equipped the Kaaba with gifts. He died on 23 Dhu al-Qi'dah 1026 AH / November 22, 1617 AD, after an illness that lasted two months. The article describes him as sharp-tempered, changeable, easily affected, not always valuing the services of his most competent ministers, being pious, loving hunting and clothing, and interested in poetry. {cite:encyclopaedia-of-islam-2 vol. 1 p. 289}

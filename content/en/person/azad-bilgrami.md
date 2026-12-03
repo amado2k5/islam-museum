@@ -1,15 +1,16 @@
 ---
 id: person/azad-bilgrami
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/azad-bilgrami.md}
 ---
 
-## Life and studies
-Mir Ghulam 'Ali b. Nuh al-Husayni al-Wasiti Azad Bilgrami was born at Bilgram on 25 Safar 1116 AH (29 June 1704). He had his early education from Mir Tufayl Muhammad Bilgrami and later studied with Mir 'Abd al-Jalil Bilgrami. In 1151 AH (1738) he performed the pilgrimage to Mecca and Medina and learnt hadith from Shaykh Muhammad Hayat al-Sindi and 'Abd al-Wahhab al-Tantawi. He returned to India in 1152 AH (1739) and settled at Awrangabad, where he died in 1200 AH (1786); he was buried at Kuldabad in the Deccan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}
+## Kehidupan dan Studinya
+Ghulam Ali bin Nuh al-Husayni al-Wasiti Azad al-Balkrami lahir di Balkram pada 25 Safar 1116 H (29 Juni 1704 M). Ia menerima pendidikan awal di bawah Mir Tufail Muhammad al-Balkrami, kemudian belajar di bawah Mir Abdul Jalil al-Balkarami. Ia melaksanakan Haji pada tahun 1151 H (1738 M) dan mendengar hadis di Madinah dan Mekah dari Sheikh Muhammad Hayat al-Sindi dan Abdul Wahhab al-Tantawi. Ia kembali ke India pada tahun 1152 H (1739 M) dan menetap di Aurangabad, di mana ia meninggal pada tahun 1200 H (1786 M). Ia dimakamkan di Kaldabad di Deccan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}
 
-## Recovered manuscript and the title Hassan al-Hind
-When his friend Samsam al-Dawla Shah Nawaz Khan, diwan of Hyderabad, was murdered and his house plundered in 1171 AH (1758), Azad recovered most of the scattered fragments of the unfinished manuscript of the latter's Ma'athir al-Umara', which he rearranged and edited. His Arabic qasidas in praise of the Prophet earned him the title Hassan al-Hind, after the Prophet's panegyrist Hassan b. Thabit. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}
+## Naskah yang ditemukan dan judul Hassan of India
+Ketika temannya Samsam al-Dawla Shah Nawaz Khan dari Diwan Hyderabad dibunuh dan rumahnya dijarah pada tahun 1171 H (1758 M), Azad menemukan sebagian besar halaman manuskrip 'Ma'athir al-Umara' yang belum lengkap, mengaturnya, dan mengeditnya. Puisi-puisi Arabnya yang memuji Nabi memberinya gelar 'Hassan al-Hind,' yang dinamai sesuai penyair nabi Hassan ibn Thabit. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}
 
-## Works
-In Arabic he wrote Subhat al-Marjan fi Athar Hindustan, printed at Bombay in 1303 AH (1886), which combines two works of his, the Shammamat al-'anbar and the Tasliyat al-fu'ad (the former on references to India in Qur'an commentaries and hadith, the latter on Indian scholars); a three-volume diwan of more than 3000 verses; and an incomplete commentary on al-Bukhari. In Persian he wrote the Khizana-i 'Amira, notices of some 135 Persian poets of India and the Deccan (with a short history of the Marathas); Ma'athir al-Kiram, on the pious and learned men of Bilgram; Sarw-i Azad, biographies of 143 Persian and Urdu poets of India; Yad-i Bayda', the lives of saints compiled at Siwistan in 1145 AH (1732); and Rawdat al-Awliya', on the saints of the Deccan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857-858}
+## Karya-karyanya
+Ia menulis dalam bahasa Arab "The Coral Rosary in the Monuments of India," yang dicetak di Bombay pada tahun 1303 H (1886 M), dan mencakup dua karya independen: "Amber Candle" dan "Tasliyat al-Fuad"; kumpulan tiga jilid yang melebihi tiga ribu bait; dan komentar yang belum lengkap tentang al-Bukhari. Ia menulis dalam bahasa Persia "Khazanat Amira," yang merupakan biografi sekitar 135 penyair Persia di India dan Deccan, dengan sejarah singkat Maratha; "Ma'athir al-Kiram" tentang orang benar dan terpelajar di Balkaram; "Sarw Azad," yang mencakup biografi 143 penyair Persia dan Urdu di India; "White Hand," yang memuat biografi para santo yang dikumpulkan di Siwistan pada tahun 1145 H (1732 M); dan "Rawdat al-Awliya" dalam Awliya Deccan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857-858}

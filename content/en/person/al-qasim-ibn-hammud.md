@@ -2,16 +2,17 @@
 id: person/al-qasim-ibn-hammud
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-qasim-ibn-hammud.md}
 ---
 ## Overview
-Al-Qasim ibn Hammud ibn Maymun al-Idrisi, brother of Ali ibn Hammud al-Nasir, of the [[group/banu-hammud|Banu Hammud]]. {cite:tarikh-ibn-khaldun-ibar}
+Al-Qasim bin Hamoud bin Maymun Al-Idrisi, saudara Ali bin Hamoud Al-Nasser, dari [[group/banu-hammud|Bani Hamoud]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## In al-Andalus
-Ibn Khaldun says that al-Qasim and his brother were close to Sulayman ibn al-Hakam al-Musta'in when the Berbers set him up as caliph in al-Andalus, and they served him well in his rule, so he appointed them over Algeciras. {cite:tarikh-ibn-khaldun-ibar}
+## Di Al-Andalus
+Ibn Khaldun mengatakan bahwa al-Qasim dan saudaranya dekat dengan Sulayman ibn al-Hakam al-Musta'teen ketika ia mengangkatnya sebagai khalifah Berber di al-Andalus, dan mereka melayaninya dengan baik selama pemerintahannya, sehingga ia mengangkat mereka sebagai pemimpin Algeciras. {cite:tarikh-ibn-khaldun-ibar}
 
-## The caliphate
-When his brother Ali died, al-Qasim took the caliphate after him and was given the title "al-Ma'mun". His nephew Yahya ibn Ali disputed the affair with him after his father, and Yahya prevailed. Ibn Khaldun counts him among the last caliphs of the Banu Hammud in Cordoba. {cite:tarikh-ibn-khaldun-ibar}
+## Khalifah
+Ketika saudaranya Ali meninggal, al-Qasim mengambil alih kekhalifahan dan diberi gelar "al-Ma'mun." Keponakannya, Yahya ibn Ali, memutuskan hubungan dengannya setelah ayahnya, dan Yahya menggantikannya. Ibn Khaldun menganggapnya sebagai salah satu khalifah terakhir Banu Hamud di Cordoba. {cite:tarikh-ibn-khaldun-ibar}
 
-## Notes for researchers
-- The dates of his governorship and death are not in the data and need an additional source.
+## Catatan untuk Peneliti
+- Tanggal kenaikan dan kematian gubernur tidak tercantum dalam data dan memerlukan sumber tambahan.

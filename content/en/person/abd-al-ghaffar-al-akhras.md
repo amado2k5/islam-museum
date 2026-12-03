@@ -2,10 +2,11 @@
 id: person/abd-al-ghaffar-al-akhras
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abd-al-ghaffar-al-akhras.md}
 ---
-## Overview
-Abd al-Ghaffar ibn Abd al-Wahhab ibn Wahb al-Akhras was a poet from Mosul who moved to Baghdad and grew up there. He was called al-Akhras (the stammerer) because of a speech impediment. His birth is estimated at around 1805 CE and his death at around 1873 CE. {cite:mawsuat-a3lam-ulama-adaba j.1 p.360}
+## Summary
+Abdul Ghaffar ibn Abd al-Wahhab ibn Wahb al-Akhras was a poet from Mosul, who traveled to Baghdad and grew up there. He was nicknamed 'al-Akhras' due to his aphasia on his tongue. His birth is estimated to be around 1805 AD and his death around 1873 AD. {cite:mawsuat-a3lam-ulama-adaba j.1 p.360}
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.) describes 'Abd al-Ghaffar b. 'Abd al-Wahid b. Wahs, an Arab poet of Iraq, born at Mosul about 1220/1805 and dead at Basra in 1290/1874. After settling in Baghdad he came to the notice of the wali Dawud Pasha, who at his request sent him to India for treatment of the speech defect that gave him the nickname al-Akhras, "the mute"; he refused the operation. His panegyrics to Dawud Pasha, to 'Abd al-Baqi and to notable men at Baghdad and Basra secured his livelihood, but his fame in Iraq rests on the rest of his work, which covers the classical genres: love poetry, elegy, threnody, satire, descriptive verse and boasting. He also composed muwashshahs and bacchic songs, which earned him the title "Abu Nuwas of the 19th century". His incomplete diwan was compiled by the nephew of 'Abd al-Baqi, Ahmad Izzat Pasha al-Faruqi, and published at Constantinople in 1304/1886. {cite:encyclopaedia-of-islam-2 vol. 1 p. 352}
+The Encyclopedia of Islam (second edition) describes Abdul Ghaffar ibn Abd al-Wahid ibn Wahb, an Arab poet from Iraq, born in Mosul around 1220 AH / 1805 AD, and died in Basra in 1290 AH / 1874 AD. When he settled in Baghdad, he contacted Wali Dawood Pasha, who sent him at his request to India to treat a pronunciation defect that caused him the nickname 'Al-Akhras,' but he refused to undergo the operation. His praises for Dawood Pasha, Abd al-Baqi, and the faces of Baghdad and Basra provided for him. His fame in Iraq is based on all his classical poetry, which included classical poetry arts: love poetry, elegy, eulogy, satire, description, and pride. He composed muwashahat and wine songs, earning him the title 'Abu Nuwas of the Nineteenth Century.' His diwan, which is incomplete, was compiled by the nephew of Abd al-Baqi Ahmad Izzat Pasha al-Faruqi, and published in Constantinople in 1304 AH / 1886 AD. {cite:encyclopaedia-of-islam-2 vol. 1 p. 352}

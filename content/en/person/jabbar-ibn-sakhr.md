@@ -2,11 +2,12 @@
 id: person/jabbar-ibn-sakhr
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jabbar-ibn-sakhr.md}
 ---
 
 ## Overview
-An Ansari whom the Prophet sent with [[person/amr-ibn-umayya-al-damri|Amr ibn Umayya al-Damri]] on [[event/mission-of-amr-ibn-umayya-against-abu-sufyan|the mission to Mecca to kill Abu Sufyan]]. When they entered Mecca at night, he said to Amr: "If we circled the House and prayed two rak'as." They did so. When Quraysh pursued them after the body of Khubayb had been taken down, Amr told him to flee until he reached his camel and mounted it, since Amr would occupy the people; the Ansari "had no strength in walking" (la rujla lahu), meaning he lacked the strength to walk. {cite:ibn-hisham-saqqa 4/282} {cite:ibn-hisham-saqqa 4/283}
+Nabi Ansari yang dikirim bersama mereka [[person/amr-ibn-umayya-al-damri|Amr ibn Umayyah al-Damari]] pada [[event/mission-of-amr-ibn-umayya-against-abu-sufyan|Misi ke Mekah untuk membunuh Abu Sufyan]]. Ketika mereka memasuki Mekah pada malam hari, ia berkata kepada Amr: "Andai saja kami mengelilingi Rumah dan berdoa dua rak'ah." Mereka melakukannya. Ketika Quraisy mengejar mereka setelah menjatuhkan tubuh al-Khubayb, Amr menyuruhnya berlari sampai mencapai gunungnya dan menaikinya, karena Amr akan mengalihkan perhatian orang; al-Ansari "tidak memiliki kekuatan untuk berjalan" (tidak ada orang untuk berjalan), artinya ia tidak memiliki kekuatan untuk berjalan. {cite:ibn-hisham-saqqa 4/282} {cite:ibn-hisham-saqqa 4/283}
 
-## Notes on the report
-- His whole account is in Ibn Hisham's version, from one he trusted, and not in Ibn Ishaq at this point. {cite:ibn-hisham-saqqa 4/282}
+## Tanda Baru
+- Semua narasi yang ia tulis diterjemahkan ke dalam naskah Ibn Hisham, dari seseorang yang ia percayai, dan bukan dalam naskah Ibn Ishaq pada tahap ini. {cite:ibn-hisham-saqqa 4/282}

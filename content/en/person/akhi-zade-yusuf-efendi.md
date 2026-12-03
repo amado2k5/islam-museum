@@ -2,9 +2,10 @@
 id: person/akhi-zade-yusuf-efendi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/akhi-zade-yusuf-efendi.md}
 ---
-## Overview
-Yusuf Efendi Akhi-zade, an Ottoman scholar of jurisprudence, also known as Akhi Qalbi. He died at the beginning of the tenth century AH. {cite:mawsuat-a3lam-ulama-adaba}
+## Summary
+Yusuf Effendi, my brother, was an Ottoman scholar from the people of jurisprudence, also known as Akhi Albi. He died at the beginning of the 10th century AH. {cite:mawsuat-a3lam-ulama-adaba}
 
-The source says he died in 905 AH (1500 CE). It comes from one source and needs a second. {cite:mawsuat-a3lam-ulama-adaba}
+The source mentions that he died in 905 AH (1500 AD). This is from a single source, so a second source is needed. {cite:mawsuat-a3lam-ulama-adaba}

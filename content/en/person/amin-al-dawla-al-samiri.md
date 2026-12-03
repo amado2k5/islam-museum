@@ -2,10 +2,11 @@
 id: person/amin-al-dawla-al-samiri
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amin-al-dawla-al-samiri.md}
 ---
-## Summary
-Amin al-Dawla al-Samiri, vizier of al-Malik al-Salih Najm al-Din Ayyub; a Samiri of Baalbek's people, converted and became Muslim. He was a physician-katib versed in insha' and medicine — his beginnings were making ink and handling remedies — then he mastered the diwan and became intimate with the sultan, to the point of saying in intimate prayer: 'My God, You alone know my inmost heart; I consulted neither You nor another in it, yet You judge between me and You.' {cite:shadharat-dhahab p. 249-250}
+## Ringkasan
+Amin al-Dawla al-Samir, menteri raja yang benar Najm al-Din Ayyub; seorang Samaria dari suku Baalbek, memeluk agama dan menjadi Muslim. Dia adalah seorang dokter, juru tulis, ahli dalam penciptaan dan pengobatan—awalnya adalah pembuatan tinta dan pengobatan—lalu dia menguasai diwan dan menjadi dekat dengan sultan, hingga dia berkata dalam doa tulus: 'Tuhanku, hanya Engkau yang tahu hatiku yang dalam; aku belum berkonsultasi kepada-Mu atau siapa pun tentang ini, namun Engkau menilai antara aku dan Engkau.' {cite:shadharat-dhahab p. 249-250}
 
-## His end
-When al-Malik al-Mu'azzam Turanshah took power, they confronted him and seized from him twelve million dinars or more; he said 'this is my sacred trust, release me — or give me from it for the year's expenses.' His neck was struck and he was burned. {cite:shadharat-dhahab p. 249-250}
+## Akhir Hidupnya
+Ketika Raja Mu'amzam Turanshah mengambil alih kekuasaan, mereka menghadapi dia dan mengambil dua belas juta dinar atau lebih; dia berkata: 'Ini adalah harta suci saya, bebaskan saya — atau berikan sebagian untuk biaya tahun ini.' Dia dipukul di leher dan dibakar. {cite:shadharat-dhahab p. 249-250}

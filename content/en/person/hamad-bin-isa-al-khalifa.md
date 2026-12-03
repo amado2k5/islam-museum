@@ -2,35 +2,36 @@
 id: person/hamad-bin-isa-al-khalifa
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hamad-bin-isa-al-khalifa.md}
 ---
-## Summary
-Hamad bin Isa Al Khalifa (born 28 January 1950) is King of Bahrain, having reigned as king since 2002 and previously as Emir of Bahrain from 1999. He is the second monarch of Bahrain since its independence in 1971 and the fourteenth of the Al Khalifa dynasty. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
+## Ringkasan
+Hamad bin Isa Al Khalifa (lahir 28 Januari 1950) telah menjadi Raja Bahrain sejak tahun 2002, dan telah menjadi Emirnya sejak tahun 1999. Ia adalah Raja Bahrain kedua sejak kemerdekaannya pada tahun 1971 dan yang keempat belas dalam dinasti Al Khalifa. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
 
-## Early life and education
-Hamad bin Isa Al Khalifa was born on 28 January 1950 in Riffa, Bahrain. His parents were Isa bin Salman Al Khalifa, then crown prince, and Hessa bint Salman Al Khalifa. {cite:wikipedia-hamad-bin-isa-al-khalifa-en} {cite:wikidata-hamad-bin-isa-al-khalifa}
+## Kehidupan Awal dan Pendidikan
+Hamad bin Isa Al Khalifa lahir pada 28 Januari 1950 di Riffa, Bahrain, dari orang tuanya Isa bin Salman Al Khalifa, yang saat itu menjabat sebagai Putra Mahkota, dan Hessa bint Salman Al Khalifa. {cite:wikipedia-hamad-bin-isa-al-khalifa-en} {cite:wikidata-hamad-bin-isa-al-khalifa}
 
-After attending Manama secondary school in Bahrain, he was sent to England, to Applegarth College in Godalming and then The Leys School in Cambridge. He underwent military training with the British Army at Mons Officer Cadet School at Aldershot, graduating in September 1968, and in June 1973 he graduated from the United States Army Command and General Staff College at Fort Leavenworth with a degree in leadership. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
+Setelah pendidikan menengah di Manama, ia dikirim ke Inggris, ke Applegarth College di Godalming, lalu ke Leys School di Cambridge. Ia menjalani pelatihan militer dengan Angkatan Darat Inggris di Mons Reserve Officers' College di Aldershot dan lulus pada September 1968. Pada Juni 1973, ia lulus dari U.S. Army Command and Staff College di Fort Leavenworth dengan sertifikat komando. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
 
-## Crown prince and military career
-Hamad was designated heir apparent by his father on 27 June 1964. He was commissioned into the Bahrain National Guard in 1968 and appointed its commander the same year; in 1969 he became commander-in-chief of the Bahrain Defence Force, and from 1971 to 1988 he was minister of state for defence. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
+## Putra Mahkota dan Karier Militer
+Ayahnya mengangkat Hamad sebagai Putra Mahkota pada 27 Juni 1964. Ia bergabung dengan Garda Nasional Bahrain pada tahun 1968 dan diangkat sebagai komandan pada tahun yang sama; pada tahun 1969, ia menjadi Panglima Tertinggi Angkatan Pertahanan Bahrain, dan dari tahun 1971 hingga 1988, ia menjabat sebagai Menteri Negara untuk Pertahanan. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
 
-He presided over the expansion of Bahrain's military, learned to fly helicopters in 1977–1978, and worked to establish the Bahrain Amiri Air Force, which came into being in 1987. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
+Ia mengawasi ekspansi militer Bahrain, mempelajari komando helikopter pada tahun 1977–1978, dan bekerja dalam pendirian Angkatan Udara Angkatan Pertahanan, yang didirikan pada tahun 1987. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
 
-His tenure as commander-in-chief coincided with the 1990s uprising in Bahrain, during which he was one of the negotiators with the opposition on the government side. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
+Kepemimpinan umumnya bertepatan dengan pemberontakan tahun 1990-an di Bahrain, di mana ia menjadi salah satu negosiator dengan oposisi dari pihak pemerintah. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
 
-## Reign
-On the death of his father Isa, Hamad became Emir of Bahrain on 6 March 1999. Shortly after succeeding, he released political prisoners and proposed a reform package, the National Action Charter. {cite:wikipedia-hamad-bin-isa-al-khalifa-en} {cite:wikipedia-hamad-bin-isa-al-khalifa-ar}
+## Putusan
+Dengan kematian ayahnya Issa, Hamad menjadi Emir Bahrain pada 6 Maret 1999; ia membebaskan tahanan politik dan memperkenalkan paket reformasi yang disebut Piagam Aksi Nasional. {cite:wikipedia-hamad-bin-isa-al-khalifa-en} {cite:wikipedia-hamad-bin-isa-al-khalifa-ar}
 
-On 14 February 2002 he declared himself King of Bahrain when the country officially became a constitutional monarchy under its new constitution, and a legislative election was held for the first time in decades. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
+Pada 14 Februari 2002, ia menyatakan dirinya sebagai Raja Bahrain ketika negara tersebut secara resmi menjadi monarki konstitusional di bawah konstitusi barunya, dan pemilihan legislatif diadakan untuk pertama kalinya dalam beberapa dekade. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
 
-He enjoys wide executive authorities, including appointing the prime minister and ministers, commanding the army, chairing the Higher Judicial Council, appointing the parliament's upper half and dissolving its elected lower half. Bahrain under Hamad is considered a semi-constitutional monarchy in which the Al Khalifa dynasty dominates the political system. His reign has also seen efforts to diversify the economy and expand Bahrain's role as a regional financial centre. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
+Hamad memiliki kekuasaan eksekutif yang luas, termasuk mengangkat Perdana Menteri, menteri, kepemimpinan militer, memimpin Dewan Yudisial Tertinggi, mengangkat setengah anggota parlemen, dan membubarkan setengah anggota parlemen. Selama masa pemerintahannya, Bahrain dianggap sebagai monarki kuasi-konstitusional yang didominasi oleh keluarga Al Khalifa, dan masa pemerintahannya juga menyaksikan upaya untuk mendiversifikasi ekonomi serta memperluas peran Bahrain sebagai pusat keuangan regional. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
 
-## Perspectives and criticism
-This section sets out positions as reported in the sources. It is not a verdict by the museum.
+## Posisi dan Kritik
+Bagian ini menyajikan situasi seperti yang dinyatakan dalam sumber dan bukan penilaian museum.
 
-In February 2011, protests inspired by the Arab Spring began in Bahrain. The government responded with what has been described as a brutal crackdown on the protests, including violations of human rights; demonstrators later demanded that Hamad step down. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
+Pada Februari 2011, protes yang terinspirasi oleh Musim Semi Arab dimulai di Bahrain; pemerintah merespons dengan apa yang mereka sebut sebagai penindasan brutal terhadap protes, termasuk pelanggaran hak asasi manusia, dan kemudian para demonstran menuntut pengunduran diri Hamad. {cite:wikipedia-hamad-bin-isa-al-khalifa-en}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

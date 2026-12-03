@@ -2,14 +2,15 @@
 id: person/al-wathiq-abu-dabus
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-wathiq-abu-dabus.md}
 ---
 ## Overview
-Al-Wathiq Abu Dabbus, Abu al-Ala Idris ibn Abi Abd Allah Yusuf ibn Abd al-Mu'min, known as Abu Dabbus. Ibn Khallikan describes him as the last of the Almohad caliphs of the Banu Abd al-Mu'min. {cite:wafayat-ayan p.15-16}
+Al-Wathiq Abu Dabbous, Abu al-Ala' Idris ibn Abi Abdullah Yusuf ibn Abd al-Mu'min, dikenal sebagai Abu Dabus. Ibn Khalikan menggambarkannya sebagai khalifah Almohad terakhir dari Banu Abd al-Mu'min. {cite:wafayat-ayan p.15-16}
 
-## His reign
-He entered Marrakesh on the twenty-first of Muharram 665 AH. Al-Murtada fled to Azmur, where his governor seized him and killed him in a place called Kutama. Al-Wathiq reigned three years. {cite:wafayat-ayan p.15-16}
+## Masa pemerintahannya
+Ia memasuki Marrakesh pada tanggal dua puluh satu Muharram 665 H. Al-Murtada melarikan diri ke Azemmour, di mana gubernurnya menangkapnya dan membunuhnya di tempat bernama Katama. Al-Wathiq memerintah selama tiga tahun. {cite:wafayat-ayan p.15-16}
 
-He was killed in the war between him and the Banu Marin, the kings of Tlemcen, in Muharram 668 AH, at a place three days' journey north of Marrakesh. The state of the Banu Abd al-Mu'min then came to an end, and the Banu Marin took its kingship. {cite:wafayat-ayan p.15-16}
+Ia tewas dalam perang antara dirinya dan Marinid, raja-raja Tlemcen, pada Muharram 668 H, di sebuah tempat tiga hari di utara Marrakesh. Negara Banu Abd al-Mu'min berakhir, dan Banu Marin mengambil alih kerajaannya. {cite:wafayat-ayan p.15-16}
 
-The Gregorian year of his death in the museum's data is approximate and derived, and needs an additional source.
+Data tahun kematiannya dalam museum bersifat gregorian dan turunan, serta memerlukan sumber tambahan.

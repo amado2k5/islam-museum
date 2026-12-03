@@ -2,11 +2,12 @@
 id: person/al-hafizi-al-hasan-ibn-ali-ibn-muhammad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-hafizi-al-hasan-ibn-ali-ibn-muhammad.md}
 ---
-## Overview
-Al-Hasan ibn Ali ibn Muhammad al-Hafizi, of the Hafizi family of notables of Lemah in Asir. He was born in 1345 AH (1926 CE) and died in 1406 AH (1986 CE). {cite:mawsuat-a3lam-ulama-adaba p.77}
+## Summary
+Al-Hasan bin Ali bin Muhammad Al-Hafzi, from the Al-Hafizi family among the men of Alma' in Asir. He was born in 1345 AH (1926 AD) and died in 1406 AH (1986 AD). {cite:mawsuat-a3lam-ulama-adaba p.77}
 
-The encyclopaedia of notable scholars and men of letters lists him among the scholars and traces a long lineage for him back to Abd al-Qadir al-Hafizi. {cite:mawsuat-a3lam-ulama-adaba}
+The book 'Encyclopedia of Notable Scholars and Writers' lists him among the scholars. He traces a long lineage to Abd al-Qadir al-Hafzi. {cite:mawsuat-a3lam-ulama-adaba}
 
-His studies, teachers and works are not set out here and need an additional source.
+What is not mentioned here: details of his studies, teachers, and writings, and additional sources are needed.

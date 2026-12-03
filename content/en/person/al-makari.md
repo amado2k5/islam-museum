@@ -2,10 +2,11 @@
 id: person/al-makari
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-makari.md}
 ---
 ## Overview
-Abu'l-Hasan 'Ali b. Ahmad b. Yusuf b. Ja'far b. 'Urafa al-Makari, surnamed Shaykh al-Islam, descended from 'Utba b. Abi Sufyan Sakhr b. Harb b. Umayya; abundant in goodness and worship, he toured the lands, met scholars and shaykhs and took hadith from them, then returned to his homeland and withdrew. {cite:wafayat-ayan}
+Abu al-Hasan Ali ibn Ahmad ibn Yusuf ibn Ja'far ibn Arafat al-Makari, nicknamed Sheikh al-Islam, descended from Utbah ibn Abi Sufyan Sakhr ibn Harb ibn Umayyah; he was full of goodness and worship, traveled through the lands, met scholars and sheikhs, and learned hadith from them, then returned to his homeland and withdrew. {cite:wafayat-ayan}
 
-## With al-Ma'arri; his title
-He met Shaykh Abu'l-'Ala' al-Ma'arri and heard from him — when they parted, one of his companions asked what he had seen of him and he said: "a man of the Muslims." And it was heard that some notables said to him: "You are the shaykh OF Islam," and he said: "Rather, a shaykh IN Islam." From his sons and grandsons came a company advanced at kings' courts. {cite:wafayat-ayan}
+## With the Ma'ari; His Title
+He met Sheikh Abu al-Alaa al-Ma'arri and heard from him — and when they parted, one of his companions asked him what he saw about him, and he said: "A Muslim man." He heard that some prominent figures said to him: "You are the Sheikh of Islam," and he said: "Rather, a Sheikh in Islam." From his sons and grandsons, a group came to the royal courts. {cite:wafayat-ayan}

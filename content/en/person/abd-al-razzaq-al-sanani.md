@@ -2,23 +2,26 @@
 id: person/abd-al-razzaq-al-sanani
 lang: en
 source_lang: ar
-translators:
-- "Devin (SWE-2 Medium)"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abd-al-razzaq-al-sanani.md}
 ---
 
 ## Summary
-Abd al-Razzaq ibn Hammam ibn Nafi' al-Himyari — their client — Abu Bakr al-San'ani, the hafiz of Yemen and author of the Musannaf, a trustworthy hafiz and celebrated compiler in the judgement of the rijal critics, of the ninth generation-layer; he died in 211 AH {cite:taqrib-al-tahdhib p.327}.
+Abdul Razzaq bin Hammam bin Nafi' al-Himyari, their freedman Abu Bakr al-San'ani, a memorizer of Yemen and author of 'Al-Musannaf', trustworthy and famous hafiz of Musannaf among the people of criticism and authentication, from the ninth class, died in the year two hundred and eleven. {cite:taqrib-al-tahdhib p.327}.
 
-## In Taqrib al-Tahdhib
-Ibn Hajar writes: "Abd al-Razzaq ibn Hammam ibn Nafi' al-Himyari, their client, Abu Bakr al-San'ani: trustworthy hafiz, famous compiler; he went blind late in life and his memory changed, and he held Shii leanings; of the ninth layer; died in the year two hundred and eleven" {cite:taqrib-al-tahdhib p.327}. The editors of the jarh-and-ta'dil corpus count him among the imams of his age whose word on narrators is heard: "the Imam Abd al-Razzaq ibn Hammam ibn Nafi' al-Himyari, their client, Abu Bakr al-San'ani, author of the Musannaf," and al-Dhahabi calls him "one of the luminaries; he composed the compilations" {cite:thiqat-ibn-hibban p.25}.
+## In approximating the discipline
+Ibn Hajar said: "Abd al-Razzaq ibn Hammam ibn Nafi' al-Himyari, their freedman Abu Bakr al-San'ani: trustworthy, memorizing, and famous author. He was blind in his later years and then converted. He became a Shiite from the ninth year. He died in the year 211 AH." {cite:taqrib-al-tahdhib p.327}. The editors of the books of criticism and praise consider him among the leading scholars of his time, whose statements about narrators are heard: "Imam Abd al-Razzaq ibn Hammam ibn Nafi' al-Himyari, their freedman Abu Bakr al-San'ani, the author of the Musannaf," and al-Dhahabi said about him: He is one of the prominent figures, authored works {cite:thiqat-ibn-hibban p.25}.
 
-## Place in the isnad
-Abd al-Razzaq took from Ma'mar ibn Rashid, Ibn Jurayj and the senior masters of the Hijaz and Yemen, making him the link between the followers of the followers and the great compiling imams; his isnads through Ma'mar from al-Zuhri and through Ibn Jurayj from Ata' and Ibn Abbas recur throughout al-Bukhari's al-Tarikh al-Kabir {cite:tahdhib-al-kamal-mizzi}. Al-Dhahabi gave him a long entry in Siyar A'lam al-Nubala, styling him the scholar of Yemen {cite:siyar-alam-nubala-abyari}.
+## His Status in Sindh
+Abd al-Razzaq studied under Muammar ibn Rashid, Ibn Jurayj, and the leading sheikhs of the Hijaz and Yemen, serving as a link between the Tabi'i of the Tabi'in and the recorded imams; in Al-Tarikh al-Kabir, its chains of transmission are found in many places from Muammar from al-Zuhri, from Ibn Jurayj from Ata, and Ibn Abbas {cite:tahdhib-al-kamal-mizzi}. Al-Dhahabi mentioned his virtue in the biography of the nobles in a lengthy biography in which he described him as a scholar of Yemen {cite:siyar-alam-nubala-abyari}.
 
-## For younger visitors
-Abd al-Razzaq al-San'ani was a Yemeni imam and memoriser who gathered hadith into his great Musannaf; the leading critics studied under him, so he is one of the most important links in second-century isnad.
+## For young visitors
+Abdul Razzaq Al-San'ani was an imam of hadith from Yemen who compiled hadith and compiled the great 'Musannaf', and from whom leading hadith scholars took it. It is one of the most important chains of transmission in the second century.
 
-## Notes for researchers
-- Taqrib al-Tahdhib entry 4554 (Alexandrina scan, c. p. 327); the phrase "he went blind late in life and changed" survives the scan's weak OCR.
-- His birth year is not legible in the scan (most printings give 126 AH); it is not asserted here from that source.
-- "He held Shii leanings" is quoted from the Taqrib's own jarh wa-ta'dil text, confined to that genre; it is not the museum's verdict.
+## Notes for Researchers
+- His biography in Taqrib al-Tahdhib, no. 4554 (Mapping of Alexandria, p. 327; the phrase "my blindness in the end of his life, so he changed" is preserved in the survey despite weak notation.
+- His year of birth is not clearly read in the survey (most publications 126 AH); it is not established here from him.
+- "He was Shi'ism" is an accusation made about the text of the approximation itself, confined to the literature of criticism and modification, not as a judgment for the encyclopedia.
+
+## In the Encyclopedia of Islamic Content
+The card identifies him as Abu Bakr al-Himyari, their freedman, al-San'ani, a great hafiz and scholar of Yemen, born in 126 AH. He traveled to the Hijaz, the Levant, and Iraq, and was among the trustworthy hadith memorizers, memorizing about seventeen thousand hadiths {cite:islamenc 108/10309}.

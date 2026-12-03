@@ -2,13 +2,14 @@
 id: person/hushaym-ibn-bashir
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hushaym-ibn-bashir.md}
 ---
-## Summary
-Hushaym ibn Bashir al-Sulami al-Wasiti, Abu Mu'awiya, hadith scholar of Baghdad, commentator and jurist, trustworthy and exact, though he often omitted intermediaries. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2073}
+## Ringkasan
+Hishim ibn al-Bashir al-Salami al-Wasiti, Abu Muawiya, adalah seorang ulama hadis di Baghdad, seorang penafsir dan ahli hukum, dapat diandalkan dan tepat, meskipun ia sering mengabaikan perantara. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2073}
 
-## Works
-He transmitted from al-Zuhri; Malik, Shu'ba and al-Thawri transmitted from him; his works include a Qur'an commentary, a book of Sunan and a book of readings; he lived from 104 to 183 AH. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2073}
+## Karya
+Dikutip dari al-Zuhri; Malik, Shu'bah, dan al-Thawri juga disampaikan darinya; karya-karyanya meliputi tafsiran Al-Quran, sebuah kitab Sunni, dan sebuah buku bacaan; ia hidup dari tahun 104 hingga 183 H. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2073}
 
-## His commentary in al-Tabari's Jami' al-Bayan
-The thesis says [[person/al-tabari|al-Tabari]] used the commentary of Abu Mu'awiya Hushaym ibn Bashir al-Sulami as transmitted by Ya'qub ibn Ibrahim al-Dawraqi (d. 252 AH), and its footnote describes him as the exegete, historian and hadith scholar who died in 183 AH, the teacher of [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]]. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.50}
+## Penjelasannya dalam buku Jami' al-Bayan karya al-Tabari
+Tesis tersebut mengatakan [[person/al-tabari|al-Tabari]] Ia menggunakan tafsir Abu Muawiyah Hishayim ibn Bashir al-Salami seperti yang dilaporkan dari Ya'qub ibn Ibrahim al-Dawraqi (meninggal 252 H), dan catatan komentar menggambarkannya sebagai penafsir, sejarawan, dan ulama hadis yang meninggal pada tahun 183 H, serta seorang guru [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]]. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.50}

@@ -2,14 +2,15 @@
 id: person/abdullah-ibn-abi-bakr
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdullah-ibn-abi-bakr.md}
 ---
 
 ## Summary
-Abdullah ibn Abi Bakr, the eyes of intelligence on the Prophet and his father during the nights of the [[event/ghar-thawr|cave]] {cite:sahih-al-bukhari}.
+Abdullah ibn Abi Bakr, Eyes of Wisdom on the Prophet and His Father in the Nights [[event/ghar-thawr|Cave]] {cite:sahih-al-bukhari}.
 
-## His role
-His sister [[person/aisha|A'isha]] described him as "a sharp-witted, quick-grasping youth"; he would spend the night with them in the cave, then slip out before dawn and appear among Quraysh at Mecca as one who had slept there — nothing he heard being plotted against them but he memorised and brought them when darkness fell {cite:mubarakpuri-raheeq p. 165}. [[person/amir-ibn-fuhayra|Amir ibn Fuhayra]] would trail him with his sheep to erase his tracks {cite:mubarakpuri-raheeq p. 165}.
+## Course
+His sister [[person/aisha|Aisha]] He was described as "a sharp-witted and quick-witted young man"; he spent the night with them in the cave, then left before dawn and appeared among the Quraysh in Mecca as a person who slept there—he heard nothing of a conspiracy against them, but he memorized it and brought them there when darkness fell {cite:mubarakpuri-raheeq p. 165}. [[person/amir-ibn-fuhayra|Amir bin Fuhayrah]] He used to follow him with a hole to erase his traces. {cite:mubarakpuri-raheeq p. 165}.
 
-## After the hijra
-After the hijra he led his father's household to Medina, A'isha among them {cite:mubarakpuri-raheeq p. 173} {cite:zad-al-maad}. He was killed at al-Ta'if in Ibn al-Zubayr's war, on the well-known account {cite:tabaqat-ibn-sad}.
+## After the Migration
+After the migration, he led his father's family to Medina, and among them was Aisha {cite:mubarakpuri-raheeq p. 173} {cite:zad-al-maad}. He was killed in Taif during the war of Ibn al-Zubayr, according to the well-known narration {cite:tabaqat-ibn-sad}.

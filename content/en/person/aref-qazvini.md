@@ -2,25 +2,26 @@
 id: person/aref-qazvini
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/aref-qazvini.md}
 ---
 
 # Aref Qazvini
 
-Abolqasem Aref Qazvini (1882–1934), known as Iran's "national poet", was a poet, lyricist and musician whose tasnifs — sung poems on the events of the day — made him the voice of the Constitutional Revolution. {cite:wikipedia-aref-qazvini-en}
+Abolqasem Aref Qazvini (1882–1934), yang dikenal sebagai "Penyair Nasional," yang berarti penyair nasional Iran, adalah seorang penyair, penyanyi, dan musisi yang karyanya—puisi yang dinyanyikan tentang peristiwa pada masa itu—menjadi suara Revolusi Konstitusional. {cite:wikipedia-aref-qazvini-fa}
 
-## Formation and the constitutional years
+## Komposisi dan masa konstitusi
 
-He was born at Qazvin, his birth year variously given (1880–1882; the museum's record discloses the datings). Trained in calligraphy and traditional music, he sang at the Qajar court but refused a royal stipend, and from 1905 his revolutionary songs spread through Iran and beyond. He travelled with the National Defence Committee in the First World War, mourned Colonel Pessian in famous tasnifs such as "Gerye kon", supported the republican project of 1924, and then, barred from concerts under Reza Shah, withdrew to Hamadan. {cite:wikipedia-aref-qazvini-en}{cite:iranica-aref-qazvini}
+Ia lahir di Qazvin, dan sumber-sumbernya bervariasi berdasarkan tahun kelahirannya (1880–1882; catatan museum memberikan tanggal). Ia belajar kaligrafi dan musik tradisional serta bernyanyi di istana Qajar tetapi menolak alokasi kerajaan. Sejak 1905, lagu-lagu revolusionernya mulai menyebar di Iran dan luar negeri. Ia mendampingi Komite Pertahanan Nasional selama Perang Dunia I, memberi eulogi kepada Kolonel Pessian dengan karya-karya terkenal seperti "Cry Again," mendukung proyek republik pada tahun 1924, dan ketika ia dilarang mengadakan pesta selama masa Reza Shah, ia pensiun ke Hamadan. {cite:wikipedia-aref-qazvini-fa}{cite:iranica-aref-qazvini}
 
-## Last years and death
+## Tahun-tahun Akhir dan Kematiannya
 
-In Hamadan he lived in poverty on a shrinking stipend, visited by figures such as Tagore and Ahmad Kasravi. Ill with heart disease, bronchitis and a cancer that took his voice, he died there on 21 January 1934 — the English article's text leaves open the night of 20/21 January — and was buried at the Avicenna Mausoleum. {cite:wikipedia-aref-qazvini-en}{cite:iranica-aref-qazvini}
+Ia tinggal di Hamadan dalam keadaan miskin dengan uang yang semakin menipis, dan dikunjungi oleh tokoh-tokoh seperti Tagore dan Ahmad Kesravi. Setelah kelelahan akibat penyakit jantung, bronkitis, dan kanker yang menyebabkan kehilangan suaranya, ia meninggal di sana pada 21 Januari 1934 — dan artikel berbahasa Inggris pada malam 20/21 Januari masih masuk akal — dan dimakamkan di mausoleum Ibn Sina. {cite:wikipedia-aref-qazvini-fa}{cite:iranica-aref-qazvini}
 
-## Affiliation
+## Memiliki
 
-His affiliation is recorded as unknown. The English article gives him Zoroastrian ancestors two generations back — family background — and a youth spent, at his father's insistence, in sermon attendance and mourning recitation, which he abandoned as a young man; Iranica records a takfir issued against him by others and his drinking. None of this attests a personal faith or unbelief, and the Persian article and Wikidata are silent. {cite:wikipedia-aref-qazvini-en}{cite:iranica-aref-qazvini}{cite:wikidata-aref-qazvini}
+Catatan afiliasinya tidak diketahui. Artikel berbahasa Inggris menyebutkan bahwa leluhurnya dua generasi sebelumnya adalah penganut Zoroaster — asal keluarga yang tidak dihitung — dan masa mudanya dihabiskan di bawah wasiat ayahnya, menghadiri khotbah, menyanyikan doa keagamaan, mengenakan sorban, lalu meninggalkannya sama sekali; Iranica menyebutkan bahwa takfir dikeluarkan terhadapnya oleh orang lain dan bahwa dia minum alkohol. Tidak ada yang dibuktikan oleh keyakinan pribadi atau ketiadaannya, dan artikel Persia serta Wikipedia diam. {cite:wikipedia-aref-qazvini-en}{cite:iranica-aref-qazvini}{cite:wikidata-aref-qazvini}
 
 ## Sources
 
-This entry is built from the cited source records in the museum's source registry (data/source/). Facts are stated only as the cited sources give them; where a source is silent, the entry is silent.
+Artikel ini didasarkan pada catatan sumber yang dikutip dalam catatan sumber museum (data/sumber/). Fakta hanya disebutkan sebagai sumber yang dikutip; jika sumber tidak disebutkan, artikel tetap diam.

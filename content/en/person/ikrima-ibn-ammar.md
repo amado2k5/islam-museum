@@ -2,29 +2,24 @@
 id: person/ikrima-ibn-ammar
 lang: en
 source_lang: ar
-translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker F)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "mizan-itidal-bijawi-v3 pp. 90–93 (entry 5713)"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ikrima-ibn-ammar.md}
 ---
 
-## Summary
-Ikrima ibn Ammar, Abu Ammar al-Ijli of al-Yamama, has an entry in [[person/al-dhahabi|al-Dhahabi]]'s [[work/mizan-al-itidal|Mizan al-I'tidal]] marked with the sigla of Muslim and the four Sunan: he narrated from al-Hirmas ibn Ziyad and also from [[person/tawus-ibn-kaysan|Tawus]], [[person/salim-ibn-abd-allah-ibn-umar|Salim]], [[person/ata-ibn-abi-rabah|Ata]] and [[person/yahya-ibn-abi-kathir|Yahya ibn Abi Kathir]], and [[person/yahya-ibn-said-al-qattan|Yahya al-Qattan]], [[person/abd-al-rahman-ibn-mahdi|Ibn Mahdi]], Abu al-Walid and many others narrated from him. {cite:mizan-itidal-bijawi-v3 p. 90} Asim ibn Ali said that his prayers were answered. {cite:mizan-itidal-bijawi-v3 p. 91}
+## Ringkasan
+Ikrimah bin Ammar, Abu Ammar Al-Ajli Al-Yamami, yang menerjemahkan [[person/al-dhahabi|Emas]] dalam [[work/mizan-al-itidal|neraca]] Simbol ini disimbolkan oleh simbol Muslim dan keempat: Ia nyaritakan dari al-Harmas ibn Ziyad, dan ia juga menceritakan dari [[person/tawus-ibn-kaysan|merak]] و [[person/salim-ibn-abd-allah-ibn-umar|sehat]] و [[person/ata-ibn-abi-rabah|Tender]] و [[person/yahya-ibn-abi-kathir|Yahya ibn Abi Kathir]], dan cerita itu diceritakan olehnya [[person/yahya-ibn-said-al-qattan|Yahya Al-Qattan]] و [[person/abd-al-rahman-ibn-mahdi|Ibn Mahdi]] Dan Abu al-Walid serta Khalq. {cite:mizan-itidal-bijawi-v3 p. 90} Asim ibn Ali berkata: Panggilan itu dijawab. {cite:mizan-itidal-bijawi-v3 p. 91}
 
-## The critics' verdicts
+## Pernyataan Kritikus di dalamnya
 :::perspectives
-- **Sunni: trustworthy and firm (Ibn Ma'in, Ali ibn al-Madini)**: Ya'qub ibn Shayba reports from several who heard [[person/yahya-ibn-main|Yahya ibn Ma'in]] say: trustworthy and firm; Abu Hatim reports Ibn Ma'in as saying: he was unlettered but had a sound memory; [[person/ali-ibn-al-madini|Ali ibn al-Madini]] said: among our colleagues Ikrima ibn Ammar was trustworthy and firm; [[person/al-hakim-al-nisaburi|al-Hakim]] said: Muslim cited him often in corroboration. {cite:mizan-itidal-bijawi-v3 p. 90} {cite:mizan-itidal-bijawi-v3 p. 91}
-- **Sunni: truthful but errs, weak from Yahya ibn Abi Kathir (Abu Hatim, al-Qattan, Ahmad, al-Bukhari)**: [[person/abu-hatim-muhammad-al-razi|Abu Hatim]] said: truthful, sometimes mistaken; Yahya al-Qattan: his hadiths from Yahya ibn Abi Kathir are weak; [[person/ahmad-ibn-hanbal|Ahmad]]: weak in hadith, though his hadith from Iyas ibn Salama was sound, and his hadiths from Yahya are weak, not sound; [[person/al-bukhari|al-Bukhari]]: he had no written book, so his hadith from Yahya became confused. {cite:mizan-itidal-bijawi-v3 p. 90} {cite:mizan-itidal-bijawi-v3 p. 91}
+- **Sunni: Dapat dipercaya dan dapat diandalkan (Ibn Ma'in, Ali ibn al-Madini)**: Ya'qub ibn Shaybah diceritakan dari lebih dari satu orang yang mendengar [[person/yahya-ibn-main|Yahya Ben Main]] Dia berkata: Dapat dipercaya dan dapat diandalkan. Abu Hatim menceritakan dari Ibn Ma'in: Dia adalah seorang penghafal yang tidak berpendidikan; dan dia berkata [[person/ali-ibn-al-madini|Ali bin al-Madini]]: Ikrimah ibn Ammar dapat dipercaya dan dapat diandalkan di antara para sahabat kami; dan ia berkata [[person/al-hakim-al-nisaburi|Penguasa]]: Paling sering dikutip. {cite:mizan-itidal-bijawi-v3 p. 90} {cite:mizan-itidal-bijawi-v3 p. 91}
+- **Sunni: jujur dan dapat dipercaya, dan hadits dari Yahya ibn Abi Kathir lemah (Abu Hatim, Al-Qattan, Ahmad, Al-Bukhari)**: Dia berkata [[person/abu-hatim-muhammad-al-razi|Abu Hatim]]: Benar, mungkin ia mengerti; dan Yahya al-Qattan berkata: Hadis-haditnya dari Yahya ibn Abi Kathir lemah; dan ia berkata [[person/ahmad-ibn-hanbal|Ahmed]]: Hadis lemah, dan hadis dari Iyas ibn Salamah adalah otentik, dan hadis dari Yahya lemah dan tidak otentik; katanya [[person/al-bukhari|Al-Bukhari]]: Ia tidak memiliki buku, sehingga diskusinya tentang Yahya menjadi membingungkan. {cite:mizan-itidal-bijawi-v3 p. 90} {cite:mizan-itidal-bijawi-v3 p. 91}
 :::
 
-Al-Dhahabi relates that Abd al-Rahman ibn Mahdi was with [[person/sufyan-al-thawri|Sufyan]] at Ikrima ibn Ammar's, and when Ibn Mahdi wanted to take the book to copy, Sufyan told him not to hurry and made Ikrima confirm each hadith as something he had heard; Ibn Mahdi added that Sufyan's handwriting was poor. {cite:mizan-itidal-bijawi-v3 p. 91}
+Al-Dhahabi menceritakan dari Abd al-Rahman ibn Mahdi bahwa ia bersama [[person/sufyan-al-thawri|Sufyan]] Di Ikrimah ibn Ammar, Ibn Mahdi ingin membawa buku itu untuk ditulis, jadi Sufyan berkata: Jangan terburu-buru, dan ia membuatnya menghentikan setiap hadis untuk mendengarkan. Ibn Mahdi berkata: Tulisan tangan Sufyan buruk. {cite:mizan-itidal-bijawi-v3 p. 91}
 
-## Against the Qadariyya
-Al-Dhahabi quotes [[person/sulayman-ibn-harb|Sulayman ibn Harb]]: Ikrima ibn Ammar came to us from al-Yamama, and I saw him on a rooftop arguing with the people of [[concept/qadar|qadar]] about qadar — to which al-Dhahabi adds: and Basra is the nest of the Qadari doctrine. {cite:mizan-itidal-bijawi-v3 p. 91} Mu'adh ibn Mu'adh heard him tell people: I adjure any man who holds the Qadari view to get up and leave, for I will not narrate to him. {cite:mizan-itidal-bijawi-v3 p. 91}
+## Penentangannya terhadap fatalisme
+Al-Dhahabi menceritakan tentang [[person/sulayman-ibn-harb|Suleiman ibn Harb]] Kata-katanya: Ikrimah ibn Ammar dari Al-Yamama datang kepada kami, dan aku melihatnya di atas atap, berdebat dengan orang-orang takdir tentang [[concept/qadar|Takdir]], dan Al-Dhahabi berkomentar: Basra adalah sarang takdir. {cite:mizan-itidal-bijawi-v3 p. 91} Mu'adh ibn Mu'adh melaporkan bahwa ia mendengar Izuku berkata kepada rakyat: Aku malu dengan seorang pria yang melihat titah itu kecuali ia berdiri dan meninggalkanku, karena aku tidak berbicara dengannya. {cite:mizan-itidal-bijawi-v3 p. 91}
 
-## His reports from al-Hirmas
-Al-Dhahabi gives a series of his reports from al-Hirmas ibn Ziyad: that as a small boy riding behind his father he saw the Prophet addressing people from his she-camel al-Adba' at Mina on the Day of Sacrifice, touching the Corner with a crooked staff, and that he came to the Prophet as a boy to pledge allegiance and the Prophet did not take his pledge. {cite:mizan-itidal-bijawi-v3 p. 91} {cite:mizan-itidal-bijawi-v3 p. 92} He then lists hadiths found objectionable in his narration, and ends by noting that Muslim included in his Sahih an objectionable core report of his from Simak al-Hanafi from Ibn Abbas about the three things Abu Sufyan asked for. {cite:mizan-itidal-bijawi-v3 p. 92} {cite:mizan-itidal-bijawi-v3 p. 93}
+## Hadis-hadis tentang Hermas
+Al-Dhahabi menceritakan sejumlah riwayatnya dari Al-Harmas ibn Ziyad dalam penglihatannya tentang Nabi saat masih muda, mengikuti di belakang ayahnya. Nabi akan menyampaikan khotbah kepada orang-orang dengan unta betinanya 'Adha' di Mina pada hari Idul Fitri, dan ia mengambil sudut dalam Mahajan, dan bahwa ia telah membawa seorang pemuda untuk bersumpah setia kepada Nabi tetapi ia tidak bersumpah setia. {cite:mizan-itidal-bijawi-v3 p. 91} {cite:mizan-itidal-bijawi-v3 p. 92} Ia kemudian menyebutkan hadits yang dikritik terhadapnya, dan menyimpulkan bahwa Muslim mengutip prinsip yang ditolak dalam Sahihnya dari Samak al-Hanafi dari Ibn Abbas terkait tiga permintaan yang diminta Abu Sufyan. {cite:mizan-itidal-bijawi-v3 p. 92} {cite:mizan-itidal-bijawi-v3 p. 93}

@@ -2,21 +2,22 @@
 id: person/ali-al-hudhaify
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-al-hudhaify.md}
 ---
 
-# Ali Al-Hudhaify
+# Ali Al-Hudhaifi
 
 ## Summary
 
-Ali al-Hudhaify (born 22 May 1947) is a Saudi reciter, chief imam and khatib of the Prophet's Mosque in Medina since 1979 and a professor at the Islamic University of Madinah, noted for a slow, deep-voiced recitation. In 2026 he was chosen to deliver the sermon at Arafat during the Hajj. {cite:wikipedia-ali-al-hudhaify-en}{cite:wikipedia-ali-al-hudhaify-ar}
+Ali Al-Hudhaifi (lahir 22 Mei 1947) adalah seorang pembaca bahasa Saudi, imam, dan pengkhotbah Masjid Nabi sejak tahun 1979, serta profesor di Universitas Islam Madinah. Ia dikenal karena pengucapannya yang lambat dan suara yang dalam. Pada tahun 2026, ia terpilih untuk menyampaikan khutbah Arafat selama Haji. {cite:wikipedia-ali-al-hudhaify-ar}{cite:wikipedia-ali-al-hudhaify-en}
 
-## Life and career
+## Kehidupan dan kariernya
 
-He was born at the village of Al-Qarn Al-Mustaqim in Al-Arda Al-Shamaliya, in the south of the Mecca region, on 1 Rajab 1366 AH (22 May 1947), into a scholarly family; his father was an imam in the Saudi army. He memorised the Qur'an in his village, studied law at Imam Muhammad ibn Saud Islamic University (graduating 1972) and took his master's and doctorate at Al-Azhar in Cairo, the doctorate comparing the schools' rulings on endowments; he also received ijazat in the recitations from Ahmad Abd al-Aziz al-Zayyat and others. {cite:wikipedia-ali-al-hudhaify-ar}{cite:wikipedia-ali-al-hudhaify-en}
+Ia lahir di desa Al-Qarn Al-Mustaqeem di Al-Ardah utara, selatan wilayah Makkah pada 1 Rajab 1366 H (22 Mei 1947) dalam keluarga cendekiawan; ayahnya adalah seorang imam di tentara Saudi. Ia menghafal Al-Qur'an di desanya, belajar hukum di Universitas Islam Imam Muhammad bin Saud (lulus 1972), dan meraih gelar master serta doktor dari Al-Azhar di Kairo. Gelar doktornya dibandingkan dalam keputusan wakaf antar aliran pemikiran; ia juga memperoleh lisensi bacaan Al-Qur'an dari Ahmad Abdul Aziz Al-Zayyat dan lainnya. {cite:wikipedia-ali-al-hudhaify-ar}{cite:wikipedia-ali-al-hudhaify-en}
 
-He has taught at the Islamic University of Madinah since 1977 and has been an imam of the Prophet's Mosque since 1979 — briefly also of Quba Mosque in 1981 and of Masjid al-Haram in Ramadan 1987 — rising to chief imam; his tenure was interrupted briefly in 2017 and again in 2024. {cite:wikipedia-ali-al-hudhaify-ar}{cite:wikipedia-ali-al-hudhaify-en}
+Ia belajar di Universitas Islam di Madinah sejak tahun 1977, dan telah menjadi imam Masjid Nabi sejak 1979 — serta sempat menjabat sebagai imam di Masjid Quba pada tahun 1981 serta di Masjid Agung pada Ramadan 1987 — hingga akhirnya menjadi imam utama; imamatnya terhenti selama dua periode singkat pada tahun 2017 dan 2024. {cite:wikipedia-ali-al-hudhaify-ar}{cite:wikipedia-ali-al-hudhaify-en}
 
-## The 2026 Arafat sermon
+## Khotbah Arafah 2026
 
-For the Hajj of 1447 AH (2026) he was named to deliver the sermon at Arafat, the rite's central address, capping nearly five decades at the Prophet's Mosque. {cite:wikipedia-ali-al-hudhaify-en}{cite:wikipedia-ali-al-hudhaify-ar}
+Ia dipilih pada Haji 1447 H (2026) untuk menyampaikan khutbah Arafat, khotbah Pilar Tertinggi, yang menandai hampir lima dekade di Masjid Nabi. {cite:wikipedia-ali-al-hudhaify-ar}{cite:wikipedia-ali-al-hudhaify-en}

@@ -2,10 +2,11 @@
 id: person/amir-ibn-al-adbat-al-ashjai
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amir-ibn-al-adbat-al-ashjai.md}
 ---
 ## Overview
-A man of the Ashja' of whom only his death is known. He passed by the expedition of [[person/abdullah-ibn-abi-hadrad|Ibn Abi Hadrad]] at Batn Idam, sitting on his mount with some goods and a skin of milk. He greeted them with the greeting of Islam, but the people held off from him, and [[person/muhallim-ibn-jaththama|Muhallim ibn Jaththama]] charged at him and killed him. {cite:ibn-hisham-saqqa 4/275} Ibn Abi Hadrad says that the verse of [[passage/quran-4-94|al-Nisa' 94]] was revealed about them. {cite:ibn-hisham-saqqa 4/275} At Hunayn [[person/uyayna-ibn-hisn|Uyayna ibn Hisn]] sought his blood-money as chief of Ghatafan, and the Prophet decided the blood-money was one hundred camels: fifty on the journey and fifty on the return. See [[event/raid-of-ibn-abi-hadrad-on-batn-idam|the raid]]. {cite:ibn-hisham-saqqa 4/276}
+Seorang pria dari keluarga Ashja hanya dikenal karena kematiannya. Melewati Misi [[person/abdullah-ibn-abi-hadrad|Ibn Abi Hadr]] Di perut Adam, duduk di atas kudanya dengan beberapa barang dan kulit susu. Dia menyapa mereka dengan salam Islam, tetapi orang-orang menghentikannya, dan [[person/muhallim-ibn-jaththama|Al-Muhallim bin Juthmah]] Dia bergegas ke lokasi dan membunuhnya. {cite:ibn-hisham-saqqa 4/275} Ibn Abi Hadr mengatakan bahwa sebuah ayat [[passage/quran-4-94|Al-Nassaa 94]] Mereka terungkap. {cite:ibn-hisham-saqqa 4/275} Dalam nostalgia [[person/uyayna-ibn-hisn|Uyayna bin Hisn]] Ia meminta uangnya sebagai kepala Gattavan, dan Nabi memutuskan bahwa uangnya adalah seratus unta: lima puluh untuk perjalanan dan lima puluh untuk kembali. Lihat [[event/raid-of-ibn-abi-hadrad-on-batn-idam|Serangan]]. {cite:ibn-hisham-saqqa 4/276}
 
-## Notes for researchers
-- His Islam is inferred from his greeting and from the context of the verse. Ibn Ishaq does not state it outright, except in what he relates from al-Aqra' that his people might bear witness that he "was killed an unbeliever who never prayed", in a threatening context. {cite:ibn-hisham-saqqa 4/277}
+## Catatan untuk Peneliti
+- Islamnya disimpulkan dari salam-salamnya dan dari konteks ayat tersebut. Ibn Ishaq tidak secara eksplisit menyatakan hal ini kecuali dalam apa yang ia ceritakan dari 'Aqra' agar umatnya bersaksi bahwa ia "membunuh orang kafir yang tidak pernah berdoa," dalam konteks ancaman. {cite:ibn-hisham-saqqa 4/277}

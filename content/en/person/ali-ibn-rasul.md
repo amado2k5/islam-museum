@@ -2,18 +2,19 @@
 id: person/ali-ibn-rasul
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-rasul.md}
 ---
 ## Overview
-Ali ibn Rasul, the Turkman founder of the [[polity/rasulid-dynasty|Rasulid state]] in Yemen, according to Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
+Ali bin Rasul, pendiri Turkmen [[polity/rasulid-dynasty|Negara Apostolik]] di Yaman, menurut Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
 
-## His career
-He was chamberlain of the court of al-Mas'ud Yusuf ibn al-Kamil, and he was appointed by him as his deputy over Yemen when he went on pilgrimage ill. {cite:tarikh-ibn-khaldun-ibar}
+## Karier Profesionalnya
+Ia adalah pelayan di istana Al-Mas'ud Yusuf ibn Al-Kumayl, dan mengangkatnya sebagai wakilnya atas Yaman ketika ia pergi berziarah dalam keadaan sakit. {cite:tarikh-ibn-khaldun-ibar}
 
-He deposed Musa al-Ashraf ibn al-Mas'ud and seized the rule of Yemen. He adopted the call of al-Kamil in Egypt, and sent his two brothers as hostages for his obedience. {cite:tarikh-ibn-khaldun-ibar}
+Ia menggulingkan Musa al-Ashraf ibn al-Mas'ud dan merebut kekuasaan Yaman. Ia mengikuti ajakan al-Kumail di Mesir dan mengirim saudara-saudaranya sebagai sandera untuk mematuhinya. {cite:tarikh-ibn-khaldun-ibar}
 
-## His death
-He died in 629 AH (about 1232 CE; the conversion is derived), and his son al-Mansur Umar succeeded him. {cite:tarikh-ibn-khaldun-ibar}
+## Kematiannya
+Ia meninggal pada tahun 629 H (sekitar 1232 M; konversi agama), dan digantikan oleh putranya Al-Mansur Umar. {cite:tarikh-ibn-khaldun-ibar}
 
-## Notes for researchers
-- The information is from Ibn Khaldun alone; it needs an additional source.
+## Catatan untuk Peneliti
+- Informasi ini diambil hanya dari Ibn Khaldun; informasi ini membutuhkan sumber tambahan.

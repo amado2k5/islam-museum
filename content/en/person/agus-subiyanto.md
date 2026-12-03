@@ -2,20 +2,21 @@
 id: person/agus-subiyanto
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/agus-subiyanto.md}
 ---
 
 ## Summary
 
-Agus Subiyanto (born 1967) is an Indonesian general who has commanded the Indonesian National Armed Forces since November 2023, appointed by President Joko Widodo after serving only weeks as Chief of Staff of the Army {cite:wikipedia-agus-subiyanto-en} {cite:wikipedia-agus-subiyanto-id}.
+Agus Subianto (born 1967) is an Indonesian general who has led the Indonesian National Armed Forces since November 2023. He was appointed by President Joko Widodo just weeks after assuming the position of Chief of Staff of the Army {cite:wikipedia-agus-subiyanto-en} {cite:wikipedia-agus-subiyanto-id}.
 
-## Life
+## His Life
 
-Subiyanto was born in Cimahi, West Java, on 5 August 1967, the second of six children of an army enlisted man, Dedi Unadi, and he grew up in hardship after his mother left and his father died in a traffic accident in 1984 {cite:wikipedia-agus-subiyanto-en} {cite:wikidata-agus-subiyanto}. He entered the Indonesian Military Academy in 1988 and graduated in 1991, then trained with the Kopassus special forces and served in East Timor in 1995 {cite:wikipedia-agus-subiyanto-en} {cite:wikipedia-agus-subiyanto-id}.
+Subianto was born in Chimahi, West Java, on August 5, 1967, the second of six children of an army soldier, Didi Onadi, and grew up in difficult circumstances after his mother left and his father died in a car accident in 1984 {cite:wikipedia-agus-subiyanto-en} {cite:wikidata-agus-subiyanto}. He joined the Indonesian Military Academy in 1988 and graduated in 1991, then trained in the special forces (Kopasos) and served in East Timor in 1995 {cite:wikipedia-agus-subiyanto-en} {cite:wikipedia-agus-subiyanto-id}.
 
-## Work
+## His Works
 
-After battalion and intelligence posts in Kopassus and a series of regional commands, Subiyanto commanded the Presidential Security Forces in 2020-2021, Kodam III/Siliwangi in 2021-2022 and then served as Vice Chief of Staff and, from 25 October 2023, Chief of Staff of the Army, before Widodo named him Commander of the National Armed Forces on 22 November 2023 {cite:wikipedia-agus-subiyanto-en} {cite:wikipedia-agus-subiyanto-id}. He leads under the acronym PRIMA - Professional, Responsive, Integrative, Modern and Adaptive - and has pledged armed-forces neutrality in elections and closer cooperation with the police {cite:wikipedia-agus-subiyanto-en}. He is married to Evi Sophia Indira, has three children, and is a bass player and songwriter {cite:wikipedia-agus-subiyanto-en}. No text read for this record names a faith for Subiyanto himself, so his faith is recorded as unknown {cite:wikipedia-agus-subiyanto-en} {cite:wikipedia-agus-subiyanto-id} {cite:wikidata-agus-subiyanto}.
+After leadership and intelligence positions in Copassus and a series of regional commands, Subianto led the Presidential Security Forces in 2020-2021 and the Third Military Region in 2021-2022, then Deputy Chief of Staff and Chief of Staff of the Army from October 25, 2023, before Widodo appointed him Commander-in-Chief of the Armed Forces on November 22, 2023 {cite:wikipedia-agus-subiyanto-en} {cite:wikipedia-agus-subiyanto-id}. He leads under the motto of 'Prima'—professionalism, responsiveness, integration, modernity, and adaptability—and pledged the neutrality of the armed forces in elections and close cooperation with the police {cite:wikipedia-agus-subiyanto-en}. He is married to Evi Sophia Indira and has three children. He plays the bass and writes songs {cite:wikipedia-agus-subiyanto-en}. No text read from this record is named as Subianto himself, so his religion record is unknown {cite:wikipedia-agus-subiyanto-en} {cite:wikipedia-agus-subiyanto-id} {cite:wikidata-agus-subiyanto}.
 
 ## Sources
 

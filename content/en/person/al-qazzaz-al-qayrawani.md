@@ -2,10 +2,11 @@
 id: person/al-qazzaz-al-qayrawani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-qazzaz-al-qayrawani.md}
 ---
 ## Overview
-Abu 'Abdallah Muhammad b. Ja'far al-Tamimi the grammarian, known as al-Qazzaz of al-Qayrawan; he was attached to the service of al-'Aziz b. al-Mu'izz, lord of Egypt, from 390 onwards — grammar and lugha dominated him, with versatility in compositions. {cite:wafayat-ayan}
+Abu Abdullah Muhammad ibn Ja'far al-Tamimi, yang dikenal sebagai al-Qazzaz al-Qayrawani, dikaitkan dengan pelayanan al-Aziz ibn al-Mu'izz, penguasa Mesir, sejak tahun 390—di mana tata bahasa dan bahasa mendominasi, dengan berbagai penggunaan dalam tulisannya. {cite:wafayat-ayan}
 
-## His works
-Al-'Aziz the 'Ubaydi lord of Egypt ordered him to compose a book on every particle that had come with a meaning in the alphabet's letters — he gathered the scattered of the precious books until the work reached a thousand folios; his also is the Kitab al-ma'arid and naturally-gifted verse; Ibn Rashiq says of him in the Umdhuj that he shamed the earlier men and cut the tongues of the later. {cite:wafayat-ayan}
+## Karya-karyanya
+Guru bangsawannya, Sayyid al-Ubaydi, di Mesir, memerintahkannya menulis sebuah buku tentang setiap bagian yang memiliki makna dalam huruf-huruf alfabet—mengumpulkan buku-buku berharga yang tersebar hingga karya mencapai seribu halaman; bukunya juga merupakan kitab al-Ma'ridi dan puisi yang dianugerahi oleh alam; Ibn Rashiq menyebutkan tentang dirinya dalam Al-Amduj bahwa dia malu pada orang-orang awal dan memotong lidah orang-orang kemudian. {cite:wafayat-ayan}

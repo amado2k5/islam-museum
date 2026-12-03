@@ -2,10 +2,11 @@
 id: person/ali-ibn-al-hasan-al-dirabjirdi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-al-hasan-al-dirabjirdi.md}
 ---
-## Summary
-'Ali b. al-Hasan b. Musa b. Maysara al-Hilali al-Nisaburi al-Dirabjirdi, among Nishapur's greatest scholars and sons of scholars; he had a noted mosque at Dirabjird where prayer was sought for blessing. He heard Abu 'Asim al-Nabil, Sulayman b. Harb, Ya'la b. 'Ubayd, Abu Nu'aym and many; al-Bukhari, Muslim, Ibn Khuzayma and others transmitted from him. {cite:shadharat-dhahab}
+## Ringkasan
+Ali ibn al-Hasan ibn Musa ibn Maysarah al-Hilali al-Nasaburi al-Darbjirdi, salah satu ulama terbesar Nishapur dan putra-putra para ulama; ia memiliki masjid terkenal di Darabjird tempat ia memohon berkah untuk shalat. Abu Asim al-Nabil, Sulayman ibn Harb, Ya'la ibn Ubayd, Abu Na'am, dan banyak lainnya mendengar kabarnya; al-Bukhari, al-Muslimin, Ibn Khuzaymah, dan lainnya menceritakan darinya. {cite:shadharat-dhahab}
 
-## His death
-He died in 267, and reports differ: it was said he was found dead a week after his death in his mosque; and it was said he had rebuked the tax-officer, who when night fell had him shut in his house with a fire lit in the straw — he died of the smoke and was found with worms having eaten his eyes. {cite:shadharat-dhahab}
+## Kematiannya
+Ia meninggal pada tahun 267, dan berbagai laporan menyebutkan: ia ditemukan tewas seminggu setelah kematiannya di masjidnya; konon ia menegur petugas pajak, yang ketika malam tiba, mengurungnya di rumahnya dengan api yang dinyalakan di jerami — meninggal karena asap dan ditemukan cacing setelah memakan matanya. {cite:shadharat-dhahab}

@@ -2,24 +2,18 @@
 id: person/azkajuvar-abd-allah-khwarazmshah
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/ismoilov-xorazmshohlar-tangalari-2025 scan pp. 36–41, 54"
-  translator_of: content/ar/person/azkajuvar-abd-allah-khwarazmshah.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/azkajuvar-abd-allah-khwarazmshah.md}
 ---
-## Summary
-Azkajuvar-Abd Allah, whom the author also calls Azkajuvar II, was an Afrighid Khwarazmshah named in al-Biruni's list of the kings of Khwarazm as the one who accepted Islam. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 36} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 38} His Sogdian name on the coins is read "Azkajuvar" by Livshits and "Azkasvar" by Henning. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 37}
+## Ringkasan
+Azkaguar-Abdullah, juga disebut Azkaguar II, Khwarazmshah dari orang Afrika, disebutkan oleh Al-Biruni dalam daftar raja Khwarazm sebagai yang paling Islami. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 36} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 38} Namanya terbaca pada koin Sogdian sebagai 'Azkaguar' menurut Lefchitz dan 'Azkasur' seperti yang ditulis oleh Henning. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 37}
 
-## His coins
-His silver drachms repeat the type of his predecessor Savshafan: a beardless crowned king on the obverse with his name in Sogdian, and a horseman on the reverse surrounded by an Old Khwarezmian legend, with a tamgha above. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 37} The author divides them into two groups: (A) with Khwarezmian and Sogdian scripts, and (B) adding officials' names in Arabic, the first coins struck in Khwarazm with Arabic script. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 37} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 38} The Arabic names include "al-Fadl" (al-Fadl ibn Yahya the Barmakid for Tolstov, al-Fadl ibn Sulayman for others), "Ja'far", "Dhu al-Ri'asatayn", the epithet of al-Fadl ibn Sahl, "Khalid", and "Talha", that is Talha ibn Tahir, governor of Khurasan in 205–213 AH; the author takes this last as the final coin struck in Azkajuvar's name. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 38} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 39} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 40} The Swedish History Museum holds two specimens of the "Dhu al-Ri'asatayn" type, found in Östergötland (1967) and Gotland (1906). {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 39}
+## uangnya
+Dirham perak mengulangi gaya pendahulunya Sauschvin: seorang raja yang dicukur dengan mahkota di wajah bernama Sogdian, seorang ksatria di punggung dikelilingi oleh tulisan dalam bahasa Khwarezmian kuno, dan perangko di bagian atas. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 37} Penulis membaginya menjadi dua kelompok: (a) dalam aksara Khwarizmi dan Sogdian, dan (b) menambahkan nama karyawan dalam bahasa Arab, yang merupakan koin pertama yang dicetak dalam Khwarezm dalam aksara Arab. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 37} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 38} Di antara nama-nama Arab adalah: 'Al-Fadl' (Al-Fadl ibn Yahya al-Barmaki menurut Tolstoy, atau al-Fadl ibn Sulayman menurut yang lain), 'Ja'far', 'Dhu al-Raisatayn', gelar al-Fadl ibn Sahl, serta 'Khalid' dan 'Talha,' yang berarti Talha ibn Tahir, gubernur Khorasan (205–213 H). Penulis menganggap ini sebagai kritik terakhir terhadap nama Azkajwar. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 38} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 39} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 40} Museum Sejarah Swedia menyimpan dua salinan model 'Dua Presiden', yang ditemukan di Östergötland (1967) dan Gotland (1906). {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 39}
 
-## Circulation
-The author cites al-Narshakhi's *History of Bukhara* for Khwarazmian silver being current in Bukhara in 185/801, and reads it as a sign of Khwarazm's growing economic and political reach. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 37} The Oghuz north and east of the Aral Sea used his drachms in trade and struck imitations of them. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 41}
+## Publikasi Drameh
+Penulis mengutip dari 'Tarikh Bukhara' karya Al-Narshakhi bahwa dirham perak Khwarizmian beredar di Bukhara pada tahun 185 H / 801 M, dan melihatnya sebagai bukti perluasan kekuatan ekonomi dan politik Khwarizm. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 37} Oghuz di bagian utara dan timur Laut Aral menggunakan dirham dalam transaksi dan dicetak sesuai gaya mereka. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 41}
 
-## A question of dating
-A specimen of his group A was found in a hoard discovered near Damascus in 1950 whose latest coin is dated 131 AH (748–749), which led V. Kuleshov to attribute these drachms to Azkajuvar ibn Sabri, d. 712. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 38} The author dates group A to after 762. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 54}
+## Masalah Penanggalan
+Sebuah bagian dari koleksinya (A) ditemukan dalam harta karun yang ditemukan di dekat Damaskus pada tahun 1950. Koin terakhirnya bertanggal 131 AH (748–749 M). Peneliti Kolishov percaya bahwa dirham ini milik Azkaguar ibn Sabri, yang meninggal pada tahun 712 M. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 38} Penulis mencatat koleksi (A) setelah tahun 762 M. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 54}

@@ -2,8 +2,9 @@
 id: person/ibn-al-barraj-abd-al-aziz
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-barraj-abd-al-aziz.md}
 ---
 
-## Overview
-Abu al-Qasim Abd al-Aziz ibn Nuhayrir ibn Abd al-Aziz ibn al-Barraj. He was judge of Tripoli in Syria in the time of its emirs, and was given the title Izz al-Mu'minin (Glory of the Believers). He died in 481 AH (1088 CE). {cite:mawsuat-a3lam-ulama-adaba}
+## Ringkasan
+Abu al-Qasim Abdul Aziz ibn Nahrir ibn Abd al-Aziz ibn al-Barraj. Ia adalah hakim Tripoli al-Sham pada masa para emirnya dan diberi gelar 'Izz al-Mu'minin'. Ia meninggal pada tahun 481 H (1088 M). {cite:mawsuat-a3lam-ulama-adaba}

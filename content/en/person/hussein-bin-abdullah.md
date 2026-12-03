@@ -2,33 +2,33 @@
 id: person/hussein-bin-abdullah
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hussein-bin-abdullah.md}
 ---
-# Hussein bin Abdullah
-## Summary
+# Al-Hussein bin Abdullah II
+## Ringkasan
+Al-Hussein bin Abdullah II (lahir 28 Juni 1994) adalah Putra Mahkota Kerajaan Hasyemit Yordania, dan putra sulung Raja Abdullah II dan Ratu Rania. Ia secara resmi menerima gelar Putra Mahkota melalui dekret kerajaan pada 2 Juli 2009, dan sebelumnya, ia menjadi pewaris takhta melalui dekret konstitusional sejak 2004. Ia lulus dari Universitas Georgetown pada tahun 2016 dan dari Akademi Militer Kerajaan Sandhurst pada tahun 2017. Ia bertugas sebagai perwira di Angkatan Bersenjata Yordania dengan pangkat Mayor dan telah beberapa kali bertindak sebagai wali atas nama ayahnya. {cite:wikipedia-hussein-bin-abdullah-en} {cite:wikidata-hussein-bin-abdullah}
 
-Hussein bin Abdullah (born 28 June 1994) is Crown Prince of the Hashemite Kingdom of Jordan, the eldest son of King Abdullah II and Queen Rania. He received the formal title by royal decree on 2 July 2009, having been heir apparent under the constitution since 2004. He graduated from Georgetown University in 2016 and from the Royal Military Academy Sandhurst in 2017, serves as a major in the Jordanian Armed Forces, and has several times served as regent in his father's absence. {cite:wikipedia-hussein-bin-abdullah-en} {cite:wikidata-hussein-bin-abdullah}
+Pada tahun 2015, di usia dua puluh tahun, ia menjadi orang termuda yang memimpin sesi Dewan Keamanan PBB, lalu menyampaikan pidato kepada Yordania di hadapan Majelis Umum Perserikatan Bangsa-Bangsa pada September 2017 setelah lulus dari Sandhurst. {cite:wikipedia-hussein-bin-abdullah-en}
 
-In 2015, at the age of twenty, he became the youngest person to chair a session of the United Nations Security Council, and in September 2017, after graduating from Sandhurst, he delivered Jordan's speech to the UN General Assembly. {cite:wikipedia-hussein-bin-abdullah-en}
+## Kehidupan Awal dan Pendidikan
+Pangeran Hussein lahir di King Hussein Medical Center di Amman pada 28 Juni 1994, dan dinamai sesuai kakeknya, Raja Hussein. Ia adalah putra sulung Raja Abdullah II dan Ratu Rania. Ia memiliki tiga saudara perempuan dan seorang saudara laki-laki: Putri Iman, Putri Salma, dan Pangeran Hashim. Ia memulai pendidikannya di Yordania, menyelesaikan pendidikan menengah di King Academy pada tahun 2012, kemudian meraih gelar sarjana sejarah internasional dari Universitas Georgetown pada tahun 2016, dan lulus dari Sandhurst pada tahun 2017. {cite:wikipedia-hussein-bin-abdullah-en} {cite:wikidata-hussein-bin-abdullah}
 
-## Early life and education
-Hussein was born on 28 June 1994 at the King Hussein Medical Center in Amman, and is the namesake of his grandfather, King Hussein. He is the eldest child of King Abdullah II and Queen Rania, and has three siblings: Princess Iman, Princess Salma and Prince Hashem. He began his education in Jordan, finished high school at King's Academy in 2012, obtained a bachelor's degree in International History at Georgetown University in 2016, and graduated from Sandhurst in 2017. {cite:wikipedia-hussein-bin-abdullah-en} {cite:wikidata-hussein-bin-abdullah}
+Sumber menyebutkan bahwa Hashemites adalah salah satu keluarga penguasa tertua di dunia Islam, dan bahwa nenek dari pihak ayahnya, Putri Mona British, memeluk Islam, dan ibunya berasal dari Palestina. {cite:wikipedia-hussein-bin-abdullah-en}
 
-The sources note that the Hashemites are among the oldest-ruling dynasties in the Muslim world, that his paternal grandmother Princess Muna is an English convert to Islam, and that his mother is of Palestinian descent. {cite:wikipedia-hussein-bin-abdullah-en}
+## Putra Mahkota
+Abdullah II tidak diharapkan menggantikan ayahnya, karena Raja Hussein telah mengangkat adik laki-lakinya Pangeran Hassan sebagai pewaris tahta pada tahun 1965, kemudian Abdullah menggantikannya tak lama sebelum kematiannya pada 7 Februari 1999. Ketika Abdullah naik tahta, ia menunjuk saudara tirinya Pangeran Hamzah sebagai Putra Mahkota, kemudian Hamzah dicopot dari gelar tersebut pada 28 November 2004. Hussein menjadi pewaris yang tampak berdasarkan kedudukan putra sulung dalam konstitusi, hingga dekrit kerajaan yang menunjuknya sebagai Putra Mahkota pada 2 Juli 2009. {cite:wikipedia-hussein-bin-abdullah-en}
 
-## Heir apparent
-Abdullah was not expected to succeed his father: King Hussein had appointed his own younger brother, Prince Hassan, as heir in 1965, and replaced him with Abdullah shortly before his death on 7 February 1999. On his accession Abdullah named his younger half-brother, Prince Hamzah, crown prince, then removed the title from Hamzah on 28 November 2004. Under the constitution's rule of agnatic primogeniture Hussein thereby became heir apparent, and the formal title was conferred on him by royal decree on 2 July 2009. {cite:wikipedia-hussein-bin-abdullah-en}
+## Tugas Resmi dan Yayasan Putra Mahkota
+Peran Putra Mahkota dalam konstitusi Yordania sebagian besar bersifat seremonial. Hussein menjalankan tugas resmi pertamanya pada Juni 2010, mewakili ayahnya dalam perayaan ulang tahun Revolusi Arab dan Hari Angkatan Bersenjata. Ia mendampingi ayahnya dalam tugas resmi dan militer serta beberapa kali bertindak sebagai walinya. {cite:wikipedia-hussein-bin-abdullah-en}
 
-## Official duties and the Crown Prince Foundation
-Under the Jordanian constitution the Crown Prince's role is mostly ceremonial. Hussein performed his first official engagement in June 2010, representing his father at the anniversary celebrations of the Arab Revolt and Armed Forces Day, and has since accompanied his father on official and military missions and served several times as regent. {cite:wikipedia-hussein-bin-abdullah-en}
+Al-Hussein memimpin Crown Prince Foundation, yang mengawasi universitas teknis serta inisiatif ilmiah dan kemanusiaan, termasuk inisiatif 'Haqiq' untuk mendorong relawan pemuda, program pelatihan dengan NASA yang para peserta pelatihan membangun satelit mini JY1, satelit Yordania pertama yang diluncurkan dari California pada 2018, inisiatif teknologi antariksa 'Masar', dan inisiatif 'Hearing Without Borders' untuk mendanai implan koklea bagi penyandang gangguan pendengaran. {cite:wikipedia-hussein-bin-abdullah-en}
 
-He is in charge of the Crown Prince Foundation, which is responsible for a technical university and a number of scientific and humanitarian initiatives, among them the Haqiq initiative for youth volunteerism; a NASA internship programme whose interns built the cubesat JY1, Jordan's first satellite, launched from California in 2018; the MASAR initiative for space technology; and the Hearing Without Borders initiative, which funds cochlear implants for Jordanians with impaired hearing. {cite:wikipedia-hussein-bin-abdullah-en}
-
-On 23 April 2015 he chaired the Security Council session on preventing young people from joining extremist groups, at which the Council unanimously adopted Resolution 2250, presented at Jordan's initiative; Secretary-General Ban Ki-moon said he was "not yet 21 years old, but he is already a leader in the 21st century". In May 2017 he made the welcoming speech at the World Economic Forum session held on the Jordanian shore of the Dead Sea. {cite:wikipedia-hussein-bin-abdullah-en}
+Pada 23 April 2015, ia memimpin sesi Dewan Keamanan PBB tentang cara mencegah pemuda bergabung dengan kelompok ekstremis, di mana dewan secara bulat mengadopsi Resolusi 2250, yang diajukan atas inisiatif Yordania, yang digambarkan oleh Sekretaris Jenderal Ban Ki-moon sebagai "belum berusia dua puluh satu, tetapi pemimpin abad kedua puluh satu." Pada Mei 2017, ia menyampaikan pidato sambutan di sesi Forum Ekonomi Dunia di tepi Laut Mati di Yordania. {cite:wikipedia-hussein-bin-abdullah-en}
 
 ## Personal life
-His engagement to Rajwa Al Saif was announced on 17 August 2022; they married on 1 June 2023 at Zahran Palace in Amman, and their first child, Princess Iman, was born on 3 August 2024, the first grandchild of King Abdullah II and Queen Rania. The sources report that his Instagram account has millions of followers and that he posts hobbies including reading, football, cooking, motorcycling, guitar and chess. {cite:wikipedia-hussein-bin-abdullah-en} {cite:wikidata-hussein-bin-abdullah}
+Pertunangannya dengan Rajwa Al Saif diumumkan pada 17 Agustus 2022, dan mereka menikah pada 1 Juni 2023 di Istana Zahran, Amman. Putri pertama mereka, Putri Iman, lahir pada 3 Agustus 2024, dan dia adalah cucu pertama Raja Abdullah II dan Ratu Rania. Sumber menyebutkan bahwa akun Instagram-nya diikuti jutaan orang, dan dia membagikan hobinya seperti membaca, sepak bola, memasak, mengendarai motor, bermain gitar, dan catur. {cite:wikipedia-hussein-bin-abdullah-en} {cite:wikidata-hussein-bin-abdullah}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

@@ -2,23 +2,23 @@
 id: person/ali-ibn-bakkar
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b16, source: "حلية الأولياء (دار الكتب العلمية 1988) 9/317-322" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-bakkar.md}
 ---
-## Summary
-Abu al-Hasan Ali ibn Bakkar was one of the ascetics of the frontier. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 452 in the ninth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], calling him a steadfast frontier guard and a fighter who returned to the charge. He records that Ali lived at [[place/massisa|al-Massisa]] as a frontier guard and kept company with [[person/ibn-adham-ibrahim|Ibrahim ibn Adham]], [[person/abu-ishaq-al-fazari|Abu Ishaq al-Fazari]] and Makhlad ibn al-Husayn. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/317}
+## Ringkasan
+Abu al-Hasan Ali ibn Bakkar adalah salah satu pertapa di perbatasan. Ia menulis biografi [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesembilan dari "[[work/hilyat-al-awliya|Ornamen para santo]]" (Terjemahan 452), dan menggambarkannya sebagai pejuang yang teguh dan mulia. Disebutkan bahwa ia hidup [[place/massisa|Al-Masaysa]] ditempatkan dan rekan [[person/ibn-adham-ibrahim|Ibrahim bin Adham]] و [[person/abu-ishaq-al-fazari|Aba Ishaq al-Fazari]] Dan Mukhlad ibn al-Husayn. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/317}
 
-## Reports
-Abd Allah ibn Khubayq relates that Ali asked him where he lived, in a year a little after 200 AH, and on hearing "Antioch" advised him to keep to his house and go out only for what he needed. This date is the only indication of time in the notice, and the units of the year cannot be read in the scanned text. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/318}
+## Dari beritanya
+Abdullah ibn Khubayq menceritakan bahwa Ali bertanya kepadanya, sekitar tahun dua ratus, di mana dia tinggal, dan ketika dia berbicara di Antiokhia, dia menyarankan agar Ali tetap di rumah dan tidak keluar kecuali untuk kebutuhannya. Tanggal ini adalah satu-satunya petunjuk kronologis dalam terjemahan, dan kata 'Ahad' dari Sunnah tidak terbaca dalam teks yang dipindai. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/318}
 
-A narrator tells that the servant girl would spread his bed, and he would touch it and say that it was soft and cool, then swear not to lie on it that night; he would pray the dawn prayer with the ablution of the night prayer. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/318}
+Salah satu narator menceritakan bahwa gadis budak itu akan membentangkan tempat tidurnya, menyentuhnya, dan mengatakan bahwa dia baik dan kedinginan, lalu dia bersumpah tidak akan tidur di atasnya malam itu, sehingga dia akan berdoa Fajr dengan wudhu Isha. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/318}
 
-Abu Bakr al-Maqabiri came in while he was cleaning barley for his horse and asked whether he had no one to do that for him. Ali told him that on one campaign the Muslims were routed and his horse failed him, and that since that day he had bound himself to let no one else see to its feed. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/318}
+Abu Bakr al-Maqabri masuk saat ia sedang menyucikan jelai untuk kudanya dan bertanya apakah ia memiliki cukup untuk kudanya. Ia menceritakan bahwa ia sedang melakukan serangan ketika Muslim dikalahkan dan kudanya dipendekkan, dan sejak hari itu, ia bersumpah tidak akan membiarkan orang lain memberi makan kudanya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/318}
 
-When the greetings of Hudhayfa al-Mar'ashi were brought to him, he returned them and praised Hudhayfa as a man who had eaten only what is lawful for thirty years. He then said that he would rather not meet him, because he feared he would put on a show for him, adorn himself for someone other than God, and so fall in God's sight. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/318-319}
+Ketika Hudhayfah al-Marashi menerima salam itu, ia membalas salam itu dan memujinya karena telah makan makanan yang sah selama tiga puluh tahun, lalu berkata ia tidak suka bertemu dengannya karena takut seseorang mungkin berpura-pura memohon kepada orang lain selain Allah, sehingga jatuh dari pandangan Allah. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/318-319}
 
-Asked what it means to think well of God at death, he said: that God will not put you and the wicked in one abode. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/318}
+Ia ditanya tentang arti memiliki pandangan baik terhadap Tuhan saat meninggal, dan ia berkata: Bukankah Allah mengumpulkan kamu dan orang jahat dalam satu rumah? {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/318}
 
-## Transmission
-Abu Nu'aym then gives a number of hadiths that Ali ibn Bakkar transmitted, most of them from Abu Ishaq al-Fazari from his teachers; they are related from him by Muhammad ibn Baraka al-Halabi and others. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/319-322}
+## Narasinya
+Abu Nu'aym kemudian menceritakan sejumlah hadis yang dikaitkan dengan hadis Ali ibn Bakkar, sebagian besar berasal dari Abu Ishaq al-Fazari dari guru-gurunya, dan diceritakan darinya oleh Muhammad ibn Barakah al-Halabi dan lainnya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/319-322}

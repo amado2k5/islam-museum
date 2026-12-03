@@ -2,19 +2,20 @@
 id: person/askia-dawud
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/askia-dawud.md}
 ---
-## Summary
-Askia Dawud (died 1582) was the ruler of the Songhai Empire from 1549 to 1582, a son of Askia Muhammad I. His reign — the longest of any Askia — saw the empire rise to a peak of peace and prosperity after a generation of succession disputes. The years 1549-1582 sometimes given as his life dates are his reign; his birth is not attested in the sources. {cite:wikipedia-askia-daoud-en}
+## Ringkasan
+Askya Daud (meninggal 1582) adalah penguasa Kekaisaran Songhai dari tahun 1549 hingga 1582, putra Askya Muhammad I. Masa pemerintahannya—yang terpanjang di antara masa pemerintahan Askya—adalah puncak perdamaian dan kemakmuran kekaisaran setelah satu generasi perselisihan suksesi. Tahun 1549-1582, yang kadang-kadang disebut sebagai catatan kehidupannya, adalah tahun-tahun pemerintahannya; kelahirannya tidak tercatat dalam sumber. {cite:wikipedia-askia-daoud-en}
 
-## Background and accession
-Dawud was one of the many sons of Askia Muhammad Ture. He and his brothers received a good Islamic education under their father, whose project — as the Arabic article puts it — was a Muslim society built on trade, education and literacy. After his father's deposition in 1528 the empire passed through a series of short reigns and succession disputes until his brother Askia Ishaq I was peacefully elected in 1539. Dawud served as Kurmina-fari, ruler of the western half of the empire. When Ishaq I lay dying in 1549, allies summoned Dawud from Tindirma, and he succeeded without opposition. {cite:wikipedia-askia-daoud-en} {cite:wikipedia-askia-daoud-ar}
+## Latar belakangnya dan pengambilan kekuasaan
+Daoud adalah salah satu putra Askia Muhammad, yang dikembangkan oleh banyak orang. Ia dan saudara-saudaranya menerima pendidikan Islam yang baik selama masa pemerintahan ayah mereka, yang proyeknya—seperti yang dikatakan artikel Arab—adalah komunitas Muslim yang didasarkan pada pengembangan perdagangan, pendidikan, dan memberantas buta huruf. Setelah ayahnya digulingkan pada tahun 1528, kekaisaran mengalami serangkaian masa pemerintahan singkat dan perselisihan suksesi hingga saudaranya Askia Isaac I terpilih secara damai pada tahun 1539. Daoud menjabat sebagai Cormena-Vary, penguasa bagian barat kekaisaran. Ketika Isaac I hampir meninggal pada tahun 1549, sekutunya memanggilnya dari Tendirma, dan ia menggantikannya tanpa perlawanan. {cite:wikipedia-askia-daoud-en} {cite:wikipedia-askia-daoud-ar}
 
-## Reign
-He reorganised the army and led at least twenty campaigns, most of them successful: against the Mossi in 1549 and 1561-1562, Borgu in 1558-1559 and 1563, and the Mali Empire in 1550 and 1558, the latter concluded by a marriage to the Mansa's daughter. At home he placed his sons in office, set up provincial branches of the treasury, used strategic marriages to bind vassal chiefs, religious leaders and merchants to the throne, and maintained vast slave-worked plantations. In 1556-1557 Moroccan troops seized the Taghaza salt mines and withdrew; when Sultan Ahmad al-Mansur demanded the mines' revenues after his accession in 1578, Dawud answered with a huge gift of gold, which bought peace but signalled weakness. {cite:wikipedia-askia-daoud-en}
+## Kebijaksanaan
+Ia mereorganisasi tentara dan memimpin setidaknya dua puluh kampanye, sebagian besar berhasil: melawan Mussa pada 1549 dan 1561-1562, Borgo pada 1558-1559 dan 1563, serta Kekaisaran Mali pada 1550 dan 1558, berakhir dengan pernikahan putri Mansa. Di dalam negeri, putra-putranya memegang jabatan, mendirikan cabang kas regional, menggunakan mertua strategis untuk menghubungkan pemimpin vasal, pemimpin agama, dan pedagang ke tahta, serta memiliki perkebunan luas tempat budak bekerja. Pada 1556-1557, pasukan Maroko merebut tambang garam Taghaza tetapi mundur; ketika Sultan Ahmed al-Mansur menuntut pendapatan dari tambang setelah mengambil alih kekuasaan pada 1578, Dawood membalas dengan hadiah emas besar yang membeli perdamaian namun menunjukkan kelemahan. {cite:wikipedia-askia-daoud-en}
 
-## Religion and learning
-Dawud was renowned for his devotion to Islam: he was well-versed in Islamic law and had memorised the Qur'an, and he respected and gave generously to the scholars of Timbuktu. He refurbished the three mosques of the University of Timbuktu and established public libraries to promote literacy and Islamic education. No source read for this record names a school of law or theology for him personally. {cite:wikipedia-askia-daoud-en}
+## Agama dan pengetahuannya
+Dawood terkenal karena kesalehannya: ia menguasai yurisprudensi Islam, menghafal Al-Qur'an, menghormati para ulama Timbuktu, dan murah hati kepada mereka. Ia memulihkan masjid-masjid di tiga Universitas Timbuktu dan mendirikan perpustakaan umum untuk mempromosikan membaca dan pendidikan Islam. Tidak ada sumber yang membaca catatan ini yang menyebutkan aliran pemikiran yurisprudensi atau doktrinalnya sendiri. {cite:wikipedia-askia-daoud-en}
 
-## Death and succession
-He died a natural death at Tondibi, on one of his estates, in 1582, and his body was brought downriver to Gao for burial. The succession disputes among his sons that followed severely weakened the empire in the decade before the Moroccan conquest of 1591. {cite:wikipedia-askia-daoud-en}
+## Kematian dan suksesinya setelah dia
+Ia meninggal secara alami di Tondibe, salah satu kerugiannya, pada tahun 1582, dan jenazahnya diangkut melalui sungai ke Jaw, tempat ia dimakamkan. Perselisihan suksesi di antara putra-putranya sangat melemahkan kekaisaran pada dekade menjelang invasi Maroko pada tahun 1591. {cite:wikipedia-askia-daoud-en}

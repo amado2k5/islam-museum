@@ -2,16 +2,17 @@
 id: person/isa-ibn-maskin
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/isa-ibn-maskin.md}
 ---
 ## Overview
-Isa ibn Miskin al-Ifriqi, Abu Muhammad, is described by al-Dhahabi as the shaykh of the Maliki school in the Maghrib and a companion of Sahnun {cite:siyar-alam-nubala-ideas-house ص2994}.
+Al-Dhahabi menggambarkannya sebagai sheikh dari sekolah Maliki di Maroko dan teman Sahnun {cite:siyar-alam-nubala-ideas-house ص2994}.
 
 ## Teachers and students
-Al-Dhahabi names Tamim ibn Muhammad, Hamdun ibn Mujahid, Luqman the jurist and Abd Allah ibn Masrur ibn al-Hajjam among those who took knowledge from him {cite:siyar-alam-nubala-ideas-house ص2994}.
+Al-Dhahabi menyebut Tamim ibn Muhammad, Hamdun ibn Mujahid, Luqman al-Faqih, dan Abdullah ibn Masrour ibn al-Hajj di antara mereka yang menerima ilmu darinya {cite:siyar-alam-nubala-ideas-house ص2994}.
 
-## Character and work
-Al-Dhahabi says he was trustworthy, scrupulous and devout, and that his prayers were answered; he took up the office of judge unwillingly, drew water himself with a jar and avoided ceremony, and he left writings {cite:siyar-alam-nubala-ideas-house ص2994}.
+## Kepribadian dan Karya
+Al-Dhahabi mengatakan bahwa ia dapat dipercaya, teliti, dan religius, dan doanya dijawab; ia dengan enggan mengambil posisi hakim, mengambil air dari kendi sendiri, menghindari ritual, dan meninggalkan tulisan {cite:siyar-alam-nubala-ideas-house ص2994}.
 
-## His death
-He died in 295 AH {cite:siyar-alam-nubala-ideas-house ص2994}.
+## Kematiannya
+Ia meninggal pada tahun 295 AH {cite:siyar-alam-nubala-ideas-house ص2994}.

@@ -35,6 +35,16 @@ levels:
     es: Para los Estudiosos
     tr: Öğrenenler İçin
     id: Untuk Pembelajar
+# max_words is set for Arabic and English. A faithful translation into a language that writes the same text in more
+# words may exceed it without adding anything, so such a language multiplies the limit by its factor. Measured on
+# 3 December 2026 over every page that has the section in both Arabic and Urdu: the Urdu section has a median of
+# 1.57 times the Arabic words at sprouts (281 pages), 1.46 at explorers (281) and 1.46 at scholars (305), 90th
+# percentile 1.73 to 1.91; no Arabic section exceeds its limit. Indonesian, measured the same way (276 to 300
+# pages): median 1.27 to 1.30, 90th percentile 1.39 to 1.50. Languages not listed use 1 (French, Spanish and Turkish
+# translations had no section over the cap on that date).
+word_factor:
+  ur: 1.6
+  id: 1.3
 status:
   review: draft
 provenance:
