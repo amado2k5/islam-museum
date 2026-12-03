@@ -2,10 +2,11 @@
 id: work/jannat-al-rida
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/jannat-al-rida.md}
 ---
 ## Overview
-A book by Abu Yahya Ibn Asim, the chief judge, on submission to the decree after the loss of al-Andalus, titled "Jannat al-Rida fil-Taslim lima Qaddara Allah wa Qada" (The Garden of Contentment in Submitting to What God Has Decreed and Judged). {cite:nafh-tib-maqqari p.512}
+Sebuah buku karya Abu Yahya ibn Asim, hakim tertinggi, tentang penyerahan diri setelah kehilangan Andalusia, berjudul "Aku Mendapatkan Kepuasan dalam Tunduk pada Apa yang Tuhan Tetapkan dan Hakimi." {cite:nafh-tib-maqqari p.512}
 
-## The idea of the book
-Al-Maqqari reports that the author depicted in it how the Christians seized no united lands until they had enabled the causes of disagreement, and laboured to bring about division among the Muslims. He says they brought about discord by deceit and trickery among the kings of the peninsula, and stirred up its defenders against each other in civil strife. {cite:nafh-tib-maqqari p.512}
+## Ide dari buku ini
+Al-Maqri menceritakan bahwa penulis menggambarkan bagaimana orang Kristen tidak merebut tanah yang bersatu sampai mereka mampu menciptakan perselisihan dan perpecahan di antara umat Muslim. Ia mengatakan mereka menimbulkan perselisihan melalui penipuan dan tipu daya di antara raja-raja semenanjung dan menghasut pembela saling bertentangan dalam konflik sipil. {cite:nafh-tib-maqqari p.512}

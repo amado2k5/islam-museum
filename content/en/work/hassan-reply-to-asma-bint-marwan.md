@@ -2,10 +2,11 @@
 id: work/hassan-reply-to-asma-bint-marwan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/hassan-reply-to-asma-bint-marwan.md}
 ---
 ## Overview
-Four verses that Ibn Ishaq says [[person/hassan-ibn-thabit|Hassan ibn Thabit]] used to answer [[work/asma-bint-marwan-verses-against-the-ansar|the verses of Asma bint Marwan]]. {cite:ibn-hisham-saqqa 4/286} They turn her satire back on her: the Banu Wa'il, the Banu Waqif and Khatma are placed below the Banu al-Khazraj. They then describe what happened to her: whenever she called for folly, woe to her, her husband and the approaching deaths came, and a noble youth of a generous lineage and of a generous manner struck her, and she was stained with clotted blood after the calm of the night, without sin. {cite:ibn-hisham-saqqa 4/286} The editors explain "tadrij" as staining with blood, and "al-huduw" as an hour of the night. {cite:ibn-hisham-saqqa 4/286}
+Empat ayat yang diucapkan oleh Ibn Isaac [[person/hassan-ibn-thabit|Hassan bin Thabit]] Dulu menjawab [[work/asma-bint-marwan-verses-against-the-ansar|Bait-bait Asma bint Marwan]]. {cite:ibn-hisham-saqqa 4/286} Mereka mengejeknya: Banu Wail, Banu Al-Waqf, dan Al-Khatma ditempatkan di bawah Banu Khazraj. Kemudian mereka menceritakan apa yang terjadi padanya: setiap kali dia mencari kebodohan, dia akan berbalik darinya, suaminya, dan kematian yang akan datang, dan seorang pemuda bangsawan dari garis keturunan bangsawan dan bangsawan akan menyerangnya, dan dia akan ternoda darah yang membeku setelah keheningan malam, tanpa dosa. {cite:ibn-hisham-saqqa 4/286} Para editor menggambarkan "Tadreej" sebagai bernoda darah, dan "batas" adalah "satu jam dalam malam." {cite:ibn-hisham-saqqa 4/286}
 
-## Notes on the transmission
-- The verses describe the killing in the past tense. In Ibn Ishaq's account they are both a reply to her poetry and a record of her death, although the account places the reply before the killing. This is noted in [[event/killing-of-asma-bint-marwan|the entry on the account]]. {cite:ibn-hisham-saqqa 4/286}
+## Catatan tentang Pengajuan
+- Bait-bait tersebut menggambarkan pembunuhan dalam bentuk lampau. Dalam narasi Ibn Ishaq, ini adalah penolakan terhadap puisinya dan catatan kematiannya, meskipun narasi menempatkan bantahan sebelum pembunuhan. Hal ini disebutkan dalam [[event/killing-of-asma-bint-marwan|Entri Akun]]. {cite:ibn-hisham-saqqa 4/286}

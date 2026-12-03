@@ -2,21 +2,22 @@
 id: work/fatwa-islamweb-dreaming-of-blasphemy
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-islamweb-dreaming-of-blasphemy.md}
 ---
 
-## Summary
+## Ringkasan
 
-A question from a man who dreamt that he cursed God, in which the IslamWeb fatwa centre answered that he is not accountable for what he sees in sleep. {cite:islamweb fatwa 127753}
+Sebuah pertanyaan dari seorang pria yang melihat dalam mimpi bahwa dia mengutuk Tuhan, di mana Fatwa Center di IslamWeb menjawab bahwa dia tidak bertanggung jawab atas apa yang dia lihat dalam mimpinya. {cite:islamweb fatwa 127753}
 
 ## The question
 
-The questioner said he is observant and prays in the mosque, even the dawn prayer, and that after returning from the dawn prayer one day he dreamt that he cursed God. {cite:islamweb fatwa 127753} He said he had never done so, and that a few days earlier he had overheard someone curse God in a phone call. {cite:islamweb fatwa 127753}
+Penanya menyebutkan bahwa ia sudah menjalani hukuman dan salat di masjid hingga fajar, dan setelah kembali dari shalat Fajr, ia bermimpi menghina Tuhan. {cite:islamweb fatwa 127753} Dia menyebutkan bahwa dia tidak pernah melakukan itu, dan beberapa hari lalu dia mendengar seseorang mengutuk Tuhan dalam panggilan telepon. {cite:islamweb fatwa 127753}
 
 ## The answer
 
-The centre answered that he is not held to account for anything he sees himself saying or doing in a dream, because the sleeper is free of legal responsibility until he wakes. {cite:islamweb fatwa 127753} It cited the hadith that "the pen is lifted from three", naming those who recorded it and those who judged it sound. {cite:islamweb fatwa 127753} It described what he saw as the kind of dream that comes from Satan's alarms to grieve the believer, citing a hadith of Abu Hurayra on the kinds of dream. {cite:islamweb fatwa 127753}
+Pusat menjawab bahwa seseorang tidak bertanggung jawab atas apa yang ia lihat dalam mimpi sebagai kata atau tindakan, karena si tidur diangkat dari kewajiban sampai ia terbangun. {cite:islamweb fatwa 127753} Ia mengutip hadits 'Raf' al-Qalam 'an Thala' sebagai bukti, dan menyebutkan siapa yang mengotentifikasinya serta yang mengotentiknya. {cite:islamweb fatwa 127753} Ia menggambarkan apa yang ia lihat sebagai mimpi yang merupakan intimidasi setan untuk menyedihkan orang beriman, mengutip hadis Abu Huraira dalam bagian visi. {cite:islamweb fatwa 127753}
 
 ## About this record
 
-The IslamWeb fatwa centre published this fatwa as no. 127753, dated 22 Shawwal 1430 (11 October 2009). {cite:islamweb fatwa 127753} The museum records this answer as a historical text attributed to its author; it issues no ruling of its own.
+Pusat Fatwa ini menerbitkan fatwa ini di situs web Islam dengan nomor 127753 tanggal 22 Shawwal 1430 (11 Oktober 2009). {cite:islamweb fatwa 127753} Museum mencatat tanggapan ini sebagai teks sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.

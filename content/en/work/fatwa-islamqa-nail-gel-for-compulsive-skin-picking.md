@@ -2,21 +2,22 @@
 id: work/fatwa-islamqa-nail-gel-for-compulsive-skin-picking
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-islamqa-nail-gel-for-compulsive-skin-picking.md}
 ---
 
-## Summary
+## Ringkasan
 
-A question on keeping a layer of gel on the nails during ablution to stop compulsive skin-picking, in which IslamQA permitted wiping over it while the need lasts. {cite:islamqa answer 643018}
+Pertanyaan tentang menjaga lapisan gel pada kuku selama wudus untuk mencegah pencabutan kulit secara paksa, dijawab oleh situs Islam dalam sesi tanya jawab tentang kelayakan mencabutnya karena kebutuhan. {cite:islamqa answer 643018}
 
 ## The question
 
-The questioner said she has for years compulsively picked the skin around her nails, to the point of bleeding, infections and wounds. {cite:islamqa answer 643018} A protective layer of gel, she said, greatly curbs the habit, she returns to it when the gel is removed, and she does not wear it for adornment. {cite:islamqa answer 643018} She asked whether this is a recognised therapeutic need that permits keeping the gel on during ablution and prayer. {cite:islamqa answer 643018}
+Wanita tersebut menyebutkan bahwa ia telah menderita selama bertahun-tahun akibat perilaku kompulsif di mana ia mencabut kulit di sekitar kukunya, yang menyebabkan pendarahan, peradangan, dan luka. {cite:islamqa answer 643018} Dia menyebutkan bahwa lapisan gel pelindung sangat mengurangi perilaku ini, kembali ke lapisan itu saat dilepas, dan tidak digunakan untuk dekorasi. {cite:islamqa answer 643018} Dia bertanya: Apakah ini kebutuhan terapeutik yang memungkinkan gel tetap digunakan selama wudhu dan doa? {cite:islamqa answer 643018}
 
 ## The answer
 
-IslamQA answered that the rule is to remove whatever keeps water from reaching the nails. {cite:islamqa answer 643018} It held that if the gel is needed to prevent this harm and no suitable alternative is available, it may be kept and wiped over, on the analogy of the ruling for a splint, for as long as the need lasts. {cite:islamqa answer 643018} It advised her to seek treatment for the compulsion. {cite:islamqa answer 643018}
+Situs tersebut menjawab bahwa versi asli menghilangkan apa yang mencegah air mencapai paku. {cite:islamqa answer 643018} Ia memutuskan bahwa jika gel diperlukan untuk mencegah kerusakan ini dan tidak ada alternatif yang sesuai, gel tersebut dapat disimpan dan dilap di atasnya, berdasarkan aturan gips, selama kebutuhan masih ada. {cite:islamqa answer 643018} Dia menyarankan agar Penelope mencari pengobatan atas perilaku kompulsif ini. {cite:islamqa answer 643018}
 
 ## About this record
 
-IslamQA published this answer as no. 643018, dated 18 Jumada al-Ula 1448 (29 October 2026). {cite:islamqa answer 643018} The museum records this answer as a historical text attributed to its author; it issues no ruling of its own.
+Situs web Islam Q&A menerbitkan jawaban ini dengan nomor 643018 tanggal 18 Jumada al-Awwal 1448 (29 Oktober 2026). {cite:islamqa answer 643018} Museum mencatat tanggapan ini sebagai teks sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.
