@@ -2,7 +2,15 @@
 id: object/mushaf-timuri
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ["Devin subagent (prose-gaps object-12), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-12)", model: "Devin", run: devin-object-12, source: "met-open-access; word-illuminated-jackson; iranica" }
 ---
 ## Overview
-A huge Qur'an from the Timurid period (fifteenth century), attributed to Ja'far Bayasanghuri and Umar al-Aqta'; one of the greatest works of Persian calligraphy. {cite:wikidata}
+The "Qur'an of 'Umar Aqta'" is the monumental Qur'an codex produced by the calligrapher 'Umar Aqta' for the Timurid founder Timur in Samarqand before 1405 CE — its individual lines measured more than a cubit, making it among the largest Qur'ans ever produced {cite:word-illuminated-jackson}. The Metropolitan Museum holds one folio (18.17.1, gift of Samuel T. Peters, 1918; 49.5 x 110.8 cm) {cite:met-open-access}.
+
+## Description
+Qadi Ahmad's Gulistan-i Hunar records that Aqta' first wrote a minuscule Qur'an fitting a signet ring, which failed to impress Timur; he then penned a Qur'an whose every line exceeded a cubit, delivered by wheelbarrow to the ruler's palace — Timur accepted it and showered him with praise. A stone lectern matching its dimensions stands outside Bibi Khanum mosque, probably commissioned by Ulugh Beg (d. 1449) {cite:word-illuminated-jackson}. Its heavy folios survive scattered across world collections {cite:word-illuminated-jackson}.
+
+## Context
+The Smithsonian/National Museum of Asian Art volume 'The Word Illuminated' (2023) uses the codex to show how artists and patrons shaped Qur'an formats; Encyclopaedia Iranica describes sheets of ladled paper ~2.2 x 1.55 m in a volume of ~1,600 leaves displayed on Ulugh Beg's stone lectern {cite:iranica-paper-i}.
