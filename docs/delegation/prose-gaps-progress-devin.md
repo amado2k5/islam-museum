@@ -600,3 +600,4 @@ devin-place-7 (train 12, PR 8864)
 - - 2026-12-03 packet devin-place-27: 20 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
 - - 2026-12-04 packet devin-place-28: 20 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
 - - 2026-12-04 packet devin-place-29: 20 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
+- - 2026-12-03 packet devin-place-31: 20 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
