@@ -2,14 +2,14 @@
 id: place/armant
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/armant.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/armant.md}
 ---
 ## Vue d'ensemble
-Armant : ville située sur la rive orientale du Nil, à une journée de marche d’Isna, selon al-Idrisi. Elle est plantée de palmiers et d’arbres fruitiers variés. Ses bâtiments, de belle facture copte, sont rares dans la région. {cite:nuzhat-al-mushtaq-2002 p.129}
+Armant : Une ville sur la rive est du Nil, à seulement un jour d'Esna, selon Al-Idrisi. La ville possède des palmiers et divers types d'arbres fruitiers. Ses bâtiments sont fabriqués à partir d'artisanat copte de qualité, et il est noté que des œuvres similaires sont rarement trouvées dans le pays. {cite:nuzhat-al-mushtaq-2002 p.129}
 
-## Dans le Mu'jam al-buldan de Yaqut
+## Dans Mu'jam al-buldan de Yaqut
 
-Yaqut décrit Armant comme une koura (district) de Haute-Égypte, et non comme une ville. Deux étapes séparent Armant de Qus, au sud, et deux étapes séparent Armant de la ville d'Assouan. {cite:mujam-al-buldan-sader-1995 1 p.158}
+Yaqut décrivait Armant comme un district de la Haute-Égypte, et non comme une ville. Il y a deux phases entre Armant et Qas au sud, et deux phases pour la ville d'Assouan. {cite:mujam-al-buldan-sader-1995 1 p.158}
 
-Voici la description que Yaqut donne du district, et elle ajoute une précision géographique à la description ci-dessus, qui fait suite au récit d'al-Idrisi concernant la ville située sur la rive orientale du Nil. {cite:mujam-al-buldan-sader-1995 1 p.158}
+C'est la description que Yaqut a donnée de la région, ajoutant un point important à la description mentionnée ci-dessus, qui suit le récit d'Al-Idrisi sur la ville située sur la rive est du Nil. {cite:mujam-al-buldan-sader-1995 1 p.158}

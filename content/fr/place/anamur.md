@@ -2,14 +2,14 @@
 id: place/anamur
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/anamur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/anamur.md}
 ---
 ## Vue d'ensemble
-Anamur est une petite ville portuaire située sur la côte sud de l'Anatolie, chef-lieu d'un kaza du vilayet d'Icel. En 1945, la ville comptait 2 734 habitants et le kaza 23 725. {cite:encyclopaedia-of-islam-2 vol. 1 p. 504}
+Anamur est une petite ville et un port sur la côte sud de l'Anatolie, et constitue le centre du district dans la province d'Igil. Sa population en 1945 était de 2 734 habitants, et celle du district de 23 725 habitants. {cite:encyclopaedia-of-islam-2 vol. 1 p. 504}
 
-## Cadre et ruines
-La ville est située dans une plaine formée par l'embouchure d'une petite rivière, à environ 5 km d'Anamur Burnu, le promontoire qui marque la pointe la plus méridionale de l'Anatolie. Les cartes portulans médiévales la nomment Stallimuri ou Stalemura. Sur la côte, au pied et sur les pentes du promontoire, se trouvent les vastes ruines de la ville d'Anemurium, datant de l'Antiquité tardive et du début du christianisme. {cite:encyclopaedia-of-islam-2 vol. 1 p. 504}
+## Localisation et ruines
+La ville est située sur la plaine de Kun, qui est l'embouchure d'une petite rivière, à environ cinq kilomètres de Ras Anamur, le point le plus méridional d'Anatolie. Les cartes médiévales de Portola l'appellent « Stalimur » ou « Stalimura ». Sur la plage, à la base de la tête et de ses pentes, reposent les ruines d'Animurium, une ville chrétienne primitive de l'Antiquité tardive. {cite:encyclopaedia-of-islam-2 vol. 1 p. 504}
 
-## La forteresse
-À l'extrémité orientale de la plaine, près du rivage, se dresse Ma'muriyye Kalesi, une forteresse médiévale bien conservée que les Ottomans ont utilisée et restaurée ; une inscription datée de 874/1469-70 relate ces travaux. {cite:encyclopaedia-of-islam-2 vol. 1 p. 504}
+## Kastil
+À l'extrémité est de la plaine, près de la côte, se trouve le château de Ma'mouriya, une forteresse d'âge moyen bien entretenue utilisée et réparée par les Ottomans ; cela est mentionné dans des documents datés de 874 H (1469–1470 AD). {cite:encyclopaedia-of-islam-2 vol. 1 p. 504}

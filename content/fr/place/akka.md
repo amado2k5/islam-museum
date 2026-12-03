@@ -2,13 +2,13 @@
 id: place/akka
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/akka.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/akka.md}
 ---
 ## Vue d'ensemble
-Akka (Acre) : ville côtière du Levant, en Jordanie. Ibn al-Athir la décrit comme la mère de la frontière côtière et la forteresse imprenable de l’islam à l’époque des croisades. {cite:kamil-ibn-al-athir p. 149}
+Acre (Acre) : Une ville sur la côte du Levant, dans la région jordanienne. Ibn al-Athir la décrivit comme la mère des frontières côtières et la forteresse invincible de l'islam pendant les Croisades. {cite:kamil-ibn-al-athir p. 149}
 
-## La conquête et le siège
-[[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din Yusuf ibn Ayyub]] la conquit un mercredi après la bataille de Hattin, en l'an 583 AH. {cite:kamil-ibn-al-athir p. 149}
+## Conquête et siège
+[[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din Yusuf ibn Ayyub]] Il la conquit le mercredi suivant la bataille de Hattin, en l'an 583 H. {cite:kamil-ibn-al-athir p. 149}
 
-Les Francs l'assiégèrent ensuite pendant deux ans et s'en emparèrent le vendredi 17 Jumada al-Akhira de l'an 587 de l'Hégire. Ibn al-Athir rapporte qu'ils massacrèrent les prisonniers musulmans qui s'y trouvaient le mardi 27 Rajab. {cite:kamil-ibn-al-athir p. 205-207}
+Puis les Francs l'assiégèrent pendant deux ans et le prirent le vendredi dix-sept de Jumada al-Akhira, en l'an 587 H. Ibn al-Athir mentionne qu'ils y tuèrent des captifs musulmans le mardi vingt-sept du Rajab. {cite:kamil-ibn-al-athir p. 205-207}

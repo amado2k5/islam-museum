@@ -2,14 +2,13 @@
 id: place/al-aqaba
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/al-aqaba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/al-aqaba.md}
 ---
-
 ## Résumé
-Al-Aqaba est le seul port maritime de Jordanie, situé à l'entrée du golfe d'Aqaba, sur la mer Rouge. Il a succédé à la ville d'Ayla, et son nom signifie « le passage d'Ayla ».
+Aqaba est le seul port du Royaume hachémite de Jordanie, situé à l'extrémité du golfe d'Aqaba en mer Rouge, et est connu sous le nom d'Ayala, dont le nom signifie « col d'Ayla ». {cite:encyclopaedia-of-islam-2 vol. 1 p. 336}
 
-## Compte de l'Encyclopédie de l'Islam
-L'Encyclopédie de l'Islam (2e éd.), article non signé, décrit al-'Aqaba comme l'unique port maritime du royaume hachémite de Jordanie, situé à l'est du golfe d'Aqaba, au pied du Jabal Umm Nusayla. Elle succède à Ayla et son nom est une forme abrégée d'Aqabat Ayla, le col d'Ayla, qui traverse le Jabal Umm Nusayla sur la route de Ma'an. Le col fut aménagé sous le roi toulounide Khumarawayh (884-895) et donna son nom à la ville. Ibn Battuta connaissait encore l'endroit sous le nom d'Aqabat Ayla, et au XVIe siècle, il portait son nom actuel. {cite:encyclopaedia-of-islam-2 vol. 1 p. 336}
+## Récit de l'Encyclopédie de l'Islam
+Des documents de l'Encyclopédie de l'Islam (deuxième édition), qui n'est pas signé, décrivent Aqaba comme le seul port du royaume hachémite de Jordanie, situé à l'extrémité orientale du golfe d'Aqaba sous le mont um Nusaylah. Cette ville fut le calife d'Ailah, et son nom est une abréviation de « Aqbat Ailah », signifiant la route d'Ayla traversant le mont um Nusaylah en direction de Ma'an. Al-Tuluni Khumarawayh répara cet itinéraire entre 884 et 895 après J.-C., et la ville devint ainsi son nom. Ibn Battuta continua à la connaître sous le nom d'Uqbat Aila, et au XVIe siècle, la ville prit son nom actuel. {cite:encyclopaedia-of-islam-2 vol. 1 p. 336}
 
-À la toute fin de la période mamelouke, en 920/1514-15, le sultan Qansuh al-Ghawri fit construire, par l'intermédiaire de son architecte Khayr Bey, un khan fortifié à al-'Aqaba afin de protéger les pèlerins des pillards. Sous domination ottomane, au début du XXe siècle, la ville s'était réduite à un village d'une cinquantaine de huttes, et le canal de Suez ainsi que le chemin de fer du Hedjaz l'avaient privée de tout trafic. Les troupes ottomanes l'occupaient comme garnison frontalière. Lors d'un bombardement naval, elle fut prise par les forces anglo-arabes le 6 juillet 1917. Elle devint une partie du Hedjaz, puis, en 1925, elle fut annexée à la Transjordanie avec le district de Ma'an. Après 1948, elle connut une croissance rapide, et en 1954, il fut envisagé d'en faire le point d'accès de la Jordanie à la mer Rouge. {cite:encyclopaedia-of-islam-2 vol. 1 p. 337}
+À la fin de l'ère mamelouke, en 920 H / 1514–1515 ap. J.-C., le sultan Qansuh al-Ghuri, par l'intermédiaire de son ingénieur Khair Bey al-Ala'i, fit construire une auberge fortifiée à Aqaba pour protéger les pèlerins des attaques. Durant l'ère ottomane, la ville se réduisit à environ cinquante huttes au début du XXe siècle, et l'ouverture du canal de Suez (1869) ainsi que du chemin de fer du Hedjaz (1908) lui fit perdre du trafic. Le 6 juillet 1917, les forces anglo-arabes la prirent après un bombardement naval. Après la guerre, la ville devint partie intégrante du Hedjaz, puis annexée à la Jordanie orientale en 1925 avec la région de Ma'an. La ville se développa après 1948 et fut planifiée en 1954 comme porte d'entrée de la Jordanie vers la mer Rouge. {cite:encyclopaedia-of-islam-2 vol. 1 p. 337}

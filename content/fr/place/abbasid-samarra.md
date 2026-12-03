@@ -2,12 +2,23 @@
 id: place/abbasid-samarra
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/abbasid-samarra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/abbasid-samarra.md}
 ---
+
 ## Résumé
-Samarra était une ville située entre Bagdad et Tikrit, sur la rive orientale du Tigre, aujourd'hui en ruines. {cite:mujam-al-buldan-sader-1995 3 p.173} Yaqut mentionne plusieurs formes de son nom, notamment Samarra, Samarra avec une voyelle longue et Sur man ra'a, et note que le nom a été abrégé en Samarra. {cite:mujam-al-buldan-sader-1995 3 p.173} Il la situe à environ trente farsakhs de Bagdad. {cite:mujam-al-buldan-sader-1995 3 p.173}
+Samarra est une ville située sur le Tigre à trente parasangs au-dessus de Bagdad ; elle s'appelait Sur man ra'a, que les habitants allégèrent en Samarra, et elle se trouve dans le quatrième climat ; le Mu'jam al-buldan la mentionne comme une ville située entre Bagdad et Tikrit sur la rive est du Tigre et qui est tombée en ruines {cite:mujam-al-buldan-sader-1995 3 p.173}.
 
-Dans sa grande mosquée se trouve la fameuse cave d'où, selon Yaqut, les chiites affirment que leur Mahdi tant attendu sortira. {cite:mujam-al-buldan-sader-1995 3 p.173}
+## Localisation et contexte
+Il apparaît dans Mu'jam al-buldan de Yaqut al-Hamawi sous le titre « Sur man ra'a » ; dans la description, il suit Bagdad et précède Tikrit, et sa construction ainsi que l'installation d'al-Mu'tasim y sont datés de 221 H, après que Bagdad soit devenu trop petit pour ses armées et ses enfants.
 
-Avant la construction de la ville, le quartier de Karkh Samarra, également appelé Karkh Firuz en l'honneur de Firuz ibn Balash ibn Qubadh, existait déjà. Lors de la fondation de Samarra, ce quartier y fut rattaché et resta habité malgré le déclin de la ville. {cite:mujam-al-buldan-sader-1995 4 p.449} Des soldats turcs, les Shabliyya, y étaient logés à l'époque d'al-Mu'tasim, et le palais d'Ashnas, un client turc d'al-Mu'tasim, s'y trouvait également. {cite:mujam-al-buldan-sader-1995 4 p.449}
+## Dans les textes
+Al-Ya'qubi écrit : « Une variante de Sur man ra'a : une ville située entre Bagdad et Tikrit sur la rive est du Tigre, et qui a été en ruines » {cite:mujam-al-buldan-sader-1995 3 p.173}.
+Abu Sa'd dit : « Samarra est une ville sur le Tigre à trente parasangs au-dessus de Bagdad, appelée Sur man ra'a, que les habitants allégèrent en Samarra ; elle se trouve dans le quatrième climat, sa longueur est de soixante-neuf degrés et deux tiers et sa largeur trente-sept et un sixième » {cite:mujam-al-buldan-sader-1995 3 p.173}.
+À propos de sa fondation : « Il y vint et fit construire Sur man ra'a à côté, et la raison de sa fondation est liée » {cite:mujam-al-buldan-sader-1995 3 p.174}.
+
+## Notes de conservation
+- Source : Yaqut al-Hamawi, Mu'jam al-buldan, Dar Sader édition 1995, texte scanné ; les numéros de page sont des index de volume.
+- « Longueur et largeur » sont exprimées en degrés — très probablement les degrés de l'ancien climat géographique, et non en miles ; laissés non convertis.
+- Le document appelle l'entité « Samarra abbasside » et étend l'histoire fondative à al-Mu'tasim en 221 H ; Le texte de Yaqut décrit une ville en ruines entre Bagdad et Tikrit. Les deux sont complémentaires à travers le temps, mais le résumé les mélange.

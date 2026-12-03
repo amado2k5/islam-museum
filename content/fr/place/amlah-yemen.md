@@ -2,8 +2,23 @@
 id: place/amlah-yemen
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/amlah-yemen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/amlah-yemen.md}
 ---
-## Vue d'ensemble
-Amlah est un village que le livre situe au pays de [[group/wailat-shakir|Wa'ila]] ; [[person/al-hadi-yahya-al-rassi|al-Hadi]] s'y dirigea après l'Aïd al-Adha de 290 H et fut accueilli par les armées de Wa'ila dans un passage étroit de la région {cite:sira-hadi-ila-al-haqq p.250} {cite:sira-hadi-ila-al-haqq p.251} ([[event/al-hadi-marches-on-amlah-after-the-eid-and-wail-seeks-safety-290]]). Une mention marginale de l'original, relative à une question juridique concernant sa destruction, est reproduite sans ajout par le musée. Le livre ne précise pas davantage sa localisation, et l'image de la page confirme la lecture du nom.
+
+## Résumé
+Amlah est un village du pays de Wa'ila où l'armée d'al-Hadi s'arrêta après l'Aïd al-Adha en 290 H ; il fut pillé, ses maisons et puits détruits, et ses palmiers et vignes coupés jusqu'à ce que son peuple demande refuge, ce qui permit et retourna à Sa'da après une lutte acharnée.
+
+## Localisation et contexte
+Elle apparaît dans le Sirat al-Hadi ila al-Haqq dans la marche d'al-Hadi sur les terres de Khawlan et Wa'ila après l'Aïd al-Adha de 290 H ; Amlah appartient à la terre de Wa'ila, où l'armée campa et où son peuple capitula après la dévastation.
+
+## Dans les textes
+Le livre dit : « Il rassembla de nombreuses troupes de Khawlan et partit quatre jours après l'Aïd al-Adha jusqu'à ce qu'il passe la nuit à al-Hijr, puis mit le cap sur Amlah » {cite:sira-hadi-ila-al-haqq p.250}.
+Elle poursuit : « Toute l'armée continua jusqu'à ce qu'elle campe au village d'Amlah ; ils pillèrent ce qu'ils y trouvèrent et passèrent des jours à démolir des maisons, des puits, à couper palmiers et vignes » {cite:sira-hadi-ila-al-haqq p.251}.
+Selon la Wikipédia arabe : Amlah est l'un des districts ('uzla) du gouvernorat de Sa'dah, son centre situé à environ 16,91713 nord et 44,22279 est {cite:wikipedia-amlah-ar rev. 77149535}.
+
+## Notes de conservation
+- Source : Sirat al-Hadi ila al-Haqq, dir. Suhayl Zakkar, Dar al-Fikr, Beyrouth, imprimé pp. 250-251 ; et Wikipédia arabe lors de la révision enregistrée.
+- Les coordonnées du document correspondent au centre du district d'Amlah, et non à un relevé de village, et correspondent à la ville d'Amlah sur le territoire de Wa'ila.
+- Le résumé du document indique « après l'Aïd al-Adha en 290 H » ; le texte indique qu'il « est parti quatre jours après l'Aïd al-Adha » en 290 H selon le contexte de la sira.

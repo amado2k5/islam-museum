@@ -2,8 +2,20 @@
 id: place/al-sharfa-yemen
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/al-sharfa-yemen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/al-sharfa-yemen.md}
 ---
-## Vue d'ensemble
-Al-Sharfa est un lieu situé près de Sanaa où [[person/al-hadi-yahya-al-rassi|al-Hadi]] se rendit lors de son voyage au Yémen en 280 AH. Les habitants se soumirent à lui et lui obéirent, et il séjourna quelque temps parmi eux. {cite:sira-hadi-ila-al-haqq p.36} Voir [[event/al-hadi-first-journey-to-yemen-280]]. Le texte ne précise pas davantage sa localisation ; aucune coordonnée n'est donc indiquée ici.
+
+## Résumé
+Al-Sharfa est un lieu près de Sana'a qu'al-Hadi atteignit lors de son premier voyage au Yémen en 280 H ; le peuple se soumit à lui et lui obéit, il resta parmi eux un court moment, puis ils le délaissèrent et il se retira.
+
+## Localisation et contexte
+Il apparaît dans le Sirat al-Hadi ila al-Haqq dans le récit de la première marche d'al-Hadi au Yémen en 280 H ; un lieu proche de Sana'a où al-Hadi a établi un bref centre d'obéissance avant que le peuple ne l'abandonne.
+
+## Dans les textes
+Le livre dit : « Il avait marché jusqu'au Yémen en l'an deux cent quatre-vingts jusqu'à atteindre un lieu appelé al-Sharfa près de Sana'a ; le peuple se soumit à lui et lui obéit, et il resta parmi eux un court moment, puis ils le dénoncièrent et retournèrent vers ce qui déplaisait à Dieu » {cite:sira-hadi-ila-al-haqq p.36}.
+
+## Notes de conservation
+- Source : Sirat al-Hadi ila al-Haqq, éd. Suhayl Zakkar, Dar al-Fikr, Beyrouth ; les numéros de page sont des pages imprimées.
+- Les coordonnées du document renvoient à al-Sharfa, une division administrative de troisième ordre dans le gouvernorat de Sana'a, au nord-est de la ville, dans le pays de Bani Hushaysh ; il s'agit d'un centre de subdivision, et non d'un point arpenté, et s'inscrit « près de Sana'a » dans le texte.

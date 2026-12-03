@@ -2,11 +2,11 @@
 id: place/aghathublis
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/aghathublis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/aghathublis.md}
 ---
 ## Résumé
-Aghathublis était une ville côtière des territoires byzantins, mentionnée par al-Idrisi dans la chaîne de villes littorales entre Aimidia et Basilico. {cite:nuzhat-al-mushtaq-2002 p.896}
+Agathhoplès était une ville côtière en territoire romain, mentionnée par al-Idrisi comme faisant partie de la chaîne côtière entre Amedia et Basilico. {cite:nuzhat-al-mushtaq-2002 p.896}
 
 ## Détails
-Al-Idrisi indique les distances le long de cette côte : d’Ailughis à la ville d’Aimidia, vingt-cinq milles, une belle et peuplée ville côtière ; de là à Aghathublis, vingt-cinq milles ; de là à Basilico, en bord de mer, vingt-cinq milles {cite:nuzhat-al-mushtaq-2002 p.896}. Il reprend ce tableau ailleurs, confirmant vingt-cinq milles d’Aimidia à Aghathublis et vingt-cinq milles d’Aghathublis à Basilico {cite:nuzhat-al-mushtaq-2002 p.908}. Dans sa géographie, Basilico figure comme une étape côtière intermédiaire entre deux villes nommées de cette côte.
+Al-Idrisi calcula la distance le long de cette côte maritime, disant : D'Ailogis à la ville d'Amidia, il y a vingt-cinq miles, qui est une ville belle et prospère près de la mer ; de là jusqu'à la ville d'Agathobles vingt-cinq miles ; et de là jusqu'à Basilico, sur le rivage, vingt-cinq miles {cite:nuzhat-al-mushtaq-2002 p.896}. Le même tableau est répété dans d'autres parties du livre, confirmant que d'Amediaa à Agathhoples il y a vingt-cinq miles, et d'Agathobles à Basilico vingt-cinq miles {cite:nuzhat-al-mushtaq-2002 p.908}. Pour lui, il s'agissait d'une gare côtière moyenne entre deux villes côtières. Al-Idrisi n'ajouta pas de distance à cet arrangement, la considérant comme l'une des villes côtières dont le nom et le numéro étaient établis entre deux stations connues.

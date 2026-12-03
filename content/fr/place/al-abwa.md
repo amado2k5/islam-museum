@@ -2,20 +2,21 @@
 id: place/al-abwa
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/al-abwa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/al-abwa.md}
 ---
-## Vue d'ensemble
-Al-Abwa : lieu situé entre La Mecque et Médine, où [[person/amina-bint-wahb|Amina bint Wahb]], la mère du Prophète, mourut sur le chemin du retour de Yathrib à La Mecque ([[event/death-of-amina|la mort d’Amina]]). {cite:mubarakpuri-raheeq p.57} {cite:ibn-hisham-sira 1/168}. Al-Idrisi le mentionne comme une étape sur le chemin du pèlerinage, à environ quarante-trois kilomètres d’al-Juhfa. {cite:nuzhat-al-mushtaq-2002 p.142}.
 
-## Dans le nectar scellé
-Le livre raconte qu'après un mois, Amina partit de Yathrib pour retourner à La Mecque, mais qu'une maladie la frappa au début du voyage et la consuma, et qu'elle mourut à al-Abwa, entre La Mecque et Médine. [[person/abd-al-muttalib|Abd al-Muttalib]] ramena alors le garçon à La Mecque. {cite:mubarakpuri-raheeq p.57} {cite:talqih-fuhum-ahl-al-athr p.7} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/63}.
+## Résumé
+Al-Abwa' est le lieu situé entre La Mecque et Médine, où il mourut [[person/amina-bint-wahb|Amina bint Wahb]] um al-Nabi au retour de Yathrib à La Mecque ([[event/death-of-amina|Une mort paisible]]) {cite:mubarakpuri-raheeq p.57} {cite:ibn-hisham-sira 1/168}. Al-Idrisi l'appelait une maison située sur un itinéraire de pèlerinage à environ vingt-sept miles d'Al-Juhfa. {cite:nuzhat-al-mushtaq-2002 p.142}.
+
+## Dans le nectar fermé
+Le livre mentionne que lorsque Amina ferma Yathrib après un mois, la maladie la suivit et continua au début du voyage, jusqu'à sa mort avec ses parents entre La Mecque et Médine, puis revint [[person/abd-al-muttalib|Abdul Muttalib]] Avec le garçon à La Mecque {cite:mubarakpuri-raheeq p.57} {cite:talqih-fuhum-ahl-al-athr p.7} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/63}.
 
 ## Ce qui n'est pas mentionné ici
-Le livre ne mentionne ni sa tombe ni une visite ultérieure du Prophète à celle-ci. Les hadiths relatifs à cette visite nécessitent une source fiable et vérifiable.
+Ce livre ne mentionne pas la tombe de sa mère ni la visite ultérieure du Prophète ; ce qui est mentionné dans le hadith concernant la visite de la tombe de sa mère nécessite une source qui soit lue et citée.
 
 ## Pour les jeunes visiteurs
-Al-Abwa est un petit village situé sur la route entre La Mecque et Médine. La mère du Prophète, Amina, y mourut alors qu'il n'avait que six ans.
+Al-Abwa est un petit village situé sur la route entre La Mecque et Médine. Là, la mère du Prophète, Amina, mourut alors qu'elle avait six ans.
 
-## Compte de l'Encyclopédie de l'Islam
-L'Encyclopédie de l'Islam (2e éd.), signée W. Montgomery Watt, décrit al-Abwa' comme un lieu situé sur la route de La Mecque à Médine, à 37 kilomètres d'al-Juhfa, sur le territoire des Banu Damra de Kinana. Certains auteurs affirment que ce nom désignait en réalité une montagne de la région. On dit généralement qu'Amina, la mère de Mahomet, serait décédée à al-Abwa' sur le chemin du retour de Médine à La Mecque et qu'elle y aurait été enterrée, bien que certains affirment qu'elle fut inhumée à La Mecque (al-Tabari). La première expédition partie de Médine à laquelle participa Mahomet lui-même se dirigea vers al-Abwa' et le Waddan voisin. Lorsque les Mecquois marchèrent sur Médine en 3/625, certains proposèrent d'exhumer le corps d'Amina, mais la plupart s'y opposèrent. {cite:encyclopaedia-of-islam-2 vol. 1 p. 188}
+## Récit de l'Encyclopédie de l'Islam
+L'Encyclopédie de l'Islam (deuxième édition, signée par W. Montgomery Watt) décrit Al-Abwa comme un lieu sur la route de La Mecque à Médine, à 23 miles d'Al-Juhfa, dans le pays des Banu Damrah à Kinana. Certains chercheurs pensent que le nom provient d'une montagne située là-bas. On dit souvent qu'Amina, la mère du Prophète, est morte à Al-Abwa sur le chemin du retour de Médine à La Mecque et y a été enterrée, et qu'elle a été enterrée à La Mecque (Al-Tabari). La première campagne à partir de Médine à laquelle le Prophète participa personnellement fut vers Al-Abwa et Wodan à proximité. Lorsque les habitants de La Mecque se dirigèrent vers Médine en 3 H (625 ap. J.-C.), certains proposèrent d'exhumer le tombeau d'Amina, mais la plupart s'y opposèrent. {cite:encyclopaedia-of-islam-2 vol. 1 p. 188}

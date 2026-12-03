@@ -2,11 +2,11 @@
 id: place/akhisar
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/akhisar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/akhisar.md}
 ---
 ## Vue d'ensemble
-Akhisar est une ville de la province de Manisa, répertoriée par l'Institut archéologique allemand comme un lieu habité, portant notamment le nom de « Thyatira ». {cite:idai-gazetteer 2283106}
+Akhisar est une ville de la province de Manisa, enregistrée par l'Institut allemand d'archéologie comme lieu habité, et parmi ses noms figure « Thiatira ». {cite:idai-gazetteer 2283106}
 
 ## Dans le iDAI.gazetteer
-Le répertoire iDAI de l'Institut archéologique allemand recense ce lieu sous le numéro 2283106, avec le nom privilégié « Akhisar » (allemand), classé comme lieu habité ; il est rattaché à la province de Manisa. Parmi les noms répertoriés figurent « Thyatira », « Axari », « Azarion » et « Aq Hisar », et le lieu est associé au numéro GeoNames 324698. {cite:idai-gazetteer 2283106}
+iDAI.gazetteer, affilié à l'Institut archéologique allemand, répertorie ce lieu sous le 2283106 sous le nom choisi « Akhisar » (en allemand), et le classe comme un lieu habité ; l'unité principale de la hiérarchie est l'unité administrative du district de Manisa. Parmi les noms enregistrés figurent « Theatera », « Aksaray », « Azarion » et « Aq Hisar », et ce lieu est associé au nombre de génomes 324698. {cite:idai-gazetteer 2283106}

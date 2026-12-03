@@ -2,17 +2,21 @@
 id: place/al-safa
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/al-safa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/al-safa.md}
 ---
-## Vue d'ensemble
-al-Safa : petite colline située à droite de celui qui entre à [[place/mecca|La Mecque]] en venant de la Kaaba. [[person/muhammad|Le Prophète]] l’escalada, rassembla les clans de Quraysh et leur lança un avertissement ([[event/safa-proclamation|la proclamation d’al-Safa]]). {cite:mubarakpuri-raheeq p.79}.
 
-## Dans le nectar scellé
-Le livre mentionne cet événement à deux reprises : lorsque le Prophète y gravit le mont et appela les tribus « Ô Banu Fihr ! » et « Ô Banu Adi ! », et que ces dernières se rassemblèrent autour de lui ; et lorsque la maison d’ [[building/dar-al-arqam|al-Arqam ibn Abi al-Arqam]] se trouvait sur al-Safa, et que le Prophète en fit le centre de ses appels et de ses réunions avec les musulmans. {cite:mubarakpuri-raheeq p.79} {cite:mubarakpuri-raheeq p.92}. C’est là que [[person/hamza|Hamza]] frappa Abou Jahl de son arc lorsque celui-ci insulta le Prophète en sa présence, et il se convertit à l’islam. {cite:mubarakpuri-raheeq p.100}.
+## Résumé
+Safa est une petite montagne située sur le versant intérieur droit [[place/mecca|Mekah]] Depuis la direction de la Ka'bah, il l'a escaladée [[person/muhammad|Le Prophète]] Il rassembla donc les ventres des Quraysh et cria parmi eux pour avertir ([[event/safa-proclamation|Un appel à la pureté]]) {cite:mubarakpuri-raheeq p.79}.
+
+## Dans le nectar fermé
+Ce livre le mentionne à deux endroits : lorsque le Prophète grimpa et appela « Ô Banu Fihr » et « Ô Banu Adi », les tribus se rassemblèrent autour de lui, et lorsque la maison se rassembla [[building/dar-al-arqam|Al-Arqam bin Abi Al-Arqam]] en pureté, le Prophète en fit le centre de son appel et de son rassemblement parmi les musulmans. {cite:mubarakpuri-raheeq p.79} {cite:mubarakpuri-raheeq p.92}. Et il y en a [[person/hamza|Hamza]] Abu Jahl fut frappé d'une révérence lorsqu'il insulta le Prophète devant lui, ce qui le conduisit à embrasser l'islam {cite:mubarakpuri-raheeq p.100}.
 
 ## Ce qui n'est pas mentionné ici
-Le livre ne décrit ni la colline ni les lieux où l'on contourne et court autour ; les décisions de justice les concernant nécessitent leurs propres sources.
+Ce livre ne décrit ni les montagnes ni les régions environnantes ni les luttes au-dessus d'elles ; ce qui figure dans la jurisprudence concernant ses décisions nécessite des sources.
 
 ## Pour les jeunes visiteurs
-Al-Safa est une petite colline près de la Kaaba. Le Prophète y monta et appela les habitants de La Mecque à écouter son message.
+Al-Safa est une petite montagne près de la Ka'bah. Le Prophète l'a gravie et a appelé les habitants de La Mecque à écouter son message.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte mentionne qu'Al-Safa est une petite montagne à l'est de la Ka'bah à La Mecque, d'où commence le rituel sa'i dans le Hajj ou l'Umrah, que son nom apparaît dans le Coran, qu'Al-Safa a été témoin de l'histoire de Agar et de son fils Ismaïl, et qu'Al-Safa était liée au mont Abou Qubais jusqu'à ce qu'il soit finalement coupé par l'expansion saoudienne en 1375 H {cite:islamenc 103/5313}.

@@ -2,14 +2,14 @@
 id: place/al-ruha
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/al-ruha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/al-ruha.md}
 ---
-## Vue d'ensemble
-al-Ruha (Édesse) : l’une des plus grandes villes de la Jazira de l’Euphrate, selon al-Baladhuri, et elle fait partie de [[place/jazira|la Jazira]]. {cite:futuh-buldan-maarif-1407 p.236-237}
+## Résumé
+Édesse, selon Al-Baladhuri, est l'une des plus grandes villes de la péninsule de l'Euphrate, et [[place/jazira|Al Jazeera]]. {cite:futuh-buldan-maarif-1407 p.236-237}
 
-## L'accord
-Ce fut le premier lieu de la Jazira conquis par Iyad ibn Ghanm. Al-Baladhuri rapporte qu'il se tint à sa porte sur un cheval brun, et que ses habitants conclurent la paix avec lui à condition que leur temple et ses alentours leur restent acquis, qu'ils ne construisent aucune autre église que celles déjà existantes, et qu'ils aident les musulmans contre leur ennemi. S'ils renonçaient à l'un de ces droits, ils n'auraient aucune protection. Les habitants de la Jazira acceptèrent cette paix. Voir [[event/conquest-of-ruha|la conquête d'al-Ruha]]. {cite:futuh-buldan-maarif-1407 p.236-237}
+## Réconciliation
+Ce fut la première chose qu'Iyad ibn Ghanam conquit sur l'île. Al-Baladhuri raconta qu'il se tenait à sa porte sur un cheval Kumayth, et que les habitants firent la paix avec lui à condition que leur temple et leur voisinage restent pour eux, qu'ils ne construisent pas d'église autre que la leur, et qu'ils aident les musulmans à combattre leurs ennemis. S'ils abandonnaient tout cela, ils ne seraient pas tenus responsables. Les habitants de l'île firent leur réconciliation. Voir [[event/conquest-of-ruha|Conquête d'Édesse]]. {cite:futuh-buldan-maarif-1407 p.236-237}
 
-## Le mouchoir
-Ibn al-Jawzi rapporte que dans une église se trouvait un mouchoir censé avoir appartenu à Issa, avec lequel il s'essuya le visage, et dont l'image se serait figée sur le tissu. Le roi byzantin le réclama en 331 H en échange de la libération de captifs musulmans, et al-Muttaqi le lui remit. {cite:muntazam-ibn-al-jawzi p.623-624}
+## Mouchoir
+Ibn al-Jawzi mentionna que dans la promesse contenant le mouchoir censé appartenir à Jésus, son visage fut essuyé avec le mouchoir, et une image de son visage y apparut. Le roi byzantin lui demanda en 331 H de libérer le prisonnier musulman, et Al-Muttaqi le remetta. {cite:muntazam-ibn-al-jawzi p.623-624}

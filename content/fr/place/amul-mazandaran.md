@@ -2,17 +2,17 @@
 id: place/amul-mazandaran
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/amul-mazandaran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/amul-mazandaran.md}
 ---
-## Lieu et nom
-Amul est une ville située à l'extrémité sud-ouest de la plaine orientale du Mazandaran, sur la rive ouest du fleuve Harhaz, à environ 20 km au sud de la mer Caspienne, dans la région que les auteurs classiques associent aux Mapourioi. Son nom pourrait être la forme persane moderne de l'hypothétique Amardha, issue du vieux perse. {cite:encyclopaedia-of-islam-2 vol. 1 p. 481-483}
+## Localisation et nom
+J'espère une ville située dans le coin sud-ouest de la plaine orientale de Mazandaran, sur la rive ouest de la rivière Haraz, à environ vingt kilomètres au sud de la mer Caspienne, dans une région associée par les auteurs classiques aux Mapurides. Son nom pourrait être une forme persane moderne du prénom hypothétique vieux persan appelé « Amradha ». {cite:encyclopaedia-of-islam-2 vol. 1 p. 481-483}
 
-## Légendes et histoire ancienne
-Ibn Isfandiyar rapporte qu'Amul fut fondée par Amula, fille d'un chef daylamite et épouse du roi Firuz de Balkh ; Hamd Allah Mustawfi, quant à lui, attribue sa fondation au roi Tahmurath. L'article considère ces deux affirmations comme légendaires. À l'époque sassanide, le district d'Amul, avec Gilan, formait un siège épiscopal nestorien, et la ville est mentionnée à plusieurs reprises dans le Shahnama. {cite:encyclopaedia-of-islam-2 vol. 1 p. 481-483}
+## Mythes et histoire ancienne
+Ibn Isfandiyar mentionne qu'Amal fut fondée par « Amula », fille du chef daylamite et épouse du roi Fairuz de Balkh. Hamdallah al-Mustawfi attribue sa fondation au roi Tahmurath, et les deux al-Maqalatan sont inclus dans la légende. Durant l'ère sassanide, la région d'Amal avec Gilan détenait l'évêché nestorien, et la ville est mentionnée à plusieurs reprises dans le Shahnameh. {cite:encyclopaedia-of-islam-2 vol. 1 p. 481-483}
 
-## La période musulmane
-À l'époque musulmane, Amul devint une importante ville industrielle. Al-Tabari et le juriste Abu 'i-Tayyib al-Tabari y sont nés. Le Hudud al-'Alam la décrit comme une grande ville, capitale du Tabaristan, très prospère, avec de nombreux marchands et érudits, plusieurs industries et une région environnante produisant d'importantes quantités de fruits. Mas'ud, fils de Mahmud de Ghazni, la pilla en 426/1035-36, et Timour la pilla à nouveau. {cite:encyclopaedia-of-islam-2 vol. 1 p. 481-483}
+## Ère islamique
+Amal fi al-Islam devint une importante ville industrielle, lieu de naissance de l'historien al-Tabari et d'Abu al-Tayyib al-Tabari, le juriste. Le livre « Hudud al-'Alam » la décrit comme une grande ville et capitale du Tabaristan, avec une grande prospérité, de nombreux marchands et érudits y vivant, possédant diverses industries et produisant beaucoup de fruits sur son territoire. La ville fut pillée par Mas'ud ibn Mahmud de Ghaznavi en 426 H (1035–1036 AD), puis plus tard par l'Orient. {cite:encyclopaedia-of-islam-2 vol. 1 p. 481-483}
 
-## Histoire ultérieure
-Plusieurs tremblements de terre et inondations ont dévasté la ville, qui est néanmoins restée une bourgade importante, avec ses maisons en briques cuites aux toits de tuiles rouges. Un pont à douze arches enjambant le Harhaz la relie à sa banlieue située sur la rive est. Des routes la relient au petit port caspien de Mahmudabad, à Barfurush à l'est, et à Chalus et Rasht à l'ouest. Sa population s'élevait à 14 166 habitants en 1941, mais variait selon les saisons, car de nombreux habitants se réfugiaient dans les montagnes en été. {cite:encyclopaedia-of-islam-2 vol. 1 p. 481-483}
+## Date tardive
+La ville fut détruite à plusieurs reprises par des tremblements de terre et des inondations, mais elle resta une grande ville, avec des maisons en tuiles rouges faites d'argile brûlée. La ville est reliée aux banlieues sur la rive est du fleuve Haraz par un pont à douze arches. Des routes la relient au petit port de Mahmoudabad sur la mer Caspienne, à Barfrosh à l'est, et à Jalous Warrasht à l'ouest. Sa population en 1941 était de 14 166 habitants, bien qu'elle ait changé selon les saisons car beaucoup grimpaient la montagne en été. {cite:encyclopaedia-of-islam-2 vol. 1 p. 481-483}

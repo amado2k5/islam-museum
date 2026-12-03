@@ -2,8 +2,20 @@
 id: place/al-mukharrim
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/al-mukharrim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/al-mukharrim.md}
 ---
-## Vue d'ensemble
-al-Mukharram : un village près d’Ayn al-Tamr. Al-Baladhuri rapporte qu’il ne s’appelait pas alors al-Mukharram, mais que certains descendants de Mukharram ibn Hazn ibn Ziyad ibn Anas al-Dayyan al-Harithi s’y installèrent, et qu’il fut nommé d’après lui, selon Hisham ibn Muhammad al-Kalbi. {cite:futuh-buldan-maarif-1407 p.348}
+
+## Résumé
+Al-Mukharrim est un lieu situé sur la route de Tikrit ; à cette époque, il ne s'appelait pas encore Mukharrim — il avait été colonisé par certains descendants de Mukharrim ibn Hazn ibn Ziyad ibn Anas al-Dayyan al-Harithi, et portait son nom, comme le raconte Hisham ibn Muhammad al-Kalbi.
+
+## Localisation et contexte
+Al-Baladhuri le mentionne dans le récit de la marche de l'armée vers Tikrit après avoir traversé al-Baradhan ; Abu Mas'ud le décrit comme un lieu colonisé par les descendants harithites de Mukharrim, le nom venant du premier colon.
+
+## Dans les textes
+Al-Baladhuri cite Abu Mas'ud : « Puis il vint à al-Mukharrim. Abu Mas'ud dit : à son époque, on ne l'appelait pas Mukharrim ; au contraire, certains descendants de Mukharrim ibn Hazn ibn Ziyad ibn Anas al-Dayyan al-Harithi l'ont établi et elle a été nommée en son honneur, comme l'a raconté Hisham ibn Muhammad al-Kalbi » {cite:futuh-buldan-maarif-1407 p. 348}.
+
+## Notes de conservation
+- Source : Futuh al-Buldan, Ma'arif Foundation édition 1407 H (1987 apr. J.-C.), texte OCR du scan ; les numéros de page sont des pages imprimées.
+- Les coordonnées du document (33.355, 44.395) se situent près d'Ayn al-Tamr sur l'Euphrate et ne contredisent pas le contexte de la route de Tikrit d'al-Baladhuri.
