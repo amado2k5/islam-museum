@@ -2,15 +2,12 @@
 id: person/al-dahhaf-ibn-musa-al-amri
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-dahhaf-ibn-musa-al-amri.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-dahhaf-ibn-musa-al-amri.md}
 ---
-## Présentation
-Homme des Banu al-Harith qui attaqua Yadr des Banu Mazin à Najran la nuit du 15 ramadan 294 H. Recherché par Muhammad ibn Ubaydallah, il fut capturé avec des compagnons à al-Muwaqqiha et emprisonné, selon le récit du livre.
 
-## Détail
-Le livre dit qu’al-Dahhaf ibn Musa al-Amri des Banu al-Harith fut recherché par Muhammad ibn Ubaydallah après avoir attaqué Yadr des Banu Mazin. Il échappa à la troupe la nuit du 15 ramadan et fut capturé avec quelques compagnons à al-Muwaqqiha, village de Najran, puis emprisonné. Le livre ne donne pas de dates de naissance ou de mort et ne dit pas ce qu’il devint après la prison.
+## Vue d'ensemble
+Un homme des Banu al-Harith a attaqué Yadr Banu Mazin à Najran dans la nuit du 15 Ramadan 294 H. Il était recherché par Muhammad ibn Ubaydullah, et emmené avec ses compagnons à Al-Muqiyyah et emprisonné, comme mentionné dans le livre.
+
+## Détails
+Le livre indique qu'Al-Dhaff ibn Musa al-Amiri de Banu al-Harith était recherché par Muhammad ibn Ubaydullah après avoir attaqué Yadr depuis Banu Muzayin. Il s'échappa d'al-Quwa la nuit du 15 du Ramadan et fut emmené avec certains de ses compagnons à Al-Muqahah dans le village de Najran et emprisonné. Le livre ne mentionne ni les dates de naissance ni de décès, ni ce qui lui est arrivé après son emprisonnement.

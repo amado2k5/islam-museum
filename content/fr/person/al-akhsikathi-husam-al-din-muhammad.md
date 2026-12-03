@@ -2,17 +2,13 @@
 id: person/al-akhsikathi-husam-al-din-muhammad
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-akhsikathi-husam-al-din-muhammad.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-akhsikathi-husam-al-din-muhammad.md}
 ---
-## Présentation
-Abu Abd Allah Husam al-Din Muhammad al-Akhsikathi, savant d’Akhsikath dans la vallée de Ferghana. {cite:mawsuat-a3lam-ulama-adaba}
+## Résumé
+Abu Abdullah Hussam al-Din Muhammad al-Akhsikathi, un érudit originaire d'Akhsiketh dans la vallée de Fergana. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Mort
-Il mourut en 644 H (1247 ap. J.-C.), selon l’encyclopédie. {cite:mawsuat-a3lam-ulama-adaba} Cette date repose sur la tradition et nécessite une source supplémentaire.
+## Sa mort
+Il mourut en 644 H (1247 ap. J.-C.) selon l'encyclopédie. {cite:mawsuat-a3lam-ulama-adaba} L'histoire est au niveau de la tradition et a besoin d'une source supplémentaire.
 
-Ses œuvres et ses maîtres nécessitent également une source supplémentaire.
+Il a également besoin d'une source supplémentaire pour ses écrits et ses maîtres.
