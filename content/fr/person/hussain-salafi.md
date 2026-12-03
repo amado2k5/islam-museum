@@ -2,30 +2,30 @@
 id: person/hussain-salafi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/hussain-salafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/hussain-salafi.md}
 ---
-## Vue d'ensemble
-Hussain Salafiste est un prédicateur qui prononce ses sermons et conférences en malayalam via sa chaîne YouTube officielle, dont la description présente son contenu comme « un contenu islamique authentique en langue malayalam » par « Sheikh Hussain Salafi, un érudit et éducateur islamique renommé ». {cite:youtube-hussain-salafi}
+## Résumé
+Hussain Salafiste est un prédicateur et prédicateur qui prononce ses sermons et conférences en malayalam via sa chaîne YouTube officielle. La chaîne décrit son contenu comme « un contenu islamique authentique en malayalam », présenté par « Sheikh Hussain Salafiste » comme « un érudit et enseignant islamique renommé ». {cite:youtube-hussain-salafi}
 
-Il prêche le sermon du vendredi à la mosquée al-Aziz à Sharjah, aux Émirats arabes unis, a également enregistré des sermons à la mosquée your-Rahman à Sharjah, et a enregistré des conférences dans l'émirat de Ras Al Khaimah remontant au moins 2017. {cite:youtube-hussain-salafi} {cite:proelite-hussain-salafi}
+Il prononce des sermons chaque vendredi à la mosquée Al Aziz à Sharjah, Émirats arabes unis, et a également enregistré des sermons à la mosquée Al Rahman à Sharjah, ainsi que des conférences enregistrées à l'Émirat de Ras Al Khaimah depuis au moins 2017. {cite:youtube-hussain-salafi} {cite:proelite-hussain-salafi}
 
-Sa chaîne comptait environ 301 000 abonnés en octobre 2026, un chiffre de plateforme qui change constamment. {cite:youtube-hussain-salafi}
+Le nombre d'abonnés à sa chaîne a atteint environ 301 000 selon les données de la plateforme en octobre 2026, un chiffre qui ne cesse d'évoluer. {cite:youtube-hussain-salafi}
 
-## Carrière et carrière
-Sa production repose sur des sermons hebdomadaires et des séries de conférences du vendredi, incluant une série expliquant le Riyad as-Salihin, des leçons sur Surat al-Kahf, et une série intitulée « Paraloka Viswasam » sur la foi en l'au-delà, ainsi que de courts extraits quotidiens sur le culte et la conduite. {cite:youtube-hussain-salafi}
+## Carrière et œuvres
+Son contenu repose sur des sermons hebdomadaires du vendredi et des leçons consécutives, incluant une série expliquant « Riyad al-Salihin », une leçon sur la sourate Al-Kahf, et une série intitulée « Praluka Viswasam », qui traite de la foi dans l'au-delà, ainsi que de courts extraits quotidiens sur le culte et le comportement. {cite:youtube-hussain-salafi}
 
-Les enregistrements les plus anciens de la chaîne datent d'environ 2015 et comprennent des sermons et conférences prononcés à Sharjah, Ras Al Khaimah et dans d'autres lieux des Émirats. {cite:youtube-hussain-salafi}
+Les premiers enregistrements de la chaîne remontent à environ 2015 et comprennent des discours et conférences prononcés à Sharjah, Ras Al Khaimah et d'autres lieux aux Émirats arabes unis. {cite:youtube-hussain-salafi}
 
-Les organisateurs de la conférence professionnelle PROFeLITE 2026 l'ont présenté comme conférencier en sa qualité de « Khatheeb, Masjid Azeez, Sharjah », documentant son rôle de prédicateur en dehors de sa propre chaîne. {cite:proelite-hussain-salafi}
+Il a été présenté par les organisateurs de la conférence professionnelle « Profile Light 2026 » comme le « Prédicateur de la mosquée Al-Aziz, Sharjah », qui documente son travail de prédicateur depuis l'extérieur de sa chaîne. {cite:proelite-hussain-salafi}
 
-## Positions et critiques
-Cette section doit être lue comme une présentation des différentes positions rapportées par les sources, et non comme un verdict du musée à leur sujet.
+## Position et critiques
+Cette section doit être lue comme une présentation de la situation citée dans la source, et non comme un jugement du musée.
 
-Son contenu est marqué par des débats dans le paysage musulman du Kerala : les titres publiés de ses conférences montrent des échanges avec des organismes traditionnels tels que Samastha (l'association des érudits Ahl al-Sunna du Kerala, dans ses générations successives) et des critiques de pratiques qu'il considère comme des innovations, telles que certaines formes de célébration des Mawlid et la recherche d'aide auprès des saints — des positions qu'il présente comme un appel au monothéisme pur et pur. {cite:youtube-hussain-salafi}
+Son contenu devint le centre du débat dans le monde islamique du Kerala : les titres de ses conférences publiées témoignaient d'une réponse commune avec des organismes traditionnels tels que « Samsta » (l'Association des érudits sunnites à travers les générations du Kerala), ainsi que des critiques de pratiques qu'il considérait comme hérétiques, telles que certaines formes de célébrations de naissance et la recherche d'aide auprès des saints — des positions qu'il présentait comme des appels au monothéisme non pur, comme il le proclamait. {cite:youtube-hussain-salafi}
 
-Sa chaîne se présente avec des mots-clés tels que « SunniIslam », « AhleSunnahWalJamaah » et « salafisme » ; ce sont des auto-descriptions de l'école et de l'orientation, pas une attestation indépendante, et le musée n'enregistre donc aucune école pour lui. {cite:youtube-hussain-salafi}
+Leur propre chaîne présente sa définition avec des termes comme « SunniIslam », « AhleSunnahWalJamaah » et « salafisme » dans ses mots-clés, qui sont des termes autodéfinisseurs pour les écoles et les orientations qui ne signifient pas une certification indépendante, si bien que le musée n'enregistre aucune secte pour cela. {cite:youtube-hussain-salafi}
 
 ## Références
-- Les sources définies citées ci-dessus, enregistrées à `data/source/`.
-- Les traductions et corrections ultérieures de cet article nécessitent un examen périodique avec des dates de mise à jour claires.
+- Les sources mentionnées ci-dessus, qui sont enregistrées dans `data/source/`.
+- Les traductions et corrections ultérieures des articles nécessitent une révision périodique avec des dates de mise à jour claires.

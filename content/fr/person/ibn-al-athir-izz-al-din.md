@@ -2,23 +2,23 @@
 id: person/ibn-al-athir-izz-al-din
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-al-athir-izz-al-din.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-al-athir-izz-al-din.md}
 ---
 
-## Vue d'ensemble
-[[person/ibn-al-athir-izz-al-din|Ibn al-Athir Izz al-Din]], Abu al-Hasan Ali ibn Muhammad al-Shaybani (555–630 H), historien, érudit des hadiths et généalogiste, auteur de *al-Kamil fi al-Tarikh* (L'Histoire complète). {cite:mawsuat-a3lam-ulama-adaba p.278}
+## Résumé
+[[person/ibn-al-athir-izz-al-din|Ibn al-Athir Izz al-Din]], Abu al-Hasan Ali ibn Muhammad al-Shaybani (555–630 H), historien, érudit des hadiths et généalogiste, auteur de « Al-Kamil fi al-Tarikh » {cite:mawsuat-a3lam-ulama-adaba ص278}.
 
-## Jeunesse
-Il naquit à Jazirat ibn Umar. Il vécut à Mossoul avec son père et ses deux frères, puis voyagea en Syrie et à Jérusalem, où il entendit des hadiths de la part de plusieurs érudits. Il retourna à Mossoul et resta chez lui pour apprendre et écrire. {cite:mawsuat-a3lam-ulama-adaba p.278}
+## Son enfance
+Il naquit sur l'île d'Ibn Umar et s'installa à Mossoul avec son père et ses deux frères, puis voyagea au Levant et à Jérusalem, où il apprit des nouvelles d'un groupe de personnes. Il retourna à Mossoul et resta chez lui pour étudier et écrire {cite:mawsuat-a3lam-ulama-adaba ص278}.
 
 ## Ses œuvres
-Il abrégea et compléta *al-Ansab* (Généalogies) d'Ibn al-Sam'ani, et en publia le résultat sous le titre *al-Lubab fi Tahdhib al-Ansab* (L'Essence dans l'affinement des généalogies). Il écrivit également un livre sur les Compagnons qui rassemblait leurs biographies. {cite:mawsuat-a3lam-ulama-adaba p.278}
+Il a résumé et achevé le livre « Al-Ansab » d'Ibn al-Sam'ani, qui fut inclus dans le livre « Al-Lubab fi Tahdhib al-Ansab », et a écrit un livre sur les Compagnons qui ont compilé leurs biographies {cite:mawsuat-a3lam-ulama-adaba ص278}.
 
-## Le Kamil
-Il s'est fondé fondamentalement sur l'histoire d'al-Tabari pour sa propre histoire, et l'a dit à plus d'un endroit. Il a également donné des rapports que al-Tabari n'a pas mentionnés. {cite:mawsuat-a3lam-ulama-adaba p.279} Il a été témoin de certains événements en Syrie à l'époque de Salah al-Din, et en était donc proche dans le temps et le lieu. {cite:mawsuat-a3lam-ulama-adaba p.279}
+## Livres complets
+Il s'appuie fortement sur l'histoire d'Al-Tabari dans son histoire, la déclarant à plus d'un endroit et apportant des rapports non mentionnés par al-Tabari {cite:mawsuat-a3lam-ulama-adaba ص279}. Il fut témoin de plusieurs événements au Levant durant le règne de Salah al-Din, car il était plus proche de la région par le temps et le lieu {cite:mawsuat-a3lam-ulama-adaba ص279}.
 
-## Notes pour les chercheurs
-- L'entrée est basée sur le premier volume du *Mawsu'at A'lam al-Ulama' wa al-Udaba'*, une référence moderne utilisée ici uniquement pour les faits.
-- Sa date de décès (630 H) est indiquée dans le titre de l'entrée. Sa date de naissance (555 H) est indiquée dans le corps tel que le texte le mentionne.
-- Le texte du *Kamil* doit être comparé à l'édition sur laquelle on s'appuie avant qu'un rapport ne soit cité.
+## Note aux chercheurs
+- Ce matériel est basé sur l'entrée « Encyclopédie des Figures » (Volume Un), qui est une référence moderne utilisée ici uniquement à des fins factuelles.
+- Sa date de décès (630 H) est mentionnée dans le titre de l'entrée, tandis que sa naissance (555 H) est mentionnée dans le texte sous la forme fournie.
+- Le texte intégral de l'édition approuvée doit être correspondu avant que toute information ne soit diffusée à partir de celle-ci.

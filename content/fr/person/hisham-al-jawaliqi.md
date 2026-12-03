@@ -2,13 +2,12 @@
 id: person/hisham-al-jawaliqi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/hisham-al-jawaliqi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/hisham-al-jawaliqi.md}
 ---
+## Résumé
+Hisham al-Jawaliqi, également connu sous le nom d'Abu Malik al-Hadrami, est l'un des théologiens chiites selon Ibn al-Nadim. Il tint une réunion avec Abu Ali al-Juba'i au sujet de la prêtrise et de sa formation en présence d'Abu Muhammad al-Qasim ibn Muhammad al-Karkhi. {cite:fihrist-ibn-al-nadim p. 252}
 
-## Vue d'ensemble
-Hisham al-Jawaliqi, connu sous le nom d'Abu Malik al-Hadrami, et qui fut l'un des théologiens chiites selon Ibn al-Nadim. Il tint un débat avec Abu Ali al-Jubba'i sur l'imamat et son établissement, en présence d'Abu Muhammad al-Qasim ibn Muhammad al-Karkhi. {cite:fihrist-ibn-al-nadim p. 252}
+Il écrivit le Livre de l'Imamat et le Livre de Naqsh al-Imamah contre Abu Ali, qu'il ne termina pas. {cite:fihrist-ibn-al-nadim p. 252}
 
-Il écrivit un livre sur l'Imamate, ainsi qu'un livre réfutant la vision d'Abu Ali sur l'Imamate, qu'il ne termina pas. {cite:fihrist-ibn-al-nadim p. 252}
-
-Les données du musée présentent une confusion dans la ligne de descendance (Ibn Mamlak al-Isfahani), et il faut les comparer à la source.
+Dans les données muséales, il existe un chevauchement dans la chaîne généalogique (Ibn Mamluk al-Asfahani), et cela doit être examiné à partir de la source.

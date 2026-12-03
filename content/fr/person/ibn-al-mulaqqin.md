@@ -2,19 +2,22 @@
 id: person/ibn-al-mulaqqin
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-al-mulaqqin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-al-mulaqqin.md}
 ---
 ## Résumé
-Siraj al-Din Abu Hafs 'Umar ibn 'Ali ibn Ahmad al-Ansari, Andalouse d'origine alors caïroïne — connue sous le nom d'Ibn al-Mulaqqin — fut l'un des hafizes et muhaddiths égyptiens du huitième siècle hijri. Né au Caire le samedi 14 Rabi' I 723, il mourut le 6 Rabi' I 804 {cite:shadharat-dhahab 7/44-45}.
-## Éducation
-Son père, Nur al-Din, quitta al-Andalus pour la terre des Turcs, enseigna le Coran à ses habitants et prospéra, puis s'installa au Caire et mourut alors que le garçon n'avait qu'un an. Le nouveau mari de sa mère — Sharaf al-Din 'Isa al-Maghribi, maître de répétition du Coran de la mosquée tulunide — l'éleva, lui donna son nom célèbre et lui enseigna le Coran puis l''Umda {cite:shadharat-dhahab 7/44} {cite:durar-kamina-jil-1993 dhayl p. 121}.
-## Étude et enseignement
-Il entendit Abu l-Fath Ibn Sayyid al-Nas, al-Mashtuli, Ibn al-Is'ardi et le cercle d'Ibn 'Abd al-Da'im, et fut diplômé en hadith sous la direction de Zayn al-Din al-Rahbi et d''Ala' al-Din Mughaltay. En 777, il se rendit à Damas, écouta les derniers élèves d'al-Fakhr Ibn al-Bukhari, donna des fatwas et enseigna ; Taj al-Din al-Subki rédigea une mention de son Sharh al-Minhaj {cite:shadharat-dhahab 7/44} {cite:durar-kamina-jil-1993 dhayl pp. 121-122}.
-## Épreuve et paternité
-En 780, il fut jugé dans l'affaire Barquq–Baraka, emprisonné dans l'écurie et libéré grâce à l'intercession d'Akmal al-Din al-Babarti et de Siraj al-Din al-Bulqini, ne reprenant jamais la fonction de député judiciaire. Il resta chez lui et composa près de trois cents œuvres ; la plupart brûlèrent peu avant sa mort, parmi lesquelles son Sharh sur al-Bukhari {cite:durar-kamina-jil-1993 dhayl pp. 122-123} en vingt volumes.
-## Décès
-Son état changea à la fin et son fils Nur al-Din 'Ali le confina jusqu'à sa mort le 6 Rabi' I 804 au Caire, enterré aux côtés de son père dans le hawsh des soufis près de Bab al-Nasr {cite:shadharat-dhahab 7/45}.
+Siraj al-Din Abu Hafs Umar ibn Ali ibn Ahmad ibn Muhammad ibn Abdullah al-Ansari al-Andalusi, plus tard al-Qahiri al-Shafi'i, connu sous le nom d'Ibn al-Mulqan, fut l'un des érudits et érudits égyptiens des hadiths au VIIIe siècle AH ; il naquit au Caire le samedi, quatorzième jour de Rabi' al-Awwal, 723 H, et mourut le sixième jour de Rabi' al-Awwal, 804 H. {cite:shadharat-dhahab 7/44-45}.
+## Origine
+Son père, Nur al-Din, voyagea d'al-Andalus vers le pays des Turcs, où les gens lisaient le Coran, ce qui lui apporta de la richesse. Puis il l'emmena au Caire et s'y installa. Il mourut lorsque l'enfant avait un an ; le mari de sa mère, le cheikh Sharaf al-Din Isa al-Maghribi — le récitateur du Coran à la mosquée Tulani — épousa et éleva sa mère, et il devint connu sous le nom d'Ibn al-Mullaq, et il lui récita le Coran, qui était alors le chef {cite:shadharat-dhahab 7/44} {cite:durar-kamina-jil-1993 dhayl p. 121}.
+## Demandes et enseignements
+Il entendit Abu al-Fath ibn Sayyid al-Nas, al-Mashtuli, Ibn al-Is'ardi et ses compagnons Ibn Abd al-Da'im. Il obtint son diplôme en hadith avec Zayn al-Din al-Rahbi et Alaa al-Din Mughaltai. Il se rendit à Damas en 777 H, où il étudia auprès des compagnons ultérieurs al-Fakhr ibn al-Bukhari, excella, délivra des fatwas et enseigna. Taj al-Din al-Subki rédigea un commentaire sur les commentaires concernant al-Minhaj {cite:shadharat-dhahab 7/44} {cite:durar-kamina-jil-1993 dhayl pp. 121-122}.
+## Examens et classification
+Il fut jugé en 780 H dans l'affaire Barquq et du prince Baraka, emprisonné dans une écurie, puis libéré grâce à la médiation d'Akmal al-Din al-Babarti et Siraj al-Din al-Balqini, et ne fut pas poursuivi par la suite. Il resta chez lui et se consacra au travail et à l'écriture jusqu'à ce que ses œuvres atteignent environ trois cents, dont la plupart furent brûlées peu avant sa mort, y compris son commentaire sur al-Bukhari en vingt volumes. {cite:durar-kamina-jil-1993 dhayl pp. 122-123}.
+## Sa mort
+Son état changea dans l'au-delà, si bien que son fils Nur al-Din Ali le retint jusqu'à sa mort le sixième jour du rabbin al-Awwal en 804 H au Caire, et fut enterré avec son père dans la cour soufie à l'extérieur de Bab al-Nasr {cite:shadharat-dhahab 7/45}.
 
 ## Dans le fichier d'autorité Biblissima
-Le dossier d'autorité Biblilissima français mentionne cette personne sous l'identifiant Q106028 sous la forme « ʿUmar ibn ʿAlī Sirāǧ al-Dīn Abū Ḥafṣ Ibn al-Mulaqqin (1323-1401) », ce formulaire incluant les années de naissance et de décès telles que le dossier. {cite:biblissima Q106028}
+Le document de référence français Biblissima mentionne ce drapeau sous l'identifiant Q106028 sous la forme du nom « ʿUmar ibn ʿAlī Sirāǧ al-Dīn Abū Ḥafṣ Ibn al-Mulaqqin (1323-1401) », et son format inclut les années de naissance et de décès telles que listées dans le dossier. {cite:biblissima Q106028}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique qu'il s'agit d'Abu Hafs Umar ibn Ali ibn Ahmad al-Ansari al-Shafi'i, connu sous le nom d'Ibn al-Mulqin, un érudit égyptien des hadiths et expert juridique qui a vécu chez lui, né en 723 {cite:islamenc 108/10339}.

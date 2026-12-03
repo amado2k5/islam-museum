@@ -2,11 +2,11 @@
 id: person/ibn-al-khadiba
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-al-khadiba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-al-khadiba.md}
 ---
 ## Résumé
-Abu Bakr Ibn al-Khadiba Muhammad b. Ahmad b. 'Abd al-Baqi al-Baghdadi, le hafiz, bienfaiteur de Bagdad ; il transmit d'Abu Bakr al-Khatib et Ibn al-Muslima et leur lignée, et se rendit en Syrie — de haut rang, critique et homme érudit, aimé de tous pour sa piété, son humilité et sa précipitation à répondre à leurs besoins, avec une belle récitation. {cite:shadharat-dhahab p. 393}
+Abu Bakr ibn al-Khudaybah Muhammad ibn Ahmad ibn Abd al-Baqi al-Baghdadi, un Hafiz et philanthrope originaire de Bagdad ; il fut transféré d'Abu Bakr al-Khatib et d'Ibn al-Maslama avec leurs classes, et voyagea en Syrie — homme de haut rang, critique et érudit, aimé de tous pour sa piété, son humilité, sa rapidité de dévouement à leurs besoins et sa belle prononciation. {cite:shadharat-dhahab p. 393}
 
-## Les critiques à son égard
-Ibn Tahir dit : nul au monde n'a récité le hadith mieux que lui ; al-Fasihi dit : Je n'ai vu aucun muhaddith plus fort en lugha qu'Ibn al-Khadiba. Il mourut en Rabi' I 489. {cite:shadharat-dhahab p. 393}
+## Critiques de ce projet
+Ibn Tahir dit : Personne dans le monde ne narre mieux les hadiths que lui ; Al-Fasihi dit : Je n'ai jamais vu un érudit des hadiths plus fort en langue qu'Ibn al-Khudaybah. Il mourut à Rabi' al-Awwal en 489. {cite:shadharat-dhahab p. 393}

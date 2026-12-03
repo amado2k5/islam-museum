@@ -2,14 +2,14 @@
 id: person/hormizd-i-ibn-shapur
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/hormizd-i-ibn-shapur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/hormizd-i-ibn-shapur.md}
 ---
 
 ## Vue d'ensemble
-Hormizd ibn Shapur, roi des Perses sassanides. Al-Tabari le mentionne sous le titre « Le règne d'Hormizd ibn Shapur ». {cite:tabari-tarikh-abu-al-fadl j.2 p.51}
+Hormizd ibn Shapur, roi de la Perse sassanide. Al-Tabari l'appela « Le règne d'Hormizd ibn Shapur ». {cite:tabari-tarikh-abu-al-fadl j.2 p.51}
 
-Al-Tabari, à ce stade, donne ce qui est dit sur les années de son règne et de ses affaires. Les détails de son gouvernement nécessitent une source supplémentaire.
+À ce stade, al-Tabari présente ce qui est dit sur ses années de règne et ses affaires. Les détails de son règne nécessitent des sources supplémentaires.
 
 ## À al-Dinawari
-[[person/abu-hanifa-al-dinawari|Al-Dinawari]] raconte qu'Hormizd, fils de Shapur, attrapa Mani, l'écorcha, le bourra de paille et le pendit à la porte de Jundaysabur, toujours appelée la Porte de Mani, traqua et tua ses partisans, et régna trente ans. {cite:akhbar-tiwal-amir p. 47} L'éditeur note dans une note de bas de page que Mani fut mis à mort sous Bahram. {cite:akhbar-tiwal-amir p. 47}
+[[person/abu-hanifa-al-dinawari|Al-Danawari]] Il raconta qu'Hormizd, fils de Shapur, captura Mani, l'écorcha, le remplit de paille, le suspendit à la porte de Gondaisapur, toujours appelée porte Mani, poursuivit et tua ses partisans, et régna pendant trente ans. {cite:akhbar-tiwal-amir p. 47} L'éditeur note dans la marge que Mané fut exécuté sous le règne de Bahram. {cite:akhbar-tiwal-amir p. 47}

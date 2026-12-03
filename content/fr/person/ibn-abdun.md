@@ -2,20 +2,20 @@
 id: person/ibn-abdun
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-abdun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-abdun.md}
 ---
 
-Muhammad ibn Ahmad ibn Abdun al-Tujibi était un écrivain et juriste de Séville qui vécut dans la seconde moitié du 5e/11e siècle, assez longtemps pour assister à la fin du règne d'al-Mu'tamid et à la période almoravide. On sait très peu de choses sur sa vie : aucune des sources lues ne donne de date de naissance ou de décès précise, et la tradition du catalogue date sa mort à 529 H (1134/35 ap. J.-C.) {cite:wikipedia-ibn-abdun-ar}{cite:garcia-sanjuan-ibn-abdun-2008}.
+Muhammad ibn Ahmad ibn Abdun al-Tujibi était un écrivain et juriste andalou originaire de Séville, qui vécut dans la seconde moitié du Ve siècle de l'A.-H. (XIe siècle apr. J.-C.), témoin de la fin du règne d'al-Mu'tamid ibn Abbad et de l'arrivée des Almoravides en Andalousie. Les informations restantes sur sa vie sont très limitées ; les dates de sa naissance et de sa mort ne sont pas confirmées par des sources fiables, et la tradition de l'index mentionne sa mort en 529 H (1134 AD). {cite:wikipedia-ibn-abdun-ar}{cite:garcia-sanjuan-ibn-abdun-2008}.
 
-## Le traité sur la justice et l'hisba
+## Un traité sur la justice et la hisbah
 
-Son unique ouvrage solidement attribué est le Risala fi'l-qada' wa'l-hisba (Traité sur la justice et l'inspection du marché), l'un des plus anciens manuels de hisba – la régulation des marchés et des mœurs publiques – dans al-Andalus. Lévi-Provencal l'a édité en 1955 dans son recueil de trois traités de hisba andalous, et une édition de Dar Ibn Hazm est parue en 2009. Le traité décrit Séville almoravide, y compris ses règles pour les communautés juives et chrétiennes protégées, qu'Alejandro Garcia-Sanjuan a analysées dans une étude de 2008 {cite:wikipedia-ibn-abdun-ar}{cite:garcia-sanjuan-ibn-abdun-2008}.
+La seule œuvre qui lui est définitivement liée est « Traité sur la justice et l'hisbah », l'un des plus anciens ouvrages que nous possédons dans la littérature sur la hisbah, l'organisation du marché et l'étiquette judiciaire en Andalousie. Ce traité a été édité par l'orientaliste Lévi-Provençal et publié en 1955 dans le cadre des « Trois traités andalous sur l'éthique de l'Hisbah et de l'Hisbah », qui a ensuite été réimprimé par Dar Ibn Hazm en 2009. Ce traité traite des conditions de Séville durant l'ère almoravide, y compris les verdicts de dhimmi étudiés par García-Sanjuan dans un article évalué par des pairs en 2008 {cite:wikipedia-ibn-abdun-ar}{cite:garcia-sanjuan-ibn-abdun-2008}.
 
-## Était-il un qadi ?
+## Est-il juge ?
 
-Ibn Abdun est souvent qualifié de qadi, mais Garcia-Sanjuan rapporte l'argument de Pedro Chalmeta selon lequel il n'a peut-être jamais occupé cette fonction – qu'il n'était qu'un candidat à la qadirie. Ce document le décrit donc comme le juriste qui écrivait sur la justice et sur l'hisba, sans affirmer qu'il a servi comme juge {cite:garcia-sanjuan-ibn-abdun-2008}.
+Ibn Abdoun est parfois qualifié de juge, mais des études universitaires citent Pedro Chalemita qui affirma que cet homme n'occupait peut-être pas réellement le poste de juge mais était candidat à ce poste ; plus précisément, il est décrit comme un expert juridique doté d'une mission judiciaire et d'une mission de la hisbah, sans être certain qu'il ait occupé ces fonctions {cite:garcia-sanjuan-ibn-abdun-2008}.
 
-## Pas le poète de l'Abduniyya
+## Différences avec le poète qui a écrit « Al-Abduniya »
 
-Il ne faut pas le confondre avec Abd al-Majid ibn Abdun, le poète de cour de Badajoz dont Abduniyya qasida déplore la chute des Banu al-Afta : un homme différent, avec un nom complet, une ville et une profession différents, qui ne porte que le nom d'Ibn Abdun. Un troisième homonyme, Muhammad ibn Abdun al-Jabali, était médecin et mathématicien. Ce document ne porte que sur le juriste sévillen et l'auteur hisba {cite:wikidata-ibn-abdun}{cite:garcia-sanjuan-ibn-abdun-2008}.
+L'auteur de cette note ne doit pas être assimilé à Abdul Majid bin Abdoun, poète du palais de Badaj et auteur du célèbre « Poème Abduniyya » dans l'élégie d'État Banu al-Aftas ; il était une autre personne portant le même nom, mais différait de lui par son nom complet, sa ville et sa profession. Il était également différent de Muhammad bin Abdoun al-Jabali, médecin et athlète. L'auteur de cette note était un juriste d'Ishbili qui n'écrivait que des traités sur la hisbah {cite:wikidata-ibn-abdun}{cite:garcia-sanjuan-ibn-abdun-2008}.

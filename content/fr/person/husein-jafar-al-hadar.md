@@ -2,29 +2,29 @@
 id: person/husein-jafar-al-hadar
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/husein-jafar-al-hadar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/husein-jafar-al-hadar.md}
 ---
 
 ## Résumé
 
-Husein bin Ja'far Al Hadar est un prédicateur et écrivain indonésien, né le 21 juin 1988 à Bondowoso, Java oriental {cite:wikipedia-husein-jafar-al-hadar-id}, d'ascendance maludaise-arabe hadhrami{cite:wikipedia-husein-jafar-al-hadar-id}. Il a étudié l'aqidah et la philosophie islamique, puis l'exégèse coranique, à l'UIN Syarif Hidayatullah Jakarta{cite:wikipedia-husein-jafar-al-hadar-id}, et est devenu connu sous le nom de « bib millénaire » grâce à son canal Jeda Nulis et à un style de prédication calme adressé aux jeunes{cite:wikipedia-husein-jafar-al-hadar-id}.
+Hussein bin Jaafar Al-Hadar est un prédicateur et écrivain indonésien, né le 21 juin 1988 à Bondusu, Java oriental{cite:wikipedia-husein-jafar-al-hadar-id}, et il est originaire de l'Arabe Hadrami Madurai{cite:wikipedia-husein-jafar-al-hadar-id}. Il a étudié le credo islamique et la philosophie, puis le tafsir et les sciences coraniques à l'Université islamique Sharif Hidayatullah à Jakarta.{cite:wikipedia-husein-jafar-al-hadar-id}, et il devint célèbre sous le surnom « Al-Habib Al-Alfi » et sa chaîne « Jaida Nolis », avec un style calme de da'wah destiné aux jeunes{cite:wikipedia-husein-jafar-al-hadar-id}.
 
-## Éducation et éducation
+## Jeunesse et éducation
 
-Al Hadar a étudié au YAPI pesantren à Bangil, Pasuruan, un internat qui enseigne ouvertement l'école chiite comme l'une des écoles étudiées par ses élèves {cite:wikipedia-husein-jafar-al-hadar-id}. Il a obtenu une licence en aqidah et philosophie islamique à l'UIN Syarif Hidayatullah Jakarta, puis une maîtrise en Coran et en études de tafsir à la même université {cite:wikipedia-husein-jafar-al-hadar-id}.
+Al-Hadar étudia à l'Institut Yapi à Bangil, Basarouan, une institution qui enseignait ouvertement le chiite parmi les écoles de pensée encadrées par ses étudiants{cite:wikipedia-husein-jafar-al-hadar-id}. Il a obtenu une licence en credo islamique et philosophie à l'Université d'État Sharif Hidayatullah à Jakarta, suivie d'un master en interprétation coranique et sciences de ses sciences à la même université{cite:wikipedia-husein-jafar-al-hadar-id}.
 
 ## Carrière et écriture
 
-Al Hadar a commencé à écrire pour des médias indonésiens tels que Kompas, Tempo et Jawa Pos, puis s'est tourné vers la prédication numérique, fondant la chaîne Jeda Nulis (« pause d'écriture ») sur YouTube en 2018{cite:wikipedia-husein-jafar-al-hadar-id}. Ses prédications appellent à la tolérance et à la modération religieuse et s'adressent aux jeunes dans leur propre langue, et il a collaboré avec le collectif comique Majelis Lucu Indonesia sur la série « Pemuda Tersesat » (« jeunesse perdue ») {cite:wikipedia-husein-jafar-al-hadar-id}. Il dirige l'Académie de culture islamique de Jakarta et a fondé la fondation de santé mentale Rumah Cahaya {cite:wikipedia-husein-jafar-al-hadar-id}.
+Al-Hadar a commencé à écrire pour des médias indonésiens tels que Kompass, Tampo et Java Boss, puis s'est tourné vers le plaidoyer numérique et a fondé en 2018 la chaîne YouTube « Jaida Knowles » (Pause Menulis){cite:wikipedia-husein-jafar-al-hadar-id}. Dans son discours, il a appelé à la tolérance religieuse et à la modération, a dialogué avec les jeunes dans des langues proches d'eux et a collaboré avec le groupe comique « Lucho Indonesia Council » dans la série « The Lost Youth ».{cite:wikipedia-husein-jafar-al-hadar-id}. Il dirige l'Académie de la culture islamique de Jakarta et a fondé la Fondation de santé mentale 'Beit Al-Noor'{cite:wikipedia-husein-jafar-al-hadar-id}.
 
-## Livres
+## Publications
 
-Parmi ses livres figurent Refreshing Our Islam, My Child Was Killed by Israel, « Mazhab » Islam de Fadlullah, God Is in Your Heart — son plus connu — et The Art of Seducing God {cite:wikipedia-husein-jafar-al-hadar-id}.
+Parmi les livres d'Al-Hadar figurent : « Renouvelons notre islam », « Mon fils a été tué par Israël », « L'islam est l'école de la miséricorde de Dieu », « Dieu dans ton cœur », le plus célèbre, et « L'art de la tentation de Dieu ».{cite:wikipedia-husein-jafar-al-hadar-id}.
 
-## Impact et audience
+## Impact et public
 
-Al Hadar compte parmi les prédicateurs numériques les plus en vue d'Indonésie : sa chaîne Jeda Nulis comptait environ 1,69 million d'abonnés dans les données des chaînes en mars 2026, et environ 6,5 millions de comptes Instagram le suivaient dans les chiffres de presse de 2024–25 — des chiffres de plateforme qui changent constamment et ne sont pas présentés par le musée comme des faits fixes {cite:wikipedia-husein-jafar-al-hadar-id}.
+Al-Hadar est considéré comme l'un des principaux défenseurs indonésiens des plateformes numériques ; sa chaîne « Jaida Nolis » compte environ 1,69 million d'abonnés selon ses données de profil en mars 2026, suivie d'environ 6,5 millions de comptes Instagram selon les données de presse de 2024 à 2025, qui changent constamment de numéros de plateforme et ne sont pas fournies par les musées avec des données fixes{cite:wikipedia-husein-jafar-al-hadar-id}.
 
 ## Références
 
