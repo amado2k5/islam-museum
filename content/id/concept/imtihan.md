@@ -2,12 +2,12 @@
 id: concept/imtihan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/imtihan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/imtihan.md}
 ---
 ## Definisi
-Pekerjaan adalah bentuk linguistik profesi, yaitu pelayanan, dan pekerjaan berarti menggunakan atau membuatnya vulgar. Ahli hukum menggunakannya dalam dua arti: profesionalisme dan vulgaritas, yaitu kegagalan untuk memelihara, mengedarkan, dan menggunakan sesuatu dalam pekerjaan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3380}
-Itu berbeda dengan penghinaan dan penghinaan; merendahkan adalah penghinaan, dan penghinaan tidak memiliki makna dalam penghinaan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3380}
+Imtihan, yang berasal dari akar kata "kerja" atau "layanan," merujuk pada penggunaan atau erosi sesuatu. Para ahli hukum menggunakannya dalam dua arti: perdagangan (profesionalisme) dan riba (ibtidhal), yang terakhir berarti bukan untuk mencegah penggunaan sesuatu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3380}
+Ini berbeda dengan penghinaan, yang dianggap tidak berharga. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3380}
 
-## Kesimpulan Keseluruhan
-Seorang Muslim diwajibkan dalam situasi seperti Jumat, Idul Fitri, atau shalat berjamaah untuk mengenakan pakaian selain yang sesuai dengan profesinya, berdasarkan hadits: "Tidak ada di antara kalian yang boleh membeli dua pakaian untuk hari Jumat kecuali pakaian profesinya." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3380}
+## Putusan
+Pada hari Jumat, yang merupakan hari libur dan pertemuan, ia diminta mengenakan pakaian selain pakaian kerja, menurut hadits yang menyarankan membeli dua pakaian pada hari Jumat selain pakaian kerjanya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3380}

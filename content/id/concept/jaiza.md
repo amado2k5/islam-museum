@@ -2,16 +2,16 @@
 id: concept/jaiza
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/jaiza.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/jaiza.md}
 ---
-## Ringkasan
-Menurut Al-Baladhuri, hadiah ini adalah hadiah yang diberikan oleh pemimpin kepada mereka yang berani melakukan sesuatu yang tidak menyenangkan. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Di Baldury, *Giza* (hadiah) adalah hadiah yang diberikan oleh pemimpin kepada mereka yang menjalankan misi sulit. {cite:futuh-buldan-maarif-1407}
 
-## Hal pertama yang kamu sebutkan
-Diceritakan bahwa hari pertama hadiah itu dinamai adalah ketika [[person/al-hajjaj-ibn-yusuf|para peziarah]] Qatan bin Qubaysa bin Mukhariq al-Hilali menjadi ksatria dan Kerman. Dia sampai di sebuah sungai yang pemiliknya tidak bisa menyeberangi, maka dia berkata: Siapa pun yang diizinkan mendapat seribu dirham. Mereka menjualnya dan membayar harga itu. {cite:futuh-buldan-maarif-1407}
+## Kapan nama pertama kali muncul
+Perlu disebutkan bahwa hari pertama nama *Hadiah* digunakan adalah hari itu [[person/al-hajjaj-ibn-yusuf|Peziarah]] Qatn bin Qiblah bin Mukhayriq Al-Hilali diangkat menjadi gubernur Persia dan Kerman. Ia sampai di sungai yang tidak bisa diseberangi oleh teman-temannya, sambil berkata: "Siapa pun menyeberang menerima seribu dirham." Mereka menyeberang dan menepati janjinya. {cite:futuh-buldan-maarif-1407}
 
-Al-Ja'af ibn Hakim membacakan sebuah ayat yang berarti bahwa merekalah yang menetapkan hadiah dalam Ma'ad. {cite:futuh-buldan-maarif-1407}
+Al-Ju'f ibn Hakim membacakan sebuah ayat yang berarti bahwa merekalah yang menetapkan ganjaran di antara para guru. {cite:futuh-buldan-maarif-1407}
 
-## Tidak memerlukan sumber daya tambahan
-Berita berasal dari satu sumber dan tidak mencantumkan tanggal. Sumber tambahan diperlukan.
+## Apa yang tidak disebutkan di sini
+Laporan berasal dari satu sumber dan tidak memuat tanggal. Sumber tambahan diperlukan.

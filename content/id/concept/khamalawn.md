@@ -2,23 +2,23 @@
 id: concept/khamalawn
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/khamalawn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/khamalawn.md}
 ---
 ## Kata kerja dan Properti
-Obat ini tidak diminum dalam apa pun, melainkan digunakan dari luar, dan di antara komunitas dari luar, serta dalam pencahar yang berasal dari perban {cite:canon-ibn-sina-print-v1 p.717}
+Obat ini sama sekali tidak diminum, tetapi digunakan secara eksternal, dan di antara obat disinfektan yang digunakan secara eksternal, serta di antara kompres lunak dan terlarut {cite:canon-ibn-sina-print-v1 p.717}
 
 ## Ornamen
-Pelapisan pada vitiligo {cite:canon-ibn-sina-print-v1 p.717}
+Berlaku untuk vitiligo. {cite:canon-ibn-sina-print-v1 p.717}
 
-## luka
-Obat ini digunakan untuk kudis dan kudis, serta digunakan untuk merawat luka pemakan {cite:canon-ibn-sina-print-v1 p.717}
+## tukak lambung
+Oleskan pada kulit dan jamur, lalu tutup luka makanan dengan bentuk kompres {cite:canon-ibn-sina-print-v1 p.717}
 
-## Organ makanan
-Ikan ini diberikan sebagai minuman dari asal-usul air putih, yang menguntungkan orang yang mencari hujan {cite:canon-ibn-sina-print-v1 p.717}
+## Organ nutrisi
+Akar putih diberikan bersama anggur, dan yang memiliki manfaat menghangatkan cangkang {cite:canon-ibn-sina-print-v1 p.717}
 
 ## Membahas Anggota
-Asal-usul putih dari itu membunuh cacing {cite:canon-ibn-sina-print-v1 p.717}
+Akar varietas putihnya membunuh cacing mati {cite:canon-ibn-sina-print-v1 p.717}
 
 ## toksin
-Dalam 'Al-Aswad' (yang hitam) memuat sesuatu seperti 'pertempuran'; sebuah transmisi yang dikaitkan dengan buku tanpa metode {cite:canon-ibn-sina-print-v1 p.717}
+Dalam versi gelapnya, ada sesuatu yang mematikan; sebuah laporan yang dikaitkan dengan buku ini, tanpa metode apa pun {cite:canon-ibn-sina-print-v1 p.717}

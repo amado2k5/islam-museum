@@ -2,9 +2,9 @@
 id: concept/ikhlas
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/concept/ikhlas.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/ikhlas.md}
 ---
 ## Ringkasan
 Ketulusan ada di [[person/al-ghazali-abu-hamid|Al, Ghazali]] Membebaskan diri dari segala kekotoran, baik kecil maupun banyak, sehingga niat untuk mendekatkan diri kepada Allah menjadi murni, tanpa meninggalkan motif lain. {cite:ihya-shamela-dar-al-marifa p. 8137} Bab kedua dari buku 'Niat, Ketulusan, dan Kebenaran di Kawasan Orang yang Diselamatkan' didedikasikan untuknya. [[work/ihya-ulum-al-din|Menghidupkan Kembali Ilmu Agama]], menyebutkan kebajikannya, realitasnya, kata-kata para sheikh tentang dirinya, tingkat penderitaan yang menimpanya, dan keputusan atas perbuatan korup. {cite:ihya-shamela-dar-al-marifa p. 8117}
@@ -60,3 +60,6 @@ Ketulusan adalah berbuat baik karena Tuhan mencintainya, bukan dipuji oleh orang
 ## Catatan untuk Peneliti
 - Teks dari file disertakan, dan nomor halaman bukanlah file cetak.
 - Penilaian atas hadis dikaitkan dengan al-Iraqi di pinggir edisi, bukan museum.
+
+## Dalam Ensiklopedia Konten Islam
+Kartu ini menyajikan ketulusan sebagai salah satu aspek terbesar agama, karena didasarkan pada penerimaan perbuatan, dan menjadi jelas bahwa esensinya adalah bahwa hamba berusaha mendekatkan diri kepada Tuhan hanya melalui tindakannya, tanpa pamer, mencari reputasi, atau pujian dari orang lain. Kartu ini dianggap sebagai cabang iman. {cite:islamenc 114/22392}

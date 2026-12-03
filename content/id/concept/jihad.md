@@ -2,8 +2,8 @@
 id: concept/jihad
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/jihad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/jihad.md}
 ---
 
 ## Ringkasan
@@ -25,3 +25,6 @@ Pengkhianatan, pencurian, dan mutilasi dilarang, dan para ahli hukum mengizinkan
 ## Pengepungan dan Gencatan Senjata
 
 Jika Imam mengepung sebuah benteng, ia harus mempertahankannya sampai keluarganya menyerah, atau mereka memberikan uang atau menerima perintah yang benar. Rekonsiliasi tidak diperbolehkan kecuali untuk jangka waktu tertentu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6612} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6613} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6623}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu ini mendefinisikan jihad sebagai usaha penuh untuk melawan kaum kafir, baik untuk memasuki agama Allah dan menjadikan firman Allah sebagai yang utama, atau untuk mengusir mereka agar tidak melanggar Muslim dan tanah mereka, serta menghitung mereka sebagai salah satu umat beriman. {cite:islamenc 114/22401}
