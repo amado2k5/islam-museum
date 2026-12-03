@@ -2,11 +2,11 @@
 id: person/sharaf-al-din-ibn-mana
 lang: fr
 source_lang: en
-translators: ['Claude (claude-fable-5-2), draft translation']
-provenance: {generated_by: 'Claude Code subagent (spanish lane, records the document services could not return intact)', model: claude-fable-5-2, run: claude-fr-2026-11-19, source: content/en/person/sharaf-al-din-ibn-mana.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sharaf-al-din-ibn-mana.md}
 ---
 ## Résumé
-Abu'l-Fadl Ahmad, fils du grand cheikh Kamal al-Din Abu'l-Fath Musa ibn Shaykh Radi al-Din Abu'l-Fadl Yunus ibn Man'a — originaire d'Irbil — juriste shafi'ite. Il écrivit un beau commentaire du *Tanbih* en fiqh et abrégea deux fois l'*Ihya' 'ulum al-din*, en un grand et un petit abrégé. Il occupa la chaire d'enseignement de la madrasa d'al-Malik al-Mu'azzam à Irbil à partir du début de Shawwal 610, puis il se rendit à Mossoul en 617 et la madrasa Qahiriyya lui fut confiée. {cite:wafayat-ayan}
+Abu al-Fadl Ahmad ibn al-Sheikh al-Azim Kamal al-Din Abu al-Fath Musa ibn al-Sheikh al-Radi al-Din Abu al-Fadl Yunus ibn Mina — originaire d'Irbil — était un juriste shafi. Il rédigea un commentaire remarquable sur *Al-Tanbih* dans le domaine du droit et résuma *Ihya 'Alam al-Din* à deux reprises, avec des exemples majeurs et mineurs dans chacune. Il occupa des postes d'enseignant à l'école du roi al-Mu'azzam à Erbil dès le début de Shawwal en 610, puis déménagea à Mossoul en 617 et fut affecté à l'école du Caire. {cite:wafayat-ayan}
 
-## À son sujet
-Ibn Khallikan a dit : j'assistais à sa leçon quand j'étais enfant, et je n'ai jamais vu personne donner des leçons comme lui — il comptait parmi les ornements de l'existence. {cite:wafayat-ayan}
+## À lui
+Ibn Khallikan a dit : J'assistais à ses cours quand j'étais enfant, et je n'ai jamais vu quelqu'un donner des cours comme lui — c'est un ornement de l'existence. {cite:wafayat-ayan}

@@ -2,12 +2,12 @@
 id: person/sayyar-al-nabbaji
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/sayyar-al-nabbaji.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sayyar-al-nabbaji.md}
 ---
 ## Résumé
-Sayyar al-Nabbaji pleura, criait Dieu, et pleurait pour Dieu pendant soixante ans. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] lui fait une mention dans le dixième volume de [[work/hilyat-al-awliya|Hilyat al-Awliya]], imprimé numéro 541, séquence 542, à la page 166. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/166}
+Siyar al-Nabaji, la pétition en pleurs et en pleurs qui s'éloigne, en pleurs depuis soixante ans. Traduit par lui [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Dans la dixième partie "[[work/hilyat-al-awliya|Ornement pour saint]]» (Biographie imprimée 541) à la page 166, ordre 542. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/166}
 
-## Une vision du paradis
-Ahmad ibn Masruq raconte que Sayyar al-Nabbaji, qui avait pleuré pour Dieu pendant soixante ans, dit : une nuit, j'ai raté ma litanie, et alors que j'étais dans cet état, je me suis vu entrer au Paradis : une rivière coulait sur des perles et des bijoux, du musc sur ses rives, des dômes de perles et des châteaux d'or et de bijoux au bord de l'eau, et des jeunes filles sur le rivage disant : gloire à Celui glorifié en chaque lieu. Je leur ai demandé qui étaient, et ils ont dit : nous sommes la voix de la création des Miséricordieux. J'ai demandé pour qui ils étaient, et ils ont répondu en vers : pour un peuple qui se tient debout la nuit, parlant intimement avec le Seigneur des mondes, tandis que leurs soucis s'écoulent et que les gens dorment. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/166}
+## Vision du ciel
+Ahmad ibn Masruq raconta que Sayyar al-Nabaji avait dit, après soixante ans de pleurs : Une nuit, ma rose mourut. Quand j'étais comme ça, je vis comme si j'entrais au paradis, et une rivière coulait sur des perles et des perles, ses rives faites de musc pâle, et sur la berge il y avait un dôme de perles et des palais d'or et de bijoux. Et sur la berge, ils dirent : Gloire aux piscines partout. Je demandai : Qui êtes-vous ? Ils répondirent : Le Créateur du Très-Miséricordieux a maudit. J'ai dit : À qui connais-tu ? Ils ont dit dans le verset : Debout à pied la nuit, un peuple qui invoque le Seigneur de toutes les gardes, leurs inquiétudes se répandent quand les gens dorment. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/166}

@@ -2,13 +2,13 @@
 id: person/sayah-al-sindi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/sayah-al-sindi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sayah-al-sindi.md}
 ---
 ## Vue d'ensemble
-Sayah al-Sindi, un dirigeant originaire du Sind. Son rapport apparaît dans le contexte de la conquête d'al-Ahwaz dans le califat d' [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] {cite:umayyad-birth-to-fall-2006 p. 111}.
+Sayah al-Sindi, un dirigeant originaire du Sindh. Son rapport parut dans le contexte de la conquête d'Ahwaz sous le califat [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]] {cite:umayyad-birth-to-fall-2006 p. 111}.
 
-## Sa conversion et son peuple
-Il demanda [[person/abu-musa-al-ashari|à Abu Musa al-Ash'ari]] d'entrer avec son peuple dans l'islam, à condition qu'ils combattent les non-Arabes à ses côtés, et il leur accorda une allocation et un logement où ils le souhaiteraient. Abu Musa écrivit à Umar, qui accepta {cite:umayyad-birth-to-fall-2006 p. 111}.
+## Sa transformation et son peuple
+Tanya [[person/abu-musa-al-ashari|Abu Musa Al-Asharari]] Lui et son peuple adoptèrent l'islam à condition de combattre les non-Arabes à ses côtés, et il leur arrangea salaires et logements où ils le souhaitaient. Abu Musa écrivit une lettre à Umar, qui accepta {cite:umayyad-birth-to-fall-2006 p. 111}.
 
-Après la conquête, ils s'installèrent à Bassorah et devinrent alliés des [[group/banu-tamim|Banu Tamim]], dont beaucoup travaillèrent au trésor et à la change d'argent {cite:umayyad-birth-to-fall-2006 p. 111}.
+Après la conquête, ils s'installèrent à Bassorah et devinrent alliés [[group/banu-tamim|Bani Tamim]], beaucoup d'entre eux travaillent au trésor public et échangent de l'argent {cite:umayyad-birth-to-fall-2006 p. 111}.

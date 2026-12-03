@@ -2,21 +2,24 @@
 id: person/shaddad-ibn-aws
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/shaddad-ibn-aws.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/shaddad-ibn-aws.md}
 ---
 
 ## Résumé
-[[person/shaddad-ibn-aws|Shaddad ibn Aws]] ibn Thabit al-Khazraji, neveu de Hassan ibn Thabit, Abu Ya'la — ou on dit Abu Abd al-Rahman {cite:ibn-hajar-isaba p. 651}.
+[[person/shaddad-ibn-aws|Shaddad ibn Aws]] ibn Thabit al-Khazraji, neveu de Hassan ibn Thabit, Abu Ya'la, et dit aussi : Abu Abd al-Rahman {cite:ibn-hajar-isaba p.651}.
 
-## Sa lignée
-Abu Umar a dit que Malik l'appelait le cousin de Hassan ; il a été corrigé — il est le neveu de Hassan, pas son cousin. Ibn Hajar mentionne qu'Ibn al-Qasim a transmis de Malik « son cousin ou son neveu », doutant ; la raison est la seconde {cite:ibn-hajar-isaba p. 651}. Ibn al-Barqi dit que son père Aws ibn Thabit a été témoin de Badr et a été martyrisé à Uhud ; Bukhari a dit : On dit que Shaddad a été témoin de Badr, mais cela n'est pas établi {cite:ibn-hajar-isaba p. 651}.
+## Pourcentage
+Abu Umar a dit : Malik a dit : Il est le cousin de Hassan, et ses partisans le considèrent comme le neveu de Hassan, pas comme son cousin. Ibn Hajar mentionne qu'Ibn al-Qasim a rapporté de Malik qu'il est « son cousin ou son neveu » — il doute, et la seconde vision correcte est {cite:ibn-hajar-isaba p.651}. Ibn al-Barqi dit : Son père Aws ibn Thabit fut témoin de Badr et martyrisé par Uhud. Al-Bukhari dit : On dit que Shaddad fut témoin de Badr, mais cela n'est pas authentique. {cite:ibn-hajar-isaba p.651}.
 
-## Sa connaissance et sa patience
-Il relata à partir du Prophète et de Ka'b al-Ahbar {cite:ibn-hajar-isaba p. 651}. Ibn Abi Khaythama relate d'après Ubada ibn al-Samit : Shaddad ibn Aws était « de ceux qui avaient reçu connaissance et patience » {cite:ibn-hajar-isaba p. 651}. D'après Abu Hurayra : Shaddad était favorisé par deux traits — une expression claire lorsqu'il parlait et la maîtrise de soi lorsqu'il était en colère {cite:ibn-hajar-isaba p. 651}.
+## Connaissances et rêves
+Il a raconté à partir du Prophète et du Ka'b des Rabbins {cite:ibn-hajar-isaba p.651}. Ibn Abi Khaythama raconta dans Ubadah ibn al-Samit : Shaddad ibn Aws est « parmi ceux à qui on donne connaissance et patience ». {cite:ibn-hajar-isaba p.651}. Et d'après Abu Huraira : La vertu de la force est due qualités : la clarté lorsqu'on parle et la maîtrise de soi lorsqu'on est en colère {cite:ibn-hajar-isaba p.651}.
 
-## Le hadith de la restricité du monde
-Al-Tabarani raconte qu'il était avec le Messager de Dieu lorsque le Prophète a exhalé son dernier souffle, et qu'il lui a dit : « Qu'est-ce qui t'arrive, Shaddad ? » Il a dit : le monde s'est rétréci autour de moi. Il a dit : « Ce n'est pas de ta faute — la Syrie sera conquise et Bayt al-Maqdis sera conquis, et toi et ton fils après vous serez imams parmi eux, si Dieu le veut » {cite:ibn-hajar-isaba p. 652}.
+## Le discours mondial est très serré
+Al-Tabarani raconta qu'il était avec le Messager d'Allah lorsqu'il s'est livré, et il lui a dit : « Qu'est-ce qui ne va pas chez toi, Shaddad ? » Il a dit : Le monde m'a rétréci, alors il a dit : « Ce n'est pas ta responsabilité ; La Syrie sera conquise et Jérusalem sera conquise, et toi et tes descendants serez des chefs parmi eux après toi, si Dieu le veut. » {cite:ibn-hajar-isaba p.652}.
 
-## Sa résidence et sa mort
-Al-Baghawi a dit qu'il habitait à Hims {cite:ibn-hajar-isaba p. 652}. Ibn Sa'had a déclaré qu'il est mort en 58 H à soixante-quinze ans, homme de culte et d'efforts ; Abu Nu'aym a dit qu'il est mort en Palestine à l'époque de Mu'awiya ; Ibn Hibban a déclaré qu'il est enterré à Bayt al-Maqdis en l'an 58 H — ou qu'il est dit qu'il est mort en l'an 41 ou 64 H {cite:ibn-hajar-isaba p. 652}.
+## Résidence et décès
+Al-Baghawi a déclaré : Il vit à Homs {cite:ibn-hajar-isaba p.652}. Ibn Sa'd dit : Il mourut en 58 H à l'âge de soixante-quinze ans et avait dévotion et persévérance. Abu Nu'aym dit : Il mourut en Palestine à l'époque de Muawiyah. Ibn Hibban dit : Il fut enterré à Jérusalem en 58 H, et on dit qu'il mourut en 41 ou 64 H {cite:ibn-hajar-isaba p.652}.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique que sa kunya appartenait à Abu Ya'la et Abu Abd al-Rahman, et qu'il était un Ansari Najari Khazraji, l'un de leurs compagnons et érudits respectés. Il s'installa à Jérusalem et fit preuve de dévotion et de persévérance. Sa mort est enregistrée en l'an 58 H. {cite:islamenc 108/10195}.

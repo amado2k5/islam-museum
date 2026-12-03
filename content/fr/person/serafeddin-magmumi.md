@@ -2,29 +2,29 @@
 id: person/serafeddin-magmumi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/serafeddin-magmumi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/serafeddin-magmumi.md}
 ---
 
-# Sharaf al-Din Maghmumi
+# Sharafeddine Maghmoumi
 
-Şerafeddin Mağmumi (1860–1931, dates débattues) était un médecin et écrivain ottoman nommé par les articles parmi les fondateurs du Comité de l'Union et du Progrès, surtout connu pour ses mémoires de voyage sur ses années d'exil. {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr}
+Sharafeddine Maghmoumi (1860–1931, les deux dates sont contestées) était un médecin et écrivain ottoman mentionné dans les deux articles comme l'un des fondateurs de l'Association Union et du Progrès, et il devint célèbre pour ses mémoires de ses voyages durant son exil. {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr}
 
-## Vie
+## Sa vie
 
-Les deux articles à son sujet sont de courts extraits reposant sur les mêmes références, et tous deux indiquent sa naissance à Istanbul en 1860 et sa mort en 1931 ; le profil de Biyografya qui les accompagne, tiré de l'encyclopédie d'auteurs turcs d'İhsan Işık, ajoute qu'il s'installa au Caire et y mourut, et l'édition de ses propres mémoires rapporte qu'il servit comme médecin auprès du roi Farouk d'Égypte. Il fuya le régime hamidien pour Paris, comme d'autres exilés unionistes de son entourage, avant de faire du Caire son foyer. {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr}
+Les deux articles à son sujet sont brefs et utilisent les mêmes références, mentionnant tous deux sa naissance à Istanbul en 1860 et sa mort en 1931 ; le dossier « Biographie » qui en est la base, tiré de l'Encyclopédie des livres turcs d'Ihsan Eşık, ajoute qu'il s'est installé au Caire et y est décédé, et son édition biographique mentionne qu'il a travaillé comme médecin pour le roi Farouk, roi d'Égypte. Il a fui le régime d'Abdul Hamid II pour Paris, comme d'autres exilés de son cercle factionnel, avant de faire du Caire son foyer. {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr}
 
-## Le conflit de dates
+## Le différend entre ces deux dates
 
-Une seconde tradition indique des années différentes : le registre d'autorité du BnF, publié par Wikidata avec précision journalière, indique sa naissance le 9 novembre 1869 et sa mort le 20 juillet 1927, aux mêmes deux endroits, Istanbul et Le Caire. Le musée suit les articles 1860–1931 et enregistre les deux dates telles que débattues, l'alternative étant conservée dans le registre des données. {cite:wikidata-serafeddin-magmumi}
+Il existe un second document d'une autre année : les archives de l'Autorité de la Bibliothèque nationale française, que Wikidata conserve encore aujourd'hui, notant sa naissance le 9 novembre 1869 et sa mort le 20 juillet 1927, au même endroit, à Istanbul et au Caire. Le musée suit le récit des deux articles (1860–1931) et enregistre les deux dates comme contestées, avec des alternatives stockées dans des livres de données. {cite:wikidata-serafeddin-magmumi}
 
-## Œuvres
+## Ses œuvres
 
-Ses écrits sont voyage et observation : mémoires de voyages en Anatolie en 1898–99, un voyage syrien de 1896, voyages en Europe, et guide de Paris, ainsi que des travaux de recherche sur la peste et sur le Ramadan, des études rassemblées, poèmes et traductions que les articles répertorient. Ses mémoires furent republiées dans l'édition de Cahit Kayra sous le titre *Les Mémoires d'un médecin ottoman*. {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr}
+Ses écrits comprennent des voyages et observations : mémoires de voyages en Anatolie en 1898–1899, un voyage en Syrie en 1896, un voyage en Europe, un guide de Paris, ainsi que des recherches sur la peste et le Ramadan, ainsi que des études sur les recueils, poèmes et traductions racontés par les deux articles. Ses mémoires furent republiées avec des corrections critiques par Jahid Qayra sous le titre « Mémoires d'un médecin ottoman ». {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr}
 
-## Affiliation
+## A
 
-Aucune source n'indique une quelconque affiliation à son sujet. Les articles anglais et turc ne mentionnent rien d'une religion ou d'une école dans le texte ou la boîte d'information, et Wikidata ne rapporte aucune valeur religieuse à son objet, donc ce document n'en indique aucune. {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr} {cite:wikidata-serafeddin-magmumi}
+Il n'existe aucune source prouvant une quelconque affiliation. Les articles en anglais et en turc ne mentionnent ni religion ni doctrine dans le texte ou la boîte d'information, et Wikidata n'a aucune valeur religieuse pour ses éléments, donc ce document ne prouve rien. {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr} {cite:wikidata-serafeddin-magmumi}
 
 ## Sources
 

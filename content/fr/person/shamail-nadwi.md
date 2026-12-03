@@ -2,62 +2,62 @@
 id: person/shamail-nadwi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/shamail-nadwi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/shamail-nadwi.md}
 ---
-## Vue d'ensemble
-Shamail Ahmad Abdullah Nadwi est un érudit islamique, mufti et auteur indien, né le 7 juin 1998 à Srinagar, Jammu-et-Cachemire, Inde, et élevé à Kolkata, où il réside toujours. Il est diplômé du Darul Uloom Nadwatul Ulama à Lucknow, a fondé le Markaz al-Wahyain en ligne en 2021 et la Wahyain Foundation en 2024, et est devenu largement connu en décembre 2025 pour son débat académique public « Dieu existe-t-il ? » avec le poète et parolier Javed Akhtar au Constitution Club of India à New Delhi, diffusé sur YouTube et rapidement devenu viral. {cite:wikipedia-shamail-nadwi-en} {cite:wikipedia-shamail-nadwi-ar} {cite:muftishamail-official}
+## Résumé
+Shamail Ahmed Abdullah Al-Nadwi, érudit islamique indien, mufti et écrivain, est né le 7 juin 1998 à Srinagar, Jammu-et-Cachemire, en Inde, et a grandi à Kolkata, où il réside toujours aujourd'hui. Il a été diplômé de Dar Uloom pour la conférence des Ulama à Lucknow, fondé le « Al-Wahayin Center » pour l'enseignement islamique en ligne en 2021, et la « Al-Wahyayin Foundation » en 2024. Il a acquis une renommée mondiale en décembre 2025 grâce à son débat académique public « Dieu est-il vivant ? » avec le poète et auteur-compositeur Javed Akhtar au Indian Constitution Club à New Delhi, un débat diffusé sur YouTube et largement diffusé. {cite:wikipedia-shamail-nadwi-en} {cite:wikipedia-shamail-nadwi-ar} {cite:muftishamail-official}
 
-L'article Wikipédia en ourdou le décrit comme étant considéré, dans les cercles universitaires du sous-continent, comme affilié à la pensée sunnite, hanafite et deobandi, et l'infobox de l'article en anglais indique sa dénomination comme islam sunnite, sa jurisprudence comme hanafite et son mouvement comme étant deobandi et nadwi. {cite:wikipedia-shamail-nadwi-ur} {cite:wikipedia-shamail-nadwi-en}
+L'article Wikipédia en ourdou décrit Al-Nadwi comme étant considéré dans les cercles universitaires du sous-continent en lien avec la pensée sunnite hanafite et deobandi. La boîte d'information de l'article en anglais liste sa secte sous le nom d'« islam sunnite », sa jurisprudence comme « hanafite » et son mouvement comme « déobandi et nadwi ». {cite:wikipedia-shamail-nadwi-ur} {cite:wikipedia-shamail-nadwi-en}
 
-## Jeunesse et formation
-Il est né à Srinagar mais a principalement grandi à Kolkata, où s'est déroulée la majeure partie de sa première éducation et de son éducation ; ses origines familiales incluent des racines maternelles à Baramulla, au Jammu-et-Cachemire, et des racines paternelles à Kolkata. {cite:wikipedia-shamail-nadwi-en} {cite:wikipedia-shamail-nadwi-ar}
+## Jeunesse et éducation
+Nadwi est né à Sri Nadwi, mais son enfance et son éducation se déroulèrent principalement à Calcutta ; ses racines familiales maternelles viennent de Paramulla au Jammu-et-Cachemire, et du côté paternel de Calcutta. {cite:wikipedia-shamail-nadwi-en} {cite:wikipedia-shamail-nadwi-ar}
 
-Il a mémorisé le Coran au début de son adolescence, et sa première éducation religieuse s'est déroulée principalement à la maison auprès d'élèves tels qu'Ibtida Alam Nadwi et Nadeem Nadwi. Il a terminé sa scolarité jusqu'à la huitième année dans une école anglophone à Kolkata puis a réussi son examen d'études secondaires par l'enseignement ouvert. {cite:wikipedia-shamail-nadwi-en}
+Il a terminé la mémorisation du Coran au début de son adolescence et a reçu son éducation religieuse initiale à la maison auprès d'érudits tels qu'Alam Al-Nadwi et Nadim Al-Nadwi. Il a étudié à l'école d'anglais Al-Waseet jusqu'en huitième année, puis a terminé ses études secondaires par l'enseignement ouvert. {cite:wikipedia-shamail-nadwi-en}
 
-En 2015, il s'est inscrit au Darul Uloom Nadwatul Ulama à Lucknow, où il a terminé le programme Alimiyyah en 2017, puis une spécialisation en exégèse coranique (tafsir) et sciences coraniques en 2018–2019, suivie d'une formation formelle en ifta en 2019–2020, ce qui lui a valu le titre de mufti. {cite:wikipedia-shamail-nadwi-en} {cite:wikipedia-shamail-nadwi-ar}
+En 2015, il a rejoint Dar Al-Uloom pour la conférence Ulama à Lucknow, a terminé le programme « Al-Alamiyyah » en 2017, puis s'est spécialisé en Tafsir et en sciences coraniques entre 2018 et 2019, et a reçu une formation officielle à la délivrance de fatwas entre 2019 et 2020, gagnant le titre de Mufti. {cite:wikipedia-shamail-nadwi-en} {cite:wikipedia-shamail-nadwi-ar}
 
-De 2020 à 2022, il a mené un programme de deux ans intitulé Tahafut al-Malahidah, examinant la pensée philosophique occidentale et les critiques contemporaines de la religion, sous la supervision de Yasir Nadeem al Wajidi. {cite:wikipedia-shamail-nadwi-en}
+Entre 2020 et 2022, il a participé à un programme de deux ans intitulé « L'Incohérence de l'athéisme », où il a étudié la pensée philosophique occidentale et la critique religieuse contemporaine, sous la supervision de Yasser Nadim Al-Wajdi. {cite:wikipedia-shamail-nadwi-en}
 
-Après avoir terminé ses études islamiques formelles en Inde, il a poursuivi des études supérieures à l'Université islamique internationale de Malaisie, où il a été inscrit à des recherches doctorales en connaissances révélées islamiques et sciences humaines en 2025. {cite:wikipedia-shamail-nadwi-en} {cite:muftishamail-official}
+Après avoir terminé ses études islamiques en Inde, il a rejoint l'Université islamique internationale de Malaisie en tant que chercheur doctoral dans le domaine « Connaissances et humanités révélées », et y est resté inscrit jusqu'en 2025. {cite:wikipedia-shamail-nadwi-en} {cite:muftishamail-official}
 
-## Carrière et carrière
-En 2021, il a fondé Markaz al-Wahyain, une plateforme en ligne proposant des cours d'études coraniques, de hadiths, de jurisprudence islamique et de matières connexes, avec des programmes structurés pour les apprenants adultes. {cite:wikipedia-shamail-nadwi-en} {cite:muftishamail-official}
+## Carrière et œuvres
+En 2021, Al-Nadawi a fondé le « Centre Al-Wahayin », une plateforme éducative en ligne proposant des cours d'études coraniques, de Hadith, de fiqhtur islamique et de sujets connexes, avec des programmes organisés pour les adultes apprenants. {cite:wikipedia-shamail-nadwi-en} {cite:muftishamail-official}
 
-En 2024, il a fondé la Wahyain Foundation, une association à but non lucratif basée à Kolkata qui, selon les médias, se concentre sur des activités éducatives et aborde les questions liées à la religion et à l'athéisme à travers des programmes organisés, incluant des modules d'étude sur la pensée athée contemporaine. {cite:wikipedia-shamail-nadwi-en} {cite:muftishamail-official}
+En 2024, il a fondé la « Fondation Al-Wahyayin », une organisation à but non lucratif basée à Kolkata qui, selon des reportages médiatiques, se concentre sur des activités éducatives et aborde des questions liées à la religion et à l'athéisme à travers des programmes organisés, incluant une unité d'études sur la pensée athée contemporaine. {cite:wikipedia-shamail-nadwi-en} {cite:muftishamail-official}
 
-Il a servi comme khateeb à la mosquée Kobi Bagan à Kolkata, où il prononça des sermons et dirigea des séances coraniques de tafsir. {cite:wikipedia-shamail-nadwi-en}
+Il a travaillé comme prédicateur à la mosquée Bagan Coffee à Kolkata, où il prononçait des sermons et dirigeait des séances d'interprétation du Coran. {cite:wikipedia-shamail-nadwi-en}
 
-Son site officiel propose un service de fatwa, des cours structurés et des consultations individuelles dans des langues telles que l'ourdou, l'anglais et l'arabe, et présente ses livres et conférences. {cite:muftishamail-official}
+Leur site officiel propose des services de fatwa, des cours organisés et des consultations individuelles dans des langues telles que l'ourdou, l'anglais et l'arabe, ainsi que des livres et des leçons. {cite:muftishamail-official}
 
-## Le débat avec Javed Akhtar
-En août 2025, plusieurs organisations musulmanes, dont la Jamiat Ulema-e-Hind, se sont opposées à une invitation adressée à Javed Akhtar pour un programme littéraire organisé par l'Académie d'ourdou du Bengale occidental, liant ces objections aux opinions athées publiques d'Akhtar. La Wahyain Foundation, dirigée par Nadwi, a publiquement invité Akhtar à un débat sur l'existence de Dieu, et Nadwi aurait déclaré que la Fondation n'avait émis aucune menace et avait exprimé sa position par l'invitation. {cite:wikipedia-shamail-nadwi-en}
+## Débat avec Javed Akhtar
+En août 2025, des organisations islamiques, dont l'Association des chercheurs indiens, ont rejeté une invitation envoyée par l'Académie d'ourdou du Bengale occidental à Javed Akhtar pour un programme littéraire, liant cette objection à ses opinions athées déclarées. Les rapports indiquent que la Fondation Al-Wahyayin dirigée par Al-Nadwi a ouvertement invité Akhtar à débattre de l'existence de Dieu, et Al-Nadwi a déclaré que la fondation n'avait pas proféré de menaces et avait exprimé sa position en appelant à un tel débat. {cite:wikipedia-shamail-nadwi-en}
 
-En décembre 2025, le débat a eu lieu au Constitution Club of India à New Delhi, animé par le journaliste Saurabh Dwivedi ; il a duré près de deux heures, a été diffusé sur YouTube et a rassemblé plus de 1,5 million de vues en moins de six heures après sa sortie, selon des rapports médiatiques. {cite:wikipedia-shamail-nadwi-en}
+En décembre 2025, le débat s'est tenu au Indian Constitution Club à New Delhi, animé par le journaliste Saurabh Dwivedi, a duré près de deux heures et a été diffusé sur YouTube, atteignant plus d'un million et demi de téléspectateurs en moins de six heures après la publication, selon des rapports médiatiques. {cite:wikipedia-shamail-nadwi-en}
 
-La couverture de la BBC Urdu et du Deccan Chronicle a décrit cet échange comme un dialogue académique centré sur des questions philosophiques de métaphysique, de morale, de libre arbitre et de souffrance humaine : Nadwi soutenait que la question de l'existence de Dieu est métaphysique plutôt que scientifique, mettant l'accent sur la responsabilité morale, le libre arbitre et les limites du raisonnement empirique, tandis qu'Akhtar, d'un point de vue athée, remettait en question la justice divine à la lumière de la souffrance humaine, en particulier la mort d'enfants dans les zones de conflit. {cite:wikipedia-shamail-nadwi-en}
+La couverture de BBC Urdu et Deccan Chronicle décrivait cet échange comme un dialogue académique sur des questions philosophiques en métaphysique, éthique, libre arbitre et souffrance humaine ; Al-Nadwi considérait l'existence de Dieu comme quelque chose de métaphysique plutôt que scientifique, mettant l'accent sur la responsabilité morale, le libre arbitre et les limites du raisonnement empirique, tandis qu'Akhtar, de son point de vue athée, remettait en question l'idée de justice divine à la lumière de la souffrance humaine, en particulier la mort d'enfants dans les zones de conflit. {cite:wikipedia-shamail-nadwi-en}
 
-Nadwi a déclaré lors d'une interview qu'il avait reçu des messages de jeunes et de non-musulmans après le débat décrivant un regain d'intérêt pour les questions religieuses, ajoutant que, si certains individus ont signalé des changements personnels de croyance, aucune donnée officielle n'était disponible pour étayer des affirmations plus larges. {cite:wikipedia-shamail-nadwi-en}
+Dans une interview, Al-Nadwi a déclaré qu'après le débat, il avait reçu des messages de jeunes et de non-musulmans exprimant un regain d'intérêt pour les questions religieuses, ajoutant que certaines personnes avaient parlé de changements personnels dans leurs croyances sans données officielles éprouvant des affirmations plus larges. {cite:wikipedia-shamail-nadwi-en}
 
-## Livres
-Parmi ses œuvres figurent Masʾala-e-Ghulāmī aur Islām (« La question de l'esclavage et de l'islam »), revue par la revue ourdoue Hira Online en décembre 2024. {cite:wikipedia-shamail-nadwi-en}
+## Publications
+Parmi ses œuvres figure le livre « The Issue of the Slave and Islam », qui a été critiqué par le magazine ourdou « Hira Online » en décembre 2024. {cite:wikipedia-shamail-nadwi-en}
 
-## Positions et critiques
-Cette section doit être lue comme une présentation des différentes positions rapportées par les sources, et non comme un verdict du musée à leur sujet.
+## Position et critiques
+Cette section doit être lue comme une présentation de diverses positions citées dans des sources, et non comme un jugement du musée.
 
-Dans un article publié dans The Indian Express, le théoricien politique Yogendra Yadav a soutenu que présenter l'échange principalement comme un débat sur l'existence de Dieu risquait de détourner l'attention de questions qu'il jugeait plus pressantes dans l'Inde contemporaine, telles que la qualité intellectuelle et morale déclinante du leadership religieux et l'enchevêtrement de la religion avec le pouvoir politique, tout en exprimant le respect pour la civilité du débat et son large intérêt public. {cite:wikipedia-shamail-nadwi-en}
+Le théoricien politique Yogendra Yadav a écrit dans « Indian Express » que présenter la réunion comme un débat sur l'existence de Dieu pourrait initialement détourner l'attention de questions qu'il jugeait plus urgentes dans l'Inde contemporaine, telles que le déclin de la qualité intellectuelle et morale du leadership religieux et l'attachement croissant de la religion à l'autorité politique, tout en exprimant tout en respectant la politesse du débat et l'intérêt croissant qui y est porté. {cite:wikipedia-shamail-nadwi-en}
 
-Dans ce même journal, le scientifique et écrivain Gauhar Raza a défendu la pertinence du débat, le décrivant comme un exemple de désaccord public civil et mesuré et soutenant que la discussion publique sur l'existence de Dieu continue d'avoir une importance sociale là où la rationalité scientifique et les valeurs séculières sont confrontées à des défis. {cite:wikipedia-shamail-nadwi-en}
+Le chercheur et auteur Johar Reda a défendu l'importance du débat dans l'Indian Express, le décrivant comme un exemple de dissidence publique civilisée et cohérente, et il estime que le débat public sur l'existence de Dieu reste socialement important dans un contexte où la rationalité scientifique et les valeurs laïques sont confrontées à des défis. {cite:wikipedia-shamail-nadwi-en}
 
-Après sa visibilité médiatique accrue en décembre 2025, un extrait non daté de ses propos antérieurs a circulé sur les réseaux sociaux, dans lesquels il aurait exprimé des opinions théologiques mettant l'accent sur les principes religieux en lien avec la gouvernance et le droit, suscitant un débat médiatique plus large sur la liberté religieuse, les valeurs constitutionnelles et la laïcité en Inde. Un rapport de Khabargaon a indiqué qu'il remettait en question la priorité accordée aux institutions laïques au détriment du droit islamique et discutait de la question de savoir si les croyants devaient accepter des verdicts de justice en conflit avec la charia. {cite:wikipedia-shamail-nadwi-en}
+Après l'expansion de sa présence médiatique en décembre 2025, les réseaux sociaux ont diffusé des extraits non datés de ses déclarations antérieures révélant des points de vue théologiques affirmant les principes religieux et de la charia liés à la gouvernance et au droit, déclenchant des débats médiatiques plus larges sur la liberté religieuse ainsi que sur les valeurs constitutionnelles et laïques en Inde. Un rapport du site web « Khabargaon » a indiqué qu'il remettait en question la priorité des institutions laïques par rapport à la charia islamique et discutait de la question de savoir si les adeptes devaient accepter des décisions judiciaires contredisant la charia. {cite:wikipedia-shamail-nadwi-en}
 
-Le leader du Congrès Rajiv Shukla aurait critiqué ces propos, affirmant que la Constitution devait rester suprême, et l'Organisation des étudiants musulmans aurait déclaré que les opinions de Nadwi ne représentaient pas les musulmans indiens et étaient en contradiction avec les principes constitutionnels. {cite:wikipedia-shamail-nadwi-en}
+Le rapport citait le leader du parti du Congrès, Rajiv Shukla, qui critiquait cette déclaration, affirmant que la constitution devait rester primordiale, ainsi que la déclaration de l'organisation étudiante musulmane selon laquelle les opinions de Nadwi ne représentent pas les musulmans indiens et contredisent les principes constitutionnels. {cite:wikipedia-shamail-nadwi-en}
 
-Il a également été cité commentant le Pakistan, affirmant qu'il ne pouvait pas être considéré comme un État islamique en raison de ce qu'il a décrit comme le manque d'application effective de la loi islamique là-bas ; ces propos ont été discutés par des commentateurs en Inde et au Pakistan. {cite:wikipedia-shamail-nadwi-en}
+Il a également été cité commentant le Pakistan, affirmant que le pays ne peut pas être considéré comme un État islamique en raison du manque de véritable mise en œuvre de la charia là-bas, et des commentateurs en Inde et au Pakistan ont contesté cette affirmation. {cite:wikipedia-shamail-nadwi-en}
 
-## Portée
-Il maintient une présence active sur YouTube, Instagram et Facebook, discutant de sujets religieux, éthiques et philosophiques ; The Founder's Harvest a enregistré environ 720 000 abonnés sur sa chaîne YouTube (@muftishamail) en octobre 2026, un chiffre de plateforme qui change constamment. La couverture médiatique après le débat de décembre 2025 a noté une attention publique accrue portée à son contenu en ligne, en particulier sur l'athéisme et les questions religieuses contemporaines. {cite:wikipedia-shamail-nadwi-en}
+## Impact et public
+Al-Nadwi reste actif sur YouTube, Instagram et Facebook, où il aborde des sujets religieux, éthiques et philosophiques ; la chaîne YouTube (@muftishamail) du fondateur du musée comptait environ 720 000 abonnés en octobre 2026, un chiffre de plateforme qui continue d'évoluer. La couverture médiatique après le débat de décembre 2025 a noté un intérêt public accru pour son contenu, notamment en lien avec les discussions sur l'athéisme et les questions religieuses contemporaines. {cite:wikipedia-shamail-nadwi-en}
 
 ## Références
-- Les sources définies citées ci-dessus, enregistrées à `data/source/`.
-- Les traductions et corrections ultérieures de cet article nécessitent un examen périodique avec des dates de mise à jour claires.
+- Les sources mentionnées ci-dessus, qui sont enregistrées dans `data/source/`.
+- Les traductions et corrections ultérieures des articles nécessitent une révision périodique avec des dates de mise à jour claires.

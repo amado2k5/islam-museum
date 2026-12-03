@@ -2,40 +2,40 @@
 id: person/sher-ali-khan
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/sher-ali-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sher-ali-khan.md}
 ---
 ## Résumé
-Sher Ali Khan Barakzai (vers 1825 – 21 février 1879) fut émir d'Afghanistan après la mort de son père Dost Mohammad Khan le 9 juin 1863, jusqu'à son renversement en 1866, et fut rétabli sur le trône le 8 septembre 1868, régnant jusqu'à sa mort le 21 février 1879. {cite:wikipedia-sher-ali-khan-en}
+Sher Ali Khan Barakzaï (vers 1825 – 21 février 1879) fut l'émir d'Afghanistan après la mort de son père Dost Muhammad Khan le 9 juin 1863, jusqu'à sa destitution en 1866, puis reconquit le trône le 8 septembre 1868 et régna jusqu'à sa mort le 21 février 1879. {cite:wikipedia-sher-ali-khan-en} {cite:wikipedia-sher-ali-khan-ar}
 
-Son règne est rappelé pour ses tentatives de réforme du règne barakzaï, ainsi que pour la Seconde guerre anglo-afghane, qui mit fin à sa tentative de maintenir l'Afghanistan neutre entre les empires britannique et russe. {cite:wikipedia-sher-ali-khan-en}
+Cette époque rappelle les efforts de réforme du régime Barakzaï et la Seconde guerre anglo-afghane, qui mit fin à ses efforts pour maintenir la neutralité de l'Afghanistan entre les empires britannique et russe. {cite:wikipedia-sher-ali-khan-en}
 
-## Jeunesse et accession au pouvoir
-Sher Ali Khan naquit à Kaboul vers 1825 de Dost Mohammad Khan, un Pachtoun Barakzai et fondateur de la dynastie Barakzai, ainsi que de Bibi Khadija Begum, une femme Sadozai du clan Popalzai ; seule l'année de sa naissance est documentée, et Wikidata porte une seconde valeur d'année égarée de 1823, enregistrée dans la note de données et non suivie. {cite:wikipedia-sher-ali-khan-en} {cite:wikidata-sher-ali-khan}
+## Son enfance et son règne
+Sher Ali Khan naquit à Kaboul vers 1825, fils de Dost Muhammad Khan, fondateur de la dynastie pachtoune des Barakzaï, et de Bibi Khadija Begum, une femme Sadozai du clan Bhopalzai ; sa naissance n'est enregistrée que comme sunnite, et Wikidata indique une seconde valeur manquante comme 1823, qui est mentionnée dans les notes de bas de page des données et n'est pas mentionnée. {cite:wikipedia-sher-ali-khan-en} {cite:wikidata-sher-ali-khan}
 
-À la mort de son père, il fut reconnu comme héritier présomptif, son père l'ayant nommé après la mort des héritiers désignés précédents, et Dost Mohammad plaça le turban du pouvoir sur sa tête peu avant de mourir. {cite:wikipedia-sher-ali-khan-en}
+Au moment de la mort de son père, il était reconnu comme prince héritier, car son père l'avait nommé après la mort de ses prédécesseurs, et Dost Muhammad portait un turban sur la tête peu avant sa mort. {cite:wikipedia-sher-ali-khan-en}
 
-## Premier règne et guerre civile
-Il fut ensuite évincé par son demi-frère aîné Mohammad Afzal Khan, dans une rivalité interne à la famille provoquée par une crise de succession, puisque leur père avait choisi son fils cadet plutôt que l'aîné ; la guerre civile afghane suivit, qui prit fin après que Sher Ali eut vaincu son demi-frère et retrouva le titre d'émir en 1868. {cite:wikipedia-sher-ali-khan-en}
+## Son premier mandat et la guerre de Sécession
+Il fut ensuite renversé par son demi-frère, Muhammad Afzal Khan, dans un différend familial déclenché par une crise de succession, leur père choisissant son plus jeune fils plutôt que l'aîné ; cela fut suivi par la guerre civile afghane, qui prit fin après que Sher Ali eut vaincu son frère et recupéré le titre d'émir en 1868. {cite:wikipedia-sher-ali-khan-en}
 
-La rivalité se reprit lorsque Sher Ali fit de son plus jeune fils Abdullah l'héritier présomptif à l'âge de sept ans en 1873, au lieu de son demi-frère adulte Mohammad Yaqub Khan ; Abdallah mourut de maladie à douze ans en 1878, un an avant la mort de son père. {cite:wikipedia-sher-ali-khan-en}
+Cette rivalité reprit lorsque Sher Ali nomma son plus jeune fils, Abdallah, prince héritier à l'âge de sept ans en 1873, battant son demi-frère aîné, Muhammad Yaqub Khan ; Abdallah mourut de maladie à l'âge de douze ans en 1878, un an avant la mort de son père. {cite:wikipedia-sher-ali-khan-en}
 
-## Réformes
-Sher Ali tenta de limiter le pouvoir des sardars Barakzaï, nommant des gouverneurs loyaux envers lui-même plutôt que de laisser ses fils administrer les provinces, et créa un conseil de douze membres ainsi que des postes ministériels, incluant Premier ministre, finances, intérieur, guerre, affaires étrangères et trésorerie. Sous son règne, l'Afghanistan fut divisé en cinq provinces : Kaboul, Hérat, Turkestan afghan, Kandahar et Farah. {cite:wikipedia-sher-ali-khan-en}
+## Sa réforme
+Sher Ali chercha à limiter l'influence de Sardar Barakzaï en nommant des gouverneurs légalement envers lui plutôt que de laisser ses fils diriger les provinces, et il forma un conseil composé de douze membres et de départements ministériels, dont le Premier ministre, les finances, les affaires intérieures, la guerre, les affaires étrangères et les finances. Sous son règne, l'Afghanistan fut divisé en cinq provinces : Kaboul, Hératah, Turkestan Afghanistan, Kandahar et Farah. {cite:wikipedia-sher-ali-khan-en}
 
-Ses changements incluent l'introduction du premier service postal en Afghanistan et l'ouverture de la première école, ainsi que les premières tentatives d'un dirigeant afghan de promouvoir la langue pachtoune. Il modernisa également ses forces armées, standardisant uniformes et équipements, et ses artisans de l'arsenal de Bala Hissar produisirent bientôt quatre à cinq canons modernes à chargement par la culasse chaque mois, bien qu'une discipline médiocre et un manque d'officiers compétents eurent rapidement été capturés par les Britanniques lors de la Seconde guerre anglo-afghane. {cite:wikipedia-sher-ali-khan-en}
+Les changements inclurent l'introduction du premier service postal en Afghanistan, l'ouverture des premières écoles et les premiers efforts des dirigeants afghans pour promouvoir la langue pachtoune. Les forces armées devinrent également des uniformes et du matériel, et bientôt des artisans de l'arsenal Pala Hisar produisaient quatre à cinq fusils modernes à chargement arrière chaque mois, bien que la mauvaise discipline et le manque d'officiers compétents firent rapidement tomber de nouveaux canons entre les mains britanniques durant la Seconde guerre anglo-afghane. {cite:wikipedia-sher-ali-khan-en}
 
-## Derniers jours et décès
-Le règne de Sher Ali fut entravé par la pression des empires britannique et russe, bien qu'il ait tenté de maintenir l'Afghanistan neutre ; en 1878, il résista aux exigences britanniques d'accepter un envoyé permanent à Kaboul, les Britanniques rassemblèrent leurs forces et marchèrent sur Kaboul, et il quitta la capitale pour chercher une aide politique et militaire auprès de l'Empire russe. {cite:wikipedia-sher-ali-khan-en}
+## Ses derniers jours et sa mort
+Son pouvoir fut entravé par la pression des empires britannique et russe, bien qu'il ait tenté de maintenir la neutralité de l'Afghanistan ; en 1878, il refusa la demande britannique de recevoir un envoyé permanent à Kaboul, mais les Britanniques renforcèrent leurs forces et avancèrent vers Kaboul, quittant la capitale à la recherche d'un soutien politique et militaire auprès de l'Empire russe. {cite:wikipedia-sher-ali-khan-en} {cite:wikipedia-sher-ali-khan-ar}
 
-Il mourut à Mazar-e Sharif le 21 février 1879, tentant d'atteindre la frontière russe, laissant le trône à son fils Mohammad Yaqub Khan, et fut enterré à la Mosquée Bleue de Mazar-i-Sharif. Wikidata indique Kaboul pour son lieu de mort ; ce musée suit le récit de l'article et relate le conflit dans la note de données. {cite:wikipedia-sher-ali-khan-en} {cite:wikidata-sher-ali-khan}
+Il mourut à Mazar-i-Sharif le 21 février 1879, alors qu'il tentait d'atteindre la frontière russe, laissant le trône à son fils Muhammad Yaqub Khan, et fut enterré dans la Mosquée Bleue de Mazar-i-Sharif. Wikidata attribue son lieu de décès à Kaboul ; le musée suit l'histoire de l'article et note les différences dans les notes de bas de page. {cite:wikipedia-sher-ali-khan-en} {cite:wikidata-sher-ali-khan}
 
-## Vie personnelle
-L'article liste neuf épouses, six fils et six filles ; parmi ses fils figuraient Mohammad Yaqub Khan et Mohammad Ayub Khan, qui jouent tous deux part aux guerres de son règne. Ce musée ne documente la famille que dans la mesure où la compréhension de son règne l'exige réellement. {cite:wikipedia-sher-ali-khan-en}
+## Sa vie familiale
+L'article mentionne neuf épouses, six fils et six filles ; parmi ses fils se trouvaient Muhammad Yaqub Khan et Muhammad Ayyub Khan, tous deux jouant un rôle important dans les guerres de leur époque. Le musée ne consigne que ce qui est nécessaire pour comprendre son époque. {cite:wikipedia-sher-ali-khan-en}
 
-## Parcours de foi
-Aucun texte de l'article ne lui désigne une école. La boîte d'information de l'article en anglais indique sa religion comme l'islam sunnite ; le champ religion de l'article arabe est vide, et Wikidata n'a aucune valeur religieuse. Selon la règle des deux sources du musée, l'enregistrement reste donc inconnu, l'attestation structurée unique étant conservée dans le fichier de données. {cite:wikipedia-sher-ali-khan-en} {cite:wikipedia-sher-ali-khan-ar} {cite:wikidata-sher-ali-khan}
+## Enregistrer Keyakinan
+Aucun texte n'est nommé comme étant son école de pensée. La boîte d'information de l'article en anglais indique sa religion comme « islam sunnite » ; la colonne religion dans la case d'article arabe est vide, et Wikidata n'a aucune valeur pour la religion. Par conséquent, les archives restent « inconnues » selon la base de données source du musée, le seul certificat structurel étant conservé dans le fichier de données. {cite:wikipedia-sher-ali-khan-en} {cite:wikipedia-sher-ali-khan-ar} {cite:wikidata-sher-ali-khan}
 
-## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+## Références
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.
+- Cette révision de l'article doit être datée et citer la source qui a modifié chaque incident.

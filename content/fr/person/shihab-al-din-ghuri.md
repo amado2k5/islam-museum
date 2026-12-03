@@ -2,14 +2,14 @@
 id: person/shihab-al-din-ghuri
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/shihab-al-din-ghuri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/shihab-al-din-ghuri.md}
 ---
 ## Vue d'ensemble
-Shihab al-Din Abu al-Muzaffar Muhammad ibn Sam al-Ghuri, roi de Ghazna et d'une partie du Khorasan {cite:kamil-ibn-al-athir p.303-305}.
+Shihab al-Din Abu al-Muzaffar Muhammad ibn Sam al-Ghuri, roi de Ghazni et d'une partie du Khurasan {cite:kamil-ibn-al-athir p.303-305}.
 
 ## Description d'Ibn al-Athir
-Ibn al-Athir le décrit comme courageux et audacieux, qui pillait souvent les terres de l'Inde, rien que pour ses sujets, et un souverain parmi eux selon ce que la loi exige. Le juge de Ghazna rendait visite à sa maison quatre jours par semaine, rendait son jugement, et les agents du sultan exécutaient ses jugements sur jeunes et vieux, sur les nobles comme sur les plus vils {cite:kamil-ibn-al-athir p.303-305}.
+Ibn al-Athir le décrivait comme brave et courageux, attaquant souvent les terres indiennes uniquement pour son peuple et comme souverain parmi eux selon la loi. Les juges de Ghazni venaient chez lui quatre jours par semaine pour rendre des décisions, tandis que les agents du sultan imposaient ses décisions aux jeunes et aux vieux, nobles comme humbles {cite:kamil-ibn-al-athir p.303-305}.
 
 ## Sa mort
-Il fut tué par les Kukiyya, et dit-on les Ismaïlis à Damik lors de la première nuit de Sha'ban en l'an 602 H, alors qu'il revenait de Lahawr. Il fut enterré dans la madrasa qu'il avait construite à Ghazna {cite:kamil-ibn-al-athir p.303-305}.
+Il fut tué par Kukiyya, et on raconte qu'Ismaélien séjourna à Damek la première nuit de Sha'ban en 602 H, lorsqu'il revint de Lahur. Il fut enterré dans l'école qu'il construisit à Ghazni {cite:kamil-ibn-al-athir p.303-305}.

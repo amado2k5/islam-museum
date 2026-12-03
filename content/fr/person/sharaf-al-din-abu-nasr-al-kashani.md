@@ -2,11 +2,11 @@
 id: person/sharaf-al-din-abu-nasr-al-kashani
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/sharaf-al-din-abu-nasr-al-kashani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sharaf-al-din-abu-nasr-al-kashani.md}
 ---
-## Carrière
-Sharaf al-Din Abu Nasr al-Kashani fut trésorier et 'arid al-jaysh (inspecteur de l'armée) auprès du sultan saldjoukide Muhammad ibn Malikshah. Il fut remplacé dans ce poste militaire par Shams al-Mulk, fils de Nizam al-Mulk, et se rendit à Bagdad. Il fut brièvement emprisonné sous Mahmud ibn Malikshah, mais fut ensuite nommé vizir par Mahmud (521/1127-522/1128). De 526/1132 à 528/1134, il fut vizir du calife al-Mustarshid, puis en 529/1134 vizir de Mas'ud ibn Muhammad, poste qu'il occupa jusqu'en 530/1135-1136. {cite:encyclopaedia-of-islam-2 vol. 1 p. 546}
+## Vue d'ensemble
+Sharaf al-Din Abu Nasr al-Kashani fut le trésorier et l'adversaire militaire du sultan seldjoukide Muhammad ibn Malikshah. Il fut remplacé comme al-Ardo par Shams al-Mulk ibn Nizam al-Mulk, qui se rendit plus tard à Bagdad. Il fut emprisonné pendant une courte période sous le règne de Mahmud ibn Malikshah, puis nommé vizir (521–522 H / 1127–1128 AD). Il fut vizir du calife al-Mustarshid de 526 à 528 H (1132–1134 AD), puis vizir de Mas'ud ibn Muhammad en 529 H (1134 AD), et servit jusqu'en 530 H (1135–1136 AD). {cite:encyclopaedia-of-islam-2 vol. 1 p. 546}
 
-## Mort et écrits
-Il mourut à Bagdad, en 533/1138-1139 selon Ibn al-Athir, ou en 532/1137-1138 selon le Shah hindou. Il écrivit une œuvre en persan sur les événements de son époque, intitulée Futur zaman al-sudur wa sudur zaman al-fulur, que 'Imad al-Din traduisit en arabe ; le abrégé de la traduction par al-Bundari fut édité par Houtsma. Une œuvre intitulée Nafthat al-masdur est probablement le même livre. Plusieurs poètes de son époque le louèrent et il encouragea al-Hariri à écrire sa Maqamat. {cite:encyclopaedia-of-islam-2 vol. 1 p. 546}
+## La mort et ses écrits
+Il mourut à Bagdad en 533 H (1138–1139 ap. J.-C.) selon les archives d'Ibn al-Athir, ou en 532 H (1137–1138 ap. J.-C.) selon Shah Hindu. Il écrivit un livre en persan sur les événements de son époque intitulé « Le froid de la tristesse et le refroidissement de l'ère froide », qui fut traduit en arabe par Imad al-Din al-Isfahani, résumé par al-Bandari et publié par Hotsma. Il est très probable que le livre « Nafth al-Masdur » soit le même livre. Il fut loué par les poètes de son époque, et Hariri l'encouragea à écrire des maqamat. {cite:encyclopaedia-of-islam-2 vol. 1 p. 546}
