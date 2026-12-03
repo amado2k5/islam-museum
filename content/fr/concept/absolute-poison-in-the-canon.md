@@ -2,15 +2,11 @@
 id: concept/absolute-poison-in-the-canon
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-01
-  source: content/en/concept/absolute-poison-in-the-canon.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/absolute-poison-in-the-canon.md}
 ---
 ## Résumé
-Pour Ibn Sina, le poison absolu est ce dont le corps ne modifie pas la forme naturelle, mais qui continue d'agir sans changement de sa puissance ni de sa forme jusqu'à ce que le corps soit corrompu. Il ne veut pas dire qu'il n'est pas réchauffé dans le corps par la chaleur innée, puisque la plupart des poisons n'ont pas d'effet avant d'être ainsi réchauffés {cite:canon-ibn-sina-print-v1 p.133}.
+Le poison absolu, selon Ibn Sina, est ce qui ne change pas dans sa forme naturelle par le corps mais continue de fonctionner dans sa puissance et sa forme sans changement jusqu'à ce que le corps soit corrompu. Cela ne signifie pas que le poison ne chauffe pas le corps par la chaleur innée, car la plupart des poisons n'attaquent qu'après que le corps soit réchauffé {cite:canon-ibn-sina-print-v1 p.133}.
 
 ## Poisons chauds et froids
-La nature d'un poison peut être chaude, de sorte qu'elle seconde sa propriété spécifique de dissoudre l'esprit, comme pour le venin de vipère et l'aconit ; ou froide, de sorte qu'elle seconde sa propriété d'éteindre et d'affaiblir l'esprit, comme pour le venin de scorpion, la ciguë et tout ce qui refroidit {cite:canon-ibn-sina-print-v1 p.133}.
+Le poison peut être chaud, donc ses propriétés aident à dissoudre l'âme, tout comme le venin du serpent et l'aconit ; ou froid, donc ses propriétés aident à réprimer et affaiblir l'esprit, comme le scorpion, la ciguë et tout ce qui refroidit {cite:canon-ibn-sina-print-v1 p.133}.

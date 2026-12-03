@@ -2,18 +2,15 @@
 id: concept/al-flaghmuni-al-arid-li-jawhar-al-dimagh
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-08
-  source: content/en/concept/al-flaghmuni-al-arid-li-jawhar-al-dimagh.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-flaghmuni-al-arid-li-jawhar-al-dimagh.md}
 ---
-## Nature et signes
-D’après Ibn Sina, le phlegmon vient le plus souvent de sang putréfié qui fait gonfler le cerveau. Il peut fendre les shu’un et relâcher le réseau. La tête semble sur le point de craquer et de se fendre, la douleur est intense, les yeux rougissent et deviennent très saillants, les joues rougissent fortement. Des vomissements et des nausées peuvent s’y ajouter parce que l’estomac est aussi affecté. Le malade tend fortement à s’allonger sur le dos, contrairement à son habitude et à la règle {cite:canon-ibn-sina-print-v2 p.82} {cite:canon-ibn-sina-print-v2 p.83}.
 
-## Issue
-L’affection tue le plus souvent au troisième jour ; si le malade le passe, l’espoir est permis. Selon l’auteur, la maladie n’est pas extrêmement dure, sans quoi un organe de cette consistance et de cette noblesse ne pourrait la supporter {cite:canon-ibn-sina-print-v2 p.83}.
+## Nature et signes
+Elle provient souvent du sang pourri qui gonfle le cerveau ; elle peut fendre la colonne vertébrale et casser les tissus, la tête faille se fissurer et se fendre avec elle, la douleur est très intense, les yeux deviennent très rouges et gonflés, et les joues deviennent très rouges. Les vomissements et les nausées peuvent venir du fait que l'estomac se fend, et les gens ont souvent tendance à s'allonger sur le dos, contrairement à leurs habitudes et à leur régularité habituelles {cite:canon-ibn-sina-print-v2 p.82} {cite:canon-ibn-sina-print-v2 p.83}
+
+## Résultats
+D'ordinaire, il était tué le troisième jour, et s'il réussissait, il y avait de l'espoir ; sachez que sa maladie n'était pas trop grave ; sinon, ce membre de la constance et noble ne pourrait pas la supporter. {cite:canon-ibn-sina-print-v2 p.83}
 
 ## Traitement
-Le Canon présente son traitement comme celui du sarsam, mais plus énergique {cite:canon-ibn-sina-print-v2 p.83}. Les sites de saignée et les modes d’application ne sont pas reproduits. {cite:canon-ibn-sina-print-v2 p.83}
+Le traitement est le Sarsam, et le plus puissant {cite:canon-ibn-sina-print-v2 p.83} Le site de suppression et la méthode d'application ont été supprimés. {cite:canon-ibn-sina-print-v2 p.83}

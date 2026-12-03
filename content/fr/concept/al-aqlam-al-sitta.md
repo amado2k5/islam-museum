@@ -2,24 +2,18 @@
 id: concept/al-aqlam-al-sitta
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-06
-  source: content/en/concept/al-aqlam-al-sitta.md
-  translator_of: content/ar/concept/al-aqlam-al-sitta.md
-status:
-  review: published
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-aqlam-al-sitta.md}
 ---
 ## Résumé
-L’« écriture proportionnée » (al-khatt al-mansub) est une théorie qui règle le tracé des lettres à l’aide d’une série de rapports. Maryam Ekhtiar en attribue la paternité au vizir abbasside et calligraphe [[person/ibn-muqla|Abu Ali Muhammad ibn Muqla]] (886–940). Avec [[person/ibn-al-bawwab|Ibn al-Bawwab]] (mort en 1022) et [[person/yaqut-al-mustasimi|Yaqut al-Musta'simi]] (mort en 1298), il est devenu un modèle de caractère et de maîtrise du calame pour les générations suivantes. La transmission de leurs styles à leurs élèves a constitué le fondement de l’étude de la calligraphie à partir du Xe siècle, ce qui montre l’importance du lien entre maître et élève. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 25}
+L'« écriture attribuée » est une théorie selon laquelle la forme d'une lettre est déterminée par une série de proportions calculées, et Maryam Ikhtiyar l'associa pour la première fois au vizir abbasside, un calligraphe [[person/ibn-muqla|Abu Ali Muhammad bin Muqla]] (886–940 ap. J.-C.). Et avec lui [[person/ibn-al-bawwab|L'enfant du portier]] ⁦(ت 1022م)⁩ و [[person/yaqut-al-mustasimi|Yaqut al-Musta'simi]] (mort en 1298 apr. J.-C.), et les trois devinrent des modèles de caractère et de bonne écriture pour des générations de calligraphes. Avec la transmission de leurs méthodes aux élèves, les études de calligraphie commencèrent au Xe siècle, démontrant l'importance de la relation entre maître et élève. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 25}
 
-## Fondement géométrique
-Ibn Muqla fonde son système sur deux formes : un cercle dont l’alif donne le diamètre et un point losangé obtenu d’un seul trait de la pointe du calame. À partir de ces formes, il codifie les six calames : [[concept/naskh-script|naskh]], [[concept/thuluth-script|thuluth]], [[concept/muhaqqaq-script|muhaqqaq]], [[concept/rayhan-script|rayhan]], [[concept/tawqi-script|tawqi']] et [[concept/riqa-script|riqa']]. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 25}
+## Fondation en ingénierie
+Ibn Muqla a construit son système sous deux formes : un cercle d'un diamètre de mille, et un point spécifique formé par un seul trait d'un stylet. Parmi ces principes figure la codification des six stylos : [[concept/naskh-script|Transcription]] و [[concept/thuluth-script|Troisième]] و [[concept/muhaqqaq-script|Chercheurs]] و [[concept/rayhan-script|Basil]] و [[concept/tawqi-script|Signature]] و [[concept/riqa-script|Patch]]. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 25}
 
-## Paires et usages
-Les six écritures étaient parfois présentées en paires complémentaires associant une grande et une petite graphie : thuluth–naskh, muhaqqaq–rayhan, tawqi'–riqa'. Chacune avait ses usages : le naskh pour les livres courants et les corans de petit format, le muhaqqaq et le thuluth pour les corans de grand format, et le thuluth aussi pour les objets et les édifices. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 25} Le rayhan, le tawqi' et le riqa' servaient aux documents de chancellerie, aux colophons, aux couvertures de livres et aux pages-tapis. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 26}
+## Les paires et leurs fonctions
+Parfois, ces six sont présentés comme des paires complètes d'écritures nobles et précises : Thuluth et Naskh, Muhaqqaq et Rayhan, signature et Ruqaʿ, chacun ayant sa propre fonction : la copie pour les livres ordinaires et les petits Corans, Muhaqqaq et Thuluth pour les grands Corans, et Thuluth pour la décoration d'artefacts et de bâtiments également. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 25} Basilic, signatures, feuilles pour documents douaniers, scellés, ainsi que décorations décorées de couverture et de page. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 26}
 
-## Les perfectionnements après Ibn Muqla
-Ibn al-Bawwab apporte au système une dimension esthétique. La seule œuvre de sa main qui subsiste est un petit coran copié à Bagdad en 1000–1001 (bibliothèque Chester Beatty, Dublin, MS 1431), dans un naskh clair et serré. Yaqut perfectionne à son tour le système. Qadi Ahmad lui attribue la première taille en biseau de la pointe du calame, qui affine les lettres et diversifie le trait. Yaqut forme de nombreux élèves, dont [[person/ahmad-al-suhrawardi|Ahmad ibn al-Suhrawardi]]. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 26} Voir aussi [[concept/aqlam-al-kitaba|les calames de l’écriture chez Ibn al-Nadim]].
+## Tajweed satelah Ibn Muqla
+Ibn al-Bawwab ajouta une dimension esthétique à ce système, et seul un petit Coran écrit à Bagdad entre 1000–1001 apr. J.-C. subsiste dans son écriture manuscrite (Chester Beatty Library, Dublin, MS 1431) en exemplaires clairement empilés. Il était alors très généreux avec les rubis, et Qadi Ahmad mentionne qu'il fut le premier à tailler la plume avec des angles, des lettres séparées et des épaisseurs variées, et il en forma beaucoup [[person/ahmad-al-suhrawardi|Ahmad ibn al-Suhrawardi]]. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 26} Voir [[concept/aqlam-al-kitaba|Écriture selon Ibn al-Nadim]].

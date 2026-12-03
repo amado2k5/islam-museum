@@ -2,16 +2,12 @@
 id: concept/al-humra-wa-al-quba-fi-al-dimagh
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-10
-  source: content/en/concept/al-humra-wa-al-quba-fi-al-dimagh.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-humra-wa-al-quba-fi-al-dimagh.md}
 ---
 
 ## Nature et signes
-L'érysipèle et al-quba peuvent aussi survenir dans le cerveau lui-même, la douleur et l'inflammation étant intenses, mais le visage devient froid parce que la chaleur se cache, et petit pour cette raison, surtout l'œil, puis il se réchauffe d'un coup et rougit ; le plus souvent il tend vers la pâleur jaune et le froid, la sécheresse de la bouche est intense, et il ne s'accompagne pas du coma qui accompagne le phlegmon, mais ses symptômes sont plus redoutables et la fièvre plus forte {cite:canon-ibn-sina-print-v2 p.83}
+L'astrasie et les querelles peuvent aussi survenir dans le cerveau lui-même, où la douleur et l'inflammation sont très sévères, mais le visage devient froid parce qu'il cache la chaleur et devient petit pour cette raison, surtout les yeux. Puis soudainement il devient chaud et de plus en plus rouge ; il a généralement tendance à devenir jaunâtre et froid, et la bouche est très sèche. Il n'y a pas de coma comme le mucus, mais les symptômes sont plus effrayants et la fièvre est plus forte {cite:canon-ibn-sina-print-v2 p.83}
 
-## Issue et chez les enfants
-Son traitement est celui du sabari, et la plupart des cas tuent au troisième jour ; s'il ne tue pas, le malade en réchappe {cite:canon-ibn-sina-print-v2 p.83} L'érysipèle du cerveau atteint les enfants, et avec lui la fontanelle et les yeux se creusent, l'œil jaunit et tout le corps se dessèche {cite:canon-ibn-sina-print-v2 p.83} Les remèdes et applications qui y sont mentionnés sont omis. {cite:canon-ibn-sina-print-v2 p.83}
+## Résultats et chez les enfants
+Le remède était l'asperge, qui a été en grande partie tué la troisième année, et s'il n'était pas tué, il s'échappait {cite:canon-ibn-sina-print-v2 p.83} L'acné rouge pénètre dans le cerveau des enfants, provoquant du fentanyl et un troublement oculaire, un jaunissement des yeux et assèche tout le corps {cite:canon-ibn-sina-print-v2 p.83} Les traitements et applications mentionnés y sont exclus. {cite:canon-ibn-sina-print-v2 p.83}

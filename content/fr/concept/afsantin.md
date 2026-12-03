@@ -2,15 +2,12 @@
 id: concept/afsantin
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-03
-  source: content/en/concept/afsantin.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/afsantin.md}
 ---
-## Résumé
-Afsantin, du grec apsinthion, est le nom arabe de l’absinthe commune (Artemisia absinthium) et de plantes similaires. Les auteurs médicaux l’appelaient kashuth rumi.
 
-## Présentation dans l’Encyclopédie de l’Islam
-L’Encyclopédie de l’Islam (2e éd.), dans un article signé R. Anhegger, indique que le mot, également attesté sous les formes arsintin ou ifsintin, désigne surtout l’absinthe commune, mais aussi des plantes de types similaires, et que le terme apparenté isfint désigne le vin d’absinthe dans la poésie arabe. Une grande partie de ce que les auteurs disent de l’afsantin remonte aux sources classiques. Ses variétés étaient classées par provenance, comme l’égyptienne et la khurassanienne, et l’absinthe de Tyr et de Tarse était considérée comme la meilleure. Sa fleur jaune était employée comme tonique, vermifuge, laxatif et diurétique, ainsi que comme antitoxique ; en usage externe, elle entrait dans des emplâtres et des huiles, son suc mêlé à l’encre était réputé préserver le papier, et elle était employée contre la chute des cheveux. {cite:encyclopaedia-of-islam-2 vol. 1 p. 261}
+## Résumé
+Absinth, du grec apsinthion, est le nom arabe de l'absinthe commun (Artemisia absinthium) et d'autres plantes similaires, et les médecins l'appellent l'absinthe romain.
+
+## Récit de l'Encyclopédie de l'Islam
+L'Encyclopédie islamique (deuxième édition, signée par R. Anhegger) note que ce terme, qui apparaît aussi dans l'arsenic et l'absinthe, désigne principalement l'absinthe et des plantes similaires, et que « absinthe » (safant) signifie vin d'absinthe dans la poésie arabe. De nombreux écrits d'auteurs sur l'absinthe font référence à des sources classiques. Ses types sont classés selon leur origine, comme l'Égypte et le Khorasani, l'absinthe de Sur et de Tarse étant considéré comme le meilleur parmi eux. Ses fleurs jaunes sont utilisées comme toniques, médicaments contre les vers et diurétiques, et sont considérées comme antitoxines, ainsi que dans les adhésifs et les huiles à l'extérieur. On dit aussi que son jus, lorsqu'il est mélangé à l'encre, conserve le papier. Cette fleur est également utilisée pour traiter la perte de cheveux. {cite:encyclopaedia-of-islam-2 vol. 1 p. 261}

@@ -2,21 +2,18 @@
 id: concept/akhi-baba
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-04
-  source: content/en/concept/akhi-baba.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/akhi-baba.md}
 ---
-## Vue d’ensemble
-Akhi Baba (aussi écrit Ahi Baba dans l’usage populaire) était le titre du cheikh du tekke d’Akhi Evran à Kirshehir. Il était également donné à ses délégués dans les corporations turques et aux chefs de ces corporations. {cite:encyclopaedia-of-islam-2 vol. 1 p. 345}
 
-## La fonction dans les corporations
-L’Akhi Baba, son délégué ou son représentant local initiait les apprentis aux corporations lors de la cérémonie de la ceinture (kushak, littéralement « mettre la ceinture »), pour laquelle des droits étaient perçus. Le titre était donné surtout aux chefs des tanneurs et des autres artisans du cuir, selliers et cordonniers, en Anatolie, en Roumélie et en Bosnie. Les Akhi Babas étendirent peu à peu leur autorité à d’autres corporations et à leurs cérémonies, jusqu’à contrôler presque toute l’organisation corporative turque d’Anatolie et des provinces européennes, mais non celle des provinces à population arabe. Le tekke de Kirshehir en tira de grandes richesses. Certaines corporations échappèrent à leur autorité, notamment celles d’Ankara, autrefois bastion de l’akhisme. {cite:encyclopaedia-of-islam-2 vol. 1 p. 345-346}
+## Vue d'ensemble
+Akhi Baba (couramment écrit « Ahi Baba ») est le titre cheikh de l'Akhi Uran Tekkiyeh à Qurşehir, et est également attribué à ses représentants dans la secte turque ainsi qu'aux chefs de secte. {cite:encyclopaedia-of-islam-2 vol. 1 p. 345}
 
-## Désignation et filiation revendiquée
-Les Akhi Babas se réclamaient de la descendance d’Akhi Evran. Les représentants locaux étaient élus par les membres de la corporation sans devoir en faire partie : n’importe quel notable pouvait être choisi. Il leur fallait une licence (idjazetname) de l’Akhi Baba de Kirshehir et un diplôme (berat) du gouvernement confirmant leur nomination. L’Akhi Baba des tanneurs dirigeait également l’ensemble des corporations de sa ville, mais pouvait être destitué. {cite:encyclopaedia-of-islam-2 vol. 1 p. 346}
+## Fonctions au sein de la secte
+Mon frère Baba, ou son adjoint ou représentant local, était responsable d'obtenir son grade dans la secte par la cérémonie du 'kushak', qui signifie attacher la ceinture, et de payer les frais pour cela. Ce titre était spécialement attribué au tanneur en chef et aux autres tanneurs (sacrogéles et cordonniers) en Anatolie, en Roumélie et en Bosnie. Mon frère Baba étendit progressivement son autorité sur les autres sectes et leurs sectes, jusqu'à ce qu'elles contrôlent la plupart des organisations artisanales turques en Anatolie et dans les provinces européennes, à l'exception des provinces à population arabe. Ainsi, le tekkeh de Karaşehir a amassé une grande richesse. Certaines sectes ont survécu à son règne, notamment celles d'Ankara, qui avaient auparavant été un bastion de la fraternité. {cite:encyclopaedia-of-islam-2 vol. 1 p. 345-346}
 
-## Influence et disparition
-L’influence des Akhi Babas s’étendit jusqu’en Crimée, où la corporation des tanneurs avait également la préséance aux fêtes des corporations. L’envoi de délégués recula avec le déclin des corporations turques sous l’effet de la pénétration économique occidentale : le dernier délégué envoyé en Bosnie y arriva en 1886–1887. Dans les provinces ottomanes, la pratique ne prit fin qu’avec l’abolition des anciennes corporations en 1908. {cite:encyclopaedia-of-islam-2 vol. 1 p. 346}
+## Nominations et accusations
+Mon frère Baba revendique une lignée de mon frère Uran. Les représentants locaux sont choisis parmi les membres de la communauté, mais ils ne sont pas tenus d'être issus de cette communauté, et toute personne importante peut être choisie. Ils ont besoin de l'autorisation (Ijazat Nama) de mon frère Baba Qarşehir et d'un certificat (Birat) prouvant leur nomination par le gouvernement. Mon frère Baba le tanneur est le chef de toutes les organisations artisanales de sa ville, et il peut toujours être renvoyé. {cite:encyclopaedia-of-islam-2 vol. 1 p. 346}
+
+## Influence et solution
+L'influence de mon frère Baba Crimea atteignit son apogée, la communauté des tanniers menant également des célébrations sectaires. L'envoi d'envoyés diminua à mesure que les sectes turques déclinaient face à la pénétration économique occidentale, et la dernière fois que des délégations arrivèrent en Bosnie fut en 1886–1887. Dans les provinces ottomanes, cette pratique ne cessa pas lorsque les anciennes sectes furent éliminées en 1908. {cite:encyclopaedia-of-islam-2 vol. 1 p. 346}

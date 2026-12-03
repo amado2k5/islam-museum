@@ -2,18 +2,14 @@
 id: concept/al-asha
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-06
-  source: content/en/concept/al-asha.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-asha.md}
 ---
 
-## Définition, cause et personnes touchées
+## Sa définition, ses causes et qui l'influence
 
-Ibn Sina décrit la cécité nocturne comme l’impossibilité de voir la nuit, alors que la vue fonctionne le jour et faiblit vers la fin de la journée. Il l’attribue à un excès d’humidité. Selon lui, elle touche les personnes aux yeux noirs plutôt qu’aux yeux bleus, celles aux petites pupilles et celles dont les yeux présentent de nombreuses couleurs et stries, car ces traits signalent un manque d’esprit visuel dans leur constitution. Cette affection peut, à ses yeux, provenir d’une maladie de l’œil lui-même ou de l’intervention de l’estomac et du cerveau, que l’on reconnaît à leurs signes {cite:canon-ibn-sina-print-v2 p.206}
+La cécité nocturne est un trouble de la vision qui survient la nuit, lorsqu'il est visible pendant la journée, et s'affaiblit en fin de journée. La cause est une humidité excessive. Cette maladie touche les yeux bleu foncé en remplaçant les yeux bleus, ceux aux petits yeux, et ceux dont les yeux ont de nombreuses couleurs et lignes, car cela indique une structure visuelle fragile ; cette affection peut provenir de l'œil lui-même ou de l'implication de l'estomac et du cerveau, connue par ses symptômes {cite:canon-ibn-sina-print-v2 p.206}
 
-## Le traitement
+## Traitement
 
-En cas d’excès d’humidité, Ibn Sina préconisait la saignée et l’usage répété des évacuants alors connus. Parmi les remèdes qu’il tenait pour éprouvés figurent des préparations composées qu’il décrit et dont l’usage se poursuivait dans le temps (les noms, les recettes et le procédé d’extraction du liquide qui s’écoule d’un foie de chèvre perforé, ainsi que ses préparations, ne sont pas reproduits) {cite:canon-ibn-sina-print-v2 p.207}
+Si la quantité est abondante, le gel connu doit être drainé et utilisé à plusieurs reprises ; parmi les médicaments expérimentaux figurent des composés persistants prescrits pour celui-ci (nom, prescription et distillation du foie et des composés perforés de chèvre ne sont pas répétés). {cite:canon-ibn-sina-print-v2 p.207}

@@ -2,20 +2,16 @@
 id: concept/al-jassasa
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-11
-  source: content/en/concept/al-jassasa.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-jassasa.md}
 ---
-## Vue d’ensemble
-La Jassasa est une grande créature qui apparaît dans le récit de Tamim al-Dari, tel que le transmet [[person/al-masudi|al-Masudi]]. {cite:muruj-al-dhahab p.530-531}
+## Vue d'ensemble
+Jassasa est un grand être qui apparaît dans le rapport de Tamim Al-Dari, tel que rapporté par [[person/al-masudi|Al-Masoudi]]. {cite:muruj-al-dhahab p.530-531}
 
-## Le récit
-Tamim raconte qu’il prit la mer avec un groupe de cousins. Le navire s’égara et les rejeta sur une île. Ils aperçurent une grande créature à la chevelure déployée. Elle dit qu’elle était la Jassasa et qu’elle sortirait à la fin des temps. {cite:muruj-al-dhahab p.530-531}
+## Le rapport
+Tamim raconta qu'il était parti en mer avec un groupe de ses cousins, et que le navire s'était perdu avec eux et les avait jetés sur une île. Ils virent une grande créature diffuser sa poésie, alors il dit que c'était Jassasa et qu'il sortirait à la fin des temps. {cite:muruj-al-dhahab p.530-531}
 
-Elle les guida jusqu’à un palais, où un homme était enchaîné par des fers à un pilier. Il leur parla, dit qu’il était le Dajjal, leur fit plusieurs prophéties et annonça qu’il n’entrerait pas dans la ville du Prophète. {cite:muruj-al-dhahab p.530-531}
+Il les emmena dans un palais où un homme était enchaîné à un poteau de fer. Il leur parla, disant qu'il était l'Antéchrist, leur raconta quelques prophéties et qu'il n'entrerait pas dans la ville du Prophète. {cite:muruj-al-dhahab p.530-531}
 
-## Note
-La seule source donnée ici est le récit d’al-Masudi. Une autre source est nécessaire.
+## Notes
+La seule source fournie ici est le rapport d'Al-Masoudi. Des sources supplémentaires sont nécessaires.

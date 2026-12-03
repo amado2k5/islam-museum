@@ -2,47 +2,43 @@
 id: concept/al-khusr
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-12
-  source: content/en/concept/al-khusr.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-khusr.md}
 ---
 ## Résumé
-Le cheikh Omar Abdelkafy présente la sourate al-Asr comme une sourate qui rassemble tout le bien pour le musulman. Il explique que al-asr n’est pas seulement le temps entre midi et le coucher du soleil, mais la durée de temps que vit une personne. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:01:30}
-Il dit que Dieu jure par le temps et par Ses créatures, et que la véritable durée de vie d’une personne est la période qui sépare sa naissance de sa mort. Celui qui n’acquiert aucun bien dans son temps est en perdition. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:02:00}
+Cheikh Omar Abdul Kafi présente la sourate Al-Asr comme une sourate qui rassemble le bien-être pour les musulmans, expliquant que l'Asr n'est pas seulement le temps entre Dhuhr et le Maghrib, mais aussi la durée de la vie d'une personne. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:01:30}
+Il a dit qu'Allah jure par le temps et par Sa création, et que la véritable durée de vie d'une personne se situe entre la naissance et la mort ; quiconque n'atteint pas la bonté en temps voulu subira des pertes. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:02:00}
 
-## Le temps chez les Arabes
-Le cheikh dit que les Arabes fermaient leurs marchés aux approches de la prière de l’après-midi, si bien que l’après-midi rappelait la fin des achats et des ventes (needs_source: a historical statement not sourced in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:03:30}
+## Le temps selon la coutume arabe
+Cheikh a mentionné que les Arabes ferment généralement leurs marchés en fin d'après-midi, et que cet après-midi marque la fin du processus d'achat et de vente. ⁦(needs_source: تقرير تاريخي لم يُسند في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:03:30}
 
-## Le point de vue de l’orateur : le gain et la perte dans le temps
-Le cheikh dit que le commerce est soit profit soit perte, que la plupart des gens sont en perdition parce que le temps leur échappe, que celui qui craint Dieu est béni dans son temps, et il décrit le temps comme l’un des soldats de Dieu. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:04:00}
-Il compare l’après-midi à la fin du jour, et estime que celui qui n’a pas craint Dieu tout au long de sa vie prendra conscience de sa perte à son terme. Il explique que la forme indéfinie du mot désignant la perte dans la sourate vise à en souligner la grandeur, et donne l’exemple de quelqu’un qui a prié tourné dans la mauvaise direction. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:06:00}
-Il estime que celui qui néglige sa qibla dans la vie perd, comme perd celui qui a prié tourné dans la mauvaise direction, et que la véritable qibla est de se tourner vers Dieu par les bonnes œuvres. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:08:00}
-Il dit que la plus grande perte, pour une personne, est de gaspiller sa vie loin de la sincérité, et que le cœur doit être purifié de l’ostentation, de la vanité, de l’orgueil, de la rancune et de l’envie. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:08:30}
+## L'opinion du cheikh : Profits et pertes au fil du temps
+Cheikh disait que le commerce est profit ou perte, et que la plupart des gens subissent des pertes parce que le temps passe à leur époque. Quiconque craint Allah, les bénédictions sont accordées en temps voulu, et il décrivit le temps comme un soldat parmi les soldats d'Allah. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:04:00}
+Le cheikh assimile cette époque à la fin des temps et croit que quiconque ne craint pas Allah toute sa vie réalisera sa perte à la fin. Il interprète l'expression « perte » comme incertaine dans la sourate comme une exagération, et elle est utilisée pour décrire quelqu'un qui prie face à la Qibla, et non à la Qibla. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:06:00}
+Il croyait que quiconque regrettait la Kibla dans sa vie perdrait autant que celui qui priait devant quelqu'un d'autre que la Kibla, et que la vraie Kibla se tourne vers Allah par des actes justes. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:08:00}
+Il a dit que la plus grande perte est de gaspiller la vie sincère d'une personne, et que le cœur doit être exempt d'hypocrisie, d'orgueil, de haine et d'envie. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:08:30}
 
-## L’homme qui pleurait
-Le cheikh raconte l’histoire d’un homme qui pleurait pendant la prière et s’émouvait au Coran et aux cercles de science, puis devint froid. L’un des savants lui dit qu’un voleur était entré dans son cœur et lui avait dérobé sa foi (needs_source: the anecdote is not sourced in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:09:30}
+## Leçons sur l'homme qui pleure
+Cheikh raconte l'histoire d'un homme qui pleurait pendant la prière et qui fut influencé par le Coran et l'accumulation de connaissances, puis cela devint occasionnel. Un érudit a dit : « Un voleur entre dans son cœur et vole sa foi. » ⁦(needs_source: الحكاية لم تُسند في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:09:30}
 
-## Le point de vue de l’orateur : le croyant influence et n’est pas influencé
-Le cheikh estime que le croyant agit sur les autres sans s’écarter de ses principes, et que l’être humain est en perdition, sauf celui en qui se trouvent les quatre catégories que nomme la sourate. [[passage/quran-103-3|Verset 3 de la sourate al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:15:30}
+## Opinion du cheikh : Les croyants influencent mais ne sont pas influencés
+Cheikh croit qu'un croyant influence les autres et ne change pas de ses jugements, et qu'on se sent confus sauf pour ceux qui remplissent les quatre catégories mentionnées dans la sourate. [[passage/quran-103-3|Verset 3 de la sourate Al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:15:30}
 
-## Le point de vue de l’orateur : l’exception dans la sourate
-Le cheikh résume l’exception de la sourate : ceux qui croient et accomplissent de bonnes œuvres, et ceux qui y ajoutent l’appel mutuel à la vérité et à la patience dans celle-ci. Il ouvre ensuite la parole aux questions des téléspectateurs. [[passage/quran-103-3|Verset 3 de la sourate al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:31:30}
+## L'opinion du cheikh : exceptions dans la sourate
+Le cheikh résume les exceptions dans la sourate comme ceux qui croient et accomplissent des actes justes, ainsi que ceux qui se rassemblent pour appeler à la vérité et à la patience en son sein, puis ouvre la porte à des questions pour le public. [[passage/quran-103-3|Verset 3 de la sourate Al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:31:30}
 
-## Une question sur l’exception
-Un téléspectateur s’interroge sur l’exception du verset, et demande si les quatre qualités décrites sont la seule voie. Le cheikh répond que ces qualités sont suffisantes et complètes. [[passage/quran-103-3|Verset 3 de la sourate al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:42:00}
+## Questions sur les exceptions dans le verset
+Un témoin a demandé quelles exceptions figuraient dans le verset et si les quatre mentionnés étaient la seule voie, ce à quoi le cheikh a répondu que les descriptions étaient suffisantes et exhaustives. [[passage/quran-103-3|Verset 3 de la sourate Al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:42:00}
 
-## Le point de vue de l’orateur : la comparaison avec la sourate al-Duha
-Le cheikh compare la sourate al-Duha, où il est question de gain, à la sourate al-Asr, où il est question de perte, et y voit une facette de l’inimitabilité du Coran. [[passage/quran-93-1|Verset 1 de la sourate al-Duha]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:05:00}
-Il énumère les commandements de la sourate al-Duha, comme la bonté envers l’orphelin et le mendiant et le fait de parler des bienfaits de Dieu, et estime que chacun devrait se fixer un programme de vie dès l’âge de la responsabilité. [[passage/quran-93-9|Verset 9 de la sourate al-Duha]] [[passage/quran-93-10|Verset 10 de la sourate al-Duha]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:05:30}
+## L'opinion du cheikh : comparaison avec la sourate Ad-Duha
+Le cheikh a comparé la sourate Ad-Duha, qui mentionne le gain, à la sourate Al-Asr, qui mentionne la perte, et considère cela comme un aspect du caractère miraculeux du Coran. [[passage/quran-93-1|Verset 1 de la sourate Ad-Duha]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:05:00}
+Le cheikh mentionnait les commandements évoqués dans la sourate Ad-Duha, tels que la bonté envers les orphelins et les mendiants, ainsi que la question des bénédictions, et la conviction qu'il faut établir un plan de vie dès l'accomplissement de ces obligations. [[passage/quran-93-9|Verset 9 de la sourate Ad-Duha]] [[passage/quran-93-10|Verset 10 de la sourate Ad-Duha]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:05:30}
 
-## Le point de vue de l’orateur : la lumière du matin et la fin de la vie
-Le cheikh estime que le matin est le lever de la lumière de la foi dans le cœur, et que l’après-midi rappelle la fin de la vie. Il explique que Dieu jure par Ses créatures pour nous rappeler Ses bienfaits et la nécessité d’en faire bon usage. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:41:00}
+## L'opinion du cheikh : Deux, c'est la lumière de la foi, et la soirée est la fin de la vie
+Cheikh croit que l'aube est la lumière de la foi dans le cœur, et que cette ère nous rappelle la fin de la vie. Il explique qu'Allah jure par Ses créatures de nous rappeler Ses bénédictions et la nécessité de les utiliser. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:41:00}
 
-## Le point de vue de l’orateur : la vie qui demeure et l’espérance
-Le cheikh estime que la vraie vie est la vie éternelle de l’au-delà, et que celui qui fait partie des quatre catégories voit s’ouvrir devant lui la porte de la miséricorde et de l’espérance. Il cite une parole sur la félicité que Dieu a préparée pour les gens du Paradis, sans en nommer le transmetteur dans l’enregistrement (needs_source: the saying is unnamed, and its text is not reproduced here). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:43:30}
+## L'opinion du cheikh : Vie éternelle et espérance
+Le cheikh croit que la vraie vie est la vie éternelle de l'au-delà, et que quiconque se retrouve dans ces quatre catégories recevra miséricorde et espérance. Il cita un hadith décrivant le bonheur qu'Allah a préparé pour le peuple du Paradis, sans mentionner le narrateur dans les notes ⁦(needs_source: الحديث غير مسمّى، ولم يُنقل نصه هنا)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:43:30}
 
-## Le point de vue de l’orateur : aperçus de la sourate
-Le cheikh dit que la sourate prononce un jugement de perte sans en nommer la cause, parce que ses formes varient d’une personne à l’autre, alors qu’elle nomme les causes du gain : la foi, les bonnes œuvres, l’appel mutuel à la vérité et à la patience. Il estime que nommer ces causes ouvre la porte de la miséricorde. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:44:30}
+## L'opinion du cheikh : un bref aperçu de la sourate
+Le cheikh a dit que la sourate évalue la perte sans en mentionner la cause, car sa forme varie d'une personne à l'autre, tandis que la sourate mentionne les causes du bénéfice : la foi, les actes justes, l'appel à la vérité et la patience. Il croit que mentionner ces raisons ouvre la porte à la miséricorde. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:44:30}

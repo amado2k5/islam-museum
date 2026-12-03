@@ -2,14 +2,10 @@
 id: concept/al-hayawanat-wa-al-dud-fi-al-udhun
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-10
-  source: content/en/concept/al-hayawanat-wa-al-dud-fi-al-udhun.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-hayawanat-wa-al-dud-fi-al-udhun.md}
 ---
-## Ses signes
-On reconnaît l'entrée d'un insecte dans l'oreille à une douleur violente accompagnée de grattements et d'un mouvement à la mesure de l'animal ; les vers se font sentir par un chatouillement {cite:canon-ibn-sina-print-v2 p.231}
-## Ses traitements
-Ce qui vaut pour tous les cas : instiller dans l'oreille ce que l'on sait — cela arrête aussitôt le mouvement de l'animal et le tue avant longtemps, surtout le petit ; verser du jus de viande rôtie est bon aussi ; de l'huile placée dans l'oreille en restant assis au soleil peut aider. Parmi les sucs, surtout contre les vers, on nomme ceux que l'on sait — tous plus forts et plus sûrs contre les vers ; un remède éprouvé contre les vers : le mélange connu est placé dans l'oreille sur un tampon de laine qui y est trempé et qui remplit l'oreille, le malade s'appuie dessus sans dormir, puis on le retire d'un coup et de nombreux vers sortent ⁦(les noms et mesures des drogues, des sucs et des composés ne sont pas repris ; l'essai est transmis comme le rapport du livre)⁩ {cite:canon-ibn-sina-print-v2 p.231} {cite:canon-ibn-sina-print-v2 p.232}
+## Signes
+Il peut ressentir une douleur qui entre dans l'oreille lorsqu'il gratte et bouge, tout comme les animaux, tandis que les vers chatouillent à ce moment-là {cite:canon-ibn-sina-print-v2 p.231}
+## Son entretien
+Parmi tout cela figure la distillation de ce que l'on connaît dans l'oreille, car elle calme immédiatement le mouvement des animaux à l'intérieur et tue ceux qui les entourent, en particulier leurs petits. Il est bon de faire couler ce qui est connu à l'intérieur, et il peut être bénéfique de prendre de l'huile, de la mettre dans l'oreille et de s'asseoir sous le soleil. Parmi les jus, surtout les vers, dont on sait qu'ils sont connus, et tout cela est plus efficace et puissant sur les vers. Une chose que les vers essaient de faire est de prendre ce qu'ils connaissent et de le mettre dans l'oreille avec de la laine trempée pour remplir l'oreille et s'y appuyer pour que le plaignant ne dorme pas, puis de l'attraper par groupes et de nombreux vers en sortent (le nom du médicament, du jus, du composé et la quantité n'est pas mentionné, et l'expérience est rapportée comme dans le rapport du livre) {cite:canon-ibn-sina-print-v2 p.231} {cite:canon-ibn-sina-print-v2 p.232}

@@ -2,18 +2,14 @@
 id: concept/adhrion
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-02
-  source: content/en/concept/adhrion.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/adhrion.md}
 ---
-## Tempérament et effets
-Le traité décrit son tempérament comme chaud et sec au troisième degré {cite:canon-ibn-sina-print-v1 p.355}. Une note de l’éditeur identifie l’adhrion à l’al-hanwa, une sorte de plante {cite:canon-ibn-sina-print-v1 p.355}.
+## Impression et effets
+La lettre décrit sa nature comme tranchante et sèche jusqu'au troisième niveau. {cite:canon-ibn-sina-print-v1 p.355}. Les notes de l'éditeur identifient l'adreon dans le henné, qui est un type de plante {cite:canon-ibn-sina-print-v1 p.355}.
 
-## Usages selon l’organe
-Le traité lui prête un effet contre l’alopécie (da’ al-tha’lab) sous forme broyée avec du vinaigre {cite:canon-ibn-sina-print-v1 p.355}. Il mentionne l’application de sa cendre mêlée à du vinaigre contre la sciatique {cite:canon-ibn-sina-print-v1 p.355}. Il lui attribue un effet contre tous les poisons et surtout contre les piqûres {cite:canon-ibn-sina-print-v1 p.355}.
+## Utilisation par les membres
+Le message lui attribuait les effets de l'alopécie (callosités causées par les malheureux) sous forme de poudre de vinaigre. {cite:canon-ibn-sina-print-v1 p.355}. On dit qu'appliquer de la cendre mélangée au vinaigre sur la sciatique {cite:canon-ibn-sina-print-v1 p.355}. Ce médicament est associé à des effets contre toutes les toxines, en particulier contre la morsure {cite:canon-ibn-sina-print-v1 p.355}.
 
-## Matrice, règles, fœtus et désir (mention signalée dans le livre, réservée à la décision du fondateur)
-Le traité attribue à Dioscoride un propos sur une fausse couche qu’il associait à la variété montagnarde {cite:canon-ibn-sina-print-v1 p.355} ; ce rapport est attribué au livre et ne constitue pas une recommandation.
+## Matrices, cycles menstruels, fœtus et désirs (mentionnés dans le livre, à la discrétion des fondateurs uniquement)
+La lettre fait référence à des commentaires adressés à Dioscoride concernant la fin de son lien avec le type montagneux. {cite:canon-ibn-sina-print-v1 p.355}; Ce rapport est attribué à l'auteur et ne constitue pas une recommandation.

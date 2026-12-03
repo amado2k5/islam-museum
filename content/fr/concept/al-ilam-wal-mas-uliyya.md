@@ -2,38 +2,34 @@
 id: concept/al-ilam-wal-mas-uliyya
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-10
-  source: content/en/concept/al-ilam-wal-mas-uliyya.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-ilam-wal-mas-uliyya.md}
 ---
 ## Résumé
-Le cheikh Omar Abdelkafy critique les programmes et les chaînes qui présentent la superstition, la voyance et la frivolité. Il estime que ceux qui réalisent, présentent et parrainent ces programmes en répondent devant Dieu et devant les gens, et il appelle les téléspectateurs à les délaisser. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:11:00}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:36:30}
+Le cheikh Omar Abdelkafi a critiqué les programmes et chaînes diffusant des superstitions, de l'astrologie et de la farce, et a estimé que ceux qui préparent, présentent et entretiennent ces programmes sont responsables devant Dieu et l'humanité, et il a appelé les téléspectateurs à les abandonner. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:11:00}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:36:30}
 
-## La publicité des voyants à l'écran
-L'orateur dit que les voyants et les praticiens de l'astrologie achètent désormais de la publicité pour des sommes qui atteindraient des millions, afin d'égarer les gens (needs_source: the figure is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:03:30}
-Il dit que la parole est un dépôt confié devant Dieu et devant les gens, et il critique ceux qui dépensent leur argent dans l'interdit sans en assumer la responsabilité. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:03:30}
-Il dit que ces chaînes devraient être fermées parce que leur présence est nuisible, que les musulmans ne devraient pas s'y prêter, et que le monde progresse dans la recherche tandis que la nation reste en arrière. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30}
+## Annonces à l'écran pour prévisionnistes
+Sheikh a mentionné que des propriétaires de voyants et d'astrologie ont commencé à acheter des publicités valant des millions de dollars pour induire les gens en erreur ⁦(needs_source: الرقم لم يُسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:03:30}
+Il a dit que la parole est la confiance en Allah et en la présence des gens, et a critiqué ceux qui dépensent de l'argent à Muharram de manière irresponsable. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:03:30}
+Il a déclaré que ces canaux doivent être fermés car leur existence est dangereuse, et que les musulmans ne devraient pas s'en occuper, tandis que le monde progresse dans la recherche et que la nation est laissée pour compte. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30}
 
-## La responsabilité de ceux qui réalisent les programmes
-Il dit à ceux qui réalisent, dirigent et présentent de tels programmes de craindre Dieu, puisque tout ce qui mène à l'interdit est lui-même interdit, et puisque les nations progressent tandis que la nation musulmane reste en arrière. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:11:00}
-Il dit que les bouffonneries montrées à l'écran n'ont aucun rapport avec la religion. Il estime qu'un savant peut être franc comme un chirurgien, mais qu'il ne peut pas se moquer des gens. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:14:00}
-Il appelle les parrains et les présentateurs à craindre Dieu, puisqu'ils seront interrogés sur l'argent et sur le dépôt que représentent les médias, et il dit que les médias ne doivent pas se moquer des gens. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:21:30}
-Il estime que l'honnêteté dans les médias est l'un des dépôts les plus graves, et que ceux qui animent des programmes devraient inviter des personnes qui protègent les nations et n'attisent pas les divisions sectaires ; il dit qu'ils devraient unir plutôt que diviser. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:40:00}
+## Responsabilités du gestionnaire de programme
+Le cheikh a dit à ceux qui préparent, produisent et présentent des programmes qu'ils doivent craindre Dieu, car tout ce qui conduit à des actions interdites est interdit, et les nations avancent tandis que les nations sont à la traîne. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:11:00}
+Il a dit que les blagues et les clowns montrés à l'écran n'ont rien à voir avec la religion, et qu'il pense que le monde peut être aussi honnête qu'il en fait mal, mais qu'il n'est pas permis de se moquer des gens. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:14:00}
+Il a exhorté les sponsors et les présentateurs à craindre Dieu, car ils seraient interrogés sur l'argent et l'intégrité des médias, et il a dit que les médias ne devraient pas se moquer des gens. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:21:30}
+Il estime que l'honnêteté médiatique est l'une des plus grandes fiducies, et que les interlocuteurs doivent appeler ceux qui protègent la patrie et ne déclenchent pas de conflits sectaires, et qu'ils doivent s'unir, non diviser. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:40:00}
 
-## Les chaînes : bienfait et préjudice
-Il loue les chaînes qui répandent la bonne parole et un credo sain, et dit que les chaînes qui répandent ce qui corrompt nuisent à la société, à ses valeurs et à sa foi. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:21:00}
-Il dit que la corruption par les médias peut revêtir l'habit de la religion et nuire à l'identité et aux enfants, et il donne l'exemple d'une supercherie par appel téléphonique qui prétend qu'un homme n'a pas d'enfants. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:24:00}
-Il appelle ceux qui dirigent des chaînes diffusant la superstition à craindre Dieu pour leur religion, leur patrie, leurs enfants et l'esprit des jeunes de la nation. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:27:00}
+## Le chemin entre avantages et inconvénients
+Le cheikh a salué les canaux qui diffusent de bonnes paroles et des croyances sincères, affirmant que les canaux qui diffusent ce qui nuit à la société nuisent à la société, aux valeurs et aux croyances. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:21:00}
+Il a déclaré que la corruption par les médias peut se déguiser en religion et nuire aux identités et aux enfants, et a donné des exemples de tours téléphoniques prétendant qu'un homme n'a pas d'enfants. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:24:00}
+Il a déclaré que toute personne dirigeant une chaîne diffusant des superstitions doit craindre Dieu concernant sa religion, sa patrie, ses enfants et l'esprit de la jeunesse nationale. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:27:00}
 
-## Le point de vue de l'orateur : délaisser les chaînes et préserver l'intimité des foyers
-Le point de vue de l'orateur est que le temps d'un musulman est précieux et doit être consacré au bien, et que les gens devraient laisser ces chaînes sans les regarder et sans les appeler. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:36:30}
-Il estime que de telles chaînes ne devraient pas se trouver dans un foyer musulman, que les boycotter est le sermon le plus puissant, et que les gens les appellent au lieu de les éviter ; il exhorte à appeler plutôt les savants. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:46:00}
-Il estime que les différends familiaux privés ne devraient pas être exposés aux voisins, à la presse ni à l'État, et que les défauts d'un foyer doivent rester couverts. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:11:00}
-Il critique les enfants qui restent assis des heures devant la télévision. Il dit que les ophtalmologistes estiment qu'une heure devant un écran équivaut à huit heures de lecture (needs_source: the figure is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:17:00}
+## L'opinion du cheikh : quitter la chaîne et protéger la maison
+Cheikh estime que le temps d'un musulman est précieux et doit être utilisé pour le bien, et que les gens devraient quitter ce canal et ne pas s'y connecter. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:36:30}
+Il estimait que cette chaîne ne devait pas être réservée aux foyers musulmans, que boycotter la chaîne était le conseil le plus fort, et que les gens devaient les contacter plutôt que de l'éviter, il a donc appelé à ce que les chercheurs soient contactés à la place. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:46:00}
+Il estimait que les différends familiaux ne devaient pas être signalés aux voisins, à la presse ou à l'État, et que les pénuries de logements restaient cachées. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:11:00}
+Les enfants assis longtemps devant la télévision la critiquent, et il est noté que les ophtalmologistes estiment qu'une heure devant un écran équivaut à huit heures de lecture ⁦(needs_source: الرقم لم يُسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:17:00}
 
-## Les limites des programmes religieux
-Il n'aime pas que l'on fasse venir des savants sur les chaînes satellitaires pour débattre en public, et dit que le désaccord savant a sa place dans les cercles savants. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:40:30}
-Il dit que Dieu interdit d'insulter ce que les autres adorent ; les programmes qui provoquent de telles insultes ne devraient donc pas avoir lieu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:41:00}
+## Limitations des programmes religieux
+Sheikh n'aime pas inviter des chercheurs sur les chaînes satellites pour débattre ouvertement, et a déclaré que des différences d'opinion scientifiques devraient exister lors des réunions scientifiques. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:40:30}
+Il a dit que Dieu a interdit de maudire ce que d'autres adorent, donc il ne devrait pas y avoir de programme déclenchant cette malédiction. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:41:00}

@@ -2,22 +2,18 @@
 id: concept/al-ayn
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-06
-  source: content/en/concept/al-ayn.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-ayn.md}
 ---
 
 ## Résumé
-Le hadith affirme que le mauvais œil est réel : avec la permission de Dieu, il atteint sans contact la personne enviée. La ruqya et le rappel de Dieu sont présentés comme des moyens de le repousser.
+Le mauvais œil est réel, comme le dit le hadith ; il attaque les envieux, si Dieu le veut, sans les toucher, indépendamment de leur pureté et de leur mémoire.
 
 ## Dans les textes
-[[passage/quran-113-1|Le refuge auprès du Seigneur de l’aube]] · [[passage/quran-68-51|Le regard qui manque de faire trébucher]]
+[[passage/quran-113-1|Je cherche refuge auprès du Seigneur de l'Aube]] · [[passage/quran-68-51|Ils ont failli te frapper avec leurs regards.]]
 
-## Note
-Dans le récit d’Amir ibn Rabi'a et de Sahl ibn Hunayf, le mauvais œil a failli coûter la vie à un homme. Le dhikr et les prières de bénédiction y sont présentés comme des protections.
+## Notes
+Dans les récits d'Amir ibn Rabi'ah et de Sahl ibn Hunayf, une personne est amenée à mort ; la protection est un souvenir et une supplique à la bénédiction.
 
-## Dans l’Oxford Dictionary of Islam
-L’*Oxford Dictionary of Islam* présente le mauvais œil comme une croyance populaire : celui qui regarde ou fixe un bien précieux appartenant à une autre personne, par envie de sa bonne fortune, peut lui nuire, l’endommager ou le détruire. {cite:oxford-dictionary-of-islam e597}
+## Dans le Oxford Dictionary of Islam
+Le Oxford Dictionary of Islam traite le mauvais œil comme une croyance courante : quiconque voit ou fixe la propriété de quelqu'un d'autre, par jalousie pour sa chance, peut lui faire du mal, le blesser ou le blesser. {cite:oxford-dictionary-of-islam e597}

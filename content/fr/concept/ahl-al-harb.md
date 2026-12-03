@@ -2,38 +2,34 @@
 id: concept/ahl-al-harb
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-04
-  source: content/en/concept/ahl-al-harb.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ahl-al-harb.md}
 ---
 ## Définition
-Les ahl al-harb sont les non-musulmans qui n’ont pas conclu de pacte de protection et ne bénéficient ni d’un sauf-conduit ni d’un traité avec les musulmans. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3600}
+Les réchauffeurs étaient des non-musulmans qui n'avaient pas conclu de traité de dhimma et ne jouissaient ni de la sécurité ni de la paix du traité musulman. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3600}
 
-## Distinctions
-- Les gens sous protection (ahl al-dhimma) : les non-croyants qui vivent en terre d’islam moyennant le paiement de la capitation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3600}
-- Les rebelles (ahl al-baghy) : un groupe qui se soulève par la force contre l’imam légitime. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3601}
-- Les gens liés par un traité (ahl al-‘ahd) : ceux avec lesquels le souverain a convenu de suspendre la guerre pour une durée déterminée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3601}
-- Les bénéficiaires d’un sauf-conduit (musta’manun) : ceux qui entrent en terre d’islam sous couvert d’un sauf-conduit, ou le musulman qui en bénéficie pour entrer sur le territoire ennemi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3601}
+## Différences
+- Le dhimmi : des mécréants vivant sur terre islamique qui sont tenus de payer la jizya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3600}
+- Ahl al-Baghi : un groupe qui s'est rebellé contre l'imam Muslim dans la défaite. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3601}
+- Ahl al-Ahd : L'un d'eux est le soutien de l'Imam à mettre fin à la guerre dans un délai connu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3601}
+- Al-Mustaminun : Quiconque entre sain et sauf dans le pays de l'islam ou un musulman entre dans le pays de la guerre en toute sécurité. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3601}
 
-## Changement de statut
-- Une personne protégée, liée par un traité ou munie d’un sauf-conduit acquiert le statut de belligérant si elle rejoint le territoire ennemi et y demeure ou si elle rompt le pacte. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3601}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3602}
-- Un belligérant acquiert le statut de protégé par consentement, par un an de résidence en terre d’islam, par mariage ou à la suite d’une conquête. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3602}
+## Coup d'État
+- Un dhimmi, un traité ou quelqu'un assuré par la guerre peut retourner dans la zone de guerre et y rester, ou en rompant le traité. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3601}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3602}
+- Un warman devient un dhimmi par accord mutuel, en restant un an dans une maison islamique, par mariage ou en gagnant. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3602}
 
-## La vie et les biens
-- Dans la doctrine exposée ici, à défaut de pacte, la vie et les biens du belligérant ne sont pas protégés : ses combattants peuvent être tués et ses biens saisis comme butin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3604}
-- En présence d’un pacte, sa vie et ses biens sont protégés, et il est interdit de trahir celui qui a accordé un sauf-conduit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3605}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3606}
-- Les juristes s’accordent à autoriser, en temps de guerre, la destruction de leurs arbres et de leurs biens lorsque cela sert les intérêts des musulmans. Les hanafites, les malikites et un avis attribué à Ahmad l’admettent même à défaut d’un tel intérêt. Un avis hanbalite, al-Awza‘i, al-Layth et Abu Thawr l’interdisent dans ce cas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3606}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3607}
+## Leur sang et leur argent
+- S'il n'y a pas d'accord, les soldats gaspillent du sang et de l'argent, donc il est permis de tuer le combattant, et l'argent devient butin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3604}
+- S'il est un pacte, son sang et sa richesse sont protégés, et toute trahison par l'assuré est interdite. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3605}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3606}
+- Détruire des arbres et leurs biens en temps de guerre est autorisé si cela profite aux musulmans par consensus. Ils divergent d'opinion sur la destruction sans bénéfice. Les Hanafistes, Maliki et Ahmad la permettent dans un même récit, tandis que Hanbal l'interdit dans les récits d'Al-Awza'i, Al-Layth et Abu Thawr. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3606}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3607}
 
-## Legs, fondations et aumônes
-- Les hanafites et les malikites interdisent de léguer des biens à un belligérant. Les chaféites, selon l’avis jugé le plus solide, et les hanbalites l’autorisent s’il s’agit d’une personne nommément désignée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3607}
-- Une fondation en leur faveur est nulle de l’avis unanime des juristes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3608}
-- Les quatre écoles reconnaissent la validité des dons et des aumônes qui leur sont faits. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3608}
+## Testaments, dotations et actes
+- Volonté d'al-Harbi : interdite par les hanafites et les Maliki, et les Shafi'i l'ont autorisée dans les écoles les plus authentiques et hanbali pour certains Harbi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3607}
+- La suspension à leur encontre n'est pas valide sur la base de l'accord. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3608}
+- Les actes et dons qui leur sont donnés sont considérés comme valides selon les quatre Imams. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3608}
 
-## Succession, commerce, mariage et entretien
-- Pour la majorité des juristes, le fait de relever de deux territoires différents n’empêche pas les non-croyants d’hériter les uns des autres. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3608}
-- Le commerce avec les belligérants munis d’un sauf-conduit est permis. En temps de guerre, on ne peut leur fournir d’armes, mais l’exportation de denrées est autorisée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3608}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3609}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3610}
-- Un musulman peut épouser une juive ou une chrétienne du territoire ennemi, comme il peut épouser une femme des communautés protégées, en vertu de la permission donnée dans la sourate al-Ma’ida (5:5). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3610}
-- L’épouse d’un belligérant des gens du Livre a droit à son entretien au même titre qu’une épouse musulmane. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3610}
+## Héritage, commerce, mariage et allocations
+- Selon la majorité, les différences entre ces deux écoles n'empêchent pas l'héritage parmi les mécréants. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3608}
+- Le commerce avec les combattants était autorisé en toute sécurité, les armes n'étaient pas autorisées, les différends d'exportation étaient autorisés, et la nourriture pouvait leur être exportée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3608}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3609}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3610}
+- Le mariage musulman est permis pour la guerre écrite, comme le dhimmi, comme Allah le dit dans la sourate Al-Ma'idah (verset 5). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3610}
+- Des allocations obligatoires pour les épouses de militaires qui, selon la Bible, sont comme des femmes musulmanes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3610}

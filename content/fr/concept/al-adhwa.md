@@ -2,16 +2,12 @@
 id: concept/al-adhwa
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-05
-  source: content/en/concept/al-adhwa.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-adhwa.md}
 ---
 
 ## Résumé
-Al-Adhwa' est le pluriel brisé de dhu, « celui qui possède », et il désigne les rois et seigneurs du Yaman dont les noms sont formés avec dhu. Les plus célèbres sont les Mathamina, les huit princes de Himyar qui détenaient le droit d’investiture lors de l’élection d’un roi.
+Al-Adhwa est la forme plurielle brisée du mot « Dhu », signifiant le roi et le prince du Yémen dont les noms commencent par « Dhu ». Les plus célèbres sont les huit Adhwa de Himyar qui ont droit à être nommés lorsque le roi est choisi.
 
-## Le récit de l’Encyclopaedia of Islam
-L’Encyclopaedia of Islam (2e éd.), dans un article signé A. Schaade, explique qu’al-Adhwa' est le pluriel brisé de dhu. Le groupe le plus célèbre, les Mathamina, étaient les huit princes (kayl) de Himyar qui avaient le droit d’investiture lors de l’élection d’un roi. Leurs noms, tels que les donne l’Iklil d’al-Hamdani, comprennent Dhu Ya'dan, Dhu Ghazfar, Dhu Khalil, Dhu Mukar (Makar), Dhu Sahar, Dhu Sirwah, Dhu Thulubán (Tha'laban), Dhu 'Uthkulan, et parfois Dhu Murathid, qui apparaît dans les vers cités par Nashwan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 213}
+## Récit de l'Encyclopédie de l'Islam
+L'Encyclopédie islamique (deuxième édition, signée par A. Schaade) explique que « al-Adhwa » est la forme plurielle détachée du mot « Dhu ». Les plus célèbres sont les huit Adhwa d'Himyar, qui avaient la garde lorsqu'ils avaient été choisis par le roi. Leurs noms sont mentionnés, comme dans Al-Iklil d'al-Hamdani : Dhu Yadan, Dhu Ghazafar, Dhu Khalil, Dhu Makr (rusé), Dhu Sahar, Dhu Sarwah, Dhu Thalban (Thalaban), Dhu 'Athklan, et parfois Dhu Marthad, qui apparaissent dans des vers narrés par Nashwan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 213}

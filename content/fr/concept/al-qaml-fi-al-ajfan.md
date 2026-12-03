@@ -2,17 +2,11 @@
 id: concept/al-qaml-fi-al-ajfan
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-status:
-  review: published
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-02
-  source: content/en/concept/al-qaml-fi-al-ajfan.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-qaml-fi-al-ajfan.md}
 ---
-## La matière des poux et les personnes touchées
-Selon le Canon, les poux procèdent d’une humidité putride que la nature pousse vers la peau ; une chaleur non naturelle prédispose à leur apparition. Ils affectent surtout les personnes qui mangent des aliments très variés, font peu d’exercice, se tiennent malpropres et ne fréquentent pas les bains. {cite:canon-ibn-sina-print-v2 p.193}
+## Ce qui l'influence, c'est la substance et qui l'influence
+Pendant ce temps, les poux sont l'humidité pourrie poussée par la nature sur la peau, et la capacité de l'estomac à produire une chaleur anormale ; les plus touchés sont ceux qui préfèrent trop manger, sont inactifs, impurs et ne vont pas aux toilettes {cite:canon-ibn-sina-print-v2 p.193}
 
-## Le traitement
-Le texte commence par la purification du corps et de la tête en direction de l’œil, selon la méthode déjà exposée, particulièrement à l’aide de gargarismes préparés avec des substances astringentes. Viennent ensuite le lavage de l’œil et l’aspersion de sel marin et d’eaux sulfureuses ; on enduit le bord de la paupière d’une préparation à base de remèdes astringents (les noms des remèdes et des gargarismes, ainsi que leurs quantités, ne sont pas reproduits). {cite:canon-ibn-sina-print-v2 p.193}
+## Traitement
+Commencez par nettoyer le corps et la tête vers les yeux, comme vous le savez, notamment en rinçant avec des types astringents ; puis en rinçant les yeux et en les aspergant de sel de mer et d'eau sulfurée ; et en appliquant les bords des paupières avec un médicament à base de médicaments astringents (qui ne contiennent ni nom ni taille du médicament ni du bain de bouche) {cite:canon-ibn-sina-print-v2 p.193}

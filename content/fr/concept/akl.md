@@ -2,44 +2,40 @@
 id: concept/akl
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-05
-  source: content/en/concept/akl.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/akl.md}
 ---
-## Aliments licites et illicites
-Savoir ce qui est licite et ce qui est illicite en matière de nourriture fait partie de la religion, et l’on met en garde contre les aliments interdits. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252} Le Coran interdit certaines choses, comme la bête morte, le sang et la viande de porc ; la Sunna en interdit d’autres, comme les carnassiers munis de crocs ; la Loi se tait sur certaines. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252} Le détail est traité dans la notice sur les aliments ⁦(أطعمة)⁩.
+## Règles concernant la nourriture
+Expliquer ce qui est permis et interdit dans la nourriture est l'une des obligations religieuses, et il y a un avertissement de ne pas consommer les choses interdites. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252} Allah interdit des choses dans le Coran, comme la charogne, le sang et le porc, ainsi que des choses dans la Sunnah, comme les crocs d'animaux, et la charia reste silencieuse sur certains sujets. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252} Les détails de cela font référence à (aliment).
 
-## Les degrés du manger
-- Manger est obligatoire à hauteur de ce qui maintient une personne en vie, requis pour se tenir debout dans la prière et pour les jeûnes obligatoires, recommandé pour gagner sa vie et pour étudier, permis jusqu’à la satiété, et interdit au-delà de la satiété ou lorsqu’on sait que cela nuit à l’estomac. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3253}
-- Manger un peu au-delà de la satiété est réprouvé. Certains estimaient qu’on ne devait pas manger pour le plaisir ; l’avis juste est que cela est permis pour rendre grâce et pour avoir la force d’accomplir de bonnes œuvres. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3253}
+## Caractéristiques alimentaires
+- Manger est obligatoire dans la mesure où il empêche la destruction, et obligatoire dans la mesure où ceux qui sont obligés de prier debout et jeûnent sont recommandés d'obtenir de la nourriture et du savoir, d'être rassasiés, et d'être interdits de dépasser leur satiété ou s'il est connu qu'il peut endommager l'estomac. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3253}
+- Parmi les repas, il y a quelque chose de détesté, c'est-à-dire quelque chose d'un peu plus que rassasié. Certains disent qu'il est inapproprié de chercher le plaisir, et qu'il est permis de chercher la gratitude parce que cela se fait avec l'intention de la gratitude et de la piété en obéissance. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3253}
 
-## Sacrifice, aqiqa, expiation et vœux
-- Il est recommandé à celui qui sacrifie de manger de son sacrifice et d’en donner à d’autres ; les juristes s’accordent sur ce point pour un sacrifice qui n’était pas obligatoire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3254}
-- Si le sacrifice est devenu obligatoire par un vœu ou par une désignation, les malikites et, selon l’avis retenu, les hanbalites permettent d’en manger ; les chaféites l’interdisent, et les hanafites font une distinction. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3254}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}
-- Si le temps du sacrifice est passé, la majorité l’égorge en retard ; les hanafites le donnent vivant. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3254}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}
-- L’aqiqa, sacrifiée pour un nouveau-né, suit la même règle quant au fait d’en manger. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}
-- Dans l’expiation, celui qui s’en acquitte ne peut pas en manger. Pour le bénéficiaire, les chaféites et les hanbalites exigent le transfert de propriété ; les malikites tiennent le transfert pour la norme et certains admettent un repas s’il atteint la quantité due ; les hanafites acceptent qu’on leur permette de manger. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3256}
-- Dans un vœu, celui qui a fait le vœu ne peut pas en manger, puisque c’est une aumône ; le bénéficiaire peut en manger selon la forme du vœu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3256}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}
+## Manger du sacrifice, de l'aqiqah, de la rédemption et des serments
+- Il est recommandé que le sacrificateur mange à la victime et nourrisse les autres, et les experts juridiques s'accordent sur des sacrifices inacceptables. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3254}
+- Si le sacrifice obligatoire est fondé sur un serment ou une nomination, les Malikis et les Hanbalis permettent de manger, les Shafi'i l'interdisent, et les Hanafi le séparent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3254}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}
+- Quiconque est tenu d'offrir un sacrifice et les jours de sacrifice sont passés, selon la majorité, il le massacre comme prière de rédemption, tandis que selon l'école hanafite, il le rend comme un acte comme un serpent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3254}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}
+- 'Aqiqah, comme la recommandation de la victime d'en manger. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}
+- En rédemption, il n'est pas permis à la personne rachetée de manger de ces droits. Quant à ce qui est éligible, Shafi'i et Hanbal exigent la propriété de ce droit. Malik partage cette opinion, et certains permettent de manger si la quantité atteint la limite souhaitée, tandis que les Hanafites disposent de ce droit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3256}
+- Dans le cas des serments, il n'est pas permis au serment de manger de ce qui a été promis car c'est de l'amour, et il est permis de prêter un serment selon ce serment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3256}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}
 
-## Le repas de noces et l’hospitalité
-- Il est recommandé à l’invité convié à un repas de noces qui ne jeûne pas de manger ; à l’invité qui jeûne par surérogation, les chaféites et les hanbalites recommandent de rompre le jeûne pour honorer l’hôte, tandis que les hanafites et les malikites acceptent une invocation pour l’hôte. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3256}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}
-- L’hôte devrait manger avec son invité. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}
+## Hospitalité et étiquette en matière d'hospitalité
+- Toute personne invitée à une fête après la rupture du jeûne est conseillée de manger ; et toute personne qui jeûne volontairement est conseillée de rompre le jeûne selon les Shafi'i et les Hanbalis pour apaiser l'esprit accueillant, tandis que selon les hanafites et Maliki, la prière suffit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3256}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}
+- Il vaut mieux que les visiteurs mangent avec leurs convives. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}
 
-## Les convenances du repas
-- Avant de manger : s’enquérir de ce qu’un invité ne connaît pas, se hâter de manger lorsqu’on est servi, se laver les mains et prononcer la basmala. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3258}
-- Pendant le repas : manger de la main droite, de ce qui est le plus proche, sans s’accouder, à part égale entre les présents, honorer le pain et ne pas cracher. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3258}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3259}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3261}
-- Trois doigts, c’est la sunna ; davantage de doigts est réprouvé, sauf en cas de besoin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3260}
-- Une bouchée tombée est essuyée et mangée, et non laissée au diable. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3260}
-- On ne doit pas dénigrer la nourriture : le Prophète mangeait ce qu’il aimait et laissait ce qu’il n’aimait pas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3262}
-- L’usage d’un couteau, d’une cuillère ou d’autres ustensiles est permis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3262}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3263}
-- Après le repas : rendre grâce et invoquer en faveur de l’hôte ; il est recommandé de se rincer la bouche. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3259}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3261}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3262}
+## Étiquette alimentaire
+- Avant de manger : demandez des informations sur la nourriture si les invités ne savent pas, commencez le repas, lavez-vous les mains et mentionnez des noms. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3258}
+- Lors de la consommation : mangez avec votre main droite, mangez les aliments suivants, évitez de vous asseoir parmi les personnes présentes, respectez le pain et ne crachez pas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3258}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3259}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3261}
+- Manger avec trois doigts est une Sunnah, et manger avec plus de trois doigts n'est pas préféré sauf si nécessaire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3260}
+- Si la coupure tombe, laissez la plaie être retirée et mangée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3260}
+- La nourriture ne promet pas des conditions, car le Prophète mangeait généralement ce qu'il voulait et laissait ce qu'il n'aimait pas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3262}
+- Manger avec des couteaux, des cuillères et des couverts est autorisé. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3262}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3263}
+- Après les repas : Félicitations et demandes pour l'hôte, et il est également recommandé de rincer. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3259}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3261}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3262}
 
-## Manger ce qui appartient à autrui
-- Pour al-Shafi'i, le principe est que la nourriture est licite, sauf si Dieu ou le Prophète l’ont interdite ou si le propriétaire l’interdit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3263}
-- La personne en état de nécessité doit manger de la bête morte ou du bien d’autrui juste assez pour rester en vie, et le brigand ou le fugitif en état de péché n’a pas de dispense tant qu’il ne s’est pas repenti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3263}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3264}
-- Le passant peut manger d’un verger qui n’a pas de mur, après avoir appelé trois fois le propriétaire ; il ne peut rien emporter. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3264}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3265}
-- Les avis sont partagés sur le fait de manger des récoltes ; l’avis le plus prudent est de demander la permission. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3265}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3266}
-- Lancer des friandises lors des noces est réprouvé par la plupart des juristes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3266}
+## Manger sans le droit
+- Le principe de base selon Al-Shafi'i est que la nourriture est permise si elle n'appartient pas au propriétaire des humains ou n'est pas autorisée par ce dernier, sauf ce qui est interdit par Allah ou le Messager d'Allah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3263}
+- Une personne forcée doit manger à partir de la carcasse ou des biens d'autrui autant qu'elle peut se sauver elle-même. Quiconque emprunte ce chemin ou sort par désobéissance n'est pas autorisé tant qu'il ne se repent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3263}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3264}
+- Quiconque passe devant le jardin fruitier d'autrui peut manger dans ce jardin s'il n'a pas de mur, après avoir appelé le propriétaire trois fois, et il n'est pas autorisé à prendre la khabna (ce qu'il apporte du jardin). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3264}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3265}
+- Dans le récit d'Ahmad, manger des plantes diffère, mais l'opinion privilégiée est que la nourriture ne doit pas être consommée sans permission. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3265}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3266}
+- La propagation dans le mariage est détestée par la majorité des juristes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3266}

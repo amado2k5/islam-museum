@@ -2,17 +2,14 @@
 id: concept/aghac
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-concept-01-packet-03
-  source: content/en/concept/aghac.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/aghac.md}
 ---
+
 ## Résumé
-Aghac est un mot turcique signifiant « arbre » et « bois ». En turcique oriental, il désigne aussi une mesure de distance, la parasange.
+Aghaj est un mot turc signifiant « arbre » et « bois », et en turc oriental, ce mot fait également référence à l'unité de mesure de la distance, qui est le farsakh.
 
-## Présentation dans l’Encyclopédie de l’Islam
-En turc ottoman, aghac signifie « arbre » et « bois ». Les formes turciques orientales yighac et yighač sont les plus fréquentes ; al-Kashgari ne relève que yighač, qui, dans son usage, signifie « arbre », « bois », le membre viril et la parasange. Radloff relève aussi les formes yighat, aghač, aghatz, aghas et yaghač, avec les mêmes sens d’« arbre » et de « bois », ainsi que celui d’une mesure de distance. {cite:encyclopaedia-of-islam-2 vol. 1 p. 269}
+## Récit de l'Encyclopédie de l'Islam
+En ottoman, « Aghaj » signifie arbre et bois. Les formes les plus courantes en turc oriental sont « Çağığ » et « Çağık », mais le kashgari ne prononce que « Çağı », ce qui pour lui signifie arbre, bois, pénis et farsakh. Radlöf mentionne également d'autres formes telles que « Ägāt », « Ağığ », « Ağığ » et « Yagağ », avec la même signification et la même unité de distance. {cite:encyclopaedia-of-islam-2 vol. 1 p. 269}
 
-Al-Kashgari décrit la parasange comme trois fois la distance à laquelle un homme placé entre deux autres peut se faire entendre d’eux. Sa valeur a été donnée de différentes manières : deux coudées (karl) dans un vers de Mir 'Ali Shir Nawa'i ; une lieue espagnole ou quatre milles italiens selon Pietro della Valle ; six kilomètres selon Flandin et Costa ; et entre six et sept verstes russes selon Radloff. {cite:encyclopaedia-of-islam-2 vol. 1 p. 269}
+Al-Kashgari décrivait le farsakh comme trois fois la distance à laquelle quelqu'un est entendu debout entre deux hommes. Sa valeur est estimée sur la base de diverses estimations : deux bras (courboire) dans une maison conçue par Mir Ali Sher Nawa'i, un mile espagnol ou italien ou quatre miles à Pietro della Valle, six kilomètres en Flandre et en Costa, et entre six et sept Everest russe à Radlov. {cite:encyclopaedia-of-islam-2 vol. 1 p. 269}
