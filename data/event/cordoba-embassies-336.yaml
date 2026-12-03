@@ -18,7 +18,7 @@ date:
   start: { edtf: "0948~", hijri: "0336", calendar: julian, precision: year, status: tradition, derived: true, note: "336؛ التحويل مشتق {cite:nafh-tib-maqqari p. 400}." }
 relations:
   - { type: had_participant, target: person/abd-al-rahman-iii-al-nasir, role: "المحتفل بالسفراء", sources: [source/nafh-tib-maqqari] }
-  - { type: had_participant, target: person/mundhir-ibn-said-al-balluti, role: "الخطيب الفائز بفخر المجلس", sources: [source/nafh-tib-maqqari] }
+  - { type: had_participant, target: person/munzir-al-balluti, role: "الخطيب الفائز بفخر المجلس", sources: [source/nafh-tib-maqqari] }
   - { type: occurred_at, target: place/madinat-al-zahra, sources: [source/nafh-tib-maqqari] }
   - { type: during_reign, target: person/abd-al-rahman-iii-al-nasir, sources: [source/bayan-mughrib-idhari, source/nafh-tib-maqqari] }
 provenance:

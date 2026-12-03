@@ -16,5 +16,5 @@ Abd al-Masih ibn Amr ibn Qays ibn Hayyan ibn Buqayla. Buqayla s'appelait al-Hari
 ## La négociation pour les gens d'al-Hira
 Al-Baladhuri dit qu'il était d'âge avancé lorsqu'il sortit à la rencontre de Khalid ibn al-Walid pour négocier au nom des gens d'al-Hira, et qu'un échange bien connu eut lieu entre eux. Ils convinrent de cent mille à payer chaque année, et ce fut le premier argent porté d'Irak à Médine, en 12 H. {cite:futuh-buldan-maarif-1407 p.339} Voir [[event/conquest-of-al-hira|la conquête d'al-Hira]].
 
-## Notes pour la recherche
-- Il pourrait être la même personne que la notice [[person/abd-al-masih-ibn-buqayla|Abd al-Masih ibn Buqayla]], ou un doublon de celle-ci. Ceci demande vérification.
+## Le guide vers la terre de Koufa
+Al-Baladhuri rapporte qu'il vint à Sa'd et dit qu'il lui montrerait une terre qui descendait du désert et s'élevait au-dessus du terrain découvert. Il lui montra alors le site de l'actuelle Koufa, appelé Sursistan. {cite:futuh-buldan-maarif-1407 p.388}

@@ -13,4 +13,7 @@ Al-Maqqari relates that al-Nasir was devoted to building until he built the city
 
 Al-Maqqari says that al-Nasir was angry with Mundhir and swore that he would not pray the Friday prayer behind him, but he refused to dismiss him when his son al-Hakam asked him, saying that he was ashamed before God to lose an intercessor like him in his piety and sincerity. {cite:nafh-tib-maqqari p. 606-607}
 
-Note: the museum holds another entry for this person, [[person/mundhir-ibn-said-al-balluti|Mundhir ibn Sa'id al-Balluti]], and the two need to be reviewed for merging.
+## The Constantinople embassy of 336 AH
+Mundhir ibn Sa'id al-Balluti, judge and preacher of Córdoba in the time of al-Nasir. Al-Maqqari relates that al-Nasir celebrated the arrival of the envoys of the lord of Constantinople in 336 AH and ordered the preachers to preach, and they stumbled. Mundhir rose without preparation, preached, and recited a long poem that he improvised. {cite:nafh-tib-maqqari p. 401}
+
+Al-Maqqari says that people marvelled at him, and al-Nasir was impressed by him and then made him judge. He adds that his sermon on that day is transmitted in the books of Ibn Hayyan and others. {cite:nafh-tib-maqqari p. 401}
