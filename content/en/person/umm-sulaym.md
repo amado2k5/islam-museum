@@ -12,7 +12,7 @@ translators: ["Devin (SWE-2), draft translation"]
 In the Jahiliyya she married Malik ibn al-Nadr and bore Anas; she became Muslim with the Ansar's forerunners, Malik grew angry and went out to Syria and died there, and she married [[person/abu-talha-al-ansari|Abu Talha]] after him {cite:ibn-hajar-isaba p. 2006}.
 
 ## Her dower: Islam
-Ahmad relates from Anas that Abu Talha proposed to Umm Sulaym before he was Muslim, and she said: "Abu Talha, do you not know your god you worship grows from the earth? ... are you not ashamed to worship a tree? If you become Muslim, I want no dower from you but it" — he came and bore the two testimonies, and she said to Anas: "marry Abu Talha" {cite:ibn-hajar-isaba p. 2006}. In Ibn Sa'd's account: "her dower was Islam" {cite:ibn-hajar-isaba p. 2007}.
+Ahmad relates from Anas that Abu Talha proposed to Umm Sulaym before he was Muslim, and she said: "Abu Talha, do you not know your god you worship grows from the earth?"; "are you not ashamed to worship a tree? If you become Muslim, I want no dower from you but it" — he came and bore the two testimonies, and she said to Anas: "marry Abu Talha" {cite:ibn-hajar-isaba p. 2006}. In Ibn Sa'd's account: "her dower was Islam" {cite:ibn-hajar-isaba p. 2007}.
 
 ## The Prophet in her house
 Anas relates that the Prophet used to visit Umm Sulaym and she would offer him what she made for him; he entered no house but Umm Sulaym's apart from his wives' — when it was remarked on he said: "I have mercy on her: her brother and her father were killed with me" {cite:ibn-hajar-isaba p. 2007}. Ibn Hajar comments that his entering Umm Haram's house too is because the two sisters lived in one dwelling, and that she used to campaign with the Messenger of God {cite:ibn-hajar-isaba p. 2007}.
