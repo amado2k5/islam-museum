@@ -2,13 +2,14 @@
 id: person/ibn-abdus-al-jahshiyari
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abdus-al-jahshiyari.md}
 ---
 
 ## Overview
-Abu Abdallah ibn Abdus al-Jahshiyari wrote the reports of al-Muqtadir billah in thousands of folios. Al-Mas'udi says that a few small parts of them came into his hands. {cite:muruj-al-dhahab p.649-650}
+Abu Abdullah ibn Abd al-Jahshiyari menulis laporan al-Muqtadir Billah dalam ribuan halaman. Al-Mas'udi mengatakan bahwa sebagian kecil dari laporan tersebut sampai ke tangannya. {cite:muruj-al-dhahab p.649-650}
 
-## His compilation
-Men of knowledge told al-Mas'udi that he composed a separate brief account of each of the caliphs. {cite:muruj-al-dhahab p.649-650}
+## Kompilasi
+Al-Ulama mengatakan kepada Al-Mas'udi bahwa ia menulis catatan singkat terpisah tentang setiap khalifah. {cite:muruj-al-dhahab p.649-650}
 
-The Fihrist says that he began a book in which he selected a thousand nights of tales from the Arabs, the Persians and the Romans. Four hundred and eighty nights had been gathered for him, with about fifty folios for each night. Death overtook him before he completed the thousand. {cite:fihrist-ibn-al-nadim p.423}
+Fahrist mengatakan ia memulai sebuah buku di mana ia memilih seribu malam cerita dari bangsa Arab, Persia, dan Romawi. Empat ratus delapan puluh malam dikumpulkan untuknya, dengan sekitar lima puluh halaman per malam. Kematian menguasainya sebelum ia bisa menyelesaikan seribu halaman itu. {cite:fihrist-ibn-al-nadim p.423}

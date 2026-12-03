@@ -2,10 +2,11 @@
 id: person/ibn-al-muallim-al-wasiti
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-muallim-al-wasiti.md}
 ---
-## Summary
-Muhammad b. 'Ali, known as Ibn al-Mu'allim al-Wasiti al-Rathi, styled Najm al-Din; the famous poet — tender of verse, delicate of beauties, deft of nature, his poetry almost melting for softness. Long-lived in the crafting of qasidas, his age seconded his utterance; he wrote most in love-poetry, panegyric and the arts of purpose, easy of wording and true of meaning, the notes of longing, love and passion prevailing — so hearts clung. {cite:wafayat-ayan}
+## Ringkasan
+Muhammad ibn Ali, yang dikenal sebagai putra mediator perantara yang diwariskan, dijuluki Najm al-Din; penyair terkenal—lembut dalam puisi, halus dalam keindahan, terampil dalam alam, puisinya hampir meleleh karena kelembutan. Ia hidup lama dalam pembuatan puisi, dan usianya mendukung kata-katanya; ia menulis terutama dalam puisi cinta, pujian, dan seni tujuan, mudah disusun dan tulus dalam makna, nada kerinduan, cinta, dan gairah mendominasi—sehingga hati saling terkait. {cite:wafayat-ayan}
 
-## Among the Rifa'is
-Whenever he composed an ode the faqirs attached to Shaykh Ahmad b. al-Rifa'i memorised it and sang it in their sama' sessions. {cite:wafayat-ayan}
+## Di antara suku Rifai
+Setiap kali ia menulis puisi, orang miskin yang terkait dengan Sheikh Ahmed bin Al-Rifai akan menghafal dan menyanyikannya dalam pertemuan beracun. {cite:wafayat-ayan}

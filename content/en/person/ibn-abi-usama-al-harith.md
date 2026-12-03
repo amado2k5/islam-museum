@@ -2,11 +2,12 @@
 id: person/ibn-abi-usama-al-harith
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abi-usama-al-harith.md}
 ---
 
-## Overview
-Al-Harith ibn Muhammad ibn Abi Usama al-Tamimi al-Baghdadi, a hadith scholar and memoriser and a transmitter of reports from Baghdad, knowledgeable in the Qur'anic readings. He is described as trustworthy (thiqa). {cite:mawsuat-a3lam-ulama-adaba p.534}
+## Ringkasan
+Al-Harith ibn Muhammad ibn Abi Usama al-Tamimi al-Baghdadi, ulama hadis hadis, penghafal, dan narator laporan dari Baghdad, ahli dalam bacaan Al-Qur'an. Digambarkan sebagai dapat dipercaya. {cite:mawsuat-a3lam-ulama-adaba p.534}
 
-## Dates
-The encyclopaedia says he was born in 186 AH (802 CE) and died in 282 AH (895 CE). {cite:mawsuat-a3lam-ulama-adaba p.534} These dates come from a single source, so they need an additional source.
+## Sejarahnya
+Ensiklopedia menyebutkan bahwa ia lahir pada tahun 186 H (802 M) dan meninggal pada 282 H (895 M). {cite:mawsuat-a3lam-ulama-adaba p.534} Tanggal-tanggal ini berasal dari satu sumber, jadi mereka membutuhkan sumber tambahan.

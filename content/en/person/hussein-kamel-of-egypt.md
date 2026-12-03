@@ -2,19 +2,20 @@
 id: person/hussein-kamel-of-egypt
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hussein-kamel-of-egypt.md}
 ---
 
-# Hussein Kamel of Egypt
+# Hussein Kamel
 
 ## Summary
-Hussein Kamel (21 November 1853 – 9 October 1917) was Sultan of Egypt from 19 December 1914 to 9 October 1917, during the British protectorate. The second son of Khedive Isma'il, he was declared sultan after the British deposed his nephew, Khedive Abbas Hilmi II, ending Egypt's nominal Ottoman sovereignty; he was the first man to hold the title Sultan of Egypt since Tuman Bay II in 1517. {cite:wikipedia-hussein-kamel-en} {cite:wikipedia-hussein-kamel-ar}
+Hussein Kamel (21 November 1853 – 9 Oktober 1917) adalah Sultan Mesir dari 19 Desember 1914 hingga 9 Oktober 1917, selama masa Protektorat Inggris. Ia adalah putra kedua dari Khedive Ismail, yang diangkat menjadi Sultan setelah Inggris menggulingkan keponakannya, Khedive Abbas Helmy II, sehingga mengakhiri kedaulatan nominal Ottoman atas Mesir; ia adalah yang pertama memegang gelar Sultan Mesir sejak Tuman Bey II pada tahun 1517. {cite:wikipedia-hussein-kamel-ar} {cite:wikipedia-hussein-kamel-en}
 
-## Before the sultanate
-Before 1914 he had held office in Egypt: the Arabic article records his tenure at the ministry of public works, where he built the Cairo–Helwan railway, then at the ministry of finance, and the presidency of the Legislative Council (1909–1910 in the English article's succession boxes). {cite:wikipedia-hussein-kamel-ar} {cite:wikipedia-hussein-kamel-en}
+## Sebelum Kesultanan
+Sebelum tahun 1914, ia memegang posisi di Mesir: artikel Arab menyebutkan Direktorat Pekerjaan Umum di mana ia mendirikan jalur kereta Kairo–Helwan, kemudian Direktorat Keuangan, dan memimpin Dewan Konsultatif Hukum (1909–1910 menurut tabel artikel berbahasa Inggris). {cite:wikipedia-hussein-kamel-ar} {cite:wikipedia-hussein-kamel-en}
 
-## Reign
-He was declared Sultan of Egypt on 19 December 1914, after the occupying British forces had deposed Abbas Hilmi II on 5 November 1914. The new sultanate was presented as a restoration of the pre-Ottoman Egyptian sultanate, but it was a British protectorate, with effective political and military power in British hands. In 1915 he survived two assassination attempts: a shot fired at his carriage in Cairo on 8 April, and a bomb thrown at his carriage on 9 July as he travelled to a mosque for Friday prayers. {cite:wikipedia-hussein-kamel-en} {cite:wikipedia-hussein-kamel-fr}
+## Perjanjian
+Ia dinyatakan sebagai Sultan Mesir pada 19 Desember 1914, setelah pasukan pendudukan Inggris menggulingkan Abbas Helmy II pada 5 November 1914. Kesultanan baru ini dipresentasikan sebagai pemulihan Kesultanan Mesir pra-Ottoman, namun itu adalah perlindungan Inggris, dan kekuasaan politik serta militer sebenarnya berada di tangan Inggris. Pada tahun 1915, ia selamat dari dua upaya pembunuhan: sebuah peluru yang ditembakkan ke keretanya di Kairo pada 8 April, dan bom yang dilemparkan ke keretanya pada 9 Juli saat ia dalam perjalanan ke masjid untuk salat Jumat. {cite:wikipedia-hussein-kamel-ar} {cite:wikipedia-hussein-kamel-en}
 
-## Death and succession
-He died in Cairo on 9 October 1917 and was buried at the Al-Rifai Mosque in Cairo. His only son, Prince Kamal el Dine Hussein, declined the succession, and his brother Ahmed Fuad ascended the throne as Fuad I. {cite:wikipedia-hussein-kamel-en} {cite:wikipedia-hussein-kamel-ar}
+## Kematian dan Suksesinya
+Ia meninggal di Kairo pada 9 Oktober 1917, dan dimakamkan di Masjid Rifai di Kairo. Putra tunggalnya, Pangeran Kamal al-Din Hussein, menolak untuk menggantikannya, sehingga saudaranya Ahmed Fuad naik takhta sebagai Fuad I. {cite:wikipedia-hussein-kamel-ar} {cite:wikipedia-hussein-kamel-en}

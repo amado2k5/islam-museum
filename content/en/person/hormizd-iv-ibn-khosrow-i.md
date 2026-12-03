@@ -2,13 +2,14 @@
 id: person/hormizd-iv-ibn-khosrow-i
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hormizd-iv-ibn-khosrow-i.md}
 ---
 
 ## Overview
-Hormizd ibn Khosrow Anushirwan, a king of the Sasanian Persians. Al-Tabari mentions him under the heading "The reign of Hormizd ibn Khosrow Anushirwan". {cite:tabari-tarikh-abu-al-fadl j.2 p.172}
+Hormizd ibn Khosrow Anushirwan, raja Persia Sasanian. Al-Tabari menyebutnya dengan judul "Pemerintahan Hormizd ibn Khusraw Anushirwan." {cite:tabari-tarikh-abu-al-fadl j.2 p.172}
 
-Al-Tabari, at this point, gives what is said about the years of his rule and his affairs. The details of his government need an additional source.
+Pada tahap ini, al-Tabari menyajikan apa yang dikatakan tentang tahun-tahun pemerintahannya dan urusannya. Rincian pemerintahannya memerlukan sumber tambahan.
 
 ## In al-Dinawari
-[[person/abu-hanifa-al-dinawari|Al-Dinawari]] says Hormizd son of Khusraw was the son of a daughter of the Turkish Khaqan, and that his father's designation of him was written and deposited with the chief priest. {cite:akhbar-tiwal-amir p. 74} {cite:akhbar-tiwal-amir p. 75} As an instance of his justice he relates that Hormizd fined his own son Parviz because his horse had damaged a crop. {cite:akhbar-tiwal-amir p. 77} {cite:akhbar-tiwal-amir p. 78} In the eleventh year of his reign enemies surrounded him: the Turkish shah reached Herat and the Roman emperor advanced on Nisibis. {cite:akhbar-tiwal-amir p. 78}
+[[person/abu-hanifa-al-dinawari|Al-Danawari]] Ia mengatakan bahwa Hormizd, putra Khusraw, adalah putra putri Khagan Turki, dan penunjukan ayahnya ditulis dan diserahkan kepada imam besar. {cite:akhbar-tiwal-amir p. 74} {cite:akhbar-tiwal-amir p. 75} Sebagai contoh keadilannya, diceritakan bahwa Hormizd mendenda putranya Parviz karena kudanya merusak tanaman. {cite:akhbar-tiwal-amir p. 77} {cite:akhbar-tiwal-amir p. 78} Pada tahun kesebelas pemerintahannya, ia dikepung oleh musuh: Shah Turki mencapai Herat, dan kaisar Romawi maju menuju Nisibis. {cite:akhbar-tiwal-amir p. 78}

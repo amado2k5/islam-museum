@@ -2,11 +2,12 @@
 id: person/ibn-al-akhram-muhammad-ibn-yaqub
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-akhram-muhammad-ibn-yaqub.md}
 ---
 
-## Overview
-Abu Abdallah Muhammad ibn Yaqub ibn Yusuf al-Shaybani al-Nisaburi, known as Ibn al-Akhram, a hadith scholar from Nishapur and one of the scholars of hadith in the fourth century AH. {cite:mawsuat-a3lam-ulama-adaba p.363}
+## Ringkasan
+Abu Abdullah Muhammad ibn Ya'qub ibn Yusuf al-Shaybani al-Naysaburi, yang dikenal sebagai Ibn al-Akhrim, adalah seorang ulama hadis dari Nishapur dan seorang ulama hadis pada abad ke-4 H. {cite:mawsuat-a3lam-ulama-adaba p.363}
 
-## Dates
-The encyclopaedia says he was born in 250 AH (864 CE) and died in 344 AH (955 CE). {cite:mawsuat-a3lam-ulama-adaba p.363} These dates come from a single source, so they need an additional source.
+## Sejarahnya
+Ensiklopedia menyebutkan bahwa ia lahir pada tahun 250 H (864 M) dan meninggal pada 344 H (955 M). {cite:mawsuat-a3lam-ulama-adaba p.363} Tanggal-tanggal ini berasal dari satu sumber, jadi mereka membutuhkan sumber tambahan.

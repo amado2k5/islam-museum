@@ -2,12 +2,16 @@
 id: person/ibn-al-mundhir-al-naysaburi
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-mundhir-al-naysaburi.md}
 ---
 ## Overview
-Muhammad ibn Ibrahim ibn al-Mundhir al-Naysaburi, known as Abu Bakr, was a jurist who exercised ijtihad and one of the hadith memorisers; he was the shaykh of the Haram in Mecca. He was born in 242 AH (856 CE) and died in Mecca in 319 AH (931 CE) {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 pp. 294-295}.
+Muhammad ibn Ibrahim ibn al-Mundhir al-Naysburi, yang dikenal sebagai Abu Bakr, adalah seorang ahli hukum yang menjalankan ijtihad dan salah satu penghafal hadits; ia adalah kepala kelompok terlarang di Mekah. Ia lahir pada tahun 242 H (856 M) dan meninggal di Mekah pada tahun 319 H (931 M) {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 pp. 294-295}.
 
-## His works and what was said of him
-Al-Zirikli reports al-Dhahabi as saying that Ibn al-Mundhir was the author of books the like of which no one had composed {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 pp. 294-295}. He names "al-Mabsut" in jurisprudence; "al-Awsat fi al-Sunan wa-al-Ijma' wa-al-Ikhtilaf", in manuscript; "al-Ishraf 'ala Madhahib Ahl al-'Ilm", in manuscript, of which the third part, on jurisprudence, survives; "Ikhtilaf al-'Ulama'", in manuscript, of which the first part survives; and "Tafsir al-Qur'an", in manuscript, a large volume; and others {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 pp. 294-295}.
+## Karya-karyanya dan apa yang telah dikatakan tentang dirinya
+Al-Zarkali menceritakan bahwa Al-Dhahabi mengatakan bahwa Ibn Al-Mundhir adalah penulis buku-buku yang belum pernah ditulis oleh orang lain {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 pp. 294-295}. "Al-Mabsut" dalam bidang hukum; "Al-Awsat fi al-Sinan, al-Jama'ah, dan Kemerdekaan" dalam manuskrip; "Al-Ishraf 'ala al-Mudhib Ahl al-'Ilm" dalam naskah, dengan bagian ketiga masih dalam bidang hukum; "Ikhtiyar al-Ulama" dalam manuskrip, yang bagian pertamanya masih terpelihara; "Tafsir al-Qur'an," dalam manuskrip, sebuah volume besar; dan lainnya {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 pp. 294-295}.
 
-Ibn al-Imad's Shadharat lists him among the deaths of 318 AH {cite:shadharat-dhahab vol. 4 p. 90}, a year earlier than the 319 AH of al-Zirikli {cite:al-aalam vol. 5 p. 294-295}; the sources consulted do not settle the difference, so the museum keeps 319 and marks the date as debated.
+Mengingatnya di antara kematian tahun 318 AH {cite:shadharat-dhahab vol. 4 p. 90}, yaitu, sebelum tahun 319 H, yang disebutkan Al-Zarkali {cite:al-aalam vol. 5 p. 294-295}; sumber yang tersedia tidak menyelesaikan sengketa, sehingga museum mempertahankan tanggal pada 319 AH dan menempatkan tanggal tersebut dalam kategori yang dipersengketakan.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa ia adalah Abu Bakr Muhammad ibn Ibrahim ibn al-Mundhir al-Nisaburi, seorang ahli hukum dan penghafal yang tinggal di Mekah, lahir pada tahun 242 H. Pujian Al-Nawawi untuknya dan kesepakatan rakyat atas Imamate-nya disampaikan {cite:islamenc 108/10350}.

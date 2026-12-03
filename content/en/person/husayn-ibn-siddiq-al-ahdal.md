@@ -2,8 +2,9 @@
 id: person/husayn-ibn-siddiq-al-ahdal
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/husayn-ibn-siddiq-al-ahdal.md}
 ---
 
-## Overview
-Husayn ibn Siddiq ibn Abd al-Rahman al-Ahdal, a Yemeni scholar. He was born in Bayat in 850 AH (1446 CE) and died in 903 AH (1497 CE). He left manuscript works. {cite:mawsuat-a3lam-ulama-adaba p.522}
+## Ringkasan
+Hussein bin Siddiq bin Abdul Rahman Al-Ahdal adalah seorang ulama Yaman. Ia lahir di Bayat pada tahun 850 H (1446 M) dan meninggal pada 903 H (1497 M). Ia menulis karya manuskrip. {cite:mawsuat-a3lam-ulama-adaba p.522}
