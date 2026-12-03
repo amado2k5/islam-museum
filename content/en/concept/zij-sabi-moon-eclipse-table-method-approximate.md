@@ -2,10 +2,11 @@
 id: concept/zij-sabi-moon-eclipse-table-method-approximate
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-moon-eclipse-table-method-approximate.md}
 ---
-## The two eclipse tables
-For an approximate reading from the tables the Moon's true latitude at the time of opposition is entered in the two lunar eclipse tables, one for the farthest distance and one for the nearest. If the latitude is found in the nearer table alone, the digits and the minutes of fall are taken from it. If it falls in both, the difference between the two rows is taken and the corrections from the third table are applied to the far row. {cite:zij-sabi-nallino-byblion pp.162-163}
+## Tabel gerhana
+Untuk pembacaan perkiraan tabel, lintang aktual bulan pada waktu oposisi dimasukkan dalam dua tabel gerhana bulan, satu untuk yang terjauh dan satu lagi untuk yang terdekat. Jika lintang hanya ditemukan pada tabel terdekat, angka dan menit jatuh diambil darinya. Jika lintang jatuh di kedua baris, selisih antara dua baris diambil dan koreksi dari tabel ketiga diterapkan pada baris terjauh. {cite:zij-sabi-nallino-byblion pp.162-163}
 
-## The figures in this part
-The figures of the two tables are not transcribed here, because the pages carry numerals disturbed in the OCR; only the step is described. {cite:zij-sabi-nallino-byblion pp.162-163}
+## Angka-angka dalam bagian ini
+Bentuk tabel tidak disalin di sini, karena halaman berisi angka kacau di OCR; hanya langkah yang dijelaskan. {cite:zij-sabi-nallino-byblion pp.162-163}

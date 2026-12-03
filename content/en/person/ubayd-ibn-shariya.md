@@ -2,14 +2,15 @@
 id: person/ubayd-ibn-shariya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ubayd-ibn-shariya.md}
 ---
 ## Overview
-Ubayd ibn Shariya al-Jurhumi, a narrator of reports, who came as a delegate to Mu'awiya. He was one of the people of knowledge of the reports of the past and the histories of the ancient Arabs {cite:muruj-al-dhahab p.549-550}.
+Ubayd ibn al-Shari'ah al-Jarhumi, seorang narator narasi, datang sebagai delegasi ke Muawiyah. Ia memiliki pengetahuan tentang narasi masa lalu dan sejarah bangsa Arab kuno {cite:muruj-al-dhahab p.549-550}.
 
-al-Mas'udi reports that his book was in circulation in his time, and that a group of people of knowledge said his reports were fabricated from invented fables {cite:muruj-al-dhahab p.549-550}.
+Al-Mas'udi menyebutkan bahwa bukunya beredar pada masanya, dan sekelompok cendekiawan mengatakan laporannya dibuat-buat dari cerita yang dibuat-buat {cite:muruj-al-dhahab p.549-550}.
 
-## In Muhammad Qabbani, The Umayyad State from Birth to Fall (Damascus: Dar Wahy al-Qalam, 2006)
-Mu'awiya ibn Abi Sufyan ordered that what Ubayd ibn Sharya used to narrate to him in his assembly, of the histories of the ancient kings of Yemen and others, be written down {cite:umayyad-birth-to-fall-2006 p.168}.
+## Dalam Muhammad al-Qabbani, Negara Umayyah dari Lahir hingga Kejatuhan (Damaskus: Dar Wahy al-Qalam, 2006)
+Ia memerintahkan Muawiyah ibn Abi Sufyan untuk menuliskan apa yang diceritakan Ubayd ibn al-Shari'ah kepadanya dalam pertemuannya, tentang sejarah raja-raja kuno Yaman dan lainnya, {cite:umayyad-birth-to-fall-2006 p.168}.
 
-The book reports that Mu'awiya was keen to know the histories of the earlier nations, in the context of the beginnings of codification {cite:umayyad-birth-to-fall-2006 p.168}.
+Buku tersebut menyebutkan bahwa Muawiya sangat ingin mempelajari sejarah bangsa-bangsa sebelumnya dalam konteks dokumentasi awal {cite:umayyad-birth-to-fall-2006 p.168}.

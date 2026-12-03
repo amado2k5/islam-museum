@@ -2,10 +2,11 @@
 id: concept/non-necessary-and-non-harmful-causes
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/non-necessary-and-non-harmful-causes.md}
 ---
-## Summary
-In the eighteenth chapter Ibn Sina treats the causes that are neither necessary nor harmful: those that are not by their kind part of the nature and are not opposed to it. These are the things that meet the body other than the air, which is necessary, such as baths and kinds of rubbing {cite:canon-ibn-sina-print-v1 p.139}.
+## Ringkasan
+Dalam bab delapan belas, Ibn Sina membahas sebab-sebab yang tidak perlu maupun berbahaya: yang bukan sifat alam dan tidak menentangnya. Ini adalah hal-hal yang bertemu dengan tubuh selain udara, yang diperlukan, seperti mandi dan jenis astronomi {cite:canon-ibn-sina-print-v1 p.139}.
 
-## Two ways of acting
-Things acting from outside by contact act in two ways: either by what is fine in them passing into the pores, or by the organs drawing them in through their pores, or by both together; or by a pure quality that alters the body without mixing, as with a plaster that cools or heats in act and a warm compress, or by a quality in potency that the innate heat stirs into act, or by specific property {cite:canon-ibn-sina-print-v1 p.139}.
+## Dua cara bekerja
+Hal-hal yang bekerja secara eksternal melalui kontak bekerja dengan dua cara: baik dengan mengalirkan apa yang baik ke dalam pori-pori, melalui organ yang menariknya melalui pori-porinya, atau oleh keduanya; atau semata-mata dengan mengubah tubuh tanpa bercampur, seperti plester yang mendingin atau memanas selama aksi dan tekanan hangat, atau oleh gaya panas intrinsik yang bergerak ke dalam aksi, atau oleh sifat tertentu {cite:canon-ibn-sina-print-v1 p.139}.

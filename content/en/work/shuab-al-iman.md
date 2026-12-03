@@ -2,39 +2,44 @@
 id: work/shuab-al-iman
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/shuab-al-iman.md}
 ---
 
-## Summary
-Al-Jami' li-Shu'ab al-Iman ("the collection of the branches of faith") is a large hadith work by Abu Bakr Ahmad ibn al-Husayn [[person/al-bayhaqi-abu-bakr-ahmad-ibn-al-husayn|al-Bayhaqi]] (384–458 AH). It arranges hadiths by "branches" (shu'ab) of faith, covering belief, deed and character. Each branch gets its own chapter, numbered by branch, with the verses and hadiths reported under it. {cite:shuab-iman-dar-al-rushd-v10 p.5}
+## Ringkasan
+"Al-Jami' li Shu'ab al-Iman" oleh Abu Bakr Ahmad ibn al-Husayn [[person/al-bayhaqi-abu-bakr-ahmad-ibn-al-husayn|Al-Bayhaqi]] (384–458 H), sebuah kitab hadis utama yang mengatur hadits ke dalam 'cabang' iman, yaitu cabang-cabang kepercayaan, tindakan, dan karakternya. Buku ini menempatkan setiap cabang di bawah bagian terpisah dan menyajikan di bawahnya ayat, hadis, dan tradisi yang diceritakan di dalamnya. {cite:shuab-iman-dar-al-rushd-v10 p.5}
 
-## Structure and method
-Each chapter opens with a heading numbered by branch, such as "the fiftieth branch of faith", followed by the verses the author attaches to it, then the hadiths with their full isnads. The arrangement follows the branch scheme rather than the usual legal headings. The Dar al-Rushd edition's tenth volume (1423 AH) runs from branch 50 to branch 57. {cite:shuab-iman-dar-al-rushd-v10 p.5}
+## Struktur dan Metodologi
+Setiap bab dimulai dengan judul yang diberi nomor berdasarkan cabang, seperti "Lima Puluh Cabang Iman," kemudian Al-Bayhaqi menyebutkan ayat-ayat terkait, diikuti oleh hadits dengan rantai lengkapnya yang diatur sesuai status rantai, bukan berdasarkan topik yurisprudensi. Dalam jilid sepuluh edisi Dar Al-Rushd (1423 H), bagian-bagian tersebut tercantum dari yang kelima puluh hingga ke-lima puluh tujuh, {cite:shuab-iman-dar-al-rushd-v10 p.5}
 
-The chapters in this volume, by their headings in the edition:
+Bab-bab yang termasuk dalam volume ini, sesuai dengan judulnya dalam edisi:
 
-- **Branch 50, adherence to the community:** opens with a report from Abu Hurayra on three things God is pleased with and three He dislikes. This is the first hadith of the volume. {cite:shuab-iman-dar-al-rushd-v10 p.5}
-- **Branch 51, judging between people:** opens with the verses that command returning trusts to their owners and judging with justice. {cite:shuab-iman-dar-al-rushd-v10 p.30}
-- **Branch 52, enjoining good and forbidding wrong:** opens with the verses that describe the call to good and the prohibition of wrong as the mark of the successful. {cite:shuab-iman-dar-al-rushd-v10 p.43}
-- **Branch 53, cooperation in piety:** al-Bayhaqi explains that helping in righteousness is most needed where the need is greatest. {cite:shuab-iman-dar-al-rushd-v10 p.83}
-- **Branch 54, modesty in all its parts:** opens with an isnad for a hadith on modesty, numbered 7302 in the edition. {cite:shuab-iman-dar-al-rushd-v10 p.144}
-- **Branch 55, honouring parents:** opens with the verse that joins the worship of God with kindness to parents. {cite:shuab-iman-dar-al-rushd-v10 p.242}
-- **Branch 56, keeping ties of kinship:** opens with the verse warning against corruption on earth and cutting family ties. {cite:shuab-iman-dar-al-rushd-v10 p.317}
-- **Branch 57, good character:** includes controlling anger, gentleness toward others and humility. Al-Bayhaqi quotes Ahmad on good character as the soul's soundness. {cite:shuab-iman-dar-al-rushd-v10 p.350}
+- **Cabang Lima Puluh:** Kepatuhan pada apa yang dipegang kelompok ini, termasuk hadits Abu Huraira tentang kepuasan dan ketidaksukaan dalam tiga kualitas, dan ini adalah hadis pertama dalam buku dalam volume ini. {cite:shuab-iman-dar-al-rushd-v10 p.5}
+- **Bagian Lima Puluh Satu:** Menilai di antara manusia, dimulai dengan ayat-ayat yang memerintahkan pemenuhan kepercayaan dan menilai dengan keadilan. {cite:shuab-iman-dar-al-rushd-v10 p.30}
+- **Bagian Lima Puluh Dua:** Memerintahkan Kebaikan dan Melarang Kejahatan, dimulai dengan ayat-ayat yang menjadikan panggilan kepada kebaikan dan melarang kejahatan sebagai sifat dari yang berhasil. {cite:shuab-iman-dar-al-rushd-v10 p.43}
+- **Bagian Lima Puluh Tiga:** Kerja Sama dalam Kebenaran dan Kesalehan; Al-Bayhaqi menjelaskan bahwa bantuan dalam kebenaran diminta di mana pun dibutuhkan. {cite:shuab-iman-dar-al-rushd-v10 p.83}
+- **Bagian Lima Puluh Empat:** Kesederhanaan dalam bab-babnya, dimulai dengan rantai transmisi hadis tentang kesopanan bernomor 7302 dalam penomoran edisi. {cite:shuab-iman-dar-al-rushd-v10 p.144}
+- **Bagian Lima Puluh Lima:** Menghormati dan Tidak Taat kepada Orang Tua, dimulai dengan ayat yang menghubungkan penyembahan kepada Tuhan dengan kebaikan kepada orang tua. {cite:shuab-iman-dar-al-rushd-v10 p.242}
+- **Bagian Lima Puluh Enam:** Menjaga ikatan keluarga, dimulai dengan ayat yang memperingatkan tentang korupsi di bumi dan memutuskan ikatan keluarga. {cite:shuab-iman-dar-al-rushd-v10 p.317}
+- **Bagian Lima Puluh Tujuh:** Watak baik, yang mencakup menahan amarah, kelembutan, dan kerendahan hati. Al-Bayhaqi melaporkan dari Imam Ahmad bahwa makna watak baik adalah kemurnian jiwa. {cite:shuab-iman-dar-al-rushd-v10 p.350}
 
-## Content and sources
-These chapters tie faith to social and moral conduct: community, judgement, public good, cooperation, modesty, family duties and character. So the book holds ethics and family law next to creed, which sets it apart from pure works of doctrine. The first hadith of the volume links two things: the prohibition on wasting property, asking too much and idle talk, and the call to give sincere counsel to rulers. {cite:shuab-iman-dar-al-rushd-v10 p.5}
+## Konten dan apa yang didukungnya
+Bab-bab ini mengaitkan iman dengan pekerjaan sosial dan moral: komunitas, pemerintahan, perintah, larangan, kerja sama, kesopanan, menghormati orang tua, menjaga ikatan keluarga, dan karakter yang baik. Karena alasan ini, buku ini memuat hadits tentang etika serta hubungan keluarga dan sosial bersama hadits doktrinal, yang membedakan Shu'ab al-Iman dari kitab kredo murni. Hadis-hadis paling awal dalam volume ini menggabungkan larangan membuang kekayaan, sering bertanya, dan apa yang dikatakan, serta perintah untuk memberi nasihat kepada penguasa. {cite:shuab-iman-dar-al-rushd-v10 p.5}
 
-Branch 50 begins with an isnad that runs through Malik and Suhayl ibn Abi Salih to Abu Hurayra. {cite:shuab-iman-dar-al-rushd-v10 p.5}
+Lima Puluh Sekte berbicara tentang memegang erat tali Tuhan dan memisahkan, dan Al-Bayhaqi memulai dengan rantai yang terhubung ke Malik dari Suhail dari ayahnya dari Abu Huraira. {cite:shuab-iman-dar-al-rushd-v10 p.5}
 
-## The edition used
-The edition used here is the first Dar al-Rushd printing of 1423 AH (2003 CE) in ten volumes, with the tenth volume edited by Mukhtar Ahmad al-Nadawi. {cite:shuab-iman-dar-al-rushd-v10 p.1}
+## Edisi Disetujui
+Edisi yang disetujui dalam kartu ini adalah yang pertama oleh Dar Al-Rushd di Riyadh pada tahun 1423 H / 2003 M, dalam sepuluh jilid. Bagian kesepuluh membahas masyarakat dari abad kelima puluh hingga ke-57, disunting oleh Mukhtar Ahmed Al-Nadwi. {cite:shuab-iman-dar-al-rushd-v10 p.1}
 
-## For young visitors
-Shu'ab al-Iman is a large book by al-Bayhaqi that sorts hadiths into branches of faith. This volume has branches on community, justice, doing good, modesty, honouring parents, family ties and good character.
+## Untuk pengunjung muda
+Shu'ab al-Iman adalah sebuah kitab besar karya Abu Bakr al-Bayhaqi, di mana ia mengatur hadits menurut Shu'ab al-Iman. Dalam jilid ini, Anda akan menemukan bagian tentang komunitas, keadilan, kebaikan, kesopanan, menghormati orang tua, menjaga ikatan keluarga, dan karakter yang baik.
 
-## Research notes
-- The volume's branch headings and opening reports are cited to the scan pages above. The full count and order of all branches come from the other volumes of the work.
-- Internal cross-references between branches are numerous and should be followed in place.
-- Al-Subki's Tabaqat al-Shafi'iyya al-Kubra also describes al-Bayhaqi's works and quotes the branch numbering. {cite:tabaqat-shafiiyya-subki p.13}
-- Related concepts: [[concept/iman|faith]], [[concept/haya|modesty]], [[concept/birr|righteousness toward parents]], [[concept/amr-bil-maruf|enjoining good and forbidding wrong]].
+## Catatan untuk Peneliti
+- Buku dalam jilid sepuluh diindeks berdasarkan bagian (bagian 50 dan seterusnya), dan nomor hadis dimulai dari nomor edisi seri, seperti 7089 pada bagian lima puluh; editor menyebutkan angka-angka tersebut dalam catatan kakinya. {cite:shuab-iman-dar-al-rushd-v10 p.5}
+- Bagian-bagian yang termasuk dalam volume ini tidak selesai tanpa meninjau volume lainnya; jumlah total bagian dan susunan lengkapnya diambil dari volume lain dalam buku ini.
+- Referensi internal antar bab sangat banyak, dan bagus untuk menelusurinya pada tempatnya sepanjang buku.
+
+## Doa
+- [[concept/iman|Iman]] Inilah asal-usul dari mana orang-orang dalam buku ini bercabang.
+- [[concept/haya|kesopanan]]، و [[concept/birr|Tanah]]، و [[concept/amr-bil-maruf|Memerintahkan Kebaikan dan Melarang Kejahatan]] Topik untuk orang-orang tertentu dalam volume ini.
+- Di antara sumbernya dalam Kelas Syafi'i utama adalah deskripsi dan buku-buku Al-Subki, dan Al-Subki memberikan rincian tentangnya dalam biografinya. {cite:tabaqat-shafiiyya-subki p.13}

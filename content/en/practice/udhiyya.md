@@ -2,24 +2,28 @@
 id: practice/udhiyya
 lang: en
 source_lang: ar
-translators: [Devin]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/udhiyya.md}
 ---
-## Summary
-The udhiyya (sacrificial animal) — also called dahiyya, plural adahi/dahaya — is, in the law, what is slaughtered seeking nearness to God on the days of nahr; the Day of Sacrifice is named for it. What is slaughtered for sale or food is not of it, nor what is slaughtered outside those days, nor the 'aqiqa or the compensations of pilgrimage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2864}
+## Ringkasan
+Pengorbanan dengan damma atau kasra pada hamza, disebut al-dhiyah, dan jamaknya adalah al-adhahi dan al-dhadahi; dalam Syariah: apa yang dibakar sebagai cara mendekatkan diri kepada Allah Yang Maha Kuasa selama hari-hari persembahan, dan hari korban dinamai menurut itu. Tidak ada yang dibakar untuk dijual atau dimakan, tidak ada yang dibakar di luar hari-hari itu, tidak ada 'aqiqah, atau hadiah untuk ritual. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2864}
 
-## Beside qurban and hady
-Qurban is broader — anything offered for nearness, slaughtered or not. The hady is what is slaughtered of livestock in the Sanctuary on the days of nahr for tamattu', qiran, or to redress a rite; when intended purely for nearness it resembles the udhiyya so closely that only intention separates them: the hady's vower intends an offering conveyed to the Sanctuary, the udhiyya's intends slaughter specific to the excellent days. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2864} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2865}
+## Antara pengorbanan dan pengorbanan
+Pengorbanan lebih luas daripada pengorbanan karena adalah segala sesuatu yang digunakan untuk mendekatkan diri kepada Allah, seperti pengorbanan dan lainnya. Pengorbanan adalah apa yang dibakar dalam Haram selama hari-hari pengorbanan untuk kenikmatan, pernikahan, atau paksaan ritual; jika hanya dimaksudkan untuk kedekatan, pengorbanan dianggap mencurigakan dan perbedaannya hanya dibuat oleh niat: orang yang bermaksud hewan kurban berarti mendedikasikan hewan itu kepada Haram dan menghormatinya, dan yang bermaksud melakukan pengorbanan berarti penyembelihan khusus pada hari-hari yang berbudi luhur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2864} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2865}
 
-## 'Aqiqa, far' and 'atira
-The 'aqiqa is slaughtered in thanks for a newborn; the udhiyya thanks for the blessing of life itself. The far' — the first-born of the flock which the Jahiliyya slaughtered for their idols — came to be slaughtered for God, and the 'atira — a Rajab sacrifice to their deities — likewise, without obligation or fixed time. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2865}
+## Al-Aqiqah, Al-Far', dan Al-Atirah
+Aqiqah adalah yang terbakar sebagai tanda syukur atas kelahiran bayi baru lahir, dan persembahan adalah ucapan syukur atas berkah kehidupan. Ranting adalah hasil pertama dari hewan tersebut, yang digunakan pada era pra-Islam untuk menyembelih bagi para tiran mereka, sehingga umat Muslim mulai menyembelihnya untuk Tuhan. 'Atirah adalah korban yang disembelih di Rajab untuk para dewa mereka, lalu dibakar untuk Tuhan tanpa kewajiban atau batasan waktu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2865}
 
-## The status of the sacrifice in al-Nawawi's al-Majmu'
+## Keputusan tentang pengorbanan secara keseluruhan menurut Al-Nawawi
 
-[[person/al-nawawi|Al-Nawawi]] sets out in [[work/al-majmu-sharh-al-muhadhdhab|al-Majmu']] the scholars' views on the sacrifice:
+Tampilan [[person/al-nawawi|Nuklir]] Dalam "[[work/al-majmu-sharh-al-muhadhdhab|Total]]» Sekolah Pemikiran Para Sarjana tentang Pengorbanan:
 
 :::perspectives
-- **Sunni, Shafi'i and the majority: an emphasised sunna for one who can afford it, not obligatory**: the view of most scholars, among them Abu Bakr, Umar, Bilal, Abu Mas'ud al-Badri, Sa'id ibn al-Musayyib, Ata', Alqama, al-Aswad, Malik, Ahmad, Abu Yusuf, Ishaq, Abu Thawr, al-Muzani, Dawud and Ibn al-Mundhir. {cite:majmu-irshad-v8 p.358}
-- **Sunni, Hanafi and those who agree: obligatory for one who can afford it**: held by Rabi'a, al-Layth ibn Sa'd, Abu Hanifa and al-Awza'i, except for the pilgrim at Mina; Muhammad ibn al-Hasan held it obligatory for town residents; the well-known view of Abu Hanifa is that it is obligatory for a resident who owns the zakat threshold. {cite:majmu-irshad-v8 p.359}
+- **Ahl al-Sunnah, Shafi'i, dan mayoritas: Sunnah yang dikonfirmasi untuk orang kaya dan tidak wajib**: Sebagian besar ulama telah mengatakan hal ini, termasuk Abu Bakr, Umar, Bilal, Abu Mas'ud al-Badri, Sa'id ibn al-Musayyib, Ata, Alqamah, al-Aswad, Malik, Ahmad, Abu Yusuf, Ishaq, Abu Thawr, al-Muzani, Dawood, dan Ibn al-Mundhir. {cite:majmu-irshad-v8 p.358}
+- **Ahl al-Sunnah, Hanafi, dan mereka yang setuju dengan mereka: wajib bagi orang kaya**: Rabi'ah, Al-Layth ibn Sa'd, Abu Hanifa, dan Al-Awza'i, kecuali para peziarah di Mina; dan Muhammad ibn Al-Hasan berkata: Wajib bagi penduduk kota; dan narasi terkenal dari Abu Hanifa menyatakan bahwa wajib bagi penduduk yang memiliki nisab. {cite:majmu-irshad-v8 p.359}
 :::
 
-Al-Nawawi gives the evidence of those who hold it obligatory: the Prophet's own sacrifice together with the command to follow his example in [[passage/quran-33-21|al-Ahzab 21]]; the hadith of Abu Ramla ibn Mikhnaf that "every household owes each year a sacrifice and an atira", reporting al-Tirmidhi's grading of it as good and al-Khattabi's remark that its source is weak because Abu Ramla is unknown; Jundab's hadith ordering one who slaughtered before the prayer to slaughter again; and Abu Hurayra's hadith "whoever has the means and does not sacrifice, let him not come near our prayer-place", reporting from al-Bayhaqi, citing al-Tirmidhi, that it is soundly attributed to Abu Hurayra himself. {cite:majmu-irshad-v8 p.359}
+Al-Nawawi menyebutkan bukti di antara yang paling wajib: pengorbanan Nabi saat memerintahkan untuk menirunya dalam [[passage/quran-33-21|Al-Ahzab 21]], dan hadis Abu Ramla ibn Mikhnaf: 'Setiap rumah tangga memiliki kurban dan 'Atirah' (kurban dan 'Atirah) setiap tahun.' Tahseen al-Tirmidhi melaporkan darinya, dan pernyataan al-Khattabi bahwa jalan keluar lemah karena Abu Ramla tidak diketahui, hadis Jundub mengenai perintah mengembalikan mereka yang disembelih sebelum shalat, dan hadis Abu Huraira: 'Siapa pun yang menemukan sumber daya yang cukup dan tidak berkorban, ia tidak boleh datang untuk berdoa.' Juga dilaporkan dari al-Bayhaqi dari al-Tirmidhi bahwa putusan yang benar adalah penangguhannya terhadap Abu Huraira. {cite:majmu-irshad-v8 p.359}
+
+## In the Encyclopedia of Islamic Content
+Kartu korban didefinisikan sebagai nama untuk hewan yang dibakar, yaitu unta, sapi, dan domba, selama hari-hari Idul Fitri dengan tujuan mendekatkan diri kepada Tuhan dengan cara tertentu; kartu ini membatasinya pada hari Idul Fitri dan tiga hari setelahnya, serta mengecualikan apa yang disembelih untuk dijual, dimakan, atau dihormati tamu. Dalam bahasa tersebut disebutkan bahwa ini adalah nama untuk apa yang disembelih pada pagi hari Hari Pengorbanan {cite:islamenc 105/1643}.

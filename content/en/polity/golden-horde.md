@@ -2,18 +2,19 @@
 id: polity/golden-horde
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/golden-horde.md}
 ---
-## Overview
-The state of the sons of Jochi (Batu Khan), son of Genghis Khan, in the Qipchaq steppe, from Filaq to Bulghar; it is the Golden Horde. It was founded by [[person/jochi-ibn-genghis|Jochi]], according to Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
+## Ringkasan
+Negara Banu Jochi (Doshi Khan) putra Genghis Khan di Dataran Kipchak, dari Falaq hingga Bulgar, yang merupakan Suku Emas. Didirikan oleh [[person/jochi-ibn-genghis|Joji]] Menurut Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
 
-## Berke
-Jochi's sons were Nuqaya and Berke. Berke embraced Islam at the hands of a shaykh of the companions of Najm al-Din Kubra in Bukhara. He asked his brother Mengu-Timur for leave to seize the lands of the caliphate. {cite:tarikh-ibn-khaldun-ibar}
+## Kolam
+Jochi digantikan oleh putra-putra Nakhwa dan Baraka. Baraka memeluk Islam di tangan seorang sheikh dari para sahabat Najm al-Din Kubra di Bukhara. Ia meminta izin dari saudaranya Mankufan untuk merebut urusan kekhalifahan. {cite:tarikh-ibn-khaldun-ibar}
 
-## Sarai and Uzbek
-Their state was in Sarai until Uzbek ruled. Islam appeared among them, and they intermarried with the kings of Egypt. {cite:tarikh-ibn-khaldun-ibar}
+## Sarai dan Azbek
+Negara mereka berada di Sarai hingga raja Azbek, sehingga Islam muncul di antara mereka dan mereka menjadi inbreeder raja-raja Mesir. {cite:tarikh-ibn-khaldun-ibar}
 
-A second source is needed: the dates of founding and end are not recorded in the data.
+Memerlukan sumber tambahan: tanggal penyelesaian dan akhir tidak dicatat dalam data.
 
-## Encyclopaedia of Islam note: the name
-Altin Orda is the modern Turkish imitation of the Russian term Zolotaya Orda, "Golden Horde". The article refers the reader to the Batu'ids. {cite:encyclopaedia-of-islam-2 vol. 1 p. 446}
+## Catatan dari Ensiklopedia Islam: Nama
+"Altin Ordu" adalah tradisi Turki modern dari ungkapan Rusia "Zolotaya Orda," yang berarti "urat emas." Zat ini merujuk pada zat "Bataviyun." {cite:encyclopaedia-of-islam-2 vol. 1 p. 446}

@@ -2,29 +2,30 @@
 id: concept/mamiran
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mamiran.md}
 ---
 
 ## Nature and selection
-A wood like knots leaning to black with a slight bend, sharper than the dyers' roots {cite:canon-ibn-sina-print-v1 p.569}.
+Kalung kayu yang cenderung hitam dengan sedikit lengkungan, lebih tajam daripada akar pewarna {cite:canon-ibn-sina-print-v1 p.569}.
 
 ## Temperament
-Hot and dry at the end of the second degree {cite:canon-ibn-sina-print-v1 p.569}.
+Panas dan kering di akhir derajat kedua {cite:canon-ibn-sina-print-v1 p.569}.
 
-## Actions and properties
-Cleansing and purifying {cite:canon-ibn-sina-print-v1 p.569}.
+## Kata kerja dan Properti
+Pemurnian dan Pembersihan {cite:canon-ibn-sina-print-v1 p.569}.
 
-## Cosmetic uses
-It cleanses the whiteness of the nails {cite:canon-ibn-sina-print-v1 p.569}.
+## Ornamen
+membersihkan pemutihan kuku {cite:canon-ibn-sina-print-v1 p.569}.
 
-## Head, ears and teeth
-Its juice draws thick humidity from the head and purifies the superfluities of the brain, and its root helps toothache {cite:canon-ibn-sina-print-v1 p.569}.
+## Organ kepala
+Jusnya menyerap kelembapan kental dari kulit kepala dan memurnikan otak yang berlebihan, dan akarnya membantu meredakan sakit gigi. {cite:canon-ibn-sina-print-v1 p.569}.
 
-## Eyes
-It purifies the whiteness in the eye and sharpens sight when used as kohl, and cleanses the thick humours, especially its juice {cite:canon-ibn-sina-print-v1 p.570}.
+## Organ mata
+Memurnikan putih mata dan mempertajam penglihatan saat digunakan sebagai larutan, serta membersihkan cairan kental, terutama jusnya {cite:canon-ibn-sina-print-v1 p.570}.
 
-## Digestion and the organs of nourishment
-Its root helps jaundice {cite:canon-ibn-sina-print-v1 p.570}.
+## Organ makanan
+Akarnya membantu mengatasi penyakit kuning {cite:canon-ibn-sina-print-v1 p.570}.
 
 ## Excretory organs
-It helps colic and promotes urine {cite:canon-ibn-sina-print-v1 p.570}.
+Membantu mengatasi kolik dan mendorong buang air kecil {cite:canon-ibn-sina-print-v1 p.570}.

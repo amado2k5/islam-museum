@@ -1,12 +1,13 @@
 ---
 id: place/ajlun
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ajlun.md}
 ---
 
 ## Summary
-Ajlun is a mountainous district of Transjordan, north of the Wadi al-Zarqa' and west of the Hamad. Its fortress, Kal'at 'Ajlun, was built by Izz al-Din Usama.
+Ajloun adalah wilayah pegunungan di timur Yordania, utara Wadi az-Zarqa dan barat Hammad. Osama bin Munqidh membangun bentengnya di Kastil Ajloun.
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.) describes 'Ajlun as a district of Transjordan bounded by the Yarmuk to the north, the Hamad to the east, the Wadi al-Zarqa' to the south and the Ghawr to the west. It partly corresponds to the old territory of Gilead, and in Roman times it held towns of the Decapolis. The name seems to be Aramaic. It was first called Jabal Darash, and later Jabal 'Awf after a turbulent tribe that occupied it in the Fatimid period. The amir Izz al-Din Usama pacified it, having been granted it in fief by al-Malik al-'Adil b. Ayyub, and built there, on the site of an ancient monastery, a fortress called Kal'at 'Ajlun. It was rebuilt in the Mamluk period, when 'Ajlun was one of the districts of Damascus. At present 'Ajlun is a kada, whose chief place is Irbid. {cite:encyclopaedia-of-islam-2 vol. 1 p. 227}
+Ensiklopedia Islam (Edisi Kedua) menggambarkan Ajloun sebagai wilayah di timur Yordania, berbatasan di utara dengan Yarmouk, di timur dengan Hammad, di selatan dengan Wadi az-Zarqa, dan di barat oleh Lembah Yordan. Sebagian wilayah ini sesuai dengan Gilead kuno dan merupakan rumah bagi kota-kota Decapolis pada era Romawi. Nama ini tampaknya berasal dari bahasa Aram. Awalnya disebut Gunung Darash, kemudian Gunung Auf, sesuai nama suku bermasalah yang menetap di sana pada era Fatimiyah. Pangeran Izz al-Din Osama menaklukkannya setelah Raja al-Adil ibn Ayyub memutusnya, dan membangun di sana, di lokasi sebuah biara kuno, sebuah benteng yang dilaporkan bernama Benteng Ajloun. Benteng ini dibangun kembali pada era Mamluk ketika Ajloun menjadi salah satu distrik di Damaskus. Saat ini, benteng ini menjadi distrik ibu kotanya, Irbid. {cite:encyclopaedia-of-islam-2 vol. 1 p. 227}

@@ -2,17 +2,20 @@
 id: event/expedition-of-safwan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/expedition-of-safwan.md}
 ---
+## Ringkasan
+Pada bulan Rabi' al-Awwal tahun 2 H (September 623 M), ia diserang [[person/kurz-ibn-jabir-al-fihri|Karz bin Jaber Al-Fihri]] Di sisir [[place/medina|Madinah]] Ia menjarah ternak Muslim, dan Nabi pergi mencari tujuh puluh orang dari para sahabatnya. Pertempuran ini disebut Pertempuran Pertama Badr. {cite:mubarakpuri-raheeq p.199}
 
-## Summary
-In Rabi' al-Awwal 2 AH (September 623 CE) [[person/kurz-ibn-jabir-al-fihri|Kurz ibn Jabir al-Fihri]] raided the pasture-herds of [[place/medina|Medina]] and plundered the Muslims' livestock. The Prophet went out in pursuit of him with seventy of his Companions. This expedition is also called the first Badr. {cite:mubarakpuri-raheeq p.199}
+## Pengejaran dan Panji
+Nabi menunjuk tuannya atas Madinah [[person/zayd-ibn-haritha|Zaid bin Haritha]], dan panjinya berwarna putih dan dibawa [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]]. {cite:mubarakpuri-raheeq p.199} {cite:zad-al-maad 2/84}
 
-## The pursuit and the banner
-The Prophet left his freedman [[person/zayd-ibn-haritha|Zayd ibn Haritha]] in charge of Medina. The banner was white and was carried by [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]]. {cite:mubarakpuri-raheeq p.199} {cite:zad-al-maad 2/84}
-
-The Prophet pursued Kurz as far as the valley of [[place/safwan|Safwan]] on the side of [[place/badr|Badr]], but Kurz had got away from them. The Prophet and his companions returned to Medina without fighting. {cite:mubarakpuri-raheeq p.199} {cite:ibn-hisham-sira 1/599}
+Nabi itu meminta ceri sampai ia tiba di sebuah lembah [[place/safwan|Safwan]] Di satu sisi [[place/badr|Badr]] Namun seorang utusan meleset dan melarikan diri, sehingga Nabi dan para pengikutnya kembali ke Madinah tanpa perlawanan. {cite:mubarakpuri-raheeq p.199} {cite:ibn-hisham-sira 1/599}
 
 
-## In The Sealed Nectar (pp.197–200)
-In Rabi' al-Awwal of the second year Kurz ibn Jabir raided the pastures of Medina. The Prophet went out with seventy men in pursuit, as far as Safwan on the side of Badr, but did not overtake him. He left Zayd ibn Haritha in charge of Medina, and the banner was with Ali ibn Abi Talib. {cite:mubarakpuri-raheeq p.199}.
+## Dalam Nektar Tertutup (hlm. 197–200)
+Pada Rabi' al-Awwal tahun kedua, Karz ibn Jabir al-Fihri menyerang padang rumput di Madinah. Nabi berangkat dengan tujuh puluh orang untuk mengejarnya hingga ia tiba di Sifwan dekat Badr, namun ia tidak berhasil mengejarnya. Ia mengangkat Zayd ibn Haritha sebagai wakil Madinah, dan panji itu bersama Ali ibn Abi Talib {cite:mubarakpuri-raheeq p.199}.
+
+## Novel Buku (Al-Sallabi)
+Al-Sallabi menyebut peristiwa ini sebagai 'Pertempuran Pertama Badr'; peristiwa ini disebabkan oleh Karz ibn Jabir al-Fihri yang menyerang kota Sarh dan menjarah beberapa unta serta ternak. Nabi memulai pencarian hingga ia tiba di sebuah lembah bernama Safwan dekat Badr, tetapi ia melewatkan Karz dan kembali ke Madinah {cite:sallabi-ali-vol1 p. 78}. Nabi Ali memberikan panji putihnya dalam pertempuran ini {cite:sallabi-ali-vol1 p. 78}. Buku ini menampilkan perusahaan-perusahaan ini sebagai awal dari jihad tempur, dan bahwa mereka mewakili tahun kejutan yang disebutkan dalam Al-Qur'an {cite:sallabi-ali-vol1 p. 78}.

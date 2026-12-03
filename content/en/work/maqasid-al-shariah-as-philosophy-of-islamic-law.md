@@ -2,14 +2,14 @@
 id: work/maqasid-al-shariah-as-philosophy-of-islamic-law
 lang: en
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art4c"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art4c", source: "content/ar/work/maqasid-al-shariah-as-philosophy-of-islamic-law.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/maqasid-al-shariah-as-philosophy-of-islamic-law.md}
 ---
-## Summary
+## Ringkasan
 
-*Maqasid al-Shariah as Philosophy of Islamic Law: A Systems Approach* is a study by Jasser Auda that proposes reading the maqasid and legal theory through systems theory. It was published by the International Institute of Islamic Thought in London and Washington in 2008 in 347 pages. {cite:openlibrary-maqasid-al-shariah-auda-2008} {cite:archive-org-maqasid-al-shariah-auda-2008}
+*Maqsid Syariah sebagai Filsafat dalam Syariah Islam: Metode Sistemik* adalah studi oleh Jasser Ouda yang mengusulkan pembacaan makna yang dimaksud dan teori hukum melalui teori sistem. Studi ini diterbitkan oleh International Institute of Islamic Thought di London dan Washington pada tahun 2008 dalam 347 halaman. {cite:openlibrary-maqasid-al-shariah-auda-2008} {cite:archive-org-maqasid-al-shariah-auda-2008}
 
 ## Publication and editions
 
-After the introduction the book has seven chapters: the maqasid from a contemporary perspective, systems as a philosophy and method of analysis, a historical survey of Islamic law, its imams and schools, classical and then contemporary theories of Islamic law, a systems approach to the juridical theories, and conclusions. The bibliography fills pages 259 to 328. {cite:archive-org-maqasid-al-shariah-auda-2008}
+Setelah pengantar, buku ini berisi tujuh bab: Makna dari Perspektif Kontemporer, Sistem sebagai Filsafat dan Metode Analisis, Tinjauan Sejarah tentang Fiqhtur Islam, Imam dan Sekolahnya, Teori Klasik dan Kontemporer tentang Fiqhlah Islam, Pendekatan Sistem terhadap Teori Yurisprudensi, dan Kesimpulan. Daftar pustaka mengisi halaman 259 hingga 328. {cite:archive-org-maqasid-al-shariah-auda-2008}

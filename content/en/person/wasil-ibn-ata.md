@@ -2,16 +2,17 @@
 id: person/wasil-ibn-ata
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/wasil-ibn-ata.md}
 ---
 ## Overview
-Wasil ibn Ata al-Ghazzal, Abu Hudhayfa, shaykh of the Mu'tazila. al-Mas'udi reports that he was the author of the view of the intermediate position between the two positions, and that the Mu'tazila were named after this doctrine {cite:muruj-al-dhahab p.208}.
+Wasil ibn Ata al-Ghazal, Abu Hudhayfah, Sheikh Mu'tazilite. Al-Mas'udi menyebutkan bahwa ia adalah penulis sudut pandang sikap mediasi antara kedua posisi tersebut, dan bahwa Mu'tazila dinamai menurut kepercayaan ini {cite:muruj-al-dhahab p.208}.
 
-## Death and birth
-al-Mas'udi reports that he died in the year 131 AH. The supplement to the Fihrist says that he was born in the year 80 AH in Medina and died in 131 {cite:muruj-al-dhahab p.208} {cite:fihrist-ibn-al-nadim p.525}.
+## Kematian dan Kelahiran
+Al-Mas'udi menyebutkan bahwa ia meninggal pada tahun 131 H. Lampiran dalam Alkitab menyatakan bahwa ia lahir pada tahun 80 H di Madinah dan meninggal pada tahun 131 {cite:muruj-al-dhahab p.208} {cite:fihrist-ibn-al-nadim p.525}.
 
-## Amr ibn Ubayd
-The Fihrist reports that he had a long neck, and Amr ibn Ubayd criticised him for it. Wasil replied that whoever criticises a craft criticises the craftsman. Amr sought forgiveness and said that he would not return to the like of it {cite:fihrist-ibn-al-nadim p.525}.
+## Amr ibn Ubaid
+Al-Fahrist menyebutkan bahwa ia memiliki leher panjang, dan Amr ibn Ubaid mengkritiknya karena hal itu. Wasil menjawab bahwa siapa pun yang mengkritik kerajinan tangan mengkritik pengrajin. Amr meminta maaf dan mengatakan ia tidak akan pernah kembali ke cara itu {cite:fihrist-ibn-al-nadim p.525}.
 
-## His works
-Among the titles of his works in the Fihrist are: the kinds of the Murji'a, repentance, the intermediate position between the two positions, the meanings of the Qur'an, and sermons on divine unity and justice {cite:fihrist-ibn-al-nadim p.525}.
+## Karya-karyanya
+Di antara judul karya-karyanya dalam buku Al-Fihri adalah: Jenis-jenis Murji'ah, Pertobatan, Posisi Perantara Antara Dua Sikap, Makna Al-Qur'an, dan Khotbahnya tentang Kesatuan Ilahi dan Keadilan {cite:fihrist-ibn-al-nadim p.525}.

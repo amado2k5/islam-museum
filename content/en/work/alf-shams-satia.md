@@ -2,10 +2,11 @@
 id: work/alf-shams-satia
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/alf-shams-satia.md}
 ---
-## Overview
-The novel by Khaled Hosseini (2007): Mariam and Laila, two generations of Afghan women who meet in one house from Kabul to Kabul across thirty years of rule and war. {cite:wikidata}
+## Ringkasan
+novel Khaled Hosseini (2007); Maryam dan Laila adalah dua generasi perempuan Afghanistan yang bertemu di satu rumah dari Kabul ke Kabul melalui tiga puluh tahun pemerintahan dan perang. {cite:wikidata}
 
-## Legacy
-Its second book sold more than the first; it became one of the most read novels about the lives of Afghan women. {cite:wikidata}
+## Dampak
+Buku keduanya terjual lebih banyak daripada yang pertama; novel itu menjadi salah satu novel yang paling banyak dibaca tentang kehidupan perempuan Afghanistan. {cite:wikidata}

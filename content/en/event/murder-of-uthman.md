@@ -2,18 +2,27 @@
 id: event/murder-of-uthman
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/murder-of-uthman.md}
 ---
-## Overview
-Uthman ibn Affan was killed in 35 AH; the index of al-Tabari has the heading "The account of the killing of Uthman". {cite:tabari-tarikh-abu-al-fadl j.4 p.582} After his killing the people came to Ali, who refused at first, then the common people gave him their allegiance. {cite:tabari-tarikh-abu-al-fadl j.4 p.433}
+## Ringkasan
+Uthman ibn Affan dibunuh pada tahun 35 H, dan dalam indeks al-Tabari berjudul 'Penyebutan laporan tentang pembunuhan Uthman.' {cite:tabari-tarikh-abu-al-fadl j.4 p.582} Setelah kematiannya, rakyat datang kepada Ali dan awalnya menolak, kemudian rakyat biasa bersumpah setia kepadanya. {cite:tabari-tarikh-abu-al-fadl j.4 p.433}
 
-## The siege in al-Suyuti
-The people of Egypt complained of their governor Ibn Abi Sarh, and they advised Uthman to appoint Muhammad ibn Abi Bakr, and he wrote his commission. Then a slave appeared leading a camel with a letter under Uthman's seal to the governor of Egypt. They turned back and besieged him, and prevented him from water until Ali sent him three waterskins. Al-Suyuti says that Uthman swore that he had not written the letter, and that they recognised the handwriting as Marwan's. Al-Mughira ibn Shu'ba advised him in three matters, but he refused to be the first to succeed the Messenger of God by shedding blood. {cite:tarikh-khulafa-minhaj-1434 p.271-276}
+## Pengepungan di Al-Suyuti
+Rakyat Mesir mengeluh tentang gubernur mereka Ibn Abi Sarh, sehingga mereka memberi nasihat kepada Utsman tentang Muhammad ibn Abi Bakr, sehingga ia menuliskan perjanjiannya. Kemudian seorang pemuda muncul mengendarai unta dengan surat bertuliskan segel Utsman kepada gubernur Mesir. Mereka kembali, mengepungnya, dan menahan air sampai Ali mengirim Utman tiga kali dekat. Disebutkan bahwa Utsman bersumpah bahwa ia tidak menulis surat itu, dan mereka mengetahui tulisan tangan Marwan. Al-Mughira ibn Shu'ba menasihatinya tentang tiga hal, tetapi ia menolak menjadi yang pertama menggantikan Rasul Allah dalam pertumpahan darah. {cite:tarikh-khulafa-minhaj-1434 p.271-276}
 
-He says that the killing took place in the middle of the days of Tashriq in 35 AH, and it is said on Friday, the eighteenth of Dhu al-Hijja. He was buried on the night of Saturday in Hash Kawkab in al-Baqi'. {cite:tarikh-khulafa-minhaj-1434 p.274-277}
+Disebutkan bahwa pembunuhannya terjadi di tengah hari-hari Tashreeq tahun 35 H, dan dikatakan terjadi pada hari Jumat tanggal delapan belas Dhu al-Hijjah. Ia dimakamkan pada Sabtu malam di Hash Kawkab di Al-Baqi'. {cite:tarikh-khulafa-minhaj-1434 p.274-277}
 
-## Al-Mas'udi's account
-Al-Mas'udi describes delegations from Kufa, Basra and Egypt camping at Dhu Khashab. They then seized a slave of Uthman's who had a letter in Marwan's hand, and returned and besieged him for forty-nine days. He says that the sons of the Companions defended him at the door, then two men entered and killed him while the Qur'an was before him; it is said they were Kinana ibn Bishr and Sa'd ibn Hamran. {cite:muruj-al-dhahab p.637-639}
+## Al-Mas'udi Novel
+Al-Mas'udi menyebutkan delegasi dari Kufa, Basra, dan Mesir yang berkemah di Dhu al-Khashab, lalu membawa seorang pelayan Uthman dengan surat tulisan tangan Marwan. Mereka kembali dan mengepungnya selama empat puluh sembilan hari. Ia menyebutkan bahwa putra-putra Para Sahabat melindunginya di gerbang, lalu dua orang masuk dan membunuhnya dengan Al-Qur'an di tangannya. Dikatakan Kinana ibn Bishr dan Sa'd ibn Hamran juga hadir. {cite:muruj-al-dhahab p.637-639}
+
+## Novel Al-Sallabi: Manajemen, Delegasi, dan Pengepungan (Bagian Satu)
+Al-Sallabi percaya bahwa penyebab yang menyebabkan perselisihan saling terkait, termasuk kemakmuran dan dampaknya terhadap masyarakat, kedatangan Uthman setelah Umar, kepergian para sahabat senior dari Madinah, konspirasi orang-orang yang penuh dendam, dan pengaruh orang Sabaean {cite:sallabi-ali-vol1 p. 162-163}. Perlu disebutkan bahwa metode yang digunakan meliputi penyebaran rumor, hasutan, pemalsuan buku atas nama Para Sahabat, menyebarkan bahwa Ali lebih layak menjadi kekhalifahan, dan mengorganisir sekte di Basra, Kufa, dan Mesir {cite:sallabi-ali-vol1 p. 163}.
+Buku tersebut menyebutkan bahwa Uthman mendamaikan delegasi dalam lima hal, kemudian surat palsu muncul di lidahnya tentang pembunuhan sekelompok orang luar, sehingga rakyat Mesir yang menangkap utusan yang membawanya kembali. {cite:sallabi-ali-vol1 p. 164}. Al-Sallabi menyatakan bahwa buku palsu itu adalah bagian dari rencana yang menyebabkan pengepungan {cite:sallabi-ali-vol1 p. 165-166}. Lihat entri "Kasus Buku Palsu di Lidah Uthman" dan entri "Posisi Ali tentang Pengepungan Uthman."
+Buku tersebut menyebutkan bahwa pengepungan semakin intensif hingga Uthman dicegah salat di masjid, bahwa para pemberontak menguasai Madinah hingga mereka berdoa bersama rakyat, dan para Sahabat menawarkan diri untuk membelanya, tetapi ia menolak membiarkan darah tumpah karena dirinya {cite:sallabi-ali-vol1 p. 166}.
+
+## Pendapat tentang penyebab pembunuhan
+Buku ini mengutip Ahl al-Sunnah yang mengatakan bahwa Uthman dibunuh secara tidak adil, dan mengutip pernyataan Muawiya yang menuntut pembalasan {cite:sallabi-ali-vol1 p. 188}. Disebutkan bahwa narasi Syiah Rafidi mengaitkan keberpihakan kepada para Sahabat dalam konsultasi, dan hal ini tidak terbukti {cite:sallabi-ali-vol1 p. 157-160}.
 
 ## In Khalifa ibn Khayyat
-[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] says Uthman was killed in the year 35 on a Friday a few days before the end of Dhu al-Hijja; Abu Uthman al-Nahdi says in the middle of the days of Tashriq, and Abu Ma'shar, from Nafi', on Friday the seventeenth or eighteenth of Dhu al-Hijja. {cite:tarikh-khalifa-umari-1985 p. 176} That year Ibn Abbas led the pilgrimage at Uthman's order. {cite:tarikh-khalifa-umari-1985 p. 176}
+Sebutan [[person/khalifa-ibn-khayyat|Khalifa bin Khayyat]] Uthman dibunuh pada tahun tiga puluh lima pada hari Jumat untuk sisa hari Dhu al-Hijjah; dalam riwayat Abu Uthman al-Nahdi: di tengah hari-hari Tashreeq; dan dalam riwayat Abu Ma'shar dari Nafi': pada hari Jumat tanggal tujuh belas atau delapan belas sebelum Dhu al-Hijjah. {cite:tarikh-khalifa-umari-1985 p. 176} Pada tahun itu, Ibn Abbas memimpin rakyat melakukan ziarah atas perintah Uthman. {cite:tarikh-khalifa-umari-1985 p. 176}

@@ -2,14 +2,15 @@
 id: group/banu-hanifa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-hanifa.md}
 ---
 
 ## Overview
-Banu Hanifa is an Adnanite tribe of Rabi'a. The Sealed Nectar counts them among [[group/rabia-ibn-nizar|Rabi'a]], with Asad ibn Rabi'a, Anaza, Abd al-Qays and the two sons of Wa'il. {cite:mubarakpuri-raheeq p.20} Banu Hanifa ibn Sa'b ibn Ali ibn Bakr went out to [[place/al-yamama|al-Yamama]] and settled at Hajr, the chief town of al-Yamama. {cite:mubarakpuri-raheeq p.21} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/15-16}
+Banu Hanifa adalah suku Adnanite dari Rabi'ah. Mereka terhubung oleh nektar tersegel di antara mereka [[group/rabia-ibn-nizar|Rabia]], bersama Asad bin Rabi'ah, Anza, Abdul Qais, dan putra-putra Wa'il. {cite:mubarakpuri-raheeq p.20} Banu Hanifa bin Sa'ib bin Ali bin Bakr pergi ke [[place/al-yamama|Al Yamamah]] Ia menetap di Hajar, kota utama Al-Yamamah. {cite:mubarakpuri-raheeq p.21} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/15-16}
 
-## Not covered here
-The affair of Musaylima, the delegation of Banu Hanifa, and the wars of apostasy in al-Yamama are presented in their own entries. See the data of this entry for the conquests of the lands.
+## Apa yang tidak disebutkan di sini
+Kasus Musaylimah, delegasi Banu Hanifa, dan perang murtad di Al-Yamama disajikan dalam entri masing-masing. Lihat data entri ini untuk penaklukan tanah.
 
 ## For young visitors
-Banu Hanifa lived in al-Yamama, in the centre of the Arabian Peninsula, and their chief town was Hajr.
+Banu Hanifa tinggal di Al-Yamamah, di Semenanjung Arab tengah, dan kota utama mereka adalah Al-Hijr.

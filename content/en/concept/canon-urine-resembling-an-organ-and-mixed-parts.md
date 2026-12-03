@@ -2,13 +2,14 @@
 id: concept/canon-urine-resembling-an-organ-and-mixed-parts
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-urine-resembling-an-organ-and-mixed-parts.md}
 ---
-## Summary
-Ibn Sina ends the third chapter by saying that urine resembling the colour of an organ, if lasting, shows an ailment of that organ, by the cloud or smoke in its lower part, by telling raw matter from pus by stench, and by the state of urine of mixed parts {cite:canon-ibn-sina-print-v1 p.192}.
+## Ringkasan
+Ibn Sina menutup bab ketiga dengan menyatakan bahwa urin, yang menyerupai warna organ, meskipun selalu demikian, menunjukkan penyakit pada organ tersebut, baik akibat awan atau asap di bagian bawahnya, membedakan antara bahan baku dan nanah melalui bau, serta keadaan urin campuran {cite:canon-ibn-sina-print-v1 p.192}.
 
-## Organ and cloud
-Urine that resembles the colour of some organ, if it lasts, shows an ailment of that organ. Some have said that when something like a cloud or smoke lies in the lower part of the urine the illness will be long, and if it lasts through the whole illness it warns of death. Raw matter is told from pus by the stench {cite:canon-ibn-sina-print-v1 p.192}.
+## Anggota dan Cloud
+Urin yang menyerupai warna organ, jika tetap ada, menunjukkan penyakit di organ tersebut. Beberapa orang mengatakan bahwa ketika sesuatu seperti awan atau asap berada di dasar urin, penyakit itu berdurasi lama, dan jika berlangsung lama, penyakit itu memperingatkan kematian. Bahan baku memberi tahu orang yang berteriak aroma parfum {cite:canon-ibn-sina-print-v1 p.192}.
 
-## Urine of mixed parts
-The more large parts there are in urine of mixed parts, the more it shows that nature's work in it is more penetrating, nature more capable and the pores more open {cite:canon-ibn-sina-print-v1 p.192}.
+## Campuran bagian urine
+Semakin besar bagian urin dibandingkan bagian campuran, semakin terlihat bahwa kerja alam lebih menembus, alam lebih mampu, dan pori-pori lebih terbuka {cite:canon-ibn-sina-print-v1 p.192}.

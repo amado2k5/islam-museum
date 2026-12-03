@@ -2,13 +2,14 @@
 id: concept/canon-pulse-of-males-and-females
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-pulse-of-males-and-females.md}
 ---
-## Summary
-In the seventh chapter Ibn Sina compares the pulse of men with that of women {cite:canon-ibn-sina-print-v1 p.176}.
+## Ringkasan
+Pada bab ketujuh, Ibn Sunnah membandingkan denyut nadi pria dengan denyut nadi wanita. {cite:canon-ibn-sina-print-v1 p.176}.
 
-## The pulse of males
-The pulse of males, for the strength of their power and need, is much greater and stronger, and since their need is met by greatness, it is slower than women's and in most cases more widely spaced. Any pulse in which power holds and which becomes frequent must be quick, since speed comes before frequency; so as men's pulse is slower, it is also more widely spaced {cite:canon-ibn-sina-print-v1 p.176}.
+## denyut nadi pria
+Denyut nadi pria, karena kekuatan dan kebutuhan mereka, jauh lebih besar dan kuat, dan karena kebutuhan mereka dipenuhi dengan besar, denyut ini lebih lambat daripada wanita dan, dalam banyak kasus, lebih jauh. Setiap denyut nadi di mana kekuatan terbentuk dan berulang harus cepat, karena kecepatan datang sebelum keraguan; oleh karena itu, karena denyut nadi pria lebih lambat, denyut itu juga lebih jauh {cite:canon-ibn-sina-print-v1 p.176}.
 
-## Women
-The text says men's pulse is slower than women's, so women's is quicker by comparison; this passage says no more than that in describing women's pulse {cite:canon-ibn-sina-print-v1 p.176}.
+## Wanita
+Teks tersebut mengatakan bahwa denyut nadi pria lebih lambat daripada wanita, sehingga denyut nadi wanita lebih cepat jika dibandingkan; bagian ini tidak banyak menjelaskan tentang denyut nadi wanita {cite:canon-ibn-sina-print-v1 p.176}.

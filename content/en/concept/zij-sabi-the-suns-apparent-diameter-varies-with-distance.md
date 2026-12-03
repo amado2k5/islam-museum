@@ -1,12 +1,12 @@
 ---
 id: concept/zij-sabi-the-suns-apparent-diameter-varies-with-distance
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-the-suns-apparent-diameter-varies-with-distance.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-the-suns-apparent-diameter-varies-with-distance.md}
 ---
-## Summary
-Al-Battani reproaches Ptolemy for treating the diameter of the Sun as fixed during the two eclipses he used, and argues that his own observations showed a clear variation in the diameter of the Sun between its most distant and closest distances, although small in itself. {cite:zij-sabi-nallino-byblion p.84}.
+## Ringkasan
+Al-Battani menyalahkan Ptolemaios karena menganggap diameter matahari konstan selama dua gerhana yang ia gunakan, dengan alasan bahwa pengamatannya sendiri menunjukkan perubahan yang jelas pada diameter matahari antara jarak terjauh dan terdekat, meskipun ukurannya sendiri kecil. {cite:zij-sabi-nallino-byblion p.84}.
 
-## The amount of the change
-He says that the diameter of the Sun varies between its two distances by about two and a third minutes, and that with this, the measurements of the eclipse appear perfectly in his field of vision; without this, he says, the result would be far too great. {cite:zij-sabi-nallino-byblion p.88}.
+## Jumlah perubahan
+Ia mengatakan diameter matahari bervariasi sekitar dua hingga sepertiga menit antara dua jarak, dan pengukuran ini tampak tepat dalam bidang penglihatannya; tanpa itu, katanya, hasilnya akan sangat besar. {cite:zij-sabi-nallino-byblion p.88}.

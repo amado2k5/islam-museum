@@ -2,12 +2,13 @@
 id: event/franks-constantinople-601
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/franks-constantinople-601.md}
 ---
 ## Overview
-Al-Suyuti reports that in 601 AH the Franks prevailed over Constantinople and drove the Romans out of it. It had been in Roman hands before Islam, and it remained in the hands of the Franks until 660 AH, when the Romans retook it. {cite:tarikh-khulafa-minhaj-1434 p.696}
+Al-Suyuti menyebutkan bahwa pada tahun 601 H, bangsa Franka mengalahkan Konstantinopel dan mengusir orang Romawi darinya. Konstantinopel itu berada di tangan Romawi sebelum Islam dan tetap berada di tangan Franka hingga tahun 660 H, ketika Romawi merebutnya kembali. {cite:tarikh-khulafa-minhaj-1434 p.696}
 
-## Events of the same year
-The "Fragments of Gold" says that in the same year the Georgians raided Azerbaijan, and the garrisons of Khilat and the Roman Arzan were appointed to fight them, and the king of the Georgians was killed in the battle line. {cite:shadharat-dhahab p.10}
+## Peristiwa di tahun yang sama
+"Pecahan Emas" mengatakan bahwa pada tahun yang sama, pasukan Georgia melancarkan serangan ke Azerbaijan, garnisun Khalat dan Arzan Romawi ditunjuk untuk melawan mereka, dan raja orang Georgia tewas di garis pertempuran. {cite:shadharat-dhahab p.10}
 
-In the same year the Franks came suddenly to Hama and took women from its gate. King al-Mansur came out to them and fought, and stood in the rearguard. Ibn al-Imad says that had he not stood there, they would have left no one of the Muslims. {cite:shadharat-dhahab p.10}
+Pada tahun yang sama, orang Franka tiba-tiba datang ke Hama dan membawa wanita dari gerbangnya. Raja Al-Mansur keluar kepada mereka, bertempur, dan berdiri di belakang. Ibn al-Imad mengatakan bahwa jika dia tidak berdiri di sana, mereka tidak akan meninggalkan Muslim di belakang. {cite:shadharat-dhahab p.10}

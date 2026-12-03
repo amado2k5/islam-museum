@@ -2,13 +2,14 @@
 id: event/islam-of-al-mundhir-ibn-sawa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/islam-of-al-mundhir-ibn-sawa.md}
 ---
 ## Overview
-Before the conquest of Mecca the Prophet sent [[person/al-ala-ibn-al-hadrami|al-Ala ibn al-Hadrami]] to [[person/al-mundhir-ibn-sawa|al-Mundhir ibn Sawa al-Abdi]], lord of [[place/bahrayn|Bahrain]]. He became a Muslim and his Islam was good. {cite:ibn-hisham-saqqa 4/222}
+Sebelum penaklukan Mekah, Nabi mengirim [[person/al-ala-ibn-al-hadrami|Al-Alaa bin Al-Hadrami]] Ke [[person/al-mundhir-ibn-sawa|Al-Mundhir bin Sawa Al-Abdi]], Sayed [[place/bahrayn|Bahrain]]. Dia menjadi Muslim dan konversinya berhasil. {cite:ibn-hisham-saqqa 4/222}
 
 ## The report
-Ibn Ishaq relates the account at the end of the [[event/delegation-of-abd-al-qays|delegation of Abd al-Qays]]: the Prophet had sent al-Ala ibn al-Hadrami to al-Mundhir ibn Sawa before the conquest of Mecca; he became a Muslim and his Islam was good. He died after the Messenger of God, before the apostasy of the people of Bahrain, while al-Ala was with him as the Prophet's governor over Bahrain. {cite:ibn-hisham-saqqa 4/222} Later sources place this dispatch among [[event/letters-to-rulers-and-kings|the letters to the rulers and kings]] at the end of the sixth year and the beginning of the seventh. {cite:mubarakpuri-raheeq p.358}
+Ibn Ishaq menceritakan novel ini di akhir [[event/delegation-of-abd-al-qays|Delegasi Abd al-Qais]]: Nabi mengirim Al-Alaa ibn al-Hadrami kepada al-Mundhir ibn al-Sawwa sebelum penaklukan Mekah; ia menjadi Muslim dan merupakan Muslim yang bersedia. Ia wafat setelah Rasulullah, sebelum murtad rakyat Bahrain, saat al-Alaa bersamanya sebagai wakil Nabi atas Bahrain. {cite:ibn-hisham-saqqa 4/222} Sumber-sumber selanjutnya menempatkan retorika ini di antara [[event/letters-to-rulers-and-kings|Surat-surat kepada Penguasa dan Raja]] Pada akhir tahun keenam dan awal tahun ketujuh. {cite:mubarakpuri-raheeq p.358}
 
-## Notes on the report
-- Ibn Ishaq gives the year of the dispatch only as "before the conquest of Mecca". {cite:ibn-hisham-saqqa 4/222}
+## Tanda Baru
+- Ibn Ishaq hanya menyebutkan Sunnah dalam Risalah sebagai "sebelum penaklukan Mekah." {cite:ibn-hisham-saqqa 4/222}

@@ -2,15 +2,19 @@
 id: concept/zandaqa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zandaqa.md}
 ---
-## Overview
-*Zandaqa* (heresy), as Ahmad Amin presents it, was an accusation that circulated on the tongues in the early Abbasid period, and people were attributed to it rightly and wrongly. {cite:duha-islam p.136-137}
+## Ringkasan
+Bidah, seperti yang disampaikan oleh Ahmed Amin, adalah tuduhan yang diulang pada era awal Abbasiyah, dan orang-orang mengaitkannya dengan kebenaran dan kebohongan. {cite:duha-islam p.136-137}
 
-## The accusation and public opinion
-Ahmad Amin says that people would hear a poet's verse and look into it to accuse him of heresy. {cite:duha-islam p.136-137}
+## Tuduhan dan Opini Publik
+Ahmed Amin menyebutkan bahwa orang-orang akan mendengarkan puisi penyair itu dan memperhatikan isinya, menuduhnya melakukan ajaran sesat. {cite:duha-islam p.136-137}
 
-## The conflict between doubt and faith
-Ahmad Amin describes the conflict between doubt, atheism, and pure faith in that age as a raging war. He notes that trickery, secret methods, the sword, gatherings, and arguments were used in it. He says that the historians did not take care to record it as they recorded political wars, so the researcher finds only scattered fragments. {cite:duha-islam p.136-137}
+## Perjuangan antara keraguan dan iman
+Ahmed Amin menggambarkan konflik antara keraguan, ateisme, dan iman murni pada era itu sebagai perang yang berkecamuk. Ia menyebutkan bahwa perang itu melibatkan kecerdikan, cara rahasia, pedang, dewan, dan argumen. Ia mengatakan bahwa para sejarawan tidak peduli untuk mencatatnya seperti halnya mereka mencatat perang politik, sehingga peneliti hanya menemukan fragmen-fragmen yang tersebar. {cite:duha-islam p.136-137}
 
-What is not recorded here: the juristic definition of heresy and the views of the scholars on it. It needs a further source.
+Yang tidak disebutkan di sini: definisi yurisprudensi tentang bid'ah dan pendapat para sarjana tentangnya. Perlu sumber tambahan.
+
+## In the Encyclopedia of Islamic Content
+Kartu ini mendefinisikan bidat sebagai mereka yang memanifestasikan Islam dan menyembunyikan ketidakpercayaan, serta menjelaskan bahwa bid'ah adalah memanifestasikan Islam dan pilar-pilarnya seperti doa, puasa, ziarah, dan sejenisnya, sambil menyembunyikan ketidakpercayaan di dalam, baik itu ateisme, kepercayaan Magian, kepercayaan abadi, atau lainnya, dan apakah bidat itu secara batin Yahudi, Kristen, atau politeis. Disebutkan bahwa istilah ini muncul dalam yurisprudensi dalam buku-buku wakaf, penjualan, dan hudud pada bab murtad, dan dalam kredo berarti tidak religius dalam agama. Dalam bahasa dikatakan bahwa kata ini diarabadisasi dari bahasa Persia, dan dikatakan asalnya berasal dari kesusahan {cite:islamenc 109/10430}.

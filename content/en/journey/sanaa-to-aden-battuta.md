@@ -2,15 +2,16 @@
 id: journey/sanaa-to-aden-battuta
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/journey/sanaa-to-aden-battuta.md}
 ---
 ## Overview
-A stage of [[person/ibn-battuta-muhammad|Ibn Battuta]]'s journey in Yemen. He stayed in [[place/sanaa|Sanaa]] and visited its great mosque, then travelled from it to [[place/aden|Aden]] {cite:rihla-ibn-battuta-1958 p.159}.
+Tahap [[person/ibn-battuta-muhammad|Ibn Battuta]] Perjalanan ke Yaman. Tetap di dalam [[place/sanaa|Sana'a]] Dia mengunjungi masjid agungnya, lalu melakukan perjalanan dari sana ke [[place/aden|Aden]] {cite:rihla-ibn-battuta-1958 p.159}.
 
-## Sanaa
-He describes its rains as heavy, flowing downpours, and its mosque as one of the finest mosques, containing a relic of one of the prophets {cite:rihla-ibn-battuta-1958 p.159}.
+## Sana'a
+Hujannya digambarkan sangat melimpah, dan masjidnya adalah salah satu masjid terbaik, yang menyimpan jenazah salah satu nabi {cite:rihla-ibn-battuta-1958 p.159}.
 
 ## Aden
-A harbour of the land of Yemen on the coast of the Great Sea, surrounded by mountains, with only one approach to it. It has no crops, no trees and no water, but it has cisterns in which rainwater gathers {cite:rihla-ibn-battuta-1958 p.159}.
+Sebuah pelabuhan di Yaman di pesisir Laut Besar, dikelilingi oleh pegunungan, dengan hanya satu pintu masuk. Pelabuhan ini tidak memiliki tanaman, pohon, atau air, tetapi memiliki waduk tempat air hujan berkumpul. {cite:rihla-ibn-battuta-1958 p.159}.
 
-The text does not give the duration of the road or its details.
+Teks tersebut tidak menyebutkan panjang atau detail rute.

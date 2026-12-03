@@ -2,10 +2,11 @@
 id: concept/canon-urine-like-washings-of-flesh
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-urine-like-washings-of-flesh.md}
 ---
-## Summary
-Ibn Sina describes the compound colour like the washings of fresh meat, as if blood were mixed into water, and traces it mostly to a weak liver and less often to an excess of blood {cite:canon-ibn-sina-print-v1 p.188}.
+## Ringkasan
+Ibn Sunnah menggambarkan warna kulit seperti mencuci daging segar, seolah-olah darah bercampur dengan air, terutama karena kelemahan hati dan kurang karena peningkatan darah {cite:canon-ibn-sina-print-v1 p.188}.
 
-## Description and cause
-Among the colours of urine are compound colours, one being that like the washings of fresh meat, resembling blood mixed in water. It may come from a weak liver or from much blood, mostly from a weak liver under whatever bad temperament has gained the upper hand, and weak digestion and slackened strength point to it; if the strength is strong it can only be from much blood, beyond the amount the discriminating power can separate in full {cite:canon-ibn-sina-print-v1 p.188}.
+## Deskripsi dan Alasan
+Di antara warna urin terdapat warna majemuk, yang menyerupai mencuci daging segar dan darah yang dicampur dengan air. Darah bisa berasal dari hati yang lemah atau darah yang banyak, sering kali dari hati yang lemah saat suasana hati yang buruk yang dikendalikannya. Pencernaan yang buruk dan kekuatan yang lemah menunjukkan hal ini; jika kekuatan kuat, hanya bisa berasal dari jumlah darah yang padat, berbeda dengan jumlah yang dapat dibedakan sepenuhnya oleh kekuatan {cite:canon-ibn-sina-print-v1 p.188}.

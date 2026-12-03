@@ -2,19 +2,20 @@
 id: event/mongol-eruption-617
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mongol-eruption-617.md}
 ---
-## Overview
-In 617 AH the Mongols appeared in the lands of Islam. They were a large kind of Turks whose dwellings were in the mountains of Tamghaj from the direction of China, as Ibn al-Athir introduces them in "al-Kamil". {cite:kamil-ibn-al-athir p. 399-401}
+## Ringkasan
+Pada tahun 617 H, bangsa Tatar muncul di tanah Islam, dan mereka adalah tipe besar Turki yang tinggalnya adalah Pegunungan Tamghaj dekat Tiongkok. Inilah cara Ibn al-Athir menggambarkan mereka dalam 'Al-Kamil'. {cite:kamil-ibn-al-athir p. 399-401}
 
-## Ibn al-Athir on the event
-Ibn al-Athir says that for years he avoided mentioning their news out of awe at it. He counts it as the great event before which the days and nights were barren, and says that what Nebuchadnezzar did to the Children of Israel cannot be compared to it. This is Ibn al-Athir's own judgement, not the museum's. {cite:kamil-ibn-al-athir p. 399-401}
+## Kata-kata Ibn al-Athir tentang peristiwa tersebut
+Ibn al-Athir menyebutkan bahwa ia tinggal bertahun-tahun untuk menghindari menyebutkan kisah mereka sebagai bentuk penghormatan kepadanya. Ia menganggap itu sebagai peristiwa besar bahwa hari dan malam yang tandus seperti itu adalah peristiwa besar. Ia mengatakan bahwa apa yang dilakukan Bakhtaneser kepada Anak-anak Israel tidak sebanding dengannya. Ini adalah keputusannya, bukan keputusan museum. {cite:kamil-ibn-al-athir p. 399-401}
 
-## Their march
-According to Ibn al-Athir they came out from the edges of China and made for Turkistan, Kashgar and Balasaghun, then beyond the river to Samarqand and Bukhara. A group crossed into Khurasan, then al-Rayy, Hamadhan and the lands of the Jibal to the edge of Iraq, then Azerbaijan and Arran. They reached the Derbent of Shirvan, the lands of the Lan and the Lakz, and the Qipchaq, in less than a year. {cite:kamil-ibn-al-athir p. 399-401}
+## Perjalanan mereka
+Menurut Ibn al-Athir, mereka meninggalkan pinggiran Tiongkok dan menuju Turkestan, Kashgar, dan Plasagun, lalu melewati sungai, Samarkand, dan Bukhara. Sekelompok orang menyeberang ke Khorasan, lalu Rayy, Hamadan, dan tanah pegunungan hingga Irak, kemudian Azerbaijan dan Aran. Mereka mencapai Darbend-Shirwan, wilayah Laan, Lakuz, dan Kabchak dalam waktu kurang dari setahun. {cite:kamil-ibn-al-athir p. 399-401}
 
-## Their customs and why they prevailed
-Ibn al-Athir describes that they did not need supplies, because they had their sheep, cattle and horses with them. He says they bowed to the sun at its rising and did not forbid any animal. He explains their success by saying that [[person/muhammad-khwarazmshah|Muhammad, Khwarazm Shah]], had seized the lands and destroyed their kings, so when he was defeated there was no barrier and no defender left. He mentions [[person/genghis-khan|Genghis Khan]] in the course of this account. {cite:kamil-ibn-al-athir p. 399-401}
+## Kebiasaan mereka dan alasan pemberdayaan mereka
+Ibn al-Athir menggambarkan bahwa mereka tidak membutuhkan mira karena mereka memiliki domba, sapi, dan kuda. Ia menyebutkan bahwa mereka bersujud ke matahari saat matahari terbit dan tidak merampas apa pun dari hewan. Ia menjelaskan kemampuan mereka dengan [[person/muhammad-khwarazmshah|Khwarezm Shah Muhammad]] Dia telah mengambil alih tanah itu dan memusnahkan para rajanya, tapi ketika dia dikalahkan, tidak ada lagi penghalang atau pelindung yang tersisa. Dia menunjukkan [[person/genghis-khan|Genghis Khan]] Dalam konteks berita ini. {cite:kamil-ibn-al-athir p. 399-401}
 
-## Date
-617 AH, with a Gregorian equivalent (around 1220 CE) that is derived. {cite:kamil-ibn-al-athir p. 399}
+## Sejarah
+Pada tahun 617 H, dan Gregorian yang bersesuaian (sekitar 1220 M), terjadi transformasi turunan. {cite:kamil-ibn-al-athir p. 399}

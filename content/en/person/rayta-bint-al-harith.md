@@ -2,17 +2,18 @@
 id: person/rayta-bint-al-harith
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rayta-bint-al-harith.md}
 ---
-## Summary
-Wife of al-Harith ibn Khalid; she emigrated to Abyssinia and perished — the book's context differs on where she perished, between the land of Abyssinia and the road. {cite:ibn-hisham-saqqa 4/5}
+## Ringkasan
+Istri Al-Harith ibn Khalid, ia bermigrasi ke Abyssinia dan meninggal; konteks buku ini berbeda mengenai tempat kematiannya antara tanah Abyssinia dan jalan. {cite:ibn-hisham-saqqa 4/5}
 
 ## In the Abyssinian emigrants chapter
-Ibn Ishaq names her wife of al-Harith ibn Khalid, saying she perished in the land of Abyssinia. {cite:ibn-hisham-saqqa 4/5} Then in the women's list he says she perished on the road, and that her daughters A'isha and Zaynab and their brother Musa all perished of water they drank on the road, and that a daughter she bore there — the only one of her children to remain — was named Fatima. {cite:ibn-hisham-saqqa 4/11} He names her again among "those of them who perished" in the land of Abyssinia, in the mention of Musa ibn al-Harith. {cite:ibn-hisham-saqqa 4/10}
+Ibn Ishaq menyebutnya sebagai wanita kepada Al-Harith ibn Khalid dan mengatakan bahwa dia meninggal di tanah Abyssinia. {cite:ibn-hisham-saqqa 4/5} Kemudian dalam cerita tentang wanita, ia mengatakan bahwa wanita itu meninggal di jalan, dan dua putrinya, Aisha dan Zaynab, serta saudara mereka Musa, semuanya meninggal karena air yang mereka minum di jalan, dan bahwa putri yang melahirkan di sana tidak memiliki siapa pun selain putranya yang bernama Fatimah. {cite:ibn-hisham-saqqa 4/11} Ia juga menceritakannya dalam 'Mereka yang Binasa di Antara Mereka' di tanah Abyssinia di antara keturunan mereka, menyebut Musa ibn al-Harith. {cite:ibn-hisham-saqqa 4/10}
 
 ## Tribe
-She belongs, per Ibn Ishaq, to [[group/banu-tahm|Banu Taym ibn Murra]] {cite:ibn-hisham-saqqa 4/5}
+Menurut Ibn Ishaq, ia dikaitkan dengan [[group/banu-tahm|Bani Taym bin Murrah]] {cite:ibn-hisham-saqqa 4/5}
 
 ## Source notes and markers of doubt
-- The apparent discrepancy between "perished in the land of Abyssinia" (p. 5) and "perished on the road" (p. 11) was not remarked on by Ibn Hisham; it is recorded, not resolved.
-- Her name was printed in the scan once "Rayta" and once "Rita"; the printed reading is "Rayta".
+- Kontradiksi yang tampak antara "Aku binasa di tanah Abyssinia" (hal.5) dan "Aku binasa di jalan" (hlm.11) tidak dikomentari oleh Ibn Hisham; hal ini tercatat atau dilestarikan.
+- Namanya tercetak dalam survei otomatis, kadang sebagai 'Rita' dan kadang sebagai 'Rita'; bacaan cetaknya adalah 'Rita'.

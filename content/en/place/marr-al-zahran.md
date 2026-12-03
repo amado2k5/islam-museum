@@ -2,14 +2,15 @@
 id: place/marr-al-zahran
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/marr-al-zahran.md}
 ---
 
-## Summary
-A broad valley one stage north of [[place/mecca|Mecca]] (known today as Wadi Fatima); the conquest army of ten thousand fighters camped in it, kindling ten thousand fires in a scene that struck terror into Quraysh; and in it [[person/abu-sufyan-ibn-harb|Abu Sufyan]] declared his Islam {cite:ibn-hisham-saqqa 4/42-46}.
+## Ringkasan
+Lembah luas yang terletak di satu panggung di utara [[place/mecca|Mekah]] (dikenal sekarang sebagai Wadi Fatimah); pasukan penakluk turun ke sana dengan sepuluh ribu pejuang dan menyalakan sepuluh ribu api dalam sebuah adegan yang menakutkan Quraisy, di mana ia menyatakan [[person/abu-sufyan-ibn-harb|Abu Sufyan]] Islam miliknya {cite:ibn-hisham-saqqa 4/42-46}.
 
-## In Ibn Hisham's Sira
-Ibn Ishaq relates that the Prophet camped at Marr al-Zahran at evening and ordered his companions, and every man kindled a fire — ten thousand fires lighting the mountains and horizons {cite:ibn-hisham-saqqa 4/42}. There al-Abbas ibn Abd al-Muttalib brought Abu Sufyan on the Prophet's white mule, and the tribes paraded their arms at the valley's narrows along the mountain's ridge {cite:ibn-hisham-saqqa 4/44-47}.
+## Dalam biografi Ibn Hisham
+Ibn Ishaq menceritakan bahwa Nabi turun di Passage of Dhahran pada malam hari, dan memerintahkan para sahabatnya untuk menyalakan api masing-masing orang, yaitu sepuluh ribu api yang menerangi gunung dan cakrawala {cite:ibn-hisham-saqqa 4/42}. Dalam surat itu, Abbas ibn Abdul Muttalib membawa Abu Sufyan dengan keledai putih Nabi, dan suku-suku memamerkan senjata mereka di celah lembah dekat ujung gunung {cite:ibn-hisham-saqqa 4/44-47}.
 
-## For young visitors
-A great valley near Mecca where the army kindled ten thousand fires at night — a sight dazzling and frightening to anyone watching from afar — making Mecca's leaders realise resistance was useless.
+## Untuk pengunjung muda
+Lembah besar dekat Mekah menyalakan sepuluh ribu api oleh pasukan pada malam hari, membuat pemandangan itu memukau dan menakutkan bagi siapa pun yang melihat dari kejauhan, membuat para pemimpin Mekah menyadari bahwa perlawanan sia-sia.

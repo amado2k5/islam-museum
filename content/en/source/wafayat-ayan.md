@@ -2,10 +2,12 @@
 id: source/wafayat-ayan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/wafayat-ayan.md}
 ---
-## Overview
-Wafayat al-A'yan wa Anba' Abna' al-Zaman by Qadi Shams al-Din Ahmad ibn Muhammad ibn Khallikan (d. 681 AH). The digitised scans from the local al-Hasad library, read by automated OCR (Apple Vision), cover the whole letter ya' and parts of the earlier letters. Primary source, book, in Arabic.
+
+## Ikhtisar
+"Wafayat al-A'yan wa Anba' Abna' al-Zaman" — Ibn Khallikan. Sumber utama — Buku — dalam bahasa Arab. Wafayat al-A'yan wa Anba' Abna' al-Zaman oleh Qadi Shams al-Din Ahmad ibn Muhammad ibn Khallikan (wafat 681 H); Survei perpustakaan lokal Al-Hasad dibaca secara mekanis dalam Apple Vision dan mencakup seluruh huruf Ya serta bagian dari surat-surat sebelumnya.
 
 ## Reliance on it
-This source is cited in 67 museum records.
+Sumber ini dikutip dalam 67 catatan museum.

@@ -2,20 +2,15 @@
 id: building/nila-gumbad-delhi
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/nath-history-of-mughal-architecture-1-1982, printed pp. 197-198"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/nila-gumbad-delhi.md}
 ---
 ## Overview
-The Nila Gumbad ("Blue Dome") stands just outside the south-east corner of the compound of [[building/humayun-tomb|Humayun's tomb]], overlooking the railway; square with chamfered angles, it is covered by a single dome of less than hemispherical shape on a cylindrical drum, its four archways open and without a mihrab. {cite:nath-history-of-mughal-architecture-1-1982 p. 197} It takes its name from the blue tilework that once covered it, mostly intact on the north facade, in green, blue, yellow and white with blue predominating, in geometric designs. {cite:nath-history-of-mughal-architecture-1-1982 p. 197}
+Nila Gonbad ('Kubah Biru') adalah sebuah mausoleum di sudut tenggara di luar alun-alun [[building/humayun-tomb|Makam Humayun]] Secara langsung, kubah ini menghadap ke rel kereta api, dengan tonjolan persegi miring di sudut-sudutnya, ditutupi oleh kubah tunggal yang kurang dari kubah hemisferis di leher silinder, dan keempat pintunya terbuka tanpa mihrab. {cite:nath-history-of-mughal-architecture-1-1982 p. 197} Nama itu diambil karena Qishani biru menutupinya, dan sebagian besar tetap berada di fasad utara dengan warna hijau, biru, kuning, dan putih, terutama biru, dengan bentuk geometris. {cite:nath-history-of-mughal-architecture-1-1982 p. 197}
 
-## Interior and dome
-The interior hall is artificially divided into two storeys; its arches carry bold stucco medallions with arabesques, and the soffit of the dome has a beautiful arabesque in incised stucco, blue and deep red predominating, with eight tablets round it that hang like coloured chandeliers. {cite:nath-history-of-mughal-architecture-1-1982 p. 197} {cite:nath-history-of-mughal-architecture-1-1982 p. 198} The brick dome sits on the rubble substructure so that dome and drum merge into each other, which Nath sees as the way the bulbous dome later evolved. {cite:nath-history-of-mughal-architecture-1-1982 p. 198} A course of finely dressed red stone bricks at the springing gives a colour contrast, and the whole dome was covered in blue tile, much of it now peeled away. {cite:nath-history-of-mughal-architecture-1-1982 p. 198}
+## di dalam dan di dalam
+Aula dalam secara artifisial dibagi menjadi dua lapisan, dengan roset plester yang menonjol di lengkungannya, dan di dalam kubah terdapat plester indah yang dihiasi plester inlay, terutama biru dan merah tua, dikelilingi oleh delapan panel yang tampak seperti lampu gantung. {cite:nath-history-of-mughal-architecture-1-1982 p. 197} {cite:nath-history-of-mughal-architecture-1-1982 p. 198} Kubah terbuat dari bata di atas struktur sampah, dan masuk ke leher serta leher masuk ke dalamnya. Nath percaya bahwa dari sinilah kubah berbentuk bulat tersebut. {cite:nath-history-of-mughal-architecture-1-1982 p. 198} Di dasar kubah terdapat deretan bata merah yang dipoles menciptakan kontras warna, dan seluruh kubah ditutupi ubin biru, sebagian besar telah terlepas. {cite:nath-history-of-mughal-architecture-1-1982 p. 198}
 
-## Attribution and date
-There is no tombstone and no Persian inscription; popularly it is said to hold Fahim Khan, a servant of Abd al-Rahim Khan-i Khanan in Jahangir's reign, which Nath calls a misnomer without support, arguing that its single dome, incised stucco, tilework and lack of stonework mark it as much earlier, about 1560. {cite:nath-history-of-mughal-architecture-1-1982 p. 198}
+## Garis keturunan dan penanggalannya
+Bangunan ini tidak memiliki bukti atau prasasti Persia, dan secara populer dikaitkan dengan Fahim Khan, pelayan Abdul Rahim Khan Khanan pada era Jahangir. Nath menganggap ini sebagai kesalahan yang tidak berdasar, dan kubahnya yang tunggal, dekorasi dengan plester ukiran dan plester, serta ketiadaan batu menunjukkan bahwa kubahnya jauh lebih tua, diperkirakan sekitar tahun 1560. {cite:nath-history-of-mughal-architecture-1-1982 p. 198}

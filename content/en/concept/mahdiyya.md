@@ -2,17 +2,27 @@
 id: concept/mahdiyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mahdiyya.md}
 ---
-## Overview
-The *mahdiyya* is the belief in the awaited Mahdi. For the Imamiyya he is the Twelfth Imam, who will fill the earth with justice and equity after it has been filled with tyranny and injustice, and who will be given the oath of allegiance at Mecca between the Corner and the Station. The belief in the return (*raj'a*) is connected with it. {cite:duha-islam p.871-873}
+## Ringkasan
+Mahdisme adalah kepercayaan Mahdi yang dinantikan. Menurut Imamiyyah, ia adalah Imam kedua belas yang memenuhi bumi dengan keadilan dan keseimbangan setelah bumi dipenuhi penindasan dan penindasan, dan ia bersumpah setia di Mekah antara tiang dan stasiun. Hal ini terkait dengan pandangan kembali. {cite:duha-islam p.871-873}
 
-## Points of view
-**The people of the Sunna:** the hadiths about the Mahdi are received by them without any personal identification, and the report of the Sufyani is, for them, very weak. {cite:duha-islam p.872}
+## Perspectives
+**Ahl al-Sunnah:** Hadits al-Mahdi dilaporkan oleh mereka tanpa keterangan pribadi, dan laporan al-Sufyani sangat lemah di antara mereka. {cite:duha-islam p.872}
 
-**The academic view:** Ahmad Amin holds that the hadiths were composed in a pattern that could serve the Alids or the Abbasids, depending on who was victorious. One example is the hadith "four of us from the People of the House," and al-Mansur named his son al-Mahdi. {cite:duha-islam p.872}
+**Opini Akademis:** Ahmed Amin percaya bahwa hadis diatur sesuai dengan gaya yang sesuai untuk Alawit dan Abbasiyah tergantung siapa yang menang. Contohnya adalah hadis "Empat dari kami, Ahl al-Bayt," dan ia menamai putranya Al-Mahdi. {cite:duha-islam p.872}
 
-**The Imamiyya:** the Twelfth Imam has an occultation, and he is the Mahdi who will fill the earth with justice and equity. {cite:duha-islam p.857}
+**Imamiyyah:** Imam kedua belas memiliki okultasi, dan dia adalah Mahdi yang memenuhi bumi dengan keadilan dan kesetaraan. {cite:duha-islam p.857}
+
+## Dari buku Al-Sallabi: Mahdi Ithna Ashariyya dan Mahdi Ahl al-Sunnah (Asma al-Matalib, Bagian Dua)
+Penulis Mahdi al-Ithna al-Ashariyya dikenal sebagai Muhammad ibn al-Hasan al-Askari, dan disebutkan bahwa ia bergelar al-Hujjah wa al-Qa'im. Dikatakan bahwa ia lahir pada tahun 255 H dan memasuki ruang bawah tanah di Samarra, dan kaum Syiah menunggu kepergiannya. {cite:sallabi-ali-vol2 p. 363} {cite:sallabi-ali-vol2 p. 364}
+
+Penulis mengemukakan tiga alasan ketidakabsahan kepercayaan ini menurut pandangannya: bahwa al-Hasan al-Askari meninggal tanpa suksesi, sehingga ia membagi warisannya antara ibu dan saudaranya Ja'far; bahwa alasan menghilangnya adalah ketakutan akan kematian; bahwa alasan hilangnya tidak valid karena Mahdi yang dinantikan dijanjikan kemenangan; dan bahwa tidak ada yang mendapat manfaat darinya sejak memasuki ruang bawah tanah. {cite:sallabi-ali-vol2 p. 364} {cite:sallabi-ali-vol2 p. 365}
+
+Penulis menyajikan apa yang dilaporkan Sunni mengenai Mahdi, termasuk hadits dari Abu Dawood, Ibn Majah, dan Al-Hakim: bahwa ia berasal dari Ahl al-Bayt dan memenuhi bumi dengan keadilan, bahwa ia memimpin Yesus dalam doa, bahwa namanya di antara Sunni adalah Muhammad ibn Abdullah, bahwa ia keturunan Hasan bukan Husayn, dan bahwa kelahiran serta umur hidupnya adalah alami. Penulis membedakan antara Mahdi di antara Sunni dan Syiah Mahdi dalam hal nama, garis keturunan, tempat kemunculan, dan metodologi. {cite:sallabi-ali-vol2 p. 366} {cite:sallabi-ali-vol2 p. 367} {cite:sallabi-ali-vol2 p. 368}
+
+Apa yang disajikan penulis di sini adalah penyajian kepercayaan kedua pihak saat ia menyebutkannya, dan pembacaan Syiah terhadap Mahdi dalam buku-buku mereka membutuhkan sumber Syiah langsung.
 
 ## In the context of the unseen
-A man of the Prophet's house who fills the earth with justice after it was filled with oppression; his reports are established though details are debated.
+Seorang pria dari Ahl al-Bayt memenuhi bumi dengan keadilan setelah bumi dipenuhi ketidakadilan di akhir zaman; hadit-haditnya otentik, tetapi ada perbedaan pendapat tentang beberapa detailnya.

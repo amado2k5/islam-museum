@@ -2,16 +2,17 @@
 id: person/servet-tazegul
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/servet-tazegul.md}
 ---
-## Summary
-Servet Tazegül is a Turkish taekwondo practitioner of Azerbaijani origin competing in the featherweight division, and a world, Olympic and European champion. {cite:wikipedia-servet-tazegul-en} He was born on 26 September 1988 in Nuremberg, Germany. {cite:wikidata-servet-tazegul}
+## Ringkasan
+Servet Tazigul, atlet taekwondo Turki asal Azerbaijan, berkompetisi di kategori bulu tangkis (68 kg). Ia adalah juara dunia, Olimpiade, dan Eropa. {cite:wikipedia-servet-tazegul-en} Ia lahir pada 26 September 1988 di Nuremberg, Jerman. {cite:wikidata-servet-tazegul}
 
 ## Career
-Tazegül competed in the men's 68 kg class at the Beijing 2008 Olympics and won the bronze medal. {cite:wikipedia-servet-tazegul-en} At the London 2012 Olympics he beat Iran's Mohammad Bagheri Motamed in the final, 6–5, to win the gold medal. {cite:wikipedia-servet-tazegul-en} At the 2013 Mediterranean Games in Mersin he won the bronze medal in the 68 kg event. {cite:wikipedia-servet-tazegul-en}
+Tazigol bertanding di kategori 68 kg di Olimpiade Beijing 2008 dan memenangkan medali perunggu. {cite:wikipedia-servet-tazegul-en} Pada Olimpiade London 2012, ia mengalahkan Mohammad Bagheri Motamed dari Iran di final dengan skor 6–5 dan memenangkan medali emas. {cite:wikipedia-servet-tazegul-en} Pada Mediterranean Games 2013 di Mersin, ia meraih medali perunggu di kategori 68 kg. {cite:wikipedia-servet-tazegul-en}
 
-## Recognition
-A multi-purpose indoor arena built in Mersin in 2013, with a seating capacity of 7,500, is named in his honour. {cite:wikipedia-servet-tazegul-en}
+## Penghargaan
+Sebuah gym serbaguna di Mersin, dibangun pada tahun 2013 dan menampung tujuh ribu lima ratus penonton, dinamai Tazigül untuk menghormatinya. {cite:wikipedia-servet-tazegul-en}
 
-## Sources
-- The source entities cited above, registered under `data/source/`.
+## Referensi
+- Entitas sumber yang disebutkan di atas, terdaftar di bawah `data/source/`.

@@ -2,16 +2,17 @@
 id: person/philip-ii-spain
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/philip-ii-spain.md}
 ---
-## Summary
-Prince of Spain, son of Emperor [[person/charles-v|Charles V]], later king {cite:dawlat-uthmaniyya-salabi p. 242}.
+## Ringkasan
+Pangeran Spanyol, putra kaisar [[person/charles-v|Charles V]], kemudian menjadi raja {cite:dawlat-uthmaniyya-salabi p. 242}.
 
-## The Oran report
-To him the Count of Alcaudete forwarded his embassy's report from Fez on the proposed Spanish-Moroccan campaign against the Ottomans, 963/1555 {cite:dawlat-uthmaniyya-salabi p. 242}.
+## Laporan Oran
+Count Alcodit mengirimkan laporan dari kedutaannya dari Fez tentang kampanye Spanyol-Maroko yang diusulkan melawan Ottoman, 963/1555 {cite:dawlat-uthmaniyya-salabi p. 242}.
 
-## The annexation of Portugal
-After Prince [[person/don-antonio-portugal|Don António]] failed to resist his forces, Spain annexed Portugal in 988/1580, and Philip entered the capital Lisbon on 27 Jumada II 989/31 July 1581 {cite:dawlat-uthmaniyya-salabi p. 270-271}.
+## Aneksasi Portugal
+Setelah Pangeran [[person/don-antonio-portugal|Don Antonio]] Gagal melawan pasukannya, Spanyol menganeksasi Portugal pada 988/1580, dan Philip memasuki ibu kota Lisbon pada 27 Jumada II 989/31 Juli 1581 {cite:dawlat-uthmaniyya-salabi p. 270-271}.
 
-## The near-agreement with al-Mansur
-He neared a military agreement with [[person/ahmad-al-mansur-al-sadi|Ahmad al-Mansur]] to provide Morocco military aid against Ottoman intervention, in exchange for the city of Larache and other concessions {cite:dawlat-uthmaniyya-salabi p. 271}.
+## Kesepakatan Dekat dengan Al-Mansour
+Hampir mencapai kesepakatan militer dengan [[person/ahmad-al-mansur-al-sadi|Ahmed Al-Mansour]] Memberikan bantuan militer kepada Maroko melawan intervensi Ottoman, sebagai imbalan atas kota Larache dan konsesi lainnya {cite:dawlat-uthmaniyya-salabi p. 271}.

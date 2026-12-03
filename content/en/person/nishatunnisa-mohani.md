@@ -2,32 +2,33 @@
 id: person/nishatunnisa-mohani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nishatunnisa-mohani.md}
 ---
 
-# Nishatunnisa Mohani
+# Kebangkitan Perempuan Mohani
 
-Begum Nishatunnisa Mohani (1884 – 18 April 1937) was an Indian freedom fighter, journalist and social worker, the wife of Hasrat Mohani {cite:wikipedia-nishatunnisa-mohani-en}.
+Masa kecil perempuan Mohani (1884 – 18 April 1937) adalah seorang aktivis kemerdekaan, jurnalis, dan pekerja sosial India, istri Hasrat Mohani {cite:wikipedia-nishatunnisa-mohani-en}.
 
-## Early life
+## Asal Usul
 
-She was born in Lucknow; the article's infobox and lead give 1884 {cite:wikipedia-nishatunnisa-mohani-en}, its biographical section gives 1885, and Wikidata gives 1884 at year precision {cite:wikidata-nishatunnisa-mohani}. She was educated at home, following the tradition of the era, and was proficient in Urdu, Arabic, Persian and English {cite:wikipedia-nishatunnisa-mohani-en}.
+Lahir di Lucknow; kotak artikel dan pengenalannya dibuat pada tahun 1884. {cite:wikipedia-nishatunnisa-mohani-en}, dan memberikan tahun 1885, dan Wikidata memberikan 1884 dengan tahun yang tepat {cite:wikidata-nishatunnisa-mohani}. Ia belajar di rumah sesuai kebiasaan zamannya, menguasai bahasa Urdu, Arab, Persia, dan Inggris {cite:wikipedia-nishatunnisa-mohani-en}.
 
-## Work in the movements
+## Dalam gerakan
 
-She worked extensively in the non-cooperation and Khilafat movements {cite:wikipedia-nishatunnisa-mohani-en}. She started the first khadi clothes shop, the Aligarh Khilafat Store, and with its income supported Gandhi's magazine Young India {cite:wikipedia-nishatunnisa-mohani-en}. She persevered in the publication of her husband's newspaper Urdu-e-Mualla in the face of British legal actions against it {cite:wikipedia-nishatunnisa-mohani-en}.
+Saya banyak bekerja di gerakan non-kooperasi dan suksesi {cite:wikipedia-nishatunnisa-mohani-en}. Ia membuka toko pakaian Khadi pertama bernama 'Alikra Khilafat Store,' dan didukung oleh pendapatan dari majalah Gandhi, 'Young India.' {cite:wikipedia-nishatunnisa-mohani-en}. Dia terus menerbitkan surat kabar suaminya 'Urdu Maala' dengan tekad meskipun ada proses hukum Inggris terhadapnya {cite:wikipedia-nishatunnisa-mohani-en}.
 
-She condemned Gandhi for not standing up for the resolution for complete independence that her husband Hasrat Mohani had proposed {cite:wikipedia-nishatunnisa-mohani-en}. Later she left the Indian National Congress and continued fighting for the interests of farmers and labourers {cite:wikipedia-nishatunnisa-mohani-en}.
+Ia mengkritik Gandhi karena tidak mendukung keputusan kemerdekaan penuh yang diajukan oleh suaminya, Masrat Mohani. {cite:wikipedia-nishatunnisa-mohani-en}. Ia kemudian meninggalkan Partai Kongres Nasional dan melanjutkan perjuangan demi kepentingan petani dan pekerja {cite:wikipedia-nishatunnisa-mohani-en}.
 
-## Personal life and death
+## Kehidupan pribadi dan kematian
 
-She was married to Hasrat Mohani, the independence campaigner who coined the phrase "Inquilab Zindabad" {cite:wikipedia-nishatunnisa-mohani-en}. She died on 18 April 1937 {cite:wikipedia-nishatunnisa-mohani-en}.
+Saya menikah dengan Hasrat Mohani, pejuang kemerdekaan yang menjalankan slogan 'Hidup revolusi.' {cite:wikipedia-nishatunnisa-mohani-en}. Dia meninggal pada 18 April 1937 {cite:wikipedia-nishatunnisa-mohani-en}.
 
-## Faith, as the sources attest it
+## Agama sebagaimana dibuktikan oleh sumber
 
-The English article — the only Wikipedia edition for her in any language — makes no statement of her religion at all: her Khilafat work is recounted as movement activity, and Wikidata records no religion value for her {cite:wikipedia-nishatunnisa-mohani-en}{cite:wikidata-nishatunnisa-mohani}. Neither her marriage nor her causes attest an affiliation, and none is inferred from her name; the museum's data record leaves her faith unknown and states the evidence, or its absence, exactly.
+Artikel berbahasa Inggris—satu-satunya edisi Wikipedia dalam bahasa manapun—sama sekali tidak menyebutkan agamanya: karyanya di kekhalifahan ditampilkan sebagai aktivitas gerakan, dan Wikidata tidak mencatat nilai religius apapun untuknya {cite:wikipedia-nishatunnisa-mohani-en}{cite:wikidata-nishatunnisa-mohani}. Pernikahan dan keturunannya tidak membuktikan afiliasi, dan tidak ada afiliasi yang disimpulkan dari namanya; dengan demikian, catatan museum tentang agamanya tetap tidak diketahui, dengan bukti yang menunjukkan atau tidak ada, seperti yang ada.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

@@ -2,11 +2,11 @@
 id: concept/economy-as-moderation
 lang: en
 source_lang: ar
-translators: ['Google Gemini (gemini.google.com, Task mode, model shown as Hydrogen, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Gemini in the browser, managed by Claude Code)', model: gemini (Hydrogen), run: gemini-en-2026-11-19, source: content/ar/concept/economy-as-moderation.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/economy-as-moderation.md}
 ---
 ## Overview
-The book begins by defining economics from its linguistic root. In Arabic, qasd means moderation and balance, and the Qur'anic expression regarding walking belongs to this sense; this meaning was current among jurists and scholars, as in al-'Izz ibn 'Abd al-Salam's statement on moderation between the two extremes of negligence and extravagance {cite:usul-iqtisad-islami-0660 p. 14}.
+Buku ini dimulai dengan mendefinisikan ekonomi dari akar linguistiknya. Dalam bahasa Arab, 'qasid' berarti moderasi dan keseimbangan, dan ungkapan Al-Qur'an untuk berjalan termasuk dalam makna ini; makna ini umum di kalangan ahli hukum dan cendekiawan, seperti dalam penjelasan al-Izz ibn Abd al-Salam tentang moderasi antara keberbalikan antara kelalaian dan kemewahan {cite:usul-iqtisad-islami-0660 p. 14}.
 
-## From Terminology to Resources
-The author observes that modern terminology has narrowed the meaning of economics to the study of allocating scarce resources, whereas Islamic economics remains connected to the sense of moderation in spending and living, and to preserving human beings in their religion, life, intellect, lineage, and property {cite:usul-iqtisad-islami-0660 p. 15} {cite:usul-iqtisad-islami-0660 p. 16}.
+## Dari terminologi ke sumber daya
+Penulis mencatat bahwa terminologi modern telah mempersempit makna ekonomi untuk mencakup studi tentang alokasi sumber daya yang langka, sementara ekonomi Islam tetap terkait dengan rasa moderasi dalam pengeluaran dan kehidupan, serta menjaga orang dalam agama, kehidupan, intelek, garis keturunan, dan harta mereka {cite:usul-iqtisad-islami-0660 p. 15} {cite:usul-iqtisad-islami-0660 p. 16}.

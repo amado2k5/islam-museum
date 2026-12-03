@@ -2,18 +2,19 @@
 id: work/qatr-al-nada
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/qatr-al-nada.md}
 ---
 
-## Summary
-Qatr al-Nada wa-Ball al-Sada in grammar by Ibn Hisham al-Ansari (d. 761 AH) — a prose matn gathering the parts of speech, mubtada and khabar, the abrogating verbs, objects, hal, tamyiz, exception, the vocative, the particles, the declensions and the coordination; the grammar text that follows the Ajurrumiyya in the lessons {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+## Ringkasan
+Qasr al-Nida' wa al-Bal al-Sada fi al-Qawa'id oleh Ibn Hisham al-Ansari (wafat 761 H) — Prosa yang mengumpulkan bagian-bagian ucapan, menular dan predikat, kata kerja linguistik, objek, kondisi, pembedaan, pengecualian, nad'a, partikel, morfologi, dan format; teks tata bahasa yang mengikuti jurimary dalam pelajaran {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## The author
-المؤلف: ابن هشام الأنصاري نحوي مصر في قرنه وصاحب مغني اللبيب.
+## Penulis
+Penulis: Ibn Hisham al-Ansari, seorang ahli tata bahasa Mesir pada abadnya dan penulis Mughni al-Labib.
 
-## Commentaries and teaching
-عليه شرح المؤلف وشروح الشرواني والشبراملسي والشوبري {cite:al-mutun-al-ilmiyya-azhar}.
+## Komentar dan Pengajaran
+Ia memiliki penjelasan penulis dan komentar dari Al-Sherwani, Al-Shabramlsi, dan Al-Shubari. {cite:al-mutun-al-ilmiyya-azhar}.
 
-## For younger visitors
-Qatr al-Nada is the grammar book studied after the Ajurrumiyya.
+## Untuk pengunjung muda
+Qasr al-Nida adalah buku tata bahasa yang dipelajari setelah al-Ajwurmiyyah.
 

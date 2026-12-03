@@ -2,13 +2,14 @@
 id: person/rutbil
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rutbil.md}
 ---
 
 ## Overview
-Ratbil, king of the Zabulis, who held Zabulistan and al-Rukhkh until he reached Bust, as al-Baladhuri reports {cite:futuh-buldan-maarif-1407}.
+Ratbil, raja Zabuli, yang menguasai Zabulistan dan Rukh hingga mencapai Al-Bous, seperti yang dilaporkan oleh Al-Baldhouri {cite:futuh-buldan-maarif-1407}.
 
-## With the Muslims
-After Kabul Shah had driven the Muslims out of Kabul, al-Rabi' ibn Ziyad fought him at Bust, defeated him, and pursued him to al-Rukhkh. He then sent to Ubayd Allah ibn Abi Bakra asking for peace. It was concluded for a million dirhams, and Ziyad confirmed it {cite:futuh-buldan-maarif-1407}.
+## Bersama Muslim
+Setelah Shah Kabul mengusir Muslim dari Kabul, Al-Rabi' ibn Ziyad melawannya di Bust, mengalahkannya, dan mengejarnya hingga ke Al-Rukh. Ia kemudian mengirim surat kepada Ubaydullah ibn Abi Bakra untuk meminta perdamaian. Sebuah kesepakatan dicapai dengan imbalan satu juta dirham, dan Ziyad menegaskan perdamaian tersebut {cite:futuh-buldan-maarif-1407}.
 
-al-Sallabi reports that Abd Allah ibn Umayya made peace with him for three hundred thousand dirhams, and was dismissed by Abd al-Malik for it. He reports that Ubayd Allah ibn Abi Bakra made peace with him on paying tribute for a time, and refused it at other times. al-Hajjaj advanced with an army of forty thousand in 80 AH {cite:salabi-umayyad-state-2020 p.87-88}.
+Al-Salbi menceritakan bahwa Abdullah ibn Umayyah berdamai dengannya dengan imbalan tiga ratus ribu dirham, dan Abd al-Malik mengusirnya karena hal itu. Disebutkan bahwa Ubayd Allah ibn Abi Bakra berdamai dengannya dengan membayar jizya untuk sementara waktu dan menolaknya di waktu lain. Al-Hajjaj maju dengan pasukan berjumlah empat puluh ribu pada tahun 80 H {cite:salabi-umayyad-state-2020 p.87-88}.

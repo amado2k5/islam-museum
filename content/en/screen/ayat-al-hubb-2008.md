@@ -1,12 +1,12 @@
 ---
 id: screen/ayat-al-hubb-2008
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/screen/ayat-al-hubb-2008.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/ayat-al-hubb-2008.md}
 ---
 ## Overview
-"Ayat-Ayat Cinta" is a film about contemporary Muslim life, released in 2008, produced in Indonesia, directed by [[person/hanung-bramantyo|Hanung Bramantyo]]. Among its main players are [[person/fedi-nuril|None]], [[person/carissa-putri|None]], [[person/rianti-cartwright|Rianti Cartwright]], [[person/zaskia-adya-mecca|None]] and [[person/melanie-putria-dewita-sari|None]]. An Indonesian film based on the novel by Habiburrahman El Shirazy that tells the story of an Indonesian student devoted to al-Azhar and his love; a cinematic phenomenon that turned the Indonesian drama into a religious romance. {cite:wikidata} {cite:imdb}
+"Ayat-Ayat Sintha" adalah film tentang kehidupan Islam kontemporer, dirilis pada tahun 2008, diproduksi di Indonesia, dan disutradarai [[person/hanung-bramantyo|Hanong Bramanthieu]]. Di antara para pemain paling menonjol di dalamnya [[person/fedi-nuril|Tidak ada apa-apa]], [[person/carissa-putri|Tidak ada apa-apa]], [[person/rianti-cartwright|Ryanty Cartwright]], [[person/zaskia-adya-mecca|Tidak ada apa-apa]] و [[person/melanie-putria-dewita-sari|Tidak ada apa-apa]]. Film Indonesia yang diadaptasi dari novel karya Habib al-Rahman al-Shirazi menceritakan kisah seorang mahasiswa Indonesia yang setia pada Al-Azhar dan cintanya; sebuah fenomena sinematik yang mengubah drama Indonesia menjadi kisah cinta religius. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-The work is listed in the projection room index with its data and external links.
+Karya ini tercantum dalam indeks ruang proyeksi beserta data dan tautan eksternalnya.

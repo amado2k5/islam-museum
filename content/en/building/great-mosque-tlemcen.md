@@ -2,20 +2,15 @@
 id: building/great-mosque-tlemcen
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/newcomb-decorative-tiles-north-africa-1929, pp. 20, 27-28"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/great-mosque-tlemcen.md}
 ---
-## Overview
-The Great Mosque of [[place/tlemcen|Tlemcen]], round which the quarters of the city are grouped, is dated by [[person/rexford-newcomb|Rexford Newcomb]] to 1136. {cite:newcomb-decorative-tiles-north-africa-1929 p.27}
+## Ringkasan
+Masjid Besar di [[place/tlemcen|Tlemcen]] Lingkungan kota berkumpul di sekitarnya, dan itu sudah ada [[person/rexford-newcomb|Rexford Newcombe]] Pada tahun 1136 M. {cite:newcomb-decorative-tiles-north-africa-1929 p.27}
 
-## Newcomb's description
-Its brick minaret rises to 112 feet, adorned with marble columns and encased in faience mosaic of varied designs. An alabaster (Algerian onyx) fountain stands in the centre of the court, seventy-two columns carry the arches of the prayer hall, and the mihrab is worked with fine arabesques. {cite:newcomb-decorative-tiles-north-africa-1929 p.27} {cite:newcomb-decorative-tiles-north-africa-1929 p.28}
+## Deskripsinya di Newcomb
+Menara batanya menjulang hingga 112 kaki, dihiasi dengan kolom marmer dan dihiasi mosaik keramik berbagai gaya. Di tengah halaman terdapat alabaster Aljazair yang hidup (oniks), menopang lengkungan ruang doa dengan tujuh puluh dua kolom, dan mihrabnya dihiasi dengan pola daun yang indah. {cite:newcomb-decorative-tiles-north-africa-1929 p.27} {cite:newcomb-decorative-tiles-north-africa-1929 p.28}
 
-## Tlemcen and ceramics
-Newcomb holds that faience revetments became popular in North Africa about the fourteenth century and that no part of western Islam used architectural ceramics with better taste than the builders of Tlemcen; following the Marçais brothers he cites a text of Ibn Khaldun on the borrowings of [[person/abu-tashfin-i-zayyanid|Abu Tashfin]] from the art of Granada. {cite:newcomb-decorative-tiles-north-africa-1929 p.20}
+## Tlemcen dan Keramik
+Newcomb percaya bahwa pelapis keramik menjadi umum di Afrika Utara sekitar abad ke-14, dan tidak ada seorang pun di Barat Islam yang menggunakan dekorasi keramik arsitektur dengan selera yang lebih halus daripada para pembangun Tlemcen. Ia mengutip Marcé yang mengutip teks Ibn Khaldun dalam kutipan [[person/abu-tashfin-i-zayyanid|Abu Tashfin]] Dari seni Granada. {cite:newcomb-decorative-tiles-north-africa-1929 p.20}

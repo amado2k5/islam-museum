@@ -1,14 +1,15 @@
 ---
 id: group/qabilat-durrani
 lang: en
-source_lang: en
-translators: []
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/qabilat-durrani.md}
 ---
-## Overview
-The Durrani were known until the mid-eighteenth century as the Abdali, a tribe of the Sarbani branch of the Afghans. The encyclopaedia's entry "ABDALI", signed by L. Lockhart, records the older name and the tribe's own tradition of its origin. {cite:encyclopaedia-of-islam-2 vol. 1 p. 114}
+## Ringkasan
+Suku Durrani dikenal hingga pertengahan abad kedelapan belas sebagai Abdali, sebuah suku dari cabang Serbani dari bangsa Afghanistan. Entri ensiklopedia "ABDALI," yang ditandatangani oleh L. Lockhart, mencatat nama lama dan catatan suku tentang asal-usulnya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 114}
 
-## Origin and early history
-According to the tribe's tradition, the name came from Abdal (or Awdal) b. Tarin, who served an abdal, a saint of the Chishtiyya order named Khwaja Abu Ahmad. The Abdali lived for a long time in the province of Kandahar, but early in the reign of Shah Abbas I pressure from the Ghalzay forced them into the province of Herat. Shah Abbas made Sado of the Popalzay clan the head of the tribe with the title Mir-i Afaghina. {cite:encyclopaedia-of-islam-2 vol. 1 p. 114}
+## Asal-usul dan sejarah awal
+Menurut catatan suku, gereja ini dinamai menurut Abdul (atau Odal) ibn Tarin, yang melayani Abdala, seorang gubernur tarekat Jashti bernama Khwaja Abu Ahmad. Abdali tinggal lama di wilayah Kandahar, kemudian tekanan dari pasukan Gilgai mendorong mereka ke wilayah Herat pada awal pemerintahan Shah Abbas I. Shah Abbas Sado dari klan Bobalzai diangkat sebagai kepala suku dengan gelar 'Mir Afghaneh.' {cite:encyclopaedia-of-islam-2 vol. 1 p. 114}
 
-## Nadir Shah and the Durrani name
-Nadir Shah later subdued the Abdali but dealt with them leniently. Ahmad Khan, son of Muhammad Zaman Khan Sadozay, served Nadir well, and Nadir restored the tribe to its former territory of Kandahar. After Nadir's assassination in 1747 Ahmad Khan was crowned at Kandahar, and he took the title Durr-i Durrani, "the Pearl of Pearls", so the tribe came to be called the Durrani. The two principal clans were the Popalzay and the Barakzay, and the royal family of Afghanistan belonged to the Barakzay. {cite:encyclopaedia-of-islam-2 vol. 1 p. 114}
+## Nader Shah dan Basem Al-Darani
+Nader Shah kemudian menaklukkan Abdali, tetapi ia memperlakukan mereka dengan penuh kelembutan. Ahmad Khan, putra Muhammad Zaman Khan Sadozai, melayani Nader Shah dengan baik, sehingga Nadir mengembalikan suku ke tanah aslinya di Kandahar. Ketika Nader dibunuh pada tahun 1747, Ahmad Khan menobatkan dirinya di Kandahar dan mengambil gelar 'Dar al-Durar,' sehingga suku tersebut dikenal sebagai Durrani. Dua klan terpenting adalah Bobalzai dan Barakzai, dan keluarga penguasa di Afghanistan berasal dari Barakzai. {cite:encyclopaedia-of-islam-2 vol. 1 p. 114}

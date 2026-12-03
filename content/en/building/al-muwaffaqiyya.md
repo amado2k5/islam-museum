@@ -2,11 +2,12 @@
 id: building/al-muwaffaqiyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/al-muwaffaqiyya.md}
 ---
 
-## Summary
-Al-Muwaffaqiyya: the military city that Abu Ahmad al-Muwaffaq founded opposite the city of the Zanj leader, called "al-Mukhtara," in 267 AH, when he realised that the war would require endurance. {cite:muntazam-ibn-al-jawzi p. 59-60}
+## Ringkasan
+Al-Wafqiyya: Kota militer yang didirikan oleh Abu Ahmad al-Muwafaq di seberang kota pemimpin Zanj, disebut "Al-Mukhtara," pada tahun 267 H, ketika ia menyadari bahwa perang membutuhkan kesabaran. {cite:muntazam-ibn-al-jawzi p. 59-60}
 
 ## The scene
-Al-Muwaffaq sent merchants there, and markets were established. He built the congregational mosque in it, and mints were set up, where dinars and dirhams were struck. Stipends were paid out to the people, and the place became a city with its own coinage and its own Friday sermon. From it Abu Ahmad launched his campaign in Dhu al-Hijja against the city of the Zanj, when they had seized one corner of it and burned the siege engines on its wall. {cite:muntazam-ibn-al-jawzi p. 59-60}
+Al-Muwafaq mengirim para pedagang ke sana, dan pasar pun didirikan. Sebuah masjid komunal dibangun di sana, dan rumah pencetakan koin didirikan di mana dinar dan dirham dicetak. Pembagian dana didistribusikan kepada rakyat, dan tempat itu menjadi kota dengan mata uang sendiri dan khotbah Jumat sendiri. Dari sana, Abu Ahmad melancarkan kampanyenya di Dhu al-Hijjah melawan kota Zanj, ketika mereka merebut salah satu sudutnya dan membakar mesin pengepungan di temboknya. {cite:muntazam-ibn-al-jawzi p. 59-60}

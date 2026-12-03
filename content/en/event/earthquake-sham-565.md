@@ -1,14 +1,14 @@
 ---
 id: event/earthquake-sham-565
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/earthquake-sham-565.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/earthquake-sham-565.md}
 ---
 ## Overview
-In Shawwal 565 H, a violent earthquake struck Syria, as reported in the book entitled "Fragments of Gold." {cite:shadharat-dhahab p. 696}
+Pada Shawwal 565 H, gempa bumi dahsyat melanda Suriah, seperti yang disebutkan dalam sebuah buku berjudul "Pecahan Emas." {cite:shadharat-dhahab p. 696}
 
-## Reported losses
-Ibn al-Imad reports that most of Damascus collapsed, as well as the walls of the Umayyad mosque. He adds that half of the citadel of Aleppo and its gate collapsed, and that 80,000 inhabitants of Hama perished. He also states that the castle of Hisn al-Akrad collapsed, and that no trace of its walls remains. {cite:shadharat-dhahab p. 696}
+## Kerugian yang dilaporkan
+Ibn al-Imad menyebutkan bahwa sebagian besar Damaskus runtuh, begitu juga tembok Masjid Umayyah. Ia menambahkan bahwa setengah benteng Aleppo dan gerbangnya runtuh, dan 80.000 penduduk Hama meninggal. Ia juga menyebutkan bahwa benteng al-Akrad runtuh, dan tidak ada jejak temboknya. {cite:shadharat-dhahab p. 696}
 
-These figures come solely from this source; an additional source would be necessary.
+Angka-angka ini hanya berasal dari sumber ini; sumber tambahan akan diperlukan.

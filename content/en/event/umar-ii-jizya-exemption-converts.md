@@ -2,17 +2,18 @@
 id: event/umar-ii-jizya-exemption-converts
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/umar-ii-jizya-exemption-converts.md}
 ---
 ## Overview
-According to al-Salabi, [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]] remitted the poll tax from those of the protected people who had converted to Islam. {cite:salabi-umayyad-state-2020 pp.354-355}
+Menurut negatif, [[person/umar-ibn-abd-al-aziz|Omar bin Abdulaziz]] Pajak pemilih dialihkan dari individu yang dilindungi yang memeluk Islam. {cite:salabi-umayyad-state-2020 pp.354-355}
 
-## The order
-He wrote to his officials that the poll tax should not be taken from one who testified to the two testimonies, faced the qibla and was circumcised. An official complained that the poll tax had fallen short because of the many who converted, and Umar answered that the Prophet had been sent as a caller, not as a tax-collector. {cite:salabi-umayyad-state-2020 pp.354-355}
+## Klasemen
+Ia menulis kepada pejabatnya bahwa tidak boleh ada pajak surat suara yang dikenakan dari mereka yang bersaksi atas kedua kesaksian, menghadapi qibla, dan disunat. Seorang pejabat mengeluh bahwa pajak surat suara tidak memadai karena banyaknya mualaf, yang dijawab Umar bahwa Nabi dikirim sebagai pengkhotbah, bukan sebagai pemungut pajak. {cite:salabi-umayyad-state-2020 pp.354-355}
 
-## The effect
-The book attributes to the measure a financial and political effect: confidence between ruler and ruled grew, and many of the protected people converted, so that they paid the alms instead of the poll tax. {cite:salabi-umayyad-state-2020 p.355}
+## Dampak
+Para penulis mengaitkan dampak finansial dan politik dari langkah ini: kepercayaan antara gubernur dan arbiter meningkat, dan banyak pelindung lain menerimanya, membayar sedekah alih-alih pajak pemilihan. {cite:salabi-umayyad-state-2020 p.355}
 
-He imposed the poll tax in three classes according to wealth, and lifted it from the poor who could not pay. {cite:salabi-umayyad-state-2020 p.354}
+Memberlakukan pajak pemilih pada tiga kelompok berdasarkan kekayaan, dan menaikkannya untuk orang miskin yang tidak mampu membayar. {cite:salabi-umayyad-state-2020 p.354}
 
-The book gives no precise date; it falls within his caliphate from 99 AH.
+Buku ini tidak menyebutkan tanggal pasti; telah menjadi bagian dari kekhalifahannya sejak tahun 99 H.

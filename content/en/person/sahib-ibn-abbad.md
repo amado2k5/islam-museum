@@ -2,16 +2,17 @@
 id: person/sahib-ibn-abbad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sahib-ibn-abbad.md}
 ---
 ## Overview
-Al-Sahib Isma'il ibn Abbad al-Talaqani, vizier of the Buyids and owner of a well-known library {cite:kashf-zunun-furqan p.527-528}.
+Sahabat Ismail ibn Abbad al-Talaqani, menteri Buyid dan pemilik perpustakaan terkenal {cite:kashf-zunun-furqan p.527-528}.
 
-## His library
-The author of Kashf al-Zunun quotes him as saying that his library held one hundred and seventeen thousand volumes. He also quotes Ibn Khallikan that he used to travel with a load of thirty camels of books on literature, and that once he obtained the Kitab al-Aghani he no longer needed the rest {cite:kashf-zunun-furqan p.527-528}.
+## Perpustakaannya
+Penulis Kashf al-Zun mengutip pernyataannya bahwa perpustakaannya berisi seratus tujuh belas ribu buku. Ibn Khallikan juga menyebutkan bahwa ia biasa bepergian dengan tiga puluh buku sastra, dan setelah memperoleh Kitab Nyanyian, ia tidak lagi membutuhkan istirahat {cite:kashf-zunun-furqan p.527-528}.
 
-## His works
-The records attribute to him [[work/akhbar-al-wuzara-sahib|Akhbar al-Wuzara']] {cite:kashf-zunun-furqan p.527-528}.
+## Karya-karyanya
+Catatan dikaitkan dengan dirinya [[work/akhbar-al-wuzara-sahib|Berita Kementerian]] {cite:kashf-zunun-furqan p.527-528}.
 
-## Notes for researchers
-- The figures are quoted from the report. The entry needs an additional source.
+## Catatan untuk Peneliti
+- Angka-angka dikutip dari laporan. Entri tersebut memerlukan sumber tambahan.

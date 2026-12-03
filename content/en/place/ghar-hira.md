@@ -2,17 +2,21 @@
 id: place/ghar-hira
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ghar-hira.md}
 ---
 
-## Summary
-A small cave on [[place/jabal-al-nur|Jabal al-Nur]], about two miles from [[place/mecca|Mecca]]. It is four cubits long and a cubit and three-quarters wide, measured by the iron cubit. In it the [[person/muhammad|Prophet]] used to seclude himself in Ramadan before the mission, and there the angel came to him with the first revelation ([[event/first-revelation|the beginning of revelation]]) {cite:mubarakpuri-raheeq p.65} {cite:mubarakpuri-raheeq p.67} {cite:rahma-lil-alamin 1/47} {cite:ibn-hisham-sira 1/235-236}.
+## Ringkasan
+Runtuhan yang bagus [[place/jabal-al-nur|Jabal al-Noor]] Sekitar dua mil dari [[place/mecca|Mekah]], panjangnya empat hasta, lebarnya satu hasta, dan tiga perempat hasta adalah satu hasta besi; dalam hal ini adalah [[person/muhammad|Sang Nabi]] Bulan Ramadan bebas sebelum misi, dan di bulan itu raja datang kepadanya dengan wahyu pertama ([[event/first-revelation|Awal Wahyu]]) {cite:mubarakpuri-raheeq p.65} {cite:mubarakpuri-raheeq p.67} {cite:rahma-lil-alamin 1/47} {cite:ibn-hisham-sira 1/235-236}.
 
-## Seclusion there
-When he was approaching forty, solitude became dear to him. He would take parched grain and water and go to the cave of Hira, with his family close by. He would stay there for the month of Ramadan, feeding the needy who came to him, and spending his time in worship and reflection on the sights of creation around him {cite:mubarakpuri-raheeq p.65} {cite:rahma-lil-alamin 1/47} {cite:ibn-hisham-sira 1/235-236}. The author, citing the author of Fi Zilal al-Qur'an, says this seclusion came three years before the commissioning, one month each year {cite:mubarakpuri-raheeq p.65} {cite:fi-zilal-al-quran 29/166-167}. In Aisha's hadith, he used to devote himself there, that is to say in worship, for many nights, and provide himself for it {cite:mubarakpuri-raheeq p.67} {cite:sahih-al-bukhari 1/2-3}.
+## Kesendirian di dalamnya
+Ketika usianya mendekati empat puluh tahun, ia menjadi gemar menyendiri. Ia akan mengambil makanan dan air lalu pergi ke Gua Hira, ditemani keluarganya di dekatnya, di mana ia menghabiskan bulan Ramadan memberi makan mereka yang datang dari kalangan miskin dan menghabiskan waktunya untuk beribadah serta merenungkan pemandangan alam semesta di sekitarnya {cite:mubarakpuri-raheeq p.65} {cite:rahma-lil-alamin 1/47} {cite:ibn-hisham-sira 1/235-236}. Penulis menyebutkan, mengutip penulis Al-Zilal, bahwa pengasingan ini terjadi tiga tahun sebelum misi ditugaskan, satu bulan setiap tahun {cite:mubarakpuri-raheeq p.65} {cite:fi-zilal-al-quran 29/166-167}. Dalam hadits Aisha, ia biasa melakukan ritual ibadah di malam hari dan mempersiapkan diri untuk itu {cite:mubarakpuri-raheeq p.67} {cite:sahih-al-bukhari 1/2-3}.
 
-## What is not covered here
-The book does not record the cave's history after that, or visits to it in later ages. The coordinates on the data card come from the museum's plan, not from the book.
+## Apa yang tidak disebutkan di sini
+Buku tersebut tidak menyebutkan sejarah gua setelah itu maupun kunjungannya di era berikutnya; koordinat dalam kartu data berasal dari rencana museum, bukan dari buku.
 
-## For young visitors
-Hira is a small cave in a mountain near Mecca, with room for only one or two people. The Prophet would sit there alone to think and worship, and there the first verses of the Qur'an came down to him.
+## Untuk pengunjung muda
+Gua Hira adalah sebuah gua kecil di sebuah gunung dekat Mekah, yang hanya dapat menampung satu atau dua orang. Nabi biasa duduk sendirian di sana, merenung dan beribadah, dan awal Al-Qur'an diturunkan kepadanya di sana.
+
+## In the Encyclopedia of Islamic Content
+Kartu Hira mendefinisikannya sebagai sebuah gua di Jabal al-Noor di timur Mekah, tempat Nabi biasa beribadah dan tinggal sendiri sebelum Nabi. Disebutkan bahwa Al-Qur'an pertama diwahyukan di dalamnya, dan jaraknya sekitar 4 km dari Masjidil Suci di sebelah kiri mereka yang menuju Arafat. {cite:islamenc 103/5362}.

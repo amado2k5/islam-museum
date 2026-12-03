@@ -2,17 +2,18 @@
 id: polity/takrur
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/takrur.md}
 ---
 
-## Summary
-In the geography and history books of the Mamluk age, Takrur is a people of the western Sudan on the "Sudanese Nile" — what is today called the Niger — alongside Sila and Ghana; Ibn Khaldun has it "in this era within the kingdom of the king of Mali", a destination for the merchants of the far Maghreb {cite:tarikh-ibn-khaldun-ibar p.33}. Al-Umari places it on the westward course of that river, which runs "to the lands of Mali and Takrur until it empties into the encircling ocean north of the town of Qalatu" {cite:umari-masalik-1924 p.106-107}.
+## Ringkasan
+Al-Takrur dalam buku geografi dan sejarah era Mamluk adalah sebuah negara di Sudan barat di Sungai Nil Sudan—yang kini dikenal sebagai Niger—dekat Salé dan Ghana; Ibn Khaldun menyebutkan bahwa wilayah ini 'untuk era ini di kerajaan Mali raja' dan para pedagang dari Maghreb jauh melakukan perjalanan ke sana {cite:tarikh-ibn-khaldun-ibar p.33}. Al-Omari menempatkannya di aliran Sungai Nil barat, yang mengalir ke barat "menuju Mali dan Takrur hingga bermuara di laut di sekitar utara kota Qalbito." {cite:umari-masalik-1924 p.106-107}.
 
-## Its Islam and standing
-Ibn Khaldun, discussing the outlying climes, says that the people of Mali, Kuku and Takrur — neighbours of the land of the Maghreb — profess Islam in his era, "said to have entered it in the seventh century" {cite:tarikh-ibn-khaldun-ibar p.46}. In Ibn Sa'id's list of the Sudan nations, quoted by Ibn Khaldun, Takrur comes in the west after Kuku: "and after them Naghala and Takrur and Lama and Tamnam and Jali and Kuri and Afkrar"; and the shaykh Uthman, jurist of Ghana's people, told Ibn Khaldun they call the Takrur "Zaghay" {cite:tarikh-ibn-khaldun-ibar p.1655}. The people of Ghana and Takrur raid the "Lamlam" peoples south of the river and enslave them {cite:tarikh-ibn-khaldun-ibar p.33}. Al-Umari also records the tomb of "Sa'd al-Takruri", a pious faqir, in a Syrian village — a small witness to the scholarly reach of its people {cite:umari-masalik-1924 p.254}.
+## Islam dan Statusnya
+Ibn Khaldun menyebutkan — dalam pembahasannya tentang wilayah menyimpang — bahwa masyarakat Mali, Koko, dan Takrur, yang berbatasan dengan tanah Maroko, berutang budi kepada Islam pada era ini, "dikatakan bahwa mereka menerimanya pada abad ketujuh." {cite:tarikh-ibn-khaldun-ibar p.46}. Dalam deskripsinya tentang bangsa-bangsa Sudan, Ibn Sa'id — seperti yang dilaporkan oleh Ibn Khaldun — menganggap mereka sebagai salah satu bangsa Barat setelah Koko: "Setelah mereka adalah Nagala, Al-Takrur, Lama, Tamnam, Jali, Kouri, dan Afkarar." Sheikh Othman, seorang ahli hukum dari masyarakat Ghania, mengatakan kepadanya bahwa mereka menyebut Takrur "Zaghay" {cite:tarikh-ibn-khaldun-ibar p.1655}. Dan rakyat Ghana dan Takrur — menurutnya — memberontak melawan orang 'Lamlam' di selatan sungai dan mengutuk mereka {cite:tarikh-ibn-khaldun-ibar p.33}. Al-Omari menyebut makam Saad Al-Takrouri, pria miskin dan benar di sebuah desa di Levant, sebagai kesaksian kecil atas perjalanan ilmiah masyarakatnya {cite:umari-masalik-1924 p.254}.
 
-## For young visitors
-Takrur is an old name for a people and kingdom in West Africa on the Niger river; its people became Muslim early and Maghrebi merchants travelled to them.
+## Untuk pengunjung muda
+Takrour adalah nama kuno untuk sebuah bangsa dan kerajaan di Afrika Barat di Sungai Niger; penduduknya telah lama memeluk Islam, dan para pedagang Maroko pernah bepergian ke sana.
 
-## Research notes
-- Text from the harvest copies: Ibn Khaldun's Ibar (Heliopolis 1957) pp. 33, 46, 1655, and al-Umari's Masalik al-Absar (1924) pp. 89, 106-107, 254. In the old sources "Takrur" names a people/region, not necessarily a bounded state; the political detail (ruling dynasties, the shift to "Tanda", the link of the name "Takruri" to West African soldiers in the Maghreb) awaits a specialist West African history source.
+## Catatan untuk Peneliti
+- Teks ini berasal dari dua salinan Al-Hasad: Al-'Ibar oleh Ibn Khaldun (edisi Halyupolis 1957) hlm. 33, 46, dan 1655, serta Masalik al-Absar oleh Al-Umari (1924) hlm. 89, 106-107, dan 254. Istilah 'pengulangan' dalam sumber kuno adalah nama untuk sebuah bangsa/wilayah, bukan harus negara dengan batas yang jelas; detail politik lainnya (dinasti penguasa, transformasi menjadi 'Tanda', kaitan nama 'repetitif' dengan tentara Afrika di Maroko) memerlukan sumber khusus dalam sejarah Afrika Barat.

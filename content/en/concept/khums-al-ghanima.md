@@ -2,16 +2,20 @@
 id: concept/khums-al-ghanima
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/khums-al-ghanima.md}
 ---
-## Summary
-The fifth (khums) is the part set aside from the spoils before they are divided among the fighters. The verse of the fifth names its beneficiaries, and [[person/rashid-rida|Rida]] discusses it in his commentary on [[passage/quran-8-41|Al-Anfal 41]]. {cite:tafsir-manar-v10 p.4}
+## Ringkasan
+Khums adalah bagian yang dipisahkan dari rampasan sebelum dibagikan kepada para pemilik. Ayat tentang khums menjelaskan pengeluarannya, dan telah dibahas [[person/rashid-rida|Reza]] Dalam interpretasi [[passage/quran-8-41|Surah Al-Anfal 41]]. {cite:tafsir-manar-v10 p.4}
 
-## The disagreement over the first verse
-Rida relates from Mujahid, 'Ikrima and al-Suddi that the first verse of al-Anfal, [[passage/quran-8-1|Al-Anfal 1]], has its general terms abrogated by the detailed ruling in the verse of the fifth. Ibn Zayd said it is established (muhkam), and Rida prefers his view, because God explained the beneficiaries of the spoils in the verse of the fifth, so the detail is an explanation of the general rather than its abrogation. {cite:tafsir-manar-v09 p.491}
+## Perbedaan pendapat dalam bait pertama
+Ridha menceritakan dari Mujahid, Ikrimah, dan Al-Suddi bahwa bait pertama Al-Anfal, [[passage/quran-8-1|Al-Anfal 1]], di mana detail dalam ayat kelima membatalkan generalisasi tersebut. Ibn Zayd mengatakan bahwa itu jelas, dan pendapatnya lebih disukai, karena Allah berada di antara rampasan perang dalam ayat khum, jadi detailnya adalah klarifikasi dari generalitas, bukan pembatalan. {cite:tafsir-manar-v09 p.491}
 
-## The Imam's grant
-Rida holds that the leader may grant whatever he wishes to whichever soldiers he chooses before the fifth is taken out, and that this does not conflict with the detailed ruling in the verse of the fifth. {cite:tafsir-manar-v09 p.491}
+## Tanfil al-Imam
+Ridha percaya bahwa Imam boleh melakukan sebanyak mungkin prajurit yang diinginkannya sebelum shalat kelima, dan hal ini tidak bertentangan dengan rincian ayat khum. {cite:tafsir-manar-v09 p.491}
 
-## What is not covered here
-The academic view on abrogation and clarification in the verse of al-Anfal has not yet been added here, nor the view of non-Sunni scholars, where it exists. {cite:tafsir-manar-v09 p.491}
+## Apa yang tidak disebutkan di sini
+Belum ada pendapat akademis tentang pembatalan dan klarifikasi dalam ayat Al-Anfal yang ditambahkan di sini, maupun pendapat lain selain Ahl al-Sunnah, jika ada. {cite:tafsir-manar-v09 p.491}
+
+## Seperlima Hasil Rampasan menurut Penulis (halaman 326)
+Penulis menyebutkan bahwa seperlima rampasan perang dihabiskan di bank yang sama tempat bunga dibelanjakan, dan dikumpulkan di kas bunga {cite:usul-iqtisad-islami-0660 p. 326}. Ketika Umar mencuri sejumlah besar uang, itu adalah uang kelima, artinya dia memperlakukannya seperti rampasan perang {cite:usul-iqtisad-islami-0660 p. 347}.

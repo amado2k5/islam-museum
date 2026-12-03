@@ -2,15 +2,16 @@
 id: event/harith-ghassani-taghlib-war
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/harith-ghassani-taghlib-war.md}
 ---
 ## Overview
-The raid of [[person/al-harith-ibn-abi-shamir|al-Harith ibn Abi Shamir al-Ghassani]], called "the Lame", against the [[group/banu-taghlib|Taghlib]]. The king of [[group/ghassan|Ghassan]] in Syria passed by some Taghlibi groups who did not receive him. {cite:kamil-ibn-al-athir p.403}
+Serangan [[person/al-harith-ibn-abi-shamir|Al-Harith ibn Abi Shamir al-Ghassani]], disebut "Lemah," terhadap [[group/banu-taghlib|Dominasi]]. Raja [[group/ghassan|Ghassan]] Di Suriah, beberapa kelompok Taghlibi melewati dan tidak menerimanya. {cite:kamil-ibn-al-athir p.403}
 
-## The exchange
-Al-Harith threatened them with a raid that would leave them awake for his coming. [[person/amr-ibn-kulthum|Amr ibn Kulthum]] answered that the people had only woken to the sharpness of their judgement and the strength of their band. Al-Harith threatened to uproot their stock. {cite:kamil-ibn-al-athir p.403}
+## Pertukaran
+Al-Harith mengancam mereka dengan serangan yang akan membuat mereka tetap waspada terhadap serangannya. [[person/amr-ibn-kulthum|Amr ibn Kulthum]] Mereka menjawab bahwa rakyat baru saja terbangun dengan ketajaman pemerintahan mereka dan kekuatan geng mereka. Al-Harith mengancam akan menelan harta mereka. {cite:kamil-ibn-al-athir p.403}
 
-## The fighting
-They fought fiercely, and al-Harith and the Banu Ghassan were routed, and a brother of al-Harith was killed among a great number. Amr ibn Kulthum composed his famous ode about it, according to Ibn al-Athir. {cite:kamil-ibn-al-athir p.403}
+## Pertempuran
+Mereka bertarung dengan sengit, Al-Harith dan Banu Ghassan dikalahkan, dan salah satu saudara Al-Harith tewas di antara banyak orang. Amr ibn al-Kulthum menulis puisi terkenalnya tentang hal ini, menurut Ibn al-Athir. {cite:kamil-ibn-al-athir p.403}
 
-An additional source is needed: the date is approximate and derived from tradition.
+Sumber tambahan diperlukan: tanggalnya perkiraan dan berasal dari tradisi.

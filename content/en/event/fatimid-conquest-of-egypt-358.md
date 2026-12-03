@@ -2,18 +2,19 @@
 id: event/fatimid-conquest-of-egypt-358
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/fatimid-conquest-of-egypt-358.md}
 ---
 ## Overview
-The caliph [[person/al-muizz-li-din-allah|al-Mu'izz li-Din Allah]] sent his commander [[person/jawhar-al-siqilli|Jawhar]] to Egypt, who took it and laid out the city of Cairo, in Sha'ban 358 AH. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
+Khalifah [[person/al-muizz-li-din-allah|Al-Mu'izz li-Din Allah]] Kirim komandannya [[person/jawhar-al-siqilli|Esensi]] ke Mesir, yang kemudian direbut dan dicat ulang kota Kairo pada Sha'ban 358 H. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
 
-## The cause
-When [[person/kafur-al-ikhshidi|Kafur al-Ikhshidi]] died, order collapsed and money for the troops grew scarce. A group wrote to al-Mu'izz asking him to send an army to take over Egypt. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
+## Alasannya
+Ketika [[person/kafur-al-ikhshidi|Kafur al-Ikhshidi]] Mereka meninggal, rezim runtuh, dan dana yang tersedia bagi pasukan mulai menipis. Sekelompok orang menulis surat kepada al-Mu'izz memintanya mengirim tentara untuk menguasai Mesir. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
 
-## The conquest and the building
-Jawhar stopped at the site of Cairo and laid it out, and built the residence of the amir for al-Mu'izz, which is known as the Two Palaces. He cut off the Friday sermon for the Abbasids. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
+## Penaklukan dan Konstruksi
+Jawhar singgah di lokasi Kairo, menggambar tempat itu, dan membangun kediaman Pangeran Limizz, yang dikenal sebagai Kasserine. Ia menyampaikan khotbah Jumat kepada Abbasiyah. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
 
-Al-Mu'izz entered Egypt in Ramadan 362 AH with the coffins of his forefathers. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
+Al-Mu'izz memasuki Mesir pada Ramadan 362 H dengan peti mati leluhurnya. {cite:tarikh-khulafa-minhaj-1434 p.620-622}
 
-## Ibn al-Athir's account
-According to Ibn al-Athir, al-Mu'izz sent Jawhar with a dense army to the lands of Egypt, and he took them. {cite:kamil-ibn-al-athir p.444}
+## Narasi Ibn al-Athir
+Menurut Ibn al-Athir, Al-Mu'izz mengirim pasukan besar ke wilayah Mesir, dan ia menangkap mereka. {cite:kamil-ibn-al-athir p.444}

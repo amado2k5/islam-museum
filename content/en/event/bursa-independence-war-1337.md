@@ -2,7 +2,8 @@
 id: event/bursa-independence-war-1337
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/bursa-independence-war-1337.md}
 ---
-## Overview
-Bursa's silk industry was badly hit in the years of the Turkish war of independence (1337-1341/1919-1922), before a partial recovery under the Turkish Republic's protectionist policy. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1399}
+## Ringkasan
+Industri stok sutra mengalami kerusakan parah selama Perang Kemerdekaan Turki (1337-1341 AH / 1919-1922 M), kemudian sebagian dihidupkan kembali di bawah kebijakan proteksionis Republik Turki. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1399}

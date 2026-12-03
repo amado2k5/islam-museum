@@ -2,14 +2,15 @@
 id: event/tahlil-shield-from-shaytan
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/tahlil-shield-from-shaytan.md}
 ---
 
 ## The story
-Al-Muwatta relates from Abu Hurayra that the Prophet reported: whoever says a hundred times in a day "there is no god but God alone, without partner, His is the kingdom and His is the praise, and He is able over all things" — it becomes a fortress for him against the shaytan that day until evening; no one brought anything better except one who did more {cite:muwatta-maruf-1997} [[passage/muwatta-1-560|Muwatta 560]].
+Al-Muwatah menceritakan dari Abu Huraira bahwa Nabi berkata bahwa siapa pun yang berkata seratus kali sehari, "Tidak ada Tuhan selain Allah tanpa pasangan, karena kekuasaan-Nya miliknya, dan kemuliaan bagi-Nya yang mampu melakukan segala sesuatu"—dia akan memiliki benteng melawan Setan hari itu hingga malam; tidak ada yang lebih baik yang akan diberikan kepadanya kecuali dengan melakukan lebih banyak {cite:muwatta-maruf-1997} [[passage/muwatta-1-560|Moata 560]].
 
-## The meaning
-In this hadith remembrance fortifies its owner against the shaytan; the repeated tahlil is a daily fortress that blocks his whisperings {cite:muwatta-maruf-1997}.
+## Makna
+Dalam hadits ini, pengingat memperkuat temannya melawan Setan; adapun bacaan berulang, ia adalah benteng harian yang menyembunyikan bisikannya {cite:muwatta-maruf-1997}.
 
 ## Notes
-Among the texts of fortification against devils in the Sunna; this browser shows it in the devils section {cite:muwatta-maruf-1997}.
+Di antara teks tentang kekebalan terhadap iblis dalam setahun, browser ini menampilkannya di bagian iblis. {cite:muwatta-maruf-1997}.

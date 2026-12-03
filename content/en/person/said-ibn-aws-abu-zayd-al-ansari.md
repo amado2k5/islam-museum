@@ -2,15 +2,15 @@
 id: person/said-ibn-aws-abu-zayd-al-ansari
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/said-ibn-aws-abu-zayd-al-ansari.md}
 ---
-## Overview
-Abu Zayd Sa'id ibn Aws ibn Thabit al-Ansari al-Khazraji, a philologist, grammarian and transmitter. He took language, grammar, recitation and hadith from the scholars of his age, and he wrote works on language {cite:mawsuat-a3lam-ulama-adaba}.
+## Ringkasan
+Abu Zayd Saeed ibn Aws ibn Thabit al-Ansari al-Khazraji adalah seorang ahli bahasa, tata bahasa, dan narator. Ia mempelajari bahasa, tata bahasa, membaca, dan hadis dari para ulama pada zamannya, serta menulis karya-karya linguistik. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Dates
-He was born around 122 AH (740 CE) and died around 215 AH (830 CE). The encyclopedia notes that the sources differ on the year of his birth. Both dates need an additional source {cite:mawsuat-a3lam-ulama-adaba}.
+Ia lahir sekitar tahun 122 H (740 M) dan meninggal sekitar tahun 215 H (830 M). Ensiklopedia menyebutkan bahwa sumber berbeda dalam tahun kelahirannya. Kedua tanggal tersebut memerlukan sumber tambahan. {cite:mawsuat-a3lam-ulama-adaba}
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.) describes Abu Zayd al-Ansari, Said b. Aws, as an Arab grammarian and lexicographer of the Basran school. He belonged to the Medina tribe of the Khazraj, and was a pupil of Abu 'Amr b. al-'Ala'. He was one of the few Basrans who went to Kufa, where he collected from al-Mufaddal al-Dabbi most of the poetic material he used in his Kitab al-Nawadir. He was invited by al-Mahdi to Baghdad and died there in 214 or 215 (830-1). {cite:encyclopaedia-of-islam-2 vol. 1 p. 186}
+Ensiklopedia Islam (Edisi Kedua) menggambarkan Abu Zayd al-Ansari sebagai Saeed ibn Aws sebagai seorang ahli tata bahasa dan ahli bahasa dari aliran Basra. Ia berasal dari Khazraj di Madinah dan murid Abu Amr ibn al-Ala. Ia termasuk di antara sedikit orang Basrani yang pergi ke Kufa, di mana ia mengumpulkan sebagian besar puisi yang digunakan dalam bukunya Al-Nawadir dari al-Mufaddal al-Dhabi. Al-Mahdi mengundangnya ke Baghdad, dan ia meninggal di sana pada tahun 214 atau 215 H (830–831 M). {cite:encyclopaedia-of-islam-2 vol. 1 p. 186}
 
-He was a contemporary of Abu 'Ubayda and al-Asma'i, and was considered superior to them in grammar, but only two of his many treatises survive: the Kitab al-Matar, a collection of Arabic expressions about rain, and al-Nawadir fi 'l-lugha, a collection of rare poems and phrases. The latter was transmitted by his pupils Abu Hatim al-Sijistani and Abu 'l-Hasan al-Akhfash, and was published by S. Sharturi in Beirut in 1894. 'Ali b. Hamza al-Basri wrote al-Tanbih 'ala aghlat Abi Zayd fi nawadirih, a commentary on its errors. {cite:encyclopaedia-of-islam-2 vol. 1 p. 186}
+Ia sezaman dengan Abu Ubaidah dan Al-Asma'i, dan beberapa menganggap mereka lebih baik dalam tata bahasa, tetapi hanya dua dari banyak karyanya yang tersisa: Kitab al-Matr, kumpulan kata Arab tentang hujan, dan Al-Nawadir fi al-Lugha, kumpulan puisi dan frasa langka. Al-Nawadir disampaikan oleh murid-muridnya Abu Hatim al-Sijistani dan Abu al-Hasan al-Akhfash, dan diterbitkan oleh S. Shartouni di Beirut pada tahun 1894. Ali ibn Hamza al-Basri menulis 'Al-Tanbih 'ala Aghlat Abu Zayd fi Nawadirh.' {cite:encyclopaedia-of-islam-2 vol. 1 p. 186}

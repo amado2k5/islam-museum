@@ -1,12 +1,13 @@
 ---
-id: "event/famine-in-yemen-a-measure-of-grain-reaches-one-hundred-dirhams-in-292-ah"
+id: event/famine-in-yemen-a-measure-of-grain-reaches-one-hundred-dirhams-in-292-ah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/famine-in-yemen-a-measure-of-grain-reaches-one-hundred-dirhams-in-292-ah.md}
 ---
 
 ## Overview
-A severe famine struck Yemen. A mukuk rose to one hundred and forty-eight dirhams, villages were ruined, and people ate one another.
+Yaman dilanda kelaparan parah. Harga pesawat ulang-alik naik menjadi seratus empat puluh delapan dirham, desa-desa hancur, dan orang-orang saling makan.
 
 ## Detail
-A severe famine struck the people of Yemen. The price of a mukuk reached one hundred and forty-eight dirhams, the last word being a fraction that the scan leaves unclear, and the exchange that day was one hundred and twenty dirhams to a struck dinar. Barley and sorghum were priced at less than a mukuk. The villages were ruined, and people ate one another, and the author says no greater famine is recorded. The date is derived from the sequence of the entries: it follows the events of Safar 292 AH on this page.
+Rakyat Yaman dilanda kelaparan parah. Harga shuttle mencapai seratus empat puluh delapan dirham, dan kata terakhir hanya sebagian kecil yang tidak jelas oleh survei, dan pertukaran hari itu adalah seratus dua puluh dirham untuk dinar tertulis. Harga jelai dan jagung lebih murah daripada shuttle. Desa-desa hancur dan orang-orang saling makan, dan penulis mengatakan ia tidak mencatat kelaparan yang lebih besar. Sejarah berasal dari urutan entri: mengikuti peristiwa perjalanan 292 AH di halaman ini.

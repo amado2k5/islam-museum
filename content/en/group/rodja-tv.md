@@ -2,18 +2,19 @@
 id: group/rodja-tv
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/rodja-tv.md}
 ---
-## Summary
-Rodja TV is an Indonesian dawah television channel launched in 2009, the television arm of the Radio Rodja network of Cileungsi, Bogor, run by the Cahaya Sunnah foundation (Yayasan Cahaya Sunnah). The network began as a community radio station in 2005 and broadcasts Qur'an recitation, hadith study and lectures in the Ahlus Sunnah wal Jama'ah frame — RODJA abbreviates Radio Dakwah Ahlussunnah wal Jamaah, and its slogan is "Menebar Cahaya Sunnah", spreading the light of the Sunna. Its YouTube channel counted about 578 thousand subscribers by vidIQ's count read on 3 November 2026, a dated platform figure. {cite:appkk-radio-rodja-overview} {cite:youtube-rodjatv}
+## Ringkasan
+Rodga TV adalah saluran televisi Da'wah Indonesia yang diluncurkan pada tahun 2009. Ini adalah cabang televisi dari Jaringan Radio Rodga di Chilongsi, Bogor, dan dikelola oleh Yayasan Jahaya (Yayasan Jahaya Sana). Jaringan ini memulai radio komunitas pada tahun 2005, menyiarkan pembacaan Al-Qur'an, studi hadis, dan kuliah dalam kerangka Ahl al-Sunnah wal-Jama'ah; nama 'Rodja' adalah singkatan dari 'Ahl al-Sunnah wal-Jama'ah Da'wah Radio,' dan slogannya adalah 'Menyebarkan Cahaya Sunnah.' Jumlah pelanggan saluran YouTube-nya mencapai sekitar 578.000 menurut pengukuran vidIQ yang dibaca pada 3 November 2026, yang merupakan nomor platform Ma'arak. {cite:appkk-radio-rodja-overview} {cite:youtube-rodjatv}
 
-## From radio to television
-Radio Rodja began with experimental community FM broadcasts in Cileungsi in early 2005 and was officially launched in 2007 on 756 AM. {cite:appkk-radio-rodja-overview} Rodja TV followed in 2009 as an internet-streaming channel, and from 2011 the network's television output also went out by satellite; the radio and television studios share a complex on Jalan Pahlawan, Kampung Tengah, Cileungsi, beside Masjid Al-Barkah, and the radio signal is relayed by partner stations across Indonesia. {cite:appkk-radio-rodja-overview} A 2016 academic study of Salafi media counts Radio Rodja among the most important Salafi stations in Indonesia and records that Rodja Radio and Rodja TV operated under the management of KPMI, the Indonesian Muslim Entrepreneurs Community. {cite:archipel-salafi-dakwah-radio}
+## Dari radio ke televisi
+Radio Rodga memulai siaran pilot di FM sebagai stasiun radio komunitas di Chilongsi pada awal 2005, dan secara resmi diluncurkan pada 2007 pada frekuensi 756 AM. {cite:appkk-radio-rodja-overview} Kemudian pada tahun 2009, Rodga TV diluncurkan sebagai saluran daring, dan sejak 2011, produksi televisi jaringan ini juga disiarkan melalui satelit; studio radio dan televisi berbagi kompleks di Jalan Bahlawan, Kampong Tengah, Chilongsi, di sebelah Masjid Al-Baraka, dan sinyal radio disiarkan melalui stasiun mitra di seluruh Indonesia. {cite:appkk-radio-rodja-overview} Sebuah studi akademis yang diterbitkan pada tahun 2016 oleh media Salafi menganggap Radio Rodga sebagai salah satu stasiun Salafi terpenting di Indonesia, mencatat bahwa Rodga Radio dan Rodga TV beroperasi di bawah manajemen KPMI, komunitas bisnis Muslim di Indonesia. {cite:archipel-salafi-dakwah-radio}
 
-## Content and orientation
-The channel's schedule is built around Qur'an recitation, hadith lessons and recorded lectures by its regular teachers, among them Abu Yahya Badrusalam, whose lessons are recorded at Masjid Al-Barkah in the Rodja complex. Academic studies of Indonesian dawah media treat Rodja as a Salafi broadcaster; the museum records this as the network's documented orientation, stated factually, and not as a ruling on any individual associated with it. {cite:archipel-salafi-dakwah-radio} {cite:appkk-radio-rodja-overview}
+## Konten dan Arahan
+Jadwal saluran ini didasarkan pada pembacaan Al-Qur'an, pelajaran hadis, dan kuliah yang direkam oleh guru tetapnya, termasuk Abu Yahya Badr Al-Salam, yang pelajarannya direkam di Masjid Al-Baraka di dalam kompleks Rudja. Studi akademik tentang media Wasyah Indonesia di Rudja diperlakukan sebagai media penyiaran Salafi; museum mencatat ini sebagai orientasi jaringan yang terdokumentasi, dikutip secara objektif, bukan sebagai penilaian terhadap individu yang terkait dengannya. {cite:archipel-salafi-dakwah-radio} {cite:appkk-radio-rodja-overview}
 
-## References
-- Radio Rodja 2017 app listing, station overview, as read on 4 November 2026. {cite:appkk-radio-rodja-overview}
-- Sunny Lie, "Salafi Dakwah Radio: A Contest for Religious Authority", Archipel 91 (2016), as read on 4 November 2026. {cite:archipel-salafi-dakwah-radio}
-- Rodja TV, YouTube channel (@rodjatv), checked 4 November 2026. {cite:youtube-rodjatv}
+## Referensi
+- Daftar aplikasi 'Radio Rodga 2017', gambaran stasiun, seperti yang dibaca pada 4 November 2026. {cite:appkk-radio-rodja-overview}
+- Sani Lee, "Radio Da'wah Salafi: Perjuangan untuk Otoritas Agama," Archipelago 91 (2016), sebagaimana dibacakan pada 4 November 2026. {cite:archipel-salafi-dakwah-radio}
+- Rodja TV, saluran YouTube (@rodjatv), dicek pada 4 November 2026. {cite:youtube-rodjatv}

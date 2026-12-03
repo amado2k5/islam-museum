@@ -2,10 +2,12 @@
 id: source/ibn-hajar-isaba
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/ibn-hajar-isaba.md}
 ---
-## Overview
-Al-Isaba fi Tamyiz al-Sahaba by al-Asqalani, al-Maktaba al-Asriyya, Sidon–Beirut, 1st edition 1433 AH / 2012 CE. A biographical dictionary of the Companions, men and women, by Ibn Hajar (d. 852 AH), arranged alphabetically in sections for men, women and kunyas. It gathers what is in al-Isti'ab and Usd al-Ghaba and others, with the chains of the reports and a critique of the companionship of those who are disputed. Primary source, book, in Arabic.
+
+## Ikhtisar
+"Al-Isabah fi Tamyiz al-Sahabah" — Al-Asqalani, Al-Maktaba Al-Asriya, Sidon–Beirut (Edisi Pertama 1433 H / 2012 M). Sumber utama — Buku — dalam bahasa Arab. Kamus Biografi Para Sahabat dan Sahabat Wanita oleh Ibn Hajar Al-Asqalani (wafat 852 H), disusun secara alfabetis dalam bagian pria, wanita, dan kunya; mengumpulkan apa yang ditemukan dalam Al-Isti'ab, Asad Al-Ghabah, dan lainnya, beserta rangkaian narasi dan kritik terhadap kebersamaan mereka yang berbeda pendapat di dalamnya.
 
 ## Reliance on it
-This source is cited in 672 museum records.
+Sumber ini dikutip dalam 672 catatan museum.

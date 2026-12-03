@@ -2,22 +2,23 @@
 id: question/who-seals-the-hearts-in-al-baqara-7
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker B), claude-opus-5-5"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/who-seals-the-hearts-in-al-baqara-7.md}
 ---
 
-## Summary
+## Ringkasan
 
-On [[passage/quran-2-7|al-Baqara 7]] [[work/al-kashshaf|al-Kashshaf]] stops at the meaning of the seal on hearts and hearing and the covering on sight; al-Zamakhshari says sealing and concealing are twins, since securing a thing by stamping a seal on it conceals and covers it. {cite:kashshaf-dar-al-marifa-shiha-2009 p.41} In the edition's notes Ibn al-Munayyir remarks that this is the 'first' place in the book where al-Zamakhshari departs from the plain sense of the text. {cite:kashshaf-dar-al-marifa-shiha-2009 p.42} The question is a branch of the question of the creation of human acts; see [[question/what-is-qadar|What is qadar?]].
+Saat menafsirkan [[passage/quran-2-7|Al-Baqarah: 7]] dia berdiri [[work/al-kashshaf|Senter]] Mengenai makna menyegel hati dan telinga serta menutupi mata, Al-Zamakhshari percaya bahwa segel dan penyembunyian adalah saudara, karena dengan menegaskan sesuatu dengan memukul cincin, itu adalah penyembunyian dan penutup. {cite:kashshaf-dar-al-marifa-shiha-2009 p.41} Di pinggir edisi, Ibn al-Munir berkomentar bahwa ini adalah "yang pertama" dari apa yang dibantah Al-Zamakhshari sesuai dengan teks yang tampak dalam buku tersebut. {cite:kashshaf-dar-al-marifa-shiha-2009 p.42} Masalah ini adalah cabang dari masalah pembuatan tindakan pelayan, lihat [[question/what-is-qadar|Berapa jumlahnya?]].
 
-## Disagreement and views
+## Perbedaan pendapat dan pendapat
 
 :::perspectives
-- **Sunni (Maliki): Ibn al-Munayyir in al-Intisaf**: the seal is truly God's act; nothing happens but by His power, and the verse ascribes it to Him explicitly {cite:kashshaf-dar-al-marifa-shiha-2009 p.42}.
-- **Other view (Mu'tazili): al-Zamakhshari in al-Kashshaf**: the seal is figurative; it is ascribed to God to show entrenchment or because He gave the power, the real sealer being Satan or the disbeliever {cite:kashshaf-dar-al-marifa-shiha-2009 p.41} {cite:kashshaf-dar-al-marifa-shiha-2009 p.42} {cite:kashshaf-dar-al-marifa-shiha-2009 p.43}.
+- **Ahl al-Sunnah (Maliki): Ibn al-Munir dalam 'Al-Intisaf'**: Segel adalah tindakan Tuhan dalam kenyataan, dan tidak ada yang terjadi kecuali oleh kuasa-Nya, dan ayat secara eksplisit mengaitkannya kepada-Nya {cite:kashshaf-dar-al-marifa-shiha-2009 p.42}.
+- **Pendapat lain (Mu'tazila): Al-Zamakhshari dalam 'Al-Kashshaf'**: Segel itu bersifat metaforis, dan atribusinya kepada Tuhan adalah untuk memperhatikan ketegasan atau karena itu adalah yang ditakdirkan, dan segel itu adalah realitas Setan atau orang kafir. {cite:kashshaf-dar-al-marifa-shiha-2009 p.41} {cite:kashshaf-dar-al-marifa-shiha-2009 p.42} {cite:kashshaf-dar-al-marifa-shiha-2009 p.43}.
 :::
 
-## Notes for researchers
+## Catatan untuk Peneliti
 
-- Pages are PDF pages of the Dar al-Ma'rifa edition (3rd ed., 1430 AH).
-- Ibn al-Munayyir quotes his grandfather on figurative attribution (p. 43); this is not used here.
-- Each side's hostile terms for the other belong to them and are not used in the museum's voice.
+- Halaman PDF Edisi Dar Al-Ma'rifa (edisi ke-3, 1430H).
+- Ibn al-Munir mengutip dalam catatan pinggir dari kakeknya sebuah pernyataan tentang metafora rasional (hal. 43) yang tidak diadopsi di sini.
+- Pernyataan kedua pihak yang saling mengutuk dikaitkan dengan mereka dan tidak digunakan dalam suara museum.

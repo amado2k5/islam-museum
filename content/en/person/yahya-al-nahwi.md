@@ -2,12 +2,13 @@
 id: person/yahya-al-nahwi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yahya-al-nahwi.md}
 ---
 ## Overview
-Yahya al-Nahwi, a pupil of Sawari, and a bishop in some churches of Egypt of the Jacobite Christians. Ibn al-Nadim reports that he turned back from the doctrine of the Trinity. The bishops debated with him and prevailed over him, and asked him to return; he refused, so they removed him from his office.
+Yahya al-Nahwi, murid al-Sawari dan uskup di beberapa gereja Mesir Kristen Yakobit. Ibn al-Nadim menyebutkan bahwa ia meninggalkan doktrin Tritunggal. Para uskup berdebat dengannya, berhasil berhasil, dan memintanya kembali; ia menolak, sehingga mereka mencopotnya dari jabatannya.
 
-He lived until the conquest of Egypt by Amr ibn al-As, went in to him, and he honoured him.
+Ia hidup hingga menaklukkan Mesir di tangan Amr ibn al-As, masuk ke sana, dan menghormatinya.
 
-## His works
-He wrote the book "Refutation of Proclus" in eighteen treatises, a book "Refutation of Aristotle" in six treatises, and a book on the principle that every finite body has finite power {cite:fihrist-ibn-al-nadim p.356-357}.
+## Karya-karyanya
+Ia menulis buku "Refutasi Proclus" dalam delapan belas risalah, dua "Penolakan Aristoteles" dalam enam risalah, dan sebuah buku tentang prinsip bahwa setiap tubuh terbatas memiliki kekuatan terbatas {cite:fihrist-ibn-al-nadim p.356-357}.

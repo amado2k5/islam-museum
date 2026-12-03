@@ -2,23 +2,23 @@
 id: person/yazid-ibn-al-harith
 lang: en
 source_lang: ar
-translators:
-- "Devin (SWE-2 Medium)"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yazid-ibn-al-harith.md}
 ---
 
-## Summary
-Yazid ibn al-Harith ibn Qays ibn Malik ibn Ahmar ibn Haritha ibn Tha'laba ibn Ka'b ibn al-Harith ibn al-Khazraj, known as Ibn Fashm, al-Ansari al-Khazraji, counted by the sira authorities among those who witnessed Badr {cite:ibn-hajar-isaba p.1586}.
+## Ringkasan
+Yazid ibn al-Harith ibn Qays ibn Malik ibn Ahmar ibn Haritha ibn Tha'labah ibn Ka'b ibn al-Harith ibn al-Khazraj, dikenal sebagai Ibn Fashum, al-Ansari al-Khazraji, yang dianggap oleh orang-orang biografi sebagai salah satu yang menyaksikan Badr {cite:ibn-hajar-isaba p.1586}.
 
-## His entry in al-Isaba
-Ibn Hajar writes in al-Isaba: Yazid ibn al-Harith ibn Qays ibn Malik ibn Ahmar ibn Haritha ibn Tha'laba ibn Ka'b ibn al-Harith ibn al-Khazraj — known as Ibn Fashm — al-Ansari al-Khazraji: Musa ibn Uqba, citing Ibn Shihab, counted him among those who witnessed Badr, and so did Ibn Ishaq {cite:ibn-hajar-isaba p.1586}.
+## Terjemahannya dalam Al-Isabah
+Ibn Hajar berkata dalam Al-Isabah: Yazid ibn al-Harith ibn Qays ibn Malik ibn Ahmar ibn Haritha ibn Tha'labah ibn Ka'b ibn al-Harith ibn al-Khazraj, yang dikenal sebagai Ibn Fashum, al-Ansari al-Khazraji: Musa ibn Uqbah menyebutnya dari Ibn Shihab di antara mereka yang menyaksikan Badr, begitu juga Ibn Ishaq {cite:ibn-hajar-isaba p.1586}.
 
-## His mother Fashm and his pairing
-Ibn Hisham and Ibn al-Kalbi said that Fashm was the name of his mother, a woman of Banu Qayn; Ibn Abd al-Barr related that it was his own nickname, and it is said that the Prophet paired him in brotherhood with Dhu'l-Shimalayn {cite:ibn-hajar-isaba p.1586}.
+## Ibunya Fasham dan saudara-saudaranya
+Ibn Hisham dan Ibn al-Kalbi menyebutkan bahwa Fasham adalah nama ibunya, dan dia berasal dari Banu al-Qayn; Ibn Abd al-Barr menceritakan bahwa itu adalah gelarnya, dan dikatakan bahwa Nabi adalah saudara di antara dia dan Dhu al-Shamalayn {cite:ibn-hajar-isaba p.1586}.
 
-## For younger visitors
-Yazid ibn al-Harith, known as Ibn Fashm, was a Khazraji Companion of Badr; he was known by his mother's name, and the books say the Prophet paired him in brotherhood with a man called Dhu'l-Shimalayn.
+## Untuk pengunjung muda
+Yazid ibn al-Harith, yang dikenal sebagai Ibn Fasham, adalah seorang sahabat Khazrajite dari masyarakat Badr, dikenal dengan nama keluarga ibunya. Buku-buku menceritakan bahwa Nabi adalah saudara di antara dirinya dan seorang pria yang dikenal sebagai Dhu al-Shamalayn.
 
-## Notes for researchers
-- Al-Isaba fi tamyiz al-sahaba, entry 9323 (scan 20200217, p. 1586).
-- Al-Isaba distinguishes him from Yazid ibn al-Harith al-Shaybani, who follows him in the ordering.
-- The draft card's claim that he was killed at Badr needs an independent source; the Isaba text here does not state his death.
+## Catatan untuk Peneliti
+- Al-Isabah fi Tamyiz al-Sahabah, biografi 9323 (Survei 20200217, hlm. 1586).
+- Lukanya berbeda antara dia dan Yazid ibn al-Harith al-Shaybani, yang mengikuti urutannya.
+- Deskripsinya pada kartu sebagai tewas pada Hari Badr memerlukan sumber independen; teks luka di sini tidak menyatakan kematiannya.

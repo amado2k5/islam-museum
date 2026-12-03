@@ -2,38 +2,39 @@
 id: place/tabuk
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/tabuk.md}
 ---
 
-## Summary
-A town in the north-west of the Arabian Peninsula. It was the furthest point reached by the Prophet's expedition in 630 CE, near the Byzantine frontier.
+## Ikhtisar
+Sebuah kota di barat laut Semenanjung Arab, titik terjauh yang dicapai oleh kampanye Nabi pada tahun 630 M menuju perbatasan Bizantium.
 
-## Location
-Its approximate coordinates are 28.38 N and 36.57 E {cite:geonames-gazetteer}.
+## Lokasi
+Koordinatnya kira-kira adalah 28,38 Utara dan 36,57 Timur {cite:geonames-gazetteer}.
 
 ## In the museum
-The museum's material on this place includes events that took place here: 10.
+Materi museum tentang tempat ini meliputi: Peristiwa yang berlangsung di sana: 10.
 
-### Events that took place here
-- [[event/expedition-to-tabuk|The expedition to Tabuk]] (630 CE)
-- [[event/abu-khaythama-joins-the-army|Abu Khaythama joins the Prophet]] (630 CE)
-- [[event/hypocrites-mock-the-army-and-excuse|The mockery of a group of hypocrites, and their excuses]] (630 CE)
-- [[event/treaty-of-ukaydir|The Prophet's treaty with Ukaydir]] (630 CE)
-- [[event/the-prophets-she-camel-strays|The straying of the Prophet's she-camel, and the words of Zayd ibn al-Lusayt]] (630 CE)
-- [[event/treaty-of-ayla|The Prophet's treaty with Yuhanna ibn Ru'ba, lord of Ayla]] (630 CE)
-- [[event/burial-of-dhu-al-bijadayn|The burial of Abd Allah Dhu al-Bijadayn at Tabuk]] (630 CE)
-- [[event/abu-dharr-lags-behind-on-the-march|Abu Dharr lags behind and catches up on foot]] (630 CE)
-- [[event/prophets-mosques-between-medina-and-tabuk|The Prophet's mosques between Medina and Tabuk]] (630 CE)
-- [[event/tabuk-stay-and-return|The stay at Tabuk and the return to Medina]] (630 CE)
+### Peristiwa yang terjadi di sana
+- [[event/expedition-to-tabuk|Pertempuran Tabuk]] ⁦(630م)⁩
+- [[event/abu-khaythama-joins-the-army|Kelanjutan Abu Khaythama terhadap Nabi]] ⁦(630م)⁩
+- [[event/hypocrites-mock-the-army-and-excuse|Ejekan Rahat terhadap para munafik dan permintaan maaf mereka]] ⁦(630م)⁩
+- [[event/treaty-of-ukaydir|Nabi itu berdamai dengan Akedar]] ⁦(630م)⁩
+- [[event/the-prophets-she-camel-strays|Kekeliruan unta betina Nabi dan kata-kata Zaid bin si pembohong]] ⁦(630م)⁩
+- [[event/treaty-of-ayla|Nabi berdamai dengan Yahna ibn Ru'bah, pemilik Ayla]] ⁦(630م)⁩
+- [[event/burial-of-dhu-al-bijadayn|Abdullah Dhi Al-Bajadeen dimakamkan di Tabuk]] ⁦(630م)⁩
+- [[event/abu-dharr-lags-behind-on-the-march|Kemunduran Abu Dharr dan para pengikutnya berjalan]] ⁦(630م)⁩
+- [[event/prophets-mosques-between-medina-and-tabuk|Masjid Nabi antara Madinah dan Tabuk]] ⁦(630م)⁩
+- [[event/tabuk-stay-and-return|Tinggal di Tabuk dan kembali ke kota]] ⁦(630م)⁩
 
 ## What this page covers
-This page gathers what the museum links to the place: events, people and buildings. It is not a full historical description of the place. A description of the place and its history will be added from primary sources in the coming batches.
+Halaman ini lengkap untuk peristiwa, orang, dan bangunan yang terhubung museum dengan tempat tersebut; ini bukan deskripsi sejarah lengkap; deskripsi tentang tempat dan sejarahnya dari sumber asli akan ditambahkan pada bagian mendatang.
 
 ## For Sprouts
-Tabuk, a town in the northwest of the Arabian Peninsula, the farthest point the Prophet's campaign reached toward the Byzantine border in 630 CE.
+Tabuk adalah sebuah kota di barat laut Semenanjung Arab, titik terjauh yang dicapai oleh kampanye Nabi pada tahun 630 M menuju perbatasan Bizantium.
 
 ## For Explorers
-Tabuk, a town in the northwest of the Arabian Peninsula, the farthest point the Prophet's campaign reached toward the Byzantine border in 630 CE. Its rough coordinates are 28.38 north, 36.57 east.
+Tabuk adalah sebuah kota di barat laut Semenanjung Arab, titik terjauh yang dicapai oleh kampanye Nabi pada tahun 630 M menuju perbatasan Bizantium. Koordinatnya kira-kira adalah 28,38° Utara dan 36,57 T.
 
 ## For Scholars
-Tabuk, a town in the northwest of the Arabian Peninsula, the farthest point the Prophet's campaign reached toward the Byzantine border in 630 CE. Its rough coordinates are 28.38 north, 36.57 east.
+Tabuk adalah sebuah kota di barat laut Semenanjung Arab, titik terjauh yang dicapai oleh kampanye Nabi pada tahun 630 M menuju perbatasan Bizantium. Koordinatnya kira-kira adalah 28,38° Utara dan 36,57 T.

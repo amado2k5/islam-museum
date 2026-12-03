@@ -2,10 +2,11 @@
 id: event/yesil-cami-bursa-1412
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/yesil-cami-bursa-1412.md}
 ---
-## Overview
-Çelebi Mehmet commissioned the Green Mosque (Yeşil Cami) in 1412 CE, the year before he became sole ruler as Mehmed I; the architect was Hacı Ivaz Pasha. {cite:freely-ottoman-architecture-2011 p. 45}
+## Ringkasan
+Muhammad Çelebi memerintahkan pembangunan Masjid Hijau (Masjid Yashil) pada tahun 1412 M, sebelum ia menjadi penguasa tunggal tahun berikutnya sebagai Sultan Muhammad I, dan arsiteknya adalah Haji Awad Pasha. {cite:freely-ottoman-architecture-2011 p. 45}
 
-## Finished after his death
-The mosque was unfinished when Mehmed I died in 1421, and decorative work continued for four more years; his mausoleum — the Yeşil Türbe — stands atop the hill across from the mosque, a tall octagonal structure. {cite:freely-ottoman-architecture-2011 p. 45-47}
+## Penyelesaian setelah kematian
+Masjid ini belum selesai dibangun saat Muhammad I wafat pada tahun 1421 M, sehingga pekerjaan dekorasi berlanjut selama empat tahun lagi; mausoleumnya — Mausoleum Hijau (Yashil Turbeh) — berdiri di puncak bukit yang menghadap masjid, sebuah struktur tinggi berbentuk segi delapan. {cite:freely-ottoman-architecture-2011 p. 45-47}

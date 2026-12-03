@@ -2,13 +2,14 @@
 id: event/isfahan-caliphal-591
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/isfahan-caliphal-591.md}
 ---
 ## Overview
-In 591 AH the army of the caliph al-Nasir li-Din Allah entered Isfahan, after the head of the Shafi'is there offered to surrender the city. {cite:kamil-ibn-al-athir p.238}
+Pada tahun 591 H, pasukan Khalifah al-Nasir Li al-Din memasuki Isfahan setelah kepala Shafi'i di sana menawarkan untuk menyerahkan kota tersebut. {cite:kamil-ibn-al-athir p.238}
 
 ## The account
-The caliph equipped an army under Sayf al-Din Toghril for Isfahan. There were troops of the Khwarazm-shah in it with his son, and the people disliked them. [[person/sadr-al-din-al-khujandi|Sadr al-Din al-Khujandi]], head of the Shafi'is, wrote to the court in Baghdad offering the surrender of the city. {cite:kamil-ibn-al-athir p.238}
+Khalifah menyiapkan pasukan yang dipimpin oleh Sayf al-Din Tughril ke Isfahan. Ada pasukan dari Khwarezm Shah bersama putranya, dan rakyat tidak senang. [[person/sadr-al-din-al-khujandi|Sadr al-Din al-Khujandi]], kepala Syafi'i menulis surat kepada pengadilan di Baghdad menyampaikan penyerahan Madinah. {cite:kamil-ibn-al-athir p.238}
 
-## Entry
-The court's army came to the outskirts of the city, and the Khwarazmians left for Khurasan; some of their rearguard were caught and taken. The caliph's army entered Isfahan and took it. {cite:kamil-ibn-al-athir p.239}
+## Entri
+Pasukan istana mencapai pinggiran kota, dan Khwarazmian berangkat ke Khorasan; beberapa pengikut dan tawanan mereka ditangkap. Pasukan khalifah memasuki Isfahan dan merebutnya. {cite:kamil-ibn-al-athir p.239}

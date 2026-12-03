@@ -2,10 +2,11 @@
 id: event/battle-of-dayr-al-jamajim
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/battle-of-dayr-al-jamajim.md}
 ---
 ## Overview
-The battle of Dayr al-Jamajim was fought between al-Hajjaj and Abd al-Rahman ibn Muhammad ibn al-Ash'ath. al-Tabari places it in 82 AH, and says that some put it in 83 AH. {cite:tabari-tarikh-abu-al-fadl j.6 p.346} He describes the order of the battle lines that day. {cite:tabari-tarikh-abu-al-fadl j.6 p.349}
+Pertempuran Deir al-Jama'ah terjadi antara al-Hajjaj dan Abd al-Rahman ibn Muhammad ibn al-Ash'ath. Al-Tabari menempatkannya pada tahun 82 H, sementara beberapa orang mengatakan tahun 83 H. {cite:tabari-tarikh-abu-al-fadl j.6 p.346} Buku ini menggambarkan urutan garis pertempuran pada hari itu. {cite:tabari-tarikh-abu-al-fadl j.6 p.349}
 
-## al-Mas'udi's account
-al-Mas'udi says that al-Hajjaj and Ibn al-Ash'ath met at Dayr al-Jamajim. There were between them some eighty battles in which a great number perished, in the year 82 AH. The advantage went to Ibn al-Ash'ath, and he went on until he reached the kings of India. al-Hajjaj kept scheming to kill him until he was killed, and his head was brought to al-Hajjaj. {cite:muruj-al-dhahab p.123}
+## Al-Mas'udi Novel
+Al-Mas'udi mengatakan bahwa Al-Hajjaj dan Ibn Al-Ashath bertemu di Deir al-Jama'ah. Sekitar delapan puluh pertempuran terjadi di antara mereka, di mana banyak yang tewas, pada tahun 82 H. Keuntungan diberikan kepada Ibn Al-Ashath, dan ia terus bertahan hingga mencapai raja-raja India. Al-Hajjaj terus merencanakan untuk membunuhnya hingga ia tewas, dan ia membawa kepalanya kepada Al-Hajjaj. {cite:muruj-al-dhahab p.123}

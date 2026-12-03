@@ -2,22 +2,23 @@
 id: event/first-jumma
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/first-jumma.md}
 ---
 
-## Summary
-The first Friday prayer the Prophet prayed with the Muslims, on the well-known account: among Banu Salim ibn Awf, in the mosque in the belly of the valley — a hundred men {cite:mubarakpuri-raheeq p. 172}.
+## Ringkasan
+Pada shalat Jumat pertama, Nabi membawa umat Muslim ke tempat terkenal: di Banu Salim ibn Awf, di masjid yang terletak di lembah lembah, dan terdapat seratus pria. {cite:mubarakpuri-raheeq p.172}.
 
 ## What happened
-On the fifth day after his halting at [[place/quba|Quba]] — a Friday — the Prophet mounted with [[person/abu-bakr|Abu Bakr]] riding behind him and sent word to Banu al-Najjar, his maternal kin, who came wearing their swords; he set out toward the city {cite:mubarakpuri-raheeq p. 172}.
+Saat itu adalah hari kelima penurunannya [[place/quba|Kubah]] — Jumat — Nabi menunggang kuda dan [[person/abu-bakr|Abu Bakr]] Ia mengejarnya dan mengirim paman-pamannya dari pihak ibu ke Banu al-Najjar, yang datang membawa pedang mereka, dan berangkat menuju Madinah {cite:mubarakpuri-raheeq p.172}.
 
-Friday prayer-time caught up with him among Banu Salim ibn Awf, so he held the congregational prayer with them in the mosque in the belly of the valley — a hundred men {cite:mubarakpuri-raheeq p. 172} {cite:sahih-al-bukhari}. After the Friday prayer he entered the city, and from that day Yathrib was called the City of the Messenger {cite:mubarakpuri-raheeq p. 172}.
+Pada hari Jumat, bertemu dengannya di Banu Salim ibn Awf, dan ia mengumpulkan mereka di masjid di dasar lembah, dan jumlahnya seratus orang. {cite:mubarakpuri-raheeq p.172} {cite:sahih-al-bukhari}. Setelah Jumat, ia memasuki kota, dan sejak hari itu Yathrib dinamai Kota Nabi {cite:mubarakpuri-raheeq p.172}.
 
 ## For Sprouts
-The Prophet led the first Friday prayer with Muslims in the Ranuna valley, gathering people in love, remembrance, and unity.
+Nabi memimpin shalat Jumat pertama bersama umat Muslim di Wadi Ranuna, dan umat berkumpul dalam cinta, kenangan, dan kebaikan.
 
 ## For Explorers
-On his journey from Quba toward central Medina, Friday prayer arrived while the Prophet was among the Banu Salim ibn Awf in the Ranuna valley. There he led the first Friday congregational prayer, delivering a moving sermon that encouraged God-consciousness, cooperation, compassion, and sharing food, where the historic Friday Mosque was later built.
+Dalam perjalanan dari Quba ke jantung Madinah, Nabi bertemu dengan shalat Jumat di tanah Banu Salim ibn Awf di Lembah Ra'nona. Ia memimpin mereka dalam shalat Jumat pertama yang menyatukan umat Muslim dalam khotbah yang lembut dan mengharukan, mengajak takut akan Tuhan, kerja sama, belas kasih, dan memberi makan sesama. Masjid Jumat yang terkenal didirikan di lokasi itu.
 
 ## For Scholars
-The inaugural Friday congregational prayer (Juma) established by the Prophet following his migration to Medina, taking place in the Ranuna valley within the territory of Banu Salim ibn Awf as he traveled from Quba into the city proper. The Prophet delivered the first formal Friday sermon (khutba), emphasizing ethical righteousness, brotherly affection, mutual charity, and wholesome speech. At this sacred location, the historic Friday Mosque (Masjid al-Juma) was constructed, initiating the weekly congregational rite that stands as a pillar of Islamic communal unity and civic life.
+Shalat Jumat pertama yang diadakan Nabi setelah bermigrasi ke Madinah, yang berlangsung pada hari Jumat di lembah Ranuna di rumah Banu Salim ibn Awf, saat ia dalam perjalanan dari Quba menuju kota. Nabi mengumpulkan umat Muslim dan menyampaikan khotbah Jumat pertama dalam Islam, mengajak iman, perbuatan suci, belas kasihan, persaudaraan, memberi makan, dan kata-kata baik. Sebuah masjid yang disebut Masjid Jumat (atau Masjid Atika) dibangun di situs bersejarah itu, dan shalat ini menetapkan ritual Jumat mingguan yang melambangkan persatuan dan solidaritas masyarakat.

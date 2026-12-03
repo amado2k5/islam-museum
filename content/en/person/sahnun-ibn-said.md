@@ -2,13 +2,17 @@
 id: person/sahnun-ibn-said
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sahnun-ibn-said.md}
 ---
 ## Overview
-Abd al-Salam ibn Sa'id ibn Habib al-Tanukhi, called Sahnun, was a judge and jurist to whom the leadership of learning in the Maghrib passed. Al-Zirikli describes him as an ascetic who feared no ruler when he spoke what was right. His family was of Syrian origin, from Homs, and he was born in Qayrawan. Al-Zirikli gives his years as 160 to 240 AH, 777 to 854 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 5}.
+Abd al-Salam ibn Sa'id ibn Habib al-Tanukhi, dijuluki Sahnoun: seorang hakim dan ahli hukum yang memegang kepemimpinan pengetahuan di Maghreb. Al-Zarkali menggambarkannya sebagai seorang pertapa yang tidak takut pada otoritas atas apa yang ia katakan. Asal-usulnya berasal dari Levantine dari Homs, dan ia lahir di Kairouan. Ia menyebutkan tahun kelahiran dan kematiannya pada tahun 160 dan 240 H, yang bertepatan dengan tahun 777 dan 854 M {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 5}.
 
-## The judgeship
-He took the judgeship of Qayrawan in 234 AH and held it until he died. Al-Zirikli adds that reports about him are very many and that he was of high standing, chaste and proud of spirit {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 5}.
+## Peradilan
+Ia diangkat menjadi hakim di Kairouan pada tahun 234 H dan tetap menjabat hingga wafat. Al-Zarkali mengatakan bahwa kisahnya sangat banyak, dan ia memiliki status tinggi, suci, dan rendah hati {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 5}.
 
-## The Mudawwana
-He narrated the Mudawwana, which is printed, on the branches of Maliki law, from Abd al-Rahman ibn al-Qasim, from Imam Malik. Al-Zirikli notes that Abu al-Arab Muhammad ibn Ahmad ibn Tamim wrote a book on his merits, life and manners, Manaqib Sahnun wa-Sirat-hu wa-Adab-hu {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 5}.
+## Blog
+Al-Mudawwana, yang dicetak di cabang-cabang Malikiyyah, diceritakan dari Abd al-Rahman ibn al-Qasim, dari Imam Malik. Ia menyebutkan bahwa Abu al-Arab Muhammad ibn Ahmad ibn Tamim menulis sebuah buku tentang kebajikan, biografi, dan sastra Sahnun {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 5}.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasinya sebagai Abu Sa'id Abd al-Salam ibn Habib al-Tanukhi, berasal dari Homs dari Kairouan, seorang ahli hukum Maliki, hakim Kairouan, lahir tahun 160 H, penulis Mudawwana, dan gelarnya Sahnoun {cite:islamenc 108/10310}.

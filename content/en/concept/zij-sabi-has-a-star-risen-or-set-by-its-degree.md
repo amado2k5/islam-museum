@@ -2,10 +2,11 @@
 id: concept/zij-sabi-has-a-star-risen-or-set-by-its-degree
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-has-a-star-risen-or-set-by-its-degree.md}
 ---
-## Summary
-The text lays down a short rule: if the part with which the star rises follows the rising part at that time, the star has not yet risen; if it precedes the rising part, the star has risen and is above the earth. Likewise, if the part with which it sets follows the setting part it has not yet set, and if it precedes it the star has set. {cite:zij-sabi-nallino-byblion p.57}.
+## Ringkasan
+Teks menetapkan aturan singkat: jika bagian tempat bintang terbit mengikuti bagian yang naik pada waktu itu, maka bintang belum terbit; jika ia mendahului bagian yang terbit, maka bintang telah terbit dan berada di atas Bumi. Demikian pula, jika bagian tempat bintang terbenam mengikuti bagian yang belum terbenam, dan jika mendahuluinya, maka bintang telah terbenam. {cite:zij-sabi-nallino-byblion p.57}.
 
-## The reason given
-He explains that a star does not rise until the part that rises with it has risen, and does not set until the part that sets with it has set, so that the state of the part is a measure of the state of the star. {cite:zij-sabi-nallino-byblion p.57}.
+## Alasan yang diberikan
+Ia menjelaskan bahwa sebuah bintang tidak naik sampai bagian yang bersamanya naik, dan tidak akan tenggelam sampai bagian yang bersamanya tenggelam stabil, sehingga keadaan bagian tersebut menjadi ukuran dari keadaan bintang tersebut. {cite:zij-sabi-nallino-byblion p.57}.

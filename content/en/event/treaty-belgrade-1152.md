@@ -2,13 +2,14 @@
 id: event/treaty-belgrade-1152
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/treaty-belgrade-1152.md}
 ---
 ## Overview
-In the reign of Sultan [[person/mahmud-i-uthmani|Mahmud I]], Russia and Austria declared war on Poland, Russia occupied it, and then Russia began fighting the Ottoman state. {cite:dawlat-uthmaniyya-salabi p.313}
+Selama masa pemerintahan Sultan [[person/mahmud-i-uthmani|Mahmud I]], Rusia dan Austria menyatakan perang terhadap Polandia, yang kemudian diduduki Rusia, lalu Rusia mulai berperang melawan Kekaisaran Ottoman. {cite:dawlat-uthmaniyya-salabi p.313}
 
-## The course of the war and the peace
-Al-Salabi says that the Ottomans halted the Russian advance in the province of Moldavia, and the Austrian advance in Bosnia, Serbia and Wallachia, and defeated the Serbs and the Austrian armies. Austria withdrew and asked for peace through France. {cite:dawlat-uthmaniyya-salabi p.313}
+## Jalannya perang dan damai
+Al-Falbi mengatakan Ottoman menghentikan kemajuan Rusia di provinsi Moldavia, Austria maju di Bosnia, Serbia, dan Wallachia, serta mengalahkan tentara Serbia dan Austria. Austria mundur dan meminta perdamaian melalui Prancis. {cite:dawlat-uthmaniyya-salabi p.313}
 
-## The terms
-The treaty was signed at Belgrade in 1152 AH / 1739 CE. Austria ceded the city of Belgrade and the lands of Serbia and Wallachia. Russia undertook not to build ships on the Black Sea and to demolish the fortresses of the port of Azov. {cite:dawlat-uthmaniyya-salabi p.313}
+## Kondisi
+Perjanjian tersebut ditandatangani di Beograd pada tahun 1152 H / 1739 M. Austria menyerahkan kota Beograd dan wilayah Serbia serta Wallachia. Rusia berjanji untuk tidak membangun kapal di Laut Hitam dan menghancurkan benteng-benteng pelabuhan Azov. {cite:dawlat-uthmaniyya-salabi p.313}

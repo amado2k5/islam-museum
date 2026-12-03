@@ -2,21 +2,21 @@
 id: concept/al-hadith-al-mashhur
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker K), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
-status: { review: published }
-provenance: { generated_by: "Claude Code (OCR-harvest worker K)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "Nuzhat al-Nazar, ed. 'Itr, al-Bushra 2011, pp. 39, 42–43, 46–50 (printed)" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-hadith-al-mashhur.md}
 ---
-## Summary
-The mashhur is the second class of report by number of chains for [[person/ibn-hajar-al-asqalani|Ibn Hajar]] and the first kind of solitary report: one with a limited number of chains above two; hadith scholars call it mashhur, "well-known", for its clarity. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 42} Every [[concept/al-hadith-al-mutawatir|mutawatir]] is mashhur but not the reverse: a report with many chains that fails to yield knowledge is only mashhur. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 39}
+## Ringkasan
+Bagian kedua berita yang terkenal sesuai dengan metodenya di [[person/ibn-hajar-al-asqalani|Ibn Hajar]] Kategori pertama dari narasi tunggal adalah yang memiliki rantai terbatas lebih dari dua, yang merupakan yang paling terkenal di antara para ulama hadis, dinamai demikian karena kejelasannya. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 42} Delegasi [[concept/al-hadith-al-mutawatir|Kontinu]] Kota ini terkenal tanpa sebaliknya; apa yang tertinggal oleh banyak metode ilmiah hanya diketahui dengan baik. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 39}
 
-## Mashhur and mustafid
-Ibn Hajar says the mashhur is what a group of leading jurists call mustafid, "widespread", from *fada* (water overflowing); some distinguish the two, the mustafid being equal in number at beginning and end and the mashhur broader; others distinguish them in a way that does not belong to this discipline. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 42-43} The editor, [[person/nur-al-din-itr|Nur al-Din 'Itr]], counts the discussion of the mustafid among the topics of legal theory that Ibn Hajar brought into his book. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 19}
+## Yang terkenal dan luas
+Ibn Hajar mengatakan bahwa yang terkenal adalah 'al-mustafiz' menurut sekelompok ahli hukum terkemuka, dinamai demikian karena penyebarannya: 'dari limpahan air, air meluap dengan cepat.' Yang lain berbeda pendapat di antara mereka, mengatakan bahwa 'mustafid' sama di awal dan akhir, dan yang dikenal lebih luas dari itu, sementara yang lain berbeda dari metode lain yang tidak termasuk dalam bidang ini. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 42-43} Penyidik percaya [[person/nur-al-din-itr|Nour Eddine Attar]] Ibn Hajar memasukkan penelitian Al-Mustafid min Mabahat Usul al-Fiqh dalam bukunya. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 19}
 
-## Well-known on people's tongues
-"Mashhur" is also used for what is current on people's tongues, including reports with a single chain or more, and even with no chain at all. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 43} The editor distinguishes what is well known among common people, grammarians, jurists and men of letters, and names al-'Ajluni's Kashf al-Khafa' as the fullest collection of such sayings. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 43}
+## Terkenal di lidah
+Istilah 'mashhoor' juga merujuk pada apa yang sudah dikenal luas, termasuk apa yang memiliki satu rantai transmisi atau lebih, bahkan yang sama sekali tidak memiliki rantai transmisi. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 43} Editor tersebut merinci yang paling terkenal di kalangan rakyat biasa, yaitu ahli tata bahasa, ahli hukum, dan sastrawan, dengan menyebutkan bahwa karya terluas yang ia tulis tentang hadits yang beredar adalah "Kashf al-Khafa wa Mazil al-Ilbas" karya Ismail al-Ajluni. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 43}
 
-## Its standing
-The mashhur is a solitary report, and solitary reports include both accepted and rejected; its standing, like that of the 'aziz, depends on whether the conditions of acceptance are met — it may be sound, good or weak. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 43} {cite:nuzhat-al-nazar-itr-bushra-2011 p. 46} Yet Ibn Hajar counts among reports supported by indications, which yield inferential knowledge, the mashhur that has distinct chains free of weak narrators and hidden defects, a view he attributes to Abu Mansur al-Baghdadi and Abu Bakr ibn Furak. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 50} Such knowledge, he adds, comes only to one deeply versed in hadith, who knows the narrators and the hidden defects. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 49}
+## Kebijaksanaan
+Yang terkenal termasuk kasus tunggal, dan di antaranya diterima dan ditolak; keputusannya—seperti 'Aziz'—bervariasi sesuai dengan memenuhi syarat penerimaan, di antaranya adalah Sahih, Hasan, dan Da'if. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 43} {cite:nuzhat-al-nazar-itr-bushra-2011 p. 46} Namun, Ibn Hajar dianggap sebagai salah satu laporan yang dibedakan oleh petunjuk yang mendukung pengetahuan teoretis: yang paling dikenal adalah jika ia memiliki rantai transmisi yang berbeda yang bebas dari narator dan kesalahan lemah. Ia secara eksplisit mengaitkan ini dengan Abu Mansur al-Baghdadi dan Abu Bakr ibn Furak. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 50} Untuk memperoleh pengetahuan ini, pendengar harus memahami hadit, menelitinya secara mendalam, memahami kondisi para narator, dan memahami cacat. {cite:nuzhat-al-nazar-itr-bushra-2011 p. 49}
 
-## Not covered here
-The Hanafi sense of mashhur (solitary at first, then mass-transmitted) is noted on the [[concept/al-hadith-al-mutawatir|mutawatir]] card; the legal theorists' views have not yet been taken from their own works.
+## Apa yang tidak disebutkan di sini
+Istilah 'terkenal di kalangan Hanafi' (yang disebut soliter dan kemudian mutawatir) disebutkan dalam kartu tersebut [[concept/al-hadith-al-mutawatir|Mutawatir]], dan pendapat para sarjana usul belum disampaikan dari sumber mereka.

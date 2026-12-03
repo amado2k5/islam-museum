@@ -1,82 +1,103 @@
 ---
 id: concept/tawhid
 lang: en
-source_lang: en
-translators: []
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tawhid.md}
 ---
 
 ## Overview
-In the strict sense, tawhid is the act of believing and affirming that God is one and unique, that is, monotheism. The Encyclopaedia of Islam article says that for a Muslim it means affirming what the first article of the profession of faith states, that there is no god but God. That first testimony is therefore often called the word of tawhid, and the name Tawhid is sometimes given to [[passage/quran-112|sura 112]], which declares God to be one and without equal {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}.
+Monoteisme dalam arti ketat adalah kepercayaan dan pengakuan bahwa Allah adalah Satu, yaitu kepercayaan kepada satu Tuhan. Artikel Ensiklopedia Islam menyatakan bahwa bagi seorang Muslim, artinya mengakui apa yang dinyatakan dalam kesaksian pertama, bahwa tidak ada tuhan selain Allah. Oleh karena itu, kesaksian ini sering disebut kata 'Tawhid' (Tawhid), dan terkadang nama 'Tawhid' diberikan pada [[passage/quran-112|Surah Seratus Dua Belas]] Yang menyatakan bahwa Allah itu satu dan Dia tidak ada yang sebanding. {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}
 
-## The word and the Qur'an
-The article notes that the noun tawhid does not occur in the Qur'an, nor does the verb wahhada, yet the principle that God is single is proclaimed there many times. It counts thirteen places where God is called a sole divinity and twenty-nine where it is said of Him that there is no divinity other than He, besides other formulas of the same meaning. These statements are most often aimed at the polytheist associators, on which see [[concept/shirk|shirk]]. Some are aimed at Christians, at Jews or at dualists, and the article gives the references as IV, 171, V, 73, IX, 31 and XVI, 51 {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}.
+## Firman dan Al-Qur'an
+Artikel tersebut mencatat bahwa kata 'monoteisme' tidak muncul dalam Al-Qur'an, begitu juga kata kerjanya sendiri, namun prinsip kesatuan Tuhan berulang kali dinyatakan di sana. Artikel ini menghitung tiga belas tempat di mana Tuhan digambarkan sebagai satu Tuhan, dan dua puluh sembilan tempat di mana dikatakan tidak ada Tuhan selain Dia, selain ungkapan lain dengan makna yang sama. Sebagian besar pernyataan ini ditujukan kepada para politeis, lihat [[concept/shirk|Kemitraan]]. Beberapa ditujukan kepada orang Kristen, Yahudi, atau Tanwiyad, dan artikel tersebut menyebutkan posisi mereka: keempat 171, kelima 73, kesembilan 31, dan keenam belas 51 {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}
 
-## Rational proof of God's oneness
-According to the article, theologians were not content to cite these verses and took pains to show God's oneness by reason. Their main argument is called reciprocal hindrance. If there were two gods, a conflict of wills would sooner or later arise between them. Two contrary wills cannot both be carried out at once, so either one of the two or both would have to admit powerlessness in that case, and a powerless being cannot be a god. The article adds that this argument's premisses are claimed to be visible in Qur'an XXI, 22 {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}.
+## Bukti Rasional untuk Keesaan Allah
+Menurut artikel tersebut, para teolog tidak hanya membatasi diri pada mengutip ayat-ayat ini; mereka ingin membuktikan keesaan Allah melalui akal. Argumen utama mereka disebut ketidakcocokan. Jika ada dua dewa, cepat atau lambat akan terjadi konflik kehendak di antara mereka. Dua kehendak yang berlawanan tidak dapat diwujudkan bersamaan; salah satu mengakui ketidakmampuan dalam hal itu, atau keduanya mengakuinya, dan yang tidak mampu bukanlah dewa. Artikel tersebut menambahkan bahwa dikatakan bahwa premis argumen ini jelas dalam Al-Qur'an, Al-Anbiya 22 {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}
 
-## Ahl al-tawhid as a name for Muslims
-Because the profession of monotheism marks Islam, some authors have used the expression ahl al-tawhid for the whole body of Muslims. The article names the Sunni traditionalist [[person/ibn-khuzayma|Ibn Khuzayma]] and the Imami [[person/al-shaykh-al-mufid|al-Shaykh al-Mufid]], who also uses the variant muwahhidun, and it adds [[person/al-ashari|al-Ash'ari]] in his Maqalat {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}.
+## Ahl al-Tawhid sebagai nama bagi umat Muslim
+Karena pengakuan monoteisme adalah ciri khas Islam, beberapa penulis menggunakan frasa 'Ahl al-Tawhid' untuk merujuk pada semua Muslim. Artikel tersebut menyebutkan ulama hadis Sunni [[person/ibn-khuzayma|Ibn Khuzaymah]], dan Imami [[person/al-shaykh-al-mufid|Sheikh Al-Mufid]] yang juga menggunakan bentuk Almohad, dan menambahkan [[person/al-ashari|Al-Ash'ari]] Dalam artikel-artikelnya {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}
 
-The article also records that some movements claimed to represent strict monotheism better than others and kept the expression for themselves. The [[group/mutazila|Mu'tazila]] called themselves ahl al-tawhid wa-l-adl and sometimes simply ahl al-tawhid. The Almohads, the muwahhidun, followers of the mahdi [[person/ibn-tumart|Ibn Tumart]], did the same, and for them see [[polity/almohad-caliphate|the Almohad caliphate]] {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}.
+Artikel tersebut mencatat bahwa beberapa gerakan mengklaim mewakili monoteisme murni lebih baik daripada yang lain, sehingga mereka menyimpan frasa itu untuk diri mereka sendiri. Demikianlah namanya [[group/mutazila|The Mu'tazila]] mereka sendiri sebagai orang monoteisme dan keadilan, dan terkadang hanya orang monoteisme. Begitu juga Almohad, pengikut Mahdi [[person/ibn-tumart|Ibn Tumart]], dan lihat [[polity/almohad-caliphate|Negara Almohad]] {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}
 
-## Tawhid in Sufi writing
-In Sufi literature the article says tawhid prompted intense speculation and passed from a simple concept to a spiritual experience. A well-known text of [[person/al-junayd-ibn-muhammad|al-Junayd]] distinguishes four steps. The first is the simple attestation of oneness, which suffices for ordinary believers. The last is the highest rank, reserved for an elite, in which the creature wholly ceases to exist before his Lord and so reaches fana in tawhid, on which see [[concept/fana-sufi|fana]]. In the Ihya, [[person/al-ghazali-abu-hamid|al-Ghazali]] proposes a classification that the article calls in part comparable. For Sufi views of tawhid the article points in particular to the [[work/al-risala-al-qushayriyya|Risala]] of al-Qushayri {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}.
+## Monoteisme dalam Tulisan Sufi
+Artikel tersebut menyatakan bahwa konsep monoteisme memicu refleksi mendalam dalam sastra Sufi, bergerak dari sekadar gagasan menjadi pengalaman spiritual. Sebuah teks terkenal karya Al-Junayd sangat khas, lihat [[person/al-junayd-ibn-muhammad|Al-Junaid]], empat tingkat. Yang pertama hanyalah kesaksian kesatuan, yang sudah cukup bagi semua orang beriman. Yang terakhir adalah pangkat tertinggi, yang untuk golongan elit, dan di dalamnya yang diciptakan benar-benar dihancurkan di hadapan Tuhannya, mencapai kehancuran dalam monoteisme. Lihat [[concept/fana-sufi|Halaman]]. Dalam kebangkitan ini disarankan [[person/al-ghazali-abu-hamid|Al, Ghazali]] Klasifikasi yang dianggap dalam beberapa aspek oleh artikel ini hampir sama dengannya. Untuk melihat pandangan para Sufi tentang monoteisme, artikel ini secara khusus merujuk pada [[work/al-risala-al-qushayriyya|Surat]] Al-Qushayri {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}
 
-## A wider meaning of the word
-The article stresses that divine unicity is only one of God's characteristics among others, yet its importance in Islam explains why the word tawhid has sometimes taken a much broader sense. For some theologians it came to mean the whole discussion of God, His existence and His various attributes. It gives the Mu'tazili [[person/abd-al-jabbar-al-hamadhani|Abd al-Jabbar]] as an example, and also the Hanbali [[person/abu-yala-al-farra|Abu Ya'la]] {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}.
+## Makna yang lebih luas dari istilah ini
+Artikel tersebut menegaskan bahwa keesaan Allah hanyalah satu atribut di antara yang lain, tetapi pentingnya dalam Islam menjelaskan mengapa istilah monoteisme kadang-kadang memiliki makna yang jauh lebih luas. Bagi beberapa teolog, istilah ini menjadi menunjukkan keseluruhan pencarian akan Tuhan, keberadaan-Nya, dan berbagai sifat-Nya. Misalnya, Mu'tazili [[person/abd-al-jabbar-al-hamadhani|Abd El Jabbar]], begitu juga Hanbali [[person/abu-yala-al-farra|Aba Ya'ala]] {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}
 
-Further still, in the titles of some books the word stands for the whole of the principles of religion, as each theological school defines them, on which see [[concept/usul-al-din|usul al-din]]. The article names the Tawhid of [[person/abu-mansur-al-maturidi|al-Maturidi]], the work of the same title by the Imami Ibn Babawayh, and the Risalat al-Tawhid of [[person/muhammad-abduh|Muhammad Abduh]]. In current usage, it says, the expression ilm al-tawhid, or tawhid alone, means theology in general and is the modern equivalent of [[concept/ilm-al-kalam|ilm al-kalam]] {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}.
+Selain itu, kata dalam judul beberapa buku menunjukkan keseluruhan dasar-dasar agama sebagaimana didefinisikan oleh masing-masing aliran teologi, lihat [[concept/usul-al-din|Dasar-dasar Agama]]. Artikel tersebut menyebutkan Kitab Monoteisme oleh [[person/abu-mansur-al-maturidi|Al-Maturidi]], dan buku dengan judul yang sama oleh Imami Ibn Babawayh, serta Risalah Monoteisme oleh [[person/muhammad-abduh|Mohamed Abdu]]. Dalam penggunaan saat ini, seperti yang Anda katakan, frasa 'Ilm al-Tawhid' atau 'Tawheed saja' merujuk pada ilmu teologi secara umum, dan itu adalah padanan modern dari [[concept/ilm-al-kalam|pidato]] {cite:encyclopaedia-of-islam-2 vol. 10 p. 411}
 
-The sections that follow set out how particular Sunni creeds describe God's oneness and attributes, each attributed to its own book.
+Bagian-bagian berikut menjelaskan bagaimana beberapa kepercayaan Sunni menggambarkan kesatuan dan sifat-sifat Tuhan, masing-masing dikaitkan dengan Kitab-Nya.
 
-## Summary
-[[work/aqida-tahawiyya|Al-Tahawi]] opens his statement of the creed of the people of the Sunna and the Community by saying: "We say of God's oneness, believing by God's guidance", then enumerates the articles: "God is one without partner; nothing is like Him; nothing overcomes Him; there is no god but He" {cite:aqida-tahawiyya p. 8}.
+## Ringkasan
+Dimulai [[work/aqida-tahawiyya|Al-Tahawi]] Menjelaskan ajaran Ahl al-Sunnah wal-Jama'ah dengan berkata: "Kami berkata dalam keesaan Allah yang percaya akan keberhasilan Allah," maka ia merinci poin-poin: "Allah itu Satu, tanpa sahabat, tidak ada yang serupa, tidak ada yang tidak mampu bagi-Nya, dan tidak ada tuhan selain Dia." {cite:aqida-tahawiyya p.8}.
 
-## God's attributes in the 'Aqida al-Tahawiyya
-- He is "eternal without beginning, perpetual without end; He does not perish nor cease" {cite:aqida-tahawiyya p. 8}.
-- "Imaginations do not reach Him; intellects do not grasp Him; He does not resemble mortals" {cite:aqida-tahawiyya p. 8} {cite:aqida-tahawiyya p. 9}.
-- "Living, He does not die; subsisting, He does not sleep" {cite:aqida-tahawiyya p. 9}; "creating without need, providing without cost, causing death without fear, resurrecting without toil" {cite:aqida-tahawiyya p. 9}.
-- "He has ever been, with His attributes, eternal before His creation"; the existence of creatures added no attribute He did not have {cite:aqida-tahawiyya p. 9}; His was the meaning of Lordship with none lorded over, and the meaning of Creator with none created {cite:aqida-tahawiyya p. 10}.
+## Sifat-sifat Tuhan dalam Ajaran Tahawiyyah
+- Ia "tua tanpa permulaan, abadi tanpa akhir, tidak mudah rusak maupun rusak." {cite:aqida-tahawiyya p.8}.
+- "Ilusi tidak sampai kepadanya, pemahaman tidak memahaminya, dan dia tidak menyerupai manusia." {cite:aqida-tahawiyya p.8} {cite:aqida-tahawiyya p.9}.
+- "Yang Hidup Yang Tidak Mati, Yang Tidak Pernah Tidur" {cite:aqida-tahawiyya p.9}, dan "Pencipta tanpa kebutuhan, penyedia tanpa bekal, fana tanpa rasa takut, pemberi tanpa kesulitan." {cite:aqida-tahawiyya p.9}.
+- "Dia tetap bersama sifat-Nya sebelum penciptaan-Nya," dan Dia tidak menambahkan atribut yang bukan milik-Nya ke dalam keberadaan ciptaan {cite:aqida-tahawiyya p.9}, dan itu memiliki arti kekuasaan tanpa kekuasaan, dan makna pencipta bukan ciptaan {cite:aqida-tahawiyya p.10}.
 
-## Transcendence
-Al-Tahawi says: "Whoever does not guard against negation and likening strays and does not attain transcendence"; he describes God with the attributes of oneness and the epithets of singleness — none of His creatures is in His meaning, and He is exalted above bounds, ends, pillars, limbs and instruments; "the six directions do not contain Him as they contain originated things" {cite:aqida-tahawiyya p. 15}.
+## Rekreasi
+Al-Tahawi berkata: "Siapa pun yang tidak menginginkan penolakan dan perbandingan telah tergelincir dan tidak mencapai transendensi," dan menggambarkan Tuhan dengan sifat-sifat kesatuan dan sifat individualitas. Tidak ada satu pun ciptaan-Nya dalam makna-Nya, dan Dia ditinggikan di atas batas, tujuan, pilar, anggota tubuh, dan alat, "tidak mengandung enam arah seperti semua inovasi lainnya." {cite:aqida-tahawiyya p.15}.
 
-## Tawhid's place in the creed
-Al-Tahawi closes his creed with: God's religion on earth and in heaven is one — Islam — and it is "between excess and falling short, between likening and negation, between compulsion and free will, and between security and despair" {cite:aqida-tahawiyya p. 31} {cite:aqida-tahawiyya p. 32}. For the general meaning see [[concept/islam-din|Islam]] and [[concept/iman|faith]].
+## Posisi Monoteisme dalam Pengakuan Iman
+Al-Tahawi menyimpulkan keyakinannya bahwa agama Tuhan di bumi dan di langit adalah satu, yaitu Islam, dan bahwa agama itu "antara ekstremisme dan kekurangan, antara perbandingan dan penyangkalan, antara takdir dan takdir, antara keamanan dan keputusasaan." {cite:aqida-tahawiyya p.31} {cite:aqida-tahawiyya p.32}. Untuk makna umum, lihat [[concept/islam-din|Islam]] و [[concept/iman|Iman]].
 
-## In Ibn Qudama al-Maqdisi's Lum'at al-I'tiqad
-Ibn Qudama says God is "described by what He described Himself in His great Book and on the tongue of His noble prophet"; whatever of the attributes has come in the Qur'an or soundly from the Prophet "must be believed, received with submission and acceptance, leaving off confronting it with rejection, interpretation, likening and comparison" {cite:lumat-al-itiqad p. 4}. He does not describe God "by more than He described Himself — without bound and without end" {cite:lumat-al-itiqad p. 6}. He cites the Prophet's question to the maid "Where is God?" and her answer "In heaven" {cite:lumat-al-itiqad p. 13}; says God is above the Throne {cite:lumat-al-itiqad p. 14}; and relates from Malik on the istiwa': "The istiwa' is not unknown, the how is not conceivable, belief in it is obligatory, and asking about it is an innovation" {cite:lumat-al-itiqad p. 15}.
+## Dalam Cahaya Iman oleh Ibn Qudamah Al-Maqdisi
+Ibn Qudamah mengatakan bahwa Allah "digambarkan oleh apa yang Dia gambarkan dalam Kitab-Nya yang agung dan melalui kata-kata Nabi yang mulia," dan bahwa segala sesuatu yang disebutkan dalam Al-Qur'an atau secara otentik dikaitkan dengan Nabi "harus dipercaya, diterima dengan penyerahan dan penerimaan, serta dihindari untuk tidak berbicara kepada-Nya melalui bantahan dan penafsiran, perbandingan dan analogi." {cite:lumat-al-itiqad p.4}. Dan Allah tidak digambarkan "di luar apa yang Dia gambarkan untuk diri-Nya, tanpa batas atau tujuan." {cite:lumat-al-itiqad p.6}. Ia mengutip pertanyaan Nabi kepada budak perempuan itu, 'Di mana Tuhan?' dan jawabannya, 'Di surga.' {cite:lumat-al-itiqad p.13}, dan ia mengatakan bahwa Tuhan berada di atas Takhta {cite:lumat-al-itiqad p.14}, dan ia bercerita dari Malik tentang al-Istiwa: "Al-Istiwa bukanlah sesuatu yang tidak dikenal, kualitasnya tidak masuk akal, mempercayainya adalah kewajiban, dan menanyakannya adalah sebuah inovasi." {cite:lumat-al-itiqad p.15}.
 
-In al-Tahawi's wording God is transcendent above the six directions; each saying is attributed to its book.
+Dalam ungkapan Al-Tahawi, 'Allah di atas enam arah,' setiap pernyataan dikaitkan dengan Kitab-Nya.
 
-## In Ibn Taymiyya's al-'Aqida al-Wasitiyya
-Ibn Taymiyya says: "Part of belief in God is believing what He described Himself by in His Book and what His messenger Muhammad described Him by — without distortion and without negation, without how and without comparison" {cite:aqida-wasitiyya p. 7}; God "joined negation and affirmation in what He described and named Himself by" {cite:aqida-wasitiyya p. 8}. He says: "All this speech God mentioned — that He is above the Throne and that He is with us — is true in its reality and needs no distortion", and "what the Book and Sunna mention of His nearness and withness does not conflict with what is mentioned of His height and aboveness" {cite:aqida-wasitiyya p. 17}.
+## Dalam Pengakuan Wasitiyyah Ibn Taymiyyah
+Ibn Taymiyyah berkata: "Di antara iman kepada Allah adalah iman pada apa yang Dia gambarkan dalam Kilat-Nya dan pada apa yang dijelaskan Rasul-Nya Muhammad tanpa distorsi atau penyangkalan, tanpa syarat atau analogi." {cite:aqida-wasitiyya p.7}, dan bahwa Allah, Yang Maha Tinggi, "menggabungkan apa yang Dia gambarkan dan namakan diri-Nya dengan, baik penolakan maupun penegasan." {cite:aqida-wasitiyya p.8}. Dia berkata: "Semua firman yang disebutkan oleh Allah Yang Maha Tinggi bahwa Dia di atas Takhta dan bahwa Dia bersama kita, adalah kebenaran sejati yang tidak memerlukan distorsi," dan bahwa "apa yang disebutkan dalam Kitab dan Sunnah mengenai kedekatan dan kebersamaan-Nya tidak bertentangan dengan apa yang telah disebutkan tentang pengagungan dan keunggulan-Nya." {cite:aqida-wasitiyya p.17}.
 
-## In al-Ash'ari's Maqalat al-Islamiyyin
-In "the account of the sum of the saying of the people of hadith and sunna" in Maqalat al-Islamiyyin, Abu al-Hasan al-Ash'ari presents what the people of hadith and sunna hold, ending: "And in all we have mentioned of their saying we speak, and to it we go" {cite:maqalat-islamiyyin p. 350}. He relates there that God is "one God, singular, self-sufficing"; that He is "upon His Throne"; that He has "two hands without how", "two eyes without how" and "a face" {cite:maqalat-islamiyyin p. 345}. He says God's names "are not said to be other than God", and that they affirm for God knowledge, hearing, sight and power and do not deny that of Him {cite:maqalat-islamiyyin p. 345}.
+## Dalam 'Articles of the Islamists' oleh Al-Ash'ari
+Dalam "Ringkasan Kata-kata Umat Hadis dan Ahl al-Sunnah" dari "Maqalat al-Islamiyyin," Abu al-Hasan al-Ash'ari menyajikan posisi Ahl al-Hadis dan Sunnah, mengakhiri dengan mengatakan: "Dan dengan semua yang telah kami sebutkan tentang perkataan mereka, kami berkata, dan kami pergi kepada-Nya." {cite:maqalat-islamiyyin p.350}. Buku itu menyebutkan bahwa Allah adalah "satu Tuhan, Yang Tunggal dan Kekal," bahwa Dia "berada di atas takhta-Nya," dan bahwa Dia memiliki "tangan tanpa kualitas," "mata tanpa syarat," dan "wajah." {cite:maqalat-islamiyyin p.345}. Ia mengatakan bahwa nama-nama Allah "tidak dapat dikatakan selain Allah," dan nama-nama itu menegaskan bagi Allah pengetahuan, pendengaran, penglihatan, dan kuasa, dan hal ini tidak disangkal oleh-Nya {cite:maqalat-islamiyyin p.345}.
 
-## What is not covered here
-This entry presents the positions of the 'Aqida al-Tahawiyya, Ibn Qudama's Lum'at al-I'tiqad, Ibn Taymiyya's al-Wasitiyya, and what al-Ash'ari related in Maqalat al-Islamiyyin of the people of hadith and sunna and declared his own — each attributed to its book. The sayings of the Maturidis and the remaining Sunni and non-Sunni schools from their own books have not yet been added; the entry needs specialist review before promotion.
+## Apa yang tidak disebutkan di sini
+Entri ini menyajikan posisi ajaran Tahalawi, kecerdasan kepercayaan Ibn Qudamah, kredo Wasitiyyah oleh Ibn Taymiyyah, dan apa yang diceritakan al-Ash'ari dalam 'Maqalat al-Islamiyyin' tentang umat hadis dan Sunnah, dengan mengatakan bahwa ia mengaitkan masing-masing dengan kitabnya sendiri. Mazhab Maturidis dan mazhab Sunni serta non-Sunni lainnya belum ditambahkan dari buku-buku mereka, dan entri ini memerlukan tinjauan khusus sebelum dipromosikan.
+
+## Dari buku Al-Sallabi: Monotheism and the Denial of Polytheism in the Sayings of Ali (hlm. 232-243)
+Al-Sallabi menyampaikan seruan Ali kepada monoteisme, memperkenalkan orang pada nama dan sifat-sifat Allah, serta menolak politeisme dalam segala bentuknya. Di antara perkataannya adalah: "Tak ada hamba yang mengharapkan kecuali Tuhan-nya, dan tidak takut pada siapa pun kecuali dosa-Nya." {cite:sallabi-ali-vol1 p. 232}, dan buku itu menjelaskan bahwa harapan adalah untuk kebaikan dan takut akan kejahatan, dan bahwa seorang hamba hanya terkena kejahatan karena dosanya {cite:sallabi-ali-vol1 p. 232-234}.
+
+### Nama dan Atribut
+Kitab ini mengutip Ali yang menggambarkan Tuhan: "Dia adalah yang tahu di mana-mana dan pada setiap saat," dan menyebutkan jawabannya kepada orang Yahudi yang bertanya kapan Tuhan ada, dan dia berkata: "Dia bukan makhluk, Dia tanpa bagaimana." {cite:sallabi-ali-vol1 p. 235}.
+
+### Makam dan Kuil
+Al-Sallabi percaya bahwa Ali ingin menghapus jejak era pra-Islam, sehingga ia memerintahkan pemecahan patung dan penghancuran makam terhormat {cite:sallabi-ali-vol1 p. 236-237}, dan mengaitkan kepada Ali pepatah: "Yang terburuk dari manusia adalah mereka yang menjadikan makam sebagai masjid." {cite:sallabi-ali-vol1 p. 237}. Buku tersebut menyebutkan bahwa kunjungan sah ke makam adalah untuk menasihati dan berdoa belas kasihan bagi almarhum. {cite:sallabi-ali-vol1 p. 237-238}.
+
+Buku tersebut menyebutkan bahwa perayaan tahunan makam dimulai oleh Ubaidid pada abad keempat, menurut Al-Maqrizi {cite:sallabi-ali-vol1 p. 238}, dan ia mengutip pepatah Nabi: "Jangan jadikan rumah kalian kubur, dan jangan jadikan makam-Ku sebagai pesta." {cite:sallabi-ali-vol1 p. 241}, dan bahwa para Sahabat tidak mendirikan tempat suci atau struktur di atas makamnya {cite:sallabi-ali-vol1 p. 240}. Semua ini adalah penyajian posisi Al-Sallabi mengenai isu ini.
+
+### Catatan
+Isu ini sebenarnya diperdebatkan di antara sekte-sekte, dan buku ini menyajikan pendapatnya sebagai pendapat Ahl al-Sunnah; lihat bagian sudut pandang dalam artikel ini.
 
 ## For Sprouts
-Tawhid means that God is one, with no partner and no likeness, and it is the root of faith.
+Monoteisme adalah bahwa Allah itu Satu, tanpa pasangan dan tanpa setara, dan itu adalah dasar iman.
 
 ## For Explorers
-Tawhid means that God is one, without partner, without anything like Him, and that there is no god but Him. It is the first thing a Muslim is taught, and the basis of all faith.
+Monoteisme adalah bahwa Allah itu Satu, tanpa mitra, tidak ada yang serupa, dan tidak ada dewa selain Dia. Itu adalah hal pertama yang diajarkan Muslim dan dasar dari semua iman.
 
 ## For Scholars
-Affirming that God is one, without partner or likeness, and denying Him any associate. Al-Tahawi opens his statement of the creed with it, saying that God is one with no partner, nothing like Him, and no god but Him. Scholars of creed divide tawhid into lordship, worship, and names and attributes, a division of later usage, so it is presented here as an explanation of the meaning and not as a sacred text. The museum speaks of tawhid as the creed of Islam, and presents the views of other groups with their attribution. This entry does not judge those who differ on it.
+Tunggal bagi Tuhan dalam hal ketuhanan dan penolakan mitra serta setara; dengan ini, Al-Tahawi mulai menjelaskan kredo, menyatakan bahwa Tuhan itu Satu, tanpa pasangan dan tidak ada yang serupa, dan tidak ada tuhan lain. Para ahli teologi membagi monoteisme menjadi kekuasaan, ketuhanan, nama, dan atribut, terminologi yang kemudian disajikan di sini sebagai penjelasan rinci tentang makna, bukan teks suci. Museum membahas monoteisme sebagai kepercayaan pada Islam, menyajikan pandangan sekte lain sebagai opini dengan atribusi mereka. Entri ini tidak menghakimi mereka yang tidak setuju dengannya.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 10)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 10)
 
-The Sheikh says that the whole creation bears witness to God's oneness and to His Messenger's messengerhood, and then bears witness for the believers that they are the ones who hold the oneness {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:20:00}. He says that the testimony of oneness belongs specially to the believers, meaning everyone who says that there is no god but God, and not merely those who attend the mosque outwardly {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:20:00}.
+Sheikh mengatakan bahwa seluruh alam semesta bersaksi kepada Allah yang bersatu dan kepada Rasul-Nya atas pesan tersebut, lalu bersaksi kepada para penganut bahwa mereka adalah monoteis dalam monoteisme ini {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:20:00}. Ia mengatakan bahwa kesaksian monoteisme adalah khusus bagi umat beriman, dan merujuk pada siapa pun yang berkata 'Tidak ada Tuhan selain Allah,' bukan hanya para pengunjung masjid secara lahiriah {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:20:00}.
 
 ## From Sheikh Omar Abdelkafy's lecture series Al Dinu Al Qayem
 
-The Sheikh says that the angels thank the believers who brought the pure fruit of monotheism (tawhid) to this House and spread the sanctification and glorification of God {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:38:30}. He holds, as his own opinion, that al-Aqsa will return only through pure monotheism in all its parts, lordship, divinity, names and attributes, free of shirk and innovation (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 01:08:00}.
+Sheikh menyebutkan bahwa para malaikat berterima kasih kepada para mukmin yang dianugerahi kepada rumah ini atas aroma monoteisme, dan bahwa mereka menyebarkan pengudusan dan pemuliaan {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:38:30}. Ia percaya, dan ini adalah pendapat pribadinya, bahwa Al-Aqsa hanya akan kembali melalui monoteisme murni Tuhan dalam bagian-bagiannya: kesatuan kekuasaan, ketuhanan, nama, dan sifat, jauh dari politeisme dan inovasi (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 01:08:00}.
 
-He relays Ibn 'Ata's saying that what veils the servant from God is his imagining that something shares in His power (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:03:30}.
+Sheikh menyebutkan pernyataan Ibn Ata bahwa yang menghalangi seorang hamba dari Tuhan adalah ilusi bahwa ia memiliki sesuatu dan memiliki sesuatu. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:03:30}.
 
-## From Sheikh Omar Abdelkafy's Sharh Ketab Al-Fawaed lectures (episode 10)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penjelasan Kitab Manfaat (Episode 10)
 
-In his commentary on the Book of Benefits the Sheikh says leaving a command undone is greater with God than committing a prohibition, giving Adam who disobeyed a command and Iblis who never repented as the example. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep10 00:15:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep10 00:17:30} ⁦(needs_source: the recording wording is partly garbled)⁩
+Sheikh menyebutkan dalam komentarnya tentang Kitab Manfaat bahwa mengabaikan suatu perkara lebih besar di mata Tuhan daripada melakukan larangan, dan ia menyamakan Adam yang membangkang perintah Tuhan dan Iblis yang tidak bertobat. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep10 00:15:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep10 00:17:30} ⁦(needs_source: صياغة التسجيل مضطربة)⁩
+
+## In the Encyclopedia of Islamic Content
+Kartu Tawhid menjadikan monoteisme sebagai cabang tertinggi dari iman, tugas yang paling wajib, dan fondasi di mana kebenaran dan penerimaan perbuatan dibangun, serta mendefinisikannya sebagai dedikasikan ibadah hanya kepada Tuhan, ketulusan kepada-Nya, takut kepada-Nya, mencintai-Nya, berharap kepada-Nya, dan bergantung kepada-Nya. {cite:islamenc 114/22465} {cite:islamenc 114/20750}
+
+## Dalam Ensiklopedia Konten Islam: Kartu Lain
+Bagian lain mendefinisikan keesaan Allah sebagai memisahkan-Nya dari apa yang khusus bagi-Nya dalam hal kekuasaan, ketuhanan, nama, dan sifat. Bagian ini membaginya menjadi tiga kategori: kesatuan kekuasaan, yaitu keyakinan bahwa hanya Allah yang Pencipta, Penyedia, Pemilik, Penyedia; Dia yang mengatur Allah; Keesaan Ilahi, yang merupakan keunikan dalam ibadah-Nya; dan Kesatuan Nama dan Sifat, yaitu iman pada sifat-sifat kesempurnaan yang digunakan Allah untuk menggambarkan diri-Nya, sambil melampaui Dia dari menyerupai makhluk lain. {cite:islamenc 115/35781}

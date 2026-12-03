@@ -2,23 +2,27 @@
 id: concept/uquq-al-walidayn
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/uquq-al-walidayn.md}
 ---
-## Summary
-Sheikh Omar Abdelkafy presents disobedience to parents as the opposite of honouring them, and says that Paradise is forbidden to one who disobeys his parents. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:07:00}
+## Ringkasan
+Sheikh Omar Abdul Kafi menyajikan ketidakpatuhan kepada orang tua sebagai bentuk yang menentang penghormatan kepada orang tua, dan mengatakan bahwa surga dilarang bagi mereka yang membangkang orang tua mereka. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:07:00}
 
-## Forms of disobedience
-The Sheikh counts it as disobedience when a father or mother goes to sleep angry with his or her child. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:07:00}
-He counts as disobedience a glance at father or mother that is harsh, full of anger or defiance, and cites a saying on this. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:09:00}
-He says that however high a child's academic degrees, the parents are the ones who taught and raised him. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:09:30}
-He warns against calling a son who struck his father or disobeyed his mother a good son. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:10:00}
-He recounts a son whose wife refused to live under one roof with his mother, and who took his mother and left her in a home for the elderly. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:21:30}
+## Bentuk-bentuk ketidakpatuhan
+Yang lebih tua menganggap tidak taat jika ayah atau ibu menghabiskan malam dalam keadaan marah pada anaknya. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:07:00}
+Dianggap sebagai ketidaktaatan jika melihat ayah atau ibu dengan tatapan tajam yang mengandung kemarahan atau keberatan, dan sebuah hadis dikutip untuk mendukung hal ini. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:09:00}
+Dia mengatakan bahwa tidak peduli seberapa besar anak meraih gelar yang lebih tinggi, yang mengajar dan membesarkannya adalah orang tuanya. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:09:30}
+Ia memperingatkan agar tidak mengatakan tentang seorang anak yang memukul ayahnya atau 'aqa' ibunya bahwa ia adalah anak yang sah. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:10:00}
+Ia menceritakan kisah seorang putra yang istrinya menolak tinggal bersama ibunya di bawah atap yang sama, sehingga ia membawa ibunya dan memasukkannya ke panti jompo. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:21:30}
 
-## Its consequences
-The Sheikh says that Paradise is forbidden to the one who disobeys his parents. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:07:00}
-He cites a saying about three people who do not enter Paradise, the disobedient child among them (needs_source: the list of three is not clear in the transcript). {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:07:30}
-He says God made causes for entering Paradise and for entering the Fire, and that disobedience is among the causes of the Fire (needs_source: the second half of this passage is not clear). {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:08:00}
-He says that whoever disobeys his parents has two gates of the Fire opened to him. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:05:00}
+## Hasil Akhir
+Sheikh mengatakan bahwa surga dilarang bagi mereka yang tidak taat kepada orang tua mereka. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:07:00}
+Ia disebutkan dalam hadits tentang tiga orang yang tidak masuk ke Surga, termasuk mereka yang tidak taat kepada orang tua mereka ⁦(needs_source: تعداد الثلاثة غير واضح في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:07:30}
+Dia berkata bahwa Allah telah memberikan alasan untuk memasuki Surga dan Neraka, dan di antara penyebab Neraka adalah ketidaktaatan ⁦(needs_source: الجزء الثاني من الكلام غير واضح)⁩. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:08:00}
+Disebutkan bahwa siapa pun yang membangkang pada orang tuanya memiliki dua gerbang api yang terbuka. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:05:00}
 
-## Between parents and children over marriage
-The Sheikh describes parents who announce their refusal of a wife chosen by their son, or of a suitor for their daughter, even after the child has been educated. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:11:00}
+## Antara orang tua dan anak dalam pernikahan
+Sheikh menggambarkan situasi ayah dan ibu yang menyatakan penolakan mereka untuk memilih putra mereka sebagai istri atau tunangan putri mereka, meskipun anak laki-laki atau perempuan tersebut telah mengetahuinya. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:11:00}
+
+## In the Encyclopedia of Islamic Content
+Kartu ini menganggap ketidaktaatan kepada orang tua sebagai salah satu dosa paling berat dan berbahaya setelah politeisme, dan mendefinisikannya sebagai apa yang dilakukan seseorang yang merugikan orang tuanya dengan mengatakan atau melakukannya, atau mengabaikan kebaikan kepada mereka. {cite:islamenc 114/22483}

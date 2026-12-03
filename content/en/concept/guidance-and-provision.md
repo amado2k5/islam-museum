@@ -2,16 +2,17 @@
 id: concept/guidance-and-provision
 lang: en
 source_lang: ar
-translators: ["Claude (Haiku 5.5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/guidance-and-provision.md}
 ---
-## Summary
-Sha'rawi holds that the verse denying the Prophet guidance of the people does not deny him showing. Guidance is of two kinds: showing and clarity, and help and success {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1175}.
+## Ringkasan
+Al-Sha'rawi percaya bahwa ayat yang menolak Nabi membimbing umat tidak menyangkalnya secara lahiriah. Panduan ada dua jenis: jelas dan jelas, serta bantuan dan keberhasilan. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1175}.
 
-## Provision and guidance
-He says that provision for creatures is a gift of Lordship owed to everyone on earth, so it does not depend on their belief, unlike the gift of Godhead, which is a duty {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1174}.
+## Penghematan dan bimbingan
+Ia mengatakan bahwa memenuhi kebutuhan makhluk adalah anugerah dari Tuhan yang seharusnya diberikan kepada setiap orang di bumi, jadi tidak bergantung pada iman mereka, berbeda dengan karunia ilahi yang merupakan kewajiban {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1174}.
 
-## The Prophet and showing
-He holds that the Prophet's task is to show people God's way, not to bring them to it by force. The verses that deny and affirm his guidance distinguish showing from compulsion {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1176}.
+## Nabi dan Kemunculan
+Ia percaya bahwa misi Nabi adalah membimbing umat ke jalan Allah, bukan membawa mereka kepada-Nya dengan paksa. Ayat-ayat yang menyangkal dan menegaskan petunjuk-Nya membedakan antara manifestasi dan paksaan {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1176}.
 
 ## Not yet checked
-This distinction is Sha'rawi's reading and has not been checked against the creedal and exegetical books. The academic view and any non-Sunni view have not been checked.
+Perbedaan ini adalah bacaan dari Sha'rawi dan belum dibandingkan dengan buku-buku doktrinal dan ekspogetika. Tidak ada pendapat akademis atau sudut pandang non-Sunni yang telah diverifikasi.

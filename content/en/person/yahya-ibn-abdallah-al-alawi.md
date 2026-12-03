@@ -2,10 +2,11 @@
 id: person/yahya-ibn-abdallah-al-alawi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yahya-ibn-abdallah-al-alawi.md}
 ---
 ## Overview
-Yahya ibn Abd Allah ibn Hasan al-Alawi, a Hasanid Alid. al-Suyuti reports that Abd Allah ibn Mus'ab al-Zubayri slandered him before al-Rashid, claiming that he had invited him to rise. Yahya challenged him to mubahala in the presence of al-Rashid, and al-Zubayri died on the same day. He is a party to [[event/yahya-zubayri-mubahala|the mubahala]] {cite:tarikh-khulafa-minhaj-1434 p.460-461}.
+Yahya ibn Abdullah ibn Hasan al-Alawi, salah satu dari dua ulama Hasan al-'Ilad. Al-Suyuti menyebutkan bahwa Abdullah ibn Mus'ab al-Zubayri mencemarkan reputasinya di hadapan al-Rashid, dengan alasan bahwa ia memanggilnya untuk bangkit. Yahya menantangnya di hadapan al-Rashid, dan al-Zubayri meninggal pada hari yang sama. Ia adalah pihak dalam [[event/yahya-zubayri-mubahala|Mubhala]] {cite:tarikh-khulafa-minhaj-1434 p.460-461}.
 
-## His death
-al-Mas'udi reports that he went to the Daylam seeking protection, and the lord of the Daylam sold him to the agent of al-Rashid for a hundred thousand dirhams, and he was killed. It is also reported that he was thrown into a pool with starving beasts of prey, which held back from eating him, and then a corner was built over him of gypsum and stone while he was still alive {cite:muruj-al-dhahab p.330}.
+## Kematiannya
+Al-Mas'udi menyebutkan bahwa ia pergi ke Al-Daylam untuk mencari perlindungan, dan Sayyid Al-Daylam menjualnya kepada agen Al-Rashid seharga seratus ribu dirham, sehingga ia tewas. Ia juga menyebutkan bahwa ia dilempar ke kolam bersama binatang mangsa yang lapar, namun mereka dicegah untuk memakannya. Kemudian sebuah sudut dari gipsum dan batu dibangun di atasnya, dan ia masih hidup {cite:muruj-al-dhahab p.330}.

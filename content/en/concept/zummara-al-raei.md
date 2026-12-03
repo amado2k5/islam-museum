@@ -2,17 +2,18 @@
 id: concept/zummara-al-raei
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zummara-al-raei.md}
 ---
 
-## Nature and temperament
-Nature: a plant that the editor's footnote gives as the plant called ears of the goat (adhan al-atr). {cite:canon-ibn-sina-print-v1 p.472}
-Temperament: hot and dry, perhaps at the start of the second degree. {cite:canon-ibn-sina-print-v1 p.472}
+## Alam dan Temperamen
+Alam: Tanaman yang disebutkan di margin editor sebagai tanaman bernama telinga kambing (telinga Attar). {cite:canon-ibn-sina-print-v1 p.472}
+Temperamen: Panas dan kering, mungkin di awal derajat kedua. {cite:canon-ibn-sina-print-v1 p.472}
 
-## Actions
-Actions: it is said to dissolve irritation. {cite:canon-ibn-sina-print-v1 p.472}
+## Kata kerja dan Properti
+Kata kerja: Dikatakan dapat melarutkan iritasi. {cite:canon-ibn-sina-print-v1 p.472}
 
 ## Uses by organ
-Excretory organs: Galen tested it and found that its decoction breaks up kidney stone. Some said it helps intestinal ulcers and colic, and helps hernias. {cite:canon-ibn-sina-print-v1 p.472}
-Labelled listing on the womb, set aside for the founder's ruling: it helps pains of the womb and brings away what the womb releases. {cite:canon-ibn-sina-print-v1 p.472}
-Poisons: a measured amount taken helps against the poison of the sea hare, opium and other things; the amount is left out. {cite:canon-ibn-sina-print-v1 p.472}
+Organ buang: Galen mengujinya dan menemukan bahwa merebusnya memecah batu ginjal. Beberapa mengatakan ini membantu mengobati tukak lambung dan kolik, serta membantu hernia. {cite:canon-ibn-sina-print-v1 p.472}
+Obat ini membawa tanda di rahim dan didedikasikan untuk aturan pendiri: membantu meredakan nyeri rahim dan mengeluarkan apa yang dilepaskan rahim. {cite:canon-ibn-sina-print-v1 p.472}
+Racun: Jumlah yang dihitung untuk membantu melawan racun kelinci, opium, dan zat lainnya; jumlah tersebut tidak termasuk. {cite:canon-ibn-sina-print-v1 p.472}

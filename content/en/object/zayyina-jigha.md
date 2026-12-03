@@ -2,23 +2,23 @@
 id: object/zayyina-jigha
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps object-32), draft translation"]
-status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps object-32)", model: "Devin", run: devin-object-32, source: "Turban ornament, Mughal empire, jade and gemstones, first half of the eighteenth century; Victoria and Albert Museum 02569(IS); V&A Collections API" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/zayyina-jigha.md}
 ---
 ## Overview
-A turban ornament titled "Turban ornament", from the Mughal empire, of jade and gemstones, first half of the 18th century, dated "1700-1750" by the museum; held in the Victoria and Albert Museum, London, under accession 02569(IS) {cite:vam-collection}.
+Sebuah ornamen sorban (sorban) berjudul "Ornamen sorban" dari Kekaisaran Mughal, terbuat dari giok dan batu permata, berasal dari paruh pertama abad kedelapan belas M, yang ditanggal oleh museum (1700-1750) (1700–1750 M); disimpan di Victoria and Albert Museum di London dengan nomor pelestarian 02569(IS) {cite:vam-collection}.
 
 ## Description
-The museum record titles the piece "Turban ornament, Mughal empire, jade and gemstones, first half of the eighteenth century", and types it "Turban ornament" {cite:vam-collection}.
+Museum mencatat karya ini dengan judul 'Ornamen sorban, Kekaisaran Mughal, giok dan batu permata, paruh pertama abad kedelapan belas' (ornamen sorban, Kekaisaran Mughal, giok dan batu permata, paruh pertama abad kedelapan belas M), dan jenisnya adalah 'Ornamen sorban' (ornamen sorban). {cite:vam-collection}.
 
-The museum dates the object to "1700-1750" and gives the place of origin as "Mughal empire" {cite:vam-collection}.
+Museum ini mencatat tanggal karya ini dari tahun 1700-1750 (1700–1750 M) dan mencatat tempat produksi sebagai 'Kekaisaran Mughal' {cite:vam-collection}.
 
-The material and technique are recorded as "White nephrite jade, and gold inset with rubies, emeralds, probably topaz, with gold foil, rock crystal and pearl"; the museum notes that the pearl's source is probably a saltwater oyster (Genus: Pinctada). Measurements are recorded as "Height 19.7 cm; Width 4.6 cm" {cite:vam-collection}.
+Bahan dan teknik mencatat 'Giok nefrit putih, dan emas yang diselitkan dengan rubi, zamrud, kemungkinan topaz, dengan foil emas, kristal batu, dan mutiara' (giok nitron putih, emas yang dihiasi rubi merah, zamrud, dan mungkin topaz, dengan serpihan emas, kristal batu, dan mutiara). Museum mencatat bahwa sumber mutiara biasanya adalah tiram air asin (Genus: Pinctada); ukurannya adalah 'Tinggi 19,7 cm; Lebar 4,6 cm' (Tinggi: 19,7 cm; Lebar: 4,6 cm) {cite:vam-collection}.
 
-## Background
-The credit line reads "Given by Col. Charles Seton Guthrie" {cite:vam-collection}.
+## Latar Belakang
+Baris kredit menyebutkan "Diberikan oleh Kolonel Charles Seton Guthrie" (diberikan oleh Kolonel Charles Seton Guthrie) {cite:vam-collection}.
 
 ## Curatorial notes
-- Source read: the museum's open-access record for object O64129 / accession 02569(IS) via its API.
-- No date conflict: the repo record's made.edtf "1700/1750" matches the museum's "1700-1750"; "first half of the eighteenth century" is the museum's own phrasing and overlaps that range.
+- Sumber yang dapat dibaca: Catatan Open Museum untuk plot 02569(IS) (O64129) melalui API.
+- Tidak ada konflik sejarah: catatan data "1700/1750" (1700–1750) sesuai dengan tanggal museum; kira-kira sesuai dengan "paruh pertama abad kedelapan belas" dengan bagian bawah tetap berada di museum.

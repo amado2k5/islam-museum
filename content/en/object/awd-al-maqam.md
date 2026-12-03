@@ -2,13 +2,14 @@
 id: object/awd-al-maqam
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/awd-al-maqam.md}
 ---
 ## Overview
-A stick of tamarisk wood from the thicket, fixed in the qibla wall of the Prophet's mosque. [[person/muhammad|The Prophet]] would hold it in his hand and lean on it when he stood to pray. {cite:samhudi-wafa-al-wafa p.392-394}
+Sebuah tongkat yang terbuat dari kayu tamersak dari hutan, dipasang pada dinding qibla Masjid Nabi. [[person/muhammad|Sang Nabi]] Dia menggenggamnya di tangannya dan bersandar saat berdiri untuk berdoa. {cite:samhudi-wafa-al-wafa p.392-394}
 
-## Use
-Then he would turn right and left and say: "Straighten your rows." It was said that it was placed for him when he grew old, and another stick was attached to it. {cite:samhudi-wafa-al-wafa p.392-394}
+## Penggunaan
+Lalu dia akan memutar tangannya dan pergi sambil berkata, "Susun barisan kalian." Konon tongkat itu dipasang padanya saat dia tumbuh dewasa, dan ada tongkat lain yang terpasang padanya. {cite:samhudi-wafa-al-wafa p.392-394}
 
-## Loss and restoration
-The staff went missing in the time of [[person/umar-ibn-al-khattab|Umar]]. It was found with a man of the Ansar in Quba, who had buried it, and termites had eaten it. Umar repaired it and returned it to the mihrab. {cite:samhudi-wafa-al-wafa p.392-394}
+## Kehilangan dan Pemulihan
+Karyawan menghilang bersamaan [[person/umar-ibn-al-khattab|usia]]. Ia ditemukan bersama seorang pria dari Ansar di Quba, yang menguburkannya, dan dimakan rayap. Umar memperbaikinya dan mengembalikannya ke mihrab. {cite:samhudi-wafa-al-wafa p.392-394}

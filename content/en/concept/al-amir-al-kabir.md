@@ -1,12 +1,13 @@
 ---
 id: concept/al-amir-al-kabir
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-amir-al-kabir.md}
 ---
 
-## Origin
-The title was originally granted in the Mamluk kingdom to all those who had seniority in service and in years, so that there was a whole group of amirs each of whom was called al-amir al-kabir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 466}
+## Asal Usul
+Di Kerajaan Mamluk, gelar ini diberikan kepada siapa saja yang memiliki senioritas dalam dinas dan usia, sehingga ada sekelompok pangeran yang masing-masing disebut 'Pangeran Agung.' {cite:encyclopaedia-of-islam-2 vol. 1 p. 466}
 
-## Restriction
-In the days of Shaykhun al-'Umari (752/1352) the title was reserved for the commander-in-chief (atabak al-'asakir) of the kingdom, and from that date it became the most common title of the commander-in-chief beside that of his rank. {cite:encyclopaedia-of-islam-2 vol. 1 p. 466}
+## Istana untuk Komandan Angkatan Darat
+Selama masa pemerintahan Shaykhun al-Umari (752 H / 1352 M), gelar ini terbatas pada komandan tentara tertinggi (Atabeg al-Asakir), dan sejak saat itu gelar ini menjadi gelar paling populer bersamaan dengan pangkatnya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 466}

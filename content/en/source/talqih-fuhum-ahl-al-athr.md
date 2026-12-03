@@ -2,10 +2,12 @@
 id: source/talqih-fuhum-ahl-al-athr
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/talqih-fuhum-ahl-al-athr.md}
 ---
-## Overview
-Talqih Fuhum Ahl al-Athar by Abd al-Rahman ibn al-Jawzi (d. 597 AH), Jeed Barqi Press, Delhi, India. Secondary source, book, in Arabic. One of the sources of al-Raheeq al-Makhtum.
+
+## Ikhtisar
+"Taqih Fahum Ahl al-Athar" — Abd al-Rahman ibn al-Jawzi, Jaid Barqi Press, Delhi, India. Sumber sekunder — Buku — dalam bahasa Arab. Taqih Fahum Ahl al-Athar oleh Ibn al-Jawzi (wafat 597 H); dari sumber nektar yang disegel.
 
 ## Reliance on it
-This source is cited in 34 museum records.
+Sumber ini dikutip dalam 34 catatan museum.

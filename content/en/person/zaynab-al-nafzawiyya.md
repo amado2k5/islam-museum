@@ -2,10 +2,11 @@
 id: person/zaynab-al-nafzawiyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zaynab-al-nafzawiyya.md}
 ---
 ## Overview
-Zaynab bint Ishaq al-Nafzawiyya, who was famed for beauty and leadership, to the point that it was said she was consulted on affairs {cite:tarikh-ibn-khaldun-ibar}.
+Zainab bint Ishaq Al-Nafzawiyya, yang terkenal karena kecantikan dan kepemimpinannya, sampai-sampai dikatakan ia sering dikonsultasikan dalam urusan {cite:tarikh-ibn-khaldun-ibar}.
 
-## Marriages
-She married Luqut ibn Yusuf al-Maghrawi, amir of Aghmat. When he died in the war with the Almoravids, she married [[person/abu-bakr-ibn-umar-al-lamtuni|Abu Bakr ibn Umar]]. When he went off to the desert and appointed [[person/yusuf-ibn-tashfin|Yusuf ibn Tashfin]] as his deputy, he ceded her to him, and he married her. She advised him to show autocracy in his affairs. Ibn Khaldun describes her as his left hand in building the state of the Almoravids {cite:tarikh-ibn-khaldun-ibar}.
+## Pernikahan
+Dia menikah dengan Luqot ibn Yusuf al-Maghribawi, Emir Aghmat. Ketika dia meninggal dalam perang melawan Almoravid, dia menikah [[person/abu-bakr-ibn-umar-al-lamtuni|Abu Bakr ibn Umar]]. Ketika dia pergi ke gurun dan menunjuk [[person/yusuf-ibn-tashfin|Yusuf bin Tashfin]] Sebagai wakilnya, ia turun tahta dan menikahinya. Ia menasihatinya untuk menunjukkan tirani dalam urusannya. Ibn Khaldun menggambarkannya sebagai tangan kirinya dalam membangun negara Almoravid {cite:tarikh-ibn-khaldun-ibar}.

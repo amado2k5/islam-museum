@@ -2,14 +2,15 @@
 id: person/salama-ibn-al-mayla
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salama-ibn-al-mayla.md}
 ---
 
-## Summary
-A fighter of Juhayna who was in the cavalry of [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] on the day Mecca was conquered; he was martyred in the skirmishes of the entry into Mecca on the conquest morning {cite:ibn-hisham-saqqa 4/50}.
+## Ringkasan
+Seorang pejuang dari Juhayna berada di kavaleri [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] Pada hari invasi Mekah; ia menjadi martir dalam bentrokan kecil saat memasuki Mekah pada pagi hari penaklukan {cite:ibn-hisham-saqqa 4/50}.
 
-## His martyrdom
-Salama ibn al-Mayla' was struck down in the al-Khandama clash and the skirmishes at Mecca's lower end, and was among the three Muslim martyrs of the conquest day, with Kurz ibn Jabir and Khunays ibn Khalid {cite:ibn-hisham-saqqa 4/50}.
+## Martirnya
+Salamah ibn al-Ma'il tewas dalam bentrokan di al-Khandama dan bentrokan di tepi bawah Mekah. Ia termasuk di antara tiga syuhada Muslim pada hari penaklukan, bersama Kurz ibn Jabir dan Khanais ibn Khalid {cite:ibn-hisham-saqqa 4/50}.
 
 ## For young visitors
-A Muslim fighter of the tribe of Juhayna who was among the horsemen who entered Mecca on the conquest morning and was martyred there.
+Seorang pejuang Muslim dari suku Juhayna termasuk di antara ksatria yang memasuki Mekah pada pagi hari penaklukan dan menjadi martir di sana.

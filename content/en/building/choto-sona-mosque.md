@@ -2,20 +2,15 @@
 id: building/choto-sona-mosque
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/hasan-mosque-architecture-pre-mughal-bengal-1979, printed pp. 160-162"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/choto-sona-mosque.md}
 ---
 ## Overview
-The Small Golden Mosque, which Ravenshaw called "the gem of Gaur", stands in the southernmost quarter of the city, on the east side of the Nawabganj road in the area known as Firuzpur, a little over a mile south of the Kotwali Gate. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 160} Its name comes from the gilding of its ornament, of which Creighton and Cunningham saw remains on the mihrab wall. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 160} It is also called the Khwaja's mosque, and on the strength of an undated inscription it is ascribed to Wali Muhammad in the reign of Husain Shah. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 160}
+Masjid emas kecil, yang disebut Ravenshu sebagai 'Permata Ghor,' terletak di ujung selatan kota, di sebelah timur Jalan Nawab Ganj, di distrik yang dikenal sebagai Firozpur, lebih dari satu mil di selatan Bab Kotwali. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 160} Namanya berasal dari banyaknya hiasan emas, dan Creighton serta Cunningham melihat sisa-sisanya di dinding altar. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 160} Masjid ini juga disebut 'Masjid Khawaja,' dan dikaitkan dengan Wali Muhammad pada masa pemerintahan Hussein Shah berdasarkan prasasti tanpa tanggal. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 160}
 
-## The building
-It is an oblong 82 by 52½ feet outside and 70 feet 4 inches by 40 feet 9 inches inside, 20 feet high, planned like the earlier [[building/darasbari-mosque|Darasbari mosque]]: a central nave 14 feet 5 inches wide divides it into northern and southern halls. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 160} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 161} Three four-sided Bengali *chau-chala* roofs, their decoration copied from bamboo framework, cover the nave, and each side hall has six hemispherical domes. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 161} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 162} It is entered by five cusped pointed arches on the east and three doors on each side; at the north-west a two-storeyed porch leads to the women's gallery, carried on slender black basalt pillars. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 162}
+## Bangunannya
+Sebuah struktur persegi panjang berukuran 82 × 52,5 kaki di luar dan 70 kaki 4 inci di dalam × 40 kaki 9 inci, dengan tinggi 20 kaki, menyerupai proyeksinya [[building/darasbari-mosque|Masjid Darsbari]] Yang tertua di antaranya: portiko tengah selebar 14 kaki 5 inci, terbagi menjadi dua aula, satu utara dan satu selatan. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 160} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 161} Portiko tengah ditutupi oleh tiga langit-langit Bengali dengan empat sisi (jojala) yang dihiasi dengan dekorasi struktur bambu, dan setiap aula samping ditutupi oleh enam kubah hemisfer. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 161} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 162} Dari timur, lima lengkungan runcing dengan lobus masuk, dan dari utara dan selatan tiga pintu di setiap sisi, dan di sudut barat laut terdapat portiko dua lantai yang mengarah ke sayap wanita yang didukung oleh kolom ramping dari basal hitam. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 162}
 
-## Later history
-The qibla wall with its six carved mihrabs fell in the earthquake of 1897 and has been rebuilt by the Archaeological Department since 1900. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 162} A mihrab from the mosque is in the Royal Scottish Museum in Edinburgh, the subject of an appendix to the book. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 contents}
+## Nasibnya
+Tembok qibla dengan enam ceruk ukiran runtuh akibat gempa bumi tahun 1897, dan Departemen Antik membangunnya kembali sejak tahun 1900. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 162} Museum Royal Scottish di Edinburgh menyimpan lengkungan di dalamnya, yang dibahas dalam buku tersebut dalam lampiran. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 contents}

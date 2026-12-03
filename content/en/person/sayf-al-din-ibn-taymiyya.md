@@ -2,10 +2,11 @@
 id: person/sayf-al-din-ibn-taymiyya
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sayf-al-din-ibn-taymiyya.md}
 ---
 ## Overview
-Sayf al-Din Ibn Taymiyya, khatib of Harran and son of its khatib al-Fakhr; he heard there from his father Fakhr al-Din, from 'Abd al-Qadir al-Ruhawi and others, travelled to Baghdad where he heard Ibn Sukayna, Ibn Tabrazad and others, and took fiqh from Ghulam Ibn al-Muni. {cite:shadharat-dhahab p. 205}
+Sayf al-Din ibn Taymiyyah, pendakwah Harran dan putra pendakwahnya al-Fakhr; ia mendengar di sana dari ayahnya Fakhr al-Din, Abd al-Qadir al-Rahawi, dan lainnya. Ia pergi ke Baghdad di mana ia mendengar Ibn Sukayna, Ibn Tabarzad, dan lainnya, serta mempelajari hukum dari Ghulam ibn al-Muni. {cite:shadharat-dhahab p. 205}
 
-## His chair
-He returned to Harran and took his father's place after his death — preaching, exhorting, teaching and giving tafsir from the chair in the congregational mosque; Ibn Hamdan said he was a khatib of counsel, a chief, firm and sober-minded. His works include the Zawa'id supplementing his father's tafsir and Ihda' al-qurb ila sakini'l-turb. {cite:shadharat-dhahab p. 205}
+## kursi
+Ia kembali ke Harran dan menggantikan ayahnya setelah kematiannya — ia berkhotbah, mendorong, mengajar, dan memberikan interpretasi dari kursi masjid kongregasi; Ibn Hamdan mengatakan ia adalah pengkhotbah penasihat, presiden, tegas, dan seimbang. Karya-karyanya mencakup karya-karya tambahan yang melengkapi interpretasi ayahnya dan "Cahaya kedekatan kecuali penghuni musik." {cite:shadharat-dhahab p. 205}

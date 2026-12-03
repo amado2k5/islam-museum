@@ -2,10 +2,11 @@
 id: place/sk-dar
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/sk-dar.md}
 ---
 ## Overview
-Üsküdar is a district of Istanbul on the Asian shore of the Bosporus; older and European sources call it Chrysopolis or Scutari. No Arabic source on it was read for this page, so it keeps to what the German gazetteer records.
+Üsküdar adalah sebuah wilayah di Istanbul yang terletak di pesisir Asia Bosphorus; sumber Eropa yang lebih tua menyebutnya Chrysopolis atau Skotari. Tidak ada sumber Arab yang membacanya untuk halaman ini, sehingga catatan Jerman tetap tersimpan.
 
 ## In the iDAI.gazetteer
-The iDAI.gazetteer lists this place under no. 2234942 as a populated place, with the preferred name «Üsküdar». Its parent in the hierarchy is the administrative unit «Istanbul (Provinz)». Among its recorded names are «Chrysopolis», «Scutari» and «Skutari», and a Russian form, and it links the place to GeoNames no. 738329, to Pleiades no. 520995 and to the German National Library authority record 4122696-3. {cite:idai-gazetteer 2234942}
+Situs web iDAI.gazetteer mencantumkan tempat ini dengan nomor 2234942 sebagai tempat berpenduduk, dengan nama yang lebih disukai 'Üsküdar.' Unit induk dalam hierarki adalah unit administratif 'Istanbul (Provinci).' Di antara nama terdaftarnya adalah 'Chrysopolis,' 'Skotari,' dan 'Skotari,' serta bentuk Rusia, yang menghubungkan tempat ini dengan geom nomor 738329, Pleiades nomor 520995, dan Registri Perpustakaan Nasional Jerman 4122696-3. {cite:idai-gazetteer 2234942}

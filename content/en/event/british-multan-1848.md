@@ -2,13 +2,14 @@
 id: event/british-multan-1848
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/british-multan-1848.md}
 ---
 ## Overview
-In 1845 the British began their campaign against the disintegrating Sikh state in the Panjab; after an assault in Multan on two British officers in 1848, the city was occupied and annexed with the rest of the province in 1849 {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+Pada tahun 1845, Inggris memulai kampanye mereka melawan negara Sikh yang terpecah di Punjab; setelah serangan di Multan terhadap dua perwira Inggris pada tahun 1848, kota ini diduduki dan dianeksasi bersama dengan seluruh provinsi pada tahun 1849 {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## Under British rule
-Under British rule Multan served at different times as a divisional or district centre; in Pakistan it became the capital of a division covering the districts of Multan, Jhang, Lyallpur and Montgomery {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+## Di bawah pemerintahan Inggris
+Di bawah pemerintahan Inggris, Multan pada berbagai waktu berfungsi sebagai pusat regional atau regional; di Pakistan, Multan menjadi ibu kota pembagian yang mencakup wilayah Multan, Jhang, Lialpur, dan Montgomery {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## The city's image
-Since that era Multan has stood as a great provincial city of the southern Panjab; travellers had long quoted the couplet: "Four are the choice things of Multan: dust, beggars, heat and graveyards" {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+## Gambar Kota
+Sejak era itu, Multan telah menjadi kota regional besar di Punjab selatan; para pelancong telah lama mengutip puisi puisi: "Empat hal terpilih di Multan: debu, pengemis, panas, dan kuburan." {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.

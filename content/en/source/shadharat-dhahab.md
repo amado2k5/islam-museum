@@ -2,10 +2,12 @@
 id: source/shadharat-dhahab
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/shadharat-dhahab.md}
 ---
-## Overview
-Shadharat al-Dhahab fi Akhbar Man Dhahab by Ibn al-Imad al-Hanbali, Shihab al-Din Abu al-Falah Abd al-Hayy ibn Ahmad al-Akari al-Hanbali al-Dimashqi, known as Ibn al-Imad (d. 1089 AH). Digitised scans from the local al-Hasad library, read by automated OCR (Apple Vision), covering volume three (350–500 AH) and volumes seven and eight (about 800–1000 AH). Primary source, book, in Arabic.
+
+## Ikhtisar
+"Shadharat al-Dhahab fi Akhbar Man Dhahab" — Ibn al-Imad al-Hanbali. Sumber primer — Buku — dalam bahasa Arab. Shadharat al-Dhahab fi Akhbar Man Dhahab oleh Abu al-Falah Abd al-Hayy Ahmad ibn Muhammad al-Akri al-Hanbali al-Dimashqi, dikenal sebagai Ibn al-Imad (wafat 1089 H); survei perpustakaan Al-Hassad lokal dilakukan dengan pembacaan otomatis dalam Apple Vision dan mencakup bagian ketiga (350–500 H) serta jilid ketujuh dan kedelapan (sekitar 800–1000 H).
 
 ## Reliance on it
-This source is cited in 287 museum records.
+Sumber ini dikutip dalam 287 catatan museum.

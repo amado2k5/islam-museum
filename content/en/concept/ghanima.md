@@ -2,22 +2,29 @@
 id: concept/ghanima
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ghanima.md}
 ---
-## Summary
-For [[person/rashid-rida|Muhammad Rashid Rida]], the ghanima is what Muslims take of movable property in a war against unbelievers by force. A fifth of it is set aside: its share belongs to God and the Messenger, to the near kin, the orphans, the needy and the traveller; the rest goes to those who fought for it. {cite:tafsir-manar-v10 p.4} {cite:tafsir-manar-v10 p.5}
+## Ringkasan
+Booty sudah di [[person/rashid-rida|Mohammad Rashid Reda]] Apa yang diambil secara paksa Muslim dari barang bergerak dalam perang melawan kafir. Pajak itu dikenakan pajak, sehingga seperlima darinya untuk Allah, Rasulullah, kerabat, anak yatim, yang miskin, dan pengelana, dan sisanya untuk yang berhasil. {cite:tafsir-manar-v10 p.4} {cite:tafsir-manar-v10 p.5}
 
-## The difference from the fay
-Rida sets out the views of the linguists and jurists on the difference between the ghanima and the [[concept/fay|fay]], the nafl and the salab, and then prefers a legal definition: the ghanima is what is taken through fighting, and the fay is what is taken from the property of combatants without the coercion of war, which according to the majority is for the general public interest of Muslims. {cite:tafsir-manar-v10 p.4}
+## Perbedaan antara itu dan Fa'i
+Reza menyajikan pandangan para ahli bahasa dan ahli hukum tentang perbedaan antara harta rampasan dan [[concept/fay|Al-Fay'a]] Nafl dan rampasan, maka definisi hukum lebih disukai: rampasan perang diambil dari pertempuran, dan 'fay' adalah apa yang diambil dari kekayaan para pejuang tanpa mengatasi perang. Menurut mayoritas, itu demi kepentingan komunitas Muslim umum. {cite:tafsir-manar-v10 p.4}
 
-## Related categories
-Rida describes the nafl as a special gift to a fighter from the ghanima over and above his share, and the salab as what is stripped from a slain enemy on the battlefield, and the safi, which the Prophet could set aside for himself. He notes that al-Shafi'i limited the salab to weapons of war. {cite:tafsir-manar-v10 p.4}
+## Item tambahan
+Ia menyebutkan persembahan rampasan secara sukarela kepada pejuang sebagai hadiah khusus dari rampasan selain bagiannya, dan rampasan, yang diambil dari yang gugur dalam pertempuran, dan safi yang seharusnya dipilih oleh Nabi. Disebutkan bahwa Al-Shafi'i menetapkan rampasan sebagai alat perang. {cite:tafsir-manar-v10 p.4}
 
-## The first ruling at Badr
-According to Rida, the majority hold that the verse on the fifth was revealed at the battle of Badr, and that the division of the spoils began there. Rida sets out the disagreement of the historians: some said the ruling was established on the day of Qurayza, and others said it was not clearly stated until the spoils of Hunayn. Ibn Ishaq related a report about the expedition of Abdullah ibn Jahsh two months before Badr. Rida presents al-Subki's view that the surah of al-Anfal was revealed about Badr and its spoils, then notes what appears to him: that the verse on dividing the spoils came after the spoils had been shared equally. He presents Ibn Hajar's view that the verse of al-Anfal explained the destination of the fifth, not the origin of its legitimacy. {cite:tafsir-manar-v10 p.5}
+## Aturan pertama dalam Pertempuran Badr
+Mayoritas, menurut Rida, berpendapat bahwa ayat lima diwahyukan selama Pertempuran Badr dan pembagian rampasan dimulai di sana. Ridha menunjukkan perbedaan pendapat di antara para ulama mengenai hal ini: beberapa mengatakan bahwa keputusan itu dibuat pada hari Quraiza, yang lain mengatakan bahwa itu tidak secara eksplisit ditetapkan kecuali dalam rampasan Hunayn. Ibn Ishaq menyebutkan sebuah riwayat tentang ekspedisi Abdullah ibn Jahsh dua bulan sebelum Badr. Ridha menolak pandangan al-Subki bahwa Surah Al-Anfal diwahyukan selama Badr dan rampasannya, lalu menyebutkan apa yang tampaknya baginya bahwa ayat tentang pembagian rampasan muncul setelah rampasan dibagi secara merata, dan dia menyajikan pandangan Al-Hafiz Ibn Hajar bahwa ayat Al-Anfal menjelaskan penggunaan khum, bukan legitimasi aslinya. {cite:tafsir-manar-v10 p.5}
 
-## A note on the report
-Rida gives the report of Ali about the old she-camel from the fifth, and holds that it shows the spoils of Badr included a fifth. He presents Ibn Hajar's attempt to reconcile the two reports. {cite:tafsir-manar-v10 p.5}
+## Catatan tentang novel
+Ridha menyajikan hadis Ali dalam lima buku yang hampir sama, dan percaya bahwa itu menunjukkan bahwa ada lima rampasan Badr, dan keberhasilan hafiz Ibn Hajar menyajikan dua riwayat tersebut. {cite:tafsir-manar-v10 p.5}
+
+
+## Distribusi hasil rampasan menurut penulis
+Rampasan yang dipindahkan dibagi menjadi seperlima dan empat perlima dibagi di antara para penakluk, dengan orang menerima satu bagian dan ksatria mendapat dua atau tiga anak panah, menurut para ahli hukum yang berbeda {cite:usul-iqtisad-islami-0660 p. 217}. Seperlima sisanya sedang dipertimbangkan untuk redistribusi. {cite:usul-iqtisad-islami-0660 p. 217}.
+
+Rampasan adalah kompensasi atas pertempuran dan bencana di dalamnya, bukan atas biaya yang ditanggung pejuang. "Siapa pun yang membunuh tentara berhak mengambilnya" adalah masalah perselisihan apakah itu undang-undang umum atau kebijakan khusus. Lima perlima dari umur rampasan itu seperti rampasan {cite:usul-iqtisad-islami-0660 p. 217}.
 
 ## For Scholars
-Ghanima, in Islamic jurisprudence, is property taken from the polytheists in war by force; for some scholars it is broader than 'spoils' and for others narrower. Sura al-Anfal fixes its division: 'Know that whatever you take as spoils, one fifth is for God, the Messenger, near kin, orphans, the needy and the wayfarer' — the jurists split that fifth among these heads and gave four fifths to the fighters: three shares to a horseman and one to a footman for the majority. The fiqh books record detailed rulings: Khalid ibn al-Walid's share at Mu'tah, the division of the Hunayn spoils at al-Ji'rana, the gradation of shares, and the imam's power to grant extra awards before division for merit. Immovable and movable property, animals and weapons all fall within it, while what came without fighting — like jizya and kharaj — counts as fay' instead.
+Dalam fiksi Islam, rampasan adalah uang yang diambil Muslim dari para politeis dalam perang dengan kekerasan dan kekerasan, dan menurut beberapa ulama lebih umum daripada rampasan menurut beberapa ulama dan lebih spesifik menurut yang lain. Ia disebutkan dalam Surah Al-Anfal pembagian dirinya ([[passage/quran-8-41|Al-Anfal 41]]), jadi para ahli hukum membagi lima kategori tersebut dan empat per lima untuk para pejuang — ksatria menerima tiga anak panah dan orang tersebut memiliki satu bagian menurut mayoritas. Buku hukum menyebutkan keputusan rinci: bagian Khalid ibn al-Walid dalam Mu'tah, pembagian rampasan Hunayn dalam Ja'ranah, perbedaan antara anak panah, dan izin Imam untuk melakukan tanfil sebelum membaginya kepada yang terbaik. Ini mencakup properti, barang bergerak, ternak, dan senjata, serta mengecualikan apa yang ada di pasar tanpa pertempuran, seperti jizya dan kharaj.

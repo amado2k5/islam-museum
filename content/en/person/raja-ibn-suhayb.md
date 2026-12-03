@@ -2,12 +2,12 @@
 id: person/raja-ibn-suhayb
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b92, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/392" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/raja-ibn-suhayb.md}
 ---
-## Summary
-Abu Ghassan Raja' ibn Suhayb al-Jurwani, one of those who turned away from the base world and left it. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 670, sequence 671, on page 392. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}
+## Ringkasan
+Abu Ghassan Raja' ibn Suhaib al-Jarwani, salah satu dari mereka yang menjauh dari dunia dunia dan meninggalkannya. [[person/abu-nuaym-al-asbahani-ahmad|Abu Ya]] Dia memberinya pemberitahuan di volume sepuluh [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], nomor cetak 670, seri 671, pada halaman 392. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}
 
-## The world as a road
-He used to say: how good a house the world is as a road to Paradise; whoever takes the world as a road does not stop at what is in it. The world is the road of the wise, who gained their souls in it and departed from it. The heading gives his father's name as Suhayb; the body of the notice reads it as Husayb in the scan, and the heading reading is used here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}
+## Dunia sebagai Jalan
+Ia biasa berkata: Betapa indahnya rumah bagi dunia sebagai jalan menuju surga; siapa pun yang mengambil dunia sebagai jalan tidak berhenti pada apa yang ada di dalamnya. Dunia adalah jalan orang bijak yang telah mengambil alih dan menjauhkan diri darinya. Judul menyebut nama ayahnya sebagai Sahib; teks pengumuman juga menyebut nama Haseeb dalam gambar, dan pembacaan judul digunakan di sini. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}

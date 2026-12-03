@@ -2,22 +2,16 @@
 id: person/savshafan-khwarazmshah
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/ismoilov-xorazmshohlar-tangalari-2025 scan pp. 34–36"
-  translator_of: content/ar/person/savshafan-khwarazmshah.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/savshafan-khwarazmshah.md}
 ---
-## Summary
-Savshafan (also given as Shavshafar) was an Afrighid Khwarazmshah. The author reports from al-Biruni's list, in Sachau's edition, that Shavshafar son of Azkajamuk came to the throne in the mid-eighth century, which Vainberg confirmed, and from Chinese sources that the Khwarazmshah Savshafan sent an envoy to China in 751. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 35}
+## Ringkasan
+Saushfen (yang namanya juga disebut sebagai Shaocheffer) adalah seorang Khwarazmshah dari bangsa Afrika. Penulis mengutip daftar Al-Biruni menurut edisi Zachau bahwa Shaushfer putra Azkajmuk naik takhta pada pertengahan abad kedelapan, dan Feinberg mengonfirmasi hal ini. Menurut sumber Tiongkok, Khwarazmshah Saushfen mengirim duta besar ke Tiongkok pada tahun 751 M. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 35}
 
-## His coins
-- His drachms are Vainberg's type "GV"; their chief feature is that his name is written on the obverse in Sogdian, read "Shavshparn" by Livshits, and on the reverse in Old Khwarezmian, "ruler king Savshafan". {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 35}
-- A. V. Kuznetsov divided his silver drachms into four groups differing in details of the image; in the fourth a cross stands behind the king's bust, and around the horseman on the reverse are a crescent, a star, a sun and a fish; they weigh about 3.1 g. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 35} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 36}
-- His copper coins are type "GV/9a"; the largest known weighs 5.50 g. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 36}
+## uangnya
+- Drachma di Füinberg bergaya 'GV', dan ciri paling menonjol adalah namanya tertulis di wajah dalam bahasa Sogdian, yang dibaca Lefschitz sebagai 'Schuszburn,' dan di bagian belakang dalam algoritma lama 'Ruler King Sauschven.' {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 35}
+- Peneliti Kuznetsov membagi dracha perak menjadi empat kelompok yang berbeda dalam elemen gambar; kelompok keempat menampilkan simbol salib di belakang gambar raja, dan di sekitar punggung ksatria terdapat bulan sabit, bintang, matahari, dan ikan dengan berat sekitar 3,1 gram. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 35} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 36}
+- Koin tembaganya adalah tipe 'GV/9a', dengan koin terbesar yang diketahui adalah 5,50 g. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 36}
 
-The author places before him another king, Shavat, read by V. Artev on coins formerly attributed to Savshafan. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 34}
+Di hadapannya, penulis menempatkan raja lain bernama Shavat, yang dibacakan oleh peneliti Artiev, pada koin yang dikaitkan dengan Sauschven. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 34}

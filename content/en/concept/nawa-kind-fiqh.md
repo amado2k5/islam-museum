@@ -2,14 +2,15 @@
 id: concept/nawa-kind-fiqh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/nawa-kind-fiqh.md}
 ---
-## Summary
-Naw' in the lexical sense is a kind or class; al-Jurjani defined it as a term for many different things by their individuals. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16665}
+## Ringkasan
+'Nu' dalam arti leksikal adalah sebuah tipe atau kelas; Jurjanis mendefinisikannya sebagai istilah untuk banyak hal berbeda oleh anggotanya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16665}
 
-## Its effect on zakat
-If livestock is of one kind, zakat is taken from that kind; most jurists allow substituting a sheep for a goat and the reverse, taking value into account, while the Hanafis forbid it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16666}
-If the kinds differ, the Hanbalis and the sounder Shafi'i view let the owner give what he chooses, proportioned by value, while the Hanafis join the kinds together. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16666} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16667}
+## Dampaknya terhadap Zakat
+Jika ternak adalah jenis yang sama, zakat diambil dari jenis tersebut; sebagian besar ahli hukum mengizinkan pertukaran domba dengan kambing dan sebaliknya dengan nilai yang dihitung, sementara Hanafi melarang hal ini. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16666}
+Jika jenisnya berbeda, Hanbalis dan pandangan Shafi'i yang lebih berkelanjutan memungkinkan pemilik memberikan apa yang mereka pilih sesuai nilai, sementara Hanafi menggabungkan tipe-tipe tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16666} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16667}
 
-## Crops and money
-Kinds of fruit and crops are joined to complete the threshold; joining gold and silver is disputed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16667}
+## Tanaman dan uang
+Jenis buah dan tanaman saling terkait untuk melengkapi ambang batas; emas dan perak diperdebatkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16667}

@@ -2,31 +2,32 @@
 id: person/waris-ali-shah
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/waris-ali-shah.md}
 ---
 
 # Waris Ali Shah
 
-## Summary
+## Ringkasan
 
-Sayed Waris Ali Shah (1817–1905) was an Indian Sufi saint of Dewa, Barabanki, and the founder of the Warsi Sufi order.{cite:wikipedia-waris-ali-shah-en} The Urdu article gives his birth in 1232 AH (1817) at Dewa Sharif and likewise names him founder of the Warsiyya silsila.{cite:wikipedia-waris-ali-shah-ur}
+Artikel ini ditulis dari sumber bahasa Inggris dan Urdu; tidak ada artikel Arab di Wikipedia tentang Warith Ali Shah. Syed Waris Ali Shah (1817–1905) adalah seorang Sufi India dari Dewa di Barh Banki, dan pendiri tarekat Sufi turun-temurun.{cite:wikipedia-waris-ali-shah-en} Artikel dalam bahasa Urdu menyebutkan kelahirannya pada tahun 1232 H, yang bertepatan dengan tahun 1817 M, di Diwa Sharif, dan bahwa ia adalah pendiri dinasti turun-temurun.{cite:wikipedia-waris-ali-shah-ur}
 
-## Early life
+## Masa kecilnya
 
-His father was Sayed Qurban Ali Shah, whose tomb is also at Dewa.{cite:wikipedia-waris-ali-shah-en} From an early age he showed an inclination for a religious life, and the Urdu article describes him as a child of unusual understanding in religious matters.{cite:wikipedia-waris-ali-shah-en}{cite:wikipedia-waris-ali-shah-ur}
+Ayahnya, Syed Qurban Ali Shah, juga memiliki makam di Diwa.{cite:wikipedia-waris-ali-shah-en} Sejak kecil, ia menunjukkan kecenderungan terhadap kehidupan religius, dan artikel dalam bahasa Urdu menggambarkannya memiliki pemahaman yang tidak biasa tentang masalah keagamaan di masa mudanya.{cite:wikipedia-waris-ali-shah-ur}
 
-## Discipleship and the Warsi order
+## Magang dan metodenya
 
-As a boy he attached himself to Khadim Ali Shah, a dervish of Golaganj, Lucknow, and remained with him until the latter's death in 1832–33, when Waris Ali Shah was sixteen years old.{cite:wikipedia-waris-ali-shah-en} The Urdu article states the relationship in its full form: he became Khadim Ali Shah's murid in boyhood and remained his murid and khalifa until the shaykh's death, and his own affiliation was with the Qadiri and Chishti schools of Sufism, standing in the traditional Chishti silsila.{cite:wikipedia-waris-ali-shah-ur} He travelled widely, especially to Europe and the West, and admitted people to his spiritual order; he had a liberal view and permitted his followers to follow Sufism without changing their names or their religion on accepting his guidance.{cite:wikipedia-waris-ali-shah-en} His followers were drawn from several faiths, and among his disciples the articles name the poet Bedam Shah Warsi and the Barabanki landowner and pan-Islamist politician Mushir Husain Qidwai.{cite:wikipedia-waris-ali-shah-en} His sayings were collected by his follower Khuda Bakhsh Sheikh in the Malfuzat, and the same follower's Tohmat-ul-Asfiya is his biography.{cite:wikipedia-waris-ali-shah-en}
+Di masa mudanya, ia menemani pelayan Ali Shah, Darwish Gulgang, di Lucknow, dan tinggal bersamanya hingga kematian Sheikh pada tahun 1832–33 saat ia berusia enam belas tahun.{cite:wikipedia-waris-ali-shah-en} Artikel Urdu tersebut secara lengkap menggambarkan hubungan tersebut: di masa mudanya, ia menjadi murid pelayan Ali Shah dan tetap menjadi murid serta penerusnya hingga wafat. Ia berafiliasi dengan mazhab Qadiri dan Jashti dalam Sufisme, berdiri dalam tarekat tradisional Jashti.{cite:wikipedia-waris-ali-shah-ur} Ia banyak bepergian, terutama ke Eropa dan Barat, serta memperkenalkan jalan spiritualnya kepada orang-orang; ia memiliki pandangan yang toleran, memungkinkan para pengikutnya mempraktikkan Sufisme tanpa mengganti nama atau agama mereka.{cite:wikipedia-waris-ali-shah-en} Pengikutnya berasal dari berbagai agama, dan di antara murid-muridnya yang terkenal adalah penyair Bidam Shah al-Warthi dan reformis politik Mushir Hussein Qaddwaei.{cite:wikipedia-waris-ali-shah-en} Para pengikutnya mengumpulkan perkataannya dalam "Al-Malfuzat," dan pengikutnya Khuda Bakhsh, sang Sheikh, menulis biografinya dalam "Tuhfat al-Asfiya."{cite:wikipedia-waris-ali-shah-en}
 
-## Travels
+## Perjalanannya
 
-He went to Mecca for pilgrimage many times.{cite:wikipedia-waris-ali-shah-en} During his travels in Europe he visited the Sultan of Turkey and Otto von Bismarck in Berlin, and he may also have travelled to England and had an audience with Queen Victoria.{cite:wikipedia-waris-ali-shah-en}
+Ia telah melaksanakan Haji di Mekah berkali-kali.{cite:wikipedia-waris-ali-shah-en} Selama perjalanannya ke Eropa, ia mengunjungi Sultan Turki dan Otto von Bismarck di Berlin, dan mungkin juga pernah pergi ke Inggris untuk bertemu Ratu Victoria.{cite:wikipedia-waris-ali-shah-en}
 
-## Death and legacy
+## Kematian dan dampaknya
 
-He died in 1905 at Dewa — on 7 April 1905 by the English article, which equates it with 1 Safar 1323 AH, and on 29 Muharram 1323 AH (5 April 1905) by the Urdu article — and his shrine is at Dewa.{cite:wikipedia-waris-ali-shah-en}{cite:wikipedia-waris-ali-shah-ur} The death anniversary of his father, the Dewa Mela, is observed in October–November and attended by nearly a million Muslims and Hindus, and another annual fair is held at his own tomb on 1 Safar.{cite:wikipedia-waris-ali-shah-en} Wikidata records his birth in 1817 and death in 1905 at Dewa.{cite:wikidata-waris-ali-shah}
+Ia meninggal pada tahun 1905 di Diwa — pada 7 April menurut artikel bahasa Inggris, yang menempatkannya sebagai yang pertama dari Safar 1323 H, dan pada 29 Muharram 1323 AH (5 April 1905) menurut artikel Urdu — dan makamnya berada di Diwa.{cite:wikipedia-waris-ali-shah-en}{cite:wikipedia-waris-ali-shah-ur} Peringatan kematian ayahnya, yang dikenal sebagai 'Dewa Mela,' dirayakan pada bulan Oktober dan November dan dihadiri oleh sekitar satu juta umat Muslim dan Hindu, serta festival tahunan lainnya diadakan di makamnya pada tanggal pertama Safar.{cite:wikipedia-waris-ali-shah-en}
 
-## References
+## Referensi
 
 {{cite:wikipedia-waris-ali-shah-en}} {{cite:wikipedia-waris-ali-shah-ur}} {{cite:wikidata-waris-ali-shah}}

@@ -2,9 +2,12 @@
 id: concept/hubb-fi-allah
 lang: en
 source_lang: ar
-translators:
-  - { name: "Devin (SWE-2 Medium)", role: machine }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hubb-fi-allah.md}
 ---
 
-## Summary
-Love for God's sake is loving a brother for God's countenance rather than kinship or worldly benefit. Among the seven shaded by God are "two people who loved each other in God, gathering and parting upon it" {cite:sahih-al-bukhari 660}, and Sahih Muslim records "whoever loves for God, hates for God, gives for God and withholds for God has completed faith" {cite:sahih-muslim}. Malik's Muwatta devotes a chapter to mutual love {cite:muwatta-malik}.
+## Ringkasan
+Kasih demi Allah adalah ketika seorang percaya mengasihi saudaranya demi Allah, bukan demi kekerabatan atau keuntungan duniawi. Dilaporkan bahwa di antara tujuh orang yang dibayangi Allah adalah "dua orang yang saling mengasihi demi Allah, yang telah berkumpul dan memisahkan diri dari-Nya." {cite:sahih-al-bukhari 660}, dan dalam Sahih Muslim: 'Siapa yang mencintai Allah, membenci Allah, memberi untuk Allah, dan menahan untuk Allah, telah sepenuhnya beriman.' {cite:sahih-muslim}. Beberapa sarjana menganggapnya sebagai ikatan iman yang paling kuat; dan dalam Muwatta karya Malik terdapat bab tentang cinta {cite:muwatta-malik}.
+
+## In the Encyclopedia of Islamic Content
+Kartu ini membuat cinta demi Tuhan dan kebencian demi Tuhan sebagai bukti kebenaran iman dan salah satu cabang terpentingnya. Kartu ini mendefinisikan kasih demi Tuhan sebagai seseorang yang mengasihi saudara Muslimnya karena dia Muslim monoteistik yang taat kepada Tuhan. {cite:islamenc 114/22387}

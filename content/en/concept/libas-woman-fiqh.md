@@ -2,23 +2,24 @@
 id: concept/libas-woman-fiqh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/libas-woman-fiqh.md}
 ---
-## Summary
-Libas is what covers the body; its plural is albisa and lubus. Husband and wife are each a garment for the other, as the surah of the Cow says (verse 187), without quoting the text here {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13563}. Zina, adornment, is wider than libas {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13563}.
+## Ringkasan
+Pakaian adalah yang menutupi tubuh; jamaknya adalah 'albasa' dan 'labs'; suami dan istri masing-masing mengenakan pakaian untuk yang lain, seperti yang disebutkan dalam Surah Al-Baqarah (ayat 187) tanpa mengutip teksnya di sini {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13563}. Dan hiasan lebih luas dari sekadar pakaian {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13563}.
 
-## The duty
-The jurists agree that a woman must wear what covers all her nakedness, on the verse of the surah of Light (verse 31) and its sense of covering {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13563} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13564}. What cannot be concealed, like the veil over the head and the lower hems, is excused; a hadith tells how Asma came to the Prophet in thin clothes, and he turned away and pointed to the face and hands {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13564}.
+## Putusan yang Diwajibkan
+Para ahli hukum sepakat bahwa seorang wanita harus mengenakan sesuatu yang menutupi seluruh bagian pribadinya, berdasarkan ayat dalam Surah An-Nur (ayat 31) dan kesopanan yang diperlukan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13563} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13564}; dan bahwa apa yang muncul dari mereka yang tidak dapat disembunyikan bukanlah masalah, seperti kerudung dan pakaian terendah. Disebutkan dalam hadits Aisha bahwa Asma masuk ke Nabi dengan pakaian tipis, tetapi ia berpaling, menunjuk wajah dan tangan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13564}.
 
-## Clothing that shows the form or lets light through
-A woman's clothing may uncover the nakedness, or cover it but show its shape; in both cases it is not lawful. Whether it shows the colour of the skin depends on whether it is before the husband or strangers, and inside or outside prayer {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13564}.
+## Pakaian yang mendefinisikan atau menyembuhkan
+Pakaian wanita dapat memperlihatkan atau menutupi bagian pribadinya, tetapi menggambarkan ukuran tubuhnya, yang dalam kedua kasus tidak diperbolehkan; jika memperlihatkan warna kulit, berbeda tergantung apakah itu di depan suami atau orang asing, atau saat berdoa atau di luar {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13564}.
 
-## Clothing woven with gold and silver
-A woman may wear clothing woven with gold or silver, for need or otherwise, much or little, on the hadith that the Prophet made gold and silk lawful for the women of his community and forbade them to its men {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13564}.
+## Pakaian yang ditenun dari emas dan perak
+Diperbolehkan bagi seorang wanita mengenakan pakaian yang ditenun dari emas dan perak, baik karena kebutuhan maupun tidak, baik banyak atau sedikit. Mereka mengutip hadis Abu Musa: Emas dan sutra diperbolehkan bagi perempuan bangsaku dan dilarang bagi laki-laki mereka {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13564}.
 
-## Women imitating men and the reverse
-A woman may not wear clothing specific to men, on the hadith that God cursed men who imitate women and women who imitate men {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13564} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13565}. The Shafi'is hold that dress is judged by the custom of each region {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13565}.
+## Wanita mirip dengan pria dan sebaliknya
+Dilarang bagi wanita mengenakan pakaian khusus untuk pria, karena hadits mengutuk pria yang meniru wanita dan wanita yang meniru pria {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13564} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13565}. Al-Shafi'i mengatakan bahwa pelajaran ada pada seragam kedua jenis; saya tahu masing-masing pihak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13565}.
 
-## Clothing before a suitor, in mourning, in prayer and in ihram
-The woman being courted is a stranger to the suitor, so she covers all her body except what he may look at; the detail is in the entry on betrothal {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13565}. On mourning, the jurists differ on whether a widow may wear some clothes as adornment; the detail is in the entry on mourning {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13565}. In prayer, nakedness must be covered where cover is available, on the hadith that God accepts no prayer of an adult woman without a veil {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13565}. In ihram, the Hanafis, Malikis, Shafi'is and Hanbalis forbid a woman in ihram to wear anything that covers her face {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13565}.
+## Pakaian wanita di depan pelamar dan saat berkabung, berdoa, dan Ihram
+Wanita yang bertunangan adalah orang asing bagi pelamar, jadi dia hanya mengenakan apa yang menutupi tubuhnya kecuali sejauh yang memungkinkan pelamar melihatnya dan merincinya dalam konteks pertunangan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13565}. Mengenai Ihdad, para ahli hukum berbeda pendapat mengenai pemakaian pakaian tertentu sebagai hiasan, dan detailnya ada dalam entri tentang Ihdad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13565}. Dalam shalat, wajib menutupi bagian pribadi sambil masih bisa menutupinya, seperti dalam hadis: Allah tidak menerima doa wanita yang sedang menstruasi kecuali dengan kerudung. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13565}. Dalam Ihram, dilarang bagi seorang wanita di Ihram untuk mengenakan apa yang menutupi wajahnya menurut Hanafi, Maliki, Shafi'i, dan Hanbali. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13565}.
 

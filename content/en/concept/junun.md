@@ -2,18 +2,19 @@
 id: concept/junun
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/junun.md}
 ---
 
 ## Overview
 
-In law, insanity is a disorder of the mind that stops acts and words from having their proper effect. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6558}
+Dalam hukum, kegilaan adalah gangguan mental yang mencegah tindakan dan kata-kata mencapai efek yang semestinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6558}
 
-## Effect on worship and transactions
+## Dampak Ibadah dan Transaksi
 
-The madman is not accountable, so his spoken transactions such as gifts, bequests and endowments are not valid, and he is not bound by bodily worship such as prayer. The majority also hold that no jizya is due from him. Zakat is due on his property, and his guardian pays it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6564} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6566} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6567}
+Orang gila tidak bertanggung jawab, sehingga transaksi implisit seperti hadiah, wasiat, dan wakaf tidak sah, dan ia tidak wajib melakukan ibadah fisik seperti doa. Mayoritas juga percaya bahwa ia tidak berhak membayar jizya. Zakat jatuh tempo atas propertinya, dan walinya membayarnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6564} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6566} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6567}
 
-## Retaliation and punishment
+## Balas Dendam dan Hukuman
 
-No retaliation is due from a madman who kills; the liability falls on his property, and the intentional act of a child or a madman counts as accidental for blood-money. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6561} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6574}
+Tidak ada balas dendam yang pantas dari orang gila yang membunuh; tanggung jawab ada pada hartanya, dan tindakan anak atau orang gila yang dimaksudkan dianggap sebagai tawaran sebagai imbalan uang darah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6561} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6574}
 

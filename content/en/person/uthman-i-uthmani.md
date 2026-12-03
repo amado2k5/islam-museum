@@ -2,17 +2,18 @@
 id: person/uthman-i-uthmani
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/uthman-i-uthmani.md}
 ---
-## Overview
-Osman ibn Ertugrul (656 AH / 1258 CE – around 726 AH / 1326 CE), founder of the Ottoman state, son of [[person/artughrul|Ertugrul]]. He was born in the year Baghdad fell to the Mongols {cite:dawlat-uthmaniyya-salabi p.45-52}.
+## Ringkasan
+Osman ibn Ertugrul (656 H/1258 M – sekitar 726 H/1326 M) adalah pendiri Kekaisaran Ottoman, dan ia adalah putra dari [[person/artughrul|Ertugrul]]. Ia lahir pada tahun ketika Baghdad jatuh ke tangan Mongol. {cite:dawlat-uthmaniyya-salabi p.45-52}.
 
-## The emirate
-al-Salabi reports that he received the rank of emir from the sultan of the Seljuks of Rum, Ala' al-Din. Coins were struck in his name, and he was named in the Friday sermon {cite:dawlat-uthmaniyya-salabi p.45-52}.
+## Emirat
+Al-Sallabi menyebutkan bahwa ia memperoleh pangkat emirat dari Sultan Seljuk Rum, Ala al-Din. Ia dibungkam oleh koin atas namanya dan diundang untuk bergabung dalam khotbah Jumat {cite:dawlat-uthmaniyya-salabi p.45-52}.
 
-## The conquests
-When the lords of the Christians in Bursa, Madanus and Adrenos gathered to fight him in the year 700 AH / 1301 CE, he scattered their allied armies. In the year 707 AH he conquered the fortresses of Kete, Lefke, Aq Hisar and Quwj Hisar. Then he conquered Bursa in the year 717 AH / 1317 CE, after a siege that lasted years, and the commander of its garrison, Eknirinos, submitted and was given the title "Bey" {cite:dawlat-uthmaniyya-salabi p.45-52}.
+## penaklukan
+Ketika para pangeran Kristen di Bursa, Madanos, dan Adar-Nus dipanggil untuk melawannya pada tahun 700 H / 1301 M, mereka membubarkan pasukan sekutu mereka. Pada tahun 707 H, ia merebut benteng Kate, Faka, Ak Hisar, dan Kuj Hisar. Kemudian ia merebut Bursa pada tahun 717 H / 1317 M setelah pengepungan berlangsung bertahun-tahun, dan komandan garnisunnya, Iqrinos, memeluk Islam dan memberinya gelar 'Bek' {cite:dawlat-uthmaniyya-salabi p.45-52}.
 
-Bands of the frontier guards joined his banner: the raiders of the Romans, the brotherhood, and the pilgrims of the land of Rum {cite:dawlat-uthmaniyya-salabi p.45-52}. He was succeeded by his son Orhan {cite:dawlat-uthmaniyya-salabi p.52}.
+Kelompok-kelompok yang ditempatkan di perbatasan bergabung dengan panjinya: para penjajah Romawi, Ikhwan, dan para peziarah dari tanah Romawi {cite:dawlat-uthmaniyya-salabi p.45-52}. Ia digantikan oleh putranya, Orhan, {cite:dawlat-uthmaniyya-salabi p.52}.
 
-The date of death is approximate and derived, and needs a second source.
+Tanggal kematian bersifat perkiraan dan turunan, dan sumber sekunder diperlukan.

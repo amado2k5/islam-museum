@@ -2,10 +2,11 @@
 id: group/murad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/murad.md}
 ---
 ## Overview
-A Yemeni tribe that Ibn Ishaq counts with Zubayd among [[group/madhhij|Madhhij]], when the Prophet appointed Farwa ibn Musayk "over Murad, Zubayd and all of Madhhij". {cite:ibn-hisham-saqqa 4/229}
+Sebuah suku Yaman yang dianggap oleh Ibn Ishaq sebagai bagian dari Zabid [[group/madhhij|Madhej]], ketika Nabi menunjuk Farwah ibn M'sik "atas Murad, Zabid, dan seluruh Mudhij." {cite:ibn-hisham-saqqa 4/229}
 
-## In Ibn Hisham's biography
-Shortly before Islam, [[group/banu-hamdan|Hamdan]] struck them at [[event/battle-of-al-radm|the day of al-Radm]] and inflicted heavy losses on them. {cite:ibn-hisham-saqqa 4/228} From them came [[person/farwa-ibn-musayk|Farwa ibn Musayk]] to the Prophet, separating himself from the kings of Kinda, and he embraced Islam; see [[event/delegation-of-farwa-ibn-musayk|the arrival of Farwa ibn Musayk]]. {cite:ibn-hisham-saqqa 4/228} {cite:ibn-hisham-saqqa 4/229} From them came [[person/qays-ibn-makshuh|Qays ibn Makshuh]], the lord of his people, whom Amr ibn Ma'di Karib invited to go to the Prophet; he refused and mocked his opinion. {cite:ibn-hisham-saqqa 4/230}
+## Dalam biografi Ibn Hisham
+Sedikit sebelum Islam, [[group/banu-hamdan|Hamdan]] Dia memukul mereka [[event/battle-of-al-radm|Hari Pengisian Kembali]] Mereka mengalami kerugian besar. {cite:ibn-hisham-saqqa 4/228} Beberapa dari mereka datang. [[person/farwa-ibn-musayk|Farwah Ben Mesik]] kepada Nabi, terpisah dari raja-raja Kinda, dan memeluk Islam; lihat [[event/delegation-of-farwa-ibn-musayk|Kedatangan Farouh Ben Mesik]]. {cite:ibn-hisham-saqqa 4/228} {cite:ibn-hisham-saqqa 4/229} Beberapa dari mereka datang. [[person/qays-ibn-makshuh|Qais bin Makhshoh]], penguasa kaumnya, yang diundang Amr ibn Madi Kurayb untuk pergi kepada Nabi; ia menolak dan mengejek pendapatnya. {cite:ibn-hisham-saqqa 4/230}

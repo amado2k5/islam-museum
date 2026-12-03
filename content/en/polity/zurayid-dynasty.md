@@ -2,21 +2,22 @@
 id: polity/zurayid-dynasty
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/zurayid-dynasty.md}
 ---
-## Overview
-The Banu al-Zurayi' of Aden, missionaries of the Fatimids in Yemen. They were of the clan of Jusham ibn Yam of Hamdan. The first of them to gather rule was the missionary al-Da'i ibn Abi al-Su'ud ibn al-Zurayi', who took Aden in 533 AH (1138 CE). {cite:tarikh-ibn-khaldun-ibar p.1039-1040}
+## Ringkasan
+Banu al-Zuray' di Aden termasuk di antara misionaris Ubaydi di Yaman. Dari suku Jass bin Yam dari Hamdan. Yang pertama bertemu raja di antara mereka adalah pemanggil bin Abi al-Saud bin al-Zuray', yang merebut Aden pada tahun 533 H (1138 M). {cite:tarikh-ibn-khaldun-ibar p.1039-1040}
 
-## Origin
-They were among the closest clans of al-Sulayhi to him, and Ahmad al-Mukarram ibn Ali al-Sulayhi appointed them. Then they split, and the Banu al-Zurayi' ibn al-Abbas ibn al-Mukarram prevailed after great wars. {cite:tarikh-ibn-khaldun-ibar p.1039-1040}
+## Asal Usul
+Mereka termasuk klan terdekat al-Sulayhi, dan yang paling menonjol adalah Ahmad al-Mukarram ibn Ali al-Sulayhi. Kemudian mereka berpisah, dan Banu al-Zuray' ibn al-Abbas ibn al-Mukarram menang setelah perang besar. {cite:tarikh-ibn-khaldun-ibar p.1039-1040}
 
-## The kings
-al-Da'i ibn Abi al-Su'ud died seven months after taking Aden, and his son al-Aghar succeeded him. Then their freedman Muhammad ibn Saba' became autocratic, was called al-Da'i al-Mu'azzam, and took the kunya Sayf Amir al-Mu'minin. He bought the fortress of Dhu Jibla, the seat of the rule of the Sulayhids. {cite:tarikh-ibn-khaldun-ibar p.1039-1040}
+## Raja-raja
+Al-Da'i ibn Abi al-Saud meninggal tujuh bulan setelah penaklukan Aden, dan putranya Al-Aghar diangkat sebagai penerus. Kemudian tuan mereka Muhammad ibn Saba menjadi tiran, dijuluki Da'i agung, dan dijuluki Pedang Panglima Orang Beriman. Ia membeli benteng Dhi Jiblah, rumah raja Sulayhid. {cite:tarikh-ibn-khaldun-ibar p.1039-1040}
 
-Their last king was Yasir ibn Bilal, who gave generously to poets, and Ibn Qalaqis praised him. {cite:tarikh-ibn-khaldun-ibar p.1039-1040}
+Raja terakhir mereka adalah Yasser ibn Bilal, yang murah hati dalam kontribusinya kepada para penyair, dan dipuji oleh Ibn Qalaqis. {cite:tarikh-ibn-khaldun-ibar p.1039-1040}
 
-## The end
-Sayf al-Dawla, brother of Salah al-Din, took Aden and seized Yasir, and their state came to an end. They had founded the city of al-Hudayda near Aden. {cite:tarikh-ibn-khaldun-ibar p.1039-1040}
+## Tamat
+Saif al-Dawla, saudara Salah al-Din, memerintah Aden dan merebut Yasser, mengakhiri negara mereka. Mereka merebut kota Hodeidah dekat Aden. {cite:tarikh-ibn-khaldun-ibar p.1039-1040}
 
-## Not covered here
-A second source is needed: the date of the end.
+## Apa yang tidak disebutkan di sini
+Butuh sumber tambahan: Tanggal akhir.

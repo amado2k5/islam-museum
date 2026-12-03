@@ -2,105 +2,155 @@
 id: concept/habs
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/habs.md}
 ---
 
-## Overview
+## Ringkasan
 
-Habs, in the technical sense, is holding a person back, preventing him from acting for himself and going about his affairs. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6741}
+Penahanan, dalam istilah tertentu, adalah penghalangan seseorang dan mencegah mereka bertindak secara mandiri serta pergi ke tempat kerjanya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6741}
 
-## Meaning and related terms
+## Makna dan istilah terkait
 
-Habs means restraint and holding back; the word also names a prison and the act of detaining. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6742}
+Dalam bahasa, penahanan berarti larangan dan pembatasan, penahanan sebagai gantinya, dan penangkapan dari itu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6742}
 
-Habs differs from waqf: habs applies to persons, while waqf applies to property. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6743}
+Wakaf berbeda dengan endowment karena endowment berlaku untuk individu, sedangkan endowment berlaku untuk aset berwujud. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6743}
 
-Habs also differs from hajr (legal incapacity), which removes a person's power to act, whereas habs holds the person himself. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6742}
+Penahanan berbeda dengan penahanan karena mencegah tindakan, sedangkan penahanan adalah penghalang terhadap orang itu sendiri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6742}
 
-## Lawfulness
+## Legitimasi dirinya
 
-Jurists agree that habs is lawful, citing texts and cases, including the practice of detaining a killer until death in some reports and detaining a man on suspicion. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6743} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6744} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6745}
+Para ahli hukum sepakat sepenuhnya tentang legitimasinya, mengutip ayat, hadits, dan insiden, termasuk penahanan pembunuh hingga kematian dalam beberapa narasi, serta penahanan seorang pria atas tuduhan tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6743} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6744} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6745}
 
-## Detention as punishment
+## Penahanan dengan maksud untuk menghukum
 
-Detention as punishment applies to offences for which no fixed penalty (hadd) is set. Most jurists treat it as a branch of discretionary punishment (ta'zir); the classical books list five cases, including detaining a person who refuses to pay a due right. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6746}
+Penahanan dengan niat menghukum berlaku untuk kejahatan yang tidak diwajibkan hudud, dan prinsip aslinya adalah bahwa hukuman ini merupakan cabang hukuman diskresioner. Buku-buku tersebut menyebutkan lima kasus di mana penjara ditetapkan sebagai hukuman diskresioner, termasuk penjara bagi seseorang yang menolak membayar hak tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6746}
 
-Detention may be combined with other penalties, such as flogging, and the law leaves this to the judge because people differ in how they are deterred. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6746} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6747}
+Diperbolehkan menggabungkan hukuman penjara dengan hukuman lain seperti cambuk, dan hukum Islam mendelegasikan hal ini kepada penguasa karena kondisi orang dalam rasa jijik berbeda-beda. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6746} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6747}
 
-## Duration
+## Durasi hukuman penjara berdasarkan hukuman diskresi
 
-The least term is, in one view, a single day. Most jurists set no upper limit and leave it to the judge; some Shafiis set six months, others a year. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6747}
+Durasi minimum menurut beberapa ahli hukum adalah satu hari. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6747}
 
-Jurists distinguish a short detention (under a year) from a long one (a year or more). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6747}
+Mayoritas tidak menentukan durasi maksimum dan mendelegasikan kepada hakim. Syafi'i berbeda; beberapa mengatakan enam bulan dan yang lain mengatakan satu tahun. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6747}
 
-## Open-ended and life detention
+Para ahli hukum membedakan antara penahanan singkat, yang lebih kecil dari Sunnah, dan penjara lama, yang merupakan Sunnah atau lebih. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6747}
 
-A judge may leave the term open and tie release to repentance, as with a man who sells wine until he repents, or rebels until their repentance is known. Life detention is also recorded: Uthman had Dabi ibn al-Harith held until he died, and Ali ordered that a man who held another for a killer be held until death. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6748} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6749}
 
-## Ending detention
+## Penjara seumur hidup dan durasi yang tidak ditentukan
 
-Detention ends at death. If a person goes insane after the offence, most jurists halt it; the Hanbalis do not. A pardon by the person wronged ends detention for a private right, and intercession is allowed before or after the order if it causes no harm. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6749} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6750}
+Diperbolehkan untuk mengaburkan durasi penahanan dan menangguhkan penyelesaiannya dengan pertobatan dan reformasi, seperti memenjarakan seseorang yang menjual alkohol sampai mereka bertobat, dan pekerja seks, sampai pertobatan mereka diketahui. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6748}
 
-## Detention as a penalty and as a safeguard
+Buku-buku menyebutkan hukuman penjara seumur hidup; Uthman memenjarakan Dhaba ibn al-Harith hingga ia meninggal, dan menjatuhkan hukuman penjara kepada Ali bagi siapa pun yang menangkap seseorang untuk membunuh orang lain hingga mati. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6748} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6749}
 
-Detention is a pure deterrent under ta'zir and does not expiate the offence, unlike the fixed penalties which expiate their perpetrators. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6750}
+## Akhir masa pemenjaraan
 
-Detention for security covers suspicion, precaution and enforcing another penalty. Most jurists allow detention of a suspect where strong evidence exists, and an unknown person may be held until his case is clear. Jurists differ over whether the ruler alone or also the judge may order it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6751} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6752} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6753}
+Penahanan berakhir dengan kematian tahanan dan tidak selesai setelah tidak ada tempat yang dimiliki. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6749}
 
-## Detention for security
+Penahanan ditangguhkan bagi mayoritas jika terjadi kegilaan setelah kejahatan, sedangkan menurut Hanbali, hukuman tersebut tidak ditangguhkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6749}
 
-Detention for precaution protects the public from a harm expected if the person is left free and does not require a suspicion. Examples include holding a person whose evil eye harms people, and holding the women and children of rebels. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6754}
+Jika penahanan adalah hak asasi manusia, maka hak tersebut akan dihapus dengan pengampunan dari pemilik yang sah. Perantaraan diperbolehkan sebelum dan sesudah eksekusi jika tidak ada bahaya, dan hakim dapat mengembalikannya jika tidak menguntungkan yang terbaik. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6749} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6750}
 
-Execution may be postponed while a person is ill, pregnant, in childbed or nursing, and a suspect of a fugitive may be held. A killer may be held while the victim's heirs include a minor or absent person, until the absent heir comes or the minor reaches maturity. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6754} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6755}
+Tidak ada waktu tetap untuk pertobatan seorang tahanan, dan perkiraan itu berdasarkan bukti, dan para ahli hukum telah menetapkan waktu ini kepada hakim. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6750}
 
-## Al-Qarafi's list
+## Perbedaan antara Ta'zir dan Hudud
 
-Al-Qarafi lists eight grounds for detention, among them holding the perpetrator while the victim's guardian is absent, holding a runaway slave, holding a person who refuses a due right, and holding a person whose case is unclear. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6755} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6756}
+Penjara murni adalah ta'zir untuk pencegahan dan tidak berarti penebusan dosa, berbeda dengan hudud yang merupakan penebusan bagi pemilik yang sah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6750}
 
-## Killers and accessories
+## Penahanan untuk verifikasi dan dakwaan
 
-Jurists differ about holding a killer whose victim's heirs pardon him. The majority do not detain him, while the Malikis flog him and imprison him for a year. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6757}
+Kepastian adalah penghalangan orang yang mencurigai untuk bertindak sampai masalahnya dijelaskan, atau untuk memastikan mereka tidak melarikan diri. Para ahli hukum membagi jenis ini menjadi penjara untuk dakwaan, penjara untuk tindakan pencegahan, dan penjara untuk pelaksanaan hukuman lain. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6750} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6751}
 
-## Prisoners and places of detention
+Mayoritas ahli hukum memegang legitimasi untuk memenjarakan tuduhan jika ada bukti kuat, dan orang yang tidak dikenal ditahan sampai kasusnya terungkap, dan orang yang tidak memiliki bukti dipenjara. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6752} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6753}
 
-Jurists assign women a separate place of detention, guarded by women or by a trustworthy man where no women's prison exists. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6776} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6777}
+Para ahli hukum berbeda pendapat mengenai siapa yang berhak dipenjara atas tuduhan tersebut: beberapa hanya mengatakan gubernur, sementara yang lain mengatakan gubernur dan hakim. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6753}
 
-An ambiguous (khuntha mushkil) detainee is held alone or with a mahram, not with men or women. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6776}
+Durasi minimum penahanan atas dakwaan tidak ditentukan, dan yang terlama adalah berdasarkan putusan hakim sendiri sampai kondisi terdakwa terungkap. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6753}
 
-On juveniles: Malikis, Shafiis and one Hanafi view hold that a minor is not jailed for debt but disciplined; a minority of Hanafis allow detention where the minor was authorised to sell and wronged others. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6777} Some hold a minor apostate detained until he repents, and minor rebels held until the war ends. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6778}
+## Penahanan sebagai tindakan pencegahan
 
-Jurists separate those held for debts from those held for crimes, and classify criminal prisoners into the immoral, thieves and those guilty of bodily offences. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6778} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6779}
+Penahanan untuk alasan pencegahan dipertahankan demi kepentingan publik bagi mereka yang mengharapkan bahaya untuk pergi tanpa dakwaan. Contohnya termasuk memenjarakan saksi yang menyakiti orang secara langsung, dan memenjarakan istri serta anak-anak pekerja seks. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6754}
 
-Detention is normally collective, but a judge may isolate a prisoner alone in a room where it serves a purpose. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6779} Detention under house arrest is permitted, as with restraining a person who harms others by the evil eye in his own home. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6779}
+## Penjara untuk menjalani hukuman
 
-## Sick prisoners, worship and work
+Pelaksanaan hukuman akan ditunda bagi wanita sakit, hamil, pasca melahirkan, wanita menyusui, yang dicurigai hamil, terluka, dan mabuk sampai alasan tersebut dihapus, dan mereka yang takut melarikan diri akan dipenjara. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6754} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6755}
 
-A sick prisoner who can be treated inside is not released. Where treatment is not possible inside, there are three views: release to protect life, release only on surety, or treatment inside. Umar ibn Abd al-Aziz urged that sick prisoners be looked after. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6780}
+Pembunuh dipenjara jika wali tidak hadir, di bawah umur, atau gila sampai orang yang tidak hadir hadir, anak di bawah umur mencapai usia tertentu, atau orang gila terbangun. Mereka yang dijatuhi hukuman balas dendam dipenjara sampai hukuman itu dilaksanakan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6755}
 
-On whether a prisoner may leave for Friday and Eid prayers, opinion is divided; where the conditions for Friday prayer are met inside, it may be held there. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6780} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6781} On work, the Shafiis and Hanbalis allow it, while the accepted Hanafi view forbids it so that detention keeps its force. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6781}
+## Peraturan Penahanan di Al-Qarafi
 
-## Transactions of prisoners
+Al-Qarafi menyebutkan delapan kriteria penahanan, termasuk penahanan pelaku tanpa kehadiran wali korban, penahanan penyintas, penahanan orang yang menolak memenuhi hak, penahanan bagi mereka yang sulit dilakukan, pemenjaraan pelaku sebagai pencegah dosa, dan penahanan seseorang yang menolak menjalankan tugas yang tidak ditangani oleh jaksa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6755} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6756}
 
-Detention does not remove legal capacity: a prisoner may buy and sell, and a sale made under compulsion may be annulled. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6781} Abu Hanifa held that a prisoner's pledge may stand, the majority holding it depends on the judge and creditors. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6782} A gift of property by a prisoner sentenced to death is valid only up to a third. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6783}
+Beberapa ahli menambahkan bahwa subjek perselisihan harus dipertahankan sampai hasil gugatan diungkapkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6756}
 
-## Spouse, maintenance, oath of abstention and imprecation
+## Penahanan pembunuh dan pelaku
 
-Views differ on whether a detained husband may have intercourse with his wife. Detention does not bar a husband from maintaining his wife, but views differ on whether a detained husband's wife is owed maintenance. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6783} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6784} Detention for a right the husband can discharge is counted toward the oath of abstention (ila'), while detention of the wife is not; the rules on imprecation (li'an) require prompt denial, with detention an accepted excuse for delay. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6784} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6785}
+Sekolah-sekolah berbeda pendapat mengenai pemenjaraan pembunuh yang diampuni; mayoritas tidak memenjarakannya, sementara Malikis mencambuknya seratus kali dan memenjarakannya selama satu tahun. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6757}
 
-## Appearing in court and as a witness
+Siapa pun yang menangkap seseorang untuk membunuhnya akan dimintai pertanggungjawaban atas pembunuh dan penangkap akan dipenjara oleh masyarakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6757}
 
-A detained party brought for a claim may appoint a representative to answer when he cannot appear; likewise a detained witness may appoint someone to give his testimony. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6785} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6786}
+Pelanggar akan dipenjara kurang dari seumur hidup jika pembalasan tidak memungkinkan, dan saksi akan dipenjara serta didisiplinkan di penjara atau rumahnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6757} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6758}
 
-## Forms of discipline that are forbidden
+## Al-Qasama
 
-Discipline aims at correction, not humiliation or destruction. Forbidden: mutilation, striking the face, chains on the neck, burning, choking or drowning, starvation, exposure to extreme heat or cold, stripping, barring wudu or prayer, insulting him, and setting animals on him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6786} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6787} Torture by oil, insects or sun-exposure is not permitted; discipline is by whip or imprisonment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6787}
+Mereka yang wajib bersumpah qasama dipenjara jika menolak bersumpah menurut aliran Hanafi, Maliki, dan Shafi'i, dan beberapa ahli hukum percaya bahwa penahanan tidak diperbolehkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6758}
 
-## Madness and escape
+## Hukuman tahanan dan tempat penahanan
 
-A prisoner who goes mad is released while the madness lasts (Malikis, Hanafis and Shafiis); the Hanbalis hold that madness does not bar discipline. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6787} A prisoner who attacks a guard is treated as an aggressor and first warned, then restrained with the least force needed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6788}
+Para ahli hukum menetapkan perempuan penjara terpisah dari laki-laki, dijaga oleh perempuan seperti mereka atau oleh pria benar jika itu tidak memungkinkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6776} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6777}
 
-## The jailer and state oversight
+Hermaprodit bermasalah tidak terbatas pada pria atau wanita; melainkan, dia dikurung sendiri atau dengan mahram. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6776}
 
-A jailer should be trustworthy, shrewd, pious and gentle; for women's prisons piety is more important. Ali is reported to have employed the Sababija, men known for their strength, as guards in Basra. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6788} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789} The state should oversee prisons and their conditions; Abu Yusuf held that a judge's first duty on taking office is to review the prisons. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
+Mengenai penahanan anak di bawah umur: Sekolah Maliki dan Shafi'i memegang pandangan dan pandangan Hanafi bahwa orang non-dewasa tidak dipenjara karena utang melainkan karena disiplin. Beberapa Hanafi mengatakan bahwa seseorang harus dipenjara sebagai hukuman jika diizinkan menjual dan diperlakukan tidak adil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6777} Beberapa percaya bahwa anak murtad harus dipenjara sampai ia bertobat, dan anak-anak para pelacur yang bertarung harus dipenjara sampai perang berakhir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6778}
 
-The article ends at the next heading, "Habl al-Habla", on p.6789. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
+Para ahli hukum membedakan antara mereka yang dipenjara dalam transaksi seperti agama dan mereka yang dipenjara dalam kejahatan, mengklasifikasikan tahanan penjara kriminal menjadi mereka yang melakukan amoralitas, mereka yang voyeuristik, dan mereka yang melakukan kejahatan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6778} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6779}
+
+Default untuk penahanan bersifat kolektif, dan hakim dapat mengisolasi terdakwa serta menahannya sendiri jika ada kepentingan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6779}
+
+Diperbolehkan ditempatkan di bawah tahanan rumah, termasuk penahanan orang tersebut di rumahnya dan mencegah kontak sosial. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6779}
+
+## Pasien, Pengobatan, dan Ibadah di Penjara
+
+Jika narapidana jatuh sakit dan dapat dirawat di penjara, ia tidak boleh dibebaskan. Jika pengobatan tidak memungkinkan, para ahli hukum memiliki tiga pendapat: pembebasan untuk dirinya sendiri, atau tidak dibebaskan kecuali dengan penjamin, atau perawatan di dalam penjara. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6780} Umar ibn Abd al-Aziz merekomendasikan agar orang sakit dimasukkan ke penjara. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6780}
+
+Ada dua pendapat mengenai mencegah narapidana berdoa Jumat dan salat Idul Fitri: lebih mungkin mencegahnya jika hakim menganggapnya menguntungkan, dan pendapat lainnya adalah tidak mencegahnya. Jika syarat salat Jumat terpenuhi di penjara, salat diadakan di sana. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6780} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6781}
+
+Ada dua pendapat mengenai pekerjaan tahanan: Shafi'i dan Hanbalis mengizinkannya karena melibatkan penyelesaian tunjangan dan utang, sementara otoritas Hanafi yang bergantung melarangnya agar penahanan tidak menjadi ringan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6781}
+
+## Tindakan dan Penilaian Narapidana
+
+Penjara tidak membatalkan kemampuan untuk bertindak; tahanan dapat menjual dan membeli dengan uangnya. Jika ia terpaksa menahan penjualan atau pembelian, ia dapat mencabutnya setelah paksaan berakhir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6781} Siapa pun yang membayar uang untuk membebaskan tahanan boleh mengembalikannya kepada Ibn Taymiyyah, bahkan tanpa izinnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6781}
+
+Putusan awal bertujuan mencegah orang yang dipenjara yang bangkrut menjual atau menggadaikan propertinya, dan mayoritas berpendapat bahwa hal ini tunduk pada putusan penguasa dan debitur. Abu Hanifa mengatakan tidak dilarang untuk menggadaikan atau melakukan hal lain. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6782} Jika penyetor gagal mengembalikan deposit kepada tahanan, ia harus menyerahkannya kepada orang yang biasanya menjaga properti pemilik, atau kepada penguasa, atau kepada trust dengan saksi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6782}
+
+Pemberian seorang tahanan yang dijatuhi hukuman membunuh harta miliknya kepada orang lain hanya berlaku oleh sepertiga berdasarkan kesepakatan para ahli hukum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6783}
+
+## Istri, tunjangan, lāʿā, dan sumpah serapah
+
+Ada tiga pendapat mengenai kemungkinan mengizinkan tahanan berhubungan seks dengan istrinya: diperbolehkan jika tempat tersebut tidak dijaga (Hanbalis dan sebagian besar Hanafi), dilarang (Malik dan beberapa Hanafi serta Shafi'i), dan default-nya adalah diperbolehkan dan dilarang sesuai kebijakan hakim. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6783}
+
+Penjara tidak menghalangi suami untuk menafkahi istrinya, dan jika suami menahan haknya, tunjangan akan dibebaskan menurut beberapa Shafi'i dan Hanbali, tetapi tidak menurut Maliki dan Hanafi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6784} Jika istri ditahan dalam hutang, ia tidak diwajibkan membayar nafkah menurut sekolah Hanafi, Shafi'i, dan Hanbali, sementara keluarga Maliki berhak menyediakan nafkah jika ia tidak menunda. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6784}
+
+Penahanan berdasarkan hak dihitung dari durasi Ila', sedangkan penahanan istri tidak dihitung dari periode empat bulan. Kategori tahanan yang dirugikan dianggap dengan janji verbal jika hubungan seksual tidak memungkinkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6784} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6785} Penahanan segera diperlukan sebagai alasan keterlambatan. Jika masa penahanan diperpanjang, seorang deputi dikirim untuk bersaksi melawannya, dan jika tidak memungkinkan, saya dapat bersaksi melawannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6785}
+
+## Pembebasan tahanan untuk kasus dan kesaksian
+
+Jika hak diklaim oleh hakim terhadap tahanan untuk menjawab atas namanya, dan jika pembebasannya tidak memungkinkan, diperbolehkan untuk mendelegasikan seseorang untuk menjawab atas preferensinya. Demikian pula, jika dia dilarang bersaksi di hadapan hakim, dia dapat menunjuk seseorang untuk bersaksi atas kesaksiannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6785} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6786}
+
+## Apa yang tidak diperbolehkan untuk mendisiplinkan orang yang dipenjara
+
+Disiplin diatur untuk koreksi, bukan untuk penghinaan atau kerusakan. Di antara tindakan yang tidak boleh dihukum bagi tahanan adalah: memutilasi tubuh seperti memotong hidung dan telinga, memukul wajah dan posisi pejuang, memasang borgol di leher, menyiksa dengan api, mencekik, atau menyelam ke dalam air, kelaparan, mengekspos dia pada panas atau dingin ekstrem, menanggalkan pakaiannya, mencegah dia melakukan wudhu, berdoa, dan buang air kecil, serta mengutuknya dengan cabul dan mengutuknya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6786} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6787} Dikatakan bahwa penyiksaan dengan minyak atau serangga dilarang, tetapi disiplin dengan cambukan atau penjara adalah satu-satunya hukuman. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6787}
+
+Juga dilarang menghukumnya dengan tetap di bawah sinar matahari, menuangkan minyak ke kepalanya, mencukur janggutnya, atau menggoda hewan yang menyakitinya, dan hukuman tidak diperbolehkan untuk tujuan melukainya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6787}
+
+## Kegilaan dan pelarian
+
+Jika tahanan menjadi gila, ia dibebaskan dari penjara karena tidak menyadari penderitaan yang dimaksudkan; jika ia kembali sadar, ia kembali ke penjara. Hanbal berpendapat bahwa kegilaan tidak menghalangi ta'zir (hukuman yang diputuskan secara bijaksana). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6787} Jika tahanan ingin melarikan diri dan berdoa kepada penjaganya, ia diperlakukan seolah-olah pengadu, menegur dan menegur; jika ia tidak menolak, ia membayar dengan cara yang paling mudah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6788}
+
+## Penjaga penjara dan pengawasan penjara
+
+Kejujuran, kesopanan, kebenaran, dan kelembutan diperlukan bagi penjaga penjara, sementara dalam penahanan langsung wanita, kebenaran lebih ditekankan. Diceritakan bahwa Ali mempekerjakan pria dari Sabijja, kelompok yang dikenal dengan tubuh kuat mereka, untuk menjaga penjara di Basra. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6788} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
+
+Adalah tugas negara untuk memantau dan mereformasi penjara. Abu Yusuf mengatakan bahwa tahanan harus dipantau dan kondisi mereka harus diperiksa secara adil. Para ahli hukum sepakat bahwa tugas pertama seorang hakim saat mengawasi kondisi penjara dan tahanan adalah mengawasi kondisi mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
+
+Entri ini diakhiri dengan judul berikut: "Tali Tali" pada halaman 6789, sehingga memenuhi ketentuan yang diketahui. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}

@@ -2,10 +2,11 @@
 id: concept/canon-wine-of-the-old
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-wine-of-the-old.md}
 ---
-## Summary
-In the third chapter Ibn Sina states that the best drink for the old is old red wine, since it promotes urine and warms together; they avoid new and white wine, except one who has bathed after a meal and is thirsty, who is given a thin wine of little nourishment in place of water; sweet, obstructing drinks are avoided {cite:canon-ibn-sina-print-v1 p.253}.
+## Ringkasan
+Pada bab ketiga, Ibn Sunnah menyebutkan bahwa minuman terbaik untuk orang tua adalah anggur merah tua karena meningkatkan urin dan menghangatkannya bersama; mereka menghindari anggur baru dan putih, kecuali bagi mereka yang mandi setelah makan dan haus, dan diberi anggur tipis dan bergizi sebagai pengganti air; dan mereka menghindari minuman manis dan menghina. {cite:canon-ibn-sina-print-v1 p.253}.
 
-## Their best drink
-Their best drink is old red wine, so that it promotes urine and warms together. They avoid new and white wine, unless they have bathed after taking food and are thirsty; then they are given a thin wine of little nourishment, in the place of water for them. Sweet drinks that obstruct are to be avoided. This is the physician's account of a medieval regimen, reported as the book states it and not as advice {cite:canon-ibn-sina-print-v1 p.253}.
+## Minuman terbaik mereka
+Minuman terbaik mereka adalah anggur merah tua, yang memperkuat urin dan menghangatkan mereka bersama. Mereka menghindari anggur baru dan anggur putih, kecuali mereka mandi setelah makan dan haus; kemudian mereka diberi anggur ringan dan rendah nutrisi sebagai pengganti air. Minuman manis yang menghambat mereka sebaiknya dihindari. Ini adalah catatan dokter tentang sistem abad pertengahan, seperti yang disebutkan dalam buku, bukan sebagai nasihat {cite:canon-ibn-sina-print-v1 p.253}.

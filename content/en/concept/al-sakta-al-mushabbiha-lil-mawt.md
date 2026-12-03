@@ -2,14 +2,15 @@
 id: concept/al-sakta-al-mushabbiha-lil-mawt
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-sakta-al-mushabbiha-lil-mawt.md}
 ---
 
-## The state
-There are organs — it happens that a person is struck dumb so that he cannot be told from the dead, no breath or anything appears from him, and then he lives and is safe; Ibn Sina saw many people in this state, in whom the breath does not appear and the pulse falls completely {cite:canon-ibn-sina-print-v2 p.131}
+## Negara
+Ada organ — terkadang seseorang menjadi diam sampai tidak bisa dibedakan dari kematian, dan tidak ada napas atau apa pun yang keluar dari mereka, lalu mereka hidup dan aman; Ibn Sina melihat banyak orang dalam keadaan ini yang napasnya tidak muncul dan nadinya turun sepenuhnya {cite:canon-ibn-sina-print-v2 p.131}
 
-## Its reason
-It is likely that the innate heat in them is not in great need of ventilation, and the smoky vapour of it leads to abundant breath for the cold that has come over them {cite:canon-ibn-sina-print-v2 p.131}
+## Alasannya
+Kemungkinan panas bawaannya tidak membutuhkan ventilasi mendesak, dan uap asapnya menyebabkan udara dingin yang menyapu air menjadi lebih mudah {cite:canon-ibn-sina-print-v2 p.131}
 
-## Delaying burial
-For this reason he recommends delaying the burial of the ambiguous dead until their state is clear — no less than seventy-two hours {cite:canon-ibn-sina-print-v2 p.131}
+## Penundaan pemakaman
+Karena alasan ini, ia merekomendasikan penundaan pemakaman para mayat misterius sampai kondisi mereka membaik—tidak kurang dari tujuh puluh dua jam. {cite:canon-ibn-sina-print-v2 p.131}

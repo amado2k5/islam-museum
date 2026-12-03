@@ -2,16 +2,17 @@
 id: concept/rabi-months
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/rabi-months.md}
 ---
-## The naming
-Rabi' al-Awwal and Rabi' al-Akhir are the third and fourth months, named for the spring season in which they fell when the Arab month-names were fixed; they drift out of it as the lunar months advance. {cite:athar-baqiya-thaqafa-2008}
+## Penamaan
+Musim semi pertama dan terakhir adalah bulan ketiga dan keempat, dinamai berdasarkan musim semi di mana mereka terjadi ketika nama-nama bulan Arab ditentukan; mereka muncul dari musim semi seiring berjalannya bulan-bulan lunar. {cite:athar-baqiya-thaqafa-2008}
 
-## The birth in Rabi' al-Awwal
-On the prevalent report the Prophet was born on a Monday in Rabi' al-Awwal in the year of the Elephant; the day is debated — the eighth, the second, and others were said. {cite:mubarakpuri-raheeq}
+## Kelahiran pada musim semi Awwal
+Dalam narasi yang umum, Nabi lahir pada hari Senin di Rabi' al-'Awl di Tahun Gajah; hari ini menjadi bahan perdebatan — seperti yang dikatakan pada hari Kedelapan, Kedua, dan lainnya. {cite:mubarakpuri-raheeq}
 
-## The hijra in it
-The Prophet left Mecca on the hijra in Rabi' al-Awwal and reached Medina on Monday the twelfth, and from it the Muslims later opened their Hijri reckoning in the caliphate of 'Umar. {cite:mubarakpuri-raheeq}
+## Migrasi di dalamnya
+Nabi meninggalkan Mekah selama migrasi Rabi' al-Awwal dan tiba di Madinah pada hari Senin tanggal dua belas, dari mana umat Muslim kemudian memulai perhitungan Hijriyah di bawah kekhalifahan Umar. {cite:mubarakpuri-raheeq}
 
-## Rabi' al-Akhir
-Rabi' al-Akhir is the fourth month and follows Rabi' al-Awwal; no special worship is prescribed in it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Musim semi kebaikan
+Rabi' al-Akhir adalah bulan keempat dan mengikuti Rabi' al-Awwal; tidak ada ibadah khusus yang wajib selama waktu itu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

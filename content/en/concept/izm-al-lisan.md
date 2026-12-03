@@ -2,11 +2,12 @@
 id: concept/izm-al-lisan
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/izm-al-lisan.md}
 ---
-## Its cause
-The tongue's enlargement may come from prevailing blood or from a great phlegmy relaxing irritating moisture; it may grow so great it leaves the mouth and the mouth cannot hold it; this greatness is given its own mention apart from the tumour chapter for the distinction proper to it {cite:canon-ibn-sina-print-v2 p.257}
-## Its treatment
-The sanguine one and the one from hot matter is treated by keeping up its rubbing with the cutting sour astringents of this kind; the one from moistures by keeping up rubbing of this kind after evacuations, until it returns to its size and the protruding part goes back in (the drug names are left out) {cite:canon-ibn-sina-print-v2 p.257} {cite:canon-ibn-sina-print-v2 p.258}
-## The boys' relaxation
-When the tongue's relaxation occurs in boys, the important task is the diet and feeding on birds and light meats {cite:canon-ibn-sina-print-v2 p.258}
+## Penyebab
+Pembesaran lidah dapat terjadi akibat darah dominan atau dahak besar yang menenangkan kelembapan yang mengganggu; dahak bisa tumbuh hingga keluar dari mulut dan tidak dapat mempertahankannya; tulang ini akan kembali ke tubuhnya, kecuali untuk memisahkan tumor untuk identifikasi yang tepat {cite:canon-ibn-sina-print-v2 p.257}
+## Memprosesnya
+Adapun zat hematologis dan zat panas lainnya, mereka diobati dengan terus menggesekkan menggunakan jenis cengkeraman asam ini; larutan kelembapan terus bergesekan setelah evakuasi hingga kembali ke ukuran aslinya dan bagian yang menonjol kembali ke dalam (nama obat dibiarkan di luar obat). {cite:canon-ibn-sina-print-v2 p.257} {cite:canon-ibn-sina-print-v2 p.258}
+## Relaksasi untuk anak laki-laki
+Ketika lidah pada jantan rileks, tugas utamanya adalah makan dan makan burung serta daging ringan {cite:canon-ibn-sina-print-v2 p.258}

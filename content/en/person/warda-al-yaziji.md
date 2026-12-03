@@ -2,12 +2,14 @@
 id: person/warda-al-yaziji
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/warda-al-yaziji.md}
 ---
-## Overview
-Warda bint Nasif al-Yaziji (1838–1924 CE), a woman of letters from Kafr Shima in Lebanon. al-Zirikli includes her in al-A'lam {cite:al-aalam}.
 
-## Her life
-She was educated at the American Girls' School in Beirut, and she read literature with her father. She composed poetry, and gathered a small collection which she called "Hadiqat al-Ward" (The Garden of Roses) {cite:al-aalam}.
+## Ringkasan
+Warda bint Nasif al-Yazji (1838–1924) adalah seorang penulis dari Kfar Shema, Lebanon. Al-Zarkali menerjemahkannya dalam Al-A'lam. {cite:al-aalam}
 
-She married Faris Shamun in the year 1866 CE, lived in Alexandria and died there. Most of her poetry is elegies {cite:al-aalam}.
+## Life
+Ia belajar di American Girls' School di Beirut dan belajar sastra di bawah bimbingan ayahnya. Ia menulis puisi dan mengumpulkan koleksi kecil berjudul "The Rose Garden." {cite:al-aalam}
+
+Ia menikah dengan Francis Chamoun pada tahun 1866, menetap di Alexandria, dan meninggal di sana. Sebagian besar puisinya ditulis dalam bentuk elegi. {cite:al-aalam}

@@ -2,21 +2,15 @@
 id: concept/natron-glass
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/schibille-islamic-glass-2022 scan pp. 20–22, 57–58, 233–234"
-  translator_of: content/ar/concept/natron-glass.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/natron-glass.md}
 ---
-## Summary
-Natron-type glass uses mineral natron as its flux; it was the basis of [[practice/islamic-glassmaking|glassmaking]] in the traditional centres of Egypt and the Levant in Roman and late antique times. {cite:schibille-islamic-glass-2022 p. 20} Scholars divide Mediterranean natron glass into ten major compositional groups, each the likely output of a discrete primary centre active for a limited period, on the assumption that its composition reflects the silica source. {cite:schibille-islamic-glass-2022 p. 20} {cite:schibille-islamic-glass-2022 p. 21}
+## Ringkasan
+Kaca natrun adalah jenis kaca yang menggunakan nitron logam sebagai sumbu, dan itu adalah fondasinya [[practice/islamic-glassmaking|industri kaca]] Di pusat-pusat tradisional di Mesir dan Levant selama periode Romawi dan Akhir. {cite:schibille-islamic-glass-2022 p. 20} Para peneliti membagi kaca natron Mediterania menjadi sepuluh kelompok utama, masing-masing merupakan hasil dari pusat produksi primer dalam jangka waktu terbatas, dengan asumsi sifatnya mencerminkan sumber pasir. {cite:schibille-islamic-glass-2022 p. 20} {cite:schibille-islamic-glass-2022 p. 21}
 
-## In the Islamic period
-Natron glass production continued well into the Islamic period; the shift to [[concept/plant-ash-glass|plant-ash glass]] came only at the turn of the ninth century in Syria-Palestine, and considerably later in Egypt and the western Islamic world. {cite:schibille-islamic-glass-2022 p. 22} In Egypt it was still made until about 870; the last glass weight of "Egypt 2" composition dates to the first year of [[person/ahmad-ibn-tulun|Ahmad ibn Tulun]]'s governorship (868). {cite:schibille-islamic-glass-2022 p. 57} {cite:schibille-islamic-glass-2022 p. 234} Nadine Schibille links this to restrictions on natron extraction imposed by the director of finances [[person/ahmad-ibn-al-mudabbir|Ibn al-Mudabbir]], and explains the late transition in Egypt partly by its natural natron deposits. {cite:schibille-islamic-glass-2022 p. 234}
+## Pada era Islam
+Produksi kaca natron berlanjut selama era Islam, dan transisi ke [[concept/plant-ash-glass|Abu Tanaman Kaca]] kecuali pada awal abad kesembilan di Levant, dan jauh kemudian di Mesir serta Barat Islam. {cite:schibille-islamic-glass-2022 p. 22} Di Mesir, kaca dibuat dari kayu ini hingga sekitar tahun 870 M, dan satu lagi [[concept/islamic-glass-weights|Simbal kaca]] tentang pelantikan 'Misr 2' yang tertanggal pada tahun pertama Mandat [[person/ahmad-ibn-tulun|Ahmed bin Tulun]] ⁦(868م)⁩. {cite:schibille-islamic-glass-2022 p. 57} {cite:schibille-islamic-glass-2022 p. 234} Nadine Scheppel mengaitkan hal ini dengan pembatasan yang diberlakukan oleh direktur ketidakhadiran. [[person/ahmad-ibn-al-mudabbir|Anak otak sang dalang]] Ekstraksi natron, dan keterlambatan migrasi di Mesir, sebagian dijelaskan oleh keberadaan endapan natron alami di sana. {cite:schibille-islamic-glass-2022 p. 234}
 
-## The Damascus mosaics
-Schibille and colleagues analysed 908 tesserae from the mosaics of the [[building/umayyad-mosque|Great Umayyad Mosque]] in Damascus, whose main group she calls "Egypt 1Ax", an Egyptian natron glass. {cite:schibille-islamic-glass-2022 p. 57} {cite:schibille-islamic-glass-2022 p. 58} She sees in this the steady demise of Levantine natron glassmaking against a still-flourishing Egyptian natron industry. {cite:schibille-islamic-glass-2022 p. 233}
+## Mosaik Damaskus
+Schippel dan rekan-rekannya menganalisis 908 lobus mosaik [[building/umayyad-mosque|Masjid Umayyah]] di Damaskus, dan koleksi utamanya disebut 'Egypt 1Ax' yang terbuat dari kaca natron Mesir. {cite:schibille-islamic-glass-2022 p. 57} {cite:schibille-islamic-glass-2022 p. 58} Dia percaya hal ini menggambarkan kemunduran kaca Levantine dibandingkan dengan industri natrun Mesir yang berkembang pada masa itu. {cite:schibille-islamic-glass-2022 p. 233}

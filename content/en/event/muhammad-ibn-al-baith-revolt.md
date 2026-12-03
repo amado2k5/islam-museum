@@ -2,15 +2,16 @@
 id: event/muhammad-ibn-al-baith-revolt
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/muhammad-ibn-al-baith-revolt.md}
 ---
 ## Overview
-Marand was a small village where Halbas, father of al-Ba'ith, settled. Al-Ba'ith and his son [[person/muhammad-ibn-al-buayth|Muhammad ibn al-Buayth]] fortified it and built palaces there. In the caliphate of al-Mutawakkil Muhammad rebelled, and [[person/buna-al-saghir|Buna al-Saghir]], client of the commander of the faithful, fought him until he defeated him. {cite:futuh-buldan-maarif-1407}
+Marand adalah sebuah desa kecil tempat Halbas, ayah Bath, menetap. Bath dan putranya [[person/muhammad-ibn-al-buayth|Muhammad bin Al-Buwayth]] memperkuatnya dan membangun istana di sana. Selama masa kekhalifahan Al-Mutawakkil, Muhammad memberontak, dan [[person/buna-al-saghir|Anak kecilnya]], seorang agen pemimpin para penganut, ia melawannya sampai akhirnya mengalahkannya. {cite:futuh-buldan-maarif-1407}
 
-## The result
-Buna took Muhammad to Samarra, and demolished the wall of [[place/marand|Marand]] and that palace. {cite:futuh-buldan-maarif-1407}
+## Hasil
+Ia membawa Buna Muhammad ke Samarra, dan merobohkan sebuah tembok [[place/marand|Marand]] Dan itu adalah istana. {cite:futuh-buldan-maarif-1407}
 
-## Lineage
-The source says that al-Ba'ith was of the descendants of Utayb ibn Amr ibn Wahb ibn Afsa ibn Di'mi ibn Judayla ibn Asad ibn Rabi'a, and gives another view: Utayb ibn Awf ibn Sinan. {cite:futuh-buldan-maarif-1407}
+## Garis Keturunan
+Sumber tersebut mengatakan bahwa Al-Baath adalah keturunan Utayb ibn Amr ibn Wahb ibn Afsi ibn Dimi ibn Judayla ibn Asad ibn Rabi'ah, dan menawarkan pandangan lain: Utayb ibn Awf ibn Sinan. {cite:futuh-buldan-maarif-1407}
 
-A second source is needed: the data gives no specific date.
+Sumber kedua diperlukan: data tidak memberikan tanggal spesifik.

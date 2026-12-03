@@ -2,11 +2,12 @@
 id: concept/al-zill-yawm-al-qiyama
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-zill-yawm-al-qiyama.md}
 ---
 
 ## Overview
-The Shade on the Day is God's honour for His servants: He shades them in His shade on the day of no shade but His {cite:sahih-al-bukhari}.
+Bayangan hari ini adalah kehormatan Tuhan kepada para hamba-Nya: Dia menaungi mereka di bawah bayangan-Nya pada hari ketika tidak ada bayangan selain bayangan-Nya. {cite:sahih-al-bukhari}.
 
-## In the hadith
-The two Sahihs record from Abu Hurayra that the Prophet said: seven God shades in His shade on the day of no shade but His — a just ruler; a youth raised in God's worship; a man whose heart hangs on the mosques; two who love each other for God, meeting and parting on it; a man called by a woman of rank and beauty who says I fear God; a man who gives charity so secretly his left hand does not know what his right spends; and a man who remembers God alone and his eyes overflow {cite:sahih-al-bukhari} {cite:sahih-muslim}.
+## Dalam Hadis
+Dua Shahih dari Abu Huraira menyebutkan bahwa Nabi berkata: 'Tujuh bayangan Allah berada di bawah bayangan-Nya pada Hari Teduh-Nya kecuali Milik-Nya' — seorang penguasa yang adil; seorang pemuda yang dibesarkan dalam penyembahan kepada Allah; seorang pria yang hatinya melekat pada masjid; dua orang yang saling mencintai demi Allah, bertemu dan berpisah; seorang pria yang dipanggil oleh wanita bertubuh dan cantik yang berkata, 'Aku takut kepada Allah'; seorang pria yang memberi amal secara diam-diam tanpa mengetahui apa yang digunakan tangan kanannya; dan seorang pria yang hanya mengingat Allah dengan matanya yang melimpah. {cite:sahih-al-bukhari} {cite:sahih-muslim}.

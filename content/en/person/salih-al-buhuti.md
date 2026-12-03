@@ -2,9 +2,10 @@
 id: person/salih-al-buhuti
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salih-al-buhuti.md}
 ---
-## Overview
-Salih ibn Hasan ibn Ahmad al-Buhuti was an inheritance scholar, an Egyptian Azhari Hanbali, born and died at Cairo in 1121 AH (1709 CE); the nisba refers to Buhut in the Gharbiyya province of Egypt. {cite:al-aalam v.3 p.190}
+## Ringkasan
+Saleh ibn Hasan ibn Ahmad al-Bahuti: Fardi, seorang Hanbali Azhari Mesir, lahir dan meninggal di Kairo pada tahun 1121 H (1709 M). Al-Bahuti dikaitkan dengan Bahot di wilayah Barat Mesir. {cite:al-aalam v.3 p.190}
 
-He wrote an alfiyya on inheritance covering the four schools, called 'Umdat al-Farid, which Ibrahim ibn Abd Allah al-Faridi commented under the title al-'Adhb al-Fa'id; an alfiyya on Shafi'i fiqh; Nazm al-Kafi; and glosses and marginalia. {cite:al-aalam v.3 p.190}
+Ia menulis "Alfiyyah fi al-Fara'id," kumpulan komprehensif dari empat aliran pemikiran, yang ia sebut "Umdat al-Farid," dijelaskan oleh Ibrahim ibn Abdullah al-Faridi, dan komentarnya disebut "Al-Adhdhab al-Fa'id," "Alfiyyah fi Fiqh al-Shafi'iyyah," "Nazm al-Kafi," serta anotasi dan catatan. {cite:al-aalam v.3 p.190}

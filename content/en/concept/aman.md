@@ -2,30 +2,31 @@
 id: concept/aman
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/aman.md}
 ---
-## Definition
-Aman in the lexical sense is the absence of an expected harm; its root is the calm of the soul and the lifting of fear. It names both a state and the instrument that grants it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3372}
-In the technical sense it is the lifting of the lawful killing, enslavement and seizure of the property of an enemy in war, while he remains under Islamic rule. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3372}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3373}
+## Definisi
+Keamanan adalah bahasa untuk tidak mengharapkan bahaya di waktu yang akan datang, dan akar keamanan adalah ketenangan jiwa dan penghilangan rasa takut. Istilah ini juga digunakan sebagai nama untuk negara dan kontrak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3372}
+Secara teknis: pelanggaran darah perang, uangnya, dan harta bendanya selama pertempuran atau dikenakan hukuman, sementara dia tetap berada di bawah pemerintahan Islam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3372}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3373}
 
 ## Related terms
-- Truce (hudna): a contract with enemies to stop fighting for a time, for a price or without one; only the imam or his deputy may conclude it, while aman may be given by an individual Muslim. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3373}
-- Poll-tax (jizya): protects lives, property and honour; only the imam may impose it; it is permanent and cannot be cancelled, while aman is a binding-less contract that can be annulled under conditions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3373}
+- Gencatan senjata: Kontrak bagi rakyat perang untuk berhenti berperang untuk jangka waktu tertentu, baik dengan kompensasi maupun tanpa kompensasi, dan kontrak ini hanya dibuat oleh Imam atau wakilnya, berbeda dengan keamanan yang berlaku bagi Muslim secara individu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3373}
+- Jizya: Ia membutuhkan perlindungan darah dan perlindungan harta serta kehormatan, dan hanya Imam yang mengikatnya. Kontrak ini seumur hidup dan tidak batal, berbeda dengan jaminan, yang merupakan kontrak tidak mengikat dan dapat dibatalkan dengan syaratnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3373}
 
-## Ruling
-The default is that giving or asking for aman is permitted; it is forbidden or disliked where it leads to harm or to neglect of a duty. Its effect is that the enemy is safe from killing, enslavement and seizure, and Muslims may not kill their men or enslave their women and children. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3373}
+## Kesimpulan Keseluruhan
+Prinsip dasarnya adalah bahwa pemberian atau permintaan keamanan diperbolehkan, dan dilarang atau tidak disukai jika menyebabkan kerugian atau pelanggaran kewajiban. Putusannya adalah bahwa keamanan ditetapkan bagi non-Muslim terhadap pembunuhan, penahanan, dan penjarahan kekayaan, sehingga Muslim dilarang membunuh pria mereka dan memperbudak wanita mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3373}
 
-## How aman is given
-Aman is made by any clear or implied word in any language, by writing, by a message, or by a sign that conveys it, since it is an intention that the giver shows in speech, writing or sign. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3373}
+## Di mana ada rasa aman
+Keamanan diwujudkan oleh setiap kata atau metafora eksplisit yang menyampaikan tujuan, dalam bahasa apa pun, dalam tulisan, pesan, atau gestur yang dipahami, karena keamanan adalah makna dalam jiwa yang disampaikan oleh orang percaya melalui ucapan, tulisan, atau gerakan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3373}
 
-## Conditions
-- The Malikis, Hanbalis and most Shafi'is require that no harm follow; al-Balqini adds that aman given by anyone but the imam needs a public interest; the Hanafis require an evident public interest, such as aman given when the Muslims are weak and the enemy strong. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3373}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3374}
-- The giver: the imam may grant aman to all unbelievers, and an individual Muslim's aman is valid for a limited number according to most jurists; the Hanafis hold that one person may grant it to any number. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3374}
-- Conditions of the giver: Islam, so an unbeliever's aman is not valid even if he fights with the Muslims; sanity, so a madman or a child who cannot think is excluded; adulthood, required by most jurists against al-Shaybani; and freedom from the enemy's control. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3374}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3375}
-- Maleness is not required by most jurists, so a woman may give aman; Ibn al-Majishun of the Malikis disagreed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3375}
+## Kondisi
+- Maliki, Hanbali, dan sebagian besar Shafi'i mengharuskan tidak ada bahaya, sementara Al-Balqini membatasi hal ini untuk kepentingan umat Muslim, sementara Hanafi mengharuskan manfaat yang tampak, seperti memberi dalam kasus kelemahan di kalangan Muslim. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3373}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3374}
+- Siapa yang berhak memberikan keamanan: Amanah Imam berlaku untuk semua non-Muslim dan individu, dan keselamatan individu Muslim berlaku menurut mayoritas untuk jumlah terbatas, dan menurut Hanafi, berlaku untuk sejumlah individu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3374}
+- Syarat bagi seorang beriman: Islam, jadi keselamatan orang kafir tidak berlaku meskipun dia berjuang bersama Muslim; pikiran waras, sehingga keselamatan orang gila dan anak tidak sah; dan pubertas menurut mayoritas, tidak seperti Muhammad ibn al-Hasan; dan tidak ditindas oleh kafir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3374}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3375}
+- Maskulinitas bukanlah syarat menurut mayoritas, sehingga keselamatan perempuan dianggap sah. Ibn al-Majshun tidak setuju dengan Maliki. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3375}
 
-## Related places
-The rules of aman are treated in the chapters on the conduct of war and jihad, and in the entry on the one who holds aman (mustamin). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3375}
+## Lokasi Pencarian
+Aturan keselamatan dalam bab perjalanan dan jihad, serta dalam istilah (mustaman). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3375}
 
-## In Ragheb El-Sergani's programme What Did Muslims Bring to the World
-In the fifteenth episode [[person/ragheb-al-sergani|Ragheb El-Sergani]] makes safe-conduct one of the rules of the ethics of war in Islam: the Prophet's saying that war is deception concerns, for him, military planning and misleading the enemy by indirect speech, not breaking a covenant, since the Prophet used to charge his armies not to act treacherously. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:17:00} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:17:30} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:18:00} He mentions a hadith disowning whoever grants a man safety for his life and then kills him, even if the man killed was an unbeliever. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:18:00} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:18:30} He relates that Umar ibn al-Khattab heard, during the conquests of Syria and Persia, that some Muslims would chase a Persian until he took refuge on a mountain, grant him safety and then kill him, and threatened to behead anyone who did so; this is his telling. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:19:00} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:19:30} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:20:00} Whoever has given safe-conduct, he says, may not afterwards raise the sword against the one he made safe, even an unbeliever. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:20:30}
+## Dalam program "Apa yang Telah Sumbangkan Muslim kepada Dunia" oleh Ragheb El-Serjani
+membuat [[person/ragheb-al-sergani|Ragheb Al, Sergani]] Keamanan dalam pasal kelima belas aturan etika perang dalam Islam: Pernyataan Nabi bahwa perang adalah trik berkaitan dengan perencanaan militer dan permainan kata, bukan melanggar perjanjian, karena Nabi menasihati tentaranya untuk tidak mengkhianati mereka. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:17:00} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:17:30} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:18:00} Ada juga hadits tentang disosiasi dari seseorang yang percaya pada darah seseorang lalu membunuhnya, meskipun orang yang dibunuh itu adalah orang yang tidak percaya. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:18:00} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:18:30} Ia menceritakan bahwa Umar ibn al-Khattab sampai kepadanya selama penaklukan Levant dan Persia bahwa beberapa Muslim mengejar seorang pria Persia sampai ia berlindung di gunung, mereka mengamankannya lalu membunuhnya. Ia mengancam akan memenggal siapa pun yang melakukannya; inilah narasinya. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:19:00} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:19:30} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:20:00} Dia mengatakan bahwa siapa pun yang memberi keamanan tidak boleh menyerang orang yang aman dengan pedang, meskipun dia seorang kafir. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep15 00:20:30}

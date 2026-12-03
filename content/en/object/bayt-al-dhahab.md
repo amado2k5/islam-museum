@@ -2,14 +2,15 @@
 id: object/bayt-al-dhahab
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/bayt-al-dhahab.md}
 ---
 ## Overview
-A house in the wilds of India, in the land of Makran and Qandahar, which only worshippers and ascetics from India reach. {cite:fihrist-ibn-al-nadim p.486-487}
+Sebuah rumah di padang belantara India, di tanah Makran dan Kandahar, hanya dapat diakses oleh para pemuja dan pertapa dari India. {cite:fihrist-ibn-al-nadim p.486-487}
 
-## Abu Dulaf's description
-Abu Dulaf al-Yanbu'i relates that it is built of gold, seven cubits long and as wide, and twelve cubits high. It is set with jewels, and in it are scattered red rubies and pearls, some the size of a bird's egg or larger. {cite:fihrist-ibn-al-nadim p.486-487}
+## Deskripsi Abu Dalaf
+Abu Dalaf al-Yanbu'i menceritakan bahwa batu ini terbuat dari emas, berukuran tujuh hasta panjang dan dua belas hasta lebar. Batu ini dihiasi dengan permata, dan berisi delima merah serta mutiara yang tersebar, beberapa di antaranya sebesar telur burung atau lebih besar. {cite:fihrist-ibn-al-nadim p.486-487}
 
-He claimed that rain and torrents do not reach it, but part away from it to the right and left. It is also said to hang between heaven and earth without any support. {cite:fihrist-ibn-al-nadim p.486-487}
+Ia mengklaim bahwa hujan dan arus deras tidak sampai ke sana, melainkan terpisah dari sana di kanan dan kiri. Dikatakan juga bahwa air itu menggantung di antara langit dan bumi tanpa dukungan apapun. {cite:fihrist-ibn-al-nadim p.486-487}
 
-These are reports that Ibn al-Nadim transmits, and the record contains nothing that verifies them: an additional source is needed.
+Ini adalah laporan yang dikirim oleh Ibn al-Nadim, dan catatan tidak memuat apa pun untuk membuktikannya: diperlukan sumber tambahan.

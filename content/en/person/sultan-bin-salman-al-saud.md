@@ -2,57 +2,58 @@
 id: person/sultan-bin-salman-al-saud
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sultan-bin-salman-al-saud.md}
 ---
-## Summary
-Prince Sultan bin Salman Al Saud (born 27 June 1956 in Riyadh) is a Saudi prince and former Royal Saudi Air Force pilot who flew in 1985 as a payload specialist aboard the American Space Shuttle Discovery, becoming the first member of a royal family, the first Arab and the first Muslim to fly in space, and the youngest person ever to fly on a space shuttle. {cite:wikipedia-sultan-bin-salman-al-saud-en} {cite:wikipedia-sultan-bin-salman-al-saud-ar}
+## Ringkasan
+Pangeran Sultan bin Salman bin Abdulaziz Al Saud (lahir 27 Juni 1956, di Riyadh) adalah seorang pangeran Saudi dan mantan pilot di Angkatan Udara Kerajaan Saudi. Pada tahun 1985, ia terbang sebagai spesialis kargo di atas pesawat ulang-alik Amerika Discovery. Ia menjadi anggota pertama keluarga kerajaan, Arab pertama, Muslim pertama yang terbang ke luar angkasa, dan termuda yang terbang dengan pesawat ulang-alik luar angkasa dalam sejarah. {cite:wikipedia-sultan-bin-salman-al-saud-en} {cite:wikipedia-sultan-bin-salman-al-saud-ar}
 
-He is the second son of King Salman and his eldest surviving son, and a grandson of the kingdom's founder, King Abdulaziz; he led Saudi Arabia's tourism and national heritage sector for two decades and then chaired the Saudi Space Commission from its inception. {cite:wikipedia-sultan-bin-salman-al-saud-en} {cite:wikipedia-sultan-bin-salman-al-saud-ar}
+Ia adalah putra kedua Raja Salman bin Abdulaziz dan putra sulung yang masih hidup, serta cucu dari pendiri Kerajaan, Raja Abdulaziz. Ia memimpin sektor pariwisata dan warisan nasional di negaranya selama dua dekade, kemudian memimpin Dewan Direksi Komisi Antariksa Saudi saat didirikan. {cite:wikipedia-sultan-bin-salman-al-saud-en} {cite:wikipedia-sultan-bin-salman-al-saud-ar}
 
-## Early life and education
-Sultan was born in Riyadh on 27 June 1956, the second son of Prince Salman, then governor of Riyadh province and now King of Saudi Arabia; his mother was Sultana bint Turki Al Sudairi, and he is a full brother of Fahd, Ahmed, Abdulaziz, Faisal and Hassa. {cite:wikipedia-sultan-bin-salman-al-saud-en}
+## Kehidupan Awal dan Pendidikan
+Sultan lahir di Riyadh pada 27 Juni 1956. Ia adalah putra kedua dari Pangeran Salman, yang saat itu menjabat sebagai Gubernur Wilayah Riyadh dan Raja Arab Saudi saat ini. Ibunya adalah Putri Sultana bint Turki bin Ahmed Al-Sudairi. Ia adalah saudara dari Pangeran Fahd, Ahmed, Abdulaziz, Faisal, dan Putri Hassa. {cite:wikipedia-sultan-bin-salman-al-saud-en}
 
-He completed his elementary and secondary education in Riyadh, received a bachelor's degree in mass communications from the University of Denver, and a master's degree in social and political science with distinction from Syracuse University's Maxwell School of Citizenship and Public Affairs in 1999; his thesis, according to the Arabic article, was titled "Tribal transformation and national construction in the Saudi experience". {cite:wikipedia-sultan-bin-salman-al-saud-en} {cite:wikipedia-sultan-bin-salman-al-saud-ar}
+Ia menyelesaikan pendidikan dasar dan menengah di Riyadh, meraih gelar Sarjana Komunikasi Massa dari University of Denver, dan gelar Magister Ilmu Sosial dan Politik dengan predikat kehormatan dari Maxwell School of Citizenship and Public Affairs di Syracuse University pada tahun 1999. Menurut artikel berbahasa Arab, tesisnya berjudul "Transformasi Suku dan Pembangunan Nasional dalam Pengalaman Saudi." {cite:wikipedia-sultan-bin-salman-al-saud-en} {cite:wikipedia-sultan-bin-salman-al-saud-ar}
 
-## Early career
-Sultan began his career in 1982 as a researcher in the department of international communications at the Ministry of Information, where he served until 1984; he was deputy director of the Saudi media committee for the Saudi athletes at the 1984 Los Angeles Olympics, and later that year acting director of the ministry's newly created department of TV advertising. {cite:wikipedia-sultan-bin-salman-al-saud-en}
+## Awal Karier Profesionalnya
+Sultan memulai kariernya pada tahun 1982 sebagai peneliti di Departemen Komunikasi Internasional di Kementerian Informasi Saudi hingga tahun 1984. Ia menjabat sebagai Wakil Direktur Komite Media Saudi untuk Atlet Saudi yang berpartisipasi dalam Olimpiade Los Angeles 1984, kemudian menjadi Direktur Sementara Departemen Iklan Televisi yang didirikan di kementerian pada tahun yang sama. {cite:wikipedia-sultan-bin-salman-al-saud-en}
 
-He also held early civil aviation qualifications: the Arabic article records an American federal aviation licence in 1976 and a Saudi civil aviation licence in 1978, with a French validation of foreign pilot licences in 2009. {cite:wikipedia-sultan-bin-salman-al-saud-ar}
+Ia juga memperoleh pengalaman awal dalam penerbangan sipil: ia mendapat lisensi dari Administrasi Penerbangan Federal AS pada tahun 1976, memimpin Penerbangan Sipil Saudi pada tahun 1978, dan kemudian memperoleh persetujuan Prancis untuk lisensi penerbangan asing pada tahun 2009. {cite:wikipedia-sultan-bin-salman-al-saud-ar}
 
-## The spaceflight
-From 17 to 24 June 1985 Sultan flew as a payload specialist on the STS-51-G Discovery mission, one of a seven-member international crew that also included American and French astronauts, representing the Arab Satellite Communications Organization (ARABSAT) in deploying its satellite ARABSAT-1B. {cite:wikipedia-sultan-bin-salman-al-saud-en}
+## Perjalanan Luar Angkasanya
+Dari 17 hingga 24 Juni 1985, Sultan, seorang spesialis muatan, terbang dengan pesawat ulang-alik Discovery STS-51G, bagian dari kru internasional yang terdiri dari tujuh anggota termasuk astronot Amerika dan Prancis, mewakili Organisasi Telekomunikasi Antariksa Arab (Arabsat) dalam peluncuran satelit Arabsat-1B. {cite:wikipedia-sultan-bin-salman-al-saud-en}
 
-At the time of his flight he had over 1,000 cumulative flight hours; as of February 2020 he had over 8,000 flight hours as a military and civilian pilot. {cite:wikipedia-sultan-bin-salman-al-saud-en}
+Pada saat penerbangannya di usia dua puluh delapan tahun, jam terbangnya melebihi seribu jam, dan pada Februari 2020, ia telah memiliki lebih dari delapan ribu jam terbang militer dan sipil. {cite:wikipedia-sultan-bin-salman-al-saud-en}
 
-He later helped establish the Association of Space Explorers, the international organisation of astronauts and cosmonauts who have been in space, and serves on its International Executive Committee; in 1985 he recorded a commercial message broadcast on MTV during the Live Aid concert, one of 33 such messages by notable individuals. {cite:wikipedia-sultan-bin-salman-al-saud-en}
+Setelah perjalanannya, ia membantu mendirikan Space Explorers Association, sebuah organisasi internasional yang melibatkan astronot dan navigator yang pernah terbang ke luar angkasa, dan ia adalah anggota komite eksekutif internasionalnya. Pada tahun 1985, ia merekam pesan iklan yang disiarkan oleh MTV selama acara 'Live Aid', yang merupakan salah satu dari tiga puluh tiga pesan dari tokoh-tokoh terkemuka. {cite:wikipedia-sultan-bin-salman-al-saud-en}
 
-## Career after space
-Sultan served in the Royal Saudi Air Force from 1985, holding the rank of lieutenant colonel and passing through King Faisal Air College in Riyadh and King Abdulaziz Air Base in Dhahran, and retired in 1996 with the rank of colonel. {cite:wikipedia-sultan-bin-salman-al-saud-en} {cite:wikipedia-sultan-bin-salman-al-saud-ar}
+## Perjalanan luar angkasa
+Sultan bertugas di Angkatan Udara Kerajaan Saudi sejak 1985, naik pangkat menjadi Letnan Kolonel, dan bersekolah di King Faisal Air College di Riyadh serta Pangkalan Udara King Abdulaziz di Dhahran, pensiun pada tahun 1996 dengan pangkat kolonel. {cite:wikipedia-sultan-bin-salman-al-saud-en} {cite:wikipedia-sultan-bin-salman-al-saud-ar}
 
-He founded the Saudi Aviation Club and chairs its board, and is honorary president of the Arab Tourism Organization. {cite:wikipedia-sultan-bin-salman-al-saud-ar}
+Ia adalah pendiri dan ketua Saudi Aviation Club, serta presiden kehormatan Arab Tourism Organization. {cite:wikipedia-sultan-bin-salman-al-saud-ar}
 
-He served as secretary general of the Saudi Commission for Tourism and National Heritage from its inception in 2000 and as its president and chairman from 2009 until 27 December 2018, contributing significantly to Saudi Arabia's tourism and national heritage strategy and to organisational building in the Saudi government. {cite:wikipedia-sultan-bin-salman-al-saud-en} {cite:wikipedia-sultan-bin-salman-al-saud-ar}
+Ia menjabat sebagai Sekretaris Jenderal Komisi Tertinggi untuk Pariwisata — yang kemudian menjadi Otoritas Umum untuk Pariwisata dan Warisan Nasional — sejak didirikan pada tahun 2000, kemudian memimpin dari tahun 2009 hingga 27 Desember 2018. Ia berkontribusi dalam pembangunan dan pengembangan strategi pariwisata dan warisan nasional Kerajaan. {cite:wikipedia-sultan-bin-salman-al-saud-en} {cite:wikipedia-sultan-bin-salman-al-saud-ar}
 
-On 27 December 2018 he was appointed chairman of the board of the Saudi Space Commission with the rank of minister, remaining in the post until 2 May 2021 according to the Arabic article, and was then appointed special advisor to the King with the rank of minister and chairman of the board of trustees of the King Salman Foundation, a newly established non-profit organisation. {cite:wikipedia-sultan-bin-salman-al-saud-en} {cite:wikipedia-sultan-bin-salman-al-saud-ar}
+Pada 27 Desember 2018, ia diangkat sebagai Ketua Dewan Direksi Komisi Antariksa Saudi dengan pangkat menteri, menjabat hingga 2 Mei 2021, menurut artikel Arab tersebut. Ia kemudian diangkat sebagai Penasihat Khusus Raja dengan pangkat Menteri dan Ketua Dewan Pengawas yayasan nirlaba King Salman. {cite:wikipedia-sultan-bin-salman-al-saud-en} {cite:wikipedia-sultan-bin-salman-al-saud-ar}
 
-## Architectural heritage and books
-In 2005 Sultan founded the Prince Sultan bin Salman Award for Architectural Heritage, aiming to promote a culture of care for the architectural heritage of Saudi Arabia. {cite:wikipedia-sultan-bin-salman-al-saud-ar}
+## Warisan Perkotaan dan Karya-karyanya
+Pada tahun 2005, Sultan mendirikan Penghargaan Pangeran Sultan bin Salman untuk Warisan Perkotaan, yang bertujuan mempromosikan budaya kepedulian terhadap warisan perkotaan di Kerajaan. {cite:wikipedia-sultan-bin-salman-al-saud-ar}
 
-His books include Early Documents in (Saudi) Architectural Legacy (2010), The Architectural Heritage (2010), One Planet — the story of the first Arab mission to space (2011), written with Ahmed Nabil Abo Khatwa and Tarek Ali Fadaak, and The Possible Imagination; he also edited William Facey's Back to Earth: Adobe Building in Saudi Arabia (Al Turath Foundation, 2015). {cite:wikipedia-sultan-bin-salman-al-saud-en}
+Di antara bukunya adalah: "Early Documents in the Journey of Urban Heritage" (2010), "Urban Heritage" (2010), "One Planet: The Story of the First Arab Space Mission" (2011), yang ditulis bersama oleh Ahmed Nabil Abu Khatwa dan Tarek Ali Fadaq, "Possible Imagination," dan mengedit buku William Vesey "Return to Earth: Building with Clay in Saudi Arabia," yang diterbitkan oleh Heritage Foundation pada tahun 2015. {cite:wikipedia-sultan-bin-salman-al-saud-en}
 
-## Positions and criticism
-This section should be read as a presentation of positions reported by the sources, not as the museum's verdict on them.
+## Posisi dan Kritik
+Bagian ini harus dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
 
-The English article recounts that after landing he spoke with Abdulaziz ibn Baz, the Saudi scholar who later became Grand Mufti, and told him he had observed the rotation of the Earth; Ibn Baz, the article says, had previously held that "the Earth is fixed and stable", but he trusted Sultan as a Muslim witness. The museum presents this account attributed to its source, without adopting a verdict on the scientific or juristic question it touches. {cite:wikipedia-sultan-bin-salman-al-saud-en}
+Artikel berbahasa Inggris tersebut menceritakan bahwa setelah pendaratannya, ia berbicara dengan Sheikh Abdulaziz bin Baz, seorang cendekiawan Saudi yang kemudian menjadi Mufti Agung Kerajaan, yang mengatakan kepadanya bahwa ia sendiri menyaksikan rotasi Bumi; menurut artikel tersebut, Ibn Baz sebelumnya percaya bahwa "Bumi tetap dan stabil," tetapi ia mempercayai Sultan sebagai saksi Muslim. Museum memamerkan kisah yang dikaitkan dengan sumbernya, tanpa mengadopsi keputusan atas masalah ilmiah atau yurisprudensi yang terkait dengannya. {cite:wikipedia-sultan-bin-salman-al-saud-en}
 
-His name has long been associated with disability causes in Saudi Arabia: his honours, as listed in the Arabic article, include "Man of the Year 1997" for his contributions in the field of disability, from Al Majalla magazine, and a 1999 certificate from Temple University's medical college for leadership toward improving the lives of disabled people. {cite:wikipedia-sultan-bin-salman-al-saud-ar}
+Namanya telah lama dikaitkan dengan isu disabilitas di Arab Saudi: ia menerima penghargaan termasuk 'Man of the Year 1997' atas kontribusinya terhadap disabilitas dari majalah Al-Majalla, serta sertifikat penghargaan dari Temple University College of Medicine pada tahun 1999 atas kepemimpinannya dalam meningkatkan kehidupan penyandang disabilitas, menurut daftar penghargaan dalam artikel berbahasa Arab tersebut. {cite:wikipedia-sultan-bin-salman-al-saud-ar}
 
-## Honours
-His many decorations include the King Abdulaziz Sash (1985), NASA's Space Flight Medal and a certificate of appreciation from the Johnson Space Center (1985), the French Chevalier honour (1985), an honorary doctorate in science from King Fahd University of Petroleum and Minerals (1986), orders and medals from numerous Arab, Muslim and other states, and the Kuwait liberation medals (1993). {cite:wikipedia-sultan-bin-salman-al-saud-ar}
+## Penghargaan
+Di antara banyak penghargaan yang diterimanya adalah: Pedang Raja Abdulaziz (1985), Medali Luar Angkasa dan Sertifikat Apresiasi dari Johnson Space Center NASA (1985), Medali Kehormatan Kehormatan Prancis (1985), gelar Doktor Kehormatan dalam Ilmu Pengetahuan dari King Fahd University of Petroleum and Minerals (1986), medali dan medali dari banyak negara Arab, Islam, dan asing, serta Medali Pembebasan Kuwait (1993). {cite:wikipedia-sultan-bin-salman-al-saud-ar}
 
 ## Personal life
-Sultan is married to Princess Haifa bint Saud Al Faisal and has three children; he owns a farm in Diriyah combining modern facilities in a historical setting, which, according to the English article, reflects his attempt to retrace the origins of the Al Saud family and to document the Al Saud's claims over Najd. {cite:wikipedia-sultan-bin-salman-al-saud-en} {cite:wikipedia-sultan-bin-salman-al-saud-ar}
+Sultan menikah dengan Putri Haifa bint Saud Al-Faisal, dan sang pangeran memiliki tiga anak. Ia memiliki sebuah peternakan di Diriyah yang menggabungkan fasilitas modern dengan kerangka sejarah, yang menurut artikel berbahasa Inggris mencerminkan usahanya untuk menelusuri asal-usul keluarga Al Saud dan mendokumentasikan klaim mereka atas Najd. {cite:wikipedia-sultan-bin-salman-al-saud-en} {cite:wikipedia-sultan-bin-salman-al-saud-ar}
 
-## References
-- The defined sources cited above, registered in `data/source/`.
-- Later translations and edits of this article require periodic review with clear update dates.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

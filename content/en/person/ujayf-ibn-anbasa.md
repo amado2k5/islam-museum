@@ -2,12 +2,13 @@
 id: person/ujayf-ibn-anbasa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ujayf-ibn-anbasa.md}
 ---
 ## Overview
-Ujayf ibn Anbasa, a man of Khurasan, whom the caliph al-Mu'tasim appointed to fight the Zutt who had cut the road at al-Bataiha {cite:futuh-buldan-maarif-1407}.
+Ajif ibn Anbasa, seorang pria dari Khorasan, ditunjuk oleh Khalifah al-Mu'tasim untuk melawan Zut yang memblokir jalan di Al-Bata'ihah {cite:futuh-buldan-maarif-1407}.
 
-## Fighting the Zutt
-al-Mu'tasim added to him many commanders and soldiers, and refused him nothing he asked for in money. Ujayf stationed fast horses between the marshes and the City of Peace, so that news of the Zutt reached him within hours. He cut off the water from them at great expense until he took them, and not one of them escaped. He brought them to the City of Peace in small boats {cite:futuh-buldan-maarif-1407}.
+## Melawan Zoot
+Al-Mu'tasim menambah banyak komandan dan tentara kepadanya, dan ia tidak menolak apa pun yang ia minta, ia meminta uang. Agif menempatkan kuda-kuda cepat di antara rawa dan Kota Damai, hingga kabar minyak sampai kepadanya dalam beberapa jam. Ia memutus air dari mereka dengan harga mahal hingga ia menangkap mereka, dan tidak ada yang lolos. Ia membawa mereka ke Kota Damai dengan perahu kecil {cite:futuh-buldan-maarif-1407}.
 
-The entry needs an additional source: the page does not record the year of this campaign.
+Input memerlukan sumber tambahan: halaman tidak mencatat tahun kampanye ini.

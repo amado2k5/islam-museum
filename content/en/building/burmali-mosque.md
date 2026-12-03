@@ -2,18 +2,19 @@
 id: building/burmali-mosque
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/burmali-mosque.md}
 ---
 
 ## Summary
-Burmalı Camii is a small mosque just north of the Şehzade complex on the Third Hill, built about 1550 by the kadı of Egypt, Emin Nurettin Osman Efendi, and restored in the early 1970s {cite:freely-ottoman-architecture-2011 p.256-257}. Though of the simplest kind — a square room with a flat wooden ceiling — it has peculiarities all its own {cite:freely-ottoman-architecture-2011 p.257}.
+Masjid Burmali adalah masjid kecil di utara kompleks Shahzadeh di gundukan ketiga. Masjid ini dibangun sekitar tahun 1550 M oleh Amin Nur al-Din Osman Effendi, hakim Mesir, dan dipugar pada awal 1970-an. {cite:freely-ottoman-architecture-2011 p.256-257}. Ini adalah salah satu tipe paling sederhana — ruangan persegi dengan langit-langit kayu datar — tetapi memiliki ciri khas {cite:freely-ottoman-architecture-2011 p.257}.
 
-## The spiral minaret
-Most notable is the brick minaret with spiral ribs from which the mosque takes its name (burmalı = spiral): unique in Istanbul and a late survival of an older tradition found at Amasya, Antalya and elsewhere {cite:freely-ottoman-architecture-2011 p.257}. The pitched (not domed) porch rests on four columns with Byzantine Corinthian capitals — reused ancient capitals being very rare in Istanbul; restorer Bayan Cahide Tamer found four matching capitals in the Archaeological Museum to replace the decayed originals {cite:freely-ottoman-architecture-2011 p.257}. The entrance portal sits on the right rather than in the middle, for no evident reason {cite:freely-ottoman-architecture-2011 p.257-258}.
+## Mercusuar Bengkok
+Fitur-fiturnya menunjukkan menara spiral bata yang menjadi asal nama masjid ini (Burmali berarti bengkok): unik di Istanbul dan merupakan sisa tradisi kuno dengan contoh di Amasya dan Antalya {cite:freely-ottoman-architecture-2011 p.257}. Langit-langit dengan langit-langit miring tanpa kubah, didukung oleh empat kolom dengan kapitel Bizantium Korintus; penggunaan kembali kapitel kuno sangat jarang di Istanbul, dan pemulih Bayan Jahida Tamer menemukan empat kapitel serupa di Museum Arkeologi yang menggantikan kapitel asli yang sudah rusak {cite:freely-ottoman-architecture-2011 p.257}. Dan pintu masuk berada di sisi kanan fasad, bukan di tengahnya, tanpa alasan yang jelas. {cite:freely-ottoman-architecture-2011 p.257-258}.
 
 ## For young visitors
-This little mosque's minaret twists like a screw — the only one of its kind in all Istanbul.
+Menara masjid kecil ini terpelintir seperti siput — satu-satunya di seluruh Istanbul.
 
 ## Curatorial notes
-- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 256–258 (Burmalı Camii).
-- Record created in this batch.
+- المصدر المقروء: Freely, Sejarah Arsitektur Ottoman (2011)، ص256-258 (Burmalı Camii).
+- Sebuah kartu dibuat dalam batch ini.

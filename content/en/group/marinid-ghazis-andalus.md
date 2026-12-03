@@ -2,13 +2,14 @@
 id: group/marinid-ghazis-andalus
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/marinid-ghazis-andalus.md}
 ---
 ## Overview
-They are the Ai'as, descendants of Abd al-Haqq ibn Abd al-Haqq of the Marinids, who crossed to al-Andalus as volunteers for the holy war from the year 661, according to Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar p.2034}
+Mereka adalah 'Ais, keturunan Abd al-Haq ibn Abd al-Haqq dari Marnid, yang menyeberang ke al-Andalus sebagai sukarelawan untuk perang suci sejak 661, menurut Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar p.2034}
 
-## Their standing
-Their deeds were admired and their standing was honoured by the Banu al-Ahmar, to the point that they shared power with them and held the leadership of their jihad on their own. {cite:tarikh-ibn-khaldun-ibar p.2034}
+## Status mereka
+Tindakan mereka dikagumi, dan status mereka dihormati oleh Banu al-Ahmar, sampai mereka berbagi kekuasaan dengan mereka dan mengambil alih kepemimpinan jihad mereka sendiri. {cite:tarikh-ibn-khaldun-ibar p.2034}
 
-## Command
-Ibn al-Ahmar placed the Zanata warriors for holy war under their command, and the emirate passed between Banu Rahu and Banu Abi al-Ala until the time of Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar p.2035}
+## Kepemimpinan
+Ibn al-Ahmar menempatkan para prajurit Zina untuk perang suci di bawah komando mereka, dan emirat tersebut berpindah antara Banu Rahu dan Banu Abi al-'Alaa hingga masa Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar p.2035}

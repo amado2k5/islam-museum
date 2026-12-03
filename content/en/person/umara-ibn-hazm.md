@@ -2,16 +2,17 @@
 id: person/umara-ibn-hazm
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umara-ibn-hazm.md}
 ---
-## Summary
-An Aqaba man and Badri who was with the Prophet when his she-camel strayed; he drove Zayd ibn al-Lusayt from his camel's saddle when he learned of his remark. {cite:ibn-hisham-saqqa 4/166}
+## Ringkasan
+Seorang pria dari Aqaba dan Badri bersama Nabi ketika untanya tersesat; Zayd ibn al-Lawiti dikeluarkan dari pelana ketika mengetahui hal ini. {cite:ibn-hisham-saqqa 4/166}
 
 ## In the Tabuk expedition
-Ibn Ishaq names him "Umara ibn Hazm", describing him as an Aqabi Badri and uncle of Banu Amr ibn Hazm. {cite:ibn-hisham-saqqa 4/166} He says Umara was with the Prophet when his she-camel strayed, and that when he learned of Zayd ibn al-Lusayt's remark he turned on him and ordered him down off his mount. {cite:ibn-hisham-saqqa 4/166-167}
+Ibn Ishaq memanggilnya "Amara ibn Hazim," menggambarkannya sebagai keturunan Badri dan paman dari Banu Amr ibn Hazim. {cite:ibn-hisham-saqqa 4/166} Ia mengatakan bahwa Amara bersama Nabi ketika seluruh hukumannya tersasar, dan ketika ia mengetahui pernyataan Zayd ibn al-Layt, ia berbalik melawannya dan memerintahkannya turun dari gunungnya. {cite:ibn-hisham-saqqa 4/166-167}
 
 ## Tribe
-Ibn Ishaq's lineage for him: uncle of Banu Amr ibn Hazm. {cite:ibn-hisham-saqqa 4/166}
+Ibn Ishaq dikaitkan dengannya: paman dari Banu Amr ibn Hazim. {cite:ibn-hisham-saqqa 4/166}
 
 ## Source notes and markers of doubt
-- Ibn Ishaq describes him as "an Aqabi Badri"; the museum attributes the description to him.
+- Ibn Ishaq menggambarkannya sebagai "elang awal"; museum mengaitkan deskripsi tersebut dengan burung tersebut.

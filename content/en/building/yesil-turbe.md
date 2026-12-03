@@ -2,17 +2,18 @@
 id: building/yesil-turbe
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/yesil-turbe.md}
 ---
 
 ## Summary
-Yeşil Türbe, the mausoleum of Mehmet I, crowns the hill across from the Green Mosque in Bursa — a tall octagon under a low lead-covered dome, commissioned by Murat II after his father's death in May 1421 and built by the architect Hacı Ivaz Pasha {cite:freely-ottoman-architecture-2011 p.63}.
+Tanah Hijau (Yashil Torbah) Makam Mehmed I di Bursa berdiri di atas bukit berseberangan dengan Masjid Hijau, sebuah bangunan tinggi berbentuk segi delapan dengan kubah rendah berlapis timbal; bangunan ini dipesan oleh Murad II setelah kematian ayahnya pada Mei 1421 M dan dirancang oleh arsitek Haji Awad Pasha. {cite:freely-ottoman-architecture-2011 p.63}.
 
-## Decoration and külliye
-Its exterior walls were originally revetted in the deep blue and green tiles that gave the türbe and mosque their names; destroyed in the 1855 earthquake, they were replaced by inferior modern Kütahya tiles. The interior rivals the mosque itself: carved doors, tile wall revetment, a decorated mihrab and the sultan's cenotaph in golden calligraphy on deep blue {cite:freely-ottoman-architecture-2011 p.63}. The Yeşil külliye also included a medrese, an imaret and a hamam; only the imaret survives, now housing the Museum of Turkish and Islamic Art {cite:freely-ottoman-architecture-2011 p.63-64}.
+## Dekorasi dan Perguruan Tinggi
+Dinding luarnya awalnya dilapisi ubin biru tua dan hijau, dari situlah nama dan nama masjid ini berasal, namun dinding-dinding tersebut hancur akibat gempa bumi tahun 1855 dan digantikan oleh ubin Kutahya yang lebih baru; di dalamnya, masjid ini menyaingi keindahannya dengan pintu ukir, pelapis dinding, dan mihrab, serta prasasti emas sultan di lantai biru tua {cite:freely-ottoman-architecture-2011 p.63}. Masjid Hijau Kolej mencakup sebuah sekolah, dapur amal, dan pemandian mandi, yang hanya dapur yang tersisa, yang kini menjadi Museum Seni Islam Turki {cite:freely-ottoman-architecture-2011 p.63-64}.
 
 ## For young visitors
-Across from Bursa's Green Mosque stands a green tomb for an Ottoman sultan — its walls once glowed entirely with blue and green tiles until an earthquake destroyed them.
+Di seberang Masjid Hijau di Bursa berdiri sebuah makam hijau milik seorang sultan Ottoman, yang dindingnya seluruhnya berwarna hijau dan biru sebelum hancur akibat gempa bumi.
 
 ## Curatorial notes
-- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 63–64 (Yeşil Türbe).
+- المصدر المقروء: Freely, A History of Ottoman Architecture (2011)، ص63-64 (Yeşil Türbe).

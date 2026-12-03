@@ -2,10 +2,11 @@
 id: person/wan-muhammad-al-kalantani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/wan-muhammad-al-kalantani.md}
 ---
-## Summary
-Haji Wan Muhammad bin Haji Abdul Samad (September 1870 – 1920), known as Wan Muhammad al-Kalantani, was a Malay Muslim scholar of Kelantan who served as the state's fourth Mufti from 1916 until his death. He was the eldest son of Tuan Tabal, one of the notable Kelantan scholars of the nineteenth century. {cite:wikipedia-wan-muhammad-ms} {cite:wikidata-wan-muhammad}
+## Ringkasan
+Alhaj Wan Muhammad bin Al-Hajj Abdul Samad (September 1870 – 1920), dikenal sebagai Wan Muhammad Kalantni, adalah seorang ulama Muslim Malawi dari Kalantin, yang menjabat sebagai Mufti keempat provinsi tersebut dari tahun 1916 hingga wafatnya. Ia adalah putra sulung Tuan Tabal, salah satu ulama terkenal Kalantan pada abad kesembilan belas. {cite:wikipedia-wan-muhammad-ms} {cite:wikidata-wan-muhammad}
 
-## Life and office
-He was born at the end of September 1870. When his younger brother Haji Wan Musa, the third Mufti of Kelantan, resigned the office, Wan Muhammad was appointed mufti in his place on 21 August 1916. He held the office until his death in 1920. The Kelantan Islamic Religious Council (Majlis Agama Islam dan Adat Istiadat Melayu Kelantan, MAIK) maintains a biography of him among its scholar profiles, to which the Malay Wikipedia article links for further information. {cite:wikipedia-wan-muhammad-ms} {cite:wikidata-wan-muhammad}
+## Kehidupan dan Posisinya
+Ia lahir pada akhir September 1870. Ketika adik laki-lakinya, Hajj Wan Musa, Mufti ketiga Kleinten, mengundurkan diri dari jabatannya, Wan Mohammed diangkat sebagai Mufti sebagai penggantinya pada 21 Agustus 1916, dan ia tetap menjabat hingga wafat pada tahun 1920. Dewan Urusan Islam dan Kebiasaan Melayu di Kleinton menyimpan biografinya di antara arsip para ulamanya, yang menjadi rujukan artikel Wikipedia Bahasa Melayu untuk informasi lebih lanjut. {cite:wikipedia-wan-muhammad-ms} {cite:wikidata-wan-muhammad}

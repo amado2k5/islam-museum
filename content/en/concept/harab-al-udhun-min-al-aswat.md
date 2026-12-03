@@ -2,7 +2,8 @@
 id: concept/harab-al-udhun-min-al-aswat
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/harab-al-udhun-min-al-aswat.md}
 ---
-## Its cause and treatment
-The ear's fleeing from great sounds: the cause is a weakness in the psychic power in the brain or in what overflows to hearing; the brain must be treated with what strengthens it, as has been taught ⁦(with this Fann 4 ends and Fann 5 on the states of the nose follows)⁩ {cite:canon-ibn-sina-print-v2 p.233}
+## Dalam penyebab dan pengobatannya
+Telinga yang menghindari suara besar disebabkan oleh kelemahan kekuatan psikologis otak atau kelebihan pendengaran. Otak harus diobati dengan apa yang memperkuatnya, seperti yang saya tahu, (dan dengan demikian mengakhiri seni keempat, diikuti oleh seni kelima dalam keadaan hidung). {cite:canon-ibn-sina-print-v2 p.233}

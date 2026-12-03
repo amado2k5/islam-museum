@@ -1,11 +1,11 @@
 ---
 id: concept/infijar-al-dam-min-al-udhun
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/infijar-al-dam-min-al-udhun.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/infijar-al-dam-min-al-udhun.md}
 ---
-## Its causes
-Blood coming from the ear can follow the same course as a nosebleed during a seizure; it can result from fullness causing rupture, tearing, or opening of a vessel; or from a collision or blow {cite:canon-ibn-sina-print-v2 p.229}
-## Her treatments
-Attacks of this kind should not be controlled unless they lead to weakness and fainting; others are controlled—by astringents, caustics, or refrigerants—and of each type, he names what is known, some of which have been tried (the names and measurements of proven medicines, juices, and remedies are not recorded) {cite:canon-ibn-sina-print-v2 p.229}
+## Penyebab
+Darah yang keluar dari telinga dapat mengikuti jalur yang sama seperti mimisan selama kejang; dapat disebabkan oleh tambalan yang menyebabkan robekan, robekan, atau pecah pada pembuluh tertentu; atau akibat tabrakan atau tiupan. {cite:canon-ibn-sina-print-v2 p.229}
+## Pengobatan
+Serangan semacam itu hanya boleh dikendalikan jika menyebabkan kelemahan dan pingsan; serangan lain dapat dikendalikan—dengan gripper, kauterizer, atau pendingin—dan dari setiap jenis, apa yang diketahui disebutkan, dan beberapa telah dicoba (nama dan pengukuran obat, jus, dan pengobatan yang telah terbukti tidak dicatat) {cite:canon-ibn-sina-print-v2 p.229}

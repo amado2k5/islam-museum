@@ -2,15 +2,15 @@
 id: person/qadim-al-daylami
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b45, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/131" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qadim-al-daylami.md}
 ---
-## Summary
-Qadim al-Daylami kept company with Fudayl ibn Iyad and his peers and followed his way of humility and submission. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 474 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], on page 131. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
+## Ringkasan
+Qadim al-Daylami, menemani al-Fudayl ibn Iyad dan para rekannya, serta mengikuti jalan kerendahan hati dan penghormatannya. Biografi [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesepuluh "[[work/hilyat-al-awliya|Ornamen para santo]]» (Terjemahan 474) pada halaman 131. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
 
-## Fudayl on the one content with God
-Qadim said: I asked Fudayl ibn Iyad who is content with God. He said: the one who does not wish to be other than the station in which He has placed him. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
+## Kata-kata kebajikan di negeri ini
+Qadim berkata: Aku bertanya kepada Al-Fudayl ibn 'Iyad: Siapa yang senang dengan Allah? Dia berkata: Orang yang tidak suka berada dalam posisi selain yang ditempatkannya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
 
-## The monk's words
-A worshipper of Bukhara, known as Abu al-Hasan, who came to them, related: a monk said to me one day: truly the limbs of those who labour and seek God are cut off in proportion to their knowledge of His majesty, and truly the toil and weariness are light for them in what they hope for, entry into His protection and the hope of reaching His pleasure. I said: admonish me. He said: the admonitions are in us and in you together, and our admonition is the weakness of bodies after strength and the faltering of frames after vigour. Then he said: the changing of states as hours pass; and then comes the ending of appointed times and the cessation of works. Then he wept. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}
+## Kisah Biarawan
+Seorang penyembah datang kepada mereka di Bukhara, yang dikenal sebagai Abu al-Hasan, berkata kepadanya: Seorang biksu pernah berkata kepadaku: Dengan kebenaran bahwa belenggu mereka yang mencari Allah belum terputus sesuai dengan pengetahuan mereka tentang keagungan-Nya, dan oleh kebenaran tentang apa yang telah diberikan oleh para pencari yang rajin dan lelah kepada mereka meskipun mereka berharap memasuki kekuasaan-Nya dan berharap mencapai kehendak-Nya. Dia berkata: Aku berkata: Tegurlahlah aku. Dia berkata: Peringatan ada dalam diri kita dan di antara kalian bersama, dan jika peringatan kita lemah setelah kekuatan, dan anggota tubuh yang lemah setelah kesulitan. Kemudian dia berkata: Kondisi berubah seiring berlalunya jam, lalu akhir hidup dan berakhirnya perbuatan. Dia menangis. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131}

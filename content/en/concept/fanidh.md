@@ -1,28 +1,28 @@
 ---
 id: concept/fanidh
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/fanidh.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/fanidh.md}
 ---
 
 ## Nature
-It is the juice of cane cooked until thickened, and fanidh is made from it; this is done in the land of Makran in the Kirman region and it is transported from there to the lands, and the fanidh is made only in the land of Makran and nowhere else {cite:canon-ibn-sina-print-v1 p.624}
+Ini adalah jus tebu yang dimasak hingga mengental, dan Fanaid dibuat darinya; ini dilakukan di tanah Makran di wilayah Kerman dan diangkut dari sana ke tanah tersebut. Fenid hanya dibuat di tanah Makran dan tidak di tempat lain {cite:canon-ibn-sina-print-v1 p.624}
 
-## Selection
-The best is the thin white Harrani {cite:canon-ibn-sina-print-v1 p.624}
+## Seleksi
+Yang terbaik adalah harani putih yang lembut. {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Temperament
-Warm and humid to the first degree, especially white, which is more humid {cite:canon-ibn-sina-print-v1 p.624}
+Hangat dan lembap di kelas satu, terutama putih yang lebih lembap {cite:canon-ibn-sina-print-v1 p.624}
 
-## Actions and properties
-Thicker than sugar and much hotter {cite:canon-ibn-sina-print-v1 p.624}
+## Kata kerja dan Properti
+Jauh lebih kental dari gula dan jauh lebih panas {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Organs of the chest
-Good for coughs {cite:canon-ibn-sina-print-v1 p.624}
+Bagus untuk batuk {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Excretory organs
-It softens the intestines {cite:canon-ibn-sina-print-v1 p.624}
+Obat ini melunakkan usus {cite:canon-ibn-sina-print-v1 p.624}
 
-## Uterus, menstruation, and desire (labeled book list, at founder's discretion)
-The book mentions it as beneficial for cold in the uterus and intestines {cite:canon-ibn-sina-print-v1 p.624}
+## Uterus, Menstruation, and Desire (daftar buku yang diberi judul atas kebijakan pendiri)
+Buku tersebut menyebutkan bahwa obat ini bermanfaat untuk flu di rahim dan usus {cite:canon-ibn-sina-print-v1 p.624}

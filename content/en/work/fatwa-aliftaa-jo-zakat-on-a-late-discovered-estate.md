@@ -2,21 +2,22 @@
 id: work/fatwa-aliftaa-jo-zakat-on-a-late-discovered-estate
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-aliftaa-jo-zakat-on-a-late-discovered-estate.md}
 ---
 
-## Summary
+## Ringkasan
 
-A question on bank funds and shares belonging to a man discovered fifteen years after his death, in which [[group/general-iftaa-department-jordan|Jordan's General Iftaa Department]] answered that the more cautious course is to pay zakat for the past years on the Shafi'i view, while also reporting the Maliki view that a new year begins. {cite:aliftaa-jo fatwa 3821}
+Sebuah pertanyaan tentang uang dan saham seorang almarhum yang ditemukan lima belas tahun setelah kematiannya, yang dijawab oleh Penelope [[group/general-iftaa-department-jordan|Departemen Fatwa Jenderal Yordania]] Zakat itu lebih hati-hati dibandingkan tahun-tahun sebelumnya, menurut pandangan Shafi'i, dengan penyebutan pandangan Maliki dalam penerimaan hal baru. {cite:aliftaa-jo fatwa 3821}
 
 ## The question
 
-The questioner said a man died fifteen years ago and money in banks, shares and profits belonging to him were then discovered; he asked whether zakat is due on them and how it is to be paid. {cite:aliftaa-jo fatwa 3821}
+Penanya menyebutkan bahwa seseorang meninggal lima belas tahun lalu, setelah itu uang, saham, dan keuntungan ditemukan di bank. Ia bertanya: Apakah zakat wajib bagi mereka, dan bagaimana zakat wajib? {cite:aliftaa-jo fatwa 3821}
 
 ## The answer
 
-The Department began by saying that zakat is a pillar of Islam, due on wealth that reaches the minimum threshold and is held for a full year, and paid every lunar year. {cite:aliftaa-jo fatwa 3821} It said zakat is due on all owned wealth whether or not the owner knew of it, so ignorance does not excuse the past years, since ownership never lapsed in that time, quoting [[person/al-khatib-al-shirbini|al-Khatib al-Shirbini]]'s Mughni al-Muhtaj that seized, lost or forgotten buried wealth is taxed for the past years once recovered. {cite:aliftaa-jo fatwa 3821} It reported the Maliki view, from [[person/al-dardir|al-Dardir]]'s al-Sharh al-Kabir with al-Dasuqi's gloss, that inherited wealth no one knew of owes nothing for past years, and a new zakat year starts once it is received. {cite:aliftaa-jo fatwa 3821} It concluded that on the Shafi'i view the heirs owe zakat on the shares, money and profits for the past years once received, which is the more cautious course, and that whoever follows the Maliki view may hope for acceptance. {cite:aliftaa-jo fatwa 3821} It added that if the profits came from an interest-based bank they must all be given away in charity and forbidden shares disposed of, while profits from an Islamic bank may be kept, with zakat paid on them. {cite:aliftaa-jo fatwa 3821}
+Lingkaran ini dimulai dengan menyatakan bahwa zakat adalah pilar Islam, wajib pada kekayaan jika mencapai nisab dan tahun lunar telah berlalu, dan zakat diberikan setiap tahun lunar. {cite:aliftaa-jo fatwa 3821} Surat itu menyatakan bahwa zakat harus dibayar atas properti mana pun yang pemiliknya mengetahui kepemilikan tersebut atau tidak. Ketidaktahuan tidak membebaskan dari zakat atas apa yang telah berlalu, karena kepemilikan tidak pernah berhenti selama tahun-tahun tersebut. Ia mengutip [[person/al-khatib-al-shirbini|Al-Khatib Al-Sharbini]] Dalam Mughni orang yang membutuhkan, dikatakan bahwa uang yang dicuri, hilang, dan terlupakan yang terkubur akan disucikan jika kembali ke tahun-tahun sebelumnya. {cite:aliftaa-jo fatwa 3821} Karya ini dikutip dari mazhab Maliki dari Al-Sharh Al-Kabir oleh Ahmad [[person/al-dardir|Al-Dardeer]] Dan catatan pinggiran Al-Dasuqi, bahwa kekayaan warisan yang tidak diketahui telah berlalu tidak dikenakan zakat karena apa yang telah berlalu; jika diterima, maka diterima sebagai tahun baru. {cite:aliftaa-jo fatwa 3821} Sidang tersebut menyimpulkan bahwa, menurut para Shafi'i, ahli waris harus membayar zakat atas saham, kekayaan, dan keuntungan dari tahun-tahun sebelumnya saat menerimanya, yang merupakan yang paling berhati-hati. Siapa pun yang mengikuti pandangan Maliki diharapkan akan menerimanya. {cite:aliftaa-jo fatwa 3821} Laporan itu memperingatkan bahwa jika keuntungan berasal dari bank riba, semuanya harus diberikan sebagai amal dan saham yang dilarang harus dibuang. Jika bank tersebut Islami, tidak ada salahnya memilikinya bersama zakat. {cite:aliftaa-jo fatwa 3821}
 
 ## About this record
 
-Jordan's General Iftaa Department published this fatwa on aliftaa.jo as no. 3821, dated 26 October 2023. {cite:aliftaa-jo fatwa 3821} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.
+Departemen Fatwa Jenderal Yordania mempublikasikan fatwa ini di situs webnya aliftaa.jo nomor 3821 tertanggal 26 Oktober 2023. {cite:aliftaa-jo fatwa 3821} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.

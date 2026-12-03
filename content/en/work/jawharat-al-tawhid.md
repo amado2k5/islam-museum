@@ -1,20 +1,20 @@
 ---
 id: work/jawharat-al-tawhid
 lang: en
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/work/jawharat-al-tawhid.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/jawharat-al-tawhid.md}
 ---
 
-## Abstract
-Ibrahim al-Laqani al-Maliki's (d. 1041 Hijri) Jawhārat al-Tawhid is a poem consisting of one hundred forty-four lines in the meter of the rajaz meter; they say the foundations of faith in divinity, prophecy, and aural audibility; Al-Azharis {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam} The school is a tomb text.
+## Ringkasan
+Puisi karya Ibrahim al-Laqani al-Maliki (wafat 1041 H) adalah puisi yang terdiri dari seratus empat puluh baris dalam meter al-Rajaz; puisi ini menyatakan dasar-dasar iman pada ketuhanan, nubuat, dan pendengaran; Azhari. {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam} Sekolah itu setengah dari makamku.
 
-## Author
-Author: Eleventh-century scholar Al-Laqani Maliki Azhari.
+## Penulis
+Penulis: Cendekiawan Abad Kesebelas Al-Laqani Al-Maliki Azhari.
 
-## Explanations and Lesson
-The author's interpretation of "Hidayat al-Mureed" and his son Abd al-Salam al-Luqani and al-Bajuri's {cite:al-mutun-al-ilmiyya-azhar} comments.
+## Penjelasan dan Pelajaran
+Interpretasi penulis tentang "Hidayat al-Murid dan putranya Abd al-Salam al-Laqani dan al-Bajuri." {cite:al-mutun-al-ilmiyya-azhar} Komentar.
 
 ## For young visitors
-The Jewel of Onetheism is a poem that preserves the foundations of faith in the teachings of Al-Azhar and the circle.
+Permata Dewi Tunggal adalah puisi yang menjunjung tinggi fondasi iman dalam ajaran Al-Azhar dan Lingkaran.
 

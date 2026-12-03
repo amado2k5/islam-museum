@@ -2,39 +2,40 @@
 id: person/nusrat-fatih-ali-khan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nusrat-fatih-ali-khan.md}
 ---
 
 # Nusrat Fateh Ali Khan
 
 ## Summary
 
-Ustad Nusrat Fateh Ali Khan (13 October 1948 – 16 August 1997) was a Pakistani singer, Hindustani classical vocalist, songwriter and composer, above all associated with qawwali, the Sufi devotional song of Pakistan and India. He belonged to the Qawwal Bachon ka Gharana of Delhi and is known as 'Shahanshah-e-Qawwali'. {cite:wikipedia-nusrat-fatih-ali-khan-en} {cite:wikidata-nusrat-fatih-ali-khan}
+Profesor Nusrat Fateh Ali Khan (13 Oktober 1948 – 16 Agustus 1997) adalah seorang penyanyi Pakistan, penampil nyanyian klasik India, serta komposer dan komposer. Namanya terkait dengan Qawwali, seni nyanyian sufi di Pakistan dan India. Ia tergabung dalam 'Qawwal Children's Gharana' di Delhi dan dikenal sebagai 'Shahanshah dari Qawwali.' {cite:wikipedia-nusrat-fatih-ali-khan-en} {cite:wikidata-nusrat-fatih-ali-khan}
 
-## Early life
+## Asal Usul
 
-Born Pervez Fateh Ali Khan at Lyallpur (now Faisalabad), he came from a Punjabi Muslim family from Jalandhar in which qawwali had passed down for some six centuries. He was the fifth child and first son of the musicologist and qawwal Fateh Ali Khan; his younger brother was Farrukh Fateh Ali Khan, and Badar Miandad and Sher Miandad were his cousins. His father wanted him to be a doctor or an engineer, qawwals then having low standing, but relented when he saw his gift. {cite:wikipedia-nusrat-fatih-ali-khan-en}
+Ia lahir dengan nama Pervez Fateh Ali Khan di Lyallpur (sekarang Faisalabad) dari keluarga Muslim Punjabi yang berasal dari Jalandhar. Qawwali diwariskan selama sekitar enam abad; ia adalah putra kelima dan tertua dari musisi dan qawwal Fath Ali Khan, adik laki-lakinya Farrukh Fateh Ali Khan, serta sepupunya Badr Mian Dad dan Sher Mian Dad. Ayahnya ingin ia menjadi dokter atau insinyur karena menurunnya qawwali saat itu, namun ia menerima ketika melihat bakatnya. {cite:wikipedia-nusrat-fatih-ali-khan-en}
 
 ## Career
 
-He began as the tabla player of his father's party; after his father's death in 1964 he became its lead singer in 1965 alongside his uncle Mubarak Ali Khan, and led it from 1971. Early hits included 'Ni Main Jana Jogi De Naal', to Bulleh Shah's verse (1971), and 'Haq Ali Ali'. He sang mainly in Urdu and Punjabi, and occasionally in Persian, Braj Bhasha and Hindi. {cite:wikipedia-nusrat-fatih-ali-khan-en}
+Ia memulai kariernya sebagai drummer di band ayahnya, dan setelah kematian ayahnya pada tahun 1964, ia menjadi vokalis utama pada tahun 1965 bersama pamannya Mubarak Ali Khan, lalu memimpin band tersebut sejak tahun 1971. Di antara kesuksesan awalnya adalah 'Nee Main Jana Jogi De Naal' dari puisi karya Bulleh Shah (1971) dan 'Haq Ali Ali.' Ia bernyanyi dalam bahasa Urdu dan Punjabi, dan kadang-kadang dalam bahasa Persia, Burj Basha, dan Hindi. {cite:wikipedia-nusrat-fatih-ali-khan-en}
 
-In the 1980s he signed with Oriental Star Agencies of Birmingham and sang at WOMAD in London in the summer of 1985, in Paris (1985, 1988), Japan (1987) and New York (1989). In 1988 he worked with Peter Gabriel on the score of 'The Last Temptation of Christ' and in 1989 signed with Real World, reaching a wider audience with albums such as 'Mustt Mustt' (1990). In 1995 he sang with Eddie Vedder for 'Dead Man Walking', and he scored Indian and Pakistani films and performed in over forty countries. {cite:wikipedia-nusrat-fatih-ali-khan-en}
+Pada tahun 1980-an, ia menandatangani kontrak dengan Oriental Star Agencies di Birmingham, bernyanyi di WOMAD Festival di London pada musim panas 1985, dan di Paris (1985 dan 1988), Jepang (1987), dan New York (1989). Pada tahun 1988, ia berkolaborasi dengan Peter Gabriel untuk musik film "The Last Temptation of Christ," lalu menandatangani kontrak dengan Real World pada tahun 1989, memperluas audiensnya dengan album termasuk "Mustt Mustt" (1990). Pada tahun 1995, ia bernyanyi bersama Eddie Feder dalam musik "Dead Man Walking," menggubah musik untuk film India dan Pakistan, serta tampil di konser di lebih dari empat puluh negara. {cite:wikipedia-nusrat-fatih-ali-khan-en}
 
 ## Death
 
-He died of a sudden cardiac arrest at the Cromwell Hospital in London on 16 August 1997, aged 48, having travelled there for treatment of liver and kidney problems; his body was taken to Faisalabad. His legacy is carried by his nephews [[person/rahat-fatih-ali-khan|Rahat Fateh Ali Khan]] and Rizwan-Muazzam. {cite:wikipedia-nusrat-fatih-ali-khan-en} {cite:wikidata-nusrat-fatih-ali-khan}
+Ia meninggal karena serangan jantung mendadak di Rumah Sakit Cromwell di London pada 16 Agustus 1997, pada usia empat puluh delapan tahun, setelah melakukan perjalanan ke sana untuk pengobatan masalah hati dan ginjal, dan jenazahnya dipindahkan ke Faisalabad. Ia membawa warisan keponakannya [[person/rahat-fatih-ali-khan|Dia pergi Fateh Ali Khan]] dan keponakannya Radwan dan Mu'azzam. {cite:wikipedia-nusrat-fatih-ali-khan-en} {cite:wikidata-nusrat-fatih-ali-khan}
 
-## Honours
+## Penghargaan
 
-He received the [[award/pride-of-performance|Pride of Performance]] from the President of Pakistan in 1987, the UNESCO Music Prize in 1995, the Fukuoka Asian Culture Prize for arts and culture in 1996 and the Hafiz Ali Khan Award in 1997, and was nominated for two Grammy Awards in 1997. As of 2001 he held the Guinness record for 'most qawwali recordings', with over 125 albums. {cite:wikipedia-nusrat-fatih-ali-khan-en}
+Menerima medali [[award/pride-of-performance|Performa yang baik]] Dari Presiden Pakistan pada tahun 1987, UNESCO Music Prize pada tahun 1995, Fukuoka Prize for Asian Culture in Arts and Culture pada tahun 1996, Hafiz Ali Khan Award pada tahun 1997, dan dinominasikan untuk dua Grammy Awards pada tahun 1997. Hingga tahun 2001, ia memegang Guinness World Record untuk "Rekaman Qawwali Terbanyak" dengan lebih dari 125 album. {cite:wikipedia-nusrat-fatih-ali-khan-en}
 
 ## Footprint
 
-Wikidata listed articles on him in fifty-eight Wikipedia editions on 6 November 2026. {cite:wikidata-nusrat-fatih-ali-khan}
+Ia memiliki artikel dalam lima puluh delapan edisi Wikipedia menurut Wikidata pada 6 November 2026. {cite:wikidata-nusrat-fatih-ali-khan}
 
-## References
+## Referensi
 
-- English Wikipedia article, revision of 6 November 2026. {cite:wikipedia-nusrat-fatih-ali-khan-en}
+- Artikel Wikipedia bahasa Inggris, revisi 6 November 2026. {cite:wikipedia-nusrat-fatih-ali-khan-en}
 
-- Wikidata item Q299073. {cite:wikidata-nusrat-fatih-ali-khan}
+- Elemen Wikidata Q299073. {cite:wikidata-nusrat-fatih-ali-khan}

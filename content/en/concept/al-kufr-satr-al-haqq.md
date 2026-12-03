@@ -2,13 +2,14 @@
 id: concept/al-kufr-satr-al-haqq
 lang: en
 source_lang: ar
-translators: [draft, machine-assisted, not yet reviewed]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-kufr-satr-al-haqq.md}
 ---
-## Summary
-Sha'rawi holds that kufr means concealment: the disbeliever conceals God's existence, and a concealment presupposes something that exists. Faith is therefore the original state, and heedlessness came after it. {cite:tafsir-sharawi-khawatir-scan p.137}
+## Ringkasan
+Al-Sha'rawi percaya bahwa ketidakpercayaan berarti menyembunyikan: orang kafir menyembunyikan keberadaan Tuhan, dan penyembunyian menganggap keberadaan sesuatu. Oleh karena itu, iman adalah keadaan asal, dan pengabaian datang setelahnya. {cite:tafsir-sharawi-khawatir-scan p.137}
 
-## The argument from human existence
-Sha'rawi notes that God taught Adam the names and had the angels prostrate before him before disbelief appeared, and that heedlessness came later and turned disbelief into a concealment of the truth. God's question in [[passage/quran-2-28|Al-Baqara 28]] (on God giving life to people, causing them to die and raising them again), is an argument from the existence He gave. {cite:tafsir-sharawi-khawatir-scan p.137} {cite:tafsir-sharawi-khawatir-scan p.138}
+## Argumen tentang keberadaan manusia
+Al-Sha'rawi menunjukkan bahwa Tuhan mengajarkan nama-nama kepada Adam dan membuat para malaikat sujud di hadapannya sebelum ketidakpercayaan muncul, dan kelalaian itu datang kemudian dan mengubah ketidakpercayaan menjadi penyembunyian kebenaran. Pertanyaan Tuhan dalam [[passage/quran-2-28|Al-Baqarah 28]] (Bahwa Tuhan memberi kehidupan kepada manusia, menyebabkan mereka mati, dan mengambil mereka) adalah bukti dari keberadaan yang Dia berikan. {cite:tafsir-sharawi-khawatir-scan p.137} {cite:tafsir-sharawi-khawatir-scan p.138}
 
-## Author's view
-This is Sha'rawi's reading and is attributed to him. It rests on his linguistic argument; no academic view on the meaning of kufr is given in the scan and none has been checked.
+## Pendapat Penulis
+Ini adalah bacaan Al-Sha'rawi dan dikaitkan dengannya. Ini didasarkan pada argumen linguistiknya; ia tidak menyebutkan pendapat akademis tentang makna ketidakpercayaan dalam survei tersebut dan tidak diverifikasi.

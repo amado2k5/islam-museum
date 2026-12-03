@@ -2,7 +2,8 @@
 id: place/tana-india
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/tana-india.md}
 ---
-## Overview
-Tana (India) is a city on the coast, on the bank of a great creek that ships enter. Its land grows reeds (qana), and its people make chalk, which is carried to the lands, according to al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p.191}
+## Ringkasan
+Tana (India) adalah sebuah kota di pesisir, di tepi sebuah sungai besar yang dilalui kapal. Tanahnya menanam cana, penduduknya membuat kapur, dan kapur dibawa ke negara tersebut, menurut Al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p.191}

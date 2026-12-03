@@ -2,14 +2,15 @@
 id: event/yawm-al-ajfar
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/yawm-al-ajfar.md}
 ---
 ## Overview
-Al-Mas'udi relates that in 285 AH Salih ibn Madrak al-Ta'i, with Nabhan, Sanbas and others of Tayy, fell upon a pilgrim caravan, and the commander of the pilgrims was Jay' al-Kabir. {cite:muruj-al-dhahab p. 622}
+Al-Mas'udi menceritakan bahwa pada tahun 285 H, Salih ibn Mudrik al-, bersama Nabhan, Sanbas, dan lainnya dari Tay, menyerang sebuah karavan peziarah, dan pemimpin para peziarah adalah Ja'i al-Kabir. {cite:muruj-al-dhahab p. 622}
 
 ## What happened
-A great battle took place between them at a place known as the plain of al-Ajfar. Al-Mas'udi says that the pilgrims were thrown into confusion and the sword took them, so that many of them died of thirst and killing, and Jay' was struck with many blows. He says that about two million dinars were taken from the people, according to his account. {cite:muruj-al-dhahab p. 622}
+Pertempuran besar terjadi di antara mereka di tempat yang dikenal sebagai Dataran Ajfar. Al-Mas'udi mengatakan bahwa para peziarah menyebabkan kekacauan dan ditangkap oleh pedang, menyebabkan banyak yang meninggal karena haus dan kematian, dan yang lapar dipukul dengan banyak pukulan. Ia mengatakan bahwa sekitar dua juta dinar diambil dari rakyat, menurut catatannya. {cite:muruj-al-dhahab p. 622}
 
-He adds that the Arabs used to chant verses on that day mentioning the abundance of the slain and the digging of graves. {cite:muruj-al-dhahab p. 622}
+Ia menambahkan bahwa orang Arab biasa membacakan ayat-ayat pada hari itu yang mengenang banyak orang yang telah meninggal dan penggalian makam. {cite:muruj-al-dhahab p. 622}
 
-What is not covered here: what followed for the caravan and for Tayy. This needs an additional source.
+Yang tidak dibahas di sini: apa yang terjadi setelah karavan dan. Ini membutuhkan sumber tambahan.

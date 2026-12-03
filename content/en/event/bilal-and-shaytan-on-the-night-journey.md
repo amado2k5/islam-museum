@@ -2,14 +2,15 @@
 id: event/bilal-and-shaytan-on-the-night-journey
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/bilal-and-shaytan-on-the-night-journey.md}
 ---
 
 ## The story
-Al-Muwatta relates that the Prophet stopped one night on the road to Mecca; Bilal and the company slept until sunrise, so he ordered them to ride until they left the valley, saying there is a shaytan in it, then told Abu Bakr that the shaytan had come to Bilal while he stood praying, laid him down and soothed him like a child until he slept {cite:muwatta-maruf-1997} [[passage/muwatta-1-026|Muwatta 26]].
+Al-Muwawattah menceritakan bahwa Nabi berhenti suatu malam di jalan menuju Mekah; Bilal dan para sahabatnya tidur hingga matahari terbit, sehingga ia memerintahkan mereka untuk menunggang kuda hingga meninggalkan lembah, mengatakan bahwa ada iblis di dalam dirinya. Kemudian Abu Bakr memberitahunya bahwa iblis datang kepada Bilal saat ia berdiri berdoa, menempatkannya dan menenangkannya seperti anak kecil hingga ia tertidur {cite:muwatta-maruf-1997} [[passage/muwatta-1-026|Moata 26]].
 
-## The meaning
-This report shows the shaytan besets the night prayer — he laid Bilal down while he stood until he slept — and that the shaytan dwells in certain places; hence the Prophet ordered them out of that valley {cite:muwatta-maruf-1997}.
+## Makna
+Riwayat ini menunjukkan bahwa Setan mengepung doa malam—ia menempatkan Bilal berdiri sampai tidur—dan bahwa Setan tinggal di tempat-tempat tertentu; oleh karena itu, Nabi memerintahkan mereka untuk meninggalkan lembah itu. {cite:muwatta-maruf-1997}.
 
 ## Notes
-Among the reports of devils dealing with the righteous in the Prophet's journeys; this browser shows it in the devils section {cite:muwatta-maruf-1997}.
+Di antara laporan tentang iblis yang berurusan dengan orang benar selama perjalanan Nabi, browser ini menampilkan mereka di bagian iblis. {cite:muwatta-maruf-1997}.

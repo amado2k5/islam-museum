@@ -2,12 +2,13 @@
 id: person/tudmir
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tudmir.md}
 ---
 ## Overview
-Tudmir, lord of the district of Tudmir in al-Andalus, after which the district was named. Its capital was Orihuela. al-Maqqari reports that he fought Tariq and sacrificed himself, and that the sword destroyed most of his people {cite:nafh-tib-maqqari p.300}.
+Tudmir, penguasa wilayah Tudmir di al-Andalus, yang menjadi nama wilayah tersebut. Ibu kotanya adalah Orihuela. Al-Maqari menceritakan bahwa ia bertarung melawan Tariq dan mengorbankan dirinya, serta pedang itu menghancurkan sebagian besar rakyatnya {cite:nafh-tib-maqqari p.300}.
 
-## The peace
-al-Maqqari reports that he withdrew to Orihuela with a small number of his companions. He ordered the women to let down their hair and to carry reeds on the wall in the guise of fighting men. Then he changed his dress and went down to the Muslims under safe conduct as an envoy {cite:nafh-tib-maqqari p.300}.
+## Perdamaian
+Al-Maqri menceritakan bahwa ia mundur ke Orihuela bersama beberapa rekannya. Ia memerintahkan para wanita untuk meninggalkan rambut mereka dan membawa alang-alang di tembok dengan menyamar sebagai prajurit tempur. Ia kemudian berganti pakaian dan turun dengan aman di antara para Muslim sebagai utusan {cite:nafh-tib-maqqari p.300}.
 
-He made peace on behalf of the people of his land, then for himself, and secured them. He then made himself known and held them to the fulfilment of his covenant, and the whole district of Tudmir surrendered by treaty {cite:nafh-tib-maqqari p.300}.
+Ia membuat perdamaian atas nama rakyat tanahnya, lalu untuk dirinya sendiri, dan mengamankan mereka. Ia kemudian menyatakan dirinya dan membuat mereka melaksanakan perjanjiannya, dan seluruh wilayah Todmir menyerah melalui perjanjian {cite:nafh-tib-maqqari p.300}.

@@ -2,26 +2,27 @@
 id: person/ybrai-altynsarin
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ybrai-altynsarin.md}
 ---
 
-# Ybrai Altynsarin
+# Ibri Altinsarin
 
 ## Summary
-Ybrai Altynsarin (1 November 1841 – 29 July 1889), born Ibrahim Altynsarin, was the most prominent Kazakh educator of the nineteenth century. As inspector of schools in the Turgay region he opened Kazakh–Russian boarding schools, technical schools and schools for girls across the steppe; he wrote the first Kazakh textbooks, began the transfer of Kazakh from the Perso-Arabic to the Cyrillic alphabet, and argued for Western-style teaching in the Kazakh language against both Orthodox proselytising and Tatar cultural dominance. {cite:wikipedia-altynsarin-en} {cite:wikipedia-altynsarin-ru}
+Ibrahim Altinsarin (1 November 1841 – 29 Juli 1889), lahir dengan nama Ibrahim Altinsarin, adalah salah satu pendidik Kazakh paling terkemuka pada abad kesembilan belas. Sebagai inspektur sekolah di wilayah Torgay, ia membuka sekolah asrama Rusia Kazakh, sekolah teknik, dan sekolah perempuan di seluruh stepa; ia menulis buku teks Kazakh pertama, mulai memindahkan bahasa Kazakh dari alfabet Arab-Persia ke Sirilik, dan menganjurkan pendidikan bergaya Barat dalam bahasa Kazakh melawan dominasi misionaris Ortodoks dan budaya Tatar. {cite:wikipedia-altynsarin-en} {cite:wikipedia-altynsarin-ru}
 
-## Origins
-He was born at Araqaraghai in the Turgay region, in what is now Kostanay Province, on 1 November 1841 (20 October, Old Style). His father died early and he was raised by his grandfather Balgoja, a biy — a clan judge and notable — and educated at a school in Orenburg. He entered imperial service and rose to be inspector of Torghai (Turgay) schools, a post the Russian article dates from 1879 to the end of his life. {cite:wikipedia-altynsarin-en} {cite:wikipedia-altynsarin-ru} {cite:wikipedia-altynsarin-kk}
+## Masa kecilnya
+Ia lahir di Ararakaraga, di wilayah Torgay, yang sekarang menjadi wilayah Kostanai, pada 1 November 1841 (20 Oktober dalam kalender Julian). Ayahnya meninggal dini, dan kakeknya membesarkannya di Goja, di mana ia menjadi 'Bey,' yang berarti hakim suku, dan tokoh terkemuka. Ia belajar di sebuah sekolah di Orenburg. Kemudian ia masuk dinas kekaisaran dan naik pangkat menjadi Inspektur Sekolah Torgay, sebuah jabatan yang tercatat dalam artikel Rusia dari tahun 1879 hingga akhir hayatnya. {cite:wikipedia-altynsarin-en} {cite:wikipedia-altynsarin-ru} {cite:wikipedia-altynsarin-kk}
 
-## The school builder
-Between 1879 and 1883 he opened new schools in all four districts of Turgay region — Turgay, Irgiz, Troitsk and Aktobe — among them, in 1883, a craft school in the town of Turgay, the first technical school on the Kazakh steppe, and he went on opening Kazakh–Russian boarding schools and schools for girls. He held that Kazakh children should be taught in their own language from books printed in Kazakh, and he made the books himself: the Kazakh Chrestomathy and the Initial Guide to Teaching Kazakhs the Russian Language, both published at Orenburg in 1879, together with his own fables and stories and translations of Tolstoy and Krylov. In the chrestomathy's preface he explained that this first book in the mother tongue was meant as a reading book for Kazakh children in the Russian–Kazakh schools. The imperial government honoured him with awards and the rank of state councillor. {cite:wikipedia-altynsarin-en} {cite:wikipedia-altynsarin-kk} {cite:wikipedia-altynsarin-ru}
+## Pembangun Sekolah
+Antara tahun 1879 dan 1883, ia membuka sekolah baru di keempat distrik wilayah Turgay—Turgay, Erghiz, Troitsk, dan Aktubeh—termasuk pada tahun 1883 sebuah sekolah kerajinan di kota Turgay, sekolah teknik pertama di stepa Kazakh, dan terus membuka sekolah asrama Kazakh Rusia serta sekolah perempuan. Ia percaya bahwa anak-anak Kazakh harus diajarkan dalam bahasa mereka sendiri dari buku-buku yang dicetak dalam bahasa Kazakh, sehingga ia secara pribadi menciptakan buku: "Kazakh Selections" dan "The First Guide to Teaching Russian Kazakhs," keduanya diterbitkan di Orenburg pada tahun 1879, selain peribahasa, cerita, dan terjemahannya atas karya Tolstoy dan Krylov. Ia menjelaskan dalam pengantar antologi bahwa buku pertama dalam bahasa ibu ini dimaksudkan sebagai buku bacaan untuk anak-anak Kazakh di sekolah-sekolah Kazakh Rusia. Pemerintah kekaisaran menganugerahinya penghargaan dan pangkat sebagai Penasehat Negara. {cite:wikipedia-altynsarin-en} {cite:wikipedia-altynsarin-kk} {cite:wikipedia-altynsarin-ru}
 
-## Last years and memory
-In his last years he settled three kilometres from Kostanay, building a house by the Tobyl river, and worked there until his death on 29 July 1889 (17 July, Old Style); he was buried beside his father's grave, and a mausoleum and museum now stand on the site. Kazakhstan's Academy of Education, a pedagogical institute at Arkalyk, and schools and streets across the country bear his name, and in 2021 Kazakhstan marked the 180th anniversary of his birth. {cite:wikipedia-altynsarin-en}
+## Tahun-tahun Akhir dan Kenangan Hidupnya
+Di tahun-tahun terakhirnya, ia menetap tiga kilometer dari Kostanay, membangun rumah di tepi Sungai Topol, dan bekerja di sana hingga wafat pada 29 Juli 1889 (17 Juli menurut kalender Julian); ia dimakamkan di samping makam ayahnya, dan kini terdapat sebuah makam dan museum di lokasi tersebut. Akademi Pendidikan Kazakhstan, sebuah institusi pendidikan di Arkalyk, sekolah-sekolah dan jalan-jalan di seluruh negeri dinamai dengan namanya. Kazakhstan merayakan ulang tahun ke-180 kelahirannya pada tahun 2021. {cite:wikipedia-altynsarin-en}
 
-## Faith
-His faith is recorded as unknown, flagged. The English article attests him personally as a Muslim — raised in a Muslim family, and, in its words, "being a Muslim" he resisted the teaching of Orthodox doctrine to Kazakh children — but it names no school. The only school-level reading is the Kazakh article's infobox field, "Sunni Islam": one infobox in one source family. The Russian infobox names no religion and Wikidata carries no religion value at all. The Sunni reading is preserved here, one infobox short of the museum's two-source bar. {cite:wikipedia-altynsarin-en} {cite:wikipedia-altynsarin-kk} {cite:wikidata-altynsarin}
+## Agamanya
+Agamanya dicatat secara anonim dengan sebuah peringatan. Artikel berbahasa Inggris secara pribadi membuktikan bahwa dia seorang Muslim — dia dibesarkan dalam keluarga Muslim, dan "sebagai Muslim" dia menolak mengajarkan agama Ortodoks kepada anak-anak Kazakh non-Rusia — tetapi tidak menyebutkan sekte. Satu-satunya bacaan sektarian adalah bidang agama dalam template artikel Kazakh: "Sunni Islam" — satu template dalam satu keluarga sumber. Template Rusia tidak menyediakan agama, dan Wikidata sama sekali tidak memiliki nilai untuk agamanya. Bacaan Sunni dipertahankan di sini, dan kurang satu template selain jumlah sumber di museum. {cite:wikipedia-altynsarin-en} {cite:wikipedia-altynsarin-kk} {cite:wikidata-altynsarin}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap kejadian.

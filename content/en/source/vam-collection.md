@@ -2,7 +2,9 @@
 id: source/vam-collection
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/vam-collection.md}
 ---
-## Overview
-An open public API for the Victoria and Albert Museum collection. We take object data from it (type, date, material, accession number) and the link to the official page.
+
+## Ringkasan
+Antarmuka perangkat lunak umum untuk koleksi Victoria and Albert Museum; dari sana, kami mendapatkan data artefak (jenis, tanggal, bahan, nomor registrasi) dan tautan halaman resmi.

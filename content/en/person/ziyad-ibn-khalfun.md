@@ -2,9 +2,10 @@
 id: person/ziyad-ibn-khalfun
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ziyad-ibn-khalfun.md}
 ---
-## Overview
-Ziyad ibn Khalfun, a physician of Qayrawan, a client of the Aghlabids. He died in the year 308 AH according to the encyclopedia Mawsu'at A'lam al-Ulama' wa al-Udaba' (the Common Era conversion is derived) {cite:mawsuat-a3lam-ulama-adaba}.
+## Ringkasan
+Ziyad ibn Khalfun adalah seorang tabib dari Kairouan dan klien Aghlabid. Ia meninggal pada tahun 308 H menurut Ensiklopedia Tokoh Sarjana dan Sastrawan (konversi Gregorian diturunkan). {cite:mawsuat-a3lam-ulama-adaba}
 
-Not much is known of his origin. The entry needs an additional source.
+Tidak banyak yang diketahui tentang asal-usulnya. Ia membutuhkan sumber tambahan.

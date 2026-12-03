@@ -2,10 +2,11 @@
 id: place/ephesus
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ephesus.md}
 ---
 ## Overview
-Ephesus is an ancient Greek city in Anatolia, near the Aegean coast. No entry for it was found in the volumes of the Mu'jam al-buldan read here, so this page rests on what the Pleiades gazetteer records.
+Ephesus adalah kota Yunani kuno di Anatolia, dekat pantai Laut Aegea. Tidak ada catatan tentang kota ini yang ditemukan dalam jilid-jilid Dewan Tanah yang saya baca di sini, jadi halaman ini mengandalkan catatan Pleiades.
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Ephesus/Arsinoe(ia)» (Pleiades no. 599612), classed as a settlement and an archaeological site, with a time span from 1200 BCE to 2000 CE. Among the names it records are «Ephesos» in Greek, «Arsinoe» and «Selçuk» in Turkish, and it also gives Arabic names, including «Ufsus» and «Afsis». It describes the place as the most important ancient metropolis of Ionian Asia Minor. {cite:pleiades 599612}
+Kitab Pleiades, denah terbuka situs kuno, mencantumkan tempat ini dengan judul 'Ephesus/Arsino(ya)' (Pleiades No. 599612), diklasifikasikan sebagai pemukiman dan situs arkeologi, berasal dari tahun 1200 SM hingga 2000 M. Di antara nama-nama yang tercatat di Efesus adalah 'Ephesus' dalam bahasa Yunani, 'Arsinoe' dan 'Seljuk' dalam bahasa Turki, serta nama-nama Arab disebutkan, termasuk 'Ephesus' dan 'Ephesus'. Tempat ini digambarkan sebagai kota kuno terpenting di Asia Kecil Ionian. {cite:pleiades 599612}

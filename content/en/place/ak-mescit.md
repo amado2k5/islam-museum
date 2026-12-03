@@ -1,14 +1,14 @@
 ---
 id: place/ak-mescit
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ak-mescit.md}
 ---
-
-## Summary
-Ak Mescit, "White Mosque", was the name of two places: a town in the Crimea that became Simferopol, and a fortress on the Syr Darya in the khanate of Khokand.
+## Ringkasan
+Masjid Ak, yang berarti "Masjid Putih," adalah nama dari dua tempat: sebuah kota di Krimea yang kemudian menjadi Simferopol, dan sebuah benteng di Sungai Syr Darya di Khanat Khokand. {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.), article signed W. Barthold, describes the first Ak Mescit as a town in the Crimea, founded by the khans to protect their capital, Bakhchisaray, from nomad incursions. The crown prince (kalghay sultan) had his palace outside the town, according to Evliya Çelebi. The town was destroyed by the Russians in 1736 and rebuilt in 1784 under the name of Simferopol, although the local population continued to use the Turkish name. {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}
+Ensiklopedia Islam (edisi kedua), dalam sebuah artikel yang ditandatangani oleh V. Bartold, menggambarkan Masjid Pertama sebagai sebuah kota di Krimea yang didirikan oleh khanat untuk melindungi ibu kota mereka Bakhchisaray dari serangan Badui. Istana putra mahkota (Kılıgı Sultan) berada di luar kota, menurut Ulya Çelebi. Istana ini dihancurkan oleh Rusia pada tahun 1736 M dan dibangun kembali pada tahun 1784 dengan nama Simferopol, meskipun penduduk setempat tetap menggunakan nama Turki. {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}
 
-The second Ak Mescit was a fortress on the Syr Darya that belonged to the khanate of Khokand. The Russians under General Perovsky captured it on 9 August 1853 (28 July old style) and rebuilt it the same year as Fort Perovsky. It was renamed Perovsk and became the capital of a district in the province of the Syr Darya. In 1924 it was renamed Kyzyl Orda, and it was the capital of the Kazakh republic until 1928. {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}
+Benteng kedua diperkuat di Sungai Syr Darya, milik Khaganat Khokand, yang direbut oleh Rusia di bawah Pirovsky pada 9 Agustus 1853 (28 Juli dalam kalender lama), dan dibangun kembali pada tahun yang sama dengan Benteng Pirovsky. Benteng ini kemudian dinamai Pirovsk dan menjadi ibu kota salah satu distrik di Oblast Ser Darya. Pada tahun 1924, dinamai Kyzyl Orda dan berfungsi sebagai ibu kota Republik Kazakhstan hingga tahun 1928. {cite:encyclopaedia-of-islam-2 vol. 1 p. 334}

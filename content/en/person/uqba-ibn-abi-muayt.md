@@ -2,25 +2,26 @@
 id: person/uqba-ibn-abi-muayt
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/uqba-ibn-abi-muayt.md}
 ---
 
-## Overview
-Uqba ibn Abi Muayt was a Qurashi whom the sources record as causing the Prophet specific, physical harm. He was one of two prisoners executed after Badr. The report itself records this fact without softening it.
+## Ikhtisar
+Sumber Uqbah ibn Abi Mu'ayt Qurashi mencatat bahwa ia mengalami kerugian materiil tertentu terhadap Nabi — dan salah satu dari dua tahanan yang dieksekusi setelah Badr, sebuah fakta yang dicatat dalam riwayat itu sendiri tanpa hiasan.
 
 ## Life
-The sources link Uqba to the most shameful scenes of the early Meccan years: he threw the entrails of a slaughtered camel on the Prophet while he was prostrating, and he strangled him with his garment at the Kaaba until Abu Bakr came. {cite:ibn-ishaq-guillaume}.
+Sumber-sumber mengaitkan Uqabah dengan salah satu adegan terburuk di masa kecil Mekah: dia melemparkan pedang jazour ke arah Nabi saat dia bersujud, mencekiknya dengan pakaiannya di dekat Ka'bah sampai Abu Bakr sampai kepadanya {cite:ibn-ishaq-guillaume}.
 
-He was taken prisoner at Badr and executed on the way back. He was one of two prisoners singled out for execution, the other being [[person/al-nadr-ibn-al-harith|al-Nadr ibn al-Harith]], and the sources explain this by his record of harm. {cite:ibn-ishaq-guillaume} {cite:watt-1953-mecca}.
+dan menangkap Badr serta dieksekusi dalam perjalanan pulang — salah satu dari dua tahanan (yang lainnya [[person/al-nadr-ibn-al-harith|Al-Nadr ibn al-Harith]]) secara khusus mengenai hukuman mati, dan sumber-sumber membenarkan hal ini dengan mengutip rekam jejaknya dalam bahaya {cite:ibn-ishaq-guillaume} {cite:watt-1953-mecca}.
 
-## Legacy
-The exhibit presents him dryly, as the sources do: a man who was repaid, after the battle, in kind for his documented acts. He is a difficult showcase: war, captivity and revenge in the first generation.
+## Dampak
+Pameran ini dipajang dengan kering, begitu juga sumbernya: seorang pria yang menjadi hakim atas perbuatannya yang didokumentasikan setelah pertempuran seperti mereka. Ini adalah lemari pameran yang sulit — perang, penahanan, dan balas dendam pada generasi pertama.
 
-## For young visitors
-Uqba harmed the Prophet many times among the people. After the first great battle, he was one of only two prisoners who were not pardoned.
+## Untuk pengunjung muda
+Rintangan Nabi berulang kali merugikan rakyat. Setelah pertempuran besar pertama, ia menjadi salah satu dari hanya dua tawanan yang tidak diselamatkan.
 
-## On the enmity towards the Prophet (The Sealed Nectar pp.88, 100)
-He was among the most hostile people towards the Prophet. He threw the entrails of a camel on him while he was prostrating {cite:mubarakpuri-raheeq p.88} {cite:sahih-al-bukhari 1/543}, and he strangled him with his garment in the Hijr of the Kaaba until [[person/abu-bakr|Abu Bakr]] pushed him away. ([[event/uqba-strangling-of-the-prophet|the strangling of the Prophet in the Hijr]]) {cite:mubarakpuri-raheeq p.100} {cite:sahih-al-bukhari 1/544}.
+## Tentang Permusuhan Nabi (Al-Raheeq Al-Makhutum, hlm. 88, 100)
+Ia termasuk orang paling keras terhadap Nabi, sehingga Salé al-Jazur menawarkannya saat ia sedang bersujud {cite:mubarakpuri-raheeq p.88} {cite:sahih-al-bukhari 1/543}, dan mencekiknya dengan pakaiannya di batu Ka'bah hingga ia mendorongnya pergi [[person/abu-bakr|Abu Bakr]] Tentang dia ([[event/uqba-strangling-of-the-prophet|Nabi mencekik batu itu]]) {cite:mubarakpuri-raheeq p.100} {cite:sahih-al-bukhari 1/544}.
 
 ## For Scholars
-Uqba ibn Abi Mu'ayt, a Qurashi for whom the sources record specific physical harm of the Prophet — and one of the two captives executed after Badr, a fact the narrative itself records without adornment. The sources tie Uqba to the ugliest scenes of the Meccan years: throwing a camel's afterbirth on the Prophet while he was prostrate, and strangling him with his garment at the Ka'ba until Abu Bakr pushed him off. He was taken at Badr and executed on the way back — one of two captives (the other al-Nadr ibn al-Harith) singled out for execution, which the sources explain by his record of harm. He was among the harshest toward the Prophet.
+Uqbah ibn Abi Mu'ayt Qurashi, yang sumbernya mencatat kerugian materiil spesifik terhadap Nabi — dan salah satu dari dua tahanan yang dieksekusi setelah Badr, sebuah fakta yang dicatat dalam riwayat yang sama tanpa hiasan. Sumber mengaitkan Uqbah dengan adegan terburuk di tahun-tahun kecil Mekah: dia melemparkan pedang jazour ke arah Nabi saat dia bersujud, mencekiknya dengan pakaian di Ka'bah sampai Abu Bakr sampai Abu Bakr sampai kepadanya. Dia menangkap Badr dan dieksekusi dalam perjalanan pulang — salah satu dari dua tahanan (yang lain, Al-Nadr ibn al-Harith), secara khusus dieksekusi, dan sumber membenarkan hal ini dengan mengutip catatan keruginya. Dia termasuk orang paling keras terhadap Nabi.

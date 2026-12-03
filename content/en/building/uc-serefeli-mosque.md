@@ -2,20 +2,21 @@
 id: building/uc-serefeli-mosque
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/uc-serefeli-mosque.md}
 ---
 
 ## Summary
-Üç Şerefeli Cami in Edirne was built by Murat II between 1437 and 1447 — the largest edifice erected in the Ottoman Empire before the conquest of Constantinople — and takes its name from the three balconies on the tallest of its four minarets {cite:freely-ottoman-architecture-2011 p.83}.
+Masjid Tiga Teras (Öçüşürfli) di Edirne dibangun oleh Murad II antara tahun 1437-1447 M. Ini adalah bangunan terbesar yang dibangun di Kekaisaran Ottoman sebelum penaklukan Konstantinopel, dan dinamai karena empat menara tertingginya memiliki tiga balkon {cite:freely-ottoman-architecture-2011 p.83}.
 
-## Courtyard and minarets
-The mosque is preceded by a porticoed courtyard fifty percent larger than the building itself, roofed by 24 domes of varying sizes around a low octagonal şadırvan; the main gateway derives from the portals of thirteenth-century Seljuk medreses {cite:freely-ottoman-architecture-2011 p.83}. Four minarets stand at the courtyard corners: the tallest — 67.6 metres, then the highest in the empire until the Selimiye surpassed it — carries three balconies, the second two, and the two outer ones one each, each shaft differently patterned {cite:freely-ottoman-architecture-2011 p.84}.
+## Halaman dan menara
+Masjid ini didahului oleh halaman dengan kolom-kolom yang luasnya setengah lebih besar dari luas bangunan. Atapnya ditutupi oleh 24 kubah dengan berbagai ukuran, dengan shadran oktagonal di tengahnya. Gerbang utama halaman terinspirasi dari gerbang sekolah Seljuk di Anatolia {cite:freely-ottoman-architecture-2011 p.83}. Menara-menara tersebut berada di empat sudut halaman: yang tertinggi — yang merupakan menara tertinggi di Kekaisaran Ottoman pada masa itu, setinggi 67,6 meter sebelum dilampaui oleh Selimiya — memiliki tiga balkon, yang kedua memiliki dua balkon, dan dua balkon luar masing-masing memiliki satu balkon, masing-masing dengan dekorasi batu yang berbeda {cite:freely-ottoman-architecture-2011 p.84}.
 
-## The great dome
-The prayer hall's centre is covered by a dome 24.1 metres across, by far the largest of any Ottoman mosque to that date, resting on two huge hexagonal piers and four engaged piers beneath a belt of Turkish triangles; externally it rises on a dodecagonal drum braced by eight small arched buttresses — the first such arrangement in Ottoman architecture {cite:freely-ottoman-architecture-2011 p.85}. Domed side chambers served as a hostel for travelling dervishes; the building was damaged by fire in 1732 and by earthquake in 1748 and was restored under Mahmut I {cite:freely-ottoman-architecture-2011 p.83-85}.
+## Kubah Besar
+Menutupi pusat aula doa terdapat kubah besar berdiameter 24,1 meter, yang terbesar di masjid Ottoman hingga saat itu, bertumpu pada dua penyangga heksagonal besar dan empat penyangga lainnya, dikelilingi oleh segitiga Turki, dan di luar didukung oleh silinder dua belas desimal yang didukung oleh delapan penyangga lengkung kecil — contoh pertama dari jenisnya dalam arsitektur Ottoman {cite:freely-ottoman-architecture-2011 p.85}. Di kedua sisi terdapat empat ruangan yang ditutupi kubah yang digunakan untuk tamu para derwish. Kebakaran melanda bangunan pada tahun 1732 dan gempa bumi pada tahun 1748, yang hancur oleh Mahmud I {cite:freely-ottoman-architecture-2011 p.83-85}.
 
 ## For young visitors
-The "three balconies" mosque in Edirne was once the biggest building in the Ottoman world; its tallest minaret was the highest in the empire, and its great dome the widest yet built.
+Di Edirne, Turki, terdapat sebuah masjid bernama 'Three Balconies' karena salah satu dari empat menara tingginya memiliki tiga balkon, menjadikannya menara tertinggi di Kekaisaran Ottoman; kubah besarnya adalah kubah Ottoman terlebar pada masanya.
 
 ## Curatorial notes
-- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 83–85.
+- المصدر المقروء: Freely, Sejarah Arsitektur Ottoman (2011)، ص83-85.

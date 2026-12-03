@@ -2,10 +2,11 @@
 id: concept/zij-sabi-the-stars-place-on-the-ecliptic-opposite-sides
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-the-stars-place-on-the-ecliptic-opposite-sides.md}
 ---
-## Summary
-If the star's distance from the equator and the declination of the part culminating with it are in two different directions, the way is to add them, the sum becoming the corrected distance; the chords are then multiplied and divided in another order giving the chord of the corrected declination and what follows from it, until the difference of the star comes out, and the first procedure is then applied until the part of the ecliptic in which the star stands is known. {cite:zij-sabi-nallino-byblion p.60}.
+## Ringkasan
+Jika jarak bintang dari khatulistiwa dan bagian tempat berakhir menyimpang ke dua arah berbeda, metodenya adalah menjumlahkannya sehingga jumlah menjadi jarak yang telah dikoreksi; kemudian rangkaian tersebut dikalikan dan dibagi dalam urutan lain untuk memberikan kemiringan yang dikoreksi dan kelanjutannya, hingga perbedaan bintang muncul, maka prosedur pertama diterapkan untuk menentukan bagian lingkaran zodiak tempat bintang berdiri. {cite:zij-sabi-nallino-byblion p.60}.
 
-## A short account
-This summary gives only the structure of the working, because the chain of chords in it is long and part of it is disturbed in the scan; whoever wants its exact formula should go to the text of the zij. {cite:zij-sabi-nallino-byblion p.60}.
+## Akun Pendek
+Ringkasan ini hanya memberikan struktur karya, karena string string panjang dan sebagian terganggu saat pemindaian; siapa pun yang menginginkan rumus pastinya harus pergi ke teks zij. {cite:zij-sabi-nallino-byblion p.60}.

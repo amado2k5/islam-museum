@@ -2,20 +2,20 @@
 id: person/salim-ibn-umayr
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salim-ibn-umayr.md}
 ---
+## Ringkasan
+Yang pertama dari tujuh pelayat berasal dari Banu Amr ibn Awf menurut konteks Ibn Ishaq; Ibn Ishaq menyebutnya sebagai salah satu yang mendukung Nabi dalam Pertempuran Tabuk, tetapi ia tidak menemukan alasan untuk memaksa mereka melakukannya. {cite:ibn-hisham-saqqa 4/161}
 
-## Summary
-One of the Seven Weepers, from the Banu Amr ibn Awf according to Ibn Ishaq's account. Ibn Ishaq names him among the men who asked the Prophet for mounts at the expedition of Tabuk, and the Prophet had nothing to give them. {cite:ibn-hisham-saqqa 4/161}
-
-## At the expedition of Tabuk
-Ibn Ishaq mentions him as the first of the Seven Weepers, from the Banu Amr ibn Awf according to Ibn Ishaq's account. He was among the seven men who came to the Prophet asking to be carried. The Prophet said, “I have nothing to carry you on,” and they turned away with tears streaming from their eyes. {cite:ibn-hisham-saqqa 4/161}
+## In the Tabuk expedition
+Ibn Ishaq menyebutkan dia, yang pertama dari tujuh orang yang menangis dari Banu Amr ibn Awf menurut konteks Ibn Ishaq, mengenai tujuh orang yang datang kepada Nabi untuk memikulnya, dengan berkata: Aku tidak tahan kamu menanggungnya, maka berpalinglah sementara mata mereka berlinang air mata. {cite:ibn-hisham-saqqa 4/161}
 
 ## Tribe
-Ibn Ishaq gives his lineage as the Banu Amr ibn Awf, according to Ibn Ishaq's account. {cite:ibn-hisham-saqqa 4/161}
+Garis keturunannya adalah Ibn Ishaq: dari Banu Amr ibn Awf sesuai dengan konteks Ibn Ishaq. {cite:ibn-hisham-saqqa 4/161}
 
-## Source notes and weak attributions
-- The editors note a disagreement about the naming of some of the Weepers (footnote, p.161).
+## Source notes and markers of doubt
+- Para peneliti telah menunjukkan perselisihan mengenai penamaan beberapa orang yang menangis (catatan kaki hlm. 161).
 
-## The killing of Abu Afak
-Ibn Ishaq lists among the expeditions “the raid of Salim ibn Umayr to kill Abu Afak.” When the Prophet said, “Who will deal with this wicked man for me?”, Salim, a member of the Banu Amr ibn Awf and one of the Weepers, went out and killed him. See [[event/killing-of-abu-afak|the report and its parallels]]. {cite:ibn-hisham-saqqa 4/285}
+## Bunuh ayahku, maafkan kamu
+Ibn Ishaq mempersiapkan untuknya dalam kumpulan ekspedisi "Pertempuran Salim ibn Umair untuk membunuh Abu Afak": Ketika Nabi berkata: Siapakah orang jahat ini bagiku? Salim, saudara Banu Amr ibn Awf dan salah satu penangis, keluar dan membunuhnya; lihat [[event/killing-of-abu-afak|Berita dan perspektifnya]]. {cite:ibn-hisham-saqqa 4/285}

@@ -2,10 +2,11 @@
 id: concept/canon-urine-in-general
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-urine-in-general.md}
 ---
-## Summary
-The second section of the third teaching opens with urine and stool, in thirteen chapters, and its first chapter begins with the general signs of urine and the conditions for relying on them {cite:canon-ibn-sina-print-v1 p.183}.
+## Ringkasan
+Bagian kedua pendidikan ketiga dimulai dengan urine dan feses, dengan tiga belas bab, dan semester pertama dimulai dengan tanda-tanda urin umum dan kondisi yang diperlukan untuk mengandalkannya {cite:canon-ibn-sina-print-v1 p.183}.
 
-## Place in the work
-After the pulse chapters of the first section of the third teaching of the second Fann, the second section deals with urine and stool in thirteen chapters, the first on the signs of urine in general and the second on its colours. Ibn Sina says one should not trust the ways of reading urine until certain conditions are kept, which the next entries set out {cite:canon-ibn-sina-print-v1 p.183}.
+## Status di Tempat Kerja
+Setelah bab pulsa pada bagian pertama pendidikan ketiga dari van kedua, bagian kedua membahas urin dan kotoran dalam tiga belas bab: bab pertama tentang bekas urin secara umum dan bab kedua tentang warnanya secara umum. Ibn Sina mengatakan bahwa metode pembacaan urin tidak boleh dipercaya kecuali syarat-syarat tertentu terpenuhi, yang menentukan input berikut {cite:canon-ibn-sina-print-v1 p.183}.

@@ -2,21 +2,22 @@
 id: concept/sawm-bidding-and-pasture
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/sawm-bidding-and-pasture.md}
 ---
-## Definition
-In language sawm means offering goods for sale; a buyer who asks for the goods is said to ask for their sale, and livestock that graze on their own where they will are called saa'ima. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9864}
-The jurists use the word for pasturing on open land in the chapter on zakat, and for a seller offering goods at a price that a bidder who wants them is asked to beat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9865}
+## Definisi
+Dalam linguistik, 'tawar-menawar' berarti menawarkan komoditas untuk dijual; dikatakan: 'saam'a pembeli dan 'astamahu' berarti dia ingin menjualnya, dan 'saam' berarti ternak merumput di mana pun mereka mau. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9864}
+Para ahli hukum menggunakan kata 'berenang' untuk berarti merumput di padang rumput yang diperbolehkan di bawah zakat, dan berarti penjual menawarkan barangnya dengan harga tertentu dan memintanya dari seseorang yang ingin membelinya dengan harga lebih rendah dari harganya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9865}
 
 ## Related terms
-Najash is raising the price without intending to buy, or praising the goods falsely to sell them; it differs from bidding in that the najish has no wish for the goods. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9865}
-Muzayada, the sale by auction, is a call for goods at which people raise the price until the last bidder takes them; it is lawful. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9865}
+Naggar adalah menaikkan harga tanpa ingin membeli, atau memuji komoditas karena apa yang tidak ada di dalamnya untuk mempromosikannya. Perbedaan antara itu dan tawar-menawar adalah najash tidak menginginkan sesuatu, sementara yang menawar menginginkannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9865}
+Lelang adalah penjualan indikasi, yaitu ketika sebuah produk dipanggil dan orang menaikkan nilainya sampai produk terakhir mengambilnya, dan itu adalah penjualan yang diperbolehkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9865}
 
-## Pasturing in zakat
-Most jurists (Hanafis, Shafi'is, Hanbalis) make it a condition for zakat on livestock that the animals be pastured on open land, on the letter of Abu Bakr concerning the zakat on pasturing sheep. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9865}
-The majority also require that pasturing be for milk and offspring, so animals kept for loading and riding are not zakatable, and that pasturing be most of the year. The Shafi'is distinguish by fodder, and require the owner's own intention: animals that pasture on their own, or are pastured by a usurper, are not zakatable in the preferred view; the Hanbalis do not require intention. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9865} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9866}
-The Malikis hold zakat due on livestock whether pastured or fodder-fed, since the restriction to pasturing is a description of what is usual, not a limit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9866}
+## Transaksi Zakat
+Salah satu syarat kewajiban zakat pada ternak adalah penggembalaan di padang rumput yang diizinkan, menurut mayoritas ahli hukum (Hanafi, Shafi'i, dan Hanbali), berdasarkan hadits dalam kitab Abu Bakr mengenai amal domba dalam penggembalaan mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9865}
+Mayoritas menetapkan bahwa penawaran untuk anak dan keturunan; jika untuk membawa dan menunggang, tidak ada zakat di atasnya, dan penawaran harus mayoritas sepanjang tahun. Syafi'i memiliki pandangan rinci mengenai pakan, dan Shafi'i mensyaratkan agar penawaran dilakukan oleh pemiliknya. Jika bidaan dicuri sendiri atau namanya direbut, maka zakat tidak seharusnya diberikan pada pandangan yang paling benar. Adapun Hanbali, mereka tidak memerlukan niat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9865} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9866}
+Adapun Maliki, zakat wajib dilakukan pada ternak, baik penggembalaan maupun penggembalaan, karena pembatasan sapi penggembalaan adalah pengecualian yang berlaku. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9866}
 
-## Bidding in sale
-Bidding before the parties agree on the price is lawful, being a form of auction. After agreement on the price it is disliked by the Hanafis and forbidden by the Malikis, Shafi'is and Hanbalis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9866}
-The sale is valid for most jurists once its pillars and conditions are complete; for the Hanbalis it is void if it is made during the periods of option (of the session and of stipulation), since the prohibition implies invalidity. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9867}
+## Penawaran Sedang Dijual
+Jika tawar-menawar dilakukan sebelum kesepakatan harga, tidak ada larangan atau ketidaksukaan, karena dianggap sebagai penawaran. Adapun setelah menyetujui harga, hal itu tidak disukai menurut Hanafi dan dilarang menurut Maliki, Shafi'i, dan Hanbali. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9866}
+Penjualan sah menurut mayoritas ahli hukum karena memenuhi pilar dan syaratnya, tetapi menurut Hanbalis tidak berlaku jika waktu dua opsi (opsi dewan dan opsi kondisi) terjadi, karena larangan tersebut berarti ketidakabsahan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9867}

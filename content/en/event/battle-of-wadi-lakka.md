@@ -2,14 +2,15 @@
 id: event/battle-of-wadi-lakka
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/battle-of-wadi-lakka.md}
 ---
 ## Overview
-A battle between [[person/tariq-ibn-ziyad|Tariq ibn Ziyad]] and Roderic, king of the Goths, on the river Lakka in the district of Shadhuna, in the last nights of Ramadan 92 AH. {cite:salabi-umayyad-state-2020 p.69}
+Pertempuran antara [[person/tariq-ibn-ziyad|Tariq bin Ziyad]] Roderick, Raja Goth, di Sungai Lacka di wilayah Chadona, pada malam-malam terakhir Ramadan 92 H. {cite:salabi-umayyad-state-2020 p.69}
 
 ## The battle
-The book says that the war lasted eight days, in which three thousand Muslims were martyred. Then the Goths were routed, and it is said that Roderic drowned. {cite:salabi-umayyad-state-2020 p.69}
+Buku itu menyebutkan perang berlangsung delapan hari, di mana tiga ribu Muslim menyaksikan. Kemudian bangsa Goth dikalahkan, dan dikatakan bahwa Roderick tenggelam. {cite:salabi-umayyad-state-2020 p.69}
 
-Tariq chose the field of battle with care: he anchored his right wing to the lake, his left wing to the valley, and placed his rear in the mountains of Ratina. {cite:salabi-umayyad-state-2020 p.69}
+Tariq dengan hati-hati memilih medan perang: dia mengarahkan sayap kanannya ke danau, sayap kirinya di lembah, dan menempatkan buritannya di pegunungan Ratina. {cite:salabi-umayyad-state-2020 p.69}
 
-The Gregorian date is not given in the book.
+Sejarah Gregorian tidak disebutkan dalam buku ini.

@@ -2,22 +2,22 @@
 id: object/sajjada-anhalt
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps object-31), draft translation"]
-status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps object-31)", model: "Devin", run: devin-object-31, source: "\"The Anhalt Medallion Carpet\", Iran, probably first half 16th century; Metropolitan Museum of Art 46.128; Met Open Access API" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/sajjada-anhalt.md}
 ---
 ## Overview
-A Persian carpet titled "The Anhalt Medallion Carpet", of the medallion type, dated "probably first half 16th century", held in the Metropolitan Museum of Art under accession 46.128 {cite:met-open-access}.
+Karpet Persia berjudul "Karpet Medali Anhalt," bergaya karpet dengan medali tengah, kemungkinan berasal dari paruh pertama abad ke-16, disimpan di Metropolitan Museum of Art dengan nomor pelestarian 46.128 {cite:met-open-access}.
 
 ## Description
-The Met record titles the piece "The Anhalt Medallion Carpet", names it "Carpet", types its department "Islamic Art", its classification "Textiles-Rugs", its date "probably first half 16th century", and accession "46.128" (accession year 1946) {cite:met-open-access}.
+Metropolitan Register mencatat karya ini sebagai "Karpet Medali Anhalt," berjudul "Carpet," bagian "Seni Islam," diklasifikasikan sebagai "Karpet Tekstil," bertanggal "kemungkinan paruh pertama abad ke-16," dan nomor pelestarian "46.128" (tahun pelestarian 1946) {cite:met-open-access}.
 
-The geography fields record country "Iran"; the medium is "Cotton (warp), silk (weft), wool (pile); asymmetrically knotted pile"; and the dimensions begin "Rug:" {cite:met-open-access}.
+Bidang geografis mencatat negara 'Iran'; bahan 'Katun (lungsi'), sutra (pakan), wol (tumpukan); tumpukan simpul asimetris (katun untuk lungsi, sutra untuk pakan, dan wol untuk bulu; simpul asimetris), dan pengukuran dimulai dengan 'Karpet:' {cite:met-open-access}.
 
-## Background
-The credit line reads "Gift of Samuel H. Kress Foundation, 1946"; the record is flagged isHighlight, its tags are "Peacocks, Flowers, Vines", and it is in the public domain {cite:met-open-access}.
+## Latar Belakang
+Baris kredit menyebutkan 'Gift of Samuel H. Kress Foundation, 1946' (hadiah dari Samuel H. Kress Foundation, 1946); karya ini menjadi sorotan museum (isHighlight), diberi label 'Peacocks, Flowers, Vines' (merak, bunga, sulur), dan dimiliki publik (isPublicDomain) {cite:met-open-access}.
 
 ## Curatorial notes
-- Source read: the Met open-access record for object 450716 via its API.
-- The museum date "probably first half 16th century" is narrower than the repository's approximate "15XX"; the museum's dating is followed as recorded.
-- The title's "Anhalt" is not explained by the museum record; it does not give a more precise place of manufacture inside Iran than the country field.
+- Sumber yang dapat dibaca: Metropolitan Open Record dari karya 450716 melalui API.
+- Sejarah museum, kemungkinan paruh pertama abad ke-16, lebih sempit dibandingkan catatan data tahun 15XX (sekitar abad keenam belas); ikuti sejarah museum sebagaimana tercatat.
+- Catatan museum tidak menjelaskan arti 'Anhalt' dalam namanya; juga tidak mencatat entitas manufaktur di dalam Iran lebih akurat daripada ladang negara tersebut.

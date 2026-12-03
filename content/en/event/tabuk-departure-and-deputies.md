@@ -2,18 +2,19 @@
 id: event/tabuk-departure-and-deputies
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/tabuk-departure-and-deputies.md}
 ---
-## Summary
-The Prophet pitched his camp at Thaniyyat al-Wada'; Ibn Hisham says he appointed Muhammad ibn Maslama al-Ansari over Medina, and relates from al-Darawardi from his father that he appointed Siba' ibn Urfuta. {cite:ibn-hisham-saqqa 4/162}
+## Ringkasan
+Nabi mengirim pasukannya ke Titik Perpisahan; Ibn Hisham berkata ia menunjuk Muhammad ibn Maslamah al-Ansari sebagai pemimpin Madinah, dan dari Al-Darawardi disebutkan oleh ayahnya bahwa ia menunjuk Siba' ibn Arafatah. {cite:ibn-hisham-saqqa 4/162}
 
-## The account
-When the Prophet went out he pitched his camp at Thaniyyat al-Wada', a ridge overlooking Medina, per the editors. {cite:ibn-hisham-saqqa 4/162}
+## The Novel
+Ketika Nabi pergi, ia menyerang pasukannya di Lembah Perpisahan, yang menurut penyelidik menghadap ke Madinah. {cite:ibn-hisham-saqqa 4/162}
 
-Ibn Hisham said: he appointed Muhammad ibn Maslama al-Ansari over Medina. {cite:ibn-hisham-saqqa 4/162}
+Ibn Hisham berkata: Muhammad ibn Maslamah al-Ansari diangkat sebagai penguasa Madinah. {cite:ibn-hisham-saqqa 4/162}
 
-And Ibn Hisham relates from Abd al-Aziz ibn Muhammad al-Darawardi from his father that on his departure for Tabuk the Prophet appointed Siba' ibn Urfuta over Medina. {cite:ibn-hisham-saqqa 4/162}
+Ibn Hisham menceritakan dari Abdul Aziz ibn Muhammad al-Darawardi dari ayahnya bahwa Nabi menunjuk sebagai kepala Madinah, dan direktur Tabuk adalah Siba' ibn Arafat. {cite:ibn-hisham-saqqa 4/162}
 
 ## Markers of weakness and doubt
-- Disagreement over who was left in charge of Medina: Muhammad ibn Maslama (Ibn Hisham's own statement) or Siba' ibn Urfuta (al-Darawardi's account from his father); Ibn Hisham does not adjudicate (p. 162).
-- The spelling "al-Darawardi" in the editors' version vs. the account's "al-Andarawardi" — the editors' form is the well-known one (note p. 162).
+- Perselisihan mengenai siapa yang menunjuk wakil Madinah: Muhammad ibn Maslamah (menurut Ibn Hisham) atau Suba' ibn 'Arfatah (diceritakan oleh Al-Darawardi dari ayahnya); Ibn Hisham tidak memilih (hal. 162).
+- Al-Darawardi mencatat dalam edisi penyelidik narasi "Al-Andardi," dan yang terkenal itulah yang mereka tetapkan (catatan kaki hlm. 162).

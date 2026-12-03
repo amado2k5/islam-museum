@@ -2,58 +2,59 @@
 id: job/qadi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/job/qadi.md}
 ---
-## Summary
-The qadi is the person appointed by the competent authority to settle disputes between people according to the sharia. Jurists treated the office as a state post. A qadi's authority does not end with the death of the person who appointed him, because he judges in the name of the state and not in the name of his appointer. {cite:tdv-kadi-atar p.66-69}
+## Ringkasan
+Hakim adalah seseorang yang ditunjuk oleh otoritas yang berwenang untuk menyelesaikan sengketa dan gugatan antar orang sesuai dengan putusan Syariah. Para ahli hukum menganggap peradilan sebagai posisi negara, dan masa jabatan hakim tidak berakhir dengan kematian orang yang diangkat, karena hakim memutuskan atas nama negara, bukan atas nama orang yang ditunjuk. {cite:tdv-kadi-atar p.66-69}
 
-## Origins
-The word *qadi* appears in the Qur'an in its lexical sense, one whose ruling is carried out, and not yet as an office. The Turkish encyclopaedia records that prophets in the Qur'an exercised judgement, that the Prophet judged disputes in Medina, and that it counts him the first qadi in Islam. {cite:tdv-kadi-atar p.66-69}
+## Asal Usul
+Istilah 'hakim' muncul dalam Al-Qur'an dalam arti linguistiknya, yang berarti seseorang yang melaksanakan putusannya dan belum diangkat. Ensiklopedia menyebutkan bahwa para nabi dalam Al-Qur'an menunjuk hakim, dan bahwa Nabi memerintah di antara umat di Madinah, dan ensiklopedia menganggap dia sebagai hakim pertama dalam Islam. {cite:tdv-kadi-atar p.66-69}
 
-Before Islam, disputes were settled by arbitration, by the words of tribal notables, and by custom, orally. After Islam this was reformed into a public function governed by fixed principles. {cite:tdv-kadi-atar p.66-69}
+Sebelum Islam, perselisihan diselesaikan melalui arbitrase, kata-kata tetua suku, adat dan adat, serta tradisi lisan. Sistem ini direformasi setelah Islam dan menjadi fungsi publik yang diatur oleh prinsip-prinsip tertentu. {cite:tdv-kadi-atar p.66-69}
 
-The Prophet appointed several Companions to judge in Medina and in the conquered regions: Attab ibn Usayd to Mecca, Mu'adh ibn Jabal to Janad in Yemen, Ali ibn Abi Talib to Yemen, and Abu Ubayda ibn al-Jarrah to settle the disputes of the Christians of Najran. {cite:tdv-kadi-atar p.66-69} Of these, [[person/attab-ibn-usayd|Attab ibn Usayd]], [[person/muadh-ibn-jabal|Mu'adh ibn Jabal]], [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] and [[person/abu-ubayda-ibn-al-jarrah|Abu Ubayda ibn al-Jarrah]] have records in the museum.
+Ensiklopedia tersebut menyebutkan bahwa Nabi menunjuk sejumlah sahabat sebagai hakim di Madinah dan provinsi-provinsi: 'Atab ibn Asid ke Mekah, Mu'adh ibn Jabal ke tentara di Yaman, Ali ibn Abi Talib ke Yaman, dan Abu Ubaidah ibn al-Jarrah menunjuk hakim dalam perselisihan di antara umat Kristen Najran. {cite:tdv-kadi-atar p.66-69} [[person/attab-ibn-usayd|Atab bin Asid]] و [[person/muadh-ibn-jabal|Muadh bin Jabal]] و [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] و [[person/abu-ubayda-ibn-al-jarrah|Abu Ubaidah ibn al-Jarrah]] Di antara yang disebutkan oleh ensiklopedia.
 
-## The age of Umar and the provinces
-Under [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], as conquests multiplied, judges were appointed in Medina, Egypt, Iraq and Syria. In Medina the caliph heard cases of boundaries and homicide, and the provincial governors did the same. Judges heard civil cases and offences punishable by discretionary penalty. The judge's work resembled the giving of a fatwa in some respects, and he was sometimes called a *mufti*. {cite:tdv-kadi-atar p.66-69}
+## Era Umar dan kota-kota
+Secara berturut-turut [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]] Penaklukan dan wilayah bertambah, dan hakim diangkat di Madinah, Mesir, Irak, dan Levant. Khalifah di Madinah menangani kasus Hudud dan pembunuhan, dan gubernur di provinsi melakukan hal yang sama. Adapun hakim, mereka memutuskan perkara perdata dan yang dapat dihukum dengan hukuman diskresi. Pekerjaan hakim menyerupai fatwa dalam beberapa aspek, dan ia kadang-kadang disebut 'mufti.' {cite:tdv-kadi-atar p.66-69}
 
-## The Umayyad period
-[[person/muawiya-ibn-abi-sufyan|Muawiya ibn Abi Sufyan]] left the judgement in Damascus to a judge he appointed and did not hear cases himself. Provincial governors followed the same practice. The judge heard all civil and criminal cases, and only matters that reached the court of grievances (mazalim) went to the caliph or the governor. The Umayyads also gave judges administrative, financial and educational duties, and the protection of orphans' property and endowments. {cite:tdv-kadi-atar p.66-69}
+## Era Umayyah
+Pergi [[person/muawiya-ibn-abi-sufyan|Muawiyah ibn Abi Sufyan]] Yudikatif di Damaskus diangkat oleh hakim yang tidak menunjuknya sendiri, dan gubernur di wilayah mengikutinya, yang mulai mendelegasikan peradilan kepada hakim mereka. Hakim menangani semua perkara perdata dan pidana, dan hanya perkara yang dirujuk ke Dewan Keluhan yang akan sampai ke khalifah atau gubernur. Umayyah memberikan tugas administratif, keuangan, dan pendidikan kepada hakim, serta menjaga dana dan dana yatim piatu. {cite:tdv-kadi-atar p.66-69}
 
-## The Abbasid period
-In the early Abbasid period the caliphs appointed and dismissed judges themselves. As cities grew, the number of judges increased. [[person/harun-al-rashid|Harun al-Rashid]] appointed [[person/abu-yusuf-al-qadi|Abu Yusuf]] as chief judge (qadi al-qudat) to help him choose the judges of the cities. The chief judge's power over appointment and dismissal then grew step by step, and he appointed deputies in wide regions. {cite:tdv-kadi-atar p.66-69}
+## Era Abbasiyah
+Pada awal era Abbasiyah, para khalifah menunjuk hakim sendiri dan memberhentikan mereka. Kemudian, kota dan populasi meningkat, serta jumlah hakim di negara bagian bertambah. Ia diangkat [[person/harun-al-rashid|Harun al-Rashid]] Abu Yusuf diangkat sebagai hakim hakim untuk membantunya memilih hakim kota. Kemudian, kekuasaan ketua hakim secara bertahap diperluas dalam pengangkatan dan pemberhentian, dan hakim diangkat atas namanya di berbagai wilayah. {cite:tdv-kadi-atar p.66-69} [[person/abu-yusuf-al-qadi|Abu Yusuf al-Qadi]] Dia adalah orang yang disebutkan dalam ensiklopedia di tempat ini.
 
-From the middle Abbasid period, judges were appointed according to the school of law prevailing in each region, so that judging by the accepted school became the norm there. The encyclopaedia treats this as a source of unity in judgement. {cite:tdv-kadi-atar p.66-69}
+Sejak pertengahan era Abbasiyah, hakim diangkat sesuai dengan aliran yurisprudensi yang berlaku di setiap wilayah, dan pemerintahan sesuai aliran yang diadopsi di sana sebagian besar menjadi Sunni, sebuah perkembangan yang disebut dalam ensiklopedia sebagai alasan persatuan yudisial. Hakim biasa mengandalkan seorang wakil, khalifah, atau agen di wilayah yang luas. {cite:tdv-kadi-atar p.66-69}
 
-## Qualifications, appointment and dismissal
-Jurists require a qadi to have deep knowledge of law, physical soundness, good character, probity and firmness in the sharia. The Ottoman civil code (Mecelle) lists the qualities of a qadi as wise, understanding, upright, trustworthy, firm and strong. {cite:tdv-kadi-atar p.66-69}
+## Syarat Hakim, Pengangkatan, dan Pemecatan
+Ahli hukum mengharuskan seorang hakim memiliki pengetahuan mendalam tentang yurisprudensi, integritas fisik, karakter dan perilaku yang baik, keadilan, serta kepatuhan yang teguh pada hukum. Majallat al-Ahkam al-Adliyya telah mencantumkan kualitas seorang hakim sebagai: bijaksana, pengertian, tegak, dapat dipercaya, mampu, dan teguh. {cite:tdv-kadi-atar p.66-69}
 
-Jurists disagreed on women. The Malikis, Shafi'is and Hanbalis barred them from the office. Ibn Jarir al-Tabari and al-Hasan al-Basri allowed it in general, and the Hanafis and Ibn Hazm allowed it in matters where a woman's testimony is accepted. They also disagreed on whether a qadi must be a mujtahid. Some required it, while the Hanafis and most later jurists allowed a judge who had not reached that level to judge by a given school. {cite:tdv-kadi-atar p.66-69}
+Para ahli hukum berbeda pendapat mengenai perempuan; Maliki, Shafi'i, dan Hanbal melarangnya menjabat sebagai hakim. Ibn Jarir al-Tabari dan al-Hasan al-Basri mengizinkannya secara umum, sementara Hanafi dan Ibn Hazm mengizinkannya mengangkatnya dalam hak di mana kesaksiannya diterima. Mereka juga berbeda pendapat mengenai syarat ijtihad; beberapa menetapkannya, sementara Hanafi dan sebagian besar ulama berikutnya mengizinkan menunjuk mereka yang belum mencapai tingkat ijtihad untuk memerintah menurut aliran tertentu. {cite:tdv-kadi-atar p.66-69}
 
-The caliph or his delegate appoints the qadi. The appointment is a contract of agency, and the letter of appointment is read publicly in a ceremony. The term is not fixed by the appointment, but Abu Hanifa disliked appointments of more than a year, and in practice two or three years became usual. A qadi is dismissed for loss of probity, a crime, misuse of office or incapacity, and only after an inquiry and for a valid reason. {cite:tdv-kadi-atar p.66-69}
+Hakim menunjuk khalifah atau delegasinya, dan kontrak antara khalifah dan hakim adalah kontrak kuasa, dan surat pengangkatan dibacakan kepada para wali dalam upacara publik. Pengangkatan tidak dibatasi pada durasi, tetapi ensiklopedia menyebutkan bahwa Abu Hanifa tidak suka mengangkat hakim lebih dari setahun, dan praktik itu biasanya berlangsung dua atau tiga tahun. Seorang hakim diberhentikan karena kehilangan keadilan, melakukan kejahatan, penyalahgunaan jabatan, atau ketidakmampuan menjalankan tugas, dan hanya diberhentikan setelah penyelidikan dan alasan yang dapat diterima. {cite:tdv-kadi-atar p.66-69}
 
-## Pay and liability
-The qadi is paid from the treasury, because he gives his time to public work, and his pay is set according to his standing. The entry gives two versions of the pay of [[person/attab-ibn-usayd|Attab ibn Usayd]] in Mecca: four hundred dirhams a year, or forty ounces, which is sixteen hundred dirhams. {cite:tdv-kadi-atar p.66-69}
+## Penghargaan dan Tanggung Jawab
+Ia membayar hakim dengan gaji dari kas negara karena ia mendedikasikan diri pada pekerjaan publik dan dinilai sesuai dengan statusnya. Ensiklopedia menyebutkan dua catatan tentang sebuah gaji [[person/attab-ibn-usayd|Atab bin Asid]] Di Mekah: empat ratus dirham per tahun, atau empat puluh ons, yaitu seribu enam ratus dirham. {cite:tdv-kadi-atar p.66-69}
 
-A qadi who errs without negligence is not liable, and the loss falls on the treasury. A qadi who acts with intent or negligence must pay the damage from his own property. {cite:tdv-kadi-atar p.66-69}
+Siapa pun yang melakukan kesalahan dalam penilaian tanpa kelalaian, kesalahan ada pada kas negara. Adapun mereka yang sengaja melakukan ketidakadilan atau kelalaian, mereka bertanggung jawab atas kerusakan dari properti mereka. {cite:tdv-kadi-atar p.66-69}
 
-## The Ottoman period
-In the Ottoman state the qadi was a scholar of the sharia appointed by an imperial *berat*. He had administrative, municipal, financial and military duties as well as judicial ones. He represented the people of his district to the central government, and represented the government to them. {cite:tdv-kadi-osmanli-ortayli p.69-73}
+## The Ottoman Era
+Di negara Ottoman, hakim adalah pejabat dari para ulama agama yang diangkat oleh 'Barat' (sertifikat) Sultan dari Sultan. Selain yudikatif, ia memegang tugas administratif, kota, keuangan, dan militer. Ia mewakili rakyat negaranya di hadapan pemerintah pusat serta pemerintah kepada mereka. {cite:tdv-kadi-osmanli-ortayli p.69-73}
 
-[[person/mehmed-ii|Mehmed II]] is credited with the most important step in organising training: he founded the Sahn-ı Semân madrasas, set the ranks, and treated teaching, judging and giving fatwas as equal grades. The Süleymaniye madrasas followed in the sixteenth century. {cite:tdv-kadi-osmanli-ortayli p.69-73}
+Istilah ini dikaitkan dengan [[person/mehmed-ii|Mohamed Al-Fateh]] Langkah terpenting dalam mengorganisir pelatihan adalah mendirikan sekolah 'Sahn al-Thaman' (Sahn Thaman), menetapkan peringkat, dan menjadikan pengajaran, peradilan, dan fatwa setara, dengan hakim memasukkannya melalui pelatihan. Kemudian datanglah sekolah-sekolah Sulaymaniyah pada abad keenam belas. {cite:tdv-kadi-osmanli-ortayli p.69-73}
 
-After graduation a candidate served an apprenticeship (mülazemet) with a senior judge, then sat an examination, then took a first post in the smallest districts. The entry says the apprenticeship became longer in the eighteenth century. Qadis were usually appointed for two years, and appointments and transfers were handled by the offices of the two kazaskers, of Anatolia and of Rumelia. {cite:tdv-kadi-osmanli-ortayli p.69-73}
+Setelah lulus, seorang hakim menjalani masa 'magang' (magang) di bawah hakim senior, kemudian mengikuti ujian, dan diangkat ke posisi terendah. Ensiklopedia menyebutkan bahwa masa tersebut menjadi lebih panjang pada abad kedelapan belas. Hakim biasanya diangkat selama dua tahun, dan pengangkatan serta pemindahan dilakukan di kantor juru tulis ketua hakim (Kazaskar) di Anatolia dan Rumelia. {cite:tdv-kadi-osmanli-ortayli p.69-73}
 
-The entry names [[person/ahmed-pasha-bursali|Ahmed Pasha of Bursa]] as appointed judge of Edirne in 855 AH (1451), in place of Molla Hüsrev, and later as kazasker. {cite:tdv-ahmed-pasa-bursali pp.111-112} The oldest surviving court registers date from the second half of the fifteenth century, including those of Bursa, so for the first century and a half of the Ottoman state the entry knows judges and court activity only from chancery letters. {cite:tdv-kadi-osmanli-ortayli p.69-73}
+Ensiklopedia membahas [[person/ahmed-pasha-bursali|Ahmed Pasha Al-Barsawi]] Ia diangkat sebagai hakim Edirne pada tahun 855 H (1451), menggantikan Mulla Khosrow, dan kemudian menjadi Kazaskar. {cite:tdv-ahmed-pasa-bursali pp.111-112} Catatan hukum tertua yang masih tersimpan berasal dari paruh kedua abad kelima belas, termasuk catatan Bursa. Oleh karena itu, ensiklopedia hanya mengetahui kondisi hakim pada dekade-dekade awal negara melalui korespondensi. {cite:tdv-kadi-osmanli-ortayli p.69-73}
 
-## What became of the office
-The entry says the qadi's place changed in the eighteenth and nineteenth centuries, and changed again in the judicial system at the start of the twentieth century. The present page does not cover modern courts, which need their own sources. {cite:tdv-kadi-osmanli-ortayli p.69-73}
+## Hasilnya
+Ensiklopedia menyatakan bahwa hakim Ottoman mengubah posisinya pada abad kedelapan belas dan kemudian pada abad kesembilan belas, dan posisinya dalam sistem peradilan berubah lagi pada awal abad kedua puluh. Halaman ini tidak membahas kondisi peradilan modern dan memerlukan sumber independen. {cite:tdv-kadi-osmanli-ortayli p.69-73}
 
-## Not yet covered
-The sections on detailed geography, the workplace (the court and the judges' house), tools and registers and what survives of them, gatherings and conferences, travel, and the image are not yet written. They need sources not read for this record.
+## Apa yang belum terpenuhi
+Bagian geografi yang rinci, tempat kerja (gedung pengadilan dan pengadilan), alat dan catatan serta efek lainnya, forum dan konferensi, perjalanan, dan foto belum ditulis. Mereka memerlukan sumber yang tidak dibaca dalam daftar ini.
 
-## References
-- TDV İslâm Ansiklopedisi, "KADI", Fahrettin Atar, vol. 24, pp. 66–69. {cite:tdv-kadi-atar p.66-69}
-- TDV İslâm Ansiklopedisi, "Osmanlı Devleti'nde Kadı", İlber Ortaylı, vol. 24, pp. 69–73. {cite:tdv-kadi-osmanli-ortayli p.69-73}
-- TDV İslâm Ansiklopedisi, "AHMED PAŞA, Bursalı", Günay Kut, vol. 2, pp. 111–112. {cite:tdv-ahmed-pasa-bursali pp.111-112}
-- Works named in the entry's bibliography, not read for this record: al-Mawardi, *al-Ahkam al-sultaniyya* and *Adab al-qadi*; Ibn Abi al-Dam, *Adab al-qada*; Sadr al-Shahid, *Sharh Adab al-qadi*; Ibn Qudama, *al-Mughni*; Ibn Farhun, *Tabsirat al-hukkam*; Waki', *Akhbar al-qudat*; al-Kindi, *al-Wulat wa-l-qudat*.
+## Referensi
+- TDV Ensiklopedia Islam, "KADI", Farah al-Din Tatar, Al Majld 24, hlm. 66–69. {cite:tdv-kadi-atar p.66-69}
+- TDV Islamic Encyclopedia, "Kadi in the Ottoman State," إلبير أورتايلي, المجلد 24, hlm. 69–73. {cite:tdv-kadi-osmanli-ortayli p.69-73}
+- TDV Ensiklopedia Islam, «AHMED PASHA, dari Bursa», غوناي كوت, المجلد 2, hlm. 111–112. {cite:tdv-ahmed-pasa-bursali pp.111-112}
+- Buku-buku yang disebutkan dalam ensiklopedia dalam bibliografinya yang belum pernah dibaca dalam catatan ini: Al-Mawardi, "Al-Ahkam al-Sultaniyya" dan "Adab al-Qadi"; Ibn Abi al-Dam, "Adab al-Qada"; Sadr al-Shahid, "Sharh Adab al-Qadi"; Ibn Qudamah, "Al-Mughni"; Ibn Farhoun, "Tabsirat al-Hukkam"; Waki', "Akhbar al-Qudāt"; al-Kindi, "Para Gubernur dan Qudāt".

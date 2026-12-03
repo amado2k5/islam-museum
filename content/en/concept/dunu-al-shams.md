@@ -2,11 +2,12 @@
 id: concept/dunu-al-shams
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/dunu-al-shams.md}
 ---
 
 ## Overview
-The drawing-near of the sun is a scene of the gathering ground: the sun comes within the measure of a mile of creation, and people sweat according to their deeds {cite:sahih-muslim}.
+Mendekatnya matahari adalah pemandangan dari tanah pertemuan: matahari mendekat satu mil dari penciptaan, dan orang-orang berkeringat sesuai dengan tindakan mereka {cite:sahih-muslim}.
 
-## In the hadith
-Muslim records from al-Miqdad that the Prophet said: on the Day of Resurrection the sun is drawn near creation until it is the measure of a mile from them, and people stand in their sweat according to their deeds — some to the ankles, some to the knees, some to the waist, and some bridled by it {cite:sahih-muslim}. Al-Nawawi's commentary places this sweat before the reckoning, on the gathering ground {cite:sharh-sahih-muslim-al-nawawi}.
+## Dalam Hadis
+Muslim dari Al-Miqdad menyebutkan bahwa Nabi berfirman: Pada Hari Kebangkitan, matahari akan mendekat kepada ciptaan hingga menjadi satu mil lebih panjang dari mereka, dan orang-orang akan berdiri dengan keringat sesuai dengan perbuatan mereka—ada yang sampai pergelangan kaki, ada yang sampai lutut, ada yang sampai pinggang, dan ada yang terikat oleh mereka {cite:sahih-muslim}. Suspensi inti menempatkan urat ini sebelum perhitungan, di tanah pengumpulan {cite:sharh-sahih-muslim-al-nawawi}.

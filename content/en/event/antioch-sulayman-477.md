@@ -1,15 +1,15 @@
 ---
 id: event/antioch-sulayman-477
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/antioch-sulayman-477.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/antioch-sulayman-477.md}
 ---
 ## Overview
-In 477 inhabitants, [[person/sulayman-ibn-qutlumush|Sulayman ibn Qutlumush]], the Seljuk ruler of Konya and Aksaray, marched on Syria and took Antioch from the Byzantines. The Byzantines had controlled it since 358 H. {cite:tarikh-khulafa-minhaj-1434 p.651-652}
+dalam 477 penduduk, [[person/sulayman-ibn-qutlumush|Suleiman bin Qatlamush]], penguasa Seljuk di Konya dan Aksra, bergerak menuju Suriah dan merebut Antiokhia dari Bizantium. Bizantium telah menguasainya sejak 358 H. {cite:tarikh-khulafa-minhaj-1434 p.651-652}
 
 ## After the conquest
-he informed Sultan Malikshah of his victory. According to al-Suyuti, citing al-Dhahabi, the Seljuks were the masters of the land of Rum, their reign was long, and some of them remained in office until the time of al-Malik al-Zahir Baybars. {cite:tarikh-khulafa-minhaj-1434 p.651-652}
+Sultan memberitahu Malikshah tentang kemenangannya. Menurut Al-Suyuti, mengutip Al-Dhahabi, Seljuk adalah penguasa tanah Romawi, dan pemerintahan mereka bertahan lama, dengan beberapa tetap bertahan hingga masa Raja Zahir Baybars. {cite:tarikh-khulafa-minhaj-1434 p.651-652}
 
-## Note
-The date of the Gregorian calendar is derived and relies on a single source. An additional source is necessary.
+## Catatan
+Tanggal kalender Gregorian berasal dan bergantung pada satu sumber tunggal. Sumber tambahan diperlukan.

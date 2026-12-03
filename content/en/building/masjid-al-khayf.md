@@ -2,17 +2,12 @@
 id: building/masjid-al-khayf
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/haddad-asbila-makka-madina-2004, pp. 42-43"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/masjid-al-khayf.md}
 ---
 ## Overview
-At Masjid al-Khayf in [[place/mina|Mina]], Sultan [[person/qaytbay|al-Ashraf Qaytbay]] in 874 AH / 1469 ordered a [[building/sabil-of-qaytbay-mina|sabil]] adjoining the mosque on the right of the entrance, with a yellow marble façade and four windows, one door to the road and another into the mosque. {cite:haddad-asbila-makka-madina-2004 p.42}
+Di Masjid Al-Khaif pada [[place/mina|Mina]], Sultan [[person/qaytbay|Ashraf Qitbay]] Pada tahun 874 H / 1469 M, ia meminta [[building/sabil-of-qaytbay-mina|Sabel]] Masjid ini berada di sebelah kanan pintu masuk, dengan fasad marmer kuning dan empat jendela: satu pintu menuju jalan dan satu lagi menuju masjid. {cite:haddad-asbila-makka-madina-2004 p.42}
 
-## Water in the mosque
-The mosque had an old cistern inside; Qaytbay's works added a new cistern outside feeding the inner one through a well-built lime-lined channel, re-dug a lined well opposite the gate, and whitewashed the whole mosque inside and out, as Najm al-Din Umar ibn Fahd describes in al-Haddad's quotation. {cite:haddad-asbila-makka-madina-2004 p.42} {cite:haddad-asbila-makka-madina-2004 p.43}
+## Air di masjid
+Masjid ini memiliki sumur tua di dalamnya; pekerjaan Qaitbay menambahkan tangki air eksternal baru untuk memasok reservoir dalam melalui saluran kapur yang berlapis dengan baik, menggali kembali sumur berlapis di seberang gerbang, dan sepenuhnya memutihkan masjid baik dari dalam maupun luar, seperti yang dijelaskan oleh Najm al-Din Umar ibn Fahd dalam kutipan al-Haddad. {cite:haddad-asbila-makka-madina-2004 p.42} {cite:haddad-asbila-makka-madina-2004 p.43}

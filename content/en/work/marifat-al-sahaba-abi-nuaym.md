@@ -2,7 +2,8 @@
 id: work/marifat-al-sahaba-abi-nuaym
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/marifat-al-sahaba-abi-nuaym.md}
 ---
-## Overview
-Abu Nu'aym al-Isfahani's book on the names of the Companions. It is one of the four works on knowing the Companions that Ibn al-Athir surveyed in "Usd al-Ghaba", to which he gave the mark (a). {cite:kashf-zunun-furqan p.398}
+## Ringkasan
+Kitab Abu Nu'aym al-Asbahani tentang Nama-nama Para Sahabat. Ini adalah salah satu dari empat buku yang disusun tentang pengetahuan para Sahabat yang dipelajari Ibn al-Athir dalam 'Asad al-Ghabah,' dan memberinya tanda (damai ke atasnya). {cite:kashf-zunun-furqan p.398}

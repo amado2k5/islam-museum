@@ -2,10 +2,11 @@
 id: concept/zij-sabi-jupiter-distance-and-size
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-jupiter-distance-and-size.md}
 ---
-## Jupiter
-The text says Jupiter's size at its nearest distance is about one and a ninth times its size at its farthest. Its farthest distance is given as about twelve thousand, eight hundred and twenty-four, and its mean diameter as one twelfth of the Sun's diameter. Its diameter is about four times the Earth's diameter and a little more, and its bulk about eighty-one times the Earth's. {cite:zij-sabi-nallino-byblion p.188}
+## pembeli
+Teks menyatakan bahwa ukuran Jupiter pada jarak terdekatnya sekitar satu dan sembilan kali ukuran di titik terjauhnya. Jarak terjauhnya diberikan sekitar dua belas ribu delapan ratus dua puluh empat, dan diameter rata-ratanya dua belas kali matahari. Diameternya sekitar empat kali Bumi atau sedikit lebih, dan ukurannya sekitar delapan puluh satu kali Bumi. {cite:zij-sabi-nallino-byblion p.188}
 
-## Reservations about the figures
-The farthest distance of Jupiter and its size ratio are approximate in the text, and the mean figures are disturbed in places, so they are to be checked against the original. {cite:zij-sabi-nallino-byblion p.188}
+## Keberatan terhadap angka-angka
+Jarak terjauh ke pembeli dan rasio ukurannya diperkirakan dalam teks, dan bentuk medium terganggu di beberapa tempat, sehingga harus dibandingkan dengan aslinya. {cite:zij-sabi-nallino-byblion p.188}

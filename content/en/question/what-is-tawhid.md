@@ -2,16 +2,17 @@
 id: question/what-is-tawhid
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/what-is-tawhid.md}
 ---
 
-## Short answer
-Tawhid is affirming God's oneness in worship and denying that He has any partner or equal. It is the root of Islamic belief.
+## Jawaban singkatnya
+Tawheed menegaskan keesaan Allah dalam ibadah dan menyangkal bahwa Dia memiliki pasangan atau setara. Itulah dasar dari kepercayaan Islam.
 
-## Detailed answer
-In Islam, tawhid is affirming God's oneness in divinity and denying that He has any partner or equal. Al-Tahawi begins his account of belief by saying that God is one with no partner, as the entry [[concept/tawhid|Tawhid]] sets out.
-Tawhid is linked to the shahada, since the statement "there is no god but God" carries this meaning, as the entry [[concept/shahada|The shahada]] sets out.
-It is a subject that branches into topics of theology and creed, where the schools differ in the details, so it is presented here only in its basic form.
+## Jawaban rinci
+Dalam Islam, monoteisme adalah penegasan atas keesaan Tuhan dalam ketuhanan dan penyangkalan bahwa Dia memiliki mitra atau setara. Al-Tahawi memulai narasi iman dengan mengatakan bahwa Tuhan adalah satu tanpa pasangan, sebagai sumber [[concept/tawhid|Penyatuan]] Itu berjalan.
+monoteisme terkait dengan kesaksian, karena frasa "Tidak ada Tuhan selain Allah" membawa makna ini, dan pendahuluannya [[concept/shahada|Sertifikasi]] Itu berjalan.
+Ini adalah topik yang bercabang ke teologi dan doktrin, di mana aliran berbeda dalam detail, sehingga di sini disajikan hanya dalam bentuk dasarnya.
 
-## Not covered here
-Details and jurisprudential disagreements are added in the related entries.
+## Apa yang tidak disebutkan di sini
+Rincian dan sengketa hukum ditambahkan dalam entri terkait.

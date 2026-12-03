@@ -2,20 +2,15 @@
 id: concept/zellij
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/newcomb-decorative-tiles-north-africa-1929, pp. 20-24"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zellij.md}
 ---
-## Definition
-Zellij is the ceramic mosaic used to pave and wainscot floors and walls in Morocco. [[person/rexford-newcomb|Rexford Newcomb]] quotes Jean Gallotti's picture of the lanes of Fez, where a house going up is betrayed by a gravel of chips of coloured glazed terracotta, the debris of zellij, and where the courtyard rings with the steel hammers of the tile-setters trimming their pieces. {cite:newcomb-decorative-tiles-north-africa-1929 p.21}
+## Definisi
+Zellige adalah mosaik keramik yang digunakan untuk menutupi lantai dan dinding di bagian barat jauh Maroko. Dilaporkan [[person/rexford-newcomb|Rexford Newcombe]] Dari Jean Gallotti, deskripsinya tentang gang-gang Fez, di mana rumah yang sedang dibangun ditandai dengan kerikil yang terbuat dari fragmen tembikar berlapis noda, sisa-sisa zellige, dan suara palu baja terdengar di halaman saat mereka memotong potongan-potongan tersebut. {cite:newcomb-decorative-tiles-north-africa-1929 p.21}
 
-## Types and technique
-Newcomb divides Moroccan decorative tilework into ceramic mosaic and painted tiles. Some mosaic is made of small squares, hexagons and other regular shapes, its pattern carried by colour; some is true mosaic, the pieces cut and laid like marble or glass tesserae. The Arabic and Kufic inscriptions on the borders of panels are made from whole glazed tiles, usually black: the inscription is laid out and the surface round the letters cut through the glaze to the terracotta with chisels or sharp hammers, leaving black letters on a terracotta ground, a process demanding great skill. {cite:newcomb-decorative-tiles-north-africa-1929 p.22} {cite:newcomb-decorative-tiles-north-africa-1929 p.23}
+## Jenis dan Produksinya
+Newcombe membagi ubin dekoratif Maroko menjadi mosaik keramik dan ubin yang dilukis. Mosaik terdiri dari kotak, heksagon, dan bentuk kecil teratur yang polanya berdasarkan warna berbeda, termasuk mosaik asli yang potongan-potongannya dipotong dan dilapisi seperti marmer atau kaca. Tulisan Arab dan Kufik pada bingkai panel terbuat dari ubin yang sepenuhnya diglasir, sebagian besar hitam, yang diukir dengan ukiran, kemudian pahat diketuk di sekitar huruf-huruf untuk memperlihatkan tembikar, membuat tulisan tampak hitam di lantai keramik, sebuah kerajinan yang membutuhkan keterampilan tinggi. {cite:newcomb-decorative-tiles-north-africa-1929 p.22} {cite:newcomb-decorative-tiles-north-africa-1929 p.23}
 
-## Its history at Fez
-Newcomb notes that Leo Africanus, writing early in the sixteenth century, mentions a brilliant ceramic industry in the century before, and that Alfred Bel cites the author of the *Rawd al-Qirtas* (c. 1325) on the fourteenth-century care for building with enamelled tiles, marble and carving, as the revetments of fourteenth-century madrasas, mosques and houses bear out. {cite:newcomb-decorative-tiles-north-africa-1929 p.21} {cite:newcomb-decorative-tiles-north-africa-1929 p.22} Painted tiles, by Gallotti's account, never had in Morocco the success they had elsewhere, and mosaic remained in favour. {cite:newcomb-decorative-tiles-north-africa-1929 p.23} {cite:newcomb-decorative-tiles-north-africa-1929 p.24}
+## Sejarahnya di Fez
+Newcomb menyebutkan bahwa Al-Hassan Al-Wazzan (Leon si Afrika) menunjukkan pada awal abad keenam belas industri tembikar yang berkembang pesat pada abad sebelumnya, dan bahwa Alfred Bell mengutip penulis 'Rawd al-Qirtas' (sekitar 1325 M) bahwa orang-orang abad keempat belas peduli pada konstruksi dengan zellige, marmer, dan ukiran. Hal ini dibuktikan oleh kostum sekolah, masjid, dan rumah abad keempat belas. {cite:newcomb-decorative-tiles-north-africa-1929 p.21} {cite:newcomb-decorative-tiles-north-africa-1929 p.22} Adapun ubin yang dilukis, mereka tidak mencapai tingkat di Maroko seperti di tempat lain menurut Gallotti, dan zellige tetap lebih disukai. {cite:newcomb-decorative-tiles-north-africa-1929 p.23} {cite:newcomb-decorative-tiles-north-africa-1929 p.24}

@@ -2,21 +2,15 @@
 id: work/leaves-from-three-ancient-qurans
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/mingana-lewis-leaves-from-three-ancient-qurans-1914 scan pp. 1, 4, 7, 8, 9, 11, 33, 34"
-  translator_of: content/ar/work/leaves-from-three-ancient-qurans.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/leaves-from-three-ancient-qurans.md}
 ---
-## Summary
-Cambridge University Press published this book in 1914, edited by [[person/alphonse-mingana|Alphonse Mingana]] and [[person/agnes-smith-lewis|Agnes Smith Lewis]], under the full title Leaves from Three Ancient Qurans, Possibly Pre-Othmanic, with a List of their Variants. Its subject is erased Qur'anic leaves in a [[object/mingana-lewis-palimpsest|palimpsest]] owned by Lewis. {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 1} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 4}
+## Ringkasan
+Cambridge University Press menerbitkan buku ini pada tahun 1914 dengan editorial [[person/alphonse-mingana|Alphonse Mangana]] و [[person/agnes-smith-lewis|Agnes Smith Lewis]], dan judul lengkapnya adalah 'Halaman dari Tiga Al-Qur'an Lama, mungkin Lebih Awal oleh Ottoman, dengan Daftar Perbedaan-perbedaan Mereka.' Subjeknya adalah 'Halaman Halaman Al-Qur'an yang Dihapus dalam [[object/mingana-lewis-palimpsest|Perkamen Tarsi]] Dimiliki oleh Louis. {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 1} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 4}
 
-## Structure
-Lewis's preface (roughly pp. v–xi) tells the story and condition of the manuscript; Mingana's introduction covers the history of the text, script and pointing and describes the three kinds of writing; then come a list of what the editors counted as variants and the text of the leaves as they read it, with plates. They collated it with two British Museum manuscripts (Or. 1340 and Or. 1401), the Qur'an of Tipu Sultan in Cambridge University Library, a Qur'an owned by Mingana, and Flügel's printed text. {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 8} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 11} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 33} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 34}
+## Konstruksinya
+Pendahuluan Lewis (sekitar halaman v–xi) tentang cerita dan kondisi manuskrip, kemudian pengantar Mangana tentang sejarah teks, aksara, dan titik-titik, yang menjelaskan tiga jenis aksara, kemudian daftar apa yang dianggap berbeda oleh penerbit, kemudian teks lembaran saat ia membacanya dengan panel bergambar. Penerbit menerima teks tersebut dengan dua manuskrip di British Museum (Or. 1340 dan Or. 1401), dengan Tippo Sultan Mushaf di Perpustakaan Universitas Cambridge, sebuah manuskrip mangana, dan edisi Flugel. {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 8} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 11} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 33} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 34}
 
-## The editors' view and its context
-The editors' view, as Lewis puts it, is that the leaves are "possibly" pre-Uthmanic, because they could not imagine anyone writing a divergent text after Uthman ordered other copies destroyed; they supposed these leaves were among those ordered destroyed, that their owner rubbed out the text with pumice and sold the vellum, and that Christian monks wrote over it at the end of the ninth century. Lewis says explicitly that she reasons from tradition as it reached her, and draws comparisons with the textual history of the Bible; Mingana himself recognised that forty-one of the "variants" Lewis first marked were only archaic spellings. All of this is the editors' 1914 view, not the museum's judgement. The Sunni account of the compilation under Abu Bakr and the copying of codices under Uthman is in the [[event/compilation-of-quran|record on the compilation of the Qur'an]]. {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 7} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 8} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 9}
+## Pendapat dan konteks penerbit
+Para penerbit, seperti yang dirumuskan Lewis, percaya bahwa dokumen itu "mungkin" mendahului Al-Qur'an Uthman, karena mereka tidak bisa membayangkan ada yang menulis teks yang bertentangan setelah Uthman memerintahkan penghancuran Al-Qur'an lainnya; mereka mengira mereka termasuk perintah untuk dimusnahkan, dan pemiliknya menghapus teks mereka dengan batu apung dan menjual perkamen itu, sehingga para biksu Kristen menulis di atasnya pada akhir abad kesembilan. Lewis secara eksplisit mengatakan bahwa dia mendasarkan ini pada narasi yang telah dia capai dan membandingkan dengan sejarah teks Alkitab; Mangana sendiri mengakui bahwa empat puluh satu "perbedaan" yang pertama kali diketahui Louis hanyalah gambar ejaan kuno. Semua ini adalah pendapat penerbit pada tahun 1914, bukan keputusan museum. Adapun narasi Sunni tentang mengumpulkan Al-Qur'an pada masa Abu Bakr dan kemudian menyalin Al-Qur'an pada masa Uthman, Anda menemukannya dalam [[event/compilation-of-quran|Catatan Pengumpulan Al-Qur'an]]. {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 7} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 8} {cite:mingana-lewis-leaves-from-three-ancient-qurans-1914 p. 9}

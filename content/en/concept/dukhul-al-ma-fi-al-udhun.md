@@ -2,9 +2,10 @@
 id: concept/dukhul-al-ma-fi-al-udhun
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/dukhul-al-ma-fi-al-udhun.md}
 ---
-## How it happens
-Water may enter the ear if the bather and washer do not protect it; it hurts, swells the ears' roots and gives severe pain {cite:canon-ibn-sina-print-v2 p.230}
-## Its treatments
-What helps: drawing it out with a tube in one pull, then pouring in the known; cough and sneeze may expel it; or a known stick is taken, a third of one end wrapped with cotton, dipped in oil, the other end fitted in the ear, the man laid down and the cottoned end lit and left to burn until warmth creeps inside the ear — then it is pulled out at once and what is in the ear comes out with it ⁦(the hand-work is carried as the book's description, not as a procedure)⁩. Also helpful, especially at the start: a palm of water fills the ear, then the man turns over hopping on one leg until it all comes out; it may also be drawn out with the known instruments; for a little of it, pouring oils in the ear and warm milks several times running may suffice, especially if pain remains; if it pains severely the ear is dressed with the known ⁦(drug and dressing names are not carried; the woman's-milk line is a labelled listing for the founder's ruling)⁩ {cite:canon-ibn-sina-print-v2 p.231}
+## dalam kemunculannya
+Air dapat masuk ke telinga jika tidak disentuh oleh pemandi dan mesin cuci, menyebabkan cedera, pembengkakan pangkal telinga, dan rasa sakit yang parah. {cite:canon-ibn-sina-print-v2 p.230}
+## Perawatannya
+Berguna untuk mengisapnya dengan tabung hisap yang menariknya sedikit masuk, lalu menuangkan apa yang sudah dikenal, kadang batuk atau bersin, atau mengambil apa yang diketahui dari stik, membungkus kapas di satu ujung dan mencelupkannya ke minyak, melunakkan ujung lainnya di telinga, meletakkan pemiliknya, menyalakan api di ujung kapas, dan membiarkannya menyala sampai panas masuk ke telinga, lalu menarik dan mengeluarkan satu batch, mengeluarkan apa yang ada di telinga (deskripsi kerja tangan disampaikan seperti deskripsi buku, bukan sebagai proses); dan di antara manfaat Hal ini terutama berlaku di awal, ketika secangkir air diambil untuk mengisi telinga, kemudian air tersebut diserahkan kepada pemiliknya sambil menggoyangkan burung puyuh hingga semua orang keluar. Cairan ini juga dapat diambil menggunakan alat yang sudah dikenal. Mungkin sedikit lebih diperkaya adalah menuangkan susu hangat kuku ke telinga dan susu hangat-hangat kuku berulang kali dan berulang-ulang, terutama jika rasa sakit masih ada. Jika itu sangat menyakitkan, telinga dibalut dengan apa yang disebut (nama obat dan perban tidak ditulis dengan cara yang sama, dan lapisan susu wanita adalah garis yang ditandai yang diberikan pada putusan pendiri). {cite:canon-ibn-sina-print-v2 p.231}

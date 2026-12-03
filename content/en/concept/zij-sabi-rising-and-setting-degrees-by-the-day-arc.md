@@ -2,10 +2,11 @@
 id: concept/zij-sabi-rising-and-setting-degrees-by-the-day-arc
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-rising-and-setting-degrees-by-the-day-arc.md}
 ---
-## Summary
-Al-Battani gives another way: take the rising times of the part that culminates with the star in the right sphere, add the half day arc of the star to them and also take it from them; the sum is the rising of the opposite of the degree at which the star sets, and the remainder is the rising of the degree with which it rises in the clime, and the degrees against them are then taken from the table. {cite:zij-sabi-nallino-byblion p.54}.
+## Ringkasan
+Al-Battani menawarkan metode lain: ambil waktu pendakian bagian yang mencapai puncak bintang di bola yang tepat, tambahkan busur setengah hari bintang, dan lanjutkan dari sana; jumlahnya adalah kenaikan balik terhadap derajat matahari terbenam bintang, dan sisanya adalah kenaikan kenaikan bintang di iklim, lalu ambil derajat yang sesuai dari tabel. {cite:zij-sabi-nallino-byblion p.54}.
 
-## The same procedure by another door
-This way does not need the difference of the two days; it uses the star's half day arc directly on the right-sphere rising times and reaches the same result from another side. {cite:zij-sabi-nallino-byblion p.54}.
+## Prosedur yang sama di pintu lain
+Dengan cara ini, Anda tidak perlu membagi dua hari; Anda menggunakan bracket setengah hari bintang langsung pada waktu naik bola yang tepat dan mendapatkan hasil yang sama dari sisi lain. {cite:zij-sabi-nallino-byblion p.54}.

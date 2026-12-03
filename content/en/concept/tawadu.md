@@ -2,73 +2,77 @@
 id: concept/tawadu
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tawadu.md}
 ---
-## Summary
-In the Sheikh's account, humility is the first principle of taqwa: the believer does not look down on anyone, and knows his own faults before those of others. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:08:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:13:30}
+## Ringkasan
+Kerendahan hati menurut Sheikh Omar Abdul Kafi adalah prinsip pertama kesalehan, seperti yang ia sampaikan: bahwa seorang Muslim tidak boleh merendahkan siapa pun, dan harus mengetahui kesalahannya sendiri sebelum kesalahan orang lain. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:08:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:13:30}
 
-## Ages of people
-The Sheikh lists four principles of taqwa, the first being that a Muslim does not look down on anyone. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:08:30}
-He divides people into older, younger and of the same age, and says that everyone falls into one of these groups. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:09:00}
-He says that before an older person he sees himself as lesser, since they have served God for longer. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:09:30}
+## Jenis Orang
+Sheikh mengemukakan empat prinsip kesalehan, yang pertama adalah bahwa seorang Muslim tidak boleh meremehkan siapa pun. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:08:30}
+Ia membagi orang menjadi orang yang lebih tua, yang lebih muda, dan teman sebaya, serta mengatakan bahwa semua orang termasuk dalam kategori ini. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:09:00}
+Dia mengatakan bahwa dengan pria yang lebih tua itu, dia melihat dirinya kurang karena mereka menyembah Tuhan lebih lama. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:09:30}
 
-## Knowing one's own faults
-He asks why people respect him, and says he knows his own faults with certainty while people judge him by assumption (his view). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:13:30}
-When a close relative insults a Muslim, the first thing to ask is whether his own sins invited it; the Sheikh calls this the first lesson (his view). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:14:00}
+## Mengidentifikasi Kesalahan Diri
+Sheikh bertanya mengapa orang-orang menghormatinya, mengatakan bahwa dia tahu pasti kekurangannya sendiri, sementara orang-orang menilainya dengan curiga. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:13:30} (Pendapat Sheikh)
+Jika seorang Muslim dihina oleh kerabat dekatnya, hal pertama yang harus dia tanyakan pada dirinya sendiri adalah: Apakah dosanya menyebabkan itu? Ini adalah pelajaran pertama baginya. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:14:00} (Pendapat Sheikh)
 
-## Three pillars
-He summarises three pillars: humility with people, remembering God when heedless, and keeping company with the Qur'an. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:18:00}
+## Tiga Pilar
+Sheikh merangkum tiga pilar: kerendahan hati dengan orang-orang, mengingat Tuhan di saat kelalaian, dan kebersamaan dengan Al-Qur'an. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:18:00}
 
-## Sayings of scholars
-He cites scholars that a Muslim should not think the enemy has won, that the one who turns away from the truth is at fault, and that God protects those who fear Him (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:14:30}
-He tells of a scholar who said he was not righteous, and a shaykh who replied that people loved him; the Sheikh draws a lesson of humility from it (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:17:00}
+## Ucapan dari para sarjana
+Sheikh mengutip para ulama bahwa seorang Muslim tidak boleh berpikir bahwa musuh telah menang, bahwa orang yang berpaling dari kebenaran adalah yang salah, dan bahwa Tuhan adalah pelindung bagi mereka yang takut kepada-Nya (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:14:30}
+Ia menceritakan kisah seorang cendekiawan yang mengatakan dirinya tidak benar, yang dijawab oleh seorang tetua bahwa orang-orang mencintainya, dan sang sheikh dengan rendah hati mengomentari hal itu (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:17:00}
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 2)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 2)
 
-The Sheikh criticises the person who is humble in front of people and his colleagues at work, then enters his home and raises his voice at his family, and asks why he is hard-hearted toward the children and his mother yet soft-hearted toward the manager and the staff {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:15:30}.
+Sheikh mengkritik mereka yang rendah hati di hadapan orang dan rekan kerja, lalu masuk ke rumah dan menenangkan keluarga, bertanya-tanya mengapa mereka keras terhadap anak-anak mereka dan ibu bersikap lembut kepada manajer, manajer, dan karyawan. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:15:30}.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 6)
+## Dari pelajaran Sheikh Omar Abdel Kafi: Penafsiran Al-Qur'an (Episode 6)
 
-The Sheikh urges treating a person who is better in God's sight with respect rather than arrogance, and likewise someone younger, noting that older people usually see the young as reckless, and he replies that they are not {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:10:00}.
+Sheikh menyerukan agar mereka yang lebih baik diperlakukan di hadapan Tuhan dengan hormat, bukan kesombongan, dan demikian pula bagi mereka yang lebih muda. Ia mengatakan bahwa orang dewasa biasanya memandang yang muda sebagai orang yang sembrono, tetapi ia menjawab bahwa mereka tidak demikian {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:10:00}.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 10)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 10)
 
-The Sheikh depicts a scene of young men each boasting of his father, in which the boy sitting among them answers that he is the son of the man for whom God made the angels prostrate, meaning Adam; he says that someone with money, property and millions should not look down on God's creatures but be humble, since he comes from this earth {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:56:30}.
+Sheikh menggambarkan adegan para pemuda, masing-masing membanggakan ayahnya. Anak laki-laki yang duduk di antara mereka menjawab bahwa dia adalah putra orang yang telah disujudkan oleh Tuhan para malaikat-Nya, yaitu Adam, dan berkata bahwa siapa pun yang memiliki kekayaan, harta, dan jutaan tidak seharusnya sombong di atas ciptaan Tuhan, melainkan merendahkan diri karena berasal dari bumi ini {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:56:30}.
 
-He then cites lines of verse about graves, in which the poet reflects that the ground he walks on is made of the remains of people, and says he asked himself among the graves where rest and safety lie, and was answered by what he saw of worms playing in the eye sockets of the dead (the Sheikh's own use of the poem to teach humility) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:57:00}.
+Ia kemudian mengutip puisi tentang makam, di mana penyair merenungkan tanah yang ia lalui, yang merupakan sisa-sisa orang. Ia menyebutkan bahwa ia bertanya pada dirinya sendiri di antara makam-makam di mana kedamaian dan keamanan berada, dan ia menjawab tentang apa yang ia lihat tentang cacing yang mengganggu tambang orang mati (pendapat Sheikh tentang mengutipnya untuk mengajarkan kerendahan hati). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:57:00}.
 
-The verses end by saying that the slave and the king are equal in the grave; the Sheikh then says everyone here is waiting for permission to go to God, and returns to his account of Musa and Harun, who were sent to Pharaoh {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:57:30}.
+Ayat-ayat diakhiri dengan pelayan dan raja yang setara di kubur, lalu sang sheikh berkata bahwa semua orang di sini menunggu izin untuk pergi kepada Tuhan, dan ia kembali ke kisah Musa dan Harun, yang dikirim kepada Firaun {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:57:30}.
 
-## The speaker's view: humility and arrogance
-He hopes to see humble people, and defines arrogance as despising the opinions of others and believing oneself the cleverest and best. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:18:00}
+## Pendapat Sheikh: Kerendahan hati dan kesombongan
+Sheikh ingin melihat orang yang rendah hati, mendefinisikan kesombongan sebagai penghinaan terhadap pendapat orang, dan menganggap bahwa seseorang adalah yang paling pintar dan terbaik di antara orang. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:18:00}
 
-He says that the more God's blessing grows upon a person, the more humble he should become, and he criticises those who boast of knowledge, wealth or status. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep06 00:41:30}
+Ia mengatakan bahwa semakin besar berkah bagi seorang pelayan, semakin rendah hati ia menjadi, dan ia mengkritik mereka yang membanggakan pengetahuan, kekayaan, atau status. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep06 00:41:30}
 
-He compares boasting about wealth to the conduct of a wealthy uncle towards his orphaned nephews, and notes that the man of wealth forgot that God gave him what he owns. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep06 00:19:00}
+Ia membandingkan membanggakan uang dengan perilaku paman kaya terhadap anak-anak keponakannya yang yatim piatu, dan memperingatkan bahwa pemilik uang itu lupa bahwa Tuhan memberinya apa yang ia miliki. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep06 00:19:00}
 
-He holds that arrogance toward others is a serious flaw, even in people who call themselves Muslim. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:17:00}
+Ia percaya bahwa keunggulan atas orang adalah kekurangan serius, bahkan bagi mereka yang menyebut diri mereka Muslim. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:17:00}
 
-He criticises the arrogant person who believes he is of a different substance and a different mind from other people. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep23 00:26:00}
+Dia mengkritik orang sombong yang menganggap dirinya memiliki zat yang berbeda dari esensi manusia dan pikiran selain pikiran mereka. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep23 00:26:00}
 
-## Humility before God and in need
-He cites a Qur'anic passage that help came when the believers were in a state of weakness and humbling, and says that a sick person should be humble before God, since humility is a door through which prayers are answered. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep08 00:22:00}
+## Kerendahan hati di hadapan Tuhan dan dalam kebutuhan
+Ia mengutip sebuah ayat yang menyatakan bahwa kemenangan datang ketika orang percaya berada dalam keadaan lemah dan kalah, dan mengatakan bahwa orang sakit harus merendahkan diri di hadapan Tuhan, karena kerendahan hati adalah pintu di mana doa dijawab. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep08 00:22:00}
 
-He says the ignorant take the modest needy for the rich, that investigating their cases and giving to them with dignity is better, and he cites a Qur'anic verse on the modest. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:43:30}
+Ia mengatakan bahwa orang yang tidak tahu menganggap orang miskin sebagai orang kaya, dan bahwa mencari kondisi orang yang membutuhkan serta memberi mereka martabat lebih baik, dengan mengutip sebuah ayat tentang orang yang sederhana. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:43:30}
 
-## From the Prophet's life and the sayings of the early generations
-He cites a hadith that modesty is part of faith, and that every religion has a character, the character of Islam being modesty. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:32:00}
+## Dari biografi Nabi dan kata-kata para pendahulu
+Ia menceritakan dalam hadits bahwa kerendahan hati adalah bagian dari iman, bahwa setiap agama memiliki karakternya, dan bahwa Islam adalah ciptaan dari kesederhanaan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:32:00}
 
-He cites a hadith that all people descend from Adam; he recounts the humility of Umar ibn Abd al-Aziz when a man addressed him, and says humility raises a person in the eyes of others. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:04:00}
+Ia menceritakan hadits bahwa semua orang berasal dari Adam, dan ia menyebutkan kerendahan hati Umar ibn Abd al-Aziz ketika seorang pria berbicara kepadanya, mengatakan bahwa kerendahan hati mengangkat pemiliknya di mata manusia. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:04:00}
 
-He says the Prophet had no fixed seat and sat wherever the gathering ended; a Bedouin visitor openly asked which of them was Muhammad. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:19:00}
+Disebutkan bahwa Nabi tidak memiliki pertemuan khusus dan biasa duduk di tempat pertemuan berakhir, dan seorang Badui yang berkunjung secara terbuka bertanya siapa di antara mereka yang merupakan Muhammad. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:19:00}
 
-He says humility is something practised rather than only spoken, and cites a saying of al-Shafi'i that he wished God would show the truth through the other person's tongue (needs_source: the saying attributed to al-Shafi'i). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:25:30}
+Ia mengatakan bahwa kerendahan hati adalah tindakan yang dipraktikkan, bukan hanya kata-kata yang diucapkan, dan ia menyebutkan pepatah Al-Shafi'i bahwa ia berharap Allah mengungkapkan kebenaran melalui lidah orang lain ⁦(needs_source: القول المنسوب إلى الشافعي)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:25:30}
 
 ## From Omar Abdelkafy's programme Wa Nafsin wa ma Sawwaha
-The Sheikh suggests keeping in mind that the people one deals with are of three kinds: one older, of whom one says he preceded me by ten years in prayer, fasting and charity and so is better than I; one younger, of whom one says I preceded him by ten years in sins and so he is better than I; and one of my age, of whom one says he does not know my sins that God has covered; he holds that it is part of God's covering that sins were given no smell. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:04:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:05:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:05:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:06:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:06:30} He holds that one who is arrogant toward people is deluded and petty, and cites that the people of Badr were given victory while they were humble. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:04:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:04:30}
+Sheikh menyarankan agar diingat bahwa mereka yang merawat mereka ada tiga jenis: mereka yang lebih tua dan mengatakan mereka mendahului mereka dalam doa, puasa, dan kasih sayang sepuluh tahun, sehingga mereka lebih baik dari mereka; mereka yang lebih muda mengatakan mereka mendahului dosa sepuluh tahun; mereka yang lebih tua, mengatakan mereka tidak mengetahui dosa yang disembunyikan Tuhan, dan mereka yang menyembunyikan Tuhan tidak memberi bau dosa. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:04:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:05:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:05:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:06:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:06:30} Ia percaya bahwa orang yang arogan atas ciptaan adalah orang yang sepele dan sombong, dan menyebutkan bahwa rakyat Badr menang saat mereka dipermalukan. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:04:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep13 00:04:30}
 
-## In Abdul Hamid Kishk's sermons
-[[person/abdul-hamid-kishk|Abdul Hamid Kishk]] makes humility before God's greatness the first of [[concept/shurut-qabul-al-salah|the conditions for the acceptance of prayer]] in the hadith qudsi he explains, and makes not lording it over creation a separate second condition. {cite:assabile-abdul-hamid-kishk shorut-kobol-assalat/ep01 00:25:00} {cite:assabile-abdul-hamid-kishk shorut-kobol-assalat/ep04 00:14:00} He explains lording it over creation as harming people, and lists the harm done by the eye, the ear, the tongue, the belly, the hand, the foot and the heart. {cite:assabile-abdul-hamid-kishk shorut-kobol-assalat/ep02 00:13:30} {cite:assabile-abdul-hamid-kishk shorut-kobol-assalat/ep02 00:14:00}
+## Dalam pidato Abdel Hamid Kishk
+membuat [[person/abdul-hamid-kishk|Abdul Hamid Kisk]] Kerendahan hati untuk kebesaran Tuhan terlebih dahulu [[concept/shurut-qabul-al-salah|Syarat untuk Penerimaan Doa]] Dalam hadits suci yang menjelaskannya, dan menjadikan menghindari penjelasan tentang penciptaan sebagai syarat kedua yang independen. {cite:assabile-abdul-hamid-kishk shorut-kobol-assalat/ep01 00:25:00} {cite:assabile-abdul-hamid-kishk shorut-kobol-assalat/ep04 00:14:00} Ia menjelaskan perpanjangan penciptaan melalui bahaya yang ditimbulkan, dan merinci kerusakan pada mata, telinga, lidah, perut, tangan, kaki, dan jantung. {cite:assabile-abdul-hamid-kishk shorut-kobol-assalat/ep02 00:13:30} {cite:assabile-abdul-hamid-kishk shorut-kobol-assalat/ep02 00:14:00}
 
-## From Omar Abdelkafy's programme al-Munjiyat
-Omar Abdelkafy describes the Prophet's humility: he sat among his Companions without being marked out, reassured a man who trembled in awe of him, and lived through his humility as one among all. {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:03:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:03:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:04:00} He holds that whomever God raises to office should grow closer to people and to meeting their needs, and that true scholars grow in humility as they grow in knowledge. {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:13:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:15:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:23:00}
+## Dari program Al-Manjiyat (Omar Abdelkafi)
+Umar Abd al-Kafi menggambarkan kerendahan hati Nabi, mengatakan bahwa ia biasa duduk di antara para sahabatnya dan tidak membedakan di antara mereka, dan jika seseorang gemetar karena kagum, ia menenangkannya, dan bahwa ia hidup dengan kerendahan hatinya sebagai satu di antara semua. {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:03:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:03:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:04:00} Ia percaya bahwa siapa pun yang diangkat Tuhan ke posisi harus semakin dekat dengan manusia dan memenuhi kebutuhan mereka, dan semakin banyak sarjana yang tulus memperoleh pengetahuan, semakin rendah hati mereka menjadi. {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:13:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:15:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:23:00}
+
+## In the Encyclopedia of Islamic Content
+Kartu ini mempertimbangkan kerendahan hati dan meninggalkan kesombongan terhadap apa yang diperintahkan Syariah, dan merupakan salah satu cabang kepercayaan terpenting, menggambarkannya sebagai ciptaan semua orang benar dan di antara moral orang bijak, serta menyatakan bahwa agama hamba tidak sesuai dengan kesombongan. {cite:islamenc 114/22434}

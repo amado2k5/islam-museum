@@ -2,32 +2,33 @@
 id: event/fatrat-al-wahy
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/fatrat-al-wahy.md}
 ---
 
-## Summary
-Revelation ceased for a time after its first descent at [[place/ghar-hira|Hira]]. The Sealed Nectar prefers, on the basis of Ibn Sa'd's report from Ibn Abbas, that the pause lasted days, and holds that the well-known claim of three years or two and a half years is not sound. {cite:mubarakpuri-raheeq p.69} {cite:fath-al-bari 1/27} {cite:fath-al-bari 12/360}. Then Gabriel came to him a second time with the opening verses of the revelation of [[event/second-revelation-al-muddaththir|al-Muddaththir]]. {cite:mubarakpuri-raheeq p.69} {cite:mubarakpuri-raheeq p.70} {cite:sahih-al-bukhari 2/733}.
+## Ringkasan
+Penghentian wahyu setelah penurunan pertamanya dengan [[place/ghar-hira|Hira]]; nektar yang tersegel menurut narasi Ibn Sa'd dari Ibn Abbas menunjukkan bahwa itu adalah hari-hari, dan ia percaya bahwa apa yang menjadi terkenal selama tiga atau dua setengah tahun bukanlah sesuatu yang otentik {cite:mubarakpuri-raheeq p.69} {cite:fath-al-bari 1/27} {cite:fath-al-bari 12/360}. Kemudian Gabriel datang kepadanya untuk kedua kalinya di awal Surah Al-Muddathir ([[event/second-revelation-al-muddaththir|Penurunan Al-Muddathir]]) {cite:mubarakpuri-raheeq p.69} {cite:mubarakpuri-raheeq p.70} {cite:sahih-al-bukhari 2/733}.
 
-## Its duration
-Ibn Sa'd relates from Ibn Abbas what indicates that the pause lasted days. This is the view the author prefers, and indeed it is settled for him after considering all aspects. The widely reported view that it lasted three years or two and a half years is, for him, not sound in any way. {cite:mubarakpuri-raheeq p.69} {cite:fath-al-bari 1/27} {cite:fath-al-bari 12/360}
+## Durasinya
+Ibn Sa'd menceritakan dari Ibn Abbas bahwa periode tersebut adalah hari, yang merupakan pandangan utama penulis, dan perlu baginya untuk mempertimbangkan semua aspek setelah pertimbangan yang cermat. Adapun yang umum diketahui bahwa periode itu berlangsung tiga tahun atau dua setengah tahun, itu tidak berlaku baginya dalam keadaan apapun. {cite:mubarakpuri-raheeq p.69} {cite:fath-al-bari 1/27} {cite:fath-al-bari 12/360}.
 
-## The Prophet's state during it
-He remained during the days of the pause dejected and grieved, seized by bewilderment and amazement. {cite:mubarakpuri-raheeq p.69} The author cites what al-Bukhari relates in the Book of Interpretation: he grieved so much that he repeatedly went out intending to hurl himself from the peaks of high mountains. Whenever he reached the summit of a mountain, Gabriel appeared to him and told him that he was truly the Messenger of God, and his heart would be calmed and he would return. When the pause lengthened for him, he would go out to do the same. {cite:mubarakpuri-raheeq p.69} {cite:sahih-al-bukhari 2/1034} The author notes in a footnote that the word "ʿadā" is spelled with an unpointed ʿayn (from the root meaning to run), and in some copies with a dotted ghayn. {cite:mubarakpuri-raheeq p.69}
+## Kondisi Nabi di dalamnya
+Selama masa ini, ia tetap muram, sedih, bingung, dan bingung. {cite:mubarakpuri-raheeq p.69}. Penulis menceritakan apa yang diceritakan Al-Bukhari dalam kitab Al-Ta'bir (Ungkapan): bahwa ia berduka dari pagi hingga hari ia berulang kali turun dari puncak gunung. Setiap kali mencapai puncak gunung, Gabriel akan muncul kepadanya dan memberitahukan bahwa ia benar-benar Rasulullah, sehingga kekuatannya akan beristirahat dan ia akan kembali. Jika masa itu berpanjangan, ia akan kembali ke tempat yang sama {cite:mubarakpuri-raheeq p.69} {cite:sahih-al-bukhari 2/1034}. Penulis mencatat dalam catatan kaki bahwa "adda" digunakan dengan mata yang dihilangkan dari musuh, dan dalam beberapa salinan dalam leksikon {cite:mubarakpuri-raheeq p.69}.
 
-## Its wisdom according to Ibn Hajar
-The author cites Ibn Hajar that the cessation of revelation for days was meant to remove the terror he had felt and to create in him a longing for its return. When the certainty that he was a prophet was firmly established, and his watchful expectation of the coming of revelation became a cause of his steadiness, Gabriel came to him a second time. {cite:mubarakpuri-raheeq p.69} {cite:fath-al-bari 1/27}
+## Kebijaksanaannya menurut Ibn Hajar
+Penulis mengutip Ibn Hajar bahwa penghentian wahyu adalah saat di mana teror yang ia rasakan akan hilang dan ia merindukan kembali. Ketika ia yakin bahwa dirinya adalah nabi dan antisipasi akan wahyu itu menjadi alasan keteguhannya, Gabriel datang kepadanya untuk kedua kalinya {cite:mubarakpuri-raheeq p.69} {cite:fath-al-bari 1/27}.
 
-## Notes for researchers
-- The preference for "days" is the author's own, as he declares. The common view in the sira books is otherwise, and the event card carries the status "disputed."
+## Catatan untuk Peneliti
+- Lebih memilih "Ayyam" adalah preferensi penulis berdasarkan pernyataannya, dan apa yang umum diketahui dalam buku biografi adalah sebaliknya; kartu acara memuat kasus "diperdebatkan."
 
-## For young visitors
-After the first time revelation came down, it stopped for days, and the Prophet was very sad. Then the angel Gabriel returned and reassured him, and new verses came down ordering him to stand up and call people.
+## Untuk pengunjung muda
+Setelah wahyu pertama, terhenti selama beberapa hari, membuat Nabi sangat sedih. Kemudian Raja Gabriel kembali dan menenangkannya, dan ayat-ayat baru diwahyukan memerintahkannya untuk berdiri dan memanggil rakyat.
 
 ## For Sprouts
-The pause of revelation: its ceasing after the first descent at Hira — the book prefers days, not years — then Gabriel came again with the opening of al-Muddaththir.
+Periode wahyu: penghentiannya setelah penurunan pertama menuju kebebasan — buku ini lebih memilih hari, bukan tahun — lalu Gabriel kembali dengan awal sampulnya.
 
 ## For Explorers
-The pause of revelation: the revelation's ceasing after its first descent at Hira. The Raheeq prefers Ibn Sa'd's report from Ibn Abbas that it was days, and holds the famed three years or two and a half unsound; then Gabriel came to him a second time with the opening of Surat al-Muddaththir. He spent the pause sorrowful and grieving, puzzlement and wonder coming over him; the author retails Bukhari's report that his grief sent him out time after time to throw himself down from the mountain peaks, and each time he reached a summit Gabriel appeared telling him he was truly God's messenger, so his breast calmed and he returned.
+Periode wahyu: berakhirnya wahyu setelah penurunan pertamanya di Hira. Nektar yang disegel menurut riwayat Ibn Sa'd dari Ibn Abbas menunjukkan bahwa itu hanya beberapa hari, dan percaya bahwa apa yang diketahui selama tiga atau dua setengah tahun tidak asli; kemudian Jibril datang kepadanya untuk kedua kalinya di awal Surah Al-Muddathir. Selama hari-hari periode ini, ia tetap murung dan sedih, diliputi kebingungan dan ketakjutan. Penulis menceritakan apa yang diceritakan Al-Bukhari bahwa ia berulang kali sedih pada hari berikutnya, sehingga ia jatuh dari puncak tebing gunung. Setiap kali mencapai puncak gunung, Jibril akan muncul dan memberitahunya bahwa ia benar-benar Rasulullah, sehingga hatinya akan beristirahat dan ia akan kembali.
 
 ## For Scholars
-The pause of revelation: the revelation's ceasing after its first descent at Hira; the Raheeq prefers Ibn Sa'd's report from Ibn Abbas that it was days, and holds the famed three years or two and a half unsound. Then Gabriel came to him a second time with the opening of Surat al-Muddaththir. Ibn Sa'd reports from Ibn Abbas what means the pause was days, which the author prefers — indeed fixes on after turning the question from every side — while the famed duration of three years or two and a half he holds in no way sound. He spent the pause sorrowful and grieving, puzzlement and wonder coming over him; the author retails Bukhari's report in the Book of Interpretation: that his grief sent him out time after time to throw himself down from the mountain peaks, and each time he reached a summit Gabriel appeared telling him he was truly God's messenger, so his breast calmed and he returned — and when the pause lengthened he did the like again.
+Periode wahyu: berakhirnya wahyu setelah penurunan pertama oleh panas; nektar yang tersegel menurut riwayat Ibn Sa'd dari Ibn Abbas lebih disukai sebagai hari, dan ia menganggap apa yang disebut tiga tahun atau dua setengah tahun tidak sah. Kemudian Gabriel datang kepadanya untuk kedua kalinya di awal Surah Al-Muddathir. Ibn Sa'd menceritakan dari Ibn Abbas bahwa periode itu adalah hari, yang merupakan pandangan favorit penulis dan bahkan diperlukan setelah pertimbangan matang semua aspek. Adapun apa yang umum dikenal sebagai berlangsung tiga atau dua setengah tahun, itu tidak berlaku dalam keadaan apapun. Selama hari-hari periode ini, ia tetap muram, sedih, dan bingung, diliputi kebingungan dan ketakjutan. Penulis menceritakan apa yang diceritakan Al-Bukhari dalam bukunya Al-Ta'bir: bahwa ia berulang kali sedih karena kesedihan darinya hingga turun dari puncak gunung. Setiap kali mencapai puncak gunung, Gabriel akan muncul kepadanya dan memberitahunya bahwa ia benar-benar Rasulullah, sehingga keberaniannya akan beristirahat dan ia akan kembali. Jika masa itu berlarut-larut, ia akan kembali ke masa yang sama besok.

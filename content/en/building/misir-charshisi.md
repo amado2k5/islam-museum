@@ -2,11 +2,12 @@
 id: building/misir-charshisi
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/misir-charshisi.md}
 ---
 
-## Overview
-Mısır Çarşısı, the "Egyptian Market" — known in English as the Spice Bazaar — is the handsome L-shaped vaulted building west of the Yeni Camii in Istanbul, the market of that mosque's külliye; it is called Egyptian because it was originally endowed with the Cairo imposts {cite:freely-ottoman-architecture-2011 p.339}.
+## Ringkasan
+Pasar Misr Garcçi, yang dalam bahasa Inggris dikenal sebagai Pasar Rempah, adalah bangunan kompleks berbentuk L yang indah di sebelah barat Masjid Baru di Istanbul. Itu adalah Yeni Mosque College; dinamai Masriya karena awalnya terletak di atas pendapatan Kairo. {cite:freely-ottoman-architecture-2011 p.339}.
 
-## History and structure
-Famous for selling spices and medicinal herbs — still sold there, including a preparation known as the "Sultan's Aphrodisiac" — it now deals in many other goods and is one of the city's most popular markets {cite:freely-ottoman-architecture-2011 pp.339-340}. It has 88 vaulted rooms in all, chambers above the entryways at the ends of its two halls, and a small mescit near the L's inner corner; above the main entrance, beside the mosque court's north-west corner, is the Pandelis Restaurant, one of the oldest and best eating places in the city {cite:freely-ottoman-architecture-2011 p.340}.
+## Sejarah dan Otoritas
+Pasar ini menjadi terkenal karena menjual rempah-rempah dan ramuan obat — dan masih dijual di sana dengan produk yang dikenal sebagai 'Sultan Muqwi' — dan telah menjadi salah satu pasar paling terkenal di kota ini untuk berbagai barang lainnya {cite:freely-ottoman-architecture-2011 pp.339-340}. Bangunan ini terdiri dari 88 ruangan berkubah, ruangan di atas pintu masuk di ujung arcade, sebuah masjid kecil (masjid) di sudut dalam huruf L; di atas pintu masuk utama, di sebelah sudut barat laut halaman masjid, berdiri Restoran Bandalis, salah satu restoran tertua dan terbaik di kota {cite:freely-ottoman-architecture-2011 p.340}.

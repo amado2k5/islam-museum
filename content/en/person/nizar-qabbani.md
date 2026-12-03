@@ -2,31 +2,32 @@
 id: person/nizar-qabbani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nizar-qabbani.md}
 ---
 # Nizar Qabbani
 
-Nizar Tawfiq Qabbani (21 March 1923 – 30 April 1998) was a Syrian poet, diplomat and publisher, widely regarded as Syria's national poet and one of the most celebrated contemporary poets of the Arab world. His verse, in a blend of simplicity and lyrical elegance, addressed love, eroticism, feminism, religion, Arab nationalism and resistance to foreign imperialism and domestic authoritarianism. {cite:wikipedia-nizar-qabbani-en} {cite:wikipedia-nizar-qabbani-ar}
+Nizar Tawfiq Qabbani (21 Maret 1923 – 30 April 1998) adalah seorang penyair, diplomat, dan penerbit Suriah. Ia dianggap sebagai penyair nasional Suriah dan salah satu penyair Arab kontemporer paling terkenal. Puisinya mengangkat cinta, keperempuanan, agama, nasionalisme Arab, perlawanan terhadap imperialisme asing, dan tirani internal, dengan perpaduan kesederhanaan dan keanggunan liris. {cite:wikipedia-nizar-qabbani-ar} {cite:wikipedia-nizar-qabbani-en}
 
-## Early life
-He was born in Damascus into a middle-class merchant family and raised in the Old City; the Arabic and Urdu articles and Wikidata give his birth on 21 March 1923, while the English article's lead and infobox give 22 March — a one-day disagreement recorded in his data record. He attended the National Scientific College School from 1930 to 1941 and studied law at Damascus University, graduating in 1945. The family name derives from the Arabic word *qabban*, a steelyard balance. {cite:wikipedia-nizar-qabbani-en} {cite:wikipedia-nizar-qabbani-ar} {cite:wikipedia-nizar-qabbani-ur} {cite:wikidata-nizar-qabbani}
+## Asal Usul
+Ia lahir di Damaskus dari keluarga pedagang kelas menengah dan tumbuh besar di kota tua; artikel Arab dan Urdu serta Wiki mencantumkan data kelahirannya pada 21 Maret 1923, sementara pengantar dan kotak artikel berbahasa Inggris mencantumkan 22 Maret — selisih satu hari yang tercatat dalam file datanya. Ia bergabung dengan Sekolah Ilmiah Nasional dari tahun 1930 hingga 1941, belajar hukum di Universitas Damaskus, dan lulus pada tahun 1945. Nama keluarga berasal dari kata Arab 'Qaban,' yang berarti sisik dengan lengan. {cite:wikipedia-nizar-qabbani-ar} {cite:wikipedia-nizar-qabbani-en} {cite:wikipedia-nizar-qabbani-ur} {cite:wikidata-nizar-qabbani}
 
-At fifteen he lost his elder sister Wisal, who died under disputed circumstances; he later said the experience shaped his writing on the place of women and of love in Arab society: "Love in the Arab world is like a prisoner, and I want to set it free." {cite:wikipedia-nizar-qabbani-en}
+Pada usia lima belas tahun, ia kehilangan kakak perempuannya Wisal, yang meninggal dalam keadaan yang diperdebatkan; ia kemudian mengatakan bahwa pengalaman itu membentuk tulisannya tentang status perempuan dan cinta dalam masyarakat Arab: "Cinta di dunia Arab adalah tahanan, dan saya ingin membebaskannya." {cite:wikipedia-nizar-qabbani-en}
 
-## Poet and diplomat
-While still at university he published his first collection, *The Brunette Told Me* (1942); its sexual themes generated considerable controversy, and the education minister Munir al-Ajlani approved the work and wrote its preface. After graduating he joined the Syrian foreign ministry and served as consul or cultural attaché in Beirut, Cairo, Istanbul, Madrid and London; after the formation of the United Arab Republic in 1959 he was appointed vice-secretary for the union's embassies in China, and poems from his China posting are counted among his finest. He resigned from the diplomatic service in 1966 and devoted himself to writing and publishing. {cite:wikipedia-nizar-qabbani-en}
+## Penyair dan diplomat
+Ia adalah mahasiswa universitas yang menerbitkan kumpulan puisi pertamanya, "The Brunette Told Me" (1942); tema seksualnya memicu kontroversi luas, dan Menteri Pendidikan saat itu, Munir Al-Ajlani, menyetujui karya tersebut dan menulis pengantarnya. Setelah lulus, ia bergabung dengan Kementerian Luar Negeri Suriah dan bekerja sebagai konsul atau atase budaya di Beirut, Kairo, Istanbul, Madrid, dan London; setelah berdirinya Republik Arab Bersatu pada tahun 1959, ia diangkat sebagai Wakil Sekretaris Kedutaan Besar Uni di Tiongkok. Puisi-puisinya dari masa di Tiongkok dianggap sebagai salah satu karya terindahnya. Ia mengundurkan diri dari korps diplomatik pada tahun 1966 dan mendedikasikan dirinya untuk menulis dan menerbitkan. {cite:wikipedia-nizar-qabbani-en} {cite:wikipedia-nizar-qabbani-ar}
 
-Damascus remained his enduring muse, most famously in *The Jasmine Scent of Damascus*, while his pan-Arab poems portrayed the Arab world from Mauritania to Iraq as a single community. {cite:wikipedia-nizar-qabbani-en}
+Damaskus tetap menjadi inspirasi konstannya, yang paling terkenal dalam "Aroma Melati Damaskus," sementara puisi nasionalisnya menggambarkan dunia Arab dari Mauritania hingga Irak sebagai satu kelompok. {cite:wikipedia-nizar-qabbani-en}
 
-## Balqis, and his later years
-In 1981 his wife, Balqis al-Rawi, was killed in the bombing of the Iraqi embassy in Beirut during the Lebanese Civil War. Her death marked his life and work: his long elegy *Balqis* joined personal grief to political anger, holding Arab regimes responsible for her death. He settled in London in his last years. {cite:wikipedia-nizar-qabbani-en} {cite:wikipedia-nizar-qabbani-ar}
+## Balqees dan Tahun-Tahun Terakhirnya
+Pada tahun 1981, istrinya Balqees Al-Rawi tewas dalam pengeboman kedutaan Irak di Beirut selama Perang Saudara Lebanon. Kematian istrinya meninggalkan jejak mendalam dalam kehidupan dan puisinya: elegi panjangnya 'Balqis' menggabungkan kesedihan pribadi dan kemarahan politik, menyalahkan rezim Arab atas kematiannya. Ia menetap di London di tahun-tahun terakhirnya. {cite:wikipedia-nizar-qabbani-en} {cite:wikipedia-nizar-qabbani-ar}
 
-## Death and burial
-Qabbani died in London on 30 April 1998. In his will, written in his hospital bed in London, he asked to be buried in Damascus, "the womb that taught me poetry, taught me creativity and granted me the alphabet of Jasmine"; he was buried in the city's Bab al-Saghir Cemetery. {cite:wikipedia-nizar-qabbani-en} {cite:wikidata-nizar-qabbani}
+## Kematian dan Pemakaman
+Qabbani meninggal di London pada 30 April 1998. Dalam surat wasiatnya, yang ia tulis di ranjang sakitnya di London, ia meminta untuk dimakamkan di Damaskus, "rahim yang mengajarkan puisi, kreativitas, dan memberi saya alfabet melati"; ia dimakamkan di pemakaman Bab al-Saghir di kota tersebut. {cite:wikipedia-nizar-qabbani-en} {cite:wikidata-nizar-qabbani}
 
-## Religion
-No article text states a religion or a school for Qabbani personally; Wikidata gives Islam in general, alone. His themes — and the campaigns of religious conservatives against parts of his verse — are his poetry's reputation and reception, not evidence of his own affiliation in either direction, and the museum does not treat them as such. His faith is therefore recorded as unknown, on the structured value alone. {cite:wikidata-nizar-qabbani} {cite:wikipedia-nizar-qabbani-en} {cite:wikipedia-nizar-qabbani-ar}
+## Agama
+Tidak ada teks yang menyebutkan agama atau sekte tertentu dalam artikel; hanya menyediakan Wikidata untuk Islam secara umum. Subjek puisinya—dan kampanye konservatif agama di sebagian darinya—adalah reputasi dan penerimaan puisinya, tanpa bukti afiliasinya ke arah manapun, dan museum juga tidak memperlakukannya berdasarkan hal itu. Oleh karena itu, ia mencatat agamanya tanpa sekte yang diketahui (tidak diketahui), hanya berdasarkan nilai terstruktur. {cite:wikidata-nizar-qabbani} {cite:wikipedia-nizar-qabbani-ar} {cite:wikipedia-nizar-qabbani-en}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

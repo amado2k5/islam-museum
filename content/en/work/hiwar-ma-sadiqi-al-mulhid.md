@@ -2,38 +2,33 @@
 id: work/hiwar-ma-sadiqi-al-mulhid
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker G), translation from the Arabic"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker G)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 pp. 1-9, 124-132, 160-162"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/hiwar-ma-sadiqi-al-mulhid.md}
 ---
-## Summary
-Hiwar ma'a Sadiqi al-Mulhid ("Dialogue with My Atheist Friend") is a book by [[person/mostafa-mahmoud|Mostafa Mahmoud]] built on conversations with a friend who "graduated in France, earned a doctorate, lived with the hippies and came to deny everything"; the friend raises an objection and the author answers. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 9} The edition read here is Dar al-Awda's, Beirut 1986. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 6}
+## Ringkasan
+Buku "Dialog dengan Teman Ateis Saya" [[person/mostafa-mahmoud|Mostafa Mahmoud]] Ia membangun cerita dari percakapan dengan seorang teman yang "lulus dari Prancis, meraih gelar PhD, tinggal bersama para hippie, dan mulai menyangkal segalanya," di mana teman itu menolak dan penulis pun menjawab. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 9} Edisi yang dibacakan di sini berasal dari edisi Dar Al-Awda di Beirut tahun 1986. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 6}
 
-## Chapters
-The contents list the chapters: He begets not nor is begotten; if God decreed my acts, why does He hold me to account; why did God create evil; what is the fault of one whom the Qur'an never reached; paradise and hell; is religion an opium; Islam and women; the soul; conscience; are the rites of pilgrimage idolatrous; why could the Qur'an not be Muhammad's composition; the Qur'an cannot have been composed; doubts; religion's position on evolution; the phrase "there is no god but God"; Kaf-Ha-Ya-Ayn-Sad; miracle; the meaning of religion; and "we won the happiness of this world and you won illusions". {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 161} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 162}
+## Bab Buku
+Indeks mencantumkan bab-bab: Dia tidak lahir maupun lahir, dan jika Tuhan telah memerintahkan perbuatanku, mengapa Dia menuntut pertanggungjawabanku? Mengapa Tuhan menciptakan kejahatan? Apa dosa orang yang tidak mencapai Al-Qur'an, Surga dan Neraka, apakah agama adalah opium, kisah Islam dengan wanita, jiwa, hati nurani, adalah ritual Haji pagan, mengapa Al-Qur'an tidak bisa ditulis oleh Muhammad, dan Al-Qur'an tidak bisa ditulis, keraguan, sikap agama tentang perkembangan, frasa 'Tidak ada Tuhan selain Allah,' 'Kayya'as,' 'Keajaiban,' dan 'Makna agama,' 'Kita memenangkan kebahagiaan dunia ini, dan kamu mengalahkan ilusi.' {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 161} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 162}
 
-## The first chapter: who created God?
-The book opens with the friend's objection: if causality is your proof of a Creator, then by the same logic we may ask who created the Creator. The author answers that the question is "unsound", because it grants that God is Creator and then makes Him created in the same sentence. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 9}
+## Bab Satu: Siapa yang menciptakan Tuhan?
+Buku ini dimulai dengan keberatan teman: Jika hukum kausalitas adalah bukti Anda tentang Sang Pencipta, maka kita bisa bertanya dengan logika yang sama: Siapa yang menciptakan Sang Pencipta? Penulis menjawab bahwa pertanyaan itu "korup" karena ia mengakui bahwa Tuhan adalah Pencipta dan kemudian menjadikan Dia sebagai ciptaan dalam kalimat yang sama. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 9}
 
-## Religion's position on evolution
-The friend says the sciences of evolution hold that Adam came from a chain of animal stages; the author replies that the Qur'an itself does not tell of instant creation but of creation "in stages and phases over a long divine time", citing verses including [[passage/quran-23-12|al-Mu'minun 12]], [[passage/quran-71-14|Nuh 14]], [[passage/quran-71-17|Nuh 17]] and [[passage/quran-32-7|al-Sajda 7]]. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 124} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 125} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 126} He then distinguishes anatomical resemblance, which he accepts as evidence of a single Creator, from the claim of a single ancestor for all species, which he considers unnecessary, comparing means of transport that resemble one another yet each came from "an independent engineering idea". {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 126} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 127} He says Darwin "was right" about anatomical resemblance and about evolution, and "wrong" to explain ascent by material factors alone, since the struggle for survival does not explain "the survival of the more beautiful"; he answers mutation theory by saying random mutations cannot account for the design in creation, and sees the differing "chromosome map" of each species as a third obstacle. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 129} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 130} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 131} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 132} He concludes that evolution is a fact but its stages and manner "are still a riddle". {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 132} Details are in the entry [[question/is-human-evolution-compatible-with-islam|evolution and Islam]].
+## Posisi Agama tentang Pembangunan
+Al-Siddiq menyajikan bahwa ilmu evolusi mengatakan Adam berasal dari serangkaian tahap hewan, yang dijawab penulis bahwa Al-Qur'an sendiri tidak menceritakan penciptaan yang tiba-tiba, melainkan penciptaan "dalam bertahap dan waktu ilahi yang panjang," mengutip ayat-ayat seperti [[passage/quran-23-12|Al-Mu'minun 12]] و [[passage/quran-71-14|Nuh 14]] و [[passage/quran-71-17|Nuh 17]] و [[passage/quran-32-7|Sujud 7]]. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 124} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 125} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 126} Ia kemudian membedakan antara kesamaan anatomi, yang ia terima sebagai bukti kesatuan Sang Pencipta, dan klaim satu asal untuk semua jenis, yang ia anggap tidak perlu, dan ia memperlakukan transportasi sebagai sarana transportasi yang serupa, masing-masing dengan "gagasan geometris independen." {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 126} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 127} Ia mengatakan bahwa Darwin "benar" dalam kesamaan anatomi dan dalam menyerukan evolusi, dan "keliru" dalam menafsirkan evolusi faktor material saja, karena perjuangan untuk bertahan hidup tidak menjelaskan "kelangsungan hidup yang paling indah," dan ia menanggapi teori mutasi bahwa mutasi acak tidak menjelaskan susunan dalam penciptaan, dan melihat perbedaan dalam "peta kromosom" sebagai hambatan ketiga. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 129} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 130} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 131} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 132} Ia menyimpulkan bahwa evolusi itu nyata, tetapi tahapan dan metodenya "tetap menjadi misteri." {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 132} Dan detailnya ada di pintu masuk [[question/is-human-evolution-compatible-with-islam|Pembangunan dan Islam]].
 
-## The ending
-The author closes with his walk home alone after the long conversation, feeling he had "reopened a wound" in his friend that might widen, and that he cannot guide his friend but prays for his guidance. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 160}
+## Kesimpulan
+Penulis mengakhiri buku ini dengan kembali sendirian setelah dialog panjang, merasa bahwa ia 'memiliki luka di dalam dirinya' yang mungkin akan melebar, dan bahwa ia tidak memiliki bimbingan dari penulisnya tetapi mendoakan Will dengan bimbingan itu. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 160}
 
 :::perspectives
-- **The author's view (opinion).** He holds that the atheist questions his friend raises rest on logical fallacies or on a mistaken understanding of religion, and answers them from reason, science and the Qur'an. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 9} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 160}
-- **Not given here:** responses to the book by atheists and critics, scholars' assessment of his answers, and the academic view; not yet documented with a defined source.
+- **Opini Penulis (Opini).** Ia percaya bahwa pertanyaan ateis yang diajukan temannya didasarkan pada kesalahan logika atau kesalahpahaman agama, dan ia menjawabnya dari akal, ilmu pengetahuan, dan Al-Qur'an. {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 9} {cite:mm-hiwar-ma-sadiqi-al-mulhid-awda-1986 p. 160}
+- **Apa yang tidak disebutkan di sini:** Tanggapan para ateis dan kritikus terhadap buku ini, evaluasi para akademisi terhadap jawabannya, dan opini akademis belum didokumentasikan dengan sumber yang diketahui.
 :::
 
-## For young visitors
-In this book Mostafa Mahmoud talks with a friend who does not believe in God, and tries to answer his questions one by one.
+## Untuk pengunjung muda
+Dalam buku ini, Mustafa Mahmoud berbicara dengan seorang teman yang tidak percaya kepada Tuhan dan mencoba menjawab pertanyaannya satu per satu.
 
-## Notes for researchers
-- Printed page = scan page + 8.
-- Only the chapters whose pages are cited were read here.
+## Catatan untuk Peneliti
+- Dicetak = pemindaian + 8.
+- Hanya bab-bab yang disebutkan di sini yang telah membaca halamannya.

@@ -2,20 +2,21 @@
 id: concept/kalima-sawa
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/kalima-sawa.md}
 ---
 
-## Summary
-Sha'rawi reads the verse that invites the People of the Book to what they hold in common with the Muslims ([[passage/quran-3-64|Al Imran 64]]) as a call to worship God alone, without associating anything with him and without some people taking others as lords {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1522}.
+## Ringkasan
+Al-Shaarawi membaca ayat yang menyebut Umat Kitab kepada apa yang menyatukan mereka dengan umat Muslim ([[passage/quran-3-64|Al Imran 64]]) Panggilan untuk keesaan Allah saja, tanpa ada orang lain yang disembah bersama-Nya, dan tidak ada yang menganggap orang lain sebagai tuan {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1522}.
 
-## Shirk does not hold up to reason
-Sha'rawi argues that on reflection shirk makes no sense. Creation did not share in creating the universe, since the other gods came after it had been created. Whoever is able to run the universe is also the one who sends its law and keeps it in place. If a partner were said to have special powers, that would mean a lack of power in the other {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1522}.
+## Politeisme bukanlah sesuatu yang rasional
+Al-Shaarawi percaya bahwa politeisme tidak memiliki makna setelah direnungkan, karena penciptaan tidak berbagi dengan Tuhan dalam menciptakan alam semesta, melainkan datang setelah Dia menciptakannya. Tidak dapat dibayangkan bahwa Dia akan menjadi mitra dalam mengelola alam semesta, karena Dia yang mengelolanya menuruni metode-Nya dan mendirikannya. Jika Tuhan memiliki pasangan yang memiliki kemampuan khusus, ini adalah kekurangan dalam kemampuan orang lain {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1522}.
 
-## Lawful and forbidden belong to God alone
-Sha'rawi reads the phrase about not taking one another as lords as a ban on people taking from one another a priesthood that declares what is lawful and what is forbidden. Lawfulness and prohibition come from God alone, and no creature may decide them on his own authority {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1523}.
+## Analisis dan larangan hanya milik Tuhan
+Al-Shaarawi menjelaskan larangan dalam ayat tersebut terhadap orang yang saling mengambil sebagai penguasa, yang berarti bahwa orang tidak mengambil imamat satu sama lain yang membuat hal-hal sah menjadi sah dan melarang apa yang dilarang bagi mereka, karena izin dan larangan berasal dari Allah saja, dan tidak ada makhluk yang berhak mengizinkan atau menyatakan dari dirinya sendiri {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1523}.
 
-## Refusal and the testimony of submission
-If the invitation is refused, the believers are to testify that they are Muslims, meaning submitted to God's law. Sha'rawi says this testimony affirms that Islam came with a straight matter that has no twist in it {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1523}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1524}.
+## Kehormatan dan kesaksian dalam Islam
+Jika seseorang berpaling, para mukmin diminta untuk bersaksi bahwa mereka adalah Muslim, artinya mereka tunduk pada metode Tuhan. Al-Shaarawi percaya bahwa kesaksian ini menegaskan bahwa Islam datang dengan perintah yang adil dan tidak terdistorsi {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1523}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1524}.
 
-## Note on this entry
-This is Sha'rawi's reading alone, taken from a scanned copy whose edition is not yet verified, and it is presented under his name. No other reading of the verse has been added here. See also [[concept/islam-common-religion-of-prophets|Islam as the shared religion of the prophets]] and [[concept/ahl-al-kitab|People of the Book]].
+## Catatan di pintu masuk
+Ini adalah bacaan Al-Shaarawi saja, dari fotokopi yang edisinya belum diverifikasi, dan disajikan dengan mengatributkan kepadanya. Tidak ada bacaan lain dari ayat ini yang ditambahkan di sini. Lihat juga [[concept/islam-common-religion-of-prophets|Islam adalah agama bersama para nabi]]، و [[concept/ahl-al-kitab|Orang-Orang Kitab]].

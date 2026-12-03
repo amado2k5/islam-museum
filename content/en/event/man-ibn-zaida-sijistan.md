@@ -2,13 +2,14 @@
 id: event/man-ibn-zaida-sijistan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/man-ibn-zaida-sijistan.md}
 ---
 ## Overview
-Al-Baladhuri relates that al-Mansur appointed [[person/man-ibn-zaida|Ma'n ibn Za'ida]] over Sistan. Ma'n wrote to [[person/rutbil|Rutbil]] ordering him to pay the tribute he had agreed to pay al-Hajjaj. {cite:futuh-buldan-maarif-1407}
+Al-Baldhouri menceritakan bahwa Al-Mansur adalah sebuah mata. [[person/man-ibn-zaida|Dari bin Zada]] tentang Sistan. M'an menulis kepada [[person/rutbil|Rotbel]] Ia memerintahkan Izuku membayar jizya, yang ia setujui untuk dibayarkan kepada para peziarah. {cite:futuh-buldan-maarif-1407}
 
-## The campaign
-Rutbil sent camels, Turkish tents and slaves, and inflated their value, so Ma'n became angry and marched to al-Rukhkh, with [[person/yazid-ibn-mazyad|Yazid ibn Mazyad]] at the head of his vanguard. He found that Rutbil had gone out to [[place/zabulistan|Zabulistan]], so he took it, took many captives and captured about thirty thousand. {cite:futuh-buldan-maarif-1407}
+## Kampanye
+Mereka mengirim unta, tenda Turki, dan budak, meningkatkan nilainya. Ma'an marah dan berbaris ke Rukh, dengan [[person/yazid-ibn-mazyad|Yazid bin Mezid]] Di garis depan pelopornya. Dia menemukan bahwa Rotbil pergi ke [[place/zabulistan|Zabulistan]], ia merebutnya, menangkap banyak tawanan, dan menangkap sekitar tiga puluh ribu. {cite:futuh-buldan-maarif-1407}
 
 ## Mawand
-[[person/mawand|Mawand]], Rutbil's deputy, asked for safe conduct on condition that he would take him to the commander of the faithful. Ma'n granted it and sent him to Baghdad with five thousand of their fighting men. Al-Mansur honoured him and granted him a stipend. {cite:futuh-buldan-maarif-1407}
+[[person/mawand|Mawand]], wakil Ratbil meminta izin aman dengan syarat ia membawanya ke komandan umat beriman. Ma'n setuju dan mengirimnya ke Baghdad bersama lima ribu pejuang mereka. Al-Mansur menghormatinya dan memberinya gaji. {cite:futuh-buldan-maarif-1407}

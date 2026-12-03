@@ -2,25 +2,26 @@
 id: event/the-prophets-she-camel-strays
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/the-prophets-she-camel-strays.md}
 ---
-## Summary
-The Prophet's she-camel strayed on some part of the road and his companions went out searching for her. With him was Ummara ibn Hazm; in his howdah rode Zayd ibn al-Lusayt al-Qaynuqa'i — a hypocrite, per Ibn Ishaq — who mocked: how does Muhammad tell you of heaven when he does not know where his camel is? The Prophet announced his words and the camel's whereabouts and they found it as described — so Ummara drove Zayd from his howdah. {cite:ibn-hisham-saqqa 4/166-167}
+## Ringkasan
+Unta betina Nabi tersesat di sebuah jalan, sehingga para sahabatnya pergi mencarinya; ia memiliki 'Imara ibn Hazm, dan di sekelilingnya, Zayd ibn al-Lasit al-Qaynaqa'i, yang menurut Ibn Ishaq adalah seorang munafik. Ia mengejek berkata, 'Bagaimana Muhammad bisa diberitahu tentang langit jika ia tidak tahu di mana unta betinanya?' Nabi diberitahu tentang kata-katanya dan lokasi unta betina itu, dan mereka menemukannya di tempat yang dijelaskan, sehingga 'Imara mengusir Zaid dari tunggangannya. {cite:ibn-hisham-saqqa 4/166-167}
 
-## The account
-The Prophet's she-camel strayed on the road and his companions went out after her; with him was a companion called Ummara ibn Hazm — an Uqbi of Badr, the paternal uncle of Banu Amr ibn Hazm. {cite:ibn-hisham-saqqa 4/166}
+## The Novel
+Unta betina Nabi tersesat di suatu jalan, sehingga para sahabatnya pergi mencarinya. Ada seorang pria di antara teman-temannya bernama Imara ibn Hazm, yang merupakan pewaris Badri dan paman dari Banu Amr ibn Hazm. {cite:ibn-hisham-saqqa 4/166}
 
-In Ummara's howdah rode Zayd ibn al-Lusayt al-Qaynuqa'i — a hypocrite, per Ibn Ishaq. {cite:ibn-hisham-saqqa 4/166}
+Ia termasuk di antara para pelancong Zayd ibn al-Lasit al-Qaynaqa'i, dan menurut Ibn Ishaq, ia adalah seorang munafik. {cite:ibn-hisham-saqqa 4/166}
 
-Zayd said, Ummara at the Prophet's side: does not Muhammad claim to be a prophet telling you the tidings of heaven — yet he knows not where his camel is? {cite:ibn-hisham-saqqa 4/166}
+Zayd dan Amarah berkata kepada Nabi: Bukankah Muhammad mengaku sebagai nabi dan memberitahumu kabar dari langit sementara dia tidak tahu di mana unta betinanya? {cite:ibn-hisham-saqqa 4/166}
 
-The Prophet said — Ummara before him — that a man had said such and such; "by God, I know only what God has taught me, and God has guided me to her: she is in this valley, in such-and-such a ravine, a tree having caught her by her halter — go and bring her to me." They went and brought her. {cite:ibn-hisham-saqqa 4/166-167}
+Nabi bersabda, dan Amara bersamanya, 'Seorang pria berkata begini dan itu, dan demi Allah, aku hanya tahu apa yang Allah ajarikan kepadaku. Allah telah membimbingku kepadanya, dan dia berada di lembah ini di lembah ini dan sekian, dengan sebuah pohon yang menahan tali kekangnya. Mereka berangkat untuk membawanya kepadaku; mereka pergi dan membawanya.' {cite:ibn-hisham-saqqa 4/166-167}
 
-Ummara returned to his howdah and told what the Prophet had said; a man in the howdah who had not been present said: by God, Zayd said those very words before you arrived. Ummara turned on Zayd, striking his neck and saying: out of my howdah, enemy of God — do not ride with me. {cite:ibn-hisham-saqqa 4/167}
+Maka Amara kembali ke perjalanannya dan menceritakan apa yang dikatakan Nabi. Seorang pria dalam perjalanannya yang tidak hadir berkata: Zayd, demi Tuhan, mengatakan ini sebelum kamu tiba. Maka Amara mendekati Zayd, yang memegang lehernya dan berkata, 'Keluarlah, wahai musuh Tuhan, dari karavan saya, jangan ikut aku.' {cite:ibn-hisham-saqqa 4/167}
 
-Ibn Ishaq said: some allege Zayd repented after that; some say he remained stained with evil until he perished. {cite:ibn-hisham-saqqa 4/167}
+Ibn Ishaq berkata: Beberapa orang mengklaim Zayd bertobat setelahnya, sementara yang lain mengatakan ia tetap dituduh melakukan nyawa manusia hingga ia meninggal. {cite:ibn-hisham-saqqa 4/167}
 
 ## Markers of weakness and doubt
-- Ibn Hisham said: "it is also said ibn Lusayb (with a ba')" — on the name Zayd ibn al-Lusayt (p. 166).
-- Disagreement on Zayd's end: "some allege Zayd repented after that; some say he remained stained with evil until he perished" (p. 167).
-- Describing Zayd as a hypocrite and calling him "enemy of God" is the narrator's (Ummara's) speech; the museum does not claim it.
+- Ibn Hisham berkata: "Juga disebut Ibn Lasayb (dengan 'b)'" dalam nama Zayd ibn al-Lasit (hlm. 166).
+- Perbedaan pendapat tentang nasib Zayd: "Beberapa orang mengklaim bahwa Zayd bertobat setelahnya, dan yang lain mengatakan ia tetap dituduh gila hingga ia meninggal" (hal.167).
+- Zaid digambarkan sebagai munafik dan dicap sebagai "musuh Tuhan" berdasarkan kata-kata narator (Amara); museum tidak mengaitkannya dengan dirinya sendiri.

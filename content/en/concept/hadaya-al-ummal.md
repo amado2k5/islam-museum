@@ -2,31 +2,32 @@
 id: concept/hadaya-al-ummal
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hadaya-al-ummal.md}
 ---
-## Summary
-Sheikh Omar Abdelkafy holds that public money is a trust in the hands of the ruler and the official, and that accepting gifts because of one's office comes close to bribery. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:15:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:57:30}
+## Ringkasan
+Sheikh Omar Abdelkafi percaya bahwa dana publik adalah kepercayaan di tangan penguasa dan karyawan, dan menerima hadiah karena posisi hampir sama dengan suap. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:15:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:57:30}
 
-## Public money is a trust
-The Sheikh holds that the ruler is a trustee over the people's money, not its owner, and that public money must never be plundered. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:15:30}
-He cites a saying attributed to the Prophet, that the wealthy should refrain and the poor should take what is fair (needs_source: the saying is not sourced in the recording). {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:15:30}
+## Dana publik adalah sebuah trust
+Sheikh percaya bahwa penguasa adalah perantara atas properti rakyat, tanpa pemilik, dan dana publik tidak diperbolehkan dijarah. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:15:30}
+Ia mengutip pepatah yang dikaitkan dengan Nabi bahwa orang kaya mencari pertolongan dan orang miskin menerima kebaikan ⁦(needs_source: الحديث لم يُسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:15:30}
 
-## Gifts to an official
-The Sheikh says that a public official may take, under the name of a gift, what in reality belongs to the stories of bribery. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:55:30}
-He reports that in England gifts are allowed up to a limit of eighty pounds sterling (needs_source: the figure is not sourced in the recording), and that anything above that is returned to the government and not kept by the official. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:55:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:56:00}
+## Hadiah yang diberikan kepada karyawan
+Sheikh menyebutkan bahwa seorang pegawai negeri dapat mengambil apa yang pada dasarnya adalah cerita suap dengan judul hadiah. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:55:30}
+Sheikh melaporkan bahwa di Inggris, hadiah diperbolehkan hingga batas tertentu sebesar 80 pound sterling ⁦(needs_source: الرقم لم يُسنَد في التسجيل)⁩, dan bahwa setiap kelebihan dikembalikan ke pemerintah dan tidak diambil oleh karyawan untuk dirinya sendiri. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:55:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:56:00}
 
-## The Sheikh's view on gifts (opinion)
-Sheikh Omar Abdelkafy's view (opinion): year-end gifts that pupils give their teachers can become bribes when they are meant to win favour. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:57:30}
-He also says that gifts to officials are embezzlement (ghulul), a saying whose source is not given in the recording (needs_source). {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:57:30}
+## Pendapat Sheikh tentang hadiah (opini)
+Pendapat Sheikh: Hadiah akhir tahun yang diberikan siswa kepada guru dapat menjadi suap jika dimaksudkan untuk mendapatkan perhatian. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:57:30}
+Dicatat bahwa hadiah dari pekerja adalah penipuan, dan klaim tersebut tidak didukung dalam rekaman (needs_source). {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:57:30}
 
-## Disguised bribery and private lessons
-Sheikh Omar Abdelkafy's view (opinion): private lessons imposed on parents as a form of extortion are a disguised bribe, and God does not bless them. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 01:07:30}
-He holds that income gained through bribery brings no blessing, and that unlawful earnings nullify good in their holder. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:52:30}
+## Suap Tersembunyi dan Pelajaran Privat
+Pendapat Sheikh: Pelajaran privat yang memaksakan pemerasan kepada orang tua adalah suap yang meyakinkan yang tidak diberkati Tuhan. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 01:07:30}
+Sheikh percaya bahwa kekayaan yang diperoleh melalui suap tidak ada manfaat bagi doa, dan bahwa penghasilan yang tidak sah meniadakan kebaikan pemiliknya. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:52:30}
 
-## Accountability of officials
-The Sheikh recounts that Umar ibn al-Khattab, returning from the pilgrimage, consulted the keeper of the treasury about the cost of the pilgrimage. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:13:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:13:30}
-He tells how Umar examined a report that Abu Hurayra had traded while he was a governor, and how Abu Hurayra was cleared. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:17:30}
-He holds that laxity in holding officials to account is a sign of decline. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:17:00}
+## Akuntabilitas yang Bertanggung Jawab
+Sheikh menyebutkan bahwa Umar ibn al-Khattab, setelah kembali dari Haji, berkonsultasi dengan pemilik kas mengenai biaya Haji. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:13:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:13:30}
+Diceritakan bahwa Umar memverifikasi kabar perdagangan Abu Huraira saat ia menjabat sebagai gubernur, dan ketika ia dikonfirmasi tidak bersalah, ia memintanya kembali bekerja. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:17:30}
+Sheikh percaya bahwa ceroboh dalam menuntut pertanggungjawaban orang yang bertanggung jawab adalah tanda penyimpangan. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:17:00}
 
 ## From Omar Abdelkafy's programme Bustan al-Amal
-The Sheikh tells the story of Ibn al-Lutbiyya, who came to the Prophet saying 'this is for you and this was given to me', and the Prophet said: why did he not sit in his father's and mother's house and see whether anything would be given to him? He concludes that any gift an employee takes because of his post is a bribe, and that the briber, the bribed and the go-between are cursed. {cite:assabile-omar-abdelkafy bustan-el-amal/ep12 00:09:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep12 00:09:30}
+Sang syekh menceritakan kisah Ibn al-Latbiyyah, yang datang kepada Nabi dan berkata: Ini untukmu, dan ini diberikan kepadaku. Nabi berkata: Bukankah seharusnya dia duduk di rumah ayah dan ibunya dan melihat apakah hadiah itu diberikan kepadanya atau tidak, dan menyimpulkan bahwa setiap pegawai yang menerima hadiah karena pekerjaannya dianggap sebagai suap, dan bahwa penyuap, penerima suap, dan penyuap itu dikutuk. {cite:assabile-omar-abdelkafy bustan-el-amal/ep12 00:09:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep12 00:09:30}

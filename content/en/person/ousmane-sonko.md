@@ -2,29 +2,30 @@
 id: person/ousmane-sonko
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ousmane-sonko.md}
 ---
 
-# Ousmane Sonko
+# Osman Sonko
 
-Ousmane Sonko (born 15 July 1974) is a Senegalese politician and former tax inspector from Thiès, founder and leader of the PASTEF party, who served as the sixteenth prime minister of Senegal from 2024 to 2026 and has presided over the National Assembly since May 2026.{cite:source/wikipedia-ousmane-sonko-en}{cite:source/wikipedia-ousmane-sonko-ar}
+Ousmane Sonko (lahir 15 Juli 1974) adalah seorang politikus Senegal dan mantan inspektur pajak dari Tiès, pendiri dan pemimpin partai Bastié. Ia menjabat sebagai Perdana Menteri Senegal keenam belas dari tahun 2024 hingga 2026, dan telah menjabat sebagai Presiden Majelis Nasional sejak Mei 2026.{cite:source/wikipedia-ousmane-sonko-ar}{cite:source/wikipedia-ousmane-sonko-en}
 
-## Tax inspector and whistleblower
+## Inspektur Pajak dan Pelapor Korupsi
 
-Sonko was born at Thiès, to a father from Casamance and a mother from Khombole, took a master's degree in juridical science at Gaston Berger University in Saint-Louis in 1999, and worked for fifteen years as a tax inspector at Pikine.{cite:source/wikipedia-ousmane-sonko-en} In 2016 he exposed offshore tax-avoidance schemes and was dismissed for his whistleblowing; he set out his findings in his 2017 book on Senegal's oil and gas, and his manifesto in *Solutions* (2018).{cite:source/wikipedia-ousmane-sonko-en} He had founded PASTEF in January 2014, sat in the National Assembly from 2017 to 2022, and placed third in the 2019 presidential election with some 16 per cent of the vote.{cite:source/wikipedia-ousmane-sonko-en}
+Sonko lahir di Teijs dari ayah asal Casamance dan ibu dari Khumbouli. Ia meraih gelar master ilmu hukum dari Universitas Gaston Berget di St. Louis pada tahun 1999, dan bekerja selama lima belas tahun sebagai pemeriksa pajak di Beijing.{cite:source/wikipedia-ousmane-sonko-en} Pada tahun 2016, ia mengungkap skema penggelapan pajak melalui surga asing dan dipecat sebagai hukuman karena melaporkannya; ia mencatat temuannya dalam bukunya tahun 2017 tentang minyak dan gas Senegal, serta programnya dalam buku "Solutions" (2018).{cite:source/wikipedia-ousmane-sonko-en} Ia mendirikan partai Bastiv pada Januari 2014, menjabat di Majelis Nasional dari 2017 hingga 2022, dan meraih posisi ketiga dalam pemilihan presiden 2019 dengan sekitar 16 persen suara.{cite:source/wikipedia-ousmane-sonko-en}
 
-## Confrontation, prison and power
+## Konfrontasi, penahanan, dan kekuasaan
 
-A massage-parlour employee's complaint in February 2021 led to Sonko's arrest and to protests in which fourteen people were reported killed; stripped of his parliamentary immunity, he was acquitted of rape in June 2023 but sentenced to two years for "corrupting youth", which barred his candidacy, and PASTEF was dissolved the following month.{cite:source/wikipedia-ousmane-sonko-en} He had meanwhile been elected mayor of Ziguinchor in 2022.{cite:source/wikipedia-ousmane-sonko-en} Released with Bassirou Diomaye Faye days before the March 2024 election, he saw Faye win in his place and appoint him prime minister on 3 April 2024.{cite:source/wikipedia-ousmane-sonko-en} After a public falling-out, Faye dismissed him on 22 May 2026, and on 26 May 2026 he was elected president of the National Assembly.{cite:source/wikipedia-ousmane-sonko-en}
+Keluhan oleh seorang pegawai salon pijat pada Februari 2021 menyebabkan penangkapan Sonko dan protes yang dilaporkan menewaskan empat belas orang; ia dicabut kekebalan parlemen, dibebaskan dari tuduhan pemerkosaan pada Juni 2023, tetapi dijatuhi hukuman dua tahun atas tuduhan "merusak pemuda," dilarang mencalonkan diri, dan membubarkan partai Bastiv pada bulan berikutnya.{cite:source/wikipedia-ousmane-sonko-en} Ia baru-baru ini terpilih sebagai walikota Zieginshur pada tahun 2022.{cite:source/wikipedia-ousmane-sonko-en} Ia dibebaskan bersama Bassero Diomai Faye beberapa hari sebelum pemilihan Maret 2024, dengan Faye menggantikannya dan mengangkatnya sebagai Perdana Menteri pada 3 April 2024.{cite:source/wikipedia-ousmane-sonko-en} Setelah perselisihan publik yang diberhentikan Faye pada 22 Mei 2026, ia terpilih sebagai Presiden Majelis Nasional pada 26 Mei 2026.{cite:source/wikipedia-ousmane-sonko-en}
 
-## A note on the record
+## Catatan tentang rekaman
 
-On faith, everything the sources offer is structure and affiliation: the French infobox gives his religion as Islam (Sunni), Wikidata's single religion value is Islam, and the English and Arabic articles file him among Senegalese Muslims.{cite:source/wikipedia-ousmane-sonko-fr}{cite:source/wikidata-ousmane-sonko}{cite:source/wikipedia-ousmane-sonko-ar} The French text records his youth activism in the Association of Muslim Pupils and Students of Senegal and the Mouride khalifa-general's mediation, at his own request, that ended his 2023 hunger strike — a Muslim student milieu and a religious leader's good offices, neither of which names his school.{cite:source/wikipedia-ousmane-sonko-fr} One structured family only, so his faith is entered as unknown, with the Sunni reading preserved in the record.
+Adapun agama, semua yang ada dalam sumber adalah struktural atau afiliasi: kotak Prancis menyatakan bahwa agamanya adalah "Islam — Sunni," dan satu-satunya nilai agama di Wikidata adalah Islam, dan artikel bahasa Inggris serta Arab mengklasifikasikannya di antara Muslim Senegal.{cite:source/wikipedia-ousmane-sonko-fr}{cite:source/wikidata-ousmane-sonko}{cite:source/wikipedia-ousmane-sonko-ar} Teks Prancis menyebutkan aktivitas pemudanya di Asosiasi Mahasiswa dan Mahasiswa Muslim di Senegal, serta mediasi Khalifah Jenderal Méridise—atas permintaannya—yang mengakhiri mogok makannya pada 2023; ini adalah lingkungan mahasiswa Muslim dan upaya seorang pemimpin agama, dan tidak ada yang menyebutnya sebagai sektenya.{cite:source/wikipedia-ousmane-sonko-fr} Hanya satu keluarga struktural, sehingga ia memasuki agamanya sebagai 'tidak dikenal,' sambil tetap membaca Sunni dalam daftar.
 
 ## Sources
 
-- {cite:source/wikipedia-ousmane-sonko-en}
 - {cite:source/wikipedia-ousmane-sonko-ar}
+- {cite:source/wikipedia-ousmane-sonko-en}
 - {cite:source/wikipedia-ousmane-sonko-ur}
 - {cite:source/wikipedia-ousmane-sonko-fr}
 - {cite:source/wikidata-ousmane-sonko}

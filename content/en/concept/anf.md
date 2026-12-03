@@ -2,25 +2,26 @@
 id: concept/anf
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/anf.md}
 ---
-## Definition
-Anf is the nostril, plural anaf or unuf. Its rulings vary with its place. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3513}
+## Definisi
+Hidung lubang hidung, jamak 'anaf' dan 'anuf'. Aturan terkait bervariasi tergantung lokasinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3513}
 
-## In purification and washing
-- Washing the inside of the nose by sniffing water in is sunna; the outside is obligatory as part of the face. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3513}
-- In full washing the outside is obligatory for all, and the inside is obligatory for the Hanafis and sunna for others. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3513}
+## Dalam wudhu dan ghusl
+- Membilas hidung dari dalam (inhalasi) adalah Sunnah, dan tampaknya wajib sebagai bagian dari wajah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3513}
+- Dalam ghusl: pencucian yang penampilannya wajib bagi semua orang, dan bagian dalam (inhalasi) wajib menurut Hanafi dan Sunnah menurut orang lain. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3513}
 
-## Prostration
-Placing the nose with the forehead on the ground is sunna for the majority of jurists; the Hanafis hold it obligatory. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3513}
+## sujud
+Meletakkan hidung bersama dahi dalam posisi sujud adalah Sunnah menurut mayoritas ahli hukum, dan Hanafi mengatakan itu wajib. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3513}
 
-## Entry into the body through the nose while fasting
-- If a fasting person applies medicine by the nose and it reaches the stomach, throat or brain, his fast is broken and he owes repayment; the Malikis hold it is broken only if it reaches the interior or the throat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3513}
-- Excessive sniffing where water reaches the stomach or throat: the Hanbalis and Shafi'is have two views, and the Malikis hold the fast broken. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3513}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3514}
+## Sesuatu yang mencapai rongga lewat hidung saat puasa
+- Jika orang yang berpuasa menjadi lapar dan obat mencapai rongga, tenggorokan, atau otak, puasanya dibatalkan dan ia harus menebus puasa tersebut. Menurut Malikis, lubangnya atau tenggorokan hanya menjadi tidak valid jika mencapai rongga atau tenggorokan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3513}
+- Inhalasi berlebihan saat air mencapai lekukan atau tenggorokan: Hanbalis dan Shafi'i memiliki dua pendapat tentang hal ini, tetapi menurut Maliki, hal ini membatalkan puasa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3513}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3514}
 
-## Injury to the nose
-- A deliberate injury calls for retaliation where an equal can be exacted without wrong, as the Qur'an states in sura al-Ma'ida (5:45); otherwise, or if the injury is accidental, blood money is due. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3514}
-- Loss of the sense of smell alone carries blood money; loss of smell together with the cartilage carries two blood payments; cutting part of the nose carries a proportionate share. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3514}
+## Kejahatan yang jelas
+- Kejahatan yang disengaja memerlukan pembalasan setiap kali teladan dapat dipenuhi tanpa bahaya, seperti yang dikatakan Allah Yang Maha Kuasa dalam Surah Al-Ma'idah (ayat 45): Jika ini tidak mungkin atau keliru, maka uang darah wajib dibayar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3514}
+- Untuk kehilangan hidung saja, uang darah digunakan untuk kehilangan hidung dan saluran hidung, dan untuk memotong sebagian hidung, ada kompensasi sesuai jumlahnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3514}
 
-## Where the nose is treated
-Sniffing in purification, washing and the washing of the dead; pouring a nursing mother's milk into the nose in suckling; and making a nose of gold or silver in dress. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3514}
+## Lokasi Pencarian
+Menghirup saat wudhu, mencuci, dan mencuci almarhum, menuangkan susu ibu menyusui ke dalamnya saat menyusui, serta memakai hidung yang terbuat dari emas atau perak pada pakaian. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3514}

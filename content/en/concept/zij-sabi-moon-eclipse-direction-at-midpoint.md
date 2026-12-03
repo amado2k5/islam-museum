@@ -2,10 +2,11 @@
 id: concept/zij-sabi-moon-eclipse-direction-at-midpoint
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-moon-eclipse-direction-at-midpoint.md}
 ---
-## The right angle to the ecliptic
-At the middle of the eclipse the direction of the darkness falls on a right angle to the ecliptic, where the arc through the poles of the ecliptic and the Moon's place meets the horizon. The known longitude angle for the time of mid-eclipse is found and drawn from the rising or setting point of that moment on the side opposite the Moon's latitude, depending on whether the Moon is north or south. {cite:zij-sabi-nallino-byblion pp.156-157}
+## Sudut kanan pada zodiak
+Di tengah gerhana, arah kegelapan berada pada sudut siku-siku terhadap lingkaran zodiak, di mana busur bertemu kutub zodiak dan posisi bulan bertemu dengan cakrawala. Sudut bujur yang diketahui untuk waktu gerhana tengah dan digambar dari titik naik atau terbenam pada saat itu ditemukan di sisi berlawanan lintang bulan, tergantung apakah bulan berada di utara atau selatan. {cite:zij-sabi-nallino-byblion pp.156-157}
 
-## Closing note of the passage
-The text says that when the Moon is in the east and its latitude is south the angle is drawn from the setting point, and when it is in the west from the rising point. It treats all these rules as lying on the same figure. {cite:zij-sabi-nallino-byblion p.157}
+## Catatan penutup klip
+Teks menyatakan bahwa ketika bulan berada di timur dan lintang di selatan, sudut diambil dari titik terbenam, dan ketika bulan berada di barat dari titik naik. Semua aturan ini diperlakukan seolah-olah berada pada bentuk yang sama. {cite:zij-sabi-nallino-byblion p.157}

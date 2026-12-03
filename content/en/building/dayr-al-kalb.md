@@ -2,10 +2,11 @@
 id: building/dayr-al-kalb
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/dayr-al-kalb.md}
 ---
 ## Overview
-The Monastery of the Dog is a monastery near Ma'laniya, on the slope of a mountain down which water runs. Its cells are built one above another up the climb of the mountain. {cite:umari-masalik-1924 p. 254}
+Deir al-Kalb adalah sebuah biara dekat Ma'alaniya, di lereng gunung dari mana air mengalir. Sel-selnya dibangun bertumpuk saat mendaki puncak gunung. {cite:umari-masalik-1924 p. 254}
 
-## Al-Umari's description
-It has olives, pomegranates, myrtle, vines, saffron and much narcissus, and its monks have farms in the plain. Ya'qub counted it among the three wonders of the world, and said it has a property for healing the bite of a mad dog. It holds a festival to which Christians come to stay and Muslims come to look and enjoy themselves. {cite:umari-masalik-1924 p. 254}
+## Deskripsi Al-Omari
+Tempat ini mengandung zaitun, delima, myrthil, tanaman anggur, saffron, dan banyak narcissus, dan para biksunya memiliki pertanian di dataran. Jacob menganggapnya sebagai salah satu dari tiga keajaiban dunia dan mengatakan bahwa tempat ini memiliki kemampuan untuk mengobati gigitan anjing gila. Festival ini mengadakan festival di mana orang Kristen datang untuk tinggal dan Muslim datang untuk melihat dan menikmati waktu mereka. {cite:umari-masalik-1924 p. 254}

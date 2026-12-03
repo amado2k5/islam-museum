@@ -2,10 +2,11 @@
 id: place/shamakhi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft from the Arabic summary and Yaqut's text"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/shamakhi.md}
 ---
 ## Overview
-Shamakhi was a populous city and the capital of the land of Shirvan, on the edge of Arran. Yaqut counts it among the districts of Bab al-Abwab, the pass at Derbent, and says its ruler was the Shirvanshah, brother of the lord of Derbent. {cite:mujam-al-buldan-sader-1995 3 p.361}
+Shamakhi adalah kota yang padat penduduk dan ibu kota tanah Shirvan, di pinggiran Aran. Yaqub menganggapnya sebagai salah satu distrik Bab al-Abwab, yaitu lorong di Dirbant, dan mengatakan penguasanya adalah Shirvanshah, saudara Sayyid Dirbant. {cite:mujam-al-buldan-sader-1995 3 p.361}
 
-## Distances and the minbar
-Yaqut quotes al-Istakhri's road from Barda'a to Barzanj, eighteen farsakh, and from there across the river Kur to Shamakhi, fourteen farsakh, where there was no minbar (the pulpit used for the Friday sermon). From Shamakhi to Shabran, a small town with a minbar, the road took three days. Yaqut reads these details as showing that Shamakhi had recently been made into a city. {cite:mujam-al-buldan-sader-1995 3 p.361} In the Barzanj entry, the crossing of the Kur at Barzanj is the way to Shamakhi, "city of Shirvan". {cite:mujam-al-buldan-sader-1995 1 p.382}
+## Jarak dan Minbar
+Yaqub mengutip rute Istakhri dari Barda ke Brzenj, delapan belas farsakh, dan dari sana menyeberangi Sungai Kor ke Shamkhi, empat belas farsakh, di mana tidak ada minbar (mimbar yang digunakan untuk khotbah Jumat). Dari Shamkhi ke Shubran, sebuah kota kecil dengan minbar, perjalanan memakan waktu tiga hari. Yaqut membaca rincian ini sebagai bukti bahwa Shumakhi baru saja menjadi sebuah kota. {cite:mujam-al-buldan-sader-1995 3 p.361} Di pintu masuk Barzanj, Sungai Kur melintasi Barzang, yang merupakan jalan menuju Shamakhi, "kota Shirvan." {cite:mujam-al-buldan-sader-1995 1 p.382}

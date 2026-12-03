@@ -2,28 +2,29 @@
 id: person/zayed-bin-sultan-al-nahyan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zayed-bin-sultan-al-nahyan.md}
 ---
 
 # Zayed bin Sultan Al Nahyan
 
-Zayed bin Sultan Al Nahyan was the founding President of the United Arab Emirates and the ruler of Abu Dhabi from 1966 until his death. He was born at Abu Dhabi on 6 May 1918, a son of Sultan bin Zayed Al Nahyan by Salama bint Butti Al Qubaisi; his kunya was Abu Khalifa. {cite:wikipedia-zayed-bin-sultan-al-nahyan-en} {cite:wikipedia-zayed-bin-sultan-al-nahyan-ar} {cite:wikidata-zayed-bin-sultan-al-nahyan}
+Zayed bin Sultan Al Nahyan adalah pendiri dan presiden pertama Uni Emirat Arab, serta penguasa Abu Dhabi dari tahun 1966 hingga wafatnya. Ia lahir di Abu Dhabi pada 6 Mei 1918, dan merupakan putra Sultan bin Zayed Al Nahyan dari Salama bint Butti Al Qubaisi, dengan julukan yang dijabat 'Bu Khalifa.' {cite:wikipedia-zayed-bin-sultan-al-nahyan-en} {cite:wikipedia-zayed-bin-sultan-al-nahyan-ar} {cite:wikidata-zayed-bin-sultan-al-nahyan}
 
-## Governor of Al Ain, then ruler of Abu Dhabi
+## Penguasa Al Ain lalu penguasa Abu Dhabi
 
-His brother, the ruler Shakhbut, appointed him governor of the Eastern Region (Al Ain) in 1946, and he administered it for twenty years. On 6 August 1966 Shakhbut was deposed and Zayed succeeded him as ruler of Abu Dhabi. {cite:wikipedia-zayed-bin-sultan-al-nahyan-en}
+Saudaranya, Hakim Shakhbout, mengangkatnya sebagai penguasa Provinsi Timur (Al Ain) pada tahun 1946, dan ia mengelolanya selama dua puluh tahun. Pada 6 Agustus 1966, ia menggantikan Shakhbout setelah digulingkan, dan Zayed menjadi penguasa Abu Dhabi. {cite:wikipedia-zayed-bin-sultan-al-nahyan-en}
 
-## The federation and his presidency
+## Pembentukan dan kepresidenan serikat
 
-Zayed led the negotiations that created the United Arab Emirates: the federation was proclaimed on 2 December 1971 and he was elected its first president, re-elected for successive terms until his death. Under him the oil wealth was directed to the development of the new state, and his well-known philanthropy reached beyond the Emirates. {cite:wikipedia-zayed-bin-sultan-al-nahyan-en}
+Zayed memimpin negosiasi untuk pembentukan Uni Emirat Arab, mendeklarasikan persatuan pada 2 Desember 1971, memilih presiden pertamanya, dan memilihnya kembali untuk masa jabatan berturut-turut hingga wafat. Selama masa pemerintahannya, kekayaan minyak diarahkan untuk pengembangan negara berkembang tersebut, dan sumbangan amalnya yang terkenal meluas melampaui batas UEA. {cite:wikipedia-zayed-bin-sultan-al-nahyan-en}
 
-## Death
+## Kematiannya
 
-Sheikh Zayed died at Abu Dhabi on 2 November 2004 and was buried in the courtyard of the new Sheikh Zayed Grand Mosque in Abu Dhabi; his eldest son Khalifa bin Zayed succeeded him in Abu Dhabi and in the presidency. {cite:wikipedia-zayed-bin-sultan-al-nahyan-en} {cite:wikidata-zayed-bin-sultan-al-nahyan}
+Sheikh Zayed meninggal dunia di Abu Dhabi pada 2 November 2004, dan dimakamkan di halaman Masjid Agung Sheikh Zayed yang baru di Abu Dhabi. Ia digantikan oleh putra sulungnya, Khalifa bin Zayed, dalam pemerintahan Abu Dhabi dan sebagai kepala negara. {cite:wikipedia-zayed-bin-sultan-al-nahyan-en} {cite:wikidata-zayed-bin-sultan-al-nahyan}
 
-## Note on the record
+## Catatan dalam catatan
 
-The Sunni reading rests on infoboxes alone: the English article's religion field reads "Sunni Islam" and the Arabic article's reads "Muslim Sunni" — two editions' structured values for one claim are a single source family, not two attestations; no text names a school for him, the Urdu stub's "Emirati Sunni Muslims" filing does not attest, and Wikidata's religion value is Islam only, so the structured family does not corroborate the branch there either. His school is therefore recorded as unknown, with the reading preserved here. No relations are written in his record: his father Sultan bin Zayed and his successor Khalifa bin Zayed have no museum records yet, and no group entity exists for the Al Nahyan family. {cite:wikipedia-zayed-bin-sultan-al-nahyan-en} {cite:wikipedia-zayed-bin-sultan-al-nahyan-ar} {cite:wikidata-zayed-bin-sultan-al-nahyan}
+Bacaan Sunni hanya didasarkan pada infobox: bidang agama dalam artikel bahasa Inggris 'Sunni Islam' dan dalam bahasa Arab sebagai 'Sunni Muslim' — dan dua edisi berbeda untuk satu entri, satu keluarga, bukan dua kesaksian; tidak ada teks yang disebut sekolah untuk itu, klasifikasi Urdu dalam 'Emirati Sunni Muslim' adalah klasifikasi, dan nilai agama dalam Wikdata 'Islam' secara umum tidak mendukung cabang tersebut. Oleh karena itu, doktrinnya dalam catatan ini tetap 'tidak diketahui' meskipun pembacaannya disimpan di sini. Tidak ada hubungan tertulis dalam catatannya: ayahnya Sultan bin Zayed dan penerusnya Khalifa bin Zayed belum memiliki catatan di museum, maupun entitas apapun dari koleksi Al Nahyan. {cite:wikipedia-zayed-bin-sultan-al-nahyan-en} {cite:wikipedia-zayed-bin-sultan-al-nahyan-ar} {cite:wikidata-zayed-bin-sultan-al-nahyan}
 
 ## Sources
 

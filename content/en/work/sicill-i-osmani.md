@@ -2,28 +2,23 @@
 id: work/sicill-i-osmani
 lang: en
 source_lang: ar
-translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker F)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "sicill-i-osmani vol. 1 PDF pp. 1–9; vol. 2 PDF pp. 104–106"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/sicill-i-osmani.md}
 ---
 
-## Summary
-*Sicill-i Osmani yahut Tezkire-i Meşahir-i Osmaniye* ("The Ottoman Register, or Memorial of Famous Ottomans") is an Ottoman Turkish biographical dictionary by [[person/mehmed-sureyya|Mehmed Süreyya Bey]], described by Nuri Akbayar, editor of its modern edition, as the last and most remarkable link in the Ottoman biographical tradition. {cite:sicill-i-osmani vol. 1 PDF p. 7} It was printed at the Matbaa-i Amire in Istanbul in four volumes totalling 2,420 pages: volume 1 in 1308 AH (1890/91) with 451 pages, volumes 2 and 3 in 1311 AH, and volume 4, undated, with 906 pages; the latest death recorded in its appendices is in Shawwal 1316 (February 1899), so printing is taken to have finished soon after. {cite:sicill-i-osmani vol. 1 PDF p. 7} A facsimile was made in England in 1971. {cite:sicill-i-osmani vol. 1 PDF p. 7}
+## Ringkasan
+"Rekor Ottoman atau Tiket Selebriti Ottoman" adalah kamus biografi dalam bahasa Turki Ottoman yang ditulis [[person/mehmed-sureyya|Mohamed Thuraya Bey]], dan Nuri Akbayar, penulis edisi modernnya, menggambarkannya sebagai tautan terakhir dan paling menarik dalam tradisi biografi Ottoman. {cite:sicill-i-osmani vol. 1 PDF p. 7} Buku ini dicetak di Al-Amra Press di Istanbul dalam empat volume dengan total 2420 halaman: yang pertama pada tahun 1308 H (1890/91 M) dengan 451 halaman, yang kedua dan ketiga pada tahun 1311 H, yang keempat tanpa tanggal dalam 906 halaman, dan kematian terakhir yang disebutkan dalam lampiran pada Shawwal 1316 H (Februari 1899 M), dan kemungkinan pencetakannya dilakukan tak lama setelah itu. {cite:sicill-i-osmani vol. 1 PDF p. 7} Film ini difilmkan di Inggris pada tahun 1971. {cite:sicill-i-osmani vol. 1 PDF p. 7}
 
-## Scope and limits
-Akbayar notes that earlier Ottoman biographical works were mostly confined to a single profession, office or art, or a set period, whereas the Sicill aimed to embrace Ottoman biography in both time and field; hence its author kept each biography as brief as possible and called it a "register" (*sicil*), a term not used before in this tradition. {cite:sicill-i-osmani vol. 1 PDF p. 8} It contains nearly 17,000 biographies, the most comprehensive work in Ottoman biography. {cite:sicill-i-osmani vol. 1 PDF p. 9} It is dominated by the Ottoman bureaucracy: the inner and outer palace services and the learned, scribal, civil and military establishments of the capital and provinces, then poets, calligraphers and Sufi shaykhs, with few musicians. {cite:sicill-i-osmani vol. 1 PDF p. 8} The author took a special interest in people reputed to be saints and in holy fools (*meczup*), while the founders of mosques, schools and fountains receive the least information. {cite:sicill-i-osmani vol. 1 PDF p. 8}
+## Subjek dan batasannya
+Akbayar mengatakan bahwa karya biografi Ottoman sebelum dia sebagian besar terbatas pada genre, posisi, seni, atau periode tertentu. Adapun 'register Ottoman', ia ingin mencakup biografi Ottoman dalam waktu dan cakupan. Oleh karena itu, penulisnya merangkum biografi sebanyak mungkin, menyebutnya sebagai 'register', sebuah kualitas yang sebelumnya tidak dikenal dalam tradisi ini. {cite:sicill-i-osmani vol. 1 PDF p. 8} Karya ini memuat sekitar tujuh belas ribu terjemahan, menjadikannya karya paling luas yang ditulis dalam biografi Ottoman. {cite:sicill-i-osmani vol. 1 PDF p. 9} Istana ini didominasi oleh birokrat Ottoman: penduduk Andron dan Al-Birun di istana, serta para cendekiawan, ulama, royalist, dan pendekar pedang di pusat dan provinsi, lalu penyair, kaligrafer, dan pemimpin spiritual, dengan musisi yang sedikit hadir. {cite:sicill-i-osmani vol. 1 PDF p. 8} Penulis memberikan perhatian khusus kepada mereka yang menjadi musuh para santo dan penyair, dan biografi yang paling tidak dikenal adalah para pembangun masjid, masjid, sekolah, dan jalan. {cite:sicill-i-osmani vol. 1 PDF p. 8}
 
-## Sources
-The author drew on the Ottoman chronicles, the *Hadikatü'l-Vüzera* and its continuations for grand viziers, the *Sefinetü'r-Rüesa* for chief scribes, the *Devhatü'l-Meşayih* for shaykhs al-Islam, *al-Shaqa'iq al-Nu'maniyya* and its continuations for the learned, the anthologies of poets, the *Tuhfe-i Hattatin*, hagiographies, obituaries and lists of appointments and dismissals. {cite:sicill-i-osmani vol. 1 PDF p. 8} His most original source was gravestone inscriptions, on which many entries were built or corrected; Akbayar sees the size of this effort in the extent of Istanbul's cemeteries at the time and how much of them has since vanished. {cite:sicill-i-osmani vol. 1 PDF p. 8} {cite:sicill-i-osmani vol. 1 PDF p. 9}
+## Penyitaan
+Penulis mengandalkan catatan Ottoman, "Taman Para Menteri" dan lampirannya untuk peti besar, "Safinat al-Rusa'a" untuk penulis utama, "Dohat al-Mashaikh" untuk para sheikh Islam, "Anemones Numani" dan ekornya untuk cendekiawan, tiket penyair, "Tuhfat al-Khattati'in," serta buku tentang kebajikan, obituari, serta tabel suksesi dan pemecatan. {cite:sicill-i-osmani vol. 1 PDF p. 8} Fitur paling unik dari prasasti batu nisan adalah banyak biografi yang dibangun atau dikoreksi berdasarkan prasasti tersebut. Akbayar percaya ini menunjukkan besarnya usahanya dibandingkan dengan luasnya makam Istanbul pada masa itu dan apa yang masih belum ditemukan. {cite:sicill-i-osmani vol. 1 PDF p. 8} {cite:sicill-i-osmani vol. 1 PDF p. 9}
 
-## The modern edition
-It was republished by the Economic and Social History Foundation of Turkey with the Ministry of Culture in the Yurt series as no. 30, prepared by Nuri Akbayar and transcribed from the old script by Seyit Ali Kahraman, Istanbul, April 1996. {cite:sicill-i-osmani vol. 1 PDF p. 1} {cite:sicill-i-osmani vol. 1 PDF p. 2} The entries are arranged alphabetically, and each ends with a reference in parentheses to the volume and page of the first edition, such as "(I. 170)". {cite:sicill-i-osmani vol. 2 PDF p. 104} Akbayar notes as defects of the first edition its page layout, ill-suited to a dictionary, and frequent typesetting errors, and records a supplement by Mehmet Zeki Pakalın (1886–1972) in nineteen notebooks kept in the Turkish Historical Society library in Ankara. {cite:sicill-i-osmani vol. 1 PDF p. 9}
+## Edisi Modern
+Buku ini diterbitkan ulang oleh Yayasan Sejarah Ekonomi dan Sosial Turki bekerja sama dengan Kementerian Kebudayaan dalam seri 'Yurt' nomor 30, yang disusun oleh Nuri Akbayar dan dikutip oleh Seyed Ali Qahraman dari Old Craft, di Istanbul, April 1996. {cite:sicill-i-osmani vol. 1 PDF p. 1} {cite:sicill-i-osmani vol. 1 PDF p. 2} Biografi disusun secara alfabet, dan setiap biografi diakhiri dengan referensi dalam tanda kurung pada volume dan halaman edisi pertama, seperti «(I. 170)». {cite:sicill-i-osmani vol. 2 PDF p. 104} Akbayar menyebutkan bahwa salah satu kekurangan edisi pertama adalah pengaturan halamannya yang tidak tepat untuk kamus dan banyaknya kesalahan jamak, serta lampiran yang ditulis oleh Mehmet Zeki Bakalin (1886–1972) dalam sembilan belas buku catatan yang disimpan di perpustakaan Perhimpunan Sejarah Turki di Ankara. {cite:sicill-i-osmani vol. 1 PDF p. 9}
 
-## Examples of its entries
-- [[person/abu-al-suud-afandi|Ebussuud Efendi]], shaykh al-Islam: a detailed entry with his posts and their dates, and his death in 983 AH. {cite:sicill-i-osmani vol. 2 PDF p. 105}
-- [[person/sheikh-edebali|Shaykh Edebali]]: scholar of Konya and father-in-law of Osman Gazi. {cite:sicill-i-osmani vol. 2 PDF p. 106}
+## Contoh terjemahannya
+- [[person/abu-al-suud-afandi|Abu al-Saud Effendi]] Shaykh al-Islam: Biografi rinci tentang posisi dan tanggalnya, serta kematiannya pada tahun 983 H. {cite:sicill-i-osmani vol. 2 PDF p. 105}
+- [[person/sheikh-edebali|Sheikh Edde Bali]]: Sarjana Konya dan menantu Osman Ghazi. {cite:sicill-i-osmani vol. 2 PDF p. 106}

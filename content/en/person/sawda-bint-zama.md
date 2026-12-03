@@ -2,23 +2,27 @@
 id: person/sawda-bint-zama
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sawda-bint-zama.md}
 ---
-Umm al-Mu'minin Sawda bint Zam'a ibn Qays al-Amiriyya; among the first emigrant women to Abyssinia with her husband al-Sakran ibn Amr — when the two returned to Mecca he died, and the Prophet married her in Shawwal of year ten of the prophethood, after Khadija's death. {cite:mubarakpuri-raheeq}
+um al-Mu'minin Sawda bint Zam'ah ibn Qays al-Amiriyah; salah satu wanita pertama yang bermigrasi ke Abyssinia bersama suaminya al-Sukran ibn Amr. Ketika mereka kembali ke Mekah, dia wafat untuknya, dan Nabi menikahinya pada Shawwal tahun kesepuluh kenabian setelah kematian Khadijah. {cite:mubarakpuri-raheeq}
 
-She was the first woman to enter the Prophet's house after Khadija, taking care of his daughters and his household; she lived until the caliphate of Umar or of Mu'awiya, and gave her day to A'isha when she grew old. {cite:mubarakpuri-raheeq}
+Dia adalah wanita pertama yang masuk ke rumah tangga Nabi setelah Khadijah, mendukung putri-putrinya dan merawat rumah tangganya, hidup hingga kekhalifahan Umar atau Muawiyah, dan dia mendedikasikan hari itu kepada Aisha ketika dia menjadi seorang wanita. {cite:mubarakpuri-raheeq}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasinya sebagai Amiri Quraisy, salah satu Ibu Orang Beriman. Dia menikahinya sebelum Nabi, Al-Sadran ibn Amr, yang meninggal karenanya. Nabi menikahinya, dan dia adalah wanita pertama yang dinikahinya setelah Khadijah. Dia menyebutkan bahwa dia takut dia akan menceraikannya, sehingga dia mendedikasikan harinya untuk Aisha. Dia mencatat kematiannya pada tahun 54 {cite:islamenc 108/10194}.
 
 ## For Sprouts
-Sawda bint Zam'a, Mother of the Believers, one of the first women to migrate to Abyssinia; the Prophet married her in Shawwal of the prophethood's tenth year after Khadija's death, the first woman to enter his house after her.
+Sawda bint Zam'a, Ibu Kaum Beriman, adalah salah satu wanita pertama yang berimigrasi ke Abyssinia; Nabi menikahinya pada Shawwal tahun kesepuluh kenabian setelah kematian Khadijah, menjadikannya wanita pertama yang masuk ke rumah tangganya setelahnya.
 
 ## For Explorers
-Sawda bint Zam'a ibn Qays al-Amiriyya, Mother of the Believers; one of the first migrants to Abyssinia with her husband al-Sakran ibn Amr, who died after they returned to Mecca. The Prophet married her in Shawwal of the prophethood's tenth year after Khadija's death. She was the first woman to enter the Prophet's house after Khadija, looking after his daughters and his household; she lived until Umar's or Mu'awiya's caliphate, and gave her day to Aisha when she grew old.
+Sawda bint Zam'ah ibn Qays al-Amiriyyah, Ibu para Mukmin, adalah salah satu wanita pertama yang bermigrasi ke Abyssinia bersama suaminya al-Sukran ibn Amr. Ketika mereka kembali ke Mekah, ia wafat untuknya, dan Nabi menikahinya pada Shawwal tahun kesepuluh kenabian setelah Khadijah wafat. Ia adalah wanita pertama yang masuk ke rumah Nabi setelah Khadijah, merawat putri-putrinya, dan hidup hingga kekhalifahan Umar atau Muawiyah, dan ia mendedikasikan harinya untuk Aisha ketika ia menjadi budak.
 
 ## For Scholars
-Sawda bint Zam'a ibn Qays al-Amiriyya, Mother of the Believers; one of the first migrants to Abyssinia with her husband al-Sakran ibn Amr, who died after they returned to Mecca. The Prophet married her in Shawwal of the prophethood's tenth year after Khadija's death. She was the first woman to enter the Prophet's house after Khadija, looking after his daughters and his household; she lived until Umar's or Mu'awiya's caliphate, and gave her day to Aisha when she grew old.
+Sawda bint Zam'ah ibn Qays al-Amiriyah, Ibu Kaum Beriman, adalah salah satu imigran pertama ke Abyssinia bersama suaminya al-Sukran ibn Amr. Ketika mereka kembali ke Mekah, ia wafat untuknya, dan Nabi menikahinya pada Shawwal tahun kesepuluh kenabian setelah Khadijah wafat. Ia adalah wanita pertama yang masuk ke rumah Nabi setelah Khadijah, merawat putri-putrinya, dan hidup hingga kekhalifahan Umar atau Muawiyah, serta diberikan kepada Aisha ketika ia menjadi seorang wanita.
 
-## In Mustafa Hosny's programme 'Ahl al-Janna'
-[[person/mustafa-hosny|Mustafa Hosny]] mentions Sawda bint Zam'a in the fourteenth episode of his programme [[work/ahl-al-jannah|'Ahl al-Janna']], on soundness of heart: when the Prophet married Aisha in Medina and she saw the love between them, he says, she gave up her night to Aisha, and he makes this a picture of a heart free of envy. {cite:assabile-mustafa-hosny ahl-al-jannah/ep14 00:05:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep14 00:05:30}
+## Di program Mostafa Hosni "People of Paradise"
+Sebutan [[person/mustafa-hosny|Mostafa Hosni]] Souda bint Zam'a di episode keempat belas programnya [[work/ahl-al-jannah|"Orang-Orang Surga"]], mengenai kewarasan payudara: Dikatakan bahwa ketika Nabi menikahi Aisha di Madinah dan ia melihat cinta di antara mereka, ia menyerahkan malamnya kepada Aisha, menjadikan ini gambaran tentang kewarasan payudara. {cite:assabile-mustafa-hosny ahl-al-jannah/ep14 00:05:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep14 00:05:30}
 
 ## In The Oxford Dictionary of Islam
-The Oxford Dictionary of Islam lists Sawda bint Zama (died 674) among the wives of the Prophet Muhammad, as the second. It says she went with her first husband to Abyssinia, that he died in Mecca once they had come back, and that in Abyssinia she saw in a vision that she would marry the Prophet. She became his wife, it says, shortly after the death of Khadija (620) and later emigrated to Medina. {cite:oxford-dictionary-of-islam e2116}
+Oxford Dictionary of Islam menyebutkan Sawda bint Zam'a (wafat 674), istri kedua Nabi Muhammad. Ia mengatakan bahwa Sawda bin Zam'a bermigrasi ke Abyssinia bersama suami pertamanya, yang meninggal di Mekah setelah mereka kembali, dan bahwa ia melihat di Abyssinia sebuah visi tentang pernikahannya di masa depan dengan Nabi. Ia mengatakan bahwa ia menjadi istrinya tak lama setelah kematian Khadijah (620), lalu bermigrasi ke Madinah. {cite:oxford-dictionary-of-islam e2116}

@@ -2,11 +2,12 @@
 id: person/umm-ziyad-al-ashjaiyya
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umm-ziyad-al-ashjaiyya.md}
 ---
 
-## Summary
-[[person/umm-ziyad-al-ashjaiyya|Umm Ziyad]] al-Ashja'iyya. Rafi' ibn Salama ibn Ziyad al-Ashja'i related her hadith from Hashraj ibn Ziyad al-Ashja'i from his grandmother, his father's mother {cite:ibn-hajar-isaba p. 2000}.
+## Ringkasan
+[[person/umm-ziyad-al-ashjaiyya|Um Ziad]] Al-Ashjiyyah. Rifa' ibn Salama ibn Ziyad al-Ashja'i menceritakan hadits dari Hasraj ibn Ziyad al-Ash'ali dari neneknya, ibu dari ayahnya. {cite:ibn-hajar-isaba p. 2000}.
 
-## Going out to Khaybar
-She went out with the Prophet on the [[event/battle-of-khaybar|Khaybar campaign]], the sixth of six women; it reached the Prophet and he sent for them and said: "by whose leave did you women go out?" — they saw anger in his face — they said: "we went out with medicine to treat the wounded, handing arrows and pouring sawiq" — and in the hadith he allotted them shares of the dates. Abu Dawud, al-Nasa'i and Ibn Abi Asim narrate it {cite:ibn-hajar-isaba p. 2000}.
+## Keberangkatan ke Khybar
+Saya pergi bersama koran Al-Nabi di [[event/battle-of-khaybar|Kampanye Khaybar]], yang keenam dari enam wanita; teks itu sampai kepada Nabi, yang mengirim surat kepada mereka dan berkata: "Dengan izin dari siapa kalian wanita keluar?" — Mereka melihat kemarahan di wajahnya — mereka berkata: "Kami pergi membawa obat untuk merawat yang terluka, dan kami memberikan panah serta menyiapkan saqq" — dan dalam hadits itu, dia menyebutnya dengan bagian kurma. Ini diceritakan oleh Abu Dawood, An-Nasa'i, dan Ibn Abi Asim {cite:ibn-hajar-isaba p. 2000}.

@@ -2,14 +2,14 @@
 id: work/quran-liberation-and-pluralism
 lang: en
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art1b"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art1b", source: "content/ar/work/quran-liberation-and-pluralism.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/quran-liberation-and-pluralism.md}
 ---
-## Summary
+## Ringkasan
 
-*Qur'an, Liberation and Pluralism: An Islamic Perspective of Interreligious Solidarity Against Oppression* is a book by Farid Esack, published by Oneworld in Oxford on 1 February 1997 in 280 pages. {cite:openlibrary-quran-liberation-pluralism-1997} The lending-library record gives the places of publication as Oxford and Rockport, Massachusetts. {cite:archive-org-quran-liberation-pluralism-1997}
+*Al-Quran, Pembebasan, dan Pluralisme: Perspektif Islam tentang Solidaritas Antaragama Melawan Penindasan* adalah sebuah buku karya Fareed Isaac, diterbitkan oleh One World di Oxford pada 1 Februari 1997, dalam 280 halaman. {cite:openlibrary-quran-liberation-pluralism-1997} Catatan perpustakaan pinjaman menyebutkan lokasi penerbitan seperti Oxford dan Rockport, Massachusetts. {cite:archive-org-quran-liberation-pluralism-1997}
 
 ## Publication and editions
 
-The record files the book under the subjects Qur'an, Islam and Apartheid, and notes a bibliography on pages 273–282 and an index. {cite:archive-org-quran-liberation-pluralism-1997} The Open Library record adds further subjects, among them the religious aspects of apartheid, interfaith relations and Muslims in Africa. {cite:openlibrary-quran-liberation-pluralism-1997}
+Register tersebut mengklasifikasikan buku ini ke bawah topik seperti Al-Quran, Islam, dan apartheid, serta mencantumkan referensi pada halaman 273–282 dan indeksnya. {cite:archive-org-quran-liberation-pluralism-1997} Open Library Register menambahkan topik lain, termasuk aspek agama dari apartheid, hubungan antaragama, dan Muslim di Afrika. {cite:openlibrary-quran-liberation-pluralism-1997}

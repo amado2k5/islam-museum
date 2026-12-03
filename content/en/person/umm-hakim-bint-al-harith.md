@@ -2,14 +2,18 @@
 id: person/umm-hakim-bint-al-harith
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umm-hakim-bint-al-harith.md}
 ---
 
-## Summary
-[[person/umm-hakim-bint-al-harith|Umm Hakim]] bint al-Harith ibn Hisham ibn al-Mughira al-Makhzumiyya, wife of [[person/ikrima-ibn-abi-jahl|Ikrima ibn Abi Jahl]] {cite:ibn-hajar-isaba p. 1992}.
+## Ringkasan
+[[person/umm-hakim-bint-al-harith|um Hakim]] Bint al-Harith ibn Hisham ibn al-Mughira al-Makhzumiyya, suami [[person/ikrima-ibn-abi-jahl|Ikrimah ibn Abi Jahl]] {cite:ibn-hajar-isaba p.1992}.
 
-## Her Islam and her seeking safety for her husband
-Abu Umar said: she was present on the day of Uhud as an unbeliever, then became Muslim at the [[event/conquest-of-mecca|conquest]]. Her husband had fled to Yemen, so she went after him with the Prophet's leave, attended with her and became Muslim {cite:ibn-hajar-isaba p. 1992}. In Ibn Manda's account from Urwa: Umm Hakim bint al-Harith was with Ikrima, and Fakhita bint al-Walid ibn al-Mughira was with Safwan ibn Umayya — both became Muslim, and Umm Hakim asked safety for Ikrima and the Prophet granted it {cite:ibn-hajar-isaba p. 1992}. Musa ibn Uqba mentions from al-Zuhri that she became Muslim on the conquest day, asked the Prophet's leave to seek her husband, and he granted it and gave him safety {cite:ibn-hajar-isaba p. 1992}.
+## Islam dan kesetiaannya kepada suami
+Abu Umar berkata: Saya datang pada Hari Uhud sebagai orang kafir, lalu saya memeluk Islam pada [[event/conquest-of-mecca|Al-Fath]], dan suaminya telah melarikan diri ke Yaman, jadi dia pergi kepadanya dengan izin Nabi, dan dia ikut bersamanya dan memeluk Islam {cite:ibn-hajar-isaba p.1992}. Dalam kisah Ibn Mandah dari Urwah: um Hakim bint al-Harith bersama Ikrimah, dan Fakhita bint al-Walid ibn al-Mughira bersama Safwan ibn Umayyah. Mereka berdua memeluk Islam, dan um Hakim mempercayakan perlindungan kepada Ikrimah, tetapi Nabi memberinya perlindungan {cite:ibn-hajar-isaba p.1992}. Musa ibn Uqbah menyebutkan dari Al-Zuhri bahwa ia memeluk Islam pada hari penaklukan dan meminta izin Nabi untuk meminta suaminya, sehingga Nabi memberinya izin dan memberikan keselamatan. {cite:ibn-hajar-isaba p.1992}.
 
-## Marj al-Saffar
-She went out with her husband to the Byzantines' campaign and he was martyred; [[person/khalid-ibn-said-ibn-al-as|Khalid ibn Sa'id ibn al-As]] married her. On the eve of the battle of Marj al-Saffar he wished to consummate the marriage; she said: "if only you would wait until God routs these hosts" — he said: "my soul tells me I shall be killed" — she said: "then go ahead". He celebrated the wedding at al-Qantara — she became known for it, and it was called "Umm Hakim's bridge" {cite:ibn-hajar-isaba p. 1992}. In the morning he held the wedding feast; they had not finished eating when the Byzantines came on them. Fighting broke out, Khalid was martyred, and Umm Hakim wrapped her garments and fought — killing seven of the Byzantines with the tent-post of the tent in which Khalid had wed her {cite:ibn-hajar-isaba p. 1992}.
+## Padang Nol
+Dia pergi bersama suaminya dalam invasi Romawi, di mana suaminya menjadi martir, sehingga suaminya menikah dengannya [[person/khalid-ibn-said-ibn-al-as|Khalid bin Saeed bin Al As]] Ketika Pertempuran Marj al-Safar terjadi, dia ingin ikut bersamanya, tetapi dia berkata: "Jika kamu menunda sampai Tuhan mengalahkan kerumunan ini." Dia berkata: "Jiwaku berkata bahwa aku akan dibunuh." Dia berkata: "Di bawahmu." Jadi aku menikahinya di jembatan, dan dia kemudian dikenali olehnya. Dia diberitahu, "Jembatan um Hakim." {cite:ibn-hajar-isaba p.1992}. Kemudian pagi tiba, dan ia kesakitan dan tidak menghabiskan makanannya sampai orang Romawi tiba di mereka. Pertempuran pun pecah, dan Khalid menjadi syahid. um Hakim mengikat pakaiannya dan bertempur, membunuhnya di Pilar Fustat, tempat Khalid menikahi tujuh orang Romawi {cite:ibn-hajar-isaba p.1992}.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasi um Hakim bint al-Harith ibn Hisham al-Makhzumiyyah sebagai sahabat yang datang pada Hari Uhud bersama para musyrik dan kemudian memeluk Islam pada hari penaklukan Mekah. Kartu tersebut menyebutkan bahwa suaminya Ikrimah ibn Abi Jahl melarikan diri ke Yaman, di mana dia pergi kepadanya dengan izin Nabi dan menerima Islam. Kemudian dia ikut bersamanya dalam invasi Romawi dan menjadi syahid. Khalid ibn Sa'id ibn al-As menikahinya tak lama sebelum Pertempuran Marj al-Safar di selatan Damaskus. Ketika dia menjadi syahid di sana, dia bertempur di sebuah jembatan yang kemudian disebut Jembatan um Hakim dan membunuh tujuh tentara Romawi di Kolom Fustat. Ini diperkirakan berasal dari tahun 14 {cite:islamenc 108/10162}.

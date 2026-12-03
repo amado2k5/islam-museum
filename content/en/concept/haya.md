@@ -2,31 +2,35 @@
 id: concept/haya
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/haya.md}
 ---
 
-## Overview
-Haya is the disposition that restrains from the disgraceful; Bukhari gives it a chapter 'haya is part of faith' {cite:sahih-al-bukhari}.
+## Ringkasan
+Kesederhanaan adalah sifat yang mendorong untuk meninggalkan yang jelek; Al-Bukhari menetapkan bab "Kerendahan hati adalah bagian dari iman." {cite:sahih-al-bukhari}.
 
 ## In the sources
-Bukhari's chapter collects the hadiths on haya, and the encyclopedia treats the rulings connected to it and what is taken out of modesty {cite:sahih-al-bukhari} {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
+Al-Bukhari menceritakan dalam bab tentang kesederhanaan dari iman hadits-hadits yang terkandung di dalamnya, dan ensiklopedia membahas putusan yang berkaitan dengan kesopanan dan apa yang harus diambil {cite:sahih-al-bukhari} {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 7)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 7)
 
-The Sheikh distinguishes between a poet who served Islam and one who did not, and says the gap between them is wide {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:23:00}. He recalls Umm Sulaym's words to Abu Talha as an example of modesty, and says he wants women to keep their modesty and the new generation to grow up with it {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:23:00}.
+Sheikh membedakan antara penyair yang melayani Islam dan penyair yang tidak melayani, dan melihat bahwa perbedaan di antara keduanya sangat besar {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:23:00}. Ia mengutip sikap um Sulaym terhadap Abu Talha sebagai contoh kesopanan, dan ia ingin perempuan mempertahankan kesopanan mereka serta generasi baru tumbuh dengan kesopanan itu {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:23:00}.
 
-The Sheikh says that modesty shows in how people deal with one another, that a woman's voice is not awra, and that when the imam errs in prayer the men say Subhan Allah while the women clap {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:23:30}.
+Sheikh mengatakan bahwa kesopanan terlihat dalam interaksi, dan suara wanita bukanlah 'awrah (bagian pribadi), dan jika imam salah dalam shalat, pria mengucapkan 'Subhanallah' dan wanita bertepuk tangan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:23:30}.
 
-He regards the clapping in this case as a door of modesty rather than a way of erasing the woman, so that women keep their modesty by it {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:24:00}. He relates that last year an imam in one mosque made a mistake in his recitation (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:24:00}.
+Ia percaya bahwa tepuk tangan dalam kasus ini adalah bentuk kesopanan, bukan penghapusan kehadiran perempuan, dan perempuan dengan demikian menjaga kesopanan mereka {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:24:00}. Diceritakan bahwa seorang imam di salah satu masjid melakukan kesalahan dalam membaca tahun lalu (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:24:00}.
 
-The Sheikh says that modesty is not merely a matter of the face or of lowering the eyes to the ground, which is one of its forms, and that its forms are many {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:26:00}. He gives the example of a wife whose husband's family visit her: she receives them well and honours his mother, who bore him and lived with him for many years, and he counts this as her modesty towards her husband {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:26:00}.
+Sheikh mengatakan bahwa kesopanan bukan hanya penampilan wajah atau tatapan yang jatuh ke tanah; ini adalah salah satu bentuk di antara bentuknya, dan bentuknya banyak {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:26:00}. Ia memberikan contoh seorang istri yang dikunjungi oleh keluarga suaminya, yang menerima mereka dengan baik dan menghormati ibunya yang melahirkannya dan tinggal bersamanya selama bertahun-tahun, yang dianggap sebagai rasa rendah hati baginya terhadap suaminya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:26:00}.
 
-He counts it as modesty when a woman holds her tongue towards her husband's father, brother and sister {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:26:30}. The Sheikh asks whether religion is only hijab, niqab, a beard and a short robe, and says these are the last page in the book of reform {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:26:30}.
+Seorang wanita dianggap sopan untuk menahan diri dari ayah, saudara laki-laki, dan saudara perempuan suaminya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:26:30}. Sheikh bertanya: Apakah agama hanya hijab, niqab, janggut, dan jubah pendek? Dia mengatakan ini adalah halaman terakhir dalam buku reformasi {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:26:30}.
 
-He says that every religion has a defining character, and that the character of Islam is modesty {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:27:00}. He holds that the worst thing we have is resisting information, and he criticises those who cling to the view of a single scholar and accept no other, like villagers who follow only their own imam {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:27:00}.
+Ia mengatakan bahwa setiap agama memiliki karakteristiknya, dan Islam memiliki karakter, {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:27:00}. Ia percaya bahwa hal terburuk yang kita miliki adalah perlawanan terhadap informasi, dan ia mengkritik mereka yang berpegang pada pendapat satu ulama dan menerima yang lain, seperti penduduk desa yang hanya menerima pendapat Imam mereka {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:27:00}.
 
 :::perspectives
-- **Sunni view (not yet sourced)**: Not yet sourced.
-- **The speaker's view (rant)**: The Sheikh holds that resisting information is among the worst faults, and he criticises those who cling to the view of one scholar in their village {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:27:00}.
-- **Academic and other views (not yet sourced)**: Not yet sourced.
+- **Ahl al-Sunnah (belum diatribusikan)**: Belum diatribusikan.
+- **Pendapat Sheikh Omar Abdel Kafi (pendapat pribadi)**: Sheikh percaya bahwa menolak informasi adalah salah satu hal terburuk yang menimpa orang-orang, dan ia mengkritik mereka yang mengikuti pendapat satu cendekiawan di desanya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:27:00}.
+- **Pendapat akademik atau lainnya (belum dikutip)**: Belum dikutip.
 :::
+
+## In the Encyclopedia of Islamic Content
+Kartu rasa malu dianggap sebagai salah satu cabang iman dan etika Islam, menjadikannya dasar akal sehat dan penanaman kebaikan. Kartu ini mendefinisikan kebenarannya sebagai sifat yang mendorong menghindari kejahatan dan mencegah kelalaian terhadap pemilik yang benar. Ingatlah bahwa dia termasuk salah satu moral Nabi yang paling menonjol. {cite:islamenc 114/22437}

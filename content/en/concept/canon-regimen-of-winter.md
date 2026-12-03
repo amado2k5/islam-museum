@@ -2,13 +2,14 @@
 id: concept/canon-regimen-of-winter
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-regimen-of-winter.md}
 ---
-## Summary
-In winter Ibn Sina increases toil and generosity of food; for a southerner exercise is raised and food reduced, winter bread is made of stronger wheat than summer bread, and vegetables such as cabbage, chard and celery are taken {cite:canon-ibn-sina-print-v1 pp.258-259}.
+## Ringkasan
+Di musim dingin, satu tahun kerja keras dan kemurahan makanan meningkat; bagi orang Selatan, mereka beraktivitas dan mengurangi konsumsi makanan. Roti musim dingin dibuat dari gandum yang lebih kuat daripada roti musim panas, dan sayuran seperti kubis, daging, dan seledri dimakan {cite:canon-ibn-sina-print-v1 pp.258-259}.
 
-## Toil and bread
-In winter toil is increased and food is spread generously, unless the person is a southerner, in which case exercise is increased and food reduced; the wheat of winter bread should be stronger and more compact than that of summer bread, and meats and roasts follow the same measure {cite:canon-ibn-sina-print-v1 p.258}.
+## Pekerjaan dan Pemanggang
+Di musim dingin, usaha meningkat dan makanan didistribusikan dengan melimpah, kecuali orang tersebut berasal dari selatan. Dalam kasus ini, olahraga meningkat dan makanan berkurang; gandum roti musim dingin harus lebih kuat dan lebih padat daripada gandum roti musim panas, dan daging serta panggangan harus diukur sama {cite:canon-ibn-sina-print-v1 p.258}.
 
-## Vegetables
-His vegetables are such as cabbage, chard and celery, and the text names with them qatf, yamaniyya, purslane and chicory {cite:canon-ibn-sina-print-v1 p.258}.
+## Sayuran
+Sayurannya meliputi kubis, chard, dan seledri, serta nama-nama teksnya meliputi memetik, Yaman, porselen, dan dandelion. {cite:canon-ibn-sina-print-v1 p.258}.

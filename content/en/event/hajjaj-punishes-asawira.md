@@ -2,12 +2,13 @@
 id: event/hajjaj-punishes-asawira
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/hajjaj-punishes-asawira.md}
 ---
 ## Overview
-The source reports that the Asawira (Persian cavalry in Muslim service) did not fight with the Muslims at the Battle of the Camel or at Siffin, nor in any of their wars until the day of Mas'ud. They did fight after it at al-Rabadha, and took part in the affair of Ibn al-Ash'ath with [[person/al-hajjaj-ibn-yusuf|al-Hajjaj]]. {cite:futuh-buldan-maarif-1407}
+Sumber menyebutkan bahwa 'Asiwirah (ksatria Persia yang melayani Muslim) tidak bertempur bersama Muslim dalam Pertempuran Unta atau Siffin, maupun dalam perang mereka hingga hari Mas'ud. Mereka kemudian bertempur di Rabada dan ikut serta dalam perjuangan Ibn al-As'ath dengan [[person/al-hajjaj-ibn-yusuf|Peziarah]]. {cite:futuh-buldan-maarif-1407}
 
-## The punishment
-Al-Hajjaj demolished the houses of the [[group/asawira|Asawira]], cut their stipends, and expelled some of them. He said to them, according to the source: "It was in your agreement that you would not help one another against us." This took place in [[place/basra|Basra]]. {cite:futuh-buldan-maarif-1407}
+## Hukuman
+Pembongkaran Rumah Peziarah [[group/asawira|Essaouira]], memotong gaji mereka, dan memberhentikan beberapa dari mereka. Ia mengatakan kepada mereka, menurut sumber: "Itu adalah kesepakatan kalian untuk tidak saling membantu melawan kami." Hal ini terjadi pada [[place/basra|Basra]]. {cite:futuh-buldan-maarif-1407}
 
-What is not covered here: the date of the event is not fixed; an additional source is needed.
+Kecuali dibahas di sini: tanggal acara tidak tetap; sumber tambahan diperlukan.

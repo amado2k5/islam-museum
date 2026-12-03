@@ -2,120 +2,121 @@
 id: job/faqih
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/job/faqih.md}
 ---
-## Summary
-The jurist (*faqih*) is the scholar of the practical rules of the sharia. He derives a rule from its sources, or takes it from an accepted school, and then gives opinions and teaches. The Turkish encyclopaedia gives two definitions of *fiqh*: Abu Hanifa's, as knowing what one owes and what one is owed, and the Shafi'i definition, as knowledge of the practical rules derived from their detailed proofs. {cite:tdv-fikih p.1-14} {cite:tdv-fakih p.126-127}
+## Ringkasan
+Ahli hukum adalah orang yang mengetahui putusan praktis Syariah, mendapatkannya dari bukti-buktinya atau memindahkannya dari aliran yang reliatik, lalu mengeluarkan fatwa dan mengajarkannya. Ensiklopedia menyebutkan dua definisi fiqhologi: bahwa Abu Hanifa mendefinisikannya sebagai pengetahuan seseorang tentang apa yang ia miliki dan apa yang ia miliki, dan bahwa Syafi'i mendefinisikannya sebagai pengetahuan tentang putusan praktis yang diperoleh dari bukti rinci mereka. {cite:tdv-fikih p.1-14} {cite:tdv-fakih p.126-127}
 
-Scholars of legal theory used the word *faqih* to mean *mujtahid*, so a man who had not exercised independent judgement was not called a faqih in their usage, but a *muqallid*, one who passes on and gives the rulings of the mujtahids. In later centuries the word came to be used for anyone who knew his school's law and gave opinions from it without ijtihad. {cite:tdv-fakih p.126-127}
+Para sarjana prinsip menggunakan istilah 'faqih' untuk berarti mujtahid; seseorang yang tidak melakukan ijtihad tidak disebut ahli hukum, melainkan pengikut yang menyampaikan apa yang dikatakan mujtahid dan mengeluarkan fatwa. Pada abad-abad berikutnya, istilah 'faqih' menjadi umum untuk seseorang yang menghafal yurisprudensi sekolahnya dan mengeluarkan fatwa tanpa ijtihad. {cite:tdv-fakih p.126-127}
 
-## Meaning
-The root occurs about twenty times in the Qur'an, mostly in the sense of understanding and grasping, and once in connection with religion, meaning knowledge of religion. {cite:tdv-fakih p.126-127} In hadith the *faqih* is a description of a scholar of religion, and the traditions describe him as one who is detached from the world, fears God, is patient and calm, and does not make people despair of God's mercy. The description joins learning with conduct. {cite:tdv-fakih p.126-127}
+## Makna
+Kata asli muncul dalam Al-Qur'an sekitar dua puluh kali, sebagian besar dalam arti pemahaman dan persepsi, dan di satu tempat dikaitkan dengan agama dalam arti pengetahuan agama. {cite:tdv-fakih p.126-127} Dalam hadis, ahli hukum menggambarkan seorang ulama agama, dan hadis menggambarkannya sebagai pertapa di dunia ini, takut kepada Tuhan, sabar dan tenang, serta tidak membuat orang putus asa atas rahmat Tuhan. Dengan demikian, deskripsi ini menggabungkan pengetahuan dan karakter. {cite:tdv-fakih p.126-127}
 
-The entry says that *fiqh* first meant understanding of religion in general, covering belief, conduct and rules. The name stayed with the science of practical rules after belief and ethics had their own sciences. The narrower technical sense became settled in the following centuries. {cite:tdv-fikih p.1-14}
+Ensiklopedia menyebutkan bahwa hukum awalnya adalah pemahaman tentang agama secara umum, mencakup kepercayaan, etika, dan keputusan, kemudian namanya tetap digunakan untuk ilmu tentang aturan praktis setelah kredo memperoleh ilmu dan etika khususnya sendiri. Makna sempit ini tetap mapan di abad-abad berikutnya. {cite:tdv-fikih p.1-14}
 
-## Origins
-The entry treats revelation as the source of law: the Qur'an and the Sunna supplied the material from which jurists drew their rulings, followed by the opinions and efforts of the Companions. It names gradualness, facility and abrogation as features of the Prophet's period. {cite:tdv-fikih p.1-14}
+## Asal Usul
+Ensiklopedia menganggap wahyu sebagai dasar fiqhologi; Al-Qur'an dan Sunnah adalah bahan dari mana para ahli hukum mengambil keputusan mereka, diikuti oleh pendapat dan ijtihad para Sahabat. Ia menyebutkan bahwa di antara ciri khas era Nabi adalah pendekatan bertahap dalam legislasi, fasilitasi, dan pembatalan. {cite:tdv-fikih p.1-14}
 
-Among the Companions known for giving opinions were Abu Bakr, Umar, Uthman, Ali, Zayd ibn Thabit, Aisha, Ibn Umar and Abu Hurayra in Medina, and Ibn Mas'ud in Kufa. Each region had its own jurists from among these and their students, who relied on what the Companions had transmitted and on local custom. {cite:tdv-fikih p.1-14}
+Pada masa para Sahabat, ia menjadi terkenal karena mengeluarkan fatwa, termasuk Abu Bakr, Umar, Uthman, Ali, Zayd ibn Thabit, Aisha, Ibn Umar, dan Abu Huraira di Madinah, serta Ibn Mas'ud di Kufa. Setiap wilayah memiliki ahli hukum sendiri dari antara mereka dan murid-muridnya, yang mengeluarkan fatwa berdasarkan pengetahuan para Sahabat dan adat lokal. {cite:tdv-fikih p.1-14}
 
-## The Umayyad period: Medina and Iraq
-The Umayyad period, in the entry's account, began with Hasan's withdrawal from the caliphate in favour of Mu'awiya and lasted until 132 AH (750 CE). In these decades most Companions died and knowledge passed to the Successors. Fabricated hadiths appeared, and there were departures from the public law. {cite:tdv-fikih p.1-14}
+## Era Umayyah, Madinah, dan Irak
+Menurut ensiklopedia, era Umayyah dimulai dengan al-Hasan turun tahta dari kekhalifahan kepada Muawiya dan berlangsung hingga tahun 132 H (750 M). Pada era ini, sebagian besar Sahabat meninggal, pengetahuan diwariskan kepada para pengikut, hadits palsu muncul, dan penyimpangan dalam hukum umum muncul. {cite:tdv-fikih p.1-14}
 
-Jurists divided into two main schools: the Hijaz, meaning Medina, and Iraq, meaning Kufa. The Medinans treated the practice of their city as the living Sunna, and did not accept Kufan or Syrian reports unless a scholar of Medina confirmed them. The Kufans leaned more on opinion, had fewer hadiths, and were stricter in checking them. {cite:tdv-fikih p.1-14}
+Para ahli hukum dibagi menjadi dua aliran utama: mazhab Hijaz yang berarti Madinah, dan aliran Irak, yaitu Kufa. Orang-orang Madinah mengandalkan praktik rakyatnya sebagai Sunnah yang hidup, dan mereka tidak menerima narasi Kufan atau Levant kecuali didukung oleh ulama dari kalangan mereka sendiri. Orang-orang Kufa lebih mengandalkan pendapat, dan mereka memiliki sedikit hadits, sehingga mereka sangat ketat dalam mengamatinya. {cite:tdv-fikih p.1-14}
 
-Jurists of that generation included Sa'id ibn al-Musayyab, Urwa ibn al-Zubayr, al-Qasim ibn Muhammad, al-Zuhri and Rabi'at al-Ra'y in Medina; Alqama, al-Nakha'i and Hammad ibn Abi Sulayman in Kufa; al-Hasan al-Basri and Ibn Sirin in Basra; Ata and Mujahid in Mecca; Makhul in Syria; and al-Layth ibn Sa'd in Egypt. {cite:tdv-fikih p.1-14}
+Di antara para ahli hukum Madinah dalam kelas tersebut adalah Sa'id ibn al-Musayyib, Urwah ibn al-Zubayr, al-Qasim ibn Muhammad, al-Zuhri, dan Rabi'ah al-Ra'i; dari Kufa, Alqama, al-Nakha'i, Hammad ibn Abi Sulayman; dari Basra, al-Hasan al-Basri dan Ibn Sirin; dari Mekah, Ata dan Mujahid; dari Levant; dari Levant; dan dari Mesir, al-Layth ibn Sa'd. {cite:tdv-fikih p.1-14}
 
-In the period that followed came jurists to whom the schools were attributed afterwards, among them [[person/malik-ibn-anas|Malik ibn Anas]] in Medina and [[person/abu-hanifa|Abu Hanifa]] in Iraq. The entry says that Ibn Khaldun takes the Hijazis as people of transmission and hadith, with Malik as their imam, and the Iraqis as people of opinion, with Abu Hanifa as theirs, and that al-Shafi'i combined the two methods, drawing on both. {cite:tdv-fikih p.1-14}
+Pada periode berikutnya, para ahli hukum yang kemudian dianggap sebagai pemikiran, termasuk [[person/malik-ibn-anas|Malik ibn Anas]] Di kota dan [[person/abu-hanifa|Abu Hanifa]] di Irak. Ensiklopedia menyebutkan bahwa Ibn Khaldun menganggap orang-orang Hijaz sebagai orang-orang tradisi dan hadis, dengan Malik sebagai imam mereka, rakyat Irak sebagai orang beropini, dan imam mereka adalah Abu Hanifa. Al-Shafi'i menggabungkan kedua jalan tersebut dan mendapat manfaat dari keduanya. {cite:tdv-fikih p.1-14}
 
-## The Abbasid period and codification
-The Abbasids claimed to revive the age of the Rashidun caliphs, and rewarded scholars who did not oppose their policy. The entry says al-Mansur had [[person/abu-hanifa|Abu Hanifa]] flogged because he refused a public post and secretly supported the opposition, and that Harun al-Rashid placed [[person/abu-yusuf-al-qadi|Abu Yusuf]] at the head of the judiciary. {cite:tdv-fikih p.1-14}
+## Era Abbasiyah dan Blogging
+Abbasiyah mengklaim menghidupkan kembali era Khalifah yang Tepat dan memberi penghargaan kepada para ulama yang tidak menentang kebijakan mereka. Ensiklopedia menyebutkan bahwa al-Mansur dihancurkan [[person/abu-hanifa|Aba Hanifa]] Karena ia menahan diri dari jabatan umum dan diam-diam mendukung oposisi, Harun al-Rashid naik ke tampuk kekuasaan [[person/abu-yusuf-al-qadi|Aba Yusuf]] Kepresidenan Peradilan. {cite:tdv-fikih p.1-14}
 
-In this period the Sunnas were compiled and the six hadith books were written, and fiqh was set down in books that gathered the cases with their proofs. Surviving examples include Malik's *Muwatta'*, the *al-Mabsut* and *al-Athar* of Muhammad ibn al-Hasan al-Shaybani, Abu Yusuf's *al-Kharaj*, and al-Shafi'i's *al-Umm*. The entry says that six books of al-Shaybani are called the *zahir al-riwaya*, the earliest and most reliable sources of the Hanafis. {cite:tdv-fikih p.1-14} {cite:tdv-fikih p.14-22}
+Pada era ini, Sunnah dicatat dan enam kitab hadis disusun, serta fiqhubah dicatat dalam buku-buku yang mengumpulkan edisi dan buktinya. Di antara yang tersisa adalah Muwatta, Al-Mabsut dan Al-Athar karya Malik oleh Muhammad ibn al-Hasan al-Shaybani, al-Kharaj oleh Abu Yusuf, dan al-um oleh al-Shafi'i. Ensiklopedia menyebutkan bahwa enam kitab oleh al-Shaybani disebut 'Zahir al-Riwayya,' yang merupakan sumber Hanafi paling awal dan dapat dipercaya. {cite:tdv-fikih p.1-14} {cite:tdv-fikih p.14-22}
 
-Scholars of the period were sorted into four groups: extreme and moderate men of opinion, and extreme and moderate men of transmitted texts. The entry places Dawud al-Zahiri among the extreme men of transmitted texts. The four schools were not yet settled: the entry says that Muslims were not divided among four schools until the fourth century AH, and that many other schools existed. {cite:tdv-fikih p.1-14}
+Para sarjana pada masa itu mengklasifikasikan pendapat mereka ke dalam empat kategori: pemegang opini ekstremis dan moderat, serta ekstremis dan moderat dari tradisi. Ensiklopedia menyebutkan bahwa Dawood al-Zahiri termasuk yang paling ekstrem di antara orang-orang berpengaruh. Keempat aliran pemikiran tersebut belum ditetapkan, karena Muslim baru menganut empat aliran hingga abad keempat H, dan yurisprudensi memiliki banyak aliran lain. {cite:tdv-fikih p.1-14}
 
-## Taqlid and the schools
-The entry defines *madhhab* as a mujtahid's method and the rulings that follow from it. It arose in that sense first, and after the third century AH it turned into partisanship. Students and the public came to bind themselves to one mujtahid and treated his words as revelation; where a text disagreed, it was read as interpreted or abrogated. {cite:tdv-fikih p.1-14}
+## Tradisi dan doktrin
+Aliran pemikiran dalam mendefinisikan ensiklopedia adalah metode para ahli hukum dan cabang-cabang keputusannya. Pertama kali muncul dalam arti ini, tetapi setelah abad ketiga AH, ia menjadi bentuk fanatisme. Dengan demikian, para pelajar dan masyarakat umum mulai berpegang pada seorang ahli hukum tertentu dan menganggap pernyataannya sebagai wahyu; jika sebuah teks bertentangan, maka ia dianggap ditafsirkan atau dibatalkan. {cite:tdv-fikih p.1-14}
 
-The entry gives reasons why taqlid took root. The founders left senior pupils who were trusted and respected. Posts and endowments were given to followers of one school, so that rulers chose a school: the Seljuks favoured the Hanafis, and the Shafi'is were strengthened after Nizam al-Mulk. {cite:tdv-fikih p.1-14}
+Buku ini mencantumkan alasan konsolidasi peniruan: di antaranya adalah para imam sekolah meninggalkan murid-murid hebat yang mendapatkan kepercayaan dan rasa hormat, dan bahwa hak asuh serta pemberian diberikan kepada pengikut aliran tertentu, sehingga para sultan mulai memilih satu aliran, sama seperti Hanafi dipilih pada era Seljuk, dan ketika para Syafi'i diperkuat setelah sistem Mulk. {cite:tdv-fikih p.1-14}
 
-Partisanship also shaped the disputes. Views that forbade prayer behind a follower of another school spread, and there were riots between school groups in Baghdad, Rayy, Isfahan and Merv. The entry says that [[person/al-tabari|Ibn Jarir al-Tabari]] was stoned by the Hanbalis because he did not mention Ahmad ibn Hanbal in his book, and was buried at night. {cite:tdv-fikih p.1-14}
+Fanatisme juga memengaruhi perselisihan ini, karena pendapat yang melarang doa di belakang lawan dan pernikahan menyebar di antara orang-orang dari berbagai sekte. Terjadi pemberontakan di antara sekte-sekte di Baghdad, Rayy, Isfahan, dan Marw. Ensiklopedia tersebut menyebutkan bahwa [[person/al-tabari|Ibn Jarir al-Tabari]] Menurut Hanbal, ia dirajam karena Ahmad ibn Hanbal tidak disebutkan dalam bukunya, dan ia dimakamkan pada malam hari. {cite:tdv-fikih p.1-14}
 
-Once ijtihad had stopped, the schools worked by *takhrij* and *tarjih*. The *mukharrijun* drew the cause of a ruling from the imam's principles and applied it to new cases. The *murajjihun* compared the reports from the imam or his pupils and preferred the most reliable. The Hanafis distinguished the *zahir al-riwaya* from the rare reports, and the Shafi'is preferred the transmission of Rabi' ibn Sulayman al-Muradi to that of al-Muzani and other pupils of al-Shafi'i. {cite:tdv-fikih p.1-14}
+Di antara fungsi sekolah setelah gerakan ijtihad berhenti: asal-usul dan preferensi. Para ulama mengambil dari prinsip Imam alasan pemerintahan dan membandingkan isu baru berdasarkan prinsip tersebut, sementara yang lebih menguntungkan membedakan antara narasi dari Imam atau muridnya, lebih memilih yang paling dapat diandalkan. Ensiklopedia menyebutkan bahwa Hanafi membedakan antara makna nyata dari narasi dan kelangkaannya, dan bahwa para Syafi'i memberikan narasi Al-Rabi ibn Sulayman Al-Muradi dibandingkan Al-Muzani dan murid-murid Al-Shafi'i lainnya. {cite:tdv-fikih p.1-14}
 
-## Ijtihad and rank
-The entry defines *ijtihad* as the effort to reach a probable knowledge of a legal ruling from the text or, where there is no text, from other methods of deduction. It describes the process, where *fiqh* describes the result. Scholars of legal theory therefore distinguish ijtihad as an act from *fiqh* as a body of knowledge. {cite:tdv-fakih p.126-127} {cite:tdv-ictihad p.432-445}
+## Ijtihad dan Pangkat
+Ensiklopedia mendefinisikan ijtihad sebagai upaya untuk memperoleh pengetahuan spekulatif tentang suatu putusan hukum dari sebuah teks atau melalui metode deduksi ketika tidak ada teks. Dengan cara ini, ijtihad menggambarkan proses pencapaian, sedangkan yurisprudensi menggambarkan hasilnya. Karena alasan ini, beberapa ahli membedakan antara ijtihad dalam praktik dan yurisprudensi sebagai ilmu. {cite:tdv-fakih p.126-127} {cite:tdv-ictihad p.432-445}
 
-The mujtahid is divided into absolute and restricted. The absolute mujtahid can derive the rules of the whole sharia without binding himself to one imam's school. The restricted mujtahid (*muqayyad* or *muntasib*) follows his imam's principles and method of deduction and gives opinions within his school. {cite:tdv-ictihad p.432-445}
+Mujtahid dibagi menjadi mutlak dan terbatas. Mujtahid mutlak cocok untuk menurunkan semua aturan Syariah tanpa terikat oleh mazhab imam, sementara yang terbatas atau afiliasi mengikuti prinsip dan metode imamnya dalam deduksi dan mengeluarkan fatwa sesuai dengan alirannya. {cite:tdv-ictihad p.432-445}
 
-Among the Shafi'is and Hanbalis the restricted mujtahid has four tiers. The first follows the imam's method and calls to his school. The second derives proofs within the imam's principles; these are the *ashab al-wujuh*. The third knows the school's proofs and defends them without reaching the second tier. The fourth transmits the school, understands it, and is trusted in its transmission. {cite:tdv-ictihad p.432-445}
+Menurut Shafi'i dan Hanbali, mujtahid yang memenuhi syarat dibagi menjadi empat kategori: yang pertama adalah mereka yang mengikuti imam mereka di jalan dan memanggil sekolahnya; yang kedua adalah mereka yang mengambil bukti dalam batas prinsip imam mereka, yang merupakan orang-orang dari tokoh-tokoh terkemuka; ketiga adalah mereka yang mengetahui bukti aliran dan membelanya tanpa mencapai sumbernya; dan yang keempat adalah mereka yang meneruskan, memahami, dan mengandalkan doktrin aliran tersebut. {cite:tdv-ictihad p.432-445}
 
-The Hanafis have seven tiers of jurists: mujtahids in the sharia, mujtahids in the school, mujtahids in particular questions, the *ashab al-takhrij*, the *ashab al-tarjih*, the *ashab al-tamyiz*, and the pure *muqallids*. The other schools have five tiers: the absolute independent, the absolute attached, the restricted, those who prefer and explain within the school, and those who understand the school and transmit it correctly. {cite:tdv-fakih p.126-127}
+Menurut Hanafi, ada tujuh kelas ahli hukum: mereka yang mujtahid dalam Syariah, kemudian mereka yang tekun mengikuti aliran, kemudian mereka yang mengkhususkan diri dalam isu agama, kemudian mereka yang menafsirkan teks, kemudian mereka yang lebih suka, kemudian mereka yang membedakannya, dan kemudian peniru yang telah disucikan. Adapun aliran lain, mereka membagi menjadi lima: yang benar-benar independen, yang absolut berafiliasi, yang terbatas, yang lebih memilih dan memperjelas dalam sekolah, dan mereka yang memahami aliran serta menyampaikannya dengan benar. {cite:tdv-fakih p.126-127}
 
-From the fourth century AH the independent absolute ijtihad became rare and taqlid largely took its place. {cite:tdv-fikih p.1-14}
+Ijtihad independen dan absolut menjadi langka sejak abad keempat H, dan taqlid (tiruan) sebagian besar menggantikannya. {cite:tdv-fikih p.1-14}
 
-The entry reports that the idea of the "closing of the gate of ijtihad" appeared among some scholars in the late third and early fourth century AH. It does not know who first said it. It ties the closure to the formation of the schools and the spread of taqlid, to protecting judgement and fatwa from political use, and to fear of innovation in a corrupt age. {cite:tdv-ictihad p.432-445}
+Ensiklopedia menyebutkan bahwa gagasan "menutup pintu bagi ijtihad" muncul di kalangan beberapa sarjana pada akhir abad ketiga dan awal abad keempat AH, tetapi otoritas aslinya tidak diketahui, dan alasannya berkaitan dengan pembentukan aliran pemikiran, penyebaran peniruan, perlindungan peradilan dan fatwa dari politisasi, serta ketakutan akan inovasi di masa korupsi. {cite:tdv-ictihad p.432-445}
 
-From about the seventh century AH the need for absolute ijtihad returned to scholarly discussion, and in the nineteenth century reformers, among them Muhammad Abduh, called for ijtihad to be renewed. {cite:tdv-ictihad p.432-445}
+Sejak abad ketujuh H, kebutuhan akan ijtihad mutlak kembali ke perdebatan ilmiah, dan kemudian para reformis pada abad kesembilan belas, termasuk Muhammad Abduh, menyerukan pembaruan ijtihad. {cite:tdv-ictihad p.432-445}
 
-## The jurist and the judge
-The entry separates ijtihad, fatwa and judgement. Ijtihad is the theoretical effort and its method. Fatwa and judgement are the application of what jurists reached in practice, and the judiciary and fatwa had a formal institutional frame. {cite:tdv-ictihad p.432-445}
+## Ahli hukum dan hakim
+Ensiklopedia membedakan antara ijtihad, fatwa, dan yudikatif: ijtihad adalah pertimbangan teoretis dan metodologinya, sedangkan fatwa dan yudikatif adalah penerapan dari apa yang telah dicapai oleh para ahli hukum secara realitas, dan yudikatif serta fatwa memiliki kerangka kelembagaan resmi. {cite:tdv-ictihad p.432-445}
 
-The ideal was that a judge should be a mujtahid. From the period of the Successors that became rare. Judges who had not reached ijtihad were appointed, and were required not to go beyond the accepted opinions, so that judgement became a limited choice among what the school had accepted. {cite:tdv-ictihad p.432-445}
+Aturan awalnya adalah seorang hakim harus menjadi mujtahid, tetapi sejak zaman Tabi'in, hal ini menjadi jarang terjadi. Hakim yang tidak mencapai pangkat ijtihad diangkat, dan mereka diminta untuk tidak menyimpang dari pendapat yang diterima, sehingga peradilan menjadi pilihan terbatas di antara yang diadopsi oleh madhhab. {cite:tdv-ictihad p.432-445}
 
-In the early Abbasid period judges ruled by the school prevailing in their region. A litigant of another school was given a deputy from his own school to hear his case. {cite:tdv-fikih p.1-14}
+Pada era Abbasiyah awal, hakim memutuskan sesuai doktrin yang berlaku di setiap wilayah, dan siapa pun yang datang kepada hakim dari pihak yang bersengketa dari sekte lain akan menunjuk seorang wakil dari sekte lawan untuk mendengarkan kasus mereka. {cite:tdv-fikih p.1-14}
 
-The jurist knows the rule and gives opinions on it; the judge settles a dispute by appointment. The two offices can be held by one man, but they differ in their origin and their authority. {cite:tdv-ictihad p.432-445} {cite:tdv-fakih p.126-127}
+Ahli hukum mengetahui putusan dan mengeluarkan fatwa, sementara hakim memutuskan sengketa berdasarkan otoritas. Kedua kualitas ini dapat digabungkan dalam satu orang, tetapi berbeda dalam esensi dan otoritas posisi. {cite:tdv-ictihad p.432-445} {cite:tdv-fakih p.126-127}
 
-## Other schools and the marja
-The Imami Shi'a (Twelvers) have a *fiqh* with its own sources: the Qur'an, the Sunna and the reports from the Imams. The entry says that their four hadith books, by al-Kulayni, Ibn Babawayh and al-Tusi, correspond to the six books of the Sunni tradition. {cite:tdv-fikih p.14-22}
+## Sekolah dan Referensi Lain
+Imamiyyah, yang merupakan Syiah Dua Belas, memiliki yurisprudensi sendiri: Al-Qur'an, Sunnah, dan laporan yang disampaikan dari para Imam. Ensiklopedia menyebutkan bahwa empat kitab hadis mereka adalah milik al-Kulayni, Ibn Babawayh, dan al-Tusi, dan bahwa mereka sesuai dengan enam kitab di antara umat Sunni. {cite:tdv-fikih p.14-22}
 
-Their jurisprudence passed through two methods, the Akhbari and the Usuli. The Akhbari method, which relied on transmitted reports, prevailed until the end of the fourth century AH. From the fifth century the Usuli method, which relied on the Qur'an, the sound Sunna, reason and ijtihad, came to the fore. [[person/muhammad-baqir-al-bihbahani|Muhammad Baqir al-Bihbahani]] restored the Usuli method after about a hundred and fifty years of Akhbari dominance. {cite:tdv-fikih p.14-22}
+Dua pendekatan mengikuti yurisprudensi mereka: metode Akhbar, yang mendominasi hadits dan narasi hingga akhir abad keempat H, serta metodologi para ulama Usul, yang mengadopsi Kitab dan Sunnah otentik bersama dengan akal dan ijtihad sejak abad kelima. Ia mengulangi [[person/muhammad-baqir-al-bihbahani|Mohammad Baqir al-Bahbahani]] Yurisprudensi Usuli muncul ke garis depan setelah sekitar seratus lima puluh tahun dominasi Akhbari. {cite:tdv-fikih p.14-22}
 
-Among their known legal books are the *Shara'i' al-Islam* of al-Muhaqqiq al-Hilli, the *Lum'a* of al-Shahid al-Awwal, and the *Makasib* of Shaykh al-Ansari, who combined law and legal theory in one work. {cite:tdv-fikih p.14-22}
+Di antara buku-buku firisprudensi mereka yang terkenal adalah Shara'i' al-Islam oleh al-Muhaqqiq al-Hilli, al-Lam'a oleh al-Shahid al-Awwal, dan al-Makasib oleh Sheikh al-Ansari, yang menggabungkan fiksi dan prinsip dalam satu karya. {cite:tdv-fikih p.14-22}
 
-Linked to the Imami tradition is the office of *marja' al-taqlid*, the mujtahid to whom an ordinary believer turns for rulings. In its present form the office took shape with the Usuli school from the late eighteenth century. The marja who is followed is the most learned of the mujtahids, and the conditions are that he be male, adult, sane, Imami, of legitimate birth and just. {cite:tdv-merci-taklid p.172-174}
+Mazhab Imami terkait dengan 'Marjiyyah al-Taqlid': marja adalah mujtahid yang menjadi tempat umat biasa berpaling untuk mengeluarkan fatwa. Posisi ini mengambil bentuk yang terkenal dengan aliran Usuli sejak akhir abad kedelapan belas. Mujtahid yang paling berpengetahuan ditiru, dan ini membutuhkan maskulinitas, pubertas, intelektual, iman Ima, kemurnian kelahiran, dan keadilan. {cite:tdv-merci-taklid p.172-174}
 
-The entry says the marja collects religious dues such as zakat and khums, sometimes manages endowments, and that taqlid does not apply to the principles of religion. A dead marja is followed only where his superiority over the living is clear. Choosing a marja is personal: a wife is not bound to her husband's marja and an adult son is not bound to his father's. {cite:tdv-merci-taklid p.172-174}
+Ensiklopedia menyatakan bahwa marja' mengumpulkan hak keagamaan seperti zakat dan khum, kadang-kadang mengelola wakaf, bahwa taqlid tidak termasuk dalam dasar agama, bahwa almarhum hanya ditiru jika dia lebih berpengetahuan daripada yang masih hidup, dan bahwa taqlid bersifat individual, sehingga wanita tidak terikat oleh marja suaminya atau marja putranya oleh marja ayahnya. {cite:tdv-merci-taklid p.172-174}
 
-The marjas also had a political role. Under the Qajars, some issued rulings that led to the cancellation of the Reuter concession in 1889 and of the tobacco monopoly in 1891, and many rulings for or against the constitutional movement were issued between 1905 and 1909. The entry says that many marjas kept away from politics. {cite:tdv-merci-taklid p.172-174}
+Otoritas agama berperan dalam politik: beberapa mengeluarkan fatwa selama era Qajar yang menghapus konsesi Reuter pada tahun 1889 dan monopoli tembakau pada tahun 1891, serta mengeluarkan banyak fatwa yang mendukung atau menentang gerakan konstitusional antara tahun 1905 dan 1909. Ensiklopedia tersebut menyebutkan bahwa banyak otoritas agama menjauhkan diri dari politik. {cite:tdv-merci-taklid p.172-174}
 
-The Zaydis have a legal book attributed to Zayd ibn Ali, which the entry describes as the oldest surviving book of fiqh. The Ismailis have the *Da'a'im al-Islam* of al-Qadi al-Nu'man. The Zahiris reject analogy and rely on the apparent sense of the text; Ibn Hazm collected their opinions in *al-Muhalla*. {cite:tdv-fikih p.14-22} {cite:tdv-fikih p.1-14}
+Zaydi memiliki buku fiqhis yang dikaitkan dengan Zayd ibn Ali, yang merupakan kitab firih tertua yang pernah sampai kepada kita. Ismaili memiliki buku 'Daa'im al-Islam' karya Qadi al-Nu'man. Zaydi memiliki firisprudensi yang bergantung pada makna yang tampak dan menolak analogi. Ibn Hazm mengumpulkan pendapat para ulamanya dalam 'Al-Muhalla'. {cite:tdv-fikih p.14-22} {cite:tdv-fikih p.1-14}
 
-## Training and ijaza
-A jurist learned by sitting with a master, by attendance and by transmission, and then received an *ijaza*. In the entry's definition an ijaza is a permission from a scholar to a student to transmit, teach or give opinions on what he has learned. For hadith, the entry lists four elements: the one who grants it, the one who receives it, the work it covers, and the form of words. {cite:tdv-icazet-egitim p.393-400}
+## Pelatihan dan Gelar Sarjana
+Seorang ahli hukum belajar dari seorang sheikh melalui kehadiran, duduk bersamanya, dan meneruskannya, lalu ia diberikan izin. Dalam definisi ensiklopedia, adalah izin dari ulama bagi pencari ilmu untuk menceritakan apa yang telah dipelajari, mengajarkannya, atau mengeluarkan fatwa. Dalam bab hadis, ensiklopedia mempertimbangkan empat pilar otorisasi: yang permisif, yang diberi wewenang, yang diizinkan, dan frasa izin. {cite:tdv-icazet-egitim p.393-400}
 
-The ijaza began in hadith. Most scholars accepted it, though some objected, among them al-Qadi al-Husayn, al-Mawardi and Ibn Hazm. {cite:tdv-icazet-egitim p.393-400}
+Ijazah dalam hadis adalah yang pertama diterima, dan sebagian besar ulama menerimanya, meskipun beberapa menolak, termasuk Qadi Husayn, Al-Mawardi, dan Ibn Hazm. {cite:tdv-icazet-egitim p.393-400}
 
-The entry reports that the earliest written ijaza of this kind known to it was given by [[person/al-rabi-ibn-sulayman-al-muradi|Rabi' ibn Sulayman al-Muradi]] for copying three parts of al-Shafi'i's *Risala*, and that he wrote it with his own hand, in 265 AH (879 CE). {cite:tdv-icazet-egitim p.393-400}
+Ensiklopedia menyebutkan bahwa cuti tertulis tertua semacam ini, sejauh yang diketahui, telah diizinkan [[person/al-rabi-ibn-sulayman-al-muradi|Al-Rabee bin Suleiman Al-Muradi]] menyalin tiga jilid 'Risalah' oleh gurunya Al-Shafi'i, yang ia tulis dengan tangan, dan itu terjadi pada tahun 265 H (879 M). {cite:tdv-icazet-egitim p.393-400}
 
-Jurists obtained permission to give fatwas orally from their shaykhs. In the medrese curriculum, the ijaza for fatwa and teaching was given, usually after an examination, and it allowed its holder to teach, give opinions and debate. The entry gives a Shafi'i example of this ijaza, and a Hanafi one from 632 AH. {cite:tdv-icazet-egitim p.393-400}
+Para ahli hukum dulu memperoleh izin untuk mengeluarkan fatwa secara lisan dari guru mereka. Dalam yurisprudensi yang mulai diajarkan di sekolah, izin untuk mengeluarkan fatwa dan mengajar biasanya diberikan setelah ujian, sehingga pemegangnya dapat mengajar, mengeluarkan fatwa, dan berdebat. Ensiklopedia menyebutkan contoh Syafi'i atas otorisasi ini, dan satu lagi Hanafi dari tahun 632 H. {cite:tdv-icazet-egitim p.393-400}
 
-Schools carried their chains of transmission. Al-Shaybani read Malik's *Muwatta'* in Medina, and al-Shafi'i travelled to Medina, Iraq and Egypt. Pupils wrote down their masters' teaching: al-Shaybani recorded Abu Hanifa's opinions in the *zahir al-riwaya*; Sahnun compiled the *Mudawwana* from the reports of Malik's pupils; Rabi' transmitted al-*Umm* and the *Risala* from al-Shafi'i; and al-Hallal gathered Ahmad ibn Hanbal's opinions in the *Jami'*. {cite:tdv-fikih p.1-14} {cite:tdv-fikih p.14-22}
+Para pengikut aliran pemikiran membawa rantai transmisi: Muhammad ibn al-Hasan al-Shaybani mempelajari Muwatta Malik di Madinah, dan al-Shafi'i melakukan perjalanan ke Madinah, Irak, dan Mesir. Para murid imam menyusun buku-buku mereka dari pelajaran guru: al-Shaybani mencatat kata-kata Abu Hanifa dalam bentuk narasi yang tampak, menulis Mudawwan dari para sahabat Malik, menceritakan al-Rabi' al-um dan al-Risalah dari al-Shafi'i, serta mengumpulkan edisi al-Khallal tentang Ahmad ibn Hanbal dalam al-Jami'. {cite:tdv-fikih p.1-14} {cite:tdv-fikih p.14-22}
 
-The ijaza in learning remained personal and civil, not official, until it was formally organised in Egypt in 1872 and in Istanbul in 1914, when the ijaza became an official certificate for graduates of the higher medreses. Whoever held the ijaza in fiqh was qualified to serve as judge or mufti. {cite:tdv-icazet-egitim p.393-400}
+Ijazah in knowledge bersifat pribadi dan sipil, bukan resmi, hingga secara resmi diorganisasi di Mesir pada tahun 1872 dan di Istanbul pada tahun 1914, ketika 'ijazah' menjadi dokumen resmi bagi lulusan sekolah tinggi. Pemegang ijazah yurisprudensi dianggap memenuhi syarat untuk pengadilan dan penerbitan fatwa. {cite:tdv-icazet-egitim p.393-400}
 
-## The Ottoman period and the modern period
-The entry defines the *ilmiyye* as the class of medrese-trained scholars who staffed education, health, the judiciary, fatwa and religious affairs in the Ottoman state. {cite:tdv-fakih p.126-127}
+## Era Ottoman dan Modern
+Ensiklopedia 'ilmiah' menggambarkannya sebagai kelas sarjana sekolah yang bertanggung jawab atas pendidikan, kesehatan, peradilan, penerbitan fatwa agama, dan urusan keagamaan di negara Ottoman. {cite:tdv-fakih p.126-127}
 
-The entry says that *fiqh* declined from the Mongol period to the Mecelle, that attention to it and its codification revived after, and that Jamal al-Din al-Afghani and his followers began the awakening that led to a fresh look at the law. {cite:tdv-fikih p.1-14}
+Buku tersebut menyebutkan bahwa yurisprudensi stagnan dari era Mongol hingga Juris dalam Yurisprudensi Adliya, kemudian perhatian terhadapnya menjadi lebih aktif dan kodifikasinya kemudian, dan bahwa Jamal al-Din al-Afghani dan para pengikutnya memulai kebangkitan yang meninjau ulang yurisprudensi. {cite:tdv-fikih p.1-14}
 
-Codification was one of the main movements of this age. The entry divides Muslim states into three groups according to the place of fiqh in their positive law. {cite:tdv-fikih p.1-14}
+Ensiklopedia menyebutkan bahwa awal kodifikasi (kodifikasi atau kodifikasi hukum) adalah salah satu gerakan paling menonjol pada era ini, dan bahwa negara-negara Islam modern terbagi dalam status yurisprudensi dari hukum positif menjadi tiga kelompok. {cite:tdv-fikih p.1-14}
 
-In Turkish the discipline is called *İslâm hukuku*, and in Arabic *al-fiqh al-islami*, names shaped by Western legal thinking. Twentieth-century writing compares fiqh with Western law, and Muslim and Western scholars both write it, a change from the classical books arranged by chapter without such comparison. {cite:tdv-fikih p.1-14} {cite:tdv-fikih p.22-27}
+Fiqh dikenal dalam bahasa Turki sebagai "İslâm hukuku" dan dalam bahasa Arab sebagai "yurisprudensi Islam," istilah yang diciptakan oleh pengaruh Barat dalam hukum. Buku-buku abad kedua puluh sesuai dengan hukum Barat yang ditulis oleh penulis Muslim dan Barat, menandai pergeseran dari buku klasik yang diatur berdasarkan bab. {cite:tdv-fikih p.1-14} {cite:tdv-fikih p.22-27}
 
-## What became of the office
-The entry says that after the nineteenth century the discipline moved towards codified law. The Imami office of marja continues: the most learned marja is followed by believers, and some marjas manage zakat, khums and endowments. {cite:tdv-fikih p.1-14} {cite:tdv-merci-taklid p.172-174}
+## Hasilnya
+Ensiklopedia menyebutkan bahwa setelah abad kesembilan belas, yurisprudensi bergeser ke arah kodifikasi dan kodifikasi, artinya aturan mulai dirumuskan menjadi hukum. Adapun otoritas Imami, itu terus berlanjut, dan marja' yang paling berpengetahuan mulai mengikuti para umat, dengan beberapa mengambil alih zakat, khum, dan wakaf. {cite:tdv-fikih p.1-14} {cite:tdv-merci-taklid p.172-174}
 
-## Not yet covered
-The detailed sections on the jurist's place of work (the study circle, the mosque, the medrese), his tools and registers, gatherings, travel beyond the examples given, and the image are not yet written. They need sources not read for this record.
+## Apa yang belum terpenuhi
+Bagian rinci tentang tempat kerja sang ahli hukum—dari lingkaran, masjid, dan sekolah—serta alat, buku catatan, pertemuan, dan perjalanannya, atau ke gambar, belum pernah ditulis. Bagian-bagian tersebut memerlukan sumber yang tidak dibaca dalam catatan ini.
 
-## References
-- TDV İslâm Ansiklopedisi, "FIKIH", Hayreddin Karaman, Ahmet Özel and Ali Bardakoğlu, vol. 13, pp. 1–27. {cite:tdv-fikih p.1-27}
-- TDV İslâm Ansiklopedisi, "FAKİH", Hayreddin Karaman, vol. 12, pp. 126–127. {cite:tdv-fakih p.126-127}
-- TDV İslâm Ansiklopedisi, "İCTİHAD", H. Yunus Apaydın, vol. 21, pp. 432–445. {cite:tdv-ictihad p.432-445}
-- TDV İslâm Ansiklopedisi, "İCÂZET", education section, Cemil Akpınar and Mehmet Ali Sarı, vol. 21, pp. 393–401. {cite:tdv-icazet-egitim p.393-401}
-- TDV İslâm Ansiklopedisi, "İCÂZET", fiqh section, H. Yunus Apaydın, vol. 21, pp. 401–403; read to separate the legal sense of ijaza in contract from the scholar's ijaza, and nothing from it is used for the scholar's ijaza. {cite:tdv-icazet-fikih p.401-403}
-- TDV İslâm Ansiklopedisi, "MERCİ-i TAKLÎD", Hamid Algar, vol. 29, pp. 172–174. {cite:tdv-merci-taklid p.172-174}
-- Works named in the entries, not read for this record: al-Shafi'i, *al-Risala* and *al-Umm*; al-Shaybani, *al-Mabsut*; Malik, *al-Muwatta'*; al-Kulayni, *al-Kafi*; Ibn Hazm, *al-Muhalla*; al-Hallal, *al-Jami'*; al-Muhaqqiq al-Hilli, *Shara'i' al-Islam*; al-Ansari, *al-Makasib*; al-Qadi al-Nu'man, *Da'a'im al-Islam*. {cite:tdv-fikih p.1-27}
+## Referensi
+- TDV İslâm Ansiklopedisi, "FIKIH," Hiraddin Karaman, Ahmet Özal, dan Ali Bardakoglu, Vol. 13, hlm. 1–27. {cite:tdv-fikih p.1-27}
+- Ensiklopedia Islam TDV, "FAQIH", Ḭيرالدين كارامان, المجلدd 12, hlm. 126–127. {cite:tdv-fakih p.126-127}
+- Ensiklopedia Islam TDV, "ICTIHAD", يونس أبايدين, Al-Majld 21, hlm. 432–445. {cite:tdv-ictihad p.432-445}
+- TDV İslâm Ansiklopedisi, "İCÂZET," Departemen Pendidikan, Cemil Akpinar dan Mehmet Ali Sari, Vol. 21, hlm. 393–401. {cite:tdv-icazet-egitim p.393-401}
+- TDV İslâm Ansiklopedisi, "İCÂZET," Bagian Yurisprudensi, Yunus Abaydin, Vol. 21, hlm. 401–403; dibaca untuk membedakan antara makna ijazah dalam kontrak dan maknanya dalam pengetahuan, dan tidak ada yang diambil dari buku tersebut terkait ijazah al-faqih. {cite:tdv-icazet-fikih p.401-403}
+- TDV Ensiklopedia Islam, "MARCI-i TAKLID", Hamad al-Kar, 29, hlm. 172–174. {cite:tdv-merci-taklid p.172-174}
+- Buku-buku yang disebutkan dalam entri tetapi tidak dibaca untuk catatan ini meliputi: Al-Shafi'i, Al-Risalah, dan Al-um; Al-Shaybani, Al-Mabsut; Malik, Al-Muwatta'; Al-Kulayni, Al-Kafi; Ibn Hazm, Al-Muhalla; Al-Khallal, Al-Jami'; Al-Muhaqqiq Al-Hilli, Shara'i Al-Islam; Al-Ansari, Al-Makasib; Al-Qadi Al-Nu'man, Da'a'im Al-Islam. {cite:tdv-fikih p.1-27}

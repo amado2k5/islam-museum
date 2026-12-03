@@ -2,17 +2,20 @@
 id: concept/multazam
 lang: en
 source_lang: ar
-translators: []
-status: draft
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/multazam.md}
 ---
-## Summary
-Al-Multazam is the stretch between the corner with the Black Stone and the door of the Kaaba, about four cubits wide, named for the embracing of it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14995}
+## Definisi
+Al-Mulatizam adalah istilah pasif dari 'tazmiz,' yang berarti merangkulnya, yang berada di antara sudut yang berisi Batu Hitam dan pintu Ka'bah di dalam dinding Rumah, dengan lebar empat hasta. Nama ini diambil karena orang-orang memeluknya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14995}
 
-## Ruling
-It is recommended to embrace it after the farewell circumambulation, following the practice of the Prophet. The Hanafis and Malikis hold it recommended after the arrival circumambulation too; the Shafi'is state it generally after circumambulation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14995}
+## Putusan yang Diwajibkan
+Disarankan agar orang yang melaksanakan Ta'if melaksanakan Ta'if Selamat Tinggal mengikuti praktik Nabi. Hanafi dan Maliki secara eksplisit merekomendasikan hal ini setelah Tawaf kedatangan juga, dan Syafi'i umumnya merekomendasikannya setelah Tawaf. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14995}
 
-## How and what to say
-The pilgrim presses his chest, face and right cheek to the wall, spreads his arms and palms, holds the curtain, and makes supplication humbly, asking for the good of this world and the next. If he cannot reach the curtain he lays his hands on the wall. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14996}
+## Cara melakukannya dan berdoakannya
+Orang yang berkomitmen menempelkan dada dan wajahnya ke dinding rumah, meletakkan pipi kanannya di atasnya, membuka tangan dan tangannya, serta berpegangan rendah hati pada tirai Ka'bah. Dia berdoa untuk apa pun kebaikan yang dia inginkan di dunia ini dan akhirat, dan jika dia tidak mencapai tirai, dia meletakkan tangannya di dinding. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14996}
 
-## When
-The Malikis, Hanbalis and, in the sounder view, the Hanafis recommend coming to it after the two rak'as of the circumambulation and before going out to Safa. The Shafi'is recommend it before prayer, which is also a second Hanafi view. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14996} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14997}
+## zamannya
+Menurut Maliki, Hanbali, dan Hanafi, menurut pandangan paling benar direkomendasikan agar ia datang setelah dua unit Tawaf sebelum pergi ke Safa. Syafi'i mengatakan bahwa disarankan untuk melakukan shalat sebelum shalat, yang menurut Hanafi merupakan pendapat kedua. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14996} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14997}
+
+## In the Encyclopedia of Islamic Content
+Kartu ini mendefinisikan 'multazam' sebagai tempat di antara sudut tempat Batu Hitam berada dan pintu Ka'bah, dan lebarnya diperkirakan setinggi empat hasta. Kartu ini menggambarkan komitmen sebagai seseorang yang menempelkan dada dan wajah ke dinding rumah, meletakkan pipi kanannya di atasnya, membuka tangan dan tangan, serta berdoa untuk kehidupan duniawi dan akhirat. Dalam bahasa tersebut disebutkan bahwa 'al-muttazam' adalah kebutuhan yang dibuat-buat dan dinamai demikian karena orang-orang merangkulnya {cite:islamenc 105/1688}.

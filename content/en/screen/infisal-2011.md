@@ -2,10 +2,11 @@
 id: screen/infisal-2011
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/infisal-2011.md}
 ---
 ## Overview
-"A Separation" is a film about contemporary Muslim life, released in 2011, produced in Iran, directed by [[person/asghar-farhadi|Asghar Farhadi]]. Its leading performers include [[person/sareh-bayat|Sareh Bayat]], [[person/leila-hatami|Leila Hatami]], [[person/payman-maadi|Peyman Maadi]], [[person/shahab-hosseini|Shahab Hosseini]] and [[person/sarina-farhadi|Sarina Farhadi]]. Asghar Farhadi's Oscar-winning film about a divorce entangled in a legal and religious case in Tehran; it places the oath by the Qur'an and piety at the heart of the moral dispute. {cite:wikidata} {cite:imdb}
+"Pemisahan" adalah film tentang kehidupan Islam kontemporer, dirilis pada tahun 2011, diproduksi di Iran dan disutradarai oleh [[person/asghar-farhadi|Asghar Farhadi]]. Salah satu penampil paling menonjol di dalamnya [[person/sareh-bayat|Sarah Bayat]], [[person/leila-hatami|Laila Hatmi]], [[person/payman-maadi|Biman Maadi]], [[person/shahab-hosseini|Shehab Hosseini]] و [[person/sarina-farhadi|Sarina Farhadi]]. Film pemenang Oscar karya Asghar Farhadi tentang perceraian dalam kasus hukum dan agama di Teheran menempatkan sumpah Al-Quran dan kesalehan sebagai inti konflik moral. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-Among the awards and honours recorded for it: a documented award, Golden Bear, Silver Bear for Best Actress, Silver Bear for Best Actor. {cite:wikidata} {cite:imdb}
+Di antara penghargaan dan kehormatan yang terdaftar antara lain: penghargaan terdokumentasi, Golden Bear, Silver Bear untuk Aktris Terbaik, dan Silver Bear untuk Aktor Terbaik. {cite:wikidata} {cite:imdb}

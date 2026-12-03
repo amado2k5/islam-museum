@@ -2,17 +2,18 @@
 id: work/kaab-ibn-malik-account-of-tabuk
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/kaab-ibn-malik-account-of-tabuk.md}
 ---
-## Summary
-An account Ibn Ishaq transmitted from al-Zuhri, from Abd al-Rahman ibn Abdullah ibn Ka'b, from his father Abdullah, from Ka'b ibn Malik, on his staying behind from Tabuk and his repentance. {cite:ibn-hisham-saqqa 4/175-181}
+## Ringkasan
+Sebuah riwayat yang disampaikan oleh Ibn Ishaq dari Al-Zuhri, dari Abdul Rahman ibn Abdullah ibn Ka'b, dari ayahnya Abdullah, dan dari Ka'b ibn Malik, tentang keberadaannya di Tabuk dan pertobatannya. {cite:ibn-hisham-saqqa 4/175-181}
 
-## The isnad
-Ibn Ishaq said: al-Zuhri Muhammad ibn Muslim ibn Shihab mentioned, from Abd al-Rahman ibn Abdullah ibn Ka'b ibn Malik, that his father [[person/abdullah-ibn-kaab-ibn-malik|Abdullah]] — who had guided his father when his sight was lost — said: I heard my father Ka'b ibn Malik telling his story. {cite:ibn-hisham-saqqa 4/175}
+## Atribusi
+Ibn Ishaq berkata: Al-Zuhri Muhammad ibn Muslim ibn Shihab menyebutkan dari Abdur Rahman ibn Abdullah ibn Ka'b ibn Malik bahwa ayahnya [[person/abdullah-ibn-kaab-ibn-malik|Abdullah]] — yang membimbing ayahnya ketika kehilangan penglihatan — ia berkata: Aku mendengar ayahku Ka'b ibn Malik menceritakan kisahnya. {cite:ibn-hisham-saqqa 4/175}
 
-## The content
-It begins with [[person/kaab-ibn-malik|Ka'b]]'s account of staying behind and ends with his vow of truthfulness, covering [[event/the-three-left-behind|the three left behind]]. {cite:ibn-hisham-saqqa 4/175-181}
+## Content
+Dimulai dengan [[person/kaab-ibn-malik|heel]] Novel tentang kelangsungan hidupnya berakhir dengan sumpah kejujuran, yang tertutup [[event/the-three-left-behind|Tiga orang yang tertinggal]]. {cite:ibn-hisham-saqqa 4/175-181}
 
 ## Source notes and markers of doubt
-- The text is Ka'b's first-person speech; it is not copied here but summarised with reference to the page.
-- In the isnad is the link al-Zuhri from Abd al-Rahman (p. 175).
+- Teks ini adalah pidato Ka'b dalam bentuk orang pertama; tidak disalin di sini tetapi dirangkum dengan merujuk pada halaman.
+- Dalam rangkaian narasi, terdapat tautan dari Abdul Rahman (hlm. 175).

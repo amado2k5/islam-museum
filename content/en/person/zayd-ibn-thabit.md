@@ -1,49 +1,53 @@
 ---
 id: person/zayd-ibn-thabit
 lang: en
-source_lang: en
-translators: []
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zayd-ibn-thabit.md}
 ---
 
-## Overview
-Zayd ibn Thabit was an Ansari Companion of the Prophet [[person/muhammad|Muhammad]], remembered above all for his part in the collection of the Qur'an. The Encyclopaedia of Islam article describes a boy from Medina who learned to write early, served as one of the Prophet's scribes, and went on to hold financial and administrative posts under several caliphs {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}. The article calls the collection of the Qur'an a subject of much controversy and says little about its details.
+## Ikhtisar
+Zaid bin Thabit, temanku Ansari untuk Nabi, [[person/muhammad|Muhammad]], ia terutama disebut karena perannya dalam menyusun Al-Qur'an. Artikel tentang Ensiklopedia Islam menggambarkannya sebagai anak laki-laki dari Madinah yang belajar menulis sejak dini, merupakan salah satu kitab Nabi, dan kemudian memegang posisi keuangan dan administratif selama masa pemerintahan beberapa khalifah {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}. Artikel tersebut menggambarkan penyusunan Al-Qur'an sebagai topik yang banyak berbeda pendapat dan tidak menjelaskan detailnya.
 
-## Family and early years
-Zayd belonged to the Banu al-Najjar of the [[group/al-khazraj|Khazraj]], more precisely to the line of Abd Awf ibn Ghanm ibn Malik ibn al-Najjar. His mother, al-Nawar bint Malik, was of the Adi ibn al-Najjar. The article notes that much of the detailed biographical information about him was kept by hadith transmitters from among his own descendants, who took a keen interest in the life of their ancestor {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
+## Keluarga dan Masa Kecil
+Zaid berasal dari Banu Al-Najjar dari [[group/al-khazraj|Khazraj]], lebih tepatnya ke cabang Abd Awf ibn Ghanam ibn Malik ibn al-Najjar. Ibunya adalah al-Nawar bint Malik dari Banu Adi ibn al-Najjar. Artikel tersebut mencatat bahwa banyak informasi rinci tentang biografinya disimpan oleh narator hadis dari keturunannya, yang sangat peduli dengan kehidupan kakek mereka {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
 
-His father was killed in the battle of Bu'ath, when Zayd was six years old, and Zayd was eleven at the Hijra {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}, as the earlier tradition also reports {cite:ibn-sad-tabaqat-bewley}. For the article, the years in between were decisive for his later career. Before the Hijra he learned Arabic writing at a school kept by a Jewish group called Masika, and his knowledge of the Hebrew or Syriac script presumably goes back to the same period {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}. Elsewhere in the tradition the learning of Syriac and Hebrew is told as a report that the Prophet set him to it {cite:ibn-sad-tabaqat-bewley}.
+Ayahnya dibunuh pada hari Ba'ath, dan Zaid berusia enam tahun, dan ia berusia sebelas tahun saat Hijrah. {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}, yang juga disebutkan dalam narasi lama {cite:ibn-sad-tabaqat-bewley}. Artikel tersebut berargumen bahwa tahun-tahun di antara kedua peristiwa tersebut sangat menentukan dalam kariernya di kemudian hari. Ia belajar menulis Arab sebelum Hijrah di sebuah sekolah yang dikelola oleh kelompok Yahudi bernama Messika, dan diyakini bahwa pengetahuannya tentang aksara Ibrani atau Suryani berasal dari periode yang sama {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}. Dalam bagian lain dari warisan tersebut, diceritakan bahwa ia mempelajari bahasa Siria dan Ibrani atas perintah Nabi. {cite:ibn-sad-tabaqat-bewley}.
 
-The article infers that his first son was probably Sa'id. Sa'id's mother, Umm Jamil bint al-Mujallil of the [[group/quraysh|Quraysh]], would then have been Zayd's first wife. She was widowed in [[place/ethiopia|Ethiopia]] and came to Medina with two small children after the conquest of [[event/battle-of-khaybar|Khaybar]] in 7 AH, so she may have been married twice before she married the young Zayd {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
+Artikel tersebut menyimpulkan bahwa putra sulungnya kemungkinan bahagia, dan ibunya adalah um Jamil bint Al-Majallal dari [[group/quraysh|Quraisy]] Oleh karena itu, ia adalah istri pertama Zayd. Ia menjadi janda pada tahun [[place/ethiopia|Abyssinia]], dan tiba di kota bersama dua anak kecil setelah penaklukan [[event/battle-of-khaybar|Khyber]] Pada tahun 7 AH, dia mungkin menikah dua kali sebelum menikah dengan Zayd muda. {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
 
-## Scribe and man of figures
-Zayd was one of the Prophet's scribes, and he wrote down both verses of the Qur'an and letters to the kings. He is also reported to have been the scribe of [[person/abu-bakr|Abu Bakr]] and [[person/umar-ibn-al-khattab|Umar]], and to have acted as judge under Umar and [[person/uthman-ibn-affan|Uthman]] {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
+## Penulis dan pemilik akun
+Zayd adalah juru tulis Nabi, menulis ayat-ayat Al-Qur'an dan surat kepada raja. Juga diceritakan bahwa ia adalah juru tulis [[person/abu-bakr|Abu Bakr]] و [[person/umar-ibn-al-khattab|usia]], dan bahwa ia mengambil alih kehakiman pada masa pemerintahan Umar dan [[person/uthman-ibn-affan|Osman]] {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
 
-His literacy went with a head for arithmetic. He was a famous expert on the division of inheritances, the subject of [[concept/ilm-al-faraid|the science of the shares]], and was counted an authority on calendrical calculation {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
+Tulisannya disertai dengan pengetahuan aritmatika, membuatnya terkenal karena keahliannya dalam membagi warisan, sebuah mata pelajaran [[concept/ilm-al-faraid|Ilmu Pewarisan]], sebuah janji sebagai bukti dalam perhitungan evaluatif {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
 
-## Public and financial posts
-The article lists several tasks that fell to him:
+## Tugas Umum dan Keuangan
+Artikel tersebut menyebutkan beberapa tugas yang diberikan kepadanya:
 
-- Abu Bakr told him to work out the fifth due on the captives of the [[group/kinda|Kinda]] brought to Medina from al-Nujayr in [[place/hadramawt|Hadramawt]], and Zayd later collected their ransom.
-- After the battle of [[event/battle-of-yarmuk|Yarmuk]] he divided the spoils, as he had done for the Prophet at Khaybar and at [[event/battle-of-hunayn|Hunayn]].
-- When food sent by Umar's governor in Egypt was to be distributed, Zayd drew up written orders for the release of supplies, made on papyrus and stamped at the foot. The article calls him the first Muslim to prepare such orders {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
+- Abu Bakr memerintahkannya untuk mencatat jumlah tawanan kelima [[group/kinda|Agak seperti itu]] yang dibawa ke kota dari Najir pada tahun [[place/hadramawt|Hadramout]], lalu Zayd mengumpulkan tebusan mereka setelah itu.
+- Setelah pertempuran [[event/battle-of-yarmuk|Yarmouk]] Pembagian rampasan, seperti yang ia lakukan untuk Nabi di Khaybar dan di [[event/battle-of-hunayn|nostalgia]].
+- Ketika makanan yang dikirim oleh gubernur Umar di Mesir akan didistribusikan, Zaid menulis perintah tertulis untuk membagikan persediaan, di atas papirus dan dengan perangko di bagian bawah. Artikel tersebut menyebutnya sebagai Muslim pertama yang mengeluarkan perintah seperti itu {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
 
-## Under Uthman
-According to the article, Uthman put Zayd in charge of the treasury, the [[concept/bayt-al-mal|bayt al-mal]], after his predecessors had resigned over Uthman's unlawful use of public money, and later allowed him to keep a surplus of more than 100,000 dirhams. The article adds that a source favourable to Uthman denies all of this. In that account the former officials had simply grown old and weak, the surplus was only 1,000 dirhams, and Zayd spent it on building work in the Prophet's mosque {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
+## Pada masa pemerintahan Uthman
+Artikel tersebut menyebutkan bahwa Uthman menunjuk Zayda sebagai pengganti [[concept/bayt-al-mal|Bayt al-Mal]] Setelah pendahulunya mengundurkan diri sebagai protes atas penyalahgunaan dana publik secara ilegal oleh Uthman, ia kemudian diizinkan mengambil surplus lebih dari seratus ribu dirham. Ia menambahkan bahwa sumber yang mendukung Othman membantah semua ini, percaya bahwa karyawan sebelumnya tumbuh dan melemah, bahwa surplus hanya seribu dirham, dan Zaid menghabiskannya untuk pekerjaan konstruksi di Masjid Nabi {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
 
-When Uthman was [[event/siege-of-uthman-35|besieged]] in his house, Zayd defended him against the wishes of his fellow Ansar, most of whom supported [[person/ali-ibn-abi-talib|Ali]]. [[person/abu-ayyub-al-ansari|Abu Ayyub al-Ansari]] accused him of acting for the sake of the many palm trees Uthman had given him. The article asks readers to remember that at the [[event/saqifa|saqifa]] just after the Prophet's death, Zayd, whose first wife was probably of the Quraysh, spoke eloquently for the political leadership of the [[group/muhajirun|Muhajirun]] over the Ansar {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
+Dan kapan [[event/siege-of-uthman-35|keberanian]] Uthman di rumahnya, dan Zaid membelanya dari pendapat saudara-saudaranya, Ansar, dan sebagian besar dari mereka mendukung [[person/ali-ibn-abi-talib|Bayar aku]]. dan menuduhnya [[person/abu-ayyub-al-ansari|Abu Ayyub al-Ansari]] bahwa ia didukung oleh banyak pohon palem yang diberikan Uthman kepadanya. Artikel tersebut menunjukkan bahwa Zayd, kemungkinan besar istri pertamanya dari Quraisy, dengan fasih mendukung [[event/saqifa|Gudang]] Segera setelah wafatnya Nabi, kepemimpinan politik seharusnya berada di tangan [[group/muhajirun|Imigran]] Tanpa para pendukung {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
 
-## Later years and death
-Zayd was one of the few Ansar who did not pledge allegiance to Ali. A source sympathetic to the Shi'a explained that Uthman had appointed him over both the diwan and the treasury. He was evidently not part of Ali's administration, but at the start of [[person/muawiya-ibn-abi-sufyan|Muawiya]]'s reign he is found again in charge of the diwan of Medina, and he advised Muawiya and the governor of Medina, [[person/marwan-ibn-al-hakam|Marwan ibn al-Hakam]], on legal matters {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
+## Tahun-tahun Akhir dan Kematian
+Zaid termasuk sedikit pendukung yang tidak bersumpah setia kepada Ali. Sumber yang bersimpati pada Syiah menjelaskan hal ini dengan mengatakan bahwa Uthman mengangkatnya sebagai pemimpin Diwan dan kas negara. Jelas bahwa ia bukan bagian dari pemerintahan Ali, tetapi ia muncul kembali di awal pemerintahannya [[person/muawiya-ibn-abi-sufyan|Muawiya]] di dewan kota, dan ia merujuk pada Muawiya dan gubernur Madinah. [[person/marwan-ibn-al-hakam|Marwan bin Al-Hakam]] Tentang Isu Yurisprudensi {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
 
-The years given for his death range from 42, or 662 to 663, to 56, or 675 to 676 {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}. The earlier biographical tradition gives 45 AH as the majority view, with other years also reported {cite:ibn-hajar-isaba p. 510}. He left so much gold and silver that it had to be cut up with a broad iron tool, and in addition orchards and estates valued at 100,000 dinars, or by another report 150,000 dinars and 700,000 dirhams. The article judges that, given his humble start, his career in the first half-century of Islam was phenomenal {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
+Tahun-tahun kematiannya yang disebutkan berkisar antara 42 H, yaitu 662 hingga 663 M, dan 56 H, yaitu 675 hingga 676 M {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}. Dalam tradisi sebelumnya, dikatakan bahwa mayoritas berada di tahun 45 H, dengan tahun-tahun lain disebutkan. {cite:ibn-hajar-isaba p. 510}. Ia meninggalkan emas dan perak apa yang dibutuhkan untuk dipotong dengan alat besi lebar, serta kebun buah dan kerugian senilai seratus ribu dinar, atau dalam catatan lain, seratus lima puluh ribu dinar dan tujuh ratus ribu dirham. Artikel tersebut menyatakan bahwa perjalanannya di paruh pertama abad Islam sangat luar biasa dibandingkan dengan awal yang sederhana {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
 
-## The collection of the Qur'an
-The article refers readers to its separate entry on the Qur'an for the collection, and states one point as certain: when Uthman looked for a qualified scholar to oversee the preparation of the official edition, Zayd's complete commitment to the Qurashi cause was taken into account {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
+## Kompilasi Al-Qur'an
+Artikel tentang kompilasi merujuk pada materi independennya dari Al-Qur'an, dan memutuskan satu hal dengan pasti: ketika Uthman mencari ulama yang berkualifikasi untuk mengawasi persiapan salinan resmi, komitmen penuh Zayd terhadap isu Quraisy diperhitungkan {cite:encyclopaedia-of-islam-2 vol. 11 p. 495}.
 
-In the earlier tradition recorded in the museum, after the wars of the Ridda had killed many reciters, Abu Bakr charged Zayd, then a young man, with gathering the Qur'an from written fragments and from memory; he is reported to have found the task as heavy as carrying a mountain {cite:ibn-sad-tabaqat-bewley}. The sheets he assembled passed into the keeping of [[person/hafsa|Hafsa]], and about a decade later Uthman named a committee headed by Zayd, which produced the standard copy sent to the cities {cite:ibn-sad-tabaqat-bewley}.
+Dalam narasi tertua yang tercatat di museum, setelah perang murtad berakhir dengan banyak pembaca, Abu Bakr menugaskan Zayda, saat masih muda, untuk mengumpulkan Al-Qur'an dari perkamen dan peti. Diceritakan bahwa ia merasa tugas itu seberat membawa gunung {cite:ibn-sad-tabaqat-bewley}. Dan koran-koran yang ia kumpulkan menjadi semakin menghafal [[person/hafsa|Hafsa]] Setelah sekitar satu dekade, Othman membentuk komite yang dipimpin oleh Zaid, yang menghasilkan salinan yang disetujui dan dikirim ke provinsi. {cite:ibn-sad-tabaqat-bewley}.
 
-## Legacy
-Between spoken revelation and the written book stands an editor, and the tradition names him. Every recitation in the world today descends from the text Zayd ibn Thabit wrote out.
+## Dampak
+Di antara wahyu tertulis dan buku tertulis berdiri seorang editor, dan warisan menyebutnya. Setiap pembacaan di dunia saat ini merujuk pada teks yang ditulis oleh Zayd ibn Thabit.
 
-## For young visitors
-Zayd was a boy who could write, so the Prophet had him write down the Qur'an, and later two caliphs trusted him to gather it into the book we have now.
+## Untuk pengunjung muda
+Zayd adalah seorang anak yang sedang menulis, jadi Nabi memerintahkannya untuk menulis Al-Qur'an, dan dua khalifah kemudian mempercayakan kepadanya untuk menyusunnya menjadi kitab di hadapan kita.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa ia adalah Abu Kharijah, juru tulis wahyu, lahir di Madinah sebelas tahun sebelum Hijrah, tumbuh besar di Mekah, dan membunuh ayahnya saat berusia enam tahun. Ia bermigrasi bersama Nabi pada usia sebelas tahun, menjadi pemimpin di Madinah dalam bidang peradilan, mengeluarkan fatwa, pembacaan, dan kewajiban agama. Abu Huraira mengatakan pada hari kematiannya bahwa ia meninggal sebagai pemimpin bangsa ini, dan kematiannya bertanggal 45 H {cite:islamenc 108/10176}.

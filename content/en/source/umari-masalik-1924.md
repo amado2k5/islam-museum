@@ -2,10 +2,12 @@
 id: source/umari-masalik-1924
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/umari-masalik-1924.md}
 ---
-## Overview
-Masalik al-Absar fi Mamalik al-Amsar by al-Umari (d. 749 AH), on the geography of kingdoms and lands, 1924 edition. The museum uses the scanner's page numbers for this copy. Primary source, book, in Arabic.
+
+## Ikhtisar
+"Masalik al-Absar fi Mamalik al-Amsar" — al-Umari, al-Umari. Sumber primer — buku — dalam bahasa Arab. Masalik al-Absar oleh al-Umari (wafat 749 H) dalam Geografi Kerajaan dan Negara, edisi 1924 M. Kode ini menggunakan penomoran halaman dari pemindai manuskrip.
 
 ## Reliance on it
-This source is cited in 95 museum records. (Open access.)
+Sumber ini dikutip dalam 95 catatan museum. (Akses terbuka).

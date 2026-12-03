@@ -2,26 +2,27 @@
 id: person/uzun-haji
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/uzun-haji.md}
 ---
 
-# Uzun-Haji
+# Telinga Haji bagus
 
-Uzun-Haji (1848 – 30 March 1920), of Salta in Dagestan, was a North Caucasian religious, military and political leader, Emir of the North Caucasian Emirate during the Russian Civil War and the sheikh of a Naqshbandi Sufi tariqa {cite:wikipedia-uzun-haji-en}.
+Ozun Haji (1848 – 30 Maret 1920), dari Salta di Dagestan, adalah seorang pemimpin agama, militer, dan politik dari Kaukasus Utara, Emir Emirat Kaukasus Utara selama Perang Saudara Rusia, serta sheikh dari ordo Sufi Naqshbandi. {cite:wikipedia-uzun-haji-en}.
 
-## Murid and sheikh
+## Seorang murid dan seorang sheikh
 
-Born at Salta to a peasant family, Uzun-Haji studied from the age of seven under local ulama as a murid; among his teachers was Abdurrahman-Hajji as-Suguri, the sheikh of a Naqshbandi tariqa from the village of Sogratl, from whom he obtained an ijazah {cite:wikipedia-uzun-haji-en}. The Russian article independently records the same discipleship: he was a murid of Sheikh Abdurrahman-Hajji of Sogratl and received from him authorisation for sheikhdom after eleven years of study {cite:wikipedia-uzun-haji-ru}. He then travelled to the Ottoman Empire to further his Islamic studies {cite:wikipedia-uzun-haji-en}.
+Ia lahir di Salta dari keluarga petani, dan sejak usia tujuh tahun, Uzun Haji belajar di bawah bimbingan para cendekiawan lokal sebagai murid; salah satu gurunya adalah Abdul Rahman Haji Al-Suguri, sheikh dari ordo Naqshbandi dari desa Sogratl, dari siapa ia menerima ijazah {cite:wikipedia-uzun-haji-en}. Artikel Rusia mencatat masa magang mandirinya sendiri: ia adalah murid Sheikh Abdul Rahman Haji dari Sogratl dan mendapat izin untuk menjadi sheikh darinya setelah sebelas tahun belajar {cite:wikipedia-uzun-haji-ru}. Ia kemudian melakukan perjalanan ke Kekaisaran Ottoman untuk melanjutkan studinya tentang Islam {cite:wikipedia-uzun-haji-en}.
 
-## Emirate and death
+## Emirat dan Kematian
 
-A political exile before the Revolution, Uzun-Haji was recognised in May 1919 as Imam of Dagestan and Chechnya in rivalry with Najmuddin of Gotzo, broke with Najmuddin over his dealings with Denikin, and in September 1919 proclaimed the North Caucasian Emirate under Ottoman protection, ruling it as emir until his death {cite:wikipedia-uzun-haji-en}. He died of typhus at Vedeno on 30 March 1920 {cite:wikipedia-uzun-haji-en} {cite:wikipedia-uzun-haji-ru}.
+Ozun Haji diasingkan secara politik sebelum revolusi, dan pada Mei 1919 ia diakui sebagai Imam Dagestan dan Chechnya, bersaing dengan Necmettin Sahib Gozo. Ia kemudian memberhentikan Necmeddin karena hubungannya dengan Denikin, dan pada September 1919, ia menyatakan KePangeranan Kaukasus Utara di bawah perlindungan Ottoman dan memerintahnya sebagai pangeran hingga kematiannya {cite:wikipedia-uzun-haji-en}. Ia meninggal karena topan di Vidino pada 30 Maret 1920. {cite:wikipedia-uzun-haji-en} {cite:wikipedia-uzun-haji-ru}.
 
-## Faith
+## Agama
 
-Two independent texts attest Uzun-Haji's Naqshbandi affiliation personally: the English article's lead names him sheikh of a Naqshbandi Sufi tariqa and its text records his murid discipleship and ijazah under the Naqshbandi sheikh as-Suguri {cite:wikipedia-uzun-haji-en}, and the Russian article's text independently records the discipleship and his authorisation for sheikhdom {cite:wikipedia-uzun-haji-ru}. His faith segment is therefore recorded as sufi, documented. The further specification "Sunni" stands only in the articles' infoboxes, and Wikidata's value is Islam in general {cite:wikidata-uzun-haji}; no text names his madhhab, so no Sunni segment is recorded.
+Dua teks independen membuktikan afiliasi pribadi Ozun Haji al-Naqshbandi: pengantar artikel berbahasa Inggris menyebutnya sebagai sheikh dari ordo Sufi Naqshbandi, dan mencatat kemuridannya sebagai murid serta otorisasi dari Sheikh al-Naqshbandi al-Sughuri {cite:wikipedia-uzun-haji-en}, dan teks artikel Rusia mencatat masa magang mandirinya serta izin untuk menjadi sheikh. {cite:wikipedia-uzun-haji-ru}. Oleh karena itu, kategori agamanya dicatat sebagai 'Sufi' seperti yang terdokumentasi. Adapun spesifikasi tambahan 'Sunni', itu muncul hanya di kotak informasi dua artikel tersebut, dan nilai Wikidata adalah 'Islam' secara umum {cite:wikidata-uzun-haji}; dan tidak ada teks yang dinamai sesuai sekolahnya, sehingga tidak ada bagian Sunni yang tercatat.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

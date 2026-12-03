@@ -2,16 +2,17 @@
 id: concept/dhawq-fiqh
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/dhawq-fiqh.md}
 ---
-## Summary
-Dhawq is perceiving the taste of a thing through the moisture spread on the nerve over the tongue; it is one of the five senses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}
+## Ringkasan
+Dulaq adalah persepsi rasa sesuatu melalui kelembapan yang menyebar di saraf supraginal; ini adalah salah satu dari lima indera. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}
 
-## Fasting
-Tasting food does not break the fast unless it reaches the body inside, though it is better avoided. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}
+## Puasa
+Mencicipi makanan hanya memutus puasa jika mencapai bagian dalam tubuh, meskipun lebih baik dihindari. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}
 
-## Injury to the taste
-A full diya is due for injury that takes away taste, by agreement; the schools differ on retaliation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}
+## Cedera graft
+Jumlah penuh harus dibayar untuk kerugian rasa cedera, sesuai perjanjian; sekolah berbeda dalam hal pembalasan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}
 
-## Oaths about tasting
-One who swears not to taste food or drink and then eats or drinks breaks the oath; one who swears not to eat or drink and then tastes does not, because all eating is tasting but not every tasting is eating. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}
+## Perjanjian tentang Mencicipi
+Siapa yang bersumpah tidak akan mencicipi makanan atau minuman, lalu makan atau minum, melanggar sumpah; dan siapa pun bersumpah tidak makan atau minum, tetapi tidak mencicipinya, karena semua makanan berrasa, tetapi tidak semua merasa adalah makan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}

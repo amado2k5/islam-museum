@@ -2,13 +2,14 @@
 id: person/salih-ibn-madrak
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salih-ibn-madrak.md}
 ---
 ## Overview
-Salih ibn Madrak, amir of the Tayy. He and his people rose up in the year nine AH and plundered the Iraqi caravan, and, according to al-Suyuti, the property taken from al-Hajjaj was worth a million mithqal {cite:tarikh-khulafa-minhaj-1434 p.576}.
+Saleh ibn Mudrik, pangeran al-Tay. Ia dan rakyatnya memberontak pada tahun kesembilan AH dan menjarah karavan Irak. Menurut Al-Suwaiti, harta yang diambil dari para peziarah bernilai satu juta mithqal {cite:tarikh-khulafa-minhaj-1434 p.576}.
 
-## The account of al-Mas'udi
-al-Mas'udi reports that Nabhan, Sanbas and others of Tayy fell upon the pilgrims at the plain of al-Ajfar in the year 285 AH. The pilgrims were thrown into confusion, many people died of thirst and killing, and some two million dinars were taken {cite:muruj-al-dhahab p.622}.
+## Al-Mas'udi Novel
+Al-Mas'udi menceritakan bahwa Al-Nabhan, Al-Sanbas, dan lainnya dari Tayy menyerang Al-Hajjaj di dataran Al-Ajfar pada tahun 285 H. Al-Hajjaj memasuki keadaan kacau, banyak orang meninggal karena haus dan tewas, dan ia mengambil sekitar dua juta dinar {cite:muruj-al-dhahab p.622}.
 
-## Notes for researchers
-- The two accounts differ in date and in amount. The "nine" year in al-Suyuti corresponds, in the museum's data, to 289 AH, and it needs an additional source to confirm.
+## Catatan untuk Peneliti
+- Kedua catatan tersebut berbeda dalam tanggal dan jumlah. Tahun kesembilan di Suyuti sesuai dengan data museum dengan tahun 289 H, dan memerlukan sumber tambahan untuk konfirmasi.

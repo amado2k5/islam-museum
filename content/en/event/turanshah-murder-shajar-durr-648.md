@@ -2,13 +2,14 @@
 id: event/turanshah-murder-shajar-durr-648
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/turanshah-murder-shajar-durr-648.md}
 ---
 ## Overview
-Al-Suyuti relates that the Franks took Damietta in 647 AH while the sultan al-Malik al-Salih was ill, and he died in mid-Sha'ban. His slave-girl [[person/shajar-al-durr|Shajar al-Durr]] concealed his death and sent to his son [[person/turanshah|Turanshah]]. {cite:tarikh-khulafa-minhaj-1434 p.709}
+Al-Suyuti menceritakan bahwa bangsa Franka merebut Damietta pada tahun 647 AH sementara Sultan al-Malik al-Salih sakit dan meninggal pada pertengahan Sha'ban. Pembantu [[person/shajar-al-durr|Perkelahian di lantai]] Ia menyembunyikan kematiannya dan mengirimkannya kepada putranya [[person/turanshah|Turanshah]]. {cite:tarikh-khulafa-minhaj-1434 p.709}
 
-## The killing of Turanshah
-Turanshah was killed in Muharram 648 AH; his father's mamluks rose against him. They installed Shajar al-Durr, and the Turks swore allegiance to her and to her deputy [[person/izz-al-din-aybak|Izz al-Din Aybak]]. {cite:tarikh-khulafa-minhaj-1434 p.709}
+## Pembunuhan Turanshah
+Turanshah tewas pada Muharram 648 H. Mamluk memberontak melawan ayahnya. Mereka mengadakan Pertempuran Durr, dan Turki bersumpah setia kepadanya dan wakilnya [[person/izz-al-din-aybak|Ezzedine Aybak]]. {cite:tarikh-khulafa-minhaj-1434 p.709}
 
-## Afterwards
-Izz al-Din established himself as sultan in Rabi al-Akhir and took the title al-Malik al-Mu'izz. Then the army swore allegiance to al-Malik al-Ashraf, who was eight years old, and Izz al-Din remained his atabeg. In 652 AH al-Mu'izz abolished the name of al-Ashraf and became independent. {cite:tarikh-khulafa-minhaj-1434 p.709}
+## Setelah itu
+Izz al-Din memantapkan dirinya sebagai sultan di Rabi' al-Akhir dan mengambil gelar Raja al-Mu'izz. Pasukan kemudian bersumpah setia kepada Raja al-Ashraf, yang berusia delapan tahun, dan Izz al-Din tetap berada di bawah kekuasaannya. Pada tahun 652 H, al-Mu'izz menghapus nama al-Sharif dan menjadi merdeka. {cite:tarikh-khulafa-minhaj-1434 p.709}

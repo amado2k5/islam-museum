@@ -2,13 +2,14 @@
 id: event/caliphate-of-muawiya-ii
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/caliphate-of-muawiya-ii.md}
 ---
 ## Overview
-[[person/muawiya-ibn-yazid|Mu'awiya ibn Yazid]] was made caliph by his father's testament in Rabi' al-Awwal 64 AH. al-Suyuti describes him as a good young man. {cite:tarikh-khulafa-minhaj-1434 p.347}
+[[person/muawiya-ibn-yazid|Muawiyah ibn Yazid]] Ia diangkat berdasarkan wasiat ayahnya di Rabi' al-Awl pada tahun 64 H. Al-Suyuti menggambarkannya sebagai pemuda yang benar. {cite:tarikh-khulafa-minhaj-1434 p.347}
 
-## The length of his caliphate
-He was ill when he was made caliph, and he remained ill until he died. He did not go out to the people and did not lead them in prayer. The account says that his caliphate lasted forty days, and it is also said two months, and three months. He died aged twenty-one, though some say twenty. {cite:tarikh-khulafa-minhaj-1434 p.347}
+## Durasi suksesinya
+Ia sakit saat menjadi khalifah dan tetap sakit hingga wafat. Ia tidak keluar kepada rakyat maupun memimpin mereka dalam doa. Narasi menyebutkan masa kejayaannya berlangsung selama empat puluh hari, dan juga dikatakan berlangsung dua dan tiga bulan. Ia meninggal pada usia dua puluh satu tahun, meskipun beberapa orang mengatakan usianya dua puluh tahun. {cite:tarikh-khulafa-minhaj-1434 p.347}
 
-## At his death
-al-Suyuti relates that when he was dying he was asked: "Will you not appoint a successor?" He said that he had not tasted its sweetness, so he would not bear its bitterness. {cite:tarikh-khulafa-minhaj-1434 p.347}
+## Setelah kematiannya
+Al-Suyuti menceritakan bahwa ketika ia sekarat, ia ditanya: "Apakah Anda tidak akan menunjuk penerus?" Ia mengatakan ia tidak pernah merasakan manisnya dan tidak tahan dengan kepahitannya. {cite:tarikh-khulafa-minhaj-1434 p.347}

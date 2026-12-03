@@ -2,10 +2,11 @@
 id: person/yasar-mawla-al-nabi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yasar-mawla-al-nabi.md}
 ---
 ## Overview
-A slave whom the Prophet took as spoil in the expedition against Muharib and Banu Tha'laba, and he placed him with his milch camels, which grazed in the area of al-Jamma' in the outskirts of Medina {cite:ibn-hisham-saqqa 4/290}. Some sick men of [[group/bajila|Bajila]] came, and they were allowed to drink the milk of the camels and their urine until they recovered. Then they attacked him, slaughtered him, drove thorns into his eyes, and drove off the camels. [[person/kurz-ibn-jabir-al-fihri|Kurz ibn Jabir]] pursued them, and they were brought back and punished. See [[event/sariyya-of-kurz-ibn-jabir-against-the-killers-of-yasar|the report and its parallels]] {cite:ibn-hisham-saqqa 4/290}.
+Abd dianggap sebagai rampasan oleh Nabi dalam kampanye melawan Mehrib dan Banu Dha'laba, sehingga ia menempatkannya bersama unta segar yang sedang merumput di daerah komunitas pinggiran kota {cite:ibn-hisham-saqqa 4/290}. Beberapa pria sudah muak dengan [[group/bajila|bagila]] Mereka datang dan membiarkan mereka minum susu unta dan urin sampai mereka pulih. Kemudian mereka menyerangnya, membantainya, menanam duri di matanya, dan mengusir unta itu. [[person/kurz-ibn-jabir-al-fihri|Kurz bin Jaber]] Mereka dikejar, dikembalikan, dan dihukum. Lihat [[event/sariyya-of-kurz-ibn-jabir-against-the-killers-of-yasar|Laporan dan kesamaan]] {cite:ibn-hisham-saqqa 4/290}.
 
-## Notes on the report
-- Nothing is known of Yasar apart from this report. In the two Sahihs he is mentioned as "the Prophet's herdsman" without a name, in the report of the 'Uraniyyun (needs_source).
+## Tanda Baru
+- Hanya laporan ini yang diketahui tentang Yasser. Dalam kedua sumber tersebut, ia disebut sebagai "Gembala Nabi" tanpa namanya, dalam laporan Oranion. (needs_source).

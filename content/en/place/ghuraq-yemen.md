@@ -2,10 +2,11 @@
 id: place/ghuraq-yemen
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ghuraq-yemen.md}
 ---
 ## Overview
-Ghuraq is the place to which [[person/al-daam-ibn-ibrahim|al-Da'am]] went from [[place/khiwan|Khiwan]], some days of Safar 286 AH having passed, when he resolved not to fight al-Hadi. {cite:sira-hadi-ila-al-haqq p.113} The name is printed with the vowels "Ghuraq"; the editor adds no footnote on the place, so no location or coordinates are given. See [[event/al-daam-gives-up-the-fight-and-leaves-khiwan-for-ghuraq-286]].
+Ghuraq adalah tempat yang tepat untuk dikunjungi [[person/al-daam-ibn-ibrahim|Pendukung]] Dipindahkan dari [[place/khiwan|Khivan]], hari-hari berlalu sejak Safar 286 H ketika ia memutuskan untuk tidak melawan al-Hadi. {cite:sira-hadi-ila-al-haqq p.113} Nama dicetak dengan vokal "Ghoraq"; editor tidak menambahkan catatan kaki tentang lokasi, sehingga tidak ada lokasi atau koordinat yang diberikan. Lihat [[event/al-daam-gives-up-the-fight-and-leaves-khiwan-for-ghuraq-286]].
 
 ## In Yaqut's Mu'jam al-Buldan
-Yaqut vocalises the name with a damma on the first letter and a fatha on the second, on the pattern of Zufar, and says it seems to be a form turned from {ghariq}, drowning, or possibly from the horse's outstripping the others after mixing with them. He then says that Ghuraq is a city in Yemen belonging to Hamdan. {cite:mujam-al-buldan-sader-1995 4 p.195}
+Yaqut disebut karena nama dengan huruf 'Dama' di huruf pertama dan fatha di huruf kedua, bergaya 'Zafar', dan ia mengatakan bahwa itu tampak sebagai bentuk transformasi dari tenggelamnya kuda, atau mungkin karena kuda itu lebih unggul atas yang lain setelah kuda bercampur dengan mereka. Ia kemudian mengatakan bahwa tenggelamnya sebuah kota di Yaman adalah milik Hamdan. {cite:mujam-al-buldan-sader-1995 4 p.195}

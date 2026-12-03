@@ -1,15 +1,15 @@
 ---
 id: place/ardahan
 lang: en
-source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-01, source: content/es/place/ardahan.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ardahan.md}
 ---
 ## Overview
-Ardahan is a city in eastern Turkey, at about 41 degrees 8 minutes north latitude and 42 degrees 42 minutes east longitude, on the banks of the Kuručay, which becomes the Kura. It is located at about 1800 m above sea level. {cite:encyclopaedia-of-islam-2 vol. 1 p. 674}
+Ardahan adalah sebuah kota di Turki timur, terletak sekitar 41 derajat 8 menit lintang utara dan 42 derajat 42 menit timur di tepi Sungai Kuruçay, yang kemudian menjadi Kurra. Kota ini berada pada ketinggian sekitar 1800 meter di atas permukaan laut. {cite:encyclopaedia-of-islam-2 vol. 1 p. 674}
 
-## Domain changes
-Ardahan was once the capital of a sanjak in the Kars iyalet. The Treaty of San Stefano (1878) ceded the city, its district, and Kars to Russia. On February 23, 1921, Georgia returned it to them, and since then it has remained Turkish. {cite:encyclopaedia-of-islam-2 vol. 1 p. 674}
+## Perubahan jangkauan
+Ardahan dulunya adalah ibu kota Senjak di Istana Kars. Perjanjian San Stefano (1878) menyerahkan kota, wilayahnya, dan istana kepada Rusia. Pada 23 Februari 1921, Georgia mengembalikannya kepada mereka, dan sejak saat itu tetap menjadi Turki. {cite:encyclopaedia-of-islam-2 vol. 1 p. 674}
 
-## Population
-In 1945, the city had 6,182 inhabitants, and its kaza, 49,699. {cite:encyclopaedia-of-islam-2 vol. 1 p. 674}
+## Populasi
+Pada tahun 1945, populasi kota ini adalah 6.182 jiwa, dan Casa 49.699. {cite:encyclopaedia-of-islam-2 vol. 1 p. 674}

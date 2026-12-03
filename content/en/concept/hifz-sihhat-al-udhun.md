@@ -2,9 +2,10 @@
 id: concept/hifz-sihhat-al-udhun
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hifz-sihhat-al-udhun.md}
 ---
-## The care owed it
-The ear must be cared for: guarded from heat, cold, winds and extreme foreign things lest water or animals enter; its dirt cleaned; then the known oil must keep being dropped in once a week — it is wondrous; and watch kept lest swellings, pustules and ulcers breed in it, for they corrupt the ear ⁦(the drop names are not carried)⁩ {cite:canon-ibn-sina-print-v2 p.217}
-## What harms it
-If pustules are feared, the known drops are used once a week — a safeguard against catarrhs descending into it. What harms the ear and all the senses is indigestion and repletion, above all sleeping on repletion {cite:canon-ibn-sina-print-v2 p.217} {cite:canon-ibn-sina-print-v2 p.218}
+## Perawatan itu sepadan
+Telinga harus dirawat: dilindungi dari panas, dingin, angin, dan benda yang sangat aneh agar air atau hewan tidak masuk; membersihkan kotoran mereka; lalu menuangkan minyak yang sudah dikenal seminggu sekali — ini sangat baik; dan harus berhati-hati agar tidak membesar pembengkakan, lepuhan, atau borok karena merusak telinga (nama tetesan tidak terbawa {cite:canon-ibn-sina-print-v2 p.217}
+## Apa yang merugikan dia?
+Jika ada kekhawatiran akan jerawat, tetes yang diketahui digunakan seminggu sekali — sebagai langkah pencegahan agar capsis tidak masuk ke dalamnya. Yang merusak telinga dan semua indera adalah gangguan pencernaan dan ketidaklengkapan, dan yang terpenting, tidur saat sudah sempurna {cite:canon-ibn-sina-print-v2 p.217} {cite:canon-ibn-sina-print-v2 p.218}

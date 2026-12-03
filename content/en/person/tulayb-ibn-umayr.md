@@ -2,12 +2,13 @@
 id: person/tulayb-ibn-umayr
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tulayb-ibn-umayr.md}
 ---
 ## Overview
-Tulayb ibn Umayr, known by the kunya Abu Adi, a Meccan of the Banu Abd Manaf. His mother was Arwa bint al-Muttalib, aunt of the Prophet {cite:futuh-buldan-maarif-1407 p.156}.
+Tulaib ibn Umar, yang dikenal sebagai Kuniya Abu 'Adi, adalah seorang Mekah dari Banu Abd Manaf. Ibunya adalah Arwa bint al-Muttalib, bibi Nabi. {cite:futuh-buldan-maarif-1407 p.156}.
 
-## Ajnadayn
-He was killed as a martyr at the [[event/battle-of-ajnadayn|Battle of Ajnadayn]]. al-Baladhuri reports that a non-Arab challenged him and struck him with a blow that severed his right hand, so that his sword fell with his hand. Then he came upon him and killed him {cite:futuh-buldan-maarif-1407 p.156-157}.
+## Agnadyne
+Ia dibunuh sebagai martir pada [[event/battle-of-ajnadayn|Pertempuran Agnadain]]. Al-Baldhari menceritakan bahwa seorang non-Arab menantangnya dan memukulnya dengan pukulan yang memotong tangan kanannya, menyebabkan pedangnya jatuh ke tangannya. Kemudian ia menangkap dan membunuhnya {cite:futuh-buldan-maarif-1407 p.156-157}.
 
-al-Baladhuri reports that this was on Monday, twelve nights before the end of Jumada al-Ula of the year 13 AH. The conversion to the Common Era is derived {cite:futuh-buldan-maarif-1407 p.156-157}.
+Al-Baldhari menyebutkan bahwa ini terjadi pada hari Senin, yaitu dua belas malam sebelum akhir Jumada al-Ula pada tahun 13 H. Transisi ke Era Bersama diturunkan {cite:futuh-buldan-maarif-1407 p.156-157}.

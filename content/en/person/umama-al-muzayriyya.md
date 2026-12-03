@@ -2,10 +2,11 @@
 id: person/umama-al-muzayriyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umama-al-muzayriyya.md}
 ---
 ## Overview
-A woman of whom Ibn Ishaq names only her name, her lineage, and two verses she composed on [[event/killing-of-abu-afak|the killing of Abu Afak]]. In them she addresses him as one who denies the religion of God and the man Ahmad, and swears by the One who made them secure that it was an evil wish, and that "a Hanif", meaning a Muslim, had struck him with a spear in the last part of the night, so let him take her in his old age {cite:ibn-hisham-saqqa 4/285}. See [[work/umama-al-muzayriyya-verses-on-abu-afak|the two verses]].
+Seorang wanita yang nama dan garis keturunannya hanya disebutkan oleh Ibn Ishaq, dan dua puisi tentang siapa ia tulis [[event/killing-of-abu-afak|Pembunuhan Abu Afaq]]. Dalam buku-buku itu, dia memanggilnya seolah-olah dia menyangkal agama Tuhan dan pria itu adalah Ahmad, dan dia bersumpah demi Tuhan yang membuat mereka percaya bahwa ini adalah kejahatan, dan bahwa "Hanif," yang berarti Muslim, telah memukulnya dengan tombak larut malam, jadi biarlah dia mengambilnya di usia tua, biarlah dia mengambilnya di usia tua {cite:ibn-hisham-saqqa 4/285}. lihat [[work/umama-al-muzayriyya-verses-on-abu-afak|Dua ayat]].
 
-## Notes on the report
-- Her nisba is "al-Muzayriyya" as in the edition. In other books it is "al-Muridiyya" (needs_source).
+## Tanda Baru
+- Dasarnya adalah "Al-Muziriyya" seperti dalam edisi. Dalam buku lain, disebut "Al-Muriyadiya" (needs_source).

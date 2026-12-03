@@ -2,23 +2,24 @@
 id: person/salif-keita-footballer
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salif-keita-footballer.md}
 ---
 
-# Salif Keïta
+# Salif Keita
 
 ## Summary
 
-Salif Keïta — full name Salif Keïta Traoré — was a Malian footballer, born in Bamako in 1946 and died there in 2023. {cite:wikipedia-salif-keita-footballer-en} A striker nicknamed the "Black Panther", he became an icon at Saint-Étienne, won the first African Footballer of the Year award in 1970, and played for Marseille, Valencia and Sporting CP. {cite:wikipedia-salif-keita-footballer-en} He is not the musician Salif Keita (born 1949). {cite:wikidata-salif-keita-footballer} No source consulted makes any statement of his religion, so his data record records his faith as unknown. {cite:wikipedia-salif-keita-footballer-en}{cite:wikidata-salif-keita-footballer}
+Salif Keita — nama lengkap Salif Keita Traoré — adalah seorang pemain sepak bola Mali, lahir di Bamako pada tahun 1946 dan meninggal di sana pada tahun 2023. {cite:wikipedia-salif-keita-footballer-ar} Seorang penyerang yang dijuluki 'Black Panther,' ia menjadi ikon Saint-Étienne, memenangkan penghargaan Pemain Afrika Terbaik pertamanya pada tahun 1970, dan bermain untuk Marseille, Valencia, dan Sporting Lisbon. {cite:wikipedia-salif-keita-footballer-en} Dia bukan musisi Salif Keita (lahir 1949). {cite:wikidata-salif-keita-footballer} Tidak ada referensi tentang agamanya dalam sumber yang ditinjau, sehingga imannya tetap tidak diketahui dalam catatannya. {cite:wikipedia-salif-keita-footballer-ar}{cite:wikidata-salif-keita-footballer}
 
 ## Career
 
-Keïta began in Mali with Real Bamako, winning three Malian Cups, and Stade Malien, reaching the African Cup of Champions Clubs final with both. {cite:wikipedia-salif-keita-footballer-fr} At 23 he joined Saint-Étienne, where he won three French league titles and two French Cups and became one of the club's defining players. {cite:wikipedia-salif-keita-footballer-fr} He later played for Marseille, Valencia and Sporting CP — winning a Portuguese Cup with the last — and finished his career in the United States with the New England Tea Men. {cite:wikipedia-salif-keita-footballer-fr} In 1970 he became the first player to receive the African Footballer of the Year award. {cite:wikipedia-salif-keita-footballer-en}
+Keita memulai karier di Mali bersama Real Bamako, memenangkan tiga Piala Mali dan Stadion Maliane, serta mencapai final Piala Champions CAF dengan keduanya. {cite:wikipedia-salif-keita-footballer-fr} Pada usia 23 tahun, ia bergabung dengan Saint-Étienne, memenangkan tiga gelar liga Prancis dan dua Piala Prancis, menjadi salah satu pemain paling menonjol dalam sejarah klub tersebut. {cite:wikipedia-salif-keita-footballer-fr} Ia kemudian bermain untuk Marseille, Valencia, dan Sporting Lisbon — memenangkan Piala Portugal bersama Sporting Lisbon — dan mengakhiri kariernya di Amerika Serikat bersama New England Team. {cite:wikipedia-salif-keita-footballer-fr} Pada tahun 1970, ia menjadi pemain pertama yang memenangkan penghargaan African Player of the Year. {cite:wikipedia-salif-keita-footballer-en}
 
-## Faith in the sources
+## Iman pada Sumber
 
-None of the sources read makes any statement of his religion. The English, French and Arabic articles on the footballer were each read in full and none mentions religion in its text or categories; Wikidata carries no religion value for him at all. {cite:wikipedia-salif-keita-footballer-en}{cite:wikipedia-salif-keita-footballer-fr}{cite:wikipedia-salif-keita-footballer-ar}{cite:wikidata-salif-keita-footballer} Statements attached to his namesake the musician concern a different man and are not transferred. On complete absence, his record states his faith as unknown. {cite:wikipedia-salif-keita-footballer-en}
+Tidak ada sumber yang membaca agamanya yang disebutkan di mana pun. Artikel bahasa Inggris, Prancis, dan Arab tentang pesepakbola ini telah dibaca secara lengkap, dan tidak ada yang menyebutkan agama dalam teks atau kategorinya; dan Wikipedia sama sekali tidak memiliki nilai untuk agamanya. {cite:wikipedia-salif-keita-footballer-en}{cite:wikipedia-salif-keita-footballer-fr}{cite:wikipedia-salif-keita-footballer-ar}{cite:wikidata-salif-keita-footballer} Apa yang dikaitkan dengan nama musiknya berkaitan dengan pria lain dan tidak diteruskan kepadanya. Dalam ketidakhadiran sama sekali, catatan imannya tidak diketahui. {cite:wikipedia-salif-keita-footballer-ar}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

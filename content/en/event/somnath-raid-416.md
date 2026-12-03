@@ -2,13 +2,14 @@
 id: event/somnath-raid-416
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/somnath-raid-416.md}
 ---
-## Summary
-In 418 AH a letter arrived from King Mahmud ibn Subuktakin reporting his conquest of lands in India and his breaking of Somnath {cite:shadharat-dhahab p. 209}.
+## Ringkasan
+Pada tahun 418 H, sebuah pesan datang dari Raja Mahmud bin Subtakin yang memberitahukan invasinya ke tanah Indian dan penghancuran Somnath. {cite:shadharat-dhahab p. 209}.
 
-## The idol and its endowments
-The idol and its people are described: they came to it from every deep valley and offered sacrifices to it. Its endowments grew to 10,000 villages, and the treasury of the idol was filled with money. It had a thousand servants, three hundred who shaved for its sake, and three hundred who sang {cite:shadharat-dhahab p. 209}.
+## Patung dan bakatnya
+Patung dan penduduknya digambarkan: Mereka datang dari setiap lembah dalam dan mempersembahkan korban kepadanya. Pemukimannya berkembang menjadi 10.000 desa, dan harta karun patung itu penuh dengan uang. Patung itu memiliki seribu pelayan, tiga ratus yang bersumpah untuknya, dan tiga ratus bernyanyi {cite:shadharat-dhahab p. 209}.
 
-## The march and the defeat
-Mahmud set out in Sha'ban 416 AH with 30,000 horsemen apart from the volunteers. He reached the town of the idol, took the idol and the land, and fires were lit around the idol until it broke apart. Fifty thousand people of the town were killed {cite:shadharat-dhahab p. 209}.
+## Perjalanan dan Kekalahan
+Mahmud berangkat di Sha'ban tahun 416 AH dengan 30.000 penunggang kuda selain sukarelawan. Ia tiba di kota patung itu, mengambil patung dan tanahnya, lalu membakar di sekitar patung hingga pecah. Lima puluh ribu penduduk kota tewas {cite:shadharat-dhahab p. 209}.

@@ -2,16 +2,21 @@
 id: person/tufayl-ibn-amr-al-dawsi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tufayl-ibn-amr-al-dawsi.md}
 ---
-Tufayl ibn Amr al-Dawsi was a noble of the Daws tribe and its outstanding poet, known as Dhu al-Nur. He came to Mecca towards the end of the eleventh year of prophethood. The leaders of Quraysh came to him and warned him about the Prophet, claiming that his speech was like magic that separates a man from his father and his brother. {cite:mubarakpuri-raheeq}
+Al-Tufayl ibn Amr al-Dawsi, bangsawan suku Daws dan penyairnya Al-Muflaq, yang dijuluki Dhi al-Nur, tiba di Mekah pada akhir tahun kesebelas masa kenabian. Para kepala Quraisy datang kepadanya memperingatkan tentang Nabi dan mengklaim bahwa kata-katanya seperti sihir yang memisahkan seseorang, ayahnya, dan saudaranya. {cite:mubarakpuri-raheeq}
 
-He stuffed cotton into his ears, out of fear that he would hear anything of his speech. Then he entered the mosque and stood near the Prophet while he prayed at the Kaaba. God willed that he should hear some of his words. He said to himself, “May my mother lose me! By God, I am an intelligent man and a poet; nothing of what is good or bad is hidden from me. Why should I not listen?” He followed the Prophet to his house, heard the Qur'an, became Muslim, and bore witness to the truth. {cite:mubarakpuri-raheeq}
+Telinganya cabul, begitu terdistorsi sehingga ia tidak mendengar apa pun yang diucapkan. Kemudian ia masuk ke masjid dan berdiri dekat dengan Nabi saat ia sedang shalat di Ka'bah. Allah menolak membiarkan ia mendengar beberapa kata-katanya; ia berkata pada dirinya sendiri: 'Angkatlah ibuku, demi Allah, aku adalah orang bijak dan penyair yang tersembunyi dari keburukan kecantikan. Apa yang menghalangiku untuk mendengarkan?' Jadi Nabi mengikutinya pulang, mendengar Al-Qur'an, memeluk Islam, dan bersaksi akan kebenaran. {cite:mubarakpuri-raheeq}
 
-He went back to his people in Yemen to call them to Islam, and he kept at it until he came to the Prophet in Medina during the expedition of Khaybar, with seventy or eighty households from his people. {cite:mubarakpuri-raheeq}
+Ia kembali kepada bangsanya di Yaman dengan mengundang mereka ke Islam, dan ia tetap bersama mereka hingga ia datang kepada Nabi di Madinah dengan tujuh puluh atau delapan puluh rumah dari kaumnya selama Pertempuran Khaybar. {cite:mubarakpuri-raheeq}
 
-## Islam in Mecca (The Sealed Nectar pp.133-134)
-He came to Mecca in the eleventh year of the mission. The people of Mecca warned him about the Prophet and said that his speech was like magic. He stuffed his ears with cotton, but then he heard some of his words. The Prophet offered him Islam and recited the Qur'an to him, and he became Muslim. He asked that God give him a sign. His sign was a light on his face, which then moved to his whip. Later his father and his wife became Muslim. He emigrated after the Battle of the Trench with seventy or eighty households of his people, and he was martyred on the day of Yamama. {cite:mubarakpuri-raheeq p.133} {cite:mubarakpuri-raheeq p.134}.
+
+## Islam di Mekah (Al-Raheeq Al-Makhtum, hlm. 133–134)
+Ia tiba di Mekah pada tahun kesebelas setelah misi. Orang-orangnya memperingatkannya tentang Nabi, mengatakan bahwa kata-katanya seperti sihir. Ia menepuk telinganya dengan kapas lalu mendengar beberapa kata-katanya. Nabi mempersembahkan Islam kepadanya, membaca Al-Qur'an, dan ia menerima Islam, memohon kepada Allah agar membuat tanda untuknya. Tandanya adalah cahaya di wajahnya, lalu ia pergi ke cambuknya. Kemudian ayah dan istrinya memeluk Islam, dan ia bermigrasi setelah parit bersama tujuh puluh atau delapan puluh rumah bangsanya, dan menjadi syahid pada hari Yamama {cite:mubarakpuri-raheeq p.133} {cite:mubarakpuri-raheeq p.134}.
 
 ## From Omar Abdelkafy's series on the Hikam of Ibn Ata Allah
-Omar Abdelkafy relates that Quraysh warned al-Tufayl ibn Amr against the Prophet, calling him a sorcerer, poet and soothsayer who parts a man from his wife, so that he put cotton in his ears, then lifted it without meaning to and heard wondrous words such as he had never heard; and that after he embraced Islam God gave him a sign, a light that shone for him when the night grew dark. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:37:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:37:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:38:00}
+Umar Abd al-Kafi menceritakan bahwa Quraisy memperingatkan al-Tufayl ibn Amr tentang Nabi, mengatakan bahwa ia adalah seorang penyihir, penyair, dan peramal yang memisahkan seseorang dari istrinya. Ia menempelkan kapas ke telinganya, lalu tanpa sengaja mengangkatnya, dan ia mendengar kata-kata aneh yang belum pernah ia dengar. Setelah memeluk Islam, Allah memberinya sebuah tanda: cahaya yang meneranginya saat malam mulai gelap. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:37:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:37:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:38:00}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa Dosi datang kepada Nabi dan memberitahunya bahwa Dosa telah membangkang, maka berdoalah melawan mereka. Nabi memanggil bimbingan, dan bahwa dia memeluk Islam di Mekah, kembali kepada umatnya, lalu bergabung dengan Nabi {cite:islamenc 108/10197}.

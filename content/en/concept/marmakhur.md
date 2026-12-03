@@ -2,23 +2,24 @@
 id: concept/marmakhur
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/marmakhur.md}
 ---
 
 ## Nature and selection
-Well known; its flower is dusty and inclines to green, sweet and aromatic in smell {cite:canon-ibn-sina-print-v1 p.556}.
+Terkenal; bunganya berdebu dan cenderung hijau, manis, dan harum {cite:canon-ibn-sina-print-v1 p.556}.
 
 ## Temperament
-Al-Dimashqi said marmakhur is hotter than marjoram and stronger, hot in the third degree and dry in the second {cite:canon-ibn-sina-print-v1 p.556}.
+Al-Damaskus mengatakan bahwa marmakhour lebih panas dan lebih kuat daripada marzanqush, panas di tingkat tiga dan kering di tingkat dua {cite:canon-ibn-sina-print-v1 p.556}.
 
-## Actions and properties
-Fine, dissolving, soothing wind, and opening phlegmatic obstructions wherever they are {cite:canon-ibn-sina-print-v1 p.556}.
+## Kata kerja dan Properti
+Angin halus, larut, menenangkan yang membuka penghalang dahak di mana pun mereka berada {cite:canon-ibn-sina-print-v1 p.556}.
 
-## Head, ears and teeth
-Put in wine it intoxicates quickly and smelling it over the wine gives headache, but smelling it or bending over its steaming-bath dissolves all vapours and cold headache, like wormwood {cite:canon-ibn-sina-print-v1 p.556}.
+## Organ kepala
+Saat dimasukkan ke dalam anggur, aroma ini menimbulkan bau yang kuat, dan mencium aroma anggur menyebabkan sakit kepala, tetapi mencium aroma atau membungkuk di atas bak mandi panasnya akan melarutkan semua asap dan sakit kepala dingin, seperti wormwood. {cite:canon-ibn-sina-print-v1 p.556}.
 
-## Digestion and the organs of nourishment
-It strengthens the stomach, opens obstructions of the viscera and dries the stomach's moisture {cite:canon-ibn-sina-print-v1 p.556}.
+## Organ makanan
+Obat ini memperkuat lambung, membuka penyumbatan di usus, dan mengeringkan kelembapan lambung {cite:canon-ibn-sina-print-v1 p.556}.
 
 ## Excretory organs
-It strengthens the intestines {cite:canon-ibn-sina-print-v1 p.556}.
+Memperkuat usus {cite:canon-ibn-sina-print-v1 p.556}.

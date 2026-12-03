@@ -2,20 +2,21 @@
 id: question/how-did-the-prophet-live-before-prophethood
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/how-did-the-prophet-live-before-prophethood.md}
 ---
 
 ## Short answer
-[[person/muhammad|The Prophet]] grew up an orphan. He was nursed in the desert of Banu Sa'd, his father died before he was born, his mother died when he was six, and his grandfather when he was eight, after which his uncle Abu Talib took him in {cite:mubarakpuri-raheeq p.53} {cite:mubarakpuri-raheeq p.57} {cite:mubarakpuri-raheeq p.58}. In his youth he travelled for trade, tended sheep, witnessed the War of al-Fijar and the Pact of al-Fudul, married Khadija at the age of twenty-five, and was known among his people as al-Amin {cite:mubarakpuri-raheeq p.59-64}.
+Berasal [[person/muhammad|Sang Nabi]] Yatim piatu: Dia disusui di gurun Banu Sa'd, ayahnya meninggal sebelum kelahirannya, ibunya pada masa pembantunya, dan kakeknya di usia delapan tahun, sehingga pamannya Abu Talib merawatnya {cite:mubarakpuri-raheeq p.53} {cite:mubarakpuri-raheeq p.57} {cite:mubarakpuri-raheeq p.58}. Di masa mudanya, ia melakukan perjalanan perdagangan, menggembalakan domba, menyaksikan perang orang jahat dan aliansi para terkutuk, menikah dengan Khadijah pada usia dua puluh lima tahun, dan dikenal di kalangan bangsanya sebagai Al-Amin {cite:mubarakpuri-raheeq p.59-64}.
 
-## Childhood
-He was born in Mecca in the Year of the Elephant ([[event/year-of-the-elephant-and-birth|the birth]]). He was nursed first by Thuwayba and then by Halima in the desert of Banu Sa'd, following the custom of Meccan families of [[concept/istirda-al-badiya|sending infants to be nursed in the desert]] {cite:mubarakpuri-raheeq p.54} {cite:mubarakpuri-raheeq p.55}. His mother died at al-Abwa when he was six ([[event/death-of-amina|the death of Amina]]). Then his grandfather Abd al-Muttalib died when he was eight, and Abu Talib took him in ([[event/death-of-abd-al-muttalib|the death of Abd al-Muttalib]]) {cite:mubarakpuri-raheeq p.57} {cite:mubarakpuri-raheeq p.58}.
+## Masa Kecil
+Ia lahir di Mekah pada Tahun Gajah ([[event/year-of-the-elephant-and-birth|Kelahiran]]), dan Thuwaybah merawatnya, lalu Halima di gurun Banu Saad, mengikuti adat rakyat Mekah di [[concept/istirda-al-badiya|Menyusui di Badia]] {cite:mubarakpuri-raheeq p.54} {cite:mubarakpuri-raheeq p.55}. Ibunya meninggal karena status ayah saat ia berusia enam tahun.[[event/death-of-amina|Kematian yang Aman]]), lalu kakeknya Abdul Muttalib meninggal saat ia berusia delapan tahun, sehingga Abu Talib mendukungnya ([[event/death-of-abd-al-muttalib|Kematian Abdul Muttalib]]) {cite:mubarakpuri-raheeq p.57} {cite:mubarakpuri-raheeq p.58}.
 
-## Youth
-At the age of twelve he travelled with his uncle to Syria, where he met Bahira ([[event/bahira-encounter|the meeting with Bahira]]). At fifteen he witnessed [[event/harb-al-fijar|the War of al-Fijar]], and then [[event/hilf-al-fudul|the Pact of al-Fudul]]. He tended sheep. At twenty-five he traded with Khadija's property and then married her ([[event/marriage-to-khadija|the marriage to Khadija]]) {cite:mubarakpuri-raheeq p.58} {cite:mubarakpuri-raheeq p.59} {cite:mubarakpuri-raheeq p.60} {cite:mubarakpuri-raheeq p.61}. At thirty-five Quraysh made him the arbiter in placing the Black Stone ([[event/rebuilding-of-the-kaaba|the rebuilding of the Kaaba]]) {cite:mubarakpuri-raheeq p.62}.
+## Masa Muda
+Pada pukul dua belas malam, ia melakukan perjalanan bersama pamannya ke Levant dan bertemu dengan sebuah danau ([[event/bahira-encounter|Lake Meeting]]), dan pada tanggal lima belas, ia memberikan kesaksian [[event/harb-al-fijar|Perang para jahat]] maka [[event/hilf-al-fudul|Hilf al-Fudul]], dan menggembalakan domba, dan pada tanggal dua puluh lima ia memperdagangkan kekayaan Khadijah dan menikahinya ([[event/marriage-to-khadija|Pernikahan dengan Khadija]]) {cite:mubarakpuri-raheeq p.58} {cite:mubarakpuri-raheeq p.59} {cite:mubarakpuri-raheeq p.60} {cite:mubarakpuri-raheeq p.61}. Pada tahun ketiga puluh lima, Quraisy memberinya kebijaksanaan dengan meletakkan Batu Hitam ([[event/rebuilding-of-the-kaaba|Membangun Ka'bah]]) {cite:mubarakpuri-raheeq p.62}.
 
-## His portrayal in the author's account
-The author describes him before prophethood as given to long silence and reflection, and averse to idols, so that he would not attend their festivals and could not bear to swear by al-Lat and al-Uzza. His qualities made him the most truthful of his people in speech and the most trustworthy in what was entrusted to him, until they called him [[concept/al-amin|al-Amin]] {cite:mubarakpuri-raheeq p.63} {cite:mubarakpuri-raheeq p.64}.
+## Fotonya bersama penulis
+Penulis menggambarkan dia sebelum menjadi nabi sebagai seorang yang lama diam dan merenung, serta penolakannya terhadap berhala sehingga dia tidak menghadiri festival untuk mereka atau sabar bersumpah pada Al-Lat dan Al-Uzza. Melalui ini, dia menjadi yang paling jujur dan dapat dipercaya di antara umatnya sampai dia diangkat [[concept/al-amin|Sekretaris]] {cite:mubarakpuri-raheeq p.63} {cite:mubarakpuri-raheeq p.64}.
 
-## Notes for researchers
-- The whole answer is taken from Al-Raheeq al-Makhtum, a modern biography that relies on Ibn Hisham and the hadith sources. The academic reading of this period is not presented here.
+## Catatan untuk Peneliti
+- Seluruh jawaban berasal dari penyajian nektar tersegel, sebuah buku biografi kontemporer yang mengandalkan Ibn Hisham dan sumber hadits; pembacaan akademis era ini tidak disajikan di sini.

@@ -2,26 +2,27 @@
 id: person/sadir-palwan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sadir-palwan.md}
 ---
 
-# Sadir Palwan
+# Sadeer Balwan
 
 ## Summary
-Sadir Palwan (1798–1871) was a Uyghur folk hero and poet of Ghulja, in the Ili region of Xinjiang, and one of the leaders of the Uyghur uprising of 1864 against Qing rule in the Ili valley. Remembered in Uyghur and Kazakh tradition as a batyr — a champion of enormous strength — he took part in person, in his late sixties, in the storming of Qing fortresses, and his songs are still sung. {cite:wikipedia-sadir-palwan-ru} {cite:wikipedia-sadir-palwan-zh}
+Sadir Balwan (1798–1871) adalah seorang pahlawan populer dan penyair Uyghur dari Gulja di wilayah Ili, Sanjan, serta salah satu pemimpin pemberontakan Uyghur pada tahun 1864 melawan pemerintahan Qing di Lembah Ili. Ia dikenang oleh ingatan Uyghur dan Kazakh sebagai pahlawan (Batyr) yang sangat berkuasa. Ia secara pribadi ikut serta dalam penyerbuan benteng-benteng Qing di usia akhir enam puluhan, dan lagu-lagunya masih diceritakan. {cite:wikipedia-sadir-palwan-ru} {cite:wikipedia-sadir-palwan-zh}
 
-## Origins
-He was born in 1798 at Mollatokhtiyuzi, a village near Ghulja, and his birth name was Sadir Khoshakhmat: his father Khoshakhmat had come to Ili from Khotan in 1766. The byname Palwan — "champion" or "wrestler" — was given for his huge stature and strength and for his feats in the Uyghur national movement, and it displaced his birth name entirely. From his youth he joined armed actions against the Chinese administration of the region. {cite:wikipedia-sadir-palwan-ru} {cite:wikipedia-sadir-palwan-kk}
+## Masa kecilnya
+Ia lahir pada tahun 1798 di desa Mulla Tokhti Yuzi dekat Golja, dan nama lahirnya adalah Sadir Khosh Ahmed; ayahnya, Khosh Ahmed, datang ke Ili dari Khotan pada tahun 1766. Julukannya 'Balwan' — yang berarti juara atau pegulat — memberinya julukan tersebut karena posturnya yang besar, kekuatan, dan kontribusinya terhadap gerakan nasional Uyghur, yang menutupi nama aslinya. Sejak muda, ia ikut serta dalam aksi bersenjata melawan pemerintahan Tiongkok di wilayah tersebut. {cite:wikipedia-sadir-palwan-ru} {cite:wikipedia-sadir-palwan-kk}
 
-## The Ili uprising of 1864
-When the Uyghurs of the Ili region rose in 1864, Sadir Palwan was one of the uprising's organisers, alongside Abdurasul Beg and Alakhan Sultan; the Chinese article dates his leading of the rebel army to 10 November 1864 and says the rebels took the whole Ili region. Despite his advanced age he personally fought in the assaults on the Qing fortresses of Bayandai and Chilpanza. The Kazakh article likewise counts him among the leaders of the Ghulja peasant rising of 1864–67 and records that he was imprisoned several times across a life spent fighting the Manchu-Qing authorities and the local feudal begs. {cite:wikipedia-sadir-palwan-ru} {cite:wikipedia-sadir-palwan-kk} {cite:wikipedia-sadir-palwan-zh}
+## Pemberontakan Ély tahun 1864
+Ketika Uyghur di wilayah Ili memberontak pada tahun 1864, Sadir Balwan adalah salah satu pengorganisir pemberontakan bersama Abdul Rasul Bey dan Alkhan Sultan; artikel Tiongkok tersebut mencatat kepemimpinannya atas tentara revolusioner pada 10 November 1864, dan menyatakan bahwa para pemberontak menduduki seluruh wilayah Ili. Meski usianya sudah lanjut, ia berjuang sendiri dalam menyerbu benteng Bayandai dan Chilpanza milik Qing. Artikel Kazakh juga menganggapnya sebagai salah satu pemimpin pemberontakan petani Gulja (1864–1867) dan menyebutkan bahwa ia beberapa kali dipenjara selama hidupnya melawan para penguasa feodal Manchu, Qing, dan regional. {cite:wikipedia-sadir-palwan-ru} {cite:wikipedia-sadir-palwan-kk} {cite:wikipedia-sadir-palwan-zh}
 
-## Poet and memory
-Sadir Palwan composed and himself performed poems that spread widely among the people; the Kazakh article names several by their opening lines. His life later became the subject of a play (M. Asimov, 1958) and a novella (I. Mukhlisov, 1964), and a memorial hall to him stands in his home village, built at a villager's expense. He died of illness in 1871 and was buried in the Muslim cemetery of Mollatokhtiyuzi. {cite:wikipedia-sadir-palwan-kk} {cite:wikipedia-sadir-palwan-zh} {cite:wikipedia-sadir-palwan-ru}
+## Penyair dan Memori
+Sadir Balwani menulis puisi dan membawakannya sendiri, yang menyebar luas di kalangan masyarakat, dan artikel Kazakh menyebutkan beberapa di antaranya sebagai kredit pembuka. Kehidupannya kemudian menjadi subjek sebuah drama (M. Asimov, 1958) dan novel pendek (I. Makhlisov, 1964), dan sebuah aula peringatan yang dinamai menurut namanya didirikan di desanya, dibangun oleh seorang lokal atas biaya dirinya. Ia meninggal karena sakit pada tahun 1871 dan dimakamkan di pemakaman Muslim di Mulla Tukhti Yuzi. {cite:wikipedia-sadir-palwan-kk} {cite:wikipedia-sadir-palwan-zh} {cite:wikipedia-sadir-palwan-ru}
 
-## Faith
-His faith is recorded as unknown, unflagged. No source read names any religious affiliation for him: the Russian article records only his burial in a Muslim cemetery, the Kazakh and Chinese articles say nothing about religion, and Wikidata carries no religion value for him. Burial in a Muslim cemetery and leadership of a rising in a Muslim land are circumstances, not attestations, and no school reading exists anywhere to weigh. {cite:wikipedia-sadir-palwan-ru} {cite:wikidata-sadir-palwan}
+## Agamanya
+Agamanya dicatat secara anonim tanpa peringatan. Tidak ada sumber dari sumber tertulis yang menyebutkan afiliasi agama untuknya: artikel Rusia hanya menyebutkan pemakamannya di pemakaman Muslim, artikel Kazakh dan Tiongkok tidak membahas agama, dan Wikidata tidak menghargai agamanya. Pemakaman di pemakaman Muslim dan memimpin pemberontakan di tanah Muslim adalah dua amplop, bukan kesaksian, dan tidak ada pembacaan sekte di mana pun yang bisa ditimbang. {cite:wikipedia-sadir-palwan-ru} {cite:wikidata-sadir-palwan}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap kejadian.

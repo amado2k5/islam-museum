@@ -2,10 +2,11 @@
 id: person/zarqa-al-yamama
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zarqa-al-yamama.md}
 ---
 ## Overview
-Zarqa' al-Yamama is Yamama bint Murr, sister of Rabah ibn Murr, a woman of blue eyes from Jadis. al-Mas'udi describes her as having no one on earth with keener sight: she could see a rider from a distance of three nights {cite:muruj-al-dhahab p. 455-456}.
+Zarqa' al-Yamama adalah Yamama bint Mur, saudara perempuan Rabbah ibn Murr, seorang wanita bermata biru dari Jidi. Al-Mas'udi menggambarkannya sebagai tidak ada yang lebih tajam di dunia: dia melihat seorang ksatria dari tiga malam jauh {cite:muruj-al-dhahab p. 455-456}.
 
-## The army of Hassan
-She warned her people of the army of Hassan when the trees began to move, and they called her a liar, so Hassan destroyed them. Then he ordered her eyes put out, and found within them black veins. She said that it was a black stone called antimony, with which she used to apply kohl. He ordered her crucified at the gate of Jaww, and so Yamama was named {cite:muruj-al-dhahab p. 455-456}.
+## Tentara Hassan
+Dia memperingatkan rakyatnya tentang pasukan Hasan ketika pohon-pohon mulai bergerak, sehingga mereka menyebutnya bohong, dan Hassan menghancurkannya. Kemudian dia memerintahkan agar matanya dipadamkan, dan ditemukan urat-urat hitam di dalamnya. Dia mengatakan itu adalah batu hitam yang disebut antimoni, yang dia gunakan untuk mengoleskan kohl. Dia memerintahkan penyalibannya di gerbang Juw, dan dia dinamai Yamama {cite:muruj-al-dhahab p. 455-456}.

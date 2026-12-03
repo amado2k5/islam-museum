@@ -2,16 +2,17 @@
 id: object/manat
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/manat.md}
 ---
-## Summary
-Manat is one of the oldest idols of the Arabs in the account of al-Raheeq al-Makhtum. It stood at al-Mushallal on the Red Sea coast near [[place/qudayd|Qudayd]], and together with [[object/al-lat|al-Lat]] and [[object/al-uzza|al-Uzza]] it was among their greatest idols {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}.
+## Ringkasan
+Manat dianggap sebagai salah satu patung Arab tertua dalam novel 'The Sealed Nectar.' Patung ini terletak di air terjun, di pesisir Laut Merah dekat [[place/qudayd|Lebih Lama]], dan bekerja sama dengan [[object/al-lat|Latt]] و [[object/al-uzza|Turut bercita-cita]] Dia adalah salah satu idola terbesar mereka {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}.
 
-## On the order of the idols
-The author notes that among their oldest idols was Manat. Then they took al-Lat in Ta'if, and then they took al-Uzza at Wadi Nakhla. Then shirk multiplied and idols multiplied in every part of the Hijaz, until each tribe had an idol and then each house {cite:mubarakpuri-raheeq p.35}. The rites of its worship are covered in [[concept/ibadat-al-asnam-jahiliyya|Idol worship in the Jahiliyya]].
+## Sesuai urutan patung
+Penulis menunjukkan bahwa salah satu arca tertua mereka adalah Manat. Kemudian mereka merebut Taif, kemudian merebut Al-'Azza di Wadi Nakhla. Kemudian politeisme berlipat ganda dan berhala bertambah di setiap bagian Hijaz, hingga setiap suku memiliki patung dan kemudian setiap rumah {cite:mubarakpuri-raheeq p.35}. Ritual pemujaannya dicakup oleh [[concept/ibadat-al-asnam-jahiliyya|Pemujaan berhala pada era pra-Islam]].
 
-## Not covered here
-The veneration of the Aws and the Khazraj for Manat, and its demolition at its entrances after the conquest.
+## Apa yang tidak disebutkan di sini
+Ia memuja al-Aws dan Khazraj hingga Lamnat, dan menghancurkannya saat pintu masuk setelah penaklukan.
 
 ## For young visitors
-Manat is an ancient idol on the sea coast between Mecca and Medina, which some Arabs worshipped before Islam.
+Manat adalah patung kuno yang terletak di pesisir antara Mekah dan Madinah, dan beberapa orang Arab memujanya sebelum Islam.

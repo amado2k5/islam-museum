@@ -2,10 +2,11 @@
 id: event/konya-ince-minaret-663
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/konya-ince-minaret-663.md}
 ---
-## Summary
-The [[building/ince-minaret-medrese|Ince Minareli Medrese]] ('slender-minaret madrasa') at Konya was built about 663/1264-65 by the master Kaluk (Koluk) ibn Abd Allah. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 289}
+## Ringkasan
+Aku membangun [[building/ince-minaret-medrese|Sekolah Menara İnce]] (Menara Tinggi) di Konya sekitar tahun 663 H / 1264–1265 M oleh pengrajin Kaluk bin Abdullah. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 289}
 
-## Minaret and portal
-Heavily restored, the madrasa lost two-thirds of its brick minaret in 1317/1899; the minaret had served as a foil to the portal's giant inscriptive bands, developed out of simple decorative forms better suited to wood. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 289}
+## Menara dan pintu masuk
+Sekolah ini dipugar secara besar-besaran dan kehilangan dua pertiga menara batanya pada tahun 1317 H / 1899 M; menara ini melengkapi pita tulisan raksasa di pintu masuk, yang dikembangkan dari bentuk dekoratif yang sudah kokoh dalam pertukangan kayu. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 289}

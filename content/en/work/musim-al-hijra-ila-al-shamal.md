@@ -2,10 +2,11 @@
 id: work/musim-al-hijra-ila-al-shamal
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/musim-al-hijra-ila-al-shamal.md}
 ---
-## Overview
-The novel by al-Tayib Salih (1966): the return of Mustafa Sa'id from London to a Sudanese village on the Nile, after years in which he embodied what the West wanted, and the tragedy of the encounter between coloniser and colonised is revealed. {cite:wikidata}
+## Ringkasan
+Novel Al-Tayeb Saleh (1966); kembalinya Mustafa Said dari London ke sebuah desa Sudan di tepi Sungai Nil setelah bertahun-tahun di mana ia mewujudkan apa yang diinginkan Barat, mengungkap tragedi pertemuan antara penjajah dan penjajah. {cite:wikidata}
 
-## Legacy
-It was chosen among the hundred most important novels in history and was translated as 'Season of Migration to the North'; it is taught as a foundational text of postcolonial literature. {cite:wikidata}
+## Dampak
+Dipilih dari seratus novel terpenting dalam sejarah dan diterjemahkan dengan judul 'The Season'; novel ini mempelajari teks dasar dalam sastra pascakolonial. {cite:wikidata}

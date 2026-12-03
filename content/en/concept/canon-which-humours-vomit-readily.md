@@ -2,10 +2,11 @@
 id: concept/canon-which-humours-vomit-readily
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-which-humours-vomit-readily.md}
 ---
-## Summary
-Ibn Sina says some humours answer vomiting quickly, as bile does, others resist it, as black bile does, and others go either way, as phlegm does, that for a feverish person purging is sounder than vomiting, and that vomiting is impossible for those whose humour runs downward, as with the lientery {cite:canon-ibn-sina-print-v1 p.278}.
+## Ringkasan
+Ibn Sina mengatakan bahwa beberapa humor merespons dengan muntah dengan cepat, seperti empedu, yang lain melawan, seperti empedu hitam, dan beberapa pergi ke segala arah, seperti dahak. Pemurnian lebih akurat daripada muntah untuk orang yang demam, dan muntah tidak mungkin dilakukan oleh seseorang yang cenderung mengeluarkan cairan, seperti halnya liantree {cite:canon-ibn-sina-print-v1 p.278}.
 
-## How the humours differ
-Some humours, such as bile, mostly respond quickly to vomiting; some, such as black bile, resist it; and some, such as phlegm, are sometimes one and sometimes the other. For a feverish person purging is sounder than vomiting, and for those whose humour is running downward, such as sufferers of lientery, vomiting cannot be done {cite:canon-ibn-sina-print-v1 p.278}.
+## Bagaimana Campuran Berbeda
+Beberapa campuran, seperti empedu, biasanya cepat merespons muntah; beberapa seperti empedu hitam menahan muntah; dan beberapa, seperti dahak, kadang salah satu dan kadang yang lain. Bagi orang yang demam, pembersihan lebih lembut daripada muntah, dan bagi mereka yang memiliki alat pencampur yang jatuh, seperti yang membawa senapan mesin, muntah tidak mungkin {cite:canon-ibn-sina-print-v1 p.278}.

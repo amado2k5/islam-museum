@@ -2,15 +2,16 @@
 id: place/jabal-al-rumma
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/jabal-al-rumma.md}
 ---
 ## Overview
-The Mount of the Archers (Mount Ayn) is a small mountain on the south bank of the Qanat valley, south-east of the Muslim camp at [[place/uhud|Uhud]], about a hundred and fifty metres from the army's headquarters. {cite:mubarakpuri-raheeq p.255}
+Jabal Al-Rumah (Jabal Al-Ain) adalah sebuah gunung kecil yang terletak di tepi selatan Wadi Al-Qanun, di tenggara kamp Islam di [[place/uhud|Minggu]], sekitar seratus lima puluh meter dari markas militer. {cite:mubarakpuri-raheeq p.255}
 
-## Its part in the battle
-The Prophet appointed Abd Allah ibn Jubayr commander of fifty archers on the mountain, to protect the left flank of the Muslims from the polytheist cavalry. {cite:mubarakpuri-raheeq p.255} The site is linked with two events: [[event/uhud-deployment|the deployment of the army at Uhud]] and [[event/uhud-archers-mistake|the archers' mistake]].
+## Perannya dalam pertempuran
+Nabi menunjuk Abdullah ibn Jubayr sebagai komandan lima puluh pemanah di gunung untuk melindungi sayap kiri Muslim dari ksatria musyrik. {cite:mubarakpuri-raheeq p.255} Situs ini terkait dengan dua acara: [[event/uhud-deployment|Penempatan Angkatan Darat di Ehud]] و [[event/uhud-archers-mistake|Kesalahan Penembak]].
 
-## The name
-In the Prophet's time the mountain was known as Mount Ayn, and it was later called the Mount of the Archers. {cite:mubarakpuri-raheeq p.255}
+## Nama
+Pada masa Nabi, gunung ini dikenal sebagai Gunung Ain, dan kemudian disebut Gunung Al-Rimah. {cite:mubarakpuri-raheeq p.255}
 
-An additional source is needed: the coordinates of the site are approximate and have not been fixed precisely.
+Sumber tambahan diperlukan: koordinat situs adalah perkiraan dan tidak ditetapkan secara akurat.

@@ -2,17 +2,18 @@
 id: event/khosrow-derbent-wall
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/khosrow-derbent-wall.md}
 ---
-## Overview
-Al-Baladhuri relates from people learned in Armenian affairs that the commander of [[person/qubad-ibn-firuz|Qubad ibn Firuz]] crossed the land of Arran, then Qubad joined him, built cities there and closed the gap between the land of Shirvan and the Gate of the Lan. {cite:futuh-buldan-maarif-1407 p.273-276}
+## Ringkasan
+Al-Baladhuri menceritakan dari para ulama urusan Armenia bahwa sang pemimpin [[person/qubad-ibn-firuz|Qabad bin Fairuz]] Ia menyeberangi tanah Aran, lalu Qavad bergabung dengannya, membangun kota dan bendungan Susu di antara tanah Shirwan dan Bab al-Laan. {cite:futuh-buldan-maarif-1407 p.273-276}
 
-## Anushirvan's building
-His son [[person/khosrow-i-anushirvan|Anushirvan]] ruled after him. He built the city of [[place/bab-al-abwab|the Gate and the Gates]] and other cities, fortresses and castles, and settled the fortresses with the men of valour from the Siyasija. He conquered what the Romans held of Armenia and rebuilt Dabil. {cite:futuh-buldan-maarif-1407 p.273-276}
+## Gedung Anusherwan
+Putranya masih seorang raja. [[person/khosrow-i-anushirvan|Anushrawan]], jadi dia membangun sebuah kota [[place/bab-al-abwab|Pintu dan Pintu]] Ia juga membangun kota, benteng, dan benteng, serta menanam benteng-benteng dengan kekuatan politik yang kuat. Ia menaklukkan wilayah yang dimiliki Armenia dan Umar Dabil oleh Romawi. {cite:futuh-buldan-maarif-1407 p.273-276}
 
-## The wall story
-The account says that Anushirvan wrote to the king of the Turks asking for a truce and proposing marriage to his daughter. The king sent him a woman whom one of his wives had adopted as her own daughter. They met and drank together, and during the feast a fire broke out in the camp. Anushirvan then proposed building a wall between them with a gate in it. {cite:futuh-buldan-maarif-1407 p.273-276}
+## Novel Dinding
+Narasi mengatakan bahwa Anushirwan menulis surat kepada raja Turki untuk meminta pengampunan dan melamar putrinya. Ia mengirim seorang wanita yang diadopsi oleh salah satu istrinya sebagai putrinya. Kemudian mereka bertemu dan merasa tenang, dan api di perkemahan dibahas di antara mereka. Anushirwan mengusulkan membangun tembok di antara mereka dengan pintu. {cite:futuh-buldan-maarif-1407 p.273-276}
 
-On the sea side he built it of stone and lead, three hundred cubits wide, and extended it three miles into the sea. He hung iron gates at its entrance and set a hundred horsemen to guard it. The account says that the Khaqan was later told that he had been deceived, and that he had been given someone other than his daughter. {cite:futuh-buldan-maarif-1407 p.273-276}
+Ia membangunnya dari tepi laut dengan batu dan timah, lebarnya tiga ratus hasta, dan membentang tiga mil melintasi laut. Ia menggantung pintu besi di pintu masuk dan menugaskan seratus penunggang kuda. Narasi mengatakan bahwa Khagan kemudian diberitahu bahwa ia telah menipunya dan menikahkannya dengan putri lain. {cite:futuh-buldan-maarif-1407 p.273-276}
 
-The date is approximate (around 542 CE) and needs an additional source.
+Tanggalnya diperkirakan (sekitar 542 M) dan memerlukan sumber tambahan.

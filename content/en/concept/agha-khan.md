@@ -1,16 +1,17 @@
 ---
 id: concept/agha-khan
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/agha-khan.md}
 ---
 
-## Summary
-Agha Khan is the title of the Nizari Ismaili Imams. It began as an honorific at the Qajar court in Persia and became the hereditary title of the Imams after Hasan 'Ali Shah settled in India.
+## Ringkasan
+Aga Khan adalah gelar Imam Nizari Ismaili. Ia memulai sebagai gelar kehormatan di istana Qajar Shah di Iran, kemudian menjadi gelar turun-temurun bagi para Imam setelah Hassan Ali Shah menetap di India.
 
 ## Encyclopaedia of Islam account
-The article, signed H. A. R. Gibb, explains that the title was applied to the Imams of the Nizari Ismailis. It was first an honorary title at the court of the Qajar shahs, borne by Hasan 'Ali Shah. After his father Khalil Allah was murdered in 1817, Hasan 'Ali gained the favour of Fath 'Ali Shah and married one of his daughters. After intrigues at the court under Muhammad Shah, he revolted in Kirman in 1838, was defeated and fled in 1840 to Sind, where he gave valuable service to Sir Charles Napier in the Sind campaign. He later tried to establish himself in Persia from the Bunpur district, lived in Bombay, was moved to Calcutta at the Persian government's request, and returned to Bombay in 1848. {cite:encyclopaedia-of-islam-2 vol. 1 p. 268}
+Artikel tersebut ditandatangani oleh H. A. R. Gab, bahwa gelar tersebut diberikan kepada para Imam Nizari Ismaili. Awalnya, gelar ini merupakan gelar kehormatan di istana Qajar Shah, yang dipegang oleh Hasan Ali Shah, yang mendapat dukungan Fath Ali Shah setelah pembunuhan ayahnya Khalilullah pada tahun 1817, dan menikahi salah satu putrinya. Ia kemudian memberontak di Kerman pada tahun 1838 setelah intrik istana selama masa pemerintahan Muhammad Shah, dikalahkan, dan melarikan diri pada tahun 1840 ke Sindh, di mana ia memberikan jasa berharga kepada Sir Charles Napier dalam kampanye Sindh. Ia kemudian mencoba menetap di Fars dari wilayah Banpur, kemudian tinggal di Bombay, dipindahkan ke Calcutta atas permintaan pemerintah Persia, dan kembali ke Bombay pada tahun 1848. {cite:encyclopaedia-of-islam-2 vol. 1 p. 268}
 
-Disputes among the Khojas over the leadership of the Imam led to lawsuits. The famous judgment of Sir Joseph Arnould in 1866 went in favour of the Agha Khan. The case brought much information about the sect to light and drew western scholarship's attention to the continued existence of the Nizari Ismailis. {cite:encyclopaedia-of-islam-2 vol. 1 p. 268}
+Perselisihan muncul di antara Khoja mengenai kepemimpinan Imam, yang berujung pada kasus pengadilan dan berakhir dengan putusan Sir Joseph Arnold pada tahun 1866 yang mendukung Aga Khan. Kasus ini mengungkap banyak informasi tentang sekte tersebut dan menarik perhatian para ulama Barat pada kelangsungan Nizariyya Ismaili. {cite:encyclopaedia-of-islam-2 vol. 1 p. 268}
 
-Hasan 'Ali Shah died in 1881 and was succeeded by his son 'Ali Shah (died 1885), who was succeeded by his son Sultan Muhammad Shah (born 2 November 1877), the spiritual head of the Nizari Ismailis in India, Persia, Central Asia, Syria and East Africa. Under him the Nizari community was greatly organised, and he took a prominent part in public life. His heir was 'Ali Khan (born 1910). {cite:encyclopaedia-of-islam-2 vol. 1 p. 268}
+Hasan Ali Shah meninggal pada tahun 1881, digantikan oleh putranya Ali Shah (meninggal 1885), kemudian oleh putranya Sultan Muhammad Shah (lahir 2 November 1877), yang memegang kepemimpinan spiritual ordo Nizari di India, Persia, Asia Tengah, Suriah, dan Afrika Timur. Ia mengorganisir kelompok ini secara luas dan memainkan peran penting dalam kehidupan publik. Putra mahkotanya adalah Ali Khan (lahir tahun 1910). {cite:encyclopaedia-of-islam-2 vol. 1 p. 268}

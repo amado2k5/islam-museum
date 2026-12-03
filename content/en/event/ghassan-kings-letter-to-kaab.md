@@ -2,21 +2,22 @@
 id: event/ghassan-kings-letter-to-kaab
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ghassan-kings-letter-to-kaab.md}
 ---
-## Summary
-A Nabataean from al-Sham carried to Ka'b a letter from the king of Ghassan inviting him to join him; Ka'b burned it in an oven. {cite:ibn-hisham-saqqa 4/179}
+## Ringkasan
+Seorang Nabatean membawa surat dari Levant kepada Ka'b yang mengundangnya untuk bergabung, tetapi Ka'b membakarnya di sebuah tandoor. {cite:ibn-hisham-saqqa 4/179}
 
-## The account
-Ka'b said: as I was walking in the market, a Nabataean of the Nabataeans of al-Sham, one of those who had come to sell food in Medina, asked: who will point me to Ka'b ibn Malik? The people kept pointing me out to him until he came to me and handed me a letter from the king of Ghassan — a letter written on a scrap of silk. {cite:ibn-hisham-saqqa 4/179}
+## The Novel
+Ka'b berkata: Saat aku berjalan di pasar, aku melihat seorang Nabatean dari Nabatean Levant yang datang membawa makanan untuk dijual di Madinah, berkata: Siapa yang bisa membimbing Ka'b ibn Malik? Orang-orang terus menunjuk kepadanya sampai dia datang kepadaku, jadi dia memberiku surat dari raja Ghassan, dan dia menulis surat tentang pencurian yang terbuat dari sutra. {cite:ibn-hisham-saqqa 4/179}
 
-## The letter's text
-In it was: "to proceed: we have heard that your companion has cut you off; God has not made you to be in a house of humiliation or waste — join us and we will care for you." {cite:ibn-hisham-saqqa 4/179}
+## Teks Buku
+Tertulis: "Adapun yang berikut, kami telah mendengar bahwa temanmu telah mengabaikanmu, dan Tuhan tidak menjadikanmu tempat penghinaan atau pemborosan, jadi mari kita tuntut pertanggungjawaban teman-temanmu." {cite:ibn-hisham-saqqa 4/179}
 
-## Ka'b's answer
-Ka'b said: when I read it I said — this too is of the trial; my plight has come to the point that a man of the people of idolatry should hope for me. So I took it to an oven and stoked it with it. {cite:ibn-hisham-saqqa 4/179}
+## Jawaban jahat
+Ka'b berkata: Ketika saya membacanya, saya berkata: Ini juga sebuah malapetaka. Saya telah mencapai apa yang saya alami ketika dia menginginkan seorang pria dari orang-orang politeisme; jadi saya menggunakannya untuk dimasak dan saya rendam dia dengan itu. {cite:ibn-hisham-saqqa 4/179}
 
 ## Source notes and markers of doubt
-- The text names neither the king nor the Nabataean who carried the letter.
-- "The people of idolatry" is Ka'b's description of the king on his own tongue (p. 179), not the museum's verdict.
-- The editors' linguistic glosses ("the Nabataean", "food" here meaning wheat, "the caring") are not part of the report.
+- Teks ini tidak merujuk pada raja maupun Nabatean sebagai pembawa kitab tersebut.
+- "Orang-orang Politeisme" menggambarkan Ka'b sebagai raja dalam kata-katanya sendiri (hlm.179), bukan penguasa museum.
+- Interpretasi linguistik para editor ('al-nabati,' 'al-ta'am' di sini, 'gandum,' 'al-musasawat') tidak termasuk dalam laporan ini.
