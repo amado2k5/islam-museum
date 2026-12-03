@@ -2,18 +2,18 @@
 id: concept/al-ayn
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/al-ayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/al-ayn.md}
 ---
 
 ## Özet
-Nazar, hadislerde belirtildiği gibi doğrudur; İnşallah, kıskanılan kişiye temas etmeden vurur ve rukıya ve anılarla uzaklaştırır.
+Nazar gerçektir, hadislerin dediği gibi; kıskançları, Allah izin verirse, onlara dokunmadan, incelikten ve hatırlamaktan kopuk vurur.
 
 ## Metinlerde
-[[passage/quran-113-1|De ki, 'Şafak Rabbi'ne sığınıyorum]].' [[passage/quran-68-51|Ve eğer inanmayanlar gözleriyle seni kaydıracaksa]],
+[[passage/quran-113-1|Şafak Rabbine sığınıyorum]] · [[passage/quran-68-51|Neredeyse gözleriyle sana rastlıyorlardı.]]
 
 ## Not
-Emir bin Rabi'ah ve Sahl ibn Hunayf'in hikâyesinde, nazar sahibine ölüm getirir; önleme Allah'ı anmak ve bereket dilemedir.
+Emir ibn Rabi'ah ve Sahl bin Hunayf'in rivayetinde, bir kişi öldürülür; koruma, anma ve bereket için yalvarmaktır.
 
 ## Oxford İslam Sözlüğü'nde
-Oxford İslam Sözlüğü, gözü yaygın bir inanç olarak ele alır; birinin başkalarının sahip olduğu şeylere bakabileceği veya bakabileceği ve sahibi onların iyi şansını kıskanırsa, o şeye zarar verdiği, zarar verdiği veya mahvettiği yönündedir. {cite:oxford-dictionary-of-islam e597}
+Oxford İslam Sözlüğü, nazarı yaygın bir inanç olarak ele alır: başkasının malına bakan veya ona bakan herkes, onların iyi şansına karşı kıskançlıkla ona zarar verebilir, zarar verebilir veya yozlaştırabilir. {cite:oxford-dictionary-of-islam e597}

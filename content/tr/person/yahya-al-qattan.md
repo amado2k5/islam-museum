@@ -2,11 +2,11 @@
 id: person/yahya-al-qattan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/yahya-al-qattan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/yahya-al-qattan.md}
 ---
 ## Özet
-Yahya ibn Sa'id ibn Farukh, ezbercilerin ustası Ebu Said el-Temimi, Banu Nasr al-Qattan'ın özgür katili; yüz yirmi hicri yılında doğmuş, Hişam ibn Urve, Ata ibn el-Sa'ib, Husayna al-Mu'allim, Xuteymim ibn 'Arak, Humeyde el-Tawil, Süleyman el-Teymi, Yahya bin Sa'id al-Ansari ve el-A'mash ve onların birçok sınıfından duymuştur. {cite:tazkirat-al-huffaz j.1 p.278-279}
+Yahya ibn Sa'id ibn Farukh, ezberleme ustası, Ebu Sa'id al-Tamimi, pamuk tüccarı Banu Nasr'ın ajanı; 120 Hicri doğumlu. Hisham ibn Urwah, Ata ibn al-Sa'ib, Hüseyin el-Muallim, Khuthaym ibn Iraq, Hamoud al-Tawil, Suleiman al-Tamimi, Yahya ibn Sa'id al-Ansari, al-'Amsh ve sınıflarını çok verimli dinledi. {cite:tazkirat-al-huffaz j.1 p.278-279}
 
 ## Statüsü
-İbn Mehdi, Affan, Musaddad, Ahmed, İshak, Hüseym ve diğerleri ondan rivayet etti; oğlu Ahmed el-Harbi, Müslüman İbrahim el-Harbi, el-Buhari ve Ebu Davud ondan rivayet ettiler. Hadisi altı kitapta yer alır ve önemli sahabeleri arasında hayatta kalan son sahabeydi; Ahmed onu doğruladı ve Ebu Hatim şöyle dedi: 'Güvenilir ve otoriter.' {cite:tazkirat-al-huffaz j.1 p.279}
+İbn Mehdi, Affan, Musaddad, Ahmed, İshaq, Haşim ve diğerleri ondan rivayet etti; ayrıca Ahmed, oğlu İbrahim el-Harbi, el-Buhari, el-Müslim ve Ebu Davud — hadisi altı derlemenin tamamında bulunur ve hayatta kalan ünlü sahabelerinin sonuncusudur; Ahmed onu güvenilir ilan etti ve Ebu Hatim onu "güvenilir kanıt" olarak tanımladı. {cite:tazkirat-al-huffaz j.1 p.279}

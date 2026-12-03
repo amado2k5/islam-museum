@@ -2,8 +2,8 @@
 id: person/yasir-qadhi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/yasir-qadhi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/yasir-qadhi.md}
 ---
 ## Özet
 Abu Ammar Yasser Kazi, 30 Ocak 1975'te Houston, Teksas'ta doğmuş, Pakistan kökenli Amerikalı bir alim ve vaizdir. Houston Üniversitesi'nde kimya mühendisliği okudu, ardından Medine'deki İslam Üniversitesi'nde hadis ve İslami teoloji okudu ve Yale Üniversitesi'nden İbn Teymiyye'nin yazıları üzerine yazdığı tezle doktora derecesi aldı. Amerika İslami Enstitüsü'nün (TISA) dekanı, Teksas, Plano'daki Plano İslami Merkezi'nde (EPIC Camii) yerleşik akademisyen ve Kuzey Amerika Fiqh Konseyi'nin başkanıdır. Amerika Birleşik Devletleri'ndeki en etkili Müslüman alimlerden biri olarak kabul edilir ve düzenli olarak 'Beş Yüz Müslüman' listesine girer. {cite:wikipedia-yasir-qadhi-en} {cite:wikipedia-yasir-qadhi-ar}
@@ -27,7 +27,7 @@ Bu bölüm, müzenin bir yargısı olarak değil, kaynaklardan alıntılanan çe
 
 **Britain Tour 2015:** The Times, İngiltere ve Galler'deki Hayır Kurumları Otoritesi'nin organizatörlerinin, 2015 turu hakkında üç İslami dernekle iletişime geçtiğini, onu öldürme ve taşlama gibi kuralları dinin bir parçası olarak tanımlamakla suçladığını bildirdi; makale, dinleyicilere bu cezaların yalnızca İslam toplumlarında geçerli olduğunu ve Batı'da uygulanmadığını netleştirdi. {cite:wikipedia-yasir-qadhi-en}
 
-**Mektuplar ve Okumalar Sayısı (2020):** 8 Haziran 2020'de Muhammed Hicab ile yaptığı röportajda, "standart anlatı"nın, okuma ve mektuplardaki farklılıklar ışığında "boşluklar olduğunu..." söyledi. Standart anlatı, Kur'an ezberlemesiyle ilgili çok acil sorulara cevap vermez. Daha sonra Kur'an'ı ezberlemek değil, okumaların ve mektupların kendisini ezberlemekten bahsettiğinde ısrarla belirtti ve görüşlerini Ridwan Kerim'in "Kur'an Tarihi" (2024) kitabının sekizinci bölümünde yayımladı; burada "dikte modeli" yerine "ilahi izin modeli" olarak adlandırdığı bir öneri önerdi. {cite:wikipedia-yasir-qadhi-en}
+**Mektuplar ve Okumalar Sayısı (2020):** 8 Haziran 2020'de Mohamed Hijab ile yaptığı röportajda Qadi, okuma ve mektuplardaki farklılıklar ışığında "standart anlatı"nın "boşluklar içerdiğini" söyledi; "Standart anlatı, Kur'an ezberiyle ilgili çok acil sorulara cevap vermez." Daha sonra Kur'an'ı ezberlemek değil, okumaların ve mektupların kendisini ezberlemekten bahsettiğinde ısrar etti ve görüşlerini Ridwan Karim'in "Kur'an Tarihi" kitabının sekizinci bölümünde (2024) yayımladı; burada "dikte modeli" yerine "ilahi izin modeli" olarak adlandırdığı bir öneri önerdi. {cite:wikipedia-yasir-qadhi-en}
 
 **IŞİD Tehdidi:** Dabiq dergisinin Nisan 2016 sayısında, IŞİD bir yargıcı ve birkaç Batılı vaizi "dinden dönmüş" ilan etti ve örgütü kınadığı için onu ölümle tehdit etti. {cite:wikipedia-yasir-qadhi-en}
 
@@ -40,5 +40,5 @@ Kitapları arasında şunlar yer alır: "Kuran Bilimlerine Giriş" (1999), "Dile
 YouTube kanalına abone sayısı yaklaşık 732.000'e ulaştı ve izlenme sayısı yaklaşık 128 milyon civarındaydı; bu rakamlar 23 Ocak 2026 tarihli ve sürekli değişen platformdan geliyor. {cite:wikipedia-yasir-qadhi-en}
 
 ## Kaynaklar
-- Yukarıda belirtilen kaynaklar `data/source/`.
+- Yukarıda atıfta bulunulan ve kaydedilen kaynaklar `data/source/`.
 - Makalenin sonraki çevirileri ve düzenlemeleri, net güncelleme tarihleriyle periyodik olarak gözden geçirilmelidir.

@@ -2,8 +2,8 @@
 id: person/zubayr-ibn-al-awwam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/zubayr-ibn-al-awwam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/zubayr-ibn-al-awwam.md}
 ---
 
 ## Özet
@@ -63,6 +63,9 @@ al-Sallabi'nin aktardığına göre, el-Zubeyr orman dahil olmak üzere iki araz
 
 ## Onun Cinayeti
 El-Sallabi, El-Zubeyr'in Peygamber'in sözlerine göre Ali onu anmasından sonra deveyi terk ettiğine ve savaşmadığına, savaşçısı Amr bin Cırmuz'un onu Vadi el-Sibaa'da öldürdüğüne ve Atikah bint Zaid'in ona bir şiirle övgü ettiğine inanır. {cite:sallabi-ali-vol2 p. 86} {cite:sallabi-ali-vol2 p. 87}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta onu, Allah'ın Elçisi ve kuzeni, cennette bilinen on kişiden biri ve Şura Konseyi'nin altı üyesinden biri olan Ebu Abdullah el-Kuraşi el-Əsədi olarak tanımlar. Amcasının onu İslam'dan vazgeçmesi için bir hasıra asıp üzerine duman tuttuğu, asla kendini inançsız ilan etmeyeceğini söylediği anlatılır. Ölümü 36. yıla tarihlenir. {cite:islamenc 108/10172}.
 
 ## Tomurcuklar için
 El-Zubeyr bin el-Avvam, İslam'a ilk geçenlerden biriydi ve annesi Peygamber'in anne tarafından teyzesi Safiyyah'tı. Bedr'de şövalyeydi—Müslümanların yanında sadece iki şövalye vardı—ve Sünnilere göre iyi haber alan on kişiden biriydi. Deve Savaşı'ndan ayrıldıktan sonra 36 Hicri yılında öldü.

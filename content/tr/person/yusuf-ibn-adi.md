@@ -2,11 +2,11 @@
 id: person/yusuf-ibn-adi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/yusuf-ibn-adi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/yusuf-ibn-adi.md}
 ---
-## Özet
-Yusuf ibn 'Adi ibn Zurayq ibn İsmail, aynı zamanda İbn 'Adi ibn al-Salt olarak da bilinir, güvenilir imam, ezberci Ebu Ya'qub al-Taymi al-Kufi, Teymüllat'ın özgür adamı, ezberci ve alim Zekeriye ibn 'Adi'nin kardeşiydi; Mısır'da yaşamış, orada rivayet etmiş, kardeşi ise Bağdat'ta yaşamış, ikisi de Kufe'dendir. {cite:siyar-alam-nubala-ideas-house p.4275}
+## Genel Bakış
+Yusuf ibn 'Adi ibn Zurayq ibn İsmail — diğer adıyla İbn 'Adi ibn al-Salt — güvenilir imamı, Kufe'den hafızacı Ebu Ya'qub el-Teymi, Teymullah'ın alayının ve titiz ezberci Zekeriye bin 'Adi'nin kardeşi; Mısır'a yerleşti ve kardeşi Bağdat'ta yaşarken orada anlattı, ikisi de aslen Kufe'dendi. {cite:siyar-alam-nubala-ideas-house p.4275}
 
-## Öğretmenleri ve Statüsü
-Şerik, Ebu el-Ahva, Amr ibn Ebi el-Miqdam, Malik ibn Anas, Ubeyd Allah ibn Amr al-Ruqayy, Abd al-Rahman ibn Ebi el-Zinad ve başka bir gruptan rivayet etti. 230 Hicri yılında ve sonrasında vefat etti. {cite:siyar-alam-nubala-ideas-house p.4275-4276}
+## Öğretmenler ve Statü
+Çok tanrılılıktan alıntılar inceledi; bunlar arasında Abu al-Ahwas, Amr ibn Ebi el-Miqdam, Malik ibn Anas, Ubeydullah bin Amr al-Raqi, Abd al-Rahman ibn Ebi el-Zeyned ve diğerleri yer aldı. 230 Hicri yılında veya sonrasında vefat etti. {cite:siyar-alam-nubala-ideas-house p.4275-4276}

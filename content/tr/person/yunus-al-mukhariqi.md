@@ -2,8 +2,8 @@
 id: person/yunus-al-mukhariqi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/yunus-al-mukhariqi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/yunus-al-mukhariqi.md}
 ---
 ## Genel Bakış
 Yunus ibn Yusuf ibn Musa al-Shaybani al-Mukhariqi, ona atfedilen el-Younesi dervişlerinin şeyhi. İbn Hallikan onun doğru bir adam olduğunu belirtir. Yoldaşlarına şeyhleri sorulduğunda, onun özel bir şeyhi olmadığını ve "meyilli olan" (Majdub), yani iyilik yoluna çekilen biri olduğunu söylediler. Ona mucizeler anlatırlar {cite:wafayat-ayan p.256-257}.
