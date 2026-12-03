@@ -2,17 +2,20 @@
 id: person/yaqub-al-hadrami
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/yaqub-al-hadrami.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/yaqub-al-hadrami.md}
 ---
-## Vue d'ensemble
+## Résumé
 
-Abu Muhammad Ya'qub ibn Ishaq ibn Zayd ibn 'Abd Allah ibn Abi Ishaq al-Hadrami, un client des Hadramis à Bassorah, fut le chef de la lecture à Bassorah après [[person/abu-amr-ibn-al-ala|Abu 'Amr ibn al-'Ala']] et le propriétaire de la neuvième des dix lectures dans l'ordre d'al-Nashr. Il mourut en 205 H à l'âge de quatre-vingt-huit ans et fut imam de la mosquée congrégationnaire de Bassorah pendant des années. {cite:nashr-dahman-damascus-1345-v1 p. 196}
+Abu Muhammad Ya'qub ibn Ishaq ibn Zayd ibn Abdullah ibn Abi Ishaq al-Hadrami, leur maître libéré par al-Basri, l'imam Basra, lors de la récitation suivante [[person/abu-amr-ibn-al-ala|Abu Amr ibn al-Alaa]] Il fut le neuvième auteur parmi dix personnes de l'ordre « Al-Nashr ». Il mourut en 205 H, à l'âge de quatre-vingt-huit ans, et servit comme imam de la mosquée de Bassorah pendant de nombreuses années. {cite:nashr-dahman-damascus-1345-v1 p. 196}
 
-## Chaîne
+## Documents
 
-Il lut sur Abu al-Mundhir Salam ibn Sulayman al-Tawil, Shihab ibn Shurayfa, Abu Yahya Mahdi ibn Maymun et Abu al-Ashhab Ja'far ibn Hayyan al-'Utaridi, et on dit aussi qu'il lut sur Abu 'Amr lui-même. {cite:nashr-dahman-damascus-1345-v1 p. 196} Salam lut sur [[person/asim-ibn-abi-al-najud|Asim]] et sur Abu 'Amr ; Abu al-Ashhab lut sur Abu Raja 'Imran ibn Milhan al-'Utaridi, qui lut sur [[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]], qui lut sur le Prophète. Ibn al-Jazari qualifie cette chaîne d'extrêmement saine et de haute pompe. {cite:nashr-dahman-damascus-1345-v1 p. 196}
+Il étudia sous la direction d'Abu al-Mundhir Salam ibn Sulayman al-Tawil, Shihab ibn Sharifa, Abu Yahya Mahdi ibn Maymun et Abu al-Ashhab Ja'far ibn Hayyan al-'Atradi. On dit qu'il étudia sous la direction d'Abu Amr lui-même. {cite:nashr-dahman-damascus-1345-v1 p. 196} Et il continua à lire « Paix » [[person/asim-ibn-abi-al-najud|Acidulé]] et Abu Amr, et Abu al-Ashhab étudia sous la direction d'Abu Raja' Imran ibn Milhan al-Atardi, et Abu Raja' récita à [[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]] du Prophète ; Ibn al-Jazari décrivit cette chaîne comme très authentique et noble. {cite:nashr-dahman-damascus-1345-v1 p. 196}
 
-## Debout et ceux qui lui ont pris
+## Son statut et qui l'a pris
 
-Ibn al-Jazari cite Abu Hatim al-Sijistani disant qu'il était l'homme le plus instruit qu'il ait vu dans les lettres, sur les différences entre les lectures, leurs raisons, leurs écoles et les écoles de grammaire, et cite al-Dani qu'après Abu 'Amr, la plupart des Basrans suivirent son choix, que l'imam de la mosquée congrégationnistale ne lisait que sa lecture, et que les imams de cette mosquée y étaient encore présents à l'époque des maîtres d'al-Dani. {cite:nashr-dahman-damascus-1345-v1 p. 197} Ses deux transmetteurs bien connus sont [[person/ruways-muhammad-ibn-al-mutawakkil|Ruways]] et [[person/rawh-ibn-abd-al-mumin|Rawh]]. {cite:nashr-dahman-damascus-1345-v1 p. 196}
+Ibn al-Jazari rapporta d'Abu Hatim al-Sijistani qu'il était le plus érudit parmi ceux qui examinaient les sourates, les différences de récitation, leurs causes, leurs écoles et les écoles secondaires. Al-Dani disait que la plupart des Basranis après Abu Amr étaient de son côté, que l'imam de la mosquée de Bassorah ne récitait que Ya'qub, et que l'imam de la mosquée de Bassorah suivait sa récitation jusqu'à l'époque des enseignants d'al-Dani. {cite:nashr-dahman-damascus-1345-v1 p. 197} Et son célèbre narrateur [[person/ruways-muhammad-ibn-al-mutawakkil|Royce]] و [[person/rawh-ibn-abd-al-mumin|Rentre chez toi]]. {cite:nashr-dahman-damascus-1345-v1 p. 196}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte identifie Ya'qub comme lecteur d'Abu Muhammad Ya'qub ibn Ishaq al-Hadrami parmi les dix lecteurs honorés, et cite Abu Hatim al-Sijistani comme le plus instruit parmi ceux qui comprennent les sourates, les différences du Coran, leurs raisons et le flux grammatical qui s'y trouvent. Cette carte le décrit comme un pieux, pieux et ascétique {cite:islamenc 108/10416}.

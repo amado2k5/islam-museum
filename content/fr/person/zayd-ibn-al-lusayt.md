@@ -2,18 +2,18 @@
 id: person/zayd-ibn-al-lusayt
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/zayd-ibn-al-lusayt.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/zayd-ibn-al-lusayt.md}
 ---
 ## Résumé
-Il était sur le chameau d'Umara ibn Hazm ; Ibn Ishaq le décrit comme un hypocrite. Un dicton sur l'égarement de la chameau femelle du Prophète lui est attribué — le Prophète leur a indiqué où se trouvait la chameau — et les gens divergent sur sa repentance. {cite:ibn-hisham-saqqa 4/166}
+Il était sur le voyage d''Amara ibn Hazm, et Ibn Ishaq le décrivit comme un hypocrite ; un dicton qui lui était attribué à propos de l'erreur de la chameau du Prophète, qui informa le Prophète de la place de la chame, et les gens divergèrent sur sa repentance. {cite:ibn-hisham-saqqa 4/166}
 
 ## Lors de l'expédition de Tabuk
-Ibn Ishaq le nomme « Zayd ibn al-Lusayt al-Qaynuqa'i » ; il était sur la monture d'Umara ibn Hazm, et Ibn Ishaq le décrit comme un hypocrite. {cite:ibn-hisham-saqqa 4/166} Ibn Hisham dit aussi qu'on le dit « ibn Lusayb » avec une b. {cite:ibn-hisham-saqqa 4/166} Un dicton sur la dérive de la chameau du Prophète lui est attribué ; le Prophète leur parla de cette expression et de la place de la chameuse, et elle fut trouvée là où il l'avait décrit. {cite:ibn-hisham-saqqa 4/166-167} Ibn Ishaq disait que certaines personnes affirmaient qu'il se repentit après cela, tandis que d'autres affirmaient qu'il n'avait jamais cessé d'être soupçonné de mal jusqu'à sa péritude. {cite:ibn-hisham-saqqa 4/167}
+Ibn Ishaq le qualifia de « Zayd ibn al-Lasit al-Qaynaqa'i », qui faisait partie des voyageurs d'« Amara ibn Hazm », et le décrivit d'hypocrite. {cite:ibn-hisham-saqqa 4/166} Ibn Hisham a dit que « Ibn Laseeb » se prononce avec la lettre « b ». {cite:ibn-hisham-saqqa 4/166} Il lui attribua un proverbe sur l'erreur de la chameau du Prophète, et dit que le Prophète lui avait indiqué les mots et la position de la chame, qui avait été trouvée là où elle avait été décrite. {cite:ibn-hisham-saqqa 4/166-167} Ibn Ishaq a déclaré que certaines personnes affirmaient qu'il l'avait regretté par la suite, tandis que d'autres disaient qu'il était resté accusé jusqu'à sa mort. {cite:ibn-hisham-saqqa 4/167}
 
 ## Tribu
-La lignée d'Ibn Ishaq pour lui : de Banu Qaynuqa'. {cite:ibn-hisham-saqqa 4/166}
+Sa lignée est Ibn Ishaq : issue de Banu Qaynuqa. {cite:ibn-hisham-saqqa 4/166}
 
 ## Notes de source et marqueurs de doute
-- Ibn Hisham a dit : « et il est dit ibn Lusayb (avec un b) » (p. 166).
-- Les gens divergent sur sa repentance (p. 167) : « certains affirmaient que Zayd s'était repenti », « d'autres disaient qu'il n'avait jamais cessé d'être soupçonné de mal jusqu'à sa mort ».
+- Ibn Hisham dit : « Dit aussi par Ibn Lasayb (avec la lettre 'b)' (p. 166).
+- Les gens divergent sur son repentir (p.167) : « Certains affirment que Zayd s'est repenti », « et d'autres disent : 'Il est resté humain jusqu'à sa mort.' »

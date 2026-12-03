@@ -2,11 +2,11 @@
 id: person/zayn-al-din-yusuf-irbil
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/zayn-al-din-yusuf-irbil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/zayn-al-din-yusuf-irbil.md}
 ---
 ## Vue d'ensemble
-Zayn al-Din Yusuf, fils de Zayn al-Din Ali, seigneur d'Irbil. Il vint à Salah al-Din avec ses armées, tomba malade et mourut le dix-huit jour du Ramadan en l'an 586 H. Il n'avait pas d'autre frère que [[person/muzaffar-al-din-kokburi|Muzaffar al-Din]], ni de fils {cite:kamil-ibn-al-athir p. 199}.
+Zain al-Din Yusuf, fils de Zain al-Din Ali, souverain d'Erbil. Il arriva à Salah al-Din avec ses troupes, tomba malade et mourut le dix-huitième jour du Ramadan, 586 H. Il n'avait pas d'autres frères et sœurs que [[person/muzaffar-al-din-kokburi|Muzaffar al-Din]], n'eut pas non plus d'enfants {cite:kamil-ibn-al-athir p. 199}.
 
-## Succession d'Irbil
-Les habitants d'Irbil écrivirent à Mujahid al-Din Qaymaz pour lui demander de venir les nommer leur souverain, en raison de leur préférence pour lui et de la bonté de sa conduite. Il n'osa pas, par peur de Salah al-Din. Alors Salah al-Din accorda Irbil à Muzaffar al-Din, et y ajouta Shahrazur et ses districts, Darband Qurabaqli et Banu Qufchaq, en échange de Harran et Édesse {cite:kamil-ibn-al-athir p. 199}.
+## Khalifah Erbil
+Les habitants d'Erbil écrivirent une lettre à Mujahid al-Din Qymaz, exigeant sa venue et les nommant dirigeants, car ils préféraient sa bonne conduite. Il n'osa pas le faire par crainte de Salah al-Din. Alors Salah al-Din donna Erbil à Muzaffar al-Din, et ajouta Scherazur et ses environs, Darband Qarbagli et Bani Qafqaq, en échange de Harran et de l'hypothèque {cite:kamil-ibn-al-athir p. 199}.
