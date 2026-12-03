@@ -2,17 +2,18 @@
 id: concept/bahman
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/bahman.md}
 ---
 
 ## Nature and selection
-Dried, twisted and wrinkled woody pieces of root, in two kinds, white and red {cite:canon-ibn-sina-print-v1 p.387}. The heading is damaged in the scan, and the drug is identified from the editor's note, which likens it to a thick radish root cut and dried before use {cite:canon-ibn-sina-print-v1 p.388}.
+Dry, twisted, and wrinkled woody root cuttings of two types, white and red {cite:canon-ibn-sina-print-v1 p.387}. The address is damaged in the scan, and the medicine is identified by the editor's note resembling a thick radish root cut and dried before use {cite:canon-ibn-sina-print-v1 p.388}.
 
 ## Temperament and actions
-Hot and dry in the second degree {cite:canon-ibn-sina-print-v1 p.387}. It fattens {cite:canon-ibn-sina-print-v1 p.387}.
+Hot and dry second-class {cite:canon-ibn-sina-print-v1 p.387}. increases obesity {cite:canon-ibn-sina-print-v1 p.387}.
 
 ## Uses by organ
-Chest: it strengthens the heart very much and helps palpitation {cite:canon-ibn-sina-print-v1 p.387}. Excretory organs: the book says it increases semen clearly. This is the book's statement on sexual vigour and is recorded as written {cite:canon-ibn-sina-print-v1 p.387}.
+Chest: Strengthens the heart a lot and helps with palpitations {cite:canon-ibn-sina-print-v1 p.387}. Excrete: The book says it clearly increases semen. This is the book's statement about sexual potency and is recorded as written {cite:canon-ibn-sina-print-v1 p.387}.
 
 ## Substitutes
-Its substitute is one of the same kind, and the book also names a second substitute, the todari. The proportions are not given here {cite:canon-ibn-sina-print-v1 p.387}.
+Its alternative is of the same type, as the book mentions a second alternative, which is the Todari. Lineage is not mentioned here {cite:canon-ibn-sina-print-v1 p.387}.

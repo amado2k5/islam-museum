@@ -2,10 +2,11 @@
 id: concept/cranial-nerves-seventh-pair
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/cranial-nerves-seventh-pair.md}
 ---
 ## Summary
-The seventh pair arises from the boundary between brain and spinal cord, and most of it spreads in the muscles of the tongue {cite:canon-ibn-sina-print-v1 p.81}.
+The seventh pair originates from the border between the brain and spinal cord, and most of it spreads to the muscles of the tongue {cite:canon-ibn-sina-print-v1 p.81}.
 
-## Its course
-Most of it goes spread through the muscles that move the tongue and those shared between the thyroid cartilage and the hyoid, and the rest may happen to spread through other neighbouring muscles, though not always. Since the other nerves were given other duties, and it was not fitting to multiply holes in front or below, it was best that the movement of the tongue should come by a nerve from this place, its sense having come from another {cite:canon-ibn-sina-print-v1 p.81}.
+## Path
+Most muscles spread through the muscles that move the tongue and those shared between the thyroid cartilage and the lamu, and the rest may spread through adjacent muscles, although not always. Since other nerves were responsible for other tasks and it was not appropriate to proliferate holes in the front or bottom, it was better for the tongue to be moved by a nerve from this place, as the sense of sight came from another place {cite:canon-ibn-sina-print-v1 p.81}.

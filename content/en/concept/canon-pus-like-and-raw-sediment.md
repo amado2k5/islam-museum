@@ -2,13 +2,14 @@
 id: concept/canon-pus-like-and-raw-sediment
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-pus-like-and-raw-sediment.md}
 ---
 ## Summary
-Ibn Sina says pus-like sediment shows a burst ulcer, especially in the urinary organs, and he tells it from raw sediment by stench, a preceding swelling, and parts that gather and scatter easily. {cite:canon-ibn-sina-print-v1 p.195}.
+Ibn Sunnah says that pus-like deposits show an eruption, especially in the urinary organs, and this is indicated by raw deposits through odor, previous swelling, and easily dissolving parts. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Pus-like
-Pus-like sediment shows a burst ulcer, especially in the urinary organs, particularly when a praiseworthy settled residue accompanies it. Some of it mixes thoroughly with the watery part and some separates. {cite:canon-ibn-sina-print-v1 p.195}.
+## pus-like
+Pus-like deposits show explosive ulcers, especially in the urinary organs, particularly when accompanied by commendable stable residues. Some mix well with the aqueous part, while others separate. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## How it differs from raw matter
-Pus-like sediment comes with stench and a prior sign of swelling, and its parts gather and scatter easily; raw sediment is turbid and thick and neither gathers nor scatters easily. {cite:canon-ibn-sina-print-v1 p.195}.
+## How it differs from raw material
+Pus-like deposits come with a foul odor and a previous swelling mark, and their parts accumulate and scatter easily; raw deposits are cloudy and thick and do not accumulate or disperse easily. {cite:canon-ibn-sina-print-v1 p.195}.

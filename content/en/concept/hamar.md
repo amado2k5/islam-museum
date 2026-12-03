@@ -2,17 +2,18 @@
 id: concept/hamar
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hamar.md}
 ---
 
 ## Nature
-Wild and tame; both are well known. {cite:canon-ibn-sina-print-v1 p.495}
+Wild and soothing; both are well known. {cite:canon-ibn-sina-print-v1 p.495}
 
 ## Uses by organ
-Adornment: the ash of the flesh and liver of the ass with oil is very good for chilblain cracks. {cite:canon-ibn-sina-print-v1 p.495}
-Swellings and pustules: ash of the ass's liver with oil on scrofula. {cite:canon-ibn-sina-print-v1 p.495}
-Ulcers: the book says it cures leprosy. {cite:canon-ibn-sina-print-v1 p.495}
-Joints: the one stiff from dryness sits in the broth of its flesh. {cite:canon-ibn-sina-print-v1 p.495}
-Organs of the head: its roasted liver helps epilepsy, and likewise its burned hoof. {cite:canon-ibn-sina-print-v1 p.495}
-Excretory organs: it is said that its urine helps kidney pains, and the urine of the wild ass breaks stone in the bladder. {cite:canon-ibn-sina-print-v1 p.495}
+Garnish: Oiled with meat ash and butt liver is very useful for chillblin cracks. {cite:canon-ibn-sina-print-v1 p.495}
+Swellings and pimples: donkey liver ash with oil on saccharifola. {cite:canon-ibn-sina-print-v1 p.495}
+Al-Qurh: The book says it cures leprosy. {cite:canon-ibn-sina-print-v1 p.495}
+Joints: Hard from dryness sits in the broth of its flesh. {cite:canon-ibn-sina-print-v1 p.495}
+Head organs: Grilled liver helps with epilepsy, as does burned hoof. {cite:canon-ibn-sina-print-v1 p.495}
+Excretory organs: It is said that her urine helps with kidney pain, and wild urine breaks down stones in the bladder. {cite:canon-ibn-sina-print-v1 p.495}
 

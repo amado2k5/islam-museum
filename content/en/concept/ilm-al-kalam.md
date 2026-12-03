@@ -2,16 +2,20 @@
 id: concept/ilm-al-kalam
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ilm-al-kalam.md}
 ---
-## Overview
-*Ilm al-kalam* (theology), as Ahmad Amin presents it in *Duha al-Islam*, is a new science that took shape in the early Abbasid period out of the accumulation of inquiry into creeds. {cite:duha-islam p.688-689}
+## Summary
+The science of kalam, as presented by Ahmad Amin in the dawn of Islam, is a new discipline that emerged during the early Abbasid era from the accumulation of research on creed. {cite:duha-islam p.688-689}
 
-## Its internal causes
-Ahmad Amin lists internal and external causes for its emergence. Among the internal ones: the Qur'an set out the most important sects and religions prevalent in its time and refuted them, and it reported the views of those who denied prophethood and resurrection, and questions of predestination and free will. {cite:duha-islam p.688-689}
+## Reasons for His Inner Upbringing
+Ahmad Amin lists internal and external reasons for its emergence. Among the internal aspects is that the Qur'an presented the most important sects and religions prevalent in his era, responded to them, and narrated about those who denied prophecy, resurrection, and issues of predestination and free choice. {cite:duha-islam p.688-689}
 
-He notes that the Messenger was commanded to dispute with opponents in the best manner. It was natural for the scholars of the community to follow this method, refuting and renewing their arguments whenever opponents renewed their attacks. {cite:duha-islam p.688-689}
+It is mentioned that the Prophet commanded that the opponents be argued in the best manner. It was natural for the scholars of the sect to follow this approach, responding and renewing their arguments whenever the opponents renewed their objections. {cite:duha-islam p.688-689}
 
-Another cause is that when the Muslims finished the conquests and their affairs were settled, their minds began to philosophise about religion, raising disputes and striving to examine them. {cite:duha-islam p.688-689}
+Among them is that when the Muslims finished their conquest and their affairs stabilized, their minds began to philosophize about religion, stirring up disputes and striving to investigate them. {cite:duha-islam p.688-689}
 
-The external causes are mentioned in the summary of the data only in general terms. Their detail needs a further source.
+External reasons are mentioned in the summary of the data in summary only. Their detailed details require additional sources.
+
+## In the Encyclopedia of Islamic Content
+The card defines the people of theology as the sects who adopted theology and its philosophical rules as a method for reasoning on matters of belief. It mentions that their emergence was at the end of the era of the followers in Basra, and that the name was one of the first disputes that occurred in God's speech: whether He is created or not, and it is said due to their extensive discussion and debates on issues of attributes, resurrection, and others. Among them are the Jahmiyyah, the Mu'tazilites, the Ash'arites, and others, and it says they are not of the same rank. It adds that the term in the principles of jurisprudence refers to jurists affiliated with theology who made it a profession and a path for foundational and branching {cite:islamenc 109/10436}. The card rules this group based on rulings issued from a critical Sunni Salafi perspective; it is attributed to the card and not adopted by the museum, and is not reported here. {cite:islamenc 109/10436}

@@ -2,13 +2,14 @@
 id: concept/how-long-to-exercise
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/how-long-to-exercise.md}
 ---
 ## Summary
-Ibn Sina fixes the measure of exercise by three things: the colour while it keeps improving, the movements while they are light, and the state of the organs and their swelling while it keeps growing; when these begin to fall off and the steamy sweat turns into a running ooze, exercise should stop {cite:canon-ibn-sina-print-v1 pp.224-225}.
+Ibn Sina defines the exercise scale by three things: color as it improves, movements that are light, and the condition and swelling of the limbs during growth; when these organs begin to fall off and the vapor sweat turns into a flowing liquid, the exercise must stop {cite:canon-ibn-sina-print-v1 pp.224-225}.
 
-## The three signs
-Three things are watched in the measure of exercise: first the colour, which while it improves means it is still early; second the movements, which while light mean it is still early; third the state of the organs and their swelling, which while it grows means it is still early {cite:canon-ibn-sina-print-v1 p.224}.
+## The Three Signs
+Three things are monitored on the exercise scale: first, color, which, although improving, means it is still early; second, movements, which, although light, mean still early; third, the condition and swelling of the organs, which, despite their growth, still mean they are still premature {cite:canon-ibn-sina-print-v1 p.224}.
 
-## When to stop
-When these states begin to fall off and the steamy sweat becomes a running ooze, exercise should be stopped {cite:canon-ibn-sina-print-v1 pp.224-225}.
+## When does it stop?
+When these conditions begin to fade and vapor sweat turns into a fluid, you should stop exercising {cite:canon-ibn-sina-print-v1 pp.224-225}.
