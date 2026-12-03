@@ -2,10 +2,11 @@
 id: person/ahmad-zayni-dahlan
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ahmad-zayni-dahlan.md}
 ---
 ## جائزہ
-احمد بن زینی دحلان مکہ کے فقیہ اور مؤرخ تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}۔ وہ مکہ میں پیدا ہوئے اور وہیں افتا اور تدریس کے منصب پر رہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}۔ ان کے زمانے میں مکہ کا پہلا چھاپہ خانہ قائم ہوا اور ان کی بعض کتابیں اس میں چھپیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}۔ وہ مدینہ میں فوت ہوئے؛ الاعلام میں ان کی ولادت اور وفات 1232ھ بمطابق 1817ء اور 1304ھ بمطابق 1886ء درج ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}۔
+احمد بن زینی دحلان مکہ کے فقیہ اور مورخ تھے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130} وہ مکہ میں پیدا ہوئے اور فتوے جاری کرنے اور تدریس کے عہدے سنبھالے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130} ان کے دور میں مکہ میں پہلا پرنٹنگ پریس قائم ہوا، جہاں انہوں نے اپنی کچھ کتابیں چھوئیں۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130} وہ مدینہ میں وفات پا گئے۔ الزرکالی میں ان کی پیدائش اور وفات 1232 ہجری یعنی 1817 ہجری اور 1304 ہجری یعنی 1886 ہجری میں ذکر ہے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}
 
 ## تصانیف
-زرکلی ان کی تصانیف میں، جو سب چھپ چکی ہیں، «الفتوحات الإسلامية» دو جلدوں میں؛ «الجداول المرضية في تاريخ الدول الإسلامية»؛ «خلاصة الكلام في أمراء البلد الحرام»؛ «الفتح المبين في فضائل الخلفاء الراشدين وأهل البيت الطاهرين»؛ «السيرة النبوية»؛ اور «رسالة في الرد على الوهابية» کا ذکر کرتے ہیں، جس کا عنوان وہابیہ کے رد کا اعلان کرتا ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}۔
+الزرکالی نے اپنی تصانیف میں، جو سب شائع ہوئے، دو جلدوں میں "اسلامی فتوحات" کا ذکر کیا ہے: "اسلامی ریاستوں کی تاریخ میں مطمئن میزیں"، "مقدس شہر کے شہزادوں پر تقریر کا خلاصہ"، "صحیح رہنما خلیفوں کی فضائل میں واضح فتح"، "نبوی سوانح حیات"، اور "وہابیت کی تردید میں ایک رسالہ۔" {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 129-130}

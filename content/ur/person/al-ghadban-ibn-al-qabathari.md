@@ -2,14 +2,15 @@
 id: person/al-ghadban-ibn-al-qabathari
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-ghadban-ibn-al-qabathari.md}
 ---
-## خلاصہ
-الغضبان بن القبعثری الشیبانی، بنو شیبان کے معزز افراد میں سے تھے اور کوفہ کے باشندے تھے۔ {cite:muruj-al-dhahab p.137-141}
+## جائزہ
+الغضبان ابن القبطاری الشیبانی، جو بنو شیبان کے ممتاز افراد میں سے ایک اور کوفہ کے ایک شخص تھے۔ {cite:muruj-al-dhahab p.137-141}
 
-## حجاج کے ساتھ
-مسعودی بیان کرتے ہیں کہ جب [[person/al-hajjaj-ibn-yusuf|حجاج]] کو حکومت ملی تو وہ جامع مسجد میں خطبہ دینے کھڑے ہوئے، اور لوگوں کو راستے میں ان کی مخالفت کرنے اور انھیں قتل کرنے کی دعوت دی، اور کہا کہ یہ بغاوت شمار نہیں ہوگی۔ {cite:muruj-al-dhahab p.137-141}
+## زائرین کے ساتھ
+المسعودی بیان کرتے ہیں کہ جب [[person/al-hajjaj-ibn-yusuf|زائرین]] انہوں نے عہدہ سنبھالا، مسجد میں واعظ کے طور پر کھڑے ہوئے، سڑک پر مخالفت کا مطالبہ کیا، اور انہیں قتل کر دیا، یہ کہتے ہوئے کہ یہ ان کی برطرفی شمار نہیں ہوتی۔ {cite:muruj-al-dhahab p.137-141}
 
-کہا گیا ہے کہ انھی نے عبدالرحمن بن الاشعث سے کہا تھا: «حجاج کے ساتھ صبح کا کھانا کھا لو، قبل اس کے کہ وہ تمھارے ساتھ شام کا کھانا کھائے۔» {cite:muruj-al-dhahab p.137-141}
+کہا جاتا ہے کہ وہی تھے جنہوں نے عبدالرحمن بن العاشث سے کہا: "حاجیوں کے ساتھ کھانا کھاؤ اس سے پہلے کہ وہ تمہارے ساتھ کھانا کھائیں۔" {cite:muruj-al-dhahab p.137-141}
 
-حجاج نے انھیں تین سال قید میں رکھا، یہاں تک کہ عبدالملک کے اس خط کے لیے جس میں لونڈیوں کے اوصاف لکھے جانے تھے، انھیں ان کی بدزبانی کی ضرورت پڑی۔ پھر واسط میں سبز قبے کی خبر کے بعد انھیں رہا کر دیا گیا۔ {cite:muruj-al-dhahab p.137-141}
+الحجاج نے انہیں تین سال قید میں رکھا جب تک کہ انہیں عبد الملک کے غلاموں کی خصوصیات پر مقالے کے لیے ان کی ابتدائی معلومات کی ضرورت نہ پڑی۔ پھر انہیں گرین ڈوم کیس کے بعد رہا کر دیا گیا۔ {cite:muruj-al-dhahab p.137-141}

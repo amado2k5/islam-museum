@@ -2,10 +2,11 @@
 id: person/al-laqani
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-laqani.md}
 ---
 ## جائزہ
-ابراہیم بن ابراہیم بن حسن لقانی، ابو الامداد، برہان الدین، مصر کے مالکی فاضل اور صوفی تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}۔ ان کی نسبت مصر کے البحیرہ کی بستی لقانہ سے ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}۔ زرکلی ان کا سالِ ولادت نہیں دیتے؛ وہ حج سے لوٹتے ہوئے عقبہ کے قریب 1041ھ بمطابق 1631ء میں فوت ہوئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}۔
+ابراہیم ابن ابراہیم ابن حسن اللقانی، ابو العمداد، برہان الدین، ایک مصری مالکی عالم اور صوفی تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}. اس نے اسے مصر کی جھیل میں ایک برتن سے لگایا {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}. الزرکلی نے سال پیدائش کا ذکر نہیں کیا؛ وہ 1041 ہجری ⁦(1631 عیسوی)⁩ میں حج سے واپس آتے ہوئے عقبہ کے قریب وفات پا گئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}.
 
-## تصانیف
-زرکلی ان کی کتابوں میں «جوهرة التوحيد» کا ذکر کرتے ہیں جو چھپی ہوئی ہے اور عقائد میں ایک منظومہ ہے؛ «بهجة المحافل» مخطوط، جس میں شمائل کے راویوں کا تعارف ہے؛ مختصر خلیل پر فقہ میں ایک حاشیہ؛ «نشر المآثر فيمن أدركتهم من علماء القرن العاشر»، تراجم جسے وہ مکمل نہ کر سکے؛ اور «قضاء الوطر» مخطوط، جو مصطلح الحدیث میں عسقلانی پر حاشیہ ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}۔
+## ان کے کام
+ان کی کتابوں میں "توحید کا جواہر" شائع ہوا، جو عقائد پر ایک نظم ہے؛ "بہجہ المحفل" ایک مسودے میں، جو الشمائیل کے راویوں کے تعارف کے بارے میں ہے؛ خلیل کے فقہ میں مختصر پر تفسیر؛ "نصر المحضر فی الحکم، آپ نے انہیں دسویں صدی کے علماء سے پہچانا،" ایک سوانح عمری جو انہوں نے مکمل نہیں کی؛ اور "وتر کی حد"، جو الاسقلانی کی حدیث کی اصطلاحات پر ایک مسودے میں ہے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 28}.

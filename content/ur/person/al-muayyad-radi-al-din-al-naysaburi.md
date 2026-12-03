@@ -2,8 +2,8 @@
 id: person/al-muayyad-radi-al-din-al-naysaburi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-muayyad-radi-al-din-al-naysaburi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-muayyad-radi-al-din-al-naysaburi.md}
 ---
 ## جائزہ
 ابو الحسن المؤید ابن محمد بن علی — جو توس، نیشاپور، وطن سے تھے — جنہیں بارادی الدین کہا جاتا تھا؛ وہ بعد کے لوگوں میں سب سے اعلیٰ حدیث منتقل کرنے والوں میں سے تھے، جنہوں نے نمایاں شخصیات کے ایک گروہ سے ملاقات کی اور ان میں تعلیم حاصل کی۔ {cite:wafayat-ayan}

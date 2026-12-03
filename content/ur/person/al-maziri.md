@@ -2,8 +2,8 @@
 id: person/al-maziri
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-maziri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-maziri.md}
 ---
 ## خلاصہ
 مالکی فلسفی اور حدیث کے عالم ابو عبداللہ محمد بن علی ابن عمر بن محمد التمیمی المزاری ان اہم شخصیات میں سے ایک ہیں جن کا ذکر کیا گیا ہے؛ انہوں نے مستند مسلمان کی وضاحت کی۔ انہوں نے کتاب "روح کا تحفہ ان دی پروف آف دی اوریجن" لکھی اور کئی ادبی تصانیف لکھیں۔ وہ ایک تعلیم یافتہ اور باصلاحیت شخصیت تھے؛ ان کی نسل سسلی کے جزیرے کے شہر مازر سے تھی۔ {cite:wafayat-ayan}
