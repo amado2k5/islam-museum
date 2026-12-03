@@ -2,14 +2,19 @@
 id: person/abu-said-ismail-ibn-ahmad-al-ismaili
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-said-ismail-ibn-ahmad-al-ismaili.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-said-ismail-ibn-ahmad-al-ismaili.md}
 ---
 ## جائزہ
-ابو سعید اسماعیل بن احمد بن ابراہیم الاسماعیلی ایک فقیہ اور ادیب تھے جنہوں نے گرجن میں مذہبی اور دنیاوی اختیار کو یکجا کیا۔ انہوں نے اپنے والد کے زیر تعلیم حاصل کی [[person/al-ismaili-abu-bakr-ahmad|ابو بکر الاسماعیلی]] وہ سال 396 ہجری میں وفات پا گئے۔ {cite:tabaqat-fuqaha-abbas-1981 p.63}
+ابو سعد اسماعیل ابن احمد بن ابراہیم الاسماعیلی ایک ادبی فقیہ تھے جنہوں نے جرجان میں مذہبی قیادت اور دنیاوی قیادت کو یکجا کیا۔ انہوں نے اپنے والد سے تعلیم حاصل کی [[person/al-ismaili-abu-bakr-ahmad|ابو بکر الاسماعیلی]] وہ سال 396 ہجری میں وفات پا گئے۔ {cite:tabaqat-fuqaha-abbas-1981 p.63}
 
 ## الشیرازی کیا کہتا ہے
-وہ انہیں فیاض قرار دیتے ہیں اور بتاتے ہیں کہ ابن عباد کے ساتھی نے ایک خط لکھا جس میں ان کی، ان کے بھائی ابو نصر اور ان کے والد کی تعریف کی گئی۔ {cite:tabaqat-fuqaha-abbas-1981 p.63}
+الشیرازی انہیں فیاض قرار دیتے ہیں، اور ذکر ہے کہ صاحب ابن عباد نے ان اور ان کے بھائی ابو نصر اور ان کے والد کی تعریف میں ایک رسالہ لکھا۔ {cite:tabaqat-fuqaha-abbas-1981 p.63}
 
-## نوٹس
-چھپی ہوئی تحریر پر "ابو سعید" لکھا ہے، اور مدیر کے نوٹ میں واضح کیا گیا ہے کہ درست شکل "ابو سعد" ہے۔ سال وفات ایک ماخذ سے آتا ہے اور اس کے لیے دوسرا ماخذ درکار ہے۔
+## نوٹ
+طباعت شدہ متن 'ابو سعید' میں۔ مدیر کے حاشیے پر نوٹ میں لکھا ہے کہ درست ورژن 'ابو سعد' ہے۔ اور سال وفات اس حصے میں ایک ہی ماخذ سے لیا گیا ہے، جو ابن العماد کے اگلے حصے میں بیان کردہ بات کی تائید کرتا ہے۔
+
+## ابن العماد کے مطابق: 'شذارت الذهب'
+ابن عماد نے انہیں سال 396 ہجری میں ابو سعد ابن اسماعیلی کے نام سے ذکر کیا ہے، جو شافعی شیخ اور ان کے شیخ اسماعیل ابن احمد بن ابراہیم فقیہ کے بیٹے تھے، اور کہتے ہیں کہ انہوں نے الاسام اور اسی طرح کے ذرائع سے روایت کی، اور وہ فنون اور کاموں کے عالم تھے۔ {cite:shadharat-dhahab vol. 4 p. 506} ذکر ہے کہ وہ جمعہ کی رات مغرب کی نماز میں الفاتحہ کی پانچویں آیت پڑھتے ہوئے انتقال کر گئے [[passage/quran-1-5|الفاتحہ: 5]] وہ انتقال کر گئے اور ان کی عمر تینسٹھ سال تھی۔ {cite:shadharat-dhahab vol. 4 p. 506}
+
+ابن قاضی شہبہ سے روایت آتی ہے کہ وہ عالم ابو سعد بن امام ابو بکر الاسماعیلی الجرجانی ہیں، جو جرجان کے شافعی شیخ تھے، اور انہوں نے اپنے والد سے تعلیم حاصل کی۔ {cite:shadharat-dhahab vol. 4 p. 506} حمزہ السحمی سے روایت آتی ہے کہ وہ اپنے دور کے رہنما تھے، فقہ، اصولوں، عربی، تحریر، شرائط اور الہیات میں ممتاز تھے، اور انہوں نے فقہ کے اصولوں پر ایک اہم کتاب تصنیف کی، اور بہت سے ان کی رہنمائی میں فارغ التحصیل ہوئے۔ {cite:shadharat-dhahab vol. 4 p. 507} قاضی ابو طیب سے روایت ہے کہ وہ بغداد آئے، ایک سال وہاں رہے، پھر حج کیا، اور فقہاء نے ان کے لیے دو نشستیں منعقد کیں۔ شیخ ابو اسحاق نے یہ بھی کہا کہ انہوں نے جرجان میں مذہب اور دنیا کی قیادت کو یکجا کیا۔ {cite:shadharat-dhahab vol. 4 p. 507}

@@ -2,14 +2,20 @@
 id: person/abu-zurah-al-dimashqi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-zurah-al-dimashqi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-zurah-al-dimashqi.md}
 ---
 ## جائزہ
-عبدالرحمن بن عمرو بن عبداللہ بن صفوان النصری، ابو زوراء الدمشقی، الزرکلی کے مطابق، حدیث اور اس کی روایات کی سمجھ میں اپنے دور کے سب سے نمایاں مرجاعات میں سے ایک تھے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}. الزرکلی نے ان کی وفات 280 ہجری 893 عیسوی میں درج کی، بغیر پیدائش کا سال ذکر کیے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}.
+عبدالرحمن بن عمرو بن عبداللہ بن صفوان النصری، ابو زرعہ الدمشقی کو الزرکلی نے اپنے دور کے ممتاز علماء میں سے ایک مانا۔ حدیث اور راویوں میں۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320} الزرکلی ان کی وفات 280 ہجری ⁦(893 عیسوی)⁩ میں درج کرتا ہے، لیکن پیدائش کا سال ذکر نہیں کرتے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}
 
-## زندگی
-وہ دمشق سے تھے اور وہیں وفات پا گئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}.
+## ان کی زندگی
+وہ دمشق سے تھے اور وہیں وفات پا گئے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}
 
-## تصانیف
-انہوں نے تاریخ اور راویوں کی خامیوں پر ایک کتاب لکھی؛ پہلا حصہ آج بھی استنبول کے فاتح مجموعے میں شمارہ 4250 میں محفوظ ہے، اور المائیمانی نے اس کے بارے میں لکھا کہ یہ اشاعت کے لیے موزوں ہے؛ انہوں نے حدیث اور فقہ کے بارے میں کئی جلدوں میں سوالات بھی چھوڑے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}.
+## ان کے کام
+انہوں نے 'تاریخ اور انسانوں کے اسباب' پر ایک کتاب تصنیف کی؛ اس کی پہلی جلد استنبول کی الفاتح لائبریری میں ایک مسودہ ہے، نمبر 4250۔ الزرکالی کہتے ہیں کہ المیمانی نے ان کے بارے میں اشاعت کے لیے مناسب لکھا۔ انہوں نے حدیث اور فقہ میں 'مسائیل' بھی جزوی طور پر لکھی۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}
+
+## ابن العماد کے ہاں
+
+ابن عماد نے 'شذرات الذهب' میں ذکر کیا ہے کہ وہ 281 ہجری میں امام ابو زورہ عبدالرحمن بن عمرو النصری الدمشقی حافظ کے طور پر وفات پا گئے اور کہتے ہیں کہ وہ جمادہ الآخرہ میں وفات پا گئے۔ {cite:shadharat-dhahab vol. 3 p. 332} وہ کہتے ہیں کہ انہوں نے ابو مشیر اور ابو نعیم سے سنا، ان کا مطالعہ کیا اور کام مرتب کیے۔ وہ اپنے وقت میں شام کے حدیث کے عالم تھے، اور وہ ابن ناصر الدین کا حوالہ دیتے ہیں: "وہ علم، حفظ شدہ اور باوقار تھے۔" {cite:shadharat-dhahab vol. 3 p. 332}
+
+وفات کا سال الزرکلی ⁦(280 ہجری)⁩ اور ابن العماد ⁦(281 ہجری)⁩ کے درمیان مختلف ہوتا ہے، اس لیے سال وفات کا تعین میوزیم کے اعداد و شمار میں تقریبا دونوں آراء کے ساتھ کیا گیا۔
