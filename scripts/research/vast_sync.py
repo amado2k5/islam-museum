@@ -113,7 +113,7 @@ def draft_orders(slugs, ns):
         for lang in ("ar", "en"):
             oid = f"{ns}__{slug}__draft-{lang}"
             fp = os.path.join(out, oid + ".json")
-            if not os.path.exists(fp) and len(facts) >= 4:
+            if not os.path.exists(fp) and len(facts) >= 3:
                 json.dump({"id": oid, "job": "draft", "to": lang, "label": label, "facts": facts}, open(fp, "w", encoding="utf8"), ensure_ascii=False)
                 k += 1
     print(f"{k} draft orders written")

@@ -1,12 +1,18 @@
 ---
 id: person/al-kawashi
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-kawashi.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-45, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 638" }
 ---
-## نظرة عامة
-الكاواشي، مفسر وعاليم ومقري وزاهد، مقيم في قلعة الكاوشة في الموصل؛ تفوق في القراءات والتفسير والعربية، وكتب التفسيرات الكبيرة والصغيرة. {cite:shadharat-dhahab p. 642-643}
+## موجز
+موفق الدين الكواشي، أبو العباس أحمد بن يوسف بن حسن بن رافع بن حسين الشيباني الموصلي الشافعي، المفسر العلامة المقرئ المحقق الزاهد القدوة. ونسبته إلى كواشة، وهي قلعة بالموصل. ويذكره ابن العماد في وفيات سنة 680هـ. {cite:shadharat-dhahab vol. 7 p. 638}
 
-## زوده
-قال الذاهابي: لا مثيل له في زمنه، لا مثيل له في الظهدة، البر، الامتناع، الصدق والاجتهاد — السلطان ومن تحته زاروه ولم يهتم بهم، ولم يقف من أجلهم، وغضب منهم ولم يقبل منهم شيئا؛ كان لديه الحجاب والكرامة. ابن خروف المسلي وآخرون أخذوا القراءات منه. {cite:shadharat-dhahab p. 642-643}
+## طلبه للعلم
+ولد بكواشة سنة 591هـ، واشتغل بالعلم فبرع في القراءات والتفسير والعربية والفضائل. وقدم دمشق فأخذ عن السخاوي وغيره، وحج، وزار بيت المقدس، ورجع إلى بلده وتعبد. {cite:shadharat-dhahab vol. 7 p. 638}
+
+## زهده وتصانيفه
+قال الذهبي: كان منقطع القرين، عديم النظير، زهداً وصلاحاً وتبتلاً وصدقاً واجتهاداً. وكان السلطان ومن دونه يزورونه فلا يعبأ بهم ولا يقوم لهم، ويتبرم بهم، ولا يقبل منهم شيئاً. وله كشف وكرامات. {cite:shadharat-dhahab vol. 7 p. 638} وأضر قبل موته بنحو عشر سنين، وصنف «التفسير» الكبير والصغير، وأخذ عنه القراءات محمد بن علي بن خروف الموصلي وغيره. {cite:shadharat-dhahab vol. 7 p. 638}
+
+## وفاته
+توفي في سابع عشر جمادى الآخرة. {cite:shadharat-dhahab vol. 7 p. 638}

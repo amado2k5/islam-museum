@@ -1,12 +1,18 @@
 ---
 id: person/al-kamal-salar-al-irbili
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-kamal-salar-al-irbili.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-45, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 578" }
 ---
-## نظرة عامة
-الكمال سالار الإربيلي، مفتي ومعلم سوريا، ورفيق ابن الصلاح، وشيخ الصحابة ومعلم الطلاب؛ كان يقرأ الفقه تحت إشراف ابن صلاح حتى تفوق في المذهب، وتقدم، وقاد — وكان الناس بحاجة إليه. {cite:shadharat-dhahab p. 577-578}
+## موجز
+الكمال سلار بن الحسن بن عمر بن سعيد الإربلي الشافعي، أبو الفضائل، الإمام العلامة، مفتي الشام ومفيده، وصاحب ابن الصلاح، وشيخ الأصحاب ومفيد الطلاب. يذكره ابن العماد في وفيات سنة 670هـ. {cite:shadharat-dhahab vol. 7 p. 578}
 
-## تكراره ووفاته
-كان معيدا في البدرائية — التي عينه الوقف — واحتفظ بها حتى الموت: يستفيد، يكرر، يكتب، يشرح، يؤلف، يجمع، ينشر المذاب، دون أن يتخذ منصب آخر؛ اختصر كتاب بحر الروياني في عدة مجلدات. استفاد منه مجموعة من الصحاب، من بينهم الشيخ محي الدين النواوي الذي أشاد به جيدا؛ قال الشريف عز الدين: في زمنه كانت فتوى سوريا تنقلب عليه. {cite:shadharat-dhahab p. 577-578}
+## دراسته وعمله
+تفقه على ابن الصلاح حتى برع في المذهب، وتقدم وساد، واحتاج الناس إليه. {cite:shadharat-dhahab vol. 7 p. 578} وكان معيداً بالبادرائية، عيّنه لها واقفها، فباشرها إلى أن توفي، يفيد ويعيد، ويصنف ويعلق، ويؤلف ويجمع، وينشر المذهب، ولم يزدد منصباً آخر. {cite:shadharat-dhahab vol. 7 p. 578} واختصر «البحر» للروياني في مجلدات عدة. {cite:shadharat-dhahab vol. 7 p. 578}
+
+## تلاميذه وأقوال العلماء فيه
+ينقل ابن العماد أن جماعة من الأصحاب انتفعوا به، منهم الشيخ محيي الدين النووي الذي أثنى عليه ثناءً حسناً. ويضيف النص أنه تفقه أيضاً على جماعة، منهم أبو بكر الماهياني، وأن الماهياني تفقه على ابن البرزي. {cite:shadharat-dhahab vol. 7 p. 578} وقال الشريف عز الدين: كان عليه مدار الفتوى بالشام في وقته، ولم يترك في بلاد الشام مثله. {cite:shadharat-dhahab vol. 7 p. 578}
+
+## وفاته
+توفي في جمادى الآخرة وقد بلغ نحو التسعين أو زاد عليها قليلاً، ودفن بباب الصغير. {cite:shadharat-dhahab vol. 7 p. 578}

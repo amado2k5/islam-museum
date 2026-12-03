@@ -10,7 +10,7 @@ summary:
   tr: "Ebu Müslim el-Kaci: Babası Basra'ya taşındı ve sıva ile tuğladan bir ev inşa etti. Zanaatkârlara 'kaj akj' derdi, yani sıva kullandılar, bu da konuşmasında yaygınlaştı, bu yüzden ona al-kaji dendi. Ebu Müslim, yüksek bir aktarım zincirine sahip önde gelen hadis âlimlerinden biriydi ve Sünan kitabı ile Musnad kitaplarını yazdı {cite:fihrist-ibn-al-nadim p. 324}."
   id: "Abu Muslim al-Kaji: Ayahnya pindah ke Basra dan membangun rumah dengan plester dan bata. Ia biasa menyebut para pengrajin 'kaj akj,' artinya mereka menggunakan plester, yang menjadi umum dalam ucapannya, sehingga ia disebut al-kaji. Abu Muslim adalah salah satu ulama hadits terkemuka dengan jaringan transmisi yang tinggi dan menulis kitab Sunan serta kitab Musnad {cite:fihrist-ibn-al-nadim hlm. 324}."
 wings: [people]
-sources: [source/wafayat-ayan, source/fihrist-ibn-al-nadim]
+sources: [source/wafayat-ayan, source/fihrist-ibn-al-nadim, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -20,7 +20,7 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch17
-born: { edtf: "777", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar A'lam al-Nubala 14/199; 160–292 AH)" }
+born: { edtf: "815~", hijri: "0200", calendar: julian, precision: year, status: tradition, derived: true, note: "Al-Zirikli gives 200 AH {cite:al-aalam vol. 1 p. 49}; the earlier date-enrichment pass gave 160 AH (777 CE) from al-Dhahabi's Siyar, which was not re-read here and would make him about 132 at his death in 292 AH.", sources: [source/al-aalam] }
 died: { edtf: "905", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar A'lam al-Nubala 14/199; 160–292 AH)" }
 relations:
   - { type: lived_in, target: place/basra, note: "His father moved to Basra and built a gypsum-and-brick house there, whence the Kajji nickname.", sources: [source/fihrist-ibn-al-nadim, source/wafayat-ayan], confidence: medium }

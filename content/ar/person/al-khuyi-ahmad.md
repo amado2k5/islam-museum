@@ -1,12 +1,18 @@
 ---
 id: person/al-khuyi-ahmad
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-khuyi-ahmad.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-45, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 pp. 320-321" }
 ---
-## نظرة عامة
-القاضي الكبير شمس الدين الخوئي الشافعي — من خوي، وهي مدينة في أذربيجان؛ دخل خراسان، وترأس الأصل تحت إشراف القطب المصري، وتلميذ الإمام فخر الدين الرازي، ووقف تحت الرافعي، وعلم الجدل تحت علاء الدين الطوسي، وتولى منصب القاضي الأعلى في سوريا. {cite:shadharat-dhahab p. 183}
+## موجز
+قاضي القضاة شمس الدين أحمد بن خليل بن سعادة بن جعفر بن عيسى المهلبي الشافعي الخوئي، أبو العباس. ونسبته إلى خوي، مدينة بأذربيجان من إقليم تبريز. ويذكره ابن العماد في وفيات سنة 637هـ. {cite:shadharat-dhahab vol. 7 p. 320}
 
-## أعماله ومدحه
-تشمل كتبه واحدة عن الأصول، وواحدة عن الرموز الفلسفية، وأخرى عن القواعد، وأخرى عن النثريات؛ وصفه الذاهابي بأنه "فقيه، إمام، مناظر، خبير في الكلام، سيد في الطب والحكمة، متدين، كثير الصلاة والصيام." {cite:shadharat-dhahab p. 183}
+## طلبه للعلم
+ولد في شوال سنة 583هـ، ودخل خراسان وقرأ بها الأصول على القطب المصري، صاحب الإمام فخر الدين الرازي. {cite:shadharat-dhahab vol. 7 p. 320} ويقول ابن العماد، نقلاً عن ابن السبكي في «طبقاته الكبرى»، إنه قرأ الفقه على الرافعي، وعلم الجدل على علاء الدين الطاووسي، وسمع الحديث من جماعة، وولي قضاء القضاة بالشام. {cite:shadharat-dhahab vol. 7 p. 321}
+
+## مؤلفاته
+وله كتاب في الأصول، وكتاب فيه رموز حكمية، وكتاب في النحو، وكتاب في العروض. وقال فيه أبو شامة بيتين يجمعان بين اسمه واسم الخليل بن أحمد مستخرج العروض. {cite:shadharat-dhahab vol. 7 p. 321}
+
+## وصفه ووفاته
+وقال الذهبي: كان فقيهاً إماماً مناظراً خبيراً بعلم الكلام، أستاذاً في الطب والحكمة، ديناً كثير الصلاة والصيام. ويذكر ابن العماد أنه توفي في شعبان ودفن بسفح قاسيون. {cite:shadharat-dhahab vol. 7 p. 321}

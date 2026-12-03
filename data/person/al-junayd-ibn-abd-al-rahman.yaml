@@ -11,7 +11,7 @@ summary:
   id: "Al-Junayd ibn Abd al-Rahman al-Marri; Hisham menunjuknya ke Khorasan pada tahun 112 H. Ia melawan Turki, dan pasukan depannya ditangkap oleh Ibn Khaqan yang sedang berburu dalam keadaan mabuk, sehingga ia mengirimnya ke Hisham, yang memberinya dua puluh ribu tiga puluh ribu kanal dan tiga puluh ribu perisai, serta memaksa lima belas ribu. Ia memiliki pengaruh besar, dan para misionaris Banu Hashim menyebar ke seluruh provinsinya. Ia meninggal di Marw, dan ratapan diterima dari Tokharistan, yang kemudian dipulihkan."
 periods: [period/umayyad]
 wings: [people]
-sources: [source/futuh-buldan-maarif-1407]
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam, source/shadharat-dhahab]
 status: { review: draft, completeness: 1 }
 provenance:
   layer: own-research
@@ -19,5 +19,4 @@ provenance:
   extraction_flow: "Apple Vision OCR -> manual extraction"
 died: { edtf: "734", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Tarikh 7/92; d. 116 AH)" }
 relations:
-  - { type: died_in, target: place/tukharistan, note: "From text: توفي بمرو وردت نواح من طخارستان كان ", sources: [source/futuh-buldan-maarif-1407] }
-  - { type: died_in, target: place/marw, note: "From text: died at Marw.", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: died_in, target: place/marw, note: "From text: died at Marw.", sources: [source/futuh-buldan-maarif-1407, source/al-aalam, source/shadharat-dhahab] }

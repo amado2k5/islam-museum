@@ -8,10 +8,10 @@ names:
 gender: male
 roles: [scholar]
 traditions: [sunni]
-died: { edtf: "1058", hijri: "0450", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1058~", hijri: "0450", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
-  ar: "نسبة إلى خواف، ناحية من نواحي نيسابور، وكان منها جماعة من العلماء، وتوفي سنة 450هـ ⁦(1058م)⁩."
-  en: "Named after Khawaf, a district of Nishapur that produced several scholars; died 450 AH (1058 CE)."
+  ar: "نسبة إلى خواف، ناحية من نواحي نيسابور، وكان منها جماعة من العلماء، وتوفي نحو سنة 450هـ ⁦(1058م)⁩."
+  en: "Named after Khawaf, a district of Nishapur that produced several scholars; died about 450 AH (about 1058 CE)."
   es: "Recibió su nombre de Khawaf, un distrito de Nishapur que produjo varios eruditos; murió en el año 450 de la Hégira (1058 d. C.)."
   fr: "Nommé d'après Khawaf, un district de Nishapur qui a produit plusieurs érudits; mort en 450 AH (1058 CE)."
   ur: "خواف کے نام پر، نیشاپور کا ایک ضلع جس نے کئی علماء پیدا کیے؛ وفات 450ھ ⁦(1058ء)⁩۔"
@@ -23,7 +23,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3

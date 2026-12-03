@@ -252,7 +252,7 @@ def main():
                 tr_body = "\n".join(out)
                 problem = check(body, tr_body, lang) if plain_pair else check_any(body, tr_body, a.src, lang)
                 if not problem:  # numbers must come through unchanged (Google once turned "1429" into "149" and swapped the calendar)
-                    dg = lambda x: sorted(re.findall(r"\d+", re.sub(r"\{cite:[^}]*\}|\[\[[^\]|]+", "", x)))
+                    dg = lambda x: sorted(str(int("".join(str(unicodedata.digit(c)) for c in d))) for d in re.findall(r"\d+", re.sub(r"\{cite:[^}]*\}|\[\[[^\]|]+", "", x)))  # Arabic-Indic and Urdu digits count as the same number as Western digits
                     # a number a translator writes in digits for a number the source spells in WORDS (the nineties -> 1990, twenty -> 20) is
                     # accepted when no digit of the source is lost or changed and the extra digit strings are no more than the source's number words
                     cs, ct = collections.Counter(dg(body)), collections.Counter(dg(tr_body))
