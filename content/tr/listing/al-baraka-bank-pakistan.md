@@ -2,15 +2,15 @@
 id: listing/al-baraka-bank-pakistan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/listing/al-baraka-bank-pakistan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/listing/al-baraka-bank-pakistan.md}
 ---
 
 ## Özet
-Al Baraka Bank Pakistan, merkezi Karaçi'de bulunan ve [[listing/al-baraka-group|Bahreyn Al Baraka]] Bankacılık Grubu'na bağlı bir Pakistan İslami bankasıdır. {cite:wikipedia-al-baraka-bank-pakistan-en}
+Al Baraka Bank (Pakistan) Limited, Bahreyn'in bir şubesi olan Karaçi'de bulunan Pakistanlı İslami bir bankadır [[listing/al-baraka-group|Havuz]] Bankacılık Grubu. {cite:wikipedia-al-baraka-bank-pakistan-en}
 
 ## Yol
-Al Baraka İslami Bankası Bahreyn'in Pakistan'da bir şubesi 1991'de kurulmuş, Aralık 2004'te anonim şirket olarak tescil edilmiş ve 2007'de İslami bankacılık lisansı almıştır. {cite:wikipedia-al-baraka-bank-pakistan-en} Ekim 2010'da Emirates Global Islamic Bank ile birleşerek Pakistan İslami bankacılığındaki ilk birleşmeyi gerçekleştirmiştir. Daha sonra, 2016'da Burj Bank ile birleşmiş ve Eylül 2016'ya gelindiğinde 97'den fazla şehirde yaklaşık 191 şubesi olmuştur. {cite:wikipedia-al-baraka-bank-pakistan-en}
+1991 yılında Pakistan'da, Aralık 2004'te kurulan ve 2007'de lisans alan Al Baraka İslami Bankası Bahreyn'in bir şubesi olarak kurulmuştur. {cite:wikipedia-al-baraka-bank-pakistan-en} Ekim 2010'da Pakistan İslami bankacılık sektöründeki ilk birleşme olan Emirates Global Islamic Bank ile, 2016'da ise Burj Bank ile birleşti; Eylül 2016'da ise 97'den fazla şehirde 191 şubesi vardı. {cite:wikipedia-al-baraka-bank-pakistan-en}
 
 ## Kaynaklar
-- İngilizce Vikipedi, "Al Baraka Bank Pakistan," inceleme 1359461204. {cite:wikipedia-al-baraka-bank-pakistan-en}
+- İngilizce Vikipedi, "Al Baraka Bank Pakistan," 1359461204 inceleme. {cite:wikipedia-al-baraka-bank-pakistan-en}

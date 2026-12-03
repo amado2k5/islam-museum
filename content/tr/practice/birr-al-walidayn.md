@@ -2,20 +2,20 @@
 id: practice/birr-al-walidayn
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/practice/birr-al-walidayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/practice/birr-al-walidayn.md}
 ---
 ## Özet
 Şeyh Ömer Abdul Kafi'ye göre, ebeveynlere saygı göstermek, ebeveynlerin yaşamı boyunca ve ölümünden sonra zorunlu olan bir merhamet biçimidir. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:14:30}
 
 ## Hayatta
-Şeyh, çocukların babalarına merhamet göstermesi ve onlara iyi davranması gerektiğini söyler. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:14:30} Doğruluğun oğula ait olduğu belirtilir: babasına saygı gösteren, büyüdüğünde çocukları tarafından da onurlandırılır. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:16:00}
+Şeyh, çocukların ebeveynlerine merhamet göstermesi ve onlara iyilik göstermesi gerektiğini söyler. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:14:30} Doğruluğun oğula ait olduğu belirtilir: babasına itaat eden, büyüdüğünde çocuklarına da görev bilinir. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:16:00}
 
 ## Anne haklı
-Şeyh, annenin hakkı ile babanın hakkı arasındaki farkın önemli olduğunu söyler. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:17:30} Ömer'in annesini Kabe'de taşıyan kişiye, doğum hakkını yerine getirmediğini söylediği rivayet edilir. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:17:00}
+Şeyh, annenin hakkı ile babanın hakkı arasındaki farkın önemli olduğunu söyler. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:17:30} Anlatılanlara göre, Umar, annesini Kabe'de taşıyan kişiye, doğumdan beri tek bir kurşun bile yerine getirmediğini, haklarını yerine getirmediğini söylemiştir. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:17:00}
 
 ## Akrabalar ve komşular
-Şeyh, doğruluğun baba ve annenin akrabalarını da kapsadığını ve bir Müslümanın babaları ve anneleri hakkında Allah'tan korkması gerektiğini belirtir. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:18:00} Komşuya zarar görmediğini ekler. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:18:30}
+Şeyh, doğruluğun baba ve annenin akrabalarını da kapsadığını ve bir Müslümanın babaları ve anneleri için Allah'tan korkması gerektiğini belirtir. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:18:00} Komşunun zarar görmediğini ekler. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:18:30}
 
 ## Oğul üzerindeki haklar
 Şeyh, baba ve annenin oğul üzerinde hakları olduğunu, kadının ise kocası üzerinde hakları olduğunu söyler ve ebeveynlerin hakları üzerine yaptığı tartışmada bunu belirtir. {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:25:30}
@@ -32,4 +32,7 @@ Babası için doğru bir çocuk için dua etmenin, Cennet'teki statüsünü yük
 Şeyh, ebeveynlerin asil sözlerine verilen emri ve nehirlerinin yasaklanmasını ve onlara 'uff' sözünü aktarır. 'uff' kelimesinin 'uff' kelimesinden daha az önemli olmadığını, ebeveynlerin çocuklarına iyilik aşıladıklarını, onlar için çok çalıştıklarını ve zorluklara katlandıklarını düşünür. Onların sağlıklı yaşamaları ve merhametle ölmeleri için dua eder. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:07:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:08:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:08:30}
 
 ## Al-Manjiyat programından (Omar Abdelkafi)
-Omar Abd al-Kafi "Al-Manjiyat"ta mağarada bir kayaya çarpan üç kişiden birinin, anne babası sabah uyanana kadar süt kabını tuttuğunu anlatır; bu yüzden eşi ve çocuklarından önce onlara su verir. Ayrıca annesi onu çağırdığında ve ahlaksızlıkla suçlandığında Jurayj hikayesini de anlatır. {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:12:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:12:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:13:00} Ebeveynleri ölümden sonra onurlandırmak, arkadaşlarını onurlandırmak olarak görülür. {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:22:00}
+Omar Abd al-Kafi "Al-Manjiyat"ta, mağarada bir kayaya çarpan üç kişiden birinin hikayesini anlatır; bu kişi, ailesi şafakta uyanana kadar süt kabını tutar, bu yüzden eşi ve çocuklarından önce onlara su verir. Ayrıca annesinin onu arayıp ahlaksızlıkla suçladığı Jurayj hikayesini de anlatır. {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:12:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:12:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:13:00} Ebeveynleri ölümünden sonra onurlandırmak, arkadaşlarını onurlandırmak olarak görülür. {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:22:00}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, ebeveynlere saygı göstermeyi en zorunlu görevlerden ve en büyük yakınlık eylemlerinden biri yapar; onları Tanrı'nın tek tanrıcılığı ve Elçisine itaatten sonra ikinci sıraya koyar. Gerçek doğasını, onlara sözde ve eylemde iyilik, itaatsizliklerini terk etmek ve Tanrı'ya itaatsizlik etmeden yapmaları emredilen şeylerde itaat etmek olarak tanımlar. {cite:islamenc 114/22423}
