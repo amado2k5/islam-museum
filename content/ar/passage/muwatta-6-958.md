@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/al-qasim-ibn-muhammad|القاسم بن محمد]]، و[[place/mecca|مكة المكرمة]]. ويُبنى عليه في أبواب [[practice/ihlal|ihlal]]، و[[practice/hajj|الحج]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 958. {cite:muwatta-maruf-1997 958} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 958}

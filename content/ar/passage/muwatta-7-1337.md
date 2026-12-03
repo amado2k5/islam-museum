@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abu-hurayra|أبو هريرة]]، و[[person/yahya-ibn-said-al-ansari|يحيى بن سعيد بن قيس الأنصاري]]، و[[person/abu-salih-al-sammam|abu salih al sammam]]. ويُبنى عليه في أبواب [[practice/jihad|jihad]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1337. {cite:muwatta-maruf-1997 1337} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1337}

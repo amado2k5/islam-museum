@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/muhammad-ibn-abi-umama-ibn-sahl-ibn-hunayf|muhammad ibn abi umama ibn sahl ibn hunayf]]، و[[person/sahl-ibn-hunayf|sahl ibn hunayf]]، و[[person/amir-ibn-rabia|amir ibn rabia]]. ويُبنى عليه في أبواب [[concept/ayn|ayn]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2707. {cite:muwatta-maruf-1997 2707} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2707}

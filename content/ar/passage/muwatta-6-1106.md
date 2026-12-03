@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/abu-hurayra|أبو هريرة]]، و[[person/abd-al-rahman-ibn-hormoz-al-araj|عبد الرحمن بن هرمز الأعرج]]، و[[person/abu-al-zinad|عبد الله بن ذكوان أبو الزناد]]، و[[person/al-bukhari|محمد بن إسماعيل البخاري]]. ويُبنى عليه في أبواب [[practice/hady|hady]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1106. {cite:muwatta-maruf-1997 1106} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1106}

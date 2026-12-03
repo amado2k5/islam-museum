@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/aisha|عائشة بنت أبي بكر]]، و[[event/death-of-the-prophet|وفاة النبي]]، و[[person/al-bukhari|محمد بن إسماعيل البخاري]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 640. {cite:muwatta-maruf-1997 640} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 640}

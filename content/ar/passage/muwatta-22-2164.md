@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/nafi-al-madani|نافع المدني]]، و[[person/safiyya-bint-abi-ubayd|safiyya bint abi ubayd]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]. ويُبنى عليه في أبواب [[concept/azl|azl]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2164. {cite:muwatta-maruf-1997 2164} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2164}

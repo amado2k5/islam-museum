@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/ruzayq-ibn-hakim-al-ayli|ruzayq ibn hakim al ayli]]، و[[person/umar-ibn-abd-al-aziz|عمر بن عبد العزيز]]. ويُبنى عليه في أبواب [[concept/qadhf|qadhf]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2396. {cite:muwatta-maruf-1997 2396} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2396}

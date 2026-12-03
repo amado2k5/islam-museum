@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]، و[[person/muhammad-ibn-jubayr-ibn-mutim|muhammad ibn jubayr ibn mutim]]، و[[person/jubayr-ibn-mutim|جبير بن مطعم]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2861. {cite:muwatta-maruf-1997 2861} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2861}

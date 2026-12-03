@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/abu-ubayda-ibn-al-jarrah|أبو عبيدة بن الجراح]]، و[[person/sulayman-ibn-yasar|سليمان بن يسار]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]، و[[person/malik-ibn-anas|مالك بن أنس]]، و[[place/al-sham|بلاد الشام]]. ويُبنى عليه في أبواب [[practice/zakat|الزكاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 752. {cite:muwatta-maruf-1997 752} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 752}

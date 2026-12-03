@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-08-nudhur|الموطأ، كتاب النذور والأيمان]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/humayd-ibn-qays-al-makki|humayd ibn qays al makki]]، و[[person/thawr-ibn-zayd-al-dili|thawr ibn zayd al dili]]. ويُبنى عليه في أبواب [[concept/nadhr|nadhr]]، و[[practice/sawm|sawm]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1363. {cite:muwatta-maruf-1997 1363} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1363}

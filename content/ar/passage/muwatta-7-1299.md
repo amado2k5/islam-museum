@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abdullah-ibn-umar|عبد الله بن عمر بن الخطاب]]، و[[person/nafi-al-madani|نافع المدني]]، و[[place/najd|najd]]. ويُبنى عليه في أبواب [[concept/ghanima|ghanima]]، و[[practice/jihad|jihad]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1299. {cite:muwatta-maruf-1997 1299} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1299}

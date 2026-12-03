@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/fatima-bint-al-mundhir|fatima bint al mundhir]]، و[[person/hisham-ibn-urwa|hisham ibn urwa]]، و[[person/asma-bint-abi-bakr|أسماء بنت أبي بكر]]. ويُبنى عليه في أبواب [[practice/ihram|ihram]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 919. {cite:muwatta-maruf-1997 919} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 919}

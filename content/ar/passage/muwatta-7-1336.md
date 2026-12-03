@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/anas-ibn-malik|أنس بن مالك]]، و[[person/umm-haram-bint-milhan|أم حرام بنت ملحان]]، و[[person/ubada-ibn-al-samit|عبادة بن الصامت]]، و[[person/muawiya-ibn-abi-sufyan|معاوية بن أبي سفيان]]، و[[place/quba|قباء]]. ويُبنى عليه في أبواب [[practice/jihad|jihad]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1336. {cite:muwatta-maruf-1997 1336} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1336}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/umar-ibn-abd-al-aziz|عمر بن عبد العزيز]]، و[[person/malik-ibn-anas|مالك بن أنس]]، و[[place/damascus|دمشق]]. ويُبنى عليه في أبواب [[practice/zakat|الزكاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 654. {cite:muwatta-maruf-1997 654} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 654}

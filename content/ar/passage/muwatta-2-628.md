@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abu-umama-ibn-sahl-ibn-hunayf|abu umama ibn sahl ibn hunayf]]، و[[person/abu-bakr-ibn-uthman-ibn-sahl-ibn-hunayf|abu bakr ibn uthman ibn sahl ibn hunayf]]. ويُبنى عليه في أبواب [[practice/dafn|dafn]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 628. {cite:muwatta-maruf-1997 628} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 628}

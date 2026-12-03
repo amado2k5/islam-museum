@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-05-itikaf|الموطأ، كتاب الاعتكاف]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/hisham-ibn-urwa|hisham ibn urwa]]، و[[person/urwa-ibn-al-zubayr|عروة بن الزبير]]، و[[person/aisha|عائشة بنت أبي بكر]]، و[[person/al-tirmidhi-muhammad-ibn-isa|الترمذي محمد بن عيسى]]. ويُبنى عليه في أبواب [[concept/laylat-al-qadr|ليلة القدر وألف شهر]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 891. {cite:muwatta-maruf-1997 891} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 891}

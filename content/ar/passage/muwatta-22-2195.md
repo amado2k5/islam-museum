@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/dawud-ibn-al-husayn|dawud ibn al husayn]]، و[[person/abu-ghatafan-ibn-tarif|abu ghatafan ibn tarif]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]. ويُبنى عليه في أبواب [[concept/hiba|hiba]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2195. {cite:muwatta-maruf-1997 2195} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2195}

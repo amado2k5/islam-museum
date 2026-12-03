@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/asma-bint-abi-bakr|أسماء بنت أبي بكر]]، و[[person/ata-ibn-abi-rabah|عطاء بن أبي رباح]]، و[[place/mina|منى]]، و[[place/muzdalifa|المزدلفة]]. ويُبنى عليه في أبواب [[practice/ramy-al-jamarat|ramy al jamarat]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1160. {cite:muwatta-maruf-1997 1160} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1160}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/said-ibn-amr-ibn-shurahbil|said ibn amr ibn shurahbil]]، و[[person/sad-ibn-ubada|سعد بن عبادة]]. ويُبنى عليه في أبواب [[concept/sadaqa|الصدقة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2211. {cite:muwatta-maruf-1997 2211} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2211}

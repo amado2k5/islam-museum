@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/aisha|عائشة بنت أبي بكر]]، و[[person/amra-bint-abd-al-rahman|amra bint abd al rahman]]، و[[person/al-qasim-ibn-muhammad|القاسم بن محمد]]، و[[person/yahya-ibn-said-al-ansari|يحيى بن سعيد بن قيس الأنصاري]]. ويُبنى عليه في أبواب [[practice/ihram|ihram]]، و[[practice/tawaf|tawaf]]، و[[practice/sai|sai]]، و[[practice/hady|hady]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1167. {cite:muwatta-maruf-1997 1167} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1167}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[place/arafat|عرفات]]، و[[place/muzdalifa|المزدلفة]]. ويُبنى عليه في أبواب [[practice/qiran|qiran]]، و[[practice/umrah|umrah]]، و[[practice/hajj|الحج]]، و[[practice/sai|sai]]، و[[practice/tawaf|tawaf]]، و[[practice/ramy-al-jamarat|ramy al jamarat]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1230. {cite:muwatta-maruf-1997 1230} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1230}

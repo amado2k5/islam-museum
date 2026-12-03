@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[place/al-madina|al madina]]، و[[person/aisha|عائشة بنت أبي بكر]]، و[[person/abu-bakr|أبو بكر الصديق]]، و[[person/bilal-ibn-rabah|بلال بن رباح]]، و[[person/hisham-ibn-urwa|hisham ibn urwa]]، و[[person/urwa-ibn-al-zubayr|عروة بن الزبير]]، و[[place/al-juhfa|الجحفة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2603. {cite:muwatta-maruf-1997 2603} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2603}

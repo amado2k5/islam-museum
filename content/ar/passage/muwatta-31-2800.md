@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/yaqub-ibn-abdallah-ibn-al-ashajj|yaqub ibn abdallah ibn al ashajj]]، و[[person/busr-ibn-said|busr ibn said]]، و[[person/saad-ibn-abi-waqqas|سعد بن أبي وقاص]]، و[[person/khawla-bint-hakim|khawla bint hakim]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2800. {cite:muwatta-maruf-1997 2800} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2800}

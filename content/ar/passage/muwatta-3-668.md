@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/bilal-ibn-al-harith-al-muzani|bilal ibn al harith al muzani]]، و[[person/rabia-ibn-abi-abd-al-rahman|rabia ibn abi abd al rahman]]، و[[place/al-qabaliyya|al qabaliyya]]. ويُبنى عليه في أبواب [[practice/zakat|الزكاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 668. {cite:muwatta-maruf-1997 668} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 668}

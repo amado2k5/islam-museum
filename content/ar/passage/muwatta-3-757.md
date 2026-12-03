@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/aslam-mawla-umar|aslam mawla umar]]، و[[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و[[group/ahl-al-dhimma|ahl al dhimma]]. ويُبنى عليه في أبواب [[concept/jizya|الجزية]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 757. {cite:muwatta-maruf-1997 757} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 757}
