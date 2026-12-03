@@ -2,8 +2,8 @@
 id: person/razin-ibn-muawiya
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/razin-ibn-muawiya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/razin-ibn-muawiya.md}
 ---
 ## خلاصہ
 ابو الحسن رازین ابن معاویہ العبدالداری الاندلسی السراقیسی، جو *تجرید السیہ* کے مصنف تھے، نے ابو مکتوم ابن ابی ذر کی کتاب البخاری اور الحسین القطری کی کتاب مسلم کا حوالہ دیا۔ وہ مکہ میں طویل عرصہ رہے اور محرم 535 ہجری میں وفات پا گئے۔ {cite:shadharat-dhahab p. 586}

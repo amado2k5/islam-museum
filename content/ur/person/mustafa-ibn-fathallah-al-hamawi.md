@@ -2,13 +2,14 @@
 id: person/mustafa-ibn-fathallah-al-hamawi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/mustafa-ibn-fathallah-al-hamawi.md}
 ---
-## جائزہ
-مصطفی بن فتح اللہ شافعی، حموی پھر مکی، کو زرکلی مؤرخ اور اپنے زمانے کے ادیبوں میں شمار کرتے ہیں۔ ان کا اصل حماۃ سے تھا، اور وہ تقریباً اسی برس کی عمر میں 1123ھ بمطابق 1711ء میں فوت ہوئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 238}۔
+## نظرة عامة
+يصفه الزركلي مصطفى بن فتح الله الشافعي، الحموي ولاحقا المكي، بأنه مؤرخ وأحد الأدباء في عصره. جاءت عائلته من حماة، وتوفي في عام 1123 ه، 1711 م، عن عمر يناهز حوالي ثمانين عاما {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 238}.
 
-## سفر
-وہ حماۃ سے دمشق گئے اور وہاں کے بعض علماء سے پڑھا، پھر یمن گئے اور وہاں کے لوگوں سے خوب استفادہ کیا، مکہ میں مقیم ہوئے، اور یمن کے علاقے ذمار میں فوت ہوئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 238}۔
+## رحلاته
+غادر حماة متجها إلى دمشق وقرأ مع بعض علمائها، ثم سافر إلى اليمن وأخذ الكثير من شعبها، واستقر في مكة، وتوفي في ذمار باليمن {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 238}.
 
-## تصنیف
-ان کی کتاب فوائد الارتحال و نتائج السفر فی اخبار اہل القرن الحادی عشر تین بڑی جلدوں میں مخطوط ہے اور دار الکتب میں نمبر 1093 کے تحت ہے۔ زرکلی کہتے ہیں کہ انھوں نے اس کے دوسرے نصف کا عکس حاصل کیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 238}۔
+## أعماله
+كتب "فوائد الإرتهيل والناتايج السفر في أخبار أهل القرن الهادي عشر"، وهو مخطوطة في ثلاثة مجلدات كبيرة محفوظة في دار الكتب تحت الرقم 1093. يقول الزريكلي إنه حصل على نسخة فوتوغرافية من النصف الثاني من الكتاب {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 238}.
