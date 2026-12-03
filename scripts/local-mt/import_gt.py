@@ -12,7 +12,7 @@ records that pass. A record that fails is left alone, so the local model transla
 
 Always from English. Nothing here calls Google: the upload and download are done by hand in a browser.
 """
-import argparse, collections, html, json, os, re, sys, time, zipfile
+import argparse, collections, html, json, os, re, sys, time, unicodedata, zipfile
 
 import yaml
 

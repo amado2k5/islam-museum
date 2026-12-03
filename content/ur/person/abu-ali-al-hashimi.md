@@ -2,11 +2,16 @@
 id: person/abu-ali-al-hashimi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/abu-ali-al-hashimi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-ali-al-hashimi.md}
 ---
-## جائزہ
-محمد ابن احمد بن ابی موسیٰ الہاشمی ابو علی ایک قاضی اور حنبلی علماء میں سے ایک تھے، جو پیدائش اور وفات کے لحاظ سے بغداد سے تعلق رکھتے تھے۔ ایک عالم کی یادداشتوں سے پتہ چلتا ہے کہ وہ 345 ہجری ⁦(957 عیسوی)⁩ سے 428 ہجری ⁦(1037 عیسوی)⁩ کے درمیان زندہ رہے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 314}
+## نظرة عامة
+محمد بن أحمد بن أبي موسى الهاشمي، أبو علي، قاضٍ من علماء الحنابلة، من أهل بغداد مولداً ووفاة، وقد وضع الزركلي حياته بين 345 و428 هـ، أي بين 957 و1037 م بحسب ما أثبته. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 314} ويذكره ابن العماد في وفيات سنة ثمان وعشرين وأربعمائة باسم أبي علي الهاشمي الحنبلي، صاحب التصانيف، ومن إليه انتهت رئاسة المذهب. {cite:shadharat-dhahab vol. 5 p. 138}
 
-## میں نے سنا اور لکھا
-انہوں نے دو عباسی اماموں، عباسی خلیفہ القادر باللہ اور القائم بعمراللہ کی منظوری حاصل کی، اور مسجد المنصور میں تعلیمی حلقہ چلایا۔ انہوں نے کتابیں لکھیں: الزرکلی میں فقہ کی رہنمائی کا ذکر ہے، اور کتاب الخرقی پر ایک تفسیر {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 314}.
+## مكانته وحلقته
+يقول الزركلي إنه كان أثيراً عند الإمامين القادر بالله والقائم بأمر الله العباسيين، وإن له حلقة في جامع المنصور. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 314} وينقل ابن العماد أنه أخذ عن أبي الحسن التميمي وغيره، وحدث عن ابن المظفر، وكان رئيساً رفيع القدر بعيد الصيت. وينقل عن ابن أبي يعلى في «طبقاته» أنه كان سامي الذكر، له القدم العالي والحظ الوافر عند الإمامين القادر بالله والقائم بأمر الله، وينبه المحقق إلى أن «طبقات الحنابلة» تقرأ «الحظ الوافي» حيث في المطبوع «الحفظ الوافر». {cite:shadharat-dhahab vol. 5 p. 138} وكانت حلقته بجامع المنصور يفتي ويشهد. {cite:shadharat-dhahab vol. 5 p. 139}
+
+## تصانیف
+صنف «الإرشاد» في المذهب، وشرح كتاب الخرقي، أي «مختصر الخرقي» لأبي القاسم عمر بن الحسين الحنبلي المتوفى سنة 334 هـ بحسب حاشية المحقق. {cite:shadharat-dhahab vol. 5 p. 138} ويذكر الزركلي له الكتابين نفسيهما، فيقول إن «الإرشاد» في الفقه. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 314}
+
+ويورد ابن العماد بعد ذلك نص اعتقاد يقدمه بوصفه كلام القاضي الشريف أبي علي، يتناول توحيد الله وصفاته، والقرآن كلام الله غير مخلوق، والإيمان بالقدر، وسؤال منكر ونكير، والبعث. {cite:shadharat-dhahab vol. 5 p. 139}

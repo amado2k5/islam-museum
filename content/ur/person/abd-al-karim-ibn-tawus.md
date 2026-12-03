@@ -2,12 +2,12 @@
 id: person/abd-al-karim-ibn-tawus
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abd-al-karim-ibn-tawus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abd-al-karim-ibn-tawus.md}
 ---
 
 ## جائزہ
-عبدالکریم ابن احمد بن موسیٰ، جو طوس العلوی الحسنی کے بیٹے تھے، ایک فقیہ اور عالم تھے جو امامی نسل ⁦(بارہ عشری شیعہ)⁩ سے تعلق رکھتے تھے، جنہیں الزرکلی نے اسی طرح بیان کیا ہے۔ وہ الحائر میں پیدا ہوئے، بغداد میں پرورش پائی، اور الکاظمیہ میں وفات پائی۔ الزرکلی 648 ہجری، 1250 ہجری میں پیدا ہوئے اور 693 ہجری، 1294 ہجری میں وفات پائی۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51}.
+عبدالکریم ابن احمد بن موسیٰ، توفوس العلوی الحسنی کے بیٹے، جو فقیہ اور امامیہ کے نسب شناس تھے، جن کا ذکر الزرکلی نے کیا، اور امامیہ یہاں بارہ عشری شیعہ کا حوالہ دیتی ہے۔ وہ الحائر میں پیدا ہوئے، بغداد میں پرورش پائی، اور الکاظمیہ میں وفات پائی۔ الزرکلی ان کی پیدائش اور وفات کے سال، 648 ہجری اور 693 ہجری، 1250 اور 1294 عیسوی کے مطابق ذکر کرتے ہیں۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51}
 
-## ان کے کام
-الزرکلی کہتے ہیں کہ انہوں نے کتابیں لکھیں، جن میں "الشمل المنسوم فی المسنفی العلم" اور "فرحت الغری" شامل ہیں، جو دار القطب میں شائع ہوئی ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51}. داخلہ مختصر ہے اور مزید کچھ نہیں کہتا۔
+## تصانیف
+الزرکالی کہتے ہیں کہ ان کے پاس دو کتابیں ہیں، جن میں "الشمل المزوم فی مسنفی العلم" اور "فرحت الغری" شامل ہیں، جو نیشنل لائبریری میں دوسرا مسودہ ہے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 51} ترجمہ مختصر ہے اور اس سے آگے نہیں جاتا۔

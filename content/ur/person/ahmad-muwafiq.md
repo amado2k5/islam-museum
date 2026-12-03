@@ -2,20 +2,21 @@
 id: person/ahmad-muwafiq
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ahmad-muwafiq.md}
 ---
-## Summary
-Ahmad Muwafiq, known as Gus Muwafiq or Kyai Muwafiq (and to friends as Cak Afiq), is an Indonesian scholar and preacher, born in Lamongan, East Java, on 2 March 1974. A Nahdlatul Ulama (NU) ulama based in Sleman, Yogyakarta, he is the caretaker of the Minggir pesantren there, and he served as a personal assistant to Abdurrahman Wahid, including during Wahid's presidency. {cite:wikipedia-ahmad-muwafiq-id} He is one of NU's best-known contemporary orators, recognised for a booming voice and for sermons that weave Islamic, Indonesian and world history into plain, humorous language; his YouTube channel, Gus Muwafiq Official, counted about 251 thousand subscribers in June 2024, as reported by the Islamic Communication Journal — a dated platform figure, not a museum-verified fact. {cite:wikipedia-ahmad-muwafiq-id}
+## خلاصہ
+احمد موفاق، جنہیں گوس موفاق یا کیائی موفاق ⁦(اور ان کے دوستوں چک افک)⁩ کے نام سے جانے جاتے تھے، ایک انڈونیشی عالم اور مبلغ تھے، جو 2 مارچ 1974 کو لامونگان، مشرقی جاوا میں پیدا ہوئے۔ وہ نہضت علماء امامہ کے علماء میں سے ایک تھے جو سلیمان، بیوجاکارتہ میں مقیم تھے اور وہاں منگیر انسٹی ٹیوٹ کے بانیوں میں سے تھے۔ انہوں نے عبدالرحمن واحد کے ذاتی معاون کے طور پر خدمات انجام دیں، حتیٰ کہ ان کی صدارت کے دوران۔ {cite:wikipedia-ahmad-muwafiq-id} وہ معاصر علماء کی نشاۃ ثانیہ کے سب سے مشہور خطیروں میں سے ایک ہیں، جو اپنی گونجدار آواز اور لیکچرز کے لیے جانے جاتے ہیں جو اسلام، انڈونیشیا اور دنیا کی تاریخ کو سادہ اور شوخ زبان میں بنتے ہیں۔ ان کے یوٹیوب چینل 'گس موفاق آفیشل' کے سبسکرائبرز کی تعداد جون 2024 میں تقریبا 251,000 تک پہنچ گئی، اسلامی کمیونیکیشن میگزین کے مطابق، جو میوزیم کی تصدیق شدہ مورخ کے بغیر پلیٹ فارم سے ہے۔ {cite:wikipedia-ahmad-muwafiq-id}
 
-## Early life and education
-Muwafiq was educated in the pesantren system of East Java: primary school in his home district of Lamongan, junior studies at Pesantren Bungah in Gresik, and senior studies at Pondok Pesantren Bahrul Ulum in Jombang, where, his published biography records, he was already known as a critical mind and a gifted orator. {cite:biografi-gus-muwafiq} In 1994 he entered the Islamic dawah programme of IAIN Sunan Kalijaga in Yogyakarta; as a student he was active and a noted orator in the Indonesian Islamic Students Movement (PMII), NU's student wing, and his biography credits him with a term as secretary-general of the Southeast Asian Muslim students' association. {cite:wikipedia-ahmad-muwafiq-id} {cite:biografi-gus-muwafiq}
+## ابتدائی زندگی اور تعلیم
+موفاق نے مشرقی جاوا کے ادارہ جاتی نظام ⁦(باسانترین)⁩ میں تعلیم حاصل کی: اپنے علاقے لامونگان میں پرائمری اسکول، گرسک کے بونگاہ انسٹی ٹیوٹ میں انٹرمیڈیٹ تعلیم، اور جومبنگ کے بحر العلوم انسٹی ٹیوٹ میں اعلیٰ تعلیم، جہاں ان کی شائع شدہ سوانح حیات میں کہا گیا ہے کہ وہ تب سے اپنی تنقیدی ذہانت اور فصیح مہارت کے لیے جانے جاتے ہیں۔ {cite:biografi-gus-muwafiq} 1994 میں، انہوں نے سنان کالیجاگا گورنمنٹ اسلامک انسٹی ٹیوٹ، بیوگیاکارتہ میں اسلامی دعوت پروگرام میں شمولیت اختیار کی؛ وہ انڈونیشین مسلم اسٹوڈنٹس موومنٹ (PMII)، نہضت العلماء کے طلبہ ونگ میں سرگرم طالب علم اور نمایاں مبلغ تھے، اور جنوب مشرقی ایشیا میں مسلم اسٹوڈنٹس ایسوسی ایشن کے جنرل سیکرٹری کے طور پر خدمات انجام دینے کا سہرا حاصل کرتے ہیں۔ {cite:wikipedia-ahmad-muwafiq-id} {cite:biografi-gus-muwafiq}
 
-## With Gus Dur
-Muwafiq served as a personal assistant to K.H. Abdurrahman Wahid (Gus Dur), NU's longtime leader, and stayed at his side through Wahid's presidency of Indonesia (1999–2001). {cite:wikipedia-ahmad-muwafiq-id} NU Online's account, cited by the article, tells how the two met at Pulau Besar in Malacca and describes the younger man's role as that of a spiritual assistant. {cite:wikipedia-ahmad-muwafiq-id} {cite:biografi-gus-muwafiq}
+## گس ڈور کے ساتھ
+موفاق نے طویل عرصے تک شیخ عبدالرحمن واحد ⁦(گس دور)⁩، جو نہضت العلماء کے رہنما تھے، کے ذاتی معاون کے طور پر خدمات انجام دیں اور انڈونیشیا کی صدارت (1999–2001) کے دوران ان کے ساتھ رہے۔ {cite:wikipedia-ahmad-muwafiq-id} ویب سائٹ 'نہضت العلماء آن لائن'، جس کا حوالہ مضمون میں دیا گیا ہے، بیان کرتی ہے کہ یہ دونوں مرد ملاکا کے جزیرے بیسار پر کیسے ملے، اور نوجوان کے روحانی معاون کے کردار کو بیان کرتی ہے۔ {cite:wikipedia-ahmad-muwafiq-id} {cite:biografi-gus-muwafiq}
 
-## Preaching and writing
-From his base at the Minggir pesantren in Sleman, Muwafiq preaches across Indonesia at pesantren, university and state occasions. {cite:wikipedia-ahmad-muwafiq-id} {cite:biografi-gus-muwafiq} Profiles of him dwell on his command of history — of Islamic civilisation, of the Prophet's era and of the Indonesian archipelago — delivered in direct language that reaches young audiences. {cite:biografi-gus-muwafiq} He is also an author: his book Islam Rahmatan lil-Alamin (Islam, a Mercy to the Worlds) appeared with MedPres in 2019. {cite:biografi-gus-muwafiq}
+## وکالت اور تحریر
+اپنے مرکز سے منگر انسٹی ٹیوٹ، سلیمان سے، موفاق انڈونیشیا بھر میں ادارے، یونیورسٹیوں اور ریاستی تقریبات میں تبلیغ کرتے ہیں۔ {cite:wikipedia-ahmad-muwafiq-id} {cite:biografi-gus-muwafiq} ان کی تحریری خصوصیات ان کی تاریخ پر مہارت تک محدود ہیں—اسلامی تہذیب کی تاریخ، نبوت کا دور، اور انڈونیشیائی جزائر کی تاریخ—جو ایک براہ راست زبان میں پیش کی گئی ہے جو نوجوان قارئین تک پہنچتی ہے۔ {cite:biografi-gus-muwafiq} وہ مصنف بھی ہیں: ان کی کتاب "اسلام دنیا کے لیے رحمت ہے" 2019 میں مدبارس پبلشنگ ہاؤس نے شائع کی۔ {cite:biografi-gus-muwafiq}
 
-## References
-- Indonesian Wikipedia, "Ahmad Muwafiq", as read on 4 November 2026. {cite:wikipedia-ahmad-muwafiq-id}
-- Biografi Gus Muwafiq (biography booklet), as read on 4 November 2026. {cite:biografi-gus-muwafiq}
+## حوالہ جات
+- انڈونیشین ویکیپیڈیا، "احمد موفیق،" جیسا کہ 4 نومبر 2026 کو پڑھا گیا۔ {cite:wikipedia-ahmad-muwafiq-id}
+- "دی بایوگرافی آف گس موافاق" ⁦(سوانح عمری کتابچہ)⁩، جیسا کہ 4 نومبر 2026 کو پڑھا گیا۔ {cite:biografi-gus-muwafiq}

@@ -2,16 +2,17 @@
 id: person/abu-bakr-ash-shahid-hafsid
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-bakr-ash-shahid-hafsid.md}
 ---
 ## جائزہ
-ابوبکر بن یحییٰ الواثق بن محمد بن یحییٰ بن عبد الواحد تونس میں حفصی سلطنت کے بادشاہوں میں سے تھے۔ ترجمہ ان کی وفات 709ھ برابر 1309ء بتاتا ہے اور سالِ ولادت نہیں دیتا {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 71}۔
+ابو بکر ابن یحییٰ الواثق ابن محمد بن یحییٰ ابن عبدالواحد، جو تیونس کے حفصید خاندان کے بادشاہوں میں سے ایک تھے۔ الزرکلی نے ان کی وفات کو 709 ہجری ⁦(1309 عیسوی)⁩ قرار دیا ہے، لیکن ان کی پیدائش کا سال ذکر نہیں کیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 71}.
 
-## تخت نشینی
-وہ اپنے بھائی المستنصر، یعنی محمد بن یحییٰ، کے بعد ان ہی کی نامزدگی سے حکمران بنے {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 71}۔
+## ان کا اقتدار سنبھالنا
+انہوں نے اپنے بھائی المستنصر محمد ابن یحییٰ کی جگہ خود استعفیٰ دے کر تخت سنبھالا {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 71}.
 
-## قتل
-خالد حفصی، جو یحییٰ بن ابراہیم بن یحییٰ بن عبد الواحد کے بیٹے تھے، ان پر چڑھ دوڑے۔ ابوبکر نے لڑنا چاہا مگر ان کا لشکر ان کے گرد سے بکھر گیا، تو انہوں نے خالد کے آگے ہتھیار ڈال دیے اور خالد نے انہیں تونس میں قتل کر دیا۔ اسی لیے انہیں شہید کا لقب ملا۔ ان کی حکومت کی مدت سترہ دن رہی {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 71}۔
+## ان کا قتل
+خالد الحفصی، یحییٰ ابن ابراہیم ابن یحییٰ ابن عبدالواحد کا بیٹا، اس پر جھپٹ پڑا۔ ابو بکر اس سے لڑنا چاہتا تھا، لیکن اس کے سپاہیوں نے اسے چھوڑ دیا، اس لیے اس نے خالد کے سامنے ہتھیار ڈال دیے اور تونس میں اسے قتل کر دیا، جس سے اسے شہید کا خطاب ملا۔ اس کی حکومت سترہ دن تک جاری رہی {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 71}.
 
 ## وفات
-وہ تونس میں 709ھ برابر 1309ء میں قتل ہوئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 71}۔
+وہ 709 ہجری میں تیونس میں مارے گئے، جو 1309 عیسوی کے برابر ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 71}.

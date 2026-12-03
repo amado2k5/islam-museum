@@ -2,14 +2,15 @@
 id: person/al-malik-al-aziz-uthman
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-malik-al-aziz-uthman.md}
 ---
-## موجز
-ملک عزیز عماد الدین عثمان بن صلاح الدین۔ ان کے والد کی وفات 589 ہجری میں ہوئی تو مصر ان کے قبضے میں آ گیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 693}
+## جائزہ
+محترم بادشاہ عمادالدین عثمان بن صلاح الدین۔ مصر ان کے والد کی وفات کے بعد 589 ہجری میں آباد ہوا {cite:tarikh-khulafa-minhaj-1434 p. 693}.
 
-وہ 595 ہجری میں فوت ہوئے تو ان کے بیٹے منصور کو بٹھایا گیا، جس پر ان کے چچا [[person/al-malik-al-adil-ayyub|ملک العادل]] نے جست لگائی اور مصر پر قبضہ کر لیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 694}
+وہ 595 ہجری میں وفات پا گئے، اور ان کے بیٹے المنصور کو مقرر کیا گیا، لیکن ان کے چچا [[person/al-malik-al-adil-ayyub|عادل بادشاہ]] اس نے بغاوت کی اور مصر پر قبضہ کر لیا {cite:tarikh-khulafa-minhaj-1434 p. 694}.
 
-## مقریزی کے ہاں
-مقریزی بیان کرتے ہیں کہ اپنے والد صلاح الدین کے بعد قاہرہ میں ملک العزیز رہائش پذیر رہے۔ {cite:khitat-maqrizi-1998 p.1001}
+## المقریزی کے مطابق
+المقریزی کہتے ہیں کہ اپنے والد صلاح الدین کے بعد، بادشاہ العزیز قاہرہ کے ہیڈکوارٹر میں مقیم تھے {cite:khitat-maqrizi-1998 p.1001}.
 
-وہ بیان کرتے ہیں کہ ان کے زمانے میں مصر کے دیوانِ زکاۃ نے ایک تاجر کا مال روکا اور اس سے اس کے ساتھ موجود مال کی زکاۃ طلب کی۔ العزیز نے زکاۃ کی وصولی کی تحقیق کی، اس میں سخت باتیں سنیں، اور حکم دیا کہ اس کا اندازہ مال والوں کے سپرد کیا جائے۔ {cite:khitat-maqrizi-1998 p.352}
+وہ کہتے ہیں کہ العزیز کے دور میں، مصر کی زکات انتظامیہ نے ایک تاجر کی اشیاء ضبط کی اور اس کے سامان پر زکات کا مطالبہ کیا۔ العزیز نے زکات جمع کرنے کی کوشش کی، اس کے بارے میں چونکا دینے والی خبریں سنیں، اور حکم دیا کہ قیمت کا تعین جائیداد کے مالکان پر چھوڑ دیا جائے {cite:khitat-maqrizi-1998 p.352}.

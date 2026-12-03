@@ -2,13 +2,14 @@
 id: person/abu-yahya-ibn-abd-al-haqq
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-yahya-ibn-abd-al-haqq.md}
 ---
-## خلاصہ
-ابو یحییٰ بن عبدالحق المرینی [[person/abd-al-haqq-ibn-mahyu|عبدالحق بن محیو]] کے بیٹے ہیں، اور اپنے بھائی [[person/muhammad-ibn-abd-al-haqq-marinid|محمد]] کے بعد بنو مرین کا معاملہ سنبھالا۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+ابو یحییٰ ابن عبد الحق المارینی، بیٹے [[person/abd-al-haqq-ibn-mahyu|عبدالحق بن محیو]]، جنہوں نے اپنے بھائی کے بعد بانو مارین کا انتظام سنبھالا [[person/muhammad-ibn-abd-al-haqq-marinid|محمد]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## ان کی ولایت
-ابن خلدون انھیں بنو مرین کے لیے اقتدار بدلنے والا، شہروں کا فاتح اور بادشاہی رسوم قائم کرنے والا بتاتے ہیں۔ وہ 642ھ میں اپنے بھائی محمد کے وادی یاباش میں ہلاک ہونے کے بعد برسرِاقتدار آئے۔ {cite:tarikh-ibn-khaldun-ibar}
+## حکمت
+ابن خلدون انہیں وہ شخص قرار دیتے ہیں جس نے بنو مارین کے معاملات بحال کیے، شہروں کو فتح کیا، اور شاہی رسم و رواج کو برقرار رکھا۔ وہ 642 ہجری میں اپنے بھائی محمد کی وادی یاباش میں وفات کے بعد اقتدار میں آیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## ملک کی تقسیم
-ان کے پہلے کاموں میں سے ایک یہ تھا کہ انھوں نے مغرب کے علاقوں اور محصول دینے والے قبیلوں کو بنو مرین کے قبیلوں میں بانٹ دیا، اور ہر ایک کو ایسے علاقے میں اتارا جو اس کی روزی کے لیے کافی ہو۔ اس سے ان کے ساتھی بڑھ گئے اور ان کے لشکر زیادہ ہو گئے۔ انھوں نے اپنے بعد کے امیروں کے لیے بادشاہی کا انتظام، اس کے آلات اور رسوم بھی مرتب کیے۔ {cite:tarikh-ibn-khaldun-ibar}
+## زمین کی تقسیم
+اس نے سب سے پہلے مراکش کی زمینوں اور ٹیکس ادا کرنے والے قبائل کو مارینی قبائل میں تقسیم کیا، ہر ایک نے اپنی روزی روٹی کے لیے مناسب علاقے میں آباد کیا۔ اس نے اپنے بہت سے پیروکاروں کو جمع کیا اور ان کی فوجیں بڑھائیں۔ اس نے سلطنت کی انتظامیہ، اس کے اوزار، اور بعد کے آنے والوں کے لیے رسم و رواج کا انتظام کیا۔ {cite:tarikh-ibn-khaldun-ibar}

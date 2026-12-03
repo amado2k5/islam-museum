@@ -2,20 +2,21 @@
 id: person/ahmad-mustofa-bisri
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ahmad-mustofa-bisri.md}
 ---
-## Summary
-Ahmad Mustofa Bisri, known across Indonesia as Gus Mus, is an Indonesian scholar, poet and painter, born in Rembang, Central Java, on 10 August 1944. He heads the Raudlatut Thalibin pesantren (Islamic boarding school) in Rembang and is a senior figure of Nahdlatul Ulama (NU), the world's largest Muslim organisation: he served as its Rais Syuriah from 1994 and as Rais Aam, its supreme leader, from March 2014 to August 2015. {cite:wikipedia-mustofa-bisri-en} {cite:wikipedia-mustofa-bisri-id}
+## خلاصہ
+احمد مصطفیٰ بصری، جنہیں انڈونیشیا بھر میں گس موس کے نام سے جانا جاتا ہے، ایک انڈونیشی عالم، شاعر اور مصور تھے، جو 10 اگست 1944 کو رامپانگ، وسطی جاوا میں پیدا ہوئے۔ وہ رامبانگ میں روضت الطالبین انسٹی ٹیوٹ ⁦(اسلامی بورڈنگ اسکول)⁩ کے سربراہ ہیں، اور نہضت العلماء ⁦(دنیا کی سب سے بڑی اسلامی تنظیم)⁩ میں ایک نمایاں شخصیت ہیں: انہوں نے 1994 سے اس کی کونسل کی صدارت کی، پھر مارچ 2014 سے اگست 2015 تک جنرل چیئرمین ⁦(جنرل صدر)⁩ رہے۔ {cite:wikipedia-mustofa-bisri-en} {cite:wikipedia-mustofa-bisri-id}
 
-## Early life and education
-Bisri was born into a family of religious scholars: his father, K.H. Bisri Mustofa, founded the Raudlatut Thalibin pesantren, and his mother was Nyai Marafah Cholil. {cite:wikipedia-mustofa-bisri-id} After primary school in Rembang he studied at two of Java's best-known pesantren — Lirboyo in Kediri, under K.H. Marzuqi Dahlan and K.H. Mahrus Aly, and Al-Munawwir at Krapyak, Yogyakarta, under K.H. Ali Maksum and K.H. Abdul Qadir — and then at Al-Azhar University in Cairo, where the Indonesian article places his studies in the years 1964–1970. {cite:wikipedia-mustofa-bisri-en} {cite:wikipedia-mustofa-bisri-id}
+## ابتدائی زندگی اور تعلیم
+بصری ایک علماء کے خاندان میں پیدا ہوئے: ان کے والد شیخ بصری مصطفیٰ تھے، جو روضت الطالب انسٹی ٹیوٹ کے بانی تھے، اور ان کی والدہ نائی مرفا خلیل تھیں۔ {cite:wikipedia-mustofa-bisri-id} رامبانگ میں پرائمری اسکول کے بعد، انہوں نے جاوا کے دو مشہور اداروں میں تعلیم حاصل کی: لیرپویو کیدری میں شیخ مرزوقی دحلان اور شیخ مہروس علی کے زیر نگرانی، اور بایوجکارتہ کے کرابیاک میں المنور میں شیخ علی مکسوم اور شیخ عبدالقادر کے ساتھ، اور پھر قاہرہ کی الازہر یونیورسٹی میں، جہاں انڈونیشین مضمون میں ان کی 1964 سے 1970 کے درمیان تعلیم کا ذکر ہے۔ {cite:wikipedia-mustofa-bisri-en} {cite:wikipedia-mustofa-bisri-id}
 
-## Pesantren and Nahdlatul Ulama
-On returning to Rembang he took up the leadership of his father's pesantren at Leteh, Rembang, which he still heads. {cite:wikipedia-mustofa-bisri-en} His NU career began on its Rembang board in 1970; he became an adviser (Mustasyar) of NU in Central Java in 1977 and was elected Rais Syuriah of the national board at the 1994 congress at Cipanas. {cite:wikipedia-mustofa-bisri-en} When K.H. Sahal Mahfudz died in January 2014, Bisri, his deputy, succeeded him as Rais Aam, serving from 3 March 2014 until 6 August 2015. {cite:wikipedia-mustofa-bisri-id} He married Siti Fatma in 1971; she died in 2016, and they had seven children. {cite:wikipedia-mustofa-bisri-id}
+## انسٹی ٹیوٹ اور علماء کی نشاۃ ثانیہ
+ریمبانگ واپسی پر، انہوں نے لیٹے رامپانگ میں اپنے والد کے ادارے کی ذمہ داری سنبھالی، جس کی وہ اب بھی قیادت کرتے ہیں۔ {cite:wikipedia-mustofa-bisri-en} انہوں نے اپنی کیریئر کا آغاز 1970 میں نہضت العلماء میں رامبانگ کے کونسل سے کیا، 1977 میں وسطی جاوا میں نہضلت العلماء کے مشیر بنے، اور 1994 میں چیباناس کانفرنس میں قومی سطح پر اس کے کونسل کے چیئرمین منتخب ہوئے۔ {cite:wikipedia-mustofa-bisri-en} جب شیخ سهل محفوظ جنوری 2014 میں انتقال کر گئے، تو ان کے نائب بصری نے جنرل صدر کا عہدہ سنبھالا، جو 3 مارچ 2014 سے 6 اگست 2015 تک خدمات انجام دیتے رہے۔ {cite:wikipedia-mustofa-bisri-id} انہوں نے 1971 میں ستی فاطمہ سے شادی کی اور 2016 میں انتقال کر گئے، اور ان کے سات بچے ہوئے۔ {cite:wikipedia-mustofa-bisri-id}
 
-## Poetry and honours
-Alongside his scholarship, Bisri is one of Indonesia's most-loved poets: his collections include Ohoi, Tadarus, Negeri Daging and Gandrung, and his prose works include the Ensiklopedi Ijmak, written with K.H. Sahal Mahfudz, Fikih Keseharian Gus Mus (Everyday Jurisprudence) and Canda Nabi & Tawa Sufi; he also paints. {cite:wikipedia-mustofa-bisri-en} {cite:wikipedia-mustofa-bisri-id} He received the Mastera Asian Literature Award in 2005, an honorary doctorate in Islamic culture from UIN Sunan Kalijaga, Yogyakarta, in 2009, and the Bintang Budaya Parama Dharma cultural medal from President Joko Widodo in 2015; in 2017 he became the first religious leader to receive the Yap Thiam Hien human-rights award. {cite:wikipedia-mustofa-bisri-id} His official website is gusmus.net, and his GusMus Channel on YouTube counted about 161 thousand subscribers in June 2024, as reported by the Islamic Communication Journal — a dated platform figure, not a museum-verified fact. {cite:wikipedia-mustofa-bisri-en}
+## شاعری اور اعزازات
+اپنے علم کے ساتھ ساتھ، بصری کو انڈونیشیا کے سب سے محبوب شاعروں میں شمار کیا جاتا ہے: ان کے مجموعوں میں "اوہوئی"، "تادارس"، "نگری داگینگ" اور "گاندرنگ" شامل ہیں۔ ان کی نثری کتابوں میں "انسائیکلوپیڈیا آف کنسنسس" شامل ہیں، جو انہوں نے شیخ سهل محفوظ کے ساتھ لکھی، "دی ڈیلی جریہ آف گس موس"، اور "پیغمبر کا مذاق اور صوفی کی ہنسی"، جبکہ وہ مصوری کی مشق بھی کرتے ہیں۔ {cite:wikipedia-mustofa-bisri-en} {cite:wikipedia-mustofa-bisri-id} انہیں 2005 میں ایشیائی ادب کے لیے ماسٹرز پرائز، 2009 میں سنان کالیجاگا اسٹیٹ اسلامک یونیورسٹی، بیوگیاکارتا سے اسلامی ثقافت میں اعزازی ڈاکٹریٹ، 2015 میں صدر جوکو ویدودو سے "پینتانگ بدایا وراما دھرم" ثقافتی تمغہ، اور 2017 میں یاپ تھیام ہن ہیومن رائٹس ایوارڈ حاصل کرنے والے پہلے مذہبی عالم بنے۔ {cite:wikipedia-mustofa-bisri-id} اس کی سرکاری ویب سائٹ gusmus.net ہے، اور اس کے یوٹیوب چینل 'گس موس' کے سبسکرائبرز کی تعداد جون 2024 میں تقریبا 161,000 تک پہنچ گئی، جیسا کہ اسلامک کمیونیکیشن میگزین کے مطابق، جو مورخ کے پلیٹ فارم پر میوزیم نے تصدیق کی ہے۔ {cite:wikipedia-mustofa-bisri-en}
 
-## References
-- English Wikipedia, "Mustofa Bisri", as read on 4 November 2026. {cite:wikipedia-mustofa-bisri-en}
-- Indonesian Wikipedia, "Mustofa Bisri", as read on 4 November 2026. {cite:wikipedia-mustofa-bisri-id}
+## حوالہ جات
+- انگریزی ویکیپیڈیا، "مصطفیٰ بسری"، جیسا کہ 4 نومبر 2026 کو پڑھا گیا۔ {cite:wikipedia-mustofa-bisri-en}
+- انڈونیشین ویکیپیڈیا، "مصطفیٰ بسری"، جیسا کہ 4 نومبر 2026 کو پڑھا گیا۔ {cite:wikipedia-mustofa-bisri-id}

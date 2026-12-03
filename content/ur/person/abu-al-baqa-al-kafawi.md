@@ -2,11 +2,11 @@
 id: person/abu-al-baqa-al-kafawi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/abu-al-baqa-al-kafawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-al-baqa-al-kafawi.md}
 ---
 ## جائزہ
-ایوب بن موسیٰ الحسینی القریمی الکفاوی، ابو البقا، جو الکلیات ایڈیشن کے مصنف تھے، حنفی قاضیوں میں سے ایک تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 25}. انہوں نے ترکی، ترکی، یروشلم اور بغداد میں جج کے طور پر زندگی گزاری اور خدمات انجام دیں، پھر استنبول واپس آئے جہاں ان کا انتقال ہوا اور خالد کی قبر میں دفن کیے گئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 25}. عنوان میں ان کی وفات کا سال 1094 ہجری ذکر ہے، جو 1683 عیسوی کے برابر ہے، لیکن سوانح حیات میں ان کے سال پیدائش کا ذکر نہیں ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 25}.
+ایوب بن موسیٰ الحسینی القریمی الکفاوی، ابو البقا، جو کتاب 'الکلیات' کے مصنف تھے، حنفی ججوں میں سے ایک تھے۔ وہ 'کافہ' میں رہتے اور عدالتی عہدے سنبھالتے رہے، جو ترکی میں الزرکالی کے ساتھ تھا، یروشلم اور بغداد میں۔ اس کے بعد وہ استنبول واپس آئے، وہیں وفات پا گئے اور تربہ خالد میں دفن ہوئے۔ ان کی ترکی زبان میں بھی دیگر کتابیں ہیں۔ {cite:al-aalam vol. 2 p. 38}
 
-## ان کے کام
-الزرکالی نے ذکر کیا کہ ان کے پاس ترکی زبان میں ایک اور کتاب ہے جس کا انہوں نے نام سے نہیں لیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 25}.
+## وفات کا سال
+ترجمے کے ہیڈر پر الزرکلی کی وفات کا سال 1094 درج ہے، جو 1683 عیسوی سے منسلک ہے، جو اس کے کارڈ پر درج سال ہے۔ {cite:al-aalam vol. 2 p. 38} الزرکلی نے حاشیے پر نوٹ میں ذکر کیا ہے کہ کتاب "عیدہ المکنون" میں ان کی وفات 1093 میں درج ہے، "ڈکشنری آف پبلیکیشنز" میں اسے 1095 میں بتایا گیا ہے، اور "حدیات العارفین" میں ان کی وفات کو یروشلم میں جج کے طور پر بیان کیا گیا ہے، اس لیے ان کی موت کے بارے میں کئی آراء موجود ہیں۔ {cite:al-aalam vol. 2 p. 38}

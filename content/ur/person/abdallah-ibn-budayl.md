@@ -2,8 +2,8 @@
 id: person/abdallah-ibn-budayl
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abdallah-ibn-budayl.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abdallah-ibn-budayl.md}
 ---
 ## خلاصہ
 عبداللہ بن بدل بن ورقا الخزائی۔ البلاذوری میں ذکر ہے کہ عمر نے سال 23 ہجری میں اصفہان کا رخ کیا۔ {cite:futuh-buldan-maarif-1407 p.434-439}.
@@ -15,3 +15,9 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## "اسماء المطالب فی سیرات امیر المؤمنین علی ابن ابی طالب، حصہ دوم" میں: جنگ کے دوسرے دن
 السلبی کا ذکر ہے کہ علی نے دوسرے دن رہنما بدل دیے، اس لیے عبداللہ ابن بدیل کو دائیں طرف رکھا گیا بجائے اس کے کہ [[person/al-ashath-ibn-qays|الاشعث ابن قیس]] جو بائیں ہاتھ کا آدمی بن گیا، اس نے معاویہ کے بائیں بازو کو توڑ دیا، جس کے پیچھے حبیب بن مسلمہ آئے، پھر وہ شہید ہوئے اور لے لیے گئے [[person/malik-al-ashtar|العشتر]] اس کا مقام۔ {cite:sallabi-ali-vol2 p. 105} {cite:sallabi-ali-vol2 p. 106}
+
+## الزرکلی کے مطابق: 'العلام'
+
+الزرکلی ⁦(وفات 37 ہجری = 657 عیسوی)⁩ نے اپنی سوانح عمری عبداللہ ابن بدل بن ورقا الخزعی کے نام سے لکھی اور وہ انہیں اپنا ساتھی سمجھتے ہیں۔ {cite:al-aalam vol. 4 p. 73} وہ کہتے ہیں کہ وہ ان چالاک اور فصیح لوگوں میں سے تھے جنہوں نے خزعہ پر غلبہ حاصل کیا، فتح کے دن اسلام قبول کیا، اور حنین، طائف، اور تبوک کے مناظر دیکھے۔ {cite:al-aalam vol. 4 p. 73}
+
+ذکر ہے کہ اس نے علی کے ساتھ صفین میں لڑائی کی، جہاں وہ سپاہیوں کا کمانڈر تھا۔ وہ حملہ کرتا رہا یہاں تک کہ معاویہ پہنچا، جس نے اسے اس کی پوزیشن سے ہٹا دیا۔ معاویہ کے ساتھی اس سے زیادہ تھے، اور وہ مارا گیا۔ {cite:al-aalam vol. 4 p. 73} ان کی قیادت کی تفصیل السلبی کے بارے میں پچھلی بیان سے مختلف ہے، کیونکہ وہ علی کے دائیں ہاتھ پر تھے، اور دونوں کو ان کے مالک سے منسوب کیا جاتا ہے۔

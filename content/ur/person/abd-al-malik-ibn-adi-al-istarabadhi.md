@@ -2,15 +2,20 @@
 id: person/abd-al-malik-ibn-adi-al-istarabadhi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/abd-al-malik-ibn-adi-al-istarabadhi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abd-al-malik-ibn-adi-al-istarabadhi.md}
 ---
 
-## جائزہ
-ابو نعم عبدالمالک بن محمد بن عدی الاسترآبادی، ایک سنی فقیہ اور صحابہ [[person/al-rabi-ibn-sulayman-al-muadhdhin|الربی بن سلیمان]]. {cite:tabaqat-fuqaha-abbas-1981 p.55}
+## خلاصہ
+ابو نعیم عبد الملک ابن محمد بن عدی الاسترآبادی، جو صحابہ میں سنی فقیہ تھے [[person/al-rabi-ibn-sulayman-al-muadhdhin|الربی بن سلیمان]]. {cite:tabaqat-fuqaha-abbas-1981 p.55}
 
-## حدیث "قریش عالم"
-ابن مسعود نے حدیث روایت کی: "قریش کو لعنت نہ دو، کیونکہ ان کی دنیا زمین کو علم سے بھر دے گی۔" {cite:tabaqat-fuqaha-abbas-1981 p.55} انہوں نے کہا کہ حدیث اس گروہ کے قریش کے ایک عالم شافعی کے بارے میں ہے۔ یہ ان کی ذاتی رائے ہے، نہ کہ مصنف یا کتاب کا حکم۔ {cite:tabaqat-fuqaha-abbas-1981 p.55}
+## قرآن کے عالم کی حدیث
+انہوں نے ابن مسعود کی حدیث روایت کی: "قریش کو لعنت نہ دو، کیونکہ ان کی دنیا زمین کو علم سے بھر دیتی ہے۔" {cite:tabaqat-fuqaha-abbas-1981 p.55} انہوں نے کہا کہ حدیث اس امت کے علماء کے ایک شخص کی طرف اشارہ کرتی ہے جو قریش سے تعلق رکھتے ہیں، جو شافعی ہیں۔ یہ ان کا بیان ہے: اس پر نہ مصدق اور نہ ہی مصنف کا کوئی حکم ہے۔ {cite:tabaqat-fuqaha-abbas-1981 p.55}
+
+## ابن العماد کے مطابق: 'شذارت الذهب'
+ابن عماد نے سال 323 ہجری کے واقعات میں یاد رکھنے والے ابو نعیم عبد الملک ابن محمد بن عدی الجرجانی کا ذکر کیا ہے، انہیں مسافر حافظ، فقیہ اور استراباضی قرار دیتے ہیں، اور کہتے ہیں کہ انہوں نے علی ابن حرب اور عمر بن شبہ سے سنا اور ان سے تعلیم حاصل کی۔ {cite:shadharat-dhahab vol. 4 p. 123}
+
+حکیم سے روایت آتی ہے کہ انہوں نے فرمایا: "وہ برآمدہ مسلمانوں میں سے تھے،" اور ان سے روایت ہے کہ انہوں نے ابو الولید فقیہ کو سنا کہ ان کے دور میں کوئی فقیہ اور صحابہ کے اقوال خراسان میں ابو نعیم الجرجانی سے زیادہ یاد کر چکا تھا، اور نہ ہی عراق میں ابو بکر ابن زیاد سے۔ {cite:shadharat-dhahab vol. 4 p. 123} ابو علی النیصبری سے روایت آتی ہے کہ ابن خزیمہ کے بعد کسی نے خراسان کو ابو نعیم کی طرح نہیں دیکھا، اور انہوں نے تمام اوقاف اور مرسالات حفظ کیے کیونکہ حدیث علماء مسند کو محفوظ کرتے ہیں۔ {cite:shadharat-dhahab vol. 4 p. 123}
 
 ## وفات
-ان کی موت بحث کا موضوع ہے۔ المحرر نے السبکی کے حوالے سے کہا کہ وہ 322 ہجری یا اس کے بعد کے سال میں وفات پا گئے، لیکن الشیرازی نے تاریخ کا ذکر نہیں کیا۔ {cite:tabaqat-fuqaha-abbas-1981 p.55}
+ان کی موت متنازعہ ہے۔ المحقق نے السبک سے ذکر کیا کہ وہ 322 ہجری یا اس کے بعد کے سال میں وفات پا گئے، لیکن الشیرازی نے تاریخ کا ذکر نہیں کیا۔ {cite:tabaqat-fuqaha-abbas-1981 p.55} ابن عماد نے اپنی سوانح عمری سال 323 ہجری کے واقعات کے درمیان شامل کی۔ {cite:shadharat-dhahab vol. 4 p. 123}

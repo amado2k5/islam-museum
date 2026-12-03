@@ -2,8 +2,8 @@
 id: person/al-fasihi-al-istrabadhi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-fasihi-al-istrabadhi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-fasihi-al-istrabadhi.md}
 ---
 ## جائزہ
 ابو الحسن علی ابن ابی زید بن محمد بن علی، جنہیں استرآباد میں الفصحی کے نام سے جانا جاتا ہے، نے عبد القاہر سے گرامر سیکھی، جو آسٹرآباد کی خوبصورتی کے مصنف تھے، اور گہرائی سے تحقیق کی یہاں تک کہ وہ اپنے وقت کے سب سے زیادہ عالم بن گئے؛ وہ بغداد آئے، ایک نظامیہ اسکول میں قیام کیا اور کچھ عرصہ گرامر کی تعلیم حاصل کی—کئی لوگوں نے ان سے فائدہ اٹھایا، جن میں القواعید کے استاد الحسن ابن صفی شامل ہیں—اور ابو طاہر السلفی نے ان سے روایت کی۔ {cite:shadharat-dhahab p. 70}
