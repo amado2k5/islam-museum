@@ -2,21 +2,22 @@
 id: person/abbad-ibn-qays-mutah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abbad-ibn-qays-mutah.md}
 ---
 
 ## Overview
-[[person/abbad-ibn-qays-mutah|Abbad ibn Qays ibn Absa]] al-Ansari al-Khazraji. He witnessed Badr together with his brother Subay' ibn Qays, and he was killed on the day of Mu'tah. {cite:usd-al-ghaba p. 628}
+[[person/abbad-ibn-qays-mutah|Abbad bin Qais bin Absi]] Al-Ansari Al-Khazraji. He witnessed Badr with his brother Sabib ibn Qays and was killed on the Day of Al-Mu'ta'ah. {cite:usd-al-ghaba p. 628}
 
 ## Lineage
-He was of Banu Adi ibn Ka'b of the Khazraj. It is also said that his father's name was Aysha {cite:usd-al-ghaba p. 628}.
+He was from Banu Adi ibn Ka'b from the Khazraj. It is also said that his father's name was Aisha {cite:usd-al-ghaba p. 628}.
 
-## Badr and Mu'tah
-He witnessed Badr together with his brother Subay' ibn Qays, and he was killed at Mu'tah {cite:usd-al-ghaba p. 628}.
+## Badr and Ma'an
+He witnessed Badr with his brother Sabi ibn Qays and was killed in Ma'tah {cite:usd-al-ghaba p. 628}.
 
 ## For young visitors
-Abbad ibn Qays was one of the Ansar. He witnessed Badr with his brother and was killed at Mu'tah.
+Abbad ibn Qays was among the Ansar. He witnessed Badr with his brother and was killed in Mu'tah.
 
-## Notes for researchers
-- The name of his father is given differently as "Qays" and as "Aysha". Ibn al-Athir introduces the second with "it is said" («وقيل»), and we have not preferred either.
-- The details of his death at Mu'tah do not appear in the text we have read. They should be checked against Ibn Ishaq and al-Waqidi before being added.
+## Notes for Researchers
+- His father's name is given differently, such as "Qays" and "Aisha." Ibn al-Athir II enters with "yaqul" ("waqil"), and we did not prefer either one.
+- The details of his death in Ma'tah do not appear in the text we read. They should be verified with Ibn Ishaq and Al-Wuqaidi before being added.

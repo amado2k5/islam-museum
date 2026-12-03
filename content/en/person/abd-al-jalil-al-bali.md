@@ -2,10 +2,12 @@
 id: person/abd-al-jalil-al-bali
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abd-al-jalil-al-bali.md}
 ---
-## Overview
-Abd al-Jalil ibn Abi al-Mawahib Muhammad ibn Abd al-Baqi al-Mawahibi al-Hanbali al-Ba'li al-Dimashqi is described by al-Zirikli as a man of learning. His family came from Baalbek, to which his name points; he was born and died in Damascus. Al-A'lam gives his years as 1079 AH, 1669 CE, to 1119 AH, 1707 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 276}.
 
-## His works
-Al-Zirikli lists a versification of al-Shafiya in morphology and a commentary on it, a tashtir of Ibn Malik's Alfiyya in grammar, a rajaz poem on prosody, and treatises, and says he also wrote poetry {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 276}. The entry is brief and says no more.
+## Overview
+Abdul Jalil ibn Abi al-Mawahib Muhammad ibn Abd al-Baqi, al-Mawahibi al-Hanbali al-Ba'ali al-Dimashqi, described by al-Zarkali as virtuous. His origin is from Baalbek, to which his attribution is given; he was born and died in Damascus. Al-Zarkali mentions his birth and death years of 1079 AH and 1119 AH, corresponding to 1669 and 1707 AD. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 276}
+
+## His Works
+Al-Zarkali mentions his works on morphology and its explanation, "Tashtir al-Malik's Alfiyyah" in grammar, "Poem in Prosody," and "Treatises," and he says he composed poetry. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 276} The translation is short and does not go beyond that.
