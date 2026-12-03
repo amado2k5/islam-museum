@@ -2,29 +2,29 @@
 id: event/brotherhood-of-muhajirun-and-ansar
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/brotherhood-of-muhajirun-and-ansar.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/brotherhood-of-muhajirun-and-ansar.md}
 ---
+
 ## Résumé
-Le Prophète établit la fraternité entre les Muhajirun et les Ansar dans la maison d'[[person/anas-ibn-malik|Anas ibn Malik]]. Ils étaient quatre-vingt-dix hommes, moitié Muhajirun et moitié Ansar, liés par l'entraide (al-muwasah). Après la mort, ils héritaient les uns des autres, à l'exclusion des parents par le sang, jusqu'à la bataille de Badr. Puis l'héritage par la parenté fut rétabli avec la révélation du verset sur la parenté {cite:mubarakpuri-raheeq p.185} {cite:zad-al-maad 2/56}.
+Frère [[person/muhammad|Le Prophète]] Entre Muhajirun et Ansar dans une maison [[person/anas-ibn-malik|Anas bin Malik]], et ils comptaient quatre-vingt-dix personnes, moitié Muhajirun et moitié Ansar, en consolation, héritant après la mort sans parenté jusqu'à la bataille de Badr, puis l'héritage fut rétabli avec la révélation du vers du lien de parenté {cite:mubarakpuri-raheeq p.185} {cite:zad-al-maad 2/56}.
 
-## Le sens de la fraternisation
-Muhammad al-Ghazali dit que le sens de cette fraternité était que l'esprit de clan de la Jahiliyya se dissolve, de sorte que le zèle ne soit plus que pour l'islam, et que tombent les distinctions de lignage, de couleur et de patrie {cite:mubarakpuri-raheeq p.186} {cite:fiqh-al-sira-al-ghazali p.140-141}. C'était un pacte contraignant, lié au sang et aux biens, et non une parole creuse {cite:mubarakpuri-raheeq p.186}.
+## La signification de la fraternité
+Muhammad Al-Ghazali a dit que le sens de la fraternité est de faire fondre le fanatisme préislamique, car il n'y a pas d'autre esprit que l'islam, et que les différences de lignée, de couleur de peau et de patrie sont éliminées. {cite:mubarakpuri-raheeq p.186} {cite:fiqh-al-sira-al-ghazali p.140-141}. C'était un contrat légitime impliquant du sang et de la richesse, pas de simples paroles creuses {cite:mubarakpuri-raheeq p.186}.
 
-## Exemples
-Le Prophète fit frères [[person/abd-al-rahman-ibn-awf|Abd al-Rahman ibn Awf]] et [[person/sad-ibn-al-rabi|Sa'd ibn al-Rabi']]. Sa'd lui proposa de partager ses biens avec lui et de divorcer de l'une de ses deux épouses pour lui. Abd al-Rahman invoqua sur lui la bénédiction de Dieu. Quand il se maria plus tard, le Prophète l'interrogea sur son don nuptial, et il répondit : une nawa (le poids d'un noyau de datte) d'or {cite:mubarakpuri-raheeq p.186} {cite:sahih-al-bukhari 1/553}.
+## Exemple
+Frère Ben [[person/abd-al-rahman-ibn-awf|Abd al-Rahman ibn Awf]] و [[person/sad-ibn-al-rabi|Saad bin Al-Rabee]], Saad proposa donc de partager sa fortune et d'épouser l'une de ses deux épouses. Abdul Rahman pria pour obtenir sa bénédiction. Lorsqu'il se maria plus tard, le Prophète lui demanda des nouvelles de sa dot, et il répondit : Une graine d'or {cite:mubarakpuri-raheeq p.186} {cite:sahih-al-bukhari 1/553}. L'Ansar demanda au Prophète de partager les palmiers entre eux et le Muhajirun. Il répondit non. Ils répondirent : « Il y a assez de provisions pour nous et nous partagerons le fruit avec vous. » Ils répondirent : « Nous écoutons et obéissons. » {cite:mubarakpuri-raheeq p.186} {cite:sahih-al-bukhari 1/312}.
 
-Les Ansar demandèrent au Prophète de partager les palmiers entre eux et les Muhajirun. Il refusa. Ils dirent : alors épargnez-nous le travail, et nous partagerons les fruits avec vous. Ils dirent : nous entendons et nous obéissons {cite:mubarakpuri-raheeq p.186} {cite:sahih-al-bukhari 1/312}.
-
-## Notes pour les chercheurs
-- Ibn al-Qayyim mentionne qu'une seconde fraternisation entre les Muhajirun eux-mêmes aurait eu lieu, mais le livre préfère la première {cite:mubarakpuri-raheeq p.185}.
+## Note aux chercheurs
+- Ibn al-Qayyim mentionne que la seconde fraternité parmi les émigrants est dite être entre eux-mêmes, et ce livre soutient la première {cite:mubarakpuri-raheeq p.185}.
 
 ## Pour les jeunes visiteurs
-Quand les Muhajirun arrivèrent à Médine, ils n'avaient ni maisons ni biens. Alors le Prophète fit de chaque émigré le frère de l'un des Ansar, et l'Ansari donnait à son frère de ses biens et de sa maison.
+Lorsque les émigrants arrivèrent à Médine, ils n'avaient ni maison ni richesse, alors le Prophète fit une fraternité entre chaque émigrant et les Ansari, et Ansari commença à donner à ses frères leurs propres richesses et foyers.
 
-## Dans l'émission de Ragheb El-Sergani « Qu'ont apporté les musulmans au monde »
-Dans le neuvième épisode, [[person/ragheb-al-sergani|Ragheb El-Sergani]] fait de la fraternité la marque distinctive de la société de Médine, et dit que l'un des premiers actes du Prophète là-bas fut le pacte de fraternité entre les Émigrés et les Auxiliaires, qui unit deux branches éloignées, les Adnanites de Quraysh venus de La Mecque et les Qahtanites de Médine, une unité que l'Arabie n'avait jamais connue. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep09 00:05:00} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep09 00:05:30} Il dit que le Prophète veilla à associer un Émigré pauvre à un Auxiliaire riche, et que les frères ainsi unis héritèrent d'abord les uns des autres jusqu'à la descente du verset donnant la préséance aux parents par le sang. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep09 00:05:30} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep09 00:06:00} Il mentionne un Auxiliaire qui proposa de divorcer de l'une de ses deux épouses pour que son frère émigré, qui n'avait pas d'épouse, puisse l'épouser, et que les Auxiliaires demandèrent au Prophète de partager les palmeraies entre eux et leurs frères. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep09 00:06:30} C'est son récit, dans le cadre de son exposé sur l'entraide.
+## Confrérie à La Mecque et Médine (Al-Sallabi)
+Le livre mentionne que [[person/muhammad|Le Prophète]] Frère Ben [[person/ali-ibn-abi-talib|Ali]] و [[person/sahl-ibn-hunayf|Sahl bin Hanif]] En ville {cite:sallabi-ali-vol1 p. 75}. Il est raconté d'Al-Baladhuri (mort en 276 H) qu'il s'agissait d'une confrérie à La Mecque avant la Hijrah, où le Prophète établit une fraternité entre lui-même et Ali ibn Abi Talib, ainsi qu'entre Sa'id ibn Zayd et Talhah ibn Ubayd Allah, et qu'Al-Baladhuri lui donna l'expression « Qalu » sans chaîne de transmission, et que les premiers livres biographiques ne la mentionnent pas {cite:sallabi-ali-vol1 p. 75} {cite:sallabi-ali-vol1 p. 76}.
+
+Ce livre retrace le déni d'Ibn Taymiyyah de la fraternité entre émigrants et le déni des hadiths qu'elle contient {cite:sallabi-ali-vol1 p. 75}. Ce livre considère que les émigrants sont devenus indépendants de la fraternité islamique, de la fraternité foncière et de la parenté, et que l'héritage par la fraternité a été annulé par les versets [[passage/quran-8-75|Parents]], et le soutien, le réconfort et les conseils restent disponibles {cite:sallabi-ali-vol1 p. 76}. Ibn Kathir mentionna que certains érudits niaient la fraternité du Prophète avec Ali, puis il mentionna que la chaîne de la plupart des hadiths est faible, et qu'Al-Sallabi n'avait pas résolu le différend {cite:sallabi-ali-vol1 p. 76}.
+
+## Dans l'émission « Ce que les musulmans ont apporté au monde » de Ragheb El-Serjani
+Make [[person/ragheb-al-sergani|Ragheb Al, Sergents]] La fraternité est une marque de fabrique du peuple de Médine dans le neuvième épisode. Il affirme que l'une des premières actions du Prophète à Médine fut la fraternité entre Muhajirun et Ansar, et que cette fraternité unissait deux branches éloignées : les Adnanis des Quraysh à La Mecque et les Qahtaniyys de Médine, et Jazira n'a pas connu une telle union. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep09 00:05:00} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep09 00:05:30} Il a dit que le Prophète était très désireux de bâtir la fraternité entre les pauvres parmi les émigrants et les riches parmi les Ansar, et que les deux frères furent initialement hérités jusqu'à ce que le verset sur la priorité aux proches soit révélé. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep09 00:05:30} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep09 00:06:00} Il est mentionné que l'un des Ansar proposa le divorce d'une de ses épouses afin que son frère émigrant, qui n'avait pas de femme, puisse l'épouser, et que l'Ansar demanda au Prophète de partager le palmier entre eux et leurs frères. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep09 00:06:30} Voici son récit dans le contexte de sa discussion sur la solidarité.

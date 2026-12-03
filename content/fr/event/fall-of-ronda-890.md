@@ -2,14 +2,14 @@
 id: event/fall-of-ronda-890
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/fall-of-ronda-890.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/fall-of-ronda-890.md}
 ---
 ## Vue d'ensemble
-En Jumada I 890 H, le roi de Castille assiégea Ronda. Il démolit ses murs et ses habitants sortirent sous sauvegarde. Les régions à l’ouest de Malaga se soumirent à son autorité. {cite:nafh-tib-maqqari p.520}
+Le jour de Jumada Ier en 890 H, le roi de Castille assiégea Ronda. Il en détruisit les murailles, ses habitants partirent sains et saufs, et les terres à l'ouest de Malaga se conformèrent. {cite:nafh-tib-maqqari p.520}
 
-## Ronda
-Les habitants de Ronda étaient sortis pour soutenir Dhakwan et d’autres. Après sa prise, le roi envoya des forces à certaines forteresses afin d’assiéger Malaga. {cite:nafh-tib-maqqari p.520}
+## Rhonda
+Les habitants de Ronda vinrent soutenir Dekwan et d'autres. Après sa chute, le roi envoya des troupes dans plusieurs forteresses pour assiéger Malaga. {cite:nafh-tib-maqqari p.520}
 
-## La campagne du Ramadan
-Au mois de Ramadan de cette même année, il se dirigea vers la forteresse de Qanbil, en démolit les murs et ses habitants sortirent sous sauvegarde. Il en prit les forteresses de Mashaqir et celle d’al-Lawz. Selon al-Maqqari, il n’attaquait aucune région sans la soumettre complètement. {cite:nafh-tib-maqqari p.520}
+## Campagne du Ramadan
+Pendant le Ramadan cette année-là, il se mit en route pour le château de Qanbil, en démolit les murailles et évacua ses habitants en toute sécurité. Il captura les forteresses d'Al-Mashqar, puis de là, la forteresse d'Al-Lawz. Al-Maqri déclara qu'il n'était allé dans aucune zone sans l'enlever. {cite:nafh-tib-maqqari p.520}

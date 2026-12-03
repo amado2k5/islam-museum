@@ -2,15 +2,15 @@
 id: event/forelock-in-shaytans-hand
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/forelock-in-shaytans-hand.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/forelock-in-shaytans-hand.md}
 ---
 
-## Le récit
-Selon ce qui est rapporté par Abu Hurayra, le Prophète aurait dit : « Quiconque lève la tête et l’abaisse avant l’imam – sa natte de cheveux ne se trouve que dans la main d’un shaytan » [[passage/muwatta-1-245|Muwatta 245]].
+## L'histoire
+Al-Muwatta a raconté d'Abu Huraira que le Prophète a dit : « Quiconque lève la tête et l'incline devant l'Imam—son front n'est qu'entre les mains de Satan. » [[passage/muwatta-1-245|Mortier 245]].
 
-## La signification
-Le Prophète a mis en garde contre le fait de lever la tête avant l’imam pendant la prière ; lever la tête et se pencher vers l’imam avant lui est considéré comme un défaut dans la pratique de la prière, et il a affirmé que le shaytan prendrait le contrôle de la natte de cheveux de quiconque agirait ainsi {cite:muwatta-maruf-1997}. Les ouvrages de fiqh citent ce hadith dans les chapitres consacrés à l’imamat et au lever des mains {cite:muwatta-maruf-1997}.
+## Signification
+Le Prophète a mis en garde contre le fait de lever la tête devant l'imam pendant la prière ; lever la tête et se pencher vers l'imam devant lui est l'un des défauts de la prière, et le diable fait de ceux qui font cela un front {cite:muwatta-maruf-1997}. Les livres juridiques mentionnent ce hadith dans les chapitres de l'Imamat et de lever la main {cite:muwatta-maruf-1997}.
 
 ## Notes
-Ce hadith fait partie des mises en garde contre le shaytan pendant la prière ; cet outil le regroupe avec les autres récits concernant les interactions entre les djinns et les démons et les êtres humains {cite:muwatta-maruf-1997}.
+Ce hadith est l'un des avertissements contre Satan pendant la prière ; il est combiné à d'autres rapports sur des djinns et des démons traitant les humains. {cite:muwatta-maruf-1997}.

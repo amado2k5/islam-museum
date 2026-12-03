@@ -2,16 +2,16 @@
 id: event/expedition-of-dhu-amarr
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/expedition-of-dhu-amarr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/expedition-of-dhu-amarr.md}
 ---
 ## Résumé
-L'expédition de Dhu Amarr (également appelée expédition de Ghatafan) fut le plus grand rassemblement militaire mené par le Prophète avant la bataille d'Uhud ; elle eut lieu en Muharram 3 H (juillet 624 ap. J.-C.) avec quatre cent cinquante combattants des [[group/muhajirun|Muhajirun]] et des [[group/ansar|Ansar]]. {cite:mubarakpuri-raheeq p. 241}
+La bataille de Dhi Amr (également appelée bataille de Ghatafan) fut la plus grande mobilisation militaire menée par le Prophète avant la bataille d'Uhud ; elle eut lieu au mois de Muharram en l'an 3 H (juillet 624 apr. J.-C.) impliquant quatre cent cinquante combattants venus [[group/muhajirun|Immigrant]] و [[group/ansar|Al-Ansar]]. {cite:mubarakpuri-raheeq p.241}
 
-## L'armée sort en marche
-[[place/medina|Médine]] apprirent qu'un important rassemblement des Banu Tha'laba et de Muharib de [[group/ghatafan|Ghatafan]] s'était formé, dans le but de piller les environs de Médine sous le commandement [[person/dathur-ibn-al-harith|de Du'thur ibn al-Harith al-Muharibi]] (ou, dit-on, Ghawrath). {cite:mubarakpuri-raheeq p. 241} {cite:zad-al-maad 2/90}
+## Retrait de l'armée
+Rapport de renseignements [[place/medina|Medina]] qu'une grande réunion entre Banu Tha'laba et un soldat de [[group/ghatafan|Ghatafan]] Ils se sont rassemblés dans l'intention d'attaquer les banlieues sous leur direction [[person/dathur-ibn-al-harith|Da'thur bin Al-Harith Al-Muharibi]] (Aussi appelé gruth). {cite:mubarakpuri-raheeq p.241} {cite:zad-al-maad 2/90}
 
-Le Prophète confia Médine à [[person/uthman-ibn-affan|Uthman ibn Affan]] et marcha rapidement vers le Najd. Apprenant son avancée, les Bédouins prirent la fuite et se dispersèrent dans les montagnes et les ravins. Le Prophète s'arrêta aux sources de [[place/dhu-amarr|Dhu Amarr]] et y demeura durant tout le mois de Safar, ou à proximité, afin d'intimider l'ennemi et de manifester la puissance musulmane. {cite:mubarakpuri-raheeq p. 241} {cite:ibn-hisham-sira 2/46}
+Le Prophète nomma son successeur sur Médine [[person/uthman-ibn-affan|Othman bin Affan]] Il se précipita vers le Najd, et lorsque les Bédouins apprirent son avancée, ils prirent la fuite, se dispersant parmi les sommets et vallées des montagnes. Le Prophète descendit alors de son cheval en portant de l'eau [[place/dhu-amarr|C'est un ordre]] Il en a établi un, voire presque zéro, pour terroriser l'ennemi et démontrer la force des musulmans. {cite:mubarakpuri-raheeq p.241} {cite:ibn-hisham-sira 2/46}
 
-## L'incident de l'épée
-La pluie surprit le Prophète et ses compagnons, et ses vêtements furent trempés. Il se retira seul sous un arbre et étendit ses vêtements pour les faire sécher. Duthur fondit sur lui, l'épée à la main, se tint au-dessus de sa tête et lui demanda : « Qui te protégera de moi aujourd'hui ? » Le Prophète répondit, calme et ferme : « Dieu » – et l'épée tomba des mains de Duthur. Le Prophète la ramassa et dit : « Qui te protégera de moi ? » Duthur répondit : « Sois le meilleur de ceux qui acceptent » – et il lui pardonna. Duthur se convertit à l'islam et retourna auprès des siens, les appelant à l'islam. {cite:mubarakpuri-raheeq p. 242} {cite:zad-al-maad 2/90}
+## Incident de l'épée
+Le Prophète et ses compagnons furent pris sous la pluie, et leurs vêtements étaient mouillés. Le Prophète se tenait seul sous un arbre et étala ses vêtements pour les faire sécher. Da'thur descendit avec une épée nouée. Il se dressa sur la tête du Prophète et dit : Qui te protégera de moi aujourd'hui ? Le Prophète dit calmement et fermement : « Allah. » L'épée tomba de la main de Da'thur, alors le Prophète la prit et dit : « Qui t'empêchera de m'éloigner ? » Il dit : Sois le meilleur. Da'thur lui pardonna, alors Da'thur embrassa l'islam et revint auprès de son peuple, les appelant à l'islam. {cite:mubarakpuri-raheeq p.242} {cite:zad-al-maad 2/90}

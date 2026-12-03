@@ -2,18 +2,15 @@
 id: event/companions-dream-of-laylat-al-qadr
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/companions-dream-of-laylat-al-qadr.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/companions-dream-of-laylat-al-qadr.md}
 ---
-## Le récit
-Il parvint à Malik que des hommes d'entre les Compagnons virent en songe Laylat al-Qadr dans les dix dernières nuits, et le Messager de Dieu dit : je vois que vos songes se sont accordés sur le dernier tiers ; que celui qui la recherche la recherche dans le dernier tiers. L'éditeur critique note que Yahya l'a transmis comme récit mursal {cite:muwatta-maruf-1997} [[passage/muwatta-5-895|Muwatta 895]].
 
-## Le sens
-Dans ce récit, le songe peut constituer une preuve collective pour les temps d'adoration ; la parole du Prophète selon laquelle les songes se sont accordés sur le dernier tiers est un signe qu'il s'agit de la nuit promise {cite:muwatta-maruf-1997}.
+## L'histoire
+Malik ajouta que les compagnons avaient vu Laylat al-Qadr en rêve durant les dix nuits précédentes, si bien que le Messager d'Allah déclara : Je vois que ton rêve a été convenu dans le dernier tiers ; et quiconque le cherche doit le chercher dans le dernier tiers. L'enquêteur mentionna que Yahya l'avait envoyé sous forme de rapport mural {cite:muwatta-maruf-1997} [[passage/muwatta-5-895|Mortier 895]].
+
+## Signification
+Dans ce rapport, les rêves peuvent servir de guide collectif pour les temps de culte ; la déclaration du Prophète selon laquelle les rêves convenus dans le dernier tiers sont des signes que c'est la Nuit Promise {cite:muwatta-maruf-1997}.
 
 ## Notes
-Parmi les textes de songes du Muwatta ; ce navigateur le présente dans la section des songes {cite:muwatta-maruf-1997}.
+Parmi les textes de rêve à Moata, ce navigateur les affiche dans la section des rêves {cite:muwatta-maruf-1997}.

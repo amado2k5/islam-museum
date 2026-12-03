@@ -2,14 +2,14 @@
 id: event/franks-antioch-491
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/franks-antioch-491.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/franks-antioch-491.md}
 ---
 ## Résumé
-En 491 H, les Francs partirent avec une grande armée, assiégèrent Antioche pendant sept mois, et la prirent d’assaut {cite:shadharat-dhahab p. 396}.
+En 491 H, les Francs partirent avec une grande force, assiégèrent Antioche pendant sept mois et la prirent lors d'une tempête {cite:shadharat-dhahab p. 396}.
 
-## Après la prise d’Antioche,
-les musulmans sortirent pour les combattre, mais ils furent vaincus. Les Francs les poursuivirent jusqu’à al-Ma’arra, où ils massacrèrent et pillèrent, et y restèrent, tuant 100 000 musulmans. Quarante jours plus tard, ils marchèrent sur Homs, dont les habitants conclurent la paix avec eux, puis ils se dirigèrent vers Jérusalem {cite:shadharat-dhahab p. 396}.
+## Après Antioche
+Les musulmans se soulevèrent contre eux et furent vaincus. Les Francs les poursuivirent jusqu'à Ma'ara, où ils tuèrent et détruisirent le service, restèrent là et tuèrent 100 000 musulmans. Après quarante jours, ils marchèrent vers Homs, dont le peuple fit la paix avec eux, puis se dirigèrent vers Jérusalem {cite:shadharat-dhahab p. 396}.
 
 ## Contexte
-Cette bataille fut le premier maillon du grand mouvement franc, qui aboutit, l’année suivante, à la prise de Jérusalem {cite:shadharat-dhahab p. 396}.
+Cette bataille fut le premier épisode du grand mouvement franc, qui l'année suivante conduisit à la conquête de Jérusalem {cite:shadharat-dhahab p. 396}.

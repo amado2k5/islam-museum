@@ -2,11 +2,11 @@
 id: event/dhimmi-dress-edict-429
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/dhimmi-dress-edict-429.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/dhimmi-dress-edict-429.md}
 ---
 ## Résumé
-À la fin du mois de Rajab de l’année 429, le décret du calife [[person/al-qadir-billah|al-Qadir Billah]] fut publié, exigeant que les peuples protégés (dhimmis) modifient les signes extérieurs qui permettent de les identifier facilement. Ce décret fut émis à la résidence califale de Bagdad, en présence des nobles, des juges, des témoins, des juristes, du Catholicos des chrétiens et du Exilarque (Ra’s al-Jalut) des juifs. {cite:muntazam-ibn-al-jawzi j.8 p.438-439}
+À la fin du Rajab 429, le décret du calife fut émis [[person/al-qadir-billah|Al-Qadir Billah]] Le texte fut publié exigeant que les mécènes (dhimmi) enfilent les vêtements extérieurs qu'ils reconnaissaient lorsqu'ils le voyaient. Ce texte fut publié au siège califale de Bagdad, devant les nobles, juges, témoins, juristes, catholiques du christianisme et le chef de l'exil (Ras al-Jalot) des Juifs. {cite:muntazam-ibn-al-jawzi j.8 p.438-439}
 
-## Le texte
-Le texte indiquait que les califes bien guidés avaient imposé aux peuples protégés des limites précises en matière de subordination, d’humilité et de soumission, ainsi qu’une distinction vestimentaire par rapport aux musulmans. Il ajoutait que lorsque ce groupe avait commencé à négliger ces limites, il avait adopté une apparence vestimentaire similaire à celle des musulmans ; c’est pourquoi le Commandeur des croyants jugea nécessaire d’ordonner à tous les peuples protégés de manifester clairement les signes qui les distinguent. {cite:muntazam-ibn-al-jawzi j.8 p.438-439}
+## Lecture
+La lecture mentionne que le calife guide fixait des limites précises au sein du protectorat, à savoir la soumission, l'humilité, la soumission et les différences vestimentaires par rapport aux musulmans. Le rapport ajoute que lorsque ces groupes ignorent ces frontières, ils adoptent l'image des musulmans dans leurs vêtements ; par conséquent, les chefs des fidèles ordonnent à tous les protecteurs de montrer ce qui les distingue. {cite:muntazam-ibn-al-jawzi j.8 p.438-439}

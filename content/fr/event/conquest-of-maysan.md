@@ -2,11 +2,11 @@
 id: event/conquest-of-maysan
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/conquest-of-maysan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/conquest-of-maysan.md}
 ---
 ## Vue d'ensemble
-al-Baladhuri rapporte que [[person/al-mughira-ibn-shuba|al-Mughira ibn Shu’ba]] a mené une attaque contre [[place/maysan|Maysan]], qu’il a prise d’assaut après une bataille acharnée, et en a pris le contrôle. Par la suite, les habitants d’Abar Qubadh ont rompu leur engagement, et il s’en est emparé par la force. {cite:futuh-buldan-maarif-1407}
+Al-Baldhouri a raconté que [[person/al-mughira-ibn-shuba|Al-Mughira ibn al-Shu'bah]] grotte [[place/maysan|Meson]] Ils la s'emparèrent de force après de féroces batailles et prirent le contrôle de ses terres. Puis les habitants de Qubad violèrent leur confiance et s'emparèrent de la force. {cite:futuh-buldan-maarif-1407}
 
-## Les captifs de Maysan
-Il rapporte, d’après al-Mada’ini, que les gens désignaient sous le nom de « Maysan » Dastmaysan, l’Euphrate et Abar Qubadh. Parmi ses captifs figuraient Abu al-Hasan, qui était [[person/al-hasan-al-basri|al-Hasan al-Basri]], et son frère Sa’id ibn Yasar. Leur père s’appelait Qayruz. Ils furent offerts à une femme des Ansar, qui les libéra. {cite:futuh-buldan-maarif-1407}
+## Détention de Maysan
+Les plaignants racontent indiquent que l'on faisait référence à Maysan, Dastemisan, à l'Euphrate et à la Qibla ainsi que sous le nom de « Maysan ». Parmi les prisonniers de Maysan se trouvait Abu al-Hasan, qui [[person/al-hasan-al-basri|Al-Hassan Al-Basri]], et son frère Sa'id ibn Yasar. Le nom de leur père était Qayruz. Cette famille fut donnée à une femme des Ansar, qui les libéra. {cite:futuh-buldan-maarif-1407}

@@ -2,19 +2,15 @@
 id: event/caesar-palm-letter
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/caesar-palm-letter.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/caesar-palm-letter.md}
 ---
 ## Vue d'ensemble
-Le récit relate que César écrivit à [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] pour l'interroger sur un arbre que ses envoyés lui avaient décrit, et qu'Umar lui répondit. {cite:tarikh-khulafa-minhaj-1434}
+Le roman indique que César a écrit à [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]] Il demanda des nouvelles de l'arbre dont son messager avait parlé, et Umar répondit. {cite:tarikh-khulafa-minhaj-1434}
 
-## Les deux lettres
-Dans sa lettre, César décrivait un arbre qui sort comme des oreilles d'âne, puis s'ouvre comme des perles, verdit comme l'émeraude et rougit comme le rubis, puis mûrit, doux au goût, puis sèche et devient provision pour le sédentaire et le voyageur. Il disait ne le connaître que comme un arbre du Paradis, si ses envoyés disaient vrai. {cite:tarikh-khulafa-minhaj-1434}
+## Deux lettres
+Dans sa lettre, César décrit un arbre qui pousse comme la houle d'un âne, puis se fend comme une perle, devient vert comme une émeraude et rouge comme un rubis, puis mûrit doucement au goût, sèche et devient une source de nourriture pour les habitants et les voyageurs. Il dit qu'il ne le connaît comme l'arbre du Ciel que si le messager est sincère. {cite:tarikh-khulafa-minhaj-1434}
 
-Umar écrivit dans sa réponse que ses envoyés avaient dit vrai, et que cet arbre, tel qu'ils le connaissaient, était celui que Dieu fit pousser pour Marie quand elle enfanta Jésus. Il l'appela à la crainte de Dieu et à ne pas prendre Jésus pour un dieu. {cite:tarikh-khulafa-minhaj-1434}
+Omar écrivit dans sa réponse que son messager avait dit la vérité, et que cet arbre, tel qu'ils le connaissaient, était l'arbre que Dieu avait créé pour Marie lorsqu'elle donna naissance à Jésus. Il l'appela à craindre Dieu et à ne pas considérer Jésus comme Dieu. {cite:tarikh-khulafa-minhaj-1434}
 
-La source ne donne ni numéro de page ni chaîne de transmission du récit. Elle demande une source supplémentaire.
+La source ne mentionne ni le numéro de page ni la série du rapport. Des sources supplémentaires sont nécessaires.

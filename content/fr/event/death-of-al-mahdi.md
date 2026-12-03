@@ -2,15 +2,15 @@
 id: event/death-of-al-mahdi
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/death-of-al-mahdi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/death-of-al-mahdi.md}
 ---
-## Vue d'ensemble
-En 169 H, huit nuits avant la fin du mois de Muharram, [[person/al-mahdi|al-Mahdi]] mourut. Il poursuivait du gibier à cheval lorsque celui-ci se réfugia dans des ruines. Il le suivit et, le dos heurtant le chambranle, il mourut sur le coup. On dit aussi qu'il mourut empoisonné. {cite:tarikh-khulafa-minhaj-1434 p. 443}
+## Résumé
+En 169 H, huit mois avant Muharram, il mourut [[person/al-mahdi|Mahdi]]. Il poursuivit la chasse, mais celle-ci s'effondra en ruines, suivis par les Perses, qui frappèrent à sa porte et moururent juste à temps. On dit qu'il mourut empoisonné. {cite:tarikh-khulafa-minhaj-1434 p. 443}
 
-## Note
-Le second récit, celui de l'empoisonnement, est rapporté par al-Suyuti avec l'expression « on dit ». Ce récit provient d'une source unique et nécessite une source supplémentaire.
+## Notes
+Le second récit, le récit du poison, est transmis par Al-Suyuti sous la forme de « Qayil » (c'est ce qu'on dit). Les nouvelles proviennent d'une seule source et nécessitent des sources supplémentaires.
 
-## À al-Ya'qubi
-[[person/al-yaqubi|Al-Ya'qubi]] rapporte qu'al-Mahdi quitta Bagdad au mois de Muharram pour le Jibal et campa dans un village nommé al-Radhdh, dans le district de Masabadhan. Lors d'une partie de chasse, il poursuivit une gazelle qui s'engouffra dans l'embrasure d'une ruine ; son cheval se précipita à sa suite et le heurta. Il fut transporté jusqu'à sa tente et mourut à l'âge de quarante-huit ans, huit nuits avant la fin du mois de Muharram 169 AH. Al-Ya'qubi relate également un rêve qu'il fit dix jours plus tôt, dans lequel un vieil homme récitait des versets sur la disparition du palais et de ses habitants. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 486} {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 487}
-Il situe la durée du califat à dix ans, un mois et vingt-deux jours ; Ali, fils d’al-Mahdi et lui-même fils de Rayta, dirigea la prière funéraire ; il fut inhumé à al-Radhdh et laissa huit fils : Musa, Harun, Ali, Ubayd Allah, Ishaq, Ya’qub, Ibrahim et Mansur. La date de son décès (huit nuits avant la fin du mois de Muharram) diffère du récit qui mentionne le 8 Muharram. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 487}
+## In al-Ya'qubi
+Il est jaloux [[person/al-yaqubi|Al, Yacoubi]] Al-Mahdi quitta Bagdad à Muharram pour les montagnes, où il s'installa dans un village appelé Al-Radh, originaire du pays de Masabdhan. Il partit à la chasse, poursuivit une gazelle, prit d'assaut les portes de Khirbet, et les Perses le suivirent et frappèrent les portes de Khirbet. Il fut emmené à son camp et mourut huit mois après Muharram en 169 H, à l'âge de quarante-huit ans. Avant cela, il raconta un rêve qu'il avait fait dix jours plus tôt dans son sommeil, à propos d'un vieil homme lisant des versets dans la cour du palais et de ses habitants. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 486} {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 487}
+Il est mentionné que son califat dura dix ans, un mois et vingt-deux jours, et que son fils Aliya ibn Raytah pria pour lui, fut enterré à Radh, et laissa huit fils : Moïse, Aaron, Élie, Oubaydullah (Ubaidullah), Isaac, Jacob, Abraham et Mansur. Selon lui, le jour de sa mort (huit jours restants à Muharram) contredit le récit du huitième jour de Muharram. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 487}

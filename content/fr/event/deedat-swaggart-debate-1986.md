@@ -2,18 +2,18 @@
 id: event/deedat-swaggart-debate-1986
 lang: fr
 source_lang: en
-translators: ['Claude (claude-fable-5-2), draft translation']
-provenance: {generated_by: 'Claude Code subagent (spanish lane, records the document services could not return intact)', model: claude-fable-5-2, run: claude-fr-2026-11-19, source: content/en/event/deedat-swaggart-debate-1986.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/deedat-swaggart-debate-1986.md}
 ---
 ## Résumé
-Le débat de Baton Rouge de 1986 entre Ahmed Deedat et Jimmy Swaggart sur le thème « La Bible est-elle la Parole de Dieu ? » — le débat le plus imprimé et le plus transcrit de l'époque moderne. {cite:answering-islam-debates-index}
+Le débat de Baton Rouge de 1986 entre Ahmed Deedat et Jimmy Swaggert dans « La Bible est-elle la Parole de Dieu ? » — le débat imprimé et transcription le plus célèbre de l'ère moderne. {cite:answering-islam-debates-index}
 
-## Sujet et arguments
-Deedat contesta que la Bible en circulation soit la révélation même de Dieu, en arguant des versions divergentes et de l'histoire du texte ; Swaggart défendit l'inspiration des deux Testaments et la doctrine du Christ. La transcription intégrale et la vidéo se diffusèrent si largement que le débat devint la méthode modèle à l'aune de laquelle la génération suivante de débatteurs musulmans se mesura.
+## Sujets et arguments
+Deedat contesta l'affirmation selon laquelle les livres circulant parmi les chrétiens étaient des révélations de Dieu lui-même, invoquant des différences dans la copie et la datation textuelle, et Swaggert défendit la révélation des deux alliances et la doctrine du Christ. Les transcriptions complètes et les enregistrements visuels devinrent largement répandus, faisant du débat la méthode modèle utilisée par les générations ultérieures de débatteurs musulmans.
 
 ## L'échange — ce que chaque partie a dit
-- **Deedat (exposé d'ouverture)** : la Bible en circulation n'a pas de chaîne divine ininterrompue : versions différentes et passages contestés (la finale longue de Marc, la femme surprise en adultère), familles de manuscrits divergentes — elle est donc « la parole de Dieu *en* elle », et non la parole de Dieu elle-même.
-- **Swaggart** : défendit l'inspiration plénière des deux Testaments — Dieu a préservé Sa parole par les copistes, et la Bible témoigne d'elle-même.
-- **Deedat (réfutation)** : les différences textuelles vont plus loin que la traduction — le contenu varie d'un manuscrit à l'autre, ce qui rompt l'attestation continue qu'exige une prétention à la révélation.
-- **Swaggart (réfutation)** : affirma la fiabilité du Nouveau Testament et le poids des témoins manuscrits, répondant à l'argument de définition : le texte véritable survit dans la totalité des preuves.
-- **Le verdict du public** : aucun arbitre ; la brochure imprimée et l'enregistrement se diffusèrent si largement que le débat lui-même devint le texte disputé des deux côtés. {cite:answering-islam-debates-index}
+- **Deedat (Débat d'ouverture)** : Il n'existe pas de chaîne de transmission divine prouvée pour le livre en circulation : copies différentes et parties contestées (la fin de Marc le plus long, Une femme adultère) et copies manuscrites contradictoires, donc ces mots sont « les paroles de Dieu en eux », pas la « parole de Dieu » elle-même.
+- **Swagrat** : Il défend la révélation littérale des deux alliances, affirmant que Dieu préserve Sa parole par l'intermédiaire des scribes, et que le Livre lui-même est un témoin.
+- **Didat (Réponse)** : Les disputes textuelles ne sont pas exacerbées par les différences de traduction mais par les différences de contenu entre les manuscrits, et par la remise en question de la fréquence d'attribution requise à la révélation.
+- **Swaggert (Réponse)** : Il confirme la fiabilité du Nouveau Testament et l'abondance de témoins manuscrits, et réfute l'argument définitif : le texte est en réalité conservé dans une collection de preuves.
+- **Licenciement public** : Aucune décision n'a été annoncée ; brochures et inscriptions ont été dispersées, faisant du « débat » un texte concurrent pour les deux camps. {cite:answering-islam-debates-index}

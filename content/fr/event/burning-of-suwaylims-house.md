@@ -2,23 +2,19 @@
 id: event/burning-of-suwaylims-house
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/burning-of-suwaylims-house.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/burning-of-suwaylims-house.md}
 ---
 ## Résumé
-Ibn Hisham transmet d'après « l'autorité digne de confiance » que la nouvelle parvint au Prophète que des hommes parmi les « hypocrites » se réunissaient dans la maison de Suwaylim le Juif près de Jasum, détournant les gens de lui lors de l'expédition de Tabuk ; il envoya Talha ibn Ubaydullah avec un groupe et lui ordonna d'incendier la maison sur eux. Talha le fit ; al-Dahhak ibn Khalifa s'échappa par l'arrière de la maison et se cassa la jambe, tandis que ses compagnons s'enfuyaient. {cite:ibn-hisham-saqqa 4/160}
+Ibn Hisham raconta dans « Al-Thiqah » que le Prophète lui parvint que des « hypocrites » se rassemblèrent chez Suwaylam le Juif près de Jasum pour empêcher les habitants de participer à la campagne de Tabuk. Talha ibn Ubayd Allah envoya un groupe d'hommes et leur ordonna de brûler la maison ; il le fit, et al-Dahhak ibn Khalifah surgit de derrière la maison, se cassant la jambe et libérant ses compagnons. {cite:ibn-hisham-saqqa 4/160}
 
-## Le récit
-Ibn Hisham rapporte d'après « l'autorité digne de confiance », d'après quelqu'un qui le lui raconta, d'après Muhammad ibn Talha ibn Abd al-Rahman, d'après Ishaq ibn Ibrahim ibn Abdullah ibn Haritha, d'après son père, d'après son grand-père, que la nouvelle parvint au Prophète que des hommes parmi les hypocrites se réunissaient dans la maison de Suwaylim le Juif, qui se trouvait près de Jasum. {cite:ibn-hisham-saqqa 4/160}
+## Le roman
+Ibn Hisham raconta, extrait de « Al-Thiqqq, de ceux qui lui racontaient, de Muhammad ibn Talhah ibn Abd al-Rahman, d'Ishaq ibn Ibrahim ibn Abdullah ibn Haritha, de son père et de son grand-père, que le Prophète l'informa que des hypocrites se rassemblaient chez Sulaylam, un Juif, et que sa maison se trouvait à Jasum. {cite:ibn-hisham-saqqa 4/160}
 
-Le récit dit qu'ils détournaient les gens du Prophète lors de l'expédition de Tabuk ; le Prophète envoya donc Talha ibn Ubaydullah avec un groupe de ses Compagnons et lui ordonna d'incendier sur eux la maison de Suwaylim, et Talha le fit. {cite:ibn-hisham-saqqa 4/160}
+Le rapport indique qu'ils avaient entravé les partisans du Prophète lors de la bataille de Tabuk ; le Prophète envoya donc Talha ibn Ubayd Allah avec un groupe de ses compagnons et leur ordonna de brûler la maison de Suwaylam en tant qu'adversaire, ce que Talha fit. {cite:ibn-hisham-saqqa 4/160}
 
-Al-Dahhak ibn Khalifa s'échappa par l'arrière de la maison et se cassa la jambe, et ses compagnons s'échappèrent et s'enfuirent ; al-Dahhak composa des vers à ce sujet. {cite:ibn-hisham-saqqa 4/160}
+Al-Dahhak ibn Khalifa attaqua par derrière la maison, se cassa la jambe, et ses compagnons prirent la fuite ; Al-Dahhak récita des versets à ce sujet. {cite:ibn-hisham-saqqa 4/160}
 
-## Indices de faiblesse et de doute
-- Tout le récit est l'un des ajouts d'Ibn Hisham, avec une chaîne comportant « l'autorité digne de confiance m'a raconté, d'après quelqu'un qui le lui raconta » sans nommer le premier ; il ne provient pas du récit d'Ibn Ishaq (p. 160).
-- La qualification du rassemblement comme « hypocrites » et de leur acte comme détournement est la formulation du narrateur ; elle lui est attribuée et le musée ne prononce aucun verdict.
+## Marqueurs de faiblesse et de doute
+- L'intégralité du rapport provient de l'ajout d'Ibn Hisham avec une série de transmissions indiquant : « Un narrateur fiable me narre à partir du narrateur » sans mentionner le premier ; cela ne provient pas du récit d'Ibn Ishaq (p. 160).
+- Qualifier les personnes rassemblées d'« hypocrites » et décrire leurs actions comme motivées par l'expression du narrateur est considéré comme sa faute, et le musée ne porte pas de jugement.

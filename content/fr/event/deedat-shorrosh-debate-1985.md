@@ -2,18 +2,18 @@
 id: event/deedat-shorrosh-debate-1985
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/deedat-shorrosh-debate-1985.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/deedat-shorrosh-debate-1985.md}
 ---
 ## Résumé
-« Jésus est-il Dieu ? » — Royal Albert Hall, Londres, 1985 ; la première des deux rencontres entre Deedat et Shorrosh. {cite:answering-islam-debates-index}
+« Is Jesus God ? » — Royal Albert Hall, Londres 1985 ; les deux premières rencontres entre Deedat et Shorosh. {cite:answering-islam-debates-index}
 
-## Le fil conducteur du débat
-La motion se limitait à la divinité du Christ : Deedat s’appuyait sur le texte des Évangiles pour démontrer l’absence de formule explicite, tandis que Shorrosh fondait son argumentation sur des témoignages scripturaires. La transcription fut imprimée sous forme de brochure et largement diffusée dans les mondes musulman et chrétien.
+## Débat Lines
+Le sujet se limite à la divinité du Christ : Éedat retrace les phrases de l'Évangile et prouve l'absence de forme explicite, tandis que Shorosh construit un témoignage de révélation. Exil L'exil devint un pamphlet populaire dans les mondes islamique et chrétien.
 
 ## L'échange — ce que chaque partie a dit
-- **Deedat** : nulle part dans les Évangiles Jésus ne déclare « Je suis Dieu » — il a souligné l'absence de formule explicite et a lu « fils » et « Seigneur » dans leur sens sémitique plus large, et non comme essence divine.
-- **Shorrosh** : construit sur les textes du Nouveau Testament — les titres du Christ, le fait qu’il soit adoré, ses attributs divins (la connaissance de l’invisible, le pardon des péchés, le jugement) — il soutient que le texte dans son ensemble proclame la divinité même sans formule unique.
-- **Deedat (réfutation)** : le culte et les titres appartiennent à des honorifiques hébraïques élargis, et ce qui est attribué à Jésus de délégation répond à la délégation, et non à une divinité autosuffisante.
-- **Shorrosh (réfutation)** : a soutenu que le sens doctrinal du texte est la propre proclamation de l'Église primitive et que son exégèse préserve la divinité.
-- **Le verdict** : le public s’est divisé entre les orateurs ; le livret imprimé est devenu le manuel scolaire de la dispute. {cite:answering-islam-debates-index}
+- **Deedat** : Il n'y a aucune affirmation sur la divinité de Jésus dans les Évangiles avec la phrase « Je suis Dieu » — Il présente ce qu'il appelle l'absence de forme explicite, et lit les mots « Fils » et « Seigneur » dans une lecture très contextuelle qui n'implique pas l'essence divine.
+- **Sorosh** : Il s'appuie sur les textes du Nouveau Testament — les titres du Christ, son culte, ses attributs divins (connaissance de l'invisible, pardon des péchés, jugement) — et affirme que l'ensemble du texte proclame la divinité, même si aucune phrase n'est établie.
+- **Deedat (Réponse)** : Le culte et le titre sont en hébreu pour glorification, encyclopédie. L'autorité donnée à Jésus est une réponse à la délégation, non à l'autonomie.
+- **Shorosh (Réponse)** : Il affirme que la signification doctrinale du texte a été exprimée par le public de l'Église primitive et que la lecture du texte a préservé la théologie.
+- **Chapitre** : Le public est divisé entre les débatteurs ; les livres imprimés deviennent le texte de référence de l'école pour les débats. {cite:answering-islam-debates-index}

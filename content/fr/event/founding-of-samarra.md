@@ -2,20 +2,20 @@
 id: event/founding-of-samarra
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/founding-of-samarra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/founding-of-samarra.md}
 ---
-## Vue d'ensemble
-Al-Baladhuri rapporte qu'[[person/al-mutasim-abi-ishaq|al-Mu'tasim]] quitta la Cité de la Paix pour al-Qatul et logea au palais d'al-Rashid. Il assista ensuite à la fondation de [[place/samarra|Samarra]], qu'il aménagea et où il installa des habitants. {cite:futuh-buldan-maarif-1407 p.417}
+## Résumé
+Al-Baladhuri a raconté que [[person/al-mutasim-abi-ishaq|Al-Mu'tasim]] Il a quitté la Cité de la Paix à Al-Qatul et a logé dans le palais d'Al-Rashid, puis a été témoin de l'Égypte à la recherche des secrets de ceux qui ont vu ([[place/samarra|Samarra]]) alors il l'a terminé et a transporté des gens là-bas. {cite:futuh-buldan-maarif-1407 p.417}
 
-## Al-Qatul
-[[person/harun-al-rashid|Al-Rashid]] avait fait construire le palais lorsqu'il creusa son canal, qu'il appelait le père de l'armée. Al-Mu'tasim y construisit également un palais, le donna à son client [[person/ashinas-al-turki|Ashinas al-Turki]] et y fonda une ville qu'il laissa derrière lui. {cite:futuh-buldan-maarif-1407 p.417}
+## Combattant
+À l'époque [[person/harun-al-rashid|Al-Rasheed]] Le palais fut construit lorsque la mine qu'Abu al-Jund appelait Abu al-Jund fut creusée. Al-Mu'tasim y fit construire un bâtiment et amena le palais à son maître [[person/ashinas-al-turki|Ashnas Turki]], et commença à quitter la ville. {cite:futuh-buldan-maarif-1407 p.417}
 
-## Samarra
-Al-Mu'tasim fit construire la mosquée du vendredi à la périphérie des marchés, nomma la ville Samarra et installa Ashinas à Karkh Firuz. {cite:futuh-buldan-maarif-1407 p.417}
+## Le secret de qui voit
+Al-Mu'tasim fit construire la Grande Mosquée à la lisière du marché, la nomma « Sir Man Ra'a », et y envoya une connaissance de Karkh Fairuz. {cite:futuh-buldan-maarif-1407 p.417}
 
-## Le récit d'Al-Suyuti
-Al-Suyuti rapporte qu'al-Mu'tasim acquit des Turcs à prix d'or, et que ces derniers causèrent du tort aux habitants de Bagdad. Ces derniers jurèrent de le combattre dès l'aube, ce qui entraîna la construction de Samarra. Il est le premier calife à avoir inscrit les Turcs au registre. {cite:tarikh-khulafa-minhaj-1434 p.521-522}
+## Le récit d'al-Suuji
+Al-Suyuti mentionna qu'Al-Mu'tasim avait acquis les Turcs et dépensé de l'argent pour leurs achats, causant des pertes aux habitants de Bagdad. Les habitants de Bagdad déclarèrent qu'ils le combattraient avec des flèches magiques, ce qui fut la raison secrète pour laquelle le « Qui Ra'a » fut construit. Il fut le premier calife à faire entrer les Turcs dans le Diwan. {cite:tarikh-khulafa-minhaj-1434 p.521-522}
 
-## Le récit d'Al-Mas'udi
-Al-Mas'udi rapporte qu'al-Mu'tasim interrogea les gens d'un monastère chrétien sur le nom du lieu, et ils répondirent l'avoir trouvé dans d'anciens livres sous le nom de Cité de Sam ibn Nuh. Il acheta leurs terres pour quatre mille dinars, y fonda son palais et offrit des domaines aux Turcs. {cite:muruj-al-dhahab p.445}
+## Romans Al-Mas'udi
+Al-Mas'udi rapporta qu'Al-Mu'tasim demanda aux habitants d'un monastère chrétien le nom du lieu, et ils répondirent l'avoir trouvé dans des livres anciens sous le nom de la ville de Shem ibn Noé. Il acheta leur terre pour quatre mille dinars, construisit son palais et donna un terrain aux Turcs. {cite:muruj-al-dhahab p.445}

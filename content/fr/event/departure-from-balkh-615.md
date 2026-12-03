@@ -2,11 +2,11 @@
 id: event/departure-from-balkh-615
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/departure-from-balkh-615.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/departure-from-balkh-615.md}
 ---
 ## Résumé
-Vers 615/1218, le juriste et mystique Baha al-Din Walad quitta Balkh avec sa famille, dont son fils Jalal al-Din; deux raisons sont avancées : un différend avec le souverain, ou la crainte de l’avancée des Mongols. {cite:britannica-rumi}
+Vers 615/1218, le juriste et soufi Baha' al-Din quitta Walad Balkh avec sa famille, dont son fils Jalal al-Din ; deux raisons sont évoquées — des différends avec les souverains ou la crainte de l'arrivée des Mongols. {cite:britannica-rumi}
 
-## Le trajet
-La famille passa par Nishapur, où, selon le récit le plus célèbre, le poète soufi Farid al-Din Attar rencontra le jeune Jalal al-Din et lui adressa ses bénédictions; ils effectuèrent ensuite le pèlerinage à La Mecque et traversèrent la Syrie et l’Irak avant d’atteindre l’Anatolie, terre des Seldjoukides de Roum, qui jouissait alors de paix et de prospérité. {cite:britannica-rumi}
+## Routes
+La famille passa par Nishapur, où la célèbre histoire raconte que le poète soufi Farid al-Din Attar rencontra et bénit le fils de Jalal al-Din ; puis ils firent un pèlerinage à La Mecque et parcoururent la Syrie et l'Irak jusqu'à leur arrivée en Anatolie, la terre des Seldjoukides à l'époque romaine, qui jouissait de paix et de prospérité. {cite:britannica-rumi}

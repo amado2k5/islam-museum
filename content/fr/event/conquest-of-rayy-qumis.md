@@ -2,13 +2,13 @@
 id: event/conquest-of-rayy-qumis
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/conquest-of-rayy-qumis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/conquest-of-rayy-qumis.md}
 ---
 ## Vue d'ensemble
-al-Baladhuri rapporte, d’après Abu Mikhnaf, qu’[[person/umar-ibn-al-khattab|Umar]] écrivit à [[person/ammar-ibn-yasir|Ammar ibn Yasir]], son gouverneur à Kufa, deux mois après la bataille de Nihawand. Il lui ordonna d’envoyer [[person/urwa-ibn-zayd-al-khayl|Urwa ibn Zayd al-Khayl al-Ta’i]] à [[place/rayy|al-Rayy]] et à Dastaba avec huit mille hommes. {cite:futuh-buldan-maarif-1407 p.443}
+Al-Baldhouri raconta, sur la base de l'autorité d'Abu Mikhnaf, que [[person/umar-ibn-al-khattab|Âge]] Écrit à [[person/ammar-ibn-yasir|Ammar bin Yasser]], son gouverneur sur Kufa, deux mois après la bataille de Nahavand. lui ordonna d'envoyer [[person/urwa-ibn-zayd-al-khayl|Urwah bin Zayd, Al-Khayal Al-]] Le [[place/rayy|Opinion]] et Dastappa avec huit mille habitants. {cite:futuh-buldan-maarif-1407 p.443}
 
-## Les combats
-Les Daylam se rassemblèrent contre lui, et les habitants d’al-Rayy vinrent les renforcer et l’attaquèrent. Dieu lui donna la victoire et il les tua. Il laissa ensuite son frère [[person/hanzala-ibn-zayd|Hanzala ibn Zayd]] à la tête des troupes et revint auprès d’Ammar, lui demandant de l’envoyer auprès d’Umar pour lui annoncer la bonne nouvelle. {cite:futuh-buldan-maarif-1407 p.443}
+## Bataille
+Al-Daylam se rassembla pour lui, et le peuple crut qu'il les avait fortifiés et s'opposa à lui. Dieu lui donna la supériorité sur eux et les tua. Puis il quitta son frère [[person/hanzala-ibn-zayd|Hanzala bin Zaid]] Il alla à Ammar pour demander à être envoyé à Omar afin d'apporter de bonnes nouvelles. {cite:futuh-buldan-maarif-1407 p.443}
 
-Lorsque Umar le vit, il dit : « En vérité, nous appartenons à Dieu et c’est à Lui que nous retournerons. » Urwa répondit : « Non, il faut plutôt louer Dieu, car Il nous a accordé la victoire. » Umar le surnomma alors « celui qui apporte les bonnes nouvelles ». {cite:futuh-buldan-maarif-1407 p.443}
+Quand Umar la vit, il dit : « Bien sûr, nous appartenons à Allah et à Lui nous retournerons. » Urwa dit : « Au contraire, loue le Seigneur, car Il nous a donné la victoire. » Umar la décrivit comme une « porteuse de bonne nouvelle ». {cite:futuh-buldan-maarif-1407 p.443}
