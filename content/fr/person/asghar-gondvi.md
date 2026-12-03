@@ -2,35 +2,35 @@
 id: person/asghar-gondvi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/asghar-gondvi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/asghar-gondvi.md}
 ---
 
-# Asghar Gondvi
+# Asghar Gondoi
 
-**Asghar Gondvi** (1884–1936), né **Asghar Husain**, était un poète ourdou indien originaire de Gorakhpur, connu pour ses ghazals de caste philosophique et soufie ainsi que pour sa longue direction du magazine *Hindoustani* à Allahabad. {cite:wikipedia-asghar-gondvi-en} {cite:rekhta-asghar-gondvi}
+**Asghar Gondvi** (1884–1936), dont le vrai nom était **Asghar Hussain**, était un poète ourdou indien originaire de Gorakhpur, connu pour ses ghazals philosophiques et soufis ainsi que pour sa gestion approfondie du magazine « Hindustani » à Allahabad. Il ne dispose d'aucun article sur la Wikipédia arabe ; ce texte a été rédigé à partir des sources anglaises et ourdoues listées ci-dessous.{cite:wikipedia-asghar-gondvi-en}{cite:rekhta-asghar-gondvi}
 
 ## Jeunesse et formation
 
-Asghar Husain naquit en 1884 à Gorakhpur ; son père, Munshi Tafazzal Hussain, officier de loi, avait déménagé la famille à Gonda pour gagner sa vie, et le poète y fut élevé, prenant son nom de plume Gondvi de la ville. {cite:wikipedia-asghar-gondvi-en} {cite:rekhta-asghar-gondvi} Sa première éducation se fit à la maison et il reçut peu d'éducation formelle, mais par un apprentissage privé il maîtrisa l'ourdou, l'arabe et le persan, ainsi qu'une connaissance pratique de l'anglais. {cite:rekhta-asghar-gondvi} Il montra ses premiers vers pour correction à Munshi Jalilullah Wajd Bulgarami et à Munshi Amirullah, jusqu'à ce que son style se stabilise et qu'il n'ait plus besoin de correction. {cite:wikipedia-asghar-gondvi-en}
+Asghar Hussein est né en 1884 à Gorakhpur ; son père, Manshi Hussein, était un fonctionnaire du droit. Sa famille déménagea à Gonda pour gagner sa vie, où il grandit et devint associé au poète. Son éducation de base se fit à la maison, et il ne reçut pas d'éducation formelle, mais, grâce à sa lecture, maîtrisa lui-même l'ourdou, l'arabe et le persan, ainsi qu'un anglais maîtrisant.{cite:wikipedia-asghar-gondvi-en}{cite:rekhta-asghar-gondvi} Au départ, il présentait sa poésie à Munshi Jalil Allah, Munshi Bilgrami et Munshi Amir Allah pour la réformer, jusqu'à ce que son style poétique devienne solide et qu'il devienne indépendant de la réforme.{cite:wikipedia-asghar-gondvi-en}
 
 ## Carrière
 
-Il a exercé divers métiers, fait du commerce de produits optiques et a travaillé au département d'ingénierie ferroviaire, avant de rejoindre la presse hindoustanie de Tej Bahadur Sapru à Allahabad, où il a dirigé pendant de nombreuses années le magazine en ourdou *Hindustani*. {cite:wikipedia-asghar-gondvi-en} {cite:rekhta-asghar-gondvi} Il était un proche collaborateur du poète Jigar Moradabadi, qui le guida dans sa poésie ; les deux étaient également disciples — la description du Diwan les appelle pir-bhai, frères en disciple sous Abdul Ghani. {cite:archive-org-deewan-asghar-gondvi}
+Il a exercé divers métiers, puis a rejoint Hindustani Press, propriété de Tej Bahadur Sabru à Allahabad, et a dirigé pendant de nombreuses années le magazine ourdou « Hindustani ».{cite:wikipedia-asghar-gondvi-en}{cite:rekhta-asghar-gondvi} Il était un proche ami du poète Jijar Moradabadi, qui l'a guidé dans sa poésie ; il décrivait sa collection comme un frère de l'ordre Pir Bhai dans le cercle d'Abdul Ghani.{cite:archive-org-deewan-asghar-gondvi}
 
-## Poésie
+## Cheveux
 
-Ses collections sont *Nishat-e Rooh* et *Surood-e Zindagi*, et son vers complet a survécu sous le titre *Kulliyaat Asghar Gondvi* ; une sélection, *Intikhab-e-Kalam : Asghar Gondvi*, a été publiée par Oxford University Press en 2016. {cite:wikipedia-asghar-gondvi-en} {cite:rekhta-asghar-gondvi} Rekhta décrit un poète peu prolifique, qui travaillait à perfectionner le ghazal plutôt qu'à écrire sans relâche, et dont les vers portent une pensée métaphysique d'une voix douce et mélancolique. {cite:rekhta-asghar-gondvi}
+Parmi ses recueils figurent « Soul Activity » et « Songs of Life », et tous ses poèmes restent listés dans « Asghar Gundvi's Colleges ». Oxford University Press a publié sa sélection en 2016 intitulée « Selection of Words : Asghar Gundvi ». Rikhta le décrit comme improductif mais préfèrent la maîtrise de la poésie d'amour à l'écriture productive, et sa poésie porte une pensée métaphysique avec une voix douce et triste.{cite:wikipedia-asghar-gondvi-en}{cite:rekhta-asghar-gondvi}
 
 ## Vie spirituelle
 
-L'article en ourdou indique qu'il prit officiellement le bay'ah — le serment de discipulat — de la main du Shah Abdul Ghani et resta profondément ancré dans le tasawwuf, et le Diwan publié le décrit comme un murid (disciple) d'Abdul Ghani Manglori. {cite:wikipedia-asghar-gondvi-ur} {cite:archive-org-deewan-asghar-gondvi} Ses premiers vers furent écrits sous l'influence de poètes soufis avant qu'il ne trouve sa propre voix. {cite:rekhta-asghar-gondvi}
+Un article en ourdou indique qu'il prêta officiellement serment d'allégeance au Shah Abdul Ghani et resta influencé par l'esprit du soufisme. Le diwan imprimé décrit l'auteur comme un élève d'Abdul Ghani al-Mangaluri. Ses premiers poèmes furent écrits sous l'influence de poètes soufis avant qu'il ne développe sa propre voix.{cite:wikipedia-asghar-gondvi-ur}{cite:archive-org-deewan-asghar-gondvi}{cite:rekhta-asghar-gondvi}
 
 ## Décès
 
-Il mourut de paralysie en 1936 ; l'article en anglais situe sa mort à Allahabad, tandis que la boîte d'information de l'article en ourdou indique Gonda. {cite:wikipedia-asghar-gondvi-en} {cite:wikipedia-asghar-gondvi-ur}
+Il mourut de paralysie en 1936 ; l'article en anglais indique sa mort à Allahabad, tandis que la boîte d'information de l'article en ourdou mentionne sa mort à Gonda.{cite:wikipedia-asghar-gondvi-en}{cite:wikipedia-asghar-gondvi-ur}
 
-## Sources
+## Références
 
 - {cite:wikipedia-asghar-gondvi-en}
 - {cite:wikipedia-asghar-gondvi-ur}

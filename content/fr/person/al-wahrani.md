@@ -2,17 +2,11 @@
 id: person/al-wahrani
 lang: fr
 source_lang: en
-translation_of: ar@20a6a8310e9a3a923515d5ce6c89551715a39c9c
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-19
-  source: content/en/person/al-wahrani.md and localized fields from data/person/al-wahrani.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-wahrani.md}
 ---
 ## Résumé
-Abu 'Abdallah Muhammad b. Mahraz b. Muhammad al-Wahrani, appelé Rukn al-Din - certains disent Jamal al-Din ; l'un des esprits et virtuoses, il est venu de son pays natal en Égypte à l'époque de Salah al-Din, son métier étant l'art d'insha '. {cite:wafayat-ayan}
+Abu Abdullah Muhammad ibn al-Mahraz ibn Muhammad al-Wahrani, surnommé Rukn al-Din — et certains disent Jamal al-Din — était l'une des personnes intelligentes et talentueuses venues de sa patrie en Égypte à l'époque de Salah al-Din, et sa profession était l'art de la construction. {cite:wafayat-ayan}
 
-## La route de la plaisanterie
-Quand il est arrivé et a vu al-Qadi al-Fadil et 'Imad al-Din al-Isfahani, il savait qu'il n'était pas de leur rang, alors il a abandonné le chemin du sérieux pour le chemin de plaisanterie, composant les célèbres visions de rêve et les épîtres qui lui sont attribuées - abondantes et trahissant sa légèreté d'esprit et son esprit parfait, le plus célèbre étant *al-Manam al-kabir*. Il erra dans les terres, s’installa à Damas et occupa le poste de prédication à Daraya, dans la Ghouta. {cite:wafayat-ayan}
+## Comment plaisanter
+Lorsqu'il arriva et vit le noble juge et Imad al-Din al-Isfahani, il comprit qu'il ne faisait pas partie de leur groupe, alors il abandonna la voie de l'honnêteté et choisit celle de la plaisanterie, de l'écriture de visions et de célèbres lettres qui lui étaient attribuées — de nombreuses lettres qui montraient sa gaieté d'âme et son intelligence totale, la plus célèbre étant *Al-Manam al-Kabir*. Il voyagea à travers les terres, s'installa à Damas et occupa un poste de prédicateur à Daraya al-Ghouta. {cite:wafayat-ayan}

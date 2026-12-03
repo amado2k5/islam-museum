@@ -2,17 +2,11 @@
 id: person/al-numan-ibn-abi-jial
 lang: fr
 source_lang: en
-translation_of: ar@a7ec1346b4d1a6017caba3bdd63a004afdeb9044
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-09
-  source: content/en/person/al-numan-ibn-abi-jial.md and localized fields from data/person/al-numan-ibn-abi-jial.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-numan-ibn-abi-jial.md}
 ---
-## Présentation
-Du [[group/banu-dubayb|Dubayb]] de Judham, l'un de ceux qui ont embrassé l'Islam sous l'écriture de [[person/rifaa-ibn-zayd-al-judhami|Rifa'a ibn Zayd]]. Il est allé avec son peuple à al-Hunayd ibn Awz pour récupérer les biens de [[person/dihya-al-kalbi|Dihya al-Kalbi]], et Qurra ibn Ashqar al-Dulay'i lui a tiré dessus avec une flèche, qui lui frappait le genou. Al-Nu'man dit : "Prenez, je suis le fils de Lubna", et il a été nommé ainsi. Son père Abu Jiyal est l'auteur du [[work/abu-jial-poem-on-the-judham-raid|poème]] récité après le Prophète retourné ce qui avait été pris de Judham. {cite:ibn-hisham-saqqa 4/260} {cite:ibn-hisham-saqqa 4/261} {cite:ibn-hisham-saqqa 4/264}
+## Vue d'ensemble
+Qui est-ce ? [[group/banu-dubayb|Bear]] De Judah, l'un de ceux qui ont embrassé l'islam avec l'écriture [[person/rifaa-ibn-zayd-al-judhami|Rifaa bin Zaid]]. Il se rendit avec son peuple à Al-Hunayd ibn Oz pour récupérer ses biens [[person/dihya-al-kalbi|Victimes d'Al-Kalbi]], et les villages de Bin Ashr al-Dawlai lui donnèrent une flèche qui lui frappa le genou. Al-Nu'man dit : « Prends-la, je suis le fils de Lubna », et son nom était comme ça. Son père, Abu Jiyal, était écrivain [[work/abu-jial-poem-on-the-judham-raid|Poésie]] Cette lecture fut récitée après que le prophète lui eut rendu ce qu'il avait pris à Juda. {cite:ibn-hisham-saqqa 4/260} {cite:ibn-hisham-saqqa 4/261} {cite:ibn-hisham-saqqa 4/264}
 
-## Notes pour les chercheurs
-- Le nom et la lignée de l'archer diffèrent dans les copies, et les éditeurs notent les variantes dans la marge. {cite:ibn-hisham-saqqa 4/261}
+## Note aux chercheurs
+- Le nom et la lignée de l'archer varient dans la transcription, et les éditeurs notent des différences dans les marges. {cite:ibn-hisham-saqqa 4/261}

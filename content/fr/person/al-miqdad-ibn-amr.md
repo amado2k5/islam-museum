@@ -2,21 +2,18 @@
 id: person/al-miqdad-ibn-amr
 lang: fr
 source_lang: en
-translation_of: ar@a8b07848ccb540363ac9129fdf9e692abc2b24e0
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-02
-  source: content/en/person/al-miqdad-ibn-amr.md and localized fields from data/person/al-miqdad-ibn-amr.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-miqdad-ibn-amr.md}
 ---
 
 ## Résumé
-Al-Miqdad ibn Amr al-Bahrani, adopté par al-Aswad ibn Abd Yaghuth al-Zuhri de sorte qu'il est devenu connu sous le nom d'al-Miqdad al-Asvad ; parmi les premiers à l'Islam {cite:tabaqat-ibn-sad} {cite:ibn-hisham-sira}.
+Al-Miqdad ibn Amr al-Bahrani, adopté par al-Aswad ibn Abd Yaghut al-Zuhri jusqu'à ce qu'il devienne connu sous le nom d'al-Miqdad ibn al-Aswad ; l'un des premiers islamistes {cite:tabaqat-ibn-sad} {cite:ibn-hisham-sira}.
 
-## Son rôle chez Badr
-Il était l'un des deux cavaliers de l'armée islamique et a reçu le commandement de l'aile gauche {cite:mubarakpuri-raheeq p. 205}. Au [[event/badr-council|conseil]] dans la vallée de Dha Afran, il se leva après Abu Bakr et Umar et dit ses célèbres paroles : nous ne vous dirons pas comme les enfants d'Israël a dit à Moïse "aller, toi et votre Seigneur, et combattez" - mais « si vous marchiez avec nous à Bark al-Ghimad, nous nous battrions à côté de vous jusqu'à ce que vous y arrivez" ; le Prophète a prié pour lui {cite:mubarakpuri-raheeq p. 209}.
+## Son rôle dans Badr
+Il fut l'un des deux chevaliers de l'armée islamique et prit le commandement de l'aile gauche {cite:mubarakpuri-raheeq p. 205}. dans [[event/badr-council|São]] À Wadi al-Dhu'afran, il se plaça derrière Abu Bakr et Umar et prononça ses célèbres paroles : Nous ne vous dirons pas, comme les Enfants d'Israël le dirent à Moïse : « Allez, vous et votre Seigneur, et combattez » — au contraire, « Si vous venez avec nous au Barak al-Ghamad, nous nous battrons avec vous jusqu'à ce que vous y arriviez » ; Le Prophète pria pour son propre bien-être {cite:mubarakpuri-raheeq p. 209}.
 
 ## Après Badr
-Il a vécu dans le califat d'Uthman et est mort à al-Jurf près de Médine en l'an trente-trois, sur le compte bien connu {cite:tabaqat-ibn-sad}.
+Il vécut dans le califat d'Uthman et mourut à Al-Jurf près de Médine en l'an trente-trois, selon des archives célèbres {cite:tabaqat-ibn-sad}.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique qu'il est connu sous le nom d'Al-Miqdad bin Al-Aswad Al-Kindi parce qu'il a grandi dans le Hajar Al-Aswad bin Abd Yaghuth et qu'il est associé à lui. Bien que sa lignée originale soit Al-Miqdad bin Amr Al-Bahrani, certains disent Al-Hadrami, et qu'il avait longtemps embrassé l'islam et épousé Diba'ah bint Al-Zubayr bin Abdul Muttalib. {cite:islamenc 108/10271}.

@@ -2,47 +2,41 @@
 id: person/ali-dawah
 lang: fr
 source_lang: en
-translation_of: ar@c3acc0ba0cb025bc7164ef6eb5c4b34c5f043310
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-25
-  source: content/en/person/ali-dawah.md and localized fields from data/person/ali-dawah.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ali-dawah.md}
 ---
-## Présentation
-Ali Dawah est un YouTuber musulman britannique et prédicateur de rue, connu pour ses débats et ses conversations au Speakers' Corner à Hyde Park à Londres, le lieu traditionnel de débat public en plein air. {cite:islamicinfocenter-ali-dawah} {cite:youtube-ali-dawah}
+## Résumé
+Ali Dawah est un prédicateur et créateur de contenu YouTube originaire d'Angleterre, connu pour ses débats au Speakers' Corner à Hyde Park, Londres, un lieu traditionnel de débats publics ouverts. {cite:islamicinfocenter-ali-dawah} {cite:youtube-ali-dawah}
 
-Les biographies publiées donnent son nom de naissance Erdi Kllıçç et indiquent qu'il a grandi à Londres dans une famille kurde ayant des racines à Kayseri, en Turquie ; selon lui, son éducation était en grande partie non religieuse et ses années d'adolescence impliquaient des problèmes à l'école et une implication dans les gangs locaux. {cite:islamicinfocenter-ali-dawah}
+Des biographies publiées mentionnent que son vrai nom est Erdi Kilic, et qu'il a grandi à Londres dans une famille kurde originaire de Kayseri, en Turquie. Son enfance fut largement non religieuse, et ses années d'adolescence furent difficiles à l'école et impliquées dans des gangs locaux, selon sa propre histoire. {cite:islamicinfocenter-ali-dawah}
 
-Selon son propre récit, il a embrassé l’islam vers 2012, le décrivant comme le point tournant où il a abandonné son style de vie précédent ; en 2013, il est descendu dans la rue avec une caméra pour partager ce qu’il avait appris. {cite:islamicfinder-ali-dawah} {cite:islamicinfocenter-ali-dawah}
+Selon ce qu'il décrit comme lui-même, il a embrassé l'islam vers 2012, le décrivant comme un tournant après lequel il a quitté son ancien mode de vie, puis est apparu devant la caméra en 2013 pour partager ce qu'il avait appris avec d'autres. {cite:islamicfinder-ali-dawah} {cite:islamicinfocenter-ali-dawah}
 
-Les biographies publiées sont en conflit sur sa date de naissance et son lieu de naissance, de sorte que le musée n'enregistre aucune date de naissance pour lui.
+Les biographies publiées contredisent sa date et son lieu de naissance, si bien que le musée ne mentionne pas sa date de naissance.
 
-## Carrière et travail
-Il a lancé sa chaîne YouTube en septembre 2013 avec des vidéos enregistrées au Speakers' Corner, construisant son contenu autour d'interviews de rue, de débats religieux et de réponses à des questions courantes et à des idées fausses sur l'islam, dans un style mêlant humour et discussion sérieuse et s'adressant particulièrement aux jeunes téléspectateurs. {cite:islamicinfocenter-ali-dawah}
+## Carrière et œuvres
+Il a lancé sa chaîne YouTube en septembre 2013 avec des enregistrements vidéo à Preachers' Corner, construisant son contenu sur le dialogue de rue, les débats religieux et la réponse aux questions et doutes courants sur l'islam, avec un style mêlant humour et discussions sérieuses et s'adressant particulièrement aux jeunes spectateurs. {cite:islamicinfocenter-ali-dawah}
 
-Sa chaîne comptait environ 1,36 million d’abonnés en octobre 2026, une figure de plate-forme qui change constamment. {cite:youtube-ali-dawah}
+Selon le recensement d'octobre 2026, le nombre d'abonnés de la chaîne a atteint environ 1,36 million, un chiffre qui change sans cesse d'une plateforme à l'autre. {cite:youtube-ali-dawah}
 
-Il a cofondé l’Initiative Salam, un projet dont l’objectif est d’enseigner aux gens du monde entier comment exécuter Salah, Wudu et lire le Coran  ; le profil publiant ce document indique que le projet a enseigné à des dizaines de milliers de personnes comment prier. {cite:islamicfinder-ali-dawah}
+Il a cofondé l'« Initiative Salam », un projet visant à enseigner aux gens du monde entier comment pratiquer la prière, l'ablation et lire le Coran. L'entité qui a publié son profil a noté que ce projet a appris à des dizaines de milliers de personnes à prier. {cite:islamicfinder-ali-dawah}
 
-Il soutient qu'il n'a jamais pris un paiement pour son travail de dawah et le fait complètement gratuitement, selon le profil. {cite:islamicfinder-ali-dawah}
+Il a déclaré qu'il n'avait jamais été payé pour son travail missionnaire et qu'il le faisait gratuitement, selon son profil. {cite:islamicfinder-ali-dawah}
 
-## Positions et critiques
-Cette section doit être lue comme une présentation des différentes positions rapportées par les sources, et non comme un verdict du musée à leur sujet.
+## Position et critiques
+Cette section doit être lue comme une présentation de diverses positions citées dans des sources, et non comme un jugement du musée.
 
-Un profil décrit Ali Dawah comme une figure polarisante qui est fréquemment discutée et contestée, à l’intérieur et à l’extérieur des communautés musulmanes, et rapporte qu’un échange largement partagé et animé avec le militant Tommy Robinson a suscité des réactions partagées : certains téléspectateurs l’ont félicité pour avoir directement contesté Robinson tandis que d’autres ont estimé que la confrontation aggravait les tensions plutôt que d’encourager le dialogue. {cite:islamicinfocenter-ali-dawah}
+Un portrait présente Ali Da'wah comme une figure polarisée qui devient souvent un sujet de discussion à la fois au sein et à l'extérieur de la communauté musulmane. Il a été rapporté que le débat animé entre lui et l'activiste Tommy Robinson a fait l'objet d'une large couverture médiatique, certains téléspectateurs le félicitant d'avoir affronté directement Robinson, tandis que d'autres estimaient que la confrontation ne faisait qu'approfondir les tensions plutôt que favoriser le dialogue. {cite:islamicinfocenter-ali-dawah}
 
-Ses déclarations sur des sujets tels que les droits LGBTQ+, le féminisme et la polygamie ont suscité des réactions négatives importantes, y compris au sein des communautés musulmanes, les critiques arguant que certaines de ses positions divisent inutilement, tandis que ses partisans affirment qu’il articule des positions islamiques traditionnelles sans excuses, selon la même source. {cite:islamicinfocenter-ali-dawah}
+Ses positions sur des questions telles que les droits des homosexuels, le féminisme et la polygamie ont suscité de vives réactions, notamment des critiques de la communauté musulmane qui considère certaines de ses positions comme inutilement divisives, tandis que ses partisans le voient comme un islamique traditionnel sans compromis, selon la même source. {cite:islamicinfocenter-ali-dawah}
 
-Un wiki communautaire pour YouTubers (Wikitubia) enregistre la controverse sur les réponses qu'il a données au Speakers' Corner en 2018 et 2020 lorsqu'on l'a interrogé sur le mariage d'une fille qui a atteint la puberté, des réponses qui ont suscité de vives critiques ; Ils sont documentés ici comme cette source les rapporte. {cite:wikitubia-ali-dawah}
+Une encyclopédie communautaire de YouTubers (Wikipédia) a enregistré la controverse autour des déclarations qu'il a faites dans la section des orateurs en 2018 et 2020, dans laquelle il a répondu à une question sur le mariage pour ceux qui ont atteint la puberté. Sa réponse a suscité de nombreuses critiques et est documentée ici selon des sources rapportées. {cite:wikitubia-ali-dawah}
 
-Les critiques l'ont également accusé d'avoir édité sélectivement des conversations et mal interprété des personnes dont il a débattu ; le profil les décrit comme des revendications contestées plutôt que des faits établis, et rapporte qu'il a défendu son dossier publiquement. {cite:islamicinfocenter-ali-dawah}
+Les critiques l'accusaient d'éditer sélectivement les dialogues et de falsifier la présentation de leurs superviseurs, et le portrait décrivait les allégations comme des faits contestés plutôt que des faits établis, tout en rapportant qu'il défendait ouvertement son parcours. {cite:islamicinfocenter-ali-dawah}
 
 ## Vie personnelle
-Les biographies indiquent qu'il s'est marié en 2017 et a des enfants, sans détails familiaux confirmés, et le musée ne publie rien de plus. Ali Dawah a parlé publiquement de vivre avec la rétinite pigmentaire, une condition qui prend progressivement sa vue, en disant qu'il s'adapte à la vue qu'il a encore et reste déterminé à continuer son travail, selon un profil rapportant ses remarques podcast. {cite:islamicinfocenter-ali-dawah} {cite:islamicfinder-ali-dawah}
+Al-Seer a mentionné qu'il est marié depuis 2017 et qu'il a des enfants, sans aucun détail familial confirmé, et que le musée ne publiera rien de plus que cela. Ali Daawa a parlé ouvertement de son infection à la rétinite pigmentaire, une maladie qui lui a progressivement fait perdre la vue, affirmant qu'il s'adapte au reste de sa vision et continue de travailler, selon un portrait qu'il a cité dans l'un des podcasts. {cite:islamicinfocenter-ali-dawah} {cite:islamicfinder-ali-dawah}
 
 ## Références
-- Les sources définies ci-dessus, enregistrées dans `data/source/`.
-- Les traductions et modifications ultérieures de cet article nécessitent un examen périodique avec des dates de mise à jour claires.
+- Les sources mentionnées ci-dessus, qui sont enregistrées dans `data/source/`.
+- Les traductions et corrections ultérieures des articles nécessitent une révision périodique avec des dates de mise à jour claires.

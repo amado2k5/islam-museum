@@ -2,29 +2,29 @@
 id: person/bahaeddin-sakir
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/bahaeddin-sakir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/bahaeddin-sakir.md}
 ---
 
-# Bahaeddin Shakir
+# Bahaa Eddin Shaker
 
-Bahaeddin Şakir (1874–1922) était un médecin ottoman qui devint l'un des organisateurs les plus puissants du Comité de l'Union et du Progrès, chef de la section politique de l'Organisation spéciale en temps de guerre, et — d'après le récit des articles — l'un des architectes des déportations et massacres d'Arméniens ottomans en 1915, pour lesquels une cour martiale à Istanbul le condamna à mort par contumace. {cite:wikipedia-bahaeddin-sakir-en}
+Bahaa al-Din Shakir (1874–1922) était un médecin ottoman qui devint l'un des organisateurs les plus influents de l'Association Union et du Progrès, chef de la section politique dans les formations spéciales en temps de guerre et—selon le récit des deux articles—l'un des architectes du déplacement et du massacre des Arméniens ottomans en 1915, ce qui conduisit le tribunal militaire d'Istanbul à imposer la peine de mort par contumace. {cite:wikipedia-bahaeddin-sakir-en}
 
-## Formation
+## Composition
 
-Il est né en 1874 à Sliven (İslimiye) en Bulgarie ottomane, dans une famille circassienne ; son père était Mehmed Şakir Bey. Après l'Académie médicale militaire d'Istanbul, où il se spécialisa en histologie, il fut exilé à Damas pour des activités unionistes, s'enfuit à Paris en 1899 et travailla avec le cercle des Jeunes Turcs d'Ahmed Rıza, avant de revenir après la révolution de 1908. L'article turc le désigne comme le fondateur de la médecine légale en Turquie et l'auteur de son premier manuel protégé par droit d'auteur dans ce domaine. {cite:wikipedia-bahaeddin-sakir-en} {cite:wikipedia-bahaeddin-sakir-tr}
+Il est né en 1874 à Slieven (Islamiya) en Bulgarie ottomane, dans une famille circassienne ; son père était Muhammad Shakir Bey. Après l'école de médecine militaire à Istanbul, où il se spécialisa en histologie, il fut exilé à Damas en raison de ses activités fédérales, s'enfuit à Paris en 1899, travailla avec le cercle des Jeunes Turcs d'Ahmed Reza, puis revint après la révolution de 1908. Les articles turcs le mentionnent comme le fondateur de la médecine légale en Turquie et l'auteur du premier livre écrit sur le sujet. {cite:wikipedia-bahaeddin-sakir-en} {cite:wikipedia-bahaeddin-sakir-tr}
 
-## Carrière unioniste
+## Sa carrière fédérale
 
-Şakir siégea au comité central de la CUP, écrivit pour Şûrâ-yı Ümmet et dirigea, organisa les sections provinciales du parti et, pendant la Première Guerre mondiale, dirigea la section politique du Teşkilât-ı Mahsusa (Organisation spéciale). L'article anglais cite sa lettre du 3 mars 1915 adressée à un responsable provincial et décrit, citant Dadrian, Kieser et d'autres chercheurs, son rôle dans l'ordre et la supervision des déportations dans les provinces orientales ainsi que son travail pour maintenir vivant le réseau unioniste après l'armistice de 1918, via l'organisation Karakol à Istanbul et l'exil à Berlin. {cite:wikipedia-bahaeddin-sakir-en}
+Shakir siégea au Comité central de l'unité et du progrès, écrivit et dirigea le « Shura Amt », organisa des sections du parti dans les États, et pendant la Première Guerre mondiale dirigea la section politique en formations spéciales. L'article en anglais transmettait sa lettre datée du 3 mars 1915 adressée à un responsable provincial, qui décrivait — citant Dadrian, Keizer et d'autres chercheurs — son rôle dans l'émission et la supervision des ordres de déportation dans les États de l'Est, ainsi que son travail après l'armistice de 1918 pour maintenir en vie le réseau fédéraliste en organisant Karakol à Istanbul, puis en l'exilant à Berlin. {cite:wikipedia-bahaeddin-sakir-en}
 
 ## Décès
 
-Le 17 avril 1922, sur Uhlandstraße à Charlottenburg, Berlin, les agents arméniens Arshavir Shirakian et Aram Yerganian le tuèrent par balle, ainsi que Cemal Azmi, dans le cadre de l'opération Nemesis de la Fédération révolutionnaire arménienne. Il fut enterré au cimetière de la mosquée Şehitlik de Berlin. {cite:wikipedia-bahaeddin-sakir-en} {cite:wikipedia-bahaeddin-sakir-tr}
+Le 17 avril 1922, sur la rue Åland à Charlottenburg, Berlin, les militants arméniens Arshavir Shirakyan et Aram Yerghanian l'ont abattu, et il a été abattu avec Jamal Azmi, dans le cadre de l'opération Nemesis organisée par l'Union révolutionnaire arménienne. Il a été enterré au cimetière de la mosquée des martyrs à Berlin. {cite:wikipedia-bahaeddin-sakir-en} {cite:wikipedia-bahaeddin-sakir-tr}
 
-## Affiliation
+## A
 
-Aucune source n'indique une quelconque affiliation à son égard. L'article anglais décrit sa politique pan-turquiste et turaniste ainsi que son rôle pendant la guerre sans aucune déclaration de sa propre conviction ; un article de revue qu'il cite traite des déportations en termes religieux, ce qui est une affirmation sur l'événement, et non sur lui. L'article turc est également muet, et Wikidata ne rapporte aucune valeur religieuse pour son objet, donc ce document n'en mentionne aucune. {cite:wikipedia-bahaeddin-sakir-en} {cite:wikipedia-bahaeddin-sakir-tr} {cite:wikidata-bahaeddin-sakir}
+Il n'existe aucune source prouvant une affiliation avec lui. L'article anglais décrit les politiques nationalistes turques et turanes ainsi que son rôle pendant la guerre sans mentionner ses convictions ; et un article journalistique qu'il cite traite du changement de termes religieux, c'est-à-dire une discussion sur l'événement, pas sur celui-ci. L'article turc est également muet, et Wikidata n'a aucune valeur religieuse pour ses éléments, donc ce document ne prouve rien. {cite:wikipedia-bahaeddin-sakir-en} {cite:wikipedia-bahaeddin-sakir-tr} {cite:wikidata-bahaeddin-sakir}
 
 ## Sources
 

@@ -2,17 +2,11 @@
 id: person/al-qasim-ibn-asakir
 lang: fr
 source_lang: en
-translation_of: ar@815384c1d9ca4ad555c7f5ee5ec367c1b11e21c9
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-10
-  source: content/en/person/al-qasim-ibn-asakir.md and localized fields from data/person/al-qasim-ibn-asakir.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-qasim-ibn-asakir.md}
 ---
-## Présentation
-Al-Qasim ibn Ali ibn al-Hasan ibn Hibat Allah, Abu Muhammad, Ibn Asakir, était un érudit du hadith de Damas. Il a visité l'Égypte et son peuple lui a pris. Il était le fils de l'auteur de la grande histoire. Al-Zirikli donne ses années comme 527 à 600 de l’hégire, 1133 à 1203 de notre ère {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 178}.
+## Vue d'ensemble
+Al-Qasim ibn Ali ibn al-Hasan ibn Hibat Allah, Abu Muhammad, ibn Asqar, était un érudit des hadiths originaire de Damas. Il visita l'Égypte et son peuple l'emmena avec lui. Il était le fils de ce grand historien. Al-Zarkali mentionne ses années de 527 à 600 H, de 1133 à 1203 après J.-C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 178}.
 
 ## Ses œuvres
-Al-Zirikli énumère parmi ses livres Fadl al-Madina ; al-Jami' al-Mustaqsa fi Fada'il al-Aqsa, en manuscrit ; al-Jihad ; sessions (majalis) qu'il a dictées ; et le travail sur le mérite de visiter al-Khalil, la place de sa tombe et les tombes de ses fils, en manuscrit. Al-Zirikli dit qu'il a acquis une copie soigneusement écrite de cette dernière œuvre, écrite en l'an 725 {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 178}.
+Parmi ses livres figurent les vertus de Médine : Masjid Al-Mustaqsi fi Fada'il al-Aqsa, en manuscrit ; Al-Jihad ; les sessions qu'il dictait ; et des œuvres sur la vertu en visitant Hébron, lieu de sa tombe et des tombes de ses fils, dans un manuscrit. Al-Zarkali déclara avoir obtenu une copie soigneusement rédigée de cette dernière œuvre, rédigée en 725 {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 178}.

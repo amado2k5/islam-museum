@@ -2,17 +2,10 @@
 id: person/al-tadmiri-ahmad-ibn-abd-al-jalil
 lang: fr
 source_lang: en
-translation_of: ar@dfa67d9b1bb54d86112930635971f09cf711772b
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-17
-  source: content/en/person/al-tadmiri-ahmad-ibn-abd-al-jalil.md and localized fields
-    from data/person/al-tadmiri-ahmad-ibn-abd-al-jalil.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-tadmiri-ahmad-ibn-abd-al-jalil.md}
 ---
-## Présentation
-Abu al-Abbas Ahmad ibn Abd al-Jalil ibn Abd Allah al-Tadmiri, un juriste de Tudmir à l'est de Cordoue dans al-Andalus, qui est mort en 555 de l’hégire (1160 de notre ère). {cite:mawsuat-a3lam-ulama-adaba}
+## Résumé
+Abu al-Abbas Ahmad ibn Abd al-Jalil ibn Abdullah al-Tadamiri était un juriste originaire de Tadmir, à l'est de Cordoue dans l'al-Andalus, qui mourut en 555 H (1160 AD) {cite:mawsuat-a3lam-ulama-adaba}.
 
-Ses professeurs et ses œuvres ont besoin d’une source supplémentaire, et son année de mort a besoin d’une deuxième source.
+Des sources supplémentaires sont nécessaires : l'enseignant et ses écrits, ainsi que l'année de son décès provenant de sources secondaires.

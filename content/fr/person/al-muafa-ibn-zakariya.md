@@ -2,17 +2,11 @@
 id: person/al-muafa-ibn-zakariya
 lang: fr
 source_lang: en
-translation_of: ar@5e53910628645f8ab8faf303ac2a4a7c6c21f836
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-02
-  source: content/en/person/al-muafa-ibn-zakariya.md and localized fields from data/person/al-muafa-ibn-zakariya.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-muafa-ibn-zakariya.md}
 ---
-## Présentation
-Le qadi Abu'l-Faraj al-Mu'afa b. Zakariya al-Nahrawani ; juriste, littéraire, poète, versé dans tous les arts - il a tenu la magistrature de Bagdad, transmettant d'Abu'l-Qasim al-Baghawi, Abu Bakr Ibn Dawud, Yahya b. Sa'id et d'autres ; le qadi Abou'l-Tayyib al-Tabari le Shafi'i transmis de lui. {cite:wafayat-ayan}
+## Vue d'ensemble
+le juge Abu al-Faraj al-Mu'fi ibn Zakariya al-Nahrawani ; juriste, figure littéraire, poète, expert en toutes les arts — il a servi comme juge à Bagdad, citant Abu al-Qasim al-Baghawi, Abu Bakr ibn Dawud, Yahya ibn Sa'id et d'autres ; Le juge Abu al-Tayyib al-Tabari, dont al-Shafi'i est cité. {cite:wafayat-ayan}
 
-## Son standing
-Il a été dit : quand qadi Abu'l-Faraj assiste, toutes les sciences s'y rendent ; et dit : si un homme a légué un tiers de sa richesse au plus savant des gens, il doit aller à Abu'l-Faraj al-Mu'afa - digne de confiance et fiable dans la transmission ; Il a le Kitab al-jalis al-anis et d'autres œuvres ; Cheikh Abu Ishaq al-Shirazi le mentionne dans le Tabaqat al-fuqaha et le loue. {cite:wafayat-ayan}
+## Son statut
+Il a dit : Lorsque le juge Abu al-Faraj est apparu, tout le savoir était présent ; et il a dit : Si quelqu'un lègue un tiers de sa fortune au plus instruit, alors vous devez aller voir Abu al-Faraj al-Mu'affa — qui est digne de confiance et digne de confiance dans sa transmission ; le livre « Le Compagnon du Compagnon » et d'autres ouvrages ; et le cheikh Abu Ishaq al-Shirazi l'a mentionné parmi les juristes et l'a loué. {cite:wafayat-ayan}

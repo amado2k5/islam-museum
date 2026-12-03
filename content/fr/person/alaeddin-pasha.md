@@ -2,16 +2,10 @@
 id: person/alaeddin-pasha
 lang: fr
 source_lang: en
-translation_of: ar@e41220b825fdb58d6045c37560f37b6ed84692a0
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-23
-  source: content/en/person/alaeddin-pasha.md and localized fields from data/person/alaeddin-pasha.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/alaeddin-pasha.md}
 ---
 ## Résumé
-Alaeddin Pacha, fils d'Osman et frère du Sultan Orhan - un érudit de la charia et des lettres islamiques dans le récit d'al-Sallabi, et à l'origine de l'idée de la « nouvelle armée » : un corps permanent de captifs élevés sur la formation islamique, qu'Orhan a adopté et mis en œuvre {cite:dawlat-uthmaniyya-salabi p. 54-55}.
+Aladdin Ali bin Osman, frère du sultan Orhan. Al-Salabi mentionna qu'il était un érudit du droit et de l'éthique islamiques, et qu'il fut l'initiateur de l'idée de former une nouvelle armée (Yenigeri) lorsqu'il proposa à son frère la formation d'une armée régulière composée de prisonniers et de captifs qui recevraient une éducation islamique et seraient formés à la guerre. Orhan avait tendance à soutenir et à mettre en œuvre cette idée {cite:dawlat-uthmaniyya-salabi p. 54-55}.
 
-Le livre attribue l’ordre conjoint des frères du jeune État – sa justice et la formation continue de sa jeunesse – parmi les raisons pour lesquelles les Ottomans pourraient se relever des ruines d’Ankara {cite:dawlat-uthmaniyya-salabi p. 72}.
+Le livre relie le régime d'Orhan et son frère Aladdin, leurs compétences dans la gestion du nouvel État, l'administration de la justice et la formation continue comme facteurs ayant conduit à l'essor de l'État ottoman au milieu des ruines de la catastrophe d'Ankara {cite:dawlat-uthmaniyya-salabi p. 72}.

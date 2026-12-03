@@ -2,20 +2,14 @@
 id: person/al-mundhir-al-marur
 lang: fr
 source_lang: en
-translation_of: ar@f0e6441578ec1e21ac491cc93bba5d565c56238a
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-04
-  source: content/en/person/al-mundhir-al-marur.md and localized fields from data/person/al-mundhir-al-marur.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-mundhir-al-marur.md}
 ---
-## Présentation
-Al-Mundhir, intitulé al-Ma'rur, le dernier des rois du [[group/banu-lakhm|Banu Lakhm]] sur [[place/al-hira|al-Hira]]. Kisra a nommé un gouverneur persan sur al-Hira après [[person/iyas-ibn-qabisa|Iyas ibn Qabisa]], et en 632 de notre ère, la royauté est revenue au Banu Lakhm, et al-Mundhir al-Ma'rur a été nommé parmi eux. Son règne ne dépassait pas huit mois avant que Khalid ibn al-Walid ne vienne contre lui avec les armées des musulmans. {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}
+## Vue d'ensemble
+Al-Mundhir, surnommé Al-Ma'rour, le dernier roi [[group/banu-lakhm|Beni Lehem]] Ci-dessus [[place/al-hira|Confusion]]. Khosrow nomma alors la Perse gouverneur d'Al-Hira [[person/iyas-ibn-qabisa|Iyas bin Al-Qubaisa]] En 632 apr. J.-C., la monarchie revint aux Banu al-Khumm, et al-Mundhir al-Ma'rur fut nommé parmi eux. Son règne ne dura pas plus de huit mois avant que Khalid ibn al-Walid ne mène les forces musulmanes contre lui. {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}
 
-## Ce qui n'est pas présenté ici
-La conquête d'al-Hira et l'accord de Khalid avec son peuple sont en [[event/conquest-of-al-hira|la conquête d'al- Hira]].
+## Ce qui n'est pas montré ici
+Fatah Al-Hira et l'accord entre Khalid et son peuple dans [[event/conquest-of-al-hira|Clarifiez la confusion]].
 
 ## Pour les jeunes visiteurs
-Al-Mundhir al-Ma'rur était le dernier roi arabe d'al-Hira. Il a régné seulement huit mois avant l’arrivée de l’armée musulmane.
+Al-Mundhir al-Ma'rur fut le dernier roi arabe à al-Hirah. Il régna seulement huit mois avant l'arrivée de l'armée islamique.

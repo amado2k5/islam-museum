@@ -2,35 +2,29 @@
 id: person/al-shamunni
 lang: fr
 source_lang: en
-translation_of: ar@65c170dde4169e3667229661a809dff093dfab1c
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-15
-  source: content/en/person/al-shamunni.md and localized fields from data/person/al-shamunni.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-shamunni.md}
 ---
 ## Résumé
-Ahmad ibn Muhammad ibn Muhammad ibn Hasan ibn Ali al-Shumunni, Abu al-Abbas Taqi al-Din – d’origine Constantine, né à Alexandrie, élevé au Caire, Hanafi – était un érudit du hadith, commentateur coranique et grammairien décédé au Caire en 872 après l’Hégire (1468 après JC). {cite:al-aalam v.1 p.229} {cite:al-shifa-ilmiyya-shumunni p.6} Il a écrit [[work/muzil-al-khafa-an-alfaz-al-shifa|Muzil al-Khafa' an Alfaz al-Shifa']], le brillant imprimé sous le Qadi Iyad [[work/al-shifa-bi-tarif-huquq-al-mustafa|al-Shifa]]. {cite:al-shifa-ilmiyya-shumunni p.2}
+Ahmad ibn Muhammad ibn Muhammad ibn Hasan ibn Ali al-Shamni, Abu al-Abbas Taqi al-Din, descendant de Constantin, né à Alexandrie, né au Caire, Hanafi : érudit des hadiths et expert en grammaire tafsir, décédé au Caire en 872 h (1468 ap. J.-C.). {cite:al-aalam v.1 p.229} {cite:al-shifa-ilmiyya-shumunni p.6} Et il en est le propriétaire [[work/muzil-al-khafa-an-alfaz-al-shifa|Effaceur de mots guérisseurs]], notes de bas de page imprimées à la fin [[work/al-shifa-bi-tarif-huquq-al-mustafa|guérison]] Par le juge Iyad. {cite:al-shifa-ilmiyya-shumunni p.2}
 
-## Début de la vie et changement d'école
-Il est né à [[place/alexandria|Alexandrie]] dans les dix derniers jours de Ramadan 801 de l’hégire et a grandi au [[place/cairo|Caire]] ; le nom al-Shumunni fait référence à une ferme ou un village dans le Maghreb. {cite:al-shifa-ilmiyya-shumunni p.6} Il a d'abord étudié en tant que Maliki, puis est devenu un Hanafi, apparemment parce que [[person/al-bisati|al-Bisati]] avait préféré un camarade étudiant moins capable sur lui. {cite:al-shifa-ilmiyya-shumunni p.6}
+## Éducation et conversion en école Abu Hanifa
+Né le [[place/alexandria|Alexandrie]] dans les dix derniers jours du Ramadan de l'an 801 H, et il a grandi en [[place/cairo|Le Caire]], et est connue sous le nom de « Shamni » selon une ferme du Maghreb ou un village situé là-bas. {cite:al-shifa-ilmiyya-shumunni p.6} Il a d'abord étudié l'école de pensée malike, puis est passé à l'école hanafite. Il est mentionné que la raison était que [[person/al-bisati|Al-Basati]] Certains de ses amis venaient le voir. {cite:al-shifa-ilmiyya-shumunni p.6}
 
-## Apprentissage et enseignement
-Il excellait dans la jurisprudence, les deux types d'usul, l'arabe, la rhétorique (ma'ani et bayan), la logique, la morphologie, la géométrie, l'astronomie et l'arithmétique, a entendu des hadiths de plusieurs enseignants, et a étudié des parties du commentaire sur al-Iraqi *Alfiyya* avec le professeur propre du biographe, restant proche de lui. {cite:al-shifa-ilmiyya-shumunni p.6} La biographie raconte comment cet enseignant admirait sa réponse instantanée sur la raison pour laquelle le hadith "laissez-les créer un grain" se déplace comme il le fait du plus grand au plus petit : faire de belles choses est plus difficile, et le commandement est un défi d'incapacité, descendant ainsi du plus grand au moins adapté. {cite:al-shifa-ilmiyya-shumunni p.6} Il enseignait les sciences rationnelles sans cahier ni glose  ; deux savants perses le trouvèrent une fois enseignant le *Mutawwal* de mémoire, le discutèrent et ne purent le mutiler, et il leur dit qu'il l'avait enseigné douze fois sans le consulter. {cite:al-shifa-ilmiyya-shumunni p.6} Tant de gens en bénéficièrent que la plupart des savants d’Égypte, de toutes les écoles, devinrent ses élèves. {cite:al-shifa-ilmiyya-shumunni p.6} {cite:al-shifa-ilmiyya-shumunni p.7}
+## La science et son enseignement
+Il excellait en droit, en deux principes : arabe, signification, rhétorique, logique, morphologie, géométrie, morphologie et arithmétique. Il écoutait des hadiths d'un groupe de personnes et tirait des leçons des commentaires d'Alfiyya al-Iraqi et de ses collègues sous la biographie du cheikh. {cite:al-shifa-ilmiyya-shumunni p.6} La biographie raconte que son maître fut impressionné par sa réponse intuitive à la sagesse de monter dans le hadith « Qu'ils créent des atomes » du plus bas au plus haut, car il disait que corriger quelque chose est plus difficile, et que la matière est impossible, donc il est approprié de descendre du plus haut au plus bas. {cite:al-shifa-ilmiyya-shumunni p.6} Il lisait généralement « Al-Aqliyat » sans carnets ni notes de bas de page. La biographie raconte que deux érudits non arabes éminents l'ont trouvé en train de réciter « Al-Mutawwal » par mémorisation, alors il débattait sans fin, et il affirma l'avoir lu douze fois sans le lire. {cite:al-shifa-ilmiyya-shumunni p.6} Sa bonté se répandit si largement que la plupart des érudits égyptiens éminents issus de diverses écoles devinrent ses élèves. {cite:al-shifa-ilmiyya-shumunni p.6} {cite:al-shifa-ilmiyya-shumunni p.7}
 
-## Caractère
-La biographie l’appelle un imam savant, un sunnite de religion solide associé au soufisme, digne et joyeux, un amoureux du hadith et de son peuple, qui vivait dans une retraite dans le quartier de Jamaliyya. {cite:al-shifa-ilmiyya-shumunni p.6} {cite:al-shifa-ilmiyya-shumunni p.7} Qanibay al-Jarkasi le nomma prédicateur de son complexe funéraire et cheikh de ses soufis, et il s’y installa. Il ne se plia pas aux questions religieuses  : il rendit le cadeau d'un jeune homme d'une famille notable qui demanda son permis d'enseigner et refusa le permis, et il déclina la magistrature principale hanafite même lorsque le secrétaire confidentiel vint lui dire que le sultan descendrait à lui-même s'il n'acceptait pas. {cite:al-shifa-ilmiyya-shumunni p.7}
+## Sa biographie
+La biographie le décrit comme un imam sunnite, un érudit convaincu, affilié au soufisme, très noble, joyeux, aimant de hadith et de ses disciples, vivant dans un endroit isolé de Jamaliyah. {cite:al-shifa-ilmiyya-shumunni p.6} {cite:al-shifa-ilmiyya-shumunni p.7} Qanbay al-Jarkasi le nomma prédicateur du pays et cheikh des soufis là-bas, il y changea donc de poste. Il n'était pas religieux : il lui rendit un cadeau d'un jeune homme de la famille qui avait demandé la permission d'enseigner mais avait refusé. Il offrit la justice hanafite, mais il refusa, même après que le clerc secret vint lui dire que le sultan viendrait le voir s'il ne se conformait pas. {cite:al-shifa-ilmiyya-shumunni p.7}
 
-## Œuvres
-Ses œuvres comprennent *al-Munsif min al-Kalam ala Mughni Ibn Hisham*, un gloss sur *Mughni al-Labib* abrégé du gloss d'al-Damamini avec des ajouts ; *Muzil al-Khafa' an Alfaz al-Shifa'*, notes sur la lecture exacte des mots de *al-Shifa*, abrégés du commentaire de Burhan al-Halabi avec des suppléments ; et *Kamal al-Diraya fi Sharh al-Niqaya* sur la loi Hanafite. {cite:al-shifa-ilmiyya-shumunni p.6} {cite:al-aalam v.1 p.229} Le colophon de *Muzil al-Khafa'* dit qu'il l'a terminé dans les dix derniers jours de dhou al-qi‘da 847 de l’hégire. {cite:al-shifa-ilmiyya-shumunni p.696}
+## Ses œuvres
+Parmi ses livres figurent « Al-Munsif min al-Kalam 'ala Mughni Ibn Hisham », une marginalia sur « Mughni al-Labib », qu'il a résumée à partir de la marginalia Damamini et ajoutée « Mazil al-Khafa 'an Alfaz al-Shifa », un commentaire sur l'exactitude d'Alfaz al-Shifa, résumé à partir du commentaire d'al-Burhan al-Halabi et ajouté, ainsi que « Kamal al-Diraya fi Sharh al-Naqaya » dans la jurisprudence hanafite. {cite:al-shifa-ilmiyya-shumunni p.6} {cite:al-aalam v.1 p.229} En conclusion, « Muzayel al-Khafa » indique que ce travail fut achevé dans les dix derniers jours de Dhu al-Qi'dah en l'an 847 H. {cite:al-shifa-ilmiyya-shumunni p.696}
 
-## Mort
-Il est mort dans la nuit du dimanche 17 Dhu al-Hijja 872 de l’hégire dans son logement dans le complexe funéraire où il a prêché ; la prière a été dite pour lui à sa porte et il a été enterré là, laissant deux fils, une fille et mille dinars. {cite:al-shifa-ilmiyya-shumunni p.7}
+## Sa mort
+Il mourut le dimanche soir, le dix-septième jour de Dhu al-Hijjah, 872 H, à son domicile d'Al-Turba, où il devint sa fiancée. Les prières funéraires eurent lieu à la porte de la maison où il fut enterré. Il laissa derrière lui deux fils, une fille et mille dinars. {cite:al-shifa-ilmiyya-shumunni p.7}
 
 ## Pour les jeunes visiteurs
-Al-Shumunni était un érudit d'Alexandrie qui vivait au Caire. Il connaissait les livres difficiles par cœur et les enseignait sans notes, et il a écrit un petit guide qui explique comment lire les mots du livre *al-Shifa*, pour le rendre plus facile pour les étudiants.
+Al-Shamni était un érudit d'Alexandrie vivant au Caire, mémorisant des livres difficiles et les étudiant sans papier. Il écrivit de courts commentaires adaptant les mots du livre « Al-Shifa » pour les rendre plus faciles à lire pour les élèves.
 
-## Notes de recherche
-- Sa biographie dans l'impression Dar al-Kutub al-Ilmiyya de *al-Shifa* (p. 6–7) est, par sa note en bas de page, tirée de *al-Badr al-Tali'* comme tirée de *al-Daw' al-Lami'* ; le biographe original parle à la première personne ("notre shaykh", "j'ai assisté à beaucoup de ses leçons").
+## Note aux chercheurs
+- Sa biographie dans l'édition de Dar al-Kutub al-Ilmiyya al-Shifa (pp. 6–7) est citée comme note de bas de page tirée de « Al-Badr al-Tali » al-Muntakhab min al-Daw' al-Lami ; et la biographie originale utilise des pronoms à la première personne (« Sheikhna », « J'ai assisté à beaucoup de ses leçons »).

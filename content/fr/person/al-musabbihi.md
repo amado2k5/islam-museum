@@ -2,17 +2,11 @@
 id: person/al-musabbihi
 lang: fr
 source_lang: en
-translation_of: ar@07252d8ce4dff6ff9517e487f68a171cbbf6c1b6
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-05
-  source: content/en/person/al-musabbihi.md and localized fields from data/person/al-musabbihi.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-musabbihi.md}
 ---
-## Présentation
-L'émir al-Mukhtar 'Izz al-Mulk Muhammad b. 'Ubaydallah b. al-Qasim b. Ahmad al-Musabbihi, katib ; il était au service d'al-Hakim bi-Amr Allah, seigneur de l'Égypte, en 397 et dirigeait le diwan de l'arrangement. {cite:wafayat-ayan}
+## Vue d'ensemble
+L'émir Mukhtar fut un honneur pour le roi Muhammad ibn Ubayd Allah ibn al-Qasim ibn Ahmad al-Masbahi, un scribe ; il servit le sage Amr Allah, seigneur d'Égypte, en 397 et dirigea le Diwan al-Artijar. {cite:wafayat-ayan}
 
-## Son histoire
-L'historien - auteur du grand Tarikh sur les affaires de l'Égypte : ses gouverneurs, les émirs, les savants et les califes, ses marchés, les majalis et les prix, dans treize mille folios dont la substance rend tout le reste dispensable ; Ses autres œuvres comprennent al-Talwih, al-Tasrih, al-Gharq, al-Sharq, al-Ta'am, al-Idam, Darak al-baghya, Qisas al-anbiya, al-Mafatiha, al-Manakiha et al-Amthila li'l-duwal al-muqbila  ; il a élu son père en tant que chef. {cite:wafayat-ayan}
+## Histoire
+Historien — auteur d'une grande histoire des affaires égyptiennes : souverains, princes, érudits et califes, ses marchés, territoires et prix, en treize mille pages dont le contenu rend tout le reste superflu ; d'autres œuvres incluent Al-Tawih, Al-Tasiriyah, le naufrage, l'Est, la nourriture, l'Idam, la gendarmerie, la punition des Prophètes, la Mafatihah, le mariage, et des exemples des fonctions suivantes ; son père reçut également le titre de Qaed Ubayd Allah en vers. {cite:wafayat-ayan}

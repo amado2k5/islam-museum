@@ -2,26 +2,20 @@
 id: person/al-nasir-ibn-alnas
 lang: fr
 source_lang: en
-translation_of: ar@330abf64020960cc71d92cbb2f5cbc79e5818ab6
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-08
-  source: content/en/person/al-nasir-ibn-alnas.md and localized fields from data/person/al-nasir-ibn-alnas.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-nasir-ibn-alnas.md}
 ---
-## Présentation
-Al-Nasir ibn Alnas al-Hammadi, un roi de la maison Hammadi dans le centre du Maghreb et Ifriqiya. Ibn Khaldoun le décrit comme le plus grand des rois de cet État. Il prit la citadelle et Bejaia, puis l'Ifriqiya. {cite:tarikh-ibn-khaldun-ibar}
+## Résumé
+Al-Nasir bin Alnas Al-Hammadi était un roi issu de la famille Hammad du Maghreb central et de l'Ifriqiya. Ibn Khaldun le décrivit comme le plus grand roi du pays. Il régna sur la forteresse et Bejaia, puis captura l'Ifriqiya. {cite:tarikh-ibn-khaldun-ibar}
 
-## Son règne
-Il chassa le fils d'al-Mu'izz ibn Badis hors d'Ifriqiya, et Kairouan et al-Mahdiyya vinrent sous lui. Il a construit à Kairouan une maison connue sous le nom de Nasiriyya. {cite:tarikh-ibn-khaldun-ibar}
+## Sagesse
+Il expulsa le fils d'al-Mu'izz, ibn Badis, d'Ifriqiya, et Kairouan ainsi que Mahdia étaient liés à lui. Il fit construire une maison à Kairouan connue sous le nom de Nasiriyah. {cite:tarikh-ibn-khaldun-ibar}
 
-Ibn Khaldoun raconte qu'il a conquis les savants et les justes, et qu'il s'est tourné de la doctrine chiite vers les doctrines du peuple de la Sunna, alors il a donné la khutba pour le calife abbasside. Il combattit ensuite les Arabes Hilali, et son pouvoir grandit jusqu'à ce qu'il soit le roi d'Ifriqiya et le Maghrib central ensemble. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun mentionna qu'il attirait des érudits et des gens justes, et qu'il passa de la secte chiite à la secte sunnite, s'adressant ainsi au calife abbasside. Il combattit ensuite contre les Hilali arabes et renforça son pouvoir jusqu'à devenir roi de toute l'Ifriqiya et du Maghreb. {cite:tarikh-ibn-khaldun-ibar}
 
-## Ibn Jahhaf
-Ibn Khaldoun raconte qu'Ibn Jahhaf, le juge de Valence, est venu à lui, et al-Nasir l'a honoré. {cite:tarikh-ibn-khaldun-ibar}
+## Ibn Juhaf
+Ibn Khaldun raconta qu'Ibn Juhaf, un juge valencien, vint le voir, et qu'Al-Nasir le respectait. {cite:tarikh-ibn-khaldun-ibar}
 
-## Notes pour les chercheurs
-- Le matériel provient de "al-Ibar" d'Ibn Khaldoun (pp. 1647-1649). Les données n'ont pas de date de naissance, de décès ou de règne, qui nécessitent une source supplémentaire.
-- Les jugements y sont attribués à Ibn Khaldoun.
+## Note aux chercheurs
+- Cet article est tiré de « Al-Ibar » d'Ibn Khaldun (pp. 1647-1649), et il n'y a ni naissance, ni décès, ni année de gouvernement dans les données : cet article nécessite des sources supplémentaires.
+- La décision mentionnée est attribuée à Ibn Khaldun.

@@ -2,22 +2,16 @@
 id: person/al-muayyad
 lang: fr
 source_lang: en
-translation_of: ar@3c654b702e9a15d31e9e3ee15e50338a8514516b
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-02
-  source: content/en/person/al-muayyad.md and localized fields from data/person/al-muayyad.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-muayyad.md}
 ---
-## Présentation
-Al-Mu'ayyad ibn al-Mutawakkil, frère d'al-Mu'tazz, et le troisième que al-MutawakKil a nommé pour le califat. {cite:tarikh-khulafa-minhaj-1434 p. 543,558}
+## Vue d'ensemble
+Al-Mu'ayyad ibn al-Mutawakkil, frère d'al-Mu'tazz, et le troisième nommé al-Mutawakkil selon le califat. {cite:tarikh-khulafa-minhaj-1434 p. 543,558}
 
-## Déposition et mort
-Selon al-Suyuti, al-Mu'tazz l'a déposé de la succession à Rajab, l'a battu et enchaîné, et il est mort quelques jours plus tard. Al-Mu'tazz craignait que l'on dise qu'il l'avait tué, alors il a amené les juges pour le voir, et il n'y avait aucune marque sur lui. {cite:tarikh-khulafa-minhaj-1434 p. 543,558}
+## Renvoi et décès
+Selon Al-Suyuti, Al-Mu'tazz le retira des héritiers de Rajab, le battit et le liogna, et il mourut quelques jours plus tard. Al-Mu'tazz craignait d'être accusé de l'avoir tué, alors il convoqua un juge pour le rencontrer, et il n'y eut aucune trace de lui. {cite:tarikh-khulafa-minhaj-1434 p. 543,558}
 
-Selon al-Mas'udi, al-Mu'tazz l'a emprisonné lui et son frère Abu Ahmad quand il lui est parvenu qu'il complotait contre lui. Il a été battu quarante coups jusqu'à ce qu'il accepte de se déposer, et il a été amené mort jeudi, huit jours avant la fin de Rajab 252 de l’hégire. On dit qu'il a été enveloppé dans une couette empoisonnée et ses deux extrémités ont été attachées jusqu'à sa mort. {cite:muruj-al-dhahab p. 551}
+Selon Al-Mas'udi, Al-Mu'tazz l'emprisonna ainsi que son frère Abu Ahmad après avoir appris qu'il conspirait contre lui. Il le frappa quarante fois jusqu'à ce qu'il accepte de confesser, et il fut sauvé jeudi, huit jours avant la fin de Rajab 252 H. On raconte qu'il fut enveloppé dans un tissu empoisonné et ligoté dans ses membres jusqu'à sa mort. {cite:muruj-al-dhahab p. 551}
 
-## Notes pour les chercheurs
-- Les deux comptes diffèrent sur la cause du décès ; le second est donné avec "il est dit", de sorte qu'il n'est pas déclaré comme certain.
+## Note aux chercheurs
+- Ces deux histoires diffèrent quant à la cause du décès ; la seconde est donnée avec l'expression « dit », donc elle n'est pas mentionnée comme quelque chose de certain.

@@ -2,19 +2,13 @@
 id: person/al-zabba-bint-amr
 lang: fr
 source_lang: en
-translation_of: ar@5a74c5c6d24493ee2ba8da48a655c028c95cf597
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-21
-  source: content/en/person/al-zabba-bint-amr.md and localized fields from data/person/al-zabba-bint-amr.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-zabba-bint-amr.md}
 ---
-## Présentation
-Al-Zabba' fille d'Amr ibn Zarb ibn Hassan ibn Udhayna, une reine qui a régné après son père. Le royaume de son père s'étendait des parties orientales de la Syrie jusqu'à l'Euphrate pour le compte des Byzantins, et sa maison se trouvait dans le détroit entre al-Khanuqa et Qarqisiya. {cite:muruj-al-dhahab p.409-412}
+## Vue d'ensemble
+Al-Zabbah était la fille d'Amr ibn Zarb ibn Hasan ibn 'Adina, la reine régnante après son père. Le royaume de son père s'étendait de l'est de la Syrie jusqu'à l'Euphrate au nom des Byzantins, et sa demeure se trouvait dans les détroits de Khanqa et Qarqisiya. {cite:muruj-al-dhahab p.409-412}
 
-## Son histoire avec Jadhima
-Elle a fait la volonté de Jadhima jusqu'à ce qu'il le tue. Puis Qasir entra chez elle dans un coffre porté sur un chameau, d'un tunnel qu'il avait creusé sous son lit, et sortit vers elle avec son épée tirée. {cite:muruj-al-dhahab p.409-412}
+## Son histoire avec leur grand-père
+Il faisait en sorte que leur grand-père le regrettait jusqu'à ce qu'il le tue. Puis le palais vint à lui dans une boîte qu'il portait sur un chameau, depuis un tunnel creusé sous son lit, et il sortit vers lui avec une épée dégainée. {cite:muruj-al-dhahab p.409-412}
 
-Al-Mas'udi dit que certains ont dit qu'elle a sucé son anneau, qui avait un poison qui agit dans l'heure, et a dit : "Par ma main, pas par la main d'Amr." La ville a été ruinée et les enfants emmenés captifs. {cite:muruj-al-dhahab p.409-412}
+Al-Masoudi a dit que certaines personnes ont dit qu'il avait sucé sa bague, qui contenait un poison qui a agi en moins d'une heure, et ont dit : « Avec ma main, pas celle d'Amr. » La ville a été détruite et les enfants ont été arrêtés. {cite:muruj-al-dhahab p.409-412}

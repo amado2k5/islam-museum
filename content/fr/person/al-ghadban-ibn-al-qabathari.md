@@ -2,19 +2,15 @@
 id: person/al-ghadban-ibn-al-qabathari
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-ghadban-ibn-al-qabathari.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-ghadban-ibn-al-qabathari.md}
 ---
-## Présentation
-Al-Ghadban ibn al-Qabathari al-Shaybani, notable des Banu Shayban et homme de Koufa. {cite:muruj-al-dhahab p.137-141}
+## Vue d'ensemble
+Al-Ghadban ibn al-Qubthari al-Shaybani, l'un des Banu Shayban éminents et un homme originaire de Koufa. {cite:muruj-al-dhahab p.137-141}
 
-## Avec al-Hajjaj
-Al-Mas’udi rapporte que, lorsque [[person/al-hajjaj-ibn-yusuf|al-Hajjaj]] entra en fonction, il se leva comme prédicateur dans la mosquée et appela à l’affronter en chemin et à le tuer, disant que cela ne compterait pas comme une destitution. {cite:muruj-al-dhahab p.137-141}
+## Avec les pèlerins
+Al-Masoudi raconte que lorsque [[person/al-hajjaj-ibn-yusuf|Pèlerins]] Il prit ses fonctions, se tint comme prédicateur dans la mosquée, appela à l'opposition sur la route et le tua, affirmant que cela ne comptait pas comme son renvoi. {cite:muruj-al-dhahab p.137-141}
 
-On dit que c’est lui qui dit à Abd al-Rahman ibn al-Ash’ath : « Prends ton repas du matin avec al-Hajjaj avant qu’il ne prenne son repas du soir avec toi. » {cite:muruj-al-dhahab p.137-141}
+On raconte que c'est lui qui dit à Abd al-Rahman ibn al-Ash'ath : « Mange avec les pèlerins avant qu'ils ne dînent avec toi. » {cite:muruj-al-dhahab p.137-141}
 
-Al-Hajjaj l’emprisonna trois ans, jusqu’à avoir besoin de son esprit grossier pour une lettre d’Abd al-Malik sur les qualités des esclaves. Il le libéra ensuite après l’affaire de la coupole verte de Wasit. {cite:muruj-al-dhahab p.137-141}
+Al-Hajjaj l'emprisonna pendant trois ans jusqu'à ce qu'il ait besoin de ses renseignements bruts pour le traité d'Abd al-Malik sur les qualités des esclaves. Il fut ensuite libéré après l'affaire du Dôme Vert au milieu. {cite:muruj-al-dhahab p.137-141}

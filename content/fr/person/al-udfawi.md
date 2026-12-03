@@ -2,16 +2,10 @@
 id: person/al-udfawi
 lang: fr
 source_lang: en
-translation_of: ar@94260dd55f4d334ec3510312f71f778b478e12c3
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-19
-  source: content/en/person/al-udfawi.md and localized fields from data/person/al-udfawi.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-udfawi.md}
 ---
-## Présentation
-Ja'far ibn Tha'lab ibn Ja'far al-Udfawi, Abu al-Fadl Kamal al-Din, était un historien versé dans les lettres, le fiqh, la loi de l'héritage et de la musique. Né à Edfou en Haute-Égypte, il étudia à Qus et au Caire et mourut au Caire en 748 après l'Hégire (1347 après JC) après son retour du pèlerinage. {cite:al-aalam v.2 p.122}
+## Résumé
+Ja'far ibn Tha'lab ibn Ja'far al-Adfawi, Abu al-Fadl Kamal al-Din : Historien, connaissant la littérature, la jurisprudence, le droit des successions et la musique. Il naquit à Adfu, en Haute-Égypte, étudia à Qus et au Caire, et mourut au Caire en 748 h (1347 ap. J.-C.) après son retour du Hajj. {cite:al-aalam v.2 p.122}
 
-Ses œuvres comprennent al-Tali' al-Sa'id al-Jami' li-Asma' Nujaba' al-Sa'id, biographies des hommes de son temps ; al-Badr al-Safir wa-Tuhfat al-Musafir en deux volumes écrits en 790 de l’hégire sur les hommes du septième siècle Hijri ; al-Imta' bi-Ahkam al-Sama' ; et Fara'id al-Fawa'id sur l'héritage, en plus du verset et de la prose. {cite:al-aalam v.2 p.122}
+Il écrivit « Al-Tali' Al-Sa'id Al-Jami' li Asma' Nojaba' Al-Sa'id », dans lequel il rédigea des biographies d'hommes de son époque, et « Al-Badr Al-Safir wa Tuhfat Al-Musafir » en deux volumes écrits en 790 H, où il rédigea des biographies de plusieurs hommes du VIIe siècle H, ainsi que « Al-Imta' bi Ahkam al-Sama » et « Fara'id al-Fawa'id » en sciences de l'héritage. Il écrivit également de la poésie et de la prose. {cite:al-aalam v.2 p.122}

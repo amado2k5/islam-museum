@@ -2,23 +2,17 @@
 id: person/al-saib-ibn-al-harith
 lang: fr
 source_lang: en
-translation_of: ar@d89b2737cf2eaaa7cb783a33e5bf89e4dd1cc4ba
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-13
-  source: content/en/person/al-saib-ibn-al-harith.md and localized fields from data/person/al-saib-ibn-al-harith.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-saib-ibn-al-harith.md}
 ---
 ## Résumé
-De Banu Sahm ; il a émigré en Abyssinie, a été blessé à al-Ta'if avec le Prophète, et a été tué le jour de Fihl dans le califat d'Omar - ou il est dit qu'il a été tué à Khaybar, une question de doute. {cite:ibn-hisham-saqqa 4/8}
+De Banu Sahm, il migra en Abyssinie et fut blessé à Taïf avec le Prophète et tué le jour de Fahl durant le califat d'Umar ; on dit aussi qu'il fut tué le jour de Khaybar et que cela reste douteux. {cite:ibn-hisham-saqqa 4/8}
 
-## Dans le chapitre des émigrés abyssins
-Ibn Ishaq le nomme parmi les Banu Sahm, disant qu'il a été blessé à al-Ta'if avec le Prophète et tué le jour de Fihl dans le califat d'Umar ibn al-Khattab. {cite:ibn-hisham-saqqa 4/8} Il ajoute qu'il a été tué à Khaybar, et que c'est une question de doute. {cite:ibn-hisham-saqqa 4/8} La note des éditeurs mentionne que Fihl est un endroit en Syrie où les musulmans ont combattu les Romains un an après la conquête de Damas (p. 8).
+## Dans le chapitre des émigrants abyssiniens
+Ibn Ishaq le mentionna dans Banu Sahm et dit qu'il fut blessé à Ta'if avec le Prophète et tué le jour même où il fut nommé calife durant le califat d'Umar ibn al-Khattab. {cite:ibn-hisham-saqqa 4/8} Il ajouta ensuite qu'il avait été dit : « Il avait été tué le jour de Khaybar, et a dit que c'était quelque chose de douteux. » {cite:ibn-hisham-saqqa 4/8} Les notes de bas de page des enquêteurs mentionnent que Fahla était un lieu du Levant où une bataille entre musulmans et Romains eut lieu un an après la conquête de Damas (p. 8).
 
 ## Tribu
-Il appartient, selon Ibn Ishaq, à [[group/banu-sahm|Banu Sahm]] {cite:ibn-hisham-saqqa 4/8}
+Selon Ibn Ishaq, elle est associée à [[group/banu-sahm|Bani Sahm]] {cite:ibn-hisham-saqqa 4/8}
 
 ## Notes de source et marqueurs de doute
-- Ibn Ishaq a dit  : « et il est dit  : il a été tué à Khaybar – c’est douteux  » (p. 8). Note du musée : Khaybar précède al-Ta'if, donc les deux rapports ne peuvent pas se tenir ensemble avec sa blessure à al-Ta'if ; le livre laisse le doute non résolu.
+- Ibn Ishaq déclara : « On dit : Il fut tué le jour de Khaybar, et il y a un doute à son sujet » (p. 8). Note d'Al-Mathaf : Khaybar avant Taïf, donc les deux récits ne coexistent pas avec sa critique dans Taïf ; ce livre ne laisse aucun doute sans préférence.
