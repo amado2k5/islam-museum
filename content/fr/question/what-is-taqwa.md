@@ -2,17 +2,17 @@
 id: question/what-is-taqwa
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/question/what-is-taqwa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/question/what-is-taqwa.md}
 ---
 
-## Réponse courte
-Taqwa, c'est lorsqu'un serviteur place entre lui et ce qu'il craint et redoute un bouclier qui le protège de cela. C'est une signification que le Coran répète lorsqu'il ordonne l'adoration.
+## La réponse courte
+Une réunion est lorsqu'un serviteur place un bouclier entre lui et ce qu'il craint pour le protéger. C'est le sens que le Coran répète lorsqu'il ordonne l'adoration.
 
-## Réponse détaillée
-Taqwa, dans la langue et dans la loi islamique, est lorsqu'une personne place un bouclier entre elle et ce qu'elle redoute. En islam, c'est la crainte de Dieu et l'obéissance envers Lui, comme l' [[concept/taqwa|énonce l'entrée que Taqwa]] énonce.
-Le Coran relie le jeûne au taqwa dans [[passage/quran-2-183|Al-Baqara 183]], donc le jeûne compte parmi les moyens de taqwa, comme l'indique l'entrée [[practice/sawm-ramadan|Jeûne du Ramadan]].
-C'est un sens à partir duquel de nombreuses qualités morales et actes de culte se ramifient. L'entrée [[concept/iman|Iman]] explique son lien avec la croyance.
+## Réponses détaillées
+La piété, dans la langue et la loi islamiques, c'est lorsque quelqu'un place un bouclier entre lui et ce qu'on craint. En islam, c'est la crainte de Dieu et l'obéissance envers Lui, comme une porte d'entrée [[concept/taqwa|piété]] Ça marche.
+Le Coran lie le jeûne à la piété dans [[passage/quran-2-183|Al-Baqarah 183]] Par conséquent, le jeûne est considéré comme un moyen de piété, tout comme dans l'introduction [[practice/sawm-ramadan|Jeûne pendant le Ramadan]] Ça marche.
+C'est le sens d'où proviennent de nombreuses qualités morales et actes de culte. Introduction [[concept/iman|Foi]] Cela explique son lien avec la croyance.
 
-## Non couvert ici
-Les détails et les désaccords sont ajoutés dans les entrées associées.
+## Ce qui n'est pas mentionné ici
+Les détails et incohérences sont ajoutés dans l'entrée correspondante.

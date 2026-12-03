@@ -2,8 +2,8 @@
 id: source/nazarat-fi-al-tajdid-azhar
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/source/nazarat-fi-al-tajdid-azhar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/source/nazarat-fi-al-tajdid-azhar.md}
 ---
 ## Vue d'ensemble
-Un livre du Dr Abbas Shuman, adjoint d'al-Azhar al-Sharif, dans la série scientifique de l'Académie de recherche islamique (année 49, 1439/2018), 544 pages. Il rassemble des articles de presse qu'il a publiés sur le renouveau de la pensée islamique : entrées théoriques sur sa nature et ses contrôles, puis les questions de culte, de famille, de transactions, de droits des non-musulmans et d'extrémisme, ainsi que du fiqh de la gouvernance. Les numéros de page cités sont ceux du fichier PDF ; la page imprimée en est une de moins.
+Le livre du Dr Abbas Shoman, adjoint d'Al-Azhar Al-Sharif, fait partie de la série scientifique de l'Académie de recherche islamique (année 49, 1439 H / 2018 ap. J.-C.), avec 544 pages ; ce livre rassemble des articles publiés par l'auteur dans des journaux sur les réformes de la pensée islamique : une approche théorique de son essence et de sa régulation, puis les questions relatives au culte, à la famille, aux transactions, aux droits des non-musulmans, à l'extrémisme et à la jurisprudence politique de la charia. Le numéro de page cité correspond à la page PDF, et la page imprimée est une page de moins.

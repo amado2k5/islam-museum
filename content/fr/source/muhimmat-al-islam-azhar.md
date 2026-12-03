@@ -2,8 +2,8 @@
 id: source/muhimmat-al-islam-azhar
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/source/muhimmat-al-islam-azhar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/source/muhimmat-al-islam-azhar.md}
 ---
 ## Vue d'ensemble
-Le livre de Muhammad Farid Wajdi (décédé en 1373/1954) sur la mission de la religion islamique dans le monde, dans la série scientifique de l'Académie de recherche islamique d'al-Azhar sous la supervision du secrétaire général de l'Académie ; avec une introduction du Dr Muhammad Rajab al-Bayumi et trois sections : la mission de l'islam dans le monde, la déclaration de fraternité générale entre les peuples et l'idéal dans la construction de la nation. Dépôt n° 2017/27848 {cite:muhimmat-al-islam-azhar}.
+Un livre du professeur Muhammad Farid Wajdi (décédé en 1373 h / 1954 ap. J.-C.) sur la mission de l'islam dans le monde, dans le cadre de la série scientifique de l'Académie de recherche islamique d'Al-Azhar sous la supervision du secrétaire général de l'Académie ; ce livre comprend une introduction du professeur Dr Muhammad Rajab Al-Bayoumi, ainsi que trois chapitres : Missions islamiques dans le monde, déclaration d'unité générale entre les nations et idéaux dans la construction nationale. Numéro de dépôt 2017/27848 {cite:muhimmat-al-islam-azhar}.
