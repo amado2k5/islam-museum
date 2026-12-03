@@ -2,10 +2,11 @@
 id: place/tokat
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/tokat.md}
 ---
 ## Overview
-Tokat is a place recorded in the German gazetteer. It did not turn up in the first two volumes of Yaqut's Mu'jam al-buldan, so this page keeps to what the iDAI.gazetteer records.
+Tukat is a registered place in the German register. It did not appear in the first two volumes of Jacob's book "The Council of Nations," so this page preserves what iDAI.gazetteer records.
 
 ## In the iDAI.gazetteer
-The iDAI.gazetteer lists this place under no. 2097021 with the preferred name «Tokat», classed as a populated place; its parent in the hierarchy is «Tokat (Provinz)» (an administrative unit). Among its recorded names are «Toqat», «Dazimon» and «Tukat» and the Arabic-script form «توقات». It links the place to GeoNames no. 738743, GND no. 4273162-8 and Pleiades no. 857105. {cite:idai-gazetteer 2097021}
+The iDAI.gazetteer lists this place under the number 2097021 with the preferred name 'Tuwkat', classified as a populated place; the parent name in the hierarchy is 'Tukat (Provins)' (administrative unit). Among its registered names are 'Tuwkat', 'Dazimon', 'Tuqat', and the Arabic form 'Tuwkat'. The place is linked to geographical names number 738743, GND number 4273162-8, and Pleiades number 857105. {cite:idai-gazetteer 2097021}
