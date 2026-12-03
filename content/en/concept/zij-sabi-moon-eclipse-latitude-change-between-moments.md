@@ -2,10 +2,11 @@
 id: concept/zij-sabi-moon-eclipse-latitude-change-between-moments
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-moon-eclipse-latitude-change-between-moments.md}
 ---
-## The half-sixth correction
-A half-sixth of the fall minutes is added to them and the result subtracted from the latitude motion at the time of opposition, giving the Moon's latitude at the absolute start of the eclipse. The same minutes with a half-sixth added are then placed on the latitude motion to give the latitude at the absolute end. The procedure adjusts the latitude across the two moments. {cite:zij-sabi-nallino-byblion pp.152-153}
+## Koreksi Keenam
+Tambahkan seperenam menit musim gugur dan kurangi hasil dari gerakan lintang pada saat oposisi, menghasilkan lebar bulan di awal gerhana mutlak. Kemudian menit yang sama ditambahkan dengan setengah keenam ditambahkan pada gerakan lintang untuk mendapatkan lintang di ujung mutlak. Proses ini menyesuaikan lintang selama dua momen. {cite:zij-sabi-nallino-byblion pp.152-153}
 
-## A note on the wording
-The phrase for the half-sixth recurs on page 153 with some disturbance, and the structure is reported as read from the context. {cite:zij-sabi-nallino-byblion p.153}
+## Catatan tentang Draft
+Frasa "setengah keenam" diulang di halaman 153 dengan sedikit gangguan, dan strukturnya dilaporkan seperti yang saya baca dari konteks. {cite:zij-sabi-nallino-byblion p.153}

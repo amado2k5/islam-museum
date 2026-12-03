@@ -2,17 +2,18 @@
 id: concept/zarnab
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zarnab.md}
 ---
 
 ## Nature and selection
-Nature: fine round stems, between the thickness of a needle and of a pen, black to yellowish, with little taste and little smell; the little smell it has is citron-like and fragrant. Its power is that of jawzabwa, but a little finer, and it is said to stand in for cinnamon. {cite:canon-ibn-sina-print-v1 p.462}
-Temperament: hot and dry in the second degree. {cite:canon-ibn-sina-print-v1 p.462}
+Alam: Batang bulat halus, antara ketebalan jarum dan pena, hitam hingga kuning, dengan rasa yang sedikit dan aroma ringan; aroma yang sedikit menyerupai jeruk dan harum. Kekuatannya mirip josebo, tetapi sedikit lebih lembut, dan dikatakan mewakili kayu manis. {cite:canon-ibn-sina-print-v1 p.462}
+Temperamen: Panas dan kering pada tingkat kedua. {cite:canon-ibn-sina-print-v1 p.462}
 
-## Actions
-Actions: it has astringency and dissolves winds. {cite:canon-ibn-sina-print-v1 p.462}
+## Kata kerja dan Properti
+Kata kerja: Memiliki gripper dan melarutkan angin. {cite:canon-ibn-sina-print-v1 p.462}
 
 ## Uses by organ
-Head organs: snuffed with water, and with rose oil for cold headache. {cite:canon-ibn-sina-print-v1 p.462}
-Digestion organs: it helps the cold liver and stomach, a very clear benefit. {cite:canon-ibn-sina-print-v1 p.462}
-Excretory organs: it binds the belly, as is said. {cite:canon-ibn-sina-print-v1 p.462}
+Organ kepala: Obat ini dicairkan dengan air dan minyak mawar untuk mengobati sakit kepala dingin. {cite:canon-ibn-sina-print-v1 p.462}
+Organ pencernaan: Dingin membantu hati dan lambung, yang merupakan manfaat yang sangat jelas. {cite:canon-ibn-sina-print-v1 p.462}
+Ekskresi: Perut terhubung, seperti yang telah dikatakan. {cite:canon-ibn-sina-print-v1 p.462}

@@ -2,11 +2,12 @@
 id: event/abdallah-ibn-bistam-asks-al-hadi-to-free-ali-ibn-al-rabi-and-is-refused-294
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/abdallah-ibn-bistam-asks-al-hadi-to-free-ali-ibn-al-rabi-and-is-refused-294.md}
 ---
 
 ## Overview
-After the prisoners reached Najran, Ibn Bistam hoped to free Ali ibn al-Rabi' and asked al-Hadi to give him up. Al-Hadi refused, calling him a troublemaker. The narrator says Ibn Bistam did not ask out of affection for him.
+Setelah para tawanan tiba di Najran, Ibn Bastam berharap membebaskan Ali ibn al-Rabi' dan meminta al-Hadi untuk menyerahkannya. al-Hadi menolak, menggambarkannya sebagai pembuat onar. Narator mengatakan bahwa Ibn Bastam tidak memintanya karena kasih sayang kepadanya.
 
 ## Detail
-The book says that when the prisoners reached Najran, Ibn Bistam hoped to free Ali ibn al-Rabi'. He went to al-Hadi and asked him to give Ali to him and release him from prison. Al-Hadi disliked this and told him Ali was a troublemaker and one of those called war on religion and the ruin of the Muslims. The narrator says Ibn Bistam's request was not from love for Ali nor from pity, but from a wish to gain Ali as a client to some extent.
+Buku ini mengatakan bahwa ketika para tawanan tiba di Najran, Ibn Bastam berharap membebaskan Ali ibn al-Rabi'. Ia pergi kepada al-Hadi dan memintanya menyerahkan Ali kepadanya dan membebaskannya dari penjara. Al-Hadi tidak terkesan dengan hal ini dan mengatakan bahwa Ali adalah pembuat onar dan salah satu yang menyebut perang terhadap agama serta penghancuran umat Islam. Narator mengatakan bahwa permintaan Ibn Bastam bukan karena cinta atau belas kasihan kepada Ali, melainkan karena keinginan untuk memenangkan hati Ali sebagai semacam agen.

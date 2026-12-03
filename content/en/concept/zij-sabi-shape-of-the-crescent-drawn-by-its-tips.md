@@ -2,10 +2,11 @@
 id: concept/zij-sabi-shape-of-the-crescent-drawn-by-its-tips
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-shape-of-the-crescent-drawn-by-its-tips.md}
 ---
-## Summary
-Al-Battani describes how to draw the crescent as it is seen: the evenness of its two tips, their tilt from the zodiac belt, and the amount of light. One draws the Moon's circle and the lit part within it according to the distance from the Sun in parts, and finds the tilt of the two tips against the line of equinox. {cite:zij-sabi-nallino-byblion p.135}.
+## Ringkasan
+Al-Battani menjelaskan cara menggambar bulan sabit sesuai pandangannya: stabilitas ujungnya, kemiringannya dari sabuk zodiak, dan jumlah cahaya. Ia menggambar bulan dan bagian yang bercahaya di dalamnya sesuai jarak dari matahari pada beberapa bagian, dan menemukan kemiringan kedua ujung sepanjang ekuinoks. {cite:zij-sabi-nallino-byblion p.135}.
 
-## The guide lines
-He divides the circle by two diameters and draws perpendicular lines from the horizon; the point the crescent reaches is fixed where these lines meet the circumference, and the amount of light is read at each count of parts. {cite:zij-sabi-nallino-byblion p.136}.
+## Pedoman
+Lingkaran dibagi oleh dua diagonal dan garis vertikal digambar dari cakrawala; titik yang dicapai bulan sabit tetap di tempat garis-garis ini bertemu dengan lautan, dan jumlah cahaya dibaca pada setiap hitungan bagian. {cite:zij-sabi-nallino-byblion p.136}.

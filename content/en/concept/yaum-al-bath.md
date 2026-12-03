@@ -2,7 +2,8 @@
 id: concept/yaum-al-bath
 lang: en
 source_lang: ar
-translators: [Devin (SWE-2 Flash), draft translation]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/yaum-al-bath.md}
 ---
-## Summary
-The Day of Resurrection is mentioned in Qur'an and Sunnah as the day God raises creation from their graves for reckoning — a sign of the Hour and a day of indescribable terror. It includes events beyond imagination: the blowing of the Trumpet, the emergence of people from their graves, their gathering to the Gathering Place, and their presentation for reckoning.
+## Ringkasan
+Hari Kebangkitan disebutkan dalam Al-Qur'an dan Sunnah: hari ketika Allah membangkitkan makhluk dari kubur mereka untuk dihitung. Hari ini disebut sebagai salah satu tanda Jam, dan mengandung ketakutan yang tak terlukiskan, dan bahwa Allah akan membangkitkan mereka yang di kubur sama seperti Dia membangkitkan mereka yang di bumi. Disebutkan bahwa Hari Kebangkitan adalah salah satu tanda besar Jam itu, dan bahwa hari ini mengandung peristiwa yang tak terbayangkan: tiupan terompet, kemunculan manusia dari kubur, pengumpulan mereka menuju Hari Kebangkitan, dan penyampaian mereka untuk pertanggungjawaban. {cite:tanzil-quran} {cite:sahih-al-bukhari} {cite:sahih-muslim}

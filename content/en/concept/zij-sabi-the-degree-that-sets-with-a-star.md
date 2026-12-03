@@ -2,10 +2,11 @@
 id: concept/zij-sabi-the-degree-that-sets-with-a-star
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-the-degree-that-sets-with-a-star.md}
 ---
-## Summary
-To find the degree at which a star sets, one takes the times against the degree opposite to the one that culminates with the star in that clime and adds half the difference of the two days if the star's half arc is the larger or subtracts it if it is the smaller; the result is the rising of the degree opposite to the setting degree, and the opposite of that degree is the one that sets with the star. {cite:zij-sabi-nallino-byblion p.54}.
+## Ringkasan
+Untuk menentukan derajat penurunan bintang, kita mengambil waktu yang sesuai dengan derajat mencapai bintang di iklim tersebut dan menambahkan setengah selisih antara dua hari jika setengah busur bintang lebih besar atau pengurangannya jika lebih kecil; hasilnya adalah besaran yang sesuai dengan derajat matahari terbenam, dan derajat yang berlawanan akan ditetapkan dengan bintang. {cite:zij-sabi-nallino-byblion p.54}.
 
-## A star with no latitude
-If the star has no latitude its passage through midheaven does not differ, and it rises and sets with the part of the ecliptic in which it stands, which repeats what was said in the previous chapter about a star without latitude. {cite:zij-sabi-nallino-byblion p.54}.
+## Bintang tanpa lintang
+Jika sebuah bintang tidak memiliki lintang, perjalanannya melalui tengah langit tidak berbeda; ia naik dan terbenam bersama bagian zodiak tempat ia berdiri, yang mengulangi apa yang dikatakan dalam bab sebelumnya tentang bintang tanpa lintang. {cite:zij-sabi-nallino-byblion p.54}.

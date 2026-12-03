@@ -2,10 +2,11 @@
 id: concept/zij-sabi-mars-distance-and-apparent-size
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-mars-distance-and-apparent-size.md}
 ---
 ## Mars
-The text states that Mars's apparent size varies between its farthest and nearest positions, and that its nearest size is seven times its farthest size. Its farthest distance is given as eight thousand and twenty-two times the Earth's radius and its middle distance as about four thousand, five hundred and eighty-four. Its apparent diameter is about two degrees and a minute, and its mean diameter is given as one twentieth of the Sun's. {cite:zij-sabi-nallino-byblion pp.187-188}
+Teks menyatakan bahwa ukuran tampak Mars bervariasi antara lokasi terjauh dan terdekatnya, dan ukuran terdekatnya tujuh kali lipat dari jarak terjauhnya. Jarak terjauhnya diberikan delapan ribu dua puluh dua kali radius Bumi, dan jarak pertengahannya sekitar empat ribu lima ratus delapan puluh empat. Diameter tampaknya sekitar dua derajat dan menit, dan diameter rata-rata diberikan dua puluh kali jari-jari Matahari. {cite:zij-sabi-nallino-byblion pp.187-188}
 
-## The figures to be confirmed
-The middle distance of Mars and its apparent diameter need checking against the Latin text, as they were read from a disturbed scan. {cite:zij-sabi-nallino-byblion pp.187-188}
+## Jumlah yang akan dikonfirmasi
+Jarak rata-rata Mars dan diameter tampaknya harus diperiksa dibandingkan dengan teks Latin, seperti yang saya baca dari survei yang terganggu. {cite:zij-sabi-nallino-byblion pp.187-188}

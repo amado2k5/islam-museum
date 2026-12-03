@@ -2,10 +2,11 @@
 id: concept/zij-sabi-flat-marble-dial-for-seasonal-hours
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-flat-marble-dial-for-seasonal-hours.md}
 ---
-## The flat dial and the shadow of the sun
-The astronomer makes a simple instrument, called the marble, by which the seasonal hours of the day that have passed can be known in each place. A marble or a flat copper plate is taken, a centre is marked at the middle of its length, a circle is drawn, and it is quartered by two lines at right angles. The shadow of the first degree of Cancer and of Capricorn is found for each hour, with its azimuth on the horizon, and is drawn from the centre by a ruler. {cite:zij-sabi-nallino-byblion pp.206-207}
+## Cakram datar dan bayangan matahari
+Astronom membuat alat sederhana bernama marmer, yang memungkinkan menentukan jam musiman hari di setiap tempat. Sebuah pelat atau lempengan tembaga datar diambil, pusat digambar di tengah panjangnya, lingkaran digambar, dan dibagi menjadi empat garis dengan sudut siku-siku. Setiap jam tangan memiliki bayangan Cancer dan Capricorn derajat pertama, dengan jalur yang sejajar secara horizontal, dan pusat digambar dengan penggaris. {cite:zij-sabi-nallino-byblion pp.206-207}
 
-## The altitude of the sun and its proportion
-The shadows are found from the altitude of each hour of Capricorn and Cancer, and the gnomon is to be of a length equal to or more than the shadow of the head of Capricorn. {cite:zij-sabi-nallino-byblion p.207}
+## Tinggi dan proporsi matahari
+Bayangan ditemukan setiap jam Capricorn dan Cancer, dan panjang genom harus sama atau lebih besar dari bayangan kepala Capricorn. {cite:zij-sabi-nallino-byblion p.207}

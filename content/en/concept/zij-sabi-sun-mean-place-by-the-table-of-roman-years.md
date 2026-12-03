@@ -2,10 +2,11 @@
 id: concept/zij-sabi-sun-mean-place-by-the-table-of-roman-years
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-sun-mean-place-by-the-table-of-roman-years.md}
 ---
-## Summary
-Al-Battani explains how to find the Sun's mean place on the zodiac from a Roman date: the completed years are counted from the Dhu al-Qarnayn era and looked up in the table of Roman years arranged in steps of twenty; the months and days are then added, and the Sun's place from the first point of Aries comes out. {cite:zij-sabi-nallino-byblion p.106}.
+## Ringkasan
+Al-Batani menjelaskan cara menemukan posisi rata-rata matahari pada zodiak dari sejarah Romawi: tahun-tahun yang telah selesai pada era Dhu al-Qarnayn dihitung dan diteliti dalam kalender tahun Romawi secara bertahap; kemudian bulan dan hari dijumlahkan, dan posisi matahari muncul sejak titik pertama kehamilan. {cite:zij-sabi-nallino-byblion p.106}.
 
-## The arithmetic order
-He adds the degrees, minutes and seconds from the years, the months and the days, carrying each sixty seconds into a minute and each sixty minutes into a degree; he then removes full circuits from the total degrees, and what remains under a full circuit is the place. {cite:zij-sabi-nallino-byblion p.106}.
+## urutan aritmatika
+Ia menjumlahkan derajat, menit, dan detik dari tahun, bulan, dan hari, dan berlaku setiap enam puluh detik hingga satu menit dan setiap enam puluh menit hingga satu derajat; kemudian menghapus lingkaran lengkap dari total skor, dan yang tersisa di bawah lingkaran penuh adalah tempatnya. {cite:zij-sabi-nallino-byblion p.106}.

@@ -2,19 +2,20 @@
 id: event/abu-yazid-siege-mahdiyya-333
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/abu-yazid-siege-mahdiyya-333.md}
 ---
-## Overview
-Ibn al-Athir reports that in 333 AH [[person/abu-yazid-makhlad|Abu Yazid Makhlad ibn Kaydad]], the Man of the Donkey, besieged the Fatimid caliph [[person/al-qaim-fatimid|al-Qa'im]] in [[place/mahdiyya|al-Mahdiyya]]. {cite:kamil-ibn-al-athir p. 318-321}
+## Ringkasan
+Ibn al-Athir menyebutkan bahwa pada tahun 333 H, ia mengepung [[person/abu-yazid-makhlad|Abu Yazid Mukhlid bin Kidad]], pemilik keledai, pemimpin Obaidi ([[person/al-qaim-fatimid|Al-Qa'im]]) dalam [[place/mahdiyya|Mahdia]]. {cite:kamil-ibn-al-athir p. 318-321}
 
-## Before the siege
-When the Sanhaja and Kutama prepared to support al-Qa'im, Abu Yazid grew afraid and moved toward al-Mahdiyya. He camped fifteen miles from it and sent out his raiding parties. Kutama and al-Qa'im's men agreed to come out against him, but he surprised them. His son reached him with a force from Qayrawan, and he defeated them and pursued them to Bab al-Fath. {cite:kamil-ibn-al-athir p. 318-321}
+## Sebelum Pengepungan
+Ketika Sanhaja dan Katama bersiap mendukung al-Qa'im, Abu Yazid takut dan berjalan menuju Mahdiyya, berkemah lima belas mil jauhnya dan menempatkan garnisunnya. Katama dan rekan-rekan al-Qa'im setuju untuk pergi ke arahnya, tetapi ia mengejutkan mereka. Putranya bergabung dengannya dengan pasukan dari Kairouan, mengalahkan mereka, dan mengejar mereka hingga Gerbang Kemenangan. {cite:kamil-ibn-al-athir p. 318-321}
 
-In Jumada al-Akhira he advanced, crossed the wall and looked over the city until he reached its gate, near the prayer ground for the Eid. Then [[person/ziri-ibn-manad|Ziri ibn Manad]] arrived with the Sanhaja, and Abu Yazid was bewildered. He moved to Tarfawda and dug a trench around his camp. {cite:kamil-ibn-al-athir p. 318-321}
+Kemudian ia maju di Jumada al-Akhirah, menyeberangi tembok, dan mengawasi Madinah hingga mencapai gerbangnya di tempat salat Idul Fitri. Kemudian ia tiba [[person/ziri-ibn-manad|Ziri Ben Menad]] Di Sanhaja, Abu Yazid bingung, lalu ia pergi ke Tarfudah dan menggali parit di atas kampnya. {cite:kamil-ibn-al-athir p. 318-321}
 
 ## The siege
-A great multitude gathered to him from Ifriqiya, the Berbers, Nafusa, al-Zab and the far Maghrib. He besieged al-Mahdiyya tightly and prevented people from entering and leaving. He made four assaults between Jumada al-Akhira and Shawwal. {cite:kamil-ibn-al-athir p. 318-321}
+Kerumunan besar berkumpul di sekelilingnya dari Ifriqiya, Berber, Nafusa, Zab, dan penjuru jauh Maroko. Ia mengepung Mahdisya dengan pengepungan ketat dan mencegah orang masuk dan keluar. Empat pasukan berjalan dari Jumada al-Akhirah ke Shawwal. {cite:kamil-ibn-al-athir p. 318-321}
 
-The hardship on the people of al-Mahdiyya grew until they ate the beasts and carrion. al-Qa'im opened the granaries of al-Mahdi and distributed what was in them among his men. The narrator says that the Berbers killed anyone who came out and slit his belly in search of gold, until no inhabited place or raised roof remained in Ifriqiya. {cite:kamil-ibn-al-athir p. 318-321}
+Penderitaan menimpa rakyat Mahdis begitu besar sehingga mereka memakan binatang dan bangkai. Al-Qa'im menaklukkan peti mati Mahdi dan menyebarkan isi peti mati kepada pasukannya. Narator menyebutkan bahwa orang Berber biasa membunuh mereka yang keluar dan membelah perut mereka mencari emas, hingga tidak ada pemukiman atau atap tinggi yang tersisa di Ifriqiya. {cite:kamil-ibn-al-athir p. 318-321}
 
-The Gregorian conversion is derived. An additional source is needed to confirm the date.
+Konversi Gregorian bersifat turunan. Sumber tambahan diperlukan untuk mengonfirmasi tanggalnya.
