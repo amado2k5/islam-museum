@@ -2,16 +2,17 @@
 id: person/moniza-alvi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/moniza-alvi.md}
 ---
-## Summary
-Moniza Alvi (born 1954) is a Pakistani-British poet, born in Lahore to a Pakistani father and a British mother and brought to Hatfield, England, as an infant. She worked for years as a high-school teacher, won the Poetry Business Prize in 1991 for 'Presents from My Aunts in Pakistan', and saw The Country at My Shoulder (1993), Europa (2008) and At the Time of Partition (2013) all shortlisted for the T. S. Eliot Prize; she received a Cholmondeley Award in 2002 and was elected a Fellow of the Royal Society of Literature in 2023. {cite:wikipedia-moniza-alvi-en}
+## Ringkasan
+Moniza Alfi (lahir 1954) adalah penyair Pakistan-Inggris, lahir di Lahore dari ayah Pakistan dan ibu Inggris, dan pindah saat bayi ke Hatfield di Inggris. Dia bekerja sebagai guru sekolah menengah selama bertahun-tahun dan memenangkan Penghargaan Bisnis Keramik pada tahun 1991 untuk puisinya "Gifts from My Aunts in Pakistan," kumpulan puisinya "The Country on My Shoulders" (1993) dinominasikan untuk Penghargaan T. S. Eliot, serta "Europe" (2008) dan "In the Time of Partition" (2013), menerima Penghargaan Cholmondeley (2002), dan terpilih sebagai Fellow Royal Society of Literature (2023). {cite:wikipedia-moniza-alvi-en}
 
 ## Life
-Alvi was born in Lahore on 2 February 1954. {cite:wikipedia-moniza-alvi-en} {cite:wikipedia-moniza-alvi-ur} {cite:wikidata-moniza-alvi} Her father moved to Hatfield in Hertfordshire when she was a few months old, and she did not revisit Pakistan until after the publication of one of her first books of poems, The Country at My Shoulder. {cite:wikipedia-moniza-alvi-en} She worked for several years as a high-school teacher and now works as a freelance writer and tutor, living in Norfolk. {cite:wikipedia-moniza-alvi-en}
+Alfi lahir di Lahore pada 2 Februari 1954. {cite:wikipedia-moniza-alvi-en} {cite:wikipedia-moniza-alvi-ur} {cite:wikidata-moniza-alvi} Ayahnya pindah ke Hatfield di Hertfordshire saat ia masih di masa kecil dan baru kembali mengunjungi Pakistan sampai salah satu buku puisi pertamanya, "The Country on My Shoulders," diterbitkan. {cite:wikipedia-moniza-alvi-en} Dia bekerja bertahun-tahun sebagai guru sekolah menengah, sekarang bekerja sebagai penulis dan guru lepas, dan tinggal di Norfolk. {cite:wikipedia-moniza-alvi-en}
 
-## Work
-Peacock Luggage (1991), a joint book with Peter Daniels, followed the Poetry Business Prize, which Alvi won for 'Presents from My Aunts in Pakistan'; that poem and 'An Unknown Girl' have featured on England's GCSE syllabus. {cite:wikipedia-moniza-alvi-en} Her debut collection The Country at My Shoulder (1993) was shortlisted for the T. S. Eliot Prize and led to her selection for the Poetry Society's New Generation Poets promotion in 1994. {cite:wikipedia-moniza-alvi-en} She received a Cholmondeley Award in 2002, published the Kipling-inspired stories How the Stone Found its Voice in 2005, and saw both Europa (2008) and At the Time of Partition (2013) shortlisted for the T. S. Eliot Prize in their years. {cite:wikipedia-moniza-alvi-en} Her later collections include Blackbird, Bye Bye (2018), and she was elected a Fellow of the Royal Society of Literature in 2023. {cite:wikipedia-moniza-alvi-en}
+## Karya
+"Peacock Luggage" (1991), sebuah buku yang ditulis bersama Peter Daniels, diterbitkan setelah Alfie memenangkan Penghargaan Bisnis Keramik untuk "Gifts from My Aunts in Pakistan"; puisi tersebut dan "Gadis Tidak Dikenal" masuk dalam kurikulum sekolah menengah Inggris. {cite:wikipedia-moniza-alvi-en} Kumpulan pertamanya, "The Country on My Shoulders" (1993), dinominasikan untuk T.S. Eliot Prize dan membuatnya terpilih sebagai bagian dari promosi "New Generation Poets" oleh Poetry Society pada tahun 1994. {cite:wikipedia-moniza-alvi-en} Ia memenangkan Cholmondelli Prize pada tahun 2002, menerbitkan cerita "How Stone Found Its Voice" yang terinspirasi oleh Kipling pada tahun 2005, dan dinominasikan untuk "Europe" (2008) dan "In the Time of Partition" (2013) untuk T. S. Eliot Award tahun itu. {cite:wikipedia-moniza-alvi-en} Di antara koleksi terakhirnya adalah "Shahrour, Farewell" (2018), dan ia terpilih sebagai anggota Royal Society of Literature pada tahun 2023. {cite:wikipedia-moniza-alvi-en}
 
 ## Sources
-- The source entities cited above, registered under `data/source/`.
+- Entitas sumber yang disebutkan di atas, terdaftar di bawah `data/source/`.

@@ -2,20 +2,20 @@
 id: person/maqil-ibn-sinan-al-ashjai
 lang: en
 source_lang: ar
-translators:
-- "Devin (SWE-2 Medium)"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/maqil-ibn-sinan-al-ashjai.md}
 ---
 
-## Summary
-Ma'qil ibn Sinan al-Ashja'i, Abu Yazid — also given as Abu Muhammad and as Abu Abd al-Rahman — a Companion of Badr; Ibn Ishaq lists him among those who witnessed Badr and the campaigns, and he died in Medina in the year fifty-five as the last survivor of the men of Badr {cite:ibn-hajar-isaba p.1802}.
+## Ringkasan
+Ma'qil ibn Sinan al-Ashja'i, Abu Yazid, juga disebut Abu Muhammad dan Abu Abd al-Rahman, sahabat Badr, yang disebutkan oleh Ibn Ishaq di antara mereka yang menyaksikan Badr dan makam-makam. Ia meninggal di Madinah pada tahun lima puluh lima dan menjadi yang terakhir meninggal dari masyarakat Badr {cite:ibn-hajar-isaba p.1802}.
 
-## His entry in al-Isaba
-Ibn Ishaq says he witnessed Badr and the campaigns; al-Bukhari says he had companionship and witnessed Badr {cite:ibn-hajar-isaba p.1802}. Al-Mada'ini describes him as short, corpulent and big-bellied, and says he died in Medina in year fifty-five; Ibn Ishaq adds that he was the last of the Companions to die — apparently meaning the men of Badr {cite:ibn-hajar-isaba p.1802}. Ibn Hajar elsewhere corrects the form of his name: in the story of Buru' bint Washiq a report reads "then al-Ashja' ibn Sinan stood up", and the correct reading is "al-Ashja'i ibn Sinan" with the nisba ya' — he is Ma'qil ibn Sinan {cite:ibn-hajar-isaba p.69}.
+## Terjemahannya dalam Al-Isabah
+Ibn Ishaq berkata: Ia menyaksikan Badr dan medan perang, dan Al-Bukhari berkata: Ia adalah sahabat dan menyaksikan Badr {cite:ibn-hajar-isaba p.1802}. Al-Mada'ini berkata: Ia pendek, bertubuh besar, dan meninggal di Madinah pada tahun lima puluh lima. Ibn Ishaq berkata: Ia adalah sahabat terakhir yang meninggal, seolah-olah ia merujuk kepada rakyat Badr {cite:ibn-hajar-isaba p.1802}. Ibn Hajar mencatat namanya di tempat lain: dalam kisah Baru' bint Washaq, disebutkan bahwa "Al-Ashja' ibn Sinan berdiri," dan versi yang benar adalah "Al-Ashja'i ibn Sinan" dengan tambahan ya' dalam silsilah, yaitu Ma'qil ibn Sinan {cite:ibn-hajar-isaba p.69}.
 
-## For younger visitors
-Ma'qil ibn Sinan al-Ashja'i was a Companion of Badr known by his kunya Abu Yazid; he lived so long that he was counted the last surviving Badri, and he died in Medina.
+## Untuk pengunjung muda
+Ma'qil ibn Sinan al-Ashja'i adalah sahabat dari masyarakat Badr, dikenal dengan kunya Abu Yazid. Ia hidup panjang hingga dihitung sebagai salah satu pengikut Badr terakhir yang tersisa, dan ia meninggal di Madinah.
 
-## Notes for researchers
-- Al-Isaba entry no. 10789 (al-Maktaba al-Asriyya scan, pp. 1802–1803, the kunya section under ya'); the name-form correction is at p. 69.
-- "Abu Yazid" is the commonest kunya; Ibn Hajar summarises the transmission wavering between "from Ata' ibn Yazid from his father" and "ibn Abi Yazid".
-- "Last of the Companions to die" is qualified in the text itself to the men of Badr.
+## Catatan untuk Peneliti
+- Biografinya dalam Al-Isabah No. 10789 (Survei Perpustakaan Modern, hlm. 1802–1803, bab tentang huruf kunya ya); dan koreksi kata-kata namanya pada hlm. 69.
+- Kunya 'Abu Yazid' adalah yang paling terkenal; ada kebingungan dalam narasi antara 'dari 'Ata ibn Yazid dari ayahnya' dan 'Ibn Abi Yazid.' Ibn Hajar merangkum kata itu.
+- "Sahabat terakhir yang mati" tercatat dalam teks sebagai orang-orang Badr.

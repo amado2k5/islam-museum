@@ -2,17 +2,21 @@
 id: person/maria-al-qibtiyya
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/maria-al-qibtiyya.md}
 ---
 
-## Summary
-[[person/maria-al-qibtiyya|Maria the Copt]], umm walad of [[person/muhammad|the Prophet]] {cite:ibn-hajar-isaba p. 1958}.
+## Ringkasan
+[[person/maria-al-qibtiyya|Maria si Koptik]] Um Walad [[person/muhammad|Sang Nabi]] {cite:ibn-hajar-isaba p.1958}.
 
-## The gift
-Ibn Sa'd relates that al-Muqawqis, lord of Alexandria, sent to the Prophet in year 7 AH Maria and her sister Sirin, a thousand mithqals of gold, twenty linen garments, his mule al-Duldul and his donkey Ufayr — with them a eunuch called Ma'bur who was Maria's brother — sending it all with [[person/hatib-ibn-abi-baltaa|Hatib ibn Abi Balta'a]]. Hatib presented Islam to Maria and she became Muslim, as did her sister; the eunuch became Muslim later in Medina {cite:ibn-hajar-isaba p. 1958}.
+## Hadiah
+Ibn Sa'd menceritakan bahwa Al-Muqawqis, penguasa Alexandria, mengirim kepada Nabi pada tahun 7 H Maria dan saudara perempuannya Sirin, bersama seribu mithqal emas, dua puluh pakaian lembut, keledainya dengan tombak, dan keledainya Ifir, bersama dengan seorang kasim bernama Mabur, yang merupakan saudara Maria. Ia mengirimkan semua ini bersama [[person/hatib-ibn-abi-baltaa|Hatib bin Abi Balta'a]]. Hatib menawarkan Maria Islam, dan Maria memeluk Islam, dan saudara perempuannya memeluk Islam, dan kasim itu kemudian memeluk Islam di Madinah {cite:ibn-hajar-isaba p.1958}.
 
-## In Medina
-The Prophet lodged her in al-Aliya and the place came to be called "the mashraba of Umm Ibrahim"; she conceived by him and gave birth there in Dhu al-Hijja of year 8 AH {cite:ibn-hajar-isaba p. 1958}. Amra relates from A'isha that she was beautiful and curly-haired and the Prophet was taken with her; that he first lodged her, on bringing her, in a house of Haritha ibn al-Nu'man; and that he lingered with her until A'isha fretted — so he moved her to al-Aliya {cite:ibn-hajar-isaba p. 1958}. Al-Baladhuri said Maria's mother was a Byzantine {cite:ibn-hajar-isaba p. 1958}.
+## Di kota
+Nabi membawanya turun ke tempat tinggi, sehingga tempat itu dinamai 'Minuman um Ibrahim', dan dia lahir dari sana dan ditempatkan di sana dalam Dhu al-Hijjah pada tahun 8 H. {cite:ibn-hajar-isaba p.1958}. Umrah menceritakan dari Aisha bahwa dia cantik dan berkerut, dan Nabi mengaguminya. Dia pertama kali membawanya ke rumah Haritha ibn al-Nu'man, dan dia biasa tinggal bersamanya sampai Aisha kelelahan, maka dia membawanya ke puncak {cite:ibn-hajar-isaba p.1958}. Al-Baladhuri mengatakan bahwa um Maria adalah orang Romawi {cite:ibn-hajar-isaba p.1958}.
 
-## Her death
-Al-Waqidi relates that Abu Bakr spent on Maria until he died, then Umar, until she died in his caliphate; al-Waqidi said she died in Muharram of year 16 AH — Umar would gather the people to attend her and prayed over her at al-Baqi' {cite:ibn-hajar-isaba p. 1958}. Ibn Manda said she died five years after the Prophet {cite:ibn-hajar-isaba p. 1958}.
+## Kematiannya
+Al-Waqidi menceritakan bahwa Abu Bakr biasa menghabiskan uang untuk Mariah sampai ia meninggal, lalu Umar sampai Mariah meninggal di masa kekhalifahannya. Al-Waqidi berkata: Ia meninggal di Muharram tahun 16 H, sehingga Umar mengumpulkan orang-orang untuk menyaksikannya dan berdoa untuknya di Al-Baqi' {cite:ibn-hajar-isaba p.1958}. Ibn Mandah berkata: Dia meninggal lima tahun setelah Nabi {cite:ibn-hajar-isaba p.1958}.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyatakan bahwa dia adalah budak yang dibebaskan dari Rasul Allah dan ibu dari putranya Ibrahim, bahwa dia meninggal pada tahun 16 H, dan bahwa Umar secara pribadi mengumpulkan orang-orang untuk menyaksikan doa pemakamannya, dan dia dimakamkan di Al-Baqi' {cite:islamenc 108/10240}.

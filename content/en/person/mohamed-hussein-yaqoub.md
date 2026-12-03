@@ -2,45 +2,46 @@
 id: person/mohamed-hussein-yaqoub
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mohamed-hussein-yaqoub.md}
 ---
-## Summary
-Muhammad Hussein Yacoub is an Egyptian Salafi preacher, born at Al-Mu'tamadiya in Imbaba, Giza Governorate, in 1375 AH / 1956 CE. {cite:wikipedia-mohamed-hussein-yaqoub-ar} {cite:wikidata-mohamed-hussein-yaqoub}
+## Ringkasan
+Mohamed Hussein Yacoub, seorang pengkhotbah Salafi Mesir, lahir di desa Al-Mu'tamidiya di Pusat Imbaba, Gubernur Giza, pada tahun 1375 H / 1956 M. {cite:wikipedia-mohamed-hussein-yaqoub-ar} {cite:wikidata-mohamed-hussein-yaqoub}
 
-He became known for his lessons in mosques and his programmes on the Al-Nas and Al-Rahma satellite channels, and for his many lectures and books on devotion and preaching; he has given hundreds of lectures across the Arab world. {cite:wikipedia-mohamed-hussein-yaqoub-ar} {cite:wikipedia-mohamed-hussein-yaqoub-en}
+Ia menjadi terkenal karena pelajaran masjidnya dan programnya di saluran satelit Al-Nas dan Al-Rahma, serta banyak kuliah dan tulisannya tentang pemurnian dan undangan, dan ia menyampaikan ratusan kuliah di seluruh dunia Arab. {cite:wikipedia-mohamed-hussein-yaqoub-ar} {cite:wikipedia-mohamed-hussein-yaqoub-en}
 
-## Upbringing and education
-He was born at Al-Mu'tamadiya, the eldest of four brothers, with one older sister. His father was among the founders of Al-Jam'iyya al-Shar'iyya (the Sharia Society for the Cooperation of Workers with the Book and the Sunna) in Al-Mu'tamadiya, preached the Friday sermon for some fifty years, and travelled among mosques teaching. {cite:wikipedia-mohamed-hussein-yaqoub-ar}
+## Kehidupan Awal dan Pendidikan
+Ia lahir di Moatamidia, anak tertua dari empat saudara laki-lakinya, dan ia memiliki seorang kakak perempuan. Ayahnya adalah salah satu pendiri Asosiasi Syariah untuk Kerja Sama Pekerja dalam Kitab dan Muhammadiyah Sunnah di Motamedia, dan ia menyampaikan khotbah Jumat selama sekitar lima puluh tahun dan berkeliling masjid sebagai guru. {cite:wikipedia-mohamed-hussein-yaqoub-ar}
 
-He memorised the Qur'an as a child in the village kuttab under Shaykh Mahmud Talaba and then Shaykh Abd al-Aziz al-Fayyumi, and married before he was twenty. He worked at the Sunnah Information Centre, a centre building a computer database of hadith, where he took part in numbering the hadiths of «Sahih Muslim» and the «Musnad» of Ahmad. {cite:wikipedia-mohamed-hussein-yaqoub-ar}
+Sejak kecil ia menghafal Al-Qur'an dalam buku desa di bawah Sheikh Mahmoud Talba dan kemudian Sheikh Abdul Aziz Al-Fayoumi, dan menikah saat usianya di bawah dua puluh tahun. Ia bekerja di Pusat Informasi Sunnah Nabi, sebuah pusat yang didedikasikan untuk basis data komputerisasi hadits nabi, di mana ia berpartisipasi dalam penomoran hadits 'Sahih Muslim' dan 'Musnad Ahmad'. {cite:wikipedia-mohamed-hussein-yaqoub-ar}
 
-## His studies and teachers
-He travelled to Saudi Arabia from 1401 to 1405 AH (1980–1985), where he worked and studied, and repeated his journeys there, the last in 1411 AH for a year spent between Riyadh and Al-Qassim. {cite:wikipedia-mohamed-hussein-yaqoub-ar} {cite:wikipedia-mohamed-hussein-yaqoub-en}
+## Mahasiswa ilmu pengetahuan dan para sheikhnya
+Ia melakukan perjalanan ke Kerajaan Arab Saudi dari tahun 1401 H hingga 1405 H (1980–1985 M), di mana ia bekerja dan mencari ilmu, dan perjalanannya ke sana berulang, yang terakhir pada tahun 1411 H selama setahun di mana ia berpindah antara Riyadh dan Qassim. {cite:wikipedia-mohamed-hussein-yaqoub-ar} {cite:wikipedia-mohamed-hussein-yaqoub-en}
 
-His teachers in Saudi Arabia included Abd al-Aziz ibn Baz, Muhammad ibn Salih al-Uthaymin, Abd Allah ibn Qa'ud, Abd Allah ibn Ghudayaan, Abd Allah ibn Jibrin — with whom he studied for six months in 1410 AH — Muhammad al-Mukhtar al-Shinqiti, Atiyya Muhammad Salim, Abu Bakr al-Jaza'iri, Abd al-Qadir Shayba al-Hamd and Abd al-Muhsin al-Abbad. In Egypt he heard Abd al-Hamid Kishk and Muhammad Safwat Nur al-Din, among others. He holds ijazas in the six canonical books from Muhammad Abu Khubza of Tetouan and from Abu al-Ashbal al-Zuhayri. {cite:wikipedia-mohamed-hussein-yaqoub-ar} {cite:wikipedia-mohamed-hussein-yaqoub-en}
+Di antara guru-gurunya di Arab Saudi adalah: Abdul Aziz bin Baz, Muhammad bin Salih Al-Uthaymeen, Abdullah bin Qa'ud, Abdullah bin Ghadyan, Abdullah bin Jibreen, di bawah bimbingan siapa ia belajar selama enam bulan pada tahun 1410 H, Muhammad Al-Mukhtar Al-Shanqiti, Atiyah Muhammad Salim, Abu Bakr Al-Jazairi, Abdul Qadir Shaybah Al-Hamad, dan Abdul Mohsen Al-Abbad. Di Mesir, ia belajar di bawah bimbingan Abdul Hamid Kashk, Muhammad Safwat Nur Al-Din, dan lainnya. Ia memperoleh lisensi dalam enam buku dari Muhammad Abu Khabza Al-Tetwani di Tetouan, dan dari Abu Al-Ashbal Al-Zuhairi. {cite:wikipedia-mohamed-hussein-yaqoub-ar} {cite:wikipedia-mohamed-hussein-yaqoub-en}
 
-He studied the books of Ibn al-Jawzi, Ibn Taymiyya, Ibn Qayyim and al-Dhahabi, and recommends them to his students, as the article records. {cite:wikipedia-mohamed-hussein-yaqoub-ar}
+Ia mempelajari kitab-kitab Ibn al-Jawzi, Ibn Taymiyyah, Ibn al-Qayyim, dan al-Dhahabi, serta merekomendasikannya kepada murid-muridnya, seperti yang disebutkan dalam artikel tersebut. {cite:wikipedia-mohamed-hussein-yaqoub-ar}
 
-## Career and preaching
-He became known for giving lessons in mosques and presenting Islamic programmes on satellite channels such as Al-Nas and Al-Rahma, and he founded a website, "Al-Madrasa al-Rabbaniyya" (The Lordly School), through which he publishes his lessons and sermons. {cite:wikipedia-mohamed-hussein-yaqoub-ar}
+## Perjalanan dan Panggilan
+Ia menjadi terkenal karena memberikan pelajaran di masjid dan membawakan program Islam di saluran satelit seperti Al-Nas dan Al-Rahma Channel, serta mendirikan situs web bernama "The Divine School," yang menjadi sumber ia menerbitkan pelajaran dan khotbahnya. {cite:wikipedia-mohamed-hussein-yaqoub-ar}
 
-## Positions and criticism
-This section should be read as a presentation of differing positions reported from the sources, not as the museum's verdict on them.
+## Posisi dan Kritik
+Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sumber, bukan sebagai penilaian oleh museum.
 
-After the 25 January 2011 revolution Yacoub made political statements supporting the Islamist current. After the 3 July 2013 announcement, the religious channels were taken off air and the Ministry of Awqaf barred Salafi preachers from lessons and sermons in mosques under its decision restricting pulpits to Azharis; on one occasion in Minya the ministry filed a police report against him after his supporters prevented Awqaf officials from entering a mosque where he was preaching. {cite:wikipedia-mohamed-hussein-yaqoub-ar}
+Setelah revolusi 25 Januari 2011, Yaqub berpartisipasi dengan pernyataan politik yang mendukung arus Islam. Setelah pernyataan 3 Juli 2013, siaran tersebut diputus dari saluran keagamaan dan Kementerian Wakaf melarang penceramah Salafi menyampaikan pelajaran dan khotbah di masjid dengan memutuskan melarang pengikut non-Azhar naik ke mimbar. Kementerian juga melaporkan terhadapnya pada suatu kesempatan di Minya ketika para pendukungnya mencegah para pemimpin Awqaf memasuki masjid tempat ia berkhotbah. {cite:wikipedia-mohamed-hussein-yaqoub-ar}
 
-In June 2021 he was summoned to the Tora court complex in Cairo to testify concerning urging the public to mobilise "in support of legitimacy" during the events of 2013, as the English article records. {cite:wikipedia-mohamed-hussein-yaqoub-en}
+Pada Juni 2021, ia dipanggil ke Tora Courts Complex di Kairo untuk memberikan pernyataan terkait seruan publik untuk bergerak "mendukung legitimasi" selama peristiwa tahun 2013, seperti yang disebutkan dalam artikel berbahasa Inggris. {cite:wikipedia-mohamed-hussein-yaqoub-en}
 
-Yacoub then withdrew from political commentary, lives between Egypt and Sudan on preaching journeys, and has said that "the senior preachers are barred by the state from preaching in Greater Cairo". {cite:wikipedia-mohamed-hussein-yaqoub-ar}
+Yacoub kemudian menarik diri dari urusan politik dan tinggal di antara Mesir dan Sudan dalam perjalanan misi, dengan menyatakan bahwa "pengkhotbah senior dilarang berkhotbah di dalam Kairo Raya oleh negara." {cite:wikipedia-mohamed-hussein-yaqoub-ar}
 
-## Books
-His books include «Kayfa Atub?» ("How Do I Repent?"), his first book, a set of lectures on repentance given while teaching an abridgement of Ibn Qayyim's «Madarij al-Salikin»; «Al-Sira al-Nabawiyya»; «Al-Madrasa al-Rabbaniyya»; «Ibn al-Islam» (two volumes); «Al-Uns bi-Dhikr Allah»; «Mashari' al-'Ashr»; «Ila'l-Huda i'tina»; «Al-Ukhuwwa Ayyuha'l-Ikhwa»; «Usul al-Wusul ila Allah»; «Asrar al-Muhibbin fi Ramadan»; «Sifat al-Ukht al-Multazima» ("Description of the Committed Sister"); «Al-Jiddiyya fi'l-Iltizam» ("Seriousness in Commitment"); «Al-Qabr Ru'ya min al-Dakhil»; «Al-Khutab» (two volumes); «Muntalaqat Talib al-'Ilm»; «Amrad al-Umma»; and «Qissat al-Iltizam». His lesson series include "Al-Adwiya" ("Cures"), "How Do I Repent?" and "Ila'l-Huda i'tina". {cite:wikipedia-mohamed-hussein-yaqoub-ar} {cite:wikipedia-mohamed-hussein-yaqoub-en}
+## Publikasi
+Di antara bukunya: "Bagaimana Aku Bertobat?", yang merupakan buku pertamanya, adalah kumpulan kuliah tentang pertobatan yang disampaikan yang menjelaskan "Tahdhib Madarij al-Salikin" oleh Ibn al-Qayyim, "Biografi Nabi," "Sekolah Ilahi," "Anak Islam" (dua jilid), "Al-Anas bi-Dhikr Allah," "Proyek Sepuluh," "Ila al-Huda, Datanglah kepada Kami," "Saudara-saudara, wahai Saudara," "Dasar-dasar Dasar mencapai Allah," "Rahasia Para Kekasih di Ramadan," "Kualitas Saudari yang Berkomitmen," "Keseriusan dalam Komitmen," "Kubur adalah Pandangan dari Dalam," "Khotbah" (Dua Jilid), "Asal-usul Pencari Pengetahuan," "Penyakit Ummah," dan "Kisah Komitmen serta Menyingkirkan Sisa-sisa Kebodohan." Ia juga memberikan pelajaran dan kuliah termasuk "Obat-obatan," "Bagaimana Bertobat?" dan "Menuju Bimbingan, Datanglah kepada Kami." {cite:wikipedia-mohamed-hussein-yaqoub-ar} {cite:wikipedia-mohamed-hussein-yaqoub-en}
 
-## Impact and audience
-Wikidata records 333,000 subscribers for his YouTube channel on 28 January 2024 — a dated platform figure the museum records only with its date. His lessons are published through his official website and the "Al-Madrasa al-Rabbaniyya" site. {cite:wikidata-mohamed-hussein-yaqoub} {cite:wikipedia-mohamed-hussein-yaqoub-ar}
+## Dampak dan Audiens
+Wikidata menyebutkan bahwa saluran YouTube-nya mencapai 333.000 pelanggan pada 28 Januari 2024; angka ini untuk platform sejarah yang hanya diverifikasi oleh museum berdasarkan tanggalnya. Pelajarannya dipublikasikan di situs resmi dan situs web 'Divine School'. {cite:wikidata-mohamed-hussein-yaqoub} {cite:wikipedia-mohamed-hussein-yaqoub-ar}
 
-His own YouTube channel, which describes itself as his official channel and links his official website yaqob.com, recorded 429,587 subscribers on 25 October 2026. {cite:youtube-mohamed-hussein-yaqoub}
+Saluran YouTube resminya, yang menyebut dirinya sebagai saluran resmi dan menautkan situs resminya yaqob.com, mencatat 429.587 pelanggan pada 25 Oktober 2026. {cite:youtube-mohamed-hussein-yaqoub}
 
-## References
-- The defined sources cited above, registered in `data/source/`.
-- Later translations and edits of this article need periodic review with clear update dates.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

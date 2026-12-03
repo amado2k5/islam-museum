@@ -2,23 +2,24 @@
 id: person/mamurjon-boytorayev
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mamurjon-boytorayev.md}
 ---
 
-## Overview
+## Ringkasan
 
-Mamurjon Boyto'rayev is an Uzbek professional chef who introduces himself in his channel's About text, in Uzbek, in these words: "Peace be upon you. I am Mamurjon Boyto'rayev, born in 1993 in Namangan. My profession is chef-cook... and I love my work very much"{cite:source/youtube-halal-food-uzb}. He runs the HALAL FOOD channel on YouTube, presenting dishes of Uzbek cuisine from chaikhana and street-food kitchens{cite:source/youtube-halal-food-uzb}.
+Mamorjun Buitaraev, seorang koki profesional Uzbekistan yang memperkenalkan dirinya dalam teks pengantar saluran Uzbek miliknya, berkata: "Salam sejahtera menyertaimu. Saya Buytararayev Mamorgun, lahir tahun 1993 di Namangan. Profesi saya adalah koki dan koki... Dan saya sangat mencintai pekerjaan saya."{cite:source/youtube-halal-food-uzb}. Ia memimpin saluran YouTube 'HALAL FOOD', yang menawarkan hidangan masakan Uzbekistan dari dapur shaykhana dan kios makanan jalanan{cite:source/youtube-halal-food-uzb}.
 
-## Career and work
+## Karier dan Karya
 
-The channel's videos centre on Uzbek dishes cooked in large quantities and outdoors: plov in hundreds of kilograms, qozon kabob in the chaikhana style, giant somsa, and varieties of shashlik and kebab{cite:source/youtube-halal-food-uzb}. Some of his videos have been viewed millions of times, among them a cooked-tongue dish passing 3.7 million views and another dish passing 2.8 million{cite:source/youtube-halal-food-uzb}. The channel's keywords include "oshpaz" (cook) and "Mr oshpaz"{cite:source/youtube-halal-food-uzb}. The channel had about 221,000 subscribers in a platform count taken in October 2026; platform figures change constantly{cite:source/youtube-halal-food-uzb}.
+Video saluran ini berputar pada hidangan Uzbekistan yang dimasak dalam jumlah besar di luar ruangan: tebing seberat ratusan kilogram, qazun kebab bergaya shaikhanat, somsa raksasa, dan berbagai jenis shashlik serta kebab{cite:source/youtube-halal-food-uzb}. Beberapa videonya telah meraih jutaan penonton, termasuk hidangan lidah yang dimasak yang melebihi 3,7 juta tayangan dan hidangan lain yang melebihi 2,8 juta penayangan{cite:source/youtube-halal-food-uzb}. Kata kunci saluran ini meliputi "Ushbaz" (koki) dan "Mr. Ushbaz"{cite:source/youtube-halal-food-uzb}. Jumlah pelanggan saluran mencapai sekitar 221.000 menurut statistik Manassat pada Oktober 2026, dan angka platform terus berubah.{cite:source/youtube-halal-food-uzb}.
 
-## Positions and criticism
+## Posisi dan Kritik
 
-*This section records the positions attributed to the subject and others' positions on him, each cited to its source; they are not the museum's verdict.*
+*Bagian ini menyajikan posisi yang dikaitkan dengan penulis biografi dan posisi orang lain darinya, yang didokumentasikan oleh sumber mereka; ini bukan keputusan museum.*
 
-The only source available on him is his own channel, which presents his work as a professional chef documenting his country's cuisine for an Uzbek-speaking audience; no source attributes a school to him, so no school is recorded for him in this record{cite:source/youtube-halal-food-uzb}.
+Satu-satunya sumber yang tersedia tentang dirinya adalah salurannya sendiri; saluran tersebut menampilkan karyanya sebagai koki profesional yang mendokumentasikan masakan negaranya untuk audiens berbahasa Uzbek, dan tidak ada sumber yang mengaitkan sekte apapun dengannya, karena sektenya tidak tercatat dalam catatan ini{cite:source/youtube-halal-food-uzb}.
 
-## References
+## Referensi
 
-- His YouTube channel (@halalfooduzb){cite:source/youtube-halal-food-uzb}
+- Saluran YouTube-nya (@halalfooduzb){cite:source/youtube-halal-food-uzb}

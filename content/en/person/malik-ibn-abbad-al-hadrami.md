@@ -2,14 +2,15 @@
 id: person/malik-ibn-abbad-al-hadrami
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/malik-ibn-abbad-al-hadrami.md}
 ---
 
-## Summary
-A merchant of Banu al-Hadrami whose pact ran to Banu al-Aswad ibn Razn; Khuza'a fell upon him in their own land, killed him and took his goods — his killing was the first link of the feud that ended in the [[event/khuzaa-bakr-clash-al-watir|night attack of al-Watir]] {cite:ibn-hisham-saqqa 4/31}.
+## Ringkasan
+Seorang pedagang dari Banu Hadrami yang pemerintahannya berlangsung hingga Banu Al-Aswad bin Al-Razan; Al-Khaza'a menyerangnya di tanah mereka, membunuhnya, dan mengambil hartanya — pembunuhannya adalah episode pertama dalam konflik yang berakhir dengan [[event/khuzaa-bakr-clash-al-watir|Serangan malam di Al-Watir]] {cite:ibn-hisham-saqqa 4/31}.
 
-## What Ibn Ishaq relates
-Malik ibn Abbad al-Hadrami set out as a merchant until he was deep in Khuza'a's land, where they fell upon him, killed him and took his goods {cite:ibn-hisham-saqqa 4/31}. The Hadrami's pact at that time ran to al-Aswad ibn Razn — that is, Banu al-Aswad, the nobles of Banu al-Dayl — so vengeance for the slain man and his goods together fell upon Banu Bakr {cite:ibn-hisham-saqqa 4/31}.
+## Apa yang diceritakan Ibn Ishaq
+Malik ibn Abbad al-Hadrami memulai perjalanan sebagai pedagang hingga ia mencapai jauh ke tanah Khaza'a, di mana mereka menyerangnya, membunuhnya, dan mengambil barang-barangnya {cite:ibn-hisham-saqqa 4/31}. Pada masa itu, era Hadrami meluas ke Al-Aswad ibn Al-Razan — yaitu Banu Al-Aswad, para bangsawan Banu Al-Dail — sehingga balas dendam jatuh bersama kepada Banu Bakr dan hartanya. {cite:ibn-hisham-saqqa 4/31}.
 
 ## For young visitors
-He was a travelling merchant who passed through Khuza'a's land; they killed him and took his merchandise. He had blood-kin in Banu Bakr, so his killing became the cause of a great later war.
+Ia adalah pedagang keliling yang melewati tanah Khuza'a; mereka membunuhnya dan mengambil barang-barangnya. Ia memiliki kerabat darah di antara Bani Bakr, sehingga pembunuhannya menjadi penyebab perang besar berikutnya.

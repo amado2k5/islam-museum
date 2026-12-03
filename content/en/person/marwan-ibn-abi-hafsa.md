@@ -2,15 +2,16 @@
 id: person/marwan-ibn-abi-hafsa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/marwan-ibn-abi-hafsa.md}
 ---
 
 ## Overview
-Marwan ibn Abi Hafsa, a poet who praised [[person/al-mahdi|al-Mahdi]] and Ma'n ibn Za'ida, according to al-Mas'udi. {cite:muruj-al-dhahab p.275-312}
+Marwan ibn Abi Hafsa, penyair pujian [[person/al-mahdi|Mahdi]] dan Mu'in ibn Zaydah, menurut al-Mas'udi. {cite:muruj-al-dhahab p.275-312}
 
-## Between Ma'n and al-Mahdi
-Al-Mas'udi relates that he took a hundred thousand dirhams from Ma'n ibn Za'ida for a poem in which he described him as the mountain to which Nizar takes refuge. {cite:muruj-al-dhahab p.275-312}
+## Antara Ma'an dan Mahdi
+Al-Mas'udi menceritakan bahwa ia mengambil seratus ribu dirham dari Mu'in bin Zaida untuk sebuah puisi yang menggambarkan Mu'in sebagai gunung tempat Nizar mencari perlindungan. {cite:muruj-al-dhahab p.275-312}
 
-When he asked leave to enter to al-Mahdi, the caliph refused to admit him. Then al-Hasan ibn Qahtaba spoke to him, and he entered and recited his poem; al-Mahdi was pleased with him and rewarded him. {cite:muruj-al-dhahab p.275-312}
+Ketika ia meminta izin untuk masuk ke Mahdi, khalifah menolak menerimanya. Kemudian al-Hasan ibn Qahtaba berbicara kepadanya, dan ia masuk, dan puisinya dipukul; Mahdi mengaguminya dan memberinya hadiah. {cite:muruj-al-dhahab p.275-312}
 
-The years of his life and his lineage need an additional source.
+Tahun-tahun kehidupan dan garis keturunannya membutuhkan sumber tambahan.
