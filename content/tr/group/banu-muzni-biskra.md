@@ -2,16 +2,16 @@
 id: group/banu-muzni-biskra
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/banu-muzni-biskra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/group/banu-muzni-biskra.md}
 ---
-## Özet
-Banu Mezni, Biskra ve Zab bölgesinin prensleri. {cite:tarikh-ibn-khaldun-ibar}
+## Genel Bakış
+Biskra ve toprakların prensleri Bani Mezni. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Soy Geçmişi
-Bunlar Athabjad'dan Banu Jari ibn Alwan'dan, İbn Haldun ise Hilali'nin soybilimcilerinden alır. {cite:tarikh-ibn-khaldun-ibar}
+İbn Haldun'un Hilali kabilelerindeki soybilimcilerden aldığı bilgilere göre, bu gruplar Atbaj'dan Banu Jara' ibn Alwan'dan gelmektedir. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Zab'da
-Zenata'dan ve fetihin dışından gelenlere karşı Zab köylerine yerleşti ve halklarını hem iyi hem de acı açısından böldü. Yaşlıları, kasabayı yönetmek için meclis yetkililerine katıldı. {cite:tarikh-ibn-khaldun-ibar}
+Zab köylerinde, Zanata'dan ve fetihin öncülerinden gelenler arasında yerleştiler ve tatlı ve acı halklarını paylaştılar. Şeyhleri, toprakları yöneten danışma kurulunu düzenleyenler arasında yer aldı. {cite:tarikh-ibn-khaldun-ibar}
 
-Komutanları arasında, kardeşi el-Mustansir'e karşı isyan eden Ebu İshaq el-Hafsi'ye bağlılık yemini eden bedevi emiri Musa ibn Muhammed bin Mes'ud el-Balt da vardı. Onların yönetimi, Banu Abd al-Wad ve Banu Marin'in isyanları sırasında İbn Haldun dönemine kadar sürdü. {cite:tarikh-ibn-khaldun-ibar}
+Prensleri arasında, kardeşi el-Mustansir'e karşı isyan eden Ebu İshaq el-Safi ile bağlılık yemini eden bedevi prensi Musa ibn Muhammed bin Mes'ud el-Ballat da vardı. Onların ilişkileri, Banu Abdvad' ile Marinidler arasındaki çatışma sırasında İbn Haldun dönemine kadar devam etti. {cite:tarikh-ibn-khaldun-ibar}

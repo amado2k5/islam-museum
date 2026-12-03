@@ -2,15 +2,15 @@
 id: group/sumaniyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/sumaniyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/group/sumaniyya.md}
 ---
-## Özet
-Samniyya grubu İbn el-Nadim, peygamberlerinin Bodasev olduğunu belirtir. Transoksiya halkının çoğunun İslam'dan önce ve eski çağlarda bu doktrini takip ettiğini söyler. {cite:fihrist-ibn-al-nadim p.484}
+## Genel Bakış
+Sumaniler bir topluluktur. İbn el-Nadim peygamberinin Budasaf olduğunu söyler. Oksus dışındaki çoğu insanın İslam'dan önce ve eski çağlarda bu doktrini takip ettiğini söyler. {cite:fihrist-ibn-al-nadim p.484}
 
 ## İsim ve İnanç
-İsim 'Samni'ye atfedilir. İbn el-Nadim onları dünyanın ve dinlerin en cömert insanları olarak tanımlar. {cite:fihrist-ibn-al-nadim p.484}
+İsim "Somani"den gelir. İbn el-Nadim onları dünyanın ve dinlerin en cömert insanları olarak tanımlar. {cite:fihrist-ibn-al-nadim p.484}
 
-Rivoyatında, Peygamberlerinin onlara 'hayır' demenin her konuda inanmasının veya yapmasının izin verilmediğini öğrettiği söylenir. Sözde ve eylemde bundan kaçınırlar. Onlar için bu Şeytan'ın eylemidir ve doktrinleri Şeytan'ı uzaklaştırmaktır. {cite:fihrist-ibn-al-nadim p.484}
+Peygamberleri onlara her şeye "hayır" demenin bir kişinin inanması veya yapmasının izin verilemeyeceğini öğretti, bu yüzden sözde ve eylemde bundan kaçınırlar. Onlar için bu Şeytan'ın işidir ve inançları Şeytan'ı püskürtmektir. {cite:fihrist-ibn-al-nadim p.484}
 
-Burada bahsedilmeyenler: grubun tarihi ve diğer kaynaklardan inançları. Ek bir kaynağa ihtiyaç var.
+Burada ele alınmayan: topluluğun tarihi ve inançları diğer kaynaklardan. İkinci bir kaynağa ihtiyaç vardır.
