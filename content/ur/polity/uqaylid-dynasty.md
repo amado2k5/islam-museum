@@ -2,19 +2,19 @@
 id: polity/uqaylid-dynasty
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/polity/uqaylid-dynasty.md}
 ---
+## جائزہ
+بنی عقیل ابن کعب بن ربعہ بن عامر بن سعدہ کی عقلی حالت، موصل اور جزیرہ نما عرب میں۔ ابن خلدون اس کی بنیاد کو [[person/muhammad-ibn-al-musayyib|محمد بن المصیب]]. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
 
-## خلاصہ
-عقیلی ریاست بنو عقیل بن کعب بن ربیعہ بن عامر بن صعصعہ کی حکومت تھی، جو موصل اور جزیرہ کے علاقے میں قائم تھی۔ ابنِ خلدون کے بیان کے مطابق اسے [[person/muhammad-ibn-al-musayyib|محمد بن مسیب]] نے قائم کیا۔ {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
+## ترقی
+ان کے تعلقات اس وقت مضبوط ہوئے جب حمدانی ریاست ناکام ہو گئی۔ ابو الدرداء محمد بن المسیب نے اس پر کنٹرول حاصل کیا، پھر ان کے بھائی المقلد، جنہیں حسام الدولہ کہا جاتا تھا، بہاء الدولہ البویادی کی سرپرستی میں تھے۔ {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
 
-## عروج
-بنو حمدان کی ریاست کمزور ہوئی تو ان کا اقتدار مضبوط ہو گیا۔ ابو الدرداء محمد بن مسیب نے اس پر حکومت کی، پھر ان کے بھائی مقلد نے، جو حسام الدولہ کے لقب سے مشہور تھے، بہاء الدولہ بویہی کی ضمانت کے تحت حکومت سنبھالی۔ {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
+پیروکار کے پاس موصل، کوفہ، محل، اور دو مساجد تھیں۔ {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
 
-مقلد کے پاس موصل، کوفہ، قصر اور دونوں جامع مساجد تھیں۔ {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
+## حکمران
+ان کے بیٹے، قراوش، بدران اور ان کے بھائی، ایک دوسرے کے جانشین رہے یہاں تک کہ یہ سلسلہ مسلم ابن قریش کے قبضے میں چلا گیا۔ مسلم نے اپنی حکومت شام اور حلب تک بڑھائی۔ {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
 
-## جانشین
-ان کے بیٹے قرواش اور بدران اور ان کے ساتھی باری باری حکومت کرتے رہے، یہاں تک کہ حکومت مسلم بن قریش کے پاس پہنچ گئی۔ مسلم نے اپنی حکومت شام اور حلب تک پھیلا دی۔ {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
-
-## وہ جو یہاں نہیں بتایا گیا
-اس کے لیے ایک اضافی ماخذ درکار ہے: آغاز اور اختتام کی تاریخیں۔
+## یہاں کیا بات نہیں کی گئی
+دوسرا ماخذ درکار ہے: شروع اور اختتام کی تاریخیں۔

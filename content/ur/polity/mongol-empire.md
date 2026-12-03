@@ -2,16 +2,17 @@
 id: polity/mongol-empire
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/polity/mongol-empire.md}
 ---
-## خلاصہ
-ابن خلدون تاتاریوں کو ترک قوموں کے طور پر پیش کرتے ہیں جو ختا کے پار سے آئیں اور چین کی سرحدوں پر آباد ہوئیں۔ ان کے خلاف منگولوں کے بادشاہ چنگیز خان اٹھے، اور انہوں نے اسلامی ممالک پر غلبہ پالیا۔ {cite:tarikh-ibn-khaldun-ibar p.1529-1531}
+## جائزہ
+ابن خلدون تاتار ریاست کو خیتا کے باہر سے آنے والے ترکوں کی قوم کے طور پر پیش کرتے ہیں جو چین کی سرحدوں پر آباد ہوئے تھے۔ منگول بادشاہ چنگیز خان نے ان کے خلاف بغاوت کی اور اسلامی سلطنتوں کو فتح کیا۔ {cite:tarikh-ibn-khaldun-ibar p.1529-1531}
 
-## اثرات
-انہوں نے بغداد میں خلافت کی گدی چھین لی، پھر ان کی سلطنت کئی ریاستوں میں بٹ گئی: ماوراء النہر کے بادشاہ، جوقیہ، دشت میں جوجی کا خاندان، اور عراق کے ایلخانی۔ اس کے بعد وہ مسلمان ہو گئے۔ {cite:tarikh-ibn-khaldun-ibar p.1529-1531}
+## اثر
+انہوں نے بغداد میں خلافت کے مرکز پر قبضہ کیا، پھر ان کی ریاست ٹرانسنوشیا، گوشیا، اور میدانوں میں جوشی خاندان اور عراق میں ایلخان کے بادشاہتوں میں تقسیم ہو گئی۔ بعد میں، انہوں نے اسلام قبول کر لیا۔ {cite:tarikh-ibn-khaldun-ibar p.1529-1531}
 
 ## بانی
-ڈیٹا میں ریاست کی نسبت [[person/genghis-khan|چنگیز خان]] کی طرف کی گئی ہے۔ {cite:tarikh-ibn-khaldun-ibar} قیام کا زمانہ تقریباً 602 ہجری ہے اور اس میں اختلاف ہے۔
+اسٹیٹس سے منسوب ڈیٹا میں [[person/genghis-khan|چنگیز خان]]. {cite:tarikh-ibn-khaldun-ibar} اس کی بنیاد رکھنے کی تاریخ، تقریبا 602 ہجری، تقریبا متنازعہ اور متنازعہ ہے۔
 
-## جو یہاں بیان نہیں ہوا
-ریاست کا خاتمہ اور فتوحات کی تفصیل کے لیے مزید ماخذ درکار ہے۔
+## یہاں کیا بات نہیں کی گئی
+ریاست کے خاتمے اور فتوحات کی تفصیلات کے لیے ثانوی ماخذ درکار ہے۔

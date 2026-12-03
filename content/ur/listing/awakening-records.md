@@ -2,23 +2,27 @@
 id: listing/awakening-records
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/listing/awakening-records.md}
 ---
 
-## خلاصہ
-اویکننگ میوزک، جو پہلے اویکننگ ریکارڈز کہلاتی تھی، انگلینڈ میں قائم ریکارڈ لیبل اور موسیقی پروڈکشن کمپنی ہے، جسے 2000 میں انگلینڈ اور امریکہ کے چار کاروباری افراد نے قائم کیا؛ اس کے دفاتر لندن، قاہرہ اور کیلیفورنیا میں ہیں۔ {cite:wikipedia-awakening-music-en} {cite:wikidata-awakening-music} عربی مضمون کے مطابق 2018 میں بی فور یو پروڈکشنز نے اس کا اکثریتی حصہ لیا۔ {cite:wikipedia-awakening-music-ar}
+## موجز
+أوايكننغ ميوزك، المعروفة سابقا باسم تسجيلات أوايكننغ، شركة تسجيلات وإنتاج موسيقي مقرها إنجلترا، أسسها سنة 2000 أربعة رواد أعمال من إنجلترا والولايات المتحدة، هم كما تذكر المقالة الإنجليزية محمد ولي الرحمن وشريف حسن البنا وبراء خريجي ووسيم ملك. {cite:wikipedia-awakening-music-en} {cite:wikipedia-awakening-music-ar} {cite:wikidata-awakening-music} وتعني كلمة «Awakening» الصحوة، ومقارها لندن والقاهرة وكاليفورنيا. {cite:wikipedia-awakening-music-ar} {cite:wikipedia-awakening-music-en}
 
-## آغاز
-گارڈین نے 2012 میں لکھا کہ اویکننگ نے کتابوں کی اشاعت سے آغاز کیا اور اس کا برطانوی صدر دفتر سوانزی میں تھا؛ شریک بانی ولی الرحمن کے مطابق مقصد مغربی معیار کی پروڈکشن تھا اور نعرہ «ایمان سے متاثر اور اقدار پر مبنی» تھا۔ {cite:guardian-awakening-islamic-singers-2012} کمپنی نے 2003 میں پہلے فنکار [[person/sami-yusuf|سامی یوسف]] سے معاہدہ کیا، جو 2008 میں تیسرے البم پر اختلاف کے بعد الگ ہو گئے۔ {cite:guardian-awakening-islamic-singers-2012} اخبار کے مطابق موسیقی فقہ میں اختلافی مسئلہ ہے اور بہت سے مسلمان اسے حرام سمجھتے ہیں۔ {cite:guardian-awakening-islamic-singers-2012}
+## البدايات
+تذكر الغارديان سنة 2012 أن أوايكننغ بدأت بنشر الكتب، ثم رأت فراغا في سوق الموسيقى، وأن مكتبها الرئيس في المملكة المتحدة كان في سوانزي. {cite:guardian-awakening-islamic-singers-2012} وقال أحد مؤسسيها ولي الرحمن للصحيفة إن الشركة أرادت أن تنافس الإنتاج الغربي بمستواه، لأن أكثر الأناشيد قبلها كان رخيص الإنتاج، وإن شعارها «مستلهم من الإيمان وقائم على القيم». {cite:guardian-awakening-islamic-singers-2012} ووقعت الشركة مع أول فنانيها [[person/sami-yusuf|سامي يوسف]] سنة 2003، ثم اختلف معها سنة 2008 على ألبومه الثالث وانتقل إلى شركة إي تي إم إنترناشونال، فوقعت مع [[person/maher-zain|ماهر زين]]. {cite:guardian-awakening-islamic-singers-2012} وتشير الصحيفة إلى أن الموسيقى مسألة خلافية في الفقه الإسلامي، وأن كثيرا من المسلمين يرونها محرمة، وتنقل عن ولي الرحمن أن القبول صار أوسع مما كان في البداية. {cite:guardian-awakening-islamic-singers-2012}
 
-## اجرا
-کمپنی [[person/sami-yusuf|سامی یوسف]]، [[person/maher-zain|ماہر زین]]، [[person/masud-kurtis|مسعود کرتس]] اور ہیرس جے کے کیریئر کے آغاز کے لیے جانی جاتی ہے۔ {cite:wikipedia-awakening-music-en} اس کے البمز میں «المعلم» (2003)، [[work/my-ummah-sami-yusuf|«مائی اُمّہ»]] (2005)، [[work/thank-you-allah-maher-zain|«تھینک یو اللہ»]] (2009)، [[work/forgive-me-maher-zain|«فارگیو می»]] (2012) اور [[person/hamza-namira|حمزہ نمرہ]] کے البم شامل ہیں۔ {cite:wikipedia-awakening-music-en}
+## الملكية
+تذكر المقالتان أن الشركة تابعة لمجموعة ديفنتي، وتضيف المقالة العربية أن شركة بي فور يو للإنتاج استحوذت على حصة الأغلبية فيها سنة 2018، وأن عدد موظفيها بلغ خمسين سنة 2023. {cite:wikipedia-awakening-music-ar} {cite:wikipedia-awakening-music-en} وتنقل المقالة العربية عن موقع الشركة أنها نالت جائزة أفضل شركة إعلامية إسلامية في العالم في قمة أعمال دولية عُقدت في دبي بالشراكة مع ديلويت؛ ولا يذكر المصدر سنة الجائزة، فتبقى هنا خبرا منسوبا. {cite:wikipedia-awakening-music-ar}
 
-## خیراتی کنسرٹ
-2012 میں کمپنی «ساؤنڈ آف لائٹ» خیراتی کنسرٹس میں شریک ہوئی اور 2013 اور 2014 میں اسلامک ریلیف اور ہیومن اپیل کے ساتھ کنسرٹس کے انتظام میں مدد کی۔ {cite:wikipedia-awakening-music-en}
+## الإصدارات
+تُعرف الشركة بإطلاق مسيرة [[person/sami-yusuf|سامي يوسف]] و [[person/maher-zain|ماهر زين]] و [[person/masud-kurtis|مسعود كرتس]] وهاريس جي. {cite:wikipedia-awakening-music-en} ومن ألبوماتها «المعلم» لسامي يوسف سنة 2003، و«صلوات» لمسعود كرتس وسامي يوسف سنة 2004، و [[work/my-ummah-sami-yusuf|«أمتي»]] سنة 2005، و«دنيا» لنزيل أعظمي سنة 2006، و«احلم معايا» لـ [[person/hamza-namira|حمزة نمرة]] سنة 2008، و [[work/thank-you-allah-maher-zain|«الحمد لله»]] لماهر زين سنة 2009، و [[work/forgive-me-maher-zain|«سامحني»]] سنة 2012، و«أصير أحسن» لحمود الخضر و«سلام» لهاريس جي سنة 2015، و«واحد» لماهر زين سنة 2016، وصولا إلى «العودة إليك» لماهر زين سنة 2025. {cite:wikipedia-awakening-music-en} وتختلف المقالتان في بعض السنوات، مثل «احلم معايا» التي تجعلها العربية في 2009. {cite:wikipedia-awakening-music-ar} ومن فنانيها اليوم بحسب المقالة الإنجليزية حمود الخضر ورائف وجاكلين، ومن السابقين علي مغربي وحمزة نمرة وحمزة روبرتسون وعرفان مكي ونزيل أعظمي وسامي يوسف. {cite:wikipedia-awakening-music-en}
 
-## مراجع
-- عمر شاہد، دی گارڈین، 13 اپریل 2012۔ {cite:guardian-awakening-islamic-singers-2012}
-- انگریزی ویکیپیڈیا «Awakening Music»، نظرِ ثانی 1381779306۔ {cite:wikipedia-awakening-music-en}
-- عربی ویکیپیڈیا «تسجيلات أوايكننغ»، نظرِ ثانی 76076125۔ {cite:wikipedia-awakening-music-ar}
-- ویکی ڈیٹا Q4120526۔ {cite:wikidata-awakening-music}
+## الحفلات الخيرية
+شاركت الشركة سنة 2012 في حفلات «صوت النور» الخيرية، وساعدت في 2013 و2014 على تنظيم حفلات خيرية مع الإغاثة الإسلامية وهيومان أبيل وغيرهما، بمشاركة ماهر زين وحمزة نمرة ومسعود كرتس ورائف وعرفان مكي. {cite:wikipedia-awakening-music-en} {cite:wikipedia-awakening-music-ar}
+
+## المراجع
+- تقرير عمر شهيد في الغارديان، 13 أبريل 2012. {cite:guardian-awakening-islamic-singers-2012}
+- مقالة ويكيبيديا الإنجليزية «Awakening Music»، المراجعة 1381779306 في 24 أكتوبر 2026، وهي تستشهد بالغارديان وهافبوست وكتاب يوناس أوتربيرغ. {cite:wikipedia-awakening-music-en}
+- مقالة ويكيبيديا العربية «تسجيلات أوايكننغ»، المراجعة 76076125 في 3 أغسطس 2026. {cite:wikipedia-awakening-music-ar}
+- عنصر ويكي بيانات Q4120526. {cite:wikidata-awakening-music}

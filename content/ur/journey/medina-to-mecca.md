@@ -2,20 +2,21 @@
 id: journey/medina-to-mecca
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/journey/medina-to-mecca.md}
 ---
-## خلاصہ
-ابن بطوطہ کا پہلے حج میں [[place/medina|مدینہ]] سے [[place/mecca|مکہ]] تک کا راستہ، شام کے قافلے کے ساتھ، جیسا کہ وہ اپنے سفرنامے میں بیان کرتے ہیں۔ {cite:rihla-ibn-battuta-1958 pp.78–79}
+## جائزہ
+ابن بطوطہ روڈ سے [[place/medina|شہر]] کے لیے [[place/mecca|مکہ]] اپنے پہلے زیارت کے سفر پر، شامی قافلے کے ساتھ، جیسا کہ وہ اپنے سفر میں بیان کرتا ہے {cite:rihla-ibn-battuta-1958 pp.78–79}.
 
 ## راستہ
-وہ مکہ جانے کے ارادے سے مدینہ سے نکلے، ذو الحلیفہ کے قریب اترے اور حج کا احرام تنہا ⁦(افراد)⁩ باندھا، پھر الروحاء میں اترے۔ {cite:rihla-ibn-battuta-1958 p.78}
+وہ مدینہ سے مکہ کی طرف روانہ ہوئے، اور ذوالحلیفہ کے قریب، صرف حج کے لیے احرام میں داخل ہوئے، پھر الراح میں اتر گئے {cite:rihla-ibn-battuta-1958 p.78}.
 
-الروحاء سے [[place/badr|بدر]] تک، صفراء سے گزرتے ہوئے، جو ایک وادی ہے جس میں پانی، کھجوریں اور ایک قلعہ ہے۔ {cite:rihla-ibn-battuta-1958 p.78}
+سفر سے لے کر [[place/badr|بدر]]، جو صفرا سے گزرتی ہے، ایک آبی وادی، کھجور کے درخت، اور ایک قلعہ {cite:rihla-ibn-battuta-1958 p.78}.
 
-بدر سے البزواء، پھر وادیِ رابغ، وہاں سے تین مراحل خلیص تک، پھر عقبہ السویق، عسفان اور بطنِ مر، پھر صبح کے وقت مکہ پہنچے۔ {cite:rihla-ibn-battuta-1958 pp.78–79}
+بدر سے البوزاوی تک، پھر وادی ربیج۔ وہاں سے خلیفہ تک تین مراحل تھے، پھر السویق، اسفان، اور بطن المار پر چڑھتے ہوئے، اور صبح کے وقت مکہ پہنچتے {cite:rihla-ibn-battuta-1958 pp.78–79}.
 
-## ملاحظاتِ ترقیم
-اعداد 1958 کے چھپے ہوئے ترقیم کے مطابق ہیں۔ اس نسخے کی اسکینر فائل جو تیاری میں استعمال ہوئی، فائل میں چھپے ہوئے نمبر سے ایک زیادہ شمار کرتی ہے۔
+## صفحہ تقسیم کرنے پر نوٹس
+صفحہ نمبر 1958 کے ایڈیشن کے پرنٹ شدہ نمبر ہیں۔ اس صفحے کی تیاری کے لیے استعمال ہونے والا اسکین شدہ ورژن فائل میں موجود پرنٹ شدہ صفحہ نمبر میں ایک نمبر شامل کرتا ہے۔
 
-## ماخذ
+## ذرائع
 - {cite:rihla-ibn-battuta-1958}
